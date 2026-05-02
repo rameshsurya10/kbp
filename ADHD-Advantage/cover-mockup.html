@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>The ADHD Advantage — Cover Mockup v3 (Psychology of Money style)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    background: #1a1a1a;
+    min-height: 100vh;
+    padding: 40px 20px;
+    font-family: 'Montserrat', sans-serif;
+    color: #e0e0e0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+  }
+
+  .page-title {
+    color: #C88A2E;
+    font-weight: 700;
+    font-size: 24px;
+    letter-spacing: 0.05em;
+    text-align: center;
+  }
+  .page-title small {
+    display: block;
+    font-size: 13px;
+    color: #a0a0a0;
+    font-weight: 400;
+    margin-top: 6px;
+    letter-spacing: 0.02em;
+  }
+
+  .showcase {
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+  }
+
+  .cover-wrap {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+  .size-label {
+    color: #888;
+    font-size: 12px;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+
+  /* Psychology of Money style — cream/off-white background */
+  .cover {
+    --scale: 0.28;
+    width: calc(1600px * var(--scale));
+    height: calc(2560px * var(--scale));
+    position: relative;
+    overflow: hidden;
+    border-radius: 4px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.4), 0 0 0 1px rgba(255,255,255,0.08);
+    background: #F8F4EC; /* cream, slightly warmer than pure white */
+    font-family: 'Playfair Display', serif;
+  }
+  .cover.thumbnail {
+    --scale: 0.094;
+  }
+
+  /* Subtle texture — simulates paper, not flat digital */
+  .cover::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(ellipse at 30% 20%, rgba(200,138,46,0.04), transparent 50%),
+      radial-gradient(ellipse at 70% 80%, rgba(200,138,46,0.03), transparent 50%);
+    pointer-events: none;
+  }
+
+  .cover-content {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: calc(120px * var(--scale)) calc(120px * var(--scale));
+    z-index: 2;
+  }
+
+  /* "The" — italic serif, small, top */
+  .title-the {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-weight: 400;
+    font-size: calc(120px * var(--scale));
+    color: #1A1A1A;
+    margin-top: calc(100px * var(--scale));
+    line-height: 1;
+  }
+
+  /* "ADHD" — large serif bold, BLACK (the category word) */
+  .title-adhd {
+    font-family: 'Playfair Display', serif;
+    font-weight: 900;
+    font-size: calc(340px * var(--scale));
+    letter-spacing: calc(-2px * var(--scale));
+    color: #1A1A1A;
+    line-height: 0.95;
+    margin-top: calc(20px * var(--scale));
+  }
+
+  /* "Advantage" — large serif bold, AMBER (the payoff word, like "Money" = green) */
+  .title-advantage {
+    font-family: 'Playfair Display', serif;
+    font-weight: 900;
+    font-size: calc(280px * var(--scale));
+    letter-spacing: calc(-1px * var(--scale));
+    color: #C88A2E; /* deep amber — warmer, more editorial than pure gold */
+    line-height: 0.95;
+    margin-top: calc(20px * var(--scale));
+    font-style: italic;
+  }
+
+  /* Central illustration — placeholder for brain made of neural pathways / golden threads */
+  .illustration-placeholder {
+    width: calc(720px * var(--scale));
+    height: calc(720px * var(--scale));
+    margin: calc(60px * var(--scale)) auto calc(40px * var(--scale));
+    position: relative;
+  }
+
+  .brain-svg {
+    width: 100%;
+    height: 100%;
+  }
+
+  /* Subtitle — small caps sans serif, centered */
+  .subtitle {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 500;
+    font-size: calc(42px * var(--scale));
+    color: #1A1A1A;
+    letter-spacing: calc(3px * var(--scale));
+    text-transform: uppercase;
+    text-align: center;
+    line-height: 1.4;
+    max-width: calc(1280px * var(--scale));
+    margin-top: calc(30px * var(--scale));
+  }
+
+  /* Author — large, caps, bold sans */
+  .author {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: calc(80px * var(--scale));
+    color: #1A1A1A;
+    letter-spacing: calc(8px * var(--scale));
+    text-transform: uppercase;
+    margin-top: calc(50px * var(--scale));
+  }
+
+  /* Bottom blurb — italic serif, small */
+  .blurb {
+    position: absolute;
+    bottom: calc(100px * var(--scale));
+    left: calc(150px * var(--scale));
+    right: calc(150px * var(--scale));
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: calc(32px * var(--scale));
+    color: #555;
+    text-align: center;
+    line-height: 1.4;
+  }
+  .blurb-attribution {
+    display: block;
+    margin-top: calc(10px * var(--scale));
+    font-style: normal;
+    font-weight: 500;
+    font-size: calc(28px * var(--scale));
+    text-transform: uppercase;
+    letter-spacing: calc(3px * var(--scale));
+    color: #888;
+  }
+
+  /* Publisher mark — small R logo like H in Psychology of Money */
+  .publisher-mark {
+    position: absolute;
+    bottom: calc(30px * var(--scale));
+    right: calc(40px * var(--scale));
+    width: calc(50px * var(--scale));
+    height: calc(50px * var(--scale));
+    border: calc(3px * var(--scale)) solid #C88A2E;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Playfair Display', serif;
+    font-weight: 900;
+    font-size: calc(32px * var(--scale));
+    color: #C88A2E;
+  }
+
+  /* Notes panel */
+  .notes {
+    max-width: 820px;
+    background: #222;
+    border: 1px solid #333;
+    border-radius: 10px;
+    padding: 24px 28px;
+    font-size: 14px;
+    line-height: 1.6;
+  }
+  .notes h3 {
+    color: #C88A2E;
+    font-size: 15px;
+    font-weight: 700;
+    margin-bottom: 12px;
+    margin-top: 22px;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+  .notes h3:first-of-type { margin-top: 0; }
+  .notes ul { list-style: none; }
+  .notes li {
+    padding: 6px 0;
+    padding-left: 22px;
+    position: relative;
+    color: #c0c0c0;
+  }
+  .notes li::before {
+    content: '→';
+    position: absolute;
+    left: 0;
+    color: #C88A2E;
+    font-weight: bold;
+  }
+  .notes strong { color: #f0f0f0; }
+
+  .palette {
+    display: flex;
+    gap: 12px;
+    margin: 16px 0;
+  }
+  .swatch {
+    width: 60px; height: 60px;
+    border-radius: 6px;
+    border: 1px solid #444;
+    display: flex; align-items: flex-end;
+    padding: 4px;
+    font-size: 10px;
+    color: rgba(255,255,255,0.9);
+    font-family: monospace;
+  }
+</style>
+</head>
+<body>
+  <div class="page-title">
+    The ADHD Advantage — Cover Mockup v3 (Psychology of Money Style)
+    <small>Cream background · Playfair serif dominant · Central brain metaphor · Amber accent on payoff word</small>
+  </div>
+
+  <div class="showcase">
+    <!-- FULL SIZE COVER -->
+    <div class="cover-wrap">
+      <div class="cover">
+        <div class="cover-content">
+          <div class="title-the">The</div>
+          <div class="title-adhd">ADHD</div>
+          <div class="title-advantage">Advantage</div>
+
+          <!-- Brain illustration placeholder (SVG) -->
+          <div class="illustration-placeholder">
+            <svg class="brain-svg" viewBox="0 0 720 720" xmlns="http://www.w3.org/2000/svg">
+              <!-- Simplified brain outline made of amber neural threads -->
+              <defs>
+                <linearGradient id="amberGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" style="stop-color:#D4A05E;stop-opacity:1" />
+                  <stop offset="100%" style="stop-color:#A67024;stop-opacity:1" />
+                </linearGradient>
+              </defs>
+              <!-- Brain silhouette -->
+              <g stroke="url(#amberGrad)" fill="none" stroke-width="2.5" stroke-linecap="round">
+                <!-- Main brain outline — left hemisphere -->
+                <path d="M 180 280 Q 140 240 160 190 Q 170 140 230 130 Q 280 110 340 140 L 360 200 L 360 480 Q 340 540 280 550 Q 200 560 160 500 Q 130 440 150 380 Q 130 330 180 280 Z" opacity="0.85"/>
+                <!-- Right hemisphere -->
+                <path d="M 540 280 Q 580 240 560 190 Q 550 140 490 130 Q 440 110 380 140 L 360 200 L 360 480 Q 380 540 440 550 Q 520 560 560 500 Q 590 440 570 380 Q 590 330 540 280 Z" opacity="0.85"/>
+                <!-- Inner neural threads -->
+                <path d="M 220 200 Q 260 240 240 300 Q 280 340 260 400" opacity="0.6"/>
+                <path d="M 500 200 Q 460 240 480 300 Q 440 340 460 400" opacity="0.6"/>
+                <path d="M 200 280 Q 240 310 220 360" opacity="0.5"/>
+                <path d="M 520 280 Q 480 310 500 360" opacity="0.5"/>
+                <path d="M 180 360 Q 220 380 230 440" opacity="0.5"/>
+                <path d="M 540 360 Q 500 380 490 440" opacity="0.5"/>
+                <path d="M 280 180 Q 310 220 300 280 Q 330 300 310 360 Q 340 400 320 460" opacity="0.65"/>
+                <path d="M 440 180 Q 410 220 420 280 Q 390 300 410 360 Q 380 400 400 460" opacity="0.65"/>
+                <!-- Central connecting line (corpus callosum metaphor) -->
+                <path d="M 360 200 L 360 480" stroke-width="1.5" opacity="0.4"/>
+                <!-- Glowing nodes at pathway intersections -->
+                <circle cx="240" cy="300" r="3" fill="#C88A2E" opacity="0.9"/>
+                <circle cx="480" cy="300" r="3" fill="#C88A2E" opacity="0.9"/>
+                <circle cx="280" cy="180" r="3" fill="#C88A2E" opacity="0.9"/>
+                <circle cx="440" cy="180" r="3" fill="#C88A2E" opacity="0.9"/>
+                <circle cx="260" cy="400" r="3" fill="#C88A2E" opacity="0.9"/>
+                <circle cx="460" cy="400" r="3" fill="#C88A2E" opacity="0.9"/>
+                <circle cx="220" cy="360" r="2" fill="#C88A2E" opacity="0.7"/>
+                <circle cx="500" cy="360" r="2" fill="#C88A2E" opacity="0.7"/>
+                <circle cx="320" cy="460" r="2.5" fill="#C88A2E" opacity="0.7"/>
+                <circle cx="400" cy="460" r="2.5" fill="#C88A2E" opacity="0.7"/>
+                <!-- Additional flourishes — wispy threads radiating -->
+                <path d="M 160 200 Q 120 180 100 220" opacity="0.3"/>
+                <path d="M 560 200 Q 600 180 620 220" opacity="0.3"/>
+                <path d="M 150 430 Q 110 470 130 510" opacity="0.3"/>
+                <path d="M 570 430 Q 610 470 590 510" opacity="0.3"/>
+              </g>
+            </svg>
+          </div>
+
+          <div class="subtitle">
+            AN ADULT'S 90-DAY PLAN TO<br>
+            REWIRE FOCUS, BEAT OVERWHELM,<br>
+            AND THRIVE WITH ADHD
+          </div>
+
+          <div class="author">RAYAN</div>
+
+          <div class="blurb">
+            "The book I wish someone had handed me<br>
+            the day I got diagnosed."
+            <span class="blurb-attribution">— PLACEHOLDER ENDORSEMENT</span>
+          </div>
+
+          <div class="publisher-mark">R</div>
+        </div>
+      </div>
+      <div class="size-label">Full size · 1600×2560</div>
+    </div>
+
+    <!-- THUMBNAIL VIEW -->
+    <div class="cover-wrap">
+      <div class="cover thumbnail">
+        <div class="cover-content">
+          <div class="title-the">The</div>
+          <div class="title-adhd">ADHD</div>
+          <div class="title-advantage">Advantage</div>
+          <div class="illustration-placeholder">
+            <svg class="brain-svg" viewBox="0 0 720 720" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="amberGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" style="stop-color:#D4A05E" />
+                  <stop offset="100%" style="stop-color:#A67024" />
+                </linearGradient>
+              </defs>
+              <g stroke="url(#amberGrad2)" fill="none" stroke-width="2.5" stroke-linecap="round">
+                <path d="M 180 280 Q 140 240 160 190 Q 170 140 230 130 Q 280 110 340 140 L 360 200 L 360 480 Q 340 540 280 550 Q 200 560 160 500 Q 130 440 150 380 Q 130 330 180 280 Z" opacity="0.85"/>
+                <path d="M 540 280 Q 580 240 560 190 Q 550 140 490 130 Q 440 110 380 140 L 360 200 L 360 480 Q 380 540 440 550 Q 520 560 560 500 Q 590 440 570 380 Q 590 330 540 280 Z" opacity="0.85"/>
+                <path d="M 220 200 Q 260 240 240 300 Q 280 340 260 400" opacity="0.6"/>
+                <path d="M 500 200 Q 460 240 480 300 Q 440 340 460 400" opacity="0.6"/>
+                <path d="M 360 200 L 360 480" stroke-width="1.5" opacity="0.4"/>
+              </g>
+            </svg>
+          </div>
+          <div class="subtitle">
+            AN ADULT'S 90-DAY PLAN TO<br>
+            REWIRE FOCUS, BEAT OVERWHELM,<br>
+            AND THRIVE WITH ADHD
+          </div>
+          <div class="author">RAYAN</div>
+          <div class="blurb">
+            "The book I wish someone had handed me<br>
+            the day I got diagnosed."
+            <span class="blurb-attribution">— PLACEHOLDER</span>
+          </div>
+          <div class="publisher-mark">R</div>
+        </div>
+      </div>
+      <div class="size-label">Amazon thumbnail · 150×240</div>
+    </div>
+  </div>
+
+  <div class="notes">
+    <h3>The New Palette (Psychology of Money inspired)</h3>
+    <div class="palette">
+      <div class="swatch" style="background:#F8F4EC;color:#000">#F8F4EC<br>cream bg</div>
+      <div class="swatch" style="background:#1A1A1A">#1A1A1A<br>text black</div>
+      <div class="swatch" style="background:#C88A2E;color:#000">#C88A2E<br>amber accent</div>
+      <div class="swatch" style="background:#555;color:#000">#555555<br>muted</div>
+    </div>
+    <p style="color: #a0a0a0; font-size: 13px; margin-top: 10px;">
+      Navy palette from v2 is retired. Cream + black + deep amber is the new discipline — more editorial, more literary.
+    </p>
+
+    <h3>Why This Works</h3>
+    <ul>
+      <li><strong>White/cream background</strong> is rare in the ADHD category (most books use colored backgrounds) — differentiates you from Barkley, Hallowell, Brown on the Amazon grid</li>
+      <li><strong>Playfair Display serif</strong> on the title signals "literary work" vs. "tech self-help" — credibility boost for a non-credentialed author</li>
+      <li><strong>"Advantage" in amber + italic</strong> acts like "Money" in Psychology of Money — single accent word makes the payoff pop</li>
+      <li><strong>Central brain metaphor</strong> does the visual storytelling that the subtitle alone can't — readers see "something about the brain" before they read a single word</li>
+      <li><strong>Neural pathways in gold</strong> = "rewiring focus" (the subtitle promise) — visual literally shows what the book delivers</li>
+      <li><strong>Italic "The" and italic "Advantage"</strong> mirror Psychology of Money's rhythm — creates editorial echo</li>
+      <li><strong>Blurb at bottom</strong> (placeholder) adds social proof — replace with a real ADHD-community endorsement once book is live</li>
+      <li><strong>Publisher mark (R)</strong> = small legitimacy signal — looks like a real imprint</li>
+    </ul>
+
+    <h3>What You'll Need to Build This in Canva Free</h3>
+    <ul>
+      <li><strong>Playfair Display (Bold + Regular + Italic)</strong> — all free in Canva</li>
+      <li><strong>Montserrat (Regular + Bold)</strong> — free in Canva</li>
+      <li><strong>Brain illustration</strong> — generate via Bing Image Creator (free DALL-E 3) with the new prompt below</li>
+      <li><strong>Blurb text</strong> — placeholder for now; real endorsement collected post-launch</li>
+    </ul>
+
+    <h3>New AI Prompt for the Brain Illustration (Free Bing DALL-E 3)</h3>
+    <pre style="background: #111; padding: 14px; border-radius: 6px; color: #ddd; font-size: 12px; white-space: pre-wrap; font-family: monospace; line-height: 1.5; border-left: 3px solid #C88A2E;">Minimalist line-art illustration of a human brain made of thin golden neural pathways and thread-like connections, delicate hand-drawn feel, isolated on clean cream white background #F8F4EC, warm amber and gold tones #C88A2E, intricate branching pathways forming a brain silhouette, small glowing nodes at pathway intersections, premium editorial book cover illustration style, negative space around subject, no text, no figures, centered composition, square aspect ratio, hand-illustrated feel, warm and human not sterile or clinical, inspired by medical textbook botanical illustrations</pre>
+
+    <h3>Compared to v2 (Navy Design)</h3>
+    <ul>
+      <li><strong>v2 said:</strong> "tech energy, modern, dark premium"</li>
+      <li><strong>v3 says:</strong> "literary authority, timeless, editorial, human"</li>
+      <li>v3 is closer to the author's actual positioning ("second ADHD book," lived-experience peer voice, Atomic Habits / Scattered Minds territory)</li>
+      <li>v3 is harder to screw up in Canva free — less gradient work, fewer layer effects, relies on typography + illustration not lighting effects</li>
+    </ul>
+  </div>
+</body>
+</html>

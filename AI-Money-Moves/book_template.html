@@ -1,0 +1,912 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Everyday AI for Beginners</title>
+<style>
+/* ── KDP 6x9 inch Print Setup ── */
+/* Uniform 0.875in gutter on all sides — safe for up to 700 pages */
+@page {
+  size: 6in 9in;
+  margin: 0.85in 0.875in 0.85in 0.875in;
+  /* Running header — book title centered at top of every body page */
+  @top-center {
+    content: "Everyday AI for Beginners";
+    font-family: 'Playfair Display', 'Georgia', serif;
+    font-size: 8pt;
+    font-style: italic;
+    color: #666666;
+    margin-bottom: 0.15in;
+  }
+  /* Page number bottom-center */
+  @bottom-center {
+    content: counter(page);
+    font-size: 8pt;
+    font-family: 'Source Sans 3', 'Helvetica Neue', sans-serif;
+    color: #888888;
+    margin-top: 0.15in;
+  }
+}
+
+/* Front-matter pages: no header, no page number */
+@page cover {
+  margin: 0.75in 0.875in 0.75in 0.875in;
+  @top-center { content: none; }
+  @bottom-center { content: none; }
+}
+
+@page copyright {
+  margin: 0.75in 0.875in 0.75in 0.875in;
+  @top-center { content: none; }
+  @bottom-center { content: none; }
+}
+
+@page chapter-opener {
+  /* Hide running header on chapter opener pages — clean look */
+  @top-center { content: none; }
+}
+
+/* ── Reset ── */
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ── Typography — matching reference: clean black serif ── */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Source+Sans+3:wght@300;400;600;700&family=Source+Serif+4:wght@300;400;600;700&family=JetBrains+Mono:wght@400&display=swap');
+
+:root {
+  --font-display: 'Playfair Display', 'Georgia', serif;
+  --font-body: 'Source Serif 4', 'Georgia', serif;
+  --font-sans: 'Source Sans 3', 'Helvetica Neue', sans-serif;
+  --font-mono: 'JetBrains Mono', 'Courier New', monospace;
+  --black: #000000;
+  --dark: #1a1a1a;
+  --body: #2d2d2d;
+  --gray: #666666;
+  --light-gray: #999999;
+  --border: #cccccc;
+  --bg-light: #f5f5f5;
+  --white: #ffffff;
+}
+
+body {
+  font-family: var(--font-body);
+  font-size: 9pt;
+  line-height: 1.5;
+  color: var(--body);
+  background: var(--white);
+}
+
+/* ── Page Types ── */
+
+/* Force page break before each section */
+.page {
+  page-break-before: always;
+  page-break-after: always;
+}
+
+.page:first-child {
+  page-break-before: avoid;
+}
+
+/* ══════════════════════════════════════
+   COVER PAGE — Front
+   ══════════════════════════════════════ */
+.cover-front {
+  page: cover;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 0.3in 0.2in;
+  min-height: 7.5in;
+}
+
+.cover-front .cover-top {
+  position: relative;
+  top: auto;
+  left: auto;
+  margin-bottom: 0.3in;
+}
+
+.cover-front .cover-title-block {
+  text-align: center;
+  margin: 0.8in 0 0.4in;
+}
+
+.cover-front .cover-title-line1 {
+  font-family: var(--font-display);
+  font-size: 14pt;
+  font-weight: 400;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--dark);
+  margin-bottom: 0.15in;
+}
+
+.cover-front .cover-title-main {
+  font-family: var(--font-display);
+  font-weight: 900;
+  color: var(--black);
+  line-height: 0.95;
+  margin-bottom: 0.2in;
+}
+
+.cover-front .cover-title-main .big-letter {
+  font-size: 72pt;
+  display: inline;
+}
+
+.cover-front .cover-title-main .small-word {
+  font-size: 36pt;
+  display: inline;
+  vertical-align: top;
+  line-height: 1;
+}
+
+.cover-front .cover-title-clean {
+  font-size: 48pt;
+  font-weight: 900;
+  letter-spacing: 0.04em;
+  line-height: 1.05;
+  text-align: center;
+}
+
+.cover-front .cover-subtitle {
+  font-family: var(--font-sans);
+  font-size: 9pt;
+  font-weight: 300;
+  color: var(--gray);
+  text-align: center;
+  max-width: 3.5in;
+  margin: 0 auto 0.3in;
+  line-height: 1.6;
+}
+
+.cover-front .cover-divider {
+  width: 1.5in;
+  height: 1px;
+  background: var(--black);
+  margin: 0.3in auto;
+}
+
+.cover-front .cover-author {
+  font-family: var(--font-sans);
+  font-size: 10pt;
+  font-weight: 400;
+  color: var(--dark);
+  text-align: center;
+  letter-spacing: 0.05em;
+}
+
+/* ══════════════════════════════════════
+   COPYRIGHT PAGE
+   ══════════════════════════════════════ */
+.copyright-page {
+  page: copyright;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 7.5in;
+  padding: 0.1in 0;
+}
+
+.copyright-page .copyright-top {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.copyright-page .copyright-book-mark {
+  font-family: var(--font-sans);
+  font-size: 7pt;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  color: var(--light-gray);
+  margin-bottom: 0.08in;
+}
+
+.copyright-page .copyright-rule {
+  width: 0.6in;
+  height: 1px;
+  background: var(--border);
+}
+
+.copyright-page .copyright-bottom {
+  border-top: 0.5px solid var(--border);
+  padding-top: 0.18in;
+}
+
+.copyright-page .copyright-symbol {
+  font-family: var(--font-display);
+  font-size: 18pt;
+  font-weight: 400;
+  color: var(--border);
+  line-height: 1;
+  margin-bottom: 0.14in;
+  display: block;
+}
+
+.copyright-page .copyright-main {
+  font-family: var(--font-sans);
+  font-size: 7.5pt;
+  font-weight: 600;
+  color: var(--dark);
+  line-height: 1.5;
+  margin-bottom: 0.12in;
+}
+
+.copyright-page .copyright-notice {
+  font-family: var(--font-sans);
+  font-size: 7pt;
+  color: var(--gray);
+  line-height: 1.7;
+  margin-bottom: 0.18in;
+  max-width: 3.8in;
+}
+
+.copyright-page .copyright-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.06in;
+  padding-top: 0.12in;
+  border-top: 0.5px solid var(--bg-light);
+}
+
+.copyright-page .copyright-meta-row {
+  display: flex;
+  gap: 0.15in;
+  align-items: baseline;
+}
+
+.copyright-page .copyright-meta-label {
+  font-family: var(--font-sans);
+  font-size: 6pt;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--light-gray);
+  width: 0.7in;
+  flex-shrink: 0;
+}
+
+.copyright-page .copyright-meta-value {
+  font-family: var(--font-sans);
+  font-size: 7pt;
+  color: var(--gray);
+  line-height: 1.5;
+}
+
+/* ══════════════════════════════════════
+   TABLE OF CONTENTS
+   ══════════════════════════════════════ */
+.toc-page {
+  padding-top: 0.2in;
+}
+
+.toc-page .toc-header {
+  font-family: var(--font-display);
+  font-size: 24pt;
+  font-weight: 900;
+  color: var(--black);
+  margin-bottom: 0.4in;
+  letter-spacing: -0.02em;
+}
+
+.toc-page .toc-section-label {
+  font-family: var(--font-sans);
+  font-size: 7pt;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: var(--light-gray);
+  margin-bottom: 0.15in;
+  margin-top: 0.25in;
+}
+
+.toc-entry {
+  display: flex;
+  align-items: baseline;
+  padding: 0.06in 0;
+  border-bottom: 0.5px solid var(--bg-light);
+}
+
+.toc-entry .toc-num {
+  font-family: var(--font-sans);
+  font-size: 8pt;
+  font-weight: 700;
+  color: var(--black);
+  width: 0.35in;
+  flex-shrink: 0;
+}
+
+.toc-entry .toc-title {
+  font-family: var(--font-body);
+  font-size: 9pt;
+  color: var(--dark);
+}
+
+.toc-entry .toc-dots {
+  flex: 1;
+  border-bottom: 1px dotted var(--border);
+  margin: 0 0.1in;
+  position: relative;
+  bottom: 0.03in;
+}
+
+.toc-entry .toc-pg {
+  font-family: var(--font-sans);
+  font-size: 8pt;
+  font-weight: 600;
+  color: var(--gray);
+  text-decoration: none;
+  flex-shrink: 0;
+  min-width: 0.25in;
+  text-align: right;
+}
+
+.toc-entry .toc-pg::after {
+  content: target-counter(attr(href url), page);
+}
+
+/* ══════════════════════════════════════
+   CHAPTER OPENER — Full page
+   ══════════════════════════════════════ */
+.chapter-opener {
+  page: chapter-opener;
+  padding-top: 0.5in;
+  display: flex;
+  flex-direction: column;
+}
+
+.chapter-opener .chapter-number {
+  font-family: var(--font-sans);
+  font-weight: 700;
+  color: var(--light-gray);
+  letter-spacing: 0.1em;
+  margin-bottom: 0.2in;
+}
+
+.chapter-opener .chapter-number .ch-label {
+  font-size: 8pt;
+  display: block;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+}
+
+.chapter-opener .chapter-number span:not(.ch-label) {
+  font-size: 28pt;
+  color: var(--black);
+  font-weight: 900;
+  display: block;
+  line-height: 1;
+  margin-top: 0.05in;
+}
+
+.chapter-opener .chapter-title {
+  font-family: var(--font-display);
+  font-size: 22pt;
+  font-weight: 700;
+  color: var(--black);
+  line-height: 1.2;
+  margin-bottom: 0.3in;
+  max-width: 4in;
+  letter-spacing: -0.005em;
+  /* Expose chapter titles in the PDF bookmark tree so weasyprint's
+     make_bookmark_tree() returns (title, page_index) pairs that the
+     DOCX builder uses to generate a TOC with real page numbers. */
+  bookmark-label: content();
+  bookmark-level: 1;
+}
+
+.chapter-opener .chapter-subtitle {
+  font-family: var(--font-sans);
+  font-size: 9pt;
+  font-weight: 300;
+  color: var(--gray);
+  line-height: 1.7;
+  max-width: 3.8in;
+}
+
+.chapter-opener .chapter-divider {
+  width: 1in;
+  height: 2px;
+  background: var(--black);
+  margin: 0.25in 0;
+}
+
+/* ══════════════════════════════════════
+   CONTENT PAGE — Two-column layout
+   ══════════════════════════════════════ */
+.content-page {
+  padding: 0;
+}
+
+.content-page .page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.25in;
+  padding-bottom: 0.08in;
+  border-bottom: 0.5px solid var(--border);
+}
+
+.content-page .page-header .header-section {
+  font-family: var(--font-sans);
+  font-size: 6.5pt;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--light-gray);
+}
+
+.content-page .page-header .header-page {
+  font-family: var(--font-sans);
+  font-size: 6.5pt;
+  color: var(--light-gray);
+}
+
+/* Single-column text */
+.two-col {
+  column-count: 1;
+}
+
+.two-col h2 {
+  font-family: var(--font-display);
+  font-size: 16pt;
+  font-weight: 700;
+  color: var(--black);
+  margin-bottom: 0.12in;
+  margin-top: 0.2in;
+  line-height: 1.2;
+}
+
+.two-col h2:first-child {
+  margin-top: 0;
+}
+
+.two-col h3 {
+  font-family: var(--font-sans);
+  font-size: 11pt;
+  font-weight: 700;
+  color: var(--dark);
+  margin-bottom: 0.08in;
+  margin-top: 0.15in;
+}
+
+.two-col p {
+  font-size: 10pt;
+  line-height: 1.6;
+  margin-bottom: 0.1in;
+  text-align: justify;
+  hyphens: auto;
+}
+
+.two-col p.first-para::first-letter {
+  font-family: var(--font-display);
+  font-size: 28pt;
+  font-weight: 900;
+  float: left;
+  line-height: 0.85;
+  margin-right: 0.06in;
+  margin-top: 0.03in;
+  color: var(--black);
+}
+
+/* Section label above content */
+.section-label {
+  font-family: var(--font-sans);
+  font-size: 7pt;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: var(--light-gray);
+  margin-bottom: 0.08in;
+}
+
+/* ── Lists ── */
+.two-col ul, .two-col ol {
+  margin: 0.08in 0 0.12in 0.2in;
+  padding: 0;
+}
+
+.two-col li {
+  font-size: 10pt;
+  line-height: 1.55;
+  margin-bottom: 0.05in;
+}
+
+.two-col ol li {
+  list-style-type: decimal;
+}
+
+/* ── Tables ── */
+.content-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0.1in 0;
+  font-size: 7.5pt;
+  break-inside: avoid;
+}
+
+.content-table th {
+  font-family: var(--font-sans);
+  font-weight: 700;
+  text-align: left;
+  padding: 0.06in 0.1in;
+  border-bottom: 1.5px solid var(--black);
+  font-size: 8pt;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--dark);
+}
+
+.content-table td {
+  padding: 0.05in 0.1in;
+  border-bottom: 0.5px solid var(--border);
+  font-size: 9pt;
+  color: var(--body);
+  vertical-align: top;
+}
+
+.content-table tr:last-child td {
+  border-bottom: 1px solid var(--dark);
+}
+
+/* ── Callout Boxes ── */
+.callout {
+  border: 1px solid var(--border);
+  padding: 0.12in;
+  margin: 0.1in 0;
+  break-inside: avoid;
+}
+
+.callout .callout-label {
+  font-family: var(--font-sans);
+  font-size: 7pt;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--dark);
+  margin-bottom: 0.06in;
+  padding-bottom: 0.04in;
+  border-bottom: 1px solid var(--border);
+}
+
+.callout p {
+  font-size: 8pt;
+  line-height: 1.5;
+  margin-bottom: 0.04in;
+}
+
+/* Quick Win box */
+.callout-quickwin {
+  border-left: 3px solid var(--black);
+}
+
+/* Pro Tip box */
+.callout-tip {
+  background: var(--bg-light);
+  border: none;
+}
+
+/* Code/Prompt block */
+.code-block {
+  font-family: var(--font-mono);
+  font-size: 7pt;
+  line-height: 1.5;
+  background: var(--bg-light);
+  padding: 0.1in;
+  margin: 0.08in 0;
+  break-inside: avoid;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+}
+
+.code-block .code-label {
+  font-family: var(--font-sans);
+  font-size: 6pt;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--gray);
+  margin-bottom: 0.04in;
+  display: block;
+}
+
+/* ── Image placeholder ── */
+.img-placeholder {
+  width: 100%;
+  height: 1.2in;
+  background: var(--bg-light);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0.1in 0;
+  break-inside: avoid;
+}
+
+.img-placeholder span {
+  font-family: var(--font-sans);
+  font-size: 7pt;
+  color: var(--light-gray);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+/* ══════════════════════════════════════
+   PULL QUOTE
+   ══════════════════════════════════════ */
+.pull-quote {
+  font-family: var(--font-display);
+  font-size: 14pt;
+  font-style: italic;
+  color: var(--dark);
+  line-height: 1.4;
+  text-align: center;
+  padding: 0.2in 0.3in;
+  margin: 0.15in 0;
+  border-top: 1px solid var(--black);
+  border-bottom: 1px solid var(--black);
+  break-inside: avoid;
+  /* single column layout */
+}
+
+/* ══════════════════════════════════════
+   CHECKLIST
+   ══════════════════════════════════════ */
+.checklist {
+  list-style: none;
+  margin: 0.06in 0;
+  padding: 0;
+}
+
+.checklist li {
+  font-size: 8pt;
+  line-height: 1.5;
+  padding: 0.03in 0 0.03in 0.2in;
+  position: relative;
+}
+
+.checklist li::before {
+  content: "\2610";
+  position: absolute;
+  left: 0;
+  font-size: 9pt;
+}
+
+/* ══════════════════════════════════════
+   SECTION DIVIDER
+   ══════════════════════════════════════ */
+.divider {
+  text-align: center;
+  margin: 0.15in 0;
+  color: var(--light-gray);
+  font-size: 8pt;
+  letter-spacing: 0.3em;
+  /* single column layout */
+}
+
+/* ══════════════════════════════════════
+   BACK COVER
+   ══════════════════════════════════════ */
+.cover-back {
+  padding: 0.6in;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.cover-back .back-blurb {
+  font-family: var(--font-body);
+  font-size: 10pt;
+  line-height: 1.7;
+  color: var(--dark);
+  margin-top: 0.5in;
+}
+
+.cover-back .back-features {
+  margin: 0.3in 0;
+}
+
+.cover-back .back-features li {
+  font-family: var(--font-sans);
+  font-size: 9pt;
+  color: var(--body);
+  padding: 0.05in 0;
+  list-style: none;
+  border-bottom: 0.5px solid var(--border);
+}
+
+.cover-back .back-features li::before {
+  content: "\2714";
+  margin-right: 0.08in;
+  font-weight: 700;
+}
+
+.cover-back .back-bottom {
+  border-top: 1px solid var(--dark);
+  padding-top: 0.15in;
+}
+
+.cover-back .back-bottom .contact-label {
+  font-family: var(--font-sans);
+  font-size: 7pt;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--light-gray);
+  margin-bottom: 0.08in;
+}
+
+.cover-back .back-bottom p {
+  font-family: var(--font-sans);
+  font-size: 8pt;
+  color: var(--gray);
+  line-height: 1.6;
+}
+
+/* ══════════════════════════════════════
+   PAGE FOOTER / PAGE NUMBERS
+   ══════════════════════════════════════ */
+.page-footer {
+  position: absolute;
+  bottom: 0.4in;
+  left: 0;
+  right: 0;
+  text-align: center;
+  font-family: var(--font-sans);
+  font-size: 7pt;
+  color: var(--light-gray);
+}
+
+/* ══════════════════════════════════════
+   UTILITY
+   ══════════════════════════════════════ */
+.full-width {
+  /* single column layout */
+}
+
+.mt-1 { margin-top: 0.1in; }
+.mt-2 { margin-top: 0.2in; }
+.mb-1 { margin-bottom: 0.1in; }
+.mb-2 { margin-bottom: 0.2in; }
+
+strong {
+  font-weight: 700;
+  color: var(--dark);
+}
+
+em {
+  font-style: italic;
+}
+
+/* ══════════════════════════════════════
+   FLOWING CHAPTER CONTENT
+   ══════════════════════════════════════ */
+.chapter-content {
+  /* No page-break-before here — the preceding .page opener already
+     has page-break-after: always, so adding another break here
+     would insert a blank page between opener and content. */
+}
+
+.chapter-content .two-col {
+  column-count: 1;
+}
+
+/* Print-specific */
+@media print {
+  body { margin: 0; }
+  .page {
+    page-break-before: always;
+    page-break-inside: avoid;
+  }
+  .page:first-child {
+    page-break-before: avoid;
+  }
+}
+</style>
+</head>
+<body>
+
+<!-- ═══════════ FRONT COVER ═══════════ -->
+<div class="page cover-front">
+  <div class="cover-top">
+    <div class="section-label">A Practical Guide for 2026</div>
+  </div>
+  <div class="cover-title-block">
+    <div class="cover-title-main cover-title-clean">
+      EVERYDAY AI<br>
+      FOR BEGINNERS
+    </div>
+    <div class="cover-divider"></div>
+    <div class="cover-subtitle">
+      A Practical Guide to Using AI Tools for Freelance Services,<br>
+      Digital Products, and Online Side Projects
+    </div>
+    <div class="cover-author">By Rayan T</div>
+  </div>
+</div>
+
+<!-- ═══════════ COPYRIGHT ═══════════ -->
+<div class="page copyright-page">
+
+  <!-- Top anchor — keeps page from feeling empty -->
+  <div class="copyright-top">
+    <div class="copyright-book-mark">Everyday AI for Beginners &mdash; Rayan T</div>
+    <div class="copyright-rule"></div>
+  </div>
+
+  <!-- Bottom block — traditional copyright placement -->
+  <div class="copyright-bottom">
+    <span class="copyright-symbol">&copy;</span>
+    <div class="copyright-main">Copyright &copy; 2026 Rayan T. All rights reserved.</div>
+    <div class="copyright-notice">
+      No part of this publication may be reproduced, distributed, or transmitted
+      in any form or by any means &mdash; including photocopying, recording, or other
+      electronic or mechanical methods &mdash; without the prior written permission
+      of the publisher, except in the case of brief quotations embodied in critical
+      reviews and certain other non-commercial uses permitted by copyright law.
+    </div>
+
+    <div class="copyright-meta">
+      <div class="copyright-meta-row">
+        <span class="copyright-meta-label">Publisher</span>
+        <span class="copyright-meta-value">Amazon Kindle Direct Publishing</span>
+      </div>
+      <div class="copyright-meta-row">
+        <span class="copyright-meta-label">Edition</span>
+        <span class="copyright-meta-value">First Edition &mdash; 2026</span>
+      </div>
+      <div class="copyright-meta-row">
+        <span class="copyright-meta-label">Printed</span>
+        <span class="copyright-meta-value">United States of America</span>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<!-- ═══════════ TABLE OF CONTENTS ═══════════ -->
+<div class="page toc-page">
+  <div class="toc-header">SUMMARY</div>
+
+  <div class="toc-section-label">Chapters</div>
+
+  {{TOC_ENTRIES}}
+</div>
+
+<!-- ═══════════ CHAPTER CONTENT ═══════════ -->
+{{CHAPTERS}}
+
+<!-- ═══════════ BACK COVER ═══════════ -->
+<div class="page cover-back">
+  <div>
+    <div class="section-label">About This Book</div>
+    <div class="back-blurb">
+      AI is creating the biggest wave of new income opportunities since the internet.
+      This book gives you the exact playbook to ride that wave &mdash; even if you have
+      zero technical skills. Inside, you will find 7 proven side hustles, real case studies,
+      copy-paste AI prompts, and a 30-day action plan to your first dollar.
+    </div>
+    <ul class="back-features">
+      <li>7 proven AI side hustles with step-by-step instructions</li>
+      <li>Real income projections and case studies</li>
+      <li>Copy-paste ChatGPT prompts for every hustle</li>
+      <li>Complete AI toolkit comparison guide</li>
+      <li>30-day action plan from zero to first client</li>
+      <li>FAQ section answering every beginner question</li>
+    </ul>
+  </div>
+  <div class="back-bottom">
+    <div class="contact-label">Get In Touch</div>
+    <p>contact@rayan.com</p>
+  </div>
+</div>
+
+</body>
+</html>
