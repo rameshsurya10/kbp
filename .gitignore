@@ -1,0 +1,61 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+venv/
+.venv/
+env/
+
+# Session / local memory (not project content)
+.remember/logs/
+.remember/tmp/
+.remember/*.tmp
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+
+# Generic temp / backup / log
+*.log
+*.tmp
+*.bak
+*.orig
+tmp/
+temp/
+
+# Downloaded / extracted toolchains (pandoc, fonts, etc.)
+# These exceed GitHub's 100MB file limit and should never be committed.
+# No trailing slash on pandoc-temp so symlinks to it are also ignored.
+pandoc-temp
+*-temp/
+pandoc-*/bin/
+*.tar.gz
+*.tgz
+
+# Root-level QA / preview screenshots
+# (real cover art lives inside book folders, not at repo root)
+/*-fixed.png
+/*-fresh.png
+/*-check.png
+/*-clean.png
+/pdf-page-*.png
+/book-cover-page.png
+/book-cover-fixed.png
+/copyright-toc.png
+/toc-pdf.png
+/page*-check.png
+
+# LaTeX byproducts (if any generator emits them)
+*.aux
+*.toc
+*.out
+*.synctex.gz

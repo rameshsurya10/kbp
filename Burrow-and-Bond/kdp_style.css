@@ -1,0 +1,79 @@
+@page {
+    size: 6in 9in;
+    margin: 0.75in;
+}
+
+body {
+    font-family: "Georgia", "Palatino Linotype", "Book Antiqua", "Times New Roman", serif;
+    font-size: 11pt;
+    line-height: 1.5;
+    text-align: justify;
+    color: #000000;
+}
+
+h1, h2, h3, h4 {
+    font-family: "Helvetica", "Arial", sans-serif;
+    color: #222222;
+    page-break-after: avoid;
+}
+
+h1 {
+    font-size: 24pt;
+    text-align: center;
+    margin-top: 2in;
+    margin-bottom: 1in;
+    page-break-before: always;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+h2 {
+    font-size: 16pt;
+    margin-top: 1.5em;
+    margin-bottom: 0.75em;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 0.25em;
+}
+
+h3 {
+    font-size: 14pt;
+    margin-top: 1.25em;
+    margin-bottom: 0.5em;
+}
+
+p {
+    margin-top: 0;
+    margin-bottom: 1em;
+    text-indent: 1.5em; /* Traditional book indent */
+}
+
+/* Remove indent for first paragraph after a heading */
+h1 + p, h2 + p, h3 + p, h4 + p {
+    text-indent: 0;
+}
+
+img {
+    max-width: 100%;
+    max-height: 4in; /* Ensure tall images don't overflow the page */
+    object-fit: contain;
+    height: auto;
+    display: block;
+    margin: 1.5em auto;
+}
+
+blockquote {
+    font-style: italic;
+    margin: 1.5em 2em;
+    padding-left: 1em;
+    border-left: 2px solid #666;
+    color: #444;
+}
+
+/* Lists styling */
+ul, ol {
+    margin-bottom: 1em;
+    padding-left: 2em;
+}
+li {
+    margin-bottom: 0.5em;
+}

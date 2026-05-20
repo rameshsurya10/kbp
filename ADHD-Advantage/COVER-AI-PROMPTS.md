@@ -176,3 +176,95 @@ High-speed photograph of a single luminous spark igniting, controlled plasma blo
 ---
 
 *Generate freely. Save your 3 best per motif. Bring them into Canva Free to overlay title and author text using the typography spec in `COVER-DESIGN-BRIEF.md`.*
+
+---
+
+# SECTION 5 — Alternative Motivational-Landscape Style (Overrides Brand Spec)
+
+**This section overrules the navy/teal/amber + abstract-only brand spec above.** Author chose to pursue a Pinterest-style motivational landscape cover with a human figure, warm sunset palette, and AI-baked title text. Trend research flagged this style as saturated — proceed with eyes open.
+
+**Palette shift:** Deep amber · burnt orange · rose-violet · warm gold · dark silhouette navy
+**Composition:** Lone figure in lower third · vast warm sky filling upper two-thirds · baked-in title text across upper band
+
+---
+
+## Text Bake-In Plan
+
+Ideogram and Midjourney can render legible text but only reliably for 5-10 words total. Long subtitles fail. Bake the title + a short hook line; layer the full subtitle and author name in Canva afterward.
+
+| Element | Bake into image? | Reason |
+|---------|------------------|--------|
+| `THE ADHD ADVANTAGE` (title) | ✅ Yes — large brush script | Hero element, AI-safe word count |
+| `YOUR BRAIN ISN'T BROKEN.` (hook) | ✅ Yes — small serif caps | 4 words, well within AI text limits |
+| Full subtitle (15 words) | ❌ No — Canva overlay | Too long for reliable AI bake-in |
+| `RAYAN` (author name) | ❌ No — Canva overlay | Cleaner typography control |
+
+If `YOUR BRAIN ISN'T BROKEN.` doesn't render cleanly after 4-6 generations, swap to the safer 3-word alternative `YOU AREN'T BROKEN.`
+
+---
+
+## Motif 5: Mountain Sunrise
+*Lone hiker silhouette + dramatic warm sunrise — matches the classic "Keep Going" Pinterest aesthetic.*
+
+### Variant 5A — Ideogram
+
+```
+Cinematic landscape photograph, vertical book cover composition, 2:3 portrait orientation, lone hiker silhouette standing on a rocky cliff edge in the lower-left third of the frame, gazing toward a vast warm sunrise over distant mountain ranges and a winding river valley below :: dramatic golden-hour sky in deep amber, burnt orange, and warm rose-violet, sun cresting behind layered mountain silhouettes, soft volumetric atmospheric haze, lens flare around the sun :: foreground rocky terrain in deep shadow, mid-ground river reflecting the warm sky in molten gold, layered silhouetted mountains receding into purple haze :: title text "THE ADHD ADVANTAGE" rendered in large bold white hand-painted brush-script typography, positioned across the upper third of the frame, slightly textured paint strokes, clean letterforms :: small caps subtitle text "YOUR BRAIN ISN'T BROKEN." in thin elegant serif, centered directly below the title, dark navy color, generous letter-spacing :: bottom 15% of frame is darkened solid color for author name placement later :: cinematic color grade, warm contrast, fine film grain, editorial book cover quality, inspirational not cheesy, single hiker only no other people, no extra text, no watermarks, no logos
+```
+
+*(Ideogram UI: Aspect Ratio **2:3** · Style: **Realistic** · Magic Prompt: **OFF** · Render Quality: **Quality**)*
+
+### Variant 5B — Midjourney v6 (paid)
+
+```
+lone hiker silhouette on rocky cliff edge, vertical book cover, lower-left third, gazing at warm sunrise over layered mountain ranges and reflective river valley, deep amber and burnt orange sky, rose-violet clouds, sun cresting behind peaks, atmospheric haze, lens flare, cinematic golden hour, dramatic moody color grade, fine film grain, editorial photography, James Clear book cover aesthetic, large bold white brush-script title text "THE ADHD ADVANTAGE" across upper third, small dark serif caps subtitle "YOUR BRAIN ISN'T BROKEN." centered beneath title, darkened bottom strip for author placement, no extra text, no watermarks --ar 2:3 --style raw --v 6.1 --stylize 250
+```
+
+---
+
+## Motif 6: Ocean Horizon Path
+*Lone figure walking a coastal path at golden hour — quieter, less Pinterest-cliché alternative to the mountain motif.*
+
+### Variant 6A — Ideogram
+
+```
+Cinematic landscape photograph, vertical book cover composition, 2:3 portrait orientation, lone figure walking away from camera along a narrow coastal path at golden hour, distant ocean horizon stretching wide, soft warm sun low above the water :: deep amber and rose-gold sky transitioning to muted teal at the upper edges, sun casting a long molten reflection across calm water, gentle atmospheric haze :: dune grass and weathered rocks in warm shadow in the foreground, figure positioned in lower-center third, walking toward the light :: title text "THE ADHD ADVANTAGE" in large bold white hand-painted brush-script typography across upper third of frame, clean letterforms with subtle paint texture :: small caps subtitle text "YOUR BRAIN ISN'T BROKEN." in thin dark serif centered directly below title, generous letter-spacing :: bottom 15% darkened solid for author name placement later :: cinematic color grade, warm shadows, fine film grain, editorial quality, contemplative not triumphant, single walking figure only no other people, no extra text, no watermarks, no logos
+```
+
+*(Ideogram UI: Aspect Ratio **2:3** · Style: **Realistic** · Magic Prompt: **OFF** · Render Quality: **Quality**)*
+
+### Variant 6B — Midjourney v6 (paid)
+
+```
+lone figure walking away from camera on narrow coastal path, vertical book cover, golden hour, lower-center third, distant ocean horizon, low warm sun above water, deep amber and rose-gold sky, muted teal upper edges, molten gold reflection across calm sea, dune grass and weathered rocks in warm shadow foreground, atmospheric haze, cinematic moody color grade, fine film grain, editorial photography, contemplative mood, large bold white brush-script title text "THE ADHD ADVANTAGE" upper third, small dark serif caps subtitle "YOUR BRAIN ISN'T BROKEN." centered below title, darkened bottom strip for author placement, no extra text, no watermarks --ar 2:3 --style raw --v 6.1 --stylize 250
+```
+
+---
+
+## Section 5 Generation Tips (Text Bake-In Specific)
+
+1. **If letters come out garbled** — regenerate 4-6 times before changing the prompt. Ideogram has high text variance; the 5th generation often nails what the first 4 mangle.
+2. **If text is too small** — append `"large bold display typography filling 30% of frame width"` near the title text instruction.
+3. **If text overlaps the figure** — append `"text positioned in clean sky area only, no overlap with hiker silhouette"`.
+4. **If the figure is missing** — Ideogram sometimes drops people when there is a lot of text. Move the figure description to the FRONT of the prompt and shorten the text instruction.
+5. **If "BROKEN" keeps misspelling** — swap to the 3-word safer hook `YOU AREN'T BROKEN.` and regenerate.
+6. **If the sky reads as too violet/purple** — replace `"rose-violet"` with `"warm coral"` and `"purple haze"` with `"smoky orange haze"`.
+7. **If the figure looks like a stock-photo male hiker** — add to the front: `"figure ambiguous gender, neutral clothing, no logos, no branded gear"`.
+
+---
+
+## Section 5 Final Checklist Before Picking a Winner
+
+- [ ] Vertical 2:3 portrait orientation
+- [ ] Title `THE ADHD ADVANTAGE` legible, no misspellings, all letters present
+- [ ] Subtitle `YOUR BRAIN ISN'T BROKEN.` (or `YOU AREN'T BROKEN.`) legible
+- [ ] No phantom or extra text anywhere in the frame
+- [ ] Single human figure only — no companions, no faces visible (silhouette only)
+- [ ] Bottom 15% darkened and clean for author name overlay in Canva
+- [ ] Warm sunset palette dominates — no unexpected greens or cool blues outside the spec
+- [ ] No watermarks, logos, or brand marks
+- [ ] Upscale to at least 1600×2560 before adding the full subtitle and `RAYAN` author line in Canva
+
+---
+
+*Trade-off acknowledged: this style departs from the originally locked navy/teal/amber abstract spec. Trend research in `TREND-BENCHMARK.md` flagged motivational-landscape covers as saturated for 2025-26 ADHD readers. Author elected to proceed regardless. Save 3 best generations per motif and A/B test against a Section 1-4 abstract cover via Amazon's first-month performance data before fully committing to the pivot.*

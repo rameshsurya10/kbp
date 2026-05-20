@@ -8,8 +8,6 @@
 /* ── KDP 6x9" Print Setup ──────────────────────────────── */
 @page {
   size: 6in 9in;
-  /* KDP margins: top 0.75", outside 0.625", bottom 0.75", inside (gutter) 0.875" */
-  margin: 0.75in 0.625in 0.75in 0.875in;
   @bottom-center {
     content: counter(page);
     font-size: 8pt;
@@ -17,6 +15,11 @@
     color: #888888;
   }
 }
+
+/* Mirrored margins for KDP paperback: gutter (binding edge) needs >=0.75" for 533-page books.
+   Recto (odd) has gutter on LEFT; verso (even) has gutter on RIGHT. */
+@page :right { margin: 0.75in 0.625in 0.75in 0.875in; }
+@page :left  { margin: 0.75in 0.875in 0.75in 0.625in; }
 
 /* No page numbers on cover / copyright / TOC front matter */
 @page cover-page    { margin: 0.75in 0.875in 0.75in 0.875in; @bottom-center { content: none; } }
