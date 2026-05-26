@@ -1,0 +1,193 @@
+/* ============================================================
+   Calm the Chaos — KDP paperback interior stylesheet
+   Trim: 7 x 10 in.  B&W interior.  ~170-184 pages.
+   Used by generate_book.py via pandoc --pdf-engine=weasyprint.
+   ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Outfit:wght@500;700;800&display=swap');
+
+@page {
+    size: 6in 9in;
+    /* Inner gutter requires at least 0.375, outside 0.25. 0.75in is very safe. */
+    margin: 0.75in 0.75in 0.7in 0.75in;
+    @bottom-center {
+        content: counter(page);
+        font-family: 'Inter', "Helvetica", "Arial", sans-serif;
+        font-size: 9pt;
+        color: #555555;
+    }
+}
+
+/* The title page and any page-break div suppress their own number. */
+@page :blank { @bottom-center { content: ""; } }
+
+body {
+    font-family: 'Inter', "Georgia", serif;
+    font-size: 10.5pt;
+    line-height: 1.55;
+    text-align: left;
+    color: #1a1a1a;
+    overflow-wrap: break-word;
+    word-wrap: break-word;
+}
+
+/* ---- Headings ------------------------------------------------ */
+
+h1, h2, h3, h4 {
+    font-family: 'Outfit', "Helvetica", "Arial", sans-serif;
+    color: #1D3557; /* Dark blue/ink from new palette */
+    page-break-after: avoid;
+}
+
+/* Chapter title — starts a new page, sits low, calm spacing. */
+h1 {
+    font-size: 23pt;
+    font-weight: 700;
+    text-align: center;
+    margin-top: 1.6in;
+    margin-bottom: 0.9in;
+    page-break-before: always;
+    line-height: 1.2;
+    letter-spacing: 0.5px;
+}
+
+/* Section heading. */
+h2 {
+    font-size: 15pt;
+    margin-top: 1.6em;
+    margin-bottom: 0.6em;
+    padding-bottom: 0.2em;
+    border-bottom: 1px solid #cccccc;
+    line-height: 1.25;
+}
+
+/* Subsection. */
+h3 {
+    font-size: 12.5pt;
+    margin-top: 1.2em;
+    margin-bottom: 0.4em;
+}
+
+h4 {
+    font-size: 11pt;
+    margin-top: 1em;
+    margin-bottom: 0.3em;
+}
+
+/* ---- Body text ---------------------------------------------- */
+
+p {
+    margin-top: 0;
+    margin-bottom: 0.7em;
+}
+
+/* First paragraph after a heading: no indent (book convention). */
+h1 + p, h2 + p, h3 + p, h4 + p {
+    text-indent: 0;
+}
+
+/* ---- Opening-hook blockquote -------------------------------- */
+/* The 3-line chapter hook is converted to a blockquote by the
+   build script. It reads as a set-apart, italic cold open. */
+
+blockquote {
+    font-family: "Georgia", serif;
+    font-style: italic;
+    font-size: 12pt;
+    color: #333333;
+    margin: 0 0 1.6em 0;
+    padding: 0.2em 0 0.6em 0;
+    border: none;
+    border-bottom: 1px solid #dddddd;
+    line-height: 1.5;
+}
+
+blockquote p { margin-bottom: 0.5em; }
+
+/* ---- Worksheet boxes (ASCII forms in fenced code) ----------- */
+/* The fillable worksheets are monospaced ASCII. Sized so the
+   widest worksheet (~58 chars) fits inside the 5.5in text block,
+   boxed so it reads as a form rather than a code listing. */
+
+pre {
+    font-family: "DejaVu Sans Mono", "Liberation Mono",
+                 "Courier New", monospace;
+    font-size: 7.5pt;
+    line-height: 1.5;
+    color: #000000;
+    background-color: #f0f8ff; /* Light blue/vibrant background for animative feel */
+    border: 1px solid #2A9D8F; /* Teal border */
+    border-radius: 6px;
+    padding: 0.15in 0.15in;
+    margin: 1.2em 0;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+    page-break-inside: avoid;
+}
+
+code {
+    font-family: "DejaVu Sans Mono", "Liberation Mono", monospace;
+    font-size: 9.5pt;
+}
+
+/* Inline code inside a pre should not be re-sized. */
+pre code { font-size: inherit; }
+
+/* ---- Lists -------------------------------------------------- */
+
+ul, ol {
+    margin-top: 0.2em;
+    margin-bottom: 0.8em;
+    padding-left: 1.6em;
+}
+
+li {
+    margin-bottom: 0.35em;
+    line-height: 1.5;
+}
+
+/* ---- Tables ------------------------------------------------- */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.2em 0;
+    table-layout: fixed;
+    font-size: 8.5pt;
+    page-break-inside: avoid;
+}
+
+th, td {
+    border: 1px solid #bbbbbb;
+    padding: 0.32em 0.4em;
+    text-align: left;
+    vertical-align: top;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+}
+
+th {
+    background-color: #efede8;
+    font-family: "Helvetica", "Arial", sans-serif;
+    font-size: 8pt;
+}
+
+/* ---- Rules & breaks ----------------------------------------- */
+
+hr {
+    border: none;
+    border-bottom: 1px solid #999999;
+    margin: 2em 0;
+}
+
+/* Explicit page break (build script converts \newpage to this). */
+.pagebreak {
+    page-break-after: always;
+    height: 0;
+    visibility: hidden;
+}
+
+/* ---- Emphasis ----------------------------------------------- */
+
+strong { font-weight: 700; }
+em { font-style: italic; }

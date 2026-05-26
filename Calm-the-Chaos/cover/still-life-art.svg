@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Calm the Chaos — front-cover focal illustration.
+  A sunlit kitchen still-life: ceramic mug with rising steam, folded linen napkin,
+  small potted plant resting on a wood counter. Diagonal morning light from upper-left.
+  No human figure (per UX research projection-friendliness recommendation).
+
+  Palette (cream/navy/teal direction):
+    - Primary line work: navy   #1D3557
+    - Accent / highlights: teal #2A9D8F
+    - Soft secondary: deep navy #15293F
+  Drawn as code so it stays sharp at any trim size and needs no raster asset.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 360" width="400" height="360">
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+
+    <!-- Soft diagonal light rays from upper-left, low opacity -->
+    <line x1="20"  y1="40"  x2="160" y2="220" stroke="#2A9D8F" stroke-width="2" opacity="0.35"/>
+    <line x1="50"  y1="20"  x2="200" y2="200" stroke="#2A9D8F" stroke-width="2" opacity="0.30"/>
+    <line x1="90"  y1="20"  x2="240" y2="180" stroke="#2A9D8F" stroke-width="2" opacity="0.25"/>
+
+    <!-- Counter / surface line (the still-life sits on this) -->
+    <line x1="20"  y1="295" x2="380" y2="295" stroke="#1D3557" stroke-width="6"/>
+    <line x1="32"  y1="307" x2="368" y2="307" stroke="#1D3557" stroke-width="3" opacity="0.7"/>
+
+    <!-- ============================================================
+         MUG — left of center
+         Body is a slightly tapered cup; handle curves to the right.
+         ============================================================ -->
+    <!-- Steam — three rising wisps -->
+    <path d="M 132 168 Q 128 152 134 138 Q 140 124 132 110"
+          stroke="#2A9D8F" stroke-width="2.5" opacity="0.85"/>
+    <path d="M 148 168 Q 152 152 146 138 Q 140 124 148 110"
+          stroke="#2A9D8F" stroke-width="2.5" opacity="0.85"/>
+    <path d="M 164 168 Q 168 152 162 138 Q 156 124 164 114"
+          stroke="#2A9D8F" stroke-width="2.5" opacity="0.65"/>
+
+    <!-- Mug body (tapered rectangle) -->
+    <path d="M 108 175 L 188 175 L 184 290 L 112 290 Z"
+          stroke="#1D3557" stroke-width="6"/>
+    <!-- Mug rim band (interior darker line) -->
+    <line x1="111" y1="184" x2="185" y2="184" stroke="#1D3557" stroke-width="3"/>
+    <!-- Coffee surface ellipse -->
+    <ellipse cx="148" cy="184" rx="37" ry="6"
+             fill="#15293F" stroke="#15293F" stroke-width="1"/>
+
+    <!-- Mug handle -->
+    <path d="M 188 205 C 222 205 222 250 188 250"
+          stroke="#1D3557" stroke-width="6"/>
+
+    <!-- ============================================================
+         LINEN NAPKIN — folded, behind and slightly right of mug
+         ============================================================ -->
+    <!-- Napkin outer outline (folded rectangle, slightly skewed) -->
+    <path d="M 195 268 L 295 268 L 290 292 L 200 292 Z"
+          stroke="#1D3557" stroke-width="4"/>
+    <!-- Fold line across the middle -->
+    <line x1="200" y1="280" x2="291" y2="280" stroke="#1D3557" stroke-width="2.5"/>
+    <!-- Subtle teal weave detail -->
+    <line x1="212" y1="274" x2="220" y2="274" stroke="#2A9D8F" stroke-width="2"/>
+    <line x1="230" y1="274" x2="238" y2="274" stroke="#2A9D8F" stroke-width="2"/>
+    <line x1="248" y1="274" x2="256" y2="274" stroke="#2A9D8F" stroke-width="2"/>
+
+    <!-- ============================================================
+         SMALL POTTED PLANT — right side, slightly behind napkin level
+         ============================================================ -->
+    <!-- Pot (trapezoid) -->
+    <path d="M 300 250 L 350 250 L 344 290 L 306 290 Z"
+          stroke="#1D3557" stroke-width="5"/>
+    <!-- Pot rim band -->
+    <line x1="296" y1="256" x2="354" y2="256" stroke="#1D3557" stroke-width="5"/>
+    <!-- Three simple leaves rising from pot -->
+    <!-- Center leaf, taller -->
+    <path d="M 325 250 C 318 218 318 188 325 168 C 332 188 332 218 325 250 Z"
+          stroke="#1D3557" stroke-width="4"/>
+    <!-- Left leaf, angled -->
+    <path d="M 325 250 C 305 230 297 200 300 180 C 318 192 327 220 325 250 Z"
+          stroke="#1D3557" stroke-width="4"/>
+    <!-- Right leaf, angled -->
+    <path d="M 325 250 C 345 230 353 200 350 180 C 332 192 323 220 325 250 Z"
+          stroke="#1D3557" stroke-width="4"/>
+    <!-- One teal accent line on the center leaf (suggests veining) -->
+    <line x1="325" y1="240" x2="325" y2="178" stroke="#2A9D8F" stroke-width="1.5" opacity="0.7"/>
+
+  </g>
+</svg>
