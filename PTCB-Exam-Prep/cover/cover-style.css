@@ -1,0 +1,35 @@
+/*
+ * PTCB Exam Prep 2026-2027 — Cover Wrap Stylesheet (v3)
+ *
+ * Simplified: single full-wrap GPT image used as full-bleed background.
+ * The previous version composed back-paper + spine + front-paper via CSS
+ * grid; this version trusts the GPT image to lay out the full wrap.
+ *
+ * Trim:        8.5 × 11 paperback
+ * Spine:       0.6795 in (302 pp × 0.00225 in/page white-paper B&W)
+ * Wrap total:  17.9295 × 11.25 in (incl. 0.125 in bleed each edge)
+ */
+
+@page {
+    size: 17.9295in 11.25in;
+    margin: 0;
+    background: #1F4E5F;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body.wrap {
+    width: 17.9295in;
+    height: 11.25in;
+    background: #1F4E5F;
+}
+
+.wrap-image {
+    width: 17.9295in;
+    height: 11.25in;
+    background-image: url("wrap-full.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;     /* fills full wrap, crops minimally if needed */
+    background-color: #1F4E5F;
+}

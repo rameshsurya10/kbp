@@ -1,0 +1,1324 @@
+- generic [ref=e2]:
+  - navigation "Shortcuts menu" [ref=e3]:
+    - heading "Skip to" [level=2] [ref=e4]
+    - list "Skip to" [ref=e5]:
+      - listitem [ref=e6]:
+        - link "main content" [ref=e7] [cursor=pointer]:
+          - /url: "#skippedLink"
+          - text: Main content
+    - separator [ref=e8]
+    - heading "Keyboard shortcuts" [level=2] [ref=e9]
+    - list "Keyboard shortcuts" [ref=e10]:
+      - listitem [ref=e11]:
+        - link "Search, alt, forward slash" [ref=e12] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - generic [ref=e13]:
+            - generic [ref=e14]: Search
+            - generic [ref=e15]:
+              - generic [ref=e16]: alt
+              - generic [ref=e17]: +
+              - generic [ref=e18]: /
+      - listitem [ref=e19]:
+        - link "Cart, shift, alt, c" [ref=e20] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - generic [ref=e21]:
+            - generic [ref=e22]: Cart
+            - generic [ref=e23]:
+              - generic [ref=e24]: shift
+              - generic [ref=e25]: +
+              - generic [ref=e26]: alt
+              - generic [ref=e27]: +
+              - generic [ref=e28]: C
+      - listitem [ref=e29]:
+        - link "Home, shift, alt, h" [ref=e30] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - generic [ref=e31]:
+            - generic [ref=e32]: Home
+            - generic [ref=e33]:
+              - generic [ref=e34]: shift
+              - generic [ref=e35]: +
+              - generic [ref=e36]: alt
+              - generic [ref=e37]: +
+              - generic [ref=e38]: H
+      - listitem [ref=e39]:
+        - link "Your orders, shift, alt, o" [ref=e40] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - generic [ref=e41]:
+            - generic [ref=e42]: Orders
+            - generic [ref=e43]:
+              - generic [ref=e44]: shift
+              - generic [ref=e45]: +
+              - generic [ref=e46]: alt
+              - generic [ref=e47]: +
+              - generic [ref=e48]: O
+      - listitem [ref=e49]:
+        - button "Show/hide shortcuts, shift, alt, z" [ref=e50] [cursor=pointer]:
+          - generic [ref=e51]:
+            - generic [ref=e52]: Show/Hide shortcuts
+            - generic [ref=e53]:
+              - generic [ref=e54]: shift
+              - generic [ref=e55]: +
+              - generic [ref=e56]: alt
+              - generic [ref=e57]: +
+              - generic [ref=e58]: Z
+    - generic [ref=e64]: To move between items, use your keyboard's up or down arrows.
+  - banner [ref=e65]:
+    - navigation "Primary" [ref=e66]:
+      - generic [ref=e67]:
+        - generic [ref=e68]:
+          - link "Amazon" [ref=e70] [cursor=pointer]:
+            - /url: /ref=nav_logo
+          - button "Deliver to India" [ref=e73] [cursor=pointer]:
+            - generic [ref=e75]:
+              - generic [ref=e76]: Deliver to
+              - generic [ref=e77]: India
+        - search [ref=e80]:
+          - generic [ref=e83]:
+            - generic [ref=e85]: Books
+            - combobox "Select the department you want to search in" [ref=e87] [cursor=pointer]:
+              - option "All Departments"
+              - option "Arts & Crafts"
+              - option "Automotive"
+              - option "Baby"
+              - option "Beauty & Personal Care"
+              - option "Books" [selected]
+              - option "Boys' Fashion"
+              - option "Computers"
+              - option "Deals"
+              - option "Digital Music"
+              - option "Electronics"
+              - option "Girls' Fashion"
+              - option "Health & Household"
+              - option "Home & Kitchen"
+              - option "Industrial & Scientific"
+              - option "Kindle Store"
+              - option "Luggage"
+              - option "Men's Fashion"
+              - option "Movies & TV"
+              - option "Music, CDs & Vinyl"
+              - option "Pet Supplies"
+              - option "Prime Video"
+              - option "Software"
+              - option "Sports & Outdoors"
+              - option "Tools & Home Improvement"
+              - option "Toys & Games"
+              - option "Video Games"
+              - option "Women's Fashion"
+          - searchbox "Search Amazon" [ref=e90]
+          - generic "Go" [ref=e93] [cursor=pointer]:
+            - button "Go" [ref=e94]
+        - generic [ref=e96]:
+          - generic [ref=e97]:
+            - link "Choose a language for shopping in Amazon United States. The current selection is English (EN)." [ref=e98] [cursor=pointer]:
+              - /url: /customer-preferences/edit?ie=UTF8&preferencesReturnUrl=%2F&ref_=topnav_lang_ais
+              - generic [ref=e101]:
+                - img "United States" [ref=e102]
+                - generic [ref=e103]: EN
+            - button "Expand to Change Language or Country" [ref=e104] [cursor=pointer]
+          - generic [ref=e105]:
+            - link "Hello, sign in Account & Lists" [ref=e106] [cursor=pointer]:
+              - /url: https://www.amazon.com/ap/signin?openid.return_to=https%3A%2F%2Fwww.amazon.com%2Fgp%2Fbestsellers%2Fbooks%2F227627%3Fref_%3Dnav_ya_signin&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=usflex&openid.mode=checkid_setup&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0
+              - generic [ref=e108]: Hello, sign in
+              - generic [ref=e109]: Account & Lists
+            - button "Expand Account and Lists" [ref=e110] [cursor=pointer]
+          - link "Returns & Orders" [ref=e111] [cursor=pointer]:
+            - /url: /gp/css/order-history?ref_=nav_orders_first
+            - generic [ref=e112]: Returns
+            - generic [ref=e113]: "& Orders"
+          - link "0 items in cart" [ref=e114] [cursor=pointer]:
+            - /url: /gp/cart/view.html?ref_=nav_cart
+            - generic [ref=e116]: "0"
+      - alertdialog "International Shopping Transition Alert" [ref=e118]:
+        - generic [ref=e119]:
+          - generic [ref=e123]:
+            - text: We're showing you items that ship to
+            - strong [ref=e124]: India
+            - text: . To see items that ship to a different country, change your delivery address.
+          - generic [ref=e125]:
+            - generic [ref=e127] [cursor=pointer]:
+              - button "Submit" [ref=e128]
+              - generic [ref=e129]: Dismiss
+            - generic [ref=e131] [cursor=pointer]:
+              - button "Submit" [ref=e132]
+              - generic [ref=e133]: Change Address
+      - generic [ref=e137]:
+        - link "Sign in" [ref=e138] [cursor=pointer]:
+          - /url: https://www.amazon.com/ap/signin?openid.return_to=https%3A%2F%2Fwww.amazon.com%2Fgp%2Fbestsellers%2Fbooks%2F227627%3Fref_%3Dnav_custrec_signin&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=usflex&openid.mode=checkid_setup&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0
+          - generic [ref=e139]: Sign in
+        - generic [ref=e140]:
+          - text: New customer?
+          - link "New to Amazon? Start here to create an account" [ref=e141] [cursor=pointer]:
+            - /url: https://www.amazon.com/ap/register?openid.return_to=https%3A%2F%2Fwww.amazon.com%2Fgp%2Fbestsellers%2Fbooks%2F227627%2F%3Fie%3DUTF8%26ref_%3Dnav_custrec_newcust&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=usflex&openid.mode=checkid_setup&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0
+            - text: Start here.
+      - generic [ref=e146]:
+        - button "Open All Categories Menu" [ref=e148] [cursor=pointer]:
+          - generic [ref=e150]: All
+        - list [ref=e154]:
+          - listitem [ref=e155]:
+            - link "Today's Deals" [ref=e157] [cursor=pointer]:
+              - /url: /gp/goldbox?ref_=nav_cs_gb
+          - listitem [ref=e158]:
+            - link "Gift Cards" [ref=e160] [cursor=pointer]:
+              - /url: /gift-cards/b/?ie=UTF8&node=2238192011&ref_=nav_cs_gc
+          - listitem [ref=e161]:
+            - link "Sell" [ref=e163] [cursor=pointer]:
+              - /url: /b/?_encoding=UTF8&ld=AZUSSOA-sell&node=12766669011&ref_=nav_cs_sell
+          - listitem [ref=e164]:
+            - link "Registry" [ref=e166] [cursor=pointer]:
+              - /url: /gp/browse.html?node=16115931011&ref_=nav_cs_registry
+          - listitem [ref=e167]:
+            - link "Prime Video" [ref=e169] [cursor=pointer]:
+              - /url: /Amazon-Video/b/?ie=UTF8&node=2858778011&ref_=nav_cs_prime_video
+          - listitem [ref=e170]:
+            - link "Customer Service" [ref=e172] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?nodeId=508510&ref_=nav_cs_customerservice
+          - link "Click to call our Disability Customer Support line, or reach us directly at 1-888-283-1678" [ref=e173] [cursor=pointer]:
+            - /url: /gp/help/customer/accessibility
+            - text: Disability Customer Support
+      - navigation [ref=e179]:
+        - generic [ref=e180]:
+          - link "Books" [ref=e181] [cursor=pointer]:
+            - /url: /amz-books/store?ref=books_dsk_sn_books-logo-1b731
+            - img "Books" [ref=e182]
+          - link "Shop Books" [ref=e185] [cursor=pointer]:
+            - /url: /amz-books/store?ref=books_dsk_sn_USF_sb
+          - button "Categories" [ref=e187] [cursor=pointer]: Categories
+          - button "New & Trending" [ref=e190] [cursor=pointer]: New & Trending
+          - button "Deals" [ref=e193] [cursor=pointer]: Deals
+          - button "More" [ref=e196] [cursor=pointer]: More
+          - button "Your Books" [ref=e200] [cursor=pointer]: Your Books
+        - link "Shop early book deals" [ref=e204] [cursor=pointer]:
+          - /url: /amz-books/book-deals?ref=snh_sebd_pdlu_sbn_d_books_dsk_sn_banner
+      - dialog [ref=e205]
+  - generic [ref=e207]:
+    - generic [ref=e211]:
+      - heading "Amazon Best Sellers" [level=1] [ref=e212]
+      - paragraph [ref=e213]:
+        - generic [ref=e214]: Our most popular products based on sales. Updated frequently.
+    - generic [ref=e215]:
+      - group "Navigation Tree" [ref=e218]:
+        - list [ref=e219]:
+          - listitem [ref=e220]:
+            - generic [ref=e221]:
+              - text: ‹
+              - link "Any Department" [ref=e222] [cursor=pointer]:
+                - /url: /Best-Sellers/zgbs/ref=zg_bs_unv_books_0_227627_5
+          - listitem [ref=e223]:
+            - list [ref=e225]:
+              - listitem [ref=e226]:
+                - generic [ref=e227]:
+                  - text: ‹
+                  - link "Books" [ref=e228] [cursor=pointer]:
+                    - /url: /best-sellers-books-Amazon/zgbs/books/ref=zg_bs_unv_books_1_227627_4
+              - listitem [ref=e229]:
+                - list [ref=e231]:
+                  - listitem [ref=e232]:
+                    - generic [ref=e233]:
+                      - text: ‹
+                      - link "Medical Books" [ref=e234] [cursor=pointer]:
+                        - /url: /Best-Sellers-Books-Medical-Books/zgbs/books/173514/ref=zg_bs_unv_books_2_227627_3
+                  - listitem [ref=e235]:
+                    - list [ref=e237]:
+                      - listitem [ref=e238]:
+                        - link "Medicine" [ref=e240] [cursor=pointer]:
+                          - /url: /Best-Sellers-Books-Medicine/zgbs/books/265542/ref=zg_bs_unv_books_3_227627_2
+                      - listitem [ref=e241]:
+                        - list [ref=e243]:
+                          - listitem [ref=e244]:
+                            - link "Computer Applications" [ref=e246] [cursor=pointer]:
+                              - /url: /Best-Sellers-Books-Medical-Computer-Applications/zgbs/books/16311231/ref=zg_bs_nav_books_3_227627
+                          - listitem [ref=e247]:
+                            - link "Diagnosis" [ref=e249] [cursor=pointer]:
+                              - /url: /Best-Sellers-Books-Medical-Diagnosis/zgbs/books/14249/ref=zg_bs_nav_books_3_227627
+                          - listitem [ref=e250]:
+                            - link "Doctor-Patient Relations" [ref=e252] [cursor=pointer]:
+                              - /url: /Best-Sellers-Books-Doctor-Patient-Relations/zgbs/books/227666/ref=zg_bs_nav_books_3_227627
+                          - listitem [ref=e253]:
+                            - link "Euthanasia" [ref=e255] [cursor=pointer]:
+                              - /url: /Best-Sellers-Books-Euthanasia/zgbs/books/16311241/ref=zg_bs_nav_books_3_227627
+                          - listitem [ref=e256]:
+                            - link "Home Care" [ref=e258] [cursor=pointer]:
+                              - /url: /Best-Sellers-Books-Medical-Home-Care/zgbs/books/14257/ref=zg_bs_nav_books_3_227627
+                          - listitem [ref=e259]:
+                            - link "Hospice Care" [ref=e261] [cursor=pointer]:
+                              - /url: /Best-Sellers-Books-Hospice-Care/zgbs/books/14258/ref=zg_bs_nav_books_3_227627
+                          - listitem [ref=e262]:
+                            - link "Internal Medicine" [ref=e264] [cursor=pointer]:
+                              - /url: /Best-Sellers-Books-Internal-Medicine/zgbs/books/227203/ref=zg_bs_nav_books_3_227627
+                          - listitem [ref=e265]:
+                            - link "Lasers in Medicine" [ref=e267] [cursor=pointer]:
+                              - /url: /Best-Sellers-Books-Lasers-in-Medicine/zgbs/books/14187/ref=zg_bs_nav_books_3_227627
+                          - listitem [ref=e268]:
+                            - link "Medical Ethics" [ref=e270] [cursor=pointer]:
+                              - /url: /Best-Sellers-Books-Medical-Ethics/zgbs/books/227668/ref=zg_bs_nav_books_3_227627
+                          - listitem [ref=e271]:
+                            - link "Medical Procedure" [ref=e273] [cursor=pointer]:
+                              - /url: /Best-Sellers-Books-Medical-Procedure/zgbs/books/14262/ref=zg_bs_nav_books_3_227627
+                          - listitem [ref=e274]:
+                            - link "Midwifery" [ref=e276] [cursor=pointer]:
+                              - /url: /Best-Sellers-Books-Midwifery/zgbs/books/16244601/ref=zg_bs_nav_books_3_227627
+                          - listitem [ref=e277]:
+                            - link "Preventive Medicine" [ref=e279] [cursor=pointer]:
+                              - /url: /Best-Sellers-Books-Preventive-Medicine/zgbs/books/3559287011/ref=zg_bs_nav_books_3_227627
+                          - listitem [ref=e280]:
+                            - link "Prosthesis" [ref=e282] [cursor=pointer]:
+                              - /url: /Best-Sellers-Books-Prosthesis-in-Medicine/zgbs/books/14269/ref=zg_bs_nav_books_3_227627
+                          - listitem [ref=e283]:
+                            - link "Reference" [ref=e285] [cursor=pointer]:
+                              - /url: /Best-Sellers-Books-Medical-Reference/zgbs/books/227670/ref=zg_bs_nav_books_3_227627
+                          - listitem [ref=e286]:
+                            - link "Sports Medicine" [ref=e288] [cursor=pointer]:
+                              - /url: /Best-Sellers-Books-Sports-Medicine/zgbs/books/14411/ref=zg_bs_nav_books_3_227627
+                          - listitem [ref=e289]:
+                            - link "Surgery" [ref=e291] [cursor=pointer]:
+                              - /url: /Best-Sellers-Books-Surgery/zgbs/books/227199/ref=zg_bs_nav_books_3_227627
+                          - listitem [ref=e292]:
+                            - generic [ref=e294]:
+                              - text: Test Preparation & Review
+                              - generic [ref=e295]: (Current)
+                          - listitem [ref=e296]:
+                            - link "Transportation" [ref=e298] [cursor=pointer]:
+                              - /url: /Best-Sellers-Books-Transportation-in-Medicine/zgbs/books/14437/ref=zg_bs_nav_books_3_227627
+      - generic [ref=e301]:
+        - heading "Best Sellers in Medical Test Preparation & Review" [level=1] [ref=e303]
+        - generic [ref=e304]:
+          - list [ref=e306]:
+            - listitem [ref=e307]:
+              - generic [ref=e311]:
+                - generic [ref=e312]: "#1"
+                - generic [ref=e316] [cursor=pointer]:
+                  - link [ref=e317]:
+                    - /url: /Complete-7-Book-Subject-2026-2027-Practice/dp/1506297544/ref=zg_bs_g_227627_d_sccl_1/130-9397882-2019968?psc=1
+                    - img [ref=e319]
+                  - generic [ref=e321]:
+                    - link "MCAT Complete 7-Book Subject Review 2026-2027, Set Includes Books, Online Prep, 3 Practice Tests (Kaplan Test Prep)" [ref=e322]:
+                      - /url: /Complete-7-Book-Subject-2026-2027-Practice/dp/1506297544/ref=zg_bs_g_227627_d_sccl_1/130-9397882-2019968?psc=1
+                      - generic [ref=e324]: MCAT Complete 7-Book Subject Review 2026-2027, Set Includes Books, Online Prep, 3 Practice Tests (Kaplan Test Prep)
+                    - link "Kaplan Test Prep" [ref=e326]:
+                      - /url: /Kaplan-Test-Prep/e/B0BGQSPYN9/ref=zg_bs_g_227627_d_sccl_1_bl/130-9397882-2019968
+                      - generic [ref=e327]: Kaplan Test Prep
+                    - link "4.7 out of 5 stars, 469 ratings" [ref=e330]:
+                      - /url: /product-reviews/1506297544/ref=zg_bs_g_227627_d_sccl_1_cr/130-9397882-2019968
+                      - generic [ref=e332]: 4.7 out of 5 stars
+                      - text: "469"
+                    - generic [ref=e333]: Paperback
+                    - link "INR 19,072.66" [ref=e337]:
+                      - /url: /Complete-7-Book-Subject-2026-2027-Practice/dp/1506297544/ref=zg_bs_g_227627_d_sccl_1/130-9397882-2019968?psc=1
+                      - generic [ref=e339]: INR 19,072.66
+                - button "Watch the video" [ref=e341] [cursor=pointer]:
+                  - img "Watch the video" [ref=e343]
+            - listitem [ref=e349]:
+              - generic [ref=e353]:
+                - generic [ref=e354]: "#2"
+                - generic [ref=e356] [cursor=pointer]:
+                  - generic [ref=e358]:
+                    - link [ref=e359]:
+                      - /url: /Saunders-Comprehensive-Review-NCLEX-RN%C2%AE-Examination/dp/0323795307/ref=zg_bs_g_227627_d_sccl_2/130-9397882-2019968?psc=1
+                      - img [ref=e361]
+                    - generic [ref=e363]:
+                      - link "Saunders Comprehensive Review for the NCLEX-RN® Examination" [ref=e364]:
+                        - /url: /Saunders-Comprehensive-Review-NCLEX-RN%C2%AE-Examination/dp/0323795307/ref=zg_bs_g_227627_d_sccl_2/130-9397882-2019968?psc=1
+                        - generic [ref=e366]: Saunders Comprehensive Review for the NCLEX-RN® Examination
+                      - link "Linda Anne Silvestri PhD RN ANEF FAAN" [ref=e368]:
+                        - /url: /Linda-Anne-Silvestri-PhD-RN-ANEF-FAAN/e/B0GZYXRLXS/ref=zg_bs_g_227627_d_sccl_2_bl/130-9397882-2019968
+                        - generic [ref=e369]: Linda Anne Silvestri PhD RN ANEF FAAN
+                      - link "4.7 out of 5 stars, 4,570 ratings" [ref=e372]:
+                        - /url: /product-reviews/0323795307/ref=zg_bs_g_227627_d_sccl_2_cr/130-9397882-2019968
+                        - generic [ref=e374]: 4.7 out of 5 stars
+                        - text: 4,570
+                      - generic [ref=e375]: Paperback
+                      - link "INR 5,889.30" [ref=e379]:
+                        - /url: /Saunders-Comprehensive-Review-NCLEX-RN%C2%AE-Examination/dp/0323795307/ref=zg_bs_g_227627_d_sccl_2/130-9397882-2019968?psc=1
+                        - generic [ref=e381]: INR 5,889.30
+                  - generic [ref=e382]: 4 formats available
+            - listitem [ref=e383]:
+              - generic [ref=e387]:
+                - generic [ref=e388]: "#3"
+                - generic [ref=e392] [cursor=pointer]:
+                  - link [ref=e393]:
+                    - /url: /Emergency-Medical-Technician-Course-Practice/dp/0738612871/ref=zg_bs_g_227627_d_sccl_3/130-9397882-2019968?psc=1
+                    - img [ref=e395]
+                  - generic [ref=e397]:
+                    - 'link "EMT (Emergency Medical Technician) Crash Course with Online Practice Test, 3rd Edition: Get a Passing Score in Less Time (EMT Test Preparation)" [ref=e398]':
+                      - /url: /Emergency-Medical-Technician-Course-Practice/dp/0738612871/ref=zg_bs_g_227627_d_sccl_3/130-9397882-2019968?psc=1
+                      - generic [ref=e400]: "EMT (Emergency Medical Technician) Crash Course with Online Practice Test, 3rd Edition: Get a Passing Score in Less Time (EMT Test Preparation)"
+                    - link "Christopher Coughlin Ph.D." [ref=e402]:
+                      - /url: /Christopher-Coughlin-Ph-D/e/B0H16LWQBD/ref=zg_bs_g_227627_d_sccl_3_bl/130-9397882-2019968
+                      - generic [ref=e403]: Christopher Coughlin Ph.D.
+                    - link "4.8 out of 5 stars, 483 ratings" [ref=e406]:
+                      - /url: /product-reviews/0738612871/ref=zg_bs_g_227627_d_sccl_3_cr/130-9397882-2019968
+                      - generic [ref=e408]: 4.8 out of 5 stars
+                      - text: "483"
+                    - generic [ref=e409]: Paperback
+                    - link "INR 1,949.09" [ref=e413]:
+                      - /url: /Emergency-Medical-Technician-Course-Practice/dp/0738612871/ref=zg_bs_g_227627_d_sccl_3/130-9397882-2019968?psc=1
+                      - generic [ref=e415]: INR 1,949.09
+            - listitem [ref=e416]:
+              - generic [ref=e420]:
+                - generic [ref=e421]: "#4"
+                - generic [ref=e423] [cursor=pointer]:
+                  - generic [ref=e425]:
+                    - link [ref=e426]:
+                      - /url: /Admission-Assessment-Exam-Review-HESI/dp/0443114099/ref=zg_bs_g_227627_d_sccl_4/130-9397882-2019968?psc=1
+                      - img [ref=e428]
+                    - generic [ref=e430]:
+                      - link "Admission Assessment Exam Review" [ref=e431]:
+                        - /url: /Admission-Assessment-Exam-Review-HESI/dp/0443114099/ref=zg_bs_g_227627_d_sccl_4/130-9397882-2019968?psc=1
+                        - generic [ref=e433]: Admission Assessment Exam Review
+                      - link "HESI" [ref=e435]:
+                        - /url: /HESI/e/B085H81F5R/ref=zg_bs_g_227627_d_sccl_4_bl/130-9397882-2019968
+                        - generic [ref=e436]: HESI
+                      - link "4.6 out of 5 stars, 265 ratings" [ref=e439]:
+                        - /url: /product-reviews/0443114099/ref=zg_bs_g_227627_d_sccl_4_cr/130-9397882-2019968
+                        - generic [ref=e441]: 4.6 out of 5 stars
+                        - text: "265"
+                      - generic [ref=e442]: Paperback
+                      - link "INR 2,959.45" [ref=e446]:
+                        - /url: /Admission-Assessment-Exam-Review-HESI/dp/0443114099/ref=zg_bs_g_227627_d_sccl_4/130-9397882-2019968?psc=1
+                        - generic [ref=e448]: INR 2,959.45
+                  - generic [ref=e449]: 2 formats available
+            - listitem [ref=e450]:
+              - list [ref=e451]:
+                - listitem [ref=e452]:
+                  - link "New Releases in Medical Test Preparation & Review" [ref=e454] [cursor=pointer]:
+                    - /url: /gp/new-releases/books/227627/ref=zg_bs_tab_t_books_bsnr
+                    - generic [ref=e459]:
+                      - text: New Releases
+                      - text: in Medical Test Preparation & Review
+            - listitem [ref=e460]:
+              - generic [ref=e464]:
+                - generic [ref=e465]: "#5"
+                - generic [ref=e469] [cursor=pointer]:
+                  - link [ref=e470]:
+                    - /url: /MCAT-Self-Study-Toolkit-2026-2027-Customizable/dp/1506297552/ref=zg_bs_g_227627_d_sccl_5/130-9397882-2019968?psc=1
+                    - img [ref=e472]
+                  - generic [ref=e474]:
+                    - 'link "MCAT Self-Study Toolkit 2026-2027: Includes MCAT Complete 7 Book Set, 6 Full Length Online Practice Tests + Customizable 3,000 Question Practice Bank (Kaplan Test Prep)" [ref=e475]':
+                      - /url: /MCAT-Self-Study-Toolkit-2026-2027-Customizable/dp/1506297552/ref=zg_bs_g_227627_d_sccl_5/130-9397882-2019968?psc=1
+                      - generic [ref=e477]: "MCAT Self-Study Toolkit 2026-2027: Includes MCAT Complete 7 Book Set, 6 Full Length Online Practice Tests + Customizable 3,000 Question Practice Bank (Kaplan Test Prep)"
+                    - link "Kaplan Test Prep" [ref=e479]:
+                      - /url: /Kaplan-Test-Prep/e/B01MSB656I/ref=zg_bs_g_227627_d_sccl_5_bl/130-9397882-2019968
+                      - generic [ref=e480]: Kaplan Test Prep
+                    - link "4.5 out of 5 stars, 152 ratings" [ref=e483]:
+                      - /url: /product-reviews/1506297552/ref=zg_bs_g_227627_d_sccl_5_cr/130-9397882-2019968
+                      - generic [ref=e485]: 4.5 out of 5 stars
+                      - text: "152"
+                    - generic [ref=e486]: Paperback
+                    - link "INR 28,429.46" [ref=e490]:
+                      - /url: /MCAT-Self-Study-Toolkit-2026-2027-Customizable/dp/1506297552/ref=zg_bs_g_227627_d_sccl_5/130-9397882-2019968?psc=1
+                      - generic [ref=e492]: INR 28,429.46
+            - listitem [ref=e493]:
+              - generic [ref=e497]:
+                - generic [ref=e498]: "#6"
+                - generic [ref=e502] [cursor=pointer]:
+                  - link [ref=e503]:
+                    - /url: /National-Registry-Paramedic-Prep-Strategies/dp/150628468X/ref=zg_bs_g_227627_d_sccl_6/130-9397882-2019968?psc=1
+                    - img [ref=e505]
+                  - generic [ref=e507]:
+                    - 'link "National Registry Paramedic Prep (2026): Practice + Proven Strategies (Kaplan Test Prep)" [ref=e508]':
+                      - /url: /National-Registry-Paramedic-Prep-Strategies/dp/150628468X/ref=zg_bs_g_227627_d_sccl_6/130-9397882-2019968?psc=1
+                      - generic [ref=e510]: "National Registry Paramedic Prep (2026): Practice + Proven Strategies (Kaplan Test Prep)"
+                    - generic [ref=e513]: Kaplan Medical
+                    - link "4.7 out of 5 stars, 1,594 ratings" [ref=e516]:
+                      - /url: /product-reviews/150628468X/ref=zg_bs_g_227627_d_sccl_6_cr/130-9397882-2019968
+                      - generic [ref=e518]: 4.7 out of 5 stars
+                      - text: 1,594
+                    - generic [ref=e519]: Paperback
+                    - link "INR 3,771.18" [ref=e523]:
+                      - /url: /National-Registry-Paramedic-Prep-Strategies/dp/150628468X/ref=zg_bs_g_227627_d_sccl_6/130-9397882-2019968?psc=1
+                      - generic [ref=e525]: INR 3,771.18
+            - listitem [ref=e526]:
+              - generic [ref=e530]:
+                - generic [ref=e531]: "#7"
+                - generic [ref=e535] [cursor=pointer]:
+                  - link [ref=e536]:
+                    - /url: /NREMT-Exam-Flashcards-Questions-Technician/dp/1637755619/ref=zg_bs_g_227627_d_sccl_7/130-9397882-2019968?psc=1
+                    - img [ref=e538]
+                  - generic [ref=e540]:
+                    - 'link "NREMT Exam Flashcards: EMT Flash Cards Study Guide and Practice Questions for the Emergency Medical Technician Exam [Full Color Cards]" [ref=e541]':
+                      - /url: /NREMT-Exam-Flashcards-Questions-Technician/dp/1637755619/ref=zg_bs_g_227627_d_sccl_7/130-9397882-2019968?psc=1
+                      - generic [ref=e543]: "NREMT Exam Flashcards: EMT Flash Cards Study Guide and Practice Questions for the Emergency Medical Technician Exam [Full Color Cards]"
+                    - link "Test Prep Books" [ref=e545]:
+                      - /url: /Test-Prep-Books/e/B0BJ7PY7BV/ref=zg_bs_g_227627_d_sccl_7_bl/130-9397882-2019968
+                      - generic [ref=e546]: Test Prep Books
+                    - link "4.4 out of 5 stars, 541 ratings" [ref=e549]:
+                      - /url: /product-reviews/1637755619/ref=zg_bs_g_227627_d_sccl_7_cr/130-9397882-2019968
+                      - generic [ref=e551]: 4.4 out of 5 stars
+                      - text: "541"
+                    - generic [ref=e552]: Cards
+                    - link "INR 3,360.54" [ref=e556]:
+                      - /url: /NREMT-Exam-Flashcards-Questions-Technician/dp/1637755619/ref=zg_bs_g_227627_d_sccl_7/130-9397882-2019968?psc=1
+                      - generic [ref=e558]: INR 3,360.54
+            - listitem [ref=e559]:
+              - generic [ref=e563]:
+                - generic [ref=e564]: "#8"
+                - generic [ref=e566] [cursor=pointer]:
+                  - generic [ref=e568]:
+                    - link [ref=e569]:
+                      - /url: /Ultimate-EMT-Study-Guide-Understanding/dp/B0G1GVMMRP/ref=zg_bs_g_227627_d_sccl_8/130-9397882-2019968?psc=1
+                      - img [ref=e571]
+                    - generic [ref=e573]:
+                      - 'link "The Ultimate EMT Study Guide: All in 1 NREMT® Exam Prep. Ace the Paramedic Test on Your First Try in Just 7 Days with Expert Tips for Clear Understanding. 1500 Official Q&A, & 30 Practice Tests" [ref=e574]':
+                        - /url: /Ultimate-EMT-Study-Guide-Understanding/dp/B0G1GVMMRP/ref=zg_bs_g_227627_d_sccl_8/130-9397882-2019968?psc=1
+                        - generic [ref=e576]: "The Ultimate EMT Study Guide: All in 1 NREMT® Exam Prep. Ace the Paramedic Test on Your First Try in Just 7 Days with Expert Tips for Clear Understanding. 1500 Official Q&A, & 30 Practice Tests"
+                      - generic [ref=e579]: PeakPrep Press
+                      - link "4.6 out of 5 stars, 103 ratings" [ref=e582]:
+                        - /url: /product-reviews/B0G1GVMMRP/ref=zg_bs_g_227627_d_sccl_8_cr/130-9397882-2019968
+                        - generic [ref=e584]: 4.6 out of 5 stars
+                        - text: "103"
+                      - generic [ref=e585]: Paperback
+                      - link "INR 2,098.07" [ref=e589]:
+                        - /url: /Ultimate-EMT-Study-Guide-Understanding/dp/B0G1GVMMRP/ref=zg_bs_g_227627_d_sccl_8/130-9397882-2019968?psc=1
+                        - generic [ref=e591]: INR 2,098.07
+                  - generic [ref=e592]: 3 formats available
+            - listitem [ref=e593]:
+              - generic [ref=e597]:
+                - generic [ref=e598]: "#9"
+                - generic [ref=e600] [cursor=pointer]:
+                  - generic [ref=e602]:
+                    - link [ref=e603]:
+                      - /url: /Audible-Anatomy-Physiology-Go/dp/B0F8P5ZSHR/ref=zg_bs_g_227627_d_sccl_9/130-9397882-2019968?isALC=true
+                      - img [ref=e605]
+                    - generic [ref=e607]:
+                      - 'link "Anatomy and Physiology On the Go - Audio Study Guide: Perfect for Commuting, Exercising, and Doing Chores!" [ref=e608]':
+                        - /url: /Audible-Anatomy-Physiology-Go/dp/B0F8P5ZSHR/ref=zg_bs_g_227627_d_sccl_9/130-9397882-2019968?isALC=true
+                        - generic [ref=e610]: "Anatomy and Physiology On the Go - Audio Study Guide: Perfect for Commuting, Exercising, and Doing Chores!"
+                      - generic [ref=e613]: Samuel Davidson
+                      - link "4.1 out of 5 stars, 6 ratings" [ref=e616]:
+                        - /url: /product-reviews/B0F8P5ZSHR/ref=zg_bs_g_227627_d_sccl_9_cr/130-9397882-2019968
+                        - generic [ref=e618]: 4.1 out of 5 stars
+                        - text: "6"
+                      - generic [ref=e619]: Audible Audiobook
+                      - link "INR 2,864.91" [ref=e623]:
+                        - /url: /Audible-Anatomy-Physiology-Go/dp/B0F8P5ZSHR/ref=zg_bs_g_227627_d_sccl_9/130-9397882-2019968?isALC=true
+                        - generic [ref=e625]: INR 2,864.91
+                  - generic [ref=e626]: 2 formats available
+            - listitem [ref=e627]:
+              - generic [ref=e631]:
+                - generic [ref=e632]: "#10"
+                - generic [ref=e636] [cursor=pointer]:
+                  - link [ref=e637]:
+                    - /url: /Certification-Intensive-Review-Fifth-Flashcards/dp/0826170714/ref=zg_bs_g_227627_d_sccl_10/130-9397882-2019968?psc=1
+                    - img [ref=e639]
+                  - generic [ref=e641]:
+                    - link "FNP Certification Intensive Review, Fifth Edition, and Q&A Flashcards Set" [ref=e642]:
+                      - /url: /Certification-Intensive-Review-Fifth-Flashcards/dp/0826170714/ref=zg_bs_g_227627_d_sccl_10/130-9397882-2019968?psc=1
+                      - generic [ref=e644]: FNP Certification Intensive Review, Fifth Edition, and Q&A Flashcards Set
+                    - link "Maria T. Codina Leik MSN APRN FNP-C FNP-BC AGPCNP-BC" [ref=e646]:
+                      - /url: /Maria-T-Codina-Leik-MSN-APRN-FNP-C-FNP-BC-AGPCNP-BC/e/B00CIVUE14/ref=zg_bs_g_227627_d_sccl_10_bl/130-9397882-2019968
+                      - generic [ref=e647]: Maria T. Codina Leik MSN APRN FNP-C FNP-BC AGPCNP-BC
+                    - link "4.4 out of 5 stars, 87 ratings" [ref=e650]:
+                      - /url: /product-reviews/0826170714/ref=zg_bs_g_227627_d_sccl_10_cr/130-9397882-2019968
+                      - generic [ref=e652]: 4.4 out of 5 stars
+                      - text: "87"
+                    - generic [ref=e653]: Cards
+                    - link "INR 9,548.75" [ref=e657]:
+                      - /url: /Certification-Intensive-Review-Fifth-Flashcards/dp/0826170714/ref=zg_bs_g_227627_d_sccl_10/130-9397882-2019968?psc=1
+                      - generic [ref=e659]: INR 9,548.75
+                - button "Watch the video" [ref=e661] [cursor=pointer]:
+                  - img "Watch the video" [ref=e663]
+            - listitem [ref=e669]:
+              - generic [ref=e673]:
+                - generic [ref=e674]: "#11"
+                - generic [ref=e676] [cursor=pointer]:
+                  - generic [ref=e678]:
+                    - link [ref=e679]:
+                      - /url: /Med-Surg-Certification-Exam-Prep/dp/B0FCCWN9ZQ/ref=zg_bs_g_227627_d_sccl_11/130-9397882-2019968?psc=1
+                      - img [ref=e681]
+                    - generic [ref=e683]:
+                      - 'link "Med Surg Certification Exam Prep: The High-Yield Study Guide for Busy Nurses to Get Ready in No Time and Pass the MEDSURG-BC Exam with Confidence | 2000+ Questions, Intensive Reviews & 15 Mock Exams" [ref=e684]':
+                        - /url: /Med-Surg-Certification-Exam-Prep/dp/B0FCCWN9ZQ/ref=zg_bs_g_227627_d_sccl_11/130-9397882-2019968?psc=1
+                        - generic [ref=e686]: "Med Surg Certification Exam Prep: The High-Yield Study Guide for Busy Nurses to Get Ready in No Time and Pass the MEDSURG-BC Exam with Confidence | 2000+ Questions, Intensive Reviews & 15 Mock Exams"
+                      - link "Tara Ellsworth" [ref=e688]:
+                        - /url: /Tara-Ellsworth/e/B0F339S5RP/ref=zg_bs_g_227627_d_sccl_11_bl/130-9397882-2019968
+                        - generic [ref=e689]: Tara Ellsworth
+                      - link "4.8 out of 5 stars, 373 ratings" [ref=e692]:
+                        - /url: /product-reviews/B0FCCWN9ZQ/ref=zg_bs_g_227627_d_sccl_11_cr/130-9397882-2019968
+                        - generic [ref=e694]: 4.8 out of 5 stars
+                        - text: "373"
+                      - generic [ref=e695]: Paperback
+                      - link "INR 3,626.02" [ref=e699]:
+                        - /url: /Med-Surg-Certification-Exam-Prep/dp/B0FCCWN9ZQ/ref=zg_bs_g_227627_d_sccl_11/130-9397882-2019968?psc=1
+                        - generic [ref=e701]: INR 3,626.02
+                  - generic [ref=e702]: 2 formats available
+            - listitem [ref=e703]:
+              - generic [ref=e707]:
+                - generic [ref=e708]: "#12"
+                - generic [ref=e710] [cursor=pointer]:
+                  - generic [ref=e712]:
+                    - link [ref=e713]:
+                      - /url: /Surgical-Recall-Lorne-Blackbourne/dp/1975212487/ref=zg_bs_g_227627_d_sccl_12/130-9397882-2019968?psc=1
+                      - img [ref=e715]
+                    - generic [ref=e717]:
+                      - link "Surgical Recall" [ref=e718]:
+                        - /url: /Surgical-Recall-Lorne-Blackbourne/dp/1975212487/ref=zg_bs_g_227627_d_sccl_12/130-9397882-2019968?psc=1
+                        - generic [ref=e720]: Surgical Recall
+                      - link "Lorne Blackbourne" [ref=e722]:
+                        - /url: /Lorne-Blackbourne/e/B001IGFH3K/ref=zg_bs_g_227627_d_sccl_12_bl/130-9397882-2019968
+                        - generic [ref=e723]: Lorne Blackbourne
+                      - link "4.9 out of 5 stars, 21 ratings" [ref=e726]:
+                        - /url: /product-reviews/1975212487/ref=zg_bs_g_227627_d_sccl_12_cr/130-9397882-2019968
+                        - generic [ref=e728]: 4.9 out of 5 stars
+                        - text: "21"
+                      - generic [ref=e729]: Paperback
+                      - link "INR 6,110.85" [ref=e733]:
+                        - /url: /Surgical-Recall-Lorne-Blackbourne/dp/1975212487/ref=zg_bs_g_227627_d_sccl_12/130-9397882-2019968?psc=1
+                        - generic [ref=e735]: INR 6,110.85
+                  - generic [ref=e736]: 2 formats available
+            - listitem [ref=e737]:
+              - generic [ref=e741]:
+                - generic [ref=e742]: "#13"
+                - generic [ref=e744] [cursor=pointer]:
+                  - generic [ref=e746]:
+                    - link [ref=e747]:
+                      - /url: /Pocket-Primary-Care-Notebook/dp/1975183584/ref=zg_bs_g_227627_d_sccl_13/130-9397882-2019968?psc=1
+                      - img [ref=e749]
+                    - generic [ref=e751]:
+                      - link "Pocket Primary Care (Pocket Notebook Series)" [ref=e752]:
+                        - /url: /Pocket-Primary-Care-Notebook/dp/1975183584/ref=zg_bs_g_227627_d_sccl_13/130-9397882-2019968?psc=1
+                        - generic [ref=e754]: Pocket Primary Care (Pocket Notebook Series)
+                      - generic [ref=e757]: Dr. Curtis R. Chong MD PhD MPhil
+                      - link "4.6 out of 5 stars, 265 ratings" [ref=e760]:
+                        - /url: /product-reviews/1975183584/ref=zg_bs_g_227627_d_sccl_13_cr/130-9397882-2019968
+                        - generic [ref=e762]: 4.6 out of 5 stars
+                        - text: "265"
+                      - generic [ref=e763]: Loose Leaf
+                      - link "INR 6,174.84" [ref=e767]:
+                        - /url: /Pocket-Primary-Care-Notebook/dp/1975183584/ref=zg_bs_g_227627_d_sccl_13/130-9397882-2019968?psc=1
+                        - generic [ref=e769]: INR 6,174.84
+                  - generic [ref=e770]: 2 formats available
+            - listitem [ref=e771]:
+              - generic [ref=e775]:
+                - generic [ref=e776]: "#14"
+                - generic [ref=e778] [cursor=pointer]:
+                  - generic [ref=e780]:
+                    - link [ref=e781]:
+                      - /url: /Lippincott-Illustrated-Reviews-Pharmacology/dp/1975170555/ref=zg_bs_g_227627_d_sccl_14/130-9397882-2019968?psc=1
+                      - img [ref=e783]
+                    - generic [ref=e785]:
+                      - 'link "Lippincott Illustrated Reviews: Pharmacology" [ref=e786]':
+                        - /url: /Lippincott-Illustrated-Reviews-Pharmacology/dp/1975170555/ref=zg_bs_g_227627_d_sccl_14/130-9397882-2019968?psc=1
+                        - generic [ref=e788]: "Lippincott Illustrated Reviews: Pharmacology"
+                      - link "Karen Whalen PharmD BCPS" [ref=e790]:
+                        - /url: /Karen-Whalen-PharmD-BCPS/e/B0799R875N/ref=zg_bs_g_227627_d_sccl_14_bl/130-9397882-2019968
+                        - generic [ref=e791]: Karen Whalen PharmD BCPS
+                      - link "4.8 out of 5 stars, 141 ratings" [ref=e794]:
+                        - /url: /product-reviews/1975170555/ref=zg_bs_g_227627_d_sccl_14_cr/130-9397882-2019968
+                        - generic [ref=e796]: 4.8 out of 5 stars
+                        - text: "141"
+                      - generic [ref=e797]: Paperback
+                      - link "INR 7,256.82" [ref=e801]:
+                        - /url: /Lippincott-Illustrated-Reviews-Pharmacology/dp/1975170555/ref=zg_bs_g_227627_d_sccl_14/130-9397882-2019968?psc=1
+                        - generic [ref=e803]: INR 7,256.82
+                  - generic [ref=e804]: 2 formats available
+            - listitem [ref=e805]:
+              - generic [ref=e809]:
+                - generic [ref=e810]: "#15"
+                - generic [ref=e812] [cursor=pointer]:
+                  - generic [ref=e814]:
+                    - link [ref=e815]:
+                      - /url: /Master-Boards-USMLE-Step-Eighth/dp/1506289789/ref=zg_bs_g_227627_d_sccl_15/130-9397882-2019968?psc=1
+                      - img [ref=e817]
+                    - generic [ref=e819]:
+                      - link "Master the Boards USMLE Step 2 CK, Eighth Edition (2026)" [ref=e820]:
+                        - /url: /Master-Boards-USMLE-Step-Eighth/dp/1506289789/ref=zg_bs_g_227627_d_sccl_15/130-9397882-2019968?psc=1
+                        - generic [ref=e822]: Master the Boards USMLE Step 2 CK, Eighth Edition (2026)
+                      - link "Conrad Fischer MD" [ref=e824]:
+                        - /url: /Conrad-Fischer-MD/e/B0GZYFRXLL/ref=zg_bs_g_227627_d_sccl_15_bl/130-9397882-2019968
+                        - generic [ref=e825]: Conrad Fischer MD
+                      - link "4.6 out of 5 stars, 242 ratings" [ref=e828]:
+                        - /url: /product-reviews/1506289789/ref=zg_bs_g_227627_d_sccl_15_cr/130-9397882-2019968
+                        - generic [ref=e830]: 4.6 out of 5 stars
+                        - text: "242"
+                      - generic [ref=e831]: Paperback
+                      - link "INR 4,883.72" [ref=e835]:
+                        - /url: /Master-Boards-USMLE-Step-Eighth/dp/1506289789/ref=zg_bs_g_227627_d_sccl_15/130-9397882-2019968?psc=1
+                        - generic [ref=e837]: INR 4,883.72
+                  - generic [ref=e838]: 2 formats available
+            - listitem [ref=e839]:
+              - generic [ref=e843]:
+                - generic [ref=e844]: "#16"
+                - generic [ref=e848] [cursor=pointer]:
+                  - link [ref=e849]:
+                    - /url: /Medical-Coding-Quickstudy-Laminated-Reference/dp/142323653X/ref=zg_bs_g_227627_d_sccl_16/130-9397882-2019968?psc=1
+                    - img [ref=e851]
+                  - generic [ref=e853]:
+                    - 'link "Medical Coding: a QuickStudy Laminated Reference Guide (Quickstudy Medical)" [ref=e854]':
+                      - /url: /Medical-Coding-Quickstudy-Laminated-Reference/dp/142323653X/ref=zg_bs_g_227627_d_sccl_16/130-9397882-2019968?psc=1
+                      - generic [ref=e856]: "Medical Coding: a QuickStudy Laminated Reference Guide (Quickstudy Medical)"
+                    - link "Shelley C Safian" [ref=e858]:
+                      - /url: /Shelley-C-Safian/e/B001HMT6EG/ref=zg_bs_g_227627_d_sccl_16_bl/130-9397882-2019968
+                      - generic [ref=e859]: Shelley C Safian
+                    - link "4.7 out of 5 stars, 1,440 ratings" [ref=e862]:
+                      - /url: /product-reviews/142323653X/ref=zg_bs_g_227627_d_sccl_16_cr/130-9397882-2019968
+                      - generic [ref=e864]: 4.7 out of 5 stars
+                      - text: 1,440
+                    - generic [ref=e865]: Pamphlet
+                    - link "INR 618.82" [ref=e869]:
+                      - /url: /Medical-Coding-Quickstudy-Laminated-Reference/dp/142323653X/ref=zg_bs_g_227627_d_sccl_16/130-9397882-2019968?psc=1
+                      - generic [ref=e871]: INR 618.82
+            - listitem [ref=e872]:
+              - generic [ref=e876]:
+                - generic [ref=e877]: "#17"
+                - generic [ref=e879] [cursor=pointer]:
+                  - generic [ref=e881]:
+                    - link [ref=e882]:
+                      - /url: /Medical-Coding-ICD-10-CM-QuickStudy-Laminated/dp/1423236548/ref=zg_bs_g_227627_d_sccl_17/130-9397882-2019968?psc=1
+                      - img [ref=e884]
+                    - generic [ref=e886]:
+                      - 'link "Medical Coding ICD-10-CM: a QuickStudy Laminated Reference Guide" [ref=e887]':
+                        - /url: /Medical-Coding-ICD-10-CM-QuickStudy-Laminated/dp/1423236548/ref=zg_bs_g_227627_d_sccl_17/130-9397882-2019968?psc=1
+                        - generic [ref=e889]: "Medical Coding ICD-10-CM: a QuickStudy Laminated Reference Guide"
+                      - link "Shelley C Safian" [ref=e891]:
+                        - /url: /Shelley-C-Safian/e/B001HMT6EG/ref=zg_bs_g_227627_d_sccl_17_bl/130-9397882-2019968
+                        - generic [ref=e892]: Shelley C Safian
+                      - link "4.7 out of 5 stars, 1,493 ratings" [ref=e895]:
+                        - /url: /product-reviews/1423236548/ref=zg_bs_g_227627_d_sccl_17_cr/130-9397882-2019968
+                        - generic [ref=e897]: 4.7 out of 5 stars
+                        - text: 1,493
+                      - generic [ref=e898]: Pamphlet
+                      - link "INR 663.70" [ref=e902]:
+                        - /url: /Medical-Coding-ICD-10-CM-QuickStudy-Laminated/dp/1423236548/ref=zg_bs_g_227627_d_sccl_17/130-9397882-2019968?psc=1
+                        - generic [ref=e904]: INR 663.70
+                  - generic [ref=e905]: 2 formats available
+            - listitem [ref=e906]:
+              - generic [ref=e910]:
+                - generic [ref=e911]: "#18"
+                - generic [ref=e913] [cursor=pointer]:
+                  - generic [ref=e915]:
+                    - link [ref=e916]:
+                      - /url: /ABSITE-Review-STEVEN-MARK-FISER/dp/1975231481/ref=zg_bs_g_227627_d_sccl_18/130-9397882-2019968?psc=1
+                      - img [ref=e918]
+                    - generic [ref=e920]:
+                      - link "The ABSITE Review" [ref=e921]:
+                        - /url: /ABSITE-Review-STEVEN-MARK-FISER/dp/1975231481/ref=zg_bs_g_227627_d_sccl_18/130-9397882-2019968?psc=1
+                        - generic [ref=e923]: The ABSITE Review
+                      - link "STEVEN MARK FISER" [ref=e925]:
+                        - /url: /STEVEN-MARK-FISER/e/B001IGHOYU/ref=zg_bs_g_227627_d_sccl_18_bl/130-9397882-2019968
+                        - generic [ref=e926]: STEVEN MARK FISER
+                      - link "4.6 out of 5 stars, 20 ratings" [ref=e929]:
+                        - /url: /product-reviews/1975231481/ref=zg_bs_g_227627_d_sccl_18_cr/130-9397882-2019968
+                        - generic [ref=e931]: 4.6 out of 5 stars
+                        - text: "20"
+                      - generic [ref=e932]: Paperback
+                      - link "INR 7,576.73" [ref=e936]:
+                        - /url: /ABSITE-Review-STEVEN-MARK-FISER/dp/1975231481/ref=zg_bs_g_227627_d_sccl_18/130-9397882-2019968?psc=1
+                        - generic [ref=e938]: INR 7,576.73
+                  - generic [ref=e939]: 2 formats available
+            - listitem [ref=e940]:
+              - generic [ref=e944]:
+                - generic [ref=e945]: "#19"
+                - generic [ref=e947] [cursor=pointer]:
+                  - generic [ref=e949]:
+                    - link [ref=e950]:
+                      - /url: /Step-Up-Medicine-Steven-Agabegi-MD/dp/1975192710/ref=zg_bs_g_227627_d_sccl_19/130-9397882-2019968?psc=1
+                      - img [ref=e952]
+                    - generic [ref=e954]:
+                      - link "Step-Up to Medicine (Step-Up Series)" [ref=e955]:
+                        - /url: /Step-Up-Medicine-Steven-Agabegi-MD/dp/1975192710/ref=zg_bs_g_227627_d_sccl_19/130-9397882-2019968?psc=1
+                        - generic [ref=e957]: Step-Up to Medicine (Step-Up Series)
+                      - generic [ref=e960]: Steven Agabegi MD
+                      - link "4.6 out of 5 stars, 103 ratings" [ref=e963]:
+                        - /url: /product-reviews/1975192710/ref=zg_bs_g_227627_d_sccl_19_cr/130-9397882-2019968
+                        - generic [ref=e965]: 4.6 out of 5 stars
+                        - text: "103"
+                      - generic [ref=e966]: Paperback
+                      - link "INR 6,492.84" [ref=e970]:
+                        - /url: /Step-Up-Medicine-Steven-Agabegi-MD/dp/1975192710/ref=zg_bs_g_227627_d_sccl_19/130-9397882-2019968?psc=1
+                        - generic [ref=e972]: INR 6,492.84
+                  - generic [ref=e973]: 3 formats available
+            - listitem [ref=e974]:
+              - generic [ref=e978]:
+                - generic [ref=e979]: "#20"
+                - generic [ref=e981] [cursor=pointer]:
+                  - generic [ref=e983]:
+                    - link [ref=e984]:
+                      - /url: /Clinical-Echocardiography-Review-Self-Assessment-Multimedia/dp/1975211898/ref=zg_bs_g_227627_d_sccl_20/130-9397882-2019968?psc=1
+                      - img [ref=e986]
+                    - generic [ref=e988]:
+                      - 'link "Clinical Echocardiography Review: A Self-Assessment Tool: Print + eBook with Multimedia" [ref=e989]':
+                        - /url: /Clinical-Echocardiography-Review-Self-Assessment-Multimedia/dp/1975211898/ref=zg_bs_g_227627_d_sccl_20/130-9397882-2019968?psc=1
+                        - generic [ref=e991]: "Clinical Echocardiography Review: A Self-Assessment Tool: Print + eBook with Multimedia"
+                      - link "Allan L. Klein MD FRCP(C) FACC FAHA" [ref=e993]:
+                        - /url: /Allan-L-Klein-MD-FRCP-C-FACC-FAHA/e/B00N5CIJSK/ref=zg_bs_g_227627_d_sccl_20_bl/130-9397882-2019968
+                        - generic [ref=e994]: Allan L. Klein MD FRCP(C) FACC FAHA
+                      - link "3.3 out of 5 stars, 22 ratings" [ref=e997]:
+                        - /url: /product-reviews/1975211898/ref=zg_bs_g_227627_d_sccl_20_cr/130-9397882-2019968
+                        - generic [ref=e999]: 3.3 out of 5 stars
+                        - text: "22"
+                      - generic [ref=e1000]: Paperback
+                      - link "INR 20,643.59" [ref=e1004]:
+                        - /url: /Clinical-Echocardiography-Review-Self-Assessment-Multimedia/dp/1975211898/ref=zg_bs_g_227627_d_sccl_20/130-9397882-2019968?psc=1
+                        - generic [ref=e1006]: INR 20,643.59
+                  - generic [ref=e1007]: 2 formats available
+            - listitem [ref=e1008]:
+              - generic [ref=e1012]:
+                - generic [ref=e1013]: "#21"
+                - generic [ref=e1015] [cursor=pointer]:
+                  - generic [ref=e1017]:
+                    - link [ref=e1018]:
+                      - /url: /AAPC-CPC-Study-Guide-2026-2027-ebook/dp/B0GHPKL8PR/ref=zg_bs_g_227627_d_sccl_21/130-9397882-2019968?psc=1
+                      - img [ref=e1020]
+                    - generic [ref=e1022]:
+                      - 'link "AAPC CPC Study Guide 2026-2027: CPT, ICD-10-CM, HCPCS Coding and E/M Services with 1,200 Exam-Style Questions and Complete Answer Explanations" [ref=e1023]':
+                        - /url: /AAPC-CPC-Study-Guide-2026-2027-ebook/dp/B0GHPKL8PR/ref=zg_bs_g_227627_d_sccl_21/130-9397882-2019968?psc=1
+                        - generic [ref=e1025]: "AAPC CPC Study Guide 2026-2027: CPT, ICD-10-CM, HCPCS Coding and E/M Services with 1,200 Exam-Style Questions and Complete Answer Explanations"
+                      - link "DESHAWN M. HOLLOWAY" [ref=e1027]:
+                        - /url: /DESHAWN-M-HOLLOWAY/e/B0GHH73LV3/ref=zg_bs_g_227627_d_sccl_21_bl/130-9397882-2019968
+                        - generic [ref=e1028]: DESHAWN M. HOLLOWAY
+                      - link "4.0 out of 5 stars, 14 ratings" [ref=e1031]:
+                        - /url: /product-reviews/B0GHPKL8PR/ref=zg_bs_g_227627_d_sccl_21_cr/130-9397882-2019968
+                        - generic [ref=e1033]: 4.0 out of 5 stars
+                        - text: "14"
+                      - generic [ref=e1034]: Kindle Edition
+                      - link "INR 954.02" [ref=e1038]:
+                        - /url: /AAPC-CPC-Study-Guide-2026-2027-ebook/dp/B0GHPKL8PR/ref=zg_bs_g_227627_d_sccl_21/130-9397882-2019968?psc=1
+                        - generic [ref=e1040]: INR 954.02
+                  - generic [ref=e1041]: 2 formats available
+            - listitem [ref=e1042]:
+              - generic [ref=e1046]:
+                - generic [ref=e1047]: "#22"
+                - generic [ref=e1051] [cursor=pointer]:
+                  - link [ref=e1052]:
+                    - /url: /PTCB%C2%AE-Study-Guide-Standards-Full-Length/dp/1805566792/ref=zg_bs_g_227627_d_sccl_22/130-9397882-2019968?psc=1
+                    - img [ref=e1054]
+                  - generic [ref=e1056]:
+                    - 'link "PTCB® Study Guide: Fully Updated to the New PTCE Outline (Jan 6, 2026) to Align Your Prep With the Latest CPhT Standards | 5 Full-Length Tests, 2000+ Practice Questions, and Top 200 Drug Profiles" [ref=e1057]':
+                      - /url: /PTCB%C2%AE-Study-Guide-Standards-Full-Length/dp/1805566792/ref=zg_bs_g_227627_d_sccl_22/130-9397882-2019968?psc=1
+                      - generic [ref=e1059]: "PTCB® Study Guide: Fully Updated to the New PTCE Outline (Jan 6, 2026) to Align Your Prep With the Latest CPhT Standards | 5 Full-Length Tests, 2000+ Practice Questions, and Top 200 Drug Profiles"
+                    - link "Carrington Learning" [ref=e1061]:
+                      - /url: /Carrington-Learning/e/B0GKGDW7T6/ref=zg_bs_g_227627_d_sccl_22_bl/130-9397882-2019968
+                      - generic [ref=e1062]: Carrington Learning
+                    - link "4.8 out of 5 stars, 110 ratings" [ref=e1065]:
+                      - /url: /product-reviews/1805566792/ref=zg_bs_g_227627_d_sccl_22_cr/130-9397882-2019968
+                      - generic [ref=e1067]: 4.8 out of 5 stars
+                      - text: "110"
+                    - generic [ref=e1068]: Paperback
+                    - link "INR 3,339.53" [ref=e1072]:
+                      - /url: /PTCB%C2%AE-Study-Guide-Standards-Full-Length/dp/1805566792/ref=zg_bs_g_227627_d_sccl_22/130-9397882-2019968?psc=1
+                      - generic [ref=e1074]: INR 3,339.53
+            - listitem [ref=e1075]:
+              - generic [ref=e1079]:
+                - generic [ref=e1080]: "#23"
+                - generic [ref=e1084] [cursor=pointer]:
+                  - link [ref=e1085]:
+                    - /url: /PTCB-Exam-Prep-2022-2023-Certification/dp/1989726909/ref=zg_bs_g_227627_d_sccl_23/130-9397882-2019968?psc=1
+                    - img [ref=e1087]
+                  - generic [ref=e1089]:
+                    - 'link "PTCB Exam Prep 2026-2027: Complete Study Guide + 6-Week Study Plan + 3060 Questions and Detailed Answer Explanations for the Pharmacy Technician Certification Exam (E-Learning Access)" [ref=e1090]':
+                      - /url: /PTCB-Exam-Prep-2022-2023-Certification/dp/1989726909/ref=zg_bs_g_227627_d_sccl_23/130-9397882-2019968?psc=1
+                      - generic [ref=e1092]: "PTCB Exam Prep 2026-2027: Complete Study Guide + 6-Week Study Plan + 3060 Questions and Detailed Answer Explanations for the Pharmacy Technician Certification Exam (E-Learning Access)"
+                    - link "Newstone Test Prep" [ref=e1094]:
+                      - /url: /Newstone-Test-Prep/e/B09W9ZZHNM/ref=zg_bs_g_227627_d_sccl_23_bl/130-9397882-2019968
+                      - generic [ref=e1095]: Newstone Test Prep
+                    - link "4.4 out of 5 stars, 659 ratings" [ref=e1098]:
+                      - /url: /product-reviews/1989726909/ref=zg_bs_g_227627_d_sccl_23_cr/130-9397882-2019968
+                      - generic [ref=e1100]: 4.4 out of 5 stars
+                      - text: "659"
+                    - generic [ref=e1101]: Paperback
+                    - link "INR 2,863.96" [ref=e1105]:
+                      - /url: /PTCB-Exam-Prep-2022-2023-Certification/dp/1989726909/ref=zg_bs_g_227627_d_sccl_23/130-9397882-2019968?psc=1
+                      - generic [ref=e1107]: INR 2,863.96
+            - listitem [ref=e1108]:
+              - generic [ref=e1112]:
+                - generic [ref=e1113]: "#24"
+                - generic [ref=e1115] [cursor=pointer]:
+                  - generic [ref=e1117]:
+                    - link [ref=e1118]:
+                      - /url: /Princeton-Review-MCAT-Subject-Complete/dp/0593518918/ref=zg_bs_g_227627_d_sccl_24/130-9397882-2019968?psc=1
+                      - img [ref=e1120]
+                    - generic [ref=e1122]:
+                      - 'link "Princeton Review MCAT Subject Review Complete Box Set, 5th Edition: 7 Complete Books + 3 Online Practice Tests (Graduate School Test Preparation)" [ref=e1123]':
+                        - /url: /Princeton-Review-MCAT-Subject-Complete/dp/0593518918/ref=zg_bs_g_227627_d_sccl_24/130-9397882-2019968?psc=1
+                        - generic [ref=e1125]: "Princeton Review MCAT Subject Review Complete Box Set, 5th Edition: 7 Complete Books + 3 Online Practice Tests (Graduate School Test Preparation)"
+                      - link "The Princeton Review" [ref=e1127]:
+                        - /url: /The-Princeton-Review/e/B00GBT2FQQ/ref=zg_bs_g_227627_d_sccl_24_bl/130-9397882-2019968
+                        - generic [ref=e1128]: The Princeton Review
+                      - link "4.7 out of 5 stars, 8 ratings" [ref=e1131]:
+                        - /url: /product-reviews/0593518918/ref=zg_bs_g_227627_d_sccl_24_cr/130-9397882-2019968
+                        - generic [ref=e1133]: 4.7 out of 5 stars
+                        - text: "8"
+                      - generic [ref=e1134]: Paperback
+                      - link "INR 16,480.87" [ref=e1138]:
+                        - /url: /Princeton-Review-MCAT-Subject-Complete/dp/0593518918/ref=zg_bs_g_227627_d_sccl_24/130-9397882-2019968?psc=1
+                        - generic [ref=e1140]: INR 16,480.87
+                  - generic [ref=e1141]: 2 formats available
+            - listitem [ref=e1142]:
+              - generic [ref=e1146]:
+                - generic [ref=e1147]: "#25"
+                - generic [ref=e1149] [cursor=pointer]:
+                  - generic [ref=e1151]:
+                    - link [ref=e1152]:
+                      - /url: /ATI-TEAS-Study-Guide-Test-Taking/dp/B0DWV4PBRL/ref=zg_bs_g_227627_d_sccl_25/130-9397882-2019968?isALC=true
+                      - img [ref=e1154]
+                    - generic [ref=e1156]:
+                      - 'link "ATI TEAS 7 Study Guide: Complete Review to Pass the Exam with Practice Tests, Essential Nursing Academic Skills, and Effective Test-Taking Techniques" [ref=e1157]':
+                        - /url: /ATI-TEAS-Study-Guide-Test-Taking/dp/B0DWV4PBRL/ref=zg_bs_g_227627_d_sccl_25/130-9397882-2019968?isALC=true
+                        - generic [ref=e1159]: "ATI TEAS 7 Study Guide: Complete Review to Pass the Exam with Practice Tests, Essential Nursing Academic Skills, and Effective Test-Taking Techniques"
+                      - generic [ref=e1162]: Calvin Yates
+                      - link "5.0 out of 5 stars, 1 ratings" [ref=e1165]:
+                        - /url: /product-reviews/B0DWV4PBRL/ref=zg_bs_g_227627_d_sccl_25_cr/130-9397882-2019968
+                        - generic [ref=e1167]: 5.0 out of 5 stars
+                        - text: "1"
+                      - generic [ref=e1168]: Audible Audiobook
+                      - link "INR 1,510.76" [ref=e1172]:
+                        - /url: /ATI-TEAS-Study-Guide-Test-Taking/dp/B0DWV4PBRL/ref=zg_bs_g_227627_d_sccl_25/130-9397882-2019968?isALC=true
+                        - generic [ref=e1174]: INR 1,510.76
+                  - generic [ref=e1175]: 2 formats available
+            - listitem [ref=e1176]:
+              - generic [ref=e1180]:
+                - generic [ref=e1181]: "#26"
+                - generic [ref=e1183] [cursor=pointer]:
+                  - generic [ref=e1185]:
+                    - link [ref=e1186]:
+                      - /url: /Master-Boards-USMLE-Step-Eighth/dp/1506289835/ref=zg_bs_g_227627_d_sccl_26/130-9397882-2019968?psc=1
+                      - img [ref=e1188]
+                    - generic [ref=e1190]:
+                      - link "Master the Boards USMLE Step 3, Eighth Edition (2026)" [ref=e1191]:
+                        - /url: /Master-Boards-USMLE-Step-Eighth/dp/1506289835/ref=zg_bs_g_227627_d_sccl_26/130-9397882-2019968?psc=1
+                        - generic [ref=e1193]: Master the Boards USMLE Step 3, Eighth Edition (2026)
+                      - link "Conrad Fischer MD" [ref=e1195]:
+                        - /url: /Conrad-Fischer-MD/e/B0GZYFRXLL/ref=zg_bs_g_227627_d_sccl_26_bl/130-9397882-2019968
+                        - generic [ref=e1196]: Conrad Fischer MD
+                      - link "4.5 out of 5 stars, 223 ratings" [ref=e1199]:
+                        - /url: /product-reviews/1506289835/ref=zg_bs_g_227627_d_sccl_26_cr/130-9397882-2019968
+                        - generic [ref=e1201]: 4.5 out of 5 stars
+                        - text: "223"
+                      - generic [ref=e1202]: Paperback
+                      - link "INR 4,630.65" [ref=e1206]:
+                        - /url: /Master-Boards-USMLE-Step-Eighth/dp/1506289835/ref=zg_bs_g_227627_d_sccl_26/130-9397882-2019968?psc=1
+                        - generic [ref=e1208]: INR 4,630.65
+                  - generic [ref=e1209]: 2 formats available
+            - listitem [ref=e1210]:
+              - generic [ref=e1214]:
+                - generic [ref=e1215]: "#27"
+                - generic [ref=e1219] [cursor=pointer]:
+                  - link [ref=e1220]:
+                    - /url: /Biology-Coloring-Workbook-2nd-Easier/dp/0451487788/ref=zg_bs_g_227627_d_sccl_27/130-9397882-2019968?psc=1
+                    - img [ref=e1222]
+                  - generic [ref=e1224]:
+                    - 'link "Biology Coloring Workbook, 2nd Edition: An Easier and Better Way to Learn Biology" [ref=e1225]':
+                      - /url: /Biology-Coloring-Workbook-2nd-Easier/dp/0451487788/ref=zg_bs_g_227627_d_sccl_27/130-9397882-2019968?psc=1
+                      - generic [ref=e1227]: "Biology Coloring Workbook, 2nd Edition: An Easier and Better Way to Learn Biology"
+                    - link "The Princeton Review" [ref=e1229]:
+                      - /url: /The-Princeton-Review/e/B00GBT2FQQ/ref=zg_bs_g_227627_d_sccl_27_bl/130-9397882-2019968
+                      - generic [ref=e1230]: The Princeton Review
+                    - link "4.6 out of 5 stars, 354 ratings" [ref=e1233]:
+                      - /url: /product-reviews/0451487788/ref=zg_bs_g_227627_d_sccl_27_cr/130-9397882-2019968
+                      - generic [ref=e1235]: 4.6 out of 5 stars
+                      - text: "354"
+                    - generic [ref=e1236]: Paperback
+                    - link "INR 2,025.49" [ref=e1240]:
+                      - /url: /Biology-Coloring-Workbook-2nd-Easier/dp/0451487788/ref=zg_bs_g_227627_d_sccl_27/130-9397882-2019968?psc=1
+                      - generic [ref=e1242]: INR 2,025.49
+            - listitem [ref=e1243]:
+              - generic [ref=e1247]:
+                - generic [ref=e1248]: "#28"
+                - generic [ref=e1252] [cursor=pointer]:
+                  - link [ref=e1253]:
+                    - /url: /CEN%C2%AE-Study-Guide-Paper-Copy/dp/1737427745/ref=zg_bs_g_227627_d_sccl_28/130-9397882-2019968?psc=1
+                    - img [ref=e1255]
+                  - generic [ref=e1257]:
+                    - link "CEN® Study Guide Paper Copy" [ref=e1258]:
+                      - /url: /CEN%C2%AE-Study-Guide-Paper-Copy/dp/1737427745/ref=zg_bs_g_227627_d_sccl_28/130-9397882-2019968?psc=1
+                      - generic [ref=e1260]: CEN® Study Guide Paper Copy
+                    - link "Pamela Bartley" [ref=e1262]:
+                      - /url: /Pamela-Bartley/e/B09D8SZDSV/ref=zg_bs_g_227627_d_sccl_28_bl/130-9397882-2019968
+                      - generic [ref=e1263]: Pamela Bartley
+                    - link "4.8 out of 5 stars, 425 ratings" [ref=e1266]:
+                      - /url: /product-reviews/1737427745/ref=zg_bs_g_227627_d_sccl_28_cr/130-9397882-2019968
+                      - generic [ref=e1268]: 4.8 out of 5 stars
+                      - text: "425"
+                    - generic [ref=e1269]: Paperback
+                    - link "INR 3,864.76" [ref=e1273]:
+                      - /url: /CEN%C2%AE-Study-Guide-Paper-Copy/dp/1737427745/ref=zg_bs_g_227627_d_sccl_28/130-9397882-2019968?psc=1
+                      - generic [ref=e1275]: INR 3,864.76
+            - listitem [ref=e1276]:
+              - generic [ref=e1280]:
+                - generic [ref=e1281]: "#29"
+                - generic [ref=e1285] [cursor=pointer]:
+                  - link [ref=e1286]:
+                    - /url: /NHA-CCMA-Study-Guide-2024-2025/dp/1998805603/ref=zg_bs_g_227627_d_sccl_29/130-9397882-2019968?psc=1
+                    - img [ref=e1288]
+                  - generic [ref=e1290]:
+                    - 'link "NHA CCMA Study Guide 2026-2027: Complete Review + 3240 Questions and Detailed Answer Explanations for the Certified Clinical Medical Assistant Exam (18 Full-Length Exams)" [ref=e1291]':
+                      - /url: /NHA-CCMA-Study-Guide-2024-2025/dp/1998805603/ref=zg_bs_g_227627_d_sccl_29/130-9397882-2019968?psc=1
+                      - generic [ref=e1293]: "NHA CCMA Study Guide 2026-2027: Complete Review + 3240 Questions and Detailed Answer Explanations for the Certified Clinical Medical Assistant Exam (18 Full-Length Exams)"
+                    - link "Newstone Test Prep" [ref=e1295]:
+                      - /url: /Newstone-Test-Prep/e/B09W9ZZHNM/ref=zg_bs_g_227627_d_sccl_29_bl/130-9397882-2019968
+                      - generic [ref=e1296]: Newstone Test Prep
+                    - link "4.7 out of 5 stars, 178 ratings" [ref=e1299]:
+                      - /url: /product-reviews/1998805603/ref=zg_bs_g_227627_d_sccl_29_cr/130-9397882-2019968
+                      - generic [ref=e1301]: 4.7 out of 5 stars
+                      - text: "178"
+                    - generic [ref=e1302]: Paperback
+                    - link "INR 2,811.43" [ref=e1306]:
+                      - /url: /NHA-CCMA-Study-Guide-2024-2025/dp/1998805603/ref=zg_bs_g_227627_d_sccl_29/130-9397882-2019968?psc=1
+                      - generic [ref=e1308]: INR 2,811.43
+            - listitem [ref=e1309]:
+              - generic [ref=e1313]:
+                - generic [ref=e1314]: "#30"
+                - generic [ref=e1316] [cursor=pointer]:
+                  - generic [ref=e1318]:
+                    - link [ref=e1319]:
+                      - /url: /EMT-Flashcard-Book-Test-Preparation/dp/0738612472/ref=zg_bs_g_227627_d_sccl_30/130-9397882-2019968?psc=1
+                      - img [ref=e1321]
+                    - generic [ref=e1323]:
+                      - link "EMT Flashcard Book, 4th Ed. (EMT Test Preparation)" [ref=e1324]:
+                        - /url: /EMT-Flashcard-Book-Test-Preparation/dp/0738612472/ref=zg_bs_g_227627_d_sccl_30/130-9397882-2019968?psc=1
+                        - generic [ref=e1326]: EMT Flashcard Book, 4th Ed. (EMT Test Preparation)
+                      - link "Jeffrey Lindsey Ph.D." [ref=e1328]:
+                        - /url: /Jeffrey-Lindsey-Ph-D/e/B003VOY030/ref=zg_bs_g_227627_d_sccl_30_bl/130-9397882-2019968
+                        - generic [ref=e1329]: Jeffrey Lindsey Ph.D.
+                      - link "4.7 out of 5 stars, 1,381 ratings" [ref=e1332]:
+                        - /url: /product-reviews/0738612472/ref=zg_bs_g_227627_d_sccl_30_cr/130-9397882-2019968
+                        - generic [ref=e1334]: 4.7 out of 5 stars
+                        - text: 1,381
+                      - generic [ref=e1335]: Paperback
+                      - link "INR 1,809.67" [ref=e1339]:
+                        - /url: /EMT-Flashcard-Book-Test-Preparation/dp/0738612472/ref=zg_bs_g_227627_d_sccl_30/130-9397882-2019968?psc=1
+                        - generic [ref=e1341]: INR 1,809.67
+                  - generic [ref=e1342]: 2 formats available
+            - text: 
+          - navigation "pagination" [ref=e1343]:
+            - list [ref=e1344]:
+              - listitem [ref=e1345]: Previous page
+              - listitem "Page 1" [ref=e1346]:
+                - link "1" [ref=e1347] [cursor=pointer]:
+                  - /url: /best-sellers-books-Amazon/zgbs/books/227627/ref=zg_bs_pg_1_books?_encoding=UTF8&pg=1
+              - listitem "Page 2" [ref=e1348]:
+                - link "2" [ref=e1349] [cursor=pointer]:
+                  - /url: /best-sellers-books-Amazon/zgbs/books/227627/ref=zg_bs_pg_2_books?_encoding=UTF8&pg=2
+              - listitem [ref=e1350]:
+                - link "Next page" [ref=e1351] [cursor=pointer]:
+                  - /url: /best-sellers-books-Amazon/zgbs/books/227627/ref=zg_bs_pg_2_books?_encoding=UTF8&pg=2
+                  - text: Next page
+  - complementary "Your recently viewed items and featured recommendations"
+  - generic [ref=e1352]:
+    - button "Back to top" [ref=e1353] [cursor=pointer]:
+      - generic [ref=e1354]: Back to top
+    - generic [ref=e1355]:
+      - generic [ref=e1356]:
+        - heading "Get to Know Us" [level=6] [ref=e1357]
+        - list [ref=e1358]:
+          - listitem [ref=e1359]:
+            - link "Careers" [ref=e1360] [cursor=pointer]:
+              - /url: https://www.amazon.jobs
+          - listitem [ref=e1361]:
+            - link "Blog" [ref=e1362] [cursor=pointer]:
+              - /url: https://blog.aboutamazon.com/?utm_source=gateway&utm_medium=footer
+          - listitem [ref=e1363]:
+            - link "About Amazon" [ref=e1364] [cursor=pointer]:
+              - /url: https://www.aboutamazon.com/?utm_source=gateway&utm_medium=footer
+          - listitem [ref=e1365]:
+            - link "Investor Relations" [ref=e1366] [cursor=pointer]:
+              - /url: https://www.amazon.com/ir
+          - listitem [ref=e1367]:
+            - link "Amazon Devices" [ref=e1368] [cursor=pointer]:
+              - /url: /gp/browse.html?node=2102313011&ref_=footer_devices
+          - listitem [ref=e1369]:
+            - link "Amazon Science" [ref=e1370] [cursor=pointer]:
+              - /url: https://www.amazon.science
+      - generic [ref=e1372]:
+        - heading "Make Money with Us" [level=6] [ref=e1373]
+        - list [ref=e1374]:
+          - listitem [ref=e1375]:
+            - link "Sell products on Amazon" [ref=e1376] [cursor=pointer]:
+              - /url: https://services.amazon.com/sell.html?ld=AZFSSOA&ref_=footer_soa
+          - listitem [ref=e1377]:
+            - link "Sell on Amazon Business" [ref=e1378] [cursor=pointer]:
+              - /url: https://services.amazon.com/amazon-business.html?ld=usb2bunifooter&ref_=footer_b2b
+          - listitem [ref=e1379]:
+            - link "Sell apps on Amazon" [ref=e1380] [cursor=pointer]:
+              - /url: https://developer.amazon.com
+          - listitem [ref=e1381]:
+            - link "Become an Affiliate" [ref=e1382] [cursor=pointer]:
+              - /url: https://affiliate-program.amazon.com/
+          - listitem [ref=e1383]:
+            - link "Advertise Your Products" [ref=e1384] [cursor=pointer]:
+              - /url: https://advertising.amazon.com/?ref=ext_amzn_ftr
+          - listitem [ref=e1385]:
+            - link "Self-Publish with Us" [ref=e1386] [cursor=pointer]:
+              - /url: /gp/seller-account/mm-summary-page.html?ld=AZFooterSelfPublish&topic=200260520&ref_=footer_publishing
+          - listitem [ref=e1387]:
+            - link "Host an Amazon Hub" [ref=e1388] [cursor=pointer]:
+              - /url: https://go.thehub-amazon.com/amazon-hub-locker
+          - listitem [ref=e1389]:
+            - text: ›
+            - link "See More Make Money with Us" [ref=e1390] [cursor=pointer]:
+              - /url: /b/?node=18190131011&ld=AZUSSOA-seemore&ref_=footer_seemore
+      - generic [ref=e1392]:
+        - heading "Amazon Payment Products" [level=6] [ref=e1393]
+        - list [ref=e1394]:
+          - listitem [ref=e1395]:
+            - link "Amazon Business Card" [ref=e1396] [cursor=pointer]:
+              - /url: /dp/B07984JN3L?plattr=ACOMFO&ie=UTF-8
+          - listitem [ref=e1397]:
+            - link "Shop with Points" [ref=e1398] [cursor=pointer]:
+              - /url: /gp/browse.html?node=16218619011&ref_=footer_swp
+          - listitem [ref=e1399]:
+            - link "Reload Your Balance" [ref=e1400] [cursor=pointer]:
+              - /url: /dp/B0CHTVMXZJ?th=1?ref_=footer_reload_us
+          - listitem [ref=e1401]:
+            - link "Amazon Currency Converter" [ref=e1402] [cursor=pointer]:
+              - /url: /gp/browse.html?node=388305011&ref_=footer_tfx
+      - generic [ref=e1404]:
+        - heading "Let Us Help You" [level=6] [ref=e1405]
+        - list [ref=e1406]:
+          - listitem [ref=e1407]:
+            - link "Amazon and COVID-19" [ref=e1408] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?nodeId=GDFU3JS5AL6SYHRD&ref_=footer_covid
+          - listitem [ref=e1409]:
+            - link "Your Account" [ref=e1410] [cursor=pointer]:
+              - /url: https://www.amazon.com/gp/css/homepage.html?ref_=footer_ya
+          - listitem [ref=e1411]:
+            - link "Your Orders" [ref=e1412] [cursor=pointer]:
+              - /url: https://www.amazon.com/gp/css/order-history?ref_=footer_yo
+          - listitem [ref=e1413]:
+            - link "Shipping Rates & Policies" [ref=e1414] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?nodeId=468520&ref_=footer_shiprates
+          - listitem [ref=e1415]:
+            - link "Returns & Replacements" [ref=e1416] [cursor=pointer]:
+              - /url: /gp/css/returns/homepage.html?ref_=footer_hy_f_4
+          - listitem [ref=e1417]:
+            - link "Manage Your Content and Devices" [ref=e1418] [cursor=pointer]:
+              - /url: /gp/digital/fiona/manage?ref_=footer_myk
+          - listitem [ref=e1419]:
+            - link "Help" [ref=e1420] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?nodeId=508510&ref_=footer_gw_m_b_he
+    - generic [ref=e1422]:
+      - link "Amazon US Home" [ref=e1425] [cursor=pointer]:
+        - /url: /?ref_=footer_logo
+      - generic [ref=e1428]:
+        - generic [ref=e1429]:
+          - link "Choose a language for shopping. Current selection is English." [ref=e1430] [cursor=pointer]:
+            - /url: /customer-preferences/edit?ie=UTF8&preferencesReturnUrl=%2F&ref_=footer_lang
+            - generic [ref=e1432]: English
+          - button "Expand to Change Language or Country" [ref=e1433] [cursor=pointer]
+        - link "₹ INR - Indian Rupee" [ref=e1434] [cursor=pointer]:
+          - /url: /customer-preferences/edit?ie=UTF8&ref_=footer_cop&preferencesReturnUrl=%2Fgp%2Fbestsellers%2Fbooks%2F227627gp%2Fbestsellers%2Fbooks%2F227627
+          - generic [ref=e1435]: ₹
+          - generic [ref=e1436]: INR - Indian Rupee
+        - button "Choose a country/region for shopping. The current selection is United States." [ref=e1437] [cursor=pointer]:
+          - generic [ref=e1439]: United States
+    - navigation "More on Amazon" [ref=e1440]:
+      - generic "More on Amazon" [ref=e1441]:
+        - list [ref=e1442]:
+          - listitem [ref=e1443]:
+            - link "Amazon Music Stream millions of songs" [ref=e1444] [cursor=pointer]:
+              - /url: https://music.amazon.com?ref=dm_aff_amz_com
+              - heading "Amazon Music" [level=5] [ref=e1445]
+              - generic [ref=e1446]:
+                - text: Stream millions
+                - text: of songs
+          - listitem [ref=e1447]
+          - listitem [ref=e1448]:
+            - link "Amazon Ads Reach customers wherever they spend their time" [ref=e1449] [cursor=pointer]:
+              - /url: https://advertising.amazon.com/?ref=footer_advtsing_amzn_com
+              - heading "Amazon Ads" [level=5] [ref=e1450]
+              - generic [ref=e1451]:
+                - text: Reach customers
+                - text: wherever they
+                - text: spend their time
+          - listitem [ref=e1452]
+          - listitem [ref=e1453]:
+            - link "6pm Score deals on fashion brands" [ref=e1454] [cursor=pointer]:
+              - /url: https://www.6pm.com
+              - heading "6pm" [level=5] [ref=e1455]
+              - generic [ref=e1456]:
+                - text: Score deals
+                - text: on fashion brands
+          - listitem [ref=e1457]
+          - listitem [ref=e1458]:
+            - link "AbeBooks Books, art & collectibles" [ref=e1459] [cursor=pointer]:
+              - /url: https://www.abebooks.com
+              - heading "AbeBooks" [level=5] [ref=e1460]
+              - generic [ref=e1461]:
+                - text: Books, art
+                - text: "& collectibles"
+          - listitem [ref=e1462]
+          - listitem [ref=e1463]:
+            - link "ACX Audiobook Publishing Made Easy" [ref=e1464] [cursor=pointer]:
+              - /url: https://www.acx.com/
+              - heading "ACX" [level=5] [ref=e1465]
+              - generic [ref=e1466]:
+                - text: Audiobook Publishing
+                - text: Made Easy
+          - listitem [ref=e1467]
+          - listitem [ref=e1468]:
+            - link "Sell on Amazon Start a Selling Account" [ref=e1469] [cursor=pointer]:
+              - /url: https://sell.amazon.com/?ld=AZUSSOA-footer-aff&ref_=footer_sell
+              - heading "Sell on Amazon" [level=5] [ref=e1470]
+              - generic [ref=e1471]: Start a Selling Account
+          - listitem [ref=e1472]
+          - listitem [ref=e1473]:
+            - link "Veeqo Shipping Software Inventory Management" [ref=e1474] [cursor=pointer]:
+              - /url: https://www.veeqo.com/?utm_source=amazon&utm_medium=website&utm_campaign=footer
+              - heading "Veeqo" [level=5] [ref=e1475]
+              - generic [ref=e1476]:
+                - text: Shipping Software
+                - text: Inventory Management
+        - list [ref=e1477]:
+          - listitem [ref=e1478]:
+            - link "Amazon Business Everything For Your Business" [ref=e1479] [cursor=pointer]:
+              - /url: /business?ref_=footer_retail_b2b
+              - heading "Amazon Business" [level=5] [ref=e1480]
+              - generic [ref=e1481]:
+                - text: Everything For
+                - text: Your Business
+          - listitem [ref=e1482]
+          - listitem [ref=e1483]:
+            - link "AmazonGlobal Ship Orders Internationally" [ref=e1484] [cursor=pointer]:
+              - /url: /gp/browse.html?node=20338496011&ref_=footer_amazonglobal
+              - heading "AmazonGlobal" [level=5] [ref=e1485]
+              - generic [ref=e1486]:
+                - text: Ship Orders
+                - text: Internationally
+          - listitem [ref=e1487]
+          - listitem [ref=e1488]:
+            - link "Amazon Web Services Scalable Cloud Computing Services" [ref=e1489] [cursor=pointer]:
+              - /url: https://aws.amazon.com/what-is-cloud-computing/?sc_channel=EL&sc_campaign=amazonfooter
+              - heading "Amazon Web Services" [level=5] [ref=e1490]
+              - generic [ref=e1491]:
+                - text: Scalable Cloud
+                - text: Computing Services
+          - listitem [ref=e1492]
+          - listitem [ref=e1493]:
+            - link "Audible Listen to Books & Original Audio Performances" [ref=e1494] [cursor=pointer]:
+              - /url: https://www.audible.com
+              - heading "Audible" [level=5] [ref=e1495]
+              - generic [ref=e1496]:
+                - text: Listen to Books & Original
+                - text: Audio Performances
+          - listitem [ref=e1497]
+          - listitem [ref=e1498]:
+            - link "Box Office Mojo Find Movie Box Office Data" [ref=e1499] [cursor=pointer]:
+              - /url: https://www.boxofficemojo.com/?ref_=amzn_nav_ftr
+              - heading "Box Office Mojo" [level=5] [ref=e1500]
+              - generic [ref=e1501]:
+                - text: Find Movie
+                - text: Box Office Data
+          - listitem [ref=e1502]
+          - listitem [ref=e1503]:
+            - link "Goodreads Book reviews & recommendations" [ref=e1504] [cursor=pointer]:
+              - /url: https://www.goodreads.com
+              - heading "Goodreads" [level=5] [ref=e1505]
+              - generic [ref=e1506]:
+                - text: Book reviews
+                - text: "& recommendations"
+          - listitem [ref=e1507]
+          - listitem [ref=e1508]:
+            - link "IMDb Movies, TV & Celebrities" [ref=e1509] [cursor=pointer]:
+              - /url: https://www.imdb.com
+              - heading "IMDb" [level=5] [ref=e1510]
+              - generic [ref=e1511]:
+                - text: Movies, TV
+                - text: "& Celebrities"
+        - list [ref=e1512]:
+          - listitem [ref=e1513]:
+            - link "IMDbPro Get Info Entertainment Professionals Need" [ref=e1514] [cursor=pointer]:
+              - /url: https://pro.imdb.com?ref_=amzn_nav_ftr
+              - heading "IMDbPro" [level=5] [ref=e1515]
+              - generic [ref=e1516]:
+                - text: Get Info Entertainment
+                - text: Professionals Need
+          - listitem [ref=e1517]
+          - listitem [ref=e1518]:
+            - link "Kindle Direct Publishing Indie Digital & Print Publishing Made Easy" [ref=e1519] [cursor=pointer]:
+              - /url: https://kdp.amazon.com
+              - heading "Kindle Direct Publishing" [level=5] [ref=e1520]
+              - generic [ref=e1521]:
+                - text: Indie Digital & Print Publishing
+                - text: Made Easy
+          - listitem [ref=e1522]
+          - listitem [ref=e1523]:
+            - link "Prime Video Direct Video Distribution Made Easy" [ref=e1524] [cursor=pointer]:
+              - /url: https://videodirect.amazon.com/home/landing
+              - heading "Prime Video Direct" [level=5] [ref=e1525]
+              - generic [ref=e1526]:
+                - text: Video Distribution
+                - text: Made Easy
+          - listitem [ref=e1527]
+          - listitem [ref=e1528]:
+            - link "Shopbop Designer Fashion Brands" [ref=e1529] [cursor=pointer]:
+              - /url: https://www.shopbop.com
+              - heading "Shopbop" [level=5] [ref=e1530]
+              - generic [ref=e1531]:
+                - text: Designer
+                - text: Fashion Brands
+          - listitem [ref=e1532]
+          - listitem [ref=e1533]:
+            - link "Woot! Deals and Shenanigans" [ref=e1534] [cursor=pointer]:
+              - /url: https://www.woot.com/
+              - heading "Woot!" [level=5] [ref=e1535]
+              - generic [ref=e1536]:
+                - text: Deals and
+                - text: Shenanigans
+          - listitem [ref=e1537]
+          - listitem [ref=e1538]:
+            - link "Zappos Shoes & Clothing" [ref=e1539] [cursor=pointer]:
+              - /url: https://www.zappos.com
+              - heading "Zappos" [level=5] [ref=e1540]
+              - generic [ref=e1541]:
+                - text: Shoes &
+                - text: Clothing
+          - listitem [ref=e1542]
+          - listitem [ref=e1543]:
+            - link "Ring Smart Home Security Systems" [ref=e1544] [cursor=pointer]:
+              - /url: https://ring.com
+              - heading "Ring" [level=5] [ref=e1545]
+              - generic [ref=e1546]:
+                - text: Smart Home
+                - text: Security Systems
+        - list [ref=e1547]:
+          - listitem [ref=e1548]
+          - listitem [ref=e1549]
+          - listitem [ref=e1550]:
+            - link "eero WiFi Stream 4K Video in Every Room" [ref=e1551] [cursor=pointer]:
+              - /url: https://eero.com/
+              - heading "eero WiFi" [level=5] [ref=e1552]
+              - generic [ref=e1553]:
+                - text: Stream 4K Video
+                - text: in Every Room
+          - listitem [ref=e1554]
+          - listitem [ref=e1555]:
+            - link "Blink Smart Security for Every Home" [ref=e1556] [cursor=pointer]:
+              - /url: https://blinkforhome.com/?ref=nav_footer
+              - heading "Blink" [level=5] [ref=e1557]
+              - generic [ref=e1558]:
+                - text: Smart Security
+                - text: for Every Home
+          - listitem [ref=e1559]
+          - listitem [ref=e1560]:
+            - link "Neighbors App Real-Time Crime & Safety Alerts" [ref=e1561] [cursor=pointer]:
+              - /url: https://shop.ring.com/pages/neighbors-app
+              - heading "Neighbors App" [level=5] [ref=e1562]
+              - generic [ref=e1563]:
+                - text: Real-Time Crime
+                - text: "& Safety Alerts"
+          - listitem [ref=e1564]
+          - listitem [ref=e1565]:
+            - link "PillPack Pharmacy Simplified" [ref=e1566] [cursor=pointer]:
+              - /url: https://www.pillpack.com
+              - heading "PillPack" [level=5] [ref=e1567]
+              - generic [ref=e1568]: Pharmacy Simplified
+          - listitem [ref=e1569]
+          - listitem [ref=e1570]
+          - listitem [ref=e1571]
+          - listitem [ref=e1572]
+    - generic [ref=e1573]:
+      - list [ref=e1574]:
+        - listitem [ref=e1575]:
+          - link "Conditions of Use" [ref=e1576] [cursor=pointer]:
+            - /url: /gp/help/customer/display.html?nodeId=508088&ref_=footer_cou
+        - listitem [ref=e1577]:
+          - link "Privacy Notice" [ref=e1578] [cursor=pointer]:
+            - /url: /gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ&ref_=footer_privacy
+        - listitem [ref=e1579]:
+          - link "Consumer Health Data Privacy Disclosure" [ref=e1580] [cursor=pointer]:
+            - /url: /gp/help/customer/display.html?ie=UTF8&nodeId=TnACMrGVghHocjL8KB&ref_=footer_consumer_health_data_privacy
+        - listitem [ref=e1581]:
+          - link "Your Ads Privacy Choices" [ref=e1582] [cursor=pointer]:
+            - /url: /privacyprefs?ref_=footer_iba
+        - listitem [ref=e1583]
+      - generic [ref=e1585]: © 1996-2026, Amazon.com, Inc. or its affiliates

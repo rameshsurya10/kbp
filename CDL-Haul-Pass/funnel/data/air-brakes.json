@@ -1,0 +1,148 @@
+{
+  "slug": "air-brakes",
+  "title": "CDL Air Brakes Practice Test",
+  "passing": 80,
+  "note": "These are original practice questions for the CDL Air Brakes knowledge test. The real test is about 25 questions and you need 80% to pass. Numbers are typical values taught in state CDL manuals; your state's manual is the final word.",
+  "questions": [
+    {
+      "topic": "The test",
+      "q": "Passing the air brakes test removes which restriction from your CDL?",
+      "options": ["The \"K\" restriction", "The \"L\" restriction", "The \"N\" restriction", "The \"Z\" restriction"],
+      "answer": 1,
+      "explain": "Passing the air brakes test removes the \"L\" (no air brakes) restriction. Without it, you can't drive most trucks and buses."
+    },
+    {
+      "topic": "The test",
+      "q": "Besides passing the written test, what else must you do to clear the \"L\" restriction?",
+      "options": ["Hold the license for one year", "Take the skills test in a vehicle with air brakes", "Pass a separate background check", "Pay a federal fee"],
+      "answer": 1,
+      "explain": "You must also take your road (skills) test in a vehicle equipped with air brakes. Testing in a non-air-brake vehicle leaves the \"L\" restriction on your license."
+    },
+    {
+      "topic": "How they work",
+      "q": "The air brakes on a heavy vehicle are really three systems: service, parking, and:",
+      "options": ["Hydraulic", "Emergency", "Electric", "Trailer"],
+      "answer": 1,
+      "explain": "The three systems are service (normal driving), parking (holds you when parked), and emergency (stops you if the brakes fail)."
+    },
+    {
+      "topic": "The parts",
+      "q": "The governor stops the compressor from pumping (cut-out) at about:",
+      "options": ["60 psi", "100 psi", "125 psi", "150 psi"],
+      "answer": 2,
+      "explain": "The governor cuts out — stops the compressor — at about 125 psi, and cuts in again at about 100 psi."
+    },
+    {
+      "topic": "The parts",
+      "q": "The governor lets the compressor start pumping again (cut-in) at about:",
+      "options": ["60 psi", "100 psi", "125 psi", "150 psi"],
+      "answer": 1,
+      "explain": "Cut-in is about 100 psi. Remember: in at 100, out at 125 — 25 apart."
+    },
+    {
+      "topic": "The parts",
+      "q": "Why must the air tanks be drained?",
+      "options": ["Water and oil collect and can cause problems such as freezing", "To lower the cut-out pressure", "To cool the engine", "To add brake fluid"],
+      "answer": 0,
+      "explain": "Compressed air carries water and compressor oil. They settle in the tanks and can freeze in cold weather, so you drain them — a manual drain at the end of each driving day."
+    },
+    {
+      "topic": "The parts",
+      "q": "The safety valve is usually set to open at:",
+      "options": ["100 psi", "125 psi", "150 psi", "200 psi"],
+      "answer": 2,
+      "explain": "The safety valve opens at about 150 psi to protect the system from over-pressure. If it releases air, something is wrong."
+    },
+    {
+      "topic": "Spring brakes",
+      "q": "During normal driving, what holds the spring brakes off?",
+      "options": ["Brake fluid", "Air pressure", "The parking knob", "The stop-light switch"],
+      "answer": 1,
+      "explain": "Air pressure holds the spring brakes off. If air is lost, the springs apply the brakes — that's the air-brake fail-safe."
+    },
+    {
+      "topic": "Spring brakes",
+      "q": "Spring brakes come fully on by themselves at about:",
+      "options": ["20 to 45 psi", "55 to 75 psi", "85 to 100 psi", "125 to 150 psi"],
+      "answer": 0,
+      "explain": "Spring brakes apply on their own at about 20 to 45 psi. But you should stop at the low-air warning (around 60), not wait for this."
+    },
+    {
+      "topic": "The numbers",
+      "q": "The low air pressure warning must come on before pressure drops below about:",
+      "options": ["20 psi", "40 psi", "60 psi", "100 psi"],
+      "answer": 2,
+      "explain": "The warning comes on before about 60 psi. It's your cue to stop safely while the service brakes still work."
+    },
+    {
+      "topic": "The numbers",
+      "q": "Which comes on at a HIGHER pressure — the low air warning or the spring brakes?",
+      "options": ["The spring brakes", "The low air warning", "They are the same", "Neither has a set pressure"],
+      "answer": 1,
+      "explain": "The warning (about 60) comes on higher and earlier than the spring brakes (20–45). The light warns you before the brakes act on their own."
+    },
+    {
+      "topic": "The numbers",
+      "q": "With the engine off and the brakes RELEASED, a single vehicle should lose no more than:",
+      "options": ["2 psi per minute", "4 psi per minute", "6 psi per minute", "8 psi per minute"],
+      "answer": 0,
+      "explain": "Released, a single vehicle loses no more than 2 psi/min. Add 1 for the pedal (applied = 3) and 1 for a trailer (combination)."
+    },
+    {
+      "topic": "The numbers",
+      "q": "With the engine off and the brakes APPLIED, a combination vehicle should lose no more than:",
+      "options": ["2 psi per minute", "4 psi per minute", "6 psi per minute", "8 psi per minute"],
+      "answer": 1,
+      "explain": "Applied + combination is the loosest case: 4 psi/min. Anchor on 2 (released/single), then +1 for the pedal and +1 for the trailer."
+    },
+    {
+      "topic": "Dual systems",
+      "q": "Before driving a dual air system, build pressure to at least:",
+      "options": ["60 psi in one system", "100 psi in both systems", "125 psi in the primary", "20 psi in either"],
+      "answer": 1,
+      "explain": "Build at least 100 psi in both the primary and secondary systems before driving."
+    },
+    {
+      "topic": "Controls",
+      "q": "The parking brake control knob is:",
+      "options": ["Yellow and diamond-shaped", "Red and eight-sided", "Blue and round", "Black and square"],
+      "answer": 0,
+      "explain": "The parking brake knob is yellow and diamond-shaped. The red eight-sided (octagon) knob is the trailer air supply."
+    },
+    {
+      "topic": "Inspection",
+      "q": "What is the FIRST step of the seven-step air brake check?",
+      "options": ["Test the low air warning", "Test the governor cut-out and cut-in", "Test the service brakes", "Test the air build-up"],
+      "answer": 1,
+      "explain": "Step 1 is the governor. The mnemonic is \"Good Run Around, Wait Some Before Stop\" — Governor, Released leak, Applied leak, Warning, Spring, Build-up, Service."
+    },
+    {
+      "topic": "Inspection",
+      "q": "When you pull on a slack adjuster by hand, it should move no more than about:",
+      "options": ["One inch", "Four inches", "Eight inches", "It should never move"],
+      "answer": 0,
+      "explain": "In the driver check, a slack adjuster should move no more than about one inch. More than that usually means the brakes need adjusting."
+    },
+    {
+      "topic": "Using the brakes",
+      "q": "Brake fade is caused mainly by:",
+      "options": ["Cold weather", "Too much heat from overusing the brakes", "Low tire pressure", "New brake linings"],
+      "answer": 1,
+      "explain": "Fade comes from heat. Overheated linings grip less and the drum expands, so you press harder for less braking. Use a low gear on long grades."
+    },
+    {
+      "topic": "Using the brakes",
+      "q": "Before a long, steep downgrade, you should:",
+      "options": ["Shift to a higher gear", "Select the proper low gear at the top", "Drain the air tanks", "Release the parking brake"],
+      "answer": 1,
+      "explain": "Pick your low gear at the top, before speed builds — a heavy vehicle can be impossible to downshift once it's rolling fast."
+    },
+    {
+      "topic": "ABS",
+      "q": "Which is TRUE about anti-lock brakes (ABS)?",
+      "options": ["They always shorten your stopping distance", "They help you keep steering control during hard braking", "They do the braking for you", "They let you safely drive faster"],
+      "answer": 1,
+      "explain": "ABS helps you keep steering control by preventing wheel lockup. It does not shorten stopping distance or change how you normally brake."
+    }
+  ]
+}

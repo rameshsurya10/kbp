@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>PTCB Exam Prep 2026-2027 — Kindle Thumbnail</title>
+<style>
+  /*
+   * Kindle thumbnail target: 1600 × 2560 px (aspect 1.6:1) ideal.
+   * Page 6.00 × 9.60 in → pdftoppm -r 267 yields 1602 × 2564 px.
+   *
+   * The 5:01 PM GPT image is 1003 × 1568 px (aspect 1.563).
+   * background-size: contain preserves the full image with a small
+   * teal letterbox top + bottom (~0.11 in each) blending into the
+   * cover's teal field. Zero crop, zero distortion.
+   */
+  @page {
+    size: 6in 9.6in;
+    margin: 0;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    width: 6in;
+    height: 9.6in;
+    background: #1F4E5F;
+  }
+  .cover {
+    width: 6in;
+    height: 9.6in;
+    background-image: url("front-ebook.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+    background-color: #1F4E5F;
+  }
+</style>
+</head>
+<body>
+  <div class="cover"></div>
+</body>
+</html>

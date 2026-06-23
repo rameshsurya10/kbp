@@ -1,0 +1,282 @@
+/*
+ * PTCB Exam Prep 2026-2027 — KDP interior stylesheet
+ * Trim: 8.5 × 11 in (paperback)
+ * Page-edge bar positions and three-weight drug-card typography per
+ * research/deep-rd-usability-patterns.md.
+ */
+
+/*
+ * KDP margin spec for 151-300 page books (B&W white paper):
+ *   - Gutter (inner): minimum 0.5 in
+ *   - Outer / top / bottom: minimum 0.25 in
+ *
+ * Using uniform 0.75 in margins all around. This is well above every KDP
+ * minimum AND avoids KDP's automated checker misreading alternating
+ * :left/:right margins as "left margin too small" on even pages.
+ */
+@page {
+    size: 8.5in 11in;
+    margin: 0.75in;
+    @bottom-center {
+        content: counter(page);
+        font-family: "Inter", "Helvetica", sans-serif;
+        font-size: 8pt;
+        color: #666;
+    }
+}
+
+/* ------- type stack ------- */
+
+body {
+    font-family: "Source Serif Pro", Georgia, "Liberation Serif", serif;
+    font-size: 11pt;
+    line-height: 14.5pt;
+    color: #1A1A1A;
+    text-align: left;
+    hyphens: none;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: "Inter", "Helvetica", sans-serif;
+    color: #1A1A1A;
+    line-height: 1.2;
+    margin-top: 18pt;
+    margin-bottom: 8pt;
+    page-break-after: avoid;
+}
+
+h1 {
+    font-size: 28pt;
+    font-weight: 600;
+    page-break-before: always;
+    margin-top: 36pt;
+}
+
+h2 {
+    font-size: 20pt;
+    font-weight: 600;
+}
+
+h3 {
+    font-size: 14pt;
+    font-weight: 500;
+}
+
+h4 {
+    font-size: 12pt;
+    font-weight: 600;
+    font-style: italic;
+}
+
+p {
+    margin: 0 0 8pt 0;
+    orphans: 2;
+    widows: 2;
+}
+
+/* ------- tables -------
+ * Hard cap on width + aggressive word-break prevent drug-card tables
+ * (Part 2.9) and reject-code tables (Part 4) from overflowing the safe
+ * area. Reduced font to 9.5pt to give long drug names room to wrap. */
+
+table {
+    width: 100%;
+    max-width: 100%;
+    table-layout: fixed;
+    border-collapse: collapse;
+    margin: 10pt 0;
+    font-size: 9.5pt;
+    line-height: 12pt;
+    word-wrap: break-word;
+    overflow-wrap: anywhere;
+    overflow: hidden;
+}
+
+th, td {
+    border: 0.5pt solid #CCCCCC;
+    padding: 3pt 5pt;
+    vertical-align: top;
+    text-align: left;
+    word-wrap: break-word;
+    overflow-wrap: anywhere;
+    word-break: break-word;
+    hyphens: auto;
+    overflow: hidden;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Belt and suspenders: nothing escapes the safe area */
+html, body {
+    overflow-wrap: break-word;
+}
+
+/* ------- drug card boxes (Section 2.9, 100 cards) -------
+ * Replaces the 9-column tables (impossible to read at 8.5×11 trim) with a
+ * proper two-column grid of structured card boxes. Each card has a header
+ * row (number, brand, generic, frequency tag) and 5 labelled fields. Looks
+ * like a real drug reference rather than a cramped spreadsheet. */
+
+.drug-cards-container {
+    column-count: 2;
+    column-gap: 14pt;
+    column-fill: balance;
+    margin: 12pt 0;
+}
+
+.drug-card {
+    break-inside: avoid;
+    page-break-inside: avoid;
+    margin: 0 0 8pt 0;
+    padding: 6pt 9pt 7pt 9pt;
+    border: 0.4pt solid #DDDDDD;
+    border-left: 2.5pt solid #1F4E5F;
+    background: #FAFAF7;
+    font-size: 9pt;
+    line-height: 12pt;
+}
+
+.drug-card-head {
+    margin: 0 0 4pt 0;
+    padding-bottom: 3pt;
+    border-bottom: 0.4pt solid #DDDDDD;
+    font-size: 10pt;
+}
+
+.drug-card-head .card-num {
+    color: #888;
+    font-family: "Inter", "Helvetica", sans-serif;
+    font-weight: 600;
+    font-size: 8.5pt;
+}
+
+.drug-card-head .card-brand {
+    font-family: "Inter", "Helvetica", sans-serif;
+    font-weight: 600;
+    color: #1F4E5F;
+}
+
+.drug-card-head .card-generic {
+    color: #555;
+    font-style: italic;
+    font-size: 9pt;
+    margin-left: 3pt;
+}
+
+.drug-card-head .card-freq {
+    float: right;
+    font-family: "Inter", "Helvetica", sans-serif;
+    font-size: 7.5pt;
+    font-weight: 600;
+    padding: 1pt 5pt;
+    border-radius: 2pt;
+    letter-spacing: 0.3pt;
+}
+
+.drug-card-head .freq-high { background: #1F4E5F; color: #FFFFFF; }
+.drug-card-head .freq-med  { background: #B5483A; color: #FFFFFF; }
+.drug-card-head .freq-low  { background: #DDDDDD; color: #555555; }
+
+.drug-card-body {
+    margin: 0;
+}
+
+.dc-field {
+    margin: 1.5pt 0;
+    text-indent: 0;
+}
+
+.dc-field .dc-label {
+    font-family: "Inter", "Helvetica", sans-serif;
+    font-weight: 600;
+    font-size: 7.5pt;
+    color: #1F4E5F;
+    text-transform: uppercase;
+    letter-spacing: 0.3pt;
+    margin-right: 4pt;
+}
+
+th {
+    background: #F5F5F5;
+    font-family: "Inter", "Helvetica", sans-serif;
+    font-weight: 600;
+}
+
+/* Repeat header rows on every page when a table breaks across pages. */
+thead {
+    display: table-header-group;
+}
+
+tr {
+    page-break-inside: avoid;
+}
+
+/* ------- code (used for math worked-steps and worksheet pre-blocks) ------- */
+
+code, pre {
+    font-family: "Source Code Pro", "DejaVu Sans Mono", monospace;
+    font-size: 10pt;
+}
+
+pre {
+    background: #F5F5F5;
+    border: 0.5pt solid #CCCCCC;
+    padding: 8pt;
+    margin: 8pt 0;
+    page-break-inside: avoid;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    max-width: 100%;
+}
+
+code {
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+}
+
+/* ------- common-trap and source-margin callout boxes ------- */
+
+blockquote {
+    border-left: 2pt solid #1A1A1A;
+    margin: 8pt 0 8pt 0;
+    padding: 6pt 10pt;
+    background: #F5F5F5;
+    font-style: italic;
+    font-size: 10.5pt;
+    page-break-inside: avoid;
+}
+
+/* ------- page breaks ------- */
+
+.pagebreak {
+    page-break-after: always;
+}
+
+hr {
+    border: 0;
+    border-top: 0.5pt solid #CCCCCC;
+    margin: 12pt 0;
+}
+
+/* ------- lists ------- */
+
+ul, ol {
+    margin: 4pt 0 8pt 0;
+    padding-left: 18pt;
+}
+
+li {
+    margin-bottom: 2pt;
+}
+
+/* ------- emphasis on drug names (three-weight system) ------- */
+/* Markdown emphasis renders as italic; bold renders as semibold. Brand
+   names appear in plain or small-caps within the manuscript; class labels
+   in Inter via inline spans (not yet used — reserved for v2 expansion). */
+
+strong { font-weight: 600; }
+em { font-style: italic; }

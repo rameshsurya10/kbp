@@ -157,3 +157,86 @@ Things to scrub from any AI-drafted content before commit:
 
 **Better:**
 > The Drug Supply Chain Security Act (DSCSA), passed in 2013, requires the pharmaceutical supply chain to track every prescription drug from manufacturer to dispenser using serialized product identifiers. The January 2026 PTCE outline added DSCSA to the Federal Requirements domain.
+
+---
+
+## Practice Question Quality Standard (post deep R&D, 2026-05-30)
+
+These rules supersede the earlier "Practice question quality bar" section. Source: `research/deep-rd-question-quality.md`.
+
+### The 10-criterion elite question framework
+
+Every question must pass all 10 checks before publishing:
+
+1. **Source-traceable correctness** — the correct answer can be verified against a primary source (PTCB, FDA, DEA, HHS, USP, etc.); the source goes in the rationale or the Auditable Source Margin
+2. **Single defensible answer** — exactly one option is correct under any reasonable interpretation
+3. **Distractor plausibility** — every wrong option could be chosen by a candidate who knows ~50% of the material
+4. **Domain vocabulary parity** — the question uses terms defined in the chapter or its predecessors; no out-of-vocabulary surprises
+5. **Stem self-containment** — the question stem stands alone; no "see Q22 above"
+6. **Reading level** — Flesch-Kincaid ≤10; sentences ≤25 words; technical terms only after first introduction
+7. **One concept under test** — no double-barreled questions; if the question asks two things, split it
+8. **Exam-format fidelity** — 4-option MCQ, no "all/none of the above", no true/false hybrid, no Likert scales
+9. **Rationale tied to chapter** — every rationale ends with `(See [chapter.section])`
+10. **Verifiability stamp** — every fact-sensitive question carries an Auditable Source Margin tag the CPhT reviewer can confirm
+
+### The 4-move rationale structure (mandatory for all Part 7 Qs)
+
+Every full-test and drill-kit answer key uses exactly this structure:
+
+```
+**Q[N]: [LETTER]** — [STATE: 1 sentence stating why the correct answer is correct, with source.]
+[DEFEND: 1 sentence defending the correct answer against the closest distractor.]
+[ELIMINATE: 1 sentence eliminating the top distractor by name.]
+[REFERENCE: (See [chapter.section]) — back-reference to the teaching section.]
+```
+
+Target length: 35–80 words. Chapter-end Qs may use a shorter 2-move rationale (state + reference); Part 7 Qs always use 4-move.
+
+### The 5 distractor-design rules
+
+1. **Off-by-one** — wrong by one decimal place, one zero, or one unit conversion
+2. **Mechanism-vs-class swap** — drug from the same class but wrong mechanism (or vice versa)
+3. **Schedule mix-up** — Schedule III drug labeled as II, Schedule IV labeled as III, etc.
+4. **Decimal / unit trap** — mg vs mcg vs g; mL vs L; teaspoon vs tablespoon
+5. **Plausible non-compliant shortcut** — what the candidate would do if they forgot the federal rule
+
+Wrong options must come from these five buckets in some combination. No joke distractors, no jargon-soup options, no near-blank options.
+
+### Option-length parity rule
+
+Across all four options of a question, character count must vary by ≤ ±5 words from the median. Length asymmetry telegraphs the correct answer ("the longest option is usually right"). Editor scans length on every Q.
+
+### Bloom-adapted difficulty distribution (across 1,245 Qs)
+
+| Band | Description | Target % | Per 90-Q test | Per 60-Q drill kit |
+|---|---|---|---|---|
+| Recall | "What is the schedule of oxycodone?" | 35% | ~32 | ~21 |
+| Understanding | "Why are Schedule II refills prohibited?" | 25% | ~22 | ~15 |
+| Application | "A patient brings a Sch II Rx 35 days after issue. What do you do?" | 30% | ~27 | ~18 |
+| Analysis | "Two federal rules conflict in this scenario. Which controls and why?" | 10% | ~9 | ~6 |
+
+Domain weight overrides band weight when in conflict — i.e., always hit the 2026 outline domain weights first (Medications 35%, Patient Safety 23.75%, Order Entry 22.5%, Federal 18.75%), then balance bands within each domain.
+
+### The 8 indie-author failure modes to never trip
+
+1. Stale federal scheduling (e.g., still labeling marijuana Schedule I as-of-2024)
+2. Math answer-key errors (re-solve every problem twice)
+3. "All of the above" or "none of the above" options (real PTCE doesn't use them)
+4. Joke distractors that telegraph the answer
+5. Stem-leak (the stem contains the answer)
+6. Easy-only sets (no Application or Analysis questions)
+7. Vocabulary drift (using terms the chapter never defined)
+8. Outdated federal facts (REMS programs, CMP amounts, scheduling)
+
+---
+
+## Anti-features (do NOT include in any chapter)
+
+Per deep R&D candidate-journey analysis, these patterns LOOK helpful but break the reader's journey:
+
+- **No gamification layer** — no completion badges, streak counters, "level up" mechanics, or "you're 47% through!" progress meters
+- **No motivational filler** — "you've got this", "believe in yourself", "your dream is within reach"
+- **No fabricated reader testimonials** in the manuscript itself ("Sarah from Texas said...")
+- **No outcome promises** — "you will pass", "guaranteed score improvement"
+- **No comparison-to-competitor language** ("better than Mometrix")
+- **No fake author credentials** (Marina Kalb claims no CPhT/PharmD/RPh)

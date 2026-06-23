@@ -1,0 +1,63 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link "Haul Pass" [ref=e4] [cursor=pointer]:
+        - /url: index.html
+        - text: Haul Pass
+      - heading "Free CDL Air Brakes Practice Test" [level=1] [ref=e7]
+      - paragraph [ref=e8]: 20 questions with answer explanations — the parts, the pressure numbers, the seven-step check, and ABS. Pass the air brakes test and clear the "L" restriction.
+  - main [ref=e9]:
+    - generic [ref=e12]:
+      - generic [ref=e14]: The test
+      - generic [ref=e15]: Q1. Passing the air brakes test removes which restriction from your CDL?
+      - list [ref=e16]:
+        - listitem [ref=e17] [cursor=pointer]:
+          - generic [ref=e18]: A
+          - generic [ref=e19]: The "K" restriction
+        - listitem [ref=e20] [cursor=pointer]:
+          - generic [ref=e21]: B
+          - generic [ref=e22]: The "L" restriction
+        - listitem [ref=e23] [cursor=pointer]:
+          - generic [ref=e24]: C
+          - generic [ref=e25]: The "N" restriction
+        - listitem [ref=e26] [cursor=pointer]:
+          - generic [ref=e27]: D
+          - generic [ref=e28]: The "Z" restriction
+      - generic [ref=e30]: Question 1 of 20
+    - generic [ref=e32]:
+      - heading "What's on the CDL air brakes test?" [level=2] [ref=e33]
+      - paragraph [ref=e34]: "The air brakes knowledge test is about 25 questions, and you need 80% to pass. It focuses on a handful of topics — learn these and you've covered most of it:"
+      - list [ref=e35]:
+        - listitem [ref=e36]:
+          - strong [ref=e37]: The parts of the system
+          - text: — compressor, governor, tanks, brake chambers, slack adjusters, and the gauges.
+        - listitem [ref=e38]:
+          - strong [ref=e39]: The pressure numbers
+          - text: — governor cut-in/cut-out, the low-air warning (about 60 psi), and when the spring brakes apply (20–45 psi).
+        - listitem [ref=e40]:
+          - strong [ref=e41]: The seven-step air brake check
+          - text: — the inspection you do before you drive, in order.
+        - listitem [ref=e42]:
+          - strong [ref=e43]: Using the brakes
+          - text: — stopping distance, brake fade, and braking safely down long grades.
+        - listitem [ref=e44]:
+          - strong [ref=e45]: ABS
+          - text: — what anti-lock brakes do, and what they don't.
+      - paragraph [ref=e46]: Pass it — and take your road test in a vehicle with air brakes — and you clear the "L" restriction that otherwise keeps you out of most trucks and buses.
+    - generic [ref=e48]:
+      - heading "Air brakes test — common questions" [level=2] [ref=e49]
+      - group [ref=e50]:
+        - generic "How many questions are on the air brakes test?" [ref=e51] [cursor=pointer]
+      - group [ref=e52]:
+        - generic "What does the \"L\" restriction mean?" [ref=e53] [cursor=pointer]
+      - group [ref=e54]:
+        - generic "When does the low air warning come on?" [ref=e55] [cursor=pointer]
+      - group [ref=e56]:
+        - generic "What's the seven-step air brake check?" [ref=e57] [cursor=pointer]
+  - contentinfo [ref=e58]:
+    - generic [ref=e59]:
+      - paragraph [ref=e60]:
+        - link "Haul Pass — free CDL practice tests" [ref=e61] [cursor=pointer]:
+          - /url: index.html
+        - text: · Air Brakes · Hazmat (more endorsements coming)
+      - paragraph [ref=e62]: This practice test is an independent study aid and is not affiliated with, endorsed by, or sponsored by any state Department of Motor Vehicles (DMV), the Federal Motor Carrier Safety Administration (FMCSA), the American Association of Motor Vehicle Administrators (AAMVA), or any government agency. Questions are original. Rules and figures vary by state and can change — always consult your state's official CDL manual for current requirements. This guide does not guarantee any examination result.

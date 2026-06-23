@@ -1,0 +1,551 @@
+\newpage
+
+# Rapid-Review Drill — 75 Questions
+
+Use this drill **a few days after you finish the chapters**, not the same day — the gap is what moves the facts into long-term memory. Answer each from memory first; pulling a fact out of your own head is what makes it stick. Read the stem, pick one answer, and keep moving — speed matters here. Check the key at the end, circle anything you miss, and send those topics back through the chapters.
+
+## Drill A — The Test and the Prerequisite
+
+**Q1.** The School Bus endorsement is coded:
+A. "H"
+B. "P"
+C. "S"
+D. "T"
+
+**Q2.** Before driving a school bus, you must also hold the:
+A. Hazmat (H) endorsement
+B. Passenger (P) endorsement
+C. Tanker (N) endorsement
+D. Doubles (T) endorsement
+
+**Q3.** The correct order of endorsements is:
+A. S first, then P
+B. P first, then S
+C. They are the same endorsement
+D. Neither is required
+
+**Q4.** Besides the written test, the S endorsement requires:
+A. A skills test in a school bus
+B. A background check only
+C. Two years of experience
+D. A federal permit fee
+
+**Q5.** Most states' School Bus test has about how many questions?
+A. About 10
+B. About 20
+C. About 50
+D. About 100
+
+**Q6.** The score you need to pass is:
+A. 60%
+B. 70%
+C. 80%
+D. 100%
+
+**Q7.** The whole School Bus test is built around:
+A. Keeping children safe
+B. Saving fuel
+C. Cargo weight
+D. Engine care
+
+## Drill B — Danger Zones and Mirrors
+
+**Q8.** The danger zone is the area where:
+A. The bus parks
+B. Children are at greatest risk of being struck
+C. The driver keeps records
+D. Only adults stand
+
+**Q9.** The danger zone reaches about how far in front of the bus?
+A. 5 feet
+B. 10 feet
+C. 30 feet
+D. 100 feet
+
+**Q10.** The most dangerous spot of all is:
+A. The roof
+B. The area right in front of the bus
+C. 50 feet behind
+D. The aisle
+
+**Q11.** The danger zone runs about how far on the sides and rear in most manuals?
+A. 1 foot
+B. 10 feet
+C. 40 feet
+D. 100 feet
+
+**Q12.** Some state manuals use what number instead of 10 feet?
+A. 6 feet
+B. 8 feet
+C. 12 feet
+D. 20 feet
+
+**Q13.** The outside flat ("West Coast") mirrors are used to:
+A. See directly in front of the bumper
+B. Watch traffic, clearances, and students at the sides and rear
+C. Read the route sheet
+D. Check the engine
+
+**Q14.** The convex mirrors give:
+A. A narrow, distant view
+B. A wide-angle view of the sides
+C. A view of the roof
+D. A view of the aisle
+
+**Q15.** A child in a convex mirror is actually:
+A. Farther than they appear
+B. Closer than they appear
+C. Exactly where they appear
+D. Behind the bus
+
+**Q16.** The crossover (crossview) mirrors show:
+A. The area directly in front of the bus
+B. Only the rear bumper
+C. The inside of the bus
+D. The fuel gauge
+
+**Q17.** Which mirror best covers the deadly zone right in front of the bumper?
+A. The flat mirror
+B. The crossover mirror
+C. The rearview mirror
+D. None exists for it
+
+**Q18.** A large blind spot exists:
+A. On the windshield
+B. Directly behind the bus
+C. In the driver's seat
+D. On the dashboard
+
+**Q19.** Before moving the bus, the driver should:
+A. Check only the left mirror
+B. Scan all the mirrors for children in any danger zone
+C. Honk and go
+D. Trust the children to move
+
+**Q20.** "Flat sees far, convex sees wide, crossover sees in front" helps you remember:
+A. The danger-zone feet
+B. What each mirror is for
+C. The evacuation steps
+D. The crossing rule
+
+**Q21.** "Thirty in front, ten all around" is a hook for:
+A. The mirror jobs
+B. The danger-zone distances
+C. The crossing distance
+D. The evacuation distance
+
+## Drill C — Loading and Unloading
+
+**Q22.** More students are killed:
+A. Riding inside the bus
+B. Getting on or off the bus
+C. During fueling
+D. During the pre-trip check
+
+**Q23.** During loading and unloading, the driver watches:
+A. The radio
+B. Outside the bus, the whole time
+C. The paperwork
+D. The gauges
+
+**Q24.** You lose sight of a student near the secured bus. You should:
+A. Move slowly and hope
+B. Get out and check all around and under the bus
+C. Honk and drive on
+D. Ask a student to look
+
+**Q25.** A child who drops something near the bus should:
+A. Crawl under for it
+B. Leave it and tell the driver
+C. Grab it quickly
+D. Reach by the wheel for it
+
+**Q26.** The dropped-object trap is dangerous because it:
+A. Damages the bus
+B. Pulls a child back into the danger zone unseen
+C. Slows the route
+D. Blocks the mirror
+
+**Q27.** Crossing students should cross:
+A. Behind the bus
+B. Well in front, in the driver's view
+C. Beside the rear wheels
+D. Whenever they want
+
+**Q28.** Crossing students cross on:
+A. Their own decision
+B. The driver's signal, far enough ahead to be seen
+C. A green light only
+D. A passing car's honk
+
+**Q29.** You may back a school bus with students nearby:
+A. Anytime, slowly
+B. Never
+C. Only with a working horn
+D. Only on a one-way street
+
+**Q30.** If you miss a student's stop, you:
+A. Back up to it
+B. Do not back up; find a safe way around
+C. Stop in the road
+D. Have a student guide you back
+
+**Q31.** Before moving after unloading, the driver must:
+A. Confirm all students are in a safe place
+B. Restart the engine twice
+C. Close the windows
+D. Honk three times
+
+## Drill D — Railroad Crossings
+
+**Q32.** A school bus stops how far from the nearest rail?
+A. 5 to 10 feet
+B. 15 to 50 feet
+C. 60 to 100 feet
+D. On the tracks
+
+**Q33.** A school bus stops at a crossing:
+A. Only when carrying students
+B. Every time, loaded or empty
+C. Only at night
+D. Only if lights flash
+
+**Q34.** At the stop, the driver should:
+A. Turn up the radio
+B. Open the service door and driver's window
+C. Close all windows
+D. Honk continuously
+
+**Q35.** Turning off the radio and fans lets the driver:
+A. Save the battery
+B. Hear an approaching train
+C. Cool the engine
+D. Follow fuel rules
+
+**Q36.** The correct crossing order is:
+A. Cross first, then look
+B. Stop, open door and window, quiet the noise, look and listen, then cross
+C. Honk, then cross
+D. Speed up to clear
+
+**Q37.** Crossing the tracks, a manual-transmission driver should:
+A. Shift up midway
+B. Not change gears
+C. Shift down on the tracks
+D. Coast in neutral
+
+**Q38.** Before starting across, the driver must be sure:
+A. The radio is on
+B. There's room to cross completely without stopping
+C. The bus is in high gear
+D. Students are standing
+
+**Q39.** Stopping no closer than 15 feet helps:
+A. Keep the bus clear of an overhanging train
+B. Save fuel
+C. Cool the brakes
+D. Charge the battery
+
+**Q40.** A bus stalled on the tracks calls for:
+A. Trying to restart repeatedly
+B. Immediate evacuation off and away
+C. Waiting inside for help
+D. Honking and staying put
+
+**Q41.** "Stop, Open, Hush, Look-Listen, Go" is a hook for:
+A. The danger zones
+B. The railroad-crossing sequence
+C. The mirror set
+D. The evacuation list
+
+**Q42.** "Fifteen to fifty" describes:
+A. The danger zone
+B. The railroad-crossing stop distance
+C. The evacuation distance
+D. The tail swing
+
+## Drill E — Evacuation
+
+**Q43.** In most emergencies, students are usually safest:
+A. Standing in the aisle
+B. On the bus, seated
+C. Walking the road
+D. Under the bus
+
+**Q44.** You evacuate when:
+A. Staying on the bus is more dangerous than getting off
+B. A student is loud
+C. The bus is late
+D. The radio fails
+
+**Q45.** Which requires evacuation?
+A. A flat tire in a safe lot
+B. The bus is on fire or threatened by fire
+C. A noisy student
+D. A late departure
+
+**Q46.** A bus stalled on or near railroad tracks requires:
+A. Waiting for a tow
+B. Evacuation
+C. Restarting the engine
+D. Honking
+
+**Q47.** Which is a must-evacuate situation?
+A. The bus could shift into worse danger
+B. A student left a book
+C. The fan is loud
+D. The route is long
+
+**Q48.** A crash about to happen is:
+A. Handled by staying seated
+B. A reason to evacuate
+C. Ignored if minor
+D. Not on the list
+
+**Q49.** During an evacuation, move students at least:
+A. 10 feet away
+B. 100 feet away, off the road
+C. Past the bumper
+D. Onto the shoulder
+
+**Q50.** For a hazmat spill, lead students:
+A. Downwind, 50 feet
+B. Upwind, at least 300 feet
+C. Under the bus
+D. Onto the tracks
+
+**Q51.** Off railroad tracks, lead students:
+A. Down the middle of the tracks
+B. Away from the tracks, toward where a train would come from
+C. Behind the rear bumper
+D. Back onto the bus
+
+**Q52.** Who is in charge of the evacuation?
+A. The oldest student
+B. The driver
+C. A passing motorist
+D. The dispatcher
+
+**Q53.** A fire at the front of the bus means students exit:
+A. Through the front door
+B. Through the rear or another safe exit
+C. Through the engine area
+D. They stay seated
+
+**Q54.** Evacuation helpers are usually:
+A. The youngest students
+B. Responsible older students at exits and leading the group
+C. Passing drivers
+D. Not used
+
+**Q55.** Leading hazmat evacuees upwind keeps:
+A. The route short
+B. Fumes blowing away from the students
+C. Them near the bus
+D. Them on the tracks
+
+**Q56.** "Fire, Rails, Roll, Crash, Spill" lists:
+A. The mirror set
+B. The situations that require evacuation
+C. The crossing steps
+D. The danger zones
+
+## Drill F — Student Management
+
+**Q57.** A driver handles a behavior problem:
+A. While driving, by turning around
+B. Only when safe — pull over if needed
+C. By speeding to the school
+D. By stopping in a lane
+
+**Q58.** A driver may discharge a student:
+A. Anywhere they misbehave
+B. Only at the school or their designated stop
+C. At the nearest gas station
+D. Wherever traffic is light
+
+**Q59.** A problem so serious you can't drive safely means you:
+A. Put the student off at the roadside
+B. Stop safely and call an administrator or police
+C. Keep driving and ignore it
+D. Speed up to finish
+
+**Q60.** A problem during unloading is handled:
+A. Before the exiting students are clear
+B. After exiting students are safely away
+C. By driving off
+D. By backing up
+
+**Q61.** The driver's first duty, even with a problem, is:
+A. Winning the argument
+B. Driving the bus safely
+C. Calling the parent
+D. Stopping in the road
+
+**Q62.** Discipline and bullying procedures are set by:
+A. Each driver alone
+B. The school district's written policy
+C. The students
+D. The bus maker
+
+**Q63.** "Only two drop-off spots" means:
+A. Fuel stations
+B. School or the student's designated stop
+C. Any corner
+D. The bus yard
+
+## Drill G — Special Safety
+
+**Q64.** The rule on backing a school bus is:
+A. Back whenever it saves time
+B. Avoid backing whenever possible
+C. Always back at stops
+D. Back only at night
+
+**Q65.** If backing can't be avoided, the driver should:
+A. Back fast to finish
+B. Use a helper, sound the horn, back slowly
+C. Back with students behind
+D. Skip the mirrors
+
+**Q66.** Tail swing is:
+A. The front dipping
+B. The rear of the bus swinging out when turning
+C. The bus rolling back
+D. A type of mirror
+
+**Q67.** A school bus tail swing can reach up to about:
+A. 6 inches
+B. 3 feet
+C. 10 feet
+D. 30 feet
+
+**Q68.** A roof strobe light should be used:
+A. All the time
+B. Only when visibility is reduced
+C. Only at the school
+D. Never
+
+**Q69.** In high winds, the driver should:
+A. Speed up to push through
+B. Slow down, and pull off and wait if control is threatened
+C. Open all windows
+D. Turn off the mirrors
+
+**Q70.** High wind affects a school bus because:
+A. The flat side acts like a sail
+B. The engine is weak
+C. The brakes are small
+D. The mirrors catch wind
+
+**Q71.** The post-trip walk-through mainly checks for:
+A. The fuel level
+B. Sleeping students or any child left behind
+C. Tire pressure
+D. The radio station
+
+**Q72.** A post-trip inspection means the driver:
+A. Glances in the mirror
+B. Walks all the way through and around the bus
+C. Checks only the front seats
+D. Skips it if late
+
+**Q73.** ABS on a bus helps the driver:
+A. Stop in a much shorter distance
+B. Keep steering control in a hard stop
+C. Drive faster safely
+D. Skip the brake check
+
+**Q74.** If the ABS fails, the driver:
+A. Loses all braking
+B. Still has normal brakes
+C. Must stop and not move
+D. Can only use the parking brake
+
+**Q75.** A yellow ABS lamp that stays on means:
+A. The service brakes have failed
+B. ABS may not be working; normal brakes still work
+C. The bus can't be driven
+D. The strobe is on
+
+\newpage
+
+### Answer Key — Rapid-Review Drill
+
+**Q1: C** — The School Bus endorsement is the "S" endorsement. (See 1.1)
+**Q2: B** — You must also hold the Passenger (P) endorsement. (See 1.2)
+**Q3: B** — Passenger (P) first, then School Bus (S). (See 1.2)
+**Q4: A** — It also requires a skills test in a school bus. (See 1.1)
+**Q5: B** — Most states use about 20 questions. (See 1.3)
+**Q6: C** — You need 80% to pass. (See 1.3)
+**Q7: A** — The whole test is built around keeping children safe. (See 1.4)
+**Q8: B** — The danger zone is where children are at greatest risk of being struck. (See 2.1)
+**Q9: C** — The danger zone reaches up to about 30 feet in front. (See 2.1)
+**Q10: B** — The area right in front of the bus is the most dangerous. (See 2.1)
+**Q11: B** — About 10 feet on the sides and rear in most manuals. (See 2.1)
+**Q12: C** — Some state manuals use 12 feet instead of 10. (See 2.1)
+**Q13: B** — Flat mirrors watch traffic, clearances, and students at the sides and rear. (See 2.2)
+**Q14: B** — Convex mirrors give a wide-angle view of the sides. (See 2.2)
+**Q15: B** — Convex mirrors make a child look farther, so they are closer than they appear. (See 2.2)
+**Q16: A** — Crossover mirrors show the area directly in front of the bus. (See 2.2)
+**Q17: B** — The crossover mirror covers the danger zone right in front. (See 2.2)
+**Q18: B** — The blind spot directly behind the bus is large. (See 2.3)
+**Q19: B** — Scan all the mirrors for children in any danger zone before moving. (See 2.3)
+**Q20: B** — That phrase tells you what each mirror is for. (See 2.2)
+**Q21: B** — "Thirty in front, ten all around" is the danger-zone hook. (See 2.1)
+**Q22: B** — More students are killed getting on or off than riding. (See 3.1)
+**Q23: B** — The driver watches outside the bus the whole time. (See 3.2)
+**Q24: B** — Get out and check all around and under the bus. (See 3.3)
+**Q25: B** — Leave the item and tell the driver. (See 3.4)
+**Q26: B** — It pulls a child back into the danger zone unseen. (See 3.4)
+**Q27: B** — Cross well in front of the bus, in the driver's view. (See 3.5)
+**Q28: B** — Cross on the driver's signal, far enough ahead to be seen. (See 3.5)
+**Q29: B** — Never back when students are present. (See 3.6)
+**Q30: B** — Don't back up; find a safe way around. (See 3.6)
+**Q31: A** — Confirm all students are in a safe place before moving. (See 3.3)
+**Q32: B** — Stop between 15 and 50 feet from the nearest rail. (See 4.1)
+**Q33: B** — Stop at every crossing, loaded or empty. (See 4.1)
+**Q34: B** — Open the service door and the driver's window. (See 4.2)
+**Q35: B** — Quieting the noise lets you hear an approaching train. (See 4.2)
+**Q36: B** — Stop, open door and window, quiet the noise, look and listen, then cross. (See 4.2)
+**Q37: B** — Don't change gears while crossing. (See 4.3)
+**Q38: B** — Be sure there's room to cross completely without stopping. (See 4.3)
+**Q39: A** — Fifteen feet keeps the bus clear of an overhanging train. (See 4.1)
+**Q40: B** — A bus stalled on the tracks calls for immediate evacuation. (See 4.4)
+**Q41: B** — That phrase is the railroad-crossing sequence. (See 4.2)
+**Q42: B** — "Fifteen to fifty" is the crossing stop distance. (See 4.1)
+**Q43: B** — Students are usually safest seated on the bus. (See 5.1)
+**Q44: A** — Evacuate when staying is more dangerous than getting off. (See 5.1)
+**Q45: B** — Fire, or the threat of fire, requires evacuation. (See 5.2)
+**Q46: B** — A bus stalled on or near tracks requires evacuation. (See 5.2)
+**Q47: A** — The bus shifting into worse danger is a must-evacuate situation. (See 5.2)
+**Q48: B** — An imminent crash is a reason to evacuate. (See 5.2)
+**Q49: B** — Move students at least 100 feet away, off the road. (See 5.3)
+**Q50: B** — For a hazmat spill, lead students upwind at least 300 feet. (See 5.4)
+**Q51: B** — Move away from the tracks, toward where a train would come from. (See 5.4)
+**Q52: B** — The driver is in charge of the evacuation. (See 5.3)
+**Q53: B** — A front fire means exit through the rear or another safe exit. (See 5.3)
+**Q54: B** — Responsible older students help at exits and lead the group. (See 5.3)
+**Q55: B** — Leading upwind keeps fumes blowing away from the students. (See 5.4)
+**Q56: B** — That phrase lists the situations that require evacuation. (See 5.2)
+**Q57: B** — Handle behavior problems only when safe; pull over if needed. (See 6.1)
+**Q58: B** — Discharge a student only at school or their designated stop. (See 6.2)
+**Q59: B** — Stop safely and call an administrator or police. (See 6.2)
+**Q60: B** — Wait until exiting students are safely away, then handle it. (See 6.1)
+**Q61: B** — The first duty is always driving the bus safely. (See 6.1)
+**Q62: B** — The district's written policy sets these procedures. (See 6.3)
+**Q63: B** — The only drop-off spots are school or the student's designated stop. (See 6.2)
+**Q64: B** — Avoid backing a school bus whenever possible. (See 7.1)
+**Q65: B** — Use a helper, sound the horn, and back slowly. (See 7.1)
+**Q66: B** — Tail swing is the rear of the bus swinging out when turning. (See 7.2)
+**Q67: B** — Tail swing can reach up to about 3 feet. (See 7.2)
+**Q68: B** — Use the strobe only when visibility is reduced. (See 7.3)
+**Q69: B** — Slow down, and pull off and wait if control is threatened. (See 7.3)
+**Q70: A** — The flat side of the bus acts like a sail. (See 7.3)
+**Q71: B** — The walk-through checks for sleeping students or any child left behind. (See 7.4)
+**Q72: B** — A post-trip inspection means walking through and around the bus. (See 7.4)
+**Q73: B** — ABS helps keep steering control in a hard stop. (See 7.5)
+**Q74: B** — If ABS fails, you still have normal brakes. (See 7.5)
+**Q75: B** — A yellow lamp means ABS may not be working; normal brakes still work. (See 7.5)
+
+\newpage

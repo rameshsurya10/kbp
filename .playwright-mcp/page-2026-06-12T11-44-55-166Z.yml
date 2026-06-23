@@ -1,0 +1,128 @@
+- generic [ref=e2]:
+  - generic:
+    - generic:
+      - banner:
+        - link "Hit New Books" [ref=e4] [cursor=pointer]:
+          - /url: https://www.goodreads.com/blog/show/3127?ref=chart_toppers_eb
+          - img "Hit New Books" [ref=e6]
+        - generic [ref=e8]:
+          - link "Goodreads Home" [ref=e9] [cursor=pointer]:
+            - /url: /
+          - search "Search for books to add to your shelves" [ref=e11]:
+            - textbox "Search books" [ref=e12]
+            - button "Search" [ref=e13] [cursor=pointer]
+          - list [ref=e14]:
+            - listitem [ref=e15]:
+              - link "Sign In" [ref=e16] [cursor=pointer]:
+                - /url: /user/sign_in?returnurl=%2Fsearch%3Fq%3DWade%2BCalloway%26search_type%3Dpeople
+            - listitem [ref=e17]:
+              - link "Join" [ref=e18] [cursor=pointer]:
+                - /url: /user/sign_up
+        - navigation [ref=e20]:
+          - menu [ref=e21]:
+            - listitem [ref=e22]:
+              - link "Home" [ref=e23] [cursor=pointer]:
+                - /url: /?ref=nav_home
+            - listitem [ref=e24]:
+              - link "My Books" [ref=e25] [cursor=pointer]:
+                - /url: /review/list?ref=nav_mybooks
+            - listitem [ref=e26]:
+              - button "Browse ▾" [ref=e28] [cursor=pointer]
+            - listitem [ref=e29]:
+              - button "Community ▾" [ref=e31] [cursor=pointer]
+  - generic [ref=e35]:
+    - generic [ref=e36]:
+      - heading "Search" [level=1] [ref=e37]
+      - generic [ref=e39]:
+        - textbox "Search by Book Title, Author, or ISBN" [active] [ref=e40]: Wade Calloway
+        - button "Search" [ref=e41] [cursor=pointer]
+      - generic [ref=e43]:
+        - link "Books" [ref=e44] [cursor=pointer]:
+          - /url: /search?q=Wade+Calloway&search%5Bsource%5D=goodreads&search_type=books&tab=books
+        - link "Groups" [ref=e45] [cursor=pointer]:
+          - /url: /search?q=Wade+Calloway&search%5Bsource%5D=goodreads&search_type=groups&tab=groups
+        - link "Quotes" [ref=e46] [cursor=pointer]:
+          - /url: /search?q=Wade+Calloway&search%5Bsource%5D=goodreads&search_type=quotes&tab=quotes
+        - generic [ref=e47]: People
+        - link "Listopia" [ref=e48] [cursor=pointer]:
+          - /url: /search?q=Wade+Calloway&search%5Bsource%5D=goodreads&search_type=lists&tab=lists
+      - heading "No results." [level=3] [ref=e49]
+      - generic [ref=e51]:
+        - text: Nobody with the name "Wade Calloway" has signed up on Goodreads. If searching other variants of their name (eg Bill for William, etc) doesn't work, try using the friend finder.
+        - link "Invite Wade Calloway Using The Friend Finder »" [ref=e52] [cursor=pointer]:
+          - /url: /friend/invite
+    - link "Import books" [ref=e54] [cursor=pointer]:
+      - /url: /review/import
+  - contentinfo [ref=e55]:
+    - generic [ref=e57]:
+      - generic [ref=e59]:
+        - generic [ref=e60]:
+          - heading "Company" [level=3] [ref=e61]
+          - list [ref=e62]:
+            - listitem [ref=e63]:
+              - link "About us" [ref=e64] [cursor=pointer]:
+                - /url: /about/us
+            - listitem [ref=e65]:
+              - link "Careers" [ref=e66] [cursor=pointer]:
+                - /url: /jobs
+            - listitem [ref=e67]:
+              - link "Terms" [ref=e68] [cursor=pointer]:
+                - /url: /about/terms
+            - listitem [ref=e69]:
+              - link "Privacy" [ref=e70] [cursor=pointer]:
+                - /url: /about/privacy
+            - listitem [ref=e71]:
+              - link "Interest Based Ads" [ref=e72] [cursor=pointer]:
+                - /url: https://help.goodreads.com/s/article/Goodreads-Interest-Based-Ads-Notice
+            - listitem [ref=e73]:
+              - link "Ad Preferences" [ref=e74] [cursor=pointer]:
+                - /url: /adprefs
+            - listitem [ref=e75]:
+              - link "Your Ads Privacy Choices" [ref=e76] [cursor=pointer]:
+                - /url: /ccbaprefs
+            - listitem [ref=e77]:
+              - link "Help" [ref=e78] [cursor=pointer]:
+                - /url: /help?action_type=help_web_footer
+        - generic [ref=e79]:
+          - heading "Work with us" [level=3] [ref=e80]
+          - list [ref=e81]:
+            - listitem [ref=e82]:
+              - link "Authors" [ref=e83] [cursor=pointer]:
+                - /url: /author/program
+            - listitem [ref=e84]:
+              - link "Advertise" [ref=e85] [cursor=pointer]:
+                - /url: /advertisers
+            - listitem [ref=e86]:
+              - link "Authors & ads blog" [ref=e87] [cursor=pointer]:
+                - /url: /news?content_type=author_blogs
+        - generic [ref=e88]:
+          - heading "Connect" [level=3] [ref=e89]
+          - generic [ref=e90]:
+            - link "Goodreads on Facebook" [ref=e91] [cursor=pointer]:
+              - /url: https://www.facebook.com/Goodreads/
+              - img "Goodreads on Facebook" [ref=e92]
+            - link "Goodreads on Twitter" [ref=e93] [cursor=pointer]:
+              - /url: https://twitter.com/goodreads
+              - img "Goodreads on Twitter" [ref=e94]
+          - generic [ref=e95]:
+            - link "Goodreads on Instagram" [ref=e96] [cursor=pointer]:
+              - /url: https://www.instagram.com/goodreads/
+              - img "Goodreads on Instagram" [ref=e97]
+            - link "Goodreads on LinkedIn" [ref=e98] [cursor=pointer]:
+              - /url: https://www.linkedin.com/company/goodreads-com/
+              - img "Goodreads on LinkedIn" [ref=e99]
+      - generic [ref=e101]:
+        - generic [ref=e102]:
+          - link "Download app for iOS" [ref=e103] [cursor=pointer]:
+            - /url: https://itunes.apple.com/app/apple-store/id355833469?pt=325668&ct=mw_footer&mt=8
+            - img "Download app for iOS" [ref=e104]
+          - link "Download app for Android" [ref=e105] [cursor=pointer]:
+            - /url: https://play.google.com/store/apps/details?id=com.goodreads&utm_source=mw_footer&pcampaignid=MKT-Other-global-all-co-prtnr-py-PartBadge-Mar2515-1
+            - img "Download app for Android" [ref=e106]
+        - list [ref=e107]:
+          - listitem [ref=e108]:
+            - link "Mobile version" [ref=e109] [cursor=pointer]:
+              - /url: /toggle_mobile
+          - listitem [ref=e110]: © 2026 Goodreads LLC
+          - listitem [ref=e111]:
+            - img "An Amazon Company" [ref=e112]

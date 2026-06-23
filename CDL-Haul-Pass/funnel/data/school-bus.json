@@ -1,0 +1,134 @@
+{
+  "slug": "school-bus",
+  "title": "CDL School Bus Endorsement Practice Test",
+  "passing": 80,
+  "note": "Original practice questions for the CDL School Bus (S) endorsement knowledge test. The real test is about 20 questions and you need 80% to pass. Numbers are typical values taught in state CDL manuals; your state's manual is the final word.",
+  "questions": [
+    {
+      "topic": "The test",
+      "q": "To get the School Bus (S) endorsement, you must also hold which endorsement?",
+      "options": ["Hazmat (H)", "Passenger (P)", "Tanker (N)", "Doubles/Triples (T)"],
+      "answer": 1,
+      "explain": "The S endorsement is not standalone — you must also hold the Passenger (P) endorsement, and take a skills test in a school bus."
+    },
+    {
+      "topic": "The test",
+      "q": "What score do you need to pass the School Bus knowledge test?",
+      "options": ["60%", "70%", "80%", "90%"],
+      "answer": 2,
+      "explain": "You need 80% to pass — the standard CDL passing score. The test is usually about 20 questions."
+    },
+    {
+      "topic": "Danger zones",
+      "q": "The danger zone extends about how far in front of the bus?",
+      "options": ["5 feet", "10 feet", "30 feet", "100 feet"],
+      "answer": 2,
+      "explain": "The danger zone reaches up to about 30 feet in front, and the first 10 feet directly in front is the most dangerous spot."
+    },
+    {
+      "topic": "Danger zones",
+      "q": "Which area around the bus is the most dangerous?",
+      "options": ["The roof", "The area right in front of the bus", "50 feet behind it", "The inside aisle"],
+      "answer": 1,
+      "explain": "The area right in front of the bus is most dangerous — a small child there can stand below the driver's line of sight."
+    },
+    {
+      "topic": "Mirrors",
+      "q": "The crossover (crossview) mirrors let the driver see:",
+      "options": ["The area directly in front of the bus", "Only the rear bumper", "The inside aisle", "The fuel gauge"],
+      "answer": 0,
+      "explain": "Crossover mirrors, mounted on the front corners, show the danger zone right in front of the bus that you can't see by looking straight out."
+    },
+    {
+      "topic": "Mirrors",
+      "q": "A child seen in a convex mirror is actually:",
+      "options": ["Farther away than they appear", "Closer than they appear", "Exactly where they appear", "Behind the bus"],
+      "answer": 1,
+      "explain": "Convex mirrors give a wide-angle view but make things look smaller and farther away — so a child is closer than they appear."
+    },
+    {
+      "topic": "Loading/unloading",
+      "q": "More students are killed:",
+      "options": ["Riding inside the bus", "Getting on or off the bus", "During fueling", "At the bus yard"],
+      "answer": 1,
+      "explain": "Loading and unloading is the most dangerous time — more students are killed getting on or off than riding inside."
+    },
+    {
+      "topic": "Loading/unloading",
+      "q": "A child drops a glove near the bus after getting off. The child should:",
+      "options": ["Reach under the bus for it", "Leave it and tell the driver", "Grab it before the bus moves", "Wait by the front wheel"],
+      "answer": 1,
+      "explain": "Leave the item and tell the driver. Reaching near the bus pulls a child into the danger zone at the worst moment."
+    },
+    {
+      "topic": "Loading/unloading",
+      "q": "You lose sight of a student near the bus. You should:",
+      "options": ["Drive slowly and hope they cleared", "Get out and check all around and under the bus", "Honk and continue", "Ask another student to look"],
+      "answer": 1,
+      "explain": "If you can't account for a student, get out and check all around and underneath the bus before moving."
+    },
+    {
+      "topic": "Loading/unloading",
+      "q": "When may a driver back up a school bus with students nearby?",
+      "options": ["Anytime, slowly", "Never", "Only with the horn on", "Only on a dead-end street"],
+      "answer": 1,
+      "explain": "Never back up when students are present — the blind zone behind the bus hides them. If you miss a stop, don't back up."
+    },
+    {
+      "topic": "Railroad crossings",
+      "q": "A school bus must stop how far from the nearest rail at a railroad crossing?",
+      "options": ["5 to 10 feet", "15 to 50 feet", "60 to 100 feet", "On the tracks"],
+      "answer": 1,
+      "explain": "Stop between 15 and 50 feet from the nearest rail — close enough to see, far enough to clear an overhanging train."
+    },
+    {
+      "topic": "Railroad crossings",
+      "q": "At the railroad-crossing stop, the driver should:",
+      "options": ["Turn the radio up", "Open the service door and driver's window, and look and listen", "Close all windows", "Sound the horn the whole time"],
+      "answer": 1,
+      "explain": "Open the door and window and quiet the radio and fans so you can hear a train, then look and listen before crossing."
+    },
+    {
+      "topic": "Railroad crossings",
+      "q": "While crossing the tracks, a manual-transmission bus driver should:",
+      "options": ["Shift up midway", "Not change gears", "Shift down on the tracks", "Shift to neutral"],
+      "answer": 1,
+      "explain": "Don't change gears while crossing — a missed shift could stall the bus on the tracks."
+    },
+    {
+      "topic": "Evacuation",
+      "q": "Which situation requires evacuating the bus?",
+      "options": ["A noisy student", "The bus is on fire or there is a threat of fire", "A late departure", "A flat tire in a safe lot"],
+      "answer": 1,
+      "explain": "Fire or the threat of fire is one of the situations that require evacuation, along with being stalled on tracks, an imminent crash, or a hazmat spill."
+    },
+    {
+      "topic": "Evacuation",
+      "q": "During an evacuation, students are moved at least:",
+      "options": ["10 feet from the bus", "100 feet from the bus, off the road", "Just past the bumper", "Onto the road shoulder"],
+      "answer": 1,
+      "explain": "Move students at least 100 feet from the bus, off the road. For a hazmat spill, lead them upwind at least 300 feet."
+    },
+    {
+      "topic": "Evacuation",
+      "q": "In most emergencies, students are usually safest:",
+      "options": ["Standing in the aisle", "Seated on the bus", "Walking down the road", "Outside the bus"],
+      "answer": 1,
+      "explain": "Usually students are safest seated on the bus — you evacuate only when staying is more dangerous than leaving."
+    },
+    {
+      "topic": "Student management",
+      "q": "A driver may discharge a student:",
+      "options": ["Anywhere they misbehave", "Only at school or the student's designated stop", "At the nearest store", "Wherever traffic is light"],
+      "answer": 1,
+      "explain": "Never put a student off except at school or their designated stop. For a serious problem, stop safely and call for help."
+    },
+    {
+      "topic": "Special safety",
+      "q": "The most important reason for the post-trip walk-through is to check for:",
+      "options": ["Fuel level", "Sleeping students or any child left behind", "Tire pressure", "The radio station"],
+      "answer": 1,
+      "explain": "After every trip, walk to the back of the bus to check for sleeping children and items left behind. Never assume the bus is empty."
+    }
+  ]
+}

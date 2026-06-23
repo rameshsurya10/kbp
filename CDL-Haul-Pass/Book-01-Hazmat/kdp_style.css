@@ -1,0 +1,164 @@
+/*
+ * Haul Pass — CDL Hazmat Endorsement Study Guide 2026 — KDP interior stylesheet
+ * Trim: 6 × 9 in (paperback). Reusable across all Haul Pass books.
+ */
+
+/*
+ * KDP margin spec, 6×9, B&W white paper:
+ *   - Gutter (inner): min 0.375 in (24–150 pp) / 0.5 in (151–300 pp)
+ *   - Outer / top / bottom: min 0.25 in
+ * Uniform 0.75 in all around: 0.25 in of headroom over the 0.5 in gutter
+ * minimum for a 150–300 pp book, so content sits well inside KDP's safe area
+ * (0.5 in flush to the minimum tripped the "text outside the margins" check).
+ * Uniform (not :left/:right) avoids KDP's checker misreading alternating
+ * margins. Text block = 4.5 × 7.5 in.
+ */
+@page {
+    size: 6in 9in;
+    margin: 0.75in;
+    @bottom-center {
+        content: counter(page);
+        font-family: "Inter", "Helvetica", sans-serif;
+        font-size: 8pt;
+        color: #666;
+    }
+}
+
+/* ------- type stack ------- */
+
+body {
+    font-family: "Source Serif Pro", Georgia, "Liberation Serif", serif;
+    font-size: 10.5pt;
+    line-height: 14pt;
+    color: #1A1A1A;
+    text-align: left;
+    hyphens: none;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: "Inter", "Helvetica", sans-serif;
+    color: #1A1A1A;
+    line-height: 1.2;
+    margin-top: 16pt;
+    margin-bottom: 7pt;
+    page-break-after: avoid;
+}
+
+h1 {
+    font-size: 22pt;
+    font-weight: 600;
+    page-break-before: always;
+    margin-top: 28pt;
+}
+
+h2 {
+    font-size: 16pt;
+    font-weight: 600;
+}
+
+h3 {
+    font-size: 13pt;
+    font-weight: 500;
+}
+
+h4 {
+    font-size: 11.5pt;
+    font-weight: 600;
+    font-style: italic;
+}
+
+p {
+    margin: 0 0 7pt 0;
+    orphans: 2;
+    widows: 2;
+}
+
+/* ------- tables (hazard-class charts, placard tables, study plans) ------- */
+
+table {
+    width: 100%;
+    max-width: 100%;
+    table-layout: fixed;
+    border-collapse: collapse;
+    margin: 9pt 0;
+    font-size: 9pt;
+    line-height: 11.5pt;
+    word-wrap: break-word;
+    overflow-wrap: anywhere;
+    overflow: hidden;
+}
+
+th, td {
+    border: 0.5pt solid #CCCCCC;
+    padding: 3pt 5pt;
+    vertical-align: top;
+    text-align: left;
+    word-wrap: break-word;
+    overflow-wrap: anywhere;
+    word-break: break-word;
+    hyphens: auto;
+    overflow: hidden;
+}
+
+th {
+    background: #F5F5F5;
+    font-family: "Inter", "Helvetica", sans-serif;
+    font-weight: 600;
+}
+
+thead { display: table-header-group; }
+tr { page-break-inside: avoid; }
+
+img { max-width: 100%; height: auto; }
+html, body { overflow-wrap: break-word; }
+
+/* ------- callout boxes (memory hooks, traps, notes) ------- */
+
+blockquote {
+    border-left: 2pt solid #C0392B; /* Hazmat accent: orange-red */
+    margin: 8pt 0;
+    padding: 6pt 10pt;
+    background: #FBF2F0;
+    font-style: normal;
+    font-size: 10pt;
+    page-break-inside: avoid;
+}
+
+/* ------- code / monospace (rarely used) ------- */
+
+code, pre {
+    font-family: "Source Code Pro", "DejaVu Sans Mono", monospace;
+    font-size: 9.5pt;
+}
+
+pre {
+    background: #F5F5F5;
+    border: 0.5pt solid #CCCCCC;
+    padding: 8pt;
+    margin: 8pt 0;
+    page-break-inside: avoid;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    max-width: 100%;
+}
+
+/* ------- page breaks, rules, lists ------- */
+
+.pagebreak { page-break-after: always; }
+
+hr {
+    border: 0;
+    border-top: 0.5pt solid #CCCCCC;
+    margin: 11pt 0;
+}
+
+ul, ol {
+    margin: 4pt 0 7pt 0;
+    padding-left: 16pt;
+}
+
+li { margin-bottom: 2pt; }
+
+strong { font-weight: 600; }
+em { font-style: italic; }

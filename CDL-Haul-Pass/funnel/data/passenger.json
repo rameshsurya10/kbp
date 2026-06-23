@@ -1,0 +1,134 @@
+{
+  "slug": "passenger",
+  "title": "CDL Passenger Endorsement Practice Test",
+  "passing": 80,
+  "note": "Original practice questions for the CDL Passenger (P) endorsement knowledge test. The real test is about 20 questions and you need 80% to pass. Numbers are typical values taught in state CDL manuals; your state's manual is the final word.",
+  "questions": [
+    {
+      "topic": "The test",
+      "q": "The \"P\" endorsement lets a driver operate:",
+      "options": ["A vehicle carrying hazardous materials", "A vehicle built to carry passengers (bus)", "Double trailers", "A tank vehicle"],
+      "answer": 1,
+      "explain": "The Passenger (P) endorsement covers vehicles built to carry passengers — transit buses, motorcoaches, and charter buses."
+    },
+    {
+      "topic": "The test",
+      "q": "A driver who wants to drive a school bus must first hold which endorsement?",
+      "options": ["Hazmat (H)", "Passenger (P)", "Tanker (N)", "Doubles/Triples (T)"],
+      "answer": 1,
+      "explain": "Passenger (P) is the prerequisite for the School Bus (S) endorsement. P comes first, then S."
+    },
+    {
+      "topic": "The test",
+      "q": "Besides the written test, the P endorsement requires:",
+      "options": ["A two-year wait", "A skills test in a bus", "A separate background check", "A federal fee"],
+      "answer": 1,
+      "explain": "You also take a driving (skills) test in a bus representative of what you'll drive."
+    },
+    {
+      "topic": "Standee line",
+      "q": "No rider may stand forward of:",
+      "options": ["The middle of the bus", "The rear of the driver's seat", "The back door", "The last row of seats"],
+      "answer": 1,
+      "explain": "The standee line — usually a 2-inch line on the floor — marks the rear of the driver's seat. No rider may stand ahead of it while the bus moves."
+    },
+    {
+      "topic": "Standee line",
+      "q": "The standee line is usually:",
+      "options": ["A 2-inch line on the floor", "A rope across the aisle", "A row of red seats", "A ceiling stripe"],
+      "answer": 0,
+      "explain": "A bus that allows standing has a 2-inch line on the floor marking where riders may not stand forward of."
+    },
+    {
+      "topic": "Hazmat",
+      "q": "The maximum total weight of allowed hazardous materials on a bus is:",
+      "options": ["100 pounds", "250 pounds", "500 pounds", "1,000 pounds"],
+      "answer": 2,
+      "explain": "A bus may carry no more than 500 pounds total of allowed hazardous materials, and no more than 100 pounds of any one class."
+    },
+    {
+      "topic": "Hazmat",
+      "q": "Which hazardous material is forbidden on a bus?",
+      "options": ["Division 2.3 poison gas", "Small-arms ammunition", "Emergency hospital supplies", "Medically prescribed oxygen"],
+      "answer": 0,
+      "explain": "Division 2.3 poison gas is forbidden, along with liquid Class 6 poison, tear gas, and explosives in the rider space (except small-arms ammunition)."
+    },
+    {
+      "topic": "Hazmat",
+      "q": "Explosives in the space where people sit are:",
+      "options": ["Always allowed", "Forbidden, except small-arms ammunition", "Allowed up to 500 pounds", "Allowed if labeled"],
+      "answer": 1,
+      "explain": "Explosives in the rider space are forbidden, with one exception — small-arms ammunition (labeled ORM-D)."
+    },
+    {
+      "topic": "Hazmat",
+      "q": "A rider tries to board with a can of gasoline. You should:",
+      "options": ["Allow it in the aisle", "Not allow it on the bus", "Allow it if under 5 gallons", "Store it near the engine"],
+      "answer": 1,
+      "explain": "Don't allow everyday hazards like gas cans or car batteries on the bus."
+    },
+    {
+      "topic": "Inspection",
+      "q": "The emergency-exit warning buzzer should sound when:",
+      "options": ["The engine overheats", "An emergency exit is opened with the ignition on", "The bus is refueled", "A rider sits down"],
+      "answer": 1,
+      "explain": "During inspection, the buzzer must sound when an emergency exit is opened with the ignition on."
+    },
+    {
+      "topic": "Inspection",
+      "q": "If the inspection finds a serious brake defect, the driver should:",
+      "options": ["Drive carefully anyway", "Not drive the bus until it is repaired", "Carry fewer passengers", "Drive only on side streets"],
+      "answer": 1,
+      "explain": "A safety defect — brakes, steering, tires, lights, exits, signals — means do not drive until it's repaired."
+    },
+    {
+      "topic": "On the road",
+      "q": "Most passenger accidents happen:",
+      "options": ["On the open highway", "At stops, in closing doors, and during sudden speed changes", "While parked", "During fueling"],
+      "answer": 1,
+      "explain": "Watch for accidents at stops, in closing doors, and during sudden starts and stops. Smooth speed changes prevent most of them."
+    },
+    {
+      "topic": "On the road",
+      "q": "A disruptive rider should be discharged:",
+      "options": ["At any roadside", "At a safe, scheduled, or well-lit stop", "Wherever the trouble starts", "On a bridge"],
+      "answer": 1,
+      "explain": "Never put a disruptive rider off in an unsafe place — use a safe, scheduled, or well-lit stop, per company policy and the law."
+    },
+    {
+      "topic": "Railroad crossings",
+      "q": "A bus carrying passengers must stop how far from the nearest rail?",
+      "options": ["5 to 10 feet", "15 to 50 feet", "60 to 100 feet", "On the tracks"],
+      "answer": 1,
+      "explain": "Stop 15 to 50 feet before the nearest rail, look and listen, and don't change gears while crossing."
+    },
+    {
+      "topic": "Railroad crossings",
+      "q": "While crossing railroad tracks, the driver should:",
+      "options": ["Shift up midway", "Not change gears", "Shift down on the tracks", "Shift to neutral"],
+      "answer": 1,
+      "explain": "Pick a gear that clears the tracks without shifting — a missed shift could stall the bus on the rails."
+    },
+    {
+      "topic": "Drawbridges",
+      "q": "A bus must stop how far before the draw of a drawbridge with no signal or attendant?",
+      "options": ["10 feet", "At least 50 feet", "100 feet", "On the bridge"],
+      "answer": 1,
+      "explain": "Stop at least 50 feet before the draw unless a green light or an attendant controls traffic. Make sure the draw is completely closed."
+    },
+    {
+      "topic": "Prohibited / ABS",
+      "q": "Fueling a bus with passengers aboard in a closed building is:",
+      "options": ["Fine if quick", "Never allowed", "Allowed at night", "Required"],
+      "answer": 1,
+      "explain": "Never fuel with passengers aboard in an enclosed space — fumes in a closed area are a fire and health danger."
+    },
+    {
+      "topic": "Prohibited / ABS",
+      "q": "ABS on a bus helps the driver:",
+      "options": ["Stop in a much shorter distance", "Keep steering control in a hard stop", "Drive faster safely", "Skip the brake check"],
+      "answer": 1,
+      "explain": "ABS keeps the wheels from locking so you keep steering control. It does not shorten stopping distance, and a yellow lamp means service it (you still have normal brakes)."
+    }
+  ]
+}

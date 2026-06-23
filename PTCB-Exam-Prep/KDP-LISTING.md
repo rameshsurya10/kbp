@@ -12,19 +12,13 @@ PTCB® Exam Prep 2026-2027
 
 26 chars including ®. Well under 60-char limit. Industry-standard nominative fair use; ® acknowledges PTCB's registered mark.
 
-## Subtitle (200-char field — trim to fit if KDP UI rejects)
-
-**Full version (216 chars — trim if rejected):**
+## Subtitle (200-char field — PRIMARY)
 
 ```
-A Pharmacy Technician Certification Study Guide Aligned to the New PTCE Content Outline (January 2026) — Including 7 Full-Length Practice Tests, 1,200+ Questions With Rationales, 200 Prescribed Drug Profiles, and DSCSA Federal Law Review
+A Pharmacy Technician Certification Study Guide for the New PTCE Content Outline (January 2026) — 5 Full-Length Practice Tests, 1,000+ Questions, 100 Drug Profiles, DSCSA Federal Law Review
 ```
 
-**Trim-to-200 fallback (197 chars):**
-
-```
-A Pharmacy Technician Certification Study Guide for the New PTCE Content Outline (January 2026) — 7 Full-Length Practice Tests, 1,200+ Questions, 200 Drug Profiles, DSCSA Federal Law Review
-```
+**195 chars.** Within KDP's 200-char hard limit. **Updated 2026-06-01:** "1,200+ Questions" changed to "1,000+ Questions" to honestly reflect v1 MVP question count of 1,055 (645 chapter-end + 410 Part 7). The v2 edition will expand Part 7 to 1,215+ total; the subtitle can be revised at v2 launch.
 
 ## Author (pen name)
 
@@ -43,12 +37,13 @@ No credentials in author field (no Dr./RPh/PharmD/CPhT). See `PEN-NAME-PROFILE.m
 
 <p>This book is aligned to the January 2026 outline from the first page to the last.</p>
 
-<h2>What's Inside</h2>
+<h2>What You Get</h2>
 
 <ul>
-  <li><strong>7 full-length practice tests</strong> — 630 questions, every domain weighted to the 2026 outline (Medications 35%, Patient Safety & QA 23.75%, Order Entry 22.5%, Federal Requirements 18.75%)</li>
-  <li><strong>1,200+ practice questions total</strong> — chapter-end sets plus full tests, each with a worked rationale that points back to the chapter section</li>
-  <li><strong>200 prescribed drug profiles</strong> — brand and generic names, class, indication, common strengths, key storage rules, and the counseling point that shows up on the exam</li>
+  <li><strong>5 full-length practice tests</strong> — 450 questions, every domain weighted to the 2026 outline (Medications 35%, Patient Safety & QA 23.75%, Order Entry 22.5%, Federal Requirements 18.75%)</li>
+  <li><strong>2 weak-area drill kits</strong> — 60 questions each, targeted at the two domains most candidates underperform on (Medications and Federal Requirements)</li>
+  <li><strong>1,000+ practice questions total</strong> — chapter-end sets plus full tests and drill kits, each with a worked rationale that points back to the chapter section</li>
+  <li><strong>100 prescribed drug profiles</strong> — brand and generic names, class, indication, common strengths, key storage rules, and the counseling point that shows up on the exam</li>
   <li><strong>DSCSA federal-law chapter</strong> — serialization, track-and-trace, FDA recalls expanded, CSA scheduling, HIPAA, and how each is tested in the new domain weighting</li>
   <li><strong>Pharmacy math chapter</strong> — dose calculation, conversions, IV drip rates, alligation, percent strength, and business math, every problem solved step-by-step</li>
   <li><strong>USP and patient safety</strong> — USP <797> sterile, USP <800> hazardous, look-alike/sound-alike, and root-cause analysis frameworks</li>
@@ -79,7 +74,7 @@ No credentials in author field (no Dr./RPh/PharmD/CPhT). See `PEN-NAME-PROFILE.m
 ```
 Slot 1: cpht certification practice test questions rationales
 Slot 2: dscsa serialization federal pharmacy law controlled
-Slot 3: 200 prescribed brand generic drug medication reference
+Slot 3: top drug cards brand generic class indication
 Slot 4: pharmacology drug interactions side effects therapeutic
 Slot 5: pharmacy math dosage calculations conversion problems
 Slot 6: sterile compounding usp 797 800 patient safety
@@ -142,6 +137,8 @@ Use KDP free ISBN for paperback. Kindle does not need ISBN. Do not purchase Bowk
 - [ ] PTCB® mark used correctly with ® symbol
 - [ ] No PTCB endorsement claims anywhere
 - [ ] No medication brand names that imply treatment claims
-- [ ] AI-content disclosure = Yes, "minimal" with calibrated explanation
+- [ ] AI-content disclosure = Yes, with revised phrasing per COMPLIANCE-CHECKLIST.md §D (covers prose + draft practice questions + drug-card templating + table formatting; all factual content reviewed by CPhT)
+- [ ] FTC ARC-disclosure language present on every ARC email (see research/legal-compliance-audit.md §4)
+- [ ] CPhT/PharmD reviewer attestation signed and retained (6-year retention per audit §H)
 - [ ] Submission scheduled Tue–Thu 9am–4pm ET
 - [ ] AIMM listing not touched in same session

@@ -1,0 +1,63 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link "Haul Pass" [ref=e4] [cursor=pointer]:
+        - /url: index.html
+        - text: Haul Pass
+      - heading "Free CDL School Bus Practice Test" [level=1] [ref=e7]
+      - paragraph [ref=e8]: Questions with answer explanations — danger zones and mirrors, loading and unloading, railroad crossings, and evacuation. Pass the School Bus (S) endorsement test.
+  - main [ref=e9]:
+    - generic [ref=e12]:
+      - generic [ref=e14]: The test
+      - generic [ref=e15]: Q1. To get the School Bus (S) endorsement, you must also hold which endorsement?
+      - list [ref=e16]:
+        - listitem [ref=e17] [cursor=pointer]:
+          - generic [ref=e18]: A
+          - generic [ref=e19]: Hazmat (H)
+        - listitem [ref=e20] [cursor=pointer]:
+          - generic [ref=e21]: B
+          - generic [ref=e22]: Passenger (P)
+        - listitem [ref=e23] [cursor=pointer]:
+          - generic [ref=e24]: C
+          - generic [ref=e25]: Tanker (N)
+        - listitem [ref=e26] [cursor=pointer]:
+          - generic [ref=e27]: D
+          - generic [ref=e28]: Doubles/Triples (T)
+      - generic [ref=e30]: Question 1 of 18
+    - generic [ref=e32]:
+      - heading "What's on the CDL school bus test?" [level=2] [ref=e33]
+      - paragraph [ref=e34]: "The School Bus (S) endorsement test is about 20 questions, and you need 80% to pass. It's built around keeping children safe, and it focuses on a few key areas:"
+      - list [ref=e35]:
+        - listitem [ref=e36]:
+          - strong [ref=e37]: Danger zones and mirrors
+          - text: — the area around the bus where children are most at risk, and the flat, convex, and crossover mirrors that cover it.
+        - listitem [ref=e38]:
+          - strong [ref=e39]: Loading and unloading
+          - text: — the most dangerous time of the route.
+        - listitem [ref=e40]:
+          - strong [ref=e41]: Railroad-highway crossings
+          - text: — stop 15 to 50 feet back, open the door and window, look and listen.
+        - listitem [ref=e42]:
+          - strong [ref=e43]: Emergency exits and evacuation
+          - text: — when you must get students off the bus, and how.
+        - listitem [ref=e44]:
+          - strong [ref=e45]: Student management and special safety
+          - text: — backing, tail swing, and the post-trip sleeping-child check.
+      - paragraph [ref=e46]: The S endorsement isn't standalone — you also need the Passenger (P) endorsement, and you take your driving test in a school bus.
+    - generic [ref=e48]:
+      - heading "School bus endorsement — common questions" [level=2] [ref=e49]
+      - group [ref=e50]:
+        - generic "How many questions are on the school bus test?" [ref=e51] [cursor=pointer]
+      - group [ref=e52]:
+        - generic "Do I need the Passenger (P) endorsement too?" [ref=e53] [cursor=pointer]
+      - group [ref=e54]:
+        - generic "How far does a school bus stop before train tracks?" [ref=e55] [cursor=pointer]
+      - group [ref=e56]:
+        - generic "When must a driver evacuate the bus?" [ref=e57] [cursor=pointer]
+  - contentinfo [ref=e58]:
+    - generic [ref=e59]:
+      - paragraph [ref=e60]:
+        - link "Haul Pass — free CDL practice tests" [ref=e61] [cursor=pointer]:
+          - /url: index.html
+        - text: · School Bus · Air Brakes · Hazmat (more endorsements coming)
+      - paragraph [ref=e62]: This practice test is an independent study aid and is not affiliated with, endorsed by, or sponsored by any state Department of Motor Vehicles (DMV), the Federal Motor Carrier Safety Administration (FMCSA), the American Association of Motor Vehicle Administrators (AAMVA), any school district, or any government agency. Questions are original. Rules and figures vary by state and can change — always consult your state's official CDL manual for current requirements. This guide does not guarantee any examination result.

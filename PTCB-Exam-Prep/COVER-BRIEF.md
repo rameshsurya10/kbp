@@ -154,3 +154,146 @@ Reuse Calm-the-Chaos cover pipeline:
 3. Replace HTML/CSS content per this brief
 4. Run `python generate_cover.py` → outputs `cover-wrap.pdf` + `cover-kindle.jpg`
 5. KDP-validate spine width once interior page count finalizes
+
+---
+
+## Interior Navigation Spec (added 2026-05-30 per Deep R&D Usability Patterns)
+
+The interior is where exam-prep books are won or lost. These three features add zero per-unit cost and materially differentiate the book from competitors. Source: `research/deep-rd-usability-patterns.md` §1.
+
+### 1. Position-based black page-edge bars (solves the Saunders color-tab problem in B&W)
+
+Every page carries a 0.25" black band at one of 7 vertical positions on the outer page edge, indicating which Part of the book the reader is in. Position 1 (top) = Part 1; position 7 (bottom) = Part 7; back matter unbanded.
+
+```
+Page edge (outer):
+┌─┐
+│■│  ← Part 1 — position 1 (top)
+│ │
+│ │
+│ │
+│ │
+│ │
+│ │
+└─┘
+
+┌─┐
+│ │
+│ │
+│■│  ← Part 3 — position 3
+│ │
+│ │
+│ │
+│ │
+└─┘
+```
+
+When the book is closed and the reader views the outer edge from above, the bars create a visible "where am I" map at <3-second navigation speed. Same UX as Saunders NCLEX color tabs but zero color premium, zero IP risk.
+
+**Implementation:** CSS in `kdp_style.css`:
+```css
+@page :first { /* part 1 */ background-position-y: 5%; }
+@page :nth(n+13) { /* part 2 */ background-position-y: 20%; }
+/* etc — 7 positions calibrated to body region of each Part */
+```
+
+Estimated work: 2 hours of CSS development. 0 pages added.
+
+### 2. Running domain breadcrumb footer
+
+Every body page footer reads in three columns:
+
+```
+Part 5 · Federal Requirements (18.75%)                                                  Section 5.3 — DSCSA                                                                    p. 178
+```
+
+This tells the reader at a glance: which domain they're in, which sub-chapter, and which page. Combined with the page-edge bars, the reader can return to any section in <5 seconds without consulting the TOC. Source: `research/deep-rd-usability-patterns.md` §3.
+
+**Implementation:** Pandoc/weasyprint `@page` footer template. 0 pages added.
+
+### 3. "If you have 30 minutes" Part-opener callout
+
+Every Part opens with a 3-line callout above the main heading:
+
+```
+┌──────────────────────────────────────────────────────────────┐
+│ IF YOU HAVE 30 MINUTES — Read 5.1 + 5.3 (the DSCSA shift)    │
+│ IF YOU HAVE 1 HOUR — Add 5.4 (Recalls) + the chapter Qs      │
+│ IF YOU HAVE A DAY — Read the full Part end-to-end            │
+└──────────────────────────────────────────────────────────────┘
+```
+
+This serves Workflow Architect's "Mode Switcher" finding — readers using the book in cram mode vs. read-and-learn mode get explicit guidance per Part. Source: `research/deep-rd-candidate-journey.md` §3.
+
+**Implementation:** Standard Markdown blockquote with CSS box styling. ~7 Part openers × ~0.15 page each = ~1 page added across the book.
+
+---
+
+## Typography Spec (added 2026-05-30 per Deep R&D Usability Patterns)
+
+The Mometrix 8pt drug-name italic is the most-complained-about typography in the category. We avoid this with explicit three-weight discipline. Source: `research/deep-rd-usability-patterns.md` §2.
+
+| Element | Font | Size | Weight | Notes |
+|---|---|---|---|---|
+| Body | Source Serif Pro | 11pt | Regular | 14.5pt leading |
+| Headings (H1) | Inter Display | 28pt | Semibold | Part openers |
+| Headings (H2) | Inter Display | 20pt | Semibold | Section numbers (5.3 etc) |
+| Headings (H3) | Inter Display | 14pt | Medium | Sub-section names |
+| **Drug brand names** | **Source Serif Pro** | **11pt** | **Small Caps** | **Three-weight system** |
+| **Drug generic names** | **Source Serif Pro** | **11pt** | **Italic** | **Three-weight system** |
+| **Drug class labels** | **Inter** | **10pt** | **Regular** | **Three-weight system** |
+| Practice questions | Source Serif Pro | 11pt | Regular | Q numbers in 11pt Inter Semibold |
+| Rationales | Source Serif Pro | 10pt | Regular | Indented; chapter back-ref at 9pt |
+| Common Trap sidebars | Inter | 10pt | Regular | In gray-box callouts |
+| Math worked steps | Source Code Pro | 10pt | Regular | Monospace for unit clarity |
+| Page-edge bars | n/a | n/a | n/a | 0.25" wide × 1.5" tall, black |
+| Footer breadcrumb | Inter | 8pt | Regular | Three-column |
+
+### Margins
+
+| Margin | Size |
+|---|---|
+| Gutter (inner) | 1.0" — wide enough for marginal notes by the reader |
+| Outside | 0.875" — generous; reader can hold the book without thumb covering content |
+| Top | 0.75" |
+| Bottom | 0.875" — accommodates breadcrumb footer |
+
+### Color discipline (B&W interior)
+
+Use only four tints of gray to avoid Premium Color upgrade:
+
+- **#1A1A1A** — body text (charcoal, not pure black for less retinal fatigue)
+- **#666666** — secondary text (rationales, captions)
+- **#CCCCCC** — table borders, Common Trap sidebar borders
+- **#F5F5F5** — Common Trap sidebar background, Drug-card backgrounds
+
+---
+
+## Two Anti-Patterns to Write Into the Style Guide (per Deep R&D)
+
+1. **Answer keys must follow each chapter-end Q block** — never consolidated 200 pages later. The reader needs to confirm answers within the same chapter, in the same study session. Source: `research/deep-rd-usability-patterns.md` §3.
+
+2. **Tables must repeat headers on page break** — CSS rule `thead { display: table-header-group; }`. The single most-complained-about formatting issue in competitor exam-prep books (especially Mometrix).
+
+---
+
+## Kindle Build (Distinct From Print)
+
+Per `research/deep-rd-usability-patterns.md` §4: Kindle exam-prep books are notoriously bad. Reviews of competitor Kindle versions run ~0.7 stars below paperback. This is a real differentiator.
+
+Two genuinely different interior builds, sharing the source manuscript:
+
+### Print build
+- Two-column drug cards (Section 2.9)
+- Page-edge position bars
+- Marginal Common Trap callouts
+- Breadcrumb footer
+
+### Kindle build
+- Single-column inline-label drug profiles (no multicol grid)
+- Live external links to FDA, DEA, ptcb.org primary sources (Auditable Source Margin becomes clickable)
+- Optional audio companion link in front matter
+- "Part X" breadcrumb in chapter header instead of page footer
+- Tables converted to definition lists where possible (better Kindle reflow)
+
+Build pipeline: source Markdown → pandoc to two separate outputs (print PDF via weasyprint, Kindle EPUB via pandoc native). 1 additional CSS file (`kindle_style.css`) and 1 additional build script (`generate_kindle.py`).
