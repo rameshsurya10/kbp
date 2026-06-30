@@ -18,26 +18,37 @@ Distinct content: liquid surge; **baffled vs. smooth-bore vs. compartmented** ta
 | File | Purpose | Status |
 |---|---|---|
 | `RESEARCH-BLUEPRINT.md` | N-test facts, sourced-research plan | ✅ |
-| `RESEARCH-MARKET.md` | Live Amazon competitor teardown + winnability + keywords + pricing | ⏳ (Trend Researcher) |
+| `RESEARCH-MARKET.md` | Live Amazon competitor teardown + winnability + keywords + pricing | ✅ (2026-06-24: WINNABLE; PB $17.99/Kindle $7.99; 7 keywords) |
 | `CONTENT-OUTLINE.md` | 6 chapters + 3 mixed reviews + 3 tests + drill + back matter | ✅ |
-| `KDP-LISTING.md` | Title, subtitle, description, 7 keywords, categories, pricing | ⏳ draft |
+| `KDP-LISTING.md` | Title, subtitle, description, 7 keywords, categories, pricing | ✅ keywords + pricing confirmed vs RESEARCH-MARKET (final risk-audit pending SME clear) |
 | `COVER-BRIEF.md` | Cover spec (series-consistent, Tanker = steel/silver accent) | ✅ draft |
-| `research/sources/01-tanker-master.md` | Verified AAMVA §6 extraction | ⏳ (research agent) |
-| `manuscript/` | Front matter + 6 chapters + 3 reviews + 3 tests + drill + back matter | ⏳ |
+| `research/sources/01-tanker-master.md` | Verified AAMVA §6 extraction | ✅ (research agent, ~80 facts) |
+| `manuscript/` | Front matter + 6 chapters + 3 reviews + 3 tests + drill + back matter | ✅ DRAFTED (274 Q) |
+| `output/CDL-Tanker-KDP.pdf` | Paperback interior — **116 pages**, 6×9, **Times New Roman**, per-line MCQ options, no blank pages | ✅ DRAFT build (1 `[VERIFY]` tag still visible in Ch 1 by design) |
+| `output/CDL-Tanker-Kindle.epub` + `.docx` | eBook interiors (cover embedded) | ✅ DRAFT build |
 | `generate_book.py` + `kdp_style.css` | 6×9 build pipeline (copied from Book 4) | ✅ copied |
-| `generate_cover.py` + `format_cover.py` | Cover pipeline (copied from Book 4; needs steel/silver palette + title swap) | ⏳ |
+| `compose_cover.py` | **ACTIVE cover** — text-free ChatGPT tanker photo (`cover/tanker-art.png`) + live code-drawn steel/charcoal type (top title, bottom author). Outputs `output/CDL-Tanker-Cover-Wrap-final.pdf` + `-eBook-final.jpg` | ✅ built (spine on PLACEHOLDER 140pp — recompute + rerun after interior build) |
+| `generate_cover.py` (vector) | BACKUP cover — steel/silver type-led + tank-end-cap glyph (no photo) | ✅ built, kept as fallback |
 | `output/CDL-Tanker-KDP.pdf` | Built paperback interior | ⏳ |
 
 ## Build sequence (gated)
-1. Scaffold + research blueprint ✅ *(this session — STOP here)*
-2. Sourced-research → `research/sources/01-tanker-master.md` (RUNNING)
-3. Front matter + Ch 1 (structural)
-4. Ch 2 (inspection) + Ch 3 (surge & tank types) — high yield
-5. Ch 4 (loading/outage/weight) + Ch 5 (driving) — high yield
-6. Ch 6 (skids/braking/ABS/emergencies)
-7. Mixed Reviews 1–3 + Practice Tests 1–3 + Rapid-Review Drill
-8. Back matter + `[VERIFY]` sweep → verify → strip → build
-9. Cover (steel/silver palette in `generate_cover.py`) + KDP listing + funnel quiz extension
+1. Scaffold + research blueprint ✅
+2. Sourced-research → `research/sources/01-tanker-master.md` ✅ (~80 facts)
+3. Front matter + Ch 1 (structural) ✅
+4. Ch 2 (inspection) + Ch 3 (surge & tank types) — high yield ✅
+5. Ch 4 (loading/outage/weight) + Ch 5 (driving) — high yield ✅
+6. Ch 6 (skids/braking/ABS/emergencies) ✅
+7. Mixed Reviews 1–3 + Practice Tests 1–3 + Rapid-Review Drill ✅
+8. Back matter ✅ + answer-position rebalance ✅ (A/B/C/D even) + anti-AI scrub ✅ + integrity check ✅ (274 Q, 0 problems)
+   **DRAFT interiors built 2026-06-24** via `generate_book.py` → 111-page paperback PDF + Kindle epub/docx (pandoc vendored to `pandoc-temp/`). One `[VERIFY]` tag (119/1,000-gal def, Ch 1) is left visible by design.
+   **→ BEFORE FINAL UPLOAD: human SME clears the [UNCONFIRMED] facts (see `research/sources/01-tanker-master.md` "Open questions") → remove the residual `[VERIFY]` tag → re-run `generate_book.py`; if page count changes, re-run `compose_cover.py`.**
+9. Cover ✅ steel/silver palette + tank-end-cap glyph + Tanker back-copy applied to `generate_cover.py`; proof built to `output/CDL-Tanker-Cover-*` (⚠ spine uses PLACEHOLDER 140pp — regenerate after the interior PDF gives the real page count). + KDP listing finalize + funnel quiz extension
+
+## Manuscript stats (drafted 2026-06-20)
+- **274 original questions** (target "250+"): Ch1 10 · Ch2 18 · Ch3 18 · MR1 15 · Ch4 16 · Ch5 18 · MR2 15 · Ch6 14 · MR3 15 · PT1–3 60 · Drill 75.
+- Answer-key distribution evened to **66 A / 74 B / 69 C / 65 D** (numeric/True-False options kept their natural order).
+- Every fact traces to `research/sources/01-tanker-master.md`; high-stakes 119/1,000-gal definition inline-`[VERIFY]`-tagged in Ch 1.
+- **Do NOT strip tags or build until the 8–10 [UNCONFIRMED] regulatory items are SME-verified** (ELDT/skills-test scope for N, placard-trigger reconciliation, AAMVA do-not-operate list, CA-specific flammable-liquid limits, retarder-section location, "rollover leading crash mode" phrasing).
 
 ## Critical gates before publish (SERIES-COMPLIANCE §H)
 1. Every `[VERIFY]` flag cleared vs current state manual §6 / FMCSA.

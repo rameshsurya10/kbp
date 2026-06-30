@@ -21,7 +21,7 @@ Live Amazon data (2026-06-11) shows the general "CDL Study Guide" head term is *
 | 3 | **School Bus** | S endorsement (20 Q; needs P first) | Distinct buyer (district hires), child-safety stakes, under-served | Planned |
 | 4 | **Passenger** | P endorsement (20 Q) | Transit/motorcoach; pairs with School Bus | Planned |
 | 5 | **Tanker** | N endorsement (20 Q) | Pairs with Hazmat (X = H+N); fewer dedicated titles | Planned |
-| 6 | **Doubles & Triples** | T endorsement (20 Q) | Smallest standalone demand; rounds out the set | Backlog |
+| 6 | **Doubles & Triples** | T endorsement (20 Q) | Smallest standalone demand; rounds out the set | **DRAFT BUILT 2026-06-24** (274 Q, 128 pp; AAMVA §7; QA-passed; SME-gated on [VERIFY]/[UNCONFIRMED]) |
 
 *(A general "Class A / Combination + General Knowledge" book is intentionally NOT in the roadmap — that's the brand-locked head term. Stay in the long-tail.)*
 

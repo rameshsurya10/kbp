@@ -73,6 +73,13 @@ SMOKE_ORDER = [
 PAGEBREAK_DIV = '<div class="pagebreak"></div>'
 META_LINE = re.compile(r"^\*\*(Target pages|Drafting status|Word count target)", re.IGNORECASE)
 
+# Quiz lines that must each render on their OWN line. In Markdown, consecutive
+# lines with no blank line between collapse into one paragraph, so the MCQ
+# options and answer-key entries would run inline. A trailing "  " (two spaces)
+# is a Markdown hard line break, putting each option/key entry on its own line.
+OPTION_LINE = re.compile(r"^[A-D]\.\s")              # A. / B. / C. / D. options
+QUIZ_LINE = re.compile(r"^\*\*Q\d+[.:]")             # **Q1.** stems and **Q1: B** keys
+
 
 def find_pandoc() -> str:
     """Locate the pandoc binary across vendored kbp locations."""
@@ -111,8 +118,26 @@ def clean_chapter(text: str) -> str:
         if stripped == r"\newpage":
             out.append(PAGEBREAK_DIV)
             continue
+        # MCQ options + question stems + answer-key entries: each on its own line.
+        if OPTION_LINE.match(stripped) or QUIZ_LINE.match(stripped):
+            out.append(line.rstrip() + "  ")
+            continue
         out.append(line)
     return "\n".join(out)
+
+
+def collapse_page_breaks(md: str) -> str:
+    """Remove the blank pages created when a section's trailing \\newpage meets
+    the next chapter's `h1` (which already breaks via `page-break-before`)."""
+    pb = re.escape(PAGEBREAK_DIV)
+    # 2+ consecutive page breaks (whitespace between) -> a single one
+    md = re.sub(rf"(?:{pb}\s*){{2,}}", PAGEBREAK_DIV + "\n\n", md)
+    # a page break immediately before an h1 -> drop it (h1 breaks on its own);
+    # keep a blank line so Markdown still parses the heading
+    md = re.sub(rf"{pb}\s*\n+(#\s)", r"\n\n\1", md)
+    # no leading page break at the very top of the book
+    md = re.sub(rf"^\s*{pb}\s*\n+", "", md)
+    return md
 
 
 def combine_manuscript(order: list[str]) -> str:
@@ -124,7 +149,7 @@ def combine_manuscript(order: list[str]) -> str:
             continue
         print(f"  reading {filename}")
         pieces.append(clean_chapter(path.read_text()))
-    return "\n\n" + PAGEBREAK_DIV + "\n\n".join(pieces)
+    return collapse_page_breaks("\n\n" + PAGEBREAK_DIV + "\n\n".join(pieces))
 
 
 def write_html(combined_md: str, pandoc: str, html_out: Path) -> None:

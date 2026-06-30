@@ -1,22 +1,23 @@
 """
-Cover generator — Haul Pass Book 4: CDL Passenger Endorsement.
+Cover generator — Haul Pass Book 5: CDL Tank Vehicles (N) Endorsement.
 
-Builds the cover entirely from live text + CSS/SVG (golden-amber gradient,
-original octagon-outline motif evoking the stop arm, dark title band). NOTHING
-is baked into an AI raster, so:
+Builds the cover entirely from live text + CSS/SVG (steel/silver gradient,
+original horizontal-cylinder/ellipse motif evoking a tank-trailer end-cap, dark
+charcoal title band). NOTHING is baked into an AI raster, so:
   * the title can never drift into the trim edge (safe zones are enforced here),
   * no badge cluster or stray marketing claim can sneak back in,
   * output is vector -> effectively infinite DPI for print.
 
 Design is locked to the series marketing verdict: TYPE-LED, one topic glyph
-(here a decorative octagon outline — no text, not a real stop sign), NO bus
-photo, NO icon badges, yellow accent per the School Bus book. Back-cover copy is
-the vetted, compliant text from COVER-BRIEF.md (non-affiliation disclaimer
-included; no DMV/FMCSA/AAMVA/school-district claims of affiliation).
+(here a decorative concentric-ellipse motif — a tank end-cap, no text), NO
+truck photo, NO icon badges, steel/silver accent per the Tanker book (distinct
+from Hazmat orange, Air Brakes blue, School Bus yellow, Passenger green).
+Back-cover copy is the vetted, compliant text from COVER-BRIEF.md
+(non-affiliation disclaimer included; no DMV/FMCSA/AAMVA claims of affiliation).
 
 Outputs:
-    output/CDL-Passenger-Cover-Wrap.pdf   full paperback wrap (back+spine+front)
-    output/CDL-Passenger-Cover-eBook.jpg  Kindle front (1600 x 2560)
+    output/CDL-Tanker-Cover-Wrap.pdf   full paperback wrap (back+spine+front)
+    output/CDL-Tanker-Cover-eBook.jpg  Kindle front (1600 x 2560)
 
 Requires: weasyprint, Pillow, poppler-utils (pdftoppm). Fonts are bundled in
 cover/fonts/ (Anton, Oswald) so the build is reproducible offline.
@@ -37,14 +38,17 @@ OUTPUT_DIR = PROJECT_ROOT / "output"
 
 # --- Content ----------------------------------------------------------------
 SERIES = "HAUL PASS"
-TITLE_TOP = "PASSENGER"
+TITLE_TOP = "TANK VEHICLES"
 TITLE_BOT = "ENDORSEMENT"
 SUBTITLE = "CDL STUDY GUIDE 2026 &nbsp;&middot;&nbsp; 250+ PRACTICE QUESTIONS &nbsp;&middot;&nbsp; 3 FULL-LENGTH TESTS"
 AUTHOR = "WADE CALLOWAY"
-SPINE_TITLE = "HAUL PASS &nbsp;&middot;&nbsp; PASSENGER"
+SPINE_TITLE = "HAUL PASS &nbsp;&middot;&nbsp; TANK VEHICLES"
 
 # --- KDP geometry -----------------------------------------------------------
-PAGE_COUNT = 111  # final interior, post [VERIFY]-strip (2026-06-19).
+# TODO[spine]: PAGE_COUNT is a PLACEHOLDER estimate. Recompute from the built
+# interior PDF (post [VERIFY]-strip) before generating the final wrap — the
+# spine width depends on it. 274 Q / full chapters ~ 130-150 pp expected.
+PAGE_COUNT = 140  # PLACEHOLDER — update after interior build.
 SPINE_WIDTH_INCHES = round(PAGE_COUNT * 0.002252, 4)  # white paper: 0.002252 in/page
 BLEED = 0.125
 TRIM_W, TRIM_H = 6.0, 9.0
@@ -52,16 +56,17 @@ PANEL_W = TRIM_W + BLEED          # one outer bleed edge per side panel
 PAGE_H = TRIM_H + 2 * BLEED       # 9.25 in
 WRAP_W = PANEL_W * 2 + SPINE_WIDTH_INCHES
 
-# --- Palette (School Bus = golden-amber field, bright-yellow accent) ---------
-# Deep amber field (not pale yellow) so white text + dark band stay legible.
-BLUE_HI = "#37A368"        # green (var names kept for template parity)
-BLUE_MID = "#1F8A52"
-NAVY = "#0E5A34"
-NAVY_DK = "#06311C"
-CHAR = "#0A1A12"           # dark green-black: title band / spine / back panel
-OFFWHITE = "#EAF5EE"
-ICE = "#86D6A6"            # light-green accent
-MUTED = "#9BB8A8"
+# --- Palette (Tanker = steel/silver field, light-silver accent) --------------
+# Steel-gray field (stainless-tank feel) so white text + dark band stay legible.
+# Var names kept for template parity across the series.
+BLUE_HI = "#7E8A93"        # steel gray (field top)
+BLUE_MID = "#5C666E"
+NAVY = "#3A424A"
+NAVY_DK = "#23292E"
+CHAR = "#181C20"           # charcoal: title band / spine / back panel
+OFFWHITE = "#F2F5F7"
+ICE = "#C7D0D6"            # light-silver accent
+MUTED = "#9AA4AC"
 
 GRADIENT = (
     f"radial-gradient(ellipse 125% 95% at 50% 36%, "
@@ -78,9 +83,9 @@ def front_styles(prefix, scale=1.0):
     """Front-cover art + text. `scale` keeps the eBook visually identical to
     the print panel. All text sits well inside the KDP safe zone.
 
-    Glyph: two concentric octagon outlines (an original, decorative stop-arm
-    motif — no text, not a reproduction of any real sign), drawn as inline SVG."""
-    title_pt = 44 * scale  # smaller: longer words (PASSENGER ENDORSEMENT)
+    Glyph: concentric ellipse outlines (an original, decorative tank-trailer
+    end-cap motif — no text), drawn as inline SVG."""
+    title_pt = 38 * scale  # smaller still: "TANK VEHICLES" is the longest series title
     return f"""
         .{prefix} {{
             position: relative;
@@ -142,9 +147,9 @@ def front_markup(prefix):
         <div class="{prefix}">
             <div class="glyph">
               <svg viewBox="0 0 100 100" preserveAspectRatio="xMidYMid meet">
-                <rect x="8" y="8" width="84" height="84" rx="14"
+                <ellipse cx="50" cy="50" rx="46" ry="34"
                       fill="none" stroke="{ICE}" stroke-width="0.9" opacity="0.50"/>
-                <rect x="22" y="22" width="56" height="56" rx="11"
+                <ellipse cx="50" cy="50" rx="31" ry="23"
                       fill="none" stroke="{ICE}" stroke-width="0.7" opacity="0.28"/>
               </svg>
             </div>
@@ -211,16 +216,16 @@ def build_wrap():
         {front_styles("front", scale=1.0)}
     </style></head><body>
         <div class="back">
-            <h2>Pass the air brakes test &mdash; <span class="hl">with a guide that actually teaches it.</span></h2>
-            <p class="lede">Almost every CDL driver needs this test. Clear it and lose the &ldquo;L&rdquo; restriction.</p>
+            <h2>Pass the tank vehicles test &mdash; <span class="hl">with a guide that actually teaches it.</span></h2>
+            <p class="lede">The N endorsement is built around one thing: a load that moves. Learn to control it.</p>
             <p class="inside">WHAT'S INSIDE</p>
             <ul>
-                <li>Every tested topic in plain English &mdash; the parts of the system, the pressure numbers, the seven-step air-brake check, braking on long grades, and ABS.</li>
-                <li>300+ original practice questions, every answer explained so you learn <em>why</em>.</li>
-                <li>3 full-length tests built to match the real exam &mdash; plus memory hooks and a &ldquo;most-missed traps&rdquo; section for the numbers and steps people get wrong.</li>
+                <li>Every tested topic in plain English &mdash; the tank inspection, liquid surge, baffled vs. smooth-bore tanks, outage and weight, high center of gravity, and braking and ABS.</li>
+                <li>250+ original practice questions, every answer explained so you learn <em>why</em>.</li>
+                <li>3 full-length tests built to match the real exam &mdash; plus memory hooks and a &ldquo;most-missed traps&rdquo; section for the facts people get wrong.</li>
             </ul>
-            <p class="who">For first-time applicants, drivers retesting, and anyone who learns better from clear explanations than from a wall of questions.</p>
-            <p class="series">Book 2 in the Haul Pass CDL series.</p>
+            <p class="who">For fuel, food-grade, and chemical haulers, drivers going for the X endorsement, and anyone who learns better from clear explanations than from a wall of questions.</p>
+            <p class="series">Book 5 in the Haul Pass CDL series.</p>
             <div class="disclaimer">This book is an independent study aid and is not affiliated with, endorsed by, or sponsored by any DMV, the FMCSA, AAMVA, or any government agency. It does not guarantee any exam result. Always consult your state&rsquo;s official CDL manual for current requirements.</div>
             <div class="barcode"></div>
         </div>
@@ -232,7 +237,7 @@ def build_wrap():
     </body></html>"""
 
     OUTPUT_DIR.mkdir(exist_ok=True)
-    out = OUTPUT_DIR / "CDL-Passenger-Cover-Wrap.pdf"
+    out = OUTPUT_DIR / "CDL-Tanker-Cover-Wrap.pdf"
     HTML(string=html).write_pdf(out, font_config=FontConfiguration())
     print(f"  spine width: {SPINE_WIDTH_INCHES}in  |  wrap: {WRAP_W:.4f} x {PAGE_H}in")
     print(f"✓ Wrap PDF:  {out}")
@@ -253,7 +258,7 @@ def build_ebook():
     </body></html>"""
 
     OUTPUT_DIR.mkdir(exist_ok=True)
-    out = OUTPUT_DIR / "CDL-Passenger-Cover-eBook.jpg"
+    out = OUTPUT_DIR / "CDL-Tanker-Cover-eBook.jpg"
     with tempfile.TemporaryDirectory() as tmp:
         tmp_pdf = Path(tmp) / "eb.pdf"
         HTML(string=html).write_pdf(tmp_pdf, font_config=FontConfiguration())

@@ -1,6 +1,7 @@
 /*
- * Haul Pass — CDL Hazmat Endorsement Study Guide 2026 — KDP interior stylesheet
- * Trim: 6 × 9 in (paperback). Reusable across all Haul Pass books.
+ * Haul Pass — CDL Tank Vehicles Endorsement Study Guide 2026 — KDP interior stylesheet
+ * Trim: 6 × 9 in (paperback). Body + headings set in Times New Roman for a
+ * classic, professional study-guide look. Reusable across all Haul Pass books.
  */
 
 /*
@@ -16,8 +17,8 @@
     margin: 0.5in;
     @bottom-center {
         content: counter(page);
-        font-family: "Inter", "Helvetica", sans-serif;
-        font-size: 8pt;
+        font-family: "Times New Roman", "Tinos", "Liberation Serif", Times, serif;
+        font-size: 9pt;
         color: #666;
         /* Anchor page number to top of the 0.5in bottom margin so it clears
            KDP's 0.25in no-print zone (avoids the "text outside margins" error). */
@@ -28,16 +29,16 @@
 /* ------- type stack ------- */
 
 body {
-    font-family: "Source Serif Pro", Georgia, "Liberation Serif", serif;
-    font-size: 10.5pt;
-    line-height: 14pt;
+    font-family: "Times New Roman", "Tinos", "Liberation Serif", Times, serif;
+    font-size: 11pt;
+    line-height: 15pt;
     color: #1A1A1A;
     text-align: left;
     hyphens: none;
 }
 
 h1, h2, h3, h4, h5, h6 {
-    font-family: "Inter", "Helvetica", sans-serif;
+    font-family: "Times New Roman", "Tinos", "Liberation Serif", Times, serif;
     color: #1A1A1A;
     line-height: 1.2;
     margin-top: 16pt;
@@ -46,25 +47,26 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 h1 {
-    font-size: 22pt;
-    font-weight: 600;
+    font-size: 23pt;
+    font-weight: 700;
     page-break-before: always;
-    margin-top: 28pt;
+    margin-top: 26pt;
+    margin-bottom: 12pt;
 }
 
 h2 {
     font-size: 16pt;
-    font-weight: 600;
+    font-weight: 700;
 }
 
 h3 {
     font-size: 13pt;
-    font-weight: 500;
+    font-weight: 700;
 }
 
 h4 {
     font-size: 11.5pt;
-    font-weight: 600;
+    font-weight: 700;
     font-style: italic;
 }
 
@@ -103,8 +105,8 @@ th, td {
 
 th {
     background: #F5F5F5;
-    font-family: "Inter", "Helvetica", sans-serif;
-    font-weight: 600;
+    font-family: "Times New Roman", "Tinos", "Liberation Serif", Times, serif;
+    font-weight: 700;
 }
 
 thead { display: table-header-group; }
@@ -116,12 +118,12 @@ html, body { overflow-wrap: break-word; }
 /* ------- callout boxes (memory hooks, traps, notes) ------- */
 
 blockquote {
-    border-left: 2pt solid #C0392B; /* Hazmat accent: orange-red */
+    border-left: 2.5pt solid #5C666E; /* Tanker accent: steel gray */
     margin: 8pt 0;
     padding: 6pt 10pt;
-    background: #FBF2F0;
+    background: #F2F4F6;
     font-style: normal;
-    font-size: 10pt;
+    font-size: 10.5pt;
     page-break-inside: avoid;
 }
 

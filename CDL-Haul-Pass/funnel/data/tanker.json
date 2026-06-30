@@ -1,0 +1,224 @@
+{
+  "slug": "tanker",
+  "title": "CDL Tank Vehicles Endorsement Practice Test",
+  "passing": 80,
+  "note": "Original practice questions for the CDL Tank Vehicles (N) endorsement knowledge test. The real test is about 20 questions and you need 80% to pass. Numbers are typical values taught in state CDL manuals; your state's manual is the final word.",
+  "questions": [
+    {
+      "topic": "The test",
+      "q": "The \"N\" endorsement lets a driver:",
+      "options": [
+        "Haul liquids or gases in bulk in a tank",
+        "Carry passengers for hire",
+        "Pull double and triple trailers",
+        "Drive a school bus"
+      ],
+      "answer": 0,
+      "explain": "The Tank Vehicles (N) endorsement covers hauling liquids or gases in bulk in a tank."
+    },
+    {
+      "topic": "The test",
+      "q": "How do you earn the Tank Vehicles (N) endorsement?",
+      "options": [
+        "A separate tank driving test",
+        "A written knowledge test",
+        "Two years of experience",
+        "A federal permit"
+      ],
+      "answer": 1,
+      "explain": "N is earned on a written knowledge test — there is no separate behind-the-wheel test just for the tank endorsement."
+    },
+    {
+      "topic": "Definition / X",
+      "q": "A vehicle is a \"tank vehicle\" when one tank is rated over 119 gallons and the total capacity is at least:",
+      "options": [
+        "500 gallons",
+        "1,000 gallons",
+        "2,000 gallons",
+        "5,000 gallons"
+      ],
+      "answer": 1,
+      "explain": "The federal definition: one tank rated more than 119 gallons AND an aggregate (total) rated capacity of 1,000 gallons or more."
+    },
+    {
+      "topic": "Definition / X",
+      "q": "The combined endorsement for hauling liquid hazardous materials in bulk is the:",
+      "options": [
+        "H endorsement",
+        "P endorsement",
+        "X endorsement",
+        "T endorsement"
+      ],
+      "answer": 2,
+      "explain": "X = Hazmat (H) + Tank Vehicles (N). It's required to haul liquid hazmat in bulk, like fuel."
+    },
+    {
+      "topic": "Definition / X",
+      "q": "Does a bulk load of milk or water require the N endorsement?",
+      "options": [
+        "No — only hazmat triggers N",
+        "Only for loads over 5,000 gallons",
+        "Only on interstate routes",
+        "Yes — the rule is about tank size, not the cargo"
+      ],
+      "answer": 3,
+      "explain": "The N requirement is keyed to the tank's capacity, not whether the liquid is hazardous. Bulk milk or water can trigger it."
+    },
+    {
+      "topic": "Surge",
+      "q": "Liquid surge happens in a tank that is:",
+      "options": [
+        "Partly filled",
+        "Completely full",
+        "Empty",
+        "Brand new"
+      ],
+      "answer": 0,
+      "explain": "Surge is the wave action of liquid in a partly filled tank. It pushes the truck in the direction the wave moves."
+    },
+    {
+      "topic": "Surge",
+      "q": "After you stop on ice, liquid surge can:",
+      "options": [
+        "Freeze the brakes",
+        "Shove the stopped truck forward into an intersection",
+        "Lower the center of gravity",
+        "Lighten the load"
+      ],
+      "answer": 1,
+      "explain": "Surge keeps acting after a stop. On a slick surface the wave can shove a stopped truck forward."
+    },
+    {
+      "topic": "Tank types",
+      "q": "Baffles control front-to-back surge but do NOT control:",
+      "options": [
+        "Forward surge",
+        "The brakes",
+        "Side-to-side surge",
+        "The engine"
+      ],
+      "answer": 2,
+      "explain": "Baffles damp the front-to-back wave but not side-to-side surge — which is what rolls a top-heavy tanker in a curve."
+    },
+    {
+      "topic": "Tank types",
+      "q": "Which tank type has the strongest surge?",
+      "options": [
+        "Baffled tank",
+        "Compartmented tank",
+        "Empty tank",
+        "Smooth-bore (unbaffled) tank"
+      ],
+      "answer": 3,
+      "explain": "A smooth-bore (unbaffled) tank has nothing inside to slow the liquid, so its front-to-back surge is the strongest."
+    },
+    {
+      "topic": "Tank types",
+      "q": "Smooth-bore tanks are common for milk because:",
+      "options": [
+        "The inside must be fully cleaned, and baffles would block the wash",
+        "Milk never surges",
+        "They are the cheapest to build",
+        "Milk is not a bulk load"
+      ],
+      "answer": 0,
+      "explain": "Food tanks are smooth-bore so the inside can be completely, sanitarily cleaned — baffles would get in the way."
+    },
+    {
+      "topic": "Tank types",
+      "q": "A bulkhead differs from a baffle in that a bulkhead is:",
+      "options": [
+        "Full of holes",
+        "Solid and separates compartments",
+        "Mounted outside the tank",
+        "Part of the brakes"
+      ],
+      "answer": 1,
+      "explain": "A bulkhead is a solid wall that separates compartments; a baffle has holes that let liquid pass through slowly."
+    },
+    {
+      "topic": "Outage & weight",
+      "q": "You should never load a cargo tank:",
+      "options": [
+        "In cold weather",
+        "With food products",
+        "Completely full",
+        "Before inspecting it"
+      ],
+      "answer": 2,
+      "explain": "Never load a tank completely full — liquids expand as they warm, so you leave room called outage."
+    },
+    {
+      "topic": "Outage & weight",
+      "q": "The empty space left at the top of a tank for the load to expand is called:",
+      "options": [
+        "Surge",
+        "Following distance",
+        "A baffle",
+        "Outage"
+      ],
+      "answer": 3,
+      "explain": "Outage is the expansion space. Different liquids need different amounts, and a cold load headed into heat needs more."
+    },
+    {
+      "topic": "Outage & weight",
+      "q": "A very dense (heavy) liquid such as some acids is often hauled in a partly full tank because:",
+      "options": [
+        "The legal weight limit is reached before the tank fills",
+        "It cannot be cleaned",
+        "Dense liquids do not surge",
+        "It improves fuel economy"
+      ],
+      "answer": 0,
+      "explain": "A dense liquid hits the legal weight limit before the tank is volumetrically full, so it rides partly filled — and still surges."
+    },
+    {
+      "topic": "Driving",
+      "q": "Tank vehicles roll over easily because they have a:",
+      "options": [
+        "Low center of gravity",
+        "High center of gravity",
+        "Short wheelbase",
+        "Light load"
+      ],
+      "answer": 1,
+      "explain": "Much of the weight rides high in the tank, giving a high center of gravity that makes the rig top-heavy and easy to roll."
+    },
+    {
+      "topic": "Driving",
+      "q": "The right time to slow down for a curve is:",
+      "options": [
+        "While in the curve",
+        "After the curve",
+        "Before entering the curve",
+        "Only when raining"
+      ],
+      "answer": 2,
+      "explain": "Slow before the curve, then accelerate gently through it. Take curves and ramps well below the posted speed."
+    },
+    {
+      "topic": "Driving",
+      "q": "When coming to a stop in a loaded tanker, you should:",
+      "options": [
+        "Release the brakes early",
+        "Coast with no brakes",
+        "Pump the brakes hard",
+        "Keep steady pressure and not release the brakes too soon"
+      ],
+      "answer": 3,
+      "explain": "Brake early and keep steady pressure. Releasing too soon lets surge shove the vehicle forward, especially on a slick surface."
+    },
+    {
+      "topic": "ABS",
+      "q": "ABS on a tank vehicle helps the driver:",
+      "options": [
+        "Keep steering control during hard braking",
+        "Stop in a much shorter distance",
+        "Drive faster safely",
+        "Skip the brake check"
+      ],
+      "answer": 0,
+      "explain": "ABS keeps the wheels from locking so you can steer while braking. It does not shorten stopping distance; a yellow lamp means service it (you still have normal brakes)."
+    }
+  ]
+}

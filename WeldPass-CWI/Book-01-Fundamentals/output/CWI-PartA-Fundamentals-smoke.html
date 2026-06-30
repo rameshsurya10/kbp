@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <meta name="author" content="Marcus T. Webb" />
+  <title>CWI Exam Study Guide 2026: Part A Fundamentals</title>
+  <style>
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      background-color: #1a1a1a;
+      border: none;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">CWI Exam Study Guide 2026: Part A Fundamentals</h1>
+<p class="author">Marcus T. Webb</p>
+</header>
+<h1 id="cwi-exam-study-guide-2026">CWI Exam Study Guide 2026</h1>
+<h2
+id="part-a-fundamentals-practice-questions-plain-english-review">Part A
+Fundamentals — Practice Questions &amp; Plain-English Review</h2>
+<p><strong>WeldPass Certification Series · Book 1</strong></p>
+<p>Marcus T. Webb</p>
+<div class="pagebreak">
+
+</div>
+<h3 id="copyright">Copyright</h3>
+<p>Copyright © 2026 Marcus T. Webb. All rights reserved.</p>
+<p>No part of this book may be reproduced, distributed, or transmitted
+in any form without the prior written permission of the publisher,
+except for brief quotations in a review.</p>
+<div class="pagebreak">
+
+</div>
+<h3 id="important-notice-please-read">Important notice — please
+read</h3>
+<p>This is an <strong>independent study aid</strong>. It is <strong>not
+affiliated with, authorized by, endorsed by, or sponsored by the
+American Welding Society (AWS)</strong> or any certifying body. “CWI”
+and “Certified Welding Inspector” are used here only to describe the
+examination this guide helps you prepare for.</p>
+<p>This book does <strong>not</strong> reproduce the AWS code books,
+standards, or any copyrighted examination material. It teaches the
+<strong>fundamental concepts</strong> in the author’s own words and
+original illustrations. For the official body of knowledge, examination
+application, and current requirements, consult AWS directly.</p>
+<p>Welding and inspection involve real safety hazards. Nothing in this
+book is engineering advice, a welding procedure, or a substitute for
+qualified supervision, the governing code, or your employer’s
+procedures. The author and publisher accept no liability for how this
+material is used. Verify every safety-critical decision against the
+current code and a qualified professional.</p>
+<p>This guide targets the <strong>2026</strong> examination as
+understood at the time of writing. Certifying bodies update their
+requirements; confirm the current exam structure and references with AWS
+before you test.</p>
+<div class="pagebreak">
+
+</div>
+<h3 id="how-to-use-this-book">How to use this book</h3>
+<p>This book prepares you for <strong>Part A — Fundamentals</strong>,
+the closed-book section of the CWI examination. Part A is where most
+candidates lose points, because it is pure recall: no code book in your
+hands, no notes. That is exactly why it pays to drill it hard, and
+exactly what this book is built to do.</p>
+<p>Every teaching section follows the same four beats so the material
+stays easy to absorb:</p>
+<ul>
+<li><strong>what it is</strong> — the concept in plain words.</li>
+<li><strong>why it matters</strong> — why an inspector actually
+cares.</li>
+<li><strong>on the test</strong> — how the idea tends to be asked.</li>
+<li><strong>memory hook</strong> — a short line to lock it in.</li>
+</ul>
+<p>Each chapter ends with a <strong>drill</strong> of multiple-choice
+questions and an <strong>answer key with a one-line reason</strong> for
+every answer. Don’t just check right or wrong — read the reason. The
+reason is where the learning is.</p>
+<p>There are <strong>three full practice exams</strong> and a
+<strong>rapid-fire review</strong> at the back. Save the practice exams
+for when you’ve worked the chapters; treat them as dress rehearsals,
+timed and closed-book.</p>
+<div class="pagebreak">
+
+</div>
+<h3 id="a-four-week-study-plan">A four-week study plan</h3>
+<p>You can move faster or slower, but this is a proven shape:</p>
+<ul>
+<li><strong>Week 1 — Foundations.</strong> Chapters 1–4 (the exam, the
+inspector’s job, welding processes, metallurgy). Do every drill. Take
+Mixed Review 1.</li>
+<li><strong>Week 2 — Welds and flaws.</strong> Chapters 5–6 (joints and
+symbols, discontinuities). Mixed Review 2.</li>
+<li><strong>Week 3 — Testing and paperwork.</strong> Chapters 7–10
+(destructive testing, NDT, WPS/PQR, documents). Mixed Review 3.</li>
+<li><strong>Week 4 — Numbers, safety, and rehearsal.</strong> Chapters
+11–12 (math, safety), then Practice Exams 1–3 on separate days, then the
+rapid-fire drill the night before.</li>
+</ul>
+<p><strong>memory hook for the whole book:</strong> <em>processes make
+the weld, flaws threaten it, testing finds the flaws, paper proves the
+work.</em></p>
+<h1 id="chapter-1-the-cwi-exam-at-a-glance">Chapter 1 · The CWI Exam at
+a Glance</h1>
+<p>Before you study a single weld defect, get the shape of the exam
+clear. The CWI examination is not one test — it is three tests in one
+day, each scored separately, each asking a different kind of question.
+Knowing which part is which, and where the easy points hide, is the
+first edge this book gives you.</p>
+<h2 id="what-the-cwi-exam-is">1.1 What the CWI exam is</h2>
+<p>The <strong>Certified Welding Inspector (CWI)</strong> examination
+certifies that you can inspect welds against a code and judge them
+accept-or-reject. It is built in <strong>three parts</strong>, and you
+must pass <strong>all three</strong>.</p>
+<ul>
+<li><strong>Part A — Fundamentals.</strong> Closed-book. General welding
+knowledge from memory — processes, metallurgy, testing, symbols, math,
+safety. About <strong>150 questions</strong>. [VERIFY: Part A ≈150
+closed-book Qs — confirm vs. current AWS body of knowledge —
+2026-06-25]</li>
+<li><strong>Part B — Practical.</strong> Hands-on inspection questions
+using a <strong>Book of Specifications that AWS provides at the
+exam</strong> (a self-contained, made-up code so everyone works from the
+same rules). About <strong>46 questions</strong> with gauges, replicas,
+and drawings. [VERIFY: Part B ≈46 Qs, AWS-supplied Book of Specs —
+2026-06-25]</li>
+<li><strong>Part C — Code Book.</strong> Open-book. You bring
+<strong>one</strong> code book you chose when you applied (for example a
+structural or a pipeline code) and answer questions by finding the rule
+in it. About <strong>50–65 questions</strong>. [VERIFY: Part C ≈50–65
+open-book Qs, candidate-selected code — 2026-06-25]</li>
+</ul>
+<p><strong>why it matters.</strong> Each part is graded on its own, so a
+strong Part A cannot rescue a weak Part C — and the reverse is also
+true. You manage three races, not one.</p>
+<p><strong>on the test.</strong> This book is <strong>Part A</strong>.
+Everything here is the closed-book, from-memory knowledge that no code
+book will help you with on exam day.</p>
+<p><strong>memory hook.</strong> <strong>A is your brain, B is the
+bench, C is the book.</strong></p>
+<h2 id="why-part-a-is-where-exams-are-won-and-lost">1.2 Why Part A is
+where exams are won and lost</h2>
+<p>Part A is the part you cannot look up. In Part C the answer is in the
+code book in front of you; the skill is finding it fast. In Part A there
+is nothing to find — either you know that a particular cracking problem
+comes from hydrogen and a hard, cooled-too-fast zone, or you don’t.</p>
+<p>Because it is pure recall and it carries the most questions, Part A
+is both the <strong>largest single block of points</strong> and the one
+candidates most often underestimate.</p>
+<p><strong>why it matters.</strong> Hours spent memorizing Part A
+fundamentals convert directly into points you can’t get any other way.
+This is the highest-return studying you will do.</p>
+<p><strong>on the test.</strong> Expect broad coverage: a little of
+everything, rarely deep on any one item. Breadth beats depth here — know
+many things at a working level.</p>
+<p><strong>memory hook.</strong> <strong>No book, no bluff — Part A is
+what’s already in your head.</strong></p>
+<h2 id="scoring-the-bar-you-have-to-clear">1.3 Scoring: the bar you have
+to clear</h2>
+<p>Each part is scored as a percentage, and you generally need to reach
+a passing mark on <strong>each</strong> part to earn the certification.
+A weak score on one part means a <strong>retest of that part</strong>,
+not the whole exam — which is good news for your wallet and your study
+time, because you can target a weak area.</p>
+<p><strong>why it matters.</strong> Retests cost money and a second
+trip. Knowing each part stands alone tells you how to study: shore up
+your weakest part rather than polishing your strongest.</p>
+<p><strong>on the test.</strong> Treat every part as a must-pass on its
+own. Don’t bank points across parts — you can’t.</p>
+<p><strong>memory hook.</strong> <strong>Three locks, three keys — open
+every one.</strong></p>
+<h2 id="what-part-a-actually-covers">1.4 What Part A actually
+covers</h2>
+<p>The fundamentals break into a handful of big areas, and they are the
+chapters of this book:</p>
+<ul>
+<li><strong>The inspector’s job</strong> — duties, ethics, and what an
+inspector may and may not do (Chapter 2).</li>
+<li><strong>Welding processes</strong> — how the common processes lay
+down metal (Chapter 3).</li>
+<li><strong>Metallurgy and heat</strong> — what heat does to steel and
+how welds crack (Chapter 4).</li>
+<li><strong>Joints, symbols, and terms</strong> — reading a welding
+symbol and naming joints (Chapter 5).</li>
+<li><strong>Discontinuities and defects</strong> — the flaws you are
+hunting for (Chapter 6).</li>
+<li><strong>Destructive and nondestructive testing</strong> — how welds
+are proven (Chapters 7–8).</li>
+<li><strong>Procedures and qualification</strong> — WPS, PQR, and welder
+qualification (Chapter 9).</li>
+<li><strong>Documents, math, and safety</strong> — the paperwork and the
+numbers (Chapters 10–12).</li>
+</ul>
+<p><strong>memory hook.</strong> <em>Processes make the weld, flaws
+threaten it, testing finds the flaws, paper proves the work.</em></p>
+<h2 id="how-this-book-works">1.5 How this book works</h2>
+<p>Each section teaches in the four beats you just saw — <strong>what it
+is, why it matters, on the test, memory hook</strong> — then every
+chapter ends with a <strong>drill</strong> of practice questions and an
+answer key that gives a one-line reason for each answer. Read the
+reasons. Three full practice exams and a rapid-fire review wait at the
+back for when you’re ready to rehearse.</p>
+<div class="pagebreak">
+
+</div>
+<h2 id="chapter-1-drill">Chapter 1 Drill</h2>
+<p><strong>Q1.</strong> How many separately scored parts make up the CWI
+examination?<br />
+A. One combined part<br />
+B. Two parts<br />
+C. Three parts<br />
+D. Four parts</p>
+<p><strong>Q2.</strong> Which part of the CWI exam is closed-book and
+tested entirely from memory?<br />
+A. Part A — Fundamentals<br />
+B. Part B — Practical<br />
+C. Part C — Code Book<br />
+D. None; all parts are open-book</p>
+<p><strong>Q3.</strong> During Part B, where does the rule set the
+candidate works from come from?<br />
+A. A code book the candidate buys and brings<br />
+B. A Book of Specifications supplied by AWS at the exam<br />
+C. The candidate’s employer<br />
+D. Memory only</p>
+<p><strong>Q4.</strong> For Part C, the code book a candidate uses
+is:<br />
+A. Provided new at the exam for everyone<br />
+B. Selected by the candidate when applying, and brought to the
+exam<br />
+C. Not allowed; Part C is closed-book<br />
+D. Chosen by the proctor on exam day</p>
+<p><strong>Q5.</strong> If a candidate passes Part A and Part B but
+fails Part C, what generally happens?<br />
+A. The entire exam must be retaken<br />
+B. The certification is granted anyway<br />
+C. Only the failed part must be retested<br />
+D. The candidate must wait one year to retest anything</p>
+<p><strong>Q6.</strong> Part A is best described as testing:<br />
+A. Narrow, deep knowledge of one code<br />
+B. Broad, working knowledge across many welding topics<br />
+C. Hands-on gauge measurement<br />
+D. The ability to look up answers quickly</p>
+<p><strong>Q7.</strong> Why is Part A often called the highest-return
+part to study?<br />
+A. It has the fewest questions<br />
+B. It is open-book, so studying is optional<br />
+C. It carries a large block of points that can only be earned from
+memory<br />
+D. It is graded together with Part C</p>
+<p><strong>Q8.</strong> Which statement about CWI scoring is
+correct?<br />
+A. The three parts are averaged into one score<br />
+B. A high Part A score can offset a failing Part C score<br />
+C. Each part must be passed on its own<br />
+D. Only Part C counts toward certification</p>
+<p><strong>Q9.</strong> Which topic belongs to Part A fundamentals
+rather than open-book code work?<br />
+A. Looking up an acceptance limit in a structural code<br />
+B. Knowing the cause of hydrogen-induced cracking from memory<br />
+C. Finding a figure number in a pipeline code<br />
+D. Reading a clause aloud from a brought code book</p>
+<p><strong>Q10.</strong> The memory hook “A is your brain, B is the
+bench, C is the book” helps you recall:<br />
+A. The order to answer questions in<br />
+B. What each exam part emphasizes<br />
+C. The passing score for each part<br />
+D. How many questions are on the exam</p>
+<div class="pagebreak">
+
+</div>
+<h3 id="chapter-1-answer-key">Chapter 1 — Answer Key</h3>
+<p><strong>Q1: C</strong> — The CWI exam has three separately scored
+parts: A, B, and C.<br />
+<strong>Q2: A</strong> — Part A (Fundamentals) is the closed-book,
+from-memory portion.<br />
+<strong>Q3: B</strong> — Part B uses a self-contained Book of
+Specifications AWS supplies at the exam, so everyone works from
+identical rules.<br />
+<strong>Q4: B</strong> — Candidates choose their Part C code book when
+applying and bring it; Part C is open-book.<br />
+<strong>Q5: C</strong> — Parts are scored independently, so only the
+failed part is retested.<br />
+<strong>Q6: B</strong> — Part A rewards broad, working knowledge across
+many topics rather than deep mastery of one.<br />
+<strong>Q7: C</strong> — Part A is a large block of points available
+only from memory, making study time high-return.<br />
+<strong>Q8: C</strong> — Each part must be passed on its own; scores are
+not averaged or offset.<br />
+<strong>Q9: B</strong> — Knowing a cracking cause from memory is
+fundamentals (Part A); the others are open-book lookups.<br />
+<strong>Q10: B</strong> — The hook captures what each part emphasizes:
+brain (A), bench (B), book (C).</p>
+<div class="pagebreak">
+
+</div>
+</body>
+</html>

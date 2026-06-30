@@ -1,12 +1,19 @@
 """
-Compose the Air Brakes paperback wrap: place text + UI onto the text-free
-photographic background, at exact KDP print spec (144pp → 3772x2775, 0.32in
-spine), with the barcode corner reserved. Compliant copy only.
+Compose the Air Brakes paperback wrap as LIVE, code-drawn text on the
+text-free truck photo — giving exact pixel control over every KDP safe zone.
+This replaces the flat AI-image cover KDP rejected (spine baked into pixels,
+754px-wide art spine vs KDP's 97px fold band, text in the dead-zones).
+
+Design faithfully matches the chosen truck look (★ HAUL PASS ★ / AIR BRAKES /
+CDL STUDY GUIDE 2026 / four feature badges / shield CTA) but with COMPLIANT,
+factually-correct copy (Air Brakes is a RESTRICTION removal, not an
+"endorsement"; legal disclaimer included; no banned superlatives).
 
 Output: output/CDL-AirBrakes-Cover-Wrap-final.png + .pdf  (3772 x 2775, 300 DPI)
         output/CDL-AirBrakes-Cover-eBook-final.jpg          (1600 x 2560 front)
 """
 from pathlib import Path
+import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 ROOT = Path(__file__).parent
@@ -14,24 +21,40 @@ OUT = ROOT / "output"
 FONTS = ROOT / "cover" / "fonts"
 BG = ROOT / "cover" / "ChatGPT Image Jun 18, 2026, 05_42_26 PM.png"
 
-CHAR = (14, 24, 37)
-OFFWHITE = (238, 243, 249)
-ICE = (127, 179, 230)
-AMBER = (240, 200, 90)
+# ---- palette ----
+NAVY = (12, 22, 40)
+OFFWHITE = (240, 244, 250)
+ICE = (150, 196, 238)
+AMBER = (242, 197, 84)
+MUTED = (176, 190, 208)
 
+# ---- KDP geometry (px @ 300 DPI), 6x9, 144pp interior, white paper ----
 W, H = 3772, 2775
-BLEED = 37
-SPINE_L, SPINE_R = 1837, 1934
-FRONT_CX = (SPINE_R + (W - BLEED)) // 2
-BACK_L, BACK_R = BLEED, SPINE_L
+BLEED = 38                      # 0.125 in
+SAFE = 112                      # 0.375 in text dead-zone past trim
+SPINE_CLR = 19                  # 0.0625 in min spine-text gap each fold side
+SPINE_L, SPINE_R = 1837, 1934   # KDP physical fold band for 144pp
+# Hard text-safe box (give ourselves margin past the 0.375in minimum):
+M = 160                         # 0.407 in from canvas edge (> required 150)
+SAFE_L, SAFE_T, SAFE_R, SAFE_B = M, M, W - M, H - M
+FRONT_CX = (SPINE_R + (W - M)) // 2
+BACK_L, BACK_R = M + 20, SPINE_L - 70   # keep back text clear of the spine fold
 
-def font(name, size): return ImageFont.truetype(str(FONTS / name), size)
-def tw(d, s, f): b = d.textbbox((0, 0), s, font=f); return b[2] - b[0]
+def font(name, size):
+    return ImageFont.truetype(str(FONTS / name), size)
+
+def tw(d, s, f):
+    b = d.textbbox((0, 0), s, font=f)
+    return b[2] - b[0]
 
 def centered(d, cx, y, s, f, fill, ls=0):
     if ls:
-        widths = [tw(d, ch, f) + ls for ch in s]; total = sum(widths) - ls; x = cx - total // 2
-        for ch, w in zip(s, widths): d.text((x, y), ch, font=f, fill=fill); x += w
+        widths = [tw(d, ch, f) + ls for ch in s]
+        total = sum(widths) - ls
+        x = cx - total // 2
+        for ch, w in zip(s, widths):
+            d.text((x, y), ch, font=f, fill=fill)
+            x += w
     else:
         d.text((cx - tw(d, s, f) // 2, y), s, font=f, fill=fill)
 
@@ -39,108 +62,237 @@ def wrap_lines(d, s, f, maxw):
     out, line = [], ""
     for word in s.split():
         t = (line + " " + word).strip()
-        if tw(d, t, f) <= maxw: line = t
+        if tw(d, t, f) <= maxw:
+            line = t
         else:
-            if line: out.append(line)
+            if line:
+                out.append(line)
             line = word
-    if line: out.append(line)
+    if line:
+        out.append(line)
     return out
 
-# ---- background: cover-fit to exact wrap canvas ----
+# =========================================================================
+# Background: cover-fit the truck photo to the full wrap, then sharpen.
+# =========================================================================
 src = Image.open(BG).convert("RGB")
 scale = max(W / src.width, H / src.height)
 rs = src.resize((round(src.width * scale), round(src.height * scale)), Image.LANCZOS)
-left = (rs.width - W) // 2; top = (rs.height - H) // 2
+left = (rs.width - W) // 2
+top = (rs.height - H) // 2
 bg = rs.crop((left, top, left + W, top + H))
-# Sharpen the upscaled photo (best achievable without an AI upscaler installed).
 bg = bg.filter(ImageFilter.UnsharpMask(radius=2.4, percent=120, threshold=2))
 img = bg.convert("RGBA")
 
-overlay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-d = ImageDraw.Draw(overlay)
+# =========================================================================
+# Navy structure: opaque back panel + spine; graded navy over the front
+# top (title legibility) and front bottom (author + badges legibility).
+# =========================================================================
+struct = np.zeros((H, W, 4), dtype=np.uint8)
+struct[:, :, 0], struct[:, :, 1], struct[:, :, 2] = NAVY
+y = np.arange(H)
 
-# =================== SPINE band (dark, for legibility) ===================
-d.rectangle([SPINE_L, 0, SPINE_R, H], fill=CHAR + (255,))
+# Back face: clean solid navy for maximum readability.
+struct[:, :SPINE_L, 3] = 255
+# Spine: fully navy.
+struct[:, SPINE_L:SPINE_R, 3] = 255
+# Front top: solid navy through the title block (to y=1150), then fade out by
+# y=1520; front bottom re-grades to navy for the author plate + badges.
+top_a = np.clip((1520 - y) / (1520 - 1150), 0, 1) * 255
+bot_a = np.clip((y - 2080) / (H - 2080), 0, 1) * 238
+front_a = np.maximum(top_a, bot_a).astype(np.uint8)
+struct[:, SPINE_R:, 3] = front_a[:, None]
 
-# =================== FRONT (right panel) ===================
-d.rectangle([SPINE_R, 300, W, 1410], fill=CHAR + (238,))
-f_ban = font("Oswald.ttf", 74); bw = tw(d, "HAUL PASS", f_ban)
-centered(d, FRONT_CX, 350, "HAUL PASS", f_ban, ICE, ls=14)
-d.line([FRONT_CX - bw//2 - 240, 394, FRONT_CX - bw//2 - 130, 394], fill=ICE, width=5)
-d.line([FRONT_CX + bw//2 + 150, 394, FRONT_CX + bw//2 + 260, 394], fill=ICE, width=5)
-f_title = font("Anton-Regular.ttf", 270)
-centered(d, FRONT_CX, 470, "AIR", f_title, OFFWHITE)
-centered(d, FRONT_CX, 740, "BRAKES", f_title, OFFWHITE)
-d.line([FRONT_CX - 600, 1075, FRONT_CX + 600, 1075], fill=AMBER, width=6)
-centered(d, FRONT_CX, 1103, "CDL STUDY GUIDE 2026", font("Oswald.ttf", 64), OFFWHITE, ls=6)
-centered(d, FRONT_CX, 1205, "300+ PRACTICE QUESTIONS  ·  3 FULL-LENGTH TESTS", font("Oswald.ttf", 44), ICE, ls=2)
-# author plate
-auth_y = H - 360
-d.rectangle([SPINE_R, auth_y, W, auth_y + 150], fill=CHAR + (230,))
-centered(d, FRONT_CX, auth_y + 32, "WADE CALLOWAY", font("Oswald.ttf", 78), OFFWHITE, ls=12)
+overlay = Image.fromarray(struct, "RGBA")
+img = Image.alpha_composite(img, overlay)
 
-# =================== SPINE text ===================
-stxt = "HAUL PASS  ·  AIR BRAKES  ·  WADE CALLOWAY"
-f_spine = font("Oswald.ttf", 44)
-tmp = Image.new("RGBA", (1500, 90), (0, 0, 0, 0)); td = ImageDraw.Draw(tmp)
-td.text((0, 0), stxt, font=f_spine, fill=OFFWHITE)
-tb = td.textbbox((0, 0), stxt, font=f_spine); tmp = tmp.crop(tb).rotate(90, expand=True)
-overlay.alpha_composite(tmp, (SPINE_L + (SPINE_R - SPINE_L - tmp.width)//2, (H - tmp.height)//2))
+draw_layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+d = ImageDraw.Draw(draw_layer)
 
-# =================== BACK (left panel) ===================
-bx0, bx1 = BACK_L + 70, BACK_R - 70
-d.rounded_rectangle([bx0, 240, bx1, H - 470], 24, fill=CHAR + (232,))
-tx, ty = bx0 + 70, 310; maxw = bx1 - bx0 - 140
-for ln in wrap_lines(d, "PASS THE AIR BRAKES TEST — WITH A GUIDE THAT ACTUALLY TEACHES IT", font("Oswald.ttf", 62), maxw):
-    d.text((tx, ty), ln, font=font("Oswald.ttf", 62), fill=OFFWHITE); ty += 74
-ty += 18
-for ln in wrap_lines(d, "Almost every CDL driver needs this test. Clear it and lose the “L” restriction.", font("Oswald.ttf", 40), maxw):
-    d.text((tx, ty), ln, font=font("Oswald.ttf", 40), fill=ICE); ty += 50
-ty += 24
-body = ("This study guide breaks the whole air brake system into plain-English, easy-to-understand "
-        "lessons, then drills you with original, exam-realistic questions and explained answers.")
-for ln in wrap_lines(d, body, font("Oswald.ttf", 36), maxw):
-    d.text((tx, ty), ln, font=font("Oswald.ttf", 36), fill=OFFWHITE); ty += 46
-ty += 30
-d.text((tx, ty), "INSIDE YOU'LL FIND:", font=font("Oswald.ttf", 40), fill=AMBER); ty += 64
-bullets = [
-    "Plain-English explanations of the parts, the numbers,",
-    "  the seven-step check, braking on grades, and ABS",
-    "300+ original practice questions, every answer explained",
-    "3 full-length practice tests that match the real exam",
-    "Memory hooks, most-missed traps, and 7/14/30-day plans",
+# =========================================================================
+# Simple gold feature icons (drawn, not raster) for the four front badges.
+# =========================================================================
+def icon_gauge(d, cx, cy, r):
+    d.ellipse([cx - r, cy - r, cx + r, cy + r], outline=AMBER, width=7)
+    d.line([cx, cy, cx + int(r * 0.55), cy - int(r * 0.55)], fill=AMBER, width=7)
+    d.ellipse([cx - 7, cy - 7, cx + 7, cy + 7], fill=AMBER)
+
+def icon_book(d, cx, cy, r):
+    # two open pages as quadrilateral outlines around a center spine
+    d.line([cx, cy - r, cx, cy + r - 4], fill=AMBER, width=6)
+    d.polygon([(cx, cy - r + 6), (cx - r, cy - r + 18), (cx - r, cy + r), (cx, cy + r - 8)],
+              outline=AMBER, width=6)
+    d.polygon([(cx, cy - r + 6), (cx + r, cy - r + 18), (cx + r, cy + r), (cx, cy + r - 8)],
+              outline=AMBER, width=6)
+
+def icon_clipboard(d, cx, cy, r):
+    d.rounded_rectangle([cx - r + 6, cy - r, cx + r - 6, cy + r], 10, outline=AMBER, width=6)
+    d.rounded_rectangle([cx - 16, cy - r - 8, cx + 16, cy - r + 12], 6, fill=AMBER)
+    d.line([cx - r * 0.4, cy + 2, cx - 4, cy + r * 0.5], fill=AMBER, width=7)
+    d.line([cx - 4, cy + r * 0.5, cx + r * 0.55, cy - r * 0.4], fill=AMBER, width=7)
+
+def icon_shield(d, cx, cy, r):
+    d.polygon([(cx, cy - r), (cx + r, cy - r + 10), (cx + r, cy + 4),
+               (cx, cy + r), (cx - r, cy + 4), (cx - r, cy - r + 10)],
+              outline=AMBER, width=6)
+    d.line([cx - r * 0.42, cy, cx - 4, cy + r * 0.42], fill=AMBER, width=7)
+    d.line([cx - 4, cy + r * 0.42, cx + r * 0.5, cy - r * 0.4], fill=AMBER, width=7)
+
+# =========================================================================
+# FRONT (right panel)
+# =========================================================================
+f_ban = font("Oswald.ttf", 70)
+bw = tw(d, "HAUL PASS", f_ban)
+centered(d, FRONT_CX, 250, "HAUL PASS", f_ban, AMBER, ls=16)
+# star clusters flanking the banner
+for sx in (FRONT_CX - bw // 2 - 230, FRONT_CX + bw // 2 + 110):
+    for i in range(3):
+        x = sx + i * 44
+        d.regular_polygon((x, 285, 13), 5, rotation=-18, fill=AMBER)
+
+f_title = font("Anton-Regular.ttf", 268)
+centered(d, FRONT_CX, 360, "AIR", f_title, OFFWHITE)
+centered(d, FRONT_CX, 628, "BRAKES", f_title, OFFWHITE)
+d.line([FRONT_CX - 560, 952, FRONT_CX + 560, 952], fill=AMBER, width=6)
+centered(d, FRONT_CX, 980, "CDL STUDY GUIDE 2026", font("Oswald.ttf", 70), OFFWHITE, ls=8)
+centered(d, FRONT_CX, 1086, "300+ PRACTICE QUESTIONS   ·   3 FULL-LENGTH TESTS",
+         font("Oswald.ttf", 42), ICE, ls=2)
+
+# Author
+centered(d, FRONT_CX, 2300, "WADE CALLOWAY", font("Oswald.ttf", 92), OFFWHITE, ls=14)
+d.line([FRONT_CX - 470, 2272, FRONT_CX - 360, 2272], fill=AMBER, width=4)
+d.line([FRONT_CX + 360, 2272, FRONT_CX + 470, 2272], fill=AMBER, width=4)
+
+# Four feature badges (icon + two-line caption). All kept above SAFE_B.
+badges = [
+    (icon_gauge,     ["AIR BRAKE SYSTEM", "EXPLANATIONS"]),
+    (icon_book,      ["EASY-TO-UNDERSTAND", "CONTENT"]),
+    (icon_clipboard, ["REAL EXAM", "FOCUSED PRACTICE"]),
+    (icon_shield,    ["PASS WITH", "CONFIDENCE"]),
 ]
-fb = font("Oswald.ttf", 36)
-for b in bullets:
-    if b.startswith("  "):
-        d.text((tx + 44, ty), b.strip(), font=fb, fill=OFFWHITE)
-    else:
-        d.ellipse([tx, ty + 16, tx + 14, ty + 30], fill=ICE)
-        d.text((tx + 40, ty), b, font=fb, fill=OFFWHITE)
-    ty += 50
-ty += 26
-d.text((tx, ty), "Book 2 in the Haul Pass CDL series.", font=font("Oswald.ttf", 38), fill=ICE); ty += 64
-disc = ("This book is an independent study aid and is not affiliated with, endorsed by, or sponsored by "
-        "any DMV, the FMCSA, AAMVA, or any government agency. It does not guarantee any exam result. "
-        "Always consult your state's official CDL manual for current requirements.")
-for ln in wrap_lines(d, disc, font("Oswald.ttf", 24), maxw - 680):
-    d.text((tx, ty), ln, font=font("Oswald.ttf", 24), fill=(170, 185, 200)); ty += 32
+bx_centers = [FRONT_CX - 615, FRONT_CX - 205, FRONT_CX + 205, FRONT_CX + 615]
+icon_cy = 2470
+f_cap = font("Oswald.ttf", 27)
+for (icon, caption), bcx in zip(badges, bx_centers):
+    icon(d, bcx, icon_cy, 40)
+    cy = icon_cy + 64
+    for ln in caption:
+        centered(d, bcx, cy, ln, f_cap, MUTED, ls=1)
+        cy += 32
 
-# Barcode quiet zone: white, bottom-RIGHT of back panel (next to spine)
+# =========================================================================
+# SPINE text — single rotated line, centered in the 97px fold band.
+# Rendered then measured for clearance; uniform size keeps width tiny.
+# =========================================================================
+stxt = "HAUL PASS  ·  AIR BRAKES  ·  CDL STUDY GUIDE 2026  ·  WADE CALLOWAY"
+f_spine = font("Oswald.ttf", 40)
+tmp = Image.new("RGBA", (1700, 80), (0, 0, 0, 0))
+td = ImageDraw.Draw(tmp)
+td.text((0, 0), stxt, font=f_spine, fill=OFFWHITE)
+tb = td.textbbox((0, 0), stxt, font=f_spine)
+tmp = tmp.crop(tb).rotate(90, expand=True)
+sx = SPINE_L + (SPINE_R - SPINE_L - tmp.width) // 2
+sy = (H - tmp.height) // 2
+draw_layer.alpha_composite(tmp, (sx, sy))
+
+# =========================================================================
+# BACK (left panel) — clean, solid-navy typographic layout. KDP overlays its
+# own white-backed barcode in the bottom-right corner, so that corner is kept
+# clear of text rather than drawn as a white box.
+# =========================================================================
+bx, maxw = BACK_L, BACK_R - BACK_L
+
+def check(d, x, y, s=34):
+    d.ellipse([x, y, x + s, y + s], outline=AMBER, width=4)
+    d.line([x + s * 0.27, y + s * 0.52, x + s * 0.45, y + s * 0.72], fill=AMBER, width=5)
+    d.line([x + s * 0.45, y + s * 0.72, x + s * 0.74, y + s * 0.30], fill=AMBER, width=5)
+
+ty = 296
+# Headline + gold accent rule
+for ln, col in [("PASS YOUR CDL AIR BRAKES", AMBER), ("TEST WITH CONFIDENCE.", OFFWHITE)]:
+    d.text((bx, ty), ln, font=font("Oswald.ttf", 70), fill=col)
+    ty += 88
+ty += 20
+d.line([bx, ty, bx + 250, ty], fill=AMBER, width=6)
+ty += 90
+
+# Hook paragraph
+intro = ("Almost every CDL driver must pass the air brakes test — clear it and you "
+         "remove the “L” restriction from your license. This guide breaks the whole "
+         "air-brake system into plain-English lessons, then drills you with original, "
+         "exam-realistic questions and explained answers.")
+for ln in wrap_lines(d, intro, font("Oswald.ttf", 41), maxw):
+    d.text((bx, ty), ln, font=font("Oswald.ttf", 41), fill=OFFWHITE)
+    ty += 58
+ty += 130
+
+# What's inside
+d.text((bx, ty), "WHAT'S INSIDE", font=font("Oswald.ttf", 50), fill=AMBER)
+ty += 98
+inside = [
+    ("300+ Practice Questions", "Realistic questions modeled on the latest CDL exam"),
+    ("3 Full-Length Practice Tests", "Timed tests that simulate the real exam"),
+    ("Easy-to-Understand Explanations", "Learn the “why” behind every answer"),
+    ("Air-Brake System Topics", "Parts, pressures, the seven-step check & ABS"),
+    ("Exam-Focused Preparation", "Study smarter and build real test confidence"),
+]
+f_it = font("Oswald.ttf", 43)
+f_id = font("Oswald.ttf", 34)
+for title, desc in inside:
+    check(d, bx, ty + 4)
+    d.text((bx + 62, ty), title, font=f_it, fill=OFFWHITE)
+    ty += 54
+    d.text((bx + 62, ty), desc, font=f_id, fill=MUTED)
+    ty += 110
+
+# Audience / approach line — gold left bar pull-quote
+ty += 6
+quote = ("Built for first-time applicants, drivers retesting, and anyone who learns "
+         "better from clear explanations than from a wall of questions.")
+ql = wrap_lines(d, quote, font("Oswald.ttf", 38), maxw - 60)
+qh = len(ql) * 54
+d.rectangle([bx, ty + 4, bx + 7, ty + qh - 8], fill=AMBER)
+qy = ty
+for ln in ql:
+    d.text((bx + 44, qy), ln, font=font("Oswald.ttf", 38), fill=ICE)
+    qy += 54
+
+# ---- Footer (pinned): series wordmark + disclaimer; barcode corner kept clear
+FOOT = 2238
+d.line([bx, FOOT, BACK_R, FOOT], fill=(74, 96, 128), width=2)
+d.text((bx, FOOT + 30), "THE HAUL PASS CDL STUDY SERIES    ·    BOOK 2",
+       font=font("Oswald.ttf", 31), fill=AMBER, )
+disc = ("This book is an independent study aid and is not affiliated with, endorsed by, or "
+        "sponsored by any DMV, the FMCSA, AAMVA, or any government agency. It does not "
+        "guarantee any exam result. Always consult your state's official CDL manual for "
+        "current requirements.")
+dy = FOOT + 86
+for ln in wrap_lines(d, disc, font("Oswald.ttf", 23), maxw - 700):
+    d.text((bx, dy), ln, font=font("Oswald.ttf", 23), fill=MUTED)
+    dy += 31
+
+# Barcode quiet zone (KDP requirement): a 2.0 x 1.2 in LIGHT, SOLID area in the
+# bottom-right of the back, clear of all text — KDP prints the scannable
+# barcode here, so it must be light-colored (not the navy) to read.
 bc_w, bc_h = 600, 360
-bc_x1, bc_y1 = BACK_R - 75, H - BLEED - 75
-d.rectangle([bc_x1 - bc_w, bc_y1 - bc_h, bc_x1, bc_y1], fill=(255, 255, 255, 255))
+bc_r, bc_b = SPINE_L - 70, SAFE_B
+d.rounded_rectangle([bc_r - bc_w, bc_b - bc_h, bc_r, bc_b], 8, fill=(255, 255, 255, 255))
 
-# ---- composite + save ----
-final = Image.alpha_composite(img, overlay).convert("RGB")
+# =========================================================================
+# Composite + save
+# =========================================================================
+final = Image.alpha_composite(img, draw_layer).convert("RGB")
 final.save(OUT / "CDL-AirBrakes-Cover-Wrap-final.png", "PNG", dpi=(300, 300))
 final.save(OUT / "CDL-AirBrakes-Cover-Wrap-final.pdf", "PDF", resolution=300.0)
 print("wrap:", final.size)
 
-# eBook front (crop right panel → 1600x2560)
-front = final.crop((SPINE_R, 0, W, H)); t = (1600, 2560)
-s = max(t[0]/front.width, t[1]/front.height)
-fr = front.resize((round(front.width*s), round(front.height*s)), Image.LANCZOS)
-l = (fr.width - t[0])//2; tp = (fr.height - t[1])//2
-fr.crop((l, tp, l+t[0], tp+t[1])).save(OUT / "CDL-AirBrakes-Cover-eBook-final.jpg", "JPEG", quality=92, dpi=(300, 300))
+# eBook front (crop front panel -> 1600x2560)
+front = final.crop((SPINE_R, 0, W, H))
+t = (1600, 2560)
+s = max(t[0] / front.width, t[1] / front.height)
+fr = front.resize((round(front.width * s), round(front.height * s)), Image.LANCZOS)
+l = (fr.width - t[0]) // 2
+tp = (fr.height - t[1]) // 2
+fr.crop((l, tp, l + t[0], tp + t[1])).save(
+    OUT / "CDL-AirBrakes-Cover-eBook-final.jpg", "JPEG", quality=92, dpi=(300, 300))
 print("eBook: 1600x2560")
