@@ -115,16 +115,16 @@ on the questions you know will carry you there.
 This book is **Book 1 of 3**. Part A is the foundation; the other two parts of the
 exam each have their own skills, and each has its own WeldPass guide.
 
-**Book 2 — CWI Part C: Code-Book Navigation.** Part C is open-book, and the skill
+**Book 2 — CWI Part B: Practical Inspection + Full Simulated Exams.** Part B puts a
+gauge in your hand and a specification in front of you. Book 2 builds the
+measure-and-judge habits Part B rewards, and finishes with full, timed practice
+exams so your last rehearsal looks like the real day.
+
+**Book 3 — CWI Part C: Code-Book Navigation.** Part C is open-book, and the skill
 is not memory — it is *finding the right rule fast* in the code book you bring.
-Book 2 drills that navigation: how the code is organized, how to track down an
+Book 3 drills that navigation: how the code is organized, how to track down an
 acceptance criterion under time pressure, and how to read a clause without getting
 lost. (It teaches navigation only; it does not reproduce any code.)
-
-**Book 3 — CWI Part B: Practical Inspection + Full Simulated Exams.** Part B puts a
-gauge in your hand and a specification in front of you. Book 3 builds the
-measure-and-judge habits Part B rewards, and finishes the series with full,
-timed, all-parts practice exams so your last rehearsal looks like the real day.
 
 Work all three and you will have prepared for every part of the exam, not just the
 one you find easiest.

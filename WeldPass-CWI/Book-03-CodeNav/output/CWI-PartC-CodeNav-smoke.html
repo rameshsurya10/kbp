@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <meta name="author" content="Cole Brandt" />
+  <title>CWI Exam Study Guide 2026: Part C Code Book Navigation</title>
+  <style>
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      background-color: #1a1a1a;
+      border: none;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">CWI Exam Study Guide 2026: Part C Code Book
+Navigation</h1>
+<p class="author">Cole Brandt</p>
+</header>
+<h1 id="cwi-exam-study-guide-2026">CWI Exam Study Guide 2026</h1>
+<h2 id="part-c-code-book-navigation-aws-d1.1-api-1104">Part C — Code
+Book Navigation: AWS D1.1 &amp; API 1104</h2>
+<p><strong>WeldPass Certification Series · Book 3 (Final
+Book)</strong></p>
+<p>Cole Brandt</p>
+<div class="pagebreak">
+
+</div>
+<h3 id="copyright">Copyright</h3>
+<p>Copyright © 2026 Cole Brandt. All rights reserved.</p>
+<p>No part of this book may be reproduced, distributed, or transmitted
+in any form without the prior written permission of the publisher,
+except for brief quotations in a review.</p>
+<div class="pagebreak">
+
+</div>
+<h3 id="important-notice-please-read">Important notice — please
+read</h3>
+<p>This is an <strong>independent study aid</strong>. It is <strong>not
+affiliated with, authorized by, endorsed by, or sponsored by the
+American Welding Society (AWS)</strong> or any certifying body. “CWI,”
+“Certified Welding Inspector,” and “Part C Code Book Navigation” are
+used here only to describe the examination this guide helps you prepare
+for.</p>
+<p>This guide also covers navigation of <strong>API 1104</strong>, the
+pipeline welding code published by the American Petroleum Institute.
+This book is <strong>not affiliated with, authorized by, endorsed by, or
+sponsored by the American Petroleum Institute (API)</strong>. “API 1104”
+is used here only to identify the code this guide teaches you to
+navigate.</p>
+<p>This book does <strong>not</strong> reproduce any text from AWS D1.1,
+API 1104, AWS A2.4, AWS A3.0, ASME code sections, or any other
+copyrighted code, standard, or examination material — not a clause, not
+a table entry, not a close paraphrase. It teaches navigation
+<strong>skills</strong> in the author’s own words: how a code book is
+organized, how to use its table of contents and index, and how to find a
+given provision fast under a clock. Where this guide names a real
+clause, table, or figure <strong>location</strong>, that location
+reference is a fact about where information lives, not a reproduction of
+what the code says. The “WeldPass Practice Clause Set” included later in
+this guide is an entirely original teaching document — it contains only
+the author’s own invented section numbers and values and is not derived
+from AWS, API, or any other copyrighted standard. For the official body
+of knowledge, current code editions, and examination requirements,
+consult AWS and API directly.</p>
+<p>Welding and inspection involve real safety hazards. Nothing in this
+book is engineering advice, a welding procedure, or a substitute for
+qualified supervision, the governing code, or your employer’s
+procedures. The author and publisher accept no liability for how this
+material is used. Verify every safety-critical decision against the
+current code edition and a qualified professional.</p>
+<p>This guide targets the <strong>2026</strong> examination as
+understood at the time of writing. Certifying bodies and code-issuing
+organizations update their requirements and code editions; confirm the
+current exam structure, permitted code editions, question counts, and
+references with AWS before you test.</p>
+<div class="pagebreak">
+
+</div>
+<h3 id="how-to-use-this-book">How to use this book</h3>
+<p>Part C is the <strong>open-book, timed</strong> section of the CWI
+examination. You are not recalling facts from memory, and you are not
+measuring a physical specimen — you are handed questions that require
+you to find the correct provision in a welding code book and apply it,
+fast, before the clock runs out. The skill this book builds is
+<strong>navigation</strong>, not memorization: knowing exactly where to
+look, and getting there in seconds instead of minutes.</p>
+<p>You <strong>choose</strong> which code you sit Part C against. This
+guide covers the two codes most CWI candidates choose: <strong>AWS D1.1
+(Structural Steel)</strong> for structural work, and <strong>API 1104
+(Pipeline)</strong> for pipeline work. The two tracks in this book are
+each fully self-contained.</p>
+<p><strong>If you already know your code:</strong></p>
+<ul>
+<li>Structural candidates using <strong>AWS D1.1</strong> → read Part 1
+(the universal navigation method) once, then go straight to <strong>Part
+3</strong>, the D1.1 track.</li>
+<li>Pipeline candidates using <strong>API 1104</strong> → read Part 1
+once, then go straight to <strong>Part 4</strong>, the API 1104
+track.</li>
+</ul>
+<p>You do not need to read the other track to finish your own. Each
+track carries its own structure map, its own lookup traps, and its own
+navigation drills.</p>
+<p><strong>If you are still deciding which code to sit for:</strong></p>
+<p>Read <strong>Part 2</strong>, the “which code should you pick?”
+chapter, before committing time to either track. It walks through how
+your day-to-day work, your employer’s needs, and each code’s structure
+should shape that choice — a wrong guess here costs weeks of study time
+on the wrong track.</p>
+<p>Every teaching section in this book uses the same four beats used
+throughout the WeldPass series:</p>
+<ul>
+<li><strong>what it is</strong> — the concept or navigation skill in
+plain words.</li>
+<li><strong>why it matters</strong> — what it costs you on the clock if
+you miss it.</li>
+<li><strong>on the test</strong> — how the topic typically shows up in
+the Part C format.</li>
+<li><strong>memory hook</strong> — a short line to lock it in.</li>
+</ul>
+<p>Each teaching chapter ends with a <strong>drill</strong> of numbered
+multiple-choice questions and an <strong>answer key with a one-line
+reason</strong> for every answer. The reasoning is where the skill
+sticks — read it even when you get the question right.</p>
+<p>This book also includes an <strong>original “WeldPass Practice Clause
+Set”</strong> — an invented mini practice code used to drill the
+find-the-clause method without ever touching real AWS or API text. Two
+<strong>simulated Part C exams</strong> (one per code) and a rapid-fire
+flashcard set close out the book.</p>
+<p>This is <strong>Book 3 of 3</strong> in the WeldPass Certification
+Series and completes the series. For the <strong>Part A
+(Fundamentals)</strong> closed-book theory this book assumes you already
+know, see <strong>Book 1</strong>. For the <strong>Part B (Practical
+Inspection)</strong> hands-on measure-and-judge skills, see <strong>Book
+2</strong>. All three parts of the CWI exam are scored independently —
+this book stands on its own for Part C preparation.</p>
+<div class="pagebreak">
+
+</div>
+<h3 id="a-study-plan">A study plan</h3>
+<p>Part C rewards one thing above all: speed of correct lookup. You
+already know the welding theory from Part A; this book trains you to
+find where that theory lives inside a code book, fast, on demand. Four
+weeks builds that skill for whichever single code you sit:</p>
+<ul>
+<li><strong>Week 1 — The universal method.</strong> Chapter 1 (what Part
+C is), Chapter 2 (how a code book is built), Chapter 3 (using the tabs
+and index), Chapter 4 (reading tables and figures), Chapter 5 (the
+find-the-clause method). Do every drill and Mixed Review 1. This week
+applies to every candidate, regardless of code.</li>
+<li><strong>Week 2 — Choose and commit.</strong> Read the “which code
+should you pick?” chapter if you have not already committed to D1.1 or
+API 1104. Once decided, do not look back — the remaining weeks train
+only your chosen track.</li>
+<li><strong>Week 3 — Your code track, cover to cover.</strong> If you
+chose D1.1, work the structure map, lookup traps, and navigation drills,
+then Mixed Review 2. If you chose API 1104, work its structure map,
+lookup traps, and navigation drills, then Mixed Review 3. Time yourself
+on every drill from this week onward — the clock is the real
+opponent.</li>
+<li><strong>Week 4 — Full-speed rehearsal.</strong> Run the simulated
+Part C exam for your code under real timed conditions, at least twice.
+Close with the rapid-fire drill the night before exam day to sharpen
+recall of where things live.</li>
+</ul>
+<p><strong>Memory hook for the whole book:</strong> <em>know the map,
+not the words — find it fast, apply it clean.</em></p>
+<h1 id="chapter-1-part-c-at-a-glance">Chapter 1 · Part C at a
+Glance</h1>
+<p>Before you crack open a code book against a clock, get the shape of
+Part C clear. Candidates who treat Part C as “just an open-book version
+of Part A” — answer from the same mental model, just with a book handy —
+burn their time budget fast. Part C rewards a completely different
+skill: finding the right page under pressure. This chapter maps that
+skill so nothing about the format surprises you.</p>
+<h2 id="what-part-c-is-and-how-it-differs-from-a-and-b">1.1 What Part C
+is — and how it differs from A and B</h2>
+<p>The CWI examination has three separately scored sections. Part A is
+closed-book: you recall welding fundamentals from memory. Part B is
+hands-on: you measure weld replica specimens and judge them against a
+specification supplied at the exam. <strong>Part C is neither of
+those.</strong></p>
+<p>Part C is the <strong>open-book, code-application section</strong>.
+You are given questions that require finding a specific provision in a
+welding code book — a qualification requirement, a table value, a figure
+— and applying it correctly to the situation described in the question.
+You are not tested on whether you memorized the provision. You are
+tested on whether you can find it, read it correctly, and apply it, all
+inside a tight per-question clock.</p>
+<p><strong>what it is.</strong> Part C tests your ability to take a
+real-world welding scenario, identify which provision of your chosen
+code governs it, locate that provision fast, and apply it to reach the
+correct answer.</p>
+<p><strong>why it matters.</strong> A working inspector references a
+code book constantly. Nobody expects an inspector to have an entire
+structural or pipeline code memorized — but every working inspector is
+expected to find the governing clause in under a minute when a decision
+is on the line. Part C tests exactly that working skill.</p>
+<p><strong>on the test.</strong> Do not confuse Part C with Part A or
+Part B. Part A is answered from memory with no book. Part B uses a
+specification the exam supplies to you. Part C uses <strong>your
+own</strong> code book — see 1.2 below — and the answer is somewhere in
+its pages, not in your head.</p>
+<p><strong>memory hook.</strong> <strong>C is for the chase — you don’t
+know it, you find it.</strong></p>
+<h2 id="the-code-you-bring-and-the-two-tracks-this-book-covers">1.2 The
+code you bring — and the two tracks this book covers</h2>
+<p>Unlike Part B, where AWS supplies the specification, Part C is worked
+against a code book the <strong>candidate provides</strong>. Candidates
+bring their own copy of a recognized welding code [VERIFY] — the same
+book they intend to use on the job — rather than being handed one at the
+exam station. Confirm the current code-provisioning rule and any
+restrictions on tabbing or annotating your copy with AWS before your
+exam date, since exam-administration policy is subject to change
+[VERIFY].</p>
+<p>Critically, <strong>you choose which code you sit Part C
+against.</strong> Most candidates pick the code that matches their
+industry. This book covers the two most commonly chosen codes:</p>
+<ul>
+<li><strong>AWS D1.1 (Structural Steel)</strong> — the primary code for
+structural welding inspection work. Covered in Part 3 of this book.</li>
+<li><strong>API 1104 (Pipeline)</strong> — the primary code for pipeline
+welding inspection work. Covered in Part 4 of this book.</li>
+</ul>
+<p>Each track in this book is self-contained: once you have chosen your
+code, you never need to open the other track’s chapters to finish your
+own. If you have not yet chosen, read Part 2 — the decision chapter —
+before committing study time to either track.</p>
+<p><strong>what it is.</strong> Part C is worked against a code book you
+select and bring; this book trains you on that book’s structure, not its
+content.</p>
+<p><strong>why it matters.</strong> Choosing the right code, and knowing
+your own copy of it cold, is a decision made months before exam day.
+Getting comfortable navigating an unfamiliar copy at the exam station is
+not a plan.</p>
+<p><strong>on the test.</strong> Bring the same edition and the same
+physical copy you practiced with. A borrowed or unfamiliar copy costs
+you navigation time you do not have.</p>
+<p><strong>memory hook.</strong> <strong>Your book, your choice — know
+it like you own it, because you do.</strong></p>
+<h2 id="the-clock-navigate-dont-memorize">1.3 The clock — navigate,
+don’t memorize</h2>
+<p>Part C runs against a real clock, and the clock is unforgiving. Each
+question is budgeted at roughly <strong>2.5 to 3.3 minutes</strong>
+[VERIFY], and the sitting covers somewhere in the neighborhood of
+<strong>40 questions</strong> [VERIFY] across a window of approximately
+<strong>2 hours</strong> [VERIFY]. Confirm the current figures with AWS
+before your exam date, because question counts and time allotments are
+subject to revision.</p>
+<p>That budget sounds workable until you picture what a single question
+actually demands: read the scenario, decide which part of the code
+governs it, flip to the right section — using the table of contents, the
+index, or your own tabs — read the applicable clause or table, and apply
+it correctly. All of that, repeated dozens of times, inside a couple of
+minutes each. This is why the series calls Part C a
+<strong>navigation</strong> test rather than a memory test: the skill
+being timed is the speed of a correct lookup, not the depth of what you
+already know by heart.</p>
+<p><strong>what it is.</strong> A tightly timed exam where the
+bottleneck is not your welding knowledge — it’s how fast you can put
+your finger on the right page.</p>
+<p><strong>why it matters.</strong> A candidate who knows the code cold
+but navigates slowly loses to the clock just as surely as a candidate
+who navigates fast but reads the wrong clause. Both halves of the skill
+must be trained together.</p>
+<p><strong>on the test.</strong> If you find yourself reading a clause
+end-to-end searching for the right sentence, you are already behind.
+Part 1 of this book (Chapters 2 through 5) trains a faster path: table
+of contents → index → tabs → table lookup, in that order of speed.</p>
+<p><strong>memory hook.</strong> <strong>Don’t read the whole book —
+read the map, then the line.</strong></p>
+<h2 id="the-skill-part-c-actually-scores">1.4 The skill Part C actually
+scores</h2>
+<p>Strip away the specific code and what Part C is really measuring is a
+<strong>two-part loop</strong>, repeated once per question:</p>
+<ol type="1">
+<li><p><strong>Correct identification.</strong> Recognize which topic
+the scenario is really asking about — qualification, procedure,
+inspection criteria, a specific table — before you open the book.
+Flipping pages with no target in mind wastes the clock.</p></li>
+<li><p><strong>Fast, accurate lookup.</strong> Get to the governing
+clause or table using the fastest available path — index, table of
+contents, or your own tabs — read it correctly, and apply it to the
+scenario.</p></li>
+</ol>
+<p>Part C is scored as its own section, independent of Part A and Part
+B. A strong Part A score does not offset a weak Part C score, and vice
+versa — each part carries its own passing mark, and a candidate who
+falls short on one part generally retests only that part [VERIFY]. AWS
+does not publish a simple raw percentage cutoff for Part C, so treat
+“pass” as “clear your own part’s mark,” not a fixed number to chase.</p>
+<p><strong>what it is.</strong> Part C tests identification plus lookup
+speed under a clock — not raw code knowledge and not memorization.</p>
+<p><strong>why it matters.</strong> Many candidates who fail Part C know
+the code reasonably well but lose to the clock because they never
+drilled the lookup path itself. Practicing the <em>finding</em>, not
+just the <em>knowing</em>, is what this book is for.</p>
+<p><strong>on the test.</strong> Treat every practice question as a
+timed rep: start a clock, find the answer, stop the clock. Speed without
+accuracy is useless; accuracy without speed fails the clock. You need
+both.</p>
+<p><strong>memory hook.</strong> <strong>Know what you’re looking for,
+then go get it — fast.</strong></p>
+<div class="pagebreak">
+
+</div>
+<h2 id="chapter-1-drill">Chapter 1 Drill</h2>
+<p><strong>Q1.</strong> Which of the following best describes Part C of
+the CWI examination?<br />
+A. An open-book section where candidates locate and apply provisions in
+a welding code book under a timed clock<br />
+B. A closed-book test of welding theory answered from memory<br />
+C. A hands-on test measuring weld replica specimens with gauges<br />
+D. A written essay on inspector ethics and documentation</p>
+<p><strong>Q2.</strong> How does Part C differ from Part A?<br />
+A. Part C is scored together with Part A as one combined section<br />
+B. Part A is closed-book memory recall; Part C is open-book code lookup
+and application<br />
+C. Part A uses a code book supplied by AWS; Part C is answered from
+memory<br />
+D. There is no difference — both test the same skill</p>
+<p><strong>Q3.</strong> How does Part C differ from Part B?<br />
+A. Part B uses a specification AWS supplies at the exam; Part C uses a
+code book the candidate provides<br />
+B. Part C uses gauges to measure physical specimens; Part B does
+not<br />
+C. Part B and Part C are the same section under two different
+names<br />
+D. Part C is closed-book while Part B is open-book</p>
+<p><strong>Q4.</strong> For Part C, who is generally responsible for
+providing the code book used at the exam?<br />
+A. AWS supplies an identical code book to every candidate at the
+station<br />
+B. The proctor selects a code book based on the candidate’s stated
+specialty<br />
+C. The candidate brings their own copy of their chosen code
+[VERIFY]<br />
+D. Candidates share a limited set of code books provided by the test
+center</p>
+<p><strong>Q5.</strong> Which two codes does this guide cover as Part C
+track options?<br />
+A. ASME Section IX and AWS A3.0<br />
+B. AWS D1.1 (Structural Steel) and API 1104 (Pipeline)<br />
+C. AWS A2.4 and API 1104<br />
+D. AWS D1.1 and ASME Section V</p>
+<p><strong>Q6.</strong> Approximately how much time is budgeted per
+question on Part C?<br />
+A. About 10 to 15 minutes per question<br />
+B. About 30 seconds per question<br />
+C. Roughly 2.5 to 3.3 minutes per question [VERIFY]<br />
+D. Exactly 5 minutes per question, fixed by AWS policy</p>
+<p><strong>Q7.</strong> Approximately how many questions and how much
+total time make up a typical Part C sitting?<br />
+A. About 40 questions across roughly 2 hours [VERIFY]<br />
+B. About 10 questions across 15 minutes<br />
+C. About 200 questions across a full day<br />
+D. A single long-form scenario with no fixed question count</p>
+<p><strong>Q8.</strong> The series describes Part C as a “navigation
+test” rather than a “memory test” because:<br />
+A. Candidates are scored on how many code sections they can recite from
+memory<br />
+B. The skill being timed is finding and applying the right provision
+quickly, not reciting it<br />
+C. Navigation refers to physically walking between exam stations<br />
+D. Memory and navigation are scored as the same skill on Part C</p>
+<p><strong>Q9.</strong> A candidate reads an entire clause end-to-end
+while hunting for one sentence that answers the question. What does this
+chapter say about that approach?<br />
+A. It is the recommended method for every Part C question<br />
+B. It is a sign the candidate is already behind — a faster targeted path
+should be used instead<br />
+C. It only matters if the candidate is working API 1104 rather than AWS
+D1.1<br />
+D. It has no effect on time budget since Part C has no clock</p>
+<p><strong>Q10.</strong> How is Part C scored relative to Part A and
+Part B?<br />
+A. All three parts are averaged into one combined score<br />
+B. Part C score is added as a bonus on top of Part A and Part B<br />
+C. Part C is scored independently, with its own passing mark, separate
+from Part A and Part B<br />
+D. Part C is not scored; it is graded pass/fail by the proctor’s
+judgment alone</p>
+<p><strong>Q11.</strong> A candidate passes Part A and Part B but does
+not reach the passing mark on Part C. What is the general outcome?<br />
+A. The entire examination must be retaken from the beginning<br />
+B. The certification is granted because two of three parts were
+passed<br />
+C. Only Part C must generally be retested [VERIFY]<br />
+D. The candidate is granted a provisional certificate pending manual
+review</p>
+<p><strong>Q12.</strong> According to this chapter, does AWS publish a
+single fixed raw percentage cutoff for passing Part C?<br />
+A. Yes, and this book states that exact percentage<br />
+B. No — this book treats “pass” as clearing your own part’s mark rather
+than a fixed number to chase<br />
+C. Yes, but only for API 1104 candidates<br />
+D. The passing mark is set individually by each candidate’s employer</p>
+<p><strong>Q13.</strong> What two-part loop does this chapter say Part C
+actually measures on every question?<br />
+A. Memorizing the clause number, then reciting it aloud<br />
+B. Correct identification of the governing topic, then fast and accurate
+lookup of the provision<br />
+C. Selecting a code book, then filling out a report form<br />
+D. Measuring a specimen, then comparing it to a supplied
+specification</p>
+<p><strong>Q14.</strong> If you have already decided which code you will
+sit Part C against, what does this chapter recommend?<br />
+A. Read every chapter in both the D1.1 and API 1104 tracks before
+proceeding<br />
+B. Skip Part 1 entirely and start directly in your code’s track<br />
+C. Read Part 1 once, then go straight to your chosen code’s
+self-contained track<br />
+D. Wait until exam week to decide, since the tracks are identical</p>
+<p><strong>Q15.</strong> The memory hook “know what you’re looking for,
+then go get it — fast” is meant to reinforce that Part C rewards:<br />
+A. Memorizing as much of the code as possible before exam day<br />
+B. Speed alone, regardless of whether the located provision is
+correct<br />
+C. Identifying the right topic first, then navigating to it quickly and
+accurately<br />
+D. Reading the entire code book once from cover to cover before the
+exam</p>
+<div class="pagebreak">
+
+</div>
+<h3 id="answer-key">Answer Key</h3>
+<p><strong>Q1: A</strong> — Part C is the open-book section where
+candidates locate and apply code provisions under a timed clock.<br />
+<strong>Q2: B</strong> — Part A tests memory with no book; Part C tests
+open-book lookup and application.<br />
+<strong>Q3: A</strong> — Part B works from a specification AWS supplies
+at the exam; Part C works from a code book the candidate provides.<br />
+<strong>Q4: C</strong> — The candidate brings their own copy of their
+chosen code [VERIFY]; confirm current provisioning rules with AWS.<br />
+<strong>Q5: B</strong> — This guide’s two tracks cover AWS D1.1
+(Structural Steel) and API 1104 (Pipeline).<br />
+<strong>Q6: C</strong> — Part C questions run against a budget of
+roughly 2.5 to 3.3 minutes each [VERIFY].<br />
+<strong>Q7: A</strong> — A typical sitting is approximately 40 questions
+across roughly 2 hours [VERIFY]; confirm current figures with AWS.<br />
+<strong>Q8: B</strong> — “Navigation test” means the timed skill is
+finding and applying the right provision, not reciting it from
+memory.<br />
+<strong>Q9: B</strong> — Reading a clause end-to-end while hunting for
+an answer signals the candidate is behind pace; a faster targeted lookup
+path should be used.<br />
+<strong>Q10: C</strong> — Part C carries its own passing mark and is
+scored independently of Part A and Part B.<br />
+<strong>Q11: C</strong> — Because parts are scored independently, only
+the failed part — Part C — generally needs to be retested
+[VERIFY].<br />
+<strong>Q12: B</strong> — AWS does not publish a simple raw percentage
+cutoff; this book treats “pass” as clearing your own part’s mark.<br />
+<strong>Q13: B</strong> — The loop is correct identification of the
+governing topic followed by fast, accurate lookup and application.<br />
+<strong>Q14: C</strong> — Read Part 1 (the universal method) once, then
+go directly to your chosen code’s self-contained track.<br />
+<strong>Q15: C</strong> — The hook emphasizes identifying the right
+topic first, then navigating to it quickly and accurately — not speed
+alone or raw memorization.</p>
+<div class="pagebreak">
+
+</div>
+</body>
+</html>
