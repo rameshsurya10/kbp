@@ -1,0 +1,1741 @@
+- generic [ref=f45e2]:
+  - navigation "Shortcuts menu" [ref=f45e3]:
+    - heading "Skip to" [level=2] [ref=f45e4]
+    - list "Skip to" [ref=f45e5]:
+      - listitem [ref=f45e6]:
+        - link "main content" [ref=f45e7] [cursor=pointer]:
+          - /url: "#skippedLink"
+          - text: Main content
+      - listitem [ref=f45e8]:
+        - link "Results" [ref=f45e9] [cursor=pointer]:
+          - /url: .s-asin a:has(h2)
+      - listitem [ref=f45e10]:
+        - link "Filters" [ref=f45e11] [cursor=pointer]:
+          - /url: "#s-refinements > div.a-section > div:first-child"
+    - separator [ref=f45e12]
+    - heading "Keyboard shortcuts" [level=2] [ref=f45e13]
+    - list "Keyboard shortcuts" [ref=f45e14]:
+      - listitem [ref=f45e15]:
+        - link "Search, alt, forward slash" [ref=f45e16] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - generic [ref=f45e17]:
+            - generic [ref=f45e18]: Search
+            - generic [ref=f45e19]:
+              - generic [ref=f45e20]: alt
+              - generic [ref=f45e21]: +
+              - generic [ref=f45e22]: /
+      - listitem [ref=f45e23]:
+        - link "Cart, shift, alt, c" [ref=f45e24] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - generic [ref=f45e25]:
+            - generic [ref=f45e26]: Cart
+            - generic [ref=f45e27]:
+              - generic [ref=f45e28]: shift
+              - generic [ref=f45e29]: +
+              - generic [ref=f45e30]: alt
+              - generic [ref=f45e31]: +
+              - generic [ref=f45e32]: C
+      - listitem [ref=f45e33]:
+        - link "Home, shift, alt, h" [ref=f45e34] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - generic [ref=f45e35]:
+            - generic [ref=f45e36]: Home
+            - generic [ref=f45e37]:
+              - generic [ref=f45e38]: shift
+              - generic [ref=f45e39]: +
+              - generic [ref=f45e40]: alt
+              - generic [ref=f45e41]: +
+              - generic [ref=f45e42]: H
+      - listitem [ref=f45e43]:
+        - link "Your orders, shift, alt, o" [ref=f45e44] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - generic [ref=f45e45]:
+            - generic [ref=f45e46]: Orders
+            - generic [ref=f45e47]:
+              - generic [ref=f45e48]: shift
+              - generic [ref=f45e49]: +
+              - generic [ref=f45e50]: alt
+              - generic [ref=f45e51]: +
+              - generic [ref=f45e52]: O
+      - listitem [ref=f45e53]:
+        - button "Show/hide shortcuts, shift, alt, z" [ref=f45e54] [cursor=pointer]:
+          - generic [ref=f45e55]:
+            - generic [ref=f45e56]: Show/Hide shortcuts
+            - generic [ref=f45e57]:
+              - generic [ref=f45e58]: shift
+              - generic [ref=f45e59]: +
+              - generic [ref=f45e60]: alt
+              - generic [ref=f45e61]: +
+              - generic [ref=f45e62]: Z
+    - generic [ref=f45e68]: To move between items, use your keyboard's up or down arrows.
+  - banner [ref=f45e69]:
+    - navigation "Primary" [ref=f45e70]:
+      - generic [ref=f45e71]:
+        - generic [ref=f45e72]:
+          - link "Amazon" [ref=f45e74] [cursor=pointer]:
+            - /url: /ref=nav_logo
+          - button "Deliver to India" [ref=f45e77] [cursor=pointer]:
+            - generic [ref=f45e79]:
+              - generic [ref=f45e80]: Deliver to
+              - generic [ref=f45e81]: India
+        - search [ref=f45e84]:
+          - generic [ref=f45e87]:
+            - generic [ref=f45e89]: All
+            - combobox "Select the department you want to search in" [ref=f45e91] [cursor=pointer]:
+              - option "All Departments" [selected]
+              - option "Arts & Crafts"
+              - option "Automotive"
+              - option "Baby"
+              - option "Beauty & Personal Care"
+              - option "Books"
+              - option "Boys' Fashion"
+              - option "Computers"
+              - option "Deals"
+              - option "Digital Music"
+              - option "Electronics"
+              - option "Girls' Fashion"
+              - option "Health & Household"
+              - option "Home & Kitchen"
+              - option "Industrial & Scientific"
+              - option "Kindle Store"
+              - option "Luggage"
+              - option "Men's Fashion"
+              - option "Movies & TV"
+              - option "Music, CDs & Vinyl"
+              - option "Pet Supplies"
+              - option "Prime Video"
+              - option "Software"
+              - option "Sports & Outdoors"
+              - option "Tools & Home Improvement"
+              - option "Toys & Games"
+              - option "Video Games"
+              - option "Women's Fashion"
+          - searchbox "Search Amazon" [ref=f45e94]: certified elevator technician exam
+          - generic "Go" [ref=f45e97] [cursor=pointer]:
+            - button "Go" [ref=f45e98]
+        - generic [ref=f45e100]:
+          - generic [ref=f45e101]:
+            - link "Choose a language for shopping in Amazon United States. The current selection is English (EN)." [ref=f45e102] [cursor=pointer]:
+              - /url: /customer-preferences/edit?ie=UTF8&preferencesReturnUrl=%2F&ref_=topnav_lang_ais
+              - generic [ref=f45e105]:
+                - img "United States" [ref=f45e106]
+                - generic [ref=f45e107]: EN
+            - button "Expand to Change Language or Country" [ref=f45e108] [cursor=pointer]
+          - generic [ref=f45e109]:
+            - link "Hello, sign in Account & Lists" [ref=f45e110] [cursor=pointer]:
+              - /url: https://www.amazon.com/ap/signin?openid.return_to=https%3A%2F%2Fwww.amazon.com%2Fs%3Fk%3Dcertified%2Belevator%2Btechnician%2Bexam%26ref_%3Dnav_ya_signin&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=usflex&openid.mode=checkid_setup&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0
+              - generic [ref=f45e112]: Hello, sign in
+              - generic [ref=f45e113]: Account & Lists
+            - button "Expand Account and Lists" [ref=f45e114] [cursor=pointer]
+          - link "Returns & Orders" [ref=f45e115] [cursor=pointer]:
+            - /url: /gp/css/order-history?ref_=nav_orders_first
+            - generic [ref=f45e116]: Returns
+            - generic [ref=f45e117]: "& Orders"
+          - link "0 items in cart" [ref=f45e118] [cursor=pointer]:
+            - /url: /gp/cart/view.html?ref_=nav_cart
+            - generic [ref=f45e120]: "0"
+      - alertdialog "International Shopping Transition Alert" [ref=f45e122]:
+        - generic [ref=f45e123]:
+          - generic [ref=f45e127]:
+            - text: We're showing you items that ship to
+            - strong [ref=f45e128]: India
+            - text: . To see items that ship to a different country, change your delivery address.
+          - generic [ref=f45e129]:
+            - generic [ref=f45e131] [cursor=pointer]:
+              - button "Submit" [ref=f45e132]
+              - generic [ref=f45e133]: Dismiss
+            - generic [ref=f45e135] [cursor=pointer]:
+              - button "Submit" [ref=f45e136]
+              - generic [ref=f45e137]: Change Address
+      - generic [ref=f45e141]:
+        - link "Sign in" [ref=f45e142] [cursor=pointer]:
+          - /url: https://www.amazon.com/ap/signin?openid.return_to=https%3A%2F%2Fwww.amazon.com%2Fs%3Fk%3Dcertified%2Belevator%2Btechnician%2Bexam%26ref_%3Dnav_custrec_signin&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=usflex&openid.mode=checkid_setup&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0
+          - generic [ref=f45e143]: Sign in
+        - generic [ref=f45e144]:
+          - text: New customer?
+          - link "New to Amazon? Start here to create an account" [ref=f45e145] [cursor=pointer]:
+            - /url: https://www.amazon.com/ap/register?openid.return_to=https%3A%2F%2Fwww.amazon.com%2Fs%2F%3F_encoding%3DUTF8%26k%3Dcertified%2520elevator%2520technician%2520exam%26ref_%3Dnav_custrec_newcust&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=usflex&openid.mode=checkid_setup&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0
+            - text: Start here.
+      - generic [ref=f45e150]:
+        - button "Open All Categories Menu" [ref=f45e152] [cursor=pointer]:
+          - generic [ref=f45e154]: All
+        - list [ref=f45e158]:
+          - listitem [ref=f45e159]:
+            - link "Today's Deals" [ref=f45e161] [cursor=pointer]:
+              - /url: /gp/goldbox?ref_=nav_cs_gb
+          - listitem [ref=f45e162]:
+            - link "Prime Video" [ref=f45e164] [cursor=pointer]:
+              - /url: /Amazon-Video/b/?ie=UTF8&node=2858778011&ref_=nav_cs_prime_video
+          - listitem [ref=f45e165]:
+            - link "Gift Cards" [ref=f45e167] [cursor=pointer]:
+              - /url: /gift-cards/b/?ie=UTF8&node=2238192011&ref_=nav_cs_gc
+          - listitem [ref=f45e168]:
+            - link "Sell" [ref=f45e170] [cursor=pointer]:
+              - /url: /b/?_encoding=UTF8&ld=AZUSSOA-sell&node=12766669011&ref_=nav_cs_sell
+          - listitem [ref=f45e171]:
+            - link "Registry" [ref=f45e173] [cursor=pointer]:
+              - /url: /gp/browse.html?node=16115931011&ref_=nav_cs_registry
+          - listitem [ref=f45e174]:
+            - link "Customer Service" [ref=f45e176] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?nodeId=508510&ref_=nav_cs_customerservice
+          - link "Click to call our Disability Customer Support line, or reach us directly at 1-888-283-1678" [ref=f45e177] [cursor=pointer]:
+            - /url: /gp/help/customer/accessibility
+            - text: Disability Customer Support
+      - dialog [ref=f45e180]
+  - generic [ref=f45e182]:
+    - 'heading "1-16 of 50 results for \"certified elevator technician exam\" Sort by: Featured" [level=1] [ref=f45e185]':
+      - generic [ref=f45e186]:
+        - heading "1-16 of 50 results for \"certified elevator technician exam\"" [level=2] [ref=f45e189]
+        - generic [ref=f45e194]:
+          - generic [ref=f45e195]: "Sort by:"
+          - combobox "Sort by:" [ref=f45e196]:
+            - option "Featured" [selected]
+            - 'option "Price: Low to High"'
+            - 'option "Price: High to Low"'
+            - option "Avg. Customer Review"
+            - option "Newest Arrivals"
+            - option "Best Sellers"
+          - generic [ref=f45e199] [cursor=pointer]: Sort by:Featured
+    - generic [ref=f45e201]:
+      - generic [ref=f45e203]:
+        - generic [ref=f45e205]:
+          - generic [ref=f45e207]:
+            - generic [ref=f45e210]:
+              - heading "Results" [level=2] [ref=f45e211]
+              - generic [ref=f45e212]: Check each product page for other buying options.
+            - generic:
+              - list:
+                - listitem [ref=f45e213]:
+                  - generic [ref=f45e219]:
+                    - link [ref=f45e225] [cursor=pointer]:
+                      - /url: /Certified-Elevator-Technician-2026-2027-Depth/dp/B0GV886GV5/ref=sr_1_1?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-1
+                      - img [ref=f45e227]
+                    - generic [ref=f45e230]:
+                      - generic [ref=f45e231]:
+                        - 'link "Certified Elevator Technician Exam Study Guide 2026-2027: 455+ High-Quality Practice Questions with Clear, In-Depth Explanations to Ensure Exam Success" [ref=f45e232] [cursor=pointer]':
+                          - /url: /Certified-Elevator-Technician-2026-2027-Depth/dp/B0GV886GV5/ref=sr_1_1?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-1
+                          - 'heading "Certified Elevator Technician Exam Study Guide 2026-2027: 455+ High-Quality Practice Questions with Clear, In-Depth Explanations to Ensure Exam Success" [level=2] [ref=f45e233]'
+                        - generic [ref=f45e235]:
+                          - text: by Declan Ashenhurst
+                          - text: "|"
+                          - text: Mar 12, 2026
+                      - generic [ref=f45e238]:
+                        - generic [ref=f45e239]:
+                          - link "Paperback" [ref=f45e241] [cursor=pointer]:
+                            - /url: /Certified-Elevator-Technician-2026-2027-Depth/dp/B0GV886GV5/ref=sr_1_1?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-1
+                          - generic [ref=f45e243]:
+                            - generic [ref=f45e244]: Price, product page
+                            - link "INR 2,760.31" [ref=f45e245] [cursor=pointer]:
+                              - /url: /Certified-Elevator-Technician-2026-2027-Depth/dp/B0GV886GV5/ref=sr_1_1?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-1
+                              - generic [ref=f45e246]:
+                                - generic [ref=f45e247]: INR 2,760.31
+                                - generic [ref=f45e248]:
+                                  - text: INR
+                                  - generic [ref=f45e249]:
+                                    - text: 2,760
+                                    - generic [ref=f45e250]: .
+                                  - text: "31"
+                        - generic [ref=f45e251]:
+                          - generic [ref=f45e257]: INR 1,092.70 delivery Tue, Jul 14
+                          - generic [ref=f45e258]: Ships to India
+                        - button "Add to cart" [ref=f45e273] [cursor=pointer]
+                - listitem [ref=f45e276]:
+                  - generic [ref=f45e282]:
+                    - link [ref=f45e288] [cursor=pointer]:
+                      - /url: /Certified-Elevator-Technician-Questions-Answers/dp/B0D1R6KDQ4/ref=sr_1_2?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-2
+                      - img [ref=f45e290]
+                    - generic [ref=f45e293]:
+                      - generic [ref=f45e294]:
+                        - link "Certified Elevator Technician Exam Review Questions & Answers" [ref=f45e295] [cursor=pointer]:
+                          - /url: /Certified-Elevator-Technician-Questions-Answers/dp/B0D1R6KDQ4/ref=sr_1_2?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-2
+                          - heading "Certified Elevator Technician Exam Review Questions & Answers" [level=2] [ref=f45e296]
+                        - generic [ref=f45e298]:
+                          - text: by
+                          - link "ExamREVIEW" [ref=f45e299] [cursor=pointer]:
+                            - /url: /ExamREVIEW/e/B0DR7F67VF?ref=sr_ntt_srch_lnk_2&qid=1783160277&sr=8-2
+                          - text: and Mr Mike Yu
+                          - text: "|"
+                          - text: Apr 15, 2024
+                      - generic [ref=f45e301]:
+                        - text: "1.0"
+                        - button "1.0 out of 5 stars, rating details" [ref=f45e303] [cursor=pointer]:
+                          - generic [ref=f45e305]: 1.0 out of 5 stars
+                        - link "1 ratings" [ref=f45e309] [cursor=pointer]:
+                          - /url: /Certified-Elevator-Technician-Questions-Answers/dp/B0D1R6KDQ4/ref=sr_1_2?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-2#customerReviews
+                          - text: (1)
+                      - generic [ref=f45e310]:
+                        - generic [ref=f45e312]:
+                          - generic [ref=f45e313]:
+                            - link "Paperback" [ref=f45e315] [cursor=pointer]:
+                              - /url: /Certified-Elevator-Technician-Questions-Answers/dp/B0D1R6KDQ4/ref=sr_1_2?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-2
+                            - generic [ref=f45e317]:
+                              - generic [ref=f45e318]: Price, product page
+                              - link "INR 2,470.00" [ref=f45e319] [cursor=pointer]:
+                                - /url: /Certified-Elevator-Technician-Questions-Answers/dp/B0D1R6KDQ4/ref=sr_1_2?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-2
+                                - generic [ref=f45e320]:
+                                  - generic [ref=f45e321]: INR 2,470.00
+                                  - generic [ref=f45e322]:
+                                    - text: INR
+                                    - generic [ref=f45e323]:
+                                      - text: 2,470
+                                      - generic [ref=f45e324]: .
+                                    - text: "00"
+                          - generic [ref=f45e325]:
+                            - generic [ref=f45e331]: INR 1,147.91 delivery Tue, Jul 14
+                            - generic [ref=f45e332]: Ships to India
+                          - button "Add to cart" [ref=f45e347] [cursor=pointer]
+                        - generic [ref=f45e351]: "Ages: 1 year and up"
+                - listitem [ref=f45e352]:
+                  - generic [ref=f45e358]:
+                    - link [ref=f45e364] [cursor=pointer]:
+                      - /url: /Certified-Elevator-Technician-Questions-Answers/dp/1523470178/ref=sr_1_3?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-3
+                      - img [ref=f45e366]
+                    - generic [ref=f45e369]:
+                      - generic [ref=f45e370]:
+                        - link "Certified Elevator Technician Exam Review Questions & Answers 2016/17 Edition" [ref=f45e371] [cursor=pointer]:
+                          - /url: /Certified-Elevator-Technician-Questions-Answers/dp/1523470178/ref=sr_1_3?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-3
+                          - heading "Certified Elevator Technician Exam Review Questions & Answers 2016/17 Edition" [level=2] [ref=f45e372]
+                        - generic [ref=f45e374]:
+                          - text: by
+                          - link "ExamREVIEW" [ref=f45e375] [cursor=pointer]:
+                            - /url: /ExamREVIEW/e/B0DR7F67VF?ref=sr_ntt_srch_lnk_3&qid=1783160277&sr=8-3
+                          - text: "|"
+                          - text: Jan 19, 2016
+                      - generic [ref=f45e377]:
+                        - text: "3.7"
+                        - button "3.7 out of 5 stars, rating details" [ref=f45e379] [cursor=pointer]:
+                          - generic [ref=f45e381]: 3.7 out of 5 stars
+                        - link "11 ratings" [ref=f45e385] [cursor=pointer]:
+                          - /url: /Certified-Elevator-Technician-Questions-Answers/dp/1523470178/ref=sr_1_3?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-3#customerReviews
+                          - text: (11)
+                      - generic [ref=f45e388]:
+                        - generic [ref=f45e389]:
+                          - link "Paperback" [ref=f45e391] [cursor=pointer]:
+                            - /url: /Certified-Elevator-Technician-Questions-Answers/dp/1523470178/ref=sr_1_3?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-3
+                          - generic [ref=f45e393]:
+                            - generic [ref=f45e394]: Price, product page
+                            - link "INR 3,231.46" [ref=f45e395] [cursor=pointer]:
+                              - /url: /Certified-Elevator-Technician-Questions-Answers/dp/1523470178/ref=sr_1_3?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-3
+                              - generic [ref=f45e396]:
+                                - generic [ref=f45e397]: INR 3,231.46
+                                - generic [ref=f45e398]:
+                                  - text: INR
+                                  - generic [ref=f45e399]:
+                                    - text: 3,231
+                                    - generic [ref=f45e400]: .
+                                  - text: "46"
+                        - generic [ref=f45e401]:
+                          - generic [ref=f45e407]: INR 1,045.11 delivery Tue, Jul 14
+                          - generic [ref=f45e408]: Ships to India
+                        - button "Add to cart" [ref=f45e423] [cursor=pointer]
+                        - generic [ref=f45e425]:
+                          - text: More Buying Choices
+                          - text: INR 2,376.72
+                          - link "(2 used & new offers)" [ref=f45e427] [cursor=pointer]:
+                            - /url: /gp/offer-listing/1523470178/ref=sr_1_3_olp?keywords=certified+elevator+technician+exam&dib_tag=se&dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&qid=1783160277&sr=8-3
+                - listitem [ref=f45e430]:
+                  - generic [ref=f45e436]:
+                    - link [ref=f45e442] [cursor=pointer]:
+                      - /url: /CERTIFIED-ELEVATOR-TECHNICIAN-WEAK-AREA-RECOVERY-ebook/dp/B0H23PBKMN/ref=sr_1_4?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-4
+                      - img [ref=f45e444]
+                    - generic [ref=f45e447]:
+                      - generic [ref=f45e448]:
+                        - 'link "NAEC CERTIFIED ELEVATOR TECHNICIAN (CET) WEAK-AREA RECOVERY SYSTEM: A PRACTICE-FIRST EXAM-PREP MANUAL FOR INDEPENDENT STUDY" [ref=f45e449] [cursor=pointer]':
+                          - /url: /CERTIFIED-ELEVATOR-TECHNICIAN-WEAK-AREA-RECOVERY-ebook/dp/B0H23PBKMN/ref=sr_1_4?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-4
+                          - 'heading "NAEC CERTIFIED ELEVATOR TECHNICIAN (CET) WEAK-AREA RECOVERY SYSTEM: A PRACTICE-FIRST EXAM-PREP MANUAL FOR INDEPENDENT STUDY" [level=2] [ref=f45e450]'
+                        - generic [ref=f45e452]:
+                          - text: by Adams Hegseth
+                          - text: "|"
+                          - text: May 17, 2026
+                      - generic [ref=f45e455]:
+                        - generic [ref=f45e456]:
+                          - link "Kindle" [ref=f45e458] [cursor=pointer]:
+                            - /url: /CERTIFIED-ELEVATOR-TECHNICIAN-WEAK-AREA-RECOVERY-ebook/dp/B0H23PBKMN/ref=sr_1_4?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-4
+                          - generic [ref=f45e460]:
+                            - generic [ref=f45e461]: Price, product page
+                            - 'link "INR 2,854.54 Print List Price: INR 5,710.03 Print List Price: INR 5,710.03" [ref=f45e462] [cursor=pointer]':
+                              - /url: /CERTIFIED-ELEVATOR-TECHNICIAN-WEAK-AREA-RECOVERY-ebook/dp/B0H23PBKMN/ref=sr_1_4?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-4
+                              - generic [ref=f45e463]:
+                                - generic [ref=f45e464]: INR 2,854.54
+                                - generic [ref=f45e465]:
+                                  - text: INR
+                                  - generic [ref=f45e466]:
+                                    - text: 2,854
+                                    - generic [ref=f45e467]: .
+                                  - text: "54"
+                              - generic [ref=f45e468]: "Print List Price: INR 5,710.03"
+                              - generic [ref=f45e469]:
+                                - text: "Print List Price:"
+                                - generic [ref=f45e470]:
+                                  - generic [ref=f45e471]: INR 5,710.03
+                                  - text: INR5,710.03
+                        - generic [ref=f45e477]: Available instantly
+                        - generic [ref=f45e480]:
+                          - separator [ref=f45e481]
+                          - link "Paperback" [ref=f45e483] [cursor=pointer]:
+                            - /url: /CERTIFIED-ELEVATOR-TECHNICIAN-WEAK-AREA-RECOVERY/dp/B0H23VPXK8/ref=sr_1_4?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-4
+                          - generic [ref=f45e485]:
+                            - generic [ref=f45e486]: Price, product page
+                            - link "INR 5,710.03" [ref=f45e487] [cursor=pointer]:
+                              - /url: /CERTIFIED-ELEVATOR-TECHNICIAN-WEAK-AREA-RECOVERY/dp/B0H23VPXK8/ref=sr_1_4?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-4
+                              - generic [ref=f45e488]:
+                                - generic [ref=f45e489]: INR 5,710.03
+                                - generic [ref=f45e490]:
+                                  - text: INR
+                                  - generic [ref=f45e491]:
+                                    - text: 5,710
+                                    - generic [ref=f45e492]: .
+                                  - text: "03"
+                          - generic [ref=f45e498]: INR 1,721.86 delivery Tue, Jul 14
+                          - generic [ref=f45e499]: Ships to India
+                - listitem [ref=f45e502]:
+                  - generic [ref=f45e508]:
+                    - link [ref=f45e514] [cursor=pointer]:
+                      - /url: /Elevator-Industry-Aptitude-Study-2026-2027/dp/B0GZ9GWTM7/ref=sr_1_5?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-5
+                      - img [ref=f45e516]
+                    - generic [ref=f45e519]:
+                      - generic [ref=f45e520]:
+                        - 'link "Elevator Industry Aptitude Test Study Guide 2026–2027: 1,000 Practice Questions, Mechanical Aptitude Training, Reading & Math Review, Tool Knowledge, ... Strategies for Apprenticeship Exam Success" [ref=f45e521] [cursor=pointer]':
+                          - /url: /Elevator-Industry-Aptitude-Study-2026-2027/dp/B0GZ9GWTM7/ref=sr_1_5?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-5
+                          - 'heading "Elevator Industry Aptitude Test Study Guide 2026–2027: 1,000 Practice Questions, Mechanical Aptitude Training, Reading & Math Review, Tool Knowledge, ... Strategies for Apprenticeship Exam Success" [level=2] [ref=f45e522]'
+                        - generic [ref=f45e524]:
+                          - text: by VeloxMiind Publishing
+                          - text: "|"
+                          - text: May 1, 2026
+                      - generic [ref=f45e526]:
+                        - text: "5.0"
+                        - button "5.0 out of 5 stars, rating details" [ref=f45e528] [cursor=pointer]:
+                          - generic [ref=f45e530]: 5.0 out of 5 stars
+                        - link "2 ratings" [ref=f45e534] [cursor=pointer]:
+                          - /url: /Elevator-Industry-Aptitude-Study-2026-2027/dp/B0GZ9GWTM7/ref=sr_1_5?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-5#customerReviews
+                          - text: (2)
+                      - generic [ref=f45e537]:
+                        - generic [ref=f45e538]:
+                          - link "Paperback" [ref=f45e540] [cursor=pointer]:
+                            - /url: /Elevator-Industry-Aptitude-Study-2026-2027/dp/B0GZ9GWTM7/ref=sr_1_5?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-5
+                          - generic [ref=f45e542]:
+                            - generic [ref=f45e543]: Price, product page
+                            - link "INR 2,949.72" [ref=f45e544] [cursor=pointer]:
+                              - /url: /Elevator-Industry-Aptitude-Study-2026-2027/dp/B0GZ9GWTM7/ref=sr_1_5?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-5
+                              - generic [ref=f45e545]:
+                                - generic [ref=f45e546]: INR 2,949.72
+                                - generic [ref=f45e547]:
+                                  - text: INR
+                                  - generic [ref=f45e548]:
+                                    - text: 2,949
+                                    - generic [ref=f45e549]: .
+                                  - text: "72"
+                        - generic [ref=f45e550]:
+                          - generic [ref=f45e556]: INR 1,434.41 delivery Tue, Jul 14
+                          - generic [ref=f45e557]: Ships to India
+                        - button "Add to cart" [ref=f45e572] [cursor=pointer]
+                - listitem [ref=f45e575]:
+                  - generic [ref=f45e581]:
+                    - link [ref=f45e587] [cursor=pointer]:
+                      - /url: /Conquer-Elevator-Mechanic-Exam-Comprehensive/dp/B0F8RCX7Z8/ref=sr_1_6?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-6
+                      - img [ref=f45e589]
+                    - generic [ref=f45e592]:
+                      - generic [ref=f45e593]:
+                        - 'link "Conquer the Elevator Mechanic Exam: Comprehensive Study Guide for Installation, Repair, Conveyance Systems, Dumbwaiters, Lifts, Escalators, Moving Walks, Electrical Systems, Codes, and Safety Devices" [ref=f45e594] [cursor=pointer]':
+                          - /url: /Conquer-Elevator-Mechanic-Exam-Comprehensive/dp/B0F8RCX7Z8/ref=sr_1_6?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-6
+                          - 'heading "Conquer the Elevator Mechanic Exam: Comprehensive Study Guide for Installation, Repair, Conveyance Systems, Dumbwaiters, Lifts, Escalators, Moving Walks, Electrical Systems, Codes, and Safety Devices" [level=2] [ref=f45e595]'
+                        - generic [ref=f45e597]:
+                          - 'link "Part of: Skilled Trades Exams (175 books)" [ref=f45e598] [cursor=pointer]':
+                            - /url: /dp/B0D5WYK69V?binding=paperback&searchxofy=true&ref_=dbs_s_aps_series_rwt_tpbk&qid=1783160277&sr=8-6
+                          - text: "|"
+                          - text: by Philip Martin McCaulay, Independently Published, et al.
+                      - generic [ref=f45e601]:
+                        - generic [ref=f45e602]:
+                          - link "Audiobook" [ref=f45e604] [cursor=pointer]:
+                            - /url: /Conquer-Elevator-Mechanic-Exam-Comprehensive/dp/B0F8RCX7Z8/ref=sr_1_6?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-6
+                          - generic [ref=f45e606]:
+                            - generic [ref=f45e607]: Price, product page
+                            - link "INR 0.00 INR 1,426.79" [ref=f45e608] [cursor=pointer]:
+                              - /url: /Conquer-Elevator-Mechanic-Exam-Comprehensive/dp/B0F8RCX7Z8/ref=sr_1_6?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-6
+                              - generic [ref=f45e609]:
+                                - generic [ref=f45e610]: INR 0.00
+                                - generic [ref=f45e611]:
+                                  - text: INR
+                                  - generic [ref=f45e612]:
+                                    - text: "0"
+                                    - generic [ref=f45e613]: .
+                                  - text: "00"
+                              - generic [ref=f45e614]:
+                                - generic [ref=f45e615]: INR 1,426.79
+                                - text: INR1,426.79
+                          - generic [ref=f45e616]: Free with Audible trial
+                        - generic [ref=f45e622]: Available instantly
+                        - generic [ref=f45e624]:
+                          - generic [ref=f45e625]:
+                            - separator [ref=f45e626]
+                            - link "Paperback" [ref=f45e628] [cursor=pointer]:
+                              - /url: /Conquer-Elevator-Mechanic-Exam-Comprehensive/dp/B0GP7SSRKY/ref=sr_1_6?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-6
+                            - generic [ref=f45e630]:
+                              - generic [ref=f45e631]: Price, product page
+                              - link "INR 2,379.58" [ref=f45e632] [cursor=pointer]:
+                                - /url: /Conquer-Elevator-Mechanic-Exam-Comprehensive/dp/B0GP7SSRKY/ref=sr_1_6?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-6
+                                - generic [ref=f45e633]:
+                                  - generic [ref=f45e634]: INR 2,379.58
+                                  - generic [ref=f45e635]:
+                                    - text: INR
+                                    - generic [ref=f45e636]:
+                                      - text: 2,379
+                                      - generic [ref=f45e637]: .
+                                    - text: "58"
+                            - generic [ref=f45e643]: INR 1,048.92 delivery Jul 13 - 20
+                            - generic [ref=f45e644]: Ships to India
+                          - generic [ref=f45e645]:
+                            - separator [ref=f45e646]
+                            - link "Kindle" [ref=f45e648] [cursor=pointer]:
+                              - /url: /Conquer-Elevator-Mechanic-Exam-Comprehensive-ebook/dp/B0GP3H991V/ref=sr_1_6?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-6
+                            - generic [ref=f45e650]:
+                              - generic [ref=f45e651]: Price, product page
+                              - 'link "INR 950.88 Print List Price: INR 2,379.58 Print List Price: INR 2,379.58" [ref=f45e652] [cursor=pointer]':
+                                - /url: /Conquer-Elevator-Mechanic-Exam-Comprehensive-ebook/dp/B0GP3H991V/ref=sr_1_6?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-6
+                                - generic [ref=f45e653]:
+                                  - generic [ref=f45e654]: INR 950.88
+                                  - generic [ref=f45e655]:
+                                    - text: INR
+                                    - generic [ref=f45e656]:
+                                      - text: "950"
+                                      - generic [ref=f45e657]: .
+                                    - text: "88"
+                                - generic [ref=f45e658]: "Print List Price: INR 2,379.58"
+                                - generic [ref=f45e659]:
+                                  - text: "Print List Price:"
+                                  - generic [ref=f45e660]:
+                                    - generic [ref=f45e661]: INR 2,379.58
+                                    - text: INR2,379.58
+                            - generic [ref=f45e666]: Available instantly
+                - listitem [ref=f45e669]:
+                  - generic [ref=f45e675]:
+                    - link [ref=f45e681] [cursor=pointer]:
+                      - /url: /Conquer-Accessibility-Elevator-Exam-Certified-ebook/dp/B0DDL9FXJM/ref=sr_1_7?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-7
+                      - img [ref=f45e683]
+                    - generic [ref=f45e686]:
+                      - generic [ref=f45e687]:
+                        - 'link "Conquer the Accessibility Elevator Exam: Your Guide to a Career as a Certified Accessibility Elevator Mechanic (Skilled Trades Exams)" [ref=f45e688] [cursor=pointer]':
+                          - /url: /Conquer-Accessibility-Elevator-Exam-Certified-ebook/dp/B0DDL9FXJM/ref=sr_1_7?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-7
+                          - 'heading "Conquer the Accessibility Elevator Exam: Your Guide to a Career as a Certified Accessibility Elevator Mechanic (Skilled Trades Exams)" [level=2] [ref=f45e689]'
+                        - generic [ref=f45e691]:
+                          - 'link "Part of: Skilled Trades Exams (175 books)" [ref=f45e692] [cursor=pointer]':
+                            - /url: /dp/B0D5WYK69V?binding=kindle_edition&searchxofy=true&ref_=dbs_s_aps_series_rwt_tkin&qid=1783160277&sr=8-7
+                          - text: "|"
+                          - text: by Philip Martin McCaulay
+                          - text: "|"
+                          - text: Aug 18, 2024
+                      - generic [ref=f45e695]:
+                        - generic [ref=f45e696]:
+                          - link "Kindle" [ref=f45e698] [cursor=pointer]:
+                            - /url: /Conquer-Accessibility-Elevator-Exam-Certified-ebook/dp/B0DDL9FXJM/ref=sr_1_7?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-7
+                          - generic [ref=f45e700]:
+                            - generic [ref=f45e701]: Price, product page
+                            - link "INR 950.88" [ref=f45e702] [cursor=pointer]:
+                              - /url: /Conquer-Accessibility-Elevator-Exam-Certified-ebook/dp/B0DDL9FXJM/ref=sr_1_7?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-7
+                              - generic [ref=f45e703]:
+                                - generic [ref=f45e704]: INR 950.88
+                                - generic [ref=f45e705]:
+                                  - text: INR
+                                  - generic [ref=f45e706]:
+                                    - text: "950"
+                                    - generic [ref=f45e707]: .
+                                  - text: "88"
+                        - generic [ref=f45e713]: Available instantly
+                        - generic [ref=f45e716]:
+                          - separator [ref=f45e717]
+                          - link "Audiobook" [ref=f45e719] [cursor=pointer]:
+                            - /url: /Conquer-Accessibility-Elevator-Exam-Certified/dp/B0DDKJ949P/ref=sr_1_7?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-7
+                          - generic [ref=f45e721]:
+                            - generic [ref=f45e722]: Price, product page
+                            - link "INR 0.00 INR 1,426.79" [ref=f45e723] [cursor=pointer]:
+                              - /url: /Conquer-Accessibility-Elevator-Exam-Certified/dp/B0DDKJ949P/ref=sr_1_7?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-7
+                              - generic [ref=f45e724]:
+                                - generic [ref=f45e725]: INR 0.00
+                                - generic [ref=f45e726]:
+                                  - text: INR
+                                  - generic [ref=f45e727]:
+                                    - text: "0"
+                                    - generic [ref=f45e728]: .
+                                  - text: "00"
+                              - generic [ref=f45e729]:
+                                - generic [ref=f45e730]: INR 1,426.79
+                                - text: INR1,426.79
+                          - generic [ref=f45e731]: Free with Audible trial
+                          - generic [ref=f45e736]: Available instantly
+                - listitem [ref=f45e739]:
+                  - generic [ref=f45e745]:
+                    - link [ref=f45e751] [cursor=pointer]:
+                      - /url: /Conquer-California-Elevator-Contractor-License-ebook/dp/B0GG7W2WR5/ref=sr_1_8?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-8
+                      - img [ref=f45e753]
+                    - generic [ref=f45e756]:
+                      - generic [ref=f45e757]:
+                        - 'link "Conquer the California Elevator Contractor Exam (C-11 License): Study Guide for Installation, Repairs, Conveyance Systems, Dumbwaiters, Lifts, Escalators, ... State License Board (CSLB) Exams)" [ref=f45e758] [cursor=pointer]':
+                          - /url: /Conquer-California-Elevator-Contractor-License-ebook/dp/B0GG7W2WR5/ref=sr_1_8?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-8
+                          - 'heading "Conquer the California Elevator Contractor Exam (C-11 License): Study Guide for Installation, Repairs, Conveyance Systems, Dumbwaiters, Lifts, Escalators, ... State License Board (CSLB) Exams)" [level=2] [ref=f45e759]'
+                        - generic [ref=f45e761]:
+                          - 'link "Part of: California Contractors State License Board (CSLB) Exams (67 books)" [ref=f45e762] [cursor=pointer]':
+                            - /url: /dp/B0F6KKHPP8?binding=kindle_edition&searchxofy=true&ref_=dbs_s_aps_series_rwt_tkin&qid=1783160277&sr=8-8
+                          - text: "|"
+                          - text: by
+                          - link "Philip Martin McCaulay" [ref=f45e763] [cursor=pointer]:
+                            - /url: /Philip-Martin-McCaulay/e/B001JS02O6?ref=sr_ntt_srch_lnk_8&qid=1783160277&sr=8-8
+                          - text: "|"
+                          - text: Jan 11, 2026
+                      - generic [ref=f45e766]:
+                        - generic [ref=f45e767]:
+                          - link "Kindle" [ref=f45e769] [cursor=pointer]:
+                            - /url: /Conquer-California-Elevator-Contractor-License-ebook/dp/B0GG7W2WR5/ref=sr_1_8?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-8
+                          - generic [ref=f45e771]:
+                            - generic [ref=f45e772]: Price, product page
+                            - link "INR 950.88" [ref=f45e773] [cursor=pointer]:
+                              - /url: /Conquer-California-Elevator-Contractor-License-ebook/dp/B0GG7W2WR5/ref=sr_1_8?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-8
+                              - generic [ref=f45e774]:
+                                - generic [ref=f45e775]: INR 950.88
+                                - generic [ref=f45e776]:
+                                  - text: INR
+                                  - generic [ref=f45e777]:
+                                    - text: "950"
+                                    - generic [ref=f45e778]: .
+                                  - text: "88"
+                        - generic [ref=f45e784]: Available instantly
+                        - generic [ref=f45e787]:
+                          - separator [ref=f45e788]
+                          - link "Audiobook" [ref=f45e790] [cursor=pointer]:
+                            - /url: /Conquer-California-Elevator-Contractor-License/dp/B0GG8NK2Q6/ref=sr_1_8?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-8
+                          - generic [ref=f45e792]:
+                            - generic [ref=f45e793]: Price, product page
+                            - link "INR 0.00 INR 1,426.79" [ref=f45e794] [cursor=pointer]:
+                              - /url: /Conquer-California-Elevator-Contractor-License/dp/B0GG8NK2Q6/ref=sr_1_8?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-8
+                              - generic [ref=f45e795]:
+                                - generic [ref=f45e796]: INR 0.00
+                                - generic [ref=f45e797]:
+                                  - text: INR
+                                  - generic [ref=f45e798]:
+                                    - text: "0"
+                                    - generic [ref=f45e799]: .
+                                  - text: "00"
+                              - generic [ref=f45e800]:
+                                - generic [ref=f45e801]: INR 1,426.79
+                                - text: INR1,426.79
+                          - generic [ref=f45e802]: Free with Audible trial
+                          - generic [ref=f45e807]: Available instantly
+                - listitem [ref=f45e810]:
+                  - generic [ref=f45e816]:
+                    - link [ref=f45e822] [cursor=pointer]:
+                      - /url: /Conquer-Elevator-Mechanic-Exam-Escalator/dp/B0DHK62LXT/ref=sr_1_9?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-9
+                      - img [ref=f45e824]
+                    - generic [ref=f45e827]:
+                      - generic [ref=f45e828]:
+                        - 'link "Conquer the Elevator Mechanic Exam: Your Path to a Career as an Elevator and Escalator Installer and Repairer" [ref=f45e829] [cursor=pointer]':
+                          - /url: /Conquer-Elevator-Mechanic-Exam-Escalator/dp/B0DHK62LXT/ref=sr_1_9?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-9
+                          - 'heading "Conquer the Elevator Mechanic Exam: Your Path to a Career as an Elevator and Escalator Installer and Repairer" [level=2] [ref=f45e830]'
+                        - generic [ref=f45e832]:
+                          - 'link "Part of: Skilled Trades Exams (175 books)" [ref=f45e833] [cursor=pointer]':
+                            - /url: /dp/B0D5WYK69V?binding=kindle_edition&searchxofy=true&ref_=dbs_s_aps_series_rwt_tkin&qid=1783160277&sr=8-9
+                          - text: "|"
+                          - text: by Philip Martin McCaulay, Independently Published, et al.
+                      - generic [ref=f45e835]:
+                        - text: "5.0"
+                        - button "5.0 out of 5 stars, rating details" [ref=f45e837] [cursor=pointer]:
+                          - generic [ref=f45e839]: 5.0 out of 5 stars
+                        - link "1 ratings" [ref=f45e843] [cursor=pointer]:
+                          - /url: /Conquer-Elevator-Mechanic-Exam-Escalator/dp/B0DHK62LXT/ref=sr_1_9?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-9#customerReviews
+                          - text: (1)
+                      - generic [ref=f45e846]:
+                        - generic [ref=f45e847]:
+                          - link "Audiobook" [ref=f45e849] [cursor=pointer]:
+                            - /url: /Conquer-Elevator-Mechanic-Exam-Escalator/dp/B0DHK62LXT/ref=sr_1_9?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-9
+                          - generic [ref=f45e851]:
+                            - generic [ref=f45e852]: Price, product page
+                            - link "INR 0.00 INR 1,426.79" [ref=f45e853] [cursor=pointer]:
+                              - /url: /Conquer-Elevator-Mechanic-Exam-Escalator/dp/B0DHK62LXT/ref=sr_1_9?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-9
+                              - generic [ref=f45e854]:
+                                - generic [ref=f45e855]: INR 0.00
+                                - generic [ref=f45e856]:
+                                  - text: INR
+                                  - generic [ref=f45e857]:
+                                    - text: "0"
+                                    - generic [ref=f45e858]: .
+                                  - text: "00"
+                              - generic [ref=f45e859]:
+                                - generic [ref=f45e860]: INR 1,426.79
+                                - text: INR1,426.79
+                          - generic [ref=f45e861]: Free with Audible trial
+                        - generic [ref=f45e867]: Available instantly
+                        - generic [ref=f45e870]:
+                          - separator [ref=f45e871]
+                          - link "Kindle" [ref=f45e873] [cursor=pointer]:
+                            - /url: /Conquer-Elevator-Mechanic-Exam-Escalator-ebook/dp/B0D7SKW8WQ/ref=sr_1_9?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-9
+                          - generic [ref=f45e875]:
+                            - generic [ref=f45e876]: Price, product page
+                            - link "INR 950.88" [ref=f45e877] [cursor=pointer]:
+                              - /url: /Conquer-Elevator-Mechanic-Exam-Escalator-ebook/dp/B0D7SKW8WQ/ref=sr_1_9?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-9
+                              - generic [ref=f45e878]:
+                                - generic [ref=f45e879]: INR 950.88
+                                - generic [ref=f45e880]:
+                                  - text: INR
+                                  - generic [ref=f45e881]:
+                                    - text: "950"
+                                    - generic [ref=f45e882]: .
+                                  - text: "88"
+                          - generic [ref=f45e887]: Available instantly
+                - listitem [ref=f45e890]:
+                  - generic [ref=f45e896]:
+                    - link [ref=f45e902] [cursor=pointer]:
+                      - /url: /Certified-Elevator-Technician-Questions-Answers/dp/1502397749/ref=sr_1_10?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-10
+                      - img [ref=f45e904]
+                    - generic [ref=f45e907]:
+                      - generic [ref=f45e908]:
+                        - link "Certified Elevator Technician Exam Review Questions & Answers 2014" [ref=f45e909] [cursor=pointer]:
+                          - /url: /Certified-Elevator-Technician-Questions-Answers/dp/1502397749/ref=sr_1_10?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-10
+                          - heading "Certified Elevator Technician Exam Review Questions & Answers 2014" [level=2] [ref=f45e910]
+                        - generic [ref=f45e912]:
+                          - text: by ExamREVIEW
+                          - text: "|"
+                          - text: Sep 25, 2014
+                      - generic [ref=f45e914]:
+                        - text: "1.0"
+                        - button "1.0 out of 5 stars, rating details" [ref=f45e916] [cursor=pointer]:
+                          - generic [ref=f45e918]: 1.0 out of 5 stars
+                        - link "1 ratings" [ref=f45e922] [cursor=pointer]:
+                          - /url: /Certified-Elevator-Technician-Questions-Answers/dp/1502397749/ref=sr_1_10?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-10#customerReviews
+                          - text: (1)
+                      - generic [ref=f45e925]:
+                        - link "Paperback" [ref=f45e928] [cursor=pointer]:
+                          - /url: /Certified-Elevator-Technician-Questions-Answers/dp/1502397749/ref=sr_1_10?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-10
+                        - generic "Out of Print--Limited Availability." [ref=f45e931]
+                        - link "See options" [ref=f45e938] [cursor=pointer]:
+                          - /url: /Certified-Elevator-Technician-Questions-Answers/dp/1502397749/ref=sr_1_10_so_ABIS_BOOK?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-10
+                - listitem [ref=f45e941]:
+                  - generic [ref=f45e949]:
+                    - link [ref=f45e955] [cursor=pointer]:
+                      - /url: /sspa/click?ie=UTF8&spc=MTo2ODEzOTA3NjUwODQzNjk5OjE3ODMxNjAyNzc6c3BfbXRmOjMwMTI5ODE1NTQwMDYwMjo6MDo6&url=%2FCERTIFIED-ELEVATOR-TECHNICIAN-WEAK-AREA-RECOVERY%2Fdp%2FB0H23VPXK8%2Fref%3Dsr_1_11_sspa%3Fdib%3DeyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA%26dib_tag%3Dse%26keywords%3Dcertified%2Belevator%2Btechnician%2Bexam%26qid%3D1783160277%26sr%3D8-11-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9tdGY%26psc%3D1
+                      - img [ref=f45e957]
+                    - generic [ref=f45e960]:
+                      - generic [ref=f45e961]:
+                        - button "View Sponsored information or leave ad feedback" [ref=f45e964] [cursor=pointer]:
+                          - generic [ref=f45e965]: Sponsored
+                        - 'link "Sponsored Ad - NAEC CERTIFIED ELEVATOR TECHNICIAN (CET) WEAK-AREA RECOVERY SYSTEM: A PRACTICE-FIRST EXAM-PREP MANUAL FOR INDEPENDENT STUDY" [ref=f45e967] [cursor=pointer]':
+                          - /url: /sspa/click?ie=UTF8&spc=MTo2ODEzOTA3NjUwODQzNjk5OjE3ODMxNjAyNzc6c3BfbXRmOjMwMTI5ODE1NTQwMDYwMjo6MDo6&url=%2FCERTIFIED-ELEVATOR-TECHNICIAN-WEAK-AREA-RECOVERY%2Fdp%2FB0H23VPXK8%2Fref%3Dsr_1_11_sspa%3Fdib%3DeyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA%26dib_tag%3Dse%26keywords%3Dcertified%2Belevator%2Btechnician%2Bexam%26qid%3D1783160277%26sr%3D8-11-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9tdGY%26psc%3D1
+                          - 'heading "Sponsored Ad - NAEC CERTIFIED ELEVATOR TECHNICIAN (CET) WEAK-AREA RECOVERY SYSTEM: A PRACTICE-FIRST EXAM-PREP MANUAL FOR INDEPENDENT STUDY" [level=2] [ref=f45e968]': "NAEC CERTIFIED ELEVATOR TECHNICIAN (CET) WEAK-AREA RECOVERY SYSTEM: A PRACTICE-FIRST EXAM-PREP MANUAL FOR INDEPENDENT STUDY"
+                        - generic [ref=f45e970]:
+                          - text: by Adams Hegseth
+                          - text: "|"
+                          - text: May 16, 2026
+                      - generic [ref=f45e973]:
+                        - generic [ref=f45e974]:
+                          - link "Paperback" [ref=f45e976] [cursor=pointer]:
+                            - /url: /sspa/click?ie=UTF8&spc=MTo2ODEzOTA3NjUwODQzNjk5OjE3ODMxNjAyNzc6c3BfbXRmOjMwMTI5ODE1NTQwMDYwMjo6MDo6&url=%2FCERTIFIED-ELEVATOR-TECHNICIAN-WEAK-AREA-RECOVERY%2Fdp%2FB0H23VPXK8%2Fref%3Dsr_1_11_sspa%3Fdib%3DeyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA%26dib_tag%3Dse%26keywords%3Dcertified%2Belevator%2Btechnician%2Bexam%26qid%3D1783160277%26sr%3D8-11-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9tdGY%26psc%3D1
+                          - generic [ref=f45e978]:
+                            - generic [ref=f45e979]: Price, product page
+                            - link "INR 5,710.03" [ref=f45e980] [cursor=pointer]:
+                              - /url: /sspa/click?ie=UTF8&spc=MTo2ODEzOTA3NjUwODQzNjk5OjE3ODMxNjAyNzc6c3BfbXRmOjMwMTI5ODE1NTQwMDYwMjo6MDo6&url=%2FCERTIFIED-ELEVATOR-TECHNICIAN-WEAK-AREA-RECOVERY%2Fdp%2FB0H23VPXK8%2Fref%3Dsr_1_11_sspa%3Fdib%3DeyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA%26dib_tag%3Dse%26keywords%3Dcertified%2Belevator%2Btechnician%2Bexam%26qid%3D1783160277%26sr%3D8-11-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9tdGY%26psc%3D1
+                              - generic [ref=f45e981]:
+                                - generic [ref=f45e982]: INR 5,710.03
+                                - generic [ref=f45e983]:
+                                  - text: INR
+                                  - generic [ref=f45e984]:
+                                    - text: 5,710
+                                    - generic [ref=f45e985]: .
+                                  - text: "03"
+                        - generic [ref=f45e986]:
+                          - generic [ref=f45e992]: INR 1,721.86 delivery Tue, Jul 14
+                          - generic [ref=f45e993]: Ships to India
+                        - button "Add to cart" [ref=f45e1008] [cursor=pointer]
+                - listitem [ref=f45e1011]:
+                  - generic [ref=f45e1019]:
+                    - link [ref=f45e1025] [cursor=pointer]:
+                      - /url: /sspa/click?ie=UTF8&spc=MTo2ODEzOTA3NjUwODQzNjk5OjE3ODMxNjAyNzc6c3BfbXRmOjMwMTMwMzY4OTc5NTUwMjo6MDo6&url=%2FElevator-Industry-Aptitude-Study-2026-2027%2Fdp%2FB0H35W7T2N%2Fref%3Dsr_1_12_sspa%3Fdib%3DeyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA%26dib_tag%3Dse%26keywords%3Dcertified%2Belevator%2Btechnician%2Bexam%26qid%3D1783160277%26sr%3D8-12-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9tdGY%26psc%3D1
+                      - img [ref=f45e1027]
+                    - generic [ref=f45e1030]:
+                      - generic [ref=f45e1031]:
+                        - button "View Sponsored information or leave ad feedback" [ref=f45e1034] [cursor=pointer]:
+                          - generic [ref=f45e1035]: Sponsored
+                        - 'link "Sponsored Ad - Elevator Industry Aptitude Test Study Guide 2026-2027: Practical Math, and Mechanical Reasoning for Skilled Trade Exam Success" [ref=f45e1037] [cursor=pointer]':
+                          - /url: /sspa/click?ie=UTF8&spc=MTo2ODEzOTA3NjUwODQzNjk5OjE3ODMxNjAyNzc6c3BfbXRmOjMwMTMwMzY4OTc5NTUwMjo6MDo6&url=%2FElevator-Industry-Aptitude-Study-2026-2027%2Fdp%2FB0H35W7T2N%2Fref%3Dsr_1_12_sspa%3Fdib%3DeyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA%26dib_tag%3Dse%26keywords%3Dcertified%2Belevator%2Btechnician%2Bexam%26qid%3D1783160277%26sr%3D8-12-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9tdGY%26psc%3D1
+                          - 'heading "Sponsored Ad - Elevator Industry Aptitude Test Study Guide 2026-2027: Practical Math, and Mechanical Reasoning for Skilled Trade Exam Success" [level=2] [ref=f45e1038]': "Elevator Industry Aptitude Test Study Guide 2026-2027: Practical Math, and Mechanical Reasoning for Skilled Trade Exam Success"
+                        - generic [ref=f45e1040]:
+                          - text: by Adrian J. Calloway
+                          - text: "|"
+                          - text: May 27, 2026
+                      - generic [ref=f45e1043]:
+                        - generic [ref=f45e1044]:
+                          - link "Paperback" [ref=f45e1046] [cursor=pointer]:
+                            - /url: /sspa/click?ie=UTF8&spc=MTo2ODEzOTA3NjUwODQzNjk5OjE3ODMxNjAyNzc6c3BfbXRmOjMwMTMwMzY4OTc5NTUwMjo6MDo6&url=%2FElevator-Industry-Aptitude-Study-2026-2027%2Fdp%2FB0H35W7T2N%2Fref%3Dsr_1_12_sspa%3Fdib%3DeyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA%26dib_tag%3Dse%26keywords%3Dcertified%2Belevator%2Btechnician%2Bexam%26qid%3D1783160277%26sr%3D8-12-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9tdGY%26psc%3D1
+                          - generic [ref=f45e1048]:
+                            - generic [ref=f45e1049]: Price, product page
+                            - link "INR 2,473.81" [ref=f45e1050] [cursor=pointer]:
+                              - /url: /sspa/click?ie=UTF8&spc=MTo2ODEzOTA3NjUwODQzNjk5OjE3ODMxNjAyNzc6c3BfbXRmOjMwMTMwMzY4OTc5NTUwMjo6MDo6&url=%2FElevator-Industry-Aptitude-Study-2026-2027%2Fdp%2FB0H35W7T2N%2Fref%3Dsr_1_12_sspa%3Fdib%3DeyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA%26dib_tag%3Dse%26keywords%3Dcertified%2Belevator%2Btechnician%2Bexam%26qid%3D1783160277%26sr%3D8-12-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9tdGY%26psc%3D1
+                              - generic [ref=f45e1051]:
+                                - generic [ref=f45e1052]: INR 2,473.81
+                                - generic [ref=f45e1053]:
+                                  - text: INR
+                                  - generic [ref=f45e1054]:
+                                    - text: 2,473
+                                    - generic [ref=f45e1055]: .
+                                  - text: "81"
+                        - generic [ref=f45e1056]:
+                          - generic [ref=f45e1062]: INR 1,147.91 delivery Tue, Jul 14
+                          - generic [ref=f45e1063]: Ships to India
+                        - button "Add to cart" [ref=f45e1078] [cursor=pointer]
+                - listitem [ref=f45e1081]:
+                  - generic [ref=f45e1087]:
+                    - link [ref=f45e1093] [cursor=pointer]:
+                      - /url: /Elevator-Industry-Aptitude-Study-Workbook/dp/B0DHQJG6S4/ref=sr_1_13?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-13
+                      - img [ref=f45e1095]
+                    - generic [ref=f45e1098]:
+                      - generic [ref=f45e1099]:
+                        - 'link "Elevator Industry Aptitude Test (EIAT) Study Guide and Workbook - Elevator Mechanic: Hundreds of Practice Questions to Help Boost your Score" [ref=f45e1100] [cursor=pointer]':
+                          - /url: /Elevator-Industry-Aptitude-Study-Workbook/dp/B0DHQJG6S4/ref=sr_1_13?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-13
+                          - 'heading "Elevator Industry Aptitude Test (EIAT) Study Guide and Workbook - Elevator Mechanic: Hundreds of Practice Questions to Help Boost your Score" [level=2] [ref=f45e1101]'
+                        - generic [ref=f45e1103]:
+                          - text: by Elliot Cesar
+                          - text: "|"
+                          - text: Sep 19, 2024
+                      - generic [ref=f45e1105]:
+                        - text: "1.0"
+                        - button "1.0 out of 5 stars, rating details" [ref=f45e1107] [cursor=pointer]:
+                          - generic [ref=f45e1109]: 1.0 out of 5 stars
+                        - link "1 ratings" [ref=f45e1113] [cursor=pointer]:
+                          - /url: /Elevator-Industry-Aptitude-Study-Workbook/dp/B0DHQJG6S4/ref=sr_1_13?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-13#customerReviews
+                          - text: (1)
+                      - generic [ref=f45e1116]:
+                        - generic [ref=f45e1117]:
+                          - link "Paperback" [ref=f45e1119] [cursor=pointer]:
+                            - /url: /Elevator-Industry-Aptitude-Study-Workbook/dp/B0DHQJG6S4/ref=sr_1_13?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-13
+                          - generic [ref=f45e1121]:
+                            - generic [ref=f45e1122]: Price, product page
+                            - link "INR 760.51" [ref=f45e1123] [cursor=pointer]:
+                              - /url: /Elevator-Industry-Aptitude-Study-Workbook/dp/B0DHQJG6S4/ref=sr_1_13?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-13
+                              - generic [ref=f45e1124]:
+                                - generic [ref=f45e1125]: INR 760.51
+                                - generic [ref=f45e1126]:
+                                  - text: INR
+                                  - generic [ref=f45e1127]:
+                                    - text: "760"
+                                    - generic [ref=f45e1128]: .
+                                  - text: "51"
+                        - generic [ref=f45e1129]:
+                          - generic [ref=f45e1135]: INR 948.97 delivery Tue, Jul 14
+                          - generic [ref=f45e1136]: Ships to India
+                        - button "Add to cart" [ref=f45e1151] [cursor=pointer]
+                        - generic [ref=f45e1154]:
+                          - separator [ref=f45e1155]
+                          - link "Kindle" [ref=f45e1157] [cursor=pointer]:
+                            - /url: /Elevator-Industry-Aptitude-Study-Workbook-ebook/dp/B0DH69629G/ref=sr_1_13?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-13
+                          - generic [ref=f45e1159]:
+                            - generic [ref=f45e1160]: Price, product page
+                            - link "INR 0.00" [ref=f45e1161] [cursor=pointer]:
+                              - /url: /Elevator-Industry-Aptitude-Study-Workbook-ebook/dp/B0DH69629G/ref=sr_1_13?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-13
+                              - generic [ref=f45e1162]:
+                                - generic [ref=f45e1163]: INR 0.00
+                                - generic [ref=f45e1164]:
+                                  - text: INR
+                                  - generic [ref=f45e1165]:
+                                    - text: "0"
+                                    - generic [ref=f45e1166]: .
+                                  - text: "00"
+                            - img "Kindle Unlimited" [ref=f45e1168]
+                          - generic [ref=f45e1169]:
+                            - text: Free with Kindle Unlimited membership
+                            - link "Join Now" [ref=f45e1170] [cursor=pointer]:
+                              - /url: /kindle-dbs/ku2?passThroughAsin=B0DH69629G&ref_=mbs_ku_lp
+                          - generic [ref=f45e1175]: Available instantly
+                          - generic [ref=f45e1176]: Or INR 379.78 to buy
+                - listitem [ref=f45e1179]:
+                  - generic [ref=f45e1185]:
+                    - link [ref=f45e1191] [cursor=pointer]:
+                      - /url: /EIAT-Study-Guide-2026-2027-Apprenticeship/dp/B0H67Z4GRR/ref=sr_1_14?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-14
+                      - img [ref=f45e1193]
+                    - generic [ref=f45e1196]:
+                      - generic [ref=f45e1197]:
+                        - 'link "EIAT Study Guide 2026–2027: Elevator Industry Aptitude Test Prep with 900+ Practice Questions, 10 Full-Length Exams, Math, Mechanical & Tool Review ... Apprenticeship (The Barrios EIAT Method)" [ref=f45e1198] [cursor=pointer]':
+                          - /url: /EIAT-Study-Guide-2026-2027-Apprenticeship/dp/B0H67Z4GRR/ref=sr_1_14?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-14
+                          - 'heading "EIAT Study Guide 2026–2027: Elevator Industry Aptitude Test Prep with 900+ Practice Questions, 10 Full-Length Exams, Math, Mechanical & Tool Review ... Apprenticeship (The Barrios EIAT Method)" [level=2] [ref=f45e1199]'
+                        - generic [ref=f45e1201]:
+                          - 'link "Book 1 of 1: The Barrios EIAT Method" [ref=f45e1202] [cursor=pointer]':
+                            - /url: /dp/B0H67XPZ9S?binding=paperback&searchxofy=true&ref_=dbs_s_aps_series_rwt_tpbk&qid=1783160277&sr=8-14
+                          - text: "|"
+                          - text: by
+                          - link "Clarence B. Barrios" [ref=f45e1203] [cursor=pointer]:
+                            - /url: /Clarence-B-Barrios/e/B0GNMKSKYB?ref=sr_ntt_srch_lnk_14&qid=1783160277&sr=8-14
+                          - text: "|"
+                          - text: Jun 21, 2026
+                      - generic [ref=f45e1205]:
+                        - text: "5.0"
+                        - button "5.0 out of 5 stars, rating details" [ref=f45e1207] [cursor=pointer]:
+                          - generic [ref=f45e1209]: 5.0 out of 5 stars
+                        - link "8 ratings" [ref=f45e1213] [cursor=pointer]:
+                          - /url: /EIAT-Study-Guide-2026-2027-Apprenticeship/dp/B0H67Z4GRR/ref=sr_1_14?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-14#customerReviews
+                          - text: (8)
+                      - generic [ref=f45e1216]:
+                        - generic [ref=f45e1217]:
+                          - link "Paperback" [ref=f45e1219] [cursor=pointer]:
+                            - /url: /EIAT-Study-Guide-2026-2027-Apprenticeship/dp/B0H67Z4GRR/ref=sr_1_14?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-14
+                          - generic [ref=f45e1221]:
+                            - generic [ref=f45e1222]: Price, product page
+                            - link "INR 2,816.46" [ref=f45e1223] [cursor=pointer]:
+                              - /url: /EIAT-Study-Guide-2026-2027-Apprenticeship/dp/B0H67Z4GRR/ref=sr_1_14?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-14
+                              - generic [ref=f45e1224]:
+                                - generic [ref=f45e1225]: INR 2,816.46
+                                - generic [ref=f45e1226]:
+                                  - text: INR
+                                  - generic [ref=f45e1227]:
+                                    - text: 2,816
+                                    - generic [ref=f45e1228]: .
+                                  - text: "46"
+                        - generic [ref=f45e1229]:
+                          - generic [ref=f45e1235]: INR 1,240.23 delivery Tue, Jul 14
+                          - generic [ref=f45e1236]: Ships to India
+                        - button "Add to cart" [ref=f45e1251] [cursor=pointer]
+                        - generic [ref=f45e1254]:
+                          - separator [ref=f45e1255]
+                          - link "Kindle" [ref=f45e1257] [cursor=pointer]:
+                            - /url: /EIAT-Study-Guide-2026-2027-Full-Length-ebook/dp/B0H67SYYLR/ref=sr_1_14?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-14
+                          - generic [ref=f45e1259]:
+                            - generic [ref=f45e1260]: Price, product page
+                            - link "INR 0.00" [ref=f45e1261] [cursor=pointer]:
+                              - /url: /EIAT-Study-Guide-2026-2027-Full-Length-ebook/dp/B0H67SYYLR/ref=sr_1_14?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-14
+                              - generic [ref=f45e1262]:
+                                - generic [ref=f45e1263]: INR 0.00
+                                - generic [ref=f45e1264]:
+                                  - text: INR
+                                  - generic [ref=f45e1265]:
+                                    - text: "0"
+                                    - generic [ref=f45e1266]: .
+                                  - text: "00"
+                            - img "Kindle Unlimited" [ref=f45e1268]
+                          - generic [ref=f45e1269]:
+                            - text: Free with Kindle Unlimited membership
+                            - link "Join Now" [ref=f45e1270] [cursor=pointer]:
+                              - /url: /kindle-dbs/ku2?passThroughAsin=B0H67SYYLR&ref_=mbs_ku_lp
+                          - generic [ref=f45e1275]: Available instantly
+                          - generic [ref=f45e1276]: Or INR 950.88 to buy
+                - listitem [ref=f45e1279]:
+                  - generic [ref=f45e1285]:
+                    - link [ref=f45e1291] [cursor=pointer]:
+                      - /url: /Elevator-Industry-Aptitude-Study-2026-2027/dp/B0H35W7T2N/ref=sr_1_15?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-15
+                      - img [ref=f45e1293]
+                    - generic [ref=f45e1296]:
+                      - generic [ref=f45e1297]:
+                        - 'link "Elevator Industry Aptitude Test Study Guide 2026-2027: Practical Math, and Mechanical Reasoning for Skilled Trade Exam Success" [ref=f45e1298] [cursor=pointer]':
+                          - /url: /Elevator-Industry-Aptitude-Study-2026-2027/dp/B0H35W7T2N/ref=sr_1_15?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-15
+                          - 'heading "Elevator Industry Aptitude Test Study Guide 2026-2027: Practical Math, and Mechanical Reasoning for Skilled Trade Exam Success" [level=2] [ref=f45e1299]'
+                        - generic [ref=f45e1301]:
+                          - text: by Adrian J. Calloway
+                          - text: "|"
+                          - text: May 27, 2026
+                      - generic [ref=f45e1304]:
+                        - generic [ref=f45e1305]:
+                          - link "Paperback" [ref=f45e1307] [cursor=pointer]:
+                            - /url: /Elevator-Industry-Aptitude-Study-2026-2027/dp/B0H35W7T2N/ref=sr_1_15?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-15
+                          - generic [ref=f45e1309]:
+                            - generic [ref=f45e1310]: Price, product page
+                            - link "INR 2,473.81" [ref=f45e1311] [cursor=pointer]:
+                              - /url: /Elevator-Industry-Aptitude-Study-2026-2027/dp/B0H35W7T2N/ref=sr_1_15?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-15
+                              - generic [ref=f45e1312]:
+                                - generic [ref=f45e1313]: INR 2,473.81
+                                - generic [ref=f45e1314]:
+                                  - text: INR
+                                  - generic [ref=f45e1315]:
+                                    - text: 2,473
+                                    - generic [ref=f45e1316]: .
+                                  - text: "81"
+                        - generic [ref=f45e1317]:
+                          - generic [ref=f45e1323]: INR 1,147.91 delivery Tue, Jul 14
+                          - generic [ref=f45e1324]: Ships to India
+                        - button "Add to cart" [ref=f45e1339] [cursor=pointer]
+                - listitem [ref=f45e1342]:
+                  - generic [ref=f45e1348]:
+                    - link [ref=f45e1354] [cursor=pointer]:
+                      - /url: /ELEVATOR-INDUSTRY-APTITUDE-STUDY-2026-2027/dp/B0H1H1K96C/ref=sr_1_16?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-16
+                      - img [ref=f45e1356]
+                    - generic [ref=f45e1359]:
+                      - generic [ref=f45e1360]:
+                        - 'link "ELEVATOR INDUSTRY APTITUDE TEST STUDY GUIDE 2026–2027: 1,000 Practice Questions, Mechanical Aptitude Training, Reading and Math Review, Tool ... Strategies for Apprenticeship Exam Success" [ref=f45e1361] [cursor=pointer]':
+                          - /url: /ELEVATOR-INDUSTRY-APTITUDE-STUDY-2026-2027/dp/B0H1H1K96C/ref=sr_1_16?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-16
+                          - 'heading "ELEVATOR INDUSTRY APTITUDE TEST STUDY GUIDE 2026–2027: 1,000 Practice Questions, Mechanical Aptitude Training, Reading and Math Review, Tool ... Strategies for Apprenticeship Exam Success" [level=2] [ref=f45e1362]'
+                        - generic [ref=f45e1364]:
+                          - text: by
+                          - link "R.Morgan Clark" [ref=f45e1365] [cursor=pointer]:
+                            - /url: /R-Morgan-Clark/e/B0GV6F51B4?ref=sr_ntt_srch_lnk_16&qid=1783160277&sr=8-16
+                          - text: and Empire Licensing Press
+                          - text: "|"
+                          - text: May 11, 2026
+                      - generic [ref=f45e1368]:
+                        - generic [ref=f45e1369]:
+                          - link "Paperback" [ref=f45e1371] [cursor=pointer]:
+                            - /url: /ELEVATOR-INDUSTRY-APTITUDE-STUDY-2026-2027/dp/B0H1H1K96C/ref=sr_1_16?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-16
+                          - generic [ref=f45e1373]:
+                            - generic [ref=f45e1374]: Price, product page
+                            - link "INR 2,854.54" [ref=f45e1375] [cursor=pointer]:
+                              - /url: /ELEVATOR-INDUSTRY-APTITUDE-STUDY-2026-2027/dp/B0H1H1K96C/ref=sr_1_16?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-16
+                              - generic [ref=f45e1376]:
+                                - generic [ref=f45e1377]: INR 2,854.54
+                                - generic [ref=f45e1378]:
+                                  - text: INR
+                                  - generic [ref=f45e1379]:
+                                    - text: 2,854
+                                    - generic [ref=f45e1380]: .
+                                  - text: "54"
+                        - generic [ref=f45e1381]:
+                          - generic [ref=f45e1387]: INR 1,375.39 delivery Tue, Jul 14
+                          - generic [ref=f45e1388]: Ships to India
+                        - button "Add to cart" [ref=f45e1403] [cursor=pointer]
+                - listitem [ref=f45e1406]:
+                  - generic [ref=f45e1412]:
+                    - link [ref=f45e1418] [cursor=pointer]:
+                      - /url: /Florida-Certificate-Competency-Questions-Self-Practice/dp/1727634608/ref=sr_1_17?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-17
+                      - img [ref=f45e1420]
+                    - generic [ref=f45e1423]:
+                      - generic [ref=f45e1424]:
+                        - 'link "Florida Certificate of Competency - Elevator Exam Review Questions & Answers: Self-Practice Exercises focusing on the technical knowledge of the trade" [ref=f45e1425] [cursor=pointer]':
+                          - /url: /Florida-Certificate-Competency-Questions-Self-Practice/dp/1727634608/ref=sr_1_17?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-17
+                          - 'heading "Florida Certificate of Competency - Elevator Exam Review Questions & Answers: Self-Practice Exercises focusing on the technical knowledge of the trade" [level=2] [ref=f45e1426]'
+                        - generic [ref=f45e1428]:
+                          - text: by
+                          - link "ExamREVIEW" [ref=f45e1429] [cursor=pointer]:
+                            - /url: /ExamREVIEW/e/B0DR7F67VF?ref=sr_ntt_srch_lnk_17&qid=1783160277&sr=8-17
+                          - text: "|"
+                          - text: Sep 29, 2018
+                      - generic [ref=f45e1431]:
+                        - text: "4.5"
+                        - button "4.5 out of 5 stars, rating details" [ref=f45e1433] [cursor=pointer]:
+                          - generic [ref=f45e1435]: 4.5 out of 5 stars
+                        - link "2 ratings" [ref=f45e1439] [cursor=pointer]:
+                          - /url: /Florida-Certificate-Competency-Questions-Self-Practice/dp/1727634608/ref=sr_1_17?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-17#customerReviews
+                          - text: (2)
+                      - generic [ref=f45e1442]:
+                        - generic [ref=f45e1443]:
+                          - link "Paperback" [ref=f45e1445] [cursor=pointer]:
+                            - /url: /Florida-Certificate-Competency-Questions-Self-Practice/dp/1727634608/ref=sr_1_17?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-17
+                          - generic [ref=f45e1447]:
+                            - generic [ref=f45e1448]: Price, product page
+                            - link "INR 3,454.19" [ref=f45e1449] [cursor=pointer]:
+                              - /url: /Florida-Certificate-Competency-Questions-Self-Practice/dp/1727634608/ref=sr_1_17?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-17
+                              - generic [ref=f45e1450]:
+                                - generic [ref=f45e1451]: INR 3,454.19
+                                - generic [ref=f45e1452]:
+                                  - text: INR
+                                  - generic [ref=f45e1453]:
+                                    - text: 3,454
+                                    - generic [ref=f45e1454]: .
+                                  - text: "19"
+                        - generic [ref=f45e1455]:
+                          - generic [ref=f45e1461]: INR 1,102.22 delivery Tue, Jul 14
+                          - generic [ref=f45e1462]: Ships to India
+                        - button "Add to cart" [ref=f45e1477] [cursor=pointer]
+                - listitem [ref=f45e1480]:
+                  - generic [ref=f45e1486]:
+                    - link [ref=f45e1492] [cursor=pointer]:
+                      - /url: /Elevator-Apprentice-Career-Examination-Passbooks/dp/1799340619/ref=sr_1_18?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-18
+                      - img [ref=f45e1494]
+                    - generic [ref=f45e1497]:
+                      - generic [ref=f45e1498]:
+                        - link "Elevator Apprentice (Career Examination)" [ref=f45e1499] [cursor=pointer]:
+                          - /url: /Elevator-Apprentice-Career-Examination-Passbooks/dp/1799340619/ref=sr_1_18?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-18
+                          - heading "Elevator Apprentice (Career Examination)" [level=2] [ref=f45e1500]
+                        - generic [ref=f45e1502]:
+                          - text: by Passbooks
+                          - text: "|"
+                          - text: May 1, 2024
+                      - generic [ref=f45e1505]:
+                        - generic [ref=f45e1506]:
+                          - link "Paperback" [ref=f45e1508] [cursor=pointer]:
+                            - /url: /Elevator-Apprentice-Career-Examination-Passbooks/dp/1799340619/ref=sr_1_18?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-18
+                          - generic [ref=f45e1510]:
+                            - generic [ref=f45e1511]: Price, product page
+                            - link "INR 3,802.56" [ref=f45e1512] [cursor=pointer]:
+                              - /url: /Elevator-Apprentice-Career-Examination-Passbooks/dp/1799340619/ref=sr_1_18?dib=eyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA&dib_tag=se&keywords=certified+elevator+technician+exam&qid=1783160277&sr=8-18
+                              - generic [ref=f45e1513]:
+                                - generic [ref=f45e1514]: INR 3,802.56
+                                - generic [ref=f45e1515]:
+                                  - text: INR
+                                  - generic [ref=f45e1516]:
+                                    - text: 3,802
+                                    - generic [ref=f45e1517]: .
+                                  - text: "56"
+                        - generic [ref=f45e1518]:
+                          - generic [ref=f45e1524]: INR 1,067 delivery Tue, Jul 14
+                          - generic [ref=f45e1525]: Ships to India
+                          - generic "Only 1 left in stock (more on the way)." [ref=f45e1527]
+                        - button "Add to cart" [ref=f45e1542] [cursor=pointer]
+                - listitem [ref=f45e1545]:
+                  - generic [ref=f45e1553]:
+                    - link [ref=f45e1559] [cursor=pointer]:
+                      - /url: /sspa/click?ie=UTF8&spc=MTo2ODEzOTA3NjUwODQzNjk5OjE3ODMxNjAyNzc6c3BfYnRmOjMwMTAzNjQyMTkxMDcwMjo6MDo6&url=%2FExam-Study-Guide-Certification-Refrigeration%2Fdp%2FB0FXG5YM2W%2Fref%3Dsr_1_19_sspa%3Fdib%3DeyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA%26dib_tag%3Dse%26keywords%3Dcertified%2Belevator%2Btechnician%2Bexam%26qid%3D1783160277%26sr%3D8-19-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9idGY%26psc%3D1
+                      - img [ref=f45e1561]
+                    - generic [ref=f45e1564]:
+                      - generic [ref=f45e1565]:
+                        - button "View Sponsored information or leave ad feedback" [ref=f45e1568] [cursor=pointer]:
+                          - generic [ref=f45e1569]: Sponsored
+                        - 'link "Sponsored Ad - EPA 608 Exam Study Guide: Complete EPA 608 Certification Study Guide for HVAC Technicians – Core, Type I, II & III Exam Prep with Refrigeration Principles, Safety Procedures, and 2 Full-Length Tests" [ref=f45e1571] [cursor=pointer]':
+                          - /url: /sspa/click?ie=UTF8&spc=MTo2ODEzOTA3NjUwODQzNjk5OjE3ODMxNjAyNzc6c3BfYnRmOjMwMTAzNjQyMTkxMDcwMjo6MDo6&url=%2FExam-Study-Guide-Certification-Refrigeration%2Fdp%2FB0FXG5YM2W%2Fref%3Dsr_1_19_sspa%3Fdib%3DeyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA%26dib_tag%3Dse%26keywords%3Dcertified%2Belevator%2Btechnician%2Bexam%26qid%3D1783160277%26sr%3D8-19-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9idGY%26psc%3D1
+                          - 'heading "Sponsored Ad - EPA 608 Exam Study Guide: Complete EPA 608 Certification Study Guide for HVAC Technicians – Core, Type I, II & III Exam Prep with Refrigeration Principles, Safety Procedures, and 2 Full-Length Tests" [level=2] [ref=f45e1572]': "EPA 608 Exam Study Guide: Complete EPA 608 Certification Study Guide for HVAC Technicians – Core, Type I, II & III Exam Prep with Refrigeration Principles, Safety Procedures, and 2 Full-Length Tests"
+                        - generic [ref=f45e1574]:
+                          - text: by EWAN C. REDFORD
+                          - text: "|"
+                          - text: Oct 22, 2025
+                      - generic [ref=f45e1575]:
+                        - generic [ref=f45e1577]:
+                          - generic [ref=f45e1578]:
+                            - link "Paperback" [ref=f45e1580] [cursor=pointer]:
+                              - /url: /sspa/click?ie=UTF8&spc=MTo2ODEzOTA3NjUwODQzNjk5OjE3ODMxNjAyNzc6c3BfYnRmOjMwMTAzNjQyMTkxMDcwMjo6MDo6&url=%2FExam-Study-Guide-Certification-Refrigeration%2Fdp%2FB0FXG5YM2W%2Fref%3Dsr_1_19_sspa%3Fdib%3DeyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA%26dib_tag%3Dse%26keywords%3Dcertified%2Belevator%2Btechnician%2Bexam%26qid%3D1783160277%26sr%3D8-19-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9idGY%26psc%3D1
+                            - generic [ref=f45e1582]:
+                              - generic [ref=f45e1583]: Price, product page
+                              - link "INR 2,852.63" [ref=f45e1584] [cursor=pointer]:
+                                - /url: /sspa/click?ie=UTF8&spc=MTo2ODEzOTA3NjUwODQzNjk5OjE3ODMxNjAyNzc6c3BfYnRmOjMwMTAzNjQyMTkxMDcwMjo6MDo6&url=%2FExam-Study-Guide-Certification-Refrigeration%2Fdp%2FB0FXG5YM2W%2Fref%3Dsr_1_19_sspa%3Fdib%3DeyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA%26dib_tag%3Dse%26keywords%3Dcertified%2Belevator%2Btechnician%2Bexam%26qid%3D1783160277%26sr%3D8-19-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9idGY%26psc%3D1
+                                - generic [ref=f45e1585]:
+                                  - generic [ref=f45e1586]: INR 2,852.63
+                                  - generic [ref=f45e1587]:
+                                    - text: INR
+                                    - generic [ref=f45e1588]:
+                                      - text: 2,852
+                                      - generic [ref=f45e1589]: .
+                                    - text: "63"
+                          - generic [ref=f45e1590]:
+                            - generic [ref=f45e1596]: INR 1,377.30 delivery Tue, Jul 14
+                            - generic [ref=f45e1597]: Ships to India
+                          - button "Add to cart" [ref=f45e1612] [cursor=pointer]
+                        - generic [ref=f45e1615]: Your all-in-one guide to passing the EPA 608 exam with confidence, clarity, and real-world understanding
+                - listitem [ref=f45e1616]:
+                  - generic [ref=f45e1624]:
+                    - link [ref=f45e1630] [cursor=pointer]:
+                      - /url: /sspa/click?ie=UTF8&spc=MTo2ODEzOTA3NjUwODQzNjk5OjE3ODMxNjAyNzc6c3BfYnRmOjMwMDQzNzE2NzcwMzMwMjo6MDo6&url=%2FRadio-Technician-Class-License-Study%2Fdp%2F1963142055%2Fref%3Dsr_1_20_sspa%3Fdib%3DeyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA%26dib_tag%3Dse%26keywords%3Dcertified%2Belevator%2Btechnician%2Bexam%26qid%3D1783160277%26sr%3D8-20-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9idGY%26psc%3D1
+                      - img [ref=f45e1632]
+                    - generic [ref=f45e1635]:
+                      - generic [ref=f45e1636]:
+                        - button "View Sponsored information or leave ad feedback" [ref=f45e1639] [cursor=pointer]:
+                          - generic [ref=f45e1640]: Sponsored
+                        - 'link "Sponsored Ad - Ham Radio Technician Class License Study Guide: From Beginner to Licensed! Master the Fundamentals of Amateur Radio, Ace the FCC Exam and Get on the ... Confidence (Ham Radio License Study Guides)" [ref=f45e1642] [cursor=pointer]':
+                          - /url: /sspa/click?ie=UTF8&spc=MTo2ODEzOTA3NjUwODQzNjk5OjE3ODMxNjAyNzc6c3BfYnRmOjMwMDQzNzE2NzcwMzMwMjo6MDo6&url=%2FRadio-Technician-Class-License-Study%2Fdp%2F1963142055%2Fref%3Dsr_1_20_sspa%3Fdib%3DeyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA%26dib_tag%3Dse%26keywords%3Dcertified%2Belevator%2Btechnician%2Bexam%26qid%3D1783160277%26sr%3D8-20-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9idGY%26psc%3D1
+                          - 'heading "Sponsored Ad - Ham Radio Technician Class License Study Guide: From Beginner to Licensed! Master the Fundamentals of Amateur Radio, Ace the FCC Exam and Get on the ... Confidence (Ham Radio License Study Guides)" [level=2] [ref=f45e1643]': "Ham Radio Technician Class License Study Guide: From Beginner to Licensed! Master the Fundamentals of Amateur Radio, Ace the FCC Exam and Get on the ... Confidence (Ham Radio License Study Guides)"
+                        - generic [ref=f45e1645]:
+                          - 'link "Book 1 of 2: Ham Radio License Study Guides" [ref=f45e1646] [cursor=pointer]':
+                            - /url: /dp/B0DVZY7XL7?binding=paperback&searchxofy=true&ref_=dbs_s_aps_series_rwt_tpbk&qid=1783160277&sr=8-20
+                          - text: "|"
+                          - text: by
+                          - link "Morse Code Publishing" [ref=f45e1647] [cursor=pointer]:
+                            - /url: /Morse-Code-Publishing/e/B0CVJ2MW63?ref=sr_ntt_srch_lnk_20&qid=1783160277&sr=8-20
+                          - text: "|"
+                          - text: Sep 15, 2024
+                      - generic [ref=f45e1649]:
+                        - text: "4.8"
+                        - button "4.8 out of 5 stars, rating details" [ref=f45e1651] [cursor=pointer]:
+                          - generic [ref=f45e1653]: 4.8 out of 5 stars
+                        - link "405 ratings" [ref=f45e1657] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MTo2ODEzOTA3NjUwODQzNjk5OjE3ODMxNjAyNzc6c3BfYnRmOjMwMDQzNzE2NzcwMzMwMjo6MDo6&url=%2FRadio-Technician-Class-License-Study%2Fdp%2F1963142055%2Fref%3Dsr_1_20_sspa%3Fdib%3DeyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA%26dib_tag%3Dse%26keywords%3Dcertified%2Belevator%2Btechnician%2Bexam%26qid%3D1783160277%26sr%3D8-20-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9idGY%26psc%3D1#customerReviews
+                          - text: (405)
+                      - generic [ref=f45e1660]:
+                        - generic [ref=f45e1661]:
+                          - link "Paperback" [ref=f45e1663] [cursor=pointer]:
+                            - /url: /sspa/click?ie=UTF8&spc=MTo2ODEzOTA3NjUwODQzNjk5OjE3ODMxNjAyNzc6c3BfYnRmOjMwMDQzNzE2NzcwMzMwMjo6MDo6&url=%2FRadio-Technician-Class-License-Study%2Fdp%2F1963142055%2Fref%3Dsr_1_20_sspa%3Fdib%3DeyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA%26dib_tag%3Dse%26keywords%3Dcertified%2Belevator%2Btechnician%2Bexam%26qid%3D1783160277%26sr%3D8-20-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9idGY%26psc%3D1
+                          - generic [ref=f45e1665]:
+                            - generic [ref=f45e1666]: Price, product page
+                            - link "INR 1,902.71" [ref=f45e1667] [cursor=pointer]:
+                              - /url: /sspa/click?ie=UTF8&spc=MTo2ODEzOTA3NjUwODQzNjk5OjE3ODMxNjAyNzc6c3BfYnRmOjMwMDQzNzE2NzcwMzMwMjo6MDo6&url=%2FRadio-Technician-Class-License-Study%2Fdp%2F1963142055%2Fref%3Dsr_1_20_sspa%3Fdib%3DeyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA%26dib_tag%3Dse%26keywords%3Dcertified%2Belevator%2Btechnician%2Bexam%26qid%3D1783160277%26sr%3D8-20-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9idGY%26psc%3D1
+                              - generic [ref=f45e1668]:
+                                - generic [ref=f45e1669]: INR 1,902.71
+                                - generic [ref=f45e1670]:
+                                  - text: INR
+                                  - generic [ref=f45e1671]:
+                                    - text: 1,902
+                                    - generic [ref=f45e1672]: .
+                                  - text: "71"
+                        - generic [ref=f45e1673]:
+                          - generic [ref=f45e1679]: INR 1,176.46 delivery Tue, Jul 14
+                          - generic [ref=f45e1680]: Ships to India
+                        - button "Add to cart" [ref=f45e1695] [cursor=pointer]
+                - listitem [ref=f45e1698]:
+                  - generic [ref=f45e1706]:
+                    - link [ref=f45e1712] [cursor=pointer]:
+                      - /url: /sspa/click?ie=UTF8&spc=MTo2ODEzOTA3NjUwODQzNjk5OjE3ODMxNjAyNzc6c3BfYnRmOjMwMTMxNjYwMTQ5NjgwMjo6MDo6&url=%2FElevator-Inspection-Checklist-Maintenance-Technicians%2Fdp%2FB0GMZH11TN%2Fref%3Dsr_1_21_sspa%3Fdib%3DeyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA%26dib_tag%3Dse%26keywords%3Dcertified%2Belevator%2Btechnician%2Bexam%26qid%3D1783160277%26sr%3D8-21-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9idGY%26psc%3D1
+                      - img [ref=f45e1714]
+                    - generic [ref=f45e1717]:
+                      - generic [ref=f45e1718]:
+                        - button "View Sponsored information or leave ad feedback" [ref=f45e1721] [cursor=pointer]:
+                          - generic [ref=f45e1722]: Sponsored
+                        - 'link "Sponsored Ad - Elevator Inspection Checklist: Maintenance & Safety Audit Log Book for Building Inspectors, Technicians, and Facility Managers." [ref=f45e1724] [cursor=pointer]':
+                          - /url: /sspa/click?ie=UTF8&spc=MTo2ODEzOTA3NjUwODQzNjk5OjE3ODMxNjAyNzc6c3BfYnRmOjMwMTMxNjYwMTQ5NjgwMjo6MDo6&url=%2FElevator-Inspection-Checklist-Maintenance-Technicians%2Fdp%2FB0GMZH11TN%2Fref%3Dsr_1_21_sspa%3Fdib%3DeyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA%26dib_tag%3Dse%26keywords%3Dcertified%2Belevator%2Btechnician%2Bexam%26qid%3D1783160277%26sr%3D8-21-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9idGY%26psc%3D1
+                          - 'heading "Sponsored Ad - Elevator Inspection Checklist: Maintenance & Safety Audit Log Book for Building Inspectors, Technicians, and Facility Managers." [level=2] [ref=f45e1725]': "Elevator Inspection Checklist: Maintenance & Safety Audit Log Book for Building Inspectors, Technicians, and Facility Managers."
+                        - generic [ref=f45e1727]:
+                          - text: by
+                          - link "Ayla Doup" [ref=f45e1728] [cursor=pointer]:
+                            - /url: /Ayla-Doup/e/B0GKM9NVBS?ref=sr_ntt_srch_lnk_21&qid=1783160277&sr=8-21
+                          - text: "|"
+                          - text: Feb 7, 2026
+                      - generic [ref=f45e1731]:
+                        - generic [ref=f45e1732]:
+                          - link "Paperback" [ref=f45e1734] [cursor=pointer]:
+                            - /url: /sspa/click?ie=UTF8&spc=MTo2ODEzOTA3NjUwODQzNjk5OjE3ODMxNjAyNzc6c3BfYnRmOjMwMTMxNjYwMTQ5NjgwMjo6MDo6&url=%2FElevator-Inspection-Checklist-Maintenance-Technicians%2Fdp%2FB0GMZH11TN%2Fref%3Dsr_1_21_sspa%3Fdib%3DeyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA%26dib_tag%3Dse%26keywords%3Dcertified%2Belevator%2Btechnician%2Bexam%26qid%3D1783160277%26sr%3D8-21-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9idGY%26psc%3D1
+                          - generic [ref=f45e1736]:
+                            - generic [ref=f45e1737]: Price, product page
+                            - link "INR 950.88" [ref=f45e1738] [cursor=pointer]:
+                              - /url: /sspa/click?ie=UTF8&spc=MTo2ODEzOTA3NjUwODQzNjk5OjE3ODMxNjAyNzc6c3BfYnRmOjMwMTMxNjYwMTQ5NjgwMjo6MDo6&url=%2FElevator-Inspection-Checklist-Maintenance-Technicians%2Fdp%2FB0GMZH11TN%2Fref%3Dsr_1_21_sspa%3Fdib%3DeyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA%26dib_tag%3Dse%26keywords%3Dcertified%2Belevator%2Btechnician%2Bexam%26qid%3D1783160277%26sr%3D8-21-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9idGY%26psc%3D1
+                              - generic [ref=f45e1739]:
+                                - generic [ref=f45e1740]: INR 950.88
+                                - generic [ref=f45e1741]:
+                                  - text: INR
+                                  - generic [ref=f45e1742]:
+                                    - text: "950"
+                                    - generic [ref=f45e1743]: .
+                                  - text: "88"
+                        - generic [ref=f45e1744]:
+                          - generic [ref=f45e1750]: INR 1,009.89 delivery Tue, Jul 14
+                          - generic [ref=f45e1751]: Ships to India
+                        - button "Add to cart" [ref=f45e1766] [cursor=pointer]
+                - listitem [ref=f45e1769]:
+                  - generic [ref=f45e1777]:
+                    - link [ref=f45e1783] [cursor=pointer]:
+                      - /url: /sspa/click?ie=UTF8&spc=MTo2ODEzOTA3NjUwODQzNjk5OjE3ODMxNjAyNzc6c3BfYnRmOjMwMDgyNDAwMjA3NTgwMjo6MDo6&url=%2FYOUR-AMATEUR-RADIO-TECHNICIAN-CLASS-ebook%2Fdp%2FB0FC4DJS1T%2Fref%3Dsr_1_22_sspa%3Fdib%3DeyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA%26dib_tag%3Dse%26keywords%3Dcertified%2Belevator%2Btechnician%2Bexam%26qid%3D1783160277%26sr%3D8-22-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9idGY%26psc%3D1
+                      - img [ref=f45e1785]
+                    - generic [ref=f45e1788]:
+                      - generic [ref=f45e1789]:
+                        - button "View Sponsored information or leave ad feedback" [ref=f45e1792] [cursor=pointer]:
+                          - generic [ref=f45e1793]: Sponsored
+                        - 'link "Sponsored Ad - ACE YOUR AMATEUR RADIO TECHNICIAN CLASS EXAM: Everything You Need to Know to Conquer the Test and Start Your Ham Radio Journey" [ref=f45e1795] [cursor=pointer]':
+                          - /url: /sspa/click?ie=UTF8&spc=MTo2ODEzOTA3NjUwODQzNjk5OjE3ODMxNjAyNzc6c3BfYnRmOjMwMDgyNDAwMjA3NTgwMjo6MDo6&url=%2FYOUR-AMATEUR-RADIO-TECHNICIAN-CLASS-ebook%2Fdp%2FB0FC4DJS1T%2Fref%3Dsr_1_22_sspa%3Fdib%3DeyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA%26dib_tag%3Dse%26keywords%3Dcertified%2Belevator%2Btechnician%2Bexam%26qid%3D1783160277%26sr%3D8-22-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9idGY%26psc%3D1
+                          - 'heading "Sponsored Ad - ACE YOUR AMATEUR RADIO TECHNICIAN CLASS EXAM: Everything You Need to Know to Conquer the Test and Start Your Ham Radio Journey" [level=2] [ref=f45e1796]': "ACE YOUR AMATEUR RADIO TECHNICIAN CLASS EXAM: Everything You Need to Know to Conquer the Test and Start Your Ham Radio Journey"
+                        - generic [ref=f45e1798]:
+                          - text: by
+                          - link "Joan Cabrera" [ref=f45e1799] [cursor=pointer]:
+                            - /url: /Joan-Cabrera/e/B0DKH6DH8P?ref=sr_ntt_srch_lnk_22&qid=1783160277&sr=8-22
+                          - text: "|"
+                          - text: Jun 4, 2025
+                      - generic [ref=f45e1801]:
+                        - text: "5.0"
+                        - button "5.0 out of 5 stars, rating details" [ref=f45e1803] [cursor=pointer]:
+                          - generic [ref=f45e1805]: 5.0 out of 5 stars
+                        - link "7 ratings" [ref=f45e1809] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MTo2ODEzOTA3NjUwODQzNjk5OjE3ODMxNjAyNzc6c3BfYnRmOjMwMDgyNDAwMjA3NTgwMjo6MDo6&url=%2FYOUR-AMATEUR-RADIO-TECHNICIAN-CLASS-ebook%2Fdp%2FB0FC4DJS1T%2Fref%3Dsr_1_22_sspa%3Fdib%3DeyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA%26dib_tag%3Dse%26keywords%3Dcertified%2Belevator%2Btechnician%2Bexam%26qid%3D1783160277%26sr%3D8-22-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9idGY%26psc%3D1#customerReviews
+                          - text: (7)
+                      - generic [ref=f45e1812]:
+                        - generic [ref=f45e1813]:
+                          - link "Kindle Edition" [ref=f45e1815] [cursor=pointer]:
+                            - /url: /sspa/click?ie=UTF8&spc=MTo2ODEzOTA3NjUwODQzNjk5OjE3ODMxNjAyNzc6c3BfYnRmOjMwMDgyNDAwMjA3NTgwMjo6MDo6&url=%2FYOUR-AMATEUR-RADIO-TECHNICIAN-CLASS-ebook%2Fdp%2FB0FC4DJS1T%2Fref%3Dsr_1_22_sspa%3Fdib%3DeyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA%26dib_tag%3Dse%26keywords%3Dcertified%2Belevator%2Btechnician%2Bexam%26qid%3D1783160277%26sr%3D8-22-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9idGY%26psc%3D1
+                          - generic [ref=f45e1817]:
+                            - generic [ref=f45e1818]: Price, product page
+                            - link "INR 0.00" [ref=f45e1819] [cursor=pointer]:
+                              - /url: /sspa/click?ie=UTF8&spc=MTo2ODEzOTA3NjUwODQzNjk5OjE3ODMxNjAyNzc6c3BfYnRmOjMwMDgyNDAwMjA3NTgwMjo6MDo6&url=%2FYOUR-AMATEUR-RADIO-TECHNICIAN-CLASS-ebook%2Fdp%2FB0FC4DJS1T%2Fref%3Dsr_1_22_sspa%3Fdib%3DeyJ2IjoiMSJ9.mj55d0HUVed88xomfoAmmbbCYBhyMHAZI6yardTf7kIT8lEBEcMKeDC8n8SC0kK8DMoxr7HeFNS2v23Uk3u-Yh9PSyd8RN0vJAzXmJ2azEklRXchhP_ENP6SvH8rIGZ5tOSfMr7CBYUopxXQ2jM9JJtnZoXCR-rTlGQF614WBZj5W6ygqs2nSuTjvfnSYPafVRhwgALY4qtMoFLdYfQG4KEDWicVBwTzmPl0gFkud_o.V_fE7-v4TfaGawPREmRzjNJM2cTn_dc1nJ0vrFMpnnA%26dib_tag%3Dse%26keywords%3Dcertified%2Belevator%2Btechnician%2Bexam%26qid%3D1783160277%26sr%3D8-22-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9idGY%26psc%3D1
+                              - generic [ref=f45e1820]:
+                                - generic [ref=f45e1821]: INR 0.00
+                                - generic [ref=f45e1822]:
+                                  - text: INR
+                                  - generic [ref=f45e1823]:
+                                    - text: "0"
+                                    - generic [ref=f45e1824]: .
+                                  - text: "00"
+                            - img "Kindle Unlimited" [ref=f45e1826]
+                          - generic [ref=f45e1827]:
+                            - text: Free with Kindle Unlimited membership
+                            - link "Join Now" [ref=f45e1828] [cursor=pointer]:
+                              - /url: /kindle-dbs/ku2?passThroughAsin=B0FC4DJS1T&ref_=mbs_ku_lp
+                        - generic [ref=f45e1834]: Available instantly
+                        - generic [ref=f45e1836]: Or INR 474.96 to buy
+          - navigation "pagination" [ref=f45e1841]:
+            - list [ref=f45e1843]:
+              - listitem [ref=f45e1844]:
+                - button "Previous" [disabled] [ref=f45e1846]:
+                  - img [ref=f45e1847]
+                  - text: Previous
+              - listitem [ref=f45e1849]:
+                - button "Page 1" [ref=f45e1851]: "1"
+              - listitem [ref=f45e1852]:
+                - button "Go to page 2" [ref=f45e1854] [cursor=pointer]: "2"
+              - listitem [ref=f45e1855]:
+                - button "Go to page 3" [ref=f45e1857] [cursor=pointer]: "3"
+              - listitem [ref=f45e1858]:
+                - button "Go to page 4" [ref=f45e1860] [cursor=pointer]: "4"
+              - listitem [ref=f45e1861]:
+                - button "Go to next page, page 2" [ref=f45e1863] [cursor=pointer]:
+                  - text: Next
+                  - img [ref=f45e1864]
+          - generic [ref=f45e1868]:
+            - separator [ref=f45e1869]
+            - generic [ref=f45e1870]:
+              - heading "Books related to your search" [ref=f45e1871]
+              - button "Leave feedback on Sponsored ad" [ref=f45e1876] [cursor=pointer]: Sponsored
+              - generic [ref=f45e1880]:
+                - generic [ref=f45e1882]:
+                  - generic:
+                    - generic:
+                      - link:
+                        - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JKM77jBQsDyq4E39es9IXDAAAAGfLKKKfwEAAAH2AQBvbm9fdHhuX2JpZDUgICBvbm9fdHhuX2ltcDIgICD_fg2-/clv1c_ek-wBIHXLcbUDgdyvwqky_o5q8F3CxTbNtnkUMoznQ088XXwFwTkZZexuU9I4eIlR2JbJe4qbPd4B0QReU_V5h_MzjY5_0GeXvDefnkZ6gk-olfzS-3iDhWOjsy153M7Z4haHHFe-QFUAvQsGgcg3dQrhHe6llfugoXyyd-4zjZPWOcRAijNToxIF7CaQznGFAYqm9NBgapFTLRct0PVwPLPVV8-2V7zzYxeipszZJSs6JCuZmamOU-6szdiGAgAn3vRgz8Bri3Yqi3Nam_ta8SR1mURDZdqvxv9jIRci7fwdoKjOK_4avqEj-3Bv-KPBj9XP-XefIzk9u2rTBS85Fh_umXAqOeaGZ7rgUoEuQgdLUKHoqxs3T2BcEUkoC8kd0BZaZVVc-Ks6N7PjyAmRhPkhaTbPHfJYjRbvPHaa7gJMSrjVcDfQKLcpQU30UwNDnTNeneAWZHghECl1FP9deeg2lprKhVtvium9IGj6OzVLaTYOPdLvI41a87UkI-jzwv2h9S_9zkvE4-It5yHFdStmTaucyfeiR39DBtJSUbJsqDXuy0NXNc7lbuB6MuSv_ui2q0pS91mosCiozM6wWfT62TmX6_70gpNwEhgdIK4FS31mkscmWNOVHFD7sR1rQNHscFtEXMhoAK36EggpPmx3aIHNZKP6vIJu_MjVJEd1uHM0YzNZ1UCYaPum-WvdlLR6Z6b-mxuAuQ5buvVc8zjqpXwd1X3iUTrF4YNwXi94cO4hgI6gPJHHsOjE5qTDsMW0ml5gWCRW-DVslO_GtkaTjV7PzpI41_A1h9IFwjAlvvQE8l_vyYwdb-ihcoYCdTBg5MqOFgLzyrvegP3LpAJlaN86BhVD27AYeVKnbmSb7fw1Dcu43hJL7tLXqtDeXjfT1R85_CBULJrXuxLpYIW56hO_67tuwRllGpgTtoERRnjaNaWkLZmpTpThBp9x_tp-PChUCTxEy2ptbuJLwG2kZfgeT2qt_vEusk3OtT4W0Mx-jFvraAc3CigJWKCXaNkmRE2OrfP8BB27NoQGP2prdYH3hqBaqeNERni7nc0zLYfl-LvY7Gk131W6D_6q7vfHiZBRbKLF2keJjln2dzAzzwqglRCgYsvN4Hi-YpWlluhQcWAyED-NminzAdqERWkr1DWtftV4N2roSU42R8dzG0jdPp0cW_8CCFxKJptMIoO91J_p-Q863elLq_SLFHrMXFZc6pbHLWeTwqXjcmGZfadcFQ6m0XMjifCMa1XfxM2_GQBjE85Che8NRk63poYpUQ1FcnYaYxuPCcmaouFBwzg-ukBccfpV4ySRUQLmR-N9TcOVlAM4gXd64q81CPYpqQTS95SO82IGDPCnru2sRXf-l7Fiofuh_byln0Kk8JMD3mKXGLXykjfpKlZYxkYEbRiPStr_YEkfHbL0GiolfbZZbtK-JwGXRH8CY_v4zKqK6r0J5w7K0EtfjY36Hs9_VA8RiayVKpZBz4nxPlXzCy3N5VeBWIGR4jm7kp8c3BmnpdQn4xmtVa-ZRTXKlAud0qKTTzPsF4v_hkrRsQLUYlu_y-5Re5RnkDxAw0SL-ZkAfu4LiPZBzo5rsXr_lIVOlisysxqOopAPLpCYvBzWnLYDmO9hR1pw1tQiUBJTuRdJDpW7JyZxJnhEfMj5scwSnYb0iDp8Ovv8kd5ngDp-7tX9a8gU2Yk5ryqF3I/https://www.amazon.com/stores/page/C250BA85-C620-4460-8298-6D62160A39F7/?_encoding=UTF8&store_ref=SB_A015935937FX9LC2GO0UN-A0838722323N83DLDURO4&pd_rd_plhdr=t&aaxitk=d494a4a2e7a385d4c9f0bdf1e33f66dc&hsa_cr_id=0&lp_asins=1516709683%2C1516709446%2C1610728335&lp_query=certified%20elevator%20technician%20exam&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb0_bkgd&pd_rd_w=L68Qx&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=G5WF26RBYRAWMW08JJMH&pd_rd_wg=9anbo&pd_rd_r=c8d8d634-15c8-475a-97a2-972b1c83ff18
+                      - link "Mometrix Test Preparation" [ref=f45e1883] [cursor=pointer]:
+                        - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JKM77jBQsDyq4E39es9IXDAAAAGfLKKKfwEAAAH2AQBvbm9fdHhuX2JpZDUgICBvbm9fdHhuX2ltcDIgICD_fg2-/clv1c_ek-wBIHXLcbUDgdyvwqky_o5q8F3CxTbNtnkUMoznQ088XXwFwTkZZexuU9I4eIlR2JbJe4qbPd4B0QReU_V5h_MzjY5_0GeXvDefnkZ6gk-olfzS-3iDhWOjsy153M7Z4haHHFe-QFUAvQsGgcg3dQrhHe6llfugoXyyd-4zjZPWOcRAijNToxIF7CaQznGFAYqm9NBgapFTLRct0PVwPLPVV8-2V7zzYxeipszZJSs6JCuZmamOU-6szdiGAgAn3vRgz8Bri3Yqi3Nam_ta8SR1mURDZdqvxv9jIRci7fwdoKjOK_4avqEj-3Bv-KPBj9XP-XefIzk9u2rTBS85Fh_umXAqOeaGZ7rgUoEuQgdLUKHoqxs3T2BcEUkoC8kd0BZaZVVc-Ks6N7PjyAmRhPkhaTbPHfJYjRbvPHaa7gJMSrjVcDfQKLcpQU30UwNDnTNeneAWZHghECl1FP9deeg2lprKhVtvium9IGj6OzVLaTYOPdLvI41a87UkI-jzwv2h9S_9zkvE4-It5yHFdStmTaucyfeiR39DBtJSUbJsqDXuy0NXNc7lbuB6MuSv_ui2q0pS91mosCiozM6wWfT62TmX6_70gpNwEhgdIK4FS31mkscmWNOVHFD7sR1rQNHscFtEXMhoAK36EggpPmx3aIHNZKP6vIJu_MjVJEd1uHM0YzNZ1UCYaPum-WvdlLR6Z6b-mxuAuQ5buvVc8zjqpXwd1X3iUTrF4YNwXi94cO4hgI6gPJHHsOjE5qTDsMW0ml5gWCRW-DVslO_GtkaTjV7PzpI41_A1h9IFwjAlvvQE8l_vyYwdb-ihcoYCdTBg5MqOFgLzyrvegP3LpAJlaN86BhVD27AYeVKnbmSb7fw1Dcu43hJL7tLXqtDeXjfT1R85_CBULJrXuxLpYIW56hO_67tuwRllGpgTtoERRnjaNaWkLZmpTpThBp9x_tp-PChUCTxEy2ptbuJLwG2kZfgeT2qt_vEusk3OtT4W0Mx-jFvraAc3CigJWKCXaNkmRE2OrfP8BB27NoQGP2prdYH3hqBaqeNERni7nc0zLYfl-LvY7Gk131W6D_6q7vfHiZBRbKLF2keJjln2dzAzzwqglRCgYsvN4Hi-YpWlluhQcWAyED-NminzAdqERWkr1DWtftV4N2roSU42R8dzG0jdPp0cW_8CCFxKJptMIoO91J_p-Q863elLq_SLFHrMXFZc6pbHLWeTwqXjcmGZfadcFQ6m0XMjifCMa1XfxM2_GQBjE85Che8NRk63poYpUQ1FcnYaYxuPCcmaouFBwzg-ukBccfpV4ySRUQLmR-N9TcOVlAM4gXd64q81CPYpqQTS95SO82IGDPCnru2sRXf-l7Fiofuh_byln0Kk8JMD3mKXGLXykjfpKlZYxkYEbRiPStr_YEkfHbL0GiolfbZZbtK-JwGXRH8CY_v4zKqK6r0J5w7K0EtfjY36Hs9_VA8RiayVKpZBz4nxPlXzCy3N5VeBWIGR4jm7kp8c3BmnpdQn4xmtVa-ZRTXKlAud0qKTTzPsF4v_hkrRsQLUYlu_y-5Re5RnkDxAw0SL-ZkAfu4LiPZBzo5rsXr_lIVOlisysxqOopAPLpCYvBzWnLYDmO9hR1pw1tQiUBJTuRdJDpW7JyZxJnhEfMj5scwSnYb0iDp8Ovv8kd5ngDp-7tX9a8gU2Yk5ryqF3I/https://www.amazon.com/stores/page/C250BA85-C620-4460-8298-6D62160A39F7/?_encoding=UTF8&store_ref=SB_A015935937FX9LC2GO0UN-A0838722323N83DLDURO4&pd_rd_plhdr=t&aaxitk=d494a4a2e7a385d4c9f0bdf1e33f66dc&hsa_cr_id=0&lp_asins=1516709683%2C1516709446%2C1610728335&lp_query=certified%20elevator%20technician%20exam&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb0_ls&pd_rd_w=L68Qx&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=G5WF26RBYRAWMW08JJMH&pd_rd_wg=9anbo&pd_rd_r=c8d8d634-15c8-475a-97a2-972b1c83ff18
+                        - img "Mometrix Test Preparation" [ref=f45e1884]
+                      - generic [ref=f45e1886]:
+                        - generic [ref=f45e1887]:
+                          - link [ref=f45e1888] [cursor=pointer]:
+                            - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JKM77jBQsDyq4E39es9IXDAAAAGfLKKKfwEAAAH2AQBvbm9fdHhuX2JpZDUgICBvbm9fdHhuX2ltcDIgICD_fg2-/clv1c_ek-wBIHXLcbUDgdyvwqky_o5q8F3CxTbNtnkUMoznQ088XXwFwTkZZexuU9I4eIlR2JbJe4qbPd4B0QReU_V5h_MzjY5_0GeXvDefnkZ6gk-olfzS-3iDhWOjsy153M7Z4haHHFe-QFUAvQsGgcg3dQrhHe6llfugoXyyd-4zjZPWOcRAijNToxIF7CaQznGFAYqm9NBgapFTLRct0PVwPLPVV8-2V7zzYxeipszZJSs6JCuZmamOU-6szdiGAgAn3vRgz8Bri3Yqi3Nam_ta8SR1mURDZdqvxv9jIRci7fwdoKjOK_4avqEj-3Bv-KPBj9XP-XefIzk9u2rTBS85Fh_umXAqOeaGZ7rgUoEuQgdLUKHoqxs3T2BcEUkoC8kd0BZaZVVc-Ks6N7PjyAmRhPkhaTbPHfJYjRbvPHaa7gJMSrjVcDfQKLcpQU30UwNDnTNeneAWZHghECl1FP9deeg2lprKhVtvium9IGj6OzVLaTYOPdLvI41a87UkI-jzwv2h9S_9zkvE4-It5yHFdStmTaucyfeiR39DBtJSUbJsqDXuy0NXNc7lbuB6MuSv_ui2q0pS91mosCiozM6wWfT62TmX6_70gpNwEhgdIK4FS31mkscmWNOVHFD7sR1rQNHscFtEXMhoAK36EggpPmx3aIHNZKP6vIJu_MjVJEd1uHM0YzNZ1UCYaPum-WvdlLR6Z6b-mxuAuQ5buvVc8zjqpXwd1X3iUTrF4YNwXi94cO4hgI6gPJHHsOjE5qTDsMW0ml5gWCRW-DVslO_GtkaTjV7PzpI41_A1h9IFwjAlvvQE8l_vyYwdb-ihcoYCdTBg5MqOFgLzyrvegP3LpAJlaN86BhVD27AYeVKnbmSb7fw1Dcu43hJL7tLXqtDeXjfT1R85_CBULJrXuxLpYIW56hO_67tuwRllGpgTtoERRnjaNaWkLZmpTpThBp9x_tp-PChUCTxEy2ptbuJLwG2kZfgeT2qt_vEusk3OtT4W0Mx-jFvraAc3CigJWKCXaNkmRE2OrfP8BB27NoQGP2prdYH3hqBaqeNERni7nc0zLYfl-LvY7Gk131W6D_6q7vfHiZBRbKLF2keJjln2dzAzzwqglRCgYsvN4Hi-YpWlluhQcWAyED-NminzAdqERWkr1DWtftV4N2roSU42R8dzG0jdPp0cW_8CCFxKJptMIoO91J_p-Q863elLq_SLFHrMXFZc6pbHLWeTwqXjcmGZfadcFQ6m0XMjifCMa1XfxM2_GQBjE85Che8NRk63poYpUQ1FcnYaYxuPCcmaouFBwzg-ukBccfpV4ySRUQLmR-N9TcOVlAM4gXd64q81CPYpqQTS95SO82IGDPCnru2sRXf-l7Fiofuh_byln0Kk8JMD3mKXGLXykjfpKlZYxkYEbRiPStr_YEkfHbL0GiolfbZZbtK-JwGXRH8CY_v4zKqK6r0J5w7K0EtfjY36Hs9_VA8RiayVKpZBz4nxPlXzCy3N5VeBWIGR4jm7kp8c3BmnpdQn4xmtVa-ZRTXKlAud0qKTTzPsF4v_hkrRsQLUYlu_y-5Re5RnkDxAw0SL-ZkAfu4LiPZBzo5rsXr_lIVOlisysxqOopAPLpCYvBzWnLYDmO9hR1pw1tQiUBJTuRdJDpW7JyZxJnhEfMj5scwSnYb0iDp8Ovv8kd5ngDp-7tX9a8gU2Yk5ryqF3I/https://www.amazon.com/stores/page/C250BA85-C620-4460-8298-6D62160A39F7/?_encoding=UTF8&store_ref=SB_A015935937FX9LC2GO0UN-A0838722323N83DLDURO4&pd_rd_plhdr=t&aaxitk=d494a4a2e7a385d4c9f0bdf1e33f66dc&hsa_cr_id=0&lp_asins=1516709683%2C1516709446%2C1610728335&lp_query=certified%20elevator%20technician%20exam&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb0_bkgd&pd_rd_w=L68Qx&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=G5WF26RBYRAWMW08JJMH&pd_rd_wg=9anbo&pd_rd_r=c8d8d634-15c8-475a-97a2-972b1c83ff18
+                          - link "Mometrix Test Preparation" [ref=f45e1889] [cursor=pointer]:
+                            - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JKM77jBQsDyq4E39es9IXDAAAAGfLKKKfwEAAAH2AQBvbm9fdHhuX2JpZDUgICBvbm9fdHhuX2ltcDIgICD_fg2-/clv1c_ek-wBIHXLcbUDgdyvwqky_o5q8F3CxTbNtnkUMoznQ088XXwFwTkZZexuU9I4eIlR2JbJe4qbPd4B0QReU_V5h_MzjY5_0GeXvDefnkZ6gk-olfzS-3iDhWOjsy153M7Z4haHHFe-QFUAvQsGgcg3dQrhHe6llfugoXyyd-4zjZPWOcRAijNToxIF7CaQznGFAYqm9NBgapFTLRct0PVwPLPVV8-2V7zzYxeipszZJSs6JCuZmamOU-6szdiGAgAn3vRgz8Bri3Yqi3Nam_ta8SR1mURDZdqvxv9jIRci7fwdoKjOK_4avqEj-3Bv-KPBj9XP-XefIzk9u2rTBS85Fh_umXAqOeaGZ7rgUoEuQgdLUKHoqxs3T2BcEUkoC8kd0BZaZVVc-Ks6N7PjyAmRhPkhaTbPHfJYjRbvPHaa7gJMSrjVcDfQKLcpQU30UwNDnTNeneAWZHghECl1FP9deeg2lprKhVtvium9IGj6OzVLaTYOPdLvI41a87UkI-jzwv2h9S_9zkvE4-It5yHFdStmTaucyfeiR39DBtJSUbJsqDXuy0NXNc7lbuB6MuSv_ui2q0pS91mosCiozM6wWfT62TmX6_70gpNwEhgdIK4FS31mkscmWNOVHFD7sR1rQNHscFtEXMhoAK36EggpPmx3aIHNZKP6vIJu_MjVJEd1uHM0YzNZ1UCYaPum-WvdlLR6Z6b-mxuAuQ5buvVc8zjqpXwd1X3iUTrF4YNwXi94cO4hgI6gPJHHsOjE5qTDsMW0ml5gWCRW-DVslO_GtkaTjV7PzpI41_A1h9IFwjAlvvQE8l_vyYwdb-ihcoYCdTBg5MqOFgLzyrvegP3LpAJlaN86BhVD27AYeVKnbmSb7fw1Dcu43hJL7tLXqtDeXjfT1R85_CBULJrXuxLpYIW56hO_67tuwRllGpgTtoERRnjaNaWkLZmpTpThBp9x_tp-PChUCTxEy2ptbuJLwG2kZfgeT2qt_vEusk3OtT4W0Mx-jFvraAc3CigJWKCXaNkmRE2OrfP8BB27NoQGP2prdYH3hqBaqeNERni7nc0zLYfl-LvY7Gk131W6D_6q7vfHiZBRbKLF2keJjln2dzAzzwqglRCgYsvN4Hi-YpWlluhQcWAyED-NminzAdqERWkr1DWtftV4N2roSU42R8dzG0jdPp0cW_8CCFxKJptMIoO91J_p-Q863elLq_SLFHrMXFZc6pbHLWeTwqXjcmGZfadcFQ6m0XMjifCMa1XfxM2_GQBjE85Che8NRk63poYpUQ1FcnYaYxuPCcmaouFBwzg-ukBccfpV4ySRUQLmR-N9TcOVlAM4gXd64q81CPYpqQTS95SO82IGDPCnru2sRXf-l7Fiofuh_byln0Kk8JMD3mKXGLXykjfpKlZYxkYEbRiPStr_YEkfHbL0GiolfbZZbtK-JwGXRH8CY_v4zKqK6r0J5w7K0EtfjY36Hs9_VA8RiayVKpZBz4nxPlXzCy3N5VeBWIGR4jm7kp8c3BmnpdQn4xmtVa-ZRTXKlAud0qKTTzPsF4v_hkrRsQLUYlu_y-5Re5RnkDxAw0SL-ZkAfu4LiPZBzo5rsXr_lIVOlisysxqOopAPLpCYvBzWnLYDmO9hR1pw1tQiUBJTuRdJDpW7JyZxJnhEfMj5scwSnYb0iDp8Ovv8kd5ngDp-7tX9a8gU2Yk5ryqF3I/https://www.amazon.com/stores/page/C250BA85-C620-4460-8298-6D62160A39F7/?_encoding=UTF8&store_ref=SB_A015935937FX9LC2GO0UN-A0838722323N83DLDURO4&pd_rd_plhdr=t&aaxitk=d494a4a2e7a385d4c9f0bdf1e33f66dc&hsa_cr_id=0&lp_asins=1516709683%2C1516709446%2C1610728335&lp_query=certified%20elevator%20technician%20exam&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb0_logo&pd_rd_w=L68Qx&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=G5WF26RBYRAWMW08JJMH&pd_rd_wg=9anbo&pd_rd_r=c8d8d634-15c8-475a-97a2-972b1c83ff18
+                            - img "Mometrix Test Preparation" [ref=f45e1891]
+                        - generic [ref=f45e1892]:
+                          - link [ref=f45e1893] [cursor=pointer]:
+                            - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JKM77jBQsDyq4E39es9IXDAAAAGfLKKKfwEAAAH2AQBvbm9fdHhuX2JpZDUgICBvbm9fdHhuX2ltcDIgICD_fg2-/clv1c_ek-wBIHXLcbUDgdyvwqky_o5q8F3CxTbNtnkUMoznQ088XXwFwTkZZexuU9I4eIlR2JbJe4qbPd4B0QReU_V5h_MzjY5_0GeXvDefnkZ6gk-olfzS-3iDhWOjsy153M7Z4haHHFe-QFUAvQsGgcg3dQrhHe6llfugoXyyd-4zjZPWOcRAijNToxIF7CaQznGFAYqm9NBgapFTLRct0PVwPLPVV8-2V7zzYxeipszZJSs6JCuZmamOU-6szdiGAgAn3vRgz8Bri3Yqi3Nam_ta8SR1mURDZdqvxv9jIRci7fwdoKjOK_4avqEj-3Bv-KPBj9XP-XefIzk9u2rTBS85Fh_umXAqOeaGZ7rgUoEuQgdLUKHoqxs3T2BcEUkoC8kd0BZaZVVc-Ks6N7PjyAmRhPkhaTbPHfJYjRbvPHaa7gJMSrjVcDfQKLcpQU30UwNDnTNeneAWZHghECl1FP9deeg2lprKhVtvium9IGj6OzVLaTYOPdLvI41a87UkI-jzwv2h9S_9zkvE4-It5yHFdStmTaucyfeiR39DBtJSUbJsqDXuy0NXNc7lbuB6MuSv_ui2q0pS91mosCiozM6wWfT62TmX6_70gpNwEhgdIK4FS31mkscmWNOVHFD7sR1rQNHscFtEXMhoAK36EggpPmx3aIHNZKP6vIJu_MjVJEd1uHM0YzNZ1UCYaPum-WvdlLR6Z6b-mxuAuQ5buvVc8zjqpXwd1X3iUTrF4YNwXi94cO4hgI6gPJHHsOjE5qTDsMW0ml5gWCRW-DVslO_GtkaTjV7PzpI41_A1h9IFwjAlvvQE8l_vyYwdb-ihcoYCdTBg5MqOFgLzyrvegP3LpAJlaN86BhVD27AYeVKnbmSb7fw1Dcu43hJL7tLXqtDeXjfT1R85_CBULJrXuxLpYIW56hO_67tuwRllGpgTtoERRnjaNaWkLZmpTpThBp9x_tp-PChUCTxEy2ptbuJLwG2kZfgeT2qt_vEusk3OtT4W0Mx-jFvraAc3CigJWKCXaNkmRE2OrfP8BB27NoQGP2prdYH3hqBaqeNERni7nc0zLYfl-LvY7Gk131W6D_6q7vfHiZBRbKLF2keJjln2dzAzzwqglRCgYsvN4Hi-YpWlluhQcWAyED-NminzAdqERWkr1DWtftV4N2roSU42R8dzG0jdPp0cW_8CCFxKJptMIoO91J_p-Q863elLq_SLFHrMXFZc6pbHLWeTwqXjcmGZfadcFQ6m0XMjifCMa1XfxM2_GQBjE85Che8NRk63poYpUQ1FcnYaYxuPCcmaouFBwzg-ukBccfpV4ySRUQLmR-N9TcOVlAM4gXd64q81CPYpqQTS95SO82IGDPCnru2sRXf-l7Fiofuh_byln0Kk8JMD3mKXGLXykjfpKlZYxkYEbRiPStr_YEkfHbL0GiolfbZZbtK-JwGXRH8CY_v4zKqK6r0J5w7K0EtfjY36Hs9_VA8RiayVKpZBz4nxPlXzCy3N5VeBWIGR4jm7kp8c3BmnpdQn4xmtVa-ZRTXKlAud0qKTTzPsF4v_hkrRsQLUYlu_y-5Re5RnkDxAw0SL-ZkAfu4LiPZBzo5rsXr_lIVOlisysxqOopAPLpCYvBzWnLYDmO9hR1pw1tQiUBJTuRdJDpW7JyZxJnhEfMj5scwSnYb0iDp8Ovv8kd5ngDp-7tX9a8gU2Yk5ryqF3I/https://www.amazon.com/stores/page/C250BA85-C620-4460-8298-6D62160A39F7/?_encoding=UTF8&store_ref=SB_A015935937FX9LC2GO0UN-A0838722323N83DLDURO4&pd_rd_plhdr=t&aaxitk=d494a4a2e7a385d4c9f0bdf1e33f66dc&hsa_cr_id=0&lp_asins=1516709683%2C1516709446%2C1610728335&lp_query=certified%20elevator%20technician%20exam&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb0_bkgd&pd_rd_w=L68Qx&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=G5WF26RBYRAWMW08JJMH&pd_rd_wg=9anbo&pd_rd_r=c8d8d634-15c8-475a-97a2-972b1c83ff18
+                          - link "Learn Faster. Score Higher." [ref=f45e1894] [cursor=pointer]:
+                            - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JKM77jBQsDyq4E39es9IXDAAAAGfLKKKfwEAAAH2AQBvbm9fdHhuX2JpZDUgICBvbm9fdHhuX2ltcDIgICD_fg2-/clv1c_ek-wBIHXLcbUDgdyvwqky_o5q8F3CxTbNtnkUMoznQ088XXwFwTkZZexuU9I4eIlR2JbJe4qbPd4B0QReU_V5h_MzjY5_0GeXvDefnkZ6gk-olfzS-3iDhWOjsy153M7Z4haHHFe-QFUAvQsGgcg3dQrhHe6llfugoXyyd-4zjZPWOcRAijNToxIF7CaQznGFAYqm9NBgapFTLRct0PVwPLPVV8-2V7zzYxeipszZJSs6JCuZmamOU-6szdiGAgAn3vRgz8Bri3Yqi3Nam_ta8SR1mURDZdqvxv9jIRci7fwdoKjOK_4avqEj-3Bv-KPBj9XP-XefIzk9u2rTBS85Fh_umXAqOeaGZ7rgUoEuQgdLUKHoqxs3T2BcEUkoC8kd0BZaZVVc-Ks6N7PjyAmRhPkhaTbPHfJYjRbvPHaa7gJMSrjVcDfQKLcpQU30UwNDnTNeneAWZHghECl1FP9deeg2lprKhVtvium9IGj6OzVLaTYOPdLvI41a87UkI-jzwv2h9S_9zkvE4-It5yHFdStmTaucyfeiR39DBtJSUbJsqDXuy0NXNc7lbuB6MuSv_ui2q0pS91mosCiozM6wWfT62TmX6_70gpNwEhgdIK4FS31mkscmWNOVHFD7sR1rQNHscFtEXMhoAK36EggpPmx3aIHNZKP6vIJu_MjVJEd1uHM0YzNZ1UCYaPum-WvdlLR6Z6b-mxuAuQ5buvVc8zjqpXwd1X3iUTrF4YNwXi94cO4hgI6gPJHHsOjE5qTDsMW0ml5gWCRW-DVslO_GtkaTjV7PzpI41_A1h9IFwjAlvvQE8l_vyYwdb-ihcoYCdTBg5MqOFgLzyrvegP3LpAJlaN86BhVD27AYeVKnbmSb7fw1Dcu43hJL7tLXqtDeXjfT1R85_CBULJrXuxLpYIW56hO_67tuwRllGpgTtoERRnjaNaWkLZmpTpThBp9x_tp-PChUCTxEy2ptbuJLwG2kZfgeT2qt_vEusk3OtT4W0Mx-jFvraAc3CigJWKCXaNkmRE2OrfP8BB27NoQGP2prdYH3hqBaqeNERni7nc0zLYfl-LvY7Gk131W6D_6q7vfHiZBRbKLF2keJjln2dzAzzwqglRCgYsvN4Hi-YpWlluhQcWAyED-NminzAdqERWkr1DWtftV4N2roSU42R8dzG0jdPp0cW_8CCFxKJptMIoO91J_p-Q863elLq_SLFHrMXFZc6pbHLWeTwqXjcmGZfadcFQ6m0XMjifCMa1XfxM2_GQBjE85Che8NRk63poYpUQ1FcnYaYxuPCcmaouFBwzg-ukBccfpV4ySRUQLmR-N9TcOVlAM4gXd64q81CPYpqQTS95SO82IGDPCnru2sRXf-l7Fiofuh_byln0Kk8JMD3mKXGLXykjfpKlZYxkYEbRiPStr_YEkfHbL0GiolfbZZbtK-JwGXRH8CY_v4zKqK6r0J5w7K0EtfjY36Hs9_VA8RiayVKpZBz4nxPlXzCy3N5VeBWIGR4jm7kp8c3BmnpdQn4xmtVa-ZRTXKlAud0qKTTzPsF4v_hkrRsQLUYlu_y-5Re5RnkDxAw0SL-ZkAfu4LiPZBzo5rsXr_lIVOlisysxqOopAPLpCYvBzWnLYDmO9hR1pw1tQiUBJTuRdJDpW7JyZxJnhEfMj5scwSnYb0iDp8Ovv8kd5ngDp-7tX9a8gU2Yk5ryqF3I/https://www.amazon.com/stores/page/C250BA85-C620-4460-8298-6D62160A39F7/?_encoding=UTF8&store_ref=SB_A015935937FX9LC2GO0UN-A0838722323N83DLDURO4&pd_rd_plhdr=t&aaxitk=d494a4a2e7a385d4c9f0bdf1e33f66dc&hsa_cr_id=0&lp_asins=1516709683%2C1516709446%2C1610728335&lp_query=certified%20elevator%20technician%20exam&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb0_hl&pd_rd_w=L68Qx&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=G5WF26RBYRAWMW08JJMH&pd_rd_wg=9anbo&pd_rd_r=c8d8d634-15c8-475a-97a2-972b1c83ff18
+                            - generic [ref=f45e1896]:
+                              - generic [ref=f45e1897]: Learn Faster. Score Higher.
+                              - generic [ref=f45e1898]: Learn Faster. Score Higher.
+                - generic [ref=f45e1900]:
+                  - generic:
+                    - generic:
+                      - link:
+                        - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JJOl1BBUl82QGykb6pQa-V0AAAGfLKKKgQEAAAH2AQBvbm9fdHhuX2JpZDUgICBvbm9fdHhuX2ltcDIgICAq-hpt/clv1c_ek-IBPHXLcTWXmxht19p7WbeGXTDGkS0atQm6lPrPk-sc2lvlm6bP5KGYhRaQ0a5KAQd2BsmK9W3b9fcS5HZw9gKSeWoW8uq-WwsuMLPHtRXDwTuJlwwBLl46vRkFtNxIlAu8Ut4L37Gvsf6buUn0chdqPcM1lbhimTs68eaTMQYRVEFTrU5295REvjtRzmhh2RgklkgOtcIFmT_JEnZ6oINOXYNTOYengeqCPCR_3IBk95qV1-ntWaZmb9mL0KHg77kKw0jJZQ3kGmInLwDKYV6qmMBSyjggr0gpgjD1JxcWUrfZBTJEssa0tAL4g8GEyVBv8oNbeYDrfsv_0YMgr5nbYhCrDJus58xFEepap9868ZkN7k1oGfXuTtSS9C-XTgOx12-_ni2p2Fb4TR4v1Ypt7V8EoOJEXG8T8q-XVhPYBiIVzSlM80ayX8AqtaSTrB2YFm8pTpZqzlh0IvP0UpD67v0Q8_OtU6JPytrGBn1EAElAJk74KxIrRdiQpUV7WNcXqP1n-XUmNyMNWCFoEqM44DHKBmQwuLSB_zYEx_IkDtYjsw5Kqq-t7gwzP-ZZhfGFME8IcEQg-HSIflwzzbcqMlDLldzdyQjM9KOLQN6F9rmzssBuI2VTLzH90Tble5VMJ6Owxf2KIfLYY5TNioY8zsUzEBN5i9NlskgCVDkO64cN4_uLoWgnKlSUuNDiv10kfErOVyvE0Dv54pT0j5nnazQ3iZNqxMvNYqYVzfLVUYEbEWA8mjvyrSV6PPnBdMUSi0OUKTCXLQiv76VAkFcDYr1RTfiNHv7ASlyXH9VOFaY_-c1pVeWNGv0qOLXEcZvnKJWU0d41txL0IKVGOstc0jaauXekTpwzg1AKP5wJXfMemwW46r45nHV9vTaENFY7bk0m07byS9xBi6I4xqcNy_i2UbvUj5hjD9eaIMRaFIIEdXohfr_g96sME7_pUdjOKwjnFJQjEhsL5RK_Wqkfcgh61gM2DJJtBBv0uf_2vYmU4jtdwHGIG4tYwUhxVS_elIzI5dLytWDjxiRkHNJzUV4cG3BkOACNpMJ9sW0PXWk8-tiK16dVLy29lHEkMwPT_w4vCw5lEe5LFy1gds772dM0O2m-wkU5SMYZZkXHibpUVgzPP_WrFJ12dkZCd_1K41Vy6COD4R-jz_7WZ2F7CyUu07odvDvXkZn7vfJwTbNRNiwNcwlKSrNBzFmAki0VDj30jSAKcRkMd9znKinOU6rFHT2D91d9p7hhMDpnNbxlV7Oz1Oe4hqUB2JI2uCjRyvkpEmzJXXuNlTDhZp0BebhA7mwLFOEBxJD_yEmdc1_VntOQDWmR3odGHBOWm01x-A-zh2ErXnjVYLPaJRNqa-JHv0plUQeldGcHMeNJtYc0vhMjI1w9NSwdeWeSDMPNnoJZys7WyhJKrUdr5qhoEGE6TZH9XX9AIysEfHlpjScF2PqMCLcOyIDsM3wpB0BAzODg1y5s0kBzrS7LD8-Rzj41su-x-Lo3tEV4P_wQOwbEYb8I5LcT1qLeJRZnLKyDTESGWFI40D4JA6Yx2hXrQTWuV_xpUlYmOurCQkmEd3bDc6h-T05u4jJ_PHdhFVxxOMYEDo1DKigpL6I5Sbw27XyoI-iKxaKNOTBkEUREKA-4hs_Ic1F0zLEd69-CMtgCMypxUMj5KF0DPxo/https://www.amazon.com/stores/page/3181C670-92CE-4090-BDEC-F3D886CF15EE/?_encoding=UTF8&store_ref=SB_A03787393M68C138GUAZM-A102589020C755RYY3KKC&pd_rd_plhdr=t&aaxitk=947b9b8db3d799672b7655d1d04ce2f9&hsa_cr_id=0&lp_asins=1806475693%2C1806475685&lp_query=certified%20elevator%20technician%20exam&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb1_bkgd&pd_rd_w=L68Qx&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=G5WF26RBYRAWMW08JJMH&pd_rd_wg=9anbo&pd_rd_r=c8d8d634-15c8-475a-97a2-972b1c83ff18
+                      - link "Hopperfield Education" [ref=f45e1901] [cursor=pointer]:
+                        - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JJOl1BBUl82QGykb6pQa-V0AAAGfLKKKgQEAAAH2AQBvbm9fdHhuX2JpZDUgICBvbm9fdHhuX2ltcDIgICAq-hpt/clv1c_ek-IBPHXLcTWXmxht19p7WbeGXTDGkS0atQm6lPrPk-sc2lvlm6bP5KGYhRaQ0a5KAQd2BsmK9W3b9fcS5HZw9gKSeWoW8uq-WwsuMLPHtRXDwTuJlwwBLl46vRkFtNxIlAu8Ut4L37Gvsf6buUn0chdqPcM1lbhimTs68eaTMQYRVEFTrU5295REvjtRzmhh2RgklkgOtcIFmT_JEnZ6oINOXYNTOYengeqCPCR_3IBk95qV1-ntWaZmb9mL0KHg77kKw0jJZQ3kGmInLwDKYV6qmMBSyjggr0gpgjD1JxcWUrfZBTJEssa0tAL4g8GEyVBv8oNbeYDrfsv_0YMgr5nbYhCrDJus58xFEepap9868ZkN7k1oGfXuTtSS9C-XTgOx12-_ni2p2Fb4TR4v1Ypt7V8EoOJEXG8T8q-XVhPYBiIVzSlM80ayX8AqtaSTrB2YFm8pTpZqzlh0IvP0UpD67v0Q8_OtU6JPytrGBn1EAElAJk74KxIrRdiQpUV7WNcXqP1n-XUmNyMNWCFoEqM44DHKBmQwuLSB_zYEx_IkDtYjsw5Kqq-t7gwzP-ZZhfGFME8IcEQg-HSIflwzzbcqMlDLldzdyQjM9KOLQN6F9rmzssBuI2VTLzH90Tble5VMJ6Owxf2KIfLYY5TNioY8zsUzEBN5i9NlskgCVDkO64cN4_uLoWgnKlSUuNDiv10kfErOVyvE0Dv54pT0j5nnazQ3iZNqxMvNYqYVzfLVUYEbEWA8mjvyrSV6PPnBdMUSi0OUKTCXLQiv76VAkFcDYr1RTfiNHv7ASlyXH9VOFaY_-c1pVeWNGv0qOLXEcZvnKJWU0d41txL0IKVGOstc0jaauXekTpwzg1AKP5wJXfMemwW46r45nHV9vTaENFY7bk0m07byS9xBi6I4xqcNy_i2UbvUj5hjD9eaIMRaFIIEdXohfr_g96sME7_pUdjOKwjnFJQjEhsL5RK_Wqkfcgh61gM2DJJtBBv0uf_2vYmU4jtdwHGIG4tYwUhxVS_elIzI5dLytWDjxiRkHNJzUV4cG3BkOACNpMJ9sW0PXWk8-tiK16dVLy29lHEkMwPT_w4vCw5lEe5LFy1gds772dM0O2m-wkU5SMYZZkXHibpUVgzPP_WrFJ12dkZCd_1K41Vy6COD4R-jz_7WZ2F7CyUu07odvDvXkZn7vfJwTbNRNiwNcwlKSrNBzFmAki0VDj30jSAKcRkMd9znKinOU6rFHT2D91d9p7hhMDpnNbxlV7Oz1Oe4hqUB2JI2uCjRyvkpEmzJXXuNlTDhZp0BebhA7mwLFOEBxJD_yEmdc1_VntOQDWmR3odGHBOWm01x-A-zh2ErXnjVYLPaJRNqa-JHv0plUQeldGcHMeNJtYc0vhMjI1w9NSwdeWeSDMPNnoJZys7WyhJKrUdr5qhoEGE6TZH9XX9AIysEfHlpjScF2PqMCLcOyIDsM3wpB0BAzODg1y5s0kBzrS7LD8-Rzj41su-x-Lo3tEV4P_wQOwbEYb8I5LcT1qLeJRZnLKyDTESGWFI40D4JA6Yx2hXrQTWuV_xpUlYmOurCQkmEd3bDc6h-T05u4jJ_PHdhFVxxOMYEDo1DKigpL6I5Sbw27XyoI-iKxaKNOTBkEUREKA-4hs_Ic1F0zLEd69-CMtgCMypxUMj5KF0DPxo/https://www.amazon.com/stores/page/3181C670-92CE-4090-BDEC-F3D886CF15EE/?_encoding=UTF8&store_ref=SB_A03787393M68C138GUAZM-A102589020C755RYY3KKC&pd_rd_plhdr=t&aaxitk=947b9b8db3d799672b7655d1d04ce2f9&hsa_cr_id=0&lp_asins=1806475693%2C1806475685&lp_query=certified%20elevator%20technician%20exam&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb1_ls&pd_rd_w=L68Qx&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=G5WF26RBYRAWMW08JJMH&pd_rd_wg=9anbo&pd_rd_r=c8d8d634-15c8-475a-97a2-972b1c83ff18
+                        - img "Hopperfield Education" [ref=f45e1902]
+                      - generic [ref=f45e1904]:
+                        - generic [ref=f45e1905]:
+                          - link [ref=f45e1906] [cursor=pointer]:
+                            - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JJOl1BBUl82QGykb6pQa-V0AAAGfLKKKgQEAAAH2AQBvbm9fdHhuX2JpZDUgICBvbm9fdHhuX2ltcDIgICAq-hpt/clv1c_ek-IBPHXLcTWXmxht19p7WbeGXTDGkS0atQm6lPrPk-sc2lvlm6bP5KGYhRaQ0a5KAQd2BsmK9W3b9fcS5HZw9gKSeWoW8uq-WwsuMLPHtRXDwTuJlwwBLl46vRkFtNxIlAu8Ut4L37Gvsf6buUn0chdqPcM1lbhimTs68eaTMQYRVEFTrU5295REvjtRzmhh2RgklkgOtcIFmT_JEnZ6oINOXYNTOYengeqCPCR_3IBk95qV1-ntWaZmb9mL0KHg77kKw0jJZQ3kGmInLwDKYV6qmMBSyjggr0gpgjD1JxcWUrfZBTJEssa0tAL4g8GEyVBv8oNbeYDrfsv_0YMgr5nbYhCrDJus58xFEepap9868ZkN7k1oGfXuTtSS9C-XTgOx12-_ni2p2Fb4TR4v1Ypt7V8EoOJEXG8T8q-XVhPYBiIVzSlM80ayX8AqtaSTrB2YFm8pTpZqzlh0IvP0UpD67v0Q8_OtU6JPytrGBn1EAElAJk74KxIrRdiQpUV7WNcXqP1n-XUmNyMNWCFoEqM44DHKBmQwuLSB_zYEx_IkDtYjsw5Kqq-t7gwzP-ZZhfGFME8IcEQg-HSIflwzzbcqMlDLldzdyQjM9KOLQN6F9rmzssBuI2VTLzH90Tble5VMJ6Owxf2KIfLYY5TNioY8zsUzEBN5i9NlskgCVDkO64cN4_uLoWgnKlSUuNDiv10kfErOVyvE0Dv54pT0j5nnazQ3iZNqxMvNYqYVzfLVUYEbEWA8mjvyrSV6PPnBdMUSi0OUKTCXLQiv76VAkFcDYr1RTfiNHv7ASlyXH9VOFaY_-c1pVeWNGv0qOLXEcZvnKJWU0d41txL0IKVGOstc0jaauXekTpwzg1AKP5wJXfMemwW46r45nHV9vTaENFY7bk0m07byS9xBi6I4xqcNy_i2UbvUj5hjD9eaIMRaFIIEdXohfr_g96sME7_pUdjOKwjnFJQjEhsL5RK_Wqkfcgh61gM2DJJtBBv0uf_2vYmU4jtdwHGIG4tYwUhxVS_elIzI5dLytWDjxiRkHNJzUV4cG3BkOACNpMJ9sW0PXWk8-tiK16dVLy29lHEkMwPT_w4vCw5lEe5LFy1gds772dM0O2m-wkU5SMYZZkXHibpUVgzPP_WrFJ12dkZCd_1K41Vy6COD4R-jz_7WZ2F7CyUu07odvDvXkZn7vfJwTbNRNiwNcwlKSrNBzFmAki0VDj30jSAKcRkMd9znKinOU6rFHT2D91d9p7hhMDpnNbxlV7Oz1Oe4hqUB2JI2uCjRyvkpEmzJXXuNlTDhZp0BebhA7mwLFOEBxJD_yEmdc1_VntOQDWmR3odGHBOWm01x-A-zh2ErXnjVYLPaJRNqa-JHv0plUQeldGcHMeNJtYc0vhMjI1w9NSwdeWeSDMPNnoJZys7WyhJKrUdr5qhoEGE6TZH9XX9AIysEfHlpjScF2PqMCLcOyIDsM3wpB0BAzODg1y5s0kBzrS7LD8-Rzj41su-x-Lo3tEV4P_wQOwbEYb8I5LcT1qLeJRZnLKyDTESGWFI40D4JA6Yx2hXrQTWuV_xpUlYmOurCQkmEd3bDc6h-T05u4jJ_PHdhFVxxOMYEDo1DKigpL6I5Sbw27XyoI-iKxaKNOTBkEUREKA-4hs_Ic1F0zLEd69-CMtgCMypxUMj5KF0DPxo/https://www.amazon.com/stores/page/3181C670-92CE-4090-BDEC-F3D886CF15EE/?_encoding=UTF8&store_ref=SB_A03787393M68C138GUAZM-A102589020C755RYY3KKC&pd_rd_plhdr=t&aaxitk=947b9b8db3d799672b7655d1d04ce2f9&hsa_cr_id=0&lp_asins=1806475693%2C1806475685&lp_query=certified%20elevator%20technician%20exam&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb1_bkgd&pd_rd_w=L68Qx&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=G5WF26RBYRAWMW08JJMH&pd_rd_wg=9anbo&pd_rd_r=c8d8d634-15c8-475a-97a2-972b1c83ff18
+                          - link "Hopperfield Education" [ref=f45e1907] [cursor=pointer]:
+                            - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JJOl1BBUl82QGykb6pQa-V0AAAGfLKKKgQEAAAH2AQBvbm9fdHhuX2JpZDUgICBvbm9fdHhuX2ltcDIgICAq-hpt/clv1c_ek-IBPHXLcTWXmxht19p7WbeGXTDGkS0atQm6lPrPk-sc2lvlm6bP5KGYhRaQ0a5KAQd2BsmK9W3b9fcS5HZw9gKSeWoW8uq-WwsuMLPHtRXDwTuJlwwBLl46vRkFtNxIlAu8Ut4L37Gvsf6buUn0chdqPcM1lbhimTs68eaTMQYRVEFTrU5295REvjtRzmhh2RgklkgOtcIFmT_JEnZ6oINOXYNTOYengeqCPCR_3IBk95qV1-ntWaZmb9mL0KHg77kKw0jJZQ3kGmInLwDKYV6qmMBSyjggr0gpgjD1JxcWUrfZBTJEssa0tAL4g8GEyVBv8oNbeYDrfsv_0YMgr5nbYhCrDJus58xFEepap9868ZkN7k1oGfXuTtSS9C-XTgOx12-_ni2p2Fb4TR4v1Ypt7V8EoOJEXG8T8q-XVhPYBiIVzSlM80ayX8AqtaSTrB2YFm8pTpZqzlh0IvP0UpD67v0Q8_OtU6JPytrGBn1EAElAJk74KxIrRdiQpUV7WNcXqP1n-XUmNyMNWCFoEqM44DHKBmQwuLSB_zYEx_IkDtYjsw5Kqq-t7gwzP-ZZhfGFME8IcEQg-HSIflwzzbcqMlDLldzdyQjM9KOLQN6F9rmzssBuI2VTLzH90Tble5VMJ6Owxf2KIfLYY5TNioY8zsUzEBN5i9NlskgCVDkO64cN4_uLoWgnKlSUuNDiv10kfErOVyvE0Dv54pT0j5nnazQ3iZNqxMvNYqYVzfLVUYEbEWA8mjvyrSV6PPnBdMUSi0OUKTCXLQiv76VAkFcDYr1RTfiNHv7ASlyXH9VOFaY_-c1pVeWNGv0qOLXEcZvnKJWU0d41txL0IKVGOstc0jaauXekTpwzg1AKP5wJXfMemwW46r45nHV9vTaENFY7bk0m07byS9xBi6I4xqcNy_i2UbvUj5hjD9eaIMRaFIIEdXohfr_g96sME7_pUdjOKwjnFJQjEhsL5RK_Wqkfcgh61gM2DJJtBBv0uf_2vYmU4jtdwHGIG4tYwUhxVS_elIzI5dLytWDjxiRkHNJzUV4cG3BkOACNpMJ9sW0PXWk8-tiK16dVLy29lHEkMwPT_w4vCw5lEe5LFy1gds772dM0O2m-wkU5SMYZZkXHibpUVgzPP_WrFJ12dkZCd_1K41Vy6COD4R-jz_7WZ2F7CyUu07odvDvXkZn7vfJwTbNRNiwNcwlKSrNBzFmAki0VDj30jSAKcRkMd9znKinOU6rFHT2D91d9p7hhMDpnNbxlV7Oz1Oe4hqUB2JI2uCjRyvkpEmzJXXuNlTDhZp0BebhA7mwLFOEBxJD_yEmdc1_VntOQDWmR3odGHBOWm01x-A-zh2ErXnjVYLPaJRNqa-JHv0plUQeldGcHMeNJtYc0vhMjI1w9NSwdeWeSDMPNnoJZys7WyhJKrUdr5qhoEGE6TZH9XX9AIysEfHlpjScF2PqMCLcOyIDsM3wpB0BAzODg1y5s0kBzrS7LD8-Rzj41su-x-Lo3tEV4P_wQOwbEYb8I5LcT1qLeJRZnLKyDTESGWFI40D4JA6Yx2hXrQTWuV_xpUlYmOurCQkmEd3bDc6h-T05u4jJ_PHdhFVxxOMYEDo1DKigpL6I5Sbw27XyoI-iKxaKNOTBkEUREKA-4hs_Ic1F0zLEd69-CMtgCMypxUMj5KF0DPxo/https://www.amazon.com/stores/page/3181C670-92CE-4090-BDEC-F3D886CF15EE/?_encoding=UTF8&store_ref=SB_A03787393M68C138GUAZM-A102589020C755RYY3KKC&pd_rd_plhdr=t&aaxitk=947b9b8db3d799672b7655d1d04ce2f9&hsa_cr_id=0&lp_asins=1806475693%2C1806475685&lp_query=certified%20elevator%20technician%20exam&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb1_logo&pd_rd_w=L68Qx&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=G5WF26RBYRAWMW08JJMH&pd_rd_wg=9anbo&pd_rd_r=c8d8d634-15c8-475a-97a2-972b1c83ff18
+                            - img "Hopperfield Education" [ref=f45e1909]
+                        - generic [ref=f45e1910]:
+                          - link [ref=f45e1911] [cursor=pointer]:
+                            - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JJOl1BBUl82QGykb6pQa-V0AAAGfLKKKgQEAAAH2AQBvbm9fdHhuX2JpZDUgICBvbm9fdHhuX2ltcDIgICAq-hpt/clv1c_ek-IBPHXLcTWXmxht19p7WbeGXTDGkS0atQm6lPrPk-sc2lvlm6bP5KGYhRaQ0a5KAQd2BsmK9W3b9fcS5HZw9gKSeWoW8uq-WwsuMLPHtRXDwTuJlwwBLl46vRkFtNxIlAu8Ut4L37Gvsf6buUn0chdqPcM1lbhimTs68eaTMQYRVEFTrU5295REvjtRzmhh2RgklkgOtcIFmT_JEnZ6oINOXYNTOYengeqCPCR_3IBk95qV1-ntWaZmb9mL0KHg77kKw0jJZQ3kGmInLwDKYV6qmMBSyjggr0gpgjD1JxcWUrfZBTJEssa0tAL4g8GEyVBv8oNbeYDrfsv_0YMgr5nbYhCrDJus58xFEepap9868ZkN7k1oGfXuTtSS9C-XTgOx12-_ni2p2Fb4TR4v1Ypt7V8EoOJEXG8T8q-XVhPYBiIVzSlM80ayX8AqtaSTrB2YFm8pTpZqzlh0IvP0UpD67v0Q8_OtU6JPytrGBn1EAElAJk74KxIrRdiQpUV7WNcXqP1n-XUmNyMNWCFoEqM44DHKBmQwuLSB_zYEx_IkDtYjsw5Kqq-t7gwzP-ZZhfGFME8IcEQg-HSIflwzzbcqMlDLldzdyQjM9KOLQN6F9rmzssBuI2VTLzH90Tble5VMJ6Owxf2KIfLYY5TNioY8zsUzEBN5i9NlskgCVDkO64cN4_uLoWgnKlSUuNDiv10kfErOVyvE0Dv54pT0j5nnazQ3iZNqxMvNYqYVzfLVUYEbEWA8mjvyrSV6PPnBdMUSi0OUKTCXLQiv76VAkFcDYr1RTfiNHv7ASlyXH9VOFaY_-c1pVeWNGv0qOLXEcZvnKJWU0d41txL0IKVGOstc0jaauXekTpwzg1AKP5wJXfMemwW46r45nHV9vTaENFY7bk0m07byS9xBi6I4xqcNy_i2UbvUj5hjD9eaIMRaFIIEdXohfr_g96sME7_pUdjOKwjnFJQjEhsL5RK_Wqkfcgh61gM2DJJtBBv0uf_2vYmU4jtdwHGIG4tYwUhxVS_elIzI5dLytWDjxiRkHNJzUV4cG3BkOACNpMJ9sW0PXWk8-tiK16dVLy29lHEkMwPT_w4vCw5lEe5LFy1gds772dM0O2m-wkU5SMYZZkXHibpUVgzPP_WrFJ12dkZCd_1K41Vy6COD4R-jz_7WZ2F7CyUu07odvDvXkZn7vfJwTbNRNiwNcwlKSrNBzFmAki0VDj30jSAKcRkMd9znKinOU6rFHT2D91d9p7hhMDpnNbxlV7Oz1Oe4hqUB2JI2uCjRyvkpEmzJXXuNlTDhZp0BebhA7mwLFOEBxJD_yEmdc1_VntOQDWmR3odGHBOWm01x-A-zh2ErXnjVYLPaJRNqa-JHv0plUQeldGcHMeNJtYc0vhMjI1w9NSwdeWeSDMPNnoJZys7WyhJKrUdr5qhoEGE6TZH9XX9AIysEfHlpjScF2PqMCLcOyIDsM3wpB0BAzODg1y5s0kBzrS7LD8-Rzj41su-x-Lo3tEV4P_wQOwbEYb8I5LcT1qLeJRZnLKyDTESGWFI40D4JA6Yx2hXrQTWuV_xpUlYmOurCQkmEd3bDc6h-T05u4jJ_PHdhFVxxOMYEDo1DKigpL6I5Sbw27XyoI-iKxaKNOTBkEUREKA-4hs_Ic1F0zLEd69-CMtgCMypxUMj5KF0DPxo/https://www.amazon.com/stores/page/3181C670-92CE-4090-BDEC-F3D886CF15EE/?_encoding=UTF8&store_ref=SB_A03787393M68C138GUAZM-A102589020C755RYY3KKC&pd_rd_plhdr=t&aaxitk=947b9b8db3d799672b7655d1d04ce2f9&hsa_cr_id=0&lp_asins=1806475693%2C1806475685&lp_query=certified%20elevator%20technician%20exam&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb1_bkgd&pd_rd_w=L68Qx&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=G5WF26RBYRAWMW08JJMH&pd_rd_wg=9anbo&pd_rd_r=c8d8d634-15c8-475a-97a2-972b1c83ff18
+                          - link "CompTIA Made Simple" [ref=f45e1912] [cursor=pointer]:
+                            - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JJOl1BBUl82QGykb6pQa-V0AAAGfLKKKgQEAAAH2AQBvbm9fdHhuX2JpZDUgICBvbm9fdHhuX2ltcDIgICAq-hpt/clv1c_ek-IBPHXLcTWXmxht19p7WbeGXTDGkS0atQm6lPrPk-sc2lvlm6bP5KGYhRaQ0a5KAQd2BsmK9W3b9fcS5HZw9gKSeWoW8uq-WwsuMLPHtRXDwTuJlwwBLl46vRkFtNxIlAu8Ut4L37Gvsf6buUn0chdqPcM1lbhimTs68eaTMQYRVEFTrU5295REvjtRzmhh2RgklkgOtcIFmT_JEnZ6oINOXYNTOYengeqCPCR_3IBk95qV1-ntWaZmb9mL0KHg77kKw0jJZQ3kGmInLwDKYV6qmMBSyjggr0gpgjD1JxcWUrfZBTJEssa0tAL4g8GEyVBv8oNbeYDrfsv_0YMgr5nbYhCrDJus58xFEepap9868ZkN7k1oGfXuTtSS9C-XTgOx12-_ni2p2Fb4TR4v1Ypt7V8EoOJEXG8T8q-XVhPYBiIVzSlM80ayX8AqtaSTrB2YFm8pTpZqzlh0IvP0UpD67v0Q8_OtU6JPytrGBn1EAElAJk74KxIrRdiQpUV7WNcXqP1n-XUmNyMNWCFoEqM44DHKBmQwuLSB_zYEx_IkDtYjsw5Kqq-t7gwzP-ZZhfGFME8IcEQg-HSIflwzzbcqMlDLldzdyQjM9KOLQN6F9rmzssBuI2VTLzH90Tble5VMJ6Owxf2KIfLYY5TNioY8zsUzEBN5i9NlskgCVDkO64cN4_uLoWgnKlSUuNDiv10kfErOVyvE0Dv54pT0j5nnazQ3iZNqxMvNYqYVzfLVUYEbEWA8mjvyrSV6PPnBdMUSi0OUKTCXLQiv76VAkFcDYr1RTfiNHv7ASlyXH9VOFaY_-c1pVeWNGv0qOLXEcZvnKJWU0d41txL0IKVGOstc0jaauXekTpwzg1AKP5wJXfMemwW46r45nHV9vTaENFY7bk0m07byS9xBi6I4xqcNy_i2UbvUj5hjD9eaIMRaFIIEdXohfr_g96sME7_pUdjOKwjnFJQjEhsL5RK_Wqkfcgh61gM2DJJtBBv0uf_2vYmU4jtdwHGIG4tYwUhxVS_elIzI5dLytWDjxiRkHNJzUV4cG3BkOACNpMJ9sW0PXWk8-tiK16dVLy29lHEkMwPT_w4vCw5lEe5LFy1gds772dM0O2m-wkU5SMYZZkXHibpUVgzPP_WrFJ12dkZCd_1K41Vy6COD4R-jz_7WZ2F7CyUu07odvDvXkZn7vfJwTbNRNiwNcwlKSrNBzFmAki0VDj30jSAKcRkMd9znKinOU6rFHT2D91d9p7hhMDpnNbxlV7Oz1Oe4hqUB2JI2uCjRyvkpEmzJXXuNlTDhZp0BebhA7mwLFOEBxJD_yEmdc1_VntOQDWmR3odGHBOWm01x-A-zh2ErXnjVYLPaJRNqa-JHv0plUQeldGcHMeNJtYc0vhMjI1w9NSwdeWeSDMPNnoJZys7WyhJKrUdr5qhoEGE6TZH9XX9AIysEfHlpjScF2PqMCLcOyIDsM3wpB0BAzODg1y5s0kBzrS7LD8-Rzj41su-x-Lo3tEV4P_wQOwbEYb8I5LcT1qLeJRZnLKyDTESGWFI40D4JA6Yx2hXrQTWuV_xpUlYmOurCQkmEd3bDc6h-T05u4jJ_PHdhFVxxOMYEDo1DKigpL6I5Sbw27XyoI-iKxaKNOTBkEUREKA-4hs_Ic1F0zLEd69-CMtgCMypxUMj5KF0DPxo/https://www.amazon.com/stores/page/3181C670-92CE-4090-BDEC-F3D886CF15EE/?_encoding=UTF8&store_ref=SB_A03787393M68C138GUAZM-A102589020C755RYY3KKC&pd_rd_plhdr=t&aaxitk=947b9b8db3d799672b7655d1d04ce2f9&hsa_cr_id=0&lp_asins=1806475693%2C1806475685&lp_query=certified%20elevator%20technician%20exam&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb1_hl&pd_rd_w=L68Qx&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=G5WF26RBYRAWMW08JJMH&pd_rd_wg=9anbo&pd_rd_r=c8d8d634-15c8-475a-97a2-972b1c83ff18
+                            - generic [ref=f45e1914]:
+                              - generic [ref=f45e1915]: CompTIA Made Simple
+                              - generic [ref=f45e1916]: CompTIA Made Simple
+          - generic [ref=f45e1922]:
+            - heading "Need help?" [level=2] [ref=f45e1925]
+            - generic [ref=f45e1926]:
+              - link "Visit the help section" [ref=f45e1927] [cursor=pointer]:
+                - /url: /gp/help/customer/display.html?nodeId=468556
+              - text: or
+              - link "contact us" [ref=f45e1928] [cursor=pointer]:
+                - /url: /gp/help/customer/contact-us
+          - generic [ref=f45e1931]:
+            - iframe [ref=f45e1932]:
+              - generic [ref=f46e4]:
+                - 'link "EPA 608 Exam Study Guide: Complete EPA 608 Certification Study Guide for HVAC Technicians – Core, Type I, II & III Exam Prep with Refrigeration Principles, Safety Procedures, and 2 Full-Length Tests" [ref=f46e7] [cursor=pointer]':
+                  - /url: https://aax-events-cell01-cf.us-east.ono.axp.amazon-adsystem.com/x/c/RLdKwmIDKemQpD7uRXa8wBIAAAGfLKKKrwEAAAH0AQBvbm9fdHhuX2JpZDIgICBvbm9fdHhuX2ltcDEgICDbQe3K/clv1c_ek8OM3GX57OOBXc78KNgPdyrPHh_VEK6RmD5DjuO_WsH8rYp5jGA5ITKIAbq7tXKxo4PPUW8pu7ZpYIwsObO85jPFUVz4oFIBiKprLWqIHmEqbyef0tDIZbpLE-6Y9vnWRsMDgZ4Kl-AitV8-ZXC_IxZmmx04OleOuU2AR8QUqphSCpBa5SKg7Gza_z1VMk15tcBlPi4lNX73kmRxUMN_t82aVLSiBXdeGKS3ZXLdjX8qh7zB61YfVEy4-ekp7rePmHO1uH1x_pNyCnnA7ECJP4dnOUn56YnpcpQws4MbhXCBWPekbgOEjxn5mMjgrH9HtJd9pqSN8n-iF7Bk56oF9pr8L40BhkHAgC1c7QBYW1p8b4KoCAOblrjOFTLm-lco-c/https://www.amazon.com/sspa/click?ie=UTF8&spc=MTo4ODkzNzU1NzgyOTA4NTg6MTc4MzE2MDI3NzpzcF9zZWFyY2hfZm9vdGVyX3NoYXJlZDozMDEwMzY0MjE5MTA3MDI6Ojo6&url=%2Fdp%2FB0FXG5YM2W%2Fref%3Dsspa_dk_bot_sx_aax_0%3Fpsc%3D1%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfZm9vdGVyX3NoYXJlZA
+                - generic [ref=f46e8]:
+                  - 'img "EPA 608 Exam Study Guide: Complete EPA 608 Certification Study Guide for HVAC Technicians – Core, Type I, II & III Exam Prep with Refrigeration Principles, Safety Procedures, and 2 Full-Length Tests" [ref=f46e10]'
+                  - generic [ref=f46e11]:
+                    - generic [ref=f46e12]: "EPA 608 Exam Study Guide: Complete EPA 608 Certification Study Guide for HVAC Technicians –..."
+                    - generic [ref=f46e13]: INR 2,959.51
+                  - link "Shop now" [ref=f46e16] [cursor=pointer]:
+                    - /url: https://aax-events-cell01-cf.us-east.ono.axp.amazon-adsystem.com/x/c/RLdKwmIDKemQpD7uRXa8wBIAAAGfLKKKrwEAAAH0AQBvbm9fdHhuX2JpZDIgICBvbm9fdHhuX2ltcDEgICDbQe3K/clv1c_ek8OM3GX57OOBXc78KNgPdyrPHh_VEK6RmD5DjuO_WsH8rYp5jGA5ITKIAbq7tXKxo4PPUW8pu7ZpYIwsObO85jPFUVz4oFIBiKprLWqIHmEqbyef0tDIZbpLE-6Y9vnWRsMDgZ4Kl-AitV8-ZXC_IxZmmx04OleOuU2AR8QUqphSCpBa5SKg7Gza_z1VMk15tcBlPi4lNX73kmRxUMN_t82aVLSiBXdeGKS3ZXLdjX8qh7zB61YfVEy4-ekp7rePmHO1uH1x_pNyCnnA7ECJP4dnOUn56YnpcpQws4MbhXCBWPekbgOEjxn5mMjgrH9HtJd9pqSN8n-iF7Bk56oF9pr8L40BhkHAgC1c7QBYW1p8b4KoCAOblrjOFTLm-lco-c/https://www.amazon.com/sspa/click?ie=UTF8&spc=MTo4ODkzNzU1NzgyOTA4NTg6MTc4MzE2MDI3NzpzcF9zZWFyY2hfZm9vdGVyX3NoYXJlZDozMDEwMzY0MjE5MTA3MDI6Ojo6&url=%2Fdp%2FB0FXG5YM2W%2Fref%3Dsspa_dk_bot_sx_aax_0%3Fpsc%3D1%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfZm9vdGVyX3NoYXJlZA
+            - button "Leave feedback on Sponsored ad" [ref=f45e1934] [cursor=pointer]:
+              - generic [ref=f45e1935]: Sponsored
+        - link "Go back to filtering menu" [ref=f45e1937] [cursor=pointer]:
+          - /url: "#s-skipLinkTargetForFilterOptions"
+      - generic [ref=f45e1939]:
+        - link "Skip to main search results" [ref=f45e1940] [cursor=pointer]:
+          - /url: "#s-skipLinkTargetForMainSearchResults"
+        - generic [ref=f45e1946]:
+          - group "Book Format" [ref=f45e1947]:
+            - heading "Book Format" [level=2] [ref=f45e1948]
+            - list "Book Format" [ref=f45e1949]:
+              - listitem [ref=f45e1950]:
+                - link "Paperback" [ref=f45e1952] [cursor=pointer]:
+                  - /url: /s?k=certified+elevator+technician+exam&rh=p_n_feature_browse-bin%3A2656022011&dc&qid=1783160277&rnid=618072011&ref=sr_nr_p_n_feature_browse-bin_1&ds=v1%3A1xryKe7Pr19psMxW2ZJ37ti0sG60F%2FTOTXlKkVXAuWI
+              - listitem [ref=f45e1953]:
+                - link "Large Print" [ref=f45e1955] [cursor=pointer]:
+                  - /url: /s?k=certified+elevator+technician+exam&rh=p_n_feature_browse-bin%3A14725254011&dc&qid=1783160277&rnid=618072011&ref=sr_nr_p_n_feature_browse-bin_2&ds=v1%3Aimz8wkR4NqMdgKvaCTT5MjyXzvS9GhyxF0gGwXLILmo
+              - listitem [ref=f45e1956]:
+                - link "Kindle Edition" [ref=f45e1958] [cursor=pointer]:
+                  - /url: /s?k=certified+elevator+technician+exam&rh=p_n_feature_browse-bin%3A618073011&dc&qid=1783160277&rnid=618072011&ref=sr_nr_p_n_feature_browse-bin_3&ds=v1%3AzkS6nzamEbiBkl7r3JjE771Lusq1BxPFMm1LhkUTMs4
+          - group "Condition" [ref=f45e1959]:
+            - heading "Condition" [level=2] [ref=f45e1960]
+            - list "Condition" [ref=f45e1961]:
+              - listitem [ref=f45e1962]:
+                - link "New" [ref=f45e1964] [cursor=pointer]:
+                  - /url: /s?k=certified+elevator+technician+exam&rh=p_n_condition-type%3A1294423011&dc&qid=1783160277&rnid=1294421011&ref=sr_nr_p_n_condition-type_1&ds=v1%3AGFVIxDJKguWO5gJRehIN%2B8g%2BFI9w5SGVi3BMvmOiUEE
+          - group "Book Language" [ref=f45e1965]:
+            - heading "Book Language" [level=2] [ref=f45e1966]
+            - list "Book Language" [ref=f45e1967]:
+              - listitem [ref=f45e1968]:
+                - link "Apply English filter to narrow results" [ref=f45e1970] [cursor=pointer]:
+                  - /url: /s?k=certified+elevator+technician+exam&rh=p_n_feature_twenty-five_browse-bin%3A3291437011&dc&qid=1783160277&rnid=3291435011&ref=sr_nr_p_n_feature_twenty-five_browse-bin_1&ds=v1%3A%2FQ%2FuLMgBfjAAXvg04i9yEgXF8eh1pQ4lNYVsTCt9Skg
+                  - checkbox [ref=f45e1973]
+                  - text: English
+          - group "New Releases" [ref=f45e1975]:
+            - heading "New Releases" [level=2] [ref=f45e1976]
+            - list "New Releases" [ref=f45e1977]:
+              - listitem [ref=f45e1978]:
+                - link "Last 30 days" [ref=f45e1980] [cursor=pointer]:
+                  - /url: /s?k=certified+elevator+technician+exam&rh=p_n_publication_date%3A1250226011&dc&qid=1783160277&rnid=1250225011&ref=sr_nr_p_n_publication_date_1&ds=v1%3AJpLX2%2FqHaaI%2FD34qHWZ6rbv6X1UBQqyhRBFQ2DvEBzo
+              - listitem [ref=f45e1981]:
+                - link "Last 90 days" [ref=f45e1983] [cursor=pointer]:
+                  - /url: /s?k=certified+elevator+technician+exam&rh=p_n_publication_date%3A1250227011&dc&qid=1783160277&rnid=1250225011&ref=sr_nr_p_n_publication_date_2&ds=v1%3AKLDeq5Kh5q%2FWBg1wbQwA8NNBrjSZgB5pgRZvZUb7x1A
+          - group "Series Status" [ref=f45e1984]:
+            - heading "Series Status" [level=2] [ref=f45e1985]
+            - list "Series Status" [ref=f45e1986]:
+              - listitem [ref=f45e1987]:
+                - link "Not in a Series" [ref=f45e1989] [cursor=pointer]:
+                  - /url: /s?k=certified+elevator+technician+exam&rh=p_n_feature_twenty-four_browse-bin%3A122131752011&dc&qid=1783160277&rnid=122131749011&ref=sr_nr_p_n_feature_twenty-four_browse-bin_1&ds=v1%3Ag1jQb%2BDVhvKOv2hMavwt6kfzWf0ZKmJUrwLKZ5VwPYY
+          - group "Department" [ref=f45e1990]:
+            - heading "Department" [level=2] [ref=f45e1991]
+            - list "Department" [ref=f45e1992]:
+              - listitem [ref=f45e1993]:
+                - link "Books" [ref=f45e1995] [cursor=pointer]:
+                  - /url: /s?k=certified+elevator+technician+exam&rh=n%3A283155&dc&qid=1783160277&rnid=2941120011&ref=sr_nr_n_1&ds=v1%3AxzFXj9zIJHZGBozxs28r1hdJ6uYnL34KWEV3jaGlIJ4
+              - list [ref=f45e1996]:
+                - listitem [ref=f45e1997]:
+                  - link "Professional & Career Test Guides" [ref=f45e1999] [cursor=pointer]:
+                    - /url: /s?k=certified+elevator+technician+exam&rh=n%3A283155%2Cn%3A11657&dc&qid=1783160277&rnid=2941120011&ref=sr_nr_n_2&ds=v1%3AFfSGYr7vNkn2slrSO0L4Im8nOmhKep1On8Ha2M2p918
+                - list
+                - listitem [ref=f45e2000]:
+                  - link "Study Guides & Workbooks" [ref=f45e2002] [cursor=pointer]:
+                    - /url: /s?k=certified+elevator+technician+exam&rh=n%3A283155%2Cn%3A5267723011&dc&qid=1783160277&rnid=2941120011&ref=sr_nr_n_3&ds=v1%3AJXGSOpTc2ZzRvF6snPV7YI4ciAdvGHQsE75ZXtN4rYI
+                - list
+                - listitem [ref=f45e2003]:
+                  - link "Study & Test-Taking Skills" [ref=f45e2005] [cursor=pointer]:
+                    - /url: /s?k=certified+elevator+technician+exam&rh=n%3A283155%2Cn%3A17745841011&dc&qid=1783160277&rnid=2941120011&ref=sr_nr_n_4&ds=v1%3A7HVgxa1c2ao1fQUKJ1vo9yAGZNah4nyYJfJKEtu0qpI
+                - list
+                - listitem [ref=f45e2006]:
+                  - link "Engineering" [ref=f45e2008] [cursor=pointer]:
+                    - /url: /s?k=certified+elevator+technician+exam&rh=n%3A283155%2Cn%3A173515&dc&qid=1783160277&rnid=2941120011&ref=sr_nr_n_5&ds=v1%3Alr0SNsP8OIuFB8urfHxHNqyjjrpPmhX1xDaqP%2FcpZSA
+                - list
+                - listitem [ref=f45e2009]:
+                  - link "Schools & Teaching" [ref=f45e2011] [cursor=pointer]:
+                    - /url: /s?k=certified+elevator+technician+exam&rh=n%3A283155%2Cn%3A5267708011&dc&qid=1783160277&rnid=2941120011&ref=sr_nr_n_6&ds=v1%3AwTMsihxfhOMZdqFssQ9Chl4vep3fvpzcNrK8GUuYdzg
+                - list
+                - listitem [ref=f45e2012]:
+                  - link "Computer & Technology Certification Guides" [ref=f45e2014] [cursor=pointer]:
+                    - /url: /s?k=certified+elevator+technician+exam&rh=n%3A283155%2Cn%3A3448&dc&qid=1783160277&rnid=2941120011&ref=sr_nr_n_7&ds=v1%3Al7x4%2Ff5UabhHFVL7FonDMIc6KiBzc4I3ShTVmbFG6%2Fo
+                - list
+              - listitem [ref=f45e2015]:
+                - link "Kindle Store" [ref=f45e2017] [cursor=pointer]:
+                  - /url: /s?k=certified+elevator+technician+exam&rh=n%3A133140011&dc&qid=1783160277&rnid=2941120011&ref=sr_nr_n_8&ds=v1%3AVtznoUUhZ%2FK4cHbxNRlFt73bIwjv5F%2BksYEDUhxz7dU
+              - list [ref=f45e2018]:
+                - listitem [ref=f45e2019]:
+                  - link "Education & Teaching" [ref=f45e2021] [cursor=pointer]:
+                    - /url: /s?k=certified+elevator+technician+exam&rh=n%3A133140011%2Cn%3A158125011&dc&qid=1783160277&rnid=2941120011&ref=sr_nr_n_9&ds=v1%3AbWWVd%2Bpr8ejB3NH8TjgtJtcHfS%2Fs62JFXRDmcN%2FjH5s
+                - list
+  - complementary "Your recently viewed items and featured recommendations"
+  - generic [ref=f45e2022]:
+    - button "Back to top" [ref=f45e2023] [cursor=pointer]:
+      - generic [ref=f45e2024]: Back to top
+    - generic [ref=f45e2025]:
+      - generic [ref=f45e2026]:
+        - heading "Get to Know Us" [level=6] [ref=f45e2027]
+        - list [ref=f45e2028]:
+          - listitem [ref=f45e2029]:
+            - link "Careers" [ref=f45e2030] [cursor=pointer]:
+              - /url: https://www.amazon.jobs
+          - listitem [ref=f45e2031]:
+            - link "Blog" [ref=f45e2032] [cursor=pointer]:
+              - /url: https://blog.aboutamazon.com/?utm_source=gateway&utm_medium=footer
+          - listitem [ref=f45e2033]:
+            - link "About Amazon" [ref=f45e2034] [cursor=pointer]:
+              - /url: https://www.aboutamazon.com/?utm_source=gateway&utm_medium=footer
+          - listitem [ref=f45e2035]:
+            - link "Investor Relations" [ref=f45e2036] [cursor=pointer]:
+              - /url: https://www.amazon.com/ir
+          - listitem [ref=f45e2037]:
+            - link "Amazon Devices" [ref=f45e2038] [cursor=pointer]:
+              - /url: /gp/browse.html?node=2102313011&ref_=footer_devices
+          - listitem [ref=f45e2039]:
+            - link "Amazon Science" [ref=f45e2040] [cursor=pointer]:
+              - /url: https://www.amazon.science
+      - generic [ref=f45e2042]:
+        - heading "Make Money with Us" [level=6] [ref=f45e2043]
+        - list [ref=f45e2044]:
+          - listitem [ref=f45e2045]:
+            - link "Sell products on Amazon" [ref=f45e2046] [cursor=pointer]:
+              - /url: https://services.amazon.com/sell.html?ld=AZFSSOA&ref_=footer_soa
+          - listitem [ref=f45e2047]:
+            - link "Sell on Amazon Business" [ref=f45e2048] [cursor=pointer]:
+              - /url: https://services.amazon.com/amazon-business.html?ld=usb2bunifooter&ref_=footer_b2b
+          - listitem [ref=f45e2049]:
+            - link "Sell apps on Amazon" [ref=f45e2050] [cursor=pointer]:
+              - /url: https://developer.amazon.com
+          - listitem [ref=f45e2051]:
+            - link "Become an Affiliate" [ref=f45e2052] [cursor=pointer]:
+              - /url: https://affiliate-program.amazon.com/
+          - listitem [ref=f45e2053]:
+            - link "Advertise Your Products" [ref=f45e2054] [cursor=pointer]:
+              - /url: https://advertising.amazon.com/?ref=ext_amzn_ftr
+          - listitem [ref=f45e2055]:
+            - link "Self-Publish with Us" [ref=f45e2056] [cursor=pointer]:
+              - /url: /gp/seller-account/mm-summary-page.html?ld=AZFooterSelfPublish&topic=200260520&ref_=footer_publishing
+          - listitem [ref=f45e2057]:
+            - link "Host an Amazon Hub" [ref=f45e2058] [cursor=pointer]:
+              - /url: https://go.thehub-amazon.com/amazon-hub-locker
+          - listitem [ref=f45e2059]:
+            - text: ›
+            - link "See More Make Money with Us" [ref=f45e2060] [cursor=pointer]:
+              - /url: /b/?node=18190131011&ld=AZUSSOA-seemore&ref_=footer_seemore
+      - generic [ref=f45e2062]:
+        - heading "Amazon Payment Products" [level=6] [ref=f45e2063]
+        - list [ref=f45e2064]:
+          - listitem [ref=f45e2065]:
+            - link "Amazon Business Card" [ref=f45e2066] [cursor=pointer]:
+              - /url: /dp/B07984JN3L?plattr=ACOMFO&ie=UTF-8
+          - listitem [ref=f45e2067]:
+            - link "Shop with Points" [ref=f45e2068] [cursor=pointer]:
+              - /url: /gp/browse.html?node=16218619011&ref_=footer_swp
+          - listitem [ref=f45e2069]:
+            - link "Reload Your Balance" [ref=f45e2070] [cursor=pointer]:
+              - /url: /dp/B0CHTVMXZJ?th=1?ref_=footer_reload_us
+          - listitem [ref=f45e2071]:
+            - link "Amazon Currency Converter" [ref=f45e2072] [cursor=pointer]:
+              - /url: /gp/browse.html?node=388305011&ref_=footer_tfx
+      - generic [ref=f45e2074]:
+        - heading "Let Us Help You" [level=6] [ref=f45e2075]
+        - list [ref=f45e2076]:
+          - listitem [ref=f45e2077]:
+            - link "Amazon and COVID-19" [ref=f45e2078] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?nodeId=GDFU3JS5AL6SYHRD&ref_=footer_covid
+          - listitem [ref=f45e2079]:
+            - link "Your Account" [ref=f45e2080] [cursor=pointer]:
+              - /url: https://www.amazon.com/gp/css/homepage.html?ref_=footer_ya
+          - listitem [ref=f45e2081]:
+            - link "Your Orders" [ref=f45e2082] [cursor=pointer]:
+              - /url: https://www.amazon.com/gp/css/order-history?ref_=footer_yo
+          - listitem [ref=f45e2083]:
+            - link "Shipping Rates & Policies" [ref=f45e2084] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?nodeId=468520&ref_=footer_shiprates
+          - listitem [ref=f45e2085]:
+            - link "Returns & Replacements" [ref=f45e2086] [cursor=pointer]:
+              - /url: /gp/css/returns/homepage.html?ref_=footer_hy_f_4
+          - listitem [ref=f45e2087]:
+            - link "Manage Your Content and Devices" [ref=f45e2088] [cursor=pointer]:
+              - /url: /gp/digital/fiona/manage?ref_=footer_myk
+          - listitem [ref=f45e2089]:
+            - link "Help" [ref=f45e2090] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?nodeId=508510&ref_=footer_gw_m_b_he
+    - generic [ref=f45e2092]:
+      - link "Amazon US Home" [ref=f45e2095] [cursor=pointer]:
+        - /url: /?ref_=footer_logo
+      - generic [ref=f45e2098]:
+        - generic [ref=f45e2099]:
+          - link "Choose a language for shopping. Current selection is English." [ref=f45e2100] [cursor=pointer]:
+            - /url: /customer-preferences/edit?ie=UTF8&preferencesReturnUrl=%2F&ref_=footer_lang
+            - generic [ref=f45e2102]: English
+          - button "Expand to Change Language or Country" [ref=f45e2103] [cursor=pointer]
+        - link "₹ INR - Indian Rupee" [ref=f45e2104] [cursor=pointer]:
+          - /url: /customer-preferences/edit?ie=UTF8&ref_=footer_cop&preferencesReturnUrl=%2Fs%3Fk%3Dcertified%2Belevator%2Btechnician%2Bexams
+          - generic [ref=f45e2105]: ₹
+          - generic [ref=f45e2106]: INR - Indian Rupee
+        - button "Choose a country/region for shopping. The current selection is United States." [ref=f45e2107] [cursor=pointer]:
+          - generic [ref=f45e2109]: United States
+    - navigation "More on Amazon" [ref=f45e2110]:
+      - generic "More on Amazon" [ref=f45e2111]:
+        - list [ref=f45e2112]:
+          - listitem [ref=f45e2113]:
+            - link "Amazon Music Stream millions of songs" [ref=f45e2114] [cursor=pointer]:
+              - /url: https://music.amazon.com?ref=dm_aff_amz_com
+              - heading "Amazon Music" [level=5] [ref=f45e2115]
+              - generic [ref=f45e2116]:
+                - text: Stream millions
+                - text: of songs
+          - listitem [ref=f45e2117]
+          - listitem [ref=f45e2118]:
+            - link "Amazon Ads Reach customers wherever they spend their time" [ref=f45e2119] [cursor=pointer]:
+              - /url: https://advertising.amazon.com/?ref=footer_advtsing_amzn_com
+              - heading "Amazon Ads" [level=5] [ref=f45e2120]
+              - generic [ref=f45e2121]:
+                - text: Reach customers
+                - text: wherever they
+                - text: spend their time
+          - listitem [ref=f45e2122]
+          - listitem [ref=f45e2123]:
+            - link "6pm Score deals on fashion brands" [ref=f45e2124] [cursor=pointer]:
+              - /url: https://www.6pm.com
+              - heading "6pm" [level=5] [ref=f45e2125]
+              - generic [ref=f45e2126]:
+                - text: Score deals
+                - text: on fashion brands
+          - listitem [ref=f45e2127]
+          - listitem [ref=f45e2128]:
+            - link "AbeBooks Books, art & collectibles" [ref=f45e2129] [cursor=pointer]:
+              - /url: https://www.abebooks.com
+              - heading "AbeBooks" [level=5] [ref=f45e2130]
+              - generic [ref=f45e2131]:
+                - text: Books, art
+                - text: "& collectibles"
+          - listitem [ref=f45e2132]
+          - listitem [ref=f45e2133]:
+            - link "ACX Audiobook Publishing Made Easy" [ref=f45e2134] [cursor=pointer]:
+              - /url: https://www.acx.com/
+              - heading "ACX" [level=5] [ref=f45e2135]
+              - generic [ref=f45e2136]:
+                - text: Audiobook Publishing
+                - text: Made Easy
+          - listitem [ref=f45e2137]
+          - listitem [ref=f45e2138]:
+            - link "Sell on Amazon Start a Selling Account" [ref=f45e2139] [cursor=pointer]:
+              - /url: https://sell.amazon.com/?ld=AZUSSOA-footer-aff&ref_=footer_sell
+              - heading "Sell on Amazon" [level=5] [ref=f45e2140]
+              - generic [ref=f45e2141]: Start a Selling Account
+          - listitem [ref=f45e2142]
+          - listitem [ref=f45e2143]:
+            - link "Veeqo Shipping Software Inventory Management" [ref=f45e2144] [cursor=pointer]:
+              - /url: https://www.veeqo.com/?utm_source=amazon&utm_medium=website&utm_campaign=footer
+              - heading "Veeqo" [level=5] [ref=f45e2145]
+              - generic [ref=f45e2146]:
+                - text: Shipping Software
+                - text: Inventory Management
+        - list [ref=f45e2147]:
+          - listitem [ref=f45e2148]:
+            - link "Amazon Business Everything For Your Business" [ref=f45e2149] [cursor=pointer]:
+              - /url: /business?ref_=footer_retail_b2b
+              - heading "Amazon Business" [level=5] [ref=f45e2150]
+              - generic [ref=f45e2151]:
+                - text: Everything For
+                - text: Your Business
+          - listitem [ref=f45e2152]
+          - listitem [ref=f45e2153]:
+            - link "AmazonGlobal Ship Orders Internationally" [ref=f45e2154] [cursor=pointer]:
+              - /url: /gp/browse.html?node=20338496011&ref_=footer_amazonglobal
+              - heading "AmazonGlobal" [level=5] [ref=f45e2155]
+              - generic [ref=f45e2156]:
+                - text: Ship Orders
+                - text: Internationally
+          - listitem [ref=f45e2157]
+          - listitem [ref=f45e2158]:
+            - link "Amazon Web Services Scalable Cloud Computing Services" [ref=f45e2159] [cursor=pointer]:
+              - /url: https://aws.amazon.com/what-is-cloud-computing/?sc_channel=EL&sc_campaign=amazonfooter
+              - heading "Amazon Web Services" [level=5] [ref=f45e2160]
+              - generic [ref=f45e2161]:
+                - text: Scalable Cloud
+                - text: Computing Services
+          - listitem [ref=f45e2162]
+          - listitem [ref=f45e2163]:
+            - link "Audible Listen to Books & Original Audio Performances" [ref=f45e2164] [cursor=pointer]:
+              - /url: https://www.audible.com
+              - heading "Audible" [level=5] [ref=f45e2165]
+              - generic [ref=f45e2166]:
+                - text: Listen to Books & Original
+                - text: Audio Performances
+          - listitem [ref=f45e2167]
+          - listitem [ref=f45e2168]:
+            - link "Box Office Mojo Find Movie Box Office Data" [ref=f45e2169] [cursor=pointer]:
+              - /url: https://www.boxofficemojo.com/?ref_=amzn_nav_ftr
+              - heading "Box Office Mojo" [level=5] [ref=f45e2170]
+              - generic [ref=f45e2171]:
+                - text: Find Movie
+                - text: Box Office Data
+          - listitem [ref=f45e2172]
+          - listitem [ref=f45e2173]:
+            - link "Goodreads Book reviews & recommendations" [ref=f45e2174] [cursor=pointer]:
+              - /url: https://www.goodreads.com
+              - heading "Goodreads" [level=5] [ref=f45e2175]
+              - generic [ref=f45e2176]:
+                - text: Book reviews
+                - text: "& recommendations"
+          - listitem [ref=f45e2177]
+          - listitem [ref=f45e2178]:
+            - link "IMDb Movies, TV & Celebrities" [ref=f45e2179] [cursor=pointer]:
+              - /url: https://www.imdb.com
+              - heading "IMDb" [level=5] [ref=f45e2180]
+              - generic [ref=f45e2181]:
+                - text: Movies, TV
+                - text: "& Celebrities"
+        - list [ref=f45e2182]:
+          - listitem [ref=f45e2183]:
+            - link "IMDbPro Get Info Entertainment Professionals Need" [ref=f45e2184] [cursor=pointer]:
+              - /url: https://pro.imdb.com?ref_=amzn_nav_ftr
+              - heading "IMDbPro" [level=5] [ref=f45e2185]
+              - generic [ref=f45e2186]:
+                - text: Get Info Entertainment
+                - text: Professionals Need
+          - listitem [ref=f45e2187]
+          - listitem [ref=f45e2188]:
+            - link "Kindle Direct Publishing Indie Digital & Print Publishing Made Easy" [ref=f45e2189] [cursor=pointer]:
+              - /url: https://kdp.amazon.com
+              - heading "Kindle Direct Publishing" [level=5] [ref=f45e2190]
+              - generic [ref=f45e2191]:
+                - text: Indie Digital & Print Publishing
+                - text: Made Easy
+          - listitem [ref=f45e2192]
+          - listitem [ref=f45e2193]:
+            - link "Prime Video Direct Video Distribution Made Easy" [ref=f45e2194] [cursor=pointer]:
+              - /url: https://videodirect.amazon.com/home/landing
+              - heading "Prime Video Direct" [level=5] [ref=f45e2195]
+              - generic [ref=f45e2196]:
+                - text: Video Distribution
+                - text: Made Easy
+          - listitem [ref=f45e2197]
+          - listitem [ref=f45e2198]:
+            - link "Shopbop Designer Fashion Brands" [ref=f45e2199] [cursor=pointer]:
+              - /url: https://www.shopbop.com
+              - heading "Shopbop" [level=5] [ref=f45e2200]
+              - generic [ref=f45e2201]:
+                - text: Designer
+                - text: Fashion Brands
+          - listitem [ref=f45e2202]
+          - listitem [ref=f45e2203]:
+            - link "Woot! Deals and Shenanigans" [ref=f45e2204] [cursor=pointer]:
+              - /url: https://www.woot.com/
+              - heading "Woot!" [level=5] [ref=f45e2205]
+              - generic [ref=f45e2206]:
+                - text: Deals and
+                - text: Shenanigans
+          - listitem [ref=f45e2207]
+          - listitem [ref=f45e2208]:
+            - link "Zappos Shoes & Clothing" [ref=f45e2209] [cursor=pointer]:
+              - /url: https://www.zappos.com
+              - heading "Zappos" [level=5] [ref=f45e2210]
+              - generic [ref=f45e2211]:
+                - text: Shoes &
+                - text: Clothing
+          - listitem [ref=f45e2212]
+          - listitem [ref=f45e2213]:
+            - link "Ring Smart Home Security Systems" [ref=f45e2214] [cursor=pointer]:
+              - /url: https://ring.com
+              - heading "Ring" [level=5] [ref=f45e2215]
+              - generic [ref=f45e2216]:
+                - text: Smart Home
+                - text: Security Systems
+        - list [ref=f45e2217]:
+          - listitem [ref=f45e2218]
+          - listitem [ref=f45e2219]
+          - listitem [ref=f45e2220]:
+            - link "eero WiFi Stream 4K Video in Every Room" [ref=f45e2221] [cursor=pointer]:
+              - /url: https://eero.com/
+              - heading "eero WiFi" [level=5] [ref=f45e2222]
+              - generic [ref=f45e2223]:
+                - text: Stream 4K Video
+                - text: in Every Room
+          - listitem [ref=f45e2224]
+          - listitem [ref=f45e2225]:
+            - link "Blink Smart Security for Every Home" [ref=f45e2226] [cursor=pointer]:
+              - /url: https://blinkforhome.com/?ref=nav_footer
+              - heading "Blink" [level=5] [ref=f45e2227]
+              - generic [ref=f45e2228]:
+                - text: Smart Security
+                - text: for Every Home
+          - listitem [ref=f45e2229]
+          - listitem [ref=f45e2230]:
+            - link "Neighbors App Real-Time Crime & Safety Alerts" [ref=f45e2231] [cursor=pointer]:
+              - /url: https://shop.ring.com/pages/neighbors-app
+              - heading "Neighbors App" [level=5] [ref=f45e2232]
+              - generic [ref=f45e2233]:
+                - text: Real-Time Crime
+                - text: "& Safety Alerts"
+          - listitem [ref=f45e2234]
+          - listitem [ref=f45e2235]:
+            - link "PillPack Pharmacy Simplified" [ref=f45e2236] [cursor=pointer]:
+              - /url: https://www.pillpack.com
+              - heading "PillPack" [level=5] [ref=f45e2237]
+              - generic [ref=f45e2238]: Pharmacy Simplified
+          - listitem [ref=f45e2239]
+          - listitem [ref=f45e2240]
+          - listitem [ref=f45e2241]
+          - listitem [ref=f45e2242]
+    - generic [ref=f45e2243]:
+      - list [ref=f45e2244]:
+        - listitem [ref=f45e2245]:
+          - link "Conditions of Use" [ref=f45e2246] [cursor=pointer]:
+            - /url: /gp/help/customer/display.html?nodeId=508088&ref_=footer_cou
+        - listitem [ref=f45e2247]:
+          - link "Privacy Notice" [ref=f45e2248] [cursor=pointer]:
+            - /url: /gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ&ref_=footer_privacy
+        - listitem [ref=f45e2249]:
+          - link "Consumer Health Data Privacy Disclosure" [ref=f45e2250] [cursor=pointer]:
+            - /url: /gp/help/customer/display.html?ie=UTF8&nodeId=TnACMrGVghHocjL8KB&ref_=footer_consumer_health_data_privacy
+        - listitem [ref=f45e2251]:
+          - link "Your Ads Privacy Choices" [ref=f45e2252] [cursor=pointer]:
+            - /url: /privacyprefs?ref_=footer_iba
+        - listitem [ref=f45e2253]
+      - generic [ref=f45e2255]: © 1996-2026, Amazon.com, Inc. or its affiliates

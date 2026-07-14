@@ -1,0 +1,50 @@
+FRONT HERO PHOTO — cover/front-art.png
+========================================
+Title (as listed on Pexels): "Industrial refinery at twilight in Rotterdam"
+URL: https://www.pexels.com/photo/industrial-refinery-at-twilight-in-rotterdam-32399141/
+Photographer: Igor Passchier
+Platform: Pexels
+License: Pexels License (free to use — commercial and non-commercial, no
+  attribution required, may be modified/edited). Full terms:
+  https://www.pexels.com/license/
+Downloaded file: pexels-photo-32399141.jpeg (full-resolution JPEG via
+  images.pexels.com direct download link)
+Original dimensions: 4834 x 3223 px (landscape), converted losslessly to
+  cover/front-art.png (same pixel dimensions, RGB, no alpha)
+Date fetched: 2026-07-13
+
+Subject: Large petrochemical pressure vessel / reactor with domed head,
+  extensive external piping and platforms, lit at blue-hour twilight —
+  Zuid-Holland refinery, Netherlands. No people, no text, no watermark, no
+  logo anywhere in the frame — verified by visual inspection at full
+  resolution and in the composed crop.
+
+Why chosen: literal pressure-vessel subject (domed-head cylindrical vessel)
+  matches the API 510 "Pressure Vessel Inspector" subject matter directly;
+  deep blue dusk sky gives clean negative space at the top of the panel for
+  the eyebrow/title text; warm lit windows at the base echo the safety-orange
+  accent without requiring a color grade.
+
+RUNNER-UP CANDIDATES saved to cover/candidates/ (all Pexels License, free
+commercial use, no attribution required):
+  1. candidate-zuidholland-dusk.jpg
+     "Industrial facility in Zuid-Holland at dusk" — Igor Passchier
+     https://www.pexels.com/photo/industrial-facility-in-zuid-holland-at-dusk-32399139/
+     4267 x 2845 px — same shoot/location as the chosen photo, wider vessel
+     cluster, slightly busier composition.
+  2. candidate-trzebinia-tower-portrait.jpg
+     "Tower of the petroleum refinery in Trzebinia, Poland" — Jakub Pabis
+     https://www.pexels.com/photo/tower-of-the-petroleum-refinery-in-trzebinia-poland-15970027/
+     3745 x 5617 px — native portrait orientation (near-exact match to the
+     6x9 front-panel aspect ratio, minimal cropping needed), daytime blue
+     sky, single tall fractionation tower.
+  3. candidate-golden-hour-tower.jpg
+     "Refinery tower at dusk" — Michael Pointner
+     https://www.pexels.com/photo/refinery-tower-at-dusk-15893881/
+     5518 x 3676 px — warm golden/orange dusk sky with steam plume, very
+     cinematic; orange sky may reduce contrast against the safety-orange
+     text accent, which is why it was not the primary pick.
+
+To swap the hero photo later: replace cover/front-art.png with any of the
+above (or a new source), keeping the filename identical — compose_cover.py
+reads cover/front-art.png directly.

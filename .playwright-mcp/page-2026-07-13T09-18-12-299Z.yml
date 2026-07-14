@@ -1,0 +1,539 @@
+- generic [ref=f25e2]:
+  - navigation "Shortcuts menu" [ref=f25e3]:
+    - heading "Skip to" [level=2] [ref=f25e4]
+    - list "Skip to" [ref=f25e5]:
+      - listitem [ref=f25e6]:
+        - link "main content" [ref=f25e7] [cursor=pointer]:
+          - /url: "#skippedLink"
+          - text: Main content
+    - separator [ref=f25e8]
+    - heading "Keyboard shortcuts" [level=2] [ref=f25e9]
+    - list "Keyboard shortcuts" [ref=f25e10]:
+      - listitem [ref=f25e11]:
+        - link "Search, alt, forward slash" [ref=f25e12] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - generic [ref=f25e13]:
+            - generic [ref=f25e14]: Search
+            - generic [ref=f25e15]:
+              - generic [ref=f25e16]: alt
+              - generic [ref=f25e17]: +
+              - generic [ref=f25e18]: /
+      - listitem [ref=f25e19]:
+        - link "Cart, shift, alt, c" [ref=f25e20] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - generic [ref=f25e21]:
+            - generic [ref=f25e22]: Cart
+            - generic [ref=f25e23]:
+              - generic [ref=f25e24]: shift
+              - generic [ref=f25e25]: +
+              - generic [ref=f25e26]: alt
+              - generic [ref=f25e27]: +
+              - generic [ref=f25e28]: C
+      - listitem [ref=f25e29]:
+        - link "Home, shift, alt, h" [ref=f25e30] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - generic [ref=f25e31]:
+            - generic [ref=f25e32]: Home
+            - generic [ref=f25e33]:
+              - generic [ref=f25e34]: shift
+              - generic [ref=f25e35]: +
+              - generic [ref=f25e36]: alt
+              - generic [ref=f25e37]: +
+              - generic [ref=f25e38]: H
+      - listitem [ref=f25e39]:
+        - link "Your orders, shift, alt, o" [ref=f25e40] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - generic [ref=f25e41]:
+            - generic [ref=f25e42]: Orders
+            - generic [ref=f25e43]:
+              - generic [ref=f25e44]: shift
+              - generic [ref=f25e45]: +
+              - generic [ref=f25e46]: alt
+              - generic [ref=f25e47]: +
+              - generic [ref=f25e48]: O
+      - listitem [ref=f25e49]:
+        - button "Show/hide shortcuts, shift, alt, z" [ref=f25e50] [cursor=pointer]:
+          - generic [ref=f25e51]:
+            - generic [ref=f25e52]: Show/Hide shortcuts
+            - generic [ref=f25e53]:
+              - generic [ref=f25e54]: shift
+              - generic [ref=f25e55]: +
+              - generic [ref=f25e56]: alt
+              - generic [ref=f25e57]: +
+              - generic [ref=f25e58]: Z
+    - generic [ref=f25e59]: To move between items, use your keyboard's up or down arrows.
+  - banner [ref=f25e65]:
+    - navigation "Primary" [ref=f25e66]:
+      - generic [ref=f25e67]:
+        - generic [ref=f25e68]:
+          - link "Amazon" [ref=f25e70] [cursor=pointer]:
+            - /url: /ref=nav_logo
+          - button "Deliver to India" [ref=f25e73] [cursor=pointer]:
+            - generic [ref=f25e75]:
+              - generic [ref=f25e76]: Deliver to
+              - generic [ref=f25e77]: India
+        - search [ref=f25e80]:
+          - generic [ref=f25e83]:
+            - generic [ref=f25e84]: All
+            - combobox "Select the department you want to search in" [ref=f25e87] [cursor=pointer]:
+              - option "All Departments" [selected]
+              - option "Arts & Crafts"
+              - option "Automotive"
+              - option "Baby"
+              - option "Beauty & Personal Care"
+              - option "Books"
+              - option "Boys' Fashion"
+              - option "Computers"
+              - option "Deals"
+              - option "Digital Music"
+              - option "Electronics"
+              - option "Girls' Fashion"
+              - option "Health & Household"
+              - option "Home & Kitchen"
+              - option "Industrial & Scientific"
+              - option "Kindle Store"
+              - option "Luggage"
+              - option "Men's Fashion"
+              - option "Movies & TV"
+              - option "Music, CDs & Vinyl"
+              - option "Pet Supplies"
+              - option "Prime Video"
+              - option "Software"
+              - option "Sports & Outdoors"
+              - option "Tools & Home Improvement"
+              - option "Toys & Games"
+              - option "Video Games"
+              - option "Women's Fashion"
+          - searchbox "Search Amazon" [ref=f25e90]: Eddie Livingston API
+          - generic "Go" [ref=f25e93] [cursor=pointer]:
+            - button "Go" [ref=f25e94]
+        - generic [ref=f25e96]:
+          - generic [ref=f25e97]:
+            - link "Choose a language for shopping in Amazon United States. The current selection is English (EN)." [ref=f25e98] [cursor=pointer]:
+              - /url: /customer-preferences/edit?ie=UTF8&preferencesReturnUrl=%2F&ref_=topnav_lang_ais
+              - generic [ref=f25e101]:
+                - img "United States" [ref=f25e102]
+                - generic [ref=f25e103]: EN
+            - button "Expand to Change Language or Country" [ref=f25e104] [cursor=pointer]
+          - generic [ref=f25e105]:
+            - link "Hello, sign in Account & Lists" [ref=f25e106] [cursor=pointer]:
+              - /url: https://www.amazon.com/ap/signin?openid.return_to=https%3A%2F%2Fwww.amazon.com%2Fs%3Fk%3DEddie%2BLivingston%2BAPI%26ref_%3Dnav_ya_signin&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=usflex&openid.mode=checkid_setup&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0
+              - generic [ref=f25e107]: Hello, sign in
+              - generic [ref=f25e109]: Account & Lists
+            - button "Expand Account and Lists" [ref=f25e110] [cursor=pointer]
+          - link "Returns & Orders" [ref=f25e111] [cursor=pointer]:
+            - /url: /gp/css/order-history?ref_=nav_orders_first
+            - generic [ref=f25e112]: Returns
+            - generic [ref=f25e113]: "& Orders"
+          - link "0 items in cart" [ref=f25e114] [cursor=pointer]:
+            - /url: /gp/cart/view.html?ref_=nav_cart
+            - generic [ref=f25e115]: "0"
+      - alertdialog "International Shopping Transition Alert" [ref=f25e118]:
+        - generic [ref=f25e119]:
+          - generic [ref=f25e123]:
+            - text: We're showing you items that ship to
+            - strong [ref=f25e124]: India
+            - text: . To see items that ship to a different country, change your delivery address.
+          - generic [ref=f25e125]:
+            - generic [ref=f25e127] [cursor=pointer]:
+              - button "Submit" [ref=f25e128]
+              - generic [ref=f25e129]: Dismiss
+            - generic [ref=f25e131] [cursor=pointer]:
+              - button "Submit" [ref=f25e132]
+              - generic [ref=f25e133]: Change Address
+      - generic [ref=f25e137]:
+        - link "Sign in" [ref=f25e138] [cursor=pointer]:
+          - /url: https://www.amazon.com/ap/signin?openid.return_to=https%3A%2F%2Fwww.amazon.com%2Fs%3Fk%3DEddie%2BLivingston%2BAPI%26ref_%3Dnav_custrec_signin&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=usflex&openid.mode=checkid_setup&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0
+        - generic [ref=f25e140]:
+          - text: New customer?
+          - link "New to Amazon? Start here to create an account" [ref=f25e141] [cursor=pointer]:
+            - /url: https://www.amazon.com/ap/register?openid.return_to=https%3A%2F%2Fwww.amazon.com%2Fs%2F%3F_encoding%3DUTF8%26k%3DEddie%2520Livingston%2520API%26ref_%3Dnav_custrec_newcust&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=usflex&openid.mode=checkid_setup&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0
+            - text: Start here.
+      - generic [ref=f25e146]:
+        - button "Open All Categories Menu" [ref=f25e148] [cursor=pointer]:
+          - generic [ref=f25e150]: All
+        - list [ref=f25e154]:
+          - listitem [ref=f25e155]:
+            - link "Today's Deals" [ref=f25e157] [cursor=pointer]:
+              - /url: /gp/goldbox?ref_=nav_cs_gb
+          - listitem [ref=f25e158]:
+            - link "Prime Video" [ref=f25e160] [cursor=pointer]:
+              - /url: /Amazon-Video/b/?ie=UTF8&node=2858778011&ref_=nav_cs_prime_video
+          - listitem [ref=f25e161]:
+            - link "Gift Cards" [ref=f25e163] [cursor=pointer]:
+              - /url: /gift-cards/b/?ie=UTF8&node=2238192011&ref_=nav_cs_gc
+          - listitem [ref=f25e164]:
+            - link "Sell" [ref=f25e166] [cursor=pointer]:
+              - /url: /b/?_encoding=UTF8&ld=AZUSSOA-sell&node=12766669011&ref_=nav_cs_sell
+          - listitem [ref=f25e167]:
+            - link "Registry" [ref=f25e169] [cursor=pointer]:
+              - /url: /gp/browse.html?node=16115931011&ref_=nav_cs_registry
+          - listitem [ref=f25e170]:
+            - link "Customer Service" [ref=f25e172] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?nodeId=508510&ref_=nav_cs_customerservice
+          - link "Click to call our Disability Customer Support line, or reach us directly at 1-888-283-1678" [ref=f25e173] [cursor=pointer]:
+            - /url: /gp/help/customer/accessibility
+            - text: Disability Customer Support
+      - dialog [ref=f25e176]
+  - generic [ref=f25e179]:
+    - generic [ref=f25e181]:
+      - generic [ref=f25e183]:
+        - generic [ref=f25e187]:
+          - heading "No results for your search query." [level=2] [ref=f25e189]
+          - generic [ref=f25e190]: Try checking your spelling or use more general terms
+        - generic [ref=f25e193]:
+          - generic [ref=f25e194]:
+            - heading "Brands related to your search" [ref=f25e195]
+            - button "Leave feedback on Sponsored ad" [ref=f25e200] [cursor=pointer]: Sponsored
+          - list [ref=f25e205]:
+            - listitem [ref=f25e206]:
+              - generic [ref=f25e207]:
+                - link [ref=f25e208] [cursor=pointer]:
+                  - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JJ33kppXGn7Gzp6ZD0227AcAAAGfWsUMagEAAAH2AQBvbm9fdHhuX2JpZDYgICBvbm9fdHhuX2ltcDEgICAFQFvP/clv1c_ek-wxHHWJbTWTKWGvp8HqfvYWcGzsQp9qdkeO2dV14MoyYLdT9aX_NwmLen0un7TyM3AAIVJ_QEMhpXsMtMeNB4O89giZxr5GgDs8ReW_Ar3jQaWHvTQjW_z8vHUJ9Mv_91t-cdJAE-ZhpHQZa5s2FLcrc9MVlXk-sr1_9_qbYUeV9N9toQ2an_Jtu039y6jtXzYKA_7H4TG2Kb74-gBQ07SjB59QRtWnJMLNn1qUv0RDF1dA0B7wlPSWagm9g96rvm31lFDnecgQUF-keehKNNqe838yQw-qRWLLSU5q-b42O27a0sajT4_WBodgxgdATtudTemgC2MTJyt-c7nApyltvL0bgxMJi_g5w6MMd_d0hFm2O6UzwnYYd1upc3U-sbOmCJLYk3xp9RdDjfwJFSP-ygpLYSF9TWGPM8oyaRIM_t2Agg-tSgEKjlCaSbAXoE2t84_jEeUV1O1UpKLUzpJRsY3izl1KO1KLjhgvKLyGfFiM4MgRqylCevN69WffKfuaxyYvQtKRyQnlXOCZ7bBYds99H7XruKyqUKcBUMZQP1ZDqGT9GRyNLACUoe65eggAFXBATEWFgFk7KyoQFvPbCp8HiPCZH_4JJ-NoriDMES85WXdpTLkdVtg-y4IkO-V5BTyYugfZeaNorvEf9--yxQh35DJYX4T10CB4oc9YhL40QYQH24wgfFU0Ptdy1UbzRLL5giwnKZklGP_74bgQBj1YrSBLUQIUoYwB1Y3mJIOxm0hX3kkSNmp6Dha1pWCdlFERhl-VLAnuMQRe4JeRz6JiLGpzrhNTOkjSgCzvcvHCe6rXJoFcg2wkn6mWkPn6YeegqAnRF4bAEMc0eow8VfDlT2FgQSQmUMQ1zNGXqHwvO6ivwPi7OWaMRrMKNG1rUuo08t5v0-f9LVrHKPO7x5Qo35lGi-vvyg9cxtCKpsCuXmUsqlTuxQ0BSH-Mtzu970iQvMEXNoUbrnnVzyxTBXKOOQkibUqlBcNQ_OR6yrS9wlOEUzUMUW_5g_lXz1aElt6BmEbub30yXgL24cUS04vpKTKPlRZVZTm0GJLu0Cs7VUTLrA-AltHC9Ll3KuNWnNXiidwa1qU2sdebWGf3dTcjHS2mCEdDyNQdI-JmKQwo_Ef29DpuQi_zlRwbbASNh6IDIAoPXj99BqLEIUMc8mMpx8CbISPnuOqdbGY0JdgQKKP604TXE2m3Xd2X5M7Q8-9hZ41GHkwDKmnF4kk8JZHyAC5gfnqvjrRZ5QRbfTJh0goEq6N82sTsWDLHhoIbI99V2wKPcQaTpvcCyreWjUmzUMeOMkZ6d0jNkEzx25vluwBl7VF0ltZNkyXc_eK9y4GotCG-9ppj5MpSEpplNkP9HiG6_d-P-FGvY8eoqsH8dy_3cuxviKM94aSu5oEn3FTh9X6GKoHTLkHgKdQ7D_B8QHAi0GGUEMJituERLm_2iKjzP95rer_caBeCBbhZUT6vt_fVDbItkWbjsjwgaOyKLgWMDa0HKEeGc5Iyd2JE10mM-uYXGLQ5FiNuXJtapYH-91yJcQNKZhHY3A9Ueiw73JXry5kvuoJ5IlzDthMFjyjQedFtUILqvUhXHMjTOdRfQ6s_gLDHcV7YOihaL7VYcJv3xbrZNJWQWED5GH8rirdD22sWrzSENtGWbNwsA7OhIsCx8vbB1dBDaEVc51vN4s9B7V6BMa_J5M/https://www.amazon.com/stores/page/73B7868D-F0EA-4DB4-BDCD-9F22B1F34248/?_encoding=UTF8&store_ref=SB_A04495432RSGMUNP98R2P-A05939442S7SB1FD0VNYE&pd_rd_plhdr=t&aaxitk=997ecabe7ec5ef7f4d7521a4ba37294b&hsa_cr_id=0&lp_asins=B08L87SN8Z&lp_query=Eddie%20Livingston%20API&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb0_bkgd&pd_rd_w=WBOJv&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=1HKW60BX1PY65RYGYQB5&pd_rd_wg=cPxMp&pd_rd_r=a127771b-a7d7-4673-9594-dd35ef7eb7c3
+                - generic:
+                  - generic:
+                    - link [ref=f25e209] [cursor=pointer]:
+                      - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JJ33kppXGn7Gzp6ZD0227AcAAAGfWsUMagEAAAH2AQBvbm9fdHhuX2JpZDYgICBvbm9fdHhuX2ltcDEgICAFQFvP/clv1c_ek-wxHHWJbTWTKWGvp8HqfvYWcGzsQp9qdkeO2dV14MoyYLdT9aX_NwmLen0un7TyM3AAIVJ_QEMhpXsMtMeNB4O89giZxr5GgDs8ReW_Ar3jQaWHvTQjW_z8vHUJ9Mv_91t-cdJAE-ZhpHQZa5s2FLcrc9MVlXk-sr1_9_qbYUeV9N9toQ2an_Jtu039y6jtXzYKA_7H4TG2Kb74-gBQ07SjB59QRtWnJMLNn1qUv0RDF1dA0B7wlPSWagm9g96rvm31lFDnecgQUF-keehKNNqe838yQw-qRWLLSU5q-b42O27a0sajT4_WBodgxgdATtudTemgC2MTJyt-c7nApyltvL0bgxMJi_g5w6MMd_d0hFm2O6UzwnYYd1upc3U-sbOmCJLYk3xp9RdDjfwJFSP-ygpLYSF9TWGPM8oyaRIM_t2Agg-tSgEKjlCaSbAXoE2t84_jEeUV1O1UpKLUzpJRsY3izl1KO1KLjhgvKLyGfFiM4MgRqylCevN69WffKfuaxyYvQtKRyQnlXOCZ7bBYds99H7XruKyqUKcBUMZQP1ZDqGT9GRyNLACUoe65eggAFXBATEWFgFk7KyoQFvPbCp8HiPCZH_4JJ-NoriDMES85WXdpTLkdVtg-y4IkO-V5BTyYugfZeaNorvEf9--yxQh35DJYX4T10CB4oc9YhL40QYQH24wgfFU0Ptdy1UbzRLL5giwnKZklGP_74bgQBj1YrSBLUQIUoYwB1Y3mJIOxm0hX3kkSNmp6Dha1pWCdlFERhl-VLAnuMQRe4JeRz6JiLGpzrhNTOkjSgCzvcvHCe6rXJoFcg2wkn6mWkPn6YeegqAnRF4bAEMc0eow8VfDlT2FgQSQmUMQ1zNGXqHwvO6ivwPi7OWaMRrMKNG1rUuo08t5v0-f9LVrHKPO7x5Qo35lGi-vvyg9cxtCKpsCuXmUsqlTuxQ0BSH-Mtzu970iQvMEXNoUbrnnVzyxTBXKOOQkibUqlBcNQ_OR6yrS9wlOEUzUMUW_5g_lXz1aElt6BmEbub30yXgL24cUS04vpKTKPlRZVZTm0GJLu0Cs7VUTLrA-AltHC9Ll3KuNWnNXiidwa1qU2sdebWGf3dTcjHS2mCEdDyNQdI-JmKQwo_Ef29DpuQi_zlRwbbASNh6IDIAoPXj99BqLEIUMc8mMpx8CbISPnuOqdbGY0JdgQKKP604TXE2m3Xd2X5M7Q8-9hZ41GHkwDKmnF4kk8JZHyAC5gfnqvjrRZ5QRbfTJh0goEq6N82sTsWDLHhoIbI99V2wKPcQaTpvcCyreWjUmzUMeOMkZ6d0jNkEzx25vluwBl7VF0ltZNkyXc_eK9y4GotCG-9ppj5MpSEpplNkP9HiG6_d-P-FGvY8eoqsH8dy_3cuxviKM94aSu5oEn3FTh9X6GKoHTLkHgKdQ7D_B8QHAi0GGUEMJituERLm_2iKjzP95rer_caBeCBbhZUT6vt_fVDbItkWbjsjwgaOyKLgWMDa0HKEeGc5Iyd2JE10mM-uYXGLQ5FiNuXJtapYH-91yJcQNKZhHY3A9Ueiw73JXry5kvuoJ5IlzDthMFjyjQedFtUILqvUhXHMjTOdRfQ6s_gLDHcV7YOihaL7VYcJv3xbrZNJWQWED5GH8rirdD22sWrzSENtGWbNwsA7OhIsCx8vbB1dBDaEVc51vN4s9B7V6BMa_J5M/https://www.amazon.com/stores/page/73B7868D-F0EA-4DB4-BDCD-9F22B1F34248/?_encoding=UTF8&store_ref=SB_A04495432RSGMUNP98R2P-A05939442S7SB1FD0VNYE&pd_rd_plhdr=t&aaxitk=997ecabe7ec5ef7f4d7521a4ba37294b&hsa_cr_id=0&lp_asins=B08L87SN8Z&lp_query=Eddie%20Livingston%20API&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb0_asin&pd_rd_w=WBOJv&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=1HKW60BX1PY65RYGYQB5&pd_rd_wg=cPxMp&pd_rd_r=a127771b-a7d7-4673-9594-dd35ef7eb7c3
+                      - img "Sponsored ad from Eddie by Giddy. \"Eddie - Performance Device by Giddy.\" Shop Eddie by Giddy." [ref=f25e210]
+                    - generic:
+                      - link:
+                        - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JJ33kppXGn7Gzp6ZD0227AcAAAGfWsUMagEAAAH2AQBvbm9fdHhuX2JpZDYgICBvbm9fdHhuX2ltcDEgICAFQFvP/clv1c_ek-wxHHWJbTWTKWGvp8HqfvYWcGzsQp9qdkeO2dV14MoyYLdT9aX_NwmLen0un7TyM3AAIVJ_QEMhpXsMtMeNB4O89giZxr5GgDs8ReW_Ar3jQaWHvTQjW_z8vHUJ9Mv_91t-cdJAE-ZhpHQZa5s2FLcrc9MVlXk-sr1_9_qbYUeV9N9toQ2an_Jtu039y6jtXzYKA_7H4TG2Kb74-gBQ07SjB59QRtWnJMLNn1qUv0RDF1dA0B7wlPSWagm9g96rvm31lFDnecgQUF-keehKNNqe838yQw-qRWLLSU5q-b42O27a0sajT4_WBodgxgdATtudTemgC2MTJyt-c7nApyltvL0bgxMJi_g5w6MMd_d0hFm2O6UzwnYYd1upc3U-sbOmCJLYk3xp9RdDjfwJFSP-ygpLYSF9TWGPM8oyaRIM_t2Agg-tSgEKjlCaSbAXoE2t84_jEeUV1O1UpKLUzpJRsY3izl1KO1KLjhgvKLyGfFiM4MgRqylCevN69WffKfuaxyYvQtKRyQnlXOCZ7bBYds99H7XruKyqUKcBUMZQP1ZDqGT9GRyNLACUoe65eggAFXBATEWFgFk7KyoQFvPbCp8HiPCZH_4JJ-NoriDMES85WXdpTLkdVtg-y4IkO-V5BTyYugfZeaNorvEf9--yxQh35DJYX4T10CB4oc9YhL40QYQH24wgfFU0Ptdy1UbzRLL5giwnKZklGP_74bgQBj1YrSBLUQIUoYwB1Y3mJIOxm0hX3kkSNmp6Dha1pWCdlFERhl-VLAnuMQRe4JeRz6JiLGpzrhNTOkjSgCzvcvHCe6rXJoFcg2wkn6mWkPn6YeegqAnRF4bAEMc0eow8VfDlT2FgQSQmUMQ1zNGXqHwvO6ivwPi7OWaMRrMKNG1rUuo08t5v0-f9LVrHKPO7x5Qo35lGi-vvyg9cxtCKpsCuXmUsqlTuxQ0BSH-Mtzu970iQvMEXNoUbrnnVzyxTBXKOOQkibUqlBcNQ_OR6yrS9wlOEUzUMUW_5g_lXz1aElt6BmEbub30yXgL24cUS04vpKTKPlRZVZTm0GJLu0Cs7VUTLrA-AltHC9Ll3KuNWnNXiidwa1qU2sdebWGf3dTcjHS2mCEdDyNQdI-JmKQwo_Ef29DpuQi_zlRwbbASNh6IDIAoPXj99BqLEIUMc8mMpx8CbISPnuOqdbGY0JdgQKKP604TXE2m3Xd2X5M7Q8-9hZ41GHkwDKmnF4kk8JZHyAC5gfnqvjrRZ5QRbfTJh0goEq6N82sTsWDLHhoIbI99V2wKPcQaTpvcCyreWjUmzUMeOMkZ6d0jNkEzx25vluwBl7VF0ltZNkyXc_eK9y4GotCG-9ppj5MpSEpplNkP9HiG6_d-P-FGvY8eoqsH8dy_3cuxviKM94aSu5oEn3FTh9X6GKoHTLkHgKdQ7D_B8QHAi0GGUEMJituERLm_2iKjzP95rer_caBeCBbhZUT6vt_fVDbItkWbjsjwgaOyKLgWMDa0HKEeGc5Iyd2JE10mM-uYXGLQ5FiNuXJtapYH-91yJcQNKZhHY3A9Ueiw73JXry5kvuoJ5IlzDthMFjyjQedFtUILqvUhXHMjTOdRfQ6s_gLDHcV7YOihaL7VYcJv3xbrZNJWQWED5GH8rirdD22sWrzSENtGWbNwsA7OhIsCx8vbB1dBDaEVc51vN4s9B7V6BMa_J5M/https://www.amazon.com/stores/page/73B7868D-F0EA-4DB4-BDCD-9F22B1F34248/?_encoding=UTF8&store_ref=SB_A04495432RSGMUNP98R2P-A05939442S7SB1FD0VNYE&pd_rd_plhdr=t&aaxitk=997ecabe7ec5ef7f4d7521a4ba37294b&hsa_cr_id=0&lp_asins=B08L87SN8Z&lp_query=Eddie%20Livingston%20API&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb0_bkgd&pd_rd_w=WBOJv&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=1HKW60BX1PY65RYGYQB5&pd_rd_wg=cPxMp&pd_rd_r=a127771b-a7d7-4673-9594-dd35ef7eb7c3
+                      - generic:
+                        - generic:
+                          - link "Eddie by Giddy" [ref=f25e211] [cursor=pointer]:
+                            - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JJ33kppXGn7Gzp6ZD0227AcAAAGfWsUMagEAAAH2AQBvbm9fdHhuX2JpZDYgICBvbm9fdHhuX2ltcDEgICAFQFvP/clv1c_ek-wxHHWJbTWTKWGvp8HqfvYWcGzsQp9qdkeO2dV14MoyYLdT9aX_NwmLen0un7TyM3AAIVJ_QEMhpXsMtMeNB4O89giZxr5GgDs8ReW_Ar3jQaWHvTQjW_z8vHUJ9Mv_91t-cdJAE-ZhpHQZa5s2FLcrc9MVlXk-sr1_9_qbYUeV9N9toQ2an_Jtu039y6jtXzYKA_7H4TG2Kb74-gBQ07SjB59QRtWnJMLNn1qUv0RDF1dA0B7wlPSWagm9g96rvm31lFDnecgQUF-keehKNNqe838yQw-qRWLLSU5q-b42O27a0sajT4_WBodgxgdATtudTemgC2MTJyt-c7nApyltvL0bgxMJi_g5w6MMd_d0hFm2O6UzwnYYd1upc3U-sbOmCJLYk3xp9RdDjfwJFSP-ygpLYSF9TWGPM8oyaRIM_t2Agg-tSgEKjlCaSbAXoE2t84_jEeUV1O1UpKLUzpJRsY3izl1KO1KLjhgvKLyGfFiM4MgRqylCevN69WffKfuaxyYvQtKRyQnlXOCZ7bBYds99H7XruKyqUKcBUMZQP1ZDqGT9GRyNLACUoe65eggAFXBATEWFgFk7KyoQFvPbCp8HiPCZH_4JJ-NoriDMES85WXdpTLkdVtg-y4IkO-V5BTyYugfZeaNorvEf9--yxQh35DJYX4T10CB4oc9YhL40QYQH24wgfFU0Ptdy1UbzRLL5giwnKZklGP_74bgQBj1YrSBLUQIUoYwB1Y3mJIOxm0hX3kkSNmp6Dha1pWCdlFERhl-VLAnuMQRe4JeRz6JiLGpzrhNTOkjSgCzvcvHCe6rXJoFcg2wkn6mWkPn6YeegqAnRF4bAEMc0eow8VfDlT2FgQSQmUMQ1zNGXqHwvO6ivwPi7OWaMRrMKNG1rUuo08t5v0-f9LVrHKPO7x5Qo35lGi-vvyg9cxtCKpsCuXmUsqlTuxQ0BSH-Mtzu970iQvMEXNoUbrnnVzyxTBXKOOQkibUqlBcNQ_OR6yrS9wlOEUzUMUW_5g_lXz1aElt6BmEbub30yXgL24cUS04vpKTKPlRZVZTm0GJLu0Cs7VUTLrA-AltHC9Ll3KuNWnNXiidwa1qU2sdebWGf3dTcjHS2mCEdDyNQdI-JmKQwo_Ef29DpuQi_zlRwbbASNh6IDIAoPXj99BqLEIUMc8mMpx8CbISPnuOqdbGY0JdgQKKP604TXE2m3Xd2X5M7Q8-9hZ41GHkwDKmnF4kk8JZHyAC5gfnqvjrRZ5QRbfTJh0goEq6N82sTsWDLHhoIbI99V2wKPcQaTpvcCyreWjUmzUMeOMkZ6d0jNkEzx25vluwBl7VF0ltZNkyXc_eK9y4GotCG-9ppj5MpSEpplNkP9HiG6_d-P-FGvY8eoqsH8dy_3cuxviKM94aSu5oEn3FTh9X6GKoHTLkHgKdQ7D_B8QHAi0GGUEMJituERLm_2iKjzP95rer_caBeCBbhZUT6vt_fVDbItkWbjsjwgaOyKLgWMDa0HKEeGc5Iyd2JE10mM-uYXGLQ5FiNuXJtapYH-91yJcQNKZhHY3A9Ueiw73JXry5kvuoJ5IlzDthMFjyjQedFtUILqvUhXHMjTOdRfQ6s_gLDHcV7YOihaL7VYcJv3xbrZNJWQWED5GH8rirdD22sWrzSENtGWbNwsA7OhIsCx8vbB1dBDaEVc51vN4s9B7V6BMa_J5M/https://www.amazon.com/stores/page/73B7868D-F0EA-4DB4-BDCD-9F22B1F34248/?_encoding=UTF8&store_ref=SB_A04495432RSGMUNP98R2P-A05939442S7SB1FD0VNYE&pd_rd_plhdr=t&aaxitk=997ecabe7ec5ef7f4d7521a4ba37294b&hsa_cr_id=0&lp_asins=B08L87SN8Z&lp_query=Eddie%20Livingston%20API&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb0_logo&pd_rd_w=WBOJv&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=1HKW60BX1PY65RYGYQB5&pd_rd_wg=cPxMp&pd_rd_r=a127771b-a7d7-4673-9594-dd35ef7eb7c3
+                            - img "Eddie by Giddy" [ref=f25e212]
+                          - link "Eddie - Performance Device by Giddy" [ref=f25e213] [cursor=pointer]:
+                            - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JJ33kppXGn7Gzp6ZD0227AcAAAGfWsUMagEAAAH2AQBvbm9fdHhuX2JpZDYgICBvbm9fdHhuX2ltcDEgICAFQFvP/clv1c_ek-wxHHWJbTWTKWGvp8HqfvYWcGzsQp9qdkeO2dV14MoyYLdT9aX_NwmLen0un7TyM3AAIVJ_QEMhpXsMtMeNB4O89giZxr5GgDs8ReW_Ar3jQaWHvTQjW_z8vHUJ9Mv_91t-cdJAE-ZhpHQZa5s2FLcrc9MVlXk-sr1_9_qbYUeV9N9toQ2an_Jtu039y6jtXzYKA_7H4TG2Kb74-gBQ07SjB59QRtWnJMLNn1qUv0RDF1dA0B7wlPSWagm9g96rvm31lFDnecgQUF-keehKNNqe838yQw-qRWLLSU5q-b42O27a0sajT4_WBodgxgdATtudTemgC2MTJyt-c7nApyltvL0bgxMJi_g5w6MMd_d0hFm2O6UzwnYYd1upc3U-sbOmCJLYk3xp9RdDjfwJFSP-ygpLYSF9TWGPM8oyaRIM_t2Agg-tSgEKjlCaSbAXoE2t84_jEeUV1O1UpKLUzpJRsY3izl1KO1KLjhgvKLyGfFiM4MgRqylCevN69WffKfuaxyYvQtKRyQnlXOCZ7bBYds99H7XruKyqUKcBUMZQP1ZDqGT9GRyNLACUoe65eggAFXBATEWFgFk7KyoQFvPbCp8HiPCZH_4JJ-NoriDMES85WXdpTLkdVtg-y4IkO-V5BTyYugfZeaNorvEf9--yxQh35DJYX4T10CB4oc9YhL40QYQH24wgfFU0Ptdy1UbzRLL5giwnKZklGP_74bgQBj1YrSBLUQIUoYwB1Y3mJIOxm0hX3kkSNmp6Dha1pWCdlFERhl-VLAnuMQRe4JeRz6JiLGpzrhNTOkjSgCzvcvHCe6rXJoFcg2wkn6mWkPn6YeegqAnRF4bAEMc0eow8VfDlT2FgQSQmUMQ1zNGXqHwvO6ivwPi7OWaMRrMKNG1rUuo08t5v0-f9LVrHKPO7x5Qo35lGi-vvyg9cxtCKpsCuXmUsqlTuxQ0BSH-Mtzu970iQvMEXNoUbrnnVzyxTBXKOOQkibUqlBcNQ_OR6yrS9wlOEUzUMUW_5g_lXz1aElt6BmEbub30yXgL24cUS04vpKTKPlRZVZTm0GJLu0Cs7VUTLrA-AltHC9Ll3KuNWnNXiidwa1qU2sdebWGf3dTcjHS2mCEdDyNQdI-JmKQwo_Ef29DpuQi_zlRwbbASNh6IDIAoPXj99BqLEIUMc8mMpx8CbISPnuOqdbGY0JdgQKKP604TXE2m3Xd2X5M7Q8-9hZ41GHkwDKmnF4kk8JZHyAC5gfnqvjrRZ5QRbfTJh0goEq6N82sTsWDLHhoIbI99V2wKPcQaTpvcCyreWjUmzUMeOMkZ6d0jNkEzx25vluwBl7VF0ltZNkyXc_eK9y4GotCG-9ppj5MpSEpplNkP9HiG6_d-P-FGvY8eoqsH8dy_3cuxviKM94aSu5oEn3FTh9X6GKoHTLkHgKdQ7D_B8QHAi0GGUEMJituERLm_2iKjzP95rer_caBeCBbhZUT6vt_fVDbItkWbjsjwgaOyKLgWMDa0HKEeGc5Iyd2JE10mM-uYXGLQ5FiNuXJtapYH-91yJcQNKZhHY3A9Ueiw73JXry5kvuoJ5IlzDthMFjyjQedFtUILqvUhXHMjTOdRfQ6s_gLDHcV7YOihaL7VYcJv3xbrZNJWQWED5GH8rirdD22sWrzSENtGWbNwsA7OhIsCx8vbB1dBDaEVc51vN4s9B7V6BMa_J5M/https://www.amazon.com/stores/page/73B7868D-F0EA-4DB4-BDCD-9F22B1F34248/?_encoding=UTF8&store_ref=SB_A04495432RSGMUNP98R2P-A05939442S7SB1FD0VNYE&pd_rd_plhdr=t&aaxitk=997ecabe7ec5ef7f4d7521a4ba37294b&hsa_cr_id=0&lp_asins=B08L87SN8Z&lp_query=Eddie%20Livingston%20API&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb0_hl&pd_rd_w=WBOJv&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=1HKW60BX1PY65RYGYQB5&pd_rd_wg=cPxMp&pd_rd_r=a127771b-a7d7-4673-9594-dd35ef7eb7c3
+                            - generic [ref=f25e214]:
+                              - generic [ref=f25e215]: Eddie - Performance Device by Giddy
+                              - generic [ref=f25e216]: Eddie - Performance Device by Giddy
+                          - link "Shop Eddie by Giddy" [ref=f25e217] [cursor=pointer]:
+                            - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JJ33kppXGn7Gzp6ZD0227AcAAAGfWsUMagEAAAH2AQBvbm9fdHhuX2JpZDYgICBvbm9fdHhuX2ltcDEgICAFQFvP/clv1c_ek-wxHHWJbTWTKWGvp8HqfvYWcGzsQp9qdkeO2dV14MoyYLdT9aX_NwmLen0un7TyM3AAIVJ_QEMhpXsMtMeNB4O89giZxr5GgDs8ReW_Ar3jQaWHvTQjW_z8vHUJ9Mv_91t-cdJAE-ZhpHQZa5s2FLcrc9MVlXk-sr1_9_qbYUeV9N9toQ2an_Jtu039y6jtXzYKA_7H4TG2Kb74-gBQ07SjB59QRtWnJMLNn1qUv0RDF1dA0B7wlPSWagm9g96rvm31lFDnecgQUF-keehKNNqe838yQw-qRWLLSU5q-b42O27a0sajT4_WBodgxgdATtudTemgC2MTJyt-c7nApyltvL0bgxMJi_g5w6MMd_d0hFm2O6UzwnYYd1upc3U-sbOmCJLYk3xp9RdDjfwJFSP-ygpLYSF9TWGPM8oyaRIM_t2Agg-tSgEKjlCaSbAXoE2t84_jEeUV1O1UpKLUzpJRsY3izl1KO1KLjhgvKLyGfFiM4MgRqylCevN69WffKfuaxyYvQtKRyQnlXOCZ7bBYds99H7XruKyqUKcBUMZQP1ZDqGT9GRyNLACUoe65eggAFXBATEWFgFk7KyoQFvPbCp8HiPCZH_4JJ-NoriDMES85WXdpTLkdVtg-y4IkO-V5BTyYugfZeaNorvEf9--yxQh35DJYX4T10CB4oc9YhL40QYQH24wgfFU0Ptdy1UbzRLL5giwnKZklGP_74bgQBj1YrSBLUQIUoYwB1Y3mJIOxm0hX3kkSNmp6Dha1pWCdlFERhl-VLAnuMQRe4JeRz6JiLGpzrhNTOkjSgCzvcvHCe6rXJoFcg2wkn6mWkPn6YeegqAnRF4bAEMc0eow8VfDlT2FgQSQmUMQ1zNGXqHwvO6ivwPi7OWaMRrMKNG1rUuo08t5v0-f9LVrHKPO7x5Qo35lGi-vvyg9cxtCKpsCuXmUsqlTuxQ0BSH-Mtzu970iQvMEXNoUbrnnVzyxTBXKOOQkibUqlBcNQ_OR6yrS9wlOEUzUMUW_5g_lXz1aElt6BmEbub30yXgL24cUS04vpKTKPlRZVZTm0GJLu0Cs7VUTLrA-AltHC9Ll3KuNWnNXiidwa1qU2sdebWGf3dTcjHS2mCEdDyNQdI-JmKQwo_Ef29DpuQi_zlRwbbASNh6IDIAoPXj99BqLEIUMc8mMpx8CbISPnuOqdbGY0JdgQKKP604TXE2m3Xd2X5M7Q8-9hZ41GHkwDKmnF4kk8JZHyAC5gfnqvjrRZ5QRbfTJh0goEq6N82sTsWDLHhoIbI99V2wKPcQaTpvcCyreWjUmzUMeOMkZ6d0jNkEzx25vluwBl7VF0ltZNkyXc_eK9y4GotCG-9ppj5MpSEpplNkP9HiG6_d-P-FGvY8eoqsH8dy_3cuxviKM94aSu5oEn3FTh9X6GKoHTLkHgKdQ7D_B8QHAi0GGUEMJituERLm_2iKjzP95rer_caBeCBbhZUT6vt_fVDbItkWbjsjwgaOyKLgWMDa0HKEeGc5Iyd2JE10mM-uYXGLQ5FiNuXJtapYH-91yJcQNKZhHY3A9Ueiw73JXry5kvuoJ5IlzDthMFjyjQedFtUILqvUhXHMjTOdRfQ6s_gLDHcV7YOihaL7VYcJv3xbrZNJWQWED5GH8rirdD22sWrzSENtGWbNwsA7OhIsCx8vbB1dBDaEVc51vN4s9B7V6BMa_J5M/https://www.amazon.com/stores/page/73B7868D-F0EA-4DB4-BDCD-9F22B1F34248/?_encoding=UTF8&store_ref=SB_A04495432RSGMUNP98R2P-A05939442S7SB1FD0VNYE&pd_rd_plhdr=t&aaxitk=997ecabe7ec5ef7f4d7521a4ba37294b&hsa_cr_id=0&lp_asins=B08L87SN8Z&lp_query=Eddie%20Livingston%20API&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb0_cta&pd_rd_w=WBOJv&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=1HKW60BX1PY65RYGYQB5&pd_rd_wg=cPxMp&pd_rd_r=a127771b-a7d7-4673-9594-dd35ef7eb7c3
+                            - generic [ref=f25e220]:
+                              - text: Shop Eddie by
+                              - generic [ref=f25e221]: Giddy
+            - listitem [ref=f25e224]:
+              - generic [ref=f25e225]:
+                - link [ref=f25e226] [cursor=pointer]:
+                  - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JB7c6GJbdSFNO2CQ_HalvB0AAAGfWsUMawEAAAH2AQBvbm9fdHhuX2JpZDYgICBvbm9fdHhuX2ltcDEgICAUwE9B/clv1c_ek-wBPHXFbbWzjK3YptEsT4pbaI6aKYOHOEmKzIkmgHfrxZQHE7hBtoqcg3mV1711uOKJgAormM9ut00jJNV2NmBKRQp4AbabC1B_3Xr_0AnyRTuX-e9vk074uEAzqLkUMBHSKxPAEuiCZQ2WLRud1_botm8FlH-gvLSt2-6nYecUGFplET4EuMdP9dcHxKr5aXxbt9TGX-QBYTOFwpEmyCJXFk5Acu2O6LIxCrqBAztj37sB1__5z0GthCY28Kdd3NmYTJF511NR1Xey2q74auCDabzsP7Cbs6YySM9quYXkNxb1nuGM5at0JF4XBR8yT67hWX3vYr2jQB3kFgIXzg4DbtLTYi_1pL--3nbYB8tVl95cFQiK7FD0Z1hSMCCz7oj1PaArsuJDw76ZkU7qlMcDxZ0JX_g4NDUPVI2D9oU422GZ54cOak8T7U9BZ-ObPVJ-W01YDz7Dw0Bn8Jh1sRvga64aBHuySwFcIEBvgOZIY4vHe6pd5Hx_0RA15Y288r-l_HxlgC7TDGhi3OUM8Q-dIBO1Rq13Os4I-THApbN-G8joWr82ymZk7Oyb3r8r1B_XgSRH5DAIfPbfRa9abqHY4K_N4UcX08BvzR_aktBTj7NSvTNdVOsjEdZOzRxyOWaNLpXinTo9l807If8Chuglw5wVUlsjGATy2kM4GtzFHztwNKC41M6RGl3pxW296IUTIQa7gGyjMDYBO7iHCMTxHhplq4tJkUp2T3Sfr8Voal5HrAEgeMmnrJXAxtyXzuEZC1gSN6JgTsPanA0ln18pF1Hd7ItUTcYuMf7BRSNxFLFxr1TEqEsm4YYMxthp4dhBUyv_0gt9qOSWs77X1bf6bkKHV24O4MJyGeyB1qOjV2c0rEyrgONQjTo7SAvRK9QV3cA5RC-oBM0QeWmhLarTwSfV1LcMu9bZDYi1hq4DfozkMwTxhiwgMU9rk4CpXti0NBEo_TnVRzAcgukqa532DrmRPUvPU38RFhUKuHkwG7ZKDzRAVD-t_v16Z2Pk871fNqETDbBqpm7Vs38ZqBNd0KVjMM6rKTisWg2uXmeEbDePX4ArR85mGqHfnnfgdmUfFG0cNXwlaLE61OABlvXD9dlGHhTTUXqtYrc__rWj5FazbkdMvJ7s0nkrVZZsVLs5Fydjt9oSTBWjqjD9auIWlNEKWdbee5EhCOYW5kPDaZXdpW_1TYdSAGHTgLFXEAlg9o1poNQgpLrDAbK6d64lNf21q0AlhxfwxR8trPPXtCdjiE7W8TIYiw6j-FuovbGL50BLJrr72YebJI8_ur-9XKG7QXznApI7EVY0v2ZNIGwataUJnthxJU9p6Gfd6xOSBj7G9_LP2fTq9-LhiniwdXSwXUEn7ZaFFneweNyzrbj64CBdMWRZ2GVg76urxEX8irrjp8zS-F6aKUDWifsIVk3StetGIA5Gr8KVC7XuNe1FdjWYEdzTjHYAFIJZlA4wlYw-NJK28JrGbHm5V5d-zEzOJSRciSzaLEqui5ZxpMEvmw0xUuOkXk7ZxZ3xroQcg5Qs_yesddEVSzN-GJVwkoBCvWXxOut9_gituhLTnQU7VD1bnZeDEc6HXHiGt5LaPNHm4CN8sm6aAIEnXUx-gZqGvDlxyYpfm2QaVM2PLwunH-7L_-dFnh1wkm4hvOc27YZ1Sgu7IpadqleMCES6qh5eFEmqHrjPViC7jZbvb_auId4R9IAqxgQSYIpZxOfGV5Ing/https://www.amazon.com/stores/page/F555BE9F-276F-462F-99C9-04EC2CF3825A/?_encoding=UTF8&store_ref=SB_A05736132VNXCJLRTICE3-A0952455ZM9O4FX7OVVX&pd_rd_plhdr=t&aaxitk=721e33071cb12e9c80d6532389c4f711&hsa_cr_id=0&lp_asins=B0CQQ8RD5R%2CB0CQQC84GF%2CB0CQQ8QX68&lp_query=Eddie%20Livingston%20API&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb1_bkgd&pd_rd_w=WBOJv&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=1HKW60BX1PY65RYGYQB5&pd_rd_wg=cPxMp&pd_rd_r=a127771b-a7d7-4673-9594-dd35ef7eb7c3
+                - generic:
+                  - generic:
+                    - link [ref=f25e227] [cursor=pointer]:
+                      - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JB7c6GJbdSFNO2CQ_HalvB0AAAGfWsUMawEAAAH2AQBvbm9fdHhuX2JpZDYgICBvbm9fdHhuX2ltcDEgICAUwE9B/clv1c_ek-wBPHXFbbWzjK3YptEsT4pbaI6aKYOHOEmKzIkmgHfrxZQHE7hBtoqcg3mV1711uOKJgAormM9ut00jJNV2NmBKRQp4AbabC1B_3Xr_0AnyRTuX-e9vk074uEAzqLkUMBHSKxPAEuiCZQ2WLRud1_botm8FlH-gvLSt2-6nYecUGFplET4EuMdP9dcHxKr5aXxbt9TGX-QBYTOFwpEmyCJXFk5Acu2O6LIxCrqBAztj37sB1__5z0GthCY28Kdd3NmYTJF511NR1Xey2q74auCDabzsP7Cbs6YySM9quYXkNxb1nuGM5at0JF4XBR8yT67hWX3vYr2jQB3kFgIXzg4DbtLTYi_1pL--3nbYB8tVl95cFQiK7FD0Z1hSMCCz7oj1PaArsuJDw76ZkU7qlMcDxZ0JX_g4NDUPVI2D9oU422GZ54cOak8T7U9BZ-ObPVJ-W01YDz7Dw0Bn8Jh1sRvga64aBHuySwFcIEBvgOZIY4vHe6pd5Hx_0RA15Y288r-l_HxlgC7TDGhi3OUM8Q-dIBO1Rq13Os4I-THApbN-G8joWr82ymZk7Oyb3r8r1B_XgSRH5DAIfPbfRa9abqHY4K_N4UcX08BvzR_aktBTj7NSvTNdVOsjEdZOzRxyOWaNLpXinTo9l807If8Chuglw5wVUlsjGATy2kM4GtzFHztwNKC41M6RGl3pxW296IUTIQa7gGyjMDYBO7iHCMTxHhplq4tJkUp2T3Sfr8Voal5HrAEgeMmnrJXAxtyXzuEZC1gSN6JgTsPanA0ln18pF1Hd7ItUTcYuMf7BRSNxFLFxr1TEqEsm4YYMxthp4dhBUyv_0gt9qOSWs77X1bf6bkKHV24O4MJyGeyB1qOjV2c0rEyrgONQjTo7SAvRK9QV3cA5RC-oBM0QeWmhLarTwSfV1LcMu9bZDYi1hq4DfozkMwTxhiwgMU9rk4CpXti0NBEo_TnVRzAcgukqa532DrmRPUvPU38RFhUKuHkwG7ZKDzRAVD-t_v16Z2Pk871fNqETDbBqpm7Vs38ZqBNd0KVjMM6rKTisWg2uXmeEbDePX4ArR85mGqHfnnfgdmUfFG0cNXwlaLE61OABlvXD9dlGHhTTUXqtYrc__rWj5FazbkdMvJ7s0nkrVZZsVLs5Fydjt9oSTBWjqjD9auIWlNEKWdbee5EhCOYW5kPDaZXdpW_1TYdSAGHTgLFXEAlg9o1poNQgpLrDAbK6d64lNf21q0AlhxfwxR8trPPXtCdjiE7W8TIYiw6j-FuovbGL50BLJrr72YebJI8_ur-9XKG7QXznApI7EVY0v2ZNIGwataUJnthxJU9p6Gfd6xOSBj7G9_LP2fTq9-LhiniwdXSwXUEn7ZaFFneweNyzrbj64CBdMWRZ2GVg76urxEX8irrjp8zS-F6aKUDWifsIVk3StetGIA5Gr8KVC7XuNe1FdjWYEdzTjHYAFIJZlA4wlYw-NJK28JrGbHm5V5d-zEzOJSRciSzaLEqui5ZxpMEvmw0xUuOkXk7ZxZ3xroQcg5Qs_yesddEVSzN-GJVwkoBCvWXxOut9_gituhLTnQU7VD1bnZeDEc6HXHiGt5LaPNHm4CN8sm6aAIEnXUx-gZqGvDlxyYpfm2QaVM2PLwunH-7L_-dFnh1wkm4hvOc27YZ1Sgu7IpadqleMCES6qh5eFEmqHrjPViC7jZbvb_auId4R9IAqxgQSYIpZxOfGV5Ing/https://www.amazon.com/stores/page/F555BE9F-276F-462F-99C9-04EC2CF3825A/?_encoding=UTF8&store_ref=SB_A05736132VNXCJLRTICE3-A0952455ZM9O4FX7OVVX&pd_rd_plhdr=t&aaxitk=721e33071cb12e9c80d6532389c4f711&hsa_cr_id=0&lp_asins=B0CQQ8RD5R%2CB0CQQC84GF%2CB0CQQ8QX68&lp_query=Eddie%20Livingston%20API&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb1_asin&pd_rd_w=WBOJv&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=1HKW60BX1PY65RYGYQB5&pd_rd_wg=cPxMp&pd_rd_r=a127771b-a7d7-4673-9594-dd35ef7eb7c3
+                      - img "Sponsored ad from BABUDOG. \"BABUDOG Women's Lace Ballet Flats.\" Shop BABUDOG." [ref=f25e228]
+                    - generic:
+                      - link:
+                        - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JB7c6GJbdSFNO2CQ_HalvB0AAAGfWsUMawEAAAH2AQBvbm9fdHhuX2JpZDYgICBvbm9fdHhuX2ltcDEgICAUwE9B/clv1c_ek-wBPHXFbbWzjK3YptEsT4pbaI6aKYOHOEmKzIkmgHfrxZQHE7hBtoqcg3mV1711uOKJgAormM9ut00jJNV2NmBKRQp4AbabC1B_3Xr_0AnyRTuX-e9vk074uEAzqLkUMBHSKxPAEuiCZQ2WLRud1_botm8FlH-gvLSt2-6nYecUGFplET4EuMdP9dcHxKr5aXxbt9TGX-QBYTOFwpEmyCJXFk5Acu2O6LIxCrqBAztj37sB1__5z0GthCY28Kdd3NmYTJF511NR1Xey2q74auCDabzsP7Cbs6YySM9quYXkNxb1nuGM5at0JF4XBR8yT67hWX3vYr2jQB3kFgIXzg4DbtLTYi_1pL--3nbYB8tVl95cFQiK7FD0Z1hSMCCz7oj1PaArsuJDw76ZkU7qlMcDxZ0JX_g4NDUPVI2D9oU422GZ54cOak8T7U9BZ-ObPVJ-W01YDz7Dw0Bn8Jh1sRvga64aBHuySwFcIEBvgOZIY4vHe6pd5Hx_0RA15Y288r-l_HxlgC7TDGhi3OUM8Q-dIBO1Rq13Os4I-THApbN-G8joWr82ymZk7Oyb3r8r1B_XgSRH5DAIfPbfRa9abqHY4K_N4UcX08BvzR_aktBTj7NSvTNdVOsjEdZOzRxyOWaNLpXinTo9l807If8Chuglw5wVUlsjGATy2kM4GtzFHztwNKC41M6RGl3pxW296IUTIQa7gGyjMDYBO7iHCMTxHhplq4tJkUp2T3Sfr8Voal5HrAEgeMmnrJXAxtyXzuEZC1gSN6JgTsPanA0ln18pF1Hd7ItUTcYuMf7BRSNxFLFxr1TEqEsm4YYMxthp4dhBUyv_0gt9qOSWs77X1bf6bkKHV24O4MJyGeyB1qOjV2c0rEyrgONQjTo7SAvRK9QV3cA5RC-oBM0QeWmhLarTwSfV1LcMu9bZDYi1hq4DfozkMwTxhiwgMU9rk4CpXti0NBEo_TnVRzAcgukqa532DrmRPUvPU38RFhUKuHkwG7ZKDzRAVD-t_v16Z2Pk871fNqETDbBqpm7Vs38ZqBNd0KVjMM6rKTisWg2uXmeEbDePX4ArR85mGqHfnnfgdmUfFG0cNXwlaLE61OABlvXD9dlGHhTTUXqtYrc__rWj5FazbkdMvJ7s0nkrVZZsVLs5Fydjt9oSTBWjqjD9auIWlNEKWdbee5EhCOYW5kPDaZXdpW_1TYdSAGHTgLFXEAlg9o1poNQgpLrDAbK6d64lNf21q0AlhxfwxR8trPPXtCdjiE7W8TIYiw6j-FuovbGL50BLJrr72YebJI8_ur-9XKG7QXznApI7EVY0v2ZNIGwataUJnthxJU9p6Gfd6xOSBj7G9_LP2fTq9-LhiniwdXSwXUEn7ZaFFneweNyzrbj64CBdMWRZ2GVg76urxEX8irrjp8zS-F6aKUDWifsIVk3StetGIA5Gr8KVC7XuNe1FdjWYEdzTjHYAFIJZlA4wlYw-NJK28JrGbHm5V5d-zEzOJSRciSzaLEqui5ZxpMEvmw0xUuOkXk7ZxZ3xroQcg5Qs_yesddEVSzN-GJVwkoBCvWXxOut9_gituhLTnQU7VD1bnZeDEc6HXHiGt5LaPNHm4CN8sm6aAIEnXUx-gZqGvDlxyYpfm2QaVM2PLwunH-7L_-dFnh1wkm4hvOc27YZ1Sgu7IpadqleMCES6qh5eFEmqHrjPViC7jZbvb_auId4R9IAqxgQSYIpZxOfGV5Ing/https://www.amazon.com/stores/page/F555BE9F-276F-462F-99C9-04EC2CF3825A/?_encoding=UTF8&store_ref=SB_A05736132VNXCJLRTICE3-A0952455ZM9O4FX7OVVX&pd_rd_plhdr=t&aaxitk=721e33071cb12e9c80d6532389c4f711&hsa_cr_id=0&lp_asins=B0CQQ8RD5R%2CB0CQQC84GF%2CB0CQQ8QX68&lp_query=Eddie%20Livingston%20API&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb1_bkgd&pd_rd_w=WBOJv&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=1HKW60BX1PY65RYGYQB5&pd_rd_wg=cPxMp&pd_rd_r=a127771b-a7d7-4673-9594-dd35ef7eb7c3
+                      - generic:
+                        - generic:
+                          - link "BABUDOG" [ref=f25e229] [cursor=pointer]:
+                            - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JB7c6GJbdSFNO2CQ_HalvB0AAAGfWsUMawEAAAH2AQBvbm9fdHhuX2JpZDYgICBvbm9fdHhuX2ltcDEgICAUwE9B/clv1c_ek-wBPHXFbbWzjK3YptEsT4pbaI6aKYOHOEmKzIkmgHfrxZQHE7hBtoqcg3mV1711uOKJgAormM9ut00jJNV2NmBKRQp4AbabC1B_3Xr_0AnyRTuX-e9vk074uEAzqLkUMBHSKxPAEuiCZQ2WLRud1_botm8FlH-gvLSt2-6nYecUGFplET4EuMdP9dcHxKr5aXxbt9TGX-QBYTOFwpEmyCJXFk5Acu2O6LIxCrqBAztj37sB1__5z0GthCY28Kdd3NmYTJF511NR1Xey2q74auCDabzsP7Cbs6YySM9quYXkNxb1nuGM5at0JF4XBR8yT67hWX3vYr2jQB3kFgIXzg4DbtLTYi_1pL--3nbYB8tVl95cFQiK7FD0Z1hSMCCz7oj1PaArsuJDw76ZkU7qlMcDxZ0JX_g4NDUPVI2D9oU422GZ54cOak8T7U9BZ-ObPVJ-W01YDz7Dw0Bn8Jh1sRvga64aBHuySwFcIEBvgOZIY4vHe6pd5Hx_0RA15Y288r-l_HxlgC7TDGhi3OUM8Q-dIBO1Rq13Os4I-THApbN-G8joWr82ymZk7Oyb3r8r1B_XgSRH5DAIfPbfRa9abqHY4K_N4UcX08BvzR_aktBTj7NSvTNdVOsjEdZOzRxyOWaNLpXinTo9l807If8Chuglw5wVUlsjGATy2kM4GtzFHztwNKC41M6RGl3pxW296IUTIQa7gGyjMDYBO7iHCMTxHhplq4tJkUp2T3Sfr8Voal5HrAEgeMmnrJXAxtyXzuEZC1gSN6JgTsPanA0ln18pF1Hd7ItUTcYuMf7BRSNxFLFxr1TEqEsm4YYMxthp4dhBUyv_0gt9qOSWs77X1bf6bkKHV24O4MJyGeyB1qOjV2c0rEyrgONQjTo7SAvRK9QV3cA5RC-oBM0QeWmhLarTwSfV1LcMu9bZDYi1hq4DfozkMwTxhiwgMU9rk4CpXti0NBEo_TnVRzAcgukqa532DrmRPUvPU38RFhUKuHkwG7ZKDzRAVD-t_v16Z2Pk871fNqETDbBqpm7Vs38ZqBNd0KVjMM6rKTisWg2uXmeEbDePX4ArR85mGqHfnnfgdmUfFG0cNXwlaLE61OABlvXD9dlGHhTTUXqtYrc__rWj5FazbkdMvJ7s0nkrVZZsVLs5Fydjt9oSTBWjqjD9auIWlNEKWdbee5EhCOYW5kPDaZXdpW_1TYdSAGHTgLFXEAlg9o1poNQgpLrDAbK6d64lNf21q0AlhxfwxR8trPPXtCdjiE7W8TIYiw6j-FuovbGL50BLJrr72YebJI8_ur-9XKG7QXznApI7EVY0v2ZNIGwataUJnthxJU9p6Gfd6xOSBj7G9_LP2fTq9-LhiniwdXSwXUEn7ZaFFneweNyzrbj64CBdMWRZ2GVg76urxEX8irrjp8zS-F6aKUDWifsIVk3StetGIA5Gr8KVC7XuNe1FdjWYEdzTjHYAFIJZlA4wlYw-NJK28JrGbHm5V5d-zEzOJSRciSzaLEqui5ZxpMEvmw0xUuOkXk7ZxZ3xroQcg5Qs_yesddEVSzN-GJVwkoBCvWXxOut9_gituhLTnQU7VD1bnZeDEc6HXHiGt5LaPNHm4CN8sm6aAIEnXUx-gZqGvDlxyYpfm2QaVM2PLwunH-7L_-dFnh1wkm4hvOc27YZ1Sgu7IpadqleMCES6qh5eFEmqHrjPViC7jZbvb_auId4R9IAqxgQSYIpZxOfGV5Ing/https://www.amazon.com/stores/page/F555BE9F-276F-462F-99C9-04EC2CF3825A/?_encoding=UTF8&store_ref=SB_A05736132VNXCJLRTICE3-A0952455ZM9O4FX7OVVX&pd_rd_plhdr=t&aaxitk=721e33071cb12e9c80d6532389c4f711&hsa_cr_id=0&lp_asins=B0CQQ8RD5R%2CB0CQQC84GF%2CB0CQQ8QX68&lp_query=Eddie%20Livingston%20API&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb1_logo&pd_rd_w=WBOJv&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=1HKW60BX1PY65RYGYQB5&pd_rd_wg=cPxMp&pd_rd_r=a127771b-a7d7-4673-9594-dd35ef7eb7c3
+                            - img "BABUDOG" [ref=f25e230]
+                          - link "BABUDOG Women's Lace Ballet Flats" [ref=f25e231] [cursor=pointer]:
+                            - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JB7c6GJbdSFNO2CQ_HalvB0AAAGfWsUMawEAAAH2AQBvbm9fdHhuX2JpZDYgICBvbm9fdHhuX2ltcDEgICAUwE9B/clv1c_ek-wBPHXFbbWzjK3YptEsT4pbaI6aKYOHOEmKzIkmgHfrxZQHE7hBtoqcg3mV1711uOKJgAormM9ut00jJNV2NmBKRQp4AbabC1B_3Xr_0AnyRTuX-e9vk074uEAzqLkUMBHSKxPAEuiCZQ2WLRud1_botm8FlH-gvLSt2-6nYecUGFplET4EuMdP9dcHxKr5aXxbt9TGX-QBYTOFwpEmyCJXFk5Acu2O6LIxCrqBAztj37sB1__5z0GthCY28Kdd3NmYTJF511NR1Xey2q74auCDabzsP7Cbs6YySM9quYXkNxb1nuGM5at0JF4XBR8yT67hWX3vYr2jQB3kFgIXzg4DbtLTYi_1pL--3nbYB8tVl95cFQiK7FD0Z1hSMCCz7oj1PaArsuJDw76ZkU7qlMcDxZ0JX_g4NDUPVI2D9oU422GZ54cOak8T7U9BZ-ObPVJ-W01YDz7Dw0Bn8Jh1sRvga64aBHuySwFcIEBvgOZIY4vHe6pd5Hx_0RA15Y288r-l_HxlgC7TDGhi3OUM8Q-dIBO1Rq13Os4I-THApbN-G8joWr82ymZk7Oyb3r8r1B_XgSRH5DAIfPbfRa9abqHY4K_N4UcX08BvzR_aktBTj7NSvTNdVOsjEdZOzRxyOWaNLpXinTo9l807If8Chuglw5wVUlsjGATy2kM4GtzFHztwNKC41M6RGl3pxW296IUTIQa7gGyjMDYBO7iHCMTxHhplq4tJkUp2T3Sfr8Voal5HrAEgeMmnrJXAxtyXzuEZC1gSN6JgTsPanA0ln18pF1Hd7ItUTcYuMf7BRSNxFLFxr1TEqEsm4YYMxthp4dhBUyv_0gt9qOSWs77X1bf6bkKHV24O4MJyGeyB1qOjV2c0rEyrgONQjTo7SAvRK9QV3cA5RC-oBM0QeWmhLarTwSfV1LcMu9bZDYi1hq4DfozkMwTxhiwgMU9rk4CpXti0NBEo_TnVRzAcgukqa532DrmRPUvPU38RFhUKuHkwG7ZKDzRAVD-t_v16Z2Pk871fNqETDbBqpm7Vs38ZqBNd0KVjMM6rKTisWg2uXmeEbDePX4ArR85mGqHfnnfgdmUfFG0cNXwlaLE61OABlvXD9dlGHhTTUXqtYrc__rWj5FazbkdMvJ7s0nkrVZZsVLs5Fydjt9oSTBWjqjD9auIWlNEKWdbee5EhCOYW5kPDaZXdpW_1TYdSAGHTgLFXEAlg9o1poNQgpLrDAbK6d64lNf21q0AlhxfwxR8trPPXtCdjiE7W8TIYiw6j-FuovbGL50BLJrr72YebJI8_ur-9XKG7QXznApI7EVY0v2ZNIGwataUJnthxJU9p6Gfd6xOSBj7G9_LP2fTq9-LhiniwdXSwXUEn7ZaFFneweNyzrbj64CBdMWRZ2GVg76urxEX8irrjp8zS-F6aKUDWifsIVk3StetGIA5Gr8KVC7XuNe1FdjWYEdzTjHYAFIJZlA4wlYw-NJK28JrGbHm5V5d-zEzOJSRciSzaLEqui5ZxpMEvmw0xUuOkXk7ZxZ3xroQcg5Qs_yesddEVSzN-GJVwkoBCvWXxOut9_gituhLTnQU7VD1bnZeDEc6HXHiGt5LaPNHm4CN8sm6aAIEnXUx-gZqGvDlxyYpfm2QaVM2PLwunH-7L_-dFnh1wkm4hvOc27YZ1Sgu7IpadqleMCES6qh5eFEmqHrjPViC7jZbvb_auId4R9IAqxgQSYIpZxOfGV5Ing/https://www.amazon.com/stores/page/F555BE9F-276F-462F-99C9-04EC2CF3825A/?_encoding=UTF8&store_ref=SB_A05736132VNXCJLRTICE3-A0952455ZM9O4FX7OVVX&pd_rd_plhdr=t&aaxitk=721e33071cb12e9c80d6532389c4f711&hsa_cr_id=0&lp_asins=B0CQQ8RD5R%2CB0CQQC84GF%2CB0CQQ8QX68&lp_query=Eddie%20Livingston%20API&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb1_hl&pd_rd_w=WBOJv&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=1HKW60BX1PY65RYGYQB5&pd_rd_wg=cPxMp&pd_rd_r=a127771b-a7d7-4673-9594-dd35ef7eb7c3
+                            - generic [ref=f25e232]:
+                              - generic [ref=f25e233]: BABUDOG Women's Lace Ballet Flats
+                              - generic [ref=f25e234]: BABUDOG Women's Lace Ballet Flats
+                          - link "Shop BABUDOG" [ref=f25e235] [cursor=pointer]:
+                            - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JB7c6GJbdSFNO2CQ_HalvB0AAAGfWsUMawEAAAH2AQBvbm9fdHhuX2JpZDYgICBvbm9fdHhuX2ltcDEgICAUwE9B/clv1c_ek-wBPHXFbbWzjK3YptEsT4pbaI6aKYOHOEmKzIkmgHfrxZQHE7hBtoqcg3mV1711uOKJgAormM9ut00jJNV2NmBKRQp4AbabC1B_3Xr_0AnyRTuX-e9vk074uEAzqLkUMBHSKxPAEuiCZQ2WLRud1_botm8FlH-gvLSt2-6nYecUGFplET4EuMdP9dcHxKr5aXxbt9TGX-QBYTOFwpEmyCJXFk5Acu2O6LIxCrqBAztj37sB1__5z0GthCY28Kdd3NmYTJF511NR1Xey2q74auCDabzsP7Cbs6YySM9quYXkNxb1nuGM5at0JF4XBR8yT67hWX3vYr2jQB3kFgIXzg4DbtLTYi_1pL--3nbYB8tVl95cFQiK7FD0Z1hSMCCz7oj1PaArsuJDw76ZkU7qlMcDxZ0JX_g4NDUPVI2D9oU422GZ54cOak8T7U9BZ-ObPVJ-W01YDz7Dw0Bn8Jh1sRvga64aBHuySwFcIEBvgOZIY4vHe6pd5Hx_0RA15Y288r-l_HxlgC7TDGhi3OUM8Q-dIBO1Rq13Os4I-THApbN-G8joWr82ymZk7Oyb3r8r1B_XgSRH5DAIfPbfRa9abqHY4K_N4UcX08BvzR_aktBTj7NSvTNdVOsjEdZOzRxyOWaNLpXinTo9l807If8Chuglw5wVUlsjGATy2kM4GtzFHztwNKC41M6RGl3pxW296IUTIQa7gGyjMDYBO7iHCMTxHhplq4tJkUp2T3Sfr8Voal5HrAEgeMmnrJXAxtyXzuEZC1gSN6JgTsPanA0ln18pF1Hd7ItUTcYuMf7BRSNxFLFxr1TEqEsm4YYMxthp4dhBUyv_0gt9qOSWs77X1bf6bkKHV24O4MJyGeyB1qOjV2c0rEyrgONQjTo7SAvRK9QV3cA5RC-oBM0QeWmhLarTwSfV1LcMu9bZDYi1hq4DfozkMwTxhiwgMU9rk4CpXti0NBEo_TnVRzAcgukqa532DrmRPUvPU38RFhUKuHkwG7ZKDzRAVD-t_v16Z2Pk871fNqETDbBqpm7Vs38ZqBNd0KVjMM6rKTisWg2uXmeEbDePX4ArR85mGqHfnnfgdmUfFG0cNXwlaLE61OABlvXD9dlGHhTTUXqtYrc__rWj5FazbkdMvJ7s0nkrVZZsVLs5Fydjt9oSTBWjqjD9auIWlNEKWdbee5EhCOYW5kPDaZXdpW_1TYdSAGHTgLFXEAlg9o1poNQgpLrDAbK6d64lNf21q0AlhxfwxR8trPPXtCdjiE7W8TIYiw6j-FuovbGL50BLJrr72YebJI8_ur-9XKG7QXznApI7EVY0v2ZNIGwataUJnthxJU9p6Gfd6xOSBj7G9_LP2fTq9-LhiniwdXSwXUEn7ZaFFneweNyzrbj64CBdMWRZ2GVg76urxEX8irrjp8zS-F6aKUDWifsIVk3StetGIA5Gr8KVC7XuNe1FdjWYEdzTjHYAFIJZlA4wlYw-NJK28JrGbHm5V5d-zEzOJSRciSzaLEqui5ZxpMEvmw0xUuOkXk7ZxZ3xroQcg5Qs_yesddEVSzN-GJVwkoBCvWXxOut9_gituhLTnQU7VD1bnZeDEc6HXHiGt5LaPNHm4CN8sm6aAIEnXUx-gZqGvDlxyYpfm2QaVM2PLwunH-7L_-dFnh1wkm4hvOc27YZ1Sgu7IpadqleMCES6qh5eFEmqHrjPViC7jZbvb_auId4R9IAqxgQSYIpZxOfGV5Ing/https://www.amazon.com/stores/page/F555BE9F-276F-462F-99C9-04EC2CF3825A/?_encoding=UTF8&store_ref=SB_A05736132VNXCJLRTICE3-A0952455ZM9O4FX7OVVX&pd_rd_plhdr=t&aaxitk=721e33071cb12e9c80d6532389c4f711&hsa_cr_id=0&lp_asins=B0CQQ8RD5R%2CB0CQQC84GF%2CB0CQQ8QX68&lp_query=Eddie%20Livingston%20API&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb1_cta&pd_rd_w=WBOJv&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=1HKW60BX1PY65RYGYQB5&pd_rd_wg=cPxMp&pd_rd_r=a127771b-a7d7-4673-9594-dd35ef7eb7c3
+                            - generic [ref=f25e238]:
+                              - text: Shop
+                              - generic [ref=f25e239]: BABUDOG
+        - generic [ref=f25e247]:
+          - heading "Need help?" [level=2] [ref=f25e250]
+          - generic [ref=f25e251]:
+            - link "Visit the help section" [ref=f25e252] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?nodeId=468556
+            - text: or
+            - link "contact us" [ref=f25e253] [cursor=pointer]:
+              - /url: /gp/help/customer/contact-us
+      - link "Go back to filtering menu" [ref=f25e254] [cursor=pointer]:
+        - /url: "#s-skipLinkTargetForFilterOptions"
+    - link "Skip to main search results" [ref=f25e257] [cursor=pointer]:
+      - /url: "#s-skipLinkTargetForMainSearchResults"
+  - complementary "Your recently viewed items and featured recommendations" [ref=f25e258]:
+    - table [ref=f25e262]:
+      - rowgroup [ref=f25e263]:
+        - row [ref=f25e264]:
+          - cell [ref=f25e265]
+  - generic [ref=f25e267]:
+    - button "Back to top" [ref=f25e268] [cursor=pointer]
+    - generic [ref=f25e270]:
+      - generic [ref=f25e271]:
+        - heading "Get to Know Us" [level=6] [ref=f25e272]
+        - list [ref=f25e273]:
+          - listitem [ref=f25e274]:
+            - link "Careers" [ref=f25e275] [cursor=pointer]:
+              - /url: https://www.amazon.jobs
+          - listitem [ref=f25e276]:
+            - link "Blog" [ref=f25e277] [cursor=pointer]:
+              - /url: https://blog.aboutamazon.com/?utm_source=gateway&utm_medium=footer
+          - listitem [ref=f25e278]:
+            - link "About Amazon" [ref=f25e279] [cursor=pointer]:
+              - /url: https://www.aboutamazon.com/?utm_source=gateway&utm_medium=footer
+          - listitem [ref=f25e280]:
+            - link "Investor Relations" [ref=f25e281] [cursor=pointer]:
+              - /url: https://www.amazon.com/ir
+          - listitem [ref=f25e282]:
+            - link "Amazon Devices" [ref=f25e283] [cursor=pointer]:
+              - /url: /gp/browse.html?node=2102313011&ref_=footer_devices
+          - listitem [ref=f25e284]:
+            - link "Amazon Science" [ref=f25e285] [cursor=pointer]:
+              - /url: https://www.amazon.science
+      - generic [ref=f25e287]:
+        - heading "Make Money with Us" [level=6] [ref=f25e288]
+        - list [ref=f25e289]:
+          - listitem [ref=f25e290]:
+            - link "Sell products on Amazon" [ref=f25e291] [cursor=pointer]:
+              - /url: https://services.amazon.com/sell.html?ld=AZFSSOA&ref_=footer_soa
+          - listitem [ref=f25e292]:
+            - link "Sell on Amazon Business" [ref=f25e293] [cursor=pointer]:
+              - /url: https://services.amazon.com/amazon-business.html?ld=usb2bunifooter&ref_=footer_b2b
+          - listitem [ref=f25e294]:
+            - link "Sell apps on Amazon" [ref=f25e295] [cursor=pointer]:
+              - /url: https://developer.amazon.com
+          - listitem [ref=f25e296]:
+            - link "Become an Affiliate" [ref=f25e297] [cursor=pointer]:
+              - /url: https://affiliate-program.amazon.com/
+          - listitem [ref=f25e298]:
+            - link "Advertise Your Products" [ref=f25e299] [cursor=pointer]:
+              - /url: https://advertising.amazon.com/?ref=ext_amzn_ftr
+          - listitem [ref=f25e300]:
+            - link "Self-Publish with Us" [ref=f25e301] [cursor=pointer]:
+              - /url: /gp/seller-account/mm-summary-page.html?ld=AZFooterSelfPublish&topic=200260520&ref_=footer_publishing
+          - listitem [ref=f25e302]:
+            - link "Host an Amazon Hub" [ref=f25e303] [cursor=pointer]:
+              - /url: https://go.thehub-amazon.com/amazon-hub-locker
+          - listitem [ref=f25e304]:
+            - text: ›
+            - link "See More Make Money with Us" [ref=f25e305] [cursor=pointer]:
+              - /url: /b/?node=18190131011&ld=AZUSSOA-seemore&ref_=footer_seemore
+      - generic [ref=f25e307]:
+        - heading "Amazon Payment Products" [level=6] [ref=f25e308]
+        - list [ref=f25e309]:
+          - listitem [ref=f25e310]:
+            - link "Amazon Business Card" [ref=f25e311] [cursor=pointer]:
+              - /url: /dp/B07984JN3L?plattr=ACOMFO&ie=UTF-8
+          - listitem [ref=f25e312]:
+            - link "Shop with Points" [ref=f25e313] [cursor=pointer]:
+              - /url: /gp/browse.html?node=16218619011&ref_=footer_swp
+          - listitem [ref=f25e314]:
+            - link "Reload Your Balance" [ref=f25e315] [cursor=pointer]:
+              - /url: /dp/B0CHTVMXZJ?th=1?ref_=footer_reload_us
+          - listitem [ref=f25e316]:
+            - link "Amazon Currency Converter" [ref=f25e317] [cursor=pointer]:
+              - /url: /gp/browse.html?node=388305011&ref_=footer_tfx
+      - generic [ref=f25e319]:
+        - heading "Let Us Help You" [level=6] [ref=f25e320]
+        - list [ref=f25e321]:
+          - listitem [ref=f25e322]:
+            - link "Amazon and COVID-19" [ref=f25e323] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?nodeId=GDFU3JS5AL6SYHRD&ref_=footer_covid
+          - listitem [ref=f25e324]:
+            - link "Your Account" [ref=f25e325] [cursor=pointer]:
+              - /url: https://www.amazon.com/gp/css/homepage.html?ref_=footer_ya
+          - listitem [ref=f25e326]:
+            - link "Your Orders" [ref=f25e327] [cursor=pointer]:
+              - /url: https://www.amazon.com/gp/css/order-history?ref_=footer_yo
+          - listitem [ref=f25e328]:
+            - link "Shipping Rates & Policies" [ref=f25e329] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?nodeId=468520&ref_=footer_shiprates
+          - listitem [ref=f25e330]:
+            - link "Returns & Replacements" [ref=f25e331] [cursor=pointer]:
+              - /url: /gp/css/returns/homepage.html?ref_=footer_hy_f_4
+          - listitem [ref=f25e332]:
+            - link "Manage Your Content and Devices" [ref=f25e333] [cursor=pointer]:
+              - /url: /gp/digital/fiona/manage?ref_=footer_myk
+          - listitem [ref=f25e334]:
+            - link "Help" [ref=f25e335] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?nodeId=508510&ref_=footer_gw_m_b_he
+    - generic [ref=f25e337]:
+      - link "Amazon US Home" [ref=f25e340] [cursor=pointer]:
+        - /url: /?ref_=footer_logo
+      - generic [ref=f25e343]:
+        - generic [ref=f25e344]:
+          - link "Choose a language for shopping. Current selection is English." [ref=f25e345] [cursor=pointer]:
+            - /url: /customer-preferences/edit?ie=UTF8&preferencesReturnUrl=%2F&ref_=footer_lang
+            - generic [ref=f25e347]: English
+          - button "Expand to Change Language or Country" [ref=f25e348] [cursor=pointer]
+        - link "₹ INR - Indian Rupee" [ref=f25e349] [cursor=pointer]:
+          - /url: /customer-preferences/edit?ie=UTF8&ref_=footer_cop&preferencesReturnUrl=%2Fs%3Fk%3DEddie%2BLivingston%2BAPIs
+          - generic [ref=f25e350]: ₹
+          - generic [ref=f25e351]: INR - Indian Rupee
+        - button "Choose a country/region for shopping. The current selection is United States." [ref=f25e352] [cursor=pointer]:
+          - generic [ref=f25e354]: United States
+    - navigation "More on Amazon" [ref=f25e355]:
+      - generic "More on Amazon" [ref=f25e356]:
+        - list [ref=f25e357]:
+          - listitem [ref=f25e358]:
+            - link [ref=f25e359] [cursor=pointer]:
+              - /url: https://music.amazon.com?ref=dm_aff_amz_com
+              - heading "Amazon Music" [level=5] [ref=f25e360]
+              - generic [ref=f25e361]: Stream millionsof songs
+          - listitem [ref=f25e362]
+          - listitem [ref=f25e363]:
+            - link [ref=f25e364] [cursor=pointer]:
+              - /url: https://advertising.amazon.com/?ref=footer_advtsing_amzn_com
+              - heading "Amazon Ads" [level=5] [ref=f25e365]
+              - generic [ref=f25e366]: Reach customerswherever theyspend their time
+          - listitem [ref=f25e367]
+          - listitem [ref=f25e368]:
+            - link [ref=f25e369] [cursor=pointer]:
+              - /url: https://www.6pm.com
+              - heading "6pm" [level=5] [ref=f25e370]
+              - generic [ref=f25e371]: Score dealson fashion brands
+          - listitem [ref=f25e372]
+          - listitem [ref=f25e373]:
+            - link [ref=f25e374] [cursor=pointer]:
+              - /url: https://www.abebooks.com
+              - heading "AbeBooks" [level=5] [ref=f25e375]
+              - generic [ref=f25e376]: Books, art& collectibles
+          - listitem [ref=f25e377]
+          - listitem [ref=f25e378]:
+            - link [ref=f25e379] [cursor=pointer]:
+              - /url: https://www.acx.com/
+              - heading "ACX" [level=5] [ref=f25e380]
+              - generic [ref=f25e381]: Audiobook PublishingMade Easy
+          - listitem [ref=f25e382]
+          - listitem [ref=f25e383]:
+            - link "Sell on Amazon Start a Selling Account" [ref=f25e384] [cursor=pointer]:
+              - /url: https://sell.amazon.com/?ld=AZUSSOA-footer-aff&ref_=footer_sell
+              - heading "Sell on Amazon" [level=5] [ref=f25e385]
+              - generic [ref=f25e386]: Start a Selling Account
+          - listitem [ref=f25e387]
+          - listitem [ref=f25e388]:
+            - link [ref=f25e389] [cursor=pointer]:
+              - /url: https://www.veeqo.com/?utm_source=amazon&utm_medium=website&utm_campaign=footer
+              - heading "Veeqo" [level=5] [ref=f25e390]
+              - generic [ref=f25e391]: Shipping SoftwareInventory Management
+        - list [ref=f25e392]:
+          - listitem [ref=f25e393]:
+            - link [ref=f25e394] [cursor=pointer]:
+              - /url: /business?ref_=footer_retail_b2b
+              - heading "Amazon Business" [level=5] [ref=f25e395]
+              - generic [ref=f25e396]: Everything ForYour Business
+          - listitem [ref=f25e397]
+          - listitem [ref=f25e398]:
+            - link [ref=f25e399] [cursor=pointer]:
+              - /url: /gp/browse.html?node=20338496011&ref_=footer_amazonglobal
+              - heading "AmazonGlobal" [level=5] [ref=f25e400]
+              - generic [ref=f25e401]: Ship OrdersInternationally
+          - listitem [ref=f25e402]
+          - listitem [ref=f25e403]:
+            - link [ref=f25e404] [cursor=pointer]:
+              - /url: https://aws.amazon.com/what-is-cloud-computing/?sc_channel=EL&sc_campaign=amazonfooter
+              - heading "Amazon Web Services" [level=5] [ref=f25e405]
+              - generic [ref=f25e406]: Scalable CloudComputing Services
+          - listitem [ref=f25e407]
+          - listitem [ref=f25e408]:
+            - link [ref=f25e409] [cursor=pointer]:
+              - /url: https://www.audible.com
+              - heading "Audible" [level=5] [ref=f25e410]
+              - generic [ref=f25e411]: Listen to Books & OriginalAudio Performances
+          - listitem [ref=f25e412]
+          - listitem [ref=f25e413]:
+            - link [ref=f25e414] [cursor=pointer]:
+              - /url: https://www.boxofficemojo.com/?ref_=amzn_nav_ftr
+              - heading "Box Office Mojo" [level=5] [ref=f25e415]
+              - generic [ref=f25e416]: Find MovieBox Office Data
+          - listitem [ref=f25e417]
+          - listitem [ref=f25e418]:
+            - link [ref=f25e419] [cursor=pointer]:
+              - /url: https://www.goodreads.com
+              - heading "Goodreads" [level=5] [ref=f25e420]
+              - generic [ref=f25e421]: Book reviews& recommendations
+          - listitem [ref=f25e422]
+          - listitem [ref=f25e423]:
+            - link [ref=f25e424] [cursor=pointer]:
+              - /url: https://www.imdb.com
+              - heading "IMDb" [level=5] [ref=f25e425]
+              - generic [ref=f25e426]: Movies, TV& Celebrities
+        - list [ref=f25e427]:
+          - listitem [ref=f25e428]:
+            - link [ref=f25e429] [cursor=pointer]:
+              - /url: https://pro.imdb.com?ref_=amzn_nav_ftr
+              - heading "IMDbPro" [level=5] [ref=f25e430]
+              - generic [ref=f25e431]: Get Info EntertainmentProfessionals Need
+          - listitem [ref=f25e432]
+          - listitem [ref=f25e433]:
+            - link [ref=f25e434] [cursor=pointer]:
+              - /url: https://kdp.amazon.com
+              - heading "Kindle Direct Publishing" [level=5] [ref=f25e435]
+              - generic [ref=f25e436]: Indie Digital & Print PublishingMade Easy
+          - listitem [ref=f25e437]
+          - listitem [ref=f25e438]:
+            - link [ref=f25e439] [cursor=pointer]:
+              - /url: https://videodirect.amazon.com/home/landing
+              - heading "Prime Video Direct" [level=5] [ref=f25e440]
+              - generic [ref=f25e441]: Video DistributionMade Easy
+          - listitem [ref=f25e442]
+          - listitem [ref=f25e443]:
+            - link [ref=f25e444] [cursor=pointer]:
+              - /url: https://www.shopbop.com
+              - heading "Shopbop" [level=5] [ref=f25e445]
+              - generic [ref=f25e446]: DesignerFashion Brands
+          - listitem [ref=f25e447]
+          - listitem [ref=f25e448]:
+            - link [ref=f25e449] [cursor=pointer]:
+              - /url: https://www.woot.com/
+              - heading "Woot!" [level=5] [ref=f25e450]
+              - generic [ref=f25e451]: Deals and Shenanigans
+          - listitem [ref=f25e452]
+          - listitem [ref=f25e453]:
+            - link [ref=f25e454] [cursor=pointer]:
+              - /url: https://www.zappos.com
+              - heading "Zappos" [level=5] [ref=f25e455]
+              - generic [ref=f25e456]: Shoes &Clothing
+          - listitem [ref=f25e457]
+          - listitem [ref=f25e458]:
+            - link [ref=f25e459] [cursor=pointer]:
+              - /url: https://ring.com
+              - heading "Ring" [level=5] [ref=f25e460]
+              - generic [ref=f25e461]: Smart HomeSecurity Systems
+        - list [ref=f25e462]:
+          - listitem [ref=f25e463]
+          - listitem [ref=f25e464]
+          - listitem [ref=f25e465]:
+            - link [ref=f25e466] [cursor=pointer]:
+              - /url: https://eero.com/
+              - heading "eero WiFi" [level=5] [ref=f25e467]
+              - generic [ref=f25e468]: Stream 4K Videoin Every Room
+          - listitem [ref=f25e469]
+          - listitem [ref=f25e470]:
+            - link [ref=f25e471] [cursor=pointer]:
+              - /url: https://blinkforhome.com/?ref=nav_footer
+              - heading "Blink" [level=5] [ref=f25e472]
+              - generic [ref=f25e473]: Smart Securityfor Every Home
+          - listitem [ref=f25e474]
+          - listitem [ref=f25e475]:
+            - link [ref=f25e476] [cursor=pointer]:
+              - /url: https://shop.ring.com/pages/neighbors-app
+              - heading "Neighbors App" [level=5] [ref=f25e477]
+              - generic [ref=f25e478]: Real-Time Crime& Safety Alerts
+          - listitem [ref=f25e479]
+          - listitem [ref=f25e480]:
+            - link "PillPack Pharmacy Simplified" [ref=f25e481] [cursor=pointer]:
+              - /url: https://www.pillpack.com
+              - heading "PillPack" [level=5] [ref=f25e482]
+              - generic [ref=f25e483]: Pharmacy Simplified
+          - listitem [ref=f25e484]
+          - listitem [ref=f25e485]
+          - listitem [ref=f25e486]
+          - listitem [ref=f25e487]
+    - generic [ref=f25e488]:
+      - list [ref=f25e489]:
+        - listitem [ref=f25e490]:
+          - link "Conditions of Use" [ref=f25e491] [cursor=pointer]:
+            - /url: /gp/help/customer/display.html?nodeId=508088&ref_=footer_cou
+        - listitem [ref=f25e492]:
+          - link "Privacy Notice" [ref=f25e493] [cursor=pointer]:
+            - /url: /gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ&ref_=footer_privacy
+        - listitem [ref=f25e494]:
+          - link "Consumer Health Data Privacy Disclosure" [ref=f25e495] [cursor=pointer]:
+            - /url: /gp/help/customer/display.html?ie=UTF8&nodeId=TnACMrGVghHocjL8KB&ref_=footer_consumer_health_data_privacy
+        - listitem [ref=f25e496]:
+          - link "Your Ads Privacy Choices" [ref=f25e497] [cursor=pointer]:
+            - /url: /privacyprefs?ref_=footer_iba
+        - listitem [ref=f25e498]
+      - generic [ref=f25e500]: © 1996-2026, Amazon.com, Inc. or its affiliates

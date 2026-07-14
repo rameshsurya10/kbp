@@ -1,0 +1,15 @@
+- generic [active] [ref=f24e1]:
+  - link "Amazon":
+    - /url: /
+    - img "Amazon" [ref=f24e2] [cursor=pointer]
+  - search [ref=f24e3]:
+    - generic [ref=f24e4]:
+      - textbox "Search" [ref=f24e5]
+      - button "Go" [ref=f24e6] [cursor=pointer]
+  - generic [ref=f24e7]:
+    - link [ref=f24e9] [cursor=pointer]:
+      - /url: /
+      - img "Sorry! We couldn't find that page. Try searching or go to Amazon's home page." [ref=f24e10]
+    - link [ref=f24e11] [cursor=pointer]:
+      - /url: /dogsofamazon
+      - img "Dogs of Amazon" [ref=f24e12]

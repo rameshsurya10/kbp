@@ -1,0 +1,1336 @@
+- generic [ref=f30e2]:
+  - navigation "Shortcuts menu" [ref=f30e3]:
+    - heading "Skip to" [level=2] [ref=f30e4]
+    - list "Skip to" [ref=f30e5]:
+      - listitem [ref=f30e6]:
+        - link "main content" [ref=f30e7] [cursor=pointer]:
+          - /url: "#skippedLink"
+          - text: Main content
+      - listitem [ref=f30e8]:
+        - link "Buying options" [ref=f30e9] [cursor=pointer]:
+          - /url: "#buybox"
+      - listitem [ref=f30e10]:
+        - link "Videos" [ref=f30e11] [cursor=pointer]:
+          - /url: "#va-related-videos-widget_feature_div"
+      - listitem [ref=f30e12]:
+        - link "Reviews" [ref=f30e13] [cursor=pointer]:
+          - /url: "#customerReviews"
+    - separator [ref=f30e14]
+    - heading "Keyboard shortcuts" [level=2] [ref=f30e15]
+    - list "Keyboard shortcuts" [ref=f30e16]:
+      - listitem [ref=f30e17]:
+        - link "Search, alt, forward slash" [ref=f30e18] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - generic [ref=f30e19]:
+            - generic [ref=f30e20]: Search
+            - generic [ref=f30e21]:
+              - generic [ref=f30e22]: alt
+              - generic [ref=f30e23]: +
+              - generic [ref=f30e24]: /
+      - listitem [ref=f30e25]:
+        - link "Cart, shift, alt, c" [ref=f30e26] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - generic [ref=f30e27]:
+            - generic [ref=f30e28]: Cart
+            - generic [ref=f30e29]:
+              - generic [ref=f30e30]: shift
+              - generic [ref=f30e31]: +
+              - generic [ref=f30e32]: alt
+              - generic [ref=f30e33]: +
+              - generic [ref=f30e34]: C
+      - listitem [ref=f30e35]:
+        - link "Home, shift, alt, h" [ref=f30e36] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - generic [ref=f30e37]:
+            - generic [ref=f30e38]: Home
+            - generic [ref=f30e39]:
+              - generic [ref=f30e40]: shift
+              - generic [ref=f30e41]: +
+              - generic [ref=f30e42]: alt
+              - generic [ref=f30e43]: +
+              - generic [ref=f30e44]: H
+      - listitem [ref=f30e45]:
+        - link "Your orders, shift, alt, o" [ref=f30e46] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - generic [ref=f30e47]:
+            - generic [ref=f30e48]: Orders
+            - generic [ref=f30e49]:
+              - generic [ref=f30e50]: shift
+              - generic [ref=f30e51]: +
+              - generic [ref=f30e52]: alt
+              - generic [ref=f30e53]: +
+              - generic [ref=f30e54]: O
+      - listitem [ref=f30e55]:
+        - button "Add to cart, shift, alt, K" [ref=f30e56] [cursor=pointer]:
+          - generic [ref=f30e57]:
+            - generic [ref=f30e58]: Add to cart
+            - generic [ref=f30e59]:
+              - generic [ref=f30e60]: shift
+              - generic [ref=f30e61]: +
+              - generic [ref=f30e62]: alt
+              - generic [ref=f30e63]: +
+              - generic [ref=f30e64]: K
+      - listitem [ref=f30e65]:
+        - button "Show/hide shortcuts, shift, alt, z" [ref=f30e66] [cursor=pointer]:
+          - generic [ref=f30e67]:
+            - generic [ref=f30e68]: Show/Hide shortcuts
+            - generic [ref=f30e69]:
+              - generic [ref=f30e70]: shift
+              - generic [ref=f30e71]: +
+              - generic [ref=f30e72]: alt
+              - generic [ref=f30e73]: +
+              - generic [ref=f30e74]: Z
+    - generic [ref=f30e80]: To move between items, use your keyboard's up or down arrows.
+  - banner [ref=f30e81]:
+    - navigation "Primary" [ref=f30e82]:
+      - generic [ref=f30e83]:
+        - generic [ref=f30e84]:
+          - link "Amazon" [ref=f30e86] [cursor=pointer]:
+            - /url: /ref=nav_logo
+          - button "Deliver to India" [ref=f30e89] [cursor=pointer]:
+            - generic [ref=f30e91]:
+              - generic [ref=f30e92]: Deliver to
+              - generic [ref=f30e93]: India
+        - search [ref=f30e96]:
+          - generic [ref=f30e99]:
+            - generic [ref=f30e101]: Books
+            - combobox "Select the department you want to search in" [ref=f30e103] [cursor=pointer]:
+              - option "All Departments"
+              - option "Arts & Crafts"
+              - option "Automotive"
+              - option "Baby"
+              - option "Beauty & Personal Care"
+              - option "Books" [selected]
+              - option "Boys' Fashion"
+              - option "Computers"
+              - option "Deals"
+              - option "Digital Music"
+              - option "Electronics"
+              - option "Girls' Fashion"
+              - option "Health & Household"
+              - option "Home & Kitchen"
+              - option "Industrial & Scientific"
+              - option "Kindle Store"
+              - option "Luggage"
+              - option "Men's Fashion"
+              - option "Movies & TV"
+              - option "Music, CDs & Vinyl"
+              - option "Pet Supplies"
+              - option "Prime Video"
+              - option "Software"
+              - option "Sports & Outdoors"
+              - option "Tools & Home Improvement"
+              - option "Toys & Games"
+              - option "Video Games"
+              - option "Women's Fashion"
+          - searchbox "Search Amazon" [ref=f30e106]
+          - generic "Go" [ref=f30e109] [cursor=pointer]:
+            - button "Go" [ref=f30e110]
+        - generic [ref=f30e112]:
+          - generic [ref=f30e113]:
+            - link "Choose a language for shopping in Amazon United States. The current selection is English (EN)." [ref=f30e114] [cursor=pointer]:
+              - /url: /customer-preferences/edit?ie=UTF8&preferencesReturnUrl=%2F&ref_=topnav_lang_ais
+              - generic [ref=f30e117]:
+                - img "United States" [ref=f30e118]
+                - generic [ref=f30e119]: EN
+            - button "Expand to Change Language or Country" [ref=f30e120] [cursor=pointer]
+          - generic [ref=f30e121]:
+            - link "Hello, sign in Account & Lists" [ref=f30e122] [cursor=pointer]:
+              - /url: https://www.amazon.com/ap/signin?openid.return_to=https%3A%2F%2Fwww.amazon.com%2FCertified-Elevator-Technician-Questions-Answers%2Fdp%2FB0D1R6KDQ4%3Fref_%3Dnav_ya_signin&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=usflex&openid.mode=checkid_setup&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0
+              - generic [ref=f30e124]: Hello, sign in
+              - generic [ref=f30e125]: Account & Lists
+            - button "Expand Account and Lists" [ref=f30e126] [cursor=pointer]
+          - link "Returns & Orders" [ref=f30e127] [cursor=pointer]:
+            - /url: /gp/css/order-history?ref_=nav_orders_first
+            - generic [ref=f30e128]: Returns
+            - generic [ref=f30e129]: "& Orders"
+          - link "0 items in cart" [ref=f30e130] [cursor=pointer]:
+            - /url: /gp/cart/view.html?ref_=nav_cart
+            - generic [ref=f30e132]: "0"
+      - alertdialog "International Shopping Transition Alert" [ref=f30e134]:
+        - generic [ref=f30e135]:
+          - generic [ref=f30e139]:
+            - text: We're showing you items that ship to
+            - strong [ref=f30e140]: India
+            - text: . To see items that ship to a different country, change your delivery address.
+          - generic [ref=f30e141]:
+            - generic [ref=f30e143] [cursor=pointer]:
+              - button "Dismiss" [ref=f30e144]
+              - generic [ref=f30e145]: Dismiss
+            - generic [ref=f30e147] [cursor=pointer]:
+              - button "Change Address" [ref=f30e148]
+              - generic [ref=f30e149]: Change Address
+      - generic [ref=f30e153]:
+        - link "Sign in" [ref=f30e154] [cursor=pointer]:
+          - /url: https://www.amazon.com/ap/signin?openid.return_to=https%3A%2F%2Fwww.amazon.com%2FCertified-Elevator-Technician-Questions-Answers%2Fdp%2FB0D1R6KDQ4%3Fref_%3Dnav_custrec_signin&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=usflex&openid.mode=checkid_setup&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0
+          - generic [ref=f30e155]: Sign in
+        - generic [ref=f30e156]:
+          - text: New customer?
+          - link "New to Amazon? Start here to create an account" [ref=f30e157] [cursor=pointer]:
+            - /url: https://www.amazon.com/ap/register?openid.return_to=https%3A%2F%2Fwww.amazon.com%2FCertified-Elevator-Technician-Questions-Answers%2Fdp%2FB0D1R6KDQ4%2F%3F_encoding%3DUTF8%26ref_%3Dnav_custrec_newcust&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=usflex&openid.mode=checkid_setup&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0
+            - text: Start here.
+      - generic [ref=f30e162]:
+        - button "Open All Categories Menu" [ref=f30e164] [cursor=pointer]:
+          - generic [ref=f30e166]: All
+        - list [ref=f30e170]:
+          - listitem [ref=f30e171]:
+            - link "Today's Deals" [ref=f30e173] [cursor=pointer]:
+              - /url: /gp/goldbox?ref_=nav_cs_gb
+          - listitem [ref=f30e174]:
+            - link "Prime Video" [ref=f30e176] [cursor=pointer]:
+              - /url: /Amazon-Video/b/?ie=UTF8&node=2858778011&ref_=nav_cs_prime_video
+          - listitem [ref=f30e177]:
+            - link "Gift Cards" [ref=f30e179] [cursor=pointer]:
+              - /url: /gift-cards/b/?ie=UTF8&node=2238192011&ref_=nav_cs_gc
+          - listitem [ref=f30e180]:
+            - link "Sell" [ref=f30e182] [cursor=pointer]:
+              - /url: /b/?_encoding=UTF8&ld=AZUSSOA-sell&node=12766669011&ref_=nav_cs_sell
+          - listitem [ref=f30e183]:
+            - link "Registry" [ref=f30e185] [cursor=pointer]:
+              - /url: /gp/browse.html?node=16115931011&ref_=nav_cs_registry
+          - listitem [ref=f30e186]:
+            - link "Customer Service" [ref=f30e188] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?nodeId=508510&ref_=nav_cs_customerservice
+          - link "Click to call our Disability Customer Support line, or reach us directly at 1-888-283-1678" [ref=f30e189] [cursor=pointer]:
+            - /url: /gp/help/customer/accessibility
+            - text: Disability Customer Support
+      - navigation [ref=f30e195]:
+        - generic [ref=f30e196]:
+          - link "Books" [ref=f30e197] [cursor=pointer]:
+            - /url: /amz-books/store?ref=books_dsk_sn_books-logo-1b731
+            - img "Books" [ref=f30e198]
+          - link "Shop Books" [ref=f30e201] [cursor=pointer]:
+            - /url: /amz-books/store?ref=books_dsk_sn_USF_sb
+          - button "Categories" [ref=f30e203] [cursor=pointer]: Categories
+          - button "New & Trending" [ref=f30e206] [cursor=pointer]: New & Trending
+          - button "Deals" [ref=f30e209] [cursor=pointer]: Deals
+          - button "More" [ref=f30e212] [cursor=pointer]: More
+          - button "Your Books" [ref=f30e216] [cursor=pointer]: Your Books
+      - dialog [ref=f30e218]
+  - main [ref=f30e221]:
+    - generic [ref=f30e222]:
+      - generic [ref=f30e225]:
+        - iframe [ref=f30e226]:
+          - generic [ref=f31e10]:
+            - link "Sponsored ad. Click to learn more information." [ref=f31e11] [cursor=pointer]:
+              - /url: https://aax-events-cell01-cf.us-east.ono.axp.amazon-adsystem.com/x/c/RAoWQLdoKHzn-A5QvkgiBscAAAGfLKH8iwEAAAH0AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDIgICAV15O1/clv1c_ek-YBQf2FbbWzjI3k0ZR34IoBl2ZtGB4BoXmllBn89IXpQxIid5hycyUIfoEpeu8JhaUqxTKG48RNxQg1cR96IJLiIuHUa-L2wKK6xDuP60C09lYSULoDErYQrrzZ9k0wMnSv1etlgMus-GylcIz_9nrIFyZigXMht_oqxfLDwRebDw0Y8KzX07gjjLLK5ORh6ATpovKEbBM0_CR5NrU6xKNVp7eafhatCTogPISr7iGvffzVkx-rd4a1nwTzvKPCWfolkbYxvB3fiqXg8G8MWm1xXnAouxGl7PJW_zN-0XCIkgMEil-Dx-lreI80WaK8EginE_hCEto437a5uX0Qhr83CmA1Rvu1m907zcDnvWKg16kRZpNBCkxFKsa2XcLRy5zGUp1-bjlaQwkoVWNQdsST8kwgoBgMejEllKDr6PRopcaVAhUgFAKO7pC5MqDi5CCR2njx4br9zXVm5zF1RLd6ydvoWB4hRZLCHwlFBhsSj-5V7FMPHgiR4mnQaLP6fvHenCCH5WnFLBqcBWuWNKyRosF0107Pa8P8AR49A1tNfoIex-LddIUUZGF0bufyntXofKV3jqXDumaHuUusR_mlQmNDeFSnn3fYuy2a9iy3wEAfEJn1r0OEkyEMJa9vimGztZFvwQm4NvyqdAT4e_ym5TFNxE5WCU528mnvT9bzZottPjP3l_BUbgxdf9sksfA9wElnAQq9gZaPze1Hrbz9aMRNmr6evOPi-9JxSzzRETBzK0dShVdRQfjwRw-2OCBOREDvr86kvgYHhCjFMHbyFKlCzsW9Fg3tcsgt3zGlkc9MvIk3RTCil56Zd_mfoLnf5basnnFqEK6S8GAV1GKIsnEqU5qqUnTisxEakWrz79_HkRKPvDarXvJgTLLFMmXVv65qJKDcNOcjkKMTOPgLXLUTTg1rPpGhsMT7z0hG54_K4zEjJs0KGFuvQqnEeBj9qPMHnOZWBdoltcYbjYtuPay-32iY25PyjGk90rf0CcoQ1iwEaU2iCIrwzFSZVOt2KYF2S5CUf9uwxlyT5xUnKRUHAL4G6qocSFA0ktr-GCKxx8ZMjYsyzaaQet2Nqc_T7-zbsQGqTZJGBZfVT8wUPXrbadEM7nCWrODkeZDKmIRhlxSDTD1rA5rqd2sKWSgPu-1_ScEjk2ZJ70m19e1gsnUJmKyiRvz3Zgjnr2CnV2D3ASisi_jc3yHlg-rvfM9pAfNb2nQD31WC-WooYUZ6ffEGiqqIKqwdEvaxNUZeHS_hS2AGDROQnYONRo21_Jb1wNRrq_nqi3_Hu7VQsUTlRZMDhin8MWHtIB6xBMNxuMZUAb__-VDGvkrNU_34vk-DjY-eto2Mf2EfMKER1-c6qoyZf5twoDjsan4zJRPuyl5nTSDaInI6vM/https://www.amazon.com/stores/page/72860550-85D2-4BE4-AF4D-D2FAA2B6AC5C
+            - generic [ref=f31e12]:
+              - generic [ref=f31e14]: Pass the AGNP Certification with Maria Leik
+              - generic [ref=f31e16]:
+                - 'img "AGNP Certification Advanced Review Online Bundle (Digital Access Card): ExamPrepConnect Digital Access―Review, Practice Tests, & More!" [ref=f31e18]'
+                - 'img "AGNP Certification Advanced Review Online Bundle (Digital Access Card): ExamPrepConnect Digital Access―Review, Practice Tests, & More!" [ref=f31e20]'
+              - generic [ref=f31e22]:
+                - generic [ref=f31e23]:
+                  - link "Sponsored ad. Click to learn more information." [ref=f31e24] [cursor=pointer]:
+                    - /url: https://aax-events-cell01-cf.us-east.ono.axp.amazon-adsystem.com/x/c/RAoWQLdoKHzn-A5QvkgiBscAAAGfLKH8iwEAAAH0AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDIgICAV15O1/clv1c_ek-YBQf2FbbWzjI3k0ZR34IoBl2ZtGB4BoXmllBn89IXpQxIid5hycyUIfoEpeu8JhaUqxTKG48RNxQg1cR96IJLiIuHUa-L2wKK6xDuP60C09lYSULoDErYQrrzZ9k0wMnSv1etlgMus-GylcIz_9nrIFyZigXMht_oqxfLDwRebDw0Y8KzX07gjjLLK5ORh6ATpovKEbBM0_CR5NrU6xKNVp7eafhatCTogPISr7iGvffzVkx-rd4a1nwTzvKPCWfolkbYxvB3fiqXg8G8MWm1xXnAouxGl7PJW_zN-0XCIkgMEil-Dx-lreI80WaK8EginE_hCEto437a5uX0Qhr83CmA1Rvu1m907zcDnvWKg16kRZpNBCkxFKsa2XcLRy5zGUp1-bjlaQwkoVWNQdsST8kwgoBgMejEllKDr6PRopcaVAhUgFAKO7pC5MqDi5CCR2njx4br9zXVm5zF1RLd6ydvoWB4hRZLCHwlFBhsSj-5V7FMPHgiR4mnQaLP6fvHenCCH5WnFLBqcBWuWNKyRosF0107Pa8P8AR49A1tNfoIex-LddIUUZGF0bufyntXofKV3jqXDumaHuUusR_mlQmNDeFSnn3fYuy2a9iy3wEAfEJn1r0OEkyEMJa9vimGztZFvwQm4NvyqdAT4e_ym5TFNxE5WCU528mnvT9bzZottPjP3l_BUbgxdf9sksfA9wElnAQq9gZaPze1Hrbz9aMRNmr6evOPi-9JxSzzRETBzK0dShVdRQfjwRw-2OCBOREDvr86kvgYHhCjFMHbyFKlCzsW9Fg3tcsgt3zGlkc9MvIk3RTCil56Zd_mfoLnf5basnnFqEK6S8GAV1GKIsnEqU5qqUnTisxEakWrz79_HkRKPvDarXvJgTLLFMmXVv65qJKDcNOcjkKMTOPgLXLUTTg1rPpGhsMT7z0hG54_K4zEjJs0KGFuvQqnEeBj9qPMHnOZWBdoltcYbjYtuPay-32iY25PyjGk90rf0CcoQ1iwEaU2iCIrwzFSZVOt2KYF2S5CUf9uwxlyT5xUnKRUHAL4G6qocSFA0ktr-GCKxx8ZMjYsyzaaQet2Nqc_T7-zbsQGqTZJGBZfVT8wUPXrbadEM7nCWrODkeZDKmIRhlxSDTD1rA5rqd2sKWSgPu-1_ScEjk2ZJ70m19e1gsnUJmKyiRvz3Zgjnr2CnV2D3ASisi_jc3yHlg-rvfM9pAfNb2nQD31WC-WooYUZ6ffEGiqqIKqwdEvaxNUZeHS_hS2AGDROQnYONRo21_Jb1wNRrq_nqi3_Hu7VQsUTlRZMDhin8MWHtIB6xBMNxuMZUAb__-VDGvkrNU_34vk-DjY-eto2Mf2EfMKER1-c6qoyZf5twoDjsan4zJRPuyl5nTSDaInI6vM/https://www.amazon.com/dp/0826100422
+                  - generic [ref=f31e26]:
+                    - 'img "AGNP Certification Advanced Review Online Bundle (Digital Access Card): ExamPrepConnect Digital Access―Review, Practice Tests, & More!" [ref=f31e28]'
+                    - 'img "AGNP Certification Advanced Review Online Bundle (Digital Access Card): ExamPrepConnect Digital Access―Review, Practice Tests, & More!" [ref=f31e30]'
+                - generic [ref=f31e31]:
+                  - link "Sponsored ad. Click to learn more information." [ref=f31e32] [cursor=pointer]:
+                    - /url: https://aax-events-cell01-cf.us-east.ono.axp.amazon-adsystem.com/x/c/RAoWQLdoKHzn-A5QvkgiBscAAAGfLKH8iwEAAAH0AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDIgICAV15O1/clv1c_ek-YBQf2FbbWzjI3k0ZR34IoBl2ZtGB4BoXmllBn89IXpQxIid5hycyUIfoEpeu8JhaUqxTKG48RNxQg1cR96IJLiIuHUa-L2wKK6xDuP60C09lYSULoDErYQrrzZ9k0wMnSv1etlgMus-GylcIz_9nrIFyZigXMht_oqxfLDwRebDw0Y8KzX07gjjLLK5ORh6ATpovKEbBM0_CR5NrU6xKNVp7eafhatCTogPISr7iGvffzVkx-rd4a1nwTzvKPCWfolkbYxvB3fiqXg8G8MWm1xXnAouxGl7PJW_zN-0XCIkgMEil-Dx-lreI80WaK8EginE_hCEto437a5uX0Qhr83CmA1Rvu1m907zcDnvWKg16kRZpNBCkxFKsa2XcLRy5zGUp1-bjlaQwkoVWNQdsST8kwgoBgMejEllKDr6PRopcaVAhUgFAKO7pC5MqDi5CCR2njx4br9zXVm5zF1RLd6ydvoWB4hRZLCHwlFBhsSj-5V7FMPHgiR4mnQaLP6fvHenCCH5WnFLBqcBWuWNKyRosF0107Pa8P8AR49A1tNfoIex-LddIUUZGF0bufyntXofKV3jqXDumaHuUusR_mlQmNDeFSnn3fYuy2a9iy3wEAfEJn1r0OEkyEMJa9vimGztZFvwQm4NvyqdAT4e_ym5TFNxE5WCU528mnvT9bzZottPjP3l_BUbgxdf9sksfA9wElnAQq9gZaPze1Hrbz9aMRNmr6evOPi-9JxSzzRETBzK0dShVdRQfjwRw-2OCBOREDvr86kvgYHhCjFMHbyFKlCzsW9Fg3tcsgt3zGlkc9MvIk3RTCil56Zd_mfoLnf5basnnFqEK6S8GAV1GKIsnEqU5qqUnTisxEakWrz79_HkRKPvDarXvJgTLLFMmXVv65qJKDcNOcjkKMTOPgLXLUTTg1rPpGhsMT7z0hG54_K4zEjJs0KGFuvQqnEeBj9qPMHnOZWBdoltcYbjYtuPay-32iY25PyjGk90rf0CcoQ1iwEaU2iCIrwzFSZVOt2KYF2S5CUf9uwxlyT5xUnKRUHAL4G6qocSFA0ktr-GCKxx8ZMjYsyzaaQet2Nqc_T7-zbsQGqTZJGBZfVT8wUPXrbadEM7nCWrODkeZDKmIRhlxSDTD1rA5rqd2sKWSgPu-1_ScEjk2ZJ70m19e1gsnUJmKyiRvz3Zgjnr2CnV2D3ASisi_jc3yHlg-rvfM9pAfNb2nQD31WC-WooYUZ6ffEGiqqIKqwdEvaxNUZeHS_hS2AGDROQnYONRo21_Jb1wNRrq_nqi3_Hu7VQsUTlRZMDhin8MWHtIB6xBMNxuMZUAb__-VDGvkrNU_34vk-DjY-eto2Mf2EfMKER1-c6qoyZf5twoDjsan4zJRPuyl5nTSDaInI6vM/https://www.amazon.com/dp/0826170684
+                  - generic [ref=f31e34]:
+                    - 'img "AGNP Certification Intensive Review: PLUS 1,200 Questions With Detailed Rationales" [ref=f31e36]'
+                    - 'img "AGNP Certification Intensive Review: PLUS 1,200 Questions With Detailed Rationales" [ref=f31e38]'
+                - generic [ref=f31e39]:
+                  - link "Sponsored ad. Click to learn more information." [ref=f31e40] [cursor=pointer]:
+                    - /url: https://aax-events-cell01-cf.us-east.ono.axp.amazon-adsystem.com/x/c/RAoWQLdoKHzn-A5QvkgiBscAAAGfLKH8iwEAAAH0AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDIgICAV15O1/clv1c_ek-YBQf2FbbWzjI3k0ZR34IoBl2ZtGB4BoXmllBn89IXpQxIid5hycyUIfoEpeu8JhaUqxTKG48RNxQg1cR96IJLiIuHUa-L2wKK6xDuP60C09lYSULoDErYQrrzZ9k0wMnSv1etlgMus-GylcIz_9nrIFyZigXMht_oqxfLDwRebDw0Y8KzX07gjjLLK5ORh6ATpovKEbBM0_CR5NrU6xKNVp7eafhatCTogPISr7iGvffzVkx-rd4a1nwTzvKPCWfolkbYxvB3fiqXg8G8MWm1xXnAouxGl7PJW_zN-0XCIkgMEil-Dx-lreI80WaK8EginE_hCEto437a5uX0Qhr83CmA1Rvu1m907zcDnvWKg16kRZpNBCkxFKsa2XcLRy5zGUp1-bjlaQwkoVWNQdsST8kwgoBgMejEllKDr6PRopcaVAhUgFAKO7pC5MqDi5CCR2njx4br9zXVm5zF1RLd6ydvoWB4hRZLCHwlFBhsSj-5V7FMPHgiR4mnQaLP6fvHenCCH5WnFLBqcBWuWNKyRosF0107Pa8P8AR49A1tNfoIex-LddIUUZGF0bufyntXofKV3jqXDumaHuUusR_mlQmNDeFSnn3fYuy2a9iy3wEAfEJn1r0OEkyEMJa9vimGztZFvwQm4NvyqdAT4e_ym5TFNxE5WCU528mnvT9bzZottPjP3l_BUbgxdf9sksfA9wElnAQq9gZaPze1Hrbz9aMRNmr6evOPi-9JxSzzRETBzK0dShVdRQfjwRw-2OCBOREDvr86kvgYHhCjFMHbyFKlCzsW9Fg3tcsgt3zGlkc9MvIk3RTCil56Zd_mfoLnf5basnnFqEK6S8GAV1GKIsnEqU5qqUnTisxEakWrz79_HkRKPvDarXvJgTLLFMmXVv65qJKDcNOcjkKMTOPgLXLUTTg1rPpGhsMT7z0hG54_K4zEjJs0KGFuvQqnEeBj9qPMHnOZWBdoltcYbjYtuPay-32iY25PyjGk90rf0CcoQ1iwEaU2iCIrwzFSZVOt2KYF2S5CUf9uwxlyT5xUnKRUHAL4G6qocSFA0ktr-GCKxx8ZMjYsyzaaQet2Nqc_T7-zbsQGqTZJGBZfVT8wUPXrbadEM7nCWrODkeZDKmIRhlxSDTD1rA5rqd2sKWSgPu-1_ScEjk2ZJ70m19e1gsnUJmKyiRvz3Zgjnr2CnV2D3ASisi_jc3yHlg-rvfM9pAfNb2nQD31WC-WooYUZ6ffEGiqqIKqwdEvaxNUZeHS_hS2AGDROQnYONRo21_Jb1wNRrq_nqi3_Hu7VQsUTlRZMDhin8MWHtIB6xBMNxuMZUAb__-VDGvkrNU_34vk-DjY-eto2Mf2EfMKER1-c6qoyZf5twoDjsan4zJRPuyl5nTSDaInI6vM/https://www.amazon.com/dp/0826195296
+                  - generic [ref=f31e42]:
+                    - 'img "FNP and AGNP Certification On-Demand Video Review Course (Digital Access Card): ExamPrepConnect Digital Access―Review, Practice Questions, & More!" [ref=f31e44]'
+                    - 'img "FNP and AGNP Certification On-Demand Video Review Course (Digital Access Card): ExamPrepConnect Digital Access―Review, Practice Questions, & More!" [ref=f31e46]'
+              - generic [ref=f31e49]:
+                - img "ExamPrepConnect logo image" [ref=f31e51]
+                - img "ExamPrepConnect logo image" [ref=f31e53]
+              - link "Shop ExamPrepConnect" [ref=f31e55] [cursor=pointer]:
+                - /url: https://aax-events-cell01-cf.us-east.ono.axp.amazon-adsystem.com/x/c/RAoWQLdoKHzn-A5QvkgiBscAAAGfLKH8iwEAAAH0AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDIgICAV15O1/clv1c_ek-YBQf2FbbWzjI3k0ZR34IoBl2ZtGB4BoXmllBn89IXpQxIid5hycyUIfoEpeu8JhaUqxTKG48RNxQg1cR96IJLiIuHUa-L2wKK6xDuP60C09lYSULoDErYQrrzZ9k0wMnSv1etlgMus-GylcIz_9nrIFyZigXMht_oqxfLDwRebDw0Y8KzX07gjjLLK5ORh6ATpovKEbBM0_CR5NrU6xKNVp7eafhatCTogPISr7iGvffzVkx-rd4a1nwTzvKPCWfolkbYxvB3fiqXg8G8MWm1xXnAouxGl7PJW_zN-0XCIkgMEil-Dx-lreI80WaK8EginE_hCEto437a5uX0Qhr83CmA1Rvu1m907zcDnvWKg16kRZpNBCkxFKsa2XcLRy5zGUp1-bjlaQwkoVWNQdsST8kwgoBgMejEllKDr6PRopcaVAhUgFAKO7pC5MqDi5CCR2njx4br9zXVm5zF1RLd6ydvoWB4hRZLCHwlFBhsSj-5V7FMPHgiR4mnQaLP6fvHenCCH5WnFLBqcBWuWNKyRosF0107Pa8P8AR49A1tNfoIex-LddIUUZGF0bufyntXofKV3jqXDumaHuUusR_mlQmNDeFSnn3fYuy2a9iy3wEAfEJn1r0OEkyEMJa9vimGztZFvwQm4NvyqdAT4e_ym5TFNxE5WCU528mnvT9bzZottPjP3l_BUbgxdf9sksfA9wElnAQq9gZaPze1Hrbz9aMRNmr6evOPi-9JxSzzRETBzK0dShVdRQfjwRw-2OCBOREDvr86kvgYHhCjFMHbyFKlCzsW9Fg3tcsgt3zGlkc9MvIk3RTCil56Zd_mfoLnf5basnnFqEK6S8GAV1GKIsnEqU5qqUnTisxEakWrz79_HkRKPvDarXvJgTLLFMmXVv65qJKDcNOcjkKMTOPgLXLUTTg1rPpGhsMT7z0hG54_K4zEjJs0KGFuvQqnEeBj9qPMHnOZWBdoltcYbjYtuPay-32iY25PyjGk90rf0CcoQ1iwEaU2iCIrwzFSZVOt2KYF2S5CUf9uwxlyT5xUnKRUHAL4G6qocSFA0ktr-GCKxx8ZMjYsyzaaQet2Nqc_T7-zbsQGqTZJGBZfVT8wUPXrbadEM7nCWrODkeZDKmIRhlxSDTD1rA5rqd2sKWSgPu-1_ScEjk2ZJ70m19e1gsnUJmKyiRvz3Zgjnr2CnV2D3ASisi_jc3yHlg-rvfM9pAfNb2nQD31WC-WooYUZ6ffEGiqqIKqwdEvaxNUZeHS_hS2AGDROQnYONRo21_Jb1wNRrq_nqi3_Hu7VQsUTlRZMDhin8MWHtIB6xBMNxuMZUAb__-VDGvkrNU_34vk-DjY-eto2Mf2EfMKER1-c6qoyZf5twoDjsan4zJRPuyl5nTSDaInI6vM/https://www.amazon.com/stores/page/72860550-85D2-4BE4-AF4D-D2FAA2B6AC5C
+        - button "Leave feedback on Sponsored ad" [ref=f30e228] [cursor=pointer]:
+          - generic [ref=f30e229]: Sponsored
+      - list [ref=f30e235]:
+        - listitem [ref=f30e236]:
+          - link "Books" [ref=f30e238] [cursor=pointer]:
+            - /url: /books-used-books-textbooks/b/ref=dp_bc_1?ie=UTF8&node=283155
+        - listitem [ref=f30e239]: ›
+        - listitem [ref=f30e240]:
+          - link "Test Preparation" [ref=f30e242] [cursor=pointer]:
+            - /url: /Test-Preparation-Books/b/ref=dp_bc_2?ie=UTF8&node=5267710011
+        - listitem [ref=f30e243]: ›
+        - listitem [ref=f30e244]:
+          - link "Professional" [ref=f30e246] [cursor=pointer]:
+            - /url: /Test-Guides-Careers-Education-Books/b/ref=dp_bc_3?ie=UTF8&node=11657
+        - listitem [ref=f30e247]: ›
+        - listitem [ref=f30e248]:
+          - link "Professional" [ref=f30e250] [cursor=pointer]:
+            - /url: /Professional-Test-Guides-Graduate-Books/b/ref=dp_bc_4?ie=UTF8&node=11695
+    - generic [ref=f30e251]:
+      - generic [ref=f30e252]:
+        - list [ref=f30e256]:
+          - listitem [ref=f30e257]:
+            - 'radio "Paperback Format: INR 2,470.00" [checked] [ref=f30e260] [cursor=pointer]':
+              - generic "Paperback Format:" [ref=f30e262]: Paperback
+              - generic [ref=f30e263]: INR 2,470.00
+        - button "Other Used and New from INR 2,470.00" [ref=f30e266] [cursor=pointer]:
+          - generic "Other Used and New from INR 2,470.00" [ref=f30e267]
+        - generic [ref=f30e279]:
+          - generic [ref=f30e281]:
+            - generic [ref=f30e284]:
+              - generic [ref=f30e285]: INR 2,470.00
+              - generic [ref=f30e287]:
+                - text: INR
+                - generic [ref=f30e288]:
+                  - text: 2,470
+                  - generic [ref=f30e289]: .
+                - text: "00"
+            - generic [ref=f30e290]:
+              - generic [ref=f30e291]:
+                - text: INR 2,305.33 Shipping & Import Charges to India
+                - button "Details" [ref=f30e293] [cursor=pointer]: Details
+              - generic [ref=f30e295]:
+                - generic [ref=f30e300]: INR 1,147.91 delivery Tuesday, July 14
+                - button "Deliver to India" [ref=f30e303] [cursor=pointer]:
+                  - generic [ref=f30e309]: Deliver to India
+            - generic [ref=f30e312]: In Stock
+            - generic [ref=f30e320]:
+              - generic [ref=f30e321]: "Quantity:"
+              - combobox "Quantity:" [ref=f30e322]:
+                - option "1" [selected]
+                - option "2"
+                - option "3"
+                - option "4"
+                - option "5"
+                - option "6"
+                - option "7"
+                - option "8"
+                - option "9"
+                - option "10"
+                - option "11"
+                - option "12"
+                - option "13"
+                - option "14"
+                - option "15"
+                - option "16"
+                - option "17"
+                - option "18"
+                - option "19"
+                - option "20"
+                - option "21"
+                - option "22"
+                - option "23"
+                - option "24"
+                - option "25"
+                - option "26"
+                - option "27"
+                - option "28"
+                - option "29"
+                - option "30"
+              - generic [ref=f30e325] [cursor=pointer]: Quantity:1
+            - generic [ref=f30e331] [cursor=pointer]:
+              - button "Add to cart" [ref=f30e332]
+              - generic [ref=f30e333]: Add to cart
+            - generic [ref=f30e338] [cursor=pointer]:
+              - button "Buy Now" [ref=f30e339]
+              - generic [ref=f30e340]: Buy Now
+            - generic [ref=f30e343]:
+              - group "Seller, shipping, and buying option details" [ref=f30e345]:
+                - generic [ref=f30e346]:
+                  - heading "Shipper / Seller" [level=4] [ref=f30e347]:
+                    - generic [ref=f30e348]: Shipper / Seller
+                  - generic [ref=f30e351]: Amazon.com
+                - generic [ref=f30e352]:
+                  - heading "Returns" [level=4] [ref=f30e353]:
+                    - generic [ref=f30e354]: Returns
+                  - button "30-day refund / replacement" [ref=f30e357] [cursor=pointer]:
+                    - generic [ref=f30e358]: 30-day refund / replacement
+                - generic [ref=f30e361]:
+                  - heading "Gift options" [level=4] [ref=f30e362]:
+                    - generic [ref=f30e363]: Gift options
+                  - button "Available at checkout" [ref=f30e366] [cursor=pointer]:
+                    - generic [ref=f30e368]: Available at checkout
+              - button "See more" [ref=f30e370] [cursor=pointer]: See more
+          - generic [ref=f30e372]:
+            - separator [ref=f30e373]
+            - link "Add to List" [ref=f30e378] [cursor=pointer]:
+              - /url: https://www.amazon.com/ap/signin?openid.return_to=https%3A%2F%2Fwww.amazon.com%2Fgp%2Faw%2Fd%2FB0D1R6KDQ4&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=usflex&openid.mode=checkid_setup&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0&
+      - generic [ref=f30e382]:
+        - generic [ref=f30e383]: Other sellers on Amazon
+        - separator [ref=f30e384]
+        - button "New & Used (3) from INR2,470.00" [ref=f30e387] [cursor=pointer]:
+          - text: New & Used (3) from
+          - generic [ref=f30e388]:
+            - generic [ref=f30e389]: INR2,470.00
+            - generic [ref=f30e390]:
+              - text: INR
+              - generic [ref=f30e391]:
+                - text: 2,470
+                - generic [ref=f30e392]: .
+              - text: "00"
+    - generic [ref=f30e393]:
+      - generic [ref=f30e399]:
+        - generic [ref=f30e401]:
+          - list
+          - list [ref=f30e402]:
+            - listitem [ref=f30e403] [cursor=pointer]:
+              - button "Certified Elevator Technician Exam Review Questions &amp; Answers" [ref=f30e406]:
+                - img "Certified Elevator Technician Exam Review Questions &amp; Answers" [ref=f30e407]
+        - radiogroup "Image thumbnails" [ref=f30e409]:
+          - listitem [ref=f30e410]:
+            - radio [ref=f30e415] [cursor=pointer]
+          - listitem [ref=f30e417]:
+            - radio [ref=f30e422] [cursor=pointer]
+      - button "Read sample" [ref=f30e431] [cursor=pointer]
+      - generic [ref=f30e434]:
+        - separator [ref=f30e435]
+        - heading "Follow the author" [level=1] [ref=f30e436]
+        - img "Get new release updates & improved recommendations" [ref=f30e438]
+        - generic [ref=f30e439]:
+          - link [ref=f30e442] [cursor=pointer]:
+            - /url: /ExamREVIEW/e/B0DR7F67VF/ref=aufs_dp_fta_ai_dsk
+            - img [ref=f30e443]
+          - link "ExamREVIEW" [ref=f30e445] [cursor=pointer]:
+            - /url: /ExamREVIEW/e/B0DR7F67VF/ref=aufs_dp_fta_an_dsk
+            - generic [ref=f30e446]:
+              - generic [ref=f30e447]: ExamREVIEW
+              - generic [ref=f30e448]: ExamREVIEW
+          - link "Follow" [ref=f30e452] [cursor=pointer]:
+            - /url: https://www.amazon.com/ap/signin?openid.assoc_handle=author_follows_dp_us&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.mode=checkid_setup&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0&openid.ns.pape=http%3A%2F%2Fspecs.openid.net%2Fextensions%2Fpape%2F1.0&openid.pape.max_auth_age=0&openid.return_to=https%3A%2F%2Fwww.amazon.com%2FCertified-Elevator-Technician-Questions-Answers%2Fdp%2FB0D1R6KDQ4%3Fauthor-follow%3DB0DR7F67VF
+    - generic [ref=f30e453]:
+      - generic [ref=f30e455]:
+        - button "Share" [ref=f30e457] [cursor=pointer]
+        - heading "Certified Elevator Technician Exam Review Questions & Answers" [level=1] [ref=f30e458]
+      - generic [ref=f30e460]:
+        - text: by
+        - generic [ref=f30e461]:
+          - link "ExamREVIEW" [ref=f30e462] [cursor=pointer]:
+            - /url: /ExamREVIEW/e/B0DR7F67VF/ref=dp_byline_cont_book_1
+          - generic [ref=f30e463]: (Author),
+        - generic [ref=f30e464]:
+          - link "Mr Mike Yu" [ref=f30e465] [cursor=pointer]:
+            - /url: /s/ref=dp_byline_sr_book_2?ie=UTF8&field-author=Mr+Mike+Yu&text=Mr+Mike+Yu&sort=relevancerank&search-alias=books
+          - generic [ref=f30e466]: (Author)
+        - text: "Format: Paperback"
+      - generic [ref=f30e470]:
+        - generic "1.0 out of 5 stars" [ref=f30e472]:
+          - button "1.0 out of 5 stars" [ref=f30e474] [cursor=pointer]:
+            - text: "1.0"
+            - generic [ref=f30e476]: 1.0 out of 5 stars
+        - link "1 Review" [ref=f30e479] [cursor=pointer]:
+          - /url: "#averageCustomerReviewsAnchor"
+          - text: (1)
+      - separator [ref=f30e480]
+      - generic [ref=f30e482]:
+        - generic [ref=f30e484]:
+          - text: Book updated Apr 2024.
+          - text: This book is designed to serve as an invaluable resource for individuals preparing to take the Certified Elevator Technician CET license exam. Whether you are pursuing licensure as an elevator technician, mechanic, or inspector, this book offers a comprehensive collection of practice questions, detailed explanations, and essential review materials to help you succeed in your exam preparation journey.
+          - text: Elevator mechanics play a critical role in ensuring the safe, efficient, and reliable operation of elevators, escalators, and other vertical transportation systems in buildings and structures worldwide. To become a licensed elevator mechanic, one must demonstrate a thorough understanding of elevator technology, electrical systems, mechanical components, safety regulations, and industry best practices.
+          - text: We create these self-practice test questions referencing both the technical concepts and state specific information currently valid in the elevator trade. Each question comes with an answer and a short explanation which aids you in seeking further study information. For purpose of exam readiness drilling, this product includes questions that have varying numbers of choices. Some have 2 while some have 5 or 6. We want to make sure these questions are tough enough to really test your readiness and draw your focus to the weak areas. You should use this product together with other study resources for the best possible exam prep coverage.
+        - button "Read more" [ref=f30e487] [cursor=pointer]: Read more
+      - link "Report an issue with this product or seller" [ref=f30e493] [cursor=pointer]:
+        - /url: "#"
+      - generic [ref=f30e495]:
+        - separator [ref=f30e496]
+        - region "Book details" [ref=f30e497]:
+          - generic [ref=f30e499]:
+            - list [ref=f30e502]:
+              - listitem [ref=f30e503]:
+                - generic [ref=f30e504]:
+                  - generic [ref=f30e506]: ISBN-13
+                  - generic [ref=f30e509]: 979-8322930730
+              - listitem [ref=f30e510]:
+                - generic [ref=f30e511]:
+                  - generic [ref=f30e513]: Publication date
+                  - generic [ref=f30e516]: April 15, 2024
+            - button "Next slide of product details" [ref=f30e518] [cursor=pointer]:
+              - generic [ref=f30e521]: Next slide of product details
+        - link "See all details" [ref=f30e523] [cursor=pointer]:
+          - /url: "#detailBullets_feature_div"
+    - generic [ref=f30e526]:
+      - separator [ref=f30e527]
+      - group [ref=f30e530]:
+        - generic [ref=f30e533]:
+          - heading "Similar items that may deliver to you quickly" [level=2] [ref=f30e535]
+          - generic [ref=f30e538]: Page 1 of 6
+        - generic [ref=f30e540]:
+          - button "Previous set of slides" [ref=f30e542] [cursor=pointer]:
+            - generic [ref=f30e545]: Previous set of slides
+          - group [ref=f30e547]:
+            - list [ref=f30e548]:
+              - listitem [ref=f30e549]:
+                - generic [ref=f30e551]:
+                  - link [ref=f30e552] [cursor=pointer]:
+                    - /url: /Vermont-Elevator-Mechanic-License-Questions/dp/B0D1P4K858/ref=sims_dp_d_dex_ai_rank_model_1_d_v1_d_sccl_1_1/142-2014846-5551214?pd_rd_w=BNyVs&content-id=amzn1.sym.bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_p=bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090&pd_rd_i=B0D1P4K858&psc=1
+                    - img [ref=f30e554]
+                  - generic [ref=f30e556]:
+                    - link "Vermont Elevator Mechanic License Exam Review Questions and Answers" [ref=f30e557] [cursor=pointer]:
+                      - /url: /Vermont-Elevator-Mechanic-License-Questions/dp/B0D1P4K858/ref=sims_dp_d_dex_ai_rank_model_1_d_v1_d_sccl_1_1/142-2014846-5551214?pd_rd_w=BNyVs&content-id=amzn1.sym.bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_p=bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090&pd_rd_i=B0D1P4K858&psc=1
+                      - generic [ref=f30e559]: Vermont Elevator Mechanic License Exam Review Questions and Answers
+                    - link "ExamREVIEW" [ref=f30e561] [cursor=pointer]:
+                      - /url: /ExamREVIEW/e/B0DR7F67VF/ref=sims_dp_d_dex_ai_rank_model_1_d_v1_d_sccl_1_1_bl/142-2014846-5551214?pd_rd_w=BNyVs&content-id=amzn1.sym.bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_p=bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090&pd_rd_i=B0D1P4K858
+                      - generic [ref=f30e562]: ExamREVIEW
+                    - generic [ref=f30e563]: Paperback
+                    - link "INR3,612.19" [ref=f30e567] [cursor=pointer]:
+                      - /url: /Vermont-Elevator-Mechanic-License-Questions/dp/B0D1P4K858/ref=sims_dp_d_dex_ai_rank_model_1_d_v1_d_sccl_1_1/142-2014846-5551214?pd_rd_w=BNyVs&content-id=amzn1.sym.bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_p=bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090&pd_rd_i=B0D1P4K858&psc=1
+                      - generic [ref=f30e569]:
+                        - generic [ref=f30e570]: INR3,612.19
+                        - generic [ref=f30e571]:
+                          - text: INR
+                          - generic [ref=f30e572]: 3,612.
+                          - text: "19"
+                    - text: INR 1,139.34 shipping
+              - listitem [ref=f30e573]:
+                - generic [ref=f30e575]:
+                  - link [ref=f30e576] [cursor=pointer]:
+                    - /url: /Certified-Elevator-Technician-2026-2027-Depth/dp/B0GV886GV5/ref=sims_dp_d_dex_ai_rank_model_1_d_v1_d_sccl_1_2/142-2014846-5551214?pd_rd_w=BNyVs&content-id=amzn1.sym.bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_p=bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090&pd_rd_i=B0GV886GV5&psc=1
+                    - img [ref=f30e578]
+                  - generic [ref=f30e580]:
+                    - 'link "Certified Elevator Technician Exam Study Guide 2026-2027: 455+ High-Quality Practice Questions with Clear, In-Depth Explanations to Ensure Exam Success" [ref=f30e581] [cursor=pointer]':
+                      - /url: /Certified-Elevator-Technician-2026-2027-Depth/dp/B0GV886GV5/ref=sims_dp_d_dex_ai_rank_model_1_d_v1_d_sccl_1_2/142-2014846-5551214?pd_rd_w=BNyVs&content-id=amzn1.sym.bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_p=bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090&pd_rd_i=B0GV886GV5&psc=1
+                      - generic [ref=f30e583]: "Certified Elevator Technician Exam Study Guide 2026-2027: 455+ High-Quality Practice Questions with Clear, In-Depth Explanations to Ensure Exam Success"
+                    - generic [ref=f30e586]: Declan Ashenhurst
+                    - generic [ref=f30e587]: Paperback
+                    - link "INR2,760.31" [ref=f30e591] [cursor=pointer]:
+                      - /url: /Certified-Elevator-Technician-2026-2027-Depth/dp/B0GV886GV5/ref=sims_dp_d_dex_ai_rank_model_1_d_v1_d_sccl_1_2/142-2014846-5551214?pd_rd_w=BNyVs&content-id=amzn1.sym.bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_p=bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090&pd_rd_i=B0GV886GV5&psc=1
+                      - generic [ref=f30e593]:
+                        - generic [ref=f30e594]: INR2,760.31
+                        - generic [ref=f30e595]:
+                          - text: INR
+                          - generic [ref=f30e596]: 2,760.
+                          - text: "31"
+                    - text: INR 1,092.70 shipping
+          - button "Next set of slides" [ref=f30e598] [cursor=pointer]:
+            - generic [ref=f30e601]: Next set of slides
+    - generic [ref=f30e606]:
+      - separator [ref=f30e607]
+      - group [ref=f30e610]:
+        - heading "Frequently purchased items with fast delivery" [level=2] [ref=f30e615]
+        - group [ref=f30e620]:
+          - list [ref=f30e621]:
+            - listitem [ref=f30e622]:
+              - generic [ref=f30e624]:
+                - link [ref=f30e625] [cursor=pointer]:
+                  - /url: /Exam-Secrets-Study-Guide-Certification/dp/1516707559/ref=sims_dp_d_dex_popular_subs_t3_v6_d_sccl_2_1/142-2014846-5551214?pd_rd_w=ExPsw&content-id=amzn1.sym.b853d215-90db-49b5-bd69-9909dc4557b0&pf_rd_p=b853d215-90db-49b5-bd69-9909dc4557b0&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090&pd_rd_i=1516707559&psc=1
+                  - img [ref=f30e627]
+                - generic [ref=f30e629]:
+                  - 'link "STS Exam Secrets Study Guide: STS Test Review for the Safety Trained Supervisor Certification Examination" [ref=f30e630] [cursor=pointer]':
+                    - /url: /Exam-Secrets-Study-Guide-Certification/dp/1516707559/ref=sims_dp_d_dex_popular_subs_t3_v6_d_sccl_2_1/142-2014846-5551214?pd_rd_w=ExPsw&content-id=amzn1.sym.b853d215-90db-49b5-bd69-9909dc4557b0&pf_rd_p=b853d215-90db-49b5-bd69-9909dc4557b0&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090&pd_rd_i=1516707559&psc=1
+                    - generic [ref=f30e632]: "STS Exam Secrets Study Guide: STS Test Review for the Safety Trained Supervisor Certification Examination"
+                  - generic [ref=f30e635]: Mometrix Safety Certification Test Team
+                  - link "4.3 out of 5 stars, 69 ratings" [ref=f30e638] [cursor=pointer]:
+                    - /url: /product-reviews/1516707559/ref=sims_dp_d_dex_popular_subs_t3_v6_d_sccl_2_1_cr/142-2014846-5551214?pd_rd_w=ExPsw&content-id=amzn1.sym.b853d215-90db-49b5-bd69-9909dc4557b0&pf_rd_p=b853d215-90db-49b5-bd69-9909dc4557b0&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090&pd_rd_i=1516707559
+                    - generic [ref=f30e640]: 4.3 out of 5 stars
+                    - text: "69"
+                  - generic [ref=f30e641]: Paperback
+                  - link "INR4,282.28" [ref=f30e645] [cursor=pointer]:
+                    - /url: /Exam-Secrets-Study-Guide-Certification/dp/1516707559/ref=sims_dp_d_dex_popular_subs_t3_v6_d_sccl_2_1/142-2014846-5551214?pd_rd_w=ExPsw&content-id=amzn1.sym.b853d215-90db-49b5-bd69-9909dc4557b0&pf_rd_p=b853d215-90db-49b5-bd69-9909dc4557b0&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090&pd_rd_i=1516707559&psc=1
+                    - generic [ref=f30e647]:
+                      - generic [ref=f30e648]: INR4,282.28
+                      - generic [ref=f30e649]:
+                        - text: INR
+                        - generic [ref=f30e650]: 4,282.
+                        - text: "28"
+                  - text: INR 1,055.58 shipping
+                  - generic [ref=f30e653]: Only 1 left in stock (more on the way).
+            - listitem [ref=f30e654]:
+              - generic [ref=f30e656]:
+                - link [ref=f30e657] [cursor=pointer]:
+                  - /url: /Inspection-Authorization-Study-Guide-Airworthiness/dp/B0GXNZNF7Z/ref=sims_dp_d_dex_popular_subs_t3_v6_d_sccl_2_2/142-2014846-5551214?pd_rd_w=ExPsw&content-id=amzn1.sym.b853d215-90db-49b5-bd69-9909dc4557b0&pf_rd_p=b853d215-90db-49b5-bd69-9909dc4557b0&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090&pd_rd_i=B0GXNZNF7Z&psc=1
+                  - img [ref=f30e659]
+                - generic [ref=f30e661]:
+                  - 'link "Inspection Authorization Study Guide: Complete Prep with 1,500 Practice Questions, 30 FAA IA Knowledge Exam, Airworthiness Directives, and Full Answer Explanations" [ref=f30e662] [cursor=pointer]':
+                    - /url: /Inspection-Authorization-Study-Guide-Airworthiness/dp/B0GXNZNF7Z/ref=sims_dp_d_dex_popular_subs_t3_v6_d_sccl_2_2/142-2014846-5551214?pd_rd_w=ExPsw&content-id=amzn1.sym.b853d215-90db-49b5-bd69-9909dc4557b0&pf_rd_p=b853d215-90db-49b5-bd69-9909dc4557b0&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090&pd_rd_i=B0GXNZNF7Z&psc=1
+                    - generic [ref=f30e664]: "Inspection Authorization Study Guide: Complete Prep with 1,500 Practice Questions, 30 FAA IA Knowledge Exam, Airworthiness Directives, and Full Answer Explanations"
+                  - link "Herman H. McNeil" [ref=f30e666] [cursor=pointer]:
+                    - /url: /Herman-H-McNeil/e/B0GS5SHYCM/ref=sims_dp_d_dex_popular_subs_t3_v6_d_sccl_2_2_bl/142-2014846-5551214?pd_rd_w=ExPsw&content-id=amzn1.sym.b853d215-90db-49b5-bd69-9909dc4557b0&pf_rd_p=b853d215-90db-49b5-bd69-9909dc4557b0&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090&pd_rd_i=B0GXNZNF7Z
+                    - generic [ref=f30e667]: Herman H. McNeil
+                  - link "5.0 out of 5 stars, 7 ratings" [ref=f30e670] [cursor=pointer]:
+                    - /url: /product-reviews/B0GXNZNF7Z/ref=sims_dp_d_dex_popular_subs_t3_v6_d_sccl_2_2_cr/142-2014846-5551214?pd_rd_w=ExPsw&content-id=amzn1.sym.b853d215-90db-49b5-bd69-9909dc4557b0&pf_rd_p=b853d215-90db-49b5-bd69-9909dc4557b0&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090&pd_rd_i=B0GXNZNF7Z
+                    - generic [ref=f30e672]: 5.0 out of 5 stars
+                    - text: "7"
+                  - generic [ref=f30e673]: Paperback
+                  - link "INR3,626.47" [ref=f30e677] [cursor=pointer]:
+                    - /url: /Inspection-Authorization-Study-Guide-Airworthiness/dp/B0GXNZNF7Z/ref=sims_dp_d_dex_popular_subs_t3_v6_d_sccl_2_2/142-2014846-5551214?pd_rd_w=ExPsw&content-id=amzn1.sym.b853d215-90db-49b5-bd69-9909dc4557b0&pf_rd_p=b853d215-90db-49b5-bd69-9909dc4557b0&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090&pd_rd_i=B0GXNZNF7Z&psc=1
+                    - generic [ref=f30e679]:
+                      - generic [ref=f30e680]: INR3,626.47
+                      - generic [ref=f30e681]:
+                        - text: INR
+                        - generic [ref=f30e682]: 3,626.
+                        - text: "47"
+                  - text: INR 1,292.59 shipping
+            - listitem [ref=f30e683]:
+              - generic [ref=f30e685]:
+                - link [ref=f30e686] [cursor=pointer]:
+                  - /url: /STSC-Exam-Secrets-Study-Guide/dp/1516718135/ref=sims_dp_d_dex_popular_subs_t3_v6_d_sccl_2_3/142-2014846-5551214?pd_rd_w=ExPsw&content-id=amzn1.sym.b853d215-90db-49b5-bd69-9909dc4557b0&pf_rd_p=b853d215-90db-49b5-bd69-9909dc4557b0&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090&pd_rd_i=1516718135&psc=1
+                  - img [ref=f30e688]
+                - generic [ref=f30e690]:
+                  - 'link "STSC Exam Secrets Study Guide: STSC Review and Practice Test for the Safety Trained Supervisor Construction Certification Examination" [ref=f30e691] [cursor=pointer]':
+                    - /url: /STSC-Exam-Secrets-Study-Guide/dp/1516718135/ref=sims_dp_d_dex_popular_subs_t3_v6_d_sccl_2_3/142-2014846-5551214?pd_rd_w=ExPsw&content-id=amzn1.sym.b853d215-90db-49b5-bd69-9909dc4557b0&pf_rd_p=b853d215-90db-49b5-bd69-9909dc4557b0&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090&pd_rd_i=1516718135&psc=1
+                    - generic [ref=f30e693]: "STSC Exam Secrets Study Guide: STSC Review and Practice Test for the Safety Trained Supervisor Construction Certification Examination"
+                  - link "Mometrix" [ref=f30e695] [cursor=pointer]:
+                    - /url: /Mometrix/e/B09WZ93HJ2/ref=sims_dp_d_dex_popular_subs_t3_v6_d_sccl_2_3_bl/142-2014846-5551214?pd_rd_w=ExPsw&content-id=amzn1.sym.b853d215-90db-49b5-bd69-9909dc4557b0&pf_rd_p=b853d215-90db-49b5-bd69-9909dc4557b0&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090&pd_rd_i=1516718135
+                    - generic [ref=f30e696]: Mometrix
+                  - link "4.6 out of 5 stars, 57 ratings" [ref=f30e699] [cursor=pointer]:
+                    - /url: /product-reviews/1516718135/ref=sims_dp_d_dex_popular_subs_t3_v6_d_sccl_2_3_cr/142-2014846-5551214?pd_rd_w=ExPsw&content-id=amzn1.sym.b853d215-90db-49b5-bd69-9909dc4557b0&pf_rd_p=b853d215-90db-49b5-bd69-9909dc4557b0&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090&pd_rd_i=1516718135
+                    - generic [ref=f30e701]: 4.6 out of 5 stars
+                    - text: "57"
+                  - generic [ref=f30e702]: Paperback
+                  - link "INR4,282.28" [ref=f30e706] [cursor=pointer]:
+                    - /url: /STSC-Exam-Secrets-Study-Guide/dp/1516718135/ref=sims_dp_d_dex_popular_subs_t3_v6_d_sccl_2_3/142-2014846-5551214?pd_rd_w=ExPsw&content-id=amzn1.sym.b853d215-90db-49b5-bd69-9909dc4557b0&pf_rd_p=b853d215-90db-49b5-bd69-9909dc4557b0&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090&pd_rd_i=1516718135&psc=1
+                    - generic [ref=f30e708]:
+                      - generic [ref=f30e709]: INR4,282.28
+                      - generic [ref=f30e710]:
+                        - text: INR
+                        - generic [ref=f30e711]: 4,282.
+                        - text: "28"
+                  - text: INR 1,048.92 shipping
+                  - generic [ref=f30e714]: Only 17 left in stock (more on the way).
+            - listitem [ref=f30e715]:
+              - generic [ref=f30e717]:
+                - link [ref=f30e718] [cursor=pointer]:
+                  - /url: /CHST-Exam-Secrets-Study-Guide/dp/1609713508/ref=sims_dp_d_dex_popular_subs_t3_v6_d_sccl_2_4/142-2014846-5551214?pd_rd_w=ExPsw&content-id=amzn1.sym.b853d215-90db-49b5-bd69-9909dc4557b0&pf_rd_p=b853d215-90db-49b5-bd69-9909dc4557b0&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090&pd_rd_i=1609713508&psc=1
+                  - img [ref=f30e720]
+                - generic [ref=f30e722]:
+                  - 'link "CHST Exam Secrets Study Guide: CHST Test Review for the Construction Health and Safety Technician Exam" [ref=f30e723] [cursor=pointer]':
+                    - /url: /CHST-Exam-Secrets-Study-Guide/dp/1609713508/ref=sims_dp_d_dex_popular_subs_t3_v6_d_sccl_2_4/142-2014846-5551214?pd_rd_w=ExPsw&content-id=amzn1.sym.b853d215-90db-49b5-bd69-9909dc4557b0&pf_rd_p=b853d215-90db-49b5-bd69-9909dc4557b0&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090&pd_rd_i=1609713508&psc=1
+                    - generic [ref=f30e725]: "CHST Exam Secrets Study Guide: CHST Test Review for the Construction Health and Safety Technician Exam"
+                  - generic [ref=f30e728]: CHST Exam Secrets Test Prep Team
+                  - link "4.4 out of 5 stars, 379 ratings" [ref=f30e731] [cursor=pointer]:
+                    - /url: /product-reviews/1609713508/ref=sims_dp_d_dex_popular_subs_t3_v6_d_sccl_2_4_cr/142-2014846-5551214?pd_rd_w=ExPsw&content-id=amzn1.sym.b853d215-90db-49b5-bd69-9909dc4557b0&pf_rd_p=b853d215-90db-49b5-bd69-9909dc4557b0&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090&pd_rd_i=1609713508
+                    - generic [ref=f30e733]: 4.4 out of 5 stars
+                    - text: "379"
+                  - generic [ref=f30e734]: Paperback
+                  - link "INR4,282.28" [ref=f30e738] [cursor=pointer]:
+                    - /url: /CHST-Exam-Secrets-Study-Guide/dp/1609713508/ref=sims_dp_d_dex_popular_subs_t3_v6_d_sccl_2_4/142-2014846-5551214?pd_rd_w=ExPsw&content-id=amzn1.sym.b853d215-90db-49b5-bd69-9909dc4557b0&pf_rd_p=b853d215-90db-49b5-bd69-9909dc4557b0&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090&pd_rd_i=1609713508&psc=1
+                    - generic [ref=f30e740]:
+                      - generic [ref=f30e741]: INR4,282.28
+                      - generic [ref=f30e742]:
+                        - text: INR
+                        - generic [ref=f30e743]: 4,282.
+                        - text: "28"
+                  - text: INR 999.42 shipping
+                  - generic [ref=f30e746]: Only 19 left in stock (more on the way).
+            - listitem [ref=f30e747]:
+              - generic [ref=f30e749]:
+                - link [ref=f30e750] [cursor=pointer]:
+                  - /url: /Safety-Fundamentals-Secrets-Study-Guide/dp/1516714733/ref=sims_dp_d_dex_popular_subs_t3_v6_d_sccl_2_5/142-2014846-5551214?pd_rd_w=ExPsw&content-id=amzn1.sym.b853d215-90db-49b5-bd69-9909dc4557b0&pf_rd_p=b853d215-90db-49b5-bd69-9909dc4557b0&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090&pd_rd_i=1516714733&psc=1
+                  - img [ref=f30e752]
+                - generic [ref=f30e754]:
+                  - link "ASP Safety Fundamentals Exam Secrets Study Guide - Exam Review and ASP Practice Test for the Associate Safety Professional Test [2nd Edition]" [ref=f30e755] [cursor=pointer]:
+                    - /url: /Safety-Fundamentals-Secrets-Study-Guide/dp/1516714733/ref=sims_dp_d_dex_popular_subs_t3_v6_d_sccl_2_5/142-2014846-5551214?pd_rd_w=ExPsw&content-id=amzn1.sym.b853d215-90db-49b5-bd69-9909dc4557b0&pf_rd_p=b853d215-90db-49b5-bd69-9909dc4557b0&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090&pd_rd_i=1516714733&psc=1
+                    - generic [ref=f30e757]: ASP Safety Fundamentals Exam Secrets Study Guide - Exam Review and ASP Practice Test for the Associate Safety Professional Test [2nd Edition]
+                  - link "Mometrix Test Prep" [ref=f30e759] [cursor=pointer]:
+                    - /url: /Mometrix-Test-Prep/e/B07WSHQ5DH/ref=sims_dp_d_dex_popular_subs_t3_v6_d_sccl_2_5_bl/142-2014846-5551214?pd_rd_w=ExPsw&content-id=amzn1.sym.b853d215-90db-49b5-bd69-9909dc4557b0&pf_rd_p=b853d215-90db-49b5-bd69-9909dc4557b0&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090&pd_rd_i=1516714733
+                    - generic [ref=f30e760]: Mometrix Test Prep
+                  - link "4.4 out of 5 stars, 111 ratings" [ref=f30e763] [cursor=pointer]:
+                    - /url: /product-reviews/1516714733/ref=sims_dp_d_dex_popular_subs_t3_v6_d_sccl_2_5_cr/142-2014846-5551214?pd_rd_w=ExPsw&content-id=amzn1.sym.b853d215-90db-49b5-bd69-9909dc4557b0&pf_rd_p=b853d215-90db-49b5-bd69-9909dc4557b0&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090&pd_rd_i=1516714733
+                    - generic [ref=f30e765]: 4.4 out of 5 stars
+                    - text: "111"
+                  - generic [ref=f30e766]: Paperback
+                  - link "INR4,282.28" [ref=f30e770] [cursor=pointer]:
+                    - /url: /Safety-Fundamentals-Secrets-Study-Guide/dp/1516714733/ref=sims_dp_d_dex_popular_subs_t3_v6_d_sccl_2_5/142-2014846-5551214?pd_rd_w=ExPsw&content-id=amzn1.sym.b853d215-90db-49b5-bd69-9909dc4557b0&pf_rd_p=b853d215-90db-49b5-bd69-9909dc4557b0&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090&pd_rd_i=1516714733&psc=1
+                    - generic [ref=f30e772]:
+                      - generic [ref=f30e773]: INR4,282.28
+                      - generic [ref=f30e774]:
+                        - text: INR
+                        - generic [ref=f30e775]: 4,282.
+                        - text: "28"
+                  - text: INR 1,146.00 shipping
+            - listitem [ref=f30e776]:
+              - generic [ref=f30e778]:
+                - link [ref=f30e779] [cursor=pointer]:
+                  - /url: /Advanced-Engine-Performance-Test-Prep/dp/B0GT1HZ3ZG/ref=sims_dp_d_dex_popular_subs_t3_v6_d_sccl_2_6/142-2014846-5551214?pd_rd_w=ExPsw&content-id=amzn1.sym.b853d215-90db-49b5-bd69-9909dc4557b0&pf_rd_p=b853d215-90db-49b5-bd69-9909dc4557b0&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090&pd_rd_i=B0GT1HZ3ZG&psc=1
+                  - img [ref=f30e781]
+                - generic [ref=f30e783]:
+                  - 'link "ASE L1 Advanced Engine Performance Test Prep: Complete Study Guide with 1,000 Practice Questions, Essential Strategies and Answer Explanations to Pass the Certification Exam (ASE Test Preparation)" [ref=f30e784] [cursor=pointer]':
+                    - /url: /Advanced-Engine-Performance-Test-Prep/dp/B0GT1HZ3ZG/ref=sims_dp_d_dex_popular_subs_t3_v6_d_sccl_2_6/142-2014846-5551214?pd_rd_w=ExPsw&content-id=amzn1.sym.b853d215-90db-49b5-bd69-9909dc4557b0&pf_rd_p=b853d215-90db-49b5-bd69-9909dc4557b0&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090&pd_rd_i=B0GT1HZ3ZG&psc=1
+                    - generic [ref=f30e786]: "ASE L1 Advanced Engine Performance Test Prep: Complete Study Guide with 1,000 Practice Questions, Essential Strategies and Answer Explanations to Pass the Certification Exam (ASE Test Preparation)"
+                  - link "Roland S. Owens" [ref=f30e788] [cursor=pointer]:
+                    - /url: /Roland-S-Owens/e/B0GS38QKRR/ref=sims_dp_d_dex_popular_subs_t3_v6_d_sccl_2_6_bl/142-2014846-5551214?pd_rd_w=ExPsw&content-id=amzn1.sym.b853d215-90db-49b5-bd69-9909dc4557b0&pf_rd_p=b853d215-90db-49b5-bd69-9909dc4557b0&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090&pd_rd_i=B0GT1HZ3ZG
+                    - generic [ref=f30e789]: Roland S. Owens
+                  - link "3.3 out of 5 stars, 4 ratings" [ref=f30e792] [cursor=pointer]:
+                    - /url: /product-reviews/B0GT1HZ3ZG/ref=sims_dp_d_dex_popular_subs_t3_v6_d_sccl_2_6_cr/142-2014846-5551214?pd_rd_w=ExPsw&content-id=amzn1.sym.b853d215-90db-49b5-bd69-9909dc4557b0&pf_rd_p=b853d215-90db-49b5-bd69-9909dc4557b0&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090&pd_rd_i=B0GT1HZ3ZG
+                    - generic [ref=f30e794]: 3.3 out of 5 stars
+                    - text: "4"
+                  - generic [ref=f30e795]: Paperback
+                  - link "INR2,949.72" [ref=f30e799] [cursor=pointer]:
+                    - /url: /Advanced-Engine-Performance-Test-Prep/dp/B0GT1HZ3ZG/ref=sims_dp_d_dex_popular_subs_t3_v6_d_sccl_2_6/142-2014846-5551214?pd_rd_w=ExPsw&content-id=amzn1.sym.b853d215-90db-49b5-bd69-9909dc4557b0&pf_rd_p=b853d215-90db-49b5-bd69-9909dc4557b0&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090&pd_rd_i=B0GT1HZ3ZG&psc=1
+                    - generic [ref=f30e801]:
+                      - generic [ref=f30e802]: INR2,949.72
+                      - generic [ref=f30e803]:
+                        - text: INR
+                        - generic [ref=f30e804]: 2,949.
+                        - text: "72"
+                  - text: INR 1,176.46 shipping
+    - generic:
+      - navigation:
+        - navigation "Navigate within the product detail page":
+          - navigation "Back to top jump link":
+            - generic:
+              - generic: Top
+          - navigation "About this item widget jump link":
+            - generic:
+              - generic: About this item
+          - navigation "Similar widget jump link":
+            - generic:
+              - generic: Similar
+          - navigation "From the author widget jump link":
+            - generic:
+              - generic: From the Author
+          - navigation "Customer reviews widget jump link":
+            - generic:
+              - generic: Reviews
+        - navigation "Back to top Image jump link":
+          - img "Certified Elevator Technician Exam Review Questions & Answers"
+        - navigation "Back to top title jump link":
+          - generic: Certified Elevator Technician Exam Review Questions & Answers
+    - generic [ref=f30e806]:
+      - separator [ref=f30e807]
+      - heading "Product details" [level=2] [ref=f30e808]
+      - list [ref=f30e810]:
+        - listitem [ref=f30e811]:
+          - generic [ref=f30e812]: "ASIN ‏ : ‎ B0D1R6KDQ4"
+        - listitem [ref=f30e813]:
+          - generic [ref=f30e814]: "Publisher ‏ : ‎ Independently published"
+        - listitem [ref=f30e815]:
+          - generic [ref=f30e816]: "Publication date ‏ : ‎ April 15, 2024"
+        - listitem [ref=f30e817]:
+          - generic [ref=f30e818]: "Language ‏ : ‎ English"
+        - listitem [ref=f30e819]:
+          - generic [ref=f30e820]: "Print length ‏ : ‎ 203 pages"
+        - listitem [ref=f30e821]:
+          - generic [ref=f30e822]: "ISBN-13 ‏ : ‎ 979-8322930730"
+        - listitem [ref=f30e823]:
+          - generic [ref=f30e824]: "Item Weight ‏ : ‎ 1.07 pounds"
+        - listitem [ref=f30e825]:
+          - generic [ref=f30e826]: "Reading age ‏ : ‎ 1 year and up"
+        - listitem [ref=f30e827]:
+          - generic [ref=f30e828]: "Dimensions ‏ : ‎ 8.5 x 0.46 x 11 inches"
+        - listitem [ref=f30e829]:
+          - generic [ref=f30e830]:
+            - text: "Best Sellers Rank: #3,563,016 in Books ("
+            - link "See Top 100 in Books" [ref=f30e831] [cursor=pointer]:
+              - /url: /gp/bestsellers/books/ref=pd_zg_ts_books
+            - text: )
+            - list [ref=f30e832]:
+              - listitem [ref=f30e833]:
+                - generic [ref=f30e834]:
+                  - text: "#1,002 in"
+                  - link "Civil Service Test Guides (Books)" [ref=f30e835] [cursor=pointer]:
+                    - /url: /gp/bestsellers/books/11663/ref=pd_zg_hrsr_books
+              - listitem [ref=f30e836]:
+                - generic [ref=f30e837]:
+                  - text: "#2,983 in"
+                  - link "Vocational Test Guides (Books)" [ref=f30e838] [cursor=pointer]:
+                    - /url: /gp/bestsellers/books/11666/ref=pd_zg_hrsr_books
+              - listitem [ref=f30e839]:
+                - generic [ref=f30e840]:
+                  - text: "#5,085 in"
+                  - link "Professional Test Guides (Books)" [ref=f30e841] [cursor=pointer]:
+                    - /url: /gp/bestsellers/books/11695/ref=pd_zg_hrsr_books
+        - listitem [ref=f30e842]:
+          - generic [ref=f30e843]:
+            - text: "Customer Reviews:"
+            - generic [ref=f30e844]:
+              - generic "1.0 out of 5 stars" [ref=f30e846]:
+                - button "1.0 out of 5 stars" [ref=f30e848] [cursor=pointer]:
+                  - text: "1.0"
+                  - generic [ref=f30e850]: 1.0 out of 5 stars
+              - link "1 Review" [ref=f30e853] [cursor=pointer]:
+                - /url: "#averageCustomerReviewsAnchor"
+                - text: (1)
+    - generic [ref=f30e859]:
+      - heading "Videos" [level=2] [ref=f30e861]
+      - generic [ref=f30e862]: Help others learn more about this product by uploading a video!
+      - link "Upload your video" [ref=f30e865] [cursor=pointer]:
+        - /url: /creatorhub/video/upload?productASIN=B0D1R6KDQ4&referringURL=ZHAvQjBEMVI2S0RRNA%3D%3D&ref=RVSW
+    - generic [ref=f30e868]:
+      - separator [ref=f30e869]
+      - heading "About the author" [level=2] [ref=f30e870]
+      - generic [ref=f30e871]: Follow authors to get new release updates, plus improved recommendations.
+      - generic [ref=f30e876]:
+        - generic [ref=f30e877]:
+          - img "ExamREVIEW" [ref=f30e880]
+          - link "Follow" [ref=f30e884] [cursor=pointer]:
+            - /url: https://www.amazon.com/ap/signin?openid.assoc_handle=author_follows_dp_us&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.mode=checkid_setup&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0&openid.ns.pape=http%3A%2F%2Fspecs.openid.net%2Fextensions%2Fpape%2F1.0&openid.pape.max_auth_age=0&openid.return_to=https%3A%2F%2Fwww.amazon.com%2FCertified-Elevator-Technician-Questions-Answers%2Fdp%2FB0D1R6KDQ4%3Fauthor-follow%3DB0DR7F67VF
+        - generic [ref=f30e885]:
+          - link "ExamREVIEW" [ref=f30e887] [cursor=pointer]:
+            - /url: /ExamREVIEW/e/B0DR7F67VF/ref=aufs_dp_mata_dsk
+            - heading "ExamREVIEW" [level=2] [ref=f30e888]
+          - paragraph [ref=f30e896]: Discover more of the author’s books, see similar authors, read book recommendations and more.
+    - generic [ref=f30e899]:
+      - iframe [ref=f30e900]:
+        - generic [ref=f33e9]:
+          - 'link "Sponsored ad. AGNP Certification Advanced Review Online Bundle (Digital Access Card): ExamPrepConnect Digital Access―Review, Practice Tests, & More!. Click to learn more about this product on Amazon." [ref=f33e10] [cursor=pointer]':
+            - /url: https://aax-events-cell01-cf.us-east.ono.axp.amazon-adsystem.com/x/c/RA5gBPJh8NoRgaeVBQ60t7oAAAGfLKH8rgEAAAH0AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDIgICDfRDtw/clv1c_ek_YBYHXFcbWDn2nozd3-fLIsthScJh5-VE4nNZijZRWwjhynvxWrUNc_fDOZBqW_-miRf_MfxeJgq3C-0q_vYYDXe30xjRAwt77feYk1P1ib8g636zuCEwow7iSM-46f-hrxCMwDArtgNQuCIdi6sDbIduI9m9Il-DCL5fqSRq0HO21PEg4X5pYA5-YfrswtaSK6lFv9wKMdaTMk0Hn8a37_e9Hj2dtJARlYkuUmCiLSsj80T0mDv1peFGIYUiwo4tWrzg5EZs-36MYuRtunPVwf2VHlyFdo7jNW_zJWitHoOiYaYbG6w9x8RsOxnbDWNwqnUi4VrKySfcSz5Mf8CzATIF1ofVMqor_MCajDHg3d2t1iyS1bbNrtM2_GBrE1T9r7GlDJckNUJe2HWcB6Q1H8iadXo3JYSX_IfNzVxMOo1kofyVUAJZFoY380oXc9kgnVu3aGpLJ2iofkVfghHj2F6Erg4U018NM0rRCX-CFifoAAH1zMf2tUadlt0h_-QVs4rwXzzjzEkZB3lfNVBkuyzQtP0nhsrEDU9ikk0-lmJXMkFtX-WQVPdlMnZKHGJVSI5Knu1rZN9VpYAyZIeTtltorpcdW7LbwWTVUdklVBIYXrvmWrtJgllTWM7DvoV4bF_QVf5y-Q6v0m6JqmiOVyv4bo7G-YdNhwu_0P-AwceNgLtiB0Y6b0tMO6Kp0p0IKkaX1zMaC-Jn0_tz3UqhWtbKkxnjG4LwO58Y7ohjtyeHObRqNfQ1X6pOjNwF3oJRBK_EOwU3ihcJafng8PoPcxkJ3kASXJDhgp1_UhhgvHaT5UkNCSA-41386MPk3Nt4Ud649YF_0ANWpN52CqcQzmK0SxPQQkbL1WnBGqG8bEJS9ZHTYh7-CMXc56bhlLDosYSY746pcnGMpHguq07vS9cGktgsgnsZ-X3HDr95UccvI9nrK9YJg-Kr9DTlU4qjK_Y0MlbhNDFQ7wEjnlq-g_LGuXnb-SiKdb6sAKtnKS6IYeYPlllNtJgRAEognUEKm-M89AfBAiTvDoWGYTWMifb3zRGR7wFyp_U7F1U8C0D1mt_yYbVICrx0GpyMSjHejswF9Xe06LnmcgHqBcoLYurluCjcxT1xfyk3FH8iRMTnu08K5X6DeXct9QntToL1licNWFfLSbTFyVVsbz44494Au5PuTDYuNIER1KKafeDOHybsn_irKvTrIY0GZG5JE4n9zaUC5OfUBUn8BcfSDBXewdTAygciHvJUAqDZIBoE9SrBvjMPFOJUAGUzK_3CmViNS8OAoWjkmCbn17aiukYe2r2GJf7bYUfgwBUB49H9y_Z5rRSzVYhO5C7R3-798WJhb0EUEzuQZdkm4CWaQe40knmPe9Ori2hdMPowUM8j4QWIQy_FYk-JhOeDXx4tS-ObH7JcwzQ2bfKRSxfFD0gOTi2GcSw/https://www.amazon.com/dp/0826100422
+          - generic [ref=f33e11]:
+            - generic [ref=f33e13]:
+              - generic [ref=f33e14]:
+                - img "ExamPrepConnect logo image" [ref=f33e16]
+                - img "ExamPrepConnect logo image" [ref=f33e18]
+              - generic [ref=f33e19]: Pass the AGNP Certification with Maria Leik
+            - generic [ref=f33e21]:
+              - 'img "AGNP Certification Advanced Review Online Bundle (Digital Access Card): ExamPrepConnect Digital Access―Review, Practice Tests, & More!" [ref=f33e23]'
+              - 'img "AGNP Certification Advanced Review Online Bundle (Digital Access Card): ExamPrepConnect Digital Access―Review, Practice Tests, & More!" [ref=f33e25]'
+            - generic [ref=f33e27]:
+              - 'img "AGNP Certification Advanced Review Online Bundle (Digital Access Card): ExamPrepConnect Digital Access―Review, Practice Tests, & More!" [ref=f33e29]'
+              - 'img "AGNP Certification Advanced Review Online Bundle (Digital Access Card): ExamPrepConnect Digital Access―Review, Practice Tests, & More!" [ref=f33e31]'
+            - generic [ref=f33e32]:
+              - generic [ref=f33e35]: "AGNP Certification Advanced Review Online Bundle (Digital Access Card): ExamPrepConnect Digital Access―Review, Practice Tests, & More!"
+              - generic [ref=f33e37]:
+                - generic [ref=f33e38]: "-55%"
+                - generic [ref=f33e39]:
+                  - generic [ref=f33e40]: $
+                  - generic [ref=f33e41]:
+                    - generic [ref=f33e42]: "113"
+                    - generic [ref=f33e43]: "20"
+                - deletion [ref=f33e45]: $249.99
+                - img "Prime" [ref=f33e46]
+      - button "Leave feedback on Sponsored ad" [ref=f30e902] [cursor=pointer]:
+        - generic [ref=f30e903]: Sponsored
+    - generic [ref=f30e909]:
+      - separator [ref=f30e910]
+      - generic "Rate today's book shopping experience" [ref=f30e912]:
+        - group [ref=f30e914]:
+          - heading [level=2] [ref=f30e915]: Rate today's book shopping experience
+          - generic [ref=f30e916]:
+            - radio "Very poor" [ref=f30e919]
+            - radio "Poor" [ref=f30e923]
+            - radio "Neutral" [ref=f30e927]
+            - radio "Good" [ref=f30e931]
+            - radio "Great" [ref=f30e935]
+            - generic [ref=f30e937]: Very poor
+            - generic [ref=f30e938]: Poor
+            - generic [ref=f30e939]: Neutral
+            - generic [ref=f30e940]: Good
+            - generic [ref=f30e941]: Great
+      - button "Hide for 30 days" [ref=f30e943] [cursor=pointer]
+    - group [ref=f30e948]:
+      - heading "Related books" [level=2] [ref=f30e951]
+      - button "Leave feedback on Sponsored ad" [ref=f30e956] [cursor=pointer]: Sponsored
+      - group [ref=f30e961]:
+        - list [ref=f30e962]:
+          - listitem [ref=f30e963]:
+            - generic [ref=f30e968]:
+              - link "Sponsored video, click to navigate to featured page." [ref=f30e973] [cursor=pointer]:
+                - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JA9DAB4HYSXuWgkeEfvmXy4AAAGfLKH8sQEAAAH2AQBvbm9fdHhuX2JpZDQgICBvbm9fdHhuX2ltcDIgICCZvxTT/clv1c_ek-wxQfWFbbaTPHXD5usuT5wOGw7aKapQdvQwQjCt-_UMvpciHalgVld4TwLvv0wtXKmhuvdBP84bhThSryjLKepPGgm34qpa7mtMbeO_MzoK7KxKXu5Hcz54N9gDtcdAJBvlR05yoa7qb-639lzM1DarOl8FufKE0fx2x2abMeYA9-iPAOC7fsx6BFPhQ3Ft3RrR8rIHgKu0P31X87sEX-Ljc7OPIz0xeJCfairxjVQKQGY0DTz57kelQBPB05VoHf_IAVDjQYbl-cH7bsoWW_rD94woTAVlkLMkaxI0tA8wN06nJ7gqm8ffnUuK0n5S5MFk6s4aiAF_42LZVKGYBc6vCZ7J8vFVExGg4JxyhSR1euJzY5slYjNpAhznDYyqRlN5b3x0QBEcQjHovPf1r9uM6Qwub4iTIIMce4lv2VZOw206jtwXzy5t61Xj1SXLBxoI2IQf2asqkXIEMSVWC08vH4P4o_6lfQBTyy_Cf9i_89I3IW1wnQC06-0HYr1b0VkwTy9KVloV23kNFQp6sWL5gySL_8TH8SPCJP1LywMhhEKcvIdHBGP2znixIzgttNL6lUpKq_ugxuxZgvPbWl4Sapan9SlcxgQG7jVfQlF8ocI2LiYMYtUijWDXduWNw8ghrmegcNATtie2zx_mUPqAcl7G0RAldfTBCn1I5PFbgeuFfxAhRrvQJn5EOHqN9lkqZGWpW77o27vAl1enhw2K5b_dTcfeN6pqH3TZTEIKzjpMF2SzU4P-PjFc4t4fcWWvk9tYnacIyg8qoz5vMiEfNmFfguKqpu4ODEcr0_jaZpNLFaaaBQINflz1xIkO-koLo1EuOTUU7xScwYPv3wM0XL9IMhd7v2ye-o_OZyAeEpMsYMzqL8F7ULGkqAO6EQF-pkGvbOgN8G8-d_vZPLxZWPacT0MK0FRUUsinMA-FB0RXqIrM8Vohfv04BBWthBG95cK3Pb7NSv4ZZotYC3vVkIo31HBpaeRI88ljT51v7waTQ-r54qCft3XReRnWoQ-MqGQbhP80O3ueehtMnpHt2n9QMk8anxbQSbBOa-2AVAxkGVdNh9RCL_Q2PNrC2hyklaVKBrZuzGQ-QVUMi-wYheON9dnuYyIrWOMHvPW9xoITLuVIifqUtkrZT_45VTEZX0DaHjgUnEgHsKLnrSx5gp3KcpQHiv4pbhbJJpVWfer5kJQUqzzbPjQ2ghblmtjSsBirEEGVfLl7Jmdksebr1HaFScPSQf1PIR8zu0L-W-IGyUpm6A0D0Mzhzpi3sOmh4V5lqRmX_GsbpZEp67cZiLE0ltngc0vtZiX4PbDXbolL56o_Ih3Y9F16dIMB23G_BvEVHfTfDSEwHeSEKW2fyRtybCU-rsOSutwWfnlxIKjQE-H8RKD-3pmNnNJ3sF8jo43SrfmZw6BC9ieYoJfMD6suo8hEnyu_XE9n0NcqAXvYB9IkW-qPpIbzBd9BuJzsrygzw40PPYyGjFFaNOTQvH03ZL4vVxiQ5-fUXWVHoH-YRs3hsdBg6agzkYHDOWXeY6eY10vYmqve00TQvDvd8G3byF0yGl7ENg/https://www.amazon.com/dp/B0DRZZBRPZ/?_encoding=UTF8&pd_rd_i=B0DRZZBRPZ&pd_rd_i=B0DRZZBRPZ&ref_=sbx_be_s_sparkle_ssd_vid&pd_rd_w=Lc3qs&content-id=amzn1.sym.ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_w=Lc3qs&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090
+                - generic "Sponsored video, click to navigate to featured page." [ref=f30e974]
+              - generic [ref=f30e981]:
+                - 'link "Journeyman Electrician Exam Success: Electrical License Exam Prep: 1000+ Practice Questions, Detailed Explanations, Full-Length Exams - All-in-one NEC Test Prep Study Guide" [ref=f30e984] [cursor=pointer]':
+                  - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JA9DAB4HYSXuWgkeEfvmXy4AAAGfLKH8sQEAAAH2AQBvbm9fdHhuX2JpZDQgICBvbm9fdHhuX2ltcDIgICCZvxTT/clv1c_ek-wxQfWFbbaTPHXD5usuT5wOGw7aKapQdvQwQjCt-_UMvpciHalgVld4TwLvv0wtXKmhuvdBP84bhThSryjLKepPGgm34qpa7mtMbeO_MzoK7KxKXu5Hcz54N9gDtcdAJBvlR05yoa7qb-639lzM1DarOl8FufKE0fx2x2abMeYA9-iPAOC7fsx6BFPhQ3Ft3RrR8rIHgKu0P31X87sEX-Ljc7OPIz0xeJCfairxjVQKQGY0DTz57kelQBPB05VoHf_IAVDjQYbl-cH7bsoWW_rD94woTAVlkLMkaxI0tA8wN06nJ7gqm8ffnUuK0n5S5MFk6s4aiAF_42LZVKGYBc6vCZ7J8vFVExGg4JxyhSR1euJzY5slYjNpAhznDYyqRlN5b3x0QBEcQjHovPf1r9uM6Qwub4iTIIMce4lv2VZOw206jtwXzy5t61Xj1SXLBxoI2IQf2asqkXIEMSVWC08vH4P4o_6lfQBTyy_Cf9i_89I3IW1wnQC06-0HYr1b0VkwTy9KVloV23kNFQp6sWL5gySL_8TH8SPCJP1LywMhhEKcvIdHBGP2znixIzgttNL6lUpKq_ugxuxZgvPbWl4Sapan9SlcxgQG7jVfQlF8ocI2LiYMYtUijWDXduWNw8ghrmegcNATtie2zx_mUPqAcl7G0RAldfTBCn1I5PFbgeuFfxAhRrvQJn5EOHqN9lkqZGWpW77o27vAl1enhw2K5b_dTcfeN6pqH3TZTEIKzjpMF2SzU4P-PjFc4t4fcWWvk9tYnacIyg8qoz5vMiEfNmFfguKqpu4ODEcr0_jaZpNLFaaaBQINflz1xIkO-koLo1EuOTUU7xScwYPv3wM0XL9IMhd7v2ye-o_OZyAeEpMsYMzqL8F7ULGkqAO6EQF-pkGvbOgN8G8-d_vZPLxZWPacT0MK0FRUUsinMA-FB0RXqIrM8Vohfv04BBWthBG95cK3Pb7NSv4ZZotYC3vVkIo31HBpaeRI88ljT51v7waTQ-r54qCft3XReRnWoQ-MqGQbhP80O3ueehtMnpHt2n9QMk8anxbQSbBOa-2AVAxkGVdNh9RCL_Q2PNrC2hyklaVKBrZuzGQ-QVUMi-wYheON9dnuYyIrWOMHvPW9xoITLuVIifqUtkrZT_45VTEZX0DaHjgUnEgHsKLnrSx5gp3KcpQHiv4pbhbJJpVWfer5kJQUqzzbPjQ2ghblmtjSsBirEEGVfLl7Jmdksebr1HaFScPSQf1PIR8zu0L-W-IGyUpm6A0D0Mzhzpi3sOmh4V5lqRmX_GsbpZEp67cZiLE0ltngc0vtZiX4PbDXbolL56o_Ih3Y9F16dIMB23G_BvEVHfTfDSEwHeSEKW2fyRtybCU-rsOSutwWfnlxIKjQE-H8RKD-3pmNnNJ3sF8jo43SrfmZw6BC9ieYoJfMD6suo8hEnyu_XE9n0NcqAXvYB9IkW-qPpIbzBd9BuJzsrygzw40PPYyGjFFaNOTQvH03ZL4vVxiQ5-fUXWVHoH-YRs3hsdBg6agzkYHDOWXeY6eY10vYmqve00TQvDvd8G3byF0yGl7ENg/https://www.amazon.com/dp/B0DRZZBRPZ/?_encoding=UTF8&pd_rd_i=B0DRZZBRPZ&pd_rd_i=B0DRZZBRPZ&ref_=sbx_be_s_sparkle_ssd_img&pd_rd_w=Lc3qs&content-id=amzn1.sym.ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_w=Lc3qs&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090
+                  - 'img "Journeyman Electrician Exam Success: Electrical License Exam Prep: 1000+ Practice Questions, Detailed Explanations, Full-Length Exams - All-in-one NEC Test Prep Study Guide" [ref=f30e986]'
+                - generic [ref=f30e988]:
+                  - link [ref=f30e989] [cursor=pointer]:
+                    - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JA9DAB4HYSXuWgkeEfvmXy4AAAGfLKH8sQEAAAH2AQBvbm9fdHhuX2JpZDQgICBvbm9fdHhuX2ltcDIgICCZvxTT/clv1c_ek-wxQfWFbbaTPHXD5usuT5wOGw7aKapQdvQwQjCt-_UMvpciHalgVld4TwLvv0wtXKmhuvdBP84bhThSryjLKepPGgm34qpa7mtMbeO_MzoK7KxKXu5Hcz54N9gDtcdAJBvlR05yoa7qb-639lzM1DarOl8FufKE0fx2x2abMeYA9-iPAOC7fsx6BFPhQ3Ft3RrR8rIHgKu0P31X87sEX-Ljc7OPIz0xeJCfairxjVQKQGY0DTz57kelQBPB05VoHf_IAVDjQYbl-cH7bsoWW_rD94woTAVlkLMkaxI0tA8wN06nJ7gqm8ffnUuK0n5S5MFk6s4aiAF_42LZVKGYBc6vCZ7J8vFVExGg4JxyhSR1euJzY5slYjNpAhznDYyqRlN5b3x0QBEcQjHovPf1r9uM6Qwub4iTIIMce4lv2VZOw206jtwXzy5t61Xj1SXLBxoI2IQf2asqkXIEMSVWC08vH4P4o_6lfQBTyy_Cf9i_89I3IW1wnQC06-0HYr1b0VkwTy9KVloV23kNFQp6sWL5gySL_8TH8SPCJP1LywMhhEKcvIdHBGP2znixIzgttNL6lUpKq_ugxuxZgvPbWl4Sapan9SlcxgQG7jVfQlF8ocI2LiYMYtUijWDXduWNw8ghrmegcNATtie2zx_mUPqAcl7G0RAldfTBCn1I5PFbgeuFfxAhRrvQJn5EOHqN9lkqZGWpW77o27vAl1enhw2K5b_dTcfeN6pqH3TZTEIKzjpMF2SzU4P-PjFc4t4fcWWvk9tYnacIyg8qoz5vMiEfNmFfguKqpu4ODEcr0_jaZpNLFaaaBQINflz1xIkO-koLo1EuOTUU7xScwYPv3wM0XL9IMhd7v2ye-o_OZyAeEpMsYMzqL8F7ULGkqAO6EQF-pkGvbOgN8G8-d_vZPLxZWPacT0MK0FRUUsinMA-FB0RXqIrM8Vohfv04BBWthBG95cK3Pb7NSv4ZZotYC3vVkIo31HBpaeRI88ljT51v7waTQ-r54qCft3XReRnWoQ-MqGQbhP80O3ueehtMnpHt2n9QMk8anxbQSbBOa-2AVAxkGVdNh9RCL_Q2PNrC2hyklaVKBrZuzGQ-QVUMi-wYheON9dnuYyIrWOMHvPW9xoITLuVIifqUtkrZT_45VTEZX0DaHjgUnEgHsKLnrSx5gp3KcpQHiv4pbhbJJpVWfer5kJQUqzzbPjQ2ghblmtjSsBirEEGVfLl7Jmdksebr1HaFScPSQf1PIR8zu0L-W-IGyUpm6A0D0Mzhzpi3sOmh4V5lqRmX_GsbpZEp67cZiLE0ltngc0vtZiX4PbDXbolL56o_Ih3Y9F16dIMB23G_BvEVHfTfDSEwHeSEKW2fyRtybCU-rsOSutwWfnlxIKjQE-H8RKD-3pmNnNJ3sF8jo43SrfmZw6BC9ieYoJfMD6suo8hEnyu_XE9n0NcqAXvYB9IkW-qPpIbzBd9BuJzsrygzw40PPYyGjFFaNOTQvH03ZL4vVxiQ5-fUXWVHoH-YRs3hsdBg6agzkYHDOWXeY6eY10vYmqve00TQvDvd8G3byF0yGl7ENg/https://www.amazon.com/dp/B0DRZZBRPZ/?_encoding=UTF8&pd_rd_i=B0DRZZBRPZ&pd_rd_i=B0DRZZBRPZ&ref_=sbx_be_s_sparkle_ssd_bkg&pd_rd_w=Lc3qs&content-id=amzn1.sym.ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_w=Lc3qs&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090
+                  - generic [ref=f30e990]:
+                    - link [ref=f30e991] [cursor=pointer]:
+                      - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JA9DAB4HYSXuWgkeEfvmXy4AAAGfLKH8sQEAAAH2AQBvbm9fdHhuX2JpZDQgICBvbm9fdHhuX2ltcDIgICCZvxTT/clv1c_ek-wxQfWFbbaTPHXD5usuT5wOGw7aKapQdvQwQjCt-_UMvpciHalgVld4TwLvv0wtXKmhuvdBP84bhThSryjLKepPGgm34qpa7mtMbeO_MzoK7KxKXu5Hcz54N9gDtcdAJBvlR05yoa7qb-639lzM1DarOl8FufKE0fx2x2abMeYA9-iPAOC7fsx6BFPhQ3Ft3RrR8rIHgKu0P31X87sEX-Ljc7OPIz0xeJCfairxjVQKQGY0DTz57kelQBPB05VoHf_IAVDjQYbl-cH7bsoWW_rD94woTAVlkLMkaxI0tA8wN06nJ7gqm8ffnUuK0n5S5MFk6s4aiAF_42LZVKGYBc6vCZ7J8vFVExGg4JxyhSR1euJzY5slYjNpAhznDYyqRlN5b3x0QBEcQjHovPf1r9uM6Qwub4iTIIMce4lv2VZOw206jtwXzy5t61Xj1SXLBxoI2IQf2asqkXIEMSVWC08vH4P4o_6lfQBTyy_Cf9i_89I3IW1wnQC06-0HYr1b0VkwTy9KVloV23kNFQp6sWL5gySL_8TH8SPCJP1LywMhhEKcvIdHBGP2znixIzgttNL6lUpKq_ugxuxZgvPbWl4Sapan9SlcxgQG7jVfQlF8ocI2LiYMYtUijWDXduWNw8ghrmegcNATtie2zx_mUPqAcl7G0RAldfTBCn1I5PFbgeuFfxAhRrvQJn5EOHqN9lkqZGWpW77o27vAl1enhw2K5b_dTcfeN6pqH3TZTEIKzjpMF2SzU4P-PjFc4t4fcWWvk9tYnacIyg8qoz5vMiEfNmFfguKqpu4ODEcr0_jaZpNLFaaaBQINflz1xIkO-koLo1EuOTUU7xScwYPv3wM0XL9IMhd7v2ye-o_OZyAeEpMsYMzqL8F7ULGkqAO6EQF-pkGvbOgN8G8-d_vZPLxZWPacT0MK0FRUUsinMA-FB0RXqIrM8Vohfv04BBWthBG95cK3Pb7NSv4ZZotYC3vVkIo31HBpaeRI88ljT51v7waTQ-r54qCft3XReRnWoQ-MqGQbhP80O3ueehtMnpHt2n9QMk8anxbQSbBOa-2AVAxkGVdNh9RCL_Q2PNrC2hyklaVKBrZuzGQ-QVUMi-wYheON9dnuYyIrWOMHvPW9xoITLuVIifqUtkrZT_45VTEZX0DaHjgUnEgHsKLnrSx5gp3KcpQHiv4pbhbJJpVWfer5kJQUqzzbPjQ2ghblmtjSsBirEEGVfLl7Jmdksebr1HaFScPSQf1PIR8zu0L-W-IGyUpm6A0D0Mzhzpi3sOmh4V5lqRmX_GsbpZEp67cZiLE0ltngc0vtZiX4PbDXbolL56o_Ih3Y9F16dIMB23G_BvEVHfTfDSEwHeSEKW2fyRtybCU-rsOSutwWfnlxIKjQE-H8RKD-3pmNnNJ3sF8jo43SrfmZw6BC9ieYoJfMD6suo8hEnyu_XE9n0NcqAXvYB9IkW-qPpIbzBd9BuJzsrygzw40PPYyGjFFaNOTQvH03ZL4vVxiQ5-fUXWVHoH-YRs3hsdBg6agzkYHDOWXeY6eY10vYmqve00TQvDvd8G3byF0yGl7ENg/https://www.amazon.com/dp/B0DRZZBRPZ/?_encoding=UTF8&pd_rd_i=B0DRZZBRPZ&pd_rd_i=B0DRZZBRPZ&ref_=sbx_be_s_sparkle_ssd_bkg&pd_rd_w=Lc3qs&content-id=amzn1.sym.ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_w=Lc3qs&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090
+                    - 'link "Journeyman Electrician Exam Success: Electrical License Exam Prep: 1000+ Practice Questions, Detailed Explanations, Full-Length Exams - All-in-one NEC Test Prep Study Guide" [ref=f30e992] [cursor=pointer]':
+                      - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JA9DAB4HYSXuWgkeEfvmXy4AAAGfLKH8sQEAAAH2AQBvbm9fdHhuX2JpZDQgICBvbm9fdHhuX2ltcDIgICCZvxTT/clv1c_ek-wxQfWFbbaTPHXD5usuT5wOGw7aKapQdvQwQjCt-_UMvpciHalgVld4TwLvv0wtXKmhuvdBP84bhThSryjLKepPGgm34qpa7mtMbeO_MzoK7KxKXu5Hcz54N9gDtcdAJBvlR05yoa7qb-639lzM1DarOl8FufKE0fx2x2abMeYA9-iPAOC7fsx6BFPhQ3Ft3RrR8rIHgKu0P31X87sEX-Ljc7OPIz0xeJCfairxjVQKQGY0DTz57kelQBPB05VoHf_IAVDjQYbl-cH7bsoWW_rD94woTAVlkLMkaxI0tA8wN06nJ7gqm8ffnUuK0n5S5MFk6s4aiAF_42LZVKGYBc6vCZ7J8vFVExGg4JxyhSR1euJzY5slYjNpAhznDYyqRlN5b3x0QBEcQjHovPf1r9uM6Qwub4iTIIMce4lv2VZOw206jtwXzy5t61Xj1SXLBxoI2IQf2asqkXIEMSVWC08vH4P4o_6lfQBTyy_Cf9i_89I3IW1wnQC06-0HYr1b0VkwTy9KVloV23kNFQp6sWL5gySL_8TH8SPCJP1LywMhhEKcvIdHBGP2znixIzgttNL6lUpKq_ugxuxZgvPbWl4Sapan9SlcxgQG7jVfQlF8ocI2LiYMYtUijWDXduWNw8ghrmegcNATtie2zx_mUPqAcl7G0RAldfTBCn1I5PFbgeuFfxAhRrvQJn5EOHqN9lkqZGWpW77o27vAl1enhw2K5b_dTcfeN6pqH3TZTEIKzjpMF2SzU4P-PjFc4t4fcWWvk9tYnacIyg8qoz5vMiEfNmFfguKqpu4ODEcr0_jaZpNLFaaaBQINflz1xIkO-koLo1EuOTUU7xScwYPv3wM0XL9IMhd7v2ye-o_OZyAeEpMsYMzqL8F7ULGkqAO6EQF-pkGvbOgN8G8-d_vZPLxZWPacT0MK0FRUUsinMA-FB0RXqIrM8Vohfv04BBWthBG95cK3Pb7NSv4ZZotYC3vVkIo31HBpaeRI88ljT51v7waTQ-r54qCft3XReRnWoQ-MqGQbhP80O3ueehtMnpHt2n9QMk8anxbQSbBOa-2AVAxkGVdNh9RCL_Q2PNrC2hyklaVKBrZuzGQ-QVUMi-wYheON9dnuYyIrWOMHvPW9xoITLuVIifqUtkrZT_45VTEZX0DaHjgUnEgHsKLnrSx5gp3KcpQHiv4pbhbJJpVWfer5kJQUqzzbPjQ2ghblmtjSsBirEEGVfLl7Jmdksebr1HaFScPSQf1PIR8zu0L-W-IGyUpm6A0D0Mzhzpi3sOmh4V5lqRmX_GsbpZEp67cZiLE0ltngc0vtZiX4PbDXbolL56o_Ih3Y9F16dIMB23G_BvEVHfTfDSEwHeSEKW2fyRtybCU-rsOSutwWfnlxIKjQE-H8RKD-3pmNnNJ3sF8jo43SrfmZw6BC9ieYoJfMD6suo8hEnyu_XE9n0NcqAXvYB9IkW-qPpIbzBd9BuJzsrygzw40PPYyGjFFaNOTQvH03ZL4vVxiQ5-fUXWVHoH-YRs3hsdBg6agzkYHDOWXeY6eY10vYmqve00TQvDvd8G3byF0yGl7ENg/https://www.amazon.com/dp/B0DRZZBRPZ/?_encoding=UTF8&pd_rd_i=B0DRZZBRPZ&pd_rd_i=B0DRZZBRPZ&ref_=sbx_be_s_sparkle_ssd_tt&pd_rd_w=Lc3qs&content-id=amzn1.sym.ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_w=Lc3qs&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090
+                  - link "Rated 4.4 out of 5 stars from 199 reviews" [ref=f30e994] [cursor=pointer]:
+                    - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JA9DAB4HYSXuWgkeEfvmXy4AAAGfLKH8sQEAAAH2AQBvbm9fdHhuX2JpZDQgICBvbm9fdHhuX2ltcDIgICCZvxTT/clv1c_ek-wxQfWFbbaTPHXD5usuT5wOGw7aKapQdvQwQjCt-_UMvpciHalgVld4TwLvv0wtXKmhuvdBP84bhThSryjLKepPGgm34qpa7mtMbeO_MzoK7KxKXu5Hcz54N9gDtcdAJBvlR05yoa7qb-639lzM1DarOl8FufKE0fx2x2abMeYA9-iPAOC7fsx6BFPhQ3Ft3RrR8rIHgKu0P31X87sEX-Ljc7OPIz0xeJCfairxjVQKQGY0DTz57kelQBPB05VoHf_IAVDjQYbl-cH7bsoWW_rD94woTAVlkLMkaxI0tA8wN06nJ7gqm8ffnUuK0n5S5MFk6s4aiAF_42LZVKGYBc6vCZ7J8vFVExGg4JxyhSR1euJzY5slYjNpAhznDYyqRlN5b3x0QBEcQjHovPf1r9uM6Qwub4iTIIMce4lv2VZOw206jtwXzy5t61Xj1SXLBxoI2IQf2asqkXIEMSVWC08vH4P4o_6lfQBTyy_Cf9i_89I3IW1wnQC06-0HYr1b0VkwTy9KVloV23kNFQp6sWL5gySL_8TH8SPCJP1LywMhhEKcvIdHBGP2znixIzgttNL6lUpKq_ugxuxZgvPbWl4Sapan9SlcxgQG7jVfQlF8ocI2LiYMYtUijWDXduWNw8ghrmegcNATtie2zx_mUPqAcl7G0RAldfTBCn1I5PFbgeuFfxAhRrvQJn5EOHqN9lkqZGWpW77o27vAl1enhw2K5b_dTcfeN6pqH3TZTEIKzjpMF2SzU4P-PjFc4t4fcWWvk9tYnacIyg8qoz5vMiEfNmFfguKqpu4ODEcr0_jaZpNLFaaaBQINflz1xIkO-koLo1EuOTUU7xScwYPv3wM0XL9IMhd7v2ye-o_OZyAeEpMsYMzqL8F7ULGkqAO6EQF-pkGvbOgN8G8-d_vZPLxZWPacT0MK0FRUUsinMA-FB0RXqIrM8Vohfv04BBWthBG95cK3Pb7NSv4ZZotYC3vVkIo31HBpaeRI88ljT51v7waTQ-r54qCft3XReRnWoQ-MqGQbhP80O3ueehtMnpHt2n9QMk8anxbQSbBOa-2AVAxkGVdNh9RCL_Q2PNrC2hyklaVKBrZuzGQ-QVUMi-wYheON9dnuYyIrWOMHvPW9xoITLuVIifqUtkrZT_45VTEZX0DaHjgUnEgHsKLnrSx5gp3KcpQHiv4pbhbJJpVWfer5kJQUqzzbPjQ2ghblmtjSsBirEEGVfLl7Jmdksebr1HaFScPSQf1PIR8zu0L-W-IGyUpm6A0D0Mzhzpi3sOmh4V5lqRmX_GsbpZEp67cZiLE0ltngc0vtZiX4PbDXbolL56o_Ih3Y9F16dIMB23G_BvEVHfTfDSEwHeSEKW2fyRtybCU-rsOSutwWfnlxIKjQE-H8RKD-3pmNnNJ3sF8jo43SrfmZw6BC9ieYoJfMD6suo8hEnyu_XE9n0NcqAXvYB9IkW-qPpIbzBd9BuJzsrygzw40PPYyGjFFaNOTQvH03ZL4vVxiQ5-fUXWVHoH-YRs3hsdBg6agzkYHDOWXeY6eY10vYmqve00TQvDvd8G3byF0yGl7ENg/https://www.amazon.com/dp/B0DRZZBRPZ/?_encoding=UTF8&pd_rd_i=B0DRZZBRPZ&pd_rd_i=B0DRZZBRPZ&ref_=sbx_be_s_sparkle_ssd_rev&pd_rd_w=Lc3qs&content-id=amzn1.sym.ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_w=Lc3qs&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090
+                    - text: "4.4"
+                    - generic [ref=f30e996]: 4.4 out of 5 stars
+                    - text: "199"
+                  - 'link "INR3,813.98 List: INR4,282.28" [ref=f30e998] [cursor=pointer]':
+                    - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JA9DAB4HYSXuWgkeEfvmXy4AAAGfLKH8sQEAAAH2AQBvbm9fdHhuX2JpZDQgICBvbm9fdHhuX2ltcDIgICCZvxTT/clv1c_ek-wxQfWFbbaTPHXD5usuT5wOGw7aKapQdvQwQjCt-_UMvpciHalgVld4TwLvv0wtXKmhuvdBP84bhThSryjLKepPGgm34qpa7mtMbeO_MzoK7KxKXu5Hcz54N9gDtcdAJBvlR05yoa7qb-639lzM1DarOl8FufKE0fx2x2abMeYA9-iPAOC7fsx6BFPhQ3Ft3RrR8rIHgKu0P31X87sEX-Ljc7OPIz0xeJCfairxjVQKQGY0DTz57kelQBPB05VoHf_IAVDjQYbl-cH7bsoWW_rD94woTAVlkLMkaxI0tA8wN06nJ7gqm8ffnUuK0n5S5MFk6s4aiAF_42LZVKGYBc6vCZ7J8vFVExGg4JxyhSR1euJzY5slYjNpAhznDYyqRlN5b3x0QBEcQjHovPf1r9uM6Qwub4iTIIMce4lv2VZOw206jtwXzy5t61Xj1SXLBxoI2IQf2asqkXIEMSVWC08vH4P4o_6lfQBTyy_Cf9i_89I3IW1wnQC06-0HYr1b0VkwTy9KVloV23kNFQp6sWL5gySL_8TH8SPCJP1LywMhhEKcvIdHBGP2znixIzgttNL6lUpKq_ugxuxZgvPbWl4Sapan9SlcxgQG7jVfQlF8ocI2LiYMYtUijWDXduWNw8ghrmegcNATtie2zx_mUPqAcl7G0RAldfTBCn1I5PFbgeuFfxAhRrvQJn5EOHqN9lkqZGWpW77o27vAl1enhw2K5b_dTcfeN6pqH3TZTEIKzjpMF2SzU4P-PjFc4t4fcWWvk9tYnacIyg8qoz5vMiEfNmFfguKqpu4ODEcr0_jaZpNLFaaaBQINflz1xIkO-koLo1EuOTUU7xScwYPv3wM0XL9IMhd7v2ye-o_OZyAeEpMsYMzqL8F7ULGkqAO6EQF-pkGvbOgN8G8-d_vZPLxZWPacT0MK0FRUUsinMA-FB0RXqIrM8Vohfv04BBWthBG95cK3Pb7NSv4ZZotYC3vVkIo31HBpaeRI88ljT51v7waTQ-r54qCft3XReRnWoQ-MqGQbhP80O3ueehtMnpHt2n9QMk8anxbQSbBOa-2AVAxkGVdNh9RCL_Q2PNrC2hyklaVKBrZuzGQ-QVUMi-wYheON9dnuYyIrWOMHvPW9xoITLuVIifqUtkrZT_45VTEZX0DaHjgUnEgHsKLnrSx5gp3KcpQHiv4pbhbJJpVWfer5kJQUqzzbPjQ2ghblmtjSsBirEEGVfLl7Jmdksebr1HaFScPSQf1PIR8zu0L-W-IGyUpm6A0D0Mzhzpi3sOmh4V5lqRmX_GsbpZEp67cZiLE0ltngc0vtZiX4PbDXbolL56o_Ih3Y9F16dIMB23G_BvEVHfTfDSEwHeSEKW2fyRtybCU-rsOSutwWfnlxIKjQE-H8RKD-3pmNnNJ3sF8jo43SrfmZw6BC9ieYoJfMD6suo8hEnyu_XE9n0NcqAXvYB9IkW-qPpIbzBd9BuJzsrygzw40PPYyGjFFaNOTQvH03ZL4vVxiQ5-fUXWVHoH-YRs3hsdBg6agzkYHDOWXeY6eY10vYmqve00TQvDvd8G3byF0yGl7ENg/https://www.amazon.com/dp/B0DRZZBRPZ/?_encoding=UTF8&pd_rd_i=B0DRZZBRPZ&pd_rd_i=B0DRZZBRPZ&ref_=sbx_be_s_sparkle_ssd_pce&pd_rd_w=Lc3qs&content-id=amzn1.sym.ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_w=Lc3qs&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090
+                    - generic [ref=f30e999]:
+                      - generic [ref=f30e1000]: INR3,813.98
+                      - generic [ref=f30e1001]:
+                        - text: INR
+                        - generic [ref=f30e1002]: 3,813.
+                        - text: "98"
+                    - text: "List:"
+                    - generic [ref=f30e1003]:
+                      - generic [ref=f30e1004]: INR4,282.28
+                      - text: INR4,282.28
+          - listitem [ref=f30e1005]:
+            - generic [ref=f30e1010]:
+              - link "Sponsored video, click to navigate to featured page." [ref=f30e1015] [cursor=pointer]:
+                - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JBG15MZvUq50TgZpuK3KvQAAAAGfLKH8swEAAAH2AQBvbm9fdHhuX2JpZDQgICBvbm9fdHhuX2ltcDIgICDj1odp/clv1c_ek-wBQf2FbbWzjI3k8fSCwk-iFuCmHGCT5ekFF_2GqdW2n3YlTh_35IfetuP-wuqwhnBCIrdDP84bjThSey4chofQkLQUecB-ilMEzXrv0AmCZzRLQ54XQz54N94PtcVqhwBItb7l7P4qbt4avZMa9HYuLVclzCqF8z352PKjAUS6tsgSyh5xm3sgkKR0ue6Ar7eVmuJngZ_V-r52wtSAliT1ZdHGI_0BePkSrENjwzlg5zMZzrz5fkBlQ5PR1FZMNFsqJBtZ488urMZ4bsoaWdrD95AvTDn3d7sgT8GygK10ERM2c3gCXaBpKpqO0n9SxOEk6M4QjwFu-3qxhrSsWuNLVILJwCUjguqioBx0gH-qvCVJUHYSZ-ujhtN9NkKMQePi08iybbSkfYt5Ipb9iGFFxRAeJD-CUiBVy5YkXkY2K0ZEn2xNmtkFLg1lGjy2DOgBUtuhdYnrL-7jewAyPkh0vMAdxyB4RtKsZJSwcyFOj3KUDaMFHMcR1giFXXz34KSPDyZv8mb5OwrxQlKxn7foZBOZF7hOUdgtq-PxQtVOEV8mUSk46cyekPcQ9sg6KqRw-tC18lgErl8DcPhpTWI2QNhJUWBwoYPCu253-lmp4warbuMToKjm10WCV2E7oGAwjeLahDCOuYY_f4MWuTiym_IYLEI0ibxhXfZEABHQ0cDB4Zo7ZHA1see1KopzaveyzURLmRWdC14wB90SAgGgM3reoUc7MDRbZVyGb-JPBh7ZHBj9uA24CJfMNHOXCuRPL_TjTPyW1D8iFc6LyJAZXYltecr3etCVTwotwukpZDTGD5MPJs6pkkQEQThNIBLHjJ7dUelOx0V4qJQhyfoD6qbugYT-1wEjS9XNOzHQhIwWvg0hB3AhSl5BtmIC7JqZ417MeoRBeDI2CEGjURbXl8jLOdRJD4RLrHmYYAd-llWccxajRd5ZtSpJUHzHvzGbtkAFm6_WB9qHrb4cq8cmUk2s76JHYh51noIIdU6WLnY4NW1uWqAC0ITeqIndroIleLxMDp2QacWHes7nkqtSUaNEnNizIlv4TcwYb7H3iuR-JJXhZe1Z-O6faiTof6d2LdH4YVpG38ZUPcScZayQpamKt76V2k_BExnWSvmLUeHEZghmaBtUY5cl8WPOpmk-EiFW0K77kyJ4EEB2kTDMDa1rvEKsBrT1kJsEE9qiiK-pAK2zTup0tpnGTdKwITSdXSdmLzv9x6zTkO1rwPl2fG1vHMFP_5inJy8CdHnS7mTJEKPx46zHcIx52Vd3KwvL_sVznh7U2JjCGJ51h07b8XBeESNvImc-76BVFCV4nn_P55_tmBup3CBn9plJ8wmXbSnahwzzVl4ybVC2OtQVwEOSNYEUMfopOZdb1RTQPdFVva7vbiBqUswJYZwAuqJTUQUfzs6UYyI5ds8nQeFIv5xIruCHE0TplhhmzURMdQ99B7pg2d9E1FIVh5LzKS0rYCM4TxjZurdvx-j-s1CY-CRVAegWhmVT5Zxeg-RLSEpVOn2PnOXpxML_n82klC2_Q/https://www.amazon.com/dp/1637984510/?_encoding=UTF8&pd_rd_i=1637984510&pd_rd_i=1637984510&ref_=sbx_be_s_sparkle_ssd_vid&pd_rd_w=Lc3qs&content-id=amzn1.sym.ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_w=Lc3qs&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090
+                - generic "Sponsored video, click to navigate to featured page." [ref=f30e1016]
+              - generic [ref=f30e1023]:
+                - 'link "NCMHCE Exam Prep: Study Guide and Practice Test for National Clinical Mental Health Counseling: [2nd Edition]" [ref=f30e1026] [cursor=pointer]':
+                  - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JBG15MZvUq50TgZpuK3KvQAAAAGfLKH8swEAAAH2AQBvbm9fdHhuX2JpZDQgICBvbm9fdHhuX2ltcDIgICDj1odp/clv1c_ek-wBQf2FbbWzjI3k8fSCwk-iFuCmHGCT5ekFF_2GqdW2n3YlTh_35IfetuP-wuqwhnBCIrdDP84bjThSey4chofQkLQUecB-ilMEzXrv0AmCZzRLQ54XQz54N94PtcVqhwBItb7l7P4qbt4avZMa9HYuLVclzCqF8z352PKjAUS6tsgSyh5xm3sgkKR0ue6Ar7eVmuJngZ_V-r52wtSAliT1ZdHGI_0BePkSrENjwzlg5zMZzrz5fkBlQ5PR1FZMNFsqJBtZ488urMZ4bsoaWdrD95AvTDn3d7sgT8GygK10ERM2c3gCXaBpKpqO0n9SxOEk6M4QjwFu-3qxhrSsWuNLVILJwCUjguqioBx0gH-qvCVJUHYSZ-ujhtN9NkKMQePi08iybbSkfYt5Ipb9iGFFxRAeJD-CUiBVy5YkXkY2K0ZEn2xNmtkFLg1lGjy2DOgBUtuhdYnrL-7jewAyPkh0vMAdxyB4RtKsZJSwcyFOj3KUDaMFHMcR1giFXXz34KSPDyZv8mb5OwrxQlKxn7foZBOZF7hOUdgtq-PxQtVOEV8mUSk46cyekPcQ9sg6KqRw-tC18lgErl8DcPhpTWI2QNhJUWBwoYPCu253-lmp4warbuMToKjm10WCV2E7oGAwjeLahDCOuYY_f4MWuTiym_IYLEI0ibxhXfZEABHQ0cDB4Zo7ZHA1see1KopzaveyzURLmRWdC14wB90SAgGgM3reoUc7MDRbZVyGb-JPBh7ZHBj9uA24CJfMNHOXCuRPL_TjTPyW1D8iFc6LyJAZXYltecr3etCVTwotwukpZDTGD5MPJs6pkkQEQThNIBLHjJ7dUelOx0V4qJQhyfoD6qbugYT-1wEjS9XNOzHQhIwWvg0hB3AhSl5BtmIC7JqZ417MeoRBeDI2CEGjURbXl8jLOdRJD4RLrHmYYAd-llWccxajRd5ZtSpJUHzHvzGbtkAFm6_WB9qHrb4cq8cmUk2s76JHYh51noIIdU6WLnY4NW1uWqAC0ITeqIndroIleLxMDp2QacWHes7nkqtSUaNEnNizIlv4TcwYb7H3iuR-JJXhZe1Z-O6faiTof6d2LdH4YVpG38ZUPcScZayQpamKt76V2k_BExnWSvmLUeHEZghmaBtUY5cl8WPOpmk-EiFW0K77kyJ4EEB2kTDMDa1rvEKsBrT1kJsEE9qiiK-pAK2zTup0tpnGTdKwITSdXSdmLzv9x6zTkO1rwPl2fG1vHMFP_5inJy8CdHnS7mTJEKPx46zHcIx52Vd3KwvL_sVznh7U2JjCGJ51h07b8XBeESNvImc-76BVFCV4nn_P55_tmBup3CBn9plJ8wmXbSnahwzzVl4ybVC2OtQVwEOSNYEUMfopOZdb1RTQPdFVva7vbiBqUswJYZwAuqJTUQUfzs6UYyI5ds8nQeFIv5xIruCHE0TplhhmzURMdQ99B7pg2d9E1FIVh5LzKS0rYCM4TxjZurdvx-j-s1CY-CRVAegWhmVT5Zxeg-RLSEpVOn2PnOXpxML_n82klC2_Q/https://www.amazon.com/dp/1637984510/?_encoding=UTF8&pd_rd_i=1637984510&pd_rd_i=1637984510&ref_=sbx_be_s_sparkle_ssd_img&pd_rd_w=Lc3qs&content-id=amzn1.sym.ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_w=Lc3qs&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090
+                  - 'img "NCMHCE Exam Prep: Study Guide and Practice Test for National Clinical Mental Health Counseling: [2nd Edition]" [ref=f30e1028]'
+                - generic [ref=f30e1030]:
+                  - link [ref=f30e1031] [cursor=pointer]:
+                    - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JBG15MZvUq50TgZpuK3KvQAAAAGfLKH8swEAAAH2AQBvbm9fdHhuX2JpZDQgICBvbm9fdHhuX2ltcDIgICDj1odp/clv1c_ek-wBQf2FbbWzjI3k8fSCwk-iFuCmHGCT5ekFF_2GqdW2n3YlTh_35IfetuP-wuqwhnBCIrdDP84bjThSey4chofQkLQUecB-ilMEzXrv0AmCZzRLQ54XQz54N94PtcVqhwBItb7l7P4qbt4avZMa9HYuLVclzCqF8z352PKjAUS6tsgSyh5xm3sgkKR0ue6Ar7eVmuJngZ_V-r52wtSAliT1ZdHGI_0BePkSrENjwzlg5zMZzrz5fkBlQ5PR1FZMNFsqJBtZ488urMZ4bsoaWdrD95AvTDn3d7sgT8GygK10ERM2c3gCXaBpKpqO0n9SxOEk6M4QjwFu-3qxhrSsWuNLVILJwCUjguqioBx0gH-qvCVJUHYSZ-ujhtN9NkKMQePi08iybbSkfYt5Ipb9iGFFxRAeJD-CUiBVy5YkXkY2K0ZEn2xNmtkFLg1lGjy2DOgBUtuhdYnrL-7jewAyPkh0vMAdxyB4RtKsZJSwcyFOj3KUDaMFHMcR1giFXXz34KSPDyZv8mb5OwrxQlKxn7foZBOZF7hOUdgtq-PxQtVOEV8mUSk46cyekPcQ9sg6KqRw-tC18lgErl8DcPhpTWI2QNhJUWBwoYPCu253-lmp4warbuMToKjm10WCV2E7oGAwjeLahDCOuYY_f4MWuTiym_IYLEI0ibxhXfZEABHQ0cDB4Zo7ZHA1see1KopzaveyzURLmRWdC14wB90SAgGgM3reoUc7MDRbZVyGb-JPBh7ZHBj9uA24CJfMNHOXCuRPL_TjTPyW1D8iFc6LyJAZXYltecr3etCVTwotwukpZDTGD5MPJs6pkkQEQThNIBLHjJ7dUelOx0V4qJQhyfoD6qbugYT-1wEjS9XNOzHQhIwWvg0hB3AhSl5BtmIC7JqZ417MeoRBeDI2CEGjURbXl8jLOdRJD4RLrHmYYAd-llWccxajRd5ZtSpJUHzHvzGbtkAFm6_WB9qHrb4cq8cmUk2s76JHYh51noIIdU6WLnY4NW1uWqAC0ITeqIndroIleLxMDp2QacWHes7nkqtSUaNEnNizIlv4TcwYb7H3iuR-JJXhZe1Z-O6faiTof6d2LdH4YVpG38ZUPcScZayQpamKt76V2k_BExnWSvmLUeHEZghmaBtUY5cl8WPOpmk-EiFW0K77kyJ4EEB2kTDMDa1rvEKsBrT1kJsEE9qiiK-pAK2zTup0tpnGTdKwITSdXSdmLzv9x6zTkO1rwPl2fG1vHMFP_5inJy8CdHnS7mTJEKPx46zHcIx52Vd3KwvL_sVznh7U2JjCGJ51h07b8XBeESNvImc-76BVFCV4nn_P55_tmBup3CBn9plJ8wmXbSnahwzzVl4ybVC2OtQVwEOSNYEUMfopOZdb1RTQPdFVva7vbiBqUswJYZwAuqJTUQUfzs6UYyI5ds8nQeFIv5xIruCHE0TplhhmzURMdQ99B7pg2d9E1FIVh5LzKS0rYCM4TxjZurdvx-j-s1CY-CRVAegWhmVT5Zxeg-RLSEpVOn2PnOXpxML_n82klC2_Q/https://www.amazon.com/dp/1637984510/?_encoding=UTF8&pd_rd_i=1637984510&pd_rd_i=1637984510&ref_=sbx_be_s_sparkle_ssd_bkg&pd_rd_w=Lc3qs&content-id=amzn1.sym.ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_w=Lc3qs&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090
+                  - generic [ref=f30e1032]:
+                    - link [ref=f30e1033] [cursor=pointer]:
+                      - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JBG15MZvUq50TgZpuK3KvQAAAAGfLKH8swEAAAH2AQBvbm9fdHhuX2JpZDQgICBvbm9fdHhuX2ltcDIgICDj1odp/clv1c_ek-wBQf2FbbWzjI3k8fSCwk-iFuCmHGCT5ekFF_2GqdW2n3YlTh_35IfetuP-wuqwhnBCIrdDP84bjThSey4chofQkLQUecB-ilMEzXrv0AmCZzRLQ54XQz54N94PtcVqhwBItb7l7P4qbt4avZMa9HYuLVclzCqF8z352PKjAUS6tsgSyh5xm3sgkKR0ue6Ar7eVmuJngZ_V-r52wtSAliT1ZdHGI_0BePkSrENjwzlg5zMZzrz5fkBlQ5PR1FZMNFsqJBtZ488urMZ4bsoaWdrD95AvTDn3d7sgT8GygK10ERM2c3gCXaBpKpqO0n9SxOEk6M4QjwFu-3qxhrSsWuNLVILJwCUjguqioBx0gH-qvCVJUHYSZ-ujhtN9NkKMQePi08iybbSkfYt5Ipb9iGFFxRAeJD-CUiBVy5YkXkY2K0ZEn2xNmtkFLg1lGjy2DOgBUtuhdYnrL-7jewAyPkh0vMAdxyB4RtKsZJSwcyFOj3KUDaMFHMcR1giFXXz34KSPDyZv8mb5OwrxQlKxn7foZBOZF7hOUdgtq-PxQtVOEV8mUSk46cyekPcQ9sg6KqRw-tC18lgErl8DcPhpTWI2QNhJUWBwoYPCu253-lmp4warbuMToKjm10WCV2E7oGAwjeLahDCOuYY_f4MWuTiym_IYLEI0ibxhXfZEABHQ0cDB4Zo7ZHA1see1KopzaveyzURLmRWdC14wB90SAgGgM3reoUc7MDRbZVyGb-JPBh7ZHBj9uA24CJfMNHOXCuRPL_TjTPyW1D8iFc6LyJAZXYltecr3etCVTwotwukpZDTGD5MPJs6pkkQEQThNIBLHjJ7dUelOx0V4qJQhyfoD6qbugYT-1wEjS9XNOzHQhIwWvg0hB3AhSl5BtmIC7JqZ417MeoRBeDI2CEGjURbXl8jLOdRJD4RLrHmYYAd-llWccxajRd5ZtSpJUHzHvzGbtkAFm6_WB9qHrb4cq8cmUk2s76JHYh51noIIdU6WLnY4NW1uWqAC0ITeqIndroIleLxMDp2QacWHes7nkqtSUaNEnNizIlv4TcwYb7H3iuR-JJXhZe1Z-O6faiTof6d2LdH4YVpG38ZUPcScZayQpamKt76V2k_BExnWSvmLUeHEZghmaBtUY5cl8WPOpmk-EiFW0K77kyJ4EEB2kTDMDa1rvEKsBrT1kJsEE9qiiK-pAK2zTup0tpnGTdKwITSdXSdmLzv9x6zTkO1rwPl2fG1vHMFP_5inJy8CdHnS7mTJEKPx46zHcIx52Vd3KwvL_sVznh7U2JjCGJ51h07b8XBeESNvImc-76BVFCV4nn_P55_tmBup3CBn9plJ8wmXbSnahwzzVl4ybVC2OtQVwEOSNYEUMfopOZdb1RTQPdFVva7vbiBqUswJYZwAuqJTUQUfzs6UYyI5ds8nQeFIv5xIruCHE0TplhhmzURMdQ99B7pg2d9E1FIVh5LzKS0rYCM4TxjZurdvx-j-s1CY-CRVAegWhmVT5Zxeg-RLSEpVOn2PnOXpxML_n82klC2_Q/https://www.amazon.com/dp/1637984510/?_encoding=UTF8&pd_rd_i=1637984510&pd_rd_i=1637984510&ref_=sbx_be_s_sparkle_ssd_bkg&pd_rd_w=Lc3qs&content-id=amzn1.sym.ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_w=Lc3qs&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090
+                    - 'link "NCMHCE Exam Prep: Study Guide and Practice Test for National Clinical Mental Health Counseling: [2nd Edition]" [ref=f30e1034] [cursor=pointer]':
+                      - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JBG15MZvUq50TgZpuK3KvQAAAAGfLKH8swEAAAH2AQBvbm9fdHhuX2JpZDQgICBvbm9fdHhuX2ltcDIgICDj1odp/clv1c_ek-wBQf2FbbWzjI3k8fSCwk-iFuCmHGCT5ekFF_2GqdW2n3YlTh_35IfetuP-wuqwhnBCIrdDP84bjThSey4chofQkLQUecB-ilMEzXrv0AmCZzRLQ54XQz54N94PtcVqhwBItb7l7P4qbt4avZMa9HYuLVclzCqF8z352PKjAUS6tsgSyh5xm3sgkKR0ue6Ar7eVmuJngZ_V-r52wtSAliT1ZdHGI_0BePkSrENjwzlg5zMZzrz5fkBlQ5PR1FZMNFsqJBtZ488urMZ4bsoaWdrD95AvTDn3d7sgT8GygK10ERM2c3gCXaBpKpqO0n9SxOEk6M4QjwFu-3qxhrSsWuNLVILJwCUjguqioBx0gH-qvCVJUHYSZ-ujhtN9NkKMQePi08iybbSkfYt5Ipb9iGFFxRAeJD-CUiBVy5YkXkY2K0ZEn2xNmtkFLg1lGjy2DOgBUtuhdYnrL-7jewAyPkh0vMAdxyB4RtKsZJSwcyFOj3KUDaMFHMcR1giFXXz34KSPDyZv8mb5OwrxQlKxn7foZBOZF7hOUdgtq-PxQtVOEV8mUSk46cyekPcQ9sg6KqRw-tC18lgErl8DcPhpTWI2QNhJUWBwoYPCu253-lmp4warbuMToKjm10WCV2E7oGAwjeLahDCOuYY_f4MWuTiym_IYLEI0ibxhXfZEABHQ0cDB4Zo7ZHA1see1KopzaveyzURLmRWdC14wB90SAgGgM3reoUc7MDRbZVyGb-JPBh7ZHBj9uA24CJfMNHOXCuRPL_TjTPyW1D8iFc6LyJAZXYltecr3etCVTwotwukpZDTGD5MPJs6pkkQEQThNIBLHjJ7dUelOx0V4qJQhyfoD6qbugYT-1wEjS9XNOzHQhIwWvg0hB3AhSl5BtmIC7JqZ417MeoRBeDI2CEGjURbXl8jLOdRJD4RLrHmYYAd-llWccxajRd5ZtSpJUHzHvzGbtkAFm6_WB9qHrb4cq8cmUk2s76JHYh51noIIdU6WLnY4NW1uWqAC0ITeqIndroIleLxMDp2QacWHes7nkqtSUaNEnNizIlv4TcwYb7H3iuR-JJXhZe1Z-O6faiTof6d2LdH4YVpG38ZUPcScZayQpamKt76V2k_BExnWSvmLUeHEZghmaBtUY5cl8WPOpmk-EiFW0K77kyJ4EEB2kTDMDa1rvEKsBrT1kJsEE9qiiK-pAK2zTup0tpnGTdKwITSdXSdmLzv9x6zTkO1rwPl2fG1vHMFP_5inJy8CdHnS7mTJEKPx46zHcIx52Vd3KwvL_sVznh7U2JjCGJ51h07b8XBeESNvImc-76BVFCV4nn_P55_tmBup3CBn9plJ8wmXbSnahwzzVl4ybVC2OtQVwEOSNYEUMfopOZdb1RTQPdFVva7vbiBqUswJYZwAuqJTUQUfzs6UYyI5ds8nQeFIv5xIruCHE0TplhhmzURMdQ99B7pg2d9E1FIVh5LzKS0rYCM4TxjZurdvx-j-s1CY-CRVAegWhmVT5Zxeg-RLSEpVOn2PnOXpxML_n82klC2_Q/https://www.amazon.com/dp/1637984510/?_encoding=UTF8&pd_rd_i=1637984510&pd_rd_i=1637984510&ref_=sbx_be_s_sparkle_ssd_tt&pd_rd_w=Lc3qs&content-id=amzn1.sym.ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_w=Lc3qs&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090
+                  - link "Rated 4.0 out of 5 stars from 7 reviews" [ref=f30e1036] [cursor=pointer]:
+                    - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JBG15MZvUq50TgZpuK3KvQAAAAGfLKH8swEAAAH2AQBvbm9fdHhuX2JpZDQgICBvbm9fdHhuX2ltcDIgICDj1odp/clv1c_ek-wBQf2FbbWzjI3k8fSCwk-iFuCmHGCT5ekFF_2GqdW2n3YlTh_35IfetuP-wuqwhnBCIrdDP84bjThSey4chofQkLQUecB-ilMEzXrv0AmCZzRLQ54XQz54N94PtcVqhwBItb7l7P4qbt4avZMa9HYuLVclzCqF8z352PKjAUS6tsgSyh5xm3sgkKR0ue6Ar7eVmuJngZ_V-r52wtSAliT1ZdHGI_0BePkSrENjwzlg5zMZzrz5fkBlQ5PR1FZMNFsqJBtZ488urMZ4bsoaWdrD95AvTDn3d7sgT8GygK10ERM2c3gCXaBpKpqO0n9SxOEk6M4QjwFu-3qxhrSsWuNLVILJwCUjguqioBx0gH-qvCVJUHYSZ-ujhtN9NkKMQePi08iybbSkfYt5Ipb9iGFFxRAeJD-CUiBVy5YkXkY2K0ZEn2xNmtkFLg1lGjy2DOgBUtuhdYnrL-7jewAyPkh0vMAdxyB4RtKsZJSwcyFOj3KUDaMFHMcR1giFXXz34KSPDyZv8mb5OwrxQlKxn7foZBOZF7hOUdgtq-PxQtVOEV8mUSk46cyekPcQ9sg6KqRw-tC18lgErl8DcPhpTWI2QNhJUWBwoYPCu253-lmp4warbuMToKjm10WCV2E7oGAwjeLahDCOuYY_f4MWuTiym_IYLEI0ibxhXfZEABHQ0cDB4Zo7ZHA1see1KopzaveyzURLmRWdC14wB90SAgGgM3reoUc7MDRbZVyGb-JPBh7ZHBj9uA24CJfMNHOXCuRPL_TjTPyW1D8iFc6LyJAZXYltecr3etCVTwotwukpZDTGD5MPJs6pkkQEQThNIBLHjJ7dUelOx0V4qJQhyfoD6qbugYT-1wEjS9XNOzHQhIwWvg0hB3AhSl5BtmIC7JqZ417MeoRBeDI2CEGjURbXl8jLOdRJD4RLrHmYYAd-llWccxajRd5ZtSpJUHzHvzGbtkAFm6_WB9qHrb4cq8cmUk2s76JHYh51noIIdU6WLnY4NW1uWqAC0ITeqIndroIleLxMDp2QacWHes7nkqtSUaNEnNizIlv4TcwYb7H3iuR-JJXhZe1Z-O6faiTof6d2LdH4YVpG38ZUPcScZayQpamKt76V2k_BExnWSvmLUeHEZghmaBtUY5cl8WPOpmk-EiFW0K77kyJ4EEB2kTDMDa1rvEKsBrT1kJsEE9qiiK-pAK2zTup0tpnGTdKwITSdXSdmLzv9x6zTkO1rwPl2fG1vHMFP_5inJy8CdHnS7mTJEKPx46zHcIx52Vd3KwvL_sVznh7U2JjCGJ51h07b8XBeESNvImc-76BVFCV4nn_P55_tmBup3CBn9plJ8wmXbSnahwzzVl4ybVC2OtQVwEOSNYEUMfopOZdb1RTQPdFVva7vbiBqUswJYZwAuqJTUQUfzs6UYyI5ds8nQeFIv5xIruCHE0TplhhmzURMdQ99B7pg2d9E1FIVh5LzKS0rYCM4TxjZurdvx-j-s1CY-CRVAegWhmVT5Zxeg-RLSEpVOn2PnOXpxML_n82klC2_Q/https://www.amazon.com/dp/1637984510/?_encoding=UTF8&pd_rd_i=1637984510&pd_rd_i=1637984510&ref_=sbx_be_s_sparkle_ssd_rev&pd_rd_w=Lc3qs&content-id=amzn1.sym.ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_w=Lc3qs&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090
+                    - text: "4.0"
+                    - generic [ref=f30e1038]: 4.0 out of 5 stars
+                    - text: "7"
+                  - link "INR2,854.54" [ref=f30e1040] [cursor=pointer]:
+                    - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JBG15MZvUq50TgZpuK3KvQAAAAGfLKH8swEAAAH2AQBvbm9fdHhuX2JpZDQgICBvbm9fdHhuX2ltcDIgICDj1odp/clv1c_ek-wBQf2FbbWzjI3k8fSCwk-iFuCmHGCT5ekFF_2GqdW2n3YlTh_35IfetuP-wuqwhnBCIrdDP84bjThSey4chofQkLQUecB-ilMEzXrv0AmCZzRLQ54XQz54N94PtcVqhwBItb7l7P4qbt4avZMa9HYuLVclzCqF8z352PKjAUS6tsgSyh5xm3sgkKR0ue6Ar7eVmuJngZ_V-r52wtSAliT1ZdHGI_0BePkSrENjwzlg5zMZzrz5fkBlQ5PR1FZMNFsqJBtZ488urMZ4bsoaWdrD95AvTDn3d7sgT8GygK10ERM2c3gCXaBpKpqO0n9SxOEk6M4QjwFu-3qxhrSsWuNLVILJwCUjguqioBx0gH-qvCVJUHYSZ-ujhtN9NkKMQePi08iybbSkfYt5Ipb9iGFFxRAeJD-CUiBVy5YkXkY2K0ZEn2xNmtkFLg1lGjy2DOgBUtuhdYnrL-7jewAyPkh0vMAdxyB4RtKsZJSwcyFOj3KUDaMFHMcR1giFXXz34KSPDyZv8mb5OwrxQlKxn7foZBOZF7hOUdgtq-PxQtVOEV8mUSk46cyekPcQ9sg6KqRw-tC18lgErl8DcPhpTWI2QNhJUWBwoYPCu253-lmp4warbuMToKjm10WCV2E7oGAwjeLahDCOuYY_f4MWuTiym_IYLEI0ibxhXfZEABHQ0cDB4Zo7ZHA1see1KopzaveyzURLmRWdC14wB90SAgGgM3reoUc7MDRbZVyGb-JPBh7ZHBj9uA24CJfMNHOXCuRPL_TjTPyW1D8iFc6LyJAZXYltecr3etCVTwotwukpZDTGD5MPJs6pkkQEQThNIBLHjJ7dUelOx0V4qJQhyfoD6qbugYT-1wEjS9XNOzHQhIwWvg0hB3AhSl5BtmIC7JqZ417MeoRBeDI2CEGjURbXl8jLOdRJD4RLrHmYYAd-llWccxajRd5ZtSpJUHzHvzGbtkAFm6_WB9qHrb4cq8cmUk2s76JHYh51noIIdU6WLnY4NW1uWqAC0ITeqIndroIleLxMDp2QacWHes7nkqtSUaNEnNizIlv4TcwYb7H3iuR-JJXhZe1Z-O6faiTof6d2LdH4YVpG38ZUPcScZayQpamKt76V2k_BExnWSvmLUeHEZghmaBtUY5cl8WPOpmk-EiFW0K77kyJ4EEB2kTDMDa1rvEKsBrT1kJsEE9qiiK-pAK2zTup0tpnGTdKwITSdXSdmLzv9x6zTkO1rwPl2fG1vHMFP_5inJy8CdHnS7mTJEKPx46zHcIx52Vd3KwvL_sVznh7U2JjCGJ51h07b8XBeESNvImc-76BVFCV4nn_P55_tmBup3CBn9plJ8wmXbSnahwzzVl4ybVC2OtQVwEOSNYEUMfopOZdb1RTQPdFVva7vbiBqUswJYZwAuqJTUQUfzs6UYyI5ds8nQeFIv5xIruCHE0TplhhmzURMdQ99B7pg2d9E1FIVh5LzKS0rYCM4TxjZurdvx-j-s1CY-CRVAegWhmVT5Zxeg-RLSEpVOn2PnOXpxML_n82klC2_Q/https://www.amazon.com/dp/1637984510/?_encoding=UTF8&pd_rd_i=1637984510&pd_rd_i=1637984510&ref_=sbx_be_s_sparkle_ssd_pce&pd_rd_w=Lc3qs&content-id=amzn1.sym.ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_w=Lc3qs&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090
+                    - generic [ref=f30e1041]:
+                      - generic [ref=f30e1042]: INR2,854.54
+                      - generic [ref=f30e1043]:
+                        - text: INR
+                        - generic [ref=f30e1044]: 2,854.
+                        - text: "54"
+          - listitem [ref=f30e1045]:
+            - generic [ref=f30e1050]:
+              - link "Sponsored video, click to navigate to featured page." [ref=f30e1055] [cursor=pointer]:
+                - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JE6FgzuPNa0dYyD41sErk9AAAAGfLKH8tQEAAAH2AQBvbm9fdHhuX2JpZDQgICBvbm9fdHhuX2ltcDIgICAkx21i/clv1c_ek-YBYXWarbaXj1XZ_ss5WMWEL2bFJhkZz-TRcmqzk8dxh5FG2YBTXYkcoQy8poQ4gxT51n-DIZSFbeKXshb_gJBRoiV3PE_b7-lcNPH0EgWk_lDgct6CGXigpk2Jyj7pRVUCFOY4JdeY7TjVGI4etzfAB2cn23hg9j8b2YryYslDfRlFfK-fwuvK5m8vWy05JrQp0hMHA0E39bFX-7s4X6Ljc42fKzyxeJ-fairxjVQURGQ0yT757geVbif-Y-QiyQ-Q_X_DizBdt3ouWYEuPVHQrWvVs_8Q0xcZGWQnnm8x946LOEs3zSJoJJU3bfKltmtCh1CddedY3N_-iJ9WRc6hPfVFWVl4lMZ0AAWvOKxFehoDg994bCRjuaYzjVo0LbRH14h9x7eYbbH1Y5g8Egd7RreFblkB_AnI12xDGB3iX-u82XGxxtIXxOnXDUs7Il2iDSjDAjM22s_YOYyLprS6cT5kg7zSgJ9fgZ_5tNKU5Ul7QQBnOIoyFLviA8XumgMcMSrJu6z3LHT1P_Dp3hoq2hn9Jg1wLrRbhetahn0ZL9eFOpr5r8pjCJB9ZPA_OnDmapgCudD9mOm0Zj1VViDxavid6w8i1gOz6vz0nl3XEboiSM07smw_rjR4XBXx90URc8GPkkhGoxGCnUWKMHo3QTbp__30Ju6dpX6EqS_XeU8Sgjj32uWeUqova-9nQKx-oSeOQEW2KUQU_J9IFPwc-r3_9qAnR5iWWxplDEI_iAo7BP89bu6SY4HTi9uSr1PIOPo-RavCHcXuvlXb24aThOKp1Pshb3py6pYy2xgq4qbanxuCawAGcLEkH-BJlA7oYHKx2SlhqbRz6hqcxXYLt1AvsCfaLPFU2Eats68_PeqwXCwzoB0y43GEpOahxMCQsvMfQ04cfBRBJTEYf9IYGqle0FhGTE7cJukuS3WZsU8PCHY_OPKgtkrqUriz7LXGYd4iZ19CnrugPkjbFgHu9-ctCf9jmM9rtPcewYHh6digOAdOetJcU9pcoK3q2ZgTmpz5R9HIxR-jEMVpnFk02d1UNpz7mcLhejN4PTWYWto-YyPka84x0MoGoEWmaCFt_VNvFecz8NHPncJdh1FRcbX66bFoWbIhY2IYL9_rAI3N6x9JLBrADVV1h_6qSJNYjZI1BiQkAUeJRXkVQtBx1Jg_iHvTGO6dg_REIHh95jqKOZ9tFUIvk_Xcm4Zi_g3gCZL5j9lW9ZlobUeSHoug3XrlSXJiyPL1A0UjHyzOaXqWFLd8Vgw_RRZI87kesgydQ4wvaGVrwuzvvdZbwHM58b4Dvx8ZZ3vwvQUJSn36NRwvhc1U7WGJjsJRcsZ6VpebSVJ52SJ8wgwyNKEIgup5FGsfMjvvTxu_6HLPQxaaTOji2WiGUnMPo_SoUxSAlV3UraTuBFlmDt7a8-MefA6se3cEe98H2oWvA6t6ye55fqMhi85ZVKLAiJmwsCq5kK3FTtr4YoxfbRKuAsDvLwTw-hkUoS2flsXM8bX_fqNcYamN5_e4DsaDxWZjux0bBNV8eBjkFs/https://www.amazon.com/dp/1637753772/?_encoding=UTF8&pd_rd_i=1637753772&pd_rd_i=1637753772&ref_=sbx_be_s_sparkle_ssd_vid&pd_rd_w=Lc3qs&content-id=amzn1.sym.ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_w=Lc3qs&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090
+                - generic "Sponsored video, click to navigate to featured page." [ref=f30e1056]
+              - generic [ref=f30e1063]:
+                - 'link "Civil Service Exam Study Guide: Practice Tests and Prep: [Administrative Assistants, Police, Firefighter, Postal, and More]" [ref=f30e1066] [cursor=pointer]':
+                  - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JE6FgzuPNa0dYyD41sErk9AAAAGfLKH8tQEAAAH2AQBvbm9fdHhuX2JpZDQgICBvbm9fdHhuX2ltcDIgICAkx21i/clv1c_ek-YBYXWarbaXj1XZ_ss5WMWEL2bFJhkZz-TRcmqzk8dxh5FG2YBTXYkcoQy8poQ4gxT51n-DIZSFbeKXshb_gJBRoiV3PE_b7-lcNPH0EgWk_lDgct6CGXigpk2Jyj7pRVUCFOY4JdeY7TjVGI4etzfAB2cn23hg9j8b2YryYslDfRlFfK-fwuvK5m8vWy05JrQp0hMHA0E39bFX-7s4X6Ljc42fKzyxeJ-fairxjVQURGQ0yT757geVbif-Y-QiyQ-Q_X_DizBdt3ouWYEuPVHQrWvVs_8Q0xcZGWQnnm8x946LOEs3zSJoJJU3bfKltmtCh1CddedY3N_-iJ9WRc6hPfVFWVl4lMZ0AAWvOKxFehoDg994bCRjuaYzjVo0LbRH14h9x7eYbbH1Y5g8Egd7RreFblkB_AnI12xDGB3iX-u82XGxxtIXxOnXDUs7Il2iDSjDAjM22s_YOYyLprS6cT5kg7zSgJ9fgZ_5tNKU5Ul7QQBnOIoyFLviA8XumgMcMSrJu6z3LHT1P_Dp3hoq2hn9Jg1wLrRbhetahn0ZL9eFOpr5r8pjCJB9ZPA_OnDmapgCudD9mOm0Zj1VViDxavid6w8i1gOz6vz0nl3XEboiSM07smw_rjR4XBXx90URc8GPkkhGoxGCnUWKMHo3QTbp__30Ju6dpX6EqS_XeU8Sgjj32uWeUqova-9nQKx-oSeOQEW2KUQU_J9IFPwc-r3_9qAnR5iWWxplDEI_iAo7BP89bu6SY4HTi9uSr1PIOPo-RavCHcXuvlXb24aThOKp1Pshb3py6pYy2xgq4qbanxuCawAGcLEkH-BJlA7oYHKx2SlhqbRz6hqcxXYLt1AvsCfaLPFU2Eats68_PeqwXCwzoB0y43GEpOahxMCQsvMfQ04cfBRBJTEYf9IYGqle0FhGTE7cJukuS3WZsU8PCHY_OPKgtkrqUriz7LXGYd4iZ19CnrugPkjbFgHu9-ctCf9jmM9rtPcewYHh6digOAdOetJcU9pcoK3q2ZgTmpz5R9HIxR-jEMVpnFk02d1UNpz7mcLhejN4PTWYWto-YyPka84x0MoGoEWmaCFt_VNvFecz8NHPncJdh1FRcbX66bFoWbIhY2IYL9_rAI3N6x9JLBrADVV1h_6qSJNYjZI1BiQkAUeJRXkVQtBx1Jg_iHvTGO6dg_REIHh95jqKOZ9tFUIvk_Xcm4Zi_g3gCZL5j9lW9ZlobUeSHoug3XrlSXJiyPL1A0UjHyzOaXqWFLd8Vgw_RRZI87kesgydQ4wvaGVrwuzvvdZbwHM58b4Dvx8ZZ3vwvQUJSn36NRwvhc1U7WGJjsJRcsZ6VpebSVJ52SJ8wgwyNKEIgup5FGsfMjvvTxu_6HLPQxaaTOji2WiGUnMPo_SoUxSAlV3UraTuBFlmDt7a8-MefA6se3cEe98H2oWvA6t6ye55fqMhi85ZVKLAiJmwsCq5kK3FTtr4YoxfbRKuAsDvLwTw-hkUoS2flsXM8bX_fqNcYamN5_e4DsaDxWZjux0bBNV8eBjkFs/https://www.amazon.com/dp/1637753772/?_encoding=UTF8&pd_rd_i=1637753772&pd_rd_i=1637753772&ref_=sbx_be_s_sparkle_ssd_img&pd_rd_w=Lc3qs&content-id=amzn1.sym.ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_w=Lc3qs&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090
+                  - 'img "Civil Service Exam Study Guide: Practice Tests and Prep: [Administrative Assistants, Police, Firefighter, Postal, and More]" [ref=f30e1068]'
+                - generic [ref=f30e1070]:
+                  - link [ref=f30e1071] [cursor=pointer]:
+                    - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JE6FgzuPNa0dYyD41sErk9AAAAGfLKH8tQEAAAH2AQBvbm9fdHhuX2JpZDQgICBvbm9fdHhuX2ltcDIgICAkx21i/clv1c_ek-YBYXWarbaXj1XZ_ss5WMWEL2bFJhkZz-TRcmqzk8dxh5FG2YBTXYkcoQy8poQ4gxT51n-DIZSFbeKXshb_gJBRoiV3PE_b7-lcNPH0EgWk_lDgct6CGXigpk2Jyj7pRVUCFOY4JdeY7TjVGI4etzfAB2cn23hg9j8b2YryYslDfRlFfK-fwuvK5m8vWy05JrQp0hMHA0E39bFX-7s4X6Ljc42fKzyxeJ-fairxjVQURGQ0yT757geVbif-Y-QiyQ-Q_X_DizBdt3ouWYEuPVHQrWvVs_8Q0xcZGWQnnm8x946LOEs3zSJoJJU3bfKltmtCh1CddedY3N_-iJ9WRc6hPfVFWVl4lMZ0AAWvOKxFehoDg994bCRjuaYzjVo0LbRH14h9x7eYbbH1Y5g8Egd7RreFblkB_AnI12xDGB3iX-u82XGxxtIXxOnXDUs7Il2iDSjDAjM22s_YOYyLprS6cT5kg7zSgJ9fgZ_5tNKU5Ul7QQBnOIoyFLviA8XumgMcMSrJu6z3LHT1P_Dp3hoq2hn9Jg1wLrRbhetahn0ZL9eFOpr5r8pjCJB9ZPA_OnDmapgCudD9mOm0Zj1VViDxavid6w8i1gOz6vz0nl3XEboiSM07smw_rjR4XBXx90URc8GPkkhGoxGCnUWKMHo3QTbp__30Ju6dpX6EqS_XeU8Sgjj32uWeUqova-9nQKx-oSeOQEW2KUQU_J9IFPwc-r3_9qAnR5iWWxplDEI_iAo7BP89bu6SY4HTi9uSr1PIOPo-RavCHcXuvlXb24aThOKp1Pshb3py6pYy2xgq4qbanxuCawAGcLEkH-BJlA7oYHKx2SlhqbRz6hqcxXYLt1AvsCfaLPFU2Eats68_PeqwXCwzoB0y43GEpOahxMCQsvMfQ04cfBRBJTEYf9IYGqle0FhGTE7cJukuS3WZsU8PCHY_OPKgtkrqUriz7LXGYd4iZ19CnrugPkjbFgHu9-ctCf9jmM9rtPcewYHh6digOAdOetJcU9pcoK3q2ZgTmpz5R9HIxR-jEMVpnFk02d1UNpz7mcLhejN4PTWYWto-YyPka84x0MoGoEWmaCFt_VNvFecz8NHPncJdh1FRcbX66bFoWbIhY2IYL9_rAI3N6x9JLBrADVV1h_6qSJNYjZI1BiQkAUeJRXkVQtBx1Jg_iHvTGO6dg_REIHh95jqKOZ9tFUIvk_Xcm4Zi_g3gCZL5j9lW9ZlobUeSHoug3XrlSXJiyPL1A0UjHyzOaXqWFLd8Vgw_RRZI87kesgydQ4wvaGVrwuzvvdZbwHM58b4Dvx8ZZ3vwvQUJSn36NRwvhc1U7WGJjsJRcsZ6VpebSVJ52SJ8wgwyNKEIgup5FGsfMjvvTxu_6HLPQxaaTOji2WiGUnMPo_SoUxSAlV3UraTuBFlmDt7a8-MefA6se3cEe98H2oWvA6t6ye55fqMhi85ZVKLAiJmwsCq5kK3FTtr4YoxfbRKuAsDvLwTw-hkUoS2flsXM8bX_fqNcYamN5_e4DsaDxWZjux0bBNV8eBjkFs/https://www.amazon.com/dp/1637753772/?_encoding=UTF8&pd_rd_i=1637753772&pd_rd_i=1637753772&ref_=sbx_be_s_sparkle_ssd_bkg&pd_rd_w=Lc3qs&content-id=amzn1.sym.ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_w=Lc3qs&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090
+                  - generic [ref=f30e1072]:
+                    - link [ref=f30e1073] [cursor=pointer]:
+                      - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JE6FgzuPNa0dYyD41sErk9AAAAGfLKH8tQEAAAH2AQBvbm9fdHhuX2JpZDQgICBvbm9fdHhuX2ltcDIgICAkx21i/clv1c_ek-YBYXWarbaXj1XZ_ss5WMWEL2bFJhkZz-TRcmqzk8dxh5FG2YBTXYkcoQy8poQ4gxT51n-DIZSFbeKXshb_gJBRoiV3PE_b7-lcNPH0EgWk_lDgct6CGXigpk2Jyj7pRVUCFOY4JdeY7TjVGI4etzfAB2cn23hg9j8b2YryYslDfRlFfK-fwuvK5m8vWy05JrQp0hMHA0E39bFX-7s4X6Ljc42fKzyxeJ-fairxjVQURGQ0yT757geVbif-Y-QiyQ-Q_X_DizBdt3ouWYEuPVHQrWvVs_8Q0xcZGWQnnm8x946LOEs3zSJoJJU3bfKltmtCh1CddedY3N_-iJ9WRc6hPfVFWVl4lMZ0AAWvOKxFehoDg994bCRjuaYzjVo0LbRH14h9x7eYbbH1Y5g8Egd7RreFblkB_AnI12xDGB3iX-u82XGxxtIXxOnXDUs7Il2iDSjDAjM22s_YOYyLprS6cT5kg7zSgJ9fgZ_5tNKU5Ul7QQBnOIoyFLviA8XumgMcMSrJu6z3LHT1P_Dp3hoq2hn9Jg1wLrRbhetahn0ZL9eFOpr5r8pjCJB9ZPA_OnDmapgCudD9mOm0Zj1VViDxavid6w8i1gOz6vz0nl3XEboiSM07smw_rjR4XBXx90URc8GPkkhGoxGCnUWKMHo3QTbp__30Ju6dpX6EqS_XeU8Sgjj32uWeUqova-9nQKx-oSeOQEW2KUQU_J9IFPwc-r3_9qAnR5iWWxplDEI_iAo7BP89bu6SY4HTi9uSr1PIOPo-RavCHcXuvlXb24aThOKp1Pshb3py6pYy2xgq4qbanxuCawAGcLEkH-BJlA7oYHKx2SlhqbRz6hqcxXYLt1AvsCfaLPFU2Eats68_PeqwXCwzoB0y43GEpOahxMCQsvMfQ04cfBRBJTEYf9IYGqle0FhGTE7cJukuS3WZsU8PCHY_OPKgtkrqUriz7LXGYd4iZ19CnrugPkjbFgHu9-ctCf9jmM9rtPcewYHh6digOAdOetJcU9pcoK3q2ZgTmpz5R9HIxR-jEMVpnFk02d1UNpz7mcLhejN4PTWYWto-YyPka84x0MoGoEWmaCFt_VNvFecz8NHPncJdh1FRcbX66bFoWbIhY2IYL9_rAI3N6x9JLBrADVV1h_6qSJNYjZI1BiQkAUeJRXkVQtBx1Jg_iHvTGO6dg_REIHh95jqKOZ9tFUIvk_Xcm4Zi_g3gCZL5j9lW9ZlobUeSHoug3XrlSXJiyPL1A0UjHyzOaXqWFLd8Vgw_RRZI87kesgydQ4wvaGVrwuzvvdZbwHM58b4Dvx8ZZ3vwvQUJSn36NRwvhc1U7WGJjsJRcsZ6VpebSVJ52SJ8wgwyNKEIgup5FGsfMjvvTxu_6HLPQxaaTOji2WiGUnMPo_SoUxSAlV3UraTuBFlmDt7a8-MefA6se3cEe98H2oWvA6t6ye55fqMhi85ZVKLAiJmwsCq5kK3FTtr4YoxfbRKuAsDvLwTw-hkUoS2flsXM8bX_fqNcYamN5_e4DsaDxWZjux0bBNV8eBjkFs/https://www.amazon.com/dp/1637753772/?_encoding=UTF8&pd_rd_i=1637753772&pd_rd_i=1637753772&ref_=sbx_be_s_sparkle_ssd_bkg&pd_rd_w=Lc3qs&content-id=amzn1.sym.ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_w=Lc3qs&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090
+                    - 'link "Civil Service Exam Study Guide: Practice Tests and Prep: [Administrative Assistants, Police, Firefighter, Postal, and More]" [ref=f30e1074] [cursor=pointer]':
+                      - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JE6FgzuPNa0dYyD41sErk9AAAAGfLKH8tQEAAAH2AQBvbm9fdHhuX2JpZDQgICBvbm9fdHhuX2ltcDIgICAkx21i/clv1c_ek-YBYXWarbaXj1XZ_ss5WMWEL2bFJhkZz-TRcmqzk8dxh5FG2YBTXYkcoQy8poQ4gxT51n-DIZSFbeKXshb_gJBRoiV3PE_b7-lcNPH0EgWk_lDgct6CGXigpk2Jyj7pRVUCFOY4JdeY7TjVGI4etzfAB2cn23hg9j8b2YryYslDfRlFfK-fwuvK5m8vWy05JrQp0hMHA0E39bFX-7s4X6Ljc42fKzyxeJ-fairxjVQURGQ0yT757geVbif-Y-QiyQ-Q_X_DizBdt3ouWYEuPVHQrWvVs_8Q0xcZGWQnnm8x946LOEs3zSJoJJU3bfKltmtCh1CddedY3N_-iJ9WRc6hPfVFWVl4lMZ0AAWvOKxFehoDg994bCRjuaYzjVo0LbRH14h9x7eYbbH1Y5g8Egd7RreFblkB_AnI12xDGB3iX-u82XGxxtIXxOnXDUs7Il2iDSjDAjM22s_YOYyLprS6cT5kg7zSgJ9fgZ_5tNKU5Ul7QQBnOIoyFLviA8XumgMcMSrJu6z3LHT1P_Dp3hoq2hn9Jg1wLrRbhetahn0ZL9eFOpr5r8pjCJB9ZPA_OnDmapgCudD9mOm0Zj1VViDxavid6w8i1gOz6vz0nl3XEboiSM07smw_rjR4XBXx90URc8GPkkhGoxGCnUWKMHo3QTbp__30Ju6dpX6EqS_XeU8Sgjj32uWeUqova-9nQKx-oSeOQEW2KUQU_J9IFPwc-r3_9qAnR5iWWxplDEI_iAo7BP89bu6SY4HTi9uSr1PIOPo-RavCHcXuvlXb24aThOKp1Pshb3py6pYy2xgq4qbanxuCawAGcLEkH-BJlA7oYHKx2SlhqbRz6hqcxXYLt1AvsCfaLPFU2Eats68_PeqwXCwzoB0y43GEpOahxMCQsvMfQ04cfBRBJTEYf9IYGqle0FhGTE7cJukuS3WZsU8PCHY_OPKgtkrqUriz7LXGYd4iZ19CnrugPkjbFgHu9-ctCf9jmM9rtPcewYHh6digOAdOetJcU9pcoK3q2ZgTmpz5R9HIxR-jEMVpnFk02d1UNpz7mcLhejN4PTWYWto-YyPka84x0MoGoEWmaCFt_VNvFecz8NHPncJdh1FRcbX66bFoWbIhY2IYL9_rAI3N6x9JLBrADVV1h_6qSJNYjZI1BiQkAUeJRXkVQtBx1Jg_iHvTGO6dg_REIHh95jqKOZ9tFUIvk_Xcm4Zi_g3gCZL5j9lW9ZlobUeSHoug3XrlSXJiyPL1A0UjHyzOaXqWFLd8Vgw_RRZI87kesgydQ4wvaGVrwuzvvdZbwHM58b4Dvx8ZZ3vwvQUJSn36NRwvhc1U7WGJjsJRcsZ6VpebSVJ52SJ8wgwyNKEIgup5FGsfMjvvTxu_6HLPQxaaTOji2WiGUnMPo_SoUxSAlV3UraTuBFlmDt7a8-MefA6se3cEe98H2oWvA6t6ye55fqMhi85ZVKLAiJmwsCq5kK3FTtr4YoxfbRKuAsDvLwTw-hkUoS2flsXM8bX_fqNcYamN5_e4DsaDxWZjux0bBNV8eBjkFs/https://www.amazon.com/dp/1637753772/?_encoding=UTF8&pd_rd_i=1637753772&pd_rd_i=1637753772&ref_=sbx_be_s_sparkle_ssd_tt&pd_rd_w=Lc3qs&content-id=amzn1.sym.ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_w=Lc3qs&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090
+                  - link "Rated 4.5 out of 5 stars from 22 reviews" [ref=f30e1076] [cursor=pointer]:
+                    - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JE6FgzuPNa0dYyD41sErk9AAAAGfLKH8tQEAAAH2AQBvbm9fdHhuX2JpZDQgICBvbm9fdHhuX2ltcDIgICAkx21i/clv1c_ek-YBYXWarbaXj1XZ_ss5WMWEL2bFJhkZz-TRcmqzk8dxh5FG2YBTXYkcoQy8poQ4gxT51n-DIZSFbeKXshb_gJBRoiV3PE_b7-lcNPH0EgWk_lDgct6CGXigpk2Jyj7pRVUCFOY4JdeY7TjVGI4etzfAB2cn23hg9j8b2YryYslDfRlFfK-fwuvK5m8vWy05JrQp0hMHA0E39bFX-7s4X6Ljc42fKzyxeJ-fairxjVQURGQ0yT757geVbif-Y-QiyQ-Q_X_DizBdt3ouWYEuPVHQrWvVs_8Q0xcZGWQnnm8x946LOEs3zSJoJJU3bfKltmtCh1CddedY3N_-iJ9WRc6hPfVFWVl4lMZ0AAWvOKxFehoDg994bCRjuaYzjVo0LbRH14h9x7eYbbH1Y5g8Egd7RreFblkB_AnI12xDGB3iX-u82XGxxtIXxOnXDUs7Il2iDSjDAjM22s_YOYyLprS6cT5kg7zSgJ9fgZ_5tNKU5Ul7QQBnOIoyFLviA8XumgMcMSrJu6z3LHT1P_Dp3hoq2hn9Jg1wLrRbhetahn0ZL9eFOpr5r8pjCJB9ZPA_OnDmapgCudD9mOm0Zj1VViDxavid6w8i1gOz6vz0nl3XEboiSM07smw_rjR4XBXx90URc8GPkkhGoxGCnUWKMHo3QTbp__30Ju6dpX6EqS_XeU8Sgjj32uWeUqova-9nQKx-oSeOQEW2KUQU_J9IFPwc-r3_9qAnR5iWWxplDEI_iAo7BP89bu6SY4HTi9uSr1PIOPo-RavCHcXuvlXb24aThOKp1Pshb3py6pYy2xgq4qbanxuCawAGcLEkH-BJlA7oYHKx2SlhqbRz6hqcxXYLt1AvsCfaLPFU2Eats68_PeqwXCwzoB0y43GEpOahxMCQsvMfQ04cfBRBJTEYf9IYGqle0FhGTE7cJukuS3WZsU8PCHY_OPKgtkrqUriz7LXGYd4iZ19CnrugPkjbFgHu9-ctCf9jmM9rtPcewYHh6digOAdOetJcU9pcoK3q2ZgTmpz5R9HIxR-jEMVpnFk02d1UNpz7mcLhejN4PTWYWto-YyPka84x0MoGoEWmaCFt_VNvFecz8NHPncJdh1FRcbX66bFoWbIhY2IYL9_rAI3N6x9JLBrADVV1h_6qSJNYjZI1BiQkAUeJRXkVQtBx1Jg_iHvTGO6dg_REIHh95jqKOZ9tFUIvk_Xcm4Zi_g3gCZL5j9lW9ZlobUeSHoug3XrlSXJiyPL1A0UjHyzOaXqWFLd8Vgw_RRZI87kesgydQ4wvaGVrwuzvvdZbwHM58b4Dvx8ZZ3vwvQUJSn36NRwvhc1U7WGJjsJRcsZ6VpebSVJ52SJ8wgwyNKEIgup5FGsfMjvvTxu_6HLPQxaaTOji2WiGUnMPo_SoUxSAlV3UraTuBFlmDt7a8-MefA6se3cEe98H2oWvA6t6ye55fqMhi85ZVKLAiJmwsCq5kK3FTtr4YoxfbRKuAsDvLwTw-hkUoS2flsXM8bX_fqNcYamN5_e4DsaDxWZjux0bBNV8eBjkFs/https://www.amazon.com/dp/1637753772/?_encoding=UTF8&pd_rd_i=1637753772&pd_rd_i=1637753772&ref_=sbx_be_s_sparkle_ssd_rev&pd_rd_w=Lc3qs&content-id=amzn1.sym.ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_w=Lc3qs&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090
+                    - text: "4.5"
+                    - generic [ref=f30e1078]: 4.5 out of 5 stars
+                    - text: "22"
+                  - link "INR1,902.71" [ref=f30e1080] [cursor=pointer]:
+                    - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JE6FgzuPNa0dYyD41sErk9AAAAGfLKH8tQEAAAH2AQBvbm9fdHhuX2JpZDQgICBvbm9fdHhuX2ltcDIgICAkx21i/clv1c_ek-YBYXWarbaXj1XZ_ss5WMWEL2bFJhkZz-TRcmqzk8dxh5FG2YBTXYkcoQy8poQ4gxT51n-DIZSFbeKXshb_gJBRoiV3PE_b7-lcNPH0EgWk_lDgct6CGXigpk2Jyj7pRVUCFOY4JdeY7TjVGI4etzfAB2cn23hg9j8b2YryYslDfRlFfK-fwuvK5m8vWy05JrQp0hMHA0E39bFX-7s4X6Ljc42fKzyxeJ-fairxjVQURGQ0yT757geVbif-Y-QiyQ-Q_X_DizBdt3ouWYEuPVHQrWvVs_8Q0xcZGWQnnm8x946LOEs3zSJoJJU3bfKltmtCh1CddedY3N_-iJ9WRc6hPfVFWVl4lMZ0AAWvOKxFehoDg994bCRjuaYzjVo0LbRH14h9x7eYbbH1Y5g8Egd7RreFblkB_AnI12xDGB3iX-u82XGxxtIXxOnXDUs7Il2iDSjDAjM22s_YOYyLprS6cT5kg7zSgJ9fgZ_5tNKU5Ul7QQBnOIoyFLviA8XumgMcMSrJu6z3LHT1P_Dp3hoq2hn9Jg1wLrRbhetahn0ZL9eFOpr5r8pjCJB9ZPA_OnDmapgCudD9mOm0Zj1VViDxavid6w8i1gOz6vz0nl3XEboiSM07smw_rjR4XBXx90URc8GPkkhGoxGCnUWKMHo3QTbp__30Ju6dpX6EqS_XeU8Sgjj32uWeUqova-9nQKx-oSeOQEW2KUQU_J9IFPwc-r3_9qAnR5iWWxplDEI_iAo7BP89bu6SY4HTi9uSr1PIOPo-RavCHcXuvlXb24aThOKp1Pshb3py6pYy2xgq4qbanxuCawAGcLEkH-BJlA7oYHKx2SlhqbRz6hqcxXYLt1AvsCfaLPFU2Eats68_PeqwXCwzoB0y43GEpOahxMCQsvMfQ04cfBRBJTEYf9IYGqle0FhGTE7cJukuS3WZsU8PCHY_OPKgtkrqUriz7LXGYd4iZ19CnrugPkjbFgHu9-ctCf9jmM9rtPcewYHh6digOAdOetJcU9pcoK3q2ZgTmpz5R9HIxR-jEMVpnFk02d1UNpz7mcLhejN4PTWYWto-YyPka84x0MoGoEWmaCFt_VNvFecz8NHPncJdh1FRcbX66bFoWbIhY2IYL9_rAI3N6x9JLBrADVV1h_6qSJNYjZI1BiQkAUeJRXkVQtBx1Jg_iHvTGO6dg_REIHh95jqKOZ9tFUIvk_Xcm4Zi_g3gCZL5j9lW9ZlobUeSHoug3XrlSXJiyPL1A0UjHyzOaXqWFLd8Vgw_RRZI87kesgydQ4wvaGVrwuzvvdZbwHM58b4Dvx8ZZ3vwvQUJSn36NRwvhc1U7WGJjsJRcsZ6VpebSVJ52SJ8wgwyNKEIgup5FGsfMjvvTxu_6HLPQxaaTOji2WiGUnMPo_SoUxSAlV3UraTuBFlmDt7a8-MefA6se3cEe98H2oWvA6t6ye55fqMhi85ZVKLAiJmwsCq5kK3FTtr4YoxfbRKuAsDvLwTw-hkUoS2flsXM8bX_fqNcYamN5_e4DsaDxWZjux0bBNV8eBjkFs/https://www.amazon.com/dp/1637753772/?_encoding=UTF8&pd_rd_i=1637753772&pd_rd_i=1637753772&ref_=sbx_be_s_sparkle_ssd_pce&pd_rd_w=Lc3qs&content-id=amzn1.sym.ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_w=Lc3qs&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090
+                    - generic [ref=f30e1081]:
+                      - generic [ref=f30e1082]: INR1,902.71
+                      - generic [ref=f30e1083]:
+                        - text: INR
+                        - generic [ref=f30e1084]: 1,902.
+                        - text: "71"
+          - listitem [ref=f30e1085]:
+            - generic [ref=f30e1090]:
+              - link "Sponsored video, click to navigate to featured page." [ref=f30e1095] [cursor=pointer]:
+                - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JEkQfNokjuOaWPmNZx5x_OIAAAGfLKH8tgEAAAH2AQBvbm9fdHhuX2JpZDQgICBvbm9fdHhuX2ltcDIgICDNr8yU/clv1c_ek-IBQfWbcbaXQ1XZ_ss5WMWEL2bFJiU8nNQ60nLFectjDffY1z3mR2BkynhNNlNLsaAETbKu27FIZtsQPY0KrQ5nZcd9La4uuXG6VDGxM6xDSPQhDbxrW7yxJ1cM1ZMXxQdLNJx24R9XHCleNyue9PZrM0cJ0QqM8Z9zRvCHCZbzuHtWYTL_9-HU2Jr-L759HUrZAjOE5rO3KyVEWzpwGLTVVW-bG19miKsIotjiZZkAUoxKpOSVbCvekil9uzcRay8niYSa_jGzOcEsgHEQRH2xLeD1eyO2pY4d_nxdBMCLZq6riO6zaxYi7feFkfgjnUbzoPBnYAHwsUE4aRsVP6pYAeZTifW7Bc3Fqp1VfgHX3ZP1_VB4Llm6dQvp4tbZqTDoVibQKUogzv_9qEDUIhcQEUjSwhsZwt8bDBEGItevH4gP8o6cjsxcdMRlXkUPe6XOG-WQnT5o_axDOEozF6pIDLFVX60oirPeFL0wqTFfpzLeGYog-WSpOuq81ujq10Z6gd4Xugsx3Cs0BiKY2KS8q4rMieYckQLYVUaXvGSMw0DnyxxT9mrt-i7xiW7WMgziDSOYtGTngQU9Wnm8kYNBaM2ylkWSBvxhdd1SAzizOyi_6wBwLbuXaHd-8jIBwfk-PmboB-K_MQYR1p5kDFc8tpTXjelW1-hnF0mCXO5yn5zCerDdJI2I7v2tbXjGY1TbUFUqZJ5FswC52E8sGnY4_2jCMzKMJg-x25YUMOCz9KO14yiWMen0TTSGJ4PLOJBkDtFX8cCo5PnLDwT9UGalAznwWO57289ihR_FPrnRYaLF92GF2qpcTEMTgCTCpIuE7JbR65Pcgk_Kcj8PsJdPYGYpvI8Mf_YDRjn672jxkUuYC2-TueCavZUI08-2pfNPvxzskXZ-m2AobGsuFE9vU-z6_E-ym30B-ax1Mvk9Q7UaAxfxJp0UfKC5RXmc51p6OfnfKop4Ns6QPZ6I2C6yqw5FzotbT5z9m2cKt8s6xxfVhRSRx5QaSDjd6eGeWxM21BIi1BIaVmsLvKYiWODqocreplHKrJHK7o0nD0-WL0sKRUKds9ryVKVybahlWCGGsPgtupIPHtQPdb5aBAApsCVbL1U2VB7ctIPcvwn1LuNX8oRu1WB_EsB_1ppiF3DvPfmdx1Q6QFgZaPR8I7q8lvJ5IFs3yYQ5Nl3egRDi_PZMnGWAhq3tfy5z3I2l041KgS8ubl4MP3YyqixNf0hEP_UBHsK53fc0Fik1-0Az2C3CttRweyOTQ3cgdDFW3xG9mKOAR7n9UfwNF7SVDIYrVy8qwO0H1BjCcRfwlLJeCnbkrcR5uFxOK9Kf3jYm8sKZ00yVhZe9Z3f9gtR623OjH6PIgFRdIyYyCsE7C9sRck-Q7cVFaoW3Vv9fUNYhTMs-J4r7uY5S19djOc8otC4vha1aC8emn0KfOmyQzn1QjbOPj8TxRIwkxL39nr6CYAvfjOI_1x0ow1yAPfENsCoJ92Vx2KgSM4qduL7MRVfLagQyFV-hxep6q6ZEkEAbQFnLgnRA8Q0dcBgH-2u68Tqp9Oxqcjm/https://www.amazon.com/dp/B0CXN2C681/?_encoding=UTF8&pd_rd_i=B0CXN2C681&pd_rd_i=B0CXN2C681&ref_=sbx_be_s_sparkle_ssd_vid&pd_rd_w=Lc3qs&content-id=amzn1.sym.ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_w=Lc3qs&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090
+                - generic "Sponsored video, click to navigate to featured page." [ref=f30e1096]
+              - generic [ref=f30e1103]:
+                - 'link "Master Electrician Exam Prep: The Clearest Study Guide, with 14+2 Complete and Up-to-Date Practice Tests, to Help You Easily Pass the Exam" [ref=f30e1106] [cursor=pointer]':
+                  - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JEkQfNokjuOaWPmNZx5x_OIAAAGfLKH8tgEAAAH2AQBvbm9fdHhuX2JpZDQgICBvbm9fdHhuX2ltcDIgICDNr8yU/clv1c_ek-IBQfWbcbaXQ1XZ_ss5WMWEL2bFJiU8nNQ60nLFectjDffY1z3mR2BkynhNNlNLsaAETbKu27FIZtsQPY0KrQ5nZcd9La4uuXG6VDGxM6xDSPQhDbxrW7yxJ1cM1ZMXxQdLNJx24R9XHCleNyue9PZrM0cJ0QqM8Z9zRvCHCZbzuHtWYTL_9-HU2Jr-L759HUrZAjOE5rO3KyVEWzpwGLTVVW-bG19miKsIotjiZZkAUoxKpOSVbCvekil9uzcRay8niYSa_jGzOcEsgHEQRH2xLeD1eyO2pY4d_nxdBMCLZq6riO6zaxYi7feFkfgjnUbzoPBnYAHwsUE4aRsVP6pYAeZTifW7Bc3Fqp1VfgHX3ZP1_VB4Llm6dQvp4tbZqTDoVibQKUogzv_9qEDUIhcQEUjSwhsZwt8bDBEGItevH4gP8o6cjsxcdMRlXkUPe6XOG-WQnT5o_axDOEozF6pIDLFVX60oirPeFL0wqTFfpzLeGYog-WSpOuq81ujq10Z6gd4Xugsx3Cs0BiKY2KS8q4rMieYckQLYVUaXvGSMw0DnyxxT9mrt-i7xiW7WMgziDSOYtGTngQU9Wnm8kYNBaM2ylkWSBvxhdd1SAzizOyi_6wBwLbuXaHd-8jIBwfk-PmboB-K_MQYR1p5kDFc8tpTXjelW1-hnF0mCXO5yn5zCerDdJI2I7v2tbXjGY1TbUFUqZJ5FswC52E8sGnY4_2jCMzKMJg-x25YUMOCz9KO14yiWMen0TTSGJ4PLOJBkDtFX8cCo5PnLDwT9UGalAznwWO57289ihR_FPrnRYaLF92GF2qpcTEMTgCTCpIuE7JbR65Pcgk_Kcj8PsJdPYGYpvI8Mf_YDRjn672jxkUuYC2-TueCavZUI08-2pfNPvxzskXZ-m2AobGsuFE9vU-z6_E-ym30B-ax1Mvk9Q7UaAxfxJp0UfKC5RXmc51p6OfnfKop4Ns6QPZ6I2C6yqw5FzotbT5z9m2cKt8s6xxfVhRSRx5QaSDjd6eGeWxM21BIi1BIaVmsLvKYiWODqocreplHKrJHK7o0nD0-WL0sKRUKds9ryVKVybahlWCGGsPgtupIPHtQPdb5aBAApsCVbL1U2VB7ctIPcvwn1LuNX8oRu1WB_EsB_1ppiF3DvPfmdx1Q6QFgZaPR8I7q8lvJ5IFs3yYQ5Nl3egRDi_PZMnGWAhq3tfy5z3I2l041KgS8ubl4MP3YyqixNf0hEP_UBHsK53fc0Fik1-0Az2C3CttRweyOTQ3cgdDFW3xG9mKOAR7n9UfwNF7SVDIYrVy8qwO0H1BjCcRfwlLJeCnbkrcR5uFxOK9Kf3jYm8sKZ00yVhZe9Z3f9gtR623OjH6PIgFRdIyYyCsE7C9sRck-Q7cVFaoW3Vv9fUNYhTMs-J4r7uY5S19djOc8otC4vha1aC8emn0KfOmyQzn1QjbOPj8TxRIwkxL39nr6CYAvfjOI_1x0ow1yAPfENsCoJ92Vx2KgSM4qduL7MRVfLagQyFV-hxep6q6ZEkEAbQFnLgnRA8Q0dcBgH-2u68Tqp9Oxqcjm/https://www.amazon.com/dp/B0CXN2C681/?_encoding=UTF8&pd_rd_i=B0CXN2C681&pd_rd_i=B0CXN2C681&ref_=sbx_be_s_sparkle_ssd_img&pd_rd_w=Lc3qs&content-id=amzn1.sym.ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_w=Lc3qs&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090
+                  - 'img "Master Electrician Exam Prep: The Clearest Study Guide, with 14+2 Complete and Up-to-Date Practice Tests, to Help You Easily Pass the Exam" [ref=f30e1108]'
+                - generic [ref=f30e1110]:
+                  - link [ref=f30e1111] [cursor=pointer]:
+                    - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JEkQfNokjuOaWPmNZx5x_OIAAAGfLKH8tgEAAAH2AQBvbm9fdHhuX2JpZDQgICBvbm9fdHhuX2ltcDIgICDNr8yU/clv1c_ek-IBQfWbcbaXQ1XZ_ss5WMWEL2bFJiU8nNQ60nLFectjDffY1z3mR2BkynhNNlNLsaAETbKu27FIZtsQPY0KrQ5nZcd9La4uuXG6VDGxM6xDSPQhDbxrW7yxJ1cM1ZMXxQdLNJx24R9XHCleNyue9PZrM0cJ0QqM8Z9zRvCHCZbzuHtWYTL_9-HU2Jr-L759HUrZAjOE5rO3KyVEWzpwGLTVVW-bG19miKsIotjiZZkAUoxKpOSVbCvekil9uzcRay8niYSa_jGzOcEsgHEQRH2xLeD1eyO2pY4d_nxdBMCLZq6riO6zaxYi7feFkfgjnUbzoPBnYAHwsUE4aRsVP6pYAeZTifW7Bc3Fqp1VfgHX3ZP1_VB4Llm6dQvp4tbZqTDoVibQKUogzv_9qEDUIhcQEUjSwhsZwt8bDBEGItevH4gP8o6cjsxcdMRlXkUPe6XOG-WQnT5o_axDOEozF6pIDLFVX60oirPeFL0wqTFfpzLeGYog-WSpOuq81ujq10Z6gd4Xugsx3Cs0BiKY2KS8q4rMieYckQLYVUaXvGSMw0DnyxxT9mrt-i7xiW7WMgziDSOYtGTngQU9Wnm8kYNBaM2ylkWSBvxhdd1SAzizOyi_6wBwLbuXaHd-8jIBwfk-PmboB-K_MQYR1p5kDFc8tpTXjelW1-hnF0mCXO5yn5zCerDdJI2I7v2tbXjGY1TbUFUqZJ5FswC52E8sGnY4_2jCMzKMJg-x25YUMOCz9KO14yiWMen0TTSGJ4PLOJBkDtFX8cCo5PnLDwT9UGalAznwWO57289ihR_FPrnRYaLF92GF2qpcTEMTgCTCpIuE7JbR65Pcgk_Kcj8PsJdPYGYpvI8Mf_YDRjn672jxkUuYC2-TueCavZUI08-2pfNPvxzskXZ-m2AobGsuFE9vU-z6_E-ym30B-ax1Mvk9Q7UaAxfxJp0UfKC5RXmc51p6OfnfKop4Ns6QPZ6I2C6yqw5FzotbT5z9m2cKt8s6xxfVhRSRx5QaSDjd6eGeWxM21BIi1BIaVmsLvKYiWODqocreplHKrJHK7o0nD0-WL0sKRUKds9ryVKVybahlWCGGsPgtupIPHtQPdb5aBAApsCVbL1U2VB7ctIPcvwn1LuNX8oRu1WB_EsB_1ppiF3DvPfmdx1Q6QFgZaPR8I7q8lvJ5IFs3yYQ5Nl3egRDi_PZMnGWAhq3tfy5z3I2l041KgS8ubl4MP3YyqixNf0hEP_UBHsK53fc0Fik1-0Az2C3CttRweyOTQ3cgdDFW3xG9mKOAR7n9UfwNF7SVDIYrVy8qwO0H1BjCcRfwlLJeCnbkrcR5uFxOK9Kf3jYm8sKZ00yVhZe9Z3f9gtR623OjH6PIgFRdIyYyCsE7C9sRck-Q7cVFaoW3Vv9fUNYhTMs-J4r7uY5S19djOc8otC4vha1aC8emn0KfOmyQzn1QjbOPj8TxRIwkxL39nr6CYAvfjOI_1x0ow1yAPfENsCoJ92Vx2KgSM4qduL7MRVfLagQyFV-hxep6q6ZEkEAbQFnLgnRA8Q0dcBgH-2u68Tqp9Oxqcjm/https://www.amazon.com/dp/B0CXN2C681/?_encoding=UTF8&pd_rd_i=B0CXN2C681&pd_rd_i=B0CXN2C681&ref_=sbx_be_s_sparkle_ssd_bkg&pd_rd_w=Lc3qs&content-id=amzn1.sym.ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_w=Lc3qs&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090
+                  - generic [ref=f30e1112]:
+                    - link [ref=f30e1113] [cursor=pointer]:
+                      - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JEkQfNokjuOaWPmNZx5x_OIAAAGfLKH8tgEAAAH2AQBvbm9fdHhuX2JpZDQgICBvbm9fdHhuX2ltcDIgICDNr8yU/clv1c_ek-IBQfWbcbaXQ1XZ_ss5WMWEL2bFJiU8nNQ60nLFectjDffY1z3mR2BkynhNNlNLsaAETbKu27FIZtsQPY0KrQ5nZcd9La4uuXG6VDGxM6xDSPQhDbxrW7yxJ1cM1ZMXxQdLNJx24R9XHCleNyue9PZrM0cJ0QqM8Z9zRvCHCZbzuHtWYTL_9-HU2Jr-L759HUrZAjOE5rO3KyVEWzpwGLTVVW-bG19miKsIotjiZZkAUoxKpOSVbCvekil9uzcRay8niYSa_jGzOcEsgHEQRH2xLeD1eyO2pY4d_nxdBMCLZq6riO6zaxYi7feFkfgjnUbzoPBnYAHwsUE4aRsVP6pYAeZTifW7Bc3Fqp1VfgHX3ZP1_VB4Llm6dQvp4tbZqTDoVibQKUogzv_9qEDUIhcQEUjSwhsZwt8bDBEGItevH4gP8o6cjsxcdMRlXkUPe6XOG-WQnT5o_axDOEozF6pIDLFVX60oirPeFL0wqTFfpzLeGYog-WSpOuq81ujq10Z6gd4Xugsx3Cs0BiKY2KS8q4rMieYckQLYVUaXvGSMw0DnyxxT9mrt-i7xiW7WMgziDSOYtGTngQU9Wnm8kYNBaM2ylkWSBvxhdd1SAzizOyi_6wBwLbuXaHd-8jIBwfk-PmboB-K_MQYR1p5kDFc8tpTXjelW1-hnF0mCXO5yn5zCerDdJI2I7v2tbXjGY1TbUFUqZJ5FswC52E8sGnY4_2jCMzKMJg-x25YUMOCz9KO14yiWMen0TTSGJ4PLOJBkDtFX8cCo5PnLDwT9UGalAznwWO57289ihR_FPrnRYaLF92GF2qpcTEMTgCTCpIuE7JbR65Pcgk_Kcj8PsJdPYGYpvI8Mf_YDRjn672jxkUuYC2-TueCavZUI08-2pfNPvxzskXZ-m2AobGsuFE9vU-z6_E-ym30B-ax1Mvk9Q7UaAxfxJp0UfKC5RXmc51p6OfnfKop4Ns6QPZ6I2C6yqw5FzotbT5z9m2cKt8s6xxfVhRSRx5QaSDjd6eGeWxM21BIi1BIaVmsLvKYiWODqocreplHKrJHK7o0nD0-WL0sKRUKds9ryVKVybahlWCGGsPgtupIPHtQPdb5aBAApsCVbL1U2VB7ctIPcvwn1LuNX8oRu1WB_EsB_1ppiF3DvPfmdx1Q6QFgZaPR8I7q8lvJ5IFs3yYQ5Nl3egRDi_PZMnGWAhq3tfy5z3I2l041KgS8ubl4MP3YyqixNf0hEP_UBHsK53fc0Fik1-0Az2C3CttRweyOTQ3cgdDFW3xG9mKOAR7n9UfwNF7SVDIYrVy8qwO0H1BjCcRfwlLJeCnbkrcR5uFxOK9Kf3jYm8sKZ00yVhZe9Z3f9gtR623OjH6PIgFRdIyYyCsE7C9sRck-Q7cVFaoW3Vv9fUNYhTMs-J4r7uY5S19djOc8otC4vha1aC8emn0KfOmyQzn1QjbOPj8TxRIwkxL39nr6CYAvfjOI_1x0ow1yAPfENsCoJ92Vx2KgSM4qduL7MRVfLagQyFV-hxep6q6ZEkEAbQFnLgnRA8Q0dcBgH-2u68Tqp9Oxqcjm/https://www.amazon.com/dp/B0CXN2C681/?_encoding=UTF8&pd_rd_i=B0CXN2C681&pd_rd_i=B0CXN2C681&ref_=sbx_be_s_sparkle_ssd_bkg&pd_rd_w=Lc3qs&content-id=amzn1.sym.ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_w=Lc3qs&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090
+                    - 'link "Master Electrician Exam Prep: The Clearest Study Guide, with 14+2 Complete and Up-to-Date Practice Tests, to Help You Easily Pass the Exam" [ref=f30e1114] [cursor=pointer]':
+                      - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JEkQfNokjuOaWPmNZx5x_OIAAAGfLKH8tgEAAAH2AQBvbm9fdHhuX2JpZDQgICBvbm9fdHhuX2ltcDIgICDNr8yU/clv1c_ek-IBQfWbcbaXQ1XZ_ss5WMWEL2bFJiU8nNQ60nLFectjDffY1z3mR2BkynhNNlNLsaAETbKu27FIZtsQPY0KrQ5nZcd9La4uuXG6VDGxM6xDSPQhDbxrW7yxJ1cM1ZMXxQdLNJx24R9XHCleNyue9PZrM0cJ0QqM8Z9zRvCHCZbzuHtWYTL_9-HU2Jr-L759HUrZAjOE5rO3KyVEWzpwGLTVVW-bG19miKsIotjiZZkAUoxKpOSVbCvekil9uzcRay8niYSa_jGzOcEsgHEQRH2xLeD1eyO2pY4d_nxdBMCLZq6riO6zaxYi7feFkfgjnUbzoPBnYAHwsUE4aRsVP6pYAeZTifW7Bc3Fqp1VfgHX3ZP1_VB4Llm6dQvp4tbZqTDoVibQKUogzv_9qEDUIhcQEUjSwhsZwt8bDBEGItevH4gP8o6cjsxcdMRlXkUPe6XOG-WQnT5o_axDOEozF6pIDLFVX60oirPeFL0wqTFfpzLeGYog-WSpOuq81ujq10Z6gd4Xugsx3Cs0BiKY2KS8q4rMieYckQLYVUaXvGSMw0DnyxxT9mrt-i7xiW7WMgziDSOYtGTngQU9Wnm8kYNBaM2ylkWSBvxhdd1SAzizOyi_6wBwLbuXaHd-8jIBwfk-PmboB-K_MQYR1p5kDFc8tpTXjelW1-hnF0mCXO5yn5zCerDdJI2I7v2tbXjGY1TbUFUqZJ5FswC52E8sGnY4_2jCMzKMJg-x25YUMOCz9KO14yiWMen0TTSGJ4PLOJBkDtFX8cCo5PnLDwT9UGalAznwWO57289ihR_FPrnRYaLF92GF2qpcTEMTgCTCpIuE7JbR65Pcgk_Kcj8PsJdPYGYpvI8Mf_YDRjn672jxkUuYC2-TueCavZUI08-2pfNPvxzskXZ-m2AobGsuFE9vU-z6_E-ym30B-ax1Mvk9Q7UaAxfxJp0UfKC5RXmc51p6OfnfKop4Ns6QPZ6I2C6yqw5FzotbT5z9m2cKt8s6xxfVhRSRx5QaSDjd6eGeWxM21BIi1BIaVmsLvKYiWODqocreplHKrJHK7o0nD0-WL0sKRUKds9ryVKVybahlWCGGsPgtupIPHtQPdb5aBAApsCVbL1U2VB7ctIPcvwn1LuNX8oRu1WB_EsB_1ppiF3DvPfmdx1Q6QFgZaPR8I7q8lvJ5IFs3yYQ5Nl3egRDi_PZMnGWAhq3tfy5z3I2l041KgS8ubl4MP3YyqixNf0hEP_UBHsK53fc0Fik1-0Az2C3CttRweyOTQ3cgdDFW3xG9mKOAR7n9UfwNF7SVDIYrVy8qwO0H1BjCcRfwlLJeCnbkrcR5uFxOK9Kf3jYm8sKZ00yVhZe9Z3f9gtR623OjH6PIgFRdIyYyCsE7C9sRck-Q7cVFaoW3Vv9fUNYhTMs-J4r7uY5S19djOc8otC4vha1aC8emn0KfOmyQzn1QjbOPj8TxRIwkxL39nr6CYAvfjOI_1x0ow1yAPfENsCoJ92Vx2KgSM4qduL7MRVfLagQyFV-hxep6q6ZEkEAbQFnLgnRA8Q0dcBgH-2u68Tqp9Oxqcjm/https://www.amazon.com/dp/B0CXN2C681/?_encoding=UTF8&pd_rd_i=B0CXN2C681&pd_rd_i=B0CXN2C681&ref_=sbx_be_s_sparkle_ssd_tt&pd_rd_w=Lc3qs&content-id=amzn1.sym.ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_w=Lc3qs&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090
+                  - link "Rated 3.9 out of 5 stars from 149 reviews" [ref=f30e1116] [cursor=pointer]:
+                    - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JEkQfNokjuOaWPmNZx5x_OIAAAGfLKH8tgEAAAH2AQBvbm9fdHhuX2JpZDQgICBvbm9fdHhuX2ltcDIgICDNr8yU/clv1c_ek-IBQfWbcbaXQ1XZ_ss5WMWEL2bFJiU8nNQ60nLFectjDffY1z3mR2BkynhNNlNLsaAETbKu27FIZtsQPY0KrQ5nZcd9La4uuXG6VDGxM6xDSPQhDbxrW7yxJ1cM1ZMXxQdLNJx24R9XHCleNyue9PZrM0cJ0QqM8Z9zRvCHCZbzuHtWYTL_9-HU2Jr-L759HUrZAjOE5rO3KyVEWzpwGLTVVW-bG19miKsIotjiZZkAUoxKpOSVbCvekil9uzcRay8niYSa_jGzOcEsgHEQRH2xLeD1eyO2pY4d_nxdBMCLZq6riO6zaxYi7feFkfgjnUbzoPBnYAHwsUE4aRsVP6pYAeZTifW7Bc3Fqp1VfgHX3ZP1_VB4Llm6dQvp4tbZqTDoVibQKUogzv_9qEDUIhcQEUjSwhsZwt8bDBEGItevH4gP8o6cjsxcdMRlXkUPe6XOG-WQnT5o_axDOEozF6pIDLFVX60oirPeFL0wqTFfpzLeGYog-WSpOuq81ujq10Z6gd4Xugsx3Cs0BiKY2KS8q4rMieYckQLYVUaXvGSMw0DnyxxT9mrt-i7xiW7WMgziDSOYtGTngQU9Wnm8kYNBaM2ylkWSBvxhdd1SAzizOyi_6wBwLbuXaHd-8jIBwfk-PmboB-K_MQYR1p5kDFc8tpTXjelW1-hnF0mCXO5yn5zCerDdJI2I7v2tbXjGY1TbUFUqZJ5FswC52E8sGnY4_2jCMzKMJg-x25YUMOCz9KO14yiWMen0TTSGJ4PLOJBkDtFX8cCo5PnLDwT9UGalAznwWO57289ihR_FPrnRYaLF92GF2qpcTEMTgCTCpIuE7JbR65Pcgk_Kcj8PsJdPYGYpvI8Mf_YDRjn672jxkUuYC2-TueCavZUI08-2pfNPvxzskXZ-m2AobGsuFE9vU-z6_E-ym30B-ax1Mvk9Q7UaAxfxJp0UfKC5RXmc51p6OfnfKop4Ns6QPZ6I2C6yqw5FzotbT5z9m2cKt8s6xxfVhRSRx5QaSDjd6eGeWxM21BIi1BIaVmsLvKYiWODqocreplHKrJHK7o0nD0-WL0sKRUKds9ryVKVybahlWCGGsPgtupIPHtQPdb5aBAApsCVbL1U2VB7ctIPcvwn1LuNX8oRu1WB_EsB_1ppiF3DvPfmdx1Q6QFgZaPR8I7q8lvJ5IFs3yYQ5Nl3egRDi_PZMnGWAhq3tfy5z3I2l041KgS8ubl4MP3YyqixNf0hEP_UBHsK53fc0Fik1-0Az2C3CttRweyOTQ3cgdDFW3xG9mKOAR7n9UfwNF7SVDIYrVy8qwO0H1BjCcRfwlLJeCnbkrcR5uFxOK9Kf3jYm8sKZ00yVhZe9Z3f9gtR623OjH6PIgFRdIyYyCsE7C9sRck-Q7cVFaoW3Vv9fUNYhTMs-J4r7uY5S19djOc8otC4vha1aC8emn0KfOmyQzn1QjbOPj8TxRIwkxL39nr6CYAvfjOI_1x0ow1yAPfENsCoJ92Vx2KgSM4qduL7MRVfLagQyFV-hxep6q6ZEkEAbQFnLgnRA8Q0dcBgH-2u68Tqp9Oxqcjm/https://www.amazon.com/dp/B0CXN2C681/?_encoding=UTF8&pd_rd_i=B0CXN2C681&pd_rd_i=B0CXN2C681&ref_=sbx_be_s_sparkle_ssd_rev&pd_rd_w=Lc3qs&content-id=amzn1.sym.ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_w=Lc3qs&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090
+                    - text: "3.9"
+                    - generic [ref=f30e1118]: 3.9 out of 5 stars
+                    - text: "149"
+                  - link "INR3,769.25" [ref=f30e1120] [cursor=pointer]:
+                    - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JEkQfNokjuOaWPmNZx5x_OIAAAGfLKH8tgEAAAH2AQBvbm9fdHhuX2JpZDQgICBvbm9fdHhuX2ltcDIgICDNr8yU/clv1c_ek-IBQfWbcbaXQ1XZ_ss5WMWEL2bFJiU8nNQ60nLFectjDffY1z3mR2BkynhNNlNLsaAETbKu27FIZtsQPY0KrQ5nZcd9La4uuXG6VDGxM6xDSPQhDbxrW7yxJ1cM1ZMXxQdLNJx24R9XHCleNyue9PZrM0cJ0QqM8Z9zRvCHCZbzuHtWYTL_9-HU2Jr-L759HUrZAjOE5rO3KyVEWzpwGLTVVW-bG19miKsIotjiZZkAUoxKpOSVbCvekil9uzcRay8niYSa_jGzOcEsgHEQRH2xLeD1eyO2pY4d_nxdBMCLZq6riO6zaxYi7feFkfgjnUbzoPBnYAHwsUE4aRsVP6pYAeZTifW7Bc3Fqp1VfgHX3ZP1_VB4Llm6dQvp4tbZqTDoVibQKUogzv_9qEDUIhcQEUjSwhsZwt8bDBEGItevH4gP8o6cjsxcdMRlXkUPe6XOG-WQnT5o_axDOEozF6pIDLFVX60oirPeFL0wqTFfpzLeGYog-WSpOuq81ujq10Z6gd4Xugsx3Cs0BiKY2KS8q4rMieYckQLYVUaXvGSMw0DnyxxT9mrt-i7xiW7WMgziDSOYtGTngQU9Wnm8kYNBaM2ylkWSBvxhdd1SAzizOyi_6wBwLbuXaHd-8jIBwfk-PmboB-K_MQYR1p5kDFc8tpTXjelW1-hnF0mCXO5yn5zCerDdJI2I7v2tbXjGY1TbUFUqZJ5FswC52E8sGnY4_2jCMzKMJg-x25YUMOCz9KO14yiWMen0TTSGJ4PLOJBkDtFX8cCo5PnLDwT9UGalAznwWO57289ihR_FPrnRYaLF92GF2qpcTEMTgCTCpIuE7JbR65Pcgk_Kcj8PsJdPYGYpvI8Mf_YDRjn672jxkUuYC2-TueCavZUI08-2pfNPvxzskXZ-m2AobGsuFE9vU-z6_E-ym30B-ax1Mvk9Q7UaAxfxJp0UfKC5RXmc51p6OfnfKop4Ns6QPZ6I2C6yqw5FzotbT5z9m2cKt8s6xxfVhRSRx5QaSDjd6eGeWxM21BIi1BIaVmsLvKYiWODqocreplHKrJHK7o0nD0-WL0sKRUKds9ryVKVybahlWCGGsPgtupIPHtQPdb5aBAApsCVbL1U2VB7ctIPcvwn1LuNX8oRu1WB_EsB_1ppiF3DvPfmdx1Q6QFgZaPR8I7q8lvJ5IFs3yYQ5Nl3egRDi_PZMnGWAhq3tfy5z3I2l041KgS8ubl4MP3YyqixNf0hEP_UBHsK53fc0Fik1-0Az2C3CttRweyOTQ3cgdDFW3xG9mKOAR7n9UfwNF7SVDIYrVy8qwO0H1BjCcRfwlLJeCnbkrcR5uFxOK9Kf3jYm8sKZ00yVhZe9Z3f9gtR623OjH6PIgFRdIyYyCsE7C9sRck-Q7cVFaoW3Vv9fUNYhTMs-J4r7uY5S19djOc8otC4vha1aC8emn0KfOmyQzn1QjbOPj8TxRIwkxL39nr6CYAvfjOI_1x0ow1yAPfENsCoJ92Vx2KgSM4qduL7MRVfLagQyFV-hxep6q6ZEkEAbQFnLgnRA8Q0dcBgH-2u68Tqp9Oxqcjm/https://www.amazon.com/dp/B0CXN2C681/?_encoding=UTF8&pd_rd_i=B0CXN2C681&pd_rd_i=B0CXN2C681&ref_=sbx_be_s_sparkle_ssd_pce&pd_rd_w=Lc3qs&content-id=amzn1.sym.ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_w=Lc3qs&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090
+                    - generic [ref=f30e1121]:
+                      - generic [ref=f30e1122]: INR3,769.25
+                      - generic [ref=f30e1123]:
+                        - text: INR
+                        - generic [ref=f30e1124]: 3,769.
+                        - text: "25"
+          - listitem [ref=f30e1125]:
+            - generic [ref=f30e1130]:
+              - link "Sponsored video, click to navigate to featured page." [ref=f30e1135] [cursor=pointer]:
+                - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JNiqKXoxYsYLpSj_dDMlz_cAAAGfLKH8twEAAAH2AQBvbm9fdHhuX2JpZDQgICBvbm9fdHhuX2ltcDIgICD56Cfw/clv1c_ek-YBQfWbcbaXT1XZ_ss5WMWEL2bFJjU0ScXUsWsjk2bJQQ2TuP8pQMU9T81bJhSLibwOw4KoUk54D-E28tefoWH735ANvMR6k-F39qlPPwySlU2OXOPhVz45eJuUiCnzFwhMs7Nyib8bbqZqvlNq1HfrOU8FjWok8v7l2NKDQYW5OpZOljXf45Qeoz67tCsdcZZwlOrfkZLiKX4re7hOW6eOUm0hGns-EsA-CT2EuJNZ0qH2XnMD006Hp6kBsrJ6dNsuZhtZx8Ud-f2u1TLbJ76dUiHUE92CHAOoTNeC6-eM5V5gXmCtGJk3gLWHbRxu1oeG7BjoSO7JNTCHUkUl3cL0Ca7JwUUjgPrqlEYpkLmrHHESLrft643lJwfKSK_aCcRnw3CpV_xeGr38zBHNVKJHxJGCGi3v1v4CtBlZ2-F1-Zzx8XFxxWITxfnXDJs4kl2WDRBDKgIAD58OOLWLxopg6X56MqotoCfrFeiXRLyUKwrLQSTah_z8FK3uLpi-o6gbY_s38EFhEJupgRU3h4AI6vll_oDtmrw0DR5Wu_AA3bH2x77IEvd_INC6bjelWbmEiqnW-4er2nC8GwpW9IjzKLXEfX3cdnnCCdPE5_NHui8t_RKu0IjQZGobN2TihAzxvrlOqRI_MMQG2J68JBqhK61Li0-Ddh25YIk07ayhB_vzGC7Fbd5kR4KPQJr3ylUCkTJ9eoqu5aGAtIvgLvfH3xhGwDf_CTg65c4sXS-gZ6ZRugAIN6Q_mmGEm3dtmRZvxG3jYCPtZMD6oM08LQ0_oiKhGKj3cXK2iGSUOeYQgkqYzFl66RlMjzE2rXBRfY1N7H47V2OiICiCZk8Y7JfIN6Mo7CpNAJQ6WXBAJqQ06iu7rUFiOOkBE1pybwGUMITwmyU5ZLvyqe9I836Strn-y1iknOF-kwG52_bDOSpUdCAgoHKblPxZ_0vo_b-PBez8QK9A5M412OM9pIO-_-Ql-5PDo3aqKrCb48O6ZYvSuqcpn_XRAZ2AfOMl6b8Kzg52WD5pdBSE3jyPqL7F4SrsePAWRdngrTZyiWCHT934y83Om95Az-Ih3llv_hrJiNOk_wbrEnRUoY4vUI4zqHI9OluZdhFrbFtmGOb3fnlcayBvRH5sJ_Md5dEZJx3tW9GA8h0H_BeCZLhnYuWdO500x87ekVUaiiE5gXUD96Xha8NbhWCuCiboCSZgvre6NQZvLWEiptgVpJzkqIXCXu7JqA0Yc9o719CMM0o7tcWde0E3Us_H0tiszdhWXlz3thSk1gUWpdJbLk3Zcf9Ne891EityMdAQbSsosr3Zn9VCNSdK4dhqQmc6ac1xrIhWa4-GeLp4Qsvmk0FcJUTpXpDvZFYKNJzlpwrlbUqpfR2KTVYmiSWH0mIogKlxGIp8vXEEEWLkOnKfUBWcYsHYmzXil990eWzY8_HQ7RLYJNqNqFVw9zn0vXqw3A7RCuybMvAd8GeTOvEAfktyclzQj0Wu_4yNkwNdU-DgkSWbde_lXaYCdre_jsMIesyr_c-ur5kXIyBy5Y_pw4/https://www.amazon.com/dp/B0CJLLK6WG/?_encoding=UTF8&pd_rd_i=B0CJLLK6WG&pd_rd_i=B0CJLLK6WG&ref_=sbx_be_s_sparkle_ssd_vid&pd_rd_w=Lc3qs&content-id=amzn1.sym.ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_w=Lc3qs&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090
+                - generic "Sponsored video, click to navigate to featured page." [ref=f30e1136]
+              - generic [ref=f30e1143]:
+                - 'link "Firefighter Exam Study Guide: Prep & Ace Your Exam with Flying Colors on the First Try! Q&A | Practice Tests | Extra Contents" [ref=f30e1146] [cursor=pointer]':
+                  - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JNiqKXoxYsYLpSj_dDMlz_cAAAGfLKH8twEAAAH2AQBvbm9fdHhuX2JpZDQgICBvbm9fdHhuX2ltcDIgICD56Cfw/clv1c_ek-YBQfWbcbaXT1XZ_ss5WMWEL2bFJjU0ScXUsWsjk2bJQQ2TuP8pQMU9T81bJhSLibwOw4KoUk54D-E28tefoWH735ANvMR6k-F39qlPPwySlU2OXOPhVz45eJuUiCnzFwhMs7Nyib8bbqZqvlNq1HfrOU8FjWok8v7l2NKDQYW5OpZOljXf45Qeoz67tCsdcZZwlOrfkZLiKX4re7hOW6eOUm0hGns-EsA-CT2EuJNZ0qH2XnMD006Hp6kBsrJ6dNsuZhtZx8Ud-f2u1TLbJ76dUiHUE92CHAOoTNeC6-eM5V5gXmCtGJk3gLWHbRxu1oeG7BjoSO7JNTCHUkUl3cL0Ca7JwUUjgPrqlEYpkLmrHHESLrft643lJwfKSK_aCcRnw3CpV_xeGr38zBHNVKJHxJGCGi3v1v4CtBlZ2-F1-Zzx8XFxxWITxfnXDJs4kl2WDRBDKgIAD58OOLWLxopg6X56MqotoCfrFeiXRLyUKwrLQSTah_z8FK3uLpi-o6gbY_s38EFhEJupgRU3h4AI6vll_oDtmrw0DR5Wu_AA3bH2x77IEvd_INC6bjelWbmEiqnW-4er2nC8GwpW9IjzKLXEfX3cdnnCCdPE5_NHui8t_RKu0IjQZGobN2TihAzxvrlOqRI_MMQG2J68JBqhK61Li0-Ddh25YIk07ayhB_vzGC7Fbd5kR4KPQJr3ylUCkTJ9eoqu5aGAtIvgLvfH3xhGwDf_CTg65c4sXS-gZ6ZRugAIN6Q_mmGEm3dtmRZvxG3jYCPtZMD6oM08LQ0_oiKhGKj3cXK2iGSUOeYQgkqYzFl66RlMjzE2rXBRfY1N7H47V2OiICiCZk8Y7JfIN6Mo7CpNAJQ6WXBAJqQ06iu7rUFiOOkBE1pybwGUMITwmyU5ZLvyqe9I836Strn-y1iknOF-kwG52_bDOSpUdCAgoHKblPxZ_0vo_b-PBez8QK9A5M412OM9pIO-_-Ql-5PDo3aqKrCb48O6ZYvSuqcpn_XRAZ2AfOMl6b8Kzg52WD5pdBSE3jyPqL7F4SrsePAWRdngrTZyiWCHT934y83Om95Az-Ih3llv_hrJiNOk_wbrEnRUoY4vUI4zqHI9OluZdhFrbFtmGOb3fnlcayBvRH5sJ_Md5dEZJx3tW9GA8h0H_BeCZLhnYuWdO500x87ekVUaiiE5gXUD96Xha8NbhWCuCiboCSZgvre6NQZvLWEiptgVpJzkqIXCXu7JqA0Yc9o719CMM0o7tcWde0E3Us_H0tiszdhWXlz3thSk1gUWpdJbLk3Zcf9Ne891EityMdAQbSsosr3Zn9VCNSdK4dhqQmc6ac1xrIhWa4-GeLp4Qsvmk0FcJUTpXpDvZFYKNJzlpwrlbUqpfR2KTVYmiSWH0mIogKlxGIp8vXEEEWLkOnKfUBWcYsHYmzXil990eWzY8_HQ7RLYJNqNqFVw9zn0vXqw3A7RCuybMvAd8GeTOvEAfktyclzQj0Wu_4yNkwNdU-DgkSWbde_lXaYCdre_jsMIesyr_c-ur5kXIyBy5Y_pw4/https://www.amazon.com/dp/B0CJLLK6WG/?_encoding=UTF8&pd_rd_i=B0CJLLK6WG&pd_rd_i=B0CJLLK6WG&ref_=sbx_be_s_sparkle_ssd_img&pd_rd_w=Lc3qs&content-id=amzn1.sym.ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_w=Lc3qs&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090
+                  - 'img "Firefighter Exam Study Guide: Prep & Ace Your Exam with Flying Colors on the First Try! Q&A | Practice Tests | Extra Contents" [ref=f30e1148]'
+                - generic [ref=f30e1150]:
+                  - link [ref=f30e1151] [cursor=pointer]:
+                    - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JNiqKXoxYsYLpSj_dDMlz_cAAAGfLKH8twEAAAH2AQBvbm9fdHhuX2JpZDQgICBvbm9fdHhuX2ltcDIgICD56Cfw/clv1c_ek-YBQfWbcbaXT1XZ_ss5WMWEL2bFJjU0ScXUsWsjk2bJQQ2TuP8pQMU9T81bJhSLibwOw4KoUk54D-E28tefoWH735ANvMR6k-F39qlPPwySlU2OXOPhVz45eJuUiCnzFwhMs7Nyib8bbqZqvlNq1HfrOU8FjWok8v7l2NKDQYW5OpZOljXf45Qeoz67tCsdcZZwlOrfkZLiKX4re7hOW6eOUm0hGns-EsA-CT2EuJNZ0qH2XnMD006Hp6kBsrJ6dNsuZhtZx8Ud-f2u1TLbJ76dUiHUE92CHAOoTNeC6-eM5V5gXmCtGJk3gLWHbRxu1oeG7BjoSO7JNTCHUkUl3cL0Ca7JwUUjgPrqlEYpkLmrHHESLrft643lJwfKSK_aCcRnw3CpV_xeGr38zBHNVKJHxJGCGi3v1v4CtBlZ2-F1-Zzx8XFxxWITxfnXDJs4kl2WDRBDKgIAD58OOLWLxopg6X56MqotoCfrFeiXRLyUKwrLQSTah_z8FK3uLpi-o6gbY_s38EFhEJupgRU3h4AI6vll_oDtmrw0DR5Wu_AA3bH2x77IEvd_INC6bjelWbmEiqnW-4er2nC8GwpW9IjzKLXEfX3cdnnCCdPE5_NHui8t_RKu0IjQZGobN2TihAzxvrlOqRI_MMQG2J68JBqhK61Li0-Ddh25YIk07ayhB_vzGC7Fbd5kR4KPQJr3ylUCkTJ9eoqu5aGAtIvgLvfH3xhGwDf_CTg65c4sXS-gZ6ZRugAIN6Q_mmGEm3dtmRZvxG3jYCPtZMD6oM08LQ0_oiKhGKj3cXK2iGSUOeYQgkqYzFl66RlMjzE2rXBRfY1N7H47V2OiICiCZk8Y7JfIN6Mo7CpNAJQ6WXBAJqQ06iu7rUFiOOkBE1pybwGUMITwmyU5ZLvyqe9I836Strn-y1iknOF-kwG52_bDOSpUdCAgoHKblPxZ_0vo_b-PBez8QK9A5M412OM9pIO-_-Ql-5PDo3aqKrCb48O6ZYvSuqcpn_XRAZ2AfOMl6b8Kzg52WD5pdBSE3jyPqL7F4SrsePAWRdngrTZyiWCHT934y83Om95Az-Ih3llv_hrJiNOk_wbrEnRUoY4vUI4zqHI9OluZdhFrbFtmGOb3fnlcayBvRH5sJ_Md5dEZJx3tW9GA8h0H_BeCZLhnYuWdO500x87ekVUaiiE5gXUD96Xha8NbhWCuCiboCSZgvre6NQZvLWEiptgVpJzkqIXCXu7JqA0Yc9o719CMM0o7tcWde0E3Us_H0tiszdhWXlz3thSk1gUWpdJbLk3Zcf9Ne891EityMdAQbSsosr3Zn9VCNSdK4dhqQmc6ac1xrIhWa4-GeLp4Qsvmk0FcJUTpXpDvZFYKNJzlpwrlbUqpfR2KTVYmiSWH0mIogKlxGIp8vXEEEWLkOnKfUBWcYsHYmzXil990eWzY8_HQ7RLYJNqNqFVw9zn0vXqw3A7RCuybMvAd8GeTOvEAfktyclzQj0Wu_4yNkwNdU-DgkSWbde_lXaYCdre_jsMIesyr_c-ur5kXIyBy5Y_pw4/https://www.amazon.com/dp/B0CJLLK6WG/?_encoding=UTF8&pd_rd_i=B0CJLLK6WG&pd_rd_i=B0CJLLK6WG&ref_=sbx_be_s_sparkle_ssd_bkg&pd_rd_w=Lc3qs&content-id=amzn1.sym.ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_w=Lc3qs&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090
+                  - generic [ref=f30e1152]:
+                    - link [ref=f30e1153] [cursor=pointer]:
+                      - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JNiqKXoxYsYLpSj_dDMlz_cAAAGfLKH8twEAAAH2AQBvbm9fdHhuX2JpZDQgICBvbm9fdHhuX2ltcDIgICD56Cfw/clv1c_ek-YBQfWbcbaXT1XZ_ss5WMWEL2bFJjU0ScXUsWsjk2bJQQ2TuP8pQMU9T81bJhSLibwOw4KoUk54D-E28tefoWH735ANvMR6k-F39qlPPwySlU2OXOPhVz45eJuUiCnzFwhMs7Nyib8bbqZqvlNq1HfrOU8FjWok8v7l2NKDQYW5OpZOljXf45Qeoz67tCsdcZZwlOrfkZLiKX4re7hOW6eOUm0hGns-EsA-CT2EuJNZ0qH2XnMD006Hp6kBsrJ6dNsuZhtZx8Ud-f2u1TLbJ76dUiHUE92CHAOoTNeC6-eM5V5gXmCtGJk3gLWHbRxu1oeG7BjoSO7JNTCHUkUl3cL0Ca7JwUUjgPrqlEYpkLmrHHESLrft643lJwfKSK_aCcRnw3CpV_xeGr38zBHNVKJHxJGCGi3v1v4CtBlZ2-F1-Zzx8XFxxWITxfnXDJs4kl2WDRBDKgIAD58OOLWLxopg6X56MqotoCfrFeiXRLyUKwrLQSTah_z8FK3uLpi-o6gbY_s38EFhEJupgRU3h4AI6vll_oDtmrw0DR5Wu_AA3bH2x77IEvd_INC6bjelWbmEiqnW-4er2nC8GwpW9IjzKLXEfX3cdnnCCdPE5_NHui8t_RKu0IjQZGobN2TihAzxvrlOqRI_MMQG2J68JBqhK61Li0-Ddh25YIk07ayhB_vzGC7Fbd5kR4KPQJr3ylUCkTJ9eoqu5aGAtIvgLvfH3xhGwDf_CTg65c4sXS-gZ6ZRugAIN6Q_mmGEm3dtmRZvxG3jYCPtZMD6oM08LQ0_oiKhGKj3cXK2iGSUOeYQgkqYzFl66RlMjzE2rXBRfY1N7H47V2OiICiCZk8Y7JfIN6Mo7CpNAJQ6WXBAJqQ06iu7rUFiOOkBE1pybwGUMITwmyU5ZLvyqe9I836Strn-y1iknOF-kwG52_bDOSpUdCAgoHKblPxZ_0vo_b-PBez8QK9A5M412OM9pIO-_-Ql-5PDo3aqKrCb48O6ZYvSuqcpn_XRAZ2AfOMl6b8Kzg52WD5pdBSE3jyPqL7F4SrsePAWRdngrTZyiWCHT934y83Om95Az-Ih3llv_hrJiNOk_wbrEnRUoY4vUI4zqHI9OluZdhFrbFtmGOb3fnlcayBvRH5sJ_Md5dEZJx3tW9GA8h0H_BeCZLhnYuWdO500x87ekVUaiiE5gXUD96Xha8NbhWCuCiboCSZgvre6NQZvLWEiptgVpJzkqIXCXu7JqA0Yc9o719CMM0o7tcWde0E3Us_H0tiszdhWXlz3thSk1gUWpdJbLk3Zcf9Ne891EityMdAQbSsosr3Zn9VCNSdK4dhqQmc6ac1xrIhWa4-GeLp4Qsvmk0FcJUTpXpDvZFYKNJzlpwrlbUqpfR2KTVYmiSWH0mIogKlxGIp8vXEEEWLkOnKfUBWcYsHYmzXil990eWzY8_HQ7RLYJNqNqFVw9zn0vXqw3A7RCuybMvAd8GeTOvEAfktyclzQj0Wu_4yNkwNdU-DgkSWbde_lXaYCdre_jsMIesyr_c-ur5kXIyBy5Y_pw4/https://www.amazon.com/dp/B0CJLLK6WG/?_encoding=UTF8&pd_rd_i=B0CJLLK6WG&pd_rd_i=B0CJLLK6WG&ref_=sbx_be_s_sparkle_ssd_bkg&pd_rd_w=Lc3qs&content-id=amzn1.sym.ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_w=Lc3qs&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090
+                    - 'link "Firefighter Exam Study Guide: Prep & Ace Your Exam with Flying Colors on the First Try! Q&A | Practice Tests | Extra Contents" [ref=f30e1154] [cursor=pointer]':
+                      - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JNiqKXoxYsYLpSj_dDMlz_cAAAGfLKH8twEAAAH2AQBvbm9fdHhuX2JpZDQgICBvbm9fdHhuX2ltcDIgICD56Cfw/clv1c_ek-YBQfWbcbaXT1XZ_ss5WMWEL2bFJjU0ScXUsWsjk2bJQQ2TuP8pQMU9T81bJhSLibwOw4KoUk54D-E28tefoWH735ANvMR6k-F39qlPPwySlU2OXOPhVz45eJuUiCnzFwhMs7Nyib8bbqZqvlNq1HfrOU8FjWok8v7l2NKDQYW5OpZOljXf45Qeoz67tCsdcZZwlOrfkZLiKX4re7hOW6eOUm0hGns-EsA-CT2EuJNZ0qH2XnMD006Hp6kBsrJ6dNsuZhtZx8Ud-f2u1TLbJ76dUiHUE92CHAOoTNeC6-eM5V5gXmCtGJk3gLWHbRxu1oeG7BjoSO7JNTCHUkUl3cL0Ca7JwUUjgPrqlEYpkLmrHHESLrft643lJwfKSK_aCcRnw3CpV_xeGr38zBHNVKJHxJGCGi3v1v4CtBlZ2-F1-Zzx8XFxxWITxfnXDJs4kl2WDRBDKgIAD58OOLWLxopg6X56MqotoCfrFeiXRLyUKwrLQSTah_z8FK3uLpi-o6gbY_s38EFhEJupgRU3h4AI6vll_oDtmrw0DR5Wu_AA3bH2x77IEvd_INC6bjelWbmEiqnW-4er2nC8GwpW9IjzKLXEfX3cdnnCCdPE5_NHui8t_RKu0IjQZGobN2TihAzxvrlOqRI_MMQG2J68JBqhK61Li0-Ddh25YIk07ayhB_vzGC7Fbd5kR4KPQJr3ylUCkTJ9eoqu5aGAtIvgLvfH3xhGwDf_CTg65c4sXS-gZ6ZRugAIN6Q_mmGEm3dtmRZvxG3jYCPtZMD6oM08LQ0_oiKhGKj3cXK2iGSUOeYQgkqYzFl66RlMjzE2rXBRfY1N7H47V2OiICiCZk8Y7JfIN6Mo7CpNAJQ6WXBAJqQ06iu7rUFiOOkBE1pybwGUMITwmyU5ZLvyqe9I836Strn-y1iknOF-kwG52_bDOSpUdCAgoHKblPxZ_0vo_b-PBez8QK9A5M412OM9pIO-_-Ql-5PDo3aqKrCb48O6ZYvSuqcpn_XRAZ2AfOMl6b8Kzg52WD5pdBSE3jyPqL7F4SrsePAWRdngrTZyiWCHT934y83Om95Az-Ih3llv_hrJiNOk_wbrEnRUoY4vUI4zqHI9OluZdhFrbFtmGOb3fnlcayBvRH5sJ_Md5dEZJx3tW9GA8h0H_BeCZLhnYuWdO500x87ekVUaiiE5gXUD96Xha8NbhWCuCiboCSZgvre6NQZvLWEiptgVpJzkqIXCXu7JqA0Yc9o719CMM0o7tcWde0E3Us_H0tiszdhWXlz3thSk1gUWpdJbLk3Zcf9Ne891EityMdAQbSsosr3Zn9VCNSdK4dhqQmc6ac1xrIhWa4-GeLp4Qsvmk0FcJUTpXpDvZFYKNJzlpwrlbUqpfR2KTVYmiSWH0mIogKlxGIp8vXEEEWLkOnKfUBWcYsHYmzXil990eWzY8_HQ7RLYJNqNqFVw9zn0vXqw3A7RCuybMvAd8GeTOvEAfktyclzQj0Wu_4yNkwNdU-DgkSWbde_lXaYCdre_jsMIesyr_c-ur5kXIyBy5Y_pw4/https://www.amazon.com/dp/B0CJLLK6WG/?_encoding=UTF8&pd_rd_i=B0CJLLK6WG&pd_rd_i=B0CJLLK6WG&ref_=sbx_be_s_sparkle_ssd_tt&pd_rd_w=Lc3qs&content-id=amzn1.sym.ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_w=Lc3qs&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090
+                  - link "Rated 4.7 out of 5 stars from 87 reviews" [ref=f30e1156] [cursor=pointer]:
+                    - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JNiqKXoxYsYLpSj_dDMlz_cAAAGfLKH8twEAAAH2AQBvbm9fdHhuX2JpZDQgICBvbm9fdHhuX2ltcDIgICD56Cfw/clv1c_ek-YBQfWbcbaXT1XZ_ss5WMWEL2bFJjU0ScXUsWsjk2bJQQ2TuP8pQMU9T81bJhSLibwOw4KoUk54D-E28tefoWH735ANvMR6k-F39qlPPwySlU2OXOPhVz45eJuUiCnzFwhMs7Nyib8bbqZqvlNq1HfrOU8FjWok8v7l2NKDQYW5OpZOljXf45Qeoz67tCsdcZZwlOrfkZLiKX4re7hOW6eOUm0hGns-EsA-CT2EuJNZ0qH2XnMD006Hp6kBsrJ6dNsuZhtZx8Ud-f2u1TLbJ76dUiHUE92CHAOoTNeC6-eM5V5gXmCtGJk3gLWHbRxu1oeG7BjoSO7JNTCHUkUl3cL0Ca7JwUUjgPrqlEYpkLmrHHESLrft643lJwfKSK_aCcRnw3CpV_xeGr38zBHNVKJHxJGCGi3v1v4CtBlZ2-F1-Zzx8XFxxWITxfnXDJs4kl2WDRBDKgIAD58OOLWLxopg6X56MqotoCfrFeiXRLyUKwrLQSTah_z8FK3uLpi-o6gbY_s38EFhEJupgRU3h4AI6vll_oDtmrw0DR5Wu_AA3bH2x77IEvd_INC6bjelWbmEiqnW-4er2nC8GwpW9IjzKLXEfX3cdnnCCdPE5_NHui8t_RKu0IjQZGobN2TihAzxvrlOqRI_MMQG2J68JBqhK61Li0-Ddh25YIk07ayhB_vzGC7Fbd5kR4KPQJr3ylUCkTJ9eoqu5aGAtIvgLvfH3xhGwDf_CTg65c4sXS-gZ6ZRugAIN6Q_mmGEm3dtmRZvxG3jYCPtZMD6oM08LQ0_oiKhGKj3cXK2iGSUOeYQgkqYzFl66RlMjzE2rXBRfY1N7H47V2OiICiCZk8Y7JfIN6Mo7CpNAJQ6WXBAJqQ06iu7rUFiOOkBE1pybwGUMITwmyU5ZLvyqe9I836Strn-y1iknOF-kwG52_bDOSpUdCAgoHKblPxZ_0vo_b-PBez8QK9A5M412OM9pIO-_-Ql-5PDo3aqKrCb48O6ZYvSuqcpn_XRAZ2AfOMl6b8Kzg52WD5pdBSE3jyPqL7F4SrsePAWRdngrTZyiWCHT934y83Om95Az-Ih3llv_hrJiNOk_wbrEnRUoY4vUI4zqHI9OluZdhFrbFtmGOb3fnlcayBvRH5sJ_Md5dEZJx3tW9GA8h0H_BeCZLhnYuWdO500x87ekVUaiiE5gXUD96Xha8NbhWCuCiboCSZgvre6NQZvLWEiptgVpJzkqIXCXu7JqA0Yc9o719CMM0o7tcWde0E3Us_H0tiszdhWXlz3thSk1gUWpdJbLk3Zcf9Ne891EityMdAQbSsosr3Zn9VCNSdK4dhqQmc6ac1xrIhWa4-GeLp4Qsvmk0FcJUTpXpDvZFYKNJzlpwrlbUqpfR2KTVYmiSWH0mIogKlxGIp8vXEEEWLkOnKfUBWcYsHYmzXil990eWzY8_HQ7RLYJNqNqFVw9zn0vXqw3A7RCuybMvAd8GeTOvEAfktyclzQj0Wu_4yNkwNdU-DgkSWbde_lXaYCdre_jsMIesyr_c-ur5kXIyBy5Y_pw4/https://www.amazon.com/dp/B0CJLLK6WG/?_encoding=UTF8&pd_rd_i=B0CJLLK6WG&pd_rd_i=B0CJLLK6WG&ref_=sbx_be_s_sparkle_ssd_rev&pd_rd_w=Lc3qs&content-id=amzn1.sym.ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_w=Lc3qs&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090
+                    - text: "4.7"
+                    - generic [ref=f30e1158]: 4.7 out of 5 stars
+                    - text: "87"
+                  - link "INR2,091.17" [ref=f30e1160] [cursor=pointer]:
+                    - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JNiqKXoxYsYLpSj_dDMlz_cAAAGfLKH8twEAAAH2AQBvbm9fdHhuX2JpZDQgICBvbm9fdHhuX2ltcDIgICD56Cfw/clv1c_ek-YBQfWbcbaXT1XZ_ss5WMWEL2bFJjU0ScXUsWsjk2bJQQ2TuP8pQMU9T81bJhSLibwOw4KoUk54D-E28tefoWH735ANvMR6k-F39qlPPwySlU2OXOPhVz45eJuUiCnzFwhMs7Nyib8bbqZqvlNq1HfrOU8FjWok8v7l2NKDQYW5OpZOljXf45Qeoz67tCsdcZZwlOrfkZLiKX4re7hOW6eOUm0hGns-EsA-CT2EuJNZ0qH2XnMD006Hp6kBsrJ6dNsuZhtZx8Ud-f2u1TLbJ76dUiHUE92CHAOoTNeC6-eM5V5gXmCtGJk3gLWHbRxu1oeG7BjoSO7JNTCHUkUl3cL0Ca7JwUUjgPrqlEYpkLmrHHESLrft643lJwfKSK_aCcRnw3CpV_xeGr38zBHNVKJHxJGCGi3v1v4CtBlZ2-F1-Zzx8XFxxWITxfnXDJs4kl2WDRBDKgIAD58OOLWLxopg6X56MqotoCfrFeiXRLyUKwrLQSTah_z8FK3uLpi-o6gbY_s38EFhEJupgRU3h4AI6vll_oDtmrw0DR5Wu_AA3bH2x77IEvd_INC6bjelWbmEiqnW-4er2nC8GwpW9IjzKLXEfX3cdnnCCdPE5_NHui8t_RKu0IjQZGobN2TihAzxvrlOqRI_MMQG2J68JBqhK61Li0-Ddh25YIk07ayhB_vzGC7Fbd5kR4KPQJr3ylUCkTJ9eoqu5aGAtIvgLvfH3xhGwDf_CTg65c4sXS-gZ6ZRugAIN6Q_mmGEm3dtmRZvxG3jYCPtZMD6oM08LQ0_oiKhGKj3cXK2iGSUOeYQgkqYzFl66RlMjzE2rXBRfY1N7H47V2OiICiCZk8Y7JfIN6Mo7CpNAJQ6WXBAJqQ06iu7rUFiOOkBE1pybwGUMITwmyU5ZLvyqe9I836Strn-y1iknOF-kwG52_bDOSpUdCAgoHKblPxZ_0vo_b-PBez8QK9A5M412OM9pIO-_-Ql-5PDo3aqKrCb48O6ZYvSuqcpn_XRAZ2AfOMl6b8Kzg52WD5pdBSE3jyPqL7F4SrsePAWRdngrTZyiWCHT934y83Om95Az-Ih3llv_hrJiNOk_wbrEnRUoY4vUI4zqHI9OluZdhFrbFtmGOb3fnlcayBvRH5sJ_Md5dEZJx3tW9GA8h0H_BeCZLhnYuWdO500x87ekVUaiiE5gXUD96Xha8NbhWCuCiboCSZgvre6NQZvLWEiptgVpJzkqIXCXu7JqA0Yc9o719CMM0o7tcWde0E3Us_H0tiszdhWXlz3thSk1gUWpdJbLk3Zcf9Ne891EityMdAQbSsosr3Zn9VCNSdK4dhqQmc6ac1xrIhWa4-GeLp4Qsvmk0FcJUTpXpDvZFYKNJzlpwrlbUqpfR2KTVYmiSWH0mIogKlxGIp8vXEEEWLkOnKfUBWcYsHYmzXil990eWzY8_HQ7RLYJNqNqFVw9zn0vXqw3A7RCuybMvAd8GeTOvEAfktyclzQj0Wu_4yNkwNdU-DgkSWbde_lXaYCdre_jsMIesyr_c-ur5kXIyBy5Y_pw4/https://www.amazon.com/dp/B0CJLLK6WG/?_encoding=UTF8&pd_rd_i=B0CJLLK6WG&pd_rd_i=B0CJLLK6WG&ref_=sbx_be_s_sparkle_ssd_pce&pd_rd_w=Lc3qs&content-id=amzn1.sym.ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=HMFFMMZ6T8EG1FGMA6JA&pd_rd_wg=JY7P3&pd_rd_w=Lc3qs&pd_rd_r=2934cca8-3ecd-4517-81ca-cd805274e090
+                    - generic [ref=f30e1161]:
+                      - generic [ref=f30e1162]: INR2,091.17
+                      - generic [ref=f30e1163]:
+                        - text: INR
+                        - generic [ref=f30e1164]: 2,091.
+                        - text: "17"
+    - generic "Top reviews" [ref=f30e1167]:
+      - separator [ref=f30e1168]
+      - generic [ref=f30e1170]:
+        - generic [ref=f30e1171]:
+          - generic [ref=f30e1176]:
+            - heading "Customer reviews" [level=2] [ref=f30e1178]
+            - generic [ref=f30e1180]:
+              - generic [ref=f30e1182]:
+                - generic [ref=f30e1185]: 1 out of 5 stars
+                - generic [ref=f30e1188]: 1 out of 5
+              - generic [ref=f30e1189]: 1 global rating
+            - list [ref=f30e1194]:
+              - listitem [ref=f30e1195]:
+                - generic "0 percent of reviews have 5 stars" [ref=f30e1198]:
+                  - generic [ref=f30e1199]: 5 star
+                  - progressbar [ref=f30e1201]
+                  - generic [ref=f30e1202]: 0%
+              - listitem [ref=f30e1203]:
+                - generic "0 percent of reviews have 4 stars" [ref=f30e1206]:
+                  - generic [ref=f30e1207]: 4 star
+                  - progressbar [ref=f30e1209]
+                  - generic [ref=f30e1210]: 0%
+              - listitem [ref=f30e1211]:
+                - generic "0 percent of reviews have 3 stars" [ref=f30e1214]:
+                  - generic [ref=f30e1215]: 3 star
+                  - progressbar [ref=f30e1217]
+                  - generic [ref=f30e1218]: 0%
+              - listitem [ref=f30e1219]:
+                - generic "0 percent of reviews have 2 stars" [ref=f30e1222]:
+                  - generic [ref=f30e1223]: 2 star
+                  - progressbar [ref=f30e1225]
+                  - generic [ref=f30e1226]: 0%
+              - listitem [ref=f30e1227]:
+                - link "100 percent of reviews have 1 stars" [ref=f30e1230] [cursor=pointer]:
+                  - /url: /portal/customer-reviews/B0D1R6KDQ4/ref=acr_dp_hist_1?ie=UTF8&filterByStar=one_star&reviewerType=all_reviews#reviews-filter-bar
+                  - generic [ref=f30e1231]: 1 star
+                  - progressbar [ref=f30e1233]
+                  - generic [ref=f30e1234]: 100%
+            - button "How customer reviews and ratings work" [ref=f30e1239] [cursor=pointer]: How customer reviews and ratings work
+          - separator [ref=f30e1241]
+          - separator [ref=f30e1242]
+        - generic [ref=f30e1254]:
+          - text: Customer reviews require account verification.
+          - link "Sign in" [ref=f30e1255] [cursor=pointer]:
+            - /url: https://www.amazon.com/ap/signin?openid.mode=checkid_setup&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0&openid.return_to=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB0D1R6KDQ4%2Fref%3Dcm_cr_dp_d_signin%23cr-top-reviews-card&openid.assoc_handle=usflex
+  - complementary "Your recently viewed items and featured recommendations"
+  - generic [ref=f30e1256]:
+    - button "Back to top" [ref=f30e1257] [cursor=pointer]:
+      - generic [ref=f30e1258]: Back to top
+    - generic [ref=f30e1259]:
+      - generic [ref=f30e1260]:
+        - heading "Get to Know Us" [level=6] [ref=f30e1261]
+        - list [ref=f30e1262]:
+          - listitem [ref=f30e1263]:
+            - link "Careers" [ref=f30e1264] [cursor=pointer]:
+              - /url: https://www.amazon.jobs
+          - listitem [ref=f30e1265]:
+            - link "Blog" [ref=f30e1266] [cursor=pointer]:
+              - /url: https://blog.aboutamazon.com/?utm_source=gateway&utm_medium=footer
+          - listitem [ref=f30e1267]:
+            - link "About Amazon" [ref=f30e1268] [cursor=pointer]:
+              - /url: https://www.aboutamazon.com/?utm_source=gateway&utm_medium=footer
+          - listitem [ref=f30e1269]:
+            - link "Investor Relations" [ref=f30e1270] [cursor=pointer]:
+              - /url: https://www.amazon.com/ir
+          - listitem [ref=f30e1271]:
+            - link "Amazon Devices" [ref=f30e1272] [cursor=pointer]:
+              - /url: /gp/browse.html?node=2102313011&ref_=footer_devices
+          - listitem [ref=f30e1273]:
+            - link "Amazon Science" [ref=f30e1274] [cursor=pointer]:
+              - /url: https://www.amazon.science
+      - generic [ref=f30e1276]:
+        - heading "Make Money with Us" [level=6] [ref=f30e1277]
+        - list [ref=f30e1278]:
+          - listitem [ref=f30e1279]:
+            - link "Sell products on Amazon" [ref=f30e1280] [cursor=pointer]:
+              - /url: https://services.amazon.com/sell.html?ld=AZFSSOA&ref_=footer_soa
+          - listitem [ref=f30e1281]:
+            - link "Sell on Amazon Business" [ref=f30e1282] [cursor=pointer]:
+              - /url: https://services.amazon.com/amazon-business.html?ld=usb2bunifooter&ref_=footer_b2b
+          - listitem [ref=f30e1283]:
+            - link "Sell apps on Amazon" [ref=f30e1284] [cursor=pointer]:
+              - /url: https://developer.amazon.com
+          - listitem [ref=f30e1285]:
+            - link "Become an Affiliate" [ref=f30e1286] [cursor=pointer]:
+              - /url: https://affiliate-program.amazon.com/
+          - listitem [ref=f30e1287]:
+            - link "Advertise Your Products" [ref=f30e1288] [cursor=pointer]:
+              - /url: https://advertising.amazon.com/?ref=ext_amzn_ftr
+          - listitem [ref=f30e1289]:
+            - link "Self-Publish with Us" [ref=f30e1290] [cursor=pointer]:
+              - /url: /gp/seller-account/mm-summary-page.html?ld=AZFooterSelfPublish&topic=200260520&ref_=footer_publishing
+          - listitem [ref=f30e1291]:
+            - link "Host an Amazon Hub" [ref=f30e1292] [cursor=pointer]:
+              - /url: https://go.thehub-amazon.com/amazon-hub-locker
+          - listitem [ref=f30e1293]:
+            - text: ›
+            - link "See More Make Money with Us" [ref=f30e1294] [cursor=pointer]:
+              - /url: /b/?node=18190131011&ld=AZUSSOA-seemore&ref_=footer_seemore
+      - generic [ref=f30e1296]:
+        - heading "Amazon Payment Products" [level=6] [ref=f30e1297]
+        - list [ref=f30e1298]:
+          - listitem [ref=f30e1299]:
+            - link "Amazon Business Card" [ref=f30e1300] [cursor=pointer]:
+              - /url: /dp/B07984JN3L?plattr=ACOMFO&ie=UTF-8
+          - listitem [ref=f30e1301]:
+            - link "Shop with Points" [ref=f30e1302] [cursor=pointer]:
+              - /url: /gp/browse.html?node=16218619011&ref_=footer_swp
+          - listitem [ref=f30e1303]:
+            - link "Reload Your Balance" [ref=f30e1304] [cursor=pointer]:
+              - /url: /dp/B0CHTVMXZJ?th=1?ref_=footer_reload_us
+          - listitem [ref=f30e1305]:
+            - link "Amazon Currency Converter" [ref=f30e1306] [cursor=pointer]:
+              - /url: /gp/browse.html?node=388305011&ref_=footer_tfx
+      - generic [ref=f30e1308]:
+        - heading "Let Us Help You" [level=6] [ref=f30e1309]
+        - list [ref=f30e1310]:
+          - listitem [ref=f30e1311]:
+            - link "Amazon and COVID-19" [ref=f30e1312] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?nodeId=GDFU3JS5AL6SYHRD&ref_=footer_covid
+          - listitem [ref=f30e1313]:
+            - link "Your Account" [ref=f30e1314] [cursor=pointer]:
+              - /url: https://www.amazon.com/gp/css/homepage.html?ref_=footer_ya
+          - listitem [ref=f30e1315]:
+            - link "Your Orders" [ref=f30e1316] [cursor=pointer]:
+              - /url: https://www.amazon.com/gp/css/order-history?ref_=footer_yo
+          - listitem [ref=f30e1317]:
+            - link "Shipping Rates & Policies" [ref=f30e1318] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?nodeId=468520&ref_=footer_shiprates
+          - listitem [ref=f30e1319]:
+            - link "Returns & Replacements" [ref=f30e1320] [cursor=pointer]:
+              - /url: /gp/css/returns/homepage.html?ref_=footer_hy_f_4
+          - listitem [ref=f30e1321]:
+            - link "Manage Your Content and Devices" [ref=f30e1322] [cursor=pointer]:
+              - /url: /gp/digital/fiona/manage?ref_=footer_myk
+          - listitem [ref=f30e1323]:
+            - link "Help" [ref=f30e1324] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?nodeId=508510&ref_=footer_gw_m_b_he
+    - generic [ref=f30e1326]:
+      - link "Amazon US Home" [ref=f30e1329] [cursor=pointer]:
+        - /url: /?ref_=footer_logo
+      - generic [ref=f30e1332]:
+        - generic [ref=f30e1333]:
+          - link "Choose a language for shopping. Current selection is English." [ref=f30e1334] [cursor=pointer]:
+            - /url: /customer-preferences/edit?ie=UTF8&preferencesReturnUrl=%2F&ref_=footer_lang
+            - generic [ref=f30e1336]: English
+          - button "Expand to Change Language or Country" [ref=f30e1337] [cursor=pointer]
+        - link "₹ INR - Indian Rupee" [ref=f30e1338] [cursor=pointer]:
+          - /url: /customer-preferences/edit?ie=UTF8&ref_=footer_cop&preferencesReturnUrl=%2FCertified-Elevator-Technician-Questions-Answers%2Fdp%2FB0D1R6KDQ4
+          - generic [ref=f30e1339]: ₹
+          - generic [ref=f30e1340]: INR - Indian Rupee
+        - button "Choose a country/region for shopping. The current selection is United States." [ref=f30e1341] [cursor=pointer]:
+          - generic [ref=f30e1343]: United States
+    - navigation "More on Amazon" [ref=f30e1344]:
+      - generic "More on Amazon" [ref=f30e1345]:
+        - list [ref=f30e1346]:
+          - listitem [ref=f30e1347]:
+            - link "Amazon Music Stream millions of songs" [ref=f30e1348] [cursor=pointer]:
+              - /url: https://music.amazon.com?ref=dm_aff_amz_com
+              - heading "Amazon Music" [level=5] [ref=f30e1349]
+              - generic [ref=f30e1350]:
+                - text: Stream millions
+                - text: of songs
+          - listitem [ref=f30e1351]
+          - listitem [ref=f30e1352]:
+            - link "Amazon Ads Reach customers wherever they spend their time" [ref=f30e1353] [cursor=pointer]:
+              - /url: https://advertising.amazon.com/?ref=footer_advtsing_amzn_com
+              - heading "Amazon Ads" [level=5] [ref=f30e1354]
+              - generic [ref=f30e1355]:
+                - text: Reach customers
+                - text: wherever they
+                - text: spend their time
+          - listitem [ref=f30e1356]
+          - listitem [ref=f30e1357]:
+            - link "6pm Score deals on fashion brands" [ref=f30e1358] [cursor=pointer]:
+              - /url: https://www.6pm.com
+              - heading "6pm" [level=5] [ref=f30e1359]
+              - generic [ref=f30e1360]:
+                - text: Score deals
+                - text: on fashion brands
+          - listitem [ref=f30e1361]
+          - listitem [ref=f30e1362]:
+            - link "AbeBooks Books, art & collectibles" [ref=f30e1363] [cursor=pointer]:
+              - /url: https://www.abebooks.com
+              - heading "AbeBooks" [level=5] [ref=f30e1364]
+              - generic [ref=f30e1365]:
+                - text: Books, art
+                - text: "& collectibles"
+          - listitem [ref=f30e1366]
+          - listitem [ref=f30e1367]:
+            - link "ACX Audiobook Publishing Made Easy" [ref=f30e1368] [cursor=pointer]:
+              - /url: https://www.acx.com/
+              - heading "ACX" [level=5] [ref=f30e1369]
+              - generic [ref=f30e1370]:
+                - text: Audiobook Publishing
+                - text: Made Easy
+          - listitem [ref=f30e1371]
+          - listitem [ref=f30e1372]:
+            - link "Sell on Amazon Start a Selling Account" [ref=f30e1373] [cursor=pointer]:
+              - /url: https://sell.amazon.com/?ld=AZUSSOA-footer-aff&ref_=footer_sell
+              - heading "Sell on Amazon" [level=5] [ref=f30e1374]
+              - generic [ref=f30e1375]: Start a Selling Account
+          - listitem [ref=f30e1376]
+          - listitem [ref=f30e1377]:
+            - link "Veeqo Shipping Software Inventory Management" [ref=f30e1378] [cursor=pointer]:
+              - /url: https://www.veeqo.com/?utm_source=amazon&utm_medium=website&utm_campaign=footer
+              - heading "Veeqo" [level=5] [ref=f30e1379]
+              - generic [ref=f30e1380]:
+                - text: Shipping Software
+                - text: Inventory Management
+        - list [ref=f30e1381]:
+          - listitem [ref=f30e1382]:
+            - link "Amazon Business Everything For Your Business" [ref=f30e1383] [cursor=pointer]:
+              - /url: /business?ref_=footer_retail_b2b
+              - heading "Amazon Business" [level=5] [ref=f30e1384]
+              - generic [ref=f30e1385]:
+                - text: Everything For
+                - text: Your Business
+          - listitem [ref=f30e1386]
+          - listitem [ref=f30e1387]:
+            - link "AmazonGlobal Ship Orders Internationally" [ref=f30e1388] [cursor=pointer]:
+              - /url: /gp/browse.html?node=20338496011&ref_=footer_amazonglobal
+              - heading "AmazonGlobal" [level=5] [ref=f30e1389]
+              - generic [ref=f30e1390]:
+                - text: Ship Orders
+                - text: Internationally
+          - listitem [ref=f30e1391]
+          - listitem [ref=f30e1392]:
+            - link "Amazon Web Services Scalable Cloud Computing Services" [ref=f30e1393] [cursor=pointer]:
+              - /url: https://aws.amazon.com/what-is-cloud-computing/?sc_channel=EL&sc_campaign=amazonfooter
+              - heading "Amazon Web Services" [level=5] [ref=f30e1394]
+              - generic [ref=f30e1395]:
+                - text: Scalable Cloud
+                - text: Computing Services
+          - listitem [ref=f30e1396]
+          - listitem [ref=f30e1397]:
+            - link "Audible Listen to Books & Original Audio Performances" [ref=f30e1398] [cursor=pointer]:
+              - /url: https://www.audible.com
+              - heading "Audible" [level=5] [ref=f30e1399]
+              - generic [ref=f30e1400]:
+                - text: Listen to Books & Original
+                - text: Audio Performances
+          - listitem [ref=f30e1401]
+          - listitem [ref=f30e1402]:
+            - link "Box Office Mojo Find Movie Box Office Data" [ref=f30e1403] [cursor=pointer]:
+              - /url: https://www.boxofficemojo.com/?ref_=amzn_nav_ftr
+              - heading "Box Office Mojo" [level=5] [ref=f30e1404]
+              - generic [ref=f30e1405]:
+                - text: Find Movie
+                - text: Box Office Data
+          - listitem [ref=f30e1406]
+          - listitem [ref=f30e1407]:
+            - link "Goodreads Book reviews & recommendations" [ref=f30e1408] [cursor=pointer]:
+              - /url: https://www.goodreads.com
+              - heading "Goodreads" [level=5] [ref=f30e1409]
+              - generic [ref=f30e1410]:
+                - text: Book reviews
+                - text: "& recommendations"
+          - listitem [ref=f30e1411]
+          - listitem [ref=f30e1412]:
+            - link "IMDb Movies, TV & Celebrities" [ref=f30e1413] [cursor=pointer]:
+              - /url: https://www.imdb.com
+              - heading "IMDb" [level=5] [ref=f30e1414]
+              - generic [ref=f30e1415]:
+                - text: Movies, TV
+                - text: "& Celebrities"
+        - list [ref=f30e1416]:
+          - listitem [ref=f30e1417]:
+            - link "IMDbPro Get Info Entertainment Professionals Need" [ref=f30e1418] [cursor=pointer]:
+              - /url: https://pro.imdb.com?ref_=amzn_nav_ftr
+              - heading "IMDbPro" [level=5] [ref=f30e1419]
+              - generic [ref=f30e1420]:
+                - text: Get Info Entertainment
+                - text: Professionals Need
+          - listitem [ref=f30e1421]
+          - listitem [ref=f30e1422]:
+            - link "Kindle Direct Publishing Indie Digital & Print Publishing Made Easy" [ref=f30e1423] [cursor=pointer]:
+              - /url: https://kdp.amazon.com
+              - heading "Kindle Direct Publishing" [level=5] [ref=f30e1424]
+              - generic [ref=f30e1425]:
+                - text: Indie Digital & Print Publishing
+                - text: Made Easy
+          - listitem [ref=f30e1426]
+          - listitem [ref=f30e1427]:
+            - link "Prime Video Direct Video Distribution Made Easy" [ref=f30e1428] [cursor=pointer]:
+              - /url: https://videodirect.amazon.com/home/landing
+              - heading "Prime Video Direct" [level=5] [ref=f30e1429]
+              - generic [ref=f30e1430]:
+                - text: Video Distribution
+                - text: Made Easy
+          - listitem [ref=f30e1431]
+          - listitem [ref=f30e1432]:
+            - link "Shopbop Designer Fashion Brands" [ref=f30e1433] [cursor=pointer]:
+              - /url: https://www.shopbop.com
+              - heading "Shopbop" [level=5] [ref=f30e1434]
+              - generic [ref=f30e1435]:
+                - text: Designer
+                - text: Fashion Brands
+          - listitem [ref=f30e1436]
+          - listitem [ref=f30e1437]:
+            - link "Woot! Deals and Shenanigans" [ref=f30e1438] [cursor=pointer]:
+              - /url: https://www.woot.com/
+              - heading "Woot!" [level=5] [ref=f30e1439]
+              - generic [ref=f30e1440]:
+                - text: Deals and
+                - text: Shenanigans
+          - listitem [ref=f30e1441]
+          - listitem [ref=f30e1442]:
+            - link "Zappos Shoes & Clothing" [ref=f30e1443] [cursor=pointer]:
+              - /url: https://www.zappos.com
+              - heading "Zappos" [level=5] [ref=f30e1444]
+              - generic [ref=f30e1445]:
+                - text: Shoes &
+                - text: Clothing
+          - listitem [ref=f30e1446]
+          - listitem [ref=f30e1447]:
+            - link "Ring Smart Home Security Systems" [ref=f30e1448] [cursor=pointer]:
+              - /url: https://ring.com
+              - heading "Ring" [level=5] [ref=f30e1449]
+              - generic [ref=f30e1450]:
+                - text: Smart Home
+                - text: Security Systems
+        - list [ref=f30e1451]:
+          - listitem [ref=f30e1452]
+          - listitem [ref=f30e1453]
+          - listitem [ref=f30e1454]:
+            - link "eero WiFi Stream 4K Video in Every Room" [ref=f30e1455] [cursor=pointer]:
+              - /url: https://eero.com/
+              - heading "eero WiFi" [level=5] [ref=f30e1456]
+              - generic [ref=f30e1457]:
+                - text: Stream 4K Video
+                - text: in Every Room
+          - listitem [ref=f30e1458]
+          - listitem [ref=f30e1459]:
+            - link "Blink Smart Security for Every Home" [ref=f30e1460] [cursor=pointer]:
+              - /url: https://blinkforhome.com/?ref=nav_footer
+              - heading "Blink" [level=5] [ref=f30e1461]
+              - generic [ref=f30e1462]:
+                - text: Smart Security
+                - text: for Every Home
+          - listitem [ref=f30e1463]
+          - listitem [ref=f30e1464]:
+            - link "Neighbors App Real-Time Crime & Safety Alerts" [ref=f30e1465] [cursor=pointer]:
+              - /url: https://shop.ring.com/pages/neighbors-app
+              - heading "Neighbors App" [level=5] [ref=f30e1466]
+              - generic [ref=f30e1467]:
+                - text: Real-Time Crime
+                - text: "& Safety Alerts"
+          - listitem [ref=f30e1468]
+          - listitem [ref=f30e1469]:
+            - link "PillPack Pharmacy Simplified" [ref=f30e1470] [cursor=pointer]:
+              - /url: https://www.pillpack.com
+              - heading "PillPack" [level=5] [ref=f30e1471]
+              - generic [ref=f30e1472]: Pharmacy Simplified
+          - listitem [ref=f30e1473]
+          - listitem [ref=f30e1474]
+          - listitem [ref=f30e1475]
+          - listitem [ref=f30e1476]
+    - generic [ref=f30e1477]:
+      - list [ref=f30e1478]:
+        - listitem [ref=f30e1479]:
+          - link "Conditions of Use" [ref=f30e1480] [cursor=pointer]:
+            - /url: /gp/help/customer/display.html?nodeId=508088&ref_=footer_cou
+        - listitem [ref=f30e1481]:
+          - link "Privacy Notice" [ref=f30e1482] [cursor=pointer]:
+            - /url: /gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ&ref_=footer_privacy
+        - listitem [ref=f30e1483]:
+          - link "Consumer Health Data Privacy Disclosure" [ref=f30e1484] [cursor=pointer]:
+            - /url: /gp/help/customer/display.html?ie=UTF8&nodeId=TnACMrGVghHocjL8KB&ref_=footer_consumer_health_data_privacy
+        - listitem [ref=f30e1485]:
+          - link "Your Ads Privacy Choices" [ref=f30e1486] [cursor=pointer]:
+            - /url: /privacyprefs?ref_=footer_iba
+        - listitem [ref=f30e1487]
+      - generic [ref=f30e1489]: © 1996-2026, Amazon.com, Inc. or its affiliates
