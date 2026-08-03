@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sowmiya Ravichandran — Resume</title>
+<style>
+  :root{
+    --accent:#bf5a3c;      /* burnt-orange accent, matches original */
+    --ink:#1a1a1a;
+    --muted:#6b6b6b;
+    --rule:#d9d9d9;
+    --serif:"Playfair Display", Georgia, "Times New Roman", serif;
+    --sans:"Helvetica Neue", Arial, "Segoe UI", sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html,body{background:#f2f2f2;color:var(--ink);font-family:var(--sans);}
+  .page{
+    width:210mm;min-height:297mm;margin:16px auto;background:#fff;
+    padding:8.5mm 15mm;display:grid;grid-template-columns:33% 1fr;
+    column-gap:12mm;box-shadow:0 2px 18px rgba(0,0,0,.12);
+  }
+  /* ---------- left column ---------- */
+  .name{font-family:var(--serif);font-weight:800;font-size:30px;line-height:1.02;letter-spacing:.2px;}
+  .tagline{color:var(--accent);font-size:10.5px;font-weight:700;letter-spacing:2.4px;
+           text-transform:uppercase;margin-top:10px;}
+  .contact{margin-top:16px;font-size:11px;line-height:1.55;color:#333;}
+  .contact div{display:flex;gap:8px;margin-bottom:7px;align-items:flex-start;}
+  .contact .ic{color:var(--accent);width:13px;text-align:center;flex:0 0 13px;}
+  .contact a{color:var(--ink);text-decoration:none;}
+  h2{font-family:var(--serif);font-weight:800;font-size:20px;margin-top:19px;
+     padding-bottom:5px;border-bottom:1px solid var(--rule);}
+  .about{font-size:11px;line-height:1.6;color:#333;margin-top:10px;}
+  .skill-group{margin-top:9px;}
+  .skill-label{font-size:9px;letter-spacing:1.6px;text-transform:uppercase;color:var(--muted);font-weight:700;}
+  .skill-body{font-size:11px;line-height:1.5;color:#222;margin-top:3px;}
+  .cert{margin-top:12px;font-size:11px;line-height:1.45;}
+  .cert .title{font-weight:700;}
+  .cert .sub{color:#444;}
+  .cert .date{color:var(--muted);font-size:9px;letter-spacing:1px;text-transform:uppercase;margin-top:2px;}
+  /* ---------- right column ---------- */
+  .role{margin-top:12px;}
+  .role:first-child{margin-top:10px;}
+  .role h3{font-family:var(--serif);font-weight:800;font-size:18px;line-height:1.12;}
+  .role .meta{color:var(--accent);font-weight:700;font-size:11px;margin-top:3px;}
+  .role .meta .when{color:#555;font-weight:600;}
+  ul{list-style:none;margin-top:6px;}
+  li{position:relative;padding-left:16px;font-size:11px;line-height:1.4;color:#2a2a2a;margin-bottom:4px;}
+  li::before{content:"";position:absolute;left:2px;top:5px;width:5px;height:5px;
+             border-radius:50%;background:var(--accent);}
+  /* right column breathes more to balance the taller left column */
+  main h2{margin-top:34px;}
+  main .role{margin-top:22px;}
+  main .role:first-child{margin-top:14px;}
+  main li{margin-bottom:7px;}
+  .edu{margin-top:20px;}
+  .edu:first-of-type{margin-top:14px;}
+  .edu .yr{color:var(--accent);font-size:10px;font-weight:700;letter-spacing:.5px;}
+  .edu .inst{font-weight:700;font-size:12px;margin-top:2px;}
+  .edu .deg{font-size:11px;color:#444;}
+  .langs{margin-top:16px;font-size:12px;line-height:2;}
+  .langs b{font-weight:700;}
+  .langs span{color:#555;}
+  @media print{
+    html,body{background:#fff;}
+    .page{margin:0;box-shadow:none;width:auto;min-height:auto;}
+    @page{size:A4;margin:0;}
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <!-- ============ LEFT ============ -->
+  <aside>
+    <div class="name">Sowmiya<br>Ravichandran</div>
+    <div class="tagline">Design &amp; Business Development</div>
+
+    <div class="contact">
+      <div><span class="ic">&#9679;</span><span>GK Modern House Street,<br>Vavipalayam, Tirupur &ndash; 641666</span></div>
+      <div><span class="ic">&#9742;</span><span>+91 90035 23067</span></div>
+      <div><span class="ic">&#9993;</span><span>sowmiyaravi.design@gmail.com</span></div>
+      <div><span class="ic">&#8599;</span><span><a href="https://sowmiya-portfolio-psi.vercel.app/">Portfolio</a></span></div>
+    </div>
+
+    <h2>about</h2>
+    <p class="about">
+      Resourceful and passionate designer with proven success in digital embroidery
+      and graphic design. Skilled at translating creative concepts into high-value,
+      production-ready visuals &mdash; pairing a sharp eye for detail with a
+      collaborative, problem-solving approach across print and commercial work.
+      Alongside design, experienced in client handling, order coordination, and
+      generating work &mdash; and currently expanding into video editing and UI/UX
+      design to deliver across both print and digital.
+    </p>
+
+    <h2>skills</h2>
+    <div class="skill-group">
+      <div class="skill-label">Design Software</div>
+      <div class="skill-body">Photoshop, CorelDRAW, emCAD (embroidery), UI/UX basics</div>
+    </div>
+    <div class="skill-group">
+      <div class="skill-label">Familiar With</div>
+      <div class="skill-body">Video editing, motion graphics, UI/UX design (Figma)</div>
+    </div>
+    <div class="skill-group">
+      <div class="skill-label">Client &amp; Business</div>
+      <div class="skill-body">Client handling &amp; briefs, lead generation, order &amp; delivery management, quoting and negotiation basics</div>
+    </div>
+    <div class="skill-group">
+      <div class="skill-label">Coordination</div>
+      <div class="skill-body">Production &amp; team coordination, deadline &amp; priority management, cross-project collaboration</div>
+    </div>
+    <div class="skill-group">
+      <div class="skill-label">Strengths</div>
+      <div class="skill-body">Teamwork, adaptability, creativity, knowledge sharing</div>
+    </div>
+    <div class="skill-group">
+      <div class="skill-label">Productivity</div>
+      <div class="skill-body">Microsoft Excel, MS Office Suite</div>
+    </div>
+
+    <h2>certifications</h2>
+    <div class="cert">
+      <div class="title">DTP, CorelDRAW &amp; Photoshop</div>
+      <div class="sub">CCI Computer Education, Tirupur</div>
+      <div class="date">September 2019</div>
+    </div>
+    <div class="cert">
+      <div class="title">UI/UX Designing</div>
+      <div class="sub">Coursera</div>
+      <div class="date">January 2024</div>
+    </div>
+  </aside>
+
+  <!-- ============ RIGHT ============ -->
+  <main>
+    <h2>work experience</h2>
+
+    <div class="role">
+      <h3>Freelance &mdash; Design &amp; Business Development</h3>
+      <div class="meta">Independent / Freelance</div>
+      <ul>
+        <li>Generate and convert my own client leads &mdash; first contact, scoping the brief, and quoting each project end to end (hands-on business development).</li>
+        <li>Own each client relationship through the full cycle: requirements, updates, revisions, and on-time delivery across web and mobile projects.</li>
+        <li>Design clean UI layouts in Figma and edit short promotional and social-media videos, applying design principles consistently across formats.</li>
+      </ul>
+    </div>
+
+    <div class="role">
+      <h3>Digital Embroidery Designer</h3>
+      <div class="meta">Juleee Embrotech Pvt Ltd (SS Creation)</div>
+      <ul>
+        <li>Managed custom client orders from brief to production-ready output, balancing creative intent with cost, constraints, and delivery deadlines.</li>
+        <li>Advised clients on what was achievable within embroidery constraints, developing each design to their brief and requirements.</li>
+        <li>Coordinated with production teams throughout the run, troubleshooting on-machine issues and adjusting files to keep output on spec.</li>
+        <li>Digitized designs in emCAD and tuned stitch density and direction so artwork translated cleanly to fabric without rework.</li>
+      </ul>
+    </div>
+
+    <div class="role">
+      <h3>Graphic Designer</h3>
+      <div class="meta">AV Digital Press</div>
+      <ul>
+        <li>Handled client jobs from brief to final artwork, producing to specification and turning revisions around quickly under tight deadlines.</li>
+        <li>Coordinated concurrent projects with the studio team, keeping delivery consistent and on schedule.</li>
+        <li>Prepared press-ready files &mdash; colour, bleed, margins, alignment &mdash; to cut reprints and reduce production cost.</li>
+        <li>Designed layouts, invitations, and print collateral in Photoshop &amp; CorelDRAW from brief to final output.</li>
+      </ul>
+    </div>
+
+    <h2>education</h2>
+    <div class="edu">
+      <div class="yr">2019 &ndash; 2022</div>
+      <div class="inst">NIFT-TEA College of Knitwear Fashion</div>
+      <div class="deg">B.Sc. Apparel &amp; Fashion Designing</div>
+    </div>
+    <div class="edu">
+      <div class="yr">2017 &ndash; 2018</div>
+      <div class="inst">KGS Matric Higher Secondary School</div>
+      <div class="deg">XII Standard &middot; 70.5%</div>
+    </div>
+    <div class="edu">
+      <div class="yr">2015 &ndash; 2016</div>
+      <div class="inst">Jaivabai Municipal Girls Higher Secondary School</div>
+      <div class="deg">X Standard &middot; 75.2%</div>
+    </div>
+
+    <h2>languages</h2>
+    <div class="langs">
+      <div><b>Tamil</b> &nbsp;<span>Native / Fluent</span></div>
+      <div><b>English</b> &nbsp;<span>Professional working proficiency</span></div>
+    </div>
+  </main>
+
+</div>
+</body>
+</html>
