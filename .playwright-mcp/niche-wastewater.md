@@ -1,0 +1,2220 @@
+- generic [active] [ref=f20e1]:
+  - generic [ref=f20e2]:
+    - navigation "Shortcuts menu" [ref=f20e3]:
+      - heading "Skip to" [level=2] [ref=f20e4]
+      - list "Skip to" [ref=f20e5]:
+        - listitem [ref=f20e6]:
+          - link "main content" [ref=f20e7] [cursor=pointer]:
+            - /url: "#skippedLink"
+            - text: Main content
+        - listitem [ref=f20e8]:
+          - link "Results" [ref=f20e9] [cursor=pointer]:
+            - /url: .s-asin a:has(h2)
+        - listitem [ref=f20e10]:
+          - link "Filters" [ref=f20e11] [cursor=pointer]:
+            - /url: "#s-refinements > div.a-section > div:first-child"
+      - separator [ref=f20e12]
+      - heading "Keyboard shortcuts" [level=2] [ref=f20e13]
+      - list "Keyboard shortcuts" [ref=f20e14]:
+        - listitem [ref=f20e15]:
+          - link "Search, alt, forward slash" [ref=f20e16] [cursor=pointer]:
+            - /url: javascript:void(0)
+            - generic [ref=f20e17]:
+              - generic [ref=f20e18]: Search
+              - generic [ref=f20e19]:
+                - generic [ref=f20e20]: alt
+                - generic [ref=f20e21]: +
+                - generic [ref=f20e22]: /
+        - listitem [ref=f20e23]:
+          - link "Cart, shift, alt, c" [ref=f20e24] [cursor=pointer]:
+            - /url: javascript:void(0)
+            - generic [ref=f20e25]:
+              - generic [ref=f20e26]: Cart
+              - generic [ref=f20e27]:
+                - generic [ref=f20e28]: shift
+                - generic [ref=f20e29]: +
+                - generic [ref=f20e30]: alt
+                - generic [ref=f20e31]: +
+                - generic [ref=f20e32]: C
+        - listitem [ref=f20e33]:
+          - link "Home, shift, alt, h" [ref=f20e34] [cursor=pointer]:
+            - /url: javascript:void(0)
+            - generic [ref=f20e35]:
+              - generic [ref=f20e36]: Home
+              - generic [ref=f20e37]:
+                - generic [ref=f20e38]: shift
+                - generic [ref=f20e39]: +
+                - generic [ref=f20e40]: alt
+                - generic [ref=f20e41]: +
+                - generic [ref=f20e42]: H
+        - listitem [ref=f20e43]:
+          - link "Your orders, shift, alt, o" [ref=f20e44] [cursor=pointer]:
+            - /url: javascript:void(0)
+            - generic [ref=f20e45]:
+              - generic [ref=f20e46]: Orders
+              - generic [ref=f20e47]:
+                - generic [ref=f20e48]: shift
+                - generic [ref=f20e49]: +
+                - generic [ref=f20e50]: alt
+                - generic [ref=f20e51]: +
+                - generic [ref=f20e52]: O
+        - listitem [ref=f20e53]:
+          - button "Show/hide shortcuts, shift, alt, z" [ref=f20e54] [cursor=pointer]:
+            - generic [ref=f20e55]:
+              - generic [ref=f20e56]: Show/Hide shortcuts
+              - generic [ref=f20e57]:
+                - generic [ref=f20e58]: shift
+                - generic [ref=f20e59]: +
+                - generic [ref=f20e60]: alt
+                - generic [ref=f20e61]: +
+                - generic [ref=f20e62]: Z
+      - generic [ref=f20e63]: To move between items, use your keyboard's up or down arrows.
+    - banner [ref=f20e69]:
+      - navigation "Primary" [ref=f20e70]:
+        - generic [ref=f20e71]:
+          - generic [ref=f20e72]:
+            - link "Amazon" [ref=f20e74] [cursor=pointer]:
+              - /url: /ref=nav_logo
+            - button "Deliver to India" [ref=f20e77] [cursor=pointer]:
+              - generic [ref=f20e79]:
+                - generic [ref=f20e80]: Deliver to
+                - generic [ref=f20e81]: India
+          - search [ref=f20e84]:
+            - generic [ref=f20e87]:
+              - generic [ref=f20e88]: Books
+              - combobox "Select the department you want to search in" [ref=f20e91] [cursor=pointer]:
+                - option "All Departments"
+                - option "Arts & Crafts"
+                - option "Automotive"
+                - option "Baby"
+                - option "Beauty & Personal Care"
+                - option "Books" [selected]
+                - option "Boys' Fashion"
+                - option "Computers"
+                - option "Deals"
+                - option "Digital Music"
+                - option "Electronics"
+                - option "Girls' Fashion"
+                - option "Health & Household"
+                - option "Home & Kitchen"
+                - option "Industrial & Scientific"
+                - option "Kindle Store"
+                - option "Luggage"
+                - option "Men's Fashion"
+                - option "Movies & TV"
+                - option "Music, CDs & Vinyl"
+                - option "Pet Supplies"
+                - option "Prime Video"
+                - option "Software"
+                - option "Sports & Outdoors"
+                - option "Tools & Home Improvement"
+                - option "Toys & Games"
+                - option "Video Games"
+                - option "Women's Fashion"
+            - searchbox "Search Amazon" [ref=f20e94]: wastewater operator certification study guide
+            - generic "Go" [ref=f20e97] [cursor=pointer]:
+              - button "Go" [ref=f20e98]
+          - generic [ref=f20e100]:
+            - generic [ref=f20e101]:
+              - link "Choose a language for shopping in Amazon United States. The current selection is English (EN)." [ref=f20e102] [cursor=pointer]:
+                - /url: /customer-preferences/edit?ie=UTF8&preferencesReturnUrl=%2F&ref_=topnav_lang_ais
+                - generic [ref=f20e105]:
+                  - img "United States" [ref=f20e106]
+                  - generic [ref=f20e107]: EN
+              - button "Expand to Change Language or Country" [ref=f20e108] [cursor=pointer]
+            - generic [ref=f20e109]:
+              - link "Hello, sign in Account & Lists" [ref=f20e110] [cursor=pointer]:
+                - /url: https://www.amazon.com/ap/signin?openid.return_to=https%3A%2F%2Fwww.amazon.com%2Fs%3Fk%3Dwastewater%2Boperator%2Bcertification%2Bstudy%2Bguide%26i%3Dstripbooks%26ref_%3Dnav_ya_signin&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=usflex&openid.mode=checkid_setup&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0
+                - generic [ref=f20e111]: Hello, sign in
+                - generic [ref=f20e113]: Account & Lists
+              - button "Expand Account and Lists" [ref=f20e114] [cursor=pointer]
+            - link "Returns & Orders" [ref=f20e115] [cursor=pointer]:
+              - /url: /gp/css/order-history?ref_=nav_orders_first
+              - generic [ref=f20e116]: Returns
+              - generic [ref=f20e117]: "& Orders"
+            - link "0 items in cart" [ref=f20e118] [cursor=pointer]:
+              - /url: /gp/cart/view.html?ref_=nav_cart
+              - generic [ref=f20e119]: "0"
+        - generic [ref=f20e125]:
+          - link "Sign in" [ref=f20e126] [cursor=pointer]:
+            - /url: https://www.amazon.com/ap/signin?openid.return_to=https%3A%2F%2Fwww.amazon.com%2Fs%3Fk%3Dwastewater%2Boperator%2Bcertification%2Bstudy%2Bguide%26i%3Dstripbooks%26ref_%3Dnav_custrec_signin&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=usflex&openid.mode=checkid_setup&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0
+          - generic [ref=f20e128]:
+            - text: New customer?
+            - link "New to Amazon? Start here to create an account" [ref=f20e129] [cursor=pointer]:
+              - /url: https://www.amazon.com/ap/register?openid.return_to=https%3A%2F%2Fwww.amazon.com%2Fs%2F%3F_encoding%3DUTF8%26i%3Dstripbooks%26k%3Dwastewater%2520operator%2520certification%2520study%2520guide%26ref_%3Dnav_custrec_newcust&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=usflex&openid.mode=checkid_setup&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0
+              - text: Start here.
+        - generic [ref=f20e134]:
+          - button "Open All Categories Menu" [ref=f20e136] [cursor=pointer]:
+            - generic [ref=f20e138]: All
+          - list [ref=f20e142]:
+            - listitem [ref=f20e143]:
+              - link "Today's Deals" [ref=f20e145] [cursor=pointer]:
+                - /url: /gp/goldbox?ref_=nav_cs_gb
+            - listitem [ref=f20e146]:
+              - link "Prime Video" [ref=f20e148] [cursor=pointer]:
+                - /url: /Amazon-Video/b/?ie=UTF8&node=2858778011&ref_=nav_cs_prime_video
+            - listitem [ref=f20e149]:
+              - link "Gift Cards" [ref=f20e151] [cursor=pointer]:
+                - /url: /gift-cards/b/?ie=UTF8&node=2238192011&ref_=nav_cs_gc
+            - listitem [ref=f20e152]:
+              - link "Sell" [ref=f20e154] [cursor=pointer]:
+                - /url: /b/?_encoding=UTF8&ld=AZUSSOA-sell&node=12766669011&ref_=nav_cs_sell
+            - listitem [ref=f20e155]:
+              - link "Customer Service" [ref=f20e157] [cursor=pointer]:
+                - /url: /gp/help/customer/display.html?nodeId=508510&ref_=nav_cs_customerservice
+            - listitem [ref=f20e158]:
+              - link "Registry" [ref=f20e160] [cursor=pointer]:
+                - /url: /gp/browse.html?node=16115931011&ref_=nav_cs_registry
+            - link "Click to call our Disability Customer Support line, or reach us directly at 1-888-283-1678" [ref=f20e161] [cursor=pointer]:
+              - /url: /gp/help/customer/accessibility
+              - text: Disability Customer Support
+        - navigation [ref=f20e167]:
+          - generic [ref=f20e168]:
+            - link "Books" [ref=f20e169] [cursor=pointer]:
+              - /url: /amz-books/store?ref=books_dsk_sn_books-logo-1b731
+              - img "Books" [ref=f20e170]
+            - link "Shop Books" [ref=f20e173] [cursor=pointer]:
+              - /url: /amz-books/store?ref=books_dsk_sn_USF_sb
+            - button "Categories" [ref=f20e175] [cursor=pointer]
+            - button "New & Trending" [ref=f20e178] [cursor=pointer]
+            - button "Deals" [ref=f20e181] [cursor=pointer]
+            - button "More" [ref=f20e184] [cursor=pointer]
+            - button "Your Books" [ref=f20e188] [cursor=pointer]
+        - dialog [ref=f20e190]
+    - generic [ref=f20e192]:
+      - heading [level=1] [ref=f20e195]:
+        - generic [ref=f20e196]:
+          - heading "1-16 of 304 results for \"wastewater operator certification study guide\"" [level=2] [ref=f20e199]
+          - generic [ref=f20e204]:
+            - generic [ref=f20e205]: "Sort by:"
+            - combobox "Sort by:" [ref=f20e206]:
+              - option "Featured" [selected]
+              - 'option "Price: Low to High"'
+              - 'option "Price: High to Low"'
+              - option "Avg. Customer Review"
+              - option "Publication Date"
+              - option "Most reviews"
+              - option "Best Sellers"
+            - generic [ref=f20e207] [cursor=pointer]: Sort by:Featured
+      - generic [ref=f20e211]:
+        - generic [ref=f20e213]:
+          - generic [ref=f20e215]:
+            - generic [ref=f20e217]:
+              - generic [ref=f20e220]:
+                - heading "Results" [level=2] [ref=f20e221]
+                - generic [ref=f20e222]: Check each product page for other buying options.
+              - generic:
+                - list:
+                  - listitem [ref=f20e223]:
+                    - generic [ref=f20e229]:
+                      - link [ref=f20e235] [cursor=pointer]:
+                        - /url: /Wastewater-Operator-Study-Guide-Certification/dp/B0FX24711B/ref=sr_1_1?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-1
+                      - generic [ref=f20e240]:
+                        - generic [ref=f20e241]:
+                          - link [ref=f20e242] [cursor=pointer]:
+                            - /url: /Wastewater-Operator-Study-Guide-Certification/dp/B0FX24711B/ref=sr_1_1?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-1
+                            - 'heading "Wastewater Operator Study Guide: Test Prep Mastery to Ace the Wastewater Treatment Operator Certification Exams (Evan Stan Wastewater Operator Complete Series)" [level=2] [ref=f20e243]'
+                          - generic [ref=f20e245]:
+                            - 'link "Book 2 of 2: Evan Stan Wastewater Operator Complete Series" [ref=f20e246] [cursor=pointer]':
+                              - /url: /dp/B0H7TCGN84?binding=paperback&searchxofy=true&ref_=dbs_s_bs_series_rwt_tpbk&qid=1786347743&sr=1-1
+                            - text: "| by Evan Stan | Oct 19, 2025"
+                        - generic [ref=f20e248]:
+                          - text: "5.0"
+                          - button "5.0 out of 5 stars, rating details" [ref=f20e250] [cursor=pointer]:
+                            - generic [ref=f20e251]: 5.0 out of 5 stars
+                          - link "1 ratings" [ref=f20e256] [cursor=pointer]:
+                            - /url: /Wastewater-Operator-Study-Guide-Certification/dp/B0FX24711B/ref=sr_1_1?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-1#customerReviews
+                            - text: (1)
+                        - generic [ref=f20e259]:
+                          - generic [ref=f20e260]:
+                            - link "Paperback" [ref=f20e262] [cursor=pointer]:
+                              - /url: /Wastewater-Operator-Study-Guide-Certification/dp/B0FX24711B/ref=sr_1_1?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-1
+                            - generic [ref=f20e264]:
+                              - generic [ref=f20e265]: Price, product page
+                              - link "INR 2,378.50" [ref=f20e266] [cursor=pointer]:
+                                - /url: /Wastewater-Operator-Study-Guide-Certification/dp/B0FX24711B/ref=sr_1_1?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-1
+                                - generic [ref=f20e267]:
+                                  - generic [ref=f20e268]: INR 2,378.50
+                                  - generic [ref=f20e269]:
+                                    - text: INR
+                                    - generic [ref=f20e270]:
+                                      - text: 2,378
+                                      - generic [ref=f20e271]: .
+                                    - text: "50"
+                          - generic [ref=f20e272]:
+                            - generic [ref=f20e273]: INR 1,121.20 delivery Aug 17 - 21
+                            - generic [ref=f20e279]: Ships to India
+                          - generic [ref=f20e293] [cursor=pointer]:
+                            - button "Add to cart" [ref=f20e294]
+                            - generic [ref=f20e295]: Add to cart
+                  - listitem [ref=f20e298]:
+                    - generic [ref=f20e306]:
+                      - link [ref=f20e312] [cursor=pointer]:
+                        - /url: /sspa/click?ie=UTF8&spc=MTozMTkxMTMxODYwMjI0MTI1OjE3ODYzNDc3NDM6c3BfYXRmOjMwMDc4NDMwMTUwNTYwMjo6MDo6&url=%2FWastewater-Treatment-Operator-Certification-Practice%2Fdp%2FB0DV5BZ9LR%2Fref%3Dsr_1_2_sspa%3Fdib%3DeyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg%26dib_tag%3Dse%26keywords%3Dwastewater%2Boperator%2Bcertification%2Bstudy%2Bguide%26qid%3D1786347743%26s%3Dbooks%26sr%3D1-2-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1
+                      - generic [ref=f20e317]:
+                        - generic [ref=f20e318]:
+                          - button "View Sponsored information or leave ad feedback" [ref=f20e321] [cursor=pointer]:
+                            - generic [ref=f20e322]: Sponsored
+                          - link [ref=f20e324] [cursor=pointer]:
+                            - /url: /sspa/click?ie=UTF8&spc=MTozMTkxMTMxODYwMjI0MTI1OjE3ODYzNDc3NDM6c3BfYXRmOjMwMDc4NDMwMTUwNTYwMjo6MDo6&url=%2FWastewater-Treatment-Operator-Certification-Practice%2Fdp%2FB0DV5BZ9LR%2Fref%3Dsr_1_2_sspa%3Fdib%3DeyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg%26dib_tag%3Dse%26keywords%3Dwastewater%2Boperator%2Bcertification%2Bstudy%2Bguide%26qid%3D1786347743%26s%3Dbooks%26sr%3D1-2-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1
+                            - 'heading "Sponsored Ad - Wastewater Treatment Operator Certification Practice Exams: Level 1 (Wastewater Treatment Operator Certification Practice Exams: Level 1 to Level 4)" [level=2] [ref=f20e325]': "Wastewater Treatment Operator Certification Practice Exams: Level 1 (Wastewater Treatment Operator Certification Practice Exams: Level 1 to Level 4)"
+                          - generic [ref=f20e327]:
+                            - 'link "Book 1 of 7: Wastewater Treatment Operator Certification Practice Exams: Level 1 to Level 4" [ref=f20e328] [cursor=pointer]':
+                              - /url: /dp/B0CLKB72CG?binding=paperback&searchxofy=true&ref_=dbs_s_bs_series_rwt_tpbk&qid=1786347743&sr=1-2
+                            - text: "| by"
+                            - link "Walter S. Cane" [ref=f20e329] [cursor=pointer]:
+                              - /url: /Walter-S-Cane/e/B0CWVLSJZ1?ref=sr_ntt_srch_lnk_2&qid=1786347743&sr=1-2
+                            - text: "| Jan 26, 2025"
+                        - generic [ref=f20e331]:
+                          - text: "4.4"
+                          - button "4.4 out of 5 stars, rating details" [ref=f20e333] [cursor=pointer]:
+                            - generic [ref=f20e334]: 4.4 out of 5 stars
+                          - link "33 ratings" [ref=f20e339] [cursor=pointer]:
+                            - /url: /sspa/click?ie=UTF8&spc=MTozMTkxMTMxODYwMjI0MTI1OjE3ODYzNDc3NDM6c3BfYXRmOjMwMDc4NDMwMTUwNTYwMjo6MDo6&url=%2FWastewater-Treatment-Operator-Certification-Practice%2Fdp%2FB0DV5BZ9LR%2Fref%3Dsr_1_2_sspa%3Fdib%3DeyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg%26dib_tag%3Dse%26keywords%3Dwastewater%2Boperator%2Bcertification%2Bstudy%2Bguide%26qid%3D1786347743%26s%3Dbooks%26sr%3D1-2-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1#customerReviews
+                            - text: (33)
+                        - generic [ref=f20e342]:
+                          - generic [ref=f20e343]:
+                            - link "Paperback" [ref=f20e345] [cursor=pointer]:
+                              - /url: /sspa/click?ie=UTF8&spc=MTozMTkxMTMxODYwMjI0MTI1OjE3ODYzNDc3NDM6c3BfYXRmOjMwMDc4NDMwMTUwNTYwMjo6MDo6&url=%2FWastewater-Treatment-Operator-Certification-Practice%2Fdp%2FB0DV5BZ9LR%2Fref%3Dsr_1_2_sspa%3Fdib%3DeyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg%26dib_tag%3Dse%26keywords%3Dwastewater%2Boperator%2Bcertification%2Bstudy%2Bguide%26qid%3D1786347743%26s%3Dbooks%26sr%3D1-2-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1
+                            - generic [ref=f20e347]:
+                              - generic [ref=f20e348]: Price, product page
+                              - link "INR 2,641.19" [ref=f20e349] [cursor=pointer]:
+                                - /url: /sspa/click?ie=UTF8&spc=MTozMTkxMTMxODYwMjI0MTI1OjE3ODYzNDc3NDM6c3BfYXRmOjMwMDc4NDMwMTUwNTYwMjo6MDo6&url=%2FWastewater-Treatment-Operator-Certification-Practice%2Fdp%2FB0DV5BZ9LR%2Fref%3Dsr_1_2_sspa%3Fdib%3DeyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg%26dib_tag%3Dse%26keywords%3Dwastewater%2Boperator%2Bcertification%2Bstudy%2Bguide%26qid%3D1786347743%26s%3Dbooks%26sr%3D1-2-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1
+                                - generic [ref=f20e350]:
+                                  - generic [ref=f20e351]: INR 2,641.19
+                                  - generic [ref=f20e352]:
+                                    - text: INR
+                                    - generic [ref=f20e353]:
+                                      - text: 2,641
+                                      - generic [ref=f20e354]: .
+                                    - text: "19"
+                          - generic [ref=f20e355]:
+                            - generic [ref=f20e356]: INR 1,189.72 delivery Aug 17 - 21
+                            - generic [ref=f20e362]: Ships to India
+                          - generic [ref=f20e376] [cursor=pointer]:
+                            - button "Add to cart" [ref=f20e377]
+                            - generic [ref=f20e378]: Add to cart
+                  - listitem [ref=f20e381]:
+                    - generic [ref=f20e389]:
+                      - link [ref=f20e395] [cursor=pointer]:
+                        - /url: /sspa/click?ie=UTF8&spc=MTozMTkxMTMxODYwMjI0MTI1OjE3ODYzNDc3NDM6c3BfYXRmOjMwMTIzMTYzMTc3NzAwMjo6MDo6&url=%2FWastewater-Collection-Operator-Certification-Practice%2Fdp%2FB0GTF26SZM%2Fref%3Dsr_1_3_sspa%3Fdib%3DeyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg%26dib_tag%3Dse%26keywords%3Dwastewater%2Boperator%2Bcertification%2Bstudy%2Bguide%26qid%3D1786347743%26s%3Dbooks%26sr%3D1-3-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1
+                      - generic [ref=f20e400]:
+                        - generic [ref=f20e401]:
+                          - button "View Sponsored information or leave ad feedback" [ref=f20e404] [cursor=pointer]:
+                            - generic [ref=f20e405]: Sponsored
+                          - link [ref=f20e407] [cursor=pointer]:
+                            - /url: /sspa/click?ie=UTF8&spc=MTozMTkxMTMxODYwMjI0MTI1OjE3ODYzNDc3NDM6c3BfYXRmOjMwMTIzMTYzMTc3NzAwMjo6MDo6&url=%2FWastewater-Collection-Operator-Certification-Practice%2Fdp%2FB0GTF26SZM%2Fref%3Dsr_1_3_sspa%3Fdib%3DeyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg%26dib_tag%3Dse%26keywords%3Dwastewater%2Boperator%2Bcertification%2Bstudy%2Bguide%26qid%3D1786347743%26s%3Dbooks%26sr%3D1-3-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1
+                            - 'heading "Sponsored Ad - Wastewater Collection Operator Certification Practice Exams: Level 2" [level=2] [ref=f20e408]': "Wastewater Collection Operator Certification Practice Exams: Level 2"
+                          - generic [ref=f20e410]:
+                            - text: by
+                            - link "Walter S. Cane" [ref=f20e411] [cursor=pointer]:
+                              - /url: /Walter-S-Cane/e/B0CWVLSJZ1?ref=sr_ntt_srch_lnk_3&qid=1786347743&sr=1-3
+                            - text: "| Mar 29, 2026"
+                        - generic [ref=f20e413]:
+                          - text: "5.0"
+                          - button "5.0 out of 5 stars, rating details" [ref=f20e415] [cursor=pointer]:
+                            - generic [ref=f20e416]: 5.0 out of 5 stars
+                          - link "2 ratings" [ref=f20e421] [cursor=pointer]:
+                            - /url: /sspa/click?ie=UTF8&spc=MTozMTkxMTMxODYwMjI0MTI1OjE3ODYzNDc3NDM6c3BfYXRmOjMwMTIzMTYzMTc3NzAwMjo6MDo6&url=%2FWastewater-Collection-Operator-Certification-Practice%2Fdp%2FB0GTF26SZM%2Fref%3Dsr_1_3_sspa%3Fdib%3DeyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg%26dib_tag%3Dse%26keywords%3Dwastewater%2Boperator%2Bcertification%2Bstudy%2Bguide%26qid%3D1786347743%26s%3Dbooks%26sr%3D1-3-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1#customerReviews
+                            - text: (2)
+                        - generic [ref=f20e424]:
+                          - generic [ref=f20e425]:
+                            - link "Paperback" [ref=f20e427] [cursor=pointer]:
+                              - /url: /sspa/click?ie=UTF8&spc=MTozMTkxMTMxODYwMjI0MTI1OjE3ODYzNDc3NDM6c3BfYXRmOjMwMTIzMTYzMTc3NzAwMjo6MDo6&url=%2FWastewater-Collection-Operator-Certification-Practice%2Fdp%2FB0GTF26SZM%2Fref%3Dsr_1_3_sspa%3Fdib%3DeyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg%26dib_tag%3Dse%26keywords%3Dwastewater%2Boperator%2Bcertification%2Bstudy%2Bguide%26qid%3D1786347743%26s%3Dbooks%26sr%3D1-3-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1
+                            - generic [ref=f20e429]:
+                              - generic [ref=f20e430]: Price, product page
+                              - link "INR 3,045.70" [ref=f20e431] [cursor=pointer]:
+                                - /url: /sspa/click?ie=UTF8&spc=MTozMTkxMTMxODYwMjI0MTI1OjE3ODYzNDc3NDM6c3BfYXRmOjMwMTIzMTYzMTc3NzAwMjo6MDo6&url=%2FWastewater-Collection-Operator-Certification-Practice%2Fdp%2FB0GTF26SZM%2Fref%3Dsr_1_3_sspa%3Fdib%3DeyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg%26dib_tag%3Dse%26keywords%3Dwastewater%2Boperator%2Bcertification%2Bstudy%2Bguide%26qid%3D1786347743%26s%3Dbooks%26sr%3D1-3-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1
+                                - generic [ref=f20e432]:
+                                  - generic [ref=f20e433]: INR 3,045.70
+                                  - generic [ref=f20e434]:
+                                    - text: INR
+                                    - generic [ref=f20e435]:
+                                      - text: 3,045
+                                      - generic [ref=f20e436]: .
+                                    - text: "70"
+                          - generic [ref=f20e437]:
+                            - generic [ref=f20e438]: INR 1,366.76 delivery Aug 17 - 21
+                            - generic [ref=f20e444]: Ships to India
+                          - generic [ref=f20e458] [cursor=pointer]:
+                            - button "Add to cart" [ref=f20e459]
+                            - generic [ref=f20e460]: Add to cart
+                  - listitem [ref=f20e463]:
+                    - generic [ref=f20e469]:
+                      - link [ref=f20e475] [cursor=pointer]:
+                        - /url: /Wastewater-Treatment-Operator-Certification-Practice/dp/B0DV5BZ9LR/ref=sr_1_4?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-4
+                      - generic [ref=f20e480]:
+                        - generic [ref=f20e481]:
+                          - link [ref=f20e482] [cursor=pointer]:
+                            - /url: /Wastewater-Treatment-Operator-Certification-Practice/dp/B0DV5BZ9LR/ref=sr_1_4?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-4
+                            - 'heading "Wastewater Treatment Operator Certification Practice Exams: Level 1 (Wastewater Treatment Operator Certification Practice Exams: Level 1 to Level 4)" [level=2] [ref=f20e483]'
+                          - generic [ref=f20e485]:
+                            - 'link "Book 1 of 7: Wastewater Treatment Operator Certification Practice Exams: Level 1 to Level 4" [ref=f20e486] [cursor=pointer]':
+                              - /url: /dp/B0CLKB72CG?binding=paperback&searchxofy=true&ref_=dbs_s_bs_series_rwt_tpbk&qid=1786347743&sr=1-4
+                            - text: "| by"
+                            - link "Walter S. Cane" [ref=f20e487] [cursor=pointer]:
+                              - /url: /Walter-S-Cane/e/B0CWVLSJZ1?ref=sr_ntt_srch_lnk_4&qid=1786347743&sr=1-4
+                            - text: "| Jan 26, 2025"
+                        - generic [ref=f20e489]:
+                          - text: "4.4"
+                          - button "4.4 out of 5 stars, rating details" [ref=f20e491] [cursor=pointer]:
+                            - generic [ref=f20e492]: 4.4 out of 5 stars
+                          - link "33 ratings" [ref=f20e497] [cursor=pointer]:
+                            - /url: /Wastewater-Treatment-Operator-Certification-Practice/dp/B0DV5BZ9LR/ref=sr_1_4?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-4#customerReviews
+                            - text: (33)
+                        - generic [ref=f20e500]:
+                          - generic [ref=f20e501]:
+                            - link "Paperback" [ref=f20e503] [cursor=pointer]:
+                              - /url: /Wastewater-Treatment-Operator-Certification-Practice/dp/B0DV5BZ9LR/ref=sr_1_4?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-4
+                            - generic [ref=f20e505]:
+                              - generic [ref=f20e506]: Price, product page
+                              - link "INR 2,641.19" [ref=f20e507] [cursor=pointer]:
+                                - /url: /Wastewater-Treatment-Operator-Certification-Practice/dp/B0DV5BZ9LR/ref=sr_1_4?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-4
+                                - generic [ref=f20e508]:
+                                  - generic [ref=f20e509]: INR 2,641.19
+                                  - generic [ref=f20e510]:
+                                    - text: INR
+                                    - generic [ref=f20e511]:
+                                      - text: 2,641
+                                      - generic [ref=f20e512]: .
+                                    - text: "19"
+                          - generic [ref=f20e513]:
+                            - generic [ref=f20e514]: INR 1,189.72 delivery Aug 17 - 21
+                            - generic [ref=f20e520]: Ships to India
+                          - generic [ref=f20e534] [cursor=pointer]:
+                            - button "Add to cart" [ref=f20e535]
+                            - generic [ref=f20e536]: Add to cart
+                          - generic [ref=f20e539]:
+                            - separator [ref=f20e540]
+                            - link "Kindle" [ref=f20e542] [cursor=pointer]:
+                              - /url: /Wastewater-Treatment-Operator-Certification-Practice-ebook/dp/B0DV4RQX39/ref=sr_1_4?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-4
+                            - generic [ref=f20e544]:
+                              - generic [ref=f20e545]: Price, product page
+                              - 'link "INR 950.83 Print List Price: INR 2,641.19 Print List Price: INR 2,641.19" [ref=f20e546] [cursor=pointer]':
+                                - /url: /Wastewater-Treatment-Operator-Certification-Practice-ebook/dp/B0DV4RQX39/ref=sr_1_4?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-4
+                                - generic [ref=f20e547]:
+                                  - generic [ref=f20e548]: INR 950.83
+                                  - generic [ref=f20e549]:
+                                    - text: INR
+                                    - generic [ref=f20e550]:
+                                      - text: "950"
+                                      - generic [ref=f20e551]: .
+                                    - text: "83"
+                                - generic [ref=f20e552]: "Print List Price: INR 2,641.19"
+                                - generic [ref=f20e553]:
+                                  - text: "Print List Price:"
+                                  - generic [ref=f20e554]:
+                                    - generic [ref=f20e555]: INR 2,641.19
+                                    - text: INR2,641.19
+                            - generic [ref=f20e560]: Available instantly
+                  - listitem [ref=f20e563]:
+                    - generic [ref=f20e569]:
+                      - link [ref=f20e575] [cursor=pointer]:
+                        - /url: /Wastewater-Operators-Preparing-Certification-Examination/dp/1572783338/ref=sr_1_5?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-5
+                      - generic [ref=f20e580]:
+                        - generic [ref=f20e581]:
+                          - link [ref=f20e582] [cursor=pointer]:
+                            - /url: /Wastewater-Operators-Preparing-Certification-Examination/dp/1572783338/ref=sr_1_5?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-5
+                            - heading "The Wastewater Operator's Guide to Preparing for the Certification Examination" [level=2] [ref=f20e583]
+                          - generic [ref=f20e585]:
+                            - text: by
+                            - link "Water Environment Federation" [ref=f20e586] [cursor=pointer]:
+                              - /url: /Water-Environment-Federation/e/B01N9FEOOU?ref=sr_ntt_srch_lnk_5&qid=1786347743&sr=1-5
+                            - text: ","
+                            - link "Association of Boards of Certification" [ref=f20e587] [cursor=pointer]:
+                              - /url: /Association-of-Boards-of-Certification/e/B0H136BXDJ?ref=sr_ntt_srch_lnk_5&qid=1786347743&sr=1-5
+                            - text: ", et al. | Jul 11, 2016"
+                        - generic [ref=f20e589]:
+                          - text: "4.4"
+                          - button "4.4 out of 5 stars, rating details" [ref=f20e591] [cursor=pointer]:
+                            - generic [ref=f20e592]: 4.4 out of 5 stars
+                          - link "48 ratings" [ref=f20e597] [cursor=pointer]:
+                            - /url: /Wastewater-Operators-Preparing-Certification-Examination/dp/1572783338/ref=sr_1_5?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-5#customerReviews
+                            - text: (48)
+                        - generic [ref=f20e600]:
+                          - generic [ref=f20e601]:
+                            - link "Paperback" [ref=f20e603] [cursor=pointer]:
+                              - /url: /Wastewater-Operators-Preparing-Certification-Examination/dp/1572783338/ref=sr_1_5?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-5
+                            - generic [ref=f20e605]:
+                              - generic [ref=f20e606]: Price, product page
+                              - 'link "INR 9,794.77 List: INR 10,944.52 List: INR 10,944.52" [ref=f20e607] [cursor=pointer]':
+                                - /url: /Wastewater-Operators-Preparing-Certification-Examination/dp/1572783338/ref=sr_1_5?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-5
+                                - generic [ref=f20e608]:
+                                  - generic [ref=f20e609]: INR 9,794.77
+                                  - generic [ref=f20e610]:
+                                    - text: INR
+                                    - generic [ref=f20e611]:
+                                      - text: 9,794
+                                      - generic [ref=f20e612]: .
+                                    - text: "77"
+                                - generic [ref=f20e613]: "List: INR 10,944.52"
+                                - generic [ref=f20e614]:
+                                  - text: "List:"
+                                  - generic [ref=f20e615]:
+                                    - generic [ref=f20e616]: INR 10,944.52
+                                    - text: INR10,944.52
+                          - generic [ref=f20e617]:
+                            - generic [ref=f20e618]: INR 1,043.15 delivery Fri, Aug 21
+                            - generic [ref=f20e624]: Ships to India
+                            - generic "Only 8 left in stock (more on the way)." [ref=f20e626]
+                          - generic [ref=f20e640] [cursor=pointer]:
+                            - button "Add to cart" [ref=f20e641]
+                            - generic [ref=f20e642]: Add to cart
+                          - generic [ref=f20e644]:
+                            - text: More Buying ChoicesINR 6,510.18
+                            - link "(11+ used & new offers)" [ref=f20e646] [cursor=pointer]:
+                              - /url: /gp/offer-listing/1572783338/ref=sr_1_5_olp?s=books&keywords=wastewater+operator+certification+study+guide&dib_tag=se&dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&qid=1786347743&sr=1-5
+            - generic [ref=f20e652]:
+              - generic [ref=f20e657]:
+                - heading "More Engineering books" [level=2] [ref=f20e659]
+                - button "View Sponsored information or leave ad feedback" [ref=f20e662] [cursor=pointer]: Sponsored
+              - region "More Engineering books" [ref=f20e664]:
+                - list [ref=f20e670]:
+                  - listitem "1 of 8" [ref=f20e671]:
+                    - generic [ref=f20e677]:
+                      - link [ref=f20e680] [cursor=pointer]:
+                        - /url: /sspa/click?ie=UTF8&spc=MToxNTQyNjExODE0MzU1MTA0OjE3ODYzNDc3NDM6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMTIzMTYzMTc3NzAwMjo6MDo6&url=%2FWastewater-Collection-Operator-Certification-Practice%2Fdp%2FB0GTF26SZM%2Fref%3Dsxin_18_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.54c40734-3ec6-461c-803a-29a3979ad79e%253Aamzn1.sym.54c40734-3ec6-461c-803a-29a3979ad79e%26cv_ct_cx%3Dwastewater%2Boperator%2Bcertification%2Bstudy%2Bguide%26keywords%3Dwastewater%2Boperator%2Bcertification%2Bstudy%2Bguide%26pd_rd_i%3DB0GTF26SZM%26pd_rd_r%3Dd4a40d75-a2e8-4092-a215-ecbff928e4dd%26pd_rd_w%3DSnVtt%26pd_rd_wg%3Df9I9D%26pf_rd_p%3D54c40734-3ec6-461c-803a-29a3979ad79e%26pf_rd_r%3D20V917XC60Q7TRMRPD12%26qid%3D1786347743%26s%3Dbooks%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sr%3D1-1-6caf8c80-d701-4184-90ff-f670949d61c2-spons%26aref%3DhIrYtfGNol%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=hIrYtfGNol
+                      - generic [ref=f20e683]:
+                        - generic [ref=f20e684]:
+                          - link [ref=f20e685] [cursor=pointer]:
+                            - /url: /sspa/click?ie=UTF8&spc=MToxNTQyNjExODE0MzU1MTA0OjE3ODYzNDc3NDM6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMTIzMTYzMTc3NzAwMjo6MDo6&url=%2FWastewater-Collection-Operator-Certification-Practice%2Fdp%2FB0GTF26SZM%2Fref%3Dsxin_18_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.54c40734-3ec6-461c-803a-29a3979ad79e%253Aamzn1.sym.54c40734-3ec6-461c-803a-29a3979ad79e%26cv_ct_cx%3Dwastewater%2Boperator%2Bcertification%2Bstudy%2Bguide%26keywords%3Dwastewater%2Boperator%2Bcertification%2Bstudy%2Bguide%26pd_rd_i%3DB0GTF26SZM%26pd_rd_r%3Dd4a40d75-a2e8-4092-a215-ecbff928e4dd%26pd_rd_w%3DSnVtt%26pd_rd_wg%3Df9I9D%26pf_rd_p%3D54c40734-3ec6-461c-803a-29a3979ad79e%26pf_rd_r%3D20V917XC60Q7TRMRPD12%26qid%3D1786347743%26s%3Dbooks%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sr%3D1-1-6caf8c80-d701-4184-90ff-f670949d61c2-spons%26aref%3DhIrYtfGNol%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=hIrYtfGNol
+                            - 'heading "Sponsored Ad - Wastewater Collection Operator Certification Practice Exams: Level 2" [level=2] [ref=f20e686]': "Wastewater Collection Operator Certification Practice Exams: Level 2"
+                          - generic [ref=f20e688]:
+                            - text: by
+                            - link "Walter S. Cane" [ref=f20e689] [cursor=pointer]:
+                              - /url: /Walter-S-Cane/e/B0CWVLSJZ1?ref=sxin_18_pa_sp_search_thematic&qid=1786347743&sr=1-1-6caf8c80-d701-4184-90ff-f670949d61c2
+                        - generic [ref=f20e691]:
+                          - text: "5.0"
+                          - button "5.0 out of 5 stars, rating details" [ref=f20e693] [cursor=pointer]:
+                            - generic [ref=f20e694]: 5.0 out of 5 stars
+                          - link "2 ratings" [ref=f20e699] [cursor=pointer]:
+                            - /url: /sspa/click?ie=UTF8&spc=MToxNTQyNjExODE0MzU1MTA0OjE3ODYzNDc3NDM6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMTIzMTYzMTc3NzAwMjo6MDo6&url=%2FWastewater-Collection-Operator-Certification-Practice%2Fdp%2FB0GTF26SZM%2Fref%3Dsxin_18_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.54c40734-3ec6-461c-803a-29a3979ad79e%253Aamzn1.sym.54c40734-3ec6-461c-803a-29a3979ad79e%26cv_ct_cx%3Dwastewater%2Boperator%2Bcertification%2Bstudy%2Bguide%26keywords%3Dwastewater%2Boperator%2Bcertification%2Bstudy%2Bguide%26pd_rd_i%3DB0GTF26SZM%26pd_rd_r%3Dd4a40d75-a2e8-4092-a215-ecbff928e4dd%26pd_rd_w%3DSnVtt%26pd_rd_wg%3Df9I9D%26pf_rd_p%3D54c40734-3ec6-461c-803a-29a3979ad79e%26pf_rd_r%3D20V917XC60Q7TRMRPD12%26qid%3D1786347743%26s%3Dbooks%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sr%3D1-1-6caf8c80-d701-4184-90ff-f670949d61c2-spons%26aref%3DhIrYtfGNol%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=hIrYtfGNol#customerReviews
+                            - text: (2)
+                        - generic [ref=f20e700]:
+                          - link "Paperback" [ref=f20e702] [cursor=pointer]:
+                            - /url: /sspa/click?ie=UTF8&spc=MToxNTQyNjExODE0MzU1MTA0OjE3ODYzNDc3NDM6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMTIzMTYzMTc3NzAwMjo6MDo6&url=%2FWastewater-Collection-Operator-Certification-Practice%2Fdp%2FB0GTF26SZM%2Fref%3Dsxin_18_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.54c40734-3ec6-461c-803a-29a3979ad79e%253Aamzn1.sym.54c40734-3ec6-461c-803a-29a3979ad79e%26cv_ct_cx%3Dwastewater%2Boperator%2Bcertification%2Bstudy%2Bguide%26keywords%3Dwastewater%2Boperator%2Bcertification%2Bstudy%2Bguide%26pd_rd_i%3DB0GTF26SZM%26pd_rd_r%3Dd4a40d75-a2e8-4092-a215-ecbff928e4dd%26pd_rd_w%3DSnVtt%26pd_rd_wg%3Df9I9D%26pf_rd_p%3D54c40734-3ec6-461c-803a-29a3979ad79e%26pf_rd_r%3D20V917XC60Q7TRMRPD12%26qid%3D1786347743%26s%3Dbooks%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sr%3D1-1-6caf8c80-d701-4184-90ff-f670949d61c2-spons%26aref%3DhIrYtfGNol%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=hIrYtfGNol
+                          - generic [ref=f20e704]:
+                            - generic [ref=f20e705]: Price, product page
+                            - link "INR 3,045.70" [ref=f20e706] [cursor=pointer]:
+                              - /url: /sspa/click?ie=UTF8&spc=MToxNTQyNjExODE0MzU1MTA0OjE3ODYzNDc3NDM6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMTIzMTYzMTc3NzAwMjo6MDo6&url=%2FWastewater-Collection-Operator-Certification-Practice%2Fdp%2FB0GTF26SZM%2Fref%3Dsxin_18_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.54c40734-3ec6-461c-803a-29a3979ad79e%253Aamzn1.sym.54c40734-3ec6-461c-803a-29a3979ad79e%26cv_ct_cx%3Dwastewater%2Boperator%2Bcertification%2Bstudy%2Bguide%26keywords%3Dwastewater%2Boperator%2Bcertification%2Bstudy%2Bguide%26pd_rd_i%3DB0GTF26SZM%26pd_rd_r%3Dd4a40d75-a2e8-4092-a215-ecbff928e4dd%26pd_rd_w%3DSnVtt%26pd_rd_wg%3Df9I9D%26pf_rd_p%3D54c40734-3ec6-461c-803a-29a3979ad79e%26pf_rd_r%3D20V917XC60Q7TRMRPD12%26qid%3D1786347743%26s%3Dbooks%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sr%3D1-1-6caf8c80-d701-4184-90ff-f670949d61c2-spons%26aref%3DhIrYtfGNol%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=hIrYtfGNol
+                              - generic [ref=f20e707]:
+                                - generic [ref=f20e708]: INR 3,045.70
+                                - generic [ref=f20e709]:
+                                  - text: INR
+                                  - generic [ref=f20e710]:
+                                    - text: 3,045
+                                    - generic [ref=f20e711]: .
+                                  - text: "70"
+                        - generic [ref=f20e712]: INR 1,366.76 delivery Aug 17 - 21
+                        - generic [ref=f20e733] [cursor=pointer]:
+                          - button "Add to cart" [ref=f20e734]
+                          - generic [ref=f20e735]: Add to cart
+                  - listitem "2 of 8" [ref=f20e736]:
+                    - generic [ref=f20e742]:
+                      - link [ref=f20e745] [cursor=pointer]:
+                        - /url: /sspa/click?ie=UTF8&spc=MToxNTQyNjExODE0MzU1MTA0OjE3ODYzNDc3NDM6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDc4MzUzNzQyNzAwMjo6MTo6&url=%2FWastewater-Treatment-Operator-Certification-Practice%2Fdp%2FB0DV5CX2SB%2Fref%3Dsxin_18_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.54c40734-3ec6-461c-803a-29a3979ad79e%253Aamzn1.sym.54c40734-3ec6-461c-803a-29a3979ad79e%26cv_ct_cx%3Dwastewater%2Boperator%2Bcertification%2Bstudy%2Bguide%26keywords%3Dwastewater%2Boperator%2Bcertification%2Bstudy%2Bguide%26pd_rd_i%3DB0DV5CX2SB%26pd_rd_r%3Dd4a40d75-a2e8-4092-a215-ecbff928e4dd%26pd_rd_w%3DSnVtt%26pd_rd_wg%3Df9I9D%26pf_rd_p%3D54c40734-3ec6-461c-803a-29a3979ad79e%26pf_rd_r%3D20V917XC60Q7TRMRPD12%26qid%3D1786347743%26s%3Dbooks%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sr%3D1-2-6caf8c80-d701-4184-90ff-f670949d61c2-spons%26aref%3DGISQno4ddP%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=GISQno4ddP
+                      - generic [ref=f20e748]:
+                        - generic [ref=f20e749]:
+                          - link [ref=f20e750] [cursor=pointer]:
+                            - /url: /sspa/click?ie=UTF8&spc=MToxNTQyNjExODE0MzU1MTA0OjE3ODYzNDc3NDM6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDc4MzUzNzQyNzAwMjo6MTo6&url=%2FWastewater-Treatment-Operator-Certification-Practice%2Fdp%2FB0DV5CX2SB%2Fref%3Dsxin_18_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.54c40734-3ec6-461c-803a-29a3979ad79e%253Aamzn1.sym.54c40734-3ec6-461c-803a-29a3979ad79e%26cv_ct_cx%3Dwastewater%2Boperator%2Bcertification%2Bstudy%2Bguide%26keywords%3Dwastewater%2Boperator%2Bcertification%2Bstudy%2Bguide%26pd_rd_i%3DB0DV5CX2SB%26pd_rd_r%3Dd4a40d75-a2e8-4092-a215-ecbff928e4dd%26pd_rd_w%3DSnVtt%26pd_rd_wg%3Df9I9D%26pf_rd_p%3D54c40734-3ec6-461c-803a-29a3979ad79e%26pf_rd_r%3D20V917XC60Q7TRMRPD12%26qid%3D1786347743%26s%3Dbooks%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sr%3D1-2-6caf8c80-d701-4184-90ff-f670949d61c2-spons%26aref%3DGISQno4ddP%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=GISQno4ddP
+                            - 'heading "Sponsored Ad - Wastewater Treatment Operator Certification Practice Exams: Level 4 (Wastewater Treatment Operator Certification Practice Exams: Level 1 to Level 4)" [level=2] [ref=f20e751]': "Wastewater Treatment Operator Certification Practice Exams: Level 4 (Wastewater Treatment Operator Certification Practice Exams: Level 1 to Level 4)"
+                          - 'link "Book 4 of 7: Wastewater Treatment Operator Certification Practice Exams: Level 1 to Level 4" [ref=f20e754] [cursor=pointer]':
+                            - /url: /dp/B0CLKB72CG?binding=paperback&searchxofy=true&ref_=dbs_s_bs_series_rwt_tpbk&qid=1786347743&sr=1-2-6caf8c80-d701-4184-90ff-f670949d61c2
+                        - generic [ref=f20e756]:
+                          - text: "4.8"
+                          - button "4.8 out of 5 stars, rating details" [ref=f20e758] [cursor=pointer]:
+                            - generic [ref=f20e759]: 4.8 out of 5 stars
+                          - link "9 ratings" [ref=f20e764] [cursor=pointer]:
+                            - /url: /sspa/click?ie=UTF8&spc=MToxNTQyNjExODE0MzU1MTA0OjE3ODYzNDc3NDM6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDc4MzUzNzQyNzAwMjo6MTo6&url=%2FWastewater-Treatment-Operator-Certification-Practice%2Fdp%2FB0DV5CX2SB%2Fref%3Dsxin_18_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.54c40734-3ec6-461c-803a-29a3979ad79e%253Aamzn1.sym.54c40734-3ec6-461c-803a-29a3979ad79e%26cv_ct_cx%3Dwastewater%2Boperator%2Bcertification%2Bstudy%2Bguide%26keywords%3Dwastewater%2Boperator%2Bcertification%2Bstudy%2Bguide%26pd_rd_i%3DB0DV5CX2SB%26pd_rd_r%3Dd4a40d75-a2e8-4092-a215-ecbff928e4dd%26pd_rd_w%3DSnVtt%26pd_rd_wg%3Df9I9D%26pf_rd_p%3D54c40734-3ec6-461c-803a-29a3979ad79e%26pf_rd_r%3D20V917XC60Q7TRMRPD12%26qid%3D1786347743%26s%3Dbooks%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sr%3D1-2-6caf8c80-d701-4184-90ff-f670949d61c2-spons%26aref%3DGISQno4ddP%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=GISQno4ddP#customerReviews
+                            - text: (9)
+                        - generic [ref=f20e765]:
+                          - link "Paperback" [ref=f20e767] [cursor=pointer]:
+                            - /url: /sspa/click?ie=UTF8&spc=MToxNTQyNjExODE0MzU1MTA0OjE3ODYzNDc3NDM6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDc4MzUzNzQyNzAwMjo6MTo6&url=%2FWastewater-Treatment-Operator-Certification-Practice%2Fdp%2FB0DV5CX2SB%2Fref%3Dsxin_18_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.54c40734-3ec6-461c-803a-29a3979ad79e%253Aamzn1.sym.54c40734-3ec6-461c-803a-29a3979ad79e%26cv_ct_cx%3Dwastewater%2Boperator%2Bcertification%2Bstudy%2Bguide%26keywords%3Dwastewater%2Boperator%2Bcertification%2Bstudy%2Bguide%26pd_rd_i%3DB0DV5CX2SB%26pd_rd_r%3Dd4a40d75-a2e8-4092-a215-ecbff928e4dd%26pd_rd_w%3DSnVtt%26pd_rd_wg%3Df9I9D%26pf_rd_p%3D54c40734-3ec6-461c-803a-29a3979ad79e%26pf_rd_r%3D20V917XC60Q7TRMRPD12%26qid%3D1786347743%26s%3Dbooks%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sr%3D1-2-6caf8c80-d701-4184-90ff-f670949d61c2-spons%26aref%3DGISQno4ddP%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=GISQno4ddP
+                          - generic [ref=f20e769]:
+                            - generic [ref=f20e770]: Price, product page
+                            - link "INR 3,139.92" [ref=f20e771] [cursor=pointer]:
+                              - /url: /sspa/click?ie=UTF8&spc=MToxNTQyNjExODE0MzU1MTA0OjE3ODYzNDc3NDM6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDc4MzUzNzQyNzAwMjo6MTo6&url=%2FWastewater-Treatment-Operator-Certification-Practice%2Fdp%2FB0DV5CX2SB%2Fref%3Dsxin_18_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.54c40734-3ec6-461c-803a-29a3979ad79e%253Aamzn1.sym.54c40734-3ec6-461c-803a-29a3979ad79e%26cv_ct_cx%3Dwastewater%2Boperator%2Bcertification%2Bstudy%2Bguide%26keywords%3Dwastewater%2Boperator%2Bcertification%2Bstudy%2Bguide%26pd_rd_i%3DB0DV5CX2SB%26pd_rd_r%3Dd4a40d75-a2e8-4092-a215-ecbff928e4dd%26pd_rd_w%3DSnVtt%26pd_rd_wg%3Df9I9D%26pf_rd_p%3D54c40734-3ec6-461c-803a-29a3979ad79e%26pf_rd_r%3D20V917XC60Q7TRMRPD12%26qid%3D1786347743%26s%3Dbooks%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sr%3D1-2-6caf8c80-d701-4184-90ff-f670949d61c2-spons%26aref%3DGISQno4ddP%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=GISQno4ddP
+                              - generic [ref=f20e772]:
+                                - generic [ref=f20e773]: INR 3,139.92
+                                - generic [ref=f20e774]:
+                                  - text: INR
+                                  - generic [ref=f20e775]:
+                                    - text: 3,139
+                                    - generic [ref=f20e776]: .
+                                  - text: "92"
+                        - generic [ref=f20e777]: INR 1,381.98 delivery Aug 17 - 21
+                        - generic [ref=f20e798] [cursor=pointer]:
+                          - button "Add to cart" [ref=f20e799]
+                          - generic [ref=f20e800]: Add to cart
+                  - listitem "3 of 8" [ref=f20e801]:
+                    - generic [ref=f20e807]:
+                      - link [ref=f20e810] [cursor=pointer]:
+                        - /url: /sspa/click?ie=UTF8&spc=MToxNTQyNjExODE0MzU1MTA0OjE3ODYzNDc3NDM6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDc4MzUzNzQyNzIwMjo6Mjo6&url=%2FWastewater-Treatment-Operator-Certification-Practice%2Fdp%2FB0DV5G6JG8%2Fref%3Dsxin_18_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.54c40734-3ec6-461c-803a-29a3979ad79e%253Aamzn1.sym.54c40734-3ec6-461c-803a-29a3979ad79e%26cv_ct_cx%3Dwastewater%2Boperator%2Bcertification%2Bstudy%2Bguide%26keywords%3Dwastewater%2Boperator%2Bcertification%2Bstudy%2Bguide%26pd_rd_i%3DB0DV5G6JG8%26pd_rd_r%3Dd4a40d75-a2e8-4092-a215-ecbff928e4dd%26pd_rd_w%3DSnVtt%26pd_rd_wg%3Df9I9D%26pf_rd_p%3D54c40734-3ec6-461c-803a-29a3979ad79e%26pf_rd_r%3D20V917XC60Q7TRMRPD12%26qid%3D1786347743%26s%3Dbooks%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sr%3D1-3-6caf8c80-d701-4184-90ff-f670949d61c2-spons%26aref%3DVzJLWDzaot%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=VzJLWDzaot
+                      - generic [ref=f20e813]:
+                        - generic [ref=f20e814]:
+                          - link [ref=f20e815] [cursor=pointer]:
+                            - /url: /sspa/click?ie=UTF8&spc=MToxNTQyNjExODE0MzU1MTA0OjE3ODYzNDc3NDM6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDc4MzUzNzQyNzIwMjo6Mjo6&url=%2FWastewater-Treatment-Operator-Certification-Practice%2Fdp%2FB0DV5G6JG8%2Fref%3Dsxin_18_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.54c40734-3ec6-461c-803a-29a3979ad79e%253Aamzn1.sym.54c40734-3ec6-461c-803a-29a3979ad79e%26cv_ct_cx%3Dwastewater%2Boperator%2Bcertification%2Bstudy%2Bguide%26keywords%3Dwastewater%2Boperator%2Bcertification%2Bstudy%2Bguide%26pd_rd_i%3DB0DV5G6JG8%26pd_rd_r%3Dd4a40d75-a2e8-4092-a215-ecbff928e4dd%26pd_rd_w%3DSnVtt%26pd_rd_wg%3Df9I9D%26pf_rd_p%3D54c40734-3ec6-461c-803a-29a3979ad79e%26pf_rd_r%3D20V917XC60Q7TRMRPD12%26qid%3D1786347743%26s%3Dbooks%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sr%3D1-3-6caf8c80-d701-4184-90ff-f670949d61c2-spons%26aref%3DVzJLWDzaot%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=VzJLWDzaot
+                            - 'heading "Sponsored Ad - Wastewater Treatment Operator Certification Practice Exams: Level 3 and Level 4" [level=2] [ref=f20e816]': "Wastewater Treatment Operator Certification Practice Exams: Level 3 and Level 4"
+                          - 'link "Book 6 of 7: Wastewater Treatment Operator Certification Practice Exams: Level 1 to Level 4" [ref=f20e819] [cursor=pointer]':
+                            - /url: /dp/B0CLKB72CG?binding=paperback&searchxofy=true&ref_=dbs_s_bs_series_rwt_tpbk&qid=1786347743&sr=1-3-6caf8c80-d701-4184-90ff-f670949d61c2
+                        - generic [ref=f20e821]:
+                          - text: "5.0"
+                          - button "5.0 out of 5 stars, rating details" [ref=f20e823] [cursor=pointer]:
+                            - generic [ref=f20e824]: 5.0 out of 5 stars
+                          - link "2 ratings" [ref=f20e829] [cursor=pointer]:
+                            - /url: /sspa/click?ie=UTF8&spc=MToxNTQyNjExODE0MzU1MTA0OjE3ODYzNDc3NDM6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDc4MzUzNzQyNzIwMjo6Mjo6&url=%2FWastewater-Treatment-Operator-Certification-Practice%2Fdp%2FB0DV5G6JG8%2Fref%3Dsxin_18_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.54c40734-3ec6-461c-803a-29a3979ad79e%253Aamzn1.sym.54c40734-3ec6-461c-803a-29a3979ad79e%26cv_ct_cx%3Dwastewater%2Boperator%2Bcertification%2Bstudy%2Bguide%26keywords%3Dwastewater%2Boperator%2Bcertification%2Bstudy%2Bguide%26pd_rd_i%3DB0DV5G6JG8%26pd_rd_r%3Dd4a40d75-a2e8-4092-a215-ecbff928e4dd%26pd_rd_w%3DSnVtt%26pd_rd_wg%3Df9I9D%26pf_rd_p%3D54c40734-3ec6-461c-803a-29a3979ad79e%26pf_rd_r%3D20V917XC60Q7TRMRPD12%26qid%3D1786347743%26s%3Dbooks%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sr%3D1-3-6caf8c80-d701-4184-90ff-f670949d61c2-spons%26aref%3DVzJLWDzaot%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=VzJLWDzaot#customerReviews
+                            - text: (2)
+                        - generic [ref=f20e830]:
+                          - link "Paperback" [ref=f20e832] [cursor=pointer]:
+                            - /url: /sspa/click?ie=UTF8&spc=MToxNTQyNjExODE0MzU1MTA0OjE3ODYzNDc3NDM6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDc4MzUzNzQyNzIwMjo6Mjo6&url=%2FWastewater-Treatment-Operator-Certification-Practice%2Fdp%2FB0DV5G6JG8%2Fref%3Dsxin_18_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.54c40734-3ec6-461c-803a-29a3979ad79e%253Aamzn1.sym.54c40734-3ec6-461c-803a-29a3979ad79e%26cv_ct_cx%3Dwastewater%2Boperator%2Bcertification%2Bstudy%2Bguide%26keywords%3Dwastewater%2Boperator%2Bcertification%2Bstudy%2Bguide%26pd_rd_i%3DB0DV5G6JG8%26pd_rd_r%3Dd4a40d75-a2e8-4092-a215-ecbff928e4dd%26pd_rd_w%3DSnVtt%26pd_rd_wg%3Df9I9D%26pf_rd_p%3D54c40734-3ec6-461c-803a-29a3979ad79e%26pf_rd_r%3D20V917XC60Q7TRMRPD12%26qid%3D1786347743%26s%3Dbooks%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sr%3D1-3-6caf8c80-d701-4184-90ff-f670949d61c2-spons%26aref%3DVzJLWDzaot%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=VzJLWDzaot
+                          - generic [ref=f20e834]:
+                            - generic [ref=f20e835]: Price, product page
+                            - link "INR 4,317.27" [ref=f20e836] [cursor=pointer]:
+                              - /url: /sspa/click?ie=UTF8&spc=MToxNTQyNjExODE0MzU1MTA0OjE3ODYzNDc3NDM6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDc4MzUzNzQyNzIwMjo6Mjo6&url=%2FWastewater-Treatment-Operator-Certification-Practice%2Fdp%2FB0DV5G6JG8%2Fref%3Dsxin_18_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.54c40734-3ec6-461c-803a-29a3979ad79e%253Aamzn1.sym.54c40734-3ec6-461c-803a-29a3979ad79e%26cv_ct_cx%3Dwastewater%2Boperator%2Bcertification%2Bstudy%2Bguide%26keywords%3Dwastewater%2Boperator%2Bcertification%2Bstudy%2Bguide%26pd_rd_i%3DB0DV5G6JG8%26pd_rd_r%3Dd4a40d75-a2e8-4092-a215-ecbff928e4dd%26pd_rd_w%3DSnVtt%26pd_rd_wg%3Df9I9D%26pf_rd_p%3D54c40734-3ec6-461c-803a-29a3979ad79e%26pf_rd_r%3D20V917XC60Q7TRMRPD12%26qid%3D1786347743%26s%3Dbooks%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sr%3D1-3-6caf8c80-d701-4184-90ff-f670949d61c2-spons%26aref%3DVzJLWDzaot%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=VzJLWDzaot
+                              - generic [ref=f20e837]:
+                                - generic [ref=f20e838]: INR 4,317.27
+                                - generic [ref=f20e839]:
+                                  - text: INR
+                                  - generic [ref=f20e840]:
+                                    - text: 4,317
+                                    - generic [ref=f20e841]: .
+                                  - text: "27"
+                        - generic [ref=f20e842]: INR 1,809.33 delivery Aug 17 - 21
+                        - generic [ref=f20e863] [cursor=pointer]:
+                          - button "Add to cart" [ref=f20e864]
+                          - generic [ref=f20e865]: Add to cart
+                  - listitem "4 of 8" [ref=f20e866]:
+                    - generic [ref=f20e872]:
+                      - link [ref=f20e875] [cursor=pointer]:
+                        - /url: /sspa/click?ie=UTF8&spc=MToxNTQyNjExODE0MzU1MTA0OjE3ODYzNDc3NDM6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDc4MzUzNzQyNzEwMjo6Mzo6&url=%2FWastewater-Treatment-Operator-Certification-Practice%2Fdp%2FB0DV5GFKJY%2Fref%3Dsxin_18_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.54c40734-3ec6-461c-803a-29a3979ad79e%253Aamzn1.sym.54c40734-3ec6-461c-803a-29a3979ad79e%26cv_ct_cx%3Dwastewater%2Boperator%2Bcertification%2Bstudy%2Bguide%26keywords%3Dwastewater%2Boperator%2Bcertification%2Bstudy%2Bguide%26pd_rd_i%3DB0DV5GFKJY%26pd_rd_r%3Dd4a40d75-a2e8-4092-a215-ecbff928e4dd%26pd_rd_w%3DSnVtt%26pd_rd_wg%3Df9I9D%26pf_rd_p%3D54c40734-3ec6-461c-803a-29a3979ad79e%26pf_rd_r%3D20V917XC60Q7TRMRPD12%26qid%3D1786347743%26s%3Dbooks%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sr%3D1-4-6caf8c80-d701-4184-90ff-f670949d61c2-spons%26aref%3Djh4WYsvXeO%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=jh4WYsvXeO
+                      - generic [ref=f20e878]:
+                        - generic [ref=f20e879]:
+                          - link [ref=f20e880] [cursor=pointer]:
+                            - /url: /sspa/click?ie=UTF8&spc=MToxNTQyNjExODE0MzU1MTA0OjE3ODYzNDc3NDM6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDc4MzUzNzQyNzEwMjo6Mzo6&url=%2FWastewater-Treatment-Operator-Certification-Practice%2Fdp%2FB0DV5GFKJY%2Fref%3Dsxin_18_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.54c40734-3ec6-461c-803a-29a3979ad79e%253Aamzn1.sym.54c40734-3ec6-461c-803a-29a3979ad79e%26cv_ct_cx%3Dwastewater%2Boperator%2Bcertification%2Bstudy%2Bguide%26keywords%3Dwastewater%2Boperator%2Bcertification%2Bstudy%2Bguide%26pd_rd_i%3DB0DV5GFKJY%26pd_rd_r%3Dd4a40d75-a2e8-4092-a215-ecbff928e4dd%26pd_rd_w%3DSnVtt%26pd_rd_wg%3Df9I9D%26pf_rd_p%3D54c40734-3ec6-461c-803a-29a3979ad79e%26pf_rd_r%3D20V917XC60Q7TRMRPD12%26qid%3D1786347743%26s%3Dbooks%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sr%3D1-4-6caf8c80-d701-4184-90ff-f670949d61c2-spons%26aref%3Djh4WYsvXeO%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=jh4WYsvXeO
+                            - 'heading "Sponsored Ad - Wastewater Treatment Operator Certification Practice Exams: Level 1 and Level 2" [level=2] [ref=f20e881]': "Wastewater Treatment Operator Certification Practice Exams: Level 1 and Level 2"
+                          - 'link "Book 5 of 7: Wastewater Treatment Operator Certification Practice Exams: Level 1 to Level 4" [ref=f20e884] [cursor=pointer]':
+                            - /url: /dp/B0CLKB72CG?binding=paperback&searchxofy=true&ref_=dbs_s_bs_series_rwt_tpbk&qid=1786347743&sr=1-4-6caf8c80-d701-4184-90ff-f670949d61c2
+                        - generic [ref=f20e886]:
+                          - text: "4.9"
+                          - button "4.9 out of 5 stars, rating details" [ref=f20e888] [cursor=pointer]:
+                            - generic [ref=f20e889]: 4.9 out of 5 stars
+                          - link "12 ratings" [ref=f20e894] [cursor=pointer]:
+                            - /url: /sspa/click?ie=UTF8&spc=MToxNTQyNjExODE0MzU1MTA0OjE3ODYzNDc3NDM6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDc4MzUzNzQyNzEwMjo6Mzo6&url=%2FWastewater-Treatment-Operator-Certification-Practice%2Fdp%2FB0DV5GFKJY%2Fref%3Dsxin_18_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.54c40734-3ec6-461c-803a-29a3979ad79e%253Aamzn1.sym.54c40734-3ec6-461c-803a-29a3979ad79e%26cv_ct_cx%3Dwastewater%2Boperator%2Bcertification%2Bstudy%2Bguide%26keywords%3Dwastewater%2Boperator%2Bcertification%2Bstudy%2Bguide%26pd_rd_i%3DB0DV5GFKJY%26pd_rd_r%3Dd4a40d75-a2e8-4092-a215-ecbff928e4dd%26pd_rd_w%3DSnVtt%26pd_rd_wg%3Df9I9D%26pf_rd_p%3D54c40734-3ec6-461c-803a-29a3979ad79e%26pf_rd_r%3D20V917XC60Q7TRMRPD12%26qid%3D1786347743%26s%3Dbooks%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sr%3D1-4-6caf8c80-d701-4184-90ff-f670949d61c2-spons%26aref%3Djh4WYsvXeO%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=jh4WYsvXeO#customerReviews
+                            - text: (12)
+                        - generic [ref=f20e895]:
+                          - link "Paperback" [ref=f20e897] [cursor=pointer]:
+                            - /url: /sspa/click?ie=UTF8&spc=MToxNTQyNjExODE0MzU1MTA0OjE3ODYzNDc3NDM6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDc4MzUzNzQyNzEwMjo6Mzo6&url=%2FWastewater-Treatment-Operator-Certification-Practice%2Fdp%2FB0DV5GFKJY%2Fref%3Dsxin_18_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.54c40734-3ec6-461c-803a-29a3979ad79e%253Aamzn1.sym.54c40734-3ec6-461c-803a-29a3979ad79e%26cv_ct_cx%3Dwastewater%2Boperator%2Bcertification%2Bstudy%2Bguide%26keywords%3Dwastewater%2Boperator%2Bcertification%2Bstudy%2Bguide%26pd_rd_i%3DB0DV5GFKJY%26pd_rd_r%3Dd4a40d75-a2e8-4092-a215-ecbff928e4dd%26pd_rd_w%3DSnVtt%26pd_rd_wg%3Df9I9D%26pf_rd_p%3D54c40734-3ec6-461c-803a-29a3979ad79e%26pf_rd_r%3D20V917XC60Q7TRMRPD12%26qid%3D1786347743%26s%3Dbooks%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sr%3D1-4-6caf8c80-d701-4184-90ff-f670949d61c2-spons%26aref%3Djh4WYsvXeO%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=jh4WYsvXeO
+                          - generic [ref=f20e899]:
+                            - generic [ref=f20e900]: Price, product page
+                            - link "INR 3,948.94" [ref=f20e901] [cursor=pointer]:
+                              - /url: /sspa/click?ie=UTF8&spc=MToxNTQyNjExODE0MzU1MTA0OjE3ODYzNDc3NDM6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDc4MzUzNzQyNzEwMjo6Mzo6&url=%2FWastewater-Treatment-Operator-Certification-Practice%2Fdp%2FB0DV5GFKJY%2Fref%3Dsxin_18_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.54c40734-3ec6-461c-803a-29a3979ad79e%253Aamzn1.sym.54c40734-3ec6-461c-803a-29a3979ad79e%26cv_ct_cx%3Dwastewater%2Boperator%2Bcertification%2Bstudy%2Bguide%26keywords%3Dwastewater%2Boperator%2Bcertification%2Bstudy%2Bguide%26pd_rd_i%3DB0DV5GFKJY%26pd_rd_r%3Dd4a40d75-a2e8-4092-a215-ecbff928e4dd%26pd_rd_w%3DSnVtt%26pd_rd_wg%3Df9I9D%26pf_rd_p%3D54c40734-3ec6-461c-803a-29a3979ad79e%26pf_rd_r%3D20V917XC60Q7TRMRPD12%26qid%3D1786347743%26s%3Dbooks%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sr%3D1-4-6caf8c80-d701-4184-90ff-f670949d61c2-spons%26aref%3Djh4WYsvXeO%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=jh4WYsvXeO
+                              - generic [ref=f20e902]:
+                                - generic [ref=f20e903]: INR 3,948.94
+                                - generic [ref=f20e904]:
+                                  - text: INR
+                                  - generic [ref=f20e905]:
+                                    - text: 3,948
+                                    - generic [ref=f20e906]: .
+                                  - text: "94"
+                        - generic [ref=f20e907]: INR 1,697.02 delivery Aug 17 - 21
+                        - generic [ref=f20e928] [cursor=pointer]:
+                          - button "Add to cart" [ref=f20e929]
+                          - generic [ref=f20e930]: Add to cart
+                  - listitem "5 of 8" [ref=f20e931]:
+                    - generic [ref=f20e937]:
+                      - link [ref=f20e940] [cursor=pointer]:
+                        - /url: /sspa/click?ie=UTF8&spc=MToxNTQyNjExODE0MzU1MTA0OjE3ODYzNDc3NDM6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDc4MzUzNzQyNjcwMjo6NDo6&url=%2FWastewater-Treatment-Operator-Certification-Practice%2Fdp%2FB0DV5BZ9LR%2Fref%3Dsxin_18_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.54c40734-3ec6-461c-803a-29a3979ad79e%253Aamzn1.sym.54c40734-3ec6-461c-803a-29a3979ad79e%26cv_ct_cx%3Dwastewater%2Boperator%2Bcertification%2Bstudy%2Bguide%26keywords%3Dwastewater%2Boperator%2Bcertification%2Bstudy%2Bguide%26pd_rd_i%3DB0DV5BZ9LR%26pd_rd_r%3Dd4a40d75-a2e8-4092-a215-ecbff928e4dd%26pd_rd_w%3DSnVtt%26pd_rd_wg%3Df9I9D%26pf_rd_p%3D54c40734-3ec6-461c-803a-29a3979ad79e%26pf_rd_r%3D20V917XC60Q7TRMRPD12%26qid%3D1786347743%26s%3Dbooks%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sr%3D1-5-6caf8c80-d701-4184-90ff-f670949d61c2-spons%26aref%3DENPX9aV3Ei%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=ENPX9aV3Ei
+                      - generic [ref=f20e943]:
+                        - generic [ref=f20e944]:
+                          - link [ref=f20e945] [cursor=pointer]:
+                            - /url: /sspa/click?ie=UTF8&spc=MToxNTQyNjExODE0MzU1MTA0OjE3ODYzNDc3NDM6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDc4MzUzNzQyNjcwMjo6NDo6&url=%2FWastewater-Treatment-Operator-Certification-Practice%2Fdp%2FB0DV5BZ9LR%2Fref%3Dsxin_18_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.54c40734-3ec6-461c-803a-29a3979ad79e%253Aamzn1.sym.54c40734-3ec6-461c-803a-29a3979ad79e%26cv_ct_cx%3Dwastewater%2Boperator%2Bcertification%2Bstudy%2Bguide%26keywords%3Dwastewater%2Boperator%2Bcertification%2Bstudy%2Bguide%26pd_rd_i%3DB0DV5BZ9LR%26pd_rd_r%3Dd4a40d75-a2e8-4092-a215-ecbff928e4dd%26pd_rd_w%3DSnVtt%26pd_rd_wg%3Df9I9D%26pf_rd_p%3D54c40734-3ec6-461c-803a-29a3979ad79e%26pf_rd_r%3D20V917XC60Q7TRMRPD12%26qid%3D1786347743%26s%3Dbooks%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sr%3D1-5-6caf8c80-d701-4184-90ff-f670949d61c2-spons%26aref%3DENPX9aV3Ei%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=ENPX9aV3Ei
+                            - 'heading "Sponsored Ad - Wastewater Treatment Operator Certification Practice Exams: Level 1 (Wastewater Treatment Operator Certification Practice Exams: Level 1 to Level 4)" [level=2] [ref=f20e946]': "Wastewater Treatment Operator Certification Practice Exams: Level 1 (Wastewater Treatment Operator Certification Practice Exams: Level 1 to Level 4)"
+                          - 'link "Book 1 of 7: Wastewater Treatment Operator Certification Practice Exams: Level 1 to Level 4" [ref=f20e949] [cursor=pointer]':
+                            - /url: /dp/B0CLKB72CG?binding=paperback&searchxofy=true&ref_=dbs_s_bs_series_rwt_tpbk&qid=1786347743&sr=1-5-6caf8c80-d701-4184-90ff-f670949d61c2
+                        - generic [ref=f20e951]:
+                          - text: "4.4"
+                          - button "4.4 out of 5 stars, rating details" [ref=f20e953] [cursor=pointer]:
+                            - generic [ref=f20e954]: 4.4 out of 5 stars
+                          - link "33 ratings" [ref=f20e959] [cursor=pointer]:
+                            - /url: /sspa/click?ie=UTF8&spc=MToxNTQyNjExODE0MzU1MTA0OjE3ODYzNDc3NDM6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDc4MzUzNzQyNjcwMjo6NDo6&url=%2FWastewater-Treatment-Operator-Certification-Practice%2Fdp%2FB0DV5BZ9LR%2Fref%3Dsxin_18_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.54c40734-3ec6-461c-803a-29a3979ad79e%253Aamzn1.sym.54c40734-3ec6-461c-803a-29a3979ad79e%26cv_ct_cx%3Dwastewater%2Boperator%2Bcertification%2Bstudy%2Bguide%26keywords%3Dwastewater%2Boperator%2Bcertification%2Bstudy%2Bguide%26pd_rd_i%3DB0DV5BZ9LR%26pd_rd_r%3Dd4a40d75-a2e8-4092-a215-ecbff928e4dd%26pd_rd_w%3DSnVtt%26pd_rd_wg%3Df9I9D%26pf_rd_p%3D54c40734-3ec6-461c-803a-29a3979ad79e%26pf_rd_r%3D20V917XC60Q7TRMRPD12%26qid%3D1786347743%26s%3Dbooks%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sr%3D1-5-6caf8c80-d701-4184-90ff-f670949d61c2-spons%26aref%3DENPX9aV3Ei%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=ENPX9aV3Ei#customerReviews
+                            - text: (33)
+                        - generic [ref=f20e960]:
+                          - link "Paperback" [ref=f20e962] [cursor=pointer]:
+                            - /url: /sspa/click?ie=UTF8&spc=MToxNTQyNjExODE0MzU1MTA0OjE3ODYzNDc3NDM6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDc4MzUzNzQyNjcwMjo6NDo6&url=%2FWastewater-Treatment-Operator-Certification-Practice%2Fdp%2FB0DV5BZ9LR%2Fref%3Dsxin_18_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.54c40734-3ec6-461c-803a-29a3979ad79e%253Aamzn1.sym.54c40734-3ec6-461c-803a-29a3979ad79e%26cv_ct_cx%3Dwastewater%2Boperator%2Bcertification%2Bstudy%2Bguide%26keywords%3Dwastewater%2Boperator%2Bcertification%2Bstudy%2Bguide%26pd_rd_i%3DB0DV5BZ9LR%26pd_rd_r%3Dd4a40d75-a2e8-4092-a215-ecbff928e4dd%26pd_rd_w%3DSnVtt%26pd_rd_wg%3Df9I9D%26pf_rd_p%3D54c40734-3ec6-461c-803a-29a3979ad79e%26pf_rd_r%3D20V917XC60Q7TRMRPD12%26qid%3D1786347743%26s%3Dbooks%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sr%3D1-5-6caf8c80-d701-4184-90ff-f670949d61c2-spons%26aref%3DENPX9aV3Ei%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=ENPX9aV3Ei
+                          - generic [ref=f20e964]:
+                            - generic [ref=f20e965]: Price, product page
+                            - link "INR 2,641.19" [ref=f20e966] [cursor=pointer]:
+                              - /url: /sspa/click?ie=UTF8&spc=MToxNTQyNjExODE0MzU1MTA0OjE3ODYzNDc3NDM6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDc4MzUzNzQyNjcwMjo6NDo6&url=%2FWastewater-Treatment-Operator-Certification-Practice%2Fdp%2FB0DV5BZ9LR%2Fref%3Dsxin_18_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.54c40734-3ec6-461c-803a-29a3979ad79e%253Aamzn1.sym.54c40734-3ec6-461c-803a-29a3979ad79e%26cv_ct_cx%3Dwastewater%2Boperator%2Bcertification%2Bstudy%2Bguide%26keywords%3Dwastewater%2Boperator%2Bcertification%2Bstudy%2Bguide%26pd_rd_i%3DB0DV5BZ9LR%26pd_rd_r%3Dd4a40d75-a2e8-4092-a215-ecbff928e4dd%26pd_rd_w%3DSnVtt%26pd_rd_wg%3Df9I9D%26pf_rd_p%3D54c40734-3ec6-461c-803a-29a3979ad79e%26pf_rd_r%3D20V917XC60Q7TRMRPD12%26qid%3D1786347743%26s%3Dbooks%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sr%3D1-5-6caf8c80-d701-4184-90ff-f670949d61c2-spons%26aref%3DENPX9aV3Ei%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=ENPX9aV3Ei
+                              - generic [ref=f20e967]:
+                                - generic [ref=f20e968]: INR 2,641.19
+                                - generic [ref=f20e969]:
+                                  - text: INR
+                                  - generic [ref=f20e970]:
+                                    - text: 2,641
+                                    - generic [ref=f20e971]: .
+                                  - text: "19"
+                        - generic [ref=f20e972]: INR 1,189.72 delivery Aug 17 - 21
+                        - generic [ref=f20e993] [cursor=pointer]:
+                          - button "Add to cart" [ref=f20e994]
+                          - generic [ref=f20e995]: Add to cart
+                  - listitem "6 of 8" [ref=f20e996]
+                  - listitem "7 of 8" [ref=f20e1002]
+                  - listitem "8 of 8" [ref=f20e1008]
+            - generic [ref=f20e1015]:
+              - heading "More results" [level=2] [ref=f20e1019]
+              - generic:
+                - list:
+                  - listitem [ref=f20e1020]:
+                    - generic [ref=f20e1026]:
+                      - link [ref=f20e1032] [cursor=pointer]:
+                        - /url: /Wastewater-Collection-Operator-Certification-Studybook/dp/1572783524/ref=sr_1_6?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-6
+                      - generic [ref=f20e1037]:
+                        - generic [ref=f20e1038]:
+                          - link [ref=f20e1039] [cursor=pointer]:
+                            - /url: /Wastewater-Collection-Operator-Certification-Studybook/dp/1572783524/ref=sr_1_6?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-6
+                            - heading "Wastewater Collection System Operator Certification Studybook" [level=2] [ref=f20e1040]
+                          - generic [ref=f20e1041]: by Water Environment Federation and James Courchaine | Nov 12, 2018
+                        - generic [ref=f20e1044]:
+                          - text: "4.1"
+                          - button "4.1 out of 5 stars, rating details" [ref=f20e1046] [cursor=pointer]:
+                            - generic [ref=f20e1047]: 4.1 out of 5 stars
+                          - link "24 ratings" [ref=f20e1052] [cursor=pointer]:
+                            - /url: /Wastewater-Collection-Operator-Certification-Studybook/dp/1572783524/ref=sr_1_6?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-6#customerReviews
+                            - text: (24)
+                        - generic [ref=f20e1055]:
+                          - generic [ref=f20e1056]:
+                            - link "Paperback" [ref=f20e1058] [cursor=pointer]:
+                              - /url: /Wastewater-Collection-Operator-Certification-Studybook/dp/1572783524/ref=sr_1_6?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-6
+                            - generic [ref=f20e1060]:
+                              - generic [ref=f20e1061]: Price, product page
+                              - link "INR 8,470.84" [ref=f20e1062] [cursor=pointer]:
+                                - /url: /Wastewater-Collection-Operator-Certification-Studybook/dp/1572783524/ref=sr_1_6?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-6
+                                - generic [ref=f20e1063]:
+                                  - generic [ref=f20e1064]: INR 8,470.84
+                                  - generic [ref=f20e1065]:
+                                    - text: INR
+                                    - generic [ref=f20e1066]:
+                                      - text: 8,470
+                                      - generic [ref=f20e1067]: .
+                                    - text: "84"
+                          - generic [ref=f20e1068]:
+                            - generic [ref=f20e1069]: INR 1,163.08 delivery Aug 17 - 21
+                            - generic [ref=f20e1075]: Ships to India
+                          - generic [ref=f20e1089] [cursor=pointer]:
+                            - button "Add to cart" [ref=f20e1090]
+                            - generic [ref=f20e1091]: Add to cart
+                          - generic [ref=f20e1093]:
+                            - text: More Buying ChoicesINR 8,412.78
+                            - link "(2 used & new offers)" [ref=f20e1095] [cursor=pointer]:
+                              - /url: /gp/offer-listing/1572783524/ref=sr_1_6_olp?s=books&keywords=wastewater+operator+certification+study+guide&dib_tag=se&dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&qid=1786347743&sr=1-6
+                  - listitem [ref=f20e1098]:
+                    - generic [ref=f20e1104]:
+                      - link [ref=f20e1110] [cursor=pointer]:
+                        - /url: /Wastewater-Collection-Operator-Certification-Practice/dp/B0GTF26SZM/ref=sr_1_7?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-7
+                      - generic [ref=f20e1115]:
+                        - generic [ref=f20e1116]:
+                          - link [ref=f20e1117] [cursor=pointer]:
+                            - /url: /Wastewater-Collection-Operator-Certification-Practice/dp/B0GTF26SZM/ref=sr_1_7?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-7
+                            - 'heading "Wastewater Collection Operator Certification Practice Exams: Level 2" [level=2] [ref=f20e1118]'
+                          - generic [ref=f20e1120]:
+                            - text: by
+                            - link "Walter S. Cane" [ref=f20e1121] [cursor=pointer]:
+                              - /url: /Walter-S-Cane/e/B0CWVLSJZ1?ref=sr_ntt_srch_lnk_7&qid=1786347743&sr=1-7
+                            - text: "| Mar 29, 2026"
+                        - generic [ref=f20e1123]:
+                          - text: "5.0"
+                          - button "5.0 out of 5 stars, rating details" [ref=f20e1125] [cursor=pointer]:
+                            - generic [ref=f20e1126]: 5.0 out of 5 stars
+                          - link "2 ratings" [ref=f20e1131] [cursor=pointer]:
+                            - /url: /Wastewater-Collection-Operator-Certification-Practice/dp/B0GTF26SZM/ref=sr_1_7?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-7#customerReviews
+                            - text: (2)
+                        - generic [ref=f20e1134]:
+                          - generic [ref=f20e1135]:
+                            - link "Paperback" [ref=f20e1137] [cursor=pointer]:
+                              - /url: /Wastewater-Collection-Operator-Certification-Practice/dp/B0GTF26SZM/ref=sr_1_7?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-7
+                            - generic [ref=f20e1139]:
+                              - generic [ref=f20e1140]: Price, product page
+                              - link "INR 3,045.70" [ref=f20e1141] [cursor=pointer]:
+                                - /url: /Wastewater-Collection-Operator-Certification-Practice/dp/B0GTF26SZM/ref=sr_1_7?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-7
+                                - generic [ref=f20e1142]:
+                                  - generic [ref=f20e1143]: INR 3,045.70
+                                  - generic [ref=f20e1144]:
+                                    - text: INR
+                                    - generic [ref=f20e1145]:
+                                      - text: 3,045
+                                      - generic [ref=f20e1146]: .
+                                    - text: "70"
+                          - generic [ref=f20e1147]:
+                            - generic [ref=f20e1148]: INR 1,366.76 delivery Aug 17 - 21
+                            - generic [ref=f20e1154]: Ships to India
+                          - generic [ref=f20e1168] [cursor=pointer]:
+                            - button "Add to cart" [ref=f20e1169]
+                            - generic [ref=f20e1170]: Add to cart
+                  - listitem [ref=f20e1173]:
+                    - generic [ref=f20e1179]:
+                      - link [ref=f20e1185] [cursor=pointer]:
+                        - /url: /Wastewater-Operator-Certification-Exam-Prep/dp/1647170095/ref=sr_1_8?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-8
+                      - generic [ref=f20e1190]:
+                        - generic [ref=f20e1191]:
+                          - link [ref=f20e1192] [cursor=pointer]:
+                            - /url: /Wastewater-Operator-Certification-Exam-Prep/dp/1647170095/ref=sr_1_8?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-8
+                            - heading "Wastewater Operator Certification Exam Prep" [level=2] [ref=f20e1193]
+                          - generic [ref=f20e1195]:
+                            - text: by
+                            - link "Kenneth C. Russell David L. Morgan" [ref=f20e1196] [cursor=pointer]:
+                              - /url: /Kenneth-C-Russell-David-L-Morgan/e/B00DX02HHS?ref=sr_ntt_srch_lnk_8&qid=1786347743&sr=1-8
+                            - text: "| Oct 29, 2020"
+                        - generic [ref=f20e1198]:
+                          - text: "3.8"
+                          - button "3.8 out of 5 stars, rating details" [ref=f20e1200] [cursor=pointer]:
+                            - generic [ref=f20e1201]: 3.8 out of 5 stars
+                          - link "32 ratings" [ref=f20e1206] [cursor=pointer]:
+                            - /url: /Wastewater-Operator-Certification-Exam-Prep/dp/1647170095/ref=sr_1_8?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-8#customerReviews
+                            - text: (32)
+                        - generic [ref=f20e1209]:
+                          - generic [ref=f20e1210]:
+                            - link "Paperback" [ref=f20e1212] [cursor=pointer]:
+                              - /url: /Wastewater-Operator-Certification-Exam-Prep/dp/1647170095/ref=sr_1_8?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-8
+                            - generic [ref=f20e1214]:
+                              - generic [ref=f20e1215]: Price, product page
+                              - 'link "INR 11,428.02 List: INR 14,181.52 List: INR 14,181.52" [ref=f20e1216] [cursor=pointer]':
+                                - /url: /Wastewater-Operator-Certification-Exam-Prep/dp/1647170095/ref=sr_1_8?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-8
+                                - generic [ref=f20e1217]:
+                                  - generic [ref=f20e1218]: INR 11,428.02
+                                  - generic [ref=f20e1219]:
+                                    - text: INR
+                                    - generic [ref=f20e1220]:
+                                      - text: 11,428
+                                      - generic [ref=f20e1221]: .
+                                    - text: "02"
+                                - generic [ref=f20e1222]: "List: INR 14,181.52"
+                                - generic [ref=f20e1223]:
+                                  - text: "List:"
+                                  - generic [ref=f20e1224]:
+                                    - generic [ref=f20e1225]: INR 14,181.52
+                                    - text: INR14,181.52
+                          - generic [ref=f20e1226]:
+                            - generic [ref=f20e1227]: INR 1,121.20 delivery Fri, Aug 21
+                            - generic [ref=f20e1233]: Ships to India
+                            - generic "Only 12 left in stock (more on the way)." [ref=f20e1235]
+                          - generic [ref=f20e1249] [cursor=pointer]:
+                            - button "Add to cart" [ref=f20e1250]
+                            - generic [ref=f20e1251]: Add to cart
+                  - listitem [ref=f20e1254]:
+                    - generic [ref=f20e1260]:
+                      - link [ref=f20e1266] [cursor=pointer]:
+                        - /url: /Wastewater-Operator-Study-2026-2027-Management/dp/B0GZ9TVP7S/ref=sr_1_9?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-9
+                      - generic [ref=f20e1271]:
+                        - generic [ref=f20e1272]:
+                          - link [ref=f20e1273] [cursor=pointer]:
+                            - /url: /Wastewater-Operator-Study-2026-2027-Management/dp/B0GZ9TVP7S/ref=sr_1_9?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-9
+                            - 'heading "Wastewater Operator Study Guide 2026-2027: Proven Strategies for Treatment Plant Operator Certification | Covers Activated Sludge, Troubleshooting, Sludge Management—with 6 Full Practice Exams" [level=2] [ref=f20e1274]'
+                          - generic [ref=f20e1276]:
+                            - text: by
+                            - link "Casey Wentworth" [ref=f20e1277] [cursor=pointer]:
+                              - /url: /Casey-Wentworth/e/B0GVY3RW5V?ref=sr_ntt_srch_lnk_9&qid=1786347743&sr=1-9
+                            - text: "| May 1, 2026"
+                        - generic [ref=f20e1280]:
+                          - generic [ref=f20e1281]:
+                            - link "Paperback" [ref=f20e1283] [cursor=pointer]:
+                              - /url: /Wastewater-Operator-Study-2026-2027-Management/dp/B0GZ9TVP7S/ref=sr_1_9?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-9
+                            - generic [ref=f20e1285]:
+                              - generic [ref=f20e1286]: Price, product page
+                              - link "INR 2,473.68" [ref=f20e1287] [cursor=pointer]:
+                                - /url: /Wastewater-Operator-Study-2026-2027-Management/dp/B0GZ9TVP7S/ref=sr_1_9?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-9
+                                - generic [ref=f20e1288]:
+                                  - generic [ref=f20e1289]: INR 2,473.68
+                                  - generic [ref=f20e1290]:
+                                    - text: INR
+                                    - generic [ref=f20e1291]:
+                                      - text: 2,473
+                                      - generic [ref=f20e1292]: .
+                                    - text: "68"
+                          - generic [ref=f20e1293]:
+                            - generic [ref=f20e1294]: INR 1,250.64 delivery Aug 17 - 21
+                            - generic [ref=f20e1300]: Ships to India
+                          - generic [ref=f20e1314] [cursor=pointer]:
+                            - button "Add to cart" [ref=f20e1315]
+                            - generic [ref=f20e1316]: Add to cart
+                          - generic [ref=f20e1319]:
+                            - separator [ref=f20e1320]
+                            - link "Kindle" [ref=f20e1322] [cursor=pointer]:
+                              - /url: /Wastewater-Operator-Study-2026-2027-Management-ebook/dp/B0GX2YJNY1/ref=sr_1_9?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-9
+                            - generic [ref=f20e1324]:
+                              - generic [ref=f20e1325]: Price, product page
+                              - 'link "INR 950.83 Print List Price: INR 2,473.68 Print List Price: INR 2,473.68" [ref=f20e1326] [cursor=pointer]':
+                                - /url: /Wastewater-Operator-Study-2026-2027-Management-ebook/dp/B0GX2YJNY1/ref=sr_1_9?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-9
+                                - generic [ref=f20e1327]:
+                                  - generic [ref=f20e1328]: INR 950.83
+                                  - generic [ref=f20e1329]:
+                                    - text: INR
+                                    - generic [ref=f20e1330]:
+                                      - text: "950"
+                                      - generic [ref=f20e1331]: .
+                                    - text: "83"
+                                - generic [ref=f20e1332]: "Print List Price: INR 2,473.68"
+                                - generic [ref=f20e1333]:
+                                  - text: "Print List Price:"
+                                  - generic [ref=f20e1334]:
+                                    - generic [ref=f20e1335]: INR 2,473.68
+                                    - text: INR2,473.68
+                            - generic [ref=f20e1340]: Available instantly
+                  - listitem [ref=f20e1343]:
+                    - generic [ref=f20e1349]:
+                      - link [ref=f20e1355] [cursor=pointer]:
+                        - /url: /Wastewater-Treatment-Operator-Certification-Practice/dp/B0DV5CSMZY/ref=sr_1_10?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-10
+                      - generic [ref=f20e1360]:
+                        - generic [ref=f20e1361]:
+                          - link [ref=f20e1362] [cursor=pointer]:
+                            - /url: /Wastewater-Treatment-Operator-Certification-Practice/dp/B0DV5CSMZY/ref=sr_1_10?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-10
+                            - 'heading "Wastewater Treatment Operator Certification Practice Exams: Level 2 (Wastewater Treatment Operator Certification Practice Exams: Level 1 to Level 4)" [level=2] [ref=f20e1363]'
+                          - generic [ref=f20e1365]:
+                            - 'link "Book 2 of 7: Wastewater Treatment Operator Certification Practice Exams: Level 1 to Level 4" [ref=f20e1366] [cursor=pointer]':
+                              - /url: /dp/B0CLKB72CG?binding=paperback&searchxofy=true&ref_=dbs_s_bs_series_rwt_tpbk&qid=1786347743&sr=1-10
+                            - text: "| by"
+                            - link "Walter S. Cane" [ref=f20e1367] [cursor=pointer]:
+                              - /url: /Walter-S-Cane/e/B0CWVLSJZ1?ref=sr_ntt_srch_lnk_10&qid=1786347743&sr=1-10
+                            - text: "| Jan 26, 2025"
+                        - generic [ref=f20e1369]:
+                          - text: "5.0"
+                          - button "5.0 out of 5 stars, rating details" [ref=f20e1371] [cursor=pointer]:
+                            - generic [ref=f20e1372]: 5.0 out of 5 stars
+                          - link "10 ratings" [ref=f20e1377] [cursor=pointer]:
+                            - /url: /Wastewater-Treatment-Operator-Certification-Practice/dp/B0DV5CSMZY/ref=sr_1_10?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-10#customerReviews
+                            - text: (10)
+                        - generic [ref=f20e1380]:
+                          - generic [ref=f20e1381]:
+                            - link "Paperback" [ref=f20e1383] [cursor=pointer]:
+                              - /url: /Wastewater-Treatment-Operator-Certification-Practice/dp/B0DV5CSMZY/ref=sr_1_10?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-10
+                            - generic [ref=f20e1385]:
+                              - generic [ref=f20e1386]: Price, product page
+                              - link "INR 2,641.19" [ref=f20e1387] [cursor=pointer]:
+                                - /url: /Wastewater-Treatment-Operator-Certification-Practice/dp/B0DV5CSMZY/ref=sr_1_10?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-10
+                                - generic [ref=f20e1388]:
+                                  - generic [ref=f20e1389]: INR 2,641.19
+                                  - generic [ref=f20e1390]:
+                                    - text: INR
+                                    - generic [ref=f20e1391]:
+                                      - text: 2,641
+                                      - generic [ref=f20e1392]: .
+                                    - text: "19"
+                          - generic [ref=f20e1393]:
+                            - generic [ref=f20e1394]: INR 1,287.76 delivery Aug 17 - 21
+                            - generic [ref=f20e1400]: Ships to India
+                          - generic [ref=f20e1414] [cursor=pointer]:
+                            - button "Add to cart" [ref=f20e1415]
+                            - generic [ref=f20e1416]: Add to cart
+                          - generic [ref=f20e1419]:
+                            - separator [ref=f20e1420]
+                            - link "Kindle" [ref=f20e1422] [cursor=pointer]:
+                              - /url: /Wastewater-Treatment-Operator-Certification-Practice-ebook/dp/B0DV4R79MK/ref=sr_1_10?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-10
+                            - generic [ref=f20e1424]:
+                              - generic [ref=f20e1425]: Price, product page
+                              - 'link "INR 950.83 Print List Price: INR 2,641.19 Print List Price: INR 2,641.19" [ref=f20e1426] [cursor=pointer]':
+                                - /url: /Wastewater-Treatment-Operator-Certification-Practice-ebook/dp/B0DV4R79MK/ref=sr_1_10?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-10
+                                - generic [ref=f20e1427]:
+                                  - generic [ref=f20e1428]: INR 950.83
+                                  - generic [ref=f20e1429]:
+                                    - text: INR
+                                    - generic [ref=f20e1430]:
+                                      - text: "950"
+                                      - generic [ref=f20e1431]: .
+                                    - text: "83"
+                                - generic [ref=f20e1432]: "Print List Price: INR 2,641.19"
+                                - generic [ref=f20e1433]:
+                                  - text: "Print List Price:"
+                                  - generic [ref=f20e1434]:
+                                    - generic [ref=f20e1435]: INR 2,641.19
+                                    - text: INR2,641.19
+                            - generic [ref=f20e1440]: Available instantly
+                  - listitem [ref=f20e1443]:
+                    - generic [ref=f20e1451]:
+                      - link [ref=f20e1457] [cursor=pointer]:
+                        - /url: /sspa/click?ie=UTF8&spc=MTozMTkxMTMxODYwMjI0MTI1OjE3ODYzNDc3NDM6c3BfbXRmOjMwMDc4NDMwMTUwNTkwMjo6MDo6&url=%2FWastewater-Treatment-Operator-Certification-Practice%2Fdp%2FB0DV5CX2SB%2Fref%3Dsr_1_11_sspa%3Fdib%3DeyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg%26dib_tag%3Dse%26keywords%3Dwastewater%2Boperator%2Bcertification%2Bstudy%2Bguide%26qid%3D1786347743%26s%3Dbooks%26sr%3D1-11-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9tdGY%26psc%3D1
+                      - generic [ref=f20e1462]:
+                        - generic [ref=f20e1463]:
+                          - button "View Sponsored information or leave ad feedback" [ref=f20e1466] [cursor=pointer]:
+                            - generic [ref=f20e1467]: Sponsored
+                          - link [ref=f20e1469] [cursor=pointer]:
+                            - /url: /sspa/click?ie=UTF8&spc=MTozMTkxMTMxODYwMjI0MTI1OjE3ODYzNDc3NDM6c3BfbXRmOjMwMDc4NDMwMTUwNTkwMjo6MDo6&url=%2FWastewater-Treatment-Operator-Certification-Practice%2Fdp%2FB0DV5CX2SB%2Fref%3Dsr_1_11_sspa%3Fdib%3DeyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg%26dib_tag%3Dse%26keywords%3Dwastewater%2Boperator%2Bcertification%2Bstudy%2Bguide%26qid%3D1786347743%26s%3Dbooks%26sr%3D1-11-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9tdGY%26psc%3D1
+                            - 'heading "Sponsored Ad - Wastewater Treatment Operator Certification Practice Exams: Level 4 (Wastewater Treatment Operator Certification Practice Exams: Level 1 to Level 4)" [level=2] [ref=f20e1470]': "Wastewater Treatment Operator Certification Practice Exams: Level 4 (Wastewater Treatment Operator Certification Practice Exams: Level 1 to Level 4)"
+                          - generic [ref=f20e1472]:
+                            - 'link "Book 4 of 7: Wastewater Treatment Operator Certification Practice Exams: Level 1 to Level 4" [ref=f20e1473] [cursor=pointer]':
+                              - /url: /dp/B0CLKB72CG?binding=paperback&searchxofy=true&ref_=dbs_s_bs_series_rwt_tpbk&qid=1786347743&sr=1-11
+                            - text: "| by"
+                            - link "Walter S. Cane" [ref=f20e1474] [cursor=pointer]:
+                              - /url: /Walter-S-Cane/e/B0CWVLSJZ1?ref=sr_ntt_srch_lnk_11&qid=1786347743&sr=1-11
+                            - text: "| Jan 26, 2025"
+                        - generic [ref=f20e1476]:
+                          - text: "4.8"
+                          - button "4.8 out of 5 stars, rating details" [ref=f20e1478] [cursor=pointer]:
+                            - generic [ref=f20e1479]: 4.8 out of 5 stars
+                          - link "9 ratings" [ref=f20e1484] [cursor=pointer]:
+                            - /url: /sspa/click?ie=UTF8&spc=MTozMTkxMTMxODYwMjI0MTI1OjE3ODYzNDc3NDM6c3BfbXRmOjMwMDc4NDMwMTUwNTkwMjo6MDo6&url=%2FWastewater-Treatment-Operator-Certification-Practice%2Fdp%2FB0DV5CX2SB%2Fref%3Dsr_1_11_sspa%3Fdib%3DeyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg%26dib_tag%3Dse%26keywords%3Dwastewater%2Boperator%2Bcertification%2Bstudy%2Bguide%26qid%3D1786347743%26s%3Dbooks%26sr%3D1-11-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9tdGY%26psc%3D1#customerReviews
+                            - text: (9)
+                        - generic [ref=f20e1487]:
+                          - generic [ref=f20e1488]:
+                            - link "Paperback" [ref=f20e1490] [cursor=pointer]:
+                              - /url: /sspa/click?ie=UTF8&spc=MTozMTkxMTMxODYwMjI0MTI1OjE3ODYzNDc3NDM6c3BfbXRmOjMwMDc4NDMwMTUwNTkwMjo6MDo6&url=%2FWastewater-Treatment-Operator-Certification-Practice%2Fdp%2FB0DV5CX2SB%2Fref%3Dsr_1_11_sspa%3Fdib%3DeyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg%26dib_tag%3Dse%26keywords%3Dwastewater%2Boperator%2Bcertification%2Bstudy%2Bguide%26qid%3D1786347743%26s%3Dbooks%26sr%3D1-11-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9tdGY%26psc%3D1
+                            - generic [ref=f20e1492]:
+                              - generic [ref=f20e1493]: Price, product page
+                              - link "INR 3,139.92" [ref=f20e1494] [cursor=pointer]:
+                                - /url: /sspa/click?ie=UTF8&spc=MTozMTkxMTMxODYwMjI0MTI1OjE3ODYzNDc3NDM6c3BfbXRmOjMwMDc4NDMwMTUwNTkwMjo6MDo6&url=%2FWastewater-Treatment-Operator-Certification-Practice%2Fdp%2FB0DV5CX2SB%2Fref%3Dsr_1_11_sspa%3Fdib%3DeyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg%26dib_tag%3Dse%26keywords%3Dwastewater%2Boperator%2Bcertification%2Bstudy%2Bguide%26qid%3D1786347743%26s%3Dbooks%26sr%3D1-11-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9tdGY%26psc%3D1
+                                - generic [ref=f20e1495]:
+                                  - generic [ref=f20e1496]: INR 3,139.92
+                                  - generic [ref=f20e1497]:
+                                    - text: INR
+                                    - generic [ref=f20e1498]:
+                                      - text: 3,139
+                                      - generic [ref=f20e1499]: .
+                                    - text: "92"
+                          - generic [ref=f20e1500]:
+                            - generic [ref=f20e1501]: INR 1,381.98 delivery Aug 17 - 21
+                            - generic [ref=f20e1507]: Ships to India
+                          - generic [ref=f20e1521] [cursor=pointer]:
+                            - button "Add to cart" [ref=f20e1522]
+                            - generic [ref=f20e1523]: Add to cart
+                  - listitem [ref=f20e1526]:
+                    - generic [ref=f20e1534]:
+                      - link [ref=f20e1540] [cursor=pointer]:
+                        - /url: /sspa/click?ie=UTF8&spc=MTozMTkxMTMxODYwMjI0MTI1OjE3ODYzNDc3NDM6c3BfbXRmOjMwMTM0NjA0MDcyMjgwMjo6MDo6&url=%2FWater-Distribution-Operator-Certification-Guide%2Fdp%2FB0GJD6CJT6%2Fref%3Dsr_1_12_sspa%3Fdib%3DeyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg%26dib_tag%3Dse%26keywords%3Dwastewater%2Boperator%2Bcertification%2Bstudy%2Bguide%26qid%3D1786347743%26s%3Dbooks%26sr%3D1-12-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9tdGY%26psc%3D1
+                      - generic [ref=f20e1545]:
+                        - generic [ref=f20e1546]:
+                          - button "View Sponsored information or leave ad feedback" [ref=f20e1549] [cursor=pointer]:
+                            - generic [ref=f20e1550]: Sponsored
+                          - link [ref=f20e1552] [cursor=pointer]:
+                            - /url: /sspa/click?ie=UTF8&spc=MTozMTkxMTMxODYwMjI0MTI1OjE3ODYzNDc3NDM6c3BfbXRmOjMwMTM0NjA0MDcyMjgwMjo6MDo6&url=%2FWater-Distribution-Operator-Certification-Guide%2Fdp%2FB0GJD6CJT6%2Fref%3Dsr_1_12_sspa%3Fdib%3DeyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg%26dib_tag%3Dse%26keywords%3Dwastewater%2Boperator%2Bcertification%2Bstudy%2Bguide%26qid%3D1786347743%26s%3Dbooks%26sr%3D1-12-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9tdGY%26psc%3D1
+                            - 'heading "Sponsored Ad - Water Distribution Operator Certification Guide: A practical Grade 1–2 Study System with Focused Review Chapters, Quick Checks, Math Drills, and Two ... Exams Totaling 300+ Detailed Questions" [level=2] [ref=f20e1553]': "Water Distribution Operator Certification Guide: A practical Grade 1–2 Study System with Focused Review Chapters, Quick Checks, Math Drills, and Two ... Exams Totaling 300+ Detailed Questions"
+                          - generic [ref=f20e1554]: by Barrie I. Hale | Jan 22, 2026
+                        - generic [ref=f20e1557]:
+                          - text: "5.0"
+                          - button "5.0 out of 5 stars, rating details" [ref=f20e1559] [cursor=pointer]:
+                            - generic [ref=f20e1560]: 5.0 out of 5 stars
+                          - link "18 ratings" [ref=f20e1565] [cursor=pointer]:
+                            - /url: /sspa/click?ie=UTF8&spc=MTozMTkxMTMxODYwMjI0MTI1OjE3ODYzNDc3NDM6c3BfbXRmOjMwMTM0NjA0MDcyMjgwMjo6MDo6&url=%2FWater-Distribution-Operator-Certification-Guide%2Fdp%2FB0GJD6CJT6%2Fref%3Dsr_1_12_sspa%3Fdib%3DeyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg%26dib_tag%3Dse%26keywords%3Dwastewater%2Boperator%2Bcertification%2Bstudy%2Bguide%26qid%3D1786347743%26s%3Dbooks%26sr%3D1-12-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9tdGY%26psc%3D1#customerReviews
+                            - text: (18)
+                        - generic [ref=f20e1568]:
+                          - generic [ref=f20e1569]:
+                            - link "Paperback" [ref=f20e1571] [cursor=pointer]:
+                              - /url: /sspa/click?ie=UTF8&spc=MTozMTkxMTMxODYwMjI0MTI1OjE3ODYzNDc3NDM6c3BfbXRmOjMwMTM0NjA0MDcyMjgwMjo6MDo6&url=%2FWater-Distribution-Operator-Certification-Guide%2Fdp%2FB0GJD6CJT6%2Fref%3Dsr_1_12_sspa%3Fdib%3DeyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg%26dib_tag%3Dse%26keywords%3Dwastewater%2Boperator%2Bcertification%2Bstudy%2Bguide%26qid%3D1786347743%26s%3Dbooks%26sr%3D1-12-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9tdGY%26psc%3D1
+                            - generic [ref=f20e1573]:
+                              - generic [ref=f20e1574]: Price, product page
+                              - 'link "INR 5,343.29 List: INR 5,709.73 List: INR 5,709.73" [ref=f20e1575] [cursor=pointer]':
+                                - /url: /sspa/click?ie=UTF8&spc=MTozMTkxMTMxODYwMjI0MTI1OjE3ODYzNDc3NDM6c3BfbXRmOjMwMTM0NjA0MDcyMjgwMjo6MDo6&url=%2FWater-Distribution-Operator-Certification-Guide%2Fdp%2FB0GJD6CJT6%2Fref%3Dsr_1_12_sspa%3Fdib%3DeyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg%26dib_tag%3Dse%26keywords%3Dwastewater%2Boperator%2Bcertification%2Bstudy%2Bguide%26qid%3D1786347743%26s%3Dbooks%26sr%3D1-12-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9tdGY%26psc%3D1
+                                - generic [ref=f20e1576]:
+                                  - generic [ref=f20e1577]: INR 5,343.29
+                                  - generic [ref=f20e1578]:
+                                    - text: INR
+                                    - generic [ref=f20e1579]:
+                                      - text: 5,343
+                                      - generic [ref=f20e1580]: .
+                                    - text: "29"
+                                - generic [ref=f20e1581]: "List: INR 5,709.73"
+                                - generic [ref=f20e1582]:
+                                  - text: "List:"
+                                  - generic [ref=f20e1583]:
+                                    - generic [ref=f20e1584]: INR 5,709.73
+                                    - text: INR5,709.73
+                          - generic [ref=f20e1585]:
+                            - generic [ref=f20e1586]: INR 1,316.31 delivery Aug 17 - 21
+                            - generic [ref=f20e1592]: Ships to India
+                          - generic [ref=f20e1606] [cursor=pointer]:
+                            - button "Add to cart" [ref=f20e1607]
+                            - generic [ref=f20e1608]: Add to cart
+                  - listitem [ref=f20e1611]:
+                    - generic [ref=f20e1617]:
+                      - link [ref=f20e1623] [cursor=pointer]:
+                        - /url: /Wastewater-Treatment-Operator-Certification-Practice/dp/B0DV5CX2SB/ref=sr_1_13?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-13
+                      - generic [ref=f20e1628]:
+                        - generic [ref=f20e1629]:
+                          - link [ref=f20e1630] [cursor=pointer]:
+                            - /url: /Wastewater-Treatment-Operator-Certification-Practice/dp/B0DV5CX2SB/ref=sr_1_13?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-13
+                            - 'heading "Wastewater Treatment Operator Certification Practice Exams: Level 4 (Wastewater Treatment Operator Certification Practice Exams: Level 1 to Level 4)" [level=2] [ref=f20e1631]'
+                          - generic [ref=f20e1633]:
+                            - 'link "Book 4 of 7: Wastewater Treatment Operator Certification Practice Exams: Level 1 to Level 4" [ref=f20e1634] [cursor=pointer]':
+                              - /url: /dp/B0CLKB72CG?binding=paperback&searchxofy=true&ref_=dbs_s_bs_series_rwt_tpbk&qid=1786347743&sr=1-13
+                            - text: "| by"
+                            - link "Walter S. Cane" [ref=f20e1635] [cursor=pointer]:
+                              - /url: /Walter-S-Cane/e/B0CWVLSJZ1?ref=sr_ntt_srch_lnk_13&qid=1786347743&sr=1-13
+                            - text: "| Jan 26, 2025"
+                        - generic [ref=f20e1637]:
+                          - text: "4.8"
+                          - button "4.8 out of 5 stars, rating details" [ref=f20e1639] [cursor=pointer]:
+                            - generic [ref=f20e1640]: 4.8 out of 5 stars
+                          - link "9 ratings" [ref=f20e1645] [cursor=pointer]:
+                            - /url: /Wastewater-Treatment-Operator-Certification-Practice/dp/B0DV5CX2SB/ref=sr_1_13?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-13#customerReviews
+                            - text: (9)
+                        - generic [ref=f20e1648]:
+                          - generic [ref=f20e1649]:
+                            - link "Paperback" [ref=f20e1651] [cursor=pointer]:
+                              - /url: /Wastewater-Treatment-Operator-Certification-Practice/dp/B0DV5CX2SB/ref=sr_1_13?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-13
+                            - generic [ref=f20e1653]:
+                              - generic [ref=f20e1654]: Price, product page
+                              - link "INR 3,139.92" [ref=f20e1655] [cursor=pointer]:
+                                - /url: /Wastewater-Treatment-Operator-Certification-Practice/dp/B0DV5CX2SB/ref=sr_1_13?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-13
+                                - generic [ref=f20e1656]:
+                                  - generic [ref=f20e1657]: INR 3,139.92
+                                  - generic [ref=f20e1658]:
+                                    - text: INR
+                                    - generic [ref=f20e1659]:
+                                      - text: 3,139
+                                      - generic [ref=f20e1660]: .
+                                    - text: "92"
+                          - generic [ref=f20e1661]:
+                            - generic [ref=f20e1662]: INR 1,381.98 delivery Aug 17 - 21
+                            - generic [ref=f20e1668]: Ships to India
+                          - generic [ref=f20e1682] [cursor=pointer]:
+                            - button "Add to cart" [ref=f20e1683]
+                            - generic [ref=f20e1684]: Add to cart
+                          - generic [ref=f20e1687]:
+                            - separator [ref=f20e1688]
+                            - link "Kindle" [ref=f20e1690] [cursor=pointer]:
+                              - /url: /Wastewater-Treatment-Operator-Certification-Practice-ebook/dp/B0DV4V9LSP/ref=sr_1_13?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-13
+                            - generic [ref=f20e1692]:
+                              - generic [ref=f20e1693]: Price, product page
+                              - 'link "INR 950.83 Print List Price: INR 3,139.92 Print List Price: INR 3,139.92" [ref=f20e1694] [cursor=pointer]':
+                                - /url: /Wastewater-Treatment-Operator-Certification-Practice-ebook/dp/B0DV4V9LSP/ref=sr_1_13?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-13
+                                - generic [ref=f20e1695]:
+                                  - generic [ref=f20e1696]: INR 950.83
+                                  - generic [ref=f20e1697]:
+                                    - text: INR
+                                    - generic [ref=f20e1698]:
+                                      - text: "950"
+                                      - generic [ref=f20e1699]: .
+                                    - text: "83"
+                                - generic [ref=f20e1700]: "Print List Price: INR 3,139.92"
+                                - generic [ref=f20e1701]:
+                                  - text: "Print List Price:"
+                                  - generic [ref=f20e1702]:
+                                    - generic [ref=f20e1703]: INR 3,139.92
+                                    - text: INR3,139.92
+                            - generic [ref=f20e1708]: Available instantly
+                  - listitem [ref=f20e1711]:
+                    - generic [ref=f20e1717]:
+                      - link [ref=f20e1723] [cursor=pointer]:
+                        - /url: /Wastewater-Treatment-Operator-Certification-2026-2027-ebook/dp/B0H4BJJK25/ref=sr_1_14?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-14
+                      - generic [ref=f20e1728]:
+                        - generic [ref=f20e1729]:
+                          - link [ref=f20e1730] [cursor=pointer]:
+                            - /url: /Wastewater-Treatment-Operator-Certification-2026-2027-ebook/dp/B0H4BJJK25/ref=sr_1_14?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-14
+                            - 'heading "Wastewater Treatment Operator Certification Study Guide 2026-2027: 1500 Exam-Style Questions, Full Length Exams, Guided Calculations, and Comprehensive Review for Facility Operations & Environmental" [level=2] [ref=f20e1731]'
+                          - generic [ref=f20e1733]:
+                            - text: by
+                            - link "Wyatt K Langston" [ref=f20e1734] [cursor=pointer]:
+                              - /url: /Wyatt-K-Langston/e/B0H3HLZ11Z?ref=sr_ntt_srch_lnk_14&qid=1786347743&sr=1-14
+                            - text: "| Jun 6, 2026"
+                        - generic [ref=f20e1736]:
+                          - text: "5.0"
+                          - button "5.0 out of 5 stars, rating details" [ref=f20e1738] [cursor=pointer]:
+                            - generic [ref=f20e1739]: 5.0 out of 5 stars
+                          - link "6 ratings" [ref=f20e1744] [cursor=pointer]:
+                            - /url: /Wastewater-Treatment-Operator-Certification-2026-2027-ebook/dp/B0H4BJJK25/ref=sr_1_14?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-14#customerReviews
+                            - text: (6)
+                        - generic [ref=f20e1747]:
+                          - generic [ref=f20e1748]:
+                            - link "Kindle" [ref=f20e1750] [cursor=pointer]:
+                              - /url: /Wastewater-Treatment-Operator-Certification-2026-2027-ebook/dp/B0H4BJJK25/ref=sr_1_14?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-14
+                            - generic [ref=f20e1752]:
+                              - generic [ref=f20e1753]: Price, product page
+                              - link "INR 0.00" [ref=f20e1754] [cursor=pointer]:
+                                - /url: /Wastewater-Treatment-Operator-Certification-2026-2027-ebook/dp/B0H4BJJK25/ref=sr_1_14?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-14
+                                - generic [ref=f20e1755]:
+                                  - generic [ref=f20e1756]: INR 0.00
+                                  - generic [ref=f20e1757]:
+                                    - text: INR
+                                    - generic [ref=f20e1758]:
+                                      - text: "0"
+                                      - generic [ref=f20e1759]: .
+                                    - text: "00"
+                              - img "Kindle Unlimited" [ref=f20e1761]
+                            - generic [ref=f20e1762]:
+                              - text: Free with Kindle Unlimited membership
+                              - link "Join Now" [ref=f20e1763] [cursor=pointer]:
+                                - /url: /kindle-dbs/ku2?passThroughAsin=B0H4BJJK25&ref_=mbs_ku_lp
+                          - generic [ref=f20e1764]: Available instantly
+                          - generic [ref=f20e1770]: Or INR 1,902.61 to buy
+                          - generic [ref=f20e1774]:
+                            - separator [ref=f20e1775]
+                            - link "Paperback" [ref=f20e1777] [cursor=pointer]:
+                              - /url: /Wastewater-Treatment-Operator-Certification-2026-2027/dp/B0H4Z5R4FZ/ref=sr_1_14?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-14
+                            - generic [ref=f20e1779]:
+                              - generic [ref=f20e1780]: Price, product page
+                              - 'link "INR 3,555.85 List: INR 3,901.35 List: INR 3,901.35" [ref=f20e1781] [cursor=pointer]':
+                                - /url: /Wastewater-Treatment-Operator-Certification-2026-2027/dp/B0H4Z5R4FZ/ref=sr_1_14?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-14
+                                - generic [ref=f20e1782]:
+                                  - generic [ref=f20e1783]: INR 3,555.85
+                                  - generic [ref=f20e1784]:
+                                    - text: INR
+                                    - generic [ref=f20e1785]:
+                                      - text: 3,555
+                                      - generic [ref=f20e1786]: .
+                                    - text: "85"
+                                - generic [ref=f20e1787]: "List: INR 3,901.35"
+                                - generic [ref=f20e1788]:
+                                  - text: "List:"
+                                  - generic [ref=f20e1789]:
+                                    - generic [ref=f20e1790]: INR 3,901.35
+                                    - text: INR3,901.35
+                            - generic [ref=f20e1791]: INR 1,259.20 delivery Aug 17 - 21
+                            - generic [ref=f20e1797]: Ships to India
+                  - listitem [ref=f20e1800]:
+                    - generic [ref=f20e1806]:
+                      - link [ref=f20e1812] [cursor=pointer]:
+                        - /url: /Wastewater-Treatment-Operator-Certification-Practice/dp/B0DV5G6JG8/ref=sr_1_15?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-15
+                      - generic [ref=f20e1817]:
+                        - generic [ref=f20e1818]:
+                          - link [ref=f20e1819] [cursor=pointer]:
+                            - /url: /Wastewater-Treatment-Operator-Certification-Practice/dp/B0DV5G6JG8/ref=sr_1_15?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-15
+                            - 'heading "Wastewater Treatment Operator Certification Practice Exams: Level 3 and Level 4" [level=2] [ref=f20e1820]'
+                          - generic [ref=f20e1822]:
+                            - 'link "Book 6 of 7: Wastewater Treatment Operator Certification Practice Exams: Level 1 to Level 4" [ref=f20e1823] [cursor=pointer]':
+                              - /url: /dp/B0CLKB72CG?binding=paperback&searchxofy=true&ref_=dbs_s_bs_series_rwt_tpbk&qid=1786347743&sr=1-15
+                            - text: "| by"
+                            - link "Walter S. Cane" [ref=f20e1824] [cursor=pointer]:
+                              - /url: /Walter-S-Cane/e/B0CWVLSJZ1?ref=sr_ntt_srch_lnk_15&qid=1786347743&sr=1-15
+                            - text: "| Jan 26, 2025"
+                        - generic [ref=f20e1826]:
+                          - text: "5.0"
+                          - button "5.0 out of 5 stars, rating details" [ref=f20e1828] [cursor=pointer]:
+                            - generic [ref=f20e1829]: 5.0 out of 5 stars
+                          - link "2 ratings" [ref=f20e1834] [cursor=pointer]:
+                            - /url: /Wastewater-Treatment-Operator-Certification-Practice/dp/B0DV5G6JG8/ref=sr_1_15?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-15#customerReviews
+                            - text: (2)
+                        - generic [ref=f20e1837]:
+                          - generic [ref=f20e1838]:
+                            - link "Paperback" [ref=f20e1840] [cursor=pointer]:
+                              - /url: /Wastewater-Treatment-Operator-Certification-Practice/dp/B0DV5G6JG8/ref=sr_1_15?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-15
+                            - generic [ref=f20e1842]:
+                              - generic [ref=f20e1843]: Price, product page
+                              - link "INR 4,317.27" [ref=f20e1844] [cursor=pointer]:
+                                - /url: /Wastewater-Treatment-Operator-Certification-Practice/dp/B0DV5G6JG8/ref=sr_1_15?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-15
+                                - generic [ref=f20e1845]:
+                                  - generic [ref=f20e1846]: INR 4,317.27
+                                  - generic [ref=f20e1847]:
+                                    - text: INR
+                                    - generic [ref=f20e1848]:
+                                      - text: 4,317
+                                      - generic [ref=f20e1849]: .
+                                    - text: "27"
+                          - generic [ref=f20e1850]:
+                            - generic [ref=f20e1851]: INR 1,809.33 delivery Aug 17 - 21
+                            - generic [ref=f20e1857]: Ships to India
+                          - generic [ref=f20e1871] [cursor=pointer]:
+                            - button "Add to cart" [ref=f20e1872]
+                            - generic [ref=f20e1873]: Add to cart
+                          - generic [ref=f20e1876]:
+                            - separator [ref=f20e1877]
+                            - link "Kindle" [ref=f20e1879] [cursor=pointer]:
+                              - /url: /Wastewater-Treatment-Operator-Certification-Practice-ebook/dp/B0DV4X4H3Z/ref=sr_1_15?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-15
+                            - generic [ref=f20e1881]:
+                              - generic [ref=f20e1882]: Price, product page
+                              - 'link "INR 1,855.02 Print List Price: INR 4,459.09 Print List Price: INR 4,459.09" [ref=f20e1883] [cursor=pointer]':
+                                - /url: /Wastewater-Treatment-Operator-Certification-Practice-ebook/dp/B0DV4X4H3Z/ref=sr_1_15?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-15
+                                - generic [ref=f20e1884]:
+                                  - generic [ref=f20e1885]: INR 1,855.02
+                                  - generic [ref=f20e1886]:
+                                    - text: INR
+                                    - generic [ref=f20e1887]:
+                                      - text: 1,855
+                                      - generic [ref=f20e1888]: .
+                                    - text: "02"
+                                - generic [ref=f20e1889]: "Print List Price: INR 4,459.09"
+                                - generic [ref=f20e1890]:
+                                  - text: "Print List Price:"
+                                  - generic [ref=f20e1891]:
+                                    - generic [ref=f20e1892]: INR 4,459.09
+                                    - text: INR4,459.09
+                            - generic [ref=f20e1897]: Available instantly
+                  - listitem [ref=f20e1900]:
+                    - generic [ref=f20e1906]:
+                      - link [ref=f20e1912] [cursor=pointer]:
+                        - /url: /Wastewater-Treatment-Operator-Certification-Practice/dp/B0DV5GFKJY/ref=sr_1_16?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-16
+                      - generic [ref=f20e1917]:
+                        - generic [ref=f20e1918]:
+                          - link [ref=f20e1919] [cursor=pointer]:
+                            - /url: /Wastewater-Treatment-Operator-Certification-Practice/dp/B0DV5GFKJY/ref=sr_1_16?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-16
+                            - 'heading "Wastewater Treatment Operator Certification Practice Exams: Level 1 and Level 2" [level=2] [ref=f20e1920]'
+                          - generic [ref=f20e1922]:
+                            - 'link "Book 5 of 7: Wastewater Treatment Operator Certification Practice Exams: Level 1 to Level 4" [ref=f20e1923] [cursor=pointer]':
+                              - /url: /dp/B0CLKB72CG?binding=paperback&searchxofy=true&ref_=dbs_s_bs_series_rwt_tpbk&qid=1786347743&sr=1-16
+                            - text: "| by"
+                            - link "Walter S. Cane" [ref=f20e1924] [cursor=pointer]:
+                              - /url: /Walter-S-Cane/e/B0CWVLSJZ1?ref=sr_ntt_srch_lnk_16&qid=1786347743&sr=1-16
+                            - text: "| Jan 26, 2025"
+                        - generic [ref=f20e1926]:
+                          - text: "4.9"
+                          - button "4.9 out of 5 stars, rating details" [ref=f20e1928] [cursor=pointer]:
+                            - generic [ref=f20e1929]: 4.9 out of 5 stars
+                          - link "12 ratings" [ref=f20e1934] [cursor=pointer]:
+                            - /url: /Wastewater-Treatment-Operator-Certification-Practice/dp/B0DV5GFKJY/ref=sr_1_16?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-16#customerReviews
+                            - text: (12)
+                        - generic [ref=f20e1937]:
+                          - generic [ref=f20e1938]:
+                            - link "Paperback" [ref=f20e1940] [cursor=pointer]:
+                              - /url: /Wastewater-Treatment-Operator-Certification-Practice/dp/B0DV5GFKJY/ref=sr_1_16?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-16
+                            - generic [ref=f20e1942]:
+                              - generic [ref=f20e1943]: Price, product page
+                              - link "INR 3,948.94" [ref=f20e1944] [cursor=pointer]:
+                                - /url: /Wastewater-Treatment-Operator-Certification-Practice/dp/B0DV5GFKJY/ref=sr_1_16?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-16
+                                - generic [ref=f20e1945]:
+                                  - generic [ref=f20e1946]: INR 3,948.94
+                                  - generic [ref=f20e1947]:
+                                    - text: INR
+                                    - generic [ref=f20e1948]:
+                                      - text: 3,948
+                                      - generic [ref=f20e1949]: .
+                                    - text: "94"
+                          - generic [ref=f20e1950]:
+                            - generic [ref=f20e1951]: INR 1,697.02 delivery Aug 17 - 21
+                            - generic [ref=f20e1957]: Ships to India
+                          - generic [ref=f20e1971] [cursor=pointer]:
+                            - button "Add to cart" [ref=f20e1972]
+                            - generic [ref=f20e1973]: Add to cart
+                          - generic [ref=f20e1976]:
+                            - separator [ref=f20e1977]
+                            - link "Kindle" [ref=f20e1979] [cursor=pointer]:
+                              - /url: /Wastewater-Treatment-Operator-Certification-Practice-ebook/dp/B0DV4X9S1T/ref=sr_1_16?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-16
+                            - generic [ref=f20e1981]:
+                              - generic [ref=f20e1982]: Price, product page
+                              - 'link "INR 1,855.02 Print List Price: INR 3,948.94 Print List Price: INR 3,948.94" [ref=f20e1983] [cursor=pointer]':
+                                - /url: /Wastewater-Treatment-Operator-Certification-Practice-ebook/dp/B0DV4X9S1T/ref=sr_1_16?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-16
+                                - generic [ref=f20e1984]:
+                                  - generic [ref=f20e1985]: INR 1,855.02
+                                  - generic [ref=f20e1986]:
+                                    - text: INR
+                                    - generic [ref=f20e1987]:
+                                      - text: 1,855
+                                      - generic [ref=f20e1988]: .
+                                    - text: "02"
+                                - generic [ref=f20e1989]: "Print List Price: INR 3,948.94"
+                                - generic [ref=f20e1990]:
+                                  - text: "Print List Price:"
+                                  - generic [ref=f20e1991]:
+                                    - generic [ref=f20e1992]: INR 3,948.94
+                                    - text: INR3,948.94
+                            - generic [ref=f20e1997]: Available instantly
+                  - listitem [ref=f20e2000]:
+                    - generic [ref=f20e2006]:
+                      - link [ref=f20e2012] [cursor=pointer]:
+                        - /url: /WATER-TREATMENT-OPERATOR-CERTIFICATION-2026-2027/dp/B0H5KQDYM1/ref=sr_1_17?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-17
+                      - generic [ref=f20e2017]:
+                        - generic [ref=f20e2018]:
+                          - link [ref=f20e2019] [cursor=pointer]:
+                            - /url: /WATER-TREATMENT-OPERATOR-CERTIFICATION-2026-2027/dp/B0H5KQDYM1/ref=sr_1_17?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-17
+                            - 'heading "WATER TREATMENT OPERATOR CERTIFICATION EXAM PREP 2026-2027: 1500+ Practice Questions, Full-Length Mock Tests, Step-by-Step Calculations, and Complete Review for Drinking Systems & Wastewater Careers" [level=2] [ref=f20e2020]'
+                          - generic [ref=f20e2022]:
+                            - text: by
+                            - link "WYATT K LANGSTON" [ref=f20e2023] [cursor=pointer]:
+                              - /url: /WYATT-K-LANGSTON/e/B0H3HLZ11Z?ref=sr_ntt_srch_lnk_17&qid=1786347743&sr=1-17
+                            - text: "| Jun 13, 2026"
+                        - generic [ref=f20e2025]:
+                          - text: "5.0"
+                          - button "5.0 out of 5 stars, rating details" [ref=f20e2027] [cursor=pointer]:
+                            - generic [ref=f20e2028]: 5.0 out of 5 stars
+                          - link "6 ratings" [ref=f20e2033] [cursor=pointer]:
+                            - /url: /WATER-TREATMENT-OPERATOR-CERTIFICATION-2026-2027/dp/B0H5KQDYM1/ref=sr_1_17?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-17#customerReviews
+                            - text: (6)
+                        - generic [ref=f20e2036]:
+                          - generic [ref=f20e2037]:
+                            - link "Paperback" [ref=f20e2039] [cursor=pointer]:
+                              - /url: /WATER-TREATMENT-OPERATOR-CERTIFICATION-2026-2027/dp/B0H5KQDYM1/ref=sr_1_17?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-17
+                            - generic [ref=f20e2041]:
+                              - generic [ref=f20e2042]: Price, product page
+                              - link "INR 2,759.21" [ref=f20e2043] [cursor=pointer]:
+                                - /url: /WATER-TREATMENT-OPERATOR-CERTIFICATION-2026-2027/dp/B0H5KQDYM1/ref=sr_1_17?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-17
+                                - generic [ref=f20e2044]:
+                                  - generic [ref=f20e2045]: INR 2,759.21
+                                  - generic [ref=f20e2046]:
+                                    - text: INR
+                                    - generic [ref=f20e2047]:
+                                      - text: 2,759
+                                      - generic [ref=f20e2048]: .
+                                    - text: "21"
+                          - generic [ref=f20e2049]:
+                            - generic [ref=f20e2050]: INR 1,368.66 delivery Aug 17 - 21
+                            - generic [ref=f20e2056]: Ships to India
+                          - generic [ref=f20e2070] [cursor=pointer]:
+                            - button "Add to cart" [ref=f20e2071]
+                            - generic [ref=f20e2072]: Add to cart
+                          - generic [ref=f20e2075]:
+                            - separator [ref=f20e2076]
+                            - link "Kindle" [ref=f20e2078] [cursor=pointer]:
+                              - /url: /WATER-TREATMENT-OPERATOR-CERTIFICATION-2026-2027-ebook/dp/B0H58B5DB7/ref=sr_1_17?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-17
+                            - generic [ref=f20e2080]:
+                              - generic [ref=f20e2081]: Price, product page
+                              - link "INR 0.00" [ref=f20e2082] [cursor=pointer]:
+                                - /url: /WATER-TREATMENT-OPERATOR-CERTIFICATION-2026-2027-ebook/dp/B0H58B5DB7/ref=sr_1_17?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-17
+                                - generic [ref=f20e2083]:
+                                  - generic [ref=f20e2084]: INR 0.00
+                                  - generic [ref=f20e2085]:
+                                    - text: INR
+                                    - generic [ref=f20e2086]:
+                                      - text: "0"
+                                      - generic [ref=f20e2087]: .
+                                    - text: "00"
+                              - img "Kindle Unlimited" [ref=f20e2089]
+                            - generic [ref=f20e2090]:
+                              - text: Free with Kindle Unlimited membership
+                              - link "Join Now" [ref=f20e2091] [cursor=pointer]:
+                                - /url: /kindle-dbs/ku2?passThroughAsin=B0H58B5DB7&ref_=mbs_ku_lp
+                            - generic [ref=f20e2096]: Available instantly
+                            - generic [ref=f20e2097]: Or INR 950.83 to buy
+                  - listitem [ref=f20e2100]:
+                    - generic [ref=f20e2106]:
+                      - link [ref=f20e2112] [cursor=pointer]:
+                        - /url: /Water-Distribution-Operator-Certification-Guide/dp/B0GJD6CJT6/ref=sr_1_18?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-18
+                      - generic [ref=f20e2117]:
+                        - generic [ref=f20e2118]:
+                          - link [ref=f20e2119] [cursor=pointer]:
+                            - /url: /Water-Distribution-Operator-Certification-Guide/dp/B0GJD6CJT6/ref=sr_1_18?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-18
+                            - 'heading "Water Distribution Operator Certification Guide: A practical Grade 1–2 Study System with Focused Review Chapters, Quick Checks, Math Drills, and Two ... Exams Totaling 300+ Detailed Questions" [level=2] [ref=f20e2120]'
+                          - generic [ref=f20e2121]: by Barrie I. Hale | Jan 22, 2026
+                        - generic [ref=f20e2124]:
+                          - text: "5.0"
+                          - button "5.0 out of 5 stars, rating details" [ref=f20e2126] [cursor=pointer]:
+                            - generic [ref=f20e2127]: 5.0 out of 5 stars
+                          - link "18 ratings" [ref=f20e2132] [cursor=pointer]:
+                            - /url: /Water-Distribution-Operator-Certification-Guide/dp/B0GJD6CJT6/ref=sr_1_18?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-18#customerReviews
+                            - text: (18)
+                        - generic [ref=f20e2135]:
+                          - generic [ref=f20e2136]:
+                            - link "Paperback" [ref=f20e2138] [cursor=pointer]:
+                              - /url: /Water-Distribution-Operator-Certification-Guide/dp/B0GJD6CJT6/ref=sr_1_18?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-18
+                            - generic [ref=f20e2140]:
+                              - generic [ref=f20e2141]: Price, product page
+                              - 'link "INR 5,343.29 List: INR 5,709.73 List: INR 5,709.73" [ref=f20e2142] [cursor=pointer]':
+                                - /url: /Water-Distribution-Operator-Certification-Guide/dp/B0GJD6CJT6/ref=sr_1_18?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-18
+                                - generic [ref=f20e2143]:
+                                  - generic [ref=f20e2144]: INR 5,343.29
+                                  - generic [ref=f20e2145]:
+                                    - text: INR
+                                    - generic [ref=f20e2146]:
+                                      - text: 5,343
+                                      - generic [ref=f20e2147]: .
+                                    - text: "29"
+                                - generic [ref=f20e2148]: "List: INR 5,709.73"
+                                - generic [ref=f20e2149]:
+                                  - text: "List:"
+                                  - generic [ref=f20e2150]:
+                                    - generic [ref=f20e2151]: INR 5,709.73
+                                    - text: INR5,709.73
+                          - generic [ref=f20e2152]:
+                            - generic [ref=f20e2153]: INR 1,316.31 delivery Aug 17 - 21
+                            - generic [ref=f20e2159]: Ships to India
+                          - generic [ref=f20e2173] [cursor=pointer]:
+                            - button "Add to cart" [ref=f20e2174]
+                            - generic [ref=f20e2175]: Add to cart
+                          - generic [ref=f20e2178]:
+                            - separator [ref=f20e2179]
+                            - link "Kindle" [ref=f20e2181] [cursor=pointer]:
+                              - /url: /Water-Distribution-Operator-Certification-Guide-ebook/dp/B0GT7K39YL/ref=sr_1_18?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-18
+                            - generic [ref=f20e2183]:
+                              - generic [ref=f20e2184]: Price, product page
+                              - 'link "INR 4,757.95 Print List Price: INR 5,709.73 Print List Price: INR 5,709.73" [ref=f20e2185] [cursor=pointer]':
+                                - /url: /Water-Distribution-Operator-Certification-Guide-ebook/dp/B0GT7K39YL/ref=sr_1_18?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-18
+                                - generic [ref=f20e2186]:
+                                  - generic [ref=f20e2187]: INR 4,757.95
+                                  - generic [ref=f20e2188]:
+                                    - text: INR
+                                    - generic [ref=f20e2189]:
+                                      - text: 4,757
+                                      - generic [ref=f20e2190]: .
+                                    - text: "95"
+                                - generic [ref=f20e2191]: "Print List Price: INR 5,709.73"
+                                - generic [ref=f20e2192]:
+                                  - text: "Print List Price:"
+                                  - generic [ref=f20e2193]:
+                                    - generic [ref=f20e2194]: INR 5,709.73
+                                    - text: INR5,709.73
+                            - generic [ref=f20e2199]: Available instantly
+                  - listitem [ref=f20e2202]:
+                    - generic [ref=f20e2208]:
+                      - link [ref=f20e2214] [cursor=pointer]:
+                        - /url: /Practice-Exams-Wastewater-Treatment-Certification/dp/1542311454/ref=sr_1_19?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-19
+                      - generic [ref=f20e2219]:
+                        - generic [ref=f20e2220]:
+                          - link [ref=f20e2221] [cursor=pointer]:
+                            - /url: /Practice-Exams-Wastewater-Treatment-Certification/dp/1542311454/ref=sr_1_19?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-19
+                            - 'heading "Practice Exams: Wastewater Treatment Operator Certification" [level=2] [ref=f20e2222]'
+                          - generic [ref=f20e2224]:
+                            - text: by
+                            - link "Ken Tesh" [ref=f20e2225] [cursor=pointer]:
+                              - /url: /Ken-Tesh/e/B01N13YG69?ref=sr_ntt_srch_lnk_19&qid=1786347743&sr=1-19
+                            - text: "| Jan 26, 2017"
+                        - generic [ref=f20e2227]:
+                          - text: "4.5"
+                          - button "4.5 out of 5 stars, rating details" [ref=f20e2229] [cursor=pointer]:
+                            - generic [ref=f20e2230]: 4.5 out of 5 stars
+                          - link "238 ratings" [ref=f20e2235] [cursor=pointer]:
+                            - /url: /Practice-Exams-Wastewater-Treatment-Certification/dp/1542311454/ref=sr_1_19?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-19#customerReviews
+                            - text: (238)
+                        - generic [ref=f20e2238]:
+                          - generic [ref=f20e2239]:
+                            - link "Paperback" [ref=f20e2241] [cursor=pointer]:
+                              - /url: /Practice-Exams-Wastewater-Treatment-Certification/dp/1542311454/ref=sr_1_19?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-19
+                            - generic [ref=f20e2243]:
+                              - generic [ref=f20e2244]: Price, product page
+                              - link "INR 2,760.16" [ref=f20e2245] [cursor=pointer]:
+                                - /url: /Practice-Exams-Wastewater-Treatment-Certification/dp/1542311454/ref=sr_1_19?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-19
+                                - generic [ref=f20e2246]:
+                                  - generic [ref=f20e2247]: INR 2,760.16
+                                  - generic [ref=f20e2248]:
+                                    - text: INR
+                                    - generic [ref=f20e2249]:
+                                      - text: 2,760
+                                      - generic [ref=f20e2250]: .
+                                    - text: "16"
+                          - generic [ref=f20e2251]:
+                            - generic [ref=f20e2252]: INR 1,031.73 delivery Aug 17 - 21
+                            - generic [ref=f20e2258]: Ships to India
+                          - generic [ref=f20e2272] [cursor=pointer]:
+                            - button "Add to cart" [ref=f20e2273]
+                            - generic [ref=f20e2274]: Add to cart
+                          - generic [ref=f20e2276]:
+                            - text: More Buying ChoicesINR 2,473.68
+                            - link "(2 used & new offers)" [ref=f20e2278] [cursor=pointer]:
+                              - /url: /gp/offer-listing/1542311454/ref=sr_1_19_olp?s=books&keywords=wastewater+operator+certification+study+guide&dib_tag=se&dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&qid=1786347743&sr=1-19
+                  - listitem [ref=f20e2281]:
+                    - generic [ref=f20e2287]:
+                      - link [ref=f20e2293] [cursor=pointer]:
+                        - /url: /Wastewater-Treatment-Operator-Study-2024-2025-ebook/dp/B0D6BSVRXN/ref=sr_1_20?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-20
+                      - generic [ref=f20e2298]:
+                        - generic [ref=f20e2299]:
+                          - link [ref=f20e2300] [cursor=pointer]:
+                            - /url: /Wastewater-Treatment-Operator-Study-2024-2025-ebook/dp/B0D6BSVRXN/ref=sr_1_20?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-20
+                            - 'heading "Wastewater Treatment Operator Study Guide 2024-2025: Comprehensive Strategies, Expert Insights, and Practice Exams to Ace Your Wastewater Operator Exams" [level=2] [ref=f20e2301]'
+                          - generic [ref=f20e2302]: by Calvin Silverman | Jun 5, 2024
+                        - generic [ref=f20e2305]:
+                          - text: "4.2"
+                          - button "4.2 out of 5 stars, rating details" [ref=f20e2307] [cursor=pointer]:
+                            - generic [ref=f20e2308]: 4.2 out of 5 stars
+                          - link "6 ratings" [ref=f20e2313] [cursor=pointer]:
+                            - /url: /Wastewater-Treatment-Operator-Study-2024-2025-ebook/dp/B0D6BSVRXN/ref=sr_1_20?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-20#customerReviews
+                            - text: (6)
+                        - generic [ref=f20e2316]:
+                          - generic [ref=f20e2317]:
+                            - link "Kindle" [ref=f20e2319] [cursor=pointer]:
+                              - /url: /Wastewater-Treatment-Operator-Study-2024-2025-ebook/dp/B0D6BSVRXN/ref=sr_1_20?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-20
+                            - generic [ref=f20e2321]:
+                              - generic [ref=f20e2322]: Price, product page
+                              - 'link "INR 379.76 Print List Price: INR 1,141.18 Print List Price: INR 1,141.18" [ref=f20e2323] [cursor=pointer]':
+                                - /url: /Wastewater-Treatment-Operator-Study-2024-2025-ebook/dp/B0D6BSVRXN/ref=sr_1_20?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-20
+                                - generic [ref=f20e2324]:
+                                  - generic [ref=f20e2325]: INR 379.76
+                                  - generic [ref=f20e2326]:
+                                    - text: INR
+                                    - generic [ref=f20e2327]:
+                                      - text: "379"
+                                      - generic [ref=f20e2328]: .
+                                    - text: "76"
+                                - generic [ref=f20e2329]: "Print List Price: INR 1,141.18"
+                                - generic [ref=f20e2330]:
+                                  - text: "Print List Price:"
+                                  - generic [ref=f20e2331]:
+                                    - generic [ref=f20e2332]: INR 1,141.18
+                                    - text: INR1,141.18
+                          - generic [ref=f20e2333]: Available instantly
+                          - generic [ref=f20e2341]:
+                            - separator [ref=f20e2342]
+                            - link "Paperback" [ref=f20e2344] [cursor=pointer]:
+                              - /url: /Wastewater-Treatment-Operator-Study-2024-2025/dp/B0D6FV1HD1/ref=sr_1_20?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-20
+                            - generic [ref=f20e2346]:
+                              - generic [ref=f20e2347]: Price, product page
+                              - link "INR 1,141.18" [ref=f20e2348] [cursor=pointer]:
+                                - /url: /Wastewater-Treatment-Operator-Study-2024-2025/dp/B0D6FV1HD1/ref=sr_1_20?dib=eyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg&dib_tag=se&keywords=wastewater+operator+certification+study+guide&qid=1786347743&s=books&sr=1-20
+                                - generic [ref=f20e2349]:
+                                  - generic [ref=f20e2350]: INR 1,141.18
+                                  - generic [ref=f20e2351]:
+                                    - text: INR
+                                    - generic [ref=f20e2352]:
+                                      - text: 1,141
+                                      - generic [ref=f20e2353]: .
+                                    - text: "18"
+                            - generic [ref=f20e2354]: INR 966.06 delivery Aug 17 - 31
+                            - generic [ref=f20e2360]: Ships to India
+                            - generic "Usually ships within 6 days" [ref=f20e2362]
+                  - listitem [ref=f20e2365]:
+                    - generic [ref=f20e2373]:
+                      - link [ref=f20e2379] [cursor=pointer]:
+                        - /url: /sspa/click?ie=UTF8&spc=MTozMTkxMTMxODYwMjI0MTI1OjE3ODYzNDc3NDM6c3BfYnRmOjMwMTIzMTYzMTc3NzIwMjo6MDo6&url=%2FWastewater-Collection-Operator-Certification-Practice%2Fdp%2FB0GTF9NWJX%2Fref%3Dsr_1_21_sspa%3Fdib%3DeyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg%26dib_tag%3Dse%26keywords%3Dwastewater%2Boperator%2Bcertification%2Bstudy%2Bguide%26qid%3D1786347743%26s%3Dbooks%26sr%3D1-21-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9idGY%26psc%3D1
+                      - generic [ref=f20e2384]:
+                        - generic [ref=f20e2385]:
+                          - button "View Sponsored information or leave ad feedback" [ref=f20e2388] [cursor=pointer]:
+                            - generic [ref=f20e2389]: Sponsored
+                          - link [ref=f20e2391] [cursor=pointer]:
+                            - /url: /sspa/click?ie=UTF8&spc=MTozMTkxMTMxODYwMjI0MTI1OjE3ODYzNDc3NDM6c3BfYnRmOjMwMTIzMTYzMTc3NzIwMjo6MDo6&url=%2FWastewater-Collection-Operator-Certification-Practice%2Fdp%2FB0GTF9NWJX%2Fref%3Dsr_1_21_sspa%3Fdib%3DeyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg%26dib_tag%3Dse%26keywords%3Dwastewater%2Boperator%2Bcertification%2Bstudy%2Bguide%26qid%3D1786347743%26s%3Dbooks%26sr%3D1-21-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9idGY%26psc%3D1
+                            - 'heading "Sponsored Ad - Wastewater Collection Operator Certification Practice Exams: Level 4" [level=2] [ref=f20e2392]': "Wastewater Collection Operator Certification Practice Exams: Level 4"
+                          - generic [ref=f20e2394]:
+                            - text: by
+                            - link "Walter S. Cane" [ref=f20e2395] [cursor=pointer]:
+                              - /url: /Walter-S-Cane/e/B0CWVLSJZ1?ref=sr_ntt_srch_lnk_21&qid=1786347743&sr=1-21
+                            - text: "| Mar 29, 2026"
+                        - generic [ref=f20e2398]:
+                          - generic [ref=f20e2399]:
+                            - link "Paperback" [ref=f20e2401] [cursor=pointer]:
+                              - /url: /sspa/click?ie=UTF8&spc=MTozMTkxMTMxODYwMjI0MTI1OjE3ODYzNDc3NDM6c3BfYnRmOjMwMTIzMTYzMTc3NzIwMjo6MDo6&url=%2FWastewater-Collection-Operator-Certification-Practice%2Fdp%2FB0GTF9NWJX%2Fref%3Dsr_1_21_sspa%3Fdib%3DeyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg%26dib_tag%3Dse%26keywords%3Dwastewater%2Boperator%2Bcertification%2Bstudy%2Bguide%26qid%3D1786347743%26s%3Dbooks%26sr%3D1-21-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9idGY%26psc%3D1
+                            - generic [ref=f20e2403]:
+                              - generic [ref=f20e2404]: Price, product page
+                              - link "INR 3,236.05" [ref=f20e2405] [cursor=pointer]:
+                                - /url: /sspa/click?ie=UTF8&spc=MTozMTkxMTMxODYwMjI0MTI1OjE3ODYzNDc3NDM6c3BfYnRmOjMwMTIzMTYzMTc3NzIwMjo6MDo6&url=%2FWastewater-Collection-Operator-Certification-Practice%2Fdp%2FB0GTF9NWJX%2Fref%3Dsr_1_21_sspa%3Fdib%3DeyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg%26dib_tag%3Dse%26keywords%3Dwastewater%2Boperator%2Bcertification%2Bstudy%2Bguide%26qid%3D1786347743%26s%3Dbooks%26sr%3D1-21-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9idGY%26psc%3D1
+                                - generic [ref=f20e2406]:
+                                  - generic [ref=f20e2407]: INR 3,236.05
+                                  - generic [ref=f20e2408]:
+                                    - text: INR
+                                    - generic [ref=f20e2409]:
+                                      - text: 3,236
+                                      - generic [ref=f20e2410]: .
+                                    - text: "05"
+                          - generic [ref=f20e2411]:
+                            - generic [ref=f20e2412]: INR 1,445.75 delivery Aug 17 - 21
+                            - generic [ref=f20e2418]: Ships to India
+                          - generic [ref=f20e2432] [cursor=pointer]:
+                            - button "Add to cart" [ref=f20e2433]
+                            - generic [ref=f20e2434]: Add to cart
+                  - listitem [ref=f20e2437]:
+                    - generic [ref=f20e2445]:
+                      - link [ref=f20e2451] [cursor=pointer]:
+                        - /url: /sspa/click?ie=UTF8&spc=MTozMTkxMTMxODYwMjI0MTI1OjE3ODYzNDc3NDM6c3BfYnRmOjMwMTM3MDgxNTEzNjYwMjo6MDo6&url=%2FWater-Treatment-Operator-Certification-2026-2027%2Fdp%2FB0H6NMMCJB%2Fref%3Dsr_1_22_sspa%3Fdib%3DeyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg%26dib_tag%3Dse%26keywords%3Dwastewater%2Boperator%2Bcertification%2Bstudy%2Bguide%26qid%3D1786347743%26s%3Dbooks%26sr%3D1-22-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9idGY%26psc%3D1
+                      - generic [ref=f20e2456]:
+                        - generic [ref=f20e2457]:
+                          - button "View Sponsored information or leave ad feedback" [ref=f20e2460] [cursor=pointer]:
+                            - generic [ref=f20e2461]: Sponsored
+                          - link [ref=f20e2463] [cursor=pointer]:
+                            - /url: /sspa/click?ie=UTF8&spc=MTozMTkxMTMxODYwMjI0MTI1OjE3ODYzNDc3NDM6c3BfYnRmOjMwMTM3MDgxNTEzNjYwMjo6MDo6&url=%2FWater-Treatment-Operator-Certification-2026-2027%2Fdp%2FB0H6NMMCJB%2Fref%3Dsr_1_22_sspa%3Fdib%3DeyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg%26dib_tag%3Dse%26keywords%3Dwastewater%2Boperator%2Bcertification%2Bstudy%2Bguide%26qid%3D1786347743%26s%3Dbooks%26sr%3D1-22-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9idGY%26psc%3D1
+                            - 'heading "Sponsored Ad - Water Treatment Operator Certification 2026-2027: 1,500+ Practice Questions Covering Treatment, Distribution, Hydraulics, Lab Analysis, and Safety, with Full Exam Rationales" [level=2] [ref=f20e2464]': "Water Treatment Operator Certification 2026-2027: 1,500+ Practice Questions Covering Treatment, Distribution, Hydraulics, Lab Analysis, and Safety, with Full Exam Rationales"
+                          - generic [ref=f20e2465]: by Soraya Vandermolen | Jun 25, 2026
+                        - generic [ref=f20e2468]:
+                          - text: "5.0"
+                          - button "5.0 out of 5 stars, rating details" [ref=f20e2470] [cursor=pointer]:
+                            - generic [ref=f20e2471]: 5.0 out of 5 stars
+                          - link "2 ratings" [ref=f20e2476] [cursor=pointer]:
+                            - /url: /sspa/click?ie=UTF8&spc=MTozMTkxMTMxODYwMjI0MTI1OjE3ODYzNDc3NDM6c3BfYnRmOjMwMTM3MDgxNTEzNjYwMjo6MDo6&url=%2FWater-Treatment-Operator-Certification-2026-2027%2Fdp%2FB0H6NMMCJB%2Fref%3Dsr_1_22_sspa%3Fdib%3DeyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg%26dib_tag%3Dse%26keywords%3Dwastewater%2Boperator%2Bcertification%2Bstudy%2Bguide%26qid%3D1786347743%26s%3Dbooks%26sr%3D1-22-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9idGY%26psc%3D1#customerReviews
+                            - text: (2)
+                        - generic [ref=f20e2479]:
+                          - generic [ref=f20e2480]:
+                            - link "Paperback" [ref=f20e2482] [cursor=pointer]:
+                              - /url: /sspa/click?ie=UTF8&spc=MTozMTkxMTMxODYwMjI0MTI1OjE3ODYzNDc3NDM6c3BfYnRmOjMwMTM3MDgxNTEzNjYwMjo6MDo6&url=%2FWater-Treatment-Operator-Certification-2026-2027%2Fdp%2FB0H6NMMCJB%2Fref%3Dsr_1_22_sspa%3Fdib%3DeyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg%26dib_tag%3Dse%26keywords%3Dwastewater%2Boperator%2Bcertification%2Bstudy%2Bguide%26qid%3D1786347743%26s%3Dbooks%26sr%3D1-22-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9idGY%26psc%3D1
+                            - generic [ref=f20e2484]:
+                              - generic [ref=f20e2485]: Price, product page
+                              - link "INR 4,283.01" [ref=f20e2486] [cursor=pointer]:
+                                - /url: /sspa/click?ie=UTF8&spc=MTozMTkxMTMxODYwMjI0MTI1OjE3ODYzNDc3NDM6c3BfYnRmOjMwMTM3MDgxNTEzNjYwMjo6MDo6&url=%2FWater-Treatment-Operator-Certification-2026-2027%2Fdp%2FB0H6NMMCJB%2Fref%3Dsr_1_22_sspa%3Fdib%3DeyJ2IjoiMSJ9.NSPc9FA5amk-pfjzleO0wQzIElpEegdbJKHiFHzktFR10PIvfvIeRSnlN2HJXEYQke39IUcVppdv7sN0KVen9C9kPnk7Q2toFRFDsoZ9LpCj5c755DNmqVrYTiSwJ7CS68QZeTh-Jz1OKw2VKGxK4WKxQW8cZxQpR6xBu0j88zwgsSaLwERQrMchCWt1ZSfA4JlBwnidfweKjUiwcujPYJ6gWAtttq_Osn-65UTVokY.pkx1Pl9JOJWRBtnXGndQC3qN8SsFWGCG34YZfDANLgg%26dib_tag%3Dse%26keywords%3Dwastewater%2Boperator%2Bcertification%2Bstudy%2Bguide%26qid%3D1786347743%26s%3Dbooks%26sr%3D1-22-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9idGY%26psc%3D1
+                                - generic [ref=f20e2487]:
+                                  - generic [ref=f20e2488]: INR 4,283.01
+                                  - generic [ref=f20e2489]:
+                                    - text: INR
+                                    - generic [ref=f20e2490]:
+                                      - text: 4,283
+                                      - generic [ref=f20e2491]: .
+                                    - text: "01"
+                          - generic [ref=f20e2492]:
+                            - generic [ref=f20e2493]: INR 1,331.54 delivery Aug 17 - 21
+                            - generic [ref=f20e2499]: Ships to India
+                          - generic [ref=f20e2513] [cursor=pointer]:
+                            - button "Add to cart" [ref=f20e2514]
+                            - generic [ref=f20e2515]: Add to cart
+            - navigation "pagination" [ref=f20e2520]:
+              - list [ref=f20e2522]:
+                - listitem [ref=f20e2523]:
+                  - button "Previous" [disabled] [ref=f20e2525]
+                - listitem [ref=f20e2528]:
+                  - button "Page 1" [ref=f20e2530]: "1"
+                - listitem [ref=f20e2531]:
+                  - button "Go to page 2" [ref=f20e2533] [cursor=pointer]: "2"
+                - listitem [ref=f20e2534]:
+                  - button "Go to page 3" [ref=f20e2536] [cursor=pointer]: "3"
+                - button [disabled] [ref=f20e2537]:
+                  - img [ref=f20e2538]: ...
+                - button "19" [disabled] [ref=f20e2540]
+                - listitem [ref=f20e2541]:
+                  - button "Go to next page, page 2" [ref=f20e2543] [cursor=pointer]: Next
+            - generic [ref=f20e2548]:
+              - separator [ref=f20e2549]
+              - generic [ref=f20e2550]:
+                - heading "Books related to your search" [ref=f20e2551]
+                - button "Leave feedback on Sponsored ad" [ref=f20e2556] [cursor=pointer]: Sponsored
+                - generic [ref=f20e2560]:
+                  - generic [ref=f20e2562]:
+                    - generic:
+                      - generic:
+                        - link:
+                          - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JCHAigtdhjamQHZDXTSWO5IAAAGf6p9o4QEAAAH2AQBvbm9fdHhuX2JpZDQgICBvbm9fdHhuX2ltcDEgICAi38Q-/clv1c_ek-wBPHXLcTWnuOrEwuBI08zORMXWFHJskS90yNyj8GBNITzn5VOA5MGlx6VL9b2KNNoBeFL9aY8-jQJFt12oH8raWkdWp5f2Q2-e8e0UPz0ARPKwEQZZ-784bE8BvEq90BxMyobNDrmgpJhpd14cdvQls1cllve8uj0b1eoQ4wzXXufhQ2vlJvVWkgnUpoj5UoAToqJHw3uoawU18nAc0PSl1MlNvz0sINScb_sXske-KDybTcZCv0NXV2AQuVvWNkqrgz5SxFfZnu1t9TSsY4ae_Ls7gx3fJ9ysRcozplRjLCzN8WEWn6_m8Suw0okY5HahWBrDzzQRsoCWudXaube-i9GdcYdg_1VJ9TiyORArU2jvsfiR0ePJIHH8TLC8z5uUDVRI1Z2Q7J0AO1Etqp43oLDpiC7Vi7I2ZWJsGrkyGOUaKYhdI4aj_Um7hBDT3JHMAxV_-Z1F7fLrX0_7Jdkg-HU3q6WTxVgAzz5XjpmSmwdvcGQ5r3B62qNaSzLBPlxfBSQugo6XtdwSbKQ99IuemEPyCbEmGhcagG8hgq49blCuzU8QeAiEZJN7GYJrKHPN-pgkj6XVDeQFdHf09Mb1rIHUDVYhszDZ0ibn20xfwYaPZQ1AyR0pKTIKHxn3Q2VJbE8ma7UdwFXE2VGK0BGWtOP57o8h6VhHMHI1rNjUzUpqvKP1m7pRWcvbaGqIOF0LVBjn1KlsEaHIYpQPqCv50YIKUVwwNd8ZQy7bjdqsVhAZKImWEE5tnBjKOHrRUg5dDnv6NKphlnHU_eoJG8SFlbX69s0jb4OCJSRiQ698nYxbzVcd_XJM_iHYU4YPq15i6EEGPLu92l47zugxfm2KhICbG7-XjOu0uqkzWBDHwrstHy89Z5PZcJmXq5y0ov03jh6ucFqGER_qgNKkl6L07XZY68hXhU-o_WiLSz4g_Ta2znkc0be0J00Qq-T4oqiEWjIlwom71jo5Uklmp25CQO3QhuxGUv82Twdze4Qmw49tmVih5w-Yyt000lqWAJOvCB7E6EPiJBhc8dh9JBIwaDcT2XVpI3PbE-U8SsAFtdlsLOKaZoXUyk8H26cheWyXDuKccw2Mi0OMwbLCMNpQGWty-e5-ttaA_qtCEHokzzp0jZq4yMaYbAwOdvq0Mbc4MN7SwxNr3tHecB6tkjOLplc4vHzCgWXxtodHxuHkzI2vwN2kNdbI0uUlrUIrDDuP6YSfOI5MjEqJNxbsASn5rCznx2CXYq0iwPmH8AJ3PGuxMrFqXlO2eb2553PhM-3o7sMIYLvtMp-4lnzA1C-b2SWhwqCrbaUcbcccIXVdNw600sJ75rhDFDaLsPsgAzZRvhYV2y3L9WqV5DLIUGCEdDHpIFaCbDxD7aaXPoSYwDUxHi709a2TJRDl52-RhLW20T--DIMtWDectS1YAIVWv_5-CrGeSFzFBaawUGBtiRcbQ1sD9VI8FMCoDVHvOx0HsquQLmXjEFzsXjvuLgG0JqeorQwzkRcTikJVlDk0AldHcx4lV_W1WuBuDwa_wDI1sUCpy3VaWcmIzC-kZNbjLrQ2P36Bp1q_gU8Qy8VQNAzSbm5vgOn63jhF3-_en1KfsfJHCjj5c6mXht-cFOw-L_yWE_dHmrZJGIrSb2KhChE4JIcjaKO5HvU6VYtzLE9QtZNHSn1MPdcYG4ZO02LfXFbKRoQ6zH_JXzsUmTAY8svvQDEiymMr8Kjd74_ULZZvuI/https://www.amazon.com/stores/page/64067B3F-F9E4-418F-9F8B-04C517841381/?_encoding=UTF8&store_ref=SB_A098299967RTII6PGEYO-A082883826TWFMHG8VSJ0&pd_rd_plhdr=t&aaxitk=81aa0394265644cd102179a828f3b5fa&hsa_cr_id=0&lp_asins=1609714598%2C1516726154%2C160971461X&lp_query=wastewater%20operator%20certification%20study%20guide&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb0_bkgd&pd_rd_w=70Y5e&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=20V917XC60Q7TRMRPD12&pd_rd_wg=yiNxN&pd_rd_r=eb0669c5-7b95-483c-a581-eeea4567d508
+                        - link [ref=f20e2563] [cursor=pointer]:
+                          - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JCHAigtdhjamQHZDXTSWO5IAAAGf6p9o4QEAAAH2AQBvbm9fdHhuX2JpZDQgICBvbm9fdHhuX2ltcDEgICAi38Q-/clv1c_ek-wBPHXLcTWnuOrEwuBI08zORMXWFHJskS90yNyj8GBNITzn5VOA5MGlx6VL9b2KNNoBeFL9aY8-jQJFt12oH8raWkdWp5f2Q2-e8e0UPz0ARPKwEQZZ-784bE8BvEq90BxMyobNDrmgpJhpd14cdvQls1cllve8uj0b1eoQ4wzXXufhQ2vlJvVWkgnUpoj5UoAToqJHw3uoawU18nAc0PSl1MlNvz0sINScb_sXske-KDybTcZCv0NXV2AQuVvWNkqrgz5SxFfZnu1t9TSsY4ae_Ls7gx3fJ9ysRcozplRjLCzN8WEWn6_m8Suw0okY5HahWBrDzzQRsoCWudXaube-i9GdcYdg_1VJ9TiyORArU2jvsfiR0ePJIHH8TLC8z5uUDVRI1Z2Q7J0AO1Etqp43oLDpiC7Vi7I2ZWJsGrkyGOUaKYhdI4aj_Um7hBDT3JHMAxV_-Z1F7fLrX0_7Jdkg-HU3q6WTxVgAzz5XjpmSmwdvcGQ5r3B62qNaSzLBPlxfBSQugo6XtdwSbKQ99IuemEPyCbEmGhcagG8hgq49blCuzU8QeAiEZJN7GYJrKHPN-pgkj6XVDeQFdHf09Mb1rIHUDVYhszDZ0ibn20xfwYaPZQ1AyR0pKTIKHxn3Q2VJbE8ma7UdwFXE2VGK0BGWtOP57o8h6VhHMHI1rNjUzUpqvKP1m7pRWcvbaGqIOF0LVBjn1KlsEaHIYpQPqCv50YIKUVwwNd8ZQy7bjdqsVhAZKImWEE5tnBjKOHrRUg5dDnv6NKphlnHU_eoJG8SFlbX69s0jb4OCJSRiQ698nYxbzVcd_XJM_iHYU4YPq15i6EEGPLu92l47zugxfm2KhICbG7-XjOu0uqkzWBDHwrstHy89Z5PZcJmXq5y0ov03jh6ucFqGER_qgNKkl6L07XZY68hXhU-o_WiLSz4g_Ta2znkc0be0J00Qq-T4oqiEWjIlwom71jo5Uklmp25CQO3QhuxGUv82Twdze4Qmw49tmVih5w-Yyt000lqWAJOvCB7E6EPiJBhc8dh9JBIwaDcT2XVpI3PbE-U8SsAFtdlsLOKaZoXUyk8H26cheWyXDuKccw2Mi0OMwbLCMNpQGWty-e5-ttaA_qtCEHokzzp0jZq4yMaYbAwOdvq0Mbc4MN7SwxNr3tHecB6tkjOLplc4vHzCgWXxtodHxuHkzI2vwN2kNdbI0uUlrUIrDDuP6YSfOI5MjEqJNxbsASn5rCznx2CXYq0iwPmH8AJ3PGuxMrFqXlO2eb2553PhM-3o7sMIYLvtMp-4lnzA1C-b2SWhwqCrbaUcbcccIXVdNw600sJ75rhDFDaLsPsgAzZRvhYV2y3L9WqV5DLIUGCEdDHpIFaCbDxD7aaXPoSYwDUxHi709a2TJRDl52-RhLW20T--DIMtWDectS1YAIVWv_5-CrGeSFzFBaawUGBtiRcbQ1sD9VI8FMCoDVHvOx0HsquQLmXjEFzsXjvuLgG0JqeorQwzkRcTikJVlDk0AldHcx4lV_W1WuBuDwa_wDI1sUCpy3VaWcmIzC-kZNbjLrQ2P36Bp1q_gU8Qy8VQNAzSbm5vgOn63jhF3-_en1KfsfJHCjj5c6mXht-cFOw-L_yWE_dHmrZJGIrSb2KhChE4JIcjaKO5HvU6VYtzLE9QtZNHSn1MPdcYG4ZO02LfXFbKRoQ6zH_JXzsUmTAY8svvQDEiymMr8Kjd74_ULZZvuI/https://www.amazon.com/stores/page/64067B3F-F9E4-418F-9F8B-04C517841381/?_encoding=UTF8&store_ref=SB_A098299967RTII6PGEYO-A082883826TWFMHG8VSJ0&pd_rd_plhdr=t&aaxitk=81aa0394265644cd102179a828f3b5fa&hsa_cr_id=0&lp_asins=1609714598%2C1516726154%2C160971461X&lp_query=wastewater%20operator%20certification%20study%20guide&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb0_ls&pd_rd_w=70Y5e&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=20V917XC60Q7TRMRPD12&pd_rd_wg=yiNxN&pd_rd_r=eb0669c5-7b95-483c-a581-eeea4567d508
+                          - img "Mometrix Test Preparation" [ref=f20e2564]
+                        - generic [ref=f20e2566]:
+                          - generic [ref=f20e2567]:
+                            - link [ref=f20e2568] [cursor=pointer]:
+                              - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JCHAigtdhjamQHZDXTSWO5IAAAGf6p9o4QEAAAH2AQBvbm9fdHhuX2JpZDQgICBvbm9fdHhuX2ltcDEgICAi38Q-/clv1c_ek-wBPHXLcTWnuOrEwuBI08zORMXWFHJskS90yNyj8GBNITzn5VOA5MGlx6VL9b2KNNoBeFL9aY8-jQJFt12oH8raWkdWp5f2Q2-e8e0UPz0ARPKwEQZZ-784bE8BvEq90BxMyobNDrmgpJhpd14cdvQls1cllve8uj0b1eoQ4wzXXufhQ2vlJvVWkgnUpoj5UoAToqJHw3uoawU18nAc0PSl1MlNvz0sINScb_sXske-KDybTcZCv0NXV2AQuVvWNkqrgz5SxFfZnu1t9TSsY4ae_Ls7gx3fJ9ysRcozplRjLCzN8WEWn6_m8Suw0okY5HahWBrDzzQRsoCWudXaube-i9GdcYdg_1VJ9TiyORArU2jvsfiR0ePJIHH8TLC8z5uUDVRI1Z2Q7J0AO1Etqp43oLDpiC7Vi7I2ZWJsGrkyGOUaKYhdI4aj_Um7hBDT3JHMAxV_-Z1F7fLrX0_7Jdkg-HU3q6WTxVgAzz5XjpmSmwdvcGQ5r3B62qNaSzLBPlxfBSQugo6XtdwSbKQ99IuemEPyCbEmGhcagG8hgq49blCuzU8QeAiEZJN7GYJrKHPN-pgkj6XVDeQFdHf09Mb1rIHUDVYhszDZ0ibn20xfwYaPZQ1AyR0pKTIKHxn3Q2VJbE8ma7UdwFXE2VGK0BGWtOP57o8h6VhHMHI1rNjUzUpqvKP1m7pRWcvbaGqIOF0LVBjn1KlsEaHIYpQPqCv50YIKUVwwNd8ZQy7bjdqsVhAZKImWEE5tnBjKOHrRUg5dDnv6NKphlnHU_eoJG8SFlbX69s0jb4OCJSRiQ698nYxbzVcd_XJM_iHYU4YPq15i6EEGPLu92l47zugxfm2KhICbG7-XjOu0uqkzWBDHwrstHy89Z5PZcJmXq5y0ov03jh6ucFqGER_qgNKkl6L07XZY68hXhU-o_WiLSz4g_Ta2znkc0be0J00Qq-T4oqiEWjIlwom71jo5Uklmp25CQO3QhuxGUv82Twdze4Qmw49tmVih5w-Yyt000lqWAJOvCB7E6EPiJBhc8dh9JBIwaDcT2XVpI3PbE-U8SsAFtdlsLOKaZoXUyk8H26cheWyXDuKccw2Mi0OMwbLCMNpQGWty-e5-ttaA_qtCEHokzzp0jZq4yMaYbAwOdvq0Mbc4MN7SwxNr3tHecB6tkjOLplc4vHzCgWXxtodHxuHkzI2vwN2kNdbI0uUlrUIrDDuP6YSfOI5MjEqJNxbsASn5rCznx2CXYq0iwPmH8AJ3PGuxMrFqXlO2eb2553PhM-3o7sMIYLvtMp-4lnzA1C-b2SWhwqCrbaUcbcccIXVdNw600sJ75rhDFDaLsPsgAzZRvhYV2y3L9WqV5DLIUGCEdDHpIFaCbDxD7aaXPoSYwDUxHi709a2TJRDl52-RhLW20T--DIMtWDectS1YAIVWv_5-CrGeSFzFBaawUGBtiRcbQ1sD9VI8FMCoDVHvOx0HsquQLmXjEFzsXjvuLgG0JqeorQwzkRcTikJVlDk0AldHcx4lV_W1WuBuDwa_wDI1sUCpy3VaWcmIzC-kZNbjLrQ2P36Bp1q_gU8Qy8VQNAzSbm5vgOn63jhF3-_en1KfsfJHCjj5c6mXht-cFOw-L_yWE_dHmrZJGIrSb2KhChE4JIcjaKO5HvU6VYtzLE9QtZNHSn1MPdcYG4ZO02LfXFbKRoQ6zH_JXzsUmTAY8svvQDEiymMr8Kjd74_ULZZvuI/https://www.amazon.com/stores/page/64067B3F-F9E4-418F-9F8B-04C517841381/?_encoding=UTF8&store_ref=SB_A098299967RTII6PGEYO-A082883826TWFMHG8VSJ0&pd_rd_plhdr=t&aaxitk=81aa0394265644cd102179a828f3b5fa&hsa_cr_id=0&lp_asins=1609714598%2C1516726154%2C160971461X&lp_query=wastewater%20operator%20certification%20study%20guide&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb0_bkgd&pd_rd_w=70Y5e&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=20V917XC60Q7TRMRPD12&pd_rd_wg=yiNxN&pd_rd_r=eb0669c5-7b95-483c-a581-eeea4567d508
+                            - link [ref=f20e2569] [cursor=pointer]:
+                              - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JCHAigtdhjamQHZDXTSWO5IAAAGf6p9o4QEAAAH2AQBvbm9fdHhuX2JpZDQgICBvbm9fdHhuX2ltcDEgICAi38Q-/clv1c_ek-wBPHXLcTWnuOrEwuBI08zORMXWFHJskS90yNyj8GBNITzn5VOA5MGlx6VL9b2KNNoBeFL9aY8-jQJFt12oH8raWkdWp5f2Q2-e8e0UPz0ARPKwEQZZ-784bE8BvEq90BxMyobNDrmgpJhpd14cdvQls1cllve8uj0b1eoQ4wzXXufhQ2vlJvVWkgnUpoj5UoAToqJHw3uoawU18nAc0PSl1MlNvz0sINScb_sXske-KDybTcZCv0NXV2AQuVvWNkqrgz5SxFfZnu1t9TSsY4ae_Ls7gx3fJ9ysRcozplRjLCzN8WEWn6_m8Suw0okY5HahWBrDzzQRsoCWudXaube-i9GdcYdg_1VJ9TiyORArU2jvsfiR0ePJIHH8TLC8z5uUDVRI1Z2Q7J0AO1Etqp43oLDpiC7Vi7I2ZWJsGrkyGOUaKYhdI4aj_Um7hBDT3JHMAxV_-Z1F7fLrX0_7Jdkg-HU3q6WTxVgAzz5XjpmSmwdvcGQ5r3B62qNaSzLBPlxfBSQugo6XtdwSbKQ99IuemEPyCbEmGhcagG8hgq49blCuzU8QeAiEZJN7GYJrKHPN-pgkj6XVDeQFdHf09Mb1rIHUDVYhszDZ0ibn20xfwYaPZQ1AyR0pKTIKHxn3Q2VJbE8ma7UdwFXE2VGK0BGWtOP57o8h6VhHMHI1rNjUzUpqvKP1m7pRWcvbaGqIOF0LVBjn1KlsEaHIYpQPqCv50YIKUVwwNd8ZQy7bjdqsVhAZKImWEE5tnBjKOHrRUg5dDnv6NKphlnHU_eoJG8SFlbX69s0jb4OCJSRiQ698nYxbzVcd_XJM_iHYU4YPq15i6EEGPLu92l47zugxfm2KhICbG7-XjOu0uqkzWBDHwrstHy89Z5PZcJmXq5y0ov03jh6ucFqGER_qgNKkl6L07XZY68hXhU-o_WiLSz4g_Ta2znkc0be0J00Qq-T4oqiEWjIlwom71jo5Uklmp25CQO3QhuxGUv82Twdze4Qmw49tmVih5w-Yyt000lqWAJOvCB7E6EPiJBhc8dh9JBIwaDcT2XVpI3PbE-U8SsAFtdlsLOKaZoXUyk8H26cheWyXDuKccw2Mi0OMwbLCMNpQGWty-e5-ttaA_qtCEHokzzp0jZq4yMaYbAwOdvq0Mbc4MN7SwxNr3tHecB6tkjOLplc4vHzCgWXxtodHxuHkzI2vwN2kNdbI0uUlrUIrDDuP6YSfOI5MjEqJNxbsASn5rCznx2CXYq0iwPmH8AJ3PGuxMrFqXlO2eb2553PhM-3o7sMIYLvtMp-4lnzA1C-b2SWhwqCrbaUcbcccIXVdNw600sJ75rhDFDaLsPsgAzZRvhYV2y3L9WqV5DLIUGCEdDHpIFaCbDxD7aaXPoSYwDUxHi709a2TJRDl52-RhLW20T--DIMtWDectS1YAIVWv_5-CrGeSFzFBaawUGBtiRcbQ1sD9VI8FMCoDVHvOx0HsquQLmXjEFzsXjvuLgG0JqeorQwzkRcTikJVlDk0AldHcx4lV_W1WuBuDwa_wDI1sUCpy3VaWcmIzC-kZNbjLrQ2P36Bp1q_gU8Qy8VQNAzSbm5vgOn63jhF3-_en1KfsfJHCjj5c6mXht-cFOw-L_yWE_dHmrZJGIrSb2KhChE4JIcjaKO5HvU6VYtzLE9QtZNHSn1MPdcYG4ZO02LfXFbKRoQ6zH_JXzsUmTAY8svvQDEiymMr8Kjd74_ULZZvuI/https://www.amazon.com/stores/page/64067B3F-F9E4-418F-9F8B-04C517841381/?_encoding=UTF8&store_ref=SB_A098299967RTII6PGEYO-A082883826TWFMHG8VSJ0&pd_rd_plhdr=t&aaxitk=81aa0394265644cd102179a828f3b5fa&hsa_cr_id=0&lp_asins=1609714598%2C1516726154%2C160971461X&lp_query=wastewater%20operator%20certification%20study%20guide&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb0_logo&pd_rd_w=70Y5e&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=20V917XC60Q7TRMRPD12&pd_rd_wg=yiNxN&pd_rd_r=eb0669c5-7b95-483c-a581-eeea4567d508
+                              - img "Mometrix Test Preparation" [ref=f20e2571]
+                          - generic [ref=f20e2572]:
+                            - link [ref=f20e2573] [cursor=pointer]:
+                              - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JCHAigtdhjamQHZDXTSWO5IAAAGf6p9o4QEAAAH2AQBvbm9fdHhuX2JpZDQgICBvbm9fdHhuX2ltcDEgICAi38Q-/clv1c_ek-wBPHXLcTWnuOrEwuBI08zORMXWFHJskS90yNyj8GBNITzn5VOA5MGlx6VL9b2KNNoBeFL9aY8-jQJFt12oH8raWkdWp5f2Q2-e8e0UPz0ARPKwEQZZ-784bE8BvEq90BxMyobNDrmgpJhpd14cdvQls1cllve8uj0b1eoQ4wzXXufhQ2vlJvVWkgnUpoj5UoAToqJHw3uoawU18nAc0PSl1MlNvz0sINScb_sXske-KDybTcZCv0NXV2AQuVvWNkqrgz5SxFfZnu1t9TSsY4ae_Ls7gx3fJ9ysRcozplRjLCzN8WEWn6_m8Suw0okY5HahWBrDzzQRsoCWudXaube-i9GdcYdg_1VJ9TiyORArU2jvsfiR0ePJIHH8TLC8z5uUDVRI1Z2Q7J0AO1Etqp43oLDpiC7Vi7I2ZWJsGrkyGOUaKYhdI4aj_Um7hBDT3JHMAxV_-Z1F7fLrX0_7Jdkg-HU3q6WTxVgAzz5XjpmSmwdvcGQ5r3B62qNaSzLBPlxfBSQugo6XtdwSbKQ99IuemEPyCbEmGhcagG8hgq49blCuzU8QeAiEZJN7GYJrKHPN-pgkj6XVDeQFdHf09Mb1rIHUDVYhszDZ0ibn20xfwYaPZQ1AyR0pKTIKHxn3Q2VJbE8ma7UdwFXE2VGK0BGWtOP57o8h6VhHMHI1rNjUzUpqvKP1m7pRWcvbaGqIOF0LVBjn1KlsEaHIYpQPqCv50YIKUVwwNd8ZQy7bjdqsVhAZKImWEE5tnBjKOHrRUg5dDnv6NKphlnHU_eoJG8SFlbX69s0jb4OCJSRiQ698nYxbzVcd_XJM_iHYU4YPq15i6EEGPLu92l47zugxfm2KhICbG7-XjOu0uqkzWBDHwrstHy89Z5PZcJmXq5y0ov03jh6ucFqGER_qgNKkl6L07XZY68hXhU-o_WiLSz4g_Ta2znkc0be0J00Qq-T4oqiEWjIlwom71jo5Uklmp25CQO3QhuxGUv82Twdze4Qmw49tmVih5w-Yyt000lqWAJOvCB7E6EPiJBhc8dh9JBIwaDcT2XVpI3PbE-U8SsAFtdlsLOKaZoXUyk8H26cheWyXDuKccw2Mi0OMwbLCMNpQGWty-e5-ttaA_qtCEHokzzp0jZq4yMaYbAwOdvq0Mbc4MN7SwxNr3tHecB6tkjOLplc4vHzCgWXxtodHxuHkzI2vwN2kNdbI0uUlrUIrDDuP6YSfOI5MjEqJNxbsASn5rCznx2CXYq0iwPmH8AJ3PGuxMrFqXlO2eb2553PhM-3o7sMIYLvtMp-4lnzA1C-b2SWhwqCrbaUcbcccIXVdNw600sJ75rhDFDaLsPsgAzZRvhYV2y3L9WqV5DLIUGCEdDHpIFaCbDxD7aaXPoSYwDUxHi709a2TJRDl52-RhLW20T--DIMtWDectS1YAIVWv_5-CrGeSFzFBaawUGBtiRcbQ1sD9VI8FMCoDVHvOx0HsquQLmXjEFzsXjvuLgG0JqeorQwzkRcTikJVlDk0AldHcx4lV_W1WuBuDwa_wDI1sUCpy3VaWcmIzC-kZNbjLrQ2P36Bp1q_gU8Qy8VQNAzSbm5vgOn63jhF3-_en1KfsfJHCjj5c6mXht-cFOw-L_yWE_dHmrZJGIrSb2KhChE4JIcjaKO5HvU6VYtzLE9QtZNHSn1MPdcYG4ZO02LfXFbKRoQ6zH_JXzsUmTAY8svvQDEiymMr8Kjd74_ULZZvuI/https://www.amazon.com/stores/page/64067B3F-F9E4-418F-9F8B-04C517841381/?_encoding=UTF8&store_ref=SB_A098299967RTII6PGEYO-A082883826TWFMHG8VSJ0&pd_rd_plhdr=t&aaxitk=81aa0394265644cd102179a828f3b5fa&hsa_cr_id=0&lp_asins=1609714598%2C1516726154%2C160971461X&lp_query=wastewater%20operator%20certification%20study%20guide&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb0_bkgd&pd_rd_w=70Y5e&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=20V917XC60Q7TRMRPD12&pd_rd_wg=yiNxN&pd_rd_r=eb0669c5-7b95-483c-a581-eeea4567d508
+                            - link "Learn Faster. Score Higher." [ref=f20e2574] [cursor=pointer]:
+                              - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JCHAigtdhjamQHZDXTSWO5IAAAGf6p9o4QEAAAH2AQBvbm9fdHhuX2JpZDQgICBvbm9fdHhuX2ltcDEgICAi38Q-/clv1c_ek-wBPHXLcTWnuOrEwuBI08zORMXWFHJskS90yNyj8GBNITzn5VOA5MGlx6VL9b2KNNoBeFL9aY8-jQJFt12oH8raWkdWp5f2Q2-e8e0UPz0ARPKwEQZZ-784bE8BvEq90BxMyobNDrmgpJhpd14cdvQls1cllve8uj0b1eoQ4wzXXufhQ2vlJvVWkgnUpoj5UoAToqJHw3uoawU18nAc0PSl1MlNvz0sINScb_sXske-KDybTcZCv0NXV2AQuVvWNkqrgz5SxFfZnu1t9TSsY4ae_Ls7gx3fJ9ysRcozplRjLCzN8WEWn6_m8Suw0okY5HahWBrDzzQRsoCWudXaube-i9GdcYdg_1VJ9TiyORArU2jvsfiR0ePJIHH8TLC8z5uUDVRI1Z2Q7J0AO1Etqp43oLDpiC7Vi7I2ZWJsGrkyGOUaKYhdI4aj_Um7hBDT3JHMAxV_-Z1F7fLrX0_7Jdkg-HU3q6WTxVgAzz5XjpmSmwdvcGQ5r3B62qNaSzLBPlxfBSQugo6XtdwSbKQ99IuemEPyCbEmGhcagG8hgq49blCuzU8QeAiEZJN7GYJrKHPN-pgkj6XVDeQFdHf09Mb1rIHUDVYhszDZ0ibn20xfwYaPZQ1AyR0pKTIKHxn3Q2VJbE8ma7UdwFXE2VGK0BGWtOP57o8h6VhHMHI1rNjUzUpqvKP1m7pRWcvbaGqIOF0LVBjn1KlsEaHIYpQPqCv50YIKUVwwNd8ZQy7bjdqsVhAZKImWEE5tnBjKOHrRUg5dDnv6NKphlnHU_eoJG8SFlbX69s0jb4OCJSRiQ698nYxbzVcd_XJM_iHYU4YPq15i6EEGPLu92l47zugxfm2KhICbG7-XjOu0uqkzWBDHwrstHy89Z5PZcJmXq5y0ov03jh6ucFqGER_qgNKkl6L07XZY68hXhU-o_WiLSz4g_Ta2znkc0be0J00Qq-T4oqiEWjIlwom71jo5Uklmp25CQO3QhuxGUv82Twdze4Qmw49tmVih5w-Yyt000lqWAJOvCB7E6EPiJBhc8dh9JBIwaDcT2XVpI3PbE-U8SsAFtdlsLOKaZoXUyk8H26cheWyXDuKccw2Mi0OMwbLCMNpQGWty-e5-ttaA_qtCEHokzzp0jZq4yMaYbAwOdvq0Mbc4MN7SwxNr3tHecB6tkjOLplc4vHzCgWXxtodHxuHkzI2vwN2kNdbI0uUlrUIrDDuP6YSfOI5MjEqJNxbsASn5rCznx2CXYq0iwPmH8AJ3PGuxMrFqXlO2eb2553PhM-3o7sMIYLvtMp-4lnzA1C-b2SWhwqCrbaUcbcccIXVdNw600sJ75rhDFDaLsPsgAzZRvhYV2y3L9WqV5DLIUGCEdDHpIFaCbDxD7aaXPoSYwDUxHi709a2TJRDl52-RhLW20T--DIMtWDectS1YAIVWv_5-CrGeSFzFBaawUGBtiRcbQ1sD9VI8FMCoDVHvOx0HsquQLmXjEFzsXjvuLgG0JqeorQwzkRcTikJVlDk0AldHcx4lV_W1WuBuDwa_wDI1sUCpy3VaWcmIzC-kZNbjLrQ2P36Bp1q_gU8Qy8VQNAzSbm5vgOn63jhF3-_en1KfsfJHCjj5c6mXht-cFOw-L_yWE_dHmrZJGIrSb2KhChE4JIcjaKO5HvU6VYtzLE9QtZNHSn1MPdcYG4ZO02LfXFbKRoQ6zH_JXzsUmTAY8svvQDEiymMr8Kjd74_ULZZvuI/https://www.amazon.com/stores/page/64067B3F-F9E4-418F-9F8B-04C517841381/?_encoding=UTF8&store_ref=SB_A098299967RTII6PGEYO-A082883826TWFMHG8VSJ0&pd_rd_plhdr=t&aaxitk=81aa0394265644cd102179a828f3b5fa&hsa_cr_id=0&lp_asins=1609714598%2C1516726154%2C160971461X&lp_query=wastewater%20operator%20certification%20study%20guide&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb0_hl&pd_rd_w=70Y5e&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=20V917XC60Q7TRMRPD12&pd_rd_wg=yiNxN&pd_rd_r=eb0669c5-7b95-483c-a581-eeea4567d508
+                              - generic [ref=f20e2576]:
+                                - generic [ref=f20e2577]: Learn Faster. Score Higher.
+                                - generic [ref=f20e2578]: Learn Faster. Score Higher.
+                  - generic [ref=f20e2580]:
+                    - generic:
+                      - generic:
+                        - link:
+                          - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JKxp0O6pdGre9dMLwabHkWwAAAGf6p9o4gEAAAH2AQBvbm9fdHhuX2JpZDQgICBvbm9fdHhuX2ltcDEgICArTzCU/clv1c_ek-wBPHXFbbWzjK3YotEsT4pbchWq3DG3mH-dYUuJ8tMWBpL9Be-8YeJS0AIpkfhp5ni0BfkrP4KFGdy5lJivl31_aFfO4NANqJJBmH7mqQu6pVsILOcexDNwzpwuh7Z5zpf6M9Zv7NQ7FvIOFXY6vAiUH2ekHFK0sQyjrOqy55r-QvcmIGBOt4h9KdDo5IU8djYtdaPesZM1ePH6170kgtCl_2WJOwU_sqU6Gri8XZBi9iqV5VxpYE02GE64ol_YlCy5NjlqgiCmVUJTi7hlRE5w6vUED1gBbxOZa4W2rHHyvBKXjBU0iX9MuqNTfqS1vBkxIRIfuuZ-7g8fUK9tpUsqFUt873A8-ark5ZFZQiRIEyBffj641UHLvUDtuz4xn7Sftn3rc3Ia0PWzW6zKx3VWZw1VXFiwADRyZKhNbpirsrmTAShMA10qg8BsosITuy57nkEaO-HLp19ZDKytyhehhHrtV4GUERFAKGhpuoNqiUT0bqSYonx74kQdBNmIJ6QQTpX5HU1gp8lsfWk_-UG8sCAjjgEOOGBqQZRXMH0d6_6ug0jAPtAiBWkyWa691crkJHpLWY31fymdk0NtvjmhuH204QdJ8WxiaInFLOIFT4EF_bf121JhFeg1Qbbz0UyK4qXy5gSrp2G_zZgsLceFbg_kbl_zdADnYEGxZ8qsDq_lXSaK0O6YcS6CBSi-Ajsv38mN09fb1nIqstE3gjmdQZa9PftgQim_WlVyh77seo-WDDbr7-PDsoZJo4wKG6z1htMLp7FuUwOEBc1zJSXj2NbFxXWmRcMjFWjrO8qR6ivzEjUCIhYJg9Q6AhXKo7CavFNJnful61RzHudDhQCnD6KONyRwh8QxBR4Vo4Qmq-8uMjsrQOs2KfINIJ5WL02FZUKnNoGRON7DSPyzyUNSfTvYH_2xKfoxy-bo0WbqQLAfviHklXYA2Sy6SmcuchmknVyE_msi3ihDVEppL1FVqtiNFL7lW5KmDfB36lXkD5eEpb6KLpSTU5y9TWlX6VM4Lpmq55XdBJpHN7skpZ6J-oSGVKXEjfuvIgH-_XuA1NumayTwW6ZragzdlTYnPXsXfvZ7t_rkfjg3Azvess3m9Sf4XPE-QAwxVlu8ZBC4KopwyGKC_VYu1-afGwBdag35je0-zSKkV3gmMoE5aydsoSwua8rue45w1VvJMCNdmvUVgaXshhIceAQm3Nkr8rmsNZVET0WNeettRYyIliAYYlXVvNDcbMchIMtcehQp47g7XgRDN_KU1AgGiv37oNPbohJUgevUBohOQ8-PurbtV30tY6kFJRVPg3cXvLKwXrvmOqSBXRI2OQLBmO2uXKIpo6pKQ0PBCLgu5vehF3rCAB4QXLmIp5M0Z50HIhX06X1_99-TRunoR9wrzohaFTV71g_8WECYhcH3SUa61IYDrYMrDzLVAlKz19bKSQGW_yq_sZIt76Nw-8aiEyPXGAtowjVZSIdBSFuYyc7jBR7zlpcAVaXHCTn5Yl5DAxEPCLfHnvCKCo5TR1BD73hzkpaPx_j-R6j-uLrgQrvla8F1Hbc4ADKIz9QlIoQpNTlrtVgn7lbIKj4g1ZatDZ_Yifg_Hc1t0zNL5kLzLSjZxiuZzwR_AOL2VP05Uer-lXXXmA5tgaZLSlMj7KnV4zuqet8ziReXSZOU1K1NQ1CX5Xr2JetCbrw7brlFgYoPejoIp_y-Nwwk9d3Z-hVsddYjnd6/https://www.amazon.com/stores/page/72860550-85D2-4BE4-AF4D-D2FAA2B6AC5C/?_encoding=UTF8&store_ref=SB_A10167302U1COO361KTSS-A0806758QPLKUP1XVO8C&pd_rd_plhdr=t&aaxitk=f061c2c39122149db8e112c61b4d8f63&hsa_cr_id=0&lp_asins=0826159281%2C0826193064%2C082614571X&lp_query=wastewater%20operator%20certification%20study%20guide&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb1_bkgd&pd_rd_w=70Y5e&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=20V917XC60Q7TRMRPD12&pd_rd_wg=yiNxN&pd_rd_r=eb0669c5-7b95-483c-a581-eeea4567d508
+                        - link [ref=f20e2581] [cursor=pointer]:
+                          - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JKxp0O6pdGre9dMLwabHkWwAAAGf6p9o4gEAAAH2AQBvbm9fdHhuX2JpZDQgICBvbm9fdHhuX2ltcDEgICArTzCU/clv1c_ek-wBPHXFbbWzjK3YotEsT4pbchWq3DG3mH-dYUuJ8tMWBpL9Be-8YeJS0AIpkfhp5ni0BfkrP4KFGdy5lJivl31_aFfO4NANqJJBmH7mqQu6pVsILOcexDNwzpwuh7Z5zpf6M9Zv7NQ7FvIOFXY6vAiUH2ekHFK0sQyjrOqy55r-QvcmIGBOt4h9KdDo5IU8djYtdaPesZM1ePH6170kgtCl_2WJOwU_sqU6Gri8XZBi9iqV5VxpYE02GE64ol_YlCy5NjlqgiCmVUJTi7hlRE5w6vUED1gBbxOZa4W2rHHyvBKXjBU0iX9MuqNTfqS1vBkxIRIfuuZ-7g8fUK9tpUsqFUt873A8-ark5ZFZQiRIEyBffj641UHLvUDtuz4xn7Sftn3rc3Ia0PWzW6zKx3VWZw1VXFiwADRyZKhNbpirsrmTAShMA10qg8BsosITuy57nkEaO-HLp19ZDKytyhehhHrtV4GUERFAKGhpuoNqiUT0bqSYonx74kQdBNmIJ6QQTpX5HU1gp8lsfWk_-UG8sCAjjgEOOGBqQZRXMH0d6_6ug0jAPtAiBWkyWa691crkJHpLWY31fymdk0NtvjmhuH204QdJ8WxiaInFLOIFT4EF_bf121JhFeg1Qbbz0UyK4qXy5gSrp2G_zZgsLceFbg_kbl_zdADnYEGxZ8qsDq_lXSaK0O6YcS6CBSi-Ajsv38mN09fb1nIqstE3gjmdQZa9PftgQim_WlVyh77seo-WDDbr7-PDsoZJo4wKG6z1htMLp7FuUwOEBc1zJSXj2NbFxXWmRcMjFWjrO8qR6ivzEjUCIhYJg9Q6AhXKo7CavFNJnful61RzHudDhQCnD6KONyRwh8QxBR4Vo4Qmq-8uMjsrQOs2KfINIJ5WL02FZUKnNoGRON7DSPyzyUNSfTvYH_2xKfoxy-bo0WbqQLAfviHklXYA2Sy6SmcuchmknVyE_msi3ihDVEppL1FVqtiNFL7lW5KmDfB36lXkD5eEpb6KLpSTU5y9TWlX6VM4Lpmq55XdBJpHN7skpZ6J-oSGVKXEjfuvIgH-_XuA1NumayTwW6ZragzdlTYnPXsXfvZ7t_rkfjg3Azvess3m9Sf4XPE-QAwxVlu8ZBC4KopwyGKC_VYu1-afGwBdag35je0-zSKkV3gmMoE5aydsoSwua8rue45w1VvJMCNdmvUVgaXshhIceAQm3Nkr8rmsNZVET0WNeettRYyIliAYYlXVvNDcbMchIMtcehQp47g7XgRDN_KU1AgGiv37oNPbohJUgevUBohOQ8-PurbtV30tY6kFJRVPg3cXvLKwXrvmOqSBXRI2OQLBmO2uXKIpo6pKQ0PBCLgu5vehF3rCAB4QXLmIp5M0Z50HIhX06X1_99-TRunoR9wrzohaFTV71g_8WECYhcH3SUa61IYDrYMrDzLVAlKz19bKSQGW_yq_sZIt76Nw-8aiEyPXGAtowjVZSIdBSFuYyc7jBR7zlpcAVaXHCTn5Yl5DAxEPCLfHnvCKCo5TR1BD73hzkpaPx_j-R6j-uLrgQrvla8F1Hbc4ADKIz9QlIoQpNTlrtVgn7lbIKj4g1ZatDZ_Yifg_Hc1t0zNL5kLzLSjZxiuZzwR_AOL2VP05Uer-lXXXmA5tgaZLSlMj7KnV4zuqet8ziReXSZOU1K1NQ1CX5Xr2JetCbrw7brlFgYoPejoIp_y-Nwwk9d3Z-hVsddYjnd6/https://www.amazon.com/stores/page/72860550-85D2-4BE4-AF4D-D2FAA2B6AC5C/?_encoding=UTF8&store_ref=SB_A10167302U1COO361KTSS-A0806758QPLKUP1XVO8C&pd_rd_plhdr=t&aaxitk=f061c2c39122149db8e112c61b4d8f63&hsa_cr_id=0&lp_asins=0826159281%2C0826193064%2C082614571X&lp_query=wastewater%20operator%20certification%20study%20guide&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb1_ls&pd_rd_w=70Y5e&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=20V917XC60Q7TRMRPD12&pd_rd_wg=yiNxN&pd_rd_r=eb0669c5-7b95-483c-a581-eeea4567d508
+                          - img "Springer Publishing Test Prep" [ref=f20e2582]
+                        - generic [ref=f20e2584]:
+                          - generic [ref=f20e2585]:
+                            - link [ref=f20e2586] [cursor=pointer]:
+                              - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JKxp0O6pdGre9dMLwabHkWwAAAGf6p9o4gEAAAH2AQBvbm9fdHhuX2JpZDQgICBvbm9fdHhuX2ltcDEgICArTzCU/clv1c_ek-wBPHXFbbWzjK3YotEsT4pbchWq3DG3mH-dYUuJ8tMWBpL9Be-8YeJS0AIpkfhp5ni0BfkrP4KFGdy5lJivl31_aFfO4NANqJJBmH7mqQu6pVsILOcexDNwzpwuh7Z5zpf6M9Zv7NQ7FvIOFXY6vAiUH2ekHFK0sQyjrOqy55r-QvcmIGBOt4h9KdDo5IU8djYtdaPesZM1ePH6170kgtCl_2WJOwU_sqU6Gri8XZBi9iqV5VxpYE02GE64ol_YlCy5NjlqgiCmVUJTi7hlRE5w6vUED1gBbxOZa4W2rHHyvBKXjBU0iX9MuqNTfqS1vBkxIRIfuuZ-7g8fUK9tpUsqFUt873A8-ark5ZFZQiRIEyBffj641UHLvUDtuz4xn7Sftn3rc3Ia0PWzW6zKx3VWZw1VXFiwADRyZKhNbpirsrmTAShMA10qg8BsosITuy57nkEaO-HLp19ZDKytyhehhHrtV4GUERFAKGhpuoNqiUT0bqSYonx74kQdBNmIJ6QQTpX5HU1gp8lsfWk_-UG8sCAjjgEOOGBqQZRXMH0d6_6ug0jAPtAiBWkyWa691crkJHpLWY31fymdk0NtvjmhuH204QdJ8WxiaInFLOIFT4EF_bf121JhFeg1Qbbz0UyK4qXy5gSrp2G_zZgsLceFbg_kbl_zdADnYEGxZ8qsDq_lXSaK0O6YcS6CBSi-Ajsv38mN09fb1nIqstE3gjmdQZa9PftgQim_WlVyh77seo-WDDbr7-PDsoZJo4wKG6z1htMLp7FuUwOEBc1zJSXj2NbFxXWmRcMjFWjrO8qR6ivzEjUCIhYJg9Q6AhXKo7CavFNJnful61RzHudDhQCnD6KONyRwh8QxBR4Vo4Qmq-8uMjsrQOs2KfINIJ5WL02FZUKnNoGRON7DSPyzyUNSfTvYH_2xKfoxy-bo0WbqQLAfviHklXYA2Sy6SmcuchmknVyE_msi3ihDVEppL1FVqtiNFL7lW5KmDfB36lXkD5eEpb6KLpSTU5y9TWlX6VM4Lpmq55XdBJpHN7skpZ6J-oSGVKXEjfuvIgH-_XuA1NumayTwW6ZragzdlTYnPXsXfvZ7t_rkfjg3Azvess3m9Sf4XPE-QAwxVlu8ZBC4KopwyGKC_VYu1-afGwBdag35je0-zSKkV3gmMoE5aydsoSwua8rue45w1VvJMCNdmvUVgaXshhIceAQm3Nkr8rmsNZVET0WNeettRYyIliAYYlXVvNDcbMchIMtcehQp47g7XgRDN_KU1AgGiv37oNPbohJUgevUBohOQ8-PurbtV30tY6kFJRVPg3cXvLKwXrvmOqSBXRI2OQLBmO2uXKIpo6pKQ0PBCLgu5vehF3rCAB4QXLmIp5M0Z50HIhX06X1_99-TRunoR9wrzohaFTV71g_8WECYhcH3SUa61IYDrYMrDzLVAlKz19bKSQGW_yq_sZIt76Nw-8aiEyPXGAtowjVZSIdBSFuYyc7jBR7zlpcAVaXHCTn5Yl5DAxEPCLfHnvCKCo5TR1BD73hzkpaPx_j-R6j-uLrgQrvla8F1Hbc4ADKIz9QlIoQpNTlrtVgn7lbIKj4g1ZatDZ_Yifg_Hc1t0zNL5kLzLSjZxiuZzwR_AOL2VP05Uer-lXXXmA5tgaZLSlMj7KnV4zuqet8ziReXSZOU1K1NQ1CX5Xr2JetCbrw7brlFgYoPejoIp_y-Nwwk9d3Z-hVsddYjnd6/https://www.amazon.com/stores/page/72860550-85D2-4BE4-AF4D-D2FAA2B6AC5C/?_encoding=UTF8&store_ref=SB_A10167302U1COO361KTSS-A0806758QPLKUP1XVO8C&pd_rd_plhdr=t&aaxitk=f061c2c39122149db8e112c61b4d8f63&hsa_cr_id=0&lp_asins=0826159281%2C0826193064%2C082614571X&lp_query=wastewater%20operator%20certification%20study%20guide&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb1_bkgd&pd_rd_w=70Y5e&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=20V917XC60Q7TRMRPD12&pd_rd_wg=yiNxN&pd_rd_r=eb0669c5-7b95-483c-a581-eeea4567d508
+                            - link [ref=f20e2587] [cursor=pointer]:
+                              - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JKxp0O6pdGre9dMLwabHkWwAAAGf6p9o4gEAAAH2AQBvbm9fdHhuX2JpZDQgICBvbm9fdHhuX2ltcDEgICArTzCU/clv1c_ek-wBPHXFbbWzjK3YotEsT4pbchWq3DG3mH-dYUuJ8tMWBpL9Be-8YeJS0AIpkfhp5ni0BfkrP4KFGdy5lJivl31_aFfO4NANqJJBmH7mqQu6pVsILOcexDNwzpwuh7Z5zpf6M9Zv7NQ7FvIOFXY6vAiUH2ekHFK0sQyjrOqy55r-QvcmIGBOt4h9KdDo5IU8djYtdaPesZM1ePH6170kgtCl_2WJOwU_sqU6Gri8XZBi9iqV5VxpYE02GE64ol_YlCy5NjlqgiCmVUJTi7hlRE5w6vUED1gBbxOZa4W2rHHyvBKXjBU0iX9MuqNTfqS1vBkxIRIfuuZ-7g8fUK9tpUsqFUt873A8-ark5ZFZQiRIEyBffj641UHLvUDtuz4xn7Sftn3rc3Ia0PWzW6zKx3VWZw1VXFiwADRyZKhNbpirsrmTAShMA10qg8BsosITuy57nkEaO-HLp19ZDKytyhehhHrtV4GUERFAKGhpuoNqiUT0bqSYonx74kQdBNmIJ6QQTpX5HU1gp8lsfWk_-UG8sCAjjgEOOGBqQZRXMH0d6_6ug0jAPtAiBWkyWa691crkJHpLWY31fymdk0NtvjmhuH204QdJ8WxiaInFLOIFT4EF_bf121JhFeg1Qbbz0UyK4qXy5gSrp2G_zZgsLceFbg_kbl_zdADnYEGxZ8qsDq_lXSaK0O6YcS6CBSi-Ajsv38mN09fb1nIqstE3gjmdQZa9PftgQim_WlVyh77seo-WDDbr7-PDsoZJo4wKG6z1htMLp7FuUwOEBc1zJSXj2NbFxXWmRcMjFWjrO8qR6ivzEjUCIhYJg9Q6AhXKo7CavFNJnful61RzHudDhQCnD6KONyRwh8QxBR4Vo4Qmq-8uMjsrQOs2KfINIJ5WL02FZUKnNoGRON7DSPyzyUNSfTvYH_2xKfoxy-bo0WbqQLAfviHklXYA2Sy6SmcuchmknVyE_msi3ihDVEppL1FVqtiNFL7lW5KmDfB36lXkD5eEpb6KLpSTU5y9TWlX6VM4Lpmq55XdBJpHN7skpZ6J-oSGVKXEjfuvIgH-_XuA1NumayTwW6ZragzdlTYnPXsXfvZ7t_rkfjg3Azvess3m9Sf4XPE-QAwxVlu8ZBC4KopwyGKC_VYu1-afGwBdag35je0-zSKkV3gmMoE5aydsoSwua8rue45w1VvJMCNdmvUVgaXshhIceAQm3Nkr8rmsNZVET0WNeettRYyIliAYYlXVvNDcbMchIMtcehQp47g7XgRDN_KU1AgGiv37oNPbohJUgevUBohOQ8-PurbtV30tY6kFJRVPg3cXvLKwXrvmOqSBXRI2OQLBmO2uXKIpo6pKQ0PBCLgu5vehF3rCAB4QXLmIp5M0Z50HIhX06X1_99-TRunoR9wrzohaFTV71g_8WECYhcH3SUa61IYDrYMrDzLVAlKz19bKSQGW_yq_sZIt76Nw-8aiEyPXGAtowjVZSIdBSFuYyc7jBR7zlpcAVaXHCTn5Yl5DAxEPCLfHnvCKCo5TR1BD73hzkpaPx_j-R6j-uLrgQrvla8F1Hbc4ADKIz9QlIoQpNTlrtVgn7lbIKj4g1ZatDZ_Yifg_Hc1t0zNL5kLzLSjZxiuZzwR_AOL2VP05Uer-lXXXmA5tgaZLSlMj7KnV4zuqet8ziReXSZOU1K1NQ1CX5Xr2JetCbrw7brlFgYoPejoIp_y-Nwwk9d3Z-hVsddYjnd6/https://www.amazon.com/stores/page/72860550-85D2-4BE4-AF4D-D2FAA2B6AC5C/?_encoding=UTF8&store_ref=SB_A10167302U1COO361KTSS-A0806758QPLKUP1XVO8C&pd_rd_plhdr=t&aaxitk=f061c2c39122149db8e112c61b4d8f63&hsa_cr_id=0&lp_asins=0826159281%2C0826193064%2C082614571X&lp_query=wastewater%20operator%20certification%20study%20guide&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb1_logo&pd_rd_w=70Y5e&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=20V917XC60Q7TRMRPD12&pd_rd_wg=yiNxN&pd_rd_r=eb0669c5-7b95-483c-a581-eeea4567d508
+                              - img "Springer Publishing Test Prep" [ref=f20e2589]
+                          - generic [ref=f20e2590]:
+                            - link [ref=f20e2591] [cursor=pointer]:
+                              - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JKxp0O6pdGre9dMLwabHkWwAAAGf6p9o4gEAAAH2AQBvbm9fdHhuX2JpZDQgICBvbm9fdHhuX2ltcDEgICArTzCU/clv1c_ek-wBPHXFbbWzjK3YotEsT4pbchWq3DG3mH-dYUuJ8tMWBpL9Be-8YeJS0AIpkfhp5ni0BfkrP4KFGdy5lJivl31_aFfO4NANqJJBmH7mqQu6pVsILOcexDNwzpwuh7Z5zpf6M9Zv7NQ7FvIOFXY6vAiUH2ekHFK0sQyjrOqy55r-QvcmIGBOt4h9KdDo5IU8djYtdaPesZM1ePH6170kgtCl_2WJOwU_sqU6Gri8XZBi9iqV5VxpYE02GE64ol_YlCy5NjlqgiCmVUJTi7hlRE5w6vUED1gBbxOZa4W2rHHyvBKXjBU0iX9MuqNTfqS1vBkxIRIfuuZ-7g8fUK9tpUsqFUt873A8-ark5ZFZQiRIEyBffj641UHLvUDtuz4xn7Sftn3rc3Ia0PWzW6zKx3VWZw1VXFiwADRyZKhNbpirsrmTAShMA10qg8BsosITuy57nkEaO-HLp19ZDKytyhehhHrtV4GUERFAKGhpuoNqiUT0bqSYonx74kQdBNmIJ6QQTpX5HU1gp8lsfWk_-UG8sCAjjgEOOGBqQZRXMH0d6_6ug0jAPtAiBWkyWa691crkJHpLWY31fymdk0NtvjmhuH204QdJ8WxiaInFLOIFT4EF_bf121JhFeg1Qbbz0UyK4qXy5gSrp2G_zZgsLceFbg_kbl_zdADnYEGxZ8qsDq_lXSaK0O6YcS6CBSi-Ajsv38mN09fb1nIqstE3gjmdQZa9PftgQim_WlVyh77seo-WDDbr7-PDsoZJo4wKG6z1htMLp7FuUwOEBc1zJSXj2NbFxXWmRcMjFWjrO8qR6ivzEjUCIhYJg9Q6AhXKo7CavFNJnful61RzHudDhQCnD6KONyRwh8QxBR4Vo4Qmq-8uMjsrQOs2KfINIJ5WL02FZUKnNoGRON7DSPyzyUNSfTvYH_2xKfoxy-bo0WbqQLAfviHklXYA2Sy6SmcuchmknVyE_msi3ihDVEppL1FVqtiNFL7lW5KmDfB36lXkD5eEpb6KLpSTU5y9TWlX6VM4Lpmq55XdBJpHN7skpZ6J-oSGVKXEjfuvIgH-_XuA1NumayTwW6ZragzdlTYnPXsXfvZ7t_rkfjg3Azvess3m9Sf4XPE-QAwxVlu8ZBC4KopwyGKC_VYu1-afGwBdag35je0-zSKkV3gmMoE5aydsoSwua8rue45w1VvJMCNdmvUVgaXshhIceAQm3Nkr8rmsNZVET0WNeettRYyIliAYYlXVvNDcbMchIMtcehQp47g7XgRDN_KU1AgGiv37oNPbohJUgevUBohOQ8-PurbtV30tY6kFJRVPg3cXvLKwXrvmOqSBXRI2OQLBmO2uXKIpo6pKQ0PBCLgu5vehF3rCAB4QXLmIp5M0Z50HIhX06X1_99-TRunoR9wrzohaFTV71g_8WECYhcH3SUa61IYDrYMrDzLVAlKz19bKSQGW_yq_sZIt76Nw-8aiEyPXGAtowjVZSIdBSFuYyc7jBR7zlpcAVaXHCTn5Yl5DAxEPCLfHnvCKCo5TR1BD73hzkpaPx_j-R6j-uLrgQrvla8F1Hbc4ADKIz9QlIoQpNTlrtVgn7lbIKj4g1ZatDZ_Yifg_Hc1t0zNL5kLzLSjZxiuZzwR_AOL2VP05Uer-lXXXmA5tgaZLSlMj7KnV4zuqet8ziReXSZOU1K1NQ1CX5Xr2JetCbrw7brlFgYoPejoIp_y-Nwwk9d3Z-hVsddYjnd6/https://www.amazon.com/stores/page/72860550-85D2-4BE4-AF4D-D2FAA2B6AC5C/?_encoding=UTF8&store_ref=SB_A10167302U1COO361KTSS-A0806758QPLKUP1XVO8C&pd_rd_plhdr=t&aaxitk=f061c2c39122149db8e112c61b4d8f63&hsa_cr_id=0&lp_asins=0826159281%2C0826193064%2C082614571X&lp_query=wastewater%20operator%20certification%20study%20guide&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb1_bkgd&pd_rd_w=70Y5e&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=20V917XC60Q7TRMRPD12&pd_rd_wg=yiNxN&pd_rd_r=eb0669c5-7b95-483c-a581-eeea4567d508
+                            - link "Prepare to pass your AG-ACNP certification exam" [ref=f20e2592] [cursor=pointer]:
+                              - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JKxp0O6pdGre9dMLwabHkWwAAAGf6p9o4gEAAAH2AQBvbm9fdHhuX2JpZDQgICBvbm9fdHhuX2ltcDEgICArTzCU/clv1c_ek-wBPHXFbbWzjK3YotEsT4pbchWq3DG3mH-dYUuJ8tMWBpL9Be-8YeJS0AIpkfhp5ni0BfkrP4KFGdy5lJivl31_aFfO4NANqJJBmH7mqQu6pVsILOcexDNwzpwuh7Z5zpf6M9Zv7NQ7FvIOFXY6vAiUH2ekHFK0sQyjrOqy55r-QvcmIGBOt4h9KdDo5IU8djYtdaPesZM1ePH6170kgtCl_2WJOwU_sqU6Gri8XZBi9iqV5VxpYE02GE64ol_YlCy5NjlqgiCmVUJTi7hlRE5w6vUED1gBbxOZa4W2rHHyvBKXjBU0iX9MuqNTfqS1vBkxIRIfuuZ-7g8fUK9tpUsqFUt873A8-ark5ZFZQiRIEyBffj641UHLvUDtuz4xn7Sftn3rc3Ia0PWzW6zKx3VWZw1VXFiwADRyZKhNbpirsrmTAShMA10qg8BsosITuy57nkEaO-HLp19ZDKytyhehhHrtV4GUERFAKGhpuoNqiUT0bqSYonx74kQdBNmIJ6QQTpX5HU1gp8lsfWk_-UG8sCAjjgEOOGBqQZRXMH0d6_6ug0jAPtAiBWkyWa691crkJHpLWY31fymdk0NtvjmhuH204QdJ8WxiaInFLOIFT4EF_bf121JhFeg1Qbbz0UyK4qXy5gSrp2G_zZgsLceFbg_kbl_zdADnYEGxZ8qsDq_lXSaK0O6YcS6CBSi-Ajsv38mN09fb1nIqstE3gjmdQZa9PftgQim_WlVyh77seo-WDDbr7-PDsoZJo4wKG6z1htMLp7FuUwOEBc1zJSXj2NbFxXWmRcMjFWjrO8qR6ivzEjUCIhYJg9Q6AhXKo7CavFNJnful61RzHudDhQCnD6KONyRwh8QxBR4Vo4Qmq-8uMjsrQOs2KfINIJ5WL02FZUKnNoGRON7DSPyzyUNSfTvYH_2xKfoxy-bo0WbqQLAfviHklXYA2Sy6SmcuchmknVyE_msi3ihDVEppL1FVqtiNFL7lW5KmDfB36lXkD5eEpb6KLpSTU5y9TWlX6VM4Lpmq55XdBJpHN7skpZ6J-oSGVKXEjfuvIgH-_XuA1NumayTwW6ZragzdlTYnPXsXfvZ7t_rkfjg3Azvess3m9Sf4XPE-QAwxVlu8ZBC4KopwyGKC_VYu1-afGwBdag35je0-zSKkV3gmMoE5aydsoSwua8rue45w1VvJMCNdmvUVgaXshhIceAQm3Nkr8rmsNZVET0WNeettRYyIliAYYlXVvNDcbMchIMtcehQp47g7XgRDN_KU1AgGiv37oNPbohJUgevUBohOQ8-PurbtV30tY6kFJRVPg3cXvLKwXrvmOqSBXRI2OQLBmO2uXKIpo6pKQ0PBCLgu5vehF3rCAB4QXLmIp5M0Z50HIhX06X1_99-TRunoR9wrzohaFTV71g_8WECYhcH3SUa61IYDrYMrDzLVAlKz19bKSQGW_yq_sZIt76Nw-8aiEyPXGAtowjVZSIdBSFuYyc7jBR7zlpcAVaXHCTn5Yl5DAxEPCLfHnvCKCo5TR1BD73hzkpaPx_j-R6j-uLrgQrvla8F1Hbc4ADKIz9QlIoQpNTlrtVgn7lbIKj4g1ZatDZ_Yifg_Hc1t0zNL5kLzLSjZxiuZzwR_AOL2VP05Uer-lXXXmA5tgaZLSlMj7KnV4zuqet8ziReXSZOU1K1NQ1CX5Xr2JetCbrw7brlFgYoPejoIp_y-Nwwk9d3Z-hVsddYjnd6/https://www.amazon.com/stores/page/72860550-85D2-4BE4-AF4D-D2FAA2B6AC5C/?_encoding=UTF8&store_ref=SB_A10167302U1COO361KTSS-A0806758QPLKUP1XVO8C&pd_rd_plhdr=t&aaxitk=f061c2c39122149db8e112c61b4d8f63&hsa_cr_id=0&lp_asins=0826159281%2C0826193064%2C082614571X&lp_query=wastewater%20operator%20certification%20study%20guide&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb1_hl&pd_rd_w=70Y5e&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=20V917XC60Q7TRMRPD12&pd_rd_wg=yiNxN&pd_rd_r=eb0669c5-7b95-483c-a581-eeea4567d508
+                              - generic [ref=f20e2594]:
+                                - generic [ref=f20e2595]: Prepare to pass your AG-ACNP certification exam
+                                - generic [ref=f20e2596]: Prepare to pass your AG-ACNP certification exam
+            - generic [ref=f20e2602]:
+              - heading "Need help?" [level=2] [ref=f20e2605]
+              - generic [ref=f20e2606]:
+                - link "Visit the help section" [ref=f20e2607] [cursor=pointer]:
+                  - /url: /gp/help/customer/display.html?nodeId=468556
+                - text: or
+                - link "contact us" [ref=f20e2608] [cursor=pointer]:
+                  - /url: /gp/help/customer/contact-us
+            - generic [ref=f20e2611]:
+              - iframe [ref=f20e2612]:
+                - generic [ref=f21e4]:
+                  - 'link "Wastewater Treatment Operator Certification Practice Exams: Level 3 (Wastewater Treatment Operator Certification Practice Exams: Level 1 to Level 4)" [ref=f21e7] [cursor=pointer]':
+                    - /url: https://aax-events-cell01-cf.us-east.ono.axp.amazon-adsystem.com/x/c/ROCWBduX2lIHB0gzwEJ22IgAAAGf6p9oiQEAAAH0AQBvbm9fdHhuX2JpZDYgICBvbm9fdHhuX2ltcDEgICD_qLlE/clv1c_ek8OM3GX57OOBXc78KNg_RTkOfT1qUO3PW58jfH5ddAPNAQv7jGAfBLC2LagwUHxvVzrpo8mWOVTK9k6enqnVlGCxjG8xLsC3QzjqA5iJ4jNTOjy8BJ4yJnbfpTpLSGcyh817Y1MMl-AitUo59FjcdPRwK9Ne2HvW9VyBg8Q0qlMr6mvQ5SKg7Gza_z1VMk15tcBlPi4lNUb3kmRxUMN_t82aVLSiBXdeGKS3ZXLdjX8qh7zB61YfVEy4-ekp7rePmHO1uH1x_pNyCnnA7ECJP4dnOUn56YnpcpQws4MbhXCBWPekbgOEjxn5mMjgrH9HlJd9pqTN8j-iF7Bk56oF9pr8CYsPR1Xi7HF73nHvDM8gKUsOctOWd0D8xMUk_PunStmrTok/https://www.amazon.com/sspa/click?ie=UTF8&spc=MTo0ODk5MDAyMTI1MzkyMjU5OjE3ODYzNDc3NDM6c3Bfc2VhcmNoX2Zvb3Rlcl9zaGFyZWQ6MzAwNzg0MzAxNTA1ODAyOjo6Og&url=%2Fdp%2FB0DV5DQ85R%2Fref%3Dsspa_dk_bot_sx_aax_0%3Fpsc%3D1%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfZm9vdGVyX3NoYXJlZA
+                  - generic [ref=f21e8]:
+                    - 'img "Wastewater Treatment Operator Certification Practice Exams: Level 3 (Wastewater Treatment Operator Certification Practice Exams: Level 1 to Level 4)" [ref=f21e10]'
+                    - generic [ref=f21e11]:
+                      - generic [ref=f21e12]: "Wastewater Treatment Operator Certification Practice Exams: Level 3 (Wastewater Treatment..."
+                      - generic [ref=f21e13]:
+                        - text: INR 2,851.67
+                        - link "5" [ref=f21e14] [cursor=pointer]:
+                          - /url: https://aax-events-cell01-cf.us-east.ono.axp.amazon-adsystem.com/x/c/ROCWBduX2lIHB0gzwEJ22IgAAAGf6p9oiQEAAAH0AQBvbm9fdHhuX2JpZDYgICBvbm9fdHhuX2ltcDEgICD_qLlE/clv1c_ek8OM3GX57OOBXc78KNg_RTkOfT1qUO3PW58jfH5ddAPNAQv7jGAfBLC2LagwUHxvVzrpo8mWOVTK9k6enqnVlGCxjG8xLsC3QzjqA5iJ4jNTOjy8BJ4yJnbfpTpLSGcyh817Y1MMl-AitUo59FjcdPRwK9Ne2HvW9VyBg8Q0qlMr6mvQ5SKg7Gza_z1VMk15tcBlPi4lNUb3kmRxUMN_t82aVLSiBXdeGKS3ZXLdjX8qh7zB61YfVEy4-ekp7rePmHO1uH1x_pNyCnnA7ECJP4dnOUn56YnpcpQws4MbhXCBWPekbgOEjxn5mMjgrH9HlJd9pqTN8j-iF7Bk56oF9pr8CYsPR1Xi7HF73nHvDM8gKUsOctOWd0D8xMUk_PunStmrTok/https://www.amazon.com/sspa/click?ie=UTF8&spc=MTo0ODk5MDAyMTI1MzkyMjU5OjE3ODYzNDc3NDM6c3Bfc2VhcmNoX2Zvb3Rlcl9zaGFyZWQ6MzAwNzg0MzAxNTA1ODAyOjo6Og&url=%2Fdp%2FB0DV5DQ85R%2Fref%3Dsspa_dk_bot_sx_aax_0%3Fpsc%3D1%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfZm9vdGVyX3NoYXJlZA#customerReviews
+                    - link "Shop now" [ref=f21e18] [cursor=pointer]:
+                      - /url: https://aax-events-cell01-cf.us-east.ono.axp.amazon-adsystem.com/x/c/ROCWBduX2lIHB0gzwEJ22IgAAAGf6p9oiQEAAAH0AQBvbm9fdHhuX2JpZDYgICBvbm9fdHhuX2ltcDEgICD_qLlE/clv1c_ek8OM3GX57OOBXc78KNg_RTkOfT1qUO3PW58jfH5ddAPNAQv7jGAfBLC2LagwUHxvVzrpo8mWOVTK9k6enqnVlGCxjG8xLsC3QzjqA5iJ4jNTOjy8BJ4yJnbfpTpLSGcyh817Y1MMl-AitUo59FjcdPRwK9Ne2HvW9VyBg8Q0qlMr6mvQ5SKg7Gza_z1VMk15tcBlPi4lNUb3kmRxUMN_t82aVLSiBXdeGKS3ZXLdjX8qh7zB61YfVEy4-ekp7rePmHO1uH1x_pNyCnnA7ECJP4dnOUn56YnpcpQws4MbhXCBWPekbgOEjxn5mMjgrH9HlJd9pqTN8j-iF7Bk56oF9pr8CYsPR1Xi7HF73nHvDM8gKUsOctOWd0D8xMUk_PunStmrTok/https://www.amazon.com/sspa/click?ie=UTF8&spc=MTo0ODk5MDAyMTI1MzkyMjU5OjE3ODYzNDc3NDM6c3Bfc2VhcmNoX2Zvb3Rlcl9zaGFyZWQ6MzAwNzg0MzAxNTA1ODAyOjo6Og&url=%2Fdp%2FB0DV5DQ85R%2Fref%3Dsspa_dk_bot_sx_aax_0%3Fpsc%3D1%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfZm9vdGVyX3NoYXJlZA
+              - button "Leave feedback on Sponsored ad" [ref=f20e2614] [cursor=pointer]:
+                - generic [ref=f20e2615]: Sponsored
+          - link "Go back to filtering menu" [ref=f20e2617] [cursor=pointer]:
+            - /url: "#s-skipLinkTargetForFilterOptions"
+        - generic [ref=f20e2619]:
+          - link "Skip to main search results" [ref=f20e2620] [cursor=pointer]:
+            - /url: "#s-skipLinkTargetForMainSearchResults"
+          - generic [ref=f20e2626]:
+            - group [ref=f20e2627]:
+              - heading "Customer Reviews" [level=2] [ref=f20e2628]
+              - list "Customer Reviews" [ref=f20e2629]:
+                - listitem [ref=f20e2630]:
+                  - link "Apply 4 Stars & Up filter to narrow results" [ref=f20e2633] [cursor=pointer]:
+                    - /url: /s?k=wastewater+operator+certification+study+guide&i=stripbooks&rh=n%3A283155%2Cp_72%3A1250221011&dc&qid=1786347743&rnid=1250219011&ref=sr_nr_p_72_1&ds=v1%3AouBukaMB90I53ve2lNeqBmRSAGZgwQkTAbLX%2FGd%2BvOY
+                    - generic [ref=f20e2634]: 4 Stars
+                    - text: "& Up"
+            - group [ref=f20e2636]:
+              - heading "Format" [level=2] [ref=f20e2637]
+              - list "Format" [ref=f20e2638]:
+                - listitem [ref=f20e2639]:
+                  - link "Paperback" [ref=f20e2641] [cursor=pointer]:
+                    - /url: /s?k=wastewater+operator+certification+study+guide&i=stripbooks&rh=n%3A283155%2Cp_n_feature_browse-bin%3A2656022011&dc&qid=1786347743&rnid=618072011&ref=sr_nr_p_n_feature_browse-bin_1&ds=v1%3AruSgtrhkOxdNVuG%2FbqRykVpUofTa82FkML4CW9X4fIc
+                - listitem [ref=f20e2642]:
+                  - link "Kindle Edition" [ref=f20e2644] [cursor=pointer]:
+                    - /url: /s?k=wastewater+operator+certification+study+guide&i=stripbooks&rh=n%3A283155%2Cp_n_feature_browse-bin%3A618073011&dc&qid=1786347743&rnid=618072011&ref=sr_nr_p_n_feature_browse-bin_2&ds=v1%3AFxo9gNVWGPi1sJTXVsK2Z5EEaUvLNzggPo9QOe232CY
+                - listitem [ref=f20e2645]:
+                  - link "Hardcover" [ref=f20e2647] [cursor=pointer]:
+                    - /url: /s?k=wastewater+operator+certification+study+guide&i=stripbooks&rh=n%3A283155%2Cp_n_feature_browse-bin%3A2656020011&dc&qid=1786347743&rnid=618072011&ref=sr_nr_p_n_feature_browse-bin_3&ds=v1%3Aac9kfO7seDkYQs74hfFOuu3XGi0WGDK4XEhYzsInIuk
+                - listitem [ref=f20e2648]:
+                  - link "Large Print" [ref=f20e2650] [cursor=pointer]:
+                    - /url: /s?k=wastewater+operator+certification+study+guide&i=stripbooks&rh=n%3A283155%2Cp_n_feature_browse-bin%3A14725254011&dc&qid=1786347743&rnid=618072011&ref=sr_nr_p_n_feature_browse-bin_4&ds=v1%3AUWLQ3i0LZIAPHpshQjQwLcq7yOpsR5yooD6GH1XvdtI
+            - group [ref=f20e2651]:
+              - heading "Condition" [level=2] [ref=f20e2652]
+              - list "Condition" [ref=f20e2653]:
+                - listitem [ref=f20e2654]:
+                  - link "New" [ref=f20e2656] [cursor=pointer]:
+                    - /url: /s?k=wastewater+operator+certification+study+guide&i=stripbooks&rh=n%3A283155%2Cp_n_condition-type%3A1294423011&dc&qid=1786347743&rnid=1294421011&ref=sr_nr_p_n_condition-type_1&ds=v1%3AOAlKXay3L4AQkPLH7jIIPqZNwwTxVhFagrsBiZSoGmQ
+                - listitem [ref=f20e2657]:
+                  - link "Used" [ref=f20e2659] [cursor=pointer]:
+                    - /url: /s?k=wastewater+operator+certification+study+guide&i=stripbooks&rh=n%3A283155%2Cp_n_condition-type%3A1294425011&dc&qid=1786347743&rnid=1294421011&ref=sr_nr_p_n_condition-type_2&ds=v1%3AM363T5LS5WwRZl6QZ4q4Wk%2FwZgimhP11C65e%2B0%2Bbv48
+            - group [ref=f20e2660]:
+              - heading "Kindle Unlimited" [level=2] [ref=f20e2661]
+              - list "Kindle Unlimited" [ref=f20e2662]:
+                - listitem [ref=f20e2663]:
+                  - link "Apply Kindle Unlimited Eligible filter to narrow results" [ref=f20e2665] [cursor=pointer]:
+                    - /url: /s?k=wastewater+operator+certification+study+guide&i=stripbooks&rh=n%3A283155%2Cp_n_feature_twenty_browse-bin%3A13054657011&dc&qid=1786347743&rnid=13054642011&ref=sr_nr_p_n_feature_twenty_browse-bin_1&ds=v1%3AC7Cli%2BdVLeumN558O4Y7t%2FF6cW6Rx1meAkPiZesiVqE
+                    - checkbox [ref=f20e2668]
+                    - text: Kindle Unlimited Eligible
+            - group [ref=f20e2670]:
+              - heading "Language" [level=2] [ref=f20e2671]
+              - list "Language" [ref=f20e2672]:
+                - listitem [ref=f20e2673]:
+                  - link "Apply English filter to narrow results" [ref=f20e2675] [cursor=pointer]:
+                    - /url: /s?k=wastewater+operator+certification+study+guide&i=stripbooks&rh=n%3A283155%2Cp_n_feature_twenty-five_browse-bin%3A3291437011&dc&qid=1786347743&rnid=3291435011&ref=sr_nr_p_n_feature_twenty-five_browse-bin_1&ds=v1%3AYpvbFoTXAEnt2%2FFEaSz5ZlGSpmMiAZQqYj7Wfmgm43Y
+                    - checkbox [ref=f20e2678]
+                    - text: English
+            - group [ref=f20e2680]:
+              - heading "New Releases" [level=2] [ref=f20e2681]
+              - list "New Releases" [ref=f20e2682]:
+                - listitem [ref=f20e2683]:
+                  - link "Last 30 days" [ref=f20e2685] [cursor=pointer]:
+                    - /url: /s?k=wastewater+operator+certification+study+guide&i=stripbooks&rh=n%3A283155%2Cp_n_publication_date%3A1250226011&dc&qid=1786347743&rnid=1250225011&ref=sr_nr_p_n_publication_date_1&ds=v1%3AETs77owcVcy4knF9YiKOSxBEN6kQRGbXa%2FnpJOAFWM0
+                - listitem [ref=f20e2686]:
+                  - link "Last 90 days" [ref=f20e2688] [cursor=pointer]:
+                    - /url: /s?k=wastewater+operator+certification+study+guide&i=stripbooks&rh=n%3A283155%2Cp_n_publication_date%3A1250227011&dc&qid=1786347743&rnid=1250225011&ref=sr_nr_p_n_publication_date_2&ds=v1%3AFjuhlWgFfV4qLw5YJiyHWq5WjljPi4fGkgC98KgH7AA
+            - group [ref=f20e2689]:
+              - heading "Series Status" [level=2] [ref=f20e2690]
+              - list "Series Status" [ref=f20e2691]:
+                - listitem [ref=f20e2692]:
+                  - link "In a Series" [ref=f20e2694] [cursor=pointer]:
+                    - /url: /s?k=wastewater+operator+certification+study+guide&i=stripbooks&rh=n%3A283155%2Cp_n_feature_twenty-four_browse-bin%3A122131750011&dc&qid=1786347743&rnid=122131749011&ref=sr_nr_p_n_feature_twenty-four_browse-bin_1&ds=v1%3AfpCjLFHYX6cY5Yv2mzDFcXwZO1fOaeKutTCb2Wt3K9w
+                - listitem [ref=f20e2695]:
+                  - link "Not in a Series" [ref=f20e2697] [cursor=pointer]:
+                    - /url: /s?k=wastewater+operator+certification+study+guide&i=stripbooks&rh=n%3A283155%2Cp_n_feature_twenty-four_browse-bin%3A122131752011&dc&qid=1786347743&rnid=122131749011&ref=sr_nr_p_n_feature_twenty-four_browse-bin_2&ds=v1%3ATzkJZPXHhYOaAPurYSrZRpxZwm51KB6mOXdAmtuNZGs
+            - group [ref=f20e2698]:
+              - heading "Deals & Discounts" [level=2] [ref=f20e2699]
+              - list "Deals & Discounts" [ref=f20e2700]:
+                - listitem [ref=f20e2701]:
+                  - link "All Discounts" [ref=f20e2703] [cursor=pointer]:
+                    - /url: /s?k=wastewater+operator+certification+study+guide&i=stripbooks&rh=n%3A283155%2Cp_n_deal_type%3A23566065011&dc&qid=1786347743&rnid=23566063011&ref=sr_nr_p_n_deal_type_1&ds=v1%3AgswLu%2BPBSscA26bzTlXCXTmCWgAZjNGDe69TpiZVUWo
+            - group [ref=f20e2704]:
+              - heading "Word Wise" [level=2] [ref=f20e2705]
+              - list "Word Wise" [ref=f20e2706]:
+                - listitem [ref=f20e2707]:
+                  - link "Apply Word Wise Enabled filter to narrow results" [ref=f20e2709] [cursor=pointer]:
+                    - /url: /s?k=wastewater+operator+certification+study+guide&i=stripbooks&rh=n%3A283155%2Cp_n_special_occasion_browse-bin%3A10152212011&dc&qid=1786347743&rnid=10152211011&ref=sr_nr_p_n_special_occasion_browse-bin_1&ds=v1%3AqAgIKLK2nLVakZNPMmvWGVwApOWYf8PSiz%2FIpYhTmdk
+                    - checkbox [ref=f20e2712]
+                    - text: Word Wise Enabled
+            - group [ref=f20e2714]:
+              - heading "Department" [level=2] [ref=f20e2715]
+              - list "Department" [ref=f20e2716]:
+                - listitem [ref=f20e2717]:
+                  - link "Any Department" [ref=f20e2719] [cursor=pointer]:
+                    - /url: /s?k=wastewater+operator+certification+study+guide&dc&qid=1786347743&ref=sr_ex_n_0&ds=v1%3AZwvRDOyxUB2mnTeo8XKAck7f1HDh68RJ32OiDObedkc
+                - list
+                - listitem [ref=f20e2721]:
+                  - generic [ref=f20e2722]: Books
+                - list [ref=f20e2723]:
+                  - listitem [ref=f20e2724]:
+                    - link "Arts & Photography" [ref=f20e2726] [cursor=pointer]:
+                      - /url: /s?k=wastewater+operator+certification+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A1&dc&qid=1786347743&rnid=283155&ref=sr_nr_n_1&ds=v1%3A9ZHw7ZXGxLPhLSErLluPAzA7%2BfVdewIlxcCXWwzwRHE
+                  - list
+                  - listitem [ref=f20e2727]:
+                    - link "Biographies & Memoirs" [ref=f20e2729] [cursor=pointer]:
+                      - /url: /s?k=wastewater+operator+certification+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A2&dc&qid=1786347743&rnid=283155&ref=sr_nr_n_2&ds=v1%3AEjM7IL3pZLUDjNwNzFcNVYp22zNoLqTP44Q2%2FjFLOSs
+                  - list
+                  - listitem [ref=f20e2730]:
+                    - link "Business & Money" [ref=f20e2732] [cursor=pointer]:
+                      - /url: /s?k=wastewater+operator+certification+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A3&dc&qid=1786347743&rnid=283155&ref=sr_nr_n_3&ds=v1%3Ax4rDXZEJAiBjpO0OtCwoMZQTHtFVKgh4sGV%2BjmsgzuU
+                  - list
+                  - listitem [ref=f20e2733]:
+                    - link "Calendars" [ref=f20e2735] [cursor=pointer]:
+                      - /url: /s?k=wastewater+operator+certification+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A3248857011&dc&qid=1786347743&rnid=283155&ref=sr_nr_n_4&ds=v1%3AAQXwvEqU3Qwmi5IvzUS5JZemaCmDwihpExBbn48ZoXo
+                  - list
+                  - listitem [ref=f20e2736]:
+                    - link "Children's Books" [ref=f20e2738] [cursor=pointer]:
+                      - /url: /s?k=wastewater+operator+certification+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A4&dc&qid=1786347743&rnid=283155&ref=sr_nr_n_5&ds=v1%3Ay86zVlVYMBpXU16WdFjFEfMWywf2d4j8zPzH5WjNN6k
+                  - list
+                  - listitem [ref=f20e2739]:
+                    - link "Comics & Graphic Novels" [ref=f20e2741] [cursor=pointer]:
+                      - /url: /s?k=wastewater+operator+certification+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A4366&dc&qid=1786347743&rnid=283155&ref=sr_nr_n_6&ds=v1%3AAfIxJ7kOLreZOYfQJtzJqPxAqKvqmIJ7ndqOn%2FhGPKw
+                  - list
+                  - listitem [ref=f20e2742]:
+                    - link "Computers & Technology" [ref=f20e2744] [cursor=pointer]:
+                      - /url: /s?k=wastewater+operator+certification+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A5&dc&qid=1786347743&rnid=283155&ref=sr_nr_n_7&ds=v1%3AvIyV46HES0I6E506bvukX3bsVokWtkPcr1kmzng0DLI
+                  - list
+                  - listitem [ref=f20e2745]:
+                    - link "Cookbooks, Food & Wine" [ref=f20e2747] [cursor=pointer]:
+                      - /url: /s?k=wastewater+operator+certification+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A6&dc&qid=1786347743&rnid=283155&ref=sr_nr_n_8&ds=v1%3A8B%2F4KXvX4IWvOqIDeXI%2FrdANFCy8gdqzFo%2FCQyTMa78
+                  - list
+                  - listitem [ref=f20e2748]:
+                    - link "Crafts, Hobbies & Home" [ref=f20e2750] [cursor=pointer]:
+                      - /url: /s?k=wastewater+operator+certification+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A48&dc&qid=1786347743&rnid=283155&ref=sr_nr_n_9&ds=v1%3AzXCs1l6iQKNZN%2BKijw2YwOycZ3%2BTHY5LtLMnG4qgi1M
+                  - list
+                  - listitem [ref=f20e2751]:
+                    - link "Education & Teaching" [ref=f20e2753] [cursor=pointer]:
+                      - /url: /s?k=wastewater+operator+certification+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A8975347011&dc&qid=1786347743&rnid=283155&ref=sr_nr_n_10&ds=v1%3AhSm7GoOvBJ0NWEAXcAq6IFYcSW4Agi1jwXWa%2FZNyVxU
+                  - list
+                  - listitem [ref=f20e2754]:
+                    - link "Engineering & Transportation" [ref=f20e2756] [cursor=pointer]:
+                      - /url: /s?k=wastewater+operator+certification+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A173507&dc&qid=1786347743&rnid=283155&ref=sr_nr_n_11&ds=v1%3AcpD6zIT%2BC64rjcP8Sj4SDFNqMsjaLt%2FKiEPnTpNEfBQ
+                  - list
+                  - listitem [ref=f20e2757]:
+                    - link "Health, Fitness & Dieting" [ref=f20e2759] [cursor=pointer]:
+                      - /url: /s?k=wastewater+operator+certification+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A10&dc&qid=1786347743&rnid=283155&ref=sr_nr_n_12&ds=v1%3AcixzkCyxatSDZDZF04xoudAJucqLr1y5obgbFOFQt6A
+                  - list
+                  - listitem [ref=f20e2760]:
+                    - link "History" [ref=f20e2762] [cursor=pointer]:
+                      - /url: /s?k=wastewater+operator+certification+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A9&dc&qid=1786347743&rnid=283155&ref=sr_nr_n_13&ds=v1%3A4WU0hRF4EhABJpM3YOTA6sfzFGQ7q3tvVxOZlnaGf%2Bo
+                  - list
+                  - listitem [ref=f20e2763]:
+                    - link "Humor & Entertainment" [ref=f20e2765] [cursor=pointer]:
+                      - /url: /s?k=wastewater+operator+certification+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A86&dc&qid=1786347743&rnid=283155&ref=sr_nr_n_14&ds=v1%3AKjDu5Xou5I8CwavkGXdkFUA2YRKymocck4Wr4IxV22M
+                  - list
+                  - listitem [ref=f20e2766]:
+                    - link "Law" [ref=f20e2768] [cursor=pointer]:
+                      - /url: /s?k=wastewater+operator+certification+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A10777&dc&qid=1786347743&rnid=283155&ref=sr_nr_n_15&ds=v1%3A5vBD7NLXYl8a3v3hvicHE0yRbyKxxiBSdP99VG%2BuEP4
+                  - list
+                  - listitem [ref=f20e2769]:
+                    - link "LGBTQ+ Books" [ref=f20e2771] [cursor=pointer]:
+                      - /url: /s?k=wastewater+operator+certification+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A301889&dc&qid=1786347743&rnid=283155&ref=sr_nr_n_16&ds=v1%3A2Vhk2YruhrwIz1OKFpwVQQYLM26I4WH7cR%2B%2BizpdG5Y
+                  - list
+                  - listitem [ref=f20e2772]:
+                    - link "Literature & Fiction" [ref=f20e2774] [cursor=pointer]:
+                      - /url: /s?k=wastewater+operator+certification+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A17&dc&qid=1786347743&rnid=283155&ref=sr_nr_n_17&ds=v1%3AEzdoPvvpDIoIMrrLUyku%2B6DJLUW6ONUIEcozkDHWL8c
+                  - list
+                  - listitem [ref=f20e2775]:
+                    - link "Medical Books" [ref=f20e2777] [cursor=pointer]:
+                      - /url: /s?k=wastewater+operator+certification+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A173514&dc&qid=1786347743&rnid=283155&ref=sr_nr_n_18&ds=v1%3AHGq%2FjV2%2BdtPQ46dKGaK7Z7oWf9nvKYvYWp4AWDyCeXQ
+                  - list
+                  - listitem [ref=f20e2778]:
+                    - link "Mystery, Thriller & Suspense" [ref=f20e2780] [cursor=pointer]:
+                      - /url: /s?k=wastewater+operator+certification+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A18&dc&qid=1786347743&rnid=283155&ref=sr_nr_n_19&ds=v1%3AgzxvFrrCx7KR2cjxSlr%2FiAruwh1zhkSMS0Vpuu8Fh64
+                  - list
+                  - listitem [ref=f20e2781]:
+                    - link "Parenting & Relationships" [ref=f20e2783] [cursor=pointer]:
+                      - /url: /s?k=wastewater+operator+certification+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A20&dc&qid=1786347743&rnid=283155&ref=sr_nr_n_20&ds=v1%3AGHHxsJ5LUOXmo80z4vUeReC%2B5rlXO3GSMFXc2askUSs
+                  - list
+                  - listitem [ref=f20e2784]:
+                    - link "Politics & Social Sciences" [ref=f20e2786] [cursor=pointer]:
+                      - /url: /s?k=wastewater+operator+certification+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A3377866011&dc&qid=1786347743&rnid=283155&ref=sr_nr_n_21&ds=v1%3AD7xQowapYuv5bhga9lS1ZiJbM0qyeNt%2FA9jjROsxcrM
+                  - list
+                  - listitem [ref=f20e2787]:
+                    - link "Reference" [ref=f20e2789] [cursor=pointer]:
+                      - /url: /s?k=wastewater+operator+certification+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A21&dc&qid=1786347743&rnid=283155&ref=sr_nr_n_22&ds=v1%3Aeyy61GiM%2Fc%2Bj2bEjMaI8oCruOoVOEjAVCe2Zj3EEX9U
+                  - list
+                  - listitem [ref=f20e2790]:
+                    - link "Religion & Spirituality" [ref=f20e2792] [cursor=pointer]:
+                      - /url: /s?k=wastewater+operator+certification+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A22&dc&qid=1786347743&rnid=283155&ref=sr_nr_n_23&ds=v1%3AvU%2BvF6FignfMXmwnM8%2BxmPrRGbify5WpaRrIi5U1WfI
+                  - list
+                  - listitem [ref=f20e2793]:
+                    - link "Romance" [ref=f20e2795] [cursor=pointer]:
+                      - /url: /s?k=wastewater+operator+certification+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A23&dc&qid=1786347743&rnid=283155&ref=sr_nr_n_24&ds=v1%3AmlEvKhvH1VMMnp0d39I6AZmjXJY8UREMritzmQTqrwE
+                  - list
+                  - listitem [ref=f20e2796]:
+                    - link "Science & Math" [ref=f20e2798] [cursor=pointer]:
+                      - /url: /s?k=wastewater+operator+certification+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A75&dc&qid=1786347743&rnid=283155&ref=sr_nr_n_25&ds=v1%3A1%2FDx6CdyUB%2FrYEwEiXCjrAsFzF%2FDJMAzY5DOOrhT4tk
+                  - list
+                  - listitem [ref=f20e2799]:
+                    - link "Science Fiction & Fantasy" [ref=f20e2801] [cursor=pointer]:
+                      - /url: /s?k=wastewater+operator+certification+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A25&dc&qid=1786347743&rnid=283155&ref=sr_nr_n_26&ds=v1%3AUA41nCD9Utk10BJByEd8VcL9ACNv2iFucjhNKxObtrc
+                  - list
+                  - listitem [ref=f20e2802]:
+                    - link "Self-Help" [ref=f20e2804] [cursor=pointer]:
+                      - /url: /s?k=wastewater+operator+certification+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A4736&dc&qid=1786347743&rnid=283155&ref=sr_nr_n_27&ds=v1%3AHulqOwS0gL8Fd%2FGRSKiqK45uvIrBPRSDWk6Qdr4gCu4
+                  - list
+                  - listitem [ref=f20e2805]:
+                    - link "Sports & Outdoors" [ref=f20e2807] [cursor=pointer]:
+                      - /url: /s?k=wastewater+operator+certification+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A26&dc&qid=1786347743&rnid=283155&ref=sr_nr_n_28&ds=v1%3AvG9PX1rEdWoq0UY7pV34RFdSbp1LPmRQBm6IO%2FX01zc
+                  - list
+                  - listitem [ref=f20e2808]:
+                    - link "Teen & Young Adult" [ref=f20e2810] [cursor=pointer]:
+                      - /url: /s?k=wastewater+operator+certification+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A28&dc&qid=1786347743&rnid=283155&ref=sr_nr_n_29&ds=v1%3A9I2GT2zchQx7GHc51R3wqQRxF5C979K5YjulQYxKjNY
+                  - list
+                  - listitem [ref=f20e2811]:
+                    - link "Test Preparation" [ref=f20e2813] [cursor=pointer]:
+                      - /url: /s?k=wastewater+operator+certification+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A5267710011&dc&qid=1786347743&rnid=283155&ref=sr_nr_n_30&ds=v1%3A3eI9zSJuek4i9s7JY7bGCblvmMti2jLXkYpyiBOVhg4
+                  - list
+                  - listitem [ref=f20e2814]:
+                    - link "Travel" [ref=f20e2816] [cursor=pointer]:
+                      - /url: /s?k=wastewater+operator+certification+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A27&dc&qid=1786347743&rnid=283155&ref=sr_nr_n_31&ds=v1%3AIbfhxvOa7lDiLmKoP3cgJf%2BapqwTSgJKu%2F%2FZO%2BBzGUU
+                  - list
+    - complementary "Your recently viewed items and featured recommendations"
+    - generic [ref=f20e2817]:
+      - button "Back to top" [ref=f20e2818] [cursor=pointer]
+      - generic [ref=f20e2820]:
+        - generic [ref=f20e2821]:
+          - heading "Get to Know Us" [level=6] [ref=f20e2822]
+          - list [ref=f20e2823]:
+            - listitem [ref=f20e2824]:
+              - link "Careers" [ref=f20e2825] [cursor=pointer]:
+                - /url: https://www.amazon.jobs
+            - listitem [ref=f20e2826]:
+              - link "Blog" [ref=f20e2827] [cursor=pointer]:
+                - /url: https://blog.aboutamazon.com/?utm_source=gateway&utm_medium=footer
+            - listitem [ref=f20e2828]:
+              - link "About Amazon" [ref=f20e2829] [cursor=pointer]:
+                - /url: https://www.aboutamazon.com/?utm_source=gateway&utm_medium=footer
+            - listitem [ref=f20e2830]:
+              - link "Investor Relations" [ref=f20e2831] [cursor=pointer]:
+                - /url: https://www.amazon.com/ir
+            - listitem [ref=f20e2832]:
+              - link "Amazon Devices" [ref=f20e2833] [cursor=pointer]:
+                - /url: /gp/browse.html?node=2102313011&ref_=footer_devices
+            - listitem [ref=f20e2834]:
+              - link "Amazon Science" [ref=f20e2835] [cursor=pointer]:
+                - /url: https://www.amazon.science
+        - generic [ref=f20e2837]:
+          - heading "Make Money with Us" [level=6] [ref=f20e2838]
+          - list [ref=f20e2839]:
+            - listitem [ref=f20e2840]:
+              - link "Sell products on Amazon" [ref=f20e2841] [cursor=pointer]:
+                - /url: https://services.amazon.com/sell.html?ld=AZFSSOA&ref_=footer_soa
+            - listitem [ref=f20e2842]:
+              - link "Sell on Amazon Business" [ref=f20e2843] [cursor=pointer]:
+                - /url: https://services.amazon.com/amazon-business.html?ld=usb2bunifooter&ref_=footer_b2b
+            - listitem [ref=f20e2844]:
+              - link "Sell apps on Amazon" [ref=f20e2845] [cursor=pointer]:
+                - /url: https://developer.amazon.com
+            - listitem [ref=f20e2846]:
+              - link "Become an Affiliate" [ref=f20e2847] [cursor=pointer]:
+                - /url: https://affiliate-program.amazon.com/
+            - listitem [ref=f20e2848]:
+              - link "Advertise Your Products" [ref=f20e2849] [cursor=pointer]:
+                - /url: https://advertising.amazon.com/?ref=ext_amzn_ftr
+            - listitem [ref=f20e2850]:
+              - link "Self-Publish with Us" [ref=f20e2851] [cursor=pointer]:
+                - /url: /gp/seller-account/mm-summary-page.html?ld=AZFooterSelfPublish&topic=200260520&ref_=footer_publishing
+            - listitem [ref=f20e2852]:
+              - link "Host an Amazon Hub" [ref=f20e2853] [cursor=pointer]:
+                - /url: https://go.thehub-amazon.com/amazon-hub-locker
+            - listitem [ref=f20e2854]:
+              - text: ›
+              - link "See More Make Money with Us" [ref=f20e2855] [cursor=pointer]:
+                - /url: /b/?node=18190131011&ld=AZUSSOA-seemore&ref_=footer_seemore
+        - generic [ref=f20e2857]:
+          - heading "Amazon Payment Products" [level=6] [ref=f20e2858]
+          - list [ref=f20e2859]:
+            - listitem [ref=f20e2860]:
+              - link "Amazon Business Card" [ref=f20e2861] [cursor=pointer]:
+                - /url: /dp/B07984JN3L?plattr=ACOMFO&ie=UTF-8
+            - listitem [ref=f20e2862]:
+              - link "Shop with Points" [ref=f20e2863] [cursor=pointer]:
+                - /url: /gp/browse.html?node=16218619011&ref_=footer_swp
+            - listitem [ref=f20e2864]:
+              - link "Reload Your Balance" [ref=f20e2865] [cursor=pointer]:
+                - /url: /dp/B0CHTVMXZJ?th=1?ref_=footer_reload_us
+            - listitem [ref=f20e2866]:
+              - link "Amazon Currency Converter" [ref=f20e2867] [cursor=pointer]:
+                - /url: /gp/browse.html?node=388305011&ref_=footer_tfx
+        - generic [ref=f20e2869]:
+          - heading "Let Us Help You" [level=6] [ref=f20e2870]
+          - list [ref=f20e2871]:
+            - listitem [ref=f20e2872]:
+              - link "Your Account" [ref=f20e2873] [cursor=pointer]:
+                - /url: https://www.amazon.com/gp/css/homepage.html?ref_=footer_ya
+            - listitem [ref=f20e2874]:
+              - link "Your Orders" [ref=f20e2875] [cursor=pointer]:
+                - /url: https://www.amazon.com/gp/css/order-history?ref_=footer_yo
+            - listitem [ref=f20e2876]:
+              - link "Shipping Rates & Policies" [ref=f20e2877] [cursor=pointer]:
+                - /url: /gp/help/customer/display.html?nodeId=468520&ref_=footer_shiprates
+            - listitem [ref=f20e2878]:
+              - link "Returns & Replacements" [ref=f20e2879] [cursor=pointer]:
+                - /url: /gp/css/returns/homepage.html?ref_=footer_hy_f_4
+            - listitem [ref=f20e2880]:
+              - link "Manage Your Content and Devices" [ref=f20e2881] [cursor=pointer]:
+                - /url: /gp/digital/fiona/manage?ref_=footer_myk
+            - listitem [ref=f20e2882]:
+              - link "Help" [ref=f20e2883] [cursor=pointer]:
+                - /url: /gp/help/customer/display.html?nodeId=508510&ref_=footer_gw_m_b_he
+      - generic [ref=f20e2885]:
+        - link "Amazon US Home" [ref=f20e2888] [cursor=pointer]:
+          - /url: /?ref_=footer_logo
+        - generic [ref=f20e2891]:
+          - generic [ref=f20e2892]:
+            - link "Choose a language for shopping. Current selection is English." [ref=f20e2893] [cursor=pointer]:
+              - /url: /customer-preferences/edit?ie=UTF8&preferencesReturnUrl=%2F&ref_=footer_lang
+              - generic [ref=f20e2895]: English
+            - button "Expand to Change Language or Country" [ref=f20e2896] [cursor=pointer]
+          - link "₹ INR - Indian Rupee" [ref=f20e2897] [cursor=pointer]:
+            - /url: /customer-preferences/edit?ie=UTF8&ref_=footer_cop&preferencesReturnUrl=%2Fs%3Fk%3Dwastewater%2Boperator%2Bcertification%2Bstudy%2Bguide%26i%3Dstripbookss
+            - generic [ref=f20e2898]: ₹
+            - generic [ref=f20e2899]: INR - Indian Rupee
+          - button "Choose a country/region for shopping. The current selection is United States." [ref=f20e2900] [cursor=pointer]:
+            - generic [ref=f20e2902]: United States
+      - navigation "More on Amazon" [ref=f20e2903]:
+        - generic "More on Amazon" [ref=f20e2904]:
+          - list [ref=f20e2905]:
+            - listitem [ref=f20e2906]:
+              - link [ref=f20e2907] [cursor=pointer]:
+                - /url: https://music.amazon.com?ref=dm_aff_amz_com
+                - heading "Amazon Music" [level=5] [ref=f20e2908]
+                - generic [ref=f20e2909]: Stream millionsof songs
+            - listitem [ref=f20e2910]
+            - listitem [ref=f20e2911]:
+              - link [ref=f20e2912] [cursor=pointer]:
+                - /url: https://advertising.amazon.com/?ref=footer_advtsing_amzn_com
+                - heading "Amazon Ads" [level=5] [ref=f20e2913]
+                - generic [ref=f20e2914]: Reach customerswherever theyspend their time
+            - listitem [ref=f20e2915]
+            - listitem [ref=f20e2916]:
+              - link [ref=f20e2917] [cursor=pointer]:
+                - /url: https://www.6pm.com
+                - heading "6pm" [level=5] [ref=f20e2918]
+                - generic [ref=f20e2919]: Score dealson fashion brands
+            - listitem [ref=f20e2920]
+            - listitem [ref=f20e2921]:
+              - link [ref=f20e2922] [cursor=pointer]:
+                - /url: https://www.abebooks.com
+                - heading "AbeBooks" [level=5] [ref=f20e2923]
+                - generic [ref=f20e2924]: Books, art& collectibles
+            - listitem [ref=f20e2925]
+            - listitem [ref=f20e2926]:
+              - link [ref=f20e2927] [cursor=pointer]:
+                - /url: https://www.acx.com/
+                - heading "ACX" [level=5] [ref=f20e2928]
+                - generic [ref=f20e2929]: Audiobook PublishingMade Easy
+            - listitem [ref=f20e2930]
+            - listitem [ref=f20e2931]:
+              - link "Sell on Amazon Start a Selling Account" [ref=f20e2932] [cursor=pointer]:
+                - /url: https://sell.amazon.com/?ld=AZUSSOA-footer-aff&ref_=footer_sell
+                - heading "Sell on Amazon" [level=5] [ref=f20e2933]
+                - generic [ref=f20e2934]: Start a Selling Account
+            - listitem [ref=f20e2935]
+            - listitem [ref=f20e2936]:
+              - link [ref=f20e2937] [cursor=pointer]:
+                - /url: https://www.veeqo.com/?utm_source=amazon&utm_medium=website&utm_campaign=footer
+                - heading "Veeqo" [level=5] [ref=f20e2938]
+                - generic [ref=f20e2939]: Shipping SoftwareInventory Management
+          - list [ref=f20e2940]:
+            - listitem [ref=f20e2941]:
+              - link [ref=f20e2942] [cursor=pointer]:
+                - /url: /business?ref_=footer_retail_b2b
+                - heading "Amazon Business" [level=5] [ref=f20e2943]
+                - generic [ref=f20e2944]: Everything ForYour Business
+            - listitem [ref=f20e2945]
+            - listitem [ref=f20e2946]:
+              - link [ref=f20e2947] [cursor=pointer]:
+                - /url: /gp/browse.html?node=20338496011&ref_=footer_amazonglobal
+                - heading "AmazonGlobal" [level=5] [ref=f20e2948]
+                - generic [ref=f20e2949]: Ship OrdersInternationally
+            - listitem [ref=f20e2950]
+            - listitem [ref=f20e2951]:
+              - link [ref=f20e2952] [cursor=pointer]:
+                - /url: https://aws.amazon.com/what-is-cloud-computing/?sc_channel=EL&sc_campaign=amazonfooter
+                - heading "Amazon Web Services" [level=5] [ref=f20e2953]
+                - generic [ref=f20e2954]: Scalable CloudComputing Services
+            - listitem [ref=f20e2955]
+            - listitem [ref=f20e2956]:
+              - link [ref=f20e2957] [cursor=pointer]:
+                - /url: https://www.audible.com
+                - heading "Audible" [level=5] [ref=f20e2958]
+                - generic [ref=f20e2959]: Listen to Books & OriginalAudio Performances
+            - listitem [ref=f20e2960]
+            - listitem [ref=f20e2961]:
+              - link [ref=f20e2962] [cursor=pointer]:
+                - /url: https://www.boxofficemojo.com/?ref_=amzn_nav_ftr
+                - heading "Box Office Mojo" [level=5] [ref=f20e2963]
+                - generic [ref=f20e2964]: Find MovieBox Office Data
+            - listitem [ref=f20e2965]
+            - listitem [ref=f20e2966]:
+              - link [ref=f20e2967] [cursor=pointer]:
+                - /url: https://www.goodreads.com
+                - heading "Goodreads" [level=5] [ref=f20e2968]
+                - generic [ref=f20e2969]: Book reviews& recommendations
+            - listitem [ref=f20e2970]
+            - listitem [ref=f20e2971]:
+              - link [ref=f20e2972] [cursor=pointer]:
+                - /url: https://www.imdb.com
+                - heading "IMDb" [level=5] [ref=f20e2973]
+                - generic [ref=f20e2974]: Movies, TV& Celebrities
+          - list [ref=f20e2975]:
+            - listitem [ref=f20e2976]:
+              - link [ref=f20e2977] [cursor=pointer]:
+                - /url: https://pro.imdb.com?ref_=amzn_nav_ftr
+                - heading "IMDbPro" [level=5] [ref=f20e2978]
+                - generic [ref=f20e2979]: Get Info EntertainmentProfessionals Need
+            - listitem [ref=f20e2980]
+            - listitem [ref=f20e2981]:
+              - link [ref=f20e2982] [cursor=pointer]:
+                - /url: https://kdp.amazon.com
+                - heading "Kindle Direct Publishing" [level=5] [ref=f20e2983]
+                - generic [ref=f20e2984]: Indie Digital & Print PublishingMade Easy
+            - listitem [ref=f20e2985]
+            - listitem [ref=f20e2986]:
+              - link [ref=f20e2987] [cursor=pointer]:
+                - /url: https://videodirect.amazon.com/home/landing
+                - heading "Prime Video Direct" [level=5] [ref=f20e2988]
+                - generic [ref=f20e2989]: Video DistributionMade Easy
+            - listitem [ref=f20e2990]
+            - listitem [ref=f20e2991]:
+              - link [ref=f20e2992] [cursor=pointer]:
+                - /url: https://www.shopbop.com
+                - heading "Shopbop" [level=5] [ref=f20e2993]
+                - generic [ref=f20e2994]: DesignerFashion Brands
+            - listitem [ref=f20e2995]
+            - listitem [ref=f20e2996]:
+              - link [ref=f20e2997] [cursor=pointer]:
+                - /url: https://www.woot.com/
+                - heading "Woot!" [level=5] [ref=f20e2998]
+                - generic [ref=f20e2999]: Deals and Shenanigans
+            - listitem [ref=f20e3000]
+            - listitem [ref=f20e3001]:
+              - link [ref=f20e3002] [cursor=pointer]:
+                - /url: https://www.zappos.com
+                - heading "Zappos" [level=5] [ref=f20e3003]
+                - generic [ref=f20e3004]: Shoes &Clothing
+            - listitem [ref=f20e3005]
+            - listitem [ref=f20e3006]:
+              - link [ref=f20e3007] [cursor=pointer]:
+                - /url: https://ring.com
+                - heading "Ring" [level=5] [ref=f20e3008]
+                - generic [ref=f20e3009]: Smart HomeSecurity Systems
+          - list [ref=f20e3010]:
+            - listitem [ref=f20e3011]
+            - listitem [ref=f20e3012]
+            - listitem [ref=f20e3013]:
+              - link [ref=f20e3014] [cursor=pointer]:
+                - /url: https://eero.com/
+                - heading "eero WiFi" [level=5] [ref=f20e3015]
+                - generic [ref=f20e3016]: Stream 4K Videoin Every Room
+            - listitem [ref=f20e3017]
+            - listitem [ref=f20e3018]:
+              - link [ref=f20e3019] [cursor=pointer]:
+                - /url: https://blinkforhome.com/?ref=nav_footer
+                - heading "Blink" [level=5] [ref=f20e3020]
+                - generic [ref=f20e3021]: Smart Securityfor Every Home
+            - listitem [ref=f20e3022]
+            - listitem [ref=f20e3023]:
+              - link [ref=f20e3024] [cursor=pointer]:
+                - /url: https://shop.ring.com/pages/neighbors-app
+                - heading "Neighbors App" [level=5] [ref=f20e3025]
+                - generic [ref=f20e3026]: Real-Time Crime& Safety Alerts
+            - listitem [ref=f20e3027]
+            - listitem [ref=f20e3028]:
+              - link "PillPack Pharmacy Simplified" [ref=f20e3029] [cursor=pointer]:
+                - /url: https://www.pillpack.com
+                - heading "PillPack" [level=5] [ref=f20e3030]
+                - generic [ref=f20e3031]: Pharmacy Simplified
+            - listitem [ref=f20e3032]
+            - listitem [ref=f20e3033]
+            - listitem [ref=f20e3034]
+            - listitem [ref=f20e3035]
+      - generic [ref=f20e3036]:
+        - list [ref=f20e3037]:
+          - listitem [ref=f20e3038]:
+            - link "Conditions of Use" [ref=f20e3039] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?nodeId=508088&ref_=footer_cou
+          - listitem [ref=f20e3040]:
+            - link "Privacy Notice" [ref=f20e3041] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ&ref_=footer_privacy
+          - listitem [ref=f20e3042]:
+            - link "Consumer Health Data Privacy Disclosure" [ref=f20e3043] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?ie=UTF8&nodeId=TnACMrGVghHocjL8KB&ref_=footer_consumer_health_data_privacy
+          - listitem [ref=f20e3044]:
+            - link "Your Ads Privacy Choices" [ref=f20e3045] [cursor=pointer]:
+              - /url: /privacyprefs?ref_=footer_iba
+          - listitem [ref=f20e3046]
+        - generic [ref=f20e3048]: © 1996-2026, Amazon.com, Inc. or its affiliates
+    - iframe [ref=f20e3051]:
+      - iframe [ref=f23e2]:
+        
+  - generic: "Test: amzn-nv-flyout-healthy-choice"
+  - generic: "Test: nav-rufus-disc-txt"
+  - generic: "Test: a-truncate-cut"
+  - generic: "Test: sp-cc-wrapper"
+  - generic: "Test: .mo-wp"
+  - generic: "Test: .a-image-container"
+  - generic: "Test: sp-cc"
+  - generic: "Test: .amzn-box-inner"
+  - generic: "Test: .js-order-card"
+  - generic: "Test: pldn-deep-link"
+  - generic: "Test: add-to-cart-btn"
+  - generic: "Test: amzn-nav-app-banner-container"
+  - generic: "Test: .sparkle-container"

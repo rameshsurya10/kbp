@@ -1,0 +1,1366 @@
+- generic [active] [ref=f4e1]:
+  - generic [ref=f4e2]:
+    - navigation "Shortcuts menu" [ref=f4e3]:
+      - heading "Skip to" [level=2] [ref=f4e4]
+      - list "Skip to" [ref=f4e5]:
+        - listitem [ref=f4e6]:
+          - link "main content" [ref=f4e7] [cursor=pointer]:
+            - /url: "#skippedLink"
+            - text: Main content
+        - listitem [ref=f4e8]:
+          - link "Results" [ref=f4e9] [cursor=pointer]:
+            - /url: .s-asin a:has(h2)
+        - listitem [ref=f4e10]:
+          - link "Filters" [ref=f4e11] [cursor=pointer]:
+            - /url: "#s-refinements > div.a-section > div:first-child"
+      - separator [ref=f4e12]
+      - heading "Keyboard shortcuts" [level=2] [ref=f4e13]
+      - list "Keyboard shortcuts" [ref=f4e14]:
+        - listitem [ref=f4e15]:
+          - link "Search, alt, forward slash" [ref=f4e16] [cursor=pointer]:
+            - /url: javascript:void(0)
+            - generic [ref=f4e17]:
+              - generic [ref=f4e18]: Search
+              - generic [ref=f4e19]:
+                - generic [ref=f4e20]: alt
+                - generic [ref=f4e21]: +
+                - generic [ref=f4e22]: /
+        - listitem [ref=f4e23]:
+          - link "Cart, shift, alt, c" [ref=f4e24] [cursor=pointer]:
+            - /url: javascript:void(0)
+            - generic [ref=f4e25]:
+              - generic [ref=f4e26]: Cart
+              - generic [ref=f4e27]:
+                - generic [ref=f4e28]: shift
+                - generic [ref=f4e29]: +
+                - generic [ref=f4e30]: alt
+                - generic [ref=f4e31]: +
+                - generic [ref=f4e32]: C
+        - listitem [ref=f4e33]:
+          - link "Home, shift, alt, h" [ref=f4e34] [cursor=pointer]:
+            - /url: javascript:void(0)
+            - generic [ref=f4e35]:
+              - generic [ref=f4e36]: Home
+              - generic [ref=f4e37]:
+                - generic [ref=f4e38]: shift
+                - generic [ref=f4e39]: +
+                - generic [ref=f4e40]: alt
+                - generic [ref=f4e41]: +
+                - generic [ref=f4e42]: H
+        - listitem [ref=f4e43]:
+          - link "Your orders, shift, alt, o" [ref=f4e44] [cursor=pointer]:
+            - /url: javascript:void(0)
+            - generic [ref=f4e45]:
+              - generic [ref=f4e46]: Orders
+              - generic [ref=f4e47]:
+                - generic [ref=f4e48]: shift
+                - generic [ref=f4e49]: +
+                - generic [ref=f4e50]: alt
+                - generic [ref=f4e51]: +
+                - generic [ref=f4e52]: O
+        - listitem [ref=f4e53]:
+          - button "Show/hide shortcuts, shift, alt, z" [ref=f4e54] [cursor=pointer]:
+            - generic [ref=f4e55]:
+              - generic [ref=f4e56]: Show/Hide shortcuts
+              - generic [ref=f4e57]:
+                - generic [ref=f4e58]: shift
+                - generic [ref=f4e59]: +
+                - generic [ref=f4e60]: alt
+                - generic [ref=f4e61]: +
+                - generic [ref=f4e62]: Z
+      - generic [ref=f4e63]: To move between items, use your keyboard's up or down arrows.
+    - banner [ref=f4e69]:
+      - navigation "Primary" [ref=f4e70]:
+        - generic [ref=f4e71]:
+          - generic [ref=f4e72]:
+            - link "Amazon" [ref=f4e74] [cursor=pointer]:
+              - /url: /ref=nav_logo
+            - button "Deliver to India" [ref=f4e77] [cursor=pointer]:
+              - generic [ref=f4e79]:
+                - generic [ref=f4e80]: Deliver to
+                - generic [ref=f4e81]: India
+          - search [ref=f4e84]:
+            - generic [ref=f4e87]:
+              - generic [ref=f4e88]: Books
+              - combobox "Select the department you want to search in" [ref=f4e91] [cursor=pointer]:
+                - option "All Departments"
+                - option "Arts & Crafts"
+                - option "Automotive"
+                - option "Baby"
+                - option "Beauty & Personal Care"
+                - option "Books" [selected]
+                - option "Boys' Fashion"
+                - option "Computers"
+                - option "Deals"
+                - option "Digital Music"
+                - option "Electronics"
+                - option "Girls' Fashion"
+                - option "Health & Household"
+                - option "Home & Kitchen"
+                - option "Industrial & Scientific"
+                - option "Kindle Store"
+                - option "Luggage"
+                - option "Men's Fashion"
+                - option "Movies & TV"
+                - option "Music, CDs & Vinyl"
+                - option "Pet Supplies"
+                - option "Prime Video"
+                - option "Software"
+                - option "Sports & Outdoors"
+                - option "Tools & Home Improvement"
+                - option "Toys & Games"
+                - option "Video Games"
+                - option "Women's Fashion"
+            - searchbox "Search Amazon" [ref=f4e94]: AMPP NACE coating inspector CIP exam
+            - generic "Go" [ref=f4e97] [cursor=pointer]:
+              - button "Go" [ref=f4e98]
+          - generic [ref=f4e100]:
+            - generic [ref=f4e101]:
+              - link "Choose a language for shopping in Amazon United States. The current selection is English (EN)." [ref=f4e102] [cursor=pointer]:
+                - /url: /customer-preferences/edit?ie=UTF8&preferencesReturnUrl=%2F&ref_=topnav_lang_ais
+                - generic [ref=f4e105]:
+                  - img "United States" [ref=f4e106]
+                  - generic [ref=f4e107]: EN
+              - button "Expand to Change Language or Country" [ref=f4e108] [cursor=pointer]
+            - generic [ref=f4e109]:
+              - link "Hello, sign in Account & Lists" [ref=f4e110] [cursor=pointer]:
+                - /url: https://www.amazon.com/ap/signin?openid.return_to=https%3A%2F%2Fwww.amazon.com%2Fs%3Fk%3DAMPP%2BNACE%2Bcoating%2Binspector%2BCIP%2Bexam%26i%3Dstripbooks%26ref_%3Dnav_ya_signin&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=usflex&openid.mode=checkid_setup&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0
+                - generic [ref=f4e111]: Hello, sign in
+                - generic [ref=f4e113]: Account & Lists
+              - button "Expand Account and Lists" [ref=f4e114] [cursor=pointer]
+            - link "Returns & Orders" [ref=f4e115] [cursor=pointer]:
+              - /url: /gp/css/order-history?ref_=nav_orders_first
+              - generic [ref=f4e116]: Returns
+              - generic [ref=f4e117]: "& Orders"
+            - link "0 items in cart" [ref=f4e118] [cursor=pointer]:
+              - /url: /gp/cart/view.html?ref_=nav_cart
+              - generic [ref=f4e119]: "0"
+        - generic [ref=f4e134]:
+          - button "Open All Categories Menu" [ref=f4e136] [cursor=pointer]:
+            - generic [ref=f4e138]: All
+          - list [ref=f4e142]:
+            - listitem [ref=f4e143]:
+              - link "Today's Deals" [ref=f4e145] [cursor=pointer]:
+                - /url: /gp/goldbox?ref_=nav_cs_gb
+            - listitem [ref=f4e146]:
+              - link "Prime Video" [ref=f4e148] [cursor=pointer]:
+                - /url: /Amazon-Video/b/?ie=UTF8&node=2858778011&ref_=nav_cs_prime_video
+            - listitem [ref=f4e149]:
+              - link "Gift Cards" [ref=f4e151] [cursor=pointer]:
+                - /url: /gift-cards/b/?ie=UTF8&node=2238192011&ref_=nav_cs_gc
+            - listitem [ref=f4e152]:
+              - link "Sell" [ref=f4e154] [cursor=pointer]:
+                - /url: /b/?_encoding=UTF8&ld=AZUSSOA-sell&node=12766669011&ref_=nav_cs_sell
+            - listitem [ref=f4e155]:
+              - link "Customer Service" [ref=f4e157] [cursor=pointer]:
+                - /url: /gp/help/customer/display.html?nodeId=508510&ref_=nav_cs_customerservice
+            - listitem [ref=f4e158]:
+              - link "Registry" [ref=f4e160] [cursor=pointer]:
+                - /url: /gp/browse.html?node=16115931011&ref_=nav_cs_registry
+            - link "Click to call our Disability Customer Support line, or reach us directly at 1-888-283-1678" [ref=f4e161] [cursor=pointer]:
+              - /url: /gp/help/customer/accessibility
+              - text: Disability Customer Support
+        - navigation [ref=f4e167]:
+          - generic [ref=f4e168]:
+            - link "Books" [ref=f4e169] [cursor=pointer]:
+              - /url: /amz-books/store?ref=books_dsk_sn_books-logo-1b731
+              - img "Books" [ref=f4e170]
+            - link "Shop Books" [ref=f4e173] [cursor=pointer]:
+              - /url: /amz-books/store?ref=books_dsk_sn_USF_sb
+            - button "Categories" [ref=f4e175] [cursor=pointer]
+            - button "New & Trending" [ref=f4e178] [cursor=pointer]
+            - button "Deals" [ref=f4e181] [cursor=pointer]
+            - button "More" [ref=f4e184] [cursor=pointer]
+            - button "Your Books" [ref=f4e188] [cursor=pointer]
+        - dialog [ref=f4e190]
+    - generic [ref=f4e192]:
+      - heading [level=1] [ref=f4e195]:
+        - generic [ref=f4e196]:
+          - heading "9 results for \"AMPP NACE coating inspector CIP exam\"" [level=2] [ref=f4e199]
+          - generic [ref=f4e204]:
+            - generic [ref=f4e205]: "Sort by:"
+            - combobox "Sort by:" [ref=f4e206]:
+              - option "Featured" [selected]
+              - 'option "Price: Low to High"'
+              - 'option "Price: High to Low"'
+              - option "Avg. Customer Review"
+              - option "Publication Date"
+              - option "Most reviews"
+              - option "Best Sellers"
+            - generic [ref=f4e207] [cursor=pointer]: Sort by:Featured
+      - generic [ref=f4e211]:
+        - generic [ref=f4e213]:
+          - generic [ref=f4e215]:
+            - generic [ref=f4e217]:
+              - generic [ref=f4e220]:
+                - heading "Results" [level=2] [ref=f4e221]
+                - generic [ref=f4e222]: Check each product page for other buying options.
+              - generic:
+                - list:
+                  - listitem [ref=f4e223]:
+                    - generic [ref=f4e229]:
+                      - link [ref=f4e235] [cursor=pointer]:
+                        - /url: /Level-Coating-Inspector-Exam-Prep/dp/B0GZW34JWJ/ref=sr_1_1?dib=eyJ2IjoiMSJ9.sgvO2L2I5wJF3rFZfYsvakXrtkArj_fojdGdXYPLUI5xjrpOV7v2D8uN3EGiBrudXDKNyLGsvIEfayfJq3pbzZPWQ1EuR-Z4hyc9Ci94__8vi28SRuPkP5_vG3Y_Sgwbe5rX-79oGd8R_SnYnUZdGg.TWHMT4oJQK8JsxoCCrNDi2R1bpjzlNmJcHXk8v8qRyM&dib_tag=se&keywords=AMPP+NACE+coating+inspector+CIP+exam&qid=1786347256&s=books&sr=1-1
+                      - generic [ref=f4e240]:
+                        - generic [ref=f4e241]:
+                          - link [ref=f4e242] [cursor=pointer]:
+                            - /url: /Level-Coating-Inspector-Exam-Prep/dp/B0GZW34JWJ/ref=sr_1_1?dib=eyJ2IjoiMSJ9.sgvO2L2I5wJF3rFZfYsvakXrtkArj_fojdGdXYPLUI5xjrpOV7v2D8uN3EGiBrudXDKNyLGsvIEfayfJq3pbzZPWQ1EuR-Z4hyc9Ci94__8vi28SRuPkP5_vG3Y_Sgwbe5rX-79oGd8R_SnYnUZdGg.TWHMT4oJQK8JsxoCCrNDi2R1bpjzlNmJcHXk8v8qRyM&dib_tag=se&keywords=AMPP+NACE+coating+inspector+CIP+exam&qid=1786347256&s=books&sr=1-1
+                            - 'heading "CIP Level 1 Coating Inspector Exam Prep: 200 Practice Questions with Answer Key and Explanations" [level=2] [ref=f4e243]'
+                          - generic [ref=f4e244]: by Inspection and Welding Logbooks | May 6, 2026
+                        - generic [ref=f4e247]:
+                          - text: "4.0"
+                          - button "4.0 out of 5 stars, rating details" [ref=f4e249] [cursor=pointer]:
+                            - generic [ref=f4e250]: 4.0 out of 5 stars
+                          - link "1 ratings" [ref=f4e255] [cursor=pointer]:
+                            - /url: /Level-Coating-Inspector-Exam-Prep/dp/B0GZW34JWJ/ref=sr_1_1?dib=eyJ2IjoiMSJ9.sgvO2L2I5wJF3rFZfYsvakXrtkArj_fojdGdXYPLUI5xjrpOV7v2D8uN3EGiBrudXDKNyLGsvIEfayfJq3pbzZPWQ1EuR-Z4hyc9Ci94__8vi28SRuPkP5_vG3Y_Sgwbe5rX-79oGd8R_SnYnUZdGg.TWHMT4oJQK8JsxoCCrNDi2R1bpjzlNmJcHXk8v8qRyM&dib_tag=se&keywords=AMPP+NACE+coating+inspector+CIP+exam&qid=1786347256&s=books&sr=1-1#customerReviews
+                            - text: (1)
+                        - generic [ref=f4e258]:
+                          - generic [ref=f4e259]:
+                            - link "Paperback" [ref=f4e261] [cursor=pointer]:
+                              - /url: /Level-Coating-Inspector-Exam-Prep/dp/B0GZW34JWJ/ref=sr_1_1?dib=eyJ2IjoiMSJ9.sgvO2L2I5wJF3rFZfYsvakXrtkArj_fojdGdXYPLUI5xjrpOV7v2D8uN3EGiBrudXDKNyLGsvIEfayfJq3pbzZPWQ1EuR-Z4hyc9Ci94__8vi28SRuPkP5_vG3Y_Sgwbe5rX-79oGd8R_SnYnUZdGg.TWHMT4oJQK8JsxoCCrNDi2R1bpjzlNmJcHXk8v8qRyM&dib_tag=se&keywords=AMPP+NACE+coating+inspector+CIP+exam&qid=1786347256&s=books&sr=1-1
+                            - generic [ref=f4e263]:
+                              - generic [ref=f4e264]: Price, product page
+                              - link "INR 2,378.50" [ref=f4e265] [cursor=pointer]:
+                                - /url: /Level-Coating-Inspector-Exam-Prep/dp/B0GZW34JWJ/ref=sr_1_1?dib=eyJ2IjoiMSJ9.sgvO2L2I5wJF3rFZfYsvakXrtkArj_fojdGdXYPLUI5xjrpOV7v2D8uN3EGiBrudXDKNyLGsvIEfayfJq3pbzZPWQ1EuR-Z4hyc9Ci94__8vi28SRuPkP5_vG3Y_Sgwbe5rX-79oGd8R_SnYnUZdGg.TWHMT4oJQK8JsxoCCrNDi2R1bpjzlNmJcHXk8v8qRyM&dib_tag=se&keywords=AMPP+NACE+coating+inspector+CIP+exam&qid=1786347256&s=books&sr=1-1
+                                - generic [ref=f4e266]:
+                                  - generic [ref=f4e267]: INR 2,378.50
+                                  - generic [ref=f4e268]:
+                                    - text: INR
+                                    - generic [ref=f4e269]:
+                                      - text: 2,378
+                                      - generic [ref=f4e270]: .
+                                    - text: "50"
+                          - generic [ref=f4e271]:
+                            - generic [ref=f4e272]: INR 1,031.73 delivery Aug 17 - 31
+                            - generic [ref=f4e278]: Ships to India
+                            - generic "Usually ships within 6 days" [ref=f4e280]
+                          - generic [ref=f4e294] [cursor=pointer]:
+                            - button "Add to cart" [ref=f4e295]
+                            - generic [ref=f4e296]: Add to cart
+                  - listitem [ref=f4e299]:
+                    - generic [ref=f4e305]:
+                      - link [ref=f4e311] [cursor=pointer]:
+                        - /url: /AMPP-Level-Coating-Inspector-2026-2027/dp/B0H67LCL7X/ref=sr_1_2?dib=eyJ2IjoiMSJ9.sgvO2L2I5wJF3rFZfYsvakXrtkArj_fojdGdXYPLUI5xjrpOV7v2D8uN3EGiBrudXDKNyLGsvIEfayfJq3pbzZPWQ1EuR-Z4hyc9Ci94__8vi28SRuPkP5_vG3Y_Sgwbe5rX-79oGd8R_SnYnUZdGg.TWHMT4oJQK8JsxoCCrNDi2R1bpjzlNmJcHXk8v8qRyM&dib_tag=se&keywords=AMPP+NACE+coating+inspector+CIP+exam&qid=1786347256&s=books&sr=1-2
+                      - generic [ref=f4e316]:
+                        - generic [ref=f4e317]:
+                          - link [ref=f4e318] [cursor=pointer]:
+                            - /url: /AMPP-Level-Coating-Inspector-2026-2027/dp/B0H67LCL7X/ref=sr_1_2?dib=eyJ2IjoiMSJ9.sgvO2L2I5wJF3rFZfYsvakXrtkArj_fojdGdXYPLUI5xjrpOV7v2D8uN3EGiBrudXDKNyLGsvIEfayfJq3pbzZPWQ1EuR-Z4hyc9Ci94__8vi28SRuPkP5_vG3Y_Sgwbe5rX-79oGd8R_SnYnUZdGg.TWHMT4oJQK8JsxoCCrNDi2R1bpjzlNmJcHXk8v8qRyM&dib_tag=se&keywords=AMPP+NACE+coating+inspector+CIP+exam&qid=1786347256&s=books&sr=1-2
+                            - 'heading "AMPP CIP Level 2 Coating Inspector Exam Prep 2026-2027: Complete Study Guide: SSPC Surface Prep, Coating Defects, DFT & Holiday Testing, ISO ... & Inspection Certification Exam Prep)" [level=2] [ref=f4e319]'
+                          - generic [ref=f4e321]:
+                            - 'link "Part of: Welding & Inspection Certification Exam Prep (6 books)" [ref=f4e322] [cursor=pointer]':
+                              - /url: /dp/B0H3LP8X6N?binding=paperback&searchxofy=true&ref_=dbs_s_bs_series_rwt_tpbk&qid=1786347256&sr=1-2
+                            - text: "| by"
+                            - link "Kuon Dynamics" [ref=f4e323] [cursor=pointer]:
+                              - /url: /Kuon-Dynamics/e/B0GN8XLKMJ?ref=sr_ntt_srch_lnk_2&qid=1786347256&sr=1-2
+                            - text: "| Jun 17, 2026"
+                        - generic [ref=f4e326]:
+                          - generic [ref=f4e327]:
+                            - link "Paperback" [ref=f4e329] [cursor=pointer]:
+                              - /url: /AMPP-Level-Coating-Inspector-2026-2027/dp/B0H67LCL7X/ref=sr_1_2?dib=eyJ2IjoiMSJ9.sgvO2L2I5wJF3rFZfYsvakXrtkArj_fojdGdXYPLUI5xjrpOV7v2D8uN3EGiBrudXDKNyLGsvIEfayfJq3pbzZPWQ1EuR-Z4hyc9Ci94__8vi28SRuPkP5_vG3Y_Sgwbe5rX-79oGd8R_SnYnUZdGg.TWHMT4oJQK8JsxoCCrNDi2R1bpjzlNmJcHXk8v8qRyM&dib_tag=se&keywords=AMPP+NACE+coating+inspector+CIP+exam&qid=1786347256&s=books&sr=1-2
+                            - generic [ref=f4e331]:
+                              - generic [ref=f4e332]: Price, product page
+                              - 'link "INR 5,265.25 List: INR 7,613.29 List: INR 7,613.29" [ref=f4e333] [cursor=pointer]':
+                                - /url: /AMPP-Level-Coating-Inspector-2026-2027/dp/B0H67LCL7X/ref=sr_1_2?dib=eyJ2IjoiMSJ9.sgvO2L2I5wJF3rFZfYsvakXrtkArj_fojdGdXYPLUI5xjrpOV7v2D8uN3EGiBrudXDKNyLGsvIEfayfJq3pbzZPWQ1EuR-Z4hyc9Ci94__8vi28SRuPkP5_vG3Y_Sgwbe5rX-79oGd8R_SnYnUZdGg.TWHMT4oJQK8JsxoCCrNDi2R1bpjzlNmJcHXk8v8qRyM&dib_tag=se&keywords=AMPP+NACE+coating+inspector+CIP+exam&qid=1786347256&s=books&sr=1-2
+                                - generic [ref=f4e334]:
+                                  - generic [ref=f4e335]: INR 5,265.25
+                                  - generic [ref=f4e336]:
+                                    - text: INR
+                                    - generic [ref=f4e337]:
+                                      - text: 5,265
+                                      - generic [ref=f4e338]: .
+                                    - text: "25"
+                                - generic [ref=f4e339]: "List: INR 7,613.29"
+                                - generic [ref=f4e340]:
+                                  - text: "List:"
+                                  - generic [ref=f4e341]:
+                                    - generic [ref=f4e342]: INR 7,613.29
+                                    - text: INR7,613.29
+                          - generic [ref=f4e343]:
+                            - generic [ref=f4e344]: INR 1,272.53 delivery Aug 17 - 21
+                            - generic [ref=f4e350]: Ships to India
+                          - generic [ref=f4e364] [cursor=pointer]:
+                            - button "Add to cart" [ref=f4e365]
+                            - generic [ref=f4e366]: Add to cart
+                          - generic [ref=f4e369]:
+                            - separator [ref=f4e370]
+                            - link "Kindle" [ref=f4e372] [cursor=pointer]:
+                              - /url: /AMPP-Level-Coating-Inspector-2026-2027-ebook/dp/B0H5QM8F1D/ref=sr_1_2?dib=eyJ2IjoiMSJ9.sgvO2L2I5wJF3rFZfYsvakXrtkArj_fojdGdXYPLUI5xjrpOV7v2D8uN3EGiBrudXDKNyLGsvIEfayfJq3pbzZPWQ1EuR-Z4hyc9Ci94__8vi28SRuPkP5_vG3Y_Sgwbe5rX-79oGd8R_SnYnUZdGg.TWHMT4oJQK8JsxoCCrNDi2R1bpjzlNmJcHXk8v8qRyM&dib_tag=se&keywords=AMPP+NACE+coating+inspector+CIP+exam&qid=1786347256&s=books&sr=1-2
+                            - generic [ref=f4e374]:
+                              - generic [ref=f4e375]: Price, product page
+                              - 'link "INR 5,265.25 Digital List Price: INR 5,709.73 Digital List Price: INR 5,709.73" [ref=f4e376] [cursor=pointer]':
+                                - /url: /AMPP-Level-Coating-Inspector-2026-2027-ebook/dp/B0H5QM8F1D/ref=sr_1_2?dib=eyJ2IjoiMSJ9.sgvO2L2I5wJF3rFZfYsvakXrtkArj_fojdGdXYPLUI5xjrpOV7v2D8uN3EGiBrudXDKNyLGsvIEfayfJq3pbzZPWQ1EuR-Z4hyc9Ci94__8vi28SRuPkP5_vG3Y_Sgwbe5rX-79oGd8R_SnYnUZdGg.TWHMT4oJQK8JsxoCCrNDi2R1bpjzlNmJcHXk8v8qRyM&dib_tag=se&keywords=AMPP+NACE+coating+inspector+CIP+exam&qid=1786347256&s=books&sr=1-2
+                                - generic [ref=f4e377]:
+                                  - generic [ref=f4e378]: INR 5,265.25
+                                  - generic [ref=f4e379]:
+                                    - text: INR
+                                    - generic [ref=f4e380]:
+                                      - text: 5,265
+                                      - generic [ref=f4e381]: .
+                                    - text: "25"
+                                - generic [ref=f4e382]: "Digital List Price: INR 5,709.73"
+                                - generic [ref=f4e383]:
+                                  - text: "Digital List Price:"
+                                  - generic [ref=f4e384]:
+                                    - generic [ref=f4e385]: INR 5,709.73
+                                    - text: INR5,709.73
+                            - generic [ref=f4e390]: Available instantly
+                  - listitem [ref=f4e393]:
+                    - generic [ref=f4e399]:
+                      - link [ref=f4e405] [cursor=pointer]:
+                        - /url: /Level-Coating-Inspector-Study-Guide-ebook/dp/B0HCCG9JHL/ref=sr_1_3?dib=eyJ2IjoiMSJ9.sgvO2L2I5wJF3rFZfYsvakXrtkArj_fojdGdXYPLUI5xjrpOV7v2D8uN3EGiBrudXDKNyLGsvIEfayfJq3pbzZPWQ1EuR-Z4hyc9Ci94__8vi28SRuPkP5_vG3Y_Sgwbe5rX-79oGd8R_SnYnUZdGg.TWHMT4oJQK8JsxoCCrNDi2R1bpjzlNmJcHXk8v8qRyM&dib_tag=se&keywords=AMPP+NACE+coating+inspector+CIP+exam&qid=1786347256&s=books&sr=1-3
+                      - generic [ref=f4e410]:
+                        - generic [ref=f4e411]:
+                          - link [ref=f4e412] [cursor=pointer]:
+                            - /url: /Level-Coating-Inspector-Study-Guide-ebook/dp/B0HCCG9JHL/ref=sr_1_3?dib=eyJ2IjoiMSJ9.sgvO2L2I5wJF3rFZfYsvakXrtkArj_fojdGdXYPLUI5xjrpOV7v2D8uN3EGiBrudXDKNyLGsvIEfayfJq3pbzZPWQ1EuR-Z4hyc9Ci94__8vi28SRuPkP5_vG3Y_Sgwbe5rX-79oGd8R_SnYnUZdGg.TWHMT4oJQK8JsxoCCrNDi2R1bpjzlNmJcHXk8v8qRyM&dib_tag=se&keywords=AMPP+NACE+coating+inspector+CIP+exam&qid=1786347256&s=books&sr=1-3
+                            - 'heading "NACE CIP Level 1 Coating Inspector Exam Study Guide: Complete Review for the NACE/AMPP CIP Level 1 Coating Inspector Exam" [level=2] [ref=f4e413]'
+                          - generic [ref=f4e414]: by Marie Peterson | Jul 30, 2026
+                        - generic [ref=f4e418]:
+                          - generic [ref=f4e419]:
+                            - link "Kindle Edition" [ref=f4e421] [cursor=pointer]:
+                              - /url: /Level-Coating-Inspector-Study-Guide-ebook/dp/B0HCCG9JHL/ref=sr_1_3?dib=eyJ2IjoiMSJ9.sgvO2L2I5wJF3rFZfYsvakXrtkArj_fojdGdXYPLUI5xjrpOV7v2D8uN3EGiBrudXDKNyLGsvIEfayfJq3pbzZPWQ1EuR-Z4hyc9Ci94__8vi28SRuPkP5_vG3Y_Sgwbe5rX-79oGd8R_SnYnUZdGg.TWHMT4oJQK8JsxoCCrNDi2R1bpjzlNmJcHXk8v8qRyM&dib_tag=se&keywords=AMPP+NACE+coating+inspector+CIP+exam&qid=1786347256&s=books&sr=1-3
+                            - generic [ref=f4e423]:
+                              - generic [ref=f4e424]: Price, product page
+                              - link "INR 1,093.60" [ref=f4e425] [cursor=pointer]:
+                                - /url: /Level-Coating-Inspector-Study-Guide-ebook/dp/B0HCCG9JHL/ref=sr_1_3?dib=eyJ2IjoiMSJ9.sgvO2L2I5wJF3rFZfYsvakXrtkArj_fojdGdXYPLUI5xjrpOV7v2D8uN3EGiBrudXDKNyLGsvIEfayfJq3pbzZPWQ1EuR-Z4hyc9Ci94__8vi28SRuPkP5_vG3Y_Sgwbe5rX-79oGd8R_SnYnUZdGg.TWHMT4oJQK8JsxoCCrNDi2R1bpjzlNmJcHXk8v8qRyM&dib_tag=se&keywords=AMPP+NACE+coating+inspector+CIP+exam&qid=1786347256&s=books&sr=1-3
+                                - generic [ref=f4e426]:
+                                  - generic [ref=f4e427]: INR 1,093.60
+                                  - generic [ref=f4e428]:
+                                    - text: INR
+                                    - generic [ref=f4e429]:
+                                      - text: 1,093
+                                      - generic [ref=f4e430]: .
+                                    - text: "60"
+                          - generic [ref=f4e431]: Available instantly
+                  - listitem [ref=f4e439]:
+                    - generic [ref=f4e445]:
+                      - link [ref=f4e451] [cursor=pointer]:
+                        - /url: /AMPP-Level-BASIC-COATING-INSPECTOR-ebook/dp/B0F35YWGM1/ref=sr_1_4?dib=eyJ2IjoiMSJ9.sgvO2L2I5wJF3rFZfYsvakXrtkArj_fojdGdXYPLUI5xjrpOV7v2D8uN3EGiBrudXDKNyLGsvIEfayfJq3pbzZPWQ1EuR-Z4hyc9Ci94__8vi28SRuPkP5_vG3Y_Sgwbe5rX-79oGd8R_SnYnUZdGg.TWHMT4oJQK8JsxoCCrNDi2R1bpjzlNmJcHXk8v8qRyM&dib_tag=se&keywords=AMPP+NACE+coating+inspector+CIP+exam&qid=1786347256&s=books&sr=1-4
+                      - generic [ref=f4e456]:
+                        - generic [ref=f4e457]:
+                          - link [ref=f4e458] [cursor=pointer]:
+                            - /url: /AMPP-Level-BASIC-COATING-INSPECTOR-ebook/dp/B0F35YWGM1/ref=sr_1_4?dib=eyJ2IjoiMSJ9.sgvO2L2I5wJF3rFZfYsvakXrtkArj_fojdGdXYPLUI5xjrpOV7v2D8uN3EGiBrudXDKNyLGsvIEfayfJq3pbzZPWQ1EuR-Z4hyc9Ci94__8vi28SRuPkP5_vG3Y_Sgwbe5rX-79oGd8R_SnYnUZdGg.TWHMT4oJQK8JsxoCCrNDi2R1bpjzlNmJcHXk8v8qRyM&dib_tag=se&keywords=AMPP+NACE+coating+inspector+CIP+exam&qid=1786347256&s=books&sr=1-4
+                            - 'heading "AMPP (NACE CIP Level 1) BASIC COATING INSPECTOR: SELF STUDY QUESTIONS AND ANSWERS" [level=2] [ref=f4e459]'
+                          - generic [ref=f4e461]:
+                            - text: by
+                            - link "Natig Samadov" [ref=f4e462] [cursor=pointer]:
+                              - /url: /Natig-Samadov/e/B0DW44F5ML?ref=sr_ntt_srch_lnk_4&qid=1786347256&sr=1-4
+                            - text: "| Apr 8, 2025"
+                        - generic [ref=f4e465]:
+                          - generic [ref=f4e466]:
+                            - link "Kindle" [ref=f4e468] [cursor=pointer]:
+                              - /url: /AMPP-Level-BASIC-COATING-INSPECTOR-ebook/dp/B0F35YWGM1/ref=sr_1_4?dib=eyJ2IjoiMSJ9.sgvO2L2I5wJF3rFZfYsvakXrtkArj_fojdGdXYPLUI5xjrpOV7v2D8uN3EGiBrudXDKNyLGsvIEfayfJq3pbzZPWQ1EuR-Z4hyc9Ci94__8vi28SRuPkP5_vG3Y_Sgwbe5rX-79oGd8R_SnYnUZdGg.TWHMT4oJQK8JsxoCCrNDi2R1bpjzlNmJcHXk8v8qRyM&dib_tag=se&keywords=AMPP+NACE+coating+inspector+CIP+exam&qid=1786347256&s=books&sr=1-4
+                            - generic [ref=f4e470]:
+                              - generic [ref=f4e471]: Price, product page
+                              - link "INR 0.00" [ref=f4e472] [cursor=pointer]:
+                                - /url: /AMPP-Level-BASIC-COATING-INSPECTOR-ebook/dp/B0F35YWGM1/ref=sr_1_4?dib=eyJ2IjoiMSJ9.sgvO2L2I5wJF3rFZfYsvakXrtkArj_fojdGdXYPLUI5xjrpOV7v2D8uN3EGiBrudXDKNyLGsvIEfayfJq3pbzZPWQ1EuR-Z4hyc9Ci94__8vi28SRuPkP5_vG3Y_Sgwbe5rX-79oGd8R_SnYnUZdGg.TWHMT4oJQK8JsxoCCrNDi2R1bpjzlNmJcHXk8v8qRyM&dib_tag=se&keywords=AMPP+NACE+coating+inspector+CIP+exam&qid=1786347256&s=books&sr=1-4
+                                - generic [ref=f4e473]:
+                                  - generic [ref=f4e474]: INR 0.00
+                                  - generic [ref=f4e475]:
+                                    - text: INR
+                                    - generic [ref=f4e476]:
+                                      - text: "0"
+                                      - generic [ref=f4e477]: .
+                                    - text: "00"
+                              - img "Kindle Unlimited" [ref=f4e479]
+                            - generic [ref=f4e480]:
+                              - text: Free with Kindle Unlimited membership
+                              - link "Join Now" [ref=f4e481] [cursor=pointer]:
+                                - /url: /kindle-dbs/ku2?passThroughAsin=B0F35YWGM1&ref_=mbs_ku_lp
+                          - generic [ref=f4e482]: Available instantly
+                          - generic [ref=f4e488]: Or INR 1,998.74 to buy
+                  - listitem [ref=f4e492]:
+                    - generic [ref=f4e498]:
+                      - link [ref=f4e504] [cursor=pointer]:
+                        - /url: /NACE-Coating-Inspectors-Condensed-Logbook/dp/157590313X/ref=sr_1_5?dib=eyJ2IjoiMSJ9.sgvO2L2I5wJF3rFZfYsvakXrtkArj_fojdGdXYPLUI5xjrpOV7v2D8uN3EGiBrudXDKNyLGsvIEfayfJq3pbzZPWQ1EuR-Z4hyc9Ci94__8vi28SRuPkP5_vG3Y_Sgwbe5rX-79oGd8R_SnYnUZdGg.TWHMT4oJQK8JsxoCCrNDi2R1bpjzlNmJcHXk8v8qRyM&dib_tag=se&keywords=AMPP+NACE+coating+inspector+CIP+exam&qid=1786347256&s=books&sr=1-5
+                      - generic [ref=f4e509]:
+                        - generic [ref=f4e510]:
+                          - link [ref=f4e511] [cursor=pointer]:
+                            - /url: /NACE-Coating-Inspectors-Condensed-Logbook/dp/157590313X/ref=sr_1_5?dib=eyJ2IjoiMSJ9.sgvO2L2I5wJF3rFZfYsvakXrtkArj_fojdGdXYPLUI5xjrpOV7v2D8uN3EGiBrudXDKNyLGsvIEfayfJq3pbzZPWQ1EuR-Z4hyc9Ci94__8vi28SRuPkP5_vG3Y_Sgwbe5rX-79oGd8R_SnYnUZdGg.TWHMT4oJQK8JsxoCCrNDi2R1bpjzlNmJcHXk8v8qRyM&dib_tag=se&keywords=AMPP+NACE+coating+inspector+CIP+exam&qid=1786347256&s=books&sr=1-5
+                            - heading "NACE Coating Inspector's Condensed Logbook, 5th edition" [level=2] [ref=f4e512]
+                          - generic [ref=f4e513]: by Arthur K. Marshall | Jan 1, 2015
+                        - generic [ref=f4e516]:
+                          - text: "4.2"
+                          - button "4.2 out of 5 stars, rating details" [ref=f4e518] [cursor=pointer]:
+                            - generic [ref=f4e519]: 4.2 out of 5 stars
+                          - link "4 ratings" [ref=f4e524] [cursor=pointer]:
+                            - /url: /NACE-Coating-Inspectors-Condensed-Logbook/dp/157590313X/ref=sr_1_5?dib=eyJ2IjoiMSJ9.sgvO2L2I5wJF3rFZfYsvakXrtkArj_fojdGdXYPLUI5xjrpOV7v2D8uN3EGiBrudXDKNyLGsvIEfayfJq3pbzZPWQ1EuR-Z4hyc9Ci94__8vi28SRuPkP5_vG3Y_Sgwbe5rX-79oGd8R_SnYnUZdGg.TWHMT4oJQK8JsxoCCrNDi2R1bpjzlNmJcHXk8v8qRyM&dib_tag=se&keywords=AMPP+NACE+coating+inspector+CIP+exam&qid=1786347256&s=books&sr=1-5#customerReviews
+                            - text: (4)
+                        - generic [ref=f4e527]:
+                          - link "Spiral-bound" [ref=f4e530] [cursor=pointer]:
+                            - /url: /NACE-Coating-Inspectors-Condensed-Logbook/dp/157590313X/ref=sr_1_5?dib=eyJ2IjoiMSJ9.sgvO2L2I5wJF3rFZfYsvakXrtkArj_fojdGdXYPLUI5xjrpOV7v2D8uN3EGiBrudXDKNyLGsvIEfayfJq3pbzZPWQ1EuR-Z4hyc9Ci94__8vi28SRuPkP5_vG3Y_Sgwbe5rX-79oGd8R_SnYnUZdGg.TWHMT4oJQK8JsxoCCrNDi2R1bpjzlNmJcHXk8v8qRyM&dib_tag=se&keywords=AMPP+NACE+coating+inspector+CIP+exam&qid=1786347256&s=books&sr=1-5
+                          - link "See options" [ref=f4e538] [cursor=pointer]:
+                            - /url: /NACE-Coating-Inspectors-Condensed-Logbook/dp/157590313X/ref=sr_1_5_so_ABIS_BOOK?dib=eyJ2IjoiMSJ9.sgvO2L2I5wJF3rFZfYsvakXrtkArj_fojdGdXYPLUI5xjrpOV7v2D8uN3EGiBrudXDKNyLGsvIEfayfJq3pbzZPWQ1EuR-Z4hyc9Ci94__8vi28SRuPkP5_vG3Y_Sgwbe5rX-79oGd8R_SnYnUZdGg.TWHMT4oJQK8JsxoCCrNDi2R1bpjzlNmJcHXk8v8qRyM&dib_tag=se&keywords=AMPP+NACE+coating+inspector+CIP+exam&qid=1786347256&s=books&sr=1-5
+                  - listitem [ref=f4e541]:
+                    - generic [ref=f4e547]:
+                      - link [ref=f4e553] [cursor=pointer]:
+                        - /url: /Level-Coating-Inspector-Exam-Prep/dp/B0H4R14Z4J/ref=sr_1_6?dib=eyJ2IjoiMSJ9.sgvO2L2I5wJF3rFZfYsvakXrtkArj_fojdGdXYPLUI5xjrpOV7v2D8uN3EGiBrudXDKNyLGsvIEfayfJq3pbzZPWQ1EuR-Z4hyc9Ci94__8vi28SRuPkP5_vG3Y_Sgwbe5rX-79oGd8R_SnYnUZdGg.TWHMT4oJQK8JsxoCCrNDi2R1bpjzlNmJcHXk8v8qRyM&dib_tag=se&keywords=AMPP+NACE+coating+inspector+CIP+exam&qid=1786347256&s=books&sr=1-6
+                      - generic [ref=f4e558]:
+                        - generic [ref=f4e559]:
+                          - link [ref=f4e560] [cursor=pointer]:
+                            - /url: /Level-Coating-Inspector-Exam-Prep/dp/B0H4R14Z4J/ref=sr_1_6?dib=eyJ2IjoiMSJ9.sgvO2L2I5wJF3rFZfYsvakXrtkArj_fojdGdXYPLUI5xjrpOV7v2D8uN3EGiBrudXDKNyLGsvIEfayfJq3pbzZPWQ1EuR-Z4hyc9Ci94__8vi28SRuPkP5_vG3Y_Sgwbe5rX-79oGd8R_SnYnUZdGg.TWHMT4oJQK8JsxoCCrNDi2R1bpjzlNmJcHXk8v8qRyM&dib_tag=se&keywords=AMPP+NACE+coating+inspector+CIP+exam&qid=1786347256&s=books&sr=1-6
+                            - 'heading "CIP Level 2 Coating Inspector Exam Prep: 200 Practice Questions with Answer Key and Explanations" [level=2] [ref=f4e561]'
+                          - generic [ref=f4e562]: by Inspection and Welding Logbooks | Jun 10, 2026
+                        - generic [ref=f4e566]:
+                          - generic [ref=f4e567]:
+                            - link "Paperback" [ref=f4e569] [cursor=pointer]:
+                              - /url: /Level-Coating-Inspector-Exam-Prep/dp/B0H4R14Z4J/ref=sr_1_6?dib=eyJ2IjoiMSJ9.sgvO2L2I5wJF3rFZfYsvakXrtkArj_fojdGdXYPLUI5xjrpOV7v2D8uN3EGiBrudXDKNyLGsvIEfayfJq3pbzZPWQ1EuR-Z4hyc9Ci94__8vi28SRuPkP5_vG3Y_Sgwbe5rX-79oGd8R_SnYnUZdGg.TWHMT4oJQK8JsxoCCrNDi2R1bpjzlNmJcHXk8v8qRyM&dib_tag=se&keywords=AMPP+NACE+coating+inspector+CIP+exam&qid=1786347256&s=books&sr=1-6
+                            - generic [ref=f4e571]:
+                              - generic [ref=f4e572]: Price, product page
+                              - link "INR 2,378.50" [ref=f4e573] [cursor=pointer]:
+                                - /url: /Level-Coating-Inspector-Exam-Prep/dp/B0H4R14Z4J/ref=sr_1_6?dib=eyJ2IjoiMSJ9.sgvO2L2I5wJF3rFZfYsvakXrtkArj_fojdGdXYPLUI5xjrpOV7v2D8uN3EGiBrudXDKNyLGsvIEfayfJq3pbzZPWQ1EuR-Z4hyc9Ci94__8vi28SRuPkP5_vG3Y_Sgwbe5rX-79oGd8R_SnYnUZdGg.TWHMT4oJQK8JsxoCCrNDi2R1bpjzlNmJcHXk8v8qRyM&dib_tag=se&keywords=AMPP+NACE+coating+inspector+CIP+exam&qid=1786347256&s=books&sr=1-6
+                                - generic [ref=f4e574]:
+                                  - generic [ref=f4e575]: INR 2,378.50
+                                  - generic [ref=f4e576]:
+                                    - text: INR
+                                    - generic [ref=f4e577]:
+                                      - text: 2,378
+                                      - generic [ref=f4e578]: .
+                                    - text: "50"
+                          - generic [ref=f4e579]:
+                            - generic [ref=f4e580]: INR 1,086.93 delivery Aug 17 - 31
+                            - generic [ref=f4e586]: Ships to India
+                            - generic "Usually ships within 6 days" [ref=f4e588]
+                          - generic [ref=f4e602] [cursor=pointer]:
+                            - button "Add to cart" [ref=f4e603]
+                            - generic [ref=f4e604]: Add to cart
+                  - listitem [ref=f4e607]:
+                    - generic [ref=f4e615]:
+                      - link [ref=f4e621] [cursor=pointer]:
+                        - /url: /sspa/click?ie=UTF8&spc=MTo3NzU5Njk1MTQwODM3OTg6MTc4NjM0NzI1NjpzcF9tdGY6MzAxMzQwNjMzMjc5NDAyOjowOjo&url=%2FAMPP-Level-Coating-Inspector-2026-2027-ebook%2Fdp%2FB0H5QM8F1D%2Fref%3Dsr_1_7_sspa%3Fdib%3DeyJ2IjoiMSJ9.sgvO2L2I5wJF3rFZfYsvakXrtkArj_fojdGdXYPLUI5xjrpOV7v2D8uN3EGiBrudXDKNyLGsvIEfayfJq3pbzZPWQ1EuR-Z4hyc9Ci94__8vi28SRuPkP5_vG3Y_Sgwbe5rX-79oGd8R_SnYnUZdGg.TWHMT4oJQK8JsxoCCrNDi2R1bpjzlNmJcHXk8v8qRyM%26dib_tag%3Dse%26keywords%3DAMPP%2BNACE%2Bcoating%2Binspector%2BCIP%2Bexam%26qid%3D1786347256%26s%3Dbooks%26sr%3D1-7-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9tdGY%26psc%3D1
+                      - generic [ref=f4e626]:
+                        - generic [ref=f4e627]:
+                          - button "View Sponsored information or leave ad feedback" [ref=f4e630] [cursor=pointer]:
+                            - generic [ref=f4e631]: Sponsored
+                          - link [ref=f4e633] [cursor=pointer]:
+                            - /url: /sspa/click?ie=UTF8&spc=MTo3NzU5Njk1MTQwODM3OTg6MTc4NjM0NzI1NjpzcF9tdGY6MzAxMzQwNjMzMjc5NDAyOjowOjo&url=%2FAMPP-Level-Coating-Inspector-2026-2027-ebook%2Fdp%2FB0H5QM8F1D%2Fref%3Dsr_1_7_sspa%3Fdib%3DeyJ2IjoiMSJ9.sgvO2L2I5wJF3rFZfYsvakXrtkArj_fojdGdXYPLUI5xjrpOV7v2D8uN3EGiBrudXDKNyLGsvIEfayfJq3pbzZPWQ1EuR-Z4hyc9Ci94__8vi28SRuPkP5_vG3Y_Sgwbe5rX-79oGd8R_SnYnUZdGg.TWHMT4oJQK8JsxoCCrNDi2R1bpjzlNmJcHXk8v8qRyM%26dib_tag%3Dse%26keywords%3DAMPP%2BNACE%2Bcoating%2Binspector%2BCIP%2Bexam%26qid%3D1786347256%26s%3Dbooks%26sr%3D1-7-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9tdGY%26psc%3D1
+                            - 'heading "Sponsored Ad - AMPP CIP Level 2 Coating Inspector Exam Prep 2026-2027: Complete Study Guide: SSPC Surface Prep, Coating Defects, DFT & Holiday Testing, ISO Cross-Reference, ... & Inspection Certification Exam Prep)" [level=2] [ref=f4e634]': "AMPP CIP Level 2 Coating Inspector Exam Prep 2026-2027: Complete Study Guide: SSPC Surface Prep, Coating Defects, DFT & Holiday Testing, ISO Cross-Reference, ... & Inspection Certification Exam Prep)"
+                          - generic [ref=f4e636]:
+                            - 'link "Part of: Welding & Inspection Certification Exam Prep (6 books)" [ref=f4e637] [cursor=pointer]':
+                              - /url: /dp/B0H3LP8X6N?binding=kindle_edition&searchxofy=true&ref_=dbs_s_bs_series_rwt_tkin&qid=1786347256&sr=1-7
+                            - text: "| by"
+                            - link "Kuon Dynamics" [ref=f4e638] [cursor=pointer]:
+                              - /url: /Kuon-Dynamics/e/B0GN8XLKMJ?ref=sr_ntt_srch_lnk_7&qid=1786347256&sr=1-7
+                            - text: "| Jun 17, 2026"
+                        - generic [ref=f4e641]:
+                          - generic [ref=f4e642]:
+                            - link "Kindle Edition" [ref=f4e644] [cursor=pointer]:
+                              - /url: /sspa/click?ie=UTF8&spc=MTo3NzU5Njk1MTQwODM3OTg6MTc4NjM0NzI1NjpzcF9tdGY6MzAxMzQwNjMzMjc5NDAyOjowOjo&url=%2FAMPP-Level-Coating-Inspector-2026-2027-ebook%2Fdp%2FB0H5QM8F1D%2Fref%3Dsr_1_7_sspa%3Fdib%3DeyJ2IjoiMSJ9.sgvO2L2I5wJF3rFZfYsvakXrtkArj_fojdGdXYPLUI5xjrpOV7v2D8uN3EGiBrudXDKNyLGsvIEfayfJq3pbzZPWQ1EuR-Z4hyc9Ci94__8vi28SRuPkP5_vG3Y_Sgwbe5rX-79oGd8R_SnYnUZdGg.TWHMT4oJQK8JsxoCCrNDi2R1bpjzlNmJcHXk8v8qRyM%26dib_tag%3Dse%26keywords%3DAMPP%2BNACE%2Bcoating%2Binspector%2BCIP%2Bexam%26qid%3D1786347256%26s%3Dbooks%26sr%3D1-7-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9tdGY%26psc%3D1
+                            - generic [ref=f4e646]:
+                              - generic [ref=f4e647]: Price, product page
+                              - 'link "INR 5,265.25 Digital List Price: INR 5,709.73 Digital List Price: INR 5,709.73" [ref=f4e648] [cursor=pointer]':
+                                - /url: /sspa/click?ie=UTF8&spc=MTo3NzU5Njk1MTQwODM3OTg6MTc4NjM0NzI1NjpzcF9tdGY6MzAxMzQwNjMzMjc5NDAyOjowOjo&url=%2FAMPP-Level-Coating-Inspector-2026-2027-ebook%2Fdp%2FB0H5QM8F1D%2Fref%3Dsr_1_7_sspa%3Fdib%3DeyJ2IjoiMSJ9.sgvO2L2I5wJF3rFZfYsvakXrtkArj_fojdGdXYPLUI5xjrpOV7v2D8uN3EGiBrudXDKNyLGsvIEfayfJq3pbzZPWQ1EuR-Z4hyc9Ci94__8vi28SRuPkP5_vG3Y_Sgwbe5rX-79oGd8R_SnYnUZdGg.TWHMT4oJQK8JsxoCCrNDi2R1bpjzlNmJcHXk8v8qRyM%26dib_tag%3Dse%26keywords%3DAMPP%2BNACE%2Bcoating%2Binspector%2BCIP%2Bexam%26qid%3D1786347256%26s%3Dbooks%26sr%3D1-7-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9tdGY%26psc%3D1
+                                - generic [ref=f4e649]:
+                                  - generic [ref=f4e650]: INR 5,265.25
+                                  - generic [ref=f4e651]:
+                                    - text: INR
+                                    - generic [ref=f4e652]:
+                                      - text: 5,265
+                                      - generic [ref=f4e653]: .
+                                    - text: "25"
+                                - generic [ref=f4e654]: "Digital List Price: INR 5,709.73"
+                                - generic [ref=f4e655]:
+                                  - text: "Digital List Price:"
+                                  - generic [ref=f4e656]:
+                                    - generic [ref=f4e657]: INR 5,709.73
+                                    - text: INR5,709.73
+                          - generic [ref=f4e658]: Available instantly
+                  - listitem [ref=f4e666]:
+                    - generic [ref=f4e672]:
+                      - link [ref=f4e678] [cursor=pointer]:
+                        - /url: /LEVEL-CERTIFIED-COATING-INSPECTOR-COURSES-ebook/dp/B0F48XX1TR/ref=sr_1_8?dib=eyJ2IjoiMSJ9.sgvO2L2I5wJF3rFZfYsvakXrtkArj_fojdGdXYPLUI5xjrpOV7v2D8uN3EGiBrudXDKNyLGsvIEfayfJq3pbzZPWQ1EuR-Z4hyc9Ci94__8vi28SRuPkP5_vG3Y_Sgwbe5rX-79oGd8R_SnYnUZdGg.TWHMT4oJQK8JsxoCCrNDi2R1bpjzlNmJcHXk8v8qRyM&dib_tag=se&keywords=AMPP+NACE+coating+inspector+CIP+exam&qid=1786347256&s=books&sr=1-8
+                      - generic [ref=f4e683]:
+                        - generic [ref=f4e684]:
+                          - link [ref=f4e685] [cursor=pointer]:
+                            - /url: /LEVEL-CERTIFIED-COATING-INSPECTOR-COURSES-ebook/dp/B0F48XX1TR/ref=sr_1_8?dib=eyJ2IjoiMSJ9.sgvO2L2I5wJF3rFZfYsvakXrtkArj_fojdGdXYPLUI5xjrpOV7v2D8uN3EGiBrudXDKNyLGsvIEfayfJq3pbzZPWQ1EuR-Z4hyc9Ci94__8vi28SRuPkP5_vG3Y_Sgwbe5rX-79oGd8R_SnYnUZdGg.TWHMT4oJQK8JsxoCCrNDi2R1bpjzlNmJcHXk8v8qRyM&dib_tag=se&keywords=AMPP+NACE+coating+inspector+CIP+exam&qid=1786347256&s=books&sr=1-8
+                            - 'heading "AMPP (NACE CIP LEVEL 2) CERTIFIED COATING INSPECTOR COURSES: PREPARATION QUESTIONS" [level=2] [ref=f4e686]'
+                          - generic [ref=f4e688]:
+                            - text: by
+                            - link "Natig Samadov" [ref=f4e689] [cursor=pointer]:
+                              - /url: /Natig-Samadov/e/B0DW44F5ML?ref=sr_ntt_srch_lnk_8&qid=1786347256&sr=1-8
+                            - text: "| Apr 8, 2025"
+                        - generic [ref=f4e692]:
+                          - generic [ref=f4e693]:
+                            - link "Kindle" [ref=f4e695] [cursor=pointer]:
+                              - /url: /LEVEL-CERTIFIED-COATING-INSPECTOR-COURSES-ebook/dp/B0F48XX1TR/ref=sr_1_8?dib=eyJ2IjoiMSJ9.sgvO2L2I5wJF3rFZfYsvakXrtkArj_fojdGdXYPLUI5xjrpOV7v2D8uN3EGiBrudXDKNyLGsvIEfayfJq3pbzZPWQ1EuR-Z4hyc9Ci94__8vi28SRuPkP5_vG3Y_Sgwbe5rX-79oGd8R_SnYnUZdGg.TWHMT4oJQK8JsxoCCrNDi2R1bpjzlNmJcHXk8v8qRyM&dib_tag=se&keywords=AMPP+NACE+coating+inspector+CIP+exam&qid=1786347256&s=books&sr=1-8
+                            - generic [ref=f4e697]:
+                              - generic [ref=f4e698]: Price, product page
+                              - link "INR 1,142.14" [ref=f4e699] [cursor=pointer]:
+                                - /url: /LEVEL-CERTIFIED-COATING-INSPECTOR-COURSES-ebook/dp/B0F48XX1TR/ref=sr_1_8?dib=eyJ2IjoiMSJ9.sgvO2L2I5wJF3rFZfYsvakXrtkArj_fojdGdXYPLUI5xjrpOV7v2D8uN3EGiBrudXDKNyLGsvIEfayfJq3pbzZPWQ1EuR-Z4hyc9Ci94__8vi28SRuPkP5_vG3Y_Sgwbe5rX-79oGd8R_SnYnUZdGg.TWHMT4oJQK8JsxoCCrNDi2R1bpjzlNmJcHXk8v8qRyM&dib_tag=se&keywords=AMPP+NACE+coating+inspector+CIP+exam&qid=1786347256&s=books&sr=1-8
+                                - generic [ref=f4e700]:
+                                  - generic [ref=f4e701]: INR 1,142.14
+                                  - generic [ref=f4e702]:
+                                    - text: INR
+                                    - generic [ref=f4e703]:
+                                      - text: 1,142
+                                      - generic [ref=f4e704]: .
+                                    - text: "14"
+                          - generic [ref=f4e705]: Available instantly
+                  - listitem [ref=f4e713]:
+                    - generic [ref=f4e719]:
+                      - link [ref=f4e725] [cursor=pointer]:
+                        - /url: /Level-CERTIFIED-COATING-INSPECTOR-COURSES-ebook/dp/B0F48ZD7Y2/ref=sr_1_9?dib=eyJ2IjoiMSJ9.sgvO2L2I5wJF3rFZfYsvakXrtkArj_fojdGdXYPLUI5xjrpOV7v2D8uN3EGiBrudXDKNyLGsvIEfayfJq3pbzZPWQ1EuR-Z4hyc9Ci94__8vi28SRuPkP5_vG3Y_Sgwbe5rX-79oGd8R_SnYnUZdGg.TWHMT4oJQK8JsxoCCrNDi2R1bpjzlNmJcHXk8v8qRyM&dib_tag=se&keywords=AMPP+NACE+coating+inspector+CIP+exam&qid=1786347256&s=books&sr=1-9
+                      - generic [ref=f4e730]:
+                        - generic [ref=f4e731]:
+                          - link [ref=f4e732] [cursor=pointer]:
+                            - /url: /Level-CERTIFIED-COATING-INSPECTOR-COURSES-ebook/dp/B0F48ZD7Y2/ref=sr_1_9?dib=eyJ2IjoiMSJ9.sgvO2L2I5wJF3rFZfYsvakXrtkArj_fojdGdXYPLUI5xjrpOV7v2D8uN3EGiBrudXDKNyLGsvIEfayfJq3pbzZPWQ1EuR-Z4hyc9Ci94__8vi28SRuPkP5_vG3Y_Sgwbe5rX-79oGd8R_SnYnUZdGg.TWHMT4oJQK8JsxoCCrNDi2R1bpjzlNmJcHXk8v8qRyM&dib_tag=se&keywords=AMPP+NACE+coating+inspector+CIP+exam&qid=1786347256&s=books&sr=1-9
+                            - 'heading "AMPP (NACE CIP Level 2) CERTIFIED COATING INSPECTOR COURSES: PREPARATION QUESTIONS - Quiz 2" [level=2] [ref=f4e733]'
+                          - generic [ref=f4e735]:
+                            - text: by
+                            - link "Natig Samadov" [ref=f4e736] [cursor=pointer]:
+                              - /url: /Natig-Samadov/e/B0DW44F5ML?ref=sr_ntt_srch_lnk_9&qid=1786347256&sr=1-9
+                            - text: "| Apr 8, 2025"
+                        - generic [ref=f4e739]:
+                          - generic [ref=f4e740]:
+                            - link "Kindle" [ref=f4e742] [cursor=pointer]:
+                              - /url: /Level-CERTIFIED-COATING-INSPECTOR-COURSES-ebook/dp/B0F48ZD7Y2/ref=sr_1_9?dib=eyJ2IjoiMSJ9.sgvO2L2I5wJF3rFZfYsvakXrtkArj_fojdGdXYPLUI5xjrpOV7v2D8uN3EGiBrudXDKNyLGsvIEfayfJq3pbzZPWQ1EuR-Z4hyc9Ci94__8vi28SRuPkP5_vG3Y_Sgwbe5rX-79oGd8R_SnYnUZdGg.TWHMT4oJQK8JsxoCCrNDi2R1bpjzlNmJcHXk8v8qRyM&dib_tag=se&keywords=AMPP+NACE+coating+inspector+CIP+exam&qid=1786347256&s=books&sr=1-9
+                            - generic [ref=f4e744]:
+                              - generic [ref=f4e745]: Price, product page
+                              - link "INR 1,521.90" [ref=f4e746] [cursor=pointer]:
+                                - /url: /Level-CERTIFIED-COATING-INSPECTOR-COURSES-ebook/dp/B0F48ZD7Y2/ref=sr_1_9?dib=eyJ2IjoiMSJ9.sgvO2L2I5wJF3rFZfYsvakXrtkArj_fojdGdXYPLUI5xjrpOV7v2D8uN3EGiBrudXDKNyLGsvIEfayfJq3pbzZPWQ1EuR-Z4hyc9Ci94__8vi28SRuPkP5_vG3Y_Sgwbe5rX-79oGd8R_SnYnUZdGg.TWHMT4oJQK8JsxoCCrNDi2R1bpjzlNmJcHXk8v8qRyM&dib_tag=se&keywords=AMPP+NACE+coating+inspector+CIP+exam&qid=1786347256&s=books&sr=1-9
+                                - generic [ref=f4e747]:
+                                  - generic [ref=f4e748]: INR 1,521.90
+                                  - generic [ref=f4e749]:
+                                    - text: INR
+                                    - generic [ref=f4e750]:
+                                      - text: 1,521
+                                      - generic [ref=f4e751]: .
+                                    - text: "90"
+                          - generic [ref=f4e752]: Available instantly
+                  - listitem [ref=f4e760]:
+                    - generic [ref=f4e766]:
+                      - link [ref=f4e772] [cursor=pointer]:
+                        - /url: /NACE-Coating-Inspectors-Logbook-5th/dp/1575903121/ref=sr_1_10?dib=eyJ2IjoiMSJ9.sgvO2L2I5wJF3rFZfYsvakXrtkArj_fojdGdXYPLUI5xjrpOV7v2D8uN3EGiBrudXDKNyLGsvIEfayfJq3pbzZPWQ1EuR-Z4hyc9Ci94__8vi28SRuPkP5_vG3Y_Sgwbe5rX-79oGd8R_SnYnUZdGg.TWHMT4oJQK8JsxoCCrNDi2R1bpjzlNmJcHXk8v8qRyM&dib_tag=se&keywords=AMPP+NACE+coating+inspector+CIP+exam&qid=1786347256&s=books&sr=1-10
+                      - generic [ref=f4e777]:
+                        - generic [ref=f4e778]:
+                          - link [ref=f4e779] [cursor=pointer]:
+                            - /url: /NACE-Coating-Inspectors-Logbook-5th/dp/1575903121/ref=sr_1_10?dib=eyJ2IjoiMSJ9.sgvO2L2I5wJF3rFZfYsvakXrtkArj_fojdGdXYPLUI5xjrpOV7v2D8uN3EGiBrudXDKNyLGsvIEfayfJq3pbzZPWQ1EuR-Z4hyc9Ci94__8vi28SRuPkP5_vG3Y_Sgwbe5rX-79oGd8R_SnYnUZdGg.TWHMT4oJQK8JsxoCCrNDi2R1bpjzlNmJcHXk8v8qRyM&dib_tag=se&keywords=AMPP+NACE+coating+inspector+CIP+exam&qid=1786347256&s=books&sr=1-10
+                            - heading "NACE Coating Inspector's Logbook, 5th edition" [level=2] [ref=f4e780]
+                          - generic [ref=f4e781]: by Arthur K. Marshall | Jan 1, 2015
+                        - generic [ref=f4e784]:
+                          - text: "3.0"
+                          - button "3.0 out of 5 stars, rating details" [ref=f4e786] [cursor=pointer]:
+                            - generic [ref=f4e787]: 3.0 out of 5 stars
+                          - link "2 ratings" [ref=f4e792] [cursor=pointer]:
+                            - /url: /NACE-Coating-Inspectors-Logbook-5th/dp/1575903121/ref=sr_1_10?dib=eyJ2IjoiMSJ9.sgvO2L2I5wJF3rFZfYsvakXrtkArj_fojdGdXYPLUI5xjrpOV7v2D8uN3EGiBrudXDKNyLGsvIEfayfJq3pbzZPWQ1EuR-Z4hyc9Ci94__8vi28SRuPkP5_vG3Y_Sgwbe5rX-79oGd8R_SnYnUZdGg.TWHMT4oJQK8JsxoCCrNDi2R1bpjzlNmJcHXk8v8qRyM&dib_tag=se&keywords=AMPP+NACE+coating+inspector+CIP+exam&qid=1786347256&s=books&sr=1-10#customerReviews
+                            - text: (2)
+                        - generic [ref=f4e795]:
+                          - link "Spiral-bound" [ref=f4e798] [cursor=pointer]:
+                            - /url: /NACE-Coating-Inspectors-Logbook-5th/dp/1575903121/ref=sr_1_10?dib=eyJ2IjoiMSJ9.sgvO2L2I5wJF3rFZfYsvakXrtkArj_fojdGdXYPLUI5xjrpOV7v2D8uN3EGiBrudXDKNyLGsvIEfayfJq3pbzZPWQ1EuR-Z4hyc9Ci94__8vi28SRuPkP5_vG3Y_Sgwbe5rX-79oGd8R_SnYnUZdGg.TWHMT4oJQK8JsxoCCrNDi2R1bpjzlNmJcHXk8v8qRyM&dib_tag=se&keywords=AMPP+NACE+coating+inspector+CIP+exam&qid=1786347256&s=books&sr=1-10
+                          - generic "Currently unavailable." [ref=f4e801]
+                          - link "See options" [ref=f4e808] [cursor=pointer]:
+                            - /url: /NACE-Coating-Inspectors-Logbook-5th/dp/1575903121/ref=sr_1_10_so_ABIS_BOOK?dib=eyJ2IjoiMSJ9.sgvO2L2I5wJF3rFZfYsvakXrtkArj_fojdGdXYPLUI5xjrpOV7v2D8uN3EGiBrudXDKNyLGsvIEfayfJq3pbzZPWQ1EuR-Z4hyc9Ci94__8vi28SRuPkP5_vG3Y_Sgwbe5rX-79oGd8R_SnYnUZdGg.TWHMT4oJQK8JsxoCCrNDi2R1bpjzlNmJcHXk8v8qRyM&dib_tag=se&keywords=AMPP+NACE+coating+inspector+CIP+exam&qid=1786347256&s=books&sr=1-10
+                  - listitem [ref=f4e811]:
+                    - generic [ref=f4e819]:
+                      - link [ref=f4e825] [cursor=pointer]:
+                        - /url: /sspa/click?ie=UTF8&spc=MTo3NzU5Njk1MTQwODM3OTg6MTc4NjM0NzI1NjpzcF9tdGY6MzAxMjczNDU1NTQxMDAyOjowOjo&url=%2FLevel-Coating-Inspector-Exam-Prep%2Fdp%2FB0GZW34JWJ%2Fref%3Dsr_1_11_sspa%3Fdib%3DeyJ2IjoiMSJ9.sgvO2L2I5wJF3rFZfYsvakXrtkArj_fojdGdXYPLUI5xjrpOV7v2D8uN3EGiBrudXDKNyLGsvIEfayfJq3pbzZPWQ1EuR-Z4hyc9Ci94__8vi28SRuPkP5_vG3Y_Sgwbe5rX-79oGd8R_SnYnUZdGg.TWHMT4oJQK8JsxoCCrNDi2R1bpjzlNmJcHXk8v8qRyM%26dib_tag%3Dse%26keywords%3DAMPP%2BNACE%2Bcoating%2Binspector%2BCIP%2Bexam%26qid%3D1786347256%26s%3Dbooks%26sr%3D1-11-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9tdGY%26psc%3D1
+                      - generic [ref=f4e830]:
+                        - generic [ref=f4e831]:
+                          - button "View Sponsored information or leave ad feedback" [ref=f4e834] [cursor=pointer]:
+                            - generic [ref=f4e835]: Sponsored
+                          - link [ref=f4e837] [cursor=pointer]:
+                            - /url: /sspa/click?ie=UTF8&spc=MTo3NzU5Njk1MTQwODM3OTg6MTc4NjM0NzI1NjpzcF9tdGY6MzAxMjczNDU1NTQxMDAyOjowOjo&url=%2FLevel-Coating-Inspector-Exam-Prep%2Fdp%2FB0GZW34JWJ%2Fref%3Dsr_1_11_sspa%3Fdib%3DeyJ2IjoiMSJ9.sgvO2L2I5wJF3rFZfYsvakXrtkArj_fojdGdXYPLUI5xjrpOV7v2D8uN3EGiBrudXDKNyLGsvIEfayfJq3pbzZPWQ1EuR-Z4hyc9Ci94__8vi28SRuPkP5_vG3Y_Sgwbe5rX-79oGd8R_SnYnUZdGg.TWHMT4oJQK8JsxoCCrNDi2R1bpjzlNmJcHXk8v8qRyM%26dib_tag%3Dse%26keywords%3DAMPP%2BNACE%2Bcoating%2Binspector%2BCIP%2Bexam%26qid%3D1786347256%26s%3Dbooks%26sr%3D1-11-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9tdGY%26psc%3D1
+                            - 'heading "Sponsored Ad - CIP Level 1 Coating Inspector Exam Prep: 200 Practice Questions with Answer Key and Explanations" [level=2] [ref=f4e838]': "CIP Level 1 Coating Inspector Exam Prep: 200 Practice Questions with Answer Key and Explanations"
+                          - generic [ref=f4e839]: by Inspection and Welding Logbooks | May 6, 2026
+                        - generic [ref=f4e842]:
+                          - text: "4.0"
+                          - button "4.0 out of 5 stars, rating details" [ref=f4e844] [cursor=pointer]:
+                            - generic [ref=f4e845]: 4.0 out of 5 stars
+                          - link "1 ratings" [ref=f4e850] [cursor=pointer]:
+                            - /url: /sspa/click?ie=UTF8&spc=MTo3NzU5Njk1MTQwODM3OTg6MTc4NjM0NzI1NjpzcF9tdGY6MzAxMjczNDU1NTQxMDAyOjowOjo&url=%2FLevel-Coating-Inspector-Exam-Prep%2Fdp%2FB0GZW34JWJ%2Fref%3Dsr_1_11_sspa%3Fdib%3DeyJ2IjoiMSJ9.sgvO2L2I5wJF3rFZfYsvakXrtkArj_fojdGdXYPLUI5xjrpOV7v2D8uN3EGiBrudXDKNyLGsvIEfayfJq3pbzZPWQ1EuR-Z4hyc9Ci94__8vi28SRuPkP5_vG3Y_Sgwbe5rX-79oGd8R_SnYnUZdGg.TWHMT4oJQK8JsxoCCrNDi2R1bpjzlNmJcHXk8v8qRyM%26dib_tag%3Dse%26keywords%3DAMPP%2BNACE%2Bcoating%2Binspector%2BCIP%2Bexam%26qid%3D1786347256%26s%3Dbooks%26sr%3D1-11-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9tdGY%26psc%3D1#customerReviews
+                            - text: (1)
+                        - generic [ref=f4e853]:
+                          - generic [ref=f4e854]:
+                            - link "Paperback" [ref=f4e856] [cursor=pointer]:
+                              - /url: /sspa/click?ie=UTF8&spc=MTo3NzU5Njk1MTQwODM3OTg6MTc4NjM0NzI1NjpzcF9tdGY6MzAxMjczNDU1NTQxMDAyOjowOjo&url=%2FLevel-Coating-Inspector-Exam-Prep%2Fdp%2FB0GZW34JWJ%2Fref%3Dsr_1_11_sspa%3Fdib%3DeyJ2IjoiMSJ9.sgvO2L2I5wJF3rFZfYsvakXrtkArj_fojdGdXYPLUI5xjrpOV7v2D8uN3EGiBrudXDKNyLGsvIEfayfJq3pbzZPWQ1EuR-Z4hyc9Ci94__8vi28SRuPkP5_vG3Y_Sgwbe5rX-79oGd8R_SnYnUZdGg.TWHMT4oJQK8JsxoCCrNDi2R1bpjzlNmJcHXk8v8qRyM%26dib_tag%3Dse%26keywords%3DAMPP%2BNACE%2Bcoating%2Binspector%2BCIP%2Bexam%26qid%3D1786347256%26s%3Dbooks%26sr%3D1-11-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9tdGY%26psc%3D1
+                            - generic [ref=f4e858]:
+                              - generic [ref=f4e859]: Price, product page
+                              - link "INR 2,378.50" [ref=f4e860] [cursor=pointer]:
+                                - /url: /sspa/click?ie=UTF8&spc=MTo3NzU5Njk1MTQwODM3OTg6MTc4NjM0NzI1NjpzcF9tdGY6MzAxMjczNDU1NTQxMDAyOjowOjo&url=%2FLevel-Coating-Inspector-Exam-Prep%2Fdp%2FB0GZW34JWJ%2Fref%3Dsr_1_11_sspa%3Fdib%3DeyJ2IjoiMSJ9.sgvO2L2I5wJF3rFZfYsvakXrtkArj_fojdGdXYPLUI5xjrpOV7v2D8uN3EGiBrudXDKNyLGsvIEfayfJq3pbzZPWQ1EuR-Z4hyc9Ci94__8vi28SRuPkP5_vG3Y_Sgwbe5rX-79oGd8R_SnYnUZdGg.TWHMT4oJQK8JsxoCCrNDi2R1bpjzlNmJcHXk8v8qRyM%26dib_tag%3Dse%26keywords%3DAMPP%2BNACE%2Bcoating%2Binspector%2BCIP%2Bexam%26qid%3D1786347256%26s%3Dbooks%26sr%3D1-11-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9tdGY%26psc%3D1
+                                - generic [ref=f4e861]:
+                                  - generic [ref=f4e862]: INR 2,378.50
+                                  - generic [ref=f4e863]:
+                                    - text: INR
+                                    - generic [ref=f4e864]:
+                                      - text: 2,378
+                                      - generic [ref=f4e865]: .
+                                    - text: "50"
+                          - generic [ref=f4e866]:
+                            - generic [ref=f4e867]: INR 1,031.73 delivery Aug 17 - 31
+                            - generic [ref=f4e873]: Ships to India
+                            - generic "Usually ships within 6 days" [ref=f4e875]
+                          - generic [ref=f4e889] [cursor=pointer]:
+                            - button "Add to cart" [ref=f4e890]
+                            - generic [ref=f4e891]: Add to cart
+                  - listitem [ref=f4e894]:
+                    - generic [ref=f4e902]:
+                      - link [ref=f4e908] [cursor=pointer]:
+                        - /url: /sspa/click?ie=UTF8&spc=MTo3NzU5Njk1MTQwODM3OTg6MTc4NjM0NzI1NjpzcF9tdGY6MzAxMzI0MTU0MjM2NTAyOjowOjo&url=%2FLevel-Coating-Inspector-Exam-Prep%2Fdp%2FB0H4R14Z4J%2Fref%3Dsr_1_12_sspa%3Fdib%3DeyJ2IjoiMSJ9.sgvO2L2I5wJF3rFZfYsvakXrtkArj_fojdGdXYPLUI5xjrpOV7v2D8uN3EGiBrudXDKNyLGsvIEfayfJq3pbzZPWQ1EuR-Z4hyc9Ci94__8vi28SRuPkP5_vG3Y_Sgwbe5rX-79oGd8R_SnYnUZdGg.TWHMT4oJQK8JsxoCCrNDi2R1bpjzlNmJcHXk8v8qRyM%26dib_tag%3Dse%26keywords%3DAMPP%2BNACE%2Bcoating%2Binspector%2BCIP%2Bexam%26qid%3D1786347256%26s%3Dbooks%26sr%3D1-12-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9tdGY%26psc%3D1
+                      - generic [ref=f4e913]:
+                        - generic [ref=f4e914]:
+                          - button "View Sponsored information or leave ad feedback" [ref=f4e917] [cursor=pointer]:
+                            - generic [ref=f4e918]: Sponsored
+                          - link [ref=f4e920] [cursor=pointer]:
+                            - /url: /sspa/click?ie=UTF8&spc=MTo3NzU5Njk1MTQwODM3OTg6MTc4NjM0NzI1NjpzcF9tdGY6MzAxMzI0MTU0MjM2NTAyOjowOjo&url=%2FLevel-Coating-Inspector-Exam-Prep%2Fdp%2FB0H4R14Z4J%2Fref%3Dsr_1_12_sspa%3Fdib%3DeyJ2IjoiMSJ9.sgvO2L2I5wJF3rFZfYsvakXrtkArj_fojdGdXYPLUI5xjrpOV7v2D8uN3EGiBrudXDKNyLGsvIEfayfJq3pbzZPWQ1EuR-Z4hyc9Ci94__8vi28SRuPkP5_vG3Y_Sgwbe5rX-79oGd8R_SnYnUZdGg.TWHMT4oJQK8JsxoCCrNDi2R1bpjzlNmJcHXk8v8qRyM%26dib_tag%3Dse%26keywords%3DAMPP%2BNACE%2Bcoating%2Binspector%2BCIP%2Bexam%26qid%3D1786347256%26s%3Dbooks%26sr%3D1-12-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9tdGY%26psc%3D1
+                            - 'heading "Sponsored Ad - CIP Level 2 Coating Inspector Exam Prep: 200 Practice Questions with Answer Key and Explanations" [level=2] [ref=f4e921]': "CIP Level 2 Coating Inspector Exam Prep: 200 Practice Questions with Answer Key and Explanations"
+                          - generic [ref=f4e922]: by Inspection and Welding Logbooks | Jun 10, 2026
+                        - generic [ref=f4e926]:
+                          - generic [ref=f4e927]:
+                            - link "Paperback" [ref=f4e929] [cursor=pointer]:
+                              - /url: /sspa/click?ie=UTF8&spc=MTo3NzU5Njk1MTQwODM3OTg6MTc4NjM0NzI1NjpzcF9tdGY6MzAxMzI0MTU0MjM2NTAyOjowOjo&url=%2FLevel-Coating-Inspector-Exam-Prep%2Fdp%2FB0H4R14Z4J%2Fref%3Dsr_1_12_sspa%3Fdib%3DeyJ2IjoiMSJ9.sgvO2L2I5wJF3rFZfYsvakXrtkArj_fojdGdXYPLUI5xjrpOV7v2D8uN3EGiBrudXDKNyLGsvIEfayfJq3pbzZPWQ1EuR-Z4hyc9Ci94__8vi28SRuPkP5_vG3Y_Sgwbe5rX-79oGd8R_SnYnUZdGg.TWHMT4oJQK8JsxoCCrNDi2R1bpjzlNmJcHXk8v8qRyM%26dib_tag%3Dse%26keywords%3DAMPP%2BNACE%2Bcoating%2Binspector%2BCIP%2Bexam%26qid%3D1786347256%26s%3Dbooks%26sr%3D1-12-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9tdGY%26psc%3D1
+                            - generic [ref=f4e931]:
+                              - generic [ref=f4e932]: Price, product page
+                              - link "INR 2,378.50" [ref=f4e933] [cursor=pointer]:
+                                - /url: /sspa/click?ie=UTF8&spc=MTo3NzU5Njk1MTQwODM3OTg6MTc4NjM0NzI1NjpzcF9tdGY6MzAxMzI0MTU0MjM2NTAyOjowOjo&url=%2FLevel-Coating-Inspector-Exam-Prep%2Fdp%2FB0H4R14Z4J%2Fref%3Dsr_1_12_sspa%3Fdib%3DeyJ2IjoiMSJ9.sgvO2L2I5wJF3rFZfYsvakXrtkArj_fojdGdXYPLUI5xjrpOV7v2D8uN3EGiBrudXDKNyLGsvIEfayfJq3pbzZPWQ1EuR-Z4hyc9Ci94__8vi28SRuPkP5_vG3Y_Sgwbe5rX-79oGd8R_SnYnUZdGg.TWHMT4oJQK8JsxoCCrNDi2R1bpjzlNmJcHXk8v8qRyM%26dib_tag%3Dse%26keywords%3DAMPP%2BNACE%2Bcoating%2Binspector%2BCIP%2Bexam%26qid%3D1786347256%26s%3Dbooks%26sr%3D1-12-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9tdGY%26psc%3D1
+                                - generic [ref=f4e934]:
+                                  - generic [ref=f4e935]: INR 2,378.50
+                                  - generic [ref=f4e936]:
+                                    - text: INR
+                                    - generic [ref=f4e937]:
+                                      - text: 2,378
+                                      - generic [ref=f4e938]: .
+                                    - text: "50"
+                          - generic [ref=f4e939]:
+                            - generic [ref=f4e940]: INR 1,086.93 delivery Aug 17 - 31
+                            - generic [ref=f4e946]: Ships to India
+                            - generic "Usually ships within 6 days" [ref=f4e948]
+                          - generic [ref=f4e962] [cursor=pointer]:
+                            - button "Add to cart" [ref=f4e963]
+                            - generic [ref=f4e964]: Add to cart
+                  - listitem [ref=f4e967]:
+                    - generic [ref=f4e975]:
+                      - generic [ref=f4e977]:
+                        - group "Best Sellerin Critical Care" [ref=f4e983]:
+                          - generic "Best Seller" [ref=f4e985]
+                        - link [ref=f4e989] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MTo3NzU5Njk1MTQwODM3OTg6MTc4NjM0NzI1NjpzcF9idGY6MzAxMDI2NTM1NTg1OTAyOjowOjo&url=%2FAdult-CCRN-Exam-Premium-Comprehensive%2Fdp%2F1506284809%2Fref%3Dsr_1_13_sspa%3Fdib%3DeyJ2IjoiMSJ9.sgvO2L2I5wJF3rFZfYsvakXrtkArj_fojdGdXYPLUI5xjrpOV7v2D8uN3EGiBrudXDKNyLGsvIEfayfJq3pbzZPWQ1EuR-Z4hyc9Ci94__8vi28SRuPkP5_vG3Y_Sgwbe5rX-79oGd8R_SnYnUZdGg.TWHMT4oJQK8JsxoCCrNDi2R1bpjzlNmJcHXk8v8qRyM%26dib_tag%3Dse%26keywords%3DAMPP%2BNACE%2Bcoating%2Binspector%2BCIP%2Bexam%26qid%3D1786347256%26s%3Dbooks%26sr%3D1-13-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9idGY%26psc%3D1
+                      - generic [ref=f4e994]:
+                        - generic [ref=f4e995]:
+                          - button "View Sponsored information or leave ad feedback" [ref=f4e998] [cursor=pointer]:
+                            - generic [ref=f4e999]: Sponsored
+                          - link [ref=f4e1001] [cursor=pointer]:
+                            - /url: /sspa/click?ie=UTF8&spc=MTo3NzU5Njk1MTQwODM3OTg6MTc4NjM0NzI1NjpzcF9idGY6MzAxMDI2NTM1NTg1OTAyOjowOjo&url=%2FAdult-CCRN-Exam-Premium-Comprehensive%2Fdp%2F1506284809%2Fref%3Dsr_1_13_sspa%3Fdib%3DeyJ2IjoiMSJ9.sgvO2L2I5wJF3rFZfYsvakXrtkArj_fojdGdXYPLUI5xjrpOV7v2D8uN3EGiBrudXDKNyLGsvIEfayfJq3pbzZPWQ1EuR-Z4hyc9Ci94__8vi28SRuPkP5_vG3Y_Sgwbe5rX-79oGd8R_SnYnUZdGg.TWHMT4oJQK8JsxoCCrNDi2R1bpjzlNmJcHXk8v8qRyM%26dib_tag%3Dse%26keywords%3DAMPP%2BNACE%2Bcoating%2Binspector%2BCIP%2Bexam%26qid%3D1786347256%26s%3Dbooks%26sr%3D1-13-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9idGY%26psc%3D1
+                            - 'heading "Sponsored Ad - Adult CCRN Exam Premium: Study Guide for the Latest Exam Blueprint, Includes 3 Practice Tests, Comprehensive Review, and Online Study Prep (Barron''s Test Prep)" [level=2] [ref=f4e1002]': "Adult CCRN Exam Premium: Study Guide for the Latest Exam Blueprint, Includes 3 Practice Tests, Comprehensive Review, and Online Study Prep (Barron's Test Prep)"
+                          - generic [ref=f4e1004]:
+                            - text: by
+                            - link "Pat Juarez RN MS" [ref=f4e1005] [cursor=pointer]:
+                              - /url: /Pat-Juarez-RN-MS/e/B0H4HXKP3L?ref=sr_ntt_srch_lnk_13&qid=1786347256&sr=1-13
+                            - text: "| Sep 6, 2022"
+                        - generic [ref=f4e1007]:
+                          - text: "4.8"
+                          - button "4.8 out of 5 stars, rating details" [ref=f4e1009] [cursor=pointer]:
+                            - generic [ref=f4e1010]: 4.8 out of 5 stars
+                          - link "864 ratings" [ref=f4e1015] [cursor=pointer]:
+                            - /url: /sspa/click?ie=UTF8&spc=MTo3NzU5Njk1MTQwODM3OTg6MTc4NjM0NzI1NjpzcF9idGY6MzAxMDI2NTM1NTg1OTAyOjowOjo&url=%2FAdult-CCRN-Exam-Premium-Comprehensive%2Fdp%2F1506284809%2Fref%3Dsr_1_13_sspa%3Fdib%3DeyJ2IjoiMSJ9.sgvO2L2I5wJF3rFZfYsvakXrtkArj_fojdGdXYPLUI5xjrpOV7v2D8uN3EGiBrudXDKNyLGsvIEfayfJq3pbzZPWQ1EuR-Z4hyc9Ci94__8vi28SRuPkP5_vG3Y_Sgwbe5rX-79oGd8R_SnYnUZdGg.TWHMT4oJQK8JsxoCCrNDi2R1bpjzlNmJcHXk8v8qRyM%26dib_tag%3Dse%26keywords%3DAMPP%2BNACE%2Bcoating%2Binspector%2BCIP%2Bexam%26qid%3D1786347256%26s%3Dbooks%26sr%3D1-13-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9idGY%26psc%3D1#customerReviews
+                            - text: (864)
+                        - generic [ref=f4e1016]:
+                          - generic [ref=f4e1018]:
+                            - generic [ref=f4e1019]:
+                              - link "Paperback" [ref=f4e1021] [cursor=pointer]:
+                                - /url: /sspa/click?ie=UTF8&spc=MTo3NzU5Njk1MTQwODM3OTg6MTc4NjM0NzI1NjpzcF9idGY6MzAxMDI2NTM1NTg1OTAyOjowOjo&url=%2FAdult-CCRN-Exam-Premium-Comprehensive%2Fdp%2F1506284809%2Fref%3Dsr_1_13_sspa%3Fdib%3DeyJ2IjoiMSJ9.sgvO2L2I5wJF3rFZfYsvakXrtkArj_fojdGdXYPLUI5xjrpOV7v2D8uN3EGiBrudXDKNyLGsvIEfayfJq3pbzZPWQ1EuR-Z4hyc9Ci94__8vi28SRuPkP5_vG3Y_Sgwbe5rX-79oGd8R_SnYnUZdGg.TWHMT4oJQK8JsxoCCrNDi2R1bpjzlNmJcHXk8v8qRyM%26dib_tag%3Dse%26keywords%3DAMPP%2BNACE%2Bcoating%2Binspector%2BCIP%2Bexam%26qid%3D1786347256%26s%3Dbooks%26sr%3D1-13-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9idGY%26psc%3D1
+                              - generic [ref=f4e1023]:
+                                - generic [ref=f4e1024]: Price, product page
+                                - 'link "INR 3,878.50 List: INR 4,757.95 List: INR 4,757.95" [ref=f4e1025] [cursor=pointer]':
+                                  - /url: /sspa/click?ie=UTF8&spc=MTo3NzU5Njk1MTQwODM3OTg6MTc4NjM0NzI1NjpzcF9idGY6MzAxMDI2NTM1NTg1OTAyOjowOjo&url=%2FAdult-CCRN-Exam-Premium-Comprehensive%2Fdp%2F1506284809%2Fref%3Dsr_1_13_sspa%3Fdib%3DeyJ2IjoiMSJ9.sgvO2L2I5wJF3rFZfYsvakXrtkArj_fojdGdXYPLUI5xjrpOV7v2D8uN3EGiBrudXDKNyLGsvIEfayfJq3pbzZPWQ1EuR-Z4hyc9Ci94__8vi28SRuPkP5_vG3Y_Sgwbe5rX-79oGd8R_SnYnUZdGg.TWHMT4oJQK8JsxoCCrNDi2R1bpjzlNmJcHXk8v8qRyM%26dib_tag%3Dse%26keywords%3DAMPP%2BNACE%2Bcoating%2Binspector%2BCIP%2Bexam%26qid%3D1786347256%26s%3Dbooks%26sr%3D1-13-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9idGY%26psc%3D1
+                                  - generic [ref=f4e1026]:
+                                    - generic [ref=f4e1027]: INR 3,878.50
+                                    - generic [ref=f4e1028]:
+                                      - text: INR
+                                      - generic [ref=f4e1029]:
+                                        - text: 3,878
+                                        - generic [ref=f4e1030]: .
+                                      - text: "50"
+                                  - generic [ref=f4e1031]: "List: INR 4,757.95"
+                                  - generic [ref=f4e1032]:
+                                    - text: "List:"
+                                    - generic [ref=f4e1033]:
+                                      - generic [ref=f4e1034]: INR 4,757.95
+                                      - text: INR4,757.95
+                            - generic [ref=f4e1035]:
+                              - generic [ref=f4e1036]: INR 1,156.41 delivery Tue, Aug 18
+                              - generic [ref=f4e1042]: Ships to India
+                            - generic [ref=f4e1056] [cursor=pointer]:
+                              - button "Add to cart" [ref=f4e1057]
+                              - generic [ref=f4e1058]: Add to cart
+                          - generic [ref=f4e1059]: "Ages: 5 years and up"
+                  - listitem [ref=f4e1063]:
+                    - generic [ref=f4e1071]:
+                      - link [ref=f4e1077] [cursor=pointer]:
+                        - /url: /sspa/click?ie=UTF8&spc=MTo3NzU5Njk1MTQwODM3OTg6MTc4NjM0NzI1NjpzcF9idGY6MzAwNDk2NjUwODgyNjAyOjowOjo&url=%2FHome-Inspector-License-Exam-Prep%2Fdp%2F1965482104%2Fref%3Dsr_1_14_sspa%3Fdib%3DeyJ2IjoiMSJ9.sgvO2L2I5wJF3rFZfYsvakXrtkArj_fojdGdXYPLUI5xjrpOV7v2D8uN3EGiBrudXDKNyLGsvIEfayfJq3pbzZPWQ1EuR-Z4hyc9Ci94__8vi28SRuPkP5_vG3Y_Sgwbe5rX-79oGd8R_SnYnUZdGg.TWHMT4oJQK8JsxoCCrNDi2R1bpjzlNmJcHXk8v8qRyM%26dib_tag%3Dse%26keywords%3DAMPP%2BNACE%2Bcoating%2Binspector%2BCIP%2Bexam%26qid%3D1786347256%26s%3Dbooks%26sr%3D1-14-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9idGY%26psc%3D1
+                      - generic [ref=f4e1082]:
+                        - generic [ref=f4e1083]:
+                          - button "View Sponsored information or leave ad feedback" [ref=f4e1086] [cursor=pointer]:
+                            - generic [ref=f4e1087]: Sponsored
+                          - link [ref=f4e1089] [cursor=pointer]:
+                            - /url: /sspa/click?ie=UTF8&spc=MTo3NzU5Njk1MTQwODM3OTg6MTc4NjM0NzI1NjpzcF9idGY6MzAwNDk2NjUwODgyNjAyOjowOjo&url=%2FHome-Inspector-License-Exam-Prep%2Fdp%2F1965482104%2Fref%3Dsr_1_14_sspa%3Fdib%3DeyJ2IjoiMSJ9.sgvO2L2I5wJF3rFZfYsvakXrtkArj_fojdGdXYPLUI5xjrpOV7v2D8uN3EGiBrudXDKNyLGsvIEfayfJq3pbzZPWQ1EuR-Z4hyc9Ci94__8vi28SRuPkP5_vG3Y_Sgwbe5rX-79oGd8R_SnYnUZdGg.TWHMT4oJQK8JsxoCCrNDi2R1bpjzlNmJcHXk8v8qRyM%26dib_tag%3Dse%26keywords%3DAMPP%2BNACE%2Bcoating%2Binspector%2BCIP%2Bexam%26qid%3D1786347256%26s%3Dbooks%26sr%3D1-14-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9idGY%26psc%3D1
+                            - 'heading "Sponsored Ad - Home Inspector License Exam Prep: All-in-One Review and Testing to Pass the Home Inspector License Examination® (NHIE®)" [level=2] [ref=f4e1090]': "Home Inspector License Exam Prep: All-in-One Review and Testing to Pass the Home Inspector License Examination® (NHIE®)"
+                          - generic [ref=f4e1092]:
+                            - text: by Bruce Barker,
+                            - link "Stephen Mettling" [ref=f4e1093] [cursor=pointer]:
+                              - /url: /Stephen-Mettling/e/B001K8YCSW?ref=sr_ntt_srch_lnk_14&qid=1786347256&sr=1-14
+                            - text: ", et al. | Oct 22, 2024"
+                        - generic [ref=f4e1095]:
+                          - text: "3.7"
+                          - button "3.7 out of 5 stars, rating details" [ref=f4e1097] [cursor=pointer]:
+                            - generic [ref=f4e1098]: 3.7 out of 5 stars
+                          - link "10 ratings" [ref=f4e1103] [cursor=pointer]:
+                            - /url: /sspa/click?ie=UTF8&spc=MTo3NzU5Njk1MTQwODM3OTg6MTc4NjM0NzI1NjpzcF9idGY6MzAwNDk2NjUwODgyNjAyOjowOjo&url=%2FHome-Inspector-License-Exam-Prep%2Fdp%2F1965482104%2Fref%3Dsr_1_14_sspa%3Fdib%3DeyJ2IjoiMSJ9.sgvO2L2I5wJF3rFZfYsvakXrtkArj_fojdGdXYPLUI5xjrpOV7v2D8uN3EGiBrudXDKNyLGsvIEfayfJq3pbzZPWQ1EuR-Z4hyc9Ci94__8vi28SRuPkP5_vG3Y_Sgwbe5rX-79oGd8R_SnYnUZdGg.TWHMT4oJQK8JsxoCCrNDi2R1bpjzlNmJcHXk8v8qRyM%26dib_tag%3Dse%26keywords%3DAMPP%2BNACE%2Bcoating%2Binspector%2BCIP%2Bexam%26qid%3D1786347256%26s%3Dbooks%26sr%3D1-14-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9idGY%26psc%3D1#customerReviews
+                            - text: (10)
+                        - generic [ref=f4e1106]:
+                          - generic [ref=f4e1107]:
+                            - link "Paperback" [ref=f4e1109] [cursor=pointer]:
+                              - /url: /sspa/click?ie=UTF8&spc=MTo3NzU5Njk1MTQwODM3OTg6MTc4NjM0NzI1NjpzcF9idGY6MzAwNDk2NjUwODgyNjAyOjowOjo&url=%2FHome-Inspector-License-Exam-Prep%2Fdp%2F1965482104%2Fref%3Dsr_1_14_sspa%3Fdib%3DeyJ2IjoiMSJ9.sgvO2L2I5wJF3rFZfYsvakXrtkArj_fojdGdXYPLUI5xjrpOV7v2D8uN3EGiBrudXDKNyLGsvIEfayfJq3pbzZPWQ1EuR-Z4hyc9Ci94__8vi28SRuPkP5_vG3Y_Sgwbe5rX-79oGd8R_SnYnUZdGg.TWHMT4oJQK8JsxoCCrNDi2R1bpjzlNmJcHXk8v8qRyM%26dib_tag%3Dse%26keywords%3DAMPP%2BNACE%2Bcoating%2Binspector%2BCIP%2Bexam%26qid%3D1786347256%26s%3Dbooks%26sr%3D1-14-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9idGY%26psc%3D1
+                            - generic [ref=f4e1111]:
+                              - generic [ref=f4e1112]: Price, product page
+                              - link "INR 3,802.36" [ref=f4e1113] [cursor=pointer]:
+                                - /url: /sspa/click?ie=UTF8&spc=MTo3NzU5Njk1MTQwODM3OTg6MTc4NjM0NzI1NjpzcF9idGY6MzAwNDk2NjUwODgyNjAyOjowOjo&url=%2FHome-Inspector-License-Exam-Prep%2Fdp%2F1965482104%2Fref%3Dsr_1_14_sspa%3Fdib%3DeyJ2IjoiMSJ9.sgvO2L2I5wJF3rFZfYsvakXrtkArj_fojdGdXYPLUI5xjrpOV7v2D8uN3EGiBrudXDKNyLGsvIEfayfJq3pbzZPWQ1EuR-Z4hyc9Ci94__8vi28SRuPkP5_vG3Y_Sgwbe5rX-79oGd8R_SnYnUZdGg.TWHMT4oJQK8JsxoCCrNDi2R1bpjzlNmJcHXk8v8qRyM%26dib_tag%3Dse%26keywords%3DAMPP%2BNACE%2Bcoating%2Binspector%2BCIP%2Bexam%26qid%3D1786347256%26s%3Dbooks%26sr%3D1-14-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9idGY%26psc%3D1
+                                - generic [ref=f4e1114]:
+                                  - generic [ref=f4e1115]: INR 3,802.36
+                                  - generic [ref=f4e1116]:
+                                    - text: INR
+                                    - generic [ref=f4e1117]:
+                                      - text: 3,802
+                                      - generic [ref=f4e1118]: .
+                                    - text: "36"
+                          - generic [ref=f4e1119]:
+                            - generic [ref=f4e1120]: INR 1,145.94 delivery Aug 17 - 21
+                            - generic [ref=f4e1126]: Ships to India
+                          - generic [ref=f4e1140] [cursor=pointer]:
+                            - button "Add to cart" [ref=f4e1141]
+                            - generic [ref=f4e1142]: Add to cart
+                  - listitem [ref=f4e1145]:
+                    - generic [ref=f4e1153]:
+                      - link [ref=f4e1159] [cursor=pointer]:
+                        - /url: /sspa/click?ie=UTF8&spc=MTo3NzU5Njk1MTQwODM3OTg6MTc4NjM0NzI1NjpzcF9idGY6MzAwODY1MDc4NTMyNjAyOjowOjo&url=%2FSpecial-Education-PreK-8-Secrets-Study%2Fdp%2F1630945048%2Fref%3Dsr_1_15_sspa%3Fdib%3DeyJ2IjoiMSJ9.sgvO2L2I5wJF3rFZfYsvakXrtkArj_fojdGdXYPLUI5xjrpOV7v2D8uN3EGiBrudXDKNyLGsvIEfayfJq3pbzZPWQ1EuR-Z4hyc9Ci94__8vi28SRuPkP5_vG3Y_Sgwbe5rX-79oGd8R_SnYnUZdGg.TWHMT4oJQK8JsxoCCrNDi2R1bpjzlNmJcHXk8v8qRyM%26dib_tag%3Dse%26keywords%3DAMPP%2BNACE%2Bcoating%2Binspector%2BCIP%2Bexam%26qid%3D1786347256%26s%3Dbooks%26sr%3D1-15-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9idGY%26psc%3D1
+                      - generic [ref=f4e1164]:
+                        - generic [ref=f4e1165]:
+                          - button "View Sponsored information or leave ad feedback" [ref=f4e1168] [cursor=pointer]:
+                            - generic [ref=f4e1169]: Sponsored
+                          - link [ref=f4e1171] [cursor=pointer]:
+                            - /url: /sspa/click?ie=UTF8&spc=MTo3NzU5Njk1MTQwODM3OTg6MTc4NjM0NzI1NjpzcF9idGY6MzAwODY1MDc4NTMyNjAyOjowOjo&url=%2FSpecial-Education-PreK-8-Secrets-Study%2Fdp%2F1630945048%2Fref%3Dsr_1_15_sspa%3Fdib%3DeyJ2IjoiMSJ9.sgvO2L2I5wJF3rFZfYsvakXrtkArj_fojdGdXYPLUI5xjrpOV7v2D8uN3EGiBrudXDKNyLGsvIEfayfJq3pbzZPWQ1EuR-Z4hyc9Ci94__8vi28SRuPkP5_vG3Y_Sgwbe5rX-79oGd8R_SnYnUZdGg.TWHMT4oJQK8JsxoCCrNDi2R1bpjzlNmJcHXk8v8qRyM%26dib_tag%3Dse%26keywords%3DAMPP%2BNACE%2Bcoating%2Binspector%2BCIP%2Bexam%26qid%3D1786347256%26s%3Dbooks%26sr%3D1-15-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9idGY%26psc%3D1
+                            - 'heading "Sponsored Ad - PECT Special Education PreK-8 Secrets Study Guide: PECT Test Review for the Pennsylvania Educator Certification Tests" [level=2] [ref=f4e1172]': "PECT Special Education PreK-8 Secrets Study Guide: PECT Test Review for the Pennsylvania Educator Certification Tests"
+                          - generic [ref=f4e1173]: by PECT Exam Secrets Test Prep Team | Jul 14, 2014
+                        - generic [ref=f4e1176]:
+                          - text: "4.0"
+                          - button "4.0 out of 5 stars, rating details" [ref=f4e1178] [cursor=pointer]:
+                            - generic [ref=f4e1179]: 4.0 out of 5 stars
+                          - link "39 ratings" [ref=f4e1184] [cursor=pointer]:
+                            - /url: /sspa/click?ie=UTF8&spc=MTo3NzU5Njk1MTQwODM3OTg6MTc4NjM0NzI1NjpzcF9idGY6MzAwODY1MDc4NTMyNjAyOjowOjo&url=%2FSpecial-Education-PreK-8-Secrets-Study%2Fdp%2F1630945048%2Fref%3Dsr_1_15_sspa%3Fdib%3DeyJ2IjoiMSJ9.sgvO2L2I5wJF3rFZfYsvakXrtkArj_fojdGdXYPLUI5xjrpOV7v2D8uN3EGiBrudXDKNyLGsvIEfayfJq3pbzZPWQ1EuR-Z4hyc9Ci94__8vi28SRuPkP5_vG3Y_Sgwbe5rX-79oGd8R_SnYnUZdGg.TWHMT4oJQK8JsxoCCrNDi2R1bpjzlNmJcHXk8v8qRyM%26dib_tag%3Dse%26keywords%3DAMPP%2BNACE%2Bcoating%2Binspector%2BCIP%2Bexam%26qid%3D1786347256%26s%3Dbooks%26sr%3D1-15-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9idGY%26psc%3D1#customerReviews
+                            - text: (39)
+                        - generic [ref=f4e1187]:
+                          - generic [ref=f4e1188]:
+                            - link "Paperback" [ref=f4e1190] [cursor=pointer]:
+                              - /url: /sspa/click?ie=UTF8&spc=MTo3NzU5Njk1MTQwODM3OTg6MTc4NjM0NzI1NjpzcF9idGY6MzAwODY1MDc4NTMyNjAyOjowOjo&url=%2FSpecial-Education-PreK-8-Secrets-Study%2Fdp%2F1630945048%2Fref%3Dsr_1_15_sspa%3Fdib%3DeyJ2IjoiMSJ9.sgvO2L2I5wJF3rFZfYsvakXrtkArj_fojdGdXYPLUI5xjrpOV7v2D8uN3EGiBrudXDKNyLGsvIEfayfJq3pbzZPWQ1EuR-Z4hyc9Ci94__8vi28SRuPkP5_vG3Y_Sgwbe5rX-79oGd8R_SnYnUZdGg.TWHMT4oJQK8JsxoCCrNDi2R1bpjzlNmJcHXk8v8qRyM%26dib_tag%3Dse%26keywords%3DAMPP%2BNACE%2Bcoating%2Binspector%2BCIP%2Bexam%26qid%3D1786347256%26s%3Dbooks%26sr%3D1-15-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9idGY%26psc%3D1
+                            - generic [ref=f4e1192]:
+                              - generic [ref=f4e1193]: Price, product page
+                              - 'link "INR 4,373.43 List: INR 5,995.26 List: INR 5,995.26" [ref=f4e1194] [cursor=pointer]':
+                                - /url: /sspa/click?ie=UTF8&spc=MTo3NzU5Njk1MTQwODM3OTg6MTc4NjM0NzI1NjpzcF9idGY6MzAwODY1MDc4NTMyNjAyOjowOjo&url=%2FSpecial-Education-PreK-8-Secrets-Study%2Fdp%2F1630945048%2Fref%3Dsr_1_15_sspa%3Fdib%3DeyJ2IjoiMSJ9.sgvO2L2I5wJF3rFZfYsvakXrtkArj_fojdGdXYPLUI5xjrpOV7v2D8uN3EGiBrudXDKNyLGsvIEfayfJq3pbzZPWQ1EuR-Z4hyc9Ci94__8vi28SRuPkP5_vG3Y_Sgwbe5rX-79oGd8R_SnYnUZdGg.TWHMT4oJQK8JsxoCCrNDi2R1bpjzlNmJcHXk8v8qRyM%26dib_tag%3Dse%26keywords%3DAMPP%2BNACE%2Bcoating%2Binspector%2BCIP%2Bexam%26qid%3D1786347256%26s%3Dbooks%26sr%3D1-15-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9idGY%26psc%3D1
+                                - generic [ref=f4e1195]:
+                                  - generic [ref=f4e1196]: INR 4,373.43
+                                  - generic [ref=f4e1197]:
+                                    - text: INR
+                                    - generic [ref=f4e1198]:
+                                      - text: 4,373
+                                      - generic [ref=f4e1199]: .
+                                    - text: "43"
+                                - generic [ref=f4e1200]: "List: INR 5,995.26"
+                                - generic [ref=f4e1201]:
+                                  - text: "List:"
+                                  - generic [ref=f4e1202]:
+                                    - generic [ref=f4e1203]: INR 5,995.26
+                                    - text: INR5,995.26
+                          - generic [ref=f4e1204]:
+                            - generic [ref=f4e1205]: INR 1,040.30 delivery Aug 19 - 24
+                            - generic [ref=f4e1211]: Ships to India
+                            - generic "Only 3 left in stock (more on the way)." [ref=f4e1213]
+                          - generic [ref=f4e1227] [cursor=pointer]:
+                            - button "Add to cart" [ref=f4e1228]
+                            - generic [ref=f4e1229]: Add to cart
+            - generic [ref=f4e1234]:
+              - generic [ref=f4e1237]:
+                - text: Showing results from All Departments
+                - link "See all 1 results" [ref=f4e1238] [cursor=pointer]:
+                  - /url: /s?k=AMPP+NACE+coating+inspector+CIP+exam&ref=sr_gnr_aps
+              - listitem [ref=f4e1239]:
+                - generic [ref=f4e1245]:
+                  - link [ref=f4e1251] [cursor=pointer]:
+                    - /url: /CIP-Level-Full-Length-Exam-Style-Questions-ebook/dp/B0H98HNV95/ref=sr_1_16?dib=eyJ2IjoiMSJ9.Qm_Ozx4KN-La6NNO9mqG7A.cobrjD8ybzebKngtN0iudzYbggcvTbJ_hMQQBMuFNcU&dib_tag=se&keywords=AMPP+NACE+coating+inspector+CIP+exam&qid=1786347256&s=books&sr=1-16-catcorr
+                  - generic [ref=f4e1256]:
+                    - generic [ref=f4e1257]:
+                      - link [ref=f4e1258] [cursor=pointer]:
+                        - /url: /CIP-Level-Full-Length-Exam-Style-Questions-ebook/dp/B0H98HNV95/ref=sr_1_16?dib=eyJ2IjoiMSJ9.Qm_Ozx4KN-La6NNO9mqG7A.cobrjD8ybzebKngtN0iudzYbggcvTbJ_hMQQBMuFNcU&dib_tag=se&keywords=AMPP+NACE+coating+inspector+CIP+exam&qid=1786347256&s=books&sr=1-16-catcorr
+                        - 'heading "CIP Level 2: 2 Full-Length Trial Tests with 200 Exam-Style Questions" [level=2] [ref=f4e1259]'
+                      - generic [ref=f4e1260]: by CUCA BOOKS | Jul 17, 2026
+                    - generic [ref=f4e1264]:
+                      - generic [ref=f4e1265]:
+                        - link "Kindle Edition" [ref=f4e1267] [cursor=pointer]:
+                          - /url: /CIP-Level-Full-Length-Exam-Style-Questions-ebook/dp/B0H98HNV95/ref=sr_1_16?dib=eyJ2IjoiMSJ9.Qm_Ozx4KN-La6NNO9mqG7A.cobrjD8ybzebKngtN0iudzYbggcvTbJ_hMQQBMuFNcU&dib_tag=se&keywords=AMPP+NACE+coating+inspector+CIP+exam&qid=1786347256&s=books&sr=1-16-catcorr
+                        - generic [ref=f4e1269]:
+                          - generic [ref=f4e1270]: Price, product page
+                          - link "INR 379.76" [ref=f4e1271] [cursor=pointer]:
+                            - /url: /CIP-Level-Full-Length-Exam-Style-Questions-ebook/dp/B0H98HNV95/ref=sr_1_16?dib=eyJ2IjoiMSJ9.Qm_Ozx4KN-La6NNO9mqG7A.cobrjD8ybzebKngtN0iudzYbggcvTbJ_hMQQBMuFNcU&dib_tag=se&keywords=AMPP+NACE+coating+inspector+CIP+exam&qid=1786347256&s=books&sr=1-16-catcorr
+                            - generic [ref=f4e1272]:
+                              - generic [ref=f4e1273]: INR 379.76
+                              - generic [ref=f4e1274]:
+                                - text: INR
+                                - generic [ref=f4e1275]:
+                                  - text: "379"
+                                  - generic [ref=f4e1276]: .
+                                - text: "76"
+                      - generic [ref=f4e1277]: Available instantly
+            - generic [ref=f4e1288]:
+              - separator [ref=f4e1289]
+              - generic [ref=f4e1290]:
+                - heading "Books related to your search" [ref=f4e1291]
+                - button "Leave feedback on Sponsored ad" [ref=f4e1296] [cursor=pointer]: Sponsored
+                - generic [ref=f4e1300]:
+                  - generic [ref=f4e1302]:
+                    - generic:
+                      - generic:
+                        - link:
+                          - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JBIsx1sNvwiEiK82ON5zPwIAAAGf6pf7kwEAAAH2AQBvbm9fdHhuX2JpZDUgICBvbm9fdHhuX2ltcDIgICBoCttG/clv1c_ek-wBHH2LbTWneN7cIfMukGuCw4b_tR0YYbb6vKql75wM3lcxKgfTj8b1j_KMtBBuY2IiAQcH09uTX72ipDqZLYD-mTJHMOy9OaCcs4ivLz2zU32eYaBbGz-_I2kbwiB-Ez-fkkqPXb8hCrYe8HG-dHD5B2dW_SoFs3k7SfKTYslPJv5NdXBlCbt3tYYQ3F2MidJZkNYJf-8hWT7_I8h-liTFVc7OD8E8Z30ynANH1OuxZPIxqabpEHvUfke2Q-znYHIcySEO1evgmiaGXKYwIhEna2z7W4YRFxcZGmQnnW8x98iLCF6CjeJZKpUO0V9G58F76uFhWXJD9GLYzR742zOveZntDe9a9C2plMEIXn-qXAsJsPtMvQ5ZCJGkelx0uuE8RauFMRAcY6ksnGg1vxe20tOlGxjr6Jl_fkZz7KfpdSm9cZ9A6FQMNQHCYYlp-yFaHQgDxwMUhEaE0YMxbpyxu9nMiiyyWh2-AyyoBDo0xQ5WQI5JAgkIP0tG_BQ7gqRYf-VXCq1KyfH8Oj4DAZZWs6Wm71wNjFc9q3Rnb5XqukqTSvuwnnZULaUG00LxTdGhUFCvwOFO7Xgu_q6FeLx2Gzr27cjlO3sydTxSbsrm5zVHr9nmjrbJAsBQs3PQSjdbAJBsE-vBdri0qND6EAw2MrKKpo2l9Iid0JezTmS9zzoXQ-7zPXVhjLkswIP5C95oMnFpsKF7BbAFpLzLN1JQpywa5w7fWGabmk2dN7GCLQrdKwQ7NPxsO2CMWE_Yxfu1KEcZsXB7PenbOeGCZdJXR3VxzG0tMUArud8-J4P0vt0MpNGOhhZoiXwd867oo6oBYQHgqYzRD9rUnpH5R20I7zRkgR9uEMwqk2Oikk3fdUa6bRrQM6L47WucUphmdB-f55_QZwKgf65ssDtcjSDJAhh6Uq91dnkovDOl8q6Ytxi7CII7gDt_q7CPMiXvmoGa2c9byKzHuhY4D7OpHUa9m9aq5_X-V2RqosBveHoVyU55FzKjNy6MNaICn8x9cnsLj8Ndud-e3lEqYeqzdsf8sj4RjNfV5vSa6y--QAhZzfqDdGqfvWHT3o0kL1e4rKTVLP9A_mgKEzRYU35Gv8_7bhY0Tle6c_wgM_POacbXSKqYsg1EGUv_X1LEto7Lr62kKACMzjPud92CMdjrytB4Ptu4DONSkqCAhKoYvwP1builP_e8X9-7jQp8O_zCxRs6Ao7-GGSyjHDu_a_UlTbMge3WbyNqJrEtjUSIu56Ku7iFgP7J0K5EJUb3woAlIIG6IW9r0ecDeTxRZ5fGdQSsDZ8mxk864EN2BQDnL4z-BjrQhWyiGZ11kxwjCGy5LRhz5tmcU2c0U7DcrLMuWVG-0cAykzgAKZzU2YCxo8lpqbfEKB9DIvARICl8VjGzAJ7LhUb2THNidQbppXKbLifIObWBNt4jKfeBkiH-YYkCQHrKzGP2n3Ub-IlS9V6N4mJLltX720L3I0ickfdBgyVZ8mXgHA51uq9O9aT9nrlSjMA80KQnOr_hVNmopA_oWJmNvvSLPN9JQ5H--mm0PwncVv8PbLCyTp3oZjvKFVkgk-tNTTBRlEvXiGZWy-sYqVa2krxz0G2s88krkIUW_OMOtGXy5FBa3aikNVM1ynIwMSgYsWdBGp-NcjtTihr4WzmTixC58TFmFPdyvX92TGQwJtFAdlDpIR5d5AZTSCTRtvKUMxbdTe_IQc/https://www.amazon.com/stores/page/DBB54FE0-73DB-4B9D-B7C2-1DC27C4120FC/?_encoding=UTF8&store_ref=SB_A02157632GVVQKACL2HFV-A04577486GS9GPA8BC83&pd_rd_plhdr=t&aaxitk=65df8ce59d03a64fddc706e1640c1f88&hsa_cr_id=0&lp_asins=1516724003&lp_query=AMPP%20NACE%20coating%20inspector%20CIP%20exam&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb0_bkgd&pd_rd_w=Twgpt&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=K4Z51J4GQZA4TYR32HVV&pd_rd_wg=StruP&pd_rd_r=c46485dc-6fb2-4772-a211-92731056c337
+                        - link [ref=f4e1303] [cursor=pointer]:
+                          - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JBIsx1sNvwiEiK82ON5zPwIAAAGf6pf7kwEAAAH2AQBvbm9fdHhuX2JpZDUgICBvbm9fdHhuX2ltcDIgICBoCttG/clv1c_ek-wBHH2LbTWneN7cIfMukGuCw4b_tR0YYbb6vKql75wM3lcxKgfTj8b1j_KMtBBuY2IiAQcH09uTX72ipDqZLYD-mTJHMOy9OaCcs4ivLz2zU32eYaBbGz-_I2kbwiB-Ez-fkkqPXb8hCrYe8HG-dHD5B2dW_SoFs3k7SfKTYslPJv5NdXBlCbt3tYYQ3F2MidJZkNYJf-8hWT7_I8h-liTFVc7OD8E8Z30ynANH1OuxZPIxqabpEHvUfke2Q-znYHIcySEO1evgmiaGXKYwIhEna2z7W4YRFxcZGmQnnW8x98iLCF6CjeJZKpUO0V9G58F76uFhWXJD9GLYzR742zOveZntDe9a9C2plMEIXn-qXAsJsPtMvQ5ZCJGkelx0uuE8RauFMRAcY6ksnGg1vxe20tOlGxjr6Jl_fkZz7KfpdSm9cZ9A6FQMNQHCYYlp-yFaHQgDxwMUhEaE0YMxbpyxu9nMiiyyWh2-AyyoBDo0xQ5WQI5JAgkIP0tG_BQ7gqRYf-VXCq1KyfH8Oj4DAZZWs6Wm71wNjFc9q3Rnb5XqukqTSvuwnnZULaUG00LxTdGhUFCvwOFO7Xgu_q6FeLx2Gzr27cjlO3sydTxSbsrm5zVHr9nmjrbJAsBQs3PQSjdbAJBsE-vBdri0qND6EAw2MrKKpo2l9Iid0JezTmS9zzoXQ-7zPXVhjLkswIP5C95oMnFpsKF7BbAFpLzLN1JQpywa5w7fWGabmk2dN7GCLQrdKwQ7NPxsO2CMWE_Yxfu1KEcZsXB7PenbOeGCZdJXR3VxzG0tMUArud8-J4P0vt0MpNGOhhZoiXwd867oo6oBYQHgqYzRD9rUnpH5R20I7zRkgR9uEMwqk2Oikk3fdUa6bRrQM6L47WucUphmdB-f55_QZwKgf65ssDtcjSDJAhh6Uq91dnkovDOl8q6Ytxi7CII7gDt_q7CPMiXvmoGa2c9byKzHuhY4D7OpHUa9m9aq5_X-V2RqosBveHoVyU55FzKjNy6MNaICn8x9cnsLj8Ndud-e3lEqYeqzdsf8sj4RjNfV5vSa6y--QAhZzfqDdGqfvWHT3o0kL1e4rKTVLP9A_mgKEzRYU35Gv8_7bhY0Tle6c_wgM_POacbXSKqYsg1EGUv_X1LEto7Lr62kKACMzjPud92CMdjrytB4Ptu4DONSkqCAhKoYvwP1builP_e8X9-7jQp8O_zCxRs6Ao7-GGSyjHDu_a_UlTbMge3WbyNqJrEtjUSIu56Ku7iFgP7J0K5EJUb3woAlIIG6IW9r0ecDeTxRZ5fGdQSsDZ8mxk864EN2BQDnL4z-BjrQhWyiGZ11kxwjCGy5LRhz5tmcU2c0U7DcrLMuWVG-0cAykzgAKZzU2YCxo8lpqbfEKB9DIvARICl8VjGzAJ7LhUb2THNidQbppXKbLifIObWBNt4jKfeBkiH-YYkCQHrKzGP2n3Ub-IlS9V6N4mJLltX720L3I0ickfdBgyVZ8mXgHA51uq9O9aT9nrlSjMA80KQnOr_hVNmopA_oWJmNvvSLPN9JQ5H--mm0PwncVv8PbLCyTp3oZjvKFVkgk-tNTTBRlEvXiGZWy-sYqVa2krxz0G2s88krkIUW_OMOtGXy5FBa3aikNVM1ynIwMSgYsWdBGp-NcjtTihr4WzmTixC58TFmFPdyvX92TGQwJtFAdlDpIR5d5AZTSCTRtvKUMxbdTe_IQc/https://www.amazon.com/stores/page/DBB54FE0-73DB-4B9D-B7C2-1DC27C4120FC/?_encoding=UTF8&store_ref=SB_A02157632GVVQKACL2HFV-A04577486GS9GPA8BC83&pd_rd_plhdr=t&aaxitk=65df8ce59d03a64fddc706e1640c1f88&hsa_cr_id=0&lp_asins=1516724003&lp_query=AMPP%20NACE%20coating%20inspector%20CIP%20exam&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb0_ls&pd_rd_w=Twgpt&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=K4Z51J4GQZA4TYR32HVV&pd_rd_wg=StruP&pd_rd_r=c46485dc-6fb2-4772-a211-92731056c337
+                          - img "Mometrix Test Preparation" [ref=f4e1304]
+                        - generic [ref=f4e1306]:
+                          - generic [ref=f4e1307]:
+                            - link [ref=f4e1308] [cursor=pointer]:
+                              - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JBIsx1sNvwiEiK82ON5zPwIAAAGf6pf7kwEAAAH2AQBvbm9fdHhuX2JpZDUgICBvbm9fdHhuX2ltcDIgICBoCttG/clv1c_ek-wBHH2LbTWneN7cIfMukGuCw4b_tR0YYbb6vKql75wM3lcxKgfTj8b1j_KMtBBuY2IiAQcH09uTX72ipDqZLYD-mTJHMOy9OaCcs4ivLz2zU32eYaBbGz-_I2kbwiB-Ez-fkkqPXb8hCrYe8HG-dHD5B2dW_SoFs3k7SfKTYslPJv5NdXBlCbt3tYYQ3F2MidJZkNYJf-8hWT7_I8h-liTFVc7OD8E8Z30ynANH1OuxZPIxqabpEHvUfke2Q-znYHIcySEO1evgmiaGXKYwIhEna2z7W4YRFxcZGmQnnW8x98iLCF6CjeJZKpUO0V9G58F76uFhWXJD9GLYzR742zOveZntDe9a9C2plMEIXn-qXAsJsPtMvQ5ZCJGkelx0uuE8RauFMRAcY6ksnGg1vxe20tOlGxjr6Jl_fkZz7KfpdSm9cZ9A6FQMNQHCYYlp-yFaHQgDxwMUhEaE0YMxbpyxu9nMiiyyWh2-AyyoBDo0xQ5WQI5JAgkIP0tG_BQ7gqRYf-VXCq1KyfH8Oj4DAZZWs6Wm71wNjFc9q3Rnb5XqukqTSvuwnnZULaUG00LxTdGhUFCvwOFO7Xgu_q6FeLx2Gzr27cjlO3sydTxSbsrm5zVHr9nmjrbJAsBQs3PQSjdbAJBsE-vBdri0qND6EAw2MrKKpo2l9Iid0JezTmS9zzoXQ-7zPXVhjLkswIP5C95oMnFpsKF7BbAFpLzLN1JQpywa5w7fWGabmk2dN7GCLQrdKwQ7NPxsO2CMWE_Yxfu1KEcZsXB7PenbOeGCZdJXR3VxzG0tMUArud8-J4P0vt0MpNGOhhZoiXwd867oo6oBYQHgqYzRD9rUnpH5R20I7zRkgR9uEMwqk2Oikk3fdUa6bRrQM6L47WucUphmdB-f55_QZwKgf65ssDtcjSDJAhh6Uq91dnkovDOl8q6Ytxi7CII7gDt_q7CPMiXvmoGa2c9byKzHuhY4D7OpHUa9m9aq5_X-V2RqosBveHoVyU55FzKjNy6MNaICn8x9cnsLj8Ndud-e3lEqYeqzdsf8sj4RjNfV5vSa6y--QAhZzfqDdGqfvWHT3o0kL1e4rKTVLP9A_mgKEzRYU35Gv8_7bhY0Tle6c_wgM_POacbXSKqYsg1EGUv_X1LEto7Lr62kKACMzjPud92CMdjrytB4Ptu4DONSkqCAhKoYvwP1builP_e8X9-7jQp8O_zCxRs6Ao7-GGSyjHDu_a_UlTbMge3WbyNqJrEtjUSIu56Ku7iFgP7J0K5EJUb3woAlIIG6IW9r0ecDeTxRZ5fGdQSsDZ8mxk864EN2BQDnL4z-BjrQhWyiGZ11kxwjCGy5LRhz5tmcU2c0U7DcrLMuWVG-0cAykzgAKZzU2YCxo8lpqbfEKB9DIvARICl8VjGzAJ7LhUb2THNidQbppXKbLifIObWBNt4jKfeBkiH-YYkCQHrKzGP2n3Ub-IlS9V6N4mJLltX720L3I0ickfdBgyVZ8mXgHA51uq9O9aT9nrlSjMA80KQnOr_hVNmopA_oWJmNvvSLPN9JQ5H--mm0PwncVv8PbLCyTp3oZjvKFVkgk-tNTTBRlEvXiGZWy-sYqVa2krxz0G2s88krkIUW_OMOtGXy5FBa3aikNVM1ynIwMSgYsWdBGp-NcjtTihr4WzmTixC58TFmFPdyvX92TGQwJtFAdlDpIR5d5AZTSCTRtvKUMxbdTe_IQc/https://www.amazon.com/stores/page/DBB54FE0-73DB-4B9D-B7C2-1DC27C4120FC/?_encoding=UTF8&store_ref=SB_A02157632GVVQKACL2HFV-A04577486GS9GPA8BC83&pd_rd_plhdr=t&aaxitk=65df8ce59d03a64fddc706e1640c1f88&hsa_cr_id=0&lp_asins=1516724003&lp_query=AMPP%20NACE%20coating%20inspector%20CIP%20exam&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb0_bkgd&pd_rd_w=Twgpt&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=K4Z51J4GQZA4TYR32HVV&pd_rd_wg=StruP&pd_rd_r=c46485dc-6fb2-4772-a211-92731056c337
+                            - link [ref=f4e1309] [cursor=pointer]:
+                              - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JBIsx1sNvwiEiK82ON5zPwIAAAGf6pf7kwEAAAH2AQBvbm9fdHhuX2JpZDUgICBvbm9fdHhuX2ltcDIgICBoCttG/clv1c_ek-wBHH2LbTWneN7cIfMukGuCw4b_tR0YYbb6vKql75wM3lcxKgfTj8b1j_KMtBBuY2IiAQcH09uTX72ipDqZLYD-mTJHMOy9OaCcs4ivLz2zU32eYaBbGz-_I2kbwiB-Ez-fkkqPXb8hCrYe8HG-dHD5B2dW_SoFs3k7SfKTYslPJv5NdXBlCbt3tYYQ3F2MidJZkNYJf-8hWT7_I8h-liTFVc7OD8E8Z30ynANH1OuxZPIxqabpEHvUfke2Q-znYHIcySEO1evgmiaGXKYwIhEna2z7W4YRFxcZGmQnnW8x98iLCF6CjeJZKpUO0V9G58F76uFhWXJD9GLYzR742zOveZntDe9a9C2plMEIXn-qXAsJsPtMvQ5ZCJGkelx0uuE8RauFMRAcY6ksnGg1vxe20tOlGxjr6Jl_fkZz7KfpdSm9cZ9A6FQMNQHCYYlp-yFaHQgDxwMUhEaE0YMxbpyxu9nMiiyyWh2-AyyoBDo0xQ5WQI5JAgkIP0tG_BQ7gqRYf-VXCq1KyfH8Oj4DAZZWs6Wm71wNjFc9q3Rnb5XqukqTSvuwnnZULaUG00LxTdGhUFCvwOFO7Xgu_q6FeLx2Gzr27cjlO3sydTxSbsrm5zVHr9nmjrbJAsBQs3PQSjdbAJBsE-vBdri0qND6EAw2MrKKpo2l9Iid0JezTmS9zzoXQ-7zPXVhjLkswIP5C95oMnFpsKF7BbAFpLzLN1JQpywa5w7fWGabmk2dN7GCLQrdKwQ7NPxsO2CMWE_Yxfu1KEcZsXB7PenbOeGCZdJXR3VxzG0tMUArud8-J4P0vt0MpNGOhhZoiXwd867oo6oBYQHgqYzRD9rUnpH5R20I7zRkgR9uEMwqk2Oikk3fdUa6bRrQM6L47WucUphmdB-f55_QZwKgf65ssDtcjSDJAhh6Uq91dnkovDOl8q6Ytxi7CII7gDt_q7CPMiXvmoGa2c9byKzHuhY4D7OpHUa9m9aq5_X-V2RqosBveHoVyU55FzKjNy6MNaICn8x9cnsLj8Ndud-e3lEqYeqzdsf8sj4RjNfV5vSa6y--QAhZzfqDdGqfvWHT3o0kL1e4rKTVLP9A_mgKEzRYU35Gv8_7bhY0Tle6c_wgM_POacbXSKqYsg1EGUv_X1LEto7Lr62kKACMzjPud92CMdjrytB4Ptu4DONSkqCAhKoYvwP1builP_e8X9-7jQp8O_zCxRs6Ao7-GGSyjHDu_a_UlTbMge3WbyNqJrEtjUSIu56Ku7iFgP7J0K5EJUb3woAlIIG6IW9r0ecDeTxRZ5fGdQSsDZ8mxk864EN2BQDnL4z-BjrQhWyiGZ11kxwjCGy5LRhz5tmcU2c0U7DcrLMuWVG-0cAykzgAKZzU2YCxo8lpqbfEKB9DIvARICl8VjGzAJ7LhUb2THNidQbppXKbLifIObWBNt4jKfeBkiH-YYkCQHrKzGP2n3Ub-IlS9V6N4mJLltX720L3I0ickfdBgyVZ8mXgHA51uq9O9aT9nrlSjMA80KQnOr_hVNmopA_oWJmNvvSLPN9JQ5H--mm0PwncVv8PbLCyTp3oZjvKFVkgk-tNTTBRlEvXiGZWy-sYqVa2krxz0G2s88krkIUW_OMOtGXy5FBa3aikNVM1ynIwMSgYsWdBGp-NcjtTihr4WzmTixC58TFmFPdyvX92TGQwJtFAdlDpIR5d5AZTSCTRtvKUMxbdTe_IQc/https://www.amazon.com/stores/page/DBB54FE0-73DB-4B9D-B7C2-1DC27C4120FC/?_encoding=UTF8&store_ref=SB_A02157632GVVQKACL2HFV-A04577486GS9GPA8BC83&pd_rd_plhdr=t&aaxitk=65df8ce59d03a64fddc706e1640c1f88&hsa_cr_id=0&lp_asins=1516724003&lp_query=AMPP%20NACE%20coating%20inspector%20CIP%20exam&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb0_logo&pd_rd_w=Twgpt&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=K4Z51J4GQZA4TYR32HVV&pd_rd_wg=StruP&pd_rd_r=c46485dc-6fb2-4772-a211-92731056c337
+                              - img "Mometrix Test Preparation" [ref=f4e1311]
+                          - generic [ref=f4e1312]:
+                            - link [ref=f4e1313] [cursor=pointer]:
+                              - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JBIsx1sNvwiEiK82ON5zPwIAAAGf6pf7kwEAAAH2AQBvbm9fdHhuX2JpZDUgICBvbm9fdHhuX2ltcDIgICBoCttG/clv1c_ek-wBHH2LbTWneN7cIfMukGuCw4b_tR0YYbb6vKql75wM3lcxKgfTj8b1j_KMtBBuY2IiAQcH09uTX72ipDqZLYD-mTJHMOy9OaCcs4ivLz2zU32eYaBbGz-_I2kbwiB-Ez-fkkqPXb8hCrYe8HG-dHD5B2dW_SoFs3k7SfKTYslPJv5NdXBlCbt3tYYQ3F2MidJZkNYJf-8hWT7_I8h-liTFVc7OD8E8Z30ynANH1OuxZPIxqabpEHvUfke2Q-znYHIcySEO1evgmiaGXKYwIhEna2z7W4YRFxcZGmQnnW8x98iLCF6CjeJZKpUO0V9G58F76uFhWXJD9GLYzR742zOveZntDe9a9C2plMEIXn-qXAsJsPtMvQ5ZCJGkelx0uuE8RauFMRAcY6ksnGg1vxe20tOlGxjr6Jl_fkZz7KfpdSm9cZ9A6FQMNQHCYYlp-yFaHQgDxwMUhEaE0YMxbpyxu9nMiiyyWh2-AyyoBDo0xQ5WQI5JAgkIP0tG_BQ7gqRYf-VXCq1KyfH8Oj4DAZZWs6Wm71wNjFc9q3Rnb5XqukqTSvuwnnZULaUG00LxTdGhUFCvwOFO7Xgu_q6FeLx2Gzr27cjlO3sydTxSbsrm5zVHr9nmjrbJAsBQs3PQSjdbAJBsE-vBdri0qND6EAw2MrKKpo2l9Iid0JezTmS9zzoXQ-7zPXVhjLkswIP5C95oMnFpsKF7BbAFpLzLN1JQpywa5w7fWGabmk2dN7GCLQrdKwQ7NPxsO2CMWE_Yxfu1KEcZsXB7PenbOeGCZdJXR3VxzG0tMUArud8-J4P0vt0MpNGOhhZoiXwd867oo6oBYQHgqYzRD9rUnpH5R20I7zRkgR9uEMwqk2Oikk3fdUa6bRrQM6L47WucUphmdB-f55_QZwKgf65ssDtcjSDJAhh6Uq91dnkovDOl8q6Ytxi7CII7gDt_q7CPMiXvmoGa2c9byKzHuhY4D7OpHUa9m9aq5_X-V2RqosBveHoVyU55FzKjNy6MNaICn8x9cnsLj8Ndud-e3lEqYeqzdsf8sj4RjNfV5vSa6y--QAhZzfqDdGqfvWHT3o0kL1e4rKTVLP9A_mgKEzRYU35Gv8_7bhY0Tle6c_wgM_POacbXSKqYsg1EGUv_X1LEto7Lr62kKACMzjPud92CMdjrytB4Ptu4DONSkqCAhKoYvwP1builP_e8X9-7jQp8O_zCxRs6Ao7-GGSyjHDu_a_UlTbMge3WbyNqJrEtjUSIu56Ku7iFgP7J0K5EJUb3woAlIIG6IW9r0ecDeTxRZ5fGdQSsDZ8mxk864EN2BQDnL4z-BjrQhWyiGZ11kxwjCGy5LRhz5tmcU2c0U7DcrLMuWVG-0cAykzgAKZzU2YCxo8lpqbfEKB9DIvARICl8VjGzAJ7LhUb2THNidQbppXKbLifIObWBNt4jKfeBkiH-YYkCQHrKzGP2n3Ub-IlS9V6N4mJLltX720L3I0ickfdBgyVZ8mXgHA51uq9O9aT9nrlSjMA80KQnOr_hVNmopA_oWJmNvvSLPN9JQ5H--mm0PwncVv8PbLCyTp3oZjvKFVkgk-tNTTBRlEvXiGZWy-sYqVa2krxz0G2s88krkIUW_OMOtGXy5FBa3aikNVM1ynIwMSgYsWdBGp-NcjtTihr4WzmTixC58TFmFPdyvX92TGQwJtFAdlDpIR5d5AZTSCTRtvKUMxbdTe_IQc/https://www.amazon.com/stores/page/DBB54FE0-73DB-4B9D-B7C2-1DC27C4120FC/?_encoding=UTF8&store_ref=SB_A02157632GVVQKACL2HFV-A04577486GS9GPA8BC83&pd_rd_plhdr=t&aaxitk=65df8ce59d03a64fddc706e1640c1f88&hsa_cr_id=0&lp_asins=1516724003&lp_query=AMPP%20NACE%20coating%20inspector%20CIP%20exam&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb0_bkgd&pd_rd_w=Twgpt&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=K4Z51J4GQZA4TYR32HVV&pd_rd_wg=StruP&pd_rd_r=c46485dc-6fb2-4772-a211-92731056c337
+                            - link "Learn Faster. Score Higher." [ref=f4e1314] [cursor=pointer]:
+                              - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JBIsx1sNvwiEiK82ON5zPwIAAAGf6pf7kwEAAAH2AQBvbm9fdHhuX2JpZDUgICBvbm9fdHhuX2ltcDIgICBoCttG/clv1c_ek-wBHH2LbTWneN7cIfMukGuCw4b_tR0YYbb6vKql75wM3lcxKgfTj8b1j_KMtBBuY2IiAQcH09uTX72ipDqZLYD-mTJHMOy9OaCcs4ivLz2zU32eYaBbGz-_I2kbwiB-Ez-fkkqPXb8hCrYe8HG-dHD5B2dW_SoFs3k7SfKTYslPJv5NdXBlCbt3tYYQ3F2MidJZkNYJf-8hWT7_I8h-liTFVc7OD8E8Z30ynANH1OuxZPIxqabpEHvUfke2Q-znYHIcySEO1evgmiaGXKYwIhEna2z7W4YRFxcZGmQnnW8x98iLCF6CjeJZKpUO0V9G58F76uFhWXJD9GLYzR742zOveZntDe9a9C2plMEIXn-qXAsJsPtMvQ5ZCJGkelx0uuE8RauFMRAcY6ksnGg1vxe20tOlGxjr6Jl_fkZz7KfpdSm9cZ9A6FQMNQHCYYlp-yFaHQgDxwMUhEaE0YMxbpyxu9nMiiyyWh2-AyyoBDo0xQ5WQI5JAgkIP0tG_BQ7gqRYf-VXCq1KyfH8Oj4DAZZWs6Wm71wNjFc9q3Rnb5XqukqTSvuwnnZULaUG00LxTdGhUFCvwOFO7Xgu_q6FeLx2Gzr27cjlO3sydTxSbsrm5zVHr9nmjrbJAsBQs3PQSjdbAJBsE-vBdri0qND6EAw2MrKKpo2l9Iid0JezTmS9zzoXQ-7zPXVhjLkswIP5C95oMnFpsKF7BbAFpLzLN1JQpywa5w7fWGabmk2dN7GCLQrdKwQ7NPxsO2CMWE_Yxfu1KEcZsXB7PenbOeGCZdJXR3VxzG0tMUArud8-J4P0vt0MpNGOhhZoiXwd867oo6oBYQHgqYzRD9rUnpH5R20I7zRkgR9uEMwqk2Oikk3fdUa6bRrQM6L47WucUphmdB-f55_QZwKgf65ssDtcjSDJAhh6Uq91dnkovDOl8q6Ytxi7CII7gDt_q7CPMiXvmoGa2c9byKzHuhY4D7OpHUa9m9aq5_X-V2RqosBveHoVyU55FzKjNy6MNaICn8x9cnsLj8Ndud-e3lEqYeqzdsf8sj4RjNfV5vSa6y--QAhZzfqDdGqfvWHT3o0kL1e4rKTVLP9A_mgKEzRYU35Gv8_7bhY0Tle6c_wgM_POacbXSKqYsg1EGUv_X1LEto7Lr62kKACMzjPud92CMdjrytB4Ptu4DONSkqCAhKoYvwP1builP_e8X9-7jQp8O_zCxRs6Ao7-GGSyjHDu_a_UlTbMge3WbyNqJrEtjUSIu56Ku7iFgP7J0K5EJUb3woAlIIG6IW9r0ecDeTxRZ5fGdQSsDZ8mxk864EN2BQDnL4z-BjrQhWyiGZ11kxwjCGy5LRhz5tmcU2c0U7DcrLMuWVG-0cAykzgAKZzU2YCxo8lpqbfEKB9DIvARICl8VjGzAJ7LhUb2THNidQbppXKbLifIObWBNt4jKfeBkiH-YYkCQHrKzGP2n3Ub-IlS9V6N4mJLltX720L3I0ickfdBgyVZ8mXgHA51uq9O9aT9nrlSjMA80KQnOr_hVNmopA_oWJmNvvSLPN9JQ5H--mm0PwncVv8PbLCyTp3oZjvKFVkgk-tNTTBRlEvXiGZWy-sYqVa2krxz0G2s88krkIUW_OMOtGXy5FBa3aikNVM1ynIwMSgYsWdBGp-NcjtTihr4WzmTixC58TFmFPdyvX92TGQwJtFAdlDpIR5d5AZTSCTRtvKUMxbdTe_IQc/https://www.amazon.com/stores/page/DBB54FE0-73DB-4B9D-B7C2-1DC27C4120FC/?_encoding=UTF8&store_ref=SB_A02157632GVVQKACL2HFV-A04577486GS9GPA8BC83&pd_rd_plhdr=t&aaxitk=65df8ce59d03a64fddc706e1640c1f88&hsa_cr_id=0&lp_asins=1516724003&lp_query=AMPP%20NACE%20coating%20inspector%20CIP%20exam&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb0_hl&pd_rd_w=Twgpt&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=K4Z51J4GQZA4TYR32HVV&pd_rd_wg=StruP&pd_rd_r=c46485dc-6fb2-4772-a211-92731056c337
+                              - generic [ref=f4e1316]:
+                                - generic [ref=f4e1317]: Learn Faster. Score Higher.
+                                - generic [ref=f4e1318]: Learn Faster. Score Higher.
+                  - generic [ref=f4e1320]:
+                    - generic:
+                      - generic:
+                        - link:
+                          - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JJ6YN9-6VJ7KRyfAcNHSCHEAAAGf6pf7lAEAAAH2AQBvbm9fdHhuX2JpZDUgICBvbm9fdHhuX2ltcDIgICCeQjJ3/clv1c_ek-wBPHXFbbWzjK3YptEsT4pbchWq3DG3mG-_rBulJ-YjcTcbbwK75z_1dlkObGdJQIbAuLIZrkaE_ki_0KsoH9vBl1LoxZT-alBkFJgzYpOI7FKhSmOG0jgAjjwoG_4m-5a-f1xcG0MRX2ocrcQ-cI7QPycnB1vnsXmX98qDYIS48HdSdW565pNo-Ff9f7I8j3BhgvLGgr-2M6thwWJoA57TQ4qPKzyB-NCfSja2rFTKRRjbzxEnY5dSzAp_D2npinjytP-QoeRDRYshTGndadkW2gAz67B-HoheOeZ3c8naI3PfprpUTprkTl93y_BZ4qe_6s4ggCJSM_L65uXIw42HjXVFf1HVUzGw-RyyhOR2eviwnuZUARxgf8Xv4eYkL1w0oChIu_hI8cRSZsLUDTsJKj3U_DHFuhp3Ilgeq_8qDQEFQ2640mgzWBQXjzIIB7QvnQgA54Nboxs1xdKfq3eqjog3-7pPMpcYkBU_nKOPl_QeJQSBFjneMkl9y0suUfaQnWQfa4_pa0LtElY_YGV_bFkxqf3lvHlJRrT1PBD72V40WmoqkH473neKcj5kuen6TGI3e1GM0T8MmGhdTaxAtqXh_N6wpihH2eUXkmgxrCHo5k7S6nT2BuGfo3XAMzcYMid-nXEpvS7vY_r4yb0W9MxuaPVHBkcY4pggte4DFT7Utj7Zn8je1ti-KqtKb14JMj5vsb1rsUweOCv0thD3zZg9fwwbSJ1m8U-AfImC6gaqg44qbN9ijs5MVxzKDzgLXS1RmOeeD0Lv_osxQOpRPMDFZZ8pGNoMlOzoF1mXxzgus94qpQf12tnLfnfNR6fBK09Mtb25FibPKR6jb3WK0n5zTbMeZW7BlQOFqu5-pfSVs17rS6EZ7bhr3SzZJc4BgD-yCJFHWBjHblat_qBoHCAla9yj4DAqiRr3s5SXKyKZveBBW5aOyYdjGTexYdlfx1J8w0mVTH_2GVPOMFvXW9GogiwIRSas_9Em4EOtkRGFlrFNTpMvQ64WPVKiXJlX_bs3nldmbFQreUsImszBdXrQfimAAk4JhIqpPAXZrnqqpianMUQ9RPZPL9KSqICcRVQzul3p5Jdekygb83ar6VTCb4AatkBReUPoiNcT1EzTX7nXG6if-SWyBwMmtuS4kalce5Ixi45HfJvLyV-tjIt4Uwvyh6EHaJv0fp_i0yc79PaZJtH2lpFuDGV5C3lIozEjNTxGpuAZmS9wRgFmP-RpAr-l3qIX3jjvIx_slQpa_1M2H2LeIOt5X35udDDvCz9oduGuT60WFptzU2xNkrlr9rIm4dgcwmbzbrtkYySiCuUQfWnFem1dxs7DiyV0NrBo6k5fpIDdWTnM5CQTdSDQxdUN_LuCtQpyalCfyakZPbyNAQyLh7J-S1AhJSUKVlmqHSheTXDQzfrYzJb6usbSu501Z31sv4dRRkg5yuk53SKC1jR9ua6_hmXW5OTLFStN19dZOjlZgiJojqtyxvCuZAIX84RikYiu3Lxbwk3HPADmV6YjDFZlauHpuNevbPaS_W85QFR99mmF3jFyEBbKJRxms4fIIblExOWTmLTb-NYgAm3KKJlMX5rQkLxa__Y-JtGaP4xJU0O0_MQfFlMcIyoqLTw8rNyjGsjw3L7uMesZI2NXYK0VRxteX_XYM5chxyns_r6ZZOeXTiE3TWVUZo2pM1f9sSYHk0afXMwJW1Uh1IF9AXUAQ/https://www.amazon.com/stores/page/72860550-85D2-4BE4-AF4D-D2FAA2B6AC5C/?_encoding=UTF8&store_ref=SB_A10167302U1COO361KTSS-A0806758QPLKUP1XVO8C&pd_rd_plhdr=t&aaxitk=f061c2c39122149db8e112c61b4d8f63&hsa_cr_id=0&lp_asins=0826159281%2C0826193064%2C082614571X&lp_query=AMPP%20NACE%20coating%20inspector%20CIP%20exam&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb1_bkgd&pd_rd_w=Twgpt&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=K4Z51J4GQZA4TYR32HVV&pd_rd_wg=StruP&pd_rd_r=c46485dc-6fb2-4772-a211-92731056c337
+                        - link [ref=f4e1321] [cursor=pointer]:
+                          - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JJ6YN9-6VJ7KRyfAcNHSCHEAAAGf6pf7lAEAAAH2AQBvbm9fdHhuX2JpZDUgICBvbm9fdHhuX2ltcDIgICCeQjJ3/clv1c_ek-wBPHXFbbWzjK3YptEsT4pbchWq3DG3mG-_rBulJ-YjcTcbbwK75z_1dlkObGdJQIbAuLIZrkaE_ki_0KsoH9vBl1LoxZT-alBkFJgzYpOI7FKhSmOG0jgAjjwoG_4m-5a-f1xcG0MRX2ocrcQ-cI7QPycnB1vnsXmX98qDYIS48HdSdW565pNo-Ff9f7I8j3BhgvLGgr-2M6thwWJoA57TQ4qPKzyB-NCfSja2rFTKRRjbzxEnY5dSzAp_D2npinjytP-QoeRDRYshTGndadkW2gAz67B-HoheOeZ3c8naI3PfprpUTprkTl93y_BZ4qe_6s4ggCJSM_L65uXIw42HjXVFf1HVUzGw-RyyhOR2eviwnuZUARxgf8Xv4eYkL1w0oChIu_hI8cRSZsLUDTsJKj3U_DHFuhp3Ilgeq_8qDQEFQ2640mgzWBQXjzIIB7QvnQgA54Nboxs1xdKfq3eqjog3-7pPMpcYkBU_nKOPl_QeJQSBFjneMkl9y0suUfaQnWQfa4_pa0LtElY_YGV_bFkxqf3lvHlJRrT1PBD72V40WmoqkH473neKcj5kuen6TGI3e1GM0T8MmGhdTaxAtqXh_N6wpihH2eUXkmgxrCHo5k7S6nT2BuGfo3XAMzcYMid-nXEpvS7vY_r4yb0W9MxuaPVHBkcY4pggte4DFT7Utj7Zn8je1ti-KqtKb14JMj5vsb1rsUweOCv0thD3zZg9fwwbSJ1m8U-AfImC6gaqg44qbN9ijs5MVxzKDzgLXS1RmOeeD0Lv_osxQOpRPMDFZZ8pGNoMlOzoF1mXxzgus94qpQf12tnLfnfNR6fBK09Mtb25FibPKR6jb3WK0n5zTbMeZW7BlQOFqu5-pfSVs17rS6EZ7bhr3SzZJc4BgD-yCJFHWBjHblat_qBoHCAla9yj4DAqiRr3s5SXKyKZveBBW5aOyYdjGTexYdlfx1J8w0mVTH_2GVPOMFvXW9GogiwIRSas_9Em4EOtkRGFlrFNTpMvQ64WPVKiXJlX_bs3nldmbFQreUsImszBdXrQfimAAk4JhIqpPAXZrnqqpianMUQ9RPZPL9KSqICcRVQzul3p5Jdekygb83ar6VTCb4AatkBReUPoiNcT1EzTX7nXG6if-SWyBwMmtuS4kalce5Ixi45HfJvLyV-tjIt4Uwvyh6EHaJv0fp_i0yc79PaZJtH2lpFuDGV5C3lIozEjNTxGpuAZmS9wRgFmP-RpAr-l3qIX3jjvIx_slQpa_1M2H2LeIOt5X35udDDvCz9oduGuT60WFptzU2xNkrlr9rIm4dgcwmbzbrtkYySiCuUQfWnFem1dxs7DiyV0NrBo6k5fpIDdWTnM5CQTdSDQxdUN_LuCtQpyalCfyakZPbyNAQyLh7J-S1AhJSUKVlmqHSheTXDQzfrYzJb6usbSu501Z31sv4dRRkg5yuk53SKC1jR9ua6_hmXW5OTLFStN19dZOjlZgiJojqtyxvCuZAIX84RikYiu3Lxbwk3HPADmV6YjDFZlauHpuNevbPaS_W85QFR99mmF3jFyEBbKJRxms4fIIblExOWTmLTb-NYgAm3KKJlMX5rQkLxa__Y-JtGaP4xJU0O0_MQfFlMcIyoqLTw8rNyjGsjw3L7uMesZI2NXYK0VRxteX_XYM5chxyns_r6ZZOeXTiE3TWVUZo2pM1f9sSYHk0afXMwJW1Uh1IF9AXUAQ/https://www.amazon.com/stores/page/72860550-85D2-4BE4-AF4D-D2FAA2B6AC5C/?_encoding=UTF8&store_ref=SB_A10167302U1COO361KTSS-A0806758QPLKUP1XVO8C&pd_rd_plhdr=t&aaxitk=f061c2c39122149db8e112c61b4d8f63&hsa_cr_id=0&lp_asins=0826159281%2C0826193064%2C082614571X&lp_query=AMPP%20NACE%20coating%20inspector%20CIP%20exam&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb1_ls&pd_rd_w=Twgpt&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=K4Z51J4GQZA4TYR32HVV&pd_rd_wg=StruP&pd_rd_r=c46485dc-6fb2-4772-a211-92731056c337
+                          - img "Springer Publishing Test Prep" [ref=f4e1322]
+                        - generic [ref=f4e1324]:
+                          - generic [ref=f4e1325]:
+                            - link [ref=f4e1326] [cursor=pointer]:
+                              - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JJ6YN9-6VJ7KRyfAcNHSCHEAAAGf6pf7lAEAAAH2AQBvbm9fdHhuX2JpZDUgICBvbm9fdHhuX2ltcDIgICCeQjJ3/clv1c_ek-wBPHXFbbWzjK3YptEsT4pbchWq3DG3mG-_rBulJ-YjcTcbbwK75z_1dlkObGdJQIbAuLIZrkaE_ki_0KsoH9vBl1LoxZT-alBkFJgzYpOI7FKhSmOG0jgAjjwoG_4m-5a-f1xcG0MRX2ocrcQ-cI7QPycnB1vnsXmX98qDYIS48HdSdW565pNo-Ff9f7I8j3BhgvLGgr-2M6thwWJoA57TQ4qPKzyB-NCfSja2rFTKRRjbzxEnY5dSzAp_D2npinjytP-QoeRDRYshTGndadkW2gAz67B-HoheOeZ3c8naI3PfprpUTprkTl93y_BZ4qe_6s4ggCJSM_L65uXIw42HjXVFf1HVUzGw-RyyhOR2eviwnuZUARxgf8Xv4eYkL1w0oChIu_hI8cRSZsLUDTsJKj3U_DHFuhp3Ilgeq_8qDQEFQ2640mgzWBQXjzIIB7QvnQgA54Nboxs1xdKfq3eqjog3-7pPMpcYkBU_nKOPl_QeJQSBFjneMkl9y0suUfaQnWQfa4_pa0LtElY_YGV_bFkxqf3lvHlJRrT1PBD72V40WmoqkH473neKcj5kuen6TGI3e1GM0T8MmGhdTaxAtqXh_N6wpihH2eUXkmgxrCHo5k7S6nT2BuGfo3XAMzcYMid-nXEpvS7vY_r4yb0W9MxuaPVHBkcY4pggte4DFT7Utj7Zn8je1ti-KqtKb14JMj5vsb1rsUweOCv0thD3zZg9fwwbSJ1m8U-AfImC6gaqg44qbN9ijs5MVxzKDzgLXS1RmOeeD0Lv_osxQOpRPMDFZZ8pGNoMlOzoF1mXxzgus94qpQf12tnLfnfNR6fBK09Mtb25FibPKR6jb3WK0n5zTbMeZW7BlQOFqu5-pfSVs17rS6EZ7bhr3SzZJc4BgD-yCJFHWBjHblat_qBoHCAla9yj4DAqiRr3s5SXKyKZveBBW5aOyYdjGTexYdlfx1J8w0mVTH_2GVPOMFvXW9GogiwIRSas_9Em4EOtkRGFlrFNTpMvQ64WPVKiXJlX_bs3nldmbFQreUsImszBdXrQfimAAk4JhIqpPAXZrnqqpianMUQ9RPZPL9KSqICcRVQzul3p5Jdekygb83ar6VTCb4AatkBReUPoiNcT1EzTX7nXG6if-SWyBwMmtuS4kalce5Ixi45HfJvLyV-tjIt4Uwvyh6EHaJv0fp_i0yc79PaZJtH2lpFuDGV5C3lIozEjNTxGpuAZmS9wRgFmP-RpAr-l3qIX3jjvIx_slQpa_1M2H2LeIOt5X35udDDvCz9oduGuT60WFptzU2xNkrlr9rIm4dgcwmbzbrtkYySiCuUQfWnFem1dxs7DiyV0NrBo6k5fpIDdWTnM5CQTdSDQxdUN_LuCtQpyalCfyakZPbyNAQyLh7J-S1AhJSUKVlmqHSheTXDQzfrYzJb6usbSu501Z31sv4dRRkg5yuk53SKC1jR9ua6_hmXW5OTLFStN19dZOjlZgiJojqtyxvCuZAIX84RikYiu3Lxbwk3HPADmV6YjDFZlauHpuNevbPaS_W85QFR99mmF3jFyEBbKJRxms4fIIblExOWTmLTb-NYgAm3KKJlMX5rQkLxa__Y-JtGaP4xJU0O0_MQfFlMcIyoqLTw8rNyjGsjw3L7uMesZI2NXYK0VRxteX_XYM5chxyns_r6ZZOeXTiE3TWVUZo2pM1f9sSYHk0afXMwJW1Uh1IF9AXUAQ/https://www.amazon.com/stores/page/72860550-85D2-4BE4-AF4D-D2FAA2B6AC5C/?_encoding=UTF8&store_ref=SB_A10167302U1COO361KTSS-A0806758QPLKUP1XVO8C&pd_rd_plhdr=t&aaxitk=f061c2c39122149db8e112c61b4d8f63&hsa_cr_id=0&lp_asins=0826159281%2C0826193064%2C082614571X&lp_query=AMPP%20NACE%20coating%20inspector%20CIP%20exam&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb1_bkgd&pd_rd_w=Twgpt&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=K4Z51J4GQZA4TYR32HVV&pd_rd_wg=StruP&pd_rd_r=c46485dc-6fb2-4772-a211-92731056c337
+                            - link [ref=f4e1327] [cursor=pointer]:
+                              - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JJ6YN9-6VJ7KRyfAcNHSCHEAAAGf6pf7lAEAAAH2AQBvbm9fdHhuX2JpZDUgICBvbm9fdHhuX2ltcDIgICCeQjJ3/clv1c_ek-wBPHXFbbWzjK3YptEsT4pbchWq3DG3mG-_rBulJ-YjcTcbbwK75z_1dlkObGdJQIbAuLIZrkaE_ki_0KsoH9vBl1LoxZT-alBkFJgzYpOI7FKhSmOG0jgAjjwoG_4m-5a-f1xcG0MRX2ocrcQ-cI7QPycnB1vnsXmX98qDYIS48HdSdW565pNo-Ff9f7I8j3BhgvLGgr-2M6thwWJoA57TQ4qPKzyB-NCfSja2rFTKRRjbzxEnY5dSzAp_D2npinjytP-QoeRDRYshTGndadkW2gAz67B-HoheOeZ3c8naI3PfprpUTprkTl93y_BZ4qe_6s4ggCJSM_L65uXIw42HjXVFf1HVUzGw-RyyhOR2eviwnuZUARxgf8Xv4eYkL1w0oChIu_hI8cRSZsLUDTsJKj3U_DHFuhp3Ilgeq_8qDQEFQ2640mgzWBQXjzIIB7QvnQgA54Nboxs1xdKfq3eqjog3-7pPMpcYkBU_nKOPl_QeJQSBFjneMkl9y0suUfaQnWQfa4_pa0LtElY_YGV_bFkxqf3lvHlJRrT1PBD72V40WmoqkH473neKcj5kuen6TGI3e1GM0T8MmGhdTaxAtqXh_N6wpihH2eUXkmgxrCHo5k7S6nT2BuGfo3XAMzcYMid-nXEpvS7vY_r4yb0W9MxuaPVHBkcY4pggte4DFT7Utj7Zn8je1ti-KqtKb14JMj5vsb1rsUweOCv0thD3zZg9fwwbSJ1m8U-AfImC6gaqg44qbN9ijs5MVxzKDzgLXS1RmOeeD0Lv_osxQOpRPMDFZZ8pGNoMlOzoF1mXxzgus94qpQf12tnLfnfNR6fBK09Mtb25FibPKR6jb3WK0n5zTbMeZW7BlQOFqu5-pfSVs17rS6EZ7bhr3SzZJc4BgD-yCJFHWBjHblat_qBoHCAla9yj4DAqiRr3s5SXKyKZveBBW5aOyYdjGTexYdlfx1J8w0mVTH_2GVPOMFvXW9GogiwIRSas_9Em4EOtkRGFlrFNTpMvQ64WPVKiXJlX_bs3nldmbFQreUsImszBdXrQfimAAk4JhIqpPAXZrnqqpianMUQ9RPZPL9KSqICcRVQzul3p5Jdekygb83ar6VTCb4AatkBReUPoiNcT1EzTX7nXG6if-SWyBwMmtuS4kalce5Ixi45HfJvLyV-tjIt4Uwvyh6EHaJv0fp_i0yc79PaZJtH2lpFuDGV5C3lIozEjNTxGpuAZmS9wRgFmP-RpAr-l3qIX3jjvIx_slQpa_1M2H2LeIOt5X35udDDvCz9oduGuT60WFptzU2xNkrlr9rIm4dgcwmbzbrtkYySiCuUQfWnFem1dxs7DiyV0NrBo6k5fpIDdWTnM5CQTdSDQxdUN_LuCtQpyalCfyakZPbyNAQyLh7J-S1AhJSUKVlmqHSheTXDQzfrYzJb6usbSu501Z31sv4dRRkg5yuk53SKC1jR9ua6_hmXW5OTLFStN19dZOjlZgiJojqtyxvCuZAIX84RikYiu3Lxbwk3HPADmV6YjDFZlauHpuNevbPaS_W85QFR99mmF3jFyEBbKJRxms4fIIblExOWTmLTb-NYgAm3KKJlMX5rQkLxa__Y-JtGaP4xJU0O0_MQfFlMcIyoqLTw8rNyjGsjw3L7uMesZI2NXYK0VRxteX_XYM5chxyns_r6ZZOeXTiE3TWVUZo2pM1f9sSYHk0afXMwJW1Uh1IF9AXUAQ/https://www.amazon.com/stores/page/72860550-85D2-4BE4-AF4D-D2FAA2B6AC5C/?_encoding=UTF8&store_ref=SB_A10167302U1COO361KTSS-A0806758QPLKUP1XVO8C&pd_rd_plhdr=t&aaxitk=f061c2c39122149db8e112c61b4d8f63&hsa_cr_id=0&lp_asins=0826159281%2C0826193064%2C082614571X&lp_query=AMPP%20NACE%20coating%20inspector%20CIP%20exam&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb1_logo&pd_rd_w=Twgpt&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=K4Z51J4GQZA4TYR32HVV&pd_rd_wg=StruP&pd_rd_r=c46485dc-6fb2-4772-a211-92731056c337
+                              - img "Springer Publishing Test Prep" [ref=f4e1329]
+                          - generic [ref=f4e1330]:
+                            - link [ref=f4e1331] [cursor=pointer]:
+                              - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JJ6YN9-6VJ7KRyfAcNHSCHEAAAGf6pf7lAEAAAH2AQBvbm9fdHhuX2JpZDUgICBvbm9fdHhuX2ltcDIgICCeQjJ3/clv1c_ek-wBPHXFbbWzjK3YptEsT4pbchWq3DG3mG-_rBulJ-YjcTcbbwK75z_1dlkObGdJQIbAuLIZrkaE_ki_0KsoH9vBl1LoxZT-alBkFJgzYpOI7FKhSmOG0jgAjjwoG_4m-5a-f1xcG0MRX2ocrcQ-cI7QPycnB1vnsXmX98qDYIS48HdSdW565pNo-Ff9f7I8j3BhgvLGgr-2M6thwWJoA57TQ4qPKzyB-NCfSja2rFTKRRjbzxEnY5dSzAp_D2npinjytP-QoeRDRYshTGndadkW2gAz67B-HoheOeZ3c8naI3PfprpUTprkTl93y_BZ4qe_6s4ggCJSM_L65uXIw42HjXVFf1HVUzGw-RyyhOR2eviwnuZUARxgf8Xv4eYkL1w0oChIu_hI8cRSZsLUDTsJKj3U_DHFuhp3Ilgeq_8qDQEFQ2640mgzWBQXjzIIB7QvnQgA54Nboxs1xdKfq3eqjog3-7pPMpcYkBU_nKOPl_QeJQSBFjneMkl9y0suUfaQnWQfa4_pa0LtElY_YGV_bFkxqf3lvHlJRrT1PBD72V40WmoqkH473neKcj5kuen6TGI3e1GM0T8MmGhdTaxAtqXh_N6wpihH2eUXkmgxrCHo5k7S6nT2BuGfo3XAMzcYMid-nXEpvS7vY_r4yb0W9MxuaPVHBkcY4pggte4DFT7Utj7Zn8je1ti-KqtKb14JMj5vsb1rsUweOCv0thD3zZg9fwwbSJ1m8U-AfImC6gaqg44qbN9ijs5MVxzKDzgLXS1RmOeeD0Lv_osxQOpRPMDFZZ8pGNoMlOzoF1mXxzgus94qpQf12tnLfnfNR6fBK09Mtb25FibPKR6jb3WK0n5zTbMeZW7BlQOFqu5-pfSVs17rS6EZ7bhr3SzZJc4BgD-yCJFHWBjHblat_qBoHCAla9yj4DAqiRr3s5SXKyKZveBBW5aOyYdjGTexYdlfx1J8w0mVTH_2GVPOMFvXW9GogiwIRSas_9Em4EOtkRGFlrFNTpMvQ64WPVKiXJlX_bs3nldmbFQreUsImszBdXrQfimAAk4JhIqpPAXZrnqqpianMUQ9RPZPL9KSqICcRVQzul3p5Jdekygb83ar6VTCb4AatkBReUPoiNcT1EzTX7nXG6if-SWyBwMmtuS4kalce5Ixi45HfJvLyV-tjIt4Uwvyh6EHaJv0fp_i0yc79PaZJtH2lpFuDGV5C3lIozEjNTxGpuAZmS9wRgFmP-RpAr-l3qIX3jjvIx_slQpa_1M2H2LeIOt5X35udDDvCz9oduGuT60WFptzU2xNkrlr9rIm4dgcwmbzbrtkYySiCuUQfWnFem1dxs7DiyV0NrBo6k5fpIDdWTnM5CQTdSDQxdUN_LuCtQpyalCfyakZPbyNAQyLh7J-S1AhJSUKVlmqHSheTXDQzfrYzJb6usbSu501Z31sv4dRRkg5yuk53SKC1jR9ua6_hmXW5OTLFStN19dZOjlZgiJojqtyxvCuZAIX84RikYiu3Lxbwk3HPADmV6YjDFZlauHpuNevbPaS_W85QFR99mmF3jFyEBbKJRxms4fIIblExOWTmLTb-NYgAm3KKJlMX5rQkLxa__Y-JtGaP4xJU0O0_MQfFlMcIyoqLTw8rNyjGsjw3L7uMesZI2NXYK0VRxteX_XYM5chxyns_r6ZZOeXTiE3TWVUZo2pM1f9sSYHk0afXMwJW1Uh1IF9AXUAQ/https://www.amazon.com/stores/page/72860550-85D2-4BE4-AF4D-D2FAA2B6AC5C/?_encoding=UTF8&store_ref=SB_A10167302U1COO361KTSS-A0806758QPLKUP1XVO8C&pd_rd_plhdr=t&aaxitk=f061c2c39122149db8e112c61b4d8f63&hsa_cr_id=0&lp_asins=0826159281%2C0826193064%2C082614571X&lp_query=AMPP%20NACE%20coating%20inspector%20CIP%20exam&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb1_bkgd&pd_rd_w=Twgpt&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=K4Z51J4GQZA4TYR32HVV&pd_rd_wg=StruP&pd_rd_r=c46485dc-6fb2-4772-a211-92731056c337
+                            - link "Prepare to pass your AG-ACNP certification exam" [ref=f4e1332] [cursor=pointer]:
+                              - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JJ6YN9-6VJ7KRyfAcNHSCHEAAAGf6pf7lAEAAAH2AQBvbm9fdHhuX2JpZDUgICBvbm9fdHhuX2ltcDIgICCeQjJ3/clv1c_ek-wBPHXFbbWzjK3YptEsT4pbchWq3DG3mG-_rBulJ-YjcTcbbwK75z_1dlkObGdJQIbAuLIZrkaE_ki_0KsoH9vBl1LoxZT-alBkFJgzYpOI7FKhSmOG0jgAjjwoG_4m-5a-f1xcG0MRX2ocrcQ-cI7QPycnB1vnsXmX98qDYIS48HdSdW565pNo-Ff9f7I8j3BhgvLGgr-2M6thwWJoA57TQ4qPKzyB-NCfSja2rFTKRRjbzxEnY5dSzAp_D2npinjytP-QoeRDRYshTGndadkW2gAz67B-HoheOeZ3c8naI3PfprpUTprkTl93y_BZ4qe_6s4ggCJSM_L65uXIw42HjXVFf1HVUzGw-RyyhOR2eviwnuZUARxgf8Xv4eYkL1w0oChIu_hI8cRSZsLUDTsJKj3U_DHFuhp3Ilgeq_8qDQEFQ2640mgzWBQXjzIIB7QvnQgA54Nboxs1xdKfq3eqjog3-7pPMpcYkBU_nKOPl_QeJQSBFjneMkl9y0suUfaQnWQfa4_pa0LtElY_YGV_bFkxqf3lvHlJRrT1PBD72V40WmoqkH473neKcj5kuen6TGI3e1GM0T8MmGhdTaxAtqXh_N6wpihH2eUXkmgxrCHo5k7S6nT2BuGfo3XAMzcYMid-nXEpvS7vY_r4yb0W9MxuaPVHBkcY4pggte4DFT7Utj7Zn8je1ti-KqtKb14JMj5vsb1rsUweOCv0thD3zZg9fwwbSJ1m8U-AfImC6gaqg44qbN9ijs5MVxzKDzgLXS1RmOeeD0Lv_osxQOpRPMDFZZ8pGNoMlOzoF1mXxzgus94qpQf12tnLfnfNR6fBK09Mtb25FibPKR6jb3WK0n5zTbMeZW7BlQOFqu5-pfSVs17rS6EZ7bhr3SzZJc4BgD-yCJFHWBjHblat_qBoHCAla9yj4DAqiRr3s5SXKyKZveBBW5aOyYdjGTexYdlfx1J8w0mVTH_2GVPOMFvXW9GogiwIRSas_9Em4EOtkRGFlrFNTpMvQ64WPVKiXJlX_bs3nldmbFQreUsImszBdXrQfimAAk4JhIqpPAXZrnqqpianMUQ9RPZPL9KSqICcRVQzul3p5Jdekygb83ar6VTCb4AatkBReUPoiNcT1EzTX7nXG6if-SWyBwMmtuS4kalce5Ixi45HfJvLyV-tjIt4Uwvyh6EHaJv0fp_i0yc79PaZJtH2lpFuDGV5C3lIozEjNTxGpuAZmS9wRgFmP-RpAr-l3qIX3jjvIx_slQpa_1M2H2LeIOt5X35udDDvCz9oduGuT60WFptzU2xNkrlr9rIm4dgcwmbzbrtkYySiCuUQfWnFem1dxs7DiyV0NrBo6k5fpIDdWTnM5CQTdSDQxdUN_LuCtQpyalCfyakZPbyNAQyLh7J-S1AhJSUKVlmqHSheTXDQzfrYzJb6usbSu501Z31sv4dRRkg5yuk53SKC1jR9ua6_hmXW5OTLFStN19dZOjlZgiJojqtyxvCuZAIX84RikYiu3Lxbwk3HPADmV6YjDFZlauHpuNevbPaS_W85QFR99mmF3jFyEBbKJRxms4fIIblExOWTmLTb-NYgAm3KKJlMX5rQkLxa__Y-JtGaP4xJU0O0_MQfFlMcIyoqLTw8rNyjGsjw3L7uMesZI2NXYK0VRxteX_XYM5chxyns_r6ZZOeXTiE3TWVUZo2pM1f9sSYHk0afXMwJW1Uh1IF9AXUAQ/https://www.amazon.com/stores/page/72860550-85D2-4BE4-AF4D-D2FAA2B6AC5C/?_encoding=UTF8&store_ref=SB_A10167302U1COO361KTSS-A0806758QPLKUP1XVO8C&pd_rd_plhdr=t&aaxitk=f061c2c39122149db8e112c61b4d8f63&hsa_cr_id=0&lp_asins=0826159281%2C0826193064%2C082614571X&lp_query=AMPP%20NACE%20coating%20inspector%20CIP%20exam&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb1_hl&pd_rd_w=Twgpt&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=K4Z51J4GQZA4TYR32HVV&pd_rd_wg=StruP&pd_rd_r=c46485dc-6fb2-4772-a211-92731056c337
+                              - generic [ref=f4e1334]:
+                                - generic [ref=f4e1335]: Prepare to pass your AG-ACNP certification exam
+                                - generic [ref=f4e1336]: Prepare to pass your AG-ACNP certification exam
+            - generic [ref=f4e1342]:
+              - heading "Need help?" [level=2] [ref=f4e1345]
+              - generic [ref=f4e1346]:
+                - link "Visit the help section" [ref=f4e1347] [cursor=pointer]:
+                  - /url: /gp/help/customer/display.html?nodeId=468556
+                - text: or
+                - link "contact us" [ref=f4e1348] [cursor=pointer]:
+                  - /url: /gp/help/customer/contact-us
+          - link "Go back to filtering menu" [ref=f4e1349] [cursor=pointer]:
+            - /url: "#s-skipLinkTargetForFilterOptions"
+        - generic [ref=f4e1351]:
+          - link "Skip to main search results" [ref=f4e1352] [cursor=pointer]:
+            - /url: "#s-skipLinkTargetForMainSearchResults"
+          - generic [ref=f4e1358]:
+            - group [ref=f4e1359]:
+              - heading "Customer Reviews" [level=2] [ref=f4e1360]
+              - list "Customer Reviews" [ref=f4e1361]:
+                - listitem [ref=f4e1362]:
+                  - link "Apply 4 Stars & Up filter to narrow results" [ref=f4e1365] [cursor=pointer]:
+                    - /url: /s?k=AMPP+NACE+coating+inspector+CIP+exam&i=stripbooks&rh=n%3A283155%2Cp_72%3A1250221011&dc&qid=1786347256&rnid=1250219011&ref=sr_nr_p_72_1&ds=v1%3Ac%2BBGnfkhEEllliB542irE%2BEAcNjI9yA5rNmmC6s%2FWV0
+                    - generic [ref=f4e1366]: 4 Stars
+                    - text: "& Up"
+            - group [ref=f4e1368]:
+              - heading "Format" [level=2] [ref=f4e1369]
+              - list "Format" [ref=f4e1370]:
+                - listitem [ref=f4e1371]:
+                  - link "Kindle Edition" [ref=f4e1373] [cursor=pointer]:
+                    - /url: /s?k=AMPP+NACE+coating+inspector+CIP+exam&i=stripbooks&rh=n%3A283155%2Cp_n_feature_browse-bin%3A618073011&dc&qid=1786347256&rnid=618072011&ref=sr_nr_p_n_feature_browse-bin_1&ds=v1%3Az7X4YxfN8c99t5MdxlV2DtbQ0obn5rFj1LL0ptaM8Y8
+                - listitem [ref=f4e1374]:
+                  - link "Spiral-bound" [ref=f4e1376] [cursor=pointer]:
+                    - /url: /s?k=AMPP+NACE+coating+inspector+CIP+exam&i=stripbooks&rh=n%3A283155%2Cp_n_feature_browse-bin%3A23488071011&dc&qid=1786347256&rnid=618072011&ref=sr_nr_p_n_feature_browse-bin_2&ds=v1%3AQchL4h7r7hIjfzp6O643y4hOgbHkWJr5OfYDF7Aqnas
+                - listitem [ref=f4e1377]:
+                  - link "Paperback" [ref=f4e1379] [cursor=pointer]:
+                    - /url: /s?k=AMPP+NACE+coating+inspector+CIP+exam&i=stripbooks&rh=n%3A283155%2Cp_n_feature_browse-bin%3A2656022011&dc&qid=1786347256&rnid=618072011&ref=sr_nr_p_n_feature_browse-bin_3&ds=v1%3AIp7fRs%2BMiT%2Fa6upR%2BMBTR3BzdbOZU7FbX0JaO9f%2FrRs
+            - group [ref=f4e1380]:
+              - heading "Condition" [level=2] [ref=f4e1381]
+              - list "Condition" [ref=f4e1382]:
+                - listitem [ref=f4e1383]:
+                  - link "New" [ref=f4e1385] [cursor=pointer]:
+                    - /url: /s?k=AMPP+NACE+coating+inspector+CIP+exam&i=stripbooks&rh=n%3A283155%2Cp_n_condition-type%3A1294423011&dc&qid=1786347256&rnid=1294421011&ref=sr_nr_p_n_condition-type_1&ds=v1%3A34cAbMaf9f1D561ugGvMF6icFaUshRiIZxZKPUDMmCs
+                - listitem [ref=f4e1386]:
+                  - link "Used" [ref=f4e1388] [cursor=pointer]:
+                    - /url: /s?k=AMPP+NACE+coating+inspector+CIP+exam&i=stripbooks&rh=n%3A283155%2Cp_n_condition-type%3A1294425011&dc&qid=1786347256&rnid=1294421011&ref=sr_nr_p_n_condition-type_2&ds=v1%3AANXBUNq1qpPIjTw07ZKl%2BvVSx9baLZ06JHGm%2BHvKqfY
+            - group [ref=f4e1389]:
+              - heading "Kindle Unlimited" [level=2] [ref=f4e1390]
+              - list "Kindle Unlimited" [ref=f4e1391]:
+                - listitem [ref=f4e1392]:
+                  - link "Apply Kindle Unlimited Eligible filter to narrow results" [ref=f4e1394] [cursor=pointer]:
+                    - /url: /s?k=AMPP+NACE+coating+inspector+CIP+exam&i=stripbooks&rh=n%3A283155%2Cp_n_feature_twenty_browse-bin%3A13054657011&dc&qid=1786347256&rnid=13054642011&ref=sr_nr_p_n_feature_twenty_browse-bin_1&ds=v1%3Afksd68trXJHWpEF14w26jqmNy9ENKh0%2BO1JFtrp%2F5xI
+                    - checkbox [ref=f4e1397]
+                    - text: Kindle Unlimited Eligible
+            - group [ref=f4e1399]:
+              - heading "Language" [level=2] [ref=f4e1400]
+              - list "Language" [ref=f4e1401]:
+                - listitem [ref=f4e1402]:
+                  - link "Apply English filter to narrow results" [ref=f4e1404] [cursor=pointer]:
+                    - /url: /s?k=AMPP+NACE+coating+inspector+CIP+exam&i=stripbooks&rh=n%3A283155%2Cp_n_feature_twenty-five_browse-bin%3A3291437011&dc&qid=1786347256&rnid=3291435011&ref=sr_nr_p_n_feature_twenty-five_browse-bin_1&ds=v1%3At3xlvl%2B%2FdS1IQQe%2Fff9zWzqMnBV4%2Fjr4x0hfPPf%2BEYs
+                    - checkbox [ref=f4e1407]
+                    - text: English
+            - group [ref=f4e1409]:
+              - heading "Series Status" [level=2] [ref=f4e1410]
+              - list "Series Status" [ref=f4e1411]:
+                - listitem [ref=f4e1412]:
+                  - link "In a Series" [ref=f4e1414] [cursor=pointer]:
+                    - /url: /s?k=AMPP+NACE+coating+inspector+CIP+exam&i=stripbooks&rh=n%3A283155%2Cp_n_feature_twenty-four_browse-bin%3A122131750011&dc&qid=1786347256&rnid=122131749011&ref=sr_nr_p_n_feature_twenty-four_browse-bin_1&ds=v1%3AbHtQdQj%2BlbSwcbKO21VorIUv7FvtkX%2F%2BLMT5gRGmQXg
+                - listitem [ref=f4e1415]:
+                  - link "Not in a Series" [ref=f4e1417] [cursor=pointer]:
+                    - /url: /s?k=AMPP+NACE+coating+inspector+CIP+exam&i=stripbooks&rh=n%3A283155%2Cp_n_feature_twenty-four_browse-bin%3A122131752011&dc&qid=1786347256&rnid=122131749011&ref=sr_nr_p_n_feature_twenty-four_browse-bin_2&ds=v1%3AkoNiUMD9za3Bh53MTZ18IG3IygodUw243gTSUQCJagI
+            - group [ref=f4e1418]:
+              - heading "New Releases" [level=2] [ref=f4e1419]
+              - list "New Releases" [ref=f4e1420]:
+                - listitem [ref=f4e1421]:
+                  - link "Last 30 days" [ref=f4e1423] [cursor=pointer]:
+                    - /url: /s?k=AMPP+NACE+coating+inspector+CIP+exam&i=stripbooks&rh=n%3A283155%2Cp_n_publication_date%3A1250226011&dc&qid=1786347256&rnid=1250225011&ref=sr_nr_p_n_publication_date_1&ds=v1%3ANCZeb92phh%2FLcJFxjy1xNUn35YUxMsh109Q4ldgEtsA
+                - listitem [ref=f4e1424]:
+                  - link "Last 90 days" [ref=f4e1426] [cursor=pointer]:
+                    - /url: /s?k=AMPP+NACE+coating+inspector+CIP+exam&i=stripbooks&rh=n%3A283155%2Cp_n_publication_date%3A1250227011&dc&qid=1786347256&rnid=1250225011&ref=sr_nr_p_n_publication_date_2&ds=v1%3A3mxZYPf5LH%2BAG2%2F5HoU%2Be5618BQVdkhOHbxj%2Bu278UY
+            - group [ref=f4e1427]:
+              - heading "Department" [level=2] [ref=f4e1428]
+              - list "Department" [ref=f4e1429]:
+                - listitem [ref=f4e1430]:
+                  - link "Any Department" [ref=f4e1432] [cursor=pointer]:
+                    - /url: /s?k=AMPP+NACE+coating+inspector+CIP+exam&dc&qid=1786347256&ref=sr_ex_n_0&ds=v1%3Ak70km2Tei8vJl4w5Ysk40TrU91YzbztMeRc4Qs%2FtmKI
+                - list
+                - listitem [ref=f4e1434]:
+                  - generic [ref=f4e1435]: Books
+                - list [ref=f4e1436]:
+                  - listitem [ref=f4e1437]:
+                    - link "Arts & Photography" [ref=f4e1439] [cursor=pointer]:
+                      - /url: /s?k=AMPP+NACE+coating+inspector+CIP+exam&i=stripbooks&rh=n%3A283155%2Cn%3A1&dc&qid=1786347256&rnid=283155&ref=sr_nr_n_1&ds=v1%3AE66iXxHa9rlaxsPXRBzUVNVpw2kLJ2cvoEQ9Uptq0Jc
+                  - list
+                  - listitem [ref=f4e1440]:
+                    - link "Biographies & Memoirs" [ref=f4e1442] [cursor=pointer]:
+                      - /url: /s?k=AMPP+NACE+coating+inspector+CIP+exam&i=stripbooks&rh=n%3A283155%2Cn%3A2&dc&qid=1786347256&rnid=283155&ref=sr_nr_n_2&ds=v1%3AiAndk9rDB0yzmFOBfwBgt9CZnYjK9oGc%2BnNqmSY7aBA
+                  - list
+                  - listitem [ref=f4e1443]:
+                    - link "Business & Money" [ref=f4e1445] [cursor=pointer]:
+                      - /url: /s?k=AMPP+NACE+coating+inspector+CIP+exam&i=stripbooks&rh=n%3A283155%2Cn%3A3&dc&qid=1786347256&rnid=283155&ref=sr_nr_n_3&ds=v1%3AwxPKFyklL6WInqbznUWnwEF0MFZ9KRqqTgBhJaRVpgk
+                  - list
+                  - listitem [ref=f4e1446]:
+                    - link "Calendars" [ref=f4e1448] [cursor=pointer]:
+                      - /url: /s?k=AMPP+NACE+coating+inspector+CIP+exam&i=stripbooks&rh=n%3A283155%2Cn%3A3248857011&dc&qid=1786347256&rnid=283155&ref=sr_nr_n_4&ds=v1%3A6KAQopajMCyn5l%2BBItho17UEdD2GrF6kZfWu3%2BR4r5E
+                  - list
+                  - listitem [ref=f4e1449]:
+                    - link "Children's Books" [ref=f4e1451] [cursor=pointer]:
+                      - /url: /s?k=AMPP+NACE+coating+inspector+CIP+exam&i=stripbooks&rh=n%3A283155%2Cn%3A4&dc&qid=1786347256&rnid=283155&ref=sr_nr_n_5&ds=v1%3AvslLjBITfXC%2F%2BIVm7R6UzMOUAplfrhV35Ygu5r2FTMQ
+                  - list
+                  - listitem [ref=f4e1452]:
+                    - link "Comics & Graphic Novels" [ref=f4e1454] [cursor=pointer]:
+                      - /url: /s?k=AMPP+NACE+coating+inspector+CIP+exam&i=stripbooks&rh=n%3A283155%2Cn%3A4366&dc&qid=1786347256&rnid=283155&ref=sr_nr_n_6&ds=v1%3A1jydA5KbtXNHvSBMMy3rxiJQMHdT1j5un6z22UzkK%2Fk
+                  - list
+                  - listitem [ref=f4e1455]:
+                    - link "Computers & Technology" [ref=f4e1457] [cursor=pointer]:
+                      - /url: /s?k=AMPP+NACE+coating+inspector+CIP+exam&i=stripbooks&rh=n%3A283155%2Cn%3A5&dc&qid=1786347256&rnid=283155&ref=sr_nr_n_7&ds=v1%3ASsf7RZpujXqS9tYvaBh5a0rmgbF%2Fe5%2BatIvloGczgEg
+                  - list
+                  - listitem [ref=f4e1458]:
+                    - link "Cookbooks, Food & Wine" [ref=f4e1460] [cursor=pointer]:
+                      - /url: /s?k=AMPP+NACE+coating+inspector+CIP+exam&i=stripbooks&rh=n%3A283155%2Cn%3A6&dc&qid=1786347256&rnid=283155&ref=sr_nr_n_8&ds=v1%3Ap%2FMnr9YfD4teV7O1CPq81Czw%2BTOpRAvMWsEJAuotvzs
+                  - list
+                  - listitem [ref=f4e1461]:
+                    - link "Crafts, Hobbies & Home" [ref=f4e1463] [cursor=pointer]:
+                      - /url: /s?k=AMPP+NACE+coating+inspector+CIP+exam&i=stripbooks&rh=n%3A283155%2Cn%3A48&dc&qid=1786347256&rnid=283155&ref=sr_nr_n_9&ds=v1%3AXuLl6UnMMqKqc%2FLMUsuhtmYwfmTuKzLTsq30mgLm34E
+                  - list
+                  - listitem [ref=f4e1464]:
+                    - link "Education & Teaching" [ref=f4e1466] [cursor=pointer]:
+                      - /url: /s?k=AMPP+NACE+coating+inspector+CIP+exam&i=stripbooks&rh=n%3A283155%2Cn%3A8975347011&dc&qid=1786347256&rnid=283155&ref=sr_nr_n_10&ds=v1%3AtHLnZxm%2Bd91ha6ItY%2BlW%2FRVIl%2FScMV9b6BBGb5jTA7w
+                  - list
+                  - listitem [ref=f4e1467]:
+                    - link "Engineering & Transportation" [ref=f4e1469] [cursor=pointer]:
+                      - /url: /s?k=AMPP+NACE+coating+inspector+CIP+exam&i=stripbooks&rh=n%3A283155%2Cn%3A173507&dc&qid=1786347256&rnid=283155&ref=sr_nr_n_11&ds=v1%3ATLvGD32dpamOE9%2F6OSsK5IQpO5HS2oTwEnrJBWiaen0
+                  - list
+                  - listitem [ref=f4e1470]:
+                    - link "Health, Fitness & Dieting" [ref=f4e1472] [cursor=pointer]:
+                      - /url: /s?k=AMPP+NACE+coating+inspector+CIP+exam&i=stripbooks&rh=n%3A283155%2Cn%3A10&dc&qid=1786347256&rnid=283155&ref=sr_nr_n_12&ds=v1%3AhYxUTo73AofFMJmxS%2Bol0UZLKjoT2t6HO7%2FJ%2BPM9xrk
+                  - list
+                  - listitem [ref=f4e1473]:
+                    - link "History" [ref=f4e1475] [cursor=pointer]:
+                      - /url: /s?k=AMPP+NACE+coating+inspector+CIP+exam&i=stripbooks&rh=n%3A283155%2Cn%3A9&dc&qid=1786347256&rnid=283155&ref=sr_nr_n_13&ds=v1%3AzNADvpo%2Ftr7KLHyJtZy5amABMDbDOnhXJGqhVEA91A0
+                  - list
+                  - listitem [ref=f4e1476]:
+                    - link "Humor & Entertainment" [ref=f4e1478] [cursor=pointer]:
+                      - /url: /s?k=AMPP+NACE+coating+inspector+CIP+exam&i=stripbooks&rh=n%3A283155%2Cn%3A86&dc&qid=1786347256&rnid=283155&ref=sr_nr_n_14&ds=v1%3AN1u%2B8tnzxOFd6JvtOLWEY%2FC3MdQXYiUR8%2FYQggt%2FKS0
+                  - list
+                  - listitem [ref=f4e1479]:
+                    - link "Law" [ref=f4e1481] [cursor=pointer]:
+                      - /url: /s?k=AMPP+NACE+coating+inspector+CIP+exam&i=stripbooks&rh=n%3A283155%2Cn%3A10777&dc&qid=1786347256&rnid=283155&ref=sr_nr_n_15&ds=v1%3A9cbyNoC1ueymqW2XZ%2BBzq%2FE%2FEpVkKbtxGyjN8FnsBdo
+                  - list
+                  - listitem [ref=f4e1482]:
+                    - link "LGBTQ+ Books" [ref=f4e1484] [cursor=pointer]:
+                      - /url: /s?k=AMPP+NACE+coating+inspector+CIP+exam&i=stripbooks&rh=n%3A283155%2Cn%3A301889&dc&qid=1786347256&rnid=283155&ref=sr_nr_n_16&ds=v1%3APUGzSymwLoRwk4aFuKMopPcGvLz5rUGN1oX39dyNHgc
+                  - list
+                  - listitem [ref=f4e1485]:
+                    - link "Literature & Fiction" [ref=f4e1487] [cursor=pointer]:
+                      - /url: /s?k=AMPP+NACE+coating+inspector+CIP+exam&i=stripbooks&rh=n%3A283155%2Cn%3A17&dc&qid=1786347256&rnid=283155&ref=sr_nr_n_17&ds=v1%3AaRwDSQuAw1tWp3jEn1AUbRcl07NnNe8h0zyY73WByqs
+                  - list
+                  - listitem [ref=f4e1488]:
+                    - link "Medical Books" [ref=f4e1490] [cursor=pointer]:
+                      - /url: /s?k=AMPP+NACE+coating+inspector+CIP+exam&i=stripbooks&rh=n%3A283155%2Cn%3A173514&dc&qid=1786347256&rnid=283155&ref=sr_nr_n_18&ds=v1%3AB3uPtbYgTFhQuwWDuJX6emuRhmGj0%2B5QT7PNMTeqIgM
+                  - list
+                  - listitem [ref=f4e1491]:
+                    - link "Mystery, Thriller & Suspense" [ref=f4e1493] [cursor=pointer]:
+                      - /url: /s?k=AMPP+NACE+coating+inspector+CIP+exam&i=stripbooks&rh=n%3A283155%2Cn%3A18&dc&qid=1786347256&rnid=283155&ref=sr_nr_n_19&ds=v1%3AuXG01AO4NvPkHHmEudMIzRwM9ZZ7E0HJu3kTxbQwZ1Q
+                  - list
+                  - listitem [ref=f4e1494]:
+                    - link "Parenting & Relationships" [ref=f4e1496] [cursor=pointer]:
+                      - /url: /s?k=AMPP+NACE+coating+inspector+CIP+exam&i=stripbooks&rh=n%3A283155%2Cn%3A20&dc&qid=1786347256&rnid=283155&ref=sr_nr_n_20&ds=v1%3A8HbGsPDwkEI2YxQDtfBg7ICg%2FOIJMGS9iZs%2FZ12P72c
+                  - list
+                  - listitem [ref=f4e1497]:
+                    - link "Politics & Social Sciences" [ref=f4e1499] [cursor=pointer]:
+                      - /url: /s?k=AMPP+NACE+coating+inspector+CIP+exam&i=stripbooks&rh=n%3A283155%2Cn%3A3377866011&dc&qid=1786347256&rnid=283155&ref=sr_nr_n_21&ds=v1%3AtnKN3%2BQmIUmuGxTpmNnHa6ijPK3PUJVR%2FabiouwTBNw
+                  - list
+                  - listitem [ref=f4e1500]:
+                    - link "Reference" [ref=f4e1502] [cursor=pointer]:
+                      - /url: /s?k=AMPP+NACE+coating+inspector+CIP+exam&i=stripbooks&rh=n%3A283155%2Cn%3A21&dc&qid=1786347256&rnid=283155&ref=sr_nr_n_22&ds=v1%3AxjHVCHx8z0c0lzKD%2BpARcoJ16Veki3Z3xbaRuZKrQww
+                  - list
+                  - listitem [ref=f4e1503]:
+                    - link "Religion & Spirituality" [ref=f4e1505] [cursor=pointer]:
+                      - /url: /s?k=AMPP+NACE+coating+inspector+CIP+exam&i=stripbooks&rh=n%3A283155%2Cn%3A22&dc&qid=1786347256&rnid=283155&ref=sr_nr_n_23&ds=v1%3A6Xor1%2FSD6emWn%2B1yjvXBh%2Bx%2FSbUbS%2BqSCTqStjqSH8g
+                  - list
+                  - listitem [ref=f4e1506]:
+                    - link "Romance" [ref=f4e1508] [cursor=pointer]:
+                      - /url: /s?k=AMPP+NACE+coating+inspector+CIP+exam&i=stripbooks&rh=n%3A283155%2Cn%3A23&dc&qid=1786347256&rnid=283155&ref=sr_nr_n_24&ds=v1%3AqW8ZCXlyh7gGYFN4buL2EvX8Zl0l4HHcDee6dX%2FEIX4
+                  - list
+                  - listitem [ref=f4e1509]:
+                    - link "Science & Math" [ref=f4e1511] [cursor=pointer]:
+                      - /url: /s?k=AMPP+NACE+coating+inspector+CIP+exam&i=stripbooks&rh=n%3A283155%2Cn%3A75&dc&qid=1786347256&rnid=283155&ref=sr_nr_n_25&ds=v1%3ABpj2VLNUd18sGEBSjGLAVLfuSlisAMI20SDAOpfeup4
+                  - list
+                  - listitem [ref=f4e1512]:
+                    - link "Science Fiction & Fantasy" [ref=f4e1514] [cursor=pointer]:
+                      - /url: /s?k=AMPP+NACE+coating+inspector+CIP+exam&i=stripbooks&rh=n%3A283155%2Cn%3A25&dc&qid=1786347256&rnid=283155&ref=sr_nr_n_26&ds=v1%3AZGMpYwFI6i5zIkVdtTb91%2BhgCfMnYJP7xEGXPgH%2BHZE
+                  - list
+                  - listitem [ref=f4e1515]:
+                    - link "Self-Help" [ref=f4e1517] [cursor=pointer]:
+                      - /url: /s?k=AMPP+NACE+coating+inspector+CIP+exam&i=stripbooks&rh=n%3A283155%2Cn%3A4736&dc&qid=1786347256&rnid=283155&ref=sr_nr_n_27&ds=v1%3AjqAiBmIgCZFuz%2BpqlSvBcta6oML8Gx6SGo54wiJzmb8
+                  - list
+                  - listitem [ref=f4e1518]:
+                    - link "Sports & Outdoors" [ref=f4e1520] [cursor=pointer]:
+                      - /url: /s?k=AMPP+NACE+coating+inspector+CIP+exam&i=stripbooks&rh=n%3A283155%2Cn%3A26&dc&qid=1786347256&rnid=283155&ref=sr_nr_n_28&ds=v1%3ADshdHTiyGhZs6HNBXgSAhodKKW5n2A6e190eUMSGz4c
+                  - list
+                  - listitem [ref=f4e1521]:
+                    - link "Teen & Young Adult" [ref=f4e1523] [cursor=pointer]:
+                      - /url: /s?k=AMPP+NACE+coating+inspector+CIP+exam&i=stripbooks&rh=n%3A283155%2Cn%3A28&dc&qid=1786347256&rnid=283155&ref=sr_nr_n_29&ds=v1%3AOOe8dBZxuBFGj3XaerISfHrjfxdnGtBNJa9peaUXI3k
+                  - list
+                  - listitem [ref=f4e1524]:
+                    - link "Test Preparation" [ref=f4e1526] [cursor=pointer]:
+                      - /url: /s?k=AMPP+NACE+coating+inspector+CIP+exam&i=stripbooks&rh=n%3A283155%2Cn%3A5267710011&dc&qid=1786347256&rnid=283155&ref=sr_nr_n_30&ds=v1%3AHvvsbYDwMbd4B%2FmtaP2auDs%2B16lb8gR7K1TFZtUwDU4
+                  - list
+                  - listitem [ref=f4e1527]:
+                    - link "Travel" [ref=f4e1529] [cursor=pointer]:
+                      - /url: /s?k=AMPP+NACE+coating+inspector+CIP+exam&i=stripbooks&rh=n%3A283155%2Cn%3A27&dc&qid=1786347256&rnid=283155&ref=sr_nr_n_31&ds=v1%3AVEHX6ALsDCf7trguXHl12G7Tl5TkSgCqBHumL6jDKD4
+                  - list
+    - complementary "Your recently viewed items and featured recommendations"
+    - generic [ref=f4e1530]:
+      - button "Back to top" [ref=f4e1531] [cursor=pointer]
+      - generic [ref=f4e1533]:
+        - generic [ref=f4e1534]:
+          - heading "Get to Know Us" [level=6] [ref=f4e1535]
+          - list [ref=f4e1536]:
+            - listitem [ref=f4e1537]:
+              - link "Careers" [ref=f4e1538] [cursor=pointer]:
+                - /url: https://www.amazon.jobs
+            - listitem [ref=f4e1539]:
+              - link "Blog" [ref=f4e1540] [cursor=pointer]:
+                - /url: https://blog.aboutamazon.com/?utm_source=gateway&utm_medium=footer
+            - listitem [ref=f4e1541]:
+              - link "About Amazon" [ref=f4e1542] [cursor=pointer]:
+                - /url: https://www.aboutamazon.com/?utm_source=gateway&utm_medium=footer
+            - listitem [ref=f4e1543]:
+              - link "Investor Relations" [ref=f4e1544] [cursor=pointer]:
+                - /url: https://www.amazon.com/ir
+            - listitem [ref=f4e1545]:
+              - link "Amazon Devices" [ref=f4e1546] [cursor=pointer]:
+                - /url: /gp/browse.html?node=2102313011&ref_=footer_devices
+            - listitem [ref=f4e1547]:
+              - link "Amazon Science" [ref=f4e1548] [cursor=pointer]:
+                - /url: https://www.amazon.science
+        - generic [ref=f4e1550]:
+          - heading "Make Money with Us" [level=6] [ref=f4e1551]
+          - list [ref=f4e1552]:
+            - listitem [ref=f4e1553]:
+              - link "Sell products on Amazon" [ref=f4e1554] [cursor=pointer]:
+                - /url: https://services.amazon.com/sell.html?ld=AZFSSOA&ref_=footer_soa
+            - listitem [ref=f4e1555]:
+              - link "Sell on Amazon Business" [ref=f4e1556] [cursor=pointer]:
+                - /url: https://services.amazon.com/amazon-business.html?ld=usb2bunifooter&ref_=footer_b2b
+            - listitem [ref=f4e1557]:
+              - link "Sell apps on Amazon" [ref=f4e1558] [cursor=pointer]:
+                - /url: https://developer.amazon.com
+            - listitem [ref=f4e1559]:
+              - link "Become an Affiliate" [ref=f4e1560] [cursor=pointer]:
+                - /url: https://affiliate-program.amazon.com/
+            - listitem [ref=f4e1561]:
+              - link "Advertise Your Products" [ref=f4e1562] [cursor=pointer]:
+                - /url: https://advertising.amazon.com/?ref=ext_amzn_ftr
+            - listitem [ref=f4e1563]:
+              - link "Self-Publish with Us" [ref=f4e1564] [cursor=pointer]:
+                - /url: /gp/seller-account/mm-summary-page.html?ld=AZFooterSelfPublish&topic=200260520&ref_=footer_publishing
+            - listitem [ref=f4e1565]:
+              - link "Host an Amazon Hub" [ref=f4e1566] [cursor=pointer]:
+                - /url: https://go.thehub-amazon.com/amazon-hub-locker
+            - listitem [ref=f4e1567]:
+              - text: ›
+              - link "See More Make Money with Us" [ref=f4e1568] [cursor=pointer]:
+                - /url: /b/?node=18190131011&ld=AZUSSOA-seemore&ref_=footer_seemore
+        - generic [ref=f4e1570]:
+          - heading "Amazon Payment Products" [level=6] [ref=f4e1571]
+          - list [ref=f4e1572]:
+            - listitem [ref=f4e1573]:
+              - link "Amazon Business Card" [ref=f4e1574] [cursor=pointer]:
+                - /url: /dp/B07984JN3L?plattr=ACOMFO&ie=UTF-8
+            - listitem [ref=f4e1575]:
+              - link "Shop with Points" [ref=f4e1576] [cursor=pointer]:
+                - /url: /gp/browse.html?node=16218619011&ref_=footer_swp
+            - listitem [ref=f4e1577]:
+              - link "Reload Your Balance" [ref=f4e1578] [cursor=pointer]:
+                - /url: /dp/B0CHTVMXZJ?th=1?ref_=footer_reload_us
+            - listitem [ref=f4e1579]:
+              - link "Amazon Currency Converter" [ref=f4e1580] [cursor=pointer]:
+                - /url: /gp/browse.html?node=388305011&ref_=footer_tfx
+        - generic [ref=f4e1582]:
+          - heading "Let Us Help You" [level=6] [ref=f4e1583]
+          - list [ref=f4e1584]:
+            - listitem [ref=f4e1585]:
+              - link "Your Account" [ref=f4e1586] [cursor=pointer]:
+                - /url: https://www.amazon.com/gp/css/homepage.html?ref_=footer_ya
+            - listitem [ref=f4e1587]:
+              - link "Your Orders" [ref=f4e1588] [cursor=pointer]:
+                - /url: https://www.amazon.com/gp/css/order-history?ref_=footer_yo
+            - listitem [ref=f4e1589]:
+              - link "Shipping Rates & Policies" [ref=f4e1590] [cursor=pointer]:
+                - /url: /gp/help/customer/display.html?nodeId=468520&ref_=footer_shiprates
+            - listitem [ref=f4e1591]:
+              - link "Returns & Replacements" [ref=f4e1592] [cursor=pointer]:
+                - /url: /gp/css/returns/homepage.html?ref_=footer_hy_f_4
+            - listitem [ref=f4e1593]:
+              - link "Manage Your Content and Devices" [ref=f4e1594] [cursor=pointer]:
+                - /url: /gp/digital/fiona/manage?ref_=footer_myk
+            - listitem [ref=f4e1595]:
+              - link "Help" [ref=f4e1596] [cursor=pointer]:
+                - /url: /gp/help/customer/display.html?nodeId=508510&ref_=footer_gw_m_b_he
+      - generic [ref=f4e1598]:
+        - link "Amazon US Home" [ref=f4e1601] [cursor=pointer]:
+          - /url: /?ref_=footer_logo
+        - generic [ref=f4e1604]:
+          - generic [ref=f4e1605]:
+            - link "Choose a language for shopping. Current selection is English." [ref=f4e1606] [cursor=pointer]:
+              - /url: /customer-preferences/edit?ie=UTF8&preferencesReturnUrl=%2F&ref_=footer_lang
+              - generic [ref=f4e1608]: English
+            - button "Expand to Change Language or Country" [ref=f4e1609] [cursor=pointer]
+          - link "₹ INR - Indian Rupee" [ref=f4e1610] [cursor=pointer]:
+            - /url: /customer-preferences/edit?ie=UTF8&ref_=footer_cop&preferencesReturnUrl=%2Fs%3Fk%3DAMPP%2BNACE%2Bcoating%2Binspector%2BCIP%2Bexam%26i%3Dstripbookss
+            - generic [ref=f4e1611]: ₹
+            - generic [ref=f4e1612]: INR - Indian Rupee
+          - button "Choose a country/region for shopping. The current selection is United States." [ref=f4e1613] [cursor=pointer]:
+            - generic [ref=f4e1615]: United States
+      - navigation "More on Amazon" [ref=f4e1616]:
+        - generic "More on Amazon" [ref=f4e1617]:
+          - list [ref=f4e1618]:
+            - listitem [ref=f4e1619]:
+              - link [ref=f4e1620] [cursor=pointer]:
+                - /url: https://music.amazon.com?ref=dm_aff_amz_com
+                - heading "Amazon Music" [level=5] [ref=f4e1621]
+                - generic [ref=f4e1622]: Stream millionsof songs
+            - listitem [ref=f4e1623]
+            - listitem [ref=f4e1624]:
+              - link [ref=f4e1625] [cursor=pointer]:
+                - /url: https://advertising.amazon.com/?ref=footer_advtsing_amzn_com
+                - heading "Amazon Ads" [level=5] [ref=f4e1626]
+                - generic [ref=f4e1627]: Reach customerswherever theyspend their time
+            - listitem [ref=f4e1628]
+            - listitem [ref=f4e1629]:
+              - link [ref=f4e1630] [cursor=pointer]:
+                - /url: https://www.6pm.com
+                - heading "6pm" [level=5] [ref=f4e1631]
+                - generic [ref=f4e1632]: Score dealson fashion brands
+            - listitem [ref=f4e1633]
+            - listitem [ref=f4e1634]:
+              - link [ref=f4e1635] [cursor=pointer]:
+                - /url: https://www.abebooks.com
+                - heading "AbeBooks" [level=5] [ref=f4e1636]
+                - generic [ref=f4e1637]: Books, art& collectibles
+            - listitem [ref=f4e1638]
+            - listitem [ref=f4e1639]:
+              - link [ref=f4e1640] [cursor=pointer]:
+                - /url: https://www.acx.com/
+                - heading "ACX" [level=5] [ref=f4e1641]
+                - generic [ref=f4e1642]: Audiobook PublishingMade Easy
+            - listitem [ref=f4e1643]
+            - listitem [ref=f4e1644]:
+              - link "Sell on Amazon Start a Selling Account" [ref=f4e1645] [cursor=pointer]:
+                - /url: https://sell.amazon.com/?ld=AZUSSOA-footer-aff&ref_=footer_sell
+                - heading "Sell on Amazon" [level=5] [ref=f4e1646]
+                - generic [ref=f4e1647]: Start a Selling Account
+            - listitem [ref=f4e1648]
+            - listitem [ref=f4e1649]:
+              - link [ref=f4e1650] [cursor=pointer]:
+                - /url: https://www.veeqo.com/?utm_source=amazon&utm_medium=website&utm_campaign=footer
+                - heading "Veeqo" [level=5] [ref=f4e1651]
+                - generic [ref=f4e1652]: Shipping SoftwareInventory Management
+          - list [ref=f4e1653]:
+            - listitem [ref=f4e1654]:
+              - link [ref=f4e1655] [cursor=pointer]:
+                - /url: /business?ref_=footer_retail_b2b
+                - heading "Amazon Business" [level=5] [ref=f4e1656]
+                - generic [ref=f4e1657]: Everything ForYour Business
+            - listitem [ref=f4e1658]
+            - listitem [ref=f4e1659]:
+              - link [ref=f4e1660] [cursor=pointer]:
+                - /url: /gp/browse.html?node=20338496011&ref_=footer_amazonglobal
+                - heading "AmazonGlobal" [level=5] [ref=f4e1661]
+                - generic [ref=f4e1662]: Ship OrdersInternationally
+            - listitem [ref=f4e1663]
+            - listitem [ref=f4e1664]:
+              - link [ref=f4e1665] [cursor=pointer]:
+                - /url: https://aws.amazon.com/what-is-cloud-computing/?sc_channel=EL&sc_campaign=amazonfooter
+                - heading "Amazon Web Services" [level=5] [ref=f4e1666]
+                - generic [ref=f4e1667]: Scalable CloudComputing Services
+            - listitem [ref=f4e1668]
+            - listitem [ref=f4e1669]:
+              - link [ref=f4e1670] [cursor=pointer]:
+                - /url: https://www.audible.com
+                - heading "Audible" [level=5] [ref=f4e1671]
+                - generic [ref=f4e1672]: Listen to Books & OriginalAudio Performances
+            - listitem [ref=f4e1673]
+            - listitem [ref=f4e1674]:
+              - link [ref=f4e1675] [cursor=pointer]:
+                - /url: https://www.boxofficemojo.com/?ref_=amzn_nav_ftr
+                - heading "Box Office Mojo" [level=5] [ref=f4e1676]
+                - generic [ref=f4e1677]: Find MovieBox Office Data
+            - listitem [ref=f4e1678]
+            - listitem [ref=f4e1679]:
+              - link [ref=f4e1680] [cursor=pointer]:
+                - /url: https://www.goodreads.com
+                - heading "Goodreads" [level=5] [ref=f4e1681]
+                - generic [ref=f4e1682]: Book reviews& recommendations
+            - listitem [ref=f4e1683]
+            - listitem [ref=f4e1684]:
+              - link [ref=f4e1685] [cursor=pointer]:
+                - /url: https://www.imdb.com
+                - heading "IMDb" [level=5] [ref=f4e1686]
+                - generic [ref=f4e1687]: Movies, TV& Celebrities
+          - list [ref=f4e1688]:
+            - listitem [ref=f4e1689]:
+              - link [ref=f4e1690] [cursor=pointer]:
+                - /url: https://pro.imdb.com?ref_=amzn_nav_ftr
+                - heading "IMDbPro" [level=5] [ref=f4e1691]
+                - generic [ref=f4e1692]: Get Info EntertainmentProfessionals Need
+            - listitem [ref=f4e1693]
+            - listitem [ref=f4e1694]:
+              - link [ref=f4e1695] [cursor=pointer]:
+                - /url: https://kdp.amazon.com
+                - heading "Kindle Direct Publishing" [level=5] [ref=f4e1696]
+                - generic [ref=f4e1697]: Indie Digital & Print PublishingMade Easy
+            - listitem [ref=f4e1698]
+            - listitem [ref=f4e1699]:
+              - link [ref=f4e1700] [cursor=pointer]:
+                - /url: https://videodirect.amazon.com/home/landing
+                - heading "Prime Video Direct" [level=5] [ref=f4e1701]
+                - generic [ref=f4e1702]: Video DistributionMade Easy
+            - listitem [ref=f4e1703]
+            - listitem [ref=f4e1704]:
+              - link [ref=f4e1705] [cursor=pointer]:
+                - /url: https://www.shopbop.com
+                - heading "Shopbop" [level=5] [ref=f4e1706]
+                - generic [ref=f4e1707]: DesignerFashion Brands
+            - listitem [ref=f4e1708]
+            - listitem [ref=f4e1709]:
+              - link [ref=f4e1710] [cursor=pointer]:
+                - /url: https://www.woot.com/
+                - heading "Woot!" [level=5] [ref=f4e1711]
+                - generic [ref=f4e1712]: Deals and Shenanigans
+            - listitem [ref=f4e1713]
+            - listitem [ref=f4e1714]:
+              - link [ref=f4e1715] [cursor=pointer]:
+                - /url: https://www.zappos.com
+                - heading "Zappos" [level=5] [ref=f4e1716]
+                - generic [ref=f4e1717]: Shoes &Clothing
+            - listitem [ref=f4e1718]
+            - listitem [ref=f4e1719]:
+              - link [ref=f4e1720] [cursor=pointer]:
+                - /url: https://ring.com
+                - heading "Ring" [level=5] [ref=f4e1721]
+                - generic [ref=f4e1722]: Smart HomeSecurity Systems
+          - list [ref=f4e1723]:
+            - listitem [ref=f4e1724]
+            - listitem [ref=f4e1725]
+            - listitem [ref=f4e1726]:
+              - link [ref=f4e1727] [cursor=pointer]:
+                - /url: https://eero.com/
+                - heading "eero WiFi" [level=5] [ref=f4e1728]
+                - generic [ref=f4e1729]: Stream 4K Videoin Every Room
+            - listitem [ref=f4e1730]
+            - listitem [ref=f4e1731]:
+              - link [ref=f4e1732] [cursor=pointer]:
+                - /url: https://blinkforhome.com/?ref=nav_footer
+                - heading "Blink" [level=5] [ref=f4e1733]
+                - generic [ref=f4e1734]: Smart Securityfor Every Home
+            - listitem [ref=f4e1735]
+            - listitem [ref=f4e1736]:
+              - link [ref=f4e1737] [cursor=pointer]:
+                - /url: https://shop.ring.com/pages/neighbors-app
+                - heading "Neighbors App" [level=5] [ref=f4e1738]
+                - generic [ref=f4e1739]: Real-Time Crime& Safety Alerts
+            - listitem [ref=f4e1740]
+            - listitem [ref=f4e1741]:
+              - link "PillPack Pharmacy Simplified" [ref=f4e1742] [cursor=pointer]:
+                - /url: https://www.pillpack.com
+                - heading "PillPack" [level=5] [ref=f4e1743]
+                - generic [ref=f4e1744]: Pharmacy Simplified
+            - listitem [ref=f4e1745]
+            - listitem [ref=f4e1746]
+            - listitem [ref=f4e1747]
+            - listitem [ref=f4e1748]
+      - generic [ref=f4e1749]:
+        - list [ref=f4e1750]:
+          - listitem [ref=f4e1751]:
+            - link "Conditions of Use" [ref=f4e1752] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?nodeId=508088&ref_=footer_cou
+          - listitem [ref=f4e1753]:
+            - link "Privacy Notice" [ref=f4e1754] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ&ref_=footer_privacy
+          - listitem [ref=f4e1755]:
+            - link "Consumer Health Data Privacy Disclosure" [ref=f4e1756] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?ie=UTF8&nodeId=TnACMrGVghHocjL8KB&ref_=footer_consumer_health_data_privacy
+          - listitem [ref=f4e1757]:
+            - link "Your Ads Privacy Choices" [ref=f4e1758] [cursor=pointer]:
+              - /url: /privacyprefs?ref_=footer_iba
+          - listitem [ref=f4e1759]
+        - generic [ref=f4e1761]: © 1996-2026, Amazon.com, Inc. or its affiliates
+    - iframe [ref=f4e1764]:
+      - iframe [ref=f6e2]:
+        
+  - generic: "Test: amzn-nv-flyout-healthy-choice"
+  - generic: "Test: nav-rufus-disc-txt"
+  - generic: "Test: a-truncate-cut"
+  - generic: "Test: sp-cc-wrapper"
+  - generic: "Test: .mo-wp"
+  - generic: "Test: .a-image-container"
+  - generic: "Test: sp-cc"
+  - generic: "Test: .amzn-box-inner"
+  - generic: "Test: .js-order-card"
+  - generic: "Test: pldn-deep-link"
+  - generic: "Test: add-to-cart-btn"
+  - generic: "Test: amzn-nav-app-banner-container"
+  - generic: "Test: .sparkle-container"

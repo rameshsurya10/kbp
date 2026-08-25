@@ -1,0 +1,1404 @@
+- generic [active] [ref=f12e1]:
+  - generic [ref=f12e2]:
+    - navigation "Shortcuts menu" [ref=f12e3]:
+      - heading "Skip to" [level=2] [ref=f12e4]
+      - list "Skip to" [ref=f12e5]:
+        - listitem [ref=f12e6]:
+          - link "main content" [ref=f12e7] [cursor=pointer]:
+            - /url: "#skippedLink"
+            - text: Main content
+        - listitem [ref=f12e8]:
+          - link "Results" [ref=f12e9] [cursor=pointer]:
+            - /url: .s-asin a:has(h2)
+        - listitem [ref=f12e10]:
+          - link "Filters" [ref=f12e11] [cursor=pointer]:
+            - /url: "#s-refinements > div.a-section > div:first-child"
+      - separator [ref=f12e12]
+      - heading "Keyboard shortcuts" [level=2] [ref=f12e13]
+      - list "Keyboard shortcuts" [ref=f12e14]:
+        - listitem [ref=f12e15]:
+          - link "Search, alt, forward slash" [ref=f12e16] [cursor=pointer]:
+            - /url: javascript:void(0)
+            - generic [ref=f12e17]:
+              - generic [ref=f12e18]: Search
+              - generic [ref=f12e19]:
+                - generic [ref=f12e20]: alt
+                - generic [ref=f12e21]: +
+                - generic [ref=f12e22]: /
+        - listitem [ref=f12e23]:
+          - link "Cart, shift, alt, c" [ref=f12e24] [cursor=pointer]:
+            - /url: javascript:void(0)
+            - generic [ref=f12e25]:
+              - generic [ref=f12e26]: Cart
+              - generic [ref=f12e27]:
+                - generic [ref=f12e28]: shift
+                - generic [ref=f12e29]: +
+                - generic [ref=f12e30]: alt
+                - generic [ref=f12e31]: +
+                - generic [ref=f12e32]: C
+        - listitem [ref=f12e33]:
+          - link "Home, shift, alt, h" [ref=f12e34] [cursor=pointer]:
+            - /url: javascript:void(0)
+            - generic [ref=f12e35]:
+              - generic [ref=f12e36]: Home
+              - generic [ref=f12e37]:
+                - generic [ref=f12e38]: shift
+                - generic [ref=f12e39]: +
+                - generic [ref=f12e40]: alt
+                - generic [ref=f12e41]: +
+                - generic [ref=f12e42]: H
+        - listitem [ref=f12e43]:
+          - link "Your orders, shift, alt, o" [ref=f12e44] [cursor=pointer]:
+            - /url: javascript:void(0)
+            - generic [ref=f12e45]:
+              - generic [ref=f12e46]: Orders
+              - generic [ref=f12e47]:
+                - generic [ref=f12e48]: shift
+                - generic [ref=f12e49]: +
+                - generic [ref=f12e50]: alt
+                - generic [ref=f12e51]: +
+                - generic [ref=f12e52]: O
+        - listitem [ref=f12e53]:
+          - button "Show/hide shortcuts, shift, alt, z" [ref=f12e54] [cursor=pointer]:
+            - generic [ref=f12e55]:
+              - generic [ref=f12e56]: Show/Hide shortcuts
+              - generic [ref=f12e57]:
+                - generic [ref=f12e58]: shift
+                - generic [ref=f12e59]: +
+                - generic [ref=f12e60]: alt
+                - generic [ref=f12e61]: +
+                - generic [ref=f12e62]: Z
+      - generic [ref=f12e63]: To move between items, use your keyboard's up or down arrows.
+    - banner [ref=f12e69]:
+      - navigation "Primary" [ref=f12e70]:
+        - generic [ref=f12e71]:
+          - generic [ref=f12e72]:
+            - link "Amazon" [ref=f12e74] [cursor=pointer]:
+              - /url: /ref=nav_logo
+            - button "Deliver to India" [ref=f12e77] [cursor=pointer]:
+              - generic [ref=f12e79]:
+                - generic [ref=f12e80]: Deliver to
+                - generic [ref=f12e81]: India
+          - search [ref=f12e84]:
+            - generic [ref=f12e87]:
+              - generic [ref=f12e88]: Books
+              - combobox "Select the department you want to search in" [ref=f12e91] [cursor=pointer]:
+                - option "All Departments"
+                - option "Arts & Crafts"
+                - option "Automotive"
+                - option "Baby"
+                - option "Beauty & Personal Care"
+                - option "Books" [selected]
+                - option "Boys' Fashion"
+                - option "Computers"
+                - option "Deals"
+                - option "Digital Music"
+                - option "Electronics"
+                - option "Girls' Fashion"
+                - option "Health & Household"
+                - option "Home & Kitchen"
+                - option "Industrial & Scientific"
+                - option "Kindle Store"
+                - option "Luggage"
+                - option "Men's Fashion"
+                - option "Movies & TV"
+                - option "Music, CDs & Vinyl"
+                - option "Pet Supplies"
+                - option "Prime Video"
+                - option "Software"
+                - option "Sports & Outdoors"
+                - option "Tools & Home Improvement"
+                - option "Toys & Games"
+                - option "Video Games"
+                - option "Women's Fashion"
+            - searchbox "Search Amazon" [ref=f12e94]: backflow tester certification exam
+            - generic "Go" [ref=f12e97] [cursor=pointer]:
+              - button "Go" [ref=f12e98]
+          - generic [ref=f12e100]:
+            - generic [ref=f12e101]:
+              - link "Choose a language for shopping in Amazon United States. The current selection is English (EN)." [ref=f12e102] [cursor=pointer]:
+                - /url: /customer-preferences/edit?ie=UTF8&preferencesReturnUrl=%2F&ref_=topnav_lang_ais
+                - generic [ref=f12e105]:
+                  - img "United States" [ref=f12e106]
+                  - generic [ref=f12e107]: EN
+              - button "Expand to Change Language or Country" [ref=f12e108] [cursor=pointer]
+            - generic [ref=f12e109]:
+              - link "Hello, sign in Account & Lists" [ref=f12e110] [cursor=pointer]:
+                - /url: https://www.amazon.com/ap/signin?openid.return_to=https%3A%2F%2Fwww.amazon.com%2Fs%3Fk%3Dbackflow%2Btester%2Bcertification%2Bexam%26i%3Dstripbooks%26ref_%3Dnav_ya_signin&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=usflex&openid.mode=checkid_setup&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0
+                - generic [ref=f12e111]: Hello, sign in
+                - generic [ref=f12e113]: Account & Lists
+              - button "Expand Account and Lists" [ref=f12e114] [cursor=pointer]
+            - link "Returns & Orders" [ref=f12e115] [cursor=pointer]:
+              - /url: /gp/css/order-history?ref_=nav_orders_first
+              - generic [ref=f12e116]: Returns
+              - generic [ref=f12e117]: "& Orders"
+            - link "0 items in cart" [ref=f12e118] [cursor=pointer]:
+              - /url: /gp/cart/view.html?ref_=nav_cart
+              - generic [ref=f12e119]: "0"
+        - generic [ref=f12e125]:
+          - link "Sign in" [ref=f12e126] [cursor=pointer]:
+            - /url: https://www.amazon.com/ap/signin?openid.return_to=https%3A%2F%2Fwww.amazon.com%2Fs%3Fk%3Dbackflow%2Btester%2Bcertification%2Bexam%26i%3Dstripbooks%26ref_%3Dnav_custrec_signin&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=usflex&openid.mode=checkid_setup&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0
+          - generic [ref=f12e128]:
+            - text: New customer?
+            - link "New to Amazon? Start here to create an account" [ref=f12e129] [cursor=pointer]:
+              - /url: https://www.amazon.com/ap/register?openid.return_to=https%3A%2F%2Fwww.amazon.com%2Fs%2F%3F_encoding%3DUTF8%26i%3Dstripbooks%26k%3Dbackflow%2520tester%2520certification%2520exam%26ref_%3Dnav_custrec_newcust&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=usflex&openid.mode=checkid_setup&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0
+              - text: Start here.
+        - generic [ref=f12e134]:
+          - button "Open All Categories Menu" [ref=f12e136] [cursor=pointer]:
+            - generic [ref=f12e138]: All
+          - list [ref=f12e142]:
+            - listitem [ref=f12e143]:
+              - link "Today's Deals" [ref=f12e145] [cursor=pointer]:
+                - /url: /gp/goldbox?ref_=nav_cs_gb
+            - listitem [ref=f12e146]:
+              - link "Prime Video" [ref=f12e148] [cursor=pointer]:
+                - /url: /Amazon-Video/b/?ie=UTF8&node=2858778011&ref_=nav_cs_prime_video
+            - listitem [ref=f12e149]:
+              - link "Gift Cards" [ref=f12e151] [cursor=pointer]:
+                - /url: /gift-cards/b/?ie=UTF8&node=2238192011&ref_=nav_cs_gc
+            - listitem [ref=f12e152]:
+              - link "Sell" [ref=f12e154] [cursor=pointer]:
+                - /url: /b/?_encoding=UTF8&ld=AZUSSOA-sell&node=12766669011&ref_=nav_cs_sell
+            - listitem [ref=f12e155]:
+              - link "Customer Service" [ref=f12e157] [cursor=pointer]:
+                - /url: /gp/help/customer/display.html?nodeId=508510&ref_=nav_cs_customerservice
+            - listitem [ref=f12e158]:
+              - link "Registry" [ref=f12e160] [cursor=pointer]:
+                - /url: /gp/browse.html?node=16115931011&ref_=nav_cs_registry
+            - link "Click to call our Disability Customer Support line, or reach us directly at 1-888-283-1678" [ref=f12e161] [cursor=pointer]:
+              - /url: /gp/help/customer/accessibility
+              - text: Disability Customer Support
+        - navigation [ref=f12e167]:
+          - generic [ref=f12e168]:
+            - link "Books" [ref=f12e169] [cursor=pointer]:
+              - /url: /amz-books/store?ref=books_dsk_sn_books-logo-1b731
+              - img "Books" [ref=f12e170]
+            - link "Shop Books" [ref=f12e173] [cursor=pointer]:
+              - /url: /amz-books/store?ref=books_dsk_sn_USF_sb
+            - button "Categories" [ref=f12e175] [cursor=pointer]
+            - button "New & Trending" [ref=f12e178] [cursor=pointer]
+            - button "Deals" [ref=f12e181] [cursor=pointer]
+            - button "More" [ref=f12e184] [cursor=pointer]
+            - button "Your Books" [ref=f12e188] [cursor=pointer]
+        - dialog [ref=f12e190]
+    - generic [ref=f12e192]:
+      - heading [level=1] [ref=f12e195]:
+        - generic [ref=f12e196]:
+          - heading "11 results for \"backflow tester certification exam\"" [level=2] [ref=f12e199]
+          - generic [ref=f12e204]:
+            - generic [ref=f12e205]: "Sort by:"
+            - combobox "Sort by:" [ref=f12e206]:
+              - option "Featured" [selected]
+              - 'option "Price: Low to High"'
+              - 'option "Price: High to Low"'
+              - option "Avg. Customer Review"
+              - option "Publication Date"
+              - option "Most reviews"
+              - option "Best Sellers"
+            - generic [ref=f12e207] [cursor=pointer]: Sort by:Featured
+      - generic [ref=f12e211]:
+        - generic [ref=f12e213]:
+          - generic [ref=f12e215]:
+            - generic [ref=f12e217]:
+              - generic [ref=f12e220]:
+                - heading "Results" [level=2] [ref=f12e221]
+                - generic [ref=f12e222]: Check each product page for other buying options.
+              - generic:
+                - list:
+                  - listitem [ref=f12e223]:
+                    - generic [ref=f12e229]:
+                      - link [ref=f12e235] [cursor=pointer]:
+                        - /url: /Backflow-Tester-Drill-Step-Step/dp/B0H9VDV85Y/ref=sr_1_1?dib=eyJ2IjoiMSJ9.r0vhKrlsZg8PEGE9jZ69YcojfrUDSPlThqD_FbvSAaSOr_KHvr3VVj7lIEw3h9W4AfweV-BYlDORly5SDg2yNQ5p5Zgwxa9LkvU6qW6qoyYMdqQoozOSNrL5P_6AfrVVM8FFBtY6lKdTKAGkPvEr-nCOWarU9jEscFictGPkKzo.6gSt2OIsGy1A_LSrMYhdNDtw2nwvAVagENt9sf4n0g0&dib_tag=se&keywords=backflow+tester+certification+exam&qid=1786347519&s=books&sr=1-1
+                      - generic [ref=f12e240]:
+                        - generic [ref=f12e241]:
+                          - link [ref=f12e242] [cursor=pointer]:
+                            - /url: /Backflow-Tester-Drill-Step-Step/dp/B0H9VDV85Y/ref=sr_1_1?dib=eyJ2IjoiMSJ9.r0vhKrlsZg8PEGE9jZ69YcojfrUDSPlThqD_FbvSAaSOr_KHvr3VVj7lIEw3h9W4AfweV-BYlDORly5SDg2yNQ5p5Zgwxa9LkvU6qW6qoyYMdqQoozOSNrL5P_6AfrVVM8FFBtY6lKdTKAGkPvEr-nCOWarU9jEscFictGPkKzo.6gSt2OIsGy1A_LSrMYhdNDtw2nwvAVagENt9sf4n0g0&dib_tag=se&keywords=backflow+tester+certification+exam&qid=1786347519&s=books&sr=1-1
+                            - 'heading "The Backflow Tester Exam Drill Book: Written Exam Questions and Step-by-Step Field Test Procedure Drills For the Backflow Prevention Assembly Tester (BPAT) Certification" [level=2] [ref=f12e243]'
+                          - generic [ref=f12e244]: by Kainda Masaru Russell | Jul 15, 2026
+                        - generic [ref=f12e248]:
+                          - generic [ref=f12e249]:
+                            - link "Paperback" [ref=f12e251] [cursor=pointer]:
+                              - /url: /Backflow-Tester-Drill-Step-Step/dp/B0H9VDV85Y/ref=sr_1_1?dib=eyJ2IjoiMSJ9.r0vhKrlsZg8PEGE9jZ69YcojfrUDSPlThqD_FbvSAaSOr_KHvr3VVj7lIEw3h9W4AfweV-BYlDORly5SDg2yNQ5p5Zgwxa9LkvU6qW6qoyYMdqQoozOSNrL5P_6AfrVVM8FFBtY6lKdTKAGkPvEr-nCOWarU9jEscFictGPkKzo.6gSt2OIsGy1A_LSrMYhdNDtw2nwvAVagENt9sf4n0g0&dib_tag=se&keywords=backflow+tester+certification+exam&qid=1786347519&s=books&sr=1-1
+                            - generic [ref=f12e253]:
+                              - generic [ref=f12e254]: Price, product page
+                              - link "INR 2,092.96" [ref=f12e255] [cursor=pointer]:
+                                - /url: /Backflow-Tester-Drill-Step-Step/dp/B0H9VDV85Y/ref=sr_1_1?dib=eyJ2IjoiMSJ9.r0vhKrlsZg8PEGE9jZ69YcojfrUDSPlThqD_FbvSAaSOr_KHvr3VVj7lIEw3h9W4AfweV-BYlDORly5SDg2yNQ5p5Zgwxa9LkvU6qW6qoyYMdqQoozOSNrL5P_6AfrVVM8FFBtY6lKdTKAGkPvEr-nCOWarU9jEscFictGPkKzo.6gSt2OIsGy1A_LSrMYhdNDtw2nwvAVagENt9sf4n0g0&dib_tag=se&keywords=backflow+tester+certification+exam&qid=1786347519&s=books&sr=1-1
+                                - generic [ref=f12e256]:
+                                  - generic [ref=f12e257]: INR 2,092.96
+                                  - generic [ref=f12e258]:
+                                    - text: INR
+                                    - generic [ref=f12e259]:
+                                      - text: 2,092
+                                      - generic [ref=f12e260]: .
+                                    - text: "96"
+                          - generic [ref=f12e261]:
+                            - generic [ref=f12e262]: INR 967.96 delivery
+                            - generic [ref=f12e268]: Ships to India
+                          - generic [ref=f12e282] [cursor=pointer]:
+                            - button "Add to cart" [ref=f12e283]
+                            - generic [ref=f12e284]: Add to cart
+                          - generic [ref=f12e287]:
+                            - separator [ref=f12e288]
+                            - link "Kindle" [ref=f12e290] [cursor=pointer]:
+                              - /url: /Backflow-Tester-Drill-Step-Step-ebook/dp/B0GX2X8GGJ/ref=sr_1_1?dib=eyJ2IjoiMSJ9.r0vhKrlsZg8PEGE9jZ69YcojfrUDSPlThqD_FbvSAaSOr_KHvr3VVj7lIEw3h9W4AfweV-BYlDORly5SDg2yNQ5p5Zgwxa9LkvU6qW6qoyYMdqQoozOSNrL5P_6AfrVVM8FFBtY6lKdTKAGkPvEr-nCOWarU9jEscFictGPkKzo.6gSt2OIsGy1A_LSrMYhdNDtw2nwvAVagENt9sf4n0g0&dib_tag=se&keywords=backflow+tester+certification+exam&qid=1786347519&s=books&sr=1-1
+                            - generic [ref=f12e292]:
+                              - generic [ref=f12e293]: Price, product page
+                              - link "INR 950.83" [ref=f12e294] [cursor=pointer]:
+                                - /url: /Backflow-Tester-Drill-Step-Step-ebook/dp/B0GX2X8GGJ/ref=sr_1_1?dib=eyJ2IjoiMSJ9.r0vhKrlsZg8PEGE9jZ69YcojfrUDSPlThqD_FbvSAaSOr_KHvr3VVj7lIEw3h9W4AfweV-BYlDORly5SDg2yNQ5p5Zgwxa9LkvU6qW6qoyYMdqQoozOSNrL5P_6AfrVVM8FFBtY6lKdTKAGkPvEr-nCOWarU9jEscFictGPkKzo.6gSt2OIsGy1A_LSrMYhdNDtw2nwvAVagENt9sf4n0g0&dib_tag=se&keywords=backflow+tester+certification+exam&qid=1786347519&s=books&sr=1-1
+                                - generic [ref=f12e295]:
+                                  - generic [ref=f12e296]: INR 950.83
+                                  - generic [ref=f12e297]:
+                                    - text: INR
+                                    - generic [ref=f12e298]:
+                                      - text: "950"
+                                      - generic [ref=f12e299]: .
+                                    - text: "83"
+                            - generic [ref=f12e304]: Available instantly
+                  - listitem [ref=f12e307]:
+                    - generic [ref=f12e313]:
+                      - link [ref=f12e319] [cursor=pointer]:
+                        - /url: /BACKFLOW-PREVENTION-ASSEMBLY-TESTER-BPAT/dp/B0GV3189KT/ref=sr_1_2?dib=eyJ2IjoiMSJ9.r0vhKrlsZg8PEGE9jZ69YcojfrUDSPlThqD_FbvSAaSOr_KHvr3VVj7lIEw3h9W4AfweV-BYlDORly5SDg2yNQ5p5Zgwxa9LkvU6qW6qoyYMdqQoozOSNrL5P_6AfrVVM8FFBtY6lKdTKAGkPvEr-nCOWarU9jEscFictGPkKzo.6gSt2OIsGy1A_LSrMYhdNDtw2nwvAVagENt9sf4n0g0&dib_tag=se&keywords=backflow+tester+certification+exam&qid=1786347519&s=books&sr=1-2
+                      - generic [ref=f12e324]:
+                        - generic [ref=f12e325]:
+                          - link [ref=f12e326] [cursor=pointer]:
+                            - /url: /BACKFLOW-PREVENTION-ASSEMBLY-TESTER-BPAT/dp/B0GV3189KT/ref=sr_1_2?dib=eyJ2IjoiMSJ9.r0vhKrlsZg8PEGE9jZ69YcojfrUDSPlThqD_FbvSAaSOr_KHvr3VVj7lIEw3h9W4AfweV-BYlDORly5SDg2yNQ5p5Zgwxa9LkvU6qW6qoyYMdqQoozOSNrL5P_6AfrVVM8FFBtY6lKdTKAGkPvEr-nCOWarU9jEscFictGPkKzo.6gSt2OIsGy1A_LSrMYhdNDtw2nwvAVagENt9sf4n0g0&dib_tag=se&keywords=backflow+tester+certification+exam&qid=1786347519&s=books&sr=1-2
+                            - 'heading "BACKFLOW PREVENTION ASSEMBLY TESTER BPAT EXAM PREP: PASS THE BPAT EXAM WITH CONFIDENT TESTING JUDGEMENT AND ZERO GUESSWORK" [level=2] [ref=f12e327]'
+                          - generic [ref=f12e328]: by DreamBridge Learning | Mar 26, 2026
+                        - generic [ref=f12e332]:
+                          - generic [ref=f12e333]:
+                            - link "Paperback" [ref=f12e335] [cursor=pointer]:
+                              - /url: /BACKFLOW-PREVENTION-ASSEMBLY-TESTER-BPAT/dp/B0GV3189KT/ref=sr_1_2?dib=eyJ2IjoiMSJ9.r0vhKrlsZg8PEGE9jZ69YcojfrUDSPlThqD_FbvSAaSOr_KHvr3VVj7lIEw3h9W4AfweV-BYlDORly5SDg2yNQ5p5Zgwxa9LkvU6qW6qoyYMdqQoozOSNrL5P_6AfrVVM8FFBtY6lKdTKAGkPvEr-nCOWarU9jEscFictGPkKzo.6gSt2OIsGy1A_LSrMYhdNDtw2nwvAVagENt9sf4n0g0&dib_tag=se&keywords=backflow+tester+certification+exam&qid=1786347519&s=books&sr=1-2
+                            - generic [ref=f12e337]:
+                              - generic [ref=f12e338]: Price, product page
+                              - 'link "INR 4,532.38 List: INR 4,757.95 List: INR 4,757.95" [ref=f12e339] [cursor=pointer]':
+                                - /url: /BACKFLOW-PREVENTION-ASSEMBLY-TESTER-BPAT/dp/B0GV3189KT/ref=sr_1_2?dib=eyJ2IjoiMSJ9.r0vhKrlsZg8PEGE9jZ69YcojfrUDSPlThqD_FbvSAaSOr_KHvr3VVj7lIEw3h9W4AfweV-BYlDORly5SDg2yNQ5p5Zgwxa9LkvU6qW6qoyYMdqQoozOSNrL5P_6AfrVVM8FFBtY6lKdTKAGkPvEr-nCOWarU9jEscFictGPkKzo.6gSt2OIsGy1A_LSrMYhdNDtw2nwvAVagENt9sf4n0g0&dib_tag=se&keywords=backflow+tester+certification+exam&qid=1786347519&s=books&sr=1-2
+                                - generic [ref=f12e340]:
+                                  - generic [ref=f12e341]: INR 4,532.38
+                                  - generic [ref=f12e342]:
+                                    - text: INR
+                                    - generic [ref=f12e343]:
+                                      - text: 4,532
+                                      - generic [ref=f12e344]: .
+                                    - text: "38"
+                                - generic [ref=f12e345]: "List: INR 4,757.95"
+                                - generic [ref=f12e346]:
+                                  - text: "List:"
+                                  - generic [ref=f12e347]:
+                                    - generic [ref=f12e348]: INR 4,757.95
+                                    - text: INR4,757.95
+                          - generic [ref=f12e349]:
+                            - generic [ref=f12e350]: INR 1,358.19 delivery Aug 17 - 21
+                            - generic [ref=f12e356]: Ships to India
+                          - generic [ref=f12e370] [cursor=pointer]:
+                            - button "Add to cart" [ref=f12e371]
+                            - generic [ref=f12e372]: Add to cart
+                          - generic [ref=f12e375]:
+                            - separator [ref=f12e376]
+                            - link "Kindle" [ref=f12e378] [cursor=pointer]:
+                              - /url: /BACKFLOW-PREVENTION-ASSEMBLY-TESTER-BPAT-ebook/dp/B0GTYMW6YL/ref=sr_1_2?dib=eyJ2IjoiMSJ9.r0vhKrlsZg8PEGE9jZ69YcojfrUDSPlThqD_FbvSAaSOr_KHvr3VVj7lIEw3h9W4AfweV-BYlDORly5SDg2yNQ5p5Zgwxa9LkvU6qW6qoyYMdqQoozOSNrL5P_6AfrVVM8FFBtY6lKdTKAGkPvEr-nCOWarU9jEscFictGPkKzo.6gSt2OIsGy1A_LSrMYhdNDtw2nwvAVagENt9sf4n0g0&dib_tag=se&keywords=backflow+tester+certification+exam&qid=1786347519&s=books&sr=1-2
+                            - generic [ref=f12e380]:
+                              - generic [ref=f12e381]: Price, product page
+                              - 'link "INR 2,854.39 Print List Price: INR 4,757.95 Print List Price: INR 4,757.95" [ref=f12e382] [cursor=pointer]':
+                                - /url: /BACKFLOW-PREVENTION-ASSEMBLY-TESTER-BPAT-ebook/dp/B0GTYMW6YL/ref=sr_1_2?dib=eyJ2IjoiMSJ9.r0vhKrlsZg8PEGE9jZ69YcojfrUDSPlThqD_FbvSAaSOr_KHvr3VVj7lIEw3h9W4AfweV-BYlDORly5SDg2yNQ5p5Zgwxa9LkvU6qW6qoyYMdqQoozOSNrL5P_6AfrVVM8FFBtY6lKdTKAGkPvEr-nCOWarU9jEscFictGPkKzo.6gSt2OIsGy1A_LSrMYhdNDtw2nwvAVagENt9sf4n0g0&dib_tag=se&keywords=backflow+tester+certification+exam&qid=1786347519&s=books&sr=1-2
+                                - generic [ref=f12e383]:
+                                  - generic [ref=f12e384]: INR 2,854.39
+                                  - generic [ref=f12e385]:
+                                    - text: INR
+                                    - generic [ref=f12e386]:
+                                      - text: 2,854
+                                      - generic [ref=f12e387]: .
+                                    - text: "39"
+                                - generic [ref=f12e388]: "Print List Price: INR 4,757.95"
+                                - generic [ref=f12e389]:
+                                  - text: "Print List Price:"
+                                  - generic [ref=f12e390]:
+                                    - generic [ref=f12e391]: INR 4,757.95
+                                    - text: INR4,757.95
+                            - generic [ref=f12e396]: Available instantly
+                  - listitem [ref=f12e399]:
+                    - generic [ref=f12e405]:
+                      - link [ref=f12e411] [cursor=pointer]:
+                        - /url: /Water-Distribution-Operator-Certification-Exam/dp/B0GWWKPJ7N/ref=sr_1_3?dib=eyJ2IjoiMSJ9.r0vhKrlsZg8PEGE9jZ69YcojfrUDSPlThqD_FbvSAaSOr_KHvr3VVj7lIEw3h9W4AfweV-BYlDORly5SDg2yNQ5p5Zgwxa9LkvU6qW6qoyYMdqQoozOSNrL5P_6AfrVVM8FFBtY6lKdTKAGkPvEr-nCOWarU9jEscFictGPkKzo.6gSt2OIsGy1A_LSrMYhdNDtw2nwvAVagENt9sf4n0g0&dib_tag=se&keywords=backflow+tester+certification+exam&qid=1786347519&s=books&sr=1-3
+                      - generic [ref=f12e416]:
+                        - generic [ref=f12e417]:
+                          - link [ref=f12e418] [cursor=pointer]:
+                            - /url: /Water-Distribution-Operator-Certification-Exam/dp/B0GWWKPJ7N/ref=sr_1_3?dib=eyJ2IjoiMSJ9.r0vhKrlsZg8PEGE9jZ69YcojfrUDSPlThqD_FbvSAaSOr_KHvr3VVj7lIEw3h9W4AfweV-BYlDORly5SDg2yNQ5p5Zgwxa9LkvU6qW6qoyYMdqQoozOSNrL5P_6AfrVVM8FFBtY6lKdTKAGkPvEr-nCOWarU9jEscFictGPkKzo.6gSt2OIsGy1A_LSrMYhdNDtw2nwvAVagENt9sf4n0g0&dib_tag=se&keywords=backflow+tester+certification+exam&qid=1786347519&s=books&sr=1-3
+                            - 'heading "Water Distribution Operator Certification Exam Prep: Complete Grades 1 and 2 Study Guide with 1,500 Practice Questions, Backflow Prevention, SCADA Fundamentals & Full Answer Explanations" [level=2] [ref=f12e419]'
+                          - generic [ref=f12e421]:
+                            - text: by
+                            - link "Herman H. McNeil" [ref=f12e422] [cursor=pointer]:
+                              - /url: /Herman-H-McNeil/e/B0GS5SHYCM?ref=sr_ntt_srch_lnk_3&qid=1786347519&sr=1-3
+                            - text: "| Apr 11, 2026"
+                        - generic [ref=f12e424]:
+                          - text: "5.0"
+                          - button "5.0 out of 5 stars, rating details" [ref=f12e426] [cursor=pointer]:
+                            - generic [ref=f12e427]: 5.0 out of 5 stars
+                          - link "6 ratings" [ref=f12e432] [cursor=pointer]:
+                            - /url: /Water-Distribution-Operator-Certification-Exam/dp/B0GWWKPJ7N/ref=sr_1_3?dib=eyJ2IjoiMSJ9.r0vhKrlsZg8PEGE9jZ69YcojfrUDSPlThqD_FbvSAaSOr_KHvr3VVj7lIEw3h9W4AfweV-BYlDORly5SDg2yNQ5p5Zgwxa9LkvU6qW6qoyYMdqQoozOSNrL5P_6AfrVVM8FFBtY6lKdTKAGkPvEr-nCOWarU9jEscFictGPkKzo.6gSt2OIsGy1A_LSrMYhdNDtw2nwvAVagENt9sf4n0g0&dib_tag=se&keywords=backflow+tester+certification+exam&qid=1786347519&s=books&sr=1-3#customerReviews
+                            - text: (6)
+                        - generic [ref=f12e435]:
+                          - generic [ref=f12e436]:
+                            - link "Paperback" [ref=f12e438] [cursor=pointer]:
+                              - /url: /Water-Distribution-Operator-Certification-Exam/dp/B0GWWKPJ7N/ref=sr_1_3?dib=eyJ2IjoiMSJ9.r0vhKrlsZg8PEGE9jZ69YcojfrUDSPlThqD_FbvSAaSOr_KHvr3VVj7lIEw3h9W4AfweV-BYlDORly5SDg2yNQ5p5Zgwxa9LkvU6qW6qoyYMdqQoozOSNrL5P_6AfrVVM8FFBtY6lKdTKAGkPvEr-nCOWarU9jEscFictGPkKzo.6gSt2OIsGy1A_LSrMYhdNDtw2nwvAVagENt9sf4n0g0&dib_tag=se&keywords=backflow+tester+certification+exam&qid=1786347519&s=books&sr=1-3
+                            - generic [ref=f12e440]:
+                              - generic [ref=f12e441]: Price, product page
+                              - 'link "INR 4,569.50 List: INR 4,853.13 List: INR 4,853.13" [ref=f12e442] [cursor=pointer]':
+                                - /url: /Water-Distribution-Operator-Certification-Exam/dp/B0GWWKPJ7N/ref=sr_1_3?dib=eyJ2IjoiMSJ9.r0vhKrlsZg8PEGE9jZ69YcojfrUDSPlThqD_FbvSAaSOr_KHvr3VVj7lIEw3h9W4AfweV-BYlDORly5SDg2yNQ5p5Zgwxa9LkvU6qW6qoyYMdqQoozOSNrL5P_6AfrVVM8FFBtY6lKdTKAGkPvEr-nCOWarU9jEscFictGPkKzo.6gSt2OIsGy1A_LSrMYhdNDtw2nwvAVagENt9sf4n0g0&dib_tag=se&keywords=backflow+tester+certification+exam&qid=1786347519&s=books&sr=1-3
+                                - generic [ref=f12e443]:
+                                  - generic [ref=f12e444]: INR 4,569.50
+                                  - generic [ref=f12e445]:
+                                    - text: INR
+                                    - generic [ref=f12e446]:
+                                      - text: 4,569
+                                      - generic [ref=f12e447]: .
+                                    - text: "50"
+                                - generic [ref=f12e448]: "List: INR 4,853.13"
+                                - generic [ref=f12e449]:
+                                  - text: "List:"
+                                  - generic [ref=f12e450]:
+                                    - generic [ref=f12e451]: INR 4,853.13
+                                    - text: INR4,853.13
+                          - generic [ref=f12e452]:
+                            - generic [ref=f12e453]: INR 1,299.18 delivery Aug 17 - 21
+                            - generic [ref=f12e459]: Ships to India
+                          - generic [ref=f12e473] [cursor=pointer]:
+                            - button "Add to cart" [ref=f12e474]
+                            - generic [ref=f12e475]: Add to cart
+                          - generic [ref=f12e478]:
+                            - separator [ref=f12e479]
+                            - link "Kindle" [ref=f12e481] [cursor=pointer]:
+                              - /url: /Water-Distribution-Operator-Certification-Exam-ebook/dp/B0GWV8TGQR/ref=sr_1_3?dib=eyJ2IjoiMSJ9.r0vhKrlsZg8PEGE9jZ69YcojfrUDSPlThqD_FbvSAaSOr_KHvr3VVj7lIEw3h9W4AfweV-BYlDORly5SDg2yNQ5p5Zgwxa9LkvU6qW6qoyYMdqQoozOSNrL5P_6AfrVVM8FFBtY6lKdTKAGkPvEr-nCOWarU9jEscFictGPkKzo.6gSt2OIsGy1A_LSrMYhdNDtw2nwvAVagENt9sf4n0g0&dib_tag=se&keywords=backflow+tester+certification+exam&qid=1786347519&s=books&sr=1-3
+                            - generic [ref=f12e483]:
+                              - generic [ref=f12e484]: Price, product page
+                              - 'link "INR 2,473.68 Print List Price: INR 4,853.13 Print List Price: INR 4,853.13" [ref=f12e485] [cursor=pointer]':
+                                - /url: /Water-Distribution-Operator-Certification-Exam-ebook/dp/B0GWV8TGQR/ref=sr_1_3?dib=eyJ2IjoiMSJ9.r0vhKrlsZg8PEGE9jZ69YcojfrUDSPlThqD_FbvSAaSOr_KHvr3VVj7lIEw3h9W4AfweV-BYlDORly5SDg2yNQ5p5Zgwxa9LkvU6qW6qoyYMdqQoozOSNrL5P_6AfrVVM8FFBtY6lKdTKAGkPvEr-nCOWarU9jEscFictGPkKzo.6gSt2OIsGy1A_LSrMYhdNDtw2nwvAVagENt9sf4n0g0&dib_tag=se&keywords=backflow+tester+certification+exam&qid=1786347519&s=books&sr=1-3
+                                - generic [ref=f12e486]:
+                                  - generic [ref=f12e487]: INR 2,473.68
+                                  - generic [ref=f12e488]:
+                                    - text: INR
+                                    - generic [ref=f12e489]:
+                                      - text: 2,473
+                                      - generic [ref=f12e490]: .
+                                    - text: "68"
+                                - generic [ref=f12e491]: "Print List Price: INR 4,853.13"
+                                - generic [ref=f12e492]:
+                                  - text: "Print List Price:"
+                                  - generic [ref=f12e493]:
+                                    - generic [ref=f12e494]: INR 4,853.13
+                                    - text: INR4,853.13
+                            - generic [ref=f12e499]: Available instantly
+                  - listitem [ref=f12e502]:
+                    - generic [ref=f12e508]:
+                      - link [ref=f12e514] [cursor=pointer]:
+                        - /url: /NICET-ITWBS-Study-Guide-2026/dp/B0H4P5JQZ6/ref=sr_1_4?dib=eyJ2IjoiMSJ9.r0vhKrlsZg8PEGE9jZ69YcojfrUDSPlThqD_FbvSAaSOr_KHvr3VVj7lIEw3h9W4AfweV-BYlDORly5SDg2yNQ5p5Zgwxa9LkvU6qW6qoyYMdqQoozOSNrL5P_6AfrVVM8FFBtY6lKdTKAGkPvEr-nCOWarU9jEscFictGPkKzo.6gSt2OIsGy1A_LSrMYhdNDtw2nwvAVagENt9sf4n0g0&dib_tag=se&keywords=backflow+tester+certification+exam&qid=1786347519&s=books&sr=1-4
+                      - generic [ref=f12e519]:
+                        - generic [ref=f12e520]:
+                          - link [ref=f12e521] [cursor=pointer]:
+                            - /url: /NICET-ITWBS-Study-Guide-2026/dp/B0H4P5JQZ6/ref=sr_1_4?dib=eyJ2IjoiMSJ9.r0vhKrlsZg8PEGE9jZ69YcojfrUDSPlThqD_FbvSAaSOr_KHvr3VVj7lIEw3h9W4AfweV-BYlDORly5SDg2yNQ5p5Zgwxa9LkvU6qW6qoyYMdqQoozOSNrL5P_6AfrVVM8FFBtY6lKdTKAGkPvEr-nCOWarU9jEscFictGPkKzo.6gSt2OIsGy1A_LSrMYhdNDtw2nwvAVagENt9sf4n0g0&dib_tag=se&keywords=backflow+tester+certification+exam&qid=1786347519&s=books&sr=1-4
+                            - 'heading "NICET ITWBS Study Guide 2026: Levels I & II Inspection and Testing of Water-Based Systems Exam Prep with NFPA 25 Coverage and 280+ Practice Questions ... & Life Safety Certification Exam Prep)" [level=2] [ref=f12e522]'
+                          - generic [ref=f12e524]:
+                            - 'link "Part of: Fire Protection & Life Safety Certification Exam Prep (2 books)" [ref=f12e525] [cursor=pointer]':
+                              - /url: /dp/B0H4NM44HF?binding=paperback&searchxofy=true&ref_=dbs_s_bs_series_rwt_tpbk&qid=1786347519&sr=1-4
+                            - text: "| by"
+                            - link "Kuon Dynamics" [ref=f12e526] [cursor=pointer]:
+                              - /url: /Kuon-Dynamics/e/B0GN8XLKMJ?ref=sr_ntt_srch_lnk_4&qid=1786347519&sr=1-4
+                            - text: "| Jun 9, 2026"
+                        - generic [ref=f12e529]:
+                          - generic [ref=f12e530]:
+                            - link "Paperback" [ref=f12e532] [cursor=pointer]:
+                              - /url: /NICET-ITWBS-Study-Guide-2026/dp/B0H4P5JQZ6/ref=sr_1_4?dib=eyJ2IjoiMSJ9.r0vhKrlsZg8PEGE9jZ69YcojfrUDSPlThqD_FbvSAaSOr_KHvr3VVj7lIEw3h9W4AfweV-BYlDORly5SDg2yNQ5p5Zgwxa9LkvU6qW6qoyYMdqQoozOSNrL5P_6AfrVVM8FFBtY6lKdTKAGkPvEr-nCOWarU9jEscFictGPkKzo.6gSt2OIsGy1A_LSrMYhdNDtw2nwvAVagENt9sf4n0g0&dib_tag=se&keywords=backflow+tester+certification+exam&qid=1786347519&s=books&sr=1-4
+                            - generic [ref=f12e534]:
+                              - generic [ref=f12e535]: Price, product page
+                              - link "INR 3,806.17" [ref=f12e536] [cursor=pointer]:
+                                - /url: /NICET-ITWBS-Study-Guide-2026/dp/B0H4P5JQZ6/ref=sr_1_4?dib=eyJ2IjoiMSJ9.r0vhKrlsZg8PEGE9jZ69YcojfrUDSPlThqD_FbvSAaSOr_KHvr3VVj7lIEw3h9W4AfweV-BYlDORly5SDg2yNQ5p5Zgwxa9LkvU6qW6qoyYMdqQoozOSNrL5P_6AfrVVM8FFBtY6lKdTKAGkPvEr-nCOWarU9jEscFictGPkKzo.6gSt2OIsGy1A_LSrMYhdNDtw2nwvAVagENt9sf4n0g0&dib_tag=se&keywords=backflow+tester+certification+exam&qid=1786347519&s=books&sr=1-4
+                                - generic [ref=f12e537]:
+                                  - generic [ref=f12e538]: INR 3,806.17
+                                  - generic [ref=f12e539]:
+                                    - text: INR
+                                    - generic [ref=f12e540]:
+                                      - text: 3,806
+                                      - generic [ref=f12e541]: .
+                                    - text: "17"
+                          - generic [ref=f12e542]:
+                            - generic [ref=f12e543]: INR 1,174.50 delivery Aug 17 - 21
+                            - generic [ref=f12e549]: Ships to India
+                          - generic [ref=f12e563] [cursor=pointer]:
+                            - button "Add to cart" [ref=f12e564]
+                            - generic [ref=f12e565]: Add to cart
+                          - generic [ref=f12e568]:
+                            - separator [ref=f12e569]
+                            - link "Kindle" [ref=f12e571] [cursor=pointer]:
+                              - /url: /NICET-ITWBS-Study-Guide-2026-ebook/dp/B0H3955C37/ref=sr_1_4?dib=eyJ2IjoiMSJ9.r0vhKrlsZg8PEGE9jZ69YcojfrUDSPlThqD_FbvSAaSOr_KHvr3VVj7lIEw3h9W4AfweV-BYlDORly5SDg2yNQ5p5Zgwxa9LkvU6qW6qoyYMdqQoozOSNrL5P_6AfrVVM8FFBtY6lKdTKAGkPvEr-nCOWarU9jEscFictGPkKzo.6gSt2OIsGy1A_LSrMYhdNDtw2nwvAVagENt9sf4n0g0&dib_tag=se&keywords=backflow+tester+certification+exam&qid=1786347519&s=books&sr=1-4
+                            - generic [ref=f12e573]:
+                              - generic [ref=f12e574]: Price, product page
+                              - 'link "INR 2,568.85 Print List Price: INR 3,806.17 Print List Price: INR 3,806.17" [ref=f12e575] [cursor=pointer]':
+                                - /url: /NICET-ITWBS-Study-Guide-2026-ebook/dp/B0H3955C37/ref=sr_1_4?dib=eyJ2IjoiMSJ9.r0vhKrlsZg8PEGE9jZ69YcojfrUDSPlThqD_FbvSAaSOr_KHvr3VVj7lIEw3h9W4AfweV-BYlDORly5SDg2yNQ5p5Zgwxa9LkvU6qW6qoyYMdqQoozOSNrL5P_6AfrVVM8FFBtY6lKdTKAGkPvEr-nCOWarU9jEscFictGPkKzo.6gSt2OIsGy1A_LSrMYhdNDtw2nwvAVagENt9sf4n0g0&dib_tag=se&keywords=backflow+tester+certification+exam&qid=1786347519&s=books&sr=1-4
+                                - generic [ref=f12e576]:
+                                  - generic [ref=f12e577]: INR 2,568.85
+                                  - generic [ref=f12e578]:
+                                    - text: INR
+                                    - generic [ref=f12e579]:
+                                      - text: 2,568
+                                      - generic [ref=f12e580]: .
+                                    - text: "85"
+                                - generic [ref=f12e581]: "Print List Price: INR 3,806.17"
+                                - generic [ref=f12e582]:
+                                  - text: "Print List Price:"
+                                  - generic [ref=f12e583]:
+                                    - generic [ref=f12e584]: INR 3,806.17
+                                    - text: INR3,806.17
+                            - generic [ref=f12e589]: Available instantly
+                  - listitem [ref=f12e592]:
+                    - generic [ref=f12e598]:
+                      - link [ref=f12e604] [cursor=pointer]:
+                        - /url: /Plumbing-License-Exam-Prep-2026-2027-ebook/dp/B0H8MG53BD/ref=sr_1_5?dib=eyJ2IjoiMSJ9.r0vhKrlsZg8PEGE9jZ69YcojfrUDSPlThqD_FbvSAaSOr_KHvr3VVj7lIEw3h9W4AfweV-BYlDORly5SDg2yNQ5p5Zgwxa9LkvU6qW6qoyYMdqQoozOSNrL5P_6AfrVVM8FFBtY6lKdTKAGkPvEr-nCOWarU9jEscFictGPkKzo.6gSt2OIsGy1A_LSrMYhdNDtw2nwvAVagENt9sf4n0g0&dib_tag=se&keywords=backflow+tester+certification+exam&qid=1786347519&s=books&sr=1-5
+                      - generic [ref=f12e609]:
+                        - generic [ref=f12e610]:
+                          - link [ref=f12e611] [cursor=pointer]:
+                            - /url: /Plumbing-License-Exam-Prep-2026-2027-ebook/dp/B0H8MG53BD/ref=sr_1_5?dib=eyJ2IjoiMSJ9.r0vhKrlsZg8PEGE9jZ69YcojfrUDSPlThqD_FbvSAaSOr_KHvr3VVj7lIEw3h9W4AfweV-BYlDORly5SDg2yNQ5p5Zgwxa9LkvU6qW6qoyYMdqQoozOSNrL5P_6AfrVVM8FFBtY6lKdTKAGkPvEr-nCOWarU9jEscFictGPkKzo.6gSt2OIsGy1A_LSrMYhdNDtw2nwvAVagENt9sf4n0g0&dib_tag=se&keywords=backflow+tester+certification+exam&qid=1786347519&s=books&sr=1-5
+                            - 'heading "Plumbing License Exam Prep 2026-2027: The Complete Journeyman & Master Plumber Study Manual 1,050 Code-Cited Rationales, Isometric Sketch Drills, Master 4-Chart Workshop & Test-Day Protocol" [level=2] [ref=f12e612]'
+                          - generic [ref=f12e614]:
+                            - text: by
+                            - link "Apex Exam Prep" [ref=f12e615] [cursor=pointer]:
+                              - /url: /Apex-Exam-Prep/e/B0H7Z6BRLJ?ref=sr_ntt_srch_lnk_5&qid=1786347519&sr=1-5
+                            - text: "| Jul 12, 2026"
+                        - generic [ref=f12e618]:
+                          - generic [ref=f12e619]:
+                            - link "Kindle" [ref=f12e621] [cursor=pointer]:
+                              - /url: /Plumbing-License-Exam-Prep-2026-2027-ebook/dp/B0H8MG53BD/ref=sr_1_5?dib=eyJ2IjoiMSJ9.r0vhKrlsZg8PEGE9jZ69YcojfrUDSPlThqD_FbvSAaSOr_KHvr3VVj7lIEw3h9W4AfweV-BYlDORly5SDg2yNQ5p5Zgwxa9LkvU6qW6qoyYMdqQoozOSNrL5P_6AfrVVM8FFBtY6lKdTKAGkPvEr-nCOWarU9jEscFictGPkKzo.6gSt2OIsGy1A_LSrMYhdNDtw2nwvAVagENt9sf4n0g0&dib_tag=se&keywords=backflow+tester+certification+exam&qid=1786347519&s=books&sr=1-5
+                            - generic [ref=f12e623]:
+                              - generic [ref=f12e624]: Price, product page
+                              - link "INR 0.00" [ref=f12e625] [cursor=pointer]:
+                                - /url: /Plumbing-License-Exam-Prep-2026-2027-ebook/dp/B0H8MG53BD/ref=sr_1_5?dib=eyJ2IjoiMSJ9.r0vhKrlsZg8PEGE9jZ69YcojfrUDSPlThqD_FbvSAaSOr_KHvr3VVj7lIEw3h9W4AfweV-BYlDORly5SDg2yNQ5p5Zgwxa9LkvU6qW6qoyYMdqQoozOSNrL5P_6AfrVVM8FFBtY6lKdTKAGkPvEr-nCOWarU9jEscFictGPkKzo.6gSt2OIsGy1A_LSrMYhdNDtw2nwvAVagENt9sf4n0g0&dib_tag=se&keywords=backflow+tester+certification+exam&qid=1786347519&s=books&sr=1-5
+                                - generic [ref=f12e626]:
+                                  - generic [ref=f12e627]: INR 0.00
+                                  - generic [ref=f12e628]:
+                                    - text: INR
+                                    - generic [ref=f12e629]:
+                                      - text: "0"
+                                      - generic [ref=f12e630]: .
+                                    - text: "00"
+                              - img "Kindle Unlimited" [ref=f12e632]
+                            - generic [ref=f12e633]:
+                              - text: Free with Kindle Unlimited membership
+                              - link "Join Now" [ref=f12e634] [cursor=pointer]:
+                                - /url: /kindle-dbs/ku2?passThroughAsin=B0H8MG53BD&ref_=mbs_ku_lp
+                          - generic [ref=f12e635]: Available instantly
+                          - generic [ref=f12e641]: Or INR 1,141.18 to buy
+                          - generic [ref=f12e644]:
+                            - generic [ref=f12e645]:
+                              - separator [ref=f12e646]
+                              - link "Hardcover" [ref=f12e648] [cursor=pointer]:
+                                - /url: /Plumbing-License-Exam-Prep-2026-2027/dp/B0H9LQSS8B/ref=sr_1_5?dib=eyJ2IjoiMSJ9.r0vhKrlsZg8PEGE9jZ69YcojfrUDSPlThqD_FbvSAaSOr_KHvr3VVj7lIEw3h9W4AfweV-BYlDORly5SDg2yNQ5p5Zgwxa9LkvU6qW6qoyYMdqQoozOSNrL5P_6AfrVVM8FFBtY6lKdTKAGkPvEr-nCOWarU9jEscFictGPkKzo.6gSt2OIsGy1A_LSrMYhdNDtw2nwvAVagENt9sf4n0g0&dib_tag=se&keywords=backflow+tester+certification+exam&qid=1786347519&s=books&sr=1-5
+                              - generic [ref=f12e650]:
+                                - generic [ref=f12e651]: Price, product page
+                                - link "INR 4,757.95" [ref=f12e652] [cursor=pointer]:
+                                  - /url: /Plumbing-License-Exam-Prep-2026-2027/dp/B0H9LQSS8B/ref=sr_1_5?dib=eyJ2IjoiMSJ9.r0vhKrlsZg8PEGE9jZ69YcojfrUDSPlThqD_FbvSAaSOr_KHvr3VVj7lIEw3h9W4AfweV-BYlDORly5SDg2yNQ5p5Zgwxa9LkvU6qW6qoyYMdqQoozOSNrL5P_6AfrVVM8FFBtY6lKdTKAGkPvEr-nCOWarU9jEscFictGPkKzo.6gSt2OIsGy1A_LSrMYhdNDtw2nwvAVagENt9sf4n0g0&dib_tag=se&keywords=backflow+tester+certification+exam&qid=1786347519&s=books&sr=1-5
+                                  - generic [ref=f12e653]:
+                                    - generic [ref=f12e654]: INR 4,757.95
+                                    - generic [ref=f12e655]:
+                                      - text: INR
+                                      - generic [ref=f12e656]:
+                                        - text: 4,757
+                                        - generic [ref=f12e657]: .
+                                      - text: "95"
+                              - generic [ref=f12e658]: INR 1,167.83 delivery Mon, Aug 24
+                              - generic [ref=f12e664]: Ships to India
+                            - generic [ref=f12e665]:
+                              - separator [ref=f12e666]
+                              - link "Paperback" [ref=f12e668] [cursor=pointer]:
+                                - /url: /Plumbing-License-Exam-Prep-2026-2027/dp/B0H9HCS3X8/ref=sr_1_5?dib=eyJ2IjoiMSJ9.r0vhKrlsZg8PEGE9jZ69YcojfrUDSPlThqD_FbvSAaSOr_KHvr3VVj7lIEw3h9W4AfweV-BYlDORly5SDg2yNQ5p5Zgwxa9LkvU6qW6qoyYMdqQoozOSNrL5P_6AfrVVM8FFBtY6lKdTKAGkPvEr-nCOWarU9jEscFictGPkKzo.6gSt2OIsGy1A_LSrMYhdNDtw2nwvAVagENt9sf4n0g0&dib_tag=se&keywords=backflow+tester+certification+exam&qid=1786347519&s=books&sr=1-5
+                              - generic [ref=f12e670]:
+                                - generic [ref=f12e671]: Price, product page
+                                - link "INR 2,854.39" [ref=f12e672] [cursor=pointer]:
+                                  - /url: /Plumbing-License-Exam-Prep-2026-2027/dp/B0H9HCS3X8/ref=sr_1_5?dib=eyJ2IjoiMSJ9.r0vhKrlsZg8PEGE9jZ69YcojfrUDSPlThqD_FbvSAaSOr_KHvr3VVj7lIEw3h9W4AfweV-BYlDORly5SDg2yNQ5p5Zgwxa9LkvU6qW6qoyYMdqQoozOSNrL5P_6AfrVVM8FFBtY6lKdTKAGkPvEr-nCOWarU9jEscFictGPkKzo.6gSt2OIsGy1A_LSrMYhdNDtw2nwvAVagENt9sf4n0g0&dib_tag=se&keywords=backflow+tester+certification+exam&qid=1786347519&s=books&sr=1-5
+                                  - generic [ref=f12e673]:
+                                    - generic [ref=f12e674]: INR 2,854.39
+                                    - generic [ref=f12e675]:
+                                      - text: INR
+                                      - generic [ref=f12e676]:
+                                        - text: 2,854
+                                        - generic [ref=f12e677]: .
+                                      - text: "39"
+                              - generic [ref=f12e678]: INR 1,176.40 delivery Aug 17 - 21
+                              - generic [ref=f12e684]: Ships to India
+                  - listitem [ref=f12e687]:
+                    - generic [ref=f12e693]:
+                      - link [ref=f12e699] [cursor=pointer]:
+                        - /url: /WATER-DISTRIBUTION-OPERATOR-CERTIFICATION-Grades-ebook/dp/B0H9ZCGC1Z/ref=sr_1_6?dib=eyJ2IjoiMSJ9.r0vhKrlsZg8PEGE9jZ69YcojfrUDSPlThqD_FbvSAaSOr_KHvr3VVj7lIEw3h9W4AfweV-BYlDORly5SDg2yNQ5p5Zgwxa9LkvU6qW6qoyYMdqQoozOSNrL5P_6AfrVVM8FFBtY6lKdTKAGkPvEr-nCOWarU9jEscFictGPkKzo.6gSt2OIsGy1A_LSrMYhdNDtw2nwvAVagENt9sf4n0g0&dib_tag=se&keywords=backflow+tester+certification+exam&qid=1786347519&s=books&sr=1-6
+                      - generic [ref=f12e704]:
+                        - generic [ref=f12e705]:
+                          - link [ref=f12e706] [cursor=pointer]:
+                            - /url: /WATER-DISTRIBUTION-OPERATOR-CERTIFICATION-Grades-ebook/dp/B0H9ZCGC1Z/ref=sr_1_6?dib=eyJ2IjoiMSJ9.r0vhKrlsZg8PEGE9jZ69YcojfrUDSPlThqD_FbvSAaSOr_KHvr3VVj7lIEw3h9W4AfweV-BYlDORly5SDg2yNQ5p5Zgwxa9LkvU6qW6qoyYMdqQoozOSNrL5P_6AfrVVM8FFBtY6lKdTKAGkPvEr-nCOWarU9jEscFictGPkKzo.6gSt2OIsGy1A_LSrMYhdNDtw2nwvAVagENt9sf4n0g0&dib_tag=se&keywords=backflow+tester+certification+exam&qid=1786347519&s=books&sr=1-6
+                            - 'heading "WATER DISTRIBUTION OPERATOR CERTIFICATION STUDY GUIDE Grades 1 & 2: A Complete Exam Preparation System with 1,500 Practice Questions, 500 Flashcards, and Full Instructional Content" [level=2] [ref=f12e707]'
+                          - generic [ref=f12e709]:
+                            - text: by
+                            - link "Emberwise Press" [ref=f12e710] [cursor=pointer]:
+                              - /url: /Emberwise-Press/e/B0H8Z9X1H8?ref=sr_ntt_srch_lnk_6&qid=1786347519&sr=1-6
+                            - text: "| Jul 22, 2026"
+                        - generic [ref=f12e713]:
+                          - generic [ref=f12e714]:
+                            - link "Kindle" [ref=f12e716] [cursor=pointer]:
+                              - /url: /WATER-DISTRIBUTION-OPERATOR-CERTIFICATION-Grades-ebook/dp/B0H9ZCGC1Z/ref=sr_1_6?dib=eyJ2IjoiMSJ9.r0vhKrlsZg8PEGE9jZ69YcojfrUDSPlThqD_FbvSAaSOr_KHvr3VVj7lIEw3h9W4AfweV-BYlDORly5SDg2yNQ5p5Zgwxa9LkvU6qW6qoyYMdqQoozOSNrL5P_6AfrVVM8FFBtY6lKdTKAGkPvEr-nCOWarU9jEscFictGPkKzo.6gSt2OIsGy1A_LSrMYhdNDtw2nwvAVagENt9sf4n0g0&dib_tag=se&keywords=backflow+tester+certification+exam&qid=1786347519&s=books&sr=1-6
+                            - generic [ref=f12e718]:
+                              - generic [ref=f12e719]: Price, product page
+                              - link "INR 0.00" [ref=f12e720] [cursor=pointer]:
+                                - /url: /WATER-DISTRIBUTION-OPERATOR-CERTIFICATION-Grades-ebook/dp/B0H9ZCGC1Z/ref=sr_1_6?dib=eyJ2IjoiMSJ9.r0vhKrlsZg8PEGE9jZ69YcojfrUDSPlThqD_FbvSAaSOr_KHvr3VVj7lIEw3h9W4AfweV-BYlDORly5SDg2yNQ5p5Zgwxa9LkvU6qW6qoyYMdqQoozOSNrL5P_6AfrVVM8FFBtY6lKdTKAGkPvEr-nCOWarU9jEscFictGPkKzo.6gSt2OIsGy1A_LSrMYhdNDtw2nwvAVagENt9sf4n0g0&dib_tag=se&keywords=backflow+tester+certification+exam&qid=1786347519&s=books&sr=1-6
+                                - generic [ref=f12e721]:
+                                  - generic [ref=f12e722]: INR 0.00
+                                  - generic [ref=f12e723]:
+                                    - text: INR
+                                    - generic [ref=f12e724]:
+                                      - text: "0"
+                                      - generic [ref=f12e725]: .
+                                    - text: "00"
+                              - img "Kindle Unlimited" [ref=f12e727]
+                            - generic [ref=f12e728]:
+                              - text: Free with Kindle Unlimited membership
+                              - link "Join Now" [ref=f12e729] [cursor=pointer]:
+                                - /url: /kindle-dbs/ku2?passThroughAsin=B0H9ZCGC1Z&ref_=mbs_ku_lp
+                          - generic [ref=f12e730]: Available instantly
+                          - generic [ref=f12e736]: Or INR 1,236.36 to buy
+                          - generic [ref=f12e740]:
+                            - separator [ref=f12e741]
+                            - link "Paperback" [ref=f12e743] [cursor=pointer]:
+                              - /url: /WATER-DISTRIBUTION-OPERATOR-CERTIFICATION-Grades/dp/B0H9ZB37KT/ref=sr_1_6?dib=eyJ2IjoiMSJ9.r0vhKrlsZg8PEGE9jZ69YcojfrUDSPlThqD_FbvSAaSOr_KHvr3VVj7lIEw3h9W4AfweV-BYlDORly5SDg2yNQ5p5Zgwxa9LkvU6qW6qoyYMdqQoozOSNrL5P_6AfrVVM8FFBtY6lKdTKAGkPvEr-nCOWarU9jEscFictGPkKzo.6gSt2OIsGy1A_LSrMYhdNDtw2nwvAVagENt9sf4n0g0&dib_tag=se&keywords=backflow+tester+certification+exam&qid=1786347519&s=books&sr=1-6
+                            - generic [ref=f12e745]:
+                              - generic [ref=f12e746]: Price, product page
+                              - link "INR 3,383.58" [ref=f12e747] [cursor=pointer]:
+                                - /url: /WATER-DISTRIBUTION-OPERATOR-CERTIFICATION-Grades/dp/B0H9ZB37KT/ref=sr_1_6?dib=eyJ2IjoiMSJ9.r0vhKrlsZg8PEGE9jZ69YcojfrUDSPlThqD_FbvSAaSOr_KHvr3VVj7lIEw3h9W4AfweV-BYlDORly5SDg2yNQ5p5Zgwxa9LkvU6qW6qoyYMdqQoozOSNrL5P_6AfrVVM8FFBtY6lKdTKAGkPvEr-nCOWarU9jEscFictGPkKzo.6gSt2OIsGy1A_LSrMYhdNDtw2nwvAVagENt9sf4n0g0&dib_tag=se&keywords=backflow+tester+certification+exam&qid=1786347519&s=books&sr=1-6
+                                - generic [ref=f12e748]:
+                                  - generic [ref=f12e749]: INR 3,383.58
+                                  - generic [ref=f12e750]:
+                                    - text: INR
+                                    - generic [ref=f12e751]:
+                                      - text: 3,383
+                                      - generic [ref=f12e752]: .
+                                    - text: "58"
+                            - generic [ref=f12e753]: INR 1,594.23 delivery Aug 17 - 21
+                            - generic [ref=f12e759]: Ships to India
+                  - listitem [ref=f12e762]:
+                    - generic [ref=f12e768]:
+                      - link [ref=f12e774] [cursor=pointer]:
+                        - /url: /BPAT-WRITTEN-PRACTICAL-READINESS-SIMULATOR-ebook/dp/B0H2SN9SY6/ref=sr_1_7?dib=eyJ2IjoiMSJ9.r0vhKrlsZg8PEGE9jZ69YcojfrUDSPlThqD_FbvSAaSOr_KHvr3VVj7lIEw3h9W4AfweV-BYlDORly5SDg2yNQ5p5Zgwxa9LkvU6qW6qoyYMdqQoozOSNrL5P_6AfrVVM8FFBtY6lKdTKAGkPvEr-nCOWarU9jEscFictGPkKzo.6gSt2OIsGy1A_LSrMYhdNDtw2nwvAVagENt9sf4n0g0&dib_tag=se&keywords=backflow+tester+certification+exam&qid=1786347519&s=books&sr=1-7
+                      - generic [ref=f12e779]:
+                        - generic [ref=f12e780]:
+                          - link [ref=f12e781] [cursor=pointer]:
+                            - /url: /BPAT-WRITTEN-PRACTICAL-READINESS-SIMULATOR-ebook/dp/B0H2SN9SY6/ref=sr_1_7?dib=eyJ2IjoiMSJ9.r0vhKrlsZg8PEGE9jZ69YcojfrUDSPlThqD_FbvSAaSOr_KHvr3VVj7lIEw3h9W4AfweV-BYlDORly5SDg2yNQ5p5Zgwxa9LkvU6qW6qoyYMdqQoozOSNrL5P_6AfrVVM8FFBtY6lKdTKAGkPvEr-nCOWarU9jEscFictGPkKzo.6gSt2OIsGy1A_LSrMYhdNDtw2nwvAVagENt9sf4n0g0&dib_tag=se&keywords=backflow+tester+certification+exam&qid=1786347519&s=books&sr=1-7
+                            - 'heading "BPAT WRITTEN AND PRACTICAL READINESS SIMULATOR: Written Exam Practice, Practical Procedure Review, Gauge Reading, Assembly Selection, and Cross-Connection Control Training" [level=2] [ref=f12e782]'
+                          - generic [ref=f12e784]:
+                            - text: by
+                            - link "IBTC Prep Series™" [ref=f12e785] [cursor=pointer]:
+                              - /url: /IBTC-Prep-Series%25E2%2584%25A2/e/B0GZCM2K4C?ref=sr_ntt_srch_lnk_7&qid=1786347519&sr=1-7
+                            - text: "| May 24, 2026"
+                        - generic [ref=f12e788]:
+                          - generic [ref=f12e789]:
+                            - link "Kindle" [ref=f12e791] [cursor=pointer]:
+                              - /url: /BPAT-WRITTEN-PRACTICAL-READINESS-SIMULATOR-ebook/dp/B0H2SN9SY6/ref=sr_1_7?dib=eyJ2IjoiMSJ9.r0vhKrlsZg8PEGE9jZ69YcojfrUDSPlThqD_FbvSAaSOr_KHvr3VVj7lIEw3h9W4AfweV-BYlDORly5SDg2yNQ5p5Zgwxa9LkvU6qW6qoyYMdqQoozOSNrL5P_6AfrVVM8FFBtY6lKdTKAGkPvEr-nCOWarU9jEscFictGPkKzo.6gSt2OIsGy1A_LSrMYhdNDtw2nwvAVagENt9sf4n0g0&dib_tag=se&keywords=backflow+tester+certification+exam&qid=1786347519&s=books&sr=1-7
+                            - generic [ref=f12e793]:
+                              - generic [ref=f12e794]: Price, product page
+                              - link "INR 2,854.39" [ref=f12e795] [cursor=pointer]:
+                                - /url: /BPAT-WRITTEN-PRACTICAL-READINESS-SIMULATOR-ebook/dp/B0H2SN9SY6/ref=sr_1_7?dib=eyJ2IjoiMSJ9.r0vhKrlsZg8PEGE9jZ69YcojfrUDSPlThqD_FbvSAaSOr_KHvr3VVj7lIEw3h9W4AfweV-BYlDORly5SDg2yNQ5p5Zgwxa9LkvU6qW6qoyYMdqQoozOSNrL5P_6AfrVVM8FFBtY6lKdTKAGkPvEr-nCOWarU9jEscFictGPkKzo.6gSt2OIsGy1A_LSrMYhdNDtw2nwvAVagENt9sf4n0g0&dib_tag=se&keywords=backflow+tester+certification+exam&qid=1786347519&s=books&sr=1-7
+                                - generic [ref=f12e796]:
+                                  - generic [ref=f12e797]: INR 2,854.39
+                                  - generic [ref=f12e798]:
+                                    - text: INR
+                                    - generic [ref=f12e799]:
+                                      - text: 2,854
+                                      - generic [ref=f12e800]: .
+                                    - text: "39"
+                          - generic [ref=f12e801]: Available instantly
+                          - generic [ref=f12e809]:
+                            - separator [ref=f12e810]
+                            - link "Paperback" [ref=f12e812] [cursor=pointer]:
+                              - /url: /BPAT-WRITTEN-PRACTICAL-READINESS-SIMULATOR/dp/B0H2VN4NYQ/ref=sr_1_7?dib=eyJ2IjoiMSJ9.r0vhKrlsZg8PEGE9jZ69YcojfrUDSPlThqD_FbvSAaSOr_KHvr3VVj7lIEw3h9W4AfweV-BYlDORly5SDg2yNQ5p5Zgwxa9LkvU6qW6qoyYMdqQoozOSNrL5P_6AfrVVM8FFBtY6lKdTKAGkPvEr-nCOWarU9jEscFictGPkKzo.6gSt2OIsGy1A_LSrMYhdNDtw2nwvAVagENt9sf4n0g0&dib_tag=se&keywords=backflow+tester+certification+exam&qid=1786347519&s=books&sr=1-7
+                            - generic [ref=f12e814]:
+                              - generic [ref=f12e815]: Price, product page
+                              - link "INR 4,757.95" [ref=f12e816] [cursor=pointer]:
+                                - /url: /BPAT-WRITTEN-PRACTICAL-READINESS-SIMULATOR/dp/B0H2VN4NYQ/ref=sr_1_7?dib=eyJ2IjoiMSJ9.r0vhKrlsZg8PEGE9jZ69YcojfrUDSPlThqD_FbvSAaSOr_KHvr3VVj7lIEw3h9W4AfweV-BYlDORly5SDg2yNQ5p5Zgwxa9LkvU6qW6qoyYMdqQoozOSNrL5P_6AfrVVM8FFBtY6lKdTKAGkPvEr-nCOWarU9jEscFictGPkKzo.6gSt2OIsGy1A_LSrMYhdNDtw2nwvAVagENt9sf4n0g0&dib_tag=se&keywords=backflow+tester+certification+exam&qid=1786347519&s=books&sr=1-7
+                                - generic [ref=f12e817]:
+                                  - generic [ref=f12e818]: INR 4,757.95
+                                  - generic [ref=f12e819]:
+                                    - text: INR
+                                    - generic [ref=f12e820]:
+                                      - text: 4,757
+                                      - generic [ref=f12e821]: .
+                                    - text: "95"
+                            - generic [ref=f12e822]: INR 1,408.63 delivery Aug 17 - 21
+                            - generic [ref=f12e828]: Ships to India
+                  - listitem [ref=f12e831]:
+                    - generic [ref=f12e837]:
+                      - link [ref=f12e843] [cursor=pointer]:
+                        - /url: /Conquer-Journeyman-Plumber-Exam-Comprehensive-ebook/dp/B0GNXL41RQ/ref=sr_1_8?dib=eyJ2IjoiMSJ9.r0vhKrlsZg8PEGE9jZ69YcojfrUDSPlThqD_FbvSAaSOr_KHvr3VVj7lIEw3h9W4AfweV-BYlDORly5SDg2yNQ5p5Zgwxa9LkvU6qW6qoyYMdqQoozOSNrL5P_6AfrVVM8FFBtY6lKdTKAGkPvEr-nCOWarU9jEscFictGPkKzo.6gSt2OIsGy1A_LSrMYhdNDtw2nwvAVagENt9sf4n0g0&dib_tag=se&keywords=backflow+tester+certification+exam&qid=1786347519&s=books&sr=1-8
+                      - generic [ref=f12e848]:
+                        - generic [ref=f12e849]:
+                          - link [ref=f12e850] [cursor=pointer]:
+                            - /url: /Conquer-Journeyman-Plumber-Exam-Comprehensive-ebook/dp/B0GNXL41RQ/ref=sr_1_8?dib=eyJ2IjoiMSJ9.r0vhKrlsZg8PEGE9jZ69YcojfrUDSPlThqD_FbvSAaSOr_KHvr3VVj7lIEw3h9W4AfweV-BYlDORly5SDg2yNQ5p5Zgwxa9LkvU6qW6qoyYMdqQoozOSNrL5P_6AfrVVM8FFBtY6lKdTKAGkPvEr-nCOWarU9jEscFictGPkKzo.6gSt2OIsGy1A_LSrMYhdNDtw2nwvAVagENt9sf4n0g0&dib_tag=se&keywords=backflow+tester+certification+exam&qid=1786347519&s=books&sr=1-8
+                            - 'heading "Conquer the Journeyman Plumber Exam: Comprehensive Study Guide for Drainage, Waste and Vent Systems, Water Supply, Backflow Prevention, Fixtures, Traps, ... and Plumbing Codes (Skilled Trades Exams)" [level=2] [ref=f12e851]'
+                          - generic [ref=f12e853]:
+                            - 'link "Part of: Skilled Trades Exams (175 books)" [ref=f12e854] [cursor=pointer]':
+                              - /url: /dp/B0D5WYK69V?binding=kindle_edition&searchxofy=true&ref_=dbs_s_bs_series_rwt_tkin&qid=1786347519&sr=1-8
+                            - text: "| by"
+                            - link "Philip Martin McCaulay" [ref=f12e855] [cursor=pointer]:
+                              - /url: /Philip-Martin-McCaulay/e/B001JS02O6?ref=sr_ntt_srch_lnk_8&qid=1786347519&sr=1-8
+                            - text: "| Feb 18, 2026"
+                        - generic [ref=f12e858]:
+                          - generic [ref=f12e859]:
+                            - link "Kindle" [ref=f12e861] [cursor=pointer]:
+                              - /url: /Conquer-Journeyman-Plumber-Exam-Comprehensive-ebook/dp/B0GNXL41RQ/ref=sr_1_8?dib=eyJ2IjoiMSJ9.r0vhKrlsZg8PEGE9jZ69YcojfrUDSPlThqD_FbvSAaSOr_KHvr3VVj7lIEw3h9W4AfweV-BYlDORly5SDg2yNQ5p5Zgwxa9LkvU6qW6qoyYMdqQoozOSNrL5P_6AfrVVM8FFBtY6lKdTKAGkPvEr-nCOWarU9jEscFictGPkKzo.6gSt2OIsGy1A_LSrMYhdNDtw2nwvAVagENt9sf4n0g0&dib_tag=se&keywords=backflow+tester+certification+exam&qid=1786347519&s=books&sr=1-8
+                            - generic [ref=f12e863]:
+                              - generic [ref=f12e864]: Price, product page
+                              - 'link "INR 950.83 Print List Price: INR 2,379.45 Print List Price: INR 2,379.45" [ref=f12e865] [cursor=pointer]':
+                                - /url: /Conquer-Journeyman-Plumber-Exam-Comprehensive-ebook/dp/B0GNXL41RQ/ref=sr_1_8?dib=eyJ2IjoiMSJ9.r0vhKrlsZg8PEGE9jZ69YcojfrUDSPlThqD_FbvSAaSOr_KHvr3VVj7lIEw3h9W4AfweV-BYlDORly5SDg2yNQ5p5Zgwxa9LkvU6qW6qoyYMdqQoozOSNrL5P_6AfrVVM8FFBtY6lKdTKAGkPvEr-nCOWarU9jEscFictGPkKzo.6gSt2OIsGy1A_LSrMYhdNDtw2nwvAVagENt9sf4n0g0&dib_tag=se&keywords=backflow+tester+certification+exam&qid=1786347519&s=books&sr=1-8
+                                - generic [ref=f12e866]:
+                                  - generic [ref=f12e867]: INR 950.83
+                                  - generic [ref=f12e868]:
+                                    - text: INR
+                                    - generic [ref=f12e869]:
+                                      - text: "950"
+                                      - generic [ref=f12e870]: .
+                                    - text: "83"
+                                - generic [ref=f12e871]: "Print List Price: INR 2,379.45"
+                                - generic [ref=f12e872]:
+                                  - text: "Print List Price:"
+                                  - generic [ref=f12e873]:
+                                    - generic [ref=f12e874]: INR 2,379.45
+                                    - text: INR2,379.45
+                          - generic [ref=f12e875]: Available instantly
+                          - generic [ref=f12e882]:
+                            - generic [ref=f12e883]:
+                              - separator [ref=f12e884]
+                              - link "Audiobook" [ref=f12e886] [cursor=pointer]:
+                                - /url: /Conquer-Journeyman-Plumber-Exam-Comprehensive/dp/B0GNX23243/ref=sr_1_8?dib=eyJ2IjoiMSJ9.r0vhKrlsZg8PEGE9jZ69YcojfrUDSPlThqD_FbvSAaSOr_KHvr3VVj7lIEw3h9W4AfweV-BYlDORly5SDg2yNQ5p5Zgwxa9LkvU6qW6qoyYMdqQoozOSNrL5P_6AfrVVM8FFBtY6lKdTKAGkPvEr-nCOWarU9jEscFictGPkKzo.6gSt2OIsGy1A_LSrMYhdNDtw2nwvAVagENt9sf4n0g0&dib_tag=se&keywords=backflow+tester+certification+exam&qid=1786347519&s=books&sr=1-8
+                              - generic [ref=f12e888]:
+                                - generic [ref=f12e889]: Price, product page
+                                - link "INR 0.00 INR 1,426.72" [ref=f12e890] [cursor=pointer]:
+                                  - /url: /Conquer-Journeyman-Plumber-Exam-Comprehensive/dp/B0GNX23243/ref=sr_1_8?dib=eyJ2IjoiMSJ9.r0vhKrlsZg8PEGE9jZ69YcojfrUDSPlThqD_FbvSAaSOr_KHvr3VVj7lIEw3h9W4AfweV-BYlDORly5SDg2yNQ5p5Zgwxa9LkvU6qW6qoyYMdqQoozOSNrL5P_6AfrVVM8FFBtY6lKdTKAGkPvEr-nCOWarU9jEscFictGPkKzo.6gSt2OIsGy1A_LSrMYhdNDtw2nwvAVagENt9sf4n0g0&dib_tag=se&keywords=backflow+tester+certification+exam&qid=1786347519&s=books&sr=1-8
+                                  - generic [ref=f12e891]:
+                                    - generic [ref=f12e892]: INR 0.00
+                                    - generic [ref=f12e893]:
+                                      - text: INR
+                                      - generic [ref=f12e894]:
+                                        - text: "0"
+                                        - generic [ref=f12e895]: .
+                                      - text: "00"
+                                  - generic [ref=f12e896]:
+                                    - generic [ref=f12e897]: INR 1,426.72
+                                    - text: INR1,426.72
+                              - generic [ref=f12e898]: Free with Audible trial
+                              - generic [ref=f12e903]: Available instantly
+                            - generic [ref=f12e904]:
+                              - separator [ref=f12e905]
+                              - link "Paperback" [ref=f12e907] [cursor=pointer]:
+                                - /url: /Conquer-Journeyman-Plumber-Exam-Comprehensive/dp/B0GNZRXHBY/ref=sr_1_8?dib=eyJ2IjoiMSJ9.r0vhKrlsZg8PEGE9jZ69YcojfrUDSPlThqD_FbvSAaSOr_KHvr3VVj7lIEw3h9W4AfweV-BYlDORly5SDg2yNQ5p5Zgwxa9LkvU6qW6qoyYMdqQoozOSNrL5P_6AfrVVM8FFBtY6lKdTKAGkPvEr-nCOWarU9jEscFictGPkKzo.6gSt2OIsGy1A_LSrMYhdNDtw2nwvAVagENt9sf4n0g0&dib_tag=se&keywords=backflow+tester+certification+exam&qid=1786347519&s=books&sr=1-8
+                              - generic [ref=f12e909]:
+                                - generic [ref=f12e910]: Price, product page
+                                - link "INR 2,379.45" [ref=f12e911] [cursor=pointer]:
+                                  - /url: /Conquer-Journeyman-Plumber-Exam-Comprehensive/dp/B0GNZRXHBY/ref=sr_1_8?dib=eyJ2IjoiMSJ9.r0vhKrlsZg8PEGE9jZ69YcojfrUDSPlThqD_FbvSAaSOr_KHvr3VVj7lIEw3h9W4AfweV-BYlDORly5SDg2yNQ5p5Zgwxa9LkvU6qW6qoyYMdqQoozOSNrL5P_6AfrVVM8FFBtY6lKdTKAGkPvEr-nCOWarU9jEscFictGPkKzo.6gSt2OIsGy1A_LSrMYhdNDtw2nwvAVagENt9sf4n0g0&dib_tag=se&keywords=backflow+tester+certification+exam&qid=1786347519&s=books&sr=1-8
+                                  - generic [ref=f12e912]:
+                                    - generic [ref=f12e913]: INR 2,379.45
+                                    - generic [ref=f12e914]:
+                                      - text: INR
+                                      - generic [ref=f12e915]:
+                                        - text: 2,379
+                                        - generic [ref=f12e916]: .
+                                      - text: "45"
+                              - generic [ref=f12e917]: INR 1,009.84 delivery Aug 17 - 31
+                              - generic [ref=f12e923]: Ships to India
+                              - generic "Usually ships within 6 days" [ref=f12e925]
+                  - listitem [ref=f12e928]:
+                    - generic [ref=f12e934]:
+                      - link [ref=f12e940] [cursor=pointer]:
+                        - /url: /Water-Treatment-Operator-Certification-2026-2027-ebook/dp/B0H6NHZ5VN/ref=sr_1_9?dib=eyJ2IjoiMSJ9.r0vhKrlsZg8PEGE9jZ69YcojfrUDSPlThqD_FbvSAaSOr_KHvr3VVj7lIEw3h9W4AfweV-BYlDORly5SDg2yNQ5p5Zgwxa9LkvU6qW6qoyYMdqQoozOSNrL5P_6AfrVVM8FFBtY6lKdTKAGkPvEr-nCOWarU9jEscFictGPkKzo.6gSt2OIsGy1A_LSrMYhdNDtw2nwvAVagENt9sf4n0g0&dib_tag=se&keywords=backflow+tester+certification+exam&qid=1786347519&s=books&sr=1-9
+                      - generic [ref=f12e945]:
+                        - generic [ref=f12e946]:
+                          - link [ref=f12e947] [cursor=pointer]:
+                            - /url: /Water-Treatment-Operator-Certification-2026-2027-ebook/dp/B0H6NHZ5VN/ref=sr_1_9?dib=eyJ2IjoiMSJ9.r0vhKrlsZg8PEGE9jZ69YcojfrUDSPlThqD_FbvSAaSOr_KHvr3VVj7lIEw3h9W4AfweV-BYlDORly5SDg2yNQ5p5Zgwxa9LkvU6qW6qoyYMdqQoozOSNrL5P_6AfrVVM8FFBtY6lKdTKAGkPvEr-nCOWarU9jEscFictGPkKzo.6gSt2OIsGy1A_LSrMYhdNDtw2nwvAVagENt9sf4n0g0&dib_tag=se&keywords=backflow+tester+certification+exam&qid=1786347519&s=books&sr=1-9
+                            - 'heading "Water Treatment Operator Certification 2026-2027: 1,500+ Practice Questions Covering Treatment, Distribution, Hydraulics, Lab Analysis, and Safety, with Full Exam Rationales" [level=2] [ref=f12e948]'
+                          - generic [ref=f12e949]: by Soraya Vandermolen | Jun 25, 2026
+                        - generic [ref=f12e952]:
+                          - text: "5.0"
+                          - button "5.0 out of 5 stars, rating details" [ref=f12e954] [cursor=pointer]:
+                            - generic [ref=f12e955]: 5.0 out of 5 stars
+                          - link "2 ratings" [ref=f12e960] [cursor=pointer]:
+                            - /url: /Water-Treatment-Operator-Certification-2026-2027-ebook/dp/B0H6NHZ5VN/ref=sr_1_9?dib=eyJ2IjoiMSJ9.r0vhKrlsZg8PEGE9jZ69YcojfrUDSPlThqD_FbvSAaSOr_KHvr3VVj7lIEw3h9W4AfweV-BYlDORly5SDg2yNQ5p5Zgwxa9LkvU6qW6qoyYMdqQoozOSNrL5P_6AfrVVM8FFBtY6lKdTKAGkPvEr-nCOWarU9jEscFictGPkKzo.6gSt2OIsGy1A_LSrMYhdNDtw2nwvAVagENt9sf4n0g0&dib_tag=se&keywords=backflow+tester+certification+exam&qid=1786347519&s=books&sr=1-9#customerReviews
+                            - text: (2)
+                        - generic [ref=f12e963]:
+                          - generic [ref=f12e964]:
+                            - link "Kindle" [ref=f12e966] [cursor=pointer]:
+                              - /url: /Water-Treatment-Operator-Certification-2026-2027-ebook/dp/B0H6NHZ5VN/ref=sr_1_9?dib=eyJ2IjoiMSJ9.r0vhKrlsZg8PEGE9jZ69YcojfrUDSPlThqD_FbvSAaSOr_KHvr3VVj7lIEw3h9W4AfweV-BYlDORly5SDg2yNQ5p5Zgwxa9LkvU6qW6qoyYMdqQoozOSNrL5P_6AfrVVM8FFBtY6lKdTKAGkPvEr-nCOWarU9jEscFictGPkKzo.6gSt2OIsGy1A_LSrMYhdNDtw2nwvAVagENt9sf4n0g0&dib_tag=se&keywords=backflow+tester+certification+exam&qid=1786347519&s=books&sr=1-9
+                            - generic [ref=f12e968]:
+                              - generic [ref=f12e969]: Price, product page
+                              - 'link "INR 3,269.36 Print List Price: INR 4,283.01 Print List Price: INR 4,283.01" [ref=f12e970] [cursor=pointer]':
+                                - /url: /Water-Treatment-Operator-Certification-2026-2027-ebook/dp/B0H6NHZ5VN/ref=sr_1_9?dib=eyJ2IjoiMSJ9.r0vhKrlsZg8PEGE9jZ69YcojfrUDSPlThqD_FbvSAaSOr_KHvr3VVj7lIEw3h9W4AfweV-BYlDORly5SDg2yNQ5p5Zgwxa9LkvU6qW6qoyYMdqQoozOSNrL5P_6AfrVVM8FFBtY6lKdTKAGkPvEr-nCOWarU9jEscFictGPkKzo.6gSt2OIsGy1A_LSrMYhdNDtw2nwvAVagENt9sf4n0g0&dib_tag=se&keywords=backflow+tester+certification+exam&qid=1786347519&s=books&sr=1-9
+                                - generic [ref=f12e971]:
+                                  - generic [ref=f12e972]: INR 3,269.36
+                                  - generic [ref=f12e973]:
+                                    - text: INR
+                                    - generic [ref=f12e974]:
+                                      - text: 3,269
+                                      - generic [ref=f12e975]: .
+                                    - text: "36"
+                                - generic [ref=f12e976]: "Print List Price: INR 4,283.01"
+                                - generic [ref=f12e977]:
+                                  - text: "Print List Price:"
+                                  - generic [ref=f12e978]:
+                                    - generic [ref=f12e979]: INR 4,283.01
+                                    - text: INR4,283.01
+                          - generic [ref=f12e980]: Available instantly
+                          - generic [ref=f12e987]:
+                            - generic [ref=f12e988]:
+                              - separator [ref=f12e989]
+                              - link "Hardcover" [ref=f12e991] [cursor=pointer]:
+                                - /url: /Water-Treatment-Operator-Certification-2026-2027/dp/B0H6NC9DJF/ref=sr_1_9?dib=eyJ2IjoiMSJ9.r0vhKrlsZg8PEGE9jZ69YcojfrUDSPlThqD_FbvSAaSOr_KHvr3VVj7lIEw3h9W4AfweV-BYlDORly5SDg2yNQ5p5Zgwxa9LkvU6qW6qoyYMdqQoozOSNrL5P_6AfrVVM8FFBtY6lKdTKAGkPvEr-nCOWarU9jEscFictGPkKzo.6gSt2OIsGy1A_LSrMYhdNDtw2nwvAVagENt9sf4n0g0&dib_tag=se&keywords=backflow+tester+certification+exam&qid=1786347519&s=books&sr=1-9
+                              - generic [ref=f12e993]:
+                                - generic [ref=f12e994]: Price, product page
+                                - link "INR 8,445.14" [ref=f12e995] [cursor=pointer]:
+                                  - /url: /Water-Treatment-Operator-Certification-2026-2027/dp/B0H6NC9DJF/ref=sr_1_9?dib=eyJ2IjoiMSJ9.r0vhKrlsZg8PEGE9jZ69YcojfrUDSPlThqD_FbvSAaSOr_KHvr3VVj7lIEw3h9W4AfweV-BYlDORly5SDg2yNQ5p5Zgwxa9LkvU6qW6qoyYMdqQoozOSNrL5P_6AfrVVM8FFBtY6lKdTKAGkPvEr-nCOWarU9jEscFictGPkKzo.6gSt2OIsGy1A_LSrMYhdNDtw2nwvAVagENt9sf4n0g0&dib_tag=se&keywords=backflow+tester+certification+exam&qid=1786347519&s=books&sr=1-9
+                                  - generic [ref=f12e996]:
+                                    - generic [ref=f12e997]: INR 8,445.14
+                                    - generic [ref=f12e998]:
+                                      - text: INR
+                                      - generic [ref=f12e999]:
+                                        - text: 8,445
+                                        - generic [ref=f12e1000]: .
+                                      - text: "14"
+                              - generic [ref=f12e1001]: INR 1,318.22 delivery Mon, Aug 24
+                              - generic [ref=f12e1007]: Ships to India
+                            - generic [ref=f12e1008]:
+                              - separator [ref=f12e1009]
+                              - link "Paperback" [ref=f12e1011] [cursor=pointer]:
+                                - /url: /Water-Treatment-Operator-Certification-2026-2027/dp/B0H6NMMCJB/ref=sr_1_9?dib=eyJ2IjoiMSJ9.r0vhKrlsZg8PEGE9jZ69YcojfrUDSPlThqD_FbvSAaSOr_KHvr3VVj7lIEw3h9W4AfweV-BYlDORly5SDg2yNQ5p5Zgwxa9LkvU6qW6qoyYMdqQoozOSNrL5P_6AfrVVM8FFBtY6lKdTKAGkPvEr-nCOWarU9jEscFictGPkKzo.6gSt2OIsGy1A_LSrMYhdNDtw2nwvAVagENt9sf4n0g0&dib_tag=se&keywords=backflow+tester+certification+exam&qid=1786347519&s=books&sr=1-9
+                              - generic [ref=f12e1013]:
+                                - generic [ref=f12e1014]: Price, product page
+                                - link "INR 4,283.01" [ref=f12e1015] [cursor=pointer]:
+                                  - /url: /Water-Treatment-Operator-Certification-2026-2027/dp/B0H6NMMCJB/ref=sr_1_9?dib=eyJ2IjoiMSJ9.r0vhKrlsZg8PEGE9jZ69YcojfrUDSPlThqD_FbvSAaSOr_KHvr3VVj7lIEw3h9W4AfweV-BYlDORly5SDg2yNQ5p5Zgwxa9LkvU6qW6qoyYMdqQoozOSNrL5P_6AfrVVM8FFBtY6lKdTKAGkPvEr-nCOWarU9jEscFictGPkKzo.6gSt2OIsGy1A_LSrMYhdNDtw2nwvAVagENt9sf4n0g0&dib_tag=se&keywords=backflow+tester+certification+exam&qid=1786347519&s=books&sr=1-9
+                                  - generic [ref=f12e1016]:
+                                    - generic [ref=f12e1017]: INR 4,283.01
+                                    - generic [ref=f12e1018]:
+                                      - text: INR
+                                      - generic [ref=f12e1019]:
+                                        - text: 4,283
+                                        - generic [ref=f12e1020]: .
+                                      - text: "01"
+                              - generic [ref=f12e1021]: INR 1,331.54 delivery Aug 17 - 21
+                              - generic [ref=f12e1027]: Ships to India
+                  - listitem [ref=f12e1030]:
+                    - generic [ref=f12e1036]:
+                      - link [ref=f12e1042] [cursor=pointer]:
+                        - /url: /RED-Seal-Plumber-Guide-2026/dp/B0HCDQ8T2R/ref=sr_1_10?dib=eyJ2IjoiMSJ9.r0vhKrlsZg8PEGE9jZ69YcojfrUDSPlThqD_FbvSAaSOr_KHvr3VVj7lIEw3h9W4AfweV-BYlDORly5SDg2yNQ5p5Zgwxa9LkvU6qW6qoyYMdqQoozOSNrL5P_6AfrVVM8FFBtY6lKdTKAGkPvEr-nCOWarU9jEscFictGPkKzo.6gSt2OIsGy1A_LSrMYhdNDtw2nwvAVagENt9sf4n0g0&dib_tag=se&keywords=backflow+tester+certification+exam&qid=1786347519&s=books&sr=1-10
+                      - generic [ref=f12e1047]:
+                        - generic [ref=f12e1048]:
+                          - link [ref=f12e1049] [cursor=pointer]:
+                            - /url: /RED-Seal-Plumber-Guide-2026/dp/B0HCDQ8T2R/ref=sr_1_10?dib=eyJ2IjoiMSJ9.r0vhKrlsZg8PEGE9jZ69YcojfrUDSPlThqD_FbvSAaSOr_KHvr3VVj7lIEw3h9W4AfweV-BYlDORly5SDg2yNQ5p5Zgwxa9LkvU6qW6qoyYMdqQoozOSNrL5P_6AfrVVM8FFBtY6lKdTKAGkPvEr-nCOWarU9jEscFictGPkKzo.6gSt2OIsGy1A_LSrMYhdNDtw2nwvAVagENt9sf4n0g0&dib_tag=se&keywords=backflow+tester+certification+exam&qid=1786347519&s=books&sr=1-10
+                            - 'heading "RED Seal Plumber Guide 2026: 1,500 Practice Questions with Full Answer Rationale Covering DWV Systems, Water Distribution, Fixtures, Hydronics, and Specialized Systems" [level=2] [ref=f12e1050]'
+                          - generic [ref=f12e1051]: by Marcus T. Whalen | Jul 31, 2026
+                        - generic [ref=f12e1055]:
+                          - generic [ref=f12e1056]:
+                            - link "Paperback" [ref=f12e1058] [cursor=pointer]:
+                              - /url: /RED-Seal-Plumber-Guide-2026/dp/B0HCDQ8T2R/ref=sr_1_10?dib=eyJ2IjoiMSJ9.r0vhKrlsZg8PEGE9jZ69YcojfrUDSPlThqD_FbvSAaSOr_KHvr3VVj7lIEw3h9W4AfweV-BYlDORly5SDg2yNQ5p5Zgwxa9LkvU6qW6qoyYMdqQoozOSNrL5P_6AfrVVM8FFBtY6lKdTKAGkPvEr-nCOWarU9jEscFictGPkKzo.6gSt2OIsGy1A_LSrMYhdNDtw2nwvAVagENt9sf4n0g0&dib_tag=se&keywords=backflow+tester+certification+exam&qid=1786347519&s=books&sr=1-10
+                            - generic [ref=f12e1060]:
+                              - generic [ref=f12e1061]: Price, product page
+                              - link "INR 4,482.88" [ref=f12e1062] [cursor=pointer]:
+                                - /url: /RED-Seal-Plumber-Guide-2026/dp/B0HCDQ8T2R/ref=sr_1_10?dib=eyJ2IjoiMSJ9.r0vhKrlsZg8PEGE9jZ69YcojfrUDSPlThqD_FbvSAaSOr_KHvr3VVj7lIEw3h9W4AfweV-BYlDORly5SDg2yNQ5p5Zgwxa9LkvU6qW6qoyYMdqQoozOSNrL5P_6AfrVVM8FFBtY6lKdTKAGkPvEr-nCOWarU9jEscFictGPkKzo.6gSt2OIsGy1A_LSrMYhdNDtw2nwvAVagENt9sf4n0g0&dib_tag=se&keywords=backflow+tester+certification+exam&qid=1786347519&s=books&sr=1-10
+                                - generic [ref=f12e1063]:
+                                  - generic [ref=f12e1064]: INR 4,482.88
+                                  - generic [ref=f12e1065]:
+                                    - text: INR
+                                    - generic [ref=f12e1066]:
+                                      - text: 4,482
+                                      - generic [ref=f12e1067]: .
+                                    - text: "88"
+                          - generic [ref=f12e1068]:
+                            - generic [ref=f12e1069]: INR 1,482.87 delivery Aug 17 - 21
+                            - generic [ref=f12e1075]: Ships to India
+                          - generic [ref=f12e1089] [cursor=pointer]:
+                            - button "Add to cart" [ref=f12e1090]
+                            - generic [ref=f12e1091]: Add to cart
+                  - listitem [ref=f12e1094]:
+                    - generic [ref=f12e1100]:
+                      - link [ref=f12e1106] [cursor=pointer]:
+                        - /url: /Water-Distribution-Operator-Certification-Study/dp/B0H8NGC15D/ref=sr_1_11?dib=eyJ2IjoiMSJ9.r0vhKrlsZg8PEGE9jZ69YcojfrUDSPlThqD_FbvSAaSOr_KHvr3VVj7lIEw3h9W4AfweV-BYlDORly5SDg2yNQ5p5Zgwxa9LkvU6qW6qoyYMdqQoozOSNrL5P_6AfrVVM8FFBtY6lKdTKAGkPvEr-nCOWarU9jEscFictGPkKzo.6gSt2OIsGy1A_LSrMYhdNDtw2nwvAVagENt9sf4n0g0&dib_tag=se&keywords=backflow+tester+certification+exam&qid=1786347519&s=books&sr=1-11
+                      - generic [ref=f12e1111]:
+                        - generic [ref=f12e1112]:
+                          - link [ref=f12e1113] [cursor=pointer]:
+                            - /url: /Water-Distribution-Operator-Certification-Study/dp/B0H8NGC15D/ref=sr_1_11?dib=eyJ2IjoiMSJ9.r0vhKrlsZg8PEGE9jZ69YcojfrUDSPlThqD_FbvSAaSOr_KHvr3VVj7lIEw3h9W4AfweV-BYlDORly5SDg2yNQ5p5Zgwxa9LkvU6qW6qoyYMdqQoozOSNrL5P_6AfrVVM8FFBtY6lKdTKAGkPvEr-nCOWarU9jEscFictGPkKzo.6gSt2OIsGy1A_LSrMYhdNDtw2nwvAVagENt9sf4n0g0&dib_tag=se&keywords=backflow+tester+certification+exam&qid=1786347519&s=books&sr=1-11
+                            - 'heading "The Water Distribution Operator Certification Study Guide: ABC and State Exam Prep, Grade 1-4: Hydraulics, Operator Math, Disinfection, Cross-Connection, Regulations, and 150+ Practice Questions" [level=2] [ref=f12e1114]'
+                          - generic [ref=f12e1115]: by Dale Rourke | Jul 12, 2026
+                        - generic [ref=f12e1119]:
+                          - generic [ref=f12e1120]:
+                            - link "Paperback" [ref=f12e1122] [cursor=pointer]:
+                              - /url: /Water-Distribution-Operator-Certification-Study/dp/B0H8NGC15D/ref=sr_1_11?dib=eyJ2IjoiMSJ9.r0vhKrlsZg8PEGE9jZ69YcojfrUDSPlThqD_FbvSAaSOr_KHvr3VVj7lIEw3h9W4AfweV-BYlDORly5SDg2yNQ5p5Zgwxa9LkvU6qW6qoyYMdqQoozOSNrL5P_6AfrVVM8FFBtY6lKdTKAGkPvEr-nCOWarU9jEscFictGPkKzo.6gSt2OIsGy1A_LSrMYhdNDtw2nwvAVagENt9sf4n0g0&dib_tag=se&keywords=backflow+tester+certification+exam&qid=1786347519&s=books&sr=1-11
+                            - generic [ref=f12e1124]:
+                              - generic [ref=f12e1125]: Price, product page
+                              - link "INR 2,854.39" [ref=f12e1126] [cursor=pointer]:
+                                - /url: /Water-Distribution-Operator-Certification-Study/dp/B0H8NGC15D/ref=sr_1_11?dib=eyJ2IjoiMSJ9.r0vhKrlsZg8PEGE9jZ69YcojfrUDSPlThqD_FbvSAaSOr_KHvr3VVj7lIEw3h9W4AfweV-BYlDORly5SDg2yNQ5p5Zgwxa9LkvU6qW6qoyYMdqQoozOSNrL5P_6AfrVVM8FFBtY6lKdTKAGkPvEr-nCOWarU9jEscFictGPkKzo.6gSt2OIsGy1A_LSrMYhdNDtw2nwvAVagENt9sf4n0g0&dib_tag=se&keywords=backflow+tester+certification+exam&qid=1786347519&s=books&sr=1-11
+                                - generic [ref=f12e1127]:
+                                  - generic [ref=f12e1128]: INR 2,854.39
+                                  - generic [ref=f12e1129]:
+                                    - text: INR
+                                    - generic [ref=f12e1130]:
+                                      - text: 2,854
+                                      - generic [ref=f12e1131]: .
+                                    - text: "39"
+                          - generic [ref=f12e1132]:
+                            - generic [ref=f12e1133]: INR 1,105.97 delivery Aug 17 - 21
+                            - generic [ref=f12e1139]: Ships to India
+                          - generic [ref=f12e1153] [cursor=pointer]:
+                            - button "Add to cart" [ref=f12e1154]
+                            - generic [ref=f12e1155]: Add to cart
+            - generic [ref=f12e1160]:
+              - generic [ref=f12e1161]:
+                - heading "Books related to your search" [ref=f12e1162]
+                - button "Leave feedback on Sponsored ad" [ref=f12e1167] [cursor=pointer]: Sponsored
+              - list [ref=f12e1172]:
+                - listitem [ref=f12e1173]:
+                  - generic [ref=f12e1174]:
+                    - link [ref=f12e1175] [cursor=pointer]:
+                      - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JBzSR4Zh3iVYOrjsE3wkwssAAAGf6pv-ewEAAAH2AQBvbm9fdHhuX2JpZDUgICBvbm9fdHhuX2ltcDEgICDTT_b0/clv1c_ek-wBPH3JTbXzg5Ssa9NO-o7JHY1f1gR3gdzoHg9dIlYwZRg8gcbbyRYudUo5vCvG-A2UbSD7Uizu53F8mrr6O74VtSMKrYeF87kAiFRx9EvroU7uyliNVdeeNn1rxLxlBm4ZcE_iZzut2ugWJji11FTkUCUJtXqgoTwxfeo3jZP2CwZBhhNTstfuZSvRvfJ9EzTWquIeXkO3IT_vF3KCg5LXV_kFAvvlrp6FDUyWJAaJLkniAPl9Nbpl-ICTlW9GrZ3C6lxN4u49NyPUjp4xAF-W-Y203pYfmDhDmhqQ_LY9dKXMUcOCY5EdEOVQu8L-0nDyb9vyaMYzuqrTBS85BBtvz9ak_L67tp_zOPFvMqTNe-CzjC4qUZjqe2Sy9ESkIfKU97crTrpSzaBO69lxcfTkSNK7OkwfQ4zONjKubctYMh9VdZ2ze6naAhQXvzZJoic3y9OywcBnBCNB4t9wCtkSWkjC3zhphyik7zv26eVo_iG2JytpHfATwHGgVs6YJJ7b4GjAvMposrH7jmMt8wHXuYLgtdc-DeLfNEUrN0v9ibSOsGNS6xN6YDsbVE9IOPYhvcxLHqVmC30paTcpKxItI-o7BGriPoFb6zF-HW33Xhfe0gPqdtGF6GrKpGRBFaRYAYiy_-gk5L5_n0wa359CLZbXgZz5RFLJgNjVBFu3mHs2QztYVUaZaNynOWndlLR4V6b8mxuMuRZxOFdS8ujopXwd1W4Zx1iauugNpUp1fpO7lRsDKD3vMSnM5zTrOmKEcJMNq7xfTXkoAQEXWeLLGwXVg1h29BvcHKo3_w7JMUJ0OEo0g3Gal3DDWqK3xnifp62O1gLQ3VQGvWsczt-uLp4jTWnL4GSy6BM04PcGibnZQuNYO0DKQ8_j7r6ThBI6iE2Gd8wHqxpH3CYx1jHQhqBwOglspsTPltw8UiAsGpio1mx7yehSHYWC6qnGQM03TVCzHE1PkulO2r0ZtLrR7q-_dmFHDL9d4PNoOmdXTIfMH4804pJPzGZidEv62D9_9IINcHGHPnZ7xQv0XAcpVvAgprpL8ewaXGKJHkf8bMSapA1LBgFoOwsXhGpDqei63JRXJG8Fk73sWq0mrl_bD8Ja097s5Aa1Pi0A0Yqd7d-Qe0wR6rtTNmuySjXG_R7SOOUc9HBwpHa2WQWHxGx1ECqFvI_mff54R1ViNcBtukNqiBctwvMhkRpr2YE0dKsLzayP7YzjGWUxuB-pSSCLzQokJWaSMLzysrThF8JyHmBZIAXVi4LAPVV4CW8BA3EByyz95_neWyRDJgqBNDtS0B0_fRprUc0K6rOYUFAap_UvxVLQqIDbGLJVjYGviws0uIRf94z7V2scwgdSB1Xhv7n09UVveV6LRm34A69ZnY84JDfbqaxOhAhEf9FTCduS8jXobMBTFr19K-pY7xjBfZqqKy3Zu3e3_-XeuYYblAjVlTcSquYyDKd6dXX1lPGygR664SejqQyge-gW9krPxP9h3heEOAva53N_qjDn5NqjLOwRDlBV_G8ABatHhyRDgPjOnGDpIQUCPnF16B_lV9NU29aA5Fvs6rBgoCqVl514Dui1o8mFJ80J6ROk5nsZn2rIZ7oeyzLQm48w6jnZ1iVCU2toB8wxVeZNsv_Op-NrHyDh-GODraZWqb0pLUpmMpaPPaBxcbA5lxJZdKE1p6sUMhxuPzlPkuCeoY5XifZsg6jx0RkUOsPNm-cjvL6eMmt/https://www.amazon.com/stores/page/C0CFD13D-C137-4C4D-B6EB-35BC713794F3/?_encoding=UTF8&store_ref=SB_A10219481SF846PG13S5I-A01835174VBUP333RWFE&pd_rd_plhdr=t&aaxitk=863278646a945bd6bcdebcf1dd9435f9&hsa_cr_id=9312058220201&lp_asins=0738611980%2C0738612421%2C0738611425&lp_query=backflow%20tester%20certification%20exam&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb0_bkgd&pd_rd_w=oJ7B0&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=N5VVSY5JAE2CGYTV7S90&pd_rd_wg=mwM8w&pd_rd_r=838e0139-f6b9-4a11-9113-36c0b43f6e06
+                    - generic:
+                      - generic:
+                        - link [ref=f12e1176] [cursor=pointer]:
+                          - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JBzSR4Zh3iVYOrjsE3wkwssAAAGf6pv-ewEAAAH2AQBvbm9fdHhuX2JpZDUgICBvbm9fdHhuX2ltcDEgICDTT_b0/clv1c_ek-wBPH3JTbXzg5Ssa9NO-o7JHY1f1gR3gdzoHg9dIlYwZRg8gcbbyRYudUo5vCvG-A2UbSD7Uizu53F8mrr6O74VtSMKrYeF87kAiFRx9EvroU7uyliNVdeeNn1rxLxlBm4ZcE_iZzut2ugWJji11FTkUCUJtXqgoTwxfeo3jZP2CwZBhhNTstfuZSvRvfJ9EzTWquIeXkO3IT_vF3KCg5LXV_kFAvvlrp6FDUyWJAaJLkniAPl9Nbpl-ICTlW9GrZ3C6lxN4u49NyPUjp4xAF-W-Y203pYfmDhDmhqQ_LY9dKXMUcOCY5EdEOVQu8L-0nDyb9vyaMYzuqrTBS85BBtvz9ak_L67tp_zOPFvMqTNe-CzjC4qUZjqe2Sy9ESkIfKU97crTrpSzaBO69lxcfTkSNK7OkwfQ4zONjKubctYMh9VdZ2ze6naAhQXvzZJoic3y9OywcBnBCNB4t9wCtkSWkjC3zhphyik7zv26eVo_iG2JytpHfATwHGgVs6YJJ7b4GjAvMposrH7jmMt8wHXuYLgtdc-DeLfNEUrN0v9ibSOsGNS6xN6YDsbVE9IOPYhvcxLHqVmC30paTcpKxItI-o7BGriPoFb6zF-HW33Xhfe0gPqdtGF6GrKpGRBFaRYAYiy_-gk5L5_n0wa359CLZbXgZz5RFLJgNjVBFu3mHs2QztYVUaZaNynOWndlLR4V6b8mxuMuRZxOFdS8ujopXwd1W4Zx1iauugNpUp1fpO7lRsDKD3vMSnM5zTrOmKEcJMNq7xfTXkoAQEXWeLLGwXVg1h29BvcHKo3_w7JMUJ0OEo0g3Gal3DDWqK3xnifp62O1gLQ3VQGvWsczt-uLp4jTWnL4GSy6BM04PcGibnZQuNYO0DKQ8_j7r6ThBI6iE2Gd8wHqxpH3CYx1jHQhqBwOglspsTPltw8UiAsGpio1mx7yehSHYWC6qnGQM03TVCzHE1PkulO2r0ZtLrR7q-_dmFHDL9d4PNoOmdXTIfMH4804pJPzGZidEv62D9_9IINcHGHPnZ7xQv0XAcpVvAgprpL8ewaXGKJHkf8bMSapA1LBgFoOwsXhGpDqei63JRXJG8Fk73sWq0mrl_bD8Ja097s5Aa1Pi0A0Yqd7d-Qe0wR6rtTNmuySjXG_R7SOOUc9HBwpHa2WQWHxGx1ECqFvI_mff54R1ViNcBtukNqiBctwvMhkRpr2YE0dKsLzayP7YzjGWUxuB-pSSCLzQokJWaSMLzysrThF8JyHmBZIAXVi4LAPVV4CW8BA3EByyz95_neWyRDJgqBNDtS0B0_fRprUc0K6rOYUFAap_UvxVLQqIDbGLJVjYGviws0uIRf94z7V2scwgdSB1Xhv7n09UVveV6LRm34A69ZnY84JDfbqaxOhAhEf9FTCduS8jXobMBTFr19K-pY7xjBfZqqKy3Zu3e3_-XeuYYblAjVlTcSquYyDKd6dXX1lPGygR664SejqQyge-gW9krPxP9h3heEOAva53N_qjDn5NqjLOwRDlBV_G8ABatHhyRDgPjOnGDpIQUCPnF16B_lV9NU29aA5Fvs6rBgoCqVl514Dui1o8mFJ80J6ROk5nsZn2rIZ7oeyzLQm48w6jnZ1iVCU2toB8wxVeZNsv_Op-NrHyDh-GODraZWqb0pLUpmMpaPPaBxcbA5lxJZdKE1p6sUMhxuPzlPkuCeoY5XifZsg6jx0RkUOsPNm-cjvL6eMmt/https://www.amazon.com/stores/page/C0CFD13D-C137-4C4D-B6EB-35BC713794F3/?_encoding=UTF8&store_ref=SB_A10219481SF846PG13S5I-A01835174VBUP333RWFE&pd_rd_plhdr=t&aaxitk=863278646a945bd6bcdebcf1dd9435f9&hsa_cr_id=9312058220201&lp_asins=0738611980%2C0738612421%2C0738611425&lp_query=backflow%20tester%20certification%20exam&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb0_logo&pd_rd_w=oJ7B0&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=N5VVSY5JAE2CGYTV7S90&pd_rd_wg=mwM8w&pd_rd_r=838e0139-f6b9-4a11-9113-36c0b43f6e06
+                          - img "REA Test Preps" [ref=f12e1177]
+                        - generic:
+                          - link:
+                            - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JBzSR4Zh3iVYOrjsE3wkwssAAAGf6pv-ewEAAAH2AQBvbm9fdHhuX2JpZDUgICBvbm9fdHhuX2ltcDEgICDTT_b0/clv1c_ek-wBPH3JTbXzg5Ssa9NO-o7JHY1f1gR3gdzoHg9dIlYwZRg8gcbbyRYudUo5vCvG-A2UbSD7Uizu53F8mrr6O74VtSMKrYeF87kAiFRx9EvroU7uyliNVdeeNn1rxLxlBm4ZcE_iZzut2ugWJji11FTkUCUJtXqgoTwxfeo3jZP2CwZBhhNTstfuZSvRvfJ9EzTWquIeXkO3IT_vF3KCg5LXV_kFAvvlrp6FDUyWJAaJLkniAPl9Nbpl-ICTlW9GrZ3C6lxN4u49NyPUjp4xAF-W-Y203pYfmDhDmhqQ_LY9dKXMUcOCY5EdEOVQu8L-0nDyb9vyaMYzuqrTBS85BBtvz9ak_L67tp_zOPFvMqTNe-CzjC4qUZjqe2Sy9ESkIfKU97crTrpSzaBO69lxcfTkSNK7OkwfQ4zONjKubctYMh9VdZ2ze6naAhQXvzZJoic3y9OywcBnBCNB4t9wCtkSWkjC3zhphyik7zv26eVo_iG2JytpHfATwHGgVs6YJJ7b4GjAvMposrH7jmMt8wHXuYLgtdc-DeLfNEUrN0v9ibSOsGNS6xN6YDsbVE9IOPYhvcxLHqVmC30paTcpKxItI-o7BGriPoFb6zF-HW33Xhfe0gPqdtGF6GrKpGRBFaRYAYiy_-gk5L5_n0wa359CLZbXgZz5RFLJgNjVBFu3mHs2QztYVUaZaNynOWndlLR4V6b8mxuMuRZxOFdS8ujopXwd1W4Zx1iauugNpUp1fpO7lRsDKD3vMSnM5zTrOmKEcJMNq7xfTXkoAQEXWeLLGwXVg1h29BvcHKo3_w7JMUJ0OEo0g3Gal3DDWqK3xnifp62O1gLQ3VQGvWsczt-uLp4jTWnL4GSy6BM04PcGibnZQuNYO0DKQ8_j7r6ThBI6iE2Gd8wHqxpH3CYx1jHQhqBwOglspsTPltw8UiAsGpio1mx7yehSHYWC6qnGQM03TVCzHE1PkulO2r0ZtLrR7q-_dmFHDL9d4PNoOmdXTIfMH4804pJPzGZidEv62D9_9IINcHGHPnZ7xQv0XAcpVvAgprpL8ewaXGKJHkf8bMSapA1LBgFoOwsXhGpDqei63JRXJG8Fk73sWq0mrl_bD8Ja097s5Aa1Pi0A0Yqd7d-Qe0wR6rtTNmuySjXG_R7SOOUc9HBwpHa2WQWHxGx1ECqFvI_mff54R1ViNcBtukNqiBctwvMhkRpr2YE0dKsLzayP7YzjGWUxuB-pSSCLzQokJWaSMLzysrThF8JyHmBZIAXVi4LAPVV4CW8BA3EByyz95_neWyRDJgqBNDtS0B0_fRprUc0K6rOYUFAap_UvxVLQqIDbGLJVjYGviws0uIRf94z7V2scwgdSB1Xhv7n09UVveV6LRm34A69ZnY84JDfbqaxOhAhEf9FTCduS8jXobMBTFr19K-pY7xjBfZqqKy3Zu3e3_-XeuYYblAjVlTcSquYyDKd6dXX1lPGygR664SejqQyge-gW9krPxP9h3heEOAva53N_qjDn5NqjLOwRDlBV_G8ABatHhyRDgPjOnGDpIQUCPnF16B_lV9NU29aA5Fvs6rBgoCqVl514Dui1o8mFJ80J6ROk5nsZn2rIZ7oeyzLQm48w6jnZ1iVCU2toB8wxVeZNsv_Op-NrHyDh-GODraZWqb0pLUpmMpaPPaBxcbA5lxJZdKE1p6sUMhxuPzlPkuCeoY5XifZsg6jx0RkUOsPNm-cjvL6eMmt/https://www.amazon.com/stores/page/C0CFD13D-C137-4C4D-B6EB-35BC713794F3/?_encoding=UTF8&store_ref=SB_A10219481SF846PG13S5I-A01835174VBUP333RWFE&pd_rd_plhdr=t&aaxitk=863278646a945bd6bcdebcf1dd9435f9&hsa_cr_id=9312058220201&lp_asins=0738611980%2C0738612421%2C0738611425&lp_query=backflow%20tester%20certification%20exam&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb0_bkgd&pd_rd_w=oJ7B0&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=N5VVSY5JAE2CGYTV7S90&pd_rd_wg=mwM8w&pd_rd_r=838e0139-f6b9-4a11-9113-36c0b43f6e06
+                          - generic:
+                            - generic:
+                              - 'link "Texes Teacher Certification Preps: Book & Online" [ref=f12e1178] [cursor=pointer]':
+                                - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JBzSR4Zh3iVYOrjsE3wkwssAAAGf6pv-ewEAAAH2AQBvbm9fdHhuX2JpZDUgICBvbm9fdHhuX2ltcDEgICDTT_b0/clv1c_ek-wBPH3JTbXzg5Ssa9NO-o7JHY1f1gR3gdzoHg9dIlYwZRg8gcbbyRYudUo5vCvG-A2UbSD7Uizu53F8mrr6O74VtSMKrYeF87kAiFRx9EvroU7uyliNVdeeNn1rxLxlBm4ZcE_iZzut2ugWJji11FTkUCUJtXqgoTwxfeo3jZP2CwZBhhNTstfuZSvRvfJ9EzTWquIeXkO3IT_vF3KCg5LXV_kFAvvlrp6FDUyWJAaJLkniAPl9Nbpl-ICTlW9GrZ3C6lxN4u49NyPUjp4xAF-W-Y203pYfmDhDmhqQ_LY9dKXMUcOCY5EdEOVQu8L-0nDyb9vyaMYzuqrTBS85BBtvz9ak_L67tp_zOPFvMqTNe-CzjC4qUZjqe2Sy9ESkIfKU97crTrpSzaBO69lxcfTkSNK7OkwfQ4zONjKubctYMh9VdZ2ze6naAhQXvzZJoic3y9OywcBnBCNB4t9wCtkSWkjC3zhphyik7zv26eVo_iG2JytpHfATwHGgVs6YJJ7b4GjAvMposrH7jmMt8wHXuYLgtdc-DeLfNEUrN0v9ibSOsGNS6xN6YDsbVE9IOPYhvcxLHqVmC30paTcpKxItI-o7BGriPoFb6zF-HW33Xhfe0gPqdtGF6GrKpGRBFaRYAYiy_-gk5L5_n0wa359CLZbXgZz5RFLJgNjVBFu3mHs2QztYVUaZaNynOWndlLR4V6b8mxuMuRZxOFdS8ujopXwd1W4Zx1iauugNpUp1fpO7lRsDKD3vMSnM5zTrOmKEcJMNq7xfTXkoAQEXWeLLGwXVg1h29BvcHKo3_w7JMUJ0OEo0g3Gal3DDWqK3xnifp62O1gLQ3VQGvWsczt-uLp4jTWnL4GSy6BM04PcGibnZQuNYO0DKQ8_j7r6ThBI6iE2Gd8wHqxpH3CYx1jHQhqBwOglspsTPltw8UiAsGpio1mx7yehSHYWC6qnGQM03TVCzHE1PkulO2r0ZtLrR7q-_dmFHDL9d4PNoOmdXTIfMH4804pJPzGZidEv62D9_9IINcHGHPnZ7xQv0XAcpVvAgprpL8ewaXGKJHkf8bMSapA1LBgFoOwsXhGpDqei63JRXJG8Fk73sWq0mrl_bD8Ja097s5Aa1Pi0A0Yqd7d-Qe0wR6rtTNmuySjXG_R7SOOUc9HBwpHa2WQWHxGx1ECqFvI_mff54R1ViNcBtukNqiBctwvMhkRpr2YE0dKsLzayP7YzjGWUxuB-pSSCLzQokJWaSMLzysrThF8JyHmBZIAXVi4LAPVV4CW8BA3EByyz95_neWyRDJgqBNDtS0B0_fRprUc0K6rOYUFAap_UvxVLQqIDbGLJVjYGviws0uIRf94z7V2scwgdSB1Xhv7n09UVveV6LRm34A69ZnY84JDfbqaxOhAhEf9FTCduS8jXobMBTFr19K-pY7xjBfZqqKy3Zu3e3_-XeuYYblAjVlTcSquYyDKd6dXX1lPGygR664SejqQyge-gW9krPxP9h3heEOAva53N_qjDn5NqjLOwRDlBV_G8ABatHhyRDgPjOnGDpIQUCPnF16B_lV9NU29aA5Fvs6rBgoCqVl514Dui1o8mFJ80J6ROk5nsZn2rIZ7oeyzLQm48w6jnZ1iVCU2toB8wxVeZNsv_Op-NrHyDh-GODraZWqb0pLUpmMpaPPaBxcbA5lxJZdKE1p6sUMhxuPzlPkuCeoY5XifZsg6jx0RkUOsPNm-cjvL6eMmt/https://www.amazon.com/stores/page/C0CFD13D-C137-4C4D-B6EB-35BC713794F3/?_encoding=UTF8&store_ref=SB_A10219481SF846PG13S5I-A01835174VBUP333RWFE&pd_rd_plhdr=t&aaxitk=863278646a945bd6bcdebcf1dd9435f9&hsa_cr_id=9312058220201&lp_asins=0738611980%2C0738612421%2C0738611425&lp_query=backflow%20tester%20certification%20exam&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb0_hl&pd_rd_w=oJ7B0&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=N5VVSY5JAE2CGYTV7S90&pd_rd_wg=mwM8w&pd_rd_r=838e0139-f6b9-4a11-9113-36c0b43f6e06
+                                - generic [ref=f12e1179]:
+                                  - generic [ref=f12e1180]: "Texes Teacher Certification Preps: Book & Online"
+                                  - generic [ref=f12e1181]: "Texes Teacher Certification Preps: Book & Online"
+                              - link "Shop REA Test Preps" [ref=f12e1182] [cursor=pointer]:
+                                - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JBzSR4Zh3iVYOrjsE3wkwssAAAGf6pv-ewEAAAH2AQBvbm9fdHhuX2JpZDUgICBvbm9fdHhuX2ltcDEgICDTT_b0/clv1c_ek-wBPH3JTbXzg5Ssa9NO-o7JHY1f1gR3gdzoHg9dIlYwZRg8gcbbyRYudUo5vCvG-A2UbSD7Uizu53F8mrr6O74VtSMKrYeF87kAiFRx9EvroU7uyliNVdeeNn1rxLxlBm4ZcE_iZzut2ugWJji11FTkUCUJtXqgoTwxfeo3jZP2CwZBhhNTstfuZSvRvfJ9EzTWquIeXkO3IT_vF3KCg5LXV_kFAvvlrp6FDUyWJAaJLkniAPl9Nbpl-ICTlW9GrZ3C6lxN4u49NyPUjp4xAF-W-Y203pYfmDhDmhqQ_LY9dKXMUcOCY5EdEOVQu8L-0nDyb9vyaMYzuqrTBS85BBtvz9ak_L67tp_zOPFvMqTNe-CzjC4qUZjqe2Sy9ESkIfKU97crTrpSzaBO69lxcfTkSNK7OkwfQ4zONjKubctYMh9VdZ2ze6naAhQXvzZJoic3y9OywcBnBCNB4t9wCtkSWkjC3zhphyik7zv26eVo_iG2JytpHfATwHGgVs6YJJ7b4GjAvMposrH7jmMt8wHXuYLgtdc-DeLfNEUrN0v9ibSOsGNS6xN6YDsbVE9IOPYhvcxLHqVmC30paTcpKxItI-o7BGriPoFb6zF-HW33Xhfe0gPqdtGF6GrKpGRBFaRYAYiy_-gk5L5_n0wa359CLZbXgZz5RFLJgNjVBFu3mHs2QztYVUaZaNynOWndlLR4V6b8mxuMuRZxOFdS8ujopXwd1W4Zx1iauugNpUp1fpO7lRsDKD3vMSnM5zTrOmKEcJMNq7xfTXkoAQEXWeLLGwXVg1h29BvcHKo3_w7JMUJ0OEo0g3Gal3DDWqK3xnifp62O1gLQ3VQGvWsczt-uLp4jTWnL4GSy6BM04PcGibnZQuNYO0DKQ8_j7r6ThBI6iE2Gd8wHqxpH3CYx1jHQhqBwOglspsTPltw8UiAsGpio1mx7yehSHYWC6qnGQM03TVCzHE1PkulO2r0ZtLrR7q-_dmFHDL9d4PNoOmdXTIfMH4804pJPzGZidEv62D9_9IINcHGHPnZ7xQv0XAcpVvAgprpL8ewaXGKJHkf8bMSapA1LBgFoOwsXhGpDqei63JRXJG8Fk73sWq0mrl_bD8Ja097s5Aa1Pi0A0Yqd7d-Qe0wR6rtTNmuySjXG_R7SOOUc9HBwpHa2WQWHxGx1ECqFvI_mff54R1ViNcBtukNqiBctwvMhkRpr2YE0dKsLzayP7YzjGWUxuB-pSSCLzQokJWaSMLzysrThF8JyHmBZIAXVi4LAPVV4CW8BA3EByyz95_neWyRDJgqBNDtS0B0_fRprUc0K6rOYUFAap_UvxVLQqIDbGLJVjYGviws0uIRf94z7V2scwgdSB1Xhv7n09UVveV6LRm34A69ZnY84JDfbqaxOhAhEf9FTCduS8jXobMBTFr19K-pY7xjBfZqqKy3Zu3e3_-XeuYYblAjVlTcSquYyDKd6dXX1lPGygR664SejqQyge-gW9krPxP9h3heEOAva53N_qjDn5NqjLOwRDlBV_G8ABatHhyRDgPjOnGDpIQUCPnF16B_lV9NU29aA5Fvs6rBgoCqVl514Dui1o8mFJ80J6ROk5nsZn2rIZ7oeyzLQm48w6jnZ1iVCU2toB8wxVeZNsv_Op-NrHyDh-GODraZWqb0pLUpmMpaPPaBxcbA5lxJZdKE1p6sUMhxuPzlPkuCeoY5XifZsg6jx0RkUOsPNm-cjvL6eMmt/https://www.amazon.com/stores/page/C0CFD13D-C137-4C4D-B6EB-35BC713794F3/?_encoding=UTF8&store_ref=SB_A10219481SF846PG13S5I-A01835174VBUP333RWFE&pd_rd_plhdr=t&aaxitk=863278646a945bd6bcdebcf1dd9435f9&hsa_cr_id=9312058220201&lp_asins=0738611980%2C0738612421%2C0738611425&lp_query=backflow%20tester%20certification%20exam&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb0_cta&pd_rd_w=oJ7B0&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=N5VVSY5JAE2CGYTV7S90&pd_rd_wg=mwM8w&pd_rd_r=838e0139-f6b9-4a11-9113-36c0b43f6e06
+                                - generic [ref=f12e1185]:
+                                  - text: Shop REA Test
+                                  - generic [ref=f12e1186]: Preps
+                - listitem [ref=f12e1189]:
+                  - generic [ref=f12e1190]:
+                    - link [ref=f12e1191] [cursor=pointer]:
+                      - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JIiootX0Kcomr5jhnO1Yb-AAAAGf6pv-fAEAAAH2AQBvbm9fdHhuX2JpZDUgICBvbm9fdHhuX2ltcDEgICBG3i9v/clv1c_ek-wBPHXLUbXDkezEb9DG6s9P4teCpNr2isiCxAXVwt86MtMsdWjj_CWX8RtouhHqpYCwG8n7EjDu1zm-mroaM_2Vpeca6aaXlB3wosZsUYn2Z3b6CLnK54SOpP1pkhx1hcCeypvfPS8ZFmEjWZv6VLXnAvo9JXqjuSwzTrKysK_-WkfB9iFrkgSpjE4oyCVaFQ6a9tkG8gIB81dtE3VwLKPVZ9-NWr_Bc8A7G0fsovBl3KqUbNRd7F-Hrz8SR-f0QgRKn4PziexgEXFMPSB8svVDn4zurvdPVu1vbYd0NuTEtGRP8cOAc6UoWG0WGLjOn8Ugny9fPiFOY78woFI-ubUGoKlhkUhyzzMZU0ZE1WAkmoCs6MgwgXOkmVoeLQsd3PVomXb8WHUttXb5khlan4Pgc-10oDi_PgRJPnyzryMwdVjp7FdoZTHsGF3LBhhGngs7o6BwFAYjaILp9oFN4IlrsGBY0EXwe-YBAl0Z75zQ2m4nWHIQfvW5tzXy50PbFMgRUggt0qvgQglMUFUB88dkexfjaMobjgzv5N2_4fxt0OnOV1h1T1PD7uBYorSrj4Z-sxe6LUZBKwx9SAaAAzf25ycYnB4yewdqN0VFBZNXPcHAkAzRWWpt3OLEP9dnHA02NE2Kik2GPDmK_7B7Crmh7kqNYshCmkSO3cDPIja1Wvup3v-q432fcnyzUmgI2vsmq96jeHx42ZXnoCHjA5lPsg-NUynqxiYw5TLyPkS9pbdMBxzNCxOk5oJSjvCqI62etSkTwQiSTru8WakTNK-dQzLgssR1YomL4MIBOD8k23MS2f9FUBweP-rcmbkfzpYns38YTTPVvsQX4r3MpZuTBshIJbYwZXyOmycJuxJFXkS-nsg_0I-QBgsbo5BKYwAebV9OQGK8qCkvPN3OZVOiQ7pPSOdufBYuz2jFkfcWzomDr7TUHhT64VlUCJhPsEijhuKtj55NX9CROUFdTdbw7l5wxq2xWSBNSoG2XjN67OHQnuJNRhdHD4NEbcTJI5huqJv_-LQIT-6pR7oOYQ5u292RhWhp6-hF_aSs6p1f7SFJn4BmJihwHL0hDSPFrABVhpZARS1B8-9x_FbVIfYELAXXsg9lNLmo6S6yWs6tJBsqSSKvh6FdEeReUDAad7mO7ESGKs6jFEJ2NztOuW3PnjXDx_oAiBW-vmJOwRQiI62ItqGuH5-f11C8NSIGfkYNk_eP1TNunWTuvyr6M9PuticAljlg0DOX4ce3cw2KKjvMLjdDHvpNMn1lAzJu_JCvMQ_c7HO8pgSINov5qyLjGjjuF7EPWFSXANCa5WWnpA_lthXZhWniOHgsemn276-anv0atZ-ThR_i0qbW4iz1-dOuv8uUrfrMraiG4U5xs4pWiFpkDsXbsQ8R516dPJWxdMK9lAJxk27feqHrHC2XwS3eLYmGu27Y_SUbYwXiam66OY9cHVMdq37L2hwYD5XwIbo_EAVof1hiznim9dqbglqQqhwl7JNpY4slZV0XLLKeA42FQ4YaNBrlYBclyfD9EOrG5hksZlBwuGsPvoghR-3-9b6_GNAd8-Ha0qWK_kl79g7-UDEPxcuZGRMh1vaqWhO9JsSzawk0zttlwrcDFUKIowJZTtzLUXyCJcRC4Uzirt688JnAYF5QTnzRjxEj5IaXPp5yeADtpjv9gsAzLJe0quDaa0nMkyx6Ib6uJvVVYUkTsib4aJ9CLDMxwiUb3E2Pg/https://www.amazon.com/stores/page/E3EDCD3D-1482-4F54-95E0-82E5FF63E4B2/?_encoding=UTF8&store_ref=SB_A0571398I0V29MIN55LN-A00684936GD7ZT30QCI3&pd_rd_plhdr=t&aaxitk=d8f26937ffa2196fcecce764a428fa74&hsa_cr_id=0&lp_asins=1610725697%2C1610725700%2C1610725719&lp_query=backflow%20tester%20certification%20exam&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb1_bkgd&pd_rd_w=oJ7B0&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=N5VVSY5JAE2CGYTV7S90&pd_rd_wg=mwM8w&pd_rd_r=838e0139-f6b9-4a11-9113-36c0b43f6e06
+                    - generic:
+                      - generic:
+                        - link [ref=f12e1192] [cursor=pointer]:
+                          - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JIiootX0Kcomr5jhnO1Yb-AAAAGf6pv-fAEAAAH2AQBvbm9fdHhuX2JpZDUgICBvbm9fdHhuX2ltcDEgICBG3i9v/clv1c_ek-wBPHXLUbXDkezEb9DG6s9P4teCpNr2isiCxAXVwt86MtMsdWjj_CWX8RtouhHqpYCwG8n7EjDu1zm-mroaM_2Vpeca6aaXlB3wosZsUYn2Z3b6CLnK54SOpP1pkhx1hcCeypvfPS8ZFmEjWZv6VLXnAvo9JXqjuSwzTrKysK_-WkfB9iFrkgSpjE4oyCVaFQ6a9tkG8gIB81dtE3VwLKPVZ9-NWr_Bc8A7G0fsovBl3KqUbNRd7F-Hrz8SR-f0QgRKn4PziexgEXFMPSB8svVDn4zurvdPVu1vbYd0NuTEtGRP8cOAc6UoWG0WGLjOn8Ugny9fPiFOY78woFI-ubUGoKlhkUhyzzMZU0ZE1WAkmoCs6MgwgXOkmVoeLQsd3PVomXb8WHUttXb5khlan4Pgc-10oDi_PgRJPnyzryMwdVjp7FdoZTHsGF3LBhhGngs7o6BwFAYjaILp9oFN4IlrsGBY0EXwe-YBAl0Z75zQ2m4nWHIQfvW5tzXy50PbFMgRUggt0qvgQglMUFUB88dkexfjaMobjgzv5N2_4fxt0OnOV1h1T1PD7uBYorSrj4Z-sxe6LUZBKwx9SAaAAzf25ycYnB4yewdqN0VFBZNXPcHAkAzRWWpt3OLEP9dnHA02NE2Kik2GPDmK_7B7Crmh7kqNYshCmkSO3cDPIja1Wvup3v-q432fcnyzUmgI2vsmq96jeHx42ZXnoCHjA5lPsg-NUynqxiYw5TLyPkS9pbdMBxzNCxOk5oJSjvCqI62etSkTwQiSTru8WakTNK-dQzLgssR1YomL4MIBOD8k23MS2f9FUBweP-rcmbkfzpYns38YTTPVvsQX4r3MpZuTBshIJbYwZXyOmycJuxJFXkS-nsg_0I-QBgsbo5BKYwAebV9OQGK8qCkvPN3OZVOiQ7pPSOdufBYuz2jFkfcWzomDr7TUHhT64VlUCJhPsEijhuKtj55NX9CROUFdTdbw7l5wxq2xWSBNSoG2XjN67OHQnuJNRhdHD4NEbcTJI5huqJv_-LQIT-6pR7oOYQ5u292RhWhp6-hF_aSs6p1f7SFJn4BmJihwHL0hDSPFrABVhpZARS1B8-9x_FbVIfYELAXXsg9lNLmo6S6yWs6tJBsqSSKvh6FdEeReUDAad7mO7ESGKs6jFEJ2NztOuW3PnjXDx_oAiBW-vmJOwRQiI62ItqGuH5-f11C8NSIGfkYNk_eP1TNunWTuvyr6M9PuticAljlg0DOX4ce3cw2KKjvMLjdDHvpNMn1lAzJu_JCvMQ_c7HO8pgSINov5qyLjGjjuF7EPWFSXANCa5WWnpA_lthXZhWniOHgsemn276-anv0atZ-ThR_i0qbW4iz1-dOuv8uUrfrMraiG4U5xs4pWiFpkDsXbsQ8R516dPJWxdMK9lAJxk27feqHrHC2XwS3eLYmGu27Y_SUbYwXiam66OY9cHVMdq37L2hwYD5XwIbo_EAVof1hiznim9dqbglqQqhwl7JNpY4slZV0XLLKeA42FQ4YaNBrlYBclyfD9EOrG5hksZlBwuGsPvoghR-3-9b6_GNAd8-Ha0qWK_kl79g7-UDEPxcuZGRMh1vaqWhO9JsSzawk0zttlwrcDFUKIowJZTtzLUXyCJcRC4Uzirt688JnAYF5QTnzRjxEj5IaXPp5yeADtpjv9gsAzLJe0quDaa0nMkyx6Ib6uJvVVYUkTsib4aJ9CLDMxwiUb3E2Pg/https://www.amazon.com/stores/page/E3EDCD3D-1482-4F54-95E0-82E5FF63E4B2/?_encoding=UTF8&store_ref=SB_A0571398I0V29MIN55LN-A00684936GD7ZT30QCI3&pd_rd_plhdr=t&aaxitk=d8f26937ffa2196fcecce764a428fa74&hsa_cr_id=0&lp_asins=1610725697%2C1610725700%2C1610725719&lp_query=backflow%20tester%20certification%20exam&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb1_asin&pd_rd_w=oJ7B0&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=N5VVSY5JAE2CGYTV7S90&pd_rd_wg=mwM8w&pd_rd_r=838e0139-f6b9-4a11-9113-36c0b43f6e06
+                          - img "Sponsored ad from Mometrix Test Preparation. \"Learn Faster. Score Higher.\" Shop now." [ref=f12e1193]
+                        - generic:
+                          - link:
+                            - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JIiootX0Kcomr5jhnO1Yb-AAAAGf6pv-fAEAAAH2AQBvbm9fdHhuX2JpZDUgICBvbm9fdHhuX2ltcDEgICBG3i9v/clv1c_ek-wBPHXLUbXDkezEb9DG6s9P4teCpNr2isiCxAXVwt86MtMsdWjj_CWX8RtouhHqpYCwG8n7EjDu1zm-mroaM_2Vpeca6aaXlB3wosZsUYn2Z3b6CLnK54SOpP1pkhx1hcCeypvfPS8ZFmEjWZv6VLXnAvo9JXqjuSwzTrKysK_-WkfB9iFrkgSpjE4oyCVaFQ6a9tkG8gIB81dtE3VwLKPVZ9-NWr_Bc8A7G0fsovBl3KqUbNRd7F-Hrz8SR-f0QgRKn4PziexgEXFMPSB8svVDn4zurvdPVu1vbYd0NuTEtGRP8cOAc6UoWG0WGLjOn8Ugny9fPiFOY78woFI-ubUGoKlhkUhyzzMZU0ZE1WAkmoCs6MgwgXOkmVoeLQsd3PVomXb8WHUttXb5khlan4Pgc-10oDi_PgRJPnyzryMwdVjp7FdoZTHsGF3LBhhGngs7o6BwFAYjaILp9oFN4IlrsGBY0EXwe-YBAl0Z75zQ2m4nWHIQfvW5tzXy50PbFMgRUggt0qvgQglMUFUB88dkexfjaMobjgzv5N2_4fxt0OnOV1h1T1PD7uBYorSrj4Z-sxe6LUZBKwx9SAaAAzf25ycYnB4yewdqN0VFBZNXPcHAkAzRWWpt3OLEP9dnHA02NE2Kik2GPDmK_7B7Crmh7kqNYshCmkSO3cDPIja1Wvup3v-q432fcnyzUmgI2vsmq96jeHx42ZXnoCHjA5lPsg-NUynqxiYw5TLyPkS9pbdMBxzNCxOk5oJSjvCqI62etSkTwQiSTru8WakTNK-dQzLgssR1YomL4MIBOD8k23MS2f9FUBweP-rcmbkfzpYns38YTTPVvsQX4r3MpZuTBshIJbYwZXyOmycJuxJFXkS-nsg_0I-QBgsbo5BKYwAebV9OQGK8qCkvPN3OZVOiQ7pPSOdufBYuz2jFkfcWzomDr7TUHhT64VlUCJhPsEijhuKtj55NX9CROUFdTdbw7l5wxq2xWSBNSoG2XjN67OHQnuJNRhdHD4NEbcTJI5huqJv_-LQIT-6pR7oOYQ5u292RhWhp6-hF_aSs6p1f7SFJn4BmJihwHL0hDSPFrABVhpZARS1B8-9x_FbVIfYELAXXsg9lNLmo6S6yWs6tJBsqSSKvh6FdEeReUDAad7mO7ESGKs6jFEJ2NztOuW3PnjXDx_oAiBW-vmJOwRQiI62ItqGuH5-f11C8NSIGfkYNk_eP1TNunWTuvyr6M9PuticAljlg0DOX4ce3cw2KKjvMLjdDHvpNMn1lAzJu_JCvMQ_c7HO8pgSINov5qyLjGjjuF7EPWFSXANCa5WWnpA_lthXZhWniOHgsemn276-anv0atZ-ThR_i0qbW4iz1-dOuv8uUrfrMraiG4U5xs4pWiFpkDsXbsQ8R516dPJWxdMK9lAJxk27feqHrHC2XwS3eLYmGu27Y_SUbYwXiam66OY9cHVMdq37L2hwYD5XwIbo_EAVof1hiznim9dqbglqQqhwl7JNpY4slZV0XLLKeA42FQ4YaNBrlYBclyfD9EOrG5hksZlBwuGsPvoghR-3-9b6_GNAd8-Ha0qWK_kl79g7-UDEPxcuZGRMh1vaqWhO9JsSzawk0zttlwrcDFUKIowJZTtzLUXyCJcRC4Uzirt688JnAYF5QTnzRjxEj5IaXPp5yeADtpjv9gsAzLJe0quDaa0nMkyx6Ib6uJvVVYUkTsib4aJ9CLDMxwiUb3E2Pg/https://www.amazon.com/stores/page/E3EDCD3D-1482-4F54-95E0-82E5FF63E4B2/?_encoding=UTF8&store_ref=SB_A0571398I0V29MIN55LN-A00684936GD7ZT30QCI3&pd_rd_plhdr=t&aaxitk=d8f26937ffa2196fcecce764a428fa74&hsa_cr_id=0&lp_asins=1610725697%2C1610725700%2C1610725719&lp_query=backflow%20tester%20certification%20exam&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb1_bkgd&pd_rd_w=oJ7B0&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=N5VVSY5JAE2CGYTV7S90&pd_rd_wg=mwM8w&pd_rd_r=838e0139-f6b9-4a11-9113-36c0b43f6e06
+                          - generic:
+                            - generic:
+                              - link "Mometrix Test Preparation" [ref=f12e1194] [cursor=pointer]:
+                                - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JIiootX0Kcomr5jhnO1Yb-AAAAGf6pv-fAEAAAH2AQBvbm9fdHhuX2JpZDUgICBvbm9fdHhuX2ltcDEgICBG3i9v/clv1c_ek-wBPHXLUbXDkezEb9DG6s9P4teCpNr2isiCxAXVwt86MtMsdWjj_CWX8RtouhHqpYCwG8n7EjDu1zm-mroaM_2Vpeca6aaXlB3wosZsUYn2Z3b6CLnK54SOpP1pkhx1hcCeypvfPS8ZFmEjWZv6VLXnAvo9JXqjuSwzTrKysK_-WkfB9iFrkgSpjE4oyCVaFQ6a9tkG8gIB81dtE3VwLKPVZ9-NWr_Bc8A7G0fsovBl3KqUbNRd7F-Hrz8SR-f0QgRKn4PziexgEXFMPSB8svVDn4zurvdPVu1vbYd0NuTEtGRP8cOAc6UoWG0WGLjOn8Ugny9fPiFOY78woFI-ubUGoKlhkUhyzzMZU0ZE1WAkmoCs6MgwgXOkmVoeLQsd3PVomXb8WHUttXb5khlan4Pgc-10oDi_PgRJPnyzryMwdVjp7FdoZTHsGF3LBhhGngs7o6BwFAYjaILp9oFN4IlrsGBY0EXwe-YBAl0Z75zQ2m4nWHIQfvW5tzXy50PbFMgRUggt0qvgQglMUFUB88dkexfjaMobjgzv5N2_4fxt0OnOV1h1T1PD7uBYorSrj4Z-sxe6LUZBKwx9SAaAAzf25ycYnB4yewdqN0VFBZNXPcHAkAzRWWpt3OLEP9dnHA02NE2Kik2GPDmK_7B7Crmh7kqNYshCmkSO3cDPIja1Wvup3v-q432fcnyzUmgI2vsmq96jeHx42ZXnoCHjA5lPsg-NUynqxiYw5TLyPkS9pbdMBxzNCxOk5oJSjvCqI62etSkTwQiSTru8WakTNK-dQzLgssR1YomL4MIBOD8k23MS2f9FUBweP-rcmbkfzpYns38YTTPVvsQX4r3MpZuTBshIJbYwZXyOmycJuxJFXkS-nsg_0I-QBgsbo5BKYwAebV9OQGK8qCkvPN3OZVOiQ7pPSOdufBYuz2jFkfcWzomDr7TUHhT64VlUCJhPsEijhuKtj55NX9CROUFdTdbw7l5wxq2xWSBNSoG2XjN67OHQnuJNRhdHD4NEbcTJI5huqJv_-LQIT-6pR7oOYQ5u292RhWhp6-hF_aSs6p1f7SFJn4BmJihwHL0hDSPFrABVhpZARS1B8-9x_FbVIfYELAXXsg9lNLmo6S6yWs6tJBsqSSKvh6FdEeReUDAad7mO7ESGKs6jFEJ2NztOuW3PnjXDx_oAiBW-vmJOwRQiI62ItqGuH5-f11C8NSIGfkYNk_eP1TNunWTuvyr6M9PuticAljlg0DOX4ce3cw2KKjvMLjdDHvpNMn1lAzJu_JCvMQ_c7HO8pgSINov5qyLjGjjuF7EPWFSXANCa5WWnpA_lthXZhWniOHgsemn276-anv0atZ-ThR_i0qbW4iz1-dOuv8uUrfrMraiG4U5xs4pWiFpkDsXbsQ8R516dPJWxdMK9lAJxk27feqHrHC2XwS3eLYmGu27Y_SUbYwXiam66OY9cHVMdq37L2hwYD5XwIbo_EAVof1hiznim9dqbglqQqhwl7JNpY4slZV0XLLKeA42FQ4YaNBrlYBclyfD9EOrG5hksZlBwuGsPvoghR-3-9b6_GNAd8-Ha0qWK_kl79g7-UDEPxcuZGRMh1vaqWhO9JsSzawk0zttlwrcDFUKIowJZTtzLUXyCJcRC4Uzirt688JnAYF5QTnzRjxEj5IaXPp5yeADtpjv9gsAzLJe0quDaa0nMkyx6Ib6uJvVVYUkTsib4aJ9CLDMxwiUb3E2Pg/https://www.amazon.com/stores/page/E3EDCD3D-1482-4F54-95E0-82E5FF63E4B2/?_encoding=UTF8&store_ref=SB_A0571398I0V29MIN55LN-A00684936GD7ZT30QCI3&pd_rd_plhdr=t&aaxitk=d8f26937ffa2196fcecce764a428fa74&hsa_cr_id=0&lp_asins=1610725697%2C1610725700%2C1610725719&lp_query=backflow%20tester%20certification%20exam&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb1_logo&pd_rd_w=oJ7B0&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=N5VVSY5JAE2CGYTV7S90&pd_rd_wg=mwM8w&pd_rd_r=838e0139-f6b9-4a11-9113-36c0b43f6e06
+                                - img "Mometrix Test Preparation" [ref=f12e1195]
+                              - link "Learn Faster. Score Higher." [ref=f12e1196] [cursor=pointer]:
+                                - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JIiootX0Kcomr5jhnO1Yb-AAAAGf6pv-fAEAAAH2AQBvbm9fdHhuX2JpZDUgICBvbm9fdHhuX2ltcDEgICBG3i9v/clv1c_ek-wBPHXLUbXDkezEb9DG6s9P4teCpNr2isiCxAXVwt86MtMsdWjj_CWX8RtouhHqpYCwG8n7EjDu1zm-mroaM_2Vpeca6aaXlB3wosZsUYn2Z3b6CLnK54SOpP1pkhx1hcCeypvfPS8ZFmEjWZv6VLXnAvo9JXqjuSwzTrKysK_-WkfB9iFrkgSpjE4oyCVaFQ6a9tkG8gIB81dtE3VwLKPVZ9-NWr_Bc8A7G0fsovBl3KqUbNRd7F-Hrz8SR-f0QgRKn4PziexgEXFMPSB8svVDn4zurvdPVu1vbYd0NuTEtGRP8cOAc6UoWG0WGLjOn8Ugny9fPiFOY78woFI-ubUGoKlhkUhyzzMZU0ZE1WAkmoCs6MgwgXOkmVoeLQsd3PVomXb8WHUttXb5khlan4Pgc-10oDi_PgRJPnyzryMwdVjp7FdoZTHsGF3LBhhGngs7o6BwFAYjaILp9oFN4IlrsGBY0EXwe-YBAl0Z75zQ2m4nWHIQfvW5tzXy50PbFMgRUggt0qvgQglMUFUB88dkexfjaMobjgzv5N2_4fxt0OnOV1h1T1PD7uBYorSrj4Z-sxe6LUZBKwx9SAaAAzf25ycYnB4yewdqN0VFBZNXPcHAkAzRWWpt3OLEP9dnHA02NE2Kik2GPDmK_7B7Crmh7kqNYshCmkSO3cDPIja1Wvup3v-q432fcnyzUmgI2vsmq96jeHx42ZXnoCHjA5lPsg-NUynqxiYw5TLyPkS9pbdMBxzNCxOk5oJSjvCqI62etSkTwQiSTru8WakTNK-dQzLgssR1YomL4MIBOD8k23MS2f9FUBweP-rcmbkfzpYns38YTTPVvsQX4r3MpZuTBshIJbYwZXyOmycJuxJFXkS-nsg_0I-QBgsbo5BKYwAebV9OQGK8qCkvPN3OZVOiQ7pPSOdufBYuz2jFkfcWzomDr7TUHhT64VlUCJhPsEijhuKtj55NX9CROUFdTdbw7l5wxq2xWSBNSoG2XjN67OHQnuJNRhdHD4NEbcTJI5huqJv_-LQIT-6pR7oOYQ5u292RhWhp6-hF_aSs6p1f7SFJn4BmJihwHL0hDSPFrABVhpZARS1B8-9x_FbVIfYELAXXsg9lNLmo6S6yWs6tJBsqSSKvh6FdEeReUDAad7mO7ESGKs6jFEJ2NztOuW3PnjXDx_oAiBW-vmJOwRQiI62ItqGuH5-f11C8NSIGfkYNk_eP1TNunWTuvyr6M9PuticAljlg0DOX4ce3cw2KKjvMLjdDHvpNMn1lAzJu_JCvMQ_c7HO8pgSINov5qyLjGjjuF7EPWFSXANCa5WWnpA_lthXZhWniOHgsemn276-anv0atZ-ThR_i0qbW4iz1-dOuv8uUrfrMraiG4U5xs4pWiFpkDsXbsQ8R516dPJWxdMK9lAJxk27feqHrHC2XwS3eLYmGu27Y_SUbYwXiam66OY9cHVMdq37L2hwYD5XwIbo_EAVof1hiznim9dqbglqQqhwl7JNpY4slZV0XLLKeA42FQ4YaNBrlYBclyfD9EOrG5hksZlBwuGsPvoghR-3-9b6_GNAd8-Ha0qWK_kl79g7-UDEPxcuZGRMh1vaqWhO9JsSzawk0zttlwrcDFUKIowJZTtzLUXyCJcRC4Uzirt688JnAYF5QTnzRjxEj5IaXPp5yeADtpjv9gsAzLJe0quDaa0nMkyx6Ib6uJvVVYUkTsib4aJ9CLDMxwiUb3E2Pg/https://www.amazon.com/stores/page/E3EDCD3D-1482-4F54-95E0-82E5FF63E4B2/?_encoding=UTF8&store_ref=SB_A0571398I0V29MIN55LN-A00684936GD7ZT30QCI3&pd_rd_plhdr=t&aaxitk=d8f26937ffa2196fcecce764a428fa74&hsa_cr_id=0&lp_asins=1610725697%2C1610725700%2C1610725719&lp_query=backflow%20tester%20certification%20exam&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb1_hl&pd_rd_w=oJ7B0&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=N5VVSY5JAE2CGYTV7S90&pd_rd_wg=mwM8w&pd_rd_r=838e0139-f6b9-4a11-9113-36c0b43f6e06
+                                - generic [ref=f12e1197]:
+                                  - generic [ref=f12e1198]: Learn Faster. Score Higher.
+                                  - generic [ref=f12e1199]: Learn Faster. Score Higher.
+                              - link "Shop Mometrix Test Preparation" [ref=f12e1200] [cursor=pointer]:
+                                - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JIiootX0Kcomr5jhnO1Yb-AAAAGf6pv-fAEAAAH2AQBvbm9fdHhuX2JpZDUgICBvbm9fdHhuX2ltcDEgICBG3i9v/clv1c_ek-wBPHXLUbXDkezEb9DG6s9P4teCpNr2isiCxAXVwt86MtMsdWjj_CWX8RtouhHqpYCwG8n7EjDu1zm-mroaM_2Vpeca6aaXlB3wosZsUYn2Z3b6CLnK54SOpP1pkhx1hcCeypvfPS8ZFmEjWZv6VLXnAvo9JXqjuSwzTrKysK_-WkfB9iFrkgSpjE4oyCVaFQ6a9tkG8gIB81dtE3VwLKPVZ9-NWr_Bc8A7G0fsovBl3KqUbNRd7F-Hrz8SR-f0QgRKn4PziexgEXFMPSB8svVDn4zurvdPVu1vbYd0NuTEtGRP8cOAc6UoWG0WGLjOn8Ugny9fPiFOY78woFI-ubUGoKlhkUhyzzMZU0ZE1WAkmoCs6MgwgXOkmVoeLQsd3PVomXb8WHUttXb5khlan4Pgc-10oDi_PgRJPnyzryMwdVjp7FdoZTHsGF3LBhhGngs7o6BwFAYjaILp9oFN4IlrsGBY0EXwe-YBAl0Z75zQ2m4nWHIQfvW5tzXy50PbFMgRUggt0qvgQglMUFUB88dkexfjaMobjgzv5N2_4fxt0OnOV1h1T1PD7uBYorSrj4Z-sxe6LUZBKwx9SAaAAzf25ycYnB4yewdqN0VFBZNXPcHAkAzRWWpt3OLEP9dnHA02NE2Kik2GPDmK_7B7Crmh7kqNYshCmkSO3cDPIja1Wvup3v-q432fcnyzUmgI2vsmq96jeHx42ZXnoCHjA5lPsg-NUynqxiYw5TLyPkS9pbdMBxzNCxOk5oJSjvCqI62etSkTwQiSTru8WakTNK-dQzLgssR1YomL4MIBOD8k23MS2f9FUBweP-rcmbkfzpYns38YTTPVvsQX4r3MpZuTBshIJbYwZXyOmycJuxJFXkS-nsg_0I-QBgsbo5BKYwAebV9OQGK8qCkvPN3OZVOiQ7pPSOdufBYuz2jFkfcWzomDr7TUHhT64VlUCJhPsEijhuKtj55NX9CROUFdTdbw7l5wxq2xWSBNSoG2XjN67OHQnuJNRhdHD4NEbcTJI5huqJv_-LQIT-6pR7oOYQ5u292RhWhp6-hF_aSs6p1f7SFJn4BmJihwHL0hDSPFrABVhpZARS1B8-9x_FbVIfYELAXXsg9lNLmo6S6yWs6tJBsqSSKvh6FdEeReUDAad7mO7ESGKs6jFEJ2NztOuW3PnjXDx_oAiBW-vmJOwRQiI62ItqGuH5-f11C8NSIGfkYNk_eP1TNunWTuvyr6M9PuticAljlg0DOX4ce3cw2KKjvMLjdDHvpNMn1lAzJu_JCvMQ_c7HO8pgSINov5qyLjGjjuF7EPWFSXANCa5WWnpA_lthXZhWniOHgsemn276-anv0atZ-ThR_i0qbW4iz1-dOuv8uUrfrMraiG4U5xs4pWiFpkDsXbsQ8R516dPJWxdMK9lAJxk27feqHrHC2XwS3eLYmGu27Y_SUbYwXiam66OY9cHVMdq37L2hwYD5XwIbo_EAVof1hiznim9dqbglqQqhwl7JNpY4slZV0XLLKeA42FQ4YaNBrlYBclyfD9EOrG5hksZlBwuGsPvoghR-3-9b6_GNAd8-Ha0qWK_kl79g7-UDEPxcuZGRMh1vaqWhO9JsSzawk0zttlwrcDFUKIowJZTtzLUXyCJcRC4Uzirt688JnAYF5QTnzRjxEj5IaXPp5yeADtpjv9gsAzLJe0quDaa0nMkyx6Ib6uJvVVYUkTsib4aJ9CLDMxwiUb3E2Pg/https://www.amazon.com/stores/page/E3EDCD3D-1482-4F54-95E0-82E5FF63E4B2/?_encoding=UTF8&store_ref=SB_A0571398I0V29MIN55LN-A00684936GD7ZT30QCI3&pd_rd_plhdr=t&aaxitk=d8f26937ffa2196fcecce764a428fa74&hsa_cr_id=0&lp_asins=1610725697%2C1610725700%2C1610725719&lp_query=backflow%20tester%20certification%20exam&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb1_cta&pd_rd_w=oJ7B0&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=N5VVSY5JAE2CGYTV7S90&pd_rd_wg=mwM8w&pd_rd_r=838e0139-f6b9-4a11-9113-36c0b43f6e06
+                                - generic [ref=f12e1203]:
+                                  - text: Shop Mometrix Test
+                                  - generic [ref=f12e1204]: Preparation
+            - generic [ref=f12e1212]:
+              - heading "Need help?" [level=2] [ref=f12e1215]
+              - generic [ref=f12e1216]:
+                - link "Visit the help section" [ref=f12e1217] [cursor=pointer]:
+                  - /url: /gp/help/customer/display.html?nodeId=468556
+                - text: or
+                - link "contact us" [ref=f12e1218] [cursor=pointer]:
+                  - /url: /gp/help/customer/contact-us
+          - link "Go back to filtering menu" [ref=f12e1219] [cursor=pointer]:
+            - /url: "#s-skipLinkTargetForFilterOptions"
+        - generic [ref=f12e1221]:
+          - link "Skip to main search results" [ref=f12e1222] [cursor=pointer]:
+            - /url: "#s-skipLinkTargetForMainSearchResults"
+          - generic [ref=f12e1228]:
+            - group [ref=f12e1229]:
+              - heading "Customer Reviews" [level=2] [ref=f12e1230]
+              - list "Customer Reviews" [ref=f12e1231]:
+                - listitem [ref=f12e1232]:
+                  - link "Apply 4 Stars & Up filter to narrow results" [ref=f12e1235] [cursor=pointer]:
+                    - /url: /s?k=backflow+tester+certification+exam&i=stripbooks&rh=n%3A283155%2Cp_72%3A1250221011&dc&qid=1786347519&rnid=1250219011&ref=sr_nr_p_72_1&ds=v1%3AELzjMJJqgmZmpq7cMuhB4%2BZ01%2F34I1bkgN6knF%2BTRxc
+                    - generic [ref=f12e1236]: 4 Stars
+                    - text: "& Up"
+            - group [ref=f12e1238]:
+              - heading "Format" [level=2] [ref=f12e1239]
+              - list "Format" [ref=f12e1240]:
+                - listitem [ref=f12e1241]:
+                  - link "Paperback" [ref=f12e1243] [cursor=pointer]:
+                    - /url: /s?k=backflow+tester+certification+exam&i=stripbooks&rh=n%3A283155%2Cp_n_feature_browse-bin%3A2656022011&dc&qid=1786347519&rnid=618072011&ref=sr_nr_p_n_feature_browse-bin_1&ds=v1%3Ap5C8ebdnQwlCgST0S3P98EQ3rEnaqyrkX%2F%2B8CO5lYf4
+                - listitem [ref=f12e1244]:
+                  - link "Kindle Edition" [ref=f12e1246] [cursor=pointer]:
+                    - /url: /s?k=backflow+tester+certification+exam&i=stripbooks&rh=n%3A283155%2Cp_n_feature_browse-bin%3A618073011&dc&qid=1786347519&rnid=618072011&ref=sr_nr_p_n_feature_browse-bin_2&ds=v1%3AgmzMX9FCMpE7rPRcWZckCJNQTqWUqY%2FGObVImLUzDaE
+                - listitem [ref=f12e1247]:
+                  - link "Hardcover" [ref=f12e1249] [cursor=pointer]:
+                    - /url: /s?k=backflow+tester+certification+exam&i=stripbooks&rh=n%3A283155%2Cp_n_feature_browse-bin%3A2656020011&dc&qid=1786347519&rnid=618072011&ref=sr_nr_p_n_feature_browse-bin_3&ds=v1%3A8BULMZdbhkXP3B06wWoZgVfqb0eGJiYD%2FX85rWml5c0
+            - group [ref=f12e1250]:
+              - heading "Condition" [level=2] [ref=f12e1251]
+              - list "Condition" [ref=f12e1252]:
+                - listitem [ref=f12e1253]:
+                  - link "New" [ref=f12e1255] [cursor=pointer]:
+                    - /url: /s?k=backflow+tester+certification+exam&i=stripbooks&rh=n%3A283155%2Cp_n_condition-type%3A1294423011&dc&qid=1786347519&rnid=1294421011&ref=sr_nr_p_n_condition-type_1&ds=v1%3AMO8D%2FBfmFCZ%2BKUBl7y4ryeJw4eHdt%2FKQxgBnhkNw3W8
+            - group [ref=f12e1256]:
+              - heading "Kindle Unlimited" [level=2] [ref=f12e1257]
+              - list "Kindle Unlimited" [ref=f12e1258]:
+                - listitem [ref=f12e1259]:
+                  - link "Apply Kindle Unlimited Eligible filter to narrow results" [ref=f12e1261] [cursor=pointer]:
+                    - /url: /s?k=backflow+tester+certification+exam&i=stripbooks&rh=n%3A283155%2Cp_n_feature_twenty_browse-bin%3A13054657011&dc&qid=1786347519&rnid=13054642011&ref=sr_nr_p_n_feature_twenty_browse-bin_1&ds=v1%3A6jblT3exYcXjMGww3kpVeUH7z9By8RX6qFcPZwa42Oo
+                    - checkbox [ref=f12e1264]
+                    - text: Kindle Unlimited Eligible
+            - group [ref=f12e1266]:
+              - heading "Language" [level=2] [ref=f12e1267]
+              - list "Language" [ref=f12e1268]:
+                - listitem [ref=f12e1269]:
+                  - link "Apply English filter to narrow results" [ref=f12e1271] [cursor=pointer]:
+                    - /url: /s?k=backflow+tester+certification+exam&i=stripbooks&rh=n%3A283155%2Cp_n_feature_twenty-five_browse-bin%3A3291437011&dc&qid=1786347519&rnid=3291435011&ref=sr_nr_p_n_feature_twenty-five_browse-bin_1&ds=v1%3AF8Ux%2FNo%2F5xodYcAT5pvDdtEcIkNfK8nqRrfKYdJTxUU
+                    - checkbox [ref=f12e1274]
+                    - text: English
+            - group [ref=f12e1276]:
+              - heading "New Releases" [level=2] [ref=f12e1277]
+              - list "New Releases" [ref=f12e1278]:
+                - listitem [ref=f12e1279]:
+                  - link "Last 30 days" [ref=f12e1281] [cursor=pointer]:
+                    - /url: /s?k=backflow+tester+certification+exam&i=stripbooks&rh=n%3A283155%2Cp_n_publication_date%3A1250226011&dc&qid=1786347519&rnid=1250225011&ref=sr_nr_p_n_publication_date_1&ds=v1%3A%2Been94GHrmPs2VIOqg21016u6BSN4nsZLBh28AE8j7Q
+                - listitem [ref=f12e1282]:
+                  - link "Last 90 days" [ref=f12e1284] [cursor=pointer]:
+                    - /url: /s?k=backflow+tester+certification+exam&i=stripbooks&rh=n%3A283155%2Cp_n_publication_date%3A1250227011&dc&qid=1786347519&rnid=1250225011&ref=sr_nr_p_n_publication_date_2&ds=v1%3AGS6RpfEFcF%2BD5lnlqGqsFA7UoEhM%2BqXzkZY6vvjbOLY
+            - group [ref=f12e1285]:
+              - heading "Series Status" [level=2] [ref=f12e1286]
+              - list "Series Status" [ref=f12e1287]:
+                - listitem [ref=f12e1288]:
+                  - link "Not in a Series" [ref=f12e1290] [cursor=pointer]:
+                    - /url: /s?k=backflow+tester+certification+exam&i=stripbooks&rh=n%3A283155%2Cp_n_feature_twenty-four_browse-bin%3A122131752011&dc&qid=1786347519&rnid=122131749011&ref=sr_nr_p_n_feature_twenty-four_browse-bin_1&ds=v1%3ApKMXB6bOTJopYt9x6I4%2FYhBD3h3yil0WbUJ19z2H%2Fg0
+            - group [ref=f12e1291]:
+              - heading "Department" [level=2] [ref=f12e1292]
+              - list "Department" [ref=f12e1293]:
+                - listitem [ref=f12e1294]:
+                  - link "Any Department" [ref=f12e1296] [cursor=pointer]:
+                    - /url: /s?k=backflow+tester+certification+exam&dc&qid=1786347519&ref=sr_ex_n_0&ds=v1%3AGg1tk4gdgR8XyzHTHBjIduoYPzCg2gBxi9fH%2FBZnTuY
+                - list
+                - listitem [ref=f12e1298]:
+                  - generic [ref=f12e1299]: Books
+                - list [ref=f12e1300]:
+                  - listitem [ref=f12e1301]:
+                    - link "Arts & Photography" [ref=f12e1303] [cursor=pointer]:
+                      - /url: /s?k=backflow+tester+certification+exam&i=stripbooks&rh=n%3A283155%2Cn%3A1&dc&qid=1786347519&rnid=283155&ref=sr_nr_n_1&ds=v1%3A4%2F6BAbjP8TfNCTIrhDFgH12GaIz2BQUzWhCGTDSLZyQ
+                  - list
+                  - listitem [ref=f12e1304]:
+                    - link "Biographies & Memoirs" [ref=f12e1306] [cursor=pointer]:
+                      - /url: /s?k=backflow+tester+certification+exam&i=stripbooks&rh=n%3A283155%2Cn%3A2&dc&qid=1786347519&rnid=283155&ref=sr_nr_n_2&ds=v1%3AnWjaCKGWoyzqwRwYiBlBbsm4YuQOyMVinWxzsYZ5Cqs
+                  - list
+                  - listitem [ref=f12e1307]:
+                    - link "Business & Money" [ref=f12e1309] [cursor=pointer]:
+                      - /url: /s?k=backflow+tester+certification+exam&i=stripbooks&rh=n%3A283155%2Cn%3A3&dc&qid=1786347519&rnid=283155&ref=sr_nr_n_3&ds=v1%3AEmjyCxrzSPbivLotsfoas4LFZXrYm0AIWE2OCAkb2Ao
+                  - list
+                  - listitem [ref=f12e1310]:
+                    - link "Calendars" [ref=f12e1312] [cursor=pointer]:
+                      - /url: /s?k=backflow+tester+certification+exam&i=stripbooks&rh=n%3A283155%2Cn%3A3248857011&dc&qid=1786347519&rnid=283155&ref=sr_nr_n_4&ds=v1%3Ac8ysTSmYgyhvLOtwOTKyGXV569wVPcNa1v3jLcPkhfU
+                  - list
+                  - listitem [ref=f12e1313]:
+                    - link "Children's Books" [ref=f12e1315] [cursor=pointer]:
+                      - /url: /s?k=backflow+tester+certification+exam&i=stripbooks&rh=n%3A283155%2Cn%3A4&dc&qid=1786347519&rnid=283155&ref=sr_nr_n_5&ds=v1%3ARSMKZpssZAiiINH4BUPo7etCzoSFBKPdFpdh73suqnk
+                  - list
+                  - listitem [ref=f12e1316]:
+                    - link "Comics & Graphic Novels" [ref=f12e1318] [cursor=pointer]:
+                      - /url: /s?k=backflow+tester+certification+exam&i=stripbooks&rh=n%3A283155%2Cn%3A4366&dc&qid=1786347519&rnid=283155&ref=sr_nr_n_6&ds=v1%3A6cMWEId2adFDPOqfnoWAK%2B8ty0aYIjJfQJymzoG6Nxk
+                  - list
+                  - listitem [ref=f12e1319]:
+                    - link "Computers & Technology" [ref=f12e1321] [cursor=pointer]:
+                      - /url: /s?k=backflow+tester+certification+exam&i=stripbooks&rh=n%3A283155%2Cn%3A5&dc&qid=1786347519&rnid=283155&ref=sr_nr_n_7&ds=v1%3A5Ehzjf2JyM6zGfiMwqwqd6lyBc01%2B%2FY2WX5x3eBG8sU
+                  - list
+                  - listitem [ref=f12e1322]:
+                    - link "Cookbooks, Food & Wine" [ref=f12e1324] [cursor=pointer]:
+                      - /url: /s?k=backflow+tester+certification+exam&i=stripbooks&rh=n%3A283155%2Cn%3A6&dc&qid=1786347519&rnid=283155&ref=sr_nr_n_8&ds=v1%3AVOsvNwKSGXLqU9zWFXjuOxshnjONDtZoILUh6Xj5FyE
+                  - list
+                  - listitem [ref=f12e1325]:
+                    - link "Crafts, Hobbies & Home" [ref=f12e1327] [cursor=pointer]:
+                      - /url: /s?k=backflow+tester+certification+exam&i=stripbooks&rh=n%3A283155%2Cn%3A48&dc&qid=1786347519&rnid=283155&ref=sr_nr_n_9&ds=v1%3AyTP0SjTv4hkzHb759Tc9ZByFhd%2Bg3MBqPeHfbM%2FjwuA
+                  - list
+                  - listitem [ref=f12e1328]:
+                    - link "Education & Teaching" [ref=f12e1330] [cursor=pointer]:
+                      - /url: /s?k=backflow+tester+certification+exam&i=stripbooks&rh=n%3A283155%2Cn%3A8975347011&dc&qid=1786347519&rnid=283155&ref=sr_nr_n_10&ds=v1%3ApnhhDHT6dblzzCXwq2BT87sPs4dPbBoAwy3BYAhIzkM
+                  - list
+                  - listitem [ref=f12e1331]:
+                    - link "Engineering & Transportation" [ref=f12e1333] [cursor=pointer]:
+                      - /url: /s?k=backflow+tester+certification+exam&i=stripbooks&rh=n%3A283155%2Cn%3A173507&dc&qid=1786347519&rnid=283155&ref=sr_nr_n_11&ds=v1%3AKosuRc4oHuQkYTkGXPp4AoTdHA92jlZF%2BulmLJwOgBQ
+                  - list
+                  - listitem [ref=f12e1334]:
+                    - link "Health, Fitness & Dieting" [ref=f12e1336] [cursor=pointer]:
+                      - /url: /s?k=backflow+tester+certification+exam&i=stripbooks&rh=n%3A283155%2Cn%3A10&dc&qid=1786347519&rnid=283155&ref=sr_nr_n_12&ds=v1%3AJRynU%2FhMSgwmhw5z%2FK5NqpFDp9oCeQYY%2BIm%2BYLRzQls
+                  - list
+                  - listitem [ref=f12e1337]:
+                    - link "History" [ref=f12e1339] [cursor=pointer]:
+                      - /url: /s?k=backflow+tester+certification+exam&i=stripbooks&rh=n%3A283155%2Cn%3A9&dc&qid=1786347519&rnid=283155&ref=sr_nr_n_13&ds=v1%3AfKGbGvRrG5iagQLZtPDrTG%2FtarTQGAmlTSgSJKm%2BM3c
+                  - list
+                  - listitem [ref=f12e1340]:
+                    - link "Humor & Entertainment" [ref=f12e1342] [cursor=pointer]:
+                      - /url: /s?k=backflow+tester+certification+exam&i=stripbooks&rh=n%3A283155%2Cn%3A86&dc&qid=1786347519&rnid=283155&ref=sr_nr_n_14&ds=v1%3A%2BoYO1NsOyueGMRFyF5V%2FnS77EGilVjZ60eBPkzHgmlg
+                  - list
+                  - listitem [ref=f12e1343]:
+                    - link "Law" [ref=f12e1345] [cursor=pointer]:
+                      - /url: /s?k=backflow+tester+certification+exam&i=stripbooks&rh=n%3A283155%2Cn%3A10777&dc&qid=1786347519&rnid=283155&ref=sr_nr_n_15&ds=v1%3AgNUokOYDP%2Fq4sBFHdmVr2UkPSA9xuUywfcOEHnJ4uYo
+                  - list
+                  - listitem [ref=f12e1346]:
+                    - link "LGBTQ+ Books" [ref=f12e1348] [cursor=pointer]:
+                      - /url: /s?k=backflow+tester+certification+exam&i=stripbooks&rh=n%3A283155%2Cn%3A301889&dc&qid=1786347519&rnid=283155&ref=sr_nr_n_16&ds=v1%3AAMuiP4lClJjIA2C5egTiCkhn1KujNodcdVkXLdblffU
+                  - list
+                  - listitem [ref=f12e1349]:
+                    - link "Literature & Fiction" [ref=f12e1351] [cursor=pointer]:
+                      - /url: /s?k=backflow+tester+certification+exam&i=stripbooks&rh=n%3A283155%2Cn%3A17&dc&qid=1786347519&rnid=283155&ref=sr_nr_n_17&ds=v1%3Anyp0%2BtW9u12OPVWMzMzBA%2F0PvsOXuRreLhw%2FB6qB%2Fe8
+                  - list
+                  - listitem [ref=f12e1352]:
+                    - link "Medical Books" [ref=f12e1354] [cursor=pointer]:
+                      - /url: /s?k=backflow+tester+certification+exam&i=stripbooks&rh=n%3A283155%2Cn%3A173514&dc&qid=1786347519&rnid=283155&ref=sr_nr_n_18&ds=v1%3AqPWylbK1T2b59nM9uhpwoR9oWlNMnG3Ejcxwpn4Venk
+                  - list
+                  - listitem [ref=f12e1355]:
+                    - link "Mystery, Thriller & Suspense" [ref=f12e1357] [cursor=pointer]:
+                      - /url: /s?k=backflow+tester+certification+exam&i=stripbooks&rh=n%3A283155%2Cn%3A18&dc&qid=1786347519&rnid=283155&ref=sr_nr_n_19&ds=v1%3ALWbccQrabz87AXCtw2y3OiWsVktt8UrEW6unKnxeqWw
+                  - list
+                  - listitem [ref=f12e1358]:
+                    - link "Parenting & Relationships" [ref=f12e1360] [cursor=pointer]:
+                      - /url: /s?k=backflow+tester+certification+exam&i=stripbooks&rh=n%3A283155%2Cn%3A20&dc&qid=1786347519&rnid=283155&ref=sr_nr_n_20&ds=v1%3AaNOHhodBzEaTqJzzuPFNtkFhSxi%2BbLr2TaJZphlx2GY
+                  - list
+                  - listitem [ref=f12e1361]:
+                    - link "Politics & Social Sciences" [ref=f12e1363] [cursor=pointer]:
+                      - /url: /s?k=backflow+tester+certification+exam&i=stripbooks&rh=n%3A283155%2Cn%3A3377866011&dc&qid=1786347519&rnid=283155&ref=sr_nr_n_21&ds=v1%3A0ahjj3P5bN5cvfvTTr8aA5R16Ks4xGIemqeaMPLflz0
+                  - list
+                  - listitem [ref=f12e1364]:
+                    - link "Reference" [ref=f12e1366] [cursor=pointer]:
+                      - /url: /s?k=backflow+tester+certification+exam&i=stripbooks&rh=n%3A283155%2Cn%3A21&dc&qid=1786347519&rnid=283155&ref=sr_nr_n_22&ds=v1%3AXM64Yhqh8FLO%2FtrqndqsoLv2qdv%2FP6Wrsau9pCxgwMo
+                  - list
+                  - listitem [ref=f12e1367]:
+                    - link "Religion & Spirituality" [ref=f12e1369] [cursor=pointer]:
+                      - /url: /s?k=backflow+tester+certification+exam&i=stripbooks&rh=n%3A283155%2Cn%3A22&dc&qid=1786347519&rnid=283155&ref=sr_nr_n_23&ds=v1%3AM4QUGyOuLYhnpeF14%2FoUq8e8VGTtwDuwtQ8TBbnD4fU
+                  - list
+                  - listitem [ref=f12e1370]:
+                    - link "Romance" [ref=f12e1372] [cursor=pointer]:
+                      - /url: /s?k=backflow+tester+certification+exam&i=stripbooks&rh=n%3A283155%2Cn%3A23&dc&qid=1786347519&rnid=283155&ref=sr_nr_n_24&ds=v1%3AfpqU7zMqeHHpj420VQyT0H0lDeoaklQrMFMRyHg3HPw
+                  - list
+                  - listitem [ref=f12e1373]:
+                    - link "Science & Math" [ref=f12e1375] [cursor=pointer]:
+                      - /url: /s?k=backflow+tester+certification+exam&i=stripbooks&rh=n%3A283155%2Cn%3A75&dc&qid=1786347519&rnid=283155&ref=sr_nr_n_25&ds=v1%3APniFlYdif%2BUlKo79ns7IcUykfq44vvLZk5rEbSwFvHQ
+                  - list
+                  - listitem [ref=f12e1376]:
+                    - link "Science Fiction & Fantasy" [ref=f12e1378] [cursor=pointer]:
+                      - /url: /s?k=backflow+tester+certification+exam&i=stripbooks&rh=n%3A283155%2Cn%3A25&dc&qid=1786347519&rnid=283155&ref=sr_nr_n_26&ds=v1%3AGo%2FjI65VEzsiaY%2BkAL0Al2TY5F%2FNe6BQlDwnpMcCHak
+                  - list
+                  - listitem [ref=f12e1379]:
+                    - link "Self-Help" [ref=f12e1381] [cursor=pointer]:
+                      - /url: /s?k=backflow+tester+certification+exam&i=stripbooks&rh=n%3A283155%2Cn%3A4736&dc&qid=1786347519&rnid=283155&ref=sr_nr_n_27&ds=v1%3Ag69YfM17lJnIWxt5oYnz5rQz1gudQtZflVYntUsSbqo
+                  - list
+                  - listitem [ref=f12e1382]:
+                    - link "Sports & Outdoors" [ref=f12e1384] [cursor=pointer]:
+                      - /url: /s?k=backflow+tester+certification+exam&i=stripbooks&rh=n%3A283155%2Cn%3A26&dc&qid=1786347519&rnid=283155&ref=sr_nr_n_28&ds=v1%3A9tP1oGD7Jwsz0KdLXMDh15mODfFSYOmISHBnB6snGQo
+                  - list
+                  - listitem [ref=f12e1385]:
+                    - link "Teen & Young Adult" [ref=f12e1387] [cursor=pointer]:
+                      - /url: /s?k=backflow+tester+certification+exam&i=stripbooks&rh=n%3A283155%2Cn%3A28&dc&qid=1786347519&rnid=283155&ref=sr_nr_n_29&ds=v1%3A1GNsh%2Bu9klRQsC2QC7hLzAYHBJ2RMZiU6coZYDT0JZ0
+                  - list
+                  - listitem [ref=f12e1388]:
+                    - link "Test Preparation" [ref=f12e1390] [cursor=pointer]:
+                      - /url: /s?k=backflow+tester+certification+exam&i=stripbooks&rh=n%3A283155%2Cn%3A5267710011&dc&qid=1786347519&rnid=283155&ref=sr_nr_n_30&ds=v1%3A6V2LCdOKpxEpqdzp5K%2FKe5gTGVvO1O4PlbpIRd6ZEcQ
+                  - list
+                  - listitem [ref=f12e1391]:
+                    - link "Travel" [ref=f12e1393] [cursor=pointer]:
+                      - /url: /s?k=backflow+tester+certification+exam&i=stripbooks&rh=n%3A283155%2Cn%3A27&dc&qid=1786347519&rnid=283155&ref=sr_nr_n_31&ds=v1%3ACPsoCj13IjSP3DlaZtFrHSLHKdfpVvoL34bP%2BIz7xX8
+                  - list
+    - complementary "Your recently viewed items and featured recommendations"
+    - generic [ref=f12e1394]:
+      - button "Back to top" [ref=f12e1395] [cursor=pointer]
+      - generic [ref=f12e1397]:
+        - generic [ref=f12e1398]:
+          - heading "Get to Know Us" [level=6] [ref=f12e1399]
+          - list [ref=f12e1400]:
+            - listitem [ref=f12e1401]:
+              - link "Careers" [ref=f12e1402] [cursor=pointer]:
+                - /url: https://www.amazon.jobs
+            - listitem [ref=f12e1403]:
+              - link "Blog" [ref=f12e1404] [cursor=pointer]:
+                - /url: https://blog.aboutamazon.com/?utm_source=gateway&utm_medium=footer
+            - listitem [ref=f12e1405]:
+              - link "About Amazon" [ref=f12e1406] [cursor=pointer]:
+                - /url: https://www.aboutamazon.com/?utm_source=gateway&utm_medium=footer
+            - listitem [ref=f12e1407]:
+              - link "Investor Relations" [ref=f12e1408] [cursor=pointer]:
+                - /url: https://www.amazon.com/ir
+            - listitem [ref=f12e1409]:
+              - link "Amazon Devices" [ref=f12e1410] [cursor=pointer]:
+                - /url: /gp/browse.html?node=2102313011&ref_=footer_devices
+            - listitem [ref=f12e1411]:
+              - link "Amazon Science" [ref=f12e1412] [cursor=pointer]:
+                - /url: https://www.amazon.science
+        - generic [ref=f12e1414]:
+          - heading "Make Money with Us" [level=6] [ref=f12e1415]
+          - list [ref=f12e1416]:
+            - listitem [ref=f12e1417]:
+              - link "Sell products on Amazon" [ref=f12e1418] [cursor=pointer]:
+                - /url: https://services.amazon.com/sell.html?ld=AZFSSOA&ref_=footer_soa
+            - listitem [ref=f12e1419]:
+              - link "Sell on Amazon Business" [ref=f12e1420] [cursor=pointer]:
+                - /url: https://services.amazon.com/amazon-business.html?ld=usb2bunifooter&ref_=footer_b2b
+            - listitem [ref=f12e1421]:
+              - link "Sell apps on Amazon" [ref=f12e1422] [cursor=pointer]:
+                - /url: https://developer.amazon.com
+            - listitem [ref=f12e1423]:
+              - link "Become an Affiliate" [ref=f12e1424] [cursor=pointer]:
+                - /url: https://affiliate-program.amazon.com/
+            - listitem [ref=f12e1425]:
+              - link "Advertise Your Products" [ref=f12e1426] [cursor=pointer]:
+                - /url: https://advertising.amazon.com/?ref=ext_amzn_ftr
+            - listitem [ref=f12e1427]:
+              - link "Self-Publish with Us" [ref=f12e1428] [cursor=pointer]:
+                - /url: /gp/seller-account/mm-summary-page.html?ld=AZFooterSelfPublish&topic=200260520&ref_=footer_publishing
+            - listitem [ref=f12e1429]:
+              - link "Host an Amazon Hub" [ref=f12e1430] [cursor=pointer]:
+                - /url: https://go.thehub-amazon.com/amazon-hub-locker
+            - listitem [ref=f12e1431]:
+              - text: ›
+              - link "See More Make Money with Us" [ref=f12e1432] [cursor=pointer]:
+                - /url: /b/?node=18190131011&ld=AZUSSOA-seemore&ref_=footer_seemore
+        - generic [ref=f12e1434]:
+          - heading "Amazon Payment Products" [level=6] [ref=f12e1435]
+          - list [ref=f12e1436]:
+            - listitem [ref=f12e1437]:
+              - link "Amazon Business Card" [ref=f12e1438] [cursor=pointer]:
+                - /url: /dp/B07984JN3L?plattr=ACOMFO&ie=UTF-8
+            - listitem [ref=f12e1439]:
+              - link "Shop with Points" [ref=f12e1440] [cursor=pointer]:
+                - /url: /gp/browse.html?node=16218619011&ref_=footer_swp
+            - listitem [ref=f12e1441]:
+              - link "Reload Your Balance" [ref=f12e1442] [cursor=pointer]:
+                - /url: /dp/B0CHTVMXZJ?th=1?ref_=footer_reload_us
+            - listitem [ref=f12e1443]:
+              - link "Amazon Currency Converter" [ref=f12e1444] [cursor=pointer]:
+                - /url: /gp/browse.html?node=388305011&ref_=footer_tfx
+        - generic [ref=f12e1446]:
+          - heading "Let Us Help You" [level=6] [ref=f12e1447]
+          - list [ref=f12e1448]:
+            - listitem [ref=f12e1449]:
+              - link "Your Account" [ref=f12e1450] [cursor=pointer]:
+                - /url: https://www.amazon.com/gp/css/homepage.html?ref_=footer_ya
+            - listitem [ref=f12e1451]:
+              - link "Your Orders" [ref=f12e1452] [cursor=pointer]:
+                - /url: https://www.amazon.com/gp/css/order-history?ref_=footer_yo
+            - listitem [ref=f12e1453]:
+              - link "Shipping Rates & Policies" [ref=f12e1454] [cursor=pointer]:
+                - /url: /gp/help/customer/display.html?nodeId=468520&ref_=footer_shiprates
+            - listitem [ref=f12e1455]:
+              - link "Returns & Replacements" [ref=f12e1456] [cursor=pointer]:
+                - /url: /gp/css/returns/homepage.html?ref_=footer_hy_f_4
+            - listitem [ref=f12e1457]:
+              - link "Manage Your Content and Devices" [ref=f12e1458] [cursor=pointer]:
+                - /url: /gp/digital/fiona/manage?ref_=footer_myk
+            - listitem [ref=f12e1459]:
+              - link "Help" [ref=f12e1460] [cursor=pointer]:
+                - /url: /gp/help/customer/display.html?nodeId=508510&ref_=footer_gw_m_b_he
+      - generic [ref=f12e1462]:
+        - link "Amazon US Home" [ref=f12e1465] [cursor=pointer]:
+          - /url: /?ref_=footer_logo
+        - generic [ref=f12e1468]:
+          - generic [ref=f12e1469]:
+            - link "Choose a language for shopping. Current selection is English." [ref=f12e1470] [cursor=pointer]:
+              - /url: /customer-preferences/edit?ie=UTF8&preferencesReturnUrl=%2F&ref_=footer_lang
+              - generic [ref=f12e1472]: English
+            - button "Expand to Change Language or Country" [ref=f12e1473] [cursor=pointer]
+          - link "₹ INR - Indian Rupee" [ref=f12e1474] [cursor=pointer]:
+            - /url: /customer-preferences/edit?ie=UTF8&ref_=footer_cop&preferencesReturnUrl=%2Fs%3Fk%3Dbackflow%2Btester%2Bcertification%2Bexam%26i%3Dstripbookss
+            - generic [ref=f12e1475]: ₹
+            - generic [ref=f12e1476]: INR - Indian Rupee
+          - button "Choose a country/region for shopping. The current selection is United States." [ref=f12e1477] [cursor=pointer]:
+            - generic [ref=f12e1479]: United States
+      - navigation "More on Amazon" [ref=f12e1480]:
+        - generic "More on Amazon" [ref=f12e1481]:
+          - list [ref=f12e1482]:
+            - listitem [ref=f12e1483]:
+              - link [ref=f12e1484] [cursor=pointer]:
+                - /url: https://music.amazon.com?ref=dm_aff_amz_com
+                - heading "Amazon Music" [level=5] [ref=f12e1485]
+                - generic [ref=f12e1486]: Stream millionsof songs
+            - listitem [ref=f12e1487]
+            - listitem [ref=f12e1488]:
+              - link [ref=f12e1489] [cursor=pointer]:
+                - /url: https://advertising.amazon.com/?ref=footer_advtsing_amzn_com
+                - heading "Amazon Ads" [level=5] [ref=f12e1490]
+                - generic [ref=f12e1491]: Reach customerswherever theyspend their time
+            - listitem [ref=f12e1492]
+            - listitem [ref=f12e1493]:
+              - link [ref=f12e1494] [cursor=pointer]:
+                - /url: https://www.6pm.com
+                - heading "6pm" [level=5] [ref=f12e1495]
+                - generic [ref=f12e1496]: Score dealson fashion brands
+            - listitem [ref=f12e1497]
+            - listitem [ref=f12e1498]:
+              - link [ref=f12e1499] [cursor=pointer]:
+                - /url: https://www.abebooks.com
+                - heading "AbeBooks" [level=5] [ref=f12e1500]
+                - generic [ref=f12e1501]: Books, art& collectibles
+            - listitem [ref=f12e1502]
+            - listitem [ref=f12e1503]:
+              - link [ref=f12e1504] [cursor=pointer]:
+                - /url: https://www.acx.com/
+                - heading "ACX" [level=5] [ref=f12e1505]
+                - generic [ref=f12e1506]: Audiobook PublishingMade Easy
+            - listitem [ref=f12e1507]
+            - listitem [ref=f12e1508]:
+              - link "Sell on Amazon Start a Selling Account" [ref=f12e1509] [cursor=pointer]:
+                - /url: https://sell.amazon.com/?ld=AZUSSOA-footer-aff&ref_=footer_sell
+                - heading "Sell on Amazon" [level=5] [ref=f12e1510]
+                - generic [ref=f12e1511]: Start a Selling Account
+            - listitem [ref=f12e1512]
+            - listitem [ref=f12e1513]:
+              - link [ref=f12e1514] [cursor=pointer]:
+                - /url: https://www.veeqo.com/?utm_source=amazon&utm_medium=website&utm_campaign=footer
+                - heading "Veeqo" [level=5] [ref=f12e1515]
+                - generic [ref=f12e1516]: Shipping SoftwareInventory Management
+          - list [ref=f12e1517]:
+            - listitem [ref=f12e1518]:
+              - link [ref=f12e1519] [cursor=pointer]:
+                - /url: /business?ref_=footer_retail_b2b
+                - heading "Amazon Business" [level=5] [ref=f12e1520]
+                - generic [ref=f12e1521]: Everything ForYour Business
+            - listitem [ref=f12e1522]
+            - listitem [ref=f12e1523]:
+              - link [ref=f12e1524] [cursor=pointer]:
+                - /url: /gp/browse.html?node=20338496011&ref_=footer_amazonglobal
+                - heading "AmazonGlobal" [level=5] [ref=f12e1525]
+                - generic [ref=f12e1526]: Ship OrdersInternationally
+            - listitem [ref=f12e1527]
+            - listitem [ref=f12e1528]:
+              - link [ref=f12e1529] [cursor=pointer]:
+                - /url: https://aws.amazon.com/what-is-cloud-computing/?sc_channel=EL&sc_campaign=amazonfooter
+                - heading "Amazon Web Services" [level=5] [ref=f12e1530]
+                - generic [ref=f12e1531]: Scalable CloudComputing Services
+            - listitem [ref=f12e1532]
+            - listitem [ref=f12e1533]:
+              - link [ref=f12e1534] [cursor=pointer]:
+                - /url: https://www.audible.com
+                - heading "Audible" [level=5] [ref=f12e1535]
+                - generic [ref=f12e1536]: Listen to Books & OriginalAudio Performances
+            - listitem [ref=f12e1537]
+            - listitem [ref=f12e1538]:
+              - link [ref=f12e1539] [cursor=pointer]:
+                - /url: https://www.boxofficemojo.com/?ref_=amzn_nav_ftr
+                - heading "Box Office Mojo" [level=5] [ref=f12e1540]
+                - generic [ref=f12e1541]: Find MovieBox Office Data
+            - listitem [ref=f12e1542]
+            - listitem [ref=f12e1543]:
+              - link [ref=f12e1544] [cursor=pointer]:
+                - /url: https://www.goodreads.com
+                - heading "Goodreads" [level=5] [ref=f12e1545]
+                - generic [ref=f12e1546]: Book reviews& recommendations
+            - listitem [ref=f12e1547]
+            - listitem [ref=f12e1548]:
+              - link [ref=f12e1549] [cursor=pointer]:
+                - /url: https://www.imdb.com
+                - heading "IMDb" [level=5] [ref=f12e1550]
+                - generic [ref=f12e1551]: Movies, TV& Celebrities
+          - list [ref=f12e1552]:
+            - listitem [ref=f12e1553]:
+              - link [ref=f12e1554] [cursor=pointer]:
+                - /url: https://pro.imdb.com?ref_=amzn_nav_ftr
+                - heading "IMDbPro" [level=5] [ref=f12e1555]
+                - generic [ref=f12e1556]: Get Info EntertainmentProfessionals Need
+            - listitem [ref=f12e1557]
+            - listitem [ref=f12e1558]:
+              - link [ref=f12e1559] [cursor=pointer]:
+                - /url: https://kdp.amazon.com
+                - heading "Kindle Direct Publishing" [level=5] [ref=f12e1560]
+                - generic [ref=f12e1561]: Indie Digital & Print PublishingMade Easy
+            - listitem [ref=f12e1562]
+            - listitem [ref=f12e1563]:
+              - link [ref=f12e1564] [cursor=pointer]:
+                - /url: https://videodirect.amazon.com/home/landing
+                - heading "Prime Video Direct" [level=5] [ref=f12e1565]
+                - generic [ref=f12e1566]: Video DistributionMade Easy
+            - listitem [ref=f12e1567]
+            - listitem [ref=f12e1568]:
+              - link [ref=f12e1569] [cursor=pointer]:
+                - /url: https://www.shopbop.com
+                - heading "Shopbop" [level=5] [ref=f12e1570]
+                - generic [ref=f12e1571]: DesignerFashion Brands
+            - listitem [ref=f12e1572]
+            - listitem [ref=f12e1573]:
+              - link [ref=f12e1574] [cursor=pointer]:
+                - /url: https://www.woot.com/
+                - heading "Woot!" [level=5] [ref=f12e1575]
+                - generic [ref=f12e1576]: Deals and Shenanigans
+            - listitem [ref=f12e1577]
+            - listitem [ref=f12e1578]:
+              - link [ref=f12e1579] [cursor=pointer]:
+                - /url: https://www.zappos.com
+                - heading "Zappos" [level=5] [ref=f12e1580]
+                - generic [ref=f12e1581]: Shoes &Clothing
+            - listitem [ref=f12e1582]
+            - listitem [ref=f12e1583]:
+              - link [ref=f12e1584] [cursor=pointer]:
+                - /url: https://ring.com
+                - heading "Ring" [level=5] [ref=f12e1585]
+                - generic [ref=f12e1586]: Smart HomeSecurity Systems
+          - list [ref=f12e1587]:
+            - listitem [ref=f12e1588]
+            - listitem [ref=f12e1589]
+            - listitem [ref=f12e1590]:
+              - link [ref=f12e1591] [cursor=pointer]:
+                - /url: https://eero.com/
+                - heading "eero WiFi" [level=5] [ref=f12e1592]
+                - generic [ref=f12e1593]: Stream 4K Videoin Every Room
+            - listitem [ref=f12e1594]
+            - listitem [ref=f12e1595]:
+              - link [ref=f12e1596] [cursor=pointer]:
+                - /url: https://blinkforhome.com/?ref=nav_footer
+                - heading "Blink" [level=5] [ref=f12e1597]
+                - generic [ref=f12e1598]: Smart Securityfor Every Home
+            - listitem [ref=f12e1599]
+            - listitem [ref=f12e1600]:
+              - link [ref=f12e1601] [cursor=pointer]:
+                - /url: https://shop.ring.com/pages/neighbors-app
+                - heading "Neighbors App" [level=5] [ref=f12e1602]
+                - generic [ref=f12e1603]: Real-Time Crime& Safety Alerts
+            - listitem [ref=f12e1604]
+            - listitem [ref=f12e1605]:
+              - link "PillPack Pharmacy Simplified" [ref=f12e1606] [cursor=pointer]:
+                - /url: https://www.pillpack.com
+                - heading "PillPack" [level=5] [ref=f12e1607]
+                - generic [ref=f12e1608]: Pharmacy Simplified
+            - listitem [ref=f12e1609]
+            - listitem [ref=f12e1610]
+            - listitem [ref=f12e1611]
+            - listitem [ref=f12e1612]
+      - generic [ref=f12e1613]:
+        - list [ref=f12e1614]:
+          - listitem [ref=f12e1615]:
+            - link "Conditions of Use" [ref=f12e1616] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?nodeId=508088&ref_=footer_cou
+          - listitem [ref=f12e1617]:
+            - link "Privacy Notice" [ref=f12e1618] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ&ref_=footer_privacy
+          - listitem [ref=f12e1619]:
+            - link "Consumer Health Data Privacy Disclosure" [ref=f12e1620] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?ie=UTF8&nodeId=TnACMrGVghHocjL8KB&ref_=footer_consumer_health_data_privacy
+          - listitem [ref=f12e1621]:
+            - link "Your Ads Privacy Choices" [ref=f12e1622] [cursor=pointer]:
+              - /url: /privacyprefs?ref_=footer_iba
+          - listitem [ref=f12e1623]
+        - generic [ref=f12e1625]: © 1996-2026, Amazon.com, Inc. or its affiliates
+    - iframe [ref=f12e1628]:
+      - iframe [ref=f14e2]:
+        
+  - generic: "Test: amzn-nv-flyout-healthy-choice"
+  - generic: "Test: nav-rufus-disc-txt"
+  - generic: "Test: a-truncate-cut"
+  - generic: "Test: sp-cc-wrapper"
+  - generic: "Test: .mo-wp"
+  - generic: "Test: .a-image-container"
+  - generic: "Test: sp-cc"
+  - generic: "Test: .amzn-box-inner"
+  - generic: "Test: .js-order-card"
+  - generic: "Test: pldn-deep-link"
+  - generic: "Test: add-to-cart-btn"
+  - generic: "Test: amzn-nav-app-banner-container"
+  - generic: "Test: .sparkle-container"

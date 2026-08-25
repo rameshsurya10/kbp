@@ -1,0 +1,1600 @@
+- generic [ref=f40e2]:
+  - navigation "Shortcuts menu" [ref=f40e3]:
+    - heading "Skip to" [level=2] [ref=f40e4]
+    - list "Skip to" [ref=f40e5]:
+      - listitem [ref=f40e6]:
+        - link "main content" [ref=f40e7] [cursor=pointer]:
+          - /url: "#skippedLink"
+          - text: Main content
+      - listitem [ref=f40e8]:
+        - link "Results" [ref=f40e9] [cursor=pointer]:
+          - /url: .s-asin a:has(h2)
+      - listitem [ref=f40e10]:
+        - link "Filters" [ref=f40e11] [cursor=pointer]:
+          - /url: "#s-refinements > div.a-section > div:first-child"
+    - separator [ref=f40e12]
+    - heading "Keyboard shortcuts" [level=2] [ref=f40e13]
+    - list "Keyboard shortcuts" [ref=f40e14]:
+      - listitem [ref=f40e15]:
+        - link "Search, alt, forward slash" [ref=f40e16] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - generic [ref=f40e17]:
+            - generic [ref=f40e18]: Search
+            - generic [ref=f40e19]:
+              - generic [ref=f40e20]: alt
+              - generic [ref=f40e21]: +
+              - generic [ref=f40e22]: /
+      - listitem [ref=f40e23]:
+        - link "Cart, shift, alt, c" [ref=f40e24] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - generic [ref=f40e25]:
+            - generic [ref=f40e26]: Cart
+            - generic [ref=f40e27]:
+              - generic [ref=f40e28]: shift
+              - generic [ref=f40e29]: +
+              - generic [ref=f40e30]: alt
+              - generic [ref=f40e31]: +
+              - generic [ref=f40e32]: C
+      - listitem [ref=f40e33]:
+        - link "Home, shift, alt, h" [ref=f40e34] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - generic [ref=f40e35]:
+            - generic [ref=f40e36]: Home
+            - generic [ref=f40e37]:
+              - generic [ref=f40e38]: shift
+              - generic [ref=f40e39]: +
+              - generic [ref=f40e40]: alt
+              - generic [ref=f40e41]: +
+              - generic [ref=f40e42]: H
+      - listitem [ref=f40e43]:
+        - link "Your orders, shift, alt, o" [ref=f40e44] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - generic [ref=f40e45]:
+            - generic [ref=f40e46]: Orders
+            - generic [ref=f40e47]:
+              - generic [ref=f40e48]: shift
+              - generic [ref=f40e49]: +
+              - generic [ref=f40e50]: alt
+              - generic [ref=f40e51]: +
+              - generic [ref=f40e52]: O
+      - listitem [ref=f40e53]:
+        - button "Show/hide shortcuts, shift, alt, z" [ref=f40e54] [cursor=pointer]:
+          - generic [ref=f40e55]:
+            - generic [ref=f40e56]: Show/Hide shortcuts
+            - generic [ref=f40e57]:
+              - generic [ref=f40e58]: shift
+              - generic [ref=f40e59]: +
+              - generic [ref=f40e60]: alt
+              - generic [ref=f40e61]: +
+              - generic [ref=f40e62]: Z
+    - generic [ref=f40e63]: To move between items, use your keyboard's up or down arrows.
+  - banner [ref=f40e69]:
+    - navigation "Primary" [ref=f40e70]:
+      - generic [ref=f40e71]:
+        - generic [ref=f40e72]:
+          - link "Amazon" [ref=f40e74] [cursor=pointer]:
+            - /url: /ref=nav_logo
+          - button "Deliver to India" [ref=f40e77] [cursor=pointer]:
+            - generic [ref=f40e79]:
+              - generic [ref=f40e80]: Deliver to
+              - generic [ref=f40e81]: India
+        - search [ref=f40e84]:
+          - generic [ref=f40e87]:
+            - generic [ref=f40e88]: Books
+            - combobox "Select the department you want to search in" [ref=f40e91] [cursor=pointer]:
+              - option "All Departments"
+              - option "Arts & Crafts"
+              - option "Automotive"
+              - option "Baby"
+              - option "Beauty & Personal Care"
+              - option "Books" [selected]
+              - option "Boys' Fashion"
+              - option "Computers"
+              - option "Deals"
+              - option "Digital Music"
+              - option "Electronics"
+              - option "Girls' Fashion"
+              - option "Health & Household"
+              - option "Home & Kitchen"
+              - option "Industrial & Scientific"
+              - option "Kindle Store"
+              - option "Luggage"
+              - option "Men's Fashion"
+              - option "Movies & TV"
+              - option "Music, CDs & Vinyl"
+              - option "Pet Supplies"
+              - option "Prime Video"
+              - option "Software"
+              - option "Sports & Outdoors"
+              - option "Tools & Home Improvement"
+              - option "Toys & Games"
+              - option "Video Games"
+              - option "Women's Fashion"
+          - searchbox "Search Amazon" [ref=f40e94]: NCCCO mobile crane operator study guide
+          - generic "Go" [ref=f40e97] [cursor=pointer]:
+            - button "Go" [ref=f40e98]
+        - generic [ref=f40e100]:
+          - generic [ref=f40e101]:
+            - link "Choose a language for shopping in Amazon United States. The current selection is English (EN)." [ref=f40e102] [cursor=pointer]:
+              - /url: /customer-preferences/edit?ie=UTF8&preferencesReturnUrl=%2F&ref_=topnav_lang_ais
+              - generic [ref=f40e105]:
+                - img "United States" [ref=f40e106]
+                - generic [ref=f40e107]: EN
+            - button "Expand to Change Language or Country" [ref=f40e108] [cursor=pointer]
+          - generic [ref=f40e109]:
+            - link "Hello, sign in Account & Lists" [ref=f40e110] [cursor=pointer]:
+              - /url: https://www.amazon.com/ap/signin?openid.return_to=https%3A%2F%2Fwww.amazon.com%2Fs%3Fk%3DNCCCO%2Bmobile%2Bcrane%2Boperator%2Bstudy%2Bguide%26i%3Dstripbooks%26ref_%3Dnav_ya_signin&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=usflex&openid.mode=checkid_setup&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0
+              - generic [ref=f40e111]: Hello, sign in
+              - generic [ref=f40e113]: Account & Lists
+            - button "Expand Account and Lists" [ref=f40e114] [cursor=pointer]
+          - link "Returns & Orders" [ref=f40e115] [cursor=pointer]:
+            - /url: /gp/css/order-history?ref_=nav_orders_first
+            - generic [ref=f40e116]: Returns
+            - generic [ref=f40e117]: "& Orders"
+          - link "0 items in cart" [ref=f40e118] [cursor=pointer]:
+            - /url: /gp/cart/view.html?ref_=nav_cart
+            - generic [ref=f40e119]: "0"
+      - generic [ref=f40e125]:
+        - link "Sign in" [ref=f40e126] [cursor=pointer]:
+          - /url: https://www.amazon.com/ap/signin?openid.return_to=https%3A%2F%2Fwww.amazon.com%2Fs%3Fk%3DNCCCO%2Bmobile%2Bcrane%2Boperator%2Bstudy%2Bguide%26i%3Dstripbooks%26ref_%3Dnav_custrec_signin&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=usflex&openid.mode=checkid_setup&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0
+        - generic [ref=f40e128]:
+          - text: New customer?
+          - link "New to Amazon? Start here to create an account" [ref=f40e129] [cursor=pointer]:
+            - /url: https://www.amazon.com/ap/register?openid.return_to=https%3A%2F%2Fwww.amazon.com%2Fs%2F%3F_encoding%3DUTF8%26i%3Dstripbooks%26k%3DNCCCO%2520mobile%2520crane%2520operator%2520study%2520guide%26ref_%3Dnav_custrec_newcust&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=usflex&openid.mode=checkid_setup&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0
+            - text: Start here.
+      - generic [ref=f40e134]:
+        - button "Open All Categories Menu" [ref=f40e136] [cursor=pointer]:
+          - generic [ref=f40e138]: All
+        - list [ref=f40e142]:
+          - listitem [ref=f40e143]:
+            - link "Today's Deals" [ref=f40e145] [cursor=pointer]:
+              - /url: /gp/goldbox?ref_=nav_cs_gb
+          - listitem [ref=f40e146]:
+            - link "Prime Video" [ref=f40e148] [cursor=pointer]:
+              - /url: /Amazon-Video/b/?ie=UTF8&node=2858778011&ref_=nav_cs_prime_video
+          - listitem [ref=f40e149]:
+            - link "Gift Cards" [ref=f40e151] [cursor=pointer]:
+              - /url: /gift-cards/b/?ie=UTF8&node=2238192011&ref_=nav_cs_gc
+          - listitem [ref=f40e152]:
+            - link "Sell" [ref=f40e154] [cursor=pointer]:
+              - /url: /b/?_encoding=UTF8&ld=AZUSSOA-sell&node=12766669011&ref_=nav_cs_sell
+          - listitem [ref=f40e155]:
+            - link "Customer Service" [ref=f40e157] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?nodeId=508510&ref_=nav_cs_customerservice
+          - listitem [ref=f40e158]:
+            - link "Registry" [ref=f40e160] [cursor=pointer]:
+              - /url: /gp/browse.html?node=16115931011&ref_=nav_cs_registry
+          - link "Click to call our Disability Customer Support line, or reach us directly at 1-888-283-1678" [ref=f40e161] [cursor=pointer]:
+            - /url: /gp/help/customer/accessibility
+            - text: Disability Customer Support
+      - navigation [ref=f40e167]:
+        - generic [ref=f40e168]:
+          - link "Books" [ref=f40e169] [cursor=pointer]:
+            - /url: /amz-books/store?ref=books_dsk_sn_books-logo-1b731
+            - img "Books" [ref=f40e170]
+          - link "Shop Books" [ref=f40e173] [cursor=pointer]:
+            - /url: /amz-books/store?ref=books_dsk_sn_USF_sb
+          - button "Categories" [ref=f40e175] [cursor=pointer]
+          - button "New & Trending" [ref=f40e178] [cursor=pointer]
+          - button "Deals" [ref=f40e181] [cursor=pointer]
+          - button "More" [ref=f40e184] [cursor=pointer]
+          - button "Your Books" [ref=f40e188] [cursor=pointer]
+      - dialog [ref=f40e190]
+  - generic [ref=f40e192]:
+    - heading [level=1] [ref=f40e195]:
+      - generic [ref=f40e196]:
+        - heading "1-16 of 89 results for \"NCCCO mobile crane operator study guide\"" [level=2] [ref=f40e199]
+        - generic [ref=f40e204]:
+          - generic [ref=f40e205]: "Sort by:"
+          - combobox "Sort by:" [ref=f40e206]:
+            - option "Featured" [selected]
+            - 'option "Price: Low to High"'
+            - 'option "Price: High to Low"'
+            - option "Avg. Customer Review"
+            - option "Publication Date"
+            - option "Most reviews"
+            - option "Best Sellers"
+          - generic [ref=f40e207] [cursor=pointer]: Sort by:Featured
+    - generic [ref=f40e211]:
+      - generic [ref=f40e213]:
+        - generic [ref=f40e215]:
+          - generic [ref=f40e217]:
+            - generic [ref=f40e220]:
+              - heading "Results" [level=2] [ref=f40e221]
+              - generic [ref=f40e222]: Check each product page for other buying options.
+            - generic:
+              - list:
+                - listitem [ref=f40e223]:
+                  - generic [ref=f40e229]:
+                    - link [ref=f40e235] [cursor=pointer]:
+                      - /url: /NCCCO-MOBILE-CRANE-OPERATOR-2026-2027/dp/B0GT185XL1/ref=sr_1_1?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-1
+                    - generic [ref=f40e240]:
+                      - generic [ref=f40e241]:
+                        - link [ref=f40e242] [cursor=pointer]:
+                          - /url: /NCCCO-MOBILE-CRANE-OPERATOR-2026-2027/dp/B0GT185XL1/ref=sr_1_1?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-1
+                          - 'heading "NCCCO MOBILE CRANE OPERATOR STUDY GUIDE 2026-2027: Comprehensive Prep Featuring 1,000 Practice Questions, In Depth Load Chart Interpretation, Safety ... Explanations, and 400 High Yield Flashcards" [level=2] [ref=f40e243]'
+                        - generic [ref=f40e244]: by BRIGHT-VIEW PUBLICATIONS | Mar 17, 2026
+                      - generic [ref=f40e247]:
+                        - text: "4.3"
+                        - button "4.3 out of 5 stars, rating details" [ref=f40e249] [cursor=pointer]:
+                          - generic [ref=f40e250]: 4.3 out of 5 stars
+                        - link "8 ratings" [ref=f40e255] [cursor=pointer]:
+                          - /url: /NCCCO-MOBILE-CRANE-OPERATOR-2026-2027/dp/B0GT185XL1/ref=sr_1_1?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-1#customerReviews
+                          - text: (8)
+                      - generic [ref=f40e258]:
+                        - generic [ref=f40e259]:
+                          - link "Paperback" [ref=f40e261] [cursor=pointer]:
+                            - /url: /NCCCO-MOBILE-CRANE-OPERATOR-2026-2027/dp/B0GT185XL1/ref=sr_1_1?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-1
+                          - generic [ref=f40e263]:
+                            - generic [ref=f40e264]: Price, product page
+                            - link "INR 2,759.21" [ref=f40e265] [cursor=pointer]:
+                              - /url: /NCCCO-MOBILE-CRANE-OPERATOR-2026-2027/dp/B0GT185XL1/ref=sr_1_1?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-1
+                              - generic [ref=f40e266]:
+                                - generic [ref=f40e267]: INR 2,759.21
+                                - generic [ref=f40e268]:
+                                  - text: INR
+                                  - generic [ref=f40e269]:
+                                    - text: 2,759
+                                    - generic [ref=f40e270]: .
+                                  - text: "21"
+                        - generic [ref=f40e271]:
+                          - generic [ref=f40e272]: INR 1,233.51 delivery Aug 17 - 21
+                          - generic [ref=f40e278]: Ships to India
+                        - generic [ref=f40e292] [cursor=pointer]:
+                          - button "Add to cart" [ref=f40e293]
+                          - generic [ref=f40e294]: Add to cart
+                - listitem [ref=f40e297]:
+                  - generic [ref=f40e303]:
+                    - link [ref=f40e309] [cursor=pointer]:
+                      - /url: /NCCCO-Mobile-Crane-Operator-Certification/dp/B0GNHQPBQ2/ref=sr_1_2?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-2
+                    - generic [ref=f40e314]:
+                      - generic [ref=f40e315]:
+                        - link [ref=f40e316] [cursor=pointer]:
+                          - /url: /NCCCO-Mobile-Crane-Operator-Certification/dp/B0GNHQPBQ2/ref=sr_1_2?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-2
+                          - 'heading "NCCCO Mobile Crane Operator Certification Study Guide: Complete Exam Prep for Core and Telescopic Boom (TLL) Exams | 490+ Practice Questions with ... (Crane & Rigging Certification Exam Prep)" [level=2] [ref=f40e317]'
+                        - generic [ref=f40e319]:
+                          - 'link "Part of: Crane & Rigging Certification Exam Prep (6 books)" [ref=f40e320] [cursor=pointer]':
+                            - /url: /dp/B0H3J39GW4?binding=paperback&searchxofy=true&ref_=dbs_s_bs_series_rwt_tpbk&qid=1786353611&sr=1-2
+                          - text: "| by"
+                          - link "Kuon Dynamics" [ref=f40e321] [cursor=pointer]:
+                            - /url: /Kuon-Dynamics/e/B0GN8XLKMJ?ref=sr_ntt_srch_lnk_2&qid=1786353611&sr=1-2
+                          - text: "| Feb 9, 2026"
+                      - generic [ref=f40e323]:
+                        - text: "3.2"
+                        - button "3.2 out of 5 stars, rating details" [ref=f40e325] [cursor=pointer]:
+                          - generic [ref=f40e326]: 3.2 out of 5 stars
+                        - link "4 ratings" [ref=f40e331] [cursor=pointer]:
+                          - /url: /NCCCO-Mobile-Crane-Operator-Certification/dp/B0GNHQPBQ2/ref=sr_1_2?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-2#customerReviews
+                          - text: (4)
+                      - generic [ref=f40e334]:
+                        - generic [ref=f40e335]:
+                          - link "Paperback" [ref=f40e337] [cursor=pointer]:
+                            - /url: /NCCCO-Mobile-Crane-Operator-Certification/dp/B0GNHQPBQ2/ref=sr_1_2?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-2
+                          - generic [ref=f40e339]:
+                            - generic [ref=f40e340]: Price, product page
+                            - link "INR 4,757.95" [ref=f40e341] [cursor=pointer]:
+                              - /url: /NCCCO-Mobile-Crane-Operator-Certification/dp/B0GNHQPBQ2/ref=sr_1_2?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-2
+                              - generic [ref=f40e342]:
+                                - generic [ref=f40e343]: INR 4,757.95
+                                - generic [ref=f40e344]:
+                                  - text: INR
+                                  - generic [ref=f40e345]:
+                                    - text: 4,757
+                                    - generic [ref=f40e346]: .
+                                  - text: "95"
+                        - generic [ref=f40e347]:
+                          - generic [ref=f40e348]: INR 1,014.60 delivery Aug 17 - 21
+                          - generic [ref=f40e354]: Ships to India
+                        - generic [ref=f40e368] [cursor=pointer]:
+                          - button "Add to cart" [ref=f40e369]
+                          - generic [ref=f40e370]: Add to cart
+                        - generic [ref=f40e373]:
+                          - separator [ref=f40e374]
+                          - link "Kindle" [ref=f40e376] [cursor=pointer]:
+                            - /url: /NCCCO-Mobile-Crane-Operator-Certification-ebook/dp/B0GN9X3XBH/ref=sr_1_2?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-2
+                          - generic [ref=f40e378]:
+                            - generic [ref=f40e379]: Price, product page
+                            - 'link "INR 3,568.22 Print List Price: INR 4,757.95 Print List Price: INR 4,757.95" [ref=f40e380] [cursor=pointer]':
+                              - /url: /NCCCO-Mobile-Crane-Operator-Certification-ebook/dp/B0GN9X3XBH/ref=sr_1_2?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-2
+                              - generic [ref=f40e381]:
+                                - generic [ref=f40e382]: INR 3,568.22
+                                - generic [ref=f40e383]:
+                                  - text: INR
+                                  - generic [ref=f40e384]:
+                                    - text: 3,568
+                                    - generic [ref=f40e385]: .
+                                  - text: "22"
+                              - generic [ref=f40e386]: "Print List Price: INR 4,757.95"
+                              - generic [ref=f40e387]:
+                                - text: "Print List Price:"
+                                - generic [ref=f40e388]:
+                                  - generic [ref=f40e389]: INR 4,757.95
+                                  - text: INR4,757.95
+                          - generic [ref=f40e394]: Available instantly
+                - listitem [ref=f40e397]:
+                  - generic [ref=f40e403]:
+                    - link [ref=f40e409] [cursor=pointer]:
+                      - /url: /Mobile-Crane-Certification-Training-2026-2027/dp/B0GWLZT15T/ref=sr_1_3?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-3
+                    - generic [ref=f40e414]:
+                      - generic [ref=f40e415]:
+                        - link [ref=f40e416] [cursor=pointer]:
+                          - /url: /Mobile-Crane-Certification-Training-2026-2027/dp/B0GWLZT15T/ref=sr_1_3?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-3
+                          - 'heading "Mobile Crane Certification Training Guide 2026-2027: Complete Exam Prep with 2,000+ Practice Questions, Load Chart Mastery, OSHA Compliance, and Full Answer Explanations" [level=2] [ref=f40e417]'
+                        - generic [ref=f40e419]:
+                          - text: by
+                          - link "Herman H. McNeil" [ref=f40e420] [cursor=pointer]:
+                            - /url: /Herman-H-McNeil/e/B0GS5SHYCM?ref=sr_ntt_srch_lnk_3&qid=1786353611&sr=1-3
+                          - text: "| Apr 8, 2026"
+                      - generic [ref=f40e422]:
+                        - text: "5.0"
+                        - button "5.0 out of 5 stars, rating details" [ref=f40e424] [cursor=pointer]:
+                          - generic [ref=f40e425]: 5.0 out of 5 stars
+                        - link "4 ratings" [ref=f40e430] [cursor=pointer]:
+                          - /url: /Mobile-Crane-Certification-Training-2026-2027/dp/B0GWLZT15T/ref=sr_1_3?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-3#customerReviews
+                          - text: (4)
+                      - generic [ref=f40e433]:
+                        - generic [ref=f40e434]:
+                          - link "Paperback" [ref=f40e436] [cursor=pointer]:
+                            - /url: /Mobile-Crane-Certification-Training-2026-2027/dp/B0GWLZT15T/ref=sr_1_3?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-3
+                          - generic [ref=f40e438]:
+                            - generic [ref=f40e439]: Price, product page
+                            - 'link "INR 5,163.41 List: INR 7,613.29 List: INR 7,613.29" [ref=f40e440] [cursor=pointer]':
+                              - /url: /Mobile-Crane-Certification-Training-2026-2027/dp/B0GWLZT15T/ref=sr_1_3?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-3
+                              - generic [ref=f40e441]:
+                                - generic [ref=f40e442]: INR 5,163.41
+                                - generic [ref=f40e443]:
+                                  - text: INR
+                                  - generic [ref=f40e444]:
+                                    - text: 5,163
+                                    - generic [ref=f40e445]: .
+                                  - text: "41"
+                              - generic [ref=f40e446]: "List: INR 7,613.29"
+                              - generic [ref=f40e447]:
+                                - text: "List:"
+                                - generic [ref=f40e448]:
+                                  - generic [ref=f40e449]: INR 7,613.29
+                                  - text: INR7,613.29
+                        - generic [ref=f40e450]:
+                          - generic [ref=f40e451]: INR 1,267.77 delivery Aug 17 - 21
+                          - generic [ref=f40e457]: Ships to India
+                        - generic [ref=f40e471] [cursor=pointer]:
+                          - button "Add to cart" [ref=f40e472]
+                          - generic [ref=f40e473]: Add to cart
+                        - generic [ref=f40e476]:
+                          - separator [ref=f40e477]
+                          - link "Kindle" [ref=f40e479] [cursor=pointer]:
+                            - /url: /Mobile-Crane-Certification-Training-2026-2027-ebook/dp/B0DW1D81KY/ref=sr_1_3?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-3
+                          - generic [ref=f40e481]:
+                            - generic [ref=f40e482]: Price, product page
+                            - 'link "INR 3,806.17 Print List Price: INR 7,613.29 Print List Price: INR 7,613.29" [ref=f40e483] [cursor=pointer]':
+                              - /url: /Mobile-Crane-Certification-Training-2026-2027-ebook/dp/B0DW1D81KY/ref=sr_1_3?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-3
+                              - generic [ref=f40e484]:
+                                - generic [ref=f40e485]: INR 3,806.17
+                                - generic [ref=f40e486]:
+                                  - text: INR
+                                  - generic [ref=f40e487]:
+                                    - text: 3,806
+                                    - generic [ref=f40e488]: .
+                                  - text: "17"
+                              - generic [ref=f40e489]: "Print List Price: INR 7,613.29"
+                              - generic [ref=f40e490]:
+                                - text: "Print List Price:"
+                                - generic [ref=f40e491]:
+                                  - generic [ref=f40e492]: INR 7,613.29
+                                  - text: INR7,613.29
+                          - generic [ref=f40e497]: Available instantly
+                - listitem [ref=f40e500]:
+                  - generic [ref=f40e506]:
+                    - link [ref=f40e512] [cursor=pointer]:
+                      - /url: /NCCCO-Mobile-Crane-Operator-2026-2027/dp/B0GRVHYCP8/ref=sr_1_4?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-4
+                    - generic [ref=f40e517]:
+                      - generic [ref=f40e518]:
+                        - link [ref=f40e519] [cursor=pointer]:
+                          - /url: /NCCCO-Mobile-Crane-Operator-2026-2027/dp/B0GRVHYCP8/ref=sr_1_4?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-4
+                          - 'heading "NCCCO Mobile Crane Operator Study Guide 2026-2027: Your Simplified Exam Prep for Core, TLL, TSS, Load Chart Math, with 500+ Practice Questions and Detailed Answer Explanation" [level=2] [ref=f40e520]'
+                        - generic [ref=f40e522]:
+                          - text: by
+                          - link "Charis StudyHall" [ref=f40e523] [cursor=pointer]:
+                            - /url: /Charis-StudyHall/e/B0GCNY27Z7?ref=sr_ntt_srch_lnk_4&qid=1786353611&sr=1-4
+                          - text: "| Mar 8, 2026"
+                      - generic [ref=f40e526]:
+                        - generic [ref=f40e527]:
+                          - link "Paperback" [ref=f40e529] [cursor=pointer]:
+                            - /url: /NCCCO-Mobile-Crane-Operator-2026-2027/dp/B0GRVHYCP8/ref=sr_1_4?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-4
+                          - generic [ref=f40e531]:
+                            - generic [ref=f40e532]: Price, product page
+                            - link "INR 2,950.52" [ref=f40e533] [cursor=pointer]:
+                              - /url: /NCCCO-Mobile-Crane-Operator-2026-2027/dp/B0GRVHYCP8/ref=sr_1_4?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-4
+                              - generic [ref=f40e534]:
+                                - generic [ref=f40e535]: INR 2,950.52
+                                - generic [ref=f40e536]:
+                                  - text: INR
+                                  - generic [ref=f40e537]:
+                                    - text: 2,950
+                                    - generic [ref=f40e538]: .
+                                  - text: "52"
+                        - generic [ref=f40e539]:
+                          - generic [ref=f40e540]: INR 1,167.83 delivery Aug 17 - 21
+                          - generic [ref=f40e546]: Ships to India
+                        - generic [ref=f40e560] [cursor=pointer]:
+                          - button "Add to cart" [ref=f40e561]
+                          - generic [ref=f40e562]: Add to cart
+                        - generic [ref=f40e565]:
+                          - separator [ref=f40e566]
+                          - link "Kindle" [ref=f40e568] [cursor=pointer]:
+                            - /url: /NCCCO-Mobile-Crane-Operator-2026-2027-ebook/dp/B0GRSWMLN4/ref=sr_1_4?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-4
+                          - generic [ref=f40e570]:
+                            - generic [ref=f40e571]: Price, product page
+                            - 'link "INR 950.83 Print List Price: INR 2,950.52 Print List Price: INR 2,950.52" [ref=f40e572] [cursor=pointer]':
+                              - /url: /NCCCO-Mobile-Crane-Operator-2026-2027-ebook/dp/B0GRSWMLN4/ref=sr_1_4?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-4
+                              - generic [ref=f40e573]:
+                                - generic [ref=f40e574]: INR 950.83
+                                - generic [ref=f40e575]:
+                                  - text: INR
+                                  - generic [ref=f40e576]:
+                                    - text: "950"
+                                    - generic [ref=f40e577]: .
+                                  - text: "83"
+                              - generic [ref=f40e578]: "Print List Price: INR 2,950.52"
+                              - generic [ref=f40e579]:
+                                - text: "Print List Price:"
+                                - generic [ref=f40e580]:
+                                  - generic [ref=f40e581]: INR 2,950.52
+                                  - text: INR2,950.52
+                          - generic [ref=f40e586]: Available instantly
+                - listitem [ref=f40e589]:
+                  - generic [ref=f40e595]:
+                    - link [ref=f40e601] [cursor=pointer]:
+                      - /url: /NCCCO-Mobile-Crane-Operator-2026-2027/dp/B0GPNNP2Z9/ref=sr_1_5?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-5
+                    - generic [ref=f40e606]:
+                      - generic [ref=f40e607]:
+                        - link [ref=f40e608] [cursor=pointer]:
+                          - /url: /NCCCO-Mobile-Crane-Operator-2026-2027/dp/B0GPNNP2Z9/ref=sr_1_5?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-5
+                          - 'heading "NCCCO Mobile Crane Operator Study Guide 2026-2027: Step-by-Step Practical Training and Safety Techniques for Heavy Lifting Professionals with Practice Exams" [level=2] [ref=f40e609]'
+                        - generic [ref=f40e610]: by Isolde P. Harrington | Feb 22, 2026
+                      - generic [ref=f40e613]:
+                        - text: "4.0"
+                        - button "4.0 out of 5 stars, rating details" [ref=f40e615] [cursor=pointer]:
+                          - generic [ref=f40e616]: 4.0 out of 5 stars
+                        - link "1 ratings" [ref=f40e621] [cursor=pointer]:
+                          - /url: /NCCCO-Mobile-Crane-Operator-2026-2027/dp/B0GPNNP2Z9/ref=sr_1_5?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-5#customerReviews
+                          - text: (1)
+                      - generic [ref=f40e624]:
+                        - generic [ref=f40e625]:
+                          - link "Paperback" [ref=f40e627] [cursor=pointer]:
+                            - /url: /NCCCO-Mobile-Crane-Operator-2026-2027/dp/B0GPNNP2Z9/ref=sr_1_5?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-5
+                          - generic [ref=f40e629]:
+                            - generic [ref=f40e630]: Price, product page
+                            - link "INR 4,377.24" [ref=f40e631] [cursor=pointer]:
+                              - /url: /NCCCO-Mobile-Crane-Operator-2026-2027/dp/B0GPNNP2Z9/ref=sr_1_5?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-5
+                              - generic [ref=f40e632]:
+                                - generic [ref=f40e633]: INR 4,377.24
+                                - generic [ref=f40e634]:
+                                  - text: INR
+                                  - generic [ref=f40e635]:
+                                    - text: 4,377
+                                    - generic [ref=f40e636]: .
+                                  - text: "24"
+                        - generic [ref=f40e637]:
+                          - generic [ref=f40e638]: INR 1,124.05 delivery Aug 17 - 21
+                          - generic [ref=f40e644]: Ships to India
+                        - generic [ref=f40e658] [cursor=pointer]:
+                          - button "Add to cart" [ref=f40e659]
+                          - generic [ref=f40e660]: Add to cart
+                        - generic [ref=f40e663]:
+                          - separator [ref=f40e664]
+                          - link "Kindle" [ref=f40e666] [cursor=pointer]:
+                            - /url: /NCCCO-Mobile-Crane-Operator-2026-2027-ebook/dp/B0GPN3P97Z/ref=sr_1_5?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-5
+                          - generic [ref=f40e668]:
+                            - generic [ref=f40e669]: Price, product page
+                            - 'link "INR 855.65 Print List Price: INR 4,377.24 Print List Price: INR 4,377.24" [ref=f40e670] [cursor=pointer]':
+                              - /url: /NCCCO-Mobile-Crane-Operator-2026-2027-ebook/dp/B0GPN3P97Z/ref=sr_1_5?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-5
+                              - generic [ref=f40e671]:
+                                - generic [ref=f40e672]: INR 855.65
+                                - generic [ref=f40e673]:
+                                  - text: INR
+                                  - generic [ref=f40e674]:
+                                    - text: "855"
+                                    - generic [ref=f40e675]: .
+                                  - text: "65"
+                              - generic [ref=f40e676]: "Print List Price: INR 4,377.24"
+                              - generic [ref=f40e677]:
+                                - text: "Print List Price:"
+                                - generic [ref=f40e678]:
+                                  - generic [ref=f40e679]: INR 4,377.24
+                                  - text: INR4,377.24
+                          - generic [ref=f40e684]: Available instantly
+                - listitem [ref=f40e687]:
+                  - generic [ref=f40e693]:
+                    - link [ref=f40e699] [cursor=pointer]:
+                      - /url: /NCCCO-Mobile-Crane-Operator-2026-2027/dp/B0H2Y2VFRG/ref=sr_1_6?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-6
+                    - generic [ref=f40e704]:
+                      - generic [ref=f40e705]:
+                        - link [ref=f40e706] [cursor=pointer]:
+                          - /url: /NCCCO-Mobile-Crane-Operator-2026-2027/dp/B0H2Y2VFRG/ref=sr_1_6?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-6
+                          - 'heading "NCCCO Mobile Crane Operator Study Guide 2026-2027: Covers: Core · TLL · LBC · LBT · TSS · Wire Rope · Rigging · Load Charts- 1100 Practice Questions including 7 Practice tests and 350 flash cards" [level=2] [ref=f40e707]'
+                        - generic [ref=f40e708]: by NUTSHELL PUBLISHING | May 25, 2026
+                      - generic [ref=f40e712]:
+                        - generic [ref=f40e713]:
+                          - link "Paperback" [ref=f40e715] [cursor=pointer]:
+                            - /url: /NCCCO-Mobile-Crane-Operator-2026-2027/dp/B0H2Y2VFRG/ref=sr_1_6?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-6
+                          - generic [ref=f40e717]:
+                            - generic [ref=f40e718]: Price, product page
+                            - link "INR 4,853.13" [ref=f40e719] [cursor=pointer]:
+                              - /url: /NCCCO-Mobile-Crane-Operator-2026-2027/dp/B0H2Y2VFRG/ref=sr_1_6?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-6
+                              - generic [ref=f40e720]:
+                                - generic [ref=f40e721]: INR 4,853.13
+                                - generic [ref=f40e722]:
+                                  - text: INR
+                                  - generic [ref=f40e723]:
+                                    - text: 4,853
+                                    - generic [ref=f40e724]: .
+                                  - text: "13"
+                        - generic [ref=f40e725]:
+                          - generic [ref=f40e726]: INR 1,491.44 delivery Aug 17 - 21
+                          - generic [ref=f40e732]: Ships to India
+                        - generic [ref=f40e746] [cursor=pointer]:
+                          - button "Add to cart" [ref=f40e747]
+                          - generic [ref=f40e748]: Add to cart
+                - listitem [ref=f40e751]:
+                  - generic [ref=f40e757]:
+                    - link [ref=f40e763] [cursor=pointer]:
+                      - /url: /NCCCO-MOBILE-CRANE-OPERATOR-2026-2027/dp/B0GSFH6F9H/ref=sr_1_7?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-7
+                    - generic [ref=f40e768]:
+                      - generic [ref=f40e769]:
+                        - link [ref=f40e770] [cursor=pointer]:
+                          - /url: /NCCCO-MOBILE-CRANE-OPERATOR-2026-2027/dp/B0GSFH6F9H/ref=sr_1_7?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-7
+                          - 'heading "NCCCO MOBILE CRANE OPERATOR STUDY GUIDE 2026-2027: Practice Exercises, Review Questions, and Guided Explanations for Self Assessment with 900 Questions and Answer" [level=2] [ref=f40e771]'
+                        - generic [ref=f40e773]:
+                          - text: by
+                          - link "Fisher Levi" [ref=f40e774] [cursor=pointer]:
+                            - /url: /Fisher-Levi/e/B0FPPTQ27Y?ref=sr_ntt_srch_lnk_7&qid=1786353611&sr=1-7
+                          - text: "| Mar 12, 2026"
+                      - generic [ref=f40e777]:
+                        - generic [ref=f40e778]:
+                          - link "Paperback" [ref=f40e780] [cursor=pointer]:
+                            - /url: /NCCCO-MOBILE-CRANE-OPERATOR-2026-2027/dp/B0GSFH6F9H/ref=sr_1_7?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-7
+                          - generic [ref=f40e782]:
+                            - generic [ref=f40e783]: Price, product page
+                            - link "INR 3,425.46" [ref=f40e784] [cursor=pointer]:
+                              - /url: /NCCCO-MOBILE-CRANE-OPERATOR-2026-2027/dp/B0GSFH6F9H/ref=sr_1_7?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-7
+                              - generic [ref=f40e785]:
+                                - generic [ref=f40e786]: INR 3,425.46
+                                - generic [ref=f40e787]:
+                                  - text: INR
+                                  - generic [ref=f40e788]:
+                                    - text: 3,425
+                                    - generic [ref=f40e789]: .
+                                  - text: "46"
+                        - generic [ref=f40e790]:
+                          - generic [ref=f40e791]: INR 1,105.97 delivery Aug 17 - 21
+                          - generic [ref=f40e797]: Ships to India
+                        - generic [ref=f40e811] [cursor=pointer]:
+                          - button "Add to cart" [ref=f40e812]
+                          - generic [ref=f40e813]: Add to cart
+                        - generic [ref=f40e816]:
+                          - separator [ref=f40e817]
+                          - link "Kindle" [ref=f40e819] [cursor=pointer]:
+                            - /url: /NCCCO-MOBILE-CRANE-OPERATOR-2026-2027-ebook/dp/B0GSC5V9RB/ref=sr_1_7?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-7
+                          - generic [ref=f40e821]:
+                            - generic [ref=f40e822]: Price, product page
+                            - 'link "INR 2,854.39 Print List Price: INR 3,425.46 Print List Price: INR 3,425.46" [ref=f40e823] [cursor=pointer]':
+                              - /url: /NCCCO-MOBILE-CRANE-OPERATOR-2026-2027-ebook/dp/B0GSC5V9RB/ref=sr_1_7?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-7
+                              - generic [ref=f40e824]:
+                                - generic [ref=f40e825]: INR 2,854.39
+                                - generic [ref=f40e826]:
+                                  - text: INR
+                                  - generic [ref=f40e827]:
+                                    - text: 2,854
+                                    - generic [ref=f40e828]: .
+                                  - text: "39"
+                              - generic [ref=f40e829]: "Print List Price: INR 3,425.46"
+                              - generic [ref=f40e830]:
+                                - text: "Print List Price:"
+                                - generic [ref=f40e831]:
+                                  - generic [ref=f40e832]: INR 3,425.46
+                                  - text: INR3,425.46
+                          - generic [ref=f40e837]: Available instantly
+                - listitem [ref=f40e840]:
+                  - generic [ref=f40e846]:
+                    - link [ref=f40e852] [cursor=pointer]:
+                      - /url: /NCCCO-MOBILE-CRANE-OPERATOR-2026-2027/dp/B0H38ZX1J5/ref=sr_1_8?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-8
+                    - generic [ref=f40e857]:
+                      - generic [ref=f40e858]:
+                        - link [ref=f40e859] [cursor=pointer]:
+                          - /url: /NCCCO-MOBILE-CRANE-OPERATOR-2026-2027/dp/B0H38ZX1J5/ref=sr_1_8?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-8
+                          - 'heading "NCCCO MOBILE CRANE OPERATOR STUDY GUIDE 2026-2027: Mobile Crane Prep for Site, Operations, Technical Knowledge, Load Charts, TLL, TSS, LAT, 800 Practice Questions, and Detailed Answers" [level=2] [ref=f40e860]'
+                        - generic [ref=f40e861]: by Eduvello Publishing | May 28, 2026
+                      - generic [ref=f40e865]:
+                        - generic [ref=f40e866]:
+                          - link "Paperback" [ref=f40e868] [cursor=pointer]:
+                            - /url: /NCCCO-MOBILE-CRANE-OPERATOR-2026-2027/dp/B0H38ZX1J5/ref=sr_1_8?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-8
+                          - generic [ref=f40e870]:
+                            - generic [ref=f40e871]: Price, product page
+                            - 'link "INR 4,314.42 List: INR 4,757.95 List: INR 4,757.95" [ref=f40e872] [cursor=pointer]':
+                              - /url: /NCCCO-MOBILE-CRANE-OPERATOR-2026-2027/dp/B0H38ZX1J5/ref=sr_1_8?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-8
+                              - generic [ref=f40e873]:
+                                - generic [ref=f40e874]: INR 4,314.42
+                                - generic [ref=f40e875]:
+                                  - text: INR
+                                  - generic [ref=f40e876]:
+                                    - text: 4,314
+                                    - generic [ref=f40e877]: .
+                                  - text: "42"
+                              - generic [ref=f40e878]: "List: INR 4,757.95"
+                              - generic [ref=f40e879]:
+                                - text: "List:"
+                                - generic [ref=f40e880]:
+                                  - generic [ref=f40e881]: INR 4,757.95
+                                  - text: INR4,757.95
+                        - generic [ref=f40e882]:
+                          - generic [ref=f40e883]: INR 1,145.94 delivery Aug 17 - 21
+                          - generic [ref=f40e889]: Ships to India
+                        - generic [ref=f40e903] [cursor=pointer]:
+                          - button "Add to cart" [ref=f40e904]
+                          - generic [ref=f40e905]: Add to cart
+                - listitem [ref=f40e908]:
+                  - generic [ref=f40e914]:
+                    - link [ref=f40e920] [cursor=pointer]:
+                      - /url: /Mobile-Crane-Operator-Certification-Exam-ebook/dp/B0H9NCMP3N/ref=sr_1_9?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-9
+                    - generic [ref=f40e925]:
+                      - generic [ref=f40e926]:
+                        - link [ref=f40e927] [cursor=pointer]:
+                          - /url: /Mobile-Crane-Operator-Certification-Exam-ebook/dp/B0H9NCMP3N/ref=sr_1_9?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-9
+                          - 'heading "Mobile Crane Operator Certification Exam Prep: An Independent Study Guide for the Core Exam, Specialty Certifications, Rigging, Jobsite Safety, and Practical Assessment Not Affiliated with or Endors" [level=2] [ref=f40e928]'
+                        - generic [ref=f40e930]:
+                          - text: by
+                          - link "D.J. Carter Blake" [ref=f40e931] [cursor=pointer]:
+                            - /url: /D-J-Carter-Blake/e/B0H4BHNFSS?ref=sr_ntt_srch_lnk_9&qid=1786353611&sr=1-9
+                          - text: "| Jul 20, 2026"
+                      - generic [ref=f40e934]:
+                        - generic [ref=f40e935]:
+                          - link "Kindle" [ref=f40e937] [cursor=pointer]:
+                            - /url: /Mobile-Crane-Operator-Certification-Exam-ebook/dp/B0H9NCMP3N/ref=sr_1_9?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-9
+                          - generic [ref=f40e939]:
+                            - generic [ref=f40e940]: Price, product page
+                            - link "INR 0.00" [ref=f40e941] [cursor=pointer]:
+                              - /url: /Mobile-Crane-Operator-Certification-Exam-ebook/dp/B0H9NCMP3N/ref=sr_1_9?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-9
+                              - generic [ref=f40e942]:
+                                - generic [ref=f40e943]: INR 0.00
+                                - generic [ref=f40e944]:
+                                  - text: INR
+                                  - generic [ref=f40e945]:
+                                    - text: "0"
+                                    - generic [ref=f40e946]: .
+                                  - text: "00"
+                            - img "Kindle Unlimited" [ref=f40e948]
+                          - generic [ref=f40e949]:
+                            - text: Free with Kindle Unlimited membership
+                            - link "Join Now" [ref=f40e950] [cursor=pointer]:
+                              - /url: /kindle-dbs/ku2?passThroughAsin=B0H9NCMP3N&ref_=mbs_ku_lp
+                        - generic [ref=f40e951]: Available instantly
+                        - generic [ref=f40e957]: Or INR 950.83 to buy
+                        - generic [ref=f40e961]:
+                          - separator [ref=f40e962]
+                          - link "Paperback" [ref=f40e964] [cursor=pointer]:
+                            - /url: /Mobile-Crane-Operator-Certification-Exam/dp/B0H9LB7J8K/ref=sr_1_9?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-9
+                          - generic [ref=f40e966]:
+                            - generic [ref=f40e967]: Price, product page
+                            - link "INR 3,425.46" [ref=f40e968] [cursor=pointer]:
+                              - /url: /Mobile-Crane-Operator-Certification-Exam/dp/B0H9LB7J8K/ref=sr_1_9?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-9
+                              - generic [ref=f40e969]:
+                                - generic [ref=f40e970]: INR 3,425.46
+                                - generic [ref=f40e971]:
+                                  - text: INR
+                                  - generic [ref=f40e972]:
+                                    - text: 3,425
+                                    - generic [ref=f40e973]: .
+                                  - text: "46"
+                          - generic [ref=f40e974]: INR 1,193.53 delivery Aug 17 - 21
+                          - generic [ref=f40e980]: Ships to India
+                - listitem [ref=f40e983]:
+                  - generic [ref=f40e989]:
+                    - link [ref=f40e995] [cursor=pointer]:
+                      - /url: /Mobile-Crane-Operator-Study-Guide-ebook/dp/B0H9X6PLSL/ref=sr_1_10?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-10
+                    - generic [ref=f40e1000]:
+                      - generic [ref=f40e1001]:
+                        - link [ref=f40e1002] [cursor=pointer]:
+                          - /url: /Mobile-Crane-Operator-Study-Guide-ebook/dp/B0H9X6PLSL/ref=sr_1_10?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-10
+                          - 'heading "Mobile Crane Operator Study Guide: Complete Exam Prep for the NCCCO Written Certification Exams Core, TLL, TSS and Lattice Boom, Load Chart Mastery and 900+ Explained Practice Questions" [level=2] [ref=f40e1003]'
+                        - generic [ref=f40e1005]:
+                          - text: by
+                          - link "Raymond T McCabe" [ref=f40e1006] [cursor=pointer]:
+                            - /url: /Raymond-T-McCabe/e/B0H4VC56P7?ref=sr_ntt_srch_lnk_10&qid=1786353611&sr=1-10
+                          - text: "| Jul 22, 2026"
+                      - generic [ref=f40e1009]:
+                        - generic [ref=f40e1010]:
+                          - link "Kindle" [ref=f40e1012] [cursor=pointer]:
+                            - /url: /Mobile-Crane-Operator-Study-Guide-ebook/dp/B0H9X6PLSL/ref=sr_1_10?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-10
+                          - generic [ref=f40e1014]:
+                            - generic [ref=f40e1015]: Price, product page
+                            - link "INR 0.00" [ref=f40e1016] [cursor=pointer]:
+                              - /url: /Mobile-Crane-Operator-Study-Guide-ebook/dp/B0H9X6PLSL/ref=sr_1_10?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-10
+                              - generic [ref=f40e1017]:
+                                - generic [ref=f40e1018]: INR 0.00
+                                - generic [ref=f40e1019]:
+                                  - text: INR
+                                  - generic [ref=f40e1020]:
+                                    - text: "0"
+                                    - generic [ref=f40e1021]: .
+                                  - text: "00"
+                            - img "Kindle Unlimited" [ref=f40e1023]
+                          - generic [ref=f40e1024]:
+                            - text: Free with Kindle Unlimited membership
+                            - link "Join Now" [ref=f40e1025] [cursor=pointer]:
+                              - /url: /kindle-dbs/ku2?passThroughAsin=B0H9X6PLSL&ref_=mbs_ku_lp
+                        - generic [ref=f40e1026]: Available instantly
+                        - generic [ref=f40e1032]: Or INR 1,194.48 to buy
+                        - generic [ref=f40e1036]:
+                          - separator [ref=f40e1037]
+                          - link "Paperback" [ref=f40e1039] [cursor=pointer]:
+                            - /url: /Mobile-Crane-Operator-Study-Guide/dp/B0HB3FNZZS/ref=sr_1_10?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-10
+                          - generic [ref=f40e1041]:
+                            - generic [ref=f40e1042]: Price, product page
+                            - link "INR 3,806.17" [ref=f40e1043] [cursor=pointer]:
+                              - /url: /Mobile-Crane-Operator-Study-Guide/dp/B0HB3FNZZS/ref=sr_1_10?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-10
+                              - generic [ref=f40e1044]:
+                                - generic [ref=f40e1045]: INR 3,806.17
+                                - generic [ref=f40e1046]:
+                                  - text: INR
+                                  - generic [ref=f40e1047]:
+                                    - text: 3,806
+                                    - generic [ref=f40e1048]: .
+                                  - text: "17"
+                          - generic [ref=f40e1049]: INR 1,649.43 delivery Aug 17 - 21
+                          - generic [ref=f40e1055]: Ships to India
+                - listitem [ref=f40e1058]:
+                  - generic [ref=f40e1064]:
+                    - link [ref=f40e1070] [cursor=pointer]:
+                      - /url: /NCCCO-Mobile-Crane-Operator-Certification-ebook/dp/B0H7FPDN17/ref=sr_1_11?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-11
+                    - generic [ref=f40e1075]:
+                      - generic [ref=f40e1076]:
+                        - link [ref=f40e1077] [cursor=pointer]:
+                          - /url: /NCCCO-Mobile-Crane-Operator-Certification-ebook/dp/B0H7FPDN17/ref=sr_1_11?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-11
+                          - 'heading "NCCCO Mobile Crane Operator Certification Study Guide: The Complete Exam Prep System with 490+ Practice Questions, Load Chart Mastery, and Step-by-Step Calculations to Pass on Your First Attempt" [level=2] [ref=f40e1078]'
+                        - generic [ref=f40e1079]: by Sebastian Crowe | Jul 2, 2026
+                      - generic [ref=f40e1083]:
+                        - generic [ref=f40e1084]:
+                          - link "Kindle Edition" [ref=f40e1086] [cursor=pointer]:
+                            - /url: /NCCCO-Mobile-Crane-Operator-Certification-ebook/dp/B0H7FPDN17/ref=sr_1_11?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-11
+                          - generic [ref=f40e1088]:
+                            - generic [ref=f40e1089]: Price, product page
+                            - link "INR 1,617.07" [ref=f40e1090] [cursor=pointer]:
+                              - /url: /NCCCO-Mobile-Crane-Operator-Certification-ebook/dp/B0H7FPDN17/ref=sr_1_11?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-11
+                              - generic [ref=f40e1091]:
+                                - generic [ref=f40e1092]: INR 1,617.07
+                                - generic [ref=f40e1093]:
+                                  - text: INR
+                                  - generic [ref=f40e1094]:
+                                    - text: 1,617
+                                    - generic [ref=f40e1095]: .
+                                  - text: "07"
+                        - generic [ref=f40e1096]: Available instantly
+                - listitem [ref=f40e1104]:
+                  - generic [ref=f40e1110]:
+                    - link [ref=f40e1116] [cursor=pointer]:
+                      - /url: /Crane-Operator-Certification-Exam-Prep-ebook/dp/B0GWWFDMC5/ref=sr_1_12?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-12
+                    - generic [ref=f40e1121]:
+                      - generic [ref=f40e1122]:
+                        - link [ref=f40e1123] [cursor=pointer]:
+                          - /url: /Crane-Operator-Certification-Exam-Prep-ebook/dp/B0GWWFDMC5/ref=sr_1_12?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-12
+                          - 'heading "Crane Operator Certification Exam Prep 2026: Complete NCCCO Study Guide and Practice Tests for Load Charts, Rigging, Signal Person Skills, OSHA Safety, ... The First Time (Licensing Exam Prep Series)" [level=2] [ref=f40e1124]'
+                        - generic [ref=f40e1126]:
+                          - 'link "Part of: Licensing Exam Prep Series (8 books)" [ref=f40e1127] [cursor=pointer]':
+                            - /url: /dp/B0CW1F8R59?binding=kindle_edition&searchxofy=true&ref_=dbs_s_bs_series_rwt_tkin&qid=1786353611&sr=1-12
+                          - text: "| by"
+                          - link "Jared Stroud" [ref=f40e1128] [cursor=pointer]:
+                            - /url: /Jared-Stroud/e/B0GVRBY8QR?ref=sr_ntt_srch_lnk_12&qid=1786353611&sr=1-12
+                          - text: "| Apr 11, 2026"
+                      - generic [ref=f40e1130]:
+                        - text: "5.0"
+                        - button "5.0 out of 5 stars, rating details" [ref=f40e1132] [cursor=pointer]:
+                          - generic [ref=f40e1133]: 5.0 out of 5 stars
+                        - link "1 ratings" [ref=f40e1138] [cursor=pointer]:
+                          - /url: /Crane-Operator-Certification-Exam-Prep-ebook/dp/B0GWWFDMC5/ref=sr_1_12?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-12#customerReviews
+                          - text: (1)
+                      - generic [ref=f40e1141]:
+                        - generic [ref=f40e1142]:
+                          - link "Kindle" [ref=f40e1144] [cursor=pointer]:
+                            - /url: /Crane-Operator-Certification-Exam-Prep-ebook/dp/B0GWWFDMC5/ref=sr_1_12?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-12
+                          - generic [ref=f40e1146]:
+                            - generic [ref=f40e1147]: Price, product page
+                            - link "INR 0.00" [ref=f40e1148] [cursor=pointer]:
+                              - /url: /Crane-Operator-Certification-Exam-Prep-ebook/dp/B0GWWFDMC5/ref=sr_1_12?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-12
+                              - generic [ref=f40e1149]:
+                                - generic [ref=f40e1150]: INR 0.00
+                                - generic [ref=f40e1151]:
+                                  - text: INR
+                                  - generic [ref=f40e1152]:
+                                    - text: "0"
+                                    - generic [ref=f40e1153]: .
+                                  - text: "00"
+                            - img "Kindle Unlimited" [ref=f40e1155]
+                          - generic [ref=f40e1156]:
+                            - text: Free with Kindle Unlimited membership
+                            - link "Join Now" [ref=f40e1157] [cursor=pointer]:
+                              - /url: /kindle-dbs/ku2?passThroughAsin=B0GWWFDMC5&ref_=mbs_ku_lp
+                        - generic [ref=f40e1158]: Available instantly
+                        - generic [ref=f40e1164]: Or INR 284.58 to buy
+                - listitem [ref=f40e1168]:
+                  - generic [ref=f40e1174]:
+                    - link [ref=f40e1180] [cursor=pointer]:
+                      - /url: /Tower-Crane-Operator-Certification-2026-2027/dp/B0GWCCG6JH/ref=sr_1_13?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-13
+                    - generic [ref=f40e1185]:
+                      - generic [ref=f40e1186]:
+                        - link [ref=f40e1187] [cursor=pointer]:
+                          - /url: /Tower-Crane-Operator-Certification-2026-2027/dp/B0GWCCG6JH/ref=sr_1_13?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-13
+                          - 'heading "Tower Crane Operator Certification Study Guide 2026-2027: Complete NCCCO Exam Prep with Practice Questions, Load Charts & Detailed Explanations (Crane & Rigging Certification Exam Prep)" [level=2] [ref=f40e1188]'
+                        - generic [ref=f40e1190]:
+                          - 'link "Part of: Crane & Rigging Certification Exam Prep (6 books)" [ref=f40e1191] [cursor=pointer]':
+                            - /url: /dp/B0H3J39GW4?binding=paperback&searchxofy=true&ref_=dbs_s_bs_series_rwt_tpbk&qid=1786353611&sr=1-13
+                          - text: "| by"
+                          - link "Kuon Dynamics" [ref=f40e1192] [cursor=pointer]:
+                            - /url: /Kuon-Dynamics/e/B0GN8XLKMJ?ref=sr_ntt_srch_lnk_13&qid=1786353611&sr=1-13
+                          - text: "| Apr 6, 2026"
+                      - generic [ref=f40e1194]:
+                        - text: "3.0"
+                        - button "3.0 out of 5 stars, rating details" [ref=f40e1196] [cursor=pointer]:
+                          - generic [ref=f40e1197]: 3.0 out of 5 stars
+                        - link "1 ratings" [ref=f40e1202] [cursor=pointer]:
+                          - /url: /Tower-Crane-Operator-Certification-2026-2027/dp/B0GWCCG6JH/ref=sr_1_13?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-13#customerReviews
+                          - text: (1)
+                      - generic [ref=f40e1205]:
+                        - generic [ref=f40e1206]:
+                          - link "Paperback" [ref=f40e1208] [cursor=pointer]:
+                            - /url: /Tower-Crane-Operator-Certification-2026-2027/dp/B0GWCCG6JH/ref=sr_1_13?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-13
+                          - generic [ref=f40e1210]:
+                            - generic [ref=f40e1211]: Price, product page
+                            - link "INR 3,330.28" [ref=f40e1212] [cursor=pointer]:
+                              - /url: /Tower-Crane-Operator-Certification-2026-2027/dp/B0GWCCG6JH/ref=sr_1_13?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-13
+                              - generic [ref=f40e1213]:
+                                - generic [ref=f40e1214]: INR 3,330.28
+                                - generic [ref=f40e1215]:
+                                  - text: INR
+                                  - generic [ref=f40e1216]:
+                                    - text: 3,330
+                                    - generic [ref=f40e1217]: .
+                                  - text: "28"
+                        - generic [ref=f40e1218]:
+                          - generic [ref=f40e1219]: INR 1,164.98 delivery Aug 17 - 21
+                          - generic [ref=f40e1225]: Ships to India
+                        - generic [ref=f40e1239] [cursor=pointer]:
+                          - button "Add to cart" [ref=f40e1240]
+                          - generic [ref=f40e1241]: Add to cart
+                        - generic [ref=f40e1244]:
+                          - separator [ref=f40e1245]
+                          - link "Kindle" [ref=f40e1247] [cursor=pointer]:
+                            - /url: /Tower-Crane-Operator-Certification-2026-2027-ebook/dp/B0CW1JXS3T/ref=sr_1_13?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-13
+                          - generic [ref=f40e1249]:
+                            - generic [ref=f40e1250]: Price, product page
+                            - 'link "INR 2,497.47 Print List Price: INR 3,330.28 Print List Price: INR 3,330.28" [ref=f40e1251] [cursor=pointer]':
+                              - /url: /Tower-Crane-Operator-Certification-2026-2027-ebook/dp/B0CW1JXS3T/ref=sr_1_13?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-13
+                              - generic [ref=f40e1252]:
+                                - generic [ref=f40e1253]: INR 2,497.47
+                                - generic [ref=f40e1254]:
+                                  - text: INR
+                                  - generic [ref=f40e1255]:
+                                    - text: 2,497
+                                    - generic [ref=f40e1256]: .
+                                  - text: "47"
+                              - generic [ref=f40e1257]: "Print List Price: INR 3,330.28"
+                              - generic [ref=f40e1258]:
+                                - text: "Print List Price:"
+                                - generic [ref=f40e1259]:
+                                  - generic [ref=f40e1260]: INR 3,330.28
+                                  - text: INR3,330.28
+                          - generic [ref=f40e1265]: Available instantly
+                - listitem [ref=f40e1268]:
+                  - generic [ref=f40e1274]:
+                    - link [ref=f40e1280] [cursor=pointer]:
+                      - /url: /NCCCO-MOBILE-CRANE-OPERATOR-CERTIFICATION-ebook/dp/B0H4X1WVKC/ref=sr_1_14?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-14
+                    - generic [ref=f40e1285]:
+                      - generic [ref=f40e1286]:
+                        - link [ref=f40e1287] [cursor=pointer]:
+                          - /url: /NCCCO-MOBILE-CRANE-OPERATOR-CERTIFICATION-ebook/dp/B0H4X1WVKC/ref=sr_1_14?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-14
+                          - 'heading "NCCCO MOBILE CRANE OPERATOR CERTIFICATION EXAM GUIDE: Safety Rules, 5 Teaching-First Questions Practice Tests, Crash-Course Rationales, And Pass-Ready Workflows" [level=2] [ref=f40e1288]'
+                        - generic [ref=f40e1289]: by KENDRICK MARK | Jun 14, 2026
+                      - generic [ref=f40e1293]:
+                        - generic [ref=f40e1294]:
+                          - link "Kindle" [ref=f40e1296] [cursor=pointer]:
+                            - /url: /NCCCO-MOBILE-CRANE-OPERATOR-CERTIFICATION-ebook/dp/B0H4X1WVKC/ref=sr_1_14?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-14
+                          - generic [ref=f40e1298]:
+                            - generic [ref=f40e1299]: Price, product page
+                            - link "INR 2,854.39" [ref=f40e1300] [cursor=pointer]:
+                              - /url: /NCCCO-MOBILE-CRANE-OPERATOR-CERTIFICATION-ebook/dp/B0H4X1WVKC/ref=sr_1_14?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-14
+                              - generic [ref=f40e1301]:
+                                - generic [ref=f40e1302]: INR 2,854.39
+                                - generic [ref=f40e1303]:
+                                  - text: INR
+                                  - generic [ref=f40e1304]:
+                                    - text: 2,854
+                                    - generic [ref=f40e1305]: .
+                                  - text: "39"
+                        - generic [ref=f40e1306]: Available instantly
+                        - generic [ref=f40e1314]:
+                          - separator [ref=f40e1315]
+                          - link "Paperback" [ref=f40e1317] [cursor=pointer]:
+                            - /url: /NCCCO-MOBILE-CRANE-OPERATOR-CERTIFICATION/dp/B0H58GLJSK/ref=sr_1_14?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-14
+                          - generic [ref=f40e1319]:
+                            - generic [ref=f40e1320]: Price, product page
+                            - link "INR 4,757.95" [ref=f40e1321] [cursor=pointer]:
+                              - /url: /NCCCO-MOBILE-CRANE-OPERATOR-CERTIFICATION/dp/B0H58GLJSK/ref=sr_1_14?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-14
+                              - generic [ref=f40e1322]:
+                                - generic [ref=f40e1323]: INR 4,757.95
+                                - generic [ref=f40e1324]:
+                                  - text: INR
+                                  - generic [ref=f40e1325]:
+                                    - text: 4,757
+                                    - generic [ref=f40e1326]: .
+                                  - text: "95"
+                          - generic [ref=f40e1327]: INR 1,493.34 delivery Aug 17 - 21
+                          - generic [ref=f40e1333]: Ships to India
+                - listitem [ref=f40e1336]:
+                  - generic [ref=f40e1342]:
+                    - link [ref=f40e1348] [cursor=pointer]:
+                      - /url: /NCCCO-Mobile-Crane-Operator-2026-2027-ebook/dp/B0H9FMHM98/ref=sr_1_15?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-15
+                    - generic [ref=f40e1353]:
+                      - generic [ref=f40e1354]:
+                        - link [ref=f40e1355] [cursor=pointer]:
+                          - /url: /NCCCO-Mobile-Crane-Operator-2026-2027-ebook/dp/B0H9FMHM98/ref=sr_1_15?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-15
+                          - 'heading "The NCCCO Mobile Crane Operator Exam Bible 2026-2027: Complete 5-in-1 Study System for Core + TLL + TSS + LBC + LBT + BTF Written Exams | Get Certified in 2 Weeks | 2,200+ Practice Questions, 19 Mock" [level=2] [ref=f40e1356]'
+                        - generic [ref=f40e1357]: by Kingpin Press | Jul 18, 2026
+                      - generic [ref=f40e1361]:
+                        - generic [ref=f40e1362]:
+                          - link "Kindle" [ref=f40e1364] [cursor=pointer]:
+                            - /url: /NCCCO-Mobile-Crane-Operator-2026-2027-ebook/dp/B0H9FMHM98/ref=sr_1_15?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-15
+                          - generic [ref=f40e1366]:
+                            - generic [ref=f40e1367]: Price, product page
+                            - link "INR 0.00" [ref=f40e1368] [cursor=pointer]:
+                              - /url: /NCCCO-Mobile-Crane-Operator-2026-2027-ebook/dp/B0H9FMHM98/ref=sr_1_15?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-15
+                              - generic [ref=f40e1369]:
+                                - generic [ref=f40e1370]: INR 0.00
+                                - generic [ref=f40e1371]:
+                                  - text: INR
+                                  - generic [ref=f40e1372]:
+                                    - text: "0"
+                                    - generic [ref=f40e1373]: .
+                                  - text: "00"
+                            - img "Kindle Unlimited" [ref=f40e1375]
+                          - generic [ref=f40e1376]:
+                            - text: Free with Kindle Unlimited membership
+                            - link "Join Now" [ref=f40e1377] [cursor=pointer]:
+                              - /url: /kindle-dbs/ku2?passThroughAsin=B0H9FMHM98&ref_=mbs_ku_lp
+                        - generic [ref=f40e1378]: Available instantly
+                        - generic [ref=f40e1384]: Or INR 1,902.61 to buy
+                        - generic [ref=f40e1387]:
+                          - generic [ref=f40e1388]:
+                            - separator [ref=f40e1389]
+                            - link "Hardcover" [ref=f40e1391] [cursor=pointer]:
+                              - /url: /NCCCO-Mobile-Crane-Operator-2026-2027/dp/B0H9L6JTJK/ref=sr_1_15?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-15
+                            - generic [ref=f40e1393]:
+                              - generic [ref=f40e1394]: Price, product page
+                              - link "INR 5,709.73" [ref=f40e1395] [cursor=pointer]:
+                                - /url: /NCCCO-Mobile-Crane-Operator-2026-2027/dp/B0H9L6JTJK/ref=sr_1_15?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-15
+                                - generic [ref=f40e1396]:
+                                  - generic [ref=f40e1397]: INR 5,709.73
+                                  - generic [ref=f40e1398]:
+                                    - text: INR
+                                    - generic [ref=f40e1399]:
+                                      - text: 5,709
+                                      - generic [ref=f40e1400]: .
+                                    - text: "73"
+                            - generic [ref=f40e1401]: INR 1,580.91 delivery Mon, Aug 24
+                            - generic [ref=f40e1407]: Ships to India
+                          - generic [ref=f40e1408]:
+                            - separator [ref=f40e1409]
+                            - link "Paperback" [ref=f40e1411] [cursor=pointer]:
+                              - /url: /NCCCO-Mobile-Crane-Operator-2026-2027/dp/B0H9FS8K44/ref=sr_1_15?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-15
+                            - generic [ref=f40e1413]:
+                              - generic [ref=f40e1414]: Price, product page
+                              - link "INR 4,377.24" [ref=f40e1415] [cursor=pointer]:
+                                - /url: /NCCCO-Mobile-Crane-Operator-2026-2027/dp/B0H9FS8K44/ref=sr_1_15?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-15
+                                - generic [ref=f40e1416]:
+                                  - generic [ref=f40e1417]: INR 4,377.24
+                                  - generic [ref=f40e1418]:
+                                    - text: INR
+                                    - generic [ref=f40e1419]:
+                                      - text: 4,377
+                                      - generic [ref=f40e1420]: .
+                                    - text: "24"
+                            - generic [ref=f40e1421]: INR 1,600.89 delivery Aug 17 - 21
+                            - generic [ref=f40e1427]: Ships to India
+                - listitem [ref=f40e1430]:
+                  - generic [ref=f40e1436]:
+                    - link [ref=f40e1442] [cursor=pointer]:
+                      - /url: /NCCCO-Tower-Crane-Operator-Study-ebook/dp/B0H22FS1W2/ref=sr_1_16?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-16
+                    - generic [ref=f40e1447]:
+                      - generic [ref=f40e1448]:
+                        - link [ref=f40e1449] [cursor=pointer]:
+                          - /url: /NCCCO-Tower-Crane-Operator-Study-ebook/dp/B0H22FS1W2/ref=sr_1_16?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-16
+                          - 'heading "NCCCO Tower Crane Operator Study Guide: Complete TWR Certification Prep with 300+ Practice Questions, Load Charts, Erection & Dismantling" [level=2] [ref=f40e1450]'
+                        - generic [ref=f40e1451]: by ClearScore Guides | May 16, 2026
+                      - generic [ref=f40e1455]:
+                        - generic [ref=f40e1456]:
+                          - link "Kindle" [ref=f40e1458] [cursor=pointer]:
+                            - /url: /NCCCO-Tower-Crane-Operator-Study-ebook/dp/B0H22FS1W2/ref=sr_1_16?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-16
+                          - generic [ref=f40e1460]:
+                            - generic [ref=f40e1461]: Price, product page
+                            - 'link "INR 2,854.39 Print List Price: INR 4,757.95 Print List Price: INR 4,757.95" [ref=f40e1462] [cursor=pointer]':
+                              - /url: /NCCCO-Tower-Crane-Operator-Study-ebook/dp/B0H22FS1W2/ref=sr_1_16?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-16
+                              - generic [ref=f40e1463]:
+                                - generic [ref=f40e1464]: INR 2,854.39
+                                - generic [ref=f40e1465]:
+                                  - text: INR
+                                  - generic [ref=f40e1466]:
+                                    - text: 2,854
+                                    - generic [ref=f40e1467]: .
+                                  - text: "39"
+                              - generic [ref=f40e1468]: "Print List Price: INR 4,757.95"
+                              - generic [ref=f40e1469]:
+                                - text: "Print List Price:"
+                                - generic [ref=f40e1470]:
+                                  - generic [ref=f40e1471]: INR 4,757.95
+                                  - text: INR4,757.95
+                        - generic [ref=f40e1472]: Available instantly
+                        - generic [ref=f40e1480]:
+                          - separator [ref=f40e1481]
+                          - link "Paperback" [ref=f40e1483] [cursor=pointer]:
+                            - /url: /NCCCO-Tower-Crane-Operator-Study/dp/B0H231F9BK/ref=sr_1_16?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-16
+                          - generic [ref=f40e1485]:
+                            - generic [ref=f40e1486]: Price, product page
+                            - link "INR 4,757.95" [ref=f40e1487] [cursor=pointer]:
+                              - /url: /NCCCO-Tower-Crane-Operator-Study/dp/B0H231F9BK/ref=sr_1_16?dib=eyJ2IjoiMSJ9.EOcHh48uEb6XEmwKfz0yFhNiRpTnC9AXE1C4raw5Fn2g8WxOsrTKEFyMxKaHbVlJpmGbzn0P8O28elbDvoraQYKS7tAm6VLBzIx86x47od4P24Sx4xamyLA9etgWL8iSwlJqFWFbPsaoilhM9-P7rjLzn_TH5NUav-8aFCijh1TAmelK3bAnOXFWxq9J3xUPeSi1NnD-qjD1n_SGtdRX9edbqGco2OsXocJzJrWDzwI._sTpfGQ9KFzoF5z91H38yKBsihm57EpIEXlOfUGFDh0&dib_tag=se&keywords=NCCCO+mobile+crane+operator+study+guide&qid=1786353611&s=books&sr=1-16
+                              - generic [ref=f40e1488]:
+                                - generic [ref=f40e1489]: INR 4,757.95
+                                - generic [ref=f40e1490]:
+                                  - text: INR
+                                  - generic [ref=f40e1491]:
+                                    - text: 4,757
+                                    - generic [ref=f40e1492]: .
+                                  - text: "95"
+                          - generic [ref=f40e1493]: INR 1,440.99 delivery Aug 17 - 21
+                          - generic [ref=f40e1499]: Ships to India
+          - navigation "pagination" [ref=f40e1504]:
+            - list [ref=f40e1506]:
+              - listitem [ref=f40e1507]:
+                - button "Previous" [disabled] [ref=f40e1509]
+              - listitem [ref=f40e1512]:
+                - button "Page 1" [ref=f40e1514]: "1"
+              - listitem [ref=f40e1515]:
+                - button "Go to page 2" [ref=f40e1517] [cursor=pointer]: "2"
+              - listitem [ref=f40e1518]:
+                - button "Go to page 3" [ref=f40e1520] [cursor=pointer]: "3"
+              - button [disabled] [ref=f40e1521]:
+                - img [ref=f40e1522]: ...
+              - button "6" [disabled] [ref=f40e1524]
+              - listitem [ref=f40e1525]:
+                - button "Go to next page, page 2" [ref=f40e1527] [cursor=pointer]: Next
+          - generic [ref=f40e1532]:
+            - separator [ref=f40e1533]
+            - generic [ref=f40e1534]:
+              - heading "Books related to your search" [ref=f40e1535]
+              - button "Leave feedback on Sponsored ad" [ref=f40e1540] [cursor=pointer]: Sponsored
+              - generic [ref=f40e1544]:
+                - generic [ref=f40e1546]:
+                  - generic:
+                    - generic:
+                      - link:
+                        - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JIwW4zzucHyc4H_d8E2ZtWkAAAGf6vjzRgEAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDEgICB4ag_4/clv1c_ek-wBPHXKrTWnuOrE7tXiFwLMKlTuQp9ecTg0xv1jcno0mWQu6pJrz8b1j-GB-mPdo75RhxS49z5LUy1DKZPTxZ3XwJ9LPeY86zAKhen1O-6-4EqbPfiUkPogvtyuAYpv1C5LsiL3jLaJ5YFAUWqjuijcNyblB1Kkulh7_Ws2pt3AQvezikbwE90Lqy5Z6gmMfxluHBCU494dGcyN07c3jkJCUZbUBqzGraXzKIbeTqklqCyOMcYCl3UXV1Aw6VvWNmrrgz7yhBfZnu0vdRWcJ4We_LsHgx3nG4yDUpY8BCBIBk3lNYMH9T7NOK1vEC1ys0wHflfNniJMj6qrTILyR0L1gVk_byozy32Fl5sZCSoLH55cJrwqA3GZj4HARs1cQBBblyPfxtD0pXgt7euM0Uk6Qc2Todl-SUpj1VAfB1Vd3z2HtYOt2mKXr-zUqMEJNA02wMQo9BgF_fLpX0jbDpJVqaLjyhAA2rdOZHKNqaqSmsdtcEAJqNpSer6XYVTgSUZe1_xlysyTvDftSC-kdItemEOxraprvK2Hf3Ng0u49bnCvDU8QeAOUet0ZSrFQBwxo6AN1w9CfSjrqpY3Mbjxu1tI1NEFdMFaNA5a7bgEwaqQbSjzb5Q8Tp0jjGj_DqZ3rYJnARxfbcCR2zYRL1Np8EIsjd6C4UlxtGLH1jNbUjUpIvGT0k7phWcfbaGbICF0nZdjn1GlsEgGIZoqPtqfx4cJrKieTWO-94-_ywLJd_BtU7AF8FknkJBfpwByPQqa2SfvCdLJjrnfKfiJII8SFlbX69s0jf4HZjWsDk7mDCqAeOERhB0PLc5qrbonWReEZuw66SM42xu9eVQDozEKeLZi-6zEGkMKsgYO8pZsBn_C2I5fMNEec-YoAJmNrJdPzE4Gv0Ghng42sVuc-fHyTuTrYD4zc3sYLjtd_eUHsirRl-NO-cWdhyT56d6GMMV6XSjETHjCpUJ94hn0vweAL7XCakajVS2NiWB3a2lEWtmVe4QIVXBUUY2HgfFFnSr9X4e4zHLbCXGEo9L7ZXxoje0NVPAmr-xfWGiPuBw2m1UkTqNwcySW4FyUfoRG-7U_FxM0CMqq5ji9QMNaiPCw9mnWi75bpzfwP8bVsFbBSzwXnD3E89CYrpuLS6fGdOgFW5qwB9FobDwun6yiPlcdN6QwHt69POeZKDYUOuvQv4--Tl6qTHfrjFgBOHClXCAlYDIJe63dx0BACY6W3u_srKAXYBAcMYhUQDh5woAPlEez4VEy72SiodfomSh1iSfHUlZMhrHmca_ZnH-9iP6qIljWJ-7_MclN-qD9A5hAsfrH-N415K7NbDgWJRivQPjZ6BkDEgU8P6WifwAcmMtLDbI4h_0QImWmIgwjEz9N5Fu7b-rRNHxJZGb57g3_n-4hSuBk7TyIONKkm5qxkCUvGiEly2OGt43ShER0OrYAP7OGpFrZiJsUKkO5odV-vOrccFok841yavhbba6gO04_GdnCSmTKxsWEjXBNCqtat8t4tktegxgVXUtK7_dRzhZE6U2DLgNeJYsKESONttWRxV6S6w-sxdC9lzndfGMYVjFTHrUyrWVcreIWwVp6hpGJjV3t_RCxve6p4fmTrNfVCBh99sJpmUo9VXlYrw68dNPepI37lqQR9Fjts5A6YssAooaaXSDZTsmvtoQEGr4Oij9x7eAJOe2Hs1mW4pOjJIRaoPnHMXNZ-ItB1Sjei_mq/https://www.amazon.com/stores/page/93A97745-09D8-452D-8F7E-D9EE93CCD206/?_encoding=UTF8&store_ref=SB_A0599549RO6C0PK062HR-A06547403LEYLDKSTVM67&pd_rd_plhdr=t&aaxitk=5af1836d5ce6aeacc128d3099610ad20&hsa_cr_id=0&lp_asins=1516716086%2C1621208621%2C151670049X&lp_query=NCCCO%20mobile%20crane%20operator%20study%20guide&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb0_bkgd&pd_rd_w=qjMAQ&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=P83E190V2EC5R1ZWZTKB&pd_rd_wg=TvV2C&pd_rd_r=5f0f0a1e-650f-40a4-899a-11df52eee959
+                      - link [ref=f40e1547] [cursor=pointer]:
+                        - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JIwW4zzucHyc4H_d8E2ZtWkAAAGf6vjzRgEAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDEgICB4ag_4/clv1c_ek-wBPHXKrTWnuOrE7tXiFwLMKlTuQp9ecTg0xv1jcno0mWQu6pJrz8b1j-GB-mPdo75RhxS49z5LUy1DKZPTxZ3XwJ9LPeY86zAKhen1O-6-4EqbPfiUkPogvtyuAYpv1C5LsiL3jLaJ5YFAUWqjuijcNyblB1Kkulh7_Ws2pt3AQvezikbwE90Lqy5Z6gmMfxluHBCU494dGcyN07c3jkJCUZbUBqzGraXzKIbeTqklqCyOMcYCl3UXV1Aw6VvWNmrrgz7yhBfZnu0vdRWcJ4We_LsHgx3nG4yDUpY8BCBIBk3lNYMH9T7NOK1vEC1ys0wHflfNniJMj6qrTILyR0L1gVk_byozy32Fl5sZCSoLH55cJrwqA3GZj4HARs1cQBBblyPfxtD0pXgt7euM0Uk6Qc2Todl-SUpj1VAfB1Vd3z2HtYOt2mKXr-zUqMEJNA02wMQo9BgF_fLpX0jbDpJVqaLjyhAA2rdOZHKNqaqSmsdtcEAJqNpSer6XYVTgSUZe1_xlysyTvDftSC-kdItemEOxraprvK2Hf3Ng0u49bnCvDU8QeAOUet0ZSrFQBwxo6AN1w9CfSjrqpY3Mbjxu1tI1NEFdMFaNA5a7bgEwaqQbSjzb5Q8Tp0jjGj_DqZ3rYJnARxfbcCR2zYRL1Np8EIsjd6C4UlxtGLH1jNbUjUpIvGT0k7phWcfbaGbICF0nZdjn1GlsEgGIZoqPtqfx4cJrKieTWO-94-_ywLJd_BtU7AF8FknkJBfpwByPQqa2SfvCdLJjrnfKfiJII8SFlbX69s0jf4HZjWsDk7mDCqAeOERhB0PLc5qrbonWReEZuw66SM42xu9eVQDozEKeLZi-6zEGkMKsgYO8pZsBn_C2I5fMNEec-YoAJmNrJdPzE4Gv0Ghng42sVuc-fHyTuTrYD4zc3sYLjtd_eUHsirRl-NO-cWdhyT56d6GMMV6XSjETHjCpUJ94hn0vweAL7XCakajVS2NiWB3a2lEWtmVe4QIVXBUUY2HgfFFnSr9X4e4zHLbCXGEo9L7ZXxoje0NVPAmr-xfWGiPuBw2m1UkTqNwcySW4FyUfoRG-7U_FxM0CMqq5ji9QMNaiPCw9mnWi75bpzfwP8bVsFbBSzwXnD3E89CYrpuLS6fGdOgFW5qwB9FobDwun6yiPlcdN6QwHt69POeZKDYUOuvQv4--Tl6qTHfrjFgBOHClXCAlYDIJe63dx0BACY6W3u_srKAXYBAcMYhUQDh5woAPlEez4VEy72SiodfomSh1iSfHUlZMhrHmca_ZnH-9iP6qIljWJ-7_MclN-qD9A5hAsfrH-N415K7NbDgWJRivQPjZ6BkDEgU8P6WifwAcmMtLDbI4h_0QImWmIgwjEz9N5Fu7b-rRNHxJZGb57g3_n-4hSuBk7TyIONKkm5qxkCUvGiEly2OGt43ShER0OrYAP7OGpFrZiJsUKkO5odV-vOrccFok841yavhbba6gO04_GdnCSmTKxsWEjXBNCqtat8t4tktegxgVXUtK7_dRzhZE6U2DLgNeJYsKESONttWRxV6S6w-sxdC9lzndfGMYVjFTHrUyrWVcreIWwVp6hpGJjV3t_RCxve6p4fmTrNfVCBh99sJpmUo9VXlYrw68dNPepI37lqQR9Fjts5A6YssAooaaXSDZTsmvtoQEGr4Oij9x7eAJOe2Hs1mW4pOjJIRaoPnHMXNZ-ItB1Sjei_mq/https://www.amazon.com/stores/page/93A97745-09D8-452D-8F7E-D9EE93CCD206/?_encoding=UTF8&store_ref=SB_A0599549RO6C0PK062HR-A06547403LEYLDKSTVM67&pd_rd_plhdr=t&aaxitk=5af1836d5ce6aeacc128d3099610ad20&hsa_cr_id=0&lp_asins=1516716086%2C1621208621%2C151670049X&lp_query=NCCCO%20mobile%20crane%20operator%20study%20guide&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb0_ls&pd_rd_w=qjMAQ&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=P83E190V2EC5R1ZWZTKB&pd_rd_wg=TvV2C&pd_rd_r=5f0f0a1e-650f-40a4-899a-11df52eee959
+                        - img "Mometrix Test Prep" [ref=f40e1548]
+                      - generic [ref=f40e1550]:
+                        - generic [ref=f40e1551]:
+                          - link [ref=f40e1552] [cursor=pointer]:
+                            - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JIwW4zzucHyc4H_d8E2ZtWkAAAGf6vjzRgEAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDEgICB4ag_4/clv1c_ek-wBPHXKrTWnuOrE7tXiFwLMKlTuQp9ecTg0xv1jcno0mWQu6pJrz8b1j-GB-mPdo75RhxS49z5LUy1DKZPTxZ3XwJ9LPeY86zAKhen1O-6-4EqbPfiUkPogvtyuAYpv1C5LsiL3jLaJ5YFAUWqjuijcNyblB1Kkulh7_Ws2pt3AQvezikbwE90Lqy5Z6gmMfxluHBCU494dGcyN07c3jkJCUZbUBqzGraXzKIbeTqklqCyOMcYCl3UXV1Aw6VvWNmrrgz7yhBfZnu0vdRWcJ4We_LsHgx3nG4yDUpY8BCBIBk3lNYMH9T7NOK1vEC1ys0wHflfNniJMj6qrTILyR0L1gVk_byozy32Fl5sZCSoLH55cJrwqA3GZj4HARs1cQBBblyPfxtD0pXgt7euM0Uk6Qc2Todl-SUpj1VAfB1Vd3z2HtYOt2mKXr-zUqMEJNA02wMQo9BgF_fLpX0jbDpJVqaLjyhAA2rdOZHKNqaqSmsdtcEAJqNpSer6XYVTgSUZe1_xlysyTvDftSC-kdItemEOxraprvK2Hf3Ng0u49bnCvDU8QeAOUet0ZSrFQBwxo6AN1w9CfSjrqpY3Mbjxu1tI1NEFdMFaNA5a7bgEwaqQbSjzb5Q8Tp0jjGj_DqZ3rYJnARxfbcCR2zYRL1Np8EIsjd6C4UlxtGLH1jNbUjUpIvGT0k7phWcfbaGbICF0nZdjn1GlsEgGIZoqPtqfx4cJrKieTWO-94-_ywLJd_BtU7AF8FknkJBfpwByPQqa2SfvCdLJjrnfKfiJII8SFlbX69s0jf4HZjWsDk7mDCqAeOERhB0PLc5qrbonWReEZuw66SM42xu9eVQDozEKeLZi-6zEGkMKsgYO8pZsBn_C2I5fMNEec-YoAJmNrJdPzE4Gv0Ghng42sVuc-fHyTuTrYD4zc3sYLjtd_eUHsirRl-NO-cWdhyT56d6GMMV6XSjETHjCpUJ94hn0vweAL7XCakajVS2NiWB3a2lEWtmVe4QIVXBUUY2HgfFFnSr9X4e4zHLbCXGEo9L7ZXxoje0NVPAmr-xfWGiPuBw2m1UkTqNwcySW4FyUfoRG-7U_FxM0CMqq5ji9QMNaiPCw9mnWi75bpzfwP8bVsFbBSzwXnD3E89CYrpuLS6fGdOgFW5qwB9FobDwun6yiPlcdN6QwHt69POeZKDYUOuvQv4--Tl6qTHfrjFgBOHClXCAlYDIJe63dx0BACY6W3u_srKAXYBAcMYhUQDh5woAPlEez4VEy72SiodfomSh1iSfHUlZMhrHmca_ZnH-9iP6qIljWJ-7_MclN-qD9A5hAsfrH-N415K7NbDgWJRivQPjZ6BkDEgU8P6WifwAcmMtLDbI4h_0QImWmIgwjEz9N5Fu7b-rRNHxJZGb57g3_n-4hSuBk7TyIONKkm5qxkCUvGiEly2OGt43ShER0OrYAP7OGpFrZiJsUKkO5odV-vOrccFok841yavhbba6gO04_GdnCSmTKxsWEjXBNCqtat8t4tktegxgVXUtK7_dRzhZE6U2DLgNeJYsKESONttWRxV6S6w-sxdC9lzndfGMYVjFTHrUyrWVcreIWwVp6hpGJjV3t_RCxve6p4fmTrNfVCBh99sJpmUo9VXlYrw68dNPepI37lqQR9Fjts5A6YssAooaaXSDZTsmvtoQEGr4Oij9x7eAJOe2Hs1mW4pOjJIRaoPnHMXNZ-ItB1Sjei_mq/https://www.amazon.com/stores/page/93A97745-09D8-452D-8F7E-D9EE93CCD206/?_encoding=UTF8&store_ref=SB_A0599549RO6C0PK062HR-A06547403LEYLDKSTVM67&pd_rd_plhdr=t&aaxitk=5af1836d5ce6aeacc128d3099610ad20&hsa_cr_id=0&lp_asins=1516716086%2C1621208621%2C151670049X&lp_query=NCCCO%20mobile%20crane%20operator%20study%20guide&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb0_bkgd&pd_rd_w=qjMAQ&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=P83E190V2EC5R1ZWZTKB&pd_rd_wg=TvV2C&pd_rd_r=5f0f0a1e-650f-40a4-899a-11df52eee959
+                          - link [ref=f40e1553] [cursor=pointer]:
+                            - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JIwW4zzucHyc4H_d8E2ZtWkAAAGf6vjzRgEAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDEgICB4ag_4/clv1c_ek-wBPHXKrTWnuOrE7tXiFwLMKlTuQp9ecTg0xv1jcno0mWQu6pJrz8b1j-GB-mPdo75RhxS49z5LUy1DKZPTxZ3XwJ9LPeY86zAKhen1O-6-4EqbPfiUkPogvtyuAYpv1C5LsiL3jLaJ5YFAUWqjuijcNyblB1Kkulh7_Ws2pt3AQvezikbwE90Lqy5Z6gmMfxluHBCU494dGcyN07c3jkJCUZbUBqzGraXzKIbeTqklqCyOMcYCl3UXV1Aw6VvWNmrrgz7yhBfZnu0vdRWcJ4We_LsHgx3nG4yDUpY8BCBIBk3lNYMH9T7NOK1vEC1ys0wHflfNniJMj6qrTILyR0L1gVk_byozy32Fl5sZCSoLH55cJrwqA3GZj4HARs1cQBBblyPfxtD0pXgt7euM0Uk6Qc2Todl-SUpj1VAfB1Vd3z2HtYOt2mKXr-zUqMEJNA02wMQo9BgF_fLpX0jbDpJVqaLjyhAA2rdOZHKNqaqSmsdtcEAJqNpSer6XYVTgSUZe1_xlysyTvDftSC-kdItemEOxraprvK2Hf3Ng0u49bnCvDU8QeAOUet0ZSrFQBwxo6AN1w9CfSjrqpY3Mbjxu1tI1NEFdMFaNA5a7bgEwaqQbSjzb5Q8Tp0jjGj_DqZ3rYJnARxfbcCR2zYRL1Np8EIsjd6C4UlxtGLH1jNbUjUpIvGT0k7phWcfbaGbICF0nZdjn1GlsEgGIZoqPtqfx4cJrKieTWO-94-_ywLJd_BtU7AF8FknkJBfpwByPQqa2SfvCdLJjrnfKfiJII8SFlbX69s0jf4HZjWsDk7mDCqAeOERhB0PLc5qrbonWReEZuw66SM42xu9eVQDozEKeLZi-6zEGkMKsgYO8pZsBn_C2I5fMNEec-YoAJmNrJdPzE4Gv0Ghng42sVuc-fHyTuTrYD4zc3sYLjtd_eUHsirRl-NO-cWdhyT56d6GMMV6XSjETHjCpUJ94hn0vweAL7XCakajVS2NiWB3a2lEWtmVe4QIVXBUUY2HgfFFnSr9X4e4zHLbCXGEo9L7ZXxoje0NVPAmr-xfWGiPuBw2m1UkTqNwcySW4FyUfoRG-7U_FxM0CMqq5ji9QMNaiPCw9mnWi75bpzfwP8bVsFbBSzwXnD3E89CYrpuLS6fGdOgFW5qwB9FobDwun6yiPlcdN6QwHt69POeZKDYUOuvQv4--Tl6qTHfrjFgBOHClXCAlYDIJe63dx0BACY6W3u_srKAXYBAcMYhUQDh5woAPlEez4VEy72SiodfomSh1iSfHUlZMhrHmca_ZnH-9iP6qIljWJ-7_MclN-qD9A5hAsfrH-N415K7NbDgWJRivQPjZ6BkDEgU8P6WifwAcmMtLDbI4h_0QImWmIgwjEz9N5Fu7b-rRNHxJZGb57g3_n-4hSuBk7TyIONKkm5qxkCUvGiEly2OGt43ShER0OrYAP7OGpFrZiJsUKkO5odV-vOrccFok841yavhbba6gO04_GdnCSmTKxsWEjXBNCqtat8t4tktegxgVXUtK7_dRzhZE6U2DLgNeJYsKESONttWRxV6S6w-sxdC9lzndfGMYVjFTHrUyrWVcreIWwVp6hpGJjV3t_RCxve6p4fmTrNfVCBh99sJpmUo9VXlYrw68dNPepI37lqQR9Fjts5A6YssAooaaXSDZTsmvtoQEGr4Oij9x7eAJOe2Hs1mW4pOjJIRaoPnHMXNZ-ItB1Sjei_mq/https://www.amazon.com/stores/page/93A97745-09D8-452D-8F7E-D9EE93CCD206/?_encoding=UTF8&store_ref=SB_A0599549RO6C0PK062HR-A06547403LEYLDKSTVM67&pd_rd_plhdr=t&aaxitk=5af1836d5ce6aeacc128d3099610ad20&hsa_cr_id=0&lp_asins=1516716086%2C1621208621%2C151670049X&lp_query=NCCCO%20mobile%20crane%20operator%20study%20guide&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb0_logo&pd_rd_w=qjMAQ&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=P83E190V2EC5R1ZWZTKB&pd_rd_wg=TvV2C&pd_rd_r=5f0f0a1e-650f-40a4-899a-11df52eee959
+                            - img "Mometrix Test Prep" [ref=f40e1555]
+                        - generic [ref=f40e1556]:
+                          - link [ref=f40e1557] [cursor=pointer]:
+                            - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JIwW4zzucHyc4H_d8E2ZtWkAAAGf6vjzRgEAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDEgICB4ag_4/clv1c_ek-wBPHXKrTWnuOrE7tXiFwLMKlTuQp9ecTg0xv1jcno0mWQu6pJrz8b1j-GB-mPdo75RhxS49z5LUy1DKZPTxZ3XwJ9LPeY86zAKhen1O-6-4EqbPfiUkPogvtyuAYpv1C5LsiL3jLaJ5YFAUWqjuijcNyblB1Kkulh7_Ws2pt3AQvezikbwE90Lqy5Z6gmMfxluHBCU494dGcyN07c3jkJCUZbUBqzGraXzKIbeTqklqCyOMcYCl3UXV1Aw6VvWNmrrgz7yhBfZnu0vdRWcJ4We_LsHgx3nG4yDUpY8BCBIBk3lNYMH9T7NOK1vEC1ys0wHflfNniJMj6qrTILyR0L1gVk_byozy32Fl5sZCSoLH55cJrwqA3GZj4HARs1cQBBblyPfxtD0pXgt7euM0Uk6Qc2Todl-SUpj1VAfB1Vd3z2HtYOt2mKXr-zUqMEJNA02wMQo9BgF_fLpX0jbDpJVqaLjyhAA2rdOZHKNqaqSmsdtcEAJqNpSer6XYVTgSUZe1_xlysyTvDftSC-kdItemEOxraprvK2Hf3Ng0u49bnCvDU8QeAOUet0ZSrFQBwxo6AN1w9CfSjrqpY3Mbjxu1tI1NEFdMFaNA5a7bgEwaqQbSjzb5Q8Tp0jjGj_DqZ3rYJnARxfbcCR2zYRL1Np8EIsjd6C4UlxtGLH1jNbUjUpIvGT0k7phWcfbaGbICF0nZdjn1GlsEgGIZoqPtqfx4cJrKieTWO-94-_ywLJd_BtU7AF8FknkJBfpwByPQqa2SfvCdLJjrnfKfiJII8SFlbX69s0jf4HZjWsDk7mDCqAeOERhB0PLc5qrbonWReEZuw66SM42xu9eVQDozEKeLZi-6zEGkMKsgYO8pZsBn_C2I5fMNEec-YoAJmNrJdPzE4Gv0Ghng42sVuc-fHyTuTrYD4zc3sYLjtd_eUHsirRl-NO-cWdhyT56d6GMMV6XSjETHjCpUJ94hn0vweAL7XCakajVS2NiWB3a2lEWtmVe4QIVXBUUY2HgfFFnSr9X4e4zHLbCXGEo9L7ZXxoje0NVPAmr-xfWGiPuBw2m1UkTqNwcySW4FyUfoRG-7U_FxM0CMqq5ji9QMNaiPCw9mnWi75bpzfwP8bVsFbBSzwXnD3E89CYrpuLS6fGdOgFW5qwB9FobDwun6yiPlcdN6QwHt69POeZKDYUOuvQv4--Tl6qTHfrjFgBOHClXCAlYDIJe63dx0BACY6W3u_srKAXYBAcMYhUQDh5woAPlEez4VEy72SiodfomSh1iSfHUlZMhrHmca_ZnH-9iP6qIljWJ-7_MclN-qD9A5hAsfrH-N415K7NbDgWJRivQPjZ6BkDEgU8P6WifwAcmMtLDbI4h_0QImWmIgwjEz9N5Fu7b-rRNHxJZGb57g3_n-4hSuBk7TyIONKkm5qxkCUvGiEly2OGt43ShER0OrYAP7OGpFrZiJsUKkO5odV-vOrccFok841yavhbba6gO04_GdnCSmTKxsWEjXBNCqtat8t4tktegxgVXUtK7_dRzhZE6U2DLgNeJYsKESONttWRxV6S6w-sxdC9lzndfGMYVjFTHrUyrWVcreIWwVp6hpGJjV3t_RCxve6p4fmTrNfVCBh99sJpmUo9VXlYrw68dNPepI37lqQR9Fjts5A6YssAooaaXSDZTsmvtoQEGr4Oij9x7eAJOe2Hs1mW4pOjJIRaoPnHMXNZ-ItB1Sjei_mq/https://www.amazon.com/stores/page/93A97745-09D8-452D-8F7E-D9EE93CCD206/?_encoding=UTF8&store_ref=SB_A0599549RO6C0PK062HR-A06547403LEYLDKSTVM67&pd_rd_plhdr=t&aaxitk=5af1836d5ce6aeacc128d3099610ad20&hsa_cr_id=0&lp_asins=1516716086%2C1621208621%2C151670049X&lp_query=NCCCO%20mobile%20crane%20operator%20study%20guide&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb0_bkgd&pd_rd_w=qjMAQ&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=P83E190V2EC5R1ZWZTKB&pd_rd_wg=TvV2C&pd_rd_r=5f0f0a1e-650f-40a4-899a-11df52eee959
+                          - link "Learn Faster. Score Higher." [ref=f40e1558] [cursor=pointer]:
+                            - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JIwW4zzucHyc4H_d8E2ZtWkAAAGf6vjzRgEAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDEgICB4ag_4/clv1c_ek-wBPHXKrTWnuOrE7tXiFwLMKlTuQp9ecTg0xv1jcno0mWQu6pJrz8b1j-GB-mPdo75RhxS49z5LUy1DKZPTxZ3XwJ9LPeY86zAKhen1O-6-4EqbPfiUkPogvtyuAYpv1C5LsiL3jLaJ5YFAUWqjuijcNyblB1Kkulh7_Ws2pt3AQvezikbwE90Lqy5Z6gmMfxluHBCU494dGcyN07c3jkJCUZbUBqzGraXzKIbeTqklqCyOMcYCl3UXV1Aw6VvWNmrrgz7yhBfZnu0vdRWcJ4We_LsHgx3nG4yDUpY8BCBIBk3lNYMH9T7NOK1vEC1ys0wHflfNniJMj6qrTILyR0L1gVk_byozy32Fl5sZCSoLH55cJrwqA3GZj4HARs1cQBBblyPfxtD0pXgt7euM0Uk6Qc2Todl-SUpj1VAfB1Vd3z2HtYOt2mKXr-zUqMEJNA02wMQo9BgF_fLpX0jbDpJVqaLjyhAA2rdOZHKNqaqSmsdtcEAJqNpSer6XYVTgSUZe1_xlysyTvDftSC-kdItemEOxraprvK2Hf3Ng0u49bnCvDU8QeAOUet0ZSrFQBwxo6AN1w9CfSjrqpY3Mbjxu1tI1NEFdMFaNA5a7bgEwaqQbSjzb5Q8Tp0jjGj_DqZ3rYJnARxfbcCR2zYRL1Np8EIsjd6C4UlxtGLH1jNbUjUpIvGT0k7phWcfbaGbICF0nZdjn1GlsEgGIZoqPtqfx4cJrKieTWO-94-_ywLJd_BtU7AF8FknkJBfpwByPQqa2SfvCdLJjrnfKfiJII8SFlbX69s0jf4HZjWsDk7mDCqAeOERhB0PLc5qrbonWReEZuw66SM42xu9eVQDozEKeLZi-6zEGkMKsgYO8pZsBn_C2I5fMNEec-YoAJmNrJdPzE4Gv0Ghng42sVuc-fHyTuTrYD4zc3sYLjtd_eUHsirRl-NO-cWdhyT56d6GMMV6XSjETHjCpUJ94hn0vweAL7XCakajVS2NiWB3a2lEWtmVe4QIVXBUUY2HgfFFnSr9X4e4zHLbCXGEo9L7ZXxoje0NVPAmr-xfWGiPuBw2m1UkTqNwcySW4FyUfoRG-7U_FxM0CMqq5ji9QMNaiPCw9mnWi75bpzfwP8bVsFbBSzwXnD3E89CYrpuLS6fGdOgFW5qwB9FobDwun6yiPlcdN6QwHt69POeZKDYUOuvQv4--Tl6qTHfrjFgBOHClXCAlYDIJe63dx0BACY6W3u_srKAXYBAcMYhUQDh5woAPlEez4VEy72SiodfomSh1iSfHUlZMhrHmca_ZnH-9iP6qIljWJ-7_MclN-qD9A5hAsfrH-N415K7NbDgWJRivQPjZ6BkDEgU8P6WifwAcmMtLDbI4h_0QImWmIgwjEz9N5Fu7b-rRNHxJZGb57g3_n-4hSuBk7TyIONKkm5qxkCUvGiEly2OGt43ShER0OrYAP7OGpFrZiJsUKkO5odV-vOrccFok841yavhbba6gO04_GdnCSmTKxsWEjXBNCqtat8t4tktegxgVXUtK7_dRzhZE6U2DLgNeJYsKESONttWRxV6S6w-sxdC9lzndfGMYVjFTHrUyrWVcreIWwVp6hpGJjV3t_RCxve6p4fmTrNfVCBh99sJpmUo9VXlYrw68dNPepI37lqQR9Fjts5A6YssAooaaXSDZTsmvtoQEGr4Oij9x7eAJOe2Hs1mW4pOjJIRaoPnHMXNZ-ItB1Sjei_mq/https://www.amazon.com/stores/page/93A97745-09D8-452D-8F7E-D9EE93CCD206/?_encoding=UTF8&store_ref=SB_A0599549RO6C0PK062HR-A06547403LEYLDKSTVM67&pd_rd_plhdr=t&aaxitk=5af1836d5ce6aeacc128d3099610ad20&hsa_cr_id=0&lp_asins=1516716086%2C1621208621%2C151670049X&lp_query=NCCCO%20mobile%20crane%20operator%20study%20guide&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb0_hl&pd_rd_w=qjMAQ&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=P83E190V2EC5R1ZWZTKB&pd_rd_wg=TvV2C&pd_rd_r=5f0f0a1e-650f-40a4-899a-11df52eee959
+                            - generic [ref=f40e1560]:
+                              - generic [ref=f40e1561]: Learn Faster. Score Higher.
+                              - generic [ref=f40e1562]: Learn Faster. Score Higher.
+                - generic [ref=f40e1564]:
+                  - generic:
+                    - generic:
+                      - link:
+                        - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JPPBOEzThBiHkoorbdqTZRcAAAGf6vjzRwEAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDEgICCJOWLP/clv1c_ek-wBAfWIjbXThtFJQm0q3UcWOnz-KLNGn8ZuJqIQAWcgMfpFtqfrRjae1u389AIQejCrp2Q6mpYcO-D4F9rEadASAhjgqIMPYn8h0Shm7Pt6qWKrrn_JzRQURiGr2wj5_hZq4NuY7Nw8hvrip-873ussoo99xXpgkTxzSt6gIJ_-GsBC2A9D8grp4nyQiSsralHRjwC5c2hmmD5m1xIooM7H12NJQc8mLx0GjvyW7A6JLklqAujY9hksZmEEFhVVv1ymyW8MqYkXfNVDzLq0HXEuciEJp3Jgu_h9EdCB7uIpUe5kAORU4FhHwhmcKZiDdzLPFbbMI3SLSTlL1hYHEobUZ8JuLDWtimJLzSIAb4fWSFBS8iKEBppgiAZGxggkfQa2tbP-RpGuePaPXuYuQBFUdXIBHkb10eZzdqiEMc_rJ5PWoV2POmSC69yQqOGbpSJbGDEtrAFN7649wtJaIZki-HUXu62R01oAhz5ujGmcuwdvYIQZoChrLLleF76I1I9zJ5MWAucnvGAhkRiaWnRKPmmUwY__DyZhfu_NsT1xcJiv8ME3_BkLwvmHINxuwCvGZC1BDnmbgFkr61IR1rPBJ9zckAb51R_RYBp4Ob-Vs2Plv_PUr8f2quqey3Waohct270i3v6GobiwZvO6TGpq-vq26p50wLxl6iuM6cWAovz6ll4WVZPOT_ANRQen_AADhieV08wUUsj0NKOs_G892H-h6infqzPpt_X00cytCZp3y9fAPENFMHFqNTp9OOUdiEJUI7L-DvB91b-qZHIXSmHN1vG550zipx2cmpJU8PYdHQbxDwnHt_6Yx3mRSr2GT2r18gWyhLWic-gPW4kchLZBQ3PJijqwChaQWFUlCoEvvjkBWOoc2t90Od2qLDI11qKSzmTShLuCaFyTrVC5-_S-uIzNUSUaAlSEuF3x4pthZ0DWlV44DQvG2Kta5EUH4xBON4_V8JwXDU2e0roYQiP1rDdMX7BG0Nc9e8lF439NrjdxPlmLOEya5mkamnSE1kgBQ_DUExFkqb8Sf96kbVluMsO0fNhAgJnqr5CdaN_ONvqBNrmez75fGIGn70ZIZauR-MPQCePAMsHsifSVKHLisq3LwNwwFooNw0766D5-n1yqK3WJGHVmfeE0piHahZRr0LBdB5NNILoFgWujLYicuxf3-ic4qviG9lXoujod3gmYvRhBGc5sfT634DoPM8ajSoJXyG-mp6C85bV3HrRu_O_6bNu17UHLT5-rZOk2DaoyFUMqOxVs7SWJvUamSzYb8MEqWlCySjpQHGh_uTD0KyaWXJCGRVybfJrxblV9cmy42TfB08jXUWOtDrEmqFAjx_wIAeXvUp1yW7MyCFDZksEmzUuMRYxu4M5G4uXh9B-aTutghMAysmU44OH8FvFH_sk3Z6mZVrp2pKYNRbUiNoXW-1a6nHhLGRt4ocgWkLL_E55gA8c9c3a4AlPD3AMcSbdO8DK3SxLDOPHH0LEBTt-BI18P1J7y_rTutUieRAFbk7_pQei0i_RJAdG7quaW7xPz8hL_VyvUiOvkWh-cdq36Lk9yXUORZ6MsA_P8mX18gTGKG9dAVY2bn5hikTnM2mv9zoYzl0Pu2tK30FDUcbL8xE42g3X5khlmoDJx5UHM6R-GzpQn1Ms9CVkyveN4q9TKkl3BK1mn_GZkrh6mY6ZyX7j0J8lXo7I21zTevAlnzLVO3gc70NP/https://www.amazon.com/stores/page/0A1689D1-36BF-4C8C-815C-AB6ADBCB8932/?_encoding=UTF8&store_ref=SB_A052823811WDV37E4GPH-A08518891D0USZ1HXLD1S&pd_rd_plhdr=t&aaxitk=cc47115dd8e5ba7af8672c6af2bc6825&hsa_cr_id=0&lp_asins=B0C9S9CF65%2CB0CCCX7R3J%2CB0CHL3ZQ2T&lp_query=NCCCO%20mobile%20crane%20operator%20study%20guide&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb1_bkgd&pd_rd_w=qjMAQ&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=P83E190V2EC5R1ZWZTKB&pd_rd_wg=TvV2C&pd_rd_r=5f0f0a1e-650f-40a4-899a-11df52eee959
+                      - link [ref=f40e1565] [cursor=pointer]:
+                        - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JPPBOEzThBiHkoorbdqTZRcAAAGf6vjzRwEAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDEgICCJOWLP/clv1c_ek-wBAfWIjbXThtFJQm0q3UcWOnz-KLNGn8ZuJqIQAWcgMfpFtqfrRjae1u389AIQejCrp2Q6mpYcO-D4F9rEadASAhjgqIMPYn8h0Shm7Pt6qWKrrn_JzRQURiGr2wj5_hZq4NuY7Nw8hvrip-873ussoo99xXpgkTxzSt6gIJ_-GsBC2A9D8grp4nyQiSsralHRjwC5c2hmmD5m1xIooM7H12NJQc8mLx0GjvyW7A6JLklqAujY9hksZmEEFhVVv1ymyW8MqYkXfNVDzLq0HXEuciEJp3Jgu_h9EdCB7uIpUe5kAORU4FhHwhmcKZiDdzLPFbbMI3SLSTlL1hYHEobUZ8JuLDWtimJLzSIAb4fWSFBS8iKEBppgiAZGxggkfQa2tbP-RpGuePaPXuYuQBFUdXIBHkb10eZzdqiEMc_rJ5PWoV2POmSC69yQqOGbpSJbGDEtrAFN7649wtJaIZki-HUXu62R01oAhz5ujGmcuwdvYIQZoChrLLleF76I1I9zJ5MWAucnvGAhkRiaWnRKPmmUwY__DyZhfu_NsT1xcJiv8ME3_BkLwvmHINxuwCvGZC1BDnmbgFkr61IR1rPBJ9zckAb51R_RYBp4Ob-Vs2Plv_PUr8f2quqey3Waohct270i3v6GobiwZvO6TGpq-vq26p50wLxl6iuM6cWAovz6ll4WVZPOT_ANRQen_AADhieV08wUUsj0NKOs_G892H-h6infqzPpt_X00cytCZp3y9fAPENFMHFqNTp9OOUdiEJUI7L-DvB91b-qZHIXSmHN1vG550zipx2cmpJU8PYdHQbxDwnHt_6Yx3mRSr2GT2r18gWyhLWic-gPW4kchLZBQ3PJijqwChaQWFUlCoEvvjkBWOoc2t90Od2qLDI11qKSzmTShLuCaFyTrVC5-_S-uIzNUSUaAlSEuF3x4pthZ0DWlV44DQvG2Kta5EUH4xBON4_V8JwXDU2e0roYQiP1rDdMX7BG0Nc9e8lF439NrjdxPlmLOEya5mkamnSE1kgBQ_DUExFkqb8Sf96kbVluMsO0fNhAgJnqr5CdaN_ONvqBNrmez75fGIGn70ZIZauR-MPQCePAMsHsifSVKHLisq3LwNwwFooNw0766D5-n1yqK3WJGHVmfeE0piHahZRr0LBdB5NNILoFgWujLYicuxf3-ic4qviG9lXoujod3gmYvRhBGc5sfT634DoPM8ajSoJXyG-mp6C85bV3HrRu_O_6bNu17UHLT5-rZOk2DaoyFUMqOxVs7SWJvUamSzYb8MEqWlCySjpQHGh_uTD0KyaWXJCGRVybfJrxblV9cmy42TfB08jXUWOtDrEmqFAjx_wIAeXvUp1yW7MyCFDZksEmzUuMRYxu4M5G4uXh9B-aTutghMAysmU44OH8FvFH_sk3Z6mZVrp2pKYNRbUiNoXW-1a6nHhLGRt4ocgWkLL_E55gA8c9c3a4AlPD3AMcSbdO8DK3SxLDOPHH0LEBTt-BI18P1J7y_rTutUieRAFbk7_pQei0i_RJAdG7quaW7xPz8hL_VyvUiOvkWh-cdq36Lk9yXUORZ6MsA_P8mX18gTGKG9dAVY2bn5hikTnM2mv9zoYzl0Pu2tK30FDUcbL8xE42g3X5khlmoDJx5UHM6R-GzpQn1Ms9CVkyveN4q9TKkl3BK1mn_GZkrh6mY6ZyX7j0J8lXo7I21zTevAlnzLVO3gc70NP/https://www.amazon.com/stores/page/0A1689D1-36BF-4C8C-815C-AB6ADBCB8932/?_encoding=UTF8&store_ref=SB_A052823811WDV37E4GPH-A08518891D0USZ1HXLD1S&pd_rd_plhdr=t&aaxitk=cc47115dd8e5ba7af8672c6af2bc6825&hsa_cr_id=0&lp_asins=B0C9S9CF65%2CB0CCCX7R3J%2CB0CHL3ZQ2T&lp_query=NCCCO%20mobile%20crane%20operator%20study%20guide&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb1_ls&pd_rd_w=qjMAQ&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=P83E190V2EC5R1ZWZTKB&pd_rd_wg=TvV2C&pd_rd_r=5f0f0a1e-650f-40a4-899a-11df52eee959
+                        - img "Easy Route Test Prep" [ref=f40e1566]
+                      - generic [ref=f40e1568]:
+                        - generic [ref=f40e1569]:
+                          - link [ref=f40e1570] [cursor=pointer]:
+                            - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JPPBOEzThBiHkoorbdqTZRcAAAGf6vjzRwEAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDEgICCJOWLP/clv1c_ek-wBAfWIjbXThtFJQm0q3UcWOnz-KLNGn8ZuJqIQAWcgMfpFtqfrRjae1u389AIQejCrp2Q6mpYcO-D4F9rEadASAhjgqIMPYn8h0Shm7Pt6qWKrrn_JzRQURiGr2wj5_hZq4NuY7Nw8hvrip-873ussoo99xXpgkTxzSt6gIJ_-GsBC2A9D8grp4nyQiSsralHRjwC5c2hmmD5m1xIooM7H12NJQc8mLx0GjvyW7A6JLklqAujY9hksZmEEFhVVv1ymyW8MqYkXfNVDzLq0HXEuciEJp3Jgu_h9EdCB7uIpUe5kAORU4FhHwhmcKZiDdzLPFbbMI3SLSTlL1hYHEobUZ8JuLDWtimJLzSIAb4fWSFBS8iKEBppgiAZGxggkfQa2tbP-RpGuePaPXuYuQBFUdXIBHkb10eZzdqiEMc_rJ5PWoV2POmSC69yQqOGbpSJbGDEtrAFN7649wtJaIZki-HUXu62R01oAhz5ujGmcuwdvYIQZoChrLLleF76I1I9zJ5MWAucnvGAhkRiaWnRKPmmUwY__DyZhfu_NsT1xcJiv8ME3_BkLwvmHINxuwCvGZC1BDnmbgFkr61IR1rPBJ9zckAb51R_RYBp4Ob-Vs2Plv_PUr8f2quqey3Waohct270i3v6GobiwZvO6TGpq-vq26p50wLxl6iuM6cWAovz6ll4WVZPOT_ANRQen_AADhieV08wUUsj0NKOs_G892H-h6infqzPpt_X00cytCZp3y9fAPENFMHFqNTp9OOUdiEJUI7L-DvB91b-qZHIXSmHN1vG550zipx2cmpJU8PYdHQbxDwnHt_6Yx3mRSr2GT2r18gWyhLWic-gPW4kchLZBQ3PJijqwChaQWFUlCoEvvjkBWOoc2t90Od2qLDI11qKSzmTShLuCaFyTrVC5-_S-uIzNUSUaAlSEuF3x4pthZ0DWlV44DQvG2Kta5EUH4xBON4_V8JwXDU2e0roYQiP1rDdMX7BG0Nc9e8lF439NrjdxPlmLOEya5mkamnSE1kgBQ_DUExFkqb8Sf96kbVluMsO0fNhAgJnqr5CdaN_ONvqBNrmez75fGIGn70ZIZauR-MPQCePAMsHsifSVKHLisq3LwNwwFooNw0766D5-n1yqK3WJGHVmfeE0piHahZRr0LBdB5NNILoFgWujLYicuxf3-ic4qviG9lXoujod3gmYvRhBGc5sfT634DoPM8ajSoJXyG-mp6C85bV3HrRu_O_6bNu17UHLT5-rZOk2DaoyFUMqOxVs7SWJvUamSzYb8MEqWlCySjpQHGh_uTD0KyaWXJCGRVybfJrxblV9cmy42TfB08jXUWOtDrEmqFAjx_wIAeXvUp1yW7MyCFDZksEmzUuMRYxu4M5G4uXh9B-aTutghMAysmU44OH8FvFH_sk3Z6mZVrp2pKYNRbUiNoXW-1a6nHhLGRt4ocgWkLL_E55gA8c9c3a4AlPD3AMcSbdO8DK3SxLDOPHH0LEBTt-BI18P1J7y_rTutUieRAFbk7_pQei0i_RJAdG7quaW7xPz8hL_VyvUiOvkWh-cdq36Lk9yXUORZ6MsA_P8mX18gTGKG9dAVY2bn5hikTnM2mv9zoYzl0Pu2tK30FDUcbL8xE42g3X5khlmoDJx5UHM6R-GzpQn1Ms9CVkyveN4q9TKkl3BK1mn_GZkrh6mY6ZyX7j0J8lXo7I21zTevAlnzLVO3gc70NP/https://www.amazon.com/stores/page/0A1689D1-36BF-4C8C-815C-AB6ADBCB8932/?_encoding=UTF8&store_ref=SB_A052823811WDV37E4GPH-A08518891D0USZ1HXLD1S&pd_rd_plhdr=t&aaxitk=cc47115dd8e5ba7af8672c6af2bc6825&hsa_cr_id=0&lp_asins=B0C9S9CF65%2CB0CCCX7R3J%2CB0CHL3ZQ2T&lp_query=NCCCO%20mobile%20crane%20operator%20study%20guide&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb1_bkgd&pd_rd_w=qjMAQ&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=P83E190V2EC5R1ZWZTKB&pd_rd_wg=TvV2C&pd_rd_r=5f0f0a1e-650f-40a4-899a-11df52eee959
+                          - link [ref=f40e1571] [cursor=pointer]:
+                            - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JPPBOEzThBiHkoorbdqTZRcAAAGf6vjzRwEAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDEgICCJOWLP/clv1c_ek-wBAfWIjbXThtFJQm0q3UcWOnz-KLNGn8ZuJqIQAWcgMfpFtqfrRjae1u389AIQejCrp2Q6mpYcO-D4F9rEadASAhjgqIMPYn8h0Shm7Pt6qWKrrn_JzRQURiGr2wj5_hZq4NuY7Nw8hvrip-873ussoo99xXpgkTxzSt6gIJ_-GsBC2A9D8grp4nyQiSsralHRjwC5c2hmmD5m1xIooM7H12NJQc8mLx0GjvyW7A6JLklqAujY9hksZmEEFhVVv1ymyW8MqYkXfNVDzLq0HXEuciEJp3Jgu_h9EdCB7uIpUe5kAORU4FhHwhmcKZiDdzLPFbbMI3SLSTlL1hYHEobUZ8JuLDWtimJLzSIAb4fWSFBS8iKEBppgiAZGxggkfQa2tbP-RpGuePaPXuYuQBFUdXIBHkb10eZzdqiEMc_rJ5PWoV2POmSC69yQqOGbpSJbGDEtrAFN7649wtJaIZki-HUXu62R01oAhz5ujGmcuwdvYIQZoChrLLleF76I1I9zJ5MWAucnvGAhkRiaWnRKPmmUwY__DyZhfu_NsT1xcJiv8ME3_BkLwvmHINxuwCvGZC1BDnmbgFkr61IR1rPBJ9zckAb51R_RYBp4Ob-Vs2Plv_PUr8f2quqey3Waohct270i3v6GobiwZvO6TGpq-vq26p50wLxl6iuM6cWAovz6ll4WVZPOT_ANRQen_AADhieV08wUUsj0NKOs_G892H-h6infqzPpt_X00cytCZp3y9fAPENFMHFqNTp9OOUdiEJUI7L-DvB91b-qZHIXSmHN1vG550zipx2cmpJU8PYdHQbxDwnHt_6Yx3mRSr2GT2r18gWyhLWic-gPW4kchLZBQ3PJijqwChaQWFUlCoEvvjkBWOoc2t90Od2qLDI11qKSzmTShLuCaFyTrVC5-_S-uIzNUSUaAlSEuF3x4pthZ0DWlV44DQvG2Kta5EUH4xBON4_V8JwXDU2e0roYQiP1rDdMX7BG0Nc9e8lF439NrjdxPlmLOEya5mkamnSE1kgBQ_DUExFkqb8Sf96kbVluMsO0fNhAgJnqr5CdaN_ONvqBNrmez75fGIGn70ZIZauR-MPQCePAMsHsifSVKHLisq3LwNwwFooNw0766D5-n1yqK3WJGHVmfeE0piHahZRr0LBdB5NNILoFgWujLYicuxf3-ic4qviG9lXoujod3gmYvRhBGc5sfT634DoPM8ajSoJXyG-mp6C85bV3HrRu_O_6bNu17UHLT5-rZOk2DaoyFUMqOxVs7SWJvUamSzYb8MEqWlCySjpQHGh_uTD0KyaWXJCGRVybfJrxblV9cmy42TfB08jXUWOtDrEmqFAjx_wIAeXvUp1yW7MyCFDZksEmzUuMRYxu4M5G4uXh9B-aTutghMAysmU44OH8FvFH_sk3Z6mZVrp2pKYNRbUiNoXW-1a6nHhLGRt4ocgWkLL_E55gA8c9c3a4AlPD3AMcSbdO8DK3SxLDOPHH0LEBTt-BI18P1J7y_rTutUieRAFbk7_pQei0i_RJAdG7quaW7xPz8hL_VyvUiOvkWh-cdq36Lk9yXUORZ6MsA_P8mX18gTGKG9dAVY2bn5hikTnM2mv9zoYzl0Pu2tK30FDUcbL8xE42g3X5khlmoDJx5UHM6R-GzpQn1Ms9CVkyveN4q9TKkl3BK1mn_GZkrh6mY6ZyX7j0J8lXo7I21zTevAlnzLVO3gc70NP/https://www.amazon.com/stores/page/0A1689D1-36BF-4C8C-815C-AB6ADBCB8932/?_encoding=UTF8&store_ref=SB_A052823811WDV37E4GPH-A08518891D0USZ1HXLD1S&pd_rd_plhdr=t&aaxitk=cc47115dd8e5ba7af8672c6af2bc6825&hsa_cr_id=0&lp_asins=B0C9S9CF65%2CB0CCCX7R3J%2CB0CHL3ZQ2T&lp_query=NCCCO%20mobile%20crane%20operator%20study%20guide&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb1_logo&pd_rd_w=qjMAQ&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=P83E190V2EC5R1ZWZTKB&pd_rd_wg=TvV2C&pd_rd_r=5f0f0a1e-650f-40a4-899a-11df52eee959
+                            - img "Easy Route Test Prep" [ref=f40e1573]
+                        - generic [ref=f40e1574]:
+                          - link [ref=f40e1575] [cursor=pointer]:
+                            - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JPPBOEzThBiHkoorbdqTZRcAAAGf6vjzRwEAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDEgICCJOWLP/clv1c_ek-wBAfWIjbXThtFJQm0q3UcWOnz-KLNGn8ZuJqIQAWcgMfpFtqfrRjae1u389AIQejCrp2Q6mpYcO-D4F9rEadASAhjgqIMPYn8h0Shm7Pt6qWKrrn_JzRQURiGr2wj5_hZq4NuY7Nw8hvrip-873ussoo99xXpgkTxzSt6gIJ_-GsBC2A9D8grp4nyQiSsralHRjwC5c2hmmD5m1xIooM7H12NJQc8mLx0GjvyW7A6JLklqAujY9hksZmEEFhVVv1ymyW8MqYkXfNVDzLq0HXEuciEJp3Jgu_h9EdCB7uIpUe5kAORU4FhHwhmcKZiDdzLPFbbMI3SLSTlL1hYHEobUZ8JuLDWtimJLzSIAb4fWSFBS8iKEBppgiAZGxggkfQa2tbP-RpGuePaPXuYuQBFUdXIBHkb10eZzdqiEMc_rJ5PWoV2POmSC69yQqOGbpSJbGDEtrAFN7649wtJaIZki-HUXu62R01oAhz5ujGmcuwdvYIQZoChrLLleF76I1I9zJ5MWAucnvGAhkRiaWnRKPmmUwY__DyZhfu_NsT1xcJiv8ME3_BkLwvmHINxuwCvGZC1BDnmbgFkr61IR1rPBJ9zckAb51R_RYBp4Ob-Vs2Plv_PUr8f2quqey3Waohct270i3v6GobiwZvO6TGpq-vq26p50wLxl6iuM6cWAovz6ll4WVZPOT_ANRQen_AADhieV08wUUsj0NKOs_G892H-h6infqzPpt_X00cytCZp3y9fAPENFMHFqNTp9OOUdiEJUI7L-DvB91b-qZHIXSmHN1vG550zipx2cmpJU8PYdHQbxDwnHt_6Yx3mRSr2GT2r18gWyhLWic-gPW4kchLZBQ3PJijqwChaQWFUlCoEvvjkBWOoc2t90Od2qLDI11qKSzmTShLuCaFyTrVC5-_S-uIzNUSUaAlSEuF3x4pthZ0DWlV44DQvG2Kta5EUH4xBON4_V8JwXDU2e0roYQiP1rDdMX7BG0Nc9e8lF439NrjdxPlmLOEya5mkamnSE1kgBQ_DUExFkqb8Sf96kbVluMsO0fNhAgJnqr5CdaN_ONvqBNrmez75fGIGn70ZIZauR-MPQCePAMsHsifSVKHLisq3LwNwwFooNw0766D5-n1yqK3WJGHVmfeE0piHahZRr0LBdB5NNILoFgWujLYicuxf3-ic4qviG9lXoujod3gmYvRhBGc5sfT634DoPM8ajSoJXyG-mp6C85bV3HrRu_O_6bNu17UHLT5-rZOk2DaoyFUMqOxVs7SWJvUamSzYb8MEqWlCySjpQHGh_uTD0KyaWXJCGRVybfJrxblV9cmy42TfB08jXUWOtDrEmqFAjx_wIAeXvUp1yW7MyCFDZksEmzUuMRYxu4M5G4uXh9B-aTutghMAysmU44OH8FvFH_sk3Z6mZVrp2pKYNRbUiNoXW-1a6nHhLGRt4ocgWkLL_E55gA8c9c3a4AlPD3AMcSbdO8DK3SxLDOPHH0LEBTt-BI18P1J7y_rTutUieRAFbk7_pQei0i_RJAdG7quaW7xPz8hL_VyvUiOvkWh-cdq36Lk9yXUORZ6MsA_P8mX18gTGKG9dAVY2bn5hikTnM2mv9zoYzl0Pu2tK30FDUcbL8xE42g3X5khlmoDJx5UHM6R-GzpQn1Ms9CVkyveN4q9TKkl3BK1mn_GZkrh6mY6ZyX7j0J8lXo7I21zTevAlnzLVO3gc70NP/https://www.amazon.com/stores/page/0A1689D1-36BF-4C8C-815C-AB6ADBCB8932/?_encoding=UTF8&store_ref=SB_A052823811WDV37E4GPH-A08518891D0USZ1HXLD1S&pd_rd_plhdr=t&aaxitk=cc47115dd8e5ba7af8672c6af2bc6825&hsa_cr_id=0&lp_asins=B0C9S9CF65%2CB0CCCX7R3J%2CB0CHL3ZQ2T&lp_query=NCCCO%20mobile%20crane%20operator%20study%20guide&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb1_bkgd&pd_rd_w=qjMAQ&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=P83E190V2EC5R1ZWZTKB&pd_rd_wg=TvV2C&pd_rd_r=5f0f0a1e-650f-40a4-899a-11df52eee959
+                          - link "Pass Your California Driver's License Exam!" [ref=f40e1576] [cursor=pointer]:
+                            - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JPPBOEzThBiHkoorbdqTZRcAAAGf6vjzRwEAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDEgICCJOWLP/clv1c_ek-wBAfWIjbXThtFJQm0q3UcWOnz-KLNGn8ZuJqIQAWcgMfpFtqfrRjae1u389AIQejCrp2Q6mpYcO-D4F9rEadASAhjgqIMPYn8h0Shm7Pt6qWKrrn_JzRQURiGr2wj5_hZq4NuY7Nw8hvrip-873ussoo99xXpgkTxzSt6gIJ_-GsBC2A9D8grp4nyQiSsralHRjwC5c2hmmD5m1xIooM7H12NJQc8mLx0GjvyW7A6JLklqAujY9hksZmEEFhVVv1ymyW8MqYkXfNVDzLq0HXEuciEJp3Jgu_h9EdCB7uIpUe5kAORU4FhHwhmcKZiDdzLPFbbMI3SLSTlL1hYHEobUZ8JuLDWtimJLzSIAb4fWSFBS8iKEBppgiAZGxggkfQa2tbP-RpGuePaPXuYuQBFUdXIBHkb10eZzdqiEMc_rJ5PWoV2POmSC69yQqOGbpSJbGDEtrAFN7649wtJaIZki-HUXu62R01oAhz5ujGmcuwdvYIQZoChrLLleF76I1I9zJ5MWAucnvGAhkRiaWnRKPmmUwY__DyZhfu_NsT1xcJiv8ME3_BkLwvmHINxuwCvGZC1BDnmbgFkr61IR1rPBJ9zckAb51R_RYBp4Ob-Vs2Plv_PUr8f2quqey3Waohct270i3v6GobiwZvO6TGpq-vq26p50wLxl6iuM6cWAovz6ll4WVZPOT_ANRQen_AADhieV08wUUsj0NKOs_G892H-h6infqzPpt_X00cytCZp3y9fAPENFMHFqNTp9OOUdiEJUI7L-DvB91b-qZHIXSmHN1vG550zipx2cmpJU8PYdHQbxDwnHt_6Yx3mRSr2GT2r18gWyhLWic-gPW4kchLZBQ3PJijqwChaQWFUlCoEvvjkBWOoc2t90Od2qLDI11qKSzmTShLuCaFyTrVC5-_S-uIzNUSUaAlSEuF3x4pthZ0DWlV44DQvG2Kta5EUH4xBON4_V8JwXDU2e0roYQiP1rDdMX7BG0Nc9e8lF439NrjdxPlmLOEya5mkamnSE1kgBQ_DUExFkqb8Sf96kbVluMsO0fNhAgJnqr5CdaN_ONvqBNrmez75fGIGn70ZIZauR-MPQCePAMsHsifSVKHLisq3LwNwwFooNw0766D5-n1yqK3WJGHVmfeE0piHahZRr0LBdB5NNILoFgWujLYicuxf3-ic4qviG9lXoujod3gmYvRhBGc5sfT634DoPM8ajSoJXyG-mp6C85bV3HrRu_O_6bNu17UHLT5-rZOk2DaoyFUMqOxVs7SWJvUamSzYb8MEqWlCySjpQHGh_uTD0KyaWXJCGRVybfJrxblV9cmy42TfB08jXUWOtDrEmqFAjx_wIAeXvUp1yW7MyCFDZksEmzUuMRYxu4M5G4uXh9B-aTutghMAysmU44OH8FvFH_sk3Z6mZVrp2pKYNRbUiNoXW-1a6nHhLGRt4ocgWkLL_E55gA8c9c3a4AlPD3AMcSbdO8DK3SxLDOPHH0LEBTt-BI18P1J7y_rTutUieRAFbk7_pQei0i_RJAdG7quaW7xPz8hL_VyvUiOvkWh-cdq36Lk9yXUORZ6MsA_P8mX18gTGKG9dAVY2bn5hikTnM2mv9zoYzl0Pu2tK30FDUcbL8xE42g3X5khlmoDJx5UHM6R-GzpQn1Ms9CVkyveN4q9TKkl3BK1mn_GZkrh6mY6ZyX7j0J8lXo7I21zTevAlnzLVO3gc70NP/https://www.amazon.com/stores/page/0A1689D1-36BF-4C8C-815C-AB6ADBCB8932/?_encoding=UTF8&store_ref=SB_A052823811WDV37E4GPH-A08518891D0USZ1HXLD1S&pd_rd_plhdr=t&aaxitk=cc47115dd8e5ba7af8672c6af2bc6825&hsa_cr_id=0&lp_asins=B0C9S9CF65%2CB0CCCX7R3J%2CB0CHL3ZQ2T&lp_query=NCCCO%20mobile%20crane%20operator%20study%20guide&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb1_hl&pd_rd_w=qjMAQ&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=P83E190V2EC5R1ZWZTKB&pd_rd_wg=TvV2C&pd_rd_r=5f0f0a1e-650f-40a4-899a-11df52eee959
+                            - generic [ref=f40e1578]:
+                              - generic [ref=f40e1579]: Pass Your California Driver's License Exam!
+                              - generic [ref=f40e1580]: Pass Your California Driver's License Exam!
+          - generic [ref=f40e1586]:
+            - heading "Need help?" [level=2] [ref=f40e1589]
+            - generic [ref=f40e1590]:
+              - link "Visit the help section" [ref=f40e1591] [cursor=pointer]:
+                - /url: /gp/help/customer/display.html?nodeId=468556
+              - text: or
+              - link "contact us" [ref=f40e1592] [cursor=pointer]:
+                - /url: /gp/help/customer/contact-us
+        - link "Go back to filtering menu" [ref=f40e1593] [cursor=pointer]:
+          - /url: "#s-skipLinkTargetForFilterOptions"
+      - generic [ref=f40e1595]:
+        - link "Skip to main search results" [ref=f40e1596] [cursor=pointer]:
+          - /url: "#s-skipLinkTargetForMainSearchResults"
+        - generic [ref=f40e1602]:
+          - group [ref=f40e1603]:
+            - heading "Customer Reviews" [level=2] [ref=f40e1604]
+            - list "Customer Reviews" [ref=f40e1605]:
+              - listitem [ref=f40e1606]:
+                - link "Apply 4 Stars & Up filter to narrow results" [ref=f40e1609] [cursor=pointer]:
+                  - /url: /s?k=NCCCO+mobile+crane+operator+study+guide&i=stripbooks&rh=n%3A283155%2Cp_72%3A1250221011&dc&qid=1786353611&rnid=1250219011&ref=sr_nr_p_72_1&ds=v1%3AyUnefLZ18Kip6kKWrynDLdRGOD%2BahE0ngSE%2B4VdzQag
+                  - generic [ref=f40e1610]: 4 Stars
+                  - text: "& Up"
+          - group [ref=f40e1612]:
+            - heading "Condition" [level=2] [ref=f40e1613]
+            - list "Condition" [ref=f40e1614]:
+              - listitem [ref=f40e1615]:
+                - link "New" [ref=f40e1617] [cursor=pointer]:
+                  - /url: /s?k=NCCCO+mobile+crane+operator+study+guide&i=stripbooks&rh=n%3A283155%2Cp_n_condition-type%3A1294423011&dc&qid=1786353611&rnid=1294421011&ref=sr_nr_p_n_condition-type_1&ds=v1%3AX4oLXcEvoOGaoFusYit1ubOaPJ3LmIXqofSjxpIS2X0
+          - group [ref=f40e1618]:
+            - heading "Format" [level=2] [ref=f40e1619]
+            - list "Format" [ref=f40e1620]:
+              - listitem [ref=f40e1621]:
+                - link "Paperback" [ref=f40e1623] [cursor=pointer]:
+                  - /url: /s?k=NCCCO+mobile+crane+operator+study+guide&i=stripbooks&rh=n%3A283155%2Cp_n_feature_browse-bin%3A2656022011&dc&qid=1786353611&rnid=618072011&ref=sr_nr_p_n_feature_browse-bin_1&ds=v1%3AkGDQ1I3tTpVzGsNq1DuFs489rIqMxYjF3aBhycu6FqY
+              - listitem [ref=f40e1624]:
+                - link "Large Print" [ref=f40e1626] [cursor=pointer]:
+                  - /url: /s?k=NCCCO+mobile+crane+operator+study+guide&i=stripbooks&rh=n%3A283155%2Cp_n_feature_browse-bin%3A14725254011&dc&qid=1786353611&rnid=618072011&ref=sr_nr_p_n_feature_browse-bin_2&ds=v1%3AP9FuO2FTgMnEtRWHCg2i399h4kbsfGlzggDAhUxpeNA
+              - listitem [ref=f40e1627]:
+                - link "Spiral-bound" [ref=f40e1629] [cursor=pointer]:
+                  - /url: /s?k=NCCCO+mobile+crane+operator+study+guide&i=stripbooks&rh=n%3A283155%2Cp_n_feature_browse-bin%3A23488071011&dc&qid=1786353611&rnid=618072011&ref=sr_nr_p_n_feature_browse-bin_3&ds=v1%3AuOMvAFzsxIuyERoX5lP89XFPpb6SH%2BQZq1DUIpj7tP4
+              - listitem [ref=f40e1630]:
+                - link "Kindle Edition" [ref=f40e1632] [cursor=pointer]:
+                  - /url: /s?k=NCCCO+mobile+crane+operator+study+guide&i=stripbooks&rh=n%3A283155%2Cp_n_feature_browse-bin%3A618073011&dc&qid=1786353611&rnid=618072011&ref=sr_nr_p_n_feature_browse-bin_4&ds=v1%3AVFm8ExxfgpSETLYqRWcokq1ZkHB3CkTLiiwbismqGgY
+          - group [ref=f40e1633]:
+            - heading "Language" [level=2] [ref=f40e1634]
+            - list "Language" [ref=f40e1635]:
+              - listitem [ref=f40e1636]:
+                - link "Apply English filter to narrow results" [ref=f40e1638] [cursor=pointer]:
+                  - /url: /s?k=NCCCO+mobile+crane+operator+study+guide&i=stripbooks&rh=n%3A283155%2Cp_n_feature_twenty-five_browse-bin%3A3291437011&dc&qid=1786353611&rnid=3291435011&ref=sr_nr_p_n_feature_twenty-five_browse-bin_1&ds=v1%3AMBY91Q9kWPniux%2BiQiX1y1aXKSMKQPjZPLLzBsdpUx0
+                  - checkbox [ref=f40e1641]
+                  - text: English
+          - group [ref=f40e1643]:
+            - heading "Series Status" [level=2] [ref=f40e1644]
+            - list "Series Status" [ref=f40e1645]:
+              - listitem [ref=f40e1646]:
+                - link "In a Series" [ref=f40e1648] [cursor=pointer]:
+                  - /url: /s?k=NCCCO+mobile+crane+operator+study+guide&i=stripbooks&rh=n%3A283155%2Cp_n_feature_twenty-four_browse-bin%3A122131750011&dc&qid=1786353611&rnid=122131749011&ref=sr_nr_p_n_feature_twenty-four_browse-bin_1&ds=v1%3AsUBHhJ3aEDuxplgIT48UaLqLatA8vpA2aPC6J4QMzlo
+              - listitem [ref=f40e1649]:
+                - link "Not in a Series" [ref=f40e1651] [cursor=pointer]:
+                  - /url: /s?k=NCCCO+mobile+crane+operator+study+guide&i=stripbooks&rh=n%3A283155%2Cp_n_feature_twenty-four_browse-bin%3A122131752011&dc&qid=1786353611&rnid=122131749011&ref=sr_nr_p_n_feature_twenty-four_browse-bin_2&ds=v1%3ACsY9bXbrPUEGjJkVkob2sES6xNI2dZj0zQCD7Cmh%2Fgc
+          - group [ref=f40e1652]:
+            - heading "New Releases" [level=2] [ref=f40e1653]
+            - list "New Releases" [ref=f40e1654]:
+              - listitem [ref=f40e1655]:
+                - link "Last 30 days" [ref=f40e1657] [cursor=pointer]:
+                  - /url: /s?k=NCCCO+mobile+crane+operator+study+guide&i=stripbooks&rh=n%3A283155%2Cp_n_publication_date%3A1250226011&dc&qid=1786353611&rnid=1250225011&ref=sr_nr_p_n_publication_date_1&ds=v1%3A%2Bh%2B6dcxN70eRYTVHZKKGjGUKUu7sYKd7kyg7L%2BoOj3Y
+              - listitem [ref=f40e1658]:
+                - link "Last 90 days" [ref=f40e1660] [cursor=pointer]:
+                  - /url: /s?k=NCCCO+mobile+crane+operator+study+guide&i=stripbooks&rh=n%3A283155%2Cp_n_publication_date%3A1250227011&dc&qid=1786353611&rnid=1250225011&ref=sr_nr_p_n_publication_date_2&ds=v1%3AlEaUloNcpKice5INa%2Bmoj0RMgWul5W07qGW5G4ytjdo
+          - group [ref=f40e1661]:
+            - heading "Department" [level=2] [ref=f40e1662]
+            - list "Department" [ref=f40e1663]:
+              - listitem [ref=f40e1664]:
+                - link "Any Department" [ref=f40e1666] [cursor=pointer]:
+                  - /url: /s?k=NCCCO+mobile+crane+operator+study+guide&dc&qid=1786353611&ref=sr_ex_n_0&ds=v1%3APoicU9yVZWNT8%2FeS%2F%2BSad%2F8rYiHeF7YiNIFmltrTmag
+              - list
+              - listitem [ref=f40e1668]:
+                - generic [ref=f40e1669]: Books
+              - list [ref=f40e1670]:
+                - listitem [ref=f40e1671]:
+                  - link "Arts & Photography" [ref=f40e1673] [cursor=pointer]:
+                    - /url: /s?k=NCCCO+mobile+crane+operator+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A1&dc&qid=1786353611&rnid=283155&ref=sr_nr_n_1&ds=v1%3AX4AW9i8Wjpd5HmBPyxCVTxHvG94r7YYsS5IhjbvAzH8
+                - list
+                - listitem [ref=f40e1674]:
+                  - link "Biographies & Memoirs" [ref=f40e1676] [cursor=pointer]:
+                    - /url: /s?k=NCCCO+mobile+crane+operator+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A2&dc&qid=1786353611&rnid=283155&ref=sr_nr_n_2&ds=v1%3Abe7Vqb2y3G%2BiZR1xHMc%2FNc1vCNTNp4ovtx8iDr%2Flw0s
+                - list
+                - listitem [ref=f40e1677]:
+                  - link "Business & Money" [ref=f40e1679] [cursor=pointer]:
+                    - /url: /s?k=NCCCO+mobile+crane+operator+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A3&dc&qid=1786353611&rnid=283155&ref=sr_nr_n_3&ds=v1%3A3ZlfJJQGI%2FVqN0GW5emZ3W8dxqvs98UismSWlxrozP0
+                - list
+                - listitem [ref=f40e1680]:
+                  - link "Calendars" [ref=f40e1682] [cursor=pointer]:
+                    - /url: /s?k=NCCCO+mobile+crane+operator+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A3248857011&dc&qid=1786353611&rnid=283155&ref=sr_nr_n_4&ds=v1%3AD%2Bk6a6Lbycz5NorAkyu2PXswQLdgfgxS65QZvfFZLYg
+                - list
+                - listitem [ref=f40e1683]:
+                  - link "Children's Books" [ref=f40e1685] [cursor=pointer]:
+                    - /url: /s?k=NCCCO+mobile+crane+operator+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A4&dc&qid=1786353611&rnid=283155&ref=sr_nr_n_5&ds=v1%3A7Lkj2m6yilv5tT%2FsaBxgdcaoXzdukgHRcHohudqd5Cg
+                - list
+                - listitem [ref=f40e1686]:
+                  - link "Comics & Graphic Novels" [ref=f40e1688] [cursor=pointer]:
+                    - /url: /s?k=NCCCO+mobile+crane+operator+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A4366&dc&qid=1786353611&rnid=283155&ref=sr_nr_n_6&ds=v1%3A3a8CU5ntg0i5LC8jx0zwgxDjjwFtQZ01lTRNPjRRTsM
+                - list
+                - listitem [ref=f40e1689]:
+                  - link "Computers & Technology" [ref=f40e1691] [cursor=pointer]:
+                    - /url: /s?k=NCCCO+mobile+crane+operator+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A5&dc&qid=1786353611&rnid=283155&ref=sr_nr_n_7&ds=v1%3AUGUvAKWBLZoiH7bGwvvqxrsNS%2BX3lAw%2B9%2Bna9JKEjZA
+                - list
+                - listitem [ref=f40e1692]:
+                  - link "Cookbooks, Food & Wine" [ref=f40e1694] [cursor=pointer]:
+                    - /url: /s?k=NCCCO+mobile+crane+operator+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A6&dc&qid=1786353611&rnid=283155&ref=sr_nr_n_8&ds=v1%3AJY1h1ttbQQSviz8A7M4ufF9dz7mHakV4zqULD6DcoQU
+                - list
+                - listitem [ref=f40e1695]:
+                  - link "Crafts, Hobbies & Home" [ref=f40e1697] [cursor=pointer]:
+                    - /url: /s?k=NCCCO+mobile+crane+operator+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A48&dc&qid=1786353611&rnid=283155&ref=sr_nr_n_9&ds=v1%3AKx74v2DHdzYi5plCK3C8Vl%2ByDtEzQtSNqmkOW0pgriI
+                - list
+                - listitem [ref=f40e1698]:
+                  - link "Education & Teaching" [ref=f40e1700] [cursor=pointer]:
+                    - /url: /s?k=NCCCO+mobile+crane+operator+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A8975347011&dc&qid=1786353611&rnid=283155&ref=sr_nr_n_10&ds=v1%3As%2BlftBcAALeAJqqRMIOAIoYGoRxxkdjLeCgdDovxHs0
+                - list
+                - listitem [ref=f40e1701]:
+                  - link "Engineering & Transportation" [ref=f40e1703] [cursor=pointer]:
+                    - /url: /s?k=NCCCO+mobile+crane+operator+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A173507&dc&qid=1786353611&rnid=283155&ref=sr_nr_n_11&ds=v1%3Adv4XC4EFk1nm73rvHcpOqKE9ZDFX46sM%2FVWjv79VcXk
+                - list
+                - listitem [ref=f40e1704]:
+                  - link "Health, Fitness & Dieting" [ref=f40e1706] [cursor=pointer]:
+                    - /url: /s?k=NCCCO+mobile+crane+operator+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A10&dc&qid=1786353611&rnid=283155&ref=sr_nr_n_12&ds=v1%3A0TZbF%2BVXR%2FkBjW7SxpeVcbtRP%2FTmuQ2HDpQPcl0w2Ro
+                - list
+                - listitem [ref=f40e1707]:
+                  - link "History" [ref=f40e1709] [cursor=pointer]:
+                    - /url: /s?k=NCCCO+mobile+crane+operator+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A9&dc&qid=1786353611&rnid=283155&ref=sr_nr_n_13&ds=v1%3A1KVePKcYoGBshRoWsQNOPurT4lBR%2Fl08zIk4J8JNPP4
+                - list
+                - listitem [ref=f40e1710]:
+                  - link "Humor & Entertainment" [ref=f40e1712] [cursor=pointer]:
+                    - /url: /s?k=NCCCO+mobile+crane+operator+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A86&dc&qid=1786353611&rnid=283155&ref=sr_nr_n_14&ds=v1%3Abg%2Fz4WIUFa43xFQmdFW4asH9gMEsEweA5jbcqbL%2F14k
+                - list
+                - listitem [ref=f40e1713]:
+                  - link "Law" [ref=f40e1715] [cursor=pointer]:
+                    - /url: /s?k=NCCCO+mobile+crane+operator+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A10777&dc&qid=1786353611&rnid=283155&ref=sr_nr_n_15&ds=v1%3Aj7RDObn6Da28stLNxmBoiOLZWKRNynfr8x%2BO4PzNlpo
+                - list
+                - listitem [ref=f40e1716]:
+                  - link "LGBTQ+ Books" [ref=f40e1718] [cursor=pointer]:
+                    - /url: /s?k=NCCCO+mobile+crane+operator+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A301889&dc&qid=1786353611&rnid=283155&ref=sr_nr_n_16&ds=v1%3AVKa8qMezkb98AsYrV7xQvOZ4NMZw3dKk3%2FnP5C93tWA
+                - list
+                - listitem [ref=f40e1719]:
+                  - link "Literature & Fiction" [ref=f40e1721] [cursor=pointer]:
+                    - /url: /s?k=NCCCO+mobile+crane+operator+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A17&dc&qid=1786353611&rnid=283155&ref=sr_nr_n_17&ds=v1%3AD5%2BeQGnnQNDQxsliAbNViTezCtMC4Ye6Go0gs1JoAK8
+                - list
+                - listitem [ref=f40e1722]:
+                  - link "Medical Books" [ref=f40e1724] [cursor=pointer]:
+                    - /url: /s?k=NCCCO+mobile+crane+operator+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A173514&dc&qid=1786353611&rnid=283155&ref=sr_nr_n_18&ds=v1%3AQkEF%2BGY1Y9q2z5x6mgi4La5ofgams%2F2IuK6AhdFPnfU
+                - list
+                - listitem [ref=f40e1725]:
+                  - link "Mystery, Thriller & Suspense" [ref=f40e1727] [cursor=pointer]:
+                    - /url: /s?k=NCCCO+mobile+crane+operator+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A18&dc&qid=1786353611&rnid=283155&ref=sr_nr_n_19&ds=v1%3A%2BSRffZaY0nhH%2FGi8%2FN2mZ2xT37WLSOU1eHXuHSxFTBI
+                - list
+                - listitem [ref=f40e1728]:
+                  - link "Parenting & Relationships" [ref=f40e1730] [cursor=pointer]:
+                    - /url: /s?k=NCCCO+mobile+crane+operator+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A20&dc&qid=1786353611&rnid=283155&ref=sr_nr_n_20&ds=v1%3ASw5qCyLDnihdVvPsv6Ngax2YVdYBJtv00XIIRcWPaK4
+                - list
+                - listitem [ref=f40e1731]:
+                  - link "Politics & Social Sciences" [ref=f40e1733] [cursor=pointer]:
+                    - /url: /s?k=NCCCO+mobile+crane+operator+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A3377866011&dc&qid=1786353611&rnid=283155&ref=sr_nr_n_21&ds=v1%3AqKHVTGT57aAwQBFGsbw3ZR5ZhqNF8cNHIAb5qIWjcjM
+                - list
+                - listitem [ref=f40e1734]:
+                  - link "Reference" [ref=f40e1736] [cursor=pointer]:
+                    - /url: /s?k=NCCCO+mobile+crane+operator+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A21&dc&qid=1786353611&rnid=283155&ref=sr_nr_n_22&ds=v1%3A3HgxuCgjWuM9%2BXMpxgJpAzxDIugB88WISJzt7Sm4Flo
+                - list
+                - listitem [ref=f40e1737]:
+                  - link "Religion & Spirituality" [ref=f40e1739] [cursor=pointer]:
+                    - /url: /s?k=NCCCO+mobile+crane+operator+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A22&dc&qid=1786353611&rnid=283155&ref=sr_nr_n_23&ds=v1%3A2K1tzGfTi6dgkNUDuwAAPjaDVnzAxr5mrMGar016R0I
+                - list
+                - listitem [ref=f40e1740]:
+                  - link "Romance" [ref=f40e1742] [cursor=pointer]:
+                    - /url: /s?k=NCCCO+mobile+crane+operator+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A23&dc&qid=1786353611&rnid=283155&ref=sr_nr_n_24&ds=v1%3AcmhvPvSr9Thr6bZ0uoSd4GNK2rOZxnh5A4MK0J3cbGM
+                - list
+                - listitem [ref=f40e1743]:
+                  - link "Science & Math" [ref=f40e1745] [cursor=pointer]:
+                    - /url: /s?k=NCCCO+mobile+crane+operator+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A75&dc&qid=1786353611&rnid=283155&ref=sr_nr_n_25&ds=v1%3AJmzbT%2B90OqD7yeqiWXlg9vySA8Oft59qozcJVYrTaoQ
+                - list
+                - listitem [ref=f40e1746]:
+                  - link "Science Fiction & Fantasy" [ref=f40e1748] [cursor=pointer]:
+                    - /url: /s?k=NCCCO+mobile+crane+operator+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A25&dc&qid=1786353611&rnid=283155&ref=sr_nr_n_26&ds=v1%3AwWTIrjYE21ar3xXt16FY4Bjuz5M%2B4L8NPFiSKLjwYLg
+                - list
+                - listitem [ref=f40e1749]:
+                  - link "Self-Help" [ref=f40e1751] [cursor=pointer]:
+                    - /url: /s?k=NCCCO+mobile+crane+operator+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A4736&dc&qid=1786353611&rnid=283155&ref=sr_nr_n_27&ds=v1%3AYeWpfRlaPFtIDafHpXTOSU8XjuTP0cjFnUDNpgvQGvs
+                - list
+                - listitem [ref=f40e1752]:
+                  - link "Sports & Outdoors" [ref=f40e1754] [cursor=pointer]:
+                    - /url: /s?k=NCCCO+mobile+crane+operator+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A26&dc&qid=1786353611&rnid=283155&ref=sr_nr_n_28&ds=v1%3AWWK8IjsGRnvsupzS3cl2mgpcp87VZHItmXpsEGWtP6I
+                - list
+                - listitem [ref=f40e1755]:
+                  - link "Teen & Young Adult" [ref=f40e1757] [cursor=pointer]:
+                    - /url: /s?k=NCCCO+mobile+crane+operator+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A28&dc&qid=1786353611&rnid=283155&ref=sr_nr_n_29&ds=v1%3AoAvqTjjiZNUuH6IfjISVD3RCzPxEcdIM0XsAQF6AG4E
+                - list
+                - listitem [ref=f40e1758]:
+                  - link "Test Preparation" [ref=f40e1760] [cursor=pointer]:
+                    - /url: /s?k=NCCCO+mobile+crane+operator+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A5267710011&dc&qid=1786353611&rnid=283155&ref=sr_nr_n_30&ds=v1%3AQvffMrDBanXcH7qjnUOuhXoZ2kDpsVU6cTc%2BxIuB2Dw
+                - list
+                - listitem [ref=f40e1761]:
+                  - link "Travel" [ref=f40e1763] [cursor=pointer]:
+                    - /url: /s?k=NCCCO+mobile+crane+operator+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A27&dc&qid=1786353611&rnid=283155&ref=sr_nr_n_31&ds=v1%3AxXJt1ipwzjyq0TwZe7IP8Rm0sVBhrIEJv6StNSFAto4
+                - list
+  - complementary "Your recently viewed items and featured recommendations"
+  - generic [ref=f40e1764]:
+    - button "Back to top" [ref=f40e1765] [cursor=pointer]
+    - generic [ref=f40e1767]:
+      - generic [ref=f40e1768]:
+        - heading "Get to Know Us" [level=6] [ref=f40e1769]
+        - list [ref=f40e1770]:
+          - listitem [ref=f40e1771]:
+            - link "Careers" [ref=f40e1772] [cursor=pointer]:
+              - /url: https://www.amazon.jobs
+          - listitem [ref=f40e1773]:
+            - link "Blog" [ref=f40e1774] [cursor=pointer]:
+              - /url: https://blog.aboutamazon.com/?utm_source=gateway&utm_medium=footer
+          - listitem [ref=f40e1775]:
+            - link "About Amazon" [ref=f40e1776] [cursor=pointer]:
+              - /url: https://www.aboutamazon.com/?utm_source=gateway&utm_medium=footer
+          - listitem [ref=f40e1777]:
+            - link "Investor Relations" [ref=f40e1778] [cursor=pointer]:
+              - /url: https://www.amazon.com/ir
+          - listitem [ref=f40e1779]:
+            - link "Amazon Devices" [ref=f40e1780] [cursor=pointer]:
+              - /url: /gp/browse.html?node=2102313011&ref_=footer_devices
+          - listitem [ref=f40e1781]:
+            - link "Amazon Science" [ref=f40e1782] [cursor=pointer]:
+              - /url: https://www.amazon.science
+      - generic [ref=f40e1784]:
+        - heading "Make Money with Us" [level=6] [ref=f40e1785]
+        - list [ref=f40e1786]:
+          - listitem [ref=f40e1787]:
+            - link "Sell products on Amazon" [ref=f40e1788] [cursor=pointer]:
+              - /url: https://services.amazon.com/sell.html?ld=AZFSSOA&ref_=footer_soa
+          - listitem [ref=f40e1789]:
+            - link "Sell on Amazon Business" [ref=f40e1790] [cursor=pointer]:
+              - /url: https://services.amazon.com/amazon-business.html?ld=usb2bunifooter&ref_=footer_b2b
+          - listitem [ref=f40e1791]:
+            - link "Sell apps on Amazon" [ref=f40e1792] [cursor=pointer]:
+              - /url: https://developer.amazon.com
+          - listitem [ref=f40e1793]:
+            - link "Become an Affiliate" [ref=f40e1794] [cursor=pointer]:
+              - /url: https://affiliate-program.amazon.com/
+          - listitem [ref=f40e1795]:
+            - link "Advertise Your Products" [ref=f40e1796] [cursor=pointer]:
+              - /url: https://advertising.amazon.com/?ref=ext_amzn_ftr
+          - listitem [ref=f40e1797]:
+            - link "Self-Publish with Us" [ref=f40e1798] [cursor=pointer]:
+              - /url: /gp/seller-account/mm-summary-page.html?ld=AZFooterSelfPublish&topic=200260520&ref_=footer_publishing
+          - listitem [ref=f40e1799]:
+            - link "Host an Amazon Hub" [ref=f40e1800] [cursor=pointer]:
+              - /url: https://go.thehub-amazon.com/amazon-hub-locker
+          - listitem [ref=f40e1801]:
+            - text: ›
+            - link "See More Make Money with Us" [ref=f40e1802] [cursor=pointer]:
+              - /url: /b/?node=18190131011&ld=AZUSSOA-seemore&ref_=footer_seemore
+      - generic [ref=f40e1804]:
+        - heading "Amazon Payment Products" [level=6] [ref=f40e1805]
+        - list [ref=f40e1806]:
+          - listitem [ref=f40e1807]:
+            - link "Amazon Business Card" [ref=f40e1808] [cursor=pointer]:
+              - /url: /dp/B07984JN3L?plattr=ACOMFO&ie=UTF-8
+          - listitem [ref=f40e1809]:
+            - link "Shop with Points" [ref=f40e1810] [cursor=pointer]:
+              - /url: /gp/browse.html?node=16218619011&ref_=footer_swp
+          - listitem [ref=f40e1811]:
+            - link "Reload Your Balance" [ref=f40e1812] [cursor=pointer]:
+              - /url: /dp/B0CHTVMXZJ?th=1?ref_=footer_reload_us
+          - listitem [ref=f40e1813]:
+            - link "Amazon Currency Converter" [ref=f40e1814] [cursor=pointer]:
+              - /url: /gp/browse.html?node=388305011&ref_=footer_tfx
+      - generic [ref=f40e1816]:
+        - heading "Let Us Help You" [level=6] [ref=f40e1817]
+        - list [ref=f40e1818]:
+          - listitem [ref=f40e1819]:
+            - link "Your Account" [ref=f40e1820] [cursor=pointer]:
+              - /url: https://www.amazon.com/gp/css/homepage.html?ref_=footer_ya
+          - listitem [ref=f40e1821]:
+            - link "Your Orders" [ref=f40e1822] [cursor=pointer]:
+              - /url: https://www.amazon.com/gp/css/order-history?ref_=footer_yo
+          - listitem [ref=f40e1823]:
+            - link "Shipping Rates & Policies" [ref=f40e1824] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?nodeId=468520&ref_=footer_shiprates
+          - listitem [ref=f40e1825]:
+            - link "Returns & Replacements" [ref=f40e1826] [cursor=pointer]:
+              - /url: /gp/css/returns/homepage.html?ref_=footer_hy_f_4
+          - listitem [ref=f40e1827]:
+            - link "Manage Your Content and Devices" [ref=f40e1828] [cursor=pointer]:
+              - /url: /gp/digital/fiona/manage?ref_=footer_myk
+          - listitem [ref=f40e1829]:
+            - link "Help" [ref=f40e1830] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?nodeId=508510&ref_=footer_gw_m_b_he
+    - generic [ref=f40e1832]:
+      - link "Amazon US Home" [ref=f40e1835] [cursor=pointer]:
+        - /url: /?ref_=footer_logo
+      - generic [ref=f40e1838]:
+        - generic [ref=f40e1839]:
+          - link "Choose a language for shopping. Current selection is English." [ref=f40e1840] [cursor=pointer]:
+            - /url: /customer-preferences/edit?ie=UTF8&preferencesReturnUrl=%2F&ref_=footer_lang
+            - generic [ref=f40e1842]: English
+          - button "Expand to Change Language or Country" [ref=f40e1843] [cursor=pointer]
+        - link "₹ INR - Indian Rupee" [ref=f40e1844] [cursor=pointer]:
+          - /url: /customer-preferences/edit?ie=UTF8&ref_=footer_cop&preferencesReturnUrl=%2Fs%3Fk%3DNCCCO%2Bmobile%2Bcrane%2Boperator%2Bstudy%2Bguide%26i%3Dstripbookss
+          - generic [ref=f40e1845]: ₹
+          - generic [ref=f40e1846]: INR - Indian Rupee
+        - button "Choose a country/region for shopping. The current selection is United States." [ref=f40e1847] [cursor=pointer]:
+          - generic [ref=f40e1849]: United States
+    - navigation "More on Amazon" [ref=f40e1850]:
+      - generic "More on Amazon" [ref=f40e1851]:
+        - list [ref=f40e1852]:
+          - listitem [ref=f40e1853]:
+            - link [ref=f40e1854] [cursor=pointer]:
+              - /url: https://music.amazon.com?ref=dm_aff_amz_com
+              - heading "Amazon Music" [level=5] [ref=f40e1855]
+              - generic [ref=f40e1856]: Stream millionsof songs
+          - listitem [ref=f40e1857]
+          - listitem [ref=f40e1858]:
+            - link [ref=f40e1859] [cursor=pointer]:
+              - /url: https://advertising.amazon.com/?ref=footer_advtsing_amzn_com
+              - heading "Amazon Ads" [level=5] [ref=f40e1860]
+              - generic [ref=f40e1861]: Reach customerswherever theyspend their time
+          - listitem [ref=f40e1862]
+          - listitem [ref=f40e1863]:
+            - link [ref=f40e1864] [cursor=pointer]:
+              - /url: https://www.6pm.com
+              - heading "6pm" [level=5] [ref=f40e1865]
+              - generic [ref=f40e1866]: Score dealson fashion brands
+          - listitem [ref=f40e1867]
+          - listitem [ref=f40e1868]:
+            - link [ref=f40e1869] [cursor=pointer]:
+              - /url: https://www.abebooks.com
+              - heading "AbeBooks" [level=5] [ref=f40e1870]
+              - generic [ref=f40e1871]: Books, art& collectibles
+          - listitem [ref=f40e1872]
+          - listitem [ref=f40e1873]:
+            - link [ref=f40e1874] [cursor=pointer]:
+              - /url: https://www.acx.com/
+              - heading "ACX" [level=5] [ref=f40e1875]
+              - generic [ref=f40e1876]: Audiobook PublishingMade Easy
+          - listitem [ref=f40e1877]
+          - listitem [ref=f40e1878]:
+            - link "Sell on Amazon Start a Selling Account" [ref=f40e1879] [cursor=pointer]:
+              - /url: https://sell.amazon.com/?ld=AZUSSOA-footer-aff&ref_=footer_sell
+              - heading "Sell on Amazon" [level=5] [ref=f40e1880]
+              - generic [ref=f40e1881]: Start a Selling Account
+          - listitem [ref=f40e1882]
+          - listitem [ref=f40e1883]:
+            - link [ref=f40e1884] [cursor=pointer]:
+              - /url: https://www.veeqo.com/?utm_source=amazon&utm_medium=website&utm_campaign=footer
+              - heading "Veeqo" [level=5] [ref=f40e1885]
+              - generic [ref=f40e1886]: Shipping SoftwareInventory Management
+        - list [ref=f40e1887]:
+          - listitem [ref=f40e1888]:
+            - link [ref=f40e1889] [cursor=pointer]:
+              - /url: /business?ref_=footer_retail_b2b
+              - heading "Amazon Business" [level=5] [ref=f40e1890]
+              - generic [ref=f40e1891]: Everything ForYour Business
+          - listitem [ref=f40e1892]
+          - listitem [ref=f40e1893]:
+            - link [ref=f40e1894] [cursor=pointer]:
+              - /url: /gp/browse.html?node=20338496011&ref_=footer_amazonglobal
+              - heading "AmazonGlobal" [level=5] [ref=f40e1895]
+              - generic [ref=f40e1896]: Ship OrdersInternationally
+          - listitem [ref=f40e1897]
+          - listitem [ref=f40e1898]:
+            - link [ref=f40e1899] [cursor=pointer]:
+              - /url: https://aws.amazon.com/what-is-cloud-computing/?sc_channel=EL&sc_campaign=amazonfooter
+              - heading "Amazon Web Services" [level=5] [ref=f40e1900]
+              - generic [ref=f40e1901]: Scalable CloudComputing Services
+          - listitem [ref=f40e1902]
+          - listitem [ref=f40e1903]:
+            - link [ref=f40e1904] [cursor=pointer]:
+              - /url: https://www.audible.com
+              - heading "Audible" [level=5] [ref=f40e1905]
+              - generic [ref=f40e1906]: Listen to Books & OriginalAudio Performances
+          - listitem [ref=f40e1907]
+          - listitem [ref=f40e1908]:
+            - link [ref=f40e1909] [cursor=pointer]:
+              - /url: https://www.boxofficemojo.com/?ref_=amzn_nav_ftr
+              - heading "Box Office Mojo" [level=5] [ref=f40e1910]
+              - generic [ref=f40e1911]: Find MovieBox Office Data
+          - listitem [ref=f40e1912]
+          - listitem [ref=f40e1913]:
+            - link [ref=f40e1914] [cursor=pointer]:
+              - /url: https://www.goodreads.com
+              - heading "Goodreads" [level=5] [ref=f40e1915]
+              - generic [ref=f40e1916]: Book reviews& recommendations
+          - listitem [ref=f40e1917]
+          - listitem [ref=f40e1918]:
+            - link [ref=f40e1919] [cursor=pointer]:
+              - /url: https://www.imdb.com
+              - heading "IMDb" [level=5] [ref=f40e1920]
+              - generic [ref=f40e1921]: Movies, TV& Celebrities
+        - list [ref=f40e1922]:
+          - listitem [ref=f40e1923]:
+            - link [ref=f40e1924] [cursor=pointer]:
+              - /url: https://pro.imdb.com?ref_=amzn_nav_ftr
+              - heading "IMDbPro" [level=5] [ref=f40e1925]
+              - generic [ref=f40e1926]: Get Info EntertainmentProfessionals Need
+          - listitem [ref=f40e1927]
+          - listitem [ref=f40e1928]:
+            - link [ref=f40e1929] [cursor=pointer]:
+              - /url: https://kdp.amazon.com
+              - heading "Kindle Direct Publishing" [level=5] [ref=f40e1930]
+              - generic [ref=f40e1931]: Indie Digital & Print PublishingMade Easy
+          - listitem [ref=f40e1932]
+          - listitem [ref=f40e1933]:
+            - link [ref=f40e1934] [cursor=pointer]:
+              - /url: https://videodirect.amazon.com/home/landing
+              - heading "Prime Video Direct" [level=5] [ref=f40e1935]
+              - generic [ref=f40e1936]: Video DistributionMade Easy
+          - listitem [ref=f40e1937]
+          - listitem [ref=f40e1938]:
+            - link [ref=f40e1939] [cursor=pointer]:
+              - /url: https://www.shopbop.com
+              - heading "Shopbop" [level=5] [ref=f40e1940]
+              - generic [ref=f40e1941]: DesignerFashion Brands
+          - listitem [ref=f40e1942]
+          - listitem [ref=f40e1943]:
+            - link [ref=f40e1944] [cursor=pointer]:
+              - /url: https://www.woot.com/
+              - heading "Woot!" [level=5] [ref=f40e1945]
+              - generic [ref=f40e1946]: Deals and Shenanigans
+          - listitem [ref=f40e1947]
+          - listitem [ref=f40e1948]:
+            - link [ref=f40e1949] [cursor=pointer]:
+              - /url: https://www.zappos.com
+              - heading "Zappos" [level=5] [ref=f40e1950]
+              - generic [ref=f40e1951]: Shoes &Clothing
+          - listitem [ref=f40e1952]
+          - listitem [ref=f40e1953]:
+            - link [ref=f40e1954] [cursor=pointer]:
+              - /url: https://ring.com
+              - heading "Ring" [level=5] [ref=f40e1955]
+              - generic [ref=f40e1956]: Smart HomeSecurity Systems
+        - list [ref=f40e1957]:
+          - listitem [ref=f40e1958]
+          - listitem [ref=f40e1959]
+          - listitem [ref=f40e1960]:
+            - link [ref=f40e1961] [cursor=pointer]:
+              - /url: https://eero.com/
+              - heading "eero WiFi" [level=5] [ref=f40e1962]
+              - generic [ref=f40e1963]: Stream 4K Videoin Every Room
+          - listitem [ref=f40e1964]
+          - listitem [ref=f40e1965]:
+            - link [ref=f40e1966] [cursor=pointer]:
+              - /url: https://blinkforhome.com/?ref=nav_footer
+              - heading "Blink" [level=5] [ref=f40e1967]
+              - generic [ref=f40e1968]: Smart Securityfor Every Home
+          - listitem [ref=f40e1969]
+          - listitem [ref=f40e1970]:
+            - link [ref=f40e1971] [cursor=pointer]:
+              - /url: https://shop.ring.com/pages/neighbors-app
+              - heading "Neighbors App" [level=5] [ref=f40e1972]
+              - generic [ref=f40e1973]: Real-Time Crime& Safety Alerts
+          - listitem [ref=f40e1974]
+          - listitem [ref=f40e1975]:
+            - link "PillPack Pharmacy Simplified" [ref=f40e1976] [cursor=pointer]:
+              - /url: https://www.pillpack.com
+              - heading "PillPack" [level=5] [ref=f40e1977]
+              - generic [ref=f40e1978]: Pharmacy Simplified
+          - listitem [ref=f40e1979]
+          - listitem [ref=f40e1980]
+          - listitem [ref=f40e1981]
+          - listitem [ref=f40e1982]
+    - generic [ref=f40e1983]:
+      - list [ref=f40e1984]:
+        - listitem [ref=f40e1985]:
+          - link "Conditions of Use" [ref=f40e1986] [cursor=pointer]:
+            - /url: /gp/help/customer/display.html?nodeId=508088&ref_=footer_cou
+        - listitem [ref=f40e1987]:
+          - link "Privacy Notice" [ref=f40e1988] [cursor=pointer]:
+            - /url: /gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ&ref_=footer_privacy
+        - listitem [ref=f40e1989]:
+          - link "Consumer Health Data Privacy Disclosure" [ref=f40e1990] [cursor=pointer]:
+            - /url: /gp/help/customer/display.html?ie=UTF8&nodeId=TnACMrGVghHocjL8KB&ref_=footer_consumer_health_data_privacy
+        - listitem [ref=f40e1991]:
+          - link "Your Ads Privacy Choices" [ref=f40e1992] [cursor=pointer]:
+            - /url: /privacyprefs?ref_=footer_iba
+        - listitem [ref=f40e1993]
+      - generic [ref=f40e1995]: © 1996-2026, Amazon.com, Inc. or its affiliates

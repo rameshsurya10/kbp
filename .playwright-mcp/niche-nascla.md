@@ -1,0 +1,1802 @@
+- generic [active] [ref=f35e1]:
+  - generic [ref=f35e2]:
+    - navigation "Shortcuts menu" [ref=f35e3]:
+      - heading "Skip to" [level=2] [ref=f35e4]
+      - list "Skip to" [ref=f35e5]:
+        - listitem [ref=f35e6]:
+          - link "main content" [ref=f35e7] [cursor=pointer]:
+            - /url: "#skippedLink"
+            - text: Main content
+        - listitem [ref=f35e8]:
+          - link "Results" [ref=f35e9] [cursor=pointer]:
+            - /url: .s-asin a:has(h2)
+        - listitem [ref=f35e10]:
+          - link "Filters" [ref=f35e11] [cursor=pointer]:
+            - /url: "#s-refinements > div.a-section > div:first-child"
+      - separator [ref=f35e12]
+      - heading "Keyboard shortcuts" [level=2] [ref=f35e13]
+      - list "Keyboard shortcuts" [ref=f35e14]:
+        - listitem [ref=f35e15]:
+          - link "Search, alt, forward slash" [ref=f35e16] [cursor=pointer]:
+            - /url: javascript:void(0)
+            - generic [ref=f35e17]:
+              - generic [ref=f35e18]: Search
+              - generic [ref=f35e19]:
+                - generic [ref=f35e20]: alt
+                - generic [ref=f35e21]: +
+                - generic [ref=f35e22]: /
+        - listitem [ref=f35e23]:
+          - link "Cart, shift, alt, c" [ref=f35e24] [cursor=pointer]:
+            - /url: javascript:void(0)
+            - generic [ref=f35e25]:
+              - generic [ref=f35e26]: Cart
+              - generic [ref=f35e27]:
+                - generic [ref=f35e28]: shift
+                - generic [ref=f35e29]: +
+                - generic [ref=f35e30]: alt
+                - generic [ref=f35e31]: +
+                - generic [ref=f35e32]: C
+        - listitem [ref=f35e33]:
+          - link "Home, shift, alt, h" [ref=f35e34] [cursor=pointer]:
+            - /url: javascript:void(0)
+            - generic [ref=f35e35]:
+              - generic [ref=f35e36]: Home
+              - generic [ref=f35e37]:
+                - generic [ref=f35e38]: shift
+                - generic [ref=f35e39]: +
+                - generic [ref=f35e40]: alt
+                - generic [ref=f35e41]: +
+                - generic [ref=f35e42]: H
+        - listitem [ref=f35e43]:
+          - link "Your orders, shift, alt, o" [ref=f35e44] [cursor=pointer]:
+            - /url: javascript:void(0)
+            - generic [ref=f35e45]:
+              - generic [ref=f35e46]: Orders
+              - generic [ref=f35e47]:
+                - generic [ref=f35e48]: shift
+                - generic [ref=f35e49]: +
+                - generic [ref=f35e50]: alt
+                - generic [ref=f35e51]: +
+                - generic [ref=f35e52]: O
+        - listitem [ref=f35e53]:
+          - button "Show/hide shortcuts, shift, alt, z" [ref=f35e54] [cursor=pointer]:
+            - generic [ref=f35e55]:
+              - generic [ref=f35e56]: Show/Hide shortcuts
+              - generic [ref=f35e57]:
+                - generic [ref=f35e58]: shift
+                - generic [ref=f35e59]: +
+                - generic [ref=f35e60]: alt
+                - generic [ref=f35e61]: +
+                - generic [ref=f35e62]: Z
+      - generic [ref=f35e63]: To move between items, use your keyboard's up or down arrows.
+    - banner [ref=f35e69]:
+      - navigation "Primary" [ref=f35e70]:
+        - generic [ref=f35e71]:
+          - generic [ref=f35e72]:
+            - link "Amazon" [ref=f35e74] [cursor=pointer]:
+              - /url: /ref=nav_logo
+            - button "Deliver to India" [ref=f35e77] [cursor=pointer]:
+              - generic [ref=f35e79]:
+                - generic [ref=f35e80]: Deliver to
+                - generic [ref=f35e81]: India
+          - search [ref=f35e84]:
+            - generic [ref=f35e87]:
+              - generic [ref=f35e88]: Books
+              - combobox "Select the department you want to search in" [ref=f35e91] [cursor=pointer]:
+                - option "All Departments"
+                - option "Arts & Crafts"
+                - option "Automotive"
+                - option "Baby"
+                - option "Beauty & Personal Care"
+                - option "Books" [selected]
+                - option "Boys' Fashion"
+                - option "Computers"
+                - option "Deals"
+                - option "Digital Music"
+                - option "Electronics"
+                - option "Girls' Fashion"
+                - option "Health & Household"
+                - option "Home & Kitchen"
+                - option "Industrial & Scientific"
+                - option "Kindle Store"
+                - option "Luggage"
+                - option "Men's Fashion"
+                - option "Movies & TV"
+                - option "Music, CDs & Vinyl"
+                - option "Pet Supplies"
+                - option "Prime Video"
+                - option "Software"
+                - option "Sports & Outdoors"
+                - option "Tools & Home Improvement"
+                - option "Toys & Games"
+                - option "Video Games"
+                - option "Women's Fashion"
+            - searchbox "Search Amazon" [ref=f35e94]: NASCLA contractor exam study guide
+            - generic "Go" [ref=f35e97] [cursor=pointer]:
+              - button "Go" [ref=f35e98]
+          - generic [ref=f35e100]:
+            - generic [ref=f35e101]:
+              - link "Choose a language for shopping in Amazon United States. The current selection is English (EN)." [ref=f35e102] [cursor=pointer]:
+                - /url: /customer-preferences/edit?ie=UTF8&preferencesReturnUrl=%2F&ref_=topnav_lang_ais
+                - generic [ref=f35e105]:
+                  - img "United States" [ref=f35e106]
+                  - generic [ref=f35e107]: EN
+              - button "Expand to Change Language or Country" [ref=f35e108] [cursor=pointer]
+            - generic [ref=f35e109]:
+              - link "Hello, sign in Account & Lists" [ref=f35e110] [cursor=pointer]:
+                - /url: https://www.amazon.com/ap/signin?openid.return_to=https%3A%2F%2Fwww.amazon.com%2Fs%3Fk%3DNASCLA%2Bcontractor%2Bexam%2Bstudy%2Bguide%26i%3Dstripbooks%26ref_%3Dnav_ya_signin&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=usflex&openid.mode=checkid_setup&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0
+                - generic [ref=f35e111]: Hello, sign in
+                - generic [ref=f35e113]: Account & Lists
+              - button "Expand Account and Lists" [ref=f35e114] [cursor=pointer]
+            - link "Returns & Orders" [ref=f35e115] [cursor=pointer]:
+              - /url: /gp/css/order-history?ref_=nav_orders_first
+              - generic [ref=f35e116]: Returns
+              - generic [ref=f35e117]: "& Orders"
+            - link "0 items in cart" [ref=f35e118] [cursor=pointer]:
+              - /url: /gp/cart/view.html?ref_=nav_cart
+              - generic [ref=f35e119]: "0"
+        - generic [ref=f35e134]:
+          - button "Open All Categories Menu" [ref=f35e136] [cursor=pointer]:
+            - generic [ref=f35e138]: All
+          - list [ref=f35e142]:
+            - listitem [ref=f35e143]:
+              - link "Today's Deals" [ref=f35e145] [cursor=pointer]:
+                - /url: /gp/goldbox?ref_=nav_cs_gb
+            - listitem [ref=f35e146]:
+              - link "Prime Video" [ref=f35e148] [cursor=pointer]:
+                - /url: /Amazon-Video/b/?ie=UTF8&node=2858778011&ref_=nav_cs_prime_video
+            - listitem [ref=f35e149]:
+              - link "Gift Cards" [ref=f35e151] [cursor=pointer]:
+                - /url: /gift-cards/b/?ie=UTF8&node=2238192011&ref_=nav_cs_gc
+            - listitem [ref=f35e152]:
+              - link "Sell" [ref=f35e154] [cursor=pointer]:
+                - /url: /b/?_encoding=UTF8&ld=AZUSSOA-sell&node=12766669011&ref_=nav_cs_sell
+            - listitem [ref=f35e155]:
+              - link "Customer Service" [ref=f35e157] [cursor=pointer]:
+                - /url: /gp/help/customer/display.html?nodeId=508510&ref_=nav_cs_customerservice
+            - listitem [ref=f35e158]:
+              - link "Registry" [ref=f35e160] [cursor=pointer]:
+                - /url: /gp/browse.html?node=16115931011&ref_=nav_cs_registry
+            - link "Click to call our Disability Customer Support line, or reach us directly at 1-888-283-1678" [ref=f35e161] [cursor=pointer]:
+              - /url: /gp/help/customer/accessibility
+              - text: Disability Customer Support
+        - navigation [ref=f35e167]:
+          - generic [ref=f35e168]:
+            - link "Books" [ref=f35e169] [cursor=pointer]:
+              - /url: /amz-books/store?ref=books_dsk_sn_books-logo-1b731
+              - img "Books" [ref=f35e170]
+            - link "Shop Books" [ref=f35e173] [cursor=pointer]:
+              - /url: /amz-books/store?ref=books_dsk_sn_USF_sb
+            - button "Categories" [ref=f35e175] [cursor=pointer]
+            - button "New & Trending" [ref=f35e178] [cursor=pointer]
+            - button "Deals" [ref=f35e181] [cursor=pointer]
+            - button "More" [ref=f35e184] [cursor=pointer]
+            - button "Your Books" [ref=f35e188] [cursor=pointer]
+        - dialog [ref=f35e190]
+    - generic [ref=f35e192]:
+      - heading [level=1] [ref=f35e195]:
+        - generic [ref=f35e196]:
+          - heading "1-16 of 364 results for \"NASCLA contractor exam study guide\"" [level=2] [ref=f35e199]
+          - generic [ref=f35e204]:
+            - generic [ref=f35e205]: "Sort by:"
+            - combobox "Sort by:" [ref=f35e206]:
+              - option "Featured" [selected]
+              - 'option "Price: Low to High"'
+              - 'option "Price: High to Low"'
+              - option "Avg. Customer Review"
+              - option "Publication Date"
+              - option "Most reviews"
+              - option "Best Sellers"
+            - generic [ref=f35e207] [cursor=pointer]: Sort by:Featured
+      - generic [ref=f35e211]:
+        - generic [ref=f35e213]:
+          - generic [ref=f35e215]:
+            - generic [ref=f35e217]:
+              - generic [ref=f35e220]:
+                - heading "Results" [level=2] [ref=f35e221]
+                - generic [ref=f35e222]: Check each product page for other buying options.
+              - generic:
+                - list:
+                  - listitem [ref=f35e223]:
+                    - generic [ref=f35e229]:
+                      - link [ref=f35e235] [cursor=pointer]:
+                        - /url: /Highlighted-Tabbed-Contractors-Business-Management/dp/B0D81H4YV3/ref=sr_1_1?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-1
+                      - generic [ref=f35e240]:
+                        - generic [ref=f35e241]:
+                          - link [ref=f35e242] [cursor=pointer]:
+                            - /url: /Highlighted-Tabbed-Contractors-Business-Management/dp/B0D81H4YV3/ref=sr_1_1?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-1
+                            - heading "Highlighted and Tabbed - NASCLA Contractors Guide to Business, Law and Project Management, Basic 14th Edition - from Exam Books" [level=2] [ref=f35e243]
+                          - generic [ref=f35e244]: by NASCLA | Jan 1, 2024
+                        - generic [ref=f35e247]:
+                          - text: "4.0"
+                          - button "4.0 out of 5 stars, rating details" [ref=f35e249] [cursor=pointer]:
+                            - generic [ref=f35e250]: 4.0 out of 5 stars
+                          - link "26 ratings" [ref=f35e255] [cursor=pointer]:
+                            - /url: /Highlighted-Tabbed-Contractors-Business-Management/dp/B0D81H4YV3/ref=sr_1_1?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-1#customerReviews
+                            - text: (26)
+                        - generic [ref=f35e258]:
+                          - link "Spiral-bound" [ref=f35e261] [cursor=pointer]:
+                            - /url: /Highlighted-Tabbed-Contractors-Business-Management/dp/B0D81H4YV3/ref=sr_1_1?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-1
+                          - button "Small Business" [ref=f35e269] [cursor=pointer]
+                          - link "See options" [ref=f35e278] [cursor=pointer]:
+                            - /url: /Highlighted-Tabbed-Contractors-Business-Management/dp/B0D81H4YV3/ref=sr_1_1_so_ABIS_BOOK?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-1
+                          - generic [ref=f35e280]:
+                            - text: No featured offers availableINR 12,849.03
+                            - link "(4 used & new offers)" [ref=f35e282] [cursor=pointer]:
+                              - /url: /gp/offer-listing/B0D81H4YV3/ref=sr_1_1_olp?s=books&keywords=NASCLA+contractor+exam+study+guide&dib_tag=se&dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&qid=1786348774&sr=1-1
+                  - listitem [ref=f35e285]:
+                    - generic [ref=f35e291]:
+                      - link [ref=f35e297] [cursor=pointer]:
+                        - /url: /NASCLA-Exam-Prep-2026-2027-Explanations/dp/B0GR5WQXQ7/ref=sr_1_2?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-2
+                      - generic [ref=f35e302]:
+                        - generic [ref=f35e303]:
+                          - link [ref=f35e304] [cursor=pointer]:
+                            - /url: /NASCLA-Exam-Prep-2026-2027-Explanations/dp/B0GR5WQXQ7/ref=sr_1_2?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-2
+                            - 'heading "NASCLA Exam Prep 2026-2027: Commercial General Building Contractor Study Guide with Complete Review of All Domains, 10 Full-Length Practice Tests and 1,100 Questions with Detailed Explanations" [level=2] [ref=f35e305]'
+                          - generic [ref=f35e306]: by Silas T. Harrison | Mar 3, 2026
+                        - generic [ref=f35e309]:
+                          - text: "5.0"
+                          - button "5.0 out of 5 stars, rating details" [ref=f35e311] [cursor=pointer]:
+                            - generic [ref=f35e312]: 5.0 out of 5 stars
+                          - link "1 ratings" [ref=f35e317] [cursor=pointer]:
+                            - /url: /NASCLA-Exam-Prep-2026-2027-Explanations/dp/B0GR5WQXQ7/ref=sr_1_2?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-2#customerReviews
+                            - text: (1)
+                        - generic [ref=f35e320]:
+                          - generic [ref=f35e321]:
+                            - link "Paperback" [ref=f35e323] [cursor=pointer]:
+                              - /url: /NASCLA-Exam-Prep-2026-2027-Explanations/dp/B0GR5WQXQ7/ref=sr_1_2?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-2
+                            - generic [ref=f35e325]:
+                              - generic [ref=f35e326]: Price, product page
+                              - link "INR 2,812.51" [ref=f35e327] [cursor=pointer]:
+                                - /url: /NASCLA-Exam-Prep-2026-2027-Explanations/dp/B0GR5WQXQ7/ref=sr_1_2?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-2
+                                - generic [ref=f35e328]:
+                                  - generic [ref=f35e329]: INR 2,812.51
+                                  - generic [ref=f35e330]:
+                                    - text: INR
+                                    - generic [ref=f35e331]:
+                                      - text: 2,812
+                                      - generic [ref=f35e332]: .
+                                    - text: "51"
+                          - generic [ref=f35e333]:
+                            - generic [ref=f35e334]: INR 1,305.84 delivery Aug 17 - 21
+                            - generic [ref=f35e340]: Ships to India
+                          - generic [ref=f35e354] [cursor=pointer]:
+                            - button "Add to cart" [ref=f35e355]
+                            - generic [ref=f35e356]: Add to cart
+                          - generic [ref=f35e359]:
+                            - separator [ref=f35e360]
+                            - link "Kindle" [ref=f35e362] [cursor=pointer]:
+                              - /url: /NASCLA-Exam-Prep-2026-2027-Explanations-ebook/dp/B0GR1P8R3M/ref=sr_1_2?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-2
+                            - generic [ref=f35e364]:
+                              - generic [ref=f35e365]: Price, product page
+                              - link "INR 0.00" [ref=f35e366] [cursor=pointer]:
+                                - /url: /NASCLA-Exam-Prep-2026-2027-Explanations-ebook/dp/B0GR1P8R3M/ref=sr_1_2?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-2
+                                - generic [ref=f35e367]:
+                                  - generic [ref=f35e368]: INR 0.00
+                                  - generic [ref=f35e369]:
+                                    - text: INR
+                                    - generic [ref=f35e370]:
+                                      - text: "0"
+                                      - generic [ref=f35e371]: .
+                                    - text: "00"
+                              - img "Kindle Unlimited" [ref=f35e373]
+                            - generic [ref=f35e374]:
+                              - text: Free with Kindle Unlimited membership
+                              - link "Join Now" [ref=f35e375] [cursor=pointer]:
+                                - /url: /kindle-dbs/ku2?passThroughAsin=B0GR1P8R3M&ref_=mbs_ku_lp
+                            - generic [ref=f35e380]: Available instantly
+                            - generic [ref=f35e381]: Or INR 813.77 to buy
+                  - listitem [ref=f35e384]:
+                    - generic [ref=f35e390]:
+                      - link [ref=f35e396] [cursor=pointer]:
+                        - /url: /NASCLA-Ohio-Contractors-Study-Guide/dp/B0H1LMSBKS/ref=sr_1_3?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-3
+                      - generic [ref=f35e401]:
+                        - generic [ref=f35e402]:
+                          - link [ref=f35e403] [cursor=pointer]:
+                            - /url: /NASCLA-Ohio-Contractors-Study-Guide/dp/B0H1LMSBKS/ref=sr_1_3?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-3
+                            - 'heading "NASCLA Ohio Contractors Study Guide: Exam Prep with 1,000 Practice Questions, Contract Management, Lien Laws, and Full Answer Explanations (NASCLA ... to Business, Law and Project Management)" [level=2] [ref=f35e404]'
+                          - generic [ref=f35e406]:
+                            - 'link "Book 2 of 2: NASCLA Contractors Guide to Business, Law and Project Management" [ref=f35e407] [cursor=pointer]':
+                              - /url: /dp/B0GX3673KY?binding=paperback&searchxofy=true&ref_=dbs_s_bs_series_rwt_tpbk&qid=1786348774&sr=1-3
+                            - text: "| by"
+                            - link "Roland S. Owen" [ref=f35e408] [cursor=pointer]:
+                              - /url: /Roland-S-Owen/e/B0GS38QKRR?ref=sr_ntt_srch_lnk_3&qid=1786348774&sr=1-3
+                            - text: "| May 12, 2026"
+                        - generic [ref=f35e411]:
+                          - generic [ref=f35e412]:
+                            - link "Paperback" [ref=f35e414] [cursor=pointer]:
+                              - /url: /NASCLA-Ohio-Contractors-Study-Guide/dp/B0H1LMSBKS/ref=sr_1_3?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-3
+                            - generic [ref=f35e416]:
+                              - generic [ref=f35e417]: Price, product page
+                              - 'link "INR 4,609.47 List: INR 6,661.51 List: INR 6,661.51" [ref=f35e418] [cursor=pointer]':
+                                - /url: /NASCLA-Ohio-Contractors-Study-Guide/dp/B0H1LMSBKS/ref=sr_1_3?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-3
+                                - generic [ref=f35e419]:
+                                  - generic [ref=f35e420]: INR 4,609.47
+                                  - generic [ref=f35e421]:
+                                    - text: INR
+                                    - generic [ref=f35e422]:
+                                      - text: 4,609
+                                      - generic [ref=f35e423]: .
+                                    - text: "47"
+                                - generic [ref=f35e424]: "List: INR 6,661.51"
+                                - generic [ref=f35e425]:
+                                  - text: "List:"
+                                  - generic [ref=f35e426]:
+                                    - generic [ref=f35e427]: INR 6,661.51
+                                    - text: INR6,661.51
+                          - generic [ref=f35e428]:
+                            - generic [ref=f35e429]: INR 1,272.53 delivery Aug 17 - 31
+                            - generic [ref=f35e435]: Ships to India
+                            - generic "Usually ships within 6 days" [ref=f35e437]
+                          - generic [ref=f35e451] [cursor=pointer]:
+                            - button "Add to cart" [ref=f35e452]
+                            - generic [ref=f35e453]: Add to cart
+                          - generic [ref=f35e456]:
+                            - separator [ref=f35e457]
+                            - link "Kindle" [ref=f35e459] [cursor=pointer]:
+                              - /url: /NASCLA-Ohio-Contractors-Study-Guide-ebook/dp/B0GX34SDMV/ref=sr_1_3?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-3
+                            - generic [ref=f35e461]:
+                              - generic [ref=f35e462]: Price, product page
+                              - 'link "INR 2,949.57 Print List Price: INR 6,661.51 Print List Price: INR 6,661.51" [ref=f35e463] [cursor=pointer]':
+                                - /url: /NASCLA-Ohio-Contractors-Study-Guide-ebook/dp/B0GX34SDMV/ref=sr_1_3?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-3
+                                - generic [ref=f35e464]:
+                                  - generic [ref=f35e465]: INR 2,949.57
+                                  - generic [ref=f35e466]:
+                                    - text: INR
+                                    - generic [ref=f35e467]:
+                                      - text: 2,949
+                                      - generic [ref=f35e468]: .
+                                    - text: "57"
+                                - generic [ref=f35e469]: "Print List Price: INR 6,661.51"
+                                - generic [ref=f35e470]:
+                                  - text: "Print List Price:"
+                                  - generic [ref=f35e471]:
+                                    - generic [ref=f35e472]: INR 6,661.51
+                                    - text: INR6,661.51
+                            - generic [ref=f35e477]: Available instantly
+                  - listitem [ref=f35e480]:
+                    - generic [ref=f35e486]:
+                      - link [ref=f35e492] [cursor=pointer]:
+                        - /url: /NASCLA-Maryland-Contractors-Study-Guide/dp/B0H5CHSCG6/ref=sr_1_4?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-4
+                      - generic [ref=f35e497]:
+                        - generic [ref=f35e498]:
+                          - link [ref=f35e499] [cursor=pointer]:
+                            - /url: /NASCLA-Maryland-Contractors-Study-Guide/dp/B0H5CHSCG6/ref=sr_1_4?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-4
+                            - 'heading "NASCLA Maryland Contractors Study Guide: Home Improvement License Exam Prep with 1,000+ Practice Questions, Mechanics'' Lien, Cooling-Off Period, & Full Answer Explanations" [level=2] [ref=f35e500]'
+                          - generic [ref=f35e502]:
+                            - text: by
+                            - link "Richard C. Thigpen" [ref=f35e503] [cursor=pointer]:
+                              - /url: /Richard-C-Thigpen/e/B0H4MCY2KF?ref=sr_ntt_srch_lnk_4&qid=1786348774&sr=1-4
+                            - text: "| Jun 15, 2026"
+                        - generic [ref=f35e506]:
+                          - generic [ref=f35e507]:
+                            - link "Paperback" [ref=f35e509] [cursor=pointer]:
+                              - /url: /NASCLA-Maryland-Contractors-Study-Guide/dp/B0H5CHSCG6/ref=sr_1_4?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-4
+                            - generic [ref=f35e511]:
+                              - generic [ref=f35e512]: Price, product page
+                              - 'link "INR 5,386.12 List: INR 6,661.51 List: INR 6,661.51" [ref=f35e513] [cursor=pointer]':
+                                - /url: /NASCLA-Maryland-Contractors-Study-Guide/dp/B0H5CHSCG6/ref=sr_1_4?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-4
+                                - generic [ref=f35e514]:
+                                  - generic [ref=f35e515]: INR 5,386.12
+                                  - generic [ref=f35e516]:
+                                    - text: INR
+                                    - generic [ref=f35e517]:
+                                      - text: 5,386
+                                      - generic [ref=f35e518]: .
+                                    - text: "12"
+                                - generic [ref=f35e519]: "List: INR 6,661.51"
+                                - generic [ref=f35e520]:
+                                  - text: "List:"
+                                  - generic [ref=f35e521]:
+                                    - generic [ref=f35e522]: INR 6,661.51
+                                    - text: INR6,661.51
+                          - generic [ref=f35e523]:
+                            - generic [ref=f35e524]: INR 1,281.10 delivery Tue, Aug 18
+                            - generic [ref=f35e530]: Ships to India
+                          - generic [ref=f35e544] [cursor=pointer]:
+                            - button "Add to cart" [ref=f35e545]
+                            - generic [ref=f35e546]: Add to cart
+                          - generic [ref=f35e549]:
+                            - separator [ref=f35e550]
+                            - link "Kindle" [ref=f35e552] [cursor=pointer]:
+                              - /url: /NASCLA-Maryland-Contractors-Study-Guide-ebook/dp/B0H5CDY81L/ref=sr_1_4?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-4
+                            - generic [ref=f35e554]:
+                              - generic [ref=f35e555]: Price, product page
+                              - 'link "INR 2,949.57 Print List Price: INR 6,661.51 Print List Price: INR 6,661.51" [ref=f35e556] [cursor=pointer]':
+                                - /url: /NASCLA-Maryland-Contractors-Study-Guide-ebook/dp/B0H5CDY81L/ref=sr_1_4?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-4
+                                - generic [ref=f35e557]:
+                                  - generic [ref=f35e558]: INR 2,949.57
+                                  - generic [ref=f35e559]:
+                                    - text: INR
+                                    - generic [ref=f35e560]:
+                                      - text: 2,949
+                                      - generic [ref=f35e561]: .
+                                    - text: "57"
+                                - generic [ref=f35e562]: "Print List Price: INR 6,661.51"
+                                - generic [ref=f35e563]:
+                                  - text: "Print List Price:"
+                                  - generic [ref=f35e564]:
+                                    - generic [ref=f35e565]: INR 6,661.51
+                                    - text: INR6,661.51
+                            - generic [ref=f35e570]: Available instantly
+                  - listitem [ref=f35e573]:
+                    - generic [ref=f35e579]:
+                      - link [ref=f35e585] [cursor=pointer]:
+                        - /url: /NASCLA-Georgia-Contractors-Study-Guide/dp/B0H5D7KTLV/ref=sr_1_5?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-5
+                      - generic [ref=f35e590]:
+                        - generic [ref=f35e591]:
+                          - link [ref=f35e592] [cursor=pointer]:
+                            - /url: /NASCLA-Georgia-Contractors-Study-Guide/dp/B0H5D7KTLV/ref=sr_1_5?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-5
+                            - 'heading "NASCLA Georgia Contractors Study Guide: Business and Law Exam Prep with 1,000 Practice Questions, Lien Waivers, Surety Bonds, & Full Answer Explanations" [level=2] [ref=f35e593]'
+                          - generic [ref=f35e595]:
+                            - text: by
+                            - link "Richard C. Thigpen" [ref=f35e596] [cursor=pointer]:
+                              - /url: /Richard-C-Thigpen/e/B0H4MCY2KF?ref=sr_ntt_srch_lnk_5&qid=1786348774&sr=1-5
+                            - text: "| Jun 15, 2026"
+                        - generic [ref=f35e599]:
+                          - generic [ref=f35e600]:
+                            - link "Paperback" [ref=f35e602] [cursor=pointer]:
+                              - /url: /NASCLA-Georgia-Contractors-Study-Guide/dp/B0H5D7KTLV/ref=sr_1_5?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-5
+                            - generic [ref=f35e604]:
+                              - generic [ref=f35e605]: Price, product page
+                              - 'link "INR 5,053.95 List: INR 6,661.51 List: INR 6,661.51" [ref=f35e606] [cursor=pointer]':
+                                - /url: /NASCLA-Georgia-Contractors-Study-Guide/dp/B0H5D7KTLV/ref=sr_1_5?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-5
+                                - generic [ref=f35e607]:
+                                  - generic [ref=f35e608]: INR 5,053.95
+                                  - generic [ref=f35e609]:
+                                    - text: INR
+                                    - generic [ref=f35e610]:
+                                      - text: 5,053
+                                      - generic [ref=f35e611]: .
+                                    - text: "95"
+                                - generic [ref=f35e612]: "List: INR 6,661.51"
+                                - generic [ref=f35e613]:
+                                  - text: "List:"
+                                  - generic [ref=f35e614]:
+                                    - generic [ref=f35e615]: INR 6,661.51
+                                    - text: INR6,661.51
+                          - generic [ref=f35e616]:
+                            - generic [ref=f35e617]: INR 1,272.53 delivery Aug 17 - 21
+                            - generic [ref=f35e623]: Ships to India
+                          - generic [ref=f35e637] [cursor=pointer]:
+                            - button "Add to cart" [ref=f35e638]
+                            - generic [ref=f35e639]: Add to cart
+                          - generic [ref=f35e642]:
+                            - separator [ref=f35e643]
+                            - link "Kindle" [ref=f35e645] [cursor=pointer]:
+                              - /url: /NASCLA-Georgia-Contractors-Study-Guide-ebook/dp/B0H5CV1WQG/ref=sr_1_5?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-5
+                            - generic [ref=f35e647]:
+                              - generic [ref=f35e648]: Price, product page
+                              - 'link "INR 2,949.57 Print List Price: INR 6,661.51 Print List Price: INR 6,661.51" [ref=f35e649] [cursor=pointer]':
+                                - /url: /NASCLA-Georgia-Contractors-Study-Guide-ebook/dp/B0H5CV1WQG/ref=sr_1_5?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-5
+                                - generic [ref=f35e650]:
+                                  - generic [ref=f35e651]: INR 2,949.57
+                                  - generic [ref=f35e652]:
+                                    - text: INR
+                                    - generic [ref=f35e653]:
+                                      - text: 2,949
+                                      - generic [ref=f35e654]: .
+                                    - text: "57"
+                                - generic [ref=f35e655]: "Print List Price: INR 6,661.51"
+                                - generic [ref=f35e656]:
+                                  - text: "Print List Price:"
+                                  - generic [ref=f35e657]:
+                                    - generic [ref=f35e658]: INR 6,661.51
+                                    - text: INR6,661.51
+                            - generic [ref=f35e663]: Available instantly
+                  - listitem [ref=f35e666]:
+                    - generic [ref=f35e672]:
+                      - link [ref=f35e678] [cursor=pointer]:
+                        - /url: /NASCLA-Arkansas-Contractors-Study-Guide/dp/B0H5D5WNBQ/ref=sr_1_6?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-6
+                      - generic [ref=f35e683]:
+                        - generic [ref=f35e684]:
+                          - link [ref=f35e685] [cursor=pointer]:
+                            - /url: /NASCLA-Arkansas-Contractors-Study-Guide/dp/B0H5D5WNBQ/ref=sr_1_6?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-6
+                            - 'heading "NASCLA Arkansas Contractors Study Guide: Business and Law Exam Prep with 1,000 Practice Questions, Lien Laws, Surety Bonds, & Full Answer Explanations" [level=2] [ref=f35e686]'
+                          - generic [ref=f35e688]:
+                            - text: by
+                            - link "Richard C. Thigpen" [ref=f35e689] [cursor=pointer]:
+                              - /url: /Richard-C-Thigpen/e/B0H4MCY2KF?ref=sr_ntt_srch_lnk_6&qid=1786348774&sr=1-6
+                            - text: "| Jun 15, 2026"
+                        - generic [ref=f35e692]:
+                          - generic [ref=f35e693]:
+                            - link "Paperback" [ref=f35e695] [cursor=pointer]:
+                              - /url: /NASCLA-Arkansas-Contractors-Study-Guide/dp/B0H5D5WNBQ/ref=sr_1_6?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-6
+                            - generic [ref=f35e697]:
+                              - generic [ref=f35e698]: Price, product page
+                              - 'link "INR 5,366.14 List: INR 6,661.51 List: INR 6,661.51" [ref=f35e699] [cursor=pointer]':
+                                - /url: /NASCLA-Arkansas-Contractors-Study-Guide/dp/B0H5D5WNBQ/ref=sr_1_6?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-6
+                                - generic [ref=f35e700]:
+                                  - generic [ref=f35e701]: INR 5,366.14
+                                  - generic [ref=f35e702]:
+                                    - text: INR
+                                    - generic [ref=f35e703]:
+                                      - text: 5,366
+                                      - generic [ref=f35e704]: .
+                                    - text: "14"
+                                - generic [ref=f35e705]: "List: INR 6,661.51"
+                                - generic [ref=f35e706]:
+                                  - text: "List:"
+                                  - generic [ref=f35e707]:
+                                    - generic [ref=f35e708]: INR 6,661.51
+                                    - text: INR6,661.51
+                          - generic [ref=f35e709]:
+                            - generic [ref=f35e710]: INR 1,270.63 delivery Aug 17 - 21
+                            - generic [ref=f35e716]: Ships to India
+                          - generic [ref=f35e730] [cursor=pointer]:
+                            - button "Add to cart" [ref=f35e731]
+                            - generic [ref=f35e732]: Add to cart
+                          - generic [ref=f35e735]:
+                            - separator [ref=f35e736]
+                            - link "Kindle" [ref=f35e738] [cursor=pointer]:
+                              - /url: /NASCLA-Arkansas-Contractors-Study-Guide-ebook/dp/B0H4X4JCLS/ref=sr_1_6?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-6
+                            - generic [ref=f35e740]:
+                              - generic [ref=f35e741]: Price, product page
+                              - 'link "INR 2,949.57 Print List Price: INR 6,661.51 Print List Price: INR 6,661.51" [ref=f35e742] [cursor=pointer]':
+                                - /url: /NASCLA-Arkansas-Contractors-Study-Guide-ebook/dp/B0H4X4JCLS/ref=sr_1_6?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-6
+                                - generic [ref=f35e743]:
+                                  - generic [ref=f35e744]: INR 2,949.57
+                                  - generic [ref=f35e745]:
+                                    - text: INR
+                                    - generic [ref=f35e746]:
+                                      - text: 2,949
+                                      - generic [ref=f35e747]: .
+                                    - text: "57"
+                                - generic [ref=f35e748]: "Print List Price: INR 6,661.51"
+                                - generic [ref=f35e749]:
+                                  - text: "Print List Price:"
+                                  - generic [ref=f35e750]:
+                                    - generic [ref=f35e751]: INR 6,661.51
+                                    - text: INR6,661.51
+                            - generic [ref=f35e756]: Available instantly
+                  - listitem [ref=f35e759]:
+                    - generic [ref=f35e765]:
+                      - link [ref=f35e771] [cursor=pointer]:
+                        - /url: /Book-Preprinted-Tabs-Contractors-Management/dp/B0DBRPQ6C7/ref=sr_1_7?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-7
+                      - generic [ref=f35e776]:
+                        - generic [ref=f35e777]:
+                          - link [ref=f35e778] [cursor=pointer]:
+                            - /url: /Book-Preprinted-Tabs-Contractors-Management/dp/B0DBRPQ6C7/ref=sr_1_7?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-7
+                            - heading "Book and Preprinted Tabs - NASCLA Contractors Guide to Business, Law and Project Management, Basic 14th Edition" [level=2] [ref=f35e779]
+                          - generic [ref=f35e780]: by NASCLA | Jan 1, 2024
+                        - generic [ref=f35e783]:
+                          - text: "5.0"
+                          - button "5.0 out of 5 stars, rating details" [ref=f35e785] [cursor=pointer]:
+                            - generic [ref=f35e786]: 5.0 out of 5 stars
+                          - link "1 ratings" [ref=f35e791] [cursor=pointer]:
+                            - /url: /Book-Preprinted-Tabs-Contractors-Management/dp/B0DBRPQ6C7/ref=sr_1_7?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-7#customerReviews
+                            - text: (1)
+                        - generic [ref=f35e794]:
+                          - link "Spiral-bound" [ref=f35e797] [cursor=pointer]:
+                            - /url: /Book-Preprinted-Tabs-Contractors-Management/dp/B0DBRPQ6C7/ref=sr_1_7?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-7
+                          - button "Small Business" [ref=f35e805] [cursor=pointer]
+                          - link "See options" [ref=f35e814] [cursor=pointer]:
+                            - /url: /Book-Preprinted-Tabs-Contractors-Management/dp/B0DBRPQ6C7/ref=sr_1_7_so_ABIS_BOOK?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-7
+                          - generic [ref=f35e816]:
+                            - text: No featured offers availableINR 10,945.47
+                            - link "(5 used & new offers)" [ref=f35e818] [cursor=pointer]:
+                              - /url: /gp/offer-listing/B0DBRPQ6C7/ref=sr_1_7_olp?s=books&keywords=NASCLA+contractor+exam+study+guide&dib_tag=se&dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&qid=1786348774&sr=1-7
+                  - listitem [ref=f35e821]:
+                    - generic [ref=f35e827]:
+                      - link [ref=f35e833] [cursor=pointer]:
+                        - /url: /NASCLA-Contractor-Business-Project-Management/dp/1094759287/ref=sr_1_8?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-8
+                      - generic [ref=f35e838]:
+                        - generic [ref=f35e839]:
+                          - link [ref=f35e840] [cursor=pointer]:
+                            - /url: /NASCLA-Contractor-Business-Project-Management/dp/1094759287/ref=sr_1_8?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-8
+                            - 'heading "NASCLA Contractor Guide to Business, Law & Project Management Study Review: 2019 Study Review & Practice Exams" [level=2] [ref=f35e841]'
+                          - generic [ref=f35e842]: by One Exam Prep | Apr 16, 2019
+                        - generic [ref=f35e845]:
+                          - text: "4.4"
+                          - button "4.4 out of 5 stars, rating details" [ref=f35e847] [cursor=pointer]:
+                            - generic [ref=f35e848]: 4.4 out of 5 stars
+                          - link "19 ratings" [ref=f35e853] [cursor=pointer]:
+                            - /url: /NASCLA-Contractor-Business-Project-Management/dp/1094759287/ref=sr_1_8?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-8#customerReviews
+                            - text: (19)
+                        - generic [ref=f35e856]:
+                          - generic [ref=f35e857]:
+                            - link "Paperback" [ref=f35e859] [cursor=pointer]:
+                              - /url: /NASCLA-Contractor-Business-Project-Management/dp/1094759287/ref=sr_1_8?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-8
+                            - generic [ref=f35e861]:
+                              - generic [ref=f35e862]: Price, product page
+                              - 'link "INR 3,450.20 List: INR 3,802.36 List: INR 3,802.36" [ref=f35e863] [cursor=pointer]':
+                                - /url: /NASCLA-Contractor-Business-Project-Management/dp/1094759287/ref=sr_1_8?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-8
+                                - generic [ref=f35e864]:
+                                  - generic [ref=f35e865]: INR 3,450.20
+                                  - generic [ref=f35e866]:
+                                    - text: INR
+                                    - generic [ref=f35e867]:
+                                      - text: 3,450
+                                      - generic [ref=f35e868]: .
+                                    - text: "20"
+                                - generic [ref=f35e869]: "List: INR 3,802.36"
+                                - generic [ref=f35e870]:
+                                  - text: "List:"
+                                  - generic [ref=f35e871]:
+                                    - generic [ref=f35e872]: INR 3,802.36
+                                    - text: INR3,802.36
+                          - generic [ref=f35e873]:
+                            - generic [ref=f35e874]: INR 996.51 delivery Aug 17 - 21
+                            - generic [ref=f35e880]: Ships to India
+                          - generic [ref=f35e894] [cursor=pointer]:
+                            - button "Add to cart" [ref=f35e895]
+                            - generic [ref=f35e896]: Add to cart
+                          - generic [ref=f35e899]:
+                            - separator [ref=f35e900]
+                            - link "Kindle" [ref=f35e902] [cursor=pointer]:
+                              - /url: /NASCLA-Contractor-Business-Project-Management-ebook/dp/B07QS73Q9T/ref=sr_1_8?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-8
+                            - generic [ref=f35e904]:
+                              - generic [ref=f35e905]: Price, product page
+                              - 'link "INR 3,450.20 Digital List Price: INR 3,802.36 Digital List Price: INR 3,802.36" [ref=f35e906] [cursor=pointer]':
+                                - /url: /NASCLA-Contractor-Business-Project-Management-ebook/dp/B07QS73Q9T/ref=sr_1_8?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-8
+                                - generic [ref=f35e907]:
+                                  - generic [ref=f35e908]: INR 3,450.20
+                                  - generic [ref=f35e909]:
+                                    - text: INR
+                                    - generic [ref=f35e910]:
+                                      - text: 3,450
+                                      - generic [ref=f35e911]: .
+                                    - text: "20"
+                                - generic [ref=f35e912]: "Digital List Price: INR 3,802.36"
+                                - generic [ref=f35e913]:
+                                  - text: "Digital List Price:"
+                                  - generic [ref=f35e914]:
+                                    - generic [ref=f35e915]: INR 3,802.36
+                                    - text: INR3,802.36
+                            - generic [ref=f35e920]: Available instantly
+                  - listitem [ref=f35e923]:
+                    - generic [ref=f35e929]:
+                      - link [ref=f35e935] [cursor=pointer]:
+                        - /url: /North-Carolina-General-Contractors-License/dp/B0GVMQ795X/ref=sr_1_9?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-9
+                      - generic [ref=f35e940]:
+                        - generic [ref=f35e941]:
+                          - link [ref=f35e942] [cursor=pointer]:
+                            - /url: /North-Carolina-General-Contractors-License/dp/B0GVMQ795X/ref=sr_1_9?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-9
+                            - 'heading "North Carolina General Contractors License Exam Prep: Comprehensive Review Manual with 1,000+ Practice Questions, NC Building Code, Site Work, Concrete, Masonry, Lien Law, and Full Answer Explanations" [level=2] [ref=f35e943]'
+                          - generic [ref=f35e945]:
+                            - 'link "Book 2 of 5: General Contractors License Exams" [ref=f35e946] [cursor=pointer]':
+                              - /url: /dp/B0DK4K88KY?binding=paperback&searchxofy=true&ref_=dbs_s_bs_series_rwt_tpbk&qid=1786348774&sr=1-9
+                            - text: "| by"
+                            - link "Herman H. McNeil" [ref=f35e947] [cursor=pointer]:
+                              - /url: /Herman-H-McNeil/e/B0GS5SHYCM?ref=sr_ntt_srch_lnk_9&qid=1786348774&sr=1-9
+                            - text: "| Mar 31, 2026"
+                        - generic [ref=f35e949]:
+                          - text: "4.4"
+                          - button "4.4 out of 5 stars, rating details" [ref=f35e951] [cursor=pointer]:
+                            - generic [ref=f35e952]: 4.4 out of 5 stars
+                          - link "12 ratings" [ref=f35e957] [cursor=pointer]:
+                            - /url: /North-Carolina-General-Contractors-License/dp/B0GVMQ795X/ref=sr_1_9?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-9#customerReviews
+                            - text: (12)
+                        - generic [ref=f35e960]:
+                          - generic [ref=f35e961]:
+                            - link "Paperback" [ref=f35e963] [cursor=pointer]:
+                              - /url: /North-Carolina-General-Contractors-License/dp/B0GVMQ795X/ref=sr_1_9?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-9
+                            - generic [ref=f35e965]:
+                              - generic [ref=f35e966]: Price, product page
+                              - link "INR 3,806.17" [ref=f35e967] [cursor=pointer]:
+                                - /url: /North-Carolina-General-Contractors-License/dp/B0GVMQ795X/ref=sr_1_9?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-9
+                                - generic [ref=f35e968]:
+                                  - generic [ref=f35e969]: INR 3,806.17
+                                  - generic [ref=f35e970]:
+                                    - text: INR
+                                    - generic [ref=f35e971]:
+                                      - text: 3,806
+                                      - generic [ref=f35e972]: .
+                                    - text: "17"
+                          - generic [ref=f35e973]:
+                            - generic [ref=f35e974]: INR 1,230.65 delivery Aug 17 - 21
+                            - generic [ref=f35e980]: Ships to India
+                          - generic [ref=f35e994] [cursor=pointer]:
+                            - button "Add to cart" [ref=f35e995]
+                            - generic [ref=f35e996]: Add to cart
+                          - generic [ref=f35e999]:
+                            - separator [ref=f35e1000]
+                            - link "Kindle" [ref=f35e1002] [cursor=pointer]:
+                              - /url: /North-Carolina-General-Contractors-License-ebook/dp/B0DTSZK466/ref=sr_1_9?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-9
+                            - generic [ref=f35e1004]:
+                              - generic [ref=f35e1005]: Price, product page
+                              - 'link "INR 1,997.79 Print List Price: INR 3,806.17 Print List Price: INR 3,806.17" [ref=f35e1006] [cursor=pointer]':
+                                - /url: /North-Carolina-General-Contractors-License-ebook/dp/B0DTSZK466/ref=sr_1_9?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-9
+                                - generic [ref=f35e1007]:
+                                  - generic [ref=f35e1008]: INR 1,997.79
+                                  - generic [ref=f35e1009]:
+                                    - text: INR
+                                    - generic [ref=f35e1010]:
+                                      - text: 1,997
+                                      - generic [ref=f35e1011]: .
+                                    - text: "79"
+                                - generic [ref=f35e1012]: "Print List Price: INR 3,806.17"
+                                - generic [ref=f35e1013]:
+                                  - text: "Print List Price:"
+                                  - generic [ref=f35e1014]:
+                                    - generic [ref=f35e1015]: INR 3,806.17
+                                    - text: INR3,806.17
+                            - generic [ref=f35e1020]: Available instantly
+                  - listitem [ref=f35e1023]:
+                    - generic [ref=f35e1029]:
+                      - link [ref=f35e1035] [cursor=pointer]:
+                        - /url: /CONNECTICUT-NASCLA-Contractors-Business-Management-Connecticut/dp/1948558238/ref=sr_1_10?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-10
+                      - generic [ref=f35e1040]:
+                        - generic [ref=f35e1041]:
+                          - link [ref=f35e1042] [cursor=pointer]:
+                            - /url: /CONNECTICUT-NASCLA-Contractors-Business-Management-Connecticut/dp/1948558238/ref=sr_1_10?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-10
+                            - heading "CONNECTICUT-NASCLA Contractors Guide to Business, Law and Project Management, Connecticut 6th Edition" [level=2] [ref=f35e1043]
+                          - generic [ref=f35e1044]: by NASCLA | Jan 1, 2023
+                        - generic [ref=f35e1047]:
+                          - text: "4.9"
+                          - button "4.9 out of 5 stars, rating details" [ref=f35e1049] [cursor=pointer]:
+                            - generic [ref=f35e1050]: 4.9 out of 5 stars
+                          - link "12 ratings" [ref=f35e1055] [cursor=pointer]:
+                            - /url: /CONNECTICUT-NASCLA-Contractors-Business-Management-Connecticut/dp/1948558238/ref=sr_1_10?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-10#customerReviews
+                            - text: (12)
+                        - generic [ref=f35e1056]:
+                          - generic [ref=f35e1058]:
+                            - link "Spiral-bound" [ref=f35e1061] [cursor=pointer]:
+                              - /url: /CONNECTICUT-NASCLA-Contractors-Business-Management-Connecticut/dp/1948558238/ref=sr_1_10?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-10
+                            - link "See options" [ref=f35e1069] [cursor=pointer]:
+                              - /url: /CONNECTICUT-NASCLA-Contractors-Business-Management-Connecticut/dp/1948558238/ref=sr_1_10_so_ABIS_BOOK?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-10
+                            - generic [ref=f35e1071]:
+                              - text: No featured offers availableINR 8,467.99
+                              - link "(2 used & new offers)" [ref=f35e1073] [cursor=pointer]:
+                                - /url: /gp/offer-listing/1948558238/ref=sr_1_10_olp?s=books&keywords=NASCLA+contractor+exam+study+guide&dib_tag=se&dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&qid=1786348774&sr=1-10
+                          - generic [ref=f35e1074]: "Ages: 12 years and up"
+                  - listitem [ref=f35e1078]:
+                    - generic [ref=f35e1084]:
+                      - link [ref=f35e1090] [cursor=pointer]:
+                        - /url: /NASCLA-South-Carolina-Contractors-Study/dp/B0H5534RY9/ref=sr_1_11?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-11
+                      - generic [ref=f35e1095]:
+                        - generic [ref=f35e1096]:
+                          - link [ref=f35e1097] [cursor=pointer]:
+                            - /url: /NASCLA-South-Carolina-Contractors-Study/dp/B0H5534RY9/ref=sr_1_11?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-11
+                            - 'heading "NASCLA South Carolina Contractors Study Guide: Business Management and Law Exam Prep with 1,000 Practice Questions, Estimating, Bidding, Project Management, & Full Answer Explanations" [level=2] [ref=f35e1098]'
+                          - generic [ref=f35e1100]:
+                            - text: by
+                            - link "Richard C. Thigpen" [ref=f35e1101] [cursor=pointer]:
+                              - /url: /Richard-C-Thigpen/e/B0H4MCY2KF?ref=sr_ntt_srch_lnk_11&qid=1786348774&sr=1-11
+                            - text: "| Jun 12, 2026"
+                        - generic [ref=f35e1103]:
+                          - text: "5.0"
+                          - button "5.0 out of 5 stars, rating details" [ref=f35e1105] [cursor=pointer]:
+                            - generic [ref=f35e1106]: 5.0 out of 5 stars
+                          - link "2 ratings" [ref=f35e1111] [cursor=pointer]:
+                            - /url: /NASCLA-South-Carolina-Contractors-Study/dp/B0H5534RY9/ref=sr_1_11?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-11#customerReviews
+                            - text: (2)
+                        - generic [ref=f35e1114]:
+                          - generic [ref=f35e1115]:
+                            - link "Paperback" [ref=f35e1117] [cursor=pointer]:
+                              - /url: /NASCLA-South-Carolina-Contractors-Study/dp/B0H5534RY9/ref=sr_1_11?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-11
+                            - generic [ref=f35e1119]:
+                              - generic [ref=f35e1120]: Price, product page
+                              - 'link "INR 4,647.54 List: INR 6,661.51 List: INR 6,661.51" [ref=f35e1121] [cursor=pointer]':
+                                - /url: /NASCLA-South-Carolina-Contractors-Study/dp/B0H5534RY9/ref=sr_1_11?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-11
+                                - generic [ref=f35e1122]:
+                                  - generic [ref=f35e1123]: INR 4,647.54
+                                  - generic [ref=f35e1124]:
+                                    - text: INR
+                                    - generic [ref=f35e1125]:
+                                      - text: 4,647
+                                      - generic [ref=f35e1126]: .
+                                    - text: "54"
+                                - generic [ref=f35e1127]: "List: INR 6,661.51"
+                                - generic [ref=f35e1128]:
+                                  - text: "List:"
+                                  - generic [ref=f35e1129]:
+                                    - generic [ref=f35e1130]: INR 6,661.51
+                                    - text: INR6,661.51
+                          - generic [ref=f35e1131]:
+                            - generic [ref=f35e1132]: INR 1,289.66 delivery Aug 17 - 21
+                            - generic [ref=f35e1138]: Ships to India
+                          - generic [ref=f35e1152] [cursor=pointer]:
+                            - button "Add to cart" [ref=f35e1153]
+                            - generic [ref=f35e1154]: Add to cart
+                          - generic [ref=f35e1157]:
+                            - separator [ref=f35e1158]
+                            - link "Kindle" [ref=f35e1160] [cursor=pointer]:
+                              - /url: /NASCLA-South-Carolina-Contractors-Study-ebook/dp/B0H51GNK2L/ref=sr_1_11?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-11
+                            - generic [ref=f35e1162]:
+                              - generic [ref=f35e1163]: Price, product page
+                              - 'link "INR 2,949.57 Print List Price: INR 6,661.51 Print List Price: INR 6,661.51" [ref=f35e1164] [cursor=pointer]':
+                                - /url: /NASCLA-South-Carolina-Contractors-Study-ebook/dp/B0H51GNK2L/ref=sr_1_11?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-11
+                                - generic [ref=f35e1165]:
+                                  - generic [ref=f35e1166]: INR 2,949.57
+                                  - generic [ref=f35e1167]:
+                                    - text: INR
+                                    - generic [ref=f35e1168]:
+                                      - text: 2,949
+                                      - generic [ref=f35e1169]: .
+                                    - text: "57"
+                                - generic [ref=f35e1170]: "Print List Price: INR 6,661.51"
+                                - generic [ref=f35e1171]:
+                                  - text: "Print List Price:"
+                                  - generic [ref=f35e1172]:
+                                    - generic [ref=f35e1173]: INR 6,661.51
+                                    - text: INR6,661.51
+                            - generic [ref=f35e1178]: Available instantly
+                  - listitem [ref=f35e1181]:
+                    - generic [ref=f35e1187]:
+                      - link [ref=f35e1193] [cursor=pointer]:
+                        - /url: /NASCLA-OREGON-Contractors-Study-Guide-ebook/dp/B0H1949CBG/ref=sr_1_12?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-12
+                      - generic [ref=f35e1198]:
+                        - generic [ref=f35e1199]:
+                          - link [ref=f35e1200] [cursor=pointer]:
+                            - /url: /NASCLA-OREGON-Contractors-Study-Guide-ebook/dp/B0H1949CBG/ref=sr_1_12?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-12
+                            - 'heading "NASCLA OREGON Contractors Study Guide: CCB Exam Prep with 1,000+ Practice Questions, Lien Laws, Surety Bonds, and Full Answer Explanations" [level=2] [ref=f35e1201]'
+                          - generic [ref=f35e1203]:
+                            - text: by
+                            - link "Richard C. Thigpen" [ref=f35e1204] [cursor=pointer]:
+                              - /url: /Richard-C-Thigpen/e/B0H4MCY2KF?ref=sr_ntt_srch_lnk_12&qid=1786348774&sr=1-12
+                            - text: "| Jun 10, 2026"
+                        - generic [ref=f35e1206]:
+                          - text: "5.0"
+                          - button "5.0 out of 5 stars, rating details" [ref=f35e1208] [cursor=pointer]:
+                            - generic [ref=f35e1209]: 5.0 out of 5 stars
+                          - link "2 ratings" [ref=f35e1214] [cursor=pointer]:
+                            - /url: /NASCLA-OREGON-Contractors-Study-Guide-ebook/dp/B0H1949CBG/ref=sr_1_12?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-12#customerReviews
+                            - text: (2)
+                        - generic [ref=f35e1217]:
+                          - generic [ref=f35e1218]:
+                            - link "Kindle" [ref=f35e1220] [cursor=pointer]:
+                              - /url: /NASCLA-OREGON-Contractors-Study-Guide-ebook/dp/B0H1949CBG/ref=sr_1_12?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-12
+                            - generic [ref=f35e1222]:
+                              - generic [ref=f35e1223]: Price, product page
+                              - 'link "INR 2,949.57 Print List Price: INR 6,661.51 Print List Price: INR 6,661.51" [ref=f35e1224] [cursor=pointer]':
+                                - /url: /NASCLA-OREGON-Contractors-Study-Guide-ebook/dp/B0H1949CBG/ref=sr_1_12?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-12
+                                - generic [ref=f35e1225]:
+                                  - generic [ref=f35e1226]: INR 2,949.57
+                                  - generic [ref=f35e1227]:
+                                    - text: INR
+                                    - generic [ref=f35e1228]:
+                                      - text: 2,949
+                                      - generic [ref=f35e1229]: .
+                                    - text: "57"
+                                - generic [ref=f35e1230]: "Print List Price: INR 6,661.51"
+                                - generic [ref=f35e1231]:
+                                  - text: "Print List Price:"
+                                  - generic [ref=f35e1232]:
+                                    - generic [ref=f35e1233]: INR 6,661.51
+                                    - text: INR6,661.51
+                          - generic [ref=f35e1234]: Available instantly
+                          - generic [ref=f35e1242]:
+                            - separator [ref=f35e1243]
+                            - link "Paperback" [ref=f35e1245] [cursor=pointer]:
+                              - /url: /NASCLA-OREGON-Contractors-Study-Guide/dp/B0H4QS9RCB/ref=sr_1_12?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-12
+                            - generic [ref=f35e1247]:
+                              - generic [ref=f35e1248]: Price, product page
+                              - 'link "INR 4,672.29 List: INR 6,661.51 List: INR 6,661.51" [ref=f35e1249] [cursor=pointer]':
+                                - /url: /NASCLA-OREGON-Contractors-Study-Guide/dp/B0H4QS9RCB/ref=sr_1_12?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-12
+                                - generic [ref=f35e1250]:
+                                  - generic [ref=f35e1251]: INR 4,672.29
+                                  - generic [ref=f35e1252]:
+                                    - text: INR
+                                    - generic [ref=f35e1253]:
+                                      - text: 4,672
+                                      - generic [ref=f35e1254]: .
+                                    - text: "29"
+                                - generic [ref=f35e1255]: "List: INR 6,661.51"
+                                - generic [ref=f35e1256]:
+                                  - text: "List:"
+                                  - generic [ref=f35e1257]:
+                                    - generic [ref=f35e1258]: INR 6,661.51
+                                    - text: INR6,661.51
+                            - generic [ref=f35e1259]: INR 1,259.20 delivery Aug 17 - 21
+                            - generic [ref=f35e1265]: Ships to India
+                  - listitem [ref=f35e1268]:
+                    - generic [ref=f35e1274]:
+                      - link [ref=f35e1280] [cursor=pointer]:
+                        - /url: /NASCLA-Commercial-General-Building-Contractor-ebook/dp/B07QLB25MJ/ref=sr_1_13?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-13
+                      - generic [ref=f35e1285]:
+                        - generic [ref=f35e1286]:
+                          - link [ref=f35e1287] [cursor=pointer]:
+                            - /url: /NASCLA-Commercial-General-Building-Contractor-ebook/dp/B07QLB25MJ/ref=sr_1_13?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-13
+                            - 'heading "NASCLA Commercial General Building Contractor: 2019 Study Review & Practice Exams" [level=2] [ref=f35e1288]'
+                          - generic [ref=f35e1290]:
+                            - text: by
+                            - link "One Exam Prep" [ref=f35e1291] [cursor=pointer]:
+                              - /url: /One-Exam-Prep/e/B07PVL2N9N?ref=sr_ntt_srch_lnk_13&qid=1786348774&sr=1-13
+                            - text: "| Apr 11, 2019"
+                        - generic [ref=f35e1293]:
+                          - text: "5.0"
+                          - button "5.0 out of 5 stars, rating details" [ref=f35e1295] [cursor=pointer]:
+                            - generic [ref=f35e1296]: 5.0 out of 5 stars
+                          - link "1 ratings" [ref=f35e1301] [cursor=pointer]:
+                            - /url: /NASCLA-Commercial-General-Building-Contractor-ebook/dp/B07QLB25MJ/ref=sr_1_13?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-13#customerReviews
+                            - text: (1)
+                        - generic [ref=f35e1304]:
+                          - generic [ref=f35e1305]:
+                            - link "Kindle" [ref=f35e1307] [cursor=pointer]:
+                              - /url: /NASCLA-Commercial-General-Building-Contractor-ebook/dp/B07QLB25MJ/ref=sr_1_13?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-13
+                            - generic [ref=f35e1309]:
+                              - generic [ref=f35e1310]: Price, product page
+                              - link "INR 5,705.92" [ref=f35e1311] [cursor=pointer]:
+                                - /url: /NASCLA-Commercial-General-Building-Contractor-ebook/dp/B07QLB25MJ/ref=sr_1_13?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-13
+                                - generic [ref=f35e1312]:
+                                  - generic [ref=f35e1313]: INR 5,705.92
+                                  - generic [ref=f35e1314]:
+                                    - text: INR
+                                    - generic [ref=f35e1315]:
+                                      - text: 5,705
+                                      - generic [ref=f35e1316]: .
+                                    - text: "92"
+                          - generic [ref=f35e1317]: Available instantly
+                  - listitem [ref=f35e1325]:
+                    - generic [ref=f35e1331]:
+                      - link [ref=f35e1337] [cursor=pointer]:
+                        - /url: /NASCLA-Contractor-Exam-Mastery-2025-2026-ebook/dp/B0FL156RMQ/ref=sr_1_14?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-14
+                      - generic [ref=f35e1342]:
+                        - generic [ref=f35e1343]:
+                          - link [ref=f35e1344] [cursor=pointer]:
+                            - /url: /NASCLA-Contractor-Exam-Mastery-2025-2026-ebook/dp/B0FL156RMQ/ref=sr_1_14?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-14
+                            - 'heading "NASCLA Contractor Exam Mastery 2025–2026: Pass the First Time with 10 Realistic Practice Tests,1,500+ Expert-Level Questions & Proven Contractor ... The Ultimate Study System for General Build" [level=2] [ref=f35e1345]'
+                          - generic [ref=f35e1346]: by Samuel Jones | Aug 2, 2025
+                        - generic [ref=f35e1349]:
+                          - text: "1.0"
+                          - button "1.0 out of 5 stars, rating details" [ref=f35e1351] [cursor=pointer]:
+                            - generic [ref=f35e1352]: 1.0 out of 5 stars
+                          - link "1 ratings" [ref=f35e1357] [cursor=pointer]:
+                            - /url: /NASCLA-Contractor-Exam-Mastery-2025-2026-ebook/dp/B0FL156RMQ/ref=sr_1_14?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-14#customerReviews
+                            - text: (1)
+                        - generic [ref=f35e1360]:
+                          - generic [ref=f35e1361]:
+                            - link "Kindle" [ref=f35e1363] [cursor=pointer]:
+                              - /url: /NASCLA-Contractor-Exam-Mastery-2025-2026-ebook/dp/B0FL156RMQ/ref=sr_1_14?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-14
+                            - generic [ref=f35e1365]:
+                              - generic [ref=f35e1366]: Price, product page
+                              - link "INR 0.00" [ref=f35e1367] [cursor=pointer]:
+                                - /url: /NASCLA-Contractor-Exam-Mastery-2025-2026-ebook/dp/B0FL156RMQ/ref=sr_1_14?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-14
+                                - generic [ref=f35e1368]:
+                                  - generic [ref=f35e1369]: INR 0.00
+                                  - generic [ref=f35e1370]:
+                                    - text: INR
+                                    - generic [ref=f35e1371]:
+                                      - text: "0"
+                                      - generic [ref=f35e1372]: .
+                                    - text: "00"
+                              - img "Kindle Unlimited" [ref=f35e1374]
+                            - generic [ref=f35e1375]:
+                              - text: Free with Kindle Unlimited membership
+                              - link "Join Now" [ref=f35e1376] [cursor=pointer]:
+                                - /url: /kindle-dbs/ku2?passThroughAsin=B0FL156RMQ&ref_=mbs_ku_lp
+                          - generic [ref=f35e1377]: Available instantly
+                          - generic [ref=f35e1383]: Or INR 474.94 to buy
+                  - listitem [ref=f35e1387]:
+                    - generic [ref=f35e1393]:
+                      - link [ref=f35e1399] [cursor=pointer]:
+                        - /url: /Accredited-Commercial-General-Building-Contractor-ebook/dp/B0963Y74GN/ref=sr_1_15?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-15
+                      - generic [ref=f35e1404]:
+                        - generic [ref=f35e1405]:
+                          - link [ref=f35e1406] [cursor=pointer]:
+                            - /url: /Accredited-Commercial-General-Building-Contractor-ebook/dp/B0963Y74GN/ref=sr_1_15?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-15
+                            - 'heading "2021 NASCLA Accredited Commercial General Building Contractor - Volume 1: Study Review & Practice Exams" [level=2] [ref=f35e1407]'
+                          - generic [ref=f35e1409]:
+                            - text: by
+                            - link "Upstryve Inc" [ref=f35e1410] [cursor=pointer]:
+                              - /url: /Upstryve-Inc/e/B095J51W3Z?ref=sr_ntt_srch_lnk_15&qid=1786348774&sr=1-15
+                            - text: "| May 27, 2021"
+                        - generic [ref=f35e1412]:
+                          - text: "2.0"
+                          - button "2.0 out of 5 stars, rating details" [ref=f35e1414] [cursor=pointer]:
+                            - generic [ref=f35e1415]: 2.0 out of 5 stars
+                          - link "2 ratings" [ref=f35e1420] [cursor=pointer]:
+                            - /url: /Accredited-Commercial-General-Building-Contractor-ebook/dp/B0963Y74GN/ref=sr_1_15?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-15#customerReviews
+                            - text: (2)
+                        - generic [ref=f35e1423]:
+                          - generic [ref=f35e1424]:
+                            - link "Kindle" [ref=f35e1426] [cursor=pointer]:
+                              - /url: /Accredited-Commercial-General-Building-Contractor-ebook/dp/B0963Y74GN/ref=sr_1_15?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-15
+                            - generic [ref=f35e1428]:
+                              - generic [ref=f35e1429]: Price, product page
+                              - link "INR 5,705.92" [ref=f35e1430] [cursor=pointer]:
+                                - /url: /Accredited-Commercial-General-Building-Contractor-ebook/dp/B0963Y74GN/ref=sr_1_15?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-15
+                                - generic [ref=f35e1431]:
+                                  - generic [ref=f35e1432]: INR 5,705.92
+                                  - generic [ref=f35e1433]:
+                                    - text: INR
+                                    - generic [ref=f35e1434]:
+                                      - text: 5,705
+                                      - generic [ref=f35e1435]: .
+                                    - text: "92"
+                          - generic [ref=f35e1436]: Available instantly
+                          - generic [ref=f35e1444]:
+                            - separator [ref=f35e1445]
+                            - link "Paperback" [ref=f35e1447] [cursor=pointer]:
+                              - /url: /Accredited-Commercial-General-Building-Contractor/dp/B095GLRV72/ref=sr_1_15?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-15
+                            - generic [ref=f35e1449]:
+                              - generic [ref=f35e1450]: Price, product page
+                              - link "INR 5,705.92" [ref=f35e1451] [cursor=pointer]:
+                                - /url: /Accredited-Commercial-General-Building-Contractor/dp/B095GLRV72/ref=sr_1_15?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-15
+                                - generic [ref=f35e1452]:
+                                  - generic [ref=f35e1453]: INR 5,705.92
+                                  - generic [ref=f35e1454]:
+                                    - text: INR
+                                    - generic [ref=f35e1455]:
+                                      - text: 5,705
+                                      - generic [ref=f35e1456]: .
+                                    - text: "92"
+                            - generic [ref=f35e1457]: INR 1,561.87 delivery Aug 17 - 31
+                            - generic [ref=f35e1463]: Ships to India
+                            - generic "Usually ships within 6 days" [ref=f35e1465]
+                  - listitem [ref=f35e1468]:
+                    - generic [ref=f35e1474]:
+                      - link [ref=f35e1480] [cursor=pointer]:
+                        - /url: /Tennessee-NASCLA-Business-Management-Exam-ebook/dp/B07QC9P2M9/ref=sr_1_16?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-16
+                      - generic [ref=f35e1485]:
+                        - generic [ref=f35e1486]:
+                          - link [ref=f35e1487] [cursor=pointer]:
+                            - /url: /Tennessee-NASCLA-Business-Management-Exam-ebook/dp/B07QC9P2M9/ref=sr_1_16?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-16
+                            - 'heading "Tennessee NASCLA Business and Law Management Exam: 2019 Study Review & Practice Exams" [level=2] [ref=f35e1488]'
+                          - generic [ref=f35e1489]: by One Exam Prep | Apr 4, 2019
+                        - generic [ref=f35e1492]:
+                          - text: "4.0"
+                          - button "4.0 out of 5 stars, rating details" [ref=f35e1494] [cursor=pointer]:
+                            - generic [ref=f35e1495]: 4.0 out of 5 stars
+                          - link "14 ratings" [ref=f35e1500] [cursor=pointer]:
+                            - /url: /Tennessee-NASCLA-Business-Management-Exam-ebook/dp/B07QC9P2M9/ref=sr_1_16?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-16#customerReviews
+                            - text: (14)
+                        - generic [ref=f35e1503]:
+                          - generic [ref=f35e1504]:
+                            - link "Kindle" [ref=f35e1506] [cursor=pointer]:
+                              - /url: /Tennessee-NASCLA-Business-Management-Exam-ebook/dp/B07QC9P2M9/ref=sr_1_16?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-16
+                            - generic [ref=f35e1508]:
+                              - generic [ref=f35e1509]: Price, product page
+                              - link "INR 2,850.58" [ref=f35e1510] [cursor=pointer]:
+                                - /url: /Tennessee-NASCLA-Business-Management-Exam-ebook/dp/B07QC9P2M9/ref=sr_1_16?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-16
+                                - generic [ref=f35e1511]:
+                                  - generic [ref=f35e1512]: INR 2,850.58
+                                  - generic [ref=f35e1513]:
+                                    - text: INR
+                                    - generic [ref=f35e1514]:
+                                      - text: 2,850
+                                      - generic [ref=f35e1515]: .
+                                    - text: "58"
+                          - generic [ref=f35e1516]: Available instantly
+                          - generic [ref=f35e1524]:
+                            - separator [ref=f35e1525]
+                            - link "Paperback" [ref=f35e1527] [cursor=pointer]:
+                              - /url: /Tennessee-NASCLA-Business-Management-Exam/dp/1092318682/ref=sr_1_16?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-16
+                            - generic [ref=f35e1529]:
+                              - generic [ref=f35e1530]: Price, product page
+                              - link "INR 2,850.58" [ref=f35e1531] [cursor=pointer]:
+                                - /url: /Tennessee-NASCLA-Business-Management-Exam/dp/1092318682/ref=sr_1_16?dib=eyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio&dib_tag=se&keywords=NASCLA+contractor+exam+study+guide&qid=1786348774&s=books&sr=1-16
+                                - generic [ref=f35e1532]:
+                                  - generic [ref=f35e1533]: INR 2,850.58
+                                  - generic [ref=f35e1534]:
+                                    - text: INR
+                                    - generic [ref=f35e1535]:
+                                      - text: 2,850
+                                      - generic [ref=f35e1536]: .
+                                    - text: "58"
+                            - generic [ref=f35e1537]: INR 1,003.18 delivery Aug 17 - 21
+                            - generic [ref=f35e1543]: Ships to India
+                  - listitem [ref=f35e1546]:
+                    - generic [ref=f35e1554]:
+                      - link [ref=f35e1560] [cursor=pointer]:
+                        - /url: /sspa/click?ie=UTF8&spc=MTo3MjMzMDc5ODI0NDkyNTY5OjE3ODYzNDg3NzQ6c3BfYnRmOjMwMDU4NjA1Mzc5MjEwMjo6MDo6&url=%2FTENNESSEE-GENERAL-CONTRACTOR-CERTIFICATION-EXAM%2Fdp%2FB0D9GNK8XN%2Fref%3Dsr_1_17_sspa%3Fdib%3DeyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio%26dib_tag%3Dse%26keywords%3DNASCLA%2Bcontractor%2Bexam%2Bstudy%2Bguide%26qid%3D1786348774%26s%3Dbooks%26sr%3D1-17-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9idGY%26psc%3D1
+                      - generic [ref=f35e1565]:
+                        - generic [ref=f35e1566]:
+                          - button "View Sponsored information or leave ad feedback" [ref=f35e1569] [cursor=pointer]:
+                            - generic [ref=f35e1570]: Sponsored
+                          - link [ref=f35e1572] [cursor=pointer]:
+                            - /url: /sspa/click?ie=UTF8&spc=MTo3MjMzMDc5ODI0NDkyNTY5OjE3ODYzNDg3NzQ6c3BfYnRmOjMwMDU4NjA1Mzc5MjEwMjo6MDo6&url=%2FTENNESSEE-GENERAL-CONTRACTOR-CERTIFICATION-EXAM%2Fdp%2FB0D9GNK8XN%2Fref%3Dsr_1_17_sspa%3Fdib%3DeyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio%26dib_tag%3Dse%26keywords%3DNASCLA%2Bcontractor%2Bexam%2Bstudy%2Bguide%26qid%3D1786348774%26s%3Dbooks%26sr%3D1-17-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9idGY%26psc%3D1
+                            - heading "Sponsored Ad - TENNESSEE GENERAL CONTRACTOR CERTIFICATION EXAM PREP" [level=2] [ref=f35e1573]: TENNESSEE GENERAL CONTRACTOR CERTIFICATION EXAM PREP
+                          - generic [ref=f35e1574]: by Hudson Hill PhD | Jul 14, 2024
+                        - generic [ref=f35e1577]:
+                          - text: "5.0"
+                          - button "5.0 out of 5 stars, rating details" [ref=f35e1579] [cursor=pointer]:
+                            - generic [ref=f35e1580]: 5.0 out of 5 stars
+                          - link "2 ratings" [ref=f35e1585] [cursor=pointer]:
+                            - /url: /sspa/click?ie=UTF8&spc=MTo3MjMzMDc5ODI0NDkyNTY5OjE3ODYzNDg3NzQ6c3BfYnRmOjMwMDU4NjA1Mzc5MjEwMjo6MDo6&url=%2FTENNESSEE-GENERAL-CONTRACTOR-CERTIFICATION-EXAM%2Fdp%2FB0D9GNK8XN%2Fref%3Dsr_1_17_sspa%3Fdib%3DeyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio%26dib_tag%3Dse%26keywords%3DNASCLA%2Bcontractor%2Bexam%2Bstudy%2Bguide%26qid%3D1786348774%26s%3Dbooks%26sr%3D1-17-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9idGY%26psc%3D1#customerReviews
+                            - text: (2)
+                        - generic [ref=f35e1588]:
+                          - generic [ref=f35e1589]:
+                            - link "Paperback" [ref=f35e1591] [cursor=pointer]:
+                              - /url: /sspa/click?ie=UTF8&spc=MTo3MjMzMDc5ODI0NDkyNTY5OjE3ODYzNDg3NzQ6c3BfYnRmOjMwMDU4NjA1Mzc5MjEwMjo6MDo6&url=%2FTENNESSEE-GENERAL-CONTRACTOR-CERTIFICATION-EXAM%2Fdp%2FB0D9GNK8XN%2Fref%3Dsr_1_17_sspa%3Fdib%3DeyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio%26dib_tag%3Dse%26keywords%3DNASCLA%2Bcontractor%2Bexam%2Bstudy%2Bguide%26qid%3D1786348774%26s%3Dbooks%26sr%3D1-17-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9idGY%26psc%3D1
+                            - generic [ref=f35e1593]:
+                              - generic [ref=f35e1594]: Price, product page
+                              - link "INR 2,854.39" [ref=f35e1595] [cursor=pointer]:
+                                - /url: /sspa/click?ie=UTF8&spc=MTo3MjMzMDc5ODI0NDkyNTY5OjE3ODYzNDg3NzQ6c3BfYnRmOjMwMDU4NjA1Mzc5MjEwMjo6MDo6&url=%2FTENNESSEE-GENERAL-CONTRACTOR-CERTIFICATION-EXAM%2Fdp%2FB0D9GNK8XN%2Fref%3Dsr_1_17_sspa%3Fdib%3DeyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio%26dib_tag%3Dse%26keywords%3DNASCLA%2Bcontractor%2Bexam%2Bstudy%2Bguide%26qid%3D1786348774%26s%3Dbooks%26sr%3D1-17-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9idGY%26psc%3D1
+                                - generic [ref=f35e1596]:
+                                  - generic [ref=f35e1597]: INR 2,854.39
+                                  - generic [ref=f35e1598]:
+                                    - text: INR
+                                    - generic [ref=f35e1599]:
+                                      - text: 2,854
+                                      - generic [ref=f35e1600]: .
+                                    - text: "39"
+                          - generic [ref=f35e1601]:
+                            - generic [ref=f35e1602]: INR 1,040.30 delivery Aug 17 - 21
+                            - generic [ref=f35e1608]: Ships to India
+                          - generic [ref=f35e1622] [cursor=pointer]:
+                            - button "Add to cart" [ref=f35e1623]
+                            - generic [ref=f35e1624]: Add to cart
+                  - listitem [ref=f35e1627]:
+                    - generic [ref=f35e1635]:
+                      - link [ref=f35e1641] [cursor=pointer]:
+                        - /url: /sspa/click?ie=UTF8&spc=MTo3MjMzMDc5ODI0NDkyNTY5OjE3ODYzNDg3NzQ6c3BfYnRmOjMwMDU4NjE5MTMzMjIwMjo6MDo6&url=%2FSOUTH-DAKOTA-GENERAL-CONTRACTORS-EXAM%2Fdp%2FB0D9H2BGR6%2Fref%3Dsr_1_18_sspa%3Fdib%3DeyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio%26dib_tag%3Dse%26keywords%3DNASCLA%2Bcontractor%2Bexam%2Bstudy%2Bguide%26qid%3D1786348774%26s%3Dbooks%26sr%3D1-18-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9idGY%26psc%3D1
+                      - generic [ref=f35e1646]:
+                        - generic [ref=f35e1647]:
+                          - button "View Sponsored information or leave ad feedback" [ref=f35e1650] [cursor=pointer]:
+                            - generic [ref=f35e1651]: Sponsored
+                          - link [ref=f35e1653] [cursor=pointer]:
+                            - /url: /sspa/click?ie=UTF8&spc=MTo3MjMzMDc5ODI0NDkyNTY5OjE3ODYzNDg3NzQ6c3BfYnRmOjMwMDU4NjE5MTMzMjIwMjo6MDo6&url=%2FSOUTH-DAKOTA-GENERAL-CONTRACTORS-EXAM%2Fdp%2FB0D9H2BGR6%2Fref%3Dsr_1_18_sspa%3Fdib%3DeyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio%26dib_tag%3Dse%26keywords%3DNASCLA%2Bcontractor%2Bexam%2Bstudy%2Bguide%26qid%3D1786348774%26s%3Dbooks%26sr%3D1-18-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9idGY%26psc%3D1
+                            - heading "Sponsored Ad - SOUTH DAKOTA GENERAL CONTRACTORS EXAM PREP" [level=2] [ref=f35e1654]: SOUTH DAKOTA GENERAL CONTRACTORS EXAM PREP
+                          - generic [ref=f35e1655]: by Aaron Hill PhD | Jul 14, 2024
+                        - generic [ref=f35e1658]:
+                          - text: "5.0"
+                          - button "5.0 out of 5 stars, rating details" [ref=f35e1660] [cursor=pointer]:
+                            - generic [ref=f35e1661]: 5.0 out of 5 stars
+                          - link "1 ratings" [ref=f35e1666] [cursor=pointer]:
+                            - /url: /sspa/click?ie=UTF8&spc=MTo3MjMzMDc5ODI0NDkyNTY5OjE3ODYzNDg3NzQ6c3BfYnRmOjMwMDU4NjE5MTMzMjIwMjo6MDo6&url=%2FSOUTH-DAKOTA-GENERAL-CONTRACTORS-EXAM%2Fdp%2FB0D9H2BGR6%2Fref%3Dsr_1_18_sspa%3Fdib%3DeyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio%26dib_tag%3Dse%26keywords%3DNASCLA%2Bcontractor%2Bexam%2Bstudy%2Bguide%26qid%3D1786348774%26s%3Dbooks%26sr%3D1-18-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9idGY%26psc%3D1#customerReviews
+                            - text: (1)
+                        - generic [ref=f35e1669]:
+                          - generic [ref=f35e1670]:
+                            - link "Paperback" [ref=f35e1672] [cursor=pointer]:
+                              - /url: /sspa/click?ie=UTF8&spc=MTo3MjMzMDc5ODI0NDkyNTY5OjE3ODYzNDg3NzQ6c3BfYnRmOjMwMDU4NjE5MTMzMjIwMjo6MDo6&url=%2FSOUTH-DAKOTA-GENERAL-CONTRACTORS-EXAM%2Fdp%2FB0D9H2BGR6%2Fref%3Dsr_1_18_sspa%3Fdib%3DeyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio%26dib_tag%3Dse%26keywords%3DNASCLA%2Bcontractor%2Bexam%2Bstudy%2Bguide%26qid%3D1786348774%26s%3Dbooks%26sr%3D1-18-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9idGY%26psc%3D1
+                            - generic [ref=f35e1674]:
+                              - generic [ref=f35e1675]: Price, product page
+                              - link "INR 1,902.61" [ref=f35e1676] [cursor=pointer]:
+                                - /url: /sspa/click?ie=UTF8&spc=MTo3MjMzMDc5ODI0NDkyNTY5OjE3ODYzNDg3NzQ6c3BfYnRmOjMwMDU4NjE5MTMzMjIwMjo6MDo6&url=%2FSOUTH-DAKOTA-GENERAL-CONTRACTORS-EXAM%2Fdp%2FB0D9H2BGR6%2Fref%3Dsr_1_18_sspa%3Fdib%3DeyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio%26dib_tag%3Dse%26keywords%3DNASCLA%2Bcontractor%2Bexam%2Bstudy%2Bguide%26qid%3D1786348774%26s%3Dbooks%26sr%3D1-18-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9idGY%26psc%3D1
+                                - generic [ref=f35e1677]:
+                                  - generic [ref=f35e1678]: INR 1,902.61
+                                  - generic [ref=f35e1679]:
+                                    - text: INR
+                                    - generic [ref=f35e1680]:
+                                      - text: 1,902
+                                      - generic [ref=f35e1681]: .
+                                    - text: "61"
+                          - generic [ref=f35e1682]:
+                            - generic [ref=f35e1683]: INR 1,097.40 delivery Aug 17 - 21
+                            - generic [ref=f35e1689]: Ships to India
+                          - generic [ref=f35e1703] [cursor=pointer]:
+                            - button "Add to cart" [ref=f35e1704]
+                            - generic [ref=f35e1705]: Add to cart
+                  - listitem [ref=f35e1708]:
+                    - generic [ref=f35e1716]:
+                      - link [ref=f35e1722] [cursor=pointer]:
+                        - /url: /sspa/click?ie=UTF8&spc=MTo3MjMzMDc5ODI0NDkyNTY5OjE3ODYzNDg3NzQ6c3BfYnRmOjMwMDU4NjIwMTUyNDQwMjo6MDo6&url=%2FIDAHO-GENERAL-CONTRACTOR-CERTIFICATION-EXAM%2Fdp%2FB0D8G67MVK%2Fref%3Dsr_1_19_sspa%3Fdib%3DeyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio%26dib_tag%3Dse%26keywords%3DNASCLA%2Bcontractor%2Bexam%2Bstudy%2Bguide%26qid%3D1786348774%26s%3Dbooks%26sr%3D1-19-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9idGY%26psc%3D1
+                      - generic [ref=f35e1727]:
+                        - generic [ref=f35e1728]:
+                          - button "View Sponsored information or leave ad feedback" [ref=f35e1731] [cursor=pointer]:
+                            - generic [ref=f35e1732]: Sponsored
+                          - link [ref=f35e1734] [cursor=pointer]:
+                            - /url: /sspa/click?ie=UTF8&spc=MTo3MjMzMDc5ODI0NDkyNTY5OjE3ODYzNDg3NzQ6c3BfYnRmOjMwMDU4NjIwMTUyNDQwMjo6MDo6&url=%2FIDAHO-GENERAL-CONTRACTOR-CERTIFICATION-EXAM%2Fdp%2FB0D8G67MVK%2Fref%3Dsr_1_19_sspa%3Fdib%3DeyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio%26dib_tag%3Dse%26keywords%3DNASCLA%2Bcontractor%2Bexam%2Bstudy%2Bguide%26qid%3D1786348774%26s%3Dbooks%26sr%3D1-19-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9idGY%26psc%3D1
+                            - heading "Sponsored Ad - IDAHO GENERAL CONTRACTOR CERTIFICATION EXAM PREP" [level=2] [ref=f35e1735]: IDAHO GENERAL CONTRACTOR CERTIFICATION EXAM PREP
+                          - generic [ref=f35e1736]: by Hudson Hill | Jun 29, 2024
+                        - generic [ref=f35e1740]:
+                          - generic [ref=f35e1741]:
+                            - link "Paperback" [ref=f35e1743] [cursor=pointer]:
+                              - /url: /sspa/click?ie=UTF8&spc=MTo3MjMzMDc5ODI0NDkyNTY5OjE3ODYzNDg3NzQ6c3BfYnRmOjMwMDU4NjIwMTUyNDQwMjo6MDo6&url=%2FIDAHO-GENERAL-CONTRACTOR-CERTIFICATION-EXAM%2Fdp%2FB0D8G67MVK%2Fref%3Dsr_1_19_sspa%3Fdib%3DeyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio%26dib_tag%3Dse%26keywords%3DNASCLA%2Bcontractor%2Bexam%2Bstudy%2Bguide%26qid%3D1786348774%26s%3Dbooks%26sr%3D1-19-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9idGY%26psc%3D1
+                            - generic [ref=f35e1745]:
+                              - generic [ref=f35e1746]: Price, product page
+                              - link "INR 2,854.39" [ref=f35e1747] [cursor=pointer]:
+                                - /url: /sspa/click?ie=UTF8&spc=MTo3MjMzMDc5ODI0NDkyNTY5OjE3ODYzNDg3NzQ6c3BfYnRmOjMwMDU4NjIwMTUyNDQwMjo6MDo6&url=%2FIDAHO-GENERAL-CONTRACTOR-CERTIFICATION-EXAM%2Fdp%2FB0D8G67MVK%2Fref%3Dsr_1_19_sspa%3Fdib%3DeyJ2IjoiMSJ9.ocwrNOcUEo1VMZIbt2VsR84zHjBgZTBjfZw0CM6f010OauvvFpmH4nDaqICBHJgcXSlNydfpIBnOh4DMGWN7ErsSgC_b4CGWLOs48gx3myET-lQJDFylvEzpZctdz3bnU3fojNenmKxR6_yWTnlGNFTj_w6huDsdGQMLwewEuS1V2WT_bucoUOZbvyx6oFxFK9yNg6oaqsZB_axq6NgWKjKKmCv_dg6Cf0cmqqNzIfg.fr3A8v6XVwKEiSVgt3118b-cZ01b94sd6It1bKq9mio%26dib_tag%3Dse%26keywords%3DNASCLA%2Bcontractor%2Bexam%2Bstudy%2Bguide%26qid%3D1786348774%26s%3Dbooks%26sr%3D1-19-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9idGY%26psc%3D1
+                                - generic [ref=f35e1748]:
+                                  - generic [ref=f35e1749]: INR 2,854.39
+                                  - generic [ref=f35e1750]:
+                                    - text: INR
+                                    - generic [ref=f35e1751]:
+                                      - text: 2,854
+                                      - generic [ref=f35e1752]: .
+                                    - text: "39"
+                          - generic [ref=f35e1753]:
+                            - generic [ref=f35e1754]: INR 1,082.17 delivery Aug 17 - 21
+                            - generic [ref=f35e1760]: Ships to India
+                          - generic [ref=f35e1774] [cursor=pointer]:
+                            - button "Add to cart" [ref=f35e1775]
+                            - generic [ref=f35e1776]: Add to cart
+            - navigation "pagination" [ref=f35e1781]:
+              - list [ref=f35e1783]:
+                - listitem [ref=f35e1784]:
+                  - button "Previous" [disabled] [ref=f35e1786]
+                - listitem [ref=f35e1789]:
+                  - button "Page 1" [ref=f35e1791]: "1"
+                - listitem [ref=f35e1792]:
+                  - button "Go to page 2" [ref=f35e1794] [cursor=pointer]: "2"
+                - listitem [ref=f35e1795]:
+                  - button "Go to page 3" [ref=f35e1797] [cursor=pointer]: "3"
+                - button [disabled] [ref=f35e1798]:
+                  - img [ref=f35e1799]: ...
+                - button "23" [disabled] [ref=f35e1801]
+                - listitem [ref=f35e1802]:
+                  - button "Go to next page, page 2" [ref=f35e1804] [cursor=pointer]: Next
+            - generic [ref=f35e1809]:
+              - separator [ref=f35e1810]
+              - generic [ref=f35e1811]:
+                - heading "Books related to your search" [ref=f35e1812]
+                - button "Leave feedback on Sponsored ad" [ref=f35e1817] [cursor=pointer]: Sponsored
+                - generic [ref=f35e1821]:
+                  - generic [ref=f35e1823]:
+                    - generic:
+                      - generic:
+                        - link:
+                          - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JI6vxvWQvkiELjr3rBI_bhwAAAGf6q8klgEAAAH2AQBvbm9fdHhuX2JpZDIgICBvbm9fdHhuX2ltcDIgICBniC0g/clv1c_ek-wBPfXVcbe3DK2Z9rUsb8oa2K6aCcPVaKva3K2NaEGk0ekun5DE3dZw_lNBNlVLsavnMHDoT5ngZDO4Wbi85fj7uM_lfcwZW9n6BYqnBw3hxcBMBCbTO79yiFExnQNw2coBoRuaPUIbuwB360B_9oLIN6djnWGOiQQz7Sg6OovOQENTnLf2ae44HBMaKvMOSDY__uL3obJQuXg75B62qCJFZf3Ns_eNsZQClu00UzCN_DbEvEQZWd3JYREzw1GujlM81vDkU9am86bzUK1HMOXrI09ll47MxS84LEVtA7Tu6-wFry4lAihg8P8Rs1mtbNBjpNSVPcpihi1EpuXJnMzVI30C9qLK16nDvdxu3v1N1GpBWihmtDL2ic9HNXcD7SAlASsGj9cfgFDCnboXnLXgLN5CnPcXOVpprTEzfnX1PhgGz82sE2P75UbUZAHeAFQUnhmyNRSSyGysUx-kZkU5ZMoJUTIKMRa8ElIIELkOkN6Fwwf9A51NO1-uPpcAduUzgXtn0w_QW9AmKC-mD8iclmP-32RwgEakpF3Gpc_gya3nNu_znlVWUSd3P4VA322e0QIcsoCJIYnY7gDFIYccJkZzVeuMYTKQP3zaxEHgt9dnNKpW17NNldjoIjiNinXvSLScPMdCWBws2BC3BAbFgWGtK8KIBZjfNg4bBwtJEz4iyyQfwzwWwFTttd_WdpxeaHCsGZ6KBvjUlfxRO9-T_9R9UkY-_DbZxJAnWpntK5aTDj1OhW8RWhvMZPA-l4bud6PkpINbQpFcDT_5FeS1GNsEHWYUr7salLTZpGYTOaC_DDoGRcW04kIIQeke0Tf9EZvAFAZP6Z_4h_VxiFAOCLr6TS-T0vgq7xB6jMwbqs-n4WqufipVxVkBQ7RNfvwKMw5f-wLtjq-1F-e82lnNuVYgT607MVH2PwTXLT61MbepRh6QBk4-SZiRh4p3Q1yNdqB8T0qLV0YD_vaqCUghgrPHdHiYZauoQw8BD_Mp0-VkNBrUKfK1HuVNXJA7VqHnv6aqXCtWkDOTAIKINW9CKDYXO2BZ5TzigYj-ijj-CIkK61HkY_YgwUnCkpapxjlRponydf-rBJY4hz-6QEpPHFoMvBnrjU-kQdR8JU_VmuMwuQ6CRtDcbDmvfSXkVauwFppK8LoYd-eQzAAC26bYmI6SUxdJ1MXF1rf97T_B8dhQxE4AvTm1yuw5j4-MWl3hwrBNdxHCXd8EONr4BTC_2tDTGxCtnOs1PhrvejNnsB0Q6hd5iaXkUCzC26FiajS8FKjw4O7CRzT0ELVtENq1nCkGYHcgM-I7Yi9FlIyuZ3fjDifPznEbCZR-rTPiPDDlxHSa31XeNXx7O8uExUKWuUI5ZC0GZqIZ_PS1ZyynRFqzF1mvlgmRuUnBt12ImfPVnGv3PC8qBTOS3hdcHocVZjd2b0Y5qtw1BksMGBBC3OSaeRC79lIyAVIR3HLtZqaKi1douN3HH4yl659fYt7SkGyhmcXLOBln7gkSkysk7S27pFjfsBhcrAKklYLhPMef9y234gR9gR0RybHwQc7WXgXW4SnDHovX4Xh_VpZ6V6zW1gMl0DezVOYpQD38nCzlspiUZ4rsOpyBIle6PUJDJf5gV0SKEE6PoZX0Yo5-YZoW61Qh23Aled4GLELP8wUgItkZk6DEe4KdG45AFEDPJ0_dYANrSnMaLr5I-YzqasLLYbWl9YrXVlSXRjUg0OO4q1NHg/https://www.amazon.com/stores/page/64067B3F-F9E4-418F-9F8B-04C517841381/?_encoding=UTF8&store_ref=SB_A098299967RTII6PGEYO-A082883826TWFMHG8VSJ0&pd_rd_plhdr=t&aaxitk=81aa0394265644cd102179a828f3b5fa&hsa_cr_id=0&lp_asins=1609714598%2C1516726154%2C160971461X&lp_query=NASCLA%20contractor%20exam%20study%20guide&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb0_bkgd&pd_rd_w=rWeo7&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=1BHKNYTPGN0JQBZAZFR2&pd_rd_wg=6fEpL&pd_rd_r=018be234-8a43-4cee-83b1-16544a1a4fa3
+                        - link [ref=f35e1824] [cursor=pointer]:
+                          - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JI6vxvWQvkiELjr3rBI_bhwAAAGf6q8klgEAAAH2AQBvbm9fdHhuX2JpZDIgICBvbm9fdHhuX2ltcDIgICBniC0g/clv1c_ek-wBPfXVcbe3DK2Z9rUsb8oa2K6aCcPVaKva3K2NaEGk0ekun5DE3dZw_lNBNlVLsavnMHDoT5ngZDO4Wbi85fj7uM_lfcwZW9n6BYqnBw3hxcBMBCbTO79yiFExnQNw2coBoRuaPUIbuwB360B_9oLIN6djnWGOiQQz7Sg6OovOQENTnLf2ae44HBMaKvMOSDY__uL3obJQuXg75B62qCJFZf3Ns_eNsZQClu00UzCN_DbEvEQZWd3JYREzw1GujlM81vDkU9am86bzUK1HMOXrI09ll47MxS84LEVtA7Tu6-wFry4lAihg8P8Rs1mtbNBjpNSVPcpihi1EpuXJnMzVI30C9qLK16nDvdxu3v1N1GpBWihmtDL2ic9HNXcD7SAlASsGj9cfgFDCnboXnLXgLN5CnPcXOVpprTEzfnX1PhgGz82sE2P75UbUZAHeAFQUnhmyNRSSyGysUx-kZkU5ZMoJUTIKMRa8ElIIELkOkN6Fwwf9A51NO1-uPpcAduUzgXtn0w_QW9AmKC-mD8iclmP-32RwgEakpF3Gpc_gya3nNu_znlVWUSd3P4VA322e0QIcsoCJIYnY7gDFIYccJkZzVeuMYTKQP3zaxEHgt9dnNKpW17NNldjoIjiNinXvSLScPMdCWBws2BC3BAbFgWGtK8KIBZjfNg4bBwtJEz4iyyQfwzwWwFTttd_WdpxeaHCsGZ6KBvjUlfxRO9-T_9R9UkY-_DbZxJAnWpntK5aTDj1OhW8RWhvMZPA-l4bud6PkpINbQpFcDT_5FeS1GNsEHWYUr7salLTZpGYTOaC_DDoGRcW04kIIQeke0Tf9EZvAFAZP6Z_4h_VxiFAOCLr6TS-T0vgq7xB6jMwbqs-n4WqufipVxVkBQ7RNfvwKMw5f-wLtjq-1F-e82lnNuVYgT607MVH2PwTXLT61MbepRh6QBk4-SZiRh4p3Q1yNdqB8T0qLV0YD_vaqCUghgrPHdHiYZauoQw8BD_Mp0-VkNBrUKfK1HuVNXJA7VqHnv6aqXCtWkDOTAIKINW9CKDYXO2BZ5TzigYj-ijj-CIkK61HkY_YgwUnCkpapxjlRponydf-rBJY4hz-6QEpPHFoMvBnrjU-kQdR8JU_VmuMwuQ6CRtDcbDmvfSXkVauwFppK8LoYd-eQzAAC26bYmI6SUxdJ1MXF1rf97T_B8dhQxE4AvTm1yuw5j4-MWl3hwrBNdxHCXd8EONr4BTC_2tDTGxCtnOs1PhrvejNnsB0Q6hd5iaXkUCzC26FiajS8FKjw4O7CRzT0ELVtENq1nCkGYHcgM-I7Yi9FlIyuZ3fjDifPznEbCZR-rTPiPDDlxHSa31XeNXx7O8uExUKWuUI5ZC0GZqIZ_PS1ZyynRFqzF1mvlgmRuUnBt12ImfPVnGv3PC8qBTOS3hdcHocVZjd2b0Y5qtw1BksMGBBC3OSaeRC79lIyAVIR3HLtZqaKi1douN3HH4yl659fYt7SkGyhmcXLOBln7gkSkysk7S27pFjfsBhcrAKklYLhPMef9y234gR9gR0RybHwQc7WXgXW4SnDHovX4Xh_VpZ6V6zW1gMl0DezVOYpQD38nCzlspiUZ4rsOpyBIle6PUJDJf5gV0SKEE6PoZX0Yo5-YZoW61Qh23Aled4GLELP8wUgItkZk6DEe4KdG45AFEDPJ0_dYANrSnMaLr5I-YzqasLLYbWl9YrXVlSXRjUg0OO4q1NHg/https://www.amazon.com/stores/page/64067B3F-F9E4-418F-9F8B-04C517841381/?_encoding=UTF8&store_ref=SB_A098299967RTII6PGEYO-A082883826TWFMHG8VSJ0&pd_rd_plhdr=t&aaxitk=81aa0394265644cd102179a828f3b5fa&hsa_cr_id=0&lp_asins=1609714598%2C1516726154%2C160971461X&lp_query=NASCLA%20contractor%20exam%20study%20guide&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb0_ls&pd_rd_w=rWeo7&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=1BHKNYTPGN0JQBZAZFR2&pd_rd_wg=6fEpL&pd_rd_r=018be234-8a43-4cee-83b1-16544a1a4fa3
+                          - img "Mometrix Test Preparation" [ref=f35e1825]
+                        - generic [ref=f35e1827]:
+                          - generic [ref=f35e1828]:
+                            - link [ref=f35e1829] [cursor=pointer]:
+                              - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JI6vxvWQvkiELjr3rBI_bhwAAAGf6q8klgEAAAH2AQBvbm9fdHhuX2JpZDIgICBvbm9fdHhuX2ltcDIgICBniC0g/clv1c_ek-wBPfXVcbe3DK2Z9rUsb8oa2K6aCcPVaKva3K2NaEGk0ekun5DE3dZw_lNBNlVLsavnMHDoT5ngZDO4Wbi85fj7uM_lfcwZW9n6BYqnBw3hxcBMBCbTO79yiFExnQNw2coBoRuaPUIbuwB360B_9oLIN6djnWGOiQQz7Sg6OovOQENTnLf2ae44HBMaKvMOSDY__uL3obJQuXg75B62qCJFZf3Ns_eNsZQClu00UzCN_DbEvEQZWd3JYREzw1GujlM81vDkU9am86bzUK1HMOXrI09ll47MxS84LEVtA7Tu6-wFry4lAihg8P8Rs1mtbNBjpNSVPcpihi1EpuXJnMzVI30C9qLK16nDvdxu3v1N1GpBWihmtDL2ic9HNXcD7SAlASsGj9cfgFDCnboXnLXgLN5CnPcXOVpprTEzfnX1PhgGz82sE2P75UbUZAHeAFQUnhmyNRSSyGysUx-kZkU5ZMoJUTIKMRa8ElIIELkOkN6Fwwf9A51NO1-uPpcAduUzgXtn0w_QW9AmKC-mD8iclmP-32RwgEakpF3Gpc_gya3nNu_znlVWUSd3P4VA322e0QIcsoCJIYnY7gDFIYccJkZzVeuMYTKQP3zaxEHgt9dnNKpW17NNldjoIjiNinXvSLScPMdCWBws2BC3BAbFgWGtK8KIBZjfNg4bBwtJEz4iyyQfwzwWwFTttd_WdpxeaHCsGZ6KBvjUlfxRO9-T_9R9UkY-_DbZxJAnWpntK5aTDj1OhW8RWhvMZPA-l4bud6PkpINbQpFcDT_5FeS1GNsEHWYUr7salLTZpGYTOaC_DDoGRcW04kIIQeke0Tf9EZvAFAZP6Z_4h_VxiFAOCLr6TS-T0vgq7xB6jMwbqs-n4WqufipVxVkBQ7RNfvwKMw5f-wLtjq-1F-e82lnNuVYgT607MVH2PwTXLT61MbepRh6QBk4-SZiRh4p3Q1yNdqB8T0qLV0YD_vaqCUghgrPHdHiYZauoQw8BD_Mp0-VkNBrUKfK1HuVNXJA7VqHnv6aqXCtWkDOTAIKINW9CKDYXO2BZ5TzigYj-ijj-CIkK61HkY_YgwUnCkpapxjlRponydf-rBJY4hz-6QEpPHFoMvBnrjU-kQdR8JU_VmuMwuQ6CRtDcbDmvfSXkVauwFppK8LoYd-eQzAAC26bYmI6SUxdJ1MXF1rf97T_B8dhQxE4AvTm1yuw5j4-MWl3hwrBNdxHCXd8EONr4BTC_2tDTGxCtnOs1PhrvejNnsB0Q6hd5iaXkUCzC26FiajS8FKjw4O7CRzT0ELVtENq1nCkGYHcgM-I7Yi9FlIyuZ3fjDifPznEbCZR-rTPiPDDlxHSa31XeNXx7O8uExUKWuUI5ZC0GZqIZ_PS1ZyynRFqzF1mvlgmRuUnBt12ImfPVnGv3PC8qBTOS3hdcHocVZjd2b0Y5qtw1BksMGBBC3OSaeRC79lIyAVIR3HLtZqaKi1douN3HH4yl659fYt7SkGyhmcXLOBln7gkSkysk7S27pFjfsBhcrAKklYLhPMef9y234gR9gR0RybHwQc7WXgXW4SnDHovX4Xh_VpZ6V6zW1gMl0DezVOYpQD38nCzlspiUZ4rsOpyBIle6PUJDJf5gV0SKEE6PoZX0Yo5-YZoW61Qh23Aled4GLELP8wUgItkZk6DEe4KdG45AFEDPJ0_dYANrSnMaLr5I-YzqasLLYbWl9YrXVlSXRjUg0OO4q1NHg/https://www.amazon.com/stores/page/64067B3F-F9E4-418F-9F8B-04C517841381/?_encoding=UTF8&store_ref=SB_A098299967RTII6PGEYO-A082883826TWFMHG8VSJ0&pd_rd_plhdr=t&aaxitk=81aa0394265644cd102179a828f3b5fa&hsa_cr_id=0&lp_asins=1609714598%2C1516726154%2C160971461X&lp_query=NASCLA%20contractor%20exam%20study%20guide&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb0_bkgd&pd_rd_w=rWeo7&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=1BHKNYTPGN0JQBZAZFR2&pd_rd_wg=6fEpL&pd_rd_r=018be234-8a43-4cee-83b1-16544a1a4fa3
+                            - link [ref=f35e1830] [cursor=pointer]:
+                              - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JI6vxvWQvkiELjr3rBI_bhwAAAGf6q8klgEAAAH2AQBvbm9fdHhuX2JpZDIgICBvbm9fdHhuX2ltcDIgICBniC0g/clv1c_ek-wBPfXVcbe3DK2Z9rUsb8oa2K6aCcPVaKva3K2NaEGk0ekun5DE3dZw_lNBNlVLsavnMHDoT5ngZDO4Wbi85fj7uM_lfcwZW9n6BYqnBw3hxcBMBCbTO79yiFExnQNw2coBoRuaPUIbuwB360B_9oLIN6djnWGOiQQz7Sg6OovOQENTnLf2ae44HBMaKvMOSDY__uL3obJQuXg75B62qCJFZf3Ns_eNsZQClu00UzCN_DbEvEQZWd3JYREzw1GujlM81vDkU9am86bzUK1HMOXrI09ll47MxS84LEVtA7Tu6-wFry4lAihg8P8Rs1mtbNBjpNSVPcpihi1EpuXJnMzVI30C9qLK16nDvdxu3v1N1GpBWihmtDL2ic9HNXcD7SAlASsGj9cfgFDCnboXnLXgLN5CnPcXOVpprTEzfnX1PhgGz82sE2P75UbUZAHeAFQUnhmyNRSSyGysUx-kZkU5ZMoJUTIKMRa8ElIIELkOkN6Fwwf9A51NO1-uPpcAduUzgXtn0w_QW9AmKC-mD8iclmP-32RwgEakpF3Gpc_gya3nNu_znlVWUSd3P4VA322e0QIcsoCJIYnY7gDFIYccJkZzVeuMYTKQP3zaxEHgt9dnNKpW17NNldjoIjiNinXvSLScPMdCWBws2BC3BAbFgWGtK8KIBZjfNg4bBwtJEz4iyyQfwzwWwFTttd_WdpxeaHCsGZ6KBvjUlfxRO9-T_9R9UkY-_DbZxJAnWpntK5aTDj1OhW8RWhvMZPA-l4bud6PkpINbQpFcDT_5FeS1GNsEHWYUr7salLTZpGYTOaC_DDoGRcW04kIIQeke0Tf9EZvAFAZP6Z_4h_VxiFAOCLr6TS-T0vgq7xB6jMwbqs-n4WqufipVxVkBQ7RNfvwKMw5f-wLtjq-1F-e82lnNuVYgT607MVH2PwTXLT61MbepRh6QBk4-SZiRh4p3Q1yNdqB8T0qLV0YD_vaqCUghgrPHdHiYZauoQw8BD_Mp0-VkNBrUKfK1HuVNXJA7VqHnv6aqXCtWkDOTAIKINW9CKDYXO2BZ5TzigYj-ijj-CIkK61HkY_YgwUnCkpapxjlRponydf-rBJY4hz-6QEpPHFoMvBnrjU-kQdR8JU_VmuMwuQ6CRtDcbDmvfSXkVauwFppK8LoYd-eQzAAC26bYmI6SUxdJ1MXF1rf97T_B8dhQxE4AvTm1yuw5j4-MWl3hwrBNdxHCXd8EONr4BTC_2tDTGxCtnOs1PhrvejNnsB0Q6hd5iaXkUCzC26FiajS8FKjw4O7CRzT0ELVtENq1nCkGYHcgM-I7Yi9FlIyuZ3fjDifPznEbCZR-rTPiPDDlxHSa31XeNXx7O8uExUKWuUI5ZC0GZqIZ_PS1ZyynRFqzF1mvlgmRuUnBt12ImfPVnGv3PC8qBTOS3hdcHocVZjd2b0Y5qtw1BksMGBBC3OSaeRC79lIyAVIR3HLtZqaKi1douN3HH4yl659fYt7SkGyhmcXLOBln7gkSkysk7S27pFjfsBhcrAKklYLhPMef9y234gR9gR0RybHwQc7WXgXW4SnDHovX4Xh_VpZ6V6zW1gMl0DezVOYpQD38nCzlspiUZ4rsOpyBIle6PUJDJf5gV0SKEE6PoZX0Yo5-YZoW61Qh23Aled4GLELP8wUgItkZk6DEe4KdG45AFEDPJ0_dYANrSnMaLr5I-YzqasLLYbWl9YrXVlSXRjUg0OO4q1NHg/https://www.amazon.com/stores/page/64067B3F-F9E4-418F-9F8B-04C517841381/?_encoding=UTF8&store_ref=SB_A098299967RTII6PGEYO-A082883826TWFMHG8VSJ0&pd_rd_plhdr=t&aaxitk=81aa0394265644cd102179a828f3b5fa&hsa_cr_id=0&lp_asins=1609714598%2C1516726154%2C160971461X&lp_query=NASCLA%20contractor%20exam%20study%20guide&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb0_logo&pd_rd_w=rWeo7&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=1BHKNYTPGN0JQBZAZFR2&pd_rd_wg=6fEpL&pd_rd_r=018be234-8a43-4cee-83b1-16544a1a4fa3
+                              - img "Mometrix Test Preparation" [ref=f35e1832]
+                          - generic [ref=f35e1833]:
+                            - link [ref=f35e1834] [cursor=pointer]:
+                              - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JI6vxvWQvkiELjr3rBI_bhwAAAGf6q8klgEAAAH2AQBvbm9fdHhuX2JpZDIgICBvbm9fdHhuX2ltcDIgICBniC0g/clv1c_ek-wBPfXVcbe3DK2Z9rUsb8oa2K6aCcPVaKva3K2NaEGk0ekun5DE3dZw_lNBNlVLsavnMHDoT5ngZDO4Wbi85fj7uM_lfcwZW9n6BYqnBw3hxcBMBCbTO79yiFExnQNw2coBoRuaPUIbuwB360B_9oLIN6djnWGOiQQz7Sg6OovOQENTnLf2ae44HBMaKvMOSDY__uL3obJQuXg75B62qCJFZf3Ns_eNsZQClu00UzCN_DbEvEQZWd3JYREzw1GujlM81vDkU9am86bzUK1HMOXrI09ll47MxS84LEVtA7Tu6-wFry4lAihg8P8Rs1mtbNBjpNSVPcpihi1EpuXJnMzVI30C9qLK16nDvdxu3v1N1GpBWihmtDL2ic9HNXcD7SAlASsGj9cfgFDCnboXnLXgLN5CnPcXOVpprTEzfnX1PhgGz82sE2P75UbUZAHeAFQUnhmyNRSSyGysUx-kZkU5ZMoJUTIKMRa8ElIIELkOkN6Fwwf9A51NO1-uPpcAduUzgXtn0w_QW9AmKC-mD8iclmP-32RwgEakpF3Gpc_gya3nNu_znlVWUSd3P4VA322e0QIcsoCJIYnY7gDFIYccJkZzVeuMYTKQP3zaxEHgt9dnNKpW17NNldjoIjiNinXvSLScPMdCWBws2BC3BAbFgWGtK8KIBZjfNg4bBwtJEz4iyyQfwzwWwFTttd_WdpxeaHCsGZ6KBvjUlfxRO9-T_9R9UkY-_DbZxJAnWpntK5aTDj1OhW8RWhvMZPA-l4bud6PkpINbQpFcDT_5FeS1GNsEHWYUr7salLTZpGYTOaC_DDoGRcW04kIIQeke0Tf9EZvAFAZP6Z_4h_VxiFAOCLr6TS-T0vgq7xB6jMwbqs-n4WqufipVxVkBQ7RNfvwKMw5f-wLtjq-1F-e82lnNuVYgT607MVH2PwTXLT61MbepRh6QBk4-SZiRh4p3Q1yNdqB8T0qLV0YD_vaqCUghgrPHdHiYZauoQw8BD_Mp0-VkNBrUKfK1HuVNXJA7VqHnv6aqXCtWkDOTAIKINW9CKDYXO2BZ5TzigYj-ijj-CIkK61HkY_YgwUnCkpapxjlRponydf-rBJY4hz-6QEpPHFoMvBnrjU-kQdR8JU_VmuMwuQ6CRtDcbDmvfSXkVauwFppK8LoYd-eQzAAC26bYmI6SUxdJ1MXF1rf97T_B8dhQxE4AvTm1yuw5j4-MWl3hwrBNdxHCXd8EONr4BTC_2tDTGxCtnOs1PhrvejNnsB0Q6hd5iaXkUCzC26FiajS8FKjw4O7CRzT0ELVtENq1nCkGYHcgM-I7Yi9FlIyuZ3fjDifPznEbCZR-rTPiPDDlxHSa31XeNXx7O8uExUKWuUI5ZC0GZqIZ_PS1ZyynRFqzF1mvlgmRuUnBt12ImfPVnGv3PC8qBTOS3hdcHocVZjd2b0Y5qtw1BksMGBBC3OSaeRC79lIyAVIR3HLtZqaKi1douN3HH4yl659fYt7SkGyhmcXLOBln7gkSkysk7S27pFjfsBhcrAKklYLhPMef9y234gR9gR0RybHwQc7WXgXW4SnDHovX4Xh_VpZ6V6zW1gMl0DezVOYpQD38nCzlspiUZ4rsOpyBIle6PUJDJf5gV0SKEE6PoZX0Yo5-YZoW61Qh23Aled4GLELP8wUgItkZk6DEe4KdG45AFEDPJ0_dYANrSnMaLr5I-YzqasLLYbWl9YrXVlSXRjUg0OO4q1NHg/https://www.amazon.com/stores/page/64067B3F-F9E4-418F-9F8B-04C517841381/?_encoding=UTF8&store_ref=SB_A098299967RTII6PGEYO-A082883826TWFMHG8VSJ0&pd_rd_plhdr=t&aaxitk=81aa0394265644cd102179a828f3b5fa&hsa_cr_id=0&lp_asins=1609714598%2C1516726154%2C160971461X&lp_query=NASCLA%20contractor%20exam%20study%20guide&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb0_bkgd&pd_rd_w=rWeo7&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=1BHKNYTPGN0JQBZAZFR2&pd_rd_wg=6fEpL&pd_rd_r=018be234-8a43-4cee-83b1-16544a1a4fa3
+                            - link "Learn Faster. Score Higher." [ref=f35e1835] [cursor=pointer]:
+                              - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JI6vxvWQvkiELjr3rBI_bhwAAAGf6q8klgEAAAH2AQBvbm9fdHhuX2JpZDIgICBvbm9fdHhuX2ltcDIgICBniC0g/clv1c_ek-wBPfXVcbe3DK2Z9rUsb8oa2K6aCcPVaKva3K2NaEGk0ekun5DE3dZw_lNBNlVLsavnMHDoT5ngZDO4Wbi85fj7uM_lfcwZW9n6BYqnBw3hxcBMBCbTO79yiFExnQNw2coBoRuaPUIbuwB360B_9oLIN6djnWGOiQQz7Sg6OovOQENTnLf2ae44HBMaKvMOSDY__uL3obJQuXg75B62qCJFZf3Ns_eNsZQClu00UzCN_DbEvEQZWd3JYREzw1GujlM81vDkU9am86bzUK1HMOXrI09ll47MxS84LEVtA7Tu6-wFry4lAihg8P8Rs1mtbNBjpNSVPcpihi1EpuXJnMzVI30C9qLK16nDvdxu3v1N1GpBWihmtDL2ic9HNXcD7SAlASsGj9cfgFDCnboXnLXgLN5CnPcXOVpprTEzfnX1PhgGz82sE2P75UbUZAHeAFQUnhmyNRSSyGysUx-kZkU5ZMoJUTIKMRa8ElIIELkOkN6Fwwf9A51NO1-uPpcAduUzgXtn0w_QW9AmKC-mD8iclmP-32RwgEakpF3Gpc_gya3nNu_znlVWUSd3P4VA322e0QIcsoCJIYnY7gDFIYccJkZzVeuMYTKQP3zaxEHgt9dnNKpW17NNldjoIjiNinXvSLScPMdCWBws2BC3BAbFgWGtK8KIBZjfNg4bBwtJEz4iyyQfwzwWwFTttd_WdpxeaHCsGZ6KBvjUlfxRO9-T_9R9UkY-_DbZxJAnWpntK5aTDj1OhW8RWhvMZPA-l4bud6PkpINbQpFcDT_5FeS1GNsEHWYUr7salLTZpGYTOaC_DDoGRcW04kIIQeke0Tf9EZvAFAZP6Z_4h_VxiFAOCLr6TS-T0vgq7xB6jMwbqs-n4WqufipVxVkBQ7RNfvwKMw5f-wLtjq-1F-e82lnNuVYgT607MVH2PwTXLT61MbepRh6QBk4-SZiRh4p3Q1yNdqB8T0qLV0YD_vaqCUghgrPHdHiYZauoQw8BD_Mp0-VkNBrUKfK1HuVNXJA7VqHnv6aqXCtWkDOTAIKINW9CKDYXO2BZ5TzigYj-ijj-CIkK61HkY_YgwUnCkpapxjlRponydf-rBJY4hz-6QEpPHFoMvBnrjU-kQdR8JU_VmuMwuQ6CRtDcbDmvfSXkVauwFppK8LoYd-eQzAAC26bYmI6SUxdJ1MXF1rf97T_B8dhQxE4AvTm1yuw5j4-MWl3hwrBNdxHCXd8EONr4BTC_2tDTGxCtnOs1PhrvejNnsB0Q6hd5iaXkUCzC26FiajS8FKjw4O7CRzT0ELVtENq1nCkGYHcgM-I7Yi9FlIyuZ3fjDifPznEbCZR-rTPiPDDlxHSa31XeNXx7O8uExUKWuUI5ZC0GZqIZ_PS1ZyynRFqzF1mvlgmRuUnBt12ImfPVnGv3PC8qBTOS3hdcHocVZjd2b0Y5qtw1BksMGBBC3OSaeRC79lIyAVIR3HLtZqaKi1douN3HH4yl659fYt7SkGyhmcXLOBln7gkSkysk7S27pFjfsBhcrAKklYLhPMef9y234gR9gR0RybHwQc7WXgXW4SnDHovX4Xh_VpZ6V6zW1gMl0DezVOYpQD38nCzlspiUZ4rsOpyBIle6PUJDJf5gV0SKEE6PoZX0Yo5-YZoW61Qh23Aled4GLELP8wUgItkZk6DEe4KdG45AFEDPJ0_dYANrSnMaLr5I-YzqasLLYbWl9YrXVlSXRjUg0OO4q1NHg/https://www.amazon.com/stores/page/64067B3F-F9E4-418F-9F8B-04C517841381/?_encoding=UTF8&store_ref=SB_A098299967RTII6PGEYO-A082883826TWFMHG8VSJ0&pd_rd_plhdr=t&aaxitk=81aa0394265644cd102179a828f3b5fa&hsa_cr_id=0&lp_asins=1609714598%2C1516726154%2C160971461X&lp_query=NASCLA%20contractor%20exam%20study%20guide&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb0_hl&pd_rd_w=rWeo7&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=1BHKNYTPGN0JQBZAZFR2&pd_rd_wg=6fEpL&pd_rd_r=018be234-8a43-4cee-83b1-16544a1a4fa3
+                              - generic [ref=f35e1837]:
+                                - generic [ref=f35e1838]: Learn Faster. Score Higher.
+                                - generic [ref=f35e1839]: Learn Faster. Score Higher.
+                  - generic [ref=f35e1841]:
+                    - generic:
+                      - generic:
+                        - link:
+                          - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JHRa3JpTl-rLtxMhiIzBsPYAAAGf6q8klwEAAAH2AQBvbm9fdHhuX2JpZDIgICBvbm9fdHhuX2ltcDIgICDqz5md/clv1c_ek-wBHHWJTbbzg5Sc55B45r9Pq-IGJdq3ctMzMINygu_EDqVX3m6G1CJS0AIpmqmv3IzfSrWJBN9y4N74gOkpD_jZbZbtQALlo8gGC090qP1q9eTSmlnknGlrem1plqh9pkF3aBsidtBQPUXvkaxjpYs--CaqnVrl_wwz2XrzIAt-YucHcvBHg3r6K2d-7E2PezncCEC2RCYteT-rlp4lrrbHZQvAAeykZgQatu53_DJ6iTQgIpckDbnwwae_u5jn25gj9hct-D2ew9emGrYA7BT-knlghh2N6s4JRChF6W0wB5VZvoN7rDdZgSp0lZtuDAcS9ANcduCSUen5IQKu1vGtx6oSolr0t0yo6_s6sSWz6VGtpxkKp6ARcbxd4mgmYcOfDQnmyz68Y_-N774r6P9mJ917xo2mFMQvhm2imIZGeiXOL_geM9SL_tbHTQkKF6EBf3N3Oq4UwS_-yAaiNkweXP9o5doEZ1zJtvTj6WWAgEJv7OiEY1Oyt_G0RNYfN_IdSdfUxXTiCv26sjelgV8Kxscz1w7mo3eKTB32xL2qwbLZ2IaLvBV5_ySmuyCf_oipa3zIX4LPPzq9WdFWMIVgza9oEjgB1qH1fgUgj25q7uZnJSXnOji6-A_c8b8kiqjwi-7JnIAw9C-Sk7Mn4kPi6GvTM1-sYox810sGbweUD8cE1Ojs0osPtPg5aVswVzjOPwouT4aI6wUoh_rm53NDVYBSzvCpOM2u3ZMsUA48N7Kt2a-EP7vla7gsDaiLtou4ibYYWcHdszVD7G_48Tu-ZJNffkEtWLOHrhtjFb9a3Tg-rcrZc9Q5zJLxPR7MexxI1Q__jjHVopylpLz3TCQqC17_0RiCScV36d0qUEAjrgKnLsklLVG4FDj-IUMpiWofGGvOQSZpaBpEAqxPRm5Yiw1wQvus9vzTG9WDMeZ4YMBFsjeaeyOuJmOYXVyQkiJd2d-sAqM87N5YQJIAXLJGG7hfYxi-yO3HlEmimJIRdmTQsEHCF3rEigrl7qtyQx-jbeaplyZdBUmCZd_aGEgvIVCOamJaqdNEfkb1nc0zLYDXv0cL4PfoyGoAbhEU1GnCSeJA26hrb1LEnF36iRBz1wqwpb7NTc6FNSQ3olpUgpixhkz1vR2DV3P6I4Uj8DZOhIv_ASuQCxmsTrEeN6GyEMpQ2ZUdyaqqQNgUNjaWYoqmvh-nYPFbHpQZmmurZ6KMXJZY6p7kKoeA6okCgjKdPidfAMzgFzYxFIKpdwyjY_7gRK5r54M06G-tGXFg93rQk7lPqFBfNedH6NpbKt57gZIEuZUqs2Etx6594PUKPDuwm8fQwfzAmWRgyzaiVao_pm-UVALXfILwFDvA9otIJLZwwNbJXjXIj7sCW0LseFaWdZ31i_MxbjZkQkIcbRJWMTqlC9Hzah7VUvixbGmeRv6XhjBBytTPN_pyUk8WSDy3l5hb5gi0-_nXdI1bD7DBd3A9yZLt4RXjbLm507v4kyjMTko6qQHb1T7wzDHl4jss7p23fWnxNHgKiWFu9RPdgEwCyXwQM9r5sSlf3d09Kpdq1S255bIDiztbNHTdG-aTwyE2h7QyPSuA6Ih3Hfy-FHyOHNYdv4eWhn3mbin8WIflwA6_wxV1aHiQ-m_SEfD4cQBI1lnLNFoUr1d9RzUjv1MQh3BxTmtuWMNHOHogd_28NuwpjMWwMopxki6QXWwssm-WJe4_pqPaoO6XHCd5VIv/https://www.amazon.com/stores/page/6A9CE4C4-4BC0-419D-917C-906630ADE890/?_encoding=UTF8&store_ref=SB_A04328051MGJG0ZOS5L88-A094941652FKS5F3IR6P&pd_rd_plhdr=t&aaxitk=c65c69d9221ff7ec71d23feef2b84b92&hsa_cr_id=8611950770101&lp_asins=1506285597%2C1506293670&lp_query=NASCLA%20contractor%20exam%20study%20guide&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb1_bkgd&pd_rd_w=rWeo7&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=1BHKNYTPGN0JQBZAZFR2&pd_rd_wg=6fEpL&pd_rd_r=018be234-8a43-4cee-83b1-16544a1a4fa3
+                        - link [ref=f35e1842] [cursor=pointer]:
+                          - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JHRa3JpTl-rLtxMhiIzBsPYAAAGf6q8klwEAAAH2AQBvbm9fdHhuX2JpZDIgICBvbm9fdHhuX2ltcDIgICDqz5md/clv1c_ek-wBHHWJTbbzg5Sc55B45r9Pq-IGJdq3ctMzMINygu_EDqVX3m6G1CJS0AIpmqmv3IzfSrWJBN9y4N74gOkpD_jZbZbtQALlo8gGC090qP1q9eTSmlnknGlrem1plqh9pkF3aBsidtBQPUXvkaxjpYs--CaqnVrl_wwz2XrzIAt-YucHcvBHg3r6K2d-7E2PezncCEC2RCYteT-rlp4lrrbHZQvAAeykZgQatu53_DJ6iTQgIpckDbnwwae_u5jn25gj9hct-D2ew9emGrYA7BT-knlghh2N6s4JRChF6W0wB5VZvoN7rDdZgSp0lZtuDAcS9ANcduCSUen5IQKu1vGtx6oSolr0t0yo6_s6sSWz6VGtpxkKp6ARcbxd4mgmYcOfDQnmyz68Y_-N774r6P9mJ917xo2mFMQvhm2imIZGeiXOL_geM9SL_tbHTQkKF6EBf3N3Oq4UwS_-yAaiNkweXP9o5doEZ1zJtvTj6WWAgEJv7OiEY1Oyt_G0RNYfN_IdSdfUxXTiCv26sjelgV8Kxscz1w7mo3eKTB32xL2qwbLZ2IaLvBV5_ySmuyCf_oipa3zIX4LPPzq9WdFWMIVgza9oEjgB1qH1fgUgj25q7uZnJSXnOji6-A_c8b8kiqjwi-7JnIAw9C-Sk7Mn4kPi6GvTM1-sYox810sGbweUD8cE1Ojs0osPtPg5aVswVzjOPwouT4aI6wUoh_rm53NDVYBSzvCpOM2u3ZMsUA48N7Kt2a-EP7vla7gsDaiLtou4ibYYWcHdszVD7G_48Tu-ZJNffkEtWLOHrhtjFb9a3Tg-rcrZc9Q5zJLxPR7MexxI1Q__jjHVopylpLz3TCQqC17_0RiCScV36d0qUEAjrgKnLsklLVG4FDj-IUMpiWofGGvOQSZpaBpEAqxPRm5Yiw1wQvus9vzTG9WDMeZ4YMBFsjeaeyOuJmOYXVyQkiJd2d-sAqM87N5YQJIAXLJGG7hfYxi-yO3HlEmimJIRdmTQsEHCF3rEigrl7qtyQx-jbeaplyZdBUmCZd_aGEgvIVCOamJaqdNEfkb1nc0zLYDXv0cL4PfoyGoAbhEU1GnCSeJA26hrb1LEnF36iRBz1wqwpb7NTc6FNSQ3olpUgpixhkz1vR2DV3P6I4Uj8DZOhIv_ASuQCxmsTrEeN6GyEMpQ2ZUdyaqqQNgUNjaWYoqmvh-nYPFbHpQZmmurZ6KMXJZY6p7kKoeA6okCgjKdPidfAMzgFzYxFIKpdwyjY_7gRK5r54M06G-tGXFg93rQk7lPqFBfNedH6NpbKt57gZIEuZUqs2Etx6594PUKPDuwm8fQwfzAmWRgyzaiVao_pm-UVALXfILwFDvA9otIJLZwwNbJXjXIj7sCW0LseFaWdZ31i_MxbjZkQkIcbRJWMTqlC9Hzah7VUvixbGmeRv6XhjBBytTPN_pyUk8WSDy3l5hb5gi0-_nXdI1bD7DBd3A9yZLt4RXjbLm507v4kyjMTko6qQHb1T7wzDHl4jss7p23fWnxNHgKiWFu9RPdgEwCyXwQM9r5sSlf3d09Kpdq1S255bIDiztbNHTdG-aTwyE2h7QyPSuA6Ih3Hfy-FHyOHNYdv4eWhn3mbin8WIflwA6_wxV1aHiQ-m_SEfD4cQBI1lnLNFoUr1d9RzUjv1MQh3BxTmtuWMNHOHogd_28NuwpjMWwMopxki6QXWwssm-WJe4_pqPaoO6XHCd5VIv/https://www.amazon.com/stores/page/6A9CE4C4-4BC0-419D-917C-906630ADE890/?_encoding=UTF8&store_ref=SB_A04328051MGJG0ZOS5L88-A094941652FKS5F3IR6P&pd_rd_plhdr=t&aaxitk=c65c69d9221ff7ec71d23feef2b84b92&hsa_cr_id=8611950770101&lp_asins=1506285597%2C1506293670&lp_query=NASCLA%20contractor%20exam%20study%20guide&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb1_ls&pd_rd_w=rWeo7&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=1BHKNYTPGN0JQBZAZFR2&pd_rd_wg=6fEpL&pd_rd_r=018be234-8a43-4cee-83b1-16544a1a4fa3
+                          - img "Kaplan Test Prep" [ref=f35e1843]
+                        - generic [ref=f35e1845]:
+                          - generic [ref=f35e1846]:
+                            - link [ref=f35e1847] [cursor=pointer]:
+                              - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JHRa3JpTl-rLtxMhiIzBsPYAAAGf6q8klwEAAAH2AQBvbm9fdHhuX2JpZDIgICBvbm9fdHhuX2ltcDIgICDqz5md/clv1c_ek-wBHHWJTbbzg5Sc55B45r9Pq-IGJdq3ctMzMINygu_EDqVX3m6G1CJS0AIpmqmv3IzfSrWJBN9y4N74gOkpD_jZbZbtQALlo8gGC090qP1q9eTSmlnknGlrem1plqh9pkF3aBsidtBQPUXvkaxjpYs--CaqnVrl_wwz2XrzIAt-YucHcvBHg3r6K2d-7E2PezncCEC2RCYteT-rlp4lrrbHZQvAAeykZgQatu53_DJ6iTQgIpckDbnwwae_u5jn25gj9hct-D2ew9emGrYA7BT-knlghh2N6s4JRChF6W0wB5VZvoN7rDdZgSp0lZtuDAcS9ANcduCSUen5IQKu1vGtx6oSolr0t0yo6_s6sSWz6VGtpxkKp6ARcbxd4mgmYcOfDQnmyz68Y_-N774r6P9mJ917xo2mFMQvhm2imIZGeiXOL_geM9SL_tbHTQkKF6EBf3N3Oq4UwS_-yAaiNkweXP9o5doEZ1zJtvTj6WWAgEJv7OiEY1Oyt_G0RNYfN_IdSdfUxXTiCv26sjelgV8Kxscz1w7mo3eKTB32xL2qwbLZ2IaLvBV5_ySmuyCf_oipa3zIX4LPPzq9WdFWMIVgza9oEjgB1qH1fgUgj25q7uZnJSXnOji6-A_c8b8kiqjwi-7JnIAw9C-Sk7Mn4kPi6GvTM1-sYox810sGbweUD8cE1Ojs0osPtPg5aVswVzjOPwouT4aI6wUoh_rm53NDVYBSzvCpOM2u3ZMsUA48N7Kt2a-EP7vla7gsDaiLtou4ibYYWcHdszVD7G_48Tu-ZJNffkEtWLOHrhtjFb9a3Tg-rcrZc9Q5zJLxPR7MexxI1Q__jjHVopylpLz3TCQqC17_0RiCScV36d0qUEAjrgKnLsklLVG4FDj-IUMpiWofGGvOQSZpaBpEAqxPRm5Yiw1wQvus9vzTG9WDMeZ4YMBFsjeaeyOuJmOYXVyQkiJd2d-sAqM87N5YQJIAXLJGG7hfYxi-yO3HlEmimJIRdmTQsEHCF3rEigrl7qtyQx-jbeaplyZdBUmCZd_aGEgvIVCOamJaqdNEfkb1nc0zLYDXv0cL4PfoyGoAbhEU1GnCSeJA26hrb1LEnF36iRBz1wqwpb7NTc6FNSQ3olpUgpixhkz1vR2DV3P6I4Uj8DZOhIv_ASuQCxmsTrEeN6GyEMpQ2ZUdyaqqQNgUNjaWYoqmvh-nYPFbHpQZmmurZ6KMXJZY6p7kKoeA6okCgjKdPidfAMzgFzYxFIKpdwyjY_7gRK5r54M06G-tGXFg93rQk7lPqFBfNedH6NpbKt57gZIEuZUqs2Etx6594PUKPDuwm8fQwfzAmWRgyzaiVao_pm-UVALXfILwFDvA9otIJLZwwNbJXjXIj7sCW0LseFaWdZ31i_MxbjZkQkIcbRJWMTqlC9Hzah7VUvixbGmeRv6XhjBBytTPN_pyUk8WSDy3l5hb5gi0-_nXdI1bD7DBd3A9yZLt4RXjbLm507v4kyjMTko6qQHb1T7wzDHl4jss7p23fWnxNHgKiWFu9RPdgEwCyXwQM9r5sSlf3d09Kpdq1S255bIDiztbNHTdG-aTwyE2h7QyPSuA6Ih3Hfy-FHyOHNYdv4eWhn3mbin8WIflwA6_wxV1aHiQ-m_SEfD4cQBI1lnLNFoUr1d9RzUjv1MQh3BxTmtuWMNHOHogd_28NuwpjMWwMopxki6QXWwssm-WJe4_pqPaoO6XHCd5VIv/https://www.amazon.com/stores/page/6A9CE4C4-4BC0-419D-917C-906630ADE890/?_encoding=UTF8&store_ref=SB_A04328051MGJG0ZOS5L88-A094941652FKS5F3IR6P&pd_rd_plhdr=t&aaxitk=c65c69d9221ff7ec71d23feef2b84b92&hsa_cr_id=8611950770101&lp_asins=1506285597%2C1506293670&lp_query=NASCLA%20contractor%20exam%20study%20guide&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb1_bkgd&pd_rd_w=rWeo7&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=1BHKNYTPGN0JQBZAZFR2&pd_rd_wg=6fEpL&pd_rd_r=018be234-8a43-4cee-83b1-16544a1a4fa3
+                            - link [ref=f35e1848] [cursor=pointer]:
+                              - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JHRa3JpTl-rLtxMhiIzBsPYAAAGf6q8klwEAAAH2AQBvbm9fdHhuX2JpZDIgICBvbm9fdHhuX2ltcDIgICDqz5md/clv1c_ek-wBHHWJTbbzg5Sc55B45r9Pq-IGJdq3ctMzMINygu_EDqVX3m6G1CJS0AIpmqmv3IzfSrWJBN9y4N74gOkpD_jZbZbtQALlo8gGC090qP1q9eTSmlnknGlrem1plqh9pkF3aBsidtBQPUXvkaxjpYs--CaqnVrl_wwz2XrzIAt-YucHcvBHg3r6K2d-7E2PezncCEC2RCYteT-rlp4lrrbHZQvAAeykZgQatu53_DJ6iTQgIpckDbnwwae_u5jn25gj9hct-D2ew9emGrYA7BT-knlghh2N6s4JRChF6W0wB5VZvoN7rDdZgSp0lZtuDAcS9ANcduCSUen5IQKu1vGtx6oSolr0t0yo6_s6sSWz6VGtpxkKp6ARcbxd4mgmYcOfDQnmyz68Y_-N774r6P9mJ917xo2mFMQvhm2imIZGeiXOL_geM9SL_tbHTQkKF6EBf3N3Oq4UwS_-yAaiNkweXP9o5doEZ1zJtvTj6WWAgEJv7OiEY1Oyt_G0RNYfN_IdSdfUxXTiCv26sjelgV8Kxscz1w7mo3eKTB32xL2qwbLZ2IaLvBV5_ySmuyCf_oipa3zIX4LPPzq9WdFWMIVgza9oEjgB1qH1fgUgj25q7uZnJSXnOji6-A_c8b8kiqjwi-7JnIAw9C-Sk7Mn4kPi6GvTM1-sYox810sGbweUD8cE1Ojs0osPtPg5aVswVzjOPwouT4aI6wUoh_rm53NDVYBSzvCpOM2u3ZMsUA48N7Kt2a-EP7vla7gsDaiLtou4ibYYWcHdszVD7G_48Tu-ZJNffkEtWLOHrhtjFb9a3Tg-rcrZc9Q5zJLxPR7MexxI1Q__jjHVopylpLz3TCQqC17_0RiCScV36d0qUEAjrgKnLsklLVG4FDj-IUMpiWofGGvOQSZpaBpEAqxPRm5Yiw1wQvus9vzTG9WDMeZ4YMBFsjeaeyOuJmOYXVyQkiJd2d-sAqM87N5YQJIAXLJGG7hfYxi-yO3HlEmimJIRdmTQsEHCF3rEigrl7qtyQx-jbeaplyZdBUmCZd_aGEgvIVCOamJaqdNEfkb1nc0zLYDXv0cL4PfoyGoAbhEU1GnCSeJA26hrb1LEnF36iRBz1wqwpb7NTc6FNSQ3olpUgpixhkz1vR2DV3P6I4Uj8DZOhIv_ASuQCxmsTrEeN6GyEMpQ2ZUdyaqqQNgUNjaWYoqmvh-nYPFbHpQZmmurZ6KMXJZY6p7kKoeA6okCgjKdPidfAMzgFzYxFIKpdwyjY_7gRK5r54M06G-tGXFg93rQk7lPqFBfNedH6NpbKt57gZIEuZUqs2Etx6594PUKPDuwm8fQwfzAmWRgyzaiVao_pm-UVALXfILwFDvA9otIJLZwwNbJXjXIj7sCW0LseFaWdZ31i_MxbjZkQkIcbRJWMTqlC9Hzah7VUvixbGmeRv6XhjBBytTPN_pyUk8WSDy3l5hb5gi0-_nXdI1bD7DBd3A9yZLt4RXjbLm507v4kyjMTko6qQHb1T7wzDHl4jss7p23fWnxNHgKiWFu9RPdgEwCyXwQM9r5sSlf3d09Kpdq1S255bIDiztbNHTdG-aTwyE2h7QyPSuA6Ih3Hfy-FHyOHNYdv4eWhn3mbin8WIflwA6_wxV1aHiQ-m_SEfD4cQBI1lnLNFoUr1d9RzUjv1MQh3BxTmtuWMNHOHogd_28NuwpjMWwMopxki6QXWwssm-WJe4_pqPaoO6XHCd5VIv/https://www.amazon.com/stores/page/6A9CE4C4-4BC0-419D-917C-906630ADE890/?_encoding=UTF8&store_ref=SB_A04328051MGJG0ZOS5L88-A094941652FKS5F3IR6P&pd_rd_plhdr=t&aaxitk=c65c69d9221ff7ec71d23feef2b84b92&hsa_cr_id=8611950770101&lp_asins=1506285597%2C1506293670&lp_query=NASCLA%20contractor%20exam%20study%20guide&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb1_logo&pd_rd_w=rWeo7&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=1BHKNYTPGN0JQBZAZFR2&pd_rd_wg=6fEpL&pd_rd_r=018be234-8a43-4cee-83b1-16544a1a4fa3
+                              - img "Kaplan Test Prep" [ref=f35e1850]
+                          - generic [ref=f35e1851]:
+                            - link [ref=f35e1852] [cursor=pointer]:
+                              - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JHRa3JpTl-rLtxMhiIzBsPYAAAGf6q8klwEAAAH2AQBvbm9fdHhuX2JpZDIgICBvbm9fdHhuX2ltcDIgICDqz5md/clv1c_ek-wBHHWJTbbzg5Sc55B45r9Pq-IGJdq3ctMzMINygu_EDqVX3m6G1CJS0AIpmqmv3IzfSrWJBN9y4N74gOkpD_jZbZbtQALlo8gGC090qP1q9eTSmlnknGlrem1plqh9pkF3aBsidtBQPUXvkaxjpYs--CaqnVrl_wwz2XrzIAt-YucHcvBHg3r6K2d-7E2PezncCEC2RCYteT-rlp4lrrbHZQvAAeykZgQatu53_DJ6iTQgIpckDbnwwae_u5jn25gj9hct-D2ew9emGrYA7BT-knlghh2N6s4JRChF6W0wB5VZvoN7rDdZgSp0lZtuDAcS9ANcduCSUen5IQKu1vGtx6oSolr0t0yo6_s6sSWz6VGtpxkKp6ARcbxd4mgmYcOfDQnmyz68Y_-N774r6P9mJ917xo2mFMQvhm2imIZGeiXOL_geM9SL_tbHTQkKF6EBf3N3Oq4UwS_-yAaiNkweXP9o5doEZ1zJtvTj6WWAgEJv7OiEY1Oyt_G0RNYfN_IdSdfUxXTiCv26sjelgV8Kxscz1w7mo3eKTB32xL2qwbLZ2IaLvBV5_ySmuyCf_oipa3zIX4LPPzq9WdFWMIVgza9oEjgB1qH1fgUgj25q7uZnJSXnOji6-A_c8b8kiqjwi-7JnIAw9C-Sk7Mn4kPi6GvTM1-sYox810sGbweUD8cE1Ojs0osPtPg5aVswVzjOPwouT4aI6wUoh_rm53NDVYBSzvCpOM2u3ZMsUA48N7Kt2a-EP7vla7gsDaiLtou4ibYYWcHdszVD7G_48Tu-ZJNffkEtWLOHrhtjFb9a3Tg-rcrZc9Q5zJLxPR7MexxI1Q__jjHVopylpLz3TCQqC17_0RiCScV36d0qUEAjrgKnLsklLVG4FDj-IUMpiWofGGvOQSZpaBpEAqxPRm5Yiw1wQvus9vzTG9WDMeZ4YMBFsjeaeyOuJmOYXVyQkiJd2d-sAqM87N5YQJIAXLJGG7hfYxi-yO3HlEmimJIRdmTQsEHCF3rEigrl7qtyQx-jbeaplyZdBUmCZd_aGEgvIVCOamJaqdNEfkb1nc0zLYDXv0cL4PfoyGoAbhEU1GnCSeJA26hrb1LEnF36iRBz1wqwpb7NTc6FNSQ3olpUgpixhkz1vR2DV3P6I4Uj8DZOhIv_ASuQCxmsTrEeN6GyEMpQ2ZUdyaqqQNgUNjaWYoqmvh-nYPFbHpQZmmurZ6KMXJZY6p7kKoeA6okCgjKdPidfAMzgFzYxFIKpdwyjY_7gRK5r54M06G-tGXFg93rQk7lPqFBfNedH6NpbKt57gZIEuZUqs2Etx6594PUKPDuwm8fQwfzAmWRgyzaiVao_pm-UVALXfILwFDvA9otIJLZwwNbJXjXIj7sCW0LseFaWdZ31i_MxbjZkQkIcbRJWMTqlC9Hzah7VUvixbGmeRv6XhjBBytTPN_pyUk8WSDy3l5hb5gi0-_nXdI1bD7DBd3A9yZLt4RXjbLm507v4kyjMTko6qQHb1T7wzDHl4jss7p23fWnxNHgKiWFu9RPdgEwCyXwQM9r5sSlf3d09Kpdq1S255bIDiztbNHTdG-aTwyE2h7QyPSuA6Ih3Hfy-FHyOHNYdv4eWhn3mbin8WIflwA6_wxV1aHiQ-m_SEfD4cQBI1lnLNFoUr1d9RzUjv1MQh3BxTmtuWMNHOHogd_28NuwpjMWwMopxki6QXWwssm-WJe4_pqPaoO6XHCd5VIv/https://www.amazon.com/stores/page/6A9CE4C4-4BC0-419D-917C-906630ADE890/?_encoding=UTF8&store_ref=SB_A04328051MGJG0ZOS5L88-A094941652FKS5F3IR6P&pd_rd_plhdr=t&aaxitk=c65c69d9221ff7ec71d23feef2b84b92&hsa_cr_id=8611950770101&lp_asins=1506285597%2C1506293670&lp_query=NASCLA%20contractor%20exam%20study%20guide&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb1_bkgd&pd_rd_w=rWeo7&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=1BHKNYTPGN0JQBZAZFR2&pd_rd_wg=6fEpL&pd_rd_r=018be234-8a43-4cee-83b1-16544a1a4fa3
+                            - link "Start Raising Your Score" [ref=f35e1853] [cursor=pointer]:
+                              - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JHRa3JpTl-rLtxMhiIzBsPYAAAGf6q8klwEAAAH2AQBvbm9fdHhuX2JpZDIgICBvbm9fdHhuX2ltcDIgICDqz5md/clv1c_ek-wBHHWJTbbzg5Sc55B45r9Pq-IGJdq3ctMzMINygu_EDqVX3m6G1CJS0AIpmqmv3IzfSrWJBN9y4N74gOkpD_jZbZbtQALlo8gGC090qP1q9eTSmlnknGlrem1plqh9pkF3aBsidtBQPUXvkaxjpYs--CaqnVrl_wwz2XrzIAt-YucHcvBHg3r6K2d-7E2PezncCEC2RCYteT-rlp4lrrbHZQvAAeykZgQatu53_DJ6iTQgIpckDbnwwae_u5jn25gj9hct-D2ew9emGrYA7BT-knlghh2N6s4JRChF6W0wB5VZvoN7rDdZgSp0lZtuDAcS9ANcduCSUen5IQKu1vGtx6oSolr0t0yo6_s6sSWz6VGtpxkKp6ARcbxd4mgmYcOfDQnmyz68Y_-N774r6P9mJ917xo2mFMQvhm2imIZGeiXOL_geM9SL_tbHTQkKF6EBf3N3Oq4UwS_-yAaiNkweXP9o5doEZ1zJtvTj6WWAgEJv7OiEY1Oyt_G0RNYfN_IdSdfUxXTiCv26sjelgV8Kxscz1w7mo3eKTB32xL2qwbLZ2IaLvBV5_ySmuyCf_oipa3zIX4LPPzq9WdFWMIVgza9oEjgB1qH1fgUgj25q7uZnJSXnOji6-A_c8b8kiqjwi-7JnIAw9C-Sk7Mn4kPi6GvTM1-sYox810sGbweUD8cE1Ojs0osPtPg5aVswVzjOPwouT4aI6wUoh_rm53NDVYBSzvCpOM2u3ZMsUA48N7Kt2a-EP7vla7gsDaiLtou4ibYYWcHdszVD7G_48Tu-ZJNffkEtWLOHrhtjFb9a3Tg-rcrZc9Q5zJLxPR7MexxI1Q__jjHVopylpLz3TCQqC17_0RiCScV36d0qUEAjrgKnLsklLVG4FDj-IUMpiWofGGvOQSZpaBpEAqxPRm5Yiw1wQvus9vzTG9WDMeZ4YMBFsjeaeyOuJmOYXVyQkiJd2d-sAqM87N5YQJIAXLJGG7hfYxi-yO3HlEmimJIRdmTQsEHCF3rEigrl7qtyQx-jbeaplyZdBUmCZd_aGEgvIVCOamJaqdNEfkb1nc0zLYDXv0cL4PfoyGoAbhEU1GnCSeJA26hrb1LEnF36iRBz1wqwpb7NTc6FNSQ3olpUgpixhkz1vR2DV3P6I4Uj8DZOhIv_ASuQCxmsTrEeN6GyEMpQ2ZUdyaqqQNgUNjaWYoqmvh-nYPFbHpQZmmurZ6KMXJZY6p7kKoeA6okCgjKdPidfAMzgFzYxFIKpdwyjY_7gRK5r54M06G-tGXFg93rQk7lPqFBfNedH6NpbKt57gZIEuZUqs2Etx6594PUKPDuwm8fQwfzAmWRgyzaiVao_pm-UVALXfILwFDvA9otIJLZwwNbJXjXIj7sCW0LseFaWdZ31i_MxbjZkQkIcbRJWMTqlC9Hzah7VUvixbGmeRv6XhjBBytTPN_pyUk8WSDy3l5hb5gi0-_nXdI1bD7DBd3A9yZLt4RXjbLm507v4kyjMTko6qQHb1T7wzDHl4jss7p23fWnxNHgKiWFu9RPdgEwCyXwQM9r5sSlf3d09Kpdq1S255bIDiztbNHTdG-aTwyE2h7QyPSuA6Ih3Hfy-FHyOHNYdv4eWhn3mbin8WIflwA6_wxV1aHiQ-m_SEfD4cQBI1lnLNFoUr1d9RzUjv1MQh3BxTmtuWMNHOHogd_28NuwpjMWwMopxki6QXWwssm-WJe4_pqPaoO6XHCd5VIv/https://www.amazon.com/stores/page/6A9CE4C4-4BC0-419D-917C-906630ADE890/?_encoding=UTF8&store_ref=SB_A04328051MGJG0ZOS5L88-A094941652FKS5F3IR6P&pd_rd_plhdr=t&aaxitk=c65c69d9221ff7ec71d23feef2b84b92&hsa_cr_id=8611950770101&lp_asins=1506285597%2C1506293670&lp_query=NASCLA%20contractor%20exam%20study%20guide&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb1_hl&pd_rd_w=rWeo7&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=1BHKNYTPGN0JQBZAZFR2&pd_rd_wg=6fEpL&pd_rd_r=018be234-8a43-4cee-83b1-16544a1a4fa3
+                              - generic [ref=f35e1855]:
+                                - generic [ref=f35e1856]: Start Raising Your Score
+                                - generic [ref=f35e1857]: Start Raising Your Score
+            - generic [ref=f35e1863]:
+              - heading "Need help?" [level=2] [ref=f35e1866]
+              - generic [ref=f35e1867]:
+                - link "Visit the help section" [ref=f35e1868] [cursor=pointer]:
+                  - /url: /gp/help/customer/display.html?nodeId=468556
+                - text: or
+                - link "contact us" [ref=f35e1869] [cursor=pointer]:
+                  - /url: /gp/help/customer/contact-us
+            - generic [ref=f35e1872]:
+              - iframe [ref=f35e1873]:
+                - generic [ref=f36e4]:
+                  - link "Book and Preprinted Tabs - NASCLA Contractors Guide to Business, Law and Project Management, West Virginia, 1st Edition" [ref=f36e7] [cursor=pointer]:
+                    - /url: https://aax-events-cell01-cf.us-east.ono.axp.amazon-adsystem.com/x/c/RMw3ucbuN8JISRP9VowJ-dAAAAGf6q8kRAEAAAH0AQBvbm9fdHhuX2JpZDcgICBvbm9fdHhuX2ltcDEgICA3SQh9/clv1c_ek8OM3GX57OOBXc78KNgTdVSyfIC3EW7x5o5BUl2DNxESMuiZjdAfyaDWLagwUHxvVzrpo8mWOVTK9k6enqnVlGCCvBd5PQP4THyaU5hmtnQ8oktM84EypnbfpTpLSGcyh817Y1MMl-AitUo5wHu5srHTHk_Tfxgk8N2X0be8cTdIXLchmSXpxjzwq4hMqzhAH_actDWRJNfQruV0tubmgwzcPpUbClqzu0hD5fc5jPhhEmbak9ktb7afEiwCmt8-YonBs4KT-te4IYZ_wj172TNGkd-FIK8TiXMhTEdfb3jSLyWMFN1gmHv8MS2IHZUHRI9-pibvS04jEna4zqjwR6kHuJkowg6rabLEVErTtQ6xgck8UEfSjYggA6M9kz30Q5fHGutKQ/https://www.amazon.com/sspa/click?ie=UTF8&spc=MTozOTY2NTYzNTUxMTYyODM1OjE3ODYzNDg3NzQ6c3Bfc2VhcmNoX2Zvb3Rlcl9zaGFyZWQ6MzAwODczNDA1ODUwNzAyOjo6Og&url=%2Fdp%2FB0DBJRDKC5%2Fref%3Dsspa_dk_bot_sx_aax_0%3Fpsc%3D1%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfZm9vdGVyX3NoYXJlZA
+                  - generic [ref=f36e8]:
+                    - img "Book and Preprinted Tabs - NASCLA Contractors Guide to Business, Law and Project Management, West Virginia, 1st Edition" [ref=f36e10]
+                    - generic [ref=f36e11]:
+                      - generic [ref=f36e12]: Book and Preprinted Tabs - NASCLA Contractors Guide to Business, Law and Project Management...
+                      - generic [ref=f36e13]: INR 7,796.92
+                    - link "Shop now" [ref=f36e16] [cursor=pointer]:
+                      - /url: https://aax-events-cell01-cf.us-east.ono.axp.amazon-adsystem.com/x/c/RMw3ucbuN8JISRP9VowJ-dAAAAGf6q8kRAEAAAH0AQBvbm9fdHhuX2JpZDcgICBvbm9fdHhuX2ltcDEgICA3SQh9/clv1c_ek8OM3GX57OOBXc78KNgTdVSyfIC3EW7x5o5BUl2DNxESMuiZjdAfyaDWLagwUHxvVzrpo8mWOVTK9k6enqnVlGCCvBd5PQP4THyaU5hmtnQ8oktM84EypnbfpTpLSGcyh817Y1MMl-AitUo5wHu5srHTHk_Tfxgk8N2X0be8cTdIXLchmSXpxjzwq4hMqzhAH_actDWRJNfQruV0tubmgwzcPpUbClqzu0hD5fc5jPhhEmbak9ktb7afEiwCmt8-YonBs4KT-te4IYZ_wj172TNGkd-FIK8TiXMhTEdfb3jSLyWMFN1gmHv8MS2IHZUHRI9-pibvS04jEna4zqjwR6kHuJkowg6rabLEVErTtQ6xgck8UEfSjYggA6M9kz30Q5fHGutKQ/https://www.amazon.com/sspa/click?ie=UTF8&spc=MTozOTY2NTYzNTUxMTYyODM1OjE3ODYzNDg3NzQ6c3Bfc2VhcmNoX2Zvb3Rlcl9zaGFyZWQ6MzAwODczNDA1ODUwNzAyOjo6Og&url=%2Fdp%2FB0DBJRDKC5%2Fref%3Dsspa_dk_bot_sx_aax_0%3Fpsc%3D1%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfZm9vdGVyX3NoYXJlZA
+              - button "Leave feedback on Sponsored ad" [ref=f35e1875] [cursor=pointer]:
+                - generic [ref=f35e1876]: Sponsored
+          - link "Go back to filtering menu" [ref=f35e1878] [cursor=pointer]:
+            - /url: "#s-skipLinkTargetForFilterOptions"
+        - generic [ref=f35e1880]:
+          - link "Skip to main search results" [ref=f35e1881] [cursor=pointer]:
+            - /url: "#s-skipLinkTargetForMainSearchResults"
+          - generic [ref=f35e1887]:
+            - group [ref=f35e1888]:
+              - heading "Customer Reviews" [level=2] [ref=f35e1889]
+              - list "Customer Reviews" [ref=f35e1890]:
+                - listitem [ref=f35e1891]:
+                  - link "Apply 4 Stars & Up filter to narrow results" [ref=f35e1894] [cursor=pointer]:
+                    - /url: /s?k=NASCLA+contractor+exam+study+guide&i=stripbooks&rh=n%3A283155%2Cp_72%3A1250221011&dc&qid=1786348774&rnid=1250219011&ref=sr_nr_p_72_1&ds=v1%3A0k8y0onaawYk1PEdPfaP1u07W8%2Bn%2F%2Bwz4C1idOkgc6k
+                    - generic [ref=f35e1895]: 4 Stars
+                    - text: "& Up"
+            - group [ref=f35e1897]:
+              - heading "Format" [level=2] [ref=f35e1898]
+              - list "Format" [ref=f35e1899]:
+                - listitem [ref=f35e1900]:
+                  - link "Paperback" [ref=f35e1902] [cursor=pointer]:
+                    - /url: /s?k=NASCLA+contractor+exam+study+guide&i=stripbooks&rh=n%3A283155%2Cp_n_feature_browse-bin%3A2656022011&dc&qid=1786348774&rnid=618072011&ref=sr_nr_p_n_feature_browse-bin_1&ds=v1%3Ak68LAVZZRM44Lg8gEMU%2F0p0Mn9oZTpkCW2mMOE5dvls
+                - listitem [ref=f35e1903]:
+                  - link "Kindle Edition" [ref=f35e1905] [cursor=pointer]:
+                    - /url: /s?k=NASCLA+contractor+exam+study+guide&i=stripbooks&rh=n%3A283155%2Cp_n_feature_browse-bin%3A618073011&dc&qid=1786348774&rnid=618072011&ref=sr_nr_p_n_feature_browse-bin_2&ds=v1%3A3fNzbf0%2FXRvsQ%2FSVYZQGfliUXi1jI9c8zAw5Zj4x15U
+                - listitem [ref=f35e1906]:
+                  - link "Large Print" [ref=f35e1908] [cursor=pointer]:
+                    - /url: /s?k=NASCLA+contractor+exam+study+guide&i=stripbooks&rh=n%3A283155%2Cp_n_feature_browse-bin%3A14725254011&dc&qid=1786348774&rnid=618072011&ref=sr_nr_p_n_feature_browse-bin_3&ds=v1%3AnXBtJnOzcIHVYf7G89cD9QTiLvFKaDtFXsGMY2pqgcc
+                - listitem [ref=f35e1909]:
+                  - link "Audible Audiobook" [ref=f35e1911] [cursor=pointer]:
+                    - /url: /s?k=NASCLA+contractor+exam+study+guide&i=stripbooks&rh=n%3A283155%2Cp_n_feature_browse-bin%3A1240885011&dc&qid=1786348774&rnid=618072011&ref=sr_nr_p_n_feature_browse-bin_4&ds=v1%3Ar3c7x1MfR070jFzWS4oXbsJPAAX8eeEqzEi5tt%2FOI2Y
+                - listitem [ref=f35e1912]:
+                  - link "Spiral-bound" [ref=f35e1914] [cursor=pointer]:
+                    - /url: /s?k=NASCLA+contractor+exam+study+guide&i=stripbooks&rh=n%3A283155%2Cp_n_feature_browse-bin%3A23488071011&dc&qid=1786348774&rnid=618072011&ref=sr_nr_p_n_feature_browse-bin_5&ds=v1%3Agz6bi2IoKrdyw0gOU0vSbP9hRujJl01NKC3rcqd05Qg
+            - group [ref=f35e1915]:
+              - heading "Condition" [level=2] [ref=f35e1916]
+              - list "Condition" [ref=f35e1917]:
+                - listitem [ref=f35e1918]:
+                  - link "New" [ref=f35e1920] [cursor=pointer]:
+                    - /url: /s?k=NASCLA+contractor+exam+study+guide&i=stripbooks&rh=n%3A283155%2Cp_n_condition-type%3A1294423011&dc&qid=1786348774&rnid=1294421011&ref=sr_nr_p_n_condition-type_1&ds=v1%3Ad1XWvs3g%2FUULlJb9a5BA2MS3lwGTW2qmBQQ1ds5ziWc
+                - listitem [ref=f35e1921]:
+                  - link "Used" [ref=f35e1923] [cursor=pointer]:
+                    - /url: /s?k=NASCLA+contractor+exam+study+guide&i=stripbooks&rh=n%3A283155%2Cp_n_condition-type%3A1294425011&dc&qid=1786348774&rnid=1294421011&ref=sr_nr_p_n_condition-type_2&ds=v1%3AxMjosZu1gAmUs2ANV1MNpP2OARJYfQ7U6rgZ0nqdmW0
+            - group [ref=f35e1924]:
+              - heading "Kindle Unlimited" [level=2] [ref=f35e1925]
+              - list "Kindle Unlimited" [ref=f35e1926]:
+                - listitem [ref=f35e1927]:
+                  - link "Apply Kindle Unlimited Eligible filter to narrow results" [ref=f35e1929] [cursor=pointer]:
+                    - /url: /s?k=NASCLA+contractor+exam+study+guide&i=stripbooks&rh=n%3A283155%2Cp_n_feature_twenty_browse-bin%3A13054657011&dc&qid=1786348774&rnid=13054642011&ref=sr_nr_p_n_feature_twenty_browse-bin_1&ds=v1%3Azb7UMdZHzXYq%2BDlP024o7e9f0NsOL%2B%2BHFsYD%2FBpbSgA
+                    - checkbox [ref=f35e1932]
+                    - text: Kindle Unlimited Eligible
+            - group [ref=f35e1934]:
+              - heading "Language" [level=2] [ref=f35e1935]
+              - list "Language" [ref=f35e1936]:
+                - listitem [ref=f35e1937]:
+                  - link "Apply English filter to narrow results" [ref=f35e1939] [cursor=pointer]:
+                    - /url: /s?k=NASCLA+contractor+exam+study+guide&i=stripbooks&rh=n%3A283155%2Cp_n_feature_twenty-five_browse-bin%3A3291437011&dc&qid=1786348774&rnid=3291435011&ref=sr_nr_p_n_feature_twenty-five_browse-bin_1&ds=v1%3AzMbSVHqj7Ji14PJWmCXvscmtDzvbuS5pO8ITCAK5MbE
+                    - checkbox [ref=f35e1942]
+                    - text: English
+            - group [ref=f35e1944]:
+              - heading "New Releases" [level=2] [ref=f35e1945]
+              - list "New Releases" [ref=f35e1946]:
+                - listitem [ref=f35e1947]:
+                  - link "Last 30 days" [ref=f35e1949] [cursor=pointer]:
+                    - /url: /s?k=NASCLA+contractor+exam+study+guide&i=stripbooks&rh=n%3A283155%2Cp_n_publication_date%3A1250226011&dc&qid=1786348774&rnid=1250225011&ref=sr_nr_p_n_publication_date_1&ds=v1%3AmQtTbC3P68ORZw%2FPq0dHsAiKNj580m38UxPQaCFoBV0
+                - listitem [ref=f35e1950]:
+                  - link "Last 90 days" [ref=f35e1952] [cursor=pointer]:
+                    - /url: /s?k=NASCLA+contractor+exam+study+guide&i=stripbooks&rh=n%3A283155%2Cp_n_publication_date%3A1250227011&dc&qid=1786348774&rnid=1250225011&ref=sr_nr_p_n_publication_date_2&ds=v1%3A2V4YIahgGBSjMlwlHy0wc4JbF4agDBInp1bPbKU6%2BzU
+            - group [ref=f35e1953]:
+              - heading "Deals & Discounts" [level=2] [ref=f35e1954]
+              - list "Deals & Discounts" [ref=f35e1955]:
+                - listitem [ref=f35e1956]:
+                  - link "All Discounts" [ref=f35e1958] [cursor=pointer]:
+                    - /url: /s?k=NASCLA+contractor+exam+study+guide&i=stripbooks&rh=n%3A283155%2Cp_n_deal_type%3A23566065011&dc&qid=1786348774&rnid=23566063011&ref=sr_nr_p_n_deal_type_1&ds=v1%3ATHCCamXzcqMcVWZqlYwwFjWDWIGyUHQp9JKX%2B3nZ9u0
+            - group [ref=f35e1959]:
+              - heading "Series Status" [level=2] [ref=f35e1960]
+              - list "Series Status" [ref=f35e1961]:
+                - listitem [ref=f35e1962]:
+                  - link "First in Series" [ref=f35e1964] [cursor=pointer]:
+                    - /url: /s?k=NASCLA+contractor+exam+study+guide&i=stripbooks&rh=n%3A283155%2Cp_n_feature_twenty-four_browse-bin%3A122131751011&dc&qid=1786348774&rnid=122131749011&ref=sr_nr_p_n_feature_twenty-four_browse-bin_1&ds=v1%3A3vUj3pDNYxlK9ajrbRJKrruoZd%2FW0VH96zl4Yn4f%2F5E
+                - listitem [ref=f35e1965]:
+                  - link "In a Series" [ref=f35e1967] [cursor=pointer]:
+                    - /url: /s?k=NASCLA+contractor+exam+study+guide&i=stripbooks&rh=n%3A283155%2Cp_n_feature_twenty-four_browse-bin%3A122131750011&dc&qid=1786348774&rnid=122131749011&ref=sr_nr_p_n_feature_twenty-four_browse-bin_2&ds=v1%3AJUU%2FaIRnm3667kEhGQN8V%2FMjunKr4IEvb%2BqyeT78AnY
+                - listitem [ref=f35e1968]:
+                  - link "Not in a Series" [ref=f35e1970] [cursor=pointer]:
+                    - /url: /s?k=NASCLA+contractor+exam+study+guide&i=stripbooks&rh=n%3A283155%2Cp_n_feature_twenty-four_browse-bin%3A122131752011&dc&qid=1786348774&rnid=122131749011&ref=sr_nr_p_n_feature_twenty-four_browse-bin_3&ds=v1%3A%2F630FwMNkFfgd%2BiS3ng%2FOw%2F3kAGqWFAD1CS2mqybIpo
+            - group [ref=f35e1971]:
+              - heading "Word Wise" [level=2] [ref=f35e1972]
+              - list "Word Wise" [ref=f35e1973]:
+                - listitem [ref=f35e1974]:
+                  - link "Apply Word Wise Enabled filter to narrow results" [ref=f35e1976] [cursor=pointer]:
+                    - /url: /s?k=NASCLA+contractor+exam+study+guide&i=stripbooks&rh=n%3A283155%2Cp_n_special_occasion_browse-bin%3A10152212011&dc&qid=1786348774&rnid=10152211011&ref=sr_nr_p_n_special_occasion_browse-bin_1&ds=v1%3A5EOWJc%2FHXRoK9i0stvj4FjgvN9h2EcOvtpXGUB%2BTy1Q
+                    - checkbox [ref=f35e1979]
+                    - text: Word Wise Enabled
+            - group [ref=f35e1981]:
+              - heading "Audible Audiobook" [level=2] [ref=f35e1982]
+              - list "Audible Audiobook" [ref=f35e1983]:
+                - listitem [ref=f35e1984]:
+                  - link "Apply eBooks with Audio filter to narrow results" [ref=f35e1986] [cursor=pointer]:
+                    - /url: /s?k=NASCLA+contractor+exam+study+guide&i=stripbooks&rh=n%3A283155%2Cp_n_feature_nine_browse-bin%3A210961470011&dc&qid=1786348774&rnid=210961469011&ref=sr_nr_p_n_feature_nine_browse-bin_1&ds=v1%3AjuXV4verVfyc6QC5o3wrkQ%2BWYWGZKa68tjqXO2hXVDY
+                    - checkbox [ref=f35e1989]
+                    - text: eBooks with Audio
+            - group [ref=f35e1991]:
+              - heading "Department" [level=2] [ref=f35e1992]
+              - list "Department" [ref=f35e1993]:
+                - listitem [ref=f35e1994]:
+                  - link "Any Department" [ref=f35e1996] [cursor=pointer]:
+                    - /url: /s?k=NASCLA+contractor+exam+study+guide&dc&qid=1786348774&ref=sr_ex_n_0&ds=v1%3ATF9seN%2B6%2B9LGGFCiM461MKnvgtfnq3LQWKeIZP5VdwU
+                - list
+                - listitem [ref=f35e1998]:
+                  - generic [ref=f35e1999]: Books
+                - list [ref=f35e2000]:
+                  - listitem [ref=f35e2001]:
+                    - link "Arts & Photography" [ref=f35e2003] [cursor=pointer]:
+                      - /url: /s?k=NASCLA+contractor+exam+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A1&dc&qid=1786348774&rnid=283155&ref=sr_nr_n_1&ds=v1%3AVv5dgREbu%2FXaTvmOXDzMZQwQl2WEwQv7AriQyhF2Uho
+                  - list
+                  - listitem [ref=f35e2004]:
+                    - link "Biographies & Memoirs" [ref=f35e2006] [cursor=pointer]:
+                      - /url: /s?k=NASCLA+contractor+exam+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A2&dc&qid=1786348774&rnid=283155&ref=sr_nr_n_2&ds=v1%3A97lsG2jUsdliVechUQ24R2BdFFt%2F0omTWc3jfC1%2BqZU
+                  - list
+                  - listitem [ref=f35e2007]:
+                    - link "Business & Money" [ref=f35e2009] [cursor=pointer]:
+                      - /url: /s?k=NASCLA+contractor+exam+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A3&dc&qid=1786348774&rnid=283155&ref=sr_nr_n_3&ds=v1%3Ab42ZJmaaMgI1uglcuWub6LfMhnM2oON867OX%2F4ltv14
+                  - list
+                  - listitem [ref=f35e2010]:
+                    - link "Calendars" [ref=f35e2012] [cursor=pointer]:
+                      - /url: /s?k=NASCLA+contractor+exam+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A3248857011&dc&qid=1786348774&rnid=283155&ref=sr_nr_n_4&ds=v1%3AiCttioqEAFuolzD4OpW9nydOU8LQ6FQ%2BFU2eN1Wld2c
+                  - list
+                  - listitem [ref=f35e2013]:
+                    - link "Children's Books" [ref=f35e2015] [cursor=pointer]:
+                      - /url: /s?k=NASCLA+contractor+exam+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A4&dc&qid=1786348774&rnid=283155&ref=sr_nr_n_5&ds=v1%3AKR06tczVmMa5HiAc3HNn5x0NHmk8izg6fTGjSRXMy5U
+                  - list
+                  - listitem [ref=f35e2016]:
+                    - link "Comics & Graphic Novels" [ref=f35e2018] [cursor=pointer]:
+                      - /url: /s?k=NASCLA+contractor+exam+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A4366&dc&qid=1786348774&rnid=283155&ref=sr_nr_n_6&ds=v1%3A8PcS9rUePN0CsWcxWZP1hSw9j65vMlq2MEC765%2Fi13o
+                  - list
+                  - listitem [ref=f35e2019]:
+                    - link "Computers & Technology" [ref=f35e2021] [cursor=pointer]:
+                      - /url: /s?k=NASCLA+contractor+exam+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A5&dc&qid=1786348774&rnid=283155&ref=sr_nr_n_7&ds=v1%3ALOS1IzrdRUsS%2F6bSkosCY4WfSZtxWiT4skG6bqL8XHo
+                  - list
+                  - listitem [ref=f35e2022]:
+                    - link "Cookbooks, Food & Wine" [ref=f35e2024] [cursor=pointer]:
+                      - /url: /s?k=NASCLA+contractor+exam+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A6&dc&qid=1786348774&rnid=283155&ref=sr_nr_n_8&ds=v1%3AdJHyiWnAhX9IBYNEI2COL%2BbT%2F5GNlWWZbpcMXk2iLVs
+                  - list
+                  - listitem [ref=f35e2025]:
+                    - link "Crafts, Hobbies & Home" [ref=f35e2027] [cursor=pointer]:
+                      - /url: /s?k=NASCLA+contractor+exam+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A48&dc&qid=1786348774&rnid=283155&ref=sr_nr_n_9&ds=v1%3AQydWsFO2OzgfCO9UXSjCA1j9CxHPdGY5OVh6EJPIPwI
+                  - list
+                  - listitem [ref=f35e2028]:
+                    - link "Education & Teaching" [ref=f35e2030] [cursor=pointer]:
+                      - /url: /s?k=NASCLA+contractor+exam+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A8975347011&dc&qid=1786348774&rnid=283155&ref=sr_nr_n_10&ds=v1%3Aucifbeko5bd6TmSkDbApdqoZf7i41fp%2F2Eq%2Bvw4dX3I
+                  - list
+                  - listitem [ref=f35e2031]:
+                    - link "Engineering & Transportation" [ref=f35e2033] [cursor=pointer]:
+                      - /url: /s?k=NASCLA+contractor+exam+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A173507&dc&qid=1786348774&rnid=283155&ref=sr_nr_n_11&ds=v1%3AtuP3yWWqSxBIXkOITy8DhA%2FC2jSmOSUzakafEIrVqWs
+                  - list
+                  - listitem [ref=f35e2034]:
+                    - link "Health, Fitness & Dieting" [ref=f35e2036] [cursor=pointer]:
+                      - /url: /s?k=NASCLA+contractor+exam+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A10&dc&qid=1786348774&rnid=283155&ref=sr_nr_n_12&ds=v1%3AA%2BereI98hhFiqt4UAHecg%2BFwz9%2BJ7sYHwoJE8lFvW2E
+                  - list
+                  - listitem [ref=f35e2037]:
+                    - link "History" [ref=f35e2039] [cursor=pointer]:
+                      - /url: /s?k=NASCLA+contractor+exam+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A9&dc&qid=1786348774&rnid=283155&ref=sr_nr_n_13&ds=v1%3A0EMVpVGLh%2Bt8V2EUzh05B3NfMSi13yPDq6a9w3pqn2k
+                  - list
+                  - listitem [ref=f35e2040]:
+                    - link "Humor & Entertainment" [ref=f35e2042] [cursor=pointer]:
+                      - /url: /s?k=NASCLA+contractor+exam+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A86&dc&qid=1786348774&rnid=283155&ref=sr_nr_n_14&ds=v1%3AssEXMbzuOKmxbf4AzHMsma6tcb1DY6eR5YzNPRRYQz8
+                  - list
+                  - listitem [ref=f35e2043]:
+                    - link "Law" [ref=f35e2045] [cursor=pointer]:
+                      - /url: /s?k=NASCLA+contractor+exam+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A10777&dc&qid=1786348774&rnid=283155&ref=sr_nr_n_15&ds=v1%3AzF6XWYndDDY0jLJ5oAPA6MimBubv1Re%2F2jVToVY4TB8
+                  - list
+                  - listitem [ref=f35e2046]:
+                    - link "LGBTQ+ Books" [ref=f35e2048] [cursor=pointer]:
+                      - /url: /s?k=NASCLA+contractor+exam+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A301889&dc&qid=1786348774&rnid=283155&ref=sr_nr_n_16&ds=v1%3AxyiHNxn6VOs0tjSlJkKYTKbogjJaNAZdKKSnGYT11MM
+                  - list
+                  - listitem [ref=f35e2049]:
+                    - link "Literature & Fiction" [ref=f35e2051] [cursor=pointer]:
+                      - /url: /s?k=NASCLA+contractor+exam+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A17&dc&qid=1786348774&rnid=283155&ref=sr_nr_n_17&ds=v1%3AwbKCSor7ocIFiOBkrTBJ3sHlQFomhnYk3yxH%2FI0jb%2FU
+                  - list
+                  - listitem [ref=f35e2052]:
+                    - link "Medical Books" [ref=f35e2054] [cursor=pointer]:
+                      - /url: /s?k=NASCLA+contractor+exam+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A173514&dc&qid=1786348774&rnid=283155&ref=sr_nr_n_18&ds=v1%3Ay%2FZ0BRlyMyoNptKtwM4Bh4zTMYVYIY2jIUXmAAUR4dw
+                  - list
+                  - listitem [ref=f35e2055]:
+                    - link "Mystery, Thriller & Suspense" [ref=f35e2057] [cursor=pointer]:
+                      - /url: /s?k=NASCLA+contractor+exam+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A18&dc&qid=1786348774&rnid=283155&ref=sr_nr_n_19&ds=v1%3Aw%2FGYUoVS8QcVEeV1VA7V75JkiNeFhVtwL%2FpgIbY41DM
+                  - list
+                  - listitem [ref=f35e2058]:
+                    - link "Parenting & Relationships" [ref=f35e2060] [cursor=pointer]:
+                      - /url: /s?k=NASCLA+contractor+exam+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A20&dc&qid=1786348774&rnid=283155&ref=sr_nr_n_20&ds=v1%3AapoLVYA88u3jH0ycjfd5SkHXrIIn8Q%2FxxHWHJxKw2eo
+                  - list
+                  - listitem [ref=f35e2061]:
+                    - link "Politics & Social Sciences" [ref=f35e2063] [cursor=pointer]:
+                      - /url: /s?k=NASCLA+contractor+exam+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A3377866011&dc&qid=1786348774&rnid=283155&ref=sr_nr_n_21&ds=v1%3ADYq2H0Tacz%2Bz0ISmWwWwuLQme8Wa6YASXq27vqEsCRQ
+                  - list
+                  - listitem [ref=f35e2064]:
+                    - link "Reference" [ref=f35e2066] [cursor=pointer]:
+                      - /url: /s?k=NASCLA+contractor+exam+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A21&dc&qid=1786348774&rnid=283155&ref=sr_nr_n_22&ds=v1%3ADYrDYR2Y4zSdJ0qXIxpoFegrX9eATyHRRwGaCy9sWJE
+                  - list
+                  - listitem [ref=f35e2067]:
+                    - link "Religion & Spirituality" [ref=f35e2069] [cursor=pointer]:
+                      - /url: /s?k=NASCLA+contractor+exam+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A22&dc&qid=1786348774&rnid=283155&ref=sr_nr_n_23&ds=v1%3AFZ%2FQ6%2B5LNTKq7VdYnDa4EVBFbDkbS9NPppyLntVkoJg
+                  - list
+                  - listitem [ref=f35e2070]:
+                    - link "Romance" [ref=f35e2072] [cursor=pointer]:
+                      - /url: /s?k=NASCLA+contractor+exam+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A23&dc&qid=1786348774&rnid=283155&ref=sr_nr_n_24&ds=v1%3AP3eGE1wJApTqE1BMi%2FwAdiG2VREnwvswsnGUXU7ENUA
+                  - list
+                  - listitem [ref=f35e2073]:
+                    - link "Science & Math" [ref=f35e2075] [cursor=pointer]:
+                      - /url: /s?k=NASCLA+contractor+exam+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A75&dc&qid=1786348774&rnid=283155&ref=sr_nr_n_25&ds=v1%3A1e9wb%2FF%2BkaOjDa6bncY8k64rXjO2so7nJWMHuH3bHjw
+                  - list
+                  - listitem [ref=f35e2076]:
+                    - link "Science Fiction & Fantasy" [ref=f35e2078] [cursor=pointer]:
+                      - /url: /s?k=NASCLA+contractor+exam+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A25&dc&qid=1786348774&rnid=283155&ref=sr_nr_n_26&ds=v1%3AgiQ7p2TOmE1K1obkitGfbpH0JfgY0beV%2F5f5yTwlkSE
+                  - list
+                  - listitem [ref=f35e2079]:
+                    - link "Self-Help" [ref=f35e2081] [cursor=pointer]:
+                      - /url: /s?k=NASCLA+contractor+exam+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A4736&dc&qid=1786348774&rnid=283155&ref=sr_nr_n_27&ds=v1%3A0mK7p6uWBYSK9bIa1P2AmCiCdLmwoP6NPvP%2FPUghOmo
+                  - list
+                  - listitem [ref=f35e2082]:
+                    - link "Sports & Outdoors" [ref=f35e2084] [cursor=pointer]:
+                      - /url: /s?k=NASCLA+contractor+exam+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A26&dc&qid=1786348774&rnid=283155&ref=sr_nr_n_28&ds=v1%3AOw0vL2jvepmD6DXvRMJydqkURH5VX6wXVPXuKMpA2jM
+                  - list
+                  - listitem [ref=f35e2085]:
+                    - link "Teen & Young Adult" [ref=f35e2087] [cursor=pointer]:
+                      - /url: /s?k=NASCLA+contractor+exam+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A28&dc&qid=1786348774&rnid=283155&ref=sr_nr_n_29&ds=v1%3APp%2By0TOaeie9zQU72g%2FraYdu9INSn8XRvBf4uae8mxI
+                  - list
+                  - listitem [ref=f35e2088]:
+                    - link "Test Preparation" [ref=f35e2090] [cursor=pointer]:
+                      - /url: /s?k=NASCLA+contractor+exam+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A5267710011&dc&qid=1786348774&rnid=283155&ref=sr_nr_n_30&ds=v1%3AJbxIlVG9%2BOmg2j%2BIOzsuvVZCdf3xQmek49oNObmRAa4
+                  - list
+                  - listitem [ref=f35e2091]:
+                    - link "Travel" [ref=f35e2093] [cursor=pointer]:
+                      - /url: /s?k=NASCLA+contractor+exam+study+guide&i=stripbooks&rh=n%3A283155%2Cn%3A27&dc&qid=1786348774&rnid=283155&ref=sr_nr_n_31&ds=v1%3AUIVss7uhkngMT5jxKNFWbLta%2Fd7RMJ36bU5RQ2kChd0
+                  - list
+    - complementary "Your recently viewed items and featured recommendations"
+    - generic [ref=f35e2094]:
+      - button "Back to top" [ref=f35e2095] [cursor=pointer]
+      - generic [ref=f35e2097]:
+        - generic [ref=f35e2098]:
+          - heading "Get to Know Us" [level=6] [ref=f35e2099]
+          - list [ref=f35e2100]:
+            - listitem [ref=f35e2101]:
+              - link "Careers" [ref=f35e2102] [cursor=pointer]:
+                - /url: https://www.amazon.jobs
+            - listitem [ref=f35e2103]:
+              - link "Blog" [ref=f35e2104] [cursor=pointer]:
+                - /url: https://blog.aboutamazon.com/?utm_source=gateway&utm_medium=footer
+            - listitem [ref=f35e2105]:
+              - link "About Amazon" [ref=f35e2106] [cursor=pointer]:
+                - /url: https://www.aboutamazon.com/?utm_source=gateway&utm_medium=footer
+            - listitem [ref=f35e2107]:
+              - link "Investor Relations" [ref=f35e2108] [cursor=pointer]:
+                - /url: https://www.amazon.com/ir
+            - listitem [ref=f35e2109]:
+              - link "Amazon Devices" [ref=f35e2110] [cursor=pointer]:
+                - /url: /gp/browse.html?node=2102313011&ref_=footer_devices
+            - listitem [ref=f35e2111]:
+              - link "Amazon Science" [ref=f35e2112] [cursor=pointer]:
+                - /url: https://www.amazon.science
+        - generic [ref=f35e2114]:
+          - heading "Make Money with Us" [level=6] [ref=f35e2115]
+          - list [ref=f35e2116]:
+            - listitem [ref=f35e2117]:
+              - link "Sell products on Amazon" [ref=f35e2118] [cursor=pointer]:
+                - /url: https://services.amazon.com/sell.html?ld=AZFSSOA&ref_=footer_soa
+            - listitem [ref=f35e2119]:
+              - link "Sell on Amazon Business" [ref=f35e2120] [cursor=pointer]:
+                - /url: https://services.amazon.com/amazon-business.html?ld=usb2bunifooter&ref_=footer_b2b
+            - listitem [ref=f35e2121]:
+              - link "Sell apps on Amazon" [ref=f35e2122] [cursor=pointer]:
+                - /url: https://developer.amazon.com
+            - listitem [ref=f35e2123]:
+              - link "Become an Affiliate" [ref=f35e2124] [cursor=pointer]:
+                - /url: https://affiliate-program.amazon.com/
+            - listitem [ref=f35e2125]:
+              - link "Advertise Your Products" [ref=f35e2126] [cursor=pointer]:
+                - /url: https://advertising.amazon.com/?ref=ext_amzn_ftr
+            - listitem [ref=f35e2127]:
+              - link "Self-Publish with Us" [ref=f35e2128] [cursor=pointer]:
+                - /url: /gp/seller-account/mm-summary-page.html?ld=AZFooterSelfPublish&topic=200260520&ref_=footer_publishing
+            - listitem [ref=f35e2129]:
+              - link "Host an Amazon Hub" [ref=f35e2130] [cursor=pointer]:
+                - /url: https://go.thehub-amazon.com/amazon-hub-locker
+            - listitem [ref=f35e2131]:
+              - text: ›
+              - link "See More Make Money with Us" [ref=f35e2132] [cursor=pointer]:
+                - /url: /b/?node=18190131011&ld=AZUSSOA-seemore&ref_=footer_seemore
+        - generic [ref=f35e2134]:
+          - heading "Amazon Payment Products" [level=6] [ref=f35e2135]
+          - list [ref=f35e2136]:
+            - listitem [ref=f35e2137]:
+              - link "Amazon Business Card" [ref=f35e2138] [cursor=pointer]:
+                - /url: /dp/B07984JN3L?plattr=ACOMFO&ie=UTF-8
+            - listitem [ref=f35e2139]:
+              - link "Shop with Points" [ref=f35e2140] [cursor=pointer]:
+                - /url: /gp/browse.html?node=16218619011&ref_=footer_swp
+            - listitem [ref=f35e2141]:
+              - link "Reload Your Balance" [ref=f35e2142] [cursor=pointer]:
+                - /url: /dp/B0CHTVMXZJ?th=1?ref_=footer_reload_us
+            - listitem [ref=f35e2143]:
+              - link "Amazon Currency Converter" [ref=f35e2144] [cursor=pointer]:
+                - /url: /gp/browse.html?node=388305011&ref_=footer_tfx
+        - generic [ref=f35e2146]:
+          - heading "Let Us Help You" [level=6] [ref=f35e2147]
+          - list [ref=f35e2148]:
+            - listitem [ref=f35e2149]:
+              - link "Your Account" [ref=f35e2150] [cursor=pointer]:
+                - /url: https://www.amazon.com/gp/css/homepage.html?ref_=footer_ya
+            - listitem [ref=f35e2151]:
+              - link "Your Orders" [ref=f35e2152] [cursor=pointer]:
+                - /url: https://www.amazon.com/gp/css/order-history?ref_=footer_yo
+            - listitem [ref=f35e2153]:
+              - link "Shipping Rates & Policies" [ref=f35e2154] [cursor=pointer]:
+                - /url: /gp/help/customer/display.html?nodeId=468520&ref_=footer_shiprates
+            - listitem [ref=f35e2155]:
+              - link "Returns & Replacements" [ref=f35e2156] [cursor=pointer]:
+                - /url: /gp/css/returns/homepage.html?ref_=footer_hy_f_4
+            - listitem [ref=f35e2157]:
+              - link "Manage Your Content and Devices" [ref=f35e2158] [cursor=pointer]:
+                - /url: /gp/digital/fiona/manage?ref_=footer_myk
+            - listitem [ref=f35e2159]:
+              - link "Help" [ref=f35e2160] [cursor=pointer]:
+                - /url: /gp/help/customer/display.html?nodeId=508510&ref_=footer_gw_m_b_he
+      - generic [ref=f35e2162]:
+        - link "Amazon US Home" [ref=f35e2165] [cursor=pointer]:
+          - /url: /?ref_=footer_logo
+        - generic [ref=f35e2168]:
+          - generic [ref=f35e2169]:
+            - link "Choose a language for shopping. Current selection is English." [ref=f35e2170] [cursor=pointer]:
+              - /url: /customer-preferences/edit?ie=UTF8&preferencesReturnUrl=%2F&ref_=footer_lang
+              - generic [ref=f35e2172]: English
+            - button "Expand to Change Language or Country" [ref=f35e2173] [cursor=pointer]
+          - link "₹ INR - Indian Rupee" [ref=f35e2174] [cursor=pointer]:
+            - /url: /customer-preferences/edit?ie=UTF8&ref_=footer_cop&preferencesReturnUrl=%2Fs%3Fk%3DNASCLA%2Bcontractor%2Bexam%2Bstudy%2Bguide%26i%3Dstripbookss
+            - generic [ref=f35e2175]: ₹
+            - generic [ref=f35e2176]: INR - Indian Rupee
+          - button "Choose a country/region for shopping. The current selection is United States." [ref=f35e2177] [cursor=pointer]:
+            - generic [ref=f35e2179]: United States
+      - navigation "More on Amazon" [ref=f35e2180]:
+        - generic "More on Amazon" [ref=f35e2181]:
+          - list [ref=f35e2182]:
+            - listitem [ref=f35e2183]:
+              - link [ref=f35e2184] [cursor=pointer]:
+                - /url: https://music.amazon.com?ref=dm_aff_amz_com
+                - heading "Amazon Music" [level=5] [ref=f35e2185]
+                - generic [ref=f35e2186]: Stream millionsof songs
+            - listitem [ref=f35e2187]
+            - listitem [ref=f35e2188]:
+              - link [ref=f35e2189] [cursor=pointer]:
+                - /url: https://advertising.amazon.com/?ref=footer_advtsing_amzn_com
+                - heading "Amazon Ads" [level=5] [ref=f35e2190]
+                - generic [ref=f35e2191]: Reach customerswherever theyspend their time
+            - listitem [ref=f35e2192]
+            - listitem [ref=f35e2193]:
+              - link [ref=f35e2194] [cursor=pointer]:
+                - /url: https://www.6pm.com
+                - heading "6pm" [level=5] [ref=f35e2195]
+                - generic [ref=f35e2196]: Score dealson fashion brands
+            - listitem [ref=f35e2197]
+            - listitem [ref=f35e2198]:
+              - link [ref=f35e2199] [cursor=pointer]:
+                - /url: https://www.abebooks.com
+                - heading "AbeBooks" [level=5] [ref=f35e2200]
+                - generic [ref=f35e2201]: Books, art& collectibles
+            - listitem [ref=f35e2202]
+            - listitem [ref=f35e2203]:
+              - link [ref=f35e2204] [cursor=pointer]:
+                - /url: https://www.acx.com/
+                - heading "ACX" [level=5] [ref=f35e2205]
+                - generic [ref=f35e2206]: Audiobook PublishingMade Easy
+            - listitem [ref=f35e2207]
+            - listitem [ref=f35e2208]:
+              - link "Sell on Amazon Start a Selling Account" [ref=f35e2209] [cursor=pointer]:
+                - /url: https://sell.amazon.com/?ld=AZUSSOA-footer-aff&ref_=footer_sell
+                - heading "Sell on Amazon" [level=5] [ref=f35e2210]
+                - generic [ref=f35e2211]: Start a Selling Account
+            - listitem [ref=f35e2212]
+            - listitem [ref=f35e2213]:
+              - link [ref=f35e2214] [cursor=pointer]:
+                - /url: https://www.veeqo.com/?utm_source=amazon&utm_medium=website&utm_campaign=footer
+                - heading "Veeqo" [level=5] [ref=f35e2215]
+                - generic [ref=f35e2216]: Shipping SoftwareInventory Management
+          - list [ref=f35e2217]:
+            - listitem [ref=f35e2218]:
+              - link [ref=f35e2219] [cursor=pointer]:
+                - /url: /business?ref_=footer_retail_b2b
+                - heading "Amazon Business" [level=5] [ref=f35e2220]
+                - generic [ref=f35e2221]: Everything ForYour Business
+            - listitem [ref=f35e2222]
+            - listitem [ref=f35e2223]:
+              - link [ref=f35e2224] [cursor=pointer]:
+                - /url: /gp/browse.html?node=20338496011&ref_=footer_amazonglobal
+                - heading "AmazonGlobal" [level=5] [ref=f35e2225]
+                - generic [ref=f35e2226]: Ship OrdersInternationally
+            - listitem [ref=f35e2227]
+            - listitem [ref=f35e2228]:
+              - link [ref=f35e2229] [cursor=pointer]:
+                - /url: https://aws.amazon.com/what-is-cloud-computing/?sc_channel=EL&sc_campaign=amazonfooter
+                - heading "Amazon Web Services" [level=5] [ref=f35e2230]
+                - generic [ref=f35e2231]: Scalable CloudComputing Services
+            - listitem [ref=f35e2232]
+            - listitem [ref=f35e2233]:
+              - link [ref=f35e2234] [cursor=pointer]:
+                - /url: https://www.audible.com
+                - heading "Audible" [level=5] [ref=f35e2235]
+                - generic [ref=f35e2236]: Listen to Books & OriginalAudio Performances
+            - listitem [ref=f35e2237]
+            - listitem [ref=f35e2238]:
+              - link [ref=f35e2239] [cursor=pointer]:
+                - /url: https://www.boxofficemojo.com/?ref_=amzn_nav_ftr
+                - heading "Box Office Mojo" [level=5] [ref=f35e2240]
+                - generic [ref=f35e2241]: Find MovieBox Office Data
+            - listitem [ref=f35e2242]
+            - listitem [ref=f35e2243]:
+              - link [ref=f35e2244] [cursor=pointer]:
+                - /url: https://www.goodreads.com
+                - heading "Goodreads" [level=5] [ref=f35e2245]
+                - generic [ref=f35e2246]: Book reviews& recommendations
+            - listitem [ref=f35e2247]
+            - listitem [ref=f35e2248]:
+              - link [ref=f35e2249] [cursor=pointer]:
+                - /url: https://www.imdb.com
+                - heading "IMDb" [level=5] [ref=f35e2250]
+                - generic [ref=f35e2251]: Movies, TV& Celebrities
+          - list [ref=f35e2252]:
+            - listitem [ref=f35e2253]:
+              - link [ref=f35e2254] [cursor=pointer]:
+                - /url: https://pro.imdb.com?ref_=amzn_nav_ftr
+                - heading "IMDbPro" [level=5] [ref=f35e2255]
+                - generic [ref=f35e2256]: Get Info EntertainmentProfessionals Need
+            - listitem [ref=f35e2257]
+            - listitem [ref=f35e2258]:
+              - link [ref=f35e2259] [cursor=pointer]:
+                - /url: https://kdp.amazon.com
+                - heading "Kindle Direct Publishing" [level=5] [ref=f35e2260]
+                - generic [ref=f35e2261]: Indie Digital & Print PublishingMade Easy
+            - listitem [ref=f35e2262]
+            - listitem [ref=f35e2263]:
+              - link [ref=f35e2264] [cursor=pointer]:
+                - /url: https://videodirect.amazon.com/home/landing
+                - heading "Prime Video Direct" [level=5] [ref=f35e2265]
+                - generic [ref=f35e2266]: Video DistributionMade Easy
+            - listitem [ref=f35e2267]
+            - listitem [ref=f35e2268]:
+              - link [ref=f35e2269] [cursor=pointer]:
+                - /url: https://www.shopbop.com
+                - heading "Shopbop" [level=5] [ref=f35e2270]
+                - generic [ref=f35e2271]: DesignerFashion Brands
+            - listitem [ref=f35e2272]
+            - listitem [ref=f35e2273]:
+              - link [ref=f35e2274] [cursor=pointer]:
+                - /url: https://www.woot.com/
+                - heading "Woot!" [level=5] [ref=f35e2275]
+                - generic [ref=f35e2276]: Deals and Shenanigans
+            - listitem [ref=f35e2277]
+            - listitem [ref=f35e2278]:
+              - link [ref=f35e2279] [cursor=pointer]:
+                - /url: https://www.zappos.com
+                - heading "Zappos" [level=5] [ref=f35e2280]
+                - generic [ref=f35e2281]: Shoes &Clothing
+            - listitem [ref=f35e2282]
+            - listitem [ref=f35e2283]:
+              - link [ref=f35e2284] [cursor=pointer]:
+                - /url: https://ring.com
+                - heading "Ring" [level=5] [ref=f35e2285]
+                - generic [ref=f35e2286]: Smart HomeSecurity Systems
+          - list [ref=f35e2287]:
+            - listitem [ref=f35e2288]
+            - listitem [ref=f35e2289]
+            - listitem [ref=f35e2290]:
+              - link [ref=f35e2291] [cursor=pointer]:
+                - /url: https://eero.com/
+                - heading "eero WiFi" [level=5] [ref=f35e2292]
+                - generic [ref=f35e2293]: Stream 4K Videoin Every Room
+            - listitem [ref=f35e2294]
+            - listitem [ref=f35e2295]:
+              - link [ref=f35e2296] [cursor=pointer]:
+                - /url: https://blinkforhome.com/?ref=nav_footer
+                - heading "Blink" [level=5] [ref=f35e2297]
+                - generic [ref=f35e2298]: Smart Securityfor Every Home
+            - listitem [ref=f35e2299]
+            - listitem [ref=f35e2300]:
+              - link [ref=f35e2301] [cursor=pointer]:
+                - /url: https://shop.ring.com/pages/neighbors-app
+                - heading "Neighbors App" [level=5] [ref=f35e2302]
+                - generic [ref=f35e2303]: Real-Time Crime& Safety Alerts
+            - listitem [ref=f35e2304]
+            - listitem [ref=f35e2305]:
+              - link "PillPack Pharmacy Simplified" [ref=f35e2306] [cursor=pointer]:
+                - /url: https://www.pillpack.com
+                - heading "PillPack" [level=5] [ref=f35e2307]
+                - generic [ref=f35e2308]: Pharmacy Simplified
+            - listitem [ref=f35e2309]
+            - listitem [ref=f35e2310]
+            - listitem [ref=f35e2311]
+            - listitem [ref=f35e2312]
+      - generic [ref=f35e2313]:
+        - list [ref=f35e2314]:
+          - listitem [ref=f35e2315]:
+            - link "Conditions of Use" [ref=f35e2316] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?nodeId=508088&ref_=footer_cou
+          - listitem [ref=f35e2317]:
+            - link "Privacy Notice" [ref=f35e2318] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ&ref_=footer_privacy
+          - listitem [ref=f35e2319]:
+            - link "Consumer Health Data Privacy Disclosure" [ref=f35e2320] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?ie=UTF8&nodeId=TnACMrGVghHocjL8KB&ref_=footer_consumer_health_data_privacy
+          - listitem [ref=f35e2321]:
+            - link "Your Ads Privacy Choices" [ref=f35e2322] [cursor=pointer]:
+              - /url: /privacyprefs?ref_=footer_iba
+          - listitem [ref=f35e2323]
+        - generic [ref=f35e2325]: © 1996-2026, Amazon.com, Inc. or its affiliates
+    - iframe [ref=f35e2328]:
+      - iframe [ref=f38e2]:
+        
+  - generic: "Test: amzn-nv-flyout-healthy-choice"
+  - generic: "Test: nav-rufus-disc-txt"
+  - generic: "Test: a-truncate-cut"
+  - generic: "Test: sp-cc-wrapper"
+  - generic: "Test: .mo-wp"
+  - generic: "Test: .a-image-container"
+  - generic: "Test: sp-cc"
+  - generic: "Test: .amzn-box-inner"
+  - generic: "Test: .js-order-card"
+  - generic: "Test: pldn-deep-link"
+  - generic: "Test: add-to-cart-btn"
+  - generic: "Test: amzn-nav-app-banner-container"
+  - generic: "Test: .sparkle-container"

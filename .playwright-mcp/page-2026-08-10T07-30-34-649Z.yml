@@ -1,0 +1,1690 @@
+- generic [ref=e2]:
+  - navigation "Shortcuts menu" [ref=e3]:
+    - heading "Skip to" [level=2] [ref=e4]
+    - list "Skip to" [ref=e5]:
+      - listitem [ref=e6]:
+        - link "main content" [ref=e7] [cursor=pointer]:
+          - /url: "#skippedLink"
+          - text: Main content
+      - listitem [ref=e8]:
+        - link "Results" [ref=e9] [cursor=pointer]:
+          - /url: .s-asin a:has(h2)
+      - listitem [ref=e10]:
+        - link "Filters" [ref=e11] [cursor=pointer]:
+          - /url: "#s-refinements > div.a-section > div:first-child"
+    - separator [ref=e12]
+    - heading "Keyboard shortcuts" [level=2] [ref=e13]
+    - list "Keyboard shortcuts" [ref=e14]:
+      - listitem [ref=e15]:
+        - link "Search, alt, forward slash" [ref=e16] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - generic [ref=e17]:
+            - generic [ref=e18]: Search
+            - generic [ref=e19]:
+              - generic [ref=e20]: alt
+              - generic [ref=e21]: +
+              - generic [ref=e22]: /
+      - listitem [ref=e23]:
+        - link "Cart, shift, alt, c" [ref=e24] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - generic [ref=e25]:
+            - generic [ref=e26]: Cart
+            - generic [ref=e27]:
+              - generic [ref=e28]: shift
+              - generic [ref=e29]: +
+              - generic [ref=e30]: alt
+              - generic [ref=e31]: +
+              - generic [ref=e32]: C
+      - listitem [ref=e33]:
+        - link "Home, shift, alt, h" [ref=e34] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - generic [ref=e35]:
+            - generic [ref=e36]: Home
+            - generic [ref=e37]:
+              - generic [ref=e38]: shift
+              - generic [ref=e39]: +
+              - generic [ref=e40]: alt
+              - generic [ref=e41]: +
+              - generic [ref=e42]: H
+      - listitem [ref=e43]:
+        - link "Your orders, shift, alt, o" [ref=e44] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - generic [ref=e45]:
+            - generic [ref=e46]: Orders
+            - generic [ref=e47]:
+              - generic [ref=e48]: shift
+              - generic [ref=e49]: +
+              - generic [ref=e50]: alt
+              - generic [ref=e51]: +
+              - generic [ref=e52]: O
+      - listitem [ref=e53]:
+        - button "Show/hide shortcuts, shift, alt, z" [ref=e54] [cursor=pointer]:
+          - generic [ref=e55]:
+            - generic [ref=e56]: Show/Hide shortcuts
+            - generic [ref=e57]:
+              - generic [ref=e58]: shift
+              - generic [ref=e59]: +
+              - generic [ref=e60]: alt
+              - generic [ref=e61]: +
+              - generic [ref=e62]: Z
+    - generic [ref=e63]: To move between items, use your keyboard's up or down arrows.
+  - banner [ref=e69]:
+    - navigation "Primary" [ref=e70]:
+      - generic [ref=e71]:
+        - generic [ref=e72]:
+          - link "Amazon" [ref=e74] [cursor=pointer]:
+            - /url: /ref=nav_logo
+          - button "Deliver to India" [ref=e77] [cursor=pointer]:
+            - generic [ref=e79]:
+              - generic [ref=e80]: Deliver to
+              - generic [ref=e81]: India
+        - search [ref=e84]:
+          - generic [ref=e87]:
+            - generic [ref=e88]: Books
+            - combobox "Select the department you want to search in" [ref=e91] [cursor=pointer]:
+              - option "All Departments"
+              - option "Arts & Crafts"
+              - option "Automotive"
+              - option "Baby"
+              - option "Beauty & Personal Care"
+              - option "Books" [selected]
+              - option "Boys' Fashion"
+              - option "Computers"
+              - option "Deals"
+              - option "Digital Music"
+              - option "Electronics"
+              - option "Girls' Fashion"
+              - option "Health & Household"
+              - option "Home & Kitchen"
+              - option "Industrial & Scientific"
+              - option "Kindle Store"
+              - option "Luggage"
+              - option "Men's Fashion"
+              - option "Movies & TV"
+              - option "Music, CDs & Vinyl"
+              - option "Pet Supplies"
+              - option "Prime Video"
+              - option "Software"
+              - option "Sports & Outdoors"
+              - option "Tools & Home Improvement"
+              - option "Toys & Games"
+              - option "Video Games"
+              - option "Women's Fashion"
+          - searchbox "Search Amazon" [ref=e94]: NICET fire alarm level 1
+          - generic "Go" [ref=e97] [cursor=pointer]:
+            - button "Go" [ref=e98]
+        - generic [ref=e100]:
+          - generic [ref=e101]:
+            - link "Choose a language for shopping in Amazon United States. The current selection is English (EN)." [ref=e102] [cursor=pointer]:
+              - /url: /customer-preferences/edit?ie=UTF8&preferencesReturnUrl=%2F&ref_=topnav_lang_ais
+              - generic [ref=e105]:
+                - img "United States" [ref=e106]
+                - generic [ref=e107]: EN
+            - button "Expand to Change Language or Country" [ref=e108] [cursor=pointer]
+          - generic [ref=e109]:
+            - link "Hello, sign in Account & Lists" [ref=e110] [cursor=pointer]:
+              - /url: https://www.amazon.com/ap/signin?openid.return_to=https%3A%2F%2Fwww.amazon.com%2Fs%3Fk%3DNICET%2Bfire%2Balarm%2Blevel%2B1%26i%3Dstripbooks%26ref_%3Dnav_ya_signin&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=usflex&openid.mode=checkid_setup&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0
+              - generic [ref=e111]: Hello, sign in
+              - generic [ref=e113]: Account & Lists
+            - button "Expand Account and Lists" [ref=e114] [cursor=pointer]
+          - link "Returns & Orders" [ref=e115] [cursor=pointer]:
+            - /url: /gp/css/order-history?ref_=nav_orders_first
+            - generic [ref=e116]: Returns
+            - generic [ref=e117]: "& Orders"
+          - link "0 items in cart" [ref=e118] [cursor=pointer]:
+            - /url: /gp/cart/view.html?ref_=nav_cart
+            - generic [ref=e119]: "0"
+      - alertdialog "International Shopping Transition Alert" [ref=e122]:
+        - generic [ref=e123]:
+          - generic [ref=e127]:
+            - text: We're showing you items that ship to
+            - strong [ref=e128]: India
+            - text: . To see items that ship to a different country, change your delivery address.
+          - generic [ref=e129]:
+            - generic [ref=e131] [cursor=pointer]:
+              - button "Submit" [ref=e132]
+              - generic [ref=e133]: Dismiss
+            - generic [ref=e135] [cursor=pointer]:
+              - button "Submit" [ref=e136]
+              - generic [ref=e137]: Change Address
+      - generic [ref=e141]:
+        - link "Sign in" [ref=e142] [cursor=pointer]:
+          - /url: https://www.amazon.com/ap/signin?openid.return_to=https%3A%2F%2Fwww.amazon.com%2Fs%3Fk%3DNICET%2Bfire%2Balarm%2Blevel%2B1%26i%3Dstripbooks%26ref_%3Dnav_custrec_signin&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=usflex&openid.mode=checkid_setup&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0
+        - generic [ref=e144]:
+          - text: New customer?
+          - link "New to Amazon? Start here to create an account" [ref=e145] [cursor=pointer]:
+            - /url: https://www.amazon.com/ap/register?openid.return_to=https%3A%2F%2Fwww.amazon.com%2Fs%2F%3F_encoding%3DUTF8%26i%3Dstripbooks%26k%3DNICET%2520fire%2520alarm%2520level%25201%26ref_%3Dnav_custrec_newcust&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=usflex&openid.mode=checkid_setup&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0
+            - text: Start here.
+      - generic [ref=e150]:
+        - button "Open All Categories Menu" [ref=e152] [cursor=pointer]:
+          - generic [ref=e154]: All
+        - list [ref=e158]:
+          - listitem [ref=e159]:
+            - link "Today's Deals" [ref=e161] [cursor=pointer]:
+              - /url: /gp/goldbox?ref_=nav_cs_gb
+          - listitem [ref=e162]:
+            - link "Prime Video" [ref=e164] [cursor=pointer]:
+              - /url: /Amazon-Video/b/?ie=UTF8&node=2858778011&ref_=nav_cs_prime_video
+          - listitem [ref=e165]:
+            - link "Gift Cards" [ref=e167] [cursor=pointer]:
+              - /url: /gift-cards/b/?ie=UTF8&node=2238192011&ref_=nav_cs_gc
+          - listitem [ref=e168]:
+            - link "Sell" [ref=e170] [cursor=pointer]:
+              - /url: /b/?_encoding=UTF8&ld=AZUSSOA-sell&node=12766669011&ref_=nav_cs_sell
+          - listitem [ref=e171]:
+            - link "Customer Service" [ref=e173] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?nodeId=508510&ref_=nav_cs_customerservice
+          - listitem [ref=e174]:
+            - link "Registry" [ref=e176] [cursor=pointer]:
+              - /url: /gp/browse.html?node=16115931011&ref_=nav_cs_registry
+          - link "Click to call our Disability Customer Support line, or reach us directly at 1-888-283-1678" [ref=e177] [cursor=pointer]:
+            - /url: /gp/help/customer/accessibility
+            - text: Disability Customer Support
+      - navigation [ref=e183]:
+        - generic [ref=e184]:
+          - link "Books" [ref=e185] [cursor=pointer]:
+            - /url: /amz-books/store?ref=books_dsk_sn_books-logo-1b731
+            - img "Books" [ref=e186]
+          - link "Shop Books" [ref=e189] [cursor=pointer]:
+            - /url: /amz-books/store?ref=books_dsk_sn_USF_sb
+          - button "Categories" [ref=e191] [cursor=pointer]
+          - button "New & Trending" [ref=e194] [cursor=pointer]
+          - button "Deals" [ref=e197] [cursor=pointer]
+          - button "More" [ref=e200] [cursor=pointer]
+          - button "Your Books" [ref=e204] [cursor=pointer]
+      - dialog [ref=e206]
+  - generic [ref=e208]:
+    - heading [level=1] [ref=e211]:
+      - generic [ref=e212]:
+        - heading "1-16 of 62 results for \"NICET fire alarm level 1\"" [level=2] [ref=e215]
+        - generic [ref=e220]:
+          - generic [ref=e221]: "Sort by:"
+          - combobox "Sort by:" [ref=e222]:
+            - option "Featured" [selected]
+            - 'option "Price: Low to High"'
+            - 'option "Price: High to Low"'
+            - option "Avg. Customer Review"
+            - option "Publication Date"
+            - option "Most reviews"
+            - option "Best Sellers"
+          - generic [ref=e223] [cursor=pointer]: Sort by:Featured
+    - generic [ref=e227]:
+      - generic [ref=e229]:
+        - generic [ref=e231]:
+          - generic [ref=e233]:
+            - generic [ref=e236]:
+              - heading "Results" [level=2] [ref=e237]
+              - generic [ref=e238]: Check each product page for other buying options.
+            - generic:
+              - list:
+                - listitem [ref=e239]:
+                  - generic [ref=e245]:
+                    - link [ref=e251] [cursor=pointer]:
+                      - /url: /NICET-Alarm-Systems-Level-Study/dp/172028881X/ref=sr_1_1?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-1
+                    - generic [ref=e256]:
+                      - generic [ref=e257]:
+                        - link [ref=e258] [cursor=pointer]:
+                          - /url: /NICET-Alarm-Systems-Level-Study/dp/172028881X/ref=sr_1_1?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-1
+                          - heading "NICET Fire Alarm Systems Level 1 Study Guide" [level=2] [ref=e259]
+                        - generic [ref=e261]:
+                          - text: by
+                          - link "Henry Nazar" [ref=e262] [cursor=pointer]:
+                            - /url: /Henry-Nazar/e/B0D73TD4HG?ref=sr_ntt_srch_lnk_1&qid=1786347031&sr=1-1
+                          - text: "| Sep 14, 2018"
+                      - generic [ref=e264]:
+                        - text: "4.4"
+                        - button "4.4 out of 5 stars, rating details" [ref=e266] [cursor=pointer]:
+                          - generic [ref=e267]: 4.4 out of 5 stars
+                        - link "272 ratings" [ref=e272] [cursor=pointer]:
+                          - /url: /NICET-Alarm-Systems-Level-Study/dp/172028881X/ref=sr_1_1?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-1#customerReviews
+                          - text: (272)
+                      - generic [ref=e275]:
+                        - generic [ref=e276]:
+                          - link "Paperback" [ref=e278] [cursor=pointer]:
+                            - /url: /NICET-Alarm-Systems-Level-Study/dp/172028881X/ref=sr_1_1?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-1
+                          - generic [ref=e280]:
+                            - generic [ref=e281]: Price, product page
+                            - link "INR 4,757.95" [ref=e282] [cursor=pointer]:
+                              - /url: /NICET-Alarm-Systems-Level-Study/dp/172028881X/ref=sr_1_1?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-1
+                              - generic [ref=e283]:
+                                - generic [ref=e284]: INR 4,757.95
+                                - generic [ref=e285]:
+                                  - text: INR
+                                  - generic [ref=e286]:
+                                    - text: 4,757
+                                    - generic [ref=e287]: .
+                                  - text: "95"
+                        - generic [ref=e288]:
+                          - generic [ref=e289]: INR 1,053.62 delivery Aug 17 - 21
+                          - generic [ref=e295]: Ships to India
+                        - generic [ref=e309] [cursor=pointer]:
+                          - button "Add to cart" [ref=e310]
+                          - generic [ref=e311]: Add to cart
+                        - generic [ref=e313]:
+                          - text: More Buying ChoicesINR 3,711.94
+                          - link "(9+ used & new offers)" [ref=e315] [cursor=pointer]:
+                            - /url: /gp/offer-listing/172028881X/ref=sr_1_1_olp?s=books&keywords=NICET+fire+alarm+level+1&dib_tag=se&dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&qid=1786347031&sr=1-1
+                - listitem [ref=e318]:
+                  - generic [ref=e324]:
+                    - link [ref=e330] [cursor=pointer]:
+                      - /url: /NICET-Alarm-Systems-Level-2026-2027/dp/B0GKNGYJDK/ref=sr_1_2?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-2
+                    - generic [ref=e335]:
+                      - generic [ref=e336]:
+                        - link [ref=e337] [cursor=pointer]:
+                          - /url: /NICET-Alarm-Systems-Level-2026-2027/dp/B0GKNGYJDK/ref=sr_1_2?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-2
+                          - 'heading "NICET Fire Alarm Systems Level 1 Study Guide 2026-2027: Complete Review with 2,550 Practice Questions, 30 Full-Length Exams, and Clear Explanations to ACE Your Exam" [level=2] [ref=e338]'
+                        - generic [ref=e340]:
+                          - text: by
+                          - link "Requisite Study" [ref=e341] [cursor=pointer]:
+                            - /url: /Requisite-Study/e/B0GKHQZ6HL?ref=sr_ntt_srch_lnk_2&qid=1786347031&sr=1-2
+                          - text: "| Jan 29, 2026"
+                      - generic [ref=e344]:
+                        - generic [ref=e345]:
+                          - link "Paperback" [ref=e347] [cursor=pointer]:
+                            - /url: /NICET-Alarm-Systems-Level-2026-2027/dp/B0GKNGYJDK/ref=sr_1_2?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-2
+                          - generic [ref=e349]:
+                            - generic [ref=e350]: Price, product page
+                            - link "INR 4,091.70" [ref=e351] [cursor=pointer]:
+                              - /url: /NICET-Alarm-Systems-Level-2026-2027/dp/B0GKNGYJDK/ref=sr_1_2?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-2
+                              - generic [ref=e352]:
+                                - generic [ref=e353]: INR 4,091.70
+                                - generic [ref=e354]:
+                                  - text: INR
+                                  - generic [ref=e355]:
+                                    - text: 4,091
+                                    - generic [ref=e356]: .
+                                  - text: "70"
+                        - generic [ref=e357]:
+                          - generic [ref=e358]: INR 1,206.86 delivery Aug 17 - 21
+                          - generic [ref=e364]: Ships to India
+                        - generic [ref=e378] [cursor=pointer]:
+                          - button "Add to cart" [ref=e379]
+                          - generic [ref=e380]: Add to cart
+                - listitem [ref=e383]:
+                  - generic [ref=e389]:
+                    - link [ref=e395] [cursor=pointer]:
+                      - /url: /NICET-Alarm-Systems-Levels-Study/dp/1719957533/ref=sr_1_3?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-3
+                    - generic [ref=e400]:
+                      - generic [ref=e401]:
+                        - link [ref=e402] [cursor=pointer]:
+                          - /url: /NICET-Alarm-Systems-Levels-Study/dp/1719957533/ref=sr_1_3?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-3
+                          - heading "NICET Fire Alarm Systems Levels 1 & 2 Study Guide" [level=2] [ref=e403]
+                        - generic [ref=e405]:
+                          - text: by
+                          - link "Henry Nazar" [ref=e406] [cursor=pointer]:
+                            - /url: /Henry-Nazar/e/B0D73TD4HG?ref=sr_ntt_srch_lnk_3&qid=1786347031&sr=1-3
+                          - text: "| Aug 29, 2018"
+                      - generic [ref=e408]:
+                        - text: "4.6"
+                        - button "4.6 out of 5 stars, rating details" [ref=e410] [cursor=pointer]:
+                          - generic [ref=e411]: 4.6 out of 5 stars
+                        - link "96 ratings" [ref=e416] [cursor=pointer]:
+                          - /url: /NICET-Alarm-Systems-Levels-Study/dp/1719957533/ref=sr_1_3?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-3#customerReviews
+                          - text: (96)
+                      - generic [ref=e419]:
+                        - generic [ref=e420]:
+                          - link "Paperback" [ref=e422] [cursor=pointer]:
+                            - /url: /NICET-Alarm-Systems-Levels-Study/dp/1719957533/ref=sr_1_3?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-3
+                          - generic [ref=e424]:
+                            - generic [ref=e425]: Price, product page
+                            - link "INR 8,706.88" [ref=e426] [cursor=pointer]:
+                              - /url: /NICET-Alarm-Systems-Levels-Study/dp/1719957533/ref=sr_1_3?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-3
+                              - generic [ref=e427]:
+                                - generic [ref=e428]: INR 8,706.88
+                                - generic [ref=e429]:
+                                  - text: INR
+                                  - generic [ref=e430]:
+                                    - text: 8,706
+                                    - generic [ref=e431]: .
+                                  - text: "88"
+                        - generic [ref=e432]:
+                          - generic [ref=e433]: INR 1,259.20 delivery Aug 17 - 21
+                          - generic [ref=e439]: Ships to India
+                        - generic [ref=e453] [cursor=pointer]:
+                          - button "Add to cart" [ref=e454]
+                          - generic [ref=e455]: Add to cart
+                        - generic [ref=e457]:
+                          - text: More Buying ChoicesINR 7,046.03
+                          - link "(3+ used & new offers)" [ref=e459] [cursor=pointer]:
+                            - /url: /gp/offer-listing/1719957533/ref=sr_1_3_olp?s=books&keywords=NICET+fire+alarm+level+1&dib_tag=se&dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&qid=1786347031&sr=1-3
+                - listitem [ref=e462]:
+                  - generic [ref=e468]:
+                    - link [ref=e474] [cursor=pointer]:
+                      - /url: /NICET-Alarm-Systems-Level-2026-2027/dp/B0G7ZRGP6Z/ref=sr_1_4?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-4
+                    - generic [ref=e479]:
+                      - generic [ref=e480]:
+                        - link [ref=e481] [cursor=pointer]:
+                          - /url: /NICET-Alarm-Systems-Level-2026-2027/dp/B0G7ZRGP6Z/ref=sr_1_4?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-4
+                          - 'heading "NICET Fire Alarm Systems Level 1 Study Guide 2026-2027: Everything You Need to Get Certified: 4 Full-Length Practice Exams, Real-World Scenario Drills, and Field-Ready Workflow Tips" [level=2] [ref=e482]'
+                        - generic [ref=e484]:
+                          - text: by
+                          - link "Billie K. Marrero" [ref=e485] [cursor=pointer]:
+                            - /url: /Billie-K-Marrero/e/B0FLKMGLM7?ref=sr_ntt_srch_lnk_4&qid=1786347031&sr=1-4
+                          - text: "| Dec 16, 2025"
+                      - generic [ref=e487]:
+                        - text: "4.4"
+                        - button "4.4 out of 5 stars, rating details" [ref=e489] [cursor=pointer]:
+                          - generic [ref=e490]: 4.4 out of 5 stars
+                        - link "4 ratings" [ref=e495] [cursor=pointer]:
+                          - /url: /NICET-Alarm-Systems-Level-2026-2027/dp/B0G7ZRGP6Z/ref=sr_1_4?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-4#customerReviews
+                          - text: (4)
+                      - generic [ref=e498]:
+                        - generic [ref=e499]:
+                          - link "Paperback" [ref=e501] [cursor=pointer]:
+                            - /url: /NICET-Alarm-Systems-Level-2026-2027/dp/B0G7ZRGP6Z/ref=sr_1_4?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-4
+                          - generic [ref=e503]:
+                            - generic [ref=e504]: Price, product page
+                            - link "INR 2,759.21" [ref=e505] [cursor=pointer]:
+                              - /url: /NICET-Alarm-Systems-Level-2026-2027/dp/B0G7ZRGP6Z/ref=sr_1_4?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-4
+                              - generic [ref=e506]:
+                                - generic [ref=e507]: INR 2,759.21
+                                - generic [ref=e508]:
+                                  - text: INR
+                                  - generic [ref=e509]:
+                                    - text: 2,759
+                                    - generic [ref=e510]: .
+                                  - text: "21"
+                        - generic [ref=e511]:
+                          - generic [ref=e512]: INR 1,206.86 delivery Aug 17 - 21
+                          - generic [ref=e518]: Ships to India
+                        - generic [ref=e532] [cursor=pointer]:
+                          - button "Add to cart" [ref=e533]
+                          - generic [ref=e534]: Add to cart
+                - listitem [ref=e537]:
+                  - generic [ref=e543]:
+                    - link [ref=e549] [cursor=pointer]:
+                      - /url: /NICET-Exam-Prep-Study-Guide/dp/B0G52N4MNV/ref=sr_1_5?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-5
+                    - generic [ref=e554]:
+                      - generic [ref=e555]:
+                        - link [ref=e556] [cursor=pointer]:
+                          - /url: /NICET-Exam-Prep-Study-Guide/dp/B0G52N4MNV/ref=sr_1_5?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-5
+                          - 'heading "NICET Exam Prep & Study Guide: All-in-One NICET Exam Prep with 13 Full-Length Tests, Fire Alarm & Water-Based System Reviews, and 2,000+ Practice Questions for Levels I–III" [level=2] [ref=e557]'
+                        - generic [ref=e559]:
+                          - text: by
+                          - link "Franklin W. Rowen" [ref=e560] [cursor=pointer]:
+                            - /url: /Franklin-W-Rowen/e/B0FQC9X9TC?ref=sr_ntt_srch_lnk_5&qid=1786347031&sr=1-5
+                          - text: "| Dec 4, 2025"
+                      - generic [ref=e562]:
+                        - text: "3.9"
+                        - button "3.9 out of 5 stars, rating details" [ref=e564] [cursor=pointer]:
+                          - generic [ref=e565]: 3.9 out of 5 stars
+                        - link "10 ratings" [ref=e570] [cursor=pointer]:
+                          - /url: /NICET-Exam-Prep-Study-Guide/dp/B0G52N4MNV/ref=sr_1_5?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-5#customerReviews
+                          - text: (10)
+                      - generic [ref=e573]:
+                        - generic [ref=e574]:
+                          - link "Paperback" [ref=e576] [cursor=pointer]:
+                            - /url: /NICET-Exam-Prep-Study-Guide/dp/B0G52N4MNV/ref=sr_1_5?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-5
+                          - generic [ref=e578]:
+                            - generic [ref=e579]: Price, product page
+                            - link "INR 3,520.63" [ref=e580] [cursor=pointer]:
+                              - /url: /NICET-Exam-Prep-Study-Guide/dp/B0G52N4MNV/ref=sr_1_5?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-5
+                              - generic [ref=e581]:
+                                - generic [ref=e582]: INR 3,520.63
+                                - generic [ref=e583]:
+                                  - text: INR
+                                  - generic [ref=e584]:
+                                    - text: 3,520
+                                    - generic [ref=e585]: .
+                                  - text: "63"
+                        - generic [ref=e586]:
+                          - generic [ref=e587]: INR 1,583.76 delivery Aug 17 - 21
+                          - generic [ref=e593]: Ships to India
+                        - generic [ref=e607] [cursor=pointer]:
+                          - button "Add to cart" [ref=e608]
+                          - generic [ref=e609]: Add to cart
+                        - generic [ref=e611]:
+                          - generic [ref=e612]:
+                            - separator [ref=e613]
+                            - link "Kindle" [ref=e615] [cursor=pointer]:
+                              - /url: /NICET-Exam-Prep-Study-Guide-ebook/dp/B0G52KKFYG/ref=sr_1_5?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-5
+                            - generic [ref=e617]:
+                              - generic [ref=e618]: Price, product page
+                              - link "INR 0.00" [ref=e619] [cursor=pointer]:
+                                - /url: /NICET-Exam-Prep-Study-Guide-ebook/dp/B0G52KKFYG/ref=sr_1_5?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-5
+                                - generic [ref=e620]:
+                                  - generic [ref=e621]: INR 0.00
+                                  - generic [ref=e622]:
+                                    - text: INR
+                                    - generic [ref=e623]:
+                                      - text: "0"
+                                      - generic [ref=e624]: .
+                                    - text: "00"
+                              - img "Kindle Unlimited" [ref=e626]
+                            - generic [ref=e627]:
+                              - text: Free with Kindle Unlimited membership
+                              - link "Join Now" [ref=e628] [cursor=pointer]:
+                                - /url: /kindle-dbs/ku2?passThroughAsin=B0G52KKFYG&ref_=mbs_ku_lp
+                            - generic [ref=e633]: Available instantly
+                            - generic [ref=e634]: Or INR 950.83 to buy
+                          - generic [ref=e635]:
+                            - separator [ref=e636]
+                            - link "Hardcover" [ref=e638] [cursor=pointer]:
+                              - /url: /NICET-Exam-Prep-Study-Guide/dp/B0G525CV6B/ref=sr_1_5?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-5
+                            - generic [ref=e640]:
+                              - generic [ref=e641]: Price, product page
+                              - link "INR 6,280.80" [ref=e642] [cursor=pointer]:
+                                - /url: /NICET-Exam-Prep-Study-Guide/dp/B0G525CV6B/ref=sr_1_5?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-5
+                                - generic [ref=e643]:
+                                  - generic [ref=e644]: INR 6,280.80
+                                  - generic [ref=e645]:
+                                    - text: INR
+                                    - generic [ref=e646]:
+                                      - text: 6,280
+                                      - generic [ref=e647]: .
+                                    - text: "80"
+                            - generic [ref=e648]: INR 1,563.77 delivery Mon, Aug 24
+                            - generic [ref=e654]: Ships to India
+                - listitem [ref=e657]:
+                  - generic [ref=e663]:
+                    - link [ref=e669] [cursor=pointer]:
+                      - /url: /NICET-Alarm-Systems-Study-2026-2027/dp/B0H8YSX6XD/ref=sr_1_6?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-6
+                    - generic [ref=e674]:
+                      - generic [ref=e675]:
+                        - link [ref=e676] [cursor=pointer]:
+                          - /url: /NICET-Alarm-Systems-Study-2026-2027/dp/B0H8YSX6XD/ref=sr_1_6?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-6
+                          - 'heading "NICET Fire Alarm Systems Study Guide 2026-2027: Complete Levels I–IV Test Prep with 1,190+ Practice Questions, Detailed Explanations, Exam-Style ... Proven Strategies for Certification Success" [level=2] [ref=e677]'
+                        - generic [ref=e678]: by Clearframe Publishing | Jul 15, 2026
+                      - generic [ref=e681]:
+                        - text: "4.9"
+                        - button "4.9 out of 5 stars, rating details" [ref=e683] [cursor=pointer]:
+                          - generic [ref=e684]: 4.9 out of 5 stars
+                        - link "14 ratings" [ref=e689] [cursor=pointer]:
+                          - /url: /NICET-Alarm-Systems-Study-2026-2027/dp/B0H8YSX6XD/ref=sr_1_6?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-6#customerReviews
+                          - text: (14)
+                      - generic [ref=e692]:
+                        - generic [ref=e693]:
+                          - link "Paperback" [ref=e695] [cursor=pointer]:
+                            - /url: /NICET-Alarm-Systems-Study-2026-2027/dp/B0H8YSX6XD/ref=sr_1_6?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-6
+                          - generic [ref=e697]:
+                            - generic [ref=e698]: Price, product page
+                            - link "INR 3,425.46" [ref=e699] [cursor=pointer]:
+                              - /url: /NICET-Alarm-Systems-Study-2026-2027/dp/B0H8YSX6XD/ref=sr_1_6?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-6
+                              - generic [ref=e700]:
+                                - generic [ref=e701]: INR 3,425.46
+                                - generic [ref=e702]:
+                                  - text: INR
+                                  - generic [ref=e703]:
+                                    - text: 3,425
+                                    - generic [ref=e704]: .
+                                  - text: "46"
+                        - generic [ref=e705]:
+                          - generic [ref=e706]: INR 1,395.31 delivery Aug 17 - 21
+                          - generic [ref=e712]: Ships to India
+                        - generic [ref=e726] [cursor=pointer]:
+                          - button "Add to cart" [ref=e727]
+                          - generic [ref=e728]: Add to cart
+                - listitem [ref=e731]:
+                  - generic [ref=e737]:
+                    - link [ref=e743] [cursor=pointer]:
+                      - /url: /NICET-Alarm-Systems-Level-Study/dp/1719940541/ref=sr_1_7?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-7
+                    - generic [ref=e748]:
+                      - generic [ref=e749]:
+                        - link [ref=e750] [cursor=pointer]:
+                          - /url: /NICET-Alarm-Systems-Level-Study/dp/1719940541/ref=sr_1_7?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-7
+                          - heading "NICET Fire Alarm Systems Level 1 Study Guide" [level=2] [ref=e751]
+                        - generic [ref=e753]:
+                          - text: by
+                          - link "Henry Nazar" [ref=e754] [cursor=pointer]:
+                            - /url: /Henry-Nazar/e/B0D73TD4HG?ref=sr_ntt_srch_lnk_7&qid=1786347031&sr=1-7
+                          - text: "| Aug 29, 2018"
+                      - generic [ref=e756]:
+                        - text: "4.5"
+                        - button "4.5 out of 5 stars, rating details" [ref=e758] [cursor=pointer]:
+                          - generic [ref=e759]: 4.5 out of 5 stars
+                        - link "97 ratings" [ref=e764] [cursor=pointer]:
+                          - /url: /NICET-Alarm-Systems-Level-Study/dp/1719940541/ref=sr_1_7?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-7#customerReviews
+                          - text: (97)
+                      - generic [ref=e767]:
+                        - generic [ref=e768]:
+                          - link "Paperback" [ref=e770] [cursor=pointer]:
+                            - /url: /NICET-Alarm-Systems-Level-Study/dp/1719940541/ref=sr_1_7?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-7
+                          - generic [ref=e772]:
+                            - generic [ref=e773]: Price, product page
+                            - link "INR 4,658.96" [ref=e774] [cursor=pointer]:
+                              - /url: /NICET-Alarm-Systems-Level-Study/dp/1719940541/ref=sr_1_7?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-7
+                              - generic [ref=e775]:
+                                - generic [ref=e776]: INR 4,658.96
+                                - generic [ref=e777]:
+                                  - text: INR
+                                  - generic [ref=e778]:
+                                    - text: 4,658
+                                    - generic [ref=e779]: .
+                                  - text: "96"
+                        - generic [ref=e780]:
+                          - generic [ref=e781]: INR 1,070.75 delivery Aug 17 - 21
+                          - generic [ref=e787]: Ships to India
+                        - generic [ref=e801] [cursor=pointer]:
+                          - button "Add to cart" [ref=e802]
+                          - generic [ref=e803]: Add to cart
+                - listitem [ref=e806]:
+                  - generic [ref=e812]:
+                    - link [ref=e818] [cursor=pointer]:
+                      - /url: /NICET-Alarm-Systems-Study-2026-2027/dp/B0GWLX33Z9/ref=sr_1_8?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-8
+                    - generic [ref=e823]:
+                      - generic [ref=e824]:
+                        - link [ref=e825] [cursor=pointer]:
+                          - /url: /NICET-Alarm-Systems-Study-2026-2027/dp/B0GWLX33Z9/ref=sr_1_8?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-8
+                          - 'heading "NICET Fire Alarm Systems Study Guide 2026–2027: Complete Exam Resource with 3,000+ Questions, 30 Full-Length Simulations, NFPA 72 and NEC Review, and Full Answer Explanations" [level=2] [ref=e826]'
+                        - generic [ref=e828]:
+                          - text: by
+                          - link "Roland S. Owens" [ref=e829] [cursor=pointer]:
+                            - /url: /Roland-S-Owens/e/B0GS38QKRR?ref=sr_ntt_srch_lnk_8&qid=1786347031&sr=1-8
+                          - text: "| Apr 8, 2026"
+                      - generic [ref=e831]:
+                        - text: "4.3"
+                        - button "4.3 out of 5 stars, rating details" [ref=e833] [cursor=pointer]:
+                          - generic [ref=e834]: 4.3 out of 5 stars
+                        - link "6 ratings" [ref=e839] [cursor=pointer]:
+                          - /url: /NICET-Alarm-Systems-Study-2026-2027/dp/B0GWLX33Z9/ref=sr_1_8?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-8#customerReviews
+                          - text: (6)
+                      - generic [ref=e842]:
+                        - generic [ref=e843]:
+                          - link "Paperback" [ref=e845] [cursor=pointer]:
+                            - /url: /NICET-Alarm-Systems-Study-2026-2027/dp/B0GWLX33Z9/ref=sr_1_8?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-8
+                          - generic [ref=e847]:
+                            - generic [ref=e848]: Price, product page
+                            - link "INR 3,996.52" [ref=e849] [cursor=pointer]:
+                              - /url: /NICET-Alarm-Systems-Study-2026-2027/dp/B0GWLX33Z9/ref=sr_1_8?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-8
+                              - generic [ref=e850]:
+                                - generic [ref=e851]: INR 3,996.52
+                                - generic [ref=e852]:
+                                  - text: INR
+                                  - generic [ref=e853]:
+                                    - text: 3,996
+                                    - generic [ref=e854]: .
+                                  - text: "52"
+                        - generic [ref=e855]:
+                          - generic [ref=e856]: INR 1,305.84 delivery Aug 17 - 21
+                          - generic [ref=e862]: Ships to India
+                        - generic [ref=e876] [cursor=pointer]:
+                          - button "Add to cart" [ref=e877]
+                          - generic [ref=e878]: Add to cart
+                        - generic [ref=e881]:
+                          - separator [ref=e882]
+                          - link "Kindle" [ref=e884] [cursor=pointer]:
+                            - /url: /NICET-Alarm-Systems-Study-2026-2027-ebook/dp/B0CTHPMCNF/ref=sr_1_8?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-8
+                          - generic [ref=e886]:
+                            - generic [ref=e887]: Price, product page
+                            - 'link "INR 1,997.79 Print List Price: INR 3,996.52 Print List Price: INR 3,996.52" [ref=e888] [cursor=pointer]':
+                              - /url: /NICET-Alarm-Systems-Study-2026-2027-ebook/dp/B0CTHPMCNF/ref=sr_1_8?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-8
+                              - generic [ref=e889]:
+                                - generic [ref=e890]: INR 1,997.79
+                                - generic [ref=e891]:
+                                  - text: INR
+                                  - generic [ref=e892]:
+                                    - text: 1,997
+                                    - generic [ref=e893]: .
+                                  - text: "79"
+                              - generic [ref=e894]: "Print List Price: INR 3,996.52"
+                              - generic [ref=e895]:
+                                - text: "Print List Price:"
+                                - generic [ref=e896]:
+                                  - generic [ref=e897]: INR 3,996.52
+                                  - text: INR3,996.52
+                          - generic [ref=e902]: Available instantly
+                - listitem [ref=e905]:
+                  - generic [ref=e911]:
+                    - link [ref=e917] [cursor=pointer]:
+                      - /url: /NICET-Fire-Alarm-Certification-Study/dp/B0GPNSCH82/ref=sr_1_9?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-9
+                    - generic [ref=e922]:
+                      - generic [ref=e923]:
+                        - link [ref=e924] [cursor=pointer]:
+                          - /url: /NICET-Fire-Alarm-Certification-Study/dp/B0GPNSCH82/ref=sr_1_9?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-9
+                          - 'heading "NICET Fire Alarm Certification Study Guid: Level 1-4 Task Area Coverage, 1200 Practice Questions, and Exam Tips" [level=2] [ref=e925]'
+                        - generic [ref=e927]:
+                          - text: by
+                          - link "BrainBridge Prep" [ref=e928] [cursor=pointer]:
+                            - /url: /BrainBridge-Prep/e/B0GNXPJFT2?ref=sr_ntt_srch_lnk_9&qid=1786347031&sr=1-9
+                          - text: "| Feb 22, 2026"
+                      - generic [ref=e930]:
+                        - text: "5.0"
+                        - button "5.0 out of 5 stars, rating details" [ref=e932] [cursor=pointer]:
+                          - generic [ref=e933]: 5.0 out of 5 stars
+                        - link "9 ratings" [ref=e938] [cursor=pointer]:
+                          - /url: /NICET-Fire-Alarm-Certification-Study/dp/B0GPNSCH82/ref=sr_1_9?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-9#customerReviews
+                          - text: (9)
+                      - generic [ref=e941]:
+                        - generic [ref=e942]:
+                          - link "Paperback" [ref=e944] [cursor=pointer]:
+                            - /url: /NICET-Fire-Alarm-Certification-Study/dp/B0GPNSCH82/ref=sr_1_9?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-9
+                          - generic [ref=e946]:
+                            - generic [ref=e947]: Price, product page
+                            - 'link "INR 12,336.02 List: INR 16,750.38 List: INR 16,750.38" [ref=e948] [cursor=pointer]':
+                              - /url: /NICET-Fire-Alarm-Certification-Study/dp/B0GPNSCH82/ref=sr_1_9?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-9
+                              - generic [ref=e949]:
+                                - generic [ref=e950]: INR 12,336.02
+                                - generic [ref=e951]:
+                                  - text: INR
+                                  - generic [ref=e952]:
+                                    - text: 12,336
+                                    - generic [ref=e953]: .
+                                  - text: "02"
+                              - generic [ref=e954]: "List: INR 16,750.38"
+                              - generic [ref=e955]:
+                                - text: "List:"
+                                - generic [ref=e956]:
+                                  - generic [ref=e957]: INR 16,750.38
+                                  - text: INR16,750.38
+                        - generic [ref=e958]:
+                          - generic [ref=e959]: INR 1,580.91 delivery Aug 17 - 21
+                          - generic [ref=e965]: Ships to India
+                        - generic [ref=e979] [cursor=pointer]:
+                          - button "Add to cart" [ref=e980]
+                          - generic [ref=e981]: Add to cart
+                        - generic [ref=e983]:
+                          - generic [ref=e984]:
+                            - separator [ref=e985]
+                            - link "Kindle" [ref=e987] [cursor=pointer]:
+                              - /url: /NICET-Alarm-Certification-Study-Guide-ebook/dp/B0GPM4B1VB/ref=sr_1_9?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-9
+                            - generic [ref=e989]:
+                              - generic [ref=e990]: Price, product page
+                              - 'link "INR 12,336.02 Digital List Price: INR 16,750.38 Digital List Price: INR 16,750.38" [ref=e991] [cursor=pointer]':
+                                - /url: /NICET-Alarm-Certification-Study-Guide-ebook/dp/B0GPM4B1VB/ref=sr_1_9?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-9
+                                - generic [ref=e992]:
+                                  - generic [ref=e993]: INR 12,336.02
+                                  - generic [ref=e994]:
+                                    - text: INR
+                                    - generic [ref=e995]:
+                                      - text: 12,336
+                                      - generic [ref=e996]: .
+                                    - text: "02"
+                                - generic [ref=e997]: "Digital List Price: INR 16,750.38"
+                                - generic [ref=e998]:
+                                  - text: "Digital List Price:"
+                                  - generic [ref=e999]:
+                                    - generic [ref=e1000]: INR 16,750.38
+                                    - text: INR16,750.38
+                            - generic [ref=e1005]: Available instantly
+                          - generic [ref=e1006]:
+                            - separator [ref=e1007]
+                            - link "Hardcover" [ref=e1009] [cursor=pointer]:
+                              - /url: /NICET-Alarm-Certification-Study-Guide/dp/B0GPNHWTHC/ref=sr_1_9?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-9
+                            - generic [ref=e1011]:
+                              - generic [ref=e1012]: Price, product page
+                              - 'link "INR 12,682.47 List: INR 18,653.94 List: INR 18,653.94" [ref=e1013] [cursor=pointer]':
+                                - /url: /NICET-Alarm-Certification-Study-Guide/dp/B0GPNHWTHC/ref=sr_1_9?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-9
+                                - generic [ref=e1014]:
+                                  - generic [ref=e1015]: INR 12,682.47
+                                  - generic [ref=e1016]:
+                                    - text: INR
+                                    - generic [ref=e1017]:
+                                      - text: 12,682
+                                      - generic [ref=e1018]: .
+                                    - text: "47"
+                                - generic [ref=e1019]: "List: INR 18,653.94"
+                                - generic [ref=e1020]:
+                                  - text: "List:"
+                                  - generic [ref=e1021]:
+                                    - generic [ref=e1022]: INR 18,653.94
+                                    - text: INR18,653.94
+                            - generic [ref=e1023]: INR 1,559.02 delivery Mon, Aug 24
+                            - generic [ref=e1029]: Ships to India
+                - listitem [ref=e1032]:
+                  - generic [ref=e1038]:
+                    - link [ref=e1044] [cursor=pointer]:
+                      - /url: /NICET-ALARM-SYSTEMS-LEVEL-STUDY/dp/B0G8H7LS9Y/ref=sr_1_10?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-10
+                    - generic [ref=e1049]:
+                      - generic [ref=e1050]:
+                        - link [ref=e1051] [cursor=pointer]:
+                          - /url: /NICET-ALARM-SYSTEMS-LEVEL-STUDY/dp/B0G8H7LS9Y/ref=sr_1_10?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-10
+                          - 'heading "NICET FIRE ALARM SYSTEMS LEVEL 1 STUDY GUIDE 2026: Comprehensive Prep with 850 Exam-Style Questions, 400 Flashcards, Practical Scenarios, Detailed ... to Pass the Examination with Confidence" [level=2] [ref=e1052]'
+                        - generic [ref=e1053]: by STEPCEND PUBLISHING | Dec 17, 2025
+                      - generic [ref=e1057]:
+                        - generic [ref=e1058]:
+                          - link "Paperback" [ref=e1060] [cursor=pointer]:
+                            - /url: /NICET-ALARM-SYSTEMS-LEVEL-STUDY/dp/B0G8H7LS9Y/ref=sr_1_10?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-10
+                          - generic [ref=e1062]:
+                            - generic [ref=e1063]: Price, product page
+                            - link "INR 2,854.39" [ref=e1064] [cursor=pointer]:
+                              - /url: /NICET-ALARM-SYSTEMS-LEVEL-STUDY/dp/B0G8H7LS9Y/ref=sr_1_10?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-10
+                              - generic [ref=e1065]:
+                                - generic [ref=e1066]: INR 2,854.39
+                                - generic [ref=e1067]:
+                                  - text: INR
+                                  - generic [ref=e1068]:
+                                    - text: 2,854
+                                    - generic [ref=e1069]: .
+                                  - text: "39"
+                        - generic [ref=e1070]:
+                          - generic [ref=e1071]: INR 1,233.51 delivery Aug 17 - 21
+                          - generic [ref=e1077]: Ships to India
+                        - generic [ref=e1091] [cursor=pointer]:
+                          - button "Add to cart" [ref=e1092]
+                          - generic [ref=e1093]: Add to cart
+                        - generic [ref=e1096]:
+                          - separator [ref=e1097]
+                          - link "Kindle" [ref=e1099] [cursor=pointer]:
+                            - /url: /NICET-ALARM-SYSTEMS-LEVEL-STUDY-ebook/dp/B0G882CJF8/ref=sr_1_10?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-10
+                          - generic [ref=e1101]:
+                            - generic [ref=e1102]: Price, product page
+                            - link "INR 0.00" [ref=e1103] [cursor=pointer]:
+                              - /url: /NICET-ALARM-SYSTEMS-LEVEL-STUDY-ebook/dp/B0G882CJF8/ref=sr_1_10?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-10
+                              - generic [ref=e1104]:
+                                - generic [ref=e1105]: INR 0.00
+                                - generic [ref=e1106]:
+                                  - text: INR
+                                  - generic [ref=e1107]:
+                                    - text: "0"
+                                    - generic [ref=e1108]: .
+                                  - text: "00"
+                            - img "Kindle Unlimited" [ref=e1110]
+                          - generic [ref=e1111]:
+                            - text: Free with Kindle Unlimited membership
+                            - link "Join Now" [ref=e1112] [cursor=pointer]:
+                              - /url: /kindle-dbs/ku2?passThroughAsin=B0G882CJF8&ref_=mbs_ku_lp
+                          - generic [ref=e1117]: Available instantly
+                          - generic [ref=e1118]: Or INR 2,379.45 to buy
+                - listitem [ref=e1121]:
+                  - generic [ref=e1127]:
+                    - link [ref=e1133] [cursor=pointer]:
+                      - /url: /NICET-Alarm-Certification-Guide-2026-2027-ebook/dp/B0H2NXK7N9/ref=sr_1_11?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-11
+                    - generic [ref=e1138]:
+                      - generic [ref=e1139]:
+                        - link [ref=e1140] [cursor=pointer]:
+                          - /url: /NICET-Alarm-Certification-Guide-2026-2027-ebook/dp/B0H2NXK7N9/ref=sr_1_11?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-11
+                          - 'heading "NICET Fire Alarm Certification Guide 2026–2027: Open-Book Exam Strategy, Code Calculation Drills, Levels I–III Full Content Review, and 1,200 Exam-Style Practice Questions" [level=2] [ref=e1141]'
+                        - generic [ref=e1143]:
+                          - text: by
+                          - link "CrestField Publishing" [ref=e1144] [cursor=pointer]:
+                            - /url: /CrestField-Publishing/e/B0H1RKRBVT?ref=sr_ntt_srch_lnk_11&qid=1786347031&sr=1-11
+                          - text: and Frank Dellano PE | May 22, 2026
+                      - generic [ref=e1146]:
+                        - text: "5.0"
+                        - button "5.0 out of 5 stars, rating details" [ref=e1148] [cursor=pointer]:
+                          - generic [ref=e1149]: 5.0 out of 5 stars
+                        - link "4 ratings" [ref=e1154] [cursor=pointer]:
+                          - /url: /NICET-Alarm-Certification-Guide-2026-2027-ebook/dp/B0H2NXK7N9/ref=sr_1_11?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-11#customerReviews
+                          - text: (4)
+                      - generic [ref=e1157]:
+                        - generic [ref=e1158]:
+                          - link "Kindle" [ref=e1160] [cursor=pointer]:
+                            - /url: /NICET-Alarm-Certification-Guide-2026-2027-ebook/dp/B0H2NXK7N9/ref=sr_1_11?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-11
+                          - generic [ref=e1162]:
+                            - generic [ref=e1163]: Price, product page
+                            - 'link "INR 939.41 Print List Price: INR 3,328.37 Print List Price: INR 3,328.37" [ref=e1164] [cursor=pointer]':
+                              - /url: /NICET-Alarm-Certification-Guide-2026-2027-ebook/dp/B0H2NXK7N9/ref=sr_1_11?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-11
+                              - generic [ref=e1165]:
+                                - generic [ref=e1166]: INR 939.41
+                                - generic [ref=e1167]:
+                                  - text: INR
+                                  - generic [ref=e1168]:
+                                    - text: "939"
+                                    - generic [ref=e1169]: .
+                                  - text: "41"
+                              - generic [ref=e1170]: "Print List Price: INR 3,328.37"
+                              - generic [ref=e1171]:
+                                - text: "Print List Price:"
+                                - generic [ref=e1172]:
+                                  - generic [ref=e1173]: INR 3,328.37
+                                  - text: INR3,328.37
+                        - generic [ref=e1174]: Available instantly
+                        - generic [ref=e1182]:
+                          - separator [ref=e1183]
+                          - link "Paperback" [ref=e1185] [cursor=pointer]:
+                            - /url: /NICET-Alarm-Certification-Guide-2026-2027/dp/B0H3383NXJ/ref=sr_1_11?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-11
+                          - generic [ref=e1187]:
+                            - generic [ref=e1188]: Price, product page
+                            - link "INR 3,328.37" [ref=e1189] [cursor=pointer]:
+                              - /url: /NICET-Alarm-Certification-Guide-2026-2027/dp/B0H3383NXJ/ref=sr_1_11?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-11
+                              - generic [ref=e1190]:
+                                - generic [ref=e1191]: INR 3,328.37
+                                - generic [ref=e1192]:
+                                  - text: INR
+                                  - generic [ref=e1193]:
+                                    - text: 3,328
+                                    - generic [ref=e1194]: .
+                                  - text: "37"
+                          - generic [ref=e1195]: INR 1,154.51 delivery Aug 17 - 21
+                          - generic [ref=e1201]: Ships to India
+                - listitem [ref=e1204]:
+                  - generic [ref=e1210]:
+                    - link [ref=e1216] [cursor=pointer]:
+                      - /url: /NICET-ALARM-SYSTEMS-STUDY-2026-2027-ebook/dp/B0H8S25RG4/ref=sr_1_12?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-12
+                    - generic [ref=e1221]:
+                      - generic [ref=e1222]:
+                        - link [ref=e1223] [cursor=pointer]:
+                          - /url: /NICET-ALARM-SYSTEMS-STUDY-2026-2027-ebook/dp/B0H8S25RG4/ref=sr_1_12?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-12
+                          - 'heading "NICET FIRE ALARM SYSTEMS STUDY GUIDE 2026–2027: Complete Exam Prep for Levels I–IV | 1,000 Practice Questions, 500 Flashcards & 16 Instructional Chapters Aligned to NFPA 72 and the NEC" [level=2] [ref=e1224]'
+                        - generic [ref=e1226]:
+                          - text: by
+                          - link "Emberwise Press" [ref=e1227] [cursor=pointer]:
+                            - /url: /Emberwise-Press/e/B0H8Z9X1H8?ref=sr_ntt_srch_lnk_12&qid=1786347031&sr=1-12
+                          - text: "| Jul 14, 2026"
+                      - generic [ref=e1230]:
+                        - generic [ref=e1231]:
+                          - link "Kindle" [ref=e1233] [cursor=pointer]:
+                            - /url: /NICET-ALARM-SYSTEMS-STUDY-2026-2027-ebook/dp/B0H8S25RG4/ref=sr_1_12?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-12
+                          - generic [ref=e1235]:
+                            - generic [ref=e1236]: Price, product page
+                            - link "INR 0.00" [ref=e1237] [cursor=pointer]:
+                              - /url: /NICET-ALARM-SYSTEMS-STUDY-2026-2027-ebook/dp/B0H8S25RG4/ref=sr_1_12?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-12
+                              - generic [ref=e1238]:
+                                - generic [ref=e1239]: INR 0.00
+                                - generic [ref=e1240]:
+                                  - text: INR
+                                  - generic [ref=e1241]:
+                                    - text: "0"
+                                    - generic [ref=e1242]: .
+                                  - text: "00"
+                            - img "Kindle Unlimited" [ref=e1244]
+                          - generic [ref=e1245]:
+                            - text: Free with Kindle Unlimited membership
+                            - link "Join Now" [ref=e1246] [cursor=pointer]:
+                              - /url: /kindle-dbs/ku2?passThroughAsin=B0H8S25RG4&ref_=mbs_ku_lp
+                        - generic [ref=e1247]: Available instantly
+                        - generic [ref=e1253]: Or INR 2,854.39 to buy
+                        - generic [ref=e1257]:
+                          - separator [ref=e1258]
+                          - link "Paperback" [ref=e1260] [cursor=pointer]:
+                            - /url: /NICET-ALARM-SYSTEMS-STUDY-2026-2027/dp/B0H8Y2JY7K/ref=sr_1_12?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-12
+                          - generic [ref=e1262]:
+                            - generic [ref=e1263]: Price, product page
+                            - link "INR 4,339.17" [ref=e1264] [cursor=pointer]:
+                              - /url: /NICET-ALARM-SYSTEMS-STUDY-2026-2027/dp/B0H8Y2JY7K/ref=sr_1_12?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-12
+                              - generic [ref=e1265]:
+                                - generic [ref=e1266]: INR 4,339.17
+                                - generic [ref=e1267]:
+                                  - text: INR
+                                  - generic [ref=e1268]:
+                                    - text: 4,339
+                                    - generic [ref=e1269]: .
+                                  - text: "17"
+                          - generic [ref=e1270]: INR 1,456.22 delivery Aug 17 - 21
+                          - generic [ref=e1276]: Ships to India
+                - listitem [ref=e1279]:
+                  - generic [ref=e1285]:
+                    - link [ref=e1291] [cursor=pointer]:
+                      - /url: /NICET-ALARM-SYSTEMS-LEVELS-2026-2027-ebook/dp/B0H9SY6XWC/ref=sr_1_13?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-13
+                    - generic [ref=e1296]:
+                      - generic [ref=e1297]:
+                        - link [ref=e1298] [cursor=pointer]:
+                          - /url: /NICET-ALARM-SYSTEMS-LEVELS-2026-2027-ebook/dp/B0H9SY6XWC/ref=sr_1_13?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-13
+                          - 'heading "NICET FIRE ALARM SYSTEMS LEVELS I & II STUDY GUIDE 2026-2027: The Fully Illustrated manual to NFPA 72 (2022) — Full-Color Diagrams, Code Navigation, Practice Exams & Real-World Scenarios" [level=2] [ref=e1299]'
+                        - generic [ref=e1301]:
+                          - text: by
+                          - link "MICHAEL S. JORDAN" [ref=e1302] [cursor=pointer]:
+                            - /url: /MICHAEL-S-JORDAN/e/B0H1Z1FJHM?ref=sr_ntt_srch_lnk_13&qid=1786347031&sr=1-13
+                          - text: "| Jul 21, 2026"
+                      - generic [ref=e1305]:
+                        - generic [ref=e1306]:
+                          - link "Kindle" [ref=e1308] [cursor=pointer]:
+                            - /url: /NICET-ALARM-SYSTEMS-LEVELS-2026-2027-ebook/dp/B0H9SY6XWC/ref=sr_1_13?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-13
+                          - generic [ref=e1310]:
+                            - generic [ref=e1311]: Price, product page
+                            - link "INR 1,189.72" [ref=e1312] [cursor=pointer]:
+                              - /url: /NICET-ALARM-SYSTEMS-LEVELS-2026-2027-ebook/dp/B0H9SY6XWC/ref=sr_1_13?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-13
+                              - generic [ref=e1313]:
+                                - generic [ref=e1314]: INR 1,189.72
+                                - generic [ref=e1315]:
+                                  - text: INR
+                                  - generic [ref=e1316]:
+                                    - text: 1,189
+                                    - generic [ref=e1317]: .
+                                  - text: "72"
+                        - generic [ref=e1318]: Available instantly
+                - listitem [ref=e1326]:
+                  - generic [ref=e1332]:
+                    - link [ref=e1338] [cursor=pointer]:
+                      - /url: /NICET-Alarm-Systems-Study-Guide-ebook/dp/B0H9QZFFCZ/ref=sr_1_14?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-14
+                    - generic [ref=e1343]:
+                      - generic [ref=e1344]:
+                        - link [ref=e1345] [cursor=pointer]:
+                          - /url: /NICET-Alarm-Systems-Study-Guide-ebook/dp/B0H9QZFFCZ/ref=sr_1_14?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-14
+                          - 'heading "NICET Fire Alarm Systems Study Guide: Practice Test: NICET Fire Alarm Systems Certification, Levels I and II (NICET Fire Alarm Systems Study Guide Series)" [level=2] [ref=e1346]'
+                        - generic [ref=e1348]:
+                          - 'link "Part of: NICET Fire Alarm Systems Study Guide Series (2 books)" [ref=e1349] [cursor=pointer]':
+                            - /url: /dp/B0FJPBXNX5?binding=kindle_edition&searchxofy=true&ref_=dbs_s_bs_series_rwt_tkin&qid=1786347031&sr=1-14
+                          - text: "| by Victor Moreno | Jul 21, 2026"
+                      - generic [ref=e1351]:
+                        - text: "3.0"
+                        - button "3.0 out of 5 stars, rating details" [ref=e1353] [cursor=pointer]:
+                          - generic [ref=e1354]: 3.0 out of 5 stars
+                        - link "2 ratings" [ref=e1359] [cursor=pointer]:
+                          - /url: /NICET-Alarm-Systems-Study-Guide-ebook/dp/B0H9QZFFCZ/ref=sr_1_14?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-14#customerReviews
+                          - text: (2)
+                      - generic [ref=e1362]:
+                        - generic [ref=e1363]:
+                          - link "Kindle" [ref=e1365] [cursor=pointer]:
+                            - /url: /NICET-Alarm-Systems-Study-Guide-ebook/dp/B0H9QZFFCZ/ref=sr_1_14?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-14
+                          - generic [ref=e1367]:
+                            - generic [ref=e1368]: Price, product page
+                            - 'link "INR 950.83 Print List Price: INR 2,855.34 Print List Price: INR 2,855.34" [ref=e1369] [cursor=pointer]':
+                              - /url: /NICET-Alarm-Systems-Study-Guide-ebook/dp/B0H9QZFFCZ/ref=sr_1_14?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-14
+                              - generic [ref=e1370]:
+                                - generic [ref=e1371]: INR 950.83
+                                - generic [ref=e1372]:
+                                  - text: INR
+                                  - generic [ref=e1373]:
+                                    - text: "950"
+                                    - generic [ref=e1374]: .
+                                  - text: "83"
+                              - generic [ref=e1375]: "Print List Price: INR 2,855.34"
+                              - generic [ref=e1376]:
+                                - text: "Print List Price:"
+                                - generic [ref=e1377]:
+                                  - generic [ref=e1378]: INR 2,855.34
+                                  - text: INR2,855.34
+                        - generic [ref=e1379]: Available instantly
+                        - generic [ref=e1387]:
+                          - separator [ref=e1388]
+                          - link "Paperback" [ref=e1390] [cursor=pointer]:
+                            - /url: /NICET-Alarm-Systems-Study-Guide/dp/B0FJP3XNTQ/ref=sr_1_14?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-14
+                          - generic [ref=e1392]:
+                            - generic [ref=e1393]: Price, product page
+                            - link "INR 2,855.34" [ref=e1394] [cursor=pointer]:
+                              - /url: /NICET-Alarm-Systems-Study-Guide/dp/B0FJP3XNTQ/ref=sr_1_14?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-14
+                              - generic [ref=e1395]:
+                                - generic [ref=e1396]: INR 2,855.34
+                                - generic [ref=e1397]:
+                                  - text: INR
+                                  - generic [ref=e1398]:
+                                    - text: 2,855
+                                    - generic [ref=e1399]: .
+                                  - text: "34"
+                          - generic [ref=e1400]: INR 928.94 delivery Aug 17 - 21
+                          - generic [ref=e1406]: Ships to India
+                - listitem [ref=e1409]:
+                  - generic [ref=e1415]:
+                    - link [ref=e1421] [cursor=pointer]:
+                      - /url: /NICET-Alarm-Certification-Study-2026-2027-ebook/dp/B0GY979KDM/ref=sr_1_15?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-15
+                    - generic [ref=e1426]:
+                      - generic [ref=e1427]:
+                        - link [ref=e1428] [cursor=pointer]:
+                          - /url: /NICET-Alarm-Certification-Study-2026-2027-ebook/dp/B0GY979KDM/ref=sr_1_15?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-15
+                          - 'heading "NICET Fire Alarm Certification Study Guide 2026-2027: 800+ Practice Questions, 5 Full-Length Tests, Detailed Explanations, and Proven Strategies to Pass on Your First Attempt" [level=2] [ref=e1429]'
+                        - generic [ref=e1430]: by Draven Solmere | Apr 23, 2026
+                      - generic [ref=e1434]:
+                        - generic [ref=e1435]:
+                          - link "Kindle" [ref=e1437] [cursor=pointer]:
+                            - /url: /NICET-Alarm-Certification-Study-2026-2027-ebook/dp/B0GY979KDM/ref=sr_1_15?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-15
+                          - generic [ref=e1439]:
+                            - generic [ref=e1440]: Price, product page
+                            - link "INR 0.00" [ref=e1441] [cursor=pointer]:
+                              - /url: /NICET-Alarm-Certification-Study-2026-2027-ebook/dp/B0GY979KDM/ref=sr_1_15?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-15
+                              - generic [ref=e1442]:
+                                - generic [ref=e1443]: INR 0.00
+                                - generic [ref=e1444]:
+                                  - text: INR
+                                  - generic [ref=e1445]:
+                                    - text: "0"
+                                    - generic [ref=e1446]: .
+                                  - text: "00"
+                            - img "Kindle Unlimited" [ref=e1448]
+                          - generic [ref=e1449]:
+                            - text: Free with Kindle Unlimited membership
+                            - link "Join Now" [ref=e1450] [cursor=pointer]:
+                              - /url: /kindle-dbs/ku2?passThroughAsin=B0GY979KDM&ref_=mbs_ku_lp
+                        - generic [ref=e1451]: Available instantly
+                        - generic [ref=e1457]: Or INR 760.47 to buy
+                        - generic [ref=e1461]:
+                          - separator [ref=e1462]
+                          - link "Paperback" [ref=e1464] [cursor=pointer]:
+                            - /url: /NICET-Alarm-Certification-Study-2026-2027/dp/B0GY9W9J6F/ref=sr_1_15?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-15
+                          - generic [ref=e1466]:
+                            - generic [ref=e1467]: Price, product page
+                            - link "INR 2,854.39" [ref=e1468] [cursor=pointer]:
+                              - /url: /NICET-Alarm-Certification-Study-2026-2027/dp/B0GY9W9J6F/ref=sr_1_15?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-15
+                              - generic [ref=e1469]:
+                                - generic [ref=e1470]: INR 2,854.39
+                                - generic [ref=e1471]:
+                                  - text: INR
+                                  - generic [ref=e1472]:
+                                    - text: 2,854
+                                    - generic [ref=e1473]: .
+                                  - text: "39"
+                          - generic [ref=e1474]: INR 1,318.22 delivery Aug 17 - 21
+                          - generic [ref=e1480]: Ships to India
+                - listitem [ref=e1483]:
+                  - generic [ref=e1489]:
+                    - link [ref=e1495] [cursor=pointer]:
+                      - /url: /Conquer-NICET-Systems-Certification-Minutes/dp/B0F2SQKDMS/ref=sr_1_16?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-16
+                    - generic [ref=e1500]:
+                      - generic [ref=e1501]:
+                        - link [ref=e1502] [cursor=pointer]:
+                          - /url: /Conquer-NICET-Systems-Certification-Minutes/dp/B0F2SQKDMS/ref=sr_1_16?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-16
+                          - 'heading "Conquer the NICET Fire Alarm Systems Certification Level IV Exam in Under 90 Minutes: Guide to Planning, Management, System Layout, and Complex Operations for Fire Alarm Senior Engineering Technicians" [level=2] [ref=e1503]'
+                        - generic [ref=e1505]:
+                          - 'link "Part of: Skilled Trades Exams (175 books)" [ref=e1506] [cursor=pointer]':
+                            - /url: /dp/B0D5WYK69V?binding=kindle_edition&searchxofy=true&ref_=dbs_s_bs_series_rwt_tkin&qid=1786347031&sr=1-16
+                          - text: "| by Philip Martin McCaulay, Independently Published, et al."
+                      - generic [ref=e1509]:
+                        - generic [ref=e1510]:
+                          - link "Audiobook" [ref=e1512] [cursor=pointer]:
+                            - /url: /Conquer-NICET-Systems-Certification-Minutes/dp/B0F2SQKDMS/ref=sr_1_16?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-16
+                          - generic [ref=e1514]:
+                            - generic [ref=e1515]: Price, product page
+                            - link "INR 0.00 INR 1,426.72" [ref=e1516] [cursor=pointer]:
+                              - /url: /Conquer-NICET-Systems-Certification-Minutes/dp/B0F2SQKDMS/ref=sr_1_16?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-16
+                              - generic [ref=e1517]:
+                                - generic [ref=e1518]: INR 0.00
+                                - generic [ref=e1519]:
+                                  - text: INR
+                                  - generic [ref=e1520]:
+                                    - text: "0"
+                                    - generic [ref=e1521]: .
+                                  - text: "00"
+                              - generic [ref=e1522]:
+                                - generic [ref=e1523]: INR 1,426.72
+                                - text: INR1,426.72
+                          - generic [ref=e1524]: Free with Audible trial
+                        - generic [ref=e1525]: Available instantly
+                        - generic [ref=e1533]:
+                          - separator [ref=e1534]
+                          - link "Kindle" [ref=e1536] [cursor=pointer]:
+                            - /url: /Conquer-NICET-Systems-Certification-Minutes-ebook/dp/B0FX3LMKXT/ref=sr_1_16?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-16
+                          - generic [ref=e1538]:
+                            - generic [ref=e1539]: Price, product page
+                            - link "INR 950.83" [ref=e1540] [cursor=pointer]:
+                              - /url: /Conquer-NICET-Systems-Certification-Minutes-ebook/dp/B0FX3LMKXT/ref=sr_1_16?dib=eyJ2IjoiMSJ9.M6S6fA4Lvj1uCKrGVoMLMel4LKrk7SoM9cQtMVzS1s3Qa7Lz8qm-YfK5oz8xRYo7XI77gyLk-5YR9UlE5w2GMCGbiqe8qknNYs2p3kXE2S0RaWd5e-UkerhbsbJPGUkUyDdVc_bHddSMoMzngq46dPG-x0fY-Vp3WhGxB0FjpmQrlfXmZeQTALoszBjVDL8JLc3z0QWW7Qo-m0ryyQ-19ge3M_dJcC6R8ztoHEYbrpY.QJGwpAplVg2_A6v8fV0N8qWoj8Iw3OxEI0LNTXdrB9I&dib_tag=se&keywords=NICET+fire+alarm+level+1&qid=1786347031&s=books&sr=1-16
+                              - generic [ref=e1541]:
+                                - generic [ref=e1542]: INR 950.83
+                                - generic [ref=e1543]:
+                                  - text: INR
+                                  - generic [ref=e1544]:
+                                    - text: "950"
+                                    - generic [ref=e1545]: .
+                                  - text: "83"
+                          - generic [ref=e1550]: Available instantly
+          - generic [ref=e1560]:
+            - link "Sponsored video, click to navigate to featured product page. Relaxweex 8 Pcs Fire Alarm Pull Station Fire Warning Siren 12/24V DC Sound and Light Emergency Alarm Dual Action Manual Call Point with Key Security Horn Buzzer for Home or Office" [ref=e1564] [cursor=pointer]:
+              - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JNoA6XvWeBwGP8yJ_7PStIgAAAGf6pSOuQEAAAH2AQBvbm9fdHhuX2JpZDUgICBvbm9fdHhuX2ltcDEgICDyJXps/clv1c_ek-ABHfWUsbSHn2mJ9bTya9Yq41Q3vrKlDMtLvivO6MfJsFDUKK2FKD1eEwhTyXo49nL1WTJcusoQzlChpQ_Ps61u34dZucrwGMB63kLoeSc27Cp-8mCw-2Xxd3sJvA6yt4CHVNpbZfxWBVr-GytU1GQjJybmk3KksNUTjWrwlaHGaqfEyOOH-6b_ODWA3B5MtbWSguj6xXu0dwtVt4Qcu_-Fd0bhsI3tZ8PvmQL0v0PNtehvrZBc7RU1Ao_68GZGX3DKMViPROAWf0DRi_MhRE35VzFDHxr6scA3V7Q-lSwn5-9WKbaSyX9sv19hIJeQrDbFdtEq5QdxpQ0E3gkja-KMwFQ7JhzQeRTeJ1oAO2zraA2yY2-3VSt_0k5tbkGlClYCZ1hGqd_i4QAlA0_apJm8ZTTIt9TNgaTCgjg5G2n1cjcC2NhuI3CuvlNcJciUNGRWnwzpbeW6YePq8KxbWQfCgi-8tryBXzvwlew0F8SSpsVokdNmd2R7fTvNjLr6sLDSbqYu3_Gfjf-MCx5BTTq7VZaFj0wK4PspYPgHPr6iGZ8GY-7S9pT3z9cOgh5Ajku7SobFTSBmTLVVA2NQ_yJqqRYq0I0SVr9LiVrJODwvY9foTNQWnmD1wJp8hTOMYEeawZsYz_3MgMmO1FQtLRlGEKXkwpS-5UQVAT3oM-KhdE-gWXVl4H3_aqKEb8tmu419tAaLrx05l5ub6Y5p4o35blqLtfzpyfRA_fdWIoqPQCE5kIWb-DDQwsbq9xN_jt5NdXmixumvtsfbSg-gqx-kSRxpSQe2QmrP1VD6qCkFplmlolcjYwjSFJRFgQ1giKzZORM4FqyOG0grgIDxI3_QbzgdAtxlOPGq2tefpqX07Ht54XO267b61oqq8xHqg0MO5XuE2B8sTBo9LgCTFCQL6A3COAAt793vftSDIcTkJznTfF1PhKgdm8Nm4bZvwNiodCwFDN_q5tQFh5uueTGVEwsxIQEb8hgR7sUBTlNuvif0gaY8FN3-_Uvq5jtOJoXv0eORGsP-pVNF6Eal9k28UUA3D_U1jFYMNuZDLV-ArQAg0xBt4BB1C4o_BwEqU221rqJiLUelM2fiaO4ew00jIyNw02ynCiXqatw7ZbbucUbf8T9LNi9JzZdVfYk9Zy1AnWLsjht-R55qkOc0oO88jdg1F0vLsjn-ujA0GEftaB1VY_Q848JtQF_5QSQ2iRwbUJJASERa-EaVy_nQVBUhWdKeEzli7oF8yLeKsjyv_PhiE693liQehxRBxtmXCSvOWZJmvikEpN7QSRjHp0nyHp9zdtQHw1UAcJSyXo5sr8YehSEQC_akhqSy6A1JFqwJx1YfUNHy_vJSlFgI8zuk2_3u3RZNhDcrC5QxZ7CndOEW65HteOF8nJCF8W10Z0LaDN4H3EkQvyyM_bxJsG1L8a1XK5itfb1ckggNNHNHVD-2xpXXpNlJCuBtAnUS3r4rFxE8x0rnMgWXsUBvd261HfPrIB6D3kMdAWeQuZuVu3QFRe3rkvHvkNPc-xoSh5KBTCwKhsoxMdvKYcrnDuS5B7CM-KfkbIzT-CThKs-aebpf1F3zrcmKZLVCil3JixZzlyyTTxTqyd5luCdt6dMuNOExFqbEKrYgP3ohp2shlDvZgIeBQjMIo696HDp4EdPbl0HmVIxGNifMIpvhashVFfOtA/https://www.amazon.com/dp/B0F378R5HX?pd_rd_i=B0F378R5HX&pf_rd_p=6e745ef9-1f6d-47dd-bb00-23faa5748590&pf_rd_r=DPZ54FB3BTR5D2XP9PNH&pd_rd_wg=N5CUz&pd_rd_w=Qibep&pd_rd_r=259e88d2-601f-45e7-b3e3-1648edb11094
+            - generic [ref=e1573]:
+              - link [ref=e1579] [cursor=pointer]:
+                - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JNoA6XvWeBwGP8yJ_7PStIgAAAGf6pSOuQEAAAH2AQBvbm9fdHhuX2JpZDUgICBvbm9fdHhuX2ltcDEgICDyJXps/clv1c_ek-ABHfWUsbSHn2mJ9bTya9Yq41Q3vrKlDMtLvivO6MfJsFDUKK2FKD1eEwhTyXo49nL1WTJcusoQzlChpQ_Ps61u34dZucrwGMB63kLoeSc27Cp-8mCw-2Xxd3sJvA6yt4CHVNpbZfxWBVr-GytU1GQjJybmk3KksNUTjWrwlaHGaqfEyOOH-6b_ODWA3B5MtbWSguj6xXu0dwtVt4Qcu_-Fd0bhsI3tZ8PvmQL0v0PNtehvrZBc7RU1Ao_68GZGX3DKMViPROAWf0DRi_MhRE35VzFDHxr6scA3V7Q-lSwn5-9WKbaSyX9sv19hIJeQrDbFdtEq5QdxpQ0E3gkja-KMwFQ7JhzQeRTeJ1oAO2zraA2yY2-3VSt_0k5tbkGlClYCZ1hGqd_i4QAlA0_apJm8ZTTIt9TNgaTCgjg5G2n1cjcC2NhuI3CuvlNcJciUNGRWnwzpbeW6YePq8KxbWQfCgi-8tryBXzvwlew0F8SSpsVokdNmd2R7fTvNjLr6sLDSbqYu3_Gfjf-MCx5BTTq7VZaFj0wK4PspYPgHPr6iGZ8GY-7S9pT3z9cOgh5Ajku7SobFTSBmTLVVA2NQ_yJqqRYq0I0SVr9LiVrJODwvY9foTNQWnmD1wJp8hTOMYEeawZsYz_3MgMmO1FQtLRlGEKXkwpS-5UQVAT3oM-KhdE-gWXVl4H3_aqKEb8tmu419tAaLrx05l5ub6Y5p4o35blqLtfzpyfRA_fdWIoqPQCE5kIWb-DDQwsbq9xN_jt5NdXmixumvtsfbSg-gqx-kSRxpSQe2QmrP1VD6qCkFplmlolcjYwjSFJRFgQ1giKzZORM4FqyOG0grgIDxI3_QbzgdAtxlOPGq2tefpqX07Ht54XO267b61oqq8xHqg0MO5XuE2B8sTBo9LgCTFCQL6A3COAAt793vftSDIcTkJznTfF1PhKgdm8Nm4bZvwNiodCwFDN_q5tQFh5uueTGVEwsxIQEb8hgR7sUBTlNuvif0gaY8FN3-_Uvq5jtOJoXv0eORGsP-pVNF6Eal9k28UUA3D_U1jFYMNuZDLV-ArQAg0xBt4BB1C4o_BwEqU221rqJiLUelM2fiaO4ew00jIyNw02ynCiXqatw7ZbbucUbf8T9LNi9JzZdVfYk9Zy1AnWLsjht-R55qkOc0oO88jdg1F0vLsjn-ujA0GEftaB1VY_Q848JtQF_5QSQ2iRwbUJJASERa-EaVy_nQVBUhWdKeEzli7oF8yLeKsjyv_PhiE693liQehxRBxtmXCSvOWZJmvikEpN7QSRjHp0nyHp9zdtQHw1UAcJSyXo5sr8YehSEQC_akhqSy6A1JFqwJx1YfUNHy_vJSlFgI8zuk2_3u3RZNhDcrC5QxZ7CndOEW65HteOF8nJCF8W10Z0LaDN4H3EkQvyyM_bxJsG1L8a1XK5itfb1ckggNNHNHVD-2xpXXpNlJCuBtAnUS3r4rFxE8x0rnMgWXsUBvd261HfPrIB6D3kMdAWeQuZuVu3QFRe3rkvHvkNPc-xoSh5KBTCwKhsoxMdvKYcrnDuS5B7CM-KfkbIzT-CThKs-aebpf1F3zrcmKZLVCil3JixZzlyyTTxTqyd5luCdt6dMuNOExFqbEKrYgP3ohp2shlDvZgIeBQjMIo696HDp4EdPbl0HmVIxGNifMIpvhashVFfOtA/https://www.amazon.com/Relaxweex-Station-Warning-Emergency-Security/dp/B0F378R5HX/ref=sxbs_sbv_search_btf?content-id=amzn1.sym.6e745ef9-1f6d-47dd-bb00-23faa5748590%3Aamzn1.sym.6e745ef9-1f6d-47dd-bb00-23faa5748590&cv_ct_cx=NICET+fire+alarm+level+1&keywords=NICET+fire+alarm+level+1&pd_rd_i=B0F378R5HX&pd_rd_r=259e88d2-601f-45e7-b3e3-1648edb11094&pd_rd_w=Qibep&pd_rd_wg=N5CUz&pf_rd_p=6e745ef9-1f6d-47dd-bb00-23faa5748590&pf_rd_r=DPZ54FB3BTR5D2XP9PNH&qid=1786347031&s=books&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sr=1-1-9a53390b-0a0a-452a-845e-94e76296c129
+              - generic [ref=e1584]:
+                - generic [ref=e1585]:
+                  - generic [ref=e1586]: Sponsored
+                  - link [ref=e1590] [cursor=pointer]:
+                    - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JNoA6XvWeBwGP8yJ_7PStIgAAAGf6pSOuQEAAAH2AQBvbm9fdHhuX2JpZDUgICBvbm9fdHhuX2ltcDEgICDyJXps/clv1c_ek-ABHfWUsbSHn2mJ9bTya9Yq41Q3vrKlDMtLvivO6MfJsFDUKK2FKD1eEwhTyXo49nL1WTJcusoQzlChpQ_Ps61u34dZucrwGMB63kLoeSc27Cp-8mCw-2Xxd3sJvA6yt4CHVNpbZfxWBVr-GytU1GQjJybmk3KksNUTjWrwlaHGaqfEyOOH-6b_ODWA3B5MtbWSguj6xXu0dwtVt4Qcu_-Fd0bhsI3tZ8PvmQL0v0PNtehvrZBc7RU1Ao_68GZGX3DKMViPROAWf0DRi_MhRE35VzFDHxr6scA3V7Q-lSwn5-9WKbaSyX9sv19hIJeQrDbFdtEq5QdxpQ0E3gkja-KMwFQ7JhzQeRTeJ1oAO2zraA2yY2-3VSt_0k5tbkGlClYCZ1hGqd_i4QAlA0_apJm8ZTTIt9TNgaTCgjg5G2n1cjcC2NhuI3CuvlNcJciUNGRWnwzpbeW6YePq8KxbWQfCgi-8tryBXzvwlew0F8SSpsVokdNmd2R7fTvNjLr6sLDSbqYu3_Gfjf-MCx5BTTq7VZaFj0wK4PspYPgHPr6iGZ8GY-7S9pT3z9cOgh5Ajku7SobFTSBmTLVVA2NQ_yJqqRYq0I0SVr9LiVrJODwvY9foTNQWnmD1wJp8hTOMYEeawZsYz_3MgMmO1FQtLRlGEKXkwpS-5UQVAT3oM-KhdE-gWXVl4H3_aqKEb8tmu419tAaLrx05l5ub6Y5p4o35blqLtfzpyfRA_fdWIoqPQCE5kIWb-DDQwsbq9xN_jt5NdXmixumvtsfbSg-gqx-kSRxpSQe2QmrP1VD6qCkFplmlolcjYwjSFJRFgQ1giKzZORM4FqyOG0grgIDxI3_QbzgdAtxlOPGq2tefpqX07Ht54XO267b61oqq8xHqg0MO5XuE2B8sTBo9LgCTFCQL6A3COAAt793vftSDIcTkJznTfF1PhKgdm8Nm4bZvwNiodCwFDN_q5tQFh5uueTGVEwsxIQEb8hgR7sUBTlNuvif0gaY8FN3-_Uvq5jtOJoXv0eORGsP-pVNF6Eal9k28UUA3D_U1jFYMNuZDLV-ArQAg0xBt4BB1C4o_BwEqU221rqJiLUelM2fiaO4ew00jIyNw02ynCiXqatw7ZbbucUbf8T9LNi9JzZdVfYk9Zy1AnWLsjht-R55qkOc0oO88jdg1F0vLsjn-ujA0GEftaB1VY_Q848JtQF_5QSQ2iRwbUJJASERa-EaVy_nQVBUhWdKeEzli7oF8yLeKsjyv_PhiE693liQehxRBxtmXCSvOWZJmvikEpN7QSRjHp0nyHp9zdtQHw1UAcJSyXo5sr8YehSEQC_akhqSy6A1JFqwJx1YfUNHy_vJSlFgI8zuk2_3u3RZNhDcrC5QxZ7CndOEW65HteOF8nJCF8W10Z0LaDN4H3EkQvyyM_bxJsG1L8a1XK5itfb1ckggNNHNHVD-2xpXXpNlJCuBtAnUS3r4rFxE8x0rnMgWXsUBvd261HfPrIB6D3kMdAWeQuZuVu3QFRe3rkvHvkNPc-xoSh5KBTCwKhsoxMdvKYcrnDuS5B7CM-KfkbIzT-CThKs-aebpf1F3zrcmKZLVCil3JixZzlyyTTxTqyd5luCdt6dMuNOExFqbEKrYgP3ohp2shlDvZgIeBQjMIo696HDp4EdPbl0HmVIxGNifMIpvhashVFfOtA/https://www.amazon.com/Relaxweex-Station-Warning-Emergency-Security/dp/B0F378R5HX/ref=sxbs_sbv_search_btf?content-id=amzn1.sym.6e745ef9-1f6d-47dd-bb00-23faa5748590%3Aamzn1.sym.6e745ef9-1f6d-47dd-bb00-23faa5748590&cv_ct_cx=NICET+fire+alarm+level+1&keywords=NICET+fire+alarm+level+1&pd_rd_i=B0F378R5HX&pd_rd_r=259e88d2-601f-45e7-b3e3-1648edb11094&pd_rd_w=Qibep&pd_rd_wg=N5CUz&pf_rd_p=6e745ef9-1f6d-47dd-bb00-23faa5748590&pf_rd_r=DPZ54FB3BTR5D2XP9PNH&qid=1786347031&s=books&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sr=1-1-9a53390b-0a0a-452a-845e-94e76296c129
+                    - heading "Relaxweex 8 Pcs Fire Alarm Pull Station Fire Warning Siren 12/24V DC Sound and Light Emergency Alarm Dual Action Manual Call Point with Key Security Horn Buzzer for Home or Office" [level=2] [ref=e1591]
+                - generic [ref=e1593]:
+                  - text: "4.2"
+                  - button "4.2 out of 5 stars, rating details" [ref=e1595] [cursor=pointer]:
+                    - generic [ref=e1596]: 4.2 out of 5 stars
+                  - link "34 ratings" [ref=e1601] [cursor=pointer]:
+                    - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JNoA6XvWeBwGP8yJ_7PStIgAAAGf6pSOuQEAAAH2AQBvbm9fdHhuX2JpZDUgICBvbm9fdHhuX2ltcDEgICDyJXps/clv1c_ek-ABHfWUsbSHn2mJ9bTya9Yq41Q3vrKlDMtLvivO6MfJsFDUKK2FKD1eEwhTyXo49nL1WTJcusoQzlChpQ_Ps61u34dZucrwGMB63kLoeSc27Cp-8mCw-2Xxd3sJvA6yt4CHVNpbZfxWBVr-GytU1GQjJybmk3KksNUTjWrwlaHGaqfEyOOH-6b_ODWA3B5MtbWSguj6xXu0dwtVt4Qcu_-Fd0bhsI3tZ8PvmQL0v0PNtehvrZBc7RU1Ao_68GZGX3DKMViPROAWf0DRi_MhRE35VzFDHxr6scA3V7Q-lSwn5-9WKbaSyX9sv19hIJeQrDbFdtEq5QdxpQ0E3gkja-KMwFQ7JhzQeRTeJ1oAO2zraA2yY2-3VSt_0k5tbkGlClYCZ1hGqd_i4QAlA0_apJm8ZTTIt9TNgaTCgjg5G2n1cjcC2NhuI3CuvlNcJciUNGRWnwzpbeW6YePq8KxbWQfCgi-8tryBXzvwlew0F8SSpsVokdNmd2R7fTvNjLr6sLDSbqYu3_Gfjf-MCx5BTTq7VZaFj0wK4PspYPgHPr6iGZ8GY-7S9pT3z9cOgh5Ajku7SobFTSBmTLVVA2NQ_yJqqRYq0I0SVr9LiVrJODwvY9foTNQWnmD1wJp8hTOMYEeawZsYz_3MgMmO1FQtLRlGEKXkwpS-5UQVAT3oM-KhdE-gWXVl4H3_aqKEb8tmu419tAaLrx05l5ub6Y5p4o35blqLtfzpyfRA_fdWIoqPQCE5kIWb-DDQwsbq9xN_jt5NdXmixumvtsfbSg-gqx-kSRxpSQe2QmrP1VD6qCkFplmlolcjYwjSFJRFgQ1giKzZORM4FqyOG0grgIDxI3_QbzgdAtxlOPGq2tefpqX07Ht54XO267b61oqq8xHqg0MO5XuE2B8sTBo9LgCTFCQL6A3COAAt793vftSDIcTkJznTfF1PhKgdm8Nm4bZvwNiodCwFDN_q5tQFh5uueTGVEwsxIQEb8hgR7sUBTlNuvif0gaY8FN3-_Uvq5jtOJoXv0eORGsP-pVNF6Eal9k28UUA3D_U1jFYMNuZDLV-ArQAg0xBt4BB1C4o_BwEqU221rqJiLUelM2fiaO4ew00jIyNw02ynCiXqatw7ZbbucUbf8T9LNi9JzZdVfYk9Zy1AnWLsjht-R55qkOc0oO88jdg1F0vLsjn-ujA0GEftaB1VY_Q848JtQF_5QSQ2iRwbUJJASERa-EaVy_nQVBUhWdKeEzli7oF8yLeKsjyv_PhiE693liQehxRBxtmXCSvOWZJmvikEpN7QSRjHp0nyHp9zdtQHw1UAcJSyXo5sr8YehSEQC_akhqSy6A1JFqwJx1YfUNHy_vJSlFgI8zuk2_3u3RZNhDcrC5QxZ7CndOEW65HteOF8nJCF8W10Z0LaDN4H3EkQvyyM_bxJsG1L8a1XK5itfb1ckggNNHNHVD-2xpXXpNlJCuBtAnUS3r4rFxE8x0rnMgWXsUBvd261HfPrIB6D3kMdAWeQuZuVu3QFRe3rkvHvkNPc-xoSh5KBTCwKhsoxMdvKYcrnDuS5B7CM-KfkbIzT-CThKs-aebpf1F3zrcmKZLVCil3JixZzlyyTTxTqyd5luCdt6dMuNOExFqbEKrYgP3ohp2shlDvZgIeBQjMIo696HDp4EdPbl0HmVIxGNifMIpvhashVFfOtA/https://www.amazon.com/Relaxweex-Station-Warning-Emergency-Security/dp/B0F378R5HX/ref=sxbs_sbv_search_btf?content-id=amzn1.sym.6e745ef9-1f6d-47dd-bb00-23faa5748590%3Aamzn1.sym.6e745ef9-1f6d-47dd-bb00-23faa5748590&cv_ct_cx=NICET+fire+alarm+level+1&keywords=NICET+fire+alarm+level+1&pd_rd_i=B0F378R5HX&pd_rd_r=259e88d2-601f-45e7-b3e3-1648edb11094&pd_rd_w=Qibep&pd_rd_wg=N5CUz&pf_rd_p=6e745ef9-1f6d-47dd-bb00-23faa5748590&pf_rd_r=DPZ54FB3BTR5D2XP9PNH&qid=1786347031&s=books&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sr=1-1-9a53390b-0a0a-452a-845e-94e76296c129#customerReviews
+                    - text: (34)
+          - navigation "pagination" [ref=e1608]:
+            - list [ref=e1610]:
+              - listitem [ref=e1611]:
+                - button "Previous" [disabled] [ref=e1613]
+              - listitem [ref=e1616]:
+                - button "Page 1" [ref=e1618]: "1"
+              - listitem [ref=e1619]:
+                - button "Go to page 2" [ref=e1621] [cursor=pointer]: "2"
+              - listitem [ref=e1622]:
+                - button "Go to page 3" [ref=e1624] [cursor=pointer]: "3"
+              - listitem [ref=e1625]:
+                - button "Go to page 4" [ref=e1627] [cursor=pointer]: "4"
+              - listitem [ref=e1628]:
+                - button "Go to next page, page 2" [ref=e1630] [cursor=pointer]: Next
+          - generic [ref=e1635]:
+            - separator [ref=e1636]
+            - generic [ref=e1637]:
+              - heading "Brands related to your search" [ref=e1638]
+              - button "Leave feedback on Sponsored ad" [ref=e1643] [cursor=pointer]: Sponsored
+              - generic [ref=e1647]:
+                - generic [ref=e1649]:
+                  - generic:
+                    - generic:
+                      - link:
+                        - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JKKtUv5-h33pcNUYKXgr7DUAAAGf6pSPYgEAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDEgICAlB2Oo/clv1c_ek-wBPHTLcbW7kZnO-5l6FwLMKobKWBUBFIoNjP-l8pj6Mmu6TJnwGcrcB1-QxN2fd2YAuLsFiCihi_wwsHlegHwpsLVPTJ2MrPlBK1tye-6O_NJqC1bC8Khcpl0rFwFPzqFfcvI3Eu3_7AFP-IQuj3KyB2em22KEpBg7veoxpMXwQtcOcNyytY9L44eqIK3da2t9ey3FwHMjTSdoBhBcwOLFXs6IFqihh8q2S2kAu3sZPPVPOUQSyubYtmti4294kCyRCeeye5mxfL8NAkA1PFk4OYrxYb9DWLpASx13oydpmVQ3FyZZ_jRlP2hAlZBQvDbpm0IkOKSx1R93OTeG64V-ouj6Gr2ptejPPXEj8Pq8rXww3Sg3s72T0u_G4kYIjSpDm5QVy74a0jE5WW3ac0bTxoiq1w6QiU7-lbQVbpgNfyFzVUhEn2zidp_okXlDksxpeROvpmA8iTE66r_djeh6okh3xk6IQMzom1auINzrgVOsjoxHjFz3-7PvzAwXwshERHtJRcZexMcdvbuA__wki4HOO2bhzRGZRq2-rbuH1B5sUpkydGb7Z_bMi6Z16HMxMtmwhxcp7CgOQkc7dPZohAFGcWHewLrOw5GbbiIwE-4KxFo3WrUF9zDj6hOIV9VIybOzUunQBHN_YnvY1zWQ8_44R35ihxbor-m0M3NteLWTHQZt4WCiXwDvqSGYc6bWiTB7t9KMnC0FAhEclT3wmcRV1EukZ7KyZhTxLTTAIsvIKJLxEYogK4gmTjtGosQD3s3uY6pNli0rqqtC8uaUO1m_2QE-vvrl4r8enBJ_8GNJ_vbR9Qb-g7WtS2Nhkj7Et0EX8omVPffVfo5-W27Dn-cEc3wOmLMsFj8pTnhHgudt8QlvQ21SiJ6vnlUYEDeaPVzWpl9I0ggVN0enKXSCInwskwnvBuqYrxLTXDLdA_v1XRPQCaBnOJ2hSOQ1ECFuPqLo5B8agk5nKBDqFxv2dxQGvyx1CU7mvqaTsUOSmq-6684TwoUdeLQirCGc1q1A9bYiz2eLuSuoxbXg3mg_8NJxrZWWrR12N-Omw-i2Qxwbvjkrvt-10EO91zKCj2AjfWnRzI78ujluNi5Q_0sMUKZ1B6i9vEdTuygFqEbJB-yDUzJFvIo-K21HM_J5L-Kexd4y5xfo_8NzVkh2lUZ9mapSQO53rGn76AgiGlxLGugNC_uLUY5sr6dPf5kbQWLCdHw0_k-H8jQ3JhVMUpYVs-shMTFGzs0w1xftEPPUs8rGa_VfEHigm0KOT-atQL2Jy8S99k5HkjLB-rD018_Rm3e2itmq0EBEdP54rQDvK66xcdw5Luzjkk8p_wwBITnwtvzqwR5u0BQlKKla1OirhhufAtb_lamOU6qcyfDSkev6xtAUhvukNd9DcvTqAKYjOo8YpQ8mCvwX9AeMYScoy23Nfyj0YI0wtIWG5A8TsDmPylVVRR1ZxNIj5I3g_9IaIFArq2RNwYAH3EK0x5SbxBqV3Q5jHhip3geT1v-tr5eRw_b5MMyd_GNtbL7Ep7MZG-DiB5vERcF6Fi-qpExm34_aKd9hMfPmnJpv_vlLs9mZGZ_tBYj72ZQA4C0yMfEMlywSaHHYV-4KF_PSB5_astJEEY1qw6ASg9_Nsvj_bQ4gzy6IUBcL5gZY0ACoQ1RuG7Qd1tsqZscGes-uS-5gHz8adC6xeXmz2r_XWB4Q_HTR8p45lPtEPqJP77i/https://www.amazon.com/stores/page/DCAD5B58-7736-45A1-B061-DC5CDE69DD26/?_encoding=UTF8&store_ref=SB_A09732963FGZ02T8Z7MCW-A09944231WFL26D9KEMFE&pd_rd_plhdr=t&aaxitk=6ee82129498b2172f71202b41c1f9bf8&hsa_cr_id=0&lp_asins=B0F7N5YS7T%2CB0F7N7WGWY&lp_query=NICET%20fire%20alarm%20level%201&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb0_bkgd&pd_rd_w=SlM6L&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=DPZ54FB3BTR5D2XP9PNH&pd_rd_wg=OdhAh&pd_rd_r=dc0438be-e06b-4bdf-a97f-204e1cf9bf9e
+                      - link [ref=e1650] [cursor=pointer]:
+                        - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JKKtUv5-h33pcNUYKXgr7DUAAAGf6pSPYgEAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDEgICAlB2Oo/clv1c_ek-wBPHTLcbW7kZnO-5l6FwLMKobKWBUBFIoNjP-l8pj6Mmu6TJnwGcrcB1-QxN2fd2YAuLsFiCihi_wwsHlegHwpsLVPTJ2MrPlBK1tye-6O_NJqC1bC8Khcpl0rFwFPzqFfcvI3Eu3_7AFP-IQuj3KyB2em22KEpBg7veoxpMXwQtcOcNyytY9L44eqIK3da2t9ey3FwHMjTSdoBhBcwOLFXs6IFqihh8q2S2kAu3sZPPVPOUQSyubYtmti4294kCyRCeeye5mxfL8NAkA1PFk4OYrxYb9DWLpASx13oydpmVQ3FyZZ_jRlP2hAlZBQvDbpm0IkOKSx1R93OTeG64V-ouj6Gr2ptejPPXEj8Pq8rXww3Sg3s72T0u_G4kYIjSpDm5QVy74a0jE5WW3ac0bTxoiq1w6QiU7-lbQVbpgNfyFzVUhEn2zidp_okXlDksxpeROvpmA8iTE66r_djeh6okh3xk6IQMzom1auINzrgVOsjoxHjFz3-7PvzAwXwshERHtJRcZexMcdvbuA__wki4HOO2bhzRGZRq2-rbuH1B5sUpkydGb7Z_bMi6Z16HMxMtmwhxcp7CgOQkc7dPZohAFGcWHewLrOw5GbbiIwE-4KxFo3WrUF9zDj6hOIV9VIybOzUunQBHN_YnvY1zWQ8_44R35ihxbor-m0M3NteLWTHQZt4WCiXwDvqSGYc6bWiTB7t9KMnC0FAhEclT3wmcRV1EukZ7KyZhTxLTTAIsvIKJLxEYogK4gmTjtGosQD3s3uY6pNli0rqqtC8uaUO1m_2QE-vvrl4r8enBJ_8GNJ_vbR9Qb-g7WtS2Nhkj7Et0EX8omVPffVfo5-W27Dn-cEc3wOmLMsFj8pTnhHgudt8QlvQ21SiJ6vnlUYEDeaPVzWpl9I0ggVN0enKXSCInwskwnvBuqYrxLTXDLdA_v1XRPQCaBnOJ2hSOQ1ECFuPqLo5B8agk5nKBDqFxv2dxQGvyx1CU7mvqaTsUOSmq-6684TwoUdeLQirCGc1q1A9bYiz2eLuSuoxbXg3mg_8NJxrZWWrR12N-Omw-i2Qxwbvjkrvt-10EO91zKCj2AjfWnRzI78ujluNi5Q_0sMUKZ1B6i9vEdTuygFqEbJB-yDUzJFvIo-K21HM_J5L-Kexd4y5xfo_8NzVkh2lUZ9mapSQO53rGn76AgiGlxLGugNC_uLUY5sr6dPf5kbQWLCdHw0_k-H8jQ3JhVMUpYVs-shMTFGzs0w1xftEPPUs8rGa_VfEHigm0KOT-atQL2Jy8S99k5HkjLB-rD018_Rm3e2itmq0EBEdP54rQDvK66xcdw5Luzjkk8p_wwBITnwtvzqwR5u0BQlKKla1OirhhufAtb_lamOU6qcyfDSkev6xtAUhvukNd9DcvTqAKYjOo8YpQ8mCvwX9AeMYScoy23Nfyj0YI0wtIWG5A8TsDmPylVVRR1ZxNIj5I3g_9IaIFArq2RNwYAH3EK0x5SbxBqV3Q5jHhip3geT1v-tr5eRw_b5MMyd_GNtbL7Ep7MZG-DiB5vERcF6Fi-qpExm34_aKd9hMfPmnJpv_vlLs9mZGZ_tBYj72ZQA4C0yMfEMlywSaHHYV-4KF_PSB5_astJEEY1qw6ASg9_Nsvj_bQ4gzy6IUBcL5gZY0ACoQ1RuG7Qd1tsqZscGes-uS-5gHz8adC6xeXmz2r_XWB4Q_HTR8p45lPtEPqJP77i/https://www.amazon.com/stores/page/DCAD5B58-7736-45A1-B061-DC5CDE69DD26/?_encoding=UTF8&store_ref=SB_A09732963FGZ02T8Z7MCW-A09944231WFL26D9KEMFE&pd_rd_plhdr=t&aaxitk=6ee82129498b2172f71202b41c1f9bf8&hsa_cr_id=0&lp_asins=B0F7N5YS7T%2CB0F7N7WGWY&lp_query=NICET%20fire%20alarm%20level%201&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb0_ls&pd_rd_w=SlM6L&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=DPZ54FB3BTR5D2XP9PNH&pd_rd_wg=OdhAh&pd_rd_r=dc0438be-e06b-4bdf-a97f-204e1cf9bf9e
+                        - img "Kidde" [ref=e1651]
+                      - generic [ref=e1653]:
+                        - generic [ref=e1654]:
+                          - link [ref=e1655] [cursor=pointer]:
+                            - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JKKtUv5-h33pcNUYKXgr7DUAAAGf6pSPYgEAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDEgICAlB2Oo/clv1c_ek-wBPHTLcbW7kZnO-5l6FwLMKobKWBUBFIoNjP-l8pj6Mmu6TJnwGcrcB1-QxN2fd2YAuLsFiCihi_wwsHlegHwpsLVPTJ2MrPlBK1tye-6O_NJqC1bC8Khcpl0rFwFPzqFfcvI3Eu3_7AFP-IQuj3KyB2em22KEpBg7veoxpMXwQtcOcNyytY9L44eqIK3da2t9ey3FwHMjTSdoBhBcwOLFXs6IFqihh8q2S2kAu3sZPPVPOUQSyubYtmti4294kCyRCeeye5mxfL8NAkA1PFk4OYrxYb9DWLpASx13oydpmVQ3FyZZ_jRlP2hAlZBQvDbpm0IkOKSx1R93OTeG64V-ouj6Gr2ptejPPXEj8Pq8rXww3Sg3s72T0u_G4kYIjSpDm5QVy74a0jE5WW3ac0bTxoiq1w6QiU7-lbQVbpgNfyFzVUhEn2zidp_okXlDksxpeROvpmA8iTE66r_djeh6okh3xk6IQMzom1auINzrgVOsjoxHjFz3-7PvzAwXwshERHtJRcZexMcdvbuA__wki4HOO2bhzRGZRq2-rbuH1B5sUpkydGb7Z_bMi6Z16HMxMtmwhxcp7CgOQkc7dPZohAFGcWHewLrOw5GbbiIwE-4KxFo3WrUF9zDj6hOIV9VIybOzUunQBHN_YnvY1zWQ8_44R35ihxbor-m0M3NteLWTHQZt4WCiXwDvqSGYc6bWiTB7t9KMnC0FAhEclT3wmcRV1EukZ7KyZhTxLTTAIsvIKJLxEYogK4gmTjtGosQD3s3uY6pNli0rqqtC8uaUO1m_2QE-vvrl4r8enBJ_8GNJ_vbR9Qb-g7WtS2Nhkj7Et0EX8omVPffVfo5-W27Dn-cEc3wOmLMsFj8pTnhHgudt8QlvQ21SiJ6vnlUYEDeaPVzWpl9I0ggVN0enKXSCInwskwnvBuqYrxLTXDLdA_v1XRPQCaBnOJ2hSOQ1ECFuPqLo5B8agk5nKBDqFxv2dxQGvyx1CU7mvqaTsUOSmq-6684TwoUdeLQirCGc1q1A9bYiz2eLuSuoxbXg3mg_8NJxrZWWrR12N-Omw-i2Qxwbvjkrvt-10EO91zKCj2AjfWnRzI78ujluNi5Q_0sMUKZ1B6i9vEdTuygFqEbJB-yDUzJFvIo-K21HM_J5L-Kexd4y5xfo_8NzVkh2lUZ9mapSQO53rGn76AgiGlxLGugNC_uLUY5sr6dPf5kbQWLCdHw0_k-H8jQ3JhVMUpYVs-shMTFGzs0w1xftEPPUs8rGa_VfEHigm0KOT-atQL2Jy8S99k5HkjLB-rD018_Rm3e2itmq0EBEdP54rQDvK66xcdw5Luzjkk8p_wwBITnwtvzqwR5u0BQlKKla1OirhhufAtb_lamOU6qcyfDSkev6xtAUhvukNd9DcvTqAKYjOo8YpQ8mCvwX9AeMYScoy23Nfyj0YI0wtIWG5A8TsDmPylVVRR1ZxNIj5I3g_9IaIFArq2RNwYAH3EK0x5SbxBqV3Q5jHhip3geT1v-tr5eRw_b5MMyd_GNtbL7Ep7MZG-DiB5vERcF6Fi-qpExm34_aKd9hMfPmnJpv_vlLs9mZGZ_tBYj72ZQA4C0yMfEMlywSaHHYV-4KF_PSB5_astJEEY1qw6ASg9_Nsvj_bQ4gzy6IUBcL5gZY0ACoQ1RuG7Qd1tsqZscGes-uS-5gHz8adC6xeXmz2r_XWB4Q_HTR8p45lPtEPqJP77i/https://www.amazon.com/stores/page/DCAD5B58-7736-45A1-B061-DC5CDE69DD26/?_encoding=UTF8&store_ref=SB_A09732963FGZ02T8Z7MCW-A09944231WFL26D9KEMFE&pd_rd_plhdr=t&aaxitk=6ee82129498b2172f71202b41c1f9bf8&hsa_cr_id=0&lp_asins=B0F7N5YS7T%2CB0F7N7WGWY&lp_query=NICET%20fire%20alarm%20level%201&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb0_bkgd&pd_rd_w=SlM6L&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=DPZ54FB3BTR5D2XP9PNH&pd_rd_wg=OdhAh&pd_rd_r=dc0438be-e06b-4bdf-a97f-204e1cf9bf9e
+                          - link [ref=e1656] [cursor=pointer]:
+                            - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JKKtUv5-h33pcNUYKXgr7DUAAAGf6pSPYgEAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDEgICAlB2Oo/clv1c_ek-wBPHTLcbW7kZnO-5l6FwLMKobKWBUBFIoNjP-l8pj6Mmu6TJnwGcrcB1-QxN2fd2YAuLsFiCihi_wwsHlegHwpsLVPTJ2MrPlBK1tye-6O_NJqC1bC8Khcpl0rFwFPzqFfcvI3Eu3_7AFP-IQuj3KyB2em22KEpBg7veoxpMXwQtcOcNyytY9L44eqIK3da2t9ey3FwHMjTSdoBhBcwOLFXs6IFqihh8q2S2kAu3sZPPVPOUQSyubYtmti4294kCyRCeeye5mxfL8NAkA1PFk4OYrxYb9DWLpASx13oydpmVQ3FyZZ_jRlP2hAlZBQvDbpm0IkOKSx1R93OTeG64V-ouj6Gr2ptejPPXEj8Pq8rXww3Sg3s72T0u_G4kYIjSpDm5QVy74a0jE5WW3ac0bTxoiq1w6QiU7-lbQVbpgNfyFzVUhEn2zidp_okXlDksxpeROvpmA8iTE66r_djeh6okh3xk6IQMzom1auINzrgVOsjoxHjFz3-7PvzAwXwshERHtJRcZexMcdvbuA__wki4HOO2bhzRGZRq2-rbuH1B5sUpkydGb7Z_bMi6Z16HMxMtmwhxcp7CgOQkc7dPZohAFGcWHewLrOw5GbbiIwE-4KxFo3WrUF9zDj6hOIV9VIybOzUunQBHN_YnvY1zWQ8_44R35ihxbor-m0M3NteLWTHQZt4WCiXwDvqSGYc6bWiTB7t9KMnC0FAhEclT3wmcRV1EukZ7KyZhTxLTTAIsvIKJLxEYogK4gmTjtGosQD3s3uY6pNli0rqqtC8uaUO1m_2QE-vvrl4r8enBJ_8GNJ_vbR9Qb-g7WtS2Nhkj7Et0EX8omVPffVfo5-W27Dn-cEc3wOmLMsFj8pTnhHgudt8QlvQ21SiJ6vnlUYEDeaPVzWpl9I0ggVN0enKXSCInwskwnvBuqYrxLTXDLdA_v1XRPQCaBnOJ2hSOQ1ECFuPqLo5B8agk5nKBDqFxv2dxQGvyx1CU7mvqaTsUOSmq-6684TwoUdeLQirCGc1q1A9bYiz2eLuSuoxbXg3mg_8NJxrZWWrR12N-Omw-i2Qxwbvjkrvt-10EO91zKCj2AjfWnRzI78ujluNi5Q_0sMUKZ1B6i9vEdTuygFqEbJB-yDUzJFvIo-K21HM_J5L-Kexd4y5xfo_8NzVkh2lUZ9mapSQO53rGn76AgiGlxLGugNC_uLUY5sr6dPf5kbQWLCdHw0_k-H8jQ3JhVMUpYVs-shMTFGzs0w1xftEPPUs8rGa_VfEHigm0KOT-atQL2Jy8S99k5HkjLB-rD018_Rm3e2itmq0EBEdP54rQDvK66xcdw5Luzjkk8p_wwBITnwtvzqwR5u0BQlKKla1OirhhufAtb_lamOU6qcyfDSkev6xtAUhvukNd9DcvTqAKYjOo8YpQ8mCvwX9AeMYScoy23Nfyj0YI0wtIWG5A8TsDmPylVVRR1ZxNIj5I3g_9IaIFArq2RNwYAH3EK0x5SbxBqV3Q5jHhip3geT1v-tr5eRw_b5MMyd_GNtbL7Ep7MZG-DiB5vERcF6Fi-qpExm34_aKd9hMfPmnJpv_vlLs9mZGZ_tBYj72ZQA4C0yMfEMlywSaHHYV-4KF_PSB5_astJEEY1qw6ASg9_Nsvj_bQ4gzy6IUBcL5gZY0ACoQ1RuG7Qd1tsqZscGes-uS-5gHz8adC6xeXmz2r_XWB4Q_HTR8p45lPtEPqJP77i/https://www.amazon.com/stores/page/DCAD5B58-7736-45A1-B061-DC5CDE69DD26/?_encoding=UTF8&store_ref=SB_A09732963FGZ02T8Z7MCW-A09944231WFL26D9KEMFE&pd_rd_plhdr=t&aaxitk=6ee82129498b2172f71202b41c1f9bf8&hsa_cr_id=0&lp_asins=B0F7N5YS7T%2CB0F7N7WGWY&lp_query=NICET%20fire%20alarm%20level%201&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb0_logo&pd_rd_w=SlM6L&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=DPZ54FB3BTR5D2XP9PNH&pd_rd_wg=OdhAh&pd_rd_r=dc0438be-e06b-4bdf-a97f-204e1cf9bf9e
+                            - img "Kidde" [ref=e1658]
+                        - generic [ref=e1659]:
+                          - link [ref=e1660] [cursor=pointer]:
+                            - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JKKtUv5-h33pcNUYKXgr7DUAAAGf6pSPYgEAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDEgICAlB2Oo/clv1c_ek-wBPHTLcbW7kZnO-5l6FwLMKobKWBUBFIoNjP-l8pj6Mmu6TJnwGcrcB1-QxN2fd2YAuLsFiCihi_wwsHlegHwpsLVPTJ2MrPlBK1tye-6O_NJqC1bC8Khcpl0rFwFPzqFfcvI3Eu3_7AFP-IQuj3KyB2em22KEpBg7veoxpMXwQtcOcNyytY9L44eqIK3da2t9ey3FwHMjTSdoBhBcwOLFXs6IFqihh8q2S2kAu3sZPPVPOUQSyubYtmti4294kCyRCeeye5mxfL8NAkA1PFk4OYrxYb9DWLpASx13oydpmVQ3FyZZ_jRlP2hAlZBQvDbpm0IkOKSx1R93OTeG64V-ouj6Gr2ptejPPXEj8Pq8rXww3Sg3s72T0u_G4kYIjSpDm5QVy74a0jE5WW3ac0bTxoiq1w6QiU7-lbQVbpgNfyFzVUhEn2zidp_okXlDksxpeROvpmA8iTE66r_djeh6okh3xk6IQMzom1auINzrgVOsjoxHjFz3-7PvzAwXwshERHtJRcZexMcdvbuA__wki4HOO2bhzRGZRq2-rbuH1B5sUpkydGb7Z_bMi6Z16HMxMtmwhxcp7CgOQkc7dPZohAFGcWHewLrOw5GbbiIwE-4KxFo3WrUF9zDj6hOIV9VIybOzUunQBHN_YnvY1zWQ8_44R35ihxbor-m0M3NteLWTHQZt4WCiXwDvqSGYc6bWiTB7t9KMnC0FAhEclT3wmcRV1EukZ7KyZhTxLTTAIsvIKJLxEYogK4gmTjtGosQD3s3uY6pNli0rqqtC8uaUO1m_2QE-vvrl4r8enBJ_8GNJ_vbR9Qb-g7WtS2Nhkj7Et0EX8omVPffVfo5-W27Dn-cEc3wOmLMsFj8pTnhHgudt8QlvQ21SiJ6vnlUYEDeaPVzWpl9I0ggVN0enKXSCInwskwnvBuqYrxLTXDLdA_v1XRPQCaBnOJ2hSOQ1ECFuPqLo5B8agk5nKBDqFxv2dxQGvyx1CU7mvqaTsUOSmq-6684TwoUdeLQirCGc1q1A9bYiz2eLuSuoxbXg3mg_8NJxrZWWrR12N-Omw-i2Qxwbvjkrvt-10EO91zKCj2AjfWnRzI78ujluNi5Q_0sMUKZ1B6i9vEdTuygFqEbJB-yDUzJFvIo-K21HM_J5L-Kexd4y5xfo_8NzVkh2lUZ9mapSQO53rGn76AgiGlxLGugNC_uLUY5sr6dPf5kbQWLCdHw0_k-H8jQ3JhVMUpYVs-shMTFGzs0w1xftEPPUs8rGa_VfEHigm0KOT-atQL2Jy8S99k5HkjLB-rD018_Rm3e2itmq0EBEdP54rQDvK66xcdw5Luzjkk8p_wwBITnwtvzqwR5u0BQlKKla1OirhhufAtb_lamOU6qcyfDSkev6xtAUhvukNd9DcvTqAKYjOo8YpQ8mCvwX9AeMYScoy23Nfyj0YI0wtIWG5A8TsDmPylVVRR1ZxNIj5I3g_9IaIFArq2RNwYAH3EK0x5SbxBqV3Q5jHhip3geT1v-tr5eRw_b5MMyd_GNtbL7Ep7MZG-DiB5vERcF6Fi-qpExm34_aKd9hMfPmnJpv_vlLs9mZGZ_tBYj72ZQA4C0yMfEMlywSaHHYV-4KF_PSB5_astJEEY1qw6ASg9_Nsvj_bQ4gzy6IUBcL5gZY0ACoQ1RuG7Qd1tsqZscGes-uS-5gHz8adC6xeXmz2r_XWB4Q_HTR8p45lPtEPqJP77i/https://www.amazon.com/stores/page/DCAD5B58-7736-45A1-B061-DC5CDE69DD26/?_encoding=UTF8&store_ref=SB_A09732963FGZ02T8Z7MCW-A09944231WFL26D9KEMFE&pd_rd_plhdr=t&aaxitk=6ee82129498b2172f71202b41c1f9bf8&hsa_cr_id=0&lp_asins=B0F7N5YS7T%2CB0F7N7WGWY&lp_query=NICET%20fire%20alarm%20level%201&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb0_bkgd&pd_rd_w=SlM6L&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=DPZ54FB3BTR5D2XP9PNH&pd_rd_wg=OdhAh&pd_rd_r=dc0438be-e06b-4bdf-a97f-204e1cf9bf9e
+                          - link "Smart Detection. Instant Alerts." [ref=e1661] [cursor=pointer]:
+                            - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JKKtUv5-h33pcNUYKXgr7DUAAAGf6pSPYgEAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDEgICAlB2Oo/clv1c_ek-wBPHTLcbW7kZnO-5l6FwLMKobKWBUBFIoNjP-l8pj6Mmu6TJnwGcrcB1-QxN2fd2YAuLsFiCihi_wwsHlegHwpsLVPTJ2MrPlBK1tye-6O_NJqC1bC8Khcpl0rFwFPzqFfcvI3Eu3_7AFP-IQuj3KyB2em22KEpBg7veoxpMXwQtcOcNyytY9L44eqIK3da2t9ey3FwHMjTSdoBhBcwOLFXs6IFqihh8q2S2kAu3sZPPVPOUQSyubYtmti4294kCyRCeeye5mxfL8NAkA1PFk4OYrxYb9DWLpASx13oydpmVQ3FyZZ_jRlP2hAlZBQvDbpm0IkOKSx1R93OTeG64V-ouj6Gr2ptejPPXEj8Pq8rXww3Sg3s72T0u_G4kYIjSpDm5QVy74a0jE5WW3ac0bTxoiq1w6QiU7-lbQVbpgNfyFzVUhEn2zidp_okXlDksxpeROvpmA8iTE66r_djeh6okh3xk6IQMzom1auINzrgVOsjoxHjFz3-7PvzAwXwshERHtJRcZexMcdvbuA__wki4HOO2bhzRGZRq2-rbuH1B5sUpkydGb7Z_bMi6Z16HMxMtmwhxcp7CgOQkc7dPZohAFGcWHewLrOw5GbbiIwE-4KxFo3WrUF9zDj6hOIV9VIybOzUunQBHN_YnvY1zWQ8_44R35ihxbor-m0M3NteLWTHQZt4WCiXwDvqSGYc6bWiTB7t9KMnC0FAhEclT3wmcRV1EukZ7KyZhTxLTTAIsvIKJLxEYogK4gmTjtGosQD3s3uY6pNli0rqqtC8uaUO1m_2QE-vvrl4r8enBJ_8GNJ_vbR9Qb-g7WtS2Nhkj7Et0EX8omVPffVfo5-W27Dn-cEc3wOmLMsFj8pTnhHgudt8QlvQ21SiJ6vnlUYEDeaPVzWpl9I0ggVN0enKXSCInwskwnvBuqYrxLTXDLdA_v1XRPQCaBnOJ2hSOQ1ECFuPqLo5B8agk5nKBDqFxv2dxQGvyx1CU7mvqaTsUOSmq-6684TwoUdeLQirCGc1q1A9bYiz2eLuSuoxbXg3mg_8NJxrZWWrR12N-Omw-i2Qxwbvjkrvt-10EO91zKCj2AjfWnRzI78ujluNi5Q_0sMUKZ1B6i9vEdTuygFqEbJB-yDUzJFvIo-K21HM_J5L-Kexd4y5xfo_8NzVkh2lUZ9mapSQO53rGn76AgiGlxLGugNC_uLUY5sr6dPf5kbQWLCdHw0_k-H8jQ3JhVMUpYVs-shMTFGzs0w1xftEPPUs8rGa_VfEHigm0KOT-atQL2Jy8S99k5HkjLB-rD018_Rm3e2itmq0EBEdP54rQDvK66xcdw5Luzjkk8p_wwBITnwtvzqwR5u0BQlKKla1OirhhufAtb_lamOU6qcyfDSkev6xtAUhvukNd9DcvTqAKYjOo8YpQ8mCvwX9AeMYScoy23Nfyj0YI0wtIWG5A8TsDmPylVVRR1ZxNIj5I3g_9IaIFArq2RNwYAH3EK0x5SbxBqV3Q5jHhip3geT1v-tr5eRw_b5MMyd_GNtbL7Ep7MZG-DiB5vERcF6Fi-qpExm34_aKd9hMfPmnJpv_vlLs9mZGZ_tBYj72ZQA4C0yMfEMlywSaHHYV-4KF_PSB5_astJEEY1qw6ASg9_Nsvj_bQ4gzy6IUBcL5gZY0ACoQ1RuG7Qd1tsqZscGes-uS-5gHz8adC6xeXmz2r_XWB4Q_HTR8p45lPtEPqJP77i/https://www.amazon.com/stores/page/DCAD5B58-7736-45A1-B061-DC5CDE69DD26/?_encoding=UTF8&store_ref=SB_A09732963FGZ02T8Z7MCW-A09944231WFL26D9KEMFE&pd_rd_plhdr=t&aaxitk=6ee82129498b2172f71202b41c1f9bf8&hsa_cr_id=0&lp_asins=B0F7N5YS7T%2CB0F7N7WGWY&lp_query=NICET%20fire%20alarm%20level%201&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb0_hl&pd_rd_w=SlM6L&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=DPZ54FB3BTR5D2XP9PNH&pd_rd_wg=OdhAh&pd_rd_r=dc0438be-e06b-4bdf-a97f-204e1cf9bf9e
+                            - generic [ref=e1663]:
+                              - generic [ref=e1664]: Smart Detection. Instant Alerts.
+                              - generic [ref=e1665]: Smart Detection. Instant Alerts.
+                - generic [ref=e1667]:
+                  - generic:
+                    - generic:
+                      - link:
+                        - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JKwezhjJo5A0kK5WHzq-vmUAAAGf6pSPYwEAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDEgICDiuLJH/clv1c_ek-wBPHzIkbXTlcnUgNkjUm3BgYXvZ5foXFxMOpVkq3pCyuTIMpvqIVI4Gp5HQXhRRQZ_yFPl_Gv7mqKBpARkaXr5rY7vbI_FRZVZqpJjul8gjS_Y2lkknGtr6m1oGTBB9j5fpAwTMmXaJsHpPDku_E4-tH0xhXsgjTw45eqy5vfqUudHe711th8-p5K-xg6pULk_lfNVVj5DSS8ME7-62YbnTx1lmw1moXtyIm8DS7pdVVrb51YEsWn2-IfJ5wx-cJv6I5wWwjKo0MqwVqQtkripIKmCb8cHcwJq0bKkfKkaMK0smx07uf14qSdcPGCAM0hKzsqhatsKKe7p-O3BFZzNINFd7I8czVflWS5XmdcY68GkgGGLVQ9OU8YSsj85oDd4eaOR6_QkFK0NzgigRV4sCxTsMMi4EuGZtXV2FAG0H7Qu9cbEYvDm5S01vB_bYr14HHTCN9CG-rBydtq1sznxhW3bEa1jQaDQIYCbFotdfcG0dD1IGnh6f3HxqoERZg3XezkpCJWcdtI_ZBpTl8RhIAGcHAdfAlAVwEo-_xRTdh_mMi1Yv_FquEetEhWhIFMuwusYCcvJnNfE3CUrAFTPR6EJEn76tkLnFo9AmIIxjvmF3bf02xHVz964gL1KtOKSbJ1CD-8QD4eDAdetMYxEYE3E6X97cyAvY-n0pZLnyjEjfOdwWvl_JGQqkEZud26NRcWg6p1bYWJpq7802LQz5o_LNQN80QtlN-ahfZF4DkZ1EUm3LQ9rtjJJjma-9TGeo5kQvlw-kPfwSIPA5HS9cqHE4jky-JFGZ7MpUvwzbPYsGtUOAhnZn_nkyqt8YfFejcMJjf2960j42l_usjS6aEKH70IOwOZa84Y3HhMuVsNnAKyKNcfAL9e7RjCkopCI6JtcGkM1mPHn76uccJsJQi6qtNFAXqIUXx0lHBa_OKvkp6o2gQdKEnF-ijQaqtErBWrXcClvm75JJ8W7CM-isQyGvYuvQ-wLypq-81n72YelaIo8Q-EdGmcKh8AMsPiGLzM9RbRWEVWq3mqBCLk7Umnu7YReg21yiLSaWRRDAZVpGeb11JJ1kF2XhHGTtmXrv737h-0UhMs150DZnsswGagIN-v1Hve9dtNgPG_rGuKH6Hs1bpvwg-FaPsWTgdG9nEhGoXEh5u2KOw58OhGX0MudZwumymm9psKd1sWpbMps6LMmdTLReTIx4V_wTe5-pgFifOe7pEqu4uOCh8kVOMyUmbXi4FnxBv4ZyrjvrEsn27Q6Ztqf8_on48EZyZuXqCAKtKM9B5CnWE7Uv-KIpv2J0_4EcVP6qBdOWjBSzHxzxKZPeot3MpwtBGOsE3uypw6Fyx3jf0zn6jkA8EXwDPLFxurN38XS-z8YdS0eTCqb06dbMtLty_4p6x1HhpdYCcpLYLVOybCjbWE7wVh7AWsBrC0ZNYuqu6xB18TldYaap6TLlh8R4RrYfSDwZsJrvVlz-Yhso6KL-iIKCy-89_miaWLY8qRikYiu0rxYUg3bNAfnU6TsMFmFav3puNWebPGU_Z_pQkbI8nCulXbos0B4m207nqm3Droj8KGM8cIe2OW193gmCf0zzrtoc8-T5AyMoOBrNc0AsjBUu-8euEIMlVZQnGRQkGlG_cis3Duh6V4ALTPZHrh4cgr7X9uBLbp2WtumOIpHZhcUzWhQV3cYt2PqcPq-sbJggScZt7jUjmsVVkwDIlRRw/https://www.amazon.com/stores/page/F8A7C004-CD87-4C8F-8020-AA93E0FBD67E/?_encoding=UTF8&store_ref=SB_A0088608THRM1SPEYGRF-A05840451C4IGL2O7TPIB&pd_rd_plhdr=t&aaxitk=354f938160104631068c933532fe3cfd&hsa_cr_id=0&lp_asins=B0DGSNQT7K%2CB0DGL74V18&lp_query=NICET%20fire%20alarm%20level%201&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb1_bkgd&pd_rd_w=SlM6L&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=DPZ54FB3BTR5D2XP9PNH&pd_rd_wg=OdhAh&pd_rd_r=dc0438be-e06b-4bdf-a97f-204e1cf9bf9e
+                      - link [ref=e1668] [cursor=pointer]:
+                        - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JKwezhjJo5A0kK5WHzq-vmUAAAGf6pSPYwEAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDEgICDiuLJH/clv1c_ek-wBPHzIkbXTlcnUgNkjUm3BgYXvZ5foXFxMOpVkq3pCyuTIMpvqIVI4Gp5HQXhRRQZ_yFPl_Gv7mqKBpARkaXr5rY7vbI_FRZVZqpJjul8gjS_Y2lkknGtr6m1oGTBB9j5fpAwTMmXaJsHpPDku_E4-tH0xhXsgjTw45eqy5vfqUudHe711th8-p5K-xg6pULk_lfNVVj5DSS8ME7-62YbnTx1lmw1moXtyIm8DS7pdVVrb51YEsWn2-IfJ5wx-cJv6I5wWwjKo0MqwVqQtkripIKmCb8cHcwJq0bKkfKkaMK0smx07uf14qSdcPGCAM0hKzsqhatsKKe7p-O3BFZzNINFd7I8czVflWS5XmdcY68GkgGGLVQ9OU8YSsj85oDd4eaOR6_QkFK0NzgigRV4sCxTsMMi4EuGZtXV2FAG0H7Qu9cbEYvDm5S01vB_bYr14HHTCN9CG-rBydtq1sznxhW3bEa1jQaDQIYCbFotdfcG0dD1IGnh6f3HxqoERZg3XezkpCJWcdtI_ZBpTl8RhIAGcHAdfAlAVwEo-_xRTdh_mMi1Yv_FquEetEhWhIFMuwusYCcvJnNfE3CUrAFTPR6EJEn76tkLnFo9AmIIxjvmF3bf02xHVz964gL1KtOKSbJ1CD-8QD4eDAdetMYxEYE3E6X97cyAvY-n0pZLnyjEjfOdwWvl_JGQqkEZud26NRcWg6p1bYWJpq7802LQz5o_LNQN80QtlN-ahfZF4DkZ1EUm3LQ9rtjJJjma-9TGeo5kQvlw-kPfwSIPA5HS9cqHE4jky-JFGZ7MpUvwzbPYsGtUOAhnZn_nkyqt8YfFejcMJjf2960j42l_usjS6aEKH70IOwOZa84Y3HhMuVsNnAKyKNcfAL9e7RjCkopCI6JtcGkM1mPHn76uccJsJQi6qtNFAXqIUXx0lHBa_OKvkp6o2gQdKEnF-ijQaqtErBWrXcClvm75JJ8W7CM-isQyGvYuvQ-wLypq-81n72YelaIo8Q-EdGmcKh8AMsPiGLzM9RbRWEVWq3mqBCLk7Umnu7YReg21yiLSaWRRDAZVpGeb11JJ1kF2XhHGTtmXrv737h-0UhMs150DZnsswGagIN-v1Hve9dtNgPG_rGuKH6Hs1bpvwg-FaPsWTgdG9nEhGoXEh5u2KOw58OhGX0MudZwumymm9psKd1sWpbMps6LMmdTLReTIx4V_wTe5-pgFifOe7pEqu4uOCh8kVOMyUmbXi4FnxBv4ZyrjvrEsn27Q6Ztqf8_on48EZyZuXqCAKtKM9B5CnWE7Uv-KIpv2J0_4EcVP6qBdOWjBSzHxzxKZPeot3MpwtBGOsE3uypw6Fyx3jf0zn6jkA8EXwDPLFxurN38XS-z8YdS0eTCqb06dbMtLty_4p6x1HhpdYCcpLYLVOybCjbWE7wVh7AWsBrC0ZNYuqu6xB18TldYaap6TLlh8R4RrYfSDwZsJrvVlz-Yhso6KL-iIKCy-89_miaWLY8qRikYiu0rxYUg3bNAfnU6TsMFmFav3puNWebPGU_Z_pQkbI8nCulXbos0B4m207nqm3Droj8KGM8cIe2OW193gmCf0zzrtoc8-T5AyMoOBrNc0AsjBUu-8euEIMlVZQnGRQkGlG_cis3Duh6V4ALTPZHrh4cgr7X9uBLbp2WtumOIpHZhcUzWhQV3cYt2PqcPq-sbJggScZt7jUjmsVVkwDIlRRw/https://www.amazon.com/stores/page/F8A7C004-CD87-4C8F-8020-AA93E0FBD67E/?_encoding=UTF8&store_ref=SB_A0088608THRM1SPEYGRF-A05840451C4IGL2O7TPIB&pd_rd_plhdr=t&aaxitk=354f938160104631068c933532fe3cfd&hsa_cr_id=0&lp_asins=B0DGSNQT7K%2CB0DGL74V18&lp_query=NICET%20fire%20alarm%20level%201&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb1_ls&pd_rd_w=SlM6L&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=DPZ54FB3BTR5D2XP9PNH&pd_rd_wg=OdhAh&pd_rd_r=dc0438be-e06b-4bdf-a97f-204e1cf9bf9e
+                        - img "SITERWELL" [ref=e1669]
+                      - generic [ref=e1671]:
+                        - generic [ref=e1672]:
+                          - link [ref=e1673] [cursor=pointer]:
+                            - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JKwezhjJo5A0kK5WHzq-vmUAAAGf6pSPYwEAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDEgICDiuLJH/clv1c_ek-wBPHzIkbXTlcnUgNkjUm3BgYXvZ5foXFxMOpVkq3pCyuTIMpvqIVI4Gp5HQXhRRQZ_yFPl_Gv7mqKBpARkaXr5rY7vbI_FRZVZqpJjul8gjS_Y2lkknGtr6m1oGTBB9j5fpAwTMmXaJsHpPDku_E4-tH0xhXsgjTw45eqy5vfqUudHe711th8-p5K-xg6pULk_lfNVVj5DSS8ME7-62YbnTx1lmw1moXtyIm8DS7pdVVrb51YEsWn2-IfJ5wx-cJv6I5wWwjKo0MqwVqQtkripIKmCb8cHcwJq0bKkfKkaMK0smx07uf14qSdcPGCAM0hKzsqhatsKKe7p-O3BFZzNINFd7I8czVflWS5XmdcY68GkgGGLVQ9OU8YSsj85oDd4eaOR6_QkFK0NzgigRV4sCxTsMMi4EuGZtXV2FAG0H7Qu9cbEYvDm5S01vB_bYr14HHTCN9CG-rBydtq1sznxhW3bEa1jQaDQIYCbFotdfcG0dD1IGnh6f3HxqoERZg3XezkpCJWcdtI_ZBpTl8RhIAGcHAdfAlAVwEo-_xRTdh_mMi1Yv_FquEetEhWhIFMuwusYCcvJnNfE3CUrAFTPR6EJEn76tkLnFo9AmIIxjvmF3bf02xHVz964gL1KtOKSbJ1CD-8QD4eDAdetMYxEYE3E6X97cyAvY-n0pZLnyjEjfOdwWvl_JGQqkEZud26NRcWg6p1bYWJpq7802LQz5o_LNQN80QtlN-ahfZF4DkZ1EUm3LQ9rtjJJjma-9TGeo5kQvlw-kPfwSIPA5HS9cqHE4jky-JFGZ7MpUvwzbPYsGtUOAhnZn_nkyqt8YfFejcMJjf2960j42l_usjS6aEKH70IOwOZa84Y3HhMuVsNnAKyKNcfAL9e7RjCkopCI6JtcGkM1mPHn76uccJsJQi6qtNFAXqIUXx0lHBa_OKvkp6o2gQdKEnF-ijQaqtErBWrXcClvm75JJ8W7CM-isQyGvYuvQ-wLypq-81n72YelaIo8Q-EdGmcKh8AMsPiGLzM9RbRWEVWq3mqBCLk7Umnu7YReg21yiLSaWRRDAZVpGeb11JJ1kF2XhHGTtmXrv737h-0UhMs150DZnsswGagIN-v1Hve9dtNgPG_rGuKH6Hs1bpvwg-FaPsWTgdG9nEhGoXEh5u2KOw58OhGX0MudZwumymm9psKd1sWpbMps6LMmdTLReTIx4V_wTe5-pgFifOe7pEqu4uOCh8kVOMyUmbXi4FnxBv4ZyrjvrEsn27Q6Ztqf8_on48EZyZuXqCAKtKM9B5CnWE7Uv-KIpv2J0_4EcVP6qBdOWjBSzHxzxKZPeot3MpwtBGOsE3uypw6Fyx3jf0zn6jkA8EXwDPLFxurN38XS-z8YdS0eTCqb06dbMtLty_4p6x1HhpdYCcpLYLVOybCjbWE7wVh7AWsBrC0ZNYuqu6xB18TldYaap6TLlh8R4RrYfSDwZsJrvVlz-Yhso6KL-iIKCy-89_miaWLY8qRikYiu0rxYUg3bNAfnU6TsMFmFav3puNWebPGU_Z_pQkbI8nCulXbos0B4m207nqm3Droj8KGM8cIe2OW193gmCf0zzrtoc8-T5AyMoOBrNc0AsjBUu-8euEIMlVZQnGRQkGlG_cis3Duh6V4ALTPZHrh4cgr7X9uBLbp2WtumOIpHZhcUzWhQV3cYt2PqcPq-sbJggScZt7jUjmsVVkwDIlRRw/https://www.amazon.com/stores/page/F8A7C004-CD87-4C8F-8020-AA93E0FBD67E/?_encoding=UTF8&store_ref=SB_A0088608THRM1SPEYGRF-A05840451C4IGL2O7TPIB&pd_rd_plhdr=t&aaxitk=354f938160104631068c933532fe3cfd&hsa_cr_id=0&lp_asins=B0DGSNQT7K%2CB0DGL74V18&lp_query=NICET%20fire%20alarm%20level%201&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb1_bkgd&pd_rd_w=SlM6L&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=DPZ54FB3BTR5D2XP9PNH&pd_rd_wg=OdhAh&pd_rd_r=dc0438be-e06b-4bdf-a97f-204e1cf9bf9e
+                          - link [ref=e1674] [cursor=pointer]:
+                            - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JKwezhjJo5A0kK5WHzq-vmUAAAGf6pSPYwEAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDEgICDiuLJH/clv1c_ek-wBPHzIkbXTlcnUgNkjUm3BgYXvZ5foXFxMOpVkq3pCyuTIMpvqIVI4Gp5HQXhRRQZ_yFPl_Gv7mqKBpARkaXr5rY7vbI_FRZVZqpJjul8gjS_Y2lkknGtr6m1oGTBB9j5fpAwTMmXaJsHpPDku_E4-tH0xhXsgjTw45eqy5vfqUudHe711th8-p5K-xg6pULk_lfNVVj5DSS8ME7-62YbnTx1lmw1moXtyIm8DS7pdVVrb51YEsWn2-IfJ5wx-cJv6I5wWwjKo0MqwVqQtkripIKmCb8cHcwJq0bKkfKkaMK0smx07uf14qSdcPGCAM0hKzsqhatsKKe7p-O3BFZzNINFd7I8czVflWS5XmdcY68GkgGGLVQ9OU8YSsj85oDd4eaOR6_QkFK0NzgigRV4sCxTsMMi4EuGZtXV2FAG0H7Qu9cbEYvDm5S01vB_bYr14HHTCN9CG-rBydtq1sznxhW3bEa1jQaDQIYCbFotdfcG0dD1IGnh6f3HxqoERZg3XezkpCJWcdtI_ZBpTl8RhIAGcHAdfAlAVwEo-_xRTdh_mMi1Yv_FquEetEhWhIFMuwusYCcvJnNfE3CUrAFTPR6EJEn76tkLnFo9AmIIxjvmF3bf02xHVz964gL1KtOKSbJ1CD-8QD4eDAdetMYxEYE3E6X97cyAvY-n0pZLnyjEjfOdwWvl_JGQqkEZud26NRcWg6p1bYWJpq7802LQz5o_LNQN80QtlN-ahfZF4DkZ1EUm3LQ9rtjJJjma-9TGeo5kQvlw-kPfwSIPA5HS9cqHE4jky-JFGZ7MpUvwzbPYsGtUOAhnZn_nkyqt8YfFejcMJjf2960j42l_usjS6aEKH70IOwOZa84Y3HhMuVsNnAKyKNcfAL9e7RjCkopCI6JtcGkM1mPHn76uccJsJQi6qtNFAXqIUXx0lHBa_OKvkp6o2gQdKEnF-ijQaqtErBWrXcClvm75JJ8W7CM-isQyGvYuvQ-wLypq-81n72YelaIo8Q-EdGmcKh8AMsPiGLzM9RbRWEVWq3mqBCLk7Umnu7YReg21yiLSaWRRDAZVpGeb11JJ1kF2XhHGTtmXrv737h-0UhMs150DZnsswGagIN-v1Hve9dtNgPG_rGuKH6Hs1bpvwg-FaPsWTgdG9nEhGoXEh5u2KOw58OhGX0MudZwumymm9psKd1sWpbMps6LMmdTLReTIx4V_wTe5-pgFifOe7pEqu4uOCh8kVOMyUmbXi4FnxBv4ZyrjvrEsn27Q6Ztqf8_on48EZyZuXqCAKtKM9B5CnWE7Uv-KIpv2J0_4EcVP6qBdOWjBSzHxzxKZPeot3MpwtBGOsE3uypw6Fyx3jf0zn6jkA8EXwDPLFxurN38XS-z8YdS0eTCqb06dbMtLty_4p6x1HhpdYCcpLYLVOybCjbWE7wVh7AWsBrC0ZNYuqu6xB18TldYaap6TLlh8R4RrYfSDwZsJrvVlz-Yhso6KL-iIKCy-89_miaWLY8qRikYiu0rxYUg3bNAfnU6TsMFmFav3puNWebPGU_Z_pQkbI8nCulXbos0B4m207nqm3Droj8KGM8cIe2OW193gmCf0zzrtoc8-T5AyMoOBrNc0AsjBUu-8euEIMlVZQnGRQkGlG_cis3Duh6V4ALTPZHrh4cgr7X9uBLbp2WtumOIpHZhcUzWhQV3cYt2PqcPq-sbJggScZt7jUjmsVVkwDIlRRw/https://www.amazon.com/stores/page/F8A7C004-CD87-4C8F-8020-AA93E0FBD67E/?_encoding=UTF8&store_ref=SB_A0088608THRM1SPEYGRF-A05840451C4IGL2O7TPIB&pd_rd_plhdr=t&aaxitk=354f938160104631068c933532fe3cfd&hsa_cr_id=0&lp_asins=B0DGSNQT7K%2CB0DGL74V18&lp_query=NICET%20fire%20alarm%20level%201&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb1_logo&pd_rd_w=SlM6L&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=DPZ54FB3BTR5D2XP9PNH&pd_rd_wg=OdhAh&pd_rd_r=dc0438be-e06b-4bdf-a97f-204e1cf9bf9e
+                            - img "SITERWELL" [ref=e1676]
+                        - generic [ref=e1677]:
+                          - link [ref=e1678] [cursor=pointer]:
+                            - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JKwezhjJo5A0kK5WHzq-vmUAAAGf6pSPYwEAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDEgICDiuLJH/clv1c_ek-wBPHzIkbXTlcnUgNkjUm3BgYXvZ5foXFxMOpVkq3pCyuTIMpvqIVI4Gp5HQXhRRQZ_yFPl_Gv7mqKBpARkaXr5rY7vbI_FRZVZqpJjul8gjS_Y2lkknGtr6m1oGTBB9j5fpAwTMmXaJsHpPDku_E4-tH0xhXsgjTw45eqy5vfqUudHe711th8-p5K-xg6pULk_lfNVVj5DSS8ME7-62YbnTx1lmw1moXtyIm8DS7pdVVrb51YEsWn2-IfJ5wx-cJv6I5wWwjKo0MqwVqQtkripIKmCb8cHcwJq0bKkfKkaMK0smx07uf14qSdcPGCAM0hKzsqhatsKKe7p-O3BFZzNINFd7I8czVflWS5XmdcY68GkgGGLVQ9OU8YSsj85oDd4eaOR6_QkFK0NzgigRV4sCxTsMMi4EuGZtXV2FAG0H7Qu9cbEYvDm5S01vB_bYr14HHTCN9CG-rBydtq1sznxhW3bEa1jQaDQIYCbFotdfcG0dD1IGnh6f3HxqoERZg3XezkpCJWcdtI_ZBpTl8RhIAGcHAdfAlAVwEo-_xRTdh_mMi1Yv_FquEetEhWhIFMuwusYCcvJnNfE3CUrAFTPR6EJEn76tkLnFo9AmIIxjvmF3bf02xHVz964gL1KtOKSbJ1CD-8QD4eDAdetMYxEYE3E6X97cyAvY-n0pZLnyjEjfOdwWvl_JGQqkEZud26NRcWg6p1bYWJpq7802LQz5o_LNQN80QtlN-ahfZF4DkZ1EUm3LQ9rtjJJjma-9TGeo5kQvlw-kPfwSIPA5HS9cqHE4jky-JFGZ7MpUvwzbPYsGtUOAhnZn_nkyqt8YfFejcMJjf2960j42l_usjS6aEKH70IOwOZa84Y3HhMuVsNnAKyKNcfAL9e7RjCkopCI6JtcGkM1mPHn76uccJsJQi6qtNFAXqIUXx0lHBa_OKvkp6o2gQdKEnF-ijQaqtErBWrXcClvm75JJ8W7CM-isQyGvYuvQ-wLypq-81n72YelaIo8Q-EdGmcKh8AMsPiGLzM9RbRWEVWq3mqBCLk7Umnu7YReg21yiLSaWRRDAZVpGeb11JJ1kF2XhHGTtmXrv737h-0UhMs150DZnsswGagIN-v1Hve9dtNgPG_rGuKH6Hs1bpvwg-FaPsWTgdG9nEhGoXEh5u2KOw58OhGX0MudZwumymm9psKd1sWpbMps6LMmdTLReTIx4V_wTe5-pgFifOe7pEqu4uOCh8kVOMyUmbXi4FnxBv4ZyrjvrEsn27Q6Ztqf8_on48EZyZuXqCAKtKM9B5CnWE7Uv-KIpv2J0_4EcVP6qBdOWjBSzHxzxKZPeot3MpwtBGOsE3uypw6Fyx3jf0zn6jkA8EXwDPLFxurN38XS-z8YdS0eTCqb06dbMtLty_4p6x1HhpdYCcpLYLVOybCjbWE7wVh7AWsBrC0ZNYuqu6xB18TldYaap6TLlh8R4RrYfSDwZsJrvVlz-Yhso6KL-iIKCy-89_miaWLY8qRikYiu0rxYUg3bNAfnU6TsMFmFav3puNWebPGU_Z_pQkbI8nCulXbos0B4m207nqm3Droj8KGM8cIe2OW193gmCf0zzrtoc8-T5AyMoOBrNc0AsjBUu-8euEIMlVZQnGRQkGlG_cis3Duh6V4ALTPZHrh4cgr7X9uBLbp2WtumOIpHZhcUzWhQV3cYt2PqcPq-sbJggScZt7jUjmsVVkwDIlRRw/https://www.amazon.com/stores/page/F8A7C004-CD87-4C8F-8020-AA93E0FBD67E/?_encoding=UTF8&store_ref=SB_A0088608THRM1SPEYGRF-A05840451C4IGL2O7TPIB&pd_rd_plhdr=t&aaxitk=354f938160104631068c933532fe3cfd&hsa_cr_id=0&lp_asins=B0DGSNQT7K%2CB0DGL74V18&lp_query=NICET%20fire%20alarm%20level%201&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb1_bkgd&pd_rd_w=SlM6L&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=DPZ54FB3BTR5D2XP9PNH&pd_rd_wg=OdhAh&pd_rd_r=dc0438be-e06b-4bdf-a97f-204e1cf9bf9e
+                          - link "SITERWELL Plug in Carbon Monoxide Detector" [ref=e1679] [cursor=pointer]:
+                            - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JKwezhjJo5A0kK5WHzq-vmUAAAGf6pSPYwEAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDEgICDiuLJH/clv1c_ek-wBPHzIkbXTlcnUgNkjUm3BgYXvZ5foXFxMOpVkq3pCyuTIMpvqIVI4Gp5HQXhRRQZ_yFPl_Gv7mqKBpARkaXr5rY7vbI_FRZVZqpJjul8gjS_Y2lkknGtr6m1oGTBB9j5fpAwTMmXaJsHpPDku_E4-tH0xhXsgjTw45eqy5vfqUudHe711th8-p5K-xg6pULk_lfNVVj5DSS8ME7-62YbnTx1lmw1moXtyIm8DS7pdVVrb51YEsWn2-IfJ5wx-cJv6I5wWwjKo0MqwVqQtkripIKmCb8cHcwJq0bKkfKkaMK0smx07uf14qSdcPGCAM0hKzsqhatsKKe7p-O3BFZzNINFd7I8czVflWS5XmdcY68GkgGGLVQ9OU8YSsj85oDd4eaOR6_QkFK0NzgigRV4sCxTsMMi4EuGZtXV2FAG0H7Qu9cbEYvDm5S01vB_bYr14HHTCN9CG-rBydtq1sznxhW3bEa1jQaDQIYCbFotdfcG0dD1IGnh6f3HxqoERZg3XezkpCJWcdtI_ZBpTl8RhIAGcHAdfAlAVwEo-_xRTdh_mMi1Yv_FquEetEhWhIFMuwusYCcvJnNfE3CUrAFTPR6EJEn76tkLnFo9AmIIxjvmF3bf02xHVz964gL1KtOKSbJ1CD-8QD4eDAdetMYxEYE3E6X97cyAvY-n0pZLnyjEjfOdwWvl_JGQqkEZud26NRcWg6p1bYWJpq7802LQz5o_LNQN80QtlN-ahfZF4DkZ1EUm3LQ9rtjJJjma-9TGeo5kQvlw-kPfwSIPA5HS9cqHE4jky-JFGZ7MpUvwzbPYsGtUOAhnZn_nkyqt8YfFejcMJjf2960j42l_usjS6aEKH70IOwOZa84Y3HhMuVsNnAKyKNcfAL9e7RjCkopCI6JtcGkM1mPHn76uccJsJQi6qtNFAXqIUXx0lHBa_OKvkp6o2gQdKEnF-ijQaqtErBWrXcClvm75JJ8W7CM-isQyGvYuvQ-wLypq-81n72YelaIo8Q-EdGmcKh8AMsPiGLzM9RbRWEVWq3mqBCLk7Umnu7YReg21yiLSaWRRDAZVpGeb11JJ1kF2XhHGTtmXrv737h-0UhMs150DZnsswGagIN-v1Hve9dtNgPG_rGuKH6Hs1bpvwg-FaPsWTgdG9nEhGoXEh5u2KOw58OhGX0MudZwumymm9psKd1sWpbMps6LMmdTLReTIx4V_wTe5-pgFifOe7pEqu4uOCh8kVOMyUmbXi4FnxBv4ZyrjvrEsn27Q6Ztqf8_on48EZyZuXqCAKtKM9B5CnWE7Uv-KIpv2J0_4EcVP6qBdOWjBSzHxzxKZPeot3MpwtBGOsE3uypw6Fyx3jf0zn6jkA8EXwDPLFxurN38XS-z8YdS0eTCqb06dbMtLty_4p6x1HhpdYCcpLYLVOybCjbWE7wVh7AWsBrC0ZNYuqu6xB18TldYaap6TLlh8R4RrYfSDwZsJrvVlz-Yhso6KL-iIKCy-89_miaWLY8qRikYiu0rxYUg3bNAfnU6TsMFmFav3puNWebPGU_Z_pQkbI8nCulXbos0B4m207nqm3Droj8KGM8cIe2OW193gmCf0zzrtoc8-T5AyMoOBrNc0AsjBUu-8euEIMlVZQnGRQkGlG_cis3Duh6V4ALTPZHrh4cgr7X9uBLbp2WtumOIpHZhcUzWhQV3cYt2PqcPq-sbJggScZt7jUjmsVVkwDIlRRw/https://www.amazon.com/stores/page/F8A7C004-CD87-4C8F-8020-AA93E0FBD67E/?_encoding=UTF8&store_ref=SB_A0088608THRM1SPEYGRF-A05840451C4IGL2O7TPIB&pd_rd_plhdr=t&aaxitk=354f938160104631068c933532fe3cfd&hsa_cr_id=0&lp_asins=B0DGSNQT7K%2CB0DGL74V18&lp_query=NICET%20fire%20alarm%20level%201&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb1_hl&pd_rd_w=SlM6L&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=DPZ54FB3BTR5D2XP9PNH&pd_rd_wg=OdhAh&pd_rd_r=dc0438be-e06b-4bdf-a97f-204e1cf9bf9e
+                            - generic [ref=e1681]:
+                              - generic [ref=e1682]: SITERWELL Plug in Carbon Monoxide Detector
+                              - generic [ref=e1683]: SITERWELL Plug in Carbon Monoxide Detector
+          - generic [ref=e1689]:
+            - heading "Need help?" [level=2] [ref=e1692]
+            - generic [ref=e1693]:
+              - link "Visit the help section" [ref=e1694] [cursor=pointer]:
+                - /url: /gp/help/customer/display.html?nodeId=468556
+              - text: or
+              - link "contact us" [ref=e1695] [cursor=pointer]:
+                - /url: /gp/help/customer/contact-us
+        - link "Go back to filtering menu" [ref=e1696] [cursor=pointer]:
+          - /url: "#s-skipLinkTargetForFilterOptions"
+      - generic [ref=e1698]:
+        - link "Skip to main search results" [ref=e1699] [cursor=pointer]:
+          - /url: "#s-skipLinkTargetForMainSearchResults"
+        - generic [ref=e1705]:
+          - group [ref=e1706]:
+            - heading "Customer Reviews" [level=2] [ref=e1707]
+            - list "Customer Reviews" [ref=e1708]:
+              - listitem [ref=e1709]:
+                - link "Apply 4 Stars & Up filter to narrow results" [ref=e1712] [cursor=pointer]:
+                  - /url: /s?k=NICET+fire+alarm+level+1&i=stripbooks&rh=n%3A283155%2Cp_72%3A1250221011&dc&qid=1786347031&rnid=1250219011&ref=sr_nr_p_72_1&ds=v1%3AmXR1zJGCf6GaWOKDeDxODP5mUlNkDQaI1gqkvTQ3x7Y
+                  - generic [ref=e1713]: 4 Stars
+                  - text: "& Up"
+          - group [ref=e1715]:
+            - heading "Condition" [level=2] [ref=e1716]
+            - list "Condition" [ref=e1717]:
+              - listitem [ref=e1718]:
+                - link "New" [ref=e1720] [cursor=pointer]:
+                  - /url: /s?k=NICET+fire+alarm+level+1&i=stripbooks&rh=n%3A283155%2Cp_n_condition-type%3A1294423011&dc&qid=1786347031&rnid=1294421011&ref=sr_nr_p_n_condition-type_1&ds=v1%3A4ijiN9nzRwXWnmRy6t5YV8oHYQ1p%2FUsRmIlNzayVsLI
+              - listitem [ref=e1721]:
+                - link "Used" [ref=e1723] [cursor=pointer]:
+                  - /url: /s?k=NICET+fire+alarm+level+1&i=stripbooks&rh=n%3A283155%2Cp_n_condition-type%3A1294425011&dc&qid=1786347031&rnid=1294421011&ref=sr_nr_p_n_condition-type_2&ds=v1%3AvSRFTRuvXtKEvqUynR2ru7eZPjUckIIZkjmQOl1eoH8
+          - group [ref=e1724]:
+            - heading "Deals & Discounts" [level=2] [ref=e1725]
+            - list "Deals & Discounts" [ref=e1726]:
+              - listitem [ref=e1727]:
+                - link "All Discounts" [ref=e1729] [cursor=pointer]:
+                  - /url: /s?k=NICET+fire+alarm+level+1&i=stripbooks&rh=n%3A283155%2Cp_n_deal_type%3A23566065011&dc&qid=1786347031&rnid=23566063011&ref=sr_nr_p_n_deal_type_1&ds=v1%3A59%2BcJkbJqRcrGr7Yx2QAxM1cZR7MFIzayAG1GZd5XYI
+          - group [ref=e1730]:
+            - heading "Series Status" [level=2] [ref=e1731]
+            - list "Series Status" [ref=e1732]:
+              - listitem [ref=e1733]:
+                - link "In a Series" [ref=e1735] [cursor=pointer]:
+                  - /url: /s?k=NICET+fire+alarm+level+1&i=stripbooks&rh=n%3A283155%2Cp_n_feature_twenty-four_browse-bin%3A122131750011&dc&qid=1786347031&rnid=122131749011&ref=sr_nr_p_n_feature_twenty-four_browse-bin_1&ds=v1%3AB%2BmCNsbH3UeseZOP9vVbIWZ8zW5MgfmJciiCZsS8u5U
+              - listitem [ref=e1736]:
+                - link "Not in a Series" [ref=e1738] [cursor=pointer]:
+                  - /url: /s?k=NICET+fire+alarm+level+1&i=stripbooks&rh=n%3A283155%2Cp_n_feature_twenty-four_browse-bin%3A122131752011&dc&qid=1786347031&rnid=122131749011&ref=sr_nr_p_n_feature_twenty-four_browse-bin_2&ds=v1%3AsQbnJcG%2FYmBIzSVukruF%2FtkDEgKciH6Ol3xf5EuPN%2BU
+          - group [ref=e1739]:
+            - heading "Language" [level=2] [ref=e1740]
+            - list "Language" [ref=e1741]:
+              - listitem [ref=e1742]:
+                - link "Apply English filter to narrow results" [ref=e1744] [cursor=pointer]:
+                  - /url: /s?k=NICET+fire+alarm+level+1&i=stripbooks&rh=n%3A283155%2Cp_n_feature_twenty-five_browse-bin%3A3291437011&dc&qid=1786347031&rnid=3291435011&ref=sr_nr_p_n_feature_twenty-five_browse-bin_1&ds=v1%3Ay7xC4qIDzO1Au5JNf8ymjZZGt5ab43poGtN6dz7JDsc
+                  - checkbox [ref=e1747]
+                  - text: English
+              - listitem [ref=e1749]:
+                - link "Apply Spanish filter to narrow results" [ref=e1751] [cursor=pointer]:
+                  - /url: /s?k=NICET+fire+alarm+level+1&i=stripbooks&rh=n%3A283155%2Cp_n_feature_twenty-five_browse-bin%3A3291439011&dc&qid=1786347031&rnid=3291435011&ref=sr_nr_p_n_feature_twenty-five_browse-bin_2&ds=v1%3A51l2w5pJ2xgKlacpKYPbPCbVBGvVebbTZYwmKRTlRkk
+                  - checkbox [ref=e1754]
+                  - text: Spanish
+          - group [ref=e1756]:
+            - heading "New Releases" [level=2] [ref=e1757]
+            - list "New Releases" [ref=e1758]:
+              - listitem [ref=e1759]:
+                - link "Last 30 days" [ref=e1761] [cursor=pointer]:
+                  - /url: /s?k=NICET+fire+alarm+level+1&i=stripbooks&rh=n%3A283155%2Cp_n_publication_date%3A1250226011&dc&qid=1786347031&rnid=1250225011&ref=sr_nr_p_n_publication_date_1&ds=v1%3AIH4Fqooh%2B6BDdoa7sZDdECXjR1S6DnWuGsbRHorytEU
+              - listitem [ref=e1762]:
+                - link "Last 90 days" [ref=e1764] [cursor=pointer]:
+                  - /url: /s?k=NICET+fire+alarm+level+1&i=stripbooks&rh=n%3A283155%2Cp_n_publication_date%3A1250227011&dc&qid=1786347031&rnid=1250225011&ref=sr_nr_p_n_publication_date_2&ds=v1%3AuFRQisFTL3mcueQhXhR7O0oQ8oyZutgfixyADl87rS0
+          - group [ref=e1765]:
+            - heading "Kindle Unlimited" [level=2] [ref=e1766]
+            - list "Kindle Unlimited" [ref=e1767]:
+              - listitem [ref=e1768]:
+                - link "Apply Kindle Unlimited Eligible filter to narrow results" [ref=e1770] [cursor=pointer]:
+                  - /url: /s?k=NICET+fire+alarm+level+1&i=stripbooks&rh=n%3A283155%2Cp_n_feature_twenty_browse-bin%3A13054657011&dc&qid=1786347031&rnid=13054642011&ref=sr_nr_p_n_feature_twenty_browse-bin_1&ds=v1%3A8Eq7lMiqc3Q9sWAVSDHYtGl97OhTVq3kV%2BAB52BgqZA
+                  - checkbox [ref=e1773]
+                  - text: Kindle Unlimited Eligible
+          - group [ref=e1775]:
+            - heading "Format" [level=2] [ref=e1776]
+            - list "Format" [ref=e1777]:
+              - listitem [ref=e1778]:
+                - link "Paperback" [ref=e1780] [cursor=pointer]:
+                  - /url: /s?k=NICET+fire+alarm+level+1&i=stripbooks&rh=n%3A283155%2Cp_n_feature_browse-bin%3A2656022011&dc&qid=1786347031&rnid=618072011&ref=sr_nr_p_n_feature_browse-bin_1&ds=v1%3A1l0QtD9Ve0Tj4TMh9CvpX7l6lOE%2BH0Zpr5Pmed6SjC0
+              - listitem [ref=e1781]:
+                - link "Kindle Edition" [ref=e1783] [cursor=pointer]:
+                  - /url: /s?k=NICET+fire+alarm+level+1&i=stripbooks&rh=n%3A283155%2Cp_n_feature_browse-bin%3A618073011&dc&qid=1786347031&rnid=618072011&ref=sr_nr_p_n_feature_browse-bin_2&ds=v1%3An0bH8y%2BOFEfEw4Mb0uQ2%2F1f44w2SpCUe3VOR3zs6QZk
+              - listitem [ref=e1784]:
+                - link "Large Print" [ref=e1786] [cursor=pointer]:
+                  - /url: /s?k=NICET+fire+alarm+level+1&i=stripbooks&rh=n%3A283155%2Cp_n_feature_browse-bin%3A14725254011&dc&qid=1786347031&rnid=618072011&ref=sr_nr_p_n_feature_browse-bin_3&ds=v1%3A9CkUdtl9A967gr2a%2BushLnt9IoyzA6CsHEH2zyEq0eQ
+              - listitem [ref=e1787]:
+                - link "Hardcover" [ref=e1789] [cursor=pointer]:
+                  - /url: /s?k=NICET+fire+alarm+level+1&i=stripbooks&rh=n%3A283155%2Cp_n_feature_browse-bin%3A2656020011&dc&qid=1786347031&rnid=618072011&ref=sr_nr_p_n_feature_browse-bin_4&ds=v1%3Ag1y98jZqFnkPL19IVG1DNjHA2t54bZIYxLxrvWnIO4c
+              - listitem [ref=e1790]:
+                - link "Audible Audiobook" [ref=e1792] [cursor=pointer]:
+                  - /url: /s?k=NICET+fire+alarm+level+1&i=stripbooks&rh=n%3A283155%2Cp_n_feature_browse-bin%3A1240885011&dc&qid=1786347031&rnid=618072011&ref=sr_nr_p_n_feature_browse-bin_5&ds=v1%3AxhOi9Jl7xwLo3JPC6ZY5UO%2BVkzQGYG8kc10vndLPONU
+              - listitem [ref=e1793]:
+                - link "Spiral-bound" [ref=e1795] [cursor=pointer]:
+                  - /url: /s?k=NICET+fire+alarm+level+1&i=stripbooks&rh=n%3A283155%2Cp_n_feature_browse-bin%3A23488071011&dc&qid=1786347031&rnid=618072011&ref=sr_nr_p_n_feature_browse-bin_6&ds=v1%3AOFje5Vi93KGSoTyYfvivDdmB42k4OMu0lgbtYtod%2FMA
+          - group [ref=e1796]:
+            - heading "Word Wise" [level=2] [ref=e1797]
+            - list "Word Wise" [ref=e1798]:
+              - listitem [ref=e1799]:
+                - link "Apply Word Wise Enabled filter to narrow results" [ref=e1801] [cursor=pointer]:
+                  - /url: /s?k=NICET+fire+alarm+level+1&i=stripbooks&rh=n%3A283155%2Cp_n_special_occasion_browse-bin%3A10152212011&dc&qid=1786347031&rnid=10152211011&ref=sr_nr_p_n_special_occasion_browse-bin_1&ds=v1%3Au6yAEn9csOCkVe0yna5jtuOHOmIESZthJ44mQO0jCas
+                  - checkbox [ref=e1804]
+                  - text: Word Wise Enabled
+          - group [ref=e1806]:
+            - heading "Department" [level=2] [ref=e1807]
+            - list "Department" [ref=e1808]:
+              - listitem [ref=e1809]:
+                - link "Any Department" [ref=e1811] [cursor=pointer]:
+                  - /url: /s?k=NICET+fire+alarm+level+1&dc&qid=1786347031&ref=sr_ex_n_0&ds=v1%3AtgXhTu45O7hRfaOZtvBsQ%2FdxLYyAe2KKX2KDgPIvJao
+              - list
+              - listitem [ref=e1813]:
+                - generic [ref=e1814]: Books
+              - list [ref=e1815]:
+                - listitem [ref=e1816]:
+                  - link "Arts & Photography" [ref=e1818] [cursor=pointer]:
+                    - /url: /s?k=NICET+fire+alarm+level+1&i=stripbooks&rh=n%3A283155%2Cn%3A1&dc&qid=1786347031&rnid=283155&ref=sr_nr_n_1&ds=v1%3Ay2zmRiIOmiuqvkfp7JYwqHvniC2bvZRw6ejCEJP9SjQ
+                - list
+                - listitem [ref=e1819]:
+                  - link "Biographies & Memoirs" [ref=e1821] [cursor=pointer]:
+                    - /url: /s?k=NICET+fire+alarm+level+1&i=stripbooks&rh=n%3A283155%2Cn%3A2&dc&qid=1786347031&rnid=283155&ref=sr_nr_n_2&ds=v1%3A%2Fyjbk7l3QwBpeAAgPj3it4pJqpndlYZCKlC8uBTLDJI
+                - list
+                - listitem [ref=e1822]:
+                  - link "Business & Money" [ref=e1824] [cursor=pointer]:
+                    - /url: /s?k=NICET+fire+alarm+level+1&i=stripbooks&rh=n%3A283155%2Cn%3A3&dc&qid=1786347031&rnid=283155&ref=sr_nr_n_3&ds=v1%3AtzJbc4hzI%2BB2fLWWXjHl2Rpgq0uXRsN60wlbYjerW30
+                - list
+                - listitem [ref=e1825]:
+                  - link "Calendars" [ref=e1827] [cursor=pointer]:
+                    - /url: /s?k=NICET+fire+alarm+level+1&i=stripbooks&rh=n%3A283155%2Cn%3A3248857011&dc&qid=1786347031&rnid=283155&ref=sr_nr_n_4&ds=v1%3AW75VEFZ2HC91d%2BoYcMDLumtAZGZ0KZS5Bq6x3YphQTo
+                - list
+                - listitem [ref=e1828]:
+                  - link "Children's Books" [ref=e1830] [cursor=pointer]:
+                    - /url: /s?k=NICET+fire+alarm+level+1&i=stripbooks&rh=n%3A283155%2Cn%3A4&dc&qid=1786347031&rnid=283155&ref=sr_nr_n_5&ds=v1%3Ajlgm4kYVTRwDYhiEClaSSLEOcrVRjLeXHB3h%2FtRjalE
+                - list
+                - listitem [ref=e1831]:
+                  - link "Comics & Graphic Novels" [ref=e1833] [cursor=pointer]:
+                    - /url: /s?k=NICET+fire+alarm+level+1&i=stripbooks&rh=n%3A283155%2Cn%3A4366&dc&qid=1786347031&rnid=283155&ref=sr_nr_n_6&ds=v1%3AkHZbHmehBfukOQpYmfJNlx4lTE%2FGrBlB91iNqf4jJBk
+                - list
+                - listitem [ref=e1834]:
+                  - link "Computers & Technology" [ref=e1836] [cursor=pointer]:
+                    - /url: /s?k=NICET+fire+alarm+level+1&i=stripbooks&rh=n%3A283155%2Cn%3A5&dc&qid=1786347031&rnid=283155&ref=sr_nr_n_7&ds=v1%3AefWQEVrO%2FDoxUZ%2BL7XrNA7widdU1eKVUqV6yVrurdXI
+                - list
+                - listitem [ref=e1837]:
+                  - link "Cookbooks, Food & Wine" [ref=e1839] [cursor=pointer]:
+                    - /url: /s?k=NICET+fire+alarm+level+1&i=stripbooks&rh=n%3A283155%2Cn%3A6&dc&qid=1786347031&rnid=283155&ref=sr_nr_n_8&ds=v1%3A1LmPzE5NTE65lx4Xu%2B%2BMwtmmKbHgucLleKA9iKvCLkg
+                - list
+                - listitem [ref=e1840]:
+                  - link "Crafts, Hobbies & Home" [ref=e1842] [cursor=pointer]:
+                    - /url: /s?k=NICET+fire+alarm+level+1&i=stripbooks&rh=n%3A283155%2Cn%3A48&dc&qid=1786347031&rnid=283155&ref=sr_nr_n_9&ds=v1%3AKiQVCGh%2BMC5UR2XZMI4Qi0W8hD%2FO3yh3%2BfjIGjjZmyU
+                - list
+                - listitem [ref=e1843]:
+                  - link "Education & Teaching" [ref=e1845] [cursor=pointer]:
+                    - /url: /s?k=NICET+fire+alarm+level+1&i=stripbooks&rh=n%3A283155%2Cn%3A8975347011&dc&qid=1786347031&rnid=283155&ref=sr_nr_n_10&ds=v1%3A1iVDweIvWyC0ywaWBn4Dlh6EdVR1e%2B24S2CMOltFCBg
+                - list
+                - listitem [ref=e1846]:
+                  - link "Engineering & Transportation" [ref=e1848] [cursor=pointer]:
+                    - /url: /s?k=NICET+fire+alarm+level+1&i=stripbooks&rh=n%3A283155%2Cn%3A173507&dc&qid=1786347031&rnid=283155&ref=sr_nr_n_11&ds=v1%3AmMaJpI7He6LklonXubVz9GC4DNbj7oz7bvIc7SUgwSQ
+                - list
+                - listitem [ref=e1849]:
+                  - link "Health, Fitness & Dieting" [ref=e1851] [cursor=pointer]:
+                    - /url: /s?k=NICET+fire+alarm+level+1&i=stripbooks&rh=n%3A283155%2Cn%3A10&dc&qid=1786347031&rnid=283155&ref=sr_nr_n_12&ds=v1%3AWFEiPATOJ%2Bl2%2BMyyJT7%2FbroKaa6yeRlkqr%2Fv50kZ3oM
+                - list
+                - listitem [ref=e1852]:
+                  - link "History" [ref=e1854] [cursor=pointer]:
+                    - /url: /s?k=NICET+fire+alarm+level+1&i=stripbooks&rh=n%3A283155%2Cn%3A9&dc&qid=1786347031&rnid=283155&ref=sr_nr_n_13&ds=v1%3Acy4XBTk%2BoJygfi2oryZq4bep9XXCdzdtdGPBYLPKXW4
+                - list
+                - listitem [ref=e1855]:
+                  - link "Humor & Entertainment" [ref=e1857] [cursor=pointer]:
+                    - /url: /s?k=NICET+fire+alarm+level+1&i=stripbooks&rh=n%3A283155%2Cn%3A86&dc&qid=1786347031&rnid=283155&ref=sr_nr_n_14&ds=v1%3AifLkBHoP5NFVC6GtNjgructTbsYczF0IZYZkt30ydh8
+                - list
+                - listitem [ref=e1858]:
+                  - link "Law" [ref=e1860] [cursor=pointer]:
+                    - /url: /s?k=NICET+fire+alarm+level+1&i=stripbooks&rh=n%3A283155%2Cn%3A10777&dc&qid=1786347031&rnid=283155&ref=sr_nr_n_15&ds=v1%3AF8VnEC%2BYbhkhsBnclZ%2FdgN0gL05baZZzZC38QTCx2XU
+                - list
+                - listitem [ref=e1861]:
+                  - link "LGBTQ+ Books" [ref=e1863] [cursor=pointer]:
+                    - /url: /s?k=NICET+fire+alarm+level+1&i=stripbooks&rh=n%3A283155%2Cn%3A301889&dc&qid=1786347031&rnid=283155&ref=sr_nr_n_16&ds=v1%3AW8T%2B%2F4%2BWn1rxifIrhLtcUBpcfhjSzQ9Hkm61op1fVvY
+                - list
+                - listitem [ref=e1864]:
+                  - link "Literature & Fiction" [ref=e1866] [cursor=pointer]:
+                    - /url: /s?k=NICET+fire+alarm+level+1&i=stripbooks&rh=n%3A283155%2Cn%3A17&dc&qid=1786347031&rnid=283155&ref=sr_nr_n_17&ds=v1%3AimjNOkX9KvOYnIGYoZ0LKAgLTWlDYW5mmdoUtamEaCo
+                - list
+                - listitem [ref=e1867]:
+                  - link "Medical Books" [ref=e1869] [cursor=pointer]:
+                    - /url: /s?k=NICET+fire+alarm+level+1&i=stripbooks&rh=n%3A283155%2Cn%3A173514&dc&qid=1786347031&rnid=283155&ref=sr_nr_n_18&ds=v1%3AXjZJEmeyiRYoI73WqTwAGiqGrx5rMHvhXPWGkoq9BHE
+                - list
+                - listitem [ref=e1870]:
+                  - link "Mystery, Thriller & Suspense" [ref=e1872] [cursor=pointer]:
+                    - /url: /s?k=NICET+fire+alarm+level+1&i=stripbooks&rh=n%3A283155%2Cn%3A18&dc&qid=1786347031&rnid=283155&ref=sr_nr_n_19&ds=v1%3AyTsgNSpMbym56L2TwsuNjyijdnBatZY%2BJK0t2EpMO8Q
+                - list
+                - listitem [ref=e1873]:
+                  - link "Parenting & Relationships" [ref=e1875] [cursor=pointer]:
+                    - /url: /s?k=NICET+fire+alarm+level+1&i=stripbooks&rh=n%3A283155%2Cn%3A20&dc&qid=1786347031&rnid=283155&ref=sr_nr_n_20&ds=v1%3Agn89gwUC0saAwmq%2BSVgiPjSc6cO7X9st4tMtPMzm2s4
+                - list
+                - listitem [ref=e1876]:
+                  - link "Politics & Social Sciences" [ref=e1878] [cursor=pointer]:
+                    - /url: /s?k=NICET+fire+alarm+level+1&i=stripbooks&rh=n%3A283155%2Cn%3A3377866011&dc&qid=1786347031&rnid=283155&ref=sr_nr_n_21&ds=v1%3ADGd91KkeS8pdBXb8PgFCV0x45pykGb%2BPRRahmT3Mvw0
+                - list
+                - listitem [ref=e1879]:
+                  - link "Reference" [ref=e1881] [cursor=pointer]:
+                    - /url: /s?k=NICET+fire+alarm+level+1&i=stripbooks&rh=n%3A283155%2Cn%3A21&dc&qid=1786347031&rnid=283155&ref=sr_nr_n_22&ds=v1%3AwiNVnfEV49Cwhtro699%2FU2b0yd440UFN%2F64d%2FjADSYM
+                - list
+                - listitem [ref=e1882]:
+                  - link "Religion & Spirituality" [ref=e1884] [cursor=pointer]:
+                    - /url: /s?k=NICET+fire+alarm+level+1&i=stripbooks&rh=n%3A283155%2Cn%3A22&dc&qid=1786347031&rnid=283155&ref=sr_nr_n_23&ds=v1%3AcXBKjLoeoiquxme4YrEwbAbEjv4KcUXQkJ2Z%2FEsDU8g
+                - list
+                - listitem [ref=e1885]:
+                  - link "Romance" [ref=e1887] [cursor=pointer]:
+                    - /url: /s?k=NICET+fire+alarm+level+1&i=stripbooks&rh=n%3A283155%2Cn%3A23&dc&qid=1786347031&rnid=283155&ref=sr_nr_n_24&ds=v1%3AgHShglbycEX9zjJx2B2aJTcwRsJMx9WacxOnbbM%2FOBA
+                - list
+                - listitem [ref=e1888]:
+                  - link "Science & Math" [ref=e1890] [cursor=pointer]:
+                    - /url: /s?k=NICET+fire+alarm+level+1&i=stripbooks&rh=n%3A283155%2Cn%3A75&dc&qid=1786347031&rnid=283155&ref=sr_nr_n_25&ds=v1%3AXX%2BpNQpWKPOGRrCfc9ME1nnTbSiGrIMJ7MbQaZyC%2FLg
+                - list
+                - listitem [ref=e1891]:
+                  - link "Science Fiction & Fantasy" [ref=e1893] [cursor=pointer]:
+                    - /url: /s?k=NICET+fire+alarm+level+1&i=stripbooks&rh=n%3A283155%2Cn%3A25&dc&qid=1786347031&rnid=283155&ref=sr_nr_n_26&ds=v1%3AbdfnUb6Op2%2Fh0vEKqVUGv7W5TUGtLdxXaQR07BXI7Eg
+                - list
+                - listitem [ref=e1894]:
+                  - link "Self-Help" [ref=e1896] [cursor=pointer]:
+                    - /url: /s?k=NICET+fire+alarm+level+1&i=stripbooks&rh=n%3A283155%2Cn%3A4736&dc&qid=1786347031&rnid=283155&ref=sr_nr_n_27&ds=v1%3AJ1gdfpf2SM2VPl5pY38yuRElt0M8bS%2BusaLUcuETF3U
+                - list
+                - listitem [ref=e1897]:
+                  - link "Sports & Outdoors" [ref=e1899] [cursor=pointer]:
+                    - /url: /s?k=NICET+fire+alarm+level+1&i=stripbooks&rh=n%3A283155%2Cn%3A26&dc&qid=1786347031&rnid=283155&ref=sr_nr_n_28&ds=v1%3A9wHyYC%2BOXNSnNlztQgnqOLyp0e1j2No1%2BCbbvy%2Bs4mQ
+                - list
+                - listitem [ref=e1900]:
+                  - link "Teen & Young Adult" [ref=e1902] [cursor=pointer]:
+                    - /url: /s?k=NICET+fire+alarm+level+1&i=stripbooks&rh=n%3A283155%2Cn%3A28&dc&qid=1786347031&rnid=283155&ref=sr_nr_n_29&ds=v1%3AJmdrnYWqiK9kLOKXQ3p8RRMg7NGjxz7TUmDaMZz37Ho
+                - list
+                - listitem [ref=e1903]:
+                  - link "Test Preparation" [ref=e1905] [cursor=pointer]:
+                    - /url: /s?k=NICET+fire+alarm+level+1&i=stripbooks&rh=n%3A283155%2Cn%3A5267710011&dc&qid=1786347031&rnid=283155&ref=sr_nr_n_30&ds=v1%3AoLIrb1JuUp2KyYFaksN0Q3HueaIsBftV2AxjgFV%2Fb%2BQ
+                - list
+                - listitem [ref=e1906]:
+                  - link "Travel" [ref=e1908] [cursor=pointer]:
+                    - /url: /s?k=NICET+fire+alarm+level+1&i=stripbooks&rh=n%3A283155%2Cn%3A27&dc&qid=1786347031&rnid=283155&ref=sr_nr_n_31&ds=v1%3Aa7IKtp1qLsQkmMXU0wVZPNLIEflSLh2kkEZYM%2F7tiEU
+                - list
+  - complementary "Your recently viewed items and featured recommendations"
+  - generic [ref=e1909]:
+    - button "Back to top" [ref=e1910] [cursor=pointer]
+    - generic [ref=e1912]:
+      - generic [ref=e1913]:
+        - heading "Get to Know Us" [level=6] [ref=e1914]
+        - list [ref=e1915]:
+          - listitem [ref=e1916]:
+            - link "Careers" [ref=e1917] [cursor=pointer]:
+              - /url: https://www.amazon.jobs
+          - listitem [ref=e1918]:
+            - link "Blog" [ref=e1919] [cursor=pointer]:
+              - /url: https://blog.aboutamazon.com/?utm_source=gateway&utm_medium=footer
+          - listitem [ref=e1920]:
+            - link "About Amazon" [ref=e1921] [cursor=pointer]:
+              - /url: https://www.aboutamazon.com/?utm_source=gateway&utm_medium=footer
+          - listitem [ref=e1922]:
+            - link "Investor Relations" [ref=e1923] [cursor=pointer]:
+              - /url: https://www.amazon.com/ir
+          - listitem [ref=e1924]:
+            - link "Amazon Devices" [ref=e1925] [cursor=pointer]:
+              - /url: /gp/browse.html?node=2102313011&ref_=footer_devices
+          - listitem [ref=e1926]:
+            - link "Amazon Science" [ref=e1927] [cursor=pointer]:
+              - /url: https://www.amazon.science
+      - generic [ref=e1929]:
+        - heading "Make Money with Us" [level=6] [ref=e1930]
+        - list [ref=e1931]:
+          - listitem [ref=e1932]:
+            - link "Sell products on Amazon" [ref=e1933] [cursor=pointer]:
+              - /url: https://services.amazon.com/sell.html?ld=AZFSSOA&ref_=footer_soa
+          - listitem [ref=e1934]:
+            - link "Sell on Amazon Business" [ref=e1935] [cursor=pointer]:
+              - /url: https://services.amazon.com/amazon-business.html?ld=usb2bunifooter&ref_=footer_b2b
+          - listitem [ref=e1936]:
+            - link "Sell apps on Amazon" [ref=e1937] [cursor=pointer]:
+              - /url: https://developer.amazon.com
+          - listitem [ref=e1938]:
+            - link "Become an Affiliate" [ref=e1939] [cursor=pointer]:
+              - /url: https://affiliate-program.amazon.com/
+          - listitem [ref=e1940]:
+            - link "Advertise Your Products" [ref=e1941] [cursor=pointer]:
+              - /url: https://advertising.amazon.com/?ref=ext_amzn_ftr
+          - listitem [ref=e1942]:
+            - link "Self-Publish with Us" [ref=e1943] [cursor=pointer]:
+              - /url: /gp/seller-account/mm-summary-page.html?ld=AZFooterSelfPublish&topic=200260520&ref_=footer_publishing
+          - listitem [ref=e1944]:
+            - link "Host an Amazon Hub" [ref=e1945] [cursor=pointer]:
+              - /url: https://go.thehub-amazon.com/amazon-hub-locker
+          - listitem [ref=e1946]:
+            - text: ›
+            - link "See More Make Money with Us" [ref=e1947] [cursor=pointer]:
+              - /url: /b/?node=18190131011&ld=AZUSSOA-seemore&ref_=footer_seemore
+      - generic [ref=e1949]:
+        - heading "Amazon Payment Products" [level=6] [ref=e1950]
+        - list [ref=e1951]:
+          - listitem [ref=e1952]:
+            - link "Amazon Business Card" [ref=e1953] [cursor=pointer]:
+              - /url: /dp/B07984JN3L?plattr=ACOMFO&ie=UTF-8
+          - listitem [ref=e1954]:
+            - link "Shop with Points" [ref=e1955] [cursor=pointer]:
+              - /url: /gp/browse.html?node=16218619011&ref_=footer_swp
+          - listitem [ref=e1956]:
+            - link "Reload Your Balance" [ref=e1957] [cursor=pointer]:
+              - /url: /dp/B0CHTVMXZJ?th=1?ref_=footer_reload_us
+          - listitem [ref=e1958]:
+            - link "Amazon Currency Converter" [ref=e1959] [cursor=pointer]:
+              - /url: /gp/browse.html?node=388305011&ref_=footer_tfx
+      - generic [ref=e1961]:
+        - heading "Let Us Help You" [level=6] [ref=e1962]
+        - list [ref=e1963]:
+          - listitem [ref=e1964]:
+            - link "Your Account" [ref=e1965] [cursor=pointer]:
+              - /url: https://www.amazon.com/gp/css/homepage.html?ref_=footer_ya
+          - listitem [ref=e1966]:
+            - link "Your Orders" [ref=e1967] [cursor=pointer]:
+              - /url: https://www.amazon.com/gp/css/order-history?ref_=footer_yo
+          - listitem [ref=e1968]:
+            - link "Shipping Rates & Policies" [ref=e1969] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?nodeId=468520&ref_=footer_shiprates
+          - listitem [ref=e1970]:
+            - link "Returns & Replacements" [ref=e1971] [cursor=pointer]:
+              - /url: /gp/css/returns/homepage.html?ref_=footer_hy_f_4
+          - listitem [ref=e1972]:
+            - link "Manage Your Content and Devices" [ref=e1973] [cursor=pointer]:
+              - /url: /gp/digital/fiona/manage?ref_=footer_myk
+          - listitem [ref=e1974]:
+            - link "Help" [ref=e1975] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?nodeId=508510&ref_=footer_gw_m_b_he
+    - generic [ref=e1977]:
+      - link "Amazon US Home" [ref=e1980] [cursor=pointer]:
+        - /url: /?ref_=footer_logo
+      - generic [ref=e1983]:
+        - generic [ref=e1984]:
+          - link "Choose a language for shopping. Current selection is English." [ref=e1985] [cursor=pointer]:
+            - /url: /customer-preferences/edit?ie=UTF8&preferencesReturnUrl=%2F&ref_=footer_lang
+            - generic [ref=e1987]: English
+          - button "Expand to Change Language or Country" [ref=e1988] [cursor=pointer]
+        - link "₹ INR - Indian Rupee" [ref=e1989] [cursor=pointer]:
+          - /url: /customer-preferences/edit?ie=UTF8&ref_=footer_cop&preferencesReturnUrl=%2Fs%3Fk%3DNICET%2Bfire%2Balarm%2Blevel%2B1%26i%3Dstripbookss
+          - generic [ref=e1990]: ₹
+          - generic [ref=e1991]: INR - Indian Rupee
+        - button "Choose a country/region for shopping. The current selection is United States." [ref=e1992] [cursor=pointer]:
+          - generic [ref=e1994]: United States
+    - navigation "More on Amazon" [ref=e1995]:
+      - generic "More on Amazon" [ref=e1996]:
+        - list [ref=e1997]:
+          - listitem [ref=e1998]:
+            - link [ref=e1999] [cursor=pointer]:
+              - /url: https://music.amazon.com?ref=dm_aff_amz_com
+              - heading "Amazon Music" [level=5] [ref=e2000]
+              - generic [ref=e2001]: Stream millionsof songs
+          - listitem [ref=e2002]
+          - listitem [ref=e2003]:
+            - link [ref=e2004] [cursor=pointer]:
+              - /url: https://advertising.amazon.com/?ref=footer_advtsing_amzn_com
+              - heading "Amazon Ads" [level=5] [ref=e2005]
+              - generic [ref=e2006]: Reach customerswherever theyspend their time
+          - listitem [ref=e2007]
+          - listitem [ref=e2008]:
+            - link [ref=e2009] [cursor=pointer]:
+              - /url: https://www.6pm.com
+              - heading "6pm" [level=5] [ref=e2010]
+              - generic [ref=e2011]: Score dealson fashion brands
+          - listitem [ref=e2012]
+          - listitem [ref=e2013]:
+            - link [ref=e2014] [cursor=pointer]:
+              - /url: https://www.abebooks.com
+              - heading "AbeBooks" [level=5] [ref=e2015]
+              - generic [ref=e2016]: Books, art& collectibles
+          - listitem [ref=e2017]
+          - listitem [ref=e2018]:
+            - link [ref=e2019] [cursor=pointer]:
+              - /url: https://www.acx.com/
+              - heading "ACX" [level=5] [ref=e2020]
+              - generic [ref=e2021]: Audiobook PublishingMade Easy
+          - listitem [ref=e2022]
+          - listitem [ref=e2023]:
+            - link "Sell on Amazon Start a Selling Account" [ref=e2024] [cursor=pointer]:
+              - /url: https://sell.amazon.com/?ld=AZUSSOA-footer-aff&ref_=footer_sell
+              - heading "Sell on Amazon" [level=5] [ref=e2025]
+              - generic [ref=e2026]: Start a Selling Account
+          - listitem [ref=e2027]
+          - listitem [ref=e2028]:
+            - link [ref=e2029] [cursor=pointer]:
+              - /url: https://www.veeqo.com/?utm_source=amazon&utm_medium=website&utm_campaign=footer
+              - heading "Veeqo" [level=5] [ref=e2030]
+              - generic [ref=e2031]: Shipping SoftwareInventory Management
+        - list [ref=e2032]:
+          - listitem [ref=e2033]:
+            - link [ref=e2034] [cursor=pointer]:
+              - /url: /business?ref_=footer_retail_b2b
+              - heading "Amazon Business" [level=5] [ref=e2035]
+              - generic [ref=e2036]: Everything ForYour Business
+          - listitem [ref=e2037]
+          - listitem [ref=e2038]:
+            - link [ref=e2039] [cursor=pointer]:
+              - /url: /gp/browse.html?node=20338496011&ref_=footer_amazonglobal
+              - heading "AmazonGlobal" [level=5] [ref=e2040]
+              - generic [ref=e2041]: Ship OrdersInternationally
+          - listitem [ref=e2042]
+          - listitem [ref=e2043]:
+            - link [ref=e2044] [cursor=pointer]:
+              - /url: https://aws.amazon.com/what-is-cloud-computing/?sc_channel=EL&sc_campaign=amazonfooter
+              - heading "Amazon Web Services" [level=5] [ref=e2045]
+              - generic [ref=e2046]: Scalable CloudComputing Services
+          - listitem [ref=e2047]
+          - listitem [ref=e2048]:
+            - link [ref=e2049] [cursor=pointer]:
+              - /url: https://www.audible.com
+              - heading "Audible" [level=5] [ref=e2050]
+              - generic [ref=e2051]: Listen to Books & OriginalAudio Performances
+          - listitem [ref=e2052]
+          - listitem [ref=e2053]:
+            - link [ref=e2054] [cursor=pointer]:
+              - /url: https://www.boxofficemojo.com/?ref_=amzn_nav_ftr
+              - heading "Box Office Mojo" [level=5] [ref=e2055]
+              - generic [ref=e2056]: Find MovieBox Office Data
+          - listitem [ref=e2057]
+          - listitem [ref=e2058]:
+            - link [ref=e2059] [cursor=pointer]:
+              - /url: https://www.goodreads.com
+              - heading "Goodreads" [level=5] [ref=e2060]
+              - generic [ref=e2061]: Book reviews& recommendations
+          - listitem [ref=e2062]
+          - listitem [ref=e2063]:
+            - link [ref=e2064] [cursor=pointer]:
+              - /url: https://www.imdb.com
+              - heading "IMDb" [level=5] [ref=e2065]
+              - generic [ref=e2066]: Movies, TV& Celebrities
+        - list [ref=e2067]:
+          - listitem [ref=e2068]:
+            - link [ref=e2069] [cursor=pointer]:
+              - /url: https://pro.imdb.com?ref_=amzn_nav_ftr
+              - heading "IMDbPro" [level=5] [ref=e2070]
+              - generic [ref=e2071]: Get Info EntertainmentProfessionals Need
+          - listitem [ref=e2072]
+          - listitem [ref=e2073]:
+            - link [ref=e2074] [cursor=pointer]:
+              - /url: https://kdp.amazon.com
+              - heading "Kindle Direct Publishing" [level=5] [ref=e2075]
+              - generic [ref=e2076]: Indie Digital & Print PublishingMade Easy
+          - listitem [ref=e2077]
+          - listitem [ref=e2078]:
+            - link [ref=e2079] [cursor=pointer]:
+              - /url: https://videodirect.amazon.com/home/landing
+              - heading "Prime Video Direct" [level=5] [ref=e2080]
+              - generic [ref=e2081]: Video DistributionMade Easy
+          - listitem [ref=e2082]
+          - listitem [ref=e2083]:
+            - link [ref=e2084] [cursor=pointer]:
+              - /url: https://www.shopbop.com
+              - heading "Shopbop" [level=5] [ref=e2085]
+              - generic [ref=e2086]: DesignerFashion Brands
+          - listitem [ref=e2087]
+          - listitem [ref=e2088]:
+            - link [ref=e2089] [cursor=pointer]:
+              - /url: https://www.woot.com/
+              - heading "Woot!" [level=5] [ref=e2090]
+              - generic [ref=e2091]: Deals and Shenanigans
+          - listitem [ref=e2092]
+          - listitem [ref=e2093]:
+            - link [ref=e2094] [cursor=pointer]:
+              - /url: https://www.zappos.com
+              - heading "Zappos" [level=5] [ref=e2095]
+              - generic [ref=e2096]: Shoes &Clothing
+          - listitem [ref=e2097]
+          - listitem [ref=e2098]:
+            - link [ref=e2099] [cursor=pointer]:
+              - /url: https://ring.com
+              - heading "Ring" [level=5] [ref=e2100]
+              - generic [ref=e2101]: Smart HomeSecurity Systems
+        - list [ref=e2102]:
+          - listitem [ref=e2103]
+          - listitem [ref=e2104]
+          - listitem [ref=e2105]:
+            - link [ref=e2106] [cursor=pointer]:
+              - /url: https://eero.com/
+              - heading "eero WiFi" [level=5] [ref=e2107]
+              - generic [ref=e2108]: Stream 4K Videoin Every Room
+          - listitem [ref=e2109]
+          - listitem [ref=e2110]:
+            - link [ref=e2111] [cursor=pointer]:
+              - /url: https://blinkforhome.com/?ref=nav_footer
+              - heading "Blink" [level=5] [ref=e2112]
+              - generic [ref=e2113]: Smart Securityfor Every Home
+          - listitem [ref=e2114]
+          - listitem [ref=e2115]:
+            - link [ref=e2116] [cursor=pointer]:
+              - /url: https://shop.ring.com/pages/neighbors-app
+              - heading "Neighbors App" [level=5] [ref=e2117]
+              - generic [ref=e2118]: Real-Time Crime& Safety Alerts
+          - listitem [ref=e2119]
+          - listitem [ref=e2120]:
+            - link "PillPack Pharmacy Simplified" [ref=e2121] [cursor=pointer]:
+              - /url: https://www.pillpack.com
+              - heading "PillPack" [level=5] [ref=e2122]
+              - generic [ref=e2123]: Pharmacy Simplified
+          - listitem [ref=e2124]
+          - listitem [ref=e2125]
+          - listitem [ref=e2126]
+          - listitem [ref=e2127]
+    - generic [ref=e2128]:
+      - list [ref=e2129]:
+        - listitem [ref=e2130]:
+          - link "Conditions of Use" [ref=e2131] [cursor=pointer]:
+            - /url: /gp/help/customer/display.html?nodeId=508088&ref_=footer_cou
+        - listitem [ref=e2132]:
+          - link "Privacy Notice" [ref=e2133] [cursor=pointer]:
+            - /url: /gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ&ref_=footer_privacy
+        - listitem [ref=e2134]:
+          - link "Consumer Health Data Privacy Disclosure" [ref=e2135] [cursor=pointer]:
+            - /url: /gp/help/customer/display.html?ie=UTF8&nodeId=TnACMrGVghHocjL8KB&ref_=footer_consumer_health_data_privacy
+        - listitem [ref=e2136]:
+          - link "Your Ads Privacy Choices" [ref=e2137] [cursor=pointer]:
+            - /url: /privacyprefs?ref_=footer_iba
+        - listitem [ref=e2138]
+      - generic [ref=e2140]: © 1996-2026, Amazon.com, Inc. or its affiliates

@@ -1,0 +1,1587 @@
+- generic [active] [ref=f8e1]:
+  - generic [ref=f8e2]:
+    - navigation "Shortcuts menu" [ref=f8e3]:
+      - heading "Skip to" [level=2] [ref=f8e4]
+      - list "Skip to" [ref=f8e5]:
+        - listitem [ref=f8e6]:
+          - link "main content" [ref=f8e7] [cursor=pointer]:
+            - /url: "#skippedLink"
+            - text: Main content
+        - listitem [ref=f8e8]:
+          - link "Results" [ref=f8e9] [cursor=pointer]:
+            - /url: .s-asin a:has(h2)
+        - listitem [ref=f8e10]:
+          - link "Filters" [ref=f8e11] [cursor=pointer]:
+            - /url: "#s-refinements > div.a-section > div:first-child"
+      - separator [ref=f8e12]
+      - heading "Keyboard shortcuts" [level=2] [ref=f8e13]
+      - list "Keyboard shortcuts" [ref=f8e14]:
+        - listitem [ref=f8e15]:
+          - link "Search, alt, forward slash" [ref=f8e16] [cursor=pointer]:
+            - /url: javascript:void(0)
+            - generic [ref=f8e17]:
+              - generic [ref=f8e18]: Search
+              - generic [ref=f8e19]:
+                - generic [ref=f8e20]: alt
+                - generic [ref=f8e21]: +
+                - generic [ref=f8e22]: /
+        - listitem [ref=f8e23]:
+          - link "Cart, shift, alt, c" [ref=f8e24] [cursor=pointer]:
+            - /url: javascript:void(0)
+            - generic [ref=f8e25]:
+              - generic [ref=f8e26]: Cart
+              - generic [ref=f8e27]:
+                - generic [ref=f8e28]: shift
+                - generic [ref=f8e29]: +
+                - generic [ref=f8e30]: alt
+                - generic [ref=f8e31]: +
+                - generic [ref=f8e32]: C
+        - listitem [ref=f8e33]:
+          - link "Home, shift, alt, h" [ref=f8e34] [cursor=pointer]:
+            - /url: javascript:void(0)
+            - generic [ref=f8e35]:
+              - generic [ref=f8e36]: Home
+              - generic [ref=f8e37]:
+                - generic [ref=f8e38]: shift
+                - generic [ref=f8e39]: +
+                - generic [ref=f8e40]: alt
+                - generic [ref=f8e41]: +
+                - generic [ref=f8e42]: H
+        - listitem [ref=f8e43]:
+          - link "Your orders, shift, alt, o" [ref=f8e44] [cursor=pointer]:
+            - /url: javascript:void(0)
+            - generic [ref=f8e45]:
+              - generic [ref=f8e46]: Orders
+              - generic [ref=f8e47]:
+                - generic [ref=f8e48]: shift
+                - generic [ref=f8e49]: +
+                - generic [ref=f8e50]: alt
+                - generic [ref=f8e51]: +
+                - generic [ref=f8e52]: O
+        - listitem [ref=f8e53]:
+          - button "Show/hide shortcuts, shift, alt, z" [ref=f8e54] [cursor=pointer]:
+            - generic [ref=f8e55]:
+              - generic [ref=f8e56]: Show/Hide shortcuts
+              - generic [ref=f8e57]:
+                - generic [ref=f8e58]: shift
+                - generic [ref=f8e59]: +
+                - generic [ref=f8e60]: alt
+                - generic [ref=f8e61]: +
+                - generic [ref=f8e62]: Z
+      - generic [ref=f8e63]: To move between items, use your keyboard's up or down arrows.
+    - banner [ref=f8e69]:
+      - navigation "Primary" [ref=f8e70]:
+        - generic [ref=f8e71]:
+          - generic [ref=f8e72]:
+            - link "Amazon" [ref=f8e74] [cursor=pointer]:
+              - /url: /ref=nav_logo
+            - button "Deliver to India" [ref=f8e77] [cursor=pointer]:
+              - generic [ref=f8e79]:
+                - generic [ref=f8e80]: Deliver to
+                - generic [ref=f8e81]: India
+          - search [ref=f8e84]:
+            - generic [ref=f8e87]:
+              - generic [ref=f8e88]: Books
+              - combobox "Select the department you want to search in" [ref=f8e91] [cursor=pointer]:
+                - option "All Departments"
+                - option "Arts & Crafts"
+                - option "Automotive"
+                - option "Baby"
+                - option "Beauty & Personal Care"
+                - option "Books" [selected]
+                - option "Boys' Fashion"
+                - option "Computers"
+                - option "Deals"
+                - option "Digital Music"
+                - option "Electronics"
+                - option "Girls' Fashion"
+                - option "Health & Household"
+                - option "Home & Kitchen"
+                - option "Industrial & Scientific"
+                - option "Kindle Store"
+                - option "Luggage"
+                - option "Men's Fashion"
+                - option "Movies & TV"
+                - option "Music, CDs & Vinyl"
+                - option "Pet Supplies"
+                - option "Prime Video"
+                - option "Software"
+                - option "Sports & Outdoors"
+                - option "Tools & Home Improvement"
+                - option "Toys & Games"
+                - option "Video Games"
+                - option "Women's Fashion"
+            - searchbox "Search Amazon" [ref=f8e94]: ICC building inspector certification exam
+            - generic "Go" [ref=f8e97] [cursor=pointer]:
+              - button "Go" [ref=f8e98]
+          - generic [ref=f8e100]:
+            - generic [ref=f8e101]:
+              - link "Choose a language for shopping in Amazon United States. The current selection is English (EN)." [ref=f8e102] [cursor=pointer]:
+                - /url: /customer-preferences/edit?ie=UTF8&preferencesReturnUrl=%2F&ref_=topnav_lang_ais
+                - generic [ref=f8e105]:
+                  - img "United States" [ref=f8e106]
+                  - generic [ref=f8e107]: EN
+              - button "Expand to Change Language or Country" [ref=f8e108] [cursor=pointer]
+            - generic [ref=f8e109]:
+              - link "Hello, sign in Account & Lists" [ref=f8e110] [cursor=pointer]:
+                - /url: https://www.amazon.com/ap/signin?openid.return_to=https%3A%2F%2Fwww.amazon.com%2Fs%3Fk%3DICC%2Bbuilding%2Binspector%2Bcertification%2Bexam%26i%3Dstripbooks%26ref_%3Dnav_ya_signin&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=usflex&openid.mode=checkid_setup&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0
+                - generic [ref=f8e111]: Hello, sign in
+                - generic [ref=f8e113]: Account & Lists
+              - button "Expand Account and Lists" [ref=f8e114] [cursor=pointer]
+            - link "Returns & Orders" [ref=f8e115] [cursor=pointer]:
+              - /url: /gp/css/order-history?ref_=nav_orders_first
+              - generic [ref=f8e116]: Returns
+              - generic [ref=f8e117]: "& Orders"
+            - link "0 items in cart" [ref=f8e118] [cursor=pointer]:
+              - /url: /gp/cart/view.html?ref_=nav_cart
+              - generic [ref=f8e119]: "0"
+        - generic [ref=f8e125]:
+          - link "Sign in" [ref=f8e126] [cursor=pointer]:
+            - /url: https://www.amazon.com/ap/signin?openid.return_to=https%3A%2F%2Fwww.amazon.com%2Fs%3Fk%3DICC%2Bbuilding%2Binspector%2Bcertification%2Bexam%26i%3Dstripbooks%26ref_%3Dnav_custrec_signin&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=usflex&openid.mode=checkid_setup&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0
+          - generic [ref=f8e128]:
+            - text: New customer?
+            - link "New to Amazon? Start here to create an account" [ref=f8e129] [cursor=pointer]:
+              - /url: https://www.amazon.com/ap/register?openid.return_to=https%3A%2F%2Fwww.amazon.com%2Fs%2F%3F_encoding%3DUTF8%26i%3Dstripbooks%26k%3DICC%2520building%2520inspector%2520certification%2520exam%26ref_%3Dnav_custrec_newcust&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=usflex&openid.mode=checkid_setup&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0
+              - text: Start here.
+        - generic [ref=f8e134]:
+          - button "Open All Categories Menu" [ref=f8e136] [cursor=pointer]:
+            - generic [ref=f8e138]: All
+          - list [ref=f8e142]:
+            - listitem [ref=f8e143]:
+              - link "Today's Deals" [ref=f8e145] [cursor=pointer]:
+                - /url: /gp/goldbox?ref_=nav_cs_gb
+            - listitem [ref=f8e146]:
+              - link "Prime Video" [ref=f8e148] [cursor=pointer]:
+                - /url: /Amazon-Video/b/?ie=UTF8&node=2858778011&ref_=nav_cs_prime_video
+            - listitem [ref=f8e149]:
+              - link "Gift Cards" [ref=f8e151] [cursor=pointer]:
+                - /url: /gift-cards/b/?ie=UTF8&node=2238192011&ref_=nav_cs_gc
+            - listitem [ref=f8e152]:
+              - link "Sell" [ref=f8e154] [cursor=pointer]:
+                - /url: /b/?_encoding=UTF8&ld=AZUSSOA-sell&node=12766669011&ref_=nav_cs_sell
+            - listitem [ref=f8e155]:
+              - link "Customer Service" [ref=f8e157] [cursor=pointer]:
+                - /url: /gp/help/customer/display.html?nodeId=508510&ref_=nav_cs_customerservice
+            - listitem [ref=f8e158]:
+              - link "Registry" [ref=f8e160] [cursor=pointer]:
+                - /url: /gp/browse.html?node=16115931011&ref_=nav_cs_registry
+            - link "Click to call our Disability Customer Support line, or reach us directly at 1-888-283-1678" [ref=f8e161] [cursor=pointer]:
+              - /url: /gp/help/customer/accessibility
+              - text: Disability Customer Support
+        - navigation [ref=f8e167]:
+          - generic [ref=f8e168]:
+            - link "Books" [ref=f8e169] [cursor=pointer]:
+              - /url: /amz-books/store?ref=books_dsk_sn_books-logo-1b731
+              - img "Books" [ref=f8e170]
+            - link "Shop Books" [ref=f8e173] [cursor=pointer]:
+              - /url: /amz-books/store?ref=books_dsk_sn_USF_sb
+            - button "Categories" [ref=f8e175] [cursor=pointer]
+            - button "New & Trending" [ref=f8e178] [cursor=pointer]
+            - button "Deals" [ref=f8e181] [cursor=pointer]
+            - button "More" [ref=f8e184] [cursor=pointer]
+            - button "Your Books" [ref=f8e188] [cursor=pointer]
+        - dialog [ref=f8e190]
+    - generic [ref=f8e192]:
+      - heading [level=1] [ref=f8e195]:
+        - generic [ref=f8e196]:
+          - heading "1-16 of 92 results for \"ICC building inspector certification exam\"" [level=2] [ref=f8e199]
+          - generic [ref=f8e204]:
+            - generic [ref=f8e205]: "Sort by:"
+            - combobox "Sort by:" [ref=f8e206]:
+              - option "Featured" [selected]
+              - 'option "Price: Low to High"'
+              - 'option "Price: High to Low"'
+              - option "Avg. Customer Review"
+              - option "Publication Date"
+              - option "Most reviews"
+              - option "Best Sellers"
+            - generic [ref=f8e207] [cursor=pointer]: Sort by:Featured
+      - generic [ref=f8e211]:
+        - generic [ref=f8e213]:
+          - generic [ref=f8e215]:
+            - generic [ref=f8e217]:
+              - generic [ref=f8e220]:
+                - heading "Results" [level=2] [ref=f8e221]
+                - generic [ref=f8e222]: Check each product page for other buying options.
+              - generic:
+                - list:
+                  - listitem [ref=f8e223]:
+                    - generic [ref=f8e229]:
+                      - link [ref=f8e235] [cursor=pointer]:
+                        - /url: /Residential-Building-Inspector-Exam-2026-2027/dp/B0H7TVC8KG/ref=sr_1_1?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-1
+                      - generic [ref=f8e240]:
+                        - generic [ref=f8e241]:
+                          - link [ref=f8e242] [cursor=pointer]:
+                            - /url: /Residential-Building-Inspector-Exam-2026-2027/dp/B0H7TVC8KG/ref=sr_1_1?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-1
+                            - 'heading "ICC B1 Residential Building Inspector Exam Prep 2026–2027: Complete Study Guide with Practice Questions, Code Navigation Strategies, and Proven Techniques to Help You Pass on Your First Try" [level=2] [ref=f8e243]'
+                          - generic [ref=f8e244]: by Kalina Moorfield | Jul 6, 2026
+                        - generic [ref=f8e248]:
+                          - generic [ref=f8e249]:
+                            - link "Paperback" [ref=f8e251] [cursor=pointer]:
+                              - /url: /Residential-Building-Inspector-Exam-2026-2027/dp/B0H7TVC8KG/ref=sr_1_1?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-1
+                            - generic [ref=f8e253]:
+                              - generic [ref=f8e254]: Price, product page
+                              - link "INR 2,759.21" [ref=f8e255] [cursor=pointer]:
+                                - /url: /Residential-Building-Inspector-Exam-2026-2027/dp/B0H7TVC8KG/ref=sr_1_1?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-1
+                                - generic [ref=f8e256]:
+                                  - generic [ref=f8e257]: INR 2,759.21
+                                  - generic [ref=f8e258]:
+                                    - text: INR
+                                    - generic [ref=f8e259]:
+                                      - text: 2,759
+                                      - generic [ref=f8e260]: .
+                                    - text: "21"
+                          - generic [ref=f8e261]:
+                            - generic [ref=f8e262]: INR 1,189.72 delivery Aug 17 - 21
+                            - generic [ref=f8e268]: Ships to India
+                          - generic [ref=f8e282] [cursor=pointer]:
+                            - button "Add to cart" [ref=f8e283]
+                            - generic [ref=f8e284]: Add to cart
+                          - generic [ref=f8e287]:
+                            - separator [ref=f8e288]
+                            - link "Kindle" [ref=f8e290] [cursor=pointer]:
+                              - /url: /Residential-Building-Inspector-Exam-2026-2027-ebook/dp/B0H7T9TMGS/ref=sr_1_1?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-1
+                            - generic [ref=f8e292]:
+                              - generic [ref=f8e293]: Price, product page
+                              - 'link "INR 950.83 Print List Price: INR 2,759.21 Print List Price: INR 2,759.21" [ref=f8e294] [cursor=pointer]':
+                                - /url: /Residential-Building-Inspector-Exam-2026-2027-ebook/dp/B0H7T9TMGS/ref=sr_1_1?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-1
+                                - generic [ref=f8e295]:
+                                  - generic [ref=f8e296]: INR 950.83
+                                  - generic [ref=f8e297]:
+                                    - text: INR
+                                    - generic [ref=f8e298]:
+                                      - text: "950"
+                                      - generic [ref=f8e299]: .
+                                    - text: "83"
+                                - generic [ref=f8e300]: "Print List Price: INR 2,759.21"
+                                - generic [ref=f8e301]:
+                                  - text: "Print List Price:"
+                                  - generic [ref=f8e302]:
+                                    - generic [ref=f8e303]: INR 2,759.21
+                                    - text: INR2,759.21
+                            - generic [ref=f8e308]: Available instantly
+                  - listitem [ref=f8e311]:
+                    - generic [ref=f8e317]:
+                      - link [ref=f8e323] [cursor=pointer]:
+                        - /url: /Residential-Building-Inspector-Mastery-2026-2027/dp/B0H5FX9L7W/ref=sr_1_2?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-2
+                      - generic [ref=f8e328]:
+                        - generic [ref=f8e329]:
+                          - link [ref=f8e330] [cursor=pointer]:
+                            - /url: /Residential-Building-Inspector-Mastery-2026-2027/dp/B0H5FX9L7W/ref=sr_1_2?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-2
+                            - 'heading "ICC B1 Residential Building Inspector Exam Mastery 2026–2027: The Ultimate with High-Yield Code Review, Real Inspection Scenarios, Practice Questions, Mock Exams & Expert Strategies." [level=2] [ref=f8e331]'
+                          - generic [ref=f8e332]: by Eng. Richard M. White | Jun 14, 2026
+                        - generic [ref=f8e336]:
+                          - generic [ref=f8e337]:
+                            - link "Paperback" [ref=f8e339] [cursor=pointer]:
+                              - /url: /Residential-Building-Inspector-Mastery-2026-2027/dp/B0H5FX9L7W/ref=sr_1_2?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-2
+                            - generic [ref=f8e341]:
+                              - generic [ref=f8e342]: Price, product page
+                              - link "INR 4,472.41" [ref=f8e343] [cursor=pointer]:
+                                - /url: /Residential-Building-Inspector-Mastery-2026-2027/dp/B0H5FX9L7W/ref=sr_1_2?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-2
+                                - generic [ref=f8e344]:
+                                  - generic [ref=f8e345]: INR 4,472.41
+                                  - generic [ref=f8e346]:
+                                    - text: INR
+                                    - generic [ref=f8e347]:
+                                      - text: 4,472
+                                      - generic [ref=f8e348]: .
+                                    - text: "41"
+                          - generic [ref=f8e349]:
+                            - generic [ref=f8e350]: INR 1,213.52 delivery Aug 17 - 21
+                            - generic [ref=f8e356]: Ships to India
+                          - generic [ref=f8e370] [cursor=pointer]:
+                            - button "Add to cart" [ref=f8e371]
+                            - generic [ref=f8e372]: Add to cart
+                  - listitem [ref=f8e375]:
+                    - generic [ref=f8e381]:
+                      - link [ref=f8e387] [cursor=pointer]:
+                        - /url: /Building-Inspector-Certification-Study-2026-2027/dp/B0H7NSMXG3/ref=sr_1_3?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-3
+                      - generic [ref=f8e392]:
+                        - generic [ref=f8e393]:
+                          - link [ref=f8e394] [cursor=pointer]:
+                            - /url: /Building-Inspector-Certification-Study-2026-2027/dp/B0H7NSMXG3/ref=sr_1_3?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-3
+                            - 'heading "Building Inspector Certification Study Guide 2026-2027: Complete Exam Prep Covering Residential and Commercial Building Codes, Inspection Procedures, and Practice Questions" [level=2] [ref=f8e395]'
+                          - generic [ref=f8e396]: by Robert B. Harley | Jul 4, 2026
+                        - generic [ref=f8e400]:
+                          - generic [ref=f8e401]:
+                            - link "Paperback" [ref=f8e403] [cursor=pointer]:
+                              - /url: /Building-Inspector-Certification-Study-2026-2027/dp/B0H7NSMXG3/ref=sr_1_3?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-3
+                            - generic [ref=f8e405]:
+                              - generic [ref=f8e406]: Price, product page
+                              - link "INR 1,713.20" [ref=f8e407] [cursor=pointer]:
+                                - /url: /Building-Inspector-Certification-Study-2026-2027/dp/B0H7NSMXG3/ref=sr_1_3?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-3
+                                - generic [ref=f8e408]:
+                                  - generic [ref=f8e409]: INR 1,713.20
+                                  - generic [ref=f8e410]:
+                                    - text: INR
+                                    - generic [ref=f8e411]:
+                                      - text: 1,713
+                                      - generic [ref=f8e412]: .
+                                    - text: "20"
+                          - generic [ref=f8e413]:
+                            - generic [ref=f8e414]: INR 994.61 delivery Aug 17 - 21
+                            - generic [ref=f8e420]: Ships to India
+                          - generic [ref=f8e434] [cursor=pointer]:
+                            - button "Add to cart" [ref=f8e435]
+                            - generic [ref=f8e436]: Add to cart
+                  - listitem [ref=f8e439]:
+                    - generic [ref=f8e445]:
+                      - link [ref=f8e451] [cursor=pointer]:
+                        - /url: /INTERNATIONAL-RESIDENTIAL-CODE-STUDY-GUIDE/dp/B0FR2ZBQS7/ref=sr_1_4?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-4
+                      - generic [ref=f8e456]:
+                        - generic [ref=f8e457]:
+                          - link [ref=f8e458] [cursor=pointer]:
+                            - /url: /INTERNATIONAL-RESIDENTIAL-CODE-STUDY-GUIDE/dp/B0FR2ZBQS7/ref=sr_1_4?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-4
+                            - 'heading "INTERNATIONAL RESIDENTIAL CODE EXAM STUDY GUIDE: B1 Residential Building Inspector Test Prep with Comprehensive Review Summaries, Mock Exams ... for ICC IRC Certification Success" [level=2] [ref=f8e459]'
+                          - generic [ref=f8e460]: by Frank K. Voss | Sep 13, 2025
+                        - generic [ref=f8e463]:
+                          - text: "5.0"
+                          - button "5.0 out of 5 stars, rating details" [ref=f8e465] [cursor=pointer]:
+                            - generic [ref=f8e466]: 5.0 out of 5 stars
+                          - link "1 ratings" [ref=f8e471] [cursor=pointer]:
+                            - /url: /INTERNATIONAL-RESIDENTIAL-CODE-STUDY-GUIDE/dp/B0FR2ZBQS7/ref=sr_1_4?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-4#customerReviews
+                            - text: (1)
+                        - generic [ref=f8e474]:
+                          - generic [ref=f8e475]:
+                            - link "Paperback" [ref=f8e477] [cursor=pointer]:
+                              - /url: /INTERNATIONAL-RESIDENTIAL-CODE-STUDY-GUIDE/dp/B0FR2ZBQS7/ref=sr_1_4?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-4
+                            - generic [ref=f8e479]:
+                              - generic [ref=f8e480]: Price, product page
+                              - link "INR 3,968.92" [ref=f8e481] [cursor=pointer]:
+                                - /url: /INTERNATIONAL-RESIDENTIAL-CODE-STUDY-GUIDE/dp/B0FR2ZBQS7/ref=sr_1_4?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-4
+                                - generic [ref=f8e482]:
+                                  - generic [ref=f8e483]: INR 3,968.92
+                                  - generic [ref=f8e484]:
+                                    - text: INR
+                                    - generic [ref=f8e485]:
+                                      - text: 3,968
+                                      - generic [ref=f8e486]: .
+                                    - text: "92"
+                          - generic [ref=f8e487]:
+                            - generic [ref=f8e488]: INR 1,233.51 delivery Aug 17 - 21
+                            - generic [ref=f8e494]: Ships to India
+                          - generic [ref=f8e508] [cursor=pointer]:
+                            - button "Add to cart" [ref=f8e509]
+                            - generic [ref=f8e510]: Add to cart
+                  - listitem [ref=f8e513]:
+                    - generic [ref=f8e519]:
+                      - link [ref=f8e525] [cursor=pointer]:
+                        - /url: /Residential-Building-Inspector-Certification-2021/dp/B0FTXP3RNB/ref=sr_1_5?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-5
+                      - generic [ref=f8e530]:
+                        - generic [ref=f8e531]:
+                          - link [ref=f8e532] [cursor=pointer]:
+                            - /url: /Residential-Building-Inspector-Certification-2021/dp/B0FTXP3RNB/ref=sr_1_5?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-5
+                            - 'heading "B1 Residential Building Inspector Certification (IRC) 2021/2024: An Essential ICC Study Guide for Inspecting One- and Two-Family Homes and Townhouses" [level=2] [ref=f8e533]'
+                          - generic [ref=f8e535]:
+                            - text: by
+                            - link "Janner Elinoir" [ref=f8e536] [cursor=pointer]:
+                              - /url: /Janner-Elinoir/e/B0G2Q584TZ?ref=sr_ntt_srch_lnk_5&qid=1786347378&sr=1-5
+                            - text: "| Oct 3, 2025"
+                        - generic [ref=f8e538]:
+                          - text: "5.0"
+                          - button "5.0 out of 5 stars, rating details" [ref=f8e540] [cursor=pointer]:
+                            - generic [ref=f8e541]: 5.0 out of 5 stars
+                          - link "1 ratings" [ref=f8e546] [cursor=pointer]:
+                            - /url: /Residential-Building-Inspector-Certification-2021/dp/B0FTXP3RNB/ref=sr_1_5?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-5#customerReviews
+                            - text: (1)
+                        - generic [ref=f8e549]:
+                          - generic [ref=f8e550]:
+                            - link "Paperback" [ref=f8e552] [cursor=pointer]:
+                              - /url: /Residential-Building-Inspector-Certification-2021/dp/B0FTXP3RNB/ref=sr_1_5?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-5
+                            - generic [ref=f8e554]:
+                              - generic [ref=f8e555]: Price, product page
+                              - link "INR 2,664.98" [ref=f8e556] [cursor=pointer]:
+                                - /url: /Residential-Building-Inspector-Certification-2021/dp/B0FTXP3RNB/ref=sr_1_5?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-5
+                                - generic [ref=f8e557]:
+                                  - generic [ref=f8e558]: INR 2,664.98
+                                  - generic [ref=f8e559]:
+                                    - text: INR
+                                    - generic [ref=f8e560]:
+                                      - text: 2,664
+                                      - generic [ref=f8e561]: .
+                                    - text: "98"
+                          - generic [ref=f8e562]:
+                            - generic [ref=f8e563]: INR 1,171.64 delivery Aug 17 - 21
+                            - generic [ref=f8e569]: Ships to India
+                          - generic [ref=f8e583] [cursor=pointer]:
+                            - button "Add to cart" [ref=f8e584]
+                            - generic [ref=f8e585]: Add to cart
+                          - generic [ref=f8e588]:
+                            - separator [ref=f8e589]
+                            - link "Kindle" [ref=f8e591] [cursor=pointer]:
+                              - /url: /Residential-Building-Inspector-Certification-2021-ebook/dp/B0FTXPHZCW/ref=sr_1_5?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-5
+                            - generic [ref=f8e593]:
+                              - generic [ref=f8e594]: Price, product page
+                              - 'link "INR 1,998.74 Print List Price: INR 2,664.98 Print List Price: INR 2,664.98" [ref=f8e595] [cursor=pointer]':
+                                - /url: /Residential-Building-Inspector-Certification-2021-ebook/dp/B0FTXPHZCW/ref=sr_1_5?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-5
+                                - generic [ref=f8e596]:
+                                  - generic [ref=f8e597]: INR 1,998.74
+                                  - generic [ref=f8e598]:
+                                    - text: INR
+                                    - generic [ref=f8e599]:
+                                      - text: 1,998
+                                      - generic [ref=f8e600]: .
+                                    - text: "74"
+                                - generic [ref=f8e601]: "Print List Price: INR 2,664.98"
+                                - generic [ref=f8e602]:
+                                  - text: "Print List Price:"
+                                  - generic [ref=f8e603]:
+                                    - generic [ref=f8e604]: INR 2,664.98
+                                    - text: INR2,664.98
+                            - generic [ref=f8e609]: Available instantly
+                  - listitem [ref=f8e612]:
+                    - generic [ref=f8e618]:
+                      - link [ref=f8e624] [cursor=pointer]:
+                        - /url: /INTERNATIONAL-BUILDING-STUDY-GUIDE-2025-2026/dp/B0FRS1QZP6/ref=sr_1_6?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-6
+                      - generic [ref=f8e629]:
+                        - generic [ref=f8e630]:
+                          - link [ref=f8e631] [cursor=pointer]:
+                            - /url: /INTERNATIONAL-BUILDING-STUDY-GUIDE-2025-2026/dp/B0FRS1QZP6/ref=sr_1_6?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-6
+                            - 'heading "INTERNATIONAL BUILDING CODE EXAM STUDY GUIDE (2025-2026): A Comprehensive High-Yield Review Summaries with Mock Exams, Containing 500+ Practice ... for All ICC IBC Certification Candidates" [level=2] [ref=f8e632]'
+                          - generic [ref=f8e633]: by Eliasz Nowicki | Sep 18, 2025
+                        - generic [ref=f8e636]:
+                          - text: "5.0"
+                          - button "5.0 out of 5 stars, rating details" [ref=f8e638] [cursor=pointer]:
+                            - generic [ref=f8e639]: 5.0 out of 5 stars
+                          - link "1 ratings" [ref=f8e644] [cursor=pointer]:
+                            - /url: /INTERNATIONAL-BUILDING-STUDY-GUIDE-2025-2026/dp/B0FRS1QZP6/ref=sr_1_6?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-6#customerReviews
+                            - text: (1)
+                        - generic [ref=f8e647]:
+                          - generic [ref=f8e648]:
+                            - link "Paperback" [ref=f8e650] [cursor=pointer]:
+                              - /url: /INTERNATIONAL-BUILDING-STUDY-GUIDE-2025-2026/dp/B0FRS1QZP6/ref=sr_1_6?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-6
+                            - generic [ref=f8e652]:
+                              - generic [ref=f8e653]: Price, product page
+                              - link "INR 3,966.07" [ref=f8e654] [cursor=pointer]:
+                                - /url: /INTERNATIONAL-BUILDING-STUDY-GUIDE-2025-2026/dp/B0FRS1QZP6/ref=sr_1_6?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-6
+                                - generic [ref=f8e655]:
+                                  - generic [ref=f8e656]: INR 3,966.07
+                                  - generic [ref=f8e657]:
+                                    - text: INR
+                                    - generic [ref=f8e658]:
+                                      - text: 3,966
+                                      - generic [ref=f8e659]: .
+                                    - text: "07"
+                          - generic [ref=f8e660]:
+                            - generic [ref=f8e661]: INR 1,245.88 delivery Aug 17 - 21
+                            - generic [ref=f8e667]: Ships to India
+                          - generic [ref=f8e681] [cursor=pointer]:
+                            - button "Add to cart" [ref=f8e682]
+                            - generic [ref=f8e683]: Add to cart
+                  - listitem [ref=f8e686]:
+                    - generic [ref=f8e692]:
+                      - link [ref=f8e698] [cursor=pointer]:
+                        - /url: /Commercial-Building-Inspector-Exam-Prep/dp/B0GSSMSWFF/ref=sr_1_7?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-7
+                      - generic [ref=f8e703]:
+                        - generic [ref=f8e704]:
+                          - link [ref=f8e705] [cursor=pointer]:
+                            - /url: /Commercial-Building-Inspector-Exam-Prep/dp/B0GSSMSWFF/ref=sr_1_7?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-7
+                            - 'heading "ICC Commercial Building Inspector Exam Prep (B2): Study Guide with Code Navigation Strategies, Practice Questions, and Inspection Scenarios to Pass the ICC Building Inspector Certification" [level=2] [ref=f8e706]'
+                          - generic [ref=f8e707]: by Mike L Turner and Tom Brooks
+                        - generic [ref=f8e710]:
+                          - text: "5.0"
+                          - button "5.0 out of 5 stars, rating details" [ref=f8e712] [cursor=pointer]:
+                            - generic [ref=f8e713]: 5.0 out of 5 stars
+                          - link "1 ratings" [ref=f8e718] [cursor=pointer]:
+                            - /url: /Commercial-Building-Inspector-Exam-Prep/dp/B0GSSMSWFF/ref=sr_1_7?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-7#customerReviews
+                            - text: (1)
+                        - generic [ref=f8e721]:
+                          - generic [ref=f8e722]:
+                            - link "Audiobook" [ref=f8e724] [cursor=pointer]:
+                              - /url: /Commercial-Building-Inspector-Exam-Prep/dp/B0GSSMSWFF/ref=sr_1_7?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-7
+                            - generic [ref=f8e726]:
+                              - generic [ref=f8e727]: Price, product page
+                              - link "INR 0.00 INR 1,645.63" [ref=f8e728] [cursor=pointer]:
+                                - /url: /Commercial-Building-Inspector-Exam-Prep/dp/B0GSSMSWFF/ref=sr_1_7?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-7
+                                - generic [ref=f8e729]:
+                                  - generic [ref=f8e730]: INR 0.00
+                                  - generic [ref=f8e731]:
+                                    - text: INR
+                                    - generic [ref=f8e732]:
+                                      - text: "0"
+                                      - generic [ref=f8e733]: .
+                                    - text: "00"
+                                - generic [ref=f8e734]:
+                                  - generic [ref=f8e735]: INR 1,645.63
+                                  - text: INR1,645.63
+                            - generic [ref=f8e736]: Free with Audible trial
+                          - generic [ref=f8e737]: Available instantly
+                          - generic [ref=f8e745]:
+                            - separator [ref=f8e746]
+                            - link "Kindle" [ref=f8e748] [cursor=pointer]:
+                              - /url: /Commercial-Building-Inspector-Exam-Prep-ebook/dp/B0GSFZV6TT/ref=sr_1_7?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-7
+                            - generic [ref=f8e750]:
+                              - generic [ref=f8e751]: Price, product page
+                              - link "INR 950.83" [ref=f8e752] [cursor=pointer]:
+                                - /url: /Commercial-Building-Inspector-Exam-Prep-ebook/dp/B0GSFZV6TT/ref=sr_1_7?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-7
+                                - generic [ref=f8e753]:
+                                  - generic [ref=f8e754]: INR 950.83
+                                  - generic [ref=f8e755]:
+                                    - text: INR
+                                    - generic [ref=f8e756]:
+                                      - text: "950"
+                                      - generic [ref=f8e757]: .
+                                    - text: "83"
+                            - generic [ref=f8e762]: Available instantly
+                  - listitem [ref=f8e765]:
+                    - generic [ref=f8e771]:
+                      - link [ref=f8e777] [cursor=pointer]:
+                        - /url: /Building-Inspector-STUDY-COMPANION-International/dp/B0H5TT921W/ref=sr_1_8?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-8
+                      - generic [ref=f8e782]:
+                        - generic [ref=f8e783]:
+                          - link [ref=f8e784] [cursor=pointer]:
+                            - /url: /Building-Inspector-STUDY-COMPANION-International/dp/B0H5TT921W/ref=sr_1_8?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-8
+                            - 'heading "ICC B2 Building Inspector STUDY COMPANION: 4 Full-Length Practice Exams: An Independent Study Companion For The ICC B2 Commercial Building Inspector ... With the 2024 International Building Code" [level=2] [ref=f8e785]'
+                          - generic [ref=f8e786]: by Elian Corvayne | Jun 17, 2026
+                        - generic [ref=f8e790]:
+                          - generic [ref=f8e791]:
+                            - link "Paperback" [ref=f8e793] [cursor=pointer]:
+                              - /url: /Building-Inspector-STUDY-COMPANION-International/dp/B0H5TT921W/ref=sr_1_8?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-8
+                            - generic [ref=f8e795]:
+                              - generic [ref=f8e796]: Price, product page
+                              - link "INR 2,854.39" [ref=f8e797] [cursor=pointer]:
+                                - /url: /Building-Inspector-STUDY-COMPANION-International/dp/B0H5TT921W/ref=sr_1_8?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-8
+                                - generic [ref=f8e798]:
+                                  - generic [ref=f8e799]: INR 2,854.39
+                                  - generic [ref=f8e800]:
+                                    - text: INR
+                                    - generic [ref=f8e801]:
+                                      - text: 2,854
+                                      - generic [ref=f8e802]: .
+                                    - text: "39"
+                          - generic [ref=f8e803]:
+                            - generic [ref=f8e804]: INR 1,167.83 delivery Aug 17 - 21
+                            - generic [ref=f8e810]: Ships to India
+                          - generic [ref=f8e824] [cursor=pointer]:
+                            - button "Add to cart" [ref=f8e825]
+                            - generic [ref=f8e826]: Add to cart
+                  - listitem [ref=f8e829]:
+                    - generic [ref=f8e835]:
+                      - link [ref=f8e841] [cursor=pointer]:
+                        - /url: /Commercial-Building-Inspector-Exam-Prep/dp/B0H94YJCGT/ref=sr_1_9?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-9
+                      - generic [ref=f8e846]:
+                        - generic [ref=f8e847]:
+                          - link [ref=f8e848] [cursor=pointer]:
+                            - /url: /Commercial-Building-Inspector-Exam-Prep/dp/B0H94YJCGT/ref=sr_1_9?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-9
+                            - 'heading "ICC B2 Commercial Building Inspector Exam Prep: 445 Practice Questions, Detailed Rationales, and a Proven Study System to Pass on Your First Attempt" [level=2] [ref=f8e849]'
+                          - generic [ref=f8e850]: by Riley Quinn | Jul 16, 2026
+                        - generic [ref=f8e854]:
+                          - generic [ref=f8e855]:
+                            - link "Paperback" [ref=f8e857] [cursor=pointer]:
+                              - /url: /Commercial-Building-Inspector-Exam-Prep/dp/B0H94YJCGT/ref=sr_1_9?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-9
+                            - generic [ref=f8e859]:
+                              - generic [ref=f8e860]: Price, product page
+                              - link "INR 3,425.46" [ref=f8e861] [cursor=pointer]:
+                                - /url: /Commercial-Building-Inspector-Exam-Prep/dp/B0H94YJCGT/ref=sr_1_9?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-9
+                                - generic [ref=f8e862]:
+                                  - generic [ref=f8e863]: INR 3,425.46
+                                  - generic [ref=f8e864]:
+                                    - text: INR
+                                    - generic [ref=f8e865]:
+                                      - text: 3,425
+                                      - generic [ref=f8e866]: .
+                                    - text: "46"
+                          - generic [ref=f8e867]:
+                            - generic [ref=f8e868]: INR 1,316.31 delivery Aug 17 - 21
+                            - generic [ref=f8e874]: Ships to India
+                          - generic [ref=f8e888] [cursor=pointer]:
+                            - button "Add to cart" [ref=f8e889]
+                            - generic [ref=f8e890]: Add to cart
+                  - listitem [ref=f8e893]:
+                    - generic [ref=f8e899]:
+                      - link [ref=f8e905] [cursor=pointer]:
+                        - /url: /Residential-Building-Inspector-Exam-Prep/dp/B0GVG6J91W/ref=sr_1_10?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-10
+                      - generic [ref=f8e910]:
+                        - generic [ref=f8e911]:
+                          - link [ref=f8e912] [cursor=pointer]:
+                            - /url: /Residential-Building-Inspector-Exam-Prep/dp/B0GVG6J91W/ref=sr_1_10?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-10
+                            - 'heading "ICC Residential Building Inspector Exam Prep (B1): Study Guide with Code Navigation Strategies, Practice Questions, and Inspection Scenarios to Pass the ICC Certification with Confidence" [level=2] [ref=f8e913]'
+                          - generic [ref=f8e914]: by Mike L Turner and Tom Brooks
+                        - generic [ref=f8e918]:
+                          - generic [ref=f8e919]:
+                            - link "Audiobook" [ref=f8e921] [cursor=pointer]:
+                              - /url: /Residential-Building-Inspector-Exam-Prep/dp/B0GVG6J91W/ref=sr_1_10?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-10
+                            - generic [ref=f8e923]:
+                              - generic [ref=f8e924]: Price, product page
+                              - link "INR 0.00 INR 1,571.39" [ref=f8e925] [cursor=pointer]:
+                                - /url: /Residential-Building-Inspector-Exam-Prep/dp/B0GVG6J91W/ref=sr_1_10?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-10
+                                - generic [ref=f8e926]:
+                                  - generic [ref=f8e927]: INR 0.00
+                                  - generic [ref=f8e928]:
+                                    - text: INR
+                                    - generic [ref=f8e929]:
+                                      - text: "0"
+                                      - generic [ref=f8e930]: .
+                                    - text: "00"
+                                - generic [ref=f8e931]:
+                                  - generic [ref=f8e932]: INR 1,571.39
+                                  - text: INR1,571.39
+                            - generic [ref=f8e933]: Free with Audible trial
+                          - generic [ref=f8e934]: Available instantly
+                          - generic [ref=f8e942]:
+                            - separator [ref=f8e943]
+                            - link "Kindle" [ref=f8e945] [cursor=pointer]:
+                              - /url: /Residential-Building-Inspector-Exam-Prep-ebook/dp/B0GSVRSRDP/ref=sr_1_10?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-10
+                            - generic [ref=f8e947]:
+                              - generic [ref=f8e948]: Price, product page
+                              - link "INR 950.83" [ref=f8e949] [cursor=pointer]:
+                                - /url: /Residential-Building-Inspector-Exam-Prep-ebook/dp/B0GSVRSRDP/ref=sr_1_10?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-10
+                                - generic [ref=f8e950]:
+                                  - generic [ref=f8e951]: INR 950.83
+                                  - generic [ref=f8e952]:
+                                    - text: INR
+                                    - generic [ref=f8e953]:
+                                      - text: "950"
+                                      - generic [ref=f8e954]: .
+                                    - text: "83"
+                            - generic [ref=f8e959]: Available instantly
+                  - listitem [ref=f8e962]:
+                    - generic [ref=f8e968]:
+                      - link [ref=f8e974] [cursor=pointer]:
+                        - /url: /National-Standard-Residential-Building-Contractor/dp/B0CJ49KX2S/ref=sr_1_11?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-11
+                      - generic [ref=f8e979]:
+                        - generic [ref=f8e980]:
+                          - link [ref=f8e981] [cursor=pointer]:
+                            - /url: /National-Standard-Residential-Building-Contractor/dp/B0CJ49KX2S/ref=sr_1_11?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-11
+                            - 'heading "2023 ICC G13 National Standard Residential Building Contractor (C) Exam Prep: 2023 Study Review & Practice Exams" [level=2] [ref=f8e982]'
+                          - generic [ref=f8e984]:
+                            - text: by
+                            - link "Upstryve Inc" [ref=f8e985] [cursor=pointer]:
+                              - /url: /Upstryve-Inc/e/B095J51W3Z?ref=sr_ntt_srch_lnk_11&qid=1786347378&sr=1-11
+                            - text: "| Sep 15, 2023"
+                        - generic [ref=f8e987]:
+                          - text: "5.0"
+                          - button "5.0 out of 5 stars, rating details" [ref=f8e989] [cursor=pointer]:
+                            - generic [ref=f8e990]: 5.0 out of 5 stars
+                          - link "3 ratings" [ref=f8e995] [cursor=pointer]:
+                            - /url: /National-Standard-Residential-Building-Contractor/dp/B0CJ49KX2S/ref=sr_1_11?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-11#customerReviews
+                            - text: (3)
+                        - generic [ref=f8e998]:
+                          - generic [ref=f8e999]:
+                            - link "Paperback" [ref=f8e1001] [cursor=pointer]:
+                              - /url: /National-Standard-Residential-Building-Contractor/dp/B0CJ49KX2S/ref=sr_1_11?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-11
+                            - generic [ref=f8e1003]:
+                              - generic [ref=f8e1004]: Price, product page
+                              - 'link "INR 4,429.58 List: INR 5,705.92 List: INR 5,705.92" [ref=f8e1005] [cursor=pointer]':
+                                - /url: /National-Standard-Residential-Building-Contractor/dp/B0CJ49KX2S/ref=sr_1_11?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-11
+                                - generic [ref=f8e1006]:
+                                  - generic [ref=f8e1007]: INR 4,429.58
+                                  - generic [ref=f8e1008]:
+                                    - text: INR
+                                    - generic [ref=f8e1009]:
+                                      - text: 4,429
+                                      - generic [ref=f8e1010]: .
+                                    - text: "58"
+                                - generic [ref=f8e1011]: "List: INR 5,705.92"
+                                - generic [ref=f8e1012]:
+                                  - text: "List:"
+                                  - generic [ref=f8e1013]:
+                                    - generic [ref=f8e1014]: INR 5,705.92
+                                    - text: INR5,705.92
+                          - generic [ref=f8e1015]:
+                            - generic [ref=f8e1016]: INR 1,075.51 delivery Aug 17 - 21
+                            - generic [ref=f8e1022]: Ships to India
+                          - generic [ref=f8e1036] [cursor=pointer]:
+                            - button "Add to cart" [ref=f8e1037]
+                            - generic [ref=f8e1038]: Add to cart
+                          - generic [ref=f8e1041]:
+                            - separator [ref=f8e1042]
+                            - link "Kindle" [ref=f8e1044] [cursor=pointer]:
+                              - /url: /National-Standard-Residential-Building-Contractor-ebook/dp/B0CK7SHDLY/ref=sr_1_11?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-11
+                            - generic [ref=f8e1046]:
+                              - generic [ref=f8e1047]: Price, product page
+                              - 'link "INR 4,573.30 Digital List Price: INR 5,705.92 Digital List Price: INR 5,705.92" [ref=f8e1048] [cursor=pointer]':
+                                - /url: /National-Standard-Residential-Building-Contractor-ebook/dp/B0CK7SHDLY/ref=sr_1_11?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-11
+                                - generic [ref=f8e1049]:
+                                  - generic [ref=f8e1050]: INR 4,573.30
+                                  - generic [ref=f8e1051]:
+                                    - text: INR
+                                    - generic [ref=f8e1052]:
+                                      - text: 4,573
+                                      - generic [ref=f8e1053]: .
+                                    - text: "30"
+                                - generic [ref=f8e1054]: "Digital List Price: INR 5,705.92"
+                                - generic [ref=f8e1055]:
+                                  - text: "Digital List Price:"
+                                  - generic [ref=f8e1056]:
+                                    - generic [ref=f8e1057]: INR 5,705.92
+                                    - text: INR5,705.92
+                            - generic [ref=f8e1062]: Available instantly
+                  - listitem [ref=f8e1065]:
+                    - generic [ref=f8e1071]:
+                      - link [ref=f8e1077] [cursor=pointer]:
+                        - /url: /Conquer-Residential-Building-Inspector-Exam/dp/B0GVGTLN8D/ref=sr_1_12?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-12
+                      - generic [ref=f8e1082]:
+                        - generic [ref=f8e1083]:
+                          - link [ref=f8e1084] [cursor=pointer]:
+                            - /url: /Conquer-Residential-Building-Inspector-Exam/dp/B0GVGTLN8D/ref=sr_1_12?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-12
+                            - 'heading "Conquer the ICC B1 Residential Building Inspector Exam: Study Guide Covering Administration, Planning, Footings, Foundations, Floors, Walls, Roofs, Ceilings, Public Safety, and Special Construction" [level=2] [ref=f8e1085]'
+                          - generic [ref=f8e1087]:
+                            - 'link "Part of: Skilled Trades Exams (175 books)" [ref=f8e1088] [cursor=pointer]':
+                              - /url: /dp/B0D5WYK69V?binding=kindle_edition&searchxofy=true&ref_=dbs_s_bs_series_rwt_tkin&qid=1786347378&sr=1-12
+                            - text: "| by Philip Martin McCaulay, Independently Published, et al."
+                        - generic [ref=f8e1091]:
+                          - generic [ref=f8e1092]:
+                            - link "Audiobook" [ref=f8e1094] [cursor=pointer]:
+                              - /url: /Conquer-Residential-Building-Inspector-Exam/dp/B0GVGTLN8D/ref=sr_1_12?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-12
+                            - generic [ref=f8e1096]:
+                              - generic [ref=f8e1097]: Price, product page
+                              - link "INR 0.00 INR 1,426.72" [ref=f8e1098] [cursor=pointer]:
+                                - /url: /Conquer-Residential-Building-Inspector-Exam/dp/B0GVGTLN8D/ref=sr_1_12?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-12
+                                - generic [ref=f8e1099]:
+                                  - generic [ref=f8e1100]: INR 0.00
+                                  - generic [ref=f8e1101]:
+                                    - text: INR
+                                    - generic [ref=f8e1102]:
+                                      - text: "0"
+                                      - generic [ref=f8e1103]: .
+                                    - text: "00"
+                                - generic [ref=f8e1104]:
+                                  - generic [ref=f8e1105]: INR 1,426.72
+                                  - text: INR1,426.72
+                            - generic [ref=f8e1106]: Free with Audible trial
+                          - generic [ref=f8e1107]: Available instantly
+                          - generic [ref=f8e1114]:
+                            - generic [ref=f8e1115]:
+                              - separator [ref=f8e1116]
+                              - link "Kindle" [ref=f8e1118] [cursor=pointer]:
+                                - /url: /Conquer-Residential-Building-Inspector-Exam-ebook/dp/B0FV1YHQWR/ref=sr_1_12?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-12
+                              - generic [ref=f8e1120]:
+                                - generic [ref=f8e1121]: Price, product page
+                                - 'link "INR 950.83 Print List Price: INR 2,379.45 Print List Price: INR 2,379.45" [ref=f8e1122] [cursor=pointer]':
+                                  - /url: /Conquer-Residential-Building-Inspector-Exam-ebook/dp/B0FV1YHQWR/ref=sr_1_12?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-12
+                                  - generic [ref=f8e1123]:
+                                    - generic [ref=f8e1124]: INR 950.83
+                                    - generic [ref=f8e1125]:
+                                      - text: INR
+                                      - generic [ref=f8e1126]:
+                                        - text: "950"
+                                        - generic [ref=f8e1127]: .
+                                      - text: "83"
+                                  - generic [ref=f8e1128]: "Print List Price: INR 2,379.45"
+                                  - generic [ref=f8e1129]:
+                                    - text: "Print List Price:"
+                                    - generic [ref=f8e1130]:
+                                      - generic [ref=f8e1131]: INR 2,379.45
+                                      - text: INR2,379.45
+                              - generic [ref=f8e1136]: Available instantly
+                            - generic [ref=f8e1137]:
+                              - separator [ref=f8e1138]
+                              - link "Paperback" [ref=f8e1140] [cursor=pointer]:
+                                - /url: /Conquer-Residential-Building-Inspector-Exam/dp/B0GW3CQHR2/ref=sr_1_12?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-12
+                              - generic [ref=f8e1142]:
+                                - generic [ref=f8e1143]: Price, product page
+                                - link "INR 2,379.45" [ref=f8e1144] [cursor=pointer]:
+                                  - /url: /Conquer-Residential-Building-Inspector-Exam/dp/B0GW3CQHR2/ref=sr_1_12?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-12
+                                  - generic [ref=f8e1145]:
+                                    - generic [ref=f8e1146]: INR 2,379.45
+                                    - generic [ref=f8e1147]:
+                                      - text: INR
+                                      - generic [ref=f8e1148]:
+                                        - text: 2,379
+                                        - generic [ref=f8e1149]: .
+                                      - text: "45"
+                              - generic [ref=f8e1150]: INR 1,082.17 delivery Aug 17 - 21
+                              - generic [ref=f8e1156]: Ships to India
+                  - listitem [ref=f8e1159]:
+                    - generic [ref=f8e1165]:
+                      - link [ref=f8e1171] [cursor=pointer]:
+                        - /url: /ICC-Exam-Prep-2026-2027-Comprehensive/dp/B0H2PD27LT/ref=sr_1_13?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-13
+                      - generic [ref=f8e1176]:
+                        - generic [ref=f8e1177]:
+                          - link [ref=f8e1178] [cursor=pointer]:
+                            - /url: /ICC-Exam-Prep-2026-2027-Comprehensive/dp/B0H2PD27LT/ref=sr_1_13?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-13
+                            - 'heading "ICC BI Exam Prep 2026-2027: A Comprehensive Study Guide for the Residential Building Inspector Examination with 20 Full-Length Practice Tests and 1,200+ Questions with Detailed Rationales" [level=2] [ref=f8e1179]'
+                          - generic [ref=f8e1180]: by Apex Core Publishing | May 22, 2026
+                        - generic [ref=f8e1184]:
+                          - generic [ref=f8e1185]:
+                            - link "Paperback" [ref=f8e1187] [cursor=pointer]:
+                              - /url: /ICC-Exam-Prep-2026-2027-Comprehensive/dp/B0H2PD27LT/ref=sr_1_13?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-13
+                            - generic [ref=f8e1189]:
+                              - generic [ref=f8e1190]: Price, product page
+                              - link "INR 2,717.33" [ref=f8e1191] [cursor=pointer]:
+                                - /url: /ICC-Exam-Prep-2026-2027-Comprehensive/dp/B0H2PD27LT/ref=sr_1_13?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-13
+                                - generic [ref=f8e1192]:
+                                  - generic [ref=f8e1193]: INR 2,717.33
+                                  - generic [ref=f8e1194]:
+                                    - text: INR
+                                    - generic [ref=f8e1195]:
+                                      - text: 2,717
+                                      - generic [ref=f8e1196]: .
+                                    - text: "33"
+                          - generic [ref=f8e1197]:
+                            - generic [ref=f8e1198]: INR 1,439.09 delivery Aug 17 - 21
+                            - generic [ref=f8e1204]: Ships to India
+                          - generic [ref=f8e1218] [cursor=pointer]:
+                            - button "Add to cart" [ref=f8e1219]
+                            - generic [ref=f8e1220]: Add to cart
+                          - generic [ref=f8e1223]:
+                            - separator [ref=f8e1224]
+                            - link "Kindle" [ref=f8e1226] [cursor=pointer]:
+                              - /url: /ICC-Exam-Prep-2026-2027-Comprehensive-ebook/dp/B0H2MF3WGS/ref=sr_1_13?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-13
+                            - generic [ref=f8e1228]:
+                              - generic [ref=f8e1229]: Price, product page
+                              - 'link "INR 718.59 Print List Price: INR 2,717.33 Print List Price: INR 2,717.33" [ref=f8e1230] [cursor=pointer]':
+                                - /url: /ICC-Exam-Prep-2026-2027-Comprehensive-ebook/dp/B0H2MF3WGS/ref=sr_1_13?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-13
+                                - generic [ref=f8e1231]:
+                                  - generic [ref=f8e1232]: INR 718.59
+                                  - generic [ref=f8e1233]:
+                                    - text: INR
+                                    - generic [ref=f8e1234]:
+                                      - text: "718"
+                                      - generic [ref=f8e1235]: .
+                                    - text: "59"
+                                - generic [ref=f8e1236]: "Print List Price: INR 2,717.33"
+                                - generic [ref=f8e1237]:
+                                  - text: "Print List Price:"
+                                  - generic [ref=f8e1238]:
+                                    - generic [ref=f8e1239]: INR 2,717.33
+                                    - text: INR2,717.33
+                            - generic [ref=f8e1244]: Available instantly
+                  - listitem [ref=f8e1247]:
+                    - generic [ref=f8e1253]:
+                      - link [ref=f8e1259] [cursor=pointer]:
+                        - /url: /National-Standard-Building-Contractor-2026-2027/dp/B0H185S4ZN/ref=sr_1_14?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-14
+                      - generic [ref=f8e1264]:
+                        - generic [ref=f8e1265]:
+                          - link [ref=f8e1266] [cursor=pointer]:
+                            - /url: /National-Standard-Building-Contractor-2026-2027/dp/B0H185S4ZN/ref=sr_1_14?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-14
+                            - 'heading "ICC F12 National Standard General Building Contractor Exam Prep 2026-2027: Complete Subject Overview with 500+ Practice Items, Answer Keys, and Step-by-Step Explanations" [level=2] [ref=f8e1267]'
+                          - generic [ref=f8e1268]: by Rachel Peterson | May 10, 2026
+                        - generic [ref=f8e1272]:
+                          - generic [ref=f8e1273]:
+                            - link "Paperback" [ref=f8e1275] [cursor=pointer]:
+                              - /url: /National-Standard-Building-Contractor-2026-2027/dp/B0H185S4ZN/ref=sr_1_14?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-14
+                            - generic [ref=f8e1277]:
+                              - generic [ref=f8e1278]: Price, product page
+                              - link "INR 2,760.16" [ref=f8e1279] [cursor=pointer]:
+                                - /url: /National-Standard-Building-Contractor-2026-2027/dp/B0H185S4ZN/ref=sr_1_14?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-14
+                                - generic [ref=f8e1280]:
+                                  - generic [ref=f8e1281]: INR 2,760.16
+                                  - generic [ref=f8e1282]:
+                                    - text: INR
+                                    - generic [ref=f8e1283]:
+                                      - text: 2,760
+                                      - generic [ref=f8e1284]: .
+                                    - text: "16"
+                          - generic [ref=f8e1285]:
+                            - generic [ref=f8e1286]: INR 1,021.26 delivery Aug 17 - 21
+                            - generic [ref=f8e1292]: Ships to India
+                          - generic [ref=f8e1306] [cursor=pointer]:
+                            - button "Add to cart" [ref=f8e1307]
+                            - generic [ref=f8e1308]: Add to cart
+                  - listitem [ref=f8e1311]:
+                    - generic [ref=f8e1317]:
+                      - link [ref=f8e1323] [cursor=pointer]:
+                        - /url: /Conquer-Commercial-Building-Inspector-Exam/dp/B0GW2GRF58/ref=sr_1_15?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-15
+                      - generic [ref=f8e1328]:
+                        - generic [ref=f8e1329]:
+                          - link [ref=f8e1330] [cursor=pointer]:
+                            - /url: /Conquer-Commercial-Building-Inspector-Exam/dp/B0GW2GRF58/ref=sr_1_15?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-15
+                            - 'heading "Conquer the ICC B2 Commercial Building Inspector Exam: Study Guide Covering Administration, Planning, Footings, Foundations, Floors, Walls, Roofs, Ceilings, Public Safety, and Special Construction" [level=2] [ref=f8e1331]'
+                          - generic [ref=f8e1333]:
+                            - 'link "Part of: Skilled Trades Exams (175 books)" [ref=f8e1334] [cursor=pointer]':
+                              - /url: /dp/B0D5WYK69V?binding=kindle_edition&searchxofy=true&ref_=dbs_s_bs_series_rwt_tkin&qid=1786347378&sr=1-15
+                            - text: "| by Philip Martin McCaulay, Independently Published, et al."
+                        - generic [ref=f8e1337]:
+                          - generic [ref=f8e1338]:
+                            - link "Audiobook" [ref=f8e1340] [cursor=pointer]:
+                              - /url: /Conquer-Commercial-Building-Inspector-Exam/dp/B0GW2GRF58/ref=sr_1_15?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-15
+                            - generic [ref=f8e1342]:
+                              - generic [ref=f8e1343]: Price, product page
+                              - link "INR 0.00 INR 1,426.72" [ref=f8e1344] [cursor=pointer]:
+                                - /url: /Conquer-Commercial-Building-Inspector-Exam/dp/B0GW2GRF58/ref=sr_1_15?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-15
+                                - generic [ref=f8e1345]:
+                                  - generic [ref=f8e1346]: INR 0.00
+                                  - generic [ref=f8e1347]:
+                                    - text: INR
+                                    - generic [ref=f8e1348]:
+                                      - text: "0"
+                                      - generic [ref=f8e1349]: .
+                                    - text: "00"
+                                - generic [ref=f8e1350]:
+                                  - generic [ref=f8e1351]: INR 1,426.72
+                                  - text: INR1,426.72
+                            - generic [ref=f8e1352]: Free with Audible trial
+                          - generic [ref=f8e1353]: Available instantly
+                          - generic [ref=f8e1360]:
+                            - generic [ref=f8e1361]:
+                              - separator [ref=f8e1362]
+                              - link "Kindle" [ref=f8e1364] [cursor=pointer]:
+                                - /url: /Conquer-Commercial-Building-Inspector-Exam-ebook/dp/B0GPMG8J6S/ref=sr_1_15?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-15
+                              - generic [ref=f8e1366]:
+                                - generic [ref=f8e1367]: Price, product page
+                                - 'link "INR 950.83 Print List Price: INR 2,379.45 Print List Price: INR 2,379.45" [ref=f8e1368] [cursor=pointer]':
+                                  - /url: /Conquer-Commercial-Building-Inspector-Exam-ebook/dp/B0GPMG8J6S/ref=sr_1_15?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-15
+                                  - generic [ref=f8e1369]:
+                                    - generic [ref=f8e1370]: INR 950.83
+                                    - generic [ref=f8e1371]:
+                                      - text: INR
+                                      - generic [ref=f8e1372]:
+                                        - text: "950"
+                                        - generic [ref=f8e1373]: .
+                                      - text: "83"
+                                  - generic [ref=f8e1374]: "Print List Price: INR 2,379.45"
+                                  - generic [ref=f8e1375]:
+                                    - text: "Print List Price:"
+                                    - generic [ref=f8e1376]:
+                                      - generic [ref=f8e1377]: INR 2,379.45
+                                      - text: INR2,379.45
+                              - generic [ref=f8e1382]: Available instantly
+                            - generic [ref=f8e1383]:
+                              - separator [ref=f8e1384]
+                              - link "Paperback" [ref=f8e1386] [cursor=pointer]:
+                                - /url: /Conquer-Commercial-Building-Inspector-Exam/dp/B0GW3RKY25/ref=sr_1_15?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-15
+                              - generic [ref=f8e1388]:
+                                - generic [ref=f8e1389]: Price, product page
+                                - link "INR 2,379.45" [ref=f8e1390] [cursor=pointer]:
+                                  - /url: /Conquer-Commercial-Building-Inspector-Exam/dp/B0GW3RKY25/ref=sr_1_15?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-15
+                                  - generic [ref=f8e1391]:
+                                    - generic [ref=f8e1392]: INR 2,379.45
+                                    - generic [ref=f8e1393]:
+                                      - text: INR
+                                      - generic [ref=f8e1394]:
+                                        - text: 2,379
+                                        - generic [ref=f8e1395]: .
+                                      - text: "45"
+                              - generic [ref=f8e1396]: INR 1,102.16 delivery Aug 17 - 21
+                              - generic [ref=f8e1402]: Ships to India
+                  - listitem [ref=f8e1405]:
+                    - generic [ref=f8e1411]:
+                      - link [ref=f8e1417] [cursor=pointer]:
+                        - /url: /Building-Plans-Examiner-Exam-Prep/dp/B0GVZDB4LG/ref=sr_1_16?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-16
+                      - generic [ref=f8e1422]:
+                        - generic [ref=f8e1423]:
+                          - link [ref=f8e1424] [cursor=pointer]:
+                            - /url: /Building-Plans-Examiner-Exam-Prep/dp/B0GVZDB4LG/ref=sr_1_16?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-16
+                            - 'heading "ICC Building Plans Examiner Exam Prep (B3): Learn on the Go with Blueprint Concepts, Code Review Strategies, and Practice Questions for the ICC B3 Exam" [level=2] [ref=f8e1425]'
+                          - generic [ref=f8e1426]: by Mike L Turner and Tom Brooks
+                        - generic [ref=f8e1430]:
+                          - generic [ref=f8e1431]:
+                            - link "Audiobook" [ref=f8e1433] [cursor=pointer]:
+                              - /url: /Building-Plans-Examiner-Exam-Prep/dp/B0GVZDB4LG/ref=sr_1_16?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-16
+                            - generic [ref=f8e1435]:
+                              - generic [ref=f8e1436]: Price, product page
+                              - link "INR 0.00 INR 1,720.82" [ref=f8e1437] [cursor=pointer]:
+                                - /url: /Building-Plans-Examiner-Exam-Prep/dp/B0GVZDB4LG/ref=sr_1_16?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-16
+                                - generic [ref=f8e1438]:
+                                  - generic [ref=f8e1439]: INR 0.00
+                                  - generic [ref=f8e1440]:
+                                    - text: INR
+                                    - generic [ref=f8e1441]:
+                                      - text: "0"
+                                      - generic [ref=f8e1442]: .
+                                    - text: "00"
+                                - generic [ref=f8e1443]:
+                                  - generic [ref=f8e1444]: INR 1,720.82
+                                  - text: INR1,720.82
+                            - generic [ref=f8e1445]: Free with Audible trial
+                          - generic [ref=f8e1446]: Available instantly
+                          - generic [ref=f8e1454]:
+                            - separator [ref=f8e1455]
+                            - link "Kindle" [ref=f8e1457] [cursor=pointer]:
+                              - /url: /Building-Plans-Examiner-Exam-Prep-ebook/dp/B0GHPZPTLM/ref=sr_1_16?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-16
+                            - generic [ref=f8e1459]:
+                              - generic [ref=f8e1460]: Price, product page
+                              - link "INR 950.83" [ref=f8e1461] [cursor=pointer]:
+                                - /url: /Building-Plans-Examiner-Exam-Prep-ebook/dp/B0GHPZPTLM/ref=sr_1_16?dib=eyJ2IjoiMSJ9.AJPONx-vhfFBHWH0-DiJrYWyGnWmUWePAVOWnAioc29txd4z922fnG963j7MX1kN0bXAyZpbNbD9M-6pg12NmnfcpnWlqC9R6fLZaQdxPUItBjYOw9M_NZivhMUXjabnZNRGRJWIUXwrKtkK5zm2TZ4EanbJqIqyPS3sGUezPfpmHPK8j2LDy3EJbdOyctapPZbdkHk-91XiUygz9LKp7A67n-Eh19yiU48MiybIxz0.ImG2tKtarT6DFz5a51LCARm_n1Pv29qw9xFEURX4t_A&dib_tag=se&keywords=ICC+building+inspector+certification+exam&qid=1786347378&s=books&sr=1-16
+                                - generic [ref=f8e1462]:
+                                  - generic [ref=f8e1463]: INR 950.83
+                                  - generic [ref=f8e1464]:
+                                    - text: INR
+                                    - generic [ref=f8e1465]:
+                                      - text: "950"
+                                      - generic [ref=f8e1466]: .
+                                    - text: "83"
+                            - generic [ref=f8e1471]: Available instantly
+            - navigation "pagination" [ref=f8e1476]:
+              - list [ref=f8e1478]:
+                - listitem [ref=f8e1479]:
+                  - button "Previous" [disabled] [ref=f8e1481]
+                - listitem [ref=f8e1484]:
+                  - button "Page 1" [ref=f8e1486]: "1"
+                - listitem [ref=f8e1487]:
+                  - button "Go to page 2" [ref=f8e1489] [cursor=pointer]: "2"
+                - listitem [ref=f8e1490]:
+                  - button "Go to page 3" [ref=f8e1492] [cursor=pointer]: "3"
+                - button [disabled] [ref=f8e1493]:
+                  - img [ref=f8e1494]: ...
+                - button "6" [disabled] [ref=f8e1496]
+                - listitem [ref=f8e1497]:
+                  - button "Go to next page, page 2" [ref=f8e1499] [cursor=pointer]: Next
+            - generic [ref=f8e1504]:
+              - separator [ref=f8e1505]
+              - generic [ref=f8e1506]:
+                - heading "Books related to your search" [ref=f8e1507]
+                - button "Leave feedback on Sponsored ad" [ref=f8e1512] [cursor=pointer]: Sponsored
+                - generic [ref=f8e1516]:
+                  - generic [ref=f8e1518]:
+                    - generic:
+                      - generic:
+                        - link:
+                          - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JPp4m4-4ejorUYJrPwtGAqEAAAGf6pnZAwEAAAH2AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDEgICAlwRl8/clv1c_ek-wBPHXLbbUzhrzt69Nm4uUmvB_PMs5zz86jwGQKIwFrDMfKBQYRGM61icufQ2F4JJF_k7AC41h88ilm1LeUOw1lLW46OO7oFBFBSuLW3tXDyD1ABBpvg9S69OsZnAr3UDRDWCWKpSK9NCjivK3OX_DI9qkXnXrlcSQhX9qj4M_e2P9nsu7kxsFq7o_hdPcEIuZpBVwJinOzpxV54hncmu7bVNukGs2Vk2NeIE-Y8G4qz-3GHqGsanXwwaOukkbR3pQLqkIOvqCY3sSLprDIBxmcVYjGxDtxwB_8gps7fGUKLKotgxobkXgw_Go-LCCYM2pKDhqjX_Ul1ul5IQKs1vGnqdzMx7scfGLkJr7QV9xF0Odxhqd34lp7dkWBuJ3sRntHwqZyAKwJfQuG8kCQe9qn9vxG6yp1BIGPkBz_UrRHGBjd9CfDLLqAGvVJT3gjBzchv4BeeD4RehRI0A1j1OYGSoHXIGO6Mea9NkxYQQKGOJTh9bO9xu99fVGpXFauW3whIpu73MbrZjhFBrC9JbjaHzhf2-0i8PjI6KbMAsHJ0l1ycFqGAUIALnh7ApmOc3Jns9Y0LUVdBQnpj6Err9GHqKkhT7MX-_90AX7X8R9yk_RxLSzqxJ5B_Xlx6OMpXapSUE9yXswTySoscMAJlLN-8uhYtAWL3mpi-Slsz1djUxpBwdiRFVNagyC_uqtdUR_cBpkMejiuxixXSk7rRM90vZwPjQC-O2e0Qbx9SrjeeXx6YCiBZJLnBHTpOg---GXLCMCh7tzMi-tGrPEafmKIfPgdkRSXjFr9xIy7yzPw9irnYq3vgTBNehknms-hCeuYyGz5TrD5q2T9t1BpzgCr0rRRMrRCrrGcrFhYIf78uiyddXxAqiaPk-sP4mV6bhiPCfVn-u5NLy-qVK0zJtOE9W9ARDDvEXYflzBg8JKz_-r0rZiDDZvnzmybHbxG3qHX8QcxlMvAqDxJxOriXcRM18NBZxJ6ARJt4b9Hkw6Z3YBTK3DeKElsY1GwzmsXEY-iOCd5CpYDJZu-Sf1JXgtwYNyuZ0XNZnfFV_s7NjVcqyDTyWxGtYi-fID5_sivnAwaC-CtogH7fJUqulYbXzhCRRAD7yELdne_txRzAXnyafhDLyKVPcJe2f1hS0ZccB4xar25wTSZWIcYfDDp8nwI5V860WpTSLuGjpi84cIQTyFfyXqIsR_qr0OgANaFvlD37jVkX0kwtzVjd9Qln1I1_299OE-oraMLDuZM5U7_q5kTRV4SiUOGqcH5vWbVK2qh9m62yC3s-NbUV7V-Zu0yx4P763-_Cv8i4HY37aibfnu6_JcYg_s7FO8TVKjgB9sOzmg8uS-uLdaV5TLIWGKEeAOKlFGoifrZJdrHmBECIvSOxutlgqu88UgVb4xxcUKt6dY5_JicXshWLuZrZnwy7B_BFNAyzPl_Fcmj5l7P_Z_nqB1Bzio21z7oVZWshJVAubveAEIA2MTITEP2h8eqVJLsxzMIG9xJdFx7GbTQADYQaequTIYB8y4Sz_FV5a6Dl3ABgffpbNFAB__wrEoRNr4cCG8CoTdTmxdBi0HESQCKyJVnNAYzkLz_N6cqDMkyN81lNPNARiFXNgYbTZJktVpzeK1RdpxcfIUJ6oOnUeP3NSKIpD7Ho-qP7Bs5KZKiMIw1CzJGwzylos3Rr0OOeV0pZ7xKL_uJWZYQ5grVtZKzKves0BlXf_U7uORkf2yQg/https://www.amazon.com/stores/page/64067B3F-F9E4-418F-9F8B-04C517841381/?_encoding=UTF8&store_ref=SB_A098299967RTII6PGEYO-A082883826TWFMHG8VSJ0&pd_rd_plhdr=t&aaxitk=81aa0394265644cd102179a828f3b5fa&hsa_cr_id=0&lp_asins=1609714598%2C1516726154%2C160971461X&lp_query=ICC%20building%20inspector%20certification%20exam&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb0_bkgd&pd_rd_w=oI7ph&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=XHMY3T1T4V3MRVN1YQ8B&pd_rd_wg=wcoly&pd_rd_r=46bd9f2c-7d5d-4a6a-8e24-5030cac5b5fd
+                        - link [ref=f8e1519] [cursor=pointer]:
+                          - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JPp4m4-4ejorUYJrPwtGAqEAAAGf6pnZAwEAAAH2AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDEgICAlwRl8/clv1c_ek-wBPHXLbbUzhrzt69Nm4uUmvB_PMs5zz86jwGQKIwFrDMfKBQYRGM61icufQ2F4JJF_k7AC41h88ilm1LeUOw1lLW46OO7oFBFBSuLW3tXDyD1ABBpvg9S69OsZnAr3UDRDWCWKpSK9NCjivK3OX_DI9qkXnXrlcSQhX9qj4M_e2P9nsu7kxsFq7o_hdPcEIuZpBVwJinOzpxV54hncmu7bVNukGs2Vk2NeIE-Y8G4qz-3GHqGsanXwwaOukkbR3pQLqkIOvqCY3sSLprDIBxmcVYjGxDtxwB_8gps7fGUKLKotgxobkXgw_Go-LCCYM2pKDhqjX_Ul1ul5IQKs1vGnqdzMx7scfGLkJr7QV9xF0Odxhqd34lp7dkWBuJ3sRntHwqZyAKwJfQuG8kCQe9qn9vxG6yp1BIGPkBz_UrRHGBjd9CfDLLqAGvVJT3gjBzchv4BeeD4RehRI0A1j1OYGSoHXIGO6Mea9NkxYQQKGOJTh9bO9xu99fVGpXFauW3whIpu73MbrZjhFBrC9JbjaHzhf2-0i8PjI6KbMAsHJ0l1ycFqGAUIALnh7ApmOc3Jns9Y0LUVdBQnpj6Err9GHqKkhT7MX-_90AX7X8R9yk_RxLSzqxJ5B_Xlx6OMpXapSUE9yXswTySoscMAJlLN-8uhYtAWL3mpi-Slsz1djUxpBwdiRFVNagyC_uqtdUR_cBpkMejiuxixXSk7rRM90vZwPjQC-O2e0Qbx9SrjeeXx6YCiBZJLnBHTpOg---GXLCMCh7tzMi-tGrPEafmKIfPgdkRSXjFr9xIy7yzPw9irnYq3vgTBNehknms-hCeuYyGz5TrD5q2T9t1BpzgCr0rRRMrRCrrGcrFhYIf78uiyddXxAqiaPk-sP4mV6bhiPCfVn-u5NLy-qVK0zJtOE9W9ARDDvEXYflzBg8JKz_-r0rZiDDZvnzmybHbxG3qHX8QcxlMvAqDxJxOriXcRM18NBZxJ6ARJt4b9Hkw6Z3YBTK3DeKElsY1GwzmsXEY-iOCd5CpYDJZu-Sf1JXgtwYNyuZ0XNZnfFV_s7NjVcqyDTyWxGtYi-fID5_sivnAwaC-CtogH7fJUqulYbXzhCRRAD7yELdne_txRzAXnyafhDLyKVPcJe2f1hS0ZccB4xar25wTSZWIcYfDDp8nwI5V860WpTSLuGjpi84cIQTyFfyXqIsR_qr0OgANaFvlD37jVkX0kwtzVjd9Qln1I1_299OE-oraMLDuZM5U7_q5kTRV4SiUOGqcH5vWbVK2qh9m62yC3s-NbUV7V-Zu0yx4P763-_Cv8i4HY37aibfnu6_JcYg_s7FO8TVKjgB9sOzmg8uS-uLdaV5TLIWGKEeAOKlFGoifrZJdrHmBECIvSOxutlgqu88UgVb4xxcUKt6dY5_JicXshWLuZrZnwy7B_BFNAyzPl_Fcmj5l7P_Z_nqB1Bzio21z7oVZWshJVAubveAEIA2MTITEP2h8eqVJLsxzMIG9xJdFx7GbTQADYQaequTIYB8y4Sz_FV5a6Dl3ABgffpbNFAB__wrEoRNr4cCG8CoTdTmxdBi0HESQCKyJVnNAYzkLz_N6cqDMkyN81lNPNARiFXNgYbTZJktVpzeK1RdpxcfIUJ6oOnUeP3NSKIpD7Ho-qP7Bs5KZKiMIw1CzJGwzylos3Rr0OOeV0pZ7xKL_uJWZYQ5grVtZKzKves0BlXf_U7uORkf2yQg/https://www.amazon.com/stores/page/64067B3F-F9E4-418F-9F8B-04C517841381/?_encoding=UTF8&store_ref=SB_A098299967RTII6PGEYO-A082883826TWFMHG8VSJ0&pd_rd_plhdr=t&aaxitk=81aa0394265644cd102179a828f3b5fa&hsa_cr_id=0&lp_asins=1609714598%2C1516726154%2C160971461X&lp_query=ICC%20building%20inspector%20certification%20exam&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb0_ls&pd_rd_w=oI7ph&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=XHMY3T1T4V3MRVN1YQ8B&pd_rd_wg=wcoly&pd_rd_r=46bd9f2c-7d5d-4a6a-8e24-5030cac5b5fd
+                          - img "Mometrix Test Preparation" [ref=f8e1520]
+                        - generic [ref=f8e1522]:
+                          - generic [ref=f8e1523]:
+                            - link [ref=f8e1524] [cursor=pointer]:
+                              - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JPp4m4-4ejorUYJrPwtGAqEAAAGf6pnZAwEAAAH2AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDEgICAlwRl8/clv1c_ek-wBPHXLbbUzhrzt69Nm4uUmvB_PMs5zz86jwGQKIwFrDMfKBQYRGM61icufQ2F4JJF_k7AC41h88ilm1LeUOw1lLW46OO7oFBFBSuLW3tXDyD1ABBpvg9S69OsZnAr3UDRDWCWKpSK9NCjivK3OX_DI9qkXnXrlcSQhX9qj4M_e2P9nsu7kxsFq7o_hdPcEIuZpBVwJinOzpxV54hncmu7bVNukGs2Vk2NeIE-Y8G4qz-3GHqGsanXwwaOukkbR3pQLqkIOvqCY3sSLprDIBxmcVYjGxDtxwB_8gps7fGUKLKotgxobkXgw_Go-LCCYM2pKDhqjX_Ul1ul5IQKs1vGnqdzMx7scfGLkJr7QV9xF0Odxhqd34lp7dkWBuJ3sRntHwqZyAKwJfQuG8kCQe9qn9vxG6yp1BIGPkBz_UrRHGBjd9CfDLLqAGvVJT3gjBzchv4BeeD4RehRI0A1j1OYGSoHXIGO6Mea9NkxYQQKGOJTh9bO9xu99fVGpXFauW3whIpu73MbrZjhFBrC9JbjaHzhf2-0i8PjI6KbMAsHJ0l1ycFqGAUIALnh7ApmOc3Jns9Y0LUVdBQnpj6Err9GHqKkhT7MX-_90AX7X8R9yk_RxLSzqxJ5B_Xlx6OMpXapSUE9yXswTySoscMAJlLN-8uhYtAWL3mpi-Slsz1djUxpBwdiRFVNagyC_uqtdUR_cBpkMejiuxixXSk7rRM90vZwPjQC-O2e0Qbx9SrjeeXx6YCiBZJLnBHTpOg---GXLCMCh7tzMi-tGrPEafmKIfPgdkRSXjFr9xIy7yzPw9irnYq3vgTBNehknms-hCeuYyGz5TrD5q2T9t1BpzgCr0rRRMrRCrrGcrFhYIf78uiyddXxAqiaPk-sP4mV6bhiPCfVn-u5NLy-qVK0zJtOE9W9ARDDvEXYflzBg8JKz_-r0rZiDDZvnzmybHbxG3qHX8QcxlMvAqDxJxOriXcRM18NBZxJ6ARJt4b9Hkw6Z3YBTK3DeKElsY1GwzmsXEY-iOCd5CpYDJZu-Sf1JXgtwYNyuZ0XNZnfFV_s7NjVcqyDTyWxGtYi-fID5_sivnAwaC-CtogH7fJUqulYbXzhCRRAD7yELdne_txRzAXnyafhDLyKVPcJe2f1hS0ZccB4xar25wTSZWIcYfDDp8nwI5V860WpTSLuGjpi84cIQTyFfyXqIsR_qr0OgANaFvlD37jVkX0kwtzVjd9Qln1I1_299OE-oraMLDuZM5U7_q5kTRV4SiUOGqcH5vWbVK2qh9m62yC3s-NbUV7V-Zu0yx4P763-_Cv8i4HY37aibfnu6_JcYg_s7FO8TVKjgB9sOzmg8uS-uLdaV5TLIWGKEeAOKlFGoifrZJdrHmBECIvSOxutlgqu88UgVb4xxcUKt6dY5_JicXshWLuZrZnwy7B_BFNAyzPl_Fcmj5l7P_Z_nqB1Bzio21z7oVZWshJVAubveAEIA2MTITEP2h8eqVJLsxzMIG9xJdFx7GbTQADYQaequTIYB8y4Sz_FV5a6Dl3ABgffpbNFAB__wrEoRNr4cCG8CoTdTmxdBi0HESQCKyJVnNAYzkLz_N6cqDMkyN81lNPNARiFXNgYbTZJktVpzeK1RdpxcfIUJ6oOnUeP3NSKIpD7Ho-qP7Bs5KZKiMIw1CzJGwzylos3Rr0OOeV0pZ7xKL_uJWZYQ5grVtZKzKves0BlXf_U7uORkf2yQg/https://www.amazon.com/stores/page/64067B3F-F9E4-418F-9F8B-04C517841381/?_encoding=UTF8&store_ref=SB_A098299967RTII6PGEYO-A082883826TWFMHG8VSJ0&pd_rd_plhdr=t&aaxitk=81aa0394265644cd102179a828f3b5fa&hsa_cr_id=0&lp_asins=1609714598%2C1516726154%2C160971461X&lp_query=ICC%20building%20inspector%20certification%20exam&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb0_bkgd&pd_rd_w=oI7ph&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=XHMY3T1T4V3MRVN1YQ8B&pd_rd_wg=wcoly&pd_rd_r=46bd9f2c-7d5d-4a6a-8e24-5030cac5b5fd
+                            - link [ref=f8e1525] [cursor=pointer]:
+                              - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JPp4m4-4ejorUYJrPwtGAqEAAAGf6pnZAwEAAAH2AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDEgICAlwRl8/clv1c_ek-wBPHXLbbUzhrzt69Nm4uUmvB_PMs5zz86jwGQKIwFrDMfKBQYRGM61icufQ2F4JJF_k7AC41h88ilm1LeUOw1lLW46OO7oFBFBSuLW3tXDyD1ABBpvg9S69OsZnAr3UDRDWCWKpSK9NCjivK3OX_DI9qkXnXrlcSQhX9qj4M_e2P9nsu7kxsFq7o_hdPcEIuZpBVwJinOzpxV54hncmu7bVNukGs2Vk2NeIE-Y8G4qz-3GHqGsanXwwaOukkbR3pQLqkIOvqCY3sSLprDIBxmcVYjGxDtxwB_8gps7fGUKLKotgxobkXgw_Go-LCCYM2pKDhqjX_Ul1ul5IQKs1vGnqdzMx7scfGLkJr7QV9xF0Odxhqd34lp7dkWBuJ3sRntHwqZyAKwJfQuG8kCQe9qn9vxG6yp1BIGPkBz_UrRHGBjd9CfDLLqAGvVJT3gjBzchv4BeeD4RehRI0A1j1OYGSoHXIGO6Mea9NkxYQQKGOJTh9bO9xu99fVGpXFauW3whIpu73MbrZjhFBrC9JbjaHzhf2-0i8PjI6KbMAsHJ0l1ycFqGAUIALnh7ApmOc3Jns9Y0LUVdBQnpj6Err9GHqKkhT7MX-_90AX7X8R9yk_RxLSzqxJ5B_Xlx6OMpXapSUE9yXswTySoscMAJlLN-8uhYtAWL3mpi-Slsz1djUxpBwdiRFVNagyC_uqtdUR_cBpkMejiuxixXSk7rRM90vZwPjQC-O2e0Qbx9SrjeeXx6YCiBZJLnBHTpOg---GXLCMCh7tzMi-tGrPEafmKIfPgdkRSXjFr9xIy7yzPw9irnYq3vgTBNehknms-hCeuYyGz5TrD5q2T9t1BpzgCr0rRRMrRCrrGcrFhYIf78uiyddXxAqiaPk-sP4mV6bhiPCfVn-u5NLy-qVK0zJtOE9W9ARDDvEXYflzBg8JKz_-r0rZiDDZvnzmybHbxG3qHX8QcxlMvAqDxJxOriXcRM18NBZxJ6ARJt4b9Hkw6Z3YBTK3DeKElsY1GwzmsXEY-iOCd5CpYDJZu-Sf1JXgtwYNyuZ0XNZnfFV_s7NjVcqyDTyWxGtYi-fID5_sivnAwaC-CtogH7fJUqulYbXzhCRRAD7yELdne_txRzAXnyafhDLyKVPcJe2f1hS0ZccB4xar25wTSZWIcYfDDp8nwI5V860WpTSLuGjpi84cIQTyFfyXqIsR_qr0OgANaFvlD37jVkX0kwtzVjd9Qln1I1_299OE-oraMLDuZM5U7_q5kTRV4SiUOGqcH5vWbVK2qh9m62yC3s-NbUV7V-Zu0yx4P763-_Cv8i4HY37aibfnu6_JcYg_s7FO8TVKjgB9sOzmg8uS-uLdaV5TLIWGKEeAOKlFGoifrZJdrHmBECIvSOxutlgqu88UgVb4xxcUKt6dY5_JicXshWLuZrZnwy7B_BFNAyzPl_Fcmj5l7P_Z_nqB1Bzio21z7oVZWshJVAubveAEIA2MTITEP2h8eqVJLsxzMIG9xJdFx7GbTQADYQaequTIYB8y4Sz_FV5a6Dl3ABgffpbNFAB__wrEoRNr4cCG8CoTdTmxdBi0HESQCKyJVnNAYzkLz_N6cqDMkyN81lNPNARiFXNgYbTZJktVpzeK1RdpxcfIUJ6oOnUeP3NSKIpD7Ho-qP7Bs5KZKiMIw1CzJGwzylos3Rr0OOeV0pZ7xKL_uJWZYQ5grVtZKzKves0BlXf_U7uORkf2yQg/https://www.amazon.com/stores/page/64067B3F-F9E4-418F-9F8B-04C517841381/?_encoding=UTF8&store_ref=SB_A098299967RTII6PGEYO-A082883826TWFMHG8VSJ0&pd_rd_plhdr=t&aaxitk=81aa0394265644cd102179a828f3b5fa&hsa_cr_id=0&lp_asins=1609714598%2C1516726154%2C160971461X&lp_query=ICC%20building%20inspector%20certification%20exam&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb0_logo&pd_rd_w=oI7ph&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=XHMY3T1T4V3MRVN1YQ8B&pd_rd_wg=wcoly&pd_rd_r=46bd9f2c-7d5d-4a6a-8e24-5030cac5b5fd
+                              - img "Mometrix Test Preparation" [ref=f8e1527]
+                          - generic [ref=f8e1528]:
+                            - link [ref=f8e1529] [cursor=pointer]:
+                              - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JPp4m4-4ejorUYJrPwtGAqEAAAGf6pnZAwEAAAH2AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDEgICAlwRl8/clv1c_ek-wBPHXLbbUzhrzt69Nm4uUmvB_PMs5zz86jwGQKIwFrDMfKBQYRGM61icufQ2F4JJF_k7AC41h88ilm1LeUOw1lLW46OO7oFBFBSuLW3tXDyD1ABBpvg9S69OsZnAr3UDRDWCWKpSK9NCjivK3OX_DI9qkXnXrlcSQhX9qj4M_e2P9nsu7kxsFq7o_hdPcEIuZpBVwJinOzpxV54hncmu7bVNukGs2Vk2NeIE-Y8G4qz-3GHqGsanXwwaOukkbR3pQLqkIOvqCY3sSLprDIBxmcVYjGxDtxwB_8gps7fGUKLKotgxobkXgw_Go-LCCYM2pKDhqjX_Ul1ul5IQKs1vGnqdzMx7scfGLkJr7QV9xF0Odxhqd34lp7dkWBuJ3sRntHwqZyAKwJfQuG8kCQe9qn9vxG6yp1BIGPkBz_UrRHGBjd9CfDLLqAGvVJT3gjBzchv4BeeD4RehRI0A1j1OYGSoHXIGO6Mea9NkxYQQKGOJTh9bO9xu99fVGpXFauW3whIpu73MbrZjhFBrC9JbjaHzhf2-0i8PjI6KbMAsHJ0l1ycFqGAUIALnh7ApmOc3Jns9Y0LUVdBQnpj6Err9GHqKkhT7MX-_90AX7X8R9yk_RxLSzqxJ5B_Xlx6OMpXapSUE9yXswTySoscMAJlLN-8uhYtAWL3mpi-Slsz1djUxpBwdiRFVNagyC_uqtdUR_cBpkMejiuxixXSk7rRM90vZwPjQC-O2e0Qbx9SrjeeXx6YCiBZJLnBHTpOg---GXLCMCh7tzMi-tGrPEafmKIfPgdkRSXjFr9xIy7yzPw9irnYq3vgTBNehknms-hCeuYyGz5TrD5q2T9t1BpzgCr0rRRMrRCrrGcrFhYIf78uiyddXxAqiaPk-sP4mV6bhiPCfVn-u5NLy-qVK0zJtOE9W9ARDDvEXYflzBg8JKz_-r0rZiDDZvnzmybHbxG3qHX8QcxlMvAqDxJxOriXcRM18NBZxJ6ARJt4b9Hkw6Z3YBTK3DeKElsY1GwzmsXEY-iOCd5CpYDJZu-Sf1JXgtwYNyuZ0XNZnfFV_s7NjVcqyDTyWxGtYi-fID5_sivnAwaC-CtogH7fJUqulYbXzhCRRAD7yELdne_txRzAXnyafhDLyKVPcJe2f1hS0ZccB4xar25wTSZWIcYfDDp8nwI5V860WpTSLuGjpi84cIQTyFfyXqIsR_qr0OgANaFvlD37jVkX0kwtzVjd9Qln1I1_299OE-oraMLDuZM5U7_q5kTRV4SiUOGqcH5vWbVK2qh9m62yC3s-NbUV7V-Zu0yx4P763-_Cv8i4HY37aibfnu6_JcYg_s7FO8TVKjgB9sOzmg8uS-uLdaV5TLIWGKEeAOKlFGoifrZJdrHmBECIvSOxutlgqu88UgVb4xxcUKt6dY5_JicXshWLuZrZnwy7B_BFNAyzPl_Fcmj5l7P_Z_nqB1Bzio21z7oVZWshJVAubveAEIA2MTITEP2h8eqVJLsxzMIG9xJdFx7GbTQADYQaequTIYB8y4Sz_FV5a6Dl3ABgffpbNFAB__wrEoRNr4cCG8CoTdTmxdBi0HESQCKyJVnNAYzkLz_N6cqDMkyN81lNPNARiFXNgYbTZJktVpzeK1RdpxcfIUJ6oOnUeP3NSKIpD7Ho-qP7Bs5KZKiMIw1CzJGwzylos3Rr0OOeV0pZ7xKL_uJWZYQ5grVtZKzKves0BlXf_U7uORkf2yQg/https://www.amazon.com/stores/page/64067B3F-F9E4-418F-9F8B-04C517841381/?_encoding=UTF8&store_ref=SB_A098299967RTII6PGEYO-A082883826TWFMHG8VSJ0&pd_rd_plhdr=t&aaxitk=81aa0394265644cd102179a828f3b5fa&hsa_cr_id=0&lp_asins=1609714598%2C1516726154%2C160971461X&lp_query=ICC%20building%20inspector%20certification%20exam&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb0_bkgd&pd_rd_w=oI7ph&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=XHMY3T1T4V3MRVN1YQ8B&pd_rd_wg=wcoly&pd_rd_r=46bd9f2c-7d5d-4a6a-8e24-5030cac5b5fd
+                            - link "Learn Faster. Score Higher." [ref=f8e1530] [cursor=pointer]:
+                              - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JPp4m4-4ejorUYJrPwtGAqEAAAGf6pnZAwEAAAH2AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDEgICAlwRl8/clv1c_ek-wBPHXLbbUzhrzt69Nm4uUmvB_PMs5zz86jwGQKIwFrDMfKBQYRGM61icufQ2F4JJF_k7AC41h88ilm1LeUOw1lLW46OO7oFBFBSuLW3tXDyD1ABBpvg9S69OsZnAr3UDRDWCWKpSK9NCjivK3OX_DI9qkXnXrlcSQhX9qj4M_e2P9nsu7kxsFq7o_hdPcEIuZpBVwJinOzpxV54hncmu7bVNukGs2Vk2NeIE-Y8G4qz-3GHqGsanXwwaOukkbR3pQLqkIOvqCY3sSLprDIBxmcVYjGxDtxwB_8gps7fGUKLKotgxobkXgw_Go-LCCYM2pKDhqjX_Ul1ul5IQKs1vGnqdzMx7scfGLkJr7QV9xF0Odxhqd34lp7dkWBuJ3sRntHwqZyAKwJfQuG8kCQe9qn9vxG6yp1BIGPkBz_UrRHGBjd9CfDLLqAGvVJT3gjBzchv4BeeD4RehRI0A1j1OYGSoHXIGO6Mea9NkxYQQKGOJTh9bO9xu99fVGpXFauW3whIpu73MbrZjhFBrC9JbjaHzhf2-0i8PjI6KbMAsHJ0l1ycFqGAUIALnh7ApmOc3Jns9Y0LUVdBQnpj6Err9GHqKkhT7MX-_90AX7X8R9yk_RxLSzqxJ5B_Xlx6OMpXapSUE9yXswTySoscMAJlLN-8uhYtAWL3mpi-Slsz1djUxpBwdiRFVNagyC_uqtdUR_cBpkMejiuxixXSk7rRM90vZwPjQC-O2e0Qbx9SrjeeXx6YCiBZJLnBHTpOg---GXLCMCh7tzMi-tGrPEafmKIfPgdkRSXjFr9xIy7yzPw9irnYq3vgTBNehknms-hCeuYyGz5TrD5q2T9t1BpzgCr0rRRMrRCrrGcrFhYIf78uiyddXxAqiaPk-sP4mV6bhiPCfVn-u5NLy-qVK0zJtOE9W9ARDDvEXYflzBg8JKz_-r0rZiDDZvnzmybHbxG3qHX8QcxlMvAqDxJxOriXcRM18NBZxJ6ARJt4b9Hkw6Z3YBTK3DeKElsY1GwzmsXEY-iOCd5CpYDJZu-Sf1JXgtwYNyuZ0XNZnfFV_s7NjVcqyDTyWxGtYi-fID5_sivnAwaC-CtogH7fJUqulYbXzhCRRAD7yELdne_txRzAXnyafhDLyKVPcJe2f1hS0ZccB4xar25wTSZWIcYfDDp8nwI5V860WpTSLuGjpi84cIQTyFfyXqIsR_qr0OgANaFvlD37jVkX0kwtzVjd9Qln1I1_299OE-oraMLDuZM5U7_q5kTRV4SiUOGqcH5vWbVK2qh9m62yC3s-NbUV7V-Zu0yx4P763-_Cv8i4HY37aibfnu6_JcYg_s7FO8TVKjgB9sOzmg8uS-uLdaV5TLIWGKEeAOKlFGoifrZJdrHmBECIvSOxutlgqu88UgVb4xxcUKt6dY5_JicXshWLuZrZnwy7B_BFNAyzPl_Fcmj5l7P_Z_nqB1Bzio21z7oVZWshJVAubveAEIA2MTITEP2h8eqVJLsxzMIG9xJdFx7GbTQADYQaequTIYB8y4Sz_FV5a6Dl3ABgffpbNFAB__wrEoRNr4cCG8CoTdTmxdBi0HESQCKyJVnNAYzkLz_N6cqDMkyN81lNPNARiFXNgYbTZJktVpzeK1RdpxcfIUJ6oOnUeP3NSKIpD7Ho-qP7Bs5KZKiMIw1CzJGwzylos3Rr0OOeV0pZ7xKL_uJWZYQ5grVtZKzKves0BlXf_U7uORkf2yQg/https://www.amazon.com/stores/page/64067B3F-F9E4-418F-9F8B-04C517841381/?_encoding=UTF8&store_ref=SB_A098299967RTII6PGEYO-A082883826TWFMHG8VSJ0&pd_rd_plhdr=t&aaxitk=81aa0394265644cd102179a828f3b5fa&hsa_cr_id=0&lp_asins=1609714598%2C1516726154%2C160971461X&lp_query=ICC%20building%20inspector%20certification%20exam&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb0_hl&pd_rd_w=oI7ph&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=XHMY3T1T4V3MRVN1YQ8B&pd_rd_wg=wcoly&pd_rd_r=46bd9f2c-7d5d-4a6a-8e24-5030cac5b5fd
+                              - generic [ref=f8e1532]:
+                                - generic [ref=f8e1533]: Learn Faster. Score Higher.
+                                - generic [ref=f8e1534]: Learn Faster. Score Higher.
+                  - generic [ref=f8e1536]:
+                    - generic:
+                      - generic:
+                        - link:
+                          - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JJYmouMT-F5gLOa4t8RFYesAAAGf6pnZBAEAAAH2AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDEgICABSKEJ/clv1c_ek-wBPHXKjbXDkeLEb9Jc4J6o9E1ijPQXRX5NQIvC4reCEjzXtmcREWJS3gIpoSmf-ryEdYITTKL8EammxDoTVskrE6geCMxUZ-ECyhQH8Q7qJ0bemmgEWGr7um0okLRdpi644rnNT3ZS_7Qj0ZAoeDoYh2cnA2qksBQz_2LzYUKIS-dn82j1oef0zBgmqflvbaNS6x3fhz81KidFwrBZWihPZ4JQB8g1AjBP5jOXtk6QQekmgOOtRxVwHKKEBzeA8Fbt3PciKwRNZzNl15zvzMcYt5VEaRLwqdAxgYp8jAXAff5a-NjGIbNCbE4c2qZalUGTTWxThF3i5sp9APLl38WRaowK1wVSbepRPlNtYFuSymZfOg6NN4T9mo2J2bWyETYnV_xNwEjZCwQfMkXPstbhUgSa_LT7tVK7Jy34gNAF7PhTt6ZDK7qAGvXJT0FrQZtzj-pZzRCpphpJ1ScQsOMpKWShUcMs1AXLCNDXMK5l8JYNmq_NjAP9d1GpRn2b0IF9uVtCrmNmwXCMKeYL08ZRN43BI6mBZ6bqM-iJmVCyVr_ptPjbFOD5H1m_zMdSGRUzlY7ufRiqvAMHIW47NJz1zdbCouicmZ4zMOwgA4aqoKew_rfXrHmgAlSB1GrcA-kgqn6SNR-qQs4Ehit_yWei-Zw5RgYpMhqDjqW-ZBgI8t83ujiSFHrh5Y8cXT_KrVtWEYzXOTA1OCuRd6OJt1gBHUn0oGyK55ApWsIxSj_omoJLA3q800SCbjUrtDjrWNIh79kRxsqxMzXSLumYcSMIfPgdkRiXvGu4JJTDRR3nUpn5k7tFVjwR_srEmbsTzJchsn9uYkalY1v6iuTCcEQzTkbIghcIgLp48tihMHy7rT2vxISxldsfExYs3WG-RZp2KBvOSn3auKfbvvV2xqkcHOIKY8ynsAD0w5gfCLSy_QbWdyeKnuPCs71vWdooJwgrPih__RImmRZqyy0T3eQq6mAdk7hvW1IBXavQ77Wjim0HhaNBteYGp2gp1E2BsKqde7vtqEPHijr0nUPDHWNdRSjO9qG8M0hm87nQWNgu33ZSGRaBz-8yIPC-xZRvOCG8uUrTiItuxzVnrwUVXW7JMDFIEbBgDwWo5u5HXKlec2KsXqXZm26PnM_QNuEGNN0GS58u8ksLxJ_abvtRyOl9YjiNnanivZIFD1Pt3akeXtUJ5-6s65O8ndhFD8WFsltjaCpCB4FuzDT-V8brYYTieMh2_wVdCGva-EIG-bGzcER7MuNY-53s-fH_3VhL6r5FwX4aRtafGEhuJWC3jpPfNqDy3N_9u4DzyUTDNvh8266UgUqYr_Wc_9GRCPcNHxgvmDQCfXPM0Lr72NE4GECyCvXugvfXp-fCtxdTuJCWU4bfI6u4dzAx8lAl2m78MkgyKYMUEjjjMfjSAa_2_sKsiW3xiMLw8xnscnxJ0jMMsM6ui4FkAM2tadgC8syMAS0BqukYTYXCNVfmZmwnwOGxxSP4HQ86tbWaz-zImS-HfVEKpCJmF45gs9yuJdL6r_YVk7KFCpWYrxO9nHvhJHx0j8r6gcpyAHaU6OxpWk94PSOUId6wz1WR3S6vrLg-crm85WPNLQ8pll7xXP71QK1MVH5RAvrQ89VtZqoGxIARNdvztW6CMwU-tH5cV-s4rDZYVbeMfG9HTggvVS_fwDP04VfAVryLTe-QFtQaeanZYdzmeHW3lt49KaaYGUWacc/https://www.amazon.com/stores/page/72860550-85D2-4BE4-AF4D-D2FAA2B6AC5C/?_encoding=UTF8&store_ref=SB_A10167302U1COO361KTSS-A0806758QPLKUP1XVO8C&pd_rd_plhdr=t&aaxitk=f061c2c39122149db8e112c61b4d8f63&hsa_cr_id=0&lp_asins=0826159281%2C0826193064%2C082614571X&lp_query=ICC%20building%20inspector%20certification%20exam&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb1_bkgd&pd_rd_w=oI7ph&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=XHMY3T1T4V3MRVN1YQ8B&pd_rd_wg=wcoly&pd_rd_r=46bd9f2c-7d5d-4a6a-8e24-5030cac5b5fd
+                        - link [ref=f8e1537] [cursor=pointer]:
+                          - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JJYmouMT-F5gLOa4t8RFYesAAAGf6pnZBAEAAAH2AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDEgICABSKEJ/clv1c_ek-wBPHXKjbXDkeLEb9Jc4J6o9E1ijPQXRX5NQIvC4reCEjzXtmcREWJS3gIpoSmf-ryEdYITTKL8EammxDoTVskrE6geCMxUZ-ECyhQH8Q7qJ0bemmgEWGr7um0okLRdpi644rnNT3ZS_7Qj0ZAoeDoYh2cnA2qksBQz_2LzYUKIS-dn82j1oef0zBgmqflvbaNS6x3fhz81KidFwrBZWihPZ4JQB8g1AjBP5jOXtk6QQekmgOOtRxVwHKKEBzeA8Fbt3PciKwRNZzNl15zvzMcYt5VEaRLwqdAxgYp8jAXAff5a-NjGIbNCbE4c2qZalUGTTWxThF3i5sp9APLl38WRaowK1wVSbepRPlNtYFuSymZfOg6NN4T9mo2J2bWyETYnV_xNwEjZCwQfMkXPstbhUgSa_LT7tVK7Jy34gNAF7PhTt6ZDK7qAGvXJT0FrQZtzj-pZzRCpphpJ1ScQsOMpKWShUcMs1AXLCNDXMK5l8JYNmq_NjAP9d1GpRn2b0IF9uVtCrmNmwXCMKeYL08ZRN43BI6mBZ6bqM-iJmVCyVr_ptPjbFOD5H1m_zMdSGRUzlY7ufRiqvAMHIW47NJz1zdbCouicmZ4zMOwgA4aqoKew_rfXrHmgAlSB1GrcA-kgqn6SNR-qQs4Ehit_yWei-Zw5RgYpMhqDjqW-ZBgI8t83ujiSFHrh5Y8cXT_KrVtWEYzXOTA1OCuRd6OJt1gBHUn0oGyK55ApWsIxSj_omoJLA3q800SCbjUrtDjrWNIh79kRxsqxMzXSLumYcSMIfPgdkRiXvGu4JJTDRR3nUpn5k7tFVjwR_srEmbsTzJchsn9uYkalY1v6iuTCcEQzTkbIghcIgLp48tihMHy7rT2vxISxldsfExYs3WG-RZp2KBvOSn3auKfbvvV2xqkcHOIKY8ynsAD0w5gfCLSy_QbWdyeKnuPCs71vWdooJwgrPih__RImmRZqyy0T3eQq6mAdk7hvW1IBXavQ77Wjim0HhaNBteYGp2gp1E2BsKqde7vtqEPHijr0nUPDHWNdRSjO9qG8M0hm87nQWNgu33ZSGRaBz-8yIPC-xZRvOCG8uUrTiItuxzVnrwUVXW7JMDFIEbBgDwWo5u5HXKlec2KsXqXZm26PnM_QNuEGNN0GS58u8ksLxJ_abvtRyOl9YjiNnanivZIFD1Pt3akeXtUJ5-6s65O8ndhFD8WFsltjaCpCB4FuzDT-V8brYYTieMh2_wVdCGva-EIG-bGzcER7MuNY-53s-fH_3VhL6r5FwX4aRtafGEhuJWC3jpPfNqDy3N_9u4DzyUTDNvh8266UgUqYr_Wc_9GRCPcNHxgvmDQCfXPM0Lr72NE4GECyCvXugvfXp-fCtxdTuJCWU4bfI6u4dzAx8lAl2m78MkgyKYMUEjjjMfjSAa_2_sKsiW3xiMLw8xnscnxJ0jMMsM6ui4FkAM2tadgC8syMAS0BqukYTYXCNVfmZmwnwOGxxSP4HQ86tbWaz-zImS-HfVEKpCJmF45gs9yuJdL6r_YVk7KFCpWYrxO9nHvhJHx0j8r6gcpyAHaU6OxpWk94PSOUId6wz1WR3S6vrLg-crm85WPNLQ8pll7xXP71QK1MVH5RAvrQ89VtZqoGxIARNdvztW6CMwU-tH5cV-s4rDZYVbeMfG9HTggvVS_fwDP04VfAVryLTe-QFtQaeanZYdzmeHW3lt49KaaYGUWacc/https://www.amazon.com/stores/page/72860550-85D2-4BE4-AF4D-D2FAA2B6AC5C/?_encoding=UTF8&store_ref=SB_A10167302U1COO361KTSS-A0806758QPLKUP1XVO8C&pd_rd_plhdr=t&aaxitk=f061c2c39122149db8e112c61b4d8f63&hsa_cr_id=0&lp_asins=0826159281%2C0826193064%2C082614571X&lp_query=ICC%20building%20inspector%20certification%20exam&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb1_ls&pd_rd_w=oI7ph&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=XHMY3T1T4V3MRVN1YQ8B&pd_rd_wg=wcoly&pd_rd_r=46bd9f2c-7d5d-4a6a-8e24-5030cac5b5fd
+                          - img "Springer Publishing Test Prep" [ref=f8e1538]
+                        - generic [ref=f8e1540]:
+                          - generic [ref=f8e1541]:
+                            - link [ref=f8e1542] [cursor=pointer]:
+                              - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JJYmouMT-F5gLOa4t8RFYesAAAGf6pnZBAEAAAH2AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDEgICABSKEJ/clv1c_ek-wBPHXKjbXDkeLEb9Jc4J6o9E1ijPQXRX5NQIvC4reCEjzXtmcREWJS3gIpoSmf-ryEdYITTKL8EammxDoTVskrE6geCMxUZ-ECyhQH8Q7qJ0bemmgEWGr7um0okLRdpi644rnNT3ZS_7Qj0ZAoeDoYh2cnA2qksBQz_2LzYUKIS-dn82j1oef0zBgmqflvbaNS6x3fhz81KidFwrBZWihPZ4JQB8g1AjBP5jOXtk6QQekmgOOtRxVwHKKEBzeA8Fbt3PciKwRNZzNl15zvzMcYt5VEaRLwqdAxgYp8jAXAff5a-NjGIbNCbE4c2qZalUGTTWxThF3i5sp9APLl38WRaowK1wVSbepRPlNtYFuSymZfOg6NN4T9mo2J2bWyETYnV_xNwEjZCwQfMkXPstbhUgSa_LT7tVK7Jy34gNAF7PhTt6ZDK7qAGvXJT0FrQZtzj-pZzRCpphpJ1ScQsOMpKWShUcMs1AXLCNDXMK5l8JYNmq_NjAP9d1GpRn2b0IF9uVtCrmNmwXCMKeYL08ZRN43BI6mBZ6bqM-iJmVCyVr_ptPjbFOD5H1m_zMdSGRUzlY7ufRiqvAMHIW47NJz1zdbCouicmZ4zMOwgA4aqoKew_rfXrHmgAlSB1GrcA-kgqn6SNR-qQs4Ehit_yWei-Zw5RgYpMhqDjqW-ZBgI8t83ujiSFHrh5Y8cXT_KrVtWEYzXOTA1OCuRd6OJt1gBHUn0oGyK55ApWsIxSj_omoJLA3q800SCbjUrtDjrWNIh79kRxsqxMzXSLumYcSMIfPgdkRiXvGu4JJTDRR3nUpn5k7tFVjwR_srEmbsTzJchsn9uYkalY1v6iuTCcEQzTkbIghcIgLp48tihMHy7rT2vxISxldsfExYs3WG-RZp2KBvOSn3auKfbvvV2xqkcHOIKY8ynsAD0w5gfCLSy_QbWdyeKnuPCs71vWdooJwgrPih__RImmRZqyy0T3eQq6mAdk7hvW1IBXavQ77Wjim0HhaNBteYGp2gp1E2BsKqde7vtqEPHijr0nUPDHWNdRSjO9qG8M0hm87nQWNgu33ZSGRaBz-8yIPC-xZRvOCG8uUrTiItuxzVnrwUVXW7JMDFIEbBgDwWo5u5HXKlec2KsXqXZm26PnM_QNuEGNN0GS58u8ksLxJ_abvtRyOl9YjiNnanivZIFD1Pt3akeXtUJ5-6s65O8ndhFD8WFsltjaCpCB4FuzDT-V8brYYTieMh2_wVdCGva-EIG-bGzcER7MuNY-53s-fH_3VhL6r5FwX4aRtafGEhuJWC3jpPfNqDy3N_9u4DzyUTDNvh8266UgUqYr_Wc_9GRCPcNHxgvmDQCfXPM0Lr72NE4GECyCvXugvfXp-fCtxdTuJCWU4bfI6u4dzAx8lAl2m78MkgyKYMUEjjjMfjSAa_2_sKsiW3xiMLw8xnscnxJ0jMMsM6ui4FkAM2tadgC8syMAS0BqukYTYXCNVfmZmwnwOGxxSP4HQ86tbWaz-zImS-HfVEKpCJmF45gs9yuJdL6r_YVk7KFCpWYrxO9nHvhJHx0j8r6gcpyAHaU6OxpWk94PSOUId6wz1WR3S6vrLg-crm85WPNLQ8pll7xXP71QK1MVH5RAvrQ89VtZqoGxIARNdvztW6CMwU-tH5cV-s4rDZYVbeMfG9HTggvVS_fwDP04VfAVryLTe-QFtQaeanZYdzmeHW3lt49KaaYGUWacc/https://www.amazon.com/stores/page/72860550-85D2-4BE4-AF4D-D2FAA2B6AC5C/?_encoding=UTF8&store_ref=SB_A10167302U1COO361KTSS-A0806758QPLKUP1XVO8C&pd_rd_plhdr=t&aaxitk=f061c2c39122149db8e112c61b4d8f63&hsa_cr_id=0&lp_asins=0826159281%2C0826193064%2C082614571X&lp_query=ICC%20building%20inspector%20certification%20exam&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb1_bkgd&pd_rd_w=oI7ph&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=XHMY3T1T4V3MRVN1YQ8B&pd_rd_wg=wcoly&pd_rd_r=46bd9f2c-7d5d-4a6a-8e24-5030cac5b5fd
+                            - link [ref=f8e1543] [cursor=pointer]:
+                              - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JJYmouMT-F5gLOa4t8RFYesAAAGf6pnZBAEAAAH2AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDEgICABSKEJ/clv1c_ek-wBPHXKjbXDkeLEb9Jc4J6o9E1ijPQXRX5NQIvC4reCEjzXtmcREWJS3gIpoSmf-ryEdYITTKL8EammxDoTVskrE6geCMxUZ-ECyhQH8Q7qJ0bemmgEWGr7um0okLRdpi644rnNT3ZS_7Qj0ZAoeDoYh2cnA2qksBQz_2LzYUKIS-dn82j1oef0zBgmqflvbaNS6x3fhz81KidFwrBZWihPZ4JQB8g1AjBP5jOXtk6QQekmgOOtRxVwHKKEBzeA8Fbt3PciKwRNZzNl15zvzMcYt5VEaRLwqdAxgYp8jAXAff5a-NjGIbNCbE4c2qZalUGTTWxThF3i5sp9APLl38WRaowK1wVSbepRPlNtYFuSymZfOg6NN4T9mo2J2bWyETYnV_xNwEjZCwQfMkXPstbhUgSa_LT7tVK7Jy34gNAF7PhTt6ZDK7qAGvXJT0FrQZtzj-pZzRCpphpJ1ScQsOMpKWShUcMs1AXLCNDXMK5l8JYNmq_NjAP9d1GpRn2b0IF9uVtCrmNmwXCMKeYL08ZRN43BI6mBZ6bqM-iJmVCyVr_ptPjbFOD5H1m_zMdSGRUzlY7ufRiqvAMHIW47NJz1zdbCouicmZ4zMOwgA4aqoKew_rfXrHmgAlSB1GrcA-kgqn6SNR-qQs4Ehit_yWei-Zw5RgYpMhqDjqW-ZBgI8t83ujiSFHrh5Y8cXT_KrVtWEYzXOTA1OCuRd6OJt1gBHUn0oGyK55ApWsIxSj_omoJLA3q800SCbjUrtDjrWNIh79kRxsqxMzXSLumYcSMIfPgdkRiXvGu4JJTDRR3nUpn5k7tFVjwR_srEmbsTzJchsn9uYkalY1v6iuTCcEQzTkbIghcIgLp48tihMHy7rT2vxISxldsfExYs3WG-RZp2KBvOSn3auKfbvvV2xqkcHOIKY8ynsAD0w5gfCLSy_QbWdyeKnuPCs71vWdooJwgrPih__RImmRZqyy0T3eQq6mAdk7hvW1IBXavQ77Wjim0HhaNBteYGp2gp1E2BsKqde7vtqEPHijr0nUPDHWNdRSjO9qG8M0hm87nQWNgu33ZSGRaBz-8yIPC-xZRvOCG8uUrTiItuxzVnrwUVXW7JMDFIEbBgDwWo5u5HXKlec2KsXqXZm26PnM_QNuEGNN0GS58u8ksLxJ_abvtRyOl9YjiNnanivZIFD1Pt3akeXtUJ5-6s65O8ndhFD8WFsltjaCpCB4FuzDT-V8brYYTieMh2_wVdCGva-EIG-bGzcER7MuNY-53s-fH_3VhL6r5FwX4aRtafGEhuJWC3jpPfNqDy3N_9u4DzyUTDNvh8266UgUqYr_Wc_9GRCPcNHxgvmDQCfXPM0Lr72NE4GECyCvXugvfXp-fCtxdTuJCWU4bfI6u4dzAx8lAl2m78MkgyKYMUEjjjMfjSAa_2_sKsiW3xiMLw8xnscnxJ0jMMsM6ui4FkAM2tadgC8syMAS0BqukYTYXCNVfmZmwnwOGxxSP4HQ86tbWaz-zImS-HfVEKpCJmF45gs9yuJdL6r_YVk7KFCpWYrxO9nHvhJHx0j8r6gcpyAHaU6OxpWk94PSOUId6wz1WR3S6vrLg-crm85WPNLQ8pll7xXP71QK1MVH5RAvrQ89VtZqoGxIARNdvztW6CMwU-tH5cV-s4rDZYVbeMfG9HTggvVS_fwDP04VfAVryLTe-QFtQaeanZYdzmeHW3lt49KaaYGUWacc/https://www.amazon.com/stores/page/72860550-85D2-4BE4-AF4D-D2FAA2B6AC5C/?_encoding=UTF8&store_ref=SB_A10167302U1COO361KTSS-A0806758QPLKUP1XVO8C&pd_rd_plhdr=t&aaxitk=f061c2c39122149db8e112c61b4d8f63&hsa_cr_id=0&lp_asins=0826159281%2C0826193064%2C082614571X&lp_query=ICC%20building%20inspector%20certification%20exam&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb1_logo&pd_rd_w=oI7ph&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=XHMY3T1T4V3MRVN1YQ8B&pd_rd_wg=wcoly&pd_rd_r=46bd9f2c-7d5d-4a6a-8e24-5030cac5b5fd
+                              - img "Springer Publishing Test Prep" [ref=f8e1545]
+                          - generic [ref=f8e1546]:
+                            - link [ref=f8e1547] [cursor=pointer]:
+                              - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JJYmouMT-F5gLOa4t8RFYesAAAGf6pnZBAEAAAH2AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDEgICABSKEJ/clv1c_ek-wBPHXKjbXDkeLEb9Jc4J6o9E1ijPQXRX5NQIvC4reCEjzXtmcREWJS3gIpoSmf-ryEdYITTKL8EammxDoTVskrE6geCMxUZ-ECyhQH8Q7qJ0bemmgEWGr7um0okLRdpi644rnNT3ZS_7Qj0ZAoeDoYh2cnA2qksBQz_2LzYUKIS-dn82j1oef0zBgmqflvbaNS6x3fhz81KidFwrBZWihPZ4JQB8g1AjBP5jOXtk6QQekmgOOtRxVwHKKEBzeA8Fbt3PciKwRNZzNl15zvzMcYt5VEaRLwqdAxgYp8jAXAff5a-NjGIbNCbE4c2qZalUGTTWxThF3i5sp9APLl38WRaowK1wVSbepRPlNtYFuSymZfOg6NN4T9mo2J2bWyETYnV_xNwEjZCwQfMkXPstbhUgSa_LT7tVK7Jy34gNAF7PhTt6ZDK7qAGvXJT0FrQZtzj-pZzRCpphpJ1ScQsOMpKWShUcMs1AXLCNDXMK5l8JYNmq_NjAP9d1GpRn2b0IF9uVtCrmNmwXCMKeYL08ZRN43BI6mBZ6bqM-iJmVCyVr_ptPjbFOD5H1m_zMdSGRUzlY7ufRiqvAMHIW47NJz1zdbCouicmZ4zMOwgA4aqoKew_rfXrHmgAlSB1GrcA-kgqn6SNR-qQs4Ehit_yWei-Zw5RgYpMhqDjqW-ZBgI8t83ujiSFHrh5Y8cXT_KrVtWEYzXOTA1OCuRd6OJt1gBHUn0oGyK55ApWsIxSj_omoJLA3q800SCbjUrtDjrWNIh79kRxsqxMzXSLumYcSMIfPgdkRiXvGu4JJTDRR3nUpn5k7tFVjwR_srEmbsTzJchsn9uYkalY1v6iuTCcEQzTkbIghcIgLp48tihMHy7rT2vxISxldsfExYs3WG-RZp2KBvOSn3auKfbvvV2xqkcHOIKY8ynsAD0w5gfCLSy_QbWdyeKnuPCs71vWdooJwgrPih__RImmRZqyy0T3eQq6mAdk7hvW1IBXavQ77Wjim0HhaNBteYGp2gp1E2BsKqde7vtqEPHijr0nUPDHWNdRSjO9qG8M0hm87nQWNgu33ZSGRaBz-8yIPC-xZRvOCG8uUrTiItuxzVnrwUVXW7JMDFIEbBgDwWo5u5HXKlec2KsXqXZm26PnM_QNuEGNN0GS58u8ksLxJ_abvtRyOl9YjiNnanivZIFD1Pt3akeXtUJ5-6s65O8ndhFD8WFsltjaCpCB4FuzDT-V8brYYTieMh2_wVdCGva-EIG-bGzcER7MuNY-53s-fH_3VhL6r5FwX4aRtafGEhuJWC3jpPfNqDy3N_9u4DzyUTDNvh8266UgUqYr_Wc_9GRCPcNHxgvmDQCfXPM0Lr72NE4GECyCvXugvfXp-fCtxdTuJCWU4bfI6u4dzAx8lAl2m78MkgyKYMUEjjjMfjSAa_2_sKsiW3xiMLw8xnscnxJ0jMMsM6ui4FkAM2tadgC8syMAS0BqukYTYXCNVfmZmwnwOGxxSP4HQ86tbWaz-zImS-HfVEKpCJmF45gs9yuJdL6r_YVk7KFCpWYrxO9nHvhJHx0j8r6gcpyAHaU6OxpWk94PSOUId6wz1WR3S6vrLg-crm85WPNLQ8pll7xXP71QK1MVH5RAvrQ89VtZqoGxIARNdvztW6CMwU-tH5cV-s4rDZYVbeMfG9HTggvVS_fwDP04VfAVryLTe-QFtQaeanZYdzmeHW3lt49KaaYGUWacc/https://www.amazon.com/stores/page/72860550-85D2-4BE4-AF4D-D2FAA2B6AC5C/?_encoding=UTF8&store_ref=SB_A10167302U1COO361KTSS-A0806758QPLKUP1XVO8C&pd_rd_plhdr=t&aaxitk=f061c2c39122149db8e112c61b4d8f63&hsa_cr_id=0&lp_asins=0826159281%2C0826193064%2C082614571X&lp_query=ICC%20building%20inspector%20certification%20exam&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb1_bkgd&pd_rd_w=oI7ph&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=XHMY3T1T4V3MRVN1YQ8B&pd_rd_wg=wcoly&pd_rd_r=46bd9f2c-7d5d-4a6a-8e24-5030cac5b5fd
+                            - link "Prepare to pass your AG-ACNP certification exam" [ref=f8e1548] [cursor=pointer]:
+                              - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JJYmouMT-F5gLOa4t8RFYesAAAGf6pnZBAEAAAH2AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDEgICABSKEJ/clv1c_ek-wBPHXKjbXDkeLEb9Jc4J6o9E1ijPQXRX5NQIvC4reCEjzXtmcREWJS3gIpoSmf-ryEdYITTKL8EammxDoTVskrE6geCMxUZ-ECyhQH8Q7qJ0bemmgEWGr7um0okLRdpi644rnNT3ZS_7Qj0ZAoeDoYh2cnA2qksBQz_2LzYUKIS-dn82j1oef0zBgmqflvbaNS6x3fhz81KidFwrBZWihPZ4JQB8g1AjBP5jOXtk6QQekmgOOtRxVwHKKEBzeA8Fbt3PciKwRNZzNl15zvzMcYt5VEaRLwqdAxgYp8jAXAff5a-NjGIbNCbE4c2qZalUGTTWxThF3i5sp9APLl38WRaowK1wVSbepRPlNtYFuSymZfOg6NN4T9mo2J2bWyETYnV_xNwEjZCwQfMkXPstbhUgSa_LT7tVK7Jy34gNAF7PhTt6ZDK7qAGvXJT0FrQZtzj-pZzRCpphpJ1ScQsOMpKWShUcMs1AXLCNDXMK5l8JYNmq_NjAP9d1GpRn2b0IF9uVtCrmNmwXCMKeYL08ZRN43BI6mBZ6bqM-iJmVCyVr_ptPjbFOD5H1m_zMdSGRUzlY7ufRiqvAMHIW47NJz1zdbCouicmZ4zMOwgA4aqoKew_rfXrHmgAlSB1GrcA-kgqn6SNR-qQs4Ehit_yWei-Zw5RgYpMhqDjqW-ZBgI8t83ujiSFHrh5Y8cXT_KrVtWEYzXOTA1OCuRd6OJt1gBHUn0oGyK55ApWsIxSj_omoJLA3q800SCbjUrtDjrWNIh79kRxsqxMzXSLumYcSMIfPgdkRiXvGu4JJTDRR3nUpn5k7tFVjwR_srEmbsTzJchsn9uYkalY1v6iuTCcEQzTkbIghcIgLp48tihMHy7rT2vxISxldsfExYs3WG-RZp2KBvOSn3auKfbvvV2xqkcHOIKY8ynsAD0w5gfCLSy_QbWdyeKnuPCs71vWdooJwgrPih__RImmRZqyy0T3eQq6mAdk7hvW1IBXavQ77Wjim0HhaNBteYGp2gp1E2BsKqde7vtqEPHijr0nUPDHWNdRSjO9qG8M0hm87nQWNgu33ZSGRaBz-8yIPC-xZRvOCG8uUrTiItuxzVnrwUVXW7JMDFIEbBgDwWo5u5HXKlec2KsXqXZm26PnM_QNuEGNN0GS58u8ksLxJ_abvtRyOl9YjiNnanivZIFD1Pt3akeXtUJ5-6s65O8ndhFD8WFsltjaCpCB4FuzDT-V8brYYTieMh2_wVdCGva-EIG-bGzcER7MuNY-53s-fH_3VhL6r5FwX4aRtafGEhuJWC3jpPfNqDy3N_9u4DzyUTDNvh8266UgUqYr_Wc_9GRCPcNHxgvmDQCfXPM0Lr72NE4GECyCvXugvfXp-fCtxdTuJCWU4bfI6u4dzAx8lAl2m78MkgyKYMUEjjjMfjSAa_2_sKsiW3xiMLw8xnscnxJ0jMMsM6ui4FkAM2tadgC8syMAS0BqukYTYXCNVfmZmwnwOGxxSP4HQ86tbWaz-zImS-HfVEKpCJmF45gs9yuJdL6r_YVk7KFCpWYrxO9nHvhJHx0j8r6gcpyAHaU6OxpWk94PSOUId6wz1WR3S6vrLg-crm85WPNLQ8pll7xXP71QK1MVH5RAvrQ89VtZqoGxIARNdvztW6CMwU-tH5cV-s4rDZYVbeMfG9HTggvVS_fwDP04VfAVryLTe-QFtQaeanZYdzmeHW3lt49KaaYGUWacc/https://www.amazon.com/stores/page/72860550-85D2-4BE4-AF4D-D2FAA2B6AC5C/?_encoding=UTF8&store_ref=SB_A10167302U1COO361KTSS-A0806758QPLKUP1XVO8C&pd_rd_plhdr=t&aaxitk=f061c2c39122149db8e112c61b4d8f63&hsa_cr_id=0&lp_asins=0826159281%2C0826193064%2C082614571X&lp_query=ICC%20building%20inspector%20certification%20exam&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb1_hl&pd_rd_w=oI7ph&content-id=amzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d%3Aamzn1.sym.34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_p=34925003-ed5a-42a1-b6c2-ded67a03dc8d&pf_rd_r=XHMY3T1T4V3MRVN1YQ8B&pd_rd_wg=wcoly&pd_rd_r=46bd9f2c-7d5d-4a6a-8e24-5030cac5b5fd
+                              - generic [ref=f8e1550]:
+                                - generic [ref=f8e1551]: Prepare to pass your AG-ACNP certification exam
+                                - generic [ref=f8e1552]: Prepare to pass your AG-ACNP certification exam
+            - generic [ref=f8e1558]:
+              - heading "Need help?" [level=2] [ref=f8e1561]
+              - generic [ref=f8e1562]:
+                - link "Visit the help section" [ref=f8e1563] [cursor=pointer]:
+                  - /url: /gp/help/customer/display.html?nodeId=468556
+                - text: or
+                - link "contact us" [ref=f8e1564] [cursor=pointer]:
+                  - /url: /gp/help/customer/contact-us
+          - link "Go back to filtering menu" [ref=f8e1565] [cursor=pointer]:
+            - /url: "#s-skipLinkTargetForFilterOptions"
+        - generic [ref=f8e1567]:
+          - link "Skip to main search results" [ref=f8e1568] [cursor=pointer]:
+            - /url: "#s-skipLinkTargetForMainSearchResults"
+          - generic [ref=f8e1574]:
+            - group [ref=f8e1575]:
+              - heading "Customer Reviews" [level=2] [ref=f8e1576]
+              - list "Customer Reviews" [ref=f8e1577]:
+                - listitem [ref=f8e1578]:
+                  - link "Apply 4 Stars & Up filter to narrow results" [ref=f8e1581] [cursor=pointer]:
+                    - /url: /s?k=ICC+building+inspector+certification+exam&i=stripbooks&rh=n%3A283155%2Cp_72%3A1250221011&dc&qid=1786347378&rnid=1250219011&ref=sr_nr_p_72_1&ds=v1%3At3Ujnscx7%2FSSdjGAUiHIHFTvpn1nE70L9SRxCBmbUt8
+                    - generic [ref=f8e1582]: 4 Stars
+                    - text: "& Up"
+            - group [ref=f8e1584]:
+              - heading "Format" [level=2] [ref=f8e1585]
+              - list "Format" [ref=f8e1586]:
+                - listitem [ref=f8e1587]:
+                  - link "Paperback" [ref=f8e1589] [cursor=pointer]:
+                    - /url: /s?k=ICC+building+inspector+certification+exam&i=stripbooks&rh=n%3A283155%2Cp_n_feature_browse-bin%3A2656022011&dc&qid=1786347378&rnid=618072011&ref=sr_nr_p_n_feature_browse-bin_1&ds=v1%3ApZrnZEsXDC6MRLarFISNCSF%2BZGVZlSe6ro%2Fu012%2F%2F1k
+                - listitem [ref=f8e1590]:
+                  - link "Kindle Edition" [ref=f8e1592] [cursor=pointer]:
+                    - /url: /s?k=ICC+building+inspector+certification+exam&i=stripbooks&rh=n%3A283155%2Cp_n_feature_browse-bin%3A618073011&dc&qid=1786347378&rnid=618072011&ref=sr_nr_p_n_feature_browse-bin_2&ds=v1%3AdF5EDymg%2BdAIlz%2FHH6M%2FQhGIYP6vOPpqjyClPS8fvt4
+                - listitem [ref=f8e1593]:
+                  - link "Audible Audiobook" [ref=f8e1595] [cursor=pointer]:
+                    - /url: /s?k=ICC+building+inspector+certification+exam&i=stripbooks&rh=n%3A283155%2Cp_n_feature_browse-bin%3A1240885011&dc&qid=1786347378&rnid=618072011&ref=sr_nr_p_n_feature_browse-bin_3&ds=v1%3A3qQZBjzEJENiTKFc6FNMIKWJBAqP92UksK9V2oFjOb8
+            - group [ref=f8e1596]:
+              - heading "Condition" [level=2] [ref=f8e1597]
+              - list "Condition" [ref=f8e1598]:
+                - listitem [ref=f8e1599]:
+                  - link "New" [ref=f8e1601] [cursor=pointer]:
+                    - /url: /s?k=ICC+building+inspector+certification+exam&i=stripbooks&rh=n%3A283155%2Cp_n_condition-type%3A1294423011&dc&qid=1786347378&rnid=1294421011&ref=sr_nr_p_n_condition-type_1&ds=v1%3AHc1WPSlxRUpVEVK%2FkXH9grKaFMsDFcOu88Xs2dk%2FP%2BE
+                - listitem [ref=f8e1602]:
+                  - link "Used" [ref=f8e1604] [cursor=pointer]:
+                    - /url: /s?k=ICC+building+inspector+certification+exam&i=stripbooks&rh=n%3A283155%2Cp_n_condition-type%3A1294425011&dc&qid=1786347378&rnid=1294421011&ref=sr_nr_p_n_condition-type_2&ds=v1%3AFpWKT12lA9%2Fov9aAoitC3n2zkqa3ePBW0iDL6kKL18Y
+            - group [ref=f8e1605]:
+              - heading "Kindle Unlimited" [level=2] [ref=f8e1606]
+              - list "Kindle Unlimited" [ref=f8e1607]:
+                - listitem [ref=f8e1608]:
+                  - link "Apply Kindle Unlimited Eligible filter to narrow results" [ref=f8e1610] [cursor=pointer]:
+                    - /url: /s?k=ICC+building+inspector+certification+exam&i=stripbooks&rh=n%3A283155%2Cp_n_feature_twenty_browse-bin%3A13054657011&dc&qid=1786347378&rnid=13054642011&ref=sr_nr_p_n_feature_twenty_browse-bin_1&ds=v1%3ArOC7hBFI6vIISvGmLlORq7EMyir9vzMN0f9k3aikD2c
+                    - checkbox [ref=f8e1613]
+                    - text: Kindle Unlimited Eligible
+            - group [ref=f8e1615]:
+              - heading "Language" [level=2] [ref=f8e1616]
+              - list "Language" [ref=f8e1617]:
+                - listitem [ref=f8e1618]:
+                  - link "Apply English filter to narrow results" [ref=f8e1620] [cursor=pointer]:
+                    - /url: /s?k=ICC+building+inspector+certification+exam&i=stripbooks&rh=n%3A283155%2Cp_n_feature_twenty-five_browse-bin%3A3291437011&dc&qid=1786347378&rnid=3291435011&ref=sr_nr_p_n_feature_twenty-five_browse-bin_1&ds=v1%3Aw1bfGekoK9J8wkGerRLIb319nldwxmF4qYFKDBKki7s
+                    - checkbox [ref=f8e1623]
+                    - text: English
+            - group [ref=f8e1625]:
+              - heading "Series Status" [level=2] [ref=f8e1626]
+              - list "Series Status" [ref=f8e1627]:
+                - listitem [ref=f8e1628]:
+                  - link "First in Series" [ref=f8e1630] [cursor=pointer]:
+                    - /url: /s?k=ICC+building+inspector+certification+exam&i=stripbooks&rh=n%3A283155%2Cp_n_feature_twenty-four_browse-bin%3A122131751011&dc&qid=1786347378&rnid=122131749011&ref=sr_nr_p_n_feature_twenty-four_browse-bin_1&ds=v1%3AI8yalU8fExHHkJCd54hKYT2MLVM4C0puFVW81RaNo7w
+                - listitem [ref=f8e1631]:
+                  - link "In a Series" [ref=f8e1633] [cursor=pointer]:
+                    - /url: /s?k=ICC+building+inspector+certification+exam&i=stripbooks&rh=n%3A283155%2Cp_n_feature_twenty-four_browse-bin%3A122131750011&dc&qid=1786347378&rnid=122131749011&ref=sr_nr_p_n_feature_twenty-four_browse-bin_2&ds=v1%3AQto3x3QsHI806ErTb8omdEnWJ7LYc3iSxLUSUU3usp0
+                - listitem [ref=f8e1634]:
+                  - link "Not in a Series" [ref=f8e1636] [cursor=pointer]:
+                    - /url: /s?k=ICC+building+inspector+certification+exam&i=stripbooks&rh=n%3A283155%2Cp_n_feature_twenty-four_browse-bin%3A122131752011&dc&qid=1786347378&rnid=122131749011&ref=sr_nr_p_n_feature_twenty-four_browse-bin_3&ds=v1%3ANtZBRs8zwK15PxBu56QSglvRbiA64CC4xP5AbKEYA0c
+            - group [ref=f8e1637]:
+              - heading "New Releases" [level=2] [ref=f8e1638]
+              - list "New Releases" [ref=f8e1639]:
+                - listitem [ref=f8e1640]:
+                  - link "Last 30 days" [ref=f8e1642] [cursor=pointer]:
+                    - /url: /s?k=ICC+building+inspector+certification+exam&i=stripbooks&rh=n%3A283155%2Cp_n_publication_date%3A1250226011&dc&qid=1786347378&rnid=1250225011&ref=sr_nr_p_n_publication_date_1&ds=v1%3ATe1zG7oDqsMrz5yH7FB1XJVguMO1X8eyRz3tMRLbLBY
+                - listitem [ref=f8e1643]:
+                  - link "Last 90 days" [ref=f8e1645] [cursor=pointer]:
+                    - /url: /s?k=ICC+building+inspector+certification+exam&i=stripbooks&rh=n%3A283155%2Cp_n_publication_date%3A1250227011&dc&qid=1786347378&rnid=1250225011&ref=sr_nr_p_n_publication_date_2&ds=v1%3ATGxPhC2db70b44bZ1vEeN7Jxt77hZYrQ59pBeYYnvWU
+            - group [ref=f8e1646]:
+              - heading "Word Wise" [level=2] [ref=f8e1647]
+              - list "Word Wise" [ref=f8e1648]:
+                - listitem [ref=f8e1649]:
+                  - link "Apply Word Wise Enabled filter to narrow results" [ref=f8e1651] [cursor=pointer]:
+                    - /url: /s?k=ICC+building+inspector+certification+exam&i=stripbooks&rh=n%3A283155%2Cp_n_special_occasion_browse-bin%3A10152212011&dc&qid=1786347378&rnid=10152211011&ref=sr_nr_p_n_special_occasion_browse-bin_1&ds=v1%3AB9U4Fuu7gCWn0QYJTwvo0RzZOHcgym3EpYC2W2m4TLs
+                    - checkbox [ref=f8e1654]
+                    - text: Word Wise Enabled
+            - group [ref=f8e1656]:
+              - heading "Audible Audiobook" [level=2] [ref=f8e1657]
+              - list "Audible Audiobook" [ref=f8e1658]:
+                - listitem [ref=f8e1659]:
+                  - link "Apply eBooks with Audio filter to narrow results" [ref=f8e1661] [cursor=pointer]:
+                    - /url: /s?k=ICC+building+inspector+certification+exam&i=stripbooks&rh=n%3A283155%2Cp_n_feature_nine_browse-bin%3A210961470011&dc&qid=1786347378&rnid=210961469011&ref=sr_nr_p_n_feature_nine_browse-bin_1&ds=v1%3A%2Fnq2UHH%2BlULKO1gMSoLKioKZzvDKeyyRmItZceNVTas
+                    - checkbox [ref=f8e1664]
+                    - text: eBooks with Audio
+            - group [ref=f8e1666]:
+              - heading "Department" [level=2] [ref=f8e1667]
+              - list "Department" [ref=f8e1668]:
+                - listitem [ref=f8e1669]:
+                  - link "Any Department" [ref=f8e1671] [cursor=pointer]:
+                    - /url: /s?k=ICC+building+inspector+certification+exam&dc&qid=1786347378&ref=sr_ex_n_0&ds=v1%3AkTkRUoSeJ5j7IRP6on03D4ybZYo3JngmrxnXved4MF4
+                - list
+                - listitem [ref=f8e1673]:
+                  - generic [ref=f8e1674]: Books
+                - list [ref=f8e1675]:
+                  - listitem [ref=f8e1676]:
+                    - link "Arts & Photography" [ref=f8e1678] [cursor=pointer]:
+                      - /url: /s?k=ICC+building+inspector+certification+exam&i=stripbooks&rh=n%3A283155%2Cn%3A1&dc&qid=1786347378&rnid=283155&ref=sr_nr_n_1&ds=v1%3Ahp3eTMkNySWinv8ZE6lgVbQ15c2BkWbvuHpfwkME6%2Bk
+                  - list
+                  - listitem [ref=f8e1679]:
+                    - link "Biographies & Memoirs" [ref=f8e1681] [cursor=pointer]:
+                      - /url: /s?k=ICC+building+inspector+certification+exam&i=stripbooks&rh=n%3A283155%2Cn%3A2&dc&qid=1786347378&rnid=283155&ref=sr_nr_n_2&ds=v1%3AZBFy9DBVfsTbKyGtH1S038QuOeHZS1csRhWUWypDEVI
+                  - list
+                  - listitem [ref=f8e1682]:
+                    - link "Business & Money" [ref=f8e1684] [cursor=pointer]:
+                      - /url: /s?k=ICC+building+inspector+certification+exam&i=stripbooks&rh=n%3A283155%2Cn%3A3&dc&qid=1786347378&rnid=283155&ref=sr_nr_n_3&ds=v1%3A5n0YTMo0Jrxi2CQz2TUpEc7bAPljxVKJeN8zTcSDFM8
+                  - list
+                  - listitem [ref=f8e1685]:
+                    - link "Calendars" [ref=f8e1687] [cursor=pointer]:
+                      - /url: /s?k=ICC+building+inspector+certification+exam&i=stripbooks&rh=n%3A283155%2Cn%3A3248857011&dc&qid=1786347378&rnid=283155&ref=sr_nr_n_4&ds=v1%3Aqy4tO%2FS69huQu2ZV%2B6YQ6HymDmVGaXI3ak6mty3moik
+                  - list
+                  - listitem [ref=f8e1688]:
+                    - link "Children's Books" [ref=f8e1690] [cursor=pointer]:
+                      - /url: /s?k=ICC+building+inspector+certification+exam&i=stripbooks&rh=n%3A283155%2Cn%3A4&dc&qid=1786347378&rnid=283155&ref=sr_nr_n_5&ds=v1%3Aq%2BqXcUsP7LuFINsW68MFcPzY1EefQAEr27Zd3kNosUs
+                  - list
+                  - listitem [ref=f8e1691]:
+                    - link "Comics & Graphic Novels" [ref=f8e1693] [cursor=pointer]:
+                      - /url: /s?k=ICC+building+inspector+certification+exam&i=stripbooks&rh=n%3A283155%2Cn%3A4366&dc&qid=1786347378&rnid=283155&ref=sr_nr_n_6&ds=v1%3AXIySM10GmD9lEK8zGYTTBnHOhapQ28ddudqVgVTJ6d4
+                  - list
+                  - listitem [ref=f8e1694]:
+                    - link "Computers & Technology" [ref=f8e1696] [cursor=pointer]:
+                      - /url: /s?k=ICC+building+inspector+certification+exam&i=stripbooks&rh=n%3A283155%2Cn%3A5&dc&qid=1786347378&rnid=283155&ref=sr_nr_n_7&ds=v1%3AX1p1eKYaEKMff0KDPLzsgnsTz%2BKiYiiDsOa7hH5JA3c
+                  - list
+                  - listitem [ref=f8e1697]:
+                    - link "Cookbooks, Food & Wine" [ref=f8e1699] [cursor=pointer]:
+                      - /url: /s?k=ICC+building+inspector+certification+exam&i=stripbooks&rh=n%3A283155%2Cn%3A6&dc&qid=1786347378&rnid=283155&ref=sr_nr_n_8&ds=v1%3Aiqaa9ywWXTAH3er425bk8AflG0cN4HwoYi9gIc7CZIU
+                  - list
+                  - listitem [ref=f8e1700]:
+                    - link "Crafts, Hobbies & Home" [ref=f8e1702] [cursor=pointer]:
+                      - /url: /s?k=ICC+building+inspector+certification+exam&i=stripbooks&rh=n%3A283155%2Cn%3A48&dc&qid=1786347378&rnid=283155&ref=sr_nr_n_9&ds=v1%3AFVaauSvpj0lMd8eAH%2B7UcgIGcAUiljo%2FBKxkbTyAqDc
+                  - list
+                  - listitem [ref=f8e1703]:
+                    - link "Education & Teaching" [ref=f8e1705] [cursor=pointer]:
+                      - /url: /s?k=ICC+building+inspector+certification+exam&i=stripbooks&rh=n%3A283155%2Cn%3A8975347011&dc&qid=1786347378&rnid=283155&ref=sr_nr_n_10&ds=v1%3A5bscaFfq3As4Vdxnp14Sozp8p1SntPSv72irAQBCxWA
+                  - list
+                  - listitem [ref=f8e1706]:
+                    - link "Engineering & Transportation" [ref=f8e1708] [cursor=pointer]:
+                      - /url: /s?k=ICC+building+inspector+certification+exam&i=stripbooks&rh=n%3A283155%2Cn%3A173507&dc&qid=1786347378&rnid=283155&ref=sr_nr_n_11&ds=v1%3A4U5EwHexuy0LzSo%2Fw4oATpjHk1ddK37zvt41LLImgCk
+                  - list
+                  - listitem [ref=f8e1709]:
+                    - link "Health, Fitness & Dieting" [ref=f8e1711] [cursor=pointer]:
+                      - /url: /s?k=ICC+building+inspector+certification+exam&i=stripbooks&rh=n%3A283155%2Cn%3A10&dc&qid=1786347378&rnid=283155&ref=sr_nr_n_12&ds=v1%3AhAAn76wQMUmnwhvSH5CV6QXfdeLT8F2Jw9VLQOJ2Fh0
+                  - list
+                  - listitem [ref=f8e1712]:
+                    - link "History" [ref=f8e1714] [cursor=pointer]:
+                      - /url: /s?k=ICC+building+inspector+certification+exam&i=stripbooks&rh=n%3A283155%2Cn%3A9&dc&qid=1786347378&rnid=283155&ref=sr_nr_n_13&ds=v1%3AXujl%2FPwE9TxcAxcWxdUy7uVN%2BNvZdAD9fbj1I4ZxX9E
+                  - list
+                  - listitem [ref=f8e1715]:
+                    - link "Humor & Entertainment" [ref=f8e1717] [cursor=pointer]:
+                      - /url: /s?k=ICC+building+inspector+certification+exam&i=stripbooks&rh=n%3A283155%2Cn%3A86&dc&qid=1786347378&rnid=283155&ref=sr_nr_n_14&ds=v1%3AGNFDegasXoqHOmE3WbFSh4cCrgDP8VnWO8jH5hqzrhk
+                  - list
+                  - listitem [ref=f8e1718]:
+                    - link "Law" [ref=f8e1720] [cursor=pointer]:
+                      - /url: /s?k=ICC+building+inspector+certification+exam&i=stripbooks&rh=n%3A283155%2Cn%3A10777&dc&qid=1786347378&rnid=283155&ref=sr_nr_n_15&ds=v1%3AIK8mLXpq598L5NKK2sG9pRA0poor3N3CLAUEj0B1wXU
+                  - list
+                  - listitem [ref=f8e1721]:
+                    - link "LGBTQ+ Books" [ref=f8e1723] [cursor=pointer]:
+                      - /url: /s?k=ICC+building+inspector+certification+exam&i=stripbooks&rh=n%3A283155%2Cn%3A301889&dc&qid=1786347378&rnid=283155&ref=sr_nr_n_16&ds=v1%3A9yJI5T%2BAxHHQedZmSl1hSNw9TYTqhgaoGIbcvPJ0QIw
+                  - list
+                  - listitem [ref=f8e1724]:
+                    - link "Literature & Fiction" [ref=f8e1726] [cursor=pointer]:
+                      - /url: /s?k=ICC+building+inspector+certification+exam&i=stripbooks&rh=n%3A283155%2Cn%3A17&dc&qid=1786347378&rnid=283155&ref=sr_nr_n_17&ds=v1%3AJ4eMThw6MVoZ56G174pDrD9KsSKJ1nQYxPJNaAC70S0
+                  - list
+                  - listitem [ref=f8e1727]:
+                    - link "Medical Books" [ref=f8e1729] [cursor=pointer]:
+                      - /url: /s?k=ICC+building+inspector+certification+exam&i=stripbooks&rh=n%3A283155%2Cn%3A173514&dc&qid=1786347378&rnid=283155&ref=sr_nr_n_18&ds=v1%3A7ZsdTxo%2FksWVnvRObxklMWvrxf%2FUEmAb%2BJtPlzRxFDk
+                  - list
+                  - listitem [ref=f8e1730]:
+                    - link "Mystery, Thriller & Suspense" [ref=f8e1732] [cursor=pointer]:
+                      - /url: /s?k=ICC+building+inspector+certification+exam&i=stripbooks&rh=n%3A283155%2Cn%3A18&dc&qid=1786347378&rnid=283155&ref=sr_nr_n_19&ds=v1%3Ad8ha1Szt%2BWav%2BueYvOSt1Q93B%2BKy0Hqrx8fReKLeR5I
+                  - list
+                  - listitem [ref=f8e1733]:
+                    - link "Parenting & Relationships" [ref=f8e1735] [cursor=pointer]:
+                      - /url: /s?k=ICC+building+inspector+certification+exam&i=stripbooks&rh=n%3A283155%2Cn%3A20&dc&qid=1786347378&rnid=283155&ref=sr_nr_n_20&ds=v1%3ASyfJ8XOuJjSNx5ZM6vfF%2FrhZZLR%2F9VS%2F6iLRxUcr%2F%2Fc
+                  - list
+                  - listitem [ref=f8e1736]:
+                    - link "Politics & Social Sciences" [ref=f8e1738] [cursor=pointer]:
+                      - /url: /s?k=ICC+building+inspector+certification+exam&i=stripbooks&rh=n%3A283155%2Cn%3A3377866011&dc&qid=1786347378&rnid=283155&ref=sr_nr_n_21&ds=v1%3AP9q6xeq%2F4rbIhYVh3rP1SgiN%2FyqewN9X%2B4ERlctdTaY
+                  - list
+                  - listitem [ref=f8e1739]:
+                    - link "Reference" [ref=f8e1741] [cursor=pointer]:
+                      - /url: /s?k=ICC+building+inspector+certification+exam&i=stripbooks&rh=n%3A283155%2Cn%3A21&dc&qid=1786347378&rnid=283155&ref=sr_nr_n_22&ds=v1%3AmLldzC7cNOnLxkadVxnsn7ZNNkdV9qnw1MUq%2B0rdhBM
+                  - list
+                  - listitem [ref=f8e1742]:
+                    - link "Religion & Spirituality" [ref=f8e1744] [cursor=pointer]:
+                      - /url: /s?k=ICC+building+inspector+certification+exam&i=stripbooks&rh=n%3A283155%2Cn%3A22&dc&qid=1786347378&rnid=283155&ref=sr_nr_n_23&ds=v1%3AO6tXOCcJv3FTve3C5vbVassA5ryOi%2BbvlbPmVSSnbSk
+                  - list
+                  - listitem [ref=f8e1745]:
+                    - link "Romance" [ref=f8e1747] [cursor=pointer]:
+                      - /url: /s?k=ICC+building+inspector+certification+exam&i=stripbooks&rh=n%3A283155%2Cn%3A23&dc&qid=1786347378&rnid=283155&ref=sr_nr_n_24&ds=v1%3AmyApOm3dWaezrpvaEvIDiiH3DHTbwqKzWftNcPdqGRs
+                  - list
+                  - listitem [ref=f8e1748]:
+                    - link "Science & Math" [ref=f8e1750] [cursor=pointer]:
+                      - /url: /s?k=ICC+building+inspector+certification+exam&i=stripbooks&rh=n%3A283155%2Cn%3A75&dc&qid=1786347378&rnid=283155&ref=sr_nr_n_25&ds=v1%3A3lq21e7k05GTx880y0cRaU63IpDfWMdjs1%2Bvj7EUhKA
+                  - list
+                  - listitem [ref=f8e1751]:
+                    - link "Science Fiction & Fantasy" [ref=f8e1753] [cursor=pointer]:
+                      - /url: /s?k=ICC+building+inspector+certification+exam&i=stripbooks&rh=n%3A283155%2Cn%3A25&dc&qid=1786347378&rnid=283155&ref=sr_nr_n_26&ds=v1%3AbacN%2FaACen7xZ3RzNssG6wePfZS%2Foib6GUUijEVPMA8
+                  - list
+                  - listitem [ref=f8e1754]:
+                    - link "Self-Help" [ref=f8e1756] [cursor=pointer]:
+                      - /url: /s?k=ICC+building+inspector+certification+exam&i=stripbooks&rh=n%3A283155%2Cn%3A4736&dc&qid=1786347378&rnid=283155&ref=sr_nr_n_27&ds=v1%3AIt64Fkc75xuReMAnSf1mZ1fsiWinUXJVD5KlCf9nN68
+                  - list
+                  - listitem [ref=f8e1757]:
+                    - link "Sports & Outdoors" [ref=f8e1759] [cursor=pointer]:
+                      - /url: /s?k=ICC+building+inspector+certification+exam&i=stripbooks&rh=n%3A283155%2Cn%3A26&dc&qid=1786347378&rnid=283155&ref=sr_nr_n_28&ds=v1%3AbwZ%2BFFeDYTfh0UGeXEcssAD%2FZUeSiQrnT%2B2gnO3eX4Y
+                  - list
+                  - listitem [ref=f8e1760]:
+                    - link "Teen & Young Adult" [ref=f8e1762] [cursor=pointer]:
+                      - /url: /s?k=ICC+building+inspector+certification+exam&i=stripbooks&rh=n%3A283155%2Cn%3A28&dc&qid=1786347378&rnid=283155&ref=sr_nr_n_29&ds=v1%3AJvKzlwh6XEJOU44BmipOGvKw79MgoEzaq%2B2BxAX1%2FAA
+                  - list
+                  - listitem [ref=f8e1763]:
+                    - link "Test Preparation" [ref=f8e1765] [cursor=pointer]:
+                      - /url: /s?k=ICC+building+inspector+certification+exam&i=stripbooks&rh=n%3A283155%2Cn%3A5267710011&dc&qid=1786347378&rnid=283155&ref=sr_nr_n_30&ds=v1%3APoKq7LwQlJFy%2FzJznkvc7YT1QzX%2BO7PqgTsIanmj7h4
+                  - list
+                  - listitem [ref=f8e1766]:
+                    - link "Travel" [ref=f8e1768] [cursor=pointer]:
+                      - /url: /s?k=ICC+building+inspector+certification+exam&i=stripbooks&rh=n%3A283155%2Cn%3A27&dc&qid=1786347378&rnid=283155&ref=sr_nr_n_31&ds=v1%3AMM4MFzVQ9nS9hx4FN0GegNf2AjH66mWzm3E6lyGDRvU
+                  - list
+    - complementary "Your recently viewed items and featured recommendations"
+    - generic [ref=f8e1769]:
+      - button "Back to top" [ref=f8e1770] [cursor=pointer]
+      - generic [ref=f8e1772]:
+        - generic [ref=f8e1773]:
+          - heading "Get to Know Us" [level=6] [ref=f8e1774]
+          - list [ref=f8e1775]:
+            - listitem [ref=f8e1776]:
+              - link "Careers" [ref=f8e1777] [cursor=pointer]:
+                - /url: https://www.amazon.jobs
+            - listitem [ref=f8e1778]:
+              - link "Blog" [ref=f8e1779] [cursor=pointer]:
+                - /url: https://blog.aboutamazon.com/?utm_source=gateway&utm_medium=footer
+            - listitem [ref=f8e1780]:
+              - link "About Amazon" [ref=f8e1781] [cursor=pointer]:
+                - /url: https://www.aboutamazon.com/?utm_source=gateway&utm_medium=footer
+            - listitem [ref=f8e1782]:
+              - link "Investor Relations" [ref=f8e1783] [cursor=pointer]:
+                - /url: https://www.amazon.com/ir
+            - listitem [ref=f8e1784]:
+              - link "Amazon Devices" [ref=f8e1785] [cursor=pointer]:
+                - /url: /gp/browse.html?node=2102313011&ref_=footer_devices
+            - listitem [ref=f8e1786]:
+              - link "Amazon Science" [ref=f8e1787] [cursor=pointer]:
+                - /url: https://www.amazon.science
+        - generic [ref=f8e1789]:
+          - heading "Make Money with Us" [level=6] [ref=f8e1790]
+          - list [ref=f8e1791]:
+            - listitem [ref=f8e1792]:
+              - link "Sell products on Amazon" [ref=f8e1793] [cursor=pointer]:
+                - /url: https://services.amazon.com/sell.html?ld=AZFSSOA&ref_=footer_soa
+            - listitem [ref=f8e1794]:
+              - link "Sell on Amazon Business" [ref=f8e1795] [cursor=pointer]:
+                - /url: https://services.amazon.com/amazon-business.html?ld=usb2bunifooter&ref_=footer_b2b
+            - listitem [ref=f8e1796]:
+              - link "Sell apps on Amazon" [ref=f8e1797] [cursor=pointer]:
+                - /url: https://developer.amazon.com
+            - listitem [ref=f8e1798]:
+              - link "Become an Affiliate" [ref=f8e1799] [cursor=pointer]:
+                - /url: https://affiliate-program.amazon.com/
+            - listitem [ref=f8e1800]:
+              - link "Advertise Your Products" [ref=f8e1801] [cursor=pointer]:
+                - /url: https://advertising.amazon.com/?ref=ext_amzn_ftr
+            - listitem [ref=f8e1802]:
+              - link "Self-Publish with Us" [ref=f8e1803] [cursor=pointer]:
+                - /url: /gp/seller-account/mm-summary-page.html?ld=AZFooterSelfPublish&topic=200260520&ref_=footer_publishing
+            - listitem [ref=f8e1804]:
+              - link "Host an Amazon Hub" [ref=f8e1805] [cursor=pointer]:
+                - /url: https://go.thehub-amazon.com/amazon-hub-locker
+            - listitem [ref=f8e1806]:
+              - text: ›
+              - link "See More Make Money with Us" [ref=f8e1807] [cursor=pointer]:
+                - /url: /b/?node=18190131011&ld=AZUSSOA-seemore&ref_=footer_seemore
+        - generic [ref=f8e1809]:
+          - heading "Amazon Payment Products" [level=6] [ref=f8e1810]
+          - list [ref=f8e1811]:
+            - listitem [ref=f8e1812]:
+              - link "Amazon Business Card" [ref=f8e1813] [cursor=pointer]:
+                - /url: /dp/B07984JN3L?plattr=ACOMFO&ie=UTF-8
+            - listitem [ref=f8e1814]:
+              - link "Shop with Points" [ref=f8e1815] [cursor=pointer]:
+                - /url: /gp/browse.html?node=16218619011&ref_=footer_swp
+            - listitem [ref=f8e1816]:
+              - link "Reload Your Balance" [ref=f8e1817] [cursor=pointer]:
+                - /url: /dp/B0CHTVMXZJ?th=1?ref_=footer_reload_us
+            - listitem [ref=f8e1818]:
+              - link "Amazon Currency Converter" [ref=f8e1819] [cursor=pointer]:
+                - /url: /gp/browse.html?node=388305011&ref_=footer_tfx
+        - generic [ref=f8e1821]:
+          - heading "Let Us Help You" [level=6] [ref=f8e1822]
+          - list [ref=f8e1823]:
+            - listitem [ref=f8e1824]:
+              - link "Your Account" [ref=f8e1825] [cursor=pointer]:
+                - /url: https://www.amazon.com/gp/css/homepage.html?ref_=footer_ya
+            - listitem [ref=f8e1826]:
+              - link "Your Orders" [ref=f8e1827] [cursor=pointer]:
+                - /url: https://www.amazon.com/gp/css/order-history?ref_=footer_yo
+            - listitem [ref=f8e1828]:
+              - link "Shipping Rates & Policies" [ref=f8e1829] [cursor=pointer]:
+                - /url: /gp/help/customer/display.html?nodeId=468520&ref_=footer_shiprates
+            - listitem [ref=f8e1830]:
+              - link "Returns & Replacements" [ref=f8e1831] [cursor=pointer]:
+                - /url: /gp/css/returns/homepage.html?ref_=footer_hy_f_4
+            - listitem [ref=f8e1832]:
+              - link "Manage Your Content and Devices" [ref=f8e1833] [cursor=pointer]:
+                - /url: /gp/digital/fiona/manage?ref_=footer_myk
+            - listitem [ref=f8e1834]:
+              - link "Help" [ref=f8e1835] [cursor=pointer]:
+                - /url: /gp/help/customer/display.html?nodeId=508510&ref_=footer_gw_m_b_he
+      - generic [ref=f8e1837]:
+        - link "Amazon US Home" [ref=f8e1840] [cursor=pointer]:
+          - /url: /?ref_=footer_logo
+        - generic [ref=f8e1843]:
+          - generic [ref=f8e1844]:
+            - link "Choose a language for shopping. Current selection is English." [ref=f8e1845] [cursor=pointer]:
+              - /url: /customer-preferences/edit?ie=UTF8&preferencesReturnUrl=%2F&ref_=footer_lang
+              - generic [ref=f8e1847]: English
+            - button "Expand to Change Language or Country" [ref=f8e1848] [cursor=pointer]
+          - link "₹ INR - Indian Rupee" [ref=f8e1849] [cursor=pointer]:
+            - /url: /customer-preferences/edit?ie=UTF8&ref_=footer_cop&preferencesReturnUrl=%2Fs%3Fk%3DICC%2Bbuilding%2Binspector%2Bcertification%2Bexam%26i%3Dstripbookss
+            - generic [ref=f8e1850]: ₹
+            - generic [ref=f8e1851]: INR - Indian Rupee
+          - button "Choose a country/region for shopping. The current selection is United States." [ref=f8e1852] [cursor=pointer]:
+            - generic [ref=f8e1854]: United States
+      - navigation "More on Amazon" [ref=f8e1855]:
+        - generic "More on Amazon" [ref=f8e1856]:
+          - list [ref=f8e1857]:
+            - listitem [ref=f8e1858]:
+              - link [ref=f8e1859] [cursor=pointer]:
+                - /url: https://music.amazon.com?ref=dm_aff_amz_com
+                - heading "Amazon Music" [level=5] [ref=f8e1860]
+                - generic [ref=f8e1861]: Stream millionsof songs
+            - listitem [ref=f8e1862]
+            - listitem [ref=f8e1863]:
+              - link [ref=f8e1864] [cursor=pointer]:
+                - /url: https://advertising.amazon.com/?ref=footer_advtsing_amzn_com
+                - heading "Amazon Ads" [level=5] [ref=f8e1865]
+                - generic [ref=f8e1866]: Reach customerswherever theyspend their time
+            - listitem [ref=f8e1867]
+            - listitem [ref=f8e1868]:
+              - link [ref=f8e1869] [cursor=pointer]:
+                - /url: https://www.6pm.com
+                - heading "6pm" [level=5] [ref=f8e1870]
+                - generic [ref=f8e1871]: Score dealson fashion brands
+            - listitem [ref=f8e1872]
+            - listitem [ref=f8e1873]:
+              - link [ref=f8e1874] [cursor=pointer]:
+                - /url: https://www.abebooks.com
+                - heading "AbeBooks" [level=5] [ref=f8e1875]
+                - generic [ref=f8e1876]: Books, art& collectibles
+            - listitem [ref=f8e1877]
+            - listitem [ref=f8e1878]:
+              - link [ref=f8e1879] [cursor=pointer]:
+                - /url: https://www.acx.com/
+                - heading "ACX" [level=5] [ref=f8e1880]
+                - generic [ref=f8e1881]: Audiobook PublishingMade Easy
+            - listitem [ref=f8e1882]
+            - listitem [ref=f8e1883]:
+              - link "Sell on Amazon Start a Selling Account" [ref=f8e1884] [cursor=pointer]:
+                - /url: https://sell.amazon.com/?ld=AZUSSOA-footer-aff&ref_=footer_sell
+                - heading "Sell on Amazon" [level=5] [ref=f8e1885]
+                - generic [ref=f8e1886]: Start a Selling Account
+            - listitem [ref=f8e1887]
+            - listitem [ref=f8e1888]:
+              - link [ref=f8e1889] [cursor=pointer]:
+                - /url: https://www.veeqo.com/?utm_source=amazon&utm_medium=website&utm_campaign=footer
+                - heading "Veeqo" [level=5] [ref=f8e1890]
+                - generic [ref=f8e1891]: Shipping SoftwareInventory Management
+          - list [ref=f8e1892]:
+            - listitem [ref=f8e1893]:
+              - link [ref=f8e1894] [cursor=pointer]:
+                - /url: /business?ref_=footer_retail_b2b
+                - heading "Amazon Business" [level=5] [ref=f8e1895]
+                - generic [ref=f8e1896]: Everything ForYour Business
+            - listitem [ref=f8e1897]
+            - listitem [ref=f8e1898]:
+              - link [ref=f8e1899] [cursor=pointer]:
+                - /url: /gp/browse.html?node=20338496011&ref_=footer_amazonglobal
+                - heading "AmazonGlobal" [level=5] [ref=f8e1900]
+                - generic [ref=f8e1901]: Ship OrdersInternationally
+            - listitem [ref=f8e1902]
+            - listitem [ref=f8e1903]:
+              - link [ref=f8e1904] [cursor=pointer]:
+                - /url: https://aws.amazon.com/what-is-cloud-computing/?sc_channel=EL&sc_campaign=amazonfooter
+                - heading "Amazon Web Services" [level=5] [ref=f8e1905]
+                - generic [ref=f8e1906]: Scalable CloudComputing Services
+            - listitem [ref=f8e1907]
+            - listitem [ref=f8e1908]:
+              - link [ref=f8e1909] [cursor=pointer]:
+                - /url: https://www.audible.com
+                - heading "Audible" [level=5] [ref=f8e1910]
+                - generic [ref=f8e1911]: Listen to Books & OriginalAudio Performances
+            - listitem [ref=f8e1912]
+            - listitem [ref=f8e1913]:
+              - link [ref=f8e1914] [cursor=pointer]:
+                - /url: https://www.boxofficemojo.com/?ref_=amzn_nav_ftr
+                - heading "Box Office Mojo" [level=5] [ref=f8e1915]
+                - generic [ref=f8e1916]: Find MovieBox Office Data
+            - listitem [ref=f8e1917]
+            - listitem [ref=f8e1918]:
+              - link [ref=f8e1919] [cursor=pointer]:
+                - /url: https://www.goodreads.com
+                - heading "Goodreads" [level=5] [ref=f8e1920]
+                - generic [ref=f8e1921]: Book reviews& recommendations
+            - listitem [ref=f8e1922]
+            - listitem [ref=f8e1923]:
+              - link [ref=f8e1924] [cursor=pointer]:
+                - /url: https://www.imdb.com
+                - heading "IMDb" [level=5] [ref=f8e1925]
+                - generic [ref=f8e1926]: Movies, TV& Celebrities
+          - list [ref=f8e1927]:
+            - listitem [ref=f8e1928]:
+              - link [ref=f8e1929] [cursor=pointer]:
+                - /url: https://pro.imdb.com?ref_=amzn_nav_ftr
+                - heading "IMDbPro" [level=5] [ref=f8e1930]
+                - generic [ref=f8e1931]: Get Info EntertainmentProfessionals Need
+            - listitem [ref=f8e1932]
+            - listitem [ref=f8e1933]:
+              - link [ref=f8e1934] [cursor=pointer]:
+                - /url: https://kdp.amazon.com
+                - heading "Kindle Direct Publishing" [level=5] [ref=f8e1935]
+                - generic [ref=f8e1936]: Indie Digital & Print PublishingMade Easy
+            - listitem [ref=f8e1937]
+            - listitem [ref=f8e1938]:
+              - link [ref=f8e1939] [cursor=pointer]:
+                - /url: https://videodirect.amazon.com/home/landing
+                - heading "Prime Video Direct" [level=5] [ref=f8e1940]
+                - generic [ref=f8e1941]: Video DistributionMade Easy
+            - listitem [ref=f8e1942]
+            - listitem [ref=f8e1943]:
+              - link [ref=f8e1944] [cursor=pointer]:
+                - /url: https://www.shopbop.com
+                - heading "Shopbop" [level=5] [ref=f8e1945]
+                - generic [ref=f8e1946]: DesignerFashion Brands
+            - listitem [ref=f8e1947]
+            - listitem [ref=f8e1948]:
+              - link [ref=f8e1949] [cursor=pointer]:
+                - /url: https://www.woot.com/
+                - heading "Woot!" [level=5] [ref=f8e1950]
+                - generic [ref=f8e1951]: Deals and Shenanigans
+            - listitem [ref=f8e1952]
+            - listitem [ref=f8e1953]:
+              - link [ref=f8e1954] [cursor=pointer]:
+                - /url: https://www.zappos.com
+                - heading "Zappos" [level=5] [ref=f8e1955]
+                - generic [ref=f8e1956]: Shoes &Clothing
+            - listitem [ref=f8e1957]
+            - listitem [ref=f8e1958]:
+              - link [ref=f8e1959] [cursor=pointer]:
+                - /url: https://ring.com
+                - heading "Ring" [level=5] [ref=f8e1960]
+                - generic [ref=f8e1961]: Smart HomeSecurity Systems
+          - list [ref=f8e1962]:
+            - listitem [ref=f8e1963]
+            - listitem [ref=f8e1964]
+            - listitem [ref=f8e1965]:
+              - link [ref=f8e1966] [cursor=pointer]:
+                - /url: https://eero.com/
+                - heading "eero WiFi" [level=5] [ref=f8e1967]
+                - generic [ref=f8e1968]: Stream 4K Videoin Every Room
+            - listitem [ref=f8e1969]
+            - listitem [ref=f8e1970]:
+              - link [ref=f8e1971] [cursor=pointer]:
+                - /url: https://blinkforhome.com/?ref=nav_footer
+                - heading "Blink" [level=5] [ref=f8e1972]
+                - generic [ref=f8e1973]: Smart Securityfor Every Home
+            - listitem [ref=f8e1974]
+            - listitem [ref=f8e1975]:
+              - link [ref=f8e1976] [cursor=pointer]:
+                - /url: https://shop.ring.com/pages/neighbors-app
+                - heading "Neighbors App" [level=5] [ref=f8e1977]
+                - generic [ref=f8e1978]: Real-Time Crime& Safety Alerts
+            - listitem [ref=f8e1979]
+            - listitem [ref=f8e1980]:
+              - link "PillPack Pharmacy Simplified" [ref=f8e1981] [cursor=pointer]:
+                - /url: https://www.pillpack.com
+                - heading "PillPack" [level=5] [ref=f8e1982]
+                - generic [ref=f8e1983]: Pharmacy Simplified
+            - listitem [ref=f8e1984]
+            - listitem [ref=f8e1985]
+            - listitem [ref=f8e1986]
+            - listitem [ref=f8e1987]
+      - generic [ref=f8e1988]:
+        - list [ref=f8e1989]:
+          - listitem [ref=f8e1990]:
+            - link "Conditions of Use" [ref=f8e1991] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?nodeId=508088&ref_=footer_cou
+          - listitem [ref=f8e1992]:
+            - link "Privacy Notice" [ref=f8e1993] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ&ref_=footer_privacy
+          - listitem [ref=f8e1994]:
+            - link "Consumer Health Data Privacy Disclosure" [ref=f8e1995] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?ie=UTF8&nodeId=TnACMrGVghHocjL8KB&ref_=footer_consumer_health_data_privacy
+          - listitem [ref=f8e1996]:
+            - link "Your Ads Privacy Choices" [ref=f8e1997] [cursor=pointer]:
+              - /url: /privacyprefs?ref_=footer_iba
+          - listitem [ref=f8e1998]
+        - generic [ref=f8e2000]: © 1996-2026, Amazon.com, Inc. or its affiliates
+    - iframe [ref=f8e2003]:
+      - iframe [ref=f10e2]:
+        
+  - generic: "Test: amzn-nv-flyout-healthy-choice"
+  - generic: "Test: nav-rufus-disc-txt"
+  - generic: "Test: a-truncate-cut"
+  - generic: "Test: sp-cc-wrapper"
+  - generic: "Test: .mo-wp"
+  - generic: "Test: .a-image-container"
+  - generic: "Test: sp-cc"
+  - generic: "Test: .amzn-box-inner"
+  - generic: "Test: .js-order-card"
+  - generic: "Test: pldn-deep-link"
+  - generic: "Test: add-to-cart-btn"
+  - generic: "Test: amzn-nav-app-banner-container"
+  - generic: "Test: .sparkle-container"

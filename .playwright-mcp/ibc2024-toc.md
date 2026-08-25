@@ -1,0 +1,698 @@
+- generic [active] [ref=f5e1]:
+  - alertdialog "Cookie Consent Prompt" [ref=f5e2]:
+    - generic [ref=f5e4]:
+      - generic [ref=f5e5]:
+        - text: We use essential cookies to make our site work. With your consent, we may also use non-essential cookies to improve user experience, personalize content, and analyze website traffic. For these reasons, we may share your site usage data with our analytics partners. By clicking “Accept,” you agree to our website's cookie use as described in our
+        - button "Cookie Policy" [ref=f5e6] [cursor=pointer]
+        - text: . You can change your cookie settings at any time by clicking “
+        - button "Preferences" [ref=f5e7] [cursor=pointer]
+        - text: .”
+      - generic [ref=f5e8]:
+        - button "Preferences" [ref=f5e9] [cursor=pointer]
+        - button "Accept" [ref=f5e10] [cursor=pointer]
+  - generic [ref=f5e12]:
+    - generic [ref=f5e13]:
+      - generic: 󰙴 󰅖
+      - generic:
+        - generic: 󰙴 󰅖
+        - banner [ref=f5e14]:
+          - generic [ref=f5e15]:
+            - button [ref=f5e17] [cursor=pointer]:
+              - generic [ref=f5e18]: menu
+            - link "Link opens home page" [ref=f5e21] [cursor=pointer]:
+              - /url: /
+              - img "ICC Digital Codes Home" [ref=f5e23]
+            - generic [ref=f5e24]:
+              - button "ICC Solutions" [ref=f5e25] [cursor=pointer]:
+                - generic [ref=f5e26]: 󰀻
+              - button "Help icon button opens help and feedback options" [ref=f5e28] [cursor=pointer]:
+                - generic [ref=f5e29]: 󰘥
+              - button "Sign in" [ref=f5e31] [cursor=pointer]:
+                - generic [ref=f5e33]:
+                  - generic [ref=f5e34]: 󰀄
+                  - paragraph [ref=f5e40]: Sign In
+          - generic [ref=f5e44]:
+            - generic [ref=f5e48]:
+              - group
+              - generic [ref=f5e49]:
+                - generic: Search Digital Codes
+                - textbox "Search Digital Codes" [ref=f5e50]
+              - button "Search Digital Codes" [ref=f5e54] [cursor=pointer]:
+                - generic [ref=f5e55]: 󰍉
+            - text: 󱘇 󰧭 󰧭 󰧭 󰧭 󰧭 󰪸 󱩾 󰥶
+      - main [ref=f5e57]:
+        - generic [ref=f5e59]:
+          - generic [ref=f5e61]:
+            - navigation [ref=f5e62]:
+              - generic [ref=f5e63]:
+                - generic [ref=f5e64]:
+                  - generic [ref=f5e65]:
+                    - generic [ref=f5e66]:
+                      - heading "2024 International Building Code (IBC)" [level=4] [ref=f5e68]
+                      - button "Add to Favorite" [ref=f5e74] [cursor=pointer]: favorite_border
+                    - 'button "Version: Aug 2023 (Historical)" [ref=f5e79] [cursor=pointer]':
+                      - generic [ref=f5e80]:
+                        - generic [ref=f5e81]:
+                          - generic [ref=f5e82]: "Version: Aug 2023 (Historical)"
+                          - textbox "Versions"
+                        - generic [ref=f5e84]: 󰍝
+                  - separator [ref=f5e87]
+                  - navigation "section navigation" [ref=f5e88]:
+                    - tablist [ref=f5e90]:
+                      - generic [ref=f5e92]:
+                        - tab "Contents" [selected] [ref=f5e95] [cursor=pointer]
+                        - tab "Notes" [ref=f5e96] [cursor=pointer]:
+                          - generic [ref=f5e97]: 󰍁
+                          - text: Notes
+                        - tab "Insights" [ref=f5e98] [cursor=pointer]:
+                          - generic [ref=f5e99]: 󰍁
+                          - text: Insights
+                - separator [ref=f5e100]
+                - generic [ref=f5e101]:
+                  - link [ref=f5e102] [cursor=pointer]:
+                    - /url: /content/IBC2024P1
+                    - paragraph [ref=f5e106]: Overview
+                  - list [ref=f5e108]:
+                    - listitem [ref=f5e109]:
+                      - generic [ref=f5e110]:
+                        - button "Chapter Item Pointer Icons COPYRIGHT" [ref=f5e112] [cursor=pointer]
+                        - paragraph [ref=f5e114]:
+                          - link "COPYRIGHT" [ref=f5e115] [cursor=pointer]:
+                            - /url: javascript:void(0);
+                    - listitem [ref=f5e116]:
+                      - generic [ref=f5e117]:
+                        - button "Chapter Item Pointer Icons NEW DESIGN FOR THE 2024 INTERNATIONAL CODES" [ref=f5e119] [cursor=pointer]
+                        - paragraph [ref=f5e121]:
+                          - link "NEW DESIGN FOR THE 2024 INTERNATIONAL CODES" [ref=f5e122] [cursor=pointer]:
+                            - /url: javascript:void(0);
+                    - listitem [ref=f5e123]:
+                      - generic [ref=f5e124]:
+                        - button "Chapter Item Pointer Icons PREFACE" [ref=f5e126] [cursor=pointer]
+                        - paragraph [ref=f5e128]:
+                          - link "PREFACE" [ref=f5e129] [cursor=pointer]:
+                            - /url: javascript:void(0);
+                    - listitem [ref=f5e130]:
+                      - generic [ref=f5e131]:
+                        - button "Chapter Item Pointer Icons CHAPTER 1 SCOPE AND ADMINISTRATION" [ref=f5e133] [cursor=pointer]:
+                          - generic [ref=f5e134]: 󰅂
+                        - paragraph [ref=f5e137]:
+                          - link "CHAPTER 1 SCOPE AND ADMINISTRATION" [ref=f5e138] [cursor=pointer]:
+                            - /url: javascript:void(0);
+                    - listitem [ref=f5e139]:
+                      - generic [ref=f5e140]:
+                        - button "Chapter Item Pointer Icons CHAPTER 2 DEFINITIONS" [ref=f5e142] [cursor=pointer]:
+                          - generic [ref=f5e143]: 󰅂
+                        - paragraph [ref=f5e146]:
+                          - link "CHAPTER 2 DEFINITIONS" [ref=f5e147] [cursor=pointer]:
+                            - /url: javascript:void(0);
+                    - listitem [ref=f5e148]:
+                      - generic [ref=f5e149]:
+                        - button "Chapter Item Pointer Icons CHAPTER 3 OCCUPANCY CLASSIFICATION AND USE" [ref=f5e151] [cursor=pointer]:
+                          - generic [ref=f5e152]: 󰅂
+                        - paragraph [ref=f5e155]:
+                          - link "CHAPTER 3 OCCUPANCY CLASSIFICATION AND USE" [ref=f5e156] [cursor=pointer]:
+                            - /url: javascript:void(0);
+                    - listitem [ref=f5e157]:
+                      - generic [ref=f5e158]:
+                        - button "Chapter Item Pointer Icons CHAPTER 4 SPECIAL DETAILED REQUIREMENTS BASED ON OCCUPANCY AND USE" [ref=f5e160] [cursor=pointer]:
+                          - generic [ref=f5e161]: 󰅂
+                        - paragraph [ref=f5e164]:
+                          - link "CHAPTER 4 SPECIAL DETAILED REQUIREMENTS BASED ON OCCUPANCY AND USE" [ref=f5e165] [cursor=pointer]:
+                            - /url: javascript:void(0);
+                    - listitem [ref=f5e166]:
+                      - generic [ref=f5e167]:
+                        - button "Chapter Item Pointer Icons CHAPTER 5 GENERAL BUILDING HEIGHTS AND AREAS" [ref=f5e169] [cursor=pointer]:
+                          - generic [ref=f5e170]: 󰅂
+                        - paragraph [ref=f5e173]:
+                          - link "CHAPTER 5 GENERAL BUILDING HEIGHTS AND AREAS" [ref=f5e174] [cursor=pointer]:
+                            - /url: javascript:void(0);
+                    - listitem [ref=f5e175]:
+                      - generic [ref=f5e176]:
+                        - button "Chapter Item Pointer Icons CHAPTER 6 TYPES OF CONSTRUCTION" [ref=f5e178] [cursor=pointer]:
+                          - generic [ref=f5e179]: 󰅂
+                        - paragraph [ref=f5e182]:
+                          - link "CHAPTER 6 TYPES OF CONSTRUCTION" [ref=f5e183] [cursor=pointer]:
+                            - /url: javascript:void(0);
+                    - listitem [ref=f5e184]:
+                      - generic [ref=f5e185]:
+                        - button "Chapter Item Pointer Icons CHAPTER 7 FIRE AND SMOKE PROTECTION FEATURES" [ref=f5e187] [cursor=pointer]:
+                          - generic [ref=f5e188]: 󰅂
+                        - paragraph [ref=f5e191]:
+                          - link "CHAPTER 7 FIRE AND SMOKE PROTECTION FEATURES" [ref=f5e192] [cursor=pointer]:
+                            - /url: javascript:void(0);
+                    - listitem [ref=f5e193]:
+                      - generic [ref=f5e194]:
+                        - button "Chapter Item Pointer Icons CHAPTER 8 INTERIOR FINISHES" [ref=f5e196] [cursor=pointer]:
+                          - generic [ref=f5e197]: 󰅂
+                        - paragraph [ref=f5e200]:
+                          - link "CHAPTER 8 INTERIOR FINISHES" [ref=f5e201] [cursor=pointer]:
+                            - /url: javascript:void(0);
+                    - listitem [ref=f5e202]:
+                      - generic [ref=f5e203]:
+                        - button "Chapter Item Pointer Icons CHAPTER 9 FIRE PROTECTION AND LIFE SAFETY SYSTEMS" [ref=f5e205] [cursor=pointer]:
+                          - generic [ref=f5e206]: 󰅂
+                        - paragraph [ref=f5e209]:
+                          - link "CHAPTER 9 FIRE PROTECTION AND LIFE SAFETY SYSTEMS" [ref=f5e210] [cursor=pointer]:
+                            - /url: javascript:void(0);
+                    - listitem [ref=f5e211]:
+                      - generic [ref=f5e212]:
+                        - button "Chapter Item Pointer Icons CHAPTER 10 MEANS OF EGRESS" [ref=f5e214] [cursor=pointer]:
+                          - generic [ref=f5e215]: 󰅂
+                        - paragraph [ref=f5e218]:
+                          - link "CHAPTER 10 MEANS OF EGRESS" [ref=f5e219] [cursor=pointer]:
+                            - /url: javascript:void(0);
+                    - listitem [ref=f5e220]:
+                      - generic [ref=f5e221]:
+                        - button "Chapter Item Pointer Icons CHAPTER 11 ACCESSIBILITY" [ref=f5e223] [cursor=pointer]:
+                          - generic [ref=f5e224]: 󰅂
+                        - paragraph [ref=f5e227]:
+                          - link "CHAPTER 11 ACCESSIBILITY" [ref=f5e228] [cursor=pointer]:
+                            - /url: javascript:void(0);
+                    - listitem [ref=f5e229]:
+                      - generic [ref=f5e230]:
+                        - button "Chapter Item Pointer Icons CHAPTER 12 INTERIOR ENVIRONMENT" [ref=f5e232] [cursor=pointer]:
+                          - generic [ref=f5e233]: 󰅂
+                        - paragraph [ref=f5e236]:
+                          - link "CHAPTER 12 INTERIOR ENVIRONMENT" [ref=f5e237] [cursor=pointer]:
+                            - /url: javascript:void(0);
+                    - listitem [ref=f5e238]:
+                      - generic [ref=f5e239]:
+                        - button "Chapter Item Pointer Icons CHAPTER 13 ENERGY EFFICIENCY" [ref=f5e241] [cursor=pointer]:
+                          - generic [ref=f5e242]: 󰅂
+                        - paragraph [ref=f5e245]:
+                          - link "CHAPTER 13 ENERGY EFFICIENCY" [ref=f5e246] [cursor=pointer]:
+                            - /url: javascript:void(0);
+                    - listitem [ref=f5e247]:
+                      - generic [ref=f5e248]:
+                        - button "Chapter Item Pointer Icons CHAPTER 14 EXTERIOR WALLS" [ref=f5e250] [cursor=pointer]:
+                          - generic [ref=f5e251]: 󰅂
+                        - paragraph [ref=f5e254]:
+                          - link "CHAPTER 14 EXTERIOR WALLS" [ref=f5e255] [cursor=pointer]:
+                            - /url: javascript:void(0);
+                    - listitem [ref=f5e256]:
+                      - generic [ref=f5e257]:
+                        - button "Chapter Item Pointer Icons CHAPTER 15 ROOF ASSEMBLIES AND ROOFTOP STRUCTURES" [ref=f5e259] [cursor=pointer]:
+                          - generic [ref=f5e260]: 󰅂
+                        - paragraph [ref=f5e263]:
+                          - link "CHAPTER 15 ROOF ASSEMBLIES AND ROOFTOP STRUCTURES" [ref=f5e264] [cursor=pointer]:
+                            - /url: javascript:void(0);
+                    - listitem [ref=f5e265]:
+                      - generic [ref=f5e266]:
+                        - button "Chapter Item Pointer Icons CHAPTER 16 STRUCTURAL DESIGN" [ref=f5e268] [cursor=pointer]:
+                          - generic [ref=f5e269]: 󰅂
+                        - paragraph [ref=f5e272]:
+                          - link "CHAPTER 16 STRUCTURAL DESIGN" [ref=f5e273] [cursor=pointer]:
+                            - /url: javascript:void(0);
+                    - listitem [ref=f5e274]:
+                      - generic [ref=f5e275]:
+                        - button "Chapter Item Pointer Icons CHAPTER 17 SPECIAL INSPECTIONS AND TESTS" [ref=f5e277] [cursor=pointer]:
+                          - generic [ref=f5e278]: 󰅂
+                        - paragraph [ref=f5e281]:
+                          - link "CHAPTER 17 SPECIAL INSPECTIONS AND TESTS" [ref=f5e282] [cursor=pointer]:
+                            - /url: javascript:void(0);
+                    - listitem [ref=f5e283]:
+                      - generic [ref=f5e284]:
+                        - button "Chapter Item Pointer Icons CHAPTER 18 SOILS AND FOUNDATIONS" [ref=f5e286] [cursor=pointer]:
+                          - generic [ref=f5e287]: 󰅂
+                        - paragraph [ref=f5e290]:
+                          - link "CHAPTER 18 SOILS AND FOUNDATIONS" [ref=f5e291] [cursor=pointer]:
+                            - /url: javascript:void(0);
+                    - listitem [ref=f5e292]:
+                      - generic [ref=f5e293]:
+                        - button "Chapter Item Pointer Icons CHAPTER 19 CONCRETE" [ref=f5e295] [cursor=pointer]:
+                          - generic [ref=f5e296]: 󰅂
+                        - paragraph [ref=f5e299]:
+                          - link "CHAPTER 19 CONCRETE" [ref=f5e300] [cursor=pointer]:
+                            - /url: javascript:void(0);
+                    - listitem [ref=f5e301]:
+                      - generic [ref=f5e302]:
+                        - button "Chapter Item Pointer Icons CHAPTER 20 ALUMINUM" [ref=f5e304] [cursor=pointer]:
+                          - generic [ref=f5e305]: 󰅂
+                        - paragraph [ref=f5e308]:
+                          - link "CHAPTER 20 ALUMINUM" [ref=f5e309] [cursor=pointer]:
+                            - /url: javascript:void(0);
+                    - listitem [ref=f5e310]:
+                      - generic [ref=f5e311]:
+                        - button "Chapter Item Pointer Icons CHAPTER 21 MASONRY" [ref=f5e313] [cursor=pointer]:
+                          - generic [ref=f5e314]: 󰅂
+                        - paragraph [ref=f5e317]:
+                          - link "CHAPTER 21 MASONRY" [ref=f5e318] [cursor=pointer]:
+                            - /url: javascript:void(0);
+                    - listitem [ref=f5e319]:
+                      - generic [ref=f5e320]:
+                        - button "Chapter Item Pointer Icons CHAPTER 22 STEEL" [ref=f5e322] [cursor=pointer]:
+                          - generic [ref=f5e323]: 󰅂
+                        - paragraph [ref=f5e326]:
+                          - link "CHAPTER 22 STEEL" [ref=f5e327] [cursor=pointer]:
+                            - /url: javascript:void(0);
+                    - listitem [ref=f5e328]:
+                      - generic [ref=f5e329]:
+                        - button "Chapter Item Pointer Icons CHAPTER 23 WOOD" [ref=f5e331] [cursor=pointer]:
+                          - generic [ref=f5e332]: 󰅂
+                        - paragraph [ref=f5e335]:
+                          - link "CHAPTER 23 WOOD" [ref=f5e336] [cursor=pointer]:
+                            - /url: javascript:void(0);
+                    - listitem [ref=f5e337]:
+                      - generic [ref=f5e338]:
+                        - button "Chapter Item Pointer Icons CHAPTER 24 GLASS AND GLAZING" [ref=f5e340] [cursor=pointer]:
+                          - generic [ref=f5e341]: 󰅂
+                        - paragraph [ref=f5e344]:
+                          - link "CHAPTER 24 GLASS AND GLAZING" [ref=f5e345] [cursor=pointer]:
+                            - /url: javascript:void(0);
+                    - listitem [ref=f5e346]:
+                      - generic [ref=f5e347]:
+                        - button "Chapter Item Pointer Icons CHAPTER 25 GYPSUM PANEL PRODUCTS AND PLASTER" [ref=f5e349] [cursor=pointer]:
+                          - generic [ref=f5e350]: 󰅂
+                        - paragraph [ref=f5e353]:
+                          - link "CHAPTER 25 GYPSUM PANEL PRODUCTS AND PLASTER" [ref=f5e354] [cursor=pointer]:
+                            - /url: javascript:void(0);
+                    - listitem [ref=f5e355]:
+                      - generic [ref=f5e356]:
+                        - button "Chapter Item Pointer Icons CHAPTER 26 PLASTIC" [ref=f5e358] [cursor=pointer]:
+                          - generic [ref=f5e359]: 󰅂
+                        - paragraph [ref=f5e362]:
+                          - link "CHAPTER 26 PLASTIC" [ref=f5e363] [cursor=pointer]:
+                            - /url: javascript:void(0);
+                    - listitem [ref=f5e364]:
+                      - generic [ref=f5e365]:
+                        - button "Chapter Item Pointer Icons CHAPTER 27 ELECTRICAL" [ref=f5e367] [cursor=pointer]:
+                          - generic [ref=f5e368]: 󰅂
+                        - paragraph [ref=f5e371]:
+                          - link "CHAPTER 27 ELECTRICAL" [ref=f5e372] [cursor=pointer]:
+                            - /url: javascript:void(0);
+                    - listitem [ref=f5e373]:
+                      - generic [ref=f5e374]:
+                        - button "Chapter Item Pointer Icons CHAPTER 28 MECHANICAL SYSTEMS" [ref=f5e376] [cursor=pointer]:
+                          - generic [ref=f5e377]: 󰅂
+                        - paragraph [ref=f5e380]:
+                          - link "CHAPTER 28 MECHANICAL SYSTEMS" [ref=f5e381] [cursor=pointer]:
+                            - /url: javascript:void(0);
+                    - listitem [ref=f5e382]:
+                      - generic [ref=f5e383]:
+                        - button "Chapter Item Pointer Icons CHAPTER 29 PLUMBING SYSTEMS" [ref=f5e385] [cursor=pointer]:
+                          - generic [ref=f5e386]: 󰅂
+                        - paragraph [ref=f5e389]:
+                          - link "CHAPTER 29 PLUMBING SYSTEMS" [ref=f5e390] [cursor=pointer]:
+                            - /url: javascript:void(0);
+                    - listitem [ref=f5e391]:
+                      - generic [ref=f5e392]:
+                        - button "Chapter Item Pointer Icons CHAPTER 30 ELEVATORS AND CONVEYING SYSTEMS" [ref=f5e394] [cursor=pointer]:
+                          - generic [ref=f5e395]: 󰅂
+                        - paragraph [ref=f5e398]:
+                          - link "CHAPTER 30 ELEVATORS AND CONVEYING SYSTEMS" [ref=f5e399] [cursor=pointer]:
+                            - /url: javascript:void(0);
+                    - listitem [ref=f5e400]:
+                      - generic [ref=f5e401]:
+                        - button "Chapter Item Pointer Icons CHAPTER 31 SPECIAL CONSTRUCTION" [ref=f5e403] [cursor=pointer]:
+                          - generic [ref=f5e404]: 󰅂
+                        - paragraph [ref=f5e407]:
+                          - link "CHAPTER 31 SPECIAL CONSTRUCTION" [ref=f5e408] [cursor=pointer]:
+                            - /url: javascript:void(0);
+                    - listitem [ref=f5e409]:
+                      - generic [ref=f5e410]:
+                        - button "Chapter Item Pointer Icons CHAPTER 32 ENCROACHMENTS INTO THE PUBLIC RIGHT-OF-WAY" [ref=f5e412] [cursor=pointer]:
+                          - generic [ref=f5e413]: 󰅂
+                        - paragraph [ref=f5e416]:
+                          - link "CHAPTER 32 ENCROACHMENTS INTO THE PUBLIC RIGHT-OF-WAY" [ref=f5e417] [cursor=pointer]:
+                            - /url: javascript:void(0);
+                    - listitem [ref=f5e418]:
+                      - generic [ref=f5e419]:
+                        - button "Chapter Item Pointer Icons CHAPTER 33 SAFEGUARDS DURING CONSTRUCTION" [ref=f5e421] [cursor=pointer]:
+                          - generic [ref=f5e422]: 󰅂
+                        - paragraph [ref=f5e425]:
+                          - link "CHAPTER 33 SAFEGUARDS DURING CONSTRUCTION" [ref=f5e426] [cursor=pointer]:
+                            - /url: javascript:void(0);
+                    - listitem [ref=f5e427]:
+                      - generic [ref=f5e428]:
+                        - button "Chapter Item Pointer Icons CHAPTER 34 RESERVED" [ref=f5e430] [cursor=pointer]
+                        - paragraph [ref=f5e432]:
+                          - link "CHAPTER 34 RESERVED" [ref=f5e433] [cursor=pointer]:
+                            - /url: javascript:void(0);
+                    - listitem [ref=f5e434]:
+                      - generic [ref=f5e435]:
+                        - button "Chapter Item Pointer Icons CHAPTER 35 REFERENCED STANDARDS" [ref=f5e437] [cursor=pointer]:
+                          - generic [ref=f5e438]: 󰅂
+                        - paragraph [ref=f5e441]:
+                          - link "CHAPTER 35 REFERENCED STANDARDS" [ref=f5e442] [cursor=pointer]:
+                            - /url: javascript:void(0);
+                    - listitem [ref=f5e443]:
+                      - generic [ref=f5e444]:
+                        - button "Chapter Item Pointer Icons APPENDIX A EMPLOYEE QUALIFICATIONS" [ref=f5e446] [cursor=pointer]:
+                          - generic [ref=f5e447]: 󰅂
+                        - paragraph [ref=f5e450]:
+                          - link "APPENDIX A EMPLOYEE QUALIFICATIONS" [ref=f5e451] [cursor=pointer]:
+                            - /url: javascript:void(0);
+                    - listitem [ref=f5e452]:
+                      - generic [ref=f5e453]:
+                        - button "Chapter Item Pointer Icons APPENDIX B BOARD OF APPEALS" [ref=f5e455] [cursor=pointer]:
+                          - generic [ref=f5e456]: 󰅂
+                        - paragraph [ref=f5e459]:
+                          - link "APPENDIX B BOARD OF APPEALS" [ref=f5e460] [cursor=pointer]:
+                            - /url: javascript:void(0);
+                    - listitem [ref=f5e461]:
+                      - generic [ref=f5e462]:
+                        - button "Chapter Item Pointer Icons APPENDIX C GROUP U—AGRICULTURAL BUILDINGS" [ref=f5e464] [cursor=pointer]:
+                          - generic [ref=f5e465]: 󰅂
+                        - paragraph [ref=f5e468]:
+                          - link "APPENDIX C GROUP U—AGRICULTURAL BUILDINGS" [ref=f5e469] [cursor=pointer]:
+                            - /url: javascript:void(0);
+                    - listitem [ref=f5e470]:
+                      - generic [ref=f5e471]:
+                        - button "Chapter Item Pointer Icons APPENDIX D FIRE DISTRICTS" [ref=f5e473] [cursor=pointer]:
+                          - generic [ref=f5e474]: 󰅂
+                        - paragraph [ref=f5e477]:
+                          - link "APPENDIX D FIRE DISTRICTS" [ref=f5e478] [cursor=pointer]:
+                            - /url: javascript:void(0);
+                    - listitem [ref=f5e479]:
+                      - generic [ref=f5e480]:
+                        - button "Chapter Item Pointer Icons [BE] APPENDIX E SUPPLEMENTARY ACCESSIBILITY REQUIREMENTS" [ref=f5e482] [cursor=pointer]:
+                          - generic [ref=f5e483]: 󰅂
+                        - paragraph [ref=f5e486]:
+                          - link "[BE] APPENDIX E SUPPLEMENTARY ACCESSIBILITY REQUIREMENTS" [ref=f5e487] [cursor=pointer]:
+                            - /url: javascript:void(0);
+                    - listitem [ref=f5e488]:
+                      - generic [ref=f5e489]:
+                        - button "Chapter Item Pointer Icons APPENDIX F RODENTPROOFING" [ref=f5e491] [cursor=pointer]:
+                          - generic [ref=f5e492]: 󰅂
+                        - paragraph [ref=f5e495]:
+                          - link "APPENDIX F RODENTPROOFING" [ref=f5e496] [cursor=pointer]:
+                            - /url: javascript:void(0);
+                    - listitem [ref=f5e497]:
+                      - generic [ref=f5e498]:
+                        - button "Chapter Item Pointer Icons APPENDIX G FLOOD-RESISTANT CONSTRUCTION" [ref=f5e500] [cursor=pointer]:
+                          - generic [ref=f5e501]: 󰅂
+                        - paragraph [ref=f5e504]:
+                          - link "APPENDIX G FLOOD-RESISTANT CONSTRUCTION" [ref=f5e505] [cursor=pointer]:
+                            - /url: javascript:void(0);
+                    - listitem [ref=f5e506]:
+                      - generic [ref=f5e507]:
+                        - button "Chapter Item Pointer Icons APPENDIX H SIGNS" [ref=f5e509] [cursor=pointer]:
+                          - generic [ref=f5e510]: 󰅂
+                        - paragraph [ref=f5e513]:
+                          - link "APPENDIX H SIGNS" [ref=f5e514] [cursor=pointer]:
+                            - /url: javascript:void(0);
+                    - listitem [ref=f5e515]:
+                      - generic [ref=f5e516]:
+                        - button "Chapter Item Pointer Icons APPENDIX I PATIO COVERS" [ref=f5e518] [cursor=pointer]:
+                          - generic [ref=f5e519]: 󰅂
+                        - paragraph [ref=f5e522]:
+                          - link "APPENDIX I PATIO COVERS" [ref=f5e523] [cursor=pointer]:
+                            - /url: javascript:void(0);
+                    - listitem [ref=f5e524]:
+                      - generic [ref=f5e525]:
+                        - button "Chapter Item Pointer Icons APPENDIX J GRADING" [ref=f5e527] [cursor=pointer]:
+                          - generic [ref=f5e528]: 󰅂
+                        - paragraph [ref=f5e531]:
+                          - link "APPENDIX J GRADING" [ref=f5e532] [cursor=pointer]:
+                            - /url: javascript:void(0);
+                    - listitem [ref=f5e533]:
+                      - generic [ref=f5e534]:
+                        - button "Chapter Item Pointer Icons APPENDIX K ADMINISTRATIVE PROVISIONS" [ref=f5e536] [cursor=pointer]:
+                          - generic [ref=f5e537]: 󰅂
+                        - paragraph [ref=f5e540]:
+                          - link "APPENDIX K ADMINISTRATIVE PROVISIONS" [ref=f5e541] [cursor=pointer]:
+                            - /url: javascript:void(0);
+                    - listitem [ref=f5e542]:
+                      - generic [ref=f5e543]:
+                        - button "Chapter Item Pointer Icons APPENDIX L EARTHQUAKE RECORDING INSTRUMENTATION" [ref=f5e545] [cursor=pointer]:
+                          - generic [ref=f5e546]: 󰅂
+                        - paragraph [ref=f5e549]:
+                          - link "APPENDIX L EARTHQUAKE RECORDING INSTRUMENTATION" [ref=f5e550] [cursor=pointer]:
+                            - /url: javascript:void(0);
+                    - listitem [ref=f5e551]:
+                      - generic [ref=f5e552]:
+                        - button "Chapter Item Pointer Icons APPENDIX M TSUNAMI-GENERATED FLOOD HAZARDS" [ref=f5e554] [cursor=pointer]:
+                          - generic [ref=f5e555]: 󰅂
+                        - paragraph [ref=f5e558]:
+                          - link "APPENDIX M TSUNAMI-GENERATED FLOOD HAZARDS" [ref=f5e559] [cursor=pointer]:
+                            - /url: javascript:void(0);
+                    - listitem [ref=f5e560]:
+                      - generic [ref=f5e561]:
+                        - button "Chapter Item Pointer Icons APPENDIX N REPLICABLE BUILDINGS" [ref=f5e563] [cursor=pointer]:
+                          - generic [ref=f5e564]: 󰅂
+                        - paragraph [ref=f5e567]:
+                          - link "APPENDIX N REPLICABLE BUILDINGS" [ref=f5e568] [cursor=pointer]:
+                            - /url: javascript:void(0);
+                    - listitem [ref=f5e569]:
+                      - generic [ref=f5e570]:
+                        - button "Chapter Item Pointer Icons [A] APPENDIX O PERFORMANCE-BASED APPLICATION" [ref=f5e572] [cursor=pointer]:
+                          - generic [ref=f5e573]: 󰅂
+                        - paragraph [ref=f5e576]:
+                          - link "[A] APPENDIX O PERFORMANCE-BASED APPLICATION" [ref=f5e577] [cursor=pointer]:
+                            - /url: javascript:void(0);
+                    - listitem [ref=f5e578]:
+                      - generic [ref=f5e579]:
+                        - button "Chapter Item Pointer Icons APPENDIX P SLEEPING LOFTS" [ref=f5e581] [cursor=pointer]:
+                          - generic [ref=f5e582]: 󰅂
+                        - paragraph [ref=f5e585]:
+                          - link "APPENDIX P SLEEPING LOFTS" [ref=f5e586] [cursor=pointer]:
+                            - /url: javascript:void(0);
+                    - listitem [ref=f5e587]:
+                      - generic [ref=f5e588]:
+                        - button "Chapter Item Pointer Icons INDEX" [ref=f5e590] [cursor=pointer]
+                        - paragraph [ref=f5e592]:
+                          - link "INDEX" [ref=f5e593] [cursor=pointer]:
+                            - /url: javascript:void(0);
+            - generic [ref=f5e595]:
+              - generic [ref=f5e597]:
+                - button "Click to close side menu" [expanded] [ref=f5e600] [cursor=pointer]:
+                  - generic [ref=f5e601]: 󰮫
+                - generic [ref=f5e603]:
+                  - generic [ref=f5e605]:
+                    - link "Codes" [ref=f5e606] [cursor=pointer]:
+                      - /url: /codes
+                    - text: /
+                    - link "I-Codes" [ref=f5e607] [cursor=pointer]:
+                      - /url: /codes/i-codes
+                    - text: /
+                    - button "2024 International Building Code (IBC)" [ref=f5e608] [cursor=pointer]:
+                      - text: 2024 International Building Code (IBC)
+                      - generic [ref=f5e609]: 󰅀
+                  - heading "Overview" [level=1] [ref=f5e610]
+                - generic [ref=f5e612]:
+                  - button "Full-width" [ref=f5e613] [cursor=pointer]:
+                    - generic [ref=f5e614]: 󰊓
+                  - button "Code legend" [ref=f5e616] [cursor=pointer]:
+                    - generic [ref=f5e617]: 󰋽
+                  - button "Status of this title" [ref=f5e619] [cursor=pointer]:
+                    - generic [ref=f5e620]: 󰿇
+              - alert [ref=f5e622]:
+                - generic [ref=f5e623]:
+                  - generic [ref=f5e625]:
+                    - generic [ref=f5e626]:
+                      - generic [ref=f5e627]: 󰋽
+                      - text: You are viewing a Historical version of this title. Do you want to view the most recent version?
+                    - generic [ref=f5e628]:
+                      - button "Yes" [ref=f5e629] [cursor=pointer]
+                      - button "No, Dismiss" [ref=f5e631] [cursor=pointer]
+                  - button "Alert Close Icon Button" [ref=f5e634] [cursor=pointer]:
+                    - generic [ref=f5e635]: 󰅖
+            - generic [ref=f5e639]:
+              - generic [ref=f5e641]:
+                - generic [ref=f5e642]:
+                  - img "International Building Code (IBC)" [ref=f5e645]
+                  - heading "2024 International Building Code (IBC)" [level=2] [ref=f5e649]
+                  - button "Ask AI" [ref=f5e651] [cursor=pointer]:
+                    - generic [ref=f5e652]:
+                      - generic [ref=f5e653]: 󱘇
+                      - text: Ask AI
+                - generic [ref=f5e657]:
+                  - generic [ref=f5e658]:
+                    - generic [ref=f5e660]:
+                      - generic [ref=f5e661]: 󰙴
+                      - generic [ref=f5e662]:
+                        - heading "Build smarter with Premium" [level=2] [ref=f5e663]
+                        - paragraph [ref=f5e664]:
+                          - text: Unlock premium access to this title and hundreds more - plus AI summaries, expert insights, calculators, notes and copy/print designed to streamline your work flow and keep your projects on track.
+                          - link "Explore all Features" [ref=f5e665] [cursor=pointer]:
+                            - /url: /premium-features
+                          - text: .
+                    - generic [ref=f5e667]:
+                      - button "Subscribe to Premium - Subscribe to premium content" [ref=f5e668] [cursor=pointer]:
+                        - generic [ref=f5e669]: Subscribe to Premium
+                      - button "Go to Start Free Trial Button" [ref=f5e670] [cursor=pointer]:
+                        - generic [ref=f5e671]: Start 14-day Free Trial
+                      - generic [ref=f5e673]:
+                        - text: Available on
+                        - strong [ref=f5e674]: Base
+                        - text: ","
+                        - strong [ref=f5e675]: Professional
+                        - text: and
+                        - strong [ref=f5e676]: Complete
+                        - text: plans
+                  - separator [ref=f5e677]
+                  - generic [ref=f5e680]:
+                    - generic [ref=f5e681]: 󰿇
+                    - generic [ref=f5e682]: Read-only access without a subscription — start browsing the Table of Contents.
+                  - separator [ref=f5e683]
+                  - generic [ref=f5e686]:
+                    - generic [ref=f5e687]: 󰓜
+                    - generic [ref=f5e689]:
+                      - text: Browse Premium Singles, Print, PDF and other formats on the
+                      - link "ICC Shop" [ref=f5e690] [cursor=pointer]:
+                        - /url: https://shop.iccsafe.org/2024-international-building-coder.html
+                      - text: .
+                - generic [ref=f5e692]:
+                  - heading "About This Title" [level=3] [ref=f5e693]
+                  - generic [ref=f5e694]:
+                    - paragraph [ref=f5e695]: "The 2024 International Codes® (I-Codes®) have undergone substantial formatting changes as part of the digital transformation strategy of the International Code Council® (ICC®) to improve the user experience. The changes, promoting a cleaner, more modern look and enhancing readability and sustainability, include:"
+                    - list [ref=f5e696]:
+                      - listitem [ref=f5e697]: Single column text format and modernized font styles improves readability
+                      - listitem [ref=f5e698]: QR Codes replace vertical margin sidebars and arrows to identify code changes more accurately
+                      - listitem [ref=f5e699]: Shading for table headers and notes improves locating tables and applicable notes
+                      - listitem [ref=f5e700]: Grouping of associated content brings tables and figures immediately after the parent section
+                      - listitem [ref=f5e701]: Users have capability to validate authenticity of their book and register it with the ICC to receive incentives.
+                    - paragraph
+                    - paragraph [ref=f5e702]: "The 2024 IBC® applies to all buildings except detached one- and two-family dwellings and townhouses up to three stories. The 2024 IBC® contains many important changes such as:"
+                    - list [ref=f5e703]:
+                      - listitem [ref=f5e704]: "Duties and powers of the building official: an overall reformat of Section 104 regulating duties of the building official, the approach for reviewing for code compliance has been significantly updated to reflect the current manner that alternate materials, designs and methods are evaluated."
+                      - listitem [ref=f5e705]: For the first time ever, the 2024 IBC includes provisions for tornado loadings.
+                      - listitem [ref=f5e706]: Updated wind, earthquake, and snow loads.
+                      - listitem [ref=f5e707]: The updated design rain loads are now based on the summation of the static head, the hydraulic head, and the ponding head.
+                      - listitem [ref=f5e708]: Updates to Risk Categories including Photovoltaic (PV) panel systems and facilities providing power generation.
+                      - listitem [ref=f5e709]: Updated and expanded provisions for Temporary Structures.
+                      - listitem [ref=f5e710]: New provisions regarding the wind resistance of aggregate-surfaced roofs.
+                      - listitem [ref=f5e711]: "Roof Coverings: Updated provisions for underlayment."
+                      - listitem [ref=f5e712]: New special inspection provisions for metal building systems.
+                      - listitem [ref=f5e713]: New provisions for structural concrete reinforced with glass-fiber reinforcement.
+                      - listitem [ref=f5e714]: "Concrete: To improve ease of use, Chapter 19 on Concrete has been Updated and reformatted."
+                      - listitem [ref=f5e715]: "Masonry: TMS 402 and TMS 602 references have been updated to the latest 2022 editions."
+                      - listitem [ref=f5e716]: An increase in the allowable height of a Group R-2 occupancy building with a NFPA 13R sprinkler system.
+                      - listitem [ref=f5e717]: Occupiable space requirements now apply if a roof is usable for anything more than maintenance or repair and occupants must have access to multiple egress options from a story based on the occupant load and the story requirements.
+                      - listitem [ref=f5e718]: Adult changing tables are now regulated where they are provided and are also required in large assembly and mercantile, college lecture hall/classroom buildings and highway rest stops.
+                      - listitem [ref=f5e719]: "Fire-resistance-rated Wall Continuity: Updates on how supporting construction for exterior walls is to be fire-resistance-rated, especially in the case of a parapet."
+                      - listitem [ref=f5e720]: "Openings in Shaft Enclosures: Additional exceptions are provided for shaft enclosures, including new allowances for openings and penetrations."
+                      - listitem [ref=f5e721]: "Carbon Monoxide Detection: Carbon monoxide (CO) detection is now required in all occupancies where a CO-producing device is present. Detection and notification can be addressed in several ways."
+                      - listitem [ref=f5e722]: "Vapor retarders: Several updates have been made to the vapor retarder provisions for consistency with the IRC and IECC. The changes also provide additional options and better guidance for allowable types and locations of permitted vapor retarders."
+                      - listitem [ref=f5e723]: "Vertical and lateral Flame propagation compliance methods: Clarification has been provided as to when testing in accordance with NFPA 285, related to vertical and lateral flame propagation, is required. Previously this information was scattered in a variety of locations within Chapters 14 and 26."
+                      - listitem [ref=f5e724]: New Appendix P sets forth the scoping limitations and technical criteria for sleeping lofts that are provided within Group R dwelling units and sleeping units.
+              - generic [ref=f5e726]:
+                - heading "Related Titles" [level=3] [ref=f5e731]
+                - generic [ref=f5e735]:
+                  - link [ref=f5e737] [cursor=pointer]:
+                    - /url: /content/IBCComm2024P1
+                    - generic [ref=f5e740]:
+                      - img "2024 IBC Code and Commentary Volumes 1 & 2 (Building)" [ref=f5e743]
+                      - generic [ref=f5e744]:
+                        - paragraph [ref=f5e745]: 2024 IBC Code and Commentary Volumes 1 & 2 (Building)
+                        - generic:
+                          - paragraph
+                      - button "Status of this title" [ref=f5e747]:
+                        - generic [ref=f5e748]: 󰍁
+                  - link [ref=f5e750] [cursor=pointer]:
+                    - /url: /content/CRHIBC2024P1
+                    - generic [ref=f5e753]:
+                      - 'img "2024 Revision History to the 2024 I-Codes - IBC: Successful Changes and Public Comments" [ref=f5e756]'
+                      - generic [ref=f5e757]:
+                        - paragraph [ref=f5e758]: "2024 Revision History to the 2024 I-Codes - IBC: Successful Changes and Public Comments"
+                        - generic:
+                          - paragraph
+                      - button "Status of this title" [ref=f5e760]:
+                        - generic [ref=f5e761]: 󰍁
+              - generic [ref=f5e762]:
+                - heading "Categories" [level=3] [ref=f5e767]
+                - generic [ref=f5e768]:
+                  - link "Go to 2024 I-Codes" [ref=f5e770] [cursor=pointer]:
+                    - /url: /codes/2024-icodes
+                    - generic [ref=f5e771]: 2024 I-Codes
+                  - link "Go to I-Codes" [ref=f5e773] [cursor=pointer]:
+                    - /url: /codes/i-codes
+                    - generic [ref=f5e774]: I-Codes
+                  - link "Go to Iowa" [ref=f5e776] [cursor=pointer]:
+                    - /url: /codes/iowa
+                    - generic [ref=f5e777]: Iowa
+                  - link "Go to Nevada" [ref=f5e779] [cursor=pointer]:
+                    - /url: /codes/nevada
+                    - generic [ref=f5e780]: Nevada
+                  - link "Go to Wyoming" [ref=f5e782] [cursor=pointer]:
+                    - /url: /codes/wyoming
+                    - generic [ref=f5e783]: Wyoming
+          - generic [ref=f5e785]:
+            - generic [ref=f5e786]:
+              - img "ICC logo" [ref=f5e788]
+              - generic [ref=f5e791]:
+                - paragraph [ref=f5e792]: Subscribe to the Building Safety Journal
+                - link "Subscribe" [ref=f5e793] [cursor=pointer]:
+                  - /url: https://www.iccsafe.org/about/periodicals-and-newsroom/subscribe/
+            - list [ref=f5e795]:
+              - listitem [ref=f5e796]:
+                - paragraph [ref=f5e797]: ICC Family of Solutions
+                - list [ref=f5e798]:
+                  - listitem [ref=f5e799]:
+                    - link "Link opens www.iccsafe.org in a new tab" [ref=f5e800] [cursor=pointer]:
+                      - /url: https://www.iccsafe.org/
+                      - img "International Code Council" [ref=f5e801]
+                  - listitem [ref=f5e802]:
+                    - link "Link opens www.icc-es.org in a new tab" [ref=f5e803] [cursor=pointer]:
+                      - /url: https://www.icc-es.org/?__hstc=22899940.7f3febb25d74bc8f8f6ee3a64fd3368a.1786693486369.1786693486369.1786693486369.1&__hssc=22899940.2.1786693486370&__hsfp=1cb5933a36e09bbdfc81538866f4e7a9
+                      - img "ICC Evaluation Service" [ref=f5e804]
+                  - listitem [ref=f5e805]:
+                    - link "Link opens www.iasonline.org in a new tab" [ref=f5e806] [cursor=pointer]:
+                      - /url: https://www.iasonline.org/?__hstc=22899940.7f3febb25d74bc8f8f6ee3a64fd3368a.1786693486369.1786693486369.1786693486369.1&__hssc=22899940.2.1786693486370&__hsfp=1cb5933a36e09bbdfc81538866f4e7a9
+                      - img "International Accreditation Service" [ref=f5e807]
+                  - listitem [ref=f5e808]:
+                    - link "Link opens www.generalcode.com in a new tab" [ref=f5e809] [cursor=pointer]:
+                      - /url: https://www.generalcode.com/?__hstc=22899940.7f3febb25d74bc8f8f6ee3a64fd3368a.1786693486369.1786693486369.1786693486369.1&__hssc=22899940.2.1786693486370&__hsfp=1cb5933a36e09bbdfc81538866f4e7a9
+                      - img "General Code" [ref=f5e810]
+                  - listitem [ref=f5e811]:
+                    - link "Link opens skghoshassociates.com in a new tab" [ref=f5e812] [cursor=pointer]:
+                      - /url: https://skghoshassociates.com/?__hstc=22899940.7f3febb25d74bc8f8f6ee3a64fd3368a.1786693486369.1786693486369.1786693486369.1&__hssc=22899940.2.1786693486370&__hsfp=1cb5933a36e09bbdfc81538866f4e7a9
+                      - img "S. K. Ghosh Associates LLC" [ref=f5e813]
+                  - listitem [ref=f5e814]:
+                    - link "Link opens www.icc-nta.org in a new tab" [ref=f5e815] [cursor=pointer]:
+                      - /url: https://www.icc-nta.org/?__hstc=22899940.7f3febb25d74bc8f8f6ee3a64fd3368a.1786693486369.1786693486369.1786693486369.1&__hssc=22899940.2.1786693486370&__hsfp=1cb5933a36e09bbdfc81538866f4e7a9
+                      - img "ICC NTA" [ref=f5e816]
+                  - listitem [ref=f5e817]:
+                    - link "Link opens www.resilientalliance.org in a new tab" [ref=f5e818] [cursor=pointer]:
+                      - /url: http://www.resilientalliance.org/?__hstc=22899940.7f3febb25d74bc8f8f6ee3a64fd3368a.1786693486369.1786693486369.1786693486369.1&__hssc=22899940.2.1786693486370&__hsfp=1cb5933a36e09bbdfc81538866f4e7a9
+                      - img "Alliance for National & Community Resilience" [ref=f5e819]
+                  - listitem [ref=f5e820]:
+                    - link "Link opens www.iccsafe.org in a new tab" [ref=f5e821] [cursor=pointer]:
+                      - /url: https://www.iccsafe.org/products-and-services/icc-community-development-solutions/
+                      - img "ICC Community Development Solutions" [ref=f5e822]
+                  - listitem [ref=f5e823]:
+                    - link "Link opens www.amlegal.com in a new tab" [ref=f5e824] [cursor=pointer]:
+                      - /url: https://www.amlegal.com/
+                      - img "American Legal Publishing" [ref=f5e825]
+              - listitem [ref=f5e826]:
+                - paragraph [ref=f5e827]: Connect With Us
+                - list [ref=f5e828]:
+                  - listitem [ref=f5e829]:
+                    - link "Link opens www.facebook.com in a new tab" [ref=f5e830] [cursor=pointer]:
+                      - /url: https://www.facebook.com/pages/International-Code-Council/122907857740822
+                      - generic [ref=f5e831]: 󰈌
+                  - listitem [ref=f5e832]:
+                    - link "Link opens www.linkedin.com in a new tab" [ref=f5e833] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/company/31134
+                      - generic [ref=f5e834]: 󰌻
+                  - listitem [ref=f5e835]:
+                    - link "Link opens www.youtube.com in a new tab" [ref=f5e836] [cursor=pointer]:
+                      - /url: https://www.youtube.com/user/ICCMEDIA
+                      - generic [ref=f5e837]: 󰗃
+                  - listitem [ref=f5e838]:
+                    - link "Link opens twitter.com in a new tab" [ref=f5e839] [cursor=pointer]:
+                      - /url: https://twitter.com/IntlCodeCouncil
+                  - listitem [ref=f5e841]:
+                    - link "Link opens www.flickr.com in a new tab" [ref=f5e842] [cursor=pointer]:
+                      - /url: https://www.flickr.com/photos/internationalcodecouncil/
+            - list [ref=f5e845]:
+              - listitem [ref=f5e846]:
+                - link "Link opens www.iccsafe.org in a new tab" [ref=f5e847] [cursor=pointer]:
+                  - /url: https://www.iccsafe.org/about/icc-online-privacy-policy/
+                  - text: Privacy Policy
+              - listitem [ref=f5e848]:
+                - link "Link opens www.iccsafe.org in a new tab" [ref=f5e849] [cursor=pointer]:
+                  - /url: https://www.iccsafe.org/about/terms-of-use/
+                  - text: Terms of Use
+              - listitem [ref=f5e850]:
+                - link "Link opens www.iccsafe.org in a new tab" [ref=f5e851] [cursor=pointer]:
+                  - /url: https://www.iccsafe.org/about/contact-icc/
+                  - text: Contact Us
+              - listitem [ref=f5e852]:
+                - link "Link opens www.iccsafe.org in a new tab" [ref=f5e853] [cursor=pointer]:
+                  - /url: https://www.iccsafe.org/content/accessibility/
+                  - text: Accessibility Policy
+            - paragraph [ref=f5e855]: COPYRIGHT © 2026 INTERNATIONAL CODE COUNCIL, INC. ALL RIGHTS RESERVED.
+      - generic: 󰗖
+      - generic: 󰂜
+    - document: 󰀦 󰋼

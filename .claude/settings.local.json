@@ -265,10 +265,37 @@
       "Bash(sed -i 's/160\\\\.7 MPa/160.6 MPa/g; s/1\\\\.587 mm/1.588 mm/g' manuscript/19-practice-tank-file.md)",
       "Bash(xargs -I{} echo {})",
       "Bash(python3 tank_calcs.py)",
-      "Bash(python3 gen_sequence.py)"
+      "Bash(python3 gen_sequence.py)",
+      "Bash(awk -F: '{s+=$2} END{print \" residual VERIFY:\",s+0}')",
+      "Bash(pdfinfo output/CodePass-FireInspectorI-KDP.pdf)",
+      "Bash(python3 -c \"import PIL, numpy; print\\('ok'\\)\")",
+      "Bash(fc-list)",
+      "Bash(mkdir -p /home/development1/Desktop/kbp/CodePass-ICC/Book-01-Fire-Inspector-I/cover/fonts)",
+      "Bash(cp /home/development1/Desktop/kbp/PressurePass-API/Book-03-Tanks/cover/fonts/*.ttf /home/development1/Desktop/kbp/CodePass-ICC/Book-01-Fire-Inspector-I/cover/fonts/)",
+      "WebFetch(domain:www.pexels.com)",
+      "Bash(identify /tmp/candidate1.jpg)",
+      "Bash(python3 -c \"from PIL import Image; im=Image.open\\('/tmp/candidate1.jpg'\\); print\\(im.size\\)\")",
+      "WebFetch(domain:unsplash.com)",
+      "Bash(python3 -c \"from PIL import Image; im=Image.open\\('/tmp/candidate3.jpg'\\); print\\(im.size\\)\")",
+      "Bash(python3 -c \"from PIL import Image; im=Image.open\\('/tmp/candidate4.jpg'\\); print\\(im.size\\)\")",
+      "Bash(python3 -c \"from PIL import Image; im=Image.open\\('/tmp/candidate5.jpg'\\); print\\(im.size\\)\")",
+      "Bash(cp /tmp/candidate5.jpg cover/front-art.png)",
+      "Bash(python3 -c \"from PIL import Image; im=Image.open\\('cover/front-art.png'\\); print\\(im.size, im.mode\\)\")",
+      "Bash(echo \"grep exit code: $?\")",
+      "Bash(mkdir -p /home/development1/Desktop/kbp/.superpowers/sdd/codepass-book1/)",
+      "Bash(python3 -c \"from PIL import Image; im=Image.open\\('hi.jpg'\\); print\\('hi-res:',im.size\\)\")",
+      "Bash(python3 -c \"from PIL import Image; print\\('front-art now:',Image.open\\('front-art.png'\\).size\\)\")",
+      "Bash(rm -f cand-*.jpg hi.jpg)",
+      "Bash(pdfinfo output/CodePass-FireInspectorI-Cover-Wrap-final.pdf)",
+      "Bash(awk '{print \"wrap PDF:\",$5,\"bytes\"}')",
+      "WebFetch(domain:codes.iccsafe.org)",
+      "Bash(grep -oE 'SECTION \\(104|105|107|113|114\\)[^\\\\\\\\\"]{0,60}' /home/development1/Desktop/kbp/.playwright-mcp/ifc2024-ch1.md)",
+      "Bash(grep -ohiE \"appeals?[^.]{0,80}\\(IFC|Ch\\\\.|Sec\\)[^.]{0,40}\" manuscript/02-domain01-admin.md)",
+      "Bash(grep -viE \"\\\\.md$|_combined\")"
     ],
     "additionalDirectories": [
-      "/home/development1/Desktop/Sowmiya-Portfolio/public"
+      "/home/development1/Desktop/Sowmiya-Portfolio/public",
+      "/home/development1/Desktop/kbp/.superpowers/sdd/codepass-book1"
     ]
   }
 }

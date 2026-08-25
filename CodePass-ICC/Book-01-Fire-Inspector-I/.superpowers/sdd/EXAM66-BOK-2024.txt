@@ -1,0 +1,173 @@
+================================================================================
+ICC EXAM 66 — FIRE INSPECTOR I — BODY OF KNOWLEDGE (2024 EDITION TARGET)
+CodePass Book 1 — canonical reference. Every later manuscript task maps its
+domain weights, sub-topics, and reference editions to THIS file.
+================================================================================
+
+STATUS: Facts below were confirmed against ICC's official content outline and
+ICC store on 2026-08-10 — treated as AUTHORITATIVE for this build. Do not
+re-fetch unless adding source URLs; if re-fetching, update the "Retrieved"
+line and re-run the Gate 0 check at the bottom before drafting begins.
+
+Retrieved: 2026-08-10
+Sources: iccsafe.org exam catalog (Exam 66 — Fire Inspector I) + the ICC
+Exam 66 content outline PDF. [VERIFY exact URLs at Gate 0 — record them here
+once pulled again, e.g. https://www.iccsafe.org/certification/... and the
+outline PDF permalink.]
+
+--------------------------------------------------------------------------------
+1. EXAM IDENTITY
+--------------------------------------------------------------------------------
+- Certification:      ICC Fire Inspector I
+- Exam ID:             66
+- Question count:      60 multiple-choice questions
+- Time limit:          2 hours
+- Book policy:         OPEN BOOK
+- Scheduling:          On-demand, year-round — NO fixed testing windows.
+                       - PRONTO remote proctoring: 24/7, schedulable up to
+                         ~90 minutes ahead.
+                       - Pearson VUE: by appointment at a test center.
+                       - Exam access is valid 1 year from purchase.
+- Eligibility:         Minimum age 18. No work experience required.
+- Passing score:       [VERIFY] — ICC does not cleanly publish a passing
+                       score for Exam 66. NEVER assert a number in the book.
+                       Direct candidates to "confirm the current passing
+                       score on iccsafe.org" instead.
+
+--------------------------------------------------------------------------------
+2. TARGET EDITION + PERMITTED REFERENCES
+--------------------------------------------------------------------------------
+Target edition: 2024.
+
+Permitted references in the exam room (2024-edition exam):
+  - 2024 International Fire Code (IFC)
+  - 2024 International Building Code (IBC)
+  - IFSTA "Fire Inspection and Code Enforcement," 8th edition
+
+NOTE — do not confuse with the 2021-edition exam: the 2021 edition of
+Exam 66 uses ONLY the 2021 IFC + 2021 IBC (no IFSTA in that reference set
+per the 2021 outline). The 2021 configuration is NOT our target and must
+never be cited as current in this book.
+
+I-Code publication cycle: 2021 -> 2024 -> 2027. No 2026 edition exists.
+Targeting the 2024 cycle gives roughly 2-3 years of shelf life before the
+2027 cycle supersedes it.
+
+--------------------------------------------------------------------------------
+3. DOMAIN WEIGHTS + SUB-TOPICS (VERBATIM STRUCTURE)
+--------------------------------------------------------------------------------
+Map every practice item (teaching section, drill MCQ, nav drill, sim
+question, flashcard) to exactly one of these domain/sub-topic codes. Do not
+invent sub-topics outside this list and do not drop any.
+
+01  GENERAL INSPECTION ADMINISTRATION ................................ 18%
+    0101  Communication ............................................. 1%
+    0102  Inquiry Response ........................................... 1%
+    0103  Inspection Reports ......................................... 1%
+    0104  Research .................................................... 1%
+    0105  Identification of Permitting ................................ 2%
+    0106  Issuance of Permits ......................................... 2%
+    0107  Plan Review ................................................. 2%
+    0108  Recordkeeping ............................................... 2%
+    0109  Complaints ................................................... 2%
+    0110  Appeals Correspondence ...................................... 2%
+    0111  Legal Proceedings ........................................... 2%
+    (sub-topic sum: 1+1+1+1+2+2+2+2+2+2+2 = 18% -- matches domain weight)
+
+02  GENERAL PROVISIONS FOR FIRE SAFETY ............................... 47%
+    0201  Means of Egress ............................................. 5%
+    0202  Types of Construction ....................................... 3%
+    0203  Equipment and System Readiness .............................. 8%
+    0204  Emergency Access ............................................ 5%
+    0205  Fire Flow Test and Data ..................................... 2%
+    0206  Emergency Planning - Applicability ........................... 3%
+    0207  Emergency Planning - Evaluation .............................. 7%
+    0208  Fire Protection Plan ........................................ 8%
+    0209  Inspection for Construction Type ............................ 3%
+    0210  Hazardous Conditions ........................................ 3%
+    (sub-topic sum: 5+3+8+5+2+3+7+8+3+3 = 47% -- matches domain weight)
+
+03  OCCUPANCIES ....................................................... 17%
+    0301  Occupancy Classification .................................... 5%
+    0302  Number of Occupants ......................................... 5%
+    0303  Inspection for Occupancy Group ............................... 7%
+    (sub-topic sum: 5+5+7 = 17% -- matches domain weight)
+
+04  REGULATED MATERIALS AND PROCESSES ................................. 17%
+    0401  Industrial/Commercial ....................................... 5%
+    0402  Storage and Handling ......................................... 7%
+    0403  Interior Finishes ............................................ 3%
+    0404  Fire Growth ................................................... 2%
+    (sub-topic sum: 5+7+3+2 = 17% -- matches domain weight)
+
+DOMAIN WEIGHT TOTAL: 18 + 47 + 17 + 17 = 99%.
+ROUNDING NOTE: ICC's published domain weights sum to 99%, not 100%, due to
+per-sub-topic rounding. This is the outline as published -- do not "fix" it
+by inflating any domain to force a 100% total. Record the 99% total as a
+known, accepted rounding artifact whenever the weights are cited in the book
+(e.g., in the Part 1 exam-decoded chapter).
+
+--------------------------------------------------------------------------------
+4. TARGET MCQ ALLOCATION (685 practice MCQs, mapped to domain weight)
+--------------------------------------------------------------------------------
+Total target: 685 MCQ (+ 60 rapid-fire flashcards = 745 items overall).
+
+  Domain 01 (18%):  ~123 MCQ
+  Domain 02 (47%):  ~322 MCQ
+  Domain 03 (17%):  ~116 MCQ
+  Domain 04 (17%):  ~116 MCQ
+
+  Allocation sum: 123 + 322 + 116 + 116 = 677 MCQ.
+
+ROUNDING NOTE: 677 vs. the 685 target is an 8-question shortfall produced by
+rounding each domain share down/nearest from its percentage of 685 (e.g.,
+18% of 685 = 123.3 -> 123; 47% of 685 = 321.95 -> 322; 17% of 685 = 116.45 ->
+116 each). This is expected and approximate ("~" per domain, not exact) --
+later drafting tasks should distribute the residual ~8 questions across
+domains (proportionally, or concentrated in Domain 02 as the largest share)
+so the FINAL manuscript total lands at exactly 685 MCQ. Task 14's final QA
+sweep is the authoritative place this gets reconciled and reported; this
+file records the target and the expected rounding gap so nobody mistakes
+677 for a math error later.
+
+Both 60-question simulated exams (Part 5) mirror the same domain weighting
+(18/47/17/17, i.e., roughly 11/28/10/10 or 11/28/10/11 questions per sim --
+exact per-sim split is a Task 12 drafting decision, not fixed here).
+
+--------------------------------------------------------------------------------
+5. COPYRIGHT POSTURE (binding on every chapter that cites this file)
+--------------------------------------------------------------------------------
+- NO text, table, or figure from the 2024 IFC, 2024 IBC, or IFSTA "Fire
+  Inspection and Code Enforcement" 8th edition is ever reproduced in this
+  book -- not a sentence, not a close paraphrase, not a table row.
+- Teach by SECTION/CHAPTER LOCATION + TOPIC + ORIGINAL explanation only.
+- Permitted "facts": bare section/chapter numbers, and the official titles
+  of the three reference documents (e.g., "2024 IFC Chapter 10," "IFSTA
+  Fire Inspection and Code Enforcement, 8th ed."). These are locations, not
+  content, and are safe to state directly.
+- Full rule set and enforcement mechanics live in CONVENTIONS.md (same
+  folder) -- this file is the fact reference, CONVENTIONS.md is the
+  drafting-rules reference. Both are read together.
+
+--------------------------------------------------------------------------------
+6. GATE 0 -- BEFORE BUILD (re-run before drafting starts, and again before
+   the Task 14 final QA sweep)
+--------------------------------------------------------------------------------
+Re-confirm, at build time, that:
+  [ ] The Exam 66 content outline (domain list, sub-topics, weights) has not
+      been revised since 2026-08-10.
+  [ ] The 2024 IFC and 2024 IBC are still the current target editions (i.e.,
+      the 2027 I-Code cycle has not yet superseded them in the exam's
+      reference list).
+  [ ] IFSTA "Fire Inspection and Code Enforcement" is still on its 8th
+      edition as the exam's third reference (no newer edition has shipped).
+  [ ] The passing-score field is still unpublished by ICC (if ICC publishes
+      one, update Section 1 with a proper [VERIFY]-tagged citation before
+      asserting it in the manuscript).
+
+Sources to check: the iccsafe.org exam catalog page for Exam 66 (Fire
+Inspector I), and the Exam 66 content outline PDF linked from that page.
+Record the re-confirmation date and any changed facts at the top of this
+file (update the "Retrieved" line) before any chapter drafting begins under
+a stale Gate 0.
+================================================================================
