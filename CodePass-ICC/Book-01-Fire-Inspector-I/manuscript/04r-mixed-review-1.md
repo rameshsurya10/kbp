@@ -363,9 +363,9 @@ D. An unsealed opening in a rated floor/ceiling assembly compromises that assemb
 
 **Q23: C** — number of exits tied to occupant load; 2024 IBC means-of-egress chapter, number-of-exits provisions [VERIFY].
 
-**Q24: B** — functioning closer maintaining a rated door assembly's purpose; 2024 IFC existing-building maintenance provisions [VERIFY].
+**Q24: B** — functioning closer maintaining a rated door assembly's purpose; 2024 IFC Ch. 7 — opening protectives, door inspection and maintenance provisions [VERIFY].
 
-**Q25: D** — starting construction before plan review completes; 2024 IFC/IBC Ch. 1 submittal-documents provisions (Sec. 107) [VERIFY].
+**Q25: D** — starting construction before plan review completes; 2024 IFC/IBC Ch. 1 construction-documents provisions (IFC Sec. 106; IBC Sec. 107) [VERIFY].
 
 **Q26: C** — non-ambulatory/assisted-evacuation condition as an applicability trigger; 2024 IFC institutional-occupancy provisions [VERIFY].
 
@@ -383,7 +383,7 @@ D. An unsealed opening in a rated floor/ceiling assembly compromises that assemb
 
 **Q33: A** — outdated staff roster; IFSTA drill/evacuation-plan evaluation practice [VERIFY].
 
-**Q34: D** — appeal filing timeline; 2024 IFC/IBC Ch. 1 board-of-appeals provisions (Sec. 113) [VERIFY].
+**Q34: D** — appeal filing timeline; 2024 IFC/IBC Ch. 1 means-of-appeals provisions (IFC Sec. 112; IBC Sec. 113) [VERIFY].
 
 **Q35: A** — closing-conference communication; 2024 IFC/IBC Ch. 1 general-authority provisions on notifying responsible parties [VERIFY].
 

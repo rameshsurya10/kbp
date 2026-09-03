@@ -55,9 +55,9 @@ The mechanics, before anything else:
 
 ## 1.2 Your target edition and reference stack
 
-This book is built for the **2024 edition** of Exam 66. The permitted references for that edition are the **2024 International Fire Code (IFC)**, the **2024 International Building Code (IBC)**, and **IFSTA's *Fire Inspection and Code Enforcement*, 8th edition** — three documents, three different jobs. The IFC and IBC are the actual regulatory text; IFSTA's manual is an instructional resource written to teach inspection practice and the reasoning behind it. Section 1.4.4 below teaches when to reach for which.
+This book is built for the **2024 edition** of Exam 66. The permitted references for that edition are the **2024 International Fire Code (IFC)**, the **2024 International Building Code (IBC)**, and **IFSTA's *Fire Inspection and Code Enforcement*, 9th edition** — three documents, three different jobs. The IFC and IBC are the actual regulatory text; IFSTA's manual is an instructional resource written to teach inspection practice and the reasoning behind it. Section 1.4.4 below teaches when to reach for which.
 
-Don't confuse this configuration with the 2021-edition exam, which draws only on the 2021 IFC and 2021 IBC and does not include IFSTA in its reference list at all. If your own exam confirmation names the 2021 edition instead of 2024, your reference list — and some of your content emphasis — will differ from what this book teaches. ICC's code publication cycle runs 2021, then 2024, then 2027, with no 2026 edition in between, which gives the 2024 target roughly two to three years of relevance before the next cycle takes over. Confirm your own exam's target edition at iccsafe.org before you build your reference stack.
+Don't confuse this configuration with the 2021-edition exam, which lists the same three references but builds them on the 2021 IFC and 2021 IBC — the IFSTA manual appears on both editions' reference lists. If your own exam confirmation names the 2021 edition instead of 2024, your two code editions — and some of your content emphasis — will differ from what this book teaches. ICC's code publication cycle runs 2021, then 2024, then 2027, with no 2026 edition in between, which gives the 2024 target roughly two to three years of relevance before the next cycle takes over. Confirm your own exam's target edition at iccsafe.org before you build your reference stack.
 
 **what it is.** A three-document reference stack — two regulatory codes and one instructional manual — locked to a specific code edition (2024) rather than a permanently fixed set of documents.
 
@@ -170,7 +170,7 @@ This plan assumes roughly one hour a day, six days a week, and follows this book
 ## 1.6 Exam-day checklist
 
 - Confirm your test format — PRONTO remote proctoring or a Pearson VUE test center — and review the current check-in requirements for that format at iccsafe.org before appointment day.
-- Confirm your three references are still the current permitted set for your scheduled exam edition: 2024 IFC, 2024 IBC, IFSTA 8th ed. — and confirm the exact reference-delivery format (your own tabbed copies versus a provided on-screen copy) for your chosen test method.
+- Confirm your three references are still the current permitted set for your scheduled exam edition: 2024 IFC, 2024 IBC, IFSTA 9th ed. — and confirm the exact reference-delivery format (your own tabbed copies versus a provided on-screen copy) for your chosen test method.
 - Arrive or log in with buffer time before your scheduled start — don't let a late check-in eat into your two-hour clock.
 - Do a final pass over your tab-and-index system rather than a last-minute content cram; the index is what actually saves you time on exam day.
 - Warm up with a short navigation drill from Part 3, not a fresh read of a full chapter — you want your lookup reflexes sharp, not a head full of last-minute new material.

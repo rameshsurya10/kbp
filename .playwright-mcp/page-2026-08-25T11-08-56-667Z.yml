@@ -1,0 +1,445 @@
+- generic [ref=f24e1]:
+  - alertdialog "Cookie Consent Prompt" [ref=f24e2]:
+    - generic [ref=f24e4]:
+      - generic [ref=f24e5]:
+        - text: We use essential cookies to make our site work. With your consent, we may also use non-essential cookies to improve user experience, personalize content, and analyze website traffic. For these reasons, we may share your site usage data with our analytics partners. By clicking “Accept,” you agree to our website's cookie use as described in our
+        - button "Cookie Policy" [ref=f24e6] [cursor=pointer]
+        - text: . You can change your cookie settings at any time by clicking “
+        - button "Preferences" [ref=f24e7] [cursor=pointer]
+        - text: .”
+      - generic [ref=f24e8]:
+        - button "Preferences" [ref=f24e9] [cursor=pointer]
+        - button "Accept" [ref=f24e10] [cursor=pointer]
+  - banner [ref=f24e11]:
+    - article [ref=f24e12]:
+      - link "Skip to Main Content" [ref=f24e13] [cursor=pointer]:
+        - /url: "#scroll-to-main-content"
+      - button "Open main menu" [ref=f24e14] [cursor=pointer]
+      - link "Home" [ref=f24e15] [cursor=pointer]:
+        - /url: https://www.iccsafe.org/
+        - figure "International Code Council" [ref=f24e16]:
+          - img "International Code Council Logo" [ref=f24e17]
+          - generic:
+            - heading "International Code Council" [level=1]
+      - list [ref=f24e18]:
+        - listitem [ref=f24e19]:
+          - button "Open Family of Solutions menu" [ref=f24e20] [cursor=pointer]
+        - listitem [ref=f24e21]:
+          - button "Open Search" [ref=f24e22] [cursor=pointer]
+        - listitem [ref=f24e23]:
+          - button "Sign In Sign In" [ref=f24e24] [cursor=pointer]: Sign In   Sign In
+  - separator [ref=f24e25]
+  - main [ref=f24e26]:
+    - article [ref=f24e27]:
+      - generic [ref=f24e28]:
+        - heading "Exam Catalog" [level=1] [ref=f24e37]
+        - navigation [ref=f24e48]:
+          - link "Skip menu" [ref=f24e49] [cursor=pointer]:
+            - /url: "#nav-menu"
+          - list [ref=f24e50]:
+            - listitem [ref=f24e51]:
+              - link "Home" [ref=f24e52] [cursor=pointer]:
+                - /url: https://www.iccsafe.org/professional-development/certifications-and-testing/credentialing/
+            - listitem [ref=f24e53]:
+              - checkbox "Open submenu" [ref=f24e54] [cursor=pointer]
+              - link "Certifications" [ref=f24e55] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=f24e56]:
+              - checkbox "Open submenu" [ref=f24e57] [cursor=pointer]
+              - link "Exam Resources" [ref=f24e58] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=f24e59]:
+              - link "Contractor Trades" [ref=f24e60] [cursor=pointer]:
+                - /url: https://www.iccsafe.org/credentialing/contractor-trades/
+            - listitem [ref=f24e61]:
+              - link "Maintain/Renew" [ref=f24e62] [cursor=pointer]:
+                - /url: https://www.iccsafe.org/credentialing/maintain-renew/
+            - listitem [ref=f24e63]:
+              - checkbox "Open submenu" [ref=f24e64] [cursor=pointer]
+              - link "More Resources" [ref=f24e65] [cursor=pointer]:
+                - /url: "#"
+        - generic [ref=f24e76]:
+          - paragraph [ref=f24e77]:
+            - text: "The International Code Council offers a wide range of examinations. They are grouped by type:"
+            - link "National" [ref=f24e78] [cursor=pointer]:
+              - /url: https://www.iccsafe.org/wp-content/uploads/Current-Certification-Exams-National-Exams.pdf
+            - text: ","
+            - link "State" [ref=f24e79] [cursor=pointer]:
+              - /url: https://www.iccsafe.org/wp-content/uploads/Current-Certification-Exams-State-Exams.pdf
+            - text: ","
+            - link "UST/AST" [ref=f24e80] [cursor=pointer]:
+              - /url: https://www.iccsafe.org/wp-content/uploads/Current-Certification-Exams-UST-AST-Exams.pdf
+            - text: ","
+            - link "International" [ref=f24e81] [cursor=pointer]:
+              - /url: https://www.iccsafe.org/wp-content/uploads/Current-Certification-Exams-International-Exams.pdf
+            - text: ", and"
+            - link "Contractor/Trades" [ref=f24e82] [cursor=pointer]:
+              - /url: https://www.iccsafe.org/wp-content/uploads/Current-Contractor-Exams-National-Exams.pdf
+            - text: .
+          - separator [ref=f24e83]
+          - paragraph [ref=f24e84]:
+            - strong [ref=f24e85]:
+              - emphasis [ref=f24e86]: ICC Credentialing recommends preparing for the exam prior to purchase.
+          - paragraph [ref=f24e87]:
+            - emphasis [ref=f24e88]: To prepare for your exam, review
+            - emphasis [ref=f24e89]: "detailed exam information to include:"
+            - emphasis [ref=f24e90]: approved references,
+            - emphasis [ref=f24e91]: exam content outline, and
+            - emphasis [ref=f24e92]: DC for Exams (if applicable). Exams which offer the DC for Exams feature, will be noted in red text within the Scope section.
+            - emphasis [ref=f24e93]
+          - paragraph [ref=f24e94]:
+            - emphasis [ref=f24e95]:
+              - text: Read more about how to use the Exam Catalog
+              - link "here" [ref=f24e96] [cursor=pointer]:
+                - /url: "#collapse1"
+              - text: .
+          - separator [ref=f24e97]
+          - paragraph [ref=f24e98]:
+            - strong [ref=f24e99]:
+              - emphasis [ref=f24e100]: ICC Members receive discounted pricing on examinations.
+          - paragraph [ref=f24e101]:
+            - emphasis [ref=f24e102]:
+              - text: Not an ICC member yet?
+              - link "Join" [ref=f24e103] [cursor=pointer]:
+                - /url: https://www.iccsafe.org/membership/about-membership/
+            - emphasis [ref=f24e104]: today!
+        - generic [ref=f24e114]:
+          - generic [ref=f24e116]:
+            - heading "Catalog Search" [level=3] [ref=f24e117]
+            - generic [ref=f24e118]:
+              - generic [ref=f24e120]:
+                - generic [ref=f24e121]: "Type :"
+                - combobox "Type :" [ref=f24e122]:
+                  - option "All" [selected]
+                  - option "International"
+                  - option "Contractor/Trades"
+                  - option "National Certification"
+                  - option "State Certification"
+                  - option "UST/AST"
+                  - option "CLA - Assessment"
+              - generic [ref=f24e124]:
+                - generic [ref=f24e125]: "Category/Trade :"
+                - text: 
+                - combobox "Category/Trade :" [ref=f24e126]:
+                  - option "All" [selected]
+                  - option "Boiler/Operating Engineer"
+                  - option "Building"
+                  - option "CALGreen"
+                  - option "Certified Building Official"
+                  - option "Certified Fire Marshal"
+                  - option "Code Enforcement"
+                  - option "Commercial Inspector"
+                  - option "Electrical"
+                  - option "Energy Conservation"
+                  - option "Fire"
+                  - option "General Plans Examiner"
+                  - option "Green Building"
+                  - option "Legacy & State"
+                  - option "Misc/Specialty"
+                  - option "Modular"
+                  - option "NAFED"
+                  - option "National - UST/AST"
+                  - option "PMG"
+                  - option "Residential Inspector"
+                  - option "Roofing"
+                  - option "Special Inspector"
+                  - option "State-specific - UST/AST"
+            - generic [ref=f24e127]:
+              - textbox "Search by Exam title" [active] [ref=f24e130]: Fire Inspector II
+              - generic [ref=f24e132]:
+                - button "Search" [ref=f24e133] [cursor=pointer]
+                - button "Reset" [ref=f24e134] [cursor=pointer]
+          - text: 
+          - generic [ref=f24e275]:
+            - generic [ref=f24e276]:
+              - generic [ref=f24e277]:
+                - heading "You are viewing :" [level=4] [ref=f24e278]
+                - text: All Exams by All Types, All Categories, Fire Inspector II
+              - generic [ref=f24e279]: 
+            - generic [ref=f24e281]:
+              - generic [ref=f24e282]: Total 1 exams found
+              - generic [ref=f24e284]: Check exams to print. Check none to print all.
+            - generic [ref=f24e288]:
+              - generic [ref=f24e289]:
+                - checkbox "Fire Inspector II - 67" [ref=f24e290] [cursor=pointer]
+                - heading "Fire Inspector II - 67 -" [level=4] [ref=f24e291]:
+                  - text: Fire Inspector II - 67
+                  - generic [ref=f24e292] [cursor=pointer]: "-"
+              - generic [ref=f24e295]:
+                - table [ref=f24e297]:
+                  - rowgroup [ref=f24e298]:
+                    - row [ref=f24e299]:
+                      - columnheader "EXAM ID" [ref=f24e300]
+                      - columnheader "CATEGORY" [ref=f24e301]
+                      - columnheader "STATE" [ref=f24e302]
+                      - columnheader "TYPE" [ref=f24e303]
+                      - columnheader "CODE YEAR" [ref=f24e304]
+                      - columnheader [ref=f24e305]:
+                        - generic [ref=f24e306]: 
+                  - rowgroup [ref=f24e307]:
+                    - row [ref=f24e308]:
+                      - cell "67" [ref=f24e309]
+                      - cell "Fire" [ref=f24e310]
+                      - cell "National/All" [ref=f24e311]
+                      - cell "National Certification" [ref=f24e312]
+                      - cell "2021" [ref=f24e313]:
+                        - combobox "Code Year" [ref=f24e314]:
+                          - option "2021" [selected]
+                          - option "2024"
+                      - cell [ref=f24e315]
+                - generic [ref=f24e316]:
+                  - list [ref=f24e317]:
+                    - listitem [ref=f24e318]:
+                      - link "INFO" [ref=f24e319] [cursor=pointer]:
+                        - /url: "#examinfo150686"
+                    - listitem [ref=f24e320]:
+                      - link "OUTLINE" [ref=f24e321] [cursor=pointer]:
+                        - /url: "#examoutline150686"
+                  - generic [ref=f24e322]:
+                    - tabpanel [ref=f24e323]:
+                      - generic [ref=f24e324]:
+                        - generic [ref=f24e325]:
+                          - heading "SCOPE" [level=4] [ref=f24e326]
+                          - paragraph [ref=f24e327]: "Prerequisite Certification: Fire Inspector I"
+                          - paragraph [ref=f24e328]: A Fire Inspector II is responsible for conducting assigned inspections for compliance with Codes and Standards adopted by their jurisdiction. The Fire Inspector II shall be able to evaluate compliance with means of egress and fire protection requirements for occupancies being inspected and identify any deficiencies. The Fire Inspector II shall be able to identify types of construction and occupancy classifications of buildings.
+                          - paragraph [ref=f24e329]: The Fire Inspector II shall be able to identify complex life safety and fire issues including, but not limited to, interior finish, occupancy type, height and area limitations, construction type, and general fire safety. The Fire Inspector II shall be able to witness acceptance testing of fire protections systems to determine compliance with approved plans and adopted Codes and Standards. The Fire Inspector II shall be able to evaluate Emergency Planning and Preparedness Procedures for inspected properties to determine compliance with adopted Codes and Standards.
+                          - paragraph [ref=f24e330]:
+                            - strong [ref=f24e331]:
+                              - text: Available via
+                              - link "PRONTO" [ref=f24e332] [cursor=pointer]:
+                                - /url: https://www.iccsafe.org/credentialing/pronto/
+                              - text: In-person or Online Remote Proctoring
+                          - paragraph [ref=f24e333]:
+                            - strong [ref=f24e334]:
+                              - text: One or more digital reference listed below is available for this examination. Access to the digital content will be provided at no additional cost. To view a video on how to access DC for Exams during your administration, please click
+                              - link "here." [ref=f24e336] [cursor=pointer]:
+                                - /url: https://youtu.be/TMpD5MCQe40?list=PL9kEmc8-zghoImeWRdYcmaRmsU60cqXfm
+                          - separator [ref=f24e337]
+                          - heading "REFERENCES" [level=4] [ref=f24e338]
+                          - paragraph
+                          - table [ref=f24e340]:
+                            - rowgroup [ref=f24e341]:
+                              - row [ref=f24e342]:
+                                - cell [ref=f24e343]:
+                                  - heading "Digital References" [level=5] [ref=f24e344]
+                              - row [ref=f24e345]:
+                                - cell [ref=f24e346]:
+                                  - link "Link opens page in a new tab" [ref=f24e347] [cursor=pointer]:
+                                    - /url: https://shop.iccsafe.org/2021-international-building-coder.html
+                                    - generic [ref=f24e348]: 
+                                - cell "2021 International Building Code® (Digital Codes Premium)" [ref=f24e349]
+                                - cell "$116.00" [ref=f24e350]
+                              - row [ref=f24e351]:
+                                - cell [ref=f24e352]:
+                                  - link "Link opens page in a new tab" [ref=f24e353] [cursor=pointer]:
+                                    - /url: https://shop.iccsafe.org/2021-international-fire-coder.html
+                                    - generic [ref=f24e354]: 
+                                - cell "2021 International Fire Code® (Digital Codes Premium)" [ref=f24e355]
+                                - cell "$94.30" [ref=f24e356]
+                              - row [ref=f24e357]:
+                                - cell [ref=f24e358]:
+                                  - heading "Print References" [level=5] [ref=f24e359]
+                              - row [ref=f24e360]:
+                                - cell [ref=f24e361]:
+                                  - link "Link opens page in a new tab" [ref=f24e362] [cursor=pointer]:
+                                    - /url: https://shop.iccsafe.org/2021-international-building-coder.html
+                                    - generic [ref=f24e363]: 
+                                - cell "2021 International Building Code® (Soft Cover)" [ref=f24e364]
+                                - cell "$209.00" [ref=f24e365]
+                              - row [ref=f24e366]:
+                                - cell [ref=f24e367]:
+                                  - link "Link opens page in a new tab" [ref=f24e368] [cursor=pointer]:
+                                    - /url: https://shop.iccsafe.org/2021-international-fire-coder.html
+                                    - generic [ref=f24e369]: 
+                                - cell "2021 International Fire Code® (Soft Cover)" [ref=f24e370]
+                                - cell "$169.00" [ref=f24e371]
+                              - row [ref=f24e372]:
+                                - cell [ref=f24e373]:
+                                  - heading "External References" [level=5] [ref=f24e374]
+                              - row [ref=f24e375]:
+                                - cell [ref=f24e376]
+                                - cell "Fire Inspection and Code Enforcement IFSTA 9th edition" [ref=f24e377]
+                                - cell [ref=f24e378]
+                          - separator [ref=f24e379]
+                          - heading "COMMENT" [level=4] [ref=f24e380]
+                          - paragraph [ref=f24e381]: You may bring copyrighted, bound books to the test administration, including those specifically listed as approved references. However, training materials such as presentations, study guides, or practice questions are not permitted. All exam questions are based solely on the approved reference list, and only those references may be used as the basis for appealing exam questions.
+                        - generic [ref=f24e383]:
+                          - table [ref=f24e384]:
+                            - rowgroup [ref=f24e385]:
+                              - row [ref=f24e386]:
+                                - cell "QUESTIONS" [ref=f24e387]
+                                - cell [ref=f24e388]
+                                - cell "50" [ref=f24e389]
+                              - row [ref=f24e390]:
+                                - cell "TIME LIMIT" [ref=f24e391]
+                                - cell [ref=f24e392]
+                                - cell "2 Hours" [ref=f24e393]
+                              - row [ref=f24e394]:
+                                - cell "OPEN BOOK?" [ref=f24e395]
+                                - cell [ref=f24e396]
+                                - cell "Open" [ref=f24e397]
+                          - table [ref=f24e398]:
+                            - rowgroup [ref=f24e399]:
+                              - row [ref=f24e400]:
+                                - cell [ref=f24e401]
+                              - row [ref=f24e402]:
+                                - cell [ref=f24e403]
+                              - row [ref=f24e404]:
+                                - cell [ref=f24e405]
+                              - row [ref=f24e406]:
+                                - cell [ref=f24e407]
+                              - row [ref=f24e408]:
+                                - cell [ref=f24e409]
+                              - row [ref=f24e410]:
+                                - cell "AVAILABLE METHODS" [ref=f24e411]:
+                                  - generic [ref=f24e412]: 
+                                  - text: AVAILABLE METHODS
+                              - row [ref=f24e413]:
+                                - cell [ref=f24e414]:
+                                  - paragraph [ref=f24e415]: PRONTO
+                              - row [ref=f24e416]:
+                                - cell [ref=f24e417]
+                              - row [ref=f24e418]:
+                                - cell "$320.00" [ref=f24e419]
+                              - row [ref=f24e420]:
+                                - cell [ref=f24e421]:
+                                  - link "Link opens registration in a new tab" [ref=f24e422] [cursor=pointer]:
+                                    - /url: "https://shop.iccsafe.org/fire-inspector-ii.html\n"
+                                    - text: Register
+                    - text: 
+        - generic [ref=f24e138]:
+          - generic [ref=f24e143]:
+            - generic [ref=f24e147]:
+              - heading "Start Your Journey" [level=2] [ref=f24e148]
+              - paragraph [ref=f24e149]: Learn everything you need to know about before, during and after the exam.
+            - link "Learn More" [ref=f24e153] [cursor=pointer]:
+              - /url: https://www.iccsafe.org/credentialing/exam-overview
+          - generic [ref=f24e159]:
+            - generic [ref=f24e163]:
+              - heading "Admin Rules and Policies" [level=2] [ref=f24e164]
+              - paragraph [ref=f24e165]: Be sure to review all rules and policies before exam day.
+            - link "Learn More" [ref=f24e169] [cursor=pointer]:
+              - /url: https://www.iccsafe.org/credentialing/admin-rules/
+        - generic [ref=f24e178]:
+          - heading "Questions? Contact Us" [level=3] [ref=f24e179]
+          - paragraph [ref=f24e180]:
+            - text: "ICC Credentialing Email:"
+            - link "customersuccess@iccsafe.org" [ref=f24e181] [cursor=pointer]:
+              - /url: mailto:customersuccess@iccsafe.org
+            - text: "Phone: 1-888-ICC-SAFE (422-7233) ext. 0"
+          - generic [ref=f24e182]:
+            - paragraph [ref=f24e183]:
+              - strong [ref=f24e184]: Certification Policies
+            - paragraph [ref=f24e185]:
+              - emphasis [ref=f24e186]: ICC understands the importance of impartiality in carrying out our certification activities, managing conflict of interest, and ensuring the objectivity of our certification activities.
+            - paragraph [ref=f24e187]:
+              - emphasis [ref=f24e188]:
+                - text: "To learn more about our certification and education policies, please read the following:"
+                - link "Council Policy 45" [ref=f24e189] [cursor=pointer]:
+                  - /url: https://www.iccsafe.org/wp-content/uploads/CP45-14.pdf
+                - text: ","
+                - link "CC Rules of Procedure" [ref=f24e190] [cursor=pointer]:
+                  - /url: https://www.iccsafe.org/wp-content/uploads/CC-Rules-of-Procedure.pdf
+                - text: ","
+                - link "Records Release" [ref=f24e191] [cursor=pointer]:
+                  - /url: https://www.iccsafe.org/wp-content/uploads/RecordsPolicy.pdf
+                - text: ", and"
+                - link "ICC Credentialing Compliance Principles" [ref=f24e192] [cursor=pointer]:
+                  - /url: https://www.iccsafe.org/wp-content/uploads/ICC-Credentialing-Compliance-Principles.Jan2025.pdf
+                - text: .
+  - contentinfo [ref=f24e193]:
+    - generic [ref=f24e194]:
+      - figure "International Code Council" [ref=f24e195]:
+        - img "International Code Council" [ref=f24e196]
+      - article [ref=f24e197]:
+        - heading "Subscribe to the Building Safety Journal" [level=2] [ref=f24e198]
+        - link "Subscribe" [ref=f24e199] [cursor=pointer]:
+          - /url: /about/periodicals-and-newsroom/subscribe/
+      - article [ref=f24e200]:
+        - heading "Connect with Us" [level=2] [ref=f24e201]
+        - list [ref=f24e202]:
+          - listitem [ref=f24e203]:
+            - link "LinkedIn" [ref=f24e204] [cursor=pointer]:
+              - /url: //www.linkedin.com/company/31134
+          - listitem [ref=f24e205]:
+            - link "Facebook" [ref=f24e206] [cursor=pointer]:
+              - /url: //www.facebook.com/pages/International-Code-Council/122907857740822?ref=ts
+          - listitem [ref=f24e207]:
+            - link "X" [ref=f24e208] [cursor=pointer]:
+              - /url: //twitter.com/IntlCodeCouncil
+          - listitem [ref=f24e209]:
+            - link "YouTube" [ref=f24e210] [cursor=pointer]:
+              - /url: //www.youtube.com/user/ICCMEDIA
+          - listitem [ref=f24e211]:
+            - link "Instagram" [ref=f24e212] [cursor=pointer]:
+              - /url: https://www.instagram.com/intlcodecouncil/
+    - generic [ref=f24e213]:
+      - heading "oneICC" [level=2] [ref=f24e214]
+      - list [ref=f24e215]:
+        - listitem [ref=f24e216]:
+          - link "Link opens iccsafe.org in a new tab" [ref=f24e217] [cursor=pointer]:
+            - /url: https://iccsafe.org/
+            - figure [ref=f24e218]:
+              - img "International Code Council" [ref=f24e219]
+        - listitem [ref=f24e220]:
+          - link "Link opens //icc-es.org/ in a new tab" [ref=f24e221] [cursor=pointer]:
+            - /url: //icc-es.org/
+            - figure [ref=f24e222]:
+              - img "ICC Evaluation Service" [ref=f24e223]
+        - listitem [ref=f24e224]:
+          - link "Link opens //www.iasonline.org/ in a new tab" [ref=f24e225] [cursor=pointer]:
+            - /url: //www.iasonline.org/
+            - figure [ref=f24e226]:
+              - img "International Accreditation Service" [ref=f24e227]
+        - listitem [ref=f24e228]:
+          - link "Link opens //www.generalcode.com/ in a new tab" [ref=f24e229] [cursor=pointer]:
+            - /url: //www.generalcode.com/
+            - figure [ref=f24e230]:
+              - img "General Code" [ref=f24e231]
+        - listitem [ref=f24e232]:
+          - link "Link opens //skghoshassociates.com/ in a new tab" [ref=f24e233] [cursor=pointer]:
+            - /url: //skghoshassociates.com/
+            - figure [ref=f24e234]:
+              - img "S. K. Gosh Associates" [ref=f24e235]
+        - listitem [ref=f24e236]:
+          - link "Link opens //www.icc-nta.org/ in a new tab" [ref=f24e237] [cursor=pointer]:
+            - /url: //www.icc-nta.org/
+            - figure [ref=f24e238]:
+              - img "ICC NTA" [ref=f24e239]
+        - listitem [ref=f24e240]:
+          - link "Link opens https://www.resilientalliance.org/ in a new tab" [ref=f24e241] [cursor=pointer]:
+            - /url: https://www.resilientalliance.org/
+            - figure [ref=f24e242]:
+              - img "Alliance for National & Community Resilience" [ref=f24e243]
+        - listitem [ref=f24e244]:
+          - link "Link opens https://icc-cds.com in a new tab" [ref=f24e245] [cursor=pointer]:
+            - /url: https://icc-cds.com
+            - figure [ref=f24e246]:
+              - img "ICC Community Development" [ref=f24e247]
+        - listitem [ref=f24e248]:
+          - link "Link opens //www.amlegal.com/ in a new tab" [ref=f24e249] [cursor=pointer]:
+            - /url: //www.amlegal.com/
+            - figure [ref=f24e250]:
+              - img "American Legal Publishing" [ref=f24e251]
+      - navigation [ref=f24e252]:
+        - list [ref=f24e254]:
+          - listitem [ref=f24e255]:
+            - link "Privacy Policy" [ref=f24e256] [cursor=pointer]:
+              - /url: /about/icc-online-privacy-policy/
+          - listitem [ref=f24e257]:
+            - link "Terms of Use" [ref=f24e258] [cursor=pointer]:
+              - /url: /about/terms-of-use/
+          - listitem [ref=f24e259]:
+            - link "Contact Us" [ref=f24e260] [cursor=pointer]:
+              - /url: /about/contact-icc/
+          - listitem [ref=f24e261]:
+            - link "Accessibility Policy" [ref=f24e262] [cursor=pointer]:
+              - /url: /content/accessibility/
+  - generic:
+    - generic:
+      - generic:
+        - button [ref=f24e263] [cursor=pointer]:
+          - generic [ref=f24e264]:
+            - text: Need Help!
+            - img "👋" [ref=f24e265]
+        - button "Open chat widget" [ref=f24e266] [cursor=pointer]

@@ -329,7 +329,7 @@ D. A spray-finishing operation continuing to run without its required exhaust ve
 
 ### Answer key
 
-**Q1: B** — 0107 Plan Review — deficiency identification before approval; 2024 IFC/IBC Ch. 1 submittal-documents provisions (Sec. 107).
+**Q1: B** — 0107 Plan Review — deficiency identification before approval; 2024 IFC/IBC Ch. 1 construction-documents provisions (IFC Sec. 106; IBC Sec. 107).
 **Q2: C** — 0303 Inspection for Occupancy Group — undocumented shift from storage to assembly use; 2024 IFC existing-building/change-of-use provisions.
 **Q3: C** — 0301 Occupancy Classification — educational use; 2024 IBC classification chapter.
 **Q4: A** — 0302 Number of Occupants — CALCULATION: 3,300 sq ft ÷ 15 = 220.00 → 220 occupants; 2024 IBC occupant-load provisions.

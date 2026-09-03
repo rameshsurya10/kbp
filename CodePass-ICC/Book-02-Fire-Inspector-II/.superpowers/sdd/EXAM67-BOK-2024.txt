@@ -1,0 +1,298 @@
+================================================================================
+ICC EXAM 67 — FIRE INSPECTOR II — BODY OF KNOWLEDGE (2024 EDITION TARGET)
+CodePass Book 2 — canonical reference. Every later manuscript task maps its
+domain weights, sub-topics, and reference editions to THIS file.
+================================================================================
+
+STATUS: Facts below were confirmed against ICC's official Exam Content Outline
+PDF and the live ICC Exam Catalog (rendered with Playwright, code-year toggled
+to 2024) on 2026-08-25 — treated as AUTHORITATIVE for this build. Do not
+re-fetch unless adding source URLs; if re-fetching, update the "Retrieved"
+line and re-run the Gate 0 check at the bottom before drafting begins.
+
+Retrieved: 2026-08-25
+Sources:
+  - Exam 67 content outline PDF: https://www.iccsafe.org/wp-content/uploads/67_content.pdf
+  - ICC Exam Catalog (live, JS-rendered — permitted-reference list is NOT
+    present in a plain fetch of the catalog page or the ICC Store product
+    page; it only renders after JS executes and, for the References table,
+    after the "Code Year" selector on the exam's card is set to 2024):
+    https://www.iccsafe.org/certification-exam-catalog/
+    (Catalog Search -> "Fire Inspector II" -> card "Fire Inspector II - 67" ->
+    Code Year dropdown set to 2024 -> INFO tab -> REFERENCES section)
+  - ICC Store product page (confirms Duration/# of Questions only, has NO
+    reference list — its "Details" tab just links back to the Exam Catalog):
+    https://shop.iccsafe.org/fire-inspector-ii.html
+
+--------------------------------------------------------------------------------
+1. EXAM IDENTITY
+--------------------------------------------------------------------------------
+- Certification:      ICC Fire Inspector II
+- Exam ID:             67
+- Prerequisite:        Fire Inspector I certification (stated on the Exam
+                       Catalog SCOPE tab — a fact about eligibility, not a
+                       code-content claim).
+- Question count:      50 multiple-choice questions
+- Time limit:          2 hours
+- Book policy:         OPEN BOOK
+- Scheduling:          Available via PRONTO (in-person or online remote
+                       proctoring) per the Exam Catalog card.
+- Price (2026-08-25):  $320.00 (member pricing lower — not a book fact, do
+                       not print in the manuscript; recorded here only for
+                       context).
+- Passing score:       [VERIFY] — ICC does not cleanly publish a passing
+                       score for Exam 67. NEVER assert a number in the book.
+                       Direct candidates to "confirm the current passing
+                       score on iccsafe.org" instead.
+
+--------------------------------------------------------------------------------
+2. TARGET EDITION + PERMITTED REFERENCES (Gate 0 BLOCKER — RESOLVED)
+--------------------------------------------------------------------------------
+Target edition: 2024.
+
+RESOLUTION METHOD: A plain HTTP fetch of the ICC Store product page
+(shop.iccsafe.org/fire-inspector-ii.html) returns 200 OK but its "Details" tab
+contains no reference list — only a link back to the Exam Catalog ("Access
+detailed examination information located in the Exam Catalog"). The actual
+approved-reference table lives on the ICC Exam Catalog page
+(iccsafe.org/certification-exam-catalog/) and is rendered by JavaScript only
+after (a) searching "Fire Inspector II" and (b) setting that result card's
+"Code Year" dropdown to 2024 — the table defaults to showing the 2021 edition
+references on page load. Confirmed by rendering the page live with Playwright
+(mcp__plugin_playwright_playwright__browser_navigate /
+browser_select_option / browser_snapshot) on 2026-08-25 and reading the
+resulting REFERENCES table directly.
+
+PERMITTED REFERENCES — Exam 67, 2024 code year (verbatim from the ICC Exam
+Catalog REFERENCES table, confirmed 2026-08-25):
+  Digital References:
+    - 2024 International Fire Code (r) (Digital Codes Premium Subscription)
+    - 2024 International Building Code (r) (Digital Codes Premium Subscription)
+  Print References:
+    - 2024 International Building Code (r) (Soft Cover)
+    - 2024 International Fire Code (r) (Soft Cover)
+  External References:
+    - Fire Inspection and Code Enforcement, IFSTA, 9TH EDITION
+
+*** IFSTA EDITION — CORRECTED 2026-08-25 BY CONTROLLER VERIFICATION. ***
+Exam 67's external reference is IFSTA "Fire Inspection and Code Enforcement",
+9TH edition. Every reference to the IFSTA text in this book's manuscript,
+front matter, marketing copy, and KDP listing MUST say "9th edition".
+
+NOTE — an earlier draft of this file claimed Exam 66 uses the 8TH edition and
+that Exam 67 therefore differs from Book 1. THAT CLAIM WAS WRONG. Exam 66 also
+lists the 9TH edition. Verified against ICC's exam-catalog data endpoint
+(POST /wp-admin/admin-ajax.php, action=exam_search, name="Fire Inspector"),
+reading the raw records: two records with exn_que=60 (Exam 66) and two with
+exn_que=50 (Exam 67) — two per exam because both the 2021 and 2024 code years
+are listed — and ALL FOUR name the 9th edition. The string "8th edition"
+appears nowhere in the payload.
+
+CONSEQUENCE: published Book 1 asserts "8th edition" in 7 places and is
+factually wrong; it is being corrected under Task 18. Book 2 must say 9th
+everywhere and must NOT repeat the "differs from Book 1" framing — the two
+exams share the same reference set (2024 IFC + 2024 IBC + IFSTA 9th ed.).
+
+The Exam Catalog also confirms this COMMENT (applies verbatim to what
+candidates may bring to the test): "You may bring copyrighted, bound books to
+the test administration, including those specifically listed as approved
+references. However, training materials such as presentations, study guides,
+or practice questions are not permitted. All exam questions are based solely
+on the approved reference list, and only those references may be used as the
+basis for appealing exam questions." -- i.e., CodePass Book 2 itself is NOT a
+permitted reference to bring into the exam room; it is a study/navigation
+trainer only. State this plainly in the book's front matter / "Exam Decoded"
+chapter so no candidate is misled into thinking the book itself is an
+approved in-room reference.
+
+NOTE — do not confuse with the 2021-edition exam: the 2021 edition of Exam 67
+uses the 2021 IFC + 2021 IBC (same IFSTA 9th-edition external reference,
+confirmed identical in both the 2021 and 2024 catalog views). The 2021
+configuration is NOT our target and must never be cited as current in this
+book.
+
+I-Code publication cycle: 2021 -> 2024 -> 2027. No 2026 edition exists.
+Targeting the 2024 cycle gives roughly 2-3 years of shelf life before the
+2027 cycle supersedes it.
+
+RE-VERIFICATION NOTE FOR GATE 0 RE-RUNS: the Exam Catalog's References table
+is JS-rendered and code-year-dependent. Any future re-check MUST (1) load
+https://www.iccsafe.org/certification-exam-catalog/ in a real browser, (2)
+search "Fire Inspector II", (3) explicitly set the Code Year dropdown on the
+"Fire Inspector II - 67" card to 2024 before reading the table — reading it
+at the default (2021) selection will silently produce the wrong edition.
+
+--------------------------------------------------------------------------------
+3. DOMAIN WEIGHTS + SUB-TOPICS (VERBATIM STRUCTURE, from 67_content.pdf)
+--------------------------------------------------------------------------------
+Map every practice item (teaching section, drill MCQ, sim question,
+flashcard) to exactly one of these domain/sub-topic codes. Do not invent
+sub-topics outside this list and do not drop any. Numbering gaps below
+(e.g., 0106/0107 missing, 0206/0208/0210 missing) are exactly as published by
+ICC in the outline PDF — not a transcription error, do not renumber or fill
+the gaps.
+
+01  GENERAL INSPECTION ADMINISTRATION .................................. 20%
+    0101  Communication ............................................... 2%
+    0102  Response to Inquiries ....................................... 2%
+    0103  Inspection Reports ........................................... 2%
+    0104  Research ...................................................... 2%
+    0105  Permitting ..................................................... 2%
+    0108  Recordkeeping ................................................. 2%
+    0109  Complaints ..................................................... 2%
+    0110  Appeals Correspondence ....................................... 2%
+    0111  Legal Proceedings .............................................. 2%
+    0112  Scheduling ...................................................... 2%
+    (sub-topic sum: 2x10 = 20% -- matches domain weight exactly)
+
+02  GENERAL PROVISIONS FOR FIRE SAFETY .................................. 36%
+    0201  Means of Egress ............................................... 6%
+    0202  Types of Construction .......................................... 2%
+    0203  Equipment and System Readiness ................................ 6%
+    0204  Emergency Access ............................................... 2%
+    0205  Flow Test ...................................................... 4%
+    0207  Emergency Planning ............................................. 4%
+    0209  Inspection for Construction Type ............................... 2%
+    0211  Fire Protection ................................................ 4%
+    0212  Exposures ....................................................... 2%
+    0213  Installation .................................................... 4%
+    (sub-topic sum: 6+2+6+2+4+4+2+4+2+4 = 36% -- matches domain weight exactly)
+
+03  OCCUPANCIES .......................................................... 22%
+    0301  Occupancy Classification ....................................... 4%
+    0302  Number of Occupants ............................................ 8%
+    0303  Inspection ..................................................... 10%
+    (sub-topic sum: 4+8+10 = 22% -- matches domain weight exactly)
+
+04  REGULATED MATERIALS AND PROCESSES ................................... 22%
+    0401  Industrial/Commercial ........................................... 8%
+    0402  Storage and Handling ............................................ 10%
+    0403  Interior Finishes ............................................... 4%
+    (sub-topic sum: 8+10+4 = 22% -- matches domain weight exactly)
+
+DOMAIN WEIGHT TOTAL: 20 + 36 + 22 + 22 = 100%.
+Unlike Exam 66 (which sums to 99% due to per-sub-topic rounding), Exam 67's
+published weights sum to a clean 100% -- no rounding artifact to carry
+forward or explain in the manuscript.
+
+Total sub-topic count: 10 (Domain 01) + 10 (Domain 02) + 3 (Domain 03) +
+3 (Domain 04) = 26 sub-topics.
+
+Job-task verbs given by ICC for each sub-topic (from 67_content.pdf; these
+are FACTS about what each sub-topic covers -- use to guide original-words
+teaching content, never quote verbatim):
+  0101 Communicate fire protection and prevention practices.
+  0102 Respond to inquiries regarding fire and life safety practices.
+  0103 Prepare inspection reports based on observations conducted in the field.
+  0104 Conduct research to identify applicable codes or standards given a
+       fire and/or life safety issue.
+  0105 Identify instances where permits are required and issue permits.
+  0108 Maintain records concerning inspections, complaints, and
+       investigative information.
+  0109 Conduct inspections related to the investigation of complaints.
+  0110 Provide written correspondence related to the appeals and enforcement
+       process.
+  0111 Provide testimony at legal proceedings.
+  0112 Schedule inspection assignments.
+  0201 Evaluate means of egress elements of a structure.
+  0202 Identify types of construction.
+  0203 Determine the operational readiness of existing fire protection
+       equipment and systems (e.g., fire alarm systems).
+  0204 Verify adequate emergency access for a site.
+  0205 Evaluate fire flow test and data.
+  0207 Evaluate emergency planning and preparedness procedures.
+  0209 Perform fire safety inspections for various construction types.
+  0211 Perform fire safety inspections for fire protection.
+  0212 Perform fire safety inspections for exposures.
+  0213 Compare an approved plan to an installed fire protection system.
+  0301 Identify the occupancy classification based on description and use
+       of building.
+  0302 Calculate the allowable number of occupants in a building or area.
+  0303 Perform fire safety inspections for various occupancy types.
+  0401 Verify code compliance of industrial/commercial processes and
+       operations.
+  0402 Verify code compliance for storage, handling, and use of regulated
+       materials.
+  0403 Evaluate the interior finish, furnishings, and decorative materials
+       for code compliance.
+
+--------------------------------------------------------------------------------
+4. TARGET ITEM ALLOCATION (450 MCQ + 60 flashcards = 510 items, per brief)
+--------------------------------------------------------------------------------
+Total target: 450 MCQ (350 domain practice + 2x50-question simulated exams)
++ 60 rapid-fire flashcards = 510 items overall.
+
+Domain practice MCQ (350 total, mapped to domain weight):
+  Domain 01 (20%):  70 MCQ   (350 x 0.20 = 70, exact)
+  Domain 02 (36%):  126 MCQ  (350 x 0.36 = 126, exact)
+  Domain 03 (22%):  77 MCQ   (350 x 0.22 = 77, exact)
+  Domain 04 (22%):  77 MCQ   (350 x 0.22 = 77, exact)
+  Sum: 70 + 126 + 77 + 77 = 350 MCQ. EXACT -- no rounding gap, unlike Book 1.
+
+Each 50-question simulated exam mirrors the same domain weighting exactly:
+  Domain 01 (20%):  10 questions
+  Domain 02 (36%):  18 questions
+  Domain 03 (22%):  11 questions
+  Domain 04 (22%):  11 questions
+  Sum: 10 + 18 + 11 + 11 = 50. EXACT, per sim. Two sims = 100 MCQ.
+
+Domain practice (350) + sims (100) = 450 MCQ total. + 60 flashcards = 510
+items overall. Every number above is an exact integer split of the published
+weights -- later drafting tasks should hit these domain/sim counts exactly;
+there is no rounding residual to distribute (contrast with Book 1's Exam 66,
+where an 8-question residual had to be distributed manually).
+
+--------------------------------------------------------------------------------
+5. COPYRIGHT POSTURE (binding on every chapter that cites this file)
+--------------------------------------------------------------------------------
+- NO text, table, or figure from the 2024 IFC, 2024 IBC, or IFSTA "Fire
+  Inspection and Code Enforcement" 9th edition is ever reproduced in this
+  book -- not a sentence, not a close paraphrase, not a table row.
+- The Exam 67 content outline itself (67_content.pdf) is ICC's copyrighted
+  text. Its domain names, sub-topic names, and percentages are FACTS and are
+  safe to state directly (as done in Section 3 above). Its longer descriptive
+  sentences (the job-task verb lines quoted in Section 3) are ICC's original
+  prose -- they may be read for understanding and used to identify WHAT to
+  teach, but must never be copied verbatim or near-verbatim into the
+  manuscript. Paraphrase every teaching explanation in fully original words.
+- Teach by SECTION/CHAPTER LOCATION + TOPIC + ORIGINAL explanation only.
+- Permitted "facts": bare section/chapter numbers, and the official titles of
+  the three reference documents (e.g., "2024 IFC Chapter 10," "IFSTA Fire
+  Inspection and Code Enforcement, 9th ed."). These are locations, not
+  content, and are safe to state directly.
+- Full rule set and enforcement mechanics live in CONVENTIONS.md (same
+  folder) -- this file is the fact reference, CONVENTIONS.md is the
+  drafting-rules reference. Both are read together.
+- DUPLICATE-CONTENT constraint (equally account-ending, per the brief):
+  Exam 67 shares 22 of its 26 sub-topics with Exam 66 (Fire Inspector I).
+  Every practice item in THIS book MUST be a judgment call on an invented
+  scenario containing a defect -- no item may be answerable by lookup alone.
+  If the 450-MCQ target and the scenario rule ever conflict, CUT ITEMS rather
+  than relax the rule.
+
+--------------------------------------------------------------------------------
+6. GATE 0 -- BEFORE BUILD (re-run before drafting starts, and again before
+   the final QA sweep)
+--------------------------------------------------------------------------------
+Re-confirm, at build time, that:
+  [ ] The Exam 67 content outline (domain list, sub-topics, weights) has not
+      been revised since 2026-08-25 (compare against
+      https://www.iccsafe.org/wp-content/uploads/67_content.pdf).
+  [ ] The 2024 IFC and 2024 IBC are still the current target editions on the
+      Exam Catalog's References table WHEN THE CODE YEAR DROPDOWN IS SET TO
+      2024 (i.e., the 2027 I-Code cycle has not yet superseded them).
+  [ ] IFSTA "Fire Inspection and Code Enforcement" is still on its 9TH
+      edition as Exam 67's external reference (no newer edition has
+      shipped) -- re-check specifically against the catalog endpoint above.
+  [ ] The passing-score field is still unpublished by ICC (if ICC publishes
+      one, update Section 1 with a proper [VERIFY]-tagged citation before
+      asserting it in the manuscript).
+
+Sources to check: https://www.iccsafe.org/certification-exam-catalog/
+(search "Fire Inspector II", set Code Year to 2024, read the REFERENCES
+table under the INFO tab -- this table is JS-rendered and will NOT appear in
+a plain HTTP fetch; render it with a real browser, e.g. Playwright), and the
+Exam 67 content outline PDF. Record the re-confirmation date and any changed
+facts at the top of this file (update the "Retrieved" line) before any
+chapter drafting begins under a stale Gate 0.
+================================================================================

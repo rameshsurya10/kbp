@@ -1,0 +1,178 @@
+- generic [ref=f9e3]:
+  - generic [ref=f9e4]:
+    - generic: 󰙴 󰅖
+    - generic:
+      - generic: 󰙴 󰅖
+      - banner [ref=f9e5]:
+        - generic [ref=f9e6]:
+          - button [ref=f9e8] [cursor=pointer]:
+            - generic [ref=f9e9]: menu
+          - link "Link opens home page" [ref=f9e12] [cursor=pointer]:
+            - /url: /
+            - img "ICC Digital Codes Home" [ref=f9e14]
+          - generic [ref=f9e15]:
+            - button "ICC Solutions" [ref=f9e16] [cursor=pointer]:
+              - generic [ref=f9e17]: 󰀻
+            - button "Help icon button opens help and feedback options" [ref=f9e19] [cursor=pointer]:
+              - generic [ref=f9e20]: 󰘥
+            - button "Sign in" [ref=f9e22] [cursor=pointer]:
+              - generic [ref=f9e24]:
+                - generic [ref=f9e25]: 󰀄
+                - paragraph [ref=f9e31]: Sign In
+        - generic [ref=f9e35]:
+          - generic [ref=f9e39]:
+            - group
+            - generic [ref=f9e40]:
+              - generic: Search Digital Codes
+              - textbox "Search Digital Codes" [ref=f9e41]
+            - button "Search Digital Codes" [ref=f9e45] [cursor=pointer]:
+              - generic [ref=f9e46]: 󰍉
+          - text: 󱘇 󰧭 󰧭 󰧭 󰧭 󰧭 󰪸 󱩾 󰥶
+    - main [ref=f9e48]:
+      - generic [ref=f9e50]:
+        - generic [ref=f9e52]:
+          - navigation [ref=f9e53]:
+            - generic [ref=f9e54]:
+              - generic [ref=f9e55]:
+                - generic [ref=f9e56]:
+                  - generic [ref=f9e57]:
+                    - heading "2024 International Building Code (IBC)" [level=4] [ref=f9e59]
+                    - button "Add to Favorite" [ref=f9e65] [cursor=pointer]: favorite_border
+                  - button [ref=f9e70] [cursor=pointer]:
+                    - generic [ref=f9e71]:
+                      - generic:
+                        - textbox "Versions"
+                      - generic [ref=f9e72]: 󰍝
+                - separator [ref=f9e75]
+                - navigation "section navigation" [ref=f9e76]:
+                  - tablist [ref=f9e78]:
+                    - generic [ref=f9e80]:
+                      - tab "Contents" [selected] [ref=f9e83] [cursor=pointer]
+                      - tab "Notes" [ref=f9e84] [cursor=pointer]:
+                        - generic [ref=f9e85]: 󰍁
+                        - text: Notes
+                      - tab "Insights" [ref=f9e86] [cursor=pointer]:
+                        - generic [ref=f9e87]: 󰍁
+                        - text: Insights
+              - separator [ref=f9e88]
+              - progressbar [ref=f9e92]
+          - generic [ref=f9e96]:
+            - generic [ref=f9e98]:
+              - button "Click to close side menu" [expanded] [ref=f9e101] [cursor=pointer]:
+                - generic [ref=f9e102]: 󰮫
+              - generic [ref=f9e104]:
+                - button "2024 International Building Code (IBC)" [ref=f9e107] [cursor=pointer]:
+                  - text: 2024 International Building Code (IBC)
+                  - generic [ref=f9e108]: 󰅀
+                - heading "Overview" [level=1] [ref=f9e109]
+              - generic [ref=f9e111]:
+                - button "Full-width" [ref=f9e112] [cursor=pointer]:
+                  - generic [ref=f9e113]: 󰊓
+                - button "Code legend" [ref=f9e115] [cursor=pointer]:
+                  - generic [ref=f9e116]: 󰋽
+                - button "Status of this title" [ref=f9e118] [cursor=pointer]:
+                  - generic [ref=f9e119]: 󰍁
+            - alert [ref=f9e121]:
+              - generic [ref=f9e122]:
+                - generic [ref=f9e124]:
+                  - generic [ref=f9e125]:
+                    - generic [ref=f9e126]: 󰋽
+                    - text: You are viewing a Historical version of this title. Do you want to view the most recent version?
+                  - generic [ref=f9e127]:
+                    - button "Yes" [ref=f9e128] [cursor=pointer]
+                    - button "No, Dismiss" [ref=f9e130] [cursor=pointer]
+                - button "Alert Close Icon Button" [ref=f9e133] [cursor=pointer]:
+                  - generic [ref=f9e134]: 󰅖
+          - generic [ref=f9e141]:
+            - img "International Building Code (IBC)" [ref=f9e144]
+            - heading "2024 International Building Code (IBC)" [level=2] [ref=f9e148]
+            - text: 󱘇
+        - generic [ref=f9e150]:
+          - generic [ref=f9e151]:
+            - img "ICC logo" [ref=f9e153]
+            - generic [ref=f9e156]:
+              - paragraph [ref=f9e157]: Subscribe to the Building Safety Journal
+              - link "Subscribe" [ref=f9e158] [cursor=pointer]:
+                - /url: https://www.iccsafe.org/about/periodicals-and-newsroom/subscribe/
+          - list [ref=f9e160]:
+            - listitem [ref=f9e161]:
+              - paragraph [ref=f9e162]: ICC Family of Solutions
+              - list [ref=f9e163]:
+                - listitem [ref=f9e164]:
+                  - link "Link opens www.iccsafe.org in a new tab" [ref=f9e165] [cursor=pointer]:
+                    - /url: https://www.iccsafe.org/
+                    - img "International Code Council" [ref=f9e166]
+                - listitem [ref=f9e167]:
+                  - link "Link opens www.icc-es.org in a new tab" [ref=f9e168] [cursor=pointer]:
+                    - /url: https://www.icc-es.org/
+                    - img "ICC Evaluation Service" [ref=f9e169]
+                - listitem [ref=f9e170]:
+                  - link "Link opens www.iasonline.org in a new tab" [ref=f9e171] [cursor=pointer]:
+                    - /url: https://www.iasonline.org/
+                    - img "International Accreditation Service" [ref=f9e172]
+                - listitem [ref=f9e173]:
+                  - link "Link opens www.generalcode.com in a new tab" [ref=f9e174] [cursor=pointer]:
+                    - /url: https://www.generalcode.com
+                    - img "General Code" [ref=f9e175]
+                - listitem [ref=f9e176]:
+                  - link "Link opens skghoshassociates.com in a new tab" [ref=f9e177] [cursor=pointer]:
+                    - /url: https://skghoshassociates.com/
+                    - img "S. K. Ghosh Associates LLC" [ref=f9e178]
+                - listitem [ref=f9e179]:
+                  - link "Link opens www.icc-nta.org in a new tab" [ref=f9e180] [cursor=pointer]:
+                    - /url: https://www.icc-nta.org/
+                    - img "ICC NTA" [ref=f9e181]
+                - listitem [ref=f9e182]:
+                  - link "Link opens www.resilientalliance.org in a new tab" [ref=f9e183] [cursor=pointer]:
+                    - /url: http://www.resilientalliance.org/
+                    - img "Alliance for National & Community Resilience" [ref=f9e184]
+                - listitem [ref=f9e185]:
+                  - link "Link opens www.iccsafe.org in a new tab" [ref=f9e186] [cursor=pointer]:
+                    - /url: https://www.iccsafe.org/products-and-services/icc-community-development-solutions/
+                    - img "ICC Community Development Solutions" [ref=f9e187]
+                - listitem [ref=f9e188]:
+                  - link "Link opens www.amlegal.com in a new tab" [ref=f9e189] [cursor=pointer]:
+                    - /url: https://www.amlegal.com/
+                    - img "American Legal Publishing" [ref=f9e190]
+            - listitem [ref=f9e191]:
+              - paragraph [ref=f9e192]: Connect With Us
+              - list [ref=f9e193]:
+                - listitem [ref=f9e194]:
+                  - link "Link opens www.facebook.com in a new tab" [ref=f9e195] [cursor=pointer]:
+                    - /url: https://www.facebook.com/pages/International-Code-Council/122907857740822
+                    - generic [ref=f9e196]: 󰈌
+                - listitem [ref=f9e197]:
+                  - link "Link opens www.linkedin.com in a new tab" [ref=f9e198] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/31134
+                    - generic [ref=f9e199]: 󰌻
+                - listitem [ref=f9e200]:
+                  - link "Link opens www.youtube.com in a new tab" [ref=f9e201] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/ICCMEDIA
+                    - generic [ref=f9e202]: 󰗃
+                - listitem [ref=f9e203]:
+                  - link "Link opens twitter.com in a new tab" [ref=f9e204] [cursor=pointer]:
+                    - /url: https://twitter.com/IntlCodeCouncil
+                - listitem [ref=f9e206]:
+                  - link "Link opens www.flickr.com in a new tab" [ref=f9e207] [cursor=pointer]:
+                    - /url: https://www.flickr.com/photos/internationalcodecouncil/
+          - list [ref=f9e210]:
+            - listitem [ref=f9e211]:
+              - link "Link opens www.iccsafe.org in a new tab" [ref=f9e212] [cursor=pointer]:
+                - /url: https://www.iccsafe.org/about/icc-online-privacy-policy/
+                - text: Privacy Policy
+            - listitem [ref=f9e213]:
+              - link "Link opens www.iccsafe.org in a new tab" [ref=f9e214] [cursor=pointer]:
+                - /url: https://www.iccsafe.org/about/terms-of-use/
+                - text: Terms of Use
+            - listitem [ref=f9e215]:
+              - link "Link opens www.iccsafe.org in a new tab" [ref=f9e216] [cursor=pointer]:
+                - /url: https://www.iccsafe.org/about/contact-icc/
+                - text: Contact Us
+            - listitem [ref=f9e217]:
+              - link "Link opens www.iccsafe.org in a new tab" [ref=f9e218] [cursor=pointer]:
+                - /url: https://www.iccsafe.org/content/accessibility/
+                - text: Accessibility Policy
+          - paragraph [ref=f9e220]: COPYRIGHT © 2026 INTERNATIONAL CODE COUNCIL, INC. ALL RIGHTS RESERVED.
+    - generic: 󰗖
+    - generic: 󰂜
+  - document: 󰀦 󰋼

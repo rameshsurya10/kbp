@@ -1,0 +1,35 @@
+Cover front-art source record — CodePass Book 2 (ICC Fire Inspector II, Exam 67)
+================================================================================
+Source site:   Unsplash (unsplash.com)
+Photo page:    https://unsplash.com/photos/row-of-industrial-valves-with-red-wheels-j1Uvxlp5FCI
+Photo ID:      j1Uvxlp5FCI  (CDN asset photo-1759148414485-5f624fe9d1ea)
+Direct URL:    https://images.unsplash.com/photo-1759148414485-5f624fe9d1ea
+Download URL:  https://unsplash.com/photos/j1Uvxlp5FCI/download?force=true
+Photographer:  Alexandre Daoust (@alexandredaoust)
+Subject:       A receding row of industrial valve bodies with rust-red cast-iron
+               handwheels against a dark plant background — installed mechanical
+               equipment of exactly the kind Exam 67 asks a Fire Inspector II to
+               EVALUATE rather than merely identify (control valves, supervision,
+               acceptance testing, plan-vs-installed judgement).
+License:       Unsplash License — free for commercial and non-commercial use,
+               no permission or attribution required. Photographer credited here
+               as a courtesy only, not as a licence condition.
+Downloaded:    2026-08-27 at native resolution (5152 x 7728 px, portrait).
+               Short side 5152px >= the 2775px the 300 DPI wrap needs, so the
+               cover crop is a DOWNscale (scale factor 0.359) — no upsampling.
+Tone:          Mean luminance 37/255 (p5 = 1, p95 = 112). Markedly darker than the
+               previous art, which is why the tagline's WCAG contrast improved.
+Verified:      TEXT-FREE and BRAND-FREE — the crop region used by compose_cover.py
+               (1838 x 2775 after cover-scaling) was inspected at 2x zoom with
+               brightness lifted 2.2x; no signage, nameplates, logos, gauge faces,
+               valve tags, or readable lettering anywhere in frame.
+NOT AI:        Real photograph published on Unsplash. No AI-generated mockup, no
+               baked-in lettering, no pre-composed wrap.
+Series note:   Book 1 uses a red-brick fire-escape FACADE (exterior, Pexels
+               27349880). Book 2 stays INSIDE on installed equipment — same series
+               language, different vantage point.
+Supersedes:    Radek Sobczyk (@prolog7), "a fire hydrant in the middle of a
+               building under construction", Unsplash ETgShag8Pxs
+               (photo-1687694820364-9d250c054cb2), used 2026-08-25. Replaced
+               2026-08-27: the sprinkler-main frame was too busy and too light to
+               hold the tagline at Amazon thumbnail size.

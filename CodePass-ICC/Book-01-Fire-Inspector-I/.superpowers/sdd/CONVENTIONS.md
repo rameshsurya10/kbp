@@ -26,7 +26,7 @@ API inspection exam. Toolchain (`generate_book.py`, `compose_cover.py`,
   valid 1 year from purchase). Min age 18, no experience required. Passing score
   `[VERIFY]` — never assert a number; direct candidates to iccsafe.org.
 - **Target edition: 2024.** Permitted references in the exam room = **2024 IFC +
-  2024 IBC + IFSTA "Fire Inspection and Code Enforcement," 8th edition.** The
+  2024 IBC + IFSTA "Fire Inspection and Code Enforcement," 9th edition.** The
   2021-edition exam uses only 2021 IFC+IBC (no IFSTA) — NOT our target, never cite
   a 2021-edition section as current. I-Code cycle: 2021 -> 2024 -> 2027 (no 2026
   edition exists).
@@ -67,7 +67,7 @@ API inspection exam. Toolchain (`generate_book.py`, `compose_cover.py`,
 ## COPYRIGHT HARD RULE (account posture — never violate)
 
 - Reproduce NO text/tables/figures from the 2024 IFC, 2024 IBC, or IFSTA "Fire
-  Inspection and Code Enforcement" 8th edition — not a sentence, not a close
+  Inspection and Code Enforcement" 9th edition — not a sentence, not a close
   paraphrase, not a table row (not even one row of an occupant-load-factor table,
   a fire-flow-duration table, or a construction-type rating table).
 - Teach by LOCATION + TOPIC + original explanation. Red-flag words/patterns that
@@ -93,7 +93,7 @@ API inspection exam. Toolchain (`generate_book.py`, `compose_cover.py`,
      but the drill must state every input it needs.
 - Bare section/chapter numbers and the official titles of the three reference
   documents are permitted LOCATION facts (e.g., "2024 IFC Chapter 10," "IFSTA
-  Fire Inspection and Code Enforcement, 8th ed.") — these are not reproduced
+  Fire Inspection and Code Enforcement, 9th ed.") — these are not reproduced
   content, they are navigation metadata, which is exactly what this book teaches.
 - Front matter carries ICC + IFSTA non-affiliation and no-reproduction
   disclaimers.
@@ -113,7 +113,7 @@ API inspection exam. Toolchain (`generate_book.py`, `compose_cover.py`,
   hook.**`
   - `**what it is.**` — original-words explanation of the concept.
   - `**where it lives.**` — the LOCATION: which of the 2024 IFC / 2024 IBC /
-    IFSTA 8th ed. covers it, by chapter/section number (bare numbers only, no
+    IFSTA 9th ed. covers it, by chapter/section number (bare numbers only, no
     reproduced heading text or table content).
   - `**on the test.**` — how this shows up in an Exam-66 question (scenario
     pattern, common trap).
@@ -191,7 +191,7 @@ Location claims specifically (Part 3 navigation drills, open-book portion of the
 sims) -> itemized in `SME-PUNCHLIST-LOCATIONS.md` if the count exceeds roughly 30
 rows (PressurePass Book 2/3 pattern). Clearance = a fire-inspection SME review, or
 a documented-evidence pass against `EXAM66-BOK-2024.txt` + the 2024 IFC/IBC +
-IFSTA 8th ed. + public fire-inspection literature (the method that cleared the
+IFSTA 9th ed. + public fire-inspection literature (the method that cleared the
 PressurePass API books). Do NOT publish until every row is Cleared = Yes AND
 `strip_verify.py` has run against the final manuscript. No agent runs git or
 publish/upload commands — the user commits and uploads manually.

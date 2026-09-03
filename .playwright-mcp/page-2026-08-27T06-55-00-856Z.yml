@@ -1,0 +1,1552 @@
+- generic [active] [ref=f105e1]:
+  - alertdialog "Cookie Consent Prompt" [ref=f105e2]:
+    - generic [ref=f105e4]:
+      - generic [ref=f105e5]:
+        - text: We use essential cookies to make our site work. With your consent, we may also use non-essential cookies to improve user experience, personalize content, and analyze website traffic. For these reasons, we may share your site usage data with our analytics partners. By clicking “Accept,” you agree to our website's cookie use as described in our
+        - button "Cookie Policy" [ref=f105e6] [cursor=pointer]
+        - text: . You can change your cookie settings at any time by clicking “
+        - button "Preferences" [ref=f105e7] [cursor=pointer]
+        - text: .”
+      - generic [ref=f105e8]:
+        - button "Preferences" [ref=f105e9] [cursor=pointer]
+        - button "Accept" [ref=f105e10] [cursor=pointer]
+  - generic [ref=f105e12]:
+    - generic [ref=f105e13]:
+      - generic: 󰙴 󰅖
+      - generic:
+        - generic: 󰙴 󰅖
+        - banner [ref=f105e14]:
+          - generic [ref=f105e15]:
+            - button [ref=f105e17] [cursor=pointer]:
+              - generic [ref=f105e18]: menu
+            - link "Link opens home page" [ref=f105e21] [cursor=pointer]:
+              - /url: /
+              - img "ICC Digital Codes Home" [ref=f105e23]
+            - generic [ref=f105e24]:
+              - button "ICC Solutions" [ref=f105e25] [cursor=pointer]:
+                - generic [ref=f105e26]: 󰀻
+              - button "Help icon button opens help and feedback options" [ref=f105e28] [cursor=pointer]:
+                - generic [ref=f105e29]: 󰘥
+              - button "Sign in" [ref=f105e31] [cursor=pointer]:
+                - generic [ref=f105e33]:
+                  - generic [ref=f105e34]: 󰀄
+                  - paragraph [ref=f105e40]: Sign In
+          - generic [ref=f105e44]:
+            - generic [ref=f105e48]:
+              - group
+              - generic [ref=f105e49]:
+                - generic: Search Digital Codes
+                - textbox "Search Digital Codes" [ref=f105e50]
+              - button "Search Digital Codes" [ref=f105e54] [cursor=pointer]:
+                - generic [ref=f105e55]: 󰍉
+            - text: 󱘇 󰧭 󰧭 󰧭 󰧭 󰧭 󰪸 󱩾 󰥶
+      - main [ref=f105e57]:
+        - generic [ref=f105e59]:
+          - generic [ref=f105e61]:
+            - generic [ref=f105e62]:
+              - generic [ref=f105e64]:
+                - button "Click to close side menu" [expanded] [ref=f105e67] [cursor=pointer]:
+                  - generic [ref=f105e68]: 󰮫
+                - generic [ref=f105e70]:
+                  - generic [ref=f105e72]:
+                    - link "Codes" [ref=f105e73] [cursor=pointer]:
+                      - /url: /codes
+                    - text: /
+                    - link "I-Codes" [ref=f105e74] [cursor=pointer]:
+                      - /url: /codes/i-codes
+                    - text: /
+                    - button "2024 International Fire Code (IFC)" [ref=f105e75] [cursor=pointer]:
+                      - text: 2024 International Fire Code (IFC)
+                      - generic [ref=f105e76]: 󰅀
+                  - heading "CHAPTER 61 LIQUEFIED PETROLEUM GASES" [level=1] [ref=f105e77]
+                - generic [ref=f105e79]:
+                  - button "Full-width" [ref=f105e80] [cursor=pointer]:
+                    - generic [ref=f105e81]: 󰊓
+                  - button "Code legend" [ref=f105e83] [cursor=pointer]:
+                    - generic [ref=f105e84]: 󰋽
+                  - button "Status of this title" [ref=f105e86] [cursor=pointer]:
+                    - generic [ref=f105e87]: 󰿇
+              - alert [ref=f105e89]:
+                - generic [ref=f105e90]:
+                  - generic [ref=f105e92]:
+                    - generic [ref=f105e93]:
+                      - generic [ref=f105e94]: 󰋽
+                      - text: You are viewing a Historical version of this title. Do you want to view the most recent version?
+                    - generic [ref=f105e95]:
+                      - button "Yes" [ref=f105e96] [cursor=pointer]
+                      - button "No, Dismiss" [ref=f105e98] [cursor=pointer]
+                  - button "Alert Close Icon Button" [ref=f105e101] [cursor=pointer]:
+                    - generic [ref=f105e102]: 󰅖
+            - generic [ref=f105e104]:
+              - navigation [ref=f105e105]:
+                - generic [ref=f105e106]:
+                  - generic [ref=f105e107]:
+                    - generic [ref=f105e108]:
+                      - generic [ref=f105e109]:
+                        - heading "2024 International Fire Code (IFC)" [level=4] [ref=f105e111]
+                        - button "Add to Favorite" [ref=f105e117] [cursor=pointer]: favorite_border
+                      - 'button "Version: Oct 2023 (Historical)" [ref=f105e122] [cursor=pointer]':
+                        - generic [ref=f105e123]:
+                          - generic [ref=f105e124]:
+                            - generic [ref=f105e125]: "Version: Oct 2023 (Historical)"
+                            - textbox "Versions"
+                          - generic [ref=f105e127]: 󰍝
+                    - separator [ref=f105e130]
+                    - navigation "section navigation" [ref=f105e131]:
+                      - tablist [ref=f105e133]:
+                        - generic [ref=f105e135]:
+                          - tab "Contents" [selected] [ref=f105e138] [cursor=pointer]
+                          - tab "Notes" [ref=f105e139] [cursor=pointer]:
+                            - generic [ref=f105e140]: 󰍁
+                            - text: Notes
+                          - tab "Insights" [ref=f105e141] [cursor=pointer]:
+                            - generic [ref=f105e142]: 󰍁
+                            - text: Insights
+                  - separator [ref=f105e143]
+                  - generic [ref=f105e144]:
+                    - link [ref=f105e145] [cursor=pointer]:
+                      - /url: /content/IFC2024P1
+                      - paragraph [ref=f105e149]: Overview
+                    - list [ref=f105e151]:
+                      - listitem [ref=f105e152]:
+                        - generic [ref=f105e153]:
+                          - button "Chapter Item Pointer Icons Copyright" [ref=f105e155] [cursor=pointer]
+                          - paragraph [ref=f105e157]:
+                            - link "Copyright" [ref=f105e158] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f105e159]:
+                        - generic [ref=f105e160]:
+                          - button "Chapter Item Pointer Icons NEW DESIGN FOR THE 2024 INTERNATIONAL CODES" [ref=f105e162] [cursor=pointer]
+                          - paragraph [ref=f105e164]:
+                            - link "NEW DESIGN FOR THE 2024 INTERNATIONAL CODES" [ref=f105e165] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f105e166]:
+                        - generic [ref=f105e167]:
+                          - button "Chapter Item Pointer Icons PREFACE" [ref=f105e169] [cursor=pointer]
+                          - paragraph [ref=f105e171]:
+                            - link "PREFACE" [ref=f105e172] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f105e173]:
+                        - generic [ref=f105e174]:
+                          - button "Chapter Item Pointer Icons Part I— Administrative" [ref=f105e176] [cursor=pointer]:
+                            - generic [ref=f105e177]: 󰅂
+                          - paragraph [ref=f105e180]:
+                            - link "Part I— Administrative" [ref=f105e181] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f105e182]:
+                        - generic [ref=f105e183]:
+                          - button "Chapter Item Pointer Icons CHAPTER 1 SCOPE AND ADMINISTRATION" [ref=f105e185] [cursor=pointer]:
+                            - generic [ref=f105e186]: 󰅂
+                          - paragraph [ref=f105e189]:
+                            - link "CHAPTER 1 SCOPE AND ADMINISTRATION" [ref=f105e190] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f105e191]:
+                        - generic [ref=f105e192]:
+                          - button "Chapter Item Pointer Icons CHAPTER 2 DEFINITIONS" [ref=f105e194] [cursor=pointer]:
+                            - generic [ref=f105e195]: 󰅂
+                          - paragraph [ref=f105e198]:
+                            - link "CHAPTER 2 DEFINITIONS" [ref=f105e199] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f105e200]:
+                        - generic [ref=f105e201]:
+                          - button "Chapter Item Pointer Icons Part II— General Safety Provisions" [ref=f105e203] [cursor=pointer]:
+                            - generic [ref=f105e204]: 󰅂
+                          - paragraph [ref=f105e207]:
+                            - link "Part II— General Safety Provisions" [ref=f105e208] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f105e209]:
+                        - generic [ref=f105e210]:
+                          - button "Chapter Item Pointer Icons CHAPTER 3 GENERAL REQUIREMENTS" [ref=f105e212] [cursor=pointer]:
+                            - generic [ref=f105e213]: 󰅂
+                          - paragraph [ref=f105e216]:
+                            - link "CHAPTER 3 GENERAL REQUIREMENTS" [ref=f105e217] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f105e218]:
+                        - generic [ref=f105e219]:
+                          - button "Chapter Item Pointer Icons CHAPTER 4 EMERGENCY PLANNING AND PREPAREDNESS" [ref=f105e221] [cursor=pointer]:
+                            - generic [ref=f105e222]: 󰅂
+                          - paragraph [ref=f105e225]:
+                            - link "CHAPTER 4 EMERGENCY PLANNING AND PREPAREDNESS" [ref=f105e226] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f105e227]:
+                        - generic [ref=f105e228]:
+                          - button "Chapter Item Pointer Icons Part III— Building and Equipment Design Features" [ref=f105e230] [cursor=pointer]:
+                            - generic [ref=f105e231]: 󰅂
+                          - paragraph [ref=f105e234]:
+                            - link "Part III— Building and Equipment Design Features" [ref=f105e235] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f105e236]:
+                        - generic [ref=f105e237]:
+                          - button "Chapter Item Pointer Icons CHAPTER 5 FIRE SERVICE FEATURES" [ref=f105e239] [cursor=pointer]:
+                            - generic [ref=f105e240]: 󰅂
+                          - paragraph [ref=f105e243]:
+                            - link "CHAPTER 5 FIRE SERVICE FEATURES" [ref=f105e244] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f105e245]:
+                        - generic [ref=f105e246]:
+                          - button "Chapter Item Pointer Icons CHAPTER 6 BUILDING SERVICES AND SYSTEMS" [ref=f105e248] [cursor=pointer]:
+                            - generic [ref=f105e249]: 󰅂
+                          - paragraph [ref=f105e252]:
+                            - link "CHAPTER 6 BUILDING SERVICES AND SYSTEMS" [ref=f105e253] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f105e254]:
+                        - generic [ref=f105e255]:
+                          - button "Chapter Item Pointer Icons CHAPTER 7 FIRE AND SMOKE PROTECTION FEATURES" [ref=f105e257] [cursor=pointer]:
+                            - generic [ref=f105e258]: 󰅂
+                          - paragraph [ref=f105e261]:
+                            - link "CHAPTER 7 FIRE AND SMOKE PROTECTION FEATURES" [ref=f105e262] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f105e263]:
+                        - generic [ref=f105e264]:
+                          - button "Chapter Item Pointer Icons CHAPTER 8 INTERIOR FINISH, DECORATIVE MATERIALS AND FURNISHINGS" [ref=f105e266] [cursor=pointer]:
+                            - generic [ref=f105e267]: 󰅂
+                          - paragraph [ref=f105e270]:
+                            - link "CHAPTER 8 INTERIOR FINISH, DECORATIVE MATERIALS AND FURNISHINGS" [ref=f105e271] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f105e272]:
+                        - generic [ref=f105e273]:
+                          - button "Chapter Item Pointer Icons CHAPTER 9 FIRE PROTECTION AND LIFE SAFETY SYSTEMS" [ref=f105e275] [cursor=pointer]:
+                            - generic [ref=f105e276]: 󰅂
+                          - paragraph [ref=f105e279]:
+                            - link "CHAPTER 9 FIRE PROTECTION AND LIFE SAFETY SYSTEMS" [ref=f105e280] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f105e281]:
+                        - generic [ref=f105e282]:
+                          - button "Chapter Item Pointer Icons CHAPTER 10 MEANS OF EGRESS" [ref=f105e284] [cursor=pointer]:
+                            - generic [ref=f105e285]: 󰅂
+                          - paragraph [ref=f105e288]:
+                            - link "CHAPTER 10 MEANS OF EGRESS" [ref=f105e289] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f105e290]:
+                        - generic [ref=f105e291]:
+                          - button "Chapter Item Pointer Icons CHAPTER 11 CONSTRUCTION REQUIREMENTS FOR EXISTING BUILDINGS" [ref=f105e293] [cursor=pointer]:
+                            - generic [ref=f105e294]: 󰅂
+                          - paragraph [ref=f105e297]:
+                            - link "CHAPTER 11 CONSTRUCTION REQUIREMENTS FOR EXISTING BUILDINGS" [ref=f105e298] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f105e299]:
+                        - generic [ref=f105e300]:
+                          - button "Chapter Item Pointer Icons CHAPTER 12 ENERGY SYSTEMS" [ref=f105e302] [cursor=pointer]:
+                            - generic [ref=f105e303]: 󰅂
+                          - paragraph [ref=f105e306]:
+                            - link "CHAPTER 12 ENERGY SYSTEMS" [ref=f105e307] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f105e308]:
+                        - generic [ref=f105e309]:
+                          - button "Chapter Item Pointer Icons CHAPTERS 13–19 RESERVED" [ref=f105e311] [cursor=pointer]
+                          - paragraph [ref=f105e313]:
+                            - link "CHAPTERS 13–19 RESERVED" [ref=f105e314] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f105e315]:
+                        - generic [ref=f105e316]:
+                          - button "Chapter Item Pointer Icons Part IV— Special Occupancies and Operations" [ref=f105e318] [cursor=pointer]:
+                            - generic [ref=f105e319]: 󰅂
+                          - paragraph [ref=f105e322]:
+                            - link "Part IV— Special Occupancies and Operations" [ref=f105e323] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f105e324]:
+                        - generic [ref=f105e325]:
+                          - button "Chapter Item Pointer Icons CHAPTER 20 AVIATION FACILITIES" [ref=f105e327] [cursor=pointer]:
+                            - generic [ref=f105e328]: 󰅂
+                          - paragraph [ref=f105e331]:
+                            - link "CHAPTER 20 AVIATION FACILITIES" [ref=f105e332] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f105e333]:
+                        - generic [ref=f105e334]:
+                          - button "Chapter Item Pointer Icons CHAPTER 21 DRY CLEANING" [ref=f105e336] [cursor=pointer]:
+                            - generic [ref=f105e337]: 󰅂
+                          - paragraph [ref=f105e340]:
+                            - link "CHAPTER 21 DRY CLEANING" [ref=f105e341] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f105e342]:
+                        - generic [ref=f105e343]:
+                          - button "Chapter Item Pointer Icons CHAPTER 22 COMBUSTIBLE DUST-PRODUCING OPERATIONS" [ref=f105e345] [cursor=pointer]:
+                            - generic [ref=f105e346]: 󰅂
+                          - paragraph [ref=f105e349]:
+                            - link "CHAPTER 22 COMBUSTIBLE DUST-PRODUCING OPERATIONS" [ref=f105e350] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f105e351]:
+                        - generic [ref=f105e352]:
+                          - button "Chapter Item Pointer Icons CHAPTER 23 MOTOR FUEL-DISPENSING FACILITIES AND REPAIR GARAGES" [ref=f105e354] [cursor=pointer]:
+                            - generic [ref=f105e355]: 󰅂
+                          - paragraph [ref=f105e358]:
+                            - link "CHAPTER 23 MOTOR FUEL-DISPENSING FACILITIES AND REPAIR GARAGES" [ref=f105e359] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f105e360]:
+                        - generic [ref=f105e361]:
+                          - button "Chapter Item Pointer Icons CHAPTER 24 FLAMMABLE FINISHES" [ref=f105e363] [cursor=pointer]:
+                            - generic [ref=f105e364]: 󰅂
+                          - paragraph [ref=f105e367]:
+                            - link "CHAPTER 24 FLAMMABLE FINISHES" [ref=f105e368] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f105e369]:
+                        - generic [ref=f105e370]:
+                          - button "Chapter Item Pointer Icons CHAPTER 25 FRUIT AND CROP RIPENING" [ref=f105e372] [cursor=pointer]:
+                            - generic [ref=f105e373]: 󰅂
+                          - paragraph [ref=f105e376]:
+                            - link "CHAPTER 25 FRUIT AND CROP RIPENING" [ref=f105e377] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f105e378]:
+                        - generic [ref=f105e379]:
+                          - button "Chapter Item Pointer Icons CHAPTER 26 FUMIGATION AND INSECTICIDAL FOGGING" [ref=f105e381] [cursor=pointer]:
+                            - generic [ref=f105e382]: 󰅂
+                          - paragraph [ref=f105e385]:
+                            - link "CHAPTER 26 FUMIGATION AND INSECTICIDAL FOGGING" [ref=f105e386] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f105e387]:
+                        - generic [ref=f105e388]:
+                          - button "Chapter Item Pointer Icons CHAPTER 27 SEMICONDUCTOR FABRICATION FACILITIES" [ref=f105e390] [cursor=pointer]:
+                            - generic [ref=f105e391]: 󰅂
+                          - paragraph [ref=f105e394]:
+                            - link "CHAPTER 27 SEMICONDUCTOR FABRICATION FACILITIES" [ref=f105e395] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f105e396]:
+                        - generic [ref=f105e397]:
+                          - button "Chapter Item Pointer Icons CHAPTER 28 LUMBER YARDS AND AGRO-INDUSTRIAL, SOLID BIOMASS AND WOODWORKING FACILITIES" [ref=f105e399] [cursor=pointer]:
+                            - generic [ref=f105e400]: 󰅂
+                          - paragraph [ref=f105e403]:
+                            - link "CHAPTER 28 LUMBER YARDS AND AGRO-INDUSTRIAL, SOLID BIOMASS AND WOODWORKING FACILITIES" [ref=f105e404] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f105e405]:
+                        - generic [ref=f105e406]:
+                          - button "Chapter Item Pointer Icons CHAPTER 29 MANUFACTURE OF ORGANIC COATINGS" [ref=f105e408] [cursor=pointer]:
+                            - generic [ref=f105e409]: 󰅂
+                          - paragraph [ref=f105e412]:
+                            - link "CHAPTER 29 MANUFACTURE OF ORGANIC COATINGS" [ref=f105e413] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f105e414]:
+                        - generic [ref=f105e415]:
+                          - button "Chapter Item Pointer Icons CHAPTER 30 INDUSTRIAL OVENS" [ref=f105e417] [cursor=pointer]:
+                            - generic [ref=f105e418]: 󰅂
+                          - paragraph [ref=f105e421]:
+                            - link "CHAPTER 30 INDUSTRIAL OVENS" [ref=f105e422] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f105e423]:
+                        - generic [ref=f105e424]:
+                          - button "Chapter Item Pointer Icons CHAPTER 31 TENTS, TEMPORARY SPECIAL EVENT STRUCTURES AND OTHER MEMBRANE STRUCTURES" [ref=f105e426] [cursor=pointer]:
+                            - generic [ref=f105e427]: 󰅂
+                          - paragraph [ref=f105e430]:
+                            - link "CHAPTER 31 TENTS, TEMPORARY SPECIAL EVENT STRUCTURES AND OTHER MEMBRANE STRUCTURES" [ref=f105e431] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f105e432]:
+                        - generic [ref=f105e433]:
+                          - button "Chapter Item Pointer Icons CHAPTER 32 HIGH-PILED COMBUSTIBLE STORAGE" [ref=f105e435] [cursor=pointer]:
+                            - generic [ref=f105e436]: 󰅂
+                          - paragraph [ref=f105e439]:
+                            - link "CHAPTER 32 HIGH-PILED COMBUSTIBLE STORAGE" [ref=f105e440] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f105e441]:
+                        - generic [ref=f105e442]:
+                          - button "Chapter Item Pointer Icons CHAPTER 33 FIRE SAFETY DURING CONSTRUCTION AND DEMOLITION" [ref=f105e444] [cursor=pointer]:
+                            - generic [ref=f105e445]: 󰅂
+                          - paragraph [ref=f105e448]:
+                            - link "CHAPTER 33 FIRE SAFETY DURING CONSTRUCTION AND DEMOLITION" [ref=f105e449] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f105e450]:
+                        - generic [ref=f105e451]:
+                          - button "Chapter Item Pointer Icons CHAPTER 34 TIRE REBUILDING AND TIRE STORAGE" [ref=f105e453] [cursor=pointer]:
+                            - generic [ref=f105e454]: 󰅂
+                          - paragraph [ref=f105e457]:
+                            - link "CHAPTER 34 TIRE REBUILDING AND TIRE STORAGE" [ref=f105e458] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f105e459]:
+                        - generic [ref=f105e460]:
+                          - button "Chapter Item Pointer Icons CHAPTER 35 WELDING AND OTHER HOT WORK" [ref=f105e462] [cursor=pointer]:
+                            - generic [ref=f105e463]: 󰅂
+                          - paragraph [ref=f105e466]:
+                            - link "CHAPTER 35 WELDING AND OTHER HOT WORK" [ref=f105e467] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f105e468]:
+                        - generic [ref=f105e469]:
+                          - button "Chapter Item Pointer Icons CHAPTER 36 MARINAS" [ref=f105e471] [cursor=pointer]:
+                            - generic [ref=f105e472]: 󰅂
+                          - paragraph [ref=f105e475]:
+                            - link "CHAPTER 36 MARINAS" [ref=f105e476] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f105e477]:
+                        - generic [ref=f105e478]:
+                          - button "Chapter Item Pointer Icons CHAPTER 37 COMBUSTIBLE FIBERS" [ref=f105e480] [cursor=pointer]:
+                            - generic [ref=f105e481]: 󰅂
+                          - paragraph [ref=f105e484]:
+                            - link "CHAPTER 37 COMBUSTIBLE FIBERS" [ref=f105e485] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f105e486]:
+                        - generic [ref=f105e487]:
+                          - button "Chapter Item Pointer Icons CHAPTER 38 HIGHER EDUCATION LABORATORIES" [ref=f105e489] [cursor=pointer]:
+                            - generic [ref=f105e490]: 󰅂
+                          - paragraph [ref=f105e493]:
+                            - link "CHAPTER 38 HIGHER EDUCATION LABORATORIES" [ref=f105e494] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f105e495]:
+                        - generic [ref=f105e496]:
+                          - button "Chapter Item Pointer Icons CHAPTER 39 PROCESSING AND EXTRACTION FACILITIES" [ref=f105e498] [cursor=pointer]:
+                            - generic [ref=f105e499]: 󰅂
+                          - paragraph [ref=f105e502]:
+                            - link "CHAPTER 39 PROCESSING AND EXTRACTION FACILITIES" [ref=f105e503] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f105e504]:
+                        - generic [ref=f105e505]:
+                          - button "Chapter Item Pointer Icons CHAPTER 40 STORAGE OF DISTILLED SPIRITS AND WINES" [ref=f105e507] [cursor=pointer]:
+                            - generic [ref=f105e508]: 󰅂
+                          - paragraph [ref=f105e511]:
+                            - link "CHAPTER 40 STORAGE OF DISTILLED SPIRITS AND WINES" [ref=f105e512] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f105e513]:
+                        - generic [ref=f105e514]:
+                          - button "Chapter Item Pointer Icons CHAPTER 41 TEMPORARY HEATING AND COOKING OPERATIONS" [ref=f105e516] [cursor=pointer]:
+                            - generic [ref=f105e517]: 󰅂
+                          - paragraph [ref=f105e520]:
+                            - link "CHAPTER 41 TEMPORARY HEATING AND COOKING OPERATIONS" [ref=f105e521] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f105e522]:
+                        - generic [ref=f105e523]:
+                          - button "Chapter Item Pointer Icons CHAPTERS 42–49 RESERVED" [ref=f105e525] [cursor=pointer]
+                          - paragraph [ref=f105e527]:
+                            - link "CHAPTERS 42–49 RESERVED" [ref=f105e528] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f105e529]:
+                        - generic [ref=f105e530]:
+                          - button "Chapter Item Pointer Icons Part V— Hazardous Materials" [ref=f105e532] [cursor=pointer]:
+                            - generic [ref=f105e533]: 󰅂
+                          - paragraph [ref=f105e536]:
+                            - link "Part V— Hazardous Materials" [ref=f105e537] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f105e538]:
+                        - generic [ref=f105e539]:
+                          - button "Chapter Item Pointer Icons CHAPTER 50 HAZARDOUS MATERIALS—GENERAL PROVISIONS" [ref=f105e541] [cursor=pointer]:
+                            - generic [ref=f105e542]: 󰅂
+                          - paragraph [ref=f105e545]:
+                            - link "CHAPTER 50 HAZARDOUS MATERIALS—GENERAL PROVISIONS" [ref=f105e546] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f105e547]:
+                        - generic [ref=f105e548]:
+                          - button "Chapter Item Pointer Icons CHAPTER 51 AEROSOLS" [ref=f105e550] [cursor=pointer]:
+                            - generic [ref=f105e551]: 󰅂
+                          - paragraph [ref=f105e554]:
+                            - link "CHAPTER 51 AEROSOLS" [ref=f105e555] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f105e556]:
+                        - generic [ref=f105e557]:
+                          - button "Chapter Item Pointer Icons CHAPTER 52 RESERVED" [ref=f105e559] [cursor=pointer]
+                          - paragraph [ref=f105e561]:
+                            - link "CHAPTER 52 RESERVED" [ref=f105e562] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f105e563]:
+                        - generic [ref=f105e564]:
+                          - button "Chapter Item Pointer Icons CHAPTER 53 COMPRESSED GASES" [ref=f105e566] [cursor=pointer]:
+                            - generic [ref=f105e567]: 󰅂
+                          - paragraph [ref=f105e570]:
+                            - link "CHAPTER 53 COMPRESSED GASES" [ref=f105e571] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f105e572]:
+                        - generic [ref=f105e573]:
+                          - button "Chapter Item Pointer Icons CHAPTER 54 CORROSIVE MATERIALS" [ref=f105e575] [cursor=pointer]:
+                            - generic [ref=f105e576]: 󰅂
+                          - paragraph [ref=f105e579]:
+                            - link "CHAPTER 54 CORROSIVE MATERIALS" [ref=f105e580] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f105e581]:
+                        - generic [ref=f105e582]:
+                          - button "Chapter Item Pointer Icons CHAPTER 55 CRYOGENIC FLUIDS" [ref=f105e584] [cursor=pointer]:
+                            - generic [ref=f105e585]: 󰅂
+                          - paragraph [ref=f105e588]:
+                            - link "CHAPTER 55 CRYOGENIC FLUIDS" [ref=f105e589] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f105e590]:
+                        - generic [ref=f105e591]:
+                          - button "Chapter Item Pointer Icons CHAPTER 56 EXPLOSIVES AND FIREWORKS" [ref=f105e593] [cursor=pointer]:
+                            - generic [ref=f105e594]: 󰅂
+                          - paragraph [ref=f105e597]:
+                            - link "CHAPTER 56 EXPLOSIVES AND FIREWORKS" [ref=f105e598] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f105e599]:
+                        - generic [ref=f105e600]:
+                          - button "Chapter Item Pointer Icons CHAPTER 57 FLAMMABLE AND COMBUSTIBLE LIQUIDS" [ref=f105e602] [cursor=pointer]:
+                            - generic [ref=f105e603]: 󰅂
+                          - paragraph [ref=f105e606]:
+                            - link "CHAPTER 57 FLAMMABLE AND COMBUSTIBLE LIQUIDS" [ref=f105e607] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f105e608]:
+                        - generic [ref=f105e609]:
+                          - button "Chapter Item Pointer Icons CHAPTER 58 FLAMMABLE GASES AND FLAMMABLE CRYOGENIC FLUIDS" [ref=f105e611] [cursor=pointer]:
+                            - generic [ref=f105e612]: 󰅂
+                          - paragraph [ref=f105e615]:
+                            - link "CHAPTER 58 FLAMMABLE GASES AND FLAMMABLE CRYOGENIC FLUIDS" [ref=f105e616] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f105e617]:
+                        - generic [ref=f105e618]:
+                          - button "Chapter Item Pointer Icons CHAPTER 59 FLAMMABLE SOLIDS" [ref=f105e620] [cursor=pointer]:
+                            - generic [ref=f105e621]: 󰅂
+                          - paragraph [ref=f105e624]:
+                            - link "CHAPTER 59 FLAMMABLE SOLIDS" [ref=f105e625] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f105e626]:
+                        - generic [ref=f105e627]:
+                          - button "Chapter Item Pointer Icons CHAPTER 60 HIGHLY TOXIC AND TOXIC MATERIALS" [ref=f105e629] [cursor=pointer]:
+                            - generic [ref=f105e630]: 󰅂
+                          - paragraph [ref=f105e633]:
+                            - link "CHAPTER 60 HIGHLY TOXIC AND TOXIC MATERIALS" [ref=f105e634] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f105e635]:
+                        - generic [ref=f105e636]:
+                          - button "Chapter Item Pointer Icons CHAPTER 61 LIQUEFIED PETROLEUM GASES" [ref=f105e638] [cursor=pointer]:
+                            - generic [ref=f105e639]: 󰅀
+                          - paragraph [ref=f105e642]:
+                            - link "CHAPTER 61 LIQUEFIED PETROLEUM GASES" [ref=f105e643] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                        - list [ref=f105e645]:
+                          - listitem [ref=f105e646]:
+                            - generic [ref=f105e647]:
+                              - button "Chapter Item Pointer Icons SECTION 6101 GENERAL" [ref=f105e649] [cursor=pointer]:
+                                - generic [ref=f105e650]: 󰅂
+                              - paragraph [ref=f105e653]:
+                                - link "SECTION 6101 GENERAL" [ref=f105e654] [cursor=pointer]:
+                                  - /url: javascript:void(0);
+                          - listitem [ref=f105e655]:
+                            - generic [ref=f105e656]:
+                              - button "Chapter Item Pointer Icons SECTION 6102 DEFINITIONS" [ref=f105e658] [cursor=pointer]:
+                                - generic [ref=f105e659]: 󰅂
+                              - paragraph [ref=f105e662]:
+                                - link "SECTION 6102 DEFINITIONS" [ref=f105e663] [cursor=pointer]:
+                                  - /url: javascript:void(0);
+                          - listitem [ref=f105e664]:
+                            - generic [ref=f105e665]:
+                              - button "Chapter Item Pointer Icons SECTION 6103 INSTALLATION OF EQUIPMENT" [ref=f105e667] [cursor=pointer]:
+                                - generic [ref=f105e668]: 󰅂
+                              - paragraph [ref=f105e671]:
+                                - link "SECTION 6103 INSTALLATION OF EQUIPMENT" [ref=f105e672] [cursor=pointer]:
+                                  - /url: javascript:void(0);
+                          - listitem [ref=f105e673]:
+                            - generic [ref=f105e674]:
+                              - button "Chapter Item Pointer Icons SECTION 6104 LOCATION OF LP-GAS CONTAINERS" [ref=f105e676] [cursor=pointer]:
+                                - generic [ref=f105e677]: 󰅂
+                              - paragraph [ref=f105e680]:
+                                - link "SECTION 6104 LOCATION OF LP-GAS CONTAINERS" [ref=f105e681] [cursor=pointer]:
+                                  - /url: javascript:void(0);
+                          - listitem [ref=f105e682]:
+                            - generic [ref=f105e683]:
+                              - button "Chapter Item Pointer Icons SECTION 6105 PROHIBITED USE OF LP-GAS" [ref=f105e685] [cursor=pointer]:
+                                - generic [ref=f105e686]: 󰅂
+                              - paragraph [ref=f105e689]:
+                                - link "SECTION 6105 PROHIBITED USE OF LP-GAS" [ref=f105e690] [cursor=pointer]:
+                                  - /url: javascript:void(0);
+                          - listitem [ref=f105e691]:
+                            - generic [ref=f105e692]:
+                              - button "Chapter Item Pointer Icons SECTION 6106 DISPENSING AND OVERFILLING" [ref=f105e694] [cursor=pointer]:
+                                - generic [ref=f105e695]: 󰅂
+                              - paragraph [ref=f105e698]:
+                                - link "SECTION 6106 DISPENSING AND OVERFILLING" [ref=f105e699] [cursor=pointer]:
+                                  - /url: javascript:void(0);
+                          - listitem [ref=f105e700]:
+                            - generic [ref=f105e701]:
+                              - button "Chapter Item Pointer Icons SECTION 6107 SAFETY PRECAUTIONS AND DEVICES" [ref=f105e703] [cursor=pointer]:
+                                - generic [ref=f105e704]: 󰅂
+                              - paragraph [ref=f105e707]:
+                                - link "SECTION 6107 SAFETY PRECAUTIONS AND DEVICES" [ref=f105e708] [cursor=pointer]:
+                                  - /url: javascript:void(0);
+                          - listitem [ref=f105e709]:
+                            - generic [ref=f105e710]:
+                              - button "Chapter Item Pointer Icons SECTION 6108 FIRE PROTECTION" [ref=f105e712] [cursor=pointer]:
+                                - generic [ref=f105e713]: 󰅂
+                              - paragraph [ref=f105e716]:
+                                - link "SECTION 6108 FIRE PROTECTION" [ref=f105e717] [cursor=pointer]:
+                                  - /url: javascript:void(0);
+                          - listitem [ref=f105e718]:
+                            - generic [ref=f105e719]:
+                              - button "Chapter Item Pointer Icons SECTION 6109 STORAGE OF PORTABLE LP-GAS CONTAINERS AWAITING USE OR RESALE" [ref=f105e721] [cursor=pointer]:
+                                - generic [ref=f105e722]: 󰅂
+                              - paragraph [ref=f105e725]:
+                                - link "SECTION 6109 STORAGE OF PORTABLE LP-GAS CONTAINERS AWAITING USE OR RESALE" [ref=f105e726] [cursor=pointer]:
+                                  - /url: javascript:void(0);
+                          - listitem [ref=f105e727]:
+                            - generic [ref=f105e728]:
+                              - button "Chapter Item Pointer Icons SECTION 6110 LP-GAS CONTAINERS NOT IN SERVICE" [ref=f105e730] [cursor=pointer]:
+                                - generic [ref=f105e731]: 󰅂
+                              - paragraph [ref=f105e734]:
+                                - link "SECTION 6110 LP-GAS CONTAINERS NOT IN SERVICE" [ref=f105e735] [cursor=pointer]:
+                                  - /url: javascript:void(0);
+                          - listitem [ref=f105e736]:
+                            - generic [ref=f105e737]:
+                              - button "Chapter Item Pointer Icons SECTION 6111 PARKING AND GARAGING OF LP-GAS TANK VEHICLES" [ref=f105e739] [cursor=pointer]:
+                                - generic [ref=f105e740]: 󰅂
+                              - paragraph [ref=f105e743]:
+                                - link "SECTION 6111 PARKING AND GARAGING OF LP-GAS TANK VEHICLES" [ref=f105e744] [cursor=pointer]:
+                                  - /url: javascript:void(0);
+                      - listitem [ref=f105e745]:
+                        - generic [ref=f105e746]:
+                          - button "Chapter Item Pointer Icons CHAPTER 62 ORGANIC PEROXIDES" [ref=f105e748] [cursor=pointer]:
+                            - generic [ref=f105e749]: 󰅂
+                          - paragraph [ref=f105e752]:
+                            - link "CHAPTER 62 ORGANIC PEROXIDES" [ref=f105e753] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f105e754]:
+                        - generic [ref=f105e755]:
+                          - button "Chapter Item Pointer Icons CHAPTER 63 OXIDIZERS, OXIDIZING GASES AND OXIDIZING CRYOGENIC FLUIDS" [ref=f105e757] [cursor=pointer]:
+                            - generic [ref=f105e758]: 󰅂
+                          - paragraph [ref=f105e761]:
+                            - link "CHAPTER 63 OXIDIZERS, OXIDIZING GASES AND OXIDIZING CRYOGENIC FLUIDS" [ref=f105e762] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f105e763]:
+                        - generic [ref=f105e764]:
+                          - button "Chapter Item Pointer Icons CHAPTER 64 PYROPHORIC MATERIALS" [ref=f105e766] [cursor=pointer]:
+                            - generic [ref=f105e767]: 󰅂
+                          - paragraph [ref=f105e770]:
+                            - link "CHAPTER 64 PYROPHORIC MATERIALS" [ref=f105e771] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f105e772]:
+                        - generic [ref=f105e773]:
+                          - button "Chapter Item Pointer Icons CHAPTER 65 PYROXYLIN (CELLULOSE NITRATE) PLASTICS" [ref=f105e775] [cursor=pointer]:
+                            - generic [ref=f105e776]: 󰅂
+                          - paragraph [ref=f105e779]:
+                            - link "CHAPTER 65 PYROXYLIN (CELLULOSE NITRATE) PLASTICS" [ref=f105e780] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f105e781]:
+                        - generic [ref=f105e782]:
+                          - button "Chapter Item Pointer Icons CHAPTER 66 UNSTABLE (REACTIVE) MATERIALS" [ref=f105e784] [cursor=pointer]:
+                            - generic [ref=f105e785]: 󰅂
+                          - paragraph [ref=f105e788]:
+                            - link "CHAPTER 66 UNSTABLE (REACTIVE) MATERIALS" [ref=f105e789] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f105e790]:
+                        - generic [ref=f105e791]:
+                          - button "Chapter Item Pointer Icons CHAPTER 67 WATER-REACTIVE SOLIDS AND LIQUIDS" [ref=f105e793] [cursor=pointer]:
+                            - generic [ref=f105e794]: 󰅂
+                          - paragraph [ref=f105e797]:
+                            - link "CHAPTER 67 WATER-REACTIVE SOLIDS AND LIQUIDS" [ref=f105e798] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f105e799]:
+                        - generic [ref=f105e800]:
+                          - button "Chapter Item Pointer Icons CHAPTERS 68–79 RESERVED" [ref=f105e802] [cursor=pointer]
+                          - paragraph [ref=f105e804]:
+                            - link "CHAPTERS 68–79 RESERVED" [ref=f105e805] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f105e806]:
+                        - generic [ref=f105e807]:
+                          - button "Chapter Item Pointer Icons Part VI— Referenced Standards" [ref=f105e809] [cursor=pointer]:
+                            - generic [ref=f105e810]: 󰅂
+                          - paragraph [ref=f105e813]:
+                            - link "Part VI— Referenced Standards" [ref=f105e814] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f105e815]:
+                        - generic [ref=f105e816]:
+                          - button "Chapter Item Pointer Icons CHAPTER 80 REFERENCED STANDARDS" [ref=f105e818] [cursor=pointer]:
+                            - generic [ref=f105e819]: 󰅂
+                          - paragraph [ref=f105e822]:
+                            - link "CHAPTER 80 REFERENCED STANDARDS" [ref=f105e823] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f105e824]:
+                        - generic [ref=f105e825]:
+                          - button "Chapter Item Pointer Icons Part VII— Appendices" [ref=f105e827] [cursor=pointer]:
+                            - generic [ref=f105e828]: 󰅂
+                          - paragraph [ref=f105e831]:
+                            - link "Part VII— Appendices" [ref=f105e832] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f105e833]:
+                        - generic [ref=f105e834]:
+                          - button "Chapter Item Pointer Icons APPENDIX A BOARD OF APPEALS" [ref=f105e836] [cursor=pointer]:
+                            - generic [ref=f105e837]: 󰅂
+                          - paragraph [ref=f105e840]:
+                            - link "APPENDIX A BOARD OF APPEALS" [ref=f105e841] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f105e842]:
+                        - generic [ref=f105e843]:
+                          - button "Chapter Item Pointer Icons APPENDIX B FIRE-FLOW REQUIREMENTS FOR BUILDINGS" [ref=f105e845] [cursor=pointer]:
+                            - generic [ref=f105e846]: 󰅂
+                          - paragraph [ref=f105e849]:
+                            - link "APPENDIX B FIRE-FLOW REQUIREMENTS FOR BUILDINGS" [ref=f105e850] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f105e851]:
+                        - generic [ref=f105e852]:
+                          - button "Chapter Item Pointer Icons APPENDIX C FIRE HYDRANT LOCATIONS AND DISTRIBUTION" [ref=f105e854] [cursor=pointer]:
+                            - generic [ref=f105e855]: 󰅂
+                          - paragraph [ref=f105e858]:
+                            - link "APPENDIX C FIRE HYDRANT LOCATIONS AND DISTRIBUTION" [ref=f105e859] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f105e860]:
+                        - generic [ref=f105e861]:
+                          - button "Chapter Item Pointer Icons APPENDIX D FIRE APPARATUS ACCESS ROADS" [ref=f105e863] [cursor=pointer]:
+                            - generic [ref=f105e864]: 󰅂
+                          - paragraph [ref=f105e867]:
+                            - link "APPENDIX D FIRE APPARATUS ACCESS ROADS" [ref=f105e868] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f105e869]:
+                        - generic [ref=f105e870]:
+                          - button "Chapter Item Pointer Icons APPENDIX E HAZARD CATEGORIES" [ref=f105e872] [cursor=pointer]:
+                            - generic [ref=f105e873]: 󰅂
+                          - paragraph [ref=f105e876]:
+                            - link "APPENDIX E HAZARD CATEGORIES" [ref=f105e877] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f105e878]:
+                        - generic [ref=f105e879]:
+                          - button "Chapter Item Pointer Icons APPENDIX F HAZARD RANKING" [ref=f105e881] [cursor=pointer]:
+                            - generic [ref=f105e882]: 󰅂
+                          - paragraph [ref=f105e885]:
+                            - link "APPENDIX F HAZARD RANKING" [ref=f105e886] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f105e887]:
+                        - generic [ref=f105e888]:
+                          - button "Chapter Item Pointer Icons APPENDIX G CRYOGENIC FLUIDS—WEIGHT AND VOLUME EQUIVALENTS" [ref=f105e890] [cursor=pointer]:
+                            - generic [ref=f105e891]: 󰅂
+                          - paragraph [ref=f105e894]:
+                            - link "APPENDIX G CRYOGENIC FLUIDS—WEIGHT AND VOLUME EQUIVALENTS" [ref=f105e895] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f105e896]:
+                        - generic [ref=f105e897]:
+                          - button "Chapter Item Pointer Icons APPENDIX H HAZARDOUS MATERIALS MANAGEMENT PLAN (HMMP) AND HAZARDOUS MATERIALS INVENTORY STATEMENT (HMIS) INSTRUCTIONS" [ref=f105e899] [cursor=pointer]:
+                            - generic [ref=f105e900]: 󰅂
+                          - paragraph [ref=f105e903]:
+                            - link "APPENDIX H HAZARDOUS MATERIALS MANAGEMENT PLAN (HMMP) AND HAZARDOUS MATERIALS INVENTORY STATEMENT (HMIS) INSTRUCTIONS" [ref=f105e904] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f105e905]:
+                        - generic [ref=f105e906]:
+                          - button "Chapter Item Pointer Icons APPENDIX I FIRE PROTECTION SYSTEMS—NONCOMPLIANT CONDITIONS" [ref=f105e908] [cursor=pointer]:
+                            - generic [ref=f105e909]: 󰅂
+                          - paragraph [ref=f105e912]:
+                            - link "APPENDIX I FIRE PROTECTION SYSTEMS—NONCOMPLIANT CONDITIONS" [ref=f105e913] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f105e914]:
+                        - generic [ref=f105e915]:
+                          - button "Chapter Item Pointer Icons APPENDIX J BUILDING INFORMATION SIGN" [ref=f105e917] [cursor=pointer]:
+                            - generic [ref=f105e918]: 󰅂
+                          - paragraph [ref=f105e921]:
+                            - link "APPENDIX J BUILDING INFORMATION SIGN" [ref=f105e922] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f105e923]:
+                        - generic [ref=f105e924]:
+                          - button "Chapter Item Pointer Icons APPENDIX K CONSTRUCTION REQUIREMENTS FOR EXISTING AMBULATORY CARE FACILITIES" [ref=f105e926] [cursor=pointer]:
+                            - generic [ref=f105e927]: 󰅂
+                          - paragraph [ref=f105e930]:
+                            - link "APPENDIX K CONSTRUCTION REQUIREMENTS FOR EXISTING AMBULATORY CARE FACILITIES" [ref=f105e931] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f105e932]:
+                        - generic [ref=f105e933]:
+                          - button "Chapter Item Pointer Icons APPENDIX L REQUIREMENTS FOR FIREFIGHTER AIR REPLENISHMENT SYSTEMS" [ref=f105e935] [cursor=pointer]:
+                            - generic [ref=f105e936]: 󰅂
+                          - paragraph [ref=f105e939]:
+                            - link "APPENDIX L REQUIREMENTS FOR FIREFIGHTER AIR REPLENISHMENT SYSTEMS" [ref=f105e940] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f105e941]:
+                        - generic [ref=f105e942]:
+                          - button "Chapter Item Pointer Icons APPENDIX M HIGH-RISE BUILDINGS—RETROACTIVE AUTOMATIC SPRINKLER REQUIREMENT" [ref=f105e944] [cursor=pointer]:
+                            - generic [ref=f105e945]: 󰅂
+                          - paragraph [ref=f105e948]:
+                            - link "APPENDIX M HIGH-RISE BUILDINGS—RETROACTIVE AUTOMATIC SPRINKLER REQUIREMENT" [ref=f105e949] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f105e950]:
+                        - generic [ref=f105e951]:
+                          - button "Chapter Item Pointer Icons APPENDIX N INDOOR TRADE SHOWS AND EXHIBITIONS" [ref=f105e953] [cursor=pointer]:
+                            - generic [ref=f105e954]: 󰅂
+                          - paragraph [ref=f105e957]:
+                            - link "APPENDIX N INDOOR TRADE SHOWS AND EXHIBITIONS" [ref=f105e958] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f105e959]:
+                        - generic [ref=f105e960]:
+                          - button "Chapter Item Pointer Icons APPENDIX O VALET TRASH AND RECYCLING COLLECTION IN GROUP R-2 OCCUPANCIES" [ref=f105e962] [cursor=pointer]:
+                            - generic [ref=f105e963]: 󰅂
+                          - paragraph [ref=f105e966]:
+                            - link "APPENDIX O VALET TRASH AND RECYCLING COLLECTION IN GROUP R-2 OCCUPANCIES" [ref=f105e967] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f105e968]:
+                        - generic [ref=f105e969]:
+                          - button "Chapter Item Pointer Icons INDEX" [ref=f105e971] [cursor=pointer]
+                          - paragraph [ref=f105e973]:
+                            - link "INDEX" [ref=f105e974] [cursor=pointer]:
+                              - /url: javascript:void(0);
+              - generic [ref=f105e979]:
+                - generic [ref=f105e980]:
+                  - generic: 󰌷 󱞆 󰃄 󰆏 󰇙
+                  - generic [ref=f105e981]:
+                    - heading "CHAPTER 61 LIQUEFIED PETROLEUM GASES" [level=2] [ref=f105e982]
+                    - generic [ref=f105e983]:
+                      - paragraph [ref=f105e984]: "User notes:"
+                      - paragraph [ref=f105e985]:
+                        - generic [ref=f105e986]: "About this chapter: Chapter 61 provides requirements for the safe handling, storing and use of LP-gas to reduce the possibility of damage to containers, accidental releases of LP-gas, and exposure of flammable concentrations of LP-gas to ignition sources. LP-gas (notably propane) is well-known as a camping fuel for cooking, lighting, heating and refrigerating and also remains a popular standby fuel supply for auxiliary generators, as well as being widely used as an alternative motor vehicle fuel. Its characteristic as a clean-burning fuel has resulted in the addition of propane dispensers to service stations throughout the country. Dispensing LP-gas into motor vehicles is addressed by Chapter 23."
+                - generic [ref=f105e987]:
+                  - generic [ref=f105e988]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading [level=2] [ref=f105e989]:
+                      - text: SECTION 6101 GENERAL
+                      - paragraph [ref=f105e990]:
+                        - button "CDP" [ref=f105e994] [cursor=pointer]
+                  - generic [ref=f105e998]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading [level=3] [ref=f105e999]:
+                      - text: 6101.1 Scope.
+                      - paragraph [ref=f105e1000]:
+                        - button "CDP" [ref=f105e1004] [cursor=pointer]
+                    - generic [ref=f105e1007]: Storage, handling and transportation of liquefied petroleum gas (LP-gas) and the installation of LP-gas equipment pertinent to systems for such uses shall comply with this chapter and NFPA 58. Properties of LP-gases shall be determined in accordance with Appendix B of NFPA 58.
+                  - generic [ref=f105e1009]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading [level=3] [ref=f105e1010]:
+                      - text: 6101.2 Permits.
+                      - paragraph [ref=f105e1011]:
+                        - button "CDP" [ref=f105e1015] [cursor=pointer]
+                    - generic [ref=f105e1018]:
+                      - paragraph [ref=f105e1019]: Permits shall be required as set forth in Sections 105.5 and 105.6.
+                      - paragraph [ref=f105e1020]:
+                        - text: Distributors shall not fill an LP-gas container for which a permit is required unless a permit for installation has been issued for that location by the
+                        - generic [ref=f105e1021]: fire code official
+                        - text: .
+                  - generic [ref=f105e1023]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "6101.3 Construction documents." [level=3] [ref=f105e1024]
+                    - paragraph [ref=f105e1025]: Where a single LP-gas container is more than 2,000 gallons (7570 L) in water capacity or the aggregate water capacity of LP-gas containers is more than 4,000 gallons (15 140 L), the installer shall submit construction documents for such installation.
+                - generic [ref=f105e1026]:
+                  - generic [ref=f105e1027]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading [level=2] [ref=f105e1028]:
+                      - text: SECTION 6102 DEFINITIONS
+                      - paragraph [ref=f105e1029]:
+                        - button "CDP" [ref=f105e1033] [cursor=pointer]
+                  - generic [ref=f105e1037]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading [level=3] [ref=f105e1038]:
+                      - text: 6102.1 Definitions.
+                      - paragraph [ref=f105e1039]:
+                        - button "CDP" [ref=f105e1043] [cursor=pointer]
+                    - generic [ref=f105e1046]:
+                      - paragraph [ref=f105e1047]: "The following terms are defined in Chapter 2:"
+                      - paragraph [ref=f105e1048]:
+                        - generic [ref=f105e1049]: LIQUEFIED PETROLEUM GAS (LP-gas).
+                      - paragraph [ref=f105e1050]:
+                        - generic [ref=f105e1051]: LP-GAS CONTAINER.
+                - generic [ref=f105e1052]:
+                  - generic [ref=f105e1053]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "SECTION 6103 INSTALLATION OF EQUIPMENT" [level=2] [ref=f105e1054]
+                  - generic [ref=f105e1056]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "6103.1 General." [level=3] [ref=f105e1057]
+                    - generic [ref=f105e1058]:
+                      - text: LP-gas equipment shall be installed in accordance with the
+                      - generic [ref=f105e1059]: International Fuel Gas Code
+                      - text: and NFPA 58, except as otherwise provided in this chapter.
+                  - generic [ref=f105e1060]:
+                    - generic [ref=f105e1061]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "6103.2 Use of LP-gas containers in buildings." [level=3] [ref=f105e1062]
+                      - generic [ref=f105e1063]: The use of LP-gas containers in buildings shall be in accordance with Sections 6103.2.1 through 6103.2.2.
+                    - generic [ref=f105e1064]:
+                      - generic [ref=f105e1065]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading "6103.2.1 Portable containers." [level=4] [ref=f105e1066]
+                        - generic [ref=f105e1067]: Portable LP-gas containers, as defined in NFPA 58, shall not be used in buildings except as specified in NFPA 58 and Sections 6103.2.1.1 through 6103.2.1.7.
+                      - generic [ref=f105e1069]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading "6103.2.1.1 Use in basement, pit or similar location." [level=5] [ref=f105e1070]
+                        - generic [ref=f105e1071]:
+                          - paragraph [ref=f105e1072]:
+                            - text: LP-gas containers shall not be used in a basement, pit, above-grade underfloor space or similar location where heavier-than-air gas might collect unless such location is provided with an
+                            - generic [ref=f105e1073]: approved
+                            - text: means of ventilation.
+                          - paragraph [ref=f105e1075]:
+                            - generic [ref=f105e1076]: "Exception:"
+                            - text: Use with self-contained torch assemblies in accordance with Section 6103.2.1.6.
+                      - generic [ref=f105e1078]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading "6103.2.1.2 Construction and temporary heating." [level=5] [ref=f105e1079]
+                        - generic [ref=f105e1080]: Portable LP-gas containers are allowed to be used in buildings or areas of buildings undergoing construction or for temporary heating as set forth in Sections 6.22.4, 6.22.5 and 6.22.8 of NFPA 58.
+                      - generic [ref=f105e1082]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading "6103.2.1.3 Group F occupancies." [level=5] [ref=f105e1083]
+                        - paragraph [ref=f105e1084]: In Group F occupancies, portable LP-gas containers are allowed to be used to supply quantities necessary for processing, research or experimentation. Where manifolded, the aggregate water capacity of such containers shall not exceed 735 pounds (334 kg) per manifold. Where multiple manifolds of such containers are present in the same room, each manifold shall be separated from other manifolds by a distance of not less than 20 feet (6096 mm).
+                      - generic [ref=f105e1086]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading "6103.2.1.4 Research and experimentation." [level=5] [ref=f105e1087]
+                        - paragraph [ref=f105e1088]: In Group I occupancies and laboratories for educational use in Group B and E occupancies, portable LP-gas containers are allowed to be used for research and experimentation. Such containers shall not be used in classrooms. Such containers shall not exceed a 50-pound (23 kg) water capacity in occupancies used for educational purposes and shall not exceed a 12-pound (5 kg) water capacity in occupancies used for institutional purposes. Where more than one such container is present in the same room, each container shall be separated from other containers by a distance of not less than 20 feet (6096 mm).
+                      - generic [ref=f105e1090]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading "6103.2.1.5 Demonstration uses." [level=5] [ref=f105e1091]
+                        - paragraph [ref=f105e1092]: Portable LP-gas containers are allowed to be used temporarily for demonstrations and public exhibitions. Such containers shall not exceed a water capacity of 12 pounds (5 kg). Where more than one such container is present in the same room, each container shall be separated from other containers by a distance of not less than 20 feet (6096 mm).
+                      - generic [ref=f105e1094]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading "6103.2.1.6 Use with self-contained torch assemblies." [level=5] [ref=f105e1095]
+                        - paragraph [ref=f105e1096]: Portable LP-gas containers are allowed to be used to supply approved self-contained torch assemblies or similar appliances. Such containers shall not exceed a water capacity of 2.7 pounds (1.2 kg).
+                      - generic [ref=f105e1098]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading "6103.2.1.7 Use for food preparation." [level=5] [ref=f105e1099]
+                        - generic [ref=f105e1100]:
+                          - text: Where approved, listed LP-gas commercial food service appliances are allowed to be used for food-preparation within restaurants and in attended commercial food-catering operations in accordance with the
+                          - generic [ref=f105e1101]: International Fuel Gas Code
+                          - text: ", the"
+                          - generic [ref=f105e1102]: International Mechanical Code
+                          - text: and NFPA 58.
+                    - generic [ref=f105e1104]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "6103.2.2 Industrial vehicles and floor maintenance machines." [level=4] [ref=f105e1105]
+                      - generic [ref=f105e1106]: LP-gas containers on industrial vehicles and floor maintenance machines shall comply with Sections 11.11 and 11.12 of NFPA 58.
+                  - generic [ref=f105e1108]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "6103.3 Location of equipment and piping." [level=3] [ref=f105e1109]
+                    - generic [ref=f105e1110]:
+                      - text: Equipment and piping shall not be installed in locations where such equipment and piping is prohibited by the
+                      - generic [ref=f105e1111]: International Fuel Gas Code
+                      - text: .
+                - generic [ref=f105e1112]:
+                  - generic [ref=f105e1113]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "SECTION 6104 LOCATION OF LP-GAS CONTAINERS" [level=2] [ref=f105e1114]
+                  - generic [ref=f105e1116]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "6104.1 General." [level=3] [ref=f105e1117]
+                    - generic [ref=f105e1118]: The storage and handling of LP-gas and the installation and maintenance of related equipment shall comply with NFPA 58 and be subject to the approval of the fire code official, except as provided in this chapter.
+                  - generic [ref=f105e1120]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading [level=3] [ref=f105e1121]:
+                      - text: 6104.2 Maximum capacity within established limits.
+                      - paragraph [ref=f105e1122]:
+                        - button "INSIGHTS" [ref=f105e1126] [cursor=pointer]
+                    - paragraph [ref=f105e1129]:
+                      - text: For the protection of heavily populated or congested areas,
+                      - insertion [ref=f105e1130]: storage of liquified petroleum gas shall not exceed an aggregate capacity in any one installation of 2,000 gallons (7570 L) within
+                      - text: the limits established by law
+                      - insertion [ref=f105e1131]: as set forth in the fire code adoption ordinance or other regulation adopted by the jurisdiction
+                      - text: .
+                    - generic [ref=f105e1132]:
+                      - generic [ref=f105e1133]: "Exception:"
+                      - text: In particular installations, this capacity limit shall be determined by the fire code official, after consideration of special features such as topographical conditions, nature of occupancy, and proximity to buildings, capacity of proposed LP-gas containers, degree of fire protection to be provided and capabilities of the local fire department.
+                    - button [ref=f105e1137] [cursor=pointer]:
+                      - generic [ref=f105e1139]:
+                        - generic [ref=f105e1140]: 󰅂
+                        - text: INSIGHTS (2)
+                  - generic [ref=f105e1141]:
+                    - generic [ref=f105e1142]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "6104.3 Container location." [level=3] [ref=f105e1143]
+                      - generic [ref=f105e1144]: LP-gas containers shall be located with respect to buildings and lot lines of adjoining property that can be built on, in accordance with Table 6104.3.
+                    - figure [ref=f105e1145]:
+                      - generic [ref=f105e1146]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - generic [ref=f105e1147]:
+                          - paragraph [ref=f105e1148]: TABLE 6104.3
+                          - paragraph [ref=f105e1149]: LOCATION OF LP-GAS CONTAINERS
+                        - table [ref=f105e1150]:
+                          - rowgroup [ref=f105e1151]:
+                            - row [ref=f105e1152]:
+                              - cell "LP-GAS CONTAINER CAPACITY (water gallons)" [ref=f105e1153]:
+                                - generic [ref=f105e1154]:
+                                  - text: LP-GAS CONTAINER CAPACITY
+                                  - generic [ref=f105e1155]: (water gallons)
+                              - cell [ref=f105e1156]:
+                                - generic [ref=f105e1157]:
+                                  - text: MINIMUM SEPARATION BETWEEN LP-GAS CONTAINERS AND BUILDINGS, PUBLIC WAYS
+                                  - superscript [ref=f105e1158]: g
+                                  - text: OR LOT LINES OF ADJOINING PROPERTY THAT CAN BE BUILT ON
+                              - cell "MINIMUM SEPARATION BETWEEN LP-GAS CONTAINERSb, c (feet)" [ref=f105e1159]:
+                                - generic [ref=f105e1160]:
+                                  - text: MINIMUM SEPARATION BETWEEN LP-GAS CONTAINERS
+                                  - superscript [ref=f105e1161]: b, c
+                                  - generic [ref=f105e1162]: (feet)
+                            - row [ref=f105e1163]:
+                              - cell "Mounded or underground LP-gas containersa (feet)" [ref=f105e1164]:
+                                - generic [ref=f105e1165]:
+                                  - text: Mounded or underground LP-gas containers
+                                  - superscript [ref=f105e1166]: a
+                                  - generic [ref=f105e1167]: (feet)
+                              - cell "Above-ground LP-gas containersb (feet)" [ref=f105e1168]:
+                                - generic [ref=f105e1169]:
+                                  - text: Above-ground LP-gas containers
+                                  - superscript [ref=f105e1170]: b
+                                  - generic [ref=f105e1171]: (feet)
+                            - row [ref=f105e1172]:
+                              - cell [ref=f105e1173]:
+                                - text: Less than 125
+                                - superscript [ref=f105e1174]: c, d
+                              - cell "10" [ref=f105e1175]
+                              - cell [ref=f105e1176]:
+                                - text: "5"
+                                - superscript [ref=f105e1177]: e
+                              - cell "None" [ref=f105e1178]
+                            - row [ref=f105e1179]:
+                              - cell "125 to 250" [ref=f105e1180]
+                              - cell "10" [ref=f105e1181]
+                              - cell "10" [ref=f105e1182]
+                              - cell "None" [ref=f105e1183]
+                            - row [ref=f105e1184]:
+                              - cell "251 to 500" [ref=f105e1185]
+                              - cell "10" [ref=f105e1186]
+                              - cell "10" [ref=f105e1187]
+                              - cell "3" [ref=f105e1188]
+                            - row [ref=f105e1189]:
+                              - cell "501 to 2,000" [ref=f105e1190]
+                              - cell "10" [ref=f105e1191]
+                              - cell [ref=f105e1192]:
+                                - text: "25"
+                                - superscript [ref=f105e1193]: e, f
+                              - cell "3" [ref=f105e1194]
+                            - row [ref=f105e1195]:
+                              - cell "2,001 to 30,000" [ref=f105e1196]
+                              - cell "50" [ref=f105e1197]
+                              - cell "50" [ref=f105e1198]
+                              - cell "5" [ref=f105e1199]
+                            - row [ref=f105e1200]:
+                              - cell "30,001 to 70,000" [ref=f105e1201]
+                              - cell "50" [ref=f105e1202]
+                              - cell "75" [ref=f105e1203]
+                              - cell "(0.25 of sum of diameters of adjacent LP-gas containers)" [ref=f105e1204]
+                            - row [ref=f105e1205]:
+                              - cell "70,001 to 90,000" [ref=f105e1206]
+                              - cell "50" [ref=f105e1207]
+                              - cell "100" [ref=f105e1208]
+                            - row [ref=f105e1209]:
+                              - cell "90,001 to 120,000" [ref=f105e1210]
+                              - cell "50" [ref=f105e1211]
+                              - cell "125" [ref=f105e1212]
+                        - generic [ref=f105e1213]:
+                          - paragraph [ref=f105e1214]: "For SI: 1 foot = 304.8 mm, 1 gallon = 3.785 L."
+                          - list [ref=f105e1217]:
+                            - listitem [ref=f105e1218]:
+                              - paragraph [ref=f105e1219]:
+                                - generic [ref=f105e1220]: a.
+                                - text: Minimum distance for underground LP-gas containers shall be measured from the pressure relief device and the filling or liquid-level gauge vent connection at the container, except that all parts of an underground LP-gas container shall be not less than 10 feet from a building or lot line of adjoining property that can be built on.
+                            - listitem [ref=f105e1221]:
+                              - paragraph [ref=f105e1222]:
+                                - generic [ref=f105e1223]: b.
+                                - text: For other than installations in which the overhanging structure is 50 feet or more above the relief-valve discharge outlet. In applying the distance between buildings and ASME LP-gas containers with a water capacity of 125 gallons or more, not less than 50 percent of this horizontal distance shall also apply to all portions of the building that project more than 5 feet from the building wall and that are higher than the relief valve discharge outlet. This horizontal distance shall be measured from a point determined by projecting the outside edge of such overhanging structure vertically downward to grade or other level on which the LP-gas container is installed. Distances to the building wall shall be not less than those prescribed in this table.
+                            - listitem [ref=f105e1224]:
+                              - paragraph [ref=f105e1225]:
+                                - generic [ref=f105e1226]: c.
+                                - text: Where underground multicontainer installations are composed of individual LP-gas containers having a water capacity of 125 gallons or more, such containers shall be installed so as to provide access at their ends or sides to facilitate working with cranes or hoists.
+                            - listitem [ref=f105e1227]:
+                              - paragraph [ref=f105e1228]:
+                                - generic [ref=f105e1229]: d.
+                                - text: At a consumer site, if the aggregate water capacity of a multiple-container installation, comprised of individual LP-gas containers having a water capacity of less than 125 gallons, is 500 gallons or more, the minimum distance shall comply with the appropriate portion of this table, applying the aggregate capacity rather than the capacity per LP-gas container. If more than one such installation is made, each installation shall be separated from other installations by not less than 25 feet. Minimum distances between LP-gas containers need not be applied.
+                            - listitem [ref=f105e1230]:
+                              - paragraph [ref=f105e1231]:
+                                - generic [ref=f105e1232]: e.
+                                - text: "The following shall apply to above-ground containers installed alongside buildings:"
+                              - list [ref=f105e1233]:
+                                - listitem [ref=f105e1234]:
+                                  - paragraph [ref=f105e1235]:
+                                    - generic [ref=f105e1236]: "1."
+                                    - text: LP-gas containers of less than a 125-gallon water capacity are allowed without a separation distance where in compliance with Items 2, 3 and 4.
+                                - listitem [ref=f105e1237]:
+                                  - paragraph [ref=f105e1238]:
+                                    - generic [ref=f105e1239]: "2."
+                                    - text: Department of Transportation (DOTn) specification LP-gas containers shall be located and installed so that the discharge from the container pressure relief device is not less than 3 feet horizontally from building openings below the level of such discharge and shall not be beneath buildings unless the space is well ventilated to the outside and is not enclosed for more than 50 percent of its perimeter. The discharge from LP-gas container pressure relief devices shall be located not less than 5 feet from exterior sources of ignition, openings into direct-vent (sealed combustion system) appliances or mechanical ventilation air intakes.
+                                - listitem [ref=f105e1240]:
+                                  - paragraph [ref=f105e1241]:
+                                    - generic [ref=f105e1242]: "3."
+                                    - text: ASME LP-gas containers of less than a 125-gallon water capacity shall be located and installed such that the discharge from pressure relief devices shall not terminate in or beneath buildings and shall be located not less than 5 feet horizontally from building openings below the level of such discharge and not less than 5 feet from exterior sources of ignition, openings into direct vent (sealed combustion system) appliances, or mechanical ventilation air intakes.
+                                - listitem [ref=f105e1243]:
+                                  - paragraph [ref=f105e1244]:
+                                    - generic [ref=f105e1245]: "4."
+                                    - text: The filling connection and the vent from liquid-level gauges on either DOTn or ASME LP-gas containers filled at the point of installation shall be not less than 10 feet from exterior sources of ignition, openings into direct vent (sealed combustion system) appliances or mechanical ventilation air intakes.
+                            - listitem [ref=f105e1246]:
+                              - paragraph [ref=f105e1247]:
+                                - generic [ref=f105e1248]: f.
+                                - text: This distance is allowed to be reduced to not less than 10 feet for a single LP-gas container of 1,200-gallon water capacity or less, provided that such container is not less than 25 feet from other LP-gas containers of more than 125-gallon water capacity.
+                            - listitem [ref=f105e1249]:
+                              - paragraph [ref=f105e1250]:
+                                - generic [ref=f105e1251]: g.
+                                - text: Above-ground LP-gas containers with a water capacity of 2,000 gallons or less shall be separated from public ways by a distance of not less than 5 feet. Containers with a water capacity greater than 2,000 gallons shall be separated from public ways in accordance with this table.
+                    - generic [ref=f105e1253]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "6104.3.1 Installation on roof prohibited." [level=4] [ref=f105e1254]
+                      - paragraph [ref=f105e1255]: LP-gas containers used in stationary installations shall not be located on the roofs of buildings.
+                    - generic [ref=f105e1257]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading [level=4] [ref=f105e1258]:
+                        - text: 6104.3.2 Special hazards.
+                        - paragraph [ref=f105e1259]:
+                          - button "CDP" [ref=f105e1263] [cursor=pointer]
+                      - generic [ref=f105e1266]: LP-gas containers shall be located with respect to special hazards including, but not limited to, above-ground flammable or combustible liquid tanks, oxygen or gaseous hydrogen containers, flooding or electric power lines as specified in Section 6.5.3 of NFPA 58.
+                  - generic [ref=f105e1268]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "6104.4 Multiple LP-gas container installations." [level=3] [ref=f105e1269]
+                    - generic [ref=f105e1270]:
+                      - paragraph [ref=f105e1271]: "Multiple LP-gas container installations with a total water storage capacity of more than 180,000 gallons (681.3 kL) [150,000-gallon (567.8 kL) LP-gas capacity] shall be subdivided into groups containing not more than 180,000 gallons (681.3 kL) in each group. Such groups shall be separated by a distance of not less than 50 feet (15 240 mm), unless the containers are protected in accordance with one of the following:"
+                      - list [ref=f105e1273]:
+                        - listitem [ref=f105e1274]:
+                          - paragraph [ref=f105e1275]:
+                            - generic [ref=f105e1276]: "1."
+                            - text: Mounded in an approved manner.
+                        - listitem [ref=f105e1277]:
+                          - paragraph [ref=f105e1278]:
+                            - generic [ref=f105e1279]: "2."
+                            - text: Protected with approved insulation on areas that are subject to impingement of ignited gas from pipelines or other leakage.
+                        - listitem [ref=f105e1280]:
+                          - paragraph [ref=f105e1281]:
+                            - generic [ref=f105e1282]: "3."
+                            - text: Protected by fire walls of approved construction.
+                        - listitem [ref=f105e1283]:
+                          - paragraph [ref=f105e1284]:
+                            - generic [ref=f105e1285]: "4."
+                            - text: Protected by an approved system for application of water as specified in Table 6.5.1.2 of NFPA 58.
+                        - listitem [ref=f105e1286]:
+                          - paragraph [ref=f105e1287]:
+                            - generic [ref=f105e1288]: "5."
+                            - text: Protected by other approved means.
+                      - paragraph [ref=f105e1289]: Where one of these forms of protection is provided, the separation shall be not less than 25 feet (7620 mm) between LP-gas container groups.
+                - generic [ref=f105e1290]:
+                  - generic [ref=f105e1291]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "SECTION 6105 PROHIBITED USE OF LP-GAS" [level=2] [ref=f105e1292]
+                  - generic [ref=f105e1294]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "6105.1 Nonapproved equipment." [level=3] [ref=f105e1295]
+                    - paragraph [ref=f105e1296]: LP-gas shall not be used for the purpose of operating devices or equipment unless such device or equipment is approved for use with LP-gas.
+                  - generic [ref=f105e1298]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "6105.2 Release to the atmosphere." [level=3] [ref=f105e1299]
+                    - generic [ref=f105e1300]: LP-gas shall not be released to the atmosphere, except in accordance with Section 7.3 of NFPA 58.
+                - generic [ref=f105e1301]:
+                  - generic [ref=f105e1302]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "SECTION 6106 DISPENSING AND OVERFILLING" [level=2] [ref=f105e1303]
+                  - generic [ref=f105e1305]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "6106.1 Attendants." [level=3] [ref=f105e1306]
+                    - paragraph [ref=f105e1307]: Dispensing of LP-gas shall be performed by a qualified attendant.
+                  - generic [ref=f105e1309]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "6106.2 Overfilling." [level=3] [ref=f105e1310]
+                    - generic [ref=f105e1311]: LP-gas containers shall not be filled or maintained with LP-gas in excess of either the volume determined using the fixed liquid-level gauge installed in accordance with the manufacturer’s specifications and in accordance with Section 5.9.5 of NFPA 58 or the weight determined by the required percentage of the water capacity marked on the container. Portable LP-gas containers shall not be refilled unless equipped with an overfilling prevention device (OPD) where required by Section 5.9.3 of NFPA 58.
+                  - generic [ref=f105e1313]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "6106.3 Dispensing locations." [level=3] [ref=f105e1314]
+                    - generic [ref=f105e1315]: The point of transfer of LP-gas from one LP-gas container to another shall be separated from exposures as specified in NFPA 58.
+                - generic [ref=f105e1316]:
+                  - generic [ref=f105e1317]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "SECTION 6107 SAFETY PRECAUTIONS AND DEVICES" [level=2] [ref=f105e1318]
+                  - generic [ref=f105e1320]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "6107.1 Safety devices." [level=3] [ref=f105e1321]
+                    - paragraph [ref=f105e1322]: Safety devices on LP-gas containers, equipment and systems shall not be tampered with or made ineffective.
+                  - generic [ref=f105e1324]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading [level=3] [ref=f105e1325]:
+                      - text: 6107.2 Smoking and other sources of ignition.
+                      - paragraph [ref=f105e1326]:
+                        - button "CDP" [ref=f105e1330] [cursor=pointer]
+                    - generic [ref=f105e1333]:
+                      - paragraph [ref=f105e1334]: “No Smoking” signs complying with Section 310 shall be posted where required by the fire code official. Smoking within 25 feet (7620 mm) of a point of transfer, while filling operations are in progress at LP-gas containers or vehicles, shall be prohibited.
+                      - paragraph [ref=f105e1335]: Control of other sources of ignition shall comply with Chapter 3 of this code and Section 6.25 of NFPA 58.
+                  - generic [ref=f105e1337]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading [level=3] [ref=f105e1338]:
+                      - text: 6107.3 Clearance to combustibles.
+                      - paragraph [ref=f105e1339]:
+                        - button "CDP" [ref=f105e1343] [cursor=pointer]
+                    - paragraph [ref=f105e1346]: Weeds, grass, brush, trash and other combustible materials shall be kept not less than 10 feet (3048 mm) from LP-gas tanks or containers.
+                  - generic [ref=f105e1348]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "6107.4 Protecting containers from vehicles." [level=3] [ref=f105e1349]
+                    - generic [ref=f105e1350]: Where exposed to vehicular damage due to proximity to alleys, driveways or parking areas, LP-gas containers, regulators and piping shall be protected in accordance with NFPA 58.
+                - generic [ref=f105e1351]:
+                  - generic [ref=f105e1352]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "SECTION 6108 FIRE PROTECTION" [level=2] [ref=f105e1353]
+                  - generic [ref=f105e1355]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading [level=3] [ref=f105e1356]:
+                      - text: 6108.1 General.
+                      - paragraph [ref=f105e1357]:
+                        - button "CDP" [ref=f105e1361] [cursor=pointer]
+                    - generic [ref=f105e1364]: Fire protection shall be provided for installations having LP-gas storage containers with a water capacity of more than 4,000 gallons (15 140 L), as required by Section 6.29 of NFPA 58.
+                  - generic [ref=f105e1366]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "6108.2 Portable fire extinguishers." [level=3] [ref=f105e1367]
+                    - generic [ref=f105e1368]: Portable fire extinguishers complying with Section 906 shall be provided as specified in NFPA 58.
+                - generic [ref=f105e1369]:
+                  - generic [ref=f105e1370]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "SECTION 6109 STORAGE OF PORTABLE LP-GAS CONTAINERS AWAITING USE OR RESALE" [level=2] [ref=f105e1371]
+                  - generic [ref=f105e1373]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "6109.1 General." [level=3] [ref=f105e1374]
+                    - generic [ref=f105e1375]:
+                      - paragraph [ref=f105e1376]: Storage of portable LP-gas containers of 1,000 pounds (454 kg) or less, whether filled, partially filled or empty, at consumer sites or distribution points, and for resale by dealers or resellers shall comply with Sections 6109.2 through 6109.15.1.
+                      - generic [ref=f105e1377]:
+                        - paragraph [ref=f105e1378]:
+                          - generic [ref=f105e1379]: "Exceptions:"
+                        - list [ref=f105e1381]:
+                          - listitem [ref=f105e1382]:
+                            - paragraph [ref=f105e1383]:
+                              - generic [ref=f105e1384]: "1."
+                              - text: LP-gas containers that have not previously been in LP-gas service.
+                          - listitem [ref=f105e1385]:
+                            - paragraph [ref=f105e1386]:
+                              - generic [ref=f105e1387]: "2."
+                              - text: LP-gas containers at distribution plants.
+                          - listitem [ref=f105e1388]:
+                            - paragraph [ref=f105e1389]:
+                              - generic [ref=f105e1390]: "3."
+                              - text: LP-gas containers at consumer sites or distribution points, which are connected for use.
+                  - generic [ref=f105e1392]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "6109.2 Exposure hazards." [level=3] [ref=f105e1393]
+                    - paragraph [ref=f105e1394]: LP-gas containers in storage shall be located in a manner that minimizes exposure to excessive temperature rise, physical damage or tampering.
+                  - generic [ref=f105e1396]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "6109.3 Position." [level=3] [ref=f105e1397]
+                    - paragraph [ref=f105e1398]: LP-gas containers in storage having individual water capacity greater than 2.7 pounds (1.2 kg) [nominal 1-pound (0.454 kg) LP-gas capacity] shall be positioned with the pressure relief valve in direct communication with the vapor space of the container.
+                  - generic [ref=f105e1400]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "6109.4 Separation from means of egress." [level=3] [ref=f105e1401]
+                    - generic [ref=f105e1402]: LP-gas containers stored in buildings in accordance with Sections 6109.9 and 6109.11 shall not be located near exit access doors, exits, stairways or in areas normally used, or intended to be used, as a means of egress.
+                  - generic [ref=f105e1404]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "6109.5 Quantity." [level=3] [ref=f105e1405]
+                    - generic [ref=f105e1406]: Empty LP-gas containers that have been in LP-gas service shall be considered as full containers for the purpose of determining the maximum quantities of LP-gas allowed in Sections 6109.9 and 6109.11.
+                  - generic [ref=f105e1408]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "6109.6 Storage on roofs." [level=3] [ref=f105e1409]
+                    - paragraph [ref=f105e1410]: LP-gas containers that are not connected for use shall not be stored on roofs.
+                  - generic [ref=f105e1412]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "6109.7 Storage in basement, pit or similar location." [level=3] [ref=f105e1413]
+                    - paragraph [ref=f105e1414]: LP-gas containers shall not be stored in a basement, pit or similar location where heavier-than-air gas might collect. LP-gas containers shall not be stored in above-grade underfloor spaces or basements unless such location is provided with an approved means of ventilation.
+                    - generic [ref=f105e1415]:
+                      - generic [ref=f105e1416]: "Exception:"
+                      - text: Department of Transportation (DOTn) specification cylinders with a maximum water capacity of 2.7 pounds (1.2 kg) for use in completely self-contained hand torches and similar applications. The quantity of LP-gas shall not exceed 20 pounds (9 kg).
+                  - generic [ref=f105e1418]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "6109.8 Protection of valves on LP-gas containers in storage." [level=3] [ref=f105e1419]
+                    - generic [ref=f105e1420]: LP-gas DOTn cylinder valves shall be protected by screw-on-type caps or collars that shall be securely in place on all containers stored regardless of whether they are full, partially full or empty. Container and tank outlet valves shall be closed or plugged.
+                  - generic [ref=f105e1422]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "6109.9 Storage within buildings open to the public." [level=3] [ref=f105e1423]
+                    - generic [ref=f105e1424]: Department of Transportation (DOTn) specification cylinders with maximum water capacity of 2.7 pounds (1.2 kg) used in completely self-contained hand torches and similar applications are allowed to be stored or displayed in a building open to the public. The quantity of LP-gas shall not exceed 200 pounds (91 kg) except as provided in Section 6109.11.
+                  - generic [ref=f105e1425]:
+                    - generic [ref=f105e1426]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "6109.10 Storage within buildings not open to the public." [level=3] [ref=f105e1427]
+                      - generic [ref=f105e1428]: The maximum quantity allowed in one storage location in buildings not open to the public, such as industrial buildings, shall not exceed a water capacity of 735 pounds (334 kg) [nominal 300 pounds (136 kg) of LP-gas]. Where additional storage locations are required on the same floor within the same building, they shall be separated by not less than 300 feet (91 440 mm). Storage beyond these limitations shall comply with Section 6109.11.
+                    - generic [ref=f105e1430]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "6109.10.1 Quantities on equipment and vehicles." [level=4] [ref=f105e1431]
+                      - generic [ref=f105e1432]: LP-gas containers carried as part of service equipment on highway mobile vehicles need not be considered in the total storage capacity in Section 6109.10, provided that such vehicles are stored in private garages and do not carry more than three LP-gas containers with a total aggregate LP-gas capacity not exceeding 100 pounds (45.4 kg) per vehicle. LP-gas container valves shall be closed.
+                  - generic [ref=f105e1433]:
+                    - generic [ref=f105e1434]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "6109.11 Storage within rooms used for gas manufacturing." [level=3] [ref=f105e1435]
+                      - generic [ref=f105e1436]: Storage within buildings or rooms used for gas manufacturing, gas storage, gas-air mixing and vaporization, and compressors not associated with liquid transfer shall comply with Sections 6109.11.1 and 6109.11.2.
+                    - generic [ref=f105e1438]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "6109.11.1 Quantity limits." [level=4] [ref=f105e1439]
+                      - paragraph [ref=f105e1440]: The maximum quantity of LP-gas shall be 10,000 pounds (4540 kg).
+                    - generic [ref=f105e1442]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading [level=4] [ref=f105e1443]:
+                        - text: 6109.11.2 Construction.
+                        - paragraph [ref=f105e1444]:
+                          - button "CDP" [ref=f105e1448] [cursor=pointer]
+                      - generic [ref=f105e1451]:
+                        - paragraph [ref=f105e1452]:
+                          - text: The construction of such buildings and rooms shall comply with requirements for Group H occupancies in the
+                          - generic [ref=f105e1453]: International Building Code
+                          - text: ", Chapter 10 of NFPA 58 and both of the following:"
+                        - list [ref=f105e1455]:
+                          - listitem [ref=f105e1456]:
+                            - paragraph [ref=f105e1457]:
+                              - generic [ref=f105e1458]: "1."
+                              - text: Adequate vents shall be provided to the outside at both top and bottom, located not less than 5 feet (1524 mm) from building openings.
+                          - listitem [ref=f105e1459]:
+                            - paragraph [ref=f105e1460]:
+                              - generic [ref=f105e1461]: "2."
+                              - text: The entire area shall be classified for the purposes of ignition source control in accordance with Section 6.25 of NFPA 58.
+                  - generic [ref=f105e1462]:
+                    - generic [ref=f105e1463]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading [level=3] [ref=f105e1464]:
+                        - text: 6109.12 Location of storage outside of buildings.
+                        - paragraph [ref=f105e1465]:
+                          - button "INSIGHTS" [ref=f105e1469] [cursor=pointer]
+                      - generic [ref=f105e1472]: Storage outside of buildings of LP-gas containers awaiting use, resale or part of a cylinder exchange program shall be located in accordance with Table 6109.12.
+                      - button [ref=f105e1476] [cursor=pointer]:
+                        - generic [ref=f105e1478]:
+                          - generic [ref=f105e1479]: 󰅂
+                          - text: INSIGHTS (2)
+                    - figure [ref=f105e1480]:
+                      - generic [ref=f105e1481]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - generic [ref=f105e1482]:
+                          - paragraph [ref=f105e1483]: TABLE 6109.12
+                          - paragraph [ref=f105e1484]: SEPARATION FROM EXPOSURES OF LP-GAS CONTAINERS AWAITING USE, RESALE OR EXCHANGE STORED OUTSIDE OF BUILDINGS
+                        - table [ref=f105e1485]:
+                          - rowgroup [ref=f105e1486]:
+                            - row [ref=f105e1487]:
+                              - cell "QUANTITY OF LP-GAS STORED (pounds)" [ref=f105e1488]
+                              - cell "MINIMUM SEPARATION DISTANCE FROM STORED LP-GAS CYLINDERS TO (feet):" [ref=f105e1489]
+                            - row [ref=f105e1490]:
+                              - cell [ref=f105e1491]:
+                                - generic [ref=f105e1492]:
+                                  - text: Nearest important building or group of buildings or line of adjoining property that
+                                  - insertion [ref=f105e1493]: has the potential to be
+                                  - text: built on
+                              - cell "Line of adjoining property occupied by schools, places of religious worship, hospitals, athletic fields or other points of public gathering; busy thoroughfares; or sidewalks" [ref=f105e1494]
+                              - cell "LP-gas dispensing station" [ref=f105e1495]
+                              - cell "Doorway or opening to a building with two or more means of egress" [ref=f105e1496]
+                              - cell "Doorway or opening to a building with one means of egress" [ref=f105e1497]
+                              - cell "Combustible materials" [ref=f105e1498]
+                              - cell "Motor vehicle fuel dispenser" [ref=f105e1499]
+                            - row [ref=f105e1500]:
+                              - cell "720 or less" [ref=f105e1501]
+                              - cell "0" [ref=f105e1502]
+                              - cell "0" [ref=f105e1503]
+                              - cell "5" [ref=f105e1504]
+                              - cell "5" [ref=f105e1505]
+                              - cell "10" [ref=f105e1506]
+                              - cell "10" [ref=f105e1507]
+                              - cell "20" [ref=f105e1508]
+                            - row [ref=f105e1509]:
+                              - cell "721–2,500" [ref=f105e1510]
+                              - cell "0" [ref=f105e1511]
+                              - cell "10" [ref=f105e1512]
+                              - cell "10" [ref=f105e1513]
+                              - cell "5" [ref=f105e1514]
+                              - cell "10" [ref=f105e1515]
+                              - cell "10" [ref=f105e1516]
+                              - cell "20" [ref=f105e1517]
+                            - row [ref=f105e1518]:
+                              - cell "2,501–6,000" [ref=f105e1519]
+                              - cell "10" [ref=f105e1520]
+                              - cell "10" [ref=f105e1521]
+                              - cell "10" [ref=f105e1522]
+                              - cell "10" [ref=f105e1523]
+                              - cell "10" [ref=f105e1524]
+                              - cell "10" [ref=f105e1525]
+                              - cell "20" [ref=f105e1526]
+                            - row [ref=f105e1527]:
+                              - cell "6,001–10,000" [ref=f105e1528]
+                              - cell "20" [ref=f105e1529]
+                              - cell "20" [ref=f105e1530]
+                              - cell "20" [ref=f105e1531]
+                              - cell "20" [ref=f105e1532]
+                              - cell "20" [ref=f105e1533]
+                              - cell "10" [ref=f105e1534]
+                              - cell "20" [ref=f105e1535]
+                            - row [ref=f105e1536]:
+                              - cell "Over 10,000" [ref=f105e1537]
+                              - cell "25" [ref=f105e1538]
+                              - cell "25" [ref=f105e1539]
+                              - cell "25" [ref=f105e1540]
+                              - cell "25" [ref=f105e1541]
+                              - cell "25" [ref=f105e1542]
+                              - cell "10" [ref=f105e1543]
+                              - cell "20" [ref=f105e1544]
+                        - paragraph [ref=f105e1546]: "For SI: 1 foot = 304.8 mm, 1 pound = 0.454 kg."
+                  - generic [ref=f105e1548]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "6109.13 Protection of containers." [level=3] [ref=f105e1549]
+                    - generic [ref=f105e1550]:
+                      - paragraph [ref=f105e1551]: LP-gas containers shall be stored within a suitable enclosure or otherwise protected against tampering. Vehicle impact protection shall be provided as required by Section 6107.4.
+                      - paragraph [ref=f105e1553]:
+                        - generic [ref=f105e1554]: "Exception:"
+                        - text: Vehicle impact protection shall not be required for protection of LP-gas containers where the containers are kept in lockable, ventilated cabinets of metal construction.
+                  - generic [ref=f105e1556]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "6109.14 Alternative location and protection of storage." [level=3] [ref=f105e1557]
+                    - generic [ref=f105e1558]: Where the provisions of Sections 6109.12 and 6109.13 are impractical at construction sites, or at buildings or structures undergoing major renovation or repairs, the storage of containers shall be as required by the fire code official.
+                  - generic [ref=f105e1559]:
+                    - generic [ref=f105e1560]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "6109.15 LP-gas cylinder exchange for resale." [level=3] [ref=f105e1561]
+                      - generic [ref=f105e1562]:
+                        - paragraph [ref=f105e1563]: In addition to other applicable requirements of this chapter, facilities operating LP-gas cylinder exchange stations that are open to the public shall comply with the following requirements.
+                        - list [ref=f105e1565]:
+                          - listitem [ref=f105e1566]:
+                            - paragraph [ref=f105e1567]:
+                              - generic [ref=f105e1568]: "1."
+                              - text: Cylinders shall be secured in a lockable, ventilated metal cabinet or other approved enclosure.
+                          - listitem [ref=f105e1569]:
+                            - paragraph [ref=f105e1570]:
+                              - generic [ref=f105e1571]: "2."
+                              - text: Cylinders shall be available only by authorized personnel or by use of an automated exchange system in accordance with Section 6109.15.1.
+                          - listitem [ref=f105e1572]:
+                            - paragraph [ref=f105e1573]:
+                              - generic [ref=f105e1574]: "3."
+                              - text: A sign shall be posted on the entry door of the business operating the cylinder exchange stating “DO NOT BRING LP-GAS CYLINDERS INTO THE BUILDING” or similar approved wording.
+                          - listitem [ref=f105e1575]:
+                            - paragraph [ref=f105e1576]:
+                              - generic [ref=f105e1577]: "4."
+                              - text: An emergency contact information sign shall be posted within 10 feet (3048 mm) of the cylinder storage cabinet. The content, lettering, size, color and location of the required sign shall be as required by the fire code official.
+                    - generic [ref=f105e1579]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "6109.15.1 Automated cylinder exchange stations." [level=4] [ref=f105e1580]
+                      - generic [ref=f105e1581]:
+                        - paragraph [ref=f105e1582]: "Cylinder exchange stations that include an automated vending system for exchanging cylinders shall comply with the following additional requirements:"
+                        - list [ref=f105e1584]:
+                          - listitem [ref=f105e1585]:
+                            - paragraph [ref=f105e1586]:
+                              - generic [ref=f105e1587]: "1."
+                              - text: The vending system shall only permit access to a single cylinder per individual transaction.
+                          - listitem [ref=f105e1588]:
+                            - paragraph [ref=f105e1589]:
+                              - generic [ref=f105e1590]: "2."
+                              - text: Cabinets storing cylinders shall be designed such that cylinders can only be placed inside when they are oriented in the upright position.
+                          - listitem [ref=f105e1591]:
+                            - paragraph [ref=f105e1592]:
+                              - generic [ref=f105e1593]: "3."
+                              - text: Devices operating door releases for access to stored cylinders shall be permitted to be pneumatic, mechanical or electrically powered.
+                          - listitem [ref=f105e1594]:
+                            - paragraph [ref=f105e1595]:
+                              - generic [ref=f105e1596]: "4."
+                              - text: Electrical equipment inside of or within 5 feet (1524 mm) of a cabinet storing cylinders, including but not limited to electronics associated with vending operations, shall comply with the requirements for Class I, Division 2, equipment in accordance with NFPA 70.
+                          - listitem [ref=f105e1597]:
+                            - paragraph [ref=f105e1598]:
+                              - generic [ref=f105e1599]: "5."
+                              - text: A manual override control shall be permitted for use by authorized personnel. On newly installed cylinder exchange stations, the vending system shall not be capable of returning to automatic operation after a manual override until the system has been inspected and reset by authorized personnel.
+                          - listitem [ref=f105e1600]:
+                            - paragraph [ref=f105e1601]:
+                              - generic [ref=f105e1602]: "6."
+                              - text: Inspections shall be conducted by authorized personnel to verify that all cylinders are secured, access doors are closed and the station has no visible damage or obvious defects that necessitate placing the station out of service. The frequency of inspections shall be as specified by the fire code official.
+                - generic [ref=f105e1603]:
+                  - generic [ref=f105e1604]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "SECTION 6110 LP-GAS CONTAINERS NOT IN SERVICE" [level=2] [ref=f105e1605]
+                  - generic [ref=f105e1607]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "6110.1 Removed from service." [level=3] [ref=f105e1608]
+                    - generic [ref=f105e1609]:
+                      - paragraph [ref=f105e1610]: "LP-gas containers whose use has been discontinued shall comply with all of the following:"
+                      - list [ref=f105e1612]:
+                        - listitem [ref=f105e1613]:
+                          - paragraph [ref=f105e1614]:
+                            - generic [ref=f105e1615]: "1."
+                            - text: Be disconnected from appliance piping.
+                        - listitem [ref=f105e1616]:
+                          - paragraph [ref=f105e1617]:
+                            - generic [ref=f105e1618]: "2."
+                            - text: Have LP-gas container outlets, except relief valves, closed or plugged.
+                        - listitem [ref=f105e1619]:
+                          - paragraph [ref=f105e1620]:
+                            - generic [ref=f105e1621]: "3."
+                            - text: Be positioned with the relief valve in direct communication with the LP-gas container vapor space.
+                  - generic [ref=f105e1623]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "6110.2 Removal from site." [level=3] [ref=f105e1624]
+                    - generic [ref=f105e1625]: LP-gas containers discontinued from service shall be removed from the site.
+                - generic [ref=f105e1626]:
+                  - generic [ref=f105e1627]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "SECTION 6111 PARKING AND GARAGING OF LP-GAS TANK VEHICLES" [level=2] [ref=f105e1628]
+                  - generic [ref=f105e1630]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "6111.1 General." [level=3] [ref=f105e1631]
+                    - generic [ref=f105e1632]:
+                      - paragraph [ref=f105e1633]: Parking of LP-gas tank vehicles shall comply with Sections 6111.2 and 6111.3.
+                      - paragraph [ref=f105e1635]:
+                        - generic [ref=f105e1636]: "Exception:"
+                        - text: In cases of accident, breakdown or other emergencies, LP-gas tank vehicles are allowed to be parked and left unattended at any location while the operator is obtaining assistance.
+                  - generic [ref=f105e1637]:
+                    - generic [ref=f105e1638]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "6111.2 Unattended parking." [level=3] [ref=f105e1639]
+                      - generic [ref=f105e1640]: The unattended parking of LP-gas tank vehicles shall be in accordance with Sections 6111.2.1 and 6111.2.2.
+                    - generic [ref=f105e1642]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "6111.2.1 Near residential, educational and institutional occupancies and other high-risk areas." [level=4] [ref=f105e1643]
+                      - paragraph [ref=f105e1644]: LP-gas tank vehicles shall not be left unattended at any time on residential streets or within 500 feet (152 m) of a residential area, apartment or hotel complex, educational facility, hospital or care facility. Tank vehicles shall not be left unattended at any other place that would, in the opinion of the fire code official, pose an extreme life hazard.
+                    - generic [ref=f105e1646]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "6111.2.2 Durations exceeding 1 hour." [level=4] [ref=f105e1647]
+                      - paragraph [ref=f105e1648]: "LP-gas tank vehicles parked at any one point for longer than 1 hour shall be located as follows:"
+                      - list [ref=f105e1650]:
+                        - listitem [ref=f105e1651]:
+                          - paragraph [ref=f105e1652]:
+                            - generic [ref=f105e1653]: "1."
+                            - text: Off public streets, highways, public avenues or public alleys.
+                        - listitem [ref=f105e1654]:
+                          - paragraph [ref=f105e1655]:
+                            - generic [ref=f105e1656]: "2."
+                            - text: Inside of a bulk plant.
+                        - listitem [ref=f105e1657]:
+                          - paragraph [ref=f105e1658]:
+                            - generic [ref=f105e1659]: "3."
+                            - text: At other approved locations not less than 50 feet (15 240 mm) from buildings other than those approved for the storage or servicing of such vehicles.
+                  - generic [ref=f105e1661]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "6111.3 Garaging." [level=3] [ref=f105e1662]
+                    - generic [ref=f105e1663]: Garaging of LP-gas tank vehicles shall be as specified in NFPA 58. Vehicles with LP-gas fuel systems are allowed to be stored or serviced in garages as specified in Section 11.14 of NFPA 58.
+          - generic [ref=f105e1665]:
+            - generic [ref=f105e1666]:
+              - img "ICC logo" [ref=f105e1668]
+              - generic [ref=f105e1671]:
+                - paragraph [ref=f105e1672]: Subscribe to the Building Safety Journal
+                - link "Subscribe" [ref=f105e1673] [cursor=pointer]:
+                  - /url: https://www.iccsafe.org/about/periodicals-and-newsroom/subscribe/
+            - list [ref=f105e1675]:
+              - listitem [ref=f105e1676]:
+                - paragraph [ref=f105e1677]: ICC Family of Solutions
+                - list [ref=f105e1678]:
+                  - listitem [ref=f105e1679]:
+                    - link "Link opens www.iccsafe.org in a new tab" [ref=f105e1680] [cursor=pointer]:
+                      - /url: https://www.iccsafe.org/
+                      - img "International Code Council" [ref=f105e1681]
+                  - listitem [ref=f105e1682]:
+                    - link "Link opens www.icc-es.org in a new tab" [ref=f105e1683] [cursor=pointer]:
+                      - /url: https://www.icc-es.org/?__hstc=22899940.a03d9668dbc8b2be4a7a7b71c84bf731.1787655890191.1787810192927.1787813329197.5&__hssc=22899940.15.1787813329197&__hsfp=1cb5933a36e09bbdfc81538866f4e7a9
+                      - img "ICC Evaluation Service" [ref=f105e1684]
+                  - listitem [ref=f105e1685]:
+                    - link "Link opens www.iasonline.org in a new tab" [ref=f105e1686] [cursor=pointer]:
+                      - /url: https://www.iasonline.org/?__hstc=22899940.a03d9668dbc8b2be4a7a7b71c84bf731.1787655890191.1787810192927.1787813329197.5&__hssc=22899940.15.1787813329197&__hsfp=1cb5933a36e09bbdfc81538866f4e7a9
+                      - img "International Accreditation Service" [ref=f105e1687]
+                  - listitem [ref=f105e1688]:
+                    - link "Link opens www.generalcode.com in a new tab" [ref=f105e1689] [cursor=pointer]:
+                      - /url: https://www.generalcode.com/?__hstc=22899940.a03d9668dbc8b2be4a7a7b71c84bf731.1787655890191.1787810192927.1787813329197.5&__hssc=22899940.15.1787813329197&__hsfp=1cb5933a36e09bbdfc81538866f4e7a9
+                      - img "General Code" [ref=f105e1690]
+                  - listitem [ref=f105e1691]:
+                    - link "Link opens skghoshassociates.com in a new tab" [ref=f105e1692] [cursor=pointer]:
+                      - /url: https://skghoshassociates.com/?__hstc=22899940.a03d9668dbc8b2be4a7a7b71c84bf731.1787655890191.1787810192927.1787813329197.5&__hssc=22899940.15.1787813329197&__hsfp=1cb5933a36e09bbdfc81538866f4e7a9
+                      - img "S. K. Ghosh Associates LLC" [ref=f105e1693]
+                  - listitem [ref=f105e1694]:
+                    - link "Link opens www.icc-nta.org in a new tab" [ref=f105e1695] [cursor=pointer]:
+                      - /url: https://www.icc-nta.org/?__hstc=22899940.a03d9668dbc8b2be4a7a7b71c84bf731.1787655890191.1787810192927.1787813329197.5&__hssc=22899940.15.1787813329197&__hsfp=1cb5933a36e09bbdfc81538866f4e7a9
+                      - img "ICC NTA" [ref=f105e1696]
+                  - listitem [ref=f105e1697]:
+                    - link "Link opens www.resilientalliance.org in a new tab" [ref=f105e1698] [cursor=pointer]:
+                      - /url: http://www.resilientalliance.org/?__hstc=22899940.a03d9668dbc8b2be4a7a7b71c84bf731.1787655890191.1787810192927.1787813329197.5&__hssc=22899940.15.1787813329197&__hsfp=1cb5933a36e09bbdfc81538866f4e7a9
+                      - img "Alliance for National & Community Resilience" [ref=f105e1699]
+                  - listitem [ref=f105e1700]:
+                    - link "Link opens www.iccsafe.org in a new tab" [ref=f105e1701] [cursor=pointer]:
+                      - /url: https://www.iccsafe.org/products-and-services/icc-community-development-solutions/
+                      - img "ICC Community Development Solutions" [ref=f105e1702]
+                  - listitem [ref=f105e1703]:
+                    - link "Link opens www.amlegal.com in a new tab" [ref=f105e1704] [cursor=pointer]:
+                      - /url: https://www.amlegal.com/
+                      - img "American Legal Publishing" [ref=f105e1705]
+              - listitem [ref=f105e1706]:
+                - paragraph [ref=f105e1707]: Connect With Us
+                - list [ref=f105e1708]:
+                  - listitem [ref=f105e1709]:
+                    - link "Link opens www.facebook.com in a new tab" [ref=f105e1710] [cursor=pointer]:
+                      - /url: https://www.facebook.com/pages/International-Code-Council/122907857740822
+                      - generic [ref=f105e1711]: 󰈌
+                  - listitem [ref=f105e1712]:
+                    - link "Link opens www.linkedin.com in a new tab" [ref=f105e1713] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/company/31134
+                      - generic [ref=f105e1714]: 󰌻
+                  - listitem [ref=f105e1715]:
+                    - link "Link opens www.youtube.com in a new tab" [ref=f105e1716] [cursor=pointer]:
+                      - /url: https://www.youtube.com/user/ICCMEDIA
+                      - generic [ref=f105e1717]: 󰗃
+                  - listitem [ref=f105e1718]:
+                    - link "Link opens twitter.com in a new tab" [ref=f105e1719] [cursor=pointer]:
+                      - /url: https://twitter.com/IntlCodeCouncil
+                  - listitem [ref=f105e1721]:
+                    - link "Link opens www.flickr.com in a new tab" [ref=f105e1722] [cursor=pointer]:
+                      - /url: https://www.flickr.com/photos/internationalcodecouncil/
+            - list [ref=f105e1725]:
+              - listitem [ref=f105e1726]:
+                - link "Link opens www.iccsafe.org in a new tab" [ref=f105e1727] [cursor=pointer]:
+                  - /url: https://www.iccsafe.org/about/icc-online-privacy-policy/
+                  - text: Privacy Policy
+              - listitem [ref=f105e1728]:
+                - link "Link opens www.iccsafe.org in a new tab" [ref=f105e1729] [cursor=pointer]:
+                  - /url: https://www.iccsafe.org/about/terms-of-use/
+                  - text: Terms of Use
+              - listitem [ref=f105e1730]:
+                - link "Link opens www.iccsafe.org in a new tab" [ref=f105e1731] [cursor=pointer]:
+                  - /url: https://www.iccsafe.org/about/contact-icc/
+                  - text: Contact Us
+              - listitem [ref=f105e1732]:
+                - link "Link opens www.iccsafe.org in a new tab" [ref=f105e1733] [cursor=pointer]:
+                  - /url: https://www.iccsafe.org/content/accessibility/
+                  - text: Accessibility Policy
+            - paragraph [ref=f105e1735]: COPYRIGHT © 2026 INTERNATIONAL CODE COUNCIL, INC. ALL RIGHTS RESERVED.
+      - generic: 󰗖
+      - generic: 󰂜
+    - document: 󰀦 󰋼

@@ -1,0 +1,280 @@
+- generic [active] [ref=f28e1]:
+  - alertdialog "Cookie Consent Prompt" [ref=f28e2]:
+    - generic [ref=f28e4]:
+      - generic [ref=f28e5]:
+        - text: We use essential cookies to make our site work. With your consent, we may also use non-essential cookies to improve user experience, personalize content, and analyze website traffic. For these reasons, we may share your site usage data with our analytics partners. By clicking “Accept,” you agree to our website's cookie use as described in our
+        - button "Cookie Policy" [ref=f28e6] [cursor=pointer]
+        - text: . You can change your cookie settings at any time by clicking “
+        - button "Preferences" [ref=f28e7] [cursor=pointer]
+        - text: .”
+      - generic [ref=f28e8]:
+        - button "Preferences" [ref=f28e9] [cursor=pointer]
+        - button "Accept" [ref=f28e10] [cursor=pointer]
+  - banner [ref=f28e11]:
+    - article [ref=f28e12]:
+      - link "Skip to Main Content" [ref=f28e13] [cursor=pointer]:
+        - /url: "#scroll-to-main-content"
+      - button "Open main menu" [ref=f28e14] [cursor=pointer]
+      - link "Home" [ref=f28e15] [cursor=pointer]:
+        - /url: https://www.iccsafe.org/
+        - figure "International Code Council" [ref=f28e16]:
+          - img "International Code Council Logo" [ref=f28e17]
+          - generic:
+            - heading "International Code Council" [level=1]
+      - list [ref=f28e18]:
+        - listitem [ref=f28e19]:
+          - button "Open Family of Solutions menu" [ref=f28e20] [cursor=pointer]
+        - listitem [ref=f28e21]:
+          - button "Open Search" [ref=f28e22] [cursor=pointer]
+        - listitem [ref=f28e23]:
+          - button "Sign In Sign In" [ref=f28e24] [cursor=pointer]: Sign In   Sign In
+  - separator [ref=f28e25]
+  - main [ref=f28e26]:
+    - article [ref=f28e27]:
+      - generic [ref=f28e28]:
+        - heading "Exam Catalog" [level=1] [ref=f28e37]
+        - navigation [ref=f28e48]:
+          - link "Skip menu" [ref=f28e49] [cursor=pointer]:
+            - /url: "#nav-menu"
+          - list [ref=f28e50]:
+            - listitem [ref=f28e51]:
+              - link "Home" [ref=f28e52] [cursor=pointer]:
+                - /url: https://www.iccsafe.org/professional-development/certifications-and-testing/credentialing/
+            - listitem [ref=f28e53]:
+              - checkbox "Open submenu" [ref=f28e54] [cursor=pointer]
+              - link "Certifications" [ref=f28e55] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=f28e56]:
+              - checkbox "Open submenu" [ref=f28e57] [cursor=pointer]
+              - link "Exam Resources" [ref=f28e58] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=f28e59]:
+              - link "Contractor Trades" [ref=f28e60] [cursor=pointer]:
+                - /url: https://www.iccsafe.org/credentialing/contractor-trades/
+            - listitem [ref=f28e61]:
+              - link "Maintain/Renew" [ref=f28e62] [cursor=pointer]:
+                - /url: https://www.iccsafe.org/credentialing/maintain-renew/
+            - listitem [ref=f28e63]:
+              - checkbox "Open submenu" [ref=f28e64] [cursor=pointer]
+              - link "More Resources" [ref=f28e65] [cursor=pointer]:
+                - /url: "#"
+        - generic [ref=f28e76]:
+          - paragraph [ref=f28e77]:
+            - text: "The International Code Council offers a wide range of examinations. They are grouped by type:"
+            - link "National" [ref=f28e78] [cursor=pointer]:
+              - /url: https://www.iccsafe.org/wp-content/uploads/Current-Certification-Exams-National-Exams.pdf
+            - text: ","
+            - link "State" [ref=f28e79] [cursor=pointer]:
+              - /url: https://www.iccsafe.org/wp-content/uploads/Current-Certification-Exams-State-Exams.pdf
+            - text: ","
+            - link "UST/AST" [ref=f28e80] [cursor=pointer]:
+              - /url: https://www.iccsafe.org/wp-content/uploads/Current-Certification-Exams-UST-AST-Exams.pdf
+            - text: ","
+            - link "International" [ref=f28e81] [cursor=pointer]:
+              - /url: https://www.iccsafe.org/wp-content/uploads/Current-Certification-Exams-International-Exams.pdf
+            - text: ", and"
+            - link "Contractor/Trades" [ref=f28e82] [cursor=pointer]:
+              - /url: https://www.iccsafe.org/wp-content/uploads/Current-Contractor-Exams-National-Exams.pdf
+            - text: .
+          - separator [ref=f28e83]
+          - paragraph [ref=f28e84]:
+            - strong [ref=f28e85]:
+              - emphasis [ref=f28e86]: ICC Credentialing recommends preparing for the exam prior to purchase.
+          - paragraph [ref=f28e87]:
+            - emphasis [ref=f28e88]: To prepare for your exam, review
+            - emphasis [ref=f28e89]: "detailed exam information to include:"
+            - emphasis [ref=f28e90]: approved references,
+            - emphasis [ref=f28e91]: exam content outline, and
+            - emphasis [ref=f28e92]: DC for Exams (if applicable). Exams which offer the DC for Exams feature, will be noted in red text within the Scope section.
+            - emphasis [ref=f28e93]
+          - paragraph [ref=f28e94]:
+            - emphasis [ref=f28e95]:
+              - text: Read more about how to use the Exam Catalog
+              - link "here" [ref=f28e96] [cursor=pointer]:
+                - /url: "#collapse1"
+              - text: .
+          - separator [ref=f28e97]
+          - paragraph [ref=f28e98]:
+            - strong [ref=f28e99]:
+              - emphasis [ref=f28e100]: ICC Members receive discounted pricing on examinations.
+          - paragraph [ref=f28e101]:
+            - emphasis [ref=f28e102]:
+              - text: Not an ICC member yet?
+              - link "Join" [ref=f28e103] [cursor=pointer]:
+                - /url: https://www.iccsafe.org/membership/about-membership/
+            - emphasis [ref=f28e104]: today!
+        - generic [ref=f28e114]:
+          - generic [ref=f28e116]:
+            - heading "Catalog Search" [level=3] [ref=f28e117]
+            - generic [ref=f28e118]:
+              - generic [ref=f28e120]:
+                - generic [ref=f28e121]: "Type :"
+                - combobox "Type :" [ref=f28e122]:
+                  - option "All" [selected]
+                  - option "International"
+                  - option "Contractor/Trades"
+                  - option "National Certification"
+                  - option "State Certification"
+                  - option "UST/AST"
+                  - option "CLA - Assessment"
+              - generic [ref=f28e124]:
+                - generic [ref=f28e125]: "Category/Trade :"
+                - text: 
+                - combobox "Category/Trade :" [ref=f28e126]:
+                  - option "All" [selected]
+                  - option "Boiler/Operating Engineer"
+                  - option "Building"
+                  - option "CALGreen"
+                  - option "Certified Building Official"
+                  - option "Certified Fire Marshal"
+                  - option "Code Enforcement"
+                  - option "Commercial Inspector"
+                  - option "Electrical"
+                  - option "Energy Conservation"
+                  - option "Fire"
+                  - option "General Plans Examiner"
+                  - option "Green Building"
+                  - option "Legacy & State"
+                  - option "Misc/Specialty"
+                  - option "Modular"
+                  - option "NAFED"
+                  - option "National - UST/AST"
+                  - option "PMG"
+                  - option "Residential Inspector"
+                  - option "Roofing"
+                  - option "Special Inspector"
+                  - option "State-specific - UST/AST"
+            - generic [ref=f28e127]:
+              - textbox "Search by Exam title" [ref=f28e130]
+              - generic [ref=f28e132]:
+                - button "Search" [ref=f28e133] [cursor=pointer]
+                - button "Reset" [ref=f28e134] [cursor=pointer]
+          - text: 
+        - generic [ref=f28e138]:
+          - generic [ref=f28e143]:
+            - generic [ref=f28e147]:
+              - heading "Start Your Journey" [level=2] [ref=f28e148]
+              - paragraph [ref=f28e149]: Learn everything you need to know about before, during and after the exam.
+            - link "Learn More" [ref=f28e153] [cursor=pointer]:
+              - /url: https://www.iccsafe.org/credentialing/exam-overview
+          - generic [ref=f28e159]:
+            - generic [ref=f28e163]:
+              - heading "Admin Rules and Policies" [level=2] [ref=f28e164]
+              - paragraph [ref=f28e165]: Be sure to review all rules and policies before exam day.
+            - link "Learn More" [ref=f28e169] [cursor=pointer]:
+              - /url: https://www.iccsafe.org/credentialing/admin-rules/
+        - generic [ref=f28e178]:
+          - heading "Questions? Contact Us" [level=3] [ref=f28e179]
+          - paragraph [ref=f28e180]:
+            - text: "ICC Credentialing Email:"
+            - link "customersuccess@iccsafe.org" [ref=f28e181] [cursor=pointer]:
+              - /url: mailto:customersuccess@iccsafe.org
+            - text: "Phone: 1-888-ICC-SAFE (422-7233) ext. 0"
+          - generic [ref=f28e182]:
+            - paragraph [ref=f28e183]:
+              - strong [ref=f28e184]: Certification Policies
+            - paragraph [ref=f28e185]:
+              - emphasis [ref=f28e186]: ICC understands the importance of impartiality in carrying out our certification activities, managing conflict of interest, and ensuring the objectivity of our certification activities.
+            - paragraph [ref=f28e187]:
+              - emphasis [ref=f28e188]:
+                - text: "To learn more about our certification and education policies, please read the following:"
+                - link "Council Policy 45" [ref=f28e189] [cursor=pointer]:
+                  - /url: https://www.iccsafe.org/wp-content/uploads/CP45-14.pdf
+                - text: ","
+                - link "CC Rules of Procedure" [ref=f28e190] [cursor=pointer]:
+                  - /url: https://www.iccsafe.org/wp-content/uploads/CC-Rules-of-Procedure.pdf
+                - text: ","
+                - link "Records Release" [ref=f28e191] [cursor=pointer]:
+                  - /url: https://www.iccsafe.org/wp-content/uploads/RecordsPolicy.pdf
+                - text: ", and"
+                - link "ICC Credentialing Compliance Principles" [ref=f28e192] [cursor=pointer]:
+                  - /url: https://www.iccsafe.org/wp-content/uploads/ICC-Credentialing-Compliance-Principles.Jan2025.pdf
+                - text: .
+  - contentinfo [ref=f28e193]:
+    - generic [ref=f28e194]:
+      - figure "International Code Council" [ref=f28e195]:
+        - img "International Code Council" [ref=f28e196]
+      - article [ref=f28e197]:
+        - heading "Subscribe to the Building Safety Journal" [level=2] [ref=f28e198]
+        - link "Subscribe" [ref=f28e199] [cursor=pointer]:
+          - /url: /about/periodicals-and-newsroom/subscribe/
+      - article [ref=f28e200]:
+        - heading "Connect with Us" [level=2] [ref=f28e201]
+        - list [ref=f28e202]:
+          - listitem [ref=f28e203]:
+            - link "LinkedIn" [ref=f28e204] [cursor=pointer]:
+              - /url: //www.linkedin.com/company/31134
+          - listitem [ref=f28e205]:
+            - link "Facebook" [ref=f28e206] [cursor=pointer]:
+              - /url: //www.facebook.com/pages/International-Code-Council/122907857740822?ref=ts
+          - listitem [ref=f28e207]:
+            - link "X" [ref=f28e208] [cursor=pointer]:
+              - /url: //twitter.com/IntlCodeCouncil
+          - listitem [ref=f28e209]:
+            - link "YouTube" [ref=f28e210] [cursor=pointer]:
+              - /url: //www.youtube.com/user/ICCMEDIA
+          - listitem [ref=f28e211]:
+            - link "Instagram" [ref=f28e212] [cursor=pointer]:
+              - /url: https://www.instagram.com/intlcodecouncil/
+    - generic [ref=f28e213]:
+      - heading "oneICC" [level=2] [ref=f28e214]
+      - list [ref=f28e215]:
+        - listitem [ref=f28e216]:
+          - link "Link opens iccsafe.org in a new tab" [ref=f28e217] [cursor=pointer]:
+            - /url: https://iccsafe.org/
+            - figure [ref=f28e218]:
+              - img "International Code Council" [ref=f28e219]
+        - listitem [ref=f28e220]:
+          - link "Link opens //icc-es.org/ in a new tab" [ref=f28e221] [cursor=pointer]:
+            - /url: //icc-es.org/
+            - figure [ref=f28e222]:
+              - img "ICC Evaluation Service" [ref=f28e223]
+        - listitem [ref=f28e224]:
+          - link "Link opens //www.iasonline.org/ in a new tab" [ref=f28e225] [cursor=pointer]:
+            - /url: //www.iasonline.org/
+            - figure [ref=f28e226]:
+              - img "International Accreditation Service" [ref=f28e227]
+        - listitem [ref=f28e228]:
+          - link "Link opens //www.generalcode.com/ in a new tab" [ref=f28e229] [cursor=pointer]:
+            - /url: //www.generalcode.com/
+            - figure [ref=f28e230]:
+              - img "General Code" [ref=f28e231]
+        - listitem [ref=f28e232]:
+          - link "Link opens //skghoshassociates.com/ in a new tab" [ref=f28e233] [cursor=pointer]:
+            - /url: //skghoshassociates.com/
+            - figure [ref=f28e234]:
+              - img "S. K. Gosh Associates" [ref=f28e235]
+        - listitem [ref=f28e236]:
+          - link "Link opens //www.icc-nta.org/ in a new tab" [ref=f28e237] [cursor=pointer]:
+            - /url: //www.icc-nta.org/
+            - figure [ref=f28e238]:
+              - img "ICC NTA" [ref=f28e239]
+        - listitem [ref=f28e240]:
+          - link "Link opens https://www.resilientalliance.org/ in a new tab" [ref=f28e241] [cursor=pointer]:
+            - /url: https://www.resilientalliance.org/
+            - figure [ref=f28e242]:
+              - img "Alliance for National & Community Resilience" [ref=f28e243]
+        - listitem [ref=f28e244]:
+          - link "Link opens https://icc-cds.com in a new tab" [ref=f28e245] [cursor=pointer]:
+            - /url: https://icc-cds.com
+            - figure [ref=f28e246]:
+              - img "ICC Community Development" [ref=f28e247]
+        - listitem [ref=f28e248]:
+          - link "Link opens //www.amlegal.com/ in a new tab" [ref=f28e249] [cursor=pointer]:
+            - /url: //www.amlegal.com/
+            - figure [ref=f28e250]:
+              - img "American Legal Publishing" [ref=f28e251]
+      - navigation [ref=f28e252]:
+        - list [ref=f28e254]:
+          - listitem [ref=f28e255]:
+            - link "Privacy Policy" [ref=f28e256] [cursor=pointer]:
+              - /url: /about/icc-online-privacy-policy/
+          - listitem [ref=f28e257]:
+            - link "Terms of Use" [ref=f28e258] [cursor=pointer]:
+              - /url: /about/terms-of-use/
+          - listitem [ref=f28e259]:
+            - link "Contact Us" [ref=f28e260] [cursor=pointer]:
+              - /url: /about/contact-icc/
+          - listitem [ref=f28e261]:
+            - link "Accessibility Policy" [ref=f28e262] [cursor=pointer]:
+              - /url: /content/accessibility/

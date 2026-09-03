@@ -2,7 +2,7 @@
 Ch 8 "Code Navigation Maps" — CodePass Book 1 (ICC Fire Inspector I, Exam 66, 2024
 edition), Task 11. This is Part 3, the book's flagship differentiator: timed
 find-the-section drills across the three permitted references (2024 IFC, 2024 IBC,
-IFSTA "Fire Inspection and Code Enforcement," 8th ed.). HIGHEST copyright-risk chapter
+IFSTA "Fire Inspection and Code Enforcement," 9th ed.). HIGHEST copyright-risk chapter
 in the book — every drill's payload is a LOCATION claim, never reproduced code content.
 
 COPYRIGHT: no IFC/IBC/IFSTA text, table, or figure reproduced anywhere in this file.
@@ -20,7 +20,7 @@ content. HOWEVER: these specific numbers were drafted from general, long-stable 
 structural knowledge, NOT from a verified copy of the actual 2024 IFC/IBC text sitting
 in this repo (no such corpus exists here). Every single chapter-number claim in this
 file is therefore tagged [VERIFY] and MUST be confirmed by Task 14 against the real
-2024 IFC, 2024 IBC, and IFSTA 8th ed. before publish, via SME-PUNCHLIST-LOCATIONS.md
+2024 IFC, 2024 IBC, and IFSTA 9th ed. before publish, via SME-PUNCHLIST-LOCATIONS.md
 (does not exist yet as of this task — Task 14 creates it per CONVENTIONS.md's
 SME-PUNCHLIST workflow section, which calls for a dedicated LOCATIONS file once claims
 exceed roughly 30 rows; this chapter alone produces 70). IFSTA topic references are
@@ -64,7 +64,7 @@ scenarios, not claims); tags sit only on the answer-key line per CONVENTIONS.md
 
 # Chapter 8 · Code Navigation Maps
 
-Exam 66 is fully open book. That single fact changes what "studying" means for this exam. You are not being tested on whether you memorized a table of fire-resistance ratings or an occupant-load factor — you have the 2024 IFC, the 2024 IBC, and IFSTA's *Fire Inspection and Code Enforcement*, 8th edition, sitting in front of you the entire time. You are being tested on whether you can take a messy field scenario, strip it down to the actual code question buried inside it, and land on the right page of the right reference before the clock runs out. Sixty questions, two hours — that is two minutes per question on average, and a chunk of that time gets eaten by reading the scenario itself. The candidates who pass this exam comfortably are not the ones who read the fastest. They are the ones who never have to search twice.
+Exam 66 is fully open book. That single fact changes what "studying" means for this exam. You are not being tested on whether you memorized a table of fire-resistance ratings or an occupant-load factor — you have the 2024 IFC, the 2024 IBC, and IFSTA's *Fire Inspection and Code Enforcement*, 9th edition, sitting in front of you the entire time. You are being tested on whether you can take a messy field scenario, strip it down to the actual code question buried inside it, and land on the right page of the right reference before the clock runs out. Sixty questions, two hours — that is two minutes per question on average, and a chunk of that time gets eaten by reading the scenario itself. The candidates who pass this exam comfortably are not the ones who read the fastest. They are the ones who never have to search twice.
 
 This chapter is a set of practice reps for exactly that skill. Every drill below hands you a realistic inspection fact pattern and asks you to identify where the answer would live — which of the three references, which chapter or topic area within it, and how you'd actually get there under time pressure. None of these drills ask you to recite a rule. None of them have four multiple-choice options to pick from. The "answer" is a navigation path: document, chapter or topic area, the search term you'd use, and one line of reasoning for why that's where the topic sits. That is deliberate — this is the one skill on Exam 66 that a memorized fact can't substitute for, and it's the skill most open-book candidates never deliberately practice before test day.
 
@@ -76,7 +76,7 @@ Each of your three references was built around a different organizing question, 
 
 **The 2024 IBC organizes around "what was this building designed and built to be."** Its chapters open with occupancy classification (what KIND of building or space this is, under the code's definitions), then move into allowable size tied to construction type, then run through a series of chapters on specific building-design features — fire and smoke protection features, interior finishes, fire protection and life-safety systems, means of egress as a designed capacity and layout problem, accessibility — before continuing into more purely structural and building-systems material. If your scenario is about how a building was classified, how it was supposed to be built, or what its design was required to provide, the IBC is usually your first stop — even though the IFC circles back to touch several of the same topics from the compliance-maintenance side.
 
-**IFSTA's *Fire Inspection and Code Enforcement*, 8th edition, organizes around the inspector's job, not around either code's topic list.** It opens with the administrative and legal side of the profession — how to write up findings, respond to a complaint, correspond through an appeal, testify or otherwise participate in a legal proceeding — material that has no direct chapter-and-section home in either code because it's about the inspector's own process, not the building's. From there it moves into inspection technique organized by what an inspector is actually looking at (occupancy, construction, egress, systems, hazardous materials), covering much of the same subject matter as the two codes but explained in narrative, field-practice language rather than code language. Treat IFSTA as the reference that answers "how do I actually verify this in the field and how do I document what I find," where the codes answer "what is the requirement."
+**IFSTA's *Fire Inspection and Code Enforcement*, 9th edition, organizes around the inspector's job, not around either code's topic list.** It opens with the administrative and legal side of the profession — how to write up findings, respond to a complaint, correspond through an appeal, testify or otherwise participate in a legal proceeding — material that has no direct chapter-and-section home in either code because it's about the inspector's own process, not the building's. From there it moves into inspection technique organized by what an inspector is actually looking at (occupancy, construction, egress, systems, hazardous materials), covering much of the same subject matter as the two codes but explained in narrative, field-practice language rather than code language. Treat IFSTA as the reference that answers "how do I actually verify this in the field and how do I document what I find," where the codes answer "what is the requirement."
 
 ## 8.2 A Repeatable Lookup Workflow
 
@@ -250,11 +250,11 @@ Seventy drills follow, organized by the same four domains the rest of this book 
 
 **Drill 1:** 2024 IFC Ch. 1 (Scope and Administration) → notice-of-violation format and content; find via index "notice, violation" or the administration chapter's table of contents; administrative process for enforcement documents sits in the administration chapter of the code being enforced, not in a topic-specific chapter. [VERIFY]
 
-**Drill 2:** IFSTA *Fire Inspection and Code Enforcement*, 8th ed. — inquiry-response / public-communication topic area; find via the book's own table of contents under inspector communication practice; how to field a public inquiry is inspector-process guidance, which is IFSTA's organizing subject, not a code requirement. [VERIFY]
+**Drill 2:** IFSTA *Fire Inspection and Code Enforcement*, 9th ed. — inquiry-response / public-communication topic area; find via the book's own table of contents under inspector communication practice; how to field a public inquiry is inspector-process guidance, which is IFSTA's organizing subject, not a code requirement. [VERIFY]
 
-**Drill 3:** IFSTA *Fire Inspection and Code Enforcement*, 8th ed. — inspection-report content and structure topic area; find via table of contents under report writing; report format is professional practice guidance, not a numbered code section in either code. [VERIFY]
+**Drill 3:** IFSTA *Fire Inspection and Code Enforcement*, 9th ed. — inspection-report content and structure topic area; find via table of contents under report writing; report format is professional practice guidance, not a numbered code section in either code. [VERIFY]
 
-**Drill 4:** 2024 IBC Ch. 3 (Use and Occupancy Classification) → start from the table of contents since the topic (occupancy classification) is already known; classification of an unfamiliar occupancy type is a design/definitional question the IBC organizes around. [VERIFY]
+**Drill 4:** 2024 IBC Ch. 3 (Occupancy Classification and Use) → start from the table of contents since the topic (occupancy classification) is already known; classification of an unfamiliar occupancy type is a design/definitional question the IBC organizes around. [VERIFY]
 
 **Drill 5:** 2024 IFC Ch. 1 (Scope and Administration) → permit identification provisions; find via index "permits, required"; which work requires a permit is defined administratively, alongside inspection authority. [VERIFY]
 
@@ -264,13 +264,13 @@ Seventy drills follow, organized by the same four domains the rest of this book 
 
 **Drill 8:** 2024 IBC Ch. 5 (General Building Heights and Areas) → mezzanine design review provisions; find via index "mezzanine"; a mezzanine's allowable size and design sit with the height/area chapter, not the administration chapter. [VERIFY]
 
-**Drill 9:** IFSTA *Fire Inspection and Code Enforcement*, 8th ed. — recordkeeping topic area, cross-referenced against the IFC administration chapter's records-retention language; find via table of contents under inspection department recordkeeping. [VERIFY]
+**Drill 9:** IFSTA *Fire Inspection and Code Enforcement*, 9th ed. — recordkeeping topic area, cross-referenced against the IFC administration chapter's records-retention language; find via table of contents under inspection department recordkeeping. [VERIFY]
 
-**Drill 10:** IFSTA *Fire Inspection and Code Enforcement*, 8th ed. — complaint-handling topic area; find via table of contents under public complaints; intake and follow-up procedure is inspector-process guidance rather than a defined code section. [VERIFY]
+**Drill 10:** IFSTA *Fire Inspection and Code Enforcement*, 9th ed. — complaint-handling topic area; find via table of contents under public complaints; intake and follow-up procedure is inspector-process guidance rather than a defined code section. [VERIFY]
 
-**Drill 11:** IFSTA *Fire Inspection and Code Enforcement*, 8th ed. — appeals correspondence topic area, cross-referenced against the IFC administration chapter's board-of-appeals provisions; find via index "appeals" in the IFC first, then the IFSTA narrative chapter for response practice. [VERIFY]
+**Drill 11:** IFSTA *Fire Inspection and Code Enforcement*, 9th ed. — appeals correspondence topic area, cross-referenced against the IFC administration chapter's means-of-appeals provisions at 2024 IFC Section 112 (Section 113 in the 2024 IBC); find via index "appeals" in the IFC first, then the IFSTA narrative chapter for response practice. [VERIFY]
 
-**Drill 12:** IFSTA *Fire Inspection and Code Enforcement*, 8th ed. — legal proceedings / testimony topic area; find via table of contents under legal proceedings; expected conduct and preparation for testimony is professional-practice guidance, not a code citation. [VERIFY]
+**Drill 12:** IFSTA *Fire Inspection and Code Enforcement*, 9th ed. — legal proceedings / testimony topic area; find via table of contents under legal proceedings; expected conduct and preparation for testimony is professional-practice guidance, not a code citation. [VERIFY]
 
 **Drill 13:** 2024 IBC Ch. 10 (Means of Egress) → number-of-exits provisions; find via index "exits, number required"; number of exits is a designed-capacity requirement tied to occupant load, which the IBC's egress chapter governs. [VERIFY]
 
@@ -286,23 +286,23 @@ Seventy drills follow, organized by the same four domains the rest of this book 
 
 **Drill 19:** 2024 IBC Ch. 10 (Means of Egress) → mezzanine-specific egress provisions; find via index "mezzanines, means of egress," cross-referenced against the height/area chapter's mezzanine-size provisions from Drill 8. [VERIFY]
 
-**Drill 20:** 2024 IFC Ch. 9 (Fire Protection Systems) → water-based system ITM referenced-standard provisions (expect a cross-reference to NFPA 25); find via index "sprinkler systems, inspection and testing." [VERIFY]
+**Drill 20:** 2024 IFC Ch. 9 (Fire Protection and Life Safety Systems) → water-based system ITM referenced-standard provisions (expect a cross-reference to NFPA 25); find via index "sprinkler systems, inspection and testing." [VERIFY]
 
-**Drill 21:** 2024 IFC Ch. 9 (Fire Protection Systems) → kitchen suppression system provisions (expect a cross-reference to NFPA 96); find via index "kitchen hoods, suppression systems." [VERIFY]
+**Drill 21:** 2024 IFC Ch. 9 (Fire Protection and Life Safety Systems) → kitchen suppression system provisions (expect a cross-reference to NFPA 96); find via index "kitchen hoods, suppression systems." [VERIFY]
 
-**Drill 22:** 2024 IFC Ch. 9 (Fire Protection Systems) → fire alarm system provisions (expect a cross-reference to NFPA 72); find via index "fire alarm systems, trouble signals." [VERIFY]
+**Drill 22:** 2024 IFC Ch. 9 (Fire Protection and Life Safety Systems) → fire alarm system provisions (expect a cross-reference to NFPA 72); find via index "fire alarm systems, trouble signals." [VERIFY]
 
-**Drill 23:** 2024 IFC Ch. 9 (Fire Protection Systems) → portable fire extinguisher provisions (expect a cross-reference to NFPA 10); find via index "fire extinguishers, portable, maintenance." [VERIFY]
+**Drill 23:** 2024 IFC Ch. 9 (Fire Protection and Life Safety Systems) → portable fire extinguisher provisions (expect a cross-reference to NFPA 10); find via index "fire extinguishers, portable, maintenance." [VERIFY]
 
-**Drill 24:** 2024 IFC Ch. 9 (Fire Protection Systems) → system impairment provisions; find via index "impairment, fire protection systems." [VERIFY]
+**Drill 24:** 2024 IFC Ch. 9 (Fire Protection and Life Safety Systems) → system impairment provisions; find via index "impairment, fire protection systems." [VERIFY]
 
-**Drill 25:** 2024 IFC Ch. 9 (Fire Protection Systems) → standpipe system provisions; find via index "standpipe systems, components." [VERIFY]
+**Drill 25:** 2024 IFC Ch. 9 (Fire Protection and Life Safety Systems) → standpipe system provisions; find via index "standpipe systems, components." [VERIFY]
 
-**Drill 26:** 2024 IFC Ch. 9 (Fire Protection Systems) → emergency and standby power provisions (expect a cross-reference to NFPA 110); find via index "emergency power systems, testing." [VERIFY]
+**Drill 26:** 2024 IFC Ch. 12 (Energy Systems) → emergency and standby power provisions (expect a cross-reference to NFPA 110); find via index "emergency power systems, testing." [VERIFY]
 
-**Drill 27:** 2024 IFC Ch. 9 (Fire Protection Systems) → clean-agent suppression provisions (expect a cross-reference to NFPA 2001); find via index "clean agent fire-extinguishing systems." [VERIFY]
+**Drill 27:** 2024 IFC Ch. 9 (Fire Protection and Life Safety Systems) → clean-agent suppression provisions (expect a cross-reference to NFPA 2001); find via index "clean agent fire-extinguishing systems." [VERIFY]
 
-**Drill 28:** 2024 IFC Ch. 9 (Fire Protection Systems) → fire department connection provisions, addressed within the same water-based-systems section as Drill 20 rather than a standalone chapter; find via index "fire department connections." [VERIFY]
+**Drill 28:** 2024 IFC Ch. 9 (Fire Protection and Life Safety Systems) → fire department connection provisions, addressed within the same water-based-systems section as Drill 20 rather than a standalone chapter; find via index "fire department connections." [VERIFY]
 
 **Drill 29:** 2024 IFC Ch. 5 (Fire Service Features) → fire apparatus access provisions; find via index "fire apparatus access roads." [VERIFY]
 
@@ -316,35 +316,35 @@ Seventy drills follow, organized by the same four domains the rest of this book 
 
 **Drill 34:** 2024 IFC Ch. 4 (Emergency Planning and Preparedness) → fire protection plan applicability by occupancy; find via index "fire protection plan, applicability." [VERIFY]
 
-**Drill 35:** IFSTA *Fire Inspection and Code Enforcement*, 8th ed. — fire protection plan / evacuation diagram field-practice topic area, cross-referenced against the IFC's fire protection plan content chapter (Drill 32); find via table of contents under emergency planning documentation. [VERIFY]
+**Drill 35:** IFSTA *Fire Inspection and Code Enforcement*, 9th ed. — fire protection plan / evacuation diagram field-practice topic area, cross-referenced against the IFC's fire protection plan content chapter (Drill 32); find via table of contents under emergency planning documentation. [VERIFY]
 
 **Drill 36:** 2024 IFC Ch. 4 (Emergency Planning and Preparedness) → fire protection plan notification-procedure content, within the same content provisions as Drill 32; find via index "fire protection plan, notification procedures." [VERIFY]
 
 **Drill 37:** 2024 IFC Ch. 4 (Emergency Planning and Preparedness) → emergency planning applicability and drill-frequency provisions; find via index "fire drills" or "evacuation drills, frequency." [VERIFY]
 
-**Drill 38:** IFSTA *Fire Inspection and Code Enforcement*, 8th ed. — emergency plan evaluation topic area, cross-referenced against the IFC's applicability chapter (Drill 37); find via table of contents under evaluating an emergency plan against current building conditions. [VERIFY]
+**Drill 38:** IFSTA *Fire Inspection and Code Enforcement*, 9th ed. — emergency plan evaluation topic area, cross-referenced against the IFC's applicability chapter (Drill 37); find via table of contents under evaluating an emergency plan against current building conditions. [VERIFY]
 
 **Drill 39:** 2024 IFC Ch. 4 (Emergency Planning and Preparedness) → evacuation drill provisions for assembly occupancies, cross-referenced against Drill 37's general drill-frequency provisions; find via index "assembly occupancies, fire drills." [VERIFY]
 
-**Drill 40:** IFSTA *Fire Inspection and Code Enforcement*, 8th ed. — emergency planning by occupancy-type topic area; find via table of contents under occupancy-specific emergency planning; how planning obligations vary by occupancy is explained narratively across occupancy types rather than in one consolidated code table. [VERIFY]
+**Drill 40:** IFSTA *Fire Inspection and Code Enforcement*, 9th ed. — emergency planning by occupancy-type topic area; find via table of contents under occupancy-specific emergency planning; how planning obligations vary by occupancy is explained narratively across occupancy types rather than in one consolidated code table. [VERIFY]
 
 **Drill 41:** 2024 IBC Ch. 6 (Types of Construction) → construction-type classification and protection-level provisions; find via index "construction types, fire-resistance protection." [VERIFY]
 
 **Drill 42:** 2024 IBC Ch. 6 (Types of Construction) → re-verification after structural alteration, cross-referenced against the IFC's existing-building chapter for compliance obligations after alteration; find via index "alterations, construction type." [VERIFY]
 
-**Drill 43:** IFSTA *Fire Inspection and Code Enforcement*, 8th ed. — construction-type field-verification topic area; find via table of contents under recognizing construction type in the field; field indicators are practice technique, not a code-defined checklist. [VERIFY]
+**Drill 43:** IFSTA *Fire Inspection and Code Enforcement*, 9th ed. — construction-type field-verification topic area; find via table of contents under recognizing construction type in the field; field indicators are practice technique, not a code-defined checklist. [VERIFY]
 
 **Drill 44:** 2024 IFC Ch. 5 (Fire Service Features) → fire-flow testing and water-supply data provisions, in the same chapter as fire apparatus access since both concern site infrastructure serving fire department operations; find via index "fire flow, testing." [VERIFY]
 
-**Drill 45:** 2024 IFC Ch. 3 (General Precautions Against Fire) → general hazardous-condition provisions; find via index "combustible material, accumulation." [VERIFY]
+**Drill 45:** 2024 IFC Ch. 3 (General Requirements) → general hazardous-condition provisions; find via index "combustible material, accumulation." [VERIFY]
 
-**Drill 46:** 2024 IBC Ch. 3 (Use and Occupancy Classification) → start from the table of contents since occupancy classification is already the known topic; find the specific group by scanning the chapter's occupancy-group headers rather than the index. [VERIFY]
+**Drill 46:** 2024 IBC Ch. 3 (Occupancy Classification and Use) → start from the table of contents since occupancy classification is already the known topic; find the specific group by scanning the chapter's occupancy-group headers rather than the index. [VERIFY]
 
-**Drill 47:** 2024 IBC Ch. 3 (Use and Occupancy Classification) → mixed-occupancy provisions, within the same chapter as single-occupancy classification; find via index "mixed occupancy" or "separated occupancies." [VERIFY]
+**Drill 47:** 2024 IBC Ch. 3 (Occupancy Classification and Use) → mixed-occupancy provisions, within the same chapter as single-occupancy classification; find via index "mixed occupancy" or "separated occupancies." [VERIFY]
 
-**Drill 48:** 2024 IBC Ch. 3 (Use and Occupancy Classification) → classification provisions for occupants with limited self-evacuation capability; find via index "occupants, evacuation capability" or the specific occupancy-group heading covering care and custody. [VERIFY]
+**Drill 48:** 2024 IBC Ch. 3 (Occupancy Classification and Use) → classification provisions for occupants with limited self-evacuation capability; find via index "occupants, evacuation capability" or the specific occupancy-group heading covering care and custody. [VERIFY]
 
-**Drill 49:** 2024 IBC Ch. 3 (Use and Occupancy Classification) → change-of-use reclassification provisions, cross-referenced against the IFC administration chapter for permit triggers on a change of use; find via index "change of occupancy" or "change of use." [VERIFY]
+**Drill 49:** 2024 IBC Ch. 3 (Occupancy Classification and Use) → change-of-use reclassification provisions, cross-referenced against the IFC administration chapter for permit triggers on a change of use; find via index "change of occupancy" or "change of use." [VERIFY]
 
 **Drill 50:** 2024 IBC Ch. 10 (Means of Egress) → occupant-load calculation method; find via index "occupant load, determination"; occupant load is calculated within the egress chapter because it's the number egress capacity is sized against. [VERIFY]
 
@@ -354,19 +354,19 @@ Seventy drills follow, organized by the same four domains the rest of this book 
 
 **Drill 53:** 2024 IBC Ch. 10 (Means of Egress) → residential occupant-load method provisions, within the same occupant-load material as Drills 50-52; find via index "occupant load, residential." [VERIFY]
 
-**Drill 54:** 2024 IFC Ch. 3 (General Precautions Against Fire) → temporary and outdoor assembly-event provisions, cross-referenced against the IBC's occupant-load method for the underlying calculation; find via index "assembly events, outdoor" or "temporary structures, occupant load." [VERIFY]
+**Drill 54:** 2024 IFC Ch. 3 (General Requirements) → temporary and outdoor assembly-event provisions, cross-referenced against the IBC's occupant-load method for the underlying calculation; find via index "assembly events, outdoor" or "temporary structures, occupant load." [VERIFY]
 
-**Drill 55:** IFSTA *Fire Inspection and Code Enforcement*, 8th ed. — occupancy field-verification topic area; find via table of contents under confirming occupancy classification against actual use. [VERIFY]
+**Drill 55:** IFSTA *Fire Inspection and Code Enforcement*, 9th ed. — occupancy field-verification topic area; find via table of contents under confirming occupancy classification against actual use. [VERIFY]
 
-**Drill 56:** IFSTA *Fire Inspection and Code Enforcement*, 8th ed. — occupancy-classification fit-for-actual-conditions topic area, cross-referenced against the IBC's care-and-custody classification material from Drill 48; find via table of contents under evaluating classification against a population's actual characteristics. [VERIFY]
+**Drill 56:** IFSTA *Fire Inspection and Code Enforcement*, 9th ed. — occupancy-classification fit-for-actual-conditions topic area, cross-referenced against the IBC's care-and-custody classification material from Drill 48; find via table of contents under evaluating classification against a population's actual characteristics. [VERIFY]
 
-**Drill 57:** IFSTA *Fire Inspection and Code Enforcement*, 8th ed. — best suited overall, since a field-practice checklist by occupancy group is exactly the narrative, practice-oriented material IFSTA is organized to provide, unlike either code's definitional chapter. [VERIFY]
+**Drill 57:** IFSTA *Fire Inspection and Code Enforcement*, 9th ed. — best suited overall, since a field-practice checklist by occupancy group is exactly the narrative, practice-oriented material IFSTA is organized to provide, unlike either code's definitional chapter. [VERIFY]
 
-**Drill 58:** 2024 IBC Ch. 3 (Use and Occupancy Classification) → accessory and incidental use provisions, within the same classification chapter as Drills 46-49; find via index "accessory occupancy" or "incidental uses." [VERIFY]
+**Drill 58:** 2024 IBC Ch. 3 (Occupancy Classification and Use) → accessory and incidental use provisions, within the same classification chapter as Drills 46-49; find via index "accessory occupancy" or "incidental uses." [VERIFY]
 
 **Drill 59:** 2024 IFC Ch. 50 (Hazardous Materials — General Provisions) → general industrial/commercial hazardous-material use provisions; find via index "hazardous materials, general requirements." [VERIFY]
 
-**Drill 60:** 2024 IFC Ch. 3 (General Precautions Against Fire) → combustible-dust provisions from an industrial process, addressed as a general fire-precaution topic rather than under the material-specific hazmat chapters; find via index "combustible dust." [VERIFY]
+**Drill 60:** 2024 IFC Ch. 3 (General Requirements) → combustible-dust provisions from an industrial process, addressed as a general fire-precaution topic rather than under the material-specific hazmat chapters; find via index "combustible dust." [VERIFY]
 
 **Drill 61:** 2024 IFC hazardous-materials chapters (material-specific chapters following Ch. 50's general provisions) → use the index first, searching the specific chemical or hazard class by everyday name, since the material-specific chapters are organized by hazard classification rather than by industry or process. [VERIFY]
 
@@ -380,12 +380,12 @@ Seventy drills follow, organized by the same four domains the rest of this book 
 
 **Drill 66:** 2024 IFC Ch. 60 (Highly Toxic and Toxic Materials) → storage and handling provisions; find via index "highly toxic materials, storage." [VERIFY]
 
-**Drill 67:** IFSTA *Fire Inspection and Code Enforcement*, 8th ed. — hazmat storage field-verification topic area; find via table of contents under verifying hazardous-material storage and labeling in the field. [VERIFY]
+**Drill 67:** IFSTA *Fire Inspection and Code Enforcement*, 9th ed. — hazmat storage field-verification topic area; find via table of contents under verifying hazardous-material storage and labeling in the field. [VERIFY]
 
 **Drill 68:** 2024 IBC Ch. 8 (Interior Finishes) → wall and ceiling finish flame-spread provisions; find via index "interior finish, flame spread." [VERIFY]
 
 **Drill 69:** 2024 IBC Ch. 8 (Interior Finishes) → floor finish provisions, within the same interior-finish chapter as wall and ceiling finish; find via index "floor finish" or "interior floor covering." [VERIFY]
 
-**Drill 70:** IFSTA *Fire Inspection and Code Enforcement*, 8th ed. — best suited overall, since fire growth and spread behavior explained in plain field-applicable terms is narrative fire-science material rather than a numbered code requirement in either the IFC or IBC. [VERIFY]
+**Drill 70:** IFSTA *Fire Inspection and Code Enforcement*, 9th ed. — best suited overall, since fire growth and spread behavior explained in plain field-applicable terms is narrative fire-science material rather than a numbered code requirement in either the IFC or IBC. [VERIFY]
 
 \newpage

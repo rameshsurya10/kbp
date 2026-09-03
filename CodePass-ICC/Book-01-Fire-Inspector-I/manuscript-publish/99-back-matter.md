@@ -57,7 +57,7 @@ A compact index of which reference document, and roughly where, the topics this 
 | Topic | Primary reference & location |
 |---|---|
 | Permits, plan review, records, complaints, appeals, violations | 2024 IFC/IBC Ch. 1 (Scope and Administration) |
-| Inspector communication, report writing, research method, testimony practice | IFSTA *Fire Inspection and Code Enforcement*, 8th ed. |
+| Inspector communication, report writing, research method, testimony practice | IFSTA *Fire Inspection and Code Enforcement*, 9th ed. |
 | Means of egress — design (exits, width, travel distance, signage) | 2024 IBC Ch. 10 |
 | Means of egress — existing-building maintenance | 2024 IFC Ch. 10 |
 | Occupant-load calculation and posting | 2024 IBC Ch. 10 |
@@ -75,13 +75,13 @@ A compact index of which reference document, and roughly where, the topics this 
 | Highly toxic and toxic materials | 2024 IFC Ch. 60 |
 | Liquefied petroleum gases | 2024 IFC Ch. 61 |
 | Oxidizers | 2024 IFC Ch. 63 |
-| Field-verification technique for any topic above | IFSTA *Fire Inspection and Code Enforcement*, 8th ed. |
+| Field-verification technique for any topic above | IFSTA *Fire Inspection and Code Enforcement*, 9th ed. |
 
 \newpage
 
 # Glossary
 
-Plain-English definitions of the terms this book uses most, in this book's own original words — always defer to the current 2024 IFC, the current 2024 IBC, and IFSTA's *Fire Inspection and Code Enforcement*, 8th edition, for exact, current, governing definitions.
+Plain-English definitions of the terms this book uses most, in this book's own original words — always defer to the current 2024 IFC, the current 2024 IBC, and IFSTA's *Fire Inspection and Code Enforcement*, 9th edition, for exact, current, governing definitions.
 
 **Accessory occupancy** — a secondary use inside a building that supports the primary occupancy and stays small enough that it doesn't need its own separate classification.
 
@@ -180,9 +180,9 @@ Plain-English definitions of the terms this book uses most, in this book's own o
 ## Before you leave the house
 
 - **Registration and eligibility confirmed.** Exam 66 has a minimum age of 18 and no work-experience requirement, and your exam access runs for a set window from the date of purchase — confirm your own window is still active.
-- **Current edition confirmed.** Confirm your exam configuration is still the 2024 edition — the 2024 IFC + 2024 IBC + IFSTA *Fire Inspection and Code Enforcement*, 8th ed. reference set this book teaches — and not the older 2021-edition configuration, which uses only the 2021 IFC and IBC and does not include IFSTA at all.
+- **Current edition confirmed.** Confirm your exam configuration is still the 2024 edition — the 2024 IFC + 2024 IBC + IFSTA *Fire Inspection and Code Enforcement*, 9th ed. reference set this book teaches — and not the older 2021-edition configuration, which pairs that same IFSTA manual with the 2021 IFC and IBC.
 - **Scheduling method confirmed.** Exam 66 is on-demand and year-round, available either through PRONTO remote proctoring or by appointment at a Pearson VUE test center — confirm which method you booked and what it requires of you on the day.
-- **All three references in hand, tabbed and indexed.** Bring your current 2024 IFC, 2024 IBC, and IFSTA 8th ed. — physical or digital, whichever your scheduling method allows — with the tabbing and indexing system from Chapter 1 already applied. This is an open-book exam; a reference you can't navigate quickly is nearly as costly as one you left at home.
+- **All three references in hand, tabbed and indexed.** Bring your current 2024 IFC, 2024 IBC, and IFSTA 9th ed. — physical or digital, whichever your scheduling method allows — with the tabbing and indexing system from Chapter 1 already applied. This is an open-book exam; a reference you can't navigate quickly is nearly as costly as one you left at home.
 - **Passing score confirmed at the source.** This book intentionally never states a passing score, because ICC does not publish one in a form safe to repeat as fact — confirm the current passing score directly at iccsafe.org before exam day.
 - **ID and logistics confirmed.** Confirm the identification and any other requirements your scheduling confirmation specifies, along with your reporting time and location, directly through your scheduling method.
 
@@ -206,7 +206,7 @@ You've now worked through every domain this exam scores, drilled the navigation 
 
 This guide is an independent study aid. It is **not affiliated with, endorsed by, or sponsored by** the International Code Council (ICC), the International Fire Service Training Association (IFSTA), or any of their affiliated organizations or committees. "ICC," "International Fire Code," "IFC," "International Building Code," "IBC," "IFSTA," and "Fire Inspection and Code Enforcement" are trademarks or registered trademarks of their respective owners, used in this book solely to identify the certification exam and the reference publications this guide teaches candidates to navigate, under nominative fair use.
 
-This book reproduces **no text, table, or figure** from the 2024 International Fire Code, the 2024 International Building Code, or IFSTA's *Fire Inspection and Code Enforcement*, 8th edition — not a sentence, not a close paraphrase, not a table row. Every reference to a real chapter, section, or provision in this book cites only its location and topic, explained in the author's own original words. Every numeric example in this book's calculation drills — every occupant-load figure, egress width, and fire-flow value — is invented for teaching purposes and is never presented as a real published code value.
+This book reproduces **no text, table, or figure** from the 2024 International Fire Code, the 2024 International Building Code, or IFSTA's *Fire Inspection and Code Enforcement*, 9th edition — not a sentence, not a close paraphrase, not a table row. Every reference to a real chapter, section, or provision in this book cites only its location and topic, explained in the author's own original words. Every numeric example in this book's calculation drills — every occupant-load figure, egress width, and fire-flow value — is invented for teaching purposes and is never presented as a real published code value.
 
 Reference-document editions, the exam's content outline, its scheduling methods, and its passing score can all change without notice. **Before you rely on anything in this book, confirm directly at iccsafe.org**: the current exam edition and permitted-reference list, and the current passing score for Exam 66.
 

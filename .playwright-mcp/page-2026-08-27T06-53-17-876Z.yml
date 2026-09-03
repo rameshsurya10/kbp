@@ -1,0 +1,1611 @@
+- generic [active] [ref=f85e1]:
+  - alertdialog "Cookie Consent Prompt" [ref=f85e2]:
+    - generic [ref=f85e4]:
+      - generic [ref=f85e5]:
+        - text: We use essential cookies to make our site work. With your consent, we may also use non-essential cookies to improve user experience, personalize content, and analyze website traffic. For these reasons, we may share your site usage data with our analytics partners. By clicking “Accept,” you agree to our website's cookie use as described in our
+        - button "Cookie Policy" [ref=f85e6] [cursor=pointer]
+        - text: . You can change your cookie settings at any time by clicking “
+        - button "Preferences" [ref=f85e7] [cursor=pointer]
+        - text: .”
+      - generic [ref=f85e8]:
+        - button "Preferences" [ref=f85e9] [cursor=pointer]
+        - button "Accept" [ref=f85e10] [cursor=pointer]
+  - generic [ref=f85e12]:
+    - generic [ref=f85e13]:
+      - generic: 󰙴 󰅖
+      - generic:
+        - generic: 󰙴 󰅖
+        - banner [ref=f85e14]:
+          - generic [ref=f85e15]:
+            - button [ref=f85e17] [cursor=pointer]:
+              - generic [ref=f85e18]: menu
+            - link "Link opens home page" [ref=f85e21] [cursor=pointer]:
+              - /url: /
+              - img "ICC Digital Codes Home" [ref=f85e23]
+            - generic [ref=f85e24]:
+              - button "ICC Solutions" [ref=f85e25] [cursor=pointer]:
+                - generic [ref=f85e26]: 󰀻
+              - button "Help icon button opens help and feedback options" [ref=f85e28] [cursor=pointer]:
+                - generic [ref=f85e29]: 󰘥
+              - button "Sign in" [ref=f85e31] [cursor=pointer]:
+                - generic [ref=f85e33]:
+                  - generic [ref=f85e34]: 󰀄
+                  - paragraph [ref=f85e40]: Sign In
+          - generic [ref=f85e44]:
+            - generic [ref=f85e48]:
+              - group
+              - generic [ref=f85e49]:
+                - generic: Search Digital Codes
+                - textbox "Search Digital Codes" [ref=f85e50]
+              - button "Search Digital Codes" [ref=f85e54] [cursor=pointer]:
+                - generic [ref=f85e55]: 󰍉
+            - text: 󱘇 󰧭 󰧭 󰧭 󰧭 󰧭 󰪸 󱩾 󰥶
+      - main [ref=f85e57]:
+        - generic [ref=f85e59]:
+          - generic [ref=f85e61]:
+            - generic [ref=f85e62]:
+              - generic [ref=f85e64]:
+                - button "Click to close side menu" [expanded] [ref=f85e67] [cursor=pointer]:
+                  - generic [ref=f85e68]: 󰮫
+                - generic [ref=f85e70]:
+                  - generic [ref=f85e72]:
+                    - link "Codes" [ref=f85e73] [cursor=pointer]:
+                      - /url: /codes
+                    - text: /
+                    - link "I-Codes" [ref=f85e74] [cursor=pointer]:
+                      - /url: /codes/i-codes
+                    - text: /
+                    - button "2024 International Building Code (IBC)" [ref=f85e75] [cursor=pointer]:
+                      - text: 2024 International Building Code (IBC)
+                      - generic [ref=f85e76]: 󰅀
+                  - heading "CHAPTER 6 TYPES OF CONSTRUCTION" [level=1] [ref=f85e77]
+                - generic [ref=f85e79]:
+                  - button "Full-width" [ref=f85e80] [cursor=pointer]:
+                    - generic [ref=f85e81]: 󰊓
+                  - button "Code legend" [ref=f85e83] [cursor=pointer]:
+                    - generic [ref=f85e84]: 󰋽
+                  - button "Status of this title" [ref=f85e86] [cursor=pointer]:
+                    - generic [ref=f85e87]: 󰿇
+              - alert [ref=f85e89]:
+                - generic [ref=f85e90]:
+                  - generic [ref=f85e92]:
+                    - generic [ref=f85e93]:
+                      - generic [ref=f85e94]: 󰋽
+                      - text: You are viewing a Historical version of this title. Do you want to view the most recent version?
+                    - generic [ref=f85e95]:
+                      - button "Yes" [ref=f85e96] [cursor=pointer]
+                      - button "No, Dismiss" [ref=f85e98] [cursor=pointer]
+                  - button "Alert Close Icon Button" [ref=f85e101] [cursor=pointer]:
+                    - generic [ref=f85e102]: 󰅖
+            - generic [ref=f85e104]:
+              - navigation [ref=f85e105]:
+                - generic [ref=f85e106]:
+                  - generic [ref=f85e107]:
+                    - generic [ref=f85e108]:
+                      - generic [ref=f85e109]:
+                        - heading "2024 International Building Code (IBC)" [level=4] [ref=f85e111]
+                        - button "Add to Favorite" [ref=f85e117] [cursor=pointer]: favorite_border
+                      - 'button "Version: Aug 2023 (Historical)" [ref=f85e122] [cursor=pointer]':
+                        - generic [ref=f85e123]:
+                          - generic [ref=f85e124]:
+                            - generic [ref=f85e125]: "Version: Aug 2023 (Historical)"
+                            - textbox "Versions"
+                          - generic [ref=f85e127]: 󰍝
+                    - separator [ref=f85e130]
+                    - navigation "section navigation" [ref=f85e131]:
+                      - tablist [ref=f85e133]:
+                        - generic [ref=f85e135]:
+                          - tab "Contents" [selected] [ref=f85e138] [cursor=pointer]
+                          - tab "Notes" [ref=f85e139] [cursor=pointer]:
+                            - generic [ref=f85e140]: 󰍁
+                            - text: Notes
+                          - tab "Insights" [ref=f85e141] [cursor=pointer]:
+                            - generic [ref=f85e142]: 󰍁
+                            - text: Insights
+                  - separator [ref=f85e143]
+                  - generic [ref=f85e144]:
+                    - link [ref=f85e145] [cursor=pointer]:
+                      - /url: /content/IBC2024P1
+                      - paragraph [ref=f85e149]: Overview
+                    - list [ref=f85e151]:
+                      - listitem [ref=f85e152]:
+                        - generic [ref=f85e153]:
+                          - button "Chapter Item Pointer Icons COPYRIGHT" [ref=f85e155] [cursor=pointer]
+                          - paragraph [ref=f85e157]:
+                            - link "COPYRIGHT" [ref=f85e158] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f85e159]:
+                        - generic [ref=f85e160]:
+                          - button "Chapter Item Pointer Icons NEW DESIGN FOR THE 2024 INTERNATIONAL CODES" [ref=f85e162] [cursor=pointer]
+                          - paragraph [ref=f85e164]:
+                            - link "NEW DESIGN FOR THE 2024 INTERNATIONAL CODES" [ref=f85e165] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f85e166]:
+                        - generic [ref=f85e167]:
+                          - button "Chapter Item Pointer Icons PREFACE" [ref=f85e169] [cursor=pointer]
+                          - paragraph [ref=f85e171]:
+                            - link "PREFACE" [ref=f85e172] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f85e173]:
+                        - generic [ref=f85e174]:
+                          - button "Chapter Item Pointer Icons CHAPTER 1 SCOPE AND ADMINISTRATION" [ref=f85e176] [cursor=pointer]:
+                            - generic [ref=f85e177]: 󰅂
+                          - paragraph [ref=f85e180]:
+                            - link "CHAPTER 1 SCOPE AND ADMINISTRATION" [ref=f85e181] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f85e182]:
+                        - generic [ref=f85e183]:
+                          - button "Chapter Item Pointer Icons CHAPTER 2 DEFINITIONS" [ref=f85e185] [cursor=pointer]:
+                            - generic [ref=f85e186]: 󰅂
+                          - paragraph [ref=f85e189]:
+                            - link "CHAPTER 2 DEFINITIONS" [ref=f85e190] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f85e191]:
+                        - generic [ref=f85e192]:
+                          - button "Chapter Item Pointer Icons CHAPTER 3 OCCUPANCY CLASSIFICATION AND USE" [ref=f85e194] [cursor=pointer]:
+                            - generic [ref=f85e195]: 󰅂
+                          - paragraph [ref=f85e198]:
+                            - link "CHAPTER 3 OCCUPANCY CLASSIFICATION AND USE" [ref=f85e199] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f85e200]:
+                        - generic [ref=f85e201]:
+                          - button "Chapter Item Pointer Icons CHAPTER 4 SPECIAL DETAILED REQUIREMENTS BASED ON OCCUPANCY AND USE" [ref=f85e203] [cursor=pointer]:
+                            - generic [ref=f85e204]: 󰅂
+                          - paragraph [ref=f85e207]:
+                            - link "CHAPTER 4 SPECIAL DETAILED REQUIREMENTS BASED ON OCCUPANCY AND USE" [ref=f85e208] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f85e209]:
+                        - generic [ref=f85e210]:
+                          - button "Chapter Item Pointer Icons CHAPTER 5 GENERAL BUILDING HEIGHTS AND AREAS" [ref=f85e212] [cursor=pointer]:
+                            - generic [ref=f85e213]: 󰅂
+                          - paragraph [ref=f85e216]:
+                            - link "CHAPTER 5 GENERAL BUILDING HEIGHTS AND AREAS" [ref=f85e217] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f85e218]:
+                        - generic [ref=f85e219]:
+                          - button "Chapter Item Pointer Icons CHAPTER 6 TYPES OF CONSTRUCTION" [ref=f85e221] [cursor=pointer]:
+                            - generic [ref=f85e222]: 󰅀
+                          - paragraph [ref=f85e225]:
+                            - link "CHAPTER 6 TYPES OF CONSTRUCTION" [ref=f85e226] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                        - list [ref=f85e228]:
+                          - listitem [ref=f85e229]:
+                            - generic [ref=f85e230]:
+                              - button "Chapter Item Pointer Icons SECTION 601 GENERAL" [ref=f85e232] [cursor=pointer]:
+                                - generic [ref=f85e233]: 󰅂
+                              - paragraph [ref=f85e236]:
+                                - link "SECTION 601 GENERAL" [ref=f85e237] [cursor=pointer]:
+                                  - /url: javascript:void(0);
+                          - listitem [ref=f85e238]:
+                            - generic [ref=f85e239]:
+                              - button "Chapter Item Pointer Icons SECTION 602 CONSTRUCTION CLASSIFICATION" [ref=f85e241] [cursor=pointer]:
+                                - generic [ref=f85e242]: 󰅂
+                              - paragraph [ref=f85e245]:
+                                - link "SECTION 602 CONSTRUCTION CLASSIFICATION" [ref=f85e246] [cursor=pointer]:
+                                  - /url: javascript:void(0);
+                          - listitem [ref=f85e247]:
+                            - generic [ref=f85e248]:
+                              - button "Chapter Item Pointer Icons SECTION 603 COMBUSTIBLE MATERIAL IN TYPES I AND II CONSTRUCTION" [ref=f85e250] [cursor=pointer]:
+                                - generic [ref=f85e251]: 󰅂
+                              - paragraph [ref=f85e254]:
+                                - link "SECTION 603 COMBUSTIBLE MATERIAL IN TYPES I AND II CONSTRUCTION" [ref=f85e255] [cursor=pointer]:
+                                  - /url: javascript:void(0);
+                      - listitem [ref=f85e256]:
+                        - generic [ref=f85e257]:
+                          - button "Chapter Item Pointer Icons CHAPTER 7 FIRE AND SMOKE PROTECTION FEATURES" [ref=f85e259] [cursor=pointer]:
+                            - generic [ref=f85e260]: 󰅂
+                          - paragraph [ref=f85e263]:
+                            - link "CHAPTER 7 FIRE AND SMOKE PROTECTION FEATURES" [ref=f85e264] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f85e265]:
+                        - generic [ref=f85e266]:
+                          - button "Chapter Item Pointer Icons CHAPTER 8 INTERIOR FINISHES" [ref=f85e268] [cursor=pointer]:
+                            - generic [ref=f85e269]: 󰅂
+                          - paragraph [ref=f85e272]:
+                            - link "CHAPTER 8 INTERIOR FINISHES" [ref=f85e273] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f85e274]:
+                        - generic [ref=f85e275]:
+                          - button "Chapter Item Pointer Icons CHAPTER 9 FIRE PROTECTION AND LIFE SAFETY SYSTEMS" [ref=f85e277] [cursor=pointer]:
+                            - generic [ref=f85e278]: 󰅂
+                          - paragraph [ref=f85e281]:
+                            - link "CHAPTER 9 FIRE PROTECTION AND LIFE SAFETY SYSTEMS" [ref=f85e282] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f85e283]:
+                        - generic [ref=f85e284]:
+                          - button "Chapter Item Pointer Icons CHAPTER 10 MEANS OF EGRESS" [ref=f85e286] [cursor=pointer]:
+                            - generic [ref=f85e287]: 󰅂
+                          - paragraph [ref=f85e290]:
+                            - link "CHAPTER 10 MEANS OF EGRESS" [ref=f85e291] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f85e292]:
+                        - generic [ref=f85e293]:
+                          - button "Chapter Item Pointer Icons CHAPTER 11 ACCESSIBILITY" [ref=f85e295] [cursor=pointer]:
+                            - generic [ref=f85e296]: 󰅂
+                          - paragraph [ref=f85e299]:
+                            - link "CHAPTER 11 ACCESSIBILITY" [ref=f85e300] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f85e301]:
+                        - generic [ref=f85e302]:
+                          - button "Chapter Item Pointer Icons CHAPTER 12 INTERIOR ENVIRONMENT" [ref=f85e304] [cursor=pointer]:
+                            - generic [ref=f85e305]: 󰅂
+                          - paragraph [ref=f85e308]:
+                            - link "CHAPTER 12 INTERIOR ENVIRONMENT" [ref=f85e309] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f85e310]:
+                        - generic [ref=f85e311]:
+                          - button "Chapter Item Pointer Icons CHAPTER 13 ENERGY EFFICIENCY" [ref=f85e313] [cursor=pointer]:
+                            - generic [ref=f85e314]: 󰅂
+                          - paragraph [ref=f85e317]:
+                            - link "CHAPTER 13 ENERGY EFFICIENCY" [ref=f85e318] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f85e319]:
+                        - generic [ref=f85e320]:
+                          - button "Chapter Item Pointer Icons CHAPTER 14 EXTERIOR WALLS" [ref=f85e322] [cursor=pointer]:
+                            - generic [ref=f85e323]: 󰅂
+                          - paragraph [ref=f85e326]:
+                            - link "CHAPTER 14 EXTERIOR WALLS" [ref=f85e327] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f85e328]:
+                        - generic [ref=f85e329]:
+                          - button "Chapter Item Pointer Icons CHAPTER 15 ROOF ASSEMBLIES AND ROOFTOP STRUCTURES" [ref=f85e331] [cursor=pointer]:
+                            - generic [ref=f85e332]: 󰅂
+                          - paragraph [ref=f85e335]:
+                            - link "CHAPTER 15 ROOF ASSEMBLIES AND ROOFTOP STRUCTURES" [ref=f85e336] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f85e337]:
+                        - generic [ref=f85e338]:
+                          - button "Chapter Item Pointer Icons CHAPTER 16 STRUCTURAL DESIGN" [ref=f85e340] [cursor=pointer]:
+                            - generic [ref=f85e341]: 󰅂
+                          - paragraph [ref=f85e344]:
+                            - link "CHAPTER 16 STRUCTURAL DESIGN" [ref=f85e345] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f85e346]:
+                        - generic [ref=f85e347]:
+                          - button "Chapter Item Pointer Icons CHAPTER 17 SPECIAL INSPECTIONS AND TESTS" [ref=f85e349] [cursor=pointer]:
+                            - generic [ref=f85e350]: 󰅂
+                          - paragraph [ref=f85e353]:
+                            - link "CHAPTER 17 SPECIAL INSPECTIONS AND TESTS" [ref=f85e354] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f85e355]:
+                        - generic [ref=f85e356]:
+                          - button "Chapter Item Pointer Icons CHAPTER 18 SOILS AND FOUNDATIONS" [ref=f85e358] [cursor=pointer]:
+                            - generic [ref=f85e359]: 󰅂
+                          - paragraph [ref=f85e362]:
+                            - link "CHAPTER 18 SOILS AND FOUNDATIONS" [ref=f85e363] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f85e364]:
+                        - generic [ref=f85e365]:
+                          - button "Chapter Item Pointer Icons CHAPTER 19 CONCRETE" [ref=f85e367] [cursor=pointer]:
+                            - generic [ref=f85e368]: 󰅂
+                          - paragraph [ref=f85e371]:
+                            - link "CHAPTER 19 CONCRETE" [ref=f85e372] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f85e373]:
+                        - generic [ref=f85e374]:
+                          - button "Chapter Item Pointer Icons CHAPTER 20 ALUMINUM" [ref=f85e376] [cursor=pointer]:
+                            - generic [ref=f85e377]: 󰅂
+                          - paragraph [ref=f85e380]:
+                            - link "CHAPTER 20 ALUMINUM" [ref=f85e381] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f85e382]:
+                        - generic [ref=f85e383]:
+                          - button "Chapter Item Pointer Icons CHAPTER 21 MASONRY" [ref=f85e385] [cursor=pointer]:
+                            - generic [ref=f85e386]: 󰅂
+                          - paragraph [ref=f85e389]:
+                            - link "CHAPTER 21 MASONRY" [ref=f85e390] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f85e391]:
+                        - generic [ref=f85e392]:
+                          - button "Chapter Item Pointer Icons CHAPTER 22 STEEL" [ref=f85e394] [cursor=pointer]:
+                            - generic [ref=f85e395]: 󰅂
+                          - paragraph [ref=f85e398]:
+                            - link "CHAPTER 22 STEEL" [ref=f85e399] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f85e400]:
+                        - generic [ref=f85e401]:
+                          - button "Chapter Item Pointer Icons CHAPTER 23 WOOD" [ref=f85e403] [cursor=pointer]:
+                            - generic [ref=f85e404]: 󰅂
+                          - paragraph [ref=f85e407]:
+                            - link "CHAPTER 23 WOOD" [ref=f85e408] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f85e409]:
+                        - generic [ref=f85e410]:
+                          - button "Chapter Item Pointer Icons CHAPTER 24 GLASS AND GLAZING" [ref=f85e412] [cursor=pointer]:
+                            - generic [ref=f85e413]: 󰅂
+                          - paragraph [ref=f85e416]:
+                            - link "CHAPTER 24 GLASS AND GLAZING" [ref=f85e417] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f85e418]:
+                        - generic [ref=f85e419]:
+                          - button "Chapter Item Pointer Icons CHAPTER 25 GYPSUM PANEL PRODUCTS AND PLASTER" [ref=f85e421] [cursor=pointer]:
+                            - generic [ref=f85e422]: 󰅂
+                          - paragraph [ref=f85e425]:
+                            - link "CHAPTER 25 GYPSUM PANEL PRODUCTS AND PLASTER" [ref=f85e426] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f85e427]:
+                        - generic [ref=f85e428]:
+                          - button "Chapter Item Pointer Icons CHAPTER 26 PLASTIC" [ref=f85e430] [cursor=pointer]:
+                            - generic [ref=f85e431]: 󰅂
+                          - paragraph [ref=f85e434]:
+                            - link "CHAPTER 26 PLASTIC" [ref=f85e435] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f85e436]:
+                        - generic [ref=f85e437]:
+                          - button "Chapter Item Pointer Icons CHAPTER 27 ELECTRICAL" [ref=f85e439] [cursor=pointer]:
+                            - generic [ref=f85e440]: 󰅂
+                          - paragraph [ref=f85e443]:
+                            - link "CHAPTER 27 ELECTRICAL" [ref=f85e444] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f85e445]:
+                        - generic [ref=f85e446]:
+                          - button "Chapter Item Pointer Icons CHAPTER 28 MECHANICAL SYSTEMS" [ref=f85e448] [cursor=pointer]:
+                            - generic [ref=f85e449]: 󰅂
+                          - paragraph [ref=f85e452]:
+                            - link "CHAPTER 28 MECHANICAL SYSTEMS" [ref=f85e453] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f85e454]:
+                        - generic [ref=f85e455]:
+                          - button "Chapter Item Pointer Icons CHAPTER 29 PLUMBING SYSTEMS" [ref=f85e457] [cursor=pointer]:
+                            - generic [ref=f85e458]: 󰅂
+                          - paragraph [ref=f85e461]:
+                            - link "CHAPTER 29 PLUMBING SYSTEMS" [ref=f85e462] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f85e463]:
+                        - generic [ref=f85e464]:
+                          - button "Chapter Item Pointer Icons CHAPTER 30 ELEVATORS AND CONVEYING SYSTEMS" [ref=f85e466] [cursor=pointer]:
+                            - generic [ref=f85e467]: 󰅂
+                          - paragraph [ref=f85e470]:
+                            - link "CHAPTER 30 ELEVATORS AND CONVEYING SYSTEMS" [ref=f85e471] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f85e472]:
+                        - generic [ref=f85e473]:
+                          - button "Chapter Item Pointer Icons CHAPTER 31 SPECIAL CONSTRUCTION" [ref=f85e475] [cursor=pointer]:
+                            - generic [ref=f85e476]: 󰅂
+                          - paragraph [ref=f85e479]:
+                            - link "CHAPTER 31 SPECIAL CONSTRUCTION" [ref=f85e480] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f85e481]:
+                        - generic [ref=f85e482]:
+                          - button "Chapter Item Pointer Icons CHAPTER 32 ENCROACHMENTS INTO THE PUBLIC RIGHT-OF-WAY" [ref=f85e484] [cursor=pointer]:
+                            - generic [ref=f85e485]: 󰅂
+                          - paragraph [ref=f85e488]:
+                            - link "CHAPTER 32 ENCROACHMENTS INTO THE PUBLIC RIGHT-OF-WAY" [ref=f85e489] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f85e490]:
+                        - generic [ref=f85e491]:
+                          - button "Chapter Item Pointer Icons CHAPTER 33 SAFEGUARDS DURING CONSTRUCTION" [ref=f85e493] [cursor=pointer]:
+                            - generic [ref=f85e494]: 󰅂
+                          - paragraph [ref=f85e497]:
+                            - link "CHAPTER 33 SAFEGUARDS DURING CONSTRUCTION" [ref=f85e498] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f85e499]:
+                        - generic [ref=f85e500]:
+                          - button "Chapter Item Pointer Icons CHAPTER 34 RESERVED" [ref=f85e502] [cursor=pointer]
+                          - paragraph [ref=f85e504]:
+                            - link "CHAPTER 34 RESERVED" [ref=f85e505] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f85e506]:
+                        - generic [ref=f85e507]:
+                          - button "Chapter Item Pointer Icons CHAPTER 35 REFERENCED STANDARDS" [ref=f85e509] [cursor=pointer]:
+                            - generic [ref=f85e510]: 󰅂
+                          - paragraph [ref=f85e513]:
+                            - link "CHAPTER 35 REFERENCED STANDARDS" [ref=f85e514] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f85e515]:
+                        - generic [ref=f85e516]:
+                          - button "Chapter Item Pointer Icons APPENDIX A EMPLOYEE QUALIFICATIONS" [ref=f85e518] [cursor=pointer]:
+                            - generic [ref=f85e519]: 󰅂
+                          - paragraph [ref=f85e522]:
+                            - link "APPENDIX A EMPLOYEE QUALIFICATIONS" [ref=f85e523] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f85e524]:
+                        - generic [ref=f85e525]:
+                          - button "Chapter Item Pointer Icons APPENDIX B BOARD OF APPEALS" [ref=f85e527] [cursor=pointer]:
+                            - generic [ref=f85e528]: 󰅂
+                          - paragraph [ref=f85e531]:
+                            - link "APPENDIX B BOARD OF APPEALS" [ref=f85e532] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f85e533]:
+                        - generic [ref=f85e534]:
+                          - button "Chapter Item Pointer Icons APPENDIX C GROUP U—AGRICULTURAL BUILDINGS" [ref=f85e536] [cursor=pointer]:
+                            - generic [ref=f85e537]: 󰅂
+                          - paragraph [ref=f85e540]:
+                            - link "APPENDIX C GROUP U—AGRICULTURAL BUILDINGS" [ref=f85e541] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f85e542]:
+                        - generic [ref=f85e543]:
+                          - button "Chapter Item Pointer Icons APPENDIX D FIRE DISTRICTS" [ref=f85e545] [cursor=pointer]:
+                            - generic [ref=f85e546]: 󰅂
+                          - paragraph [ref=f85e549]:
+                            - link "APPENDIX D FIRE DISTRICTS" [ref=f85e550] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f85e551]:
+                        - generic [ref=f85e552]:
+                          - button "Chapter Item Pointer Icons [BE] APPENDIX E SUPPLEMENTARY ACCESSIBILITY REQUIREMENTS" [ref=f85e554] [cursor=pointer]:
+                            - generic [ref=f85e555]: 󰅂
+                          - paragraph [ref=f85e558]:
+                            - link "[BE] APPENDIX E SUPPLEMENTARY ACCESSIBILITY REQUIREMENTS" [ref=f85e559] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f85e560]:
+                        - generic [ref=f85e561]:
+                          - button "Chapter Item Pointer Icons APPENDIX F RODENTPROOFING" [ref=f85e563] [cursor=pointer]:
+                            - generic [ref=f85e564]: 󰅂
+                          - paragraph [ref=f85e567]:
+                            - link "APPENDIX F RODENTPROOFING" [ref=f85e568] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f85e569]:
+                        - generic [ref=f85e570]:
+                          - button "Chapter Item Pointer Icons APPENDIX G FLOOD-RESISTANT CONSTRUCTION" [ref=f85e572] [cursor=pointer]:
+                            - generic [ref=f85e573]: 󰅂
+                          - paragraph [ref=f85e576]:
+                            - link "APPENDIX G FLOOD-RESISTANT CONSTRUCTION" [ref=f85e577] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f85e578]:
+                        - generic [ref=f85e579]:
+                          - button "Chapter Item Pointer Icons APPENDIX H SIGNS" [ref=f85e581] [cursor=pointer]:
+                            - generic [ref=f85e582]: 󰅂
+                          - paragraph [ref=f85e585]:
+                            - link "APPENDIX H SIGNS" [ref=f85e586] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f85e587]:
+                        - generic [ref=f85e588]:
+                          - button "Chapter Item Pointer Icons APPENDIX I PATIO COVERS" [ref=f85e590] [cursor=pointer]:
+                            - generic [ref=f85e591]: 󰅂
+                          - paragraph [ref=f85e594]:
+                            - link "APPENDIX I PATIO COVERS" [ref=f85e595] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f85e596]:
+                        - generic [ref=f85e597]:
+                          - button "Chapter Item Pointer Icons APPENDIX J GRADING" [ref=f85e599] [cursor=pointer]:
+                            - generic [ref=f85e600]: 󰅂
+                          - paragraph [ref=f85e603]:
+                            - link "APPENDIX J GRADING" [ref=f85e604] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f85e605]:
+                        - generic [ref=f85e606]:
+                          - button "Chapter Item Pointer Icons APPENDIX K ADMINISTRATIVE PROVISIONS" [ref=f85e608] [cursor=pointer]:
+                            - generic [ref=f85e609]: 󰅂
+                          - paragraph [ref=f85e612]:
+                            - link "APPENDIX K ADMINISTRATIVE PROVISIONS" [ref=f85e613] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f85e614]:
+                        - generic [ref=f85e615]:
+                          - button "Chapter Item Pointer Icons APPENDIX L EARTHQUAKE RECORDING INSTRUMENTATION" [ref=f85e617] [cursor=pointer]:
+                            - generic [ref=f85e618]: 󰅂
+                          - paragraph [ref=f85e621]:
+                            - link "APPENDIX L EARTHQUAKE RECORDING INSTRUMENTATION" [ref=f85e622] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f85e623]:
+                        - generic [ref=f85e624]:
+                          - button "Chapter Item Pointer Icons APPENDIX M TSUNAMI-GENERATED FLOOD HAZARDS" [ref=f85e626] [cursor=pointer]:
+                            - generic [ref=f85e627]: 󰅂
+                          - paragraph [ref=f85e630]:
+                            - link "APPENDIX M TSUNAMI-GENERATED FLOOD HAZARDS" [ref=f85e631] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f85e632]:
+                        - generic [ref=f85e633]:
+                          - button "Chapter Item Pointer Icons APPENDIX N REPLICABLE BUILDINGS" [ref=f85e635] [cursor=pointer]:
+                            - generic [ref=f85e636]: 󰅂
+                          - paragraph [ref=f85e639]:
+                            - link "APPENDIX N REPLICABLE BUILDINGS" [ref=f85e640] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f85e641]:
+                        - generic [ref=f85e642]:
+                          - button "Chapter Item Pointer Icons [A] APPENDIX O PERFORMANCE-BASED APPLICATION" [ref=f85e644] [cursor=pointer]:
+                            - generic [ref=f85e645]: 󰅂
+                          - paragraph [ref=f85e648]:
+                            - link "[A] APPENDIX O PERFORMANCE-BASED APPLICATION" [ref=f85e649] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f85e650]:
+                        - generic [ref=f85e651]:
+                          - button "Chapter Item Pointer Icons APPENDIX P SLEEPING LOFTS" [ref=f85e653] [cursor=pointer]:
+                            - generic [ref=f85e654]: 󰅂
+                          - paragraph [ref=f85e657]:
+                            - link "APPENDIX P SLEEPING LOFTS" [ref=f85e658] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f85e659]:
+                        - generic [ref=f85e660]:
+                          - button "Chapter Item Pointer Icons INDEX" [ref=f85e662] [cursor=pointer]
+                          - paragraph [ref=f85e664]:
+                            - link "INDEX" [ref=f85e665] [cursor=pointer]:
+                              - /url: javascript:void(0);
+              - generic [ref=f85e670]:
+                - generic [ref=f85e671]:
+                  - generic: 󰌷 󱞆 󰃄 󰆏 󰇙
+                  - generic [ref=f85e672]:
+                    - heading "CHAPTER 6 TYPES OF CONSTRUCTION" [level=2] [ref=f85e673]
+                    - generic [ref=f85e674]:
+                      - paragraph [ref=f85e675]: "User notes:"
+                      - paragraph [ref=f85e676]:
+                        - generic [ref=f85e677]: "About this chapter:"
+                        - generic [ref=f85e678]: Chapter 6 establishes five types of construction in which each building must be categorized. This chapter looks at the materials used in the building (combustible or noncombustible) and the extent to which building elements such as the building frame, roof, wall and floor can resist fire. Depending on the type of construction and the specific building element, fire resistance of 1 to 3 hours is specified.
+                      - paragraph [ref=f85e679]:
+                        - generic [ref=f85e680]: "Code development reminder: Code change proposals to sections in this chapter will be considered by one of the code development committees meeting during the 2025 (Group B) Code Development Cycle."
+                - generic [ref=f85e681]:
+                  - generic [ref=f85e682]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "SECTION 601 GENERAL" [level=2] [ref=f85e683]
+                  - figure [ref=f85e684]:
+                    - generic [ref=f85e685]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - generic [ref=f85e686]:
+                        - paragraph [ref=f85e687]: TABLE 601
+                        - paragraph [ref=f85e688]: FIRE-RESISTANCE RATING REQUIREMENTS FOR BUILDING ELEMENTS (HOURS)
+                      - table [ref=f85e689]:
+                        - rowgroup [ref=f85e690]:
+                          - row [ref=f85e691]:
+                            - cell "BUILDING ELEMENT" [ref=f85e692]
+                            - cell "TYPE I" [ref=f85e693]
+                            - cell "TYPE II" [ref=f85e694]
+                            - cell "TYPE III" [ref=f85e695]
+                            - cell "TYPE IV" [ref=f85e696]
+                            - cell "TYPE V" [ref=f85e697]
+                          - row [ref=f85e698]:
+                            - cell "A" [ref=f85e699]
+                            - cell "B" [ref=f85e700]
+                            - cell "A" [ref=f85e701]
+                            - cell "B" [ref=f85e702]
+                            - cell "A" [ref=f85e703]
+                            - cell "B" [ref=f85e704]
+                            - cell "A" [ref=f85e705]
+                            - cell "B" [ref=f85e706]
+                            - cell "C" [ref=f85e707]
+                            - cell "HT" [ref=f85e708]
+                            - cell "A" [ref=f85e709]
+                            - cell "B" [ref=f85e710]
+                          - row [ref=f85e711]:
+                            - cell [ref=f85e712]:
+                              - text: Primary structural frame
+                              - superscript [ref=f85e713]: f
+                              - text: (see Section 202)
+                            - cell [ref=f85e714]:
+                              - text: "3"
+                              - superscript [ref=f85e715]: a, b
+                            - cell [ref=f85e716]:
+                              - text: "2"
+                              - superscript [ref=f85e717]: a, b
+                              - superscript [ref=f85e718]: ", c"
+                            - cell [ref=f85e719]:
+                              - text: "1"
+                              - superscript [ref=f85e720]: b, c
+                            - cell [ref=f85e721]:
+                              - text: "0"
+                              - superscript [ref=f85e722]: c
+                            - cell [ref=f85e723]:
+                              - text: "1"
+                              - superscript [ref=f85e724]: b, c
+                            - cell "0" [ref=f85e725]
+                            - cell [ref=f85e726]:
+                              - text: "3"
+                              - superscript [ref=f85e727]: a
+                            - cell [ref=f85e728]:
+                              - text: "2"
+                              - superscript [ref=f85e729]: a
+                            - cell [ref=f85e730]:
+                              - text: "2"
+                              - superscript [ref=f85e731]: a
+                            - cell "HT" [ref=f85e732]
+                            - cell [ref=f85e733]:
+                              - text: "1"
+                              - superscript [ref=f85e734]: b, c
+                            - cell "0" [ref=f85e735]
+                          - row [ref=f85e736]:
+                            - cell "Bearing walls" [ref=f85e737]
+                            - cell [ref=f85e738]
+                          - row [ref=f85e739]:
+                            - cell [ref=f85e740]:
+                              - generic [ref=f85e741]:
+                                - text: Exterior
+                                - superscript [ref=f85e742]: e, f
+                            - cell "3" [ref=f85e743]
+                            - cell "2" [ref=f85e744]
+                            - cell "1" [ref=f85e745]
+                            - cell "0" [ref=f85e746]
+                            - cell "2" [ref=f85e747]
+                            - cell "2" [ref=f85e748]
+                            - cell "3" [ref=f85e749]
+                            - cell "2" [ref=f85e750]
+                            - cell "2" [ref=f85e751]
+                            - cell "2" [ref=f85e752]
+                            - cell "1" [ref=f85e753]
+                            - cell "0" [ref=f85e754]
+                          - row [ref=f85e755]:
+                            - cell "Interior" [ref=f85e756]
+                            - cell [ref=f85e758]:
+                              - text: "3"
+                              - superscript [ref=f85e759]: a
+                            - cell [ref=f85e760]:
+                              - text: "2"
+                              - superscript [ref=f85e761]: a
+                            - cell "1" [ref=f85e762]
+                            - cell "0" [ref=f85e763]
+                            - cell "1" [ref=f85e764]
+                            - cell "0" [ref=f85e765]
+                            - cell "3" [ref=f85e766]
+                            - cell "2" [ref=f85e767]
+                            - cell "2" [ref=f85e768]
+                            - cell [ref=f85e769]:
+                              - text: 1/HT
+                              - superscript [ref=f85e770]: g
+                            - cell "1" [ref=f85e771]
+                            - cell "0" [ref=f85e772]
+                          - row [ref=f85e773]:
+                            - cell "Nonbearing walls and partitions Exterior" [ref=f85e774]:
+                              - text: Nonbearing walls and partitions
+                              - generic [ref=f85e775]: Exterior
+                            - cell "See Table 705.5" [ref=f85e776]
+                          - row [ref=f85e777]:
+                            - cell [ref=f85e778]:
+                              - text: Nonbearing walls and partitions
+                              - generic [ref=f85e779]:
+                                - text: Interior
+                                - superscript [ref=f85e780]: d
+                            - cell "0" [ref=f85e781]
+                            - cell "0" [ref=f85e782]
+                            - cell "0" [ref=f85e783]
+                            - cell "0" [ref=f85e784]
+                            - cell "0" [ref=f85e785]
+                            - cell "0" [ref=f85e786]
+                            - cell "0" [ref=f85e787]
+                            - cell "0" [ref=f85e788]
+                            - cell "0" [ref=f85e789]
+                            - cell "See Section 2304.11.2" [ref=f85e790]
+                            - cell "0" [ref=f85e791]
+                            - cell "0" [ref=f85e792]
+                          - row [ref=f85e793]:
+                            - cell "Floor construction and associated secondary structural members (see Section 202)" [ref=f85e794]
+                            - cell "2" [ref=f85e795]
+                            - cell "2" [ref=f85e796]
+                            - cell "1" [ref=f85e797]
+                            - cell "0" [ref=f85e798]
+                            - cell "1" [ref=f85e799]
+                            - cell "0" [ref=f85e800]
+                            - cell "2" [ref=f85e801]
+                            - cell "2" [ref=f85e802]
+                            - cell "2" [ref=f85e803]
+                            - cell "HT" [ref=f85e804]
+                            - cell "1" [ref=f85e805]
+                            - cell "0" [ref=f85e806]
+                          - row [ref=f85e807]:
+                            - cell "Roof construction and associated secondary structural members (see Section 202)" [ref=f85e808]
+                            - cell [ref=f85e809]:
+                              - text: "1"
+                              - superscript [ref=f85e810]: "1"
+                              - text: /
+                              - subscript [ref=f85e811]: "2"
+                              - superscript [ref=f85e812]: b
+                            - cell [ref=f85e813]:
+                              - text: "1"
+                              - superscript [ref=f85e814]: b, c
+                            - cell [ref=f85e815]:
+                              - text: "1"
+                              - superscript [ref=f85e816]: b, c
+                            - cell [ref=f85e817]:
+                              - text: "0"
+                              - superscript [ref=f85e818]: c
+                            - cell [ref=f85e819]:
+                              - text: "1"
+                              - superscript [ref=f85e820]: b, c
+                            - cell "0" [ref=f85e821]
+                            - cell [ref=f85e822]:
+                              - text: "1"
+                              - superscript [ref=f85e823]: "1"
+                              - text: /
+                              - subscript [ref=f85e824]: "2"
+                            - cell "1" [ref=f85e825]
+                            - cell "1" [ref=f85e826]
+                            - cell "HT" [ref=f85e827]
+                            - cell [ref=f85e828]:
+                              - text: "1"
+                              - superscript [ref=f85e829]: b, c
+                            - cell "0" [ref=f85e830]
+                      - generic [ref=f85e831]:
+                        - paragraph [ref=f85e832]: "For SI: 1 foot = 304.8 mm."
+                        - list [ref=f85e835]:
+                          - listitem [ref=f85e836]:
+                            - paragraph [ref=f85e837]:
+                              - generic [ref=f85e838]: a.
+                              - text: "Roof supports: Fire-resistance ratings of primary structural frame and bearing walls are permitted to be reduced by 1 hour where supporting a roof only."
+                          - listitem [ref=f85e839]:
+                            - paragraph [ref=f85e840]:
+                              - generic [ref=f85e841]: b.
+                              - text: Except in Group F-1, H, M and S-1 occupancies, fire protection of structural members in roof construction shall not be required, including protection of primary structural frame members, roof framing and decking where every part of the roof construction is 20 feet or more above any floor
+                              - insertion [ref=f85e842]: or mezzanine
+                              - text: immediately below. Fire-retardant-treated wood members shall be allowed to be used for such unprotected members.
+                          - listitem [ref=f85e843]:
+                            - paragraph [ref=f85e844]:
+                              - generic [ref=f85e845]: c.
+                              - text: In all occupancies, heavy timber complying with Section 2304.11 shall be allowed for roof construction, including primary structural frame members, where a 1-hour or less fire-resistance rating is required.
+                          - listitem [ref=f85e846]:
+                            - paragraph [ref=f85e847]:
+                              - generic [ref=f85e848]: d.
+                              - text: Not less than the fire-resistance rating required by other sections of this code.
+                          - listitem [ref=f85e849]:
+                            - paragraph [ref=f85e850]:
+                              - generic [ref=f85e851]: e.
+                              - text: Not less than the fire-resistance rating based on fire separation distance (see Table 705.5).
+                          - listitem [ref=f85e852]:
+                            - paragraph [ref=f85e853]:
+                              - generic [ref=f85e854]: f.
+                              - text: Not less than the fire-resistance rating as referenced in Section 704.9.
+                          - listitem [ref=f85e855]:
+                            - paragraph [ref=f85e856]:
+                              - generic [ref=f85e857]: g.
+                              - text: Heavy timber bearing walls supporting more than two floors or more than a floor and a roof shall have a fire-resistance rating of not less than 1 hour.
+                  - generic [ref=f85e859]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "601.1 Scope." [level=3] [ref=f85e860]
+                    - generic [ref=f85e861]: The provisions of this chapter shall control the classification of buildings as to type of construction.
+                - generic [ref=f85e862]:
+                  - generic [ref=f85e863]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "SECTION 602 CONSTRUCTION CLASSIFICATION" [level=2] [ref=f85e864]
+                  - generic [ref=f85e865]:
+                    - generic [ref=f85e866]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "602.1 General." [level=3] [ref=f85e867]
+                      - generic [ref=f85e868]:
+                        - text: Buildings and structures erected or to be erected, altered or extended in height or area shall be classified in one of the five construction types defined in Sections 602.2 through 602.5. The
+                        - generic [ref=f85e869]: building elements
+                        - text: shall have a fire-resistance rating not less than that specified in Table 601 and
+                        - generic [ref=f85e870]: exterior walls
+                        - text: shall have a fire-resistance rating not less than that specified in Table 705.5. Where required to have a fire-resistance rating by Table 601,
+                        - generic [ref=f85e871]: building elements
+                        - text: shall comply with the applicable provisions of Section 703.2. The protection of openings, ducts and air transfer openings in building elements shall not be required unless required by other provisions of this code.
+                    - generic [ref=f85e873]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "602.1.1 Minimum requirements." [level=4] [ref=f85e874]
+                      - generic [ref=f85e875]: A building or portion thereof shall not be required to conform to the details of a type of construction higher than that type which meets the minimum requirements based on occupancy even though certain features of such a building actually conform to a higher type of construction.
+                  - generic [ref=f85e877]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "602.2 Types I and II." [level=3] [ref=f85e878]
+                    - generic [ref=f85e879]:
+                      - text: Types I and II construction are those types of construction in which the
+                      - generic [ref=f85e880]: building elements
+                      - text: specified in Table 601 are of noncombustible materials, except as permitted in Section 603 and elsewhere in this code.
+                  - generic [ref=f85e882]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "602.3 Type III." [level=3] [ref=f85e883]
+                    - generic [ref=f85e884]:
+                      - text: Type III construction is that type of construction in which the exterior walls are of noncombustible materials and the interior
+                      - generic [ref=f85e885]: building elements
+                      - text: are of any material permitted by this code. Fire-retardant-treated wood framing and sheathing complying with Section 2303.2 shall be permitted within exterior wall assemblies of a 2-hour rating or less.
+                  - generic [ref=f85e886]:
+                    - generic [ref=f85e887]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "602.4 Type IV." [level=3] [ref=f85e888]
+                      - generic [ref=f85e889]:
+                        - paragraph [ref=f85e890]:
+                          - text: Type IV construction is that type of construction in which the
+                          - generic [ref=f85e891]: building elements
+                          - text: are
+                          - generic [ref=f85e892]: mass timber
+                          - text: or noncombustible materials and have
+                          - generic [ref=f85e893]: fire-resistance ratings
+                          - text: in accordance with Table 601.
+                          - generic [ref=f85e894]: Mass timber
+                          - text: elements shall meet the fire-resistance-rating requirements of this section based on either the
+                          - generic [ref=f85e895]: fire-resistance rating
+                          - text: of the noncombustible protection, the
+                          - generic [ref=f85e896]: mass timber
+                          - text: ", or a combination of both and shall be determined in accordance with Section 703.2. The minimum dimensions and permitted materials for"
+                          - generic [ref=f85e897]: building elements
+                          - text: shall comply with the provisions of this section and Section 2304.11.
+                          - generic [ref=f85e898]: Mass timber
+                          - text: elements of Types IV-A, IV-B and IV-C construction shall be protected with noncombustible protection applied directly to the
+                          - generic [ref=f85e899]: mass timber
+                          - text: in accordance with Sections 602.4.1 through 602.4.3. The time assigned to the noncombustible protection shall be determined in accordance with Section 703.6 and comply with Section 722.7.
+                        - paragraph [ref=f85e900]:
+                          - generic [ref=f85e901]: Cross-laminated timber
+                          - text: shall be labeled as conforming to ANSI/APA PRG 320 as referenced in Section 2303.1.4.
+                        - paragraph [ref=f85e902]:
+                          - text: Exterior load-bearing walls and nonload-bearing walls shall be
+                          - generic [ref=f85e903]: mass timber
+                          - text: construction, or shall be of noncombustible construction.
+                        - paragraph [ref=f85e905]:
+                          - generic [ref=f85e906]: "Exception:"
+                          - text: Exterior
+                          - generic [ref=f85e909]: load-bearing walls
+                          - text: and
+                          - generic [ref=f85e910]: nonload-bearing walls
+                          - text: of Type IV-HT Construction in accordance with Section 602.4.4.
+                        - paragraph [ref=f85e911]:
+                          - text: The interior
+                          - generic [ref=f85e912]: building elements
+                          - text: ", including nonload-bearing walls and partitions, shall be of"
+                          - generic [ref=f85e913]: mass timber
+                          - text: construction or of noncombustible construction.
+                        - paragraph [ref=f85e915]:
+                          - generic [ref=f85e916]: "Exception:"
+                          - text: Interior building elements and
+                          - generic [ref=f85e921]: nonload-bearing walls
+                          - text: and partitions of Type IV-HT construction in accordance with Section 602.4.4.
+                        - paragraph [ref=f85e922]: Combustible concealed spaces are not permitted except as otherwise indicated in Sections 602.4.1 through 602.4.4. Combustible stud spaces within light frame walls of Type IV-HT construction shall not be considered concealed spaces, but shall comply with Section 718.
+                        - paragraph [ref=f85e923]:
+                          - text: In buildings of Type IV-A, IV-B, and IV-C construction with an occupied floor located more than 75 feet (22 860 mm) above the lowest level of fire department
+                          - insertion [ref=f85e924]: vehicle
+                          - text: access, up to and including 12
+                          - generic [ref=f85e925]: stories
+                          - text: or 180 feet (54 864 mm) above
+                          - generic [ref=f85e926]: grade plane
+                          - text: ","
+                          - generic [ref=f85e927]: mass timber
+                          - text: interior exit and elevator hoistway enclosures shall be protected in accordance with Section 602.4.1.2. In buildings greater than 12
+                          - generic [ref=f85e928]: stories
+                          - text: or 180 feet (54 864 mm) above
+                          - generic [ref=f85e929]: grade plane
+                          - text: ", interior exit and elevator hoistway enclosures shall be constructed of noncombustible materials."
+                    - generic [ref=f85e930]:
+                      - generic [ref=f85e931]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading "602.4.1 Type IV-A." [level=4] [ref=f85e932]:
+                          - text: 602.4.1
+                          - generic [ref=f85e933]: Type IV-A.
+                        - generic [ref=f85e934]:
+                          - generic [ref=f85e935]: Building elements
+                          - text: in Type IV-A construction shall be protected in accordance with Sections 602.4.1.1 through 602.4.1.6. The required
+                          - generic [ref=f85e936]: fire-resistance rating
+                          - text: of noncombustible elements and protected
+                          - generic [ref=f85e937]: mass timber
+                          - text: elements shall be determined in accordance with Section 703.2.
+                      - generic [ref=f85e939]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading "602.4.1.1 Exterior protection." [level=5] [ref=f85e940]:
+                          - text: 602.4.1.1
+                          - generic [ref=f85e941]: Exterior protection.
+                        - generic [ref=f85e942]:
+                          - text: The outside face of
+                          - generic [ref=f85e943]: exterior walls
+                          - text: of
+                          - generic [ref=f85e944]: mass timber
+                          - text: construction shall be protected with noncombustible protection with a minimum assigned time of 40 minutes, as specified in Table 722.7.1(1). Components of the exterior wall covering shall be of noncombustible material except
+                          - generic [ref=f85e945]: water-resistive barriers
+                          - text: having a peak heat release rate of less than 150kW/m
+                          - superscript [ref=f85e946]: "2"
+                          - text: ", a total heat release of less than 20 MJ/m"
+                          - superscript [ref=f85e947]: "2"
+                          - text: and an effective heat of combustion of less than 18MJ/kg as determined in accordance with ASTM E1354 and having a
+                          - generic [ref=f85e948]: flame spread index
+                          - text: of 25 or less and a
+                          - generic [ref=f85e949]: smoke-developed index
+                          - text: of 450 or less as determined in accordance with ASTM E84 or UL 723. The ASTM E1354 test shall be conducted on specimens at the thickness intended for use, in the horizontal orientation and at an incident radiant heat flux of 50 kW/m
+                          - superscript [ref=f85e950]: "2."
+                      - generic [ref=f85e951]:
+                        - generic [ref=f85e952]:
+                          - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                          - heading "602.4.1.2 Interior protection." [level=5] [ref=f85e953]:
+                            - text: 602.4.1.2
+                            - generic [ref=f85e954]: Interior protection.
+                          - generic [ref=f85e955]:
+                            - text: Interior faces of all
+                            - generic [ref=f85e956]: mass timber
+                            - text: elements, including the inside faces of exterior
+                            - generic [ref=f85e957]: mass timber
+                            - text: walls and
+                            - generic [ref=f85e958]: mass timber
+                            - text: roofs, shall be protected with materials complying with Section 703.3.
+                        - generic [ref=f85e960]:
+                          - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                          - heading "602.4.1.2.1 Protection time." [level=6] [ref=f85e961]:
+                            - text: 602.4.1.2.1
+                            - generic [ref=f85e962]: Protection time.
+                          - generic [ref=f85e963]: Noncombustible protection shall contribute a time equal to or greater than times assigned in Table 722.7.1(1), but not less than 80 minutes. The use of materials and their respective protection contributions specified in Table 722.7.1(2) shall be permitted to be used for compliance with Section 722.7.1.
+                      - generic [ref=f85e965]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading "602.4.1.3 Floors." [level=5] [ref=f85e966]:
+                          - text: 602.4.1.3
+                          - generic [ref=f85e967]: Floors.
+                        - generic [ref=f85e968]:
+                          - text: The floor assembly shall contain a noncombustible material not less than 1 inch (25 mm) in thickness above the
+                          - generic [ref=f85e969]: mass timber
+                          - text: . Floor finishes in accordance with Section 804 shall be permitted on top of the noncombustible material. The underside of floor assemblies shall be protected in accordance with Section 602.4.1.2.
+                      - generic [ref=f85e971]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading "602.4.1.4 Roofs." [level=5] [ref=f85e972]:
+                          - text: 602.4.1.4
+                          - generic [ref=f85e973]: Roofs.
+                        - generic [ref=f85e974]:
+                          - text: The interior surfaces of roof assemblies shall be protected in accordance with Section 602.4.1.2.
+                          - generic [ref=f85e975]: Roof coverings
+                          - text: in accordance with Chapter 15 shall be permitted on the outside surface of the roof assembly.
+                      - generic [ref=f85e977]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading "602.4.1.5 Concealed spaces." [level=5] [ref=f85e978]:
+                          - text: 602.4.1.5
+                          - generic [ref=f85e979]: Concealed spaces.
+                        - generic [ref=f85e980]: Concealed spaces shall not contain combustibles other than electrical, mechanical, fire protection, or plumbing materials and equipment permitted in plenums in accordance with Section 602 of the International Mechanical Code, and shall comply with all applicable provisions of Section 718. Combustible construction forming concealed spaces shall be protected in accordance with Section 602.4.1.2.
+                      - generic [ref=f85e982]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading "602.4.1.6 Shafts." [level=5] [ref=f85e983]:
+                          - text: 602.4.1.6
+                          - generic [ref=f85e984]: Shafts.
+                        - generic [ref=f85e985]:
+                          - generic [ref=f85e986]: Shafts
+                          - text: shall be permitted in accordance with Sections 713 and 718. Both the
+                          - generic [ref=f85e987]: shaft
+                          - text: side and room side of
+                          - generic [ref=f85e988]: mass timber
+                          - text: elements shall be protected in accordance with Section 602.4.1.2.
+                    - generic [ref=f85e989]:
+                      - generic [ref=f85e990]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading "602.4.2 Type IV-B." [level=4] [ref=f85e991]:
+                          - text: 602.4.2
+                          - generic [ref=f85e992]: Type IV-B.
+                        - generic [ref=f85e993]:
+                          - generic [ref=f85e994]: Building elements
+                          - text: in Type IV-B construction shall be protected in accordance with Sections 602.4.2.1 through 602.4.2.6. The required
+                          - generic [ref=f85e995]: fire-resistance rating
+                          - text: of noncombustible elements or
+                          - generic [ref=f85e996]: mass timber
+                          - text: elements shall be determined in accordance with Section 703.2.
+                      - generic [ref=f85e998]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading "602.4.2.1 Exterior protection." [level=5] [ref=f85e999]:
+                          - text: 602.4.2.1
+                          - generic [ref=f85e1000]: Exterior protection.
+                        - generic [ref=f85e1001]:
+                          - text: The outside face of
+                          - generic [ref=f85e1002]: exterior walls
+                          - text: of
+                          - generic [ref=f85e1003]: mass timber
+                          - text: construction shall be protected with noncombustible protection with a minimum assigned time of 40 minutes, as specified in Table 722.7.1(1). Components of the
+                          - generic [ref=f85e1004]: exterior wall covering
+                          - text: shall be of noncombustible material except water-resistive barriers having a peak heat release rate of less than 150kW/m
+                          - superscript [ref=f85e1005]: "2"
+                          - text: ", a total heat release of less than 20 MJ/m"
+                          - superscript [ref=f85e1006]: "2"
+                          - text: and an effective heat of combustion of less than 18MJ/kg as determined in accordance with ASTM E1354, and having a
+                          - generic [ref=f85e1007]: flame spread index
+                          - text: of 25 or less and a
+                          - generic [ref=f85e1008]: smoke-developed index
+                          - text: of 450 or less as determined in accordance with ASTM E84 or UL 723. The ASTM E1354 test shall be conducted on specimens at the thickness intended for use, in the horizontal orientation and at an incident radiant heat flux of 50 kW/m
+                          - superscript [ref=f85e1009]: "2"
+                          - text: .
+                      - generic [ref=f85e1010]:
+                        - generic [ref=f85e1011]:
+                          - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                          - heading "602.4.2.2 Interior protection." [level=5] [ref=f85e1012]:
+                            - text: 602.4.2.2
+                            - generic [ref=f85e1013]: Interior protection.
+                          - generic [ref=f85e1014]:
+                            - text: Interior faces of all
+                            - generic [ref=f85e1015]: mass timber
+                            - text: elements, including the inside face of exterior
+                            - generic [ref=f85e1016]: mass timber
+                            - text: walls and
+                            - generic [ref=f85e1017]: mass timber
+                            - text: roofs, shall be protected, as required by this section, with materials complying with Section 703.3
+                            - generic "Technical code changes from previous edition of the I-Codes are shown in blue text"
+                            - text: .
+                        - generic [ref=f85e1019]:
+                          - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                          - heading "602.4.2.2.1 Protection time." [level=6] [ref=f85e1020]:
+                            - text: 602.4.2.2.1
+                            - generic [ref=f85e1021]: Protection time.
+                          - generic [ref=f85e1022]: Noncombustible protection shall contribute a time equal to or greater than times assigned in Table 722.7.1(1), but not less than 80 minutes. The use of materials and their respective protection contributions specified in Table 722.7.1(2) shall be permitted to be used for compliance with Section 722.7.1.
+                        - generic [ref=f85e1024]:
+                          - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                          - heading "602.4.2.2.2 Protected area." [level=6] [ref=f85e1025]:
+                            - text: 602.4.2.2.2
+                            - generic [ref=f85e1026]: Protected area.
+                          - generic [ref=f85e1027]:
+                            - text: Interior faces of
+                            - generic [ref=f85e1028]: mass timber
+                            - text: elements, including the inside face of exterior
+                            - generic [ref=f85e1029]: mass timber walls
+                            - text: and
+                            - generic [ref=f85e1030]: mass timber roofs
+                            - text: ", shall be protected in accordance with Section 602.4.2.2.1."
+                            - generic [ref=f85e1031]:
+                              - paragraph [ref=f85e1032]:
+                                - generic [ref=f85e1033]: "Exceptions:"
+                                - text: "Unprotected portions of mass timber ceilings and walls complying with Section 602.4.2.2.4 and the following:"
+                              - list [ref=f85e1035]:
+                                - listitem [ref=f85e1036]:
+                                  - paragraph [ref=f85e1037]:
+                                    - generic [ref=f85e1038]: "1."
+                                    - text: "Unprotected portions of mass timber ceilings and walls complying with one of the following:"
+                                  - list [ref=f85e1039]:
+                                    - listitem [ref=f85e1040]:
+                                      - paragraph [ref=f85e1041]:
+                                        - generic [ref=f85e1042]: 1.1.
+                                        - text: Unprotected portions of mass timber ceilings, including attached beams, limited to an area
+                                        - insertion [ref=f85e1043]: less than or
+                                        - text: equal to
+                                        - insertion [ref=f85e1044]: "100"
+                                        - text: percent of the floor area in any dwelling unit
+                                        - insertion [ref=f85e1045]: within a story
+                                        - text: or fire area
+                                        - insertion [ref=f85e1046]: within a story
+                                        - text: .
+                                    - listitem [ref=f85e1047]:
+                                      - paragraph [ref=f85e1048]:
+                                        - generic [ref=f85e1049]: 1.2.
+                                        - text: Unprotected portions of mass timber walls, including attached columns, limited to an area
+                                        - insertion [ref=f85e1050]: less than or
+                                        - text: equal to 40 percent of the floor area in any dwelling unit
+                                        - insertion [ref=f85e1051]: within a story
+                                        - text: or fire area
+                                        - insertion [ref=f85e1052]: within a story
+                                        - text: .
+                                    - listitem [ref=f85e1053]:
+                                      - paragraph [ref=f85e1054]:
+                                        - generic [ref=f85e1055]: 1.3.
+                                        - text: Unprotected portions of both walls and ceilings of mass timber, including attached columns and beams, in any dwelling unit or fire area and in compliance with Section 602.4.2.2.3.
+                                - listitem [ref=f85e1056]:
+                                  - paragraph [ref=f85e1057]:
+                                    - generic [ref=f85e1058]: "2."
+                                    - text: Mass timber columns and beams that are not an integral portion of walls or ceilings, respectively, without restriction of either aggregate area or separation from one another.
+                        - generic [ref=f85e1060]:
+                          - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                          - heading "602.4.2.2.3 Mixed unprotected areas." [level=6] [ref=f85e1061]:
+                            - text: 602.4.2.2.3
+                            - generic [ref=f85e1062]: Mixed unprotected areas.
+                          - generic [ref=f85e1063]:
+                            - text: In each
+                            - generic [ref=f85e1064]: dwelling unit
+                            - text: or
+                            - generic [ref=f85e1065]: fire area
+                            - text: ", where both portions of ceilings and portions of walls are unprotected, the total allowable unprotected area shall be determined in accordance with Equation 6-1."
+                          - generic [ref=f85e1067]:
+                            - generic [ref=f85e1068]:
+                              - img "(Equation 6-1)" [ref=f85e1070]
+                              - generic [ref=f85e1071]: (Equation 6-1)
+                            - generic [ref=f85e1072]:
+                              - text: "where:"
+                              - generic [ref=f85e1073]:
+                                - generic [ref=f85e1074]:
+                                  - generic [ref=f85e1075]:
+                                    - text: U
+                                    - subscript [ref=f85e1076]: tc
+                                  - text: = Total unprotected mass timber ceiling areas.
+                                - generic [ref=f85e1077]:
+                                  - generic [ref=f85e1078]:
+                                    - text: U
+                                    - subscript [ref=f85e1079]: ac
+                                  - text: = Allowable unprotected mass timber ceiling area conforming to Exception 1.1 of Section 602.4.2.2.2.
+                                - generic [ref=f85e1080]:
+                                  - generic [ref=f85e1081]:
+                                    - text: U
+                                    - subscript [ref=f85e1082]: tw
+                                  - text: = Total unprotected mass timber wall areas.
+                                - generic [ref=f85e1083]:
+                                  - generic [ref=f85e1084]:
+                                    - text: U
+                                    - subscript [ref=f85e1085]: aw
+                                  - text: = Allowable unprotected mass timber wall area conforming to Exception 1.2 of Section 602.4.2.2.2.
+                        - generic [ref=f85e1087]:
+                          - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                          - heading "602.4.2.2.4 Separation distance between unprotected mass timber elements." [level=6] [ref=f85e1088]:
+                            - text: 602.4.2.2.4
+                            - generic [ref=f85e1089]: Separation distance between unprotected mass timber elements.
+                          - generic [ref=f85e1091]:
+                            - text: In each
+                            - generic [ref=f85e1092]: dwelling unit
+                            - text: or fire area, unprotected portions of
+                            - generic [ref=f85e1093]: mass timber
+                            - text: walls shall be not less than 15 feet (4572 mm) from unprotected portions of other walls measured horizontally along the floor.
+                      - generic [ref=f85e1095]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading "602.4.2.3 Floors." [level=5] [ref=f85e1096]:
+                          - text: 602.4.2.3
+                          - generic [ref=f85e1097]: Floors.
+                        - generic [ref=f85e1098]:
+                          - text: The floor assembly shall contain a noncombustible material not less than 1 inch (25 mm) in thickness above the
+                          - generic [ref=f85e1099]: mass timber
+                          - text: . Floor finishes in accordance with Section 804 shall be permitted on top of the noncombustible material.
+                          - insertion [ref=f85e1100]:
+                            - text: Except where unprotected mass timber ceilings are permitted in Section 602.4.2.2.2
+                            - generic "Technical code changes from previous edition of the I-Codes are shown in blue text"
+                            - text: ", the"
+                          - text: underside of floor assemblies shall be protected in accordance with Section 602.4.1.2.
+                      - generic [ref=f85e1102]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading "602.4.2.4 Roofs." [level=5] [ref=f85e1103]:
+                          - text: 602.4.2.4
+                          - generic [ref=f85e1104]: Roofs.
+                        - generic [ref=f85e1105]:
+                          - text: The interior surfaces of roof assemblies shall be protected in accordance with Section 602.4.2.2 except, in nonoccupiable spaces, they shall be treated as a concealed space with no portion left unprotected.
+                          - generic [ref=f85e1106]: Roof coverings
+                          - text: in accordance with Chapter 15 shall be permitted on the outside surface of the roof assembly.
+                      - generic [ref=f85e1108]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading "602.4.2.5 Concealed spaces." [level=5] [ref=f85e1109]:
+                          - text: 602.4.2.5
+                          - generic [ref=f85e1110]: Concealed spaces.
+                        - generic [ref=f85e1111]: Concealed spaces shall not contain combustibles other than electrical, mechanical, fire protection, or plumbing materials and equipment permitted in plenums in accordance with Section 602 of the International Mechanical Code, and shall comply with all applicable provisions of Section 718. Combustible construction forming concealed spaces shall be protected in accordance with Section 602.4.1.2.
+                      - generic [ref=f85e1113]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading "602.4.2.6 Shafts." [level=5] [ref=f85e1114]:
+                          - text: 602.4.2.6
+                          - generic [ref=f85e1115]: Shafts.
+                        - generic [ref=f85e1116]:
+                          - generic [ref=f85e1117]: Shafts
+                          - text: shall be permitted in accordance with Sections 713 and 718. Both the shaft side and room side of
+                          - generic [ref=f85e1118]: mass timber
+                          - text: elements shall be protected in accordance with Section 602.4.1.2.
+                    - generic [ref=f85e1119]:
+                      - generic [ref=f85e1120]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading "602.4.3 Type IV-C." [level=4] [ref=f85e1121]:
+                          - text: 602.4.3
+                          - generic [ref=f85e1122]: Type IV-C.
+                        - generic [ref=f85e1123]:
+                          - generic [ref=f85e1124]: Building elements
+                          - text: in Type IV-C construction shall be protected in accordance with Sections 602.4.3.1 through 602.4.3.6. The required
+                          - generic [ref=f85e1125]: fire-resistance rating
+                          - text: of
+                          - generic [ref=f85e1126]: building elements
+                          - text: shall be determined in accordance with Section 703.2.
+                      - generic [ref=f85e1128]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading "602.4.3.1 Exterior protection." [level=5] [ref=f85e1129]:
+                          - text: 602.4.3.1
+                          - generic [ref=f85e1130]: Exterior protection.
+                        - generic [ref=f85e1131]:
+                          - text: The exterior side of walls of combustible construction shall be protected with noncombustible protection with a minimum assigned time of 40 minutes, as determined in Table 722.7.1(1). Components of the exterior wall covering shall be of noncombustible material except
+                          - generic [ref=f85e1132]: water-resistive barriers
+                          - text: having a peak heat release rate of less than 150 kW/m
+                          - superscript [ref=f85e1133]: "2"
+                          - text: ", a total heat release of less than 20 MJ/m"
+                          - superscript [ref=f85e1134]: "2"
+                          - text: and an effective heat of combustion of less than 18 MJ/kg as determined in accordance with ASTM E1354 and having a
+                          - generic [ref=f85e1135]: flame spread index
+                          - text: of 25 or less and a
+                          - generic [ref=f85e1136]: smoke-developed index
+                          - text: of 450 or less as determined in accordance with ASTM E84 or UL 723. The ASTM E1354 test shall be conducted on specimens at the thickness intended for use, in the horizontal orientation and at an incident radiant heat flux of 50 kW/m
+                          - superscript [ref=f85e1137]: "2"
+                          - text: .
+                      - generic [ref=f85e1139]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading "602.4.3.2 Interior protection." [level=5] [ref=f85e1140]:
+                          - text: 602.4.3.2
+                          - generic [ref=f85e1141]: Interior protection.
+                        - generic [ref=f85e1142]:
+                          - generic [ref=f85e1143]: Mass timber
+                          - text: elements are permitted to be unprotected.
+                      - generic [ref=f85e1145]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading "602.4.3.3 Floors." [level=5] [ref=f85e1146]:
+                          - text: 602.4.3.3
+                          - generic [ref=f85e1147]: Floors.
+                        - generic [ref=f85e1148]: Floor finishes in accordance with Section 804 shall be permitted on top of the floor construction.
+                      - generic [ref=f85e1150]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading "602.4.3.4 Roof coverings." [level=5] [ref=f85e1151]:
+                          - text: 602.4.3.4
+                          - generic [ref=f85e1152]: Roof coverings.
+                        - generic [ref=f85e1153]:
+                          - generic [ref=f85e1154]: Roof coverings
+                          - text: in accordance with Chapter 15 shall be permitted on the outside surface of the roof assembly.
+                      - generic [ref=f85e1156]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading "602.4.3.5 Concealed spaces." [level=5] [ref=f85e1157]:
+                          - text: 602.4.3.5
+                          - generic [ref=f85e1158]: Concealed spaces.
+                        - generic [ref=f85e1159]: Concealed spaces shall not contain combustibles other than electrical, mechanical, fire protection, or plumbing materials and equipment permitted in plenums in accordance with Section 602 of the International Mechanical Code, and shall comply with all applicable provisions of Section 718. Combustible construction forming concealed spaces shall be protected with noncombustible protection with a minimum assigned time of 40 minutes, as specified in Table 722.7.1(1).
+                      - generic [ref=f85e1161]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading "602.4.3.6 Shafts." [level=5] [ref=f85e1162]:
+                          - text: 602.4.3.6
+                          - generic [ref=f85e1163]: Shafts.
+                        - generic [ref=f85e1164]:
+                          - generic [ref=f85e1165]: Shafts
+                          - text: shall be permitted in accordance with Sections 713 and 718.
+                          - generic [ref=f85e1166]: Shafts
+                          - text: and elevator hoistway and
+                          - generic [ref=f85e1167]: interior exit stairway
+                          - text: enclosures shall be protected with noncombustible protection with a minimum assigned time of 40 minutes, as specified in Table 722.7.1(1), on both the inside of the
+                          - generic [ref=f85e1168]: shaft
+                          - text: and the outside of the
+                          - generic [ref=f85e1169]: shaft .
+                    - generic [ref=f85e1170]:
+                      - generic [ref=f85e1171]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading "602.4.4 Type IV-HT." [level=4] [ref=f85e1172]:
+                          - text: 602.4.4
+                          - generic [ref=f85e1173]: Type IV-HT.
+                        - generic [ref=f85e1174]:
+                          - text: Type IV-HT (Heavy Timber) construction is that type of construction in which the
+                          - generic [ref=f85e1175]: exterior walls
+                          - text: are of noncombustible materials and the interior
+                          - generic [ref=f85e1176]: building elements
+                          - text: are of solid wood, laminated heavy timber or
+                          - generic [ref=f85e1177]: structural composite lumber
+                          - text: (SCL), without concealed spaces or with concealed spaces complying with Section 602.4.4.3. The minimum dimensions for permitted materials including solid timber, glued-laminated timber, SCL and
+                          - generic [ref=f85e1178]: cross-laminated timber
+                          - text: (CLT) and the details of Type IV construction shall comply with the provisions of this section and Section 2304.11.
+                          - generic [ref=f85e1179]: Exterior walls
+                          - text: complying with Section 602.4.4.1 or 602.4.4.2 shall be permitted. Interior walls and partitions not less than 1-hour fire-resistance rated or heavy timber conforming with Section 2304.11.2.2 shall be permitted.
+                      - generic [ref=f85e1181]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading "602.4.4.1 Fire-retardant-treated wood in exterior walls." [level=5] [ref=f85e1182]:
+                          - text: 602.4.4.1
+                          - generic [ref=f85e1183]: Fire-retardant-treated wood in exterior walls.
+                        - generic [ref=f85e1184]: Fire-retardant-treated wood framing and sheathing complying with Section 2303.2 shall be permitted within exterior wall assemblies with a 2-hour rating or less.
+                      - generic [ref=f85e1186]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading "602.4.4.2 Cross-laminated timber in exterior walls." [level=5] [ref=f85e1187]:
+                          - text: 602.4.4.2
+                          - generic [ref=f85e1188]: Cross-laminated timber in exterior walls.
+                        - generic [ref=f85e1189]:
+                          - paragraph [ref=f85e1190]:
+                            - text: Cross-laminated timber (CLT) not less than 4 inches (102 mm) in thickness complying with Section 2303.1.4 shall be permitted within
+                            - generic [ref=f85e1191]: exterior wall
+                            - text: assemblies with a 2-hour rating or less. Heavy timber structural members appurtenant to the CLT exterior wall shall meet the requirements of Table 2304.11 and be fire-resistance rated as required for the
+                            - generic [ref=f85e1192]: exterior wall
+                            - text: ". The exterior surface of the cross-laminated timber and heavy timber elements shall be protected by one of the following:"
+                          - list [ref=f85e1194]:
+                            - listitem [ref=f85e1195]:
+                              - paragraph [ref=f85e1196]:
+                                - generic [ref=f85e1197]: "1."
+                                - text: Fire-retardant-treated wood sheathing complying with Section 2303.2 and not less than
+                                - superscript [ref=f85e1198]: "15"
+                                - text: /
+                                - subscript [ref=f85e1199]: "32"
+                                - text: inch (12 mm) thick.
+                            - listitem [ref=f85e1200]:
+                              - paragraph [ref=f85e1201]:
+                                - generic [ref=f85e1202]: "2."
+                                - text: Gypsum board not less than
+                                - superscript [ref=f85e1203]: "1"
+                                - text: /
+                                - subscript [ref=f85e1204]: "2"
+                                - text: inch (12.7 mm) thick.
+                            - listitem [ref=f85e1205]:
+                              - paragraph [ref=f85e1206]:
+                                - generic [ref=f85e1207]: "3."
+                                - text: A noncombustible material.
+                      - generic [ref=f85e1209]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading "602.4.4.3 Concealed spaces." [level=5] [ref=f85e1210]:
+                          - text: 602.4.4.3
+                          - generic [ref=f85e1211]: Concealed spaces.
+                        - generic [ref=f85e1212]:
+                          - text: "Concealed spaces shall not contain combustible materials other than building elements and electrical, mechanical, fire protection, or plumbing materials and equipment permitted in plenums in accordance with Section 602 of the International Mechanical Code. Concealed spaces shall comply with applicable provisions of Section 718. Concealed spaces shall be protected in accordance with one or more of the following:"
+                          - list [ref=f85e1214]:
+                            - listitem [ref=f85e1215]:
+                              - paragraph [ref=f85e1216]:
+                                - generic [ref=f85e1217]: "1."
+                                - text: The building shall be sprinklered throughout in accordance with Section 903.3.1.1 and automatic sprinklers shall also be provided in the concealed space.
+                            - listitem [ref=f85e1218]:
+                              - paragraph [ref=f85e1219]:
+                                - generic [ref=f85e1220]: "2."
+                                - text: The concealed space shall be completely filled with noncombustible insulation.
+                            - listitem [ref=f85e1221]:
+                              - paragraph [ref=f85e1222]:
+                                - generic [ref=f85e1223]: "3."
+                                - insertion [ref=f85e1224]: Combustible surfaces
+                                - text: within the concealed space shall be fully sheathed with not less than
+                                - superscript [ref=f85e1225]: "5"
+                                - text: /
+                                - subscript [ref=f85e1226]: "8"
+                                - text: "-inch Type X gypsum board."
+                        - paragraph [ref=f85e1229]:
+                          - generic [ref=f85e1230]: "Exception:"
+                          - text: Concealed spaces within interior walls and partitions with a 1-hour or greater fire-resistance rating complying with Section 2304.11.2.2 shall not require additional protection.
+                      - generic [ref=f85e1235]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading "602.4.4.4 Exterior structural members." [level=5] [ref=f85e1236]
+                        - generic [ref=f85e1237]:
+                          - text: Where a
+                          - insertion [ref=f85e1238]: fire
+                          - text: separation
+                          - insertion [ref=f85e1239]: distance
+                          - text: of 20 feet (6096 mm) or more is provided, wood columns and arches conforming to heavy timber sizes complying with Section 2304.11 shall be permitted to be used externally.
+                  - generic [ref=f85e1241]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "602.5 Type V." [level=3] [ref=f85e1242]
+                    - generic [ref=f85e1243]: Type V construction is that type of construction in which the structural elements, exterior walls and interior walls are of any materials permitted by this code.
+                - generic [ref=f85e1244]:
+                  - generic [ref=f85e1245]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "SECTION 603 COMBUSTIBLE MATERIAL IN TYPES I AND II CONSTRUCTION" [level=2] [ref=f85e1246]
+                  - generic [ref=f85e1247]:
+                    - generic [ref=f85e1248]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "603.1 Allowable materials." [level=3] [ref=f85e1249]
+                      - generic [ref=f85e1250]:
+                        - paragraph [ref=f85e1251]: "Combustible materials shall be permitted in buildings of Type I or II construction in the following applications and in accordance with Sections 603.1.1 through 603.1.3:"
+                        - list [ref=f85e1253]:
+                          - listitem [ref=f85e1254]:
+                            - paragraph [ref=f85e1255]:
+                              - generic [ref=f85e1256]: "1."
+                              - text: Fire-retardant-treated wood
+                              - insertion [ref=f85e1257]:
+                                - text: complying with Section 2303.2
+                                - generic "Technical code changes from previous edition of the I-Codes are shown in blue text"
+                              - text: "shall be permitted in:"
+                            - list [ref=f85e1258]:
+                              - listitem [ref=f85e1259]:
+                                - paragraph [ref=f85e1260]:
+                                  - generic [ref=f85e1261]: 1.1.
+                                  - text: Nonbearing partitions where the required fire-resistance rating is 2 hours or less except in
+                                  - generic [ref=f85e1262]: shaft enclosures
+                                  - text: within Group I-2 occupancies and
+                                  - generic [ref=f85e1263]: ambulatory care facilities .
+                              - listitem [ref=f85e1264]:
+                                - paragraph [ref=f85e1265]:
+                                  - generic [ref=f85e1266]: 1.2.
+                                  - text: Nonbearing exterior walls where fire-resistance-rated construction is not required.
+                              - listitem [ref=f85e1267]:
+                                - paragraph [ref=f85e1268]:
+                                  - generic [ref=f85e1269]: 1.3.
+                                  - text: Roof construction, including girders, trusses, framing and decking.
+                                - generic [ref=f85e1270]:
+                                  - paragraph [ref=f85e1271]:
+                                    - generic [ref=f85e1272]: "Exceptions:"
+                                  - list [ref=f85e1274]:
+                                    - listitem [ref=f85e1275]:
+                                      - paragraph [ref=f85e1276]:
+                                        - generic [ref=f85e1277]: "1."
+                                        - text: In buildings of Type IA construction exceeding two stories above grade plane, fire-retardant-treated wood is not permitted in roof construction where the vertical distance from the upper floor to the roof is less than 20 feet (6096 mm).
+                                    - listitem [ref=f85e1278]:
+                                      - paragraph [ref=f85e1279]:
+                                        - generic [ref=f85e1280]: "2."
+                                        - text: Group I-2, roof construction containing
+                                        - generic [ref=f85e1281]: fire-retardant-treated wood
+                                        - text: shall be covered by not less than a Class A
+                                        - generic [ref=f85e1282]: roof covering
+                                        - text: or roof assembly, and the roof assembly shall have a
+                                        - generic [ref=f85e1283]: fire-resistance rating
+                                        - text: where required by the construction type.
+                              - listitem [ref=f85e1284]:
+                                - paragraph [ref=f85e1285]:
+                                  - generic [ref=f85e1286]: 1.4.
+                                  - text: Balconies, porches, decks and exterior stairways not used as required exits on buildings three stories or less above grade plane.
+                          - listitem [ref=f85e1287]:
+                            - paragraph [ref=f85e1288]:
+                              - generic [ref=f85e1289]: "2."
+                              - text: Thermal and acoustical insulation, other than foam plastics, having a flame spread index of not more than 25.
+                            - generic [ref=f85e1290]:
+                              - paragraph [ref=f85e1291]:
+                                - generic [ref=f85e1292]: "Exceptions:"
+                              - list [ref=f85e1294]:
+                                - listitem [ref=f85e1295]:
+                                  - paragraph [ref=f85e1296]:
+                                    - generic [ref=f85e1297]: "1."
+                                    - text: Insulation placed between two layers of noncombustible materials without an intervening airspace shall be allowed to have a flame spread index of not more than 100.
+                                - listitem [ref=f85e1298]:
+                                  - paragraph [ref=f85e1299]:
+                                    - generic [ref=f85e1300]: "2."
+                                    - text: Insulation installed between a finished floor and solid decking without intervening airspace shall be allowed to have a flame spread index of not more than 200.
+                          - listitem [ref=f85e1301]:
+                            - paragraph [ref=f85e1302]:
+                              - generic [ref=f85e1303]: "3."
+                              - text: Foam plastics in accordance with Chapter 26.
+                          - listitem [ref=f85e1304]:
+                            - paragraph [ref=f85e1305]:
+                              - generic [ref=f85e1306]: "4."
+                              - generic [ref=f85e1307]: Roof coverings
+                              - text: that have an A, B or C classification.
+                          - listitem [ref=f85e1308]:
+                            - paragraph [ref=f85e1309]:
+                              - generic [ref=f85e1310]: "5."
+                              - text: Interior floor finish and floor covering materials installed in accordance with Section 804.
+                          - listitem [ref=f85e1311]:
+                            - paragraph [ref=f85e1312]:
+                              - generic [ref=f85e1313]: "6."
+                              - text: Millwork such as doors, door frames, window sashes and frames.
+                          - listitem [ref=f85e1314]:
+                            - paragraph [ref=f85e1315]:
+                              - generic [ref=f85e1316]: "7."
+                              - text: Interior wall and ceiling finishes installed in accordance with Section 803.
+                          - listitem [ref=f85e1317]:
+                            - paragraph [ref=f85e1318]:
+                              - generic [ref=f85e1319]: "8."
+                              - text: Trim installed in accordance with Section 806.6.
+                          - listitem [ref=f85e1320]:
+                            - paragraph [ref=f85e1321]:
+                              - generic [ref=f85e1322]: "9."
+                              - text: Where not installed greater than 15 feet (4572 mm) above grade, show windows, nailing or furring strips and wooden bulkheads below show windows, including their frames, aprons and show cases.
+                          - listitem [ref=f85e1323]:
+                            - paragraph [ref=f85e1324]:
+                              - generic [ref=f85e1325]: "10."
+                              - text: Finish flooring installed in accordance with Section 805.
+                          - listitem [ref=f85e1326]:
+                            - paragraph [ref=f85e1327]:
+                              - generic [ref=f85e1328]: "11."
+                              - text: Partitions dividing portions of stores, offices or similar places occupied by one tenant only and that do not establish a corridor serving an occupant load of 30 or more shall be permitted to be constructed of fire-retardant-treated wood
+                              - insertion [ref=f85e1329]:
+                                - text: complying with Section 2303.2
+                                - generic "Technical code changes from previous edition of the I-Codes are shown in blue text"
+                              - text: ", 1-hour fire-resistance-rated construction or of wood panels or similar light construction up to 6 feet (1829 mm) in height."
+                          - listitem [ref=f85e1330]:
+                            - paragraph [ref=f85e1331]:
+                              - generic [ref=f85e1332]: "12."
+                              - generic [ref=f85e1333]: Stages
+                              - text: and
+                              - generic [ref=f85e1334]: platforms
+                              - text: constructed in accordance with Sections 410.2 and 410.3, respectively.
+                          - listitem [ref=f85e1335]:
+                            - paragraph [ref=f85e1336]:
+                              - generic [ref=f85e1337]: "13."
+                              - text: Combustible exterior wall coverings, balconies and similar projections and bay or oriel windows in accordance with Chapter 14 and Section 705.2.3.1.
+                          - listitem [ref=f85e1338]:
+                            - paragraph [ref=f85e1339]:
+                              - generic [ref=f85e1340]: "14."
+                              - text: Blocking such as for handrails, millwork, cabinets and window and door frames.
+                          - listitem [ref=f85e1341]:
+                            - paragraph [ref=f85e1342]:
+                              - generic [ref=f85e1343]: "15."
+                              - text: Light-transmitting plastics as permitted by Chapter 26.
+                          - listitem [ref=f85e1344]:
+                            - paragraph [ref=f85e1345]:
+                              - generic [ref=f85e1346]: "16."
+                              - text: Mastics and caulking materials applied to provide flexible seals between components of exterior wall construction.
+                          - listitem [ref=f85e1347]:
+                            - paragraph [ref=f85e1348]:
+                              - generic [ref=f85e1349]: "17."
+                              - text: Exterior plastic veneer installed in accordance with Section 2605.2.
+                          - listitem [ref=f85e1350]:
+                            - paragraph [ref=f85e1351]:
+                              - generic [ref=f85e1352]: "18."
+                              - text: Nailing or furring strips as permitted by Section 803.15.
+                          - listitem [ref=f85e1353]:
+                            - paragraph [ref=f85e1354]:
+                              - generic [ref=f85e1355]: "19."
+                              - text: Heavy timber as permitted by Note c to Table 601 and Sections 602.4.4.4 and 705.2.3.1.
+                          - listitem [ref=f85e1356]:
+                            - paragraph [ref=f85e1357]:
+                              - generic [ref=f85e1358]: "20."
+                              - text: Aggregates, component materials and admixtures as permitted by Section 703.2.1.2.
+                          - listitem [ref=f85e1359]:
+                            - paragraph [ref=f85e1360]:
+                              - generic [ref=f85e1361]: "21."
+                              - text: Sprayed fire-
+                              - insertion [ref=f85e1362]: resistive
+                              - text: materials and intumescent fire-
+                              - insertion [ref=f85e1363]: resistive
+                              - insertion [ref=f85e1364]: materials
+                              - text: ", determined on the basis of fire resistance tests in accordance with Section 703.2 and installed in accordance with Sections 1705.15 and 1705.16, respectively."
+                          - listitem [ref=f85e1365]:
+                            - paragraph [ref=f85e1366]:
+                              - generic [ref=f85e1367]: "22."
+                              - text: Materials used to protect penetrations in fire-resistance-rated assemblies in accordance with Section 714.
+                          - listitem [ref=f85e1368]:
+                            - paragraph [ref=f85e1369]:
+                              - generic [ref=f85e1370]: "23."
+                              - text: Materials used to protect joints in fire-resistance-rated assemblies in accordance with Section 715.
+                          - listitem [ref=f85e1371]:
+                            - paragraph [ref=f85e1372]:
+                              - generic [ref=f85e1373]: "24."
+                              - text: Materials allowed in the concealed spaces of buildings of Types I and II construction in accordance with Section 718.5.
+                          - listitem [ref=f85e1374]:
+                            - paragraph [ref=f85e1375]:
+                              - generic [ref=f85e1376]: "25."
+                              - text: Materials exposed within plenums complying with Section 602 of the International Mechanical Code.
+                          - listitem [ref=f85e1377]:
+                            - paragraph [ref=f85e1378]:
+                              - generic [ref=f85e1379]: "26."
+                              - text: Wall construction of freezers and coolers of less than 1,000 square feet (92.9 m
+                              - superscript [ref=f85e1380]: "2"
+                              - text: ), in size, lined on both sides with noncombustible materials and the building is protected throughout with an automatic sprinkler system in accordance with Section 903.3.1.1.
+                          - listitem [ref=f85e1381]:
+                            - paragraph [ref=f85e1382]:
+                              - generic [ref=f85e1383]: "27."
+                              - text: Wood nailers for parapet flashing and roof cants.
+                          - listitem "Technical code changes from previous edition of the I-Codes are shown in blue text" [ref=f85e1384]:
+                            - paragraph [ref=f85e1385]:
+                              - generic [ref=f85e1386]: "28."
+                              - text: Vapor retarders as required by Section 1404.3
+                              - generic "Technical code changes from previous edition of the I-Codes are shown in blue text"
+                              - text: .
+                    - generic [ref=f85e1388]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "603.1.1 Ducts." [level=4] [ref=f85e1389]
+                      - generic [ref=f85e1390]:
+                        - text: The use of nonmetallic ducts shall be permitted where installed in accordance with the limitations of the
+                        - generic [ref=f85e1391]: International Mechanical Code
+                        - text: .
+                    - generic [ref=f85e1393]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading [level=4] [ref=f85e1394]:
+                        - text: 603.1.2
+                        - generic [ref=f85e1395]:
+                          - text: Piping
+                          - insertion [ref=f85e1396]: and plumbing fixtures
+                          - text: .
+                      - generic [ref=f85e1397]:
+                        - text: The use of combustible piping materials
+                        - insertion [ref=f85e1398]: and plumbing fixtures
+                        - text: shall be permitted where installed in accordance with the limitations of the
+                        - generic [ref=f85e1399]: International Mechanical Code
+                        - text: and the
+                        - generic [ref=f85e1400]: International Plumbing Code
+                        - text: .
+                    - generic [ref=f85e1402]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "603.1.3 Electrical." [level=4] [ref=f85e1403]
+                      - generic [ref=f85e1404]: The use of electrical wiring methods with combustible insulation, tubing, raceways and related components shall be permitted where installed in accordance with the limitations of this code.
+          - generic [ref=f85e1406]:
+            - generic [ref=f85e1407]:
+              - img "ICC logo" [ref=f85e1409]
+              - generic [ref=f85e1412]:
+                - paragraph [ref=f85e1413]: Subscribe to the Building Safety Journal
+                - link "Subscribe" [ref=f85e1414] [cursor=pointer]:
+                  - /url: https://www.iccsafe.org/about/periodicals-and-newsroom/subscribe/
+            - list [ref=f85e1416]:
+              - listitem [ref=f85e1417]:
+                - paragraph [ref=f85e1418]: ICC Family of Solutions
+                - list [ref=f85e1419]:
+                  - listitem [ref=f85e1420]:
+                    - link "Link opens www.iccsafe.org in a new tab" [ref=f85e1421] [cursor=pointer]:
+                      - /url: https://www.iccsafe.org/
+                      - img "International Code Council" [ref=f85e1422]
+                  - listitem [ref=f85e1423]:
+                    - link "Link opens www.icc-es.org in a new tab" [ref=f85e1424] [cursor=pointer]:
+                      - /url: https://www.icc-es.org/?__hstc=22899940.a03d9668dbc8b2be4a7a7b71c84bf731.1787655890191.1787810192927.1787813329197.5&__hssc=22899940.11.1787813329197&__hsfp=1cb5933a36e09bbdfc81538866f4e7a9
+                      - img "ICC Evaluation Service" [ref=f85e1425]
+                  - listitem [ref=f85e1426]:
+                    - link "Link opens www.iasonline.org in a new tab" [ref=f85e1427] [cursor=pointer]:
+                      - /url: https://www.iasonline.org/?__hstc=22899940.a03d9668dbc8b2be4a7a7b71c84bf731.1787655890191.1787810192927.1787813329197.5&__hssc=22899940.11.1787813329197&__hsfp=1cb5933a36e09bbdfc81538866f4e7a9
+                      - img "International Accreditation Service" [ref=f85e1428]
+                  - listitem [ref=f85e1429]:
+                    - link "Link opens www.generalcode.com in a new tab" [ref=f85e1430] [cursor=pointer]:
+                      - /url: https://www.generalcode.com/?__hstc=22899940.a03d9668dbc8b2be4a7a7b71c84bf731.1787655890191.1787810192927.1787813329197.5&__hssc=22899940.11.1787813329197&__hsfp=1cb5933a36e09bbdfc81538866f4e7a9
+                      - img "General Code" [ref=f85e1431]
+                  - listitem [ref=f85e1432]:
+                    - link "Link opens skghoshassociates.com in a new tab" [ref=f85e1433] [cursor=pointer]:
+                      - /url: https://skghoshassociates.com/?__hstc=22899940.a03d9668dbc8b2be4a7a7b71c84bf731.1787655890191.1787810192927.1787813329197.5&__hssc=22899940.11.1787813329197&__hsfp=1cb5933a36e09bbdfc81538866f4e7a9
+                      - img "S. K. Ghosh Associates LLC" [ref=f85e1434]
+                  - listitem [ref=f85e1435]:
+                    - link "Link opens www.icc-nta.org in a new tab" [ref=f85e1436] [cursor=pointer]:
+                      - /url: https://www.icc-nta.org/?__hstc=22899940.a03d9668dbc8b2be4a7a7b71c84bf731.1787655890191.1787810192927.1787813329197.5&__hssc=22899940.11.1787813329197&__hsfp=1cb5933a36e09bbdfc81538866f4e7a9
+                      - img "ICC NTA" [ref=f85e1437]
+                  - listitem [ref=f85e1438]:
+                    - link "Link opens www.resilientalliance.org in a new tab" [ref=f85e1439] [cursor=pointer]:
+                      - /url: http://www.resilientalliance.org/?__hstc=22899940.a03d9668dbc8b2be4a7a7b71c84bf731.1787655890191.1787810192927.1787813329197.5&__hssc=22899940.11.1787813329197&__hsfp=1cb5933a36e09bbdfc81538866f4e7a9
+                      - img "Alliance for National & Community Resilience" [ref=f85e1440]
+                  - listitem [ref=f85e1441]:
+                    - link "Link opens www.iccsafe.org in a new tab" [ref=f85e1442] [cursor=pointer]:
+                      - /url: https://www.iccsafe.org/products-and-services/icc-community-development-solutions/
+                      - img "ICC Community Development Solutions" [ref=f85e1443]
+                  - listitem [ref=f85e1444]:
+                    - link "Link opens www.amlegal.com in a new tab" [ref=f85e1445] [cursor=pointer]:
+                      - /url: https://www.amlegal.com/
+                      - img "American Legal Publishing" [ref=f85e1446]
+              - listitem [ref=f85e1447]:
+                - paragraph [ref=f85e1448]: Connect With Us
+                - list [ref=f85e1449]:
+                  - listitem [ref=f85e1450]:
+                    - link "Link opens www.facebook.com in a new tab" [ref=f85e1451] [cursor=pointer]:
+                      - /url: https://www.facebook.com/pages/International-Code-Council/122907857740822
+                      - generic [ref=f85e1452]: 󰈌
+                  - listitem [ref=f85e1453]:
+                    - link "Link opens www.linkedin.com in a new tab" [ref=f85e1454] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/company/31134
+                      - generic [ref=f85e1455]: 󰌻
+                  - listitem [ref=f85e1456]:
+                    - link "Link opens www.youtube.com in a new tab" [ref=f85e1457] [cursor=pointer]:
+                      - /url: https://www.youtube.com/user/ICCMEDIA
+                      - generic [ref=f85e1458]: 󰗃
+                  - listitem [ref=f85e1459]:
+                    - link "Link opens twitter.com in a new tab" [ref=f85e1460] [cursor=pointer]:
+                      - /url: https://twitter.com/IntlCodeCouncil
+                  - listitem [ref=f85e1462]:
+                    - link "Link opens www.flickr.com in a new tab" [ref=f85e1463] [cursor=pointer]:
+                      - /url: https://www.flickr.com/photos/internationalcodecouncil/
+            - list [ref=f85e1466]:
+              - listitem [ref=f85e1467]:
+                - link "Link opens www.iccsafe.org in a new tab" [ref=f85e1468] [cursor=pointer]:
+                  - /url: https://www.iccsafe.org/about/icc-online-privacy-policy/
+                  - text: Privacy Policy
+              - listitem [ref=f85e1469]:
+                - link "Link opens www.iccsafe.org in a new tab" [ref=f85e1470] [cursor=pointer]:
+                  - /url: https://www.iccsafe.org/about/terms-of-use/
+                  - text: Terms of Use
+              - listitem [ref=f85e1471]:
+                - link "Link opens www.iccsafe.org in a new tab" [ref=f85e1472] [cursor=pointer]:
+                  - /url: https://www.iccsafe.org/about/contact-icc/
+                  - text: Contact Us
+              - listitem [ref=f85e1473]:
+                - link "Link opens www.iccsafe.org in a new tab" [ref=f85e1474] [cursor=pointer]:
+                  - /url: https://www.iccsafe.org/content/accessibility/
+                  - text: Accessibility Policy
+            - paragraph [ref=f85e1476]: COPYRIGHT © 2026 INTERNATIONAL CODE COUNCIL, INC. ALL RIGHTS RESERVED.
+      - generic: 󰗖
+      - generic: 󰂜
+    - document: 󰀦 󰋼

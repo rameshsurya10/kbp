@@ -754,10 +754,10 @@ D. It matters mainly for outdoor storage areas, separate from the occupied inter
 **Q20: A** — accumulated process residue; 2024 IFC general hazard-abatement provisions [VERIFY].
 **Q21: C** — accumulated process residue; 2024 IFC spray-finishing process provisions [VERIFY].
 **Q22: C** — accumulated process residue; 2024 IFC general hazard-abatement provisions [VERIFY].
-**Q23: B** — equipment not matching approved plans; 2024 IFC/IBC Ch. 1 submittal-documents provisions (Sec. 107) [VERIFY].
-**Q24: D** — equipment not matching approved plans; 2024 IFC/IBC Ch. 1 submittal-documents provisions (Sec. 107) [VERIFY].
+**Q23: B** — equipment not matching approved plans; 2024 IFC/IBC Ch. 1 construction-documents provisions (IFC Sec. 106; IBC Sec. 107) [VERIFY].
+**Q24: D** — equipment not matching approved plans; 2024 IFC/IBC Ch. 1 construction-documents provisions (IFC Sec. 106; IBC Sec. 107) [VERIFY].
 **Q25: A** — permit-required process installation; 2024 IFC/IBC Ch. 1 permits provisions (Sec. 105) [VERIFY].
-**Q26: B** — equipment/process exceeding approved permit scope; 2024 IFC/IBC Ch. 1 submittal-documents provisions (Sec. 107) [VERIFY].
+**Q26: B** — equipment/process exceeding approved permit scope; 2024 IFC/IBC Ch. 1 construction-documents provisions (IFC Sec. 106; IBC Sec. 107) [VERIFY].
 **Q27: B** — control-area quantity exceeding invented threshold; 2024 IFC hazardous-materials storage chapter, control-area provisions [VERIFY].
 **Q28: D** — control-area quantity exceeding invented threshold; 2024 IFC hazardous-materials storage chapter, control-area provisions [VERIFY].
 **Q29: C** — control-area quantity exceeding invented threshold; 2024 IFC hazardous-materials storage chapter, control-area provisions [VERIFY].

@@ -39,7 +39,7 @@ build.
 Sixty cards, no options to weigh — just a location question and the answer, back to back, the way you actually need the fact to surface when the exam clock is running. These cards drill the single skill Exam 66 rewards most: knowing *where* a topic lives across your three references before you ever have to think about what the text there says. Every fact below was already taught in Part 2 and drilled in Chapter 8's navigation maps — this is a recall check, not a new lesson. Read straight down the list once. Any card that makes you pause before the location comes to mind is exactly the one worth one more slow pass through its home chapter before exam day.
 
 **1. Where do you look for guidance on explaining an inspection finding to someone unfamiliar with code language?**
-IFSTA *Fire Inspection and Code Enforcement*, 8th ed. — its inspector-communication coverage; the 2024 IFC/IBC's Ch. 1 (Scope and Administration) only touches communication indirectly, through the duty-to-notify language in the general-authority provisions.
+IFSTA *Fire Inspection and Code Enforcement*, 9th ed. — its inspector-communication coverage; the 2024 IFC/IBC's Ch. 1 (Scope and Administration) only touches communication indirectly, through the duty-to-notify language in the general-authority provisions.
 
 **2. Where do you look for guidance on handling a time-pressured public inquiry?**
 IFSTA's public-interaction and customer-service coverage is the primary source; the 2024 IFC/IBC Ch. 1 general-authority provisions establish the department's duty to respond and tie that response back to its records.
@@ -56,20 +56,20 @@ IFSTA's code-research-method coverage; the 2024 IFC/IBC Ch. 1 interpretation-aut
 **6. Where do application requirements, permit conditions, time limits, and revocation authority live?**
 2024 IFC/IBC Ch. 1, Section 105.
 
-**7. Where do submittal-document and plan-review requirements live?**
-2024 IFC/IBC Ch. 1, Section 107, plus specific technical chapters (fire protection systems among them) that separately require construction documents for the systems they cover.
+**7. Where do construction-document and plan-review requirements live?**
+2024 IFC Ch. 1, Section 106 — the same material sits at Section 107 in the 2024 IBC — plus specific technical chapters (fire protection systems among them) that separately require construction documents for the systems they cover.
 
 **8. Where does the department's records-retention duty live?**
 2024 IFC/IBC Ch. 1, Section 104 general-authority-and-duties provisions.
 
 **9. Where does a complaint-driven inspection get its authority, given there's no dedicated "complaints" section?**
-The same 2024 IFC/IBC Ch. 1, Section 104 general-authority provisions that support any inspection; a confirmed violation then follows the Section 114 violations process.
+The same 2024 IFC/IBC Ch. 1, Section 104 general-authority provisions that support any inspection; a confirmed violation then follows the violations process at 2024 IFC Section 113 (Section 114 in the 2024 IBC).
 
-**10. Where does the board-of-appeals process live?**
-2024 IFC/IBC Ch. 1, Section 113.
+**10. Where does the appeals process live?**
+2024 IFC Ch. 1, Section 112 (Means of Appeals) — the same material sits at Section 113 in the 2024 IBC, so check which code you have open before you turn to it.
 
 **11. Where does violations and prosecution authority live?**
-2024 IFC/IBC Ch. 1, Section 114.
+2024 IFC Ch. 1, Section 113 — Section 114 in the 2024 IBC.
 
 **12. Where do number-of-exits provisions live?**
 2024 IBC Ch. 10 (Means of Egress).
@@ -87,7 +87,7 @@ The same 2024 IFC/IBC Ch. 1, Section 104 general-authority provisions that suppo
 2024 IBC Ch. 6, cross-referenced against the 2024 IFC's existing-building chapter for the compliance obligations an alteration triggers.
 
 **17. Where do water-based fire-protection-system inspection, testing, and maintenance requirements live?**
-2024 IFC Ch. 9 (Fire Protection Systems).
+2024 IFC Ch. 9 (Fire Protection and Life Safety Systems).
 
 **18. Where do fire alarm system inspection, testing, and maintenance requirements live?**
 2024 IFC Ch. 9.
@@ -150,13 +150,13 @@ IFSTA.
 IFSTA.
 
 **38. Where do general combustible-accumulation and equipment-obstruction hazard provisions live?**
-2024 IFC Ch. 3 (General Precautions Against Fire).
+2024 IFC Ch. 3 (General Requirements).
 
 **39. Where does broad, practical hazard-recognition guidance spanning everyday field conditions live?**
 IFSTA.
 
 **40. Where does the occupancy-group-letter classification framework live?**
-2024 IBC Ch. 3 (Use and Occupancy Classification).
+2024 IBC Ch. 3 (Occupancy Classification and Use).
 
 **41. Where do mixed-occupancy evaluation provisions live?**
 2024 IBC Ch. 3, the same chapter as single-occupancy classification.

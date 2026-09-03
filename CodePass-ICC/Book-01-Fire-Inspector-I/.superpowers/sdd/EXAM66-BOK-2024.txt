@@ -42,7 +42,7 @@ Target edition: 2024.
 Permitted references in the exam room (2024-edition exam):
   - 2024 International Fire Code (IFC)
   - 2024 International Building Code (IBC)
-  - IFSTA "Fire Inspection and Code Enforcement," 8th edition
+  - IFSTA "Fire Inspection and Code Enforcement," 9th edition
 
 NOTE — do not confuse with the 2021-edition exam: the 2021 edition of
 Exam 66 uses ONLY the 2021 IFC + 2021 IBC (no IFSTA in that reference set
@@ -138,12 +138,12 @@ exact per-sim split is a Task 12 drafting decision, not fixed here).
 5. COPYRIGHT POSTURE (binding on every chapter that cites this file)
 --------------------------------------------------------------------------------
 - NO text, table, or figure from the 2024 IFC, 2024 IBC, or IFSTA "Fire
-  Inspection and Code Enforcement" 8th edition is ever reproduced in this
+  Inspection and Code Enforcement" 9th edition is ever reproduced in this
   book -- not a sentence, not a close paraphrase, not a table row.
 - Teach by SECTION/CHAPTER LOCATION + TOPIC + ORIGINAL explanation only.
 - Permitted "facts": bare section/chapter numbers, and the official titles
   of the three reference documents (e.g., "2024 IFC Chapter 10," "IFSTA
-  Fire Inspection and Code Enforcement, 8th ed."). These are locations, not
+  Fire Inspection and Code Enforcement, 9th ed."). These are locations, not
   content, and are safe to state directly.
 - Full rule set and enforcement mechanics live in CONVENTIONS.md (same
   folder) -- this file is the fact reference, CONVENTIONS.md is the

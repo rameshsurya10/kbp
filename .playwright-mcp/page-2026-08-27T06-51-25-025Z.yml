@@ -1,0 +1,884 @@
+- generic [active] [ref=f60e1]:
+  - alertdialog "Cookie Consent Prompt" [ref=f60e2]:
+    - generic [ref=f60e4]:
+      - generic [ref=f60e5]:
+        - text: We use essential cookies to make our site work. With your consent, we may also use non-essential cookies to improve user experience, personalize content, and analyze website traffic. For these reasons, we may share your site usage data with our analytics partners. By clicking “Accept,” you agree to our website's cookie use as described in our
+        - button "Cookie Policy" [ref=f60e6] [cursor=pointer]
+        - text: . You can change your cookie settings at any time by clicking “
+        - button "Preferences" [ref=f60e7] [cursor=pointer]
+        - text: .”
+      - generic [ref=f60e8]:
+        - button "Preferences" [ref=f60e9] [cursor=pointer]
+        - button "Accept" [ref=f60e10] [cursor=pointer]
+  - generic [ref=f60e12]:
+    - generic [ref=f60e13]:
+      - generic: 󰙴 󰅖
+      - generic:
+        - generic: 󰙴 󰅖
+        - banner [ref=f60e14]:
+          - generic [ref=f60e15]:
+            - button [ref=f60e17] [cursor=pointer]:
+              - generic [ref=f60e18]: menu
+            - link "Link opens home page" [ref=f60e21] [cursor=pointer]:
+              - /url: /
+              - img "ICC Digital Codes Home" [ref=f60e23]
+            - generic [ref=f60e24]:
+              - button "ICC Solutions" [ref=f60e25] [cursor=pointer]:
+                - generic [ref=f60e26]: 󰀻
+              - button "Help icon button opens help and feedback options" [ref=f60e28] [cursor=pointer]:
+                - generic [ref=f60e29]: 󰘥
+              - button "Sign in" [ref=f60e31] [cursor=pointer]:
+                - generic [ref=f60e33]:
+                  - generic [ref=f60e34]: 󰀄
+                  - paragraph [ref=f60e40]: Sign In
+          - generic [ref=f60e44]:
+            - generic [ref=f60e48]:
+              - group
+              - generic [ref=f60e49]:
+                - generic: Search Digital Codes
+                - textbox "Search Digital Codes" [ref=f60e50]
+              - button "Search Digital Codes" [ref=f60e54] [cursor=pointer]:
+                - generic [ref=f60e55]: 󰍉
+            - text: 󱘇 󰧭 󰧭 󰧭 󰧭 󰧭 󰪸 󱩾 󰥶
+      - main [ref=f60e57]:
+        - generic [ref=f60e59]:
+          - generic [ref=f60e61]:
+            - progressbar [ref=f60e63]
+            - generic [ref=f60e66]:
+              - generic [ref=f60e68]:
+                - button "Click to close side menu" [expanded] [ref=f60e71] [cursor=pointer]:
+                  - generic [ref=f60e72]: 󰮫
+                - generic [ref=f60e74]:
+                  - generic [ref=f60e76]:
+                    - link "Codes" [ref=f60e77] [cursor=pointer]:
+                      - /url: /codes
+                    - text: /
+                    - link "I-Codes" [ref=f60e78] [cursor=pointer]:
+                      - /url: /codes/i-codes
+                    - text: /
+                    - button "2024 International Fire Code (IFC)" [ref=f60e79] [cursor=pointer]:
+                      - text: 2024 International Fire Code (IFC)
+                      - generic [ref=f60e80]: 󰅀
+                  - heading "CHAPTER 1 SCOPE AND ADMINISTRATION" [level=1] [ref=f60e81]
+                - generic [ref=f60e83]:
+                  - button "Full-width" [ref=f60e84] [cursor=pointer]:
+                    - generic [ref=f60e85]: 󰊓
+                  - button "Code legend" [ref=f60e87] [cursor=pointer]:
+                    - generic [ref=f60e88]: 󰋽
+                  - button "Status of this title" [ref=f60e90] [cursor=pointer]:
+                    - generic [ref=f60e91]: 󰿇
+              - alert [ref=f60e93]:
+                - generic [ref=f60e94]:
+                  - generic [ref=f60e96]:
+                    - generic [ref=f60e97]:
+                      - generic [ref=f60e98]: 󰋽
+                      - text: You are viewing a Historical version of this title. Do you want to view the most recent version?
+                    - generic [ref=f60e99]:
+                      - button "Yes" [ref=f60e100] [cursor=pointer]
+                      - button "No, Dismiss" [ref=f60e102] [cursor=pointer]
+                  - button "Alert Close Icon Button" [ref=f60e105] [cursor=pointer]:
+                    - generic [ref=f60e106]: 󰅖
+            - generic [ref=f60e108]:
+              - navigation [ref=f60e109]:
+                - generic [ref=f60e110]:
+                  - generic [ref=f60e111]:
+                    - generic [ref=f60e112]:
+                      - generic [ref=f60e113]:
+                        - heading "2024 International Fire Code (IFC)" [level=4] [ref=f60e115]
+                        - button "Add to Favorite" [ref=f60e121] [cursor=pointer]: favorite_border
+                      - button [ref=f60e126] [cursor=pointer]:
+                        - generic [ref=f60e127]:
+                          - generic:
+                            - textbox "Versions"
+                          - generic [ref=f60e128]: 󰍝
+                    - separator [ref=f60e131]
+                    - navigation "section navigation" [ref=f60e132]:
+                      - tablist [ref=f60e134]:
+                        - generic [ref=f60e136]:
+                          - tab "Contents" [selected] [ref=f60e139] [cursor=pointer]
+                          - tab "Notes" [ref=f60e140] [cursor=pointer]:
+                            - generic [ref=f60e141]: 󰍁
+                            - text: Notes
+                          - tab "Insights" [ref=f60e142] [cursor=pointer]:
+                            - generic [ref=f60e143]: 󰍁
+                            - text: Insights
+                  - separator [ref=f60e144]
+                  - generic [ref=f60e145]:
+                    - link [ref=f60e146] [cursor=pointer]:
+                      - /url: /content/IFC2024P1
+                      - paragraph [ref=f60e150]: Overview
+                    - list [ref=f60e152]:
+                      - listitem [ref=f60e153]:
+                        - generic [ref=f60e154]:
+                          - button "Chapter Item Pointer Icons Copyright" [ref=f60e156] [cursor=pointer]
+                          - paragraph [ref=f60e158]:
+                            - link "Copyright" [ref=f60e159] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f60e160]:
+                        - generic [ref=f60e161]:
+                          - button "Chapter Item Pointer Icons NEW DESIGN FOR THE 2024 INTERNATIONAL CODES" [ref=f60e163] [cursor=pointer]
+                          - paragraph [ref=f60e165]:
+                            - link "NEW DESIGN FOR THE 2024 INTERNATIONAL CODES" [ref=f60e166] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f60e167]:
+                        - generic [ref=f60e168]:
+                          - button "Chapter Item Pointer Icons PREFACE" [ref=f60e170] [cursor=pointer]
+                          - paragraph [ref=f60e172]:
+                            - link "PREFACE" [ref=f60e173] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f60e174]:
+                        - generic [ref=f60e175]:
+                          - button "Chapter Item Pointer Icons Part I— Administrative" [ref=f60e177] [cursor=pointer]:
+                            - generic [ref=f60e178]: 󰅂
+                          - paragraph [ref=f60e181]:
+                            - link "Part I— Administrative" [ref=f60e182] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f60e183]:
+                        - generic [ref=f60e184]:
+                          - button "Chapter Item Pointer Icons CHAPTER 1 SCOPE AND ADMINISTRATION" [ref=f60e186] [cursor=pointer]:
+                            - generic [ref=f60e187]: 󰅀
+                          - paragraph [ref=f60e190]:
+                            - link "CHAPTER 1 SCOPE AND ADMINISTRATION" [ref=f60e191] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                        - list [ref=f60e193]:
+                          - listitem [ref=f60e194]:
+                            - generic [ref=f60e195]:
+                              - button "Chapter Item Pointer Icons PART 1 GENERAL PROVISIONS" [ref=f60e197] [cursor=pointer]
+                              - paragraph [ref=f60e199]:
+                                - link "PART 1 GENERAL PROVISIONS" [ref=f60e200] [cursor=pointer]:
+                                  - /url: javascript:void(0);
+                          - listitem [ref=f60e201]:
+                            - generic [ref=f60e202]:
+                              - button "Chapter Item Pointer Icons SECTION 101 SCOPE AND GENERAL REQUIREMENTS" [ref=f60e204] [cursor=pointer]:
+                                - generic [ref=f60e205]: 󰅂
+                              - paragraph [ref=f60e208]:
+                                - link "SECTION 101 SCOPE AND GENERAL REQUIREMENTS" [ref=f60e209] [cursor=pointer]:
+                                  - /url: javascript:void(0);
+                          - listitem [ref=f60e210]:
+                            - generic [ref=f60e211]:
+                              - button "Chapter Item Pointer Icons SECTION 102 APPLICABILITY" [ref=f60e213] [cursor=pointer]:
+                                - generic [ref=f60e214]: 󰅂
+                              - paragraph [ref=f60e217]:
+                                - link "SECTION 102 APPLICABILITY" [ref=f60e218] [cursor=pointer]:
+                                  - /url: javascript:void(0);
+                          - listitem [ref=f60e219]:
+                            - generic [ref=f60e220]:
+                              - button "Chapter Item Pointer Icons PART 2 ADMINISTRATION AND ENFORCEMENT" [ref=f60e222] [cursor=pointer]
+                              - paragraph [ref=f60e224]:
+                                - link "PART 2 ADMINISTRATION AND ENFORCEMENT" [ref=f60e225] [cursor=pointer]:
+                                  - /url: javascript:void(0);
+                          - listitem [ref=f60e226]:
+                            - generic [ref=f60e227]:
+                              - button "Chapter Item Pointer Icons SECTION 103 CODE COMPLIANCE AGENCY" [ref=f60e229] [cursor=pointer]:
+                                - generic [ref=f60e230]: 󰅂
+                              - paragraph [ref=f60e233]:
+                                - link "SECTION 103 CODE COMPLIANCE AGENCY" [ref=f60e234] [cursor=pointer]:
+                                  - /url: javascript:void(0);
+                          - listitem [ref=f60e235]:
+                            - generic [ref=f60e236]:
+                              - button "Chapter Item Pointer Icons SECTION 104 DUTIES AND POWERS OF THE FIRE CODE OFFICIAL" [ref=f60e238] [cursor=pointer]:
+                                - generic [ref=f60e239]: 󰅂
+                              - paragraph [ref=f60e242]:
+                                - link "SECTION 104 DUTIES AND POWERS OF THE FIRE CODE OFFICIAL" [ref=f60e243] [cursor=pointer]:
+                                  - /url: javascript:void(0);
+                          - listitem [ref=f60e244]:
+                            - generic [ref=f60e245]:
+                              - button "Chapter Item Pointer Icons SECTION 105 PERMITS" [ref=f60e247] [cursor=pointer]:
+                                - generic [ref=f60e248]: 󰅂
+                              - paragraph [ref=f60e251]:
+                                - link "SECTION 105 PERMITS" [ref=f60e252] [cursor=pointer]:
+                                  - /url: javascript:void(0);
+                          - listitem [ref=f60e253]:
+                            - generic [ref=f60e254]:
+                              - button "Chapter Item Pointer Icons SECTION 106 CONSTRUCTION DOCUMENTS" [ref=f60e256] [cursor=pointer]:
+                                - generic [ref=f60e257]: 󰅂
+                              - paragraph [ref=f60e260]:
+                                - link "SECTION 106 CONSTRUCTION DOCUMENTS" [ref=f60e261] [cursor=pointer]:
+                                  - /url: javascript:void(0);
+                          - listitem [ref=f60e262]:
+                            - generic [ref=f60e263]:
+                              - button "Chapter Item Pointer Icons SECTION 107 TEMPORARY STRUCTURES, USES, EQUIPMENT AND SYSTEMS" [ref=f60e265] [cursor=pointer]:
+                                - generic [ref=f60e266]: 󰅂
+                              - paragraph [ref=f60e269]:
+                                - link "SECTION 107 TEMPORARY STRUCTURES, USES, EQUIPMENT AND SYSTEMS" [ref=f60e270] [cursor=pointer]:
+                                  - /url: javascript:void(0);
+                          - listitem [ref=f60e271]:
+                            - generic [ref=f60e272]:
+                              - button "Chapter Item Pointer Icons SECTION 108 FEES" [ref=f60e274] [cursor=pointer]:
+                                - generic [ref=f60e275]: 󰅂
+                              - paragraph [ref=f60e278]:
+                                - link "SECTION 108 FEES" [ref=f60e279] [cursor=pointer]:
+                                  - /url: javascript:void(0);
+                          - listitem [ref=f60e280]:
+                            - generic [ref=f60e281]:
+                              - button "Chapter Item Pointer Icons SECTION 109 INSPECTIONS" [ref=f60e283] [cursor=pointer]:
+                                - generic [ref=f60e284]: 󰅂
+                              - paragraph [ref=f60e287]:
+                                - link "SECTION 109 INSPECTIONS" [ref=f60e288] [cursor=pointer]:
+                                  - /url: javascript:void(0);
+                          - listitem [ref=f60e289]:
+                            - generic [ref=f60e290]:
+                              - button "Chapter Item Pointer Icons SECTION 110 MAINTENANCE" [ref=f60e292] [cursor=pointer]:
+                                - generic [ref=f60e293]: 󰅂
+                              - paragraph [ref=f60e296]:
+                                - link "SECTION 110 MAINTENANCE" [ref=f60e297] [cursor=pointer]:
+                                  - /url: javascript:void(0);
+                          - listitem [ref=f60e298]:
+                            - generic [ref=f60e299]:
+                              - button "Chapter Item Pointer Icons SECTION 111 SERVICE UTILITIES" [ref=f60e301] [cursor=pointer]:
+                                - generic [ref=f60e302]: 󰅂
+                              - paragraph [ref=f60e305]:
+                                - link "SECTION 111 SERVICE UTILITIES" [ref=f60e306] [cursor=pointer]:
+                                  - /url: javascript:void(0);
+                          - listitem [ref=f60e307]:
+                            - generic [ref=f60e308]:
+                              - button "Chapter Item Pointer Icons SECTION 112 MEANS OF APPEALS" [ref=f60e310] [cursor=pointer]:
+                                - generic [ref=f60e311]: 󰅂
+                              - paragraph [ref=f60e314]:
+                                - link "SECTION 112 MEANS OF APPEALS" [ref=f60e315] [cursor=pointer]:
+                                  - /url: javascript:void(0);
+                          - listitem [ref=f60e316]:
+                            - generic [ref=f60e317]:
+                              - button "Chapter Item Pointer Icons SECTION 113 VIOLATIONS" [ref=f60e319] [cursor=pointer]:
+                                - generic [ref=f60e320]: 󰅂
+                              - paragraph [ref=f60e323]:
+                                - link "SECTION 113 VIOLATIONS" [ref=f60e324] [cursor=pointer]:
+                                  - /url: javascript:void(0);
+                          - listitem [ref=f60e325]:
+                            - generic [ref=f60e326]:
+                              - button "Chapter Item Pointer Icons SECTION 114 STOP WORK ORDER" [ref=f60e328] [cursor=pointer]:
+                                - generic [ref=f60e329]: 󰅂
+                              - paragraph [ref=f60e332]:
+                                - link "SECTION 114 STOP WORK ORDER" [ref=f60e333] [cursor=pointer]:
+                                  - /url: javascript:void(0);
+                          - listitem [ref=f60e334]:
+                            - generic [ref=f60e335]:
+                              - button "Chapter Item Pointer Icons SECTION 115 UNSAFE STRUCTURES OR EQUIPMENT" [ref=f60e337] [cursor=pointer]:
+                                - generic [ref=f60e338]: 󰅂
+                              - paragraph [ref=f60e341]:
+                                - link "SECTION 115 UNSAFE STRUCTURES OR EQUIPMENT" [ref=f60e342] [cursor=pointer]:
+                                  - /url: javascript:void(0);
+                      - listitem [ref=f60e343]:
+                        - generic [ref=f60e344]:
+                          - button "Chapter Item Pointer Icons CHAPTER 2 DEFINITIONS" [ref=f60e346] [cursor=pointer]:
+                            - generic [ref=f60e347]: 󰅂
+                          - paragraph [ref=f60e350]:
+                            - link "CHAPTER 2 DEFINITIONS" [ref=f60e351] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f60e352]:
+                        - generic [ref=f60e353]:
+                          - button "Chapter Item Pointer Icons Part II— General Safety Provisions" [ref=f60e355] [cursor=pointer]:
+                            - generic [ref=f60e356]: 󰅂
+                          - paragraph [ref=f60e359]:
+                            - link "Part II— General Safety Provisions" [ref=f60e360] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f60e361]:
+                        - generic [ref=f60e362]:
+                          - button "Chapter Item Pointer Icons CHAPTER 3 GENERAL REQUIREMENTS" [ref=f60e364] [cursor=pointer]:
+                            - generic [ref=f60e365]: 󰅂
+                          - paragraph [ref=f60e368]:
+                            - link "CHAPTER 3 GENERAL REQUIREMENTS" [ref=f60e369] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f60e370]:
+                        - generic [ref=f60e371]:
+                          - button "Chapter Item Pointer Icons CHAPTER 4 EMERGENCY PLANNING AND PREPAREDNESS" [ref=f60e373] [cursor=pointer]:
+                            - generic [ref=f60e374]: 󰅂
+                          - paragraph [ref=f60e377]:
+                            - link "CHAPTER 4 EMERGENCY PLANNING AND PREPAREDNESS" [ref=f60e378] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f60e379]:
+                        - generic [ref=f60e380]:
+                          - button "Chapter Item Pointer Icons Part III— Building and Equipment Design Features" [ref=f60e382] [cursor=pointer]:
+                            - generic [ref=f60e383]: 󰅂
+                          - paragraph [ref=f60e386]:
+                            - link "Part III— Building and Equipment Design Features" [ref=f60e387] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f60e388]:
+                        - generic [ref=f60e389]:
+                          - button "Chapter Item Pointer Icons CHAPTER 5 FIRE SERVICE FEATURES" [ref=f60e391] [cursor=pointer]:
+                            - generic [ref=f60e392]: 󰅂
+                          - paragraph [ref=f60e395]:
+                            - link "CHAPTER 5 FIRE SERVICE FEATURES" [ref=f60e396] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f60e397]:
+                        - generic [ref=f60e398]:
+                          - button "Chapter Item Pointer Icons CHAPTER 6 BUILDING SERVICES AND SYSTEMS" [ref=f60e400] [cursor=pointer]:
+                            - generic [ref=f60e401]: 󰅂
+                          - paragraph [ref=f60e404]:
+                            - link "CHAPTER 6 BUILDING SERVICES AND SYSTEMS" [ref=f60e405] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f60e406]:
+                        - generic [ref=f60e407]:
+                          - button "Chapter Item Pointer Icons CHAPTER 7 FIRE AND SMOKE PROTECTION FEATURES" [ref=f60e409] [cursor=pointer]:
+                            - generic [ref=f60e410]: 󰅂
+                          - paragraph [ref=f60e413]:
+                            - link "CHAPTER 7 FIRE AND SMOKE PROTECTION FEATURES" [ref=f60e414] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f60e415]:
+                        - generic [ref=f60e416]:
+                          - button "Chapter Item Pointer Icons CHAPTER 8 INTERIOR FINISH, DECORATIVE MATERIALS AND FURNISHINGS" [ref=f60e418] [cursor=pointer]:
+                            - generic [ref=f60e419]: 󰅂
+                          - paragraph [ref=f60e422]:
+                            - link "CHAPTER 8 INTERIOR FINISH, DECORATIVE MATERIALS AND FURNISHINGS" [ref=f60e423] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f60e424]:
+                        - generic [ref=f60e425]:
+                          - button "Chapter Item Pointer Icons CHAPTER 9 FIRE PROTECTION AND LIFE SAFETY SYSTEMS" [ref=f60e427] [cursor=pointer]:
+                            - generic [ref=f60e428]: 󰅂
+                          - paragraph [ref=f60e431]:
+                            - link "CHAPTER 9 FIRE PROTECTION AND LIFE SAFETY SYSTEMS" [ref=f60e432] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f60e433]:
+                        - generic [ref=f60e434]:
+                          - button "Chapter Item Pointer Icons CHAPTER 10 MEANS OF EGRESS" [ref=f60e436] [cursor=pointer]:
+                            - generic [ref=f60e437]: 󰅂
+                          - paragraph [ref=f60e440]:
+                            - link "CHAPTER 10 MEANS OF EGRESS" [ref=f60e441] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f60e442]:
+                        - generic [ref=f60e443]:
+                          - button "Chapter Item Pointer Icons CHAPTER 11 CONSTRUCTION REQUIREMENTS FOR EXISTING BUILDINGS" [ref=f60e445] [cursor=pointer]:
+                            - generic [ref=f60e446]: 󰅂
+                          - paragraph [ref=f60e449]:
+                            - link "CHAPTER 11 CONSTRUCTION REQUIREMENTS FOR EXISTING BUILDINGS" [ref=f60e450] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f60e451]:
+                        - generic [ref=f60e452]:
+                          - button "Chapter Item Pointer Icons CHAPTER 12 ENERGY SYSTEMS" [ref=f60e454] [cursor=pointer]:
+                            - generic [ref=f60e455]: 󰅂
+                          - paragraph [ref=f60e458]:
+                            - link "CHAPTER 12 ENERGY SYSTEMS" [ref=f60e459] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f60e460]:
+                        - generic [ref=f60e461]:
+                          - button "Chapter Item Pointer Icons CHAPTERS 13–19 RESERVED" [ref=f60e463] [cursor=pointer]
+                          - paragraph [ref=f60e465]:
+                            - link "CHAPTERS 13–19 RESERVED" [ref=f60e466] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f60e467]:
+                        - generic [ref=f60e468]:
+                          - button "Chapter Item Pointer Icons Part IV— Special Occupancies and Operations" [ref=f60e470] [cursor=pointer]:
+                            - generic [ref=f60e471]: 󰅂
+                          - paragraph [ref=f60e474]:
+                            - link "Part IV— Special Occupancies and Operations" [ref=f60e475] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f60e476]:
+                        - generic [ref=f60e477]:
+                          - button "Chapter Item Pointer Icons CHAPTER 20 AVIATION FACILITIES" [ref=f60e479] [cursor=pointer]:
+                            - generic [ref=f60e480]: 󰅂
+                          - paragraph [ref=f60e483]:
+                            - link "CHAPTER 20 AVIATION FACILITIES" [ref=f60e484] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f60e485]:
+                        - generic [ref=f60e486]:
+                          - button "Chapter Item Pointer Icons CHAPTER 21 DRY CLEANING" [ref=f60e488] [cursor=pointer]:
+                            - generic [ref=f60e489]: 󰅂
+                          - paragraph [ref=f60e492]:
+                            - link "CHAPTER 21 DRY CLEANING" [ref=f60e493] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f60e494]:
+                        - generic [ref=f60e495]:
+                          - button "Chapter Item Pointer Icons CHAPTER 22 COMBUSTIBLE DUST-PRODUCING OPERATIONS" [ref=f60e497] [cursor=pointer]:
+                            - generic [ref=f60e498]: 󰅂
+                          - paragraph [ref=f60e501]:
+                            - link "CHAPTER 22 COMBUSTIBLE DUST-PRODUCING OPERATIONS" [ref=f60e502] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f60e503]:
+                        - generic [ref=f60e504]:
+                          - button "Chapter Item Pointer Icons CHAPTER 23 MOTOR FUEL-DISPENSING FACILITIES AND REPAIR GARAGES" [ref=f60e506] [cursor=pointer]:
+                            - generic [ref=f60e507]: 󰅂
+                          - paragraph [ref=f60e510]:
+                            - link "CHAPTER 23 MOTOR FUEL-DISPENSING FACILITIES AND REPAIR GARAGES" [ref=f60e511] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f60e512]:
+                        - generic [ref=f60e513]:
+                          - button "Chapter Item Pointer Icons CHAPTER 24 FLAMMABLE FINISHES" [ref=f60e515] [cursor=pointer]:
+                            - generic [ref=f60e516]: 󰅂
+                          - paragraph [ref=f60e519]:
+                            - link "CHAPTER 24 FLAMMABLE FINISHES" [ref=f60e520] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f60e521]:
+                        - generic [ref=f60e522]:
+                          - button "Chapter Item Pointer Icons CHAPTER 25 FRUIT AND CROP RIPENING" [ref=f60e524] [cursor=pointer]:
+                            - generic [ref=f60e525]: 󰅂
+                          - paragraph [ref=f60e528]:
+                            - link "CHAPTER 25 FRUIT AND CROP RIPENING" [ref=f60e529] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f60e530]:
+                        - generic [ref=f60e531]:
+                          - button "Chapter Item Pointer Icons CHAPTER 26 FUMIGATION AND INSECTICIDAL FOGGING" [ref=f60e533] [cursor=pointer]:
+                            - generic [ref=f60e534]: 󰅂
+                          - paragraph [ref=f60e537]:
+                            - link "CHAPTER 26 FUMIGATION AND INSECTICIDAL FOGGING" [ref=f60e538] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f60e539]:
+                        - generic [ref=f60e540]:
+                          - button "Chapter Item Pointer Icons CHAPTER 27 SEMICONDUCTOR FABRICATION FACILITIES" [ref=f60e542] [cursor=pointer]:
+                            - generic [ref=f60e543]: 󰅂
+                          - paragraph [ref=f60e546]:
+                            - link "CHAPTER 27 SEMICONDUCTOR FABRICATION FACILITIES" [ref=f60e547] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f60e548]:
+                        - generic [ref=f60e549]:
+                          - button "Chapter Item Pointer Icons CHAPTER 28 LUMBER YARDS AND AGRO-INDUSTRIAL, SOLID BIOMASS AND WOODWORKING FACILITIES" [ref=f60e551] [cursor=pointer]:
+                            - generic [ref=f60e552]: 󰅂
+                          - paragraph [ref=f60e555]:
+                            - link "CHAPTER 28 LUMBER YARDS AND AGRO-INDUSTRIAL, SOLID BIOMASS AND WOODWORKING FACILITIES" [ref=f60e556] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f60e557]:
+                        - generic [ref=f60e558]:
+                          - button "Chapter Item Pointer Icons CHAPTER 29 MANUFACTURE OF ORGANIC COATINGS" [ref=f60e560] [cursor=pointer]:
+                            - generic [ref=f60e561]: 󰅂
+                          - paragraph [ref=f60e564]:
+                            - link "CHAPTER 29 MANUFACTURE OF ORGANIC COATINGS" [ref=f60e565] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f60e566]:
+                        - generic [ref=f60e567]:
+                          - button "Chapter Item Pointer Icons CHAPTER 30 INDUSTRIAL OVENS" [ref=f60e569] [cursor=pointer]:
+                            - generic [ref=f60e570]: 󰅂
+                          - paragraph [ref=f60e573]:
+                            - link "CHAPTER 30 INDUSTRIAL OVENS" [ref=f60e574] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f60e575]:
+                        - generic [ref=f60e576]:
+                          - button "Chapter Item Pointer Icons CHAPTER 31 TENTS, TEMPORARY SPECIAL EVENT STRUCTURES AND OTHER MEMBRANE STRUCTURES" [ref=f60e578] [cursor=pointer]:
+                            - generic [ref=f60e579]: 󰅂
+                          - paragraph [ref=f60e582]:
+                            - link "CHAPTER 31 TENTS, TEMPORARY SPECIAL EVENT STRUCTURES AND OTHER MEMBRANE STRUCTURES" [ref=f60e583] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f60e584]:
+                        - generic [ref=f60e585]:
+                          - button "Chapter Item Pointer Icons CHAPTER 32 HIGH-PILED COMBUSTIBLE STORAGE" [ref=f60e587] [cursor=pointer]:
+                            - generic [ref=f60e588]: 󰅂
+                          - paragraph [ref=f60e591]:
+                            - link "CHAPTER 32 HIGH-PILED COMBUSTIBLE STORAGE" [ref=f60e592] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f60e593]:
+                        - generic [ref=f60e594]:
+                          - button "Chapter Item Pointer Icons CHAPTER 33 FIRE SAFETY DURING CONSTRUCTION AND DEMOLITION" [ref=f60e596] [cursor=pointer]:
+                            - generic [ref=f60e597]: 󰅂
+                          - paragraph [ref=f60e600]:
+                            - link "CHAPTER 33 FIRE SAFETY DURING CONSTRUCTION AND DEMOLITION" [ref=f60e601] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f60e602]:
+                        - generic [ref=f60e603]:
+                          - button "Chapter Item Pointer Icons CHAPTER 34 TIRE REBUILDING AND TIRE STORAGE" [ref=f60e605] [cursor=pointer]:
+                            - generic [ref=f60e606]: 󰅂
+                          - paragraph [ref=f60e609]:
+                            - link "CHAPTER 34 TIRE REBUILDING AND TIRE STORAGE" [ref=f60e610] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f60e611]:
+                        - generic [ref=f60e612]:
+                          - button "Chapter Item Pointer Icons CHAPTER 35 WELDING AND OTHER HOT WORK" [ref=f60e614] [cursor=pointer]:
+                            - generic [ref=f60e615]: 󰅂
+                          - paragraph [ref=f60e618]:
+                            - link "CHAPTER 35 WELDING AND OTHER HOT WORK" [ref=f60e619] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f60e620]:
+                        - generic [ref=f60e621]:
+                          - button "Chapter Item Pointer Icons CHAPTER 36 MARINAS" [ref=f60e623] [cursor=pointer]:
+                            - generic [ref=f60e624]: 󰅂
+                          - paragraph [ref=f60e627]:
+                            - link "CHAPTER 36 MARINAS" [ref=f60e628] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f60e629]:
+                        - generic [ref=f60e630]:
+                          - button "Chapter Item Pointer Icons CHAPTER 37 COMBUSTIBLE FIBERS" [ref=f60e632] [cursor=pointer]:
+                            - generic [ref=f60e633]: 󰅂
+                          - paragraph [ref=f60e636]:
+                            - link "CHAPTER 37 COMBUSTIBLE FIBERS" [ref=f60e637] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f60e638]:
+                        - generic [ref=f60e639]:
+                          - button "Chapter Item Pointer Icons CHAPTER 38 HIGHER EDUCATION LABORATORIES" [ref=f60e641] [cursor=pointer]:
+                            - generic [ref=f60e642]: 󰅂
+                          - paragraph [ref=f60e645]:
+                            - link "CHAPTER 38 HIGHER EDUCATION LABORATORIES" [ref=f60e646] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f60e647]:
+                        - generic [ref=f60e648]:
+                          - button "Chapter Item Pointer Icons CHAPTER 39 PROCESSING AND EXTRACTION FACILITIES" [ref=f60e650] [cursor=pointer]:
+                            - generic [ref=f60e651]: 󰅂
+                          - paragraph [ref=f60e654]:
+                            - link "CHAPTER 39 PROCESSING AND EXTRACTION FACILITIES" [ref=f60e655] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f60e656]:
+                        - generic [ref=f60e657]:
+                          - button "Chapter Item Pointer Icons CHAPTER 40 STORAGE OF DISTILLED SPIRITS AND WINES" [ref=f60e659] [cursor=pointer]:
+                            - generic [ref=f60e660]: 󰅂
+                          - paragraph [ref=f60e663]:
+                            - link "CHAPTER 40 STORAGE OF DISTILLED SPIRITS AND WINES" [ref=f60e664] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f60e665]:
+                        - generic [ref=f60e666]:
+                          - button "Chapter Item Pointer Icons CHAPTER 41 TEMPORARY HEATING AND COOKING OPERATIONS" [ref=f60e668] [cursor=pointer]:
+                            - generic [ref=f60e669]: 󰅂
+                          - paragraph [ref=f60e672]:
+                            - link "CHAPTER 41 TEMPORARY HEATING AND COOKING OPERATIONS" [ref=f60e673] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f60e674]:
+                        - generic [ref=f60e675]:
+                          - button "Chapter Item Pointer Icons CHAPTERS 42–49 RESERVED" [ref=f60e677] [cursor=pointer]
+                          - paragraph [ref=f60e679]:
+                            - link "CHAPTERS 42–49 RESERVED" [ref=f60e680] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f60e681]:
+                        - generic [ref=f60e682]:
+                          - button "Chapter Item Pointer Icons Part V— Hazardous Materials" [ref=f60e684] [cursor=pointer]:
+                            - generic [ref=f60e685]: 󰅂
+                          - paragraph [ref=f60e688]:
+                            - link "Part V— Hazardous Materials" [ref=f60e689] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f60e690]:
+                        - generic [ref=f60e691]:
+                          - button "Chapter Item Pointer Icons CHAPTER 50 HAZARDOUS MATERIALS—GENERAL PROVISIONS" [ref=f60e693] [cursor=pointer]:
+                            - generic [ref=f60e694]: 󰅂
+                          - paragraph [ref=f60e697]:
+                            - link "CHAPTER 50 HAZARDOUS MATERIALS—GENERAL PROVISIONS" [ref=f60e698] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f60e699]:
+                        - generic [ref=f60e700]:
+                          - button "Chapter Item Pointer Icons CHAPTER 51 AEROSOLS" [ref=f60e702] [cursor=pointer]:
+                            - generic [ref=f60e703]: 󰅂
+                          - paragraph [ref=f60e706]:
+                            - link "CHAPTER 51 AEROSOLS" [ref=f60e707] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f60e708]:
+                        - generic [ref=f60e709]:
+                          - button "Chapter Item Pointer Icons CHAPTER 52 RESERVED" [ref=f60e711] [cursor=pointer]
+                          - paragraph [ref=f60e713]:
+                            - link "CHAPTER 52 RESERVED" [ref=f60e714] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f60e715]:
+                        - generic [ref=f60e716]:
+                          - button "Chapter Item Pointer Icons CHAPTER 53 COMPRESSED GASES" [ref=f60e718] [cursor=pointer]:
+                            - generic [ref=f60e719]: 󰅂
+                          - paragraph [ref=f60e722]:
+                            - link "CHAPTER 53 COMPRESSED GASES" [ref=f60e723] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f60e724]:
+                        - generic [ref=f60e725]:
+                          - button "Chapter Item Pointer Icons CHAPTER 54 CORROSIVE MATERIALS" [ref=f60e727] [cursor=pointer]:
+                            - generic [ref=f60e728]: 󰅂
+                          - paragraph [ref=f60e731]:
+                            - link "CHAPTER 54 CORROSIVE MATERIALS" [ref=f60e732] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f60e733]:
+                        - generic [ref=f60e734]:
+                          - button "Chapter Item Pointer Icons CHAPTER 55 CRYOGENIC FLUIDS" [ref=f60e736] [cursor=pointer]:
+                            - generic [ref=f60e737]: 󰅂
+                          - paragraph [ref=f60e740]:
+                            - link "CHAPTER 55 CRYOGENIC FLUIDS" [ref=f60e741] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f60e742]:
+                        - generic [ref=f60e743]:
+                          - button "Chapter Item Pointer Icons CHAPTER 56 EXPLOSIVES AND FIREWORKS" [ref=f60e745] [cursor=pointer]:
+                            - generic [ref=f60e746]: 󰅂
+                          - paragraph [ref=f60e749]:
+                            - link "CHAPTER 56 EXPLOSIVES AND FIREWORKS" [ref=f60e750] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f60e751]:
+                        - generic [ref=f60e752]:
+                          - button "Chapter Item Pointer Icons CHAPTER 57 FLAMMABLE AND COMBUSTIBLE LIQUIDS" [ref=f60e754] [cursor=pointer]:
+                            - generic [ref=f60e755]: 󰅂
+                          - paragraph [ref=f60e758]:
+                            - link "CHAPTER 57 FLAMMABLE AND COMBUSTIBLE LIQUIDS" [ref=f60e759] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f60e760]:
+                        - generic [ref=f60e761]:
+                          - button "Chapter Item Pointer Icons CHAPTER 58 FLAMMABLE GASES AND FLAMMABLE CRYOGENIC FLUIDS" [ref=f60e763] [cursor=pointer]:
+                            - generic [ref=f60e764]: 󰅂
+                          - paragraph [ref=f60e767]:
+                            - link "CHAPTER 58 FLAMMABLE GASES AND FLAMMABLE CRYOGENIC FLUIDS" [ref=f60e768] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f60e769]:
+                        - generic [ref=f60e770]:
+                          - button "Chapter Item Pointer Icons CHAPTER 59 FLAMMABLE SOLIDS" [ref=f60e772] [cursor=pointer]:
+                            - generic [ref=f60e773]: 󰅂
+                          - paragraph [ref=f60e776]:
+                            - link "CHAPTER 59 FLAMMABLE SOLIDS" [ref=f60e777] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f60e778]:
+                        - generic [ref=f60e779]:
+                          - button "Chapter Item Pointer Icons CHAPTER 60 HIGHLY TOXIC AND TOXIC MATERIALS" [ref=f60e781] [cursor=pointer]:
+                            - generic [ref=f60e782]: 󰅂
+                          - paragraph [ref=f60e785]:
+                            - link "CHAPTER 60 HIGHLY TOXIC AND TOXIC MATERIALS" [ref=f60e786] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f60e787]:
+                        - generic [ref=f60e788]:
+                          - button "Chapter Item Pointer Icons CHAPTER 61 LIQUEFIED PETROLEUM GASES" [ref=f60e790] [cursor=pointer]:
+                            - generic [ref=f60e791]: 󰅂
+                          - paragraph [ref=f60e794]:
+                            - link "CHAPTER 61 LIQUEFIED PETROLEUM GASES" [ref=f60e795] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f60e796]:
+                        - generic [ref=f60e797]:
+                          - button "Chapter Item Pointer Icons CHAPTER 62 ORGANIC PEROXIDES" [ref=f60e799] [cursor=pointer]:
+                            - generic [ref=f60e800]: 󰅂
+                          - paragraph [ref=f60e803]:
+                            - link "CHAPTER 62 ORGANIC PEROXIDES" [ref=f60e804] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f60e805]:
+                        - generic [ref=f60e806]:
+                          - button "Chapter Item Pointer Icons CHAPTER 63 OXIDIZERS, OXIDIZING GASES AND OXIDIZING CRYOGENIC FLUIDS" [ref=f60e808] [cursor=pointer]:
+                            - generic [ref=f60e809]: 󰅂
+                          - paragraph [ref=f60e812]:
+                            - link "CHAPTER 63 OXIDIZERS, OXIDIZING GASES AND OXIDIZING CRYOGENIC FLUIDS" [ref=f60e813] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f60e814]:
+                        - generic [ref=f60e815]:
+                          - button "Chapter Item Pointer Icons CHAPTER 64 PYROPHORIC MATERIALS" [ref=f60e817] [cursor=pointer]:
+                            - generic [ref=f60e818]: 󰅂
+                          - paragraph [ref=f60e821]:
+                            - link "CHAPTER 64 PYROPHORIC MATERIALS" [ref=f60e822] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f60e823]:
+                        - generic [ref=f60e824]:
+                          - button "Chapter Item Pointer Icons CHAPTER 65 PYROXYLIN (CELLULOSE NITRATE) PLASTICS" [ref=f60e826] [cursor=pointer]:
+                            - generic [ref=f60e827]: 󰅂
+                          - paragraph [ref=f60e830]:
+                            - link "CHAPTER 65 PYROXYLIN (CELLULOSE NITRATE) PLASTICS" [ref=f60e831] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f60e832]:
+                        - generic [ref=f60e833]:
+                          - button "Chapter Item Pointer Icons CHAPTER 66 UNSTABLE (REACTIVE) MATERIALS" [ref=f60e835] [cursor=pointer]:
+                            - generic [ref=f60e836]: 󰅂
+                          - paragraph [ref=f60e839]:
+                            - link "CHAPTER 66 UNSTABLE (REACTIVE) MATERIALS" [ref=f60e840] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f60e841]:
+                        - generic [ref=f60e842]:
+                          - button "Chapter Item Pointer Icons CHAPTER 67 WATER-REACTIVE SOLIDS AND LIQUIDS" [ref=f60e844] [cursor=pointer]:
+                            - generic [ref=f60e845]: 󰅂
+                          - paragraph [ref=f60e848]:
+                            - link "CHAPTER 67 WATER-REACTIVE SOLIDS AND LIQUIDS" [ref=f60e849] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f60e850]:
+                        - generic [ref=f60e851]:
+                          - button "Chapter Item Pointer Icons CHAPTERS 68–79 RESERVED" [ref=f60e853] [cursor=pointer]
+                          - paragraph [ref=f60e855]:
+                            - link "CHAPTERS 68–79 RESERVED" [ref=f60e856] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f60e857]:
+                        - generic [ref=f60e858]:
+                          - button "Chapter Item Pointer Icons Part VI— Referenced Standards" [ref=f60e860] [cursor=pointer]:
+                            - generic [ref=f60e861]: 󰅂
+                          - paragraph [ref=f60e864]:
+                            - link "Part VI— Referenced Standards" [ref=f60e865] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f60e866]:
+                        - generic [ref=f60e867]:
+                          - button "Chapter Item Pointer Icons CHAPTER 80 REFERENCED STANDARDS" [ref=f60e869] [cursor=pointer]:
+                            - generic [ref=f60e870]: 󰅂
+                          - paragraph [ref=f60e873]:
+                            - link "CHAPTER 80 REFERENCED STANDARDS" [ref=f60e874] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f60e875]:
+                        - generic [ref=f60e876]:
+                          - button "Chapter Item Pointer Icons Part VII— Appendices" [ref=f60e878] [cursor=pointer]:
+                            - generic [ref=f60e879]: 󰅂
+                          - paragraph [ref=f60e882]:
+                            - link "Part VII— Appendices" [ref=f60e883] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f60e884]:
+                        - generic [ref=f60e885]:
+                          - button "Chapter Item Pointer Icons APPENDIX A BOARD OF APPEALS" [ref=f60e887] [cursor=pointer]:
+                            - generic [ref=f60e888]: 󰅂
+                          - paragraph [ref=f60e891]:
+                            - link "APPENDIX A BOARD OF APPEALS" [ref=f60e892] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f60e893]:
+                        - generic [ref=f60e894]:
+                          - button "Chapter Item Pointer Icons APPENDIX B FIRE-FLOW REQUIREMENTS FOR BUILDINGS" [ref=f60e896] [cursor=pointer]:
+                            - generic [ref=f60e897]: 󰅂
+                          - paragraph [ref=f60e900]:
+                            - link "APPENDIX B FIRE-FLOW REQUIREMENTS FOR BUILDINGS" [ref=f60e901] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f60e902]:
+                        - generic [ref=f60e903]:
+                          - button "Chapter Item Pointer Icons APPENDIX C FIRE HYDRANT LOCATIONS AND DISTRIBUTION" [ref=f60e905] [cursor=pointer]:
+                            - generic [ref=f60e906]: 󰅂
+                          - paragraph [ref=f60e909]:
+                            - link "APPENDIX C FIRE HYDRANT LOCATIONS AND DISTRIBUTION" [ref=f60e910] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f60e911]:
+                        - generic [ref=f60e912]:
+                          - button "Chapter Item Pointer Icons APPENDIX D FIRE APPARATUS ACCESS ROADS" [ref=f60e914] [cursor=pointer]:
+                            - generic [ref=f60e915]: 󰅂
+                          - paragraph [ref=f60e918]:
+                            - link "APPENDIX D FIRE APPARATUS ACCESS ROADS" [ref=f60e919] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f60e920]:
+                        - generic [ref=f60e921]:
+                          - button "Chapter Item Pointer Icons APPENDIX E HAZARD CATEGORIES" [ref=f60e923] [cursor=pointer]:
+                            - generic [ref=f60e924]: 󰅂
+                          - paragraph [ref=f60e927]:
+                            - link "APPENDIX E HAZARD CATEGORIES" [ref=f60e928] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f60e929]:
+                        - generic [ref=f60e930]:
+                          - button "Chapter Item Pointer Icons APPENDIX F HAZARD RANKING" [ref=f60e932] [cursor=pointer]:
+                            - generic [ref=f60e933]: 󰅂
+                          - paragraph [ref=f60e936]:
+                            - link "APPENDIX F HAZARD RANKING" [ref=f60e937] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f60e938]:
+                        - generic [ref=f60e939]:
+                          - button "Chapter Item Pointer Icons APPENDIX G CRYOGENIC FLUIDS—WEIGHT AND VOLUME EQUIVALENTS" [ref=f60e941] [cursor=pointer]:
+                            - generic [ref=f60e942]: 󰅂
+                          - paragraph [ref=f60e945]:
+                            - link "APPENDIX G CRYOGENIC FLUIDS—WEIGHT AND VOLUME EQUIVALENTS" [ref=f60e946] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f60e947]:
+                        - generic [ref=f60e948]:
+                          - button "Chapter Item Pointer Icons APPENDIX H HAZARDOUS MATERIALS MANAGEMENT PLAN (HMMP) AND HAZARDOUS MATERIALS INVENTORY STATEMENT (HMIS) INSTRUCTIONS" [ref=f60e950] [cursor=pointer]:
+                            - generic [ref=f60e951]: 󰅂
+                          - paragraph [ref=f60e954]:
+                            - link "APPENDIX H HAZARDOUS MATERIALS MANAGEMENT PLAN (HMMP) AND HAZARDOUS MATERIALS INVENTORY STATEMENT (HMIS) INSTRUCTIONS" [ref=f60e955] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f60e956]:
+                        - generic [ref=f60e957]:
+                          - button "Chapter Item Pointer Icons APPENDIX I FIRE PROTECTION SYSTEMS—NONCOMPLIANT CONDITIONS" [ref=f60e959] [cursor=pointer]:
+                            - generic [ref=f60e960]: 󰅂
+                          - paragraph [ref=f60e963]:
+                            - link "APPENDIX I FIRE PROTECTION SYSTEMS—NONCOMPLIANT CONDITIONS" [ref=f60e964] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f60e965]:
+                        - generic [ref=f60e966]:
+                          - button "Chapter Item Pointer Icons APPENDIX J BUILDING INFORMATION SIGN" [ref=f60e968] [cursor=pointer]:
+                            - generic [ref=f60e969]: 󰅂
+                          - paragraph [ref=f60e972]:
+                            - link "APPENDIX J BUILDING INFORMATION SIGN" [ref=f60e973] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f60e974]:
+                        - generic [ref=f60e975]:
+                          - button "Chapter Item Pointer Icons APPENDIX K CONSTRUCTION REQUIREMENTS FOR EXISTING AMBULATORY CARE FACILITIES" [ref=f60e977] [cursor=pointer]:
+                            - generic [ref=f60e978]: 󰅂
+                          - paragraph [ref=f60e981]:
+                            - link "APPENDIX K CONSTRUCTION REQUIREMENTS FOR EXISTING AMBULATORY CARE FACILITIES" [ref=f60e982] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f60e983]:
+                        - generic [ref=f60e984]:
+                          - button "Chapter Item Pointer Icons APPENDIX L REQUIREMENTS FOR FIREFIGHTER AIR REPLENISHMENT SYSTEMS" [ref=f60e986] [cursor=pointer]:
+                            - generic [ref=f60e987]: 󰅂
+                          - paragraph [ref=f60e990]:
+                            - link "APPENDIX L REQUIREMENTS FOR FIREFIGHTER AIR REPLENISHMENT SYSTEMS" [ref=f60e991] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f60e992]:
+                        - generic [ref=f60e993]:
+                          - button "Chapter Item Pointer Icons APPENDIX M HIGH-RISE BUILDINGS—RETROACTIVE AUTOMATIC SPRINKLER REQUIREMENT" [ref=f60e995] [cursor=pointer]:
+                            - generic [ref=f60e996]: 󰅂
+                          - paragraph [ref=f60e999]:
+                            - link "APPENDIX M HIGH-RISE BUILDINGS—RETROACTIVE AUTOMATIC SPRINKLER REQUIREMENT" [ref=f60e1000] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f60e1001]:
+                        - generic [ref=f60e1002]:
+                          - button "Chapter Item Pointer Icons APPENDIX N INDOOR TRADE SHOWS AND EXHIBITIONS" [ref=f60e1004] [cursor=pointer]:
+                            - generic [ref=f60e1005]: 󰅂
+                          - paragraph [ref=f60e1008]:
+                            - link "APPENDIX N INDOOR TRADE SHOWS AND EXHIBITIONS" [ref=f60e1009] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f60e1010]:
+                        - generic [ref=f60e1011]:
+                          - button "Chapter Item Pointer Icons APPENDIX O VALET TRASH AND RECYCLING COLLECTION IN GROUP R-2 OCCUPANCIES" [ref=f60e1013] [cursor=pointer]:
+                            - generic [ref=f60e1014]: 󰅂
+                          - paragraph [ref=f60e1017]:
+                            - link "APPENDIX O VALET TRASH AND RECYCLING COLLECTION IN GROUP R-2 OCCUPANCIES" [ref=f60e1018] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f60e1019]:
+                        - generic [ref=f60e1020]:
+                          - button "Chapter Item Pointer Icons INDEX" [ref=f60e1022] [cursor=pointer]
+                          - paragraph [ref=f60e1024]:
+                            - link "INDEX" [ref=f60e1025] [cursor=pointer]:
+                              - /url: javascript:void(0);
+              - progressbar [ref=f60e1031]
+          - generic [ref=f60e1035]:
+            - generic [ref=f60e1036]:
+              - img "ICC logo" [ref=f60e1038]
+              - generic [ref=f60e1041]:
+                - paragraph [ref=f60e1042]: Subscribe to the Building Safety Journal
+                - link "Subscribe" [ref=f60e1043] [cursor=pointer]:
+                  - /url: https://www.iccsafe.org/about/periodicals-and-newsroom/subscribe/
+            - list [ref=f60e1045]:
+              - listitem [ref=f60e1046]:
+                - paragraph [ref=f60e1047]: ICC Family of Solutions
+                - list [ref=f60e1048]:
+                  - listitem [ref=f60e1049]:
+                    - link "Link opens www.iccsafe.org in a new tab" [ref=f60e1050] [cursor=pointer]:
+                      - /url: https://www.iccsafe.org/
+                      - img "International Code Council" [ref=f60e1051]
+                  - listitem [ref=f60e1052]:
+                    - link "Link opens www.icc-es.org in a new tab" [ref=f60e1053] [cursor=pointer]:
+                      - /url: https://www.icc-es.org/?__hstc=22899940.a03d9668dbc8b2be4a7a7b71c84bf731.1787655890191.1787810192927.1787813329197.5&__hssc=22899940.6.1787813329197&__hsfp=1cb5933a36e09bbdfc81538866f4e7a9
+                      - img "ICC Evaluation Service" [ref=f60e1054]
+                  - listitem [ref=f60e1055]:
+                    - link "Link opens www.iasonline.org in a new tab" [ref=f60e1056] [cursor=pointer]:
+                      - /url: https://www.iasonline.org/?__hstc=22899940.a03d9668dbc8b2be4a7a7b71c84bf731.1787655890191.1787810192927.1787813329197.5&__hssc=22899940.6.1787813329197&__hsfp=1cb5933a36e09bbdfc81538866f4e7a9
+                      - img "International Accreditation Service" [ref=f60e1057]
+                  - listitem [ref=f60e1058]:
+                    - link "Link opens www.generalcode.com in a new tab" [ref=f60e1059] [cursor=pointer]:
+                      - /url: https://www.generalcode.com/?__hstc=22899940.a03d9668dbc8b2be4a7a7b71c84bf731.1787655890191.1787810192927.1787813329197.5&__hssc=22899940.6.1787813329197&__hsfp=1cb5933a36e09bbdfc81538866f4e7a9
+                      - img "General Code" [ref=f60e1060]
+                  - listitem [ref=f60e1061]:
+                    - link "Link opens skghoshassociates.com in a new tab" [ref=f60e1062] [cursor=pointer]:
+                      - /url: https://skghoshassociates.com/?__hstc=22899940.a03d9668dbc8b2be4a7a7b71c84bf731.1787655890191.1787810192927.1787813329197.5&__hssc=22899940.6.1787813329197&__hsfp=1cb5933a36e09bbdfc81538866f4e7a9
+                      - img "S. K. Ghosh Associates LLC" [ref=f60e1063]
+                  - listitem [ref=f60e1064]:
+                    - link "Link opens www.icc-nta.org in a new tab" [ref=f60e1065] [cursor=pointer]:
+                      - /url: https://www.icc-nta.org/?__hstc=22899940.a03d9668dbc8b2be4a7a7b71c84bf731.1787655890191.1787810192927.1787813329197.5&__hssc=22899940.6.1787813329197&__hsfp=1cb5933a36e09bbdfc81538866f4e7a9
+                      - img "ICC NTA" [ref=f60e1066]
+                  - listitem [ref=f60e1067]:
+                    - link "Link opens www.resilientalliance.org in a new tab" [ref=f60e1068] [cursor=pointer]:
+                      - /url: http://www.resilientalliance.org/?__hstc=22899940.a03d9668dbc8b2be4a7a7b71c84bf731.1787655890191.1787810192927.1787813329197.5&__hssc=22899940.6.1787813329197&__hsfp=1cb5933a36e09bbdfc81538866f4e7a9
+                      - img "Alliance for National & Community Resilience" [ref=f60e1069]
+                  - listitem [ref=f60e1070]:
+                    - link "Link opens www.iccsafe.org in a new tab" [ref=f60e1071] [cursor=pointer]:
+                      - /url: https://www.iccsafe.org/products-and-services/icc-community-development-solutions/
+                      - img "ICC Community Development Solutions" [ref=f60e1072]
+                  - listitem [ref=f60e1073]:
+                    - link "Link opens www.amlegal.com in a new tab" [ref=f60e1074] [cursor=pointer]:
+                      - /url: https://www.amlegal.com/
+                      - img "American Legal Publishing" [ref=f60e1075]
+              - listitem [ref=f60e1076]:
+                - paragraph [ref=f60e1077]: Connect With Us
+                - list [ref=f60e1078]:
+                  - listitem [ref=f60e1079]:
+                    - link "Link opens www.facebook.com in a new tab" [ref=f60e1080] [cursor=pointer]:
+                      - /url: https://www.facebook.com/pages/International-Code-Council/122907857740822
+                      - generic [ref=f60e1081]: 󰈌
+                  - listitem [ref=f60e1082]:
+                    - link "Link opens www.linkedin.com in a new tab" [ref=f60e1083] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/company/31134
+                      - generic [ref=f60e1084]: 󰌻
+                  - listitem [ref=f60e1085]:
+                    - link "Link opens www.youtube.com in a new tab" [ref=f60e1086] [cursor=pointer]:
+                      - /url: https://www.youtube.com/user/ICCMEDIA
+                      - generic [ref=f60e1087]: 󰗃
+                  - listitem [ref=f60e1088]:
+                    - link "Link opens twitter.com in a new tab" [ref=f60e1089] [cursor=pointer]:
+                      - /url: https://twitter.com/IntlCodeCouncil
+                  - listitem [ref=f60e1091]:
+                    - link "Link opens www.flickr.com in a new tab" [ref=f60e1092] [cursor=pointer]:
+                      - /url: https://www.flickr.com/photos/internationalcodecouncil/
+            - list [ref=f60e1095]:
+              - listitem [ref=f60e1096]:
+                - link "Link opens www.iccsafe.org in a new tab" [ref=f60e1097] [cursor=pointer]:
+                  - /url: https://www.iccsafe.org/about/icc-online-privacy-policy/
+                  - text: Privacy Policy
+              - listitem [ref=f60e1098]:
+                - link "Link opens www.iccsafe.org in a new tab" [ref=f60e1099] [cursor=pointer]:
+                  - /url: https://www.iccsafe.org/about/terms-of-use/
+                  - text: Terms of Use
+              - listitem [ref=f60e1100]:
+                - link "Link opens www.iccsafe.org in a new tab" [ref=f60e1101] [cursor=pointer]:
+                  - /url: https://www.iccsafe.org/about/contact-icc/
+                  - text: Contact Us
+              - listitem [ref=f60e1102]:
+                - link "Link opens www.iccsafe.org in a new tab" [ref=f60e1103] [cursor=pointer]:
+                  - /url: https://www.iccsafe.org/content/accessibility/
+                  - text: Accessibility Policy
+            - paragraph [ref=f60e1105]: COPYRIGHT © 2026 INTERNATIONAL CODE COUNCIL, INC. ALL RIGHTS RESERVED.
+      - generic: 󰗖
+      - generic: 󰂜
+    - document: 󰀦 󰋼

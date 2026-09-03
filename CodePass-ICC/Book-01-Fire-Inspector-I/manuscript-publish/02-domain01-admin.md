@@ -15,13 +15,17 @@ per CONVENTIONS.md, since this book has no local corpus of the actual 2024 IFC/I
 text to run an automated 5-/6-gram diff against — manual red-flag scan only (no "shall be",
 "shall not", "is permitted to", or long quoted strings anywhere below). The administrative
 chapter structure cited here (IFC/IBC Chapter 1, "Scope and Administration," with General
-Authority and Duties/Permits/Submittal Documents/Inspections/Board of Appeals/
-Violations/Stop Work Order provisions) reflects the standard, long-stable I-Code
-administrative-chapter template used across recent code cycles — asserted here at
-chapter/section-number confidence, -tagged throughout, and flagged in the Task 4
-report for SME confirmation against the actual 2024 IFC/IBC before publish (this is exactly
-what the + SME-PUNCHLIST-LOCATIONS workflow in CONVENTIONS.md exists for). IFSTA
-"Fire Inspection and Code Enforcement," 8th ed. is cited by TOPIC only (no chapter numbers
+Duties and Powers/Permits/Construction Documents/Inspections/Means of Appeals/
+Violations/Stop Work Order provisions) was confirmed section by section against the live
+2024 IFC and 2024 IBC Chapter 1 on codes.iccsafe.org on 2026-08-25 (Task 18 correction
+pass). CONFIRMED: the two codes DIVERGE from Section 106 onward — 2024 IFC 104 Duties and
+Powers / 105 Permits / 106 Construction Documents / 107 Temporary Structures / 109
+Inspections / 112 Means of Appeals / 113 Violations / 114 Stop Work Order, versus 2024 IBC
+104 / 105 / 107 Construction Documents / 108 Temporary Structures / 110 Inspections / 113
+Means of Appeals / 114 Violations / 115 Stop Work Order. Earlier drafts of this file
+carried the IBC numbers as if they were shared; every such citation was corrected to name
+both codes explicitly. Do not collapse them back into a single number. IFSTA
+"Fire Inspection and Code Enforcement," 9th ed. is cited by TOPIC only (no chapter numbers
 invented for it, since this book has no confirmed IFSTA table of contents on hand) —
  -tagged the same way.
 
@@ -58,7 +62,7 @@ Two things make Domain 01 different from Domains 02 through 04. First, its conte
 
 **what it is.** The inspector's ability to explain findings, hazards, and required next steps clearly to the people who need to hear them — property owners, tenants, contractors, and other officials — in plain, accurate language rather than jargon or ambiguity.
 
-**where it lives.** IFSTA's *Fire Inspection and Code Enforcement*, 8th ed., devotes coverage to inspector communication practice — how to conduct a closing conference, how to phrase a finding so a non-code-fluent listener understands it, and how to communicate with multiple stakeholders at once. The 2024 IFC and 2024 IBC address communication indirectly, through the general-authority-and-duties provisions of Chapter 1 (Scope and Administration) that describe an inspector's duty to notify responsible parties and cooperate with other officials.
+**where it lives.** IFSTA's *Fire Inspection and Code Enforcement*, 9th ed., devotes coverage to inspector communication practice — how to conduct a closing conference, how to phrase a finding so a non-code-fluent listener understands it, and how to communicate with multiple stakeholders at once. The 2024 IFC and 2024 IBC address communication indirectly, through the general-authority-and-duties provisions of Chapter 1 (Scope and Administration) that describe an inspector's duty to notify responsible parties and cooperate with other officials.
 
 **on the test.** Expect a scenario describing an inspection finding and asking what the inspector should say — or to whom — rather than a definitional question. The trap answer usually skips communication entirely (mailing a code excerpt, waiting for a written report days later) instead of explaining the finding on the spot.
 
@@ -118,7 +122,7 @@ Two things make Domain 01 different from Domains 02 through 04. First, its conte
 
 **what it is.** Evaluating submitted construction documents against applicable requirements *before* work begins, so problems are caught on paper rather than after installation.
 
-**where it lives.** The 2024 IFC/IBC Chapter 1 submittal-documents provisions (Section 107) govern the general plan-review step, and specific technical chapters — for example, those governing fire protection systems — separately require construction documents to be submitted for the systems they cover. IFSTA supplies the practice side: what a reviewer looks for and how to handle an unclear detail.
+**where it lives.** The 2024 IFC/IBC Chapter 1 construction-documents provisions (IFC Section 106; IBC Section 107) govern the general plan-review step, and specific technical chapters — for example, those governing fire protection systems — separately require construction documents to be submitted for the systems they cover. IFSTA supplies the practice side: what a reviewer looks for and how to handle an unclear detail.
 
 **on the test.** Watch for scenarios where a contractor wants to start before review finishes, or where approved plans and field installation later diverge — the correct answer respects plan review's purpose (catch it before construction) and treats a field deviation as a separate problem the paper review alone can't prevent.
 
@@ -148,7 +152,7 @@ Two things make Domain 01 different from Domains 02 through 04. First, its conte
 
 **what it is.** The formal process by which a property owner or applicant challenges how a requirement was applied to their specific situation — filed, heard, and decided through an established board-of-appeals process rather than resolved informally.
 
-**where it lives.** The 2024 IFC/IBC Chapter 1 board-of-appeals provisions (Section 113) establish the board, its limits of authority, and the appeal procedure and timeline.
+**where it lives.** In the 2024 IFC this is Chapter 1, **Section 112, Means of Appeals** — it establishes the board, its limits of authority, and the appeal procedure and timeline. The same subject sits one number later, at **Section 113**, in the 2024 IBC. The two codes' administration chapters run one section apart from here on (the IFC's violations and stop-work provisions are Sections 113 and 114; the IBC's are 114 and 115), so on an open-book question the first thing to settle is which of the two books you are actually turning to.
 
 **on the test.** Two traps recur: an appeal that challenges whether a requirement should exist at all (generally outside a board's limited authority, which reviews *application*, not the requirement itself) and a missed filing deadline (appeals correspondence generally runs on a defined timeline). The inspector's role in a hearing is to support the original finding with documentation, not to withdraw it automatically.
 
@@ -158,7 +162,7 @@ Two things make Domain 01 different from Domains 02 through 04. First, its conte
 
 **what it is.** What happens when compliance fails entirely and a matter moves toward prosecution or other legal action — and specifically, what documentation and administrative history support the department's position when that happens.
 
-**where it lives.** The 2024 IFC/IBC Chapter 1 violations provisions (Section 114) cover prosecution and unlawful-acts authority. IFSTA supplies guidance on evidence handling, documentation standards, and testimony practice for inspectors who may be called into a legal proceeding.
+**where it lives.** The 2024 IFC/IBC Chapter 1 violations provisions (IFC Section 113; IBC Section 114) cover prosecution and unlawful-acts authority. IFSTA supplies guidance on evidence handling, documentation standards, and testimony practice for inspectors who may be called into a legal proceeding.
 
 **on the test.** The consistent theme across this sub-topic's questions is that legal proceedings are won or lost on documentation built long before litigation was ever anticipated — dated records, contemporaneous reports, and a complete administrative trail (notice, correction period, appeal opportunity) that shows every required step actually happened.
 
@@ -702,11 +706,11 @@ D. Assigning legal-proceeding cases to whichever inspector is least busy.
 
 **Q30: A** — consistent issuance standards across similar applications; 2024 IFC/IBC Ch. 1 permits provisions (Sec. 105).
 
-**Q31: D** — purpose of plan review before construction; 2024 IFC/IBC Ch. 1 submittal-documents provisions (Sec. 107).
+**Q31: D** — purpose of plan review before construction; 2024 IFC/IBC Ch. 1 construction-documents provisions (IFC Sec. 106; IBC Sec. 107).
 
 **Q32: A** — flagging an unclear design detail before approval; IFSTA plan-review practice guidance.
 
-**Q33: A** — approved plans vs. field deviation; 2024 IFC/IBC Ch. 1 submittal-documents provisions (Sec. 107).
+**Q33: A** — approved plans vs. field deviation; 2024 IFC/IBC Ch. 1 construction-documents provisions (IFC Sec. 106; IBC Sec. 107).
 
 **Q34: C** — scope-proportionate plan review; IFSTA plan-review practice guidance.
 
@@ -714,7 +718,7 @@ D. Assigning legal-proceeding cases to whichever inspector is least busy.
 
 **Q36: B** — flagging a missing required system in submitted plans; IFSTA plan-review practice guidance.
 
-**Q37: D** — starting construction before plan review completes; 2024 IFC/IBC Ch. 1 submittal-documents provisions (Sec. 107).
+**Q37: D** — starting construction before plan review completes; 2024 IFC/IBC Ch. 1 construction-documents provisions (IFC Sec. 106; IBC Sec. 107).
 
 **Q38: B** — records request depends on retention practice; 2024 IFC/IBC Ch. 1 records provisions (Sec. 104).
 
@@ -744,27 +748,27 @@ D. Assigning legal-proceeding cases to whichever inspector is least busy.
 
 **Q51: A** — consistent standards for complaint-driven vs. routine inspections; IFSTA complaint-intake practice.
 
-**Q52: A** — formal appeal through the board-of-appeals process; 2024 IFC/IBC Ch. 1 board-of-appeals provisions (Sec. 113).
+**Q52: A** — formal appeal through the board-of-appeals process; 2024 IFC/IBC Ch. 1 means-of-appeals provisions (IFC Sec. 112; IBC Sec. 113).
 
-**Q53: B** — limits of a board's authority (application, not the requirement itself); 2024 IFC/IBC Ch. 1 board-of-appeals provisions (Sec. 113).
+**Q53: B** — limits of a board's authority (application, not the requirement itself); 2024 IFC/IBC Ch. 1 means-of-appeals provisions (IFC Sec. 112; IBC Sec. 113).
 
-**Q54: B** — appeal filing timeline; 2024 IFC/IBC Ch. 1 board-of-appeals provisions (Sec. 113).
+**Q54: B** — appeal filing timeline; 2024 IFC/IBC Ch. 1 means-of-appeals provisions (IFC Sec. 112; IBC Sec. 113).
 
-**Q55: A** — inspector's role supporting the original finding at a hearing; 2024 IFC/IBC Ch. 1 board-of-appeals provisions (Sec. 113).
+**Q55: A** — inspector's role supporting the original finding at a hearing; 2024 IFC/IBC Ch. 1 means-of-appeals provisions (IFC Sec. 112; IBC Sec. 113).
 
-**Q56: A** — board of appeals functioning as intended; 2024 IFC/IBC Ch. 1 board-of-appeals provisions (Sec. 113).
+**Q56: A** — board of appeals functioning as intended; 2024 IFC/IBC Ch. 1 means-of-appeals provisions (IFC Sec. 112; IBC Sec. 113).
 
-**Q57: D** — recourse beyond the administrative appeals process; 2024 IFC/IBC Ch. 1 board-of-appeals provisions (Sec. 113).
+**Q57: D** — recourse beyond the administrative appeals process; 2024 IFC/IBC Ch. 1 means-of-appeals provisions (IFC Sec. 112; IBC Sec. 113).
 
-**Q58: D** — written records of the appeal process; 2024 IFC/IBC Ch. 1 board-of-appeals provisions (Sec. 113), records provisions (Sec. 104).
+**Q58: D** — written records of the appeal process; 2024 IFC/IBC Ch. 1 means-of-appeals provisions (IFC Sec. 112; IBC Sec. 113), records provisions (Sec. 104).
 
-**Q59: C** — documented history supporting prosecution; 2024 IFC/IBC Ch. 1 violations provisions (Sec. 114).
+**Q59: C** — documented history supporting prosecution; 2024 IFC/IBC Ch. 1 violations provisions (IFC Sec. 113; IBC Sec. 114).
 
 **Q60: B** — testifying from the contemporaneous record; IFSTA testimony/evidence-handling guidance.
 
 **Q61: B** — dated records establishing sequence for legal proceedings; 2024 IFC/IBC Ch. 1 records provisions (Sec. 104).
 
-**Q62: C** — documented administrative steps supporting a legal proceeding; 2024 IFC/IBC Ch. 1 violations provisions (Sec. 114).
+**Q62: C** — documented administrative steps supporting a legal proceeding; 2024 IFC/IBC Ch. 1 violations provisions (IFC Sec. 113; IBC Sec. 114).
 
 **Q63: D** — objective contemporaneous documentation supporting report credibility; IFSTA report-writing/testimony guidance.
 

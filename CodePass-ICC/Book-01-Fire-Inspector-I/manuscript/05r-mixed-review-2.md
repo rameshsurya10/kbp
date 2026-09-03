@@ -340,7 +340,7 @@ D. No documentation is needed — the inspector's memory alone is sufficient.
 
 **Q9: D** — access road narrowed below apparatus width; 2024 IFC fire apparatus access chapter, width provisions [VERIFY].
 
-**Q10: B** — functioning self-closing device maintaining a rated door assembly's purpose; 2024 IFC existing-building maintenance provisions [VERIFY].
+**Q10: B** — functioning self-closing device maintaining a rated door assembly's purpose; 2024 IFC Ch. 7 — opening protectives, door inspection and maintenance provisions [VERIFY].
 
 **Q11: C** — CALCULATION: 2,450 sq ft ÷ 19 = 128.95 → 129 occupants; 2024 IBC occupant-load provisions [VERIFY].
 
@@ -380,7 +380,7 @@ D. No documentation is needed — the inspector's memory alone is sufficient.
 
 **Q29: A** — resolving conflicting file vs. field information through further research; IFSTA research method guidance [VERIFY].
 
-**Q30: A** — starting construction before plan review completes; 2024 IFC/IBC Ch. 1 submittal-documents provisions (Sec. 107) [VERIFY].
+**Q30: A** — starting construction before plan review completes; 2024 IFC/IBC Ch. 1 construction-documents provisions (IFC Sec. 106; IBC Sec. 107) [VERIFY].
 
 **Q31: D** — high-piled storage pile height as a fire protection plan trigger; 2024 IFC high-piled combustible storage chapter [VERIFY].
 

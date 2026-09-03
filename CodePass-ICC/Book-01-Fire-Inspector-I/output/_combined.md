@@ -28,7 +28,7 @@ This publication is an independent study aid. It is not affiliated with, endorse
 
 **IFSTA.** This book is likewise **not affiliated with, endorsed by, or sponsored by the International Fire Service Training Association (IFSTA)**. "IFSTA" and "Fire Inspection and Code Enforcement" are trademarks of IFSTA and are used here only to identify a reference publication this guide teaches candidates to navigate.
 
-**No reproduced code text.** This book reproduces **no text, table, or figure** from the 2024 International Fire Code, the 2024 International Building Code, or IFSTA's *Fire Inspection and Code Enforcement*, 8th edition — not a sentence, not a close paraphrase, not a table row. Every reference to a real chapter, section, or provision in this book cites only its **location** and **topic**, explained in the author's own original words. Where a numeric example is useful — an occupant-load figure, a fire-flow duration, an egress width — this book invents a value for teaching purposes on its own practice scenarios; it never states an invented number as if it were a real published code value. For the actual text of any code or reference named in this book, obtain the current official publication directly from ICC or IFSTA.
+**No reproduced code text.** This book reproduces **no text, table, or figure** from the 2024 International Fire Code, the 2024 International Building Code, or IFSTA's *Fire Inspection and Code Enforcement*, 9th edition — not a sentence, not a close paraphrase, not a table row. Every reference to a real chapter, section, or provision in this book cites only its **location** and **topic**, explained in the author's own original words. Where a numeric example is useful — an occupant-load figure, a fire-flow duration, an egress width — this book invents a value for teaching purposes on its own practice scenarios; it never states an invented number as if it were a real published code value. For the actual text of any code or reference named in this book, obtain the current official publication directly from ICC or IFSTA.
 
 All other trademarks appearing in this book are the property of their respective owners.
 
@@ -36,7 +36,7 @@ All other trademarks appearing in this book are the property of their respective
 
 ### Important notice — please read before you study
 
-This guide targets the **2024 edition** of Exam 66, meaning the exam configuration that permits candidates to bring the **2024 International Fire Code**, the **2024 International Building Code**, and IFSTA's *Fire Inspection and Code Enforcement*, 8th edition, into the exam room. ICC has previously tested Exam 66 against a 2021-edition reference set that does not include IFSTA at all — if your exam confirmation names a different edition than 2024, the permitted references, and possibly the content emphasis, will differ from what this book teaches.
+This guide targets the **2024 edition** of Exam 66, meaning the exam configuration that permits candidates to bring the **2024 International Fire Code**, the **2024 International Building Code**, and IFSTA's *Fire Inspection and Code Enforcement*, 9th edition, into the exam room. ICC also tests Exam 66 against a 2021-edition reference set, which pairs that same IFSTA manual with the 2021 IFC and 2021 IBC instead — if your exam confirmation names a different edition than 2024, the code editions, and possibly the content emphasis, will differ from what this book teaches.
 
 ICC controls the exam's structure, content outline, scheduling, permitted references, and passing score, and any of these can change without notice. **Before you schedule Exam 66, confirm directly at iccsafe.org**: the current exam edition, the current list of permitted references, and the current passing score — this book intentionally does not state a passing score, because ICC does not publish one in a form safe to repeat as fact.
 
@@ -97,9 +97,9 @@ The mechanics, before anything else:
 
 ## 1.2 Your target edition and reference stack
 
-This book is built for the **2024 edition** of Exam 66. The permitted references for that edition are the **2024 International Fire Code (IFC)**, the **2024 International Building Code (IBC)**, and **IFSTA's *Fire Inspection and Code Enforcement*, 8th edition** — three documents, three different jobs. The IFC and IBC are the actual regulatory text; IFSTA's manual is an instructional resource written to teach inspection practice and the reasoning behind it. Section 1.4.4 below teaches when to reach for which.
+This book is built for the **2024 edition** of Exam 66. The permitted references for that edition are the **2024 International Fire Code (IFC)**, the **2024 International Building Code (IBC)**, and **IFSTA's *Fire Inspection and Code Enforcement*, 9th edition** — three documents, three different jobs. The IFC and IBC are the actual regulatory text; IFSTA's manual is an instructional resource written to teach inspection practice and the reasoning behind it. Section 1.4.4 below teaches when to reach for which.
 
-Don't confuse this configuration with the 2021-edition exam, which draws only on the 2021 IFC and 2021 IBC and does not include IFSTA in its reference list at all. If your own exam confirmation names the 2021 edition instead of 2024, your reference list — and some of your content emphasis — will differ from what this book teaches. ICC's code publication cycle runs 2021, then 2024, then 2027, with no 2026 edition in between, which gives the 2024 target roughly two to three years of relevance before the next cycle takes over. Confirm your own exam's target edition at iccsafe.org before you build your reference stack.
+Don't confuse this configuration with the 2021-edition exam, which lists the same three references but builds them on the 2021 IFC and 2021 IBC — the IFSTA manual appears on both editions' reference lists. If your own exam confirmation names the 2021 edition instead of 2024, your two code editions — and some of your content emphasis — will differ from what this book teaches. ICC's code publication cycle runs 2021, then 2024, then 2027, with no 2026 edition in between, which gives the 2024 target roughly two to three years of relevance before the next cycle takes over. Confirm your own exam's target edition at iccsafe.org before you build your reference stack.
 
 **what it is.** A three-document reference stack — two regulatory codes and one instructional manual — locked to a specific code edition (2024) rather than a permanently fixed set of documents.
 
@@ -212,7 +212,7 @@ This plan assumes roughly one hour a day, six days a week, and follows this book
 ## 1.6 Exam-day checklist
 
 - Confirm your test format — PRONTO remote proctoring or a Pearson VUE test center — and review the current check-in requirements for that format at iccsafe.org before appointment day.
-- Confirm your three references are still the current permitted set for your scheduled exam edition: 2024 IFC, 2024 IBC, IFSTA 8th ed. — and confirm the exact reference-delivery format (your own tabbed copies versus a provided on-screen copy) for your chosen test method.
+- Confirm your three references are still the current permitted set for your scheduled exam edition: 2024 IFC, 2024 IBC, IFSTA 9th ed. — and confirm the exact reference-delivery format (your own tabbed copies versus a provided on-screen copy) for your chosen test method.
 - Arrive or log in with buffer time before your scheduled start — don't let a late check-in eat into your two-hour clock.
 - Do a final pass over your tab-and-index system rather than a last-minute content cram; the index is what actually saves you time on exam day.
 - Warm up with a short navigation drill from Part 3, not a fresh read of a full chapter — you want your lookup reflexes sharp, not a head full of last-minute new material.
@@ -233,7 +233,7 @@ Two things make Domain 01 different from Domains 02 through 04. First, its conte
 
 **what it is.** The inspector's ability to explain findings, hazards, and required next steps clearly to the people who need to hear them — property owners, tenants, contractors, and other officials — in plain, accurate language rather than jargon or ambiguity.
 
-**where it lives.** IFSTA's *Fire Inspection and Code Enforcement*, 8th ed., devotes coverage to inspector communication practice — how to conduct a closing conference, how to phrase a finding so a non-code-fluent listener understands it, and how to communicate with multiple stakeholders at once. The 2024 IFC and 2024 IBC address communication indirectly, through the general-authority-and-duties provisions of Chapter 1 (Scope and Administration) that describe an inspector's duty to notify responsible parties and cooperate with other officials.
+**where it lives.** IFSTA's *Fire Inspection and Code Enforcement*, 9th ed., devotes coverage to inspector communication practice — how to conduct a closing conference, how to phrase a finding so a non-code-fluent listener understands it, and how to communicate with multiple stakeholders at once. The 2024 IFC and 2024 IBC address communication indirectly, through the general-authority-and-duties provisions of Chapter 1 (Scope and Administration) that describe an inspector's duty to notify responsible parties and cooperate with other officials.
 
 **on the test.** Expect a scenario describing an inspection finding and asking what the inspector should say — or to whom — rather than a definitional question. The trap answer usually skips communication entirely (mailing a code excerpt, waiting for a written report days later) instead of explaining the finding on the spot.
 
@@ -293,7 +293,7 @@ Two things make Domain 01 different from Domains 02 through 04. First, its conte
 
 **what it is.** Evaluating submitted construction documents against applicable requirements *before* work begins, so problems are caught on paper rather than after installation.
 
-**where it lives.** The 2024 IFC/IBC Chapter 1 submittal-documents provisions (Section 107) govern the general plan-review step, and specific technical chapters — for example, those governing fire protection systems — separately require construction documents to be submitted for the systems they cover. IFSTA supplies the practice side: what a reviewer looks for and how to handle an unclear detail.
+**where it lives.** The 2024 IFC/IBC Chapter 1 construction-documents provisions (IFC Section 106; IBC Section 107) govern the general plan-review step, and specific technical chapters — for example, those governing fire protection systems — separately require construction documents to be submitted for the systems they cover. IFSTA supplies the practice side: what a reviewer looks for and how to handle an unclear detail.
 
 **on the test.** Watch for scenarios where a contractor wants to start before review finishes, or where approved plans and field installation later diverge — the correct answer respects plan review's purpose (catch it before construction) and treats a field deviation as a separate problem the paper review alone can't prevent.
 
@@ -323,7 +323,7 @@ Two things make Domain 01 different from Domains 02 through 04. First, its conte
 
 **what it is.** The formal process by which a property owner or applicant challenges how a requirement was applied to their specific situation — filed, heard, and decided through an established board-of-appeals process rather than resolved informally.
 
-**where it lives.** The 2024 IFC/IBC Chapter 1 board-of-appeals provisions (Section 113) establish the board, its limits of authority, and the appeal procedure and timeline.
+**where it lives.** In the 2024 IFC this is Chapter 1, **Section 112, Means of Appeals** — it establishes the board, its limits of authority, and the appeal procedure and timeline. The same subject sits one number later, at **Section 113**, in the 2024 IBC. The two codes' administration chapters run one section apart from here on (the IFC's violations and stop-work provisions are Sections 113 and 114; the IBC's are 114 and 115), so on an open-book question the first thing to settle is which of the two books you are actually turning to.
 
 **on the test.** Two traps recur: an appeal that challenges whether a requirement should exist at all (generally outside a board's limited authority, which reviews *application*, not the requirement itself) and a missed filing deadline (appeals correspondence generally runs on a defined timeline). The inspector's role in a hearing is to support the original finding with documentation, not to withdraw it automatically.
 
@@ -333,7 +333,7 @@ Two things make Domain 01 different from Domains 02 through 04. First, its conte
 
 **what it is.** What happens when compliance fails entirely and a matter moves toward prosecution or other legal action — and specifically, what documentation and administrative history support the department's position when that happens.
 
-**where it lives.** The 2024 IFC/IBC Chapter 1 violations provisions (Section 114) cover prosecution and unlawful-acts authority. IFSTA supplies guidance on evidence handling, documentation standards, and testimony practice for inspectors who may be called into a legal proceeding.
+**where it lives.** The 2024 IFC/IBC Chapter 1 violations provisions (IFC Section 113; IBC Section 114) cover prosecution and unlawful-acts authority. IFSTA supplies guidance on evidence handling, documentation standards, and testimony practice for inspectors who may be called into a legal proceeding.
 
 **on the test.** The consistent theme across this sub-topic's questions is that legal proceedings are won or lost on documentation built long before litigation was ever anticipated — dated records, contemporaneous reports, and a complete administrative trail (notice, correction period, appeal opportunity) that shows every required step actually happened.
 
@@ -877,11 +877,11 @@ D. Assigning legal-proceeding cases to whichever inspector is least busy.
 
 **Q30: A** — consistent issuance standards across similar applications; 2024 IFC/IBC Ch. 1 permits provisions (Sec. 105).  
 
-**Q31: D** — purpose of plan review before construction; 2024 IFC/IBC Ch. 1 submittal-documents provisions (Sec. 107).  
+**Q31: D** — purpose of plan review before construction; 2024 IFC/IBC Ch. 1 construction-documents provisions (IFC Sec. 106; IBC Sec. 107).  
 
 **Q32: A** — flagging an unclear design detail before approval; IFSTA plan-review practice guidance.  
 
-**Q33: A** — approved plans vs. field deviation; 2024 IFC/IBC Ch. 1 submittal-documents provisions (Sec. 107).  
+**Q33: A** — approved plans vs. field deviation; 2024 IFC/IBC Ch. 1 construction-documents provisions (IFC Sec. 106; IBC Sec. 107).  
 
 **Q34: C** — scope-proportionate plan review; IFSTA plan-review practice guidance.  
 
@@ -889,7 +889,7 @@ D. Assigning legal-proceeding cases to whichever inspector is least busy.
 
 **Q36: B** — flagging a missing required system in submitted plans; IFSTA plan-review practice guidance.  
 
-**Q37: D** — starting construction before plan review completes; 2024 IFC/IBC Ch. 1 submittal-documents provisions (Sec. 107).  
+**Q37: D** — starting construction before plan review completes; 2024 IFC/IBC Ch. 1 construction-documents provisions (IFC Sec. 106; IBC Sec. 107).  
 
 **Q38: B** — records request depends on retention practice; 2024 IFC/IBC Ch. 1 records provisions (Sec. 104).  
 
@@ -919,27 +919,27 @@ D. Assigning legal-proceeding cases to whichever inspector is least busy.
 
 **Q51: A** — consistent standards for complaint-driven vs. routine inspections; IFSTA complaint-intake practice.  
 
-**Q52: A** — formal appeal through the board-of-appeals process; 2024 IFC/IBC Ch. 1 board-of-appeals provisions (Sec. 113).  
+**Q52: A** — formal appeal through the board-of-appeals process; 2024 IFC/IBC Ch. 1 means-of-appeals provisions (IFC Sec. 112; IBC Sec. 113).  
 
-**Q53: B** — limits of a board's authority (application, not the requirement itself); 2024 IFC/IBC Ch. 1 board-of-appeals provisions (Sec. 113).  
+**Q53: B** — limits of a board's authority (application, not the requirement itself); 2024 IFC/IBC Ch. 1 means-of-appeals provisions (IFC Sec. 112; IBC Sec. 113).  
 
-**Q54: B** — appeal filing timeline; 2024 IFC/IBC Ch. 1 board-of-appeals provisions (Sec. 113).  
+**Q54: B** — appeal filing timeline; 2024 IFC/IBC Ch. 1 means-of-appeals provisions (IFC Sec. 112; IBC Sec. 113).  
 
-**Q55: A** — inspector's role supporting the original finding at a hearing; 2024 IFC/IBC Ch. 1 board-of-appeals provisions (Sec. 113).  
+**Q55: A** — inspector's role supporting the original finding at a hearing; 2024 IFC/IBC Ch. 1 means-of-appeals provisions (IFC Sec. 112; IBC Sec. 113).  
 
-**Q56: A** — board of appeals functioning as intended; 2024 IFC/IBC Ch. 1 board-of-appeals provisions (Sec. 113).  
+**Q56: A** — board of appeals functioning as intended; 2024 IFC/IBC Ch. 1 means-of-appeals provisions (IFC Sec. 112; IBC Sec. 113).  
 
-**Q57: D** — recourse beyond the administrative appeals process; 2024 IFC/IBC Ch. 1 board-of-appeals provisions (Sec. 113).  
+**Q57: D** — recourse beyond the administrative appeals process; 2024 IFC/IBC Ch. 1 means-of-appeals provisions (IFC Sec. 112; IBC Sec. 113).  
 
-**Q58: D** — written records of the appeal process; 2024 IFC/IBC Ch. 1 board-of-appeals provisions (Sec. 113), records provisions (Sec. 104).  
+**Q58: D** — written records of the appeal process; 2024 IFC/IBC Ch. 1 means-of-appeals provisions (IFC Sec. 112; IBC Sec. 113), records provisions (Sec. 104).  
 
-**Q59: C** — documented history supporting prosecution; 2024 IFC/IBC Ch. 1 violations provisions (Sec. 114).  
+**Q59: C** — documented history supporting prosecution; 2024 IFC/IBC Ch. 1 violations provisions (IFC Sec. 113; IBC Sec. 114).  
 
 **Q60: B** — testifying from the contemporaneous record; IFSTA testimony/evidence-handling guidance.  
 
 **Q61: B** — dated records establishing sequence for legal proceedings; 2024 IFC/IBC Ch. 1 records provisions (Sec. 104).  
 
-**Q62: C** — documented administrative steps supporting a legal proceeding; 2024 IFC/IBC Ch. 1 violations provisions (Sec. 114).  
+**Q62: C** — documented administrative steps supporting a legal proceeding; 2024 IFC/IBC Ch. 1 violations provisions (IFC Sec. 113; IBC Sec. 114).  
 
 **Q63: D** — objective contemporaneous documentation supporting report credibility; IFSTA report-writing/testimony guidance.  
 
@@ -987,7 +987,7 @@ The four sub-topics in this chapter share a common thread: they're about the bui
 
 **what it is.** The field-verification skill that connects directly back to Section 3.2 — confirming that a building's actual, as-built condition (structural fireproofing, rated wall and floor/ceiling assemblies, opening protectives like fire doors and dampers, penetration firestopping) still matches the construction type on record, rather than assuming the paperwork alone stays current after occupancy.
 
-**where it lives.** This sub-topic draws on the construction-classification chapter of the 2024 IBC for what protection a given type or sub-type calls for, combined with the fire-resistance-rated construction provisions (rated assemblies, opening protectives, penetration firestopping) found across the 2024 IBC and referenced for ongoing maintenance in the 2024 IFC's existing-building provisions. IFSTA supplies field-verification technique — recognizing damaged fireproofing, an unsealed penetration, a missing rating label, or an undocumented alteration.
+**where it lives.** This sub-topic draws on the construction-classification chapter of the 2024 IBC for what protection a given type or sub-type calls for, combined with the fire-resistance-rated construction provisions (rated assemblies, opening protectives, penetration firestopping) found across the 2024 IBC and carried into ongoing maintenance by 2024 IFC Ch. 7 (Fire and Smoke Protection Features). IFSTA supplies field-verification technique — recognizing damaged fireproofing, an unsealed penetration, a missing rating label, or an undocumented alteration.
 
 **on the test.** Expect scenarios describing damaged fireproofing, unsealed penetrations through a rated wall or floor/ceiling assembly, an oversized or unprotected opening in a fire wall, undersized structural members, or a renovation that changed structural protection — the correct answer usually treats the discrepancy as something that needs verification against the record, not something to assume away.
 
@@ -1696,7 +1696,7 @@ D. Treat tie-in details as verified during the ceiling's own separate inspection
 
 **Q46: D** — ITM records available on-site to confirm readiness; 2024 IFC fire-protection-systems chapter, recordkeeping provisions.  
 
-**Q47: A** — documented periodic generator exercise/load test; 2024 IFC fire-protection-systems chapter, referencing NFPA 110 for emergency/standby power.  
+**Q47: A** — documented periodic generator exercise/load test; 2024 IFC Ch. 12 (Energy Systems), emergency and standby power testing/maintenance provisions.  
 
 **Q48: C** — FDC waterway and threads checked for obstruction or damage; 2024 IFC fire-protection-systems chapter, referencing NFPA 25.  
 
@@ -1750,7 +1750,7 @@ D. Treat tie-in details as verified during the ceiling's own separate inspection
 
 **Q73: C** — fireproofing condition supporting the recorded type's fire-resistance protection; 2024 IBC fire-resistance-rated construction provisions.  
 
-**Q74: D** — functioning closer maintaining a rated door assembly's purpose; 2024 IFC existing-building maintenance provisions.  
+**Q74: D** — functioning closer maintaining a rated door assembly's purpose; 2024 IFC Ch. 7 — opening protectives, door inspection and maintenance provisions.  
 
 **Q75: B** — firestopping maintaining a rated wall's fire-resistance rating; 2024 IBC fire-resistance-rated construction provisions.  
 
@@ -2961,9 +2961,9 @@ D. An unsealed opening in a rated floor/ceiling assembly compromises that assemb
 
 **Q23: C** — number of exits tied to occupant load; 2024 IBC means-of-egress chapter, number-of-exits provisions.  
 
-**Q24: B** — functioning closer maintaining a rated door assembly's purpose; 2024 IFC existing-building maintenance provisions.  
+**Q24: B** — functioning closer maintaining a rated door assembly's purpose; 2024 IFC Ch. 7 — opening protectives, door inspection and maintenance provisions.  
 
-**Q25: D** — starting construction before plan review completes; 2024 IFC/IBC Ch. 1 submittal-documents provisions (Sec. 107).  
+**Q25: D** — starting construction before plan review completes; 2024 IFC/IBC Ch. 1 construction-documents provisions (IFC Sec. 106; IBC Sec. 107).  
 
 **Q26: C** — non-ambulatory/assisted-evacuation condition as an applicability trigger; 2024 IFC institutional-occupancy provisions.  
 
@@ -2981,7 +2981,7 @@ D. An unsealed opening in a rated floor/ceiling assembly compromises that assemb
 
 **Q33: A** — outdated staff roster; IFSTA drill/evacuation-plan evaluation practice.  
 
-**Q34: D** — appeal filing timeline; 2024 IFC/IBC Ch. 1 board-of-appeals provisions (Sec. 113).  
+**Q34: D** — appeal filing timeline; 2024 IFC/IBC Ch. 1 means-of-appeals provisions (IFC Sec. 112; IBC Sec. 113).  
 
 **Q35: A** — closing-conference communication; 2024 IFC/IBC Ch. 1 general-authority provisions on notifying responsible parties.  
 
@@ -4206,7 +4206,7 @@ D. No documentation is needed — the inspector's memory alone is sufficient.
 
 **Q9: D** — access road narrowed below apparatus width; 2024 IFC fire apparatus access chapter, width provisions.  
 
-**Q10: B** — functioning self-closing device maintaining a rated door assembly's purpose; 2024 IFC existing-building maintenance provisions.  
+**Q10: B** — functioning self-closing device maintaining a rated door assembly's purpose; 2024 IFC Ch. 7 — opening protectives, door inspection and maintenance provisions.  
 
 **Q11: C** — CALCULATION: 2,450 sq ft ÷ 19 = 128.95 → 129 occupants; 2024 IBC occupant-load provisions.  
 
@@ -4246,7 +4246,7 @@ D. No documentation is needed — the inspector's memory alone is sufficient.
 
 **Q29: A** — resolving conflicting file vs. field information through further research; IFSTA research method guidance.  
 
-**Q30: A** — starting construction before plan review completes; 2024 IFC/IBC Ch. 1 submittal-documents provisions (Sec. 107).  
+**Q30: A** — starting construction before plan review completes; 2024 IFC/IBC Ch. 1 construction-documents provisions (IFC Sec. 106; IBC Sec. 107).  
 
 **Q31: D** — high-piled storage pile height as a fire protection plan trigger; 2024 IFC high-piled combustible storage chapter.  
 
@@ -4982,10 +4982,10 @@ D. It matters mainly for outdoor storage areas, separate from the occupied inter
 **Q20: A** — accumulated process residue; 2024 IFC general hazard-abatement provisions.  
 **Q21: C** — accumulated process residue; 2024 IFC spray-finishing process provisions.  
 **Q22: C** — accumulated process residue; 2024 IFC general hazard-abatement provisions.  
-**Q23: B** — equipment not matching approved plans; 2024 IFC/IBC Ch. 1 submittal-documents provisions (Sec. 107).  
-**Q24: D** — equipment not matching approved plans; 2024 IFC/IBC Ch. 1 submittal-documents provisions (Sec. 107).  
+**Q23: B** — equipment not matching approved plans; 2024 IFC/IBC Ch. 1 construction-documents provisions (IFC Sec. 106; IBC Sec. 107).  
+**Q24: D** — equipment not matching approved plans; 2024 IFC/IBC Ch. 1 construction-documents provisions (IFC Sec. 106; IBC Sec. 107).  
 **Q25: A** — permit-required process installation; 2024 IFC/IBC Ch. 1 permits provisions (Sec. 105).  
-**Q26: B** — equipment/process exceeding approved permit scope; 2024 IFC/IBC Ch. 1 submittal-documents provisions (Sec. 107).  
+**Q26: B** — equipment/process exceeding approved permit scope; 2024 IFC/IBC Ch. 1 construction-documents provisions (IFC Sec. 106; IBC Sec. 107).  
 **Q27: B** — control-area quantity exceeding invented threshold; 2024 IFC hazardous-materials storage chapter, control-area provisions.  
 **Q28: D** — control-area quantity exceeding invented threshold; 2024 IFC hazardous-materials storage chapter, control-area provisions.  
 **Q29: C** — control-area quantity exceeding invented threshold; 2024 IFC hazardous-materials storage chapter, control-area provisions.  
@@ -5339,7 +5339,7 @@ D. A spray-finishing operation continuing to run without its required exhaust ve
 
 ### Answer key
 
-**Q1: B** — 0107 Plan Review — deficiency identification before approval; 2024 IFC/IBC Ch. 1 submittal-documents provisions (Sec. 107).  
+**Q1: B** — 0107 Plan Review — deficiency identification before approval; 2024 IFC/IBC Ch. 1 construction-documents provisions (IFC Sec. 106; IBC Sec. 107).  
 **Q2: C** — 0303 Inspection for Occupancy Group — undocumented shift from storage to assembly use; 2024 IFC existing-building/change-of-use provisions.  
 **Q3: C** — 0301 Occupancy Classification — educational use; 2024 IBC classification chapter.  
 **Q4: A** — 0302 Number of Occupants — CALCULATION: 3,300 sq ft ÷ 15 = 220.00 → 220 occupants; 2024 IBC occupant-load provisions.  
@@ -5648,7 +5648,7 @@ D. 9 minutes.
 
 # Chapter 8 · Code Navigation Maps
 
-Exam 66 is fully open book. That single fact changes what "studying" means for this exam. You are not being tested on whether you memorized a table of fire-resistance ratings or an occupant-load factor — you have the 2024 IFC, the 2024 IBC, and IFSTA's *Fire Inspection and Code Enforcement*, 8th edition, sitting in front of you the entire time. You are being tested on whether you can take a messy field scenario, strip it down to the actual code question buried inside it, and land on the right page of the right reference before the clock runs out. Sixty questions, two hours — that is two minutes per question on average, and a chunk of that time gets eaten by reading the scenario itself. The candidates who pass this exam comfortably are not the ones who read the fastest. They are the ones who never have to search twice.
+Exam 66 is fully open book. That single fact changes what "studying" means for this exam. You are not being tested on whether you memorized a table of fire-resistance ratings or an occupant-load factor — you have the 2024 IFC, the 2024 IBC, and IFSTA's *Fire Inspection and Code Enforcement*, 9th edition, sitting in front of you the entire time. You are being tested on whether you can take a messy field scenario, strip it down to the actual code question buried inside it, and land on the right page of the right reference before the clock runs out. Sixty questions, two hours — that is two minutes per question on average, and a chunk of that time gets eaten by reading the scenario itself. The candidates who pass this exam comfortably are not the ones who read the fastest. They are the ones who never have to search twice.
 
 This chapter is a set of practice reps for exactly that skill. Every drill below hands you a realistic inspection fact pattern and asks you to identify where the answer would live — which of the three references, which chapter or topic area within it, and how you'd actually get there under time pressure. None of these drills ask you to recite a rule. None of them have four multiple-choice options to pick from. The "answer" is a navigation path: document, chapter or topic area, the search term you'd use, and one line of reasoning for why that's where the topic sits. That is deliberate — this is the one skill on Exam 66 that a memorized fact can't substitute for, and it's the skill most open-book candidates never deliberately practice before test day.
 
@@ -5660,7 +5660,7 @@ Each of your three references was built around a different organizing question, 
 
 **The 2024 IBC organizes around "what was this building designed and built to be."** Its chapters open with occupancy classification (what KIND of building or space this is, under the code's definitions), then move into allowable size tied to construction type, then run through a series of chapters on specific building-design features — fire and smoke protection features, interior finishes, fire protection and life-safety systems, means of egress as a designed capacity and layout problem, accessibility — before continuing into more purely structural and building-systems material. If your scenario is about how a building was classified, how it was supposed to be built, or what its design was required to provide, the IBC is usually your first stop — even though the IFC circles back to touch several of the same topics from the compliance-maintenance side.
 
-**IFSTA's *Fire Inspection and Code Enforcement*, 8th edition, organizes around the inspector's job, not around either code's topic list.** It opens with the administrative and legal side of the profession — how to write up findings, respond to a complaint, correspond through an appeal, testify or otherwise participate in a legal proceeding — material that has no direct chapter-and-section home in either code because it's about the inspector's own process, not the building's. From there it moves into inspection technique organized by what an inspector is actually looking at (occupancy, construction, egress, systems, hazardous materials), covering much of the same subject matter as the two codes but explained in narrative, field-practice language rather than code language. Treat IFSTA as the reference that answers "how do I actually verify this in the field and how do I document what I find," where the codes answer "what is the requirement."
+**IFSTA's *Fire Inspection and Code Enforcement*, 9th edition, organizes around the inspector's job, not around either code's topic list.** It opens with the administrative and legal side of the profession — how to write up findings, respond to a complaint, correspond through an appeal, testify or otherwise participate in a legal proceeding — material that has no direct chapter-and-section home in either code because it's about the inspector's own process, not the building's. From there it moves into inspection technique organized by what an inspector is actually looking at (occupancy, construction, egress, systems, hazardous materials), covering much of the same subject matter as the two codes but explained in narrative, field-practice language rather than code language. Treat IFSTA as the reference that answers "how do I actually verify this in the field and how do I document what I find," where the codes answer "what is the requirement."
 
 ## 8.2 A Repeatable Lookup Workflow
 
@@ -5834,11 +5834,11 @@ Seventy drills follow, organized by the same four domains the rest of this book 
 
 **Drill 1:** 2024 IFC Ch. 1 (Scope and Administration) → notice-of-violation format and content; find via index "notice, violation" or the administration chapter's table of contents; administrative process for enforcement documents sits in the administration chapter of the code being enforced, not in a topic-specific chapter. 
 
-**Drill 2:** IFSTA *Fire Inspection and Code Enforcement*, 8th ed. — inquiry-response / public-communication topic area; find via the book's own table of contents under inspector communication practice; how to field a public inquiry is inspector-process guidance, which is IFSTA's organizing subject, not a code requirement. 
+**Drill 2:** IFSTA *Fire Inspection and Code Enforcement*, 9th ed. — inquiry-response / public-communication topic area; find via the book's own table of contents under inspector communication practice; how to field a public inquiry is inspector-process guidance, which is IFSTA's organizing subject, not a code requirement. 
 
-**Drill 3:** IFSTA *Fire Inspection and Code Enforcement*, 8th ed. — inspection-report content and structure topic area; find via table of contents under report writing; report format is professional practice guidance, not a numbered code section in either code. 
+**Drill 3:** IFSTA *Fire Inspection and Code Enforcement*, 9th ed. — inspection-report content and structure topic area; find via table of contents under report writing; report format is professional practice guidance, not a numbered code section in either code. 
 
-**Drill 4:** 2024 IBC Ch. 3 (Use and Occupancy Classification) → start from the table of contents since the topic (occupancy classification) is already known; classification of an unfamiliar occupancy type is a design/definitional question the IBC organizes around. 
+**Drill 4:** 2024 IBC Ch. 3 (Occupancy Classification and Use) → start from the table of contents since the topic (occupancy classification) is already known; classification of an unfamiliar occupancy type is a design/definitional question the IBC organizes around. 
 
 **Drill 5:** 2024 IFC Ch. 1 (Scope and Administration) → permit identification provisions; find via index "permits, required"; which work requires a permit is defined administratively, alongside inspection authority. 
 
@@ -5848,13 +5848,13 @@ Seventy drills follow, organized by the same four domains the rest of this book 
 
 **Drill 8:** 2024 IBC Ch. 5 (General Building Heights and Areas) → mezzanine design review provisions; find via index "mezzanine"; a mezzanine's allowable size and design sit with the height/area chapter, not the administration chapter. 
 
-**Drill 9:** IFSTA *Fire Inspection and Code Enforcement*, 8th ed. — recordkeeping topic area, cross-referenced against the IFC administration chapter's records-retention language; find via table of contents under inspection department recordkeeping. 
+**Drill 9:** IFSTA *Fire Inspection and Code Enforcement*, 9th ed. — recordkeeping topic area, cross-referenced against the IFC administration chapter's records-retention language; find via table of contents under inspection department recordkeeping. 
 
-**Drill 10:** IFSTA *Fire Inspection and Code Enforcement*, 8th ed. — complaint-handling topic area; find via table of contents under public complaints; intake and follow-up procedure is inspector-process guidance rather than a defined code section. 
+**Drill 10:** IFSTA *Fire Inspection and Code Enforcement*, 9th ed. — complaint-handling topic area; find via table of contents under public complaints; intake and follow-up procedure is inspector-process guidance rather than a defined code section. 
 
-**Drill 11:** IFSTA *Fire Inspection and Code Enforcement*, 8th ed. — appeals correspondence topic area, cross-referenced against the IFC administration chapter's board-of-appeals provisions; find via index "appeals" in the IFC first, then the IFSTA narrative chapter for response practice. 
+**Drill 11:** IFSTA *Fire Inspection and Code Enforcement*, 9th ed. — appeals correspondence topic area, cross-referenced against the IFC administration chapter's means-of-appeals provisions at 2024 IFC Section 112 (Section 113 in the 2024 IBC); find via index "appeals" in the IFC first, then the IFSTA narrative chapter for response practice. 
 
-**Drill 12:** IFSTA *Fire Inspection and Code Enforcement*, 8th ed. — legal proceedings / testimony topic area; find via table of contents under legal proceedings; expected conduct and preparation for testimony is professional-practice guidance, not a code citation. 
+**Drill 12:** IFSTA *Fire Inspection and Code Enforcement*, 9th ed. — legal proceedings / testimony topic area; find via table of contents under legal proceedings; expected conduct and preparation for testimony is professional-practice guidance, not a code citation. 
 
 **Drill 13:** 2024 IBC Ch. 10 (Means of Egress) → number-of-exits provisions; find via index "exits, number required"; number of exits is a designed-capacity requirement tied to occupant load, which the IBC's egress chapter governs. 
 
@@ -5870,23 +5870,23 @@ Seventy drills follow, organized by the same four domains the rest of this book 
 
 **Drill 19:** 2024 IBC Ch. 10 (Means of Egress) → mezzanine-specific egress provisions; find via index "mezzanines, means of egress," cross-referenced against the height/area chapter's mezzanine-size provisions from Drill 8. 
 
-**Drill 20:** 2024 IFC Ch. 9 (Fire Protection Systems) → water-based system ITM referenced-standard provisions (expect a cross-reference to NFPA 25); find via index "sprinkler systems, inspection and testing."
+**Drill 20:** 2024 IFC Ch. 9 (Fire Protection and Life Safety Systems) → water-based system ITM referenced-standard provisions (expect a cross-reference to NFPA 25); find via index "sprinkler systems, inspection and testing."
 
-**Drill 21:** 2024 IFC Ch. 9 (Fire Protection Systems) → kitchen suppression system provisions (expect a cross-reference to NFPA 96); find via index "kitchen hoods, suppression systems."
+**Drill 21:** 2024 IFC Ch. 9 (Fire Protection and Life Safety Systems) → kitchen suppression system provisions (expect a cross-reference to NFPA 96); find via index "kitchen hoods, suppression systems."
 
-**Drill 22:** 2024 IFC Ch. 9 (Fire Protection Systems) → fire alarm system provisions (expect a cross-reference to NFPA 72); find via index "fire alarm systems, trouble signals."
+**Drill 22:** 2024 IFC Ch. 9 (Fire Protection and Life Safety Systems) → fire alarm system provisions (expect a cross-reference to NFPA 72); find via index "fire alarm systems, trouble signals."
 
-**Drill 23:** 2024 IFC Ch. 9 (Fire Protection Systems) → portable fire extinguisher provisions (expect a cross-reference to NFPA 10); find via index "fire extinguishers, portable, maintenance."
+**Drill 23:** 2024 IFC Ch. 9 (Fire Protection and Life Safety Systems) → portable fire extinguisher provisions (expect a cross-reference to NFPA 10); find via index "fire extinguishers, portable, maintenance."
 
-**Drill 24:** 2024 IFC Ch. 9 (Fire Protection Systems) → system impairment provisions; find via index "impairment, fire protection systems."
+**Drill 24:** 2024 IFC Ch. 9 (Fire Protection and Life Safety Systems) → system impairment provisions; find via index "impairment, fire protection systems."
 
-**Drill 25:** 2024 IFC Ch. 9 (Fire Protection Systems) → standpipe system provisions; find via index "standpipe systems, components."
+**Drill 25:** 2024 IFC Ch. 9 (Fire Protection and Life Safety Systems) → standpipe system provisions; find via index "standpipe systems, components."
 
-**Drill 26:** 2024 IFC Ch. 9 (Fire Protection Systems) → emergency and standby power provisions (expect a cross-reference to NFPA 110); find via index "emergency power systems, testing."
+**Drill 26:** 2024 IFC Ch. 12 (Energy Systems) → emergency and standby power provisions (expect a cross-reference to NFPA 110); find via index "emergency power systems, testing."
 
-**Drill 27:** 2024 IFC Ch. 9 (Fire Protection Systems) → clean-agent suppression provisions (expect a cross-reference to NFPA 2001); find via index "clean agent fire-extinguishing systems."
+**Drill 27:** 2024 IFC Ch. 9 (Fire Protection and Life Safety Systems) → clean-agent suppression provisions (expect a cross-reference to NFPA 2001); find via index "clean agent fire-extinguishing systems."
 
-**Drill 28:** 2024 IFC Ch. 9 (Fire Protection Systems) → fire department connection provisions, addressed within the same water-based-systems section as Drill 20 rather than a standalone chapter; find via index "fire department connections."
+**Drill 28:** 2024 IFC Ch. 9 (Fire Protection and Life Safety Systems) → fire department connection provisions, addressed within the same water-based-systems section as Drill 20 rather than a standalone chapter; find via index "fire department connections."
 
 **Drill 29:** 2024 IFC Ch. 5 (Fire Service Features) → fire apparatus access provisions; find via index "fire apparatus access roads."
 
@@ -5900,35 +5900,35 @@ Seventy drills follow, organized by the same four domains the rest of this book 
 
 **Drill 34:** 2024 IFC Ch. 4 (Emergency Planning and Preparedness) → fire protection plan applicability by occupancy; find via index "fire protection plan, applicability."
 
-**Drill 35:** IFSTA *Fire Inspection and Code Enforcement*, 8th ed. — fire protection plan / evacuation diagram field-practice topic area, cross-referenced against the IFC's fire protection plan content chapter (Drill 32); find via table of contents under emergency planning documentation. 
+**Drill 35:** IFSTA *Fire Inspection and Code Enforcement*, 9th ed. — fire protection plan / evacuation diagram field-practice topic area, cross-referenced against the IFC's fire protection plan content chapter (Drill 32); find via table of contents under emergency planning documentation. 
 
 **Drill 36:** 2024 IFC Ch. 4 (Emergency Planning and Preparedness) → fire protection plan notification-procedure content, within the same content provisions as Drill 32; find via index "fire protection plan, notification procedures."
 
 **Drill 37:** 2024 IFC Ch. 4 (Emergency Planning and Preparedness) → emergency planning applicability and drill-frequency provisions; find via index "fire drills" or "evacuation drills, frequency."
 
-**Drill 38:** IFSTA *Fire Inspection and Code Enforcement*, 8th ed. — emergency plan evaluation topic area, cross-referenced against the IFC's applicability chapter (Drill 37); find via table of contents under evaluating an emergency plan against current building conditions. 
+**Drill 38:** IFSTA *Fire Inspection and Code Enforcement*, 9th ed. — emergency plan evaluation topic area, cross-referenced against the IFC's applicability chapter (Drill 37); find via table of contents under evaluating an emergency plan against current building conditions. 
 
 **Drill 39:** 2024 IFC Ch. 4 (Emergency Planning and Preparedness) → evacuation drill provisions for assembly occupancies, cross-referenced against Drill 37's general drill-frequency provisions; find via index "assembly occupancies, fire drills."
 
-**Drill 40:** IFSTA *Fire Inspection and Code Enforcement*, 8th ed. — emergency planning by occupancy-type topic area; find via table of contents under occupancy-specific emergency planning; how planning obligations vary by occupancy is explained narratively across occupancy types rather than in one consolidated code table. 
+**Drill 40:** IFSTA *Fire Inspection and Code Enforcement*, 9th ed. — emergency planning by occupancy-type topic area; find via table of contents under occupancy-specific emergency planning; how planning obligations vary by occupancy is explained narratively across occupancy types rather than in one consolidated code table. 
 
 **Drill 41:** 2024 IBC Ch. 6 (Types of Construction) → construction-type classification and protection-level provisions; find via index "construction types, fire-resistance protection."
 
 **Drill 42:** 2024 IBC Ch. 6 (Types of Construction) → re-verification after structural alteration, cross-referenced against the IFC's existing-building chapter for compliance obligations after alteration; find via index "alterations, construction type."
 
-**Drill 43:** IFSTA *Fire Inspection and Code Enforcement*, 8th ed. — construction-type field-verification topic area; find via table of contents under recognizing construction type in the field; field indicators are practice technique, not a code-defined checklist. 
+**Drill 43:** IFSTA *Fire Inspection and Code Enforcement*, 9th ed. — construction-type field-verification topic area; find via table of contents under recognizing construction type in the field; field indicators are practice technique, not a code-defined checklist. 
 
 **Drill 44:** 2024 IFC Ch. 5 (Fire Service Features) → fire-flow testing and water-supply data provisions, in the same chapter as fire apparatus access since both concern site infrastructure serving fire department operations; find via index "fire flow, testing."
 
-**Drill 45:** 2024 IFC Ch. 3 (General Precautions Against Fire) → general hazardous-condition provisions; find via index "combustible material, accumulation."
+**Drill 45:** 2024 IFC Ch. 3 (General Requirements) → general hazardous-condition provisions; find via index "combustible material, accumulation."
 
-**Drill 46:** 2024 IBC Ch. 3 (Use and Occupancy Classification) → start from the table of contents since occupancy classification is already the known topic; find the specific group by scanning the chapter's occupancy-group headers rather than the index. 
+**Drill 46:** 2024 IBC Ch. 3 (Occupancy Classification and Use) → start from the table of contents since occupancy classification is already the known topic; find the specific group by scanning the chapter's occupancy-group headers rather than the index. 
 
-**Drill 47:** 2024 IBC Ch. 3 (Use and Occupancy Classification) → mixed-occupancy provisions, within the same chapter as single-occupancy classification; find via index "mixed occupancy" or "separated occupancies."
+**Drill 47:** 2024 IBC Ch. 3 (Occupancy Classification and Use) → mixed-occupancy provisions, within the same chapter as single-occupancy classification; find via index "mixed occupancy" or "separated occupancies."
 
-**Drill 48:** 2024 IBC Ch. 3 (Use and Occupancy Classification) → classification provisions for occupants with limited self-evacuation capability; find via index "occupants, evacuation capability" or the specific occupancy-group heading covering care and custody. 
+**Drill 48:** 2024 IBC Ch. 3 (Occupancy Classification and Use) → classification provisions for occupants with limited self-evacuation capability; find via index "occupants, evacuation capability" or the specific occupancy-group heading covering care and custody. 
 
-**Drill 49:** 2024 IBC Ch. 3 (Use and Occupancy Classification) → change-of-use reclassification provisions, cross-referenced against the IFC administration chapter for permit triggers on a change of use; find via index "change of occupancy" or "change of use."
+**Drill 49:** 2024 IBC Ch. 3 (Occupancy Classification and Use) → change-of-use reclassification provisions, cross-referenced against the IFC administration chapter for permit triggers on a change of use; find via index "change of occupancy" or "change of use."
 
 **Drill 50:** 2024 IBC Ch. 10 (Means of Egress) → occupant-load calculation method; find via index "occupant load, determination"; occupant load is calculated within the egress chapter because it's the number egress capacity is sized against. 
 
@@ -5938,19 +5938,19 @@ Seventy drills follow, organized by the same four domains the rest of this book 
 
 **Drill 53:** 2024 IBC Ch. 10 (Means of Egress) → residential occupant-load method provisions, within the same occupant-load material as Drills 50-52; find via index "occupant load, residential."
 
-**Drill 54:** 2024 IFC Ch. 3 (General Precautions Against Fire) → temporary and outdoor assembly-event provisions, cross-referenced against the IBC's occupant-load method for the underlying calculation; find via index "assembly events, outdoor" or "temporary structures, occupant load."
+**Drill 54:** 2024 IFC Ch. 3 (General Requirements) → temporary and outdoor assembly-event provisions, cross-referenced against the IBC's occupant-load method for the underlying calculation; find via index "assembly events, outdoor" or "temporary structures, occupant load."
 
-**Drill 55:** IFSTA *Fire Inspection and Code Enforcement*, 8th ed. — occupancy field-verification topic area; find via table of contents under confirming occupancy classification against actual use. 
+**Drill 55:** IFSTA *Fire Inspection and Code Enforcement*, 9th ed. — occupancy field-verification topic area; find via table of contents under confirming occupancy classification against actual use. 
 
-**Drill 56:** IFSTA *Fire Inspection and Code Enforcement*, 8th ed. — occupancy-classification fit-for-actual-conditions topic area, cross-referenced against the IBC's care-and-custody classification material from Drill 48; find via table of contents under evaluating classification against a population's actual characteristics. 
+**Drill 56:** IFSTA *Fire Inspection and Code Enforcement*, 9th ed. — occupancy-classification fit-for-actual-conditions topic area, cross-referenced against the IBC's care-and-custody classification material from Drill 48; find via table of contents under evaluating classification against a population's actual characteristics. 
 
-**Drill 57:** IFSTA *Fire Inspection and Code Enforcement*, 8th ed. — best suited overall, since a field-practice checklist by occupancy group is exactly the narrative, practice-oriented material IFSTA is organized to provide, unlike either code's definitional chapter. 
+**Drill 57:** IFSTA *Fire Inspection and Code Enforcement*, 9th ed. — best suited overall, since a field-practice checklist by occupancy group is exactly the narrative, practice-oriented material IFSTA is organized to provide, unlike either code's definitional chapter. 
 
-**Drill 58:** 2024 IBC Ch. 3 (Use and Occupancy Classification) → accessory and incidental use provisions, within the same classification chapter as Drills 46-49; find via index "accessory occupancy" or "incidental uses."
+**Drill 58:** 2024 IBC Ch. 3 (Occupancy Classification and Use) → accessory and incidental use provisions, within the same classification chapter as Drills 46-49; find via index "accessory occupancy" or "incidental uses."
 
 **Drill 59:** 2024 IFC Ch. 50 (Hazardous Materials — General Provisions) → general industrial/commercial hazardous-material use provisions; find via index "hazardous materials, general requirements."
 
-**Drill 60:** 2024 IFC Ch. 3 (General Precautions Against Fire) → combustible-dust provisions from an industrial process, addressed as a general fire-precaution topic rather than under the material-specific hazmat chapters; find via index "combustible dust."
+**Drill 60:** 2024 IFC Ch. 3 (General Requirements) → combustible-dust provisions from an industrial process, addressed as a general fire-precaution topic rather than under the material-specific hazmat chapters; find via index "combustible dust."
 
 **Drill 61:** 2024 IFC hazardous-materials chapters (material-specific chapters following Ch. 50's general provisions) → use the index first, searching the specific chemical or hazard class by everyday name, since the material-specific chapters are organized by hazard classification rather than by industry or process. 
 
@@ -5964,13 +5964,13 @@ Seventy drills follow, organized by the same four domains the rest of this book 
 
 **Drill 66:** 2024 IFC Ch. 60 (Highly Toxic and Toxic Materials) → storage and handling provisions; find via index "highly toxic materials, storage."
 
-**Drill 67:** IFSTA *Fire Inspection and Code Enforcement*, 8th ed. — hazmat storage field-verification topic area; find via table of contents under verifying hazardous-material storage and labeling in the field. 
+**Drill 67:** IFSTA *Fire Inspection and Code Enforcement*, 9th ed. — hazmat storage field-verification topic area; find via table of contents under verifying hazardous-material storage and labeling in the field. 
 
 **Drill 68:** 2024 IBC Ch. 8 (Interior Finishes) → wall and ceiling finish flame-spread provisions; find via index "interior finish, flame spread."
 
 **Drill 69:** 2024 IBC Ch. 8 (Interior Finishes) → floor finish provisions, within the same interior-finish chapter as wall and ceiling finish; find via index "floor finish" or "interior floor covering."
 
-**Drill 70:** IFSTA *Fire Inspection and Code Enforcement*, 8th ed. — best suited overall, since fire growth and spread behavior explained in plain field-applicable terms is narrative fire-science material rather than a numbered code requirement in either the IFC or IBC. 
+**Drill 70:** IFSTA *Fire Inspection and Code Enforcement*, 9th ed. — best suited overall, since fire growth and spread behavior explained in plain field-applicable terms is narrative fire-science material rather than a numbered code requirement in either the IFC or IBC. 
 
 
 
@@ -6649,13 +6649,13 @@ D. A plan deficiency limited to formatting rather than content.
 **Q6: A** A tag date well past the applicable periodic-inspection interval, with no newer tag or service record anywhere on site, is direct evidence the extinguishers haven't received their required periodic inspection — the tag is the field record an inspector checks to confirm readiness rather than just presence (2024 IFC Ch. 9 — fire protection systems, inspection/testing/maintenance; IFSTA — field-verification practice).  
 **Q7: C** A single access lane that dead-ends without any provision for apparatus to turn around is a dead-end access route deficiency, distinct from a width, obstruction, or locked-gate issue — the turnaround provision is what's missing here (2024 IFC Ch. 5 — fire apparatus access; IFSTA — field recognition of access deficiencies).  
 **Q8: A** Reading a building's actual, current activity rather than assuming an earlier classification or posted figure remains accurate is the core field-verification skill for this sub-topic — a grown, unfiled population change is exactly the gap the inspector checks against the record (2024 IBC Ch. 3 — occupancy classification; IFSTA — field-verification mindset).  
-**Q9: A** Blocking a fire department connection with stored material is a hazardous-condition finding — obstruction of a component fire-fighting operations depend on — abated the same way as any other hazard subject to the general hazardous-conditions provisions (2024 IFC Ch. 3 — general precautions against fire/hazardous conditions; IFSTA — hazard-recognition guidance).  
+**Q9: A** Blocking a fire department connection with stored material is a hazardous-condition finding — obstruction of a component fire-fighting operations depend on — abated the same way as any other hazard subject to the general hazardous-conditions provisions (2024 IFC Ch. 3 — general requirements, hazardous-conditions provisions; IFSTA — hazard-recognition guidance).  
 **Q10: D** A general phone inquiry gets general guidance and a clear next step — pointing the caller toward the formal plan-review submission that a specific proposed change actually requires — rather than either a refusal to engage or a binding answer given without reviewing real documents (IFSTA — public-inquiry response practice; 2024 IFC/IBC Ch. 1 — general-authority provisions).  
 **Q11: A** A fire protection plan needs a site-plan component covering access routes and water-supply locations in addition to its hazard-specific content — a plan that's thorough on the refrigerant system but silent on site access is missing that separate required piece (2024 IFC Ch. 4 — fire protection plan requirement; IFSTA — what separates a genuinely useful plan from an incomplete one).  
 **Q12: D** A building combining a factory/industrial-type printing and bindery operation with a separate business office is a mixed-occupancy evaluation — each distinct use is checked against the classification framework rather than the whole building being forced into a single group based on one part of it (2024 IBC Ch. 3 — occupancy classification, mixed-occupancy evaluation).  
 **Q13: C** Spotting a threshold that appears exceeded, with open storage instead of an approved cabinet, is exactly the field-verification check this sub-topic covers — confirm the actual quantity against the control-area threshold and whether segregation/storage requirements are being met before deciding on the finding (2024 IFC — hazardous-materials storage chapter, control-area/quantity-threshold framework; IFSTA — field-verification mindset).  
 **Q14: C** A generic template with the facility's name inserted but none of its actual hazard, layout, or process detail is a checkbox document, not a plan someone could actually use during an event — the distinction between the two is central to evaluating plan quality (2024 IFC Ch. 4 — fire protection plan requirement; IFSTA — what separates a genuinely useful plan from a checkbox document).  
-**Q15: B** The board-of-appeals provisions establish the timeline and procedure that govern how an appeal — including a late-filed one — is handled; that established process, not an individual's discretion, decides the outcome (2024 IFC/IBC Ch. 1, Section 113 — board of appeals provisions).  
+**Q15: B** The board-of-appeals provisions establish the timeline and procedure that govern how an appeal — including a late-filed one — is handled; that established process, not an individual's discretion, decides the outcome (2024 IFC/IBC Ch. 1, IFC Section 112 / IBC Section 113 — means of appeals provisions).  
 **Q16: D** Recognizing which categories of work and operations require a permit — before construction begins — is the first step; an above-ground fuel-dispensing installation is the kind of hazardous operation several technical chapters separately call out as its own permit-required activity (2024 IFC/IBC Ch. 1, Section 105 — permits provisions).  
 **Q17: A** 3,060 sq ft ÷ 25 sq ft/person = 122.4 → round up to 123 occupants (Practice Building File, Corporate Training Center Classroom Wing; Option B fails to round the raw quotient up; Option C applies a 20 sq ft/person factor from a different Level 3 space in error; Option D applies a 50 sq ft/person factor from neither space).  
 **Q18: B** Ventilation-limited growth versus a well-ventilated compartment is core fire-behavior content — a confined space can starve a fire of oxygen and slow or stall its development in a way an open bay with abundant air supply won't (IFSTA — fire behavior and fire growth chapter).  
@@ -6671,10 +6671,10 @@ D. A plan deficiency limited to formatting rather than content.
 **Q28: B** 340 occupants × 0.40 in/occupant = 136.0 in required; provided 152 in (2 stairs × 76 in) → adequate, +16.0 in margin (Option C reaches the same required width but reverses the adequate/not-adequate conclusion; Option D applies a 0.25 in/occupant door/corridor factor to a stairway in error).  
 **Q29: C** A posted occupant-load figure reflects the layout and use in place when it was calculated — confirming the current layout still matches what the posted figure assumes is part of verifying that the number is still accurate before relying on it (2024 IBC Ch. 10 — occupant-load provisions).  
 **Q30: D** A plan can name the right people for the right duties on paper and still fail in practice if those staff were never actually trained on what the duty requires — that gap is a training deficiency distinct from a roster, route, or assembly-point problem (IFSTA — drill and evacuation-plan evaluation practice; 2024 IFC Ch. 4 — emergency planning).  
-**Q31: C** An unfamiliar referenced standard calls for research or escalation before a determination is made — a reviewer confirms the detail rather than guessing at approval or defaulting to rejection (2024 IFC/IBC Ch. 1, Section 107 — submittal-documents/plan-review provisions; IFSTA — what a reviewer checks and how to handle an unclear detail).  
+**Q31: C** An unfamiliar referenced standard calls for research or escalation before a determination is made — a reviewer confirms the detail rather than guessing at approval or defaulting to rejection (2024 IFC/IBC Ch. 1, IFC Section 106 / IBC Section 107 — construction-documents/plan-review provisions; IFSTA — what a reviewer checks and how to handle an unclear detail).  
 **Q32: B** A substantial change in actual use and layout — from lecture hall to full performance venue — calls for reassessing the space against the classification framework, not just noting a seating-count change or assuming the original record still fits (2024 IBC Ch. 3 — occupancy classification; IFSTA — verifying current activity against the record).  
 **Q33: C** Emergency-plan applicability ties to the specific occupancy group and hazard conditions actually present — height thresholds, certain assembly/educational/institutional uses, high-hazard operations — rather than a blanket rule for every medical-use building or a blanket exemption for every outpatient one; the clinic's actual classification and conditions decide it (2024 IFC Ch. 4 — emergency-plan applicability provisions).  
-**Q34: A** Evidence handling and documentation standards matter most well before a proceeding ever happens — thorough, dated, detailed records made at the time of inspection are what hold up under later testimony, and a thin handwritten note without specifics falls short of that (2024 IFC/IBC Ch. 1, Section 114 — violations provisions; IFSTA — evidence handling and documentation standards).  
+**Q34: A** Evidence handling and documentation standards matter most well before a proceeding ever happens — thorough, dated, detailed records made at the time of inspection are what hold up under later testimony, and a thin handwritten note without specifics falls short of that (2024 IFC/IBC Ch. 1, IFC Section 113 / IBC Section 114 — violations provisions; IFSTA — evidence handling and documentation standards).  
 **Q35: C** A site change that blocks the only path to a plan's designated assembly point — without the plan being updated to address it — is an obstructed-assembly-point finding, distinct from a wording, drill-frequency, or training issue (IFSTA — drill and evacuation-plan evaluation practice).  
 **Q36: C** Electroplating is a distinct process category from metal machining, with its own expected safeguards — a shop running it without the permit reflecting that addition has changed its operation beyond what's currently on file (2024 IFC — process-specific chapters; IFSTA — recognizing an added or changed process).  
 **Q37: A** A standing, unaddressed trouble condition on the fire alarm panel is a readiness finding on its own — the system's actual operating status, evidenced by the unresolved trouble light and the log's silence on it, is what the inspector checks, not just whether the alarm can still sound in a test (2024 IFC Ch. 9 — fire protection systems, inspection/testing/maintenance; IFSTA — field-verification of system readiness).  
@@ -6691,7 +6691,7 @@ D. A plan deficiency limited to formatting rather than content.
 **Q48: D** A single route serving an area with no alternate path back out, extending well beyond what's allowed before a second path becomes available, is a dead-end condition — distinct from a travel-distance, discharge, or door-hardware finding (2024 IBC Ch. 10 — means of egress; 2024 IFC Ch. 10 — egress maintenance provisions).  
 **Q49: C** A hazard level distinct from the retail portion — open solvent use in a finishing operation — is exactly what the mixed-occupancy framework exists to address, evaluating each part's own classification rather than forcing the whole building into one group based on either half alone (2024 IBC Ch. 3 — occupancy classification, mixed-occupancy evaluation).  
 **Q50: D** 3 hours × 60 min/hour = 180 min; 2,750 gpm × 180 min = 495,000 gal (Option A skips the hours-to-minutes conversion entirely, multiplying gpm by 3 instead of 180; Option B converts only one of the three hours; Option C reflects a mid-calculation arithmetic slip).  
-**Q51: D** A standby power system's required periodic load test is how its readiness is actually confirmed — a six-month gap in performing that test, with no documented reason, is a readiness finding on the testing schedule itself, not something that only matters if the system is later called on and fails (2024 IFC Ch. 9 — fire protection systems, emergency/standby power inspection/testing/maintenance; IFSTA — field-verification of testing records).  
+**Q51: D** A standby power system's required periodic load test is how its readiness is actually confirmed — a six-month gap in performing that test, with no documented reason, is a readiness finding on the testing schedule itself, not something that only matters if the system is later called on and fails (2024 IFC Ch. 12 — energy systems, emergency/standby power inspection/testing/maintenance; IFSTA — field-verification of testing records).  
 **Q52: B** Permit issuance decisions are based on whether the application and proposed operation meet the established conditions, application requirements, and any applicable limitations — not on a reviewer's personal concern about an unrelated property that isn't itself part of the application's own record (2024 IFC/IBC Ch. 1, Section 105 — permits provisions, application requirements/conditions).  
 **Q53: A** Pressure-reducing valves on a standpipe system have their own required periodic test, and a maintenance log with no record of that test ever being scheduled is direct evidence it hasn't been performed within the applicable interval — the same readiness-verification pattern applied to a different system component (2024 IFC Ch. 9 — fire protection systems, standpipe inspection/testing/maintenance; IFSTA — field-verification of test records).  
 **Q54: B** 3,400 gpm available − 3,000 gpm required = 400 gpm; adequate, surplus of 400 gpm (Option A reaches the correct magnitude but reverses adequate/deficient; Option C reports the full available figure as if it were the surplus amount).  
@@ -7149,7 +7149,7 @@ D. A plan that doesn't need containment detail since quantities are listed.
 **Q14: B** Unprotected structural steel — no spray-applied fireproofing or other covering — is a field clue pointing toward a construction type that doesn't require rated protection on that steel, rather than the most protected fire-resistive category or a heavy-timber label that applies to wood members, not steel (2024 IBC Ch. 6 — construction-type classification; IFSTA — field-verification clues for construction type).  
 **Q15: C** Effective communication with an occupant who doesn't share the inspector's technical vocabulary means translating a finding into plain language the person can actually use, not repeating the same technical framing louder or slower, or ending the exchange without confirming the message landed (IFSTA — communication practice for code-enforcement staff).  
 **Q16: D** A battery backup that can't sustain an illuminated exit sign for its required test duration is a readiness finding on its own — the actual performance under test is what confirms whether the backup will function during a real power loss, not just whether the sign lights up under normal power (2024 IFC Ch. 9 — fire protection systems, inspection/testing/maintenance; IFSTA — field-verification of emergency lighting readiness).  
-**Q17: A** Blocking a required exit door with stored material is a hazardous-condition finding — obstruction of a component occupants depend on to get out — abated the same way as any other hazard covered by the general hazardous-conditions provisions, distinct from a classification, finish, or plan issue (2024 IFC Ch. 3 — general precautions against fire/hazardous conditions; IFSTA — hazard-recognition guidance).  
+**Q17: A** Blocking a required exit door with stored material is a hazardous-condition finding — obstruction of a component occupants depend on to get out — abated the same way as any other hazard covered by the general hazardous-conditions provisions, distinct from a classification, finish, or plan issue (2024 IFC Ch. 3 — general requirements, hazardous-conditions provisions; IFSTA — hazard-recognition guidance).  
 **Q18: C** 6,850 sq ft ÷ 20 sq ft/person = 342.5 → round up to 343 occupants (Option A truncates instead of rounding up; Option B is an arithmetic slip past the correct rounded value; Option D applies a 50 sq ft/person factor from a different space in error).  
 **Q19: A** A coolant-recycling system is its own distinct process with its own expected safeguards, and finding one operating in an area the permit describes only as storage is the same added-process gap this sub-topic tests, regardless of how routine the activity might be for the industry (2024 IFC — process-specific chapters; IFSTA — field recognition of an added process).  
 **Q20: B** A permit renewal where nothing about the stored materials, quantities, or layout has changed is processed as a straightforward renewal against the same conditions already on file — a full new plan-review submission is what a substantially modified project calls for, not an unchanged one (2024 IFC/IBC Ch. 1, Section 105 — permits provisions).  
@@ -7162,17 +7162,17 @@ D. A plan that doesn't need containment detail since quantities are listed.
 **Q27: D** Not every space is counted the same way — an open plaza with no fixed seating may call for a standing-density method rather than the seating-count or area÷factor approach used elsewhere, so confirming which method actually applies to the space's layout comes before doing the arithmetic (2024 IBC Ch. 10 — occupant-load provisions).  
 **Q28: B** An emergency plan needs to reflect the building as it currently exists — a plan written before a new wing was added, and never revised to include its population and routes, has fallen out of date with a physical change to the property, distinct from a training or drill-frequency gap (IFSTA — drill and evacuation-plan evaluation practice; 2024 IFC Ch. 4 — emergency planning).  
 **Q29: C** A service tag well past the applicable inspection interval, with no newer tag anywhere on site, is direct evidence the kitchen hood suppression system hasn't received its required semi-annual inspection — the tag date is the field record that confirms readiness, not grease accumulation or an unrelated fan noise (2024 IFC Ch. 9 — fire protection systems, inspection/testing/maintenance; IFSTA — field-verification practice).  
-**Q30: B** Unsealed penetrations through a fire-resistance-rated wall are exactly the kind of field detail that can compromise the rating that wall is supposed to maintain — confirming whether the rating is actually intact, not relabeling the tenant spaces or waiting for visible smoke passage, is the finding here (2024 IBC Ch. 6 — construction-type classification/fire-resistance-rated construction; IFSTA — recognizing compromised rated assemblies).  
+**Q30: B** Unsealed penetrations through a fire-resistance-rated wall are exactly the kind of field detail that can compromise the rating that wall is supposed to maintain — confirming whether the rating is actually intact, not relabeling the tenant spaces or waiting for visible smoke passage, is the finding here (2024 IBC Ch. 7 — fire and smoke protection features, penetrations of fire-resistance-rated assemblies; IFSTA — recognizing compromised rated assemblies).  
 **Q31: A** A department's retained records are governed by a records retention schedule that sets how long different report types need to be kept — discarding older reports without checking that schedule risks destroying records the department is still required to retain (2024 IFC/IBC Ch. 1, Section 104 — general-authority-and-duties provisions, records obligations).  
 **Q32: A** A complaint gets investigated based on the condition it reports, not the number of callers, their relationship to each other, or how much detail any one of them provided — three independent complaints about the same address are each verified in the field the same way a single complaint would be (2024 IFC/IBC Ch. 1 — general-authority-and-duties provisions; IFSTA — complaint intake and investigation practice).  
-**Q33: C** An appeal that's timely but incomplete gets the missing documentation identified and requested before the process moves forward — the established appeal procedure decides how an incomplete filing is handled, rather than skipping the step, rejecting the filing outright, or assuming the gap doesn't matter (2024 IFC/IBC Ch. 1, Section 113 — board of appeals provisions).  
+**Q33: C** An appeal that's timely but incomplete gets the missing documentation identified and requested before the process moves forward — the established appeal procedure decides how an incomplete filing is handled, rather than skipping the step, rejecting the filing outright, or assuming the gap doesn't matter (2024 IFC/IBC Ch. 1, IFC Section 112 / IBC Section 113 — means of appeals provisions).  
 **Q34: A** Emergency-plan applicability ties to the specific occupancy classification and any size or hazard-condition trigger that classification carries — a storage facility's actual classification and conditions decide the answer, not a blanket exemption for self-storage, a blanket size rule, or the tenant count alone (2024 IFC Ch. 4 — emergency-plan applicability provisions).  
 **Q35: C** Fuel package composition is a core fire-growth variable — synthetic foam-cushioned furniture typically releases heat faster and burns more intensely than comparable traditional wood and natural-fiber furnishings, a difference room dimensions alone don't explain (IFSTA — fire behavior and fire growth chapter).  
 **Q36: D** Recognizing which categories of activity require a permit — before the event happens — is the first step; a temporary tent used for public assembly with seating and food service is the kind of activity several technical provisions separately identify as its own permit-required use (2024 IFC/IBC Ch. 1, Section 105 — permits provisions).  
 **Q37: B** Inspecting for occupancy group means checking whether an added use — here, a full-service commercial kitchen replacing a small warming counter — still fits within what the space's current occupancy record accounts for, not just noting how old the record is or details unrelated to the use itself (2024 IBC Ch. 3 — occupancy classification; IFSTA — verifying current activity against the record).  
 **Q38: B** A fire door depends on its self-closing device to actually close when needed — disconnecting that device and wedging the door open defeats its automatic closing function entirely, a readiness finding regardless of the time of day or whether smoke has passed through yet (2024 IFC Ch. 9 — fire protection systems, inspection/testing/maintenance; IFSTA — field-verification of fire door readiness).  
 **Q39: D** Storing an oxidizer directly next to an active ignition source without physical separation is a segregation-type finding specific to incompatible materials near ignition risk — distinct from a quantity-threshold, plan, or pile-height issue (2024 IFC — hazardous-materials storage chapter, segregation requirements; IFSTA — field-verification of segregation gaps).  
-**Q40: B** Records requested for legal proceedings go through the department's own established certification process — the process that establishes a record's authenticity for court use — rather than an informal photocopy, an outright refusal, or an inspector certifying documents personally outside that process (2024 IFC/IBC Ch. 1, Section 114 — violations provisions; IFSTA — evidence handling and documentation standards).  
+**Q40: B** Records requested for legal proceedings go through the department's own established certification process — the process that establishes a record's authenticity for court use — rather than an informal photocopy, an outright refusal, or an inspector certifying documents personally outside that process (2024 IFC/IBC Ch. 1, IFC Section 113 / IBC Section 114 — violations provisions; IFSTA — evidence handling and documentation standards).  
 **Q41: D** A building combining a technical-equipment use like server hosting with a separate customer-facing office is a mixed-occupancy evaluation — each distinct use is checked against the classification framework rather than forcing the whole building into a single group based on one part of it (2024 IBC Ch. 3 — occupancy classification, mixed-occupancy evaluation).  
 **Q42: A** Aerosol products are classified by level based on quantity, and a display that appears to exceed the facility's established level for that classification calls for the same verification step used for any quantity-threshold finding — confirming the actual amount and whether the protection measures that level requires are in place (2024 IFC — hazardous-materials storage chapter, aerosol classification/quantity provisions; IFSTA — field-verification mindset).  
 **Q43: A** Inspecting for occupancy group means checking whether an added use — a study lounge now furnished and used for sleeping — is actually reflected in the building's occupancy record, since sleeping space carries different requirements than a common area (2024 IBC Ch. 3 — occupancy classification, institutional/residential-use provisions; IFSTA — verifying current activity against the record).  
@@ -7183,7 +7183,7 @@ D. A plan that doesn't need containment detail since quantities are listed.
 **Q48: B** 415 occupants × 0.40 in/occupant = 166.0 in required; provided 180 in (2 stairs × 90 in) → adequate, +14.0 in margin (Option A reaches the correct required width but reverses the adequate/not-adequate conclusion; Option C applies the 0.25 in/occupant door/corridor factor to a stairway in error; Option D applies a 0.60 in/occupant factor from neither component).  
 **Q49: A** Smoke detectors have their own required periodic sensitivity test, and a maintenance file with no records of that test being performed within the applicable interval is direct evidence it hasn't happened — the same readiness-verification pattern applied to a different system component, not something a visible power light alone confirms (2024 IFC Ch. 9 — fire protection systems, inspection/testing/maintenance; IFSTA — field-verification of testing records).  
 **Q50: D** An undocumented decorative material installed in an exit stairway — a location where finish classification carries particular weight — isn't assumed acceptable based on its material type or mounting height; the inspector confirms the flame-spread class through labeling or test documentation, and its absence here means the classification can't be confirmed (2024 IBC Ch. 8 — interior finish; IFSTA — field-verification of finish labeling/documentation).  
-**Q51: A** An incomplete submittal gets the missing required element identified and requested before the review can be completed — that's how a reviewer moves an incomplete package forward, rather than approving around the gap, rejecting without explanation, or treating a required calculation as optional (2024 IFC/IBC Ch. 1, Section 107 — submittal-documents/plan-review provisions; IFSTA — what a reviewer checks).  
+**Q51: A** An incomplete submittal gets the missing required element identified and requested before the review can be completed — that's how a reviewer moves an incomplete package forward, rather than approving around the gap, rejecting without explanation, or treating a required calculation as optional (2024 IFC/IBC Ch. 1, IFC Section 106 / IBC Section 107 — construction-documents/plan-review provisions; IFSTA — what a reviewer checks).  
 **Q52: B** 174 occupants (Room 1) + 96 occupants (Room 2) = 270 occupants (each space's occupant load is calculated separately, then summed for the shared egress component; Option D reflects a mid-calculation arithmetic slip).  
 **Q53: C** A fire protection plan needs to address how an incident actually gets reported and to whom, including outside normal business hours, not just describe the equipment and materials involved — a plan silent on notification is missing that separate operational component (2024 IFC Ch. 4 — fire protection plan requirement).  
 **Q54: C** Containers with no hazard labeling at all are a labeling-specific finding — the labeling is what lets responders and inspectors identify contents without opening a container, and its complete absence is distinct from a quantity-threshold, pile-height, or plan issue (2024 IFC — hazardous-materials storage chapter, labeling provisions; IFSTA — field-verification of container labeling).  
@@ -7204,7 +7204,7 @@ D. A plan that doesn't need containment detail since quantities are listed.
 Sixty cards, no options to weigh — just a location question and the answer, back to back, the way you actually need the fact to surface when the exam clock is running. These cards drill the single skill Exam 66 rewards most: knowing *where* a topic lives across your three references before you ever have to think about what the text there says. Every fact below was already taught in Part 2 and drilled in Chapter 8's navigation maps — this is a recall check, not a new lesson. Read straight down the list once. Any card that makes you pause before the location comes to mind is exactly the one worth one more slow pass through its home chapter before exam day.
 
 **1. Where do you look for guidance on explaining an inspection finding to someone unfamiliar with code language?**  
-IFSTA *Fire Inspection and Code Enforcement*, 8th ed. — its inspector-communication coverage; the 2024 IFC/IBC's Ch. 1 (Scope and Administration) only touches communication indirectly, through the duty-to-notify language in the general-authority provisions.
+IFSTA *Fire Inspection and Code Enforcement*, 9th ed. — its inspector-communication coverage; the 2024 IFC/IBC's Ch. 1 (Scope and Administration) only touches communication indirectly, through the duty-to-notify language in the general-authority provisions.
 
 **2. Where do you look for guidance on handling a time-pressured public inquiry?**  
 IFSTA's public-interaction and customer-service coverage is the primary source; the 2024 IFC/IBC Ch. 1 general-authority provisions establish the department's duty to respond and tie that response back to its records.
@@ -7221,20 +7221,20 @@ IFSTA's code-research-method coverage; the 2024 IFC/IBC Ch. 1 interpretation-aut
 **6. Where do application requirements, permit conditions, time limits, and revocation authority live?**  
 2024 IFC/IBC Ch. 1, Section 105.
 
-**7. Where do submittal-document and plan-review requirements live?**  
-2024 IFC/IBC Ch. 1, Section 107, plus specific technical chapters (fire protection systems among them) that separately require construction documents for the systems they cover.
+**7. Where do construction-document and plan-review requirements live?**  
+2024 IFC Ch. 1, Section 106 — the same material sits at Section 107 in the 2024 IBC — plus specific technical chapters (fire protection systems among them) that separately require construction documents for the systems they cover.
 
 **8. Where does the department's records-retention duty live?**  
 2024 IFC/IBC Ch. 1, Section 104 general-authority-and-duties provisions.
 
 **9. Where does a complaint-driven inspection get its authority, given there's no dedicated "complaints" section?**  
-The same 2024 IFC/IBC Ch. 1, Section 104 general-authority provisions that support any inspection; a confirmed violation then follows the Section 114 violations process.
+The same 2024 IFC/IBC Ch. 1, Section 104 general-authority provisions that support any inspection; a confirmed violation then follows the violations process at 2024 IFC Section 113 (Section 114 in the 2024 IBC).
 
-**10. Where does the board-of-appeals process live?**  
-2024 IFC/IBC Ch. 1, Section 113.
+**10. Where does the appeals process live?**  
+2024 IFC Ch. 1, Section 112 (Means of Appeals) — the same material sits at Section 113 in the 2024 IBC, so check which code you have open before you turn to it.
 
 **11. Where does violations and prosecution authority live?**  
-2024 IFC/IBC Ch. 1, Section 114.
+2024 IFC Ch. 1, Section 113 — Section 114 in the 2024 IBC.
 
 **12. Where do number-of-exits provisions live?**  
 2024 IBC Ch. 10 (Means of Egress).
@@ -7252,7 +7252,7 @@ The same 2024 IFC/IBC Ch. 1, Section 104 general-authority provisions that suppo
 2024 IBC Ch. 6, cross-referenced against the 2024 IFC's existing-building chapter for the compliance obligations an alteration triggers.
 
 **17. Where do water-based fire-protection-system inspection, testing, and maintenance requirements live?**  
-2024 IFC Ch. 9 (Fire Protection Systems).
+2024 IFC Ch. 9 (Fire Protection and Life Safety Systems).
 
 **18. Where do fire alarm system inspection, testing, and maintenance requirements live?**  
 2024 IFC Ch. 9.
@@ -7315,13 +7315,13 @@ IFSTA.
 IFSTA.
 
 **38. Where do general combustible-accumulation and equipment-obstruction hazard provisions live?**  
-2024 IFC Ch. 3 (General Precautions Against Fire).
+2024 IFC Ch. 3 (General Requirements).
 
 **39. Where does broad, practical hazard-recognition guidance spanning everyday field conditions live?**  
 IFSTA.
 
 **40. Where does the occupancy-group-letter classification framework live?**  
-2024 IBC Ch. 3 (Use and Occupancy Classification).
+2024 IBC Ch. 3 (Occupancy Classification and Use).
 
 **41. Where do mixed-occupancy evaluation provisions live?**  
 2024 IBC Ch. 3, the same chapter as single-occupancy classification.
@@ -7409,7 +7409,7 @@ A compact index of which reference document, and roughly where, the topics this 
 | Topic | Primary reference & location |
 |---|---|
 | Permits, plan review, records, complaints, appeals, violations | 2024 IFC/IBC Ch. 1 (Scope and Administration) |
-| Inspector communication, report writing, research method, testimony practice | IFSTA *Fire Inspection and Code Enforcement*, 8th ed. |
+| Inspector communication, report writing, research method, testimony practice | IFSTA *Fire Inspection and Code Enforcement*, 9th ed. |
 | Means of egress — design (exits, width, travel distance, signage) | 2024 IBC Ch. 10 |
 | Means of egress — existing-building maintenance | 2024 IFC Ch. 10 |
 | Occupant-load calculation and posting | 2024 IBC Ch. 10 |
@@ -7427,13 +7427,13 @@ A compact index of which reference document, and roughly where, the topics this 
 | Highly toxic and toxic materials | 2024 IFC Ch. 60 |
 | Liquefied petroleum gases | 2024 IFC Ch. 61 |
 | Oxidizers | 2024 IFC Ch. 63 |
-| Field-verification technique for any topic above | IFSTA *Fire Inspection and Code Enforcement*, 8th ed. |
+| Field-verification technique for any topic above | IFSTA *Fire Inspection and Code Enforcement*, 9th ed. |
 
 
 
 # Glossary
 
-Plain-English definitions of the terms this book uses most, in this book's own original words — always defer to the current 2024 IFC, the current 2024 IBC, and IFSTA's *Fire Inspection and Code Enforcement*, 8th edition, for exact, current, governing definitions.
+Plain-English definitions of the terms this book uses most, in this book's own original words — always defer to the current 2024 IFC, the current 2024 IBC, and IFSTA's *Fire Inspection and Code Enforcement*, 9th edition, for exact, current, governing definitions.
 
 **Accessory occupancy** — a secondary use inside a building that supports the primary occupancy and stays small enough that it doesn't need its own separate classification.
 
@@ -7532,9 +7532,9 @@ Plain-English definitions of the terms this book uses most, in this book's own o
 ## Before you leave the house
 
 - **Registration and eligibility confirmed.** Exam 66 has a minimum age of 18 and no work-experience requirement, and your exam access runs for a set window from the date of purchase — confirm your own window is still active.
-- **Current edition confirmed.** Confirm your exam configuration is still the 2024 edition — the 2024 IFC + 2024 IBC + IFSTA *Fire Inspection and Code Enforcement*, 8th ed. reference set this book teaches — and not the older 2021-edition configuration, which uses only the 2021 IFC and IBC and does not include IFSTA at all.
+- **Current edition confirmed.** Confirm your exam configuration is still the 2024 edition — the 2024 IFC + 2024 IBC + IFSTA *Fire Inspection and Code Enforcement*, 9th ed. reference set this book teaches — and not the older 2021-edition configuration, which pairs that same IFSTA manual with the 2021 IFC and IBC.
 - **Scheduling method confirmed.** Exam 66 is on-demand and year-round, available either through PRONTO remote proctoring or by appointment at a Pearson VUE test center — confirm which method you booked and what it requires of you on the day.
-- **All three references in hand, tabbed and indexed.** Bring your current 2024 IFC, 2024 IBC, and IFSTA 8th ed. — physical or digital, whichever your scheduling method allows — with the tabbing and indexing system from Chapter 1 already applied. This is an open-book exam; a reference you can't navigate quickly is nearly as costly as one you left at home.
+- **All three references in hand, tabbed and indexed.** Bring your current 2024 IFC, 2024 IBC, and IFSTA 9th ed. — physical or digital, whichever your scheduling method allows — with the tabbing and indexing system from Chapter 1 already applied. This is an open-book exam; a reference you can't navigate quickly is nearly as costly as one you left at home.
 - **Passing score confirmed at the source.** This book intentionally never states a passing score, because ICC does not publish one in a form safe to repeat as fact — confirm the current passing score directly at iccsafe.org before exam day.
 - **ID and logistics confirmed.** Confirm the identification and any other requirements your scheduling confirmation specifies, along with your reporting time and location, directly through your scheduling method.
 
@@ -7558,7 +7558,7 @@ You've now worked through every domain this exam scores, drilled the navigation 
 
 This guide is an independent study aid. It is **not affiliated with, endorsed by, or sponsored by** the International Code Council (ICC), the International Fire Service Training Association (IFSTA), or any of their affiliated organizations or committees. "ICC," "International Fire Code," "IFC," "International Building Code," "IBC," "IFSTA," and "Fire Inspection and Code Enforcement" are trademarks or registered trademarks of their respective owners, used in this book solely to identify the certification exam and the reference publications this guide teaches candidates to navigate, under nominative fair use.
 
-This book reproduces **no text, table, or figure** from the 2024 International Fire Code, the 2024 International Building Code, or IFSTA's *Fire Inspection and Code Enforcement*, 8th edition — not a sentence, not a close paraphrase, not a table row. Every reference to a real chapter, section, or provision in this book cites only its location and topic, explained in the author's own original words. Every numeric example in this book's calculation drills — every occupant-load figure, egress width, and fire-flow value — is invented for teaching purposes and is never presented as a real published code value.
+This book reproduces **no text, table, or figure** from the 2024 International Fire Code, the 2024 International Building Code, or IFSTA's *Fire Inspection and Code Enforcement*, 9th edition — not a sentence, not a close paraphrase, not a table row. Every reference to a real chapter, section, or provision in this book cites only its location and topic, explained in the author's own original words. Every numeric example in this book's calculation drills — every occupant-load figure, egress width, and fire-flow value — is invented for teaching purposes and is never presented as a real published code value.
 
 Reference-document editions, the exam's content outline, its scheduling methods, and its passing score can all change without notice. **Before you rely on anything in this book, confirm directly at iccsafe.org**: the current exam edition and permitted-reference list, and the current passing score for Exam 66.
 

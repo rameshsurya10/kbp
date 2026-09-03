@@ -1,0 +1,163 @@
+- generic [ref=f6e4]:
+  - navigation [ref=f6e5]:
+    - link "Unsplash Home" [ref=f6e8] [cursor=pointer]:
+      - /url: /
+      - img "Unsplash Home" [ref=f6e9]
+    - generic [ref=f6e11]:
+      - link "Log in / Sign up" [ref=f6e12] [cursor=pointer]:
+        - /url: /login?referrer=%2Fs%2Fphotos%2Ffire-sprinkler
+      - button "Language" [ref=f6e15] [cursor=pointer]
+      - button "Menu" [ref=f6e18] [cursor=pointer]
+  - generic [ref=f6e21]:
+    - generic [ref=f6e22]:
+      - navigation [ref=f6e23]:
+        - search "Find visuals sitewide" [ref=f6e25]:
+          - button "Search Unsplash" [ref=f6e26] [cursor=pointer]
+          - combobox [ref=f6e29]:
+            - searchbox "Search Unsplash" [ref=f6e30]: fire sprinkler
+            - listbox
+          - button "Clear" [ref=f6e31] [cursor=pointer]
+          - button "Visual search" [ref=f6e36] [cursor=pointer]
+      - generic [ref=f6e39]:
+        - generic [ref=f6e45]:
+          - list [ref=f6e46]:
+            - listitem [ref=f6e47]:
+              - link "Photos 2.1k":
+                - /url: /s/photos/fire-sprinkler
+                - text: Photos
+                - generic: 2.1k
+            - listitem [ref=f6e48]:
+              - link "Illustrations 55" [ref=f6e49] [cursor=pointer]:
+                - /url: /s/illustrations/fire-sprinkler
+                - text: Illustrations
+                - generic [ref=f6e52]: "55"
+            - listitem [ref=f6e53]:
+              - button "More" [ref=f6e54] [cursor=pointer]
+          - button [ref=f6e56] [cursor=pointer]
+        - generic [ref=f6e60]:
+          - heading "Fire sprinkler" [level=1] [ref=f6e62]
+          - generic [ref=f6e66]:
+            - link "fire sprinkler system" [ref=f6e68] [cursor=pointer]:
+              - /url: /s/photos/fire-sprinkler-system
+            - link "fire protection" [ref=f6e70] [cursor=pointer]:
+              - /url: /s/photos/fire-protection
+            - link "sprinkler" [ref=f6e72] [cursor=pointer]:
+              - /url: /s/photos/sprinkler
+            - link "fire alarm" [ref=f6e74] [cursor=pointer]:
+              - /url: /s/photos/fire-alarm
+            - link "fire suppression" [ref=f6e76] [cursor=pointer]:
+              - /url: /s/photos/fire-suppression
+            - link "sprinkler system" [ref=f6e78] [cursor=pointer]:
+              - /url: /s/photos/sprinkler-system
+            - link "fire sprinklers" [ref=f6e80] [cursor=pointer]:
+              - /url: /s/photos/fire-sprinklers
+            - link "fire" [ref=f6e82] [cursor=pointer]:
+              - /url: /s/photos/fire
+            - link "red" [ref=f6e84] [cursor=pointer]:
+              - /url: /s/photos/red
+            - link "wall" [ref=f6e86] [cursor=pointer]:
+              - /url: /s/photos/wall
+            - link "emergency" [ref=f6e88] [cursor=pointer]:
+              - /url: /s/photos/emergency
+            - link "hose" [ref=f6e90] [cursor=pointer]:
+              - /url: /s/photos/hose
+        - generic [ref=f6e92]:
+          - generic [ref=f6e96]:
+            - generic [ref=f6e97]:
+              - figure [ref=f6e98]:
+                - link [ref=f6e101]:
+                  - /url: /photos/red-and-gray-hydrant-gate-valve-U-4b9CMcr7k
+                  - img "red and gray hydrant gate valve" [ref=f6e102]
+              - figure [ref=f6e103]:
+                - link [ref=f6e106]:
+                  - /url: /photos/red-fire-extinguisher-mounted-on-white-wall-N1VNrP4TclQ
+                  - img "red fire extinguisher mounted on white wall" [ref=f6e107]
+              - generic [ref=f6e108]:
+                - heading "Sponsored images" [level=4] [ref=f6e109]
+                - generic [ref=f6e118]: ––– – –– –– – –– –––– ––– ––––
+              - figure [ref=f6e119]:
+                - link [ref=f6e122]:
+                  - /url: /photos/sprinklers-water-a-field-as-wildfires-burn-on-distant-mountains-SPb-uBXJjrI
+                  - img "Sprinklers water a field as wildfires burn on distant mountains" [ref=f6e123]
+              - figure [ref=f6e124]:
+                - link [ref=f6e127]:
+                  - /url: /photos/a-couple-of-red-urinals-mounted-to-the-side-of-a-wall-pm2cjAJ8NGU
+                  - img "A couple of red urinals mounted to the side of a wall" [ref=f6e128]
+              - figure [ref=f6e129]:
+                - link [ref=f6e132]:
+                  - /url: /photos/black-and-white-window-with-metal-bars-on-a-wall-WYFCnU4vfRA
+                  - img "Black and white window with metal bars on a wall" [ref=f6e133]
+              - figure [ref=f6e134]:
+                - link [ref=f6e137]:
+                  - /url: /photos/cochrane-street-sign-on-a-tiled-wall-WN00D7pk4ek
+                  - img "Cochrane street sign on a tiled wall" [ref=f6e138]
+              - figure [ref=f6e139]:
+                - link [ref=f6e142]:
+                  - /url: /photos/two-firefighter-teamwork-in-fire-suit-with-fire-fighting-equipment-using-high-pressure-water-fight-a-fire-49OShVNoBvU
+                  - img "Two Firefighter teamwork in fire suit with fire fighting equipment using high pressure water fight a fire" [ref=f6e143]
+              - figure [ref=f6e144]:
+                - link [ref=f6e147]:
+                  - /url: /photos/a-red-and-gold-clock-on-a-white-wall-5PMtuvHUyko
+                  - img "a red and gold clock on a white wall" [ref=f6e148]
+              - figure [ref=f6e149]:
+                - link [ref=f6e152]:
+                  - /url: /photos/a-room-with-a-blue-floor-and-a-red-sign-on-the-wall-yXY8n22N8VU
+                  - img "A room with a blue floor and a red sign on the wall" [ref=f6e153]
+            - generic [ref=f6e154]:
+              - contentinfo [ref=f6e159]:
+                - generic [ref=f6e160]: –– ––– ––– –– ––– – ––– ––– –––– – – –– ––– – – ––– –– –– –––– ––
+                - generic [ref=f6e166] [cursor=pointer]
+              - figure [ref=f6e167]:
+                - link [ref=f6e170]:
+                  - /url: /photos/red-and-white-fire-hydrant-beside-white-wall-YWRDfkedXvo
+                  - img "red and white fire hydrant beside white wall" [ref=f6e171]
+              - figure [ref=f6e172]:
+                - link [ref=f6e175]:
+                  - /url: /photos/exposed-industrial-ceiling-with-concrete-beams-red-pipes-and-wiring-YkPY2Awkra8
+                  - img "Exposed industrial ceiling with concrete beams, red pipes, and wiring" [ref=f6e176]
+              - figure [ref=f6e177]:
+                - link [ref=f6e180]:
+                  - /url: /photos/concrete-ceiling-with-red-pipes-and-cable-trays-KsLbHArxEuU
+                  - img "Concrete ceiling with red pipes and cable trays" [ref=f6e181]
+              - figure [ref=f6e182]:
+                - link [ref=f6e185]:
+                  - /url: /photos/two-firefighter-teamwork-in-fire-suit-with-fire-fighting-equipment-using-high-pressure-water-fight-a-fire-u-jOt56i-Xg
+                  - img "Two Firefighter teamwork in fire suit with fire fighting equipment using high pressure water fight a fire" [ref=f6e186]
+              - figure [ref=f6e187]:
+                - link [ref=f6e190]:
+                  - /url: /photos/man-in-white-sits-by-fire-hydrant-RR-Yx-0YttU
+                  - img "Man in white sits by fire hydrant" [ref=f6e191]
+              - figure [ref=f6e192]:
+                - link [ref=f6e195]:
+                  - /url: /photos/close-up-photograph-of-sprinkler-system-head-inside-warehouse-racking-system-of-manufacturing-plant-v6-e8bVSfgw
+                  - img "Close up photograph of sprinkler system head inside warehouse racking system of manufacturing plant" [ref=f6e196]
+              - figure [ref=f6e197]:
+                - link [ref=f6e200]:
+                  - /url: /photos/red-and-grey-knob-DtR9muktZy0
+                  - img "red and grey knob" [ref=f6e201]
+              - figure [ref=f6e202]:
+                - link [ref=f6e205]:
+                  - /url: /photos/a-fire-hydrant-mounted-to-the-side-of-a-white-wall-QewvHHPlQmk
+                  - img "a fire hydrant mounted to the side of a white wall" [ref=f6e206]
+              - figure [ref=f6e207]:
+                - link [ref=f6e210]:
+                  - /url: /photos/top-view-of-red-fire-hydrant-Ws2rlFooYX4
+                  - img "top-view of red fire hydrant" [ref=f6e211]
+              - figure [ref=f6e212]:
+                - link [ref=f6e215]:
+                  - /url: /photos/green-metal-knob-I4ot9YInr5E
+                  - img "green metal knob" [ref=f6e216]
+              - figure [ref=f6e217]:
+                - link [ref=f6e220]:
+                  - /url: /photos/a-fire-hydrant-with-a-red-and-white-top-mjt-OCbhZFc
+                  - img "a fire hydrant with a red and white top" [ref=f6e221]
+          - heading "Browse premium images on iStock | Claim your discount now" [level=2] [ref=f6e225]:
+            - text: Browse premium images on iStock
+            - generic [ref=f6e226]: "| Claim your discount now"
+          - button "Load more" [ref=f6e244] [cursor=pointer]
+          - generic [ref=f6e245]:
+            - link [ref=f6e246] [cursor=pointer]:
+              - /url: /
+            - paragraph [ref=f6e249]: Make something awesome
+    - generic:
+      - region "Notifications"

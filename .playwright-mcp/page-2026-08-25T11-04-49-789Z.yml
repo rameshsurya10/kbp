@@ -1,0 +1,235 @@
+- generic [active] [ref=f8e1]:
+  - generic [ref=f8e11]:
+    - list [ref=f8e15]:
+      - listitem [ref=f8e16] [cursor=pointer]:
+        - img "btn" [ref=f8e17]
+      - listitem:
+        - link [ref=f8e18] [cursor=pointer]:
+          - /url: https://twitter.com/IntlCodeCouncil
+          - img "btn" [ref=f8e19]
+      - listitem:
+        - link [ref=f8e20] [cursor=pointer]:
+          - /url: https://www.facebook.com/pages/International-Code-Council/122907857740822?ref=ts
+          - img "btn" [ref=f8e21]
+      - listitem:
+        - link [ref=f8e22] [cursor=pointer]:
+          - /url: https://www.linkedin.com/company/international-code-council
+          - img "btn" [ref=f8e23]
+    - navigation [ref=f8e26]:
+      - generic [ref=f8e27]:
+        - generic [ref=f8e28]:
+          - text: 
+          - link [ref=f8e29] [cursor=pointer]:
+            - /url: https://shop.iccsafe.org/
+            - img "International Code Council" [ref=f8e30]
+        - generic [ref=f8e31]:
+          - generic:
+            - generic [ref=f8e32]:
+              - generic [ref=f8e34]:
+                - generic [ref=f8e35] [cursor=pointer]:
+                  - generic [ref=f8e36]: All categories
+                  - generic [ref=f8e37]: 
+                - generic [ref=f8e39]:
+                  - textbox "Search" [ref=f8e41]
+                  - list
+              - generic [ref=f8e42]:
+                - textbox "Search here..." [ref=f8e43]
+                - button "Search" [disabled]:
+                  - generic: 
+            - text: 
+        - list [ref=f8e45]:
+          - listitem [ref=f8e46]:
+            - link [ref=f8e47] [cursor=pointer]:
+              - /url: javascript:void(0);
+              - text: Help
+              - generic [ref=f8e48]: 
+          - listitem [ref=f8e50]
+          - text:  
+          - listitem [ref=f8e51]:
+            - link [ref=f8e52] [cursor=pointer]:
+              - /url: javascript:void(0);
+              - generic [ref=f8e53]: 
+              - text: Sign In
+              - generic [ref=f8e55]: 
+            - text: 
+          - listitem [ref=f8e57]:
+            - link "Cart" [ref=f8e58] [cursor=pointer]:
+              - /url: https://shop.iccsafe.org/checkout/cart/
+            - generic:
+              - link:
+                - /url: https://shop.iccsafe.org/checkout/cart/
+              - link "Shopping cart" [ref=f8e59] [cursor=pointer]:
+                - /url: https://shop.iccsafe.org/checkout/cart/
+                - generic [ref=f8e60]: 
+              - text: 
+          - listitem [ref=f8e64]:
+            - link "apps" [ref=f8e65] [cursor=pointer]:
+              - /url: javascript:;
+    - list [ref=f8e71]:
+      - listitem [ref=f8e72]: "You are here:"
+      - listitem [ref=f8e73]:
+        - link "Home" [ref=f8e74] [cursor=pointer]:
+          - /url: https://shop.iccsafe.org/
+        - text: ">"
+      - listitem [ref=f8e75]: 67 - Fire Inspector II
+    - main [ref=f8e76]:
+      - generic:
+        - generic:
+          - alert
+      - generic [ref=f8e77]:
+        - generic [ref=f8e82]:
+          - generic [ref=f8e83]:
+            - generic [ref=f8e85]:
+              - link "Skip to the end of the images gallery" [ref=f8e86] [cursor=pointer]:
+                - /url: "#gallery-next-area"
+              - generic [ref=f8e89]:
+                - generic [ref=f8e90]:
+                  - button "Previous"
+                  - img "67 - Fire Inspector II" [ref=f8e93]
+                  - button "Next" [ref=f8e96] [cursor=pointer]
+                - generic [ref=f8e99]:
+                  - button "Previous"
+                  - generic [ref=f8e100]:
+                    - button "67 - Fire Inspector II" [ref=f8e102] [cursor=pointer]:
+                      - img "67 - Fire Inspector II" [ref=f8e104]
+                    - button "67 - Fire Inspector II" [ref=f8e105] [cursor=pointer]:
+                      - img "67 - Fire Inspector II" [ref=f8e107]
+                  - button "Next"
+              - link "Skip to the beginning of the images gallery" [ref=f8e108] [cursor=pointer]:
+                - /url: "#gallery-prev-area"
+            - generic [ref=f8e110]:
+              - heading "67 - Fire Inspector II" [level=1] [ref=f8e113]
+              - generic [ref=f8e116]:
+                - generic [ref=f8e117]: "Price: $---.--"
+                - generic [ref=f8e118]: "Member Price: $---.--"
+                - generic [ref=f8e119]: "Member Savings: $---.--"
+              - generic:
+                - generic:
+                  - generic [ref=f8e121]:
+                    - generic [ref=f8e122]:
+                      - generic [ref=f8e123]: Code Cycle *
+                      - generic [ref=f8e124]:
+                        - combobox "Code Cycle *" [ref=f8e125]:
+                          - option "Choose an Option..." [selected]
+                          - option "2024"
+                          - option "2021"
+                        - paragraph
+                    - generic [ref=f8e126]:
+                      - generic [ref=f8e127]: Exam format *
+                      - generic [ref=f8e128]:
+                        - combobox "Exam format *" [disabled] [ref=f8e129]:
+                          - option "Choose an Option..." [selected]
+                        - paragraph
+                    - generic [ref=f8e130]:
+                      - generic [ref=f8e131]: I am buying this exam for:*
+                      - combobox [disabled] [ref=f8e133]:
+                        - option "Choose an Option..." [selected]
+                        - option "Myself"
+                        - option "Someone else"
+                    - text: 
+                  - generic [ref=f8e136]:
+                    - button "Add to Cart"
+                    - generic [ref=f8e137]:
+                      - link "Add to Wishlist":
+                        - /url: "#"
+                        - text: 
+          - tablist [ref=f8e139]:
+            - tab [expanded] [ref=f8e140] [cursor=pointer]:
+              - link "Details" [ref=f8e141]:
+                - /url: "#description"
+            - tabpanel "Details" [ref=f8e142]:
+              - generic [ref=f8e144]:
+                - text: Access detailed examination information located in the
+                - link "Exam Catalog" [ref=f8e145] [cursor=pointer]:
+                  - /url: https://www.iccsafe.org/certification-exam-catalog/
+            - tab [ref=f8e146] [cursor=pointer]:
+              - link "More Information" [ref=f8e147]:
+                - /url: "#additional"
+        - generic [ref=f8e149]:
+          - navigation [ref=f8e151]:
+            - heading "Products " [level=2] [ref=f8e152] [cursor=pointer]:
+              - text: 
+              - generic [ref=f8e153]: Products
+              - generic [ref=f8e154]: 
+            - text:                              
+          - generic [ref=f8e156]:
+            - heading "My Wish List" [level=2] [ref=f8e158]
+            - generic [ref=f8e159]: You have no items in your wish list.
+    - contentinfo [ref=f8e161]:
+      - generic [ref=f8e162]:
+        - generic [ref=f8e172]:
+          - img "ICC" [ref=f8e174]
+          - generic [ref=f8e175]:
+            - generic [ref=f8e176]:
+              - list [ref=f8e178]:
+                - listitem [ref=f8e179]:
+                  - link "About" [ref=f8e180] [cursor=pointer]:
+                    - /url: https://www.iccsafe.org/about/who-we-are/
+                - listitem [ref=f8e181]:
+                  - link "Contact Us" [ref=f8e182] [cursor=pointer]:
+                    - /url: https://www.iccsafe.org/about/contact-icc/
+                - listitem [ref=f8e183]:
+                  - link "Subscribe" [ref=f8e184] [cursor=pointer]:
+                    - /url: https://www.iccsafe.org/about/news-and-events/subscribe/
+                - listitem [ref=f8e185]:
+                  - link "Accessibility Policy" [ref=f8e186] [cursor=pointer]:
+                    - /url: https://www.iccsafe.org/content/accessibility/
+              - generic [ref=f8e188]:
+                - heading "Connect With Us" [level=2] [ref=f8e189]
+                - link "Facebook" [ref=f8e190] [cursor=pointer]:
+                  - /url: //www.facebook.com/pages/International-Code-Council/122907857740822?ref=ts
+                  - text: 
+                - link "Linkedin" [ref=f8e191] [cursor=pointer]:
+                  - /url: //www.linkedin.com/company/31134
+                  - text: 
+                - link "Youtube" [ref=f8e192] [cursor=pointer]:
+                  - /url: //www.youtube.com/user/ICCMEDIA
+                  - text: 
+                - link "Twitter" [ref=f8e193] [cursor=pointer]:
+                  - /url: //twitter.com/IntlCodeCouncil
+                  - text: 𝕏
+                - link "Flickr" [ref=f8e194] [cursor=pointer]:
+                  - /url: //www.flickr.com/photos/internationalcodecouncil/
+                  - text: 
+            - heading "ICC Family of Solutions" [level=2] [ref=f8e196]
+            - generic [ref=f8e197]:
+              - link [ref=f8e198] [cursor=pointer]:
+                - /url: //www.iccsafe.org/
+                - img "International Code Council" [ref=f8e199]
+              - link [ref=f8e200] [cursor=pointer]:
+                - /url: https://icc-es.org/?__hstc=22899940.c81191bdd4739e3da3cb3d79defb3a15.1611295454471.1611295454471.1611297841801.2&__hssc=22899940.1.1611297841801&__hsfp=1475823088
+                - img "ICC Evaluation Service" [ref=f8e201]
+              - link [ref=f8e202] [cursor=pointer]:
+                - /url: https://www.iasonline.org/?__hstc=22899940.c81191bdd4739e3da3cb3d79defb3a15.1611295454471.1611295454471.1611297841801.2&__hssc=22899940.1.1611297841801&__hsfp=1475823088
+                - img "International Accreditation Service" [ref=f8e203]
+              - link [ref=f8e204] [cursor=pointer]:
+                - /url: https://www.generalcode.com/?__hstc=22899940.c81191bdd4739e3da3cb3d79defb3a15.1611295454471.1611295454471.1611297841801.2&__hssc=22899940.1.1611297841801&__hsfp=1475823088
+                - img "General Code" [ref=f8e205]
+              - link [ref=f8e207] [cursor=pointer]:
+                - /url: https://skghoshassociates.com/?__hstc=22899940.c81191bdd4739e3da3cb3d79defb3a15.1611295454471.1611295454471.1611297841801.2&__hssc=22899940.1.1611297841801&__hsfp=1475823088
+                - img "S. K. Ghosh Associates" [ref=f8e208]
+              - link [ref=f8e209] [cursor=pointer]:
+                - /url: https://www.icc-nta.org/?__hstc=22899940.c81191bdd4739e3da3cb3d79defb3a15.1611295454471.1611295454471.1611297841801.2&__hssc=22899940.1.1611297841801&__hsfp=1475823088
+                - img "National Technical Authority" [ref=f8e210]
+              - link [ref=f8e211] [cursor=pointer]:
+                - /url: https://www.iccsafe.org/products-and-services/icc-community-development-solutions/
+                - img "ICC Community Development Solutions" [ref=f8e212]
+              - link [ref=f8e213] [cursor=pointer]:
+                - /url: http://www.resilientalliance.org/?__hstc=22899940.c81191bdd4739e3da3cb3d79defb3a15.1611295454471.1611295454471.1611297841801.2&__hssc=22899940.1.1611297841801&__hsfp=1475823088
+                - img "Alliance for National & Community Resilience" [ref=f8e214]
+              - link [ref=f8e215] [cursor=pointer]:
+                - /url: https://www.amlegal.com
+                - img "American Legal Publishing" [ref=f8e216]
+          - generic [ref=f8e217]:
+            - generic:
+              - list:
+                - listitem [ref=f8e218] [cursor=pointer]:
+                  - heading "Quick Links " [level=2] [ref=f8e221]
+        - generic [ref=f8e222]: COPYRIGHT © 2026 INTERNATIONAL CODE COUNCIL, INC. ALL RIGHTS RESERVED.
+      - generic [ref=f8e229] [cursor=pointer]: 
+    - generic [ref=f8e232]:
+      - text: This site has been tested and optimized for Firefox, Safari, Chrome and Internet Explorer 10+. We recommend users of early versions of Internet Explorer to update to Version 11 or
+      - link "later" [ref=f8e233] [cursor=pointer]:
+        - /url: http://windows.microsoft.com/en-us/internet-explorer/download-ie
+      - text: .
+  - log

@@ -1,0 +1,143 @@
+- generic [active] [ref=f14e1]:
+  - alertdialog "Cookie Consent Prompt" [ref=f14e2]:
+    - generic [ref=f14e4]:
+      - generic [ref=f14e5]:
+        - text: We use essential cookies to make our site work. With your consent, we may also use non-essential cookies to improve user experience, personalize content, and analyze website traffic. For these reasons, we may share your site usage data with our analytics partners. By clicking “Accept,” you agree to our website's cookie use as described in our
+        - button "Cookie Policy" [ref=f14e6] [cursor=pointer]
+        - text: . You can change your cookie settings at any time by clicking “
+        - button "Preferences" [ref=f14e7] [cursor=pointer]
+        - text: .”
+      - generic [ref=f14e8]:
+        - button "Preferences" [ref=f14e9] [cursor=pointer]
+        - button "Accept" [ref=f14e10] [cursor=pointer]
+  - generic [ref=f14e12]:
+    - generic [ref=f14e13]:
+      - generic: 󰙴 󰅖
+      - generic:
+        - generic: 󰙴 󰅖
+        - banner [ref=f14e14]:
+          - generic [ref=f14e15]:
+            - button [ref=f14e17] [cursor=pointer]:
+              - generic [ref=f14e18]: menu
+            - link "Link opens home page" [ref=f14e21] [cursor=pointer]:
+              - /url: /
+              - img "ICC Digital Codes Home" [ref=f14e23]
+            - generic [ref=f14e24]:
+              - button "ICC Solutions" [ref=f14e25] [cursor=pointer]:
+                - generic [ref=f14e26]: 󰀻
+              - button "Help icon button opens help and feedback options" [ref=f14e28] [cursor=pointer]:
+                - generic [ref=f14e29]: 󰘥
+              - button "Sign in" [ref=f14e31] [cursor=pointer]:
+                - generic [ref=f14e33]:
+                  - generic [ref=f14e34]: 󰀄
+                  - paragraph [ref=f14e40]: Sign In
+          - generic [ref=f14e44]:
+            - generic [ref=f14e48]:
+              - group
+              - generic [ref=f14e49]:
+                - generic: Search Digital Codes
+                - textbox "Search Digital Codes" [ref=f14e50]
+              - button "Search Digital Codes" [ref=f14e54] [cursor=pointer]:
+                - generic [ref=f14e55]: 󰍉
+            - text: 󱘇 󰪸 󱩾 󰥶
+      - main [ref=f14e57]:
+        - generic [ref=f14e59]:
+          - generic [ref=f14e61]:
+            - progressbar [ref=f14e63]
+            - generic [ref=f14e68]:
+              - button "Click to close side menu" [expanded] [ref=f14e71] [cursor=pointer]:
+                - generic [ref=f14e72]: 󰮫
+              - generic [ref=f14e74]:
+                - heading [level=1]
+              - button "Status of this title" [ref=f14e79] [cursor=pointer]:
+                - generic [ref=f14e80]: 󰍁
+            - progressbar [ref=f14e86]
+          - generic [ref=f14e90]:
+            - generic [ref=f14e91]:
+              - img "ICC logo" [ref=f14e93]
+              - generic [ref=f14e96]:
+                - paragraph [ref=f14e97]: Subscribe to the Building Safety Journal
+                - link "Subscribe" [ref=f14e98] [cursor=pointer]:
+                  - /url: https://www.iccsafe.org/about/periodicals-and-newsroom/subscribe/
+            - list [ref=f14e100]:
+              - listitem [ref=f14e101]:
+                - paragraph [ref=f14e102]: ICC Family of Solutions
+                - list [ref=f14e103]:
+                  - listitem [ref=f14e104]:
+                    - link "Link opens www.iccsafe.org in a new tab" [ref=f14e105] [cursor=pointer]:
+                      - /url: https://www.iccsafe.org/
+                      - img "International Code Council" [ref=f14e106]
+                  - listitem [ref=f14e107]:
+                    - link "Link opens www.icc-es.org in a new tab" [ref=f14e108] [cursor=pointer]:
+                      - /url: https://www.icc-es.org/?__hstc=22899940.a03d9668dbc8b2be4a7a7b71c84bf731.1787655890191.1787655890191.1787655890191.1&__hssc=22899940.2.1787655890191&__hsfp=1cb5933a36e09bbdfc81538866f4e7a9
+                      - img "ICC Evaluation Service" [ref=f14e109]
+                  - listitem [ref=f14e110]:
+                    - link "Link opens www.iasonline.org in a new tab" [ref=f14e111] [cursor=pointer]:
+                      - /url: https://www.iasonline.org/?__hstc=22899940.a03d9668dbc8b2be4a7a7b71c84bf731.1787655890191.1787655890191.1787655890191.1&__hssc=22899940.2.1787655890191&__hsfp=1cb5933a36e09bbdfc81538866f4e7a9
+                      - img "International Accreditation Service" [ref=f14e112]
+                  - listitem [ref=f14e113]:
+                    - link "Link opens www.generalcode.com in a new tab" [ref=f14e114] [cursor=pointer]:
+                      - /url: https://www.generalcode.com/?__hstc=22899940.a03d9668dbc8b2be4a7a7b71c84bf731.1787655890191.1787655890191.1787655890191.1&__hssc=22899940.2.1787655890191&__hsfp=1cb5933a36e09bbdfc81538866f4e7a9
+                      - img "General Code" [ref=f14e115]
+                  - listitem [ref=f14e116]:
+                    - link "Link opens skghoshassociates.com in a new tab" [ref=f14e117] [cursor=pointer]:
+                      - /url: https://skghoshassociates.com/?__hstc=22899940.a03d9668dbc8b2be4a7a7b71c84bf731.1787655890191.1787655890191.1787655890191.1&__hssc=22899940.2.1787655890191&__hsfp=1cb5933a36e09bbdfc81538866f4e7a9
+                      - img "S. K. Ghosh Associates LLC" [ref=f14e118]
+                  - listitem [ref=f14e119]:
+                    - link "Link opens www.icc-nta.org in a new tab" [ref=f14e120] [cursor=pointer]:
+                      - /url: https://www.icc-nta.org/?__hstc=22899940.a03d9668dbc8b2be4a7a7b71c84bf731.1787655890191.1787655890191.1787655890191.1&__hssc=22899940.2.1787655890191&__hsfp=1cb5933a36e09bbdfc81538866f4e7a9
+                      - img "ICC NTA" [ref=f14e121]
+                  - listitem [ref=f14e122]:
+                    - link "Link opens www.resilientalliance.org in a new tab" [ref=f14e123] [cursor=pointer]:
+                      - /url: http://www.resilientalliance.org/?__hstc=22899940.a03d9668dbc8b2be4a7a7b71c84bf731.1787655890191.1787655890191.1787655890191.1&__hssc=22899940.2.1787655890191&__hsfp=1cb5933a36e09bbdfc81538866f4e7a9
+                      - img "Alliance for National & Community Resilience" [ref=f14e124]
+                  - listitem [ref=f14e125]:
+                    - link "Link opens www.iccsafe.org in a new tab" [ref=f14e126] [cursor=pointer]:
+                      - /url: https://www.iccsafe.org/products-and-services/icc-community-development-solutions/
+                      - img "ICC Community Development Solutions" [ref=f14e127]
+                  - listitem [ref=f14e128]:
+                    - link "Link opens www.amlegal.com in a new tab" [ref=f14e129] [cursor=pointer]:
+                      - /url: https://www.amlegal.com/
+                      - img "American Legal Publishing" [ref=f14e130]
+              - listitem [ref=f14e131]:
+                - paragraph [ref=f14e132]: Connect With Us
+                - list [ref=f14e133]:
+                  - listitem [ref=f14e134]:
+                    - link "Link opens www.facebook.com in a new tab" [ref=f14e135] [cursor=pointer]:
+                      - /url: https://www.facebook.com/pages/International-Code-Council/122907857740822
+                      - generic [ref=f14e136]: 󰈌
+                  - listitem [ref=f14e137]:
+                    - link "Link opens www.linkedin.com in a new tab" [ref=f14e138] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/company/31134
+                      - generic [ref=f14e139]: 󰌻
+                  - listitem [ref=f14e140]:
+                    - link "Link opens www.youtube.com in a new tab" [ref=f14e141] [cursor=pointer]:
+                      - /url: https://www.youtube.com/user/ICCMEDIA
+                      - generic [ref=f14e142]: 󰗃
+                  - listitem [ref=f14e143]:
+                    - link "Link opens twitter.com in a new tab" [ref=f14e144] [cursor=pointer]:
+                      - /url: https://twitter.com/IntlCodeCouncil
+                  - listitem [ref=f14e146]:
+                    - link "Link opens www.flickr.com in a new tab" [ref=f14e147] [cursor=pointer]:
+                      - /url: https://www.flickr.com/photos/internationalcodecouncil/
+            - list [ref=f14e150]:
+              - listitem [ref=f14e151]:
+                - link "Link opens www.iccsafe.org in a new tab" [ref=f14e152] [cursor=pointer]:
+                  - /url: https://www.iccsafe.org/about/icc-online-privacy-policy/
+                  - text: Privacy Policy
+              - listitem [ref=f14e153]:
+                - link "Link opens www.iccsafe.org in a new tab" [ref=f14e154] [cursor=pointer]:
+                  - /url: https://www.iccsafe.org/about/terms-of-use/
+                  - text: Terms of Use
+              - listitem [ref=f14e155]:
+                - link "Link opens www.iccsafe.org in a new tab" [ref=f14e156] [cursor=pointer]:
+                  - /url: https://www.iccsafe.org/about/contact-icc/
+                  - text: Contact Us
+              - listitem [ref=f14e157]:
+                - link "Link opens www.iccsafe.org in a new tab" [ref=f14e158] [cursor=pointer]:
+                  - /url: https://www.iccsafe.org/content/accessibility/
+                  - text: Accessibility Policy
+            - paragraph [ref=f14e160]: COPYRIGHT © 2026 INTERNATIONAL CODE COUNCIL, INC. ALL RIGHTS RESERVED.
+      - generic: 󰗖
+      - generic: 󰂜
+    - document: 󰀦 󰋼

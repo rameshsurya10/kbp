@@ -1,0 +1,2853 @@
+- generic [active] [ref=e1]:
+  - alertdialog "Cookie Consent Prompt" [ref=e2]:
+    - generic [ref=e4]:
+      - generic [ref=e5]:
+        - text: We use essential cookies to make our site work. With your consent, we may also use non-essential cookies to improve user experience, personalize content, and analyze website traffic. For these reasons, we may share your site usage data with our analytics partners. By clicking “Accept,” you agree to our website's cookie use as described in our
+        - button "Cookie Policy" [ref=e6] [cursor=pointer]
+        - text: . You can change your cookie settings at any time by clicking “
+        - button "Preferences" [ref=e7] [cursor=pointer]
+        - text: .”
+      - generic [ref=e8]:
+        - button "Preferences" [ref=e9] [cursor=pointer]
+        - button "Accept" [ref=e10] [cursor=pointer]
+  - generic [ref=e12]:
+    - generic [ref=e13]:
+      - generic: 󰙴 󰅖
+      - generic:
+        - generic: 󰙴 󰅖
+        - banner [ref=e14]:
+          - generic [ref=e15]:
+            - button [ref=e17] [cursor=pointer]:
+              - generic [ref=e18]: menu
+            - link "Link opens home page" [ref=e21] [cursor=pointer]:
+              - /url: /
+              - img "ICC Digital Codes Home" [ref=e23]
+            - generic [ref=e24]:
+              - button "ICC Solutions" [ref=e25] [cursor=pointer]:
+                - generic [ref=e26]: 󰀻
+              - button "Help icon button opens help and feedback options" [ref=e28] [cursor=pointer]:
+                - generic [ref=e29]: 󰘥
+              - button "Sign in" [ref=e31] [cursor=pointer]:
+                - generic [ref=e33]:
+                  - generic [ref=e34]: 󰀄
+                  - paragraph [ref=e40]: Sign In
+          - generic [ref=e44]:
+            - generic [ref=e48]:
+              - group
+              - generic [ref=e49]:
+                - generic: Search Digital Codes
+                - textbox "Search Digital Codes" [ref=e50]
+              - button "Search Digital Codes" [ref=e54] [cursor=pointer]:
+                - generic [ref=e55]: 󰍉
+            - text: 󱘇 󰧭 󰧭 󰧭 󰧭 󰧭 󰪸 󱩾 󰥶
+      - main [ref=e57]:
+        - generic [ref=e59]:
+          - generic [ref=e61]:
+            - generic [ref=e62]:
+              - generic [ref=e64]:
+                - button "Click to close side menu" [expanded] [ref=e67] [cursor=pointer]:
+                  - generic [ref=e68]: 󰮫
+                - generic [ref=e70]:
+                  - generic [ref=e72]:
+                    - link "Codes" [ref=e73] [cursor=pointer]:
+                      - /url: /codes
+                    - text: /
+                    - link "I-Codes" [ref=e74] [cursor=pointer]:
+                      - /url: /codes/i-codes
+                    - text: /
+                    - button "2024 International Building Code (IBC)" [ref=e75] [cursor=pointer]:
+                      - text: 2024 International Building Code (IBC)
+                      - generic [ref=e76]: 󰅀
+                  - heading [level=1]
+                - generic [ref=e78]:
+                  - button "Full-width" [ref=e79] [cursor=pointer]:
+                    - generic [ref=e80]: 󰊓
+                  - button "Code legend" [ref=e82] [cursor=pointer]:
+                    - generic [ref=e83]: 󰋽
+                  - button "Status of this title" [ref=e85] [cursor=pointer]:
+                    - generic [ref=e86]: 󰿇
+              - alert [ref=e88]:
+                - generic [ref=e89]:
+                  - generic [ref=e91]:
+                    - generic [ref=e92]:
+                      - generic [ref=e93]: 󰋽
+                      - text: You are viewing a Historical version of this title. Do you want to view the most recent version?
+                    - generic [ref=e94]:
+                      - button "Yes" [ref=e95] [cursor=pointer]
+                      - button "No, Dismiss" [ref=e97] [cursor=pointer]
+                  - button "Alert Close Icon Button" [ref=e100] [cursor=pointer]:
+                    - generic [ref=e101]: 󰅖
+            - generic [ref=e103]:
+              - navigation [ref=e104]:
+                - generic [ref=e105]:
+                  - generic [ref=e106]:
+                    - generic [ref=e107]:
+                      - generic [ref=e108]:
+                        - heading "2024 International Building Code (IBC)" [level=4] [ref=e110]
+                        - button "Add to Favorite" [ref=e116] [cursor=pointer]: favorite_border
+                      - 'button "Version: Aug 2023 (Historical)" [ref=e121] [cursor=pointer]':
+                        - generic [ref=e122]:
+                          - generic [ref=e123]:
+                            - generic [ref=e124]: "Version: Aug 2023 (Historical)"
+                            - textbox "Versions"
+                          - generic [ref=e126]: 󰍝
+                    - separator [ref=e129]
+                    - navigation "section navigation" [ref=e130]:
+                      - tablist [ref=e132]:
+                        - generic [ref=e134]:
+                          - tab "Contents" [selected] [ref=e137] [cursor=pointer]
+                          - tab "Notes" [ref=e138] [cursor=pointer]:
+                            - generic [ref=e139]: 󰍁
+                            - text: Notes
+                          - tab "Insights" [ref=e140] [cursor=pointer]:
+                            - generic [ref=e141]: 󰍁
+                            - text: Insights
+                  - separator [ref=e142]
+                  - progressbar [ref=e146]
+              - generic [ref=e153]:
+                - generic [ref=e154]:
+                  - generic: 󰌷 󱞆 󰃄 󰆏 󰇙
+                  - generic [ref=e155]:
+                    - heading "CHAPTER 3 OCCUPANCY CLASSIFICATION AND USE" [level=2] [ref=e156]
+                    - generic [ref=e157]:
+                      - paragraph [ref=e158]: "User notes:"
+                      - paragraph [ref=e159]: "About this chapter: Chapter 3 provides the criteria by which buildings and structures are classified into use groups and occupancies. Through the balance of the code, occupancy classification is fundamental in the setting of features of construction; occupant safety requirements, especially building limitations; means of egress; fire protection systems; and interior finishes."
+                      - paragraph [ref=e160]: "Code development reminder: Code change proposals to sections preceded by the designation [F] will be considered by the IFC code development committee meeting during the 2024 (Group A) Code Development Cycle. All other code change proposals will be considered by a code develoopment committee meeting during the 2025 (Group B) Code Development Cycle."
+                - generic [ref=e161]:
+                  - generic [ref=e162]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "SECTION 301 SCOPE" [level=2] [ref=e163]
+                  - generic [ref=e165]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "301.1 General." [level=3] [ref=e166]
+                    - generic [ref=e167]: The provisions of this chapter shall control the classification of all buildings and structures as to occupancy and use. Different classifications of occupancy and use represent varying levels of hazard and risk to building occupants and adjacent properties.
+                - generic [ref=e168]:
+                  - generic [ref=e169]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "SECTION 302 OCCUPANCY CLASSIFICATION AND USE DESIGNATION" [level=2] [ref=e170]
+                  - generic [ref=e172]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "302.1 Occupancy classification." [level=3] [ref=e173]
+                    - generic [ref=e174]:
+                      - paragraph [ref=e175]:
+                        - text: Occupancy classification is the formal designation of the primary purpose of the building, structure or portion thereof. Structures shall be classified into one or more of the occupancy groups specified in this section based on the nature of the hazards and risks to building occupants generally associated with the intended purpose of the building or structure. An area, room or space that is intended to be occupied at different times for different purposes shall comply with all applicable requirements associated with such potential multipurpose. Structures containing multiple occupancy groups shall comply with Section 508. Where a structure is proposed for a purpose that is not specified in this section, such structure shall be classified in the occupancy it most nearly resembles based on the fire safety and relative hazard.
+                        - insertion [ref=e176]: Occupiable roofs
+                        - text: shall be classified in the group that the occupancy most nearly resembles, according to the fire safety and relative hazard, and shall comply with Section 503.1.4 .
+                      - list [ref=e178]:
+                        - listitem [ref=e179]:
+                          - paragraph [ref=e180]:
+                            - generic [ref=e181]: "1."
+                            - text: "Assembly (see Section 303): Groups A-1, A-2, A-3, A-4 and A-5."
+                        - listitem [ref=e182]:
+                          - paragraph [ref=e183]:
+                            - generic [ref=e184]: "2."
+                            - text: "Business (see Section 304): Group B."
+                        - listitem [ref=e185]:
+                          - paragraph [ref=e186]:
+                            - generic [ref=e187]: "3."
+                            - text: "Educational (see Section 305): Group E."
+                        - listitem [ref=e188]:
+                          - paragraph [ref=e189]:
+                            - generic [ref=e190]: "4."
+                            - text: "Factory and Industrial (see Section 306): Groups F-1 and F-2."
+                        - listitem [ref=e191]:
+                          - paragraph [ref=e192]:
+                            - generic [ref=e193]: "5."
+                            - text: "High Hazard (see Section 307): Groups H-1, H-2, H-3, H-4 and H-5."
+                        - listitem [ref=e194]:
+                          - paragraph [ref=e195]:
+                            - generic [ref=e196]: "6."
+                            - text: "Institutional (see Section 308): Groups I-1, I-2, I-3 and I-4."
+                        - listitem [ref=e197]:
+                          - paragraph [ref=e198]:
+                            - generic [ref=e199]: "7."
+                            - text: "Mercantile (see Section 309): Group M."
+                        - listitem [ref=e200]:
+                          - paragraph [ref=e201]:
+                            - generic [ref=e202]: "8."
+                            - text: "Residential (see Section 310): Groups R-1, R-2, R-3 and R-4."
+                        - listitem [ref=e203]:
+                          - paragraph [ref=e204]:
+                            - generic [ref=e205]: "9."
+                            - text: "Storage (see Section 311): Groups S-1 and S-2."
+                        - listitem [ref=e206]:
+                          - paragraph [ref=e207]:
+                            - generic [ref=e208]: "10."
+                            - text: "Utility and Miscellaneous (see Section 312): Group U."
+                  - generic [ref=e210]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "302.2 Use designation." [level=3] [ref=e211]
+                    - generic [ref=e212]: Occupancy groups contain subordinate uses having similar hazards and risks to building occupants. Uses include, but are not limited to, those functional designations specified within the occupancy group descriptions in Section 302.1. Certain uses require specific limitations and controls in accordance with the provisions of Chapter 4 and elsewhere in this code.
+                - generic [ref=e213]:
+                  - generic [ref=e214]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "SECTION 303 ASSEMBLY GROUP A" [level=2] [ref=e215]
+                  - generic [ref=e216]:
+                    - generic [ref=e217]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "303.1 Assembly Group A." [level=3] [ref=e218]
+                      - paragraph [ref=e219]: Assembly Group A occupancy includes, among others, the use of a building or structure, or a portion thereof, for the gathering of persons for purposes such as civic, social or religious functions; recreation, food or drink consumption or awaiting transportation.
+                    - generic [ref=e221]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "303.1.1 Small buildings and tenant spaces." [level=4] [ref=e222]:
+                        - text: 303.1.1
+                        - generic [ref=e223]: Small buildings and tenant spaces.
+                      - paragraph [ref=e224]: A building or tenant space used for assembly purposes with an occupant load of less than 50 persons shall be classified as a Group B occupancy.
+                    - generic [ref=e226]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "303.1.2 Small assembly spaces." [level=4] [ref=e227]
+                      - generic [ref=e228]:
+                        - paragraph [ref=e229]: "The following rooms and spaces shall not be classified as Assembly occupancies:"
+                        - list [ref=e231]:
+                          - listitem [ref=e232]:
+                            - paragraph [ref=e233]:
+                              - generic [ref=e234]: "1."
+                              - text: A room or space used for assembly purposes with an occupant load of less than 50 persons and accessory to another occupancy shall be classified as a Group B occupancy or as part of that occupancy.
+                          - listitem [ref=e235]:
+                            - paragraph [ref=e236]:
+                              - generic [ref=e237]: "2."
+                              - text: A room or space used for assembly purposes that is less than 750 square feet (70 m
+                              - superscript [ref=e238]: "2"
+                              - text: ) in area and accessory to another occupancy shall be classified as a Group B occupancy or as part of that occupancy.
+                    - generic [ref=e240]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "303.1.3 Associated with Group E occupancies." [level=4] [ref=e241]
+                      - paragraph [ref=e242]: A room or space used for assembly purposes that is associated with a Group E occupancy is not considered a separate occupancy.
+                    - generic [ref=e244]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "303.1.4 Accessory to places of religious worship." [level=4] [ref=e245]
+                      - paragraph [ref=e246]: Accessory religious educational rooms and religious auditoriums with occupant loads of less than 100 per room or space are not considered separate occupancies.
+                    - generic [ref=e248]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "303.1.5 Special amusement areas." [level=4] [ref=e249]
+                      - generic [ref=e250]:
+                        - generic [ref=e251]: Special amusement areas
+                        - text: shall comply with Section 411.
+                  - generic [ref=e253]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "303.2 Assembly Group A-1." [level=3] [ref=e254]
+                    - generic [ref=e255]:
+                      - paragraph [ref=e256]: "Group A-1 occupancy includes assembly uses, usually with fixed seating, intended for the production and viewing of the performing arts or motion pictures, including but not limited to:"
+                      - list [ref=e258]:
+                        - listitem [ref=e259]:
+                          - paragraph [ref=e260]: Motion picture theaters
+                        - listitem [ref=e261]:
+                          - paragraph [ref=e262]: Symphony and concert halls
+                        - listitem [ref=e263]:
+                          - paragraph [ref=e264]: Television and radio studios admitting an audience
+                        - listitem [ref=e265]:
+                          - paragraph [ref=e266]: Theaters
+                  - generic [ref=e268]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "303.3 Assembly Group A-2." [level=3] [ref=e269]
+                    - generic [ref=e270]:
+                      - paragraph [ref=e271]: "Group A-2 occupancy includes assembly uses intended for food and/or drink consumption, including but not limited to:"
+                      - list [ref=e273]:
+                        - listitem [ref=e274]:
+                          - paragraph [ref=e275]: Banquet halls
+                        - listitem [ref=e276]:
+                          - paragraph [ref=e277]: Casinos (gaming areas)
+                        - listitem [ref=e278]:
+                          - paragraph [ref=e279]: Nightclubs
+                        - listitem [ref=e280]:
+                          - paragraph [ref=e281]: Restaurants, cafeterias and similar dining facilities (including associated commercial kitchens)
+                        - listitem [ref=e282]:
+                          - paragraph [ref=e283]: Taverns and bars
+                  - generic [ref=e285]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "303.4 Assembly Group A-3." [level=3] [ref=e286]
+                    - generic [ref=e287]:
+                      - paragraph [ref=e288]: "Group A-3 occupancy includes assembly uses intended for worship, recreation or amusement and other assembly uses not classified elsewhere in Group A, including but not limited to:"
+                      - list [ref=e290]:
+                        - listitem [ref=e291]:
+                          - paragraph [ref=e292]: Amusement arcades
+                        - listitem [ref=e293]:
+                          - paragraph [ref=e294]: Art galleries
+                        - listitem [ref=e295]:
+                          - paragraph [ref=e296]: Bowling alleys
+                        - listitem [ref=e297]:
+                          - paragraph [ref=e298]: Community halls
+                        - listitem [ref=e299]:
+                          - paragraph [ref=e300]: Courtrooms
+                        - listitem [ref=e301]:
+                          - paragraph [ref=e302]: Dance halls (not including food or drink consumption)
+                        - listitem [ref=e303]:
+                          - paragraph [ref=e304]: Exhibition halls
+                        - listitem [ref=e305]:
+                          - paragraph [ref=e306]: Funeral parlors
+                        - listitem [ref=e307]:
+                          - paragraph [ref=e308]: Greenhouses for the conservation and exhibition of plants that provide public access
+                        - listitem [ref=e309]:
+                          - paragraph [ref=e310]: Gymnasiums (without spectator seating)
+                        - listitem [ref=e311]:
+                          - paragraph [ref=e312]: Indoor swimming pools (without spectator seating)
+                        - listitem [ref=e313]:
+                          - paragraph [ref=e314]: Indoor tennis courts (without spectator seating)
+                        - listitem [ref=e315]:
+                          - paragraph [ref=e316]: Lecture halls
+                        - listitem [ref=e317]:
+                          - paragraph [ref=e318]: Libraries
+                        - listitem [ref=e319]:
+                          - paragraph [ref=e320]: Museums
+                        - listitem [ref=e321]:
+                          - paragraph [ref=e322]: Places of religious worship
+                        - listitem [ref=e323]:
+                          - paragraph [ref=e324]: Pool and billiard parlors
+                        - listitem [ref=e325]:
+                          - paragraph [ref=e326]: Waiting areas in transportation terminals
+                  - generic [ref=e328]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "303.5 Assembly Group A-4." [level=3] [ref=e329]
+                    - generic [ref=e330]:
+                      - paragraph [ref=e331]: "Group A-4 occupancy includes assembly uses intended for viewing of indoor sporting events and activities with spectator seating, including but not limited to:"
+                      - list [ref=e333]:
+                        - listitem [ref=e334]:
+                          - paragraph [ref=e335]: Arenas
+                        - listitem [ref=e336]:
+                          - paragraph [ref=e337]: Skating rinks
+                        - listitem [ref=e338]:
+                          - paragraph [ref=e339]: Swimming pools
+                        - listitem [ref=e340]:
+                          - paragraph [ref=e341]: Tennis courts
+                  - generic [ref=e343]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "303.6 Assembly Group A-5." [level=3] [ref=e344]
+                    - generic [ref=e345]:
+                      - paragraph [ref=e346]: "Group A-5 occupancy includes assembly uses intended for participation in or viewing outdoor activities, including but not limited to:"
+                      - list [ref=e348]:
+                        - listitem [ref=e349]:
+                          - paragraph [ref=e350]: Amusement park structures
+                        - listitem [ref=e351]:
+                          - paragraph [ref=e352]: Bleachers
+                        - listitem [ref=e353]:
+                          - paragraph [ref=e354]: Grandstands
+                        - listitem [ref=e355]:
+                          - paragraph [ref=e356]: Stadiums
+                - generic [ref=e357]:
+                  - generic [ref=e358]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "SECTION 304 BUSINESS GROUP B" [level=2] [ref=e359]
+                  - generic [ref=e361]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "304.1 Business Group B." [level=3] [ref=e362]
+                    - generic [ref=e363]:
+                      - paragraph [ref=e364]: "Business Group B occupancy includes, among others, the use of a building or structure, or a portion thereof, for office, professional or service-type transactions, including storage of records and accounts. Business occupancies shall include, but not be limited to, the following:"
+                      - list [ref=e366]:
+                        - listitem [ref=e367]:
+                          - paragraph [ref=e368]: Airport traffic control towers
+                        - listitem [ref=e369]:
+                          - paragraph [ref=e370]: Ambulatory care facilities
+                        - listitem [ref=e371]:
+                          - paragraph [ref=e372]: Animal hospitals, kennels and pounds
+                        - listitem [ref=e373]:
+                          - paragraph [ref=e374]: Banks
+                        - listitem [ref=e375]:
+                          - paragraph [ref=e376]: Barber and beauty shops
+                        - listitem [ref=e377]:
+                          - paragraph [ref=e378]: Car wash
+                        - listitem [ref=e379]:
+                          - paragraph [ref=e380]: Civic administration
+                        - listitem [ref=e381]:
+                          - paragraph [ref=e382]: Clinic, outpatient
+                        - listitem [ref=e383]:
+                          - paragraph [ref=e384]: "Dry cleaning and laundries: pick-up and delivery stations and self-service"
+                        - listitem [ref=e385]:
+                          - paragraph [ref=e386]:
+                            - text: Educational occupancies for students above the 12th grade including
+                            - generic [ref=e387]: higher education laboratories
+                        - listitem [ref=e388]:
+                          - paragraph [ref=e389]:
+                            - text: Electronic data
+                            - insertion [ref=e390]: entry
+                        - listitem [ref=e391]:
+                          - paragraph [ref=e392]:
+                            - text: Food processing establishments and commercial kitchens not associated with restaurants, cafeterias and similar dining facilities not more than 2,500 square feet (232 m
+                            - superscript [ref=e393]: "2"
+                            - text: ) in area
+                        - listitem [ref=e394]:
+                          - paragraph [ref=e395]: "Laboratories: testing and research"
+                        - listitem "Technical code changes from previous edition of the I-Codes are shown in blue text" [ref=e396]:
+                          - paragraph [ref=e397]: Lithium-ion or lithium metal battery testing, research and development
+                        - listitem [ref=e398]:
+                          - paragraph [ref=e399]: Motor vehicle showrooms
+                        - listitem [ref=e400]:
+                          - paragraph [ref=e401]: Post offices
+                        - listitem [ref=e402]:
+                          - paragraph [ref=e403]: Print shops
+                        - listitem [ref=e404]:
+                          - paragraph [ref=e405]: Professional services (architects, attorneys, dentists, physicians, engineers, etc.)
+                        - listitem [ref=e406]:
+                          - paragraph [ref=e407]: Radio and television stations
+                        - listitem [ref=e408]:
+                          - paragraph [ref=e409]: Telephone exchanges
+                        - listitem [ref=e410]:
+                          - paragraph [ref=e411]: Training and skill development not in a school or academic program (this shall include, but not be limited to, tutoring centers, martial arts studios, gymnastics and similar uses regardless of the ages served, and where not classified as a Group A occupancy)
+                  - generic [ref=e413]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "304.2 Airport traffic control towers." [level=3] [ref=e414]
+                    - generic [ref=e415]: Airport traffic control towers shall comply with Section 412.2.
+                  - generic [ref=e417]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "304.3 Ambulatory care facilities." [level=3] [ref=e418]
+                    - generic [ref=e419]:
+                      - generic [ref=e420]: Ambulatory care facilities
+                      - text: shall comply with Section 422.
+                  - generic [ref=e422]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "304.4 Higher education laboratories." [level=3] [ref=e423]
+                    - generic [ref=e424]:
+                      - generic [ref=e425]: Higher education laboratories
+                      - text: shall comply with Section 428.
+                - generic [ref=e426]:
+                  - generic [ref=e427]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "SECTION 305 EDUCATIONAL GROUP E" [level=2] [ref=e428]
+                  - generic [ref=e429]:
+                    - generic [ref=e430]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "305.1 Educational Group E." [level=3] [ref=e431]
+                      - paragraph [ref=e432]: Educational Group E occupancy includes, among others, the use of a building or structure, or a portion thereof, by six or more persons at any one time for educational purposes through the 12th grade.
+                    - generic [ref=e434]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "305.1.1 Accessory to places of religious worship." [level=4] [ref=e435]
+                      - generic [ref=e436]: Religious educational rooms and religious auditoriums, which are accessory to places of religious worship in accordance with Section 303.1.4 and have occupant loads of less than 100 per room or space, shall be classified as Group A-3 occupancies.
+                  - generic [ref=e437]:
+                    - generic [ref=e438]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "305.2 Group E, day care facilities." [level=3] [ref=e439]
+                      - paragraph [ref=e440]:
+                        - text: This group includes buildings and structures or portions thereof occupied by more than five children older than 2
+                        - superscript [ref=e441]: "1"
+                        - text: /
+                        - subscript [ref=e442]: "2"
+                        - text: years of age who receive educational, supervision or personal care services for fewer than 24 hours per day.
+                    - generic [ref=e444]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "305.2.1 Within places of religious worship." [level=4] [ref=e445]
+                      - paragraph [ref=e446]: Rooms and spaces within places of religious worship providing such day care during religious functions shall be classified as part of the primary occupancy.
+                    - generic [ref=e448]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "305.2.2 Five or fewer children." [level=4] [ref=e449]
+                      - paragraph [ref=e450]: A facility having five or fewer children receiving such day care shall be classified as part of the primary occupancy.
+                    - generic [ref=e452]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "305.2.3 Five or fewer children in a dwelling unit." [level=4] [ref=e453]
+                      - generic [ref=e454]:
+                        - text: A facility such as the above within a dwelling unit and having five or fewer children receiving such day care shall be classified as a Group R-3 occupancy or shall comply with the
+                        - generic [ref=e455]: International Residential Code
+                        - text: .
+                  - generic [ref=e457]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "305.3 Storm shelters in Group E occupancies." [level=3] [ref=e458]
+                    - generic [ref=e459]:
+                      - generic [ref=e460]: Storm shelters
+                      - text: shall be provided for Group E occupancies where required by Section 423.5.
+                - generic [ref=e461]:
+                  - generic [ref=e462]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "SECTION 306 FACTORY GROUP F" [level=2] [ref=e463]
+                  - generic [ref=e465]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "306.1 Factory Industrial Group F." [level=3] [ref=e466]
+                    - generic [ref=e467]: Factory Industrial Group F occupancy includes, among others, the use of a building or structure, or a portion thereof, for assembling, disassembling, fabricating, finishing, manufacturing, packaging, repair or processing operations that are not classified as a Group H hazardous or Group S storage occupancy.
+                  - generic [ref=e468]:
+                    - generic [ref=e469]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "306.2 Moderate-hazard factory industrial, Group F-1." [level=3] [ref=e470]
+                      - generic [ref=e471]:
+                        - paragraph [ref=e472]: "Factory industrial uses that are not classified as Factory Industrial F-2 Low Hazard shall be classified as F-1 Moderate Hazard and shall include, but not be limited to, the following:"
+                        - list [ref=e474]:
+                          - listitem [ref=e475]:
+                            - paragraph [ref=e476]: Aircraft (manufacturing, not to include repair)
+                          - listitem [ref=e477]:
+                            - paragraph [ref=e478]: Appliances
+                          - listitem [ref=e479]:
+                            - paragraph [ref=e480]: Athletic equipment
+                          - listitem [ref=e481]:
+                            - paragraph [ref=e482]: Automobiles and other motor vehicles
+                          - listitem [ref=e483]:
+                            - paragraph [ref=e484]: Bakeries
+                          - listitem [ref=e485]:
+                            - paragraph [ref=e486]:
+                              - text: "Beverages: over"
+                              - insertion [ref=e487]: 20-percent
+                              - text: alcohol content
+                          - listitem [ref=e488]:
+                            - paragraph [ref=e489]: Bicycles
+                          - listitem [ref=e490]:
+                            - paragraph [ref=e491]: Boats
+                          - listitem [ref=e492]:
+                            - paragraph [ref=e493]: Brooms or brushes
+                          - listitem [ref=e494]:
+                            - paragraph [ref=e495]: Business machines
+                          - listitem [ref=e496]:
+                            - paragraph [ref=e497]: Cameras and photo equipment
+                          - listitem [ref=e498]:
+                            - paragraph [ref=e499]: Canvas or similar fabric
+                          - listitem [ref=e500]:
+                            - paragraph [ref=e501]: Carpets and rugs (includes cleaning)
+                          - listitem [ref=e502]:
+                            - paragraph [ref=e503]: Clothing
+                          - listitem [ref=e504]:
+                            - paragraph [ref=e505]: Construction and agricultural machinery
+                          - listitem [ref=e506]:
+                            - paragraph [ref=e507]: Disinfectants
+                          - listitem [ref=e508]:
+                            - paragraph [ref=e509]: Dry cleaning and dyeing
+                          - listitem [ref=e510]:
+                            - paragraph [ref=e511]: Electric generation plants
+                          - listitem [ref=e512]:
+                            - paragraph [ref=e513]: Electronics
+                          - listitem [ref=e514]:
+                            - paragraph [ref=e515]: Energy storage systems (ESS) in dedicated use buildings
+                          - listitem "Technical code changes from previous edition of the I-Codes are shown in blue text" [ref=e516]:
+                            - paragraph [ref=e517]: Energy storage systems (ESS) and equipment containing lithium-ion or lithium metal batteries
+                          - listitem [ref=e518]:
+                            - paragraph [ref=e519]: Engines (including rebuilding)
+                          - listitem [ref=e520]:
+                            - paragraph [ref=e521]:
+                              - text: Food processing establishments and commercial kitchens not associated with restaurants, cafeterias and similar dining facilities more than 2,500 square feet (232 m
+                              - superscript [ref=e522]: "2"
+                              - text: ) in area
+                          - listitem [ref=e523]:
+                            - paragraph [ref=e524]: Furniture
+                          - listitem [ref=e525]:
+                            - paragraph [ref=e526]: Hemp products
+                          - listitem [ref=e527]:
+                            - paragraph [ref=e528]: Jute products
+                          - listitem [ref=e529]:
+                            - paragraph [ref=e530]: Laundries
+                          - listitem [ref=e531]:
+                            - paragraph [ref=e532]: Leather products
+                          - listitem "Technical code changes from previous edition of the I-Codes are shown in blue text" [ref=e533]:
+                            - paragraph [ref=e534]: Lithium-ion batteries
+                          - listitem [ref=e535]:
+                            - paragraph [ref=e536]: Machinery
+                          - listitem [ref=e537]:
+                            - paragraph [ref=e538]: Metals
+                          - listitem [ref=e539]:
+                            - paragraph [ref=e540]: Millwork (sash and door)
+                          - listitem [ref=e541]:
+                            - paragraph [ref=e542]: Motion pictures and television filming (without spectators)
+                          - listitem [ref=e543]:
+                            - paragraph [ref=e544]: Musical instruments
+                          - listitem [ref=e545]:
+                            - paragraph [ref=e546]: Optical goods
+                          - listitem [ref=e547]:
+                            - paragraph [ref=e548]: Paper mills or products
+                          - listitem [ref=e549]:
+                            - paragraph [ref=e550]: Photographic film
+                          - listitem [ref=e551]:
+                            - paragraph [ref=e552]: Plastic products
+                          - listitem [ref=e553]:
+                            - paragraph [ref=e554]: Printing or publishing
+                          - listitem [ref=e555]:
+                            - paragraph [ref=e556]: Recreational vehicles
+                          - listitem [ref=e557]:
+                            - paragraph [ref=e558]: Refuse incineration
+                          - listitem [ref=e559]:
+                            - paragraph [ref=e560]: Shoes
+                          - listitem [ref=e561]:
+                            - paragraph [ref=e562]: Soaps and detergents
+                          - listitem [ref=e563]:
+                            - paragraph [ref=e564]: Textiles
+                          - listitem [ref=e565]:
+                            - paragraph [ref=e566]: Tobacco
+                          - listitem [ref=e567]:
+                            - paragraph [ref=e568]: Trailers
+                          - listitem [ref=e569]:
+                            - paragraph [ref=e570]: Upholstering
+                          - listitem "Technical code changes from previous edition of the I-Codes are shown in blue text" [ref=e571]:
+                            - paragraph [ref=e572]: Vehicles powered by lithium-ion or lithium metal batteries
+                          - listitem [ref=e573]:
+                            - paragraph [ref=e574]: Water/sewer treatment facilities
+                          - listitem [ref=e575]:
+                            - paragraph [ref=e576]: Wood; distillation
+                          - listitem [ref=e577]:
+                            - paragraph [ref=e578]: Woodworking (cabinet)
+                    - generic [ref=e580]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "306.2.1 Aircraft manufacturing facilities." [level=4] [ref=e581]
+                      - generic [ref=e582]: Aircraft manufacturing facilities shall comply with Section 412.6.
+                  - generic [ref=e584]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "306.3 Low-hazard factory industrial, Group F-2." [level=3] [ref=e585]
+                    - generic [ref=e586]:
+                      - paragraph [ref=e587]: "Factory industrial uses that involve the fabrication or manufacturing of noncombustible materials that during finishing, packing or processing do not involve a significant fire hazard shall be classified as Group F-2 occupancies and shall include, but not be limited to, the following:"
+                      - list [ref=e589]:
+                        - listitem [ref=e590]:
+                          - paragraph [ref=e591]:
+                            - text: "Beverages: up to and including"
+                            - insertion [ref=e592]: 20-percent
+                            - text: alcohol content
+                        - listitem [ref=e593]:
+                          - paragraph [ref=e594]: Brick and masonry
+                        - listitem [ref=e595]:
+                          - paragraph [ref=e596]: Ceramic products
+                        - listitem [ref=e597]:
+                          - paragraph [ref=e598]: Foundries
+                        - listitem [ref=e599]:
+                          - paragraph [ref=e600]: Glass products
+                        - listitem [ref=e601]:
+                          - paragraph [ref=e602]: Gypsum
+                        - listitem [ref=e603]:
+                          - paragraph [ref=e604]: Ice
+                        - listitem [ref=e605]:
+                          - paragraph [ref=e606]: Metal products (fabrication and assembly)
+                - generic [ref=e607]:
+                  - generic [ref=e608]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "SECTION 307 HIGH-HAZARD GROUP H" [level=2] [ref=e609]
+                  - generic [ref=e610]:
+                    - generic [ref=e611]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "[F] 307.1 High-hazard Group H." [level=3] [ref=e612]
+                      - generic [ref=e613]:
+                        - text: High-hazard Group H occupancy includes, among others, the use of a building or structure, or a portion thereof, that involves the manufacturing, processing, generation or storage of materials that constitute a physical or health hazard in quantities in excess of those allowed in control areas complying with Section 414, based on the maximum allowable quantity limits for control areas set forth in Tables 307.1(1) and 307.1(2). Hazardous occupancies are classified in Groups H-1, H-2, H-3, H-4 and H-5 and shall be in accordance with this section, the requirements of Section 415 and the
+                        - generic [ref=e614]: International Fire Code
+                        - text: .
+                        - generic [ref=e615]: Hazardous materials
+                        - text: stored or used on top of roofs or canopies shall be classified as
+                        - insertion [ref=e616]: rooftop
+                        - text: storage or use and shall comply with the
+                        - generic [ref=e617]: International Fire Code
+                        - text: .
+                    - figure [ref=e618]:
+                      - generic [ref=e619]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - generic [ref=e620]:
+                          - paragraph [ref=e621]: "[F]TABLE 307.1(1)"
+                          - paragraph [ref=e622]:
+                            - text: MAXIMUM ALLOWABLE QUANTITY PER CONTROL AREA OF HAZARDOUS MATERIALS POSING A PHYSICAL HAZARD
+                            - superscript [ref=e623]:
+                              - text: a,
+                              - insertion [ref=e624]: c, i, l, m
+                        - table [ref=e625]:
+                          - rowgroup [ref=e626]:
+                            - row [ref=e627]:
+                              - cell "MATERIAL" [ref=e628]
+                              - cell "CLASS" [ref=e629]
+                              - cell "GROUP WHEN THE MAXIMUM ALLOWABLE QUANTITY IS EXCEEDED" [ref=e630]
+                              - cell [ref=e631]:
+                                - generic [ref=e632]:
+                                  - text: STORAGE
+                                  - superscript [ref=e633]: b
+                              - cell [ref=e634]:
+                                - generic [ref=e635]:
+                                  - text: USE-CLOSED SYSTEMS
+                                  - superscript [ref=e636]: b
+                              - cell [ref=e637]:
+                                - generic [ref=e638]:
+                                  - text: USE-OPEN SYSTEMS
+                                  - superscript [ref=e639]: b
+                            - row [ref=e640]:
+                              - cell "Solid pounds (cubic feet)" [ref=e641]
+                              - cell "Liquid gallons (pounds)" [ref=e642]
+                              - cell "Gas (cubic feet at NTP)" [ref=e643]
+                              - cell "Solid pounds (cubic feet)" [ref=e644]
+                              - cell "Liquid gallons (pounds)" [ref=e645]
+                              - cell "Gas (cubic feet at NTP)" [ref=e646]
+                              - cell "Solid pounds (cubic feet)" [ref=e647]
+                              - cell "Liquid gallons (pounds)" [ref=e648]
+                            - row [ref=e649]:
+                              - cell "Combustible dust" [ref=e650]
+                              - cell "NA" [ref=e651]
+                              - cell "H-2" [ref=e652]
+                              - cell [ref=e653]:
+                                - text: See Note
+                                - insertion [ref=e654]: o
+                              - cell "NA" [ref=e655]
+                              - cell "NA" [ref=e656]
+                              - cell [ref=e657]:
+                                - text: See Note
+                                - insertion [ref=e658]: o
+                              - cell "NA" [ref=e659]
+                              - cell "NA" [ref=e660]
+                              - cell [ref=e661]:
+                                - text: See Note
+                                - insertion [ref=e662]: o
+                              - cell "NA" [ref=e663]
+                            - row [ref=e664]:
+                              - cell [ref=e665]:
+                                - text: Combustible fiber
+                                - insertion [ref=e666]:
+                                  - superscript [ref=e667]: o
+                              - cell "Loose" [ref=e668]
+                              - cell "H-3" [ref=e669]
+                              - cell "(100)" [ref=e670]
+                              - cell "NA" [ref=e671]
+                              - cell "NA" [ref=e672]
+                              - cell "(100)" [ref=e673]
+                              - cell "NA" [ref=e674]
+                              - cell "NA" [ref=e675]
+                              - cell "(20)" [ref=e676]
+                              - cell "NA" [ref=e677]
+                            - row [ref=e678]:
+                              - cell "Baled" [ref=e679]
+                              - cell "(1,000)" [ref=e680]
+                              - cell "(1,000)" [ref=e681]
+                              - cell "(200)" [ref=e682]
+                            - row [ref=e683]:
+                              - cell [ref=e684]:
+                                - text: Combustible liquid
+                                - superscript [ref=e685]:
+                                  - insertion [ref=e686]: "n"
+                              - cell "II" [ref=e687]
+                              - cell "H-2 or H-3" [ref=e688]
+                              - cell "NA" [ref=e689]
+                              - cell [ref=e690]:
+                                - text: "120"
+                                - superscript [ref=e691]: d, e
+                              - cell "NA" [ref=e692]
+                              - cell "NA" [ref=e693]
+                              - cell [ref=e694]:
+                                - text: "120"
+                                - superscript [ref=e695]: d
+                              - cell "NA" [ref=e696]
+                              - cell "NA" [ref=e697]
+                              - cell [ref=e698]:
+                                - text: "30"
+                                - superscript [ref=e699]: d
+                            - row [ref=e700]:
+                              - cell "IIIA" [ref=e701]
+                              - cell "H-2 or H-3" [ref=e702]
+                              - cell [ref=e703]:
+                                - text: "330"
+                                - superscript [ref=e704]: d, e
+                              - cell [ref=e705]:
+                                - text: "330"
+                                - superscript [ref=e706]: d
+                              - cell [ref=e707]:
+                                - text: "80"
+                                - superscript [ref=e708]: d
+                            - row [ref=e709]:
+                              - cell "IIIB" [ref=e710]
+                              - cell "NA" [ref=e711]
+                              - cell [ref=e712]:
+                                - text: 13,200
+                                - superscript [ref=e713]: e, f
+                              - cell [ref=e714]:
+                                - text: 13,200
+                                - superscript [ref=e715]: f
+                              - cell [ref=e716]:
+                                - text: 3,300
+                                - superscript [ref=e717]: f
+                            - row [ref=e718]:
+                              - cell "Cryogenic flammable" [ref=e719]
+                              - cell "NA" [ref=e720]
+                              - cell "H-2" [ref=e721]
+                              - cell "NA" [ref=e722]
+                              - cell [ref=e723]:
+                                - text: "45"
+                                - superscript [ref=e724]: d
+                              - cell "NA" [ref=e725]
+                              - cell "NA" [ref=e726]
+                              - cell [ref=e727]:
+                                - text: "45"
+                                - superscript [ref=e728]: d
+                              - cell "NA" [ref=e729]
+                              - cell "NA" [ref=e730]
+                              - cell [ref=e731]:
+                                - text: "10"
+                                - superscript [ref=e732]: d
+                            - row [ref=e733]:
+                              - cell "Cryogenic inert" [ref=e734]
+                              - cell "NA" [ref=e735]
+                              - cell "NA" [ref=e736]
+                              - cell "NA" [ref=e737]
+                              - cell "NA" [ref=e738]
+                              - cell "NL" [ref=e739]
+                              - cell "NA" [ref=e740]
+                              - cell "NA" [ref=e741]
+                              - cell "NL" [ref=e742]
+                              - cell "NA" [ref=e743]
+                              - cell "NA" [ref=e744]
+                            - row [ref=e745]:
+                              - cell "Cryogenic oxidizing" [ref=e746]
+                              - cell "NA" [ref=e747]
+                              - cell "H-3" [ref=e748]
+                              - cell "NA" [ref=e749]
+                              - cell [ref=e750]:
+                                - text: "45"
+                                - superscript [ref=e751]: d
+                              - cell "NA" [ref=e752]
+                              - cell "NA" [ref=e753]
+                              - cell [ref=e754]:
+                                - text: "45"
+                                - superscript [ref=e755]: d
+                              - cell "NA" [ref=e756]
+                              - cell "NA" [ref=e757]
+                              - cell [ref=e758]:
+                                - text: "10"
+                                - superscript [ref=e759]: d
+                            - row [ref=e760]:
+                              - cell "Explosives" [ref=e761]
+                              - cell "Division 1.1" [ref=e762]
+                              - cell "H-1" [ref=e763]
+                              - cell [ref=e764]:
+                                - text: "1"
+                                - superscript [ref=e765]: e, g
+                              - cell [ref=e766]:
+                                - text: (1)
+                                - superscript [ref=e767]: e, g
+                              - cell "NA" [ref=e768]
+                              - cell [ref=e769]:
+                                - text: "0.25"
+                                - superscript [ref=e770]: g
+                              - cell [ref=e771]:
+                                - text: (0.25)
+                                - superscript [ref=e772]: g
+                              - cell "NA" [ref=e773]
+                              - cell [ref=e774]:
+                                - text: "0.25"
+                                - superscript [ref=e775]: g
+                              - cell [ref=e776]:
+                                - text: (0.25)
+                                - superscript [ref=e777]: g
+                            - row [ref=e778]:
+                              - cell "Division 1.2" [ref=e779]
+                              - cell "H-1" [ref=e780]
+                              - cell [ref=e781]:
+                                - text: "1"
+                                - superscript [ref=e782]: e, g
+                              - cell [ref=e783]:
+                                - text: (1)
+                                - superscript [ref=e784]: e, g
+                              - cell [ref=e785]:
+                                - text: "0.25"
+                                - superscript [ref=e786]: g
+                              - cell [ref=e787]:
+                                - text: (0.25)
+                                - superscript [ref=e788]: g
+                              - cell [ref=e789]:
+                                - text: "0.25"
+                                - superscript [ref=e790]: g
+                              - cell [ref=e791]:
+                                - text: (0.25)
+                                - superscript [ref=e792]: g
+                            - row [ref=e793]:
+                              - cell "Division 1.3" [ref=e794]
+                              - cell "H-1 or H-2" [ref=e795]
+                              - cell [ref=e796]:
+                                - text: "5"
+                                - superscript [ref=e797]: e, g
+                              - cell [ref=e798]:
+                                - text: (5)
+                                - superscript [ref=e799]: e, g
+                              - cell [ref=e800]:
+                                - text: "1"
+                                - superscript [ref=e801]: g
+                              - cell [ref=e802]:
+                                - text: (1)
+                                - superscript [ref=e803]: g
+                              - cell [ref=e804]:
+                                - text: "1"
+                                - superscript [ref=e805]: g
+                              - cell [ref=e806]:
+                                - text: (1)
+                                - superscript [ref=e807]: g
+                            - row [ref=e808]:
+                              - cell "Division 1.4" [ref=e809]
+                              - cell "H-3" [ref=e810]
+                              - cell [ref=e811]:
+                                - text: "50"
+                                - superscript [ref=e812]: e, g
+                              - cell [ref=e813]:
+                                - text: (50)
+                                - superscript [ref=e814]: e, g
+                              - cell [ref=e815]:
+                                - text: "50"
+                                - superscript [ref=e816]: g
+                              - cell [ref=e817]:
+                                - text: (50)
+                                - superscript [ref=e818]: g
+                              - cell "NA" [ref=e819]
+                              - cell "NA" [ref=e820]
+                            - row [ref=e821]:
+                              - cell "Division 1.4G" [ref=e822]
+                              - cell "H-3" [ref=e823]
+                              - cell [ref=e824]:
+                                - text: "125"
+                                - superscript [ref=e825]:
+                                  - text: e,
+                                  - insertion [ref=e826]: k
+                              - cell "NA" [ref=e827]
+                              - cell "NA" [ref=e828]
+                              - cell "NA" [ref=e829]
+                              - cell "NA" [ref=e830]
+                              - cell "NA" [ref=e831]
+                            - row [ref=e832]:
+                              - cell "Division 1.5" [ref=e833]
+                              - cell "H-1" [ref=e834]
+                              - cell [ref=e835]:
+                                - text: "1"
+                                - superscript [ref=e836]: e, g
+                              - cell [ref=e837]:
+                                - text: (1)
+                                - superscript [ref=e838]: e, g
+                              - cell [ref=e839]:
+                                - text: "0.25"
+                                - superscript [ref=e840]: g
+                              - cell [ref=e841]:
+                                - text: (0.25)
+                                - superscript [ref=e842]: g
+                              - cell [ref=e843]:
+                                - text: "0.25"
+                                - superscript [ref=e844]: g
+                              - cell [ref=e845]:
+                                - text: (0.25)
+                                - superscript [ref=e846]: g
+                            - row [ref=e847]:
+                              - cell "Division 1.6" [ref=e848]
+                              - cell "H-1" [ref=e849]
+                              - cell [ref=e850]:
+                                - text: "1"
+                                - superscript [ref=e851]: e, g
+                              - cell "NA" [ref=e852]
+                              - cell "NA" [ref=e853]
+                              - cell "NA" [ref=e854]
+                              - cell "NA" [ref=e855]
+                              - cell "NA" [ref=e856]
+                            - row [ref=e857]:
+                              - cell "Flammable gas" [ref=e858]
+                              - cell "Gaseous" [ref=e859]
+                              - cell "H-2" [ref=e860]
+                              - cell "NA" [ref=e861]
+                              - cell "NA" [ref=e862]
+                              - cell [ref=e863]
+                              - cell "NA" [ref=e864]
+                              - cell "NA" [ref=e865]
+                              - cell [ref=e866]
+                              - cell "NA" [ref=e867]
+                              - cell "NA" [ref=e868]
+                            - row [ref=e869]:
+                              - cell [ref=e870]:
+                                - insertion [ref=e871]:
+                                  - text: 1A and 1B (High BV)
+                                  - superscript [ref=e872]: p
+                              - cell [ref=e873]:
+                                - text: 1,000
+                                - superscript [ref=e874]: d, e
+                              - cell [ref=e875]:
+                                - text: 1,000
+                                - superscript [ref=e876]: d, e
+                            - row [ref=e877]:
+                              - cell [ref=e878]:
+                                - insertion [ref=e879]:
+                                  - text: 1B (Low BV)
+                                  - superscript [ref=e880]: p
+                              - cell [ref=e881]:
+                                - insertion [ref=e882]:
+                                  - text: 162,500
+                                  - superscript [ref=e883]: d, e
+                              - cell [ref=e884]:
+                                - insertion [ref=e885]:
+                                  - text: 162,500
+                                  - superscript [ref=e886]: d, e
+                            - row [ref=e887]:
+                              - cell "Liquefied" [ref=e888]
+                              - cell [ref=e889]
+                              - cell "NA" [ref=e890]
+                              - cell [ref=e891]
+                              - cell "NA" [ref=e892]
+                            - row [ref=e893]:
+                              - cell [ref=e894]:
+                                - insertion [ref=e895]:
+                                  - text: 1A and 1B (High BV)
+                                  - superscript [ref=e896]: p
+                              - cell [ref=e897]:
+                                - text: (150)
+                                - superscript [ref=e898]: d, e
+                              - cell [ref=e899]:
+                                - text: (150)
+                                - superscript [ref=e900]: d, e
+                            - row [ref=e901]:
+                              - cell [ref=e902]:
+                                - insertion [ref=e903]:
+                                  - text: 1B (Low BV)
+                                  - superscript [ref=e904]: p
+                              - cell [ref=e905]:
+                                - insertion [ref=e906]:
+                                  - text: (10,000)
+                                  - superscript [ref=e907]: d, e
+                              - cell [ref=e908]:
+                                - insertion [ref=e909]:
+                                  - text: (10,000)
+                                  - superscript [ref=e910]: d, e
+                            - row [ref=e911]:
+                              - cell [ref=e912]:
+                                - text: Flammable liquid
+                                - insertion [ref=e913]:
+                                  - superscript [ref=e914]: "n"
+                              - cell "IA" [ref=e915]
+                              - cell "H-2 or H-3" [ref=e916]
+                              - cell "NA" [ref=e917]
+                              - cell [ref=e918]:
+                                - text: "30"
+                                - superscript [ref=e919]: d, e
+                              - cell "NA" [ref=e920]
+                              - cell "NA" [ref=e921]
+                              - cell [ref=e922]:
+                                - text: "30"
+                                - superscript [ref=e923]: d
+                              - cell "NA" [ref=e924]
+                              - cell "NA" [ref=e925]
+                              - cell [ref=e926]:
+                                - text: "10"
+                                - superscript [ref=e927]: d
+                            - row [ref=e928]:
+                              - cell "IB and IC" [ref=e929]
+                              - cell [ref=e930]:
+                                - text: "120"
+                                - superscript [ref=e931]: d, e
+                              - cell [ref=e932]:
+                                - text: "120"
+                                - superscript [ref=e933]: d
+                              - cell [ref=e934]:
+                                - text: "30"
+                                - superscript [ref=e935]: d
+                            - row [ref=e936]:
+                              - cell [ref=e937]:
+                                - text: Flammable liquid, combination (IA, IB, IC)
+                                - insertion [ref=e938]:
+                                  - superscript [ref=e939]: "n"
+                              - cell "NA" [ref=e940]
+                              - cell "H-2 or H-3" [ref=e941]
+                              - cell "NA" [ref=e942]
+                              - cell [ref=e943]:
+                                - text: "120"
+                                - superscript [ref=e944]: d, e, h
+                              - cell "NA" [ref=e945]
+                              - cell "NA" [ref=e946]
+                              - cell [ref=e947]:
+                                - text: "120"
+                                - superscript [ref=e948]: d, h
+                              - cell "NA" [ref=e949]
+                              - cell "NA" [ref=e950]
+                              - cell [ref=e951]:
+                                - text: "30"
+                                - superscript [ref=e952]: d, h
+                            - row [ref=e953]:
+                              - cell "Flammable solid" [ref=e954]
+                              - cell "NA" [ref=e955]
+                              - cell "H-3" [ref=e956]
+                              - cell [ref=e957]:
+                                - text: "125"
+                                - superscript [ref=e958]: d, e
+                              - cell "NA" [ref=e959]
+                              - cell "NA" [ref=e960]
+                              - cell [ref=e961]:
+                                - text: "125"
+                                - superscript [ref=e962]: d
+                              - cell "NA" [ref=e963]
+                              - cell "NA" [ref=e964]
+                              - cell [ref=e965]:
+                                - text: "25"
+                                - superscript [ref=e966]: d
+                              - cell "NA" [ref=e967]
+                            - row [ref=e968]:
+                              - cell "Inert gas" [ref=e969]
+                              - cell "Gaseous" [ref=e970]
+                              - cell "NA" [ref=e971]
+                              - cell "NA" [ref=e972]
+                              - cell "NA" [ref=e973]
+                              - cell "NL" [ref=e974]
+                              - cell "NA" [ref=e975]
+                              - cell "NA" [ref=e976]
+                              - cell "NL" [ref=e977]
+                              - cell "NA" [ref=e978]
+                              - cell "NA" [ref=e979]
+                            - row [ref=e980]:
+                              - cell "Liquefied" [ref=e981]
+                              - cell "NA" [ref=e982]
+                              - cell "NA" [ref=e983]
+                              - cell "NA" [ref=e984]
+                              - cell "NL" [ref=e985]
+                              - cell "NA" [ref=e986]
+                              - cell "NA" [ref=e987]
+                              - cell "NL" [ref=e988]
+                              - cell "NA" [ref=e989]
+                              - cell "NA" [ref=e990]
+                            - row [ref=e991]:
+                              - cell "Organic peroxide" [ref=e992]
+                              - cell "UD" [ref=e993]
+                              - cell "H-1" [ref=e994]
+                              - cell [ref=e995]:
+                                - text: "1"
+                                - superscript [ref=e996]: e, g
+                              - cell [ref=e997]:
+                                - text: (1)
+                                - superscript [ref=e998]: e, g
+                              - cell "NA" [ref=e999]
+                              - cell [ref=e1000]:
+                                - text: "0.25"
+                                - superscript [ref=e1001]: g
+                              - cell [ref=e1002]:
+                                - text: (0.25)
+                                - superscript [ref=e1003]: g
+                              - cell "NA" [ref=e1004]
+                              - cell [ref=e1005]:
+                                - text: "0.25"
+                                - superscript [ref=e1006]: g
+                              - cell [ref=e1007]:
+                                - text: (0.25)
+                                - superscript [ref=e1008]: g
+                            - row [ref=e1009]:
+                              - cell "I" [ref=e1010]
+                              - cell "H-2" [ref=e1011]
+                              - cell [ref=e1012]:
+                                - text: "5"
+                                - superscript [ref=e1013]: d, e
+                              - cell [ref=e1014]:
+                                - text: (5)
+                                - superscript [ref=e1015]: d, e
+                              - cell [ref=e1016]:
+                                - text: "1"
+                                - superscript [ref=e1017]: d
+                              - cell [ref=e1018]:
+                                - text: (1)
+                                - superscript [ref=e1019]: d
+                              - cell [ref=e1020]:
+                                - text: "1"
+                                - superscript [ref=e1021]: d
+                              - cell [ref=e1022]:
+                                - text: (1)
+                                - superscript [ref=e1023]: d
+                            - row [ref=e1024]:
+                              - cell "II" [ref=e1025]
+                              - cell "H-3" [ref=e1026]
+                              - cell [ref=e1027]:
+                                - text: "50"
+                                - superscript [ref=e1028]: d, e
+                              - cell [ref=e1029]:
+                                - text: (50)
+                                - superscript [ref=e1030]: d, e
+                              - cell [ref=e1031]:
+                                - text: "50"
+                                - superscript [ref=e1032]: d
+                              - cell [ref=e1033]:
+                                - text: (50)
+                                - superscript [ref=e1034]: d
+                              - cell [ref=e1035]:
+                                - text: "10"
+                                - superscript [ref=e1036]: d
+                              - cell [ref=e1037]:
+                                - text: (10)
+                                - superscript [ref=e1038]: d
+                            - row [ref=e1039]:
+                              - cell "III" [ref=e1040]
+                              - cell "H-3" [ref=e1041]
+                              - cell [ref=e1042]:
+                                - text: "125"
+                                - superscript [ref=e1043]: d, e
+                              - cell [ref=e1044]:
+                                - text: (125)
+                                - superscript [ref=e1045]: d, e
+                              - cell [ref=e1046]:
+                                - text: "125"
+                                - superscript [ref=e1047]: d
+                              - cell [ref=e1048]:
+                                - text: (125)
+                                - superscript [ref=e1049]: d
+                              - cell [ref=e1050]:
+                                - text: "25"
+                                - superscript [ref=e1051]: d
+                              - cell [ref=e1052]:
+                                - text: (25)
+                                - superscript [ref=e1053]: d
+                            - row [ref=e1054]:
+                              - cell "IV" [ref=e1055]
+                              - cell "NA" [ref=e1056]
+                              - cell "NL" [ref=e1057]
+                              - cell "NL" [ref=e1058]
+                              - cell "NL" [ref=e1059]
+                              - cell "NL" [ref=e1060]
+                              - cell "NL" [ref=e1061]
+                              - cell "NL" [ref=e1062]
+                            - row [ref=e1063]:
+                              - cell "V" [ref=e1064]
+                              - cell "NA" [ref=e1065]
+                              - cell "NL" [ref=e1066]
+                              - cell "NL" [ref=e1067]
+                              - cell "NL" [ref=e1068]
+                              - cell "NL" [ref=e1069]
+                              - cell "NL" [ref=e1070]
+                              - cell "NL" [ref=e1071]
+                            - row [ref=e1072]:
+                              - cell "Oxidizer" [ref=e1073]
+                              - cell "4" [ref=e1074]
+                              - cell "H-1" [ref=e1075]
+                              - cell [ref=e1076]:
+                                - text: "1"
+                                - superscript [ref=e1077]: g
+                              - cell [ref=e1078]:
+                                - text: (1)
+                                - superscript [ref=e1079]: e, g
+                              - cell "NA" [ref=e1080]
+                              - cell [ref=e1081]:
+                                - text: "0.25"
+                                - superscript [ref=e1082]: g
+                              - cell [ref=e1083]:
+                                - text: (0.25)
+                                - superscript [ref=e1084]: g
+                              - cell "NA" [ref=e1085]
+                              - cell [ref=e1086]:
+                                - text: "0.25"
+                                - superscript [ref=e1087]: g
+                              - cell [ref=e1088]:
+                                - text: (0.25)
+                                - superscript [ref=e1089]: g
+                            - row [ref=e1090]:
+                              - cell [ref=e1091]:
+                                - text: "3"
+                                - superscript [ref=e1092]:
+                                  - insertion [ref=e1093]: j
+                              - cell "H-2 or H-3" [ref=e1094]
+                              - cell [ref=e1095]:
+                                - text: "10"
+                                - superscript [ref=e1096]: d, e
+                              - cell [ref=e1097]:
+                                - text: (10)
+                                - superscript [ref=e1098]: d, e
+                              - cell [ref=e1099]:
+                                - text: "2"
+                                - superscript [ref=e1100]: d
+                              - cell [ref=e1101]:
+                                - text: (2)
+                                - superscript [ref=e1102]: d
+                              - cell [ref=e1103]:
+                                - text: "2"
+                                - superscript [ref=e1104]: d
+                              - cell [ref=e1105]:
+                                - text: (2)
+                                - superscript [ref=e1106]: d
+                            - row [ref=e1107]:
+                              - cell "2" [ref=e1108]
+                              - cell "H-3" [ref=e1109]
+                              - cell [ref=e1110]:
+                                - text: "250"
+                                - superscript [ref=e1111]: d, e
+                              - cell [ref=e1112]:
+                                - text: (250)
+                                - superscript [ref=e1113]: d, e
+                              - cell [ref=e1114]:
+                                - text: "250"
+                                - superscript [ref=e1115]: d
+                              - cell [ref=e1116]:
+                                - text: (250)
+                                - superscript [ref=e1117]: d
+                              - cell [ref=e1118]:
+                                - text: "50"
+                                - superscript [ref=e1119]: d
+                              - cell [ref=e1120]:
+                                - text: (50)
+                                - superscript [ref=e1121]: d
+                            - row [ref=e1122]:
+                              - cell "1" [ref=e1123]
+                              - cell "NA" [ref=e1124]
+                              - cell [ref=e1125]:
+                                - text: 4,000
+                                - superscript [ref=e1126]: e, f
+                              - cell [ref=e1127]:
+                                - text: (4,000)
+                                - superscript [ref=e1128]: e, f
+                              - cell [ref=e1129]:
+                                - text: 4,000
+                                - superscript [ref=e1130]: f
+                              - cell [ref=e1131]:
+                                - text: (4,000)
+                                - superscript [ref=e1132]: f
+                              - cell [ref=e1133]:
+                                - text: 1,000
+                                - superscript [ref=e1134]: f
+                              - cell [ref=e1135]:
+                                - text: (1,000)
+                                - superscript [ref=e1136]: f
+                            - row [ref=e1137]:
+                              - cell "Oxidizing gas" [ref=e1138]
+                              - cell "Gaseous" [ref=e1139]
+                              - cell "H-3" [ref=e1140]
+                              - cell "NA" [ref=e1141]
+                              - cell "NA" [ref=e1142]
+                              - cell [ref=e1143]:
+                                - text: 1,500
+                                - superscript [ref=e1144]: d, e
+                              - cell "NA" [ref=e1145]
+                              - cell "NA" [ref=e1146]
+                              - cell [ref=e1147]:
+                                - text: 1,500
+                                - superscript [ref=e1148]: d,e
+                              - cell "NA" [ref=e1149]
+                              - cell "NA" [ref=e1150]
+                            - row [ref=e1151]:
+                              - cell "Liquefied" [ref=e1152]
+                              - cell [ref=e1153]:
+                                - text: (150)
+                                - superscript [ref=e1154]: d, e
+                              - cell "NA" [ref=e1155]
+                              - cell [ref=e1156]:
+                                - text: (150)
+                                - superscript [ref=e1157]: d,e
+                              - cell "NA" [ref=e1158]
+                            - row [ref=e1159]:
+                              - cell "Pyrophoric" [ref=e1160]
+                              - cell "NA" [ref=e1161]
+                              - cell "H-2" [ref=e1162]
+                              - cell [ref=e1163]:
+                                - text: "4"
+                                - superscript [ref=e1164]: e, g
+                              - cell [ref=e1165]:
+                                - text: (4)
+                                - superscript [ref=e1166]: e, g
+                              - cell [ref=e1167]:
+                                - text: "50"
+                                - superscript [ref=e1168]: e, g
+                              - cell [ref=e1169]:
+                                - text: "1"
+                                - superscript [ref=e1170]: g
+                              - cell [ref=e1171]:
+                                - text: (1)
+                                - superscript [ref=e1172]: g
+                              - cell [ref=e1173]:
+                                - text: "10"
+                                - superscript [ref=e1174]: e, g
+                              - cell "0" [ref=e1175]
+                              - cell "0" [ref=e1176]
+                            - row [ref=e1177]:
+                              - cell "Unstable (reactive)" [ref=e1178]
+                              - cell "4" [ref=e1179]
+                              - cell "H-1" [ref=e1180]
+                              - cell [ref=e1181]:
+                                - text: "1"
+                                - superscript [ref=e1182]: e, g
+                              - cell [ref=e1183]:
+                                - text: (1)
+                                - superscript [ref=e1184]: e, g
+                              - cell [ref=e1185]:
+                                - text: "10"
+                                - superscript [ref=e1186]: e, g
+                              - cell [ref=e1187]:
+                                - text: "0.25"
+                                - superscript [ref=e1188]: g
+                              - cell [ref=e1189]:
+                                - text: (0.25)
+                                - superscript [ref=e1190]: g
+                              - cell [ref=e1191]:
+                                - text: "2"
+                                - superscript [ref=e1192]: e, g
+                              - cell [ref=e1193]:
+                                - text: "0.25"
+                                - superscript [ref=e1194]: g
+                              - cell [ref=e1195]:
+                                - text: (0.25)
+                                - superscript [ref=e1196]: g
+                            - row [ref=e1197]:
+                              - cell "3" [ref=e1198]
+                              - cell "H-1 or H-2" [ref=e1199]
+                              - cell [ref=e1200]:
+                                - text: "5"
+                                - superscript [ref=e1201]: d, e
+                              - cell [ref=e1202]:
+                                - text: (5)
+                                - superscript [ref=e1203]: d, e
+                              - cell [ref=e1204]:
+                                - text: "50"
+                                - superscript [ref=e1205]: d, e
+                              - cell [ref=e1206]:
+                                - text: "1"
+                                - superscript [ref=e1207]: d
+                              - cell [ref=e1208]:
+                                - text: (1)
+                                - superscript [ref=e1209]: d
+                              - cell [ref=e1210]:
+                                - text: "10"
+                                - superscript [ref=e1211]: d, e
+                              - cell [ref=e1212]:
+                                - text: "1"
+                                - superscript [ref=e1213]: d
+                              - cell [ref=e1214]:
+                                - text: (1)
+                                - superscript [ref=e1215]: d
+                            - row [ref=e1216]:
+                              - cell "2" [ref=e1217]
+                              - cell "H-3" [ref=e1218]
+                              - cell [ref=e1219]:
+                                - text: "50"
+                                - superscript [ref=e1220]: d, e
+                              - cell [ref=e1221]:
+                                - text: (50)
+                                - superscript [ref=e1222]: d, e
+                              - cell [ref=e1223]:
+                                - text: "750"
+                                - superscript [ref=e1224]: d, e
+                              - cell [ref=e1225]:
+                                - text: "50"
+                                - superscript [ref=e1226]: d
+                              - cell [ref=e1227]:
+                                - text: (50)
+                                - superscript [ref=e1228]: d
+                              - cell [ref=e1229]:
+                                - text: "750"
+                                - superscript [ref=e1230]: d, e
+                              - cell [ref=e1231]:
+                                - text: "10"
+                                - superscript [ref=e1232]: d
+                              - cell [ref=e1233]:
+                                - text: (10)
+                                - superscript [ref=e1234]: d
+                            - row [ref=e1235]:
+                              - cell "1" [ref=e1236]
+                              - cell "NA" [ref=e1237]
+                              - cell "NL" [ref=e1238]
+                              - cell "NL" [ref=e1239]
+                              - cell "NL" [ref=e1240]
+                              - cell "NL" [ref=e1241]
+                              - cell "NL" [ref=e1242]
+                              - cell "NL" [ref=e1243]
+                              - cell "NL" [ref=e1244]
+                              - cell "NL" [ref=e1245]
+                            - row [ref=e1246]:
+                              - cell "Water reactive" [ref=e1247]
+                              - cell "3" [ref=e1248]
+                              - cell "H-2" [ref=e1249]
+                              - cell [ref=e1250]:
+                                - text: "5"
+                                - superscript [ref=e1251]: d, e
+                              - cell [ref=e1252]:
+                                - text: (5)
+                                - superscript [ref=e1253]: d, e
+                              - cell "NA" [ref=e1254]
+                              - cell [ref=e1255]:
+                                - text: "5"
+                                - superscript [ref=e1256]: d
+                              - cell [ref=e1257]:
+                                - text: (5)
+                                - superscript [ref=e1258]: d
+                              - cell "NA" [ref=e1259]
+                              - cell [ref=e1260]:
+                                - text: "1"
+                                - superscript [ref=e1261]: d
+                              - cell [ref=e1262]:
+                                - text: (1)
+                                - superscript [ref=e1263]: d
+                            - row [ref=e1264]:
+                              - cell "2" [ref=e1265]
+                              - cell "H-3" [ref=e1266]
+                              - cell [ref=e1267]:
+                                - text: "50"
+                                - superscript [ref=e1268]: d, e
+                              - cell [ref=e1269]:
+                                - text: (50)
+                                - superscript [ref=e1270]: d, e
+                              - cell [ref=e1271]:
+                                - text: "50"
+                                - superscript [ref=e1272]: d
+                              - cell [ref=e1273]:
+                                - text: (50)
+                                - superscript [ref=e1274]: d
+                              - cell [ref=e1275]:
+                                - text: "10"
+                                - superscript [ref=e1276]: d
+                              - cell [ref=e1277]:
+                                - text: (10)
+                                - superscript [ref=e1278]: d
+                            - row [ref=e1279]:
+                              - cell "1" [ref=e1280]
+                              - cell "NA" [ref=e1281]
+                              - cell "NL" [ref=e1282]
+                              - cell "NL" [ref=e1283]
+                              - cell "NL" [ref=e1284]
+                              - cell "NL" [ref=e1285]
+                              - cell "NL" [ref=e1286]
+                              - cell "NL" [ref=e1287]
+                        - generic [ref=e1288]:
+                          - paragraph [ref=e1289]:
+                            - text: "For SI: 1 cubic foot = 0.028 m"
+                            - superscript [ref=e1290]: "3"
+                            - text: ", 1 pound = 0.454 kg, 1 gallon = 3.785 L."
+                          - paragraph [ref=e1291]: NL = Not Limited; NA = Not Applicable; UD = Unclassified Detonable.
+                          - list [ref=e1294]:
+                            - listitem [ref=e1295]:
+                              - paragraph [ref=e1296]:
+                                - generic [ref=e1297]: a.
+                                - text: For use of control areas, see Section 414.2.
+                            - listitem [ref=e1298]:
+                              - paragraph [ref=e1299]:
+                                - generic [ref=e1300]: b.
+                                - text: The aggregate quantity in use and storage shall not exceed the
+                                - insertion [ref=e1301]: maximum allowable
+                                - text: quantity for storage
+                                - insertion [ref=e1302]: ", including applicable increases"
+                                - text: .
+                            - listitem [ref=e1303]:
+                              - paragraph [ref=e1304]:
+                                - generic [ref=e1305]: c.
+                                - insertion [ref=e1306]:
+                                  - text: For hazardous materials in Group B higher education laboratory occupancies, see Section 428
+                                  - generic "Technical code changes from previous edition of the I-Codes are shown in blue text"
+                                  - text: of this code and Chapter 38
+                                  - generic "Technical code changes from previous edition of the I-Codes are shown in blue text"
+                                  - text: of the International Fire Code.
+                            - listitem [ref=e1307]:
+                              - paragraph [ref=e1308]:
+                                - generic [ref=e1309]: ➡
+                            - listitem [ref=e1310]:
+                              - paragraph [ref=e1311]:
+                                - generic [ref=e1312]: d.
+                                - text: Maximum allowable quantities shall be increased 100 percent in buildings equipped throughout with an automatic sprinkler system in accordance with Section 903.3.1.1. Where Note e also applies, the increase for both notes shall be applied accumulatively.
+                            - listitem [ref=e1313]:
+                              - paragraph [ref=e1314]:
+                                - generic [ref=e1315]: e.
+                                - text: Maximum allowable quantities shall be increased 100 percent when stored in approved storage cabinets, day boxes, gas cabinets, gas rooms or exhausted enclosures or in listed safety cans in accordance with Section 5003.9.10 of the International Fire Code. Where Note d also applies, the increase for both notes shall be applied accumulatively.
+                            - listitem [ref=e1316]:
+                              - paragraph [ref=e1317]:
+                                - generic [ref=e1318]: f.
+                                - text: Quantities shall not be limited in a building equipped throughout with an automatic sprinkler system in accordance with Section 903.3.1.1.
+                            - listitem [ref=e1319]:
+                              - paragraph [ref=e1320]:
+                                - generic [ref=e1321]: g.
+                                - text: Allowed only in buildings equipped throughout with an automatic sprinkler system in accordance with Section 903.3.1.1.
+                            - listitem [ref=e1322]:
+                              - paragraph [ref=e1323]:
+                                - generic [ref=e1324]: h.
+                                - text: Containing not more than the maximum allowable quantity per control area of Class IA, IB or IC flammable liquids.
+                            - listitem [ref=e1325]:
+                              - paragraph [ref=e1326]:
+                                - generic [ref=e1327]: ➡
+                            - listitem [ref=e1328]:
+                              - paragraph [ref=e1329]:
+                                - generic [ref=e1330]:
+                                  - insertion [ref=e1331]: i
+                                  - text: .
+                                - text: Quantities in parentheses indicate quantity units in parentheses at the head of each column.
+                            - listitem [ref=e1332]:
+                              - paragraph [ref=e1333]:
+                                - generic [ref=e1334]:
+                                  - insertion [ref=e1335]: j
+                                  - text: .
+                                - text: A maximum quantity of 220 pounds of solid or 22 gallons of liquid Class 3 oxidizers is allowed when such materials are necessary for maintenance purposes, operation or sanitation of equipment when the storage containers and the manner of storage are approved.
+                            - listitem [ref=e1336]:
+                              - paragraph [ref=e1337]:
+                                - generic [ref=e1338]:
+                                  - insertion [ref=e1339]: k
+                                  - text: .
+                                - text: Net weight of the pyrotechnic composition of the fireworks. Where the net weight of the pyrotechnic composition of the fireworks is not known, 25 percent of the gross weight of the fireworks, including packaging, shall be used.
+                            - listitem [ref=e1340]:
+                              - paragraph [ref=e1341]:
+                                - generic [ref=e1342]:
+                                  - insertion [ref=e1343]: l
+                                  - text: .
+                                - text: For gallons of liquids, divide the amount in pounds by 10 in accordance with Section 5003.1.2 of the International Fire Code.
+                            - listitem [ref=e1344]:
+                              - paragraph [ref=e1345]:
+                                - generic [ref=e1346]:
+                                  - insertion [ref=e1347]: m
+                                  - text: .
+                                - text: For
+                                - insertion [ref=e1348]: oxidizers, unstable (reactive) materials, and water-reactive materials stored or displayed
+                                - text: in Group M
+                                - insertion [ref=e1349]: occupancies
+                                - insertion [ref=e1350]: or stored
+                                - text: in Group S occupancies
+                                - insertion [ref=e1351]:
+                                  - text: ", see Section 414.2.5.1"
+                                  - generic "Technical code changes from previous edition of the I-Codes are shown in blue text"
+                                  - text: .
+                            - listitem [ref=e1352]:
+                              - paragraph [ref=e1353]:
+                                - generic [ref=e1354]:
+                                  - insertion [ref=e1355]: "n"
+                                  - text: .
+                                - insertion [ref=e1356]:
+                                  - text: For flammable and combustible liquid storage in Group M occupancy wholesale and retail sales uses, see Section 414.2.5.2
+                                  - generic "Technical code changes from previous edition of the I-Codes are shown in blue text"
+                                  - text: .
+                            - listitem [ref=e1357]:
+                              - paragraph [ref=e1358]:
+                                - generic [ref=e1359]: ➡
+                            - listitem [ref=e1360]:
+                              - paragraph [ref=e1361]:
+                                - generic [ref=e1362]:
+                                  - insertion [ref=e1363]: o
+                                  - text: .
+                                - text: Where manufactured, generated or used in such a manner that the concentration and conditions create a fire or explosion hazard based on information prepared in accordance with Section 414.1.3.
+                            - listitem "Technical code changes from previous edition of the I-Codes are shown in blue text" [ref=e1364]:
+                              - paragraph [ref=e1365]:
+                                - generic [ref=e1366]: p.
+                                - text: “High BV” Category 1B flammable gas has a burning velocity greater than 3.9 inches per second (10 cm/s). "Low BV" Category 1B flammable gas has a burning velocity of 3.9 inches per second (10 cm/s) or less.
+                    - figure [ref=e1367]:
+                      - generic [ref=e1368]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - generic [ref=e1369]:
+                          - paragraph [ref=e1370]: "[F]TABLE 307.1(2)"
+                          - paragraph [ref=e1371]:
+                            - text: MAXIMUM ALLOWABLE QUANTITY PER CONTROL AREA OF HAZARDOUS MATERIALS POSING A HEALTH HAZARD
+                            - superscript [ref=e1372]: a, c, h, i
+                        - table [ref=e1373]:
+                          - rowgroup [ref=e1374]:
+                            - row [ref=e1375]:
+                              - cell "MATERIAL" [ref=e1376]
+                              - cell [ref=e1377]:
+                                - generic [ref=e1378]:
+                                  - text: STORAGE
+                                  - superscript [ref=e1379]: b
+                              - cell [ref=e1380]:
+                                - generic [ref=e1381]:
+                                  - text: USE-CLOSED SYSTEMS
+                                  - superscript [ref=e1382]: b
+                              - cell [ref=e1383]:
+                                - generic [ref=e1384]:
+                                  - text: USE-OPEN SYSTEMS
+                                  - superscript [ref=e1385]: b
+                            - row [ref=e1386]:
+                              - cell [ref=e1387]:
+                                - generic [ref=e1388]:
+                                  - text: Solid pounds
+                                  - superscript [ref=e1389]:
+                                    - text: d, e
+                                    - insertion [ref=e1390]: ", f"
+                              - cell [ref=e1391]:
+                                - generic [ref=e1392]:
+                                  - text: Liquid gallons (pounds)
+                                  - superscript [ref=e1393]:
+                                    - text: d, e
+                                    - insertion [ref=e1394]: ", f"
+                              - cell [ref=e1395]:
+                                - generic [ref=e1396]:
+                                  - text: Gas cubic feet at NTP (pounds)
+                                  - superscript [ref=e1397]: d
+                              - cell [ref=e1398]:
+                                - generic [ref=e1399]:
+                                  - text: Solid pounds
+                                  - superscript [ref=e1400]: d
+                              - cell [ref=e1401]:
+                                - generic [ref=e1402]:
+                                  - text: Liquid gallons (pounds)
+                                  - superscript [ref=e1403]: d
+                              - cell [ref=e1404]:
+                                - generic [ref=e1405]:
+                                  - text: Gas cubic feet at NTP (pounds)
+                                  - superscript [ref=e1406]: d
+                              - cell [ref=e1407]:
+                                - generic [ref=e1408]:
+                                  - text: Solid pounds
+                                  - superscript [ref=e1409]: d
+                              - cell [ref=e1410]:
+                                - generic [ref=e1411]:
+                                  - text: Liquid gallons (pounds)
+                                  - superscript [ref=e1412]: d
+                            - row [ref=e1413]:
+                              - cell "Corrosives" [ref=e1414]
+                              - cell "5,000" [ref=e1415]
+                              - cell "500" [ref=e1416]
+                              - cell [ref=e1417]:
+                                - text: Gaseous 810
+                                - superscript [ref=e1418]: e
+                              - cell "5,000" [ref=e1419]
+                              - cell "500" [ref=e1420]
+                              - cell [ref=e1421]:
+                                - text: Gaseous 810
+                                - superscript [ref=e1422]: e
+                              - cell "1,000" [ref=e1423]
+                              - cell "100" [ref=e1424]
+                            - row [ref=e1425]:
+                              - cell "Liquefied (150)" [ref=e1426]
+                              - cell "Liquefied (150)" [ref=e1427]
+                            - row [ref=e1428]:
+                              - cell "Highly Toxic" [ref=e1429]
+                              - cell "10" [ref=e1430]
+                              - cell "(10)" [ref=e1431]
+                              - cell [ref=e1432]:
+                                - text: Gaseous 20
+                                - superscript [ref=e1433]: g
+                              - cell "10" [ref=e1434]
+                              - cell "(10)" [ref=e1435]
+                              - cell [ref=e1436]:
+                                - text: Gaseous 20
+                                - superscript [ref=e1437]: g
+                              - cell "3" [ref=e1438]
+                              - cell "(3)" [ref=e1439]
+                            - row [ref=e1440]:
+                              - cell [ref=e1441]:
+                                - text: Liquefied (4)
+                                - superscript [ref=e1442]: g
+                              - cell [ref=e1443]:
+                                - text: Liquefied (4)
+                                - superscript [ref=e1444]: g
+                            - row [ref=e1445]:
+                              - cell "Toxic" [ref=e1446]
+                              - cell "500" [ref=e1447]
+                              - cell "(500)" [ref=e1448]
+                              - cell [ref=e1449]:
+                                - text: Gaseous 810
+                                - superscript [ref=e1450]: e
+                              - cell "500" [ref=e1451]
+                              - cell "(500)" [ref=e1452]
+                              - cell [ref=e1453]:
+                                - text: Gaseous 810
+                                - superscript [ref=e1454]: e
+                              - cell "125" [ref=e1455]
+                              - cell "(125)" [ref=e1456]
+                            - row [ref=e1457]:
+                              - cell [ref=e1458]:
+                                - text: Liquefied (150)
+                                - superscript [ref=e1459]: e
+                              - cell [ref=e1460]:
+                                - text: Liquefied (150)
+                                - superscript [ref=e1461]: e
+                        - generic [ref=e1462]:
+                          - paragraph [ref=e1463]:
+                            - text: "For SI: 1 cubic foot = 0.028 m"
+                            - superscript [ref=e1464]: "3"
+                            - text: ", 1 pound = 0.454 kg, 1 gallon = 3.785 L."
+                          - list [ref=e1467]:
+                            - listitem [ref=e1468]:
+                              - paragraph [ref=e1469]:
+                                - generic [ref=e1470]: a.
+                                - text: For use of control areas, see Section 414.2.
+                            - listitem [ref=e1471]:
+                              - paragraph [ref=e1472]:
+                                - generic [ref=e1473]: b.
+                                - text: The aggregate quantity in use and storage shall not exceed the
+                                - insertion [ref=e1474]: maximum allowable
+                                - text: quantity for storage
+                                - insertion [ref=e1475]: ", including applicable increases"
+                                - text: .
+                            - listitem [ref=e1476]:
+                              - paragraph [ref=e1477]:
+                                - generic [ref=e1478]: c.
+                                - insertion [ref=e1479]:
+                                  - text: For hazardous materials in Group B higher education laboratory occupancies, see Section 428
+                                  - generic "Technical code changes from previous edition of the I-Codes are shown in blue text"
+                                  - text: of this code and Chapter 38
+                                  - generic "Technical code changes from previous edition of the I-Codes are shown in blue text"
+                                  - text: of the International Fire Code.
+                            - listitem [ref=e1480]:
+                              - paragraph [ref=e1481]:
+                                - generic [ref=e1482]: ➡
+                            - listitem [ref=e1483]:
+                              - paragraph [ref=e1484]:
+                                - generic [ref=e1485]: d.
+                                - text: Maximum allowable quantities shall be increased 100 percent in buildings equipped throughout with an approved automatic sprinkler system in accordance with Section 903.3.1.1. Where Note e also applies, the increase for both notes shall be applied accumulatively.
+                            - listitem [ref=e1486]:
+                              - paragraph [ref=e1487]:
+                                - generic [ref=e1488]: e.
+                                - text: Maximum allowable quantities shall be increased 100 percent where stored in approved storage cabinets, gas cabinets or exhausted enclosures as specified in the
+                                - generic [ref=e1489]: International Fire Code
+                                - text: . Where Note d also applies, the increase for both notes shall be applied accumulatively.
+                            - listitem [ref=e1490]:
+                              - paragraph [ref=e1491]:
+                                - generic [ref=e1492]: f.
+                                - insertion [ref=e1493]:
+                                  - text: For corrosive, highly toxic and toxic materials stored or displayed in Group M occupancies or stored in Group S occupancies, see Section 414.2.5.1
+                                  - generic "Technical code changes from previous edition of the I-Codes are shown in blue text"
+                                  - text: .
+                            - listitem [ref=e1494]:
+                              - paragraph [ref=e1495]:
+                                - generic [ref=e1496]: g.
+                                - text: Allowed only where stored in approved exhausted gas cabinets or exhausted enclosures as specified in the
+                                - generic [ref=e1497]: International Fire Code
+                                - text: .
+                            - listitem [ref=e1498]:
+                              - paragraph [ref=e1499]:
+                                - generic [ref=e1500]: h.
+                                - text: Quantities in parentheses indicate quantity units in parentheses at the head of each column.
+                            - listitem [ref=e1501]:
+                              - paragraph [ref=e1502]:
+                                - generic [ref=e1503]: i.
+                                - text: For gallons of liquids, divide the amount in pounds by 10 in accordance with Section 5003.1.2 of the International Fire Code.
+                    - generic [ref=e1504]:
+                      - generic [ref=e1505]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading [level=4] [ref=e1506]:
+                          - text: "[F] 307.1.1"
+                          - generic [ref=e1507]:
+                            - insertion [ref=e1508]: Occupancy Exemptions
+                            - text: .
+                        - generic [ref=e1509]:
+                          - paragraph [ref=e1510]:
+                            - insertion [ref=e1511]:
+                              - text: Storage, use and handling of hazardous materials in accordance with Table 307.1.1
+                              - generic "Technical code changes from previous edition of the I-Codes are shown in blue text"
+                              - text: shall not be counted as contributing to Maximum Allowable Quantities and shall not cause classification of an occupancy to be Group H. Such storage, use and handling shall comply with applicable provisions of the
+                              - generic [ref=e1512]:
+                                - text: International Fire Code
+                                - generic "Technical code changes from previous edition of the I-Codes are shown in blue text"
+                              - text: .
+                          - list [ref=e1514]:
+                            - listitem [ref=e1515]:
+                              - paragraph [ref=e1516]:
+                                - generic [ref=e1517]: ➡
+                      - figure "Technical code changes from previous edition of the I-Codes are shown in blue text" [ref=e1518]:
+                        - generic [ref=e1519]:
+                          - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                          - generic [ref=e1520]:
+                            - paragraph [ref=e1521]: TABLE 307.1.1
+                            - paragraph [ref=e1522]:
+                              - insertion [ref=e1523]:
+                                - text: HAZARDOUS MATERIALS EXEMPTIONS
+                                - superscript [ref=e1524]: a
+                          - table [ref=e1525]:
+                            - rowgroup [ref=e1526]:
+                              - row [ref=e1527]:
+                                - cell [ref=e1528]:
+                                  - insertion [ref=e1530]: MATERIAL CLASSIFICATION
+                                - cell [ref=e1531]:
+                                  - insertion [ref=e1533]: OCCUPANCY OR APPLICATION
+                                - cell [ref=e1534]:
+                                  - insertion [ref=e1536]: EXEMPTION
+                              - row [ref=e1537]:
+                                - cell [ref=e1538]:
+                                  - insertion [ref=e1539]: Combustible fiber
+                                - cell [ref=e1540]:
+                                  - insertion [ref=e1541]: Baled cotton
+                                - cell [ref=e1542]:
+                                  - insertion [ref=e1543]:
+                                    - text: Densely packed baled cotton shall not be classified as combustible fiber, provided that the bales comply with the packing requirements of ISO 8115
+                                    - generic "Technical code changes from previous edition of the I-Codes are shown in blue text"
+                                    - text: .
+                              - row [ref=e1544]:
+                                - cell [ref=e1545]:
+                                  - insertion [ref=e1546]: Corrosive
+                                - cell [ref=e1547]:
+                                  - insertion [ref=e1548]: Building materials
+                                - cell [ref=e1549]:
+                                  - insertion [ref=e1550]: The quantity of commonly used building materials that are classified as corrosive materials is not limited.
+                              - row [ref=e1551]:
+                                - cell [ref=e1552]:
+                                  - insertion [ref=e1553]: Personal and household products
+                                - cell [ref=e1554]:
+                                  - insertion [ref=e1555]: The quantity of personal and household products that are classified as corrosive materials is not limited in retail displays, provided that the products are in original packaging.
+                              - row [ref=e1556]:
+                                - cell [ref=e1557]:
+                                  - insertion [ref=e1558]: Retail and wholesale sales occupancies
+                                - cell "The quantity of medicines, foodstuffs or consumer products, and cosmetics containing not more than 50 percent by volume of water-miscible liquids, with the remainder of the solutions not being flammable, is not limited. To qualify for this allowance, such materials shall be packaged in individual containers not exceeding 1.3 gallons." [ref=e1559]: The quantity of medicines, foodstuffs or consumer products, and cosmetics containing not more than 50 percent by volume of water-miscible liquids, with the remainder of the solutions not being flammable, is not limited.To qualify for this allowance, such materials shall be packaged in individual containers not exceeding 1.3 gallons.
+                              - row [ref=e1560]:
+                                - cell "Explosives" [ref=e1561]
+                                - cell [ref=e1562]:
+                                  - insertion [ref=e1563]: Groups B, F, M and S
+                                - cell [ref=e1564]:
+                                  - insertion [ref=e1565]: Storage of special industrial explosive devices is not limited.
+                              - row [ref=e1566]:
+                                - cell [ref=e1567]:
+                                  - insertion [ref=e1568]: Groups M and R-3
+                                - cell [ref=e1569]:
+                                  - insertion [ref=e1570]: Storage of black powder, smokeless propellant and small arms primers is not limited.
+                              - row [ref=e1571]:
+                                - cell [ref=e1572]:
+                                  - insertion [ref=e1573]: Flammable and combustible liquids and gases
+                                - cell [ref=e1574]:
+                                  - insertion [ref=e1575]: Aerosols
+                                - cell "Buildings and structures occupied for the storage of aerosol products, aerosol cooking spray products, or plastic aerosol 3 products shall be classified as Group S-1." [ref=e1576]
+                              - row [ref=e1577]:
+                                - cell "Alcoholic beverages" [ref=e1578]
+                                - cell "The quantity of alcoholic beverages in liquor stores and distributors without bulk storage is not limited." [ref=e1579]
+                              - row [ref=e1580]:
+                                - cell "The quantity of alcoholic beverages in distilling or brewing of beverages is not limited." [ref=e1581]
+                              - row [ref=e1582]:
+                                - cell "The storage quantity of beer, distilled spirits and wines in barrels and casks is not limited." [ref=e1583]
+                              - row [ref=e1584]:
+                                - cell "The quantity of alcoholic beverages in retail and wholesale sales occupancies is not limited. To qualify for this allowance, beverages shall be packaged in individual containers not exceeding 1.3 gallons." [ref=e1585]
+                              - row [ref=e1586]:
+                                - cell [ref=e1587]:
+                                  - insertion [ref=e1588]: Cleaning establishments with combustible liquid solvents
+                                - cell "The quantity of combustible liquid solvents used in closed systems and having a flash point at or above 140ºF is not limited. To qualify for this allowance, equipment shall be listed by an approved testing agency and the occupancy shall be separated from all other areas of the building by 1-hour fire barriers constructed in accordance with Section 707Technical code changes from previous edition of the I-Codes are shown in blue text or 1-hour horizontal assemblies constructed in accordance with Section 711Technical code changes from previous edition of the I-Codes are shown in blue text, or both" [ref=e1589]:
+                                  - text: The quantity of combustible liquid solvents used in closed systems and having a flash point at or above 140ºF is not limited. To qualify for this allowance, equipment shall be listed by an approved testing agency and the occupancy shall be separated from all other areas of the building by 1-hour fire barriers constructed in accordance with Section 707
+                                  - generic "Technical code changes from previous edition of the I-Codes are shown in blue text"
+                                  - text: or 1-hour horizontal assemblies constructed in accordance with Section 711
+                                  - generic "Technical code changes from previous edition of the I-Codes are shown in blue text"
+                                  - text: ", or both"
+                              - row [ref=e1590]:
+                                - cell "The quantity of combustible liquid solvents having a flash point at or above 200ºF is not limited." [ref=e1591]
+                              - row [ref=e1592]:
+                                - cell [ref=e1593]:
+                                  - insertion [ref=e1594]: Closed piping systems
+                                - cell [ref=e1595]:
+                                  - insertion [ref=e1596]: The quantity of flammable and combustible liquids and gases utilized for the operation of machinery or equipment is not limited.
+                              - row [ref=e1597]:
+                                - cell [ref=e1598]:
+                                  - insertion [ref=e1599]: Fuel
+                                - cell "The quantity of liquid or gaseous fuel in fuel tanks on vehicles or motorized equipment is not limited." [ref=e1600]
+                              - row [ref=e1601]:
+                                - cell "The quantity of gaseous fuels in piping systems and fixed appliances regulated by the International Fuel Gas CodeTechnical code changes from previous edition of the I-Codes are shown in blue text is not limited." [ref=e1602]:
+                                  - text: The quantity of gaseous fuels in piping systems and fixed appliances regulated by the International Fuel Gas Code
+                                  - generic "Technical code changes from previous edition of the I-Codes are shown in blue text"
+                                  - text: is not limited.
+                              - row [ref=e1603]:
+                                - cell [ref=e1604]:
+                                  - insertion [ref=e1605]:
+                                    - text: The quantity of liquid fuels in piping systems and fixed appliances regulated by the International Mechanical Code
+                                    - generic "Technical code changes from previous edition of the I-Codes are shown in blue text"
+                                    - text: is not limited.
+                              - row [ref=e1606]:
+                                - cell "Flammable finishing operations using flammable and combustible liquids" [ref=e1607]
+                                - cell "Buildings and structures occupied for the application of flammable finishes shall comply with Section 416Technical code changes from previous edition of the I-Codes are shown in blue text." [ref=e1608]:
+                                  - text: Buildings and structures occupied for the application of flammable finishes shall comply with Section 416
+                                  - generic "Technical code changes from previous edition of the I-Codes are shown in blue text"
+                                  - text: .
+                              - row [ref=e1609]:
+                                - cell "Fuel oil" [ref=e1610]
+                                - cell "The quantity of fuel oil storage complying with Section 605.4.2Technical code changes from previous edition of the I-Codes are shown in blue text of the International Fire Code is not limited. ." [ref=e1611]:
+                                  - text: The quantity of fuel oil storage complying with Section 605.4.2
+                                  - generic "Technical code changes from previous edition of the I-Codes are shown in blue text"
+                                  - text: of the International Fire Code is not limited..
+                              - row [ref=e1612]:
+                                - cell [ref=e1613]:
+                                  - insertion [ref=e1614]: Hand sanitizer
+                                - cell [ref=e1615]:
+                                  - insertion [ref=e1616]:
+                                    - text: The quantity of alcohol-based hand rubs (ABHR) classified as Class I or II liquids in dispensers installed in accordance with Sections 5705.5
+                                    - generic "Technical code changes from previous edition of the I-Codes are shown in blue text"
+                                    - text: and 5705.5.1
+                                    - generic "Technical code changes from previous edition of the I-Codes are shown in blue text"
+                                    - text: of the International Fire Code is not limited. The location of the ABHR dispensers shall be provided in the construction documents.
+                              - row "Retail and wholesale sales occupancies with flammable and combustible liquids The quantity of medicines, foodstuffs or consumer products, and cosmetics containing not more than 50 percent by volume of water-miscible liquids, with the remainder of the solutions not being flammable, is not limited. To qualify for this allowance, such materials shall be packaged in individual containers not exceeding 1.3 gallons.":
+                                - cell [ref=e1617]:
+                                  - insertion [ref=e1618]: Retail and wholesale sales occupancies with flammable and combustible liquids
+                                - cell "The quantity of medicines, foodstuffs or consumer products, and cosmetics containing not more than 50 percent by volume of water-miscible liquids, with the remainder of the solutions not being flammable, is not limited. To qualify for this allowance, such materials shall be packaged in individual containers not exceeding 1.3 gallons." [ref=e1619]: The quantity of medicines, foodstuffs or consumer products, and cosmetics containing not more than 50 percent by volume of water-miscible liquids, with the remainder of the solutions not being flammable, is not limited.To qualify for this allowance, such materials shall be packaged in individual containers not exceeding 1.3 gallons.
+                              - row [ref=e1620]:
+                                - cell [ref=e1621]
+                              - row [ref=e1622]:
+                                - cell [ref=e1623]
+                              - row "Highly toxic and toxic materials Retail and wholesale sales occupancies The quantity of medicines, foodstuffs or consumer products, and cosmetics containing not more than 50 percent by volume of water-miscible liquids, with the remainder of the solutions not being flammable, is not limited. To qualify for this allowance, such materials shall be packaged in individual containers not exceeding 1.3 gallons.":
+                                - cell [ref=e1624]:
+                                  - insertion [ref=e1625]: Highly toxic and toxic materials
+                                - cell [ref=e1626]:
+                                  - insertion [ref=e1627]: Retail and wholesale sales occupancies
+                                - cell "The quantity of medicines, foodstuffs or consumer products, and cosmetics containing not more than 50 percent by volume of water-miscible liquids, with the remainder of the solutions not being flammable, is not limited. To qualify for this allowance, such materials shall be packaged in individual containers not exceeding 1.3 gallons." [ref=e1628]: The quantity of medicines, foodstuffs or consumer products, and cosmetics containing not more than 50 percent by volume of water-miscible liquids, with the remainder of the solutions not being flammable, is not limited.To qualify for this allowance, such materials shall be packaged in individual containers not exceeding 1.3 gallons.
+                              - row [ref=e1629]:
+                                - cell [ref=e1630]
+                              - row [ref=e1631]:
+                                - cell "Any" [ref=e1632]
+                                - cell [ref=e1633]:
+                                  - insertion [ref=e1634]: Agricultural materials
+                                - cell [ref=e1635]:
+                                  - insertion [ref=e1636]: The quantity of agricultural materials stored or utilized for agricultural purposes on the premises is not limited.
+                              - row [ref=e1637]:
+                                - cell [ref=e1638]:
+                                  - insertion [ref=e1639]: Energy storage
+                                - cell "The quantity of hazardous materials in stationary storage battery systems is not limited." [ref=e1640]
+                              - row [ref=e1641]:
+                                - cell "The quantity of hazardous materials in stationary fuel cell power systems is not limited." [ref=e1642]
+                              - row [ref=e1643]:
+                                - cell [ref=e1644]:
+                                  - insertion [ref=e1645]: The quantity of hazardous materials in capacitor energy storage systems is not limited.
+                              - row [ref=e1646]:
+                                - cell "Refrigeration Systems" [ref=e1647]
+                                - cell "The quantity of refrigerants in refrigeration systems is not limited." [ref=e1648]
+                          - generic [ref=e1649]:
+                            - paragraph [ref=e1650]: "For SI: 1 gallon = 3.785L, °C = (°F - 32)/1.8."
+                            - generic "Technical code changes from previous edition of the I-Codes are shown in blue text" [ref=e1651]:
+                              - list [ref=e1652]:
+                                - listitem "Technical code changes from previous edition of the I-Codes are shown in blue text" [ref=e1653]:
+                                  - paragraph [ref=e1654]:
+                                    - generic [ref=e1655]: a.
+                                    - text: Exempted materials and conditions listed in this table are required to comply with applicable provisions of the International Fire Code
+                                    - generic "Technical code changes from previous edition of the I-Codes are shown in blue text"
+                                    - text: .
+                  - generic [ref=e1657]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "[F] 307.2 Hazardous materials." [level=3] [ref=e1658]
+                    - generic [ref=e1659]:
+                      - generic [ref=e1660]: Hazardous materials
+                      - text: in any quantity shall conform to the requirements of this code, including Section 414 , and the
+                      - generic [ref=e1661]: International Fire Code
+                      - text: .
+                  - generic [ref=e1662]:
+                    - generic [ref=e1663]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "[F] 307.3 High-hazard Group H-1." [level=3] [ref=e1664]
+                      - generic [ref=e1665]:
+                        - paragraph [ref=e1666]: "Buildings and structures containing materials that pose a detonation hazard shall be classified as Group H-1. Such materials shall include, but not be limited to, the following:"
+                        - list [ref=e1668]:
+                          - listitem [ref=e1669]:
+                            - paragraph [ref=e1670]:
+                              - text: Detonable
+                              - generic [ref=e1671]: pyrophoric
+                              - text: materials
+                          - listitem [ref=e1672]:
+                            - paragraph [ref=e1673]:
+                              - generic [ref=e1674]: "Explosives :"
+                            - list [ref=e1676]:
+                              - listitem [ref=e1677]:
+                                - paragraph [ref=e1678]: Division 1.1
+                              - listitem [ref=e1679]:
+                                - paragraph [ref=e1680]: Division 1.2
+                              - listitem [ref=e1681]:
+                                - paragraph [ref=e1682]: Division 1.3
+                              - listitem [ref=e1683]:
+                                - paragraph [ref=e1684]: Division 1.4
+                              - listitem [ref=e1685]:
+                                - paragraph [ref=e1686]: Division 1.5
+                              - listitem [ref=e1687]:
+                                - paragraph [ref=e1688]: Division 1.6
+                          - listitem [ref=e1689]:
+                            - paragraph [ref=e1690]:
+                              - generic [ref=e1691]: Organic peroxides
+                              - text: ", unclassified detonable"
+                          - listitem [ref=e1692]:
+                            - paragraph [ref=e1693]:
+                              - generic [ref=e1694]: Oxidizers
+                              - text: ", Class 4"
+                          - listitem [ref=e1695]:
+                            - paragraph [ref=e1696]: Unstable (reactive) materials, Class 3 detonable and Class 4
+                    - generic [ref=e1698]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "[F] 307.3.1 Occupancies containing explosives not classified as H-1." [level=4] [ref=e1699]
+                      - generic [ref=e1700]:
+                        - paragraph [ref=e1701]: "The following occupancies containing explosive materials shall be classified as follows:"
+                        - list [ref=e1703]:
+                          - listitem [ref=e1704]:
+                            - paragraph [ref=e1705]:
+                              - generic [ref=e1706]: "1."
+                              - text: Division 1.3
+                              - generic [ref=e1707]: explosive
+                              - text: materials that are used and maintained in a form where either confinement or configuration will not elevate the hazard from a mass fire to mass
+                              - generic [ref=e1708]: explosion
+                              - text: hazard shall be allowed in Group H-2 occupancies.
+                          - listitem "Technical code changes from previous edition of the I-Codes are shown in blue text" [ref=e1709]:
+                            - paragraph [ref=e1710]:
+                              - generic [ref=e1711]: "2."
+                              - text: Division 1.4 explosive materials shall be allowed in Group H-3 occupancies.
+                          - listitem [ref=e1712]:
+                            - paragraph [ref=e1713]:
+                              - insertion [ref=e1715]: "3."
+                              - text: Articles, including articles packaged for shipment, that are not regulated as a Division 1.4
+                              - generic [ref=e1716]: explosive
+                              - text: under Bureau of Alcohol, Tobacco, Firearms and Explosives regulations, or unpackaged articles used in process operations that do not propagate a detonation or deflagration between articles shall be allowed in Group H-3 occupancies.
+                  - generic [ref=e1718]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "[F] 307.4 High-hazard Group H-2." [level=3] [ref=e1719]
+                    - generic [ref=e1720]:
+                      - paragraph [ref=e1721]: "Buildings and structures containing materials that pose a deflagration hazard or a hazard from accelerated burning shall be classified as Group H-2. Such materials shall include, but not be limited to, the following:"
+                      - list [ref=e1723]:
+                        - listitem [ref=e1724]:
+                          - paragraph [ref=e1725]:
+                            - text: Class I, II or IIIA
+                            - generic [ref=e1726]: flammable or combustible liquids
+                            - text: that are used or stored in normally open containers or systems, or in closed containers or systems pressurized at more than 15 pounds per square inch gauge (103.4 kPa).
+                        - listitem [ref=e1727]:
+                          - paragraph [ref=e1728]:
+                            - generic [ref=e1729]: Combustible dusts
+                            - text: where manufactured, generated or used in such a manner that the concentration and conditions create a fire or explosion hazard based on information prepared in accordance with Section 414.1.3.
+                        - listitem [ref=e1730]:
+                          - paragraph [ref=e1731]: Cryogenic fluids, flammable.
+                        - listitem [ref=e1732]:
+                          - paragraph [ref=e1733]:
+                            - insertion [ref=e1734]: Category 1A
+                            - text: flammable gases.
+                        - listitem "Technical code changes from previous edition of the I-Codes are shown in blue text" [ref=e1735]:
+                          - paragraph [ref=e1736]: Category 1B flammable gases having a burning velocity greater than 3.9 inches per second (10 cm/s)
+                        - listitem [ref=e1737]:
+                          - paragraph [ref=e1738]:
+                            - generic [ref=e1739]: Organic peroxides
+                            - text: ", Class I."
+                        - listitem [ref=e1740]:
+                          - paragraph [ref=e1741]:
+                            - generic [ref=e1742]: Oxidizers
+                            - text: ", Class 3, that are used or stored in normally open containers or systems, or in closed containers or systems pressurized at more than 15 pounds per square inch gauge (103 kPa)."
+                        - listitem [ref=e1743]:
+                          - paragraph [ref=e1744]:
+                            - generic [ref=e1745]: Pyrophoric
+                            - text: liquids, solids and gases, nondetonable.
+                        - listitem [ref=e1746]:
+                          - paragraph [ref=e1747]: Unstable (reactive) materials, Class 3, nondetonable.
+                        - listitem [ref=e1748]:
+                          - paragraph [ref=e1749]:
+                            - generic [ref=e1750]: Water-reactive materials
+                            - text: ", Class 3."
+                  - generic [ref=e1752]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "[F] 307.5 High-hazard Group H-3." [level=3] [ref=e1753]
+                    - generic [ref=e1754]:
+                      - paragraph [ref=e1755]: "Buildings and structures containing materials that readily support combustion or that pose a physical hazard shall be classified as Group H-3. Such materials shall include, but not be limited to, the following:"
+                      - list [ref=e1757]:
+                        - listitem [ref=e1758]:
+                          - paragraph [ref=e1759]:
+                            - text: Class I, II or IIIA
+                            - generic [ref=e1760]: flammable or combustible liquids
+                            - text: that are used or stored in normally closed containers or systems pressurized at 15 pounds per square inch gauge (103.4 kPa) or less
+                        - listitem [ref=e1761]:
+                          - paragraph [ref=e1762]:
+                            - generic [ref=e1763]: Combustible fibers
+                            - text: ", other than"
+                            - generic [ref=e1764]: densely packed baled cotton
+                            - text: ", where manufactured, generated or used in such a manner that the concentration and conditions create a fire or"
+                            - generic [ref=e1765]: explosion
+                            - text: hazard based on information prepared in accordance with Section 414.1.3
+                        - listitem [ref=e1766]:
+                          - paragraph [ref=e1767]: Consumer fireworks, 1.4G (Class C, Common)
+                        - listitem [ref=e1768]:
+                          - paragraph [ref=e1769]: Cryogenic fluids, oxidizing
+                        - listitem "Technical code changes from previous edition of the I-Codes are shown in blue text" [ref=e1770]:
+                          - paragraph [ref=e1771]: Category 1B flammable gases having a burning velocity of 3.9 inches per second (10 cm/s) or less
+                        - listitem [ref=e1772]:
+                          - paragraph [ref=e1773]:
+                            - generic [ref=e1774]: Flammable solids
+                        - listitem [ref=e1776]:
+                          - paragraph [ref=e1777]:
+                            - generic [ref=e1778]: Organic peroxides
+                            - text: ", Class II and III"
+                        - listitem [ref=e1779]:
+                          - paragraph [ref=e1780]:
+                            - generic [ref=e1781]: Oxidizers ,
+                            - text: Class 2
+                        - listitem [ref=e1782]:
+                          - paragraph [ref=e1783]:
+                            - generic [ref=e1784]: Oxidizers
+                            - text: ", Class 3, that are used or stored in normally closed containers or systems pressurized at 15 pounds per square inch gauge (103 kPa) or less"
+                        - listitem [ref=e1785]:
+                          - paragraph [ref=e1786]:
+                            - generic [ref=e1787]: Oxidizing gases
+                        - listitem [ref=e1788]:
+                          - paragraph [ref=e1789]: Unstable (reactive) materials, Class 2
+                        - listitem [ref=e1790]:
+                          - paragraph [ref=e1791]:
+                            - generic [ref=e1792]: Water-reactive materials
+                            - text: ", Class 2"
+                  - generic [ref=e1794]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "[F] 307.6 High-hazard Group H-4." [level=3] [ref=e1795]
+                    - generic [ref=e1796]:
+                      - paragraph [ref=e1797]: "Buildings and structures containing materials that are health hazards shall be classified as Group H-4. Such materials shall include, but not be limited to, the following:"
+                      - list [ref=e1799]:
+                        - listitem [ref=e1800]:
+                          - paragraph [ref=e1801]:
+                            - generic [ref=e1802]: Corrosives
+                        - listitem [ref=e1803]:
+                          - paragraph [ref=e1804]:
+                            - generic [ref=e1805]: Highly toxic materials
+                        - listitem [ref=e1806]:
+                          - paragraph [ref=e1807]:
+                            - generic [ref=e1808]: Toxic materials
+                  - generic [ref=e1810]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "[F] 307.7 High-hazard Group H-5." [level=3] [ref=e1811]
+                    - generic [ref=e1812]: Semiconductor fabrication facilities and comparable research and development areas in which hazardous production materials (HPM) are used and the aggregate quantity of materials is in excess of those specified in Tables 307.1(1) and 307.1(2) shall be classified as Group H-5. Such facilities and areas shall be designed and constructed in accordance with Section 415.11.
+                  - generic [ref=e1814]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "[F] 307.8 Multiple hazards." [level=3] [ref=e1815]
+                    - generic [ref=e1816]: Buildings and structures containing a material or materials representing hazards that are classified in one or more of Groups H-1, H-2, H-3 and H-4 shall conform to the code requirements for each of the occupancies so classified.
+                - generic [ref=e1817]:
+                  - generic [ref=e1818]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "SECTION 308 INSTITUTIONAL GROUP I" [level=2] [ref=e1819]
+                  - generic [ref=e1821]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "308.1 Institutional Group I." [level=3] [ref=e1822]
+                    - generic [ref=e1823]: Institutional Group I occupancy includes, among others, the use of a building or structure, or a portion thereof, in which care or supervision is provided to persons who are or are incapable of self-preservation without physical assistance or in which persons are detained for penal or correctional purposes or in which the liberty of the occupants is restricted. Institutional occupancies shall be classified as Group I-1, I-2, I-3 or I-4.
+                  - generic [ref=e1824]:
+                    - generic [ref=e1825]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "308.2 Institutional Group I-1." [level=3] [ref=e1826]
+                      - generic [ref=e1827]:
+                        - paragraph [ref=e1828]:
+                          - text: Institutional Group I-1 occupancy shall include buildings, structures or portions thereof for more than 16 persons, excluding staff, who reside on a 24-hour basis in a supervised environment and receive
+                          - generic [ref=e1829]: custodial care
+                          - text: ". Buildings of Group I-1 shall be classified as one of the occupancy conditions specified in Section 308.2.1 or 308.2.2 and shall comply with Section 420. This group shall include, but not be limited to, the following:"
+                        - list [ref=e1831]:
+                          - listitem [ref=e1832]:
+                            - paragraph [ref=e1833]: Alcohol and drug centers
+                          - listitem [ref=e1834]:
+                            - paragraph [ref=e1835]: Assisted living facilities
+                          - listitem [ref=e1836]:
+                            - paragraph [ref=e1837]: Congregate care facilities
+                          - listitem [ref=e1838]:
+                            - paragraph [ref=e1839]: Group homes
+                          - listitem [ref=e1840]:
+                            - paragraph [ref=e1841]: Halfway houses
+                          - listitem [ref=e1842]:
+                            - paragraph [ref=e1843]: Residential board and care facilities
+                          - listitem [ref=e1844]:
+                            - paragraph [ref=e1845]: Social rehabilitation facilities
+                    - generic [ref=e1847]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "308.2.1 Condition 1." [level=4] [ref=e1848]
+                      - generic [ref=e1849]:
+                        - text: This occupancy condition shall include buildings in which all persons receiving
+                        - generic [ref=e1850]: custodial care
+                        - text: who, without any assistance, are capable of responding to an emergency situation to complete building evacuation.
+                    - generic [ref=e1852]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "308.2.2 Condition 2." [level=4] [ref=e1853]
+                      - generic [ref=e1854]:
+                        - text: This occupancy condition shall include buildings in which there are any persons receiving
+                        - generic [ref=e1855]: custodial care
+                        - text: who require limited verbal or physical assistance while responding to an emergency situation to complete building evacuation.
+                    - generic [ref=e1857]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "308.2.3 Six to 16 persons receiving custodial care." [level=4] [ref=e1858]
+                      - generic [ref=e1859]:
+                        - text: A facility housing not fewer than six and not more than 16 persons receiving
+                        - generic [ref=e1860]: custodial care
+                        - text: shall be classified as Group R-4.
+                    - generic [ref=e1862]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "308.2.4 Five or fewer persons receiving custodial care." [level=4] [ref=e1863]
+                      - generic [ref=e1864]:
+                        - text: A facility with five or fewer persons receiving
+                        - generic [ref=e1865]: custodial care
+                        - text: shall be classified as Group R-3 or shall comply with the
+                        - generic [ref=e1866]: International Residential Code
+                        - text: provided an automatic sprinkler system is installed in accordance with Section 903.3.1.3 of this code or Section P2904 of the International Residential Code.
+                  - generic [ref=e1867]:
+                    - generic [ref=e1868]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "308.3 Institutional Group I-2." [level=3] [ref=e1869]
+                      - generic [ref=e1870]:
+                        - paragraph [ref=e1871]: "Institutional Group I-2 occupancy shall include buildings and structures used for medical care on a 24-hour basis for more than five persons who are incapable of self-preservation. This group shall include, but not be limited to, the following:"
+                        - list [ref=e1873]:
+                          - listitem [ref=e1874]:
+                            - paragraph [ref=e1875]: Foster care facilities
+                          - listitem [ref=e1876]:
+                            - paragraph [ref=e1877]: Detoxification facilities
+                          - listitem [ref=e1878]:
+                            - paragraph [ref=e1879]: Hospitals
+                          - listitem [ref=e1880]:
+                            - paragraph [ref=e1881]: Nursing homes
+                          - listitem [ref=e1882]:
+                            - paragraph [ref=e1883]: Psychiatric hospitals
+                    - generic [ref=e1884]:
+                      - generic [ref=e1885]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading "308.3.1 Occupancy conditions." [level=4] [ref=e1886]
+                        - generic [ref=e1887]: Buildings of Group I-2 shall be classified as one of the occupancy conditions specified in Section 308.3.1.1 or 308.3.1.2 and shall comply with Section 407.
+                      - generic [ref=e1889]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading "308.3.1.1 Condition 1." [level=5] [ref=e1890]
+                        - generic [ref=e1891]:
+                          - text: This occupancy condition shall include facilities that provide nursing and
+                          - generic [ref=e1892]: medical care
+                          - text: but do not provide emergency care, surgery, obstetrics or in-patient stabilization units for psychiatric or detoxification, including but not limited to
+                          - generic [ref=e1893]: nursing homes
+                          - text: and
+                          - generic [ref=e1894]: foster care facilities .
+                      - generic [ref=e1896]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading "308.3.1.2 Condition 2." [level=5] [ref=e1897]
+                        - generic [ref=e1898]:
+                          - text: This occupancy condition shall include facilities that provide nursing and
+                          - generic [ref=e1899]: medical care
+                          - text: and could provide emergency care, surgery, obstetrics or in-patient stabilization units for psychiatric or detoxification, including but not limited to
+                          - generic [ref=e1900]: hospitals .
+                    - generic [ref=e1902]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "308.3.2 Five or fewer persons receiving medical care." [level=4] [ref=e1903]:
+                        - text: 308.3.2
+                        - generic [ref=e1904]: Five or fewer persons receiving medical care.
+                      - generic [ref=e1905]:
+                        - text: A facility with five or fewer persons receiving
+                        - generic [ref=e1906]: medical care
+                        - text: shall be classified as Group R-3 or shall comply with the
+                        - generic [ref=e1907]: International Residential Code
+                        - text: provided an automatic sprinkler system is installed in accordance with Section 903.3.1.3 of this code or Section P2904 of the International Residential Code.
+                  - generic [ref=e1908]:
+                    - generic [ref=e1909]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "308.4 Institutional Group I-3." [level=3] [ref=e1910]
+                      - generic [ref=e1911]:
+                        - paragraph [ref=e1912]: "Institutional Group I-3 occupancy shall include buildings and structures that are inhabited by more than five persons who are under restraint or security. A Group I-3 facility is occupied by persons who are generally incapable of self-preservation due to security measures not under the occupants’ control. This group shall include, but not be limited to, the following:"
+                        - list [ref=e1914]:
+                          - listitem [ref=e1915]:
+                            - paragraph [ref=e1916]: Correctional centers
+                          - listitem [ref=e1917]:
+                            - paragraph [ref=e1918]: Detention centers
+                          - listitem [ref=e1919]:
+                            - paragraph [ref=e1920]: Jails
+                          - listitem [ref=e1921]:
+                            - paragraph [ref=e1922]: Prerelease centers
+                          - listitem [ref=e1923]:
+                            - paragraph [ref=e1924]: Prisons
+                          - listitem [ref=e1925]:
+                            - paragraph [ref=e1926]: Reformatories
+                        - paragraph [ref=e1927]: Buildings of Group I-3 shall be classified as one of the occupancy conditions specified in Sections 308.4.1 through 308.4.5 and shall comply with Section 408.
+                    - generic [ref=e1929]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "308.4.1 Condition 1." [level=4] [ref=e1930]
+                      - generic [ref=e1931]: This occupancy condition shall include buildings in which free movement is allowed from sleeping areas, and other spaces where access or occupancy is permitted, to the exterior via means of egress without restraint. A Condition 1 facility is permitted to be constructed as Group R.
+                    - generic [ref=e1933]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "308.4.2 Condition 2." [level=4] [ref=e1934]
+                      - generic [ref=e1935]: This occupancy condition shall include buildings in which free movement is allowed from sleeping areas and any other occupied smoke compartment to one or more other smoke compartments. Egress to the exterior is impeded by locked exits.
+                    - generic [ref=e1937]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "308.4.3 Condition 3." [level=4] [ref=e1938]
+                      - generic [ref=e1939]: This occupancy condition shall include buildings in which free movement is allowed within individual smoke compartments, such as within a residential unit composed of individual sleeping units and group activity spaces, where egress is impeded by remote-controlled release of means of egress from such a smoke compartment to another smoke compartment.
+                    - generic [ref=e1941]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "308.4.4 Condition 4." [level=4] [ref=e1942]
+                      - generic [ref=e1943]: This occupancy condition shall include buildings in which free movement is restricted from an occupied space. Remote-controlled release is provided to permit movement from sleeping units, activity spaces and other occupied areas within the smoke compartment to other smoke compartments.
+                    - generic [ref=e1945]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "308.4.5 Condition 5." [level=4] [ref=e1946]
+                      - generic [ref=e1947]: This occupancy condition shall include buildings in which free movement is restricted from an occupied space. Staff-controlled manual release is provided to permit movement from sleeping units, activity spaces and other occupied areas within the smoke compartment to other smoke compartments.
+                  - generic [ref=e1948]:
+                    - generic [ref=e1949]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "308.5 Institutional Group I-4, day care facilities." [level=3] [ref=e1950]
+                      - generic [ref=e1951]:
+                        - paragraph [ref=e1952]: "Institutional Group I-4 occupancy shall include buildings and structures occupied by more than five persons of any age who receive custodial care for fewer than 24 hours per day by persons other than parents or guardians; relatives by blood, marriage or adoption; and in a place other than the home of the person cared for. This group shall include, but not be limited to, the following:"
+                        - list [ref=e1954]:
+                          - listitem [ref=e1955]:
+                            - paragraph [ref=e1956]: Adult day care
+                          - listitem [ref=e1957]:
+                            - paragraph [ref=e1958]: Child day care
+                    - generic [ref=e1960]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "308.5.1 Classification as Group E." [level=4] [ref=e1961]
+                      - generic [ref=e1962]:
+                        - text: A child day care facility that provides care for more than five but not more than 100 children 2
+                        - superscript [ref=e1963]: "1"
+                        - text: /
+                        - subscript [ref=e1964]: "2"
+                        - text: years or less of age, where the rooms in which the children are cared for are located on a level of exit discharge serving such rooms and each of these child care rooms has an exit door directly to the exterior, shall be classified as Group E.
+                    - generic [ref=e1966]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "308.5.2 Within a place of religious worship." [level=4] [ref=e1967]
+                      - generic [ref=e1968]: Rooms and spaces within places of religious worship providing such care during religious functions shall be classified as part of the primary occupancy.
+                    - generic [ref=e1970]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "308.5.3 Five or fewer persons receiving care." [level=4] [ref=e1971]
+                      - generic [ref=e1972]: A facility having five or fewer persons receiving custodial care shall be classified as part of the primary occupancy.
+                    - generic [ref=e1974]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "308.5.4 Five or fewer persons receiving care in a dwelling unit." [level=4] [ref=e1975]
+                      - generic [ref=e1976]:
+                        - text: A facility such as the above within a dwelling unit and having five or fewer persons receiving custodial care shall be classified as a Group R-3 occupancy or shall comply with the
+                        - generic [ref=e1977]: International Residential Code
+                        - text: .
+                - generic [ref=e1978]:
+                  - generic [ref=e1979]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "SECTION 309 MERCANTILE GROUP M" [level=2] [ref=e1980]
+                  - generic [ref=e1982]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "309.1 Mercantile Group M." [level=3] [ref=e1983]
+                    - generic [ref=e1984]:
+                      - paragraph [ref=e1985]: "Mercantile Group M occupancy includes, among others, the use of a building or structure or a portion thereof for the display and sale of merchandise, and involves stocks of goods, wares or merchandise incidental to such purposes and where the public has access. Mercantile occupancies shall include, but not be limited to, the following:"
+                      - list [ref=e1987]:
+                        - listitem [ref=e1988]:
+                          - paragraph [ref=e1989]: Department stores
+                        - listitem [ref=e1990]:
+                          - paragraph [ref=e1991]: Drug stores
+                        - listitem [ref=e1992]:
+                          - paragraph [ref=e1993]: Greenhouses for display and sale of plants that provide public access
+                        - listitem [ref=e1994]:
+                          - paragraph [ref=e1995]: Markets
+                        - listitem [ref=e1996]:
+                          - paragraph [ref=e1997]: Motor fuel-dispensing facilities
+                        - listitem [ref=e1998]:
+                          - paragraph [ref=e1999]: Retail or wholesale stores
+                        - listitem [ref=e2000]:
+                          - paragraph [ref=e2001]: Sales rooms
+                  - generic [ref=e2003]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "309.2 Quantity of hazardous materials." [level=3] [ref=e2004]
+                    - generic [ref=e2005]:
+                      - text: The aggregate quantity of nonflammable solid and nonflammable or noncombustible liquid
+                      - generic [ref=e2006]: hazardous materials
+                      - text: stored or displayed in a single control area of a Group M occupancy shall not exceed the quantities in Table 414.2.5.1.
+                  - generic [ref=e2008]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "309.3 Motor fuel-dispensing facilities." [level=3] [ref=e2009]
+                    - generic [ref=e2010]: Motor fuel-dispensing facilities shall comply with Section 406.7.
+                - generic [ref=e2011]:
+                  - generic [ref=e2012]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "SECTION 310 RESIDENTIAL GROUP R" [level=2] [ref=e2013]
+                  - generic [ref=e2015]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "310.1 Residential Group R." [level=3] [ref=e2016]
+                    - generic [ref=e2017]:
+                      - text: Residential Group R includes, among others, the use of a building or structure, or a portion thereof, for sleeping purposes when not classified as an Institutional Group I or when not regulated by the
+                      - generic [ref=e2018]: International Residential Code
+                      - text: . Group R occupancies not constructed in accordance with the
+                      - generic [ref=e2019]: International Residential Code
+                      - text: as permitted by Sections 310.4.1 and 310.4.2 shall comply with Section 420.
+                  - generic [ref=e2021]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "310.2 Residential Group R-1." [level=3] [ref=e2022]
+                    - generic [ref=e2023]:
+                      - paragraph [ref=e2024]:
+                        - text: Residential Group R-1 occupancies containing sleeping units
+                        - insertion [ref=e2025]: or more than two dwelling units
+                        - text: "where the occupants are primarily transient in nature, including:"
+                      - list [ref=e2027]:
+                        - listitem [ref=e2028]:
+                          - paragraph [ref=e2029]: Boarding houses (transient) with more than 10 occupants
+                        - listitem [ref=e2030]:
+                          - paragraph [ref=e2031]:
+                            - generic [ref=e2032]: Congregate living facilities
+                            - text: (transient) with more than 10 occupants
+                        - listitem [ref=e2033]:
+                          - paragraph [ref=e2034]: Hotels (transient)
+                        - listitem [ref=e2035]:
+                          - paragraph [ref=e2036]: Motels (transient)
+                        - listitem "Technical code changes from previous edition of the I-Codes are shown in blue text" [ref=e2037]:
+                          - paragraph [ref=e2038]: Lodging houses with more than five guestrooms
+                  - generic [ref=e2040]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "310.3 Residential Group R-2." [level=3] [ref=e2041]
+                    - generic [ref=e2042]:
+                      - paragraph [ref=e2043]: "Residential Group R-2 occupancies containing sleeping units or more than two dwelling units where the occupants are primarily permanent in nature, including:"
+                      - list [ref=e2045]:
+                        - listitem [ref=e2046]:
+                          - paragraph [ref=e2047]: Apartment houses
+                        - listitem [ref=e2048]:
+                          - paragraph [ref=e2049]: Congregate living facilities (nontransient) with more than 16 occupants
+                          - list [ref=e2051]:
+                            - listitem [ref=e2052]:
+                              - paragraph [ref=e2053]: Boarding houses (nontransient)
+                            - listitem [ref=e2054]:
+                              - paragraph [ref=e2055]: Convents
+                            - listitem [ref=e2056]:
+                              - paragraph [ref=e2057]: Dormitories
+                            - listitem "Technical code changes from previous edition of the I-Codes are shown in blue text" [ref=e2058]:
+                              - paragraph [ref=e2059]: Emergency services living quarters
+                            - listitem [ref=e2060]:
+                              - paragraph [ref=e2061]: Fraternities and sororities
+                            - listitem [ref=e2062]:
+                              - paragraph [ref=e2063]: Monasteries
+                        - listitem [ref=e2064]:
+                          - paragraph [ref=e2065]:
+                            - text: Hotels (nontransient)
+                            - insertion [ref=e2066]: with more than five guest rooms
+                        - listitem [ref=e2067]:
+                          - paragraph [ref=e2068]: Live/work units
+                        - listitem [ref=e2069]:
+                          - paragraph [ref=e2070]:
+                            - text: Motels (nontransient)
+                            - insertion [ref=e2071]: with more than five guest rooms
+                        - listitem [ref=e2072]:
+                          - paragraph [ref=e2073]: Vacation timeshare properties
+                  - generic [ref=e2074]:
+                    - generic [ref=e2075]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "310.4 Residential Group R-3." [level=3] [ref=e2076]
+                      - generic [ref=e2077]:
+                        - paragraph [ref=e2078]: "Residential Group R-3 occupancies where the occupants are primarily permanent in nature and not classified as Group R-1, R-2, R-4 or I, including:"
+                        - list [ref=e2080]:
+                          - listitem [ref=e2081]:
+                            - paragraph [ref=e2082]: Buildings that do not contain more than two dwelling units
+                          - listitem [ref=e2083]:
+                            - paragraph [ref=e2084]: Care facilities that provide accommodations for five or fewer persons receiving care
+                          - listitem [ref=e2085]:
+                            - paragraph [ref=e2086]: Congregate living facilities (nontransient) with 16 or fewer occupants
+                            - list [ref=e2088]:
+                              - listitem [ref=e2089]:
+                                - paragraph [ref=e2090]: Boarding houses (nontransient)
+                              - listitem [ref=e2091]:
+                                - paragraph [ref=e2092]: Convents
+                              - listitem [ref=e2093]:
+                                - paragraph [ref=e2094]: Dormitories
+                              - listitem "Technical code changes from previous edition of the I-Codes are shown in blue text" [ref=e2095]:
+                                - paragraph [ref=e2096]: Emergency services living quarters
+                              - listitem [ref=e2097]:
+                                - paragraph [ref=e2098]: Fraternities and sororities
+                              - listitem [ref=e2099]:
+                                - paragraph [ref=e2100]: Monasteries
+                          - listitem [ref=e2101]:
+                            - paragraph [ref=e2102]: Congregate living facilities (transient) with 10 or fewer occupants
+                            - list [ref=e2104]:
+                              - listitem [ref=e2105]:
+                                - paragraph [ref=e2106]: Boarding houses (transient)
+                          - listitem [ref=e2107]:
+                            - paragraph [ref=e2108]: Lodging houses with five or fewer guest rooms
+                          - listitem "Technical code changes from previous edition of the I-Codes are shown in blue text" [ref=e2109]:
+                            - paragraph [ref=e2110]: Hotels (nontransient) with five or fewer guest rooms
+                          - listitem "Technical code changes from previous edition of the I-Codes are shown in blue text" [ref=e2111]:
+                            - paragraph [ref=e2112]: Motels (nontransient) with five or fewer guest rooms
+                    - generic [ref=e2114]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "310.4.1 Care facilities within a dwelling." [level=4] [ref=e2115]
+                      - generic [ref=e2116]:
+                        - text: Care facilities for five or fewer persons receiving care that are within a single-family dwelling are permitted to comply with the
+                        - generic [ref=e2117]: International Residential Code
+                        - text: provided an automatic sprinkler system is installed in accordance with Section 903.3.1.3 of this code or Section P2904 of the International Residential Code.
+                    - generic [ref=e2119]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "310.4.2 Lodging houses." [level=4] [ref=e2120]
+                      - generic [ref=e2121]:
+                        - text: Owner-occupied lodging houses with five or fewer guest rooms shall be constructed in accordance with
+                        - insertion [ref=e2122]: this code or
+                        - text: the
+                        - generic [ref=e2123]: International Residential Code,
+                        - text: provided that
+                        - insertion [ref=e2124]: facilities constructed using the International Residential Code are protected by
+                        - text: an
+                        - generic [ref=e2125]: automatic sprinkler system
+                        - text: installed in accordance with Section P2904 of the International Residential Code.
+                  - generic [ref=e2126]:
+                    - generic [ref=e2127]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "310.5 Residential Group R-4." [level=3] [ref=e2128]
+                      - generic [ref=e2129]:
+                        - paragraph [ref=e2130]: "Residential Group R-4 occupancy shall include buildings, structures or portions thereof for more than five but not more than 16 persons, excluding staff, who reside on a 24-hour basis in a supervised residential environment and receive custodial care. Buildings of Group R-4 shall be classified as one of the occupancy conditions specified in Section 310.5.1 or 310.5.2. This group shall include, but not be limited to, the following:"
+                        - list [ref=e2132]:
+                          - listitem [ref=e2133]:
+                            - paragraph [ref=e2134]: Alcohol and drug centers
+                          - listitem [ref=e2135]:
+                            - paragraph [ref=e2136]: Assisted living facilities
+                          - listitem [ref=e2137]:
+                            - paragraph [ref=e2138]: Congregate care facilities
+                          - listitem [ref=e2139]:
+                            - paragraph [ref=e2140]: Group homes
+                          - listitem [ref=e2141]:
+                            - paragraph [ref=e2142]: Halfway houses
+                          - listitem [ref=e2143]:
+                            - paragraph [ref=e2144]: Residential board and care facilities
+                          - listitem [ref=e2145]:
+                            - paragraph [ref=e2146]: Social rehabilitation facilities
+                        - paragraph [ref=e2147]: Group R-4 occupancies shall meet the requirements for construction as defined for Group R-3, except as otherwise provided for in this code.
+                    - generic [ref=e2149]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "310.5.1 Condition 1." [level=4] [ref=e2150]
+                      - generic [ref=e2151]: This occupancy condition shall include buildings in which all persons receiving custodial care, without any assistance, are capable of responding to an emergency situation to complete building evacuation.
+                    - generic [ref=e2153]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "310.5.2 Condition 2." [level=4] [ref=e2154]
+                      - generic [ref=e2155]: This occupancy condition shall include buildings in which there are any persons receiving custodial care who require limited verbal or physical assistance while responding to an emergency situation to complete building evacuation.
+                - generic [ref=e2156]:
+                  - generic [ref=e2157]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "SECTION 311 STORAGE GROUP S" [level=2] [ref=e2158]
+                  - generic [ref=e2159]:
+                    - generic [ref=e2160]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "311.1 Storage Group S." [level=3] [ref=e2161]
+                      - generic [ref=e2162]: Storage Group S occupancy includes, among others, the use of a building or structure, or a portion thereof, for storage that is not classified as a hazardous occupancy.
+                    - generic [ref=e2164]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "311.1.1 Accessory storage spaces." [level=4] [ref=e2165]
+                      - generic [ref=e2166]: A room or space used for storage purposes that is accessory to another occupancy shall be classified as part of that occupancy.
+                    - generic [ref=e2168]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "311.1.2 Combustible storage." [level=4] [ref=e2169]
+                      - generic [ref=e2170]: High-piled stock or rack storage, or attic, under-floor and concealed spaces used for storage of combustible materials, shall be in accordance with Section 413.
+                  - generic [ref=e2171]:
+                    - generic [ref=e2172]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "311.2 Moderate-hazard storage, Group S-1." [level=3] [ref=e2173]
+                      - generic [ref=e2174]:
+                        - paragraph [ref=e2175]: "Storage Group S-1 occupancies are buildings occupied for storage uses that are not classified as Group S-2, including, but not limited to, storage of the following:"
+                        - list [ref=e2177]:
+                          - listitem [ref=e2178]:
+                            - paragraph [ref=e2179]:
+                              - generic [ref=e2180]: Aerosol products
+                              - text: ", Levels 2 and 3"
+                              - insertion [ref=e2181]: ", aerosol cooking spray, plastic aerosol 3 (PA3)"
+                          - listitem [ref=e2182]:
+                            - paragraph [ref=e2183]: Aircraft hangar (storage and repair)
+                          - listitem [ref=e2184]:
+                            - paragraph [ref=e2185]: "Bags: cloth, burlap and paper"
+                          - listitem [ref=e2186]:
+                            - paragraph [ref=e2187]: Bamboos and rattan
+                          - listitem [ref=e2188]:
+                            - paragraph [ref=e2189]: Baskets
+                          - listitem [ref=e2190]:
+                            - paragraph [ref=e2191]: "Belting: canvas and leather"
+                          - listitem [ref=e2192]:
+                            - paragraph [ref=e2193]:
+                              - text: Beverages over
+                              - insertion [ref=e2194]: 20-percent
+                              - text: alcohol content
+                          - listitem [ref=e2195]:
+                            - paragraph [ref=e2196]: Books and paper in rolls or packs
+                          - listitem [ref=e2197]:
+                            - paragraph [ref=e2198]: Boots and shoes
+                          - listitem [ref=e2199]:
+                            - paragraph [ref=e2200]: Buttons, including cloth covered, pearl or bone
+                          - listitem [ref=e2201]:
+                            - paragraph [ref=e2202]: Cardboard and cardboard boxes
+                          - listitem [ref=e2203]:
+                            - paragraph [ref=e2204]: Clothing, woolen wearing apparel
+                          - listitem [ref=e2205]:
+                            - paragraph [ref=e2206]: Cordage
+                          - listitem [ref=e2207]:
+                            - paragraph [ref=e2208]: Dry boat storage (indoor)
+                          - listitem [ref=e2209]:
+                            - paragraph [ref=e2210]: Furniture
+                          - listitem [ref=e2211]:
+                            - paragraph [ref=e2212]: Furs
+                          - listitem [ref=e2213]:
+                            - paragraph [ref=e2214]: Glues, mucilage, pastes and size
+                          - listitem [ref=e2215]:
+                            - paragraph [ref=e2216]: Grains
+                          - listitem [ref=e2217]:
+                            - paragraph [ref=e2218]: Horns and combs, other than celluloid
+                          - listitem [ref=e2219]:
+                            - paragraph [ref=e2220]: Leather
+                          - listitem [ref=e2221]:
+                            - paragraph [ref=e2222]: Linoleum
+                          - listitem "Technical code changes from previous edition of the I-Codes are shown in blue text" [ref=e2223]:
+                            - paragraph [ref=e2224]: Lithium-ion or lithium metal batteries
+                          - listitem [ref=e2225]:
+                            - paragraph [ref=e2226]: Lumber
+                          - listitem [ref=e2227]:
+                            - paragraph [ref=e2228]:
+                              - text: Motor vehicle
+                              - generic [ref=e2229]: repair garages
+                              - text: complying with the maximum allowable quantities of
+                              - generic [ref=e2230]: hazardous materials
+                              - text: specified in Table 307.1(1) (see Section 406.8)
+                          - listitem [ref=e2231]:
+                            - paragraph [ref=e2232]: Photo engravings
+                          - listitem [ref=e2233]:
+                            - paragraph [ref=e2234]: Resilient flooring
+                          - listitem [ref=e2235]:
+                            - paragraph [ref=e2236]: Self-service storage facility (mini-storage)
+                          - listitem [ref=e2237]:
+                            - paragraph [ref=e2238]: Silks
+                          - listitem [ref=e2239]:
+                            - paragraph [ref=e2240]: Soaps
+                          - listitem [ref=e2241]:
+                            - paragraph [ref=e2242]: Sugar
+                          - listitem [ref=e2243]:
+                            - paragraph [ref=e2244]: Tires, bulk storage of
+                          - listitem [ref=e2245]:
+                            - paragraph [ref=e2246]: Tobacco, cigars, cigarettes and snuff
+                          - listitem [ref=e2247]:
+                            - paragraph [ref=e2248]: Upholstery and mattresses
+                          - listitem "Technical code changes from previous edition of the I-Codes are shown in blue text" [ref=e2249]:
+                            - paragraph [ref=e2250]: Vehicle repair garages for vehicles powered by lithium-ion or lithium metal batteries
+                          - listitem [ref=e2251]:
+                            - paragraph [ref=e2252]: Wax candles
+                    - generic [ref=e2254]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "311.2.1 Aircraft hangers." [level=4] [ref=e2255]
+                      - generic [ref=e2256]: Aircraft hangars used for storage or repair shall comply with Section 412.3.
+                    - generic [ref=e2258]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "311.2.2 Motor vehicle repair garages." [level=4] [ref=e2259]:
+                        - text: 311.2.2
+                        - generic [ref=e2260]: Motor vehicle repair garages.
+                      - generic [ref=e2261]:
+                        - text: Motor vehicle
+                        - generic [ref=e2262]: repair garages
+                        - text: shall comply with Section 406.8.
+                  - generic [ref=e2263]:
+                    - generic [ref=e2264]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "311.3 Low-hazard storage, Group S-2." [level=3] [ref=e2265]
+                      - generic [ref=e2266]:
+                        - paragraph [ref=e2267]: "Storage Group S-2 occupancies include, among others, buildings used for the storage of noncombustible materials such as products on wood pallets or in paper cartons with or without single thickness divisions; or in paper wrappings. Such products are permitted to have a negligible amount of plastic trim, such as knobs, handles or film wrapping. Group S-2 storage uses shall include, but not be limited to, storage of the following:"
+                        - list [ref=e2269]:
+                          - listitem [ref=e2270]:
+                            - paragraph [ref=e2271]: Asbestos
+                          - listitem [ref=e2272]:
+                            - paragraph [ref=e2273]:
+                              - text: Beverages up to and including
+                              - insertion [ref=e2274]: 20-percent
+                              - text: alcohol
+                          - listitem [ref=e2275]:
+                            - paragraph [ref=e2276]: Cement in bags
+                          - listitem [ref=e2277]:
+                            - paragraph [ref=e2278]: Chalk and crayons
+                          - listitem [ref=e2279]:
+                            - paragraph [ref=e2280]: Dairy products in nonwaxed coated paper containers
+                          - listitem [ref=e2281]:
+                            - paragraph [ref=e2282]: Dry cell batteries
+                          - listitem [ref=e2283]:
+                            - paragraph [ref=e2284]: Electrical coils
+                          - listitem [ref=e2285]:
+                            - paragraph [ref=e2286]: Electrical motors
+                          - listitem [ref=e2287]:
+                            - paragraph [ref=e2288]: Empty cans
+                          - listitem [ref=e2289]:
+                            - paragraph [ref=e2290]: Food products
+                          - listitem [ref=e2291]:
+                            - paragraph [ref=e2292]: Foods in noncombustible containers
+                          - listitem [ref=e2293]:
+                            - paragraph [ref=e2294]: Fresh fruits and vegetables in nonplastic trays or containers
+                          - listitem [ref=e2295]:
+                            - paragraph [ref=e2296]: Frozen foods
+                          - listitem [ref=e2297]:
+                            - paragraph [ref=e2298]: Glass
+                          - listitem [ref=e2299]:
+                            - paragraph [ref=e2300]: Glass bottles, empty or filled with noncombustible liquids
+                          - listitem [ref=e2301]:
+                            - paragraph [ref=e2302]: Gypsum board
+                          - listitem [ref=e2303]:
+                            - paragraph [ref=e2304]: Inert pigments
+                          - listitem [ref=e2305]:
+                            - paragraph [ref=e2306]: Ivory
+                          - listitem [ref=e2307]:
+                            - paragraph [ref=e2308]: Meats
+                          - listitem [ref=e2309]:
+                            - paragraph [ref=e2310]: Metal cabinets
+                          - listitem [ref=e2311]:
+                            - paragraph [ref=e2312]: Metal desks with plastic tops and trim
+                          - listitem [ref=e2313]:
+                            - paragraph [ref=e2314]: Metal parts
+                          - listitem [ref=e2315]:
+                            - paragraph [ref=e2316]: Metals
+                          - listitem [ref=e2317]:
+                            - paragraph [ref=e2318]: Mirrors
+                          - listitem [ref=e2319]:
+                            - paragraph [ref=e2320]: Oil-filled and other types of distribution transformers
+                          - listitem [ref=e2321]:
+                            - paragraph [ref=e2322]: Public parking garages, open or enclosed
+                          - listitem [ref=e2323]:
+                            - paragraph [ref=e2324]: Porcelain and pottery
+                          - listitem [ref=e2325]:
+                            - paragraph [ref=e2326]: Stoves
+                          - listitem [ref=e2327]:
+                            - paragraph [ref=e2328]: Talc and soapstones
+                          - listitem [ref=e2329]:
+                            - paragraph [ref=e2330]: Washers and dryers
+                    - generic [ref=e2332]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "311.3.1 Public parking garages." [level=4] [ref=e2333]
+                      - generic [ref=e2334]:
+                        - text: Public parking garages shall comply with Section 406.4 and the additional requirements of Section 406.5 for
+                        - generic [ref=e2335]: open parking garages
+                        - text: or Section 406.6 for enclosed parking garages.
+                - generic [ref=e2336]:
+                  - generic [ref=e2337]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "SECTION 312 UTILITY AND MISCELLANEOUS GROUP U" [level=2] [ref=e2338]
+                  - generic [ref=e2339]:
+                    - generic [ref=e2340]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "312.1 General." [level=3] [ref=e2341]
+                      - generic [ref=e2342]:
+                        - paragraph [ref=e2343]: "Buildings and structures of an accessory character and miscellaneous structures not classified in any specific occupancy shall be constructed, equipped and maintained to conform to the requirements of this code commensurate with the fire and life hazard incidental to their occupancy. Group U shall include, but not be limited to, the following:"
+                        - list [ref=e2345]:
+                          - listitem [ref=e2346]:
+                            - paragraph [ref=e2347]:
+                              - generic [ref=e2348]: Agricultural buildings
+                          - listitem [ref=e2349]:
+                            - paragraph [ref=e2350]: Aircraft hangars, accessory to a one- or two-family residence (see Section 412.4)
+                          - listitem [ref=e2351]:
+                            - paragraph [ref=e2352]: Barns
+                          - listitem [ref=e2353]:
+                            - paragraph [ref=e2354]: Carports
+                          - listitem [ref=e2355]:
+                            - paragraph [ref=e2356]:
+                              - text: Communication equipment structures with a gross floor area of less than 1,500 square feet (139 m
+                              - superscript [ref=e2357]: "2"
+                              - text: )
+                          - listitem [ref=e2358]:
+                            - paragraph [ref=e2359]: Fences more than 7 feet (2134 mm) in height
+                          - listitem [ref=e2360]:
+                            - paragraph [ref=e2361]: Grain silos, accessory to a residential occupancy
+                          - listitem [ref=e2362]:
+                            - paragraph [ref=e2363]: Livestock shelters
+                          - listitem [ref=e2364]:
+                            - paragraph [ref=e2365]:
+                              - generic [ref=e2366]: Private garages
+                          - listitem [ref=e2367]:
+                            - paragraph [ref=e2368]: Retaining walls
+                          - listitem [ref=e2369]:
+                            - paragraph [ref=e2370]: Sheds
+                          - listitem [ref=e2371]:
+                            - paragraph [ref=e2372]: Stables
+                          - listitem [ref=e2373]:
+                            - paragraph [ref=e2374]: Tanks
+                          - listitem [ref=e2375]:
+                            - paragraph [ref=e2376]: Towers
+                    - generic [ref=e2378]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "312.1.1 Greenhouses." [level=4] [ref=e2379]
+                      - generic [ref=e2380]:
+                        - generic [ref=e2381]: Greenhouses
+                        - text: not classified as another occupancy shall be classified as Use Group U.
+                  - generic [ref=e2383]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "312.2 Private garages and carports." [level=3] [ref=e2384]
+                    - generic [ref=e2385]:
+                      - generic [ref=e2386]: Private garages
+                      - text: and carports shall comply with Section 406.3.
+                  - generic [ref=e2388]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "312.3 Residential aircraft hangars." [level=3] [ref=e2389]
+                    - generic [ref=e2390]: Aircraft hangars accessory to a one- or two-family residence shall comply with Section 412.4.
+          - generic [ref=e2392]:
+            - generic [ref=e2393]:
+              - img "ICC logo" [ref=e2395]
+              - generic [ref=e2398]:
+                - paragraph [ref=e2399]: Subscribe to the Building Safety Journal
+                - link "Subscribe" [ref=e2400] [cursor=pointer]:
+                  - /url: https://www.iccsafe.org/about/periodicals-and-newsroom/subscribe/
+            - list [ref=e2402]:
+              - listitem [ref=e2403]:
+                - paragraph [ref=e2404]: ICC Family of Solutions
+                - list [ref=e2405]:
+                  - listitem [ref=e2406]:
+                    - link "Link opens www.iccsafe.org in a new tab" [ref=e2407] [cursor=pointer]:
+                      - /url: https://www.iccsafe.org/
+                      - img "International Code Council" [ref=e2408]
+                  - listitem [ref=e2409]:
+                    - link "Link opens www.icc-es.org in a new tab" [ref=e2410] [cursor=pointer]:
+                      - /url: https://www.icc-es.org/?__hstc=22899940.a03d9668dbc8b2be4a7a7b71c84bf731.1787655890191.1787809876210.1787810192927.4&__hssc=22899940.1.1787810192927&__hsfp=1cb5933a36e09bbdfc81538866f4e7a9
+                      - img "ICC Evaluation Service" [ref=e2411]
+                  - listitem [ref=e2412]:
+                    - link "Link opens www.iasonline.org in a new tab" [ref=e2413] [cursor=pointer]:
+                      - /url: https://www.iasonline.org/?__hstc=22899940.a03d9668dbc8b2be4a7a7b71c84bf731.1787655890191.1787809876210.1787810192927.4&__hssc=22899940.1.1787810192927&__hsfp=1cb5933a36e09bbdfc81538866f4e7a9
+                      - img "International Accreditation Service" [ref=e2414]
+                  - listitem [ref=e2415]:
+                    - link "Link opens www.generalcode.com in a new tab" [ref=e2416] [cursor=pointer]:
+                      - /url: https://www.generalcode.com/?__hstc=22899940.a03d9668dbc8b2be4a7a7b71c84bf731.1787655890191.1787809876210.1787810192927.4&__hssc=22899940.1.1787810192927&__hsfp=1cb5933a36e09bbdfc81538866f4e7a9
+                      - img "General Code" [ref=e2417]
+                  - listitem [ref=e2418]:
+                    - link "Link opens skghoshassociates.com in a new tab" [ref=e2419] [cursor=pointer]:
+                      - /url: https://skghoshassociates.com/?__hstc=22899940.a03d9668dbc8b2be4a7a7b71c84bf731.1787655890191.1787809876210.1787810192927.4&__hssc=22899940.1.1787810192927&__hsfp=1cb5933a36e09bbdfc81538866f4e7a9
+                      - img "S. K. Ghosh Associates LLC" [ref=e2420]
+                  - listitem [ref=e2421]:
+                    - link "Link opens www.icc-nta.org in a new tab" [ref=e2422] [cursor=pointer]:
+                      - /url: https://www.icc-nta.org/?__hstc=22899940.a03d9668dbc8b2be4a7a7b71c84bf731.1787655890191.1787809876210.1787810192927.4&__hssc=22899940.1.1787810192927&__hsfp=1cb5933a36e09bbdfc81538866f4e7a9
+                      - img "ICC NTA" [ref=e2423]
+                  - listitem [ref=e2424]:
+                    - link "Link opens www.resilientalliance.org in a new tab" [ref=e2425] [cursor=pointer]:
+                      - /url: http://www.resilientalliance.org/?__hstc=22899940.a03d9668dbc8b2be4a7a7b71c84bf731.1787655890191.1787809876210.1787810192927.4&__hssc=22899940.1.1787810192927&__hsfp=1cb5933a36e09bbdfc81538866f4e7a9
+                      - img "Alliance for National & Community Resilience" [ref=e2426]
+                  - listitem [ref=e2427]:
+                    - link "Link opens www.iccsafe.org in a new tab" [ref=e2428] [cursor=pointer]:
+                      - /url: https://www.iccsafe.org/products-and-services/icc-community-development-solutions/
+                      - img "ICC Community Development Solutions" [ref=e2429]
+                  - listitem [ref=e2430]:
+                    - link "Link opens www.amlegal.com in a new tab" [ref=e2431] [cursor=pointer]:
+                      - /url: https://www.amlegal.com/
+                      - img "American Legal Publishing" [ref=e2432]
+              - listitem [ref=e2433]:
+                - paragraph [ref=e2434]: Connect With Us
+                - list [ref=e2435]:
+                  - listitem [ref=e2436]:
+                    - link "Link opens www.facebook.com in a new tab" [ref=e2437] [cursor=pointer]:
+                      - /url: https://www.facebook.com/pages/International-Code-Council/122907857740822
+                      - generic [ref=e2438]: 󰈌
+                  - listitem [ref=e2439]:
+                    - link "Link opens www.linkedin.com in a new tab" [ref=e2440] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/company/31134
+                      - generic [ref=e2441]: 󰌻
+                  - listitem [ref=e2442]:
+                    - link "Link opens www.youtube.com in a new tab" [ref=e2443] [cursor=pointer]:
+                      - /url: https://www.youtube.com/user/ICCMEDIA
+                      - generic [ref=e2444]: 󰗃
+                  - listitem [ref=e2445]:
+                    - link "Link opens twitter.com in a new tab" [ref=e2446] [cursor=pointer]:
+                      - /url: https://twitter.com/IntlCodeCouncil
+                  - listitem [ref=e2448]:
+                    - link "Link opens www.flickr.com in a new tab" [ref=e2449] [cursor=pointer]:
+                      - /url: https://www.flickr.com/photos/internationalcodecouncil/
+            - list [ref=e2452]:
+              - listitem [ref=e2453]:
+                - link "Link opens www.iccsafe.org in a new tab" [ref=e2454] [cursor=pointer]:
+                  - /url: https://www.iccsafe.org/about/icc-online-privacy-policy/
+                  - text: Privacy Policy
+              - listitem [ref=e2455]:
+                - link "Link opens www.iccsafe.org in a new tab" [ref=e2456] [cursor=pointer]:
+                  - /url: https://www.iccsafe.org/about/terms-of-use/
+                  - text: Terms of Use
+              - listitem [ref=e2457]:
+                - link "Link opens www.iccsafe.org in a new tab" [ref=e2458] [cursor=pointer]:
+                  - /url: https://www.iccsafe.org/about/contact-icc/
+                  - text: Contact Us
+              - listitem [ref=e2459]:
+                - link "Link opens www.iccsafe.org in a new tab" [ref=e2460] [cursor=pointer]:
+                  - /url: https://www.iccsafe.org/content/accessibility/
+                  - text: Accessibility Policy
+            - paragraph [ref=e2462]: COPYRIGHT © 2026 INTERNATIONAL CODE COUNCIL, INC. ALL RIGHTS RESERVED.
+      - generic: 󰗖
+      - generic: 󰂜
+    - document: 󰀦 󰋼

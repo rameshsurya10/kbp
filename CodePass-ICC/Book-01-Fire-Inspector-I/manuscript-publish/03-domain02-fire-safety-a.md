@@ -82,7 +82,7 @@ The four sub-topics in this chapter share a common thread: they're about the bui
 
 **what it is.** The field-verification skill that connects directly back to Section 3.2 — confirming that a building's actual, as-built condition (structural fireproofing, rated wall and floor/ceiling assemblies, opening protectives like fire doors and dampers, penetration firestopping) still matches the construction type on record, rather than assuming the paperwork alone stays current after occupancy.
 
-**where it lives.** This sub-topic draws on the construction-classification chapter of the 2024 IBC for what protection a given type or sub-type calls for, combined with the fire-resistance-rated construction provisions (rated assemblies, opening protectives, penetration firestopping) found across the 2024 IBC and referenced for ongoing maintenance in the 2024 IFC's existing-building provisions. IFSTA supplies field-verification technique — recognizing damaged fireproofing, an unsealed penetration, a missing rating label, or an undocumented alteration.
+**where it lives.** This sub-topic draws on the construction-classification chapter of the 2024 IBC for what protection a given type or sub-type calls for, combined with the fire-resistance-rated construction provisions (rated assemblies, opening protectives, penetration firestopping) found across the 2024 IBC and carried into ongoing maintenance by 2024 IFC Ch. 7 (Fire and Smoke Protection Features). IFSTA supplies field-verification technique — recognizing damaged fireproofing, an unsealed penetration, a missing rating label, or an undocumented alteration.
 
 **on the test.** Expect scenarios describing damaged fireproofing, unsealed penetrations through a rated wall or floor/ceiling assembly, an oversized or unprotected opening in a fire wall, undersized structural members, or a renovation that changed structural protection — the correct answer usually treats the discrepancy as something that needs verification against the record, not something to assume away.
 
@@ -791,7 +791,7 @@ D. Treat tie-in details as verified during the ceiling's own separate inspection
 
 **Q46: D** — ITM records available on-site to confirm readiness; 2024 IFC fire-protection-systems chapter, recordkeeping provisions.
 
-**Q47: A** — documented periodic generator exercise/load test; 2024 IFC fire-protection-systems chapter, referencing NFPA 110 for emergency/standby power.
+**Q47: A** — documented periodic generator exercise/load test; 2024 IFC Ch. 12 (Energy Systems), emergency and standby power testing/maintenance provisions.
 
 **Q48: C** — FDC waterway and threads checked for obstruction or damage; 2024 IFC fire-protection-systems chapter, referencing NFPA 25.
 
@@ -845,7 +845,7 @@ D. Treat tie-in details as verified during the ceiling's own separate inspection
 
 **Q73: C** — fireproofing condition supporting the recorded type's fire-resistance protection; 2024 IBC fire-resistance-rated construction provisions.
 
-**Q74: D** — functioning closer maintaining a rated door assembly's purpose; 2024 IFC existing-building maintenance provisions.
+**Q74: D** — functioning closer maintaining a rated door assembly's purpose; 2024 IFC Ch. 7 — opening protectives, door inspection and maintenance provisions.
 
 **Q75: B** — firestopping maintaining a rated wall's fire-resistance rating; 2024 IBC fire-resistance-rated construction provisions.
 

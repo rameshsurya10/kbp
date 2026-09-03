@@ -1,0 +1,2429 @@
+- generic [active] [ref=f35e1]:
+  - alertdialog "Cookie Consent Prompt" [ref=f35e2]:
+    - generic [ref=f35e4]:
+      - generic [ref=f35e5]:
+        - text: We use essential cookies to make our site work. With your consent, we may also use non-essential cookies to improve user experience, personalize content, and analyze website traffic. For these reasons, we may share your site usage data with our analytics partners. By clicking “Accept,” you agree to our website's cookie use as described in our
+        - button "Cookie Policy" [ref=f35e6] [cursor=pointer]
+        - text: . You can change your cookie settings at any time by clicking “
+        - button "Preferences" [ref=f35e7] [cursor=pointer]
+        - text: .”
+      - generic [ref=f35e8]:
+        - button "Preferences" [ref=f35e9] [cursor=pointer]
+        - button "Accept" [ref=f35e10] [cursor=pointer]
+  - generic [ref=f35e12]:
+    - generic [ref=f35e13]:
+      - generic: 󰙴 󰅖
+      - generic:
+        - generic: 󰙴 󰅖
+        - banner [ref=f35e14]:
+          - generic [ref=f35e15]:
+            - button [ref=f35e17] [cursor=pointer]:
+              - generic [ref=f35e18]: menu
+            - link "Link opens home page" [ref=f35e21] [cursor=pointer]:
+              - /url: /
+              - img "ICC Digital Codes Home" [ref=f35e23]
+            - generic [ref=f35e24]:
+              - button "ICC Solutions" [ref=f35e25] [cursor=pointer]:
+                - generic [ref=f35e26]: 󰀻
+              - button "Help icon button opens help and feedback options" [ref=f35e28] [cursor=pointer]:
+                - generic [ref=f35e29]: 󰘥
+              - button "Sign in" [ref=f35e31] [cursor=pointer]:
+                - generic [ref=f35e33]:
+                  - generic [ref=f35e34]: 󰀄
+                  - paragraph [ref=f35e40]: Sign In
+          - generic [ref=f35e44]:
+            - generic [ref=f35e48]:
+              - group
+              - generic [ref=f35e49]:
+                - generic: Search Digital Codes
+                - textbox "Search Digital Codes" [ref=f35e50]
+              - button "Search Digital Codes" [ref=f35e54] [cursor=pointer]:
+                - generic [ref=f35e55]: 󰍉
+            - text: 󱘇 󰧭 󰧭 󰧭 󰧭 󰧭 󰪸 󱩾 󰥶
+      - main [ref=f35e57]:
+        - generic [ref=f35e59]:
+          - generic [ref=f35e61]:
+            - generic [ref=f35e62]:
+              - generic [ref=f35e64]:
+                - button "Click to close side menu" [expanded] [ref=f35e67] [cursor=pointer]:
+                  - generic [ref=f35e68]: 󰮫
+                - generic [ref=f35e70]:
+                  - generic [ref=f35e72]:
+                    - link "Codes" [ref=f35e73] [cursor=pointer]:
+                      - /url: /codes
+                    - text: /
+                    - link "I-Codes" [ref=f35e74] [cursor=pointer]:
+                      - /url: /codes/i-codes
+                    - text: /
+                    - button "2024 International Fire Code (IFC)" [ref=f35e75] [cursor=pointer]:
+                      - text: 2024 International Fire Code (IFC)
+                      - generic [ref=f35e76]: 󰅀
+                  - heading "CHAPTER 6 BUILDING SERVICES AND SYSTEMS" [level=1] [ref=f35e77]
+                - generic [ref=f35e79]:
+                  - button "Full-width" [ref=f35e80] [cursor=pointer]:
+                    - generic [ref=f35e81]: 󰊓
+                  - button "Code legend" [ref=f35e83] [cursor=pointer]:
+                    - generic [ref=f35e84]: 󰋽
+                  - button "Status of this title" [ref=f35e86] [cursor=pointer]:
+                    - generic [ref=f35e87]: 󰿇
+              - alert [ref=f35e89]:
+                - generic [ref=f35e90]:
+                  - generic [ref=f35e92]:
+                    - generic [ref=f35e93]:
+                      - generic [ref=f35e94]: 󰋽
+                      - text: You are viewing a Historical version of this title. Do you want to view the most recent version?
+                    - generic [ref=f35e95]:
+                      - button "Yes" [ref=f35e96] [cursor=pointer]
+                      - button "No, Dismiss" [ref=f35e98] [cursor=pointer]
+                  - button "Alert Close Icon Button" [ref=f35e101] [cursor=pointer]:
+                    - generic [ref=f35e102]: 󰅖
+            - generic [ref=f35e104]:
+              - navigation [ref=f35e105]:
+                - generic [ref=f35e106]:
+                  - generic [ref=f35e107]:
+                    - generic [ref=f35e108]:
+                      - generic [ref=f35e109]:
+                        - heading "2024 International Fire Code (IFC)" [level=4] [ref=f35e111]
+                        - button "Add to Favorite" [ref=f35e117] [cursor=pointer]: favorite_border
+                      - 'button "Version: Oct 2023 (Historical)" [ref=f35e122] [cursor=pointer]':
+                        - generic [ref=f35e123]:
+                          - generic [ref=f35e124]:
+                            - generic [ref=f35e125]: "Version: Oct 2023 (Historical)"
+                            - textbox "Versions"
+                          - generic [ref=f35e127]: 󰍝
+                    - separator [ref=f35e130]
+                    - navigation "section navigation" [ref=f35e131]:
+                      - tablist [ref=f35e133]:
+                        - generic [ref=f35e135]:
+                          - tab "Contents" [selected] [ref=f35e138] [cursor=pointer]
+                          - tab "Notes" [ref=f35e139] [cursor=pointer]:
+                            - generic [ref=f35e140]: 󰍁
+                            - text: Notes
+                          - tab "Insights" [ref=f35e141] [cursor=pointer]:
+                            - generic [ref=f35e142]: 󰍁
+                            - text: Insights
+                  - separator [ref=f35e143]
+                  - generic [ref=f35e144]:
+                    - link [ref=f35e145] [cursor=pointer]:
+                      - /url: /content/IFC2024P1
+                      - paragraph [ref=f35e149]: Overview
+                    - list [ref=f35e151]:
+                      - listitem [ref=f35e152]:
+                        - generic [ref=f35e153]:
+                          - button "Chapter Item Pointer Icons Copyright" [ref=f35e155] [cursor=pointer]
+                          - paragraph [ref=f35e157]:
+                            - link "Copyright" [ref=f35e158] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f35e159]:
+                        - generic [ref=f35e160]:
+                          - button "Chapter Item Pointer Icons NEW DESIGN FOR THE 2024 INTERNATIONAL CODES" [ref=f35e162] [cursor=pointer]
+                          - paragraph [ref=f35e164]:
+                            - link "NEW DESIGN FOR THE 2024 INTERNATIONAL CODES" [ref=f35e165] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f35e166]:
+                        - generic [ref=f35e167]:
+                          - button "Chapter Item Pointer Icons PREFACE" [ref=f35e169] [cursor=pointer]
+                          - paragraph [ref=f35e171]:
+                            - link "PREFACE" [ref=f35e172] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f35e173]:
+                        - generic [ref=f35e174]:
+                          - button "Chapter Item Pointer Icons Part I— Administrative" [ref=f35e176] [cursor=pointer]:
+                            - generic [ref=f35e177]: 󰅂
+                          - paragraph [ref=f35e180]:
+                            - link "Part I— Administrative" [ref=f35e181] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f35e182]:
+                        - generic [ref=f35e183]:
+                          - button "Chapter Item Pointer Icons CHAPTER 1 SCOPE AND ADMINISTRATION" [ref=f35e185] [cursor=pointer]:
+                            - generic [ref=f35e186]: 󰅂
+                          - paragraph [ref=f35e189]:
+                            - link "CHAPTER 1 SCOPE AND ADMINISTRATION" [ref=f35e190] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f35e191]:
+                        - generic [ref=f35e192]:
+                          - button "Chapter Item Pointer Icons CHAPTER 2 DEFINITIONS" [ref=f35e194] [cursor=pointer]:
+                            - generic [ref=f35e195]: 󰅂
+                          - paragraph [ref=f35e198]:
+                            - link "CHAPTER 2 DEFINITIONS" [ref=f35e199] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f35e200]:
+                        - generic [ref=f35e201]:
+                          - button "Chapter Item Pointer Icons Part II— General Safety Provisions" [ref=f35e203] [cursor=pointer]:
+                            - generic [ref=f35e204]: 󰅂
+                          - paragraph [ref=f35e207]:
+                            - link "Part II— General Safety Provisions" [ref=f35e208] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f35e209]:
+                        - generic [ref=f35e210]:
+                          - button "Chapter Item Pointer Icons CHAPTER 3 GENERAL REQUIREMENTS" [ref=f35e212] [cursor=pointer]:
+                            - generic [ref=f35e213]: 󰅂
+                          - paragraph [ref=f35e216]:
+                            - link "CHAPTER 3 GENERAL REQUIREMENTS" [ref=f35e217] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f35e218]:
+                        - generic [ref=f35e219]:
+                          - button "Chapter Item Pointer Icons CHAPTER 4 EMERGENCY PLANNING AND PREPAREDNESS" [ref=f35e221] [cursor=pointer]:
+                            - generic [ref=f35e222]: 󰅂
+                          - paragraph [ref=f35e225]:
+                            - link "CHAPTER 4 EMERGENCY PLANNING AND PREPAREDNESS" [ref=f35e226] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f35e227]:
+                        - generic [ref=f35e228]:
+                          - button "Chapter Item Pointer Icons Part III— Building and Equipment Design Features" [ref=f35e230] [cursor=pointer]:
+                            - generic [ref=f35e231]: 󰅂
+                          - paragraph [ref=f35e234]:
+                            - link "Part III— Building and Equipment Design Features" [ref=f35e235] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f35e236]:
+                        - generic [ref=f35e237]:
+                          - button "Chapter Item Pointer Icons CHAPTER 5 FIRE SERVICE FEATURES" [ref=f35e239] [cursor=pointer]:
+                            - generic [ref=f35e240]: 󰅂
+                          - paragraph [ref=f35e243]:
+                            - link "CHAPTER 5 FIRE SERVICE FEATURES" [ref=f35e244] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f35e245]:
+                        - generic [ref=f35e246]:
+                          - button "Chapter Item Pointer Icons CHAPTER 6 BUILDING SERVICES AND SYSTEMS" [ref=f35e248] [cursor=pointer]:
+                            - generic [ref=f35e249]: 󰅀
+                          - paragraph [ref=f35e252]:
+                            - link "CHAPTER 6 BUILDING SERVICES AND SYSTEMS" [ref=f35e253] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                        - list [ref=f35e255]:
+                          - listitem [ref=f35e256]:
+                            - generic [ref=f35e257]:
+                              - button "Chapter Item Pointer Icons SECTION 601 GENERAL" [ref=f35e259] [cursor=pointer]:
+                                - generic [ref=f35e260]: 󰅂
+                              - paragraph [ref=f35e263]:
+                                - link "SECTION 601 GENERAL" [ref=f35e264] [cursor=pointer]:
+                                  - /url: javascript:void(0);
+                          - listitem [ref=f35e265]:
+                            - generic [ref=f35e266]:
+                              - button "Chapter Item Pointer Icons SECTION 602 DEFINITIONS" [ref=f35e268] [cursor=pointer]:
+                                - generic [ref=f35e269]: 󰅂
+                              - paragraph [ref=f35e272]:
+                                - link "SECTION 602 DEFINITIONS" [ref=f35e273] [cursor=pointer]:
+                                  - /url: javascript:void(0);
+                          - listitem [ref=f35e274]:
+                            - generic [ref=f35e275]:
+                              - button "Chapter Item Pointer Icons SECTION 603 ELECTRICAL EQUIPMENT, WIRING AND HAZARDS" [ref=f35e277] [cursor=pointer]:
+                                - generic [ref=f35e278]: 󰅂
+                              - paragraph [ref=f35e281]:
+                                - link "SECTION 603 ELECTRICAL EQUIPMENT, WIRING AND HAZARDS" [ref=f35e282] [cursor=pointer]:
+                                  - /url: javascript:void(0);
+                          - listitem [ref=f35e283]:
+                            - generic [ref=f35e284]:
+                              - button "Chapter Item Pointer Icons SECTION 604 ELEVATOR OPERATION, MAINTENANCE AND FIRE SERVICE KEYS" [ref=f35e286] [cursor=pointer]:
+                                - generic [ref=f35e287]: 󰅂
+                              - paragraph [ref=f35e290]:
+                                - link "SECTION 604 ELEVATOR OPERATION, MAINTENANCE AND FIRE SERVICE KEYS" [ref=f35e291] [cursor=pointer]:
+                                  - /url: javascript:void(0);
+                          - listitem [ref=f35e292]:
+                            - generic [ref=f35e293]:
+                              - button "Chapter Item Pointer Icons SECTION 605 FUEL-FIRED APPLIANCES" [ref=f35e295] [cursor=pointer]:
+                                - generic [ref=f35e296]: 󰅂
+                              - paragraph [ref=f35e299]:
+                                - link "SECTION 605 FUEL-FIRED APPLIANCES" [ref=f35e300] [cursor=pointer]:
+                                  - /url: javascript:void(0);
+                          - listitem [ref=f35e301]:
+                            - generic [ref=f35e302]:
+                              - button "Chapter Item Pointer Icons SECTION 606 COMMERCIAL COOKING EQUIPMENT AND SYSTEMS" [ref=f35e304] [cursor=pointer]:
+                                - generic [ref=f35e305]: 󰅂
+                              - paragraph [ref=f35e308]:
+                                - link "SECTION 606 COMMERCIAL COOKING EQUIPMENT AND SYSTEMS" [ref=f35e309] [cursor=pointer]:
+                                  - /url: javascript:void(0);
+                          - listitem [ref=f35e310]:
+                            - generic [ref=f35e311]:
+                              - button "Chapter Item Pointer Icons SECTION 607 COMMERCIAL COOKING OIL STORAGE" [ref=f35e313] [cursor=pointer]:
+                                - generic [ref=f35e314]: 󰅂
+                              - paragraph [ref=f35e317]:
+                                - link "SECTION 607 COMMERCIAL COOKING OIL STORAGE" [ref=f35e318] [cursor=pointer]:
+                                  - /url: javascript:void(0);
+                          - listitem [ref=f35e319]:
+                            - generic [ref=f35e320]:
+                              - button "Chapter Item Pointer Icons SECTION 608 MECHANICAL REFRIGERATION" [ref=f35e322] [cursor=pointer]:
+                                - generic [ref=f35e323]: 󰅂
+                              - paragraph [ref=f35e326]:
+                                - link "SECTION 608 MECHANICAL REFRIGERATION" [ref=f35e327] [cursor=pointer]:
+                                  - /url: javascript:void(0);
+                          - listitem [ref=f35e328]:
+                            - generic [ref=f35e329]:
+                              - button "Chapter Item Pointer Icons SECTION 609 HYPERBARIC FACILITIES" [ref=f35e331] [cursor=pointer]:
+                                - generic [ref=f35e332]: 󰅂
+                              - paragraph [ref=f35e335]:
+                                - link "SECTION 609 HYPERBARIC FACILITIES" [ref=f35e336] [cursor=pointer]:
+                                  - /url: javascript:void(0);
+                          - listitem [ref=f35e337]:
+                            - generic [ref=f35e338]:
+                              - button "Chapter Item Pointer Icons SECTION 610 CLOTHES DRYER EXHAUST SYSTEMS" [ref=f35e340] [cursor=pointer]:
+                                - generic [ref=f35e341]: 󰅂
+                              - paragraph [ref=f35e344]:
+                                - link "SECTION 610 CLOTHES DRYER EXHAUST SYSTEMS" [ref=f35e345] [cursor=pointer]:
+                                  - /url: javascript:void(0);
+                      - listitem [ref=f35e346]:
+                        - generic [ref=f35e347]:
+                          - button "Chapter Item Pointer Icons CHAPTER 7 FIRE AND SMOKE PROTECTION FEATURES" [ref=f35e349] [cursor=pointer]:
+                            - generic [ref=f35e350]: 󰅂
+                          - paragraph [ref=f35e353]:
+                            - link "CHAPTER 7 FIRE AND SMOKE PROTECTION FEATURES" [ref=f35e354] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f35e355]:
+                        - generic [ref=f35e356]:
+                          - button "Chapter Item Pointer Icons CHAPTER 8 INTERIOR FINISH, DECORATIVE MATERIALS AND FURNISHINGS" [ref=f35e358] [cursor=pointer]:
+                            - generic [ref=f35e359]: 󰅂
+                          - paragraph [ref=f35e362]:
+                            - link "CHAPTER 8 INTERIOR FINISH, DECORATIVE MATERIALS AND FURNISHINGS" [ref=f35e363] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f35e364]:
+                        - generic [ref=f35e365]:
+                          - button "Chapter Item Pointer Icons CHAPTER 9 FIRE PROTECTION AND LIFE SAFETY SYSTEMS" [ref=f35e367] [cursor=pointer]:
+                            - generic [ref=f35e368]: 󰅂
+                          - paragraph [ref=f35e371]:
+                            - link "CHAPTER 9 FIRE PROTECTION AND LIFE SAFETY SYSTEMS" [ref=f35e372] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f35e373]:
+                        - generic [ref=f35e374]:
+                          - button "Chapter Item Pointer Icons CHAPTER 10 MEANS OF EGRESS" [ref=f35e376] [cursor=pointer]:
+                            - generic [ref=f35e377]: 󰅂
+                          - paragraph [ref=f35e380]:
+                            - link "CHAPTER 10 MEANS OF EGRESS" [ref=f35e381] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f35e382]:
+                        - generic [ref=f35e383]:
+                          - button "Chapter Item Pointer Icons CHAPTER 11 CONSTRUCTION REQUIREMENTS FOR EXISTING BUILDINGS" [ref=f35e385] [cursor=pointer]:
+                            - generic [ref=f35e386]: 󰅂
+                          - paragraph [ref=f35e389]:
+                            - link "CHAPTER 11 CONSTRUCTION REQUIREMENTS FOR EXISTING BUILDINGS" [ref=f35e390] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f35e391]:
+                        - generic [ref=f35e392]:
+                          - button "Chapter Item Pointer Icons CHAPTER 12 ENERGY SYSTEMS" [ref=f35e394] [cursor=pointer]:
+                            - generic [ref=f35e395]: 󰅂
+                          - paragraph [ref=f35e398]:
+                            - link "CHAPTER 12 ENERGY SYSTEMS" [ref=f35e399] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f35e400]:
+                        - generic [ref=f35e401]:
+                          - button "Chapter Item Pointer Icons CHAPTERS 13–19 RESERVED" [ref=f35e403] [cursor=pointer]
+                          - paragraph [ref=f35e405]:
+                            - link "CHAPTERS 13–19 RESERVED" [ref=f35e406] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f35e407]:
+                        - generic [ref=f35e408]:
+                          - button "Chapter Item Pointer Icons Part IV— Special Occupancies and Operations" [ref=f35e410] [cursor=pointer]:
+                            - generic [ref=f35e411]: 󰅂
+                          - paragraph [ref=f35e414]:
+                            - link "Part IV— Special Occupancies and Operations" [ref=f35e415] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f35e416]:
+                        - generic [ref=f35e417]:
+                          - button "Chapter Item Pointer Icons CHAPTER 20 AVIATION FACILITIES" [ref=f35e419] [cursor=pointer]:
+                            - generic [ref=f35e420]: 󰅂
+                          - paragraph [ref=f35e423]:
+                            - link "CHAPTER 20 AVIATION FACILITIES" [ref=f35e424] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f35e425]:
+                        - generic [ref=f35e426]:
+                          - button "Chapter Item Pointer Icons CHAPTER 21 DRY CLEANING" [ref=f35e428] [cursor=pointer]:
+                            - generic [ref=f35e429]: 󰅂
+                          - paragraph [ref=f35e432]:
+                            - link "CHAPTER 21 DRY CLEANING" [ref=f35e433] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f35e434]:
+                        - generic [ref=f35e435]:
+                          - button "Chapter Item Pointer Icons CHAPTER 22 COMBUSTIBLE DUST-PRODUCING OPERATIONS" [ref=f35e437] [cursor=pointer]:
+                            - generic [ref=f35e438]: 󰅂
+                          - paragraph [ref=f35e441]:
+                            - link "CHAPTER 22 COMBUSTIBLE DUST-PRODUCING OPERATIONS" [ref=f35e442] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f35e443]:
+                        - generic [ref=f35e444]:
+                          - button "Chapter Item Pointer Icons CHAPTER 23 MOTOR FUEL-DISPENSING FACILITIES AND REPAIR GARAGES" [ref=f35e446] [cursor=pointer]:
+                            - generic [ref=f35e447]: 󰅂
+                          - paragraph [ref=f35e450]:
+                            - link "CHAPTER 23 MOTOR FUEL-DISPENSING FACILITIES AND REPAIR GARAGES" [ref=f35e451] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f35e452]:
+                        - generic [ref=f35e453]:
+                          - button "Chapter Item Pointer Icons CHAPTER 24 FLAMMABLE FINISHES" [ref=f35e455] [cursor=pointer]:
+                            - generic [ref=f35e456]: 󰅂
+                          - paragraph [ref=f35e459]:
+                            - link "CHAPTER 24 FLAMMABLE FINISHES" [ref=f35e460] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f35e461]:
+                        - generic [ref=f35e462]:
+                          - button "Chapter Item Pointer Icons CHAPTER 25 FRUIT AND CROP RIPENING" [ref=f35e464] [cursor=pointer]:
+                            - generic [ref=f35e465]: 󰅂
+                          - paragraph [ref=f35e468]:
+                            - link "CHAPTER 25 FRUIT AND CROP RIPENING" [ref=f35e469] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f35e470]:
+                        - generic [ref=f35e471]:
+                          - button "Chapter Item Pointer Icons CHAPTER 26 FUMIGATION AND INSECTICIDAL FOGGING" [ref=f35e473] [cursor=pointer]:
+                            - generic [ref=f35e474]: 󰅂
+                          - paragraph [ref=f35e477]:
+                            - link "CHAPTER 26 FUMIGATION AND INSECTICIDAL FOGGING" [ref=f35e478] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f35e479]:
+                        - generic [ref=f35e480]:
+                          - button "Chapter Item Pointer Icons CHAPTER 27 SEMICONDUCTOR FABRICATION FACILITIES" [ref=f35e482] [cursor=pointer]:
+                            - generic [ref=f35e483]: 󰅂
+                          - paragraph [ref=f35e486]:
+                            - link "CHAPTER 27 SEMICONDUCTOR FABRICATION FACILITIES" [ref=f35e487] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f35e488]:
+                        - generic [ref=f35e489]:
+                          - button "Chapter Item Pointer Icons CHAPTER 28 LUMBER YARDS AND AGRO-INDUSTRIAL, SOLID BIOMASS AND WOODWORKING FACILITIES" [ref=f35e491] [cursor=pointer]:
+                            - generic [ref=f35e492]: 󰅂
+                          - paragraph [ref=f35e495]:
+                            - link "CHAPTER 28 LUMBER YARDS AND AGRO-INDUSTRIAL, SOLID BIOMASS AND WOODWORKING FACILITIES" [ref=f35e496] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f35e497]:
+                        - generic [ref=f35e498]:
+                          - button "Chapter Item Pointer Icons CHAPTER 29 MANUFACTURE OF ORGANIC COATINGS" [ref=f35e500] [cursor=pointer]:
+                            - generic [ref=f35e501]: 󰅂
+                          - paragraph [ref=f35e504]:
+                            - link "CHAPTER 29 MANUFACTURE OF ORGANIC COATINGS" [ref=f35e505] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f35e506]:
+                        - generic [ref=f35e507]:
+                          - button "Chapter Item Pointer Icons CHAPTER 30 INDUSTRIAL OVENS" [ref=f35e509] [cursor=pointer]:
+                            - generic [ref=f35e510]: 󰅂
+                          - paragraph [ref=f35e513]:
+                            - link "CHAPTER 30 INDUSTRIAL OVENS" [ref=f35e514] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f35e515]:
+                        - generic [ref=f35e516]:
+                          - button "Chapter Item Pointer Icons CHAPTER 31 TENTS, TEMPORARY SPECIAL EVENT STRUCTURES AND OTHER MEMBRANE STRUCTURES" [ref=f35e518] [cursor=pointer]:
+                            - generic [ref=f35e519]: 󰅂
+                          - paragraph [ref=f35e522]:
+                            - link "CHAPTER 31 TENTS, TEMPORARY SPECIAL EVENT STRUCTURES AND OTHER MEMBRANE STRUCTURES" [ref=f35e523] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f35e524]:
+                        - generic [ref=f35e525]:
+                          - button "Chapter Item Pointer Icons CHAPTER 32 HIGH-PILED COMBUSTIBLE STORAGE" [ref=f35e527] [cursor=pointer]:
+                            - generic [ref=f35e528]: 󰅂
+                          - paragraph [ref=f35e531]:
+                            - link "CHAPTER 32 HIGH-PILED COMBUSTIBLE STORAGE" [ref=f35e532] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f35e533]:
+                        - generic [ref=f35e534]:
+                          - button "Chapter Item Pointer Icons CHAPTER 33 FIRE SAFETY DURING CONSTRUCTION AND DEMOLITION" [ref=f35e536] [cursor=pointer]:
+                            - generic [ref=f35e537]: 󰅂
+                          - paragraph [ref=f35e540]:
+                            - link "CHAPTER 33 FIRE SAFETY DURING CONSTRUCTION AND DEMOLITION" [ref=f35e541] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f35e542]:
+                        - generic [ref=f35e543]:
+                          - button "Chapter Item Pointer Icons CHAPTER 34 TIRE REBUILDING AND TIRE STORAGE" [ref=f35e545] [cursor=pointer]:
+                            - generic [ref=f35e546]: 󰅂
+                          - paragraph [ref=f35e549]:
+                            - link "CHAPTER 34 TIRE REBUILDING AND TIRE STORAGE" [ref=f35e550] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f35e551]:
+                        - generic [ref=f35e552]:
+                          - button "Chapter Item Pointer Icons CHAPTER 35 WELDING AND OTHER HOT WORK" [ref=f35e554] [cursor=pointer]:
+                            - generic [ref=f35e555]: 󰅂
+                          - paragraph [ref=f35e558]:
+                            - link "CHAPTER 35 WELDING AND OTHER HOT WORK" [ref=f35e559] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f35e560]:
+                        - generic [ref=f35e561]:
+                          - button "Chapter Item Pointer Icons CHAPTER 36 MARINAS" [ref=f35e563] [cursor=pointer]:
+                            - generic [ref=f35e564]: 󰅂
+                          - paragraph [ref=f35e567]:
+                            - link "CHAPTER 36 MARINAS" [ref=f35e568] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f35e569]:
+                        - generic [ref=f35e570]:
+                          - button "Chapter Item Pointer Icons CHAPTER 37 COMBUSTIBLE FIBERS" [ref=f35e572] [cursor=pointer]:
+                            - generic [ref=f35e573]: 󰅂
+                          - paragraph [ref=f35e576]:
+                            - link "CHAPTER 37 COMBUSTIBLE FIBERS" [ref=f35e577] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f35e578]:
+                        - generic [ref=f35e579]:
+                          - button "Chapter Item Pointer Icons CHAPTER 38 HIGHER EDUCATION LABORATORIES" [ref=f35e581] [cursor=pointer]:
+                            - generic [ref=f35e582]: 󰅂
+                          - paragraph [ref=f35e585]:
+                            - link "CHAPTER 38 HIGHER EDUCATION LABORATORIES" [ref=f35e586] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f35e587]:
+                        - generic [ref=f35e588]:
+                          - button "Chapter Item Pointer Icons CHAPTER 39 PROCESSING AND EXTRACTION FACILITIES" [ref=f35e590] [cursor=pointer]:
+                            - generic [ref=f35e591]: 󰅂
+                          - paragraph [ref=f35e594]:
+                            - link "CHAPTER 39 PROCESSING AND EXTRACTION FACILITIES" [ref=f35e595] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f35e596]:
+                        - generic [ref=f35e597]:
+                          - button "Chapter Item Pointer Icons CHAPTER 40 STORAGE OF DISTILLED SPIRITS AND WINES" [ref=f35e599] [cursor=pointer]:
+                            - generic [ref=f35e600]: 󰅂
+                          - paragraph [ref=f35e603]:
+                            - link "CHAPTER 40 STORAGE OF DISTILLED SPIRITS AND WINES" [ref=f35e604] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f35e605]:
+                        - generic [ref=f35e606]:
+                          - button "Chapter Item Pointer Icons CHAPTER 41 TEMPORARY HEATING AND COOKING OPERATIONS" [ref=f35e608] [cursor=pointer]:
+                            - generic [ref=f35e609]: 󰅂
+                          - paragraph [ref=f35e612]:
+                            - link "CHAPTER 41 TEMPORARY HEATING AND COOKING OPERATIONS" [ref=f35e613] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f35e614]:
+                        - generic [ref=f35e615]:
+                          - button "Chapter Item Pointer Icons CHAPTERS 42–49 RESERVED" [ref=f35e617] [cursor=pointer]
+                          - paragraph [ref=f35e619]:
+                            - link "CHAPTERS 42–49 RESERVED" [ref=f35e620] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f35e621]:
+                        - generic [ref=f35e622]:
+                          - button "Chapter Item Pointer Icons Part V— Hazardous Materials" [ref=f35e624] [cursor=pointer]:
+                            - generic [ref=f35e625]: 󰅂
+                          - paragraph [ref=f35e628]:
+                            - link "Part V— Hazardous Materials" [ref=f35e629] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f35e630]:
+                        - generic [ref=f35e631]:
+                          - button "Chapter Item Pointer Icons CHAPTER 50 HAZARDOUS MATERIALS—GENERAL PROVISIONS" [ref=f35e633] [cursor=pointer]:
+                            - generic [ref=f35e634]: 󰅂
+                          - paragraph [ref=f35e637]:
+                            - link "CHAPTER 50 HAZARDOUS MATERIALS—GENERAL PROVISIONS" [ref=f35e638] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f35e639]:
+                        - generic [ref=f35e640]:
+                          - button "Chapter Item Pointer Icons CHAPTER 51 AEROSOLS" [ref=f35e642] [cursor=pointer]:
+                            - generic [ref=f35e643]: 󰅂
+                          - paragraph [ref=f35e646]:
+                            - link "CHAPTER 51 AEROSOLS" [ref=f35e647] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f35e648]:
+                        - generic [ref=f35e649]:
+                          - button "Chapter Item Pointer Icons CHAPTER 52 RESERVED" [ref=f35e651] [cursor=pointer]
+                          - paragraph [ref=f35e653]:
+                            - link "CHAPTER 52 RESERVED" [ref=f35e654] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f35e655]:
+                        - generic [ref=f35e656]:
+                          - button "Chapter Item Pointer Icons CHAPTER 53 COMPRESSED GASES" [ref=f35e658] [cursor=pointer]:
+                            - generic [ref=f35e659]: 󰅂
+                          - paragraph [ref=f35e662]:
+                            - link "CHAPTER 53 COMPRESSED GASES" [ref=f35e663] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f35e664]:
+                        - generic [ref=f35e665]:
+                          - button "Chapter Item Pointer Icons CHAPTER 54 CORROSIVE MATERIALS" [ref=f35e667] [cursor=pointer]:
+                            - generic [ref=f35e668]: 󰅂
+                          - paragraph [ref=f35e671]:
+                            - link "CHAPTER 54 CORROSIVE MATERIALS" [ref=f35e672] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f35e673]:
+                        - generic [ref=f35e674]:
+                          - button "Chapter Item Pointer Icons CHAPTER 55 CRYOGENIC FLUIDS" [ref=f35e676] [cursor=pointer]:
+                            - generic [ref=f35e677]: 󰅂
+                          - paragraph [ref=f35e680]:
+                            - link "CHAPTER 55 CRYOGENIC FLUIDS" [ref=f35e681] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f35e682]:
+                        - generic [ref=f35e683]:
+                          - button "Chapter Item Pointer Icons CHAPTER 56 EXPLOSIVES AND FIREWORKS" [ref=f35e685] [cursor=pointer]:
+                            - generic [ref=f35e686]: 󰅂
+                          - paragraph [ref=f35e689]:
+                            - link "CHAPTER 56 EXPLOSIVES AND FIREWORKS" [ref=f35e690] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f35e691]:
+                        - generic [ref=f35e692]:
+                          - button "Chapter Item Pointer Icons CHAPTER 57 FLAMMABLE AND COMBUSTIBLE LIQUIDS" [ref=f35e694] [cursor=pointer]:
+                            - generic [ref=f35e695]: 󰅂
+                          - paragraph [ref=f35e698]:
+                            - link "CHAPTER 57 FLAMMABLE AND COMBUSTIBLE LIQUIDS" [ref=f35e699] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f35e700]:
+                        - generic [ref=f35e701]:
+                          - button "Chapter Item Pointer Icons CHAPTER 58 FLAMMABLE GASES AND FLAMMABLE CRYOGENIC FLUIDS" [ref=f35e703] [cursor=pointer]:
+                            - generic [ref=f35e704]: 󰅂
+                          - paragraph [ref=f35e707]:
+                            - link "CHAPTER 58 FLAMMABLE GASES AND FLAMMABLE CRYOGENIC FLUIDS" [ref=f35e708] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f35e709]:
+                        - generic [ref=f35e710]:
+                          - button "Chapter Item Pointer Icons CHAPTER 59 FLAMMABLE SOLIDS" [ref=f35e712] [cursor=pointer]:
+                            - generic [ref=f35e713]: 󰅂
+                          - paragraph [ref=f35e716]:
+                            - link "CHAPTER 59 FLAMMABLE SOLIDS" [ref=f35e717] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f35e718]:
+                        - generic [ref=f35e719]:
+                          - button "Chapter Item Pointer Icons CHAPTER 60 HIGHLY TOXIC AND TOXIC MATERIALS" [ref=f35e721] [cursor=pointer]:
+                            - generic [ref=f35e722]: 󰅂
+                          - paragraph [ref=f35e725]:
+                            - link "CHAPTER 60 HIGHLY TOXIC AND TOXIC MATERIALS" [ref=f35e726] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f35e727]:
+                        - generic [ref=f35e728]:
+                          - button "Chapter Item Pointer Icons CHAPTER 61 LIQUEFIED PETROLEUM GASES" [ref=f35e730] [cursor=pointer]:
+                            - generic [ref=f35e731]: 󰅂
+                          - paragraph [ref=f35e734]:
+                            - link "CHAPTER 61 LIQUEFIED PETROLEUM GASES" [ref=f35e735] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f35e736]:
+                        - generic [ref=f35e737]:
+                          - button "Chapter Item Pointer Icons CHAPTER 62 ORGANIC PEROXIDES" [ref=f35e739] [cursor=pointer]:
+                            - generic [ref=f35e740]: 󰅂
+                          - paragraph [ref=f35e743]:
+                            - link "CHAPTER 62 ORGANIC PEROXIDES" [ref=f35e744] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f35e745]:
+                        - generic [ref=f35e746]:
+                          - button "Chapter Item Pointer Icons CHAPTER 63 OXIDIZERS, OXIDIZING GASES AND OXIDIZING CRYOGENIC FLUIDS" [ref=f35e748] [cursor=pointer]:
+                            - generic [ref=f35e749]: 󰅂
+                          - paragraph [ref=f35e752]:
+                            - link "CHAPTER 63 OXIDIZERS, OXIDIZING GASES AND OXIDIZING CRYOGENIC FLUIDS" [ref=f35e753] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f35e754]:
+                        - generic [ref=f35e755]:
+                          - button "Chapter Item Pointer Icons CHAPTER 64 PYROPHORIC MATERIALS" [ref=f35e757] [cursor=pointer]:
+                            - generic [ref=f35e758]: 󰅂
+                          - paragraph [ref=f35e761]:
+                            - link "CHAPTER 64 PYROPHORIC MATERIALS" [ref=f35e762] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f35e763]:
+                        - generic [ref=f35e764]:
+                          - button "Chapter Item Pointer Icons CHAPTER 65 PYROXYLIN (CELLULOSE NITRATE) PLASTICS" [ref=f35e766] [cursor=pointer]:
+                            - generic [ref=f35e767]: 󰅂
+                          - paragraph [ref=f35e770]:
+                            - link "CHAPTER 65 PYROXYLIN (CELLULOSE NITRATE) PLASTICS" [ref=f35e771] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f35e772]:
+                        - generic [ref=f35e773]:
+                          - button "Chapter Item Pointer Icons CHAPTER 66 UNSTABLE (REACTIVE) MATERIALS" [ref=f35e775] [cursor=pointer]:
+                            - generic [ref=f35e776]: 󰅂
+                          - paragraph [ref=f35e779]:
+                            - link "CHAPTER 66 UNSTABLE (REACTIVE) MATERIALS" [ref=f35e780] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f35e781]:
+                        - generic [ref=f35e782]:
+                          - button "Chapter Item Pointer Icons CHAPTER 67 WATER-REACTIVE SOLIDS AND LIQUIDS" [ref=f35e784] [cursor=pointer]:
+                            - generic [ref=f35e785]: 󰅂
+                          - paragraph [ref=f35e788]:
+                            - link "CHAPTER 67 WATER-REACTIVE SOLIDS AND LIQUIDS" [ref=f35e789] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f35e790]:
+                        - generic [ref=f35e791]:
+                          - button "Chapter Item Pointer Icons CHAPTERS 68–79 RESERVED" [ref=f35e793] [cursor=pointer]
+                          - paragraph [ref=f35e795]:
+                            - link "CHAPTERS 68–79 RESERVED" [ref=f35e796] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f35e797]:
+                        - generic [ref=f35e798]:
+                          - button "Chapter Item Pointer Icons Part VI— Referenced Standards" [ref=f35e800] [cursor=pointer]:
+                            - generic [ref=f35e801]: 󰅂
+                          - paragraph [ref=f35e804]:
+                            - link "Part VI— Referenced Standards" [ref=f35e805] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f35e806]:
+                        - generic [ref=f35e807]:
+                          - button "Chapter Item Pointer Icons CHAPTER 80 REFERENCED STANDARDS" [ref=f35e809] [cursor=pointer]:
+                            - generic [ref=f35e810]: 󰅂
+                          - paragraph [ref=f35e813]:
+                            - link "CHAPTER 80 REFERENCED STANDARDS" [ref=f35e814] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f35e815]:
+                        - generic [ref=f35e816]:
+                          - button "Chapter Item Pointer Icons Part VII— Appendices" [ref=f35e818] [cursor=pointer]:
+                            - generic [ref=f35e819]: 󰅂
+                          - paragraph [ref=f35e822]:
+                            - link "Part VII— Appendices" [ref=f35e823] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f35e824]:
+                        - generic [ref=f35e825]:
+                          - button "Chapter Item Pointer Icons APPENDIX A BOARD OF APPEALS" [ref=f35e827] [cursor=pointer]:
+                            - generic [ref=f35e828]: 󰅂
+                          - paragraph [ref=f35e831]:
+                            - link "APPENDIX A BOARD OF APPEALS" [ref=f35e832] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f35e833]:
+                        - generic [ref=f35e834]:
+                          - button "Chapter Item Pointer Icons APPENDIX B FIRE-FLOW REQUIREMENTS FOR BUILDINGS" [ref=f35e836] [cursor=pointer]:
+                            - generic [ref=f35e837]: 󰅂
+                          - paragraph [ref=f35e840]:
+                            - link "APPENDIX B FIRE-FLOW REQUIREMENTS FOR BUILDINGS" [ref=f35e841] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f35e842]:
+                        - generic [ref=f35e843]:
+                          - button "Chapter Item Pointer Icons APPENDIX C FIRE HYDRANT LOCATIONS AND DISTRIBUTION" [ref=f35e845] [cursor=pointer]:
+                            - generic [ref=f35e846]: 󰅂
+                          - paragraph [ref=f35e849]:
+                            - link "APPENDIX C FIRE HYDRANT LOCATIONS AND DISTRIBUTION" [ref=f35e850] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f35e851]:
+                        - generic [ref=f35e852]:
+                          - button "Chapter Item Pointer Icons APPENDIX D FIRE APPARATUS ACCESS ROADS" [ref=f35e854] [cursor=pointer]:
+                            - generic [ref=f35e855]: 󰅂
+                          - paragraph [ref=f35e858]:
+                            - link "APPENDIX D FIRE APPARATUS ACCESS ROADS" [ref=f35e859] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f35e860]:
+                        - generic [ref=f35e861]:
+                          - button "Chapter Item Pointer Icons APPENDIX E HAZARD CATEGORIES" [ref=f35e863] [cursor=pointer]:
+                            - generic [ref=f35e864]: 󰅂
+                          - paragraph [ref=f35e867]:
+                            - link "APPENDIX E HAZARD CATEGORIES" [ref=f35e868] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f35e869]:
+                        - generic [ref=f35e870]:
+                          - button "Chapter Item Pointer Icons APPENDIX F HAZARD RANKING" [ref=f35e872] [cursor=pointer]:
+                            - generic [ref=f35e873]: 󰅂
+                          - paragraph [ref=f35e876]:
+                            - link "APPENDIX F HAZARD RANKING" [ref=f35e877] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f35e878]:
+                        - generic [ref=f35e879]:
+                          - button "Chapter Item Pointer Icons APPENDIX G CRYOGENIC FLUIDS—WEIGHT AND VOLUME EQUIVALENTS" [ref=f35e881] [cursor=pointer]:
+                            - generic [ref=f35e882]: 󰅂
+                          - paragraph [ref=f35e885]:
+                            - link "APPENDIX G CRYOGENIC FLUIDS—WEIGHT AND VOLUME EQUIVALENTS" [ref=f35e886] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f35e887]:
+                        - generic [ref=f35e888]:
+                          - button "Chapter Item Pointer Icons APPENDIX H HAZARDOUS MATERIALS MANAGEMENT PLAN (HMMP) AND HAZARDOUS MATERIALS INVENTORY STATEMENT (HMIS) INSTRUCTIONS" [ref=f35e890] [cursor=pointer]:
+                            - generic [ref=f35e891]: 󰅂
+                          - paragraph [ref=f35e894]:
+                            - link "APPENDIX H HAZARDOUS MATERIALS MANAGEMENT PLAN (HMMP) AND HAZARDOUS MATERIALS INVENTORY STATEMENT (HMIS) INSTRUCTIONS" [ref=f35e895] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f35e896]:
+                        - generic [ref=f35e897]:
+                          - button "Chapter Item Pointer Icons APPENDIX I FIRE PROTECTION SYSTEMS—NONCOMPLIANT CONDITIONS" [ref=f35e899] [cursor=pointer]:
+                            - generic [ref=f35e900]: 󰅂
+                          - paragraph [ref=f35e903]:
+                            - link "APPENDIX I FIRE PROTECTION SYSTEMS—NONCOMPLIANT CONDITIONS" [ref=f35e904] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f35e905]:
+                        - generic [ref=f35e906]:
+                          - button "Chapter Item Pointer Icons APPENDIX J BUILDING INFORMATION SIGN" [ref=f35e908] [cursor=pointer]:
+                            - generic [ref=f35e909]: 󰅂
+                          - paragraph [ref=f35e912]:
+                            - link "APPENDIX J BUILDING INFORMATION SIGN" [ref=f35e913] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f35e914]:
+                        - generic [ref=f35e915]:
+                          - button "Chapter Item Pointer Icons APPENDIX K CONSTRUCTION REQUIREMENTS FOR EXISTING AMBULATORY CARE FACILITIES" [ref=f35e917] [cursor=pointer]:
+                            - generic [ref=f35e918]: 󰅂
+                          - paragraph [ref=f35e921]:
+                            - link "APPENDIX K CONSTRUCTION REQUIREMENTS FOR EXISTING AMBULATORY CARE FACILITIES" [ref=f35e922] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f35e923]:
+                        - generic [ref=f35e924]:
+                          - button "Chapter Item Pointer Icons APPENDIX L REQUIREMENTS FOR FIREFIGHTER AIR REPLENISHMENT SYSTEMS" [ref=f35e926] [cursor=pointer]:
+                            - generic [ref=f35e927]: 󰅂
+                          - paragraph [ref=f35e930]:
+                            - link "APPENDIX L REQUIREMENTS FOR FIREFIGHTER AIR REPLENISHMENT SYSTEMS" [ref=f35e931] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f35e932]:
+                        - generic [ref=f35e933]:
+                          - button "Chapter Item Pointer Icons APPENDIX M HIGH-RISE BUILDINGS—RETROACTIVE AUTOMATIC SPRINKLER REQUIREMENT" [ref=f35e935] [cursor=pointer]:
+                            - generic [ref=f35e936]: 󰅂
+                          - paragraph [ref=f35e939]:
+                            - link "APPENDIX M HIGH-RISE BUILDINGS—RETROACTIVE AUTOMATIC SPRINKLER REQUIREMENT" [ref=f35e940] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f35e941]:
+                        - generic [ref=f35e942]:
+                          - button "Chapter Item Pointer Icons APPENDIX N INDOOR TRADE SHOWS AND EXHIBITIONS" [ref=f35e944] [cursor=pointer]:
+                            - generic [ref=f35e945]: 󰅂
+                          - paragraph [ref=f35e948]:
+                            - link "APPENDIX N INDOOR TRADE SHOWS AND EXHIBITIONS" [ref=f35e949] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f35e950]:
+                        - generic [ref=f35e951]:
+                          - button "Chapter Item Pointer Icons APPENDIX O VALET TRASH AND RECYCLING COLLECTION IN GROUP R-2 OCCUPANCIES" [ref=f35e953] [cursor=pointer]:
+                            - generic [ref=f35e954]: 󰅂
+                          - paragraph [ref=f35e957]:
+                            - link "APPENDIX O VALET TRASH AND RECYCLING COLLECTION IN GROUP R-2 OCCUPANCIES" [ref=f35e958] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f35e959]:
+                        - generic [ref=f35e960]:
+                          - button "Chapter Item Pointer Icons INDEX" [ref=f35e962] [cursor=pointer]
+                          - paragraph [ref=f35e964]:
+                            - link "INDEX" [ref=f35e965] [cursor=pointer]:
+                              - /url: javascript:void(0);
+              - generic [ref=f35e970]:
+                - generic [ref=f35e971]:
+                  - generic: 󰌷 󱞆 󰃄 󰆏 󰇙
+                  - generic [ref=f35e972]:
+                    - heading "CHAPTER 6 BUILDING SERVICES AND SYSTEMS" [level=2] [ref=f35e973]
+                    - generic [ref=f35e974]:
+                      - paragraph [ref=f35e975]: "User notes:"
+                      - paragraph [ref=f35e976]: "About this chapter: Chapter 6 focuses on building systems and services as they relate to potential safety hazards and when and how they should be installed. This chapter brings together all building system- and service-related issues for convenience and provides a more systematic view of buildings. The following building services and systems are addressed: electrical equipment wiring and hazards, elevator operation, maintenance and fire service keys, fuel-fired appliances, commercial cooking equipment and systems, commercial cooking oil storage, mechanical refrigeration, hyperbaric facilities and clothes dryer exhaust systems. Note that building systems focused on energy systems and components are addressed by Chapter 12."
+                - generic [ref=f35e977]:
+                  - generic [ref=f35e978]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading [level=2] [ref=f35e979]:
+                      - text: SECTION 601 GENERAL
+                      - paragraph [ref=f35e980]:
+                        - button "CDP" [ref=f35e984] [cursor=pointer]
+                  - generic [ref=f35e988]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading [level=3] [ref=f35e989]:
+                      - text: 601.1 Scope.
+                      - paragraph [ref=f35e990]:
+                        - button "CDP" [ref=f35e994] [cursor=pointer]
+                        - button "INSIGHTS" [ref=f35e1000] [cursor=pointer]
+                    - generic [ref=f35e1003]:
+                      - paragraph [ref=f35e1004]:
+                        - text: The provisions of this chapter shall apply to the installation, operation
+                        - insertion [ref=f35e1005]: ", testing"
+                        - text: "and maintenance of the following building services and systems:"
+                      - list [ref=f35e1007]:
+                        - listitem [ref=f35e1008]:
+                          - paragraph [ref=f35e1009]:
+                            - generic [ref=f35e1010]: "1."
+                            - text: Electrical systems, equipment and wiring.
+                        - listitem [ref=f35e1011]:
+                          - paragraph [ref=f35e1012]:
+                            - generic [ref=f35e1013]: "2."
+                            - text: Information technology server rooms.
+                        - listitem [ref=f35e1014]:
+                          - paragraph [ref=f35e1015]:
+                            - generic [ref=f35e1016]: "3."
+                            - text: Elevator systems, emergency operation and recall.
+                        - listitem [ref=f35e1017]:
+                          - paragraph [ref=f35e1018]:
+                            - generic [ref=f35e1019]: "4."
+                            - text: Fuel-fired appliances, heating systems, chimneys and fuel oil storage.
+                        - listitem [ref=f35e1020]:
+                          - paragraph [ref=f35e1021]:
+                            - generic [ref=f35e1022]: "5."
+                            - text: Commercial cooking equipment and systems.
+                        - listitem [ref=f35e1023]:
+                          - paragraph [ref=f35e1024]:
+                            - generic [ref=f35e1025]: "6."
+                            - text: Commercial cooking oil storage.
+                        - listitem [ref=f35e1026]:
+                          - paragraph [ref=f35e1027]:
+                            - generic [ref=f35e1028]: "7."
+                            - text: Mechanical refrigeration systems.
+                        - listitem [ref=f35e1029]:
+                          - paragraph [ref=f35e1030]:
+                            - generic [ref=f35e1031]: "8."
+                            - text: Hyperbaric facilities.
+                        - listitem [ref=f35e1032]:
+                          - paragraph [ref=f35e1033]:
+                            - generic [ref=f35e1034]: "9."
+                            - text: Clothes dryer exhaust systems.
+                    - button [ref=f35e1038] [cursor=pointer]:
+                      - generic [ref=f35e1040]:
+                        - generic [ref=f35e1041]: 󰅂
+                        - text: INSIGHTS (3)
+                  - generic [ref=f35e1042]:
+                    - generic [ref=f35e1043]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading [level=3] [ref=f35e1044]:
+                        - text: 601.2 Hazard abatement.
+                        - paragraph [ref=f35e1045]:
+                          - button "CDP" [ref=f35e1049] [cursor=pointer]
+                      - generic [ref=f35e1056]:
+                        - text: Operations or conditions deemed unsafe or hazardous by the
+                        - generic [ref=f35e1057]: fire code official
+                        - text: shall be abated. Equipment, appliances, materials and systems that are modified or damaged and constitute an electrical shock or fire hazard shall not be used.
+                    - generic [ref=f35e1059]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading [level=4] [ref=f35e1060]:
+                        - text: 601.2.1 Correction of unsafe conditions.
+                        - paragraph [ref=f35e1061]:
+                          - button "CDP" [ref=f35e1065] [cursor=pointer]
+                      - generic [ref=f35e1070]:
+                        - text: The
+                        - generic [ref=f35e1071]: fire code official
+                        - text: shall be authorized to require the owner, the owner's authorized agent, operator or occupant of a building or premises to abate or cause to be abated or corrected such unsafe operations or conditions either by repair, rehabilitation, demolition or other
+                        - generic [ref=f35e1072]: approved
+                        - text: corrective action in compliance with this code.
+                - generic [ref=f35e1073]:
+                  - generic [ref=f35e1074]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading [level=2] [ref=f35e1075]:
+                      - text: SECTION 602 DEFINITIONS
+                      - paragraph [ref=f35e1076]:
+                        - button "CDP" [ref=f35e1080] [cursor=pointer]
+                  - generic [ref=f35e1084]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading [level=3] [ref=f35e1085]:
+                      - text: 602.1 Definitions.
+                      - paragraph [ref=f35e1086]:
+                        - button "CDP" [ref=f35e1090] [cursor=pointer]
+                    - generic [ref=f35e1093]:
+                      - paragraph [ref=f35e1094]: "The following terms are defined in Chapter 2:"
+                      - paragraph [ref=f35e1095]: COMMERCIAL COOKING APPLIANCES.
+                      - paragraph [ref=f35e1096]: HOOD.
+                      - list [ref=f35e1098]:
+                        - listitem [ref=f35e1099]:
+                          - paragraph [ref=f35e1100]: Type I.
+                      - paragraph [ref=f35e1101]: REFRIGERANT.
+                      - paragraph [ref=f35e1102]: REFRIGERATING (REFRIGERATION) SYSTEM.
+                - generic [ref=f35e1103]:
+                  - generic [ref=f35e1104]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading [level=2] [ref=f35e1105]:
+                      - text: SECTION 603 ELECTRICAL EQUIPMENT, WIRING AND HAZARDS
+                      - paragraph [ref=f35e1106]:
+                        - button "CDP" [ref=f35e1110] [cursor=pointer]
+                        - button "INSIGHTS" [ref=f35e1116] [cursor=pointer]
+                    - button [ref=f35e1122] [cursor=pointer]:
+                      - generic [ref=f35e1124]:
+                        - generic [ref=f35e1125]: 󰅂
+                        - text: INSIGHTS (2)
+                  - generic [ref=f35e1126]:
+                    - generic [ref=f35e1127]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading [level=3] [ref=f35e1128]:
+                        - text: 603.1 General.
+                        - paragraph [ref=f35e1129]:
+                          - button "CDP" [ref=f35e1133] [cursor=pointer]
+                          - button "INSIGHTS" [ref=f35e1139] [cursor=pointer]
+                      - generic [ref=f35e1142]:
+                        - generic [ref=f35e1143]: Electrical equipment, wiring and
+                        - generic [ref=f35e1145]: systems required by this code or the International Building Code shall be installed, used and maintained in accordance with NFPA 70 and Sections 603.2 through 603.9.
+                      - button [ref=f35e1151] [cursor=pointer]:
+                        - generic [ref=f35e1153]:
+                          - generic [ref=f35e1154]: 󰅂
+                          - text: INSIGHTS (2)
+                    - generic [ref=f35e1156]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading [level=4] [ref=f35e1157]:
+                        - text: 603.1.1 Equipment and wiring.
+                        - paragraph [ref=f35e1158]:
+                          - button "CDP" [ref=f35e1162] [cursor=pointer]
+                      - generic [ref=f35e1165]:
+                        - text: All electrical equipment, wiring, devices and appliances shall be tested; listed and
+                        - generic [ref=f35e1166]: labeled ;
+                        - text: and installed, used and maintained in accordance with NFPA 70 and all instructions included as part of such listing.
+                    - generic [ref=f35e1168]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading [level=4] [ref=f35e1169]:
+                        - text: 603.1.2 Healthcare facilities.
+                        - paragraph [ref=f35e1170]:
+                          - button "CDP" [ref=f35e1174] [cursor=pointer]
+                      - generic [ref=f35e1177]: In Group I-2 facilities, ambulatory care facilities and outpatient clinics, the electrical systems and equipment shall be maintained and tested in accordance with NFPA 99.
+                  - generic [ref=f35e1182]:
+                    - generic [ref=f35e1183]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "603.2 Abatement of unsafe conditions and electrical hazards." [level=3] [ref=f35e1184]
+                      - generic [ref=f35e1185]: Conditions that constitute an electrical shock or fire hazard shall be abated.
+                    - generic [ref=f35e1187]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "603.2.1 Modified or damaged." [level=4] [ref=f35e1188]
+                      - generic [ref=f35e1189]:
+                        - text: Electrical wiring, devices, equipment and appliances that are modified or damaged, and constitute an electrical shock or fire hazard, shall not be used
+                        - generic [ref=f35e1190]: until
+                        - generic [ref=f35e1192]: repaired or replaced in accordance with this code and NFPA 70
+                        - text: .
+                    - generic [ref=f35e1196]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "603.2.2 Open electrical terminations." [level=4] [ref=f35e1197]
+                      - generic [ref=f35e1198]: Open junction boxes and open-wiring splices shall be prohibited. Approved covers shall be provided for all switch and electrical outlet boxes.
+                  - generic [ref=f35e1200]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "603.3 Illumination." [level=3] [ref=f35e1201]
+                    - generic [ref=f35e1202]: Illumination shall be provided for service equipment areas, motor control centers and electrical panelboards.
+                  - generic [ref=f35e1203]:
+                    - generic [ref=f35e1204]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "603.4 Working space and clearances." [level=3] [ref=f35e1205]
+                      - generic [ref=f35e1206]: Working space around electrical equipment shall be provided in accordance with Section 110.26 of NFPA 70 for electrical equipment rated 1,000 volts or less, and Section 110.32 of NFPA 70 for electrical equipment rated over 1,000 volts. The minimum required working space shall be not less than 30 inches (762 mm) in width, 36 inches (914 mm) in depth and 78 inches (1981 mm) in height in front of electrical service equipment. Where the electrical service equipment is wider than 30 inches (762 mm), the minimum working space shall be not less than the width of the equipment. Storage of materials shall not be located within the designated working space.
+                    - generic [ref=f35e1208]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading [level=4] [ref=f35e1209]:
+                        - text: 603.4.1
+                        - insertion [ref=f35e1211]: Electrical room marking.
+                        - paragraph [ref=f35e1212]:
+                          - button "INSIGHTS" [ref=f35e1216] [cursor=pointer]
+                      - generic [ref=f35e1219]:
+                        - text: Doors into electrical control panel rooms shall be marked with a plainly visible and legible sign stating “ELECTRICAL ROOM” or similar approved
+                        - insertion [ref=f35e1220]: wording
+                        - text: .
+                      - button [ref=f35e1224] [cursor=pointer]:
+                        - generic [ref=f35e1226]:
+                          - generic [ref=f35e1227]: 󰅂
+                          - text: INSIGHTS (2)
+                    - generic "Technical code changes from previous edition of the I-Codes are shown in blue text" [ref=f35e1228]:
+                      - generic [ref=f35e1229]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading [level=4] [ref=f35e1230]:
+                          - text: 603.4.2
+                          - insertion [ref=f35e1232]: Disconnect means marking.
+                          - paragraph [ref=f35e1233]:
+                            - button "INSIGHTS" [ref=f35e1237] [cursor=pointer]
+                        - insertion [ref=f35e1241]: The disconnecting means for each service, feeder or branch circuit originating on a switchboard or panelboard shall be legibly and durably marked to indicate its purpose unless such purpose is clearly evident.
+                        - button [ref=f35e1245] [cursor=pointer]:
+                          - generic [ref=f35e1247]:
+                            - generic [ref=f35e1248]: 󰅂
+                            - text: INSIGHTS (2)
+                    - generic "Technical code changes from previous edition of the I-Codes are shown in blue text" [ref=f35e1249]:
+                      - generic [ref=f35e1250]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading [level=4] [ref=f35e1251]:
+                          - text: 603.4.3
+                          - insertion [ref=f35e1253]: Multiple supply connections marking.
+                          - paragraph [ref=f35e1254]:
+                            - button "INSIGHTS" [ref=f35e1258] [cursor=pointer]
+                        - insertion [ref=f35e1262]:
+                          - text: Where buildings or structures are supplied by more than one power source, markings shall be provided at each service equipment location and at all interconnected electric power production sources identifying all electric power sources at the premises in accordance with NFPA 70
+                          - generic "Technical code changes from previous edition of the I-Codes are shown in blue text"
+                          - text: .
+                        - button [ref=f35e1266] [cursor=pointer]:
+                          - generic [ref=f35e1268]:
+                            - generic [ref=f35e1269]: 󰅂
+                            - text: INSIGHTS (2)
+                  - generic [ref=f35e1270]:
+                    - generic [ref=f35e1271]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "603.5 Relocatable power taps and current taps." [level=3] [ref=f35e1272]
+                      - generic [ref=f35e1273]: The construction and use of current taps and relocatable power taps shall be in accordance with NFPA 70 and this code.
+                    - generic [ref=f35e1274]:
+                      - generic [ref=f35e1275]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading [level=4] [ref=f35e1276]:
+                          - text: 603.5.1 Listing.
+                          - paragraph [ref=f35e1277]:
+                            - button "E" [ref=f35e1281] [cursor=pointer]
+                            - button "INSIGHTS" [ref=f35e1287] [cursor=pointer]
+                        - generic [ref=f35e1290]:
+                          - text: Relocatable power taps shall be listed
+                          - insertion [ref=f35e1291]: and labeled
+                          - text: in accordance with UL 1363. Current taps shall be
+                          - generic [ref=f35e1292]: listed
+                          - text: and
+                          - generic [ref=f35e1293]: labeled
+                          - text: in accordance with UL 498A.
+                        - button [ref=f35e1297] [cursor=pointer]:
+                          - generic [ref=f35e1299]:
+                            - generic [ref=f35e1300]: 󰅂
+                            - text: INSIGHTS (2)
+                      - generic [ref=f35e1302]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading [level=5] [ref=f35e1303]:
+                          - text: 603.5.1.1 Listing in Group I-2 occupancies and ambulatory care facilities.
+                          - paragraph [ref=f35e1304]:
+                            - button "CDP" [ref=f35e1308] [cursor=pointer]
+                            - button "INSIGHTS" [ref=f35e1314] [cursor=pointer]
+                        - generic [ref=f35e1317]:
+                          - text: In Group I-2 occupancies and ambulatory care facilities, relocatable power taps shall be listed
+                          - insertion [ref=f35e1318]: and labeled
+                          - text: "in accordance with UL 1363 except under the following conditions:"
+                          - list [ref=f35e1321]:
+                            - listitem [ref=f35e1322]:
+                              - paragraph [ref=f35e1323]:
+                                - generic [ref=f35e1324]: "1."
+                                - text: In Group I-2, Condition 2 occupancies, relocatable power taps providing power to patient care-related electrical equipment in the patient care vicinity, as defined by NFPA 99, shall be listed
+                                - insertion [ref=f35e1325]: and labeled
+                                - text: in accordance with UL 1363A or UL 60601-1.
+                            - listitem [ref=f35e1326]:
+                              - paragraph [ref=f35e1327]:
+                                - generic [ref=f35e1328]: "2."
+                                - text: In Group I-2, Condition 1 facilities, in care recipient rooms using line-operated patient care-related electrical equipment, relocatable power taps in the patient care vicinity, as defined by NFPA 99, shall be listed
+                                - insertion [ref=f35e1329]: and labeled
+                                - text: in accordance with UL 1363A or UL 60601-1.
+                            - listitem [ref=f35e1330]:
+                              - paragraph [ref=f35e1331]:
+                                - generic [ref=f35e1332]: "3."
+                                - text: In ambulatory care facilities, relocatable power taps providing power to patient care-related electrical equipment in the patient care vicinity, as defined by NFPA 99, shall be listed
+                                - insertion [ref=f35e1333]: and labeled
+                                - text: in accordance with UL 1363A or UL 60601-1.
+                        - button [ref=f35e1337] [cursor=pointer]:
+                          - generic [ref=f35e1339]:
+                            - generic [ref=f35e1340]: 󰅂
+                            - text: INSIGHTS (2)
+                    - generic [ref=f35e1342]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "603.5.2 Application and use." [level=4] [ref=f35e1343]
+                      - generic [ref=f35e1344]:
+                        - paragraph [ref=f35e1345]: Relocatable power taps and current taps shall be directly connected to a permanently installed receptacle.
+                        - generic [ref=f35e1346]:
+                          - paragraph [ref=f35e1347]:
+                            - generic [ref=f35e1348]: "Exceptions:"
+                          - list [ref=f35e1350]:
+                            - listitem [ref=f35e1351]:
+                              - paragraph [ref=f35e1352]:
+                                - generic [ref=f35e1353]: "1."
+                                - text: Where approved for use in a Group A occupancy or in a meeting room in a Group B occupancy, not more than five relocatable power taps shall be permitted to be connected together or connected to an extension cord for temporary use to supply power to electronic equipment.
+                            - listitem [ref=f35e1354]:
+                              - paragraph [ref=f35e1355]:
+                                - generic [ref=f35e1356]: "2."
+                                - text: Current taps and relocatable power taps shall not be required to connect directly to a permanently installed receptacle outlet where used for 90 days or less for the purpose of testing the performance of such devices.
+                    - generic [ref=f35e1358]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "603.5.3 Installation." [level=4] [ref=f35e1359]
+                      - paragraph [ref=f35e1360]: Relocatable power tap cords shall not extend through walls, ceilings, floors, under doors or floor coverings, or be subject to environmental or physical damage.
+                  - generic [ref=f35e1361]:
+                    - generic [ref=f35e1362]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "603.6 Extension cords." [level=3] [ref=f35e1363]
+                      - generic [ref=f35e1364]: Extension cords shall not be a substitute for permanent wiring and shall be listed and labeled in accordance with UL 817. Extension cords shall not be affixed to structures, extended through walls, ceilings or floors, or under doors or floor coverings, nor shall such cords be subject to environmental damage or physical impact. Extension cords shall be used only with portable appliances. Extension cords marked for indoor use shall not be used outdoors.
+                    - generic [ref=f35e1366]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "603.6.1 Application and use." [level=4] [ref=f35e1367]
+                      - generic [ref=f35e1368]: Extension cords shall be plugged directly into an approved receptacle, relocatable power tap or current tap and, except for approved multiplug extension cords, shall serve only one portable appliance.
+                    - generic [ref=f35e1370]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading [level=4] [ref=f35e1371]:
+                        - text: 603.6.2 Ampacity.
+                        - paragraph [ref=f35e1372]:
+                          - button "INSIGHTS" [ref=f35e1376] [cursor=pointer]
+                      - paragraph [ref=f35e1379]:
+                        - text: The ampacity of the extension cords shall be not less than the rated
+                        - insertion [ref=f35e1380]: ampacity
+                        - text: of the portable appliance supplied by the cord.
+                      - button [ref=f35e1384] [cursor=pointer]:
+                        - generic [ref=f35e1386]:
+                          - generic [ref=f35e1387]: 󰅂
+                          - text: INSIGHTS (2)
+                    - generic [ref=f35e1389]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "603.6.3 Maintenance." [level=4] [ref=f35e1390]
+                      - paragraph [ref=f35e1391]: Extension cords shall be maintained in good condition without splices, deterioration or damage.
+                    - generic [ref=f35e1393]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading [level=4] [ref=f35e1394]:
+                        - text: 603.6.4 Grounding.
+                        - paragraph [ref=f35e1395]:
+                          - button "E" [ref=f35e1399] [cursor=pointer]
+                          - button "INSIGHTS" [ref=f35e1405] [cursor=pointer]
+                      - paragraph [ref=f35e1408]: Extension cords shall be grounded where serving grounded portable appliances.
+                      - button [ref=f35e1412] [cursor=pointer]:
+                        - generic [ref=f35e1414]:
+                          - generic [ref=f35e1415]: 󰅂
+                          - text: INSIGHTS (2)
+                  - generic [ref=f35e1417]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "603.7 Electrical motors." [level=3] [ref=f35e1418]
+                    - generic [ref=f35e1419]: Electrical motors shall be maintained free from excessive accumulations of oil, dirt, waste and debris.
+                  - generic [ref=f35e1420]:
+                    - generic [ref=f35e1421]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "603.8 Temporary wiring." [level=3] [ref=f35e1422]
+                      - generic [ref=f35e1423]:
+                        - paragraph [ref=f35e1424]: The use of temporary wiring for electrical power and lighting installations shall not exceed a period of 90 days. Temporary wiring methods shall meet the applicable provisions of NFPA 70.
+                        - paragraph [ref=f35e1426]:
+                          - generic [ref=f35e1427]: "Exception:"
+                          - text: Temporary wiring for electrical power and lighting installations complying with the applicable provisions of NFPA 70 is permitted during periods of construction, remodeling, repair or demolition of buildings, structures, equipment or similar activities.
+                    - generic [ref=f35e1430]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "603.8.1 Attachment to structures." [level=4] [ref=f35e1431]
+                      - generic [ref=f35e1432]: Temporary wiring attached to a structure shall be protected from physical damage and supported on insulators spaced not more than 10 feet (3048 mm) apart.
+                  - generic "Single asterisk indicates text or table has been relocated within the code. Full relocation table listed in Preface." [ref=f35e1433]: "*"
+                  - generic [ref=f35e1435]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading [level=3] [ref=f35e1436]:
+                      - text: 603.9 Abandoned wiring in plenums.
+                      - paragraph [ref=f35e1437]:
+                        - button "INSIGHTS" [ref=f35e1441] [cursor=pointer]
+                    - generic [ref=f35e1444]: Abandoned cables in plenums that are able to be accessed without causing damage, or requiring demolition to the building, shall be tagged for future use or shall be removed.
+                    - button [ref=f35e1448] [cursor=pointer]:
+                      - generic [ref=f35e1450]:
+                        - generic [ref=f35e1451]: 󰅂
+                        - text: INSIGHTS (2)
+                - generic [ref=f35e1452]:
+                  - generic [ref=f35e1453]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "SECTION 604 ELEVATOR OPERATION, MAINTENANCE AND FIRE SERVICE KEYS" [level=2] [ref=f35e1454]
+                  - generic [ref=f35e1456]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "604.1 General." [level=3] [ref=f35e1457]
+                    - generic [ref=f35e1458]: Where elevators and conveying systems are installed, they shall comply with Chapter 30 of the International Building Code and Sections 604.2 through 604.7 of this code.
+                  - generic [ref=f35e1460]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "604.2 Emergency operation." [level=3] [ref=f35e1461]
+                    - generic [ref=f35e1462]: Existing elevators with a travel distance of 25 feet (7620 mm) or more shall comply with the requirements in Chapter 11. New elevators shall be provided with Phase I emergency recall operation and Phase II emergency in-car operation in accordance with ASME A17.1/CSA B44.
+                  - generic [ref=f35e1463]:
+                    - generic [ref=f35e1464]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "604.3 Standby power." [level=3] [ref=f35e1465]
+                      - generic [ref=f35e1466]: In buildings and structures where standby power is required or furnished to operate an elevator, standby power shall be provided in accordance with Section 1203. Operation of the system shall be in accordance with Sections 604.3.1 through 604.3.4.
+                    - generic [ref=f35e1468]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "604.3.1 Manual transfer." [level=4] [ref=f35e1469]
+                      - paragraph [ref=f35e1470]: Standby power shall be manually transferable to all elevators in each bank.
+                    - generic [ref=f35e1472]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "604.3.2 One elevator." [level=4] [ref=f35e1473]
+                      - paragraph [ref=f35e1474]: Where only one elevator is installed, the elevator shall automatically transfer to standby power within 60 seconds after failure of normal power.
+                    - generic [ref=f35e1476]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "604.3.3 Two or more elevators." [level=4] [ref=f35e1477]
+                      - paragraph [ref=f35e1478]: Where two or more elevators are controlled by a common operating system, all elevators shall automatically transfer to standby power within 60 seconds after failure of normal power where the standby power source is of sufficient capacity to operate all elevators at the same time. Where the standby power source is not of sufficient capacity to operate all elevators at the same time, all elevators shall transfer to standby power in sequence, return to the designated landing and disconnect from the standby power source. After all elevators have been returned to the designated level, not less than one elevator shall remain operable from the standby power source.
+                    - generic [ref=f35e1480]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading [level=4] [ref=f35e1481]:
+                        - text: 604.3.4 Machine room ventilation.
+                        - paragraph [ref=f35e1482]:
+                          - button "CDP" [ref=f35e1486] [cursor=pointer]
+                      - paragraph [ref=f35e1489]: Where standby power is connected to elevators, the machine room ventilation or air conditioning shall be connected to the standby power source.
+                  - generic [ref=f35e1491]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "[BE] 604.4 Emergency signs. INSIGHTS" [level=3] [ref=f35e1492]:
+                      - text: "[BE] 604.4"
+                      - generic [ref=f35e1493]: Emergency signs.
+                      - paragraph [ref=f35e1494]:
+                        - button "INSIGHTS" [ref=f35e1498] [cursor=pointer]
+                    - generic [ref=f35e1501]:
+                      - paragraph [ref=f35e1502]:
+                        - text: An approved pictorial sign of a standardized design shall be posted adjacent to each elevator call station on all floors instructing occupants to use the exit stairways and not to use the elevators in case of fire.
+                        - insertion [ref=f35e1503]: Where elevators are not a component of the accessible means of egress, the
+                        - text: "sign shall read: “IN"
+                        - insertion [ref=f35e1504]: CASE OF
+                        - text: FIRE,
+                        - insertion [ref=f35e1505]: ELEVATORS ARE OUT OF SERVICE.
+                        - text: USE EXIT.”
+                      - generic [ref=f35e1506]:
+                        - paragraph [ref=f35e1507]:
+                          - insertion [ref=f35e1510]: "Exception:"
+                        - list [ref=f35e1512]:
+                          - listitem [ref=f35e1513]:
+                            - paragraph [ref=f35e1514]:
+                              - generic [ref=f35e1515]: ➡
+                          - listitem [ref=f35e1516]:
+                            - paragraph [ref=f35e1517]: The emergency sign shall not be required for elevators that are used for occupant self-evacuation in accordance with Section 3008 of the International Building Code.
+                    - button [ref=f35e1521] [cursor=pointer]:
+                      - generic [ref=f35e1523]:
+                        - generic [ref=f35e1524]: 󰅂
+                        - text: INSIGHTS (2)
+                  - generic [ref=f35e1525]:
+                    - generic [ref=f35e1526]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading [level=3] [ref=f35e1527]:
+                        - text: 604.5 Maintenance of elevators.
+                        - paragraph [ref=f35e1528]:
+                          - button "INSIGHTS" [ref=f35e1532] [cursor=pointer]
+                      - generic [ref=f35e1535]:
+                        - text: Elevator features and lobbies required by Section 3006 of the International Building Code shall be
+                        - insertion [ref=f35e1536]: inspected, tested and
+                        - text: maintained in accordance with Sections 604.5.1 through 604.5.4.
+                      - button [ref=f35e1540] [cursor=pointer]:
+                        - generic [ref=f35e1542]:
+                          - generic [ref=f35e1543]: 󰅂
+                          - text: INSIGHTS (2)
+                    - generic [ref=f35e1545]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "604.5.1 Fire service access elevators and lobbies." [level=4] [ref=f35e1546]
+                      - generic [ref=f35e1547]: Where fire service access elevators are required by Section 3007 of the International Building Code, fire service access elevator fire protection and safety features shall be maintained and lobbies required by Section 3007 of the International Building Code shall be maintained free of storage and furniture.
+                    - generic [ref=f35e1549]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "604.5.2 Occupant evacuation elevators and lobbies." [level=4] [ref=f35e1550]
+                      - generic [ref=f35e1551]: Where occupant evacuation elevators are provided in accordance with Section 3008 of the International Building Code, occupant evacuation elevator fire protection and safety features shall be maintained and lobbies required by Section 3008 of the International Building Code shall be maintained free of storage and furniture.
+                    - generic [ref=f35e1553]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "604.5.3 Storage within elevator lobbies." [level=4] [ref=f35e1554]
+                      - generic [ref=f35e1555]: Where hoistway opening protection is required by Section 3006.2 of the International Building Code, elevator lobbies shall be maintained free of storage.
+                    - generic [ref=f35e1557]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "604.5.4 Water protection of hoistway enclosures." [level=4] [ref=f35e1558]
+                      - generic [ref=f35e1559]: Methods to prevent water from infiltrating into a hoistway enclosure required by Sections 3007.3 and 3008.3 of the International Building Code shall be maintained.
+                  - generic [ref=f35e1560]:
+                    - generic [ref=f35e1561]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "604.6 Elevator keys." [level=3] [ref=f35e1562]
+                      - generic [ref=f35e1564]:
+                        - text: All elevators shall be provided with
+                        - generic [ref=f35e1565]: elevator car door and firefighter service keys in accordance with Sections 604.6.1 through 604.6.2.4.
+                    - generic [ref=f35e1567]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "604.6.1 Elevator key location." [level=4] [ref=f35e1568]
+                      - generic [ref=f35e1569]: Keys for the elevator car doors and firefighter service keys shall be kept in an approved location for immediate use by the fire department.
+                    - generic [ref=f35e1570]:
+                      - generic [ref=f35e1571]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading "604.6.2 Standardized fire service elevator keys." [level=4] [ref=f35e1572]
+                        - generic [ref=f35e1573]:
+                          - paragraph [ref=f35e1574]: Buildings with elevators equipped with Phase I emergency recall, Phase II emergency in-car operation, or a fire service access elevator shall be equipped to operate with a standardized fire service elevator key approved by the fire code official or a standardized key in accordance with ASME A17.1/CSA B44.
+                          - paragraph [ref=f35e1576]:
+                            - generic [ref=f35e1577]: "Exception:"
+                            - text: The owner shall be permitted to place the building’s nonstandardized fire service elevator keys in a key box installed in accordance with Section 506.1.2.
+                      - generic [ref=f35e1579]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading "604.6.2.1 Requirements for standardized fire service elevator keys." [level=5] [ref=f35e1580]
+                        - generic [ref=f35e1581]:
+                          - paragraph [ref=f35e1582]: "Standardized fire service elevator keys shall comply with all of the following:"
+                          - list [ref=f35e1584]:
+                            - listitem [ref=f35e1585]:
+                              - paragraph [ref=f35e1586]:
+                                - generic [ref=f35e1587]: "1."
+                                - text: All fire service elevator keys within the jurisdiction shall be uniform and approved in accordance with Section 604.6.2. Keys shall be cut to a uniform key code.
+                            - listitem [ref=f35e1588]:
+                              - paragraph [ref=f35e1589]:
+                                - generic [ref=f35e1590]: "2."
+                                - text: Fire service elevator keys shall be of a patent-protected design to prevent unauthorized duplication.
+                            - listitem [ref=f35e1591]:
+                              - paragraph [ref=f35e1592]:
+                                - generic [ref=f35e1593]: "3."
+                                - text: Fire service elevator keys shall be factory restricted by the manufacturer to prevent the unauthorized distribution of key blanks. Uncut key blanks shall not be permitted to leave the factory.
+                            - listitem [ref=f35e1594]:
+                              - paragraph [ref=f35e1595]:
+                                - generic [ref=f35e1596]: "4."
+                                - text: Fire service elevator keys subject to these rules shall be engraved with the words “DO NOT DUPLICATE.”
+                      - generic [ref=f35e1598]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading "604.6.2.2 Access to standardized fire service keys." [level=5] [ref=f35e1599]
+                        - paragraph [ref=f35e1600]: "Access to standardized fire service elevator keys shall be restricted to the following:"
+                        - list [ref=f35e1602]:
+                          - listitem [ref=f35e1603]:
+                            - paragraph [ref=f35e1604]:
+                              - generic [ref=f35e1605]: "1."
+                              - text: Elevator owners or their authorized agents.
+                          - listitem [ref=f35e1606]:
+                            - paragraph [ref=f35e1607]:
+                              - generic [ref=f35e1608]: "2."
+                              - text: Elevator contractors.
+                          - listitem [ref=f35e1609]:
+                            - paragraph [ref=f35e1610]:
+                              - generic [ref=f35e1611]: "3."
+                              - text: Elevator inspectors of the jurisdiction.
+                          - listitem [ref=f35e1612]:
+                            - paragraph [ref=f35e1613]:
+                              - generic [ref=f35e1614]: "4."
+                              - text: Fire code officials of the jurisdiction.
+                          - listitem [ref=f35e1615]:
+                            - paragraph [ref=f35e1616]:
+                              - generic [ref=f35e1617]: "5."
+                              - text: The fire department and other emergency response agencies designated by the fire code official.
+                      - generic [ref=f35e1619]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading "604.6.2.3 Duplication or distribution of keys." [level=5] [ref=f35e1620]
+                        - paragraph [ref=f35e1621]: A person shall not duplicate a standardized fire service elevator key or issue, give, or sell a duplicated key unless in accordance with this code.
+                      - generic [ref=f35e1623]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading "604.6.2.4 Responsibility to provide keys." [level=5] [ref=f35e1624]
+                        - paragraph [ref=f35e1625]: The building owner shall provide up to three standardized fire service elevator keys where required by the fire code official, upon installation of a standardized fire service key switch or switches in the building.
+                  - generic [ref=f35e1627]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "604.7 Storage." [level=3] [ref=f35e1628]
+                    - generic [ref=f35e1629]:
+                      - text: Storage is prohibited in elevator cars or elevator machine rooms.
+                      - generic [ref=f35e1631]:
+                        - paragraph [ref=f35e1632]:
+                          - generic [ref=f35e1633]: "Exceptions:"
+                        - list [ref=f35e1635]:
+                          - listitem [ref=f35e1636]:
+                            - paragraph [ref=f35e1637]:
+                              - generic [ref=f35e1638]: "1."
+                              - text: Blankets used for protection of elevator cab walls during construction or renovation.
+                          - listitem [ref=f35e1639]:
+                            - paragraph [ref=f35e1640]:
+                              - generic [ref=f35e1641]: "2."
+                              - text: Materials necessary for the operation and maintenance of the elevator equipment.
+                - generic [ref=f35e1642]:
+                  - generic [ref=f35e1643]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "SECTION 605 FUEL-FIRED APPLIANCES" [level=2] [ref=f35e1644]
+                  - generic [ref=f35e1645]:
+                    - generic [ref=f35e1646]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading [level=3] [ref=f35e1647]:
+                        - text: 605.1 General.
+                        - paragraph [ref=f35e1648]:
+                          - button "INSIGHTS" [ref=f35e1652] [cursor=pointer]
+                      - generic [ref=f35e1655]:
+                        - text: The design, construction, installation, operation, alteration, repair and maintenance of nonportable gas-fired appliances and systems shall comply with the provisions of this section and the
+                        - generic [ref=f35e1656]: International Fuel Gas Code
+                        - text: . The design, construction, installation, operation, alteration, repair and maintenance of nonportable solid fuel-fired and oil-fired appliances and systems shall comply with the provisions of this section and the
+                        - generic [ref=f35e1657]:
+                          - text: International Mechanical Code
+                          - generic "Technical code changes from previous edition of the I-Codes are shown in blue text"
+                        - text: .
+                      - button [ref=f35e1661] [cursor=pointer]:
+                        - generic [ref=f35e1663]:
+                          - generic [ref=f35e1664]: 󰅂
+                          - text: INSIGHTS (2)
+                    - generic [ref=f35e1666]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "605.1.1 Installation of nonportable fuel-fired appliances." [level=4] [ref=f35e1667]
+                      - generic [ref=f35e1668]: The installation of nonportable fuel-fired appliances shall be made in accordance with the manufacturer’s installation instructions and applicable federal, state and local rules and regulations.
+                    - generic [ref=f35e1670]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "605.1.2 Electrical wiring and equipment." [level=4] [ref=f35e1671]
+                      - generic [ref=f35e1672]: Electrical wiring and equipment used in connection with fuel-fired appliances and equipment shall be installed and maintained in accordance with Section 603 and NFPA 70.
+                    - generic [ref=f35e1674]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "605.1.3 Fuel oil." [level=4] [ref=f35e1675]
+                      - generic [ref=f35e1676]:
+                        - text: The grade of fuel oil used in an oil burner shall be that for which the oil burner is approved and as stipulated by the oil burner manufacturer's instructions. Oil containing gasoline shall not be used. Waste crankcase oil shall be an acceptable fuel in Group F, M and S occupancies where utilized in equipment listed and
+                        - generic [ref=f35e1677]: labeled
+                        - text: for use with waste oil and where such equipment is installed in accordance with the manufacturer’s instructions and the terms of its listing.
+                    - generic [ref=f35e1679]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "605.1.4 Access." [level=4] [ref=f35e1680]
+                      - generic [ref=f35e1681]: The installation of fuel-fired equipment shall be provided with access to equipment for cleaning hot surfaces; removing burners; replacing motors, controls, air filters, chimney and vent connectors, draft regulators and other working parts; and for adjusting, cleaning and lubricating parts.
+                    - generic [ref=f35e1682]:
+                      - generic [ref=f35e1683]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading "605.1.5 Testing, diagrams and instructions." [level=4] [ref=f35e1684]
+                        - generic [ref=f35e1685]: After installation of the fuel-fired equipment, operation and combustion performance tests shall be conducted to determine that the equipment is in proper operating condition and that all accessory equipment, controls, and safety devices function properly.
+                      - generic [ref=f35e1687]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading "605.1.5.1 Diagrams." [level=5] [ref=f35e1688]
+                        - paragraph [ref=f35e1689]: Contractors installing industrial oil-burning systems shall furnish not less than two copies of diagrams showing the main oil lines and controlling valves, one copy of which shall be posted at the oil-burning equipment and another at an approved location that will be available in case of emergency.
+                      - generic [ref=f35e1691]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading "605.1.5.2 Operating instructions." [level=5] [ref=f35e1692]
+                        - generic [ref=f35e1693]: After completing the installation, the installer shall instruct the owner or operator in the proper operation of the equipment. The installer shall furnish the owner or operator with the manufacturer's operating instructions.
+                    - generic [ref=f35e1695]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "605.1.6 Clearances." [level=4] [ref=f35e1696]
+                      - generic [ref=f35e1697]: Working clearances between fuel-fired appliances and electrical panelboards and equipment shall be in accordance with NFPA 70. Clearances between oil-fired equipment and oil supply tanks shall be in accordance with NFPA 31.
+                  - generic [ref=f35e1698]:
+                    - generic [ref=f35e1699]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "605.2 Abatement of unsafe conditions." [level=3] [ref=f35e1700]
+                      - generic [ref=f35e1701]: The fire code official is authorized to order that measures be taken to prevent the operation of any existing stove, oven, furnace, incinerator, boiler or any other heat-producing device or appliance found to be defective or in violation of code requirements for existing appliances after giving notice to this effect to any person, owner, firm or agent or operator in charge of the same. The fire code official is authorized to take measures to prevent the operation of any device or appliance without notice when inspection shows the existence of an immediate fire hazard or when imperiling human life. The defective device shall remain withdrawn from service until all necessary repairs or alterations have been made or replaced in accordance with Section 605.1.
+                    - generic [ref=f35e1702]:
+                      - generic [ref=f35e1703]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading "605.2.1 Chimneys and appliances." [level=4] [ref=f35e1704]
+                        - generic [ref=f35e1705]: Chimneys, vents, incinerators, smokestacks or similar devices for conveying smoke or hot gases to the outer air and the appliances such as stoves, furnaces, fireboxes or boilers to which such devices are connected, shall be maintained so as not to create a fire hazard.
+                      - generic [ref=f35e1707]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading "605.2.1.1 Masonry chimneys." [level=5] [ref=f35e1708]
+                        - generic [ref=f35e1709]:
+                          - text: Masonry chimneys that, upon inspection, are found to be without a flue liner and that have open mortar joints which will permit smoke or gases to be discharged into the building, or which are cracked as to be dangerous, shall be repaired or relined with a listed chimney liner system installed in accordance with the manufacturer’s instructions and the
+                          - generic [ref=f35e1710]: International Mechanical Code
+                          - text: or a flue lining system installed in accordance with the requirements of the
+                          - generic [ref=f35e1711]: International Building Code
+                          - text: and appropriate for the intended class of chimney service.
+                      - generic [ref=f35e1713]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading "605.2.1.2 Metal chimneys." [level=5] [ref=f35e1714]
+                        - generic [ref=f35e1715]:
+                          - text: Metal chimneys that are corroded or improperly supported shall be repaired or replaced in accordance with the
+                          - generic [ref=f35e1716]: International Mechanical Code
+                          - text: .
+                      - generic [ref=f35e1718]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading "605.2.1.3 Decorative shrouds." [level=5] [ref=f35e1719]
+                        - generic [ref=f35e1720]:
+                          - text: Decorative shrouds installed at the termination of factory-built chimneys or vents shall be removed except where such shrouds are listed and labeled for use with the specific factory-built chimney system and are installed in accordance with the chimney or vent manufacturer’s instructions and the
+                          - generic [ref=f35e1721]: International Mechanical Code
+                          - text: or
+                          - generic [ref=f35e1722]: International Fuel Gas Code
+                          - text: .
+                      - generic [ref=f35e1724]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading "605.2.1.4 Factory-built chimney and vent systems." [level=5] [ref=f35e1725]
+                        - generic [ref=f35e1726]:
+                          - text: Existing factory-built chimneys and vent systems that are damaged, corroded or improperly supported shall be repaired or replaced in accordance with the
+                          - generic [ref=f35e1727]: International Mechanical Code
+                          - text: .
+                      - generic [ref=f35e1729]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading "605.2.1.5 Connectors." [level=5] [ref=f35e1730]
+                        - generic [ref=f35e1731]:
+                          - text: Existing chimney and vent connectors that are damaged, corroded or improperly supported shall be repaired or replaced in accordance with the
+                          - generic [ref=f35e1732]: International Mechanical Code
+                          - text: .
+                  - generic [ref=f35e1734]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "605.3 Chimneys and vents." [level=3] [ref=f35e1735]
+                    - generic [ref=f35e1736]:
+                      - text: Masonry chimneys shall be constructed in accordance with the
+                      - generic [ref=f35e1737]: International Building Code
+                      - text: . Factory-built chimneys and vent systems serving solid-fuel-fired appliances or oil-fired appliances shall be installed in accordance with the
+                      - generic [ref=f35e1738]: International Mechanical Code
+                      - text: . Metal chimneys shall be constructed and installed in accordance with the International Mechanical Code. Factory-built chimneys and vent systems serving gas-fired appliances shall be installed in accordance with the International Fuel Gas Code.
+                  - generic [ref=f35e1739]:
+                    - generic [ref=f35e1740]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading [level=3] [ref=f35e1741]:
+                        - text: 605.4 Fuel oil storage systems.
+                        - paragraph [ref=f35e1742]:
+                          - button "E" [ref=f35e1746] [cursor=pointer]
+                      - generic [ref=f35e1749]: Fuel oil storage systems for building heating systems shall be installed and maintained in accordance with this code. Tanks and fuel oil piping systems shall be installed in accordance with Chapter 13 of the International Mechanical Code.
+                    - generic [ref=f35e1750]:
+                      - generic [ref=f35e1751]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading "605.4.1 Fuel oil storage in outside, above-ground tanks." [level=4] [ref=f35e1752]
+                        - generic [ref=f35e1753]: Where connected to a fuel oil piping system, the maximum amount of fuel oil storage allowed outside above ground without additional protection shall be 660 gallons (2498 L). The storage of fuel oil above ground in quantities exceeding 660 gallons (2498 L) shall comply with NFPA 31.
+                      - generic [ref=f35e1755]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading [level=5] [ref=f35e1756]:
+                          - text: 605.4.1.1 Approval.
+                          - paragraph [ref=f35e1757]:
+                            - button "E" [ref=f35e1761] [cursor=pointer]
+                            - button "INSIGHTS" [ref=f35e1767] [cursor=pointer]
+                        - generic [ref=f35e1771]:
+                          - text: Outdoor
+                          - generic [ref=f35e1772]: fuel oil storage tanks shall be in accordance with UL 80, UL 142 or UL 2085.
+                        - button [ref=f35e1777] [cursor=pointer]:
+                          - generic [ref=f35e1779]:
+                            - generic [ref=f35e1780]: 󰅂
+                            - text: INSIGHTS (2)
+                    - generic [ref=f35e1781]:
+                      - generic [ref=f35e1782]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading "605.4.2 Fuel oil storage inside buildings." [level=4] [ref=f35e1783]
+                        - generic [ref=f35e1784]: Fuel oil storage inside buildings shall comply with Sections 605.4.2.2 through 605.4.2.8 or Chapter 57.
+                      - generic [ref=f35e1786]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading [level=5] [ref=f35e1787]:
+                          - text: 605.4.2.1 Approval.
+                          - paragraph [ref=f35e1788]:
+                            - button "E" [ref=f35e1792] [cursor=pointer]
+                            - button "INSIGHTS" [ref=f35e1798] [cursor=pointer]
+                        - generic [ref=f35e1801]:
+                          - generic [ref=f35e1802]: Indoor fuel oil storage tanks shall be in accordance with
+                          - text: UL 80
+                          - generic [ref=f35e1803]: ", UL 142 or UL 2085."
+                        - button [ref=f35e1808] [cursor=pointer]:
+                          - generic [ref=f35e1810]:
+                            - generic [ref=f35e1811]: 󰅂
+                            - text: INSIGHTS (2)
+                      - generic [ref=f35e1813]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading [level=5] [ref=f35e1814]:
+                          - text: 605.4.2.2 Quantity limits.
+                          - paragraph [ref=f35e1815]:
+                            - button "E" [ref=f35e1819] [cursor=pointer]
+                            - button "INSIGHTS" [ref=f35e1825] [cursor=pointer]
+                        - generic [ref=f35e1828]:
+                          - paragraph [ref=f35e1829]: "One or more fuel oil storage tanks containing Class II or III combustible liquid shall be permitted in a building. The aggregate capacity of all tanks shall not exceed the following:"
+                          - list [ref=f35e1831]:
+                            - listitem [ref=f35e1832]:
+                              - paragraph [ref=f35e1833]:
+                                - generic [ref=f35e1834]: "1."
+                                - text: 660 gallons (2498 L) in unsprinklered buildings, where stored in a tank complying with UL 80, UL 142 or UL 2085.
+                            - listitem [ref=f35e1835]:
+                              - paragraph [ref=f35e1836]:
+                                - generic [ref=f35e1837]: "2."
+                                - text: 1,320 gallons (4996 L) in buildings equipped with an automatic sprinkler system in accordance with Section 903.3.1.1, where stored in a tank complying with UL 142. The tank shall be listed as a secondary containment tank, and the secondary containment shall be monitored visually or automatically.
+                            - listitem [ref=f35e1838]:
+                              - paragraph [ref=f35e1839]:
+                                - generic [ref=f35e1840]: "3."
+                                - text: 3,000 gallons (11 356 L) in buildings equipped with an automatic sprinkler system in accordance with Section 903.3.1.1, where stored in protected above-ground tanks complying with UL 2085 and Section 5704.2.9.7. The tank shall be listed as a secondary containment tank, as required by UL 2085, and the secondary containment shall be monitored visually or automatically.
+                        - button [ref=f35e1844] [cursor=pointer]:
+                          - generic [ref=f35e1846]:
+                            - generic [ref=f35e1847]: 󰅂
+                            - text: INSIGHTS (3)
+                      - generic [ref=f35e1849]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading "605.4.2.3 Restricted use and connection." [level=5] [ref=f35e1850]
+                        - generic [ref=f35e1851]:
+                          - text: Tanks installed in accordance with Section 605.4.2 shall be used only to supply fuel oil to fuel-burning equipment, generators or fire pumps installed in accordance with Section 605.4.2.5. Connections between tanks and equipment supplied by such tanks shall be made using closed piping systems in accordance with the
+                          - generic [ref=f35e1852]: International Mechanical Code
+                          - text: .
+                      - generic [ref=f35e1854]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading "605.4.2.4 Applicability of maximum allowable quantity and control area requirements." [level=5] [ref=f35e1855]
+                        - generic [ref=f35e1856]: The quantity of combustible liquid stored in tanks complying with Section 605.4.2 shall not be counted towards the maximum allowable quantity set forth in Table 5003.1.1(1), and such tanks shall not be required to be located in a control area.
+                      - generic [ref=f35e1858]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading "605.4.2.5 Installation." [level=5] [ref=f35e1859]
+                        - generic [ref=f35e1860]: Tanks and piping systems shall be installed in accordance with Section 915 and Chapter 13, both of the International Mechanical Code, as applicable.
+                      - generic [ref=f35e1862]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading [level=5] [ref=f35e1863]:
+                          - text: 605.4.2.6 Separation.
+                          - paragraph [ref=f35e1864]:
+                            - button "CDP" [ref=f35e1868] [cursor=pointer]
+                        - generic [ref=f35e1871]:
+                          - paragraph [ref=f35e1872]:
+                            - text: Rooms containing fuel oil tanks for internal combustion engines shall be separated from the remainder of the building by fire barriers, horizontal assemblies, or both, with a minimum 1-hour fire-resistance rating with 1-hour fire-protection-rated opening protectives constructed in accordance with the
+                            - generic [ref=f35e1873]: International Building Code
+                            - text: .
+                          - paragraph [ref=f35e1875]:
+                            - generic [ref=f35e1876]: "Exception:"
+                            - text: Rooms containing protected above-ground tanks complying with Section 5704.2.9.7 shall not be required to be separated from surrounding areas.
+                      - generic [ref=f35e1878]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading "605.4.2.7 Spill containment." [level=5] [ref=f35e1879]
+                        - generic [ref=f35e1880]: Tanks exceeding 60-gallon (227 L) capacity or an aggregate capacity of 1,000 gallons (3785 L) that are not provided with integral secondary containment shall be provided with spill containment sized to contain a release from the largest tank.
+                      - generic [ref=f35e1882]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading "605.4.2.8 Tanks in basements." [level=5] [ref=f35e1883]
+                        - generic [ref=f35e1884]: Tanks in basements shall be located not more than two stories below grade plane.
+                    - generic [ref=f35e1886]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "605.4.3 Underground storage of fuel oil." [level=4] [ref=f35e1887]
+                      - generic [ref=f35e1888]: The storage of fuel oil in underground storage tanks shall comply with UL 58 or UL 1316 and be installed in accordance with NFPA 31.
+                  - generic "Single asterisk indicates text or table has been relocated within the code. Full relocation table listed in Preface." [ref=f35e1889]: "*"
+                  - generic [ref=f35e1890]:
+                    - generic [ref=f35e1891]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading [level=3] [ref=f35e1892]:
+                        - text: 605.5 Heating appliances.
+                        - paragraph [ref=f35e1893]:
+                          - button "INSIGHTS" [ref=f35e1897] [cursor=pointer]
+                      - generic [ref=f35e1900]: Heating appliances shall be listed and shall comply with Sections 605.5.1 and 605.5.2.
+                      - button [ref=f35e1904] [cursor=pointer]:
+                        - generic [ref=f35e1906]:
+                          - generic [ref=f35e1907]: 󰅂
+                          - text: INSIGHTS (2)
+                    - generic [ref=f35e1909]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading [level=4] [ref=f35e1910]:
+                        - text: 605.5.1 Guard against contact.
+                        - paragraph [ref=f35e1911]:
+                          - button "INSIGHTS" [ref=f35e1915] [cursor=pointer]
+                      - paragraph [ref=f35e1918]: The heating element or combustion chamber shall be permanently guarded so as to prevent accidental contact by persons or material.
+                      - button [ref=f35e1922] [cursor=pointer]:
+                        - generic [ref=f35e1924]:
+                          - generic [ref=f35e1925]: 󰅂
+                          - text: INSIGHTS (2)
+                    - generic [ref=f35e1927]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading [level=4] [ref=f35e1928]:
+                        - text: 605.5.2 Heating appliance installation and maintenance.
+                        - paragraph [ref=f35e1929]:
+                          - button "INSIGHTS" [ref=f35e1933] [cursor=pointer]
+                      - generic [ref=f35e1936]:
+                        - text: Heating appliances shall be installed and maintained in accordance with the manufacturer’s instructions, the
+                        - generic [ref=f35e1937]: International Building Code
+                        - text: ", the"
+                        - generic [ref=f35e1938]: International Fuel Gas Code
+                        - text: ", the"
+                        - generic [ref=f35e1939]: International Mechanical Code
+                        - text: and NFPA 70.
+                      - button [ref=f35e1943] [cursor=pointer]:
+                        - generic [ref=f35e1945]:
+                          - generic [ref=f35e1946]: 󰅂
+                          - text: INSIGHTS (2)
+                  - generic [ref=f35e1948]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "605.6 Unauthorized operation." [level=3] [ref=f35e1949]
+                    - generic [ref=f35e1950]: It shall be a violation of this code for any person, user, firm or agent to continue the utilization of any device or appliance (the operation of which has been discontinued or ordered discontinued in accordance with Section 605.2) unless written authority to resume operation is given by the fire code official. Removing or breaking the means by which operation of the device is prevented shall be a violation of this code.
+                  - generic [ref=f35e1951]:
+                    - generic [ref=f35e1952]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "605.7 Incinerators." [level=3] [ref=f35e1953]
+                      - generic [ref=f35e1954]:
+                        - text: Commercial, industrial and residential-type incinerators and chimneys shall be constructed in accordance with the
+                        - generic [ref=f35e1955]: International Building Code
+                        - text: ", the"
+                        - generic [ref=f35e1956]: International Fuel Gas Code
+                        - text: and the
+                        - generic [ref=f35e1957]: International Mechanical Code
+                        - text: .
+                    - generic [ref=f35e1959]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "605.7.1 Residential incinerators." [level=4] [ref=f35e1960]
+                      - generic [ref=f35e1961]:
+                        - text: Residential incinerators shall be
+                        - generic [ref=f35e1962]: listed
+                        - text: and
+                        - generic [ref=f35e1963]: labeled
+                        - text: in accordance with UL 791.
+                    - generic [ref=f35e1965]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "605.7.2 Spark arrestor." [level=4] [ref=f35e1966]
+                      - paragraph [ref=f35e1967]: Incinerators shall be equipped with an effective means for arresting sparks.
+                    - generic [ref=f35e1969]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "605.7.3 Restrictions." [level=4] [ref=f35e1970]
+                      - paragraph [ref=f35e1971]: Where the fire code official determines that burning in incinerators located within 500 feet (152 m) of mountainous, brush or grass-covered areas will create an undue fire hazard because of atmospheric conditions, such burning shall be prohibited.
+                    - generic [ref=f35e1973]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "605.7.4 Time of burning." [level=4] [ref=f35e1974]
+                      - paragraph [ref=f35e1975]: Burning shall take place only during approved hours.
+                    - generic [ref=f35e1977]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "605.7.5 Discontinuance." [level=4] [ref=f35e1978]
+                      - paragraph [ref=f35e1979]: The fire code official is authorized to require incinerator use to be discontinued immediately if the fire code official determines that smoke emissions are offensive to occupants of surrounding property or if the use of incinerators is determined by the fire code official to constitute a hazardous condition.
+                    - generic [ref=f35e1981]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "605.7.6 Flue-fed incinerators in Group I-2." [level=4] [ref=f35e1982]
+                      - paragraph [ref=f35e1983]: In Group I-2 occupancies, the continued use of existing flue-fed incinerators is prohibited.
+                    - generic [ref=f35e1985]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "605.7.7 Incinerator inspections in Group I-2." [level=4] [ref=f35e1986]
+                      - generic [ref=f35e1987]: Incinerators in Group I-2 occupancies shall be inspected not less than annually in accordance with the manufacturer’s instructions. Inspection records shall be maintained on the premises and made available to the fire code official upon request.
+                  - generic [ref=f35e1989]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "605.8 Gas meters." [level=3] [ref=f35e1990]
+                    - generic [ref=f35e1991]: Above-ground gas meters, regulators and piping subject to damage shall be protected by a barrier complying with Section 312 or otherwise protected in an approved manner.
+                - generic [ref=f35e1992]:
+                  - generic [ref=f35e1993]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "SECTION 606 COMMERCIAL COOKING EQUIPMENT AND SYSTEMS" [level=2] [ref=f35e1994]
+                  - generic [ref=f35e1996]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "[M] 606.1 General." [level=3] [ref=f35e1997]
+                    - generic [ref=f35e1998]:
+                      - text: Commercial kitchen exhaust hoods shall comply with the requirements of the
+                      - generic [ref=f35e1999]: International Mechanical Code
+                      - text: .
+                  - generic [ref=f35e2001]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading [level=3] [ref=f35e2002]:
+                      - text: "[M] 606.2 Where required."
+                      - paragraph [ref=f35e2003]:
+                        - button "CDP" [ref=f35e2007] [cursor=pointer]
+                        - button "INSIGHTS" [ref=f35e2013] [cursor=pointer]
+                    - generic [ref=f35e2016]:
+                      - paragraph [ref=f35e2017]: A Type I hood shall be installed at or above all commercial cooking appliances and domestic cooking appliances used for commercial purposes that produce grease vapors.
+                      - generic [ref=f35e2018]:
+                        - paragraph [ref=f35e2019]:
+                          - generic [ref=f35e2020]: "Exceptions:"
+                        - list [ref=f35e2022]:
+                          - listitem [ref=f35e2023]:
+                            - paragraph [ref=f35e2024]:
+                              - generic [ref=f35e2025]: "1."
+                              - text: Factory-built commercial exhaust hoods that are listed and labeled in accordance with UL 710, and installed in accordance with Section 304.1 of the International Mechanical Code, shall not be required to comply with Sections 507.1.5, 507.2.3, 507.2.5, 507.2.8, 507.3.1, 507.3.3, 507.1.6 and 507.2.10 of the International Mechanical Code.
+                          - listitem [ref=f35e2026]:
+                            - paragraph [ref=f35e2027]:
+                              - generic [ref=f35e2028]: "2."
+                              - text: Factory-built commercial cooking recirculating systems that are listed and labeled in accordance with UL 710B, and installed in accordance with Section 304.1 of the International Mechanical Code, shall not be required to comply with Sections 507.1.5, 507.2.3, 507.2.5, 507.2.8, 507.3.1, 507.3.3, 507.1.6 and 507.2.10 of the International Mechanical Code. Spaces in which such systems are located shall be considered to be kitchens and shall be ventilated in accordance with Table 403.3.1.1 of the International Mechanical Code. For the purpose of determining the floor area required to be ventilated, each individual appliance shall be considered as occupying not less than 100 square feet (9.3 m
+                              - superscript [ref=f35e2029]: "2"
+                              - text: ).
+                          - listitem [ref=f35e2030]:
+                            - paragraph [ref=f35e2031]:
+                              - generic [ref=f35e2032]: "3."
+                              - text: Where cooking appliances are equipped with integral down-draft exhaust systems and such appliances and exhaust systems are listed and labeled for the application in accordance with NFPA 96, a hood shall not be required at or above them.
+                          - listitem [ref=f35e2033]:
+                            - paragraph [ref=f35e2034]:
+                              - generic [ref=f35e2035]: "4."
+                              - text: A Type I hood shall not be required for an electric cooking appliance where an approved testing agency provides documentation that the appliance effluent contains 5 mg/m
+                              - superscript [ref=f35e2036]: "3"
+                              - text: or less of grease when tested at an exhaust flow rate of 500 cfm (0.236 m
+                              - superscript [ref=f35e2037]: "3"
+                              - text: /s) in accordance with UL 710B.
+                    - button [ref=f35e2041] [cursor=pointer]:
+                      - generic [ref=f35e2043]:
+                        - generic [ref=f35e2044]: 󰅂
+                        - text: INSIGHTS (2)
+                  - generic [ref=f35e2045]:
+                    - generic [ref=f35e2046]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading [level=3] [ref=f35e2047]:
+                        - text: 606.3 Operations and maintenance.
+                        - paragraph [ref=f35e2048]:
+                          - button "INSIGHTS" [ref=f35e2052] [cursor=pointer]
+                      - generic [ref=f35e2055]:
+                        - text: Commercial cooking systems shall be operated
+                        - insertion [ref=f35e2056]: ", inspected"
+                        - text: and maintained in accordance with Sections 606.3.1 through 606.3.4.
+                      - button [ref=f35e2060] [cursor=pointer]:
+                        - generic [ref=f35e2062]:
+                          - generic [ref=f35e2063]: 󰅂
+                          - text: INSIGHTS (2)
+                    - generic [ref=f35e2065]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "606.3.1 Ventilation system." [level=4] [ref=f35e2066]
+                      - generic [ref=f35e2067]: The ventilation system in connection with hoods shall be operated at the required rate of air movement, and grease filters listed and labeled in accordance with UL 1046 shall be in place where equipment under a kitchen grease hood is used.
+                    - generic [ref=f35e2069]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "606.3.2 Grease extractors." [level=4] [ref=f35e2070]
+                      - paragraph [ref=f35e2071]: Where grease extractors are installed, they shall be operated when the commercial-type cooking equipment is used.
+                    - generic [ref=f35e2072]:
+                      - generic [ref=f35e2073]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading "606.3.3 Cleaning." [level=4] [ref=f35e2074]
+                        - generic [ref=f35e2075]: Hoods, grease-removal devices, fans, ducts and other appurtenances shall be cleaned at intervals as required by Sections 606.3.3.1 through 606.3.3.3.
+                      - generic [ref=f35e2076]:
+                        - generic [ref=f35e2077]:
+                          - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                          - heading "606.3.3.1 Inspection." [level=5] [ref=f35e2078]
+                          - generic [ref=f35e2079]: Hoods, grease-removal devices, fans, ducts and other appurtenances shall be inspected at intervals specified in Table 606.3.3.1 or as approved by the fire code official. Inspections shall be completed by qualified individuals.
+                        - figure [ref=f35e2080]:
+                          - generic [ref=f35e2081]:
+                            - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                            - generic [ref=f35e2082]:
+                              - paragraph [ref=f35e2083]: TABLE 606.3.3.1
+                              - paragraph [ref=f35e2084]: COMMERCIAL COOKING SYSTEM INSPECTION FREQUENCY
+                            - table [ref=f35e2085]:
+                              - rowgroup [ref=f35e2086]:
+                                - row [ref=f35e2087]:
+                                  - cell "TYPE OF COOKING OPERATIONS" [ref=f35e2088]
+                                  - cell "FREQUENCY OF INSPECTION" [ref=f35e2089]
+                                - row [ref=f35e2090]:
+                                  - cell "High-volume cooking operations such as 24-hour cooking, charbroiling or wok cooking" [ref=f35e2091]
+                                  - cell "3 months" [ref=f35e2092]
+                                - row [ref=f35e2093]:
+                                  - cell "Low-volume cooking operations such as places of religious worship, seasonal businesses and senior centers" [ref=f35e2094]
+                                  - cell "12 months" [ref=f35e2095]
+                                - row [ref=f35e2096]:
+                                  - cell "Cooking operations utilizing solid fuel-burning cooking appliances" [ref=f35e2097]
+                                  - cell "1 month" [ref=f35e2098]
+                                - row [ref=f35e2099]:
+                                  - cell "All other cooking operations" [ref=f35e2100]
+                                  - cell "6 months" [ref=f35e2101]
+                      - generic [ref=f35e2103]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading "606.3.3.2 Grease accumulation." [level=5] [ref=f35e2104]
+                        - generic [ref=f35e2105]: If during the inspection it is found that hoods, grease-removal devices, fans, ducts or other appurtenances have an accumulation of grease, such components shall be cleaned in accordance with ANSI/IKECA C10.
+                      - generic [ref=f35e2106]:
+                        - generic [ref=f35e2107]:
+                          - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                          - heading "606.3.3.3 Records." [level=5] [ref=f35e2108]
+                          - paragraph [ref=f35e2109]: Records for inspections shall state the individual and company performing the inspection, a description of the inspection and when the inspection took place. Records for cleanings shall state the individual and company performing the cleaning and when the cleaning took place. Such records shall be completed after each inspection or cleaning and maintained.
+                        - generic [ref=f35e2111]:
+                          - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                          - heading "606.3.3.3.1 Tags." [level=6] [ref=f35e2112]
+                          - paragraph [ref=f35e2113]: When a commercial kitchen hood or duct system is inspected, a tag containing the service provider name, address, telephone number and date of service shall be provided in a conspicuous location. Prior tags shall be covered or removed.
+                    - generic [ref=f35e2115]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "606.3.4 Extinguishing system service." [level=4] [ref=f35e2116]
+                      - generic [ref=f35e2117]: Automatic fire-extinguishing systems protecting commercial cooking systems shall be serviced as required in Section 904.14.5.
+                  - generic [ref=f35e2119]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "606.4 Appliance connection to building piping." [level=3] [ref=f35e2120]
+                    - generic [ref=f35e2121]: Gas-fired commercial cooking appliances installed on casters and appliances that are moved for cleaning and sanitation purposes shall be connected to the piping system with an appliance connector listed as complying with ANSI Z21.69/CSA 6.16. The commercial cooking appliance connector installation shall be configured in accordance with the manufacturer’s installation instructions. Movement of appliances with casters shall be limited by a restraining device installed in accordance with the connector and appliance manufacturer’s instructions.
+                - generic [ref=f35e2122]:
+                  - generic [ref=f35e2123]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "SECTION 607 COMMERCIAL COOKING OIL STORAGE" [level=2] [ref=f35e2124]
+                  - generic [ref=f35e2126]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "607.1 General." [level=3] [ref=f35e2127]
+                    - generic [ref=f35e2128]: Storage of cooking oil (grease) in commercial cooking operations utilizing above-ground tanks with a capacity greater than 60 gal (227 L) installed within a building shall comply with Sections 607.2 through 607.7 and NFPA 30. For purposes of this section, cooking oil shall be classified as a Class IIIB liquid unless otherwise determined by testing.
+                  - generic [ref=f35e2130]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "607.2 Metallic storage tanks." [level=3] [ref=f35e2131]
+                    - generic [ref=f35e2132]: Metallic cooking oil storage tanks shall be listed in accordance with UL 80 or UL 142, and shall be installed in accordance with the tank manufacturer’s instructions.
+                  - generic [ref=f35e2134]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "607.3 Nonmetallic storage tanks." [level=3] [ref=f35e2135]
+                    - generic [ref=f35e2136]: Nonmetallic cooking oil storage tanks shall be listed in accordance with UL 2152 and shall be installed in accordance with the tank manufacturer’s instructions. Tank capacity shall not exceed 200 gallons (757 L) per tank.
+                  - generic [ref=f35e2137]:
+                    - generic [ref=f35e2138]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "607.4 Cooking oil storage system components." [level=3] [ref=f35e2139]
+                      - paragraph [ref=f35e2140]: Cooking oil storage system components shall include but are not limited to piping, connections, fittings, valves, tubing, hose, pumps, vents and other related components used for the transfer of cooking oil, and are permitted to be of either metallic or nonmetallic construction.
+                    - generic [ref=f35e2142]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "607.4.1 Design standards." [level=4] [ref=f35e2143]
+                      - paragraph [ref=f35e2144]: The design, fabrication and assembly of system components shall be suitable for the working pressures, temperatures and structural stresses to be encountered by the components.
+                    - generic [ref=f35e2146]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "607.4.2 Components in contact with heated oil." [level=4] [ref=f35e2147]
+                      - paragraph [ref=f35e2148]: System components that come in contact with heated cooking oil shall be rated for the maximum operating temperatures expected in the system.
+                  - generic [ref=f35e2149]:
+                    - generic [ref=f35e2150]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "607.5 Tank venting." [level=3] [ref=f35e2151]
+                      - paragraph [ref=f35e2152]: Normal and emergency venting shall be provided for cooking oil storage tanks.
+                    - generic [ref=f35e2154]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "607.5.1 Normal vents." [level=4] [ref=f35e2155]
+                      - paragraph [ref=f35e2156]: Normal vents shall be located above the maximum normal liquid line, and shall have a minimum effective area not smaller than the largest filling or withdrawal connection. Normal vents shall be permitted to vent inside the building.
+                    - generic [ref=f35e2158]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "607.5.2 Emergency vents." [level=4] [ref=f35e2159]
+                      - paragraph [ref=f35e2160]: Emergency relief vents shall be located above the maximum normal liquid line, and shall be in the form of a device or devices that will relieve excessive internal pressure caused by an exposure fire. For nonmetallic tanks, the emergency relief vent shall be allowed to be in the form of construction. Emergency vents shall be permitted to vent inside the building.
+                  - generic [ref=f35e2162]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading [level=3] [ref=f35e2163]:
+                      - text: 607.6 Heating of cooking oil.
+                      - paragraph [ref=f35e2164]:
+                        - button "CDP" [ref=f35e2168] [cursor=pointer]
+                    - generic [ref=f35e2171]: Electrical equipment used for heating cooking oil in cooking oil storage systems shall be listed to UL 499 and shall comply with NFPA 70. Use of electrical immersion heaters shall be prohibited in nonmetallic tanks.
+                  - generic [ref=f35e2173]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading [level=3] [ref=f35e2174]:
+                      - text: 607.7 Electrical equipment.
+                      - paragraph [ref=f35e2175]:
+                        - button "CDP" [ref=f35e2179] [cursor=pointer]
+                    - generic [ref=f35e2182]: Electrical equipment used for the operation of cooking oil storage systems shall comply with NFPA 70.
+                - generic [ref=f35e2183]:
+                  - generic [ref=f35e2184]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading [level=2] [ref=f35e2185]:
+                      - text: SECTION 608 MECHANICAL REFRIGERATION
+                      - paragraph [ref=f35e2186]:
+                        - button "E" [ref=f35e2190] [cursor=pointer]
+                  - generic [ref=f35e2193]:
+                    - generic [ref=f35e2194]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading [level=3] [ref=f35e2195]:
+                        - text: "[M] 608.1 Scope."
+                        - paragraph [ref=f35e2196]:
+                          - button "E" [ref=f35e2200] [cursor=pointer]
+                          - button "INSIGHTS" [ref=f35e2206] [cursor=pointer]
+                      - generic [ref=f35e2209]:
+                        - text: Refrigeration systems shall be installed in accordance with the
+                        - generic [ref=f35e2210]: International Mechanical Code
+                        - text: .
+                      - button [ref=f35e2214] [cursor=pointer]:
+                        - generic [ref=f35e2216]:
+                          - generic [ref=f35e2217]: 󰅂
+                          - text: INSIGHTS (3)
+                    - generic [ref=f35e2219]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading [level=4] [ref=f35e2220]:
+                        - text: 608.1.1 Refrigerants other than ammonia.
+                        - paragraph [ref=f35e2221]:
+                          - button "E" [ref=f35e2225] [cursor=pointer]
+                          - button "INSIGHTS" [ref=f35e2231] [cursor=pointer]
+                      - generic [ref=f35e2234]: Where a refrigerant other than ammonia is used, refrigeration systems and the buildings in which such systems are installed shall be in accordance with ASHRAE 15.
+                      - button [ref=f35e2238] [cursor=pointer]:
+                        - generic [ref=f35e2240]:
+                          - generic [ref=f35e2241]: 󰅂
+                          - text: INSIGHTS (3)
+                    - generic [ref=f35e2243]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading [level=4] [ref=f35e2244]:
+                        - text: 608.1.2 Ammonia refrigeration.
+                        - paragraph [ref=f35e2245]:
+                          - button "E" [ref=f35e2249] [cursor=pointer]
+                          - button "INSIGHTS" [ref=f35e2255] [cursor=pointer]
+                      - generic [ref=f35e2258]: Refrigeration systems using ammonia refrigerant and the buildings in which such systems are installed shall comply with IIAR 2 for system design; IIAR 6 for inspection, testing and maintenance; and IIAR 7 for operating procedures. Decommissioning of ammonia refrigeration systems shall comply with IIAR 8, and engineering practices for existing ammonia refrigeration systems shall be in accordance with IIAR 9.
+                      - button [ref=f35e2262] [cursor=pointer]:
+                        - generic [ref=f35e2264]:
+                          - generic [ref=f35e2265]: 󰅂
+                          - text: INSIGHTS (2)
+                  - generic [ref=f35e2267]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading [level=3] [ref=f35e2268]:
+                      - text: 608.2 Permits.
+                      - paragraph [ref=f35e2269]:
+                        - button "INSIGHTS" [ref=f35e2273] [cursor=pointer]
+                    - generic [ref=f35e2276]:
+                      - insertion [ref=f35e2277]: An operational permit
+                      - text: shall be obtained for refrigeration systems
+                      - insertion [ref=f35e2278]:
+                        - text: as set forth in Section 105.5.46
+                        - generic "Technical code changes from previous edition of the I-Codes are shown in blue text"
+                        - text: .
+                    - button [ref=f35e2282] [cursor=pointer]:
+                      - generic [ref=f35e2284]:
+                        - generic [ref=f35e2285]: 󰅂
+                        - text: INSIGHTS (2)
+                  - generic [ref=f35e2287]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "[M] 608.3 Refrigerants." [level=3] [ref=f35e2288]
+                    - generic [ref=f35e2289]: The use and purity of new, recovered and reclaimed refrigerants shall be in accordance with the International Mechanical Code.
+                  - generic [ref=f35e2291]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "[M] 608.4 Refrigerant classification." [level=3] [ref=f35e2292]
+                    - generic [ref=f35e2293]:
+                      - text: Refrigerants shall be classified in accordance with the
+                      - generic [ref=f35e2294]: International Mechanical Code
+                      - text: .
+                  - generic [ref=f35e2296]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "[M] 608.5 Change in refrigerant type." [level=3] [ref=f35e2297]
+                    - generic [ref=f35e2298]:
+                      - text: A change in the type of refrigerant in a refrigeration system shall be in accordance with the
+                      - generic [ref=f35e2299]: International Mechanical Code
+                      - text: .
+                  - generic [ref=f35e2301]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "608.6 Access." [level=3] [ref=f35e2302]
+                    - generic [ref=f35e2303]: Access to refrigeration systems having a refrigerant circuit containing more than 220 pounds (100 kg) of Group A1 or 30 pounds (14 kg) of any other group refrigerant shall be provided for the fire department at all times as required by the fire code official.
+                  - generic [ref=f35e2304]:
+                    - generic [ref=f35e2305]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "608.7 Testing of equipment." [level=3] [ref=f35e2306]
+                      - generic [ref=f35e2307]: Refrigeration equipment and systems having a refrigerant circuit containing more than 220 pounds (100 kg) of Group A1 or 30 pounds (14 kg) of any other group refrigerant shall be subject to periodic testing in accordance with Section 608.7.1. Records of tests shall be maintained. Tests of emergency devices or systems required by this chapter shall be conducted by persons trained and qualified in refrigeration systems.
+                    - generic [ref=f35e2309]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "608.7.1 Periodic testing." [level=4] [ref=f35e2310]
+                      - paragraph [ref=f35e2311]: The following emergency devices or systems shall be periodically tested in accordance with the manufacturer’s instructions and as required by the fire code official.
+                      - list [ref=f35e2313]:
+                        - listitem [ref=f35e2314]:
+                          - paragraph [ref=f35e2315]:
+                            - generic [ref=f35e2316]: "1."
+                            - text: Treatment and flaring systems.
+                        - listitem [ref=f35e2317]:
+                          - paragraph [ref=f35e2318]:
+                            - generic [ref=f35e2319]: "2."
+                            - text: Valves and appurtenances necessary to the operation of emergency refrigeration control boxes.
+                        - listitem [ref=f35e2320]:
+                          - paragraph [ref=f35e2321]:
+                            - generic [ref=f35e2322]: "3."
+                            - text: Fans and associated equipment intended to operate emergency ventilation systems.
+                        - listitem [ref=f35e2323]:
+                          - paragraph [ref=f35e2324]:
+                            - generic [ref=f35e2325]: "4."
+                            - text: Detection and alarm systems.
+                  - generic [ref=f35e2327]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "608.8 Emergency signs." [level=3] [ref=f35e2328]
+                    - generic [ref=f35e2329]:
+                      - text: Refrigeration units or systems having a refrigerant circuit containing more than 220 pounds (100 kg) of Group A1 or 30 pounds (14 kg) of any other group refrigerant shall be provided with approved emergency signs, charts and labels in accordance with NFPA 704. Hazard signs shall be in accordance with the
+                      - generic [ref=f35e2330]: International Mechanical Code
+                      - text: for the classification of refrigerants listed therein.
+                  - generic [ref=f35e2331]:
+                    - generic [ref=f35e2332]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading [level=3] [ref=f35e2333]:
+                        - text: 608.9 Refrigerant detection.
+                        - paragraph [ref=f35e2334]:
+                          - button "E" [ref=f35e2338] [cursor=pointer]
+                          - button "INSIGHTS" [ref=f35e2344] [cursor=pointer]
+                      - generic [ref=f35e2347]: Machinery rooms shall be provided with a refrigerant detector with an audible and visible alarm. Where ammonia is used as the refrigerant, detection shall comply with IIAR 2. For refrigerants other than ammonia, refrigerant detection shall comply with Section 608.9.1.
+                      - button [ref=f35e2351] [cursor=pointer]:
+                        - generic [ref=f35e2353]:
+                          - generic [ref=f35e2354]: 󰅂
+                          - text: INSIGHTS (3)
+                    - generic [ref=f35e2356]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading [level=4] [ref=f35e2357]:
+                        - text: 608.9.1 Refrigerants other than ammonia.
+                        - paragraph [ref=f35e2358]:
+                          - button "INSIGHTS" [ref=f35e2362] [cursor=pointer]
+                      - generic [ref=f35e2365]:
+                        - paragraph [ref=f35e2366]: "A detector, or a sampling tube that draws air to a detector, shall be provided at an approved location where refrigerant from a leak is expected to accumulate. The system shall be designed to initiate audible and visible alarms inside of and outside each entrance to the refrigerating machinery room and transmit a signal to an approved location where the concentration of refrigerant detected exceeds the lesser of the following:"
+                        - list [ref=f35e2368]:
+                          - listitem [ref=f35e2369]:
+                            - paragraph [ref=f35e2370]:
+                              - generic [ref=f35e2371]: "1."
+                              - text: The corresponding TLV-TWA values shown in the
+                              - generic [ref=f35e2372]: International Mechanical Code
+                              - text: for the refrigerant classification.
+                          - listitem [ref=f35e2373]:
+                            - paragraph [ref=f35e2374]:
+                              - generic [ref=f35e2375]: "2."
+                              - text: Twenty-five percent of the lower flammable limit (LFL).
+                        - paragraph [ref=f35e2376]: Detection of a refrigerant concentration exceeding the upper detection limit or 25 percent of the lower flammable limit (LFL), whichever is lower, shall stop refrigerant equipment in the machinery room in accordance with Section 608.10.1.
+                      - button [ref=f35e2380] [cursor=pointer]:
+                        - generic [ref=f35e2382]:
+                          - generic [ref=f35e2383]: 󰅂
+                          - text: INSIGHTS (2)
+                  - generic [ref=f35e2384]:
+                    - generic [ref=f35e2385]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "608.10 Remote controls." [level=3] [ref=f35e2386]
+                      - generic [ref=f35e2387]: Where flammable refrigerants are used and compliance with Section 1106 of the International Mechanical Code is required, remote control of the mechanical equipment and appliances located in the machinery room as required by Sections 608.10.1 and 608.10.2 shall be provided at an approved location immediately outside the machinery room and adjacent to its principal entrance.
+                    - generic [ref=f35e2389]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "608.10.1 Refrigeration system emergency shutoff." [level=4] [ref=f35e2390]
+                      - paragraph [ref=f35e2391]: A clearly identified switch of the break-glass type or with an approved tamper-resistant cover shall provide off-only control of refrigerant compressors, refrigerant pumps and normally closed automatic refrigerant valves located in the machinery room. Additionally, this equipment shall be automatically shut off when the refrigerant vapor concentration in the machinery room exceeds the vapor detector’s upper detection limit or 25 percent of the LEL, whichever is lower.
+                    - generic [ref=f35e2393]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "608.10.2 Ventilation system." [level=4] [ref=f35e2394]
+                      - paragraph [ref=f35e2395]: A clearly identified switch of the break-glass type or with an approved tamper-resistant cover shall provide on-only control of the machinery room ventilation fans.
+                  - generic [ref=f35e2396]:
+                    - generic [ref=f35e2397]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading [level=3] [ref=f35e2398]:
+                        - text: 608.11 Emergency pressure control system.
+                        - paragraph [ref=f35e2399]:
+                          - button "E" [ref=f35e2403] [cursor=pointer]
+                          - button "INSIGHTS" [ref=f35e2409] [cursor=pointer]
+                      - generic [ref=f35e2412]: Permanently installed refrigeration systems in machinery rooms containing more than 6.6 pounds (3 kg) of flammable, toxic or highly toxic refrigerant or ammonia shall be provided with an emergency pressure control system in accordance with Sections 608.11.1 and 608.11.2.
+                      - button [ref=f35e2416] [cursor=pointer]:
+                        - generic [ref=f35e2418]:
+                          - generic [ref=f35e2419]: 󰅂
+                          - text: INSIGHTS (2)
+                    - generic [ref=f35e2420]:
+                      - generic [ref=f35e2421]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading "608.11.1 Automatic crossover valves." [level=4] [ref=f35e2422]
+                        - paragraph [ref=f35e2423]: Each high- and intermediate-pressure zone in a refrigeration system shall be provided with a single automatic valve providing a crossover connection to a lower pressure zone. Automatic crossover valves shall comply with Sections 608.11.1.1 through 608.11.1.3.
+                      - generic [ref=f35e2425]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading "608.11.1.1 Overpressure limit set point." [level=5] [ref=f35e2426]
+                        - paragraph [ref=f35e2427]: Automatic crossover valves shall be arranged to automatically relieve excess system pressure to a lower pressure zone if the pressure in a high- or intermediate-pressure zone rises to within 90 percent of the set point for emergency pressure relief devices.
+                      - generic [ref=f35e2429]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading "608.11.1.2 Manual operation." [level=5] [ref=f35e2430]
+                        - paragraph [ref=f35e2431]: Where required by the fire code official, automatic crossover valves shall be capable of manual operation.
+                      - generic [ref=f35e2433]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading "608.11.1.3 System design pressure." [level=5] [ref=f35e2434]
+                        - paragraph [ref=f35e2435]: Refrigeration system zones that are connected to a higher pressure zone by an automatic crossover valve shall be designed to safely contain the maximum pressure that can be achieved by interconnection of the two zones.
+                    - generic [ref=f35e2436]:
+                      - generic [ref=f35e2437]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading "608.11.2 Automatic emergency stop." [level=4] [ref=f35e2438]
+                        - generic [ref=f35e2439]: An automatic emergency stop feature shall be provided in accordance with Sections 608.11.2.1 and 608.11.2.2.
+                      - generic [ref=f35e2441]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading "608.11.2.1 Operation of an automatic crossover valve." [level=5] [ref=f35e2442]
+                        - paragraph [ref=f35e2443]: Operation of an automatic crossover valve shall cause all compressors on the affected system to immediately stop. Dedicated pressure-sensing devices located immediately adjacent to crossover valves shall be permitted as a means for determining operation of a valve. To ensure that the automatic crossover valve system provides a redundant means of stopping compressors in an overpressure condition, high-pressure cutout sensors associated with compressors shall not be used as a basis for determining operation of a crossover valve.
+                      - generic [ref=f35e2445]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading "608.11.2.2 Overpressure in low-pressure zone." [level=5] [ref=f35e2446]
+                        - paragraph [ref=f35e2447]: The lowest pressure zone in a refrigeration system shall be provided with a dedicated means of determining a rise in system pressure to within 90 percent of the set point for emergency pressure relief devices. Activation of the overpressure sensing device shall cause all compressors on the affected system to immediately stop.
+                  - generic [ref=f35e2449]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading [level=3] [ref=f35e2450]:
+                      - text: 608.12 Storage, use and handling.
+                      - paragraph [ref=f35e2451]:
+                        - button "E" [ref=f35e2455] [cursor=pointer]
+                        - button "INSIGHTS" [ref=f35e2461] [cursor=pointer]
+                    - generic [ref=f35e2464]:
+                      - paragraph [ref=f35e2465]: Flammable and combustible materials shall not be stored in machinery rooms for refrigeration systems having a refrigerant circuit containing more than 220 pounds (100 kg) of Group A1 or 30 pounds (14 kg) of any other group refrigerant. Storage, use or handling of extra refrigerant or refrigerant oils shall be as required by Chapters 50, 53, 55 and 57.
+                      - paragraph [ref=f35e2467]:
+                        - generic [ref=f35e2468]: "Exception:"
+                        - text: This provision shall not apply to spare parts, tools and incidental materials necessary for the safe and proper operation and maintenance of the system.
+                    - button [ref=f35e2472] [cursor=pointer]:
+                      - generic [ref=f35e2474]:
+                        - generic [ref=f35e2475]: 󰅂
+                        - text: INSIGHTS (3)
+                  - generic [ref=f35e2476]:
+                    - generic [ref=f35e2477]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading [level=3] [ref=f35e2478]:
+                        - text: 608.13 Discharge and termination of pressure relief and purge systems.
+                        - paragraph [ref=f35e2479]:
+                          - button "E" [ref=f35e2483] [cursor=pointer]
+                          - button "INSIGHTS" [ref=f35e2489] [cursor=pointer]
+                      - generic [ref=f35e2492]: Pressure relief devices, fusible plugs and purge systems discharging to the atmosphere from refrigeration systems containing flammable, toxic or highly toxic refrigerants or ammonia shall comply with Sections 608.13.2 through 608.13.4.
+                      - button [ref=f35e2496] [cursor=pointer]:
+                        - generic [ref=f35e2498]:
+                          - generic [ref=f35e2499]: 󰅂
+                          - text: INSIGHTS (3)
+                    - generic [ref=f35e2501]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "608.13.1 Fusible plugs and rupture members." [level=4] [ref=f35e2502]
+                      - paragraph [ref=f35e2503]: Discharge piping and devices connected to the discharge side of a fusible plug or rupture member shall have provisions to prevent plugging the pipe in the event the fusible plug or rupture member functions.
+                    - generic [ref=f35e2505]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading [level=4] [ref=f35e2506]:
+                        - text: 608.13.2 Flammable refrigerants.
+                        - paragraph [ref=f35e2507]:
+                          - button "E" [ref=f35e2511] [cursor=pointer]
+                          - button "INSIGHTS" [ref=f35e2517] [cursor=pointer]
+                      - generic [ref=f35e2520]: Systems containing more than 6.6 pounds (3 kg) of flammable refrigerants having a density equal to or greater than the density of air shall discharge vapor to the atmosphere only through an approved treatment system in accordance with Section 608.13.5 or a flaring system in accordance with Section 608.13.6. Systems containing more than 6.6 pounds (3 kg) of flammable refrigerants having a density less than the density of air shall be permitted to discharge vapor to the atmosphere provided that the point of discharge is located outside of the structure at not less than 15 feet (4572 mm) above the adjoining grade level and not less than 20 feet (6096 mm) from any window, ventilation opening or exit.
+                      - button [ref=f35e2524] [cursor=pointer]:
+                        - generic [ref=f35e2526]:
+                          - generic [ref=f35e2527]: 󰅂
+                          - text: INSIGHTS (2)
+                    - generic [ref=f35e2529]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading [level=4] [ref=f35e2530]:
+                        - text: 608.13.3 Toxic and highly toxic refrigerants.
+                        - paragraph [ref=f35e2531]:
+                          - button "E" [ref=f35e2535] [cursor=pointer]
+                          - button "INSIGHTS" [ref=f35e2541] [cursor=pointer]
+                      - generic [ref=f35e2544]: Systems containing more than 6.6 pounds (3 kg) of toxic or highly toxic refrigerants shall discharge vapor to the atmosphere only through an approved treatment system in accordance with Section 608.13.5 or a flaring system in accordance with Section 608.13.6.
+                      - button [ref=f35e2548] [cursor=pointer]:
+                        - generic [ref=f35e2550]:
+                          - generic [ref=f35e2551]: 󰅂
+                          - text: INSIGHTS (2)
+                    - generic [ref=f35e2553]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading [level=4] [ref=f35e2554]:
+                        - text: 608.13.4 Ammonia refrigerant.
+                        - paragraph [ref=f35e2555]:
+                          - button "E" [ref=f35e2559] [cursor=pointer]
+                          - button "INSIGHTS" [ref=f35e2565] [cursor=pointer]
+                      - generic [ref=f35e2568]:
+                        - paragraph [ref=f35e2569]: "Systems containing more than 6.6 pounds (3 kg) of ammonia refrigerant shall discharge vapor to the atmosphere in accordance with one of the following methods:"
+                        - list [ref=f35e2571]:
+                          - listitem [ref=f35e2572]:
+                            - paragraph [ref=f35e2573]:
+                              - generic [ref=f35e2574]: "1."
+                              - text: Directly to atmosphere where the fire code official determines, on review of an analysis prepared in accordance with Section 104.2.2, that a health hazard would not result from atmospheric discharge of ammonia.
+                          - listitem [ref=f35e2575]:
+                            - paragraph [ref=f35e2576]:
+                              - generic [ref=f35e2577]: "2."
+                              - text: Through an approved treatment system in accordance with Section 608.13.5.
+                          - listitem [ref=f35e2578]:
+                            - paragraph [ref=f35e2579]:
+                              - generic [ref=f35e2580]: "3."
+                              - text: Through a flaring system in accordance with Section 608.13.6.
+                          - listitem [ref=f35e2581]:
+                            - paragraph [ref=f35e2582]:
+                              - generic [ref=f35e2583]: "4."
+                              - text: Through an approved ammonia diffusion system in accordance with Section 608.13.7.
+                          - listitem [ref=f35e2584]:
+                            - paragraph [ref=f35e2585]:
+                              - generic [ref=f35e2586]: "5."
+                              - text: By other approved means.
+                        - paragraph [ref=f35e2588]:
+                          - generic [ref=f35e2589]: "Exception:"
+                          - text: Ammonia/water absorption systems containing less than 22 pounds (10 kg) of ammonia and for which the ammonia circuit is located entirely outdoors.
+                      - button [ref=f35e2593] [cursor=pointer]:
+                        - generic [ref=f35e2595]:
+                          - generic [ref=f35e2596]: 󰅂
+                          - text: INSIGHTS (2)
+                    - generic [ref=f35e2598]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading [level=4] [ref=f35e2599]:
+                        - text: 608.13.5 Treatment systems.
+                        - paragraph [ref=f35e2600]:
+                          - button "E" [ref=f35e2604] [cursor=pointer]
+                          - button "INSIGHTS" [ref=f35e2610] [cursor=pointer]
+                      - generic [ref=f35e2613]: Treatment systems shall be designed to reduce the allowable discharge concentration of the refrigerant gas to not more than 50 percent of the IDLH at the point of exhaust. Treatment systems shall be in accordance with Chapter 60.
+                      - button [ref=f35e2617] [cursor=pointer]:
+                        - generic [ref=f35e2619]:
+                          - generic [ref=f35e2620]: 󰅂
+                          - text: INSIGHTS (2)
+                    - generic [ref=f35e2622]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading [level=4] [ref=f35e2623]:
+                        - text: 608.13.6 Flaring systems.
+                        - paragraph [ref=f35e2624]:
+                          - button "E" [ref=f35e2628] [cursor=pointer]
+                          - button "INSIGHTS" [ref=f35e2634] [cursor=pointer]
+                      - generic [ref=f35e2637]: Flaring systems for incineration of flammable refrigerants shall be designed to incinerate the entire discharge. The products of refrigerant incineration shall not pose health or environmental hazards. Incineration shall be automatic upon initiation of discharge, shall be designed to prevent blowback and shall not expose structures or materials to threat of fire. Standby fuel, such as LP-gas, and standby power shall have the capacity to operate for one and one-half the required time for complete incineration of refrigerant in the system. Standby electrical power, where required to complete the incineration process, shall be in accordance with Section 1203.
+                      - button [ref=f35e2641] [cursor=pointer]:
+                        - generic [ref=f35e2643]:
+                          - generic [ref=f35e2644]: 󰅂
+                          - text: INSIGHTS (2)
+                    - generic [ref=f35e2646]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading [level=4] [ref=f35e2647]:
+                        - text: 608.13.7 Ammonia diffusion systems.
+                        - paragraph [ref=f35e2648]:
+                          - button "E" [ref=f35e2652] [cursor=pointer]
+                          - button "INSIGHTS" [ref=f35e2658] [cursor=pointer]
+                      - paragraph [ref=f35e2661]: Ammonia diffusion systems shall include a tank containing 1 gallon of water for each pound of ammonia (8.3 L of water for each 1 kg of ammonia) that will be released in 1 hour from the largest relief device connected to the discharge pipe. The water shall be prevented from freezing. The discharge pipe from the pressure relief device shall distribute ammonia in the bottom of the tank, but not lower than 33 feet (10 058 mm) below the maximum liquid level. The tank shall contain the volume of water and ammonia without overflowing.
+                      - button [ref=f35e2665] [cursor=pointer]:
+                        - generic [ref=f35e2667]:
+                          - generic [ref=f35e2668]: 󰅂
+                          - text: INSIGHTS (2)
+                  - generic [ref=f35e2670]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading [level=3] [ref=f35e2671]:
+                      - text: 608.14 Mechanical ventilation exhaust.
+                      - paragraph [ref=f35e2672]:
+                        - button "E" [ref=f35e2676] [cursor=pointer]
+                        - button "INSIGHTS" [ref=f35e2682] [cursor=pointer]
+                    - generic [ref=f35e2685]:
+                      - paragraph [ref=f35e2686]: Exhaust from mechanical ventilation systems serving refrigeration machinery rooms containing flammable, toxic or highly toxic refrigerants, other than ammonia, capable of exceeding 25 percent of the LFL or 50 percent of the IDLH shall be equipped with approved treatment systems to reduce the discharge concentrations to those values or lower.
+                      - paragraph [ref=f35e2688]:
+                        - generic [ref=f35e2689]: "Exception:"
+                        - text: Refrigeration systems containing Group A2L complying with Section 608.18.
+                    - button [ref=f35e2693] [cursor=pointer]:
+                      - generic [ref=f35e2695]:
+                        - generic [ref=f35e2696]: 󰅂
+                        - text: INSIGHTS (2)
+                  - generic [ref=f35e2698]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "608.15 Notification of refrigerant discharges." [level=3] [ref=f35e2699]
+                    - generic [ref=f35e2700]: The fire code official shall be notified immediately when a discharge becomes reportable under state, federal or local regulations in accordance with Section 5003.3.1.
+                  - generic [ref=f35e2702]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "608.16 Records." [level=3] [ref=f35e2703]
+                    - generic [ref=f35e2704]: A record of refrigerant quantities brought into and removed from the premises shall be maintained.
+                  - generic [ref=f35e2706]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "[M] 608.17 Electrical equipment. E INSIGHTS" [level=3] [ref=f35e2707]:
+                      - text: "[M] 608.17"
+                      - generic [ref=f35e2708]: Electrical equipment.
+                      - paragraph [ref=f35e2709]:
+                        - button "E" [ref=f35e2713] [cursor=pointer]
+                        - button "INSIGHTS" [ref=f35e2719] [cursor=pointer]
+                    - generic [ref=f35e2722]:
+                      - paragraph [ref=f35e2723]:
+                        - text: Where refrigerant of Groups A2, A3, B2 and B3, as defined in the
+                        - generic [ref=f35e2724]: International Mechanical Code
+                        - text: ", are used, refrigeration machinery rooms shall conform to the Class I, Division 2, hazardous location classification requirements of NFPA 70."
+                      - generic [ref=f35e2725]:
+                        - paragraph [ref=f35e2726]:
+                          - insertion [ref=f35e2730]: "Exception:"
+                        - list [ref=f35e2732]:
+                          - listitem [ref=f35e2733]:
+                            - paragraph [ref=f35e2734]: Ammonia machinery rooms that are provided with ventilation in accordance with Section 1101.1.2 of the International Mechanical Code.
+                          - listitem [ref=f35e2735]:
+                            - paragraph [ref=f35e2736]:
+                              - generic [ref=f35e2737]: ➡
+                    - button [ref=f35e2741] [cursor=pointer]:
+                      - generic [ref=f35e2743]:
+                        - generic [ref=f35e2744]: 󰅂
+                        - text: INSIGHTS (2)
+                  - generic [ref=f35e2745]:
+                    - generic [ref=f35e2746]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading [level=3] [ref=f35e2747]:
+                        - text: "[M] 608.18"
+                        - insertion [ref=f35e2749]: Group A2L and B2L refrigerant.
+                      - insertion [ref=f35e2751]:
+                        - text: Machinery rooms for Group A2L and B2L refrigerant shall comply with Sections 1106.4.1
+                        - generic "Technical code changes from previous edition of the I-Codes are shown in blue text"
+                        - text: through 1106.4.3
+                        - generic "Technical code changes from previous edition of the I-Codes are shown in blue text"
+                        - text: of the International Mechanical Code.
+                      - generic "Deletion indicators are provided in margin where an entire section, paragraph, table or exception has been deleted from the prior cycle of the title.": ➡
+                    - generic "Technical code changes from previous edition of the I-Codes are shown in blue text" [ref=f35e2753]:
+                      - generic [ref=f35e2754]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading [level=4] [ref=f35e2755]:
+                          - text: 608.18.1
+                          - insertion [ref=f35e2757]: Elevated temperatures.
+                        - insertion [ref=f35e2759]: Open flame-producing devices or continuously operating hot surfaces over 1,290°F (700°C) shall not be permanently installed in the room.
+                    - generic [ref=f35e2760]:
+                      - generic [ref=f35e2761]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading [level=4] [ref=f35e2762]:
+                          - text: "[M] 608.18.2"
+                          - insertion [ref=f35e2764]: Refrigerant detector.
+                        - insertion [ref=f35e2766]:
+                          - text: In addition to the requirements of Section 1105.3
+                          - generic "Technical code changes from previous edition of the I-Codes are shown in blue text"
+                          - text: of the International Mechanical Code, refrigerant detectors shall signal an alarm and activate the ventilation system in accordance with the response time specified in Table 608.18.2
+                          - generic "Technical code changes from previous edition of the I-Codes are shown in blue text"
+                          - text: .
+                      - figure "Technical code changes from previous edition of the I-Codes are shown in blue text" [ref=f35e2767]:
+                        - generic [ref=f35e2768]:
+                          - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                          - generic [ref=f35e2769]:
+                            - paragraph [ref=f35e2770]: TABLE 608.18.2
+                            - paragraph [ref=f35e2771]:
+                              - insertion [ref=f35e2772]: GROUP A2L AND B2L DETECTOR ACTIVATION
+                          - table [ref=f35e2773]:
+                            - rowgroup [ref=f35e2774]:
+                              - row [ref=f35e2775]:
+                                - cell [ref=f35e2776]:
+                                  - insertion [ref=f35e2777]: ACTIVATION LEVEL
+                                - cell [ref=f35e2778]:
+                                  - insertion [ref=f35e2780]: MAXIMUM RESPONSE TIME (seconds)
+                                - cell [ref=f35e2781]:
+                                  - insertion [ref=f35e2783]: ASHRAE 15 VENTILATION LEVEL
+                                - cell [ref=f35e2784]:
+                                  - insertion [ref=f35e2785]: ALARM RESET
+                                - cell [ref=f35e2786]:
+                                  - insertion [ref=f35e2788]: ALARM TYPE
+                              - row [ref=f35e2789]:
+                                - cell [ref=f35e2790]:
+                                  - insertion [ref=f35e2791]:
+                                    - text: Less than or equal to the OEL in Table 1103.1
+                                    - generic "Technical code changes from previous edition of the I-Codes are shown in blue text"
+                                    - text: of the International Mechanical Code
+                                - cell [ref=f35e2792]:
+                                  - insertion [ref=f35e2793]: "300"
+                                - cell [ref=f35e2794]:
+                                  - insertion [ref=f35e2795]: "1"
+                                - cell [ref=f35e2796]:
+                                  - insertion [ref=f35e2797]: Automatic
+                                - cell [ref=f35e2798]:
+                                  - insertion [ref=f35e2799]: Trouble
+                              - row [ref=f35e2800]:
+                                - cell [ref=f35e2801]:
+                                  - insertion [ref=f35e2802]:
+                                    - text: Less than or equal to the refrigerant concentration level in Table 1103.1
+                                    - generic "Technical code changes from previous edition of the I-Codes are shown in blue text"
+                                    - text: of the International Mechanical Code
+                                - cell [ref=f35e2803]:
+                                  - insertion [ref=f35e2804]: "15"
+                                - cell [ref=f35e2805]:
+                                  - insertion [ref=f35e2806]: "2"
+                                - cell [ref=f35e2807]:
+                                  - insertion [ref=f35e2808]: Manual
+                                - cell [ref=f35e2809]:
+                                  - insertion [ref=f35e2811]: Emergency
+                    - generic [ref=f35e2813]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading [level=4] [ref=f35e2814]:
+                        - text: "[M] 608.18.3"
+                        - generic [ref=f35e2815]:
+                          - insertion [ref=f35e2816]: Mechanical ventilation
+                          - text: .
+                      - paragraph [ref=f35e2817]:
+                        - insertion [ref=f35e2818]:
+                          - text: The machinery room shall have a mechanical ventilation system complying with ASHRAE 15
+                          - generic "Technical code changes from previous edition of the I-Codes are shown in blue text"
+                          - text: .
+                - generic [ref=f35e2819]:
+                  - generic [ref=f35e2820]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "SECTION 609 HYPERBARIC FACILITIES" [level=2] [ref=f35e2821]
+                  - generic [ref=f35e2823]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading [level=3] [ref=f35e2824]:
+                      - text: 609.1 General.
+                      - paragraph [ref=f35e2825]:
+                        - button "CDP" [ref=f35e2829] [cursor=pointer]
+                    - generic [ref=f35e2832]: Hyperbaric facilities shall be inspected, tested and maintained in accordance with NFPA 99.
+                  - generic [ref=f35e2834]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "609.2 Records." [level=3] [ref=f35e2835]
+                    - paragraph [ref=f35e2836]: Records shall be maintained of all testing and repair conducted on the hyperbaric chamber and associated devices and equipment. Records shall be available to the fire code official.
+                - generic [ref=f35e2837]:
+                  - generic [ref=f35e2838]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "SECTION 610 CLOTHES DRYER EXHAUST SYSTEMS" [level=2] [ref=f35e2839]
+                  - generic [ref=f35e2840]:
+                    - generic [ref=f35e2841]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "610.1 Clothes dryer exhaust duct systems." [level=3] [ref=f35e2842]
+                      - generic [ref=f35e2843]: Clothes dryer exhaust duct systems shall be in accordance with Sections 610.1.1 and 610.1.2.
+                    - generic [ref=f35e2845]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "610.1.1 Installation." [level=4] [ref=f35e2846]
+                      - generic [ref=f35e2847]:
+                        - text: Clothes dryer exhaust duct systems shall be installed in accordance with the
+                        - generic [ref=f35e2848]: International Mechanical Code
+                        - text: or the
+                        - generic [ref=f35e2849]: International Fuel Gas Code
+                        - text: ", and the manufacturer's installation instructions."
+                    - generic [ref=f35e2851]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "610.1.2 Maintenance." [level=4] [ref=f35e2852]
+                      - generic [ref=f35e2853]: The lint trap, mechanical and heating components, and the exhaust duct system of a clothes dryer shall be maintained in accordance with the manufacturer's operating instructions to prevent the accumulation of lint or debris that prevents the exhaust of air and products of combustion.
+          - generic [ref=f35e2855]:
+            - generic [ref=f35e2856]:
+              - img "ICC logo" [ref=f35e2858]
+              - generic [ref=f35e2861]:
+                - paragraph [ref=f35e2862]: Subscribe to the Building Safety Journal
+                - link "Subscribe" [ref=f35e2863] [cursor=pointer]:
+                  - /url: https://www.iccsafe.org/about/periodicals-and-newsroom/subscribe/
+            - list [ref=f35e2865]:
+              - listitem [ref=f35e2866]:
+                - paragraph [ref=f35e2867]: ICC Family of Solutions
+                - list [ref=f35e2868]:
+                  - listitem [ref=f35e2869]:
+                    - link "Link opens www.iccsafe.org in a new tab" [ref=f35e2870] [cursor=pointer]:
+                      - /url: https://www.iccsafe.org/
+                      - img "International Code Council" [ref=f35e2871]
+                  - listitem [ref=f35e2872]:
+                    - link "Link opens www.icc-es.org in a new tab" [ref=f35e2873] [cursor=pointer]:
+                      - /url: https://www.icc-es.org/?__hstc=22899940.a03d9668dbc8b2be4a7a7b71c84bf731.1787655890191.1787810192927.1787813329197.5&__hssc=22899940.1.1787813329197&__hsfp=1cb5933a36e09bbdfc81538866f4e7a9
+                      - img "ICC Evaluation Service" [ref=f35e2874]
+                  - listitem [ref=f35e2875]:
+                    - link "Link opens www.iasonline.org in a new tab" [ref=f35e2876] [cursor=pointer]:
+                      - /url: https://www.iasonline.org/?__hstc=22899940.a03d9668dbc8b2be4a7a7b71c84bf731.1787655890191.1787810192927.1787813329197.5&__hssc=22899940.1.1787813329197&__hsfp=1cb5933a36e09bbdfc81538866f4e7a9
+                      - img "International Accreditation Service" [ref=f35e2877]
+                  - listitem [ref=f35e2878]:
+                    - link "Link opens www.generalcode.com in a new tab" [ref=f35e2879] [cursor=pointer]:
+                      - /url: https://www.generalcode.com/?__hstc=22899940.a03d9668dbc8b2be4a7a7b71c84bf731.1787655890191.1787810192927.1787813329197.5&__hssc=22899940.1.1787813329197&__hsfp=1cb5933a36e09bbdfc81538866f4e7a9
+                      - img "General Code" [ref=f35e2880]
+                  - listitem [ref=f35e2881]:
+                    - link "Link opens skghoshassociates.com in a new tab" [ref=f35e2882] [cursor=pointer]:
+                      - /url: https://skghoshassociates.com/?__hstc=22899940.a03d9668dbc8b2be4a7a7b71c84bf731.1787655890191.1787810192927.1787813329197.5&__hssc=22899940.1.1787813329197&__hsfp=1cb5933a36e09bbdfc81538866f4e7a9
+                      - img "S. K. Ghosh Associates LLC" [ref=f35e2883]
+                  - listitem [ref=f35e2884]:
+                    - link "Link opens www.icc-nta.org in a new tab" [ref=f35e2885] [cursor=pointer]:
+                      - /url: https://www.icc-nta.org/?__hstc=22899940.a03d9668dbc8b2be4a7a7b71c84bf731.1787655890191.1787810192927.1787813329197.5&__hssc=22899940.1.1787813329197&__hsfp=1cb5933a36e09bbdfc81538866f4e7a9
+                      - img "ICC NTA" [ref=f35e2886]
+                  - listitem [ref=f35e2887]:
+                    - link "Link opens www.resilientalliance.org in a new tab" [ref=f35e2888] [cursor=pointer]:
+                      - /url: http://www.resilientalliance.org/?__hstc=22899940.a03d9668dbc8b2be4a7a7b71c84bf731.1787655890191.1787810192927.1787813329197.5&__hssc=22899940.1.1787813329197&__hsfp=1cb5933a36e09bbdfc81538866f4e7a9
+                      - img "Alliance for National & Community Resilience" [ref=f35e2889]
+                  - listitem [ref=f35e2890]:
+                    - link "Link opens www.iccsafe.org in a new tab" [ref=f35e2891] [cursor=pointer]:
+                      - /url: https://www.iccsafe.org/products-and-services/icc-community-development-solutions/
+                      - img "ICC Community Development Solutions" [ref=f35e2892]
+                  - listitem [ref=f35e2893]:
+                    - link "Link opens www.amlegal.com in a new tab" [ref=f35e2894] [cursor=pointer]:
+                      - /url: https://www.amlegal.com/
+                      - img "American Legal Publishing" [ref=f35e2895]
+              - listitem [ref=f35e2896]:
+                - paragraph [ref=f35e2897]: Connect With Us
+                - list [ref=f35e2898]:
+                  - listitem [ref=f35e2899]:
+                    - link "Link opens www.facebook.com in a new tab" [ref=f35e2900] [cursor=pointer]:
+                      - /url: https://www.facebook.com/pages/International-Code-Council/122907857740822
+                      - generic [ref=f35e2901]: 󰈌
+                  - listitem [ref=f35e2902]:
+                    - link "Link opens www.linkedin.com in a new tab" [ref=f35e2903] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/company/31134
+                      - generic [ref=f35e2904]: 󰌻
+                  - listitem [ref=f35e2905]:
+                    - link "Link opens www.youtube.com in a new tab" [ref=f35e2906] [cursor=pointer]:
+                      - /url: https://www.youtube.com/user/ICCMEDIA
+                      - generic [ref=f35e2907]: 󰗃
+                  - listitem [ref=f35e2908]:
+                    - link "Link opens twitter.com in a new tab" [ref=f35e2909] [cursor=pointer]:
+                      - /url: https://twitter.com/IntlCodeCouncil
+                  - listitem [ref=f35e2911]:
+                    - link "Link opens www.flickr.com in a new tab" [ref=f35e2912] [cursor=pointer]:
+                      - /url: https://www.flickr.com/photos/internationalcodecouncil/
+            - list [ref=f35e2915]:
+              - listitem [ref=f35e2916]:
+                - link "Link opens www.iccsafe.org in a new tab" [ref=f35e2917] [cursor=pointer]:
+                  - /url: https://www.iccsafe.org/about/icc-online-privacy-policy/
+                  - text: Privacy Policy
+              - listitem [ref=f35e2918]:
+                - link "Link opens www.iccsafe.org in a new tab" [ref=f35e2919] [cursor=pointer]:
+                  - /url: https://www.iccsafe.org/about/terms-of-use/
+                  - text: Terms of Use
+              - listitem [ref=f35e2920]:
+                - link "Link opens www.iccsafe.org in a new tab" [ref=f35e2921] [cursor=pointer]:
+                  - /url: https://www.iccsafe.org/about/contact-icc/
+                  - text: Contact Us
+              - listitem [ref=f35e2922]:
+                - link "Link opens www.iccsafe.org in a new tab" [ref=f35e2923] [cursor=pointer]:
+                  - /url: https://www.iccsafe.org/content/accessibility/
+                  - text: Accessibility Policy
+            - paragraph [ref=f35e2925]: COPYRIGHT © 2026 INTERNATIONAL CODE COUNCIL, INC. ALL RIGHTS RESERVED.
+      - generic: 󰗖
+      - generic: 󰂜
+    - document: 󰀦 󰋼

@@ -1,0 +1,1901 @@
+- generic [active] [ref=f10e1]:
+  - alertdialog "Cookie Consent Prompt" [ref=f10e2]:
+    - generic [ref=f10e4]:
+      - generic [ref=f10e5]:
+        - text: We use essential cookies to make our site work. With your consent, we may also use non-essential cookies to improve user experience, personalize content, and analyze website traffic. For these reasons, we may share your site usage data with our analytics partners. By clicking “Accept,” you agree to our website's cookie use as described in our
+        - button "Cookie Policy" [ref=f10e6] [cursor=pointer]
+        - text: . You can change your cookie settings at any time by clicking “
+        - button "Preferences" [ref=f10e7] [cursor=pointer]
+        - text: .”
+      - generic [ref=f10e8]:
+        - button "Preferences" [ref=f10e9] [cursor=pointer]
+        - button "Accept" [ref=f10e10] [cursor=pointer]
+  - generic [ref=f10e12]:
+    - generic [ref=f10e13]:
+      - generic: 󰙴 󰅖
+      - generic:
+        - generic: 󰙴 󰅖
+        - banner [ref=f10e14]:
+          - generic [ref=f10e15]:
+            - button [ref=f10e17] [cursor=pointer]:
+              - generic [ref=f10e18]: menu
+            - link "Link opens home page" [ref=f10e21] [cursor=pointer]:
+              - /url: /
+              - img "ICC Digital Codes Home" [ref=f10e23]
+            - generic [ref=f10e24]:
+              - button "ICC Solutions" [ref=f10e25] [cursor=pointer]:
+                - generic [ref=f10e26]: 󰀻
+              - button "Help icon button opens help and feedback options" [ref=f10e28] [cursor=pointer]:
+                - generic [ref=f10e29]: 󰘥
+              - button "Sign in" [ref=f10e31] [cursor=pointer]:
+                - generic [ref=f10e33]:
+                  - generic [ref=f10e34]: 󰀄
+                  - paragraph [ref=f10e40]: Sign In
+          - generic [ref=f10e44]:
+            - generic [ref=f10e48]:
+              - group
+              - generic [ref=f10e49]:
+                - generic: Search Digital Codes
+                - textbox "Search Digital Codes" [ref=f10e50]
+              - button "Search Digital Codes" [ref=f10e54] [cursor=pointer]:
+                - generic [ref=f10e55]: 󰍉
+            - text: 󱘇 󰧭 󰧭 󰧭 󰧭 󰧭 󰪸 󱩾 󰥶
+      - main [ref=f10e57]:
+        - generic [ref=f10e59]:
+          - generic [ref=f10e61]:
+            - generic [ref=f10e62]:
+              - generic [ref=f10e64]:
+                - button "Click to close side menu" [expanded] [ref=f10e67] [cursor=pointer]:
+                  - generic [ref=f10e68]: 󰮫
+                - generic [ref=f10e70]:
+                  - generic [ref=f10e72]:
+                    - link "Codes" [ref=f10e73] [cursor=pointer]:
+                      - /url: /codes
+                    - text: /
+                    - link "I-Codes" [ref=f10e74] [cursor=pointer]:
+                      - /url: /codes/i-codes
+                    - text: /
+                    - button "2024 International Fire Code (IFC)" [ref=f10e75] [cursor=pointer]:
+                      - text: 2024 International Fire Code (IFC)
+                      - generic [ref=f10e76]: 󰅀
+                  - heading "CHAPTER 5 FIRE SERVICE FEATURES" [level=1] [ref=f10e77]
+                - generic [ref=f10e79]:
+                  - button "Full-width" [ref=f10e80] [cursor=pointer]:
+                    - generic [ref=f10e81]: 󰊓
+                  - button "Code legend" [ref=f10e83] [cursor=pointer]:
+                    - generic [ref=f10e84]: 󰋽
+                  - button "Status of this title" [ref=f10e86] [cursor=pointer]:
+                    - generic [ref=f10e87]: 󰿇
+              - alert [ref=f10e89]:
+                - generic [ref=f10e90]:
+                  - generic [ref=f10e92]:
+                    - generic [ref=f10e93]:
+                      - generic [ref=f10e94]: 󰋽
+                      - text: You are viewing a Historical version of this title. Do you want to view the most recent version?
+                    - generic [ref=f10e95]:
+                      - button "Yes" [ref=f10e96] [cursor=pointer]
+                      - button "No, Dismiss" [ref=f10e98] [cursor=pointer]
+                  - button "Alert Close Icon Button" [ref=f10e101] [cursor=pointer]:
+                    - generic [ref=f10e102]: 󰅖
+            - generic [ref=f10e104]:
+              - navigation [ref=f10e105]:
+                - generic [ref=f10e106]:
+                  - generic [ref=f10e107]:
+                    - generic [ref=f10e108]:
+                      - generic [ref=f10e109]:
+                        - heading "2024 International Fire Code (IFC)" [level=4] [ref=f10e111]
+                        - button "Add to Favorite" [ref=f10e117] [cursor=pointer]: favorite_border
+                      - 'button "Version: Oct 2023 (Historical)" [ref=f10e122] [cursor=pointer]':
+                        - generic [ref=f10e123]:
+                          - generic [ref=f10e124]:
+                            - generic [ref=f10e125]: "Version: Oct 2023 (Historical)"
+                            - textbox "Versions"
+                          - generic [ref=f10e127]: 󰍝
+                    - separator [ref=f10e130]
+                    - navigation "section navigation" [ref=f10e131]:
+                      - tablist [ref=f10e133]:
+                        - generic [ref=f10e135]:
+                          - tab "Contents" [selected] [ref=f10e138] [cursor=pointer]
+                          - tab "Notes" [ref=f10e139] [cursor=pointer]:
+                            - generic [ref=f10e140]: 󰍁
+                            - text: Notes
+                          - tab "Insights" [ref=f10e141] [cursor=pointer]:
+                            - generic [ref=f10e142]: 󰍁
+                            - text: Insights
+                  - separator [ref=f10e143]
+                  - generic [ref=f10e144]:
+                    - link [ref=f10e145] [cursor=pointer]:
+                      - /url: /content/IFC2024P1
+                      - paragraph [ref=f10e149]: Overview
+                    - list [ref=f10e151]:
+                      - listitem [ref=f10e152]:
+                        - generic [ref=f10e153]:
+                          - button "Chapter Item Pointer Icons Copyright" [ref=f10e155] [cursor=pointer]
+                          - paragraph [ref=f10e157]:
+                            - link "Copyright" [ref=f10e158] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f10e159]:
+                        - generic [ref=f10e160]:
+                          - button "Chapter Item Pointer Icons NEW DESIGN FOR THE 2024 INTERNATIONAL CODES" [ref=f10e162] [cursor=pointer]
+                          - paragraph [ref=f10e164]:
+                            - link "NEW DESIGN FOR THE 2024 INTERNATIONAL CODES" [ref=f10e165] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f10e166]:
+                        - generic [ref=f10e167]:
+                          - button "Chapter Item Pointer Icons PREFACE" [ref=f10e169] [cursor=pointer]
+                          - paragraph [ref=f10e171]:
+                            - link "PREFACE" [ref=f10e172] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f10e173]:
+                        - generic [ref=f10e174]:
+                          - button "Chapter Item Pointer Icons Part I— Administrative" [ref=f10e176] [cursor=pointer]:
+                            - generic [ref=f10e177]: 󰅂
+                          - paragraph [ref=f10e180]:
+                            - link "Part I— Administrative" [ref=f10e181] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f10e182]:
+                        - generic [ref=f10e183]:
+                          - button "Chapter Item Pointer Icons CHAPTER 1 SCOPE AND ADMINISTRATION" [ref=f10e185] [cursor=pointer]:
+                            - generic [ref=f10e186]: 󰅂
+                          - paragraph [ref=f10e189]:
+                            - link "CHAPTER 1 SCOPE AND ADMINISTRATION" [ref=f10e190] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f10e191]:
+                        - generic [ref=f10e192]:
+                          - button "Chapter Item Pointer Icons CHAPTER 2 DEFINITIONS" [ref=f10e194] [cursor=pointer]:
+                            - generic [ref=f10e195]: 󰅂
+                          - paragraph [ref=f10e198]:
+                            - link "CHAPTER 2 DEFINITIONS" [ref=f10e199] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f10e200]:
+                        - generic [ref=f10e201]:
+                          - button "Chapter Item Pointer Icons Part II— General Safety Provisions" [ref=f10e203] [cursor=pointer]:
+                            - generic [ref=f10e204]: 󰅂
+                          - paragraph [ref=f10e207]:
+                            - link "Part II— General Safety Provisions" [ref=f10e208] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f10e209]:
+                        - generic [ref=f10e210]:
+                          - button "Chapter Item Pointer Icons CHAPTER 3 GENERAL REQUIREMENTS" [ref=f10e212] [cursor=pointer]:
+                            - generic [ref=f10e213]: 󰅂
+                          - paragraph [ref=f10e216]:
+                            - link "CHAPTER 3 GENERAL REQUIREMENTS" [ref=f10e217] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f10e218]:
+                        - generic [ref=f10e219]:
+                          - button "Chapter Item Pointer Icons CHAPTER 4 EMERGENCY PLANNING AND PREPAREDNESS" [ref=f10e221] [cursor=pointer]:
+                            - generic [ref=f10e222]: 󰅂
+                          - paragraph [ref=f10e225]:
+                            - link "CHAPTER 4 EMERGENCY PLANNING AND PREPAREDNESS" [ref=f10e226] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f10e227]:
+                        - generic [ref=f10e228]:
+                          - button "Chapter Item Pointer Icons Part III— Building and Equipment Design Features" [ref=f10e230] [cursor=pointer]:
+                            - generic [ref=f10e231]: 󰅂
+                          - paragraph [ref=f10e234]:
+                            - link "Part III— Building and Equipment Design Features" [ref=f10e235] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f10e236]:
+                        - generic [ref=f10e237]:
+                          - button "Chapter Item Pointer Icons CHAPTER 5 FIRE SERVICE FEATURES" [ref=f10e239] [cursor=pointer]:
+                            - generic [ref=f10e240]: 󰅀
+                          - paragraph [ref=f10e243]:
+                            - link "CHAPTER 5 FIRE SERVICE FEATURES" [ref=f10e244] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                        - list [ref=f10e246]:
+                          - listitem [ref=f10e247]:
+                            - generic [ref=f10e248]:
+                              - button "Chapter Item Pointer Icons SECTION 501 GENERAL" [ref=f10e250] [cursor=pointer]:
+                                - generic [ref=f10e251]: 󰅂
+                              - paragraph [ref=f10e254]:
+                                - link "SECTION 501 GENERAL" [ref=f10e255] [cursor=pointer]:
+                                  - /url: javascript:void(0);
+                          - listitem [ref=f10e256]:
+                            - generic [ref=f10e257]:
+                              - button "Chapter Item Pointer Icons SECTION 502 DEFINITIONS" [ref=f10e259] [cursor=pointer]:
+                                - generic [ref=f10e260]: 󰅂
+                              - paragraph [ref=f10e263]:
+                                - link "SECTION 502 DEFINITIONS" [ref=f10e264] [cursor=pointer]:
+                                  - /url: javascript:void(0);
+                          - listitem [ref=f10e265]:
+                            - generic [ref=f10e266]:
+                              - button "Chapter Item Pointer Icons SECTION 503 FIRE APPARATUS ACCESS ROADS" [ref=f10e268] [cursor=pointer]:
+                                - generic [ref=f10e269]: 󰅂
+                              - paragraph [ref=f10e272]:
+                                - link "SECTION 503 FIRE APPARATUS ACCESS ROADS" [ref=f10e273] [cursor=pointer]:
+                                  - /url: javascript:void(0);
+                          - listitem [ref=f10e274]:
+                            - generic [ref=f10e275]:
+                              - button "Chapter Item Pointer Icons SECTION 504 ACCESS TO BUILDING OPENINGS AND ROOFS" [ref=f10e277] [cursor=pointer]:
+                                - generic [ref=f10e278]: 󰅂
+                              - paragraph [ref=f10e281]:
+                                - link "SECTION 504 ACCESS TO BUILDING OPENINGS AND ROOFS" [ref=f10e282] [cursor=pointer]:
+                                  - /url: javascript:void(0);
+                          - listitem [ref=f10e283]:
+                            - generic [ref=f10e284]:
+                              - button "Chapter Item Pointer Icons SECTION 505 PREMISES IDENTIFICATION" [ref=f10e286] [cursor=pointer]:
+                                - generic [ref=f10e287]: 󰅂
+                              - paragraph [ref=f10e290]:
+                                - link "SECTION 505 PREMISES IDENTIFICATION" [ref=f10e291] [cursor=pointer]:
+                                  - /url: javascript:void(0);
+                          - listitem [ref=f10e292]:
+                            - generic [ref=f10e293]:
+                              - button "Chapter Item Pointer Icons SECTION 506 KEY BOXES" [ref=f10e295] [cursor=pointer]:
+                                - generic [ref=f10e296]: 󰅂
+                              - paragraph [ref=f10e299]:
+                                - link "SECTION 506 KEY BOXES" [ref=f10e300] [cursor=pointer]:
+                                  - /url: javascript:void(0);
+                          - listitem [ref=f10e301]:
+                            - generic [ref=f10e302]:
+                              - button "Chapter Item Pointer Icons SECTION 507 FIRE PROTECTION WATER SUPPLIES" [ref=f10e304] [cursor=pointer]:
+                                - generic [ref=f10e305]: 󰅂
+                              - paragraph [ref=f10e308]:
+                                - link "SECTION 507 FIRE PROTECTION WATER SUPPLIES" [ref=f10e309] [cursor=pointer]:
+                                  - /url: javascript:void(0);
+                          - listitem [ref=f10e310]:
+                            - generic [ref=f10e311]:
+                              - button "Chapter Item Pointer Icons SECTION 508 FIRE COMMAND CENTER" [ref=f10e313] [cursor=pointer]:
+                                - generic [ref=f10e314]: 󰅂
+                              - paragraph [ref=f10e317]:
+                                - link "SECTION 508 FIRE COMMAND CENTER" [ref=f10e318] [cursor=pointer]:
+                                  - /url: javascript:void(0);
+                          - listitem [ref=f10e319]:
+                            - generic [ref=f10e320]:
+                              - button "Chapter Item Pointer Icons SECTION 509 FIRE PROTECTION AND UTILITY EQUIPMENT IDENTIFICATION AND ACCESS" [ref=f10e322] [cursor=pointer]:
+                                - generic [ref=f10e323]: 󰅂
+                              - paragraph [ref=f10e326]:
+                                - link "SECTION 509 FIRE PROTECTION AND UTILITY EQUIPMENT IDENTIFICATION AND ACCESS" [ref=f10e327] [cursor=pointer]:
+                                  - /url: javascript:void(0);
+                          - listitem [ref=f10e328]:
+                            - generic [ref=f10e329]:
+                              - button "Chapter Item Pointer Icons SECTION 510 EMERGENCY RESPONDER COMMUNICATIONS ENHANCEMENT SYSTEMS" [ref=f10e331] [cursor=pointer]:
+                                - generic [ref=f10e332]: 󰅂
+                              - paragraph [ref=f10e335]:
+                                - link "SECTION 510 EMERGENCY RESPONDER COMMUNICATIONS ENHANCEMENT SYSTEMS" [ref=f10e336] [cursor=pointer]:
+                                  - /url: javascript:void(0);
+                      - listitem [ref=f10e337]:
+                        - generic [ref=f10e338]:
+                          - button "Chapter Item Pointer Icons CHAPTER 6 BUILDING SERVICES AND SYSTEMS" [ref=f10e340] [cursor=pointer]:
+                            - generic [ref=f10e341]: 󰅂
+                          - paragraph [ref=f10e344]:
+                            - link "CHAPTER 6 BUILDING SERVICES AND SYSTEMS" [ref=f10e345] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f10e346]:
+                        - generic [ref=f10e347]:
+                          - button "Chapter Item Pointer Icons CHAPTER 7 FIRE AND SMOKE PROTECTION FEATURES" [ref=f10e349] [cursor=pointer]:
+                            - generic [ref=f10e350]: 󰅂
+                          - paragraph [ref=f10e353]:
+                            - link "CHAPTER 7 FIRE AND SMOKE PROTECTION FEATURES" [ref=f10e354] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f10e355]:
+                        - generic [ref=f10e356]:
+                          - button "Chapter Item Pointer Icons CHAPTER 8 INTERIOR FINISH, DECORATIVE MATERIALS AND FURNISHINGS" [ref=f10e358] [cursor=pointer]:
+                            - generic [ref=f10e359]: 󰅂
+                          - paragraph [ref=f10e362]:
+                            - link "CHAPTER 8 INTERIOR FINISH, DECORATIVE MATERIALS AND FURNISHINGS" [ref=f10e363] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f10e364]:
+                        - generic [ref=f10e365]:
+                          - button "Chapter Item Pointer Icons CHAPTER 9 FIRE PROTECTION AND LIFE SAFETY SYSTEMS" [ref=f10e367] [cursor=pointer]:
+                            - generic [ref=f10e368]: 󰅂
+                          - paragraph [ref=f10e371]:
+                            - link "CHAPTER 9 FIRE PROTECTION AND LIFE SAFETY SYSTEMS" [ref=f10e372] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f10e373]:
+                        - generic [ref=f10e374]:
+                          - button "Chapter Item Pointer Icons CHAPTER 10 MEANS OF EGRESS" [ref=f10e376] [cursor=pointer]:
+                            - generic [ref=f10e377]: 󰅂
+                          - paragraph [ref=f10e380]:
+                            - link "CHAPTER 10 MEANS OF EGRESS" [ref=f10e381] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f10e382]:
+                        - generic [ref=f10e383]:
+                          - button "Chapter Item Pointer Icons CHAPTER 11 CONSTRUCTION REQUIREMENTS FOR EXISTING BUILDINGS" [ref=f10e385] [cursor=pointer]:
+                            - generic [ref=f10e386]: 󰅂
+                          - paragraph [ref=f10e389]:
+                            - link "CHAPTER 11 CONSTRUCTION REQUIREMENTS FOR EXISTING BUILDINGS" [ref=f10e390] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f10e391]:
+                        - generic [ref=f10e392]:
+                          - button "Chapter Item Pointer Icons CHAPTER 12 ENERGY SYSTEMS" [ref=f10e394] [cursor=pointer]:
+                            - generic [ref=f10e395]: 󰅂
+                          - paragraph [ref=f10e398]:
+                            - link "CHAPTER 12 ENERGY SYSTEMS" [ref=f10e399] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f10e400]:
+                        - generic [ref=f10e401]:
+                          - button "Chapter Item Pointer Icons CHAPTERS 13–19 RESERVED" [ref=f10e403] [cursor=pointer]
+                          - paragraph [ref=f10e405]:
+                            - link "CHAPTERS 13–19 RESERVED" [ref=f10e406] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f10e407]:
+                        - generic [ref=f10e408]:
+                          - button "Chapter Item Pointer Icons Part IV— Special Occupancies and Operations" [ref=f10e410] [cursor=pointer]:
+                            - generic [ref=f10e411]: 󰅂
+                          - paragraph [ref=f10e414]:
+                            - link "Part IV— Special Occupancies and Operations" [ref=f10e415] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f10e416]:
+                        - generic [ref=f10e417]:
+                          - button "Chapter Item Pointer Icons CHAPTER 20 AVIATION FACILITIES" [ref=f10e419] [cursor=pointer]:
+                            - generic [ref=f10e420]: 󰅂
+                          - paragraph [ref=f10e423]:
+                            - link "CHAPTER 20 AVIATION FACILITIES" [ref=f10e424] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f10e425]:
+                        - generic [ref=f10e426]:
+                          - button "Chapter Item Pointer Icons CHAPTER 21 DRY CLEANING" [ref=f10e428] [cursor=pointer]:
+                            - generic [ref=f10e429]: 󰅂
+                          - paragraph [ref=f10e432]:
+                            - link "CHAPTER 21 DRY CLEANING" [ref=f10e433] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f10e434]:
+                        - generic [ref=f10e435]:
+                          - button "Chapter Item Pointer Icons CHAPTER 22 COMBUSTIBLE DUST-PRODUCING OPERATIONS" [ref=f10e437] [cursor=pointer]:
+                            - generic [ref=f10e438]: 󰅂
+                          - paragraph [ref=f10e441]:
+                            - link "CHAPTER 22 COMBUSTIBLE DUST-PRODUCING OPERATIONS" [ref=f10e442] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f10e443]:
+                        - generic [ref=f10e444]:
+                          - button "Chapter Item Pointer Icons CHAPTER 23 MOTOR FUEL-DISPENSING FACILITIES AND REPAIR GARAGES" [ref=f10e446] [cursor=pointer]:
+                            - generic [ref=f10e447]: 󰅂
+                          - paragraph [ref=f10e450]:
+                            - link "CHAPTER 23 MOTOR FUEL-DISPENSING FACILITIES AND REPAIR GARAGES" [ref=f10e451] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f10e452]:
+                        - generic [ref=f10e453]:
+                          - button "Chapter Item Pointer Icons CHAPTER 24 FLAMMABLE FINISHES" [ref=f10e455] [cursor=pointer]:
+                            - generic [ref=f10e456]: 󰅂
+                          - paragraph [ref=f10e459]:
+                            - link "CHAPTER 24 FLAMMABLE FINISHES" [ref=f10e460] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f10e461]:
+                        - generic [ref=f10e462]:
+                          - button "Chapter Item Pointer Icons CHAPTER 25 FRUIT AND CROP RIPENING" [ref=f10e464] [cursor=pointer]:
+                            - generic [ref=f10e465]: 󰅂
+                          - paragraph [ref=f10e468]:
+                            - link "CHAPTER 25 FRUIT AND CROP RIPENING" [ref=f10e469] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f10e470]:
+                        - generic [ref=f10e471]:
+                          - button "Chapter Item Pointer Icons CHAPTER 26 FUMIGATION AND INSECTICIDAL FOGGING" [ref=f10e473] [cursor=pointer]:
+                            - generic [ref=f10e474]: 󰅂
+                          - paragraph [ref=f10e477]:
+                            - link "CHAPTER 26 FUMIGATION AND INSECTICIDAL FOGGING" [ref=f10e478] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f10e479]:
+                        - generic [ref=f10e480]:
+                          - button "Chapter Item Pointer Icons CHAPTER 27 SEMICONDUCTOR FABRICATION FACILITIES" [ref=f10e482] [cursor=pointer]:
+                            - generic [ref=f10e483]: 󰅂
+                          - paragraph [ref=f10e486]:
+                            - link "CHAPTER 27 SEMICONDUCTOR FABRICATION FACILITIES" [ref=f10e487] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f10e488]:
+                        - generic [ref=f10e489]:
+                          - button "Chapter Item Pointer Icons CHAPTER 28 LUMBER YARDS AND AGRO-INDUSTRIAL, SOLID BIOMASS AND WOODWORKING FACILITIES" [ref=f10e491] [cursor=pointer]:
+                            - generic [ref=f10e492]: 󰅂
+                          - paragraph [ref=f10e495]:
+                            - link "CHAPTER 28 LUMBER YARDS AND AGRO-INDUSTRIAL, SOLID BIOMASS AND WOODWORKING FACILITIES" [ref=f10e496] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f10e497]:
+                        - generic [ref=f10e498]:
+                          - button "Chapter Item Pointer Icons CHAPTER 29 MANUFACTURE OF ORGANIC COATINGS" [ref=f10e500] [cursor=pointer]:
+                            - generic [ref=f10e501]: 󰅂
+                          - paragraph [ref=f10e504]:
+                            - link "CHAPTER 29 MANUFACTURE OF ORGANIC COATINGS" [ref=f10e505] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f10e506]:
+                        - generic [ref=f10e507]:
+                          - button "Chapter Item Pointer Icons CHAPTER 30 INDUSTRIAL OVENS" [ref=f10e509] [cursor=pointer]:
+                            - generic [ref=f10e510]: 󰅂
+                          - paragraph [ref=f10e513]:
+                            - link "CHAPTER 30 INDUSTRIAL OVENS" [ref=f10e514] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f10e515]:
+                        - generic [ref=f10e516]:
+                          - button "Chapter Item Pointer Icons CHAPTER 31 TENTS, TEMPORARY SPECIAL EVENT STRUCTURES AND OTHER MEMBRANE STRUCTURES" [ref=f10e518] [cursor=pointer]:
+                            - generic [ref=f10e519]: 󰅂
+                          - paragraph [ref=f10e522]:
+                            - link "CHAPTER 31 TENTS, TEMPORARY SPECIAL EVENT STRUCTURES AND OTHER MEMBRANE STRUCTURES" [ref=f10e523] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f10e524]:
+                        - generic [ref=f10e525]:
+                          - button "Chapter Item Pointer Icons CHAPTER 32 HIGH-PILED COMBUSTIBLE STORAGE" [ref=f10e527] [cursor=pointer]:
+                            - generic [ref=f10e528]: 󰅂
+                          - paragraph [ref=f10e531]:
+                            - link "CHAPTER 32 HIGH-PILED COMBUSTIBLE STORAGE" [ref=f10e532] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f10e533]:
+                        - generic [ref=f10e534]:
+                          - button "Chapter Item Pointer Icons CHAPTER 33 FIRE SAFETY DURING CONSTRUCTION AND DEMOLITION" [ref=f10e536] [cursor=pointer]:
+                            - generic [ref=f10e537]: 󰅂
+                          - paragraph [ref=f10e540]:
+                            - link "CHAPTER 33 FIRE SAFETY DURING CONSTRUCTION AND DEMOLITION" [ref=f10e541] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f10e542]:
+                        - generic [ref=f10e543]:
+                          - button "Chapter Item Pointer Icons CHAPTER 34 TIRE REBUILDING AND TIRE STORAGE" [ref=f10e545] [cursor=pointer]:
+                            - generic [ref=f10e546]: 󰅂
+                          - paragraph [ref=f10e549]:
+                            - link "CHAPTER 34 TIRE REBUILDING AND TIRE STORAGE" [ref=f10e550] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f10e551]:
+                        - generic [ref=f10e552]:
+                          - button "Chapter Item Pointer Icons CHAPTER 35 WELDING AND OTHER HOT WORK" [ref=f10e554] [cursor=pointer]:
+                            - generic [ref=f10e555]: 󰅂
+                          - paragraph [ref=f10e558]:
+                            - link "CHAPTER 35 WELDING AND OTHER HOT WORK" [ref=f10e559] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f10e560]:
+                        - generic [ref=f10e561]:
+                          - button "Chapter Item Pointer Icons CHAPTER 36 MARINAS" [ref=f10e563] [cursor=pointer]:
+                            - generic [ref=f10e564]: 󰅂
+                          - paragraph [ref=f10e567]:
+                            - link "CHAPTER 36 MARINAS" [ref=f10e568] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f10e569]:
+                        - generic [ref=f10e570]:
+                          - button "Chapter Item Pointer Icons CHAPTER 37 COMBUSTIBLE FIBERS" [ref=f10e572] [cursor=pointer]:
+                            - generic [ref=f10e573]: 󰅂
+                          - paragraph [ref=f10e576]:
+                            - link "CHAPTER 37 COMBUSTIBLE FIBERS" [ref=f10e577] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f10e578]:
+                        - generic [ref=f10e579]:
+                          - button "Chapter Item Pointer Icons CHAPTER 38 HIGHER EDUCATION LABORATORIES" [ref=f10e581] [cursor=pointer]:
+                            - generic [ref=f10e582]: 󰅂
+                          - paragraph [ref=f10e585]:
+                            - link "CHAPTER 38 HIGHER EDUCATION LABORATORIES" [ref=f10e586] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f10e587]:
+                        - generic [ref=f10e588]:
+                          - button "Chapter Item Pointer Icons CHAPTER 39 PROCESSING AND EXTRACTION FACILITIES" [ref=f10e590] [cursor=pointer]:
+                            - generic [ref=f10e591]: 󰅂
+                          - paragraph [ref=f10e594]:
+                            - link "CHAPTER 39 PROCESSING AND EXTRACTION FACILITIES" [ref=f10e595] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f10e596]:
+                        - generic [ref=f10e597]:
+                          - button "Chapter Item Pointer Icons CHAPTER 40 STORAGE OF DISTILLED SPIRITS AND WINES" [ref=f10e599] [cursor=pointer]:
+                            - generic [ref=f10e600]: 󰅂
+                          - paragraph [ref=f10e603]:
+                            - link "CHAPTER 40 STORAGE OF DISTILLED SPIRITS AND WINES" [ref=f10e604] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f10e605]:
+                        - generic [ref=f10e606]:
+                          - button "Chapter Item Pointer Icons CHAPTER 41 TEMPORARY HEATING AND COOKING OPERATIONS" [ref=f10e608] [cursor=pointer]:
+                            - generic [ref=f10e609]: 󰅂
+                          - paragraph [ref=f10e612]:
+                            - link "CHAPTER 41 TEMPORARY HEATING AND COOKING OPERATIONS" [ref=f10e613] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f10e614]:
+                        - generic [ref=f10e615]:
+                          - button "Chapter Item Pointer Icons CHAPTERS 42–49 RESERVED" [ref=f10e617] [cursor=pointer]
+                          - paragraph [ref=f10e619]:
+                            - link "CHAPTERS 42–49 RESERVED" [ref=f10e620] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f10e621]:
+                        - generic [ref=f10e622]:
+                          - button "Chapter Item Pointer Icons Part V— Hazardous Materials" [ref=f10e624] [cursor=pointer]:
+                            - generic [ref=f10e625]: 󰅂
+                          - paragraph [ref=f10e628]:
+                            - link "Part V— Hazardous Materials" [ref=f10e629] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f10e630]:
+                        - generic [ref=f10e631]:
+                          - button "Chapter Item Pointer Icons CHAPTER 50 HAZARDOUS MATERIALS—GENERAL PROVISIONS" [ref=f10e633] [cursor=pointer]:
+                            - generic [ref=f10e634]: 󰅂
+                          - paragraph [ref=f10e637]:
+                            - link "CHAPTER 50 HAZARDOUS MATERIALS—GENERAL PROVISIONS" [ref=f10e638] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f10e639]:
+                        - generic [ref=f10e640]:
+                          - button "Chapter Item Pointer Icons CHAPTER 51 AEROSOLS" [ref=f10e642] [cursor=pointer]:
+                            - generic [ref=f10e643]: 󰅂
+                          - paragraph [ref=f10e646]:
+                            - link "CHAPTER 51 AEROSOLS" [ref=f10e647] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f10e648]:
+                        - generic [ref=f10e649]:
+                          - button "Chapter Item Pointer Icons CHAPTER 52 RESERVED" [ref=f10e651] [cursor=pointer]
+                          - paragraph [ref=f10e653]:
+                            - link "CHAPTER 52 RESERVED" [ref=f10e654] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f10e655]:
+                        - generic [ref=f10e656]:
+                          - button "Chapter Item Pointer Icons CHAPTER 53 COMPRESSED GASES" [ref=f10e658] [cursor=pointer]:
+                            - generic [ref=f10e659]: 󰅂
+                          - paragraph [ref=f10e662]:
+                            - link "CHAPTER 53 COMPRESSED GASES" [ref=f10e663] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f10e664]:
+                        - generic [ref=f10e665]:
+                          - button "Chapter Item Pointer Icons CHAPTER 54 CORROSIVE MATERIALS" [ref=f10e667] [cursor=pointer]:
+                            - generic [ref=f10e668]: 󰅂
+                          - paragraph [ref=f10e671]:
+                            - link "CHAPTER 54 CORROSIVE MATERIALS" [ref=f10e672] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f10e673]:
+                        - generic [ref=f10e674]:
+                          - button "Chapter Item Pointer Icons CHAPTER 55 CRYOGENIC FLUIDS" [ref=f10e676] [cursor=pointer]:
+                            - generic [ref=f10e677]: 󰅂
+                          - paragraph [ref=f10e680]:
+                            - link "CHAPTER 55 CRYOGENIC FLUIDS" [ref=f10e681] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f10e682]:
+                        - generic [ref=f10e683]:
+                          - button "Chapter Item Pointer Icons CHAPTER 56 EXPLOSIVES AND FIREWORKS" [ref=f10e685] [cursor=pointer]:
+                            - generic [ref=f10e686]: 󰅂
+                          - paragraph [ref=f10e689]:
+                            - link "CHAPTER 56 EXPLOSIVES AND FIREWORKS" [ref=f10e690] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f10e691]:
+                        - generic [ref=f10e692]:
+                          - button "Chapter Item Pointer Icons CHAPTER 57 FLAMMABLE AND COMBUSTIBLE LIQUIDS" [ref=f10e694] [cursor=pointer]:
+                            - generic [ref=f10e695]: 󰅂
+                          - paragraph [ref=f10e698]:
+                            - link "CHAPTER 57 FLAMMABLE AND COMBUSTIBLE LIQUIDS" [ref=f10e699] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f10e700]:
+                        - generic [ref=f10e701]:
+                          - button "Chapter Item Pointer Icons CHAPTER 58 FLAMMABLE GASES AND FLAMMABLE CRYOGENIC FLUIDS" [ref=f10e703] [cursor=pointer]:
+                            - generic [ref=f10e704]: 󰅂
+                          - paragraph [ref=f10e707]:
+                            - link "CHAPTER 58 FLAMMABLE GASES AND FLAMMABLE CRYOGENIC FLUIDS" [ref=f10e708] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f10e709]:
+                        - generic [ref=f10e710]:
+                          - button "Chapter Item Pointer Icons CHAPTER 59 FLAMMABLE SOLIDS" [ref=f10e712] [cursor=pointer]:
+                            - generic [ref=f10e713]: 󰅂
+                          - paragraph [ref=f10e716]:
+                            - link "CHAPTER 59 FLAMMABLE SOLIDS" [ref=f10e717] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f10e718]:
+                        - generic [ref=f10e719]:
+                          - button "Chapter Item Pointer Icons CHAPTER 60 HIGHLY TOXIC AND TOXIC MATERIALS" [ref=f10e721] [cursor=pointer]:
+                            - generic [ref=f10e722]: 󰅂
+                          - paragraph [ref=f10e725]:
+                            - link "CHAPTER 60 HIGHLY TOXIC AND TOXIC MATERIALS" [ref=f10e726] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f10e727]:
+                        - generic [ref=f10e728]:
+                          - button "Chapter Item Pointer Icons CHAPTER 61 LIQUEFIED PETROLEUM GASES" [ref=f10e730] [cursor=pointer]:
+                            - generic [ref=f10e731]: 󰅂
+                          - paragraph [ref=f10e734]:
+                            - link "CHAPTER 61 LIQUEFIED PETROLEUM GASES" [ref=f10e735] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f10e736]:
+                        - generic [ref=f10e737]:
+                          - button "Chapter Item Pointer Icons CHAPTER 62 ORGANIC PEROXIDES" [ref=f10e739] [cursor=pointer]:
+                            - generic [ref=f10e740]: 󰅂
+                          - paragraph [ref=f10e743]:
+                            - link "CHAPTER 62 ORGANIC PEROXIDES" [ref=f10e744] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f10e745]:
+                        - generic [ref=f10e746]:
+                          - button "Chapter Item Pointer Icons CHAPTER 63 OXIDIZERS, OXIDIZING GASES AND OXIDIZING CRYOGENIC FLUIDS" [ref=f10e748] [cursor=pointer]:
+                            - generic [ref=f10e749]: 󰅂
+                          - paragraph [ref=f10e752]:
+                            - link "CHAPTER 63 OXIDIZERS, OXIDIZING GASES AND OXIDIZING CRYOGENIC FLUIDS" [ref=f10e753] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f10e754]:
+                        - generic [ref=f10e755]:
+                          - button "Chapter Item Pointer Icons CHAPTER 64 PYROPHORIC MATERIALS" [ref=f10e757] [cursor=pointer]:
+                            - generic [ref=f10e758]: 󰅂
+                          - paragraph [ref=f10e761]:
+                            - link "CHAPTER 64 PYROPHORIC MATERIALS" [ref=f10e762] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f10e763]:
+                        - generic [ref=f10e764]:
+                          - button "Chapter Item Pointer Icons CHAPTER 65 PYROXYLIN (CELLULOSE NITRATE) PLASTICS" [ref=f10e766] [cursor=pointer]:
+                            - generic [ref=f10e767]: 󰅂
+                          - paragraph [ref=f10e770]:
+                            - link "CHAPTER 65 PYROXYLIN (CELLULOSE NITRATE) PLASTICS" [ref=f10e771] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f10e772]:
+                        - generic [ref=f10e773]:
+                          - button "Chapter Item Pointer Icons CHAPTER 66 UNSTABLE (REACTIVE) MATERIALS" [ref=f10e775] [cursor=pointer]:
+                            - generic [ref=f10e776]: 󰅂
+                          - paragraph [ref=f10e779]:
+                            - link "CHAPTER 66 UNSTABLE (REACTIVE) MATERIALS" [ref=f10e780] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f10e781]:
+                        - generic [ref=f10e782]:
+                          - button "Chapter Item Pointer Icons CHAPTER 67 WATER-REACTIVE SOLIDS AND LIQUIDS" [ref=f10e784] [cursor=pointer]:
+                            - generic [ref=f10e785]: 󰅂
+                          - paragraph [ref=f10e788]:
+                            - link "CHAPTER 67 WATER-REACTIVE SOLIDS AND LIQUIDS" [ref=f10e789] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f10e790]:
+                        - generic [ref=f10e791]:
+                          - button "Chapter Item Pointer Icons CHAPTERS 68–79 RESERVED" [ref=f10e793] [cursor=pointer]
+                          - paragraph [ref=f10e795]:
+                            - link "CHAPTERS 68–79 RESERVED" [ref=f10e796] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f10e797]:
+                        - generic [ref=f10e798]:
+                          - button "Chapter Item Pointer Icons Part VI— Referenced Standards" [ref=f10e800] [cursor=pointer]:
+                            - generic [ref=f10e801]: 󰅂
+                          - paragraph [ref=f10e804]:
+                            - link "Part VI— Referenced Standards" [ref=f10e805] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f10e806]:
+                        - generic [ref=f10e807]:
+                          - button "Chapter Item Pointer Icons CHAPTER 80 REFERENCED STANDARDS" [ref=f10e809] [cursor=pointer]:
+                            - generic [ref=f10e810]: 󰅂
+                          - paragraph [ref=f10e813]:
+                            - link "CHAPTER 80 REFERENCED STANDARDS" [ref=f10e814] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f10e815]:
+                        - generic [ref=f10e816]:
+                          - button "Chapter Item Pointer Icons Part VII— Appendices" [ref=f10e818] [cursor=pointer]:
+                            - generic [ref=f10e819]: 󰅂
+                          - paragraph [ref=f10e822]:
+                            - link "Part VII— Appendices" [ref=f10e823] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f10e824]:
+                        - generic [ref=f10e825]:
+                          - button "Chapter Item Pointer Icons APPENDIX A BOARD OF APPEALS" [ref=f10e827] [cursor=pointer]:
+                            - generic [ref=f10e828]: 󰅂
+                          - paragraph [ref=f10e831]:
+                            - link "APPENDIX A BOARD OF APPEALS" [ref=f10e832] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f10e833]:
+                        - generic [ref=f10e834]:
+                          - button "Chapter Item Pointer Icons APPENDIX B FIRE-FLOW REQUIREMENTS FOR BUILDINGS" [ref=f10e836] [cursor=pointer]:
+                            - generic [ref=f10e837]: 󰅂
+                          - paragraph [ref=f10e840]:
+                            - link "APPENDIX B FIRE-FLOW REQUIREMENTS FOR BUILDINGS" [ref=f10e841] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f10e842]:
+                        - generic [ref=f10e843]:
+                          - button "Chapter Item Pointer Icons APPENDIX C FIRE HYDRANT LOCATIONS AND DISTRIBUTION" [ref=f10e845] [cursor=pointer]:
+                            - generic [ref=f10e846]: 󰅂
+                          - paragraph [ref=f10e849]:
+                            - link "APPENDIX C FIRE HYDRANT LOCATIONS AND DISTRIBUTION" [ref=f10e850] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f10e851]:
+                        - generic [ref=f10e852]:
+                          - button "Chapter Item Pointer Icons APPENDIX D FIRE APPARATUS ACCESS ROADS" [ref=f10e854] [cursor=pointer]:
+                            - generic [ref=f10e855]: 󰅂
+                          - paragraph [ref=f10e858]:
+                            - link "APPENDIX D FIRE APPARATUS ACCESS ROADS" [ref=f10e859] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f10e860]:
+                        - generic [ref=f10e861]:
+                          - button "Chapter Item Pointer Icons APPENDIX E HAZARD CATEGORIES" [ref=f10e863] [cursor=pointer]:
+                            - generic [ref=f10e864]: 󰅂
+                          - paragraph [ref=f10e867]:
+                            - link "APPENDIX E HAZARD CATEGORIES" [ref=f10e868] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f10e869]:
+                        - generic [ref=f10e870]:
+                          - button "Chapter Item Pointer Icons APPENDIX F HAZARD RANKING" [ref=f10e872] [cursor=pointer]:
+                            - generic [ref=f10e873]: 󰅂
+                          - paragraph [ref=f10e876]:
+                            - link "APPENDIX F HAZARD RANKING" [ref=f10e877] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f10e878]:
+                        - generic [ref=f10e879]:
+                          - button "Chapter Item Pointer Icons APPENDIX G CRYOGENIC FLUIDS—WEIGHT AND VOLUME EQUIVALENTS" [ref=f10e881] [cursor=pointer]:
+                            - generic [ref=f10e882]: 󰅂
+                          - paragraph [ref=f10e885]:
+                            - link "APPENDIX G CRYOGENIC FLUIDS—WEIGHT AND VOLUME EQUIVALENTS" [ref=f10e886] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f10e887]:
+                        - generic [ref=f10e888]:
+                          - button "Chapter Item Pointer Icons APPENDIX H HAZARDOUS MATERIALS MANAGEMENT PLAN (HMMP) AND HAZARDOUS MATERIALS INVENTORY STATEMENT (HMIS) INSTRUCTIONS" [ref=f10e890] [cursor=pointer]:
+                            - generic [ref=f10e891]: 󰅂
+                          - paragraph [ref=f10e894]:
+                            - link "APPENDIX H HAZARDOUS MATERIALS MANAGEMENT PLAN (HMMP) AND HAZARDOUS MATERIALS INVENTORY STATEMENT (HMIS) INSTRUCTIONS" [ref=f10e895] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f10e896]:
+                        - generic [ref=f10e897]:
+                          - button "Chapter Item Pointer Icons APPENDIX I FIRE PROTECTION SYSTEMS—NONCOMPLIANT CONDITIONS" [ref=f10e899] [cursor=pointer]:
+                            - generic [ref=f10e900]: 󰅂
+                          - paragraph [ref=f10e903]:
+                            - link "APPENDIX I FIRE PROTECTION SYSTEMS—NONCOMPLIANT CONDITIONS" [ref=f10e904] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f10e905]:
+                        - generic [ref=f10e906]:
+                          - button "Chapter Item Pointer Icons APPENDIX J BUILDING INFORMATION SIGN" [ref=f10e908] [cursor=pointer]:
+                            - generic [ref=f10e909]: 󰅂
+                          - paragraph [ref=f10e912]:
+                            - link "APPENDIX J BUILDING INFORMATION SIGN" [ref=f10e913] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f10e914]:
+                        - generic [ref=f10e915]:
+                          - button "Chapter Item Pointer Icons APPENDIX K CONSTRUCTION REQUIREMENTS FOR EXISTING AMBULATORY CARE FACILITIES" [ref=f10e917] [cursor=pointer]:
+                            - generic [ref=f10e918]: 󰅂
+                          - paragraph [ref=f10e921]:
+                            - link "APPENDIX K CONSTRUCTION REQUIREMENTS FOR EXISTING AMBULATORY CARE FACILITIES" [ref=f10e922] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f10e923]:
+                        - generic [ref=f10e924]:
+                          - button "Chapter Item Pointer Icons APPENDIX L REQUIREMENTS FOR FIREFIGHTER AIR REPLENISHMENT SYSTEMS" [ref=f10e926] [cursor=pointer]:
+                            - generic [ref=f10e927]: 󰅂
+                          - paragraph [ref=f10e930]:
+                            - link "APPENDIX L REQUIREMENTS FOR FIREFIGHTER AIR REPLENISHMENT SYSTEMS" [ref=f10e931] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f10e932]:
+                        - generic [ref=f10e933]:
+                          - button "Chapter Item Pointer Icons APPENDIX M HIGH-RISE BUILDINGS—RETROACTIVE AUTOMATIC SPRINKLER REQUIREMENT" [ref=f10e935] [cursor=pointer]:
+                            - generic [ref=f10e936]: 󰅂
+                          - paragraph [ref=f10e939]:
+                            - link "APPENDIX M HIGH-RISE BUILDINGS—RETROACTIVE AUTOMATIC SPRINKLER REQUIREMENT" [ref=f10e940] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f10e941]:
+                        - generic [ref=f10e942]:
+                          - button "Chapter Item Pointer Icons APPENDIX N INDOOR TRADE SHOWS AND EXHIBITIONS" [ref=f10e944] [cursor=pointer]:
+                            - generic [ref=f10e945]: 󰅂
+                          - paragraph [ref=f10e948]:
+                            - link "APPENDIX N INDOOR TRADE SHOWS AND EXHIBITIONS" [ref=f10e949] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f10e950]:
+                        - generic [ref=f10e951]:
+                          - button "Chapter Item Pointer Icons APPENDIX O VALET TRASH AND RECYCLING COLLECTION IN GROUP R-2 OCCUPANCIES" [ref=f10e953] [cursor=pointer]:
+                            - generic [ref=f10e954]: 󰅂
+                          - paragraph [ref=f10e957]:
+                            - link "APPENDIX O VALET TRASH AND RECYCLING COLLECTION IN GROUP R-2 OCCUPANCIES" [ref=f10e958] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                      - listitem [ref=f10e959]:
+                        - generic [ref=f10e960]:
+                          - button "Chapter Item Pointer Icons INDEX" [ref=f10e962] [cursor=pointer]
+                          - paragraph [ref=f10e964]:
+                            - link "INDEX" [ref=f10e965] [cursor=pointer]:
+                              - /url: javascript:void(0);
+              - generic [ref=f10e970]:
+                - generic [ref=f10e971]:
+                  - generic: 󰌷 󱞆 󰃄 󰆏 󰇙
+                  - generic [ref=f10e972]:
+                    - heading "CHAPTER 5 FIRE SERVICE FEATURES" [level=2] [ref=f10e973]
+                    - generic [ref=f10e974]:
+                      - paragraph [ref=f10e975]: "User notes:"
+                      - paragraph [ref=f10e976]: "About this chapter: Chapter 5 provides requirements that apply to all buildings and occupancies and pertain to access roads, access to building openings and roofs, premises identification, key boxes, fire protection water supplies, fire command centers, fire department access to equipment and emergency responder communications enhancement coverage in buildings. Although many safety features are part of the building design, features such as proper fire department access roads and communication coverage are necessary in case of emergency and are important tools for emergency responders for public safety and their own safety."
+                - generic [ref=f10e977]:
+                  - generic [ref=f10e978]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "SECTION 501 GENERAL" [level=2] [ref=f10e979]
+                  - generic [ref=f10e981]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "501.1 Scope." [level=3] [ref=f10e982]
+                    - paragraph [ref=f10e983]: Fire service features for buildings, structures and premises shall comply with this chapter.
+                  - generic [ref=f10e985]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "501.2 Permits." [level=3] [ref=f10e986]
+                    - generic [ref=f10e987]: A permit shall be required as set forth in Sections 105.5 and 105.6.
+                  - generic [ref=f10e988]:
+                    - generic [ref=f10e989]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "501.3 Construction documents." [level=3] [ref=f10e990]
+                      - paragraph [ref=f10e991]: Construction documents for proposed fire apparatus access, location of fire lanes, security gates across fire apparatus access roads and construction documents and hydraulic calculations for fire hydrant systems shall be submitted to the fire department for review and approval prior to construction.
+                    - generic [ref=f10e993]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "501.3.1 Site safety plan." [level=4] [ref=f10e994]
+                      - generic [ref=f10e995]:
+                        - text: The owner or owner's authorized agent shall be responsible for the development, implementation and maintenance of an
+                        - generic [ref=f10e996]: approved
+                        - text: written
+                        - generic [ref=f10e997]: site safety plan
+                        - text: in accordance with Section 3303.
+                  - generic [ref=f10e999]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "501.4 Timing of installation." [level=3] [ref=f10e1000]
+                    - generic [ref=f10e1001]: Where fire apparatus access roads or a water supply for fire protection are required to be installed, such protection shall be installed and made serviceable prior to and during the time of construction except where approved alternative methods of protection are provided. Temporary street signs shall be installed at each street intersection where construction of new roadways allows passage by vehicles in accordance with Section 505.2.
+                - generic [ref=f10e1002]:
+                  - generic [ref=f10e1003]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "SECTION 502 DEFINITIONS" [level=2] [ref=f10e1004]
+                  - generic [ref=f10e1006]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "502.1 Definitions." [level=3] [ref=f10e1007]
+                    - generic [ref=f10e1008]:
+                      - paragraph [ref=f10e1009]: "The following terms are defined in Chapter 2:"
+                      - paragraph [ref=f10e1010]: AGENCY.
+                      - paragraph [ref=f10e1011]: FIRE APPARATUS ACCESS ROAD.
+                      - paragraph [ref=f10e1012]: FIRE COMMAND CENTER.
+                      - paragraph [ref=f10e1013]: FIRE DEPARTMENT MASTER KEY.
+                      - paragraph [ref=f10e1014]: FIRE LANE.
+                      - paragraph [ref=f10e1015]: KEY BOX.
+                      - paragraph [ref=f10e1016]: TRAFFIC CALMING DEVICES.
+                - generic [ref=f10e1017]:
+                  - generic [ref=f10e1018]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "SECTION 503 FIRE APPARATUS ACCESS ROADS" [level=2] [ref=f10e1019]
+                  - generic [ref=f10e1020]:
+                    - generic [ref=f10e1021]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "503.1 Where required." [level=3] [ref=f10e1022]
+                      - generic [ref=f10e1023]: Fire apparatus access roads shall be provided and maintained in accordance with Sections 503.1.1 through 503.1.3.
+                    - generic [ref=f10e1025]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "503.1.1 Buildings and facilities." [level=4] [ref=f10e1026]
+                      - generic [ref=f10e1027]:
+                        - paragraph [ref=f10e1028]: Approved fire apparatus access roads shall be provided for every facility, building or portion of a building hereafter constructed or moved into or within the jurisdiction. The fire apparatus access road shall comply with the requirements of this section and shall extend to within 150 feet (45 720 mm) of all portions of the facility and all portions of the exterior walls of the first story of the building as measured by an approved route around the exterior of the building or facility.
+                        - generic [ref=f10e1029]:
+                          - paragraph [ref=f10e1030]:
+                            - generic [ref=f10e1031]: "Exceptions:"
+                          - list [ref=f10e1033]:
+                            - listitem [ref=f10e1034]:
+                              - paragraph [ref=f10e1035]:
+                                - generic [ref=f10e1036]: "1."
+                                - text: "The fire code official is authorized to increase the dimension of 150 feet (45 720 mm) where any of the following conditions occur:"
+                              - list [ref=f10e1037]:
+                                - listitem [ref=f10e1038]:
+                                  - paragraph [ref=f10e1039]:
+                                    - generic [ref=f10e1040]: 1.1.
+                                    - text: The building is equipped throughout with an approved automatic sprinkler system installed in accordance with Section 903.3.1.1, 903.3.1.2 or 903.3.1.3.
+                                - listitem [ref=f10e1041]:
+                                  - paragraph [ref=f10e1042]:
+                                    - generic [ref=f10e1043]: 1.2.
+                                    - text: Fire apparatus access roads cannot be installed because of location on property, topography, waterways, nonnegotiable grades or other similar conditions, and an approved alternative means of fire protection is provided.
+                                - listitem [ref=f10e1044]:
+                                  - paragraph [ref=f10e1045]:
+                                    - generic [ref=f10e1046]: 1.3.
+                                    - text: There are not more than two Group R-3 or Group U occupancies.
+                            - listitem [ref=f10e1047]:
+                              - paragraph [ref=f10e1048]:
+                                - generic [ref=f10e1049]: "2."
+                                - text: Where approved by the fire code official, fire apparatus access roads shall be permitted to be exempted or modified for solar photovoltaic power generation facilities.
+                    - generic [ref=f10e1051]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "503.1.2 Additional access." [level=4] [ref=f10e1052]
+                      - paragraph [ref=f10e1053]: The fire code official is authorized to require more than one fire apparatus access road based on the potential for impairment of a single road by vehicle congestion, condition of terrain, climatic conditions or other factors that could limit access.
+                    - generic [ref=f10e1055]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "503.1.3 High-piled storage." [level=4] [ref=f10e1056]
+                      - generic [ref=f10e1057]: Fire department vehicle access to buildings used for high-piled combustible storage shall comply with the applicable provisions of Chapter 32.
+                  - generic [ref=f10e1058]:
+                    - generic [ref=f10e1059]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "503.2 Specifications." [level=3] [ref=f10e1060]
+                      - generic [ref=f10e1061]: Fire apparatus access roads shall be installed and arranged in accordance with Sections 503.2.1 through 503.2.8.
+                    - generic [ref=f10e1063]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "503.2.1 Dimensions." [level=4] [ref=f10e1064]
+                      - generic [ref=f10e1065]: Fire apparatus access roads shall have an unobstructed width of not less than 20 feet (6096 mm), exclusive of shoulders, except for approved security gates in accordance with Section 503.6, and an unobstructed vertical clearance of not less than 13 feet 6 inches (4115 mm).
+                    - generic [ref=f10e1067]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "503.2.2 Authority." [level=4] [ref=f10e1068]
+                      - paragraph [ref=f10e1069]: The fire code official shall have the authority to require or permit modifications to the required access widths where they are inadequate for fire or rescue operations or where necessary to meet the public safety objectives of the jurisdiction.
+                    - generic [ref=f10e1071]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "503.2.3 Surface." [level=4] [ref=f10e1072]
+                      - paragraph [ref=f10e1073]: Fire apparatus access roads shall be designed and maintained to support the imposed loads of fire apparatus and shall be surfaced so as to provide all-weather driving capabilities.
+                    - generic [ref=f10e1075]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "503.2.4 Turning radius." [level=4] [ref=f10e1076]
+                      - paragraph [ref=f10e1077]: The required turning radius of a fire apparatus access road shall be determined by the fire code official.
+                    - generic [ref=f10e1079]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "503.2.5 Dead ends." [level=4] [ref=f10e1080]
+                      - paragraph [ref=f10e1081]: Dead-end fire apparatus access roads in excess of 150 feet (45 720 mm) in length shall be provided with an approved area for turning around fire apparatus.
+                    - generic [ref=f10e1083]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "503.2.6 Bridges and elevated surfaces." [level=4] [ref=f10e1084]
+                      - generic [ref=f10e1085]: Where a bridge or an elevated surface is part of a fire apparatus access road, the bridge shall be constructed and maintained in accordance with AASHTO HB-17. Bridges and elevated surfaces shall be designed for a live load sufficient to carry the imposed loads of fire apparatus. Vehicle load limits shall be posted at both entrances to bridges where required by the fire code official. Where elevated surfaces designed for emergency vehicle use are adjacent to surfaces that are not designed for such use, approved barriers, approved signs or both shall be installed and maintained where required by the fire code official.
+                    - generic [ref=f10e1087]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "503.2.7 Grade." [level=4] [ref=f10e1088]
+                      - paragraph [ref=f10e1089]: The grade of the fire apparatus access road shall be within the limits established by the fire code official based on the fire department’s apparatus.
+                    - generic [ref=f10e1091]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "503.2.8 Angles of approach and departure." [level=4] [ref=f10e1092]
+                      - paragraph [ref=f10e1093]: The angles of approach and departure for fire apparatus access roads shall be within the limits established by the fire code official based on the fire department’s apparatus.
+                  - generic [ref=f10e1095]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "503.3 Marking." [level=3] [ref=f10e1096]
+                    - generic [ref=f10e1097]: Where required by the fire code official, approved signs or other approved notices or markings that include the words “NO PARKING—FIRE LANE” shall be provided for fire apparatus access roads to identify such roads or prohibit the obstruction thereof. The means by which fire lanes are designated shall be maintained in a clean and legible condition at all times and be replaced or repaired when necessary to provide adequate visibility.
+                  - generic [ref=f10e1098]:
+                    - generic [ref=f10e1099]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "503.4 Obstruction of fire apparatus access roads." [level=3] [ref=f10e1100]
+                      - generic [ref=f10e1101]: Fire apparatus access roads shall not be obstructed in any manner, including the parking of vehicles. The minimum widths and clearances established in Sections 503.2.1 and 503.2.2 shall be maintained at all times.
+                    - generic [ref=f10e1103]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "503.4.1 Traffic calming devices." [level=4] [ref=f10e1104]
+                      - paragraph [ref=f10e1105]: Traffic calming devices shall be prohibited unless approved by the fire code official.
+                  - generic [ref=f10e1106]:
+                    - generic [ref=f10e1107]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "503.5 Required gates or barricades." [level=3] [ref=f10e1108]
+                      - generic [ref=f10e1109]: The fire code official is authorized to require the installation and maintenance of gates or other approved barricades across fire apparatus access roads, trails or other accessways, not including public streets, alleys or highways. Electric gate operators, where provided, shall be listed in accordance with UL 325. Gates intended for automatic operation shall be designed, constructed and installed to comply with the requirements of ASTM F2200.
+                    - generic [ref=f10e1111]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "503.5.1 Secured gates and barricades." [level=4] [ref=f10e1112]
+                      - generic [ref=f10e1113]:
+                        - paragraph [ref=f10e1114]: Where required, gates and barricades shall be secured in an approved manner. Roads, trails and other accessways that have been closed and obstructed in the manner prescribed by Section 503.5 shall not be trespassed on or used unless authorized by the owner and the fire code official.
+                        - paragraph [ref=f10e1116]:
+                          - generic [ref=f10e1117]: "Exception:"
+                          - text: The restriction on use shall not apply to public officers acting within the scope of duty.
+                  - generic [ref=f10e1119]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "503.6 Security gates." [level=3] [ref=f10e1120]
+                    - generic [ref=f10e1121]: The installation of security gates across a fire apparatus access road shall be approved by the fire code official. Where security gates are installed, they shall have an approved means of emergency operation. The security gates and the emergency operation shall be maintained operational at all times. Electric gate operators, where provided, shall be listed in accordance with UL 325. Gates intended for automatic operation shall be designed, constructed and installed to comply with the requirements of ASTM F2200.
+                - generic [ref=f10e1122]:
+                  - generic [ref=f10e1123]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "SECTION 504 ACCESS TO BUILDING OPENINGS AND ROOFS" [level=2] [ref=f10e1124]
+                  - generic [ref=f10e1126]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "504.1 Required access." [level=3] [ref=f10e1127]
+                    - generic [ref=f10e1128]:
+                      - text: Exterior doors and openings required by this code or the
+                      - generic [ref=f10e1129]: International Building Code
+                      - text: shall be maintained
+                      - insertion [ref=f10e1130]: with ready access
+                      - text: for emergency access by the fire department. An approved access walkway leading from fire apparatus access roads to exterior openings shall be provided where required by the fire code official.
+                  - generic [ref=f10e1132]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "504.2 Maintenance of exterior doors and openings." [level=3] [ref=f10e1133]
+                    - generic [ref=f10e1134]:
+                      - text: Exterior doors and their function shall not be eliminated without prior approval. Exterior doors that have been rendered nonfunctional and that retain a functional door exterior appearance shall have a sign affixed to the exterior side of the door with the words “THIS DOOR BLOCKED.” The sign shall consist of letters having a principal stroke of not less than
+                      - superscript [ref=f10e1135]: "3"
+                      - text: /
+                      - subscript [ref=f10e1136]: "4"
+                      - text: inch (19.1 mm) wide and not less than 6 inches (152 mm) high on a contrasting background. Required fire department access doors shall not be obstructed or eliminated. Exit and exit access doors shall comply with Chapter 10. Access doors for high-piled combustible storage shall comply with Section 3206.7.
+                  - generic [ref=f10e1138]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "504.3 Stairway access to roof." [level=3] [ref=f10e1139]
+                    - generic [ref=f10e1140]:
+                      - text: New buildings four or more stories above grade plane, except those with a roof slope greater than 4 units vertical in 12 units horizontal (33.3-percent slope), shall be provided with a stairway to the roof. Stairway access to the roof shall be in accordance with Section 1011.12. Such stairway shall be marked at street and floor levels with a sign indicating that the stairway continues to the roof. Where
+                      - insertion [ref=f10e1141]: the roof is a vegetative roof, includes a landscaped roof area, or is used
+                      - text: or for other purposes, stairways shall be provided as required for such occupancy classification.
+                - generic [ref=f10e1142]:
+                  - generic [ref=f10e1143]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "SECTION 505 PREMISES IDENTIFICATION" [level=2] [ref=f10e1144]
+                  - generic [ref=f10e1146]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "505.1 Address identification." [level=3] [ref=f10e1147]
+                    - paragraph [ref=f10e1148]:
+                      - text: New and existing buildings shall be provided with approved address identification. The address identification shall be legible and placed in a position that is visible from the street or road fronting the property. Address identification characters shall contrast with their background. Address numbers shall be Arabic numbers or alphabetical letters. Numbers shall not be spelled out. Each character shall be not less than 4 inches (102 mm) high with a minimum stroke width of
+                      - superscript [ref=f10e1149]: "1"
+                      - text: /
+                      - subscript [ref=f10e1150]: "2"
+                      - text: inch (12.7 mm). Where required by the fire code official, address identification shall be provided in additional approved locations to facilitate emergency response. Where access is by means of a private road and the building cannot be viewed from the public way, a monument, pole or other sign or means shall be used to identify the structure. Address identification shall be maintained.
+                  - generic [ref=f10e1152]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "505.2 Street or road signs." [level=3] [ref=f10e1153]
+                    - paragraph [ref=f10e1154]: Streets and roads shall be identified with approved signs. Temporary signs shall be installed at each street intersection when construction of new roadways allows passage by vehicles. Signs shall be of an approved size, weather resistant and be maintained until replaced by permanent signs.
+                - generic [ref=f10e1155]:
+                  - generic [ref=f10e1156]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "SECTION 506 KEY BOXES" [level=2] [ref=f10e1157]
+                  - generic [ref=f10e1158]:
+                    - generic [ref=f10e1159]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "506.1 Where required." [level=3] [ref=f10e1160]
+                      - generic [ref=f10e1161]: Where access to or within a structure or an area is restricted because of secured openings or where immediate access is necessary for life-saving or firefighting purposes, the fire code official is authorized to require a key box to be installed in an approved location. The key box shall be of an approved type listed in accordance with UL 1037, and shall contain keys to gain necessary access as required by the fire code official.
+                    - generic [ref=f10e1163]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "506.1.1 Locks." [level=4] [ref=f10e1164]
+                      - paragraph [ref=f10e1165]: An approved lock shall be installed on gates or similar barriers where required by the fire code official.
+                    - generic [ref=f10e1167]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "506.1.2 Key boxes for nonstandardized fire service elevator keys." [level=4] [ref=f10e1168]
+                      - generic [ref=f10e1169]:
+                        - paragraph [ref=f10e1170]: "Key boxes provided for nonstandardized fire service elevator keys shall comply with Section 506.1 and all of the following:"
+                        - list [ref=f10e1172]:
+                          - listitem [ref=f10e1173]:
+                            - paragraph [ref=f10e1174]:
+                              - generic [ref=f10e1175]: "1."
+                              - text: The key box shall be compatible with an existing rapid entry key box system in use in the jurisdiction and approved by the fire code official.
+                          - listitem [ref=f10e1176]:
+                            - paragraph [ref=f10e1177]:
+                              - generic [ref=f10e1178]: "2."
+                              - text: The front cover shall be permanently labeled with the words “FIRE DEPARTMENT USE ONLY—ELEVATOR KEYS.”
+                          - listitem [ref=f10e1179]:
+                            - paragraph [ref=f10e1180]:
+                              - generic [ref=f10e1181]: "3."
+                              - text: The key box shall be mounted at each elevator bank at the lobby nearest to the lowest level of fire department access.
+                          - listitem [ref=f10e1182]:
+                            - paragraph [ref=f10e1183]:
+                              - generic [ref=f10e1184]: "4."
+                              - text: The key box shall be mounted 5 feet 6 inches (1676 mm) above the finished floor to the right side of the elevator bank.
+                          - listitem [ref=f10e1185]:
+                            - paragraph [ref=f10e1186]:
+                              - generic [ref=f10e1187]: "5."
+                              - text: Contents of the key box are limited to fire service elevator keys. Additional elevator access tools, keys and information pertinent to emergency planning or elevator access shall be permitted where authorized by the fire code official.
+                          - listitem [ref=f10e1188]:
+                            - paragraph [ref=f10e1189]:
+                              - generic [ref=f10e1190]: "6."
+                              - text: In buildings with two or more elevator banks, a single key box shall be permitted to be used where such elevator banks are separated by not more than 30 feet (9144 mm). Additional key boxes shall be provided for each individual elevator or elevator bank separated by more than 30 feet (9144 mm).
+                        - paragraph [ref=f10e1192]:
+                          - generic [ref=f10e1193]: "Exception:"
+                          - text: A single key box shall be permitted to be located adjacent to a fire command center or the nonstandard fire service elevator key shall be permitted to be secured in a key box used for other purposes and located in accordance with Section 506.1.
+                  - generic [ref=f10e1195]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "506.2 Key box maintenance." [level=3] [ref=f10e1196]
+                    - paragraph [ref=f10e1197]: The operator of the building shall immediately notify the fire code official and provide the new key where a lock is changed or rekeyed. The key to such lock shall be secured in the key box.
+                - generic [ref=f10e1198]:
+                  - generic [ref=f10e1199]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "SECTION 507 FIRE PROTECTION WATER SUPPLIES" [level=2] [ref=f10e1200]
+                  - generic [ref=f10e1202]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "507.1 Required water supply." [level=3] [ref=f10e1203]
+                    - paragraph [ref=f10e1204]: An approved water supply capable of supplying the required fire flow for fire protection shall be provided to premises on which facilities, buildings or portions of buildings are hereafter constructed or moved into or within the jurisdiction.
+                  - generic [ref=f10e1205]:
+                    - generic [ref=f10e1206]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "507.2 Type of water supply." [level=3] [ref=f10e1207]
+                      - paragraph [ref=f10e1208]: A water supply shall consist of reservoirs, pressure tanks, elevated tanks, water mains or other fixed systems capable of providing the required fire flow.
+                    - generic [ref=f10e1210]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "507.2.1 Private fire service mains." [level=4] [ref=f10e1211]
+                      - generic [ref=f10e1212]: Private fire service mains and appurtenances shall be installed in accordance with NFPA 24.
+                    - generic [ref=f10e1214]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "507.2.2 Water tanks." [level=4] [ref=f10e1215]
+                      - generic [ref=f10e1216]: Water tanks for private fire protection shall be installed in accordance with NFPA 22.
+                  - generic [ref=f10e1218]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "507.3 Fire flow." [level=3] [ref=f10e1219]
+                    - paragraph [ref=f10e1220]: Fire-flow requirements for buildings or portions of buildings and facilities shall be determined by an approved method.
+                  - generic [ref=f10e1222]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "507.4 Water supply test." [level=3] [ref=f10e1223]
+                    - paragraph [ref=f10e1224]: The fire code official shall be notified prior to the water supply test. Water supply tests shall be witnessed by the fire code official or approved documentation of the test shall be provided to the fire code official prior to final approval of the water supply system.
+                  - generic [ref=f10e1225]:
+                    - generic [ref=f10e1226]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "507.5 Fire hydrant systems." [level=3] [ref=f10e1227]
+                      - generic [ref=f10e1228]: Fire hydrant systems shall comply with Sections 507.5.1 through 507.5.6.
+                    - generic [ref=f10e1229]:
+                      - generic [ref=f10e1230]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading "507.5.1 Where required." [level=4] [ref=f10e1231]
+                        - generic [ref=f10e1232]:
+                          - paragraph [ref=f10e1233]: Where a portion of the facility or building hereafter constructed or moved into or within the jurisdiction is more than 400 feet (122 m) from a hydrant on a fire apparatus access road, as measured by an approved route around the exterior of the facility or building, on-site fire hydrants and mains shall be provided where required by the fire code official.
+                          - generic [ref=f10e1234]:
+                            - paragraph [ref=f10e1235]:
+                              - generic [ref=f10e1236]: "Exceptions:"
+                            - list [ref=f10e1238]:
+                              - listitem [ref=f10e1239]:
+                                - paragraph [ref=f10e1240]:
+                                  - generic [ref=f10e1241]: "1."
+                                  - text: For Group R-3 and Group U occupancies, the distance requirement shall be 600 feet (183 m).
+                              - listitem [ref=f10e1242]:
+                                - paragraph [ref=f10e1243]:
+                                  - generic [ref=f10e1244]: "2."
+                                  - text: For buildings equipped throughout with an approved automatic sprinkler system installed in accordance with Section 903.3.1.1 or 903.3.1.2, the distance requirement shall be 600 feet (183 m).
+                      - generic [ref=f10e1246]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading "507.5.1.1 Hydrant for standpipe systems." [level=5] [ref=f10e1247]
+                        - generic [ref=f10e1248]:
+                          - paragraph [ref=f10e1249]: Buildings equipped with a standpipe system installed in accordance with Section 905 shall have a fire hydrant within 100 feet (30 480 mm) of the fire department connections.
+                          - paragraph [ref=f10e1251]:
+                            - generic [ref=f10e1252]: "Exception:"
+                            - text: The distance shall be permitted to exceed 100 feet (30 480 mm) where approved by the fire code official.
+                    - generic [ref=f10e1254]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "507.5.2 Inspection, testing and maintenance." [level=4] [ref=f10e1255]
+                      - paragraph [ref=f10e1256]: Fire hydrant systems shall be subject to periodic tests as required by the fire code official. Fire hydrant systems shall be maintained in an operative condition at all times and shall be repaired where defective. Additions, repairs, alterations and servicing shall comply with approved standards. Records of tests and required maintenance shall be maintained.
+                    - generic [ref=f10e1258]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "507.5.3 Private fire service mains and water tanks." [level=4] [ref=f10e1259]
+                      - generic [ref=f10e1260]:
+                        - paragraph [ref=f10e1261]: "Private fire service mains and water tanks shall be periodically inspected, tested and maintained in accordance with NFPA 25 at the following intervals:"
+                        - list [ref=f10e1263]:
+                          - listitem [ref=f10e1264]:
+                            - paragraph [ref=f10e1265]:
+                              - generic [ref=f10e1266]: "1."
+                              - text: "Private fire hydrants of all types: Inspection annually and after each operation; flow test and maintenance annually."
+                          - listitem [ref=f10e1267]:
+                            - paragraph [ref=f10e1268]:
+                              - generic [ref=f10e1269]: "2."
+                              - text: "Fire service main piping: Inspection of exposed, annually; flow test every 5 years."
+                          - listitem [ref=f10e1270]:
+                            - paragraph [ref=f10e1271]:
+                              - generic [ref=f10e1272]: "3."
+                              - text: "Fire service main piping strainers: Inspection and maintenance after each use."
+                        - paragraph [ref=f10e1273]: Records of inspections, testing and maintenance shall be maintained.
+                    - generic [ref=f10e1275]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "507.5.4 Obstruction." [level=4] [ref=f10e1276]
+                      - paragraph [ref=f10e1277]: Unobstructed access to fire hydrants shall be maintained at all times. The fire department shall not be deterred or hindered from gaining immediate access to fire protection equipment or fire hydrants.
+                    - generic [ref=f10e1279]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "507.5.5 Clear space around hydrants." [level=4] [ref=f10e1280]
+                      - paragraph [ref=f10e1281]: A 3-foot (914 mm) clear space shall be maintained around the circumference of fire hydrants, except as otherwise required or approved.
+                    - generic [ref=f10e1283]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "507.5.6 Physical protection." [level=4] [ref=f10e1284]
+                      - generic [ref=f10e1285]: Where fire hydrants are subject to impact by a motor vehicle, guard posts or other approved means shall comply with Section 312.
+                - generic [ref=f10e1286]:
+                  - generic [ref=f10e1287]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "SECTION 508 FIRE COMMAND CENTER" [level=2] [ref=f10e1288]
+                  - generic [ref=f10e1289]:
+                    - generic [ref=f10e1290]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "508.1 General." [level=3] [ref=f10e1291]
+                      - generic [ref=f10e1292]:
+                        - text: Where required by other sections of this code and in all buildings classified as high-rise buildings by the
+                        - generic [ref=f10e1293]: International Building Code
+                        - text: and in all F-1 and S-1 occupancies with a building footprint greater than 500,000 square feet (46 452 m
+                        - superscript [ref=f10e1294]: "2"
+                        - text: ), a fire command center for fire department operations shall be provided and shall comply with Sections 508.1.1 through 508.1.7.
+                    - generic [ref=f10e1296]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "508.1.1 Location and access." [level=4] [ref=f10e1297]
+                      - generic [ref=f10e1298]:
+                        - text: The location and access to the
+                        - generic [ref=f10e1299]: fire command center
+                        - text: shall be
+                        - generic [ref=f10e1300]: approved
+                        - text: by the
+                        - generic [ref=f10e1301]: fire code official
+                        - text: .
+                    - generic [ref=f10e1303]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "508.1.2 Separation." [level=4] [ref=f10e1304]
+                      - generic [ref=f10e1305]: The fire command center shall be separated from the remainder of the building by not less than a 1-hour fire barrier constructed in accordance with Section 707 of the International Building Code or horizontal assembly constructed in accordance with Section 711 of the International Building Code, or both.
+                    - generic [ref=f10e1307]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "508.1.3 Size." [level=4] [ref=f10e1308]
+                      - generic [ref=f10e1309]:
+                        - paragraph [ref=f10e1310]:
+                          - text: The fire command center shall be not less than 0.015 percent of the total building area of the facility served or 200 square feet (19 m
+                          - superscript [ref=f10e1311]: "2"
+                          - text: ) in area, whichever is greater, with a minimum dimension of 0.7 times the square root of the room area or 10 feet (3048 mm), whichever is greater.
+                        - paragraph [ref=f10e1312]:
+                          - text: Where a
+                          - generic [ref=f10e1313]: fire command center
+                          - text: is required for Group F-1 and S-1 occupancies with a building footprint greater than 500,000 square feet (46 452 m
+                          - superscript [ref=f10e1314]: "2"
+                          - text: ), the
+                          - generic [ref=f10e1315]: fire command center
+                          - text: shall have a minimum size of 96 square feet (9 m
+                          - superscript [ref=f10e1316]: "2"
+                          - text: ) with a minimum dimension of 8 feet (2438 mm) where approved by the
+                          - generic [ref=f10e1317]: fire code official .
+                    - generic [ref=f10e1319]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "508.1.4 Layout approval." [level=4] [ref=f10e1320]
+                      - paragraph [ref=f10e1321]: A layout of the fire command center and all features required by this section to be contained therein shall be submitted for approval prior to installation.
+                    - generic [ref=f10e1323]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "508.1.5 Storage." [level=4] [ref=f10e1324]
+                      - paragraph [ref=f10e1325]: Storage unrelated to operation of the fire command center shall be prohibited.
+                    - generic [ref=f10e1327]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "508.1.6 Required features." [level=4] [ref=f10e1328]
+                      - generic [ref=f10e1329]:
+                        - paragraph [ref=f10e1330]: "The fire command center shall comply with NFPA 72 and shall contain the following features:"
+                        - list [ref=f10e1332]:
+                          - listitem [ref=f10e1333]:
+                            - paragraph [ref=f10e1334]:
+                              - generic [ref=f10e1335]: "1."
+                              - text: The emergency voice/alarm communications system control unit.
+                          - listitem [ref=f10e1336]:
+                            - paragraph [ref=f10e1337]:
+                              - generic [ref=f10e1338]: "2."
+                              - text: The fire department communications system.
+                          - listitem [ref=f10e1339]:
+                            - paragraph [ref=f10e1340]:
+                              - generic [ref=f10e1341]: "3."
+                              - text: Fire detection and alarm system annunciator.
+                          - listitem [ref=f10e1342]:
+                            - paragraph [ref=f10e1343]:
+                              - generic [ref=f10e1344]: "4."
+                              - text: Annunciator unit visually indicating the location of the elevators and whether they are operational.
+                          - listitem [ref=f10e1345]:
+                            - paragraph [ref=f10e1346]:
+                              - generic [ref=f10e1347]: "5."
+                              - text: Status indicators and controls for air distribution systems.
+                          - listitem [ref=f10e1348]:
+                            - paragraph [ref=f10e1349]:
+                              - generic [ref=f10e1350]: "6."
+                              - text: The firefighter’s control panel required by Section 909.16 for smoke control systems installed in the building.
+                          - listitem [ref=f10e1351]:
+                            - paragraph [ref=f10e1352]:
+                              - generic [ref=f10e1353]: "7."
+                              - text: Controls for unlocking interior exit stairway doors simultaneously.
+                          - listitem [ref=f10e1354]:
+                            - paragraph [ref=f10e1355]:
+                              - generic [ref=f10e1356]: "8."
+                              - text: Sprinkler valve and water-flow detector display panels.
+                          - listitem [ref=f10e1357]:
+                            - paragraph [ref=f10e1358]:
+                              - generic [ref=f10e1359]: "9."
+                              - text: Emergency and standby power status indicators.
+                          - listitem [ref=f10e1360]:
+                            - paragraph [ref=f10e1361]:
+                              - generic [ref=f10e1362]: "10."
+                              - text: A telephone for fire department use with controlled access to the public telephone system.
+                          - listitem [ref=f10e1363]:
+                            - paragraph [ref=f10e1364]:
+                              - generic [ref=f10e1365]: "11."
+                              - text: Fire pump status indicators.
+                          - listitem [ref=f10e1366]:
+                            - paragraph [ref=f10e1367]:
+                              - generic [ref=f10e1368]: "12."
+                              - text: Schematic building plans indicating the typical floor plan and detailing the building core, means of egress, fire protection systems, firefighter air-replenishment systems, firefighting equipment and fire department access, and the location of fire walls, fire barriers, fire partitions, smoke barriers and smoke partitions.
+                          - listitem [ref=f10e1369]:
+                            - paragraph [ref=f10e1370]:
+                              - generic [ref=f10e1371]: "13."
+                              - text: "An approved Building Information Card that includes, but is not limited to, all of the following information:"
+                            - list [ref=f10e1372]:
+                              - listitem [ref=f10e1373]:
+                                - paragraph [ref=f10e1374]:
+                                  - generic [ref=f10e1375]: 13.1.
+                                  - text: "General building information that includes: property name, address, the number of floors in the building above and below grade, use and occupancy classification (for mixed uses, identify the different types of occupancies on each floor) and the estimated building population during the day, night and weekend."
+                              - listitem [ref=f10e1376]:
+                                - paragraph [ref=f10e1377]:
+                                  - generic [ref=f10e1378]: 13.2.
+                                  - text: "Building emergency contact information that includes: a list of the building’s emergency contacts including but not limited to building manager, building engineer and their respective work phone number, cell phone number and email address."
+                              - listitem [ref=f10e1379]:
+                                - paragraph [ref=f10e1380]:
+                                  - generic [ref=f10e1381]: 13.3.
+                                  - text: "Building construction information that includes: the type of building construction including but not limited to floors, walls, columns and roof assembly."
+                              - listitem [ref=f10e1382]:
+                                - paragraph [ref=f10e1383]:
+                                  - generic [ref=f10e1384]: 13.4.
+                                  - text: "Exit access stairway and exit stairway information that includes: number of"
+                                  - generic [ref=f10e1385]: exit access stairways
+                                  - text: and
+                                  - generic [ref=f10e1386]: exit stairways
+                                  - text: in building; each exit access stairway and exit stairway designation and floors served; location where each exit access stairway and exit stairway discharges,
+                                  - generic [ref=f10e1387]: interior exit stairways
+                                  - text: that are pressurized;
+                                  - generic [ref=f10e1388]: exit stairways
+                                  - text: provided with emergency lighting; each exit stairway that allows reentry;
+                                  - generic [ref=f10e1389]: exit stairways
+                                  - text: "providing roof access; elevator information that includes: number of elevator banks, elevator bank designation, elevator car numbers and respective floors that they serve; location of elevator machine rooms, control rooms and control spaces; location of sky lobby; and location of freight elevator banks."
+                              - listitem [ref=f10e1390]:
+                                - paragraph [ref=f10e1391]:
+                                  - generic [ref=f10e1392]: 13.5.
+                                  - text: "Building services and system information that includes: location of mechanical rooms, location of building management system, location and capacity of all fuel oil tanks, location of emergency generator and location of natural gas service."
+                              - listitem [ref=f10e1393]:
+                                - paragraph [ref=f10e1394]:
+                                  - generic [ref=f10e1395]: 13.6.
+                                  - text: "Fire protection system information that includes: location of standpipes, location of fire pump room, location of fire department connections, floors protected by automatic sprinklers and location of different types of automatic sprinkler systems installed including but not limited to dry, wet and pre-action."
+                              - listitem [ref=f10e1396]:
+                                - paragraph [ref=f10e1397]:
+                                  - generic [ref=f10e1398]: 13.7.
+                                  - text: "Hazardous material information that includes: location and quantity of hazardous material."
+                          - listitem [ref=f10e1399]:
+                            - paragraph [ref=f10e1400]:
+                              - generic [ref=f10e1401]: "14."
+                              - text: Work table.
+                          - listitem [ref=f10e1402]:
+                            - paragraph [ref=f10e1403]:
+                              - generic [ref=f10e1404]: "15."
+                              - text: Generator supervision devices, manual start and transfer features.
+                          - listitem [ref=f10e1405]:
+                            - paragraph [ref=f10e1406]:
+                              - generic [ref=f10e1407]: "16."
+                              - text: Public address system, where specifically required by other sections of this code.
+                          - listitem [ref=f10e1408]:
+                            - paragraph [ref=f10e1409]:
+                              - generic [ref=f10e1410]: "17."
+                              - text: Elevator fire recall switch in accordance with ASME A17.1/CSA B44.
+                          - listitem [ref=f10e1411]:
+                            - paragraph [ref=f10e1412]:
+                              - generic [ref=f10e1413]: "18."
+                              - text: Elevator emergency or standby power selector switch(es)
+                              - insertion [ref=f10e1414]:
+                                - text: in accordance with ASME A17.1/CSA B44
+                                - generic "Technical code changes from previous edition of the I-Codes are shown in blue text"
+                              - text: .
+                    - generic [ref=f10e1416]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "508.1.7 Fire command center identification." [level=4] [ref=f10e1417]
+                      - generic [ref=f10e1418]:
+                        - text: The
+                        - generic [ref=f10e1419]: fire command center
+                        - text: shall be identified by a permanent, easily visible sign stating “FIRE COMMAND CENTER” located on the door to the
+                        - generic [ref=f10e1420]: fire command center
+                        - text: .
+                - generic [ref=f10e1421]:
+                  - generic [ref=f10e1422]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "SECTION 509 FIRE PROTECTION AND UTILITY EQUIPMENT IDENTIFICATION AND ACCESS" [level=2] [ref=f10e1423]
+                  - generic [ref=f10e1424]:
+                    - generic [ref=f10e1425]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "509.1 Identification." [level=3] [ref=f10e1426]
+                      - generic [ref=f10e1427]: Fire protection equipment shall be identified in an approved manner. Rooms containing controls for air-conditioning systems or fire protection systems shall be identified for the use of the fire department. Approved signs required to identify fire protection system equipment and equipment location shall be constructed of durable materials, permanently installed and readily visible.
+                    - generic [ref=f10e1429]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "509.1.1 Utility identification." [level=4] [ref=f10e1430]
+                      - paragraph [ref=f10e1431]: Where required by the fire code official, gas shutoff valves, electric meters, service switches and other utility equipment shall be clearly and legibly marked to identify the unit or space that it serves. Identification shall be made in an approved manner, readily visible and shall be maintained.
+                  - generic [ref=f10e1433]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading "509.2 Equipment access." [level=3] [ref=f10e1434]
+                    - generic [ref=f10e1435]:
+                      - text: Approved access shall be provided and maintained for all fire protection system equipment to permit immediate safe operation and maintenance of such equipment. Storage, trash and other materials or objects shall not be placed or kept in such a manner that would prevent such equipment from
+                      - insertion [ref=f10e1436]: ready access
+                      - text: .
+                - generic [ref=f10e1437]:
+                  - generic [ref=f10e1438]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading [level=2] [ref=f10e1439]:
+                      - text: SECTION 510
+                      - generic [ref=f10e1440]:
+                        - text: EMERGENCY RESPONDER
+                        - insertion [ref=f10e1441]: COMMUNICATIONS
+                        - insertion [ref=f10e1442]: ENHANCEMENT
+                        - insertion [ref=f10e1443]: SYSTEMS
+                  - generic [ref=f10e1445]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading [level=3] [ref=f10e1446]:
+                      - text: "510.1"
+                      - generic [ref=f10e1447]:
+                        - text: Emergency responder communications
+                        - insertion [ref=f10e1448]: enhancement systems
+                        - text: in new buildings.
+                    - generic [ref=f10e1449]:
+                      - paragraph [ref=f10e1450]:
+                        - text: Approved in-building
+                        - insertion [ref=f10e1451]: emergency responder communications enhancement system (ERCES)
+                        - text: for emergency responders shall be provided in all new buildings. In-building
+                        - insertion [ref=f10e1452]: ERCES
+                        - text: within the building shall be based on the existing coverage levels of the public safety communications systems utilized by the jurisdiction, measured at the exterior of the building.
+                        - insertion [ref=f10e1453]: The ERCES, where required, shall be of a type determined by the fire code official and the frequency license holder(s).
+                        - text: This section shall not require improvement of the existing public safety communications systems.
+                      - generic [ref=f10e1454]:
+                        - paragraph [ref=f10e1455]:
+                          - generic [ref=f10e1456]: "Exceptions:"
+                        - list [ref=f10e1458]:
+                          - listitem [ref=f10e1459]:
+                            - paragraph [ref=f10e1460]:
+                              - generic [ref=f10e1461]: "1."
+                              - text: Where approved by the building official and the fire code official, a wired communications system in accordance with Section 907.2.13.2 shall be permitted to be installed or maintained instead of an approved
+                              - insertion [ref=f10e1462]: communications
+                              - text: coverage system.
+                          - listitem [ref=f10e1463]:
+                            - paragraph [ref=f10e1464]:
+                              - generic [ref=f10e1465]: "2."
+                              - text: Where it is determined by the fire code official that the
+                              - insertion [ref=f10e1466]: communications
+                              - text: coverage system is not needed.
+                          - listitem [ref=f10e1467]:
+                            - paragraph [ref=f10e1468]:
+                              - generic [ref=f10e1469]: "3."
+                              - text: In facilities where emergency responder
+                              - insertion [ref=f10e1470]: communications
+                              - text: coverage is required and such systems, components or equipment required could have a negative impact on the normal operations of that facility, the fire code official shall have the authority to accept an automatically activated emergency responder
+                              - insertion [ref=f10e1471]: communications
+                              - text: coverage system.
+                          - listitem "Technical code changes from previous edition of the I-Codes are shown in blue text" [ref=f10e1472]:
+                            - paragraph [ref=f10e1473]:
+                              - generic [ref=f10e1474]: "4."
+                              - text: One-story buildings not exceeding 12,000 square feet (1115 m
+                              - superscript [ref=f10e1475]: "2"
+                              - text: ) with no below-ground area(s).
+                  - generic [ref=f10e1477]:
+                    - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                    - heading [level=3] [ref=f10e1478]:
+                      - text: "510.2"
+                      - generic [ref=f10e1479]:
+                        - text: Emergency responder communications
+                        - insertion [ref=f10e1480]: enhancement system
+                        - text: in existing buildings.
+                    - generic [ref=f10e1481]:
+                      - text: Existing buildings shall be provided with approved in-building emergency responder
+                      - insertion [ref=f10e1482]: communications enhancement system
+                      - text: for emergency responders as required in Chapter 11.
+                  - generic "Technical code changes from previous edition of the I-Codes are shown in blue text" [ref=f10e1483]:
+                    - generic [ref=f10e1484]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading [level=3] [ref=f10e1485]:
+                        - text: "510.3"
+                        - insertion [ref=f10e1487]: Permits.
+                      - insertion [ref=f10e1489]:
+                        - text: Permits for in-building emergency responder communications enhancement systems shall be in accordance with Sections 510.3.1
+                        - generic "Technical code changes from previous edition of the I-Codes are shown in blue text"
+                        - text: and 510.3.2
+                        - generic "Technical code changes from previous edition of the I-Codes are shown in blue text"
+                        - text: .
+                    - generic [ref=f10e1491]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "510.3.1 Permit required." [level=4] [ref=f10e1492]
+                      - generic [ref=f10e1493]:
+                        - text: A construction permit for the installation of or modification to in-building emergency responder communications
+                        - insertion [ref=f10e1494]: enhancement
+                        - text: systems and related equipment is required as specified in Section 105.6.5. Maintenance performed in accordance with this code is not considered a modification and does not require a permit.
+                    - generic "Technical code changes from previous edition of the I-Codes are shown in blue text" [ref=f10e1495]:
+                      - generic [ref=f10e1496]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading [level=4] [ref=f10e1497]:
+                          - text: 510.3.2
+                          - insertion [ref=f10e1499]: Operational permit.
+                        - insertion [ref=f10e1501]: Where required by the fire code official, an operational permit shall be issued for the operation of an in-building emergency responder communications enhancement system.
+                  - generic [ref=f10e1502]:
+                    - generic [ref=f10e1503]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "510.4 Technical requirements." [level=3] [ref=f10e1504]
+                      - generic [ref=f10e1505]:
+                        - text: Equipment required to provide in-building emergency responder communications
+                        - insertion [ref=f10e1506]: enhancement
+                        - text: shall be listed in accordance with UL 2524. Systems, components and equipment required to provide the in-building emergency responder communications
+                        - insertion [ref=f10e1507]: enhancement
+                        - text: system shall comply with Sections 510.4.1 through 510.4.2.8.
+                    - generic [ref=f10e1508]:
+                      - generic [ref=f10e1509]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading [level=4] [ref=f10e1510]:
+                          - text: 510.4.1
+                          - generic [ref=f10e1511]:
+                            - text: Emergency responder communications
+                            - insertion [ref=f10e1512]: enhancement
+                            - text: system signal strength.
+                        - generic [ref=f10e1513]:
+                          - text: The building shall be considered to have
+                          - insertion [ref=f10e1514]: an
+                          - text: acceptable in-building emergency responder communications
+                          - insertion [ref=f10e1515]: enhancement
+                          - text: system where signal strength measurements in 95 percent of all areas and 99 percent of areas designated as
+                          - generic [ref=f10e1516]: critical areas
+                          - text: by the fire code officialon each floor of the building meet the signal strength requirements in Sections 510.4.1.1 through 510.4.1.3.
+                      - generic [ref=f10e1518]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading "510.4.1.1 Minimum signal strength into the building." [level=5] [ref=f10e1519]
+                        - generic [ref=f10e1520]:
+                          - text: The minimum
+                          - insertion [ref=f10e1521]: downlink
+                          - text: signal strength shall be sufficient to provide usable voice communications throughout the coverage area as specified by the fire code official. The
+                          - insertion [ref=f10e1522]: downlink
+                          - text: signal level shall be sufficient to provide not less than a Delivered Audio Quality (DAQ) of 3.0
+                          - insertion [ref=f10e1523]: throughout the coverage area using either narrowband analog, digital or wideband LTE
+                          - insertion [ref=f10e1524]: signals
+                          - text: or an equivalent
+                          - insertion [ref=f10e1525]: bit error rate (BER),
+                          - text: or signal-to-interference-plus-noise ratio (SINR) applicable to the technology for either analog or digital signals.
+                      - generic [ref=f10e1527]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading "510.4.1.2 Minimum signal strength out of the building." [level=5] [ref=f10e1528]
+                        - paragraph [ref=f10e1529]:
+                          - text: The minimum
+                          - insertion [ref=f10e1530]: uplink
+                          - text: signal strength shall be sufficient to provide usable voice communications throughout the coverage area as specified by the fire code official. The
+                          - insertion [ref=f10e1531]: uplink
+                          - text: signal level shall be sufficient to provide not less than a
+                          - insertion [ref=f10e1532]: delivered audio quality (
+                          - text: DAQ
+                          - insertion [ref=f10e1533]: )
+                          - text: of 3.0
+                          - insertion [ref=f10e1534]: using either narrowband analog, digital or wideband LTE digital signals or an equivalent bit error rate (BER),
+                          - text: or an equivalent SINR applicable to the technology for either analog or digital signals.
+                      - generic [ref=f10e1536]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading "510.4.1.3 System performance." [level=5] [ref=f10e1537]
+                        - generic [ref=f10e1538]: Signal strength shall be sufficient to meet the requirements of the applications being utilized by public safety for emergency operations through the coverage area as specified by the fire code official in Section 510.4.2.2.
+                    - generic [ref=f10e1539]:
+                      - generic [ref=f10e1540]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading "510.4.2 System design." [level=4] [ref=f10e1541]
+                        - generic [ref=f10e1542]:
+                          - text: The in-building emergency responder communications
+                          - insertion [ref=f10e1543]: enhancement
+                          - text: system shall be designed in accordance with Sections 510.4.2.1 through 510.4.2.8 and
+                          - insertion [ref=f10e1544]:
+                            - text: NFPA 1225
+                            - generic "Technical code changes from previous edition of the I-Codes are shown in blue text"
+                          - text: .
+                      - generic [ref=f10e1546]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading "510.4.2.1 Amplification systems and components." [level=5] [ref=f10e1547]
+                        - generic [ref=f10e1548]:
+                          - text: Buildings and structures that cannot support the required level of in-building emergency responder communications
+                          - insertion [ref=f10e1549]: enhancement system
+                          - text: shall be equipped with systems and components to enhance the radio signals and achieve the required level of in-building emergency responder communications
+                          - insertion [ref=f10e1550]: enhancement system
+                          - text: specified in Sections 510.4.1 through 510.4.1.3. In-building emergency responder communications
+                          - insertion [ref=f10e1551]: enhancement
+                          - text: systems utilizing radio-frequency-emitting devices and cabling shall be approved by the fire code official. Prior to installation, all RF-emitting devices shall have the certification of the radio licensing authority and be suitable for public safety use.
+                      - generic [ref=f10e1553]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading "510.4.2.2 Technical criteria." [level=5] [ref=f10e1554]
+                        - generic [ref=f10e1555]:
+                          - text: The fire code official shall maintain a document providing the specific technical information and requirements for the in-building emergency responder communications
+                          - insertion [ref=f10e1556]: enhancement
+                          - text: system. This document shall contain, but not be limited to, the various frequencies required, the location of radio sites, the effective radiated power of radio sites, the maximum propagation delay in microseconds, the applications being used and other supporting technical information necessary for system design.
+                      - generic [ref=f10e1558]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading "510.4.2.3 Standby power." [level=5] [ref=f10e1559]
+                        - generic [ref=f10e1560]:
+                          - text: In-building emergency responder communications
+                          - insertion [ref=f10e1561]: enhancement
+                          - text: systems shall be provided with dedicated standby batteries or provided with 2-hour standby batteries and connected to the facility generator power system in accordance with Section 1203. The standby power supply shall be capable of operating the in-building emergency responder communications
+                          - insertion [ref=f10e1562]: enhancement
+                          - text: system at 100-percent system capacity for a duration of not less than 12 hours.
+                      - generic [ref=f10e1564]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading "510.4.2.4 Signal booster requirements." [level=5] [ref=f10e1565]
+                        - generic [ref=f10e1566]:
+                          - paragraph [ref=f10e1567]: "If used, signal boosters shall meet the following requirements:"
+                          - list [ref=f10e1569]:
+                            - listitem [ref=f10e1570]:
+                              - paragraph [ref=f10e1571]:
+                                - generic [ref=f10e1572]: "1."
+                                - text: All signal booster components shall be contained in a
+                                - insertion [ref=f10e1573]: NEMA Type 4
+                                - text: cabinet.
+                            - listitem [ref=f10e1574]:
+                              - paragraph [ref=f10e1575]:
+                                - generic [ref=f10e1576]: "2."
+                                - text: Battery systems used for the emergency power source shall be contained in a NEMA 3R or higher-rated cabinet.
+                            - listitem [ref=f10e1577]:
+                              - paragraph [ref=f10e1578]:
+                                - generic [ref=f10e1579]: "3."
+                                - text: Equipment shall have FCC or other radio licensing authority certification and be suitable for public safety use prior to installation.
+                            - listitem [ref=f10e1580]:
+                              - paragraph [ref=f10e1581]:
+                                - generic [ref=f10e1582]: "4."
+                                - text: Where a donor antenna exists, isolation shall be maintained between the donor antenna and all inside antennas to not less than 20dB greater than the system gain under all operating conditions.
+                            - listitem [ref=f10e1583]:
+                              - paragraph [ref=f10e1584]:
+                                - generic [ref=f10e1585]: "5."
+                                - text: Active RF-emitting devices used for in-building emergency responder communications
+                                - insertion [ref=f10e1586]: enhancement
+                                - text: systems shall have built-in oscillation detection and control circuitry
+                                - insertion [ref=f10e1587]: to reduce gain and maintain operation. When a signal booster detects oscillation, a supervisory signal shall be transmitted. In the event of uncorrectable oscillation, the system shall be permitted to shut down
+                                - text: .
+                            - listitem [ref=f10e1588]:
+                              - paragraph [ref=f10e1589]:
+                                - generic [ref=f10e1590]: "6."
+                                - text: The installation of amplification systems or systems that operate on or provide the means to cause interference on any in-building emergency responder communications
+                                - insertion [ref=f10e1591]: enhancement
+                                - text: network shall be coordinated and approved by the fire code official
+                                - insertion [ref=f10e1592]: and the frequency license holder(s)
+                                - text: .
+                      - generic [ref=f10e1593]:
+                        - generic [ref=f10e1594]:
+                          - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                          - heading "510.4.2.5 System monitoring." [level=5] [ref=f10e1595]
+                          - generic [ref=f10e1596]:
+                            - paragraph [ref=f10e1597]:
+                              - text: The in-building emergency responder communications
+                              - insertion [ref=f10e1598]: enhancement
+                              - text: "system shall be monitored by a listed fire alarm control unit, or where approved by the fire code official, shall sound an audible signal at a constantly attended on-site location. Automatic supervisory signals shall include the following:"
+                            - list [ref=f10e1600]:
+                              - listitem [ref=f10e1601]:
+                                - paragraph [ref=f10e1602]:
+                                  - generic [ref=f10e1603]: "1."
+                                  - text: Loss of normal AC power supply.
+                              - listitem [ref=f10e1604]:
+                                - paragraph [ref=f10e1605]:
+                                  - generic [ref=f10e1606]: "2."
+                                  - text: System battery charger(s) failure.
+                              - listitem [ref=f10e1607]:
+                                - paragraph [ref=f10e1608]:
+                                  - generic [ref=f10e1609]: "3."
+                                  - insertion [ref=f10e1610]: Signal source malfunction
+                                  - text: .
+                              - listitem [ref=f10e1611]:
+                                - paragraph [ref=f10e1612]:
+                                  - generic [ref=f10e1613]: "4."
+                                  - text: Failure of active RF-emitting device(s).
+                              - listitem [ref=f10e1614]:
+                                - paragraph [ref=f10e1615]:
+                                  - generic [ref=f10e1616]: "5."
+                                  - text: Low-battery capacity at 70 percent
+                                  - insertion [ref=f10e1617]: of the 12-hour operating capacity has been depleted
+                                  - text: .
+                              - listitem [ref=f10e1618]:
+                                - paragraph [ref=f10e1619]:
+                                  - generic [ref=f10e1620]: "6."
+                                  - text: Failure of critical system components.
+                              - listitem [ref=f10e1621]:
+                                - paragraph [ref=f10e1622]:
+                                  - generic [ref=f10e1623]: "7."
+                                  - text: The communications link between the fire alarm system and the in-building emergency responder communications
+                                  - insertion [ref=f10e1624]: enhancement
+                                  - text: system.
+                              - listitem [ref=f10e1625]:
+                                - paragraph [ref=f10e1626]:
+                                  - generic [ref=f10e1627]: "8."
+                                  - text: Oscillation of active RF-emitting device(s).
+                        - generic "Technical code changes from previous edition of the I-Codes are shown in blue text" [ref=f10e1628]:
+                          - generic [ref=f10e1629]:
+                            - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                            - heading [level=6] [ref=f10e1630]:
+                              - text: 510.4.2.5.1
+                              - insertion [ref=f10e1632]: Single supervisory input.
+                            - insertion [ref=f10e1634]: Where approved, a single supervisory input to the fire alarm system to monitor all system supervisory signals shall be permitted.
+                      - generic [ref=f10e1636]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading "510.4.2.6 Additional frequencies and change of frequencies." [level=5] [ref=f10e1637]
+                        - generic [ref=f10e1638]:
+                          - text: The in-building emergency responder communications
+                          - insertion [ref=f10e1639]: enhancement
+                          - text: system shall be capable of modification or expansion in the event frequency changes are required by the FCC or other
+                          - insertion [ref=f10e1640]: frequency
+                          - text: licensing
+                          - insertion [ref=f10e1641]: authorities
+                          - text: ", or additional frequencies are made available by the FCC or other"
+                          - insertion [ref=f10e1642]: frequency
+                          - text: licensing
+                          - insertion [ref=f10e1643]: authorities
+                          - text: .
+                      - generic [ref=f10e1645]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading "510.4.2.7 Design documents." [level=5] [ref=f10e1646]
+                        - generic [ref=f10e1647]:
+                          - text: The fire code official shall have the authority to require “as-built” design documents and specifications for in-building emergency responder communications
+                          - insertion [ref=f10e1648]: enhancement
+                          - text: systems. The documents shall be in a format acceptable to the fire code official.
+                      - generic [ref=f10e1650]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading [level=5] [ref=f10e1651]:
+                          - text: 510.4.2.8
+                          - generic [ref=f10e1652]:
+                            - insertion [ref=f10e1653]: Near-far effect
+                            - text: .
+                        - insertion [ref=f10e1655]: Where a signal booster is required by the RF system designer, the dynamic range of the in-building emergency responder communications enhancement system shall be designed to minimize the effects of strong signal automatic gain control on weak signal uplink performance.
+                      - generic "Deletion indicators are provided in margin where an entire section, paragraph, table or exception has been deleted from the prior cycle of the title.": ➡
+                      - generic "Technical code changes from previous edition of the I-Codes are shown in blue text" [ref=f10e1657]:
+                        - generic [ref=f10e1658]:
+                          - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                          - heading [level=5] [ref=f10e1659]:
+                            - text: 510.4.2.9
+                            - insertion [ref=f10e1661]: Noise interference.
+                          - insertion [ref=f10e1663]: Where a signal booster is used, signal booster type(s) and the uplink signal and noise levels shall be coordinated with and approved by all frequency license holder(s) that may be adversely impacted by any transmitted noise resulting from the in-building emergency responder communications enhancement system. Systems shall be in compliance with all frequency licensing authority requirements.
+                  - generic [ref=f10e1664]:
+                    - generic [ref=f10e1665]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "510.5 Installation requirements." [level=3] [ref=f10e1666]
+                      - generic [ref=f10e1667]:
+                        - text: The installation of the in-building emergency responder communications
+                        - insertion [ref=f10e1668]: enhancement
+                        - text: system shall be in accordance with
+                        - insertion [ref=f10e1669]:
+                          - text: NFPA 1225
+                          - generic "Technical code changes from previous edition of the I-Codes are shown in blue text"
+                        - text: and Sections 510.5.2 through 510.5.5.
+                    - generic [ref=f10e1671]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "510.5.1 Mounting of the donor antenna(s)." [level=4] [ref=f10e1672]
+                      - generic [ref=f10e1673]:
+                        - text: To maintain proper alignment with the system designed donor site, donor antennas shall be permanently affixed on the building or where
+                        - generic [ref=f10e1674]: approved
+                        - text: ", mounted on a movable sled with a clearly visible sign stating “MOVEMENT OR REPOSITIONING OF THIS ANTENNA IS PROHIBITED WITHOUT APPROVAL FROM THE FIRE CODE OFFICIAL.” The antenna installation shall be in accordance with the applicable requirements in the"
+                        - generic [ref=f10e1675]: International Building Code
+                        - text: for weather protection of the building envelope.
+                    - generic [ref=f10e1676]:
+                      - generic [ref=f10e1677]:
+                        - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                        - heading "510.5.2 Approval prior to installation." [level=4] [ref=f10e1678]
+                        - generic [ref=f10e1679]:
+                          - insertion [ref=f10e1680]: Communications enhancement
+                          - text: systems capable of operating on frequencies licensed to any public safety agency by the FCC or other
+                          - generic [ref=f10e1681]:
+                            - insertion [ref=f10e1682]: frequency
+                            - text: licensing authority
+                          - text: shall not be installed without prior coordination and approval of the fire code official
+                          - insertion [ref=f10e1683]: and frequency license holder
+                          - text: .
+                      - generic "Technical code changes from previous edition of the I-Codes are shown in blue text" [ref=f10e1684]:
+                        - generic [ref=f10e1685]:
+                          - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                          - heading [level=5] [ref=f10e1686]:
+                            - text: 510.5.2.1
+                            - insertion [ref=f10e1688]: Active RF-emitting devices.
+                          - generic [ref=f10e1689]: "Active RF-emitting devices shall meet the following requirements in addition to any other requirements determined by the fire code official or the frequency license holder(s):"
+                          - generic "Technical code changes from previous edition of the I-Codes are shown in blue text" [ref=f10e1691]:
+                            - list [ref=f10e1692]:
+                              - listitem "Technical code changes from previous edition of the I-Codes are shown in blue text" [ref=f10e1693]:
+                                - paragraph [ref=f10e1694]:
+                                  - generic [ref=f10e1695]: "1."
+                                  - text: Active RF-emitting devices that have a transmitted power output sufficient to require certification of the frequency licensing authority shall have the certification of the radio frequency licensing authority prior to installation.
+                              - listitem "Technical code changes from previous edition of the I-Codes are shown in blue text" [ref=f10e1696]:
+                                - paragraph [ref=f10e1697]:
+                                  - generic [ref=f10e1698]: "2."
+                                  - text: All active RF-emitting devices shall be simultaneously compatible for their intended use, as required by the frequency licensing authority, the frequency license holder(s) and the fire code official, at the time of installation.
+                              - listitem "Technical code changes from previous edition of the I-Codes are shown in blue text" [ref=f10e1699]:
+                                - paragraph [ref=f10e1700]:
+                                  - generic [ref=f10e1701]: "3."
+                                  - text: Written authorization shall be obtained from the frequency license holder(s) prior to the initial activation of any RF-emitting devices required to be certified by the frequency licensing authority.
+                    - generic [ref=f10e1703]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "510.5.3 Minimum qualifications of personnel." [level=4] [ref=f10e1704]
+                      - generic [ref=f10e1705]:
+                        - paragraph [ref=f10e1706]: "The minimum qualifications of the system designer and lead installation personnel shall include both of the following:"
+                        - list [ref=f10e1708]:
+                          - listitem [ref=f10e1709]:
+                            - paragraph [ref=f10e1710]:
+                              - generic [ref=f10e1711]: "1."
+                              - text: A valid FCC-issued general radio operators license.
+                          - listitem [ref=f10e1712]:
+                            - paragraph [ref=f10e1713]:
+                              - generic [ref=f10e1714]: "2."
+                              - text: Certification of in-building system training issued by an approved organization or approved school, or a certificate issued by the manufacturer of the equipment being installed.
+                        - paragraph [ref=f10e1715]: These qualifications shall not be required where demonstration of adequate skills and experience satisfactory to the fire code official is provided.
+                    - generic [ref=f10e1717]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "510.5.4 Acceptance test procedure." [level=4] [ref=f10e1718]
+                      - generic [ref=f10e1719]:
+                        - paragraph [ref=f10e1720]:
+                          - text: Where an in-building emergency responder communications
+                          - insertion [ref=f10e1721]: enhancement
+                          - text: system is required, and upon completion of installation, the building owner shall have the radio system tested to verify that two-way coverage on each floor of the building is not less than 95 percent. The test procedure shall be conducted as follows
+                          - insertion [ref=f10e1722]: or by a method approved by the fire code official
+                          - text: ":"
+                        - list [ref=f10e1724]:
+                          - listitem [ref=f10e1725]:
+                            - paragraph [ref=f10e1726]:
+                              - generic [ref=f10e1727]: "1."
+                              - text: Each floor of the building shall be divided into a grid of 20 approximately equal test areas.
+                          - listitem [ref=f10e1728]:
+                            - paragraph [ref=f10e1729]:
+                              - generic [ref=f10e1730]: "2."
+                              - text: The test shall be conducted using a calibrated portable radio of the latest brand and model used by the agency talking through the agency’s radio communications system or equipment approved by the fire code official.
+                          - listitem [ref=f10e1731]:
+                            - paragraph [ref=f10e1732]:
+                              - generic [ref=f10e1733]: "3."
+                              - text: Failure of more than one test area shall result in failure of the test.
+                          - listitem [ref=f10e1734]:
+                            - paragraph [ref=f10e1735]:
+                              - generic [ref=f10e1736]: "4."
+                              - text: In the event that two of the test areas fail the test, in order to be more statistically accurate, the floor shall be permitted to be divided into 40 equal test areas. Failure of not more than two nonadjacent test areas shall not result in failure of the test. If the system fails the 40-area test, the system shall be altered to meet the 95-percent coverage requirement.
+                          - listitem [ref=f10e1737]:
+                            - paragraph [ref=f10e1738]:
+                              - generic [ref=f10e1739]: "5."
+                              - text: A test location approximately in the center of each test area shall be selected for the test, with the radio enabled to verify two-way communications to and from the outside of the building through the public agency’s radio communications system. Once the test location has been selected, that location shall represent the entire test area. Failure in the selected test location shall be considered to be a failure of that test area. Additional test locations shall not be permitted.
+                          - listitem [ref=f10e1740]:
+                            - paragraph [ref=f10e1741]:
+                              - generic [ref=f10e1742]: "6."
+                              - text: The gain values of all amplifiers shall be measured and the test measurement results shall be kept on file with the building owner so that the measurements can be verified during annual tests. In the event that the measurement results become lost, the building owner shall be required to rerun the acceptance test to reestablish the gain values.
+                          - listitem [ref=f10e1743]:
+                            - paragraph [ref=f10e1744]:
+                              - generic [ref=f10e1745]: "7."
+                              - text: As part of the installation, a spectrum analyzer or other suitable test equipment shall be utilized to ensure spurious oscillations are not being generated by the subject signal booster. This test shall be conducted at the time of installation and at subsequent annual inspections.
+                          - listitem [ref=f10e1746]:
+                            - paragraph [ref=f10e1747]:
+                              - generic [ref=f10e1748]: "8."
+                              - text: Systems shall be tested using two portable radios simultaneously conducting subjective voice quality checks. One portable radio shall be positioned not greater than 10 feet (3048 mm) from the indoor antenna. The second portable radio shall be positioned at a distance that represents the farthest distance from any indoor antenna. With both portable radios simultaneously keyed up on different frequencies within the same band, subjective audio testing shall be conducted and comply with DAQ levels as specified in Sections 510.4.1.1 and 510.4.1.2.
+                    - generic [ref=f10e1750]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "510.5.5 FCC compliance." [level=4] [ref=f10e1751]
+                      - generic [ref=f10e1752]:
+                        - text: The in-building emergency responder communications
+                        - insertion [ref=f10e1753]: enhancement
+                        - text: system installation and components shall comply with all applicable federal regulations including, but not limited to, FCC 47 CFR Part 90.219.
+                  - generic [ref=f10e1754]:
+                    - generic [ref=f10e1755]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "510.6 Maintenance." [level=3] [ref=f10e1756]
+                      - generic [ref=f10e1757]:
+                        - text: The in-building emergency responder communications
+                        - insertion [ref=f10e1758]: enhancement
+                        - text: system shall be maintained operational at all times in accordance with Sections 510.6.1 through 510.6.4.
+                    - generic [ref=f10e1760]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "510.6.1 Testing and proof of compliance." [level=4] [ref=f10e1761]
+                      - generic [ref=f10e1762]:
+                        - paragraph [ref=f10e1763]:
+                          - text: The owner of the building or owner’s authorized agent shall have the in-building emergency responder communications
+                          - insertion [ref=f10e1764]: enhancement
+                          - text: "system inspected and tested annually or where structural changes occur, including additions or remodels that could materially change the original field performance tests. Testing shall consist of the following:"
+                        - list [ref=f10e1766]:
+                          - listitem [ref=f10e1767]:
+                            - paragraph [ref=f10e1768]:
+                              - generic [ref=f10e1769]: "1."
+                              - text: In-building coverage test as described in Section 510.5.4.
+                          - listitem [ref=f10e1770]:
+                            - paragraph [ref=f10e1771]:
+                              - generic [ref=f10e1772]: "2."
+                              - text: Signal boosters shall be tested to verify that the gain is the same as it was upon initial installation and acceptance or set to optimize the performance of the system.
+                          - listitem [ref=f10e1773]:
+                            - paragraph [ref=f10e1774]:
+                              - generic [ref=f10e1775]: "3."
+                              - text: Backup batteries and power supplies shall be tested under load of a period of 1 hour to verify that they will properly operate during an actual power outage. If within the 1-hour test period the battery exhibits symptoms of failure, the test shall be extended for additional 1-hour periods until the integrity of the battery can be determined.
+                          - listitem [ref=f10e1776]:
+                            - paragraph [ref=f10e1777]:
+                              - generic [ref=f10e1778]: "4."
+                              - text: All active components shall be checked to verify operation within the manufacturer’s specifications.
+                        - generic [ref=f10e1779]: At the conclusion of the testing, a report, which shall verify compliance with Section 510.5.4, shall be submitted to the fire code official.
+                    - generic [ref=f10e1781]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "510.6.2 Additional frequencies." [level=4] [ref=f10e1782]
+                      - generic [ref=f10e1783]:
+                        - text: The building owner shall modify or expand the in-building emergency responder communications
+                        - insertion [ref=f10e1784]: enhancement
+                        - text: system at their expense in the event frequency changes are required by the FCC or other radio licensing authority, or additional frequencies are made available by the FCC or other radio licensing authority. Prior approval of an in-building emergency responder communications
+                        - insertion [ref=f10e1785]: enhancement
+                        - text: system on previous frequencies does not exempt this section.
+                    - generic [ref=f10e1787]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "510.6.3 Nonpublic safety system." [level=4] [ref=f10e1788]
+                      - generic [ref=f10e1789]:
+                        - text: Where other nonpublic safety amplification systems installed in buildings reduce the performance or cause interference with the in-building emergency responder communications
+                        - insertion [ref=f10e1790]: enhancement
+                        - text: system, the nonpublic safety amplification system shall be corrected or removed.
+                    - generic [ref=f10e1792]:
+                      - generic: 󰌷 󱞆 󰃄 󰆏 󱘇 󰇙
+                      - heading "510.6.4 Field testing." [level=4] [ref=f10e1793]
+                      - paragraph [ref=f10e1794]: Agency personnel shall have the right to enter onto the property at any reasonable time to conduct field testing to verify the required level of radio coverage.
+          - generic [ref=f10e1796]:
+            - generic [ref=f10e1797]:
+              - img "ICC logo" [ref=f10e1799]
+              - generic [ref=f10e1802]:
+                - paragraph [ref=f10e1803]: Subscribe to the Building Safety Journal
+                - link "Subscribe" [ref=f10e1804] [cursor=pointer]:
+                  - /url: https://www.iccsafe.org/about/periodicals-and-newsroom/subscribe/
+            - list [ref=f10e1806]:
+              - listitem [ref=f10e1807]:
+                - paragraph [ref=f10e1808]: ICC Family of Solutions
+                - list [ref=f10e1809]:
+                  - listitem [ref=f10e1810]:
+                    - link "Link opens www.iccsafe.org in a new tab" [ref=f10e1811] [cursor=pointer]:
+                      - /url: https://www.iccsafe.org/
+                      - img "International Code Council" [ref=f10e1812]
+                  - listitem [ref=f10e1813]:
+                    - link "Link opens www.icc-es.org in a new tab" [ref=f10e1814] [cursor=pointer]:
+                      - /url: https://www.icc-es.org/?__hstc=22899940.a03d9668dbc8b2be4a7a7b71c84bf731.1787655890191.1787809876210.1787810192927.4&__hssc=22899940.3.1787810192927&__hsfp=1cb5933a36e09bbdfc81538866f4e7a9
+                      - img "ICC Evaluation Service" [ref=f10e1815]
+                  - listitem [ref=f10e1816]:
+                    - link "Link opens www.iasonline.org in a new tab" [ref=f10e1817] [cursor=pointer]:
+                      - /url: https://www.iasonline.org/?__hstc=22899940.a03d9668dbc8b2be4a7a7b71c84bf731.1787655890191.1787809876210.1787810192927.4&__hssc=22899940.3.1787810192927&__hsfp=1cb5933a36e09bbdfc81538866f4e7a9
+                      - img "International Accreditation Service" [ref=f10e1818]
+                  - listitem [ref=f10e1819]:
+                    - link "Link opens www.generalcode.com in a new tab" [ref=f10e1820] [cursor=pointer]:
+                      - /url: https://www.generalcode.com/?__hstc=22899940.a03d9668dbc8b2be4a7a7b71c84bf731.1787655890191.1787809876210.1787810192927.4&__hssc=22899940.3.1787810192927&__hsfp=1cb5933a36e09bbdfc81538866f4e7a9
+                      - img "General Code" [ref=f10e1821]
+                  - listitem [ref=f10e1822]:
+                    - link "Link opens skghoshassociates.com in a new tab" [ref=f10e1823] [cursor=pointer]:
+                      - /url: https://skghoshassociates.com/?__hstc=22899940.a03d9668dbc8b2be4a7a7b71c84bf731.1787655890191.1787809876210.1787810192927.4&__hssc=22899940.3.1787810192927&__hsfp=1cb5933a36e09bbdfc81538866f4e7a9
+                      - img "S. K. Ghosh Associates LLC" [ref=f10e1824]
+                  - listitem [ref=f10e1825]:
+                    - link "Link opens www.icc-nta.org in a new tab" [ref=f10e1826] [cursor=pointer]:
+                      - /url: https://www.icc-nta.org/?__hstc=22899940.a03d9668dbc8b2be4a7a7b71c84bf731.1787655890191.1787809876210.1787810192927.4&__hssc=22899940.3.1787810192927&__hsfp=1cb5933a36e09bbdfc81538866f4e7a9
+                      - img "ICC NTA" [ref=f10e1827]
+                  - listitem [ref=f10e1828]:
+                    - link "Link opens www.resilientalliance.org in a new tab" [ref=f10e1829] [cursor=pointer]:
+                      - /url: http://www.resilientalliance.org/?__hstc=22899940.a03d9668dbc8b2be4a7a7b71c84bf731.1787655890191.1787809876210.1787810192927.4&__hssc=22899940.3.1787810192927&__hsfp=1cb5933a36e09bbdfc81538866f4e7a9
+                      - img "Alliance for National & Community Resilience" [ref=f10e1830]
+                  - listitem [ref=f10e1831]:
+                    - link "Link opens www.iccsafe.org in a new tab" [ref=f10e1832] [cursor=pointer]:
+                      - /url: https://www.iccsafe.org/products-and-services/icc-community-development-solutions/
+                      - img "ICC Community Development Solutions" [ref=f10e1833]
+                  - listitem [ref=f10e1834]:
+                    - link "Link opens www.amlegal.com in a new tab" [ref=f10e1835] [cursor=pointer]:
+                      - /url: https://www.amlegal.com/
+                      - img "American Legal Publishing" [ref=f10e1836]
+              - listitem [ref=f10e1837]:
+                - paragraph [ref=f10e1838]: Connect With Us
+                - list [ref=f10e1839]:
+                  - listitem [ref=f10e1840]:
+                    - link "Link opens www.facebook.com in a new tab" [ref=f10e1841] [cursor=pointer]:
+                      - /url: https://www.facebook.com/pages/International-Code-Council/122907857740822
+                      - generic [ref=f10e1842]: 󰈌
+                  - listitem [ref=f10e1843]:
+                    - link "Link opens www.linkedin.com in a new tab" [ref=f10e1844] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/company/31134
+                      - generic [ref=f10e1845]: 󰌻
+                  - listitem [ref=f10e1846]:
+                    - link "Link opens www.youtube.com in a new tab" [ref=f10e1847] [cursor=pointer]:
+                      - /url: https://www.youtube.com/user/ICCMEDIA
+                      - generic [ref=f10e1848]: 󰗃
+                  - listitem [ref=f10e1849]:
+                    - link "Link opens twitter.com in a new tab" [ref=f10e1850] [cursor=pointer]:
+                      - /url: https://twitter.com/IntlCodeCouncil
+                  - listitem [ref=f10e1852]:
+                    - link "Link opens www.flickr.com in a new tab" [ref=f10e1853] [cursor=pointer]:
+                      - /url: https://www.flickr.com/photos/internationalcodecouncil/
+            - list [ref=f10e1856]:
+              - listitem [ref=f10e1857]:
+                - link "Link opens www.iccsafe.org in a new tab" [ref=f10e1858] [cursor=pointer]:
+                  - /url: https://www.iccsafe.org/about/icc-online-privacy-policy/
+                  - text: Privacy Policy
+              - listitem [ref=f10e1859]:
+                - link "Link opens www.iccsafe.org in a new tab" [ref=f10e1860] [cursor=pointer]:
+                  - /url: https://www.iccsafe.org/about/terms-of-use/
+                  - text: Terms of Use
+              - listitem [ref=f10e1861]:
+                - link "Link opens www.iccsafe.org in a new tab" [ref=f10e1862] [cursor=pointer]:
+                  - /url: https://www.iccsafe.org/about/contact-icc/
+                  - text: Contact Us
+              - listitem [ref=f10e1863]:
+                - link "Link opens www.iccsafe.org in a new tab" [ref=f10e1864] [cursor=pointer]:
+                  - /url: https://www.iccsafe.org/content/accessibility/
+                  - text: Accessibility Policy
+            - paragraph [ref=f10e1866]: COPYRIGHT © 2026 INTERNATIONAL CODE COUNCIL, INC. ALL RIGHTS RESERVED.
+      - generic: 󰗖
+      - generic: 󰂜
+    - document: 󰀦 󰋼
