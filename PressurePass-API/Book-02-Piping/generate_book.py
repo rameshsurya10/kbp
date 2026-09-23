@@ -58,6 +58,7 @@ SLUG = "API570-Inspector"
 # manuscript fills in batch by batch.
 CHAPTER_ORDER = [
     "00-front-matter.md",
+    "00b-contents.md",
     "01-exam-decoded.md",
     "02-api570-code-core.md",
     "03-inspection-practice-574.md",

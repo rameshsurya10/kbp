@@ -23,8 +23,7 @@ disproportionate share of every D1.1 Part C exam — plus the specific ways cand
 lose points on those exact lookups even when they land on the right general clause.
 
 As in every chapter in this track: nothing here states what a table, figure, or clause
-*says*. Every entry states where it *lives* and how to *get there fast*, and every real
-location fact carries a `[VERIFY]` tag for confirmation against your own current code copy.
+*says*. Every entry states where it *lives* and how to *get there fast*, and every real location fact should be confirmed against your own current code copy.
 
 ## 11.1 The High-Frequency Lookup List
 

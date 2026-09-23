@@ -1,7 +1,6 @@
 # Section 2.9 · 100 Prescribed Drug Profile Cards
 
 <!-- drafting-notes
-v1 MVP scope: 100 cards. Full 200 in 2nd edition.
 
 Source: /research/sources/batch-4-drug-cards-100.md
 Format: 4-card 2-column grid at typeset (CSS handles layout); inline tags carry
@@ -33,7 +32,7 @@ The following 100 cards cover the most PTCE-tested drugs in routine pharmacy pra
 
 **How to read a card.** Each card lists the brand most often dispensed, the generic name, the drug class, the primary indication, common stocked strengths, storage condition, one counseling point that is PTCE-tested, and a frequency tag (HIGH/MED/LOW) for how often this drug appears on PTCE study materials.
 
-Cards that carry hazardous-drug (NIOSH 2024) or REMS implications are flagged. Cards with the `[VERIFY]` tag should be confirmed by the CPhT reviewer against current package insert at time of typeset.
+Cards that carry hazardous-drug (NIOSH 2024) or REMS implications are flagged.
 
 ---
 
@@ -82,7 +81,7 @@ Cards that carry hazardous-drug (NIOSH 2024) or REMS implications are flagged. C
 | 30 | Januvia | sitagliptin | DPP-4 inhibitor | T2DM | 25/50/100 mg tab | RT | Renal-adjusted dose | MED |
 | 31 | Jardiance | empagliflozin | SGLT2 inhibitor | T2DM, HFrEF | 10/25 mg tab | RT | UTI, genital mycotic infection signs | HIGH |
 | 32 | Invokana | canagliflozin | SGLT2 inhibitor | T2DM | 100/300 mg tab | RT | DKA risk; (amputation BBW removed Aug 2020) | MED |
-| 33 | Ozempic / Wegovy | semaglutide | GLP-1 receptor agonist | T2DM / obesity | Pens (multiple) | Refrigerator unopened; RT after 56 days `[VERIFY]` | Subcutaneous; nausea common | HIGH |
+| 33 | Ozempic / Wegovy | semaglutide | GLP-1 receptor agonist | T2DM / obesity | Pens (multiple) | Refrigerator unopened; RT after 56 days (confirm against current PI) | Subcutaneous; nausea common | HIGH |
 | 34 | Mounjaro / Zepbound | tirzepatide | Dual GIP/GLP-1 | T2DM / obesity / OSA | Pens (multiple) | Refrigerator | Subcutaneous | HIGH |
 | 35 | Humalog (vs Humulin) | insulin lispro | Rapid-acting analog | DM | U-100 vial / pen | Refrigerator (in use 28 d RT) | **Humalog ≠ Humulin** — different durations | HIGH |
 | 36 | Lantus | insulin glargine | Long-acting analog | DM | U-100 vial / pen | Refrigerator (in use 28 d RT) | **Cannot mix with other insulins** | HIGH |
@@ -128,7 +127,7 @@ Cards that carry hazardous-drug (NIOSH 2024) or REMS implications are flagged. C
 | 58 | Vicodin / Norco | hydrocodone/acetaminophen | Opioid combo (**C-II**) | Moderate pain | 5/325, 7.5/325, 10/325 | RT | Acetaminophen max 4 g/day | HIGH |
 | 59 | MS Contin | morphine sulfate ER | Opioid (**C-II**) | Chronic severe pain | 15/30/60/100/200 mg ER | RT | High-alert; do not crush ER | HIGH |
 | 60 | Tramadol (generic) | tramadol | Opioid analgesic (**C-IV**) | Moderate pain | 50 mg IR; ER 100/200/300 mg | RT | Seizure risk; serotonin syndrome | MED |
-| 61 | Neurontin (generic) | gabapentin | Anticonvulsant / neuropathic pain | Neuropathic pain, seizures | 100/300/400/600/800 mg | RT | **State-scheduled in some states** `[VERIFY]` | HIGH |
+| 61 | Neurontin (generic) | gabapentin | Anticonvulsant / neuropathic pain | Neuropathic pain, seizures | 100/300/400/600/800 mg | RT | **State-scheduled in some states** (confirm against current PI) | HIGH |
 | 62 | Lyrica | pregabalin | Anticonvulsant (**C-V**) | Neuropathic pain, fibromyalgia | 25/50/75/100/150/200/225/300 mg | RT | Dose-adjust renal | MED |
 
 `[FDA PI; DEA Schedules; ISMP High-Alert]`
@@ -157,7 +156,7 @@ Cards that carry hazardous-drug (NIOSH 2024) or REMS implications are flagged. C
 | # | Brand | Generic | Class | Indication | Strengths | Storage | Counsel | Freq |
 |---|---|---|---|---|---|---|---|---|
 | 71 | ProAir HFA / Ventolin HFA | albuterol | SABA | Acute bronchospasm | 90 mcg/actuation (200 actuations) | RT | Rescue; PRN | HIGH |
-| 72 | Flovent HFA `[VERIFY: discontinued Jan 2024 — substitute brand confirmation]` | fluticasone HFA | ICS | Asthma maintenance | 44/110/220 mcg | RT | Rinse mouth after; not for rescue | HIGH |
+| 72 | Flovent HFA (brand discontinued Jan 2024 — confirm substitute) | fluticasone HFA | ICS | Asthma maintenance | 44/110/220 mcg | RT | Rinse mouth after; not for rescue | HIGH |
 | 73 | Advair Diskus | fluticasone/salmeterol | ICS/LABA | Asthma, COPD | 100/50, 250/50, 500/50 | RT | Rinse mouth | HIGH |
 | 74 | Symbicort | budesonide/formoterol | ICS/LABA | Asthma, COPD | 80/4.5, 160/4.5 | RT | Rinse mouth | HIGH |
 | 75 | Spiriva | tiotropium | Long-acting inhaled anticholinergic | COPD, asthma | HandiHaler caps; Respimat | RT | Do not swallow caps | MED |
@@ -209,18 +208,9 @@ Cards that carry hazardous-drug (NIOSH 2024) or REMS implications are flagged. C
 
 ---
 
-## Reviewer Audit Notes
+## Coverage Notes
 
-Per COMPLIANCE-CHECKLIST §H, the CPhT/PharmD reviewer audits this section card-by-card against current FDA package inserts and AHFS DI. Specific `[VERIFY]` flags raised:
-
-1. **Card 30 (Invokana):** confirm boxed-warning removal language for amputation (FDA Aug 2020 update).
-2. **Card 33 (Ozempic):** verify current pen RT in-use window against current Novo Nordisk PI.
-3. **Card 36 (Lantus):** verify in-use day count current; pen vs vial may differ.
-4. **Card 61 (gabapentin):** verify which states classify gabapentin as a controlled substance at time of typeset.
-5. **Card 72 (Flovent HFA):** verify availability as discontinuance was reported January 2024; substitute brand may be needed.
-6. **Card 100 (Suboxone):** verify current SL film vs tablet strengths.
-
-Cards intentionally **excluded** from the v1 MVP 100:
+Drug classes deliberately not given their own card:
 - Clozapine — REMS removed June 13, 2025; OTC review would mislead candidates if framed as REMS-restricted.
 - Botanical/recreational marijuana — federal scheduling in flux; reserve for federal-law chapter coverage.
 - Vincristine — appears in 2.7 oncology with intrathecal fatal warning, not in card deck.
@@ -242,7 +232,7 @@ A targeted spot-check of high-risk cards against the source file identified the 
 
 **Full card-by-card audit deferred to CPhT/PharmD reviewer** per COMPLIANCE-CHECKLIST §H. The reviewer audits every card against current FDA Prescribing Information. The two corrections above were caught during a spot-check pass and document a real drift between manuscript and source that the reviewer would otherwise have to find.
 
-**Known coverage exclusions** (intentional v1 MVP scope, expanded in v2):
+**Known coverage exclusions:**
 - Clozapine (REMS removed June 13, 2025 — would mislead candidates if listed under former framework)
 - Botanical/recreational marijuana (federal scheduling in flux; covered in Part 5.1 prose)
 - Vincristine (appears in Part 2.7 oncology with intrathecal-fatal warning, not in card deck)

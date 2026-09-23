@@ -24,8 +24,7 @@ share of every API 1104 Part C exam — plus the specific ways candidates lose p
 those exact lookups even when they land on the right general section.
 
 As in every chapter in this track: nothing here states what a section, table, or figure
-*says*. Every entry states where it *lives* and how to *get there fast*, and every real
-location fact carries a `[VERIFY]` tag for confirmation against your own current code copy.
+*says*. Every entry states where it *lives* and how to *get there fast*, and every real location fact should be confirmed against your own current code copy.
 
 ## 14.1 The High-Frequency Lookup List
 

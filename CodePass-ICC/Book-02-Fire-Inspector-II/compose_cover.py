@@ -52,7 +52,7 @@ CHAR, STEEL, ACCENT = OXBLOOD_DEEP, OXBLOOD_MID, GOLD
 
 # ---- KDP geometry (px @ 300 DPI), 6x9, white paper ----
 DPI = 300
-PAGE_COUNT = 517                       # VERIFIED: output/CodePass-FireInspectorII-KDP.pdf (publish edition, [VERIFY] tags stripped)
+PAGE_COUNT = 518                       # VERIFIED: output/CodePass-FireInspectorII-KDP.pdf (publish edition, [VERIFY] tags stripped)
 SPINE_IN = PAGE_COUNT * 0.002252       # white paper: in/page
 PANEL_PX = round(6.125 * DPI)          # trim 6in + one 0.125in outer bleed = 1838
 SPINE_PX = round(SPINE_IN * DPI)

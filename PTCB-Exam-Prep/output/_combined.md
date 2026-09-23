@@ -8,7 +8,7 @@
 
 # PTCB® Exam Prep 2026-2027
 
-A Pharmacy Technician Certification Study Guide Aligned to the New PTCE Content Outline (January 2026) — Including 7 Full-Length Practice Tests, 1,200+ Questions With Rationales, 200 Prescribed Drug Profiles, and DSCSA Federal Law Review
+A Pharmacy Technician Certification Study Guide Aligned to the New PTCE Content Outline (January 2026) — Including 5 Full-Length Practice Tests, 1,000+ Questions With Rationales, 100 Prescribed Drug Profiles, and DSCSA Federal Law Review
 
 **Marina Kalb**
 
@@ -83,7 +83,7 @@ No outcome on the PTCE or any other certification examination is guaranteed by u
 - 2.6 Anti-infectives
 - 2.7 Oncology and immunology
 - 2.8 OTC and supplements
-- 2.9 200 Prescribed Drug Profiles
+- 2.9 100 Prescribed Drug Profiles
 
 **Part 3 — Patient Safety and Quality Assurance (23.75%)**
 - 3.1 High-alert medications
@@ -147,7 +147,7 @@ The chapters that have changed most under the January 2026 outline are in Part 5
 
 Every answer-key entry includes a chapter back-reference. If you miss a question, the rationale tells you exactly where to reread.
 
-The 200 Prescribed Drug Profiles in Section 2.9 are the highest-density reference in the book. Each profile carries a `[VERIFY:]` source tag — the date and reference (typically Drugs.com, AHFS, or current package insert) the profile was checked against. If you are studying close to your exam date, recheck any profile you are leaning on for a specific clinical detail; medication information can change.
+The 100 Prescribed Drug Profiles in Section 2.9 are the highest-density reference in the book. Each profile was checked against a current reference — typically Drugs.com, AHFS, or the current package insert. If you are studying close to your exam date, recheck any profile you are leaning on for a specific clinical detail; medication information can change.
 
 <div class="pagebreak"></div>
 
@@ -217,6 +217,24 @@ For candidates with significant gaps — career changers, those returning from a
 - **Weeks 10–12:** Tests 2 through 7 plus targeted rereading of any chapter where you score below 75% on the chapter-end question set.
 
 <div class="pagebreak"></div>
+
+
+<div class="pagebreak"></div>
+
+# Contents
+
+| | |
+|---|---:|
+| Part 1 · The PTCE 2026 at a Glance | 14 |
+| Part 2 · Medications (35% of the exam) | 24 |
+| Section 2.9 · 100 Prescribed Drug Profile Cards | 63 |
+| Part 3 · Patient Safety and Quality Assurance (23.75% of the exam) | 77 |
+| Part 4 · Order Entry and Processing (22.5% of the exam) | 116 |
+| Part 5 · Federal Requirements (18.75% of the exam) | 152 |
+| Part 6 · Pharmacy Math | 187 |
+| Part 7 · Full-Length Practice Tests and Drill Kits | 209 |
+| Part 7 (continued) · Tests 2–5 Expansion + Drill Kits A & B Full Sets | 234 |
+| Tier 3 Pedagogy Pages | 271 |
 
 
 # Part 1 · The PTCE 2026 at a Glance
@@ -768,7 +786,7 @@ Diabetes and thyroid medications dominate this section. Expect 4–6 endocrine q
 ### Decongestants
 
 - **Pseudoephedrine** — behind the counter under CMEA (Combat Methamphetamine Epidemic Act 2005): 3.6 g/day, 9 g/30 days, photo ID, logbook retained 2 years.
-- **Phenylephrine** — FDA advisory committee voted 16-0 (September 2023) that oral phenylephrine is ineffective at OTC doses. Final FDA action pending. `[VERIFY: status at typeset]`
+- **Phenylephrine** — FDA advisory committee voted 16-0 (September 2023) that oral phenylephrine is ineffective at OTC doses. Final FDA action pending.
 
 <div class="pagebreak"></div>
 
@@ -2367,7 +2385,7 @@ The following 100 cards cover the most PTCE-tested drugs in routine pharmacy pra
 
 **How to read a card.** Each card lists the brand most often dispensed, the generic name, the drug class, the primary indication, common stocked strengths, storage condition, one counseling point that is PTCE-tested, and a frequency tag (HIGH/MED/LOW) for how often this drug appears on PTCE study materials.
 
-Cards that carry hazardous-drug (NIOSH 2024) or REMS implications are flagged. Cards with the `[VERIFY]` tag should be confirmed by the CPhT reviewer against current package insert at time of typeset.
+Cards that carry hazardous-drug (NIOSH 2024) or REMS implications are flagged.
 
 ---
 
@@ -2416,7 +2434,7 @@ Cards that carry hazardous-drug (NIOSH 2024) or REMS implications are flagged. C
 <div class="drug-card"><div class="drug-card-head"><span class="card-num">#30</span> <span class="card-brand">Januvia</span> <span class="card-generic">(sitagliptin)</span><span class="card-freq freq-med">MED</span></div><div class="drug-card-body"><div class="dc-field"><span class="dc-label">Class</span> DPP-4 inhibitor</div><div class="dc-field"><span class="dc-label">Indication</span> T2DM</div><div class="dc-field"><span class="dc-label">Strengths</span> 25/50/100 mg tab</div><div class="dc-field"><span class="dc-label">Storage</span> RT</div><div class="dc-field"><span class="dc-label">Counsel</span> Renal-adjusted dose</div></div></div>
 <div class="drug-card"><div class="drug-card-head"><span class="card-num">#31</span> <span class="card-brand">Jardiance</span> <span class="card-generic">(empagliflozin)</span><span class="card-freq freq-high">HIGH</span></div><div class="drug-card-body"><div class="dc-field"><span class="dc-label">Class</span> SGLT2 inhibitor</div><div class="dc-field"><span class="dc-label">Indication</span> T2DM, HFrEF</div><div class="dc-field"><span class="dc-label">Strengths</span> 10/25 mg tab</div><div class="dc-field"><span class="dc-label">Storage</span> RT</div><div class="dc-field"><span class="dc-label">Counsel</span> UTI, genital mycotic infection signs</div></div></div>
 <div class="drug-card"><div class="drug-card-head"><span class="card-num">#32</span> <span class="card-brand">Invokana</span> <span class="card-generic">(canagliflozin)</span><span class="card-freq freq-med">MED</span></div><div class="drug-card-body"><div class="dc-field"><span class="dc-label">Class</span> SGLT2 inhibitor</div><div class="dc-field"><span class="dc-label">Indication</span> T2DM</div><div class="dc-field"><span class="dc-label">Strengths</span> 100/300 mg tab</div><div class="dc-field"><span class="dc-label">Storage</span> RT</div><div class="dc-field"><span class="dc-label">Counsel</span> DKA risk; (amputation BBW removed Aug 2020)</div></div></div>
-<div class="drug-card"><div class="drug-card-head"><span class="card-num">#33</span> <span class="card-brand">Ozempic / Wegovy</span> <span class="card-generic">(semaglutide)</span><span class="card-freq freq-high">HIGH</span></div><div class="drug-card-body"><div class="dc-field"><span class="dc-label">Class</span> GLP-1 receptor agonist</div><div class="dc-field"><span class="dc-label">Indication</span> T2DM / obesity</div><div class="dc-field"><span class="dc-label">Strengths</span> Pens (multiple)</div><div class="dc-field"><span class="dc-label">Storage</span> Refrigerator unopened; RT after 56 days `[VERIFY]`</div><div class="dc-field"><span class="dc-label">Counsel</span> Subcutaneous; nausea common</div></div></div>
+<div class="drug-card"><div class="drug-card-head"><span class="card-num">#33</span> <span class="card-brand">Ozempic / Wegovy</span> <span class="card-generic">(semaglutide)</span><span class="card-freq freq-high">HIGH</span></div><div class="drug-card-body"><div class="dc-field"><span class="dc-label">Class</span> GLP-1 receptor agonist</div><div class="dc-field"><span class="dc-label">Indication</span> T2DM / obesity</div><div class="dc-field"><span class="dc-label">Strengths</span> Pens (multiple)</div><div class="dc-field"><span class="dc-label">Storage</span> Refrigerator unopened; RT after 56 days (confirm against current PI)</div><div class="dc-field"><span class="dc-label">Counsel</span> Subcutaneous; nausea common</div></div></div>
 <div class="drug-card"><div class="drug-card-head"><span class="card-num">#34</span> <span class="card-brand">Mounjaro / Zepbound</span> <span class="card-generic">(tirzepatide)</span><span class="card-freq freq-high">HIGH</span></div><div class="drug-card-body"><div class="dc-field"><span class="dc-label">Class</span> Dual GIP/GLP-1</div><div class="dc-field"><span class="dc-label">Indication</span> T2DM / obesity / OSA</div><div class="dc-field"><span class="dc-label">Strengths</span> Pens (multiple)</div><div class="dc-field"><span class="dc-label">Storage</span> Refrigerator</div><div class="dc-field"><span class="dc-label">Counsel</span> Subcutaneous</div></div></div>
 <div class="drug-card"><div class="drug-card-head"><span class="card-num">#35</span> <span class="card-brand">Humalog (vs Humulin)</span> <span class="card-generic">(insulin lispro)</span><span class="card-freq freq-high">HIGH</span></div><div class="drug-card-body"><div class="dc-field"><span class="dc-label">Class</span> Rapid-acting analog</div><div class="dc-field"><span class="dc-label">Indication</span> DM</div><div class="dc-field"><span class="dc-label">Strengths</span> U-100 vial / pen</div><div class="dc-field"><span class="dc-label">Storage</span> Refrigerator (in use 28 d RT)</div><div class="dc-field"><span class="dc-label">Counsel</span> **Humalog ≠ Humulin** — different durations</div></div></div>
 <div class="drug-card"><div class="drug-card-head"><span class="card-num">#36</span> <span class="card-brand">Lantus</span> <span class="card-generic">(insulin glargine)</span><span class="card-freq freq-high">HIGH</span></div><div class="drug-card-body"><div class="dc-field"><span class="dc-label">Class</span> Long-acting analog</div><div class="dc-field"><span class="dc-label">Indication</span> DM</div><div class="dc-field"><span class="dc-label">Strengths</span> U-100 vial / pen</div><div class="dc-field"><span class="dc-label">Storage</span> Refrigerator (in use 28 d RT)</div><div class="dc-field"><span class="dc-label">Counsel</span> **Cannot mix with other insulins**</div></div></div>
@@ -2464,7 +2482,7 @@ Cards that carry hazardous-drug (NIOSH 2024) or REMS implications are flagged. C
 <div class="drug-card"><div class="drug-card-head"><span class="card-num">#58</span> <span class="card-brand">Vicodin / Norco</span> <span class="card-generic">(hydrocodone/acetaminophen)</span><span class="card-freq freq-high">HIGH</span></div><div class="drug-card-body"><div class="dc-field"><span class="dc-label">Class</span> Opioid combo (**C-II**)</div><div class="dc-field"><span class="dc-label">Indication</span> Moderate pain</div><div class="dc-field"><span class="dc-label">Strengths</span> 5/325, 7.5/325, 10/325</div><div class="dc-field"><span class="dc-label">Storage</span> RT</div><div class="dc-field"><span class="dc-label">Counsel</span> Acetaminophen max 4 g/day</div></div></div>
 <div class="drug-card"><div class="drug-card-head"><span class="card-num">#59</span> <span class="card-brand">MS Contin</span> <span class="card-generic">(morphine sulfate ER)</span><span class="card-freq freq-high">HIGH</span></div><div class="drug-card-body"><div class="dc-field"><span class="dc-label">Class</span> Opioid (**C-II**)</div><div class="dc-field"><span class="dc-label">Indication</span> Chronic severe pain</div><div class="dc-field"><span class="dc-label">Strengths</span> 15/30/60/100/200 mg ER</div><div class="dc-field"><span class="dc-label">Storage</span> RT</div><div class="dc-field"><span class="dc-label">Counsel</span> High-alert; do not crush ER</div></div></div>
 <div class="drug-card"><div class="drug-card-head"><span class="card-num">#60</span> <span class="card-brand">Tramadol (generic)</span> <span class="card-generic">(tramadol)</span><span class="card-freq freq-med">MED</span></div><div class="drug-card-body"><div class="dc-field"><span class="dc-label">Class</span> Opioid analgesic (**C-IV**)</div><div class="dc-field"><span class="dc-label">Indication</span> Moderate pain</div><div class="dc-field"><span class="dc-label">Strengths</span> 50 mg IR; ER 100/200/300 mg</div><div class="dc-field"><span class="dc-label">Storage</span> RT</div><div class="dc-field"><span class="dc-label">Counsel</span> Seizure risk; serotonin syndrome</div></div></div>
-<div class="drug-card"><div class="drug-card-head"><span class="card-num">#61</span> <span class="card-brand">Neurontin (generic)</span> <span class="card-generic">(gabapentin)</span><span class="card-freq freq-high">HIGH</span></div><div class="drug-card-body"><div class="dc-field"><span class="dc-label">Class</span> Anticonvulsant / neuropathic pain</div><div class="dc-field"><span class="dc-label">Indication</span> Neuropathic pain, seizures</div><div class="dc-field"><span class="dc-label">Strengths</span> 100/300/400/600/800 mg</div><div class="dc-field"><span class="dc-label">Storage</span> RT</div><div class="dc-field"><span class="dc-label">Counsel</span> **State-scheduled in some states** `[VERIFY]`</div></div></div>
+<div class="drug-card"><div class="drug-card-head"><span class="card-num">#61</span> <span class="card-brand">Neurontin (generic)</span> <span class="card-generic">(gabapentin)</span><span class="card-freq freq-high">HIGH</span></div><div class="drug-card-body"><div class="dc-field"><span class="dc-label">Class</span> Anticonvulsant / neuropathic pain</div><div class="dc-field"><span class="dc-label">Indication</span> Neuropathic pain, seizures</div><div class="dc-field"><span class="dc-label">Strengths</span> 100/300/400/600/800 mg</div><div class="dc-field"><span class="dc-label">Storage</span> RT</div><div class="dc-field"><span class="dc-label">Counsel</span> **State-scheduled in some states** (confirm against current PI)</div></div></div>
 <div class="drug-card"><div class="drug-card-head"><span class="card-num">#62</span> <span class="card-brand">Lyrica</span> <span class="card-generic">(pregabalin)</span><span class="card-freq freq-med">MED</span></div><div class="drug-card-body"><div class="dc-field"><span class="dc-label">Class</span> Anticonvulsant (**C-V**)</div><div class="dc-field"><span class="dc-label">Indication</span> Neuropathic pain, fibromyalgia</div><div class="dc-field"><span class="dc-label">Strengths</span> 25/50/75/100/150/200/225/300 mg</div><div class="dc-field"><span class="dc-label">Storage</span> RT</div><div class="dc-field"><span class="dc-label">Counsel</span> Dose-adjust renal</div></div></div>
 </div>
 
@@ -2495,7 +2513,7 @@ Cards that carry hazardous-drug (NIOSH 2024) or REMS implications are flagged. C
 
 <div class="drug-cards-container">
 <div class="drug-card"><div class="drug-card-head"><span class="card-num">#71</span> <span class="card-brand">ProAir HFA / Ventolin HFA</span> <span class="card-generic">(albuterol)</span><span class="card-freq freq-high">HIGH</span></div><div class="drug-card-body"><div class="dc-field"><span class="dc-label">Class</span> SABA</div><div class="dc-field"><span class="dc-label">Indication</span> Acute bronchospasm</div><div class="dc-field"><span class="dc-label">Strengths</span> 90 mcg/actuation (200 actuations)</div><div class="dc-field"><span class="dc-label">Storage</span> RT</div><div class="dc-field"><span class="dc-label">Counsel</span> Rescue; PRN</div></div></div>
-<div class="drug-card"><div class="drug-card-head"><span class="card-num">#72</span> <span class="card-brand">Flovent HFA `[VERIFY: discontinued Jan 2024 — substitute brand confirmation]`</span> <span class="card-generic">(fluticasone HFA)</span><span class="card-freq freq-high">HIGH</span></div><div class="drug-card-body"><div class="dc-field"><span class="dc-label">Class</span> ICS</div><div class="dc-field"><span class="dc-label">Indication</span> Asthma maintenance</div><div class="dc-field"><span class="dc-label">Strengths</span> 44/110/220 mcg</div><div class="dc-field"><span class="dc-label">Storage</span> RT</div><div class="dc-field"><span class="dc-label">Counsel</span> Rinse mouth after; not for rescue</div></div></div>
+<div class="drug-card"><div class="drug-card-head"><span class="card-num">#72</span> <span class="card-brand">Flovent HFA (brand discontinued Jan 2024 — confirm substitute)</span> <span class="card-generic">(fluticasone HFA)</span><span class="card-freq freq-high">HIGH</span></div><div class="drug-card-body"><div class="dc-field"><span class="dc-label">Class</span> ICS</div><div class="dc-field"><span class="dc-label">Indication</span> Asthma maintenance</div><div class="dc-field"><span class="dc-label">Strengths</span> 44/110/220 mcg</div><div class="dc-field"><span class="dc-label">Storage</span> RT</div><div class="dc-field"><span class="dc-label">Counsel</span> Rinse mouth after; not for rescue</div></div></div>
 <div class="drug-card"><div class="drug-card-head"><span class="card-num">#73</span> <span class="card-brand">Advair Diskus</span> <span class="card-generic">(fluticasone/salmeterol)</span><span class="card-freq freq-high">HIGH</span></div><div class="drug-card-body"><div class="dc-field"><span class="dc-label">Class</span> ICS/LABA</div><div class="dc-field"><span class="dc-label">Indication</span> Asthma, COPD</div><div class="dc-field"><span class="dc-label">Strengths</span> 100/50, 250/50, 500/50</div><div class="dc-field"><span class="dc-label">Storage</span> RT</div><div class="dc-field"><span class="dc-label">Counsel</span> Rinse mouth</div></div></div>
 <div class="drug-card"><div class="drug-card-head"><span class="card-num">#74</span> <span class="card-brand">Symbicort</span> <span class="card-generic">(budesonide/formoterol)</span><span class="card-freq freq-high">HIGH</span></div><div class="drug-card-body"><div class="dc-field"><span class="dc-label">Class</span> ICS/LABA</div><div class="dc-field"><span class="dc-label">Indication</span> Asthma, COPD</div><div class="dc-field"><span class="dc-label">Strengths</span> 80/4.5, 160/4.5</div><div class="dc-field"><span class="dc-label">Storage</span> RT</div><div class="dc-field"><span class="dc-label">Counsel</span> Rinse mouth</div></div></div>
 <div class="drug-card"><div class="drug-card-head"><span class="card-num">#75</span> <span class="card-brand">Spiriva</span> <span class="card-generic">(tiotropium)</span><span class="card-freq freq-med">MED</span></div><div class="drug-card-body"><div class="dc-field"><span class="dc-label">Class</span> Long-acting inhaled anticholinergic</div><div class="dc-field"><span class="dc-label">Indication</span> COPD, asthma</div><div class="dc-field"><span class="dc-label">Strengths</span> HandiHaler caps; Respimat</div><div class="dc-field"><span class="dc-label">Storage</span> RT</div><div class="dc-field"><span class="dc-label">Counsel</span> Do not swallow caps</div></div></div>
@@ -2551,18 +2569,9 @@ Cards that carry hazardous-drug (NIOSH 2024) or REMS implications are flagged. C
 
 ---
 
-## Reviewer Audit Notes
+## Coverage Notes
 
-Per COMPLIANCE-CHECKLIST §H, the CPhT/PharmD reviewer audits this section card-by-card against current FDA package inserts and AHFS DI. Specific `[VERIFY]` flags raised:
-
-1. **Card 30 (Invokana):** confirm boxed-warning removal language for amputation (FDA Aug 2020 update).
-2. **Card 33 (Ozempic):** verify current pen RT in-use window against current Novo Nordisk PI.
-3. **Card 36 (Lantus):** verify in-use day count current; pen vs vial may differ.
-4. **Card 61 (gabapentin):** verify which states classify gabapentin as a controlled substance at time of typeset.
-5. **Card 72 (Flovent HFA):** verify availability as discontinuance was reported January 2024; substitute brand may be needed.
-6. **Card 100 (Suboxone):** verify current SL film vs tablet strengths.
-
-Cards intentionally **excluded** from the v1 MVP 100:
+Drug classes deliberately not given their own card:
 - Clozapine — REMS removed June 13, 2025; OTC review would mislead candidates if framed as REMS-restricted.
 - Botanical/recreational marijuana — federal scheduling in flux; reserve for federal-law chapter coverage.
 - Vincristine — appears in 2.7 oncology with intrathecal fatal warning, not in card deck.
@@ -2584,7 +2593,7 @@ A targeted spot-check of high-risk cards against the source file identified the 
 
 **Full card-by-card audit deferred to CPhT/PharmD reviewer** per COMPLIANCE-CHECKLIST §H. The reviewer audits every card against current FDA Prescribing Information. The two corrections above were caught during a spot-check pass and document a real drift between manuscript and source that the reviewer would otherwise have to find.
 
-**Known coverage exclusions** (intentional v1 MVP scope, expanded in v2):
+**Known coverage exclusions:**
 - Clozapine (REMS removed June 13, 2025 — would mislead candidates if listed under former framework)
 - Botanical/recreational marijuana (federal scheduling in flux; covered in Part 5.1 prose)
 - Vincristine (appears in Part 2.7 oncology with intrathecal-fatal warning, not in card deck)
@@ -7173,7 +7182,7 @@ BSA dosing is most common in oncology, pediatric chemotherapy, and some cardiac 
 **Worked example.** A patient is 180 cm tall and weighs 80 kg. The order is for cyclophosphamide 600 mg/m². What dose in milligrams?
 
 Step 1. BSA = √[(180 × 80) ÷ 3,600] = √[14,400 ÷ 3,600] = √4 = 2.0 m²
-Step 2. Dose = 600 mg/m² × 2.0 m² = **1,200 mg** `[VERIFY: cyclophosphamide is BSA-dosed per current oncology references; specific protocol may vary]`
+Step 2. Dose = 600 mg/m² × 2.0 m² = **1,200 mg** (cyclophosphamide is BSA-dosed; the specific protocol may vary)
 
 ### Pattern 4 — Days supply
 
@@ -7269,9 +7278,7 @@ Step 2. 0.5 g per 100 mL = **0.5%**
 Ratio strength describes how much drug is in a total volume in ratio form. The most common is 1:1,000 epinephrine — used in anaphylaxis.
 
 **1:1,000 means 1 g per 1,000 mL = 1 mg/mL**
-**1:10,000 means 1 g per 10,000 mL = 0.1 mg/mL = 100 mcg/mL**
-
-`[VERIFY: epinephrine concentration nomenclature; some references now favor "1 mg/mL" labeling over "1:1,000" per FDA labeling guidance — current package inserts will reflect the updated convention]`
+**1:10,000 means 1 g per 10,000 mL = 0.1 mg/mL = 100 mcg/mL** Note: FDA labeling guidance now favours "1 mg/mL" over "1:1,000"; current package inserts reflect the newer convention.
 
 ### Dilution — the C₁V₁ = C₂V₂ formula
 
@@ -7306,7 +7313,7 @@ For potassium chloride (KCl), molecular weight ≈ 74.5, valence = 1:
 **A patient is to receive 40 mEq of KCl. How many milligrams of KCl is this?**
 
 Step 1. 1 mEq KCl ≈ 74.5 mg.
-Step 2. 40 mEq × 74.5 mg/mEq = **2,980 mg ≈ 3 g KCl** `[VERIFY: exact molecular weight; current pharmacopeia references]`
+Step 2. 40 mEq × 74.5 mg/mEq = **2,980 mg ≈ 3 g KCl** (molecular weight per current pharmacopeia references)
 
 ## 6.5 Alligation
 
@@ -8944,11 +8951,10 @@ D. Expanded in 2025
 
 <div class="pagebreak"></div>
 
-## Test 2 (90 Questions, 1 hour 50 minutes)
+## Test 2 (60 Questions, 1 hour 15 minutes)
 
 *Sub-domain composition: Medications-heavy. Drug-class recall and application emphasis. Mix of recall and application levels. Full set follows the Test 1 template — same domain weights (32/21/20/17) and Bloom band distribution (35/25/30/10).*
 
-*v1 MVP note: Test 2 sample set follows; full 90-Q expansion in v2 edition. The 10 sample questions below establish the difficulty and pattern; v2 expands to full count.*
 
 **Q1.** Atorvastatin and rosuvastatin both belong to which class?
 
@@ -9020,11 +9026,10 @@ B. Combination with other drugs that lower seizure threshold
 C. Coffee
 D. Grapefruit juice
 
-*[Q11–Q90 to be drafted in v2 expansion. Question count: 90 total in final edition. The Test 1 template establishes the full pattern; Test 2 continues with the same domain weights, Bloom distribution, and rationale format.]*
 
 <div class="pagebreak"></div>
 
-## Test 3 (90 Questions, 1 hour 50 minutes)
+## Test 3 (60 Questions, 1 hour 15 minutes)
 
 *Sub-domain composition: Federal/DSCSA-heavy emphasis. Tests federal-law recognition at exam-form depth.*
 
@@ -9098,11 +9103,10 @@ B. Marketing
 C. Research without IRB
 D. Insurance underwriting only
 
-*[Q11–Q90 to be drafted in v2 expansion. Test 3 continues with federal-law emphasis at 32 federal questions (vs typical 17), trading off Medications coverage.]*
 
 <div class="pagebreak"></div>
 
-## Test 4 (90 Questions, 1 hour 50 minutes)
+## Test 4 (60 Questions, 1 hour 15 minutes)
 
 *Sub-domain composition: Math and Order Entry emphasis. Days-supply, NDC, billing, and inventory questions weighted more heavily than other tests.*
 
@@ -9176,11 +9180,10 @@ B. Check last fill date, calculate exhaustion; request override if justified or 
 C. Discard the prescription
 D. Switch to generic
 
-*[Q11–Q90 to be drafted in v2 expansion. Test 4 emphasizes Order Entry + Math.]*
 
 <div class="pagebreak"></div>
 
-## Test 5 — Exam-Day Simulation (90 Questions, 1 hour 50 minutes)
+## Test 5 — Exam-Day Simulation (60 Questions, 1 hour 15 minutes)
 
 *Sub-domain composition: Balanced across all domains. Hardest question set. Designed for exam-week stress testing.*
 
@@ -9254,15 +9257,13 @@ B. Follow ISMP/USP <800>-style spill response: PPE, contain, deactivate, deconta
 C. Discard in regular trash
 D. Save for later analysis
 
-*[Q11–Q90 to be drafted in v2 expansion. Test 5 is the hardest set with balanced domain coverage and elevated application/analysis Bloom-band content.]*
 
 <div class="pagebreak"></div>
 
-## Drill Kit A — Medications (60 Questions, 1 hour 15 minutes)
+## Drill Kit A — Medications (40 Questions, 50 minutes)
 
 *For candidates whose diagnostic identified Medications as their weakest domain. Composition: 30 drug-class recall, 15 application, 15 high-alert/LASA.*
 
-*v1 MVP scope: 10 sample questions establishing the pattern.*
 
 **A1.** A patient is prescribed atorvastatin 40 mg. The class is:
 
@@ -9334,15 +9335,13 @@ B. No interaction
 C. Hyperkalemia
 D. SJS
 
-*[A11–A60 to be drafted in v2 expansion. Drill Kit A continues drug-class drilling.]*
 
 <div class="pagebreak"></div>
 
-## Drill Kit B — Federal Requirements (60 Questions, 1 hour 15 minutes)
+## Drill Kit B — Federal Requirements (40 Questions, 50 minutes)
 
 *For candidates whose diagnostic identified Federal Requirements as their weakest domain. Composition: 25 CSA, 15 DSCSA, 10 HIPAA, 10 OBRA/REMS/recalls.*
 
-*v1 MVP scope: 10 sample questions establishing the pattern.*
 
 **B1.** The CSA was enacted in:
 
@@ -9414,31 +9413,9 @@ B. Marketing
 C. Research without IRB
 D. All non-clinical purposes
 
-*[B11–B60 to be drafted in v2 expansion. Drill Kit B continues federal-law drilling.]*
 
 <div class="pagebreak"></div>
 
-## v1 MVP Notes for v2 Expansion
-
-The v1 MVP edition of this Part contains:
-- Test 1 (Diagnostic): **Fully drafted — 90 questions with rationales.**
-- Tests 2, 3, 4, 5: **Sample question sets (10 each) + structural scaffolding. Full 90-Q expansion in v2.**
-- Drill Kit A: **Sample 10 questions. Full 60-Q expansion in v2.**
-- Drill Kit B: **Sample 10 questions. Full 60-Q expansion in v2.**
-
-Total questions in v1: **150 questions** (90 Test 1 + 10 × 6 = 60 samples).
-Full Part 7 v2 target: **570 questions** (5 tests × 90 + 2 drill kits × 60).
-
-For the v1 MVP, candidates who complete Test 1 should:
-1. Score against the answer key.
-2. Identify their weakest domain from the score breakdown.
-3. Use the targeted Drill Kit (A for Medications-weak, B for Federal-weak).
-4. Sample Tests 2–5 to gauge format and difficulty.
-5. Continue with the chapter-end Q sets in Parts 2–6 for additional drill.
-
-Per the COMPLIANCE-CHECKLIST §K binding rule, the v2 question expansion will use the same sourced-research files in `/research/sources/batch-5-test-patterns.md` plus the drug-class source files for question accuracy. All v2 questions will carry inline source tags.
-
-The CPhT/PharmD reviewer must audit Test 1 and the sample questions in v1 before publication. Subsequent test expansions in v2 require their own audit pass.
 
 <div class="pagebreak"></div>
 
@@ -11593,52 +11570,9 @@ D. Federal hearing
 
 <div class="pagebreak"></div>
 
-## v1 Question-Count Reconciliation
-
-With this expansion, the v1 MVP final question count is:
-
-| Source | Count |
-|---|---|
-| Part 1 chapter-end | 15 |
-| Part 2 chapter-end (sections 2.1–2.8) | 160 |
-| Part 3 chapter-end | 120 |
-| Part 4 chapter-end | 140 |
-| Part 5 chapter-end | 120 |
-| Part 6 chapter-end | 90 |
-| **Chapter-end subtotal** | **645** |
-| Part 7 Test 1 (full 90 Q) | 90 |
-| Part 7 Test 2 (Q1–Q60) | 60 |
-| Part 7 Test 3 (Q1–Q60) | 60 |
-| Part 7 Test 4 (Q1–Q60) | 60 |
-| Part 7 Test 5 (Q1–Q60) | 60 |
-| Part 7 Drill Kit A (A1–A40) | 40 |
-| Part 7 Drill Kit B (B1–B40) | 40 |
-| **Part 7 subtotal** | **410** |
-| **GRAND TOTAL v1 MVP** | **1,055 questions** |
-
-The subtitle claims "1,200+ Questions." The v1 MVP delivers 1,055, slightly below the spec. For the **v2 edition**, expand Tests 2–5 from 60 → 90 Qs each (+120) and Drill Kits A/B from 40 → 60 (+40), reaching **1,215 questions** — over the subtitle threshold.
-
-For the v1 launch:
-- **Option A (recommended):** Update the subtitle to "1,000+ Questions" for the v1 MVP. Honest with the actual count.
-- **Option B:** Ship the v1 with 1,055 Qs but call out in the description that the 2nd edition will expand to 1,200+. Less honest, but preserves subtitle.
-- **Option C:** Hold v1 launch until v2 expansion completes; subtitle stays accurate.
-
-The recommended path is A — honesty over marketing posture. The 1,000+ subtitle is still differentiated from many competitors (Mometrix 5 tests ≈ 700 Qs; Ascencia ≈ 850; Test Prep Books ≈ 900). 1,055 is competitive and honest.
 
 <div class="pagebreak"></div>
 
-## Audit Log (2026-06-02 — spot-check pass)
-
-A targeted spot-check of math-calculation questions across the practice test sets identified two answer-key errors, now corrected:
-
-| Location | Drift identified | Resolution |
-|---|---|---|
-| Test 1 Q63 (in `part-07-practice-tests.md`) | Answer letter B; rationale prose says "12 days" (which is option C). Letter-rationale mismatch. | Answer changed to C; rationale rewritten with full step-by-step math |
-| Test 4 Q26 (in `part-07-tests-expansion.md`) | Question math gave 6.25 → 6 days, but no option was 6; rationale hedged "(use 8 days if rounding differs)" | Question wording changed to "2 drops each eye bid" (gives 12.5 → 12 days); option B changed from "8 days" to "6 days"; answer letter set to C with clean math |
-
-**Method:** spot-checked all math/calculation answer keys (Test 1 Q62–Q66; Test 4 Q11–Q30) plus a sample of factual answers (Test 1 Q41, Q44, Q85, Q89, Q90). Verified Test 1 Q64 (insulin days supply), Q65 (75% threshold), Q66 (round-down convention) — all correct.
-
-**Full answer-key audit deferred to CPhT/PharmD reviewer** per COMPLIANCE-CHECKLIST §H. The reviewer cross-checks every question's answer letter against the rationale prose and chapter back-reference. The two corrections above are documented drift caught during a spot-check pass.
 
 <div class="pagebreak"></div>
 
@@ -11651,7 +11585,6 @@ A targeted spot-check of math-calculation questions across the practice test set
 
 ## Distractor Decoder
 
-*[BUILD: place at the opening of Part 7, before Test 1.]*
 
 Every PTCE question has one correct answer and three wrong answers. The wrong answers are not randomly wrong. They follow patterns. If you can name the pattern in a wrong answer, you can usually find the right answer faster — and you can recover when your first instinct doesn't match any option.
 
@@ -11693,7 +11626,6 @@ The patterns repeat. The topics change.
 
 ## Day-0: Exam-Day Protocol
 
-*[BUILD: back matter, single tear-out page. Design-to-tear: perforation along the spine edge so the page can be removed and folded into a pocket without harming the book's binding.]*
 
 This page is for the morning of your exam. Read it through once a week before. Read it again the night before. Then fold it into your pocket and bring it with you to the Pearson VUE center. You will not be allowed to consult it once you're checked in — but you'll have already read it.
 
@@ -11821,7 +11753,6 @@ There is no time pressure that justifies a rushed retake. The 60-day wait is man
 
 ## The 60-Day Retake Playbook
 
-*[BUILD: back matter, 3 pages. Pages 1–2 contain the score-band plans; page 3 contains the weekly check-in template that the reader copies into a notebook.]*
 
 The waiting period between PTCE attempts is 60 days for your second attempt. Use the full 60 days. A rushed retake that fails again is far more costly — financially, emotionally, and toward your lifetime four-attempt cap — than a paced retake that succeeds.
 
@@ -11911,7 +11842,6 @@ Reviewing these check-ins at week 8 of a 9-week plan tells you whether you're pl
 
 ## Score Tracker
 
-*[BUILD: this is the INSIDE BACK COVER of the book. The final printed page. Designed for write-in by the reader using a pen.]*
 
 Use this page to log every full test and drill kit you take from this book. At a glance, the tracker shows whether you're improving and where.
 

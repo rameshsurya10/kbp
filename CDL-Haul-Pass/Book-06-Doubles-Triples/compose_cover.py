@@ -17,6 +17,9 @@ NOTE: spine width uses PAGE_COUNT. Recompute from the final interior (post
 from pathlib import Path
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
+import sys as _sys, pathlib as _pl
+_sys.path.insert(0, str(_pl.Path(__file__).resolve().parents[2]))
+from cover_grad import adaptive_top_alpha
 
 ROOT = Path(__file__).parent
 OUT = ROOT / "output"
@@ -31,7 +34,7 @@ MUTED = (163, 154, 184)
 
 # ---- KDP geometry (px @ 300 DPI), 6x9, white paper ----
 DPI = 300
-PAGE_COUNT = 128                       # from built interior CDL-Doubles-KDP.pdf (2026-06-24, TNR + per-line options)
+PAGE_COUNT = 127                       # from built interior CDL-Doubles-KDP.pdf (2026-06-24, TNR + per-line options)
 SPINE_IN = PAGE_COUNT * 0.002252       # white paper: in/page
 PANEL_PX = round(6.125 * DPI)          # trim 6in + one 0.125in outer bleed = 1838
 SPINE_PX = round(SPINE_IN * DPI)
@@ -115,7 +118,10 @@ struct[:, :, 0], struct[:, :, 1], struct[:, :, 2] = CHAR
 yy = np.arange(H)
 # top: solid only behind the title block (to y=760), then a soft fade to 0 by
 # y=1080 — kept short so the truck stays the hero below it.
-top_a = np.clip((1080 - yy) / (1080 - 760), 0, 1) * 255
+# Adaptive grad instead of a solid black band (see cover_grad.py). The lilac
+# accent (SILVER) is light, so the offwhite-friendly target works here.
+top_a = adaptive_top_alpha(np.asarray(front_photo), H, CHAR,
+                           title_bot=1050, grad_end=1500, target_lum=86.0) * 255
 # bottom: gentle fade from 0 at y=2360 up to 210 at the canvas bottom (author).
 bot_a = np.clip((yy - 2360) / (H - 2360), 0, 1) * 210
 front_a = np.maximum(top_a, bot_a).astype(np.uint8)

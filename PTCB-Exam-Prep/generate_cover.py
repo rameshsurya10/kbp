@@ -32,7 +32,7 @@ OUTPUT_DIR = PROJECT_ROOT / "output"
 # Locked 2026-06-09 (v4): 302 pages after drug-cards section was redesigned
 # from 9-column tables to 2-column card-box grid (clean typography, no more
 # ugly mid-word breaks like 'Synthroi/d').
-PAGE_COUNT = 302
+PAGE_COUNT = 295
 SPINE_IN = round(PAGE_COUNT * 0.00225, 4)
 BLEED_IN = 0.125
 TRIM_W_IN = 8.5
@@ -49,6 +49,14 @@ def build_wrap() -> None:
     print(f"  spine: {SPINE_IN} in ({PAGE_COUNT} pp × 0.00225)")
     print(f"  wrap:  {WRAP_W_IN} × {WRAP_H_IN} in")
     print(f"  weasyprint → {pdf_out.name}")
+    # CSS width check: the wrap size lives in cover/cover-style.css (@page size),
+    # NOT in this script -- PAGE_COUNT alone does not change the output.
+    css = (COVER_DIR / "cover-style.css").read_text()
+    want = f"{WRAP_W_IN}in"
+    if want not in css:
+        raise SystemExit(
+            f"cover-style.css does not contain {want}. Update its @page size and .wrap "
+            f"widths to match PAGE_COUNT={PAGE_COUNT}, or the PDF will keep the old spine.")
     subprocess.run(["weasyprint", str(html_in), str(pdf_out)], check=True)
     print(f"✓ Wrap PDF: {pdf_out}")
 

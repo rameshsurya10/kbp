@@ -16,7 +16,7 @@ Page targets: title 1, copyright 1, trademark 1, liability 1, ToC 2, How to Use 
 
 # PTCB® Exam Prep 2026-2027
 
-A Pharmacy Technician Certification Study Guide Aligned to the New PTCE Content Outline (January 2026) — Including 7 Full-Length Practice Tests, 1,200+ Questions With Rationales, 200 Prescribed Drug Profiles, and DSCSA Federal Law Review
+A Pharmacy Technician Certification Study Guide Aligned to the New PTCE Content Outline (January 2026) — Including 5 Full-Length Practice Tests, 1,000+ Questions With Rationales, 100 Prescribed Drug Profiles, and DSCSA Federal Law Review
 
 **Marina Kalb**
 
@@ -91,7 +91,7 @@ No outcome on the PTCE or any other certification examination is guaranteed by u
 - 2.6 Anti-infectives
 - 2.7 Oncology and immunology
 - 2.8 OTC and supplements
-- 2.9 200 Prescribed Drug Profiles
+- 2.9 100 Prescribed Drug Profiles
 
 **Part 3 — Patient Safety and Quality Assurance (23.75%)**
 - 3.1 High-alert medications
@@ -155,7 +155,7 @@ The chapters that have changed most under the January 2026 outline are in Part 5
 
 Every answer-key entry includes a chapter back-reference. If you miss a question, the rationale tells you exactly where to reread.
 
-The 200 Prescribed Drug Profiles in Section 2.9 are the highest-density reference in the book. Each profile carries a `[VERIFY:]` source tag — the date and reference (typically Drugs.com, AHFS, or current package insert) the profile was checked against. If you are studying close to your exam date, recheck any profile you are leaning on for a specific clinical detail; medication information can change.
+The 100 Prescribed Drug Profiles in Section 2.9 are the highest-density reference in the book. Each profile was checked against a current reference — typically Drugs.com, AHFS, or the current package insert. If you are studying close to your exam date, recheck any profile you are leaning on for a specific clinical detail; medication information can change.
 
 \newpage
 

@@ -26,7 +26,7 @@ WRAP_SRC = OUT / "ChatGPT Image Jun 19, 2026, 05_46_13 PM.png"   # landscape wra
 FRONT_SRC = OUT / "ChatGPT Image Jun 19, 2026, 05_42_37 PM.png"  # portrait front (eBook)
 
 DPI = 300
-W, H = 3750, 2775  # 6x9, 111pp wrap @ 300 DPI (spine 0.25 in)
+W, H = 3751, 2775  # 6x9, 112pp wrap @ 300 DPI (spine 0.2522 in)
 
 
 def fix_spine_clearance(wrap):

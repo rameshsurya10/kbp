@@ -91,6 +91,35 @@ testing finds the flaws, paper proves the work.*
 
 
 
+# Contents
+
+| | |
+|---|---:|
+| Chapter 1 · The CWI Exam at a Glance | 8 |
+| Chapter 2 · The Inspector's Job — Duties, Ethics, and Responsibilities | 15 |
+| Chapter 3 · Welding Processes | 30 |
+| Chapter 4 · Welding Metallurgy and Heat Effects | 49 |
+| Mixed Review 1 · Chapters 1–4 | 69 |
+| Chapter 5 · Joints, Weld Symbols, and Terminology | 77 |
+| Chapter 6 · Discontinuities and Defects | 95 |
+| Mixed Review 2 · Chapters 5–6 | 114 |
+| Chapter 7 · Destructive Testing | 121 |
+| Chapter 8 · Nondestructive Testing (NDT) | 137 |
+| Mixed Review 3 · Chapters 7–8 | 154 |
+| Chapter 9 · WPS, PQR, and Welder Qualification | 162 |
+| Chapter 10 · Documents, Reports, and Records | 178 |
+| Chapter 11 · Fabrication Math and Measurement | 191 |
+| Chapter 12 · Safety | 204 |
+| Practice Exam 1 | 217 |
+| Practice Exam 2 | 231 |
+| Practice Exam 3 | 245 |
+| Chapter 24 · Rapid-Fire Review Drill | 260 |
+
+
+
+
+
+
 # Chapter 1 · The CWI Exam at a Glance
 
 Before you study a single weld defect, get the shape of the exam clear. The CWI
@@ -6895,16 +6924,16 @@ on the questions you know will carry you there.
 This book is **Book 1 of 3**. Part A is the foundation; the other two parts of the
 exam each have their own skills, and each has its own WeldPass guide.
 
-**Book 2 — CWI Part C: Code-Book Navigation.** Part C is open-book, and the skill
+**Book 2 — CWI Part B: Practical Inspection + Full Simulated Exams.** Part B puts a
+gauge in your hand and a specification in front of you. Book 2 builds the
+measure-and-judge habits Part B rewards, and finishes with full, timed practice
+exams so your last rehearsal looks like the real day.
+
+**Book 3 — CWI Part C: Code-Book Navigation.** Part C is open-book, and the skill
 is not memory — it is *finding the right rule fast* in the code book you bring.
-Book 2 drills that navigation: how the code is organized, how to track down an
+Book 3 drills that navigation: how the code is organized, how to track down an
 acceptance criterion under time pressure, and how to read a clause without getting
 lost. (It teaches navigation only; it does not reproduce any code.)
-
-**Book 3 — CWI Part B: Practical Inspection + Full Simulated Exams.** Part B puts a
-gauge in your hand and a specification in front of you. Book 3 builds the
-measure-and-judge habits Part B rewards, and finishes the series with full,
-timed, all-parts practice exams so your last rehearsal looks like the real day.
 
 Work all three and you will have prepared for every part of the exam, not just the
 one you find easiest.

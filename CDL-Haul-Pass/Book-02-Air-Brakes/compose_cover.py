@@ -28,12 +28,19 @@ ICE = (150, 196, 238)
 AMBER = (242, 197, 84)
 MUTED = (176, 190, 208)
 
-# ---- KDP geometry (px @ 300 DPI), 6x9, 144pp interior, white paper ----
-W, H = 3772, 2775
+# ---- KDP geometry (px @ 300 DPI), 6x9, white paper ----
+# Derived from PAGE_COUNT so the spine tracks the interior. The formula reproduces
+# the previous hardcoded 144pp values exactly (W=3772, SPINE_L=1837, SPINE_R=1934).
+DPI = 300
+PAGE_COUNT = 149                # final interior -- RECOMPUTE BEFORE UPLOAD
+SPINE_PX = round(PAGE_COUNT * 0.002252 * DPI)
+W = round((12.25 + PAGE_COUNT * 0.002252) * DPI)
+H = round(9.25 * DPI)
 BLEED = 38                      # 0.125 in
 SAFE = 112                      # 0.375 in text dead-zone past trim
 SPINE_CLR = 19                  # 0.0625 in min spine-text gap each fold side
-SPINE_L, SPINE_R = 1837, 1934   # KDP physical fold band for 144pp
+SPINE_L = (W - SPINE_PX) // 2
+SPINE_R = SPINE_L + SPINE_PX
 # Hard text-safe box (give ourselves margin past the 0.375in minimum):
 M = 160                         # 0.407 in from canvas edge (> required 150)
 SAFE_L, SAFE_T, SAFE_R, SAFE_B = M, M, W - M, H - M
@@ -96,9 +103,26 @@ y = np.arange(H)
 struct[:, :SPINE_L, 3] = 255
 # Spine: fully navy.
 struct[:, SPINE_L:SPINE_R, 3] = 255
-# Front top: solid navy through the title block (to y=1150), then fade out by
-# y=1520; front bottom re-grades to navy for the author plate + badges.
-top_a = np.clip((1520 - y) / (1520 - 1150), 0, 1) * 255
+# Front top: an ADAPTIVE photographic grad, not a solid black band. For each
+# pixel row we apply only as much navy as that row's brightest type-column
+# pixels actually demand to keep the white/amber type legible (background
+# driven down to ~TARGET_LUM), then box-blur the curve so it reads as natural
+# sky grading instead of a rectangle with a hard edge. The grad tapers to
+# nothing below the title block, so the truck and sky stay fully exposed.
+TITLE_BOT, GRAD_END = 1250, 1700     # title block ends / grad fully gone by
+TARGET_LUM = 100.0                   # max background luminance under type
+NAVY_LUM = 0.2126 * NAVY[0] + 0.7152 * NAVY[1] + 0.0722 * NAVY[2]
+
+_fa = np.asarray(bg, dtype=np.float32)[:, SPINE_R:]          # front panel only
+_flum = 0.2126 * _fa[:, :, 0] + 0.7152 * _fa[:, :, 1] + 0.0722 * _fa[:, :, 2]
+_tcol = slice(int(_flum.shape[1] * 0.08), int(_flum.shape[1] * 0.92))
+_row_hi = np.percentile(_flum[:, _tcol], 92, axis=1)         # per-row hotspots
+_need = np.clip((_row_hi - TARGET_LUM) / np.maximum(_row_hi - NAVY_LUM, 1.0), 0, 0.80)
+_need *= np.clip((GRAD_END - y) / (GRAD_END - TITLE_BOT), 0, 1)
+_k = 161                                                     # ~0.5in box blur
+_need = np.convolve(np.pad(_need, _k // 2, mode="edge"), np.ones(_k) / _k, mode="valid")
+
+top_a = _need * 255
 bot_a = np.clip((y - 2080) / (H - 2080), 0, 1) * 238
 front_a = np.maximum(top_a, bot_a).astype(np.uint8)
 struct[:, SPINE_R:, 3] = front_a[:, None]
@@ -271,12 +295,9 @@ for ln in wrap_lines(d, disc, font("Oswald.ttf", 23), maxw - 700):
     d.text((bx, dy), ln, font=font("Oswald.ttf", 23), fill=MUTED)
     dy += 31
 
-# Barcode quiet zone (KDP requirement): a 2.0 x 1.2 in LIGHT, SOLID area in the
-# bottom-right of the back, clear of all text — KDP prints the scannable
-# barcode here, so it must be light-colored (not the navy) to read.
-bc_w, bc_h = 600, 360
-bc_r, bc_b = SPINE_L - 70, SAFE_B
-d.rounded_rectangle([bc_r - bc_w, bc_b - bc_h, bc_r, bc_b], 8, fill=(255, 255, 255, 255))
+# Barcode quiet zone: KDP overlays its OWN white-backed barcode in the
+# bottom-right of the back, so we draw NO white box — we just keep that corner
+# clear of text (the disclaimer is wrapped narrow on the left to leave it open).
 
 # =========================================================================
 # Composite + save

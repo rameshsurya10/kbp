@@ -36,8 +36,7 @@ Nothing here tells you what a section, table, or figure *says*. Everything tells
 it lives*, so your hand goes to the right page on the first try.
 
 Every section number, subsection number, table number, figure number, and annex letter in
-this chapter is a real fact about API 1104's organization, and every one of those facts
-carries a `[VERIFY]` tag — confirm each one against the front matter and table of contents
+this chapter is a real fact about API 1104's organization — confirm each one against the front matter and table of contents
 of the exact code edition permitted for your exam sitting before you rely on it. API 1104
 has been reissued across multiple editions, and, like AWS D1.1, its section numbering is not
 guaranteed to be identical from one edition to the next [VERIFY].
@@ -462,9 +461,7 @@ B. Section 9, Acceptance Standards for NDT
 C. Section 6, Qualification of Welders [VERIFY]
 D. Section 11, Procedures for NDT
 
-**Q30.** What is the primary reason this chapter presents section, subsection, table,
-figure, and annex numbers as `[VERIFY]`-tagged facts rather than fixed, unqualified
-numbers?
+**Q30.** Why should you confirm every section, subsection, table, figure, and annex number in this chapter against your own copy of the code rather than treating it as fixed?
 A. Because API never revises its numbering between editions
 B. Because Part C never actually requires knowing section numbers
 C. Because the numbers in this chapter are entirely invented for teaching purposes

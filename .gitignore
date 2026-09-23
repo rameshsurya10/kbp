@@ -59,3 +59,21 @@ pandoc-*/bin/
 *.toc
 *.out
 *.synctex.gz
+
+# Browser-automation artifacts (Playwright MCP page snapshots + screenshots).
+# 46MB+ of KDP page dumps; regenerated every session, never project content.
+.playwright-mcp/
+
+# Agent working directory (task ledgers, tool scripts, build snapshots/tarballs).
+# Hundreds of MB of .tar.gz build snapshots; local-only scratch.
+.superpowers/
+
+# Root-level KDP browser scratch (page snapshots + preview screenshots)
+/*.yml
+/*-preview.png
+/*-preview[0-9].png
+/*-prev.png
+
+# Pasted reference screenshots dropped into a book's output/ folder.
+# Never upload these to KDP.
+**/output/Pasted*.png

@@ -1,0 +1,37 @@
+Cover front-art source record: PSI National Real Estate License Exam Prep (Book 1)
+================================================================================
+File:        cover/front-art.png  (derived from cover/candidates/px_35742592.jpg)
+Source:      Pexels. Photo page:
+             https://www.pexels.com/photo/classic-blue-house-in-suburban-neighborhood-35742592/
+             Download used: https://images.pexels.com/photos/35742592/pexels-photo-35742592.jpeg
+             (the original file, no resize parameters)
+Photographer: Idean Azad  (https://www.pexels.com/@idean-azad-2150674828/)
+Description: "A traditional blue house in a suburban setting with an overcast sky."
+             Posted on Pexels 2026-01-19.
+Licence:     Pexels License (https://www.pexels.com/license/). Free for commercial
+             use, attribution not required, modification allowed. The page lists the
+             photo as "Free". Not Unsplash+ and not a Pexels premium or sponsored image.
+             The licence does not allow selling the unaltered photo as a standalone
+             stock print. Using it as book-cover art with text composited on it is
+             permitted use.
+Dimensions:  3888 x 5184 px (3:4), native, NOT upscaled. The print front panel
+             (8.5 x 11 trim plus bleed) needs 2588 x 3375 px, so the photo is DOWNSCALED
+             about 0.67x. The eBook front (1600 x 2560) is downscaled about 0.49x.
+Downloaded:  2026-09-22 with curl.
+SHA-256:     c6a04f299acda26f542c13e9f40364079531035ea7b97e33dda247ade91aa320 (original jpg)
+Nature:      A real photograph (camera grain, not AI-generated art). Not a ChatGPT
+             mockup and not a Freepik template.
+
+RETOUCH (the only edit made to the pixels): the house number "8470" was legible at
+full resolution, painted vertically on the left corner trim board at about
+x=1070-1092, y=3462-3548. It is text, and it is a real street address. It was
+covered with the clean trim-board pixels copied from 100 px directly above it.
+Before/after zooms are in cover/candidates/_zoom_garage.png and _zoom_garage_after.png.
+
+TEXT-FREE CHECK (after the retouch): no signage, logos, watermarks, readable numbers
+or licence plates. There is no car in the frame. No people.
+
+Rejected candidates (also in cover/candidates/, all free Pexels/Unsplash):
+  px_33327060 yellow house: its parked car has a licence plate
+  us_kC-KjvJdDRw brick house at sunset: a utility pole, and little quiet sky for a title
+  others: non-US architecture, low resolution, or no clear sky for the title

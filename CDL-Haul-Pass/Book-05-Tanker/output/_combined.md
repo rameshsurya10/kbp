@@ -2752,18 +2752,6 @@ Plain-English meanings of the terms used most on the Tank Vehicles test.
 
 <div class="pagebreak"></div>
 
-## Audio and Flashcards
-
-This book is complete on its own. You can study it cover to cover and sit the test without anything extra.
-
-For drivers who learn better by listening or by quick review, there is companion **audio narration** and a set of **flashcards** for the key facts — liquid surge and the tank types, the outage and weight rules, and the high-center-of-gravity driving rules. Listen on a break or run the cards before the test.
-
-To reach them, scan the code below.
-
-[QR CODE PLACEHOLDER — companion audio + flashcards, wired at production]
-
-<div class="pagebreak"></div>
-
 ## About the Haul Pass Series
 
 This is **Book 5 of the Haul Pass series** of CDL study guides. Each book covers one endorsement or restriction, teaches the rules in plain words, and gives practice questions built to match the real test.

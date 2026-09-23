@@ -54,10 +54,9 @@ minute; that pace is only realistic once the Chapter 10 clause skeleton and the 
 before checking that block's key, the same way you would work a full page of a real exam
 before flipping back to second-guess an earlier answer.
 
-Every real AWS D1.1 clause, table, figure, and annex location cited in this chapter is a
-`[VERIFY]` fact — confirm it against the table of contents of your own exact code edition
+Every real AWS D1.1 clause, table, figure, and annex location cited in this chapter is a real, edition-specific fact — confirm it against the table of contents of your own exact code edition
 before relying on it. Items tagged **(Practice Clause Set)** instead use this book's own
-invented practice structure and carry no `[VERIFY]`, since we invented them.
+invented practice structure and are not real code facts, since we invented them.
 
 \newpage
 
@@ -474,7 +473,7 @@ D. The annex's length in pages
 The eleven drills in this block run against the invented **WeldPass Practice Clause
 Set**, built later in this book for readers studying without access to a real code copy.
 Every location cited here is our own invented structure — none of it is a real AWS D1.1
-fact, so none of it carries `[VERIFY]`. Use this block to rehearse the find-the-clause
+fact, so none of it is a real code fact. Use this block to rehearse the find-the-clause
 skill itself even before your own code book, or the full Practice Clause Set chapter, is
 in hand.
 

@@ -4,7 +4,7 @@
 
 
 
-<div class="pagebreak"></div>
+
 
 # CDL Air Brakes Study Guide 2026
 
@@ -168,10 +168,7 @@ Don't guess whether you're ready — check it. You're ready to schedule the test
 
 If any box is empty, you know exactly what to work on next. If all four are checked, schedule your test.
 
-<div class="pagebreak"></div>
 
-
-<div class="pagebreak"></div>
 
 # Chapter 1 · The Air Brakes Test at a Glance
 
@@ -230,83 +227,80 @@ The good news: air brakes is a focused test. Learn the parts, the numbers, and t
 
 ## Chapter 1 — Practice Questions
 
-**Q1.** Passing the air brakes knowledge test removes which restriction from your license?
-A. The "K" restriction
-B. The "L" restriction
-C. The "Z" restriction
-D. The "E" restriction
+**Q1.** Passing the air brakes knowledge test removes which restriction from your license?  
+A. The "K" restriction  
+B. The "L" restriction  
+C. The "Z" restriction  
+D. The "E" restriction  
 
-**Q2.** The "L" restriction on a CDL means the driver may not operate:
-A. Vehicles with a manual transmission
-B. Vehicles carrying passengers
-C. Vehicles with air brakes
-D. Vehicles over 26,000 pounds
+**Q2.** The "L" restriction on a CDL means the driver may not operate:  
+A. Vehicles with a manual transmission  
+B. Vehicles carrying passengers  
+C. Vehicles with air brakes  
+D. Vehicles over 26,000 pounds  
 
-**Q3.** Most states' air brakes knowledge test has about how many questions?
-A. About 10
-B. About 25
-C. About 50
-D. About 100
+**Q3.** Most states' air brakes knowledge test has about how many questions?  
+A. About 10  
+B. About 25  
+C. About 50  
+D. About 100  
 
-**Q4.** What score do you need to pass the air brakes test?
-A. 60%
-B. 70%
-C. 80%
-D. 100%
+**Q4.** What score do you need to pass the air brakes test?  
+A. 60%  
+B. 70%  
+C. 80%  
+D. 100%  
 
-**Q5.** On a 25-question test at 80% to pass, the most questions you can miss is:
-A. Two
-B. Five
-C. Eight
-D. Ten
+**Q5.** On a 25-question test at 80% to pass, the most questions you can miss is:  
+A. Two  
+B. Five  
+C. Eight  
+D. Ten  
 
-**Q6.** Besides passing the written test, what else must a driver do to clear the "L" restriction?
-A. Take the skills test in a vehicle with air brakes
-B. Pay an extra federal fee
-C. Pass a separate background check
-D. Hold the license for one year first
+**Q6.** Besides passing the written test, what else must a driver do to clear the "L" restriction?  
+A. Take the skills test in a vehicle with air brakes  
+B. Pay an extra federal fee  
+C. Pass a separate background check  
+D. Hold the license for one year first  
 
-**Q7.** A driver passes the written air brakes test but takes the road test in a vehicle without air brakes. The result is:
-A. The "L" restriction is removed anyway
-B. The "L" restriction stays on the license
-C. The written test must be retaken
-D. The license is suspended
+**Q7.** A driver passes the written air brakes test but takes the road test in a vehicle without air brakes. The result is:  
+A. The "L" restriction is removed anyway  
+B. The "L" restriction stays on the license  
+C. The written test must be retaken  
+D. The license is suspended  
 
-**Q8.** Why do most CDL drivers need to pass the air brakes test?
-A. It is required for every passenger vehicle
-B. Air brakes are standard on most large trucks and buses
-C. It replaces the road test
-D. It is only needed for hazardous loads
+**Q8.** Why do most CDL drivers need to pass the air brakes test?  
+A. It is required for every passenger vehicle  
+B. Air brakes are standard on most large trucks and buses  
+C. It replaces the road test  
+D. It is only needed for hazardous loads  
 
-**Q9.** The air brakes knowledge test questions are in what format?
-A. True or false
-B. Short written answers
-C. Multiple choice with four options
-D. Spoken responses to an examiner
+**Q9.** The air brakes knowledge test questions are in what format?  
+A. True or false  
+B. Short written answers  
+C. Multiple choice with four options  
+D. Spoken responses to an examiner  
 
-**Q10.** The air brakes test is best described as:
-A. An optional endorsement for tanker drivers only
-B. A near-universal step for drivers of large trucks and buses
-C. A test only for school bus drivers
-D. A test that replaces the general knowledge test
+**Q10.** The air brakes test is best described as:  
+A. An optional endorsement for tanker drivers only  
+B. A near-universal step for drivers of large trucks and buses  
+C. A test only for school bus drivers  
+D. A test that replaces the general knowledge test  
 
 ### Answer Key — Chapter 1
 
-**Q1: B** — Passing the air brakes test removes the "L" restriction. The other letters stand for different restrictions. (See 1.1)
-**Q2: C** — "L" means "no air brakes"; the driver may not operate air-brake vehicles. (See 1.1)
-**Q3: B** — Most states use about 25 questions on the air brakes test. (See 1.2)
-**Q4: C** — You need 80% correct to pass, the standard CDL passing score. (See 1.2)
-**Q5: B** — At 80% on 25 questions you need 20 right, so you can miss at most five. (See 1.2)
-**Q6: A** — You must also take your skills (road) test in a vehicle equipped with air brakes. (See 1.4)
-**Q7: B** — Testing in a non-air-brake vehicle leaves the "L" restriction in place, even with a passing written score. (See 1.4)
-**Q8: B** — Air brakes are standard equipment on most large trucks and buses, so most CDL drivers need the test. (See 1.3)
-**Q9: C** — The test is multiple choice with four answer options. (See 1.2)
-**Q10: B** — Air brakes is a near-universal step for large-truck and bus drivers, not a narrow endorsement. (See 1.3)
-
-<div class="pagebreak"></div>
+**Q1: B** — Passing the air brakes test removes the "L" restriction. The other letters stand for different restrictions. (See 1.1)  
+**Q2: C** — "L" means "no air brakes"; the driver may not operate air-brake vehicles. (See 1.1)  
+**Q3: B** — Most states use about 25 questions on the air brakes test. (See 1.2)  
+**Q4: C** — You need 80% correct to pass, the standard CDL passing score. (See 1.2)  
+**Q5: B** — At 80% on 25 questions you need 20 right, so you can miss at most five. (See 1.2)  
+**Q6: A** — You must also take your skills (road) test in a vehicle equipped with air brakes. (See 1.4)  
+**Q7: B** — Testing in a non-air-brake vehicle leaves the "L" restriction in place, even with a passing written score. (See 1.4)  
+**Q8: B** — Air brakes are standard equipment on most large trucks and buses, so most CDL drivers need the test. (See 1.3)  
+**Q9: C** — The test is multiple choice with four answer options. (See 1.2)  
+**Q10: B** — Air brakes is a near-universal step for large-truck and bus drivers, not a narrow endorsement. (See 1.3)  
 
 
-<div class="pagebreak"></div>
 
 # Chapter 2 · How Air Brakes Work
 
@@ -364,97 +358,94 @@ A few plain definitions to carry forward:
 
 ## Chapter 2 — Practice Questions
 
-**Q1.** Air brakes use what to make the brakes work?
-A. Brake fluid under pressure
-B. Compressed air
-C. Electric motors at each wheel
-D. Engine oil pressure
+**Q1.** Air brakes use what to make the brakes work?  
+A. Brake fluid under pressure  
+B. Compressed air  
+C. Electric motors at each wheel  
+D. Engine oil pressure  
 
-**Q2.** The air brakes on a heavy vehicle are really how many braking systems combined?
-A. One
-B. Two
-C. Three
-D. Four
+**Q2.** The air brakes on a heavy vehicle are really how many braking systems combined?  
+A. One  
+B. Two  
+C. Three  
+D. Four  
 
-**Q3.** Which system applies and releases the brakes when you press the pedal in normal driving?
-A. The parking brake system
-B. The service brake system
-C. The emergency brake system
-D. The trailer supply system
+**Q3.** Which system applies and releases the brakes when you press the pedal in normal driving?  
+A. The parking brake system  
+B. The service brake system  
+C. The emergency brake system  
+D. The trailer supply system  
 
-**Q4.** The parking brake system is used to:
-A. Slow the truck during normal driving
-B. Hold the vehicle still when it is parked
-C. Cool the brake drums
-D. Refill the air tanks
+**Q4.** The parking brake system is used to:  
+A. Slow the truck during normal driving  
+B. Hold the vehicle still when it is parked  
+C. Cool the brake drums  
+D. Refill the air tanks  
 
-**Q5.** The emergency brake system is built to:
-A. Replace the service brakes during long trips
-B. Stop the vehicle if the brake system fails
-C. Charge the battery
-D. Warn other drivers of a stop
+**Q5.** The emergency brake system is built to:  
+A. Replace the service brakes during long trips  
+B. Stop the vehicle if the brake system fails  
+C. Charge the battery  
+D. Warn other drivers of a stop  
 
-**Q6.** One reason heavy vehicles use air brakes instead of plain hydraulic brakes is:
-A. Air brakes need no maintenance
-B. A small air leak does not empty the system at once
-C. Air brakes work without any tanks
-D. Air brakes never overheat
+**Q6.** One reason heavy vehicles use air brakes instead of plain hydraulic brakes is:  
+A. Air brakes need no maintenance  
+B. A small air leak does not empty the system at once  
+C. Air brakes work without any tanks  
+D. Air brakes never overheat  
 
-**Q7.** In the air brake chain, what makes the air?
-A. The brake chamber
-B. The slack adjuster
-C. The compressor
-D. The drum
+**Q7.** In the air brake chain, what makes the air?  
+A. The brake chamber  
+B. The slack adjuster  
+C. The compressor  
+D. The drum  
 
-**Q8.** When you press the brake pedal, air flows from the tanks to the:
-A. Battery
-B. Brake chamber at each wheel
-C. Fuel pump
-D. Steering box
+**Q8.** When you press the brake pedal, air flows from the tanks to the:  
+A. Battery  
+B. Brake chamber at each wheel  
+C. Fuel pump  
+D. Steering box  
 
-**Q9.** Friction in an air brake is created when the brake shoes press against the:
-A. Tires
-B. Axle
-C. Drum
-D. Air tank
+**Q9.** Friction in an air brake is created when the brake shoes press against the:  
+A. Tires  
+B. Axle  
+C. Drum  
+D. Air tank  
 
-**Q10.** "psi" is a measure of:
-A. Engine speed
-B. Air pressure
-C. Vehicle weight
-D. Brake temperature
+**Q10.** "psi" is a measure of:  
+A. Engine speed  
+B. Air pressure  
+C. Vehicle weight  
+D. Brake temperature  
 
-**Q11.** A reservoir in an air brake system is another name for the:
-A. Brake pedal
-B. Air storage tank
-C. Slack adjuster
-D. Warning light
+**Q11.** A reservoir in an air brake system is another name for the:  
+A. Brake pedal  
+B. Air storage tank  
+C. Slack adjuster  
+D. Warning light  
 
-**Q12.** Which list puts the air brake chain in the right order?
-A. Tanks make air, compressor stores it, pedal sends it
-B. Compressor makes air, tanks store it, pedal sends it to the brakes
-C. Pedal makes air, drum stores it, compressor sends it
-D. Drum makes air, pedal stores it, tanks send it
+**Q12.** Which list puts the air brake chain in the right order?  
+A. Tanks make air, compressor stores it, pedal sends it  
+B. Compressor makes air, tanks store it, pedal sends it to the brakes  
+C. Pedal makes air, drum stores it, compressor sends it  
+D. Drum makes air, pedal stores it, tanks send it  
 
 ### Answer Key — Chapter 2
 
-**Q1: B** — Air brakes use compressed air to make the brakes work. (See 2.1)
-**Q2: C** — They are three systems combined: service, parking, and emergency. (See 2.2)
-**Q3: B** — The service brakes apply and release when you press the pedal in normal driving. (See 2.2)
-**Q4: B** — The parking brakes hold the vehicle still when parked. (See 2.2)
-**Q5: B** — The emergency brakes stop the vehicle if the brake system fails. (See 2.2)
-**Q6: B** — Because the compressor keeps replacing air, a small leak does not empty the system at once. (See 2.1)
-**Q7: C** — The compressor, driven by the engine, makes the air. (See 2.3)
-**Q8: B** — Pressing the pedal sends air to the brake chamber at each wheel. (See 2.3)
-**Q9: C** — The shoes press against the spinning drum, and that friction slows the wheel. (See 2.3)
-**Q10: B** — psi means pounds per square inch, a measure of air pressure. (See 2.4)
-**Q11: B** — A reservoir is another word for an air storage tank. (See 2.4)
-**Q12: B** — The compressor makes air, the tanks store it, and the pedal sends it to the brakes. (See 2.3)
-
-<div class="pagebreak"></div>
+**Q1: B** — Air brakes use compressed air to make the brakes work. (See 2.1)  
+**Q2: C** — They are three systems combined: service, parking, and emergency. (See 2.2)  
+**Q3: B** — The service brakes apply and release when you press the pedal in normal driving. (See 2.2)  
+**Q4: B** — The parking brakes hold the vehicle still when parked. (See 2.2)  
+**Q5: B** — The emergency brakes stop the vehicle if the brake system fails. (See 2.2)  
+**Q6: B** — Because the compressor keeps replacing air, a small leak does not empty the system at once. (See 2.1)  
+**Q7: C** — The compressor, driven by the engine, makes the air. (See 2.3)  
+**Q8: B** — Pressing the pedal sends air to the brake chamber at each wheel. (See 2.3)  
+**Q9: C** — The shoes press against the spinning drum, and that friction slows the wheel. (See 2.3)  
+**Q10: B** — psi means pounds per square inch, a measure of air pressure. (See 2.4)  
+**Q11: B** — A reservoir is another word for an air storage tank. (See 2.4)  
+**Q12: B** — The compressor makes air, the tanks store it, and the pedal sends it to the brakes. (See 2.3)  
 
 
-<div class="pagebreak"></div>
 
 # Chapter 3 · The Parts of an Air Brake System
 
@@ -564,284 +555,278 @@ One more, mostly history: some vehicles built **before 1975** have a **front bra
 
 ## Chapter 3 — Practice Questions
 
-**Q1.** What drives the air compressor?
-A. The battery
-B. The engine
-C. The brake pedal
-D. A separate electric motor
+**Q1.** What drives the air compressor?  
+A. The battery  
+B. The engine  
+C. The brake pedal  
+D. A separate electric motor  
 
-**Q2.** At about what pressure does the governor stop the compressor from pumping (cut-out)?
-A. 60 psi
-B. 100 psi
-C. 125 psi
-D. 150 psi
+**Q2.** At about what pressure does the governor stop the compressor from pumping (cut-out)?  
+A. 60 psi  
+B. 100 psi  
+C. 125 psi  
+D. 150 psi  
 
-**Q3.** At about what pressure does the governor let the compressor start pumping again (cut-in)?
-A. 60 psi
-B. 100 psi
-C. 125 psi
-D. 150 psi
+**Q3.** At about what pressure does the governor let the compressor start pumping again (cut-in)?  
+A. 60 psi  
+B. 100 psi  
+C. 125 psi  
+D. 150 psi  
 
-**Q4.** Why must air tanks be drained?
-A. To cool the compressor
-B. Water and oil collect and can cause problems, such as freezing
-C. To lower the tank pressure for parking
-D. To remove brake fluid
+**Q4.** Why must air tanks be drained?  
+A. To cool the compressor  
+B. Water and oil collect and can cause problems, such as freezing  
+C. To lower the tank pressure for parking  
+D. To remove brake fluid  
 
-**Q5.** A manually operated tank drain should be opened:
-A. Every two weeks
-B. At the end of each driving day
-C. Only during an inspection
-D. Only when the warning light comes on
+**Q5.** A manually operated tank drain should be opened:  
+A. Every two weeks  
+B. At the end of each driving day  
+C. Only during an inspection  
+D. Only when the warning light comes on  
 
-**Q6.** The safety relief valve is usually set to open at:
-A. 100 psi
-B. 125 psi
-C. 150 psi
-D. 200 psi
+**Q6.** The safety relief valve is usually set to open at:  
+A. 100 psi  
+B. 125 psi  
+C. 150 psi  
+D. 200 psi  
 
-**Q7.** The alcohol evaporator helps:
-A. Cool the brakes on long hills
-B. Reduce ice in the air system in cold weather
-C. Clean the brake linings
-D. Boost tank pressure
+**Q7.** The alcohol evaporator helps:  
+A. Cool the brakes on long hills  
+B. Reduce ice in the air system in cold weather  
+C. Clean the brake linings  
+D. Boost tank pressure  
 
-**Q8.** Two other names for the brake pedal are the:
-A. Foot valve and treadle valve
-B. Governor and compressor
-C. Slack adjuster and S-cam
-D. Supply gauge and wig-wag
+**Q8.** Two other names for the brake pedal are the:  
+A. Foot valve and treadle valve  
+B. Governor and compressor  
+C. Slack adjuster and S-cam  
+D. Supply gauge and wig-wag  
 
-**Q9.** Pumping the brake pedal again and again can:
-A. Cool the brakes faster
-B. Let air out faster than the compressor can refill it
-C. Raise the cut-out pressure
-D. Improve fuel mileage
+**Q9.** Pumping the brake pedal again and again can:  
+A. Cool the brakes faster  
+B. Let air out faster than the compressor can refill it  
+C. Raise the cut-out pressure  
+D. Improve fuel mileage  
 
-**Q10.** In a brake chamber, air pressure pushes out the:
-A. Drum
-B. Push rod
-C. Drain valve
-D. Wig-wag
+**Q10.** In a brake chamber, air pressure pushes out the:  
+A. Drum  
+B. Push rod  
+C. Drain valve  
+D. Wig-wag  
 
-**Q11.** The push rod moves the slack adjuster, which turns the:
-A. Governor
-B. S-cam
-C. Compressor
-D. Stop-light switch
+**Q11.** The push rod moves the slack adjuster, which turns the:  
+A. Governor  
+B. S-cam  
+C. Compressor  
+D. Stop-light switch  
 
-**Q12.** Brake fade happens mainly because of:
-A. Cold weather
-B. Too much heat from overusing the brakes
-C. Low tire pressure
-D. Draining the tanks too often
+**Q12.** Brake fade happens mainly because of:  
+A. Cold weather  
+B. Too much heat from overusing the brakes  
+C. Low tire pressure  
+D. Draining the tanks too often  
 
-**Q13.** When the brakes overheat, the drum tends to:
-A. Shrink
-B. Expand
-C. Stay exactly the same
-D. Crack instantly
+**Q13.** When the brakes overheat, the drum tends to:  
+A. Shrink  
+B. Expand  
+C. Stay exactly the same  
+D. Crack instantly  
 
-**Q14.** The supply pressure gauge shows:
-A. How much air pressure is in the tanks
-B. How hot the brakes are
-C. How much air you are applying to the brakes
-D. The engine speed
+**Q14.** The supply pressure gauge shows:  
+A. How much air pressure is in the tanks  
+B. How hot the brakes are  
+C. How much air you are applying to the brakes  
+D. The engine speed  
 
-**Q15.** The application pressure gauge shows:
-A. How much air is in the tanks
-B. How much air pressure you are sending to the brakes
-C. The cut-out pressure
-D. The outside temperature
+**Q15.** The application pressure gauge shows:  
+A. How much air is in the tanks  
+B. How much air pressure you are sending to the brakes  
+C. The cut-out pressure  
+D. The outside temperature  
 
-**Q16.** A steadily rising application pressure needed to hold a constant speed downhill is a sign of:
-A. A full tank
-B. Brake fade
-C. A frozen drain
-D. A failed stop light
+**Q16.** A steadily rising application pressure needed to hold a constant speed downhill is a sign of:  
+A. A full tank  
+B. Brake fade  
+C. A frozen drain  
+D. A failed stop light  
 
-**Q17.** The low air pressure warning must come on before tank pressure drops below about:
-A. 20 psi
-B. 40 psi
-C. 60 psi
-D. 100 psi
+**Q17.** The low air pressure warning must come on before tank pressure drops below about:  
+A. 20 psi  
+B. 40 psi  
+C. 60 psi  
+D. 100 psi  
 
-**Q18.** A "wig-wag" is a:
-A. Type of slack adjuster
-B. Mechanical arm that drops into view to warn of low air pressure
-C. Drain valve handle
-D. Second brake pedal
+**Q18.** A "wig-wag" is a:  
+A. Type of slack adjuster  
+B. Mechanical arm that drops into view to warn of low air pressure  
+C. Drain valve handle  
+D. Second brake pedal  
 
-**Q19.** The stop-light switch turns on the brake lights when you:
-A. Start the engine
-B. Apply the brakes
-C. Drain the tanks
-D. Release the parking brake
+**Q19.** The stop-light switch turns on the brake lights when you:  
+A. Start the engine  
+B. Apply the brakes  
+C. Drain the tanks  
+D. Release the parking brake  
 
-**Q20.** On a vehicle with a front brake limiting valve, the control should normally be kept in the:
-A. "Slippery" position
-B. "Normal" position
-C. Off position
-D. Halfway position
+**Q20.** On a vehicle with a front brake limiting valve, the control should normally be kept in the:  
+A. "Slippery" position  
+B. "Normal" position  
+C. Off position  
+D. Halfway position  
 
-**Q21.** Air storage tanks hold enough air to:
-A. Run the engine without fuel
-B. Let you brake several times even if the compressor stops
-C. Replace the need for a compressor
-D. Power the headlights
+**Q21.** Air storage tanks hold enough air to:  
+A. Run the engine without fuel  
+B. Let you brake several times even if the compressor stops  
+C. Replace the need for a compressor  
+D. Power the headlights  
 
-**Q22.** Linings that are soaked with oil or grease are a problem because they:
-A. Make the brakes too strong
-B. Reduce braking and are a defect
-C. Help the brakes cool faster
-D. Raise the tank pressure
+**Q22.** Linings that are soaked with oil or grease are a problem because they:  
+A. Make the brakes too strong  
+B. Reduce braking and are a defect  
+C. Help the brakes cool faster  
+D. Raise the tank pressure  
 
 ### Answer Key — Chapter 3
 
-**Q1: B** — The compressor is driven by the engine, so it runs when the engine runs. (See 3.1)
-**Q2: C** — The governor cuts out — stops the compressor — at about 125 psi. (See 3.1)
-**Q3: B** — The governor cuts in — starts the compressor — at about 100 psi. (See 3.1)
-**Q4: B** — Water and compressor oil collect in the tanks and can cause trouble, such as freezing in cold weather. (See 3.2)
-**Q5: B** — A manual drain is opened at the end of each driving day. (See 3.2)
-**Q6: C** — The safety valve is usually set to open at 150 psi. (See 3.3)
-**Q7: B** — The alcohol evaporator reduces ice forming in the air system in cold weather. (See 3.3)
-**Q8: A** — The brake pedal is also called the foot valve or treadle valve. (See 3.4)
-**Q9: B** — Pumping the pedal can release air faster than the compressor can replace it, lowering tank pressure. (See 3.4)
-**Q10: B** — Air pressure in the brake chamber pushes the push rod out. (See 3.4)
-**Q11: B** — The push rod moves the slack adjuster, which turns the S-cam to spread the shoes. (See 3.4)
-**Q12: B** — Fade comes from too much heat caused by overusing the brakes. (See 3.5)
-**Q13: B** — Heat makes the drum expand, so the shoes must reach farther to touch it. (See 3.5)
-**Q14: A** — The supply pressure gauge shows how much air is in the tanks. (See 3.6)
-**Q15: B** — The application pressure gauge shows how much air you are sending to the brakes. (See 3.6)
-**Q16: B** — Needing more and more application pressure to hold a steady speed is a sign of brake fade. (See 3.6)
-**Q17: C** — The low air pressure warning must come on before pressure drops below about 60 psi. (See 3.6)
-**Q18: B** — A wig-wag is a mechanical arm that drops into the driver's view to warn of low air pressure. (See 3.6)
-**Q19: B** — The stop-light switch turns on the brake lights when you apply the brakes. (See 3.6)
-**Q20: B** — Keep the front brake limiting valve control in "normal" for full stopping power. (See 3.6)
-**Q21: B** — Tanks store enough air to brake several times even if the compressor stops. (See 3.2)
-**Q22: B** — Oil- or grease-soaked linings reduce braking and count as a defect. (See 3.5)
-
-<div class="pagebreak"></div>
+**Q1: B** — The compressor is driven by the engine, so it runs when the engine runs. (See 3.1)  
+**Q2: C** — The governor cuts out — stops the compressor — at about 125 psi. (See 3.1)  
+**Q3: B** — The governor cuts in — starts the compressor — at about 100 psi. (See 3.1)  
+**Q4: B** — Water and compressor oil collect in the tanks and can cause trouble, such as freezing in cold weather. (See 3.2)  
+**Q5: B** — A manual drain is opened at the end of each driving day. (See 3.2)  
+**Q6: C** — The safety valve is usually set to open at 150 psi. (See 3.3)  
+**Q7: B** — The alcohol evaporator reduces ice forming in the air system in cold weather. (See 3.3)  
+**Q8: A** — The brake pedal is also called the foot valve or treadle valve. (See 3.4)  
+**Q9: B** — Pumping the pedal can release air faster than the compressor can replace it, lowering tank pressure. (See 3.4)  
+**Q10: B** — Air pressure in the brake chamber pushes the push rod out. (See 3.4)  
+**Q11: B** — The push rod moves the slack adjuster, which turns the S-cam to spread the shoes. (See 3.4)  
+**Q12: B** — Fade comes from too much heat caused by overusing the brakes. (See 3.5)  
+**Q13: B** — Heat makes the drum expand, so the shoes must reach farther to touch it. (See 3.5)  
+**Q14: A** — The supply pressure gauge shows how much air is in the tanks. (See 3.6)  
+**Q15: B** — The application pressure gauge shows how much air you are sending to the brakes. (See 3.6)  
+**Q16: B** — Needing more and more application pressure to hold a steady speed is a sign of brake fade. (See 3.6)  
+**Q17: C** — The low air pressure warning must come on before pressure drops below about 60 psi. (See 3.6)  
+**Q18: B** — A wig-wag is a mechanical arm that drops into the driver's view to warn of low air pressure. (See 3.6)  
+**Q19: B** — The stop-light switch turns on the brake lights when you apply the brakes. (See 3.6)  
+**Q20: B** — Keep the front brake limiting valve control in "normal" for full stopping power. (See 3.6)  
+**Q21: B** — Tanks store enough air to brake several times even if the compressor stops. (See 3.2)  
+**Q22: B** — Oil- or grease-soaked linings reduce braking and count as a defect. (See 3.5)  
 
 
-<div class="pagebreak"></div>
 
 # Mixed Review 1 — Chapters 1–3
 
 Take this a few days after you finish Chapter 3. It mixes the test basics, how air brakes work, and the parts — on purpose. The real exam jumps between topics, so practicing that way teaches you to spot what each question is really asking. Answer all fifteen before you check the key.
 
-**Q1.** Passing the air brakes test removes which restriction?
-A. The "L" restriction
-B. The "P" restriction
-C. The "N" restriction
-D. The "Z" restriction
+**Q1.** Passing the air brakes test removes which restriction?  
+A. The "L" restriction  
+B. The "P" restriction  
+C. The "N" restriction  
+D. The "Z" restriction  
 
-**Q2.** The governor cuts out — stops the compressor — at about:
-A. 60 psi
-B. 100 psi
-C. 125 psi
-D. 150 psi
+**Q2.** The governor cuts out — stops the compressor — at about:  
+A. 60 psi  
+B. 100 psi  
+C. 125 psi  
+D. 150 psi  
 
-**Q3.** The air brakes on a heavy vehicle are really three systems: service, parking, and:
-A. Hydraulic
-B. Emergency
-C. Electric
-D. Trailer
+**Q3.** The air brakes on a heavy vehicle are really three systems: service, parking, and:  
+A. Hydraulic  
+B. Emergency  
+C. Electric  
+D. Trailer  
 
-**Q4.** Why must you drain the air tanks?
-A. Water and oil collect and can cause problems such as freezing
-B. To lower the cut-out pressure
-C. To cool the engine
-D. To add brake fluid
+**Q4.** Why must you drain the air tanks?  
+A. Water and oil collect and can cause problems such as freezing  
+B. To lower the cut-out pressure  
+C. To cool the engine  
+D. To add brake fluid  
 
-**Q5.** You need what score to pass the air brakes test?
-A. 60%
-B. 70%
-C. 80%
-D. 90%
+**Q5.** You need what score to pass the air brakes test?  
+A. 60%  
+B. 70%  
+C. 80%  
+D. 90%  
 
-**Q6.** The brake pedal is also called the:
-A. Governor
-B. Treadle or foot valve
-C. Slack adjuster
-D. Wig-wag
+**Q6.** The brake pedal is also called the:  
+A. Governor  
+B. Treadle or foot valve  
+C. Slack adjuster  
+D. Wig-wag  
 
-**Q7.** The safety valve usually opens at:
-A. 100 psi
-B. 125 psi
-C. 150 psi
-D. 175 psi
+**Q7.** The safety valve usually opens at:  
+A. 100 psi  
+B. 125 psi  
+C. 150 psi  
+D. 175 psi  
 
-**Q8.** Besides passing the written test, to clear the "L" restriction you must:
-A. Hold the license one year
-B. Take the road test in a vehicle with air brakes
-C. Pass a background check
-D. Pay a federal fee
+**Q8.** Besides passing the written test, to clear the "L" restriction you must:  
+A. Hold the license one year  
+B. Take the road test in a vehicle with air brakes  
+C. Pass a background check  
+D. Pay a federal fee  
 
-**Q9.** In the air brake chain, the engine drives the compressor, which:
-A. Pumps air into the storage tanks
-B. Presses the brake pedal
-C. Turns the S-cam
-D. Drains the tanks
+**Q9.** In the air brake chain, the engine drives the compressor, which:  
+A. Pumps air into the storage tanks  
+B. Presses the brake pedal  
+C. Turns the S-cam  
+D. Drains the tanks  
 
-**Q10.** Brake fade is caused mainly by:
-A. Cold weather
-B. Too much heat from overusing the brakes
-C. Low tire pressure
-D. Fresh brake linings
+**Q10.** Brake fade is caused mainly by:  
+A. Cold weather  
+B. Too much heat from overusing the brakes  
+C. Low tire pressure  
+D. Fresh brake linings  
 
-**Q11.** The low air pressure warning must come on before pressure drops below about:
-A. 20 psi
-B. 40 psi
-C. 60 psi
-D. 100 psi
+**Q11.** The low air pressure warning must come on before pressure drops below about:  
+A. 20 psi  
+B. 40 psi  
+C. 60 psi  
+D. 100 psi  
 
-**Q12.** A manually operated tank drain should be opened:
-A. Once a month
-B. At the end of each driving day
-C. Only when the warning light comes on
-D. Only during a state inspection
+**Q12.** A manually operated tank drain should be opened:  
+A. Once a month  
+B. At the end of each driving day  
+C. Only when the warning light comes on  
+D. Only during a state inspection  
 
-**Q13.** The supply pressure gauge tells you:
-A. How much air is in the tanks
-B. How hot the brakes are
-C. How much air you are applying
-D. The engine speed
+**Q13.** The supply pressure gauge tells you:  
+A. How much air is in the tanks  
+B. How hot the brakes are  
+C. How much air you are applying  
+D. The engine speed  
 
-**Q14.** Air brakes are used on large vehicles partly because:
-A. They never need maintenance
-B. A small air leak does not empty the system at once
-C. They work without tanks
-D. They cannot overheat
+**Q14.** Air brakes are used on large vehicles partly because:  
+A. They never need maintenance  
+B. A small air leak does not empty the system at once  
+C. They work without tanks  
+D. They cannot overheat  
 
-**Q15.** The push rod in a brake chamber moves the slack adjuster, which turns the:
-A. Governor
-B. S-cam
-C. Compressor
-D. Drain valve
+**Q15.** The push rod in a brake chamber moves the slack adjuster, which turns the:  
+A. Governor  
+B. S-cam  
+C. Compressor  
+D. Drain valve  
 
 ### Answer Key — Mixed Review 1
 
-**Q1: A** — Passing the air brakes test removes the "L" (no air brakes) restriction. (See 1.1)
-**Q2: C** — The governor cuts out at about 125 psi. (See 3.1)
-**Q3: B** — The three systems are service, parking, and emergency. (See 2.2)
-**Q4: A** — Water and oil collect in the tanks and can freeze or cause trouble. (See 3.2)
-**Q5: C** — You need 80% to pass. (See 1.2)
-**Q6: B** — The brake pedal is also the treadle or foot valve. (See 3.4)
-**Q7: C** — The safety valve usually opens at 150 psi. (See 3.3)
-**Q8: B** — You must take the road test in an air-brake-equipped vehicle. (See 1.4)
-**Q9: A** — The compressor pumps air into the storage tanks. (See 2.3)
-**Q10: B** — Fade comes from too much heat from overusing the brakes. (See 3.5)
-**Q11: C** — The warning must come on before about 60 psi. (See 3.6)
-**Q12: B** — Open a manual drain at the end of each driving day. (See 3.2)
-**Q13: A** — The supply pressure gauge shows how much air is in the tanks. (See 3.6)
-**Q14: B** — A small leak doesn't empty the system at once because the compressor keeps refilling. (See 2.1)
-**Q15: B** — The slack adjuster turns the S-cam, which spreads the brake shoes. (See 3.4)
-
-<div class="pagebreak"></div>
+**Q1: A** — Passing the air brakes test removes the "L" (no air brakes) restriction. (See 1.1)  
+**Q2: C** — The governor cuts out at about 125 psi. (See 3.1)  
+**Q3: B** — The three systems are service, parking, and emergency. (See 2.2)  
+**Q4: A** — Water and oil collect in the tanks and can freeze or cause trouble. (See 3.2)  
+**Q5: C** — You need 80% to pass. (See 1.2)  
+**Q6: B** — The brake pedal is also the treadle or foot valve. (See 3.4)  
+**Q7: C** — The safety valve usually opens at 150 psi. (See 3.3)  
+**Q8: B** — You must take the road test in an air-brake-equipped vehicle. (See 1.4)  
+**Q9: A** — The compressor pumps air into the storage tanks. (See 2.3)  
+**Q10: B** — Fade comes from too much heat from overusing the brakes. (See 3.5)  
+**Q11: C** — The warning must come on before about 60 psi. (See 3.6)  
+**Q12: B** — Open a manual drain at the end of each driving day. (See 3.2)  
+**Q13: A** — The supply pressure gauge shows how much air is in the tanks. (See 3.6)  
+**Q14: B** — A small leak doesn't empty the system at once because the compressor keeps refilling. (See 2.1)  
+**Q15: B** — The slack adjuster turns the S-cam, which spreads the brake shoes. (See 3.4)  
 
 
-<div class="pagebreak"></div>
 
 # Chapter 4 · Dual Air Systems, Spring Brakes, and Parking
 
@@ -912,139 +897,136 @@ And don't release the parking brake — don't push the knob in — when you're l
 
 ## Chapter 4 — Practice Questions
 
-**Q1.** A dual air brake system has:
-A. One air system with two pedals
-B. Two separate air systems sharing one set of controls
-C. Two pedals and two governors
-D. One tank shared by all brakes
+**Q1.** A dual air brake system has:  
+A. One air system with two pedals  
+B. Two separate air systems sharing one set of controls  
+C. Two pedals and two governors  
+D. One tank shared by all brakes  
 
-**Q2.** Before driving, you should build air pressure to at least:
-A. 60 psi in one system
-B. 100 psi in both the primary and secondary systems
-C. 150 psi in the primary system only
-D. 20 psi in either system
+**Q2.** Before driving, you should build air pressure to at least:  
+A. 60 psi in one system  
+B. 100 psi in both the primary and secondary systems  
+C. 150 psi in the primary system only  
+D. 20 psi in either system  
 
-**Q3.** If one system of a dual air brake setup leaks, the other system will:
-A. Do nothing
-B. Still stop the vehicle, but with reduced braking
-C. Increase tank pressure automatically
-D. Release the parking brakes
+**Q3.** If one system of a dual air brake setup leaks, the other system will:  
+A. Do nothing  
+B. Still stop the vehicle, but with reduced braking  
+C. Increase tank pressure automatically  
+D. Release the parking brakes  
 
-**Q4.** During normal driving, what holds the spring brakes off?
-A. Brake fluid
-B. Air pressure
-C. The parking knob
-D. The stop-light switch
+**Q4.** During normal driving, what holds the spring brakes off?  
+A. Brake fluid  
+B. Air pressure  
+C. The parking knob  
+D. The stop-light switch  
 
-**Q5.** If air pressure is lost, the spring brakes will:
-A. Stay released
-B. Apply the brakes
-C. Refill the tanks
-D. Turn on the headlights
+**Q5.** If air pressure is lost, the spring brakes will:  
+A. Stay released  
+B. Apply the brakes  
+C. Refill the tanks  
+D. Turn on the headlights  
 
-**Q6.** On a tractor or straight truck, spring brakes come fully on by themselves at about:
-A. 5 to 10 psi
-B. 20 to 45 psi
-C. 60 to 75 psi
-D. 100 to 125 psi
+**Q6.** On a tractor or straight truck, spring brakes come fully on by themselves at about:  
+A. 5 to 10 psi  
+B. 20 to 45 psi  
+C. 60 to 75 psi  
+D. 100 to 125 psi  
 
-**Q7.** When the low air warning comes on, the driver should:
-A. Wait for the spring brakes to apply on their own
-B. Stop safely while the service brakes still work
-C. Pump the brakes hard to build pressure
-D. Release the parking brake
+**Q7.** When the low air warning comes on, the driver should:  
+A. Wait for the spring brakes to apply on their own  
+B. Stop safely while the service brakes still work  
+C. Pump the brakes hard to build pressure  
+D. Release the parking brake  
 
-**Q8.** The parking brake control knob is usually:
-A. Yellow and diamond-shaped
-B. Red and eight-sided
-C. Blue and round
-D. Green and square
+**Q8.** The parking brake control knob is usually:  
+A. Yellow and diamond-shaped  
+B. Red and eight-sided  
+C. Blue and round  
+D. Green and square  
 
-**Q9.** The trailer air supply control knob is usually:
-A. Yellow and diamond-shaped
-B. Red and eight-sided
-C. Black and round
-D. White and triangular
+**Q9.** The trailer air supply control knob is usually:  
+A. Yellow and diamond-shaped  
+B. Red and eight-sided  
+C. Black and round  
+D. White and triangular  
 
-**Q10.** To set the parking (spring) brakes, you:
-A. Push the yellow knob in
-B. Pull the yellow knob out
-C. Press the brake pedal twice
-D. Turn the key off
+**Q10.** To set the parking (spring) brakes, you:  
+A. Push the yellow knob in  
+B. Pull the yellow knob out  
+C. Press the brake pedal twice  
+D. Turn the key off  
 
-**Q11.** Pushing the red octagon knob in does what?
-A. Sets the trailer's spring brakes
-B. Sends air to the trailer
-C. Drains the air tanks
-D. Releases the steering
+**Q11.** Pushing the red octagon knob in does what?  
+A. Sets the trailer's spring brakes  
+B. Sends air to the trailer  
+C. Drains the air tanks  
+D. Releases the steering  
 
-**Q12.** You should NOT set the parking brake when:
-A. The vehicle is on level ground
-B. The brakes are very hot from a long downgrade
-C. The engine is off
-D. The air pressure is full
+**Q12.** You should NOT set the parking brake when:  
+A. The vehicle is on level ground  
+B. The brakes are very hot from a long downgrade  
+C. The engine is off  
+D. The air pressure is full  
 
-**Q13.** You should also avoid setting the parking brake when the brakes are:
-A. Cold and dry
-B. Very wet and the temperature is below freezing
-C. Newly inspected
-D. Lightly used
+**Q13.** You should also avoid setting the parking brake when the brakes are:  
+A. Cold and dry  
+B. Very wet and the temperature is below freezing  
+C. Newly inspected  
+D. Lightly used  
 
-**Q14.** When you cannot safely set the parking brake, you should instead:
-A. Leave the vehicle in neutral
-B. Chock the wheels
-C. Pull the trailer air supply
-D. Drain the tanks
+**Q14.** When you cannot safely set the parking brake, you should instead:  
+A. Leave the vehicle in neutral  
+B. Chock the wheels  
+C. Pull the trailer air supply  
+D. Drain the tanks  
 
-**Q15.** The main reason a vehicle uses two separate air systems is:
-A. To save fuel
-B. To provide backup braking if one system fails
-C. To make the pedal softer
-D. To raise the cut-out pressure
+**Q15.** The main reason a vehicle uses two separate air systems is:  
+A. To save fuel  
+B. To provide backup braking if one system fails  
+C. To make the pedal softer  
+D. To raise the cut-out pressure  
 
-**Q16.** Why should you not release the parking brake when low on air?
-A. It wastes fuel
-B. Without enough air to hold the spring back, you may not be able to stop
-C. It overheats the compressor
-D. It drains the tanks faster
+**Q16.** Why should you not release the parking brake when low on air?  
+A. It wastes fuel  
+B. Without enough air to hold the spring back, you may not be able to stop  
+C. It overheats the compressor  
+D. It drains the tanks faster  
 
-**Q17.** Pulling a parking or trailer knob OUT does what to the brakes?
-A. Releases them
-B. Sets them
-C. Has no effect
-D. Cools them
+**Q17.** Pulling a parking or trailer knob OUT does what to the brakes?  
+A. Releases them  
+B. Sets them  
+C. Has no effect  
+D. Cools them  
 
-**Q18.** The spring brake design means that a major loss of air pressure causes the brakes to:
-A. Release completely
-B. Come on
-C. Stay exactly as they were
-D. Switch to hydraulic
+**Q18.** The spring brake design means that a major loss of air pressure causes the brakes to:  
+A. Release completely  
+B. Come on  
+C. Stay exactly as they were  
+D. Switch to hydraulic  
 
 ### Answer Key — Chapter 4
 
-**Q1: B** — A dual air brake system is two separate systems sharing one set of controls. (See 4.1)
-**Q2: B** — Build at least 100 psi in both the primary and secondary systems before driving. (See 4.1)
-**Q3: B** — If one system leaks, the other still stops the vehicle but with reduced braking. (See 4.1)
-**Q4: B** — Air pressure holds the spring brakes off during normal driving. (See 4.2)
-**Q5: B** — When air is lost, the spring is released and applies the brakes. (See 4.2)
-**Q6: B** — Spring brakes come fully on by themselves at about 20 to 45 psi. (See 4.2)
-**Q7: B** — Act at the warning: stop safely while the service brakes still work; don't wait for automatic application. (See 4.2)
-**Q8: A** — The parking brake knob is yellow and diamond-shaped. (See 4.3)
-**Q9: B** — The trailer air supply knob is red and eight-sided (octagon). (See 4.3)
-**Q10: B** — Pull the yellow knob out to set the parking brakes. (See 4.3)
-**Q11: B** — Pushing the red octagon knob in sends air to the trailer. (See 4.3)
-**Q12: B** — Don't set the parking brake when the brakes are very hot, such as after a long downgrade. (See 4.4)
-**Q13: B** — Don't set it when the brakes are very wet and the temperature is below freezing — they can freeze on. (See 4.4)
-**Q14: B** — When you can't safely set the parking brake, chock the wheels instead. (See 4.4)
-**Q15: B** — Two systems provide backup braking if one fails. (See 4.1)
-**Q16: B** — Without enough air to hold the spring back, releasing the parking brake can leave you unable to stop. (See 4.4)
-**Q17: B** — Pulling a parking or trailer knob out sets those brakes. (See 4.3)
-**Q18: B** — The spring brake design makes the brakes come on when air pressure is lost. (See 4.2)
-
-<div class="pagebreak"></div>
+**Q1: B** — A dual air brake system is two separate systems sharing one set of controls. (See 4.1)  
+**Q2: B** — Build at least 100 psi in both the primary and secondary systems before driving. (See 4.1)  
+**Q3: B** — If one system leaks, the other still stops the vehicle but with reduced braking. (See 4.1)  
+**Q4: B** — Air pressure holds the spring brakes off during normal driving. (See 4.2)  
+**Q5: B** — When air is lost, the spring is released and applies the brakes. (See 4.2)  
+**Q6: B** — Spring brakes come fully on by themselves at about 20 to 45 psi. (See 4.2)  
+**Q7: B** — Act at the warning: stop safely while the service brakes still work; don't wait for automatic application. (See 4.2)  
+**Q8: A** — The parking brake knob is yellow and diamond-shaped. (See 4.3)  
+**Q9: B** — The trailer air supply knob is red and eight-sided (octagon). (See 4.3)  
+**Q10: B** — Pull the yellow knob out to set the parking brakes. (See 4.3)  
+**Q11: B** — Pushing the red octagon knob in sends air to the trailer. (See 4.3)  
+**Q12: B** — Don't set the parking brake when the brakes are very hot, such as after a long downgrade. (See 4.4)  
+**Q13: B** — Don't set it when the brakes are very wet and the temperature is below freezing — they can freeze on. (See 4.4)  
+**Q14: B** — When you can't safely set the parking brake, chock the wheels instead. (See 4.4)  
+**Q15: B** — Two systems provide backup braking if one fails. (See 4.1)  
+**Q16: B** — Without enough air to hold the spring back, releasing the parking brake can leave you unable to stop. (See 4.4)  
+**Q17: B** — Pulling a parking or trailer knob out sets those brakes. (See 4.3)  
+**Q18: B** — The spring brake design makes the brakes come on when air pressure is lost. (See 4.2)  
 
 
-<div class="pagebreak"></div>
 
 # Chapter 5 · Pressures, Gauges, and Warnings — the Numbers
 
@@ -1161,139 +1143,136 @@ So the worst case — applied brakes on a combination — is **2 + 1 + 1 = 4.**
 
 ## Chapter 5 — Practice Questions
 
-**Q1.** The governor cut-out pressure — where the compressor stops pumping — is about:
-A. 60 psi
-B. 100 psi
-C. 125 psi
-D. 150 psi
+**Q1.** The governor cut-out pressure — where the compressor stops pumping — is about:  
+A. 60 psi  
+B. 100 psi  
+C. 125 psi  
+D. 150 psi  
 
-**Q2.** The governor cut-in pressure — where the compressor starts pumping — is about:
-A. 60 psi
-B. 100 psi
-C. 125 psi
-D. 150 psi
+**Q2.** The governor cut-in pressure — where the compressor starts pumping — is about:  
+A. 60 psi  
+B. 100 psi  
+C. 125 psi  
+D. 150 psi  
 
-**Q3.** On a dual air system, pressure should build from 85 to 100 psi within:
-A. 5 seconds
-B. 45 seconds
-C. 3 minutes
-D. 10 minutes
+**Q3.** On a dual air system, pressure should build from 85 to 100 psi within:  
+A. 5 seconds  
+B. 45 seconds  
+C. 3 minutes  
+D. 10 minutes  
 
-**Q4.** The low air pressure warning must come on before pressure drops below about:
-A. 20 psi
-B. 45 psi
-C. 60 psi
-D. 100 psi
+**Q4.** The low air pressure warning must come on before pressure drops below about:  
+A. 20 psi  
+B. 45 psi  
+C. 60 psi  
+D. 100 psi  
 
-**Q5.** Spring brakes on a truck or tractor come fully on by themselves at about:
-A. 20 to 45 psi
-B. 55 to 75 psi
-C. 90 to 110 psi
-D. 125 to 150 psi
+**Q5.** Spring brakes on a truck or tractor come fully on by themselves at about:  
+A. 20 to 45 psi  
+B. 55 to 75 psi  
+C. 90 to 110 psi  
+D. 125 to 150 psi  
 
-**Q6.** The safety valve is usually set to open at:
-A. 100 psi
-B. 125 psi
-C. 150 psi
-D. 175 psi
+**Q6.** The safety valve is usually set to open at:  
+A. 100 psi  
+B. 125 psi  
+C. 150 psi  
+D. 175 psi  
 
-**Q7.** Which comes on at a HIGHER pressure?
-A. The spring brakes
-B. The low air warning
-C. They come on at the same pressure
-D. Neither has a set pressure
+**Q7.** Which comes on at a HIGHER pressure?  
+A. The spring brakes  
+B. The low air warning  
+C. They come on at the same pressure  
+D. Neither has a set pressure  
 
-**Q8.** With the engine off and the brakes RELEASED, the air loss for a single vehicle should be no more than:
-A. 2 psi in one minute
-B. 4 psi in one minute
-C. 6 psi in one minute
-D. 10 psi in one minute
+**Q8.** With the engine off and the brakes RELEASED, the air loss for a single vehicle should be no more than:  
+A. 2 psi in one minute  
+B. 4 psi in one minute  
+C. 6 psi in one minute  
+D. 10 psi in one minute  
 
-**Q9.** With the engine off and the brakes RELEASED, the air loss for a combination vehicle should be no more than:
-A. 2 psi in one minute
-B. 3 psi in one minute
-C. 5 psi in one minute
-D. 8 psi in one minute
+**Q9.** With the engine off and the brakes RELEASED, the air loss for a combination vehicle should be no more than:  
+A. 2 psi in one minute  
+B. 3 psi in one minute  
+C. 5 psi in one minute  
+D. 8 psi in one minute  
 
-**Q10.** With the engine off and the brakes APPLIED, the air loss for a single vehicle should be no more than:
-A. 1 psi in one minute
-B. 3 psi in one minute
-C. 6 psi in one minute
-D. 9 psi in one minute
+**Q10.** With the engine off and the brakes APPLIED, the air loss for a single vehicle should be no more than:  
+A. 1 psi in one minute  
+B. 3 psi in one minute  
+C. 6 psi in one minute  
+D. 9 psi in one minute  
 
-**Q11.** With the engine off and the brakes APPLIED, the air loss for a combination vehicle should be no more than:
-A. 2 psi in one minute
-B. 4 psi in one minute
-C. 7 psi in one minute
-D. 10 psi in one minute
+**Q11.** With the engine off and the brakes APPLIED, the air loss for a combination vehicle should be no more than:  
+A. 2 psi in one minute  
+B. 4 psi in one minute  
+C. 7 psi in one minute  
+D. 10 psi in one minute  
 
-**Q12.** Large buses often set the low air warning higher, at about:
-A. 30 to 40 psi
-B. 50 to 55 psi
-C. 80 to 85 psi
-D. 120 to 130 psi
+**Q12.** Large buses often set the low air warning higher, at about:  
+A. 30 to 40 psi  
+B. 50 to 55 psi  
+C. 80 to 85 psi  
+D. 120 to 130 psi  
 
-**Q13.** When the low air warning light comes on, you should:
-A. Wait for the spring brakes to apply on their own
-B. Bring the vehicle to a safe stop while you still have brakes
-C. Speed up to reach the next exit
-D. Ignore it if the brakes still feel normal
+**Q13.** When the low air warning light comes on, you should:  
+A. Wait for the spring brakes to apply on their own  
+B. Bring the vehicle to a safe stop while you still have brakes  
+C. Speed up to reach the next exit  
+D. Ignore it if the brakes still feel normal  
 
-**Q14.** Which number has a time limit attached to it?
-A. The cut-out pressure
-B. The air build-up rate
-C. The spring-brake pressure
-D. The safety valve setting
+**Q14.** Which number has a time limit attached to it?  
+A. The cut-out pressure  
+B. The air build-up rate  
+C. The spring-brake pressure  
+D. The safety valve setting  
 
-**Q15.** The governor cut-in and cut-out pressures are about how far apart?
-A. 5 psi
-B. 25 psi
-C. 50 psi
-D. 100 psi
+**Q15.** The governor cut-in and cut-out pressures are about how far apart?  
+A. 5 psi  
+B. 25 psi  
+C. 50 psi  
+D. 100 psi  
 
-**Q16.** The warning comes on near 60 psi and the spring brakes apply near 20–45 psi. This means:
-A. The spring brakes apply before the warning
-B. The warning comes first; the spring brakes act later if ignored
-C. They both happen at the same time
-D. The order changes with each vehicle
+**Q16.** The warning comes on near 60 psi and the spring brakes apply near 20–45 psi. This means:  
+A. The spring brakes apply before the warning  
+B. The warning comes first; the spring brakes act later if ignored  
+C. They both happen at the same time  
+D. The order changes with each vehicle  
 
-**Q17.** Air leaks faster than the allowed limit. This tells you:
-A. The system is fine
-B. There is a problem to fix before driving
-C. The compressor is too strong
-D. The tanks are overfilled
+**Q17.** Air leaks faster than the allowed limit. This tells you:  
+A. The system is fine  
+B. There is a problem to fix before driving  
+C. The compressor is too strong  
+D. The tanks are overfilled  
 
-**Q18.** The easiest way to remember the four leakage limits is:
-A. Memorize four separate numbers
-B. Start at 2, add 1 for the pedal and 1 for the trailer
-C. They are all the same number
-D. Start at 10 and subtract
+**Q18.** The easiest way to remember the four leakage limits is:  
+A. Memorize four separate numbers  
+B. Start at 2, add 1 for the pedal and 1 for the trailer  
+C. They are all the same number  
+D. Start at 10 and subtract  
 
 ### Answer Key — Chapter 5
 
-**Q1: C** — The governor cut-out, where the compressor stops, is about 125 psi. (See 5.2)
-**Q2: B** — The governor cut-in, where the compressor starts, is about 100 psi. (See 5.2)
-**Q3: B** — On a dual air system, pressure should build 85 to 100 psi within 45 seconds. (See 5.3)
-**Q4: C** — The low air warning must come on before pressure drops below about 60 psi. (See 5.4)
-**Q5: A** — Spring brakes come fully on by themselves at about 20 to 45 psi. (See 5.5)
-**Q6: C** — The safety valve is usually set to open at 150 psi. (See 5.1)
-**Q7: B** — The low air warning (about 60) comes on at a higher pressure than the spring brakes (20–45). (See 5.5)
-**Q8: A** — Released, a single vehicle should lose no more than 2 psi in one minute. (See 5.6)
-**Q9: B** — Released, a combination vehicle should lose no more than 3 psi in one minute. (See 5.6)
-**Q10: B** — Applied, a single vehicle should lose no more than 3 psi in one minute. (See 5.6)
-**Q11: B** — Applied, a combination vehicle should lose no more than 4 psi in one minute. (See 5.6)
-**Q12: C** — Large buses often set the warning higher, around 80 to 85 psi. (See 5.4)
-**Q13: B** — Stop safely while you still have brakes; don't wait for automatic spring-brake application. (See 5.4)
-**Q14: B** — The air build-up rate has a time limit: 85 to 100 psi within 45 seconds. (See 5.3)
-**Q15: B** — Cut-in (100) and cut-out (125) are about 25 psi apart. (See 5.2)
-**Q16: B** — The warning at about 60 comes first; the spring brakes at 20–45 act later if the warning is ignored. (See 5.5)
-**Q17: B** — Leaking faster than the limit means a problem you fix before driving. (See 5.6)
-**Q18: B** — Anchor on 2, then add 1 for the pedal (applied) and 1 for the trailer (combination). (See 5.6)
-
-<div class="pagebreak"></div>
+**Q1: C** — The governor cut-out, where the compressor stops, is about 125 psi. (See 5.2)  
+**Q2: B** — The governor cut-in, where the compressor starts, is about 100 psi. (See 5.2)  
+**Q3: B** — On a dual air system, pressure should build 85 to 100 psi within 45 seconds. (See 5.3)  
+**Q4: C** — The low air warning must come on before pressure drops below about 60 psi. (See 5.4)  
+**Q5: A** — Spring brakes come fully on by themselves at about 20 to 45 psi. (See 5.5)  
+**Q6: C** — The safety valve is usually set to open at 150 psi. (See 5.1)  
+**Q7: B** — The low air warning (about 60) comes on at a higher pressure than the spring brakes (20–45). (See 5.5)  
+**Q8: A** — Released, a single vehicle should lose no more than 2 psi in one minute. (See 5.6)  
+**Q9: B** — Released, a combination vehicle should lose no more than 3 psi in one minute. (See 5.6)  
+**Q10: B** — Applied, a single vehicle should lose no more than 3 psi in one minute. (See 5.6)  
+**Q11: B** — Applied, a combination vehicle should lose no more than 4 psi in one minute. (See 5.6)  
+**Q12: C** — Large buses often set the warning higher, around 80 to 85 psi. (See 5.4)  
+**Q13: B** — Stop safely while you still have brakes; don't wait for automatic spring-brake application. (See 5.4)  
+**Q14: B** — The air build-up rate has a time limit: 85 to 100 psi within 45 seconds. (See 5.3)  
+**Q15: B** — Cut-in (100) and cut-out (125) are about 25 psi apart. (See 5.2)  
+**Q16: B** — The warning at about 60 comes first; the spring brakes at 20–45 act later if the warning is ignored. (See 5.5)  
+**Q17: B** — Leaking faster than the limit means a problem you fix before driving. (See 5.6)  
+**Q18: B** — Anchor on 2, then add 1 for the pedal (applied) and 1 for the trailer (combination). (See 5.6)  
 
 
-<div class="pagebreak"></div>
 
 # Chapter 6 · Inspecting Air Brakes: The Seven-Step Check
 
@@ -1367,270 +1346,264 @@ Beyond the seven-step check, you look the brakes over before a trip:
 
 ## Chapter 6 — Practice Questions
 
-**Q1.** Which sentence helps you remember the seven-step air brake check in order?
-A. "Stop Before Some Wait Around Run Good"
-B. "Good Run Around, Wait Some Before Stop"
-C. "Build the Brakes Before You Roll"
-D. "Check Every Tank Each Day"
+**Q1.** Which sentence helps you remember the seven-step air brake check in order?  
+A. "Stop Before Some Wait Around Run Good"  
+B. "Good Run Around, Wait Some Before Stop"  
+C. "Build the Brakes Before You Roll"  
+D. "Check Every Tank Each Day"  
 
-**Q2.** What is the FIRST step of the seven-step air brake check?
-A. Test the low air warning
-B. Test the governor cut-out and cut-in
-C. Test the service brakes
-D. Test the air build-up
+**Q2.** What is the FIRST step of the seven-step air brake check?  
+A. Test the low air warning  
+B. Test the governor cut-out and cut-in  
+C. Test the service brakes  
+D. Test the air build-up  
 
-**Q3.** In the brakes-RELEASED leak test, a single vehicle should lose no more than:
-A. 2 psi in one minute
-B. 4 psi in one minute
-C. 6 psi in one minute
-D. 8 psi in one minute
+**Q3.** In the brakes-RELEASED leak test, a single vehicle should lose no more than:  
+A. 2 psi in one minute  
+B. 4 psi in one minute  
+C. 6 psi in one minute  
+D. 8 psi in one minute  
 
-**Q4.** In the brakes-APPLIED leak test, a combination vehicle should lose no more than:
-A. 2 psi in one minute
-B. 4 psi in one minute
-C. 6 psi in one minute
-D. 9 psi in one minute
+**Q4.** In the brakes-APPLIED leak test, a combination vehicle should lose no more than:  
+A. 2 psi in one minute  
+B. 4 psi in one minute  
+C. 6 psi in one minute  
+D. 9 psi in one minute  
 
-**Q5.** To test the low air warning and spring brakes, you reduce pressure by:
-A. Draining the tanks fully
-B. Fanning (pumping) the brake pedal
-C. Turning off the engine and waiting an hour
-D. Loosening a brake hose
+**Q5.** To test the low air warning and spring brakes, you reduce pressure by:  
+A. Draining the tanks fully  
+B. Fanning (pumping) the brake pedal  
+C. Turning off the engine and waiting an hour  
+D. Loosening a brake hose  
 
-**Q6.** During the check, the low air warning should come on by about:
-A. 20 psi
-B. 45 psi
-C. 60 psi
-D. 100 psi
+**Q6.** During the check, the low air warning should come on by about:  
+A. 20 psi  
+B. 45 psi  
+C. 60 psi  
+D. 100 psi  
 
-**Q7.** During the check, the spring-brake (parking) knob should pop out on its own at about:
-A. 20 to 45 psi
-B. 55 to 75 psi
-C. 85 to 100 psi
-D. 120 to 140 psi
+**Q7.** During the check, the spring-brake (parking) knob should pop out on its own at about:  
+A. 20 to 45 psi  
+B. 55 to 75 psi  
+C. 85 to 100 psi  
+D. 120 to 140 psi  
 
-**Q8.** The air build-up test (dual system) checks that pressure climbs from 85 to 100 psi within:
-A. 15 seconds
-B. 45 seconds
-C. 2 minutes
-D. 5 minutes
+**Q8.** The air build-up test (dual system) checks that pressure climbs from 85 to 100 psi within:  
+A. 15 seconds  
+B. 45 seconds  
+C. 2 minutes  
+D. 5 minutes  
 
-**Q9.** In the service-brake (Step 7) test, you roll forward at about 5 mph and:
-A. Pull the parking brake hard
-B. Apply the brake pedal firmly and check the stop is straight
-C. Drain the front tank
-D. Turn off the engine
+**Q9.** In the service-brake (Step 7) test, you roll forward at about 5 mph and:  
+A. Pull the parking brake hard  
+B. Apply the brake pedal firmly and check the stop is straight  
+C. Drain the front tank  
+D. Turn off the engine  
 
-**Q10.** Which of these during the Step 7 stop is a warning sign of a problem?
-A. The vehicle stops straight
-B. The vehicle pulls to one side
-C. The brake pedal feels firm
-D. The stop happens promptly
+**Q10.** Which of these during the Step 7 stop is a warning sign of a problem?  
+A. The vehicle stops straight  
+B. The vehicle pulls to one side  
+C. The brake pedal feels firm  
+D. The stop happens promptly  
 
-**Q11.** How far should a slack adjuster move when you pull on it by hand (driver check)?
-A. No more than about one inch
-B. No more than about four inches
-C. As far as it can go
-D. It should not move at all, ever
+**Q11.** How far should a slack adjuster move when you pull on it by hand (driver check)?  
+A. No more than about one inch  
+B. No more than about four inches  
+C. As far as it can go  
+D. It should not move at all, ever  
 
-**Q12.** You should NOT manually adjust automatic slack adjusters because doing so:
-A. Voids the warranty only
-B. Masks a fault that needs real repair
-C. Raises the cut-out pressure
-D. Drains the air tanks
+**Q12.** You should NOT manually adjust automatic slack adjusters because doing so:  
+A. Voids the warranty only  
+B. Masks a fault that needs real repair  
+C. Raises the cut-out pressure  
+D. Drains the air tanks  
 
-**Q13.** Step 2 (released leak test) is done with the brakes:
-A. Held down firmly
-B. Released, foot off the pedal
-C. Set with the parking knob pulled out
-D. Pumped continuously
+**Q13.** Step 2 (released leak test) is done with the brakes:  
+A. Held down firmly  
+B. Released, foot off the pedal  
+C. Set with the parking knob pulled out  
+D. Pumped continuously  
 
-**Q14.** Step 3 (applied leak test) is done with the brakes:
-A. Released
-B. Pressed and held
-C. Pumped rapidly
-D. Set with the trailer knob
+**Q14.** Step 3 (applied leak test) is done with the brakes:  
+A. Released  
+B. Pressed and held  
+C. Pumped rapidly  
+D. Set with the trailer knob  
 
-**Q15.** Grouped simply, the seven steps are one governor check, two leak tests, then:
-A. Two more governor checks
-B. Four finishers: warn, spring, build, roll
-C. Three drain checks
-D. One tire check
+**Q15.** Grouped simply, the seven steps are one governor check, two leak tests, then:  
+A. Two more governor checks  
+B. Four finishers: warn, spring, build, roll  
+C. Three drain checks  
+D. One tire check  
 
-**Q16.** A belt-driven compressor's drive belt should be checked for:
-A. Color and brand
-B. Proper tension and good condition
-C. Air pressure
-D. Brake fluid level
+**Q16.** A belt-driven compressor's drive belt should be checked for:  
+A. Color and brand  
+B. Proper tension and good condition  
+C. Air pressure  
+D. Brake fluid level  
 
-**Q17.** Which of these is part of the walk-around brake inspection, not the seven-step air check?
-A. Testing the governor cut-out
-B. Looking for cracked drums and worn linings
-C. Fanning the pedal to find the warning
-D. Timing the air build-up
+**Q17.** Which of these is part of the walk-around brake inspection, not the seven-step air check?  
+A. Testing the governor cut-out  
+B. Looking for cracked drums and worn linings  
+C. Fanning the pedal to find the warning  
+D. Timing the air build-up  
 
-**Q18.** The one-inch slack-adjuster pull is best described as:
-A. The exact legal limit for all vehicles
-B. A quick driver check, not the exact legal limit
-C. A test of tank pressure
-D. A way to adjust automatic slack adjusters
+**Q18.** The one-inch slack-adjuster pull is best described as:  
+A. The exact legal limit for all vehicles  
+B. A quick driver check, not the exact legal limit  
+C. A test of tank pressure  
+D. A way to adjust automatic slack adjusters  
 
-**Q19.** Why are the seven steps done in a set order?
-A. To use the most fuel
-B. So pressure falls in order and you don't re-pump between tests
-C. Because the law requires alphabetical order
-D. To keep the engine running the whole time
+**Q19.** Why are the seven steps done in a set order?  
+A. To use the most fuel  
+B. So pressure falls in order and you don't re-pump between tests  
+C. Because the law requires alphabetical order  
+D. To keep the engine running the whole time  
 
-**Q20.** The seven-step check mainly tests the ___, while the walk-around tests the ___.
-A. tires; mirrors
-B. air system; brake parts like drums and linings
-C. lights; horn
-D. fuel; oil
+**Q20.** The seven-step check mainly tests the ___, while the walk-around tests the ___.  
+A. tires; mirrors  
+B. air system; brake parts like drums and linings  
+C. lights; horn  
+D. fuel; oil  
 
 ### Answer Key — Chapter 6
 
-**Q1: B** — "Good Run Around, Wait Some Before Stop" gives the seven steps in order. (See 6.1)
-**Q2: B** — Step 1 is testing the governor cut-out and cut-in. (See 6.2)
-**Q3: A** — Released, a single vehicle should lose no more than 2 psi in one minute. (See 6.2)
-**Q4: B** — Applied, a combination vehicle should lose no more than 4 psi in one minute. (See 6.2)
-**Q5: B** — You fan (pump) the brake pedal to bleed pressure down for the warning and spring-brake tests. (See 6.2)
-**Q6: C** — The low air warning should come on by about 60 psi. (See 6.2)
-**Q7: A** — The spring-brake knob should pop out on its own at about 20 to 45 psi. (See 6.2)
-**Q8: B** — On a dual system, pressure should build 85 to 100 psi within 45 seconds. (See 6.2)
-**Q9: B** — In Step 7 you roll at about 5 mph and apply the pedal firmly, checking for a straight stop. (See 6.2)
-**Q10: B** — Pulling to one side during the stop is a warning sign of a brake problem. (See 6.2)
-**Q11: A** — In the driver check, a slack adjuster should not move more than about one inch. (See 6.4)
-**Q12: B** — Hand-adjusting automatic slack adjusters masks a fault that needs real repair. (See 6.4)
-**Q13: B** — The released leak test is done with the brakes off and your foot off the pedal. (See 6.2)
-**Q14: B** — The applied leak test is done with the brakes pressed and held. (See 6.2)
-**Q15: B** — One governor check, two leak tests, then four finishers: warn, spring, build, roll. (See 6.1)
-**Q16: B** — Check a drive belt for proper tension and good condition. (See 6.4)
-**Q17: B** — Looking for cracked drums and worn linings is part of the walk-around inspection. (See 6.4)
-**Q18: B** — The one-inch pull is a quick driver check, not the exact legal limit. (See 6.4)
-**Q19: B** — The set order lets pressure fall step by step so you don't have to re-pump between tests. (See 6.1)
-**Q20: B** — The seven steps test the air system; the walk-around tests brake parts like drums and linings. (See 6.4)
-
-<div class="pagebreak"></div>
+**Q1: B** — "Good Run Around, Wait Some Before Stop" gives the seven steps in order. (See 6.1)  
+**Q2: B** — Step 1 is testing the governor cut-out and cut-in. (See 6.2)  
+**Q3: A** — Released, a single vehicle should lose no more than 2 psi in one minute. (See 6.2)  
+**Q4: B** — Applied, a combination vehicle should lose no more than 4 psi in one minute. (See 6.2)  
+**Q5: B** — You fan (pump) the brake pedal to bleed pressure down for the warning and spring-brake tests. (See 6.2)  
+**Q6: C** — The low air warning should come on by about 60 psi. (See 6.2)  
+**Q7: A** — The spring-brake knob should pop out on its own at about 20 to 45 psi. (See 6.2)  
+**Q8: B** — On a dual system, pressure should build 85 to 100 psi within 45 seconds. (See 6.2)  
+**Q9: B** — In Step 7 you roll at about 5 mph and apply the pedal firmly, checking for a straight stop. (See 6.2)  
+**Q10: B** — Pulling to one side during the stop is a warning sign of a brake problem. (See 6.2)  
+**Q11: A** — In the driver check, a slack adjuster should not move more than about one inch. (See 6.4)  
+**Q12: B** — Hand-adjusting automatic slack adjusters masks a fault that needs real repair. (See 6.4)  
+**Q13: B** — The released leak test is done with the brakes off and your foot off the pedal. (See 6.2)  
+**Q14: B** — The applied leak test is done with the brakes pressed and held. (See 6.2)  
+**Q15: B** — One governor check, two leak tests, then four finishers: warn, spring, build, roll. (See 6.1)  
+**Q16: B** — Check a drive belt for proper tension and good condition. (See 6.4)  
+**Q17: B** — Looking for cracked drums and worn linings is part of the walk-around inspection. (See 6.4)  
+**Q18: B** — The one-inch pull is a quick driver check, not the exact legal limit. (See 6.4)  
+**Q19: B** — The set order lets pressure fall step by step so you don't have to re-pump between tests. (See 6.1)  
+**Q20: B** — The seven steps test the air system; the walk-around tests brake parts like drums and linings. (See 6.4)  
 
 
-<div class="pagebreak"></div>
 
 # Mixed Review 2 — Chapters 4–6
 
 Take this a few days after Chapter 6. It mixes the high-yield core: dual systems and spring brakes, the pressure numbers, and the seven-step check. These are the chapters that win or lose the test, so check yourself honestly. Answer all fifteen, then score.
 
-**Q1.** A dual air brake system is:
-A. One system with two pedals
-B. Two separate systems sharing one set of controls
-C. Two governors on one tank
-D. A single system for the trailer only
+**Q1.** A dual air brake system is:  
+A. One system with two pedals  
+B. Two separate systems sharing one set of controls  
+C. Two governors on one tank  
+D. A single system for the trailer only  
 
-**Q2.** During normal driving, the spring brakes are held off by:
-A. Brake fluid
-B. Air pressure
-C. The parking knob
-D. The S-cam
+**Q2.** During normal driving, the spring brakes are held off by:  
+A. Brake fluid  
+B. Air pressure  
+C. The parking knob  
+D. The S-cam  
 
-**Q3.** Spring brakes come fully on by themselves at about:
-A. 20 to 45 psi
-B. 55 to 75 psi
-C. 85 to 100 psi
-D. 125 to 150 psi
+**Q3.** Spring brakes come fully on by themselves at about:  
+A. 20 to 45 psi  
+B. 55 to 75 psi  
+C. 85 to 100 psi  
+D. 125 to 150 psi  
 
-**Q4.** Before driving, build air pressure to at least:
-A. 60 psi in one system
-B. 100 psi in both systems
-C. 150 psi in the primary system
-D. 20 psi in either system
+**Q4.** Before driving, build air pressure to at least:  
+A. 60 psi in one system  
+B. 100 psi in both systems  
+C. 150 psi in the primary system  
+D. 20 psi in either system  
 
-**Q5.** What is the FIRST step of the seven-step air brake check?
-A. Test the low air warning
-B. Test the governor cut-out and cut-in
-C. Test the service brakes
-D. Test the air build-up
+**Q5.** What is the FIRST step of the seven-step air brake check?  
+A. Test the low air warning  
+B. Test the governor cut-out and cut-in  
+C. Test the service brakes  
+D. Test the air build-up  
 
-**Q6.** The parking brake knob is:
-A. Yellow and diamond-shaped
-B. Red and eight-sided
-C. Blue and round
-D. Green and square
+**Q6.** The parking brake knob is:  
+A. Yellow and diamond-shaped  
+B. Red and eight-sided  
+C. Blue and round  
+D. Green and square  
 
-**Q7.** Released, with the engine off, a single vehicle should lose no more than:
-A. 2 psi per minute
-B. 4 psi per minute
-C. 6 psi per minute
-D. 8 psi per minute
+**Q7.** Released, with the engine off, a single vehicle should lose no more than:  
+A. 2 psi per minute  
+B. 4 psi per minute  
+C. 6 psi per minute  
+D. 8 psi per minute  
 
-**Q8.** Applied, with the engine off, a combination vehicle should lose no more than:
-A. 2 psi per minute
-B. 4 psi per minute
-C. 6 psi per minute
-D. 8 psi per minute
+**Q8.** Applied, with the engine off, a combination vehicle should lose no more than:  
+A. 2 psi per minute  
+B. 4 psi per minute  
+C. 6 psi per minute  
+D. 8 psi per minute  
 
-**Q9.** When the low air warning comes on, you should:
-A. Wait for the spring brakes to apply on their own
-B. Stop safely while the service brakes still work
-C. Pump the brakes to build pressure
-D. Release the parking brake
+**Q9.** When the low air warning comes on, you should:  
+A. Wait for the spring brakes to apply on their own  
+B. Stop safely while the service brakes still work  
+C. Pump the brakes to build pressure  
+D. Release the parking brake  
 
-**Q10.** On a dual system, air should build from 85 to 100 psi within:
-A. 5 seconds
-B. 45 seconds
-C. 3 minutes
-D. 10 minutes
+**Q10.** On a dual system, air should build from 85 to 100 psi within:  
+A. 5 seconds  
+B. 45 seconds  
+C. 3 minutes  
+D. 10 minutes  
 
-**Q11.** You should NOT set the parking brake when the brakes are:
-A. Cold and dry
-B. Very hot, such as after a long downgrade
-C. Newly inspected
-D. Lightly used
+**Q11.** You should NOT set the parking brake when the brakes are:  
+A. Cold and dry  
+B. Very hot, such as after a long downgrade  
+C. Newly inspected  
+D. Lightly used  
 
-**Q12.** In the seven-step check, you reduce pressure to test the warning and spring brakes by:
-A. Draining a tank fully
-B. Fanning (pumping) the brake pedal
-C. Loosening a hose
-D. Turning off the key for an hour
+**Q12.** In the seven-step check, you reduce pressure to test the warning and spring brakes by:  
+A. Draining a tank fully  
+B. Fanning (pumping) the brake pedal  
+C. Loosening a hose  
+D. Turning off the key for an hour  
 
-**Q13.** Which comes on at a higher pressure — the low air warning or the spring brakes?
-A. The spring brakes
-B. The low air warning
-C. They are the same
-D. Neither has a set pressure
+**Q13.** Which comes on at a higher pressure — the low air warning or the spring brakes?  
+A. The spring brakes  
+B. The low air warning  
+C. They are the same  
+D. Neither has a set pressure  
 
-**Q14.** A slack adjuster you pull on by hand should move no more than about:
-A. One inch
-B. Four inches
-C. Eight inches
-D. It should never move
+**Q14.** A slack adjuster you pull on by hand should move no more than about:  
+A. One inch  
+B. Four inches  
+C. Eight inches  
+D. It should never move  
 
-**Q15.** The trailer air supply knob is:
-A. Yellow and diamond-shaped
-B. Red and eight-sided
-C. Black and round
-D. White and square
+**Q15.** The trailer air supply knob is:  
+A. Yellow and diamond-shaped  
+B. Red and eight-sided  
+C. Black and round  
+D. White and square  
 
 ### Answer Key — Mixed Review 2
 
-**Q1: B** — A dual system is two separate systems sharing one set of controls. (See 4.1)
-**Q2: B** — Air pressure holds the spring brakes off during normal driving. (See 4.2)
-**Q3: A** — Spring brakes come fully on at about 20 to 45 psi. (See 4.2)
-**Q4: B** — Build at least 100 psi in both systems before driving. (See 4.1)
-**Q5: B** — Step 1 is the governor cut-out and cut-in test. (See 6.2)
-**Q6: A** — The parking brake knob is yellow and diamond-shaped. (See 4.3)
-**Q7: A** — Released, a single vehicle should lose no more than 2 psi per minute. (See 5.6)
-**Q8: B** — Applied, a combination vehicle should lose no more than 4 psi per minute. (See 5.6)
-**Q9: B** — Stop safely while you still have brakes; don't wait for automatic application. (See 5.4)
-**Q10: B** — Air should build 85 to 100 psi within 45 seconds. (See 5.3)
-**Q11: B** — Don't set the parking brake when the brakes are very hot. (See 4.4)
-**Q12: B** — Fan (pump) the pedal to drop pressure for the warning and spring-brake tests. (See 6.2)
-**Q13: B** — The low air warning (about 60) comes on higher than the spring brakes (20–45). (See 5.5)
-**Q14: A** — In the driver check, a slack adjuster should move no more than about one inch. (See 6.4)
-**Q15: B** — The trailer air supply knob is red and eight-sided. (See 4.3)
-
-<div class="pagebreak"></div>
+**Q1: B** — A dual system is two separate systems sharing one set of controls. (See 4.1)  
+**Q2: B** — Air pressure holds the spring brakes off during normal driving. (See 4.2)  
+**Q3: A** — Spring brakes come fully on at about 20 to 45 psi. (See 4.2)  
+**Q4: B** — Build at least 100 psi in both systems before driving. (See 4.1)  
+**Q5: B** — Step 1 is the governor cut-out and cut-in test. (See 6.2)  
+**Q6: A** — The parking brake knob is yellow and diamond-shaped. (See 4.3)  
+**Q7: A** — Released, a single vehicle should lose no more than 2 psi per minute. (See 5.6)  
+**Q8: B** — Applied, a combination vehicle should lose no more than 4 psi per minute. (See 5.6)  
+**Q9: B** — Stop safely while you still have brakes; don't wait for automatic application. (See 5.4)  
+**Q10: B** — Air should build 85 to 100 psi within 45 seconds. (See 5.3)  
+**Q11: B** — Don't set the parking brake when the brakes are very hot. (See 4.4)  
+**Q12: B** — Fan (pump) the pedal to drop pressure for the warning and spring-brake tests. (See 6.2)  
+**Q13: B** — The low air warning (about 60) comes on higher than the spring brakes (20–45). (See 5.5)  
+**Q14: A** — In the driver check, a slack adjuster should move no more than about one inch. (See 6.4)  
+**Q15: B** — The trailer air supply knob is red and eight-sided. (See 4.3)  
 
 
-<div class="pagebreak"></div>
 
 # Chapter 7 · Using the Brakes: Stopping, Fade, and Downhill
 
@@ -1725,153 +1698,150 @@ Don't ride the brakes hard with the accelerator for a long time — that can ove
 
 ## Chapter 7 — Practice Questions
 
-**Q1.** Brake lag is the time it takes for:
-A. The driver to notice a hazard
-B. Air to travel through the lines to the brakes
-C. The engine to slow the vehicle
-D. The tanks to refill
+**Q1.** Brake lag is the time it takes for:  
+A. The driver to notice a hazard  
+B. Air to travel through the lines to the brakes  
+C. The engine to slow the vehicle  
+D. The tanks to refill  
 
-**Q2.** About how long is the brake lag on air brakes?
-A. About half a second
-B. About five seconds
-C. About thirty seconds
-D. There is no lag
+**Q2.** About how long is the brake lag on air brakes?  
+A. About half a second  
+B. About five seconds  
+C. About thirty seconds  
+D. There is no lag  
 
-**Q3.** Total stopping distance for air brakes is made of perception, reaction, braking, and:
-A. Steering distance
-B. Brake-lag distance
-C. Fuel distance
-D. Parking distance
+**Q3.** Total stopping distance for air brakes is made of perception, reaction, braking, and:  
+A. Steering distance  
+B. Brake-lag distance  
+C. Fuel distance  
+D. Parking distance  
 
-**Q4.** At 55 mph in good conditions, total stopping distance is roughly:
-A. 100 feet
-B. 200 feet
-C. 450 feet
-D. 1,000 feet
+**Q4.** At 55 mph in good conditions, total stopping distance is roughly:  
+A. 100 feet  
+B. 200 feet  
+C. 450 feet  
+D. 1,000 feet  
 
-**Q5.** Normal braking means:
-A. Pumping the pedal quickly
-B. Steady, even pressure for a smooth stop
-C. Locking the wheels on purpose
-D. Using only the parking brake
+**Q5.** Normal braking means:  
+A. Pumping the pedal quickly  
+B. Steady, even pressure for a smooth stop  
+C. Locking the wheels on purpose  
+D. Using only the parking brake  
 
-**Q6.** Controlled braking (without ABS) means braking:
-A. As hard as you can without locking the wheels
-B. By locking the wheels and holding
-C. With the parking brake only
-D. By pumping as fast as possible
+**Q6.** Controlled braking (without ABS) means braking:  
+A. As hard as you can without locking the wheels  
+B. By locking the wheels and holding  
+C. With the parking brake only  
+D. By pumping as fast as possible  
 
-**Q7.** In stab braking (without ABS), after the wheels lock you:
-A. Hold the brakes down harder
-B. Release until the wheels start rolling, then reapply fully
-C. Pull the parking brake
-D. Turn off the engine
+**Q7.** In stab braking (without ABS), after the wheels lock you:  
+A. Hold the brakes down harder  
+B. Release until the wheels start rolling, then reapply fully  
+C. Pull the parking brake  
+D. Turn off the engine  
 
-**Q8.** If your vehicle has ABS, in a hard stop you should:
-A. Stab-brake
-B. Pump the pedal rapidly
-C. Hold firm, steady pressure and let ABS work
-D. Use the parking brake instead
+**Q8.** If your vehicle has ABS, in a hard stop you should:  
+A. Stab-brake  
+B. Pump the pedal rapidly  
+C. Hold firm, steady pressure and let ABS work  
+D. Use the parking brake instead  
 
-**Q9.** Brake fade is caused by:
-A. Cold brakes
-B. Too much heat from overusing the brakes
-C. Low tank pressure
-D. New brake linings
+**Q9.** Brake fade is caused by:  
+A. Cold brakes  
+B. Too much heat from overusing the brakes  
+C. Low tank pressure  
+D. New brake linings  
 
-**Q10.** As brakes overheat, you must press:
-A. Less and less for the same stop
-B. Harder and harder for less braking
-C. The same as always
-D. Only the parking brake
+**Q10.** As brakes overheat, you must press:  
+A. Less and less for the same stop  
+B. Harder and harder for less braking  
+C. The same as always  
+D. Only the parking brake  
 
-**Q11.** Before going down a long, steep grade, you should:
-A. Shift to a higher gear
-B. Select the proper low gear at the top
-C. Release the parking brake slowly
-D. Drain the air tanks
+**Q11.** Before going down a long, steep grade, you should:  
+A. Shift to a higher gear  
+B. Select the proper low gear at the top  
+C. Release the parking brake slowly  
+D. Drain the air tanks  
 
-**Q12.** Why pick the low gear before the grade, not partway down?
-A. It saves fuel
-B. A heavy vehicle may be impossible to downshift once speed builds
-C. The law requires it at the top
-D. It keeps the tanks full
+**Q12.** Why pick the low gear before the grade, not partway down?  
+A. It saves fuel  
+B. A heavy vehicle may be impossible to downshift once speed builds  
+C. The law requires it at the top  
+D. It keeps the tanks full  
 
-**Q13.** The snub method of braking downhill means:
-A. One long, steady brake drag the whole way
-B. Firm presses that slow you about 5 mph below safe speed, then release
-C. Never using the brakes
-D. Pumping the pedal continuously
+**Q13.** The snub method of braking downhill means:  
+A. One long, steady brake drag the whole way  
+B. Firm presses that slow you about 5 mph below safe speed, then release  
+C. Never using the brakes  
+D. Pumping the pedal continuously  
 
-**Q14.** Short releases between brake presses on a grade help the brakes:
-A. Build air faster
-B. Shed heat and avoid fade
-C. Stay applied longer
-D. Wear out evenly
+**Q14.** Short releases between brake presses on a grade help the brakes:  
+A. Build air faster  
+B. Shed heat and avoid fade  
+C. Stay applied longer  
+D. Wear out evenly  
 
-**Q15.** If you lose your brakes on a mountain grade, you should:
-A. Shut off the engine
-B. Use a runaway-truck escape ramp
-C. Pull the trailer air supply only
-D. Speed up to the bottom
+**Q15.** If you lose your brakes on a mountain grade, you should:  
+A. Shut off the engine  
+B. Use a runaway-truck escape ramp  
+C. Pull the trailer air supply only  
+D. Speed up to the bottom  
 
-**Q16.** Wet brakes after deep water can:
-A. Work better than dry brakes
-B. Be weak, grab, or pull to one side
-C. Refill the air tanks
-D. Lower the tank pressure
+**Q16.** Wet brakes after deep water can:  
+A. Work better than dry brakes  
+B. Be weak, grab, or pull to one side  
+C. Refill the air tanks  
+D. Lower the tank pressure  
 
-**Q17.** To cross deep water safely, you should:
-A. Speed up in high gear
-B. Go slow in low gear with light, steady brake pressure
-C. Coast in neutral with no brakes
-D. Pump the brakes hard the whole way
+**Q17.** To cross deep water safely, you should:  
+A. Speed up in high gear  
+B. Go slow in low gear with light, steady brake pressure  
+C. Coast in neutral with no brakes  
+D. Pump the brakes hard the whole way  
 
-**Q18.** After crossing deep water, you dry the brakes by:
-A. Driving fast to blow them dry
-B. Keeping light brake pressure for a short distance to make heat
-C. Setting the parking brake
-D. Draining the tanks
+**Q18.** After crossing deep water, you dry the brakes by:  
+A. Driving fast to blow them dry  
+B. Keeping light brake pressure for a short distance to make heat  
+C. Setting the parking brake  
+D. Draining the tanks  
 
-**Q19.** After drying your brakes, before resuming speed you should:
-A. Make a test stop when it is safe
-B. Turn off the warning light
-C. Pump the pedal ten times
-D. Skip any further checks
+**Q19.** After drying your brakes, before resuming speed you should:  
+A. Make a test stop when it is safe  
+B. Turn off the warning light  
+C. Pump the pedal ten times  
+D. Skip any further checks  
 
-**Q20.** Locked wheels are dangerous mainly because:
-A. They cool the brakes too fast
-B. You cannot steer with locked wheels
-C. They raise tank pressure
-D. They drain the air system
+**Q20.** Locked wheels are dangerous mainly because:  
+A. They cool the brakes too fast  
+B. You cannot steer with locked wheels  
+C. They raise tank pressure  
+D. They drain the air system  
 
 ### Answer Key — Chapter 7
 
-**Q1: B** — Brake lag is the time for air to travel through the lines to the brakes. (See 7.1)
-**Q2: A** — Air brakes have a lag of about half a second. (See 7.1)
-**Q3: B** — Air-brake stopping distance adds a brake-lag distance to perception, reaction, and braking. (See 7.1)
-**Q4: C** — At 55 mph in good conditions, total stopping distance is about 450 feet. (See 7.1)
-**Q5: B** — Normal braking is steady, even pressure for a smooth stop. (See 7.2)
-**Q6: A** — Controlled braking is braking as hard as you can without locking the wheels. (See 7.2)
-**Q7: B** — In stab braking you release until the wheels roll again, then reapply fully. (See 7.2)
-**Q8: C** — With ABS, hold firm, steady pressure and let the system prevent lockup. (See 7.2)
-**Q9: B** — Fade is caused by too much heat from overusing the brakes. (See 7.3)
-**Q10: B** — Overheated brakes force you to press harder and harder for less braking. (See 7.3)
-**Q11: B** — Select the proper low gear at the top, before the grade. (See 7.4)
-**Q12: B** — Once a heavy vehicle builds speed, downshifting can be impossible, so choose the gear first. (See 7.4)
-**Q13: B** — The snub method uses firm presses to about 5 mph below safe speed, then a release. (See 7.4)
-**Q14: B** — Short releases let the brakes shed heat and avoid fade. (See 7.4)
-**Q15: B** — If you lose your brakes, use a runaway-truck escape ramp. (See 7.4)
-**Q16: B** — Wet brakes can be weak, grab, or pull to one side. (See 7.5)
-**Q17: B** — Cross deep water slowly in low gear with light, steady brake pressure. (See 7.5)
-**Q18: B** — Dry the brakes by keeping light pressure for a short distance to make heat. (See 7.5)
-**Q19: A** — Make a test stop when it's safe before resuming speed. (See 7.5)
-**Q20: B** — Locked wheels can't steer, which is why the braking methods keep them rolling. (See 7.2)
-
-<div class="pagebreak"></div>
+**Q1: B** — Brake lag is the time for air to travel through the lines to the brakes. (See 7.1)  
+**Q2: A** — Air brakes have a lag of about half a second. (See 7.1)  
+**Q3: B** — Air-brake stopping distance adds a brake-lag distance to perception, reaction, and braking. (See 7.1)  
+**Q4: C** — At 55 mph in good conditions, total stopping distance is about 450 feet. (See 7.1)  
+**Q5: B** — Normal braking is steady, even pressure for a smooth stop. (See 7.2)  
+**Q6: A** — Controlled braking is braking as hard as you can without locking the wheels. (See 7.2)  
+**Q7: B** — In stab braking you release until the wheels roll again, then reapply fully. (See 7.2)  
+**Q8: C** — With ABS, hold firm, steady pressure and let the system prevent lockup. (See 7.2)  
+**Q9: B** — Fade is caused by too much heat from overusing the brakes. (See 7.3)  
+**Q10: B** — Overheated brakes force you to press harder and harder for less braking. (See 7.3)  
+**Q11: B** — Select the proper low gear at the top, before the grade. (See 7.4)  
+**Q12: B** — Once a heavy vehicle builds speed, downshifting can be impossible, so choose the gear first. (See 7.4)  
+**Q13: B** — The snub method uses firm presses to about 5 mph below safe speed, then a release. (See 7.4)  
+**Q14: B** — Short releases let the brakes shed heat and avoid fade. (See 7.4)  
+**Q15: B** — If you lose your brakes, use a runaway-truck escape ramp. (See 7.4)  
+**Q16: B** — Wet brakes can be weak, grab, or pull to one side. (See 7.5)  
+**Q17: B** — Cross deep water slowly in low gear with light, steady brake pressure. (See 7.5)  
+**Q18: B** — Dry the brakes by keeping light pressure for a short distance to make heat. (See 7.5)  
+**Q19: A** — Make a test stop when it's safe before resuming speed. (See 7.5)  
+**Q20: B** — Locked wheels can't steer, which is why the braking methods keep them rolling. (See 7.2)  
 
 
-<div class="pagebreak"></div>
 
 # Chapter 8 · ABS and Common Problems
 
@@ -1949,789 +1919,774 @@ Quick recognitions the test may touch:
 
 ## Chapter 8 — Practice Questions
 
-**Q1.** ABS keeps the wheels from:
-A. Spinning when you accelerate
-B. Locking up during hard braking
-C. Turning on icy roads
-D. Building air pressure
+**Q1.** ABS keeps the wheels from:  
+A. Spinning when you accelerate  
+B. Locking up during hard braking  
+C. Turning on icy roads  
+D. Building air pressure  
 
-**Q2.** Which is TRUE about ABS?
-A. It always shortens your stopping distance
-B. It helps you keep steering control during hard braking
-C. It does the braking for you
-D. It lets you safely drive faster
+**Q2.** Which is TRUE about ABS?  
+A. It always shortens your stopping distance  
+B. It helps you keep steering control during hard braking  
+C. It does the braking for you  
+D. It lets you safely drive faster  
 
-**Q3.** With ABS, in a hard stop you should:
-A. Pump the pedal quickly
-B. Press firmly and hold steady pressure
-C. Stab-brake
-D. Use only the parking brake
+**Q3.** With ABS, in a hard stop you should:  
+A. Pump the pedal quickly  
+B. Press firmly and hold steady pressure  
+C. Stab-brake  
+D. Use only the parking brake  
 
-**Q4.** The ABS malfunction lamp is what color?
-A. Red
-B. Green
-C. Yellow
-D. Blue
+**Q4.** The ABS malfunction lamp is what color?  
+A. Red  
+B. Green  
+C. Yellow  
+D. Blue  
 
-**Q5.** On a trailer, the ABS malfunction lamp is located:
-A. On the rear doors
-B. On the left side
-C. Inside the cab
-D. On the roof
+**Q5.** On a trailer, the ABS malfunction lamp is located:  
+A. On the rear doors  
+B. On the left side  
+C. Inside the cab  
+D. On the roof  
 
-**Q6.** If your ABS fails, you:
-A. Lose all braking
-B. Still have normal brakes
-C. Can only use the parking brake
-D. Must stop immediately and not move
+**Q6.** If your ABS fails, you:  
+A. Lose all braking  
+B. Still have normal brakes  
+C. Can only use the parking brake  
+D. Must stop immediately and not move  
 
-**Q7.** An ABS lamp that stays on after start-up means:
-A. The tanks are full
-B. ABS may be switched off at one or more wheels
-C. The engine is overheating
-D. The parking brake is set
+**Q7.** An ABS lamp that stays on after start-up means:  
+A. The tanks are full  
+B. ABS may be switched off at one or more wheels  
+C. The engine is overheating  
+D. The parking brake is set  
 
-**Q8.** Does ABS change how you normally brake?
-A. Yes, you must pump with ABS
-B. No, you brake the same way
-C. Yes, you must stab-brake
-D. Yes, you brake with the parking knob
+**Q8.** Does ABS change how you normally brake?  
+A. Yes, you must pump with ABS  
+B. No, you brake the same way  
+C. Yes, you must stab-brake  
+D. Yes, you brake with the parking knob  
 
-**Q9.** If the low air pressure warning comes on while driving, you should:
-A. Keep driving until you find a repair shop
-B. Stop safely right away while the brakes still work
-C. Speed up to build pressure
-D. Pull the trailer air supply and continue
+**Q9.** If the low air pressure warning comes on while driving, you should:  
+A. Keep driving until you find a repair shop  
+B. Stop safely right away while the brakes still work  
+C. Speed up to build pressure  
+D. Pull the trailer air supply and continue  
 
-**Q10.** Why not keep driving after the low air warning comes on?
-A. The engine will stall
-B. Pressure may keep falling until the spring brakes apply on their own
-C. The lights will turn off
-D. The tires will overheat
+**Q10.** Why not keep driving after the low air warning comes on?  
+A. The engine will stall  
+B. Pressure may keep falling until the spring brakes apply on their own  
+C. The lights will turn off  
+D. The tires will overheat  
 
-**Q11.** Air pressure that builds too slowly at start-up points to:
-A. A full set of tanks
-B. A weak compressor or a leak
-C. New brake linings
-D. A cold engine only
+**Q11.** Air pressure that builds too slowly at start-up points to:  
+A. A full set of tanks  
+B. A weak compressor or a leak  
+C. New brake linings  
+D. A cold engine only  
 
-**Q12.** A vehicle that pulls to one side during a test stop likely has:
-A. A brake problem
-B. Too much air pressure
-C. A drained alcohol evaporator
-D. A yellow ABS lamp only
+**Q12.** A vehicle that pulls to one side during a test stop likely has:  
+A. A brake problem  
+B. Too much air pressure  
+C. A drained alcohol evaporator  
+D. A yellow ABS lamp only  
 
-**Q13.** Needing more and more application pressure to hold the same speed downhill is a sign of:
-A. ABS working
-B. Brake fade
-C. A full tank
-D. A frozen drain
+**Q13.** Needing more and more application pressure to hold the same speed downhill is a sign of:  
+A. ABS working  
+B. Brake fade  
+C. A full tank  
+D. A frozen drain  
 
-**Q14.** If only the tractor has ABS and the trailer does not, you should:
-A. Not use the brakes at all
-B. Brake normally and get the benefit on the tractor
-C. Pump the pedal hard
-D. Set the parking brake to stop
+**Q14.** If only the tractor has ABS and the trailer does not, you should:  
+A. Not use the brakes at all  
+B. Brake normally and get the benefit on the tractor  
+C. Pump the pedal hard  
+D. Set the parking brake to stop  
 
 ### Answer Key — Chapter 8
 
-**Q1: B** — ABS keeps the wheels from locking up during hard braking. (See 8.1)
-**Q2: B** — ABS helps you keep steering control during hard braking. (See 8.1)
-**Q3: B** — With ABS, press firmly and hold steady pressure; don't pump or stab. (See 8.2)
-**Q4: C** — The ABS malfunction lamp is yellow. (See 8.3)
-**Q5: B** — On a trailer, the yellow ABS lamp is on the left side. (See 8.3)
-**Q6: B** — If ABS fails, you still have normal brakes. (See 8.3)
-**Q7: B** — A lamp that stays on means ABS may be disabled at one or more wheels. (See 8.3)
-**Q8: B** — ABS does not change normal braking; you brake the same way. (See 8.1)
-**Q9: B** — Stop safely right away while the service brakes still work. (See 8.4)
-**Q10: B** — Pressure may keep dropping until the spring brakes apply on their own. (See 8.4)
-**Q11: B** — Slow build-up points to a weak compressor or a leak. (See 8.5)
-**Q12: A** — Pulling to one side on a stop points to a brake problem. (See 8.5)
-**Q13: B** — Rising application pressure for the same speed is a sign of brake fade. (See 8.5)
-**Q14: B** — Brake normally; you still get the ABS benefit on the tractor. (See 8.2)
-
-<div class="pagebreak"></div>
+**Q1: B** — ABS keeps the wheels from locking up during hard braking. (See 8.1)  
+**Q2: B** — ABS helps you keep steering control during hard braking. (See 8.1)  
+**Q3: B** — With ABS, press firmly and hold steady pressure; don't pump or stab. (See 8.2)  
+**Q4: C** — The ABS malfunction lamp is yellow. (See 8.3)  
+**Q5: B** — On a trailer, the yellow ABS lamp is on the left side. (See 8.3)  
+**Q6: B** — If ABS fails, you still have normal brakes. (See 8.3)  
+**Q7: B** — A lamp that stays on means ABS may be disabled at one or more wheels. (See 8.3)  
+**Q8: B** — ABS does not change normal braking; you brake the same way. (See 8.1)  
+**Q9: B** — Stop safely right away while the service brakes still work. (See 8.4)  
+**Q10: B** — Pressure may keep dropping until the spring brakes apply on their own. (See 8.4)  
+**Q11: B** — Slow build-up points to a weak compressor or a leak. (See 8.5)  
+**Q12: A** — Pulling to one side on a stop points to a brake problem. (See 8.5)  
+**Q13: B** — Rising application pressure for the same speed is a sign of brake fade. (See 8.5)  
+**Q14: B** — Brake normally; you still get the ABS benefit on the tractor. (See 8.2)  
 
 
-<div class="pagebreak"></div>
 
 # Mixed Review 3 — Cumulative (Chapters 1–8)
 
 This one pulls from the whole book, with extra weight on Chapters 7 and 8. Take it a few days after Chapter 8, before you start the full-length tests. Answer all fifteen, then score and reread any section you miss.
 
-**Q1.** Brake lag on air brakes is about:
-A. Half a second
-B. Five seconds
-C. Thirty seconds
-D. There is no lag
+**Q1.** Brake lag on air brakes is about:  
+A. Half a second  
+B. Five seconds  
+C. Thirty seconds  
+D. There is no lag  
 
-**Q2.** ABS helps you:
-A. Stop in a much shorter distance
-B. Keep steering control during hard braking
-C. Drive faster on ice
-D. Skip the brake check
+**Q2.** ABS helps you:  
+A. Stop in a much shorter distance  
+B. Keep steering control during hard braking  
+C. Drive faster on ice  
+D. Skip the brake check  
 
-**Q3.** Total stopping distance for air brakes includes perception, reaction, braking, and:
-A. Brake-lag distance
-B. Parking distance
-C. Fuel distance
-D. Steering distance
+**Q3.** Total stopping distance for air brakes includes perception, reaction, braking, and:  
+A. Brake-lag distance  
+B. Parking distance  
+C. Fuel distance  
+D. Steering distance  
 
-**Q4.** The ABS malfunction lamp is what color?
-A. Red
-B. Green
-C. Yellow
-D. Blue
+**Q4.** The ABS malfunction lamp is what color?  
+A. Red  
+B. Green  
+C. Yellow  
+D. Blue  
 
-**Q5.** Before a long, steep downgrade, you should:
-A. Shift to a higher gear
-B. Select the proper low gear at the top
-C. Drain the air tanks
-D. Release the parking brake
+**Q5.** Before a long, steep downgrade, you should:  
+A. Shift to a higher gear  
+B. Select the proper low gear at the top  
+C. Drain the air tanks  
+D. Release the parking brake  
 
-**Q6.** If your ABS fails, you:
-A. Lose all braking
-B. Still have normal brakes
-C. Can use only the parking brake
-D. Must stop and not move
+**Q6.** If your ABS fails, you:  
+A. Lose all braking  
+B. Still have normal brakes  
+C. Can use only the parking brake  
+D. Must stop and not move  
 
-**Q7.** The snub method of braking downhill means:
-A. One long brake drag the whole way
-B. Firm presses to about 5 mph below safe speed, then release
-C. Never touching the brakes
-D. Pumping the pedal nonstop
+**Q7.** The snub method of braking downhill means:  
+A. One long brake drag the whole way  
+B. Firm presses to about 5 mph below safe speed, then release  
+C. Never touching the brakes  
+D. Pumping the pedal nonstop  
 
-**Q8.** If the low air warning comes on while driving, you should:
-A. Keep going to find a shop
-B. Stop safely right away while the brakes still work
-C. Speed up to build pressure
-D. Pull the trailer air supply and continue
+**Q8.** If the low air warning comes on while driving, you should:  
+A. Keep going to find a shop  
+B. Stop safely right away while the brakes still work  
+C. Speed up to build pressure  
+D. Pull the trailer air supply and continue  
 
-**Q9.** The governor cut-in pressure is about:
-A. 60 psi
-B. 100 psi
-C. 125 psi
-D. 150 psi
+**Q9.** The governor cut-in pressure is about:  
+A. 60 psi  
+B. 100 psi  
+C. 125 psi  
+D. 150 psi  
 
-**Q10.** With ABS, in a hard stop you should:
-A. Pump the pedal fast
-B. Press firmly and hold steady pressure
-C. Stab-brake
-D. Use the parking brake
+**Q10.** With ABS, in a hard stop you should:  
+A. Pump the pedal fast  
+B. Press firmly and hold steady pressure  
+C. Stab-brake  
+D. Use the parking brake  
 
-**Q11.** Wet brakes after deep water can:
-A. Work better than dry brakes
-B. Be weak, grab, or pull to one side
-C. Refill the tanks
-D. Lower the cut-out pressure
+**Q11.** Wet brakes after deep water can:  
+A. Work better than dry brakes  
+B. Be weak, grab, or pull to one side  
+C. Refill the tanks  
+D. Lower the cut-out pressure  
 
-**Q12.** The seven-step check mnemonic in this book is:
-A. "Stop Before Some Wait Around Run Good"
-B. "Good Run Around, Wait Some Before Stop"
-C. "Build Before You Roll"
-D. "Drain Every Tank Daily"
+**Q12.** The seven-step check mnemonic in this book is:  
+A. "Stop Before Some Wait Around Run Good"  
+B. "Good Run Around, Wait Some Before Stop"  
+C. "Build Before You Roll"  
+D. "Drain Every Tank Daily"  
 
-**Q13.** On a trailer, the ABS malfunction lamp is on the:
-A. Rear doors
-B. Left side
-C. Roof
-D. Right rear corner only
+**Q13.** On a trailer, the ABS malfunction lamp is on the:  
+A. Rear doors  
+B. Left side  
+C. Roof  
+D. Right rear corner only  
 
-**Q14.** Released leakage limits are 2 psi (single) and 3 psi (combination). Applied limits are:
-A. 1 and 2
-B. 3 and 4
-C. 5 and 6
-D. The same, 2 and 3
+**Q14.** Released leakage limits are 2 psi (single) and 3 psi (combination). Applied limits are:  
+A. 1 and 2  
+B. 3 and 4  
+C. 5 and 6  
+D. The same, 2 and 3  
 
-**Q15.** A runaway-truck escape ramp is used when:
-A. You want to park overnight
-B. You have lost your brakes on a grade
-C. The warning light comes on at idle
-D. The tanks need draining
+**Q15.** A runaway-truck escape ramp is used when:  
+A. You want to park overnight  
+B. You have lost your brakes on a grade  
+C. The warning light comes on at idle  
+D. The tanks need draining  
 
 ### Answer Key — Mixed Review 3
 
-**Q1: A** — Air brakes have a brake lag of about half a second. (See 7.1)
-**Q2: B** — ABS helps you keep steering control during hard braking. (See 8.1)
-**Q3: A** — Air-brake stopping distance adds a brake-lag distance. (See 7.1)
-**Q4: C** — The ABS malfunction lamp is yellow. (See 8.3)
-**Q5: B** — Select the proper low gear at the top, before the grade. (See 7.4)
-**Q6: B** — If ABS fails, you still have normal brakes. (See 8.3)
-**Q7: B** — The snub method uses firm presses to about 5 mph below safe speed, then a release. (See 7.4)
-**Q8: B** — Stop safely right away while the service brakes still work. (See 8.4)
-**Q9: B** — The governor cut-in is about 100 psi. (See 5.2)
-**Q10: B** — With ABS, press firmly and hold steady; don't pump or stab. (See 8.2)
-**Q11: B** — Wet brakes can be weak, grab, or pull to one side. (See 7.5)
-**Q12: B** — The mnemonic is "Good Run Around, Wait Some Before Stop." (See 6.1)
-**Q13: B** — On a trailer, the yellow ABS lamp is on the left side. (See 8.3)
-**Q14: B** — Applied limits are 3 psi (single) and 4 psi (combination). (See 5.6)
-**Q15: B** — Use an escape ramp when you have lost your brakes on a grade. (See 7.4)
-
-<div class="pagebreak"></div>
+**Q1: A** — Air brakes have a brake lag of about half a second. (See 7.1)  
+**Q2: B** — ABS helps you keep steering control during hard braking. (See 8.1)  
+**Q3: A** — Air-brake stopping distance adds a brake-lag distance. (See 7.1)  
+**Q4: C** — The ABS malfunction lamp is yellow. (See 8.3)  
+**Q5: B** — Select the proper low gear at the top, before the grade. (See 7.4)  
+**Q6: B** — If ABS fails, you still have normal brakes. (See 8.3)  
+**Q7: B** — The snub method uses firm presses to about 5 mph below safe speed, then a release. (See 7.4)  
+**Q8: B** — Stop safely right away while the service brakes still work. (See 8.4)  
+**Q9: B** — The governor cut-in is about 100 psi. (See 5.2)  
+**Q10: B** — With ABS, press firmly and hold steady; don't pump or stab. (See 8.2)  
+**Q11: B** — Wet brakes can be weak, grab, or pull to one side. (See 7.5)  
+**Q12: B** — The mnemonic is "Good Run Around, Wait Some Before Stop." (See 6.1)  
+**Q13: B** — On a trailer, the yellow ABS lamp is on the left side. (See 8.3)  
+**Q14: B** — Applied limits are 3 psi (single) and 4 psi (combination). (See 5.6)  
+**Q15: B** — Use an escape ramp when you have lost your brakes on a grade. (See 7.4)  
 
 
-<div class="pagebreak"></div>
 
 # Practice Test 1 · Diagnostic
 
 Twenty-five questions, just like the real test. Take this one first, before you've polished everything, to find your weak spots. Set a timer if you like, answer every question before checking the key, and score yourself out of 25. **20 right is passing (80%).** Mark the ones you miss and reread those sections.
 
-**Q1.** Passing the air brakes test removes which restriction from your CDL?
-A. "K" restriction
-B. "L" restriction
-C. "N" restriction
-D. "V" restriction
+**Q1.** Passing the air brakes test removes which restriction from your CDL?  
+A. "K" restriction  
+B. "L" restriction  
+C. "N" restriction  
+D. "V" restriction  
 
-**Q2.** Air brakes use what to make the brakes work?
-A. Engine oil
-B. Compressed air
-C. Brake fluid
-D. Electric current
+**Q2.** Air brakes use what to make the brakes work?  
+A. Engine oil  
+B. Compressed air  
+C. Brake fluid  
+D. Electric current  
 
-**Q3.** The governor stops the compressor from pumping (cut-out) at about:
-A. 60 psi
-B. 100 psi
-C. 125 psi
-D. 150 psi
+**Q3.** The governor stops the compressor from pumping (cut-out) at about:  
+A. 60 psi  
+B. 100 psi  
+C. 125 psi  
+D. 150 psi  
 
-**Q4.** The three braking systems combined in a heavy vehicle are service, parking, and:
-A. Hydraulic
-B. Emergency
-C. Trailer
-D. Electric
+**Q4.** The three braking systems combined in a heavy vehicle are service, parking, and:  
+A. Hydraulic  
+B. Emergency  
+C. Trailer  
+D. Electric  
 
-**Q5.** Why must the air tanks be drained?
-A. Water and oil collect and can cause problems
-B. To lower the cut-out pressure
-C. To cool the engine
-D. To replace the air
+**Q5.** Why must the air tanks be drained?  
+A. Water and oil collect and can cause problems  
+B. To lower the cut-out pressure  
+C. To cool the engine  
+D. To replace the air  
 
-**Q6.** The low air pressure warning must come on before pressure drops below about:
-A. 20 psi
-B. 40 psi
-C. 60 psi
-D. 100 psi
+**Q6.** The low air pressure warning must come on before pressure drops below about:  
+A. 20 psi  
+B. 40 psi  
+C. 60 psi  
+D. 100 psi  
 
-**Q7.** Spring brakes come fully on by themselves at about:
-A. 20 to 45 psi
-B. 55 to 75 psi
-C. 85 to 100 psi
-D. 125 to 150 psi
+**Q7.** Spring brakes come fully on by themselves at about:  
+A. 20 to 45 psi  
+B. 55 to 75 psi  
+C. 85 to 100 psi  
+D. 125 to 150 psi  
 
-**Q8.** The parking brake control knob is:
-A. Yellow and diamond-shaped
-B. Red and eight-sided
-C. Blue and round
-D. Black and square
+**Q8.** The parking brake control knob is:  
+A. Yellow and diamond-shaped  
+B. Red and eight-sided  
+C. Blue and round  
+D. Black and square  
 
-**Q9.** Released, with the engine off, a single vehicle should lose no more than:
-A. 2 psi per minute
-B. 4 psi per minute
-C. 6 psi per minute
-D. 8 psi per minute
+**Q9.** Released, with the engine off, a single vehicle should lose no more than:  
+A. 2 psi per minute  
+B. 4 psi per minute  
+C. 6 psi per minute  
+D. 8 psi per minute  
 
-**Q10.** The safety valve is usually set to open at:
-A. 100 psi
-B. 125 psi
-C. 150 psi
-D. 200 psi
+**Q10.** The safety valve is usually set to open at:  
+A. 100 psi  
+B. 125 psi  
+C. 150 psi  
+D. 200 psi  
 
-**Q11.** Before driving a dual air system, build pressure to at least:
-A. 60 psi in one system
-B. 100 psi in both systems
-C. 125 psi in the primary
-D. 20 psi in either
+**Q11.** Before driving a dual air system, build pressure to at least:  
+A. 60 psi in one system  
+B. 100 psi in both systems  
+C. 125 psi in the primary  
+D. 20 psi in either  
 
-**Q12.** What holds the spring brakes off during normal driving?
-A. Air pressure
-B. Brake fluid
-C. The parking knob
-D. The stop-light switch
+**Q12.** What holds the spring brakes off during normal driving?  
+A. Air pressure  
+B. Brake fluid  
+C. The parking knob  
+D. The stop-light switch  
 
-**Q13.** The first step of the seven-step air brake check is to test the:
-A. Low air warning
-B. Governor cut-out and cut-in
-C. Service brakes
-D. Build-up rate
+**Q13.** The first step of the seven-step air brake check is to test the:  
+A. Low air warning  
+B. Governor cut-out and cut-in  
+C. Service brakes  
+D. Build-up rate  
 
-**Q14.** Brake fade is caused by:
-A. Cold weather
-B. Too much heat from overusing the brakes
-C. Low tire pressure
-D. New linings
+**Q14.** Brake fade is caused by:  
+A. Cold weather  
+B. Too much heat from overusing the brakes  
+C. Low tire pressure  
+D. New linings  
 
-**Q15.** Air brakes have a brake lag of about:
-A. Half a second
-B. Three seconds
-C. Ten seconds
-D. No lag at all
+**Q15.** Air brakes have a brake lag of about:  
+A. Half a second  
+B. Three seconds  
+C. Ten seconds  
+D. No lag at all  
 
-**Q16.** ABS helps you:
-A. Stop in a shorter distance every time
-B. Keep steering control during hard braking
-C. Drive faster in rain
-D. Skip the brake check
+**Q16.** ABS helps you:  
+A. Stop in a shorter distance every time  
+B. Keep steering control during hard braking  
+C. Drive faster in rain  
+D. Skip the brake check  
 
-**Q17.** When the low air warning comes on, you should:
-A. Wait for the spring brakes to apply
-B. Stop safely while the service brakes still work
-C. Pump the brakes hard
-D. Release the parking brake
+**Q17.** When the low air warning comes on, you should:  
+A. Wait for the spring brakes to apply  
+B. Stop safely while the service brakes still work  
+C. Pump the brakes hard  
+D. Release the parking brake  
 
-**Q18.** Before a long, steep downgrade, you should:
-A. Shift to a higher gear
-B. Select the proper low gear at the top
-C. Drain the tanks
-D. Release the parking brake
+**Q18.** Before a long, steep downgrade, you should:  
+A. Shift to a higher gear  
+B. Select the proper low gear at the top  
+C. Drain the tanks  
+D. Release the parking brake  
 
-**Q19.** The brake pedal is also called the:
-A. Governor
-B. Treadle or foot valve
-C. Slack adjuster
-D. Wig-wag
+**Q19.** The brake pedal is also called the:  
+A. Governor  
+B. Treadle or foot valve  
+C. Slack adjuster  
+D. Wig-wag  
 
-**Q20.** The ABS malfunction lamp is what color?
-A. Red
-B. Green
-C. Yellow
-D. Blue
+**Q20.** The ABS malfunction lamp is what color?  
+A. Red  
+B. Green  
+C. Yellow  
+D. Blue  
 
-**Q21.** Applied, with the engine off, a combination vehicle should lose no more than:
-A. 2 psi per minute
-B. 4 psi per minute
-C. 6 psi per minute
-D. 9 psi per minute
+**Q21.** Applied, with the engine off, a combination vehicle should lose no more than:  
+A. 2 psi per minute  
+B. 4 psi per minute  
+C. 6 psi per minute  
+D. 9 psi per minute  
 
-**Q22.** A manually operated tank drain should be opened:
-A. Once a week
-B. At the end of each driving day
-C. Only at inspection time
-D. Only in winter
+**Q22.** A manually operated tank drain should be opened:  
+A. Once a week  
+B. At the end of each driving day  
+C. Only at inspection time  
+D. Only in winter  
 
-**Q23.** To clear the "L" restriction, besides passing the written test you must:
-A. Hold the license for a year
-B. Take the road test in a vehicle with air brakes
-C. Pay a federal fee
-D. Pass a medical exam
+**Q23.** To clear the "L" restriction, besides passing the written test you must:  
+A. Hold the license for a year  
+B. Take the road test in a vehicle with air brakes  
+C. Pay a federal fee  
+D. Pass a medical exam  
 
-**Q24.** On a dual system, air should build from 85 to 100 psi within:
-A. 15 seconds
-B. 45 seconds
-C. 2 minutes
-D. 5 minutes
+**Q24.** On a dual system, air should build from 85 to 100 psi within:  
+A. 15 seconds  
+B. 45 seconds  
+C. 2 minutes  
+D. 5 minutes  
 
-**Q25.** If your ABS fails while driving, you:
-A. Lose all braking
-B. Still have normal brakes
-C. Must stop and not move
-D. Can only use the parking brake
+**Q25.** If your ABS fails while driving, you:  
+A. Lose all braking  
+B. Still have normal brakes  
+C. Must stop and not move  
+D. Can only use the parking brake  
 
 ### Answer Key — Practice Test 1
 
-**Q1: B** — It removes the "L" (no air brakes) restriction. (See 1.1)
-**Q2: B** — Air brakes use compressed air. (See 2.1)
-**Q3: C** — The governor cuts out at about 125 psi. (See 3.1, 5.2)
-**Q4: B** — Service, parking, and emergency. (See 2.2)
-**Q5: A** — Water and oil collect and can cause problems such as freezing. (See 3.2)
-**Q6: C** — The warning must come on before about 60 psi. (See 3.6, 5.4)
-**Q7: A** — Spring brakes come on at about 20 to 45 psi. (See 4.2, 5.5)
-**Q8: A** — The parking brake knob is yellow and diamond-shaped. (See 4.3)
-**Q9: A** — Released, a single vehicle loses no more than 2 psi per minute. (See 5.6)
-**Q10: C** — The safety valve opens at about 150 psi. (See 3.3)
-**Q11: B** — Build at least 100 psi in both systems. (See 4.1)
-**Q12: A** — Air pressure holds the spring brakes off. (See 4.2)
-**Q13: B** — Step 1 tests the governor cut-out and cut-in. (See 6.2)
-**Q14: B** — Fade comes from too much heat from overuse. (See 3.5, 7.3)
-**Q15: A** — Brake lag is about half a second. (See 7.1)
-**Q16: B** — ABS helps you keep steering control. (See 8.1)
-**Q17: B** — Stop safely while the service brakes still work. (See 5.4, 8.4)
-**Q18: B** — Select the proper low gear at the top. (See 7.4)
-**Q19: B** — The pedal is also the treadle or foot valve. (See 3.4)
-**Q20: C** — The ABS malfunction lamp is yellow. (See 8.3)
-**Q21: B** — Applied, a combination vehicle loses no more than 4 psi per minute. (See 5.6)
-**Q22: B** — Open a manual drain at the end of each driving day. (See 3.2)
-**Q23: B** — Take the road test in an air-brake-equipped vehicle. (See 1.4)
-**Q24: B** — Air should build 85 to 100 psi within 45 seconds. (See 5.3)
-**Q25: B** — If ABS fails, you still have normal brakes. (See 8.3)
-
-<div class="pagebreak"></div>
+**Q1: B** — It removes the "L" (no air brakes) restriction. (See 1.1)  
+**Q2: B** — Air brakes use compressed air. (See 2.1)  
+**Q3: C** — The governor cuts out at about 125 psi. (See 3.1, 5.2)  
+**Q4: B** — Service, parking, and emergency. (See 2.2)  
+**Q5: A** — Water and oil collect and can cause problems such as freezing. (See 3.2)  
+**Q6: C** — The warning must come on before about 60 psi. (See 3.6, 5.4)  
+**Q7: A** — Spring brakes come on at about 20 to 45 psi. (See 4.2, 5.5)  
+**Q8: A** — The parking brake knob is yellow and diamond-shaped. (See 4.3)  
+**Q9: A** — Released, a single vehicle loses no more than 2 psi per minute. (See 5.6)  
+**Q10: C** — The safety valve opens at about 150 psi. (See 3.3)  
+**Q11: B** — Build at least 100 psi in both systems. (See 4.1)  
+**Q12: A** — Air pressure holds the spring brakes off. (See 4.2)  
+**Q13: B** — Step 1 tests the governor cut-out and cut-in. (See 6.2)  
+**Q14: B** — Fade comes from too much heat from overuse. (See 3.5, 7.3)  
+**Q15: A** — Brake lag is about half a second. (See 7.1)  
+**Q16: B** — ABS helps you keep steering control. (See 8.1)  
+**Q17: B** — Stop safely while the service brakes still work. (See 5.4, 8.4)  
+**Q18: B** — Select the proper low gear at the top. (See 7.4)  
+**Q19: B** — The pedal is also the treadle or foot valve. (See 3.4)  
+**Q20: C** — The ABS malfunction lamp is yellow. (See 8.3)  
+**Q21: B** — Applied, a combination vehicle loses no more than 4 psi per minute. (See 5.6)  
+**Q22: B** — Open a manual drain at the end of each driving day. (See 3.2)  
+**Q23: B** — Take the road test in an air-brake-equipped vehicle. (See 1.4)  
+**Q24: B** — Air should build 85 to 100 psi within 45 seconds. (See 5.3)  
+**Q25: B** — If ABS fails, you still have normal brakes. (See 8.3)  
 
 
-<div class="pagebreak"></div>
 
 # Practice Test 2 · Exam Simulation
 
 Another twenty-five questions, mixed across the whole book. Treat this like the real thing: no notes, answer every question, then score out of 25. **20 right passes.** Run the miss loop on anything you get wrong.
 
-**Q1.** A driver passes the written air brakes test but takes the road test in a vehicle without air brakes. The result is:
-A. The "L" restriction is removed
-B. The "L" restriction stays on the license
-C. The written test must be retaken
-D. The license is suspended
+**Q1.** A driver passes the written air brakes test but takes the road test in a vehicle without air brakes. The result is:  
+A. The "L" restriction is removed  
+B. The "L" restriction stays on the license  
+C. The written test must be retaken  
+D. The license is suspended  
 
-**Q2.** The governor lets the compressor start pumping again (cut-in) at about:
-A. 60 psi
-B. 100 psi
-C. 125 psi
-D. 150 psi
+**Q2.** The governor lets the compressor start pumping again (cut-in) at about:  
+A. 60 psi  
+B. 100 psi  
+C. 125 psi  
+D. 150 psi  
 
-**Q3.** A truck is carrying a load down a long grade and the driver notices it takes more and more pedal pressure to hold the same speed. This is a sign of:
-A. A full tank
-B. Brake fade
-C. A frozen drain
-D. A failed stop light
+**Q3.** A truck is carrying a load down a long grade and the driver notices it takes more and more pedal pressure to hold the same speed. This is a sign of:  
+A. A full tank  
+B. Brake fade  
+C. A frozen drain  
+D. A failed stop light  
 
-**Q4.** Pulling the yellow diamond-shaped knob out does what?
-A. Sends air to the trailer
-B. Sets the parking (spring) brakes
-C. Drains the tanks
-D. Releases the steering
+**Q4.** Pulling the yellow diamond-shaped knob out does what?  
+A. Sends air to the trailer  
+B. Sets the parking (spring) brakes  
+C. Drains the tanks  
+D. Releases the steering  
 
-**Q5.** In the seven-step check, the warning light and buzzer should come on by about:
-A. 20 psi
-B. 45 psi
-C. 60 psi
-D. 100 psi
+**Q5.** In the seven-step check, the warning light and buzzer should come on by about:  
+A. 20 psi  
+B. 45 psi  
+C. 60 psi  
+D. 100 psi  
 
-**Q6.** The alcohol evaporator helps:
-A. Cool the brakes on hills
-B. Reduce ice in the air system in cold weather
-C. Clean the linings
-D. Raise tank pressure
+**Q6.** The alcohol evaporator helps:  
+A. Cool the brakes on hills  
+B. Reduce ice in the air system in cold weather  
+C. Clean the linings  
+D. Raise tank pressure  
 
-**Q7.** Which braking method is correct for a hard stop in a vehicle WITHOUT ABS?
-A. Controlled braking — as hard as you can without locking the wheels
-B. Pumping the pedal as fast as possible
-C. Using only the parking brake
-D. Stab braking with the wheels held locked
+**Q7.** Which braking method is correct for a hard stop in a vehicle WITHOUT ABS?  
+A. Controlled braking — as hard as you can without locking the wheels  
+B. Pumping the pedal as fast as possible  
+C. Using only the parking brake  
+D. Stab braking with the wheels held locked  
 
-**Q8.** You park on level ground right after a long, steep downgrade. The brakes are very hot. You should:
-A. Set the parking brake firmly
-B. Chock the wheels and let the brakes cool
-C. Drain the tanks first
-D. Release the trailer air supply
+**Q8.** You park on level ground right after a long, steep downgrade. The brakes are very hot. You should:  
+A. Set the parking brake firmly  
+B. Chock the wheels and let the brakes cool  
+C. Drain the tanks first  
+D. Release the trailer air supply  
 
-**Q9.** The application pressure gauge shows:
-A. How much air is in the tanks
-B. How much air pressure you are sending to the brakes
-C. The cut-out pressure
-D. The outside temperature
+**Q9.** The application pressure gauge shows:  
+A. How much air is in the tanks  
+B. How much air pressure you are sending to the brakes  
+C. The cut-out pressure  
+D. The outside temperature  
 
-**Q10.** On a trailer, the yellow ABS malfunction lamp is on the:
-A. Roof
-B. Left side
-C. Rear doors
-D. Right front
+**Q10.** On a trailer, the yellow ABS malfunction lamp is on the:  
+A. Roof  
+B. Left side  
+C. Rear doors  
+D. Right front  
 
-**Q11.** Applied, with the engine off, a single vehicle should lose no more than:
-A. 1 psi per minute
-B. 3 psi per minute
-C. 6 psi per minute
-D. 9 psi per minute
+**Q11.** Applied, with the engine off, a single vehicle should lose no more than:  
+A. 1 psi per minute  
+B. 3 psi per minute  
+C. 6 psi per minute  
+D. 9 psi per minute  
 
-**Q12.** The S-cam in a brake is turned by the:
-A. Governor
-B. Slack adjuster
-C. Compressor
-D. Drain valve
+**Q12.** The S-cam in a brake is turned by the:  
+A. Governor  
+B. Slack adjuster  
+C. Compressor  
+D. Drain valve  
 
-**Q13.** With ABS, the correct way to make a hard stop is to:
-A. Pump the pedal
-B. Press firmly and hold steady pressure
-C. Stab-brake
-D. Set the parking brake
+**Q13.** With ABS, the correct way to make a hard stop is to:  
+A. Pump the pedal  
+B. Press firmly and hold steady pressure  
+C. Stab-brake  
+D. Set the parking brake  
 
-**Q14.** A driver crosses deep water. To keep the brakes working, the driver should:
-A. Speed up in high gear
-B. Go slow in low gear with light, steady brake pressure
-C. Coast in neutral with no brakes
-D. Pump the brakes hard the whole way
+**Q14.** A driver crosses deep water. To keep the brakes working, the driver should:  
+A. Speed up in high gear  
+B. Go slow in low gear with light, steady brake pressure  
+C. Coast in neutral with no brakes  
+D. Pump the brakes hard the whole way  
 
-**Q15.** Which number has a time limit attached?
-A. The cut-out pressure
-B. The air build-up rate
-C. The spring-brake pressure
-D. The safety valve setting
+**Q15.** Which number has a time limit attached?  
+A. The cut-out pressure  
+B. The air build-up rate  
+C. The spring-brake pressure  
+D. The safety valve setting  
 
-**Q16.** The stop-light switch turns on the brake lights when you:
-A. Start the engine
-B. Apply the brakes
-C. Drain the tanks
-D. Release the parking brake
+**Q16.** The stop-light switch turns on the brake lights when you:  
+A. Start the engine  
+B. Apply the brakes  
+C. Drain the tanks  
+D. Release the parking brake  
 
-**Q17.** A vehicle pulls hard to one side during the rolling service-brake test. This means:
-A. The brakes are working well
-B. There is a brake problem to inspect
-C. The tanks are overfilled
-D. The ABS is active
+**Q17.** A vehicle pulls hard to one side during the rolling service-brake test. This means:  
+A. The brakes are working well  
+B. There is a brake problem to inspect  
+C. The tanks are overfilled  
+D. The ABS is active  
 
-**Q18.** Why pick your low gear before starting down a grade, not partway down?
-A. It saves fuel
-B. A heavy vehicle may be impossible to downshift once speed builds
-C. The law requires it
-D. It keeps the tanks full
+**Q18.** Why pick your low gear before starting down a grade, not partway down?  
+A. It saves fuel  
+B. A heavy vehicle may be impossible to downshift once speed builds  
+C. The law requires it  
+D. It keeps the tanks full  
 
-**Q19.** The combined air loss limit (released) for a combination vehicle is:
-A. 2 psi per minute
-B. 3 psi per minute
-C. 5 psi per minute
-D. 7 psi per minute
+**Q19.** The combined air loss limit (released) for a combination vehicle is:  
+A. 2 psi per minute  
+B. 3 psi per minute  
+C. 5 psi per minute  
+D. 7 psi per minute  
 
-**Q20.** Which statement about ABS is TRUE?
-A. It shortens your stopping distance every time
-B. It does not change how you normally brake
-C. It does the braking for you
-D. It lets you follow more closely
+**Q20.** Which statement about ABS is TRUE?  
+A. It shortens your stopping distance every time  
+B. It does not change how you normally brake  
+C. It does the braking for you  
+D. It lets you follow more closely  
 
-**Q21.** Pushing the red eight-sided knob in does what?
-A. Sets the trailer's spring brakes
-B. Sends air to the trailer
-C. Drains the front tank
-D. Releases the parking brake
+**Q21.** Pushing the red eight-sided knob in does what?  
+A. Sets the trailer's spring brakes  
+B. Sends air to the trailer  
+C. Drains the front tank  
+D. Releases the parking brake  
 
-**Q22.** Linings soaked with oil or grease are a problem because they:
-A. Make the brakes too strong
-B. Reduce braking and count as a defect
-C. Help the brakes cool
-D. Raise tank pressure
+**Q22.** Linings soaked with oil or grease are a problem because they:  
+A. Make the brakes too strong  
+B. Reduce braking and count as a defect  
+C. Help the brakes cool  
+D. Raise tank pressure  
 
-**Q23.** The low air warning comes on near 60 psi and the spring brakes apply near 20–45 psi. This means:
-A. The spring brakes apply first
-B. The warning comes first; the spring brakes act later if ignored
-C. They happen at the same time
-D. The order changes each trip
+**Q23.** The low air warning comes on near 60 psi and the spring brakes apply near 20–45 psi. This means:  
+A. The spring brakes apply first  
+B. The warning comes first; the spring brakes act later if ignored  
+C. They happen at the same time  
+D. The order changes each trip  
 
-**Q24.** When pulling on a slack adjuster by hand, it should move no more than about:
-A. One inch
-B. Three inches
-C. Six inches
-D. It should not move at all
+**Q24.** When pulling on a slack adjuster by hand, it should move no more than about:  
+A. One inch  
+B. Three inches  
+C. Six inches  
+D. It should not move at all  
 
-**Q25.** If you lose your brakes on a mountain grade, you should:
-A. Shut off the engine and coast
-B. Use a runaway-truck escape ramp
-C. Pull only the trailer air supply
-D. Speed up to the bottom
+**Q25.** If you lose your brakes on a mountain grade, you should:  
+A. Shut off the engine and coast  
+B. Use a runaway-truck escape ramp  
+C. Pull only the trailer air supply  
+D. Speed up to the bottom  
 
 ### Answer Key — Practice Test 2
 
-**Q1: B** — Testing in a non-air-brake vehicle leaves the "L" restriction in place. (See 1.4)
-**Q2: B** — The governor cut-in is about 100 psi. (See 5.2)
-**Q3: B** — Needing more pedal for the same speed is brake fade. (See 3.6, 7.3)
-**Q4: B** — Pulling the yellow diamond knob out sets the parking brakes. (See 4.3)
-**Q5: C** — The warning should come on by about 60 psi. (See 6.2)
-**Q6: B** — The alcohol evaporator reduces ice in cold weather. (See 3.3)
-**Q7: A** — Controlled braking is braking hard without locking the wheels. (See 7.2)
-**Q8: B** — Don't set the parking brake on hot brakes; chock the wheels and let them cool. (See 4.4)
-**Q9: B** — The application gauge shows how much air you're sending to the brakes. (See 3.6)
-**Q10: B** — The trailer ABS lamp is on the left side. (See 8.3)
-**Q11: B** — Applied, a single vehicle loses no more than 3 psi per minute. (See 5.6)
-**Q12: B** — The slack adjuster turns the S-cam. (See 3.4)
-**Q13: B** — With ABS, press firmly and hold steady pressure. (See 8.2)
-**Q14: B** — Cross deep water slowly in low gear with light, steady pressure. (See 7.5)
-**Q15: B** — The air build-up rate has a time limit (85→100 in 45 sec). (See 5.3)
-**Q16: B** — The stop-light switch lights the brake lights when you apply the brakes. (See 3.6)
-**Q17: B** — Pulling to one side points to a brake problem. (See 6.2, 8.5)
-**Q18: B** — A heavy vehicle can be impossible to downshift once speed builds. (See 7.4)
-**Q19: B** — Released, a combination vehicle loses no more than 3 psi per minute. (See 5.6)
-**Q20: B** — ABS does not change how you normally brake. (See 8.1)
-**Q21: B** — Pushing the red octagon knob in sends air to the trailer. (See 4.3)
-**Q22: B** — Oil- or grease-soaked linings reduce braking and are a defect. (See 3.5)
-**Q23: B** — The warning (about 60) comes first; the spring brakes (20–45) act later. (See 5.5)
-**Q24: A** — In the driver check, a slack adjuster should move no more than about one inch. (See 6.4)
-**Q25: B** — Use a runaway-truck escape ramp if you lose your brakes. (See 7.4)
-
-<div class="pagebreak"></div>
+**Q1: B** — Testing in a non-air-brake vehicle leaves the "L" restriction in place. (See 1.4)  
+**Q2: B** — The governor cut-in is about 100 psi. (See 5.2)  
+**Q3: B** — Needing more pedal for the same speed is brake fade. (See 3.6, 7.3)  
+**Q4: B** — Pulling the yellow diamond knob out sets the parking brakes. (See 4.3)  
+**Q5: C** — The warning should come on by about 60 psi. (See 6.2)  
+**Q6: B** — The alcohol evaporator reduces ice in cold weather. (See 3.3)  
+**Q7: A** — Controlled braking is braking hard without locking the wheels. (See 7.2)  
+**Q8: B** — Don't set the parking brake on hot brakes; chock the wheels and let them cool. (See 4.4)  
+**Q9: B** — The application gauge shows how much air you're sending to the brakes. (See 3.6)  
+**Q10: B** — The trailer ABS lamp is on the left side. (See 8.3)  
+**Q11: B** — Applied, a single vehicle loses no more than 3 psi per minute. (See 5.6)  
+**Q12: B** — The slack adjuster turns the S-cam. (See 3.4)  
+**Q13: B** — With ABS, press firmly and hold steady pressure. (See 8.2)  
+**Q14: B** — Cross deep water slowly in low gear with light, steady pressure. (See 7.5)  
+**Q15: B** — The air build-up rate has a time limit (85→100 in 45 sec). (See 5.3)  
+**Q16: B** — The stop-light switch lights the brake lights when you apply the brakes. (See 3.6)  
+**Q17: B** — Pulling to one side points to a brake problem. (See 6.2, 8.5)  
+**Q18: B** — A heavy vehicle can be impossible to downshift once speed builds. (See 7.4)  
+**Q19: B** — Released, a combination vehicle loses no more than 3 psi per minute. (See 5.6)  
+**Q20: B** — ABS does not change how you normally brake. (See 8.1)  
+**Q21: B** — Pushing the red octagon knob in sends air to the trailer. (See 4.3)  
+**Q22: B** — Oil- or grease-soaked linings reduce braking and are a defect. (See 3.5)  
+**Q23: B** — The warning (about 60) comes first; the spring brakes (20–45) act later. (See 5.5)  
+**Q24: A** — In the driver check, a slack adjuster should move no more than about one inch. (See 6.4)  
+**Q25: B** — Use a runaway-truck escape ramp if you lose your brakes. (See 7.4)  
 
 
-<div class="pagebreak"></div>
 
 # Practice Test 3 · Final
 
 The hardest set in the book. More of these are scenario questions that ask you to *use* a rule, not just recall it — the kind that separate a pass from a fail. Save this one for the day or two before your exam. **20 of 25 passes.** If you clear this comfortably, you're ready.
 
-**Q1.** A driver is about to start a shift. The supply gauge reads 70 psi in the primary system and 95 psi in the secondary. The driver should:
-A. Drive carefully and let it build on the road
-B. Wait until both systems reach at least 100 psi
-C. Drive, since one system is above 60 psi
-D. Release the parking brake to speed up the build
+**Q1.** A driver is about to start a shift. The supply gauge reads 70 psi in the primary system and 95 psi in the secondary. The driver should:  
+A. Drive carefully and let it build on the road  
+B. Wait until both systems reach at least 100 psi  
+C. Drive, since one system is above 60 psi  
+D. Release the parking brake to speed up the build  
 
-**Q2.** While driving, the low air warning light and buzzer come on. The safest action is to:
-A. Continue to the next exit and stop there
-B. Bring the vehicle to a safe stop right away while the brakes still work
-C. Pump the brake pedal to push pressure back up
-D. Wait for the spring brakes to set, then steer to the shoulder
+**Q2.** While driving, the low air warning light and buzzer come on. The safest action is to:  
+A. Continue to the next exit and stop there  
+B. Bring the vehicle to a safe stop right away while the brakes still work  
+C. Pump the brake pedal to push pressure back up  
+D. Wait for the spring brakes to set, then steer to the shoulder  
 
-**Q3.** A driver loads a long downgrade ahead. The best way to keep the brakes from fading is to:
-A. Ride the brakes steadily the whole way down
-B. Choose a low gear at the top and snub the brakes
-C. Shift to neutral and coast
-D. Brake only at the very bottom
+**Q3.** A driver loads a long downgrade ahead. The best way to keep the brakes from fading is to:  
+A. Ride the brakes steadily the whole way down  
+B. Choose a low gear at the top and snub the brakes  
+C. Shift to neutral and coast  
+D. Brake only at the very bottom  
 
-**Q4.** During the seven-step check, the driver fans the pedal down and the parking knob pops out at 35 psi. This is:
-A. A problem — it popped too high
-B. Normal — within the 20 to 45 psi range
-C. A problem — it should pop at 60 psi
-D. Normal only for buses
+**Q4.** During the seven-step check, the driver fans the pedal down and the parking knob pops out at 35 psi. This is:  
+A. A problem — it popped too high  
+B. Normal — within the 20 to 45 psi range  
+C. A problem — it should pop at 60 psi  
+D. Normal only for buses  
 
-**Q5.** A combination vehicle, engine off, brakes released, loses 4 psi in one minute. This is:
-A. Within the limit
-B. Over the limit — the limit is 3 psi released
-C. Over the limit — the limit is 2 psi released
-D. Exactly at the applied limit, so it is fine
+**Q5.** A combination vehicle, engine off, brakes released, loses 4 psi in one minute. This is:  
+A. Within the limit  
+B. Over the limit — the limit is 3 psi released  
+C. Over the limit — the limit is 2 psi released  
+D. Exactly at the applied limit, so it is fine  
 
-**Q6.** A driver with ABS must make a hard emergency stop. The driver should:
-A. Pump the pedal to keep the wheels turning
-B. Press firmly, hold steady pressure, and steer
-C. Stab-brake until the wheels lock and release
-D. Set the parking brake to stop faster
+**Q6.** A driver with ABS must make a hard emergency stop. The driver should:  
+A. Pump the pedal to keep the wheels turning  
+B. Press firmly, hold steady pressure, and steer  
+C. Stab-brake until the wheels lock and release  
+D. Set the parking brake to stop faster  
 
-**Q7.** Air pressure builds very slowly when the engine starts. The most likely cause is:
-A. A full set of tanks
-B. A weak compressor or a leak
-C. New brake linings
-D. Cold tires
+**Q7.** Air pressure builds very slowly when the engine starts. The most likely cause is:  
+A. A full set of tanks  
+B. A weak compressor or a leak  
+C. New brake linings  
+D. Cold tires  
 
-**Q8.** A driver wants to remember the four leakage limits. The simplest way is to:
-A. Memorize four separate numbers
-B. Start at 2, add 1 for the pedal and 1 for the trailer
-C. Remember they are all 3
-D. Start at 10 and subtract
+**Q8.** A driver wants to remember the four leakage limits. The simplest way is to:  
+A. Memorize four separate numbers  
+B. Start at 2, add 1 for the pedal and 1 for the trailer  
+C. Remember they are all 3  
+D. Start at 10 and subtract  
 
-**Q9.** It is below freezing and a driver has just driven through deep water, wetting the brakes. The driver wants to park. The driver should:
-A. Set the parking brake firmly
-B. Dry the brakes, then chock the wheels rather than set a wet parking brake
-C. Set the parking brake and drain the tanks
-D. Leave it in gear with no brake
+**Q9.** It is below freezing and a driver has just driven through deep water, wetting the brakes. The driver wants to park. The driver should:  
+A. Set the parking brake firmly  
+B. Dry the brakes, then chock the wheels rather than set a wet parking brake  
+C. Set the parking brake and drain the tanks  
+D. Leave it in gear with no brake  
 
-**Q10.** A driver sees the yellow ABS lamp stay on after start-up. This means:
-A. The service brakes have failed
-B. ABS may be switched off at one or more wheels, but normal brakes still work
-C. The vehicle cannot be driven at all
-D. The tanks are overfilled
+**Q10.** A driver sees the yellow ABS lamp stay on after start-up. This means:  
+A. The service brakes have failed  
+B. ABS may be switched off at one or more wheels, but normal brakes still work  
+C. The vehicle cannot be driven at all  
+D. The tanks are overfilled  
 
-**Q11.** Which sequence is the correct start of the seven-step check?
-A. Service brakes, then build-up, then governor
-B. Governor, then released leak test, then applied leak test
-C. Warning, then spring brakes, then governor
-D. Build-up, then service brakes, then leak tests
+**Q11.** Which sequence is the correct start of the seven-step check?  
+A. Service brakes, then build-up, then governor  
+B. Governor, then released leak test, then applied leak test  
+C. Warning, then spring brakes, then governor  
+D. Build-up, then service brakes, then leak tests  
 
-**Q12.** A truck carries only a light load but the brakes feel weak after several stops down a hill, and the application gauge keeps rising. The driver should:
-A. Press harder and continue
-B. Reach a safe speed in a low gear and let the brakes cool
-C. Drain the tanks
-D. Release the parking brake
+**Q12.** A truck carries only a light load but the brakes feel weak after several stops down a hill, and the application gauge keeps rising. The driver should:  
+A. Press harder and continue  
+B. Reach a safe speed in a low gear and let the brakes cool  
+C. Drain the tanks  
+D. Release the parking brake  
 
-**Q13.** The warning comes on near 60 psi; the spring brakes apply near 20–45 psi. A driver who waits for the spring brakes instead of stopping at the warning is:
-A. Following the correct procedure
-B. Risking the brakes setting on their own at a bad moment
-C. Saving the service brakes
-D. Building air faster
+**Q13.** The warning comes on near 60 psi; the spring brakes apply near 20–45 psi. A driver who waits for the spring brakes instead of stopping at the warning is:  
+A. Following the correct procedure  
+B. Risking the brakes setting on their own at a bad moment  
+C. Saving the service brakes  
+D. Building air faster  
 
-**Q14.** A driver pulls the red eight-sided knob out while parked with a trailer. This:
-A. Sends air to the trailer
-B. Shuts off the trailer's air and sets its spring brakes
-C. Releases the tractor parking brake
-D. Drains the trailer tanks
+**Q14.** A driver pulls the red eight-sided knob out while parked with a trailer. This:  
+A. Sends air to the trailer  
+B. Shuts off the trailer's air and sets its spring brakes  
+C. Releases the tractor parking brake  
+D. Drains the trailer tanks  
 
-**Q15.** Total stopping distance for an air-brake vehicle is longer than for a car partly because of:
-A. Larger mirrors
-B. The half-second brake lag
-C. A lighter load
-D. The parking brake
+**Q15.** Total stopping distance for an air-brake vehicle is longer than for a car partly because of:  
+A. Larger mirrors  
+B. The half-second brake lag  
+C. A lighter load  
+D. The parking brake  
 
-**Q16.** A driver checks a slack adjuster and it moves about three inches by hand. This suggests:
-A. The brakes are well adjusted
-B. The brakes are likely out of adjustment and need service
-C. The tank pressure is low
-D. The ABS has failed
+**Q16.** A driver checks a slack adjuster and it moves about three inches by hand. This suggests:  
+A. The brakes are well adjusted  
+B. The brakes are likely out of adjustment and need service  
+C. The tank pressure is low  
+D. The ABS has failed  
 
-**Q17.** The safety valve releases air at 150 psi during a trip. This tells the driver:
-A. Everything is normal
-B. Something is wrong and should be fixed
-C. The tanks need draining
-D. The warning light has failed
+**Q17.** The safety valve releases air at 150 psi during a trip. This tells the driver:  
+A. Everything is normal  
+B. Something is wrong and should be fixed  
+C. The tanks need draining  
+D. The warning light has failed  
 
-**Q18.** On a vehicle with a front brake limiting valve, the control should be kept in "normal" because:
-A. The "slippery" setting cuts front braking and lengthens stops
-B. "Normal" drains the tanks
-C. "Slippery" is required in rain
-D. It saves fuel
+**Q18.** On a vehicle with a front brake limiting valve, the control should be kept in "normal" because:  
+A. The "slippery" setting cuts front braking and lengthens stops  
+B. "Normal" drains the tanks  
+C. "Slippery" is required in rain  
+D. It saves fuel  
 
-**Q19.** A driver finishes the released leak test (within limits), then presses and holds the pedal for the next test. For a single vehicle, the applied loss must stay within:
-A. 1 psi per minute
-B. 3 psi per minute
-C. 6 psi per minute
-D. 9 psi per minute
+**Q19.** A driver finishes the released leak test (within limits), then presses and holds the pedal for the next test. For a single vehicle, the applied loss must stay within:  
+A. 1 psi per minute  
+B. 3 psi per minute  
+C. 6 psi per minute  
+D. 9 psi per minute  
 
-**Q20.** A new driver thinks ABS lets them follow other vehicles more closely. This belief is:
-A. Correct — ABS shortens every stop
-B. Wrong — ABS helps steering, not stopping distance
-C. Correct only on dry roads
-D. Correct only with a trailer
+**Q20.** A new driver thinks ABS lets them follow other vehicles more closely. This belief is:  
+A. Correct — ABS shortens every stop  
+B. Wrong — ABS helps steering, not stopping distance  
+C. Correct only on dry roads  
+D. Correct only with a trailer  
 
-**Q21.** During a long descent, the snub method means the driver brakes to about:
-A. A full stop, then releases
-B. 5 mph below a chosen safe speed, then releases
-C. The cut-in pressure, then releases
-D. 20 mph in every gear
+**Q21.** During a long descent, the snub method means the driver brakes to about:  
+A. A full stop, then releases  
+B. 5 mph below a chosen safe speed, then releases  
+C. The cut-in pressure, then releases  
+D. 20 mph in every gear  
 
-**Q22.** A driver forgets to drain the tanks for several days in winter. The risk is:
-A. The compressor runs too fast
-B. Water can freeze in the system and cause brake failure
-C. The safety valve closes
-D. The ABS lamp turns green
+**Q22.** A driver forgets to drain the tanks for several days in winter. The risk is:  
+A. The compressor runs too fast  
+B. Water can freeze in the system and cause brake failure  
+C. The safety valve closes  
+D. The ABS lamp turns green  
 
-**Q23.** Which gauge would warn a driver that the tanks are running low on air?
-A. The application pressure gauge
-B. The supply pressure gauge
-C. The stop-light switch
-D. The wig-wag handle
+**Q23.** Which gauge would warn a driver that the tanks are running low on air?  
+A. The application pressure gauge  
+B. The supply pressure gauge  
+C. The stop-light switch  
+D. The wig-wag handle  
 
-**Q24.** A driver must stop hard in a vehicle WITHOUT ABS and feels a wheel lock up. The driver should:
-A. Hold the brakes locked
-B. Ease off just enough to let the wheel roll, then reapply
-C. Pull the parking brake
-D. Pump as fast as possible
+**Q24.** A driver must stop hard in a vehicle WITHOUT ABS and feels a wheel lock up. The driver should:  
+A. Hold the brakes locked  
+B. Ease off just enough to let the wheel roll, then reapply  
+C. Pull the parking brake  
+D. Pump as fast as possible  
 
-**Q25.** The best one-line summary of how spring brakes keep you safe is:
-A. They cut the air supply on purpose
-B. Air holds them off, so losing air makes the brakes come on
-C. They replace the service brakes on hills
-D. They only work above 100 psi
+**Q25.** The best one-line summary of how spring brakes keep you safe is:  
+A. They cut the air supply on purpose  
+B. Air holds them off, so losing air makes the brakes come on  
+C. They replace the service brakes on hills  
+D. They only work above 100 psi  
 
 ### Answer Key — Practice Test 3
 
-**Q1: B** — Build at least 100 psi in both systems before driving. (See 4.1)
-**Q2: B** — Stop safely right away while the service brakes still work. (See 5.4, 8.4)
-**Q3: B** — Choose a low gear at the top and snub the brakes to avoid fade. (See 7.4)
-**Q4: B** — Popping out at 35 psi is normal — within the 20 to 45 psi range. (See 5.5, 6.2)
-**Q5: B** — Released, the combination limit is 3 psi per minute, so 4 is over. (See 5.6)
-**Q6: B** — With ABS, press firmly, hold steady, and steer. (See 8.2)
-**Q7: B** — Slow build-up points to a weak compressor or a leak. (See 8.5)
-**Q8: B** — Anchor on 2, then add 1 for the pedal and 1 for the trailer. (See 5.6)
-**Q9: B** — Don't set a wet parking brake below freezing; dry the brakes and chock the wheels. (See 4.4, 7.5)
-**Q10: B** — A lamp that stays on means ABS may be disabled, but normal brakes still work. (See 8.3)
-**Q11: B** — The check starts: governor, released leak test, applied leak test. (See 6.1, 6.2)
-**Q12: B** — Rising application pressure for the same speed is fade; reach a safe speed in low gear and let the brakes cool. (See 7.3, 8.5)
-**Q13: B** — Waiting for the spring brakes risks them setting on their own at a bad moment. (See 4.2, 5.4)
-**Q14: B** — Pulling the red octagon knob out shuts off the trailer's air and sets its spring brakes. (See 4.3)
-**Q15: B** — The half-second brake lag adds to an air-brake vehicle's stopping distance. (See 7.1)
-**Q16: B** — About three inches of hand movement means the brakes are likely out of adjustment. (See 6.4)
-**Q17: B** — If the safety valve releases air, something is wrong and should be fixed. (See 3.3)
-**Q18: A** — Keep it in "normal" because "slippery" cuts front braking and lengthens stops. (See 3.6)
-**Q19: B** — Applied, a single vehicle must stay within 3 psi per minute. (See 5.6)
-**Q20: B** — ABS helps steering, not stopping distance, so following more closely is wrong. (See 8.1)
-**Q21: B** — The snub method brakes to about 5 mph below a chosen safe speed, then releases. (See 7.4)
-**Q22: B** — Undrained water can freeze in the system and cause brake failure. (See 3.2)
-**Q23: B** — The supply pressure gauge shows how much air is in the tanks. (See 3.6)
-**Q24: B** — Ease off just enough to let the wheel roll, then reapply (controlled braking). (See 7.2)
-**Q25: B** — Air holds the spring brakes off, so losing air makes the brakes come on. (See 4.2)
-
-<div class="pagebreak"></div>
+**Q1: B** — Build at least 100 psi in both systems before driving. (See 4.1)  
+**Q2: B** — Stop safely right away while the service brakes still work. (See 5.4, 8.4)  
+**Q3: B** — Choose a low gear at the top and snub the brakes to avoid fade. (See 7.4)  
+**Q4: B** — Popping out at 35 psi is normal — within the 20 to 45 psi range. (See 5.5, 6.2)  
+**Q5: B** — Released, the combination limit is 3 psi per minute, so 4 is over. (See 5.6)  
+**Q6: B** — With ABS, press firmly, hold steady, and steer. (See 8.2)  
+**Q7: B** — Slow build-up points to a weak compressor or a leak. (See 8.5)  
+**Q8: B** — Anchor on 2, then add 1 for the pedal and 1 for the trailer. (See 5.6)  
+**Q9: B** — Don't set a wet parking brake below freezing; dry the brakes and chock the wheels. (See 4.4, 7.5)  
+**Q10: B** — A lamp that stays on means ABS may be disabled, but normal brakes still work. (See 8.3)  
+**Q11: B** — The check starts: governor, released leak test, applied leak test. (See 6.1, 6.2)  
+**Q12: B** — Rising application pressure for the same speed is fade; reach a safe speed in low gear and let the brakes cool. (See 7.3, 8.5)  
+**Q13: B** — Waiting for the spring brakes risks them setting on their own at a bad moment. (See 4.2, 5.4)  
+**Q14: B** — Pulling the red octagon knob out shuts off the trailer's air and sets its spring brakes. (See 4.3)  
+**Q15: B** — The half-second brake lag adds to an air-brake vehicle's stopping distance. (See 7.1)  
+**Q16: B** — About three inches of hand movement means the brakes are likely out of adjustment. (See 6.4)  
+**Q17: B** — If the safety valve releases air, something is wrong and should be fixed. (See 3.3)  
+**Q18: A** — Keep it in "normal" because "slippery" cuts front braking and lengthens stops. (See 3.6)  
+**Q19: B** — Applied, a single vehicle must stay within 3 psi per minute. (See 5.6)  
+**Q20: B** — ABS helps steering, not stopping distance, so following more closely is wrong. (See 8.1)  
+**Q21: B** — The snub method brakes to about 5 mph below a chosen safe speed, then releases. (See 7.4)  
+**Q22: B** — Undrained water can freeze in the system and cause brake failure. (See 3.2)  
+**Q23: B** — The supply pressure gauge shows how much air is in the tanks. (See 3.6)  
+**Q24: B** — Ease off just enough to let the wheel roll, then reapply (controlled braking). (See 7.2)  
+**Q25: B** — Air holds the spring brakes off, so losing air makes the brakes come on. (See 4.2)  
 
 
-<div class="pagebreak"></div>
 
 # Rapid-Review Drill — 75 Questions
 
@@ -2739,550 +2694,547 @@ Use this drill **a few days after you finish the chapters**, not the same day �
 
 ## Drill A — How Air Brakes Work
 
-**Q1.** Air brakes use what to make the brakes work?
-A. Brake fluid
-B. Compressed air
-C. Engine oil
-D. Electric motors
+**Q1.** Air brakes use what to make the brakes work?  
+A. Brake fluid  
+B. Compressed air  
+C. Engine oil  
+D. Electric motors  
 
-**Q2.** The air brakes on a heavy vehicle are really how many systems combined?
-A. One
-B. Two
-C. Three
-D. Four
+**Q2.** The air brakes on a heavy vehicle are really how many systems combined?  
+A. One  
+B. Two  
+C. Three  
+D. Four  
 
-**Q3.** Which system applies and releases when you press the pedal in normal driving?
-A. Parking
-B. Service
-C. Emergency
-D. Trailer
+**Q3.** Which system applies and releases when you press the pedal in normal driving?  
+A. Parking  
+B. Service  
+C. Emergency  
+D. Trailer  
 
-**Q4.** Which system holds the vehicle still when it is parked?
-A. Service
-B. Parking
-C. Emergency
-D. Supply
+**Q4.** Which system holds the vehicle still when it is parked?  
+A. Service  
+B. Parking  
+C. Emergency  
+D. Supply  
 
-**Q5.** Which system stops the vehicle if the brake system fails?
-A. Service
-B. Parking
-C. Emergency
-D. Trailer
+**Q5.** Which system stops the vehicle if the brake system fails?  
+A. Service  
+B. Parking  
+C. Emergency  
+D. Trailer  
 
-**Q6.** In the air brake chain, what makes the air?
-A. The brake chamber
-B. The slack adjuster
-C. The compressor
-D. The drum
+**Q6.** In the air brake chain, what makes the air?  
+A. The brake chamber  
+B. The slack adjuster  
+C. The compressor  
+D. The drum  
 
-**Q7.** Friction in an air brake comes from the shoes pressing against the:
-A. Tire
-B. Axle
-C. Drum
-D. Tank
+**Q7.** Friction in an air brake comes from the shoes pressing against the:  
+A. Tire  
+B. Axle  
+C. Drum  
+D. Tank  
 
 ## Drill B — The Parts
 
-**Q8.** What drives the air compressor?
-A. The battery
-B. The engine
-C. The brake pedal
-D. An electric motor
+**Q8.** What drives the air compressor?  
+A. The battery  
+B. The engine  
+C. The brake pedal  
+D. An electric motor  
 
-**Q9.** Air storage tanks are also called:
-A. Chambers
-B. Reservoirs
-C. Governors
-D. Treadles
+**Q9.** Air storage tanks are also called:  
+A. Chambers  
+B. Reservoirs  
+C. Governors  
+D. Treadles  
 
-**Q10.** Why must air tanks be drained?
-A. To cool the compressor
-B. Water and oil collect and can freeze
-C. To lower pressure for parking
-D. To remove brake fluid
+**Q10.** Why must air tanks be drained?  
+A. To cool the compressor  
+B. Water and oil collect and can freeze  
+C. To lower pressure for parking  
+D. To remove brake fluid  
 
-**Q11.** A manual tank drain should be opened:
-A. Every two weeks
-B. At the end of each driving day
-C. Only during inspection
-D. Only when the warning lights
+**Q11.** A manual tank drain should be opened:  
+A. Every two weeks  
+B. At the end of each driving day  
+C. Only during inspection  
+D. Only when the warning lights  
 
-**Q12.** The alcohol evaporator helps:
-A. Cool the brakes on hills
-B. Reduce ice in the air system
-C. Clean the linings
-D. Boost tank pressure
+**Q12.** The alcohol evaporator helps:  
+A. Cool the brakes on hills  
+B. Reduce ice in the air system  
+C. Clean the linings  
+D. Boost tank pressure  
 
-**Q13.** Two other names for the brake pedal are the:
-A. Foot valve and treadle valve
-B. Governor and compressor
-C. Slack adjuster and S-cam
-D. Supply gauge and wig-wag
+**Q13.** Two other names for the brake pedal are the:  
+A. Foot valve and treadle valve  
+B. Governor and compressor  
+C. Slack adjuster and S-cam  
+D. Supply gauge and wig-wag  
 
-**Q14.** Pumping the brake pedal again and again can:
-A. Cool the brakes faster
-B. Let air out faster than the compressor refills
-C. Raise the cut-out pressure
-D. Improve fuel mileage
+**Q14.** Pumping the brake pedal again and again can:  
+A. Cool the brakes faster  
+B. Let air out faster than the compressor refills  
+C. Raise the cut-out pressure  
+D. Improve fuel mileage  
 
-**Q15.** In a brake chamber, air pressure pushes out the:
-A. Drum
-B. Push rod
-C. Drain valve
-D. Wig-wag
+**Q15.** In a brake chamber, air pressure pushes out the:  
+A. Drum  
+B. Push rod  
+C. Drain valve  
+D. Wig-wag  
 
-**Q16.** The push rod moves the slack adjuster, which turns the:
-A. Governor
-B. S-cam
-C. Compressor
-D. Stop-light switch
+**Q16.** The push rod moves the slack adjuster, which turns the:  
+A. Governor  
+B. S-cam  
+C. Compressor  
+D. Stop-light switch  
 
-**Q17.** Linings soaked with oil or grease are a problem because they:
-A. Make the brakes too strong
-B. Reduce braking and are a defect
-C. Help the brakes cool
-D. Raise tank pressure
+**Q17.** Linings soaked with oil or grease are a problem because they:  
+A. Make the brakes too strong  
+B. Reduce braking and are a defect  
+C. Help the brakes cool  
+D. Raise tank pressure  
 
-**Q18.** The supply pressure gauge shows:
-A. Air pressure in the tanks
-B. How hot the brakes are
-C. Air you are applying to the brakes
-D. Engine speed
+**Q18.** The supply pressure gauge shows:  
+A. Air pressure in the tanks  
+B. How hot the brakes are  
+C. Air you are applying to the brakes  
+D. Engine speed  
 
-**Q19.** The application pressure gauge shows:
-A. Air in the tanks
-B. Air you are sending to the brakes
-C. The cut-out pressure
-D. The outside temperature
+**Q19.** The application pressure gauge shows:  
+A. Air in the tanks  
+B. Air you are sending to the brakes  
+C. The cut-out pressure  
+D. The outside temperature  
 
-**Q20.** A wig-wag is a:
-A. Type of slack adjuster
-B. Mechanical arm that drops to warn of low air
-C. Drain valve handle
-D. Second brake pedal
+**Q20.** A wig-wag is a:  
+A. Type of slack adjuster  
+B. Mechanical arm that drops to warn of low air  
+C. Drain valve handle  
+D. Second brake pedal  
 
-**Q21.** The stop-light switch turns on the brake lights when you:
-A. Start the engine
-B. Apply the brakes
-C. Drain the tanks
-D. Release the parking brake
+**Q21.** The stop-light switch turns on the brake lights when you:  
+A. Start the engine  
+B. Apply the brakes  
+C. Drain the tanks  
+D. Release the parking brake  
 
-**Q22.** A front brake limiting valve should normally be kept in the:
-A. "Slippery" position
-B. "Normal" position
-C. Off position
-D. Halfway position
+**Q22.** A front brake limiting valve should normally be kept in the:  
+A. "Slippery" position  
+B. "Normal" position  
+C. Off position  
+D. Halfway position  
 
 ## Drill C — Dual Systems, Spring Brakes, and Parking
 
-**Q23.** A dual air brake system has:
-A. One system, two pedals
-B. Two separate systems sharing one set of controls
-C. Two pedals and two governors
-D. One tank for all brakes
+**Q23.** A dual air brake system has:  
+A. One system, two pedals  
+B. Two separate systems sharing one set of controls  
+C. Two pedals and two governors  
+D. One tank for all brakes  
 
-**Q24.** Before driving, build pressure to at least:
-A. 60 psi in one system
-B. 100 psi in both systems
-C. 150 psi in the primary only
-D. 20 psi in either system
+**Q24.** Before driving, build pressure to at least:  
+A. 60 psi in one system  
+B. 100 psi in both systems  
+C. 150 psi in the primary only  
+D. 20 psi in either system  
 
-**Q25.** If one system of a dual setup leaks, the other will:
-A. Do nothing
-B. Still stop the vehicle, with reduced braking
-C. Raise tank pressure on its own
-D. Release the parking brakes
+**Q25.** If one system of a dual setup leaks, the other will:  
+A. Do nothing  
+B. Still stop the vehicle, with reduced braking  
+C. Raise tank pressure on its own  
+D. Release the parking brakes  
 
-**Q26.** During normal driving, what holds the spring brakes off?
-A. Brake fluid
-B. Air pressure
-C. The parking knob
-D. The stop-light switch
+**Q26.** During normal driving, what holds the spring brakes off?  
+A. Brake fluid  
+B. Air pressure  
+C. The parking knob  
+D. The stop-light switch  
 
-**Q27.** If air pressure is lost, the spring brakes will:
-A. Stay released
-B. Apply the brakes
-C. Refill the tanks
-D. Turn on the headlights
+**Q27.** If air pressure is lost, the spring brakes will:  
+A. Stay released  
+B. Apply the brakes  
+C. Refill the tanks  
+D. Turn on the headlights  
 
-**Q28.** On a tractor or truck, spring brakes come fully on by themselves at about:
-A. 5 to 10 psi
-B. 20 to 45 psi
-C. 60 to 75 psi
-D. 100 to 125 psi
+**Q28.** On a tractor or truck, spring brakes come fully on by themselves at about:  
+A. 5 to 10 psi  
+B. 20 to 45 psi  
+C. 60 to 75 psi  
+D. 100 to 125 psi  
 
-**Q29.** The parking brake control knob is usually:
-A. Yellow and diamond-shaped
-B. Red and eight-sided
-C. Blue and round
-D. Green and square
+**Q29.** The parking brake control knob is usually:  
+A. Yellow and diamond-shaped  
+B. Red and eight-sided  
+C. Blue and round  
+D. Green and square  
 
-**Q30.** The trailer air supply control knob is usually:
-A. Yellow and diamond-shaped
-B. Red and eight-sided
-C. Black and round
-D. White and triangular
+**Q30.** The trailer air supply control knob is usually:  
+A. Yellow and diamond-shaped  
+B. Red and eight-sided  
+C. Black and round  
+D. White and triangular  
 
-**Q31.** To set the parking (spring) brakes, you:
-A. Push the yellow knob in
-B. Pull the yellow knob out
-C. Press the pedal twice
-D. Turn the key off
+**Q31.** To set the parking (spring) brakes, you:  
+A. Push the yellow knob in  
+B. Pull the yellow knob out  
+C. Press the pedal twice  
+D. Turn the key off  
 
-**Q32.** Pushing the red octagon knob in does what?
-A. Sets the trailer's spring brakes
-B. Sends air to the trailer
-C. Drains the air tanks
-D. Releases the steering
+**Q32.** Pushing the red octagon knob in does what?  
+A. Sets the trailer's spring brakes  
+B. Sends air to the trailer  
+C. Drains the air tanks  
+D. Releases the steering  
 
-**Q33.** You should NOT set the parking brake when the brakes are:
-A. Cold and dry
-B. Very hot from a long downgrade
-C. Newly inspected
-D. Lightly used
+**Q33.** You should NOT set the parking brake when the brakes are:  
+A. Cold and dry  
+B. Very hot from a long downgrade  
+C. Newly inspected  
+D. Lightly used  
 
-**Q34.** You should also avoid setting the parking brake when the brakes are:
-A. Cold and dry
-B. Very wet and below freezing
-C. Recently checked
-D. Barely used
+**Q34.** You should also avoid setting the parking brake when the brakes are:  
+A. Cold and dry  
+B. Very wet and below freezing  
+C. Recently checked  
+D. Barely used  
 
-**Q35.** When you cannot safely set the parking brake, you should:
-A. Leave it in neutral
-B. Chock the wheels
-C. Pull the trailer air supply
-D. Drain the tanks
+**Q35.** When you cannot safely set the parking brake, you should:  
+A. Leave it in neutral  
+B. Chock the wheels  
+C. Pull the trailer air supply  
+D. Drain the tanks  
 
 ## Drill D — The Numbers
 
-**Q36.** The governor cut-out (compressor stops) is about:
-A. 60 psi
-B. 100 psi
-C. 125 psi
-D. 150 psi
+**Q36.** The governor cut-out (compressor stops) is about:  
+A. 60 psi  
+B. 100 psi  
+C. 125 psi  
+D. 150 psi  
 
-**Q37.** The governor cut-in (compressor starts) is about:
-A. 60 psi
-B. 100 psi
-C. 125 psi
-D. 150 psi
+**Q37.** The governor cut-in (compressor starts) is about:  
+A. 60 psi  
+B. 100 psi  
+C. 125 psi  
+D. 150 psi  
 
-**Q38.** The governor cut-in and cut-out are about how far apart?
-A. 5 psi
-B. 25 psi
-C. 50 psi
-D. 100 psi
+**Q38.** The governor cut-in and cut-out are about how far apart?  
+A. 5 psi  
+B. 25 psi  
+C. 50 psi  
+D. 100 psi  
 
-**Q39.** The safety valve is usually set to open at:
-A. 100 psi
-B. 125 psi
-C. 150 psi
-D. 175 psi
+**Q39.** The safety valve is usually set to open at:  
+A. 100 psi  
+B. 125 psi  
+C. 150 psi  
+D. 175 psi  
 
-**Q40.** On a dual system, pressure should build from 85 to 100 psi within:
-A. 5 seconds
-B. 45 seconds
-C. 3 minutes
-D. 10 minutes
+**Q40.** On a dual system, pressure should build from 85 to 100 psi within:  
+A. 5 seconds  
+B. 45 seconds  
+C. 3 minutes  
+D. 10 minutes  
 
-**Q41.** The low air pressure warning must come on before pressure drops below about:
-A. 20 psi
-B. 45 psi
-C. 60 psi
-D. 100 psi
+**Q41.** The low air pressure warning must come on before pressure drops below about:  
+A. 20 psi  
+B. 45 psi  
+C. 60 psi  
+D. 100 psi  
 
-**Q42.** Large buses often set the low air warning higher, at about:
-A. 30 to 40 psi
-B. 50 to 55 psi
-C. 80 to 85 psi
-D. 120 to 130 psi
+**Q42.** Large buses often set the low air warning higher, at about:  
+A. 30 to 40 psi  
+B. 50 to 55 psi  
+C. 80 to 85 psi  
+D. 120 to 130 psi  
 
-**Q43.** Which comes on at a HIGHER pressure?
-A. The spring brakes
-B. The low air warning
-C. They come on together
-D. Neither has a set pressure
+**Q43.** Which comes on at a HIGHER pressure?  
+A. The spring brakes  
+B. The low air warning  
+C. They come on together  
+D. Neither has a set pressure  
 
-**Q44.** Released brakes, single vehicle — the air loss should be no more than:
-A. 2 psi in one minute
-B. 4 psi in one minute
-C. 6 psi in one minute
-D. 10 psi in one minute
+**Q44.** Released brakes, single vehicle — the air loss should be no more than:  
+A. 2 psi in one minute  
+B. 4 psi in one minute  
+C. 6 psi in one minute  
+D. 10 psi in one minute  
 
-**Q45.** Released brakes, combination vehicle — the air loss should be no more than:
-A. 2 psi in one minute
-B. 3 psi in one minute
-C. 5 psi in one minute
-D. 8 psi in one minute
+**Q45.** Released brakes, combination vehicle — the air loss should be no more than:  
+A. 2 psi in one minute  
+B. 3 psi in one minute  
+C. 5 psi in one minute  
+D. 8 psi in one minute  
 
-**Q46.** Applied brakes, single vehicle — the air loss should be no more than:
-A. 1 psi in one minute
-B. 3 psi in one minute
-C. 6 psi in one minute
-D. 9 psi in one minute
+**Q46.** Applied brakes, single vehicle — the air loss should be no more than:  
+A. 1 psi in one minute  
+B. 3 psi in one minute  
+C. 6 psi in one minute  
+D. 9 psi in one minute  
 
-**Q47.** Applied brakes, combination vehicle — the air loss should be no more than:
-A. 2 psi in one minute
-B. 4 psi in one minute
-C. 7 psi in one minute
-D. 10 psi in one minute
+**Q47.** Applied brakes, combination vehicle — the air loss should be no more than:  
+A. 2 psi in one minute  
+B. 4 psi in one minute  
+C. 7 psi in one minute  
+D. 10 psi in one minute  
 
-**Q48.** The easiest way to hold the four leakage limits is:
-A. Memorize four separate numbers
-B. Start at 2, add 1 for the pedal and 1 for the trailer
-C. They are all the same
-D. Start at 10 and subtract
+**Q48.** The easiest way to hold the four leakage limits is:  
+A. Memorize four separate numbers  
+B. Start at 2, add 1 for the pedal and 1 for the trailer  
+C. They are all the same  
+D. Start at 10 and subtract  
 
-**Q49.** Which number has a time limit attached?
-A. The cut-out pressure
-B. The air build-up rate
-C. The spring-brake pressure
-D. The safety valve setting
+**Q49.** Which number has a time limit attached?  
+A. The cut-out pressure  
+B. The air build-up rate  
+C. The spring-brake pressure  
+D. The safety valve setting  
 
 ## Drill E — The Seven-Step Check
 
-**Q50.** Which sentence holds the seven steps in order?
-A. "Stop Before Some Wait Around Run Good"
-B. "Good Run Around, Wait Some Before Stop"
-C. "Build the Brakes Before You Roll"
-D. "Check Every Tank Each Day"
+**Q50.** Which sentence holds the seven steps in order?  
+A. "Stop Before Some Wait Around Run Good"  
+B. "Good Run Around, Wait Some Before Stop"  
+C. "Build the Brakes Before You Roll"  
+D. "Check Every Tank Each Day"  
 
-**Q51.** The FIRST step of the seven-step check is to test the:
-A. Low air warning
-B. Governor cut-out and cut-in
-C. Service brakes
-D. Air build-up
+**Q51.** The FIRST step of the seven-step check is to test the:  
+A. Low air warning  
+B. Governor cut-out and cut-in  
+C. Service brakes  
+D. Air build-up  
 
-**Q52.** Step 2 (released leak test) is done with the brakes:
-A. Held down firmly
-B. Released, foot off the pedal
-C. Set with the parking knob out
-D. Pumped continuously
+**Q52.** Step 2 (released leak test) is done with the brakes:  
+A. Held down firmly  
+B. Released, foot off the pedal  
+C. Set with the parking knob out  
+D. Pumped continuously  
 
-**Q53.** Step 3 (applied leak test) is done with the brakes:
-A. Released
-B. Pressed and held
-C. Pumped rapidly
-D. Set with the trailer knob
+**Q53.** Step 3 (applied leak test) is done with the brakes:  
+A. Released  
+B. Pressed and held  
+C. Pumped rapidly  
+D. Set with the trailer knob  
 
-**Q54.** To test the warning and spring brakes, you reduce pressure by:
-A. Draining the tanks fully
-B. Fanning (pumping) the brake pedal
-C. Turning off the engine for an hour
-D. Loosening a brake hose
+**Q54.** To test the warning and spring brakes, you reduce pressure by:  
+A. Draining the tanks fully  
+B. Fanning (pumping) the brake pedal  
+C. Turning off the engine for an hour  
+D. Loosening a brake hose  
 
-**Q55.** During the check, the low air warning should come on by about:
-A. 20 psi
-B. 45 psi
-C. 60 psi
-D. 100 psi
+**Q55.** During the check, the low air warning should come on by about:  
+A. 20 psi  
+B. 45 psi  
+C. 60 psi  
+D. 100 psi  
 
-**Q56.** During the check, the spring-brake knob should pop out on its own at about:
-A. 20 to 45 psi
-B. 55 to 75 psi
-C. 85 to 100 psi
-D. 120 to 140 psi
+**Q56.** During the check, the spring-brake knob should pop out on its own at about:  
+A. 20 to 45 psi  
+B. 55 to 75 psi  
+C. 85 to 100 psi  
+D. 120 to 140 psi  
 
-**Q57.** The build-up test checks pressure climbs from 85 to 100 psi within:
-A. 15 seconds
-B. 45 seconds
-C. 2 minutes
-D. 5 minutes
+**Q57.** The build-up test checks pressure climbs from 85 to 100 psi within:  
+A. 15 seconds  
+B. 45 seconds  
+C. 2 minutes  
+D. 5 minutes  
 
-**Q58.** In the Step 7 service-brake test, you roll at about 5 mph and:
-A. Pull the parking brake hard
-B. Apply the pedal firmly and check for a straight stop
-C. Drain the front tank
-D. Turn off the engine
+**Q58.** In the Step 7 service-brake test, you roll at about 5 mph and:  
+A. Pull the parking brake hard  
+B. Apply the pedal firmly and check for a straight stop  
+C. Drain the front tank  
+D. Turn off the engine  
 
-**Q59.** Grouped simply, the seven steps are one governor check, two leak tests, then:
-A. Two more governor checks
-B. Four finishers: warn, spring, build, roll
-C. Three drain checks
-D. One tire check
+**Q59.** Grouped simply, the seven steps are one governor check, two leak tests, then:  
+A. Two more governor checks  
+B. Four finishers: warn, spring, build, roll  
+C. Three drain checks  
+D. One tire check  
 
-**Q60.** Why are the seven steps done in a set order?
-A. To use the most fuel
-B. So pressure falls in order and you don't re-pump
-C. Because the law requires alphabetical order
-D. To keep the engine running throughout
+**Q60.** Why are the seven steps done in a set order?  
+A. To use the most fuel  
+B. So pressure falls in order and you don't re-pump  
+C. Because the law requires alphabetical order  
+D. To keep the engine running throughout  
 
-**Q61.** In the driver check, a slack adjuster should not move more than about:
-A. One inch
-B. Four inches
-C. As far as it can go
-D. It should never move at all
+**Q61.** In the driver check, a slack adjuster should not move more than about:  
+A. One inch  
+B. Four inches  
+C. As far as it can go  
+D. It should never move at all  
 
-**Q62.** You should NOT hand-adjust automatic slack adjusters because it:
-A. Voids the warranty only
-B. Masks a fault that needs real repair
-C. Raises the cut-out pressure
-D. Drains the tanks
+**Q62.** You should NOT hand-adjust automatic slack adjusters because it:  
+A. Voids the warranty only  
+B. Masks a fault that needs real repair  
+C. Raises the cut-out pressure  
+D. Drains the tanks  
 
-**Q63.** Looking for cracked drums and worn linings is part of the:
-A. Governor test
-B. Walk-around inspection
-C. Warning test
-D. Build-up test
+**Q63.** Looking for cracked drums and worn linings is part of the:  
+A. Governor test  
+B. Walk-around inspection  
+C. Warning test  
+D. Build-up test  
 
 ## Drill F — Using the Brakes, ABS, and Problems
 
-**Q64.** Brake lag is the time for:
-A. The driver to notice a hazard
-B. Air to travel through the lines to the brakes
-C. The engine to slow the vehicle
-D. The tanks to refill
+**Q64.** Brake lag is the time for:  
+A. The driver to notice a hazard  
+B. Air to travel through the lines to the brakes  
+C. The engine to slow the vehicle  
+D. The tanks to refill  
 
-**Q65.** About how long is air-brake brake lag?
-A. About half a second
-B. About five seconds
-C. About thirty seconds
-D. There is no lag
+**Q65.** About how long is air-brake brake lag?  
+A. About half a second  
+B. About five seconds  
+C. About thirty seconds  
+D. There is no lag  
 
-**Q66.** At 55 mph in good conditions, total stopping distance is roughly:
-A. 100 feet
-B. 200 feet
-C. 450 feet
-D. 1,000 feet
+**Q66.** At 55 mph in good conditions, total stopping distance is roughly:  
+A. 100 feet  
+B. 200 feet  
+C. 450 feet  
+D. 1,000 feet  
 
-**Q67.** Controlled braking (without ABS) means braking:
-A. As hard as you can without locking the wheels
-B. By locking the wheels and holding
-C. With the parking brake only
-D. By pumping as fast as possible
+**Q67.** Controlled braking (without ABS) means braking:  
+A. As hard as you can without locking the wheels  
+B. By locking the wheels and holding  
+C. With the parking brake only  
+D. By pumping as fast as possible  
 
-**Q68.** In stab braking (without ABS), after the wheels lock you:
-A. Hold the brakes harder
-B. Release until the wheels roll, then reapply fully
-C. Pull the parking brake
-D. Turn off the engine
+**Q68.** In stab braking (without ABS), after the wheels lock you:  
+A. Hold the brakes harder  
+B. Release until the wheels roll, then reapply fully  
+C. Pull the parking brake  
+D. Turn off the engine  
 
-**Q69.** Brake fade is caused by:
-A. Cold brakes
-B. Too much heat from overusing the brakes
-C. Low tank pressure
-D. New linings
+**Q69.** Brake fade is caused by:  
+A. Cold brakes  
+B. Too much heat from overusing the brakes  
+C. Low tank pressure  
+D. New linings  
 
-**Q70.** Before a long, steep grade, you should:
-A. Shift to a higher gear
-B. Select the proper low gear at the top
-C. Release the parking brake slowly
-D. Drain the air tanks
+**Q70.** Before a long, steep grade, you should:  
+A. Shift to a higher gear  
+B. Select the proper low gear at the top  
+C. Release the parking brake slowly  
+D. Drain the air tanks  
 
-**Q71.** The snub method of braking downhill means:
-A. One long, steady drag the whole way
-B. Firm presses to about 5 mph below safe speed, then release
-C. Never using the brakes
-D. Pumping the pedal continuously
+**Q71.** The snub method of braking downhill means:  
+A. One long, steady drag the whole way  
+B. Firm presses to about 5 mph below safe speed, then release  
+C. Never using the brakes  
+D. Pumping the pedal continuously  
 
-**Q72.** ABS keeps the wheels from:
-A. Spinning when you accelerate
-B. Locking up during hard braking
-C. Turning on ice
-D. Building air pressure
+**Q72.** ABS keeps the wheels from:  
+A. Spinning when you accelerate  
+B. Locking up during hard braking  
+C. Turning on ice  
+D. Building air pressure  
 
-**Q73.** Which is TRUE about ABS?
-A. It always shortens your stopping distance
-B. It helps you keep steering control during hard braking
-C. It does the braking for you
-D. It lets you drive faster safely
+**Q73.** Which is TRUE about ABS?  
+A. It always shortens your stopping distance  
+B. It helps you keep steering control during hard braking  
+C. It does the braking for you  
+D. It lets you drive faster safely  
 
-**Q74.** The ABS malfunction lamp is what color?
-A. Red
-B. Green
-C. Yellow
-D. Blue
+**Q74.** The ABS malfunction lamp is what color?  
+A. Red  
+B. Green  
+C. Yellow  
+D. Blue  
 
-**Q75.** If the low air warning comes on while driving, you should:
-A. Keep driving until you find a shop
-B. Stop safely right away while the brakes still work
-C. Speed up to build pressure
-D. Pull the trailer air supply and continue
+**Q75.** If the low air warning comes on while driving, you should:  
+A. Keep driving until you find a shop  
+B. Stop safely right away while the brakes still work  
+C. Speed up to build pressure  
+D. Pull the trailer air supply and continue  
 
 <div class="pagebreak"></div>
 
 ### Answer Key — Rapid-Review Drill
 
-**Q1: B** — Air brakes use compressed air. (See 2.1)
-**Q2: C** — Three systems: service, parking, emergency. (See 2.2)
-**Q3: B** — The service brakes work when you press the pedal. (See 2.2)
-**Q4: B** — The parking brakes hold the vehicle when parked. (See 2.2)
-**Q5: C** — The emergency brakes stop you if the system fails. (See 2.2)
-**Q6: C** — The compressor, driven by the engine, makes the air. (See 2.3)
-**Q7: C** — The shoes press the spinning drum, and that friction slows the wheel. (See 2.3)
-**Q8: B** — The engine drives the compressor. (See 3.1)
-**Q9: B** — A reservoir is another name for an air storage tank. (See 2.4)
-**Q10: B** — Water and oil collect and can freeze in cold weather. (See 3.2)
-**Q11: B** — Open a manual drain at the end of each driving day. (See 3.2)
-**Q12: B** — The alcohol evaporator reduces ice in the air system. (See 3.3)
-**Q13: A** — The pedal is also the foot valve or treadle valve. (See 3.4)
-**Q14: B** — Pumping can release air faster than the compressor refills. (See 3.4)
-**Q15: B** — Air pushes the push rod out of the brake chamber. (See 3.4)
-**Q16: B** — The push rod moves the slack adjuster, which turns the S-cam. (See 3.4)
-**Q17: B** — Oil- or grease-soaked linings reduce braking and are a defect. (See 3.5)
-**Q18: A** — The supply gauge shows air in the tanks. (See 3.6)
-**Q19: B** — The application gauge shows air you send to the brakes. (See 3.6)
-**Q20: B** — A wig-wag drops into view to warn of low air. (See 3.6)
-**Q21: B** — The stop-light switch lights the brake lights when you brake. (See 3.6)
-**Q22: B** — Keep the front brake limiting valve in "normal" for full stopping power. (See 3.6)
-**Q23: B** — Two separate systems share one set of controls. (See 4.1)
-**Q24: B** — Build at least 100 psi in both systems before driving. (See 4.1)
-**Q25: B** — The other system still stops you, with reduced braking. (See 4.1)
-**Q26: B** — Air pressure holds the spring brakes off. (See 4.2)
-**Q27: B** — Lose air and the spring brakes apply. (See 4.2)
-**Q28: B** — Spring brakes come fully on at about 20 to 45 psi. (See 4.2)
-**Q29: A** — The parking knob is yellow and diamond-shaped. (See 4.3)
-**Q30: B** — The trailer air supply knob is red and eight-sided. (See 4.3)
-**Q31: B** — Pull the yellow knob out to set the parking brakes. (See 4.3)
-**Q32: B** — Pushing the red octagon knob in sends air to the trailer. (See 4.3)
-**Q33: B** — Don't set it when the brakes are very hot. (See 4.4)
-**Q34: B** — Don't set it when the brakes are very wet and below freezing. (See 4.4)
-**Q35: B** — When you can't set it safely, chock the wheels. (See 4.4)
-**Q36: C** — Governor cut-out (compressor stops) is about 125 psi. (See 5.2)
-**Q37: B** — Governor cut-in (compressor starts) is about 100 psi. (See 5.2)
-**Q38: B** — Cut-in (100) and cut-out (125) are about 25 psi apart. (See 5.2)
-**Q39: C** — The safety valve opens at about 150 psi. (See 5.1)
-**Q40: B** — Build 85 to 100 psi within 45 seconds. (See 5.3)
-**Q41: C** — The warning must come on before about 60 psi. (See 5.4)
-**Q42: C** — Buses often set the warning at about 80 to 85 psi. (See 5.4)
-**Q43: B** — The warning (about 60) is higher than the spring brakes (20–45). (See 5.5)
-**Q44: A** — Released, single: no more than 2 psi in one minute. (See 5.6)
-**Q45: B** — Released, combination: no more than 3 psi in one minute. (See 5.6)
-**Q46: B** — Applied, single: no more than 3 psi in one minute. (See 5.6)
-**Q47: B** — Applied, combination: no more than 4 psi in one minute. (See 5.6)
-**Q48: B** — Anchor on 2, add 1 for the pedal and 1 for the trailer. (See 5.6)
-**Q49: B** — Only the build-up rate has a clock: 85 to 100 in 45 seconds. (See 5.3)
-**Q50: B** — "Good Run Around, Wait Some Before Stop" holds the order. (See 6.1)
-**Q51: B** — Step 1 tests the governor cut-out and cut-in. (See 6.2)
-**Q52: B** — The released leak test is done with the brakes off, foot off the pedal. (See 6.2)
-**Q53: B** — The applied leak test is done with the brakes pressed and held. (See 6.2)
-**Q54: B** — Fan (pump) the pedal to bleed pressure for those tests. (See 6.2)
-**Q55: C** — The warning should come on by about 60 psi. (See 6.2)
-**Q56: A** — The spring-brake knob pops out at about 20 to 45 psi. (See 6.2)
-**Q57: B** — The build-up test checks 85 to 100 psi within 45 seconds. (See 6.2)
-**Q58: B** — Roll at about 5 mph, apply firmly, check for a straight stop. (See 6.2)
-**Q59: B** — One governor check, two leak tests, then warn, spring, build, roll. (See 6.1)
-**Q60: B** — The set order lets pressure fall step by step, with no re-pumping. (See 6.1)
-**Q61: A** — A slack adjuster should not move more than about one inch. (See 6.4)
-**Q62: B** — Hand-adjusting automatic slack adjusters masks a fault. (See 6.4)
-**Q63: B** — Checking drums and linings is part of the walk-around. (See 6.4)
-**Q64: B** — Brake lag is the time for air to reach the brakes. (See 7.1)
-**Q65: A** — Air brakes lag about half a second. (See 7.1)
-**Q66: C** — At 55 mph in good conditions, about 450 feet. (See 7.1)
-**Q67: A** — Controlled braking is as hard as you can without locking the wheels. (See 7.2)
-**Q68: B** — In stab braking you release until the wheels roll, then reapply. (See 7.2)
-**Q69: B** — Fade comes from heat from overusing the brakes. (See 7.3)
-**Q70: B** — Select the proper low gear at the top of the grade. (See 7.4)
-**Q71: B** — Snub: firm presses to about 5 mph below safe speed, then release. (See 7.4)
-**Q72: B** — ABS keeps the wheels from locking during hard braking. (See 8.1)
-**Q73: B** — ABS helps you keep steering control; it does not shorten the stop. (See 8.1)
-**Q74: C** — The ABS malfunction lamp is yellow. (See 8.3)
-**Q75: B** — Stop safely right away while the service brakes still work. (See 8.4)
-
-<div class="pagebreak"></div>
+**Q1: B** — Air brakes use compressed air. (See 2.1)  
+**Q2: C** — Three systems: service, parking, emergency. (See 2.2)  
+**Q3: B** — The service brakes work when you press the pedal. (See 2.2)  
+**Q4: B** — The parking brakes hold the vehicle when parked. (See 2.2)  
+**Q5: C** — The emergency brakes stop you if the system fails. (See 2.2)  
+**Q6: C** — The compressor, driven by the engine, makes the air. (See 2.3)  
+**Q7: C** — The shoes press the spinning drum, and that friction slows the wheel. (See 2.3)  
+**Q8: B** — The engine drives the compressor. (See 3.1)  
+**Q9: B** — A reservoir is another name for an air storage tank. (See 2.4)  
+**Q10: B** — Water and oil collect and can freeze in cold weather. (See 3.2)  
+**Q11: B** — Open a manual drain at the end of each driving day. (See 3.2)  
+**Q12: B** — The alcohol evaporator reduces ice in the air system. (See 3.3)  
+**Q13: A** — The pedal is also the foot valve or treadle valve. (See 3.4)  
+**Q14: B** — Pumping can release air faster than the compressor refills. (See 3.4)  
+**Q15: B** — Air pushes the push rod out of the brake chamber. (See 3.4)  
+**Q16: B** — The push rod moves the slack adjuster, which turns the S-cam. (See 3.4)  
+**Q17: B** — Oil- or grease-soaked linings reduce braking and are a defect. (See 3.5)  
+**Q18: A** — The supply gauge shows air in the tanks. (See 3.6)  
+**Q19: B** — The application gauge shows air you send to the brakes. (See 3.6)  
+**Q20: B** — A wig-wag drops into view to warn of low air. (See 3.6)  
+**Q21: B** — The stop-light switch lights the brake lights when you brake. (See 3.6)  
+**Q22: B** — Keep the front brake limiting valve in "normal" for full stopping power. (See 3.6)  
+**Q23: B** — Two separate systems share one set of controls. (See 4.1)  
+**Q24: B** — Build at least 100 psi in both systems before driving. (See 4.1)  
+**Q25: B** — The other system still stops you, with reduced braking. (See 4.1)  
+**Q26: B** — Air pressure holds the spring brakes off. (See 4.2)  
+**Q27: B** — Lose air and the spring brakes apply. (See 4.2)  
+**Q28: B** — Spring brakes come fully on at about 20 to 45 psi. (See 4.2)  
+**Q29: A** — The parking knob is yellow and diamond-shaped. (See 4.3)  
+**Q30: B** — The trailer air supply knob is red and eight-sided. (See 4.3)  
+**Q31: B** — Pull the yellow knob out to set the parking brakes. (See 4.3)  
+**Q32: B** — Pushing the red octagon knob in sends air to the trailer. (See 4.3)  
+**Q33: B** — Don't set it when the brakes are very hot. (See 4.4)  
+**Q34: B** — Don't set it when the brakes are very wet and below freezing. (See 4.4)  
+**Q35: B** — When you can't set it safely, chock the wheels. (See 4.4)  
+**Q36: C** — Governor cut-out (compressor stops) is about 125 psi. (See 5.2)  
+**Q37: B** — Governor cut-in (compressor starts) is about 100 psi. (See 5.2)  
+**Q38: B** — Cut-in (100) and cut-out (125) are about 25 psi apart. (See 5.2)  
+**Q39: C** — The safety valve opens at about 150 psi. (See 5.1)  
+**Q40: B** — Build 85 to 100 psi within 45 seconds. (See 5.3)  
+**Q41: C** — The warning must come on before about 60 psi. (See 5.4)  
+**Q42: C** — Buses often set the warning at about 80 to 85 psi. (See 5.4)  
+**Q43: B** — The warning (about 60) is higher than the spring brakes (20–45). (See 5.5)  
+**Q44: A** — Released, single: no more than 2 psi in one minute. (See 5.6)  
+**Q45: B** — Released, combination: no more than 3 psi in one minute. (See 5.6)  
+**Q46: B** — Applied, single: no more than 3 psi in one minute. (See 5.6)  
+**Q47: B** — Applied, combination: no more than 4 psi in one minute. (See 5.6)  
+**Q48: B** — Anchor on 2, add 1 for the pedal and 1 for the trailer. (See 5.6)  
+**Q49: B** — Only the build-up rate has a clock: 85 to 100 in 45 seconds. (See 5.3)  
+**Q50: B** — "Good Run Around, Wait Some Before Stop" holds the order. (See 6.1)  
+**Q51: B** — Step 1 tests the governor cut-out and cut-in. (See 6.2)  
+**Q52: B** — The released leak test is done with the brakes off, foot off the pedal. (See 6.2)  
+**Q53: B** — The applied leak test is done with the brakes pressed and held. (See 6.2)  
+**Q54: B** — Fan (pump) the pedal to bleed pressure for those tests. (See 6.2)  
+**Q55: C** — The warning should come on by about 60 psi. (See 6.2)  
+**Q56: A** — The spring-brake knob pops out at about 20 to 45 psi. (See 6.2)  
+**Q57: B** — The build-up test checks 85 to 100 psi within 45 seconds. (See 6.2)  
+**Q58: B** — Roll at about 5 mph, apply firmly, check for a straight stop. (See 6.2)  
+**Q59: B** — One governor check, two leak tests, then warn, spring, build, roll. (See 6.1)  
+**Q60: B** — The set order lets pressure fall step by step, with no re-pumping. (See 6.1)  
+**Q61: A** — A slack adjuster should not move more than about one inch. (See 6.4)  
+**Q62: B** — Hand-adjusting automatic slack adjusters masks a fault. (See 6.4)  
+**Q63: B** — Checking drums and linings is part of the walk-around. (See 6.4)  
+**Q64: B** — Brake lag is the time for air to reach the brakes. (See 7.1)  
+**Q65: A** — Air brakes lag about half a second. (See 7.1)  
+**Q66: C** — At 55 mph in good conditions, about 450 feet. (See 7.1)  
+**Q67: A** — Controlled braking is as hard as you can without locking the wheels. (See 7.2)  
+**Q68: B** — In stab braking you release until the wheels roll, then reapply. (See 7.2)  
+**Q69: B** — Fade comes from heat from overusing the brakes. (See 7.3)  
+**Q70: B** — Select the proper low gear at the top of the grade. (See 7.4)  
+**Q71: B** — Snub: firm presses to about 5 mph below safe speed, then release. (See 7.4)  
+**Q72: B** — ABS keeps the wheels from locking during hard braking. (See 8.1)  
+**Q73: B** — ABS helps you keep steering control; it does not shorten the stop. (See 8.1)  
+**Q74: C** — The ABS malfunction lamp is yellow. (See 8.3)  
+**Q75: B** — Stop safely right away while the service brakes still work. (See 8.4)  
 
 
-<div class="pagebreak"></div>
 
 # Air-Brake System Quick Chart
 
@@ -3309,7 +3261,7 @@ Use this chart for fast review. Each row is one major part and the one job it do
 | **Parking brake control** | Yellow, diamond-shaped knob; pull out to set, push in to release. |
 | **Trailer air supply control** | Red, eight-sided knob; push in to feed the trailer, pull out to set the trailer's brakes. |
 
-<div class="pagebreak"></div>
+
 
 # The Pressure Numbers — One Page
 
@@ -3337,7 +3289,7 @@ Picture one tank gauge standing up like a ladder. The numbers sit on it, top to 
 
 The warning (about 60) always sits **above** the spring brakes (20–45) on the ladder. The light warns you first; the spring brakes act later, only if you ignore it.
 
-<div class="pagebreak"></div>
+
 
 # The Seven-Step Check — One Page
 
@@ -3357,7 +3309,7 @@ The air brakes test wants the seven-step check in order. One sentence holds the 
 
 Group it even simpler: **one** governor check, **two** leak tests (off, then on), then **four finishers** — warn, spring, build, roll. Fan (pump) the pedal to bleed pressure down for the warning and spring-brake steps, so each test trips in order without re-pumping.
 
-<div class="pagebreak"></div>
+
 
 # Mnemonics Collected
 
@@ -3387,7 +3339,7 @@ These are the hooks from the chapters, gathered in one place. Say them out loud.
 **ABS.**
 "**ABS keeps you steering, not stopping shorter.**" ABS prevents wheel lockup so you can steer. It does not shorten your stop and does not change how you brake.
 
-<div class="pagebreak"></div>
+
 
 # Most-Missed Traps
 
@@ -3407,7 +3359,7 @@ These are the spots where a quick guess goes wrong. Each one catches test-takers
 
 7. **The one-inch slack-adjuster pull is a driver check, not the legal limit.** A slack adjuster should not move more than about one inch by hand. The exact legal limit depends on the brake chamber's type and size. (See 6.4)
 
-<div class="pagebreak"></div>
+
 
 # Glossary
 
@@ -3465,19 +3417,7 @@ Plain-English meanings of the terms used most on the air brakes test.
 
 **Escape ramp** — A runaway-truck ramp of gravel or sand on a mountain grade, used to stop a vehicle that has lost its brakes.
 
-<div class="pagebreak"></div>
 
-# Audio and Flashcards
-
-This book is complete on its own. You can study it cover to cover and sit the test without anything extra.
-
-For drivers who learn better by listening or by quick review, there is companion **audio narration** and a set of **flashcards** for the key facts — the parts, the pressure numbers, and the seven-step check. Listen on a break or run the cards before the test.
-
-To reach them, scan the code below.
-
-[QR CODE PLACEHOLDER — companion audio + flashcards, wired at production]
-
-<div class="pagebreak"></div>
 
 # About the Haul Pass Series
 

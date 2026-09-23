@@ -391,7 +391,7 @@ D. Find limit → record limit → plot on map → measure → compare → make 
 
 **Q11: B** — The specimen ID links the physical specimen to the specific report form; without it, measurements could be accidentally applied to the wrong specimen's evaluation.
 
-**Q12: C** — Wait — C reads "Surface and Face," which are not the conventional meanings. The correct answer is B: "S" marks the start end and "F" marks the finish end, giving location orientation for indication placement [VERIFY standard weld-map labeling].
+**Q12: B** — "S" marks the start end and "F" marks the finish end of the weld, giving location orientation for indication placement [VERIFY standard weld-map labeling].
 
 **Q13: D** — Four accepts and one reject still result in an overall reject under the most-restrictive rule; every dimension must independently meet its limit.
 

@@ -1,0 +1,22 @@
+ARCHIVED — NOT USED ON THE SHIPPED COVER.
+================================================================================
+The final cover is VECTOR: a liquid-splash split (light field above, navy below)
+drawn entirely in compose_cover.py. It uses NO photograph, and does not read
+cover/front-art.png. That file is kept only so the photo design can be rebuilt
+from the backup script if ever wanted.
+
+Retaining the sourcing record below because the frame is good and the licence
+checks are done, should it be wanted later.
+
+Source:   Unsplash eBo-8_0i5ic  (CDN photo-1598620616337-cb8f766489bd)
+          https://unsplash.com/photos/eBo-8_0i5ic
+Author:   Kelly Sikkema (@kellysikkema), Nikon D500, published 2020-08-28
+Licence:  free Unsplash License — commercial use, no attribution required
+Native:   3554 x 4658 portrait
+Subject:  blank white spiral notebook + sharpened pencil on black wood
+Crop used: native (234,0)-(3319,4658) = 3086 x 4658 at the 0.6624 panel ratio,
+          downscaled 0.596x to 1838 x 2775 — no upsampling
+Zones:    top 22% mean 12.5/255 (title reversed out) · page mean 177/255 (dark type)
+VERIFIED: text-free — blank page, no writing, no logos, no faces, no packaging.
+          No military imagery of any kind.
+NOT AI:   real photograph, no baked-in lettering, no pre-composed wrap.

@@ -267,7 +267,7 @@ Diabetes and thyroid medications dominate this section. Expect 4–6 endocrine q
 ### Decongestants
 
 - **Pseudoephedrine** — behind the counter under CMEA (Combat Methamphetamine Epidemic Act 2005): 3.6 g/day, 9 g/30 days, photo ID, logbook retained 2 years.
-- **Phenylephrine** — FDA advisory committee voted 16-0 (September 2023) that oral phenylephrine is ineffective at OTC doses. Final FDA action pending. `[VERIFY: status at typeset]`
+- **Phenylephrine** — FDA advisory committee voted 16-0 (September 2023) that oral phenylephrine is ineffective at OTC doses. Final FDA action pending.
 
 \newpage
 

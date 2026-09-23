@@ -58,6 +58,30 @@ Every practice question in this book — whether it sits inside a domain chapter
 
 
 
+# Contents
+
+| | |
+|---|---:|
+| Chapter 1 · Exam 67 in Plain Terms | 10 |
+| Chapter 2 · The Evaluation Mindset | 19 |
+| Chapter 3 - Domain 01: General Inspection Administration | 25 |
+| Domain 02a — Egress & Construction | 87 |
+| Domain 02b — Readiness, Flow & Planning | 117 |
+| Domain 02c — Acceptance Testing and Plan Comparison | 157 |
+| Chapter 8 · Domain 03 — Occupancies | 194 |
+| Chapter 9 · Domain 04 — Regulated Materials and Processes | 248 |
+| Chapter 10 · Calculation Workshop | 317 |
+| Chapter 11 · Navigation Maps | 337 |
+| CodePass Practice Building File | 359 |
+| Simulated Exam 1 | 407 |
+| Simulated Exam 2 | 448 |
+| Rapid-Fire Flashcards — Evaluation Triggers and Section Locations | 489 |
+
+
+
+
+
+
 # Chapter 1 · Exam 67 in Plain Terms
 
 You reached Exam 67 by already clearing Exam 66 — Fire Inspector I certification is a hard prerequisite for scheduling this one. That fact should change how you read the rest of this chapter. Nothing here is a first introduction to reading a fire code; it is a recalibration of skills you already own, pointed at a harder question. The skill you built for Fire Inspector I still gets used on every page of this book. What's different is what you're expected to do once that skill delivers an answer, and that difference is this chapter's real subject, starting in Section 1.5.

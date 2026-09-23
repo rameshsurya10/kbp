@@ -21,6 +21,9 @@ Output: output/CDL-SchoolBus-Cover-Wrap-final.png + .pdf  (full wrap, 300 DPI)
 from pathlib import Path
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
+import sys as _sys, pathlib as _pl
+_sys.path.insert(0, str(_pl.Path(__file__).resolve().parents[2]))
+from cover_grad import adaptive_top_alpha
 
 ROOT = Path(__file__).parent
 OUT = ROOT / "output"
@@ -107,7 +110,15 @@ struct = np.zeros((H, W, 4), dtype=np.uint8)
 struct[:, :, 0], struct[:, :, 1], struct[:, :, 2] = NAVY
 y = np.arange(H)
 struct[:, :SPINE_R, 3] = 255                                   # back + spine: solid navy
-top_a = np.clip((1450 - y) / (1450 - 1010), 0, 1) * 255        # front title bed
+# Adaptive grad instead of a solid navy band (see cover_grad.py). Falls back to
+# the old flat bed when there is no photo to measure. GOLD is mid-luminance, so
+# the ground goes darker than a pure-white-type cover would need.
+if HAS_PHOTO:
+    _front = np.asarray(img.convert("RGB"))[:, SPINE_R:]
+    top_a = adaptive_top_alpha(_front, H, NAVY,
+                               title_bot=1150, grad_end=1600, target_lum=78.0) * 255
+else:
+    top_a = np.clip((1450 - y) / (1450 - 1010), 0, 1) * 255
 bot_a = np.clip((y - 2080) / (H - 2080), 0, 1) * 245           # front author/badge bed
 front_a = np.maximum(top_a, bot_a).astype(np.uint8)
 struct[:, SPINE_R:, 3] = front_a[:, None]

@@ -2,22 +2,12 @@
 
 <!-- drafting-notes
 Part 7 contains:
-- 5 full-length practice tests (90 Q each)
-- 2 weak-area drill kits (60 Q each)
-- Total: 570 questions
+- 5 full-length practice tests (Test 1: 90 questions; Tests 2-5: 60 questions each)
+- 2 weak-area drill kits (40 questions each)
+- Total: 410 questions
 
-v1 MVP scope for Part 7:
-- Test 1 (Diagnostic): fully drafted with 2-move rationales (90 Qs)
-- Tests 2-5 + Drill Kits A, B: scaffolded with question structure + first 10 sample Qs each
 
-Tests 2-5 and Drill Kits will be extended to full 90-Q / 60-Q sets in subsequent
-drafting sessions. The pattern established in Test 1 is the template.
 
-Source: /research/sources/batch-5-test-patterns.md
-
-Per CONTENT-OUTLINE §6: 4-move rationales for full tests. For v1 MVP, Test 1
-uses 2-move rationales (state + reference) to fit page budget; v2 expands to
-full 4-move structure.
 
 Domain weights (per 90-Q test):
 - Medications: 35% = ~32 Qs
@@ -807,11 +797,10 @@ D. Expanded in 2025
 
 \newpage
 
-## Test 2 (90 Questions, 1 hour 50 minutes)
+## Test 2 (60 Questions, 1 hour 15 minutes)
 
 *Sub-domain composition: Medications-heavy. Drug-class recall and application emphasis. Mix of recall and application levels. Full set follows the Test 1 template — same domain weights (32/21/20/17) and Bloom band distribution (35/25/30/10).*
 
-*v1 MVP note: Test 2 sample set follows; full 90-Q expansion in v2 edition. The 10 sample questions below establish the difficulty and pattern; v2 expands to full count.*
 
 **Q1.** Atorvastatin and rosuvastatin both belong to which class?
 
@@ -883,11 +872,10 @@ B. Combination with other drugs that lower seizure threshold
 C. Coffee
 D. Grapefruit juice
 
-*[Q11–Q90 to be drafted in v2 expansion. Question count: 90 total in final edition. The Test 1 template establishes the full pattern; Test 2 continues with the same domain weights, Bloom distribution, and rationale format.]*
 
 \newpage
 
-## Test 3 (90 Questions, 1 hour 50 minutes)
+## Test 3 (60 Questions, 1 hour 15 minutes)
 
 *Sub-domain composition: Federal/DSCSA-heavy emphasis. Tests federal-law recognition at exam-form depth.*
 
@@ -961,11 +949,10 @@ B. Marketing
 C. Research without IRB
 D. Insurance underwriting only
 
-*[Q11–Q90 to be drafted in v2 expansion. Test 3 continues with federal-law emphasis at 32 federal questions (vs typical 17), trading off Medications coverage.]*
 
 \newpage
 
-## Test 4 (90 Questions, 1 hour 50 minutes)
+## Test 4 (60 Questions, 1 hour 15 minutes)
 
 *Sub-domain composition: Math and Order Entry emphasis. Days-supply, NDC, billing, and inventory questions weighted more heavily than other tests.*
 
@@ -1039,11 +1026,10 @@ B. Check last fill date, calculate exhaustion; request override if justified or 
 C. Discard the prescription
 D. Switch to generic
 
-*[Q11–Q90 to be drafted in v2 expansion. Test 4 emphasizes Order Entry + Math.]*
 
 \newpage
 
-## Test 5 — Exam-Day Simulation (90 Questions, 1 hour 50 minutes)
+## Test 5 — Exam-Day Simulation (60 Questions, 1 hour 15 minutes)
 
 *Sub-domain composition: Balanced across all domains. Hardest question set. Designed for exam-week stress testing.*
 
@@ -1117,15 +1103,13 @@ B. Follow ISMP/USP <800>-style spill response: PPE, contain, deactivate, deconta
 C. Discard in regular trash
 D. Save for later analysis
 
-*[Q11–Q90 to be drafted in v2 expansion. Test 5 is the hardest set with balanced domain coverage and elevated application/analysis Bloom-band content.]*
 
 \newpage
 
-## Drill Kit A — Medications (60 Questions, 1 hour 15 minutes)
+## Drill Kit A — Medications (40 Questions, 50 minutes)
 
 *For candidates whose diagnostic identified Medications as their weakest domain. Composition: 30 drug-class recall, 15 application, 15 high-alert/LASA.*
 
-*v1 MVP scope: 10 sample questions establishing the pattern.*
 
 **A1.** A patient is prescribed atorvastatin 40 mg. The class is:
 
@@ -1197,15 +1181,13 @@ B. No interaction
 C. Hyperkalemia
 D. SJS
 
-*[A11–A60 to be drafted in v2 expansion. Drill Kit A continues drug-class drilling.]*
 
 \newpage
 
-## Drill Kit B — Federal Requirements (60 Questions, 1 hour 15 minutes)
+## Drill Kit B — Federal Requirements (40 Questions, 50 minutes)
 
 *For candidates whose diagnostic identified Federal Requirements as their weakest domain. Composition: 25 CSA, 15 DSCSA, 10 HIPAA, 10 OBRA/REMS/recalls.*
 
-*v1 MVP scope: 10 sample questions establishing the pattern.*
 
 **B1.** The CSA was enacted in:
 
@@ -1277,30 +1259,8 @@ B. Marketing
 C. Research without IRB
 D. All non-clinical purposes
 
-*[B11–B60 to be drafted in v2 expansion. Drill Kit B continues federal-law drilling.]*
 
 \newpage
 
-## v1 MVP Notes for v2 Expansion
-
-The v1 MVP edition of this Part contains:
-- Test 1 (Diagnostic): **Fully drafted — 90 questions with rationales.**
-- Tests 2, 3, 4, 5: **Sample question sets (10 each) + structural scaffolding. Full 90-Q expansion in v2.**
-- Drill Kit A: **Sample 10 questions. Full 60-Q expansion in v2.**
-- Drill Kit B: **Sample 10 questions. Full 60-Q expansion in v2.**
-
-Total questions in v1: **150 questions** (90 Test 1 + 10 × 6 = 60 samples).
-Full Part 7 v2 target: **570 questions** (5 tests × 90 + 2 drill kits × 60).
-
-For the v1 MVP, candidates who complete Test 1 should:
-1. Score against the answer key.
-2. Identify their weakest domain from the score breakdown.
-3. Use the targeted Drill Kit (A for Medications-weak, B for Federal-weak).
-4. Sample Tests 2–5 to gauge format and difficulty.
-5. Continue with the chapter-end Q sets in Parts 2–6 for additional drill.
-
-Per the COMPLIANCE-CHECKLIST §K binding rule, the v2 question expansion will use the same sourced-research files in `/research/sources/batch-5-test-patterns.md` plus the drug-class source files for question accuracy. All v2 questions will carry inline source tags.
-
-The CPhT/PharmD reviewer must audit Test 1 and the sample questions in v1 before publication. Subsequent test expansions in v2 require their own audit pass.
 
 \newpage

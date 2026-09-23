@@ -25,6 +25,7 @@ Requires:
 """
 
 import argparse
+import os
 import re
 import shutil
 import subprocess
@@ -32,7 +33,12 @@ import sys
 from pathlib import Path
 
 PROJECT_ROOT = Path(__file__).parent
-MANUSCRIPT_DIR = PROJECT_ROOT / "manuscript"
+# MANUSCRIPT_DIR_OVERRIDE lets a publish build read from manuscript-publish/
+# (the [VERIFY]-stripped copy from strip_verify.py) instead of the SME-facing
+# manuscript/. Without it, a publish build ships the tags.
+MANUSCRIPT_DIR = (Path(os.environ["MANUSCRIPT_DIR_OVERRIDE"])
+                  if os.environ.get("MANUSCRIPT_DIR_OVERRIDE")
+                  else PROJECT_ROOT / "manuscript")
 OUTPUT_DIR = PROJECT_ROOT / "output"
 CSS_PATH = PROJECT_ROOT / "kdp_style.css"
 KINDLE_CSS_PATH = PROJECT_ROOT / "kindle_style.css"  # optional; falls back if absent
@@ -46,6 +52,7 @@ SLUG = "CWI-PartA-Fundamentals"
 # with a warning, so partial builds work as the manuscript fills in batch by batch.
 CHAPTER_ORDER = [
     "00-front-matter.md",
+    "00b-contents.md",
     "01-exam-at-a-glance.md",
     "02-inspectors-job.md",
     "03-welding-processes.md",
@@ -261,8 +268,8 @@ def main() -> int:
     print(f"  pandoc: {pandoc}")
 
     explicit = args.html or args.pdf or args.epub or args.docx
-    do_html = args.html or (not explicit)
     do_pdf = args.pdf or (not explicit)
+    do_html = args.html or do_pdf or (not explicit)  # PDF renders from HTML, so PDF implies HTML
     do_epub = args.epub or (not explicit and not args.smoke)
     do_docx = args.docx or (not explicit and not args.smoke)
 

@@ -1,0 +1,340 @@
+\newpage
+
+
+
+\newpage
+
+# Chapter 20 · Tabbing and Indexing Your Code
+
+Knowing the shape of a welding code (Chapter 19) tells you what you're looking at once you
+land on a page. It does not get you to that page fast. The candidates who beat the clock
+on Part C almost never rely on the stock table of contents alone — they build their own
+navigation layer on top of the book: tabs, color-coding, and a short personal index built
+from their own study sessions, long before exam day. This chapter is that setup method,
+taught generically enough to apply to any code you choose.
+
+## 20.1 Why Tab at All
+
+**what it is.** A **tab** is a small adhesive or removable marker — a flag, a strip, or a
+divider — placed on the edge of a page so the book falls open near that page when
+fanned or riffled. Tabbing turns a lookup that would otherwise require the table of
+contents or the index into a direct physical jump: flip to the colored edge, land within
+a page or two of the target, and confirm.
+
+**why it matters.** Even a fast index lookup costs time: scan the index, find the term,
+note the location, then flip pages to get there. A well-placed tab skips the scan and
+the note-taking — your hand goes straight to the edge of the book. Over dozens of
+questions, seconds saved per lookup compound into minutes of clock you can spend
+double-checking instead of searching.
+
+**on the test.** Tabs do not replace understanding the code's structure — they speed up
+getting to a page you already know how to read once you arrive. A candidate who tabs
+without understanding the anatomy from Chapter 19 will land on the right page and still
+misread what's there.
+
+**memory hook.** **A tab is a shortcut, not a substitute — know the page before you flag
+it.**
+
+## 20.2 Six Categories Worth Tabbing
+
+**what it is.** Not every page deserves a tab — over-tabbing defeats the purpose, because
+a book with a tab on every page is no faster to navigate than one with none. Experienced
+candidates concentrate their tabs on a small set of high-traffic categories that come up
+repeatedly across a typical Part C sitting:
+
+1. **Definitions** — the section that supplies code-specific meanings for terms (see
+ Chapter 19.5). Tabbed because a definitions check is often the very first move on an
+ ambiguous scenario.
+2. **Acceptance criteria** — the clauses and tables stating what passes and what fails
+ for a given discontinuity or dimension. High-traffic because so many Part C scenarios
+ end in an accept/reject decision.
+3. **Tables** — the fastest lookups in the book (Chapter 19.3). Tabbing each major table's
+ starting page saves the scan-the-TOC step entirely.
+4. **Figures** — especially the figures that show joint configurations or measurement
+ points referenced repeatedly across different scenario types.
+5. **Prequalified joint details** — the sections describing joint and groove
+ configurations that are pre-approved for use without additional qualification testing.
+ These sections tend to be dense with cross-references and benefit heavily from a direct
+ tab.
+6. **Qualification** — the clauses covering procedure and personnel qualification
+ requirements, a recurring scenario category distinct from acceptance criteria.
+
+**why it matters.** These six categories account for a large share of realistic Part C
+scenario types. Concentrating tabs here means your hand reaches the right neighborhood
+for the majority of questions almost automatically, leaving the table of contents and
+index as backup tools for the minority of scenarios that fall outside these categories.
+
+**on the test.** If a scenario doesn't obviously belong to one of your six tabbed
+categories, that's your signal to fall back to the index or TOC rather than hunting
+blindly near an unrelated tab.
+
+**memory hook.** **Six tabs, not sixty — definitions, criteria, tables, figures,
+prequalified joints, qualification.**
+
+## 20.3 Color-Coding Your Tabs
+
+**what it is.** Assigning a distinct color to each of the six categories above turns a
+row of tabs along the book's edge into a visual index you can read without pulling the
+book open. A consistent scheme — for example, one color for definitions, a different
+color for acceptance criteria, another for tables, and so on — lets you recognize which
+category you're reaching for at a glance, even under time pressure and even if the tab
+labels themselves are small.
+
+The specific colors chosen matter far less than **consistency**: use the same color for
+the same category every time you tab a new section, and never reuse a color for two
+different categories in the same book.
+
+**why it matters.** Under a ticking clock, reading small tab labels costs time your
+brain doesn't have to spare. Color recognition is faster than reading — you can locate
+"the acceptance-criteria color" in your peripheral vision while your eyes are still
+finishing the scenario text.
+
+**on the test.** A scenario that clearly asks for an accept/reject call should send your
+hand straight to the acceptance-criteria color, not to a scan of every tab on the edge of
+the book.
+
+**memory hook.** **Color first, label second — your hand should know the category before
+your eyes read the word.**
+
+## 20.4 Building a Personal Quick-Index
+
+**what it is.** Beyond tabs, a **personal quick-index** is a short, hand-built reference
+— a single sheet or the inside cover of your code book — listing the handful of
+locations you look up most often during practice, each with a short plain-language
+description next to it. Unlike the code's own index (organized alphabetically by every
+term in the book), a personal quick-index is organized by **your own** frequent-lookup
+list, built from the scenarios that actually trip you up in practice.
+
+Building one is a byproduct of practice, not a separate task: every time a practice
+question sends you hunting for a location longer than it should, that location is a
+candidate for the quick-index. Over weeks of drilling, the list converges on the handful
+of spots you genuinely need fast.
+
+**why it matters.** The code's own index is comprehensive but generic — built for anyone,
+not for you. A personal quick-index is built from your own weak spots, which means it
+front-loads exactly the lookups that would otherwise slow *you* down on exam day.
+
+**on the test.** A well-built quick-index is often faster than a tab for a location you
+only need occasionally — it costs no page-edge space and still gets you there in one
+glance, provided you built it from real practice gaps rather than guessing which
+locations might matter.
+
+**memory hook.** **Tab what you use every time — index what trips you up sometimes.**
+
+## 20.5 What the Exam Allows You to Pre-Mark
+
+**what it is.** Exam-administration policy governs what a candidate is permitted to do
+to their own code book before bringing it into the exam room — which typically includes
+rules about tabbing, highlighting, underlining, and handwritten notes in the margins.
+These rules can vary and can change, so the specific limits (which marks are permitted,
+which are not, and any restrictions on what a tab or note may say) must be confirmed
+against the current official exam-administration policy before you build your tabbing
+system.
+
+**why it matters.** Building an elaborate marking system that violates exam policy is
+worse than building none at all — it risks the book being rejected at check-in or the
+notes being disallowed on the spot, costing you your prepared navigation system on exam
+day itself.
+
+**on the test.** Confirm current pre-marking rules early in your prep, not the week
+before your exam date, so your tabbing and color-coding system can be built (or
+adjusted) well within whatever limits apply.
+
+**memory hook.** **Check the rules before you mark the book — a disallowed tab is worse
+than no tab.**
+
+## 20.6 Rehearsing the System Before Exam Day
+
+**what it is.** A tab-and-index system is only as fast as the muscle memory behind it.
+Rehearsal means running timed practice lookups against your own tabbed, color-coded copy
+— not a clean, untabbed book — so that reaching for "the acceptance-criteria color" or
+flipping to your quick-index becomes automatic rather than something you have to think
+through mid-question.
+
+**why it matters.** A system built the week of the exam, on a book you haven't actually
+practiced with, adds a layer of hesitation exactly where speed matters most. The goal is
+for your hand to move to the right tab before your conscious mind has finished framing
+the question.
+
+**on the test.** Practice every drill in this book's later tracks using your actual
+tabbed copy, under a timer, so that by exam day, the physical act of navigation needs no
+conscious thought — only the reading and applying does.
+
+**memory hook.** **Practice with the tabbed book, not a clean one — exam day is not the
+time to test your system for the first time.**
+
+\newpage
+
+## Chapter 20 Drill
+
+**Q1.** Why does the chapter warn against tabbing every page in a code book?
+A. Because tabs are only permitted on definitions pages
+B. Because tabs interfere with reading table footnotes
+C. Because tabbing more than ten pages voids the book for exam use
+D. Because a book tabbed everywhere is no faster to navigate than a book tabbed nowhere
+
+**Q2.** According to this chapter, which six categories are the highest-value targets for
+tabbing?
+A. Front matter, commentary, annex titles, cover page, index, table of contents
+B. Definitions, acceptance criteria, tables, figures, prequalified joint details, qualification
+C. Only tables and figures, since those are the fastest lookups in any code
+D. Every clause that contains a cross-reference
+
+**Q3.** Why are acceptance-criteria sections considered high-traffic for tabbing?
+A. They are always located in an informative annex
+B. They rarely appear in more than one scenario type
+C. A large share of Part C scenarios end in an accept/reject decision that depends on this material
+D. They are the only sections that contain figures
+
+**Q4.** Why does the chapter recommend tabbing prequalified joint detail sections
+specifically?
+A. Because they never contain cross-references
+B. Because they replace the need for a definitions tab
+C. Because they are always the shortest sections in a welding code
+D. Because these sections tend to be dense with cross-references and benefit heavily from a direct tab
+
+**Q5.** How does the chapter distinguish "qualification" as a tab category from
+"acceptance criteria"?
+A. They are described as the same category under two different names
+B. Qualification only applies to codes with no annexes
+C. Acceptance criteria never appears in a tabbed system
+D. Qualification covers procedure and personnel qualification requirements, a recurring scenario type distinct from accept/reject acceptance-criteria calls
+
+**Q6.** What is the main purpose of assigning a distinct color to each tabbed category?
+A. To satisfy a formatting requirement stated by the code publisher
+B. To allow visual, at-a-glance recognition of a category without reading small tab labels under time pressure
+C. To indicate which annex is normative versus informative
+D. To replace the need for tabs entirely
+
+**Q7.** What matters more than which specific colors a candidate chooses for a
+color-coding system?
+A. Consistency — the same color always represents the same category, never reused for a different one
+B. Matching the colors used in the code's own printed illustrations
+C. Using bright colors exclusively, since dull colors are harder to see
+D. Using a different color for every single tabbed page rather than every category
+
+**Q8.** Why is color recognition described as faster than reading a tab label under exam
+time pressure?
+A. Because tab labels are prohibited by most exam-administration policies
+B. Because reading disrupts a candidate's ability to hold a pen
+C. Because colored tabs are physically larger than labeled tabs
+D. Because color can be located in peripheral vision while the eyes are still finishing the scenario text
+
+**Q9.** What is a personal quick-index, as described in this chapter?
+A. A hand-built, short list of a candidate's own frequent-lookup locations with plain-language descriptions, built from their own practice gaps
+B. A second copy of the code's own alphabetical index, duplicated for backup
+C. A list of every clause number in the book, copied in order
+D. A feature built into the code book by its publisher
+
+**Q10.** How does a personal quick-index differ from the code's own printed index?
+A. There is no meaningful difference between the two
+B. The printed index is organized by a candidate's personal weak spots, while the quick-index is alphabetical
+C. The quick-index is organized around the candidate's own frequent or difficult lookups, while the printed index is comprehensive and alphabetical for any reader
+D. The quick-index replaces the definitions section entirely
+
+**Q11.** According to this chapter, how does a personal quick-index typically get built?
+A. By copying the entire table of contents onto a separate sheet before the first practice session
+B. As a byproduct of practice — locations that are slow to find during drilling become quick-index entries
+C. By memorizing the code's printed index word for word
+D. By asking a proctor to supply one on exam day
+
+**Q12.** Why does the chapter say an elaborate marking system that violates exam policy
+is "worse than building none at all"?
+A. Because unauthorized systems always result in immediate exam disqualification with no exceptions
+B. Because it risks the book being rejected or the marks disallowed at check-in, costing the candidate their prepared navigation system on exam day
+C. Because marking systems are only allowed for Part A, not Part C
+D. Because exam proctors are required to confiscate any tabbed book
+
+**Q13.** When does this chapter recommend confirming current pre-marking rules?
+A. During the exam itself, when a proctor first inspects the book
+B. Only if the candidate plans to use color-coding rather than plain tabs
+C. Early in preparation, well before exam day, so the tabbing system can be built within whatever limits apply 
+D. There is no need to confirm, since marking rules never change between administrations
+
+**Q14.** What does "rehearsing the system" mean in the context of this chapter?
+A. Running timed practice lookups against the candidate's own tabbed, color-coded copy so navigation becomes automatic
+B. Reading the entire code book aloud once before the exam
+C. Memorizing the printed index instead of using tabs
+D. Practicing exclusively with a clean, untabbed copy of the code to avoid dependency on tabs
+
+**Q15.** Why does the chapter recommend practicing with the actual tabbed copy rather
+than a clean book?
+A. Because practicing with the tabbed copy builds the muscle memory that makes tab and color recognition automatic on exam day
+B. Because tabbed books are lighter and easier to carry to a testing center
+C. Because a clean book is not permitted in any Part C administration
+D. Because a clean copy cannot legally be used for practice under copyright rules
+
+**Q16.** A candidate has built a full six-category tab-and-color system but only
+finished tabbing it the night before the exam, with no rehearsal. What risk does this
+chapter most directly warn about?
+A. The system will be confiscated automatically for being built too close to the exam date
+B. There is no risk, since tabbing alone is sufficient without rehearsal
+C. The color-coding will fade if built less than 24 hours before use
+D. Without rehearsal, reaching for the right tab still requires conscious thought exactly when speed matters most
+
+**Q17.** A scenario doesn't clearly match any of a candidate's six tabbed categories.
+What does this chapter recommend as the fallback?
+A. Guess which tab is closest and search near it regardless of category
+B. Skip the question, since untabbed material cannot be located under time pressure
+C. Fall back to the table of contents or the code's own index rather than searching blindly near an unrelated tab
+D. Assume the scenario has no valid answer in the code
+
+**Q18.** What is the relationship this chapter describes between tabbing and
+understanding a code's anatomy (from Chapter 19)?
+A. Tabbing eliminates the need to understand a code's structure at all
+B. Tabs speed up reaching a page a candidate already knows how to read once they arrive — they do not substitute for that understanding
+C. Understanding anatomy is only useful for Part A, not Part C
+D. Tabbing and understanding anatomy are unrelated skills tested separately
+
+**Q19.** A candidate wants to reduce the time spent reading small tab labels during a
+timed lookup. Which method does this chapter recommend?
+A. Removing all tab labels and relying on memory alone
+B. Writing longer, more detailed labels on each tab
+C. A consistent color-coding scheme so the category can be recognized visually before the label is read
+D. Using the same tab color for every category to simplify manufacturing
+
+**Q20.** Why does the chapter describe figures as a tab-worthy category alongside
+tables, even though a figure alone usually doesn't supply an acceptance limit (Chapter
+2.4)?
+A. Because figures showing joint configurations or measurement points are referenced repeatedly across scenario types and are worth reaching quickly
+B. Because figures always contain the acceptance limit themselves, unlike what Chapter 19 states
+C. Because figures are the only category the exam allows candidates to tab
+D. Because figures replace the need for a table of contents entirely
+
+**Q21.** A candidate is deciding whether a particular location deserves a tab or a
+quick-index entry instead. Based on this chapter, what is the general guideline?
+A. Tab locations used constantly across scenarios; reserve the quick-index for locations needed only occasionally
+B. Always use a tab, never a quick-index entry, regardless of frequency
+C. Always use a quick-index entry, since tabs are discouraged for any location
+D. The choice is random and has no effect on lookup speed
+
+**Q22.** What is the overall goal of the tab-and-index system described in this chapter?
+A. To eliminate the need to read or apply any clause once it is located
+B. To replace the code's own definitions section with a personal glossary
+C. To reduce the time spent physically locating a governing provision, so more of the clock is available for reading and applying it correctly
+D. To guarantee a passing score regardless of how the located provision is applied
+
+### Answer key
+
+**Q1: D** — A book tabbed on every page offers no navigation advantage over one with no tabs at all; concentration is what makes tabs useful.
+**Q2: B** — The six highest-value tab categories are definitions, acceptance criteria, tables, figures, prequalified joint details, and qualification.
+**Q3: C** — A large share of realistic Part C scenarios resolve to an accept/reject call, making acceptance-criteria material high-traffic.
+**Q4: D** — Prequalified joint detail sections tend to be dense with cross-references, making a direct tab especially valuable there.
+**Q5: D** — Qualification covers procedure and personnel qualification requirements, a distinct recurring category from accept/reject acceptance-criteria decisions.
+**Q6: B** — Color-coding allows a candidate to recognize a tab's category visually, without pausing to read a small label under time pressure.
+**Q7: A** — Consistency — the same color always representing the same category — matters far more than which specific colors are chosen.
+**Q8: D** — Color can be picked up in peripheral vision while the eyes are still reading the scenario text, which is faster than reading a label.
+**Q9: A** — A personal quick-index is a hand-built list of a candidate's own frequent-lookup locations with plain-language descriptions, drawn from practice.
+**Q10: C** — The quick-index is organized around the candidate's own frequent or difficult lookups; the printed index is comprehensive and alphabetical for any reader.
+**Q11: B** — The quick-index grows as a byproduct of practice: any location that is slow to find during drilling becomes a candidate for the list.
+**Q12: B** — A disallowed marking system risks the book being rejected or the marks disallowed at check-in, losing the prepared navigation system on exam day itself.
+**Q13: C** — Confirm current pre-marking rules early in preparation, well before exam day, so the system can be built within whatever limits apply.
+**Q14: A** — Rehearsal means running timed practice lookups against the candidate's own tabbed, color-coded copy until navigation becomes automatic.
+**Q15: A** — Practicing with the actual tabbed copy builds the muscle memory that makes reaching for the right tab and color automatic under time pressure.
+**Q16: D** — Without rehearsal, reaching for the correct tab still requires conscious thought at exactly the moment speed matters most.
+**Q17: C** — When a scenario doesn't match a tabbed category, fall back to the table of contents or the code's own index rather than guessing near an unrelated tab.
+**Q18: B** — Tabs speed up reaching a page the candidate already knows how to read; they do not substitute for understanding the code's structure.
+**Q19: C** — A consistent color-coding scheme lets a category be recognized visually before the tab label is even read.
+**Q20: A** — Figures showing joint configurations or repeated measurement points are referenced often enough across scenarios to justify direct tabbing, even though the limit itself usually lives in a nearby table or clause.
+**Q21: A** — Tab locations used constantly; reserve the personal quick-index for locations that come up only occasionally.
+**Q22: C** — The system's goal is to minimize time spent physically locating a provision, freeing more of the clock for reading and applying it correctly.

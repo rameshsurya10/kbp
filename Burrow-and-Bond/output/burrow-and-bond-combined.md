@@ -917,7 +917,7 @@ Chapter 9 covers the next milestone for many rabbit owners: introducing a second
 
 \newpage
 
-# Color Photo Insert
+# Photo Insert
 
 ![Binky — the joy-jump that means a rabbit is happy.](photos/insert-page-01-binky.jpg)
 
@@ -953,7 +953,7 @@ Chapter 9 covers the next milestone for many rabbit owners: introducing a second
 
 ![A spread of healthy rabbit hay options: Timothy, Orchard, and Meadow.](photos/insert-page-17-hay-spread.jpg)
 
-![A spread of rabbit-safe fresh leafy greens.](photos/insert-page-18-greens-spread.jpg)
+![A spread of rabbit-safe fresh herbs and leafy greens.](photos/insert-page-18-greens-spread.jpg)
 
 
 \newpage
@@ -1913,6 +1913,31 @@ The rabbits themselves — every flop, binky, thump, and chin-rub that taught th
 *If you found this book useful and have a moment, a short review on Amazon helps other rabbit owners find it. Thank you.*
 
 — Bruce Nik
+
+\newpage
+
+## About the Photographs
+
+Honesty about how this book was illustrated.
+
+**The photo insert.** Sixteen of the photographs in the insert are AI-generated images,
+created to illustrate specific behaviours and setups — a binky, a flop, a loaf, a
+rabbit-proofed room — that are difficult to capture on demand. They are illustrations of
+real rabbit behaviour, not photographs of specific animals, and no rabbit in them is a
+real, named individual.
+
+**The remaining photographs** (loose hay, fresh herbs and greens) are stock photographs
+licensed from Unsplash under the Unsplash License.
+
+**The diagrams and charts** throughout the chapters are original line drawings made for
+this book.
+
+**The cover** is an AI-generated image, hand-curated and colour-corrected.
+
+If a detail in a photograph matters to a decision you are making about your own rabbit —
+an enclosure dimension, a portion size, a posture you are trying to read — trust the text
+and your vet over the picture. The photographs are there to illustrate the writing, not to
+serve as measurement references.
 
 
 \newpage

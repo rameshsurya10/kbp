@@ -28,8 +28,7 @@ figure *says*. Everything in it tells you *where that content lives*, so that on
 your hand goes to the right page on the first try instead of the third.
 
 Every clause number, table number, figure number, and annex letter in this chapter is a
-real fact about the current AWS D1.1 code's organization, and every one of those facts
-carries a `[VERIFY]` tag — confirm each one against the front matter and table of contents
+real fact about the current AWS D1.1 code's organization — confirm each one against the front matter and table of contents
 of the exact code edition permitted for your exam sitting before you rely on it. Code
 editions get revised; clause numbers have moved before and can move again. The skill this
 chapter builds — reading a table of contents and building your own accurate map — matters
@@ -464,8 +463,7 @@ B. Both clauses equally, with no way to distinguish
 C. Clause 7, because all welding on structural steel is fabrication by definition
 D. Neither — this scenario is governed by Clause 9
 
-**Q35.** What is the primary reason this chapter presents clause and annex numbers as
-`[VERIFY]`-tagged facts rather than fixed, unqualified numbers?
+**Q35.** Why should you confirm every clause and annex number in this chapter against your own copy of the code rather than treating it as fixed?
 A. Because the numbers are entirely invented for teaching purposes
 B. Because AWS revises clause numbers weekly
 C. Because clause and annex numbers are real, code-sourced facts that can shift between editions and must be confirmed by the reader against their own current code copy before being relied on [VERIFY]

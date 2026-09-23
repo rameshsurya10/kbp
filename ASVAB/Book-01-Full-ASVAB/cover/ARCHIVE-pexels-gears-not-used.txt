@@ -1,0 +1,33 @@
+COVER ART: NOT USED. The shipped cover carries NO photograph.
+================================================================================
+The final ASVAB Book 1 cover is TYPOGRAPHIC — charcoal ground, crimson accent, a
+ten-tile subtest grid, no image at all. compose_cover.py no longer reads
+cover/front-art.png. That file is retained only so the photo design can be
+rebuilt from the backup script if ever wanted; it is not part of the artefact.
+
+Why the design changed: the first version was CodePass Book 2's layout recoloured
+— same split panel, same divider curve, same photo on the right. A different
+series has to look different, so the front was rebuilt around type.
+
+Retaining the sourcing record below, because it documents a real finding that
+applies to ANY future use of this image.
+
+--------------------------------------------------------------------------------
+Source:        Pexels 3785928, https://www.pexels.com/photo/3785928/
+               Three brass spur gears on matte near-black. 6016 x 4000 native.
+License:       Pexels License — free for commercial use, no attribution required.
+Downloaded:    2026-09-04.
+
+TEXT-FREE WARNING: the THIRD gear (lower in the native frame, below y=2400)
+carries stamped die markings reading "PA" and "12" on its face, visible at 2x
+zoom with brightness lifted 2.4x. Manufacturing stamps, not branding, and
+invisible at cover size — but any crop of this image intended for a KDP cover
+must exclude that gear. The crop used at the time was native (218,0)-(1741,2300),
+which cuts it out entirely. The two gears above it were inspected at 1.5x with
+brightness x2.6 and carry no lettering of any kind.
+
+Rejected candidates, and why (all still valid reasons):
+  Unsplash 3n4JSckw7N8   workshop tools     — Unsplash+ PREMIUM, not free.
+  Pexels   28792581      workshop gears     — printed Portuguese signage in frame.
+  Unsplash T9rKvI3N0NM   cube network       — reads as crypto/blockchain.
+  Unsplash 1614850523459 neon gradient      — reads as a music app, wrong register.

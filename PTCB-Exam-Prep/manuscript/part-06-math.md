@@ -126,7 +126,7 @@ BSA dosing is most common in oncology, pediatric chemotherapy, and some cardiac 
 **Worked example.** A patient is 180 cm tall and weighs 80 kg. The order is for cyclophosphamide 600 mg/m². What dose in milligrams?
 
 Step 1. BSA = √[(180 × 80) ÷ 3,600] = √[14,400 ÷ 3,600] = √4 = 2.0 m²
-Step 2. Dose = 600 mg/m² × 2.0 m² = **1,200 mg** `[VERIFY: cyclophosphamide is BSA-dosed per current oncology references; specific protocol may vary]`
+Step 2. Dose = 600 mg/m² × 2.0 m² = **1,200 mg** (cyclophosphamide is BSA-dosed; the specific protocol may vary)
 
 ### Pattern 4 — Days supply
 
@@ -222,9 +222,7 @@ Step 2. 0.5 g per 100 mL = **0.5%**
 Ratio strength describes how much drug is in a total volume in ratio form. The most common is 1:1,000 epinephrine — used in anaphylaxis.
 
 **1:1,000 means 1 g per 1,000 mL = 1 mg/mL**
-**1:10,000 means 1 g per 10,000 mL = 0.1 mg/mL = 100 mcg/mL**
-
-`[VERIFY: epinephrine concentration nomenclature; some references now favor "1 mg/mL" labeling over "1:1,000" per FDA labeling guidance — current package inserts will reflect the updated convention]`
+**1:10,000 means 1 g per 10,000 mL = 0.1 mg/mL = 100 mcg/mL** Note: FDA labeling guidance now favours "1 mg/mL" over "1:1,000"; current package inserts reflect the newer convention.
 
 ### Dilution — the C₁V₁ = C₂V₂ formula
 
@@ -259,7 +257,7 @@ For potassium chloride (KCl), molecular weight ≈ 74.5, valence = 1:
 **A patient is to receive 40 mEq of KCl. How many milligrams of KCl is this?**
 
 Step 1. 1 mEq KCl ≈ 74.5 mg.
-Step 2. 40 mEq × 74.5 mg/mEq = **2,980 mg ≈ 3 g KCl** `[VERIFY: exact molecular weight; current pharmacopeia references]`
+Step 2. 40 mEq × 74.5 mg/mEq = **2,980 mg ≈ 3 g KCl** (molecular weight per current pharmacopeia references)
 
 ## 6.5 Alligation
 

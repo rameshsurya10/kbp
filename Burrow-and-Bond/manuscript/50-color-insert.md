@@ -1,4 +1,4 @@
-# Color Photo Insert
+# Photo Insert
 
 ![Binky — the joy-jump that means a rabbit is happy.](photos/insert-page-01-binky.jpg)
 
@@ -34,4 +34,4 @@
 
 ![A spread of healthy rabbit hay options: Timothy, Orchard, and Meadow.](photos/insert-page-17-hay-spread.jpg)
 
-![A spread of rabbit-safe fresh leafy greens.](photos/insert-page-18-greens-spread.jpg)
+![A spread of rabbit-safe fresh herbs and leafy greens.](photos/insert-page-18-greens-spread.jpg)

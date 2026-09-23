@@ -55,9 +55,9 @@ checking that block's key, the same way you would work a full page of a real exa
 flipping back to second-guess an earlier answer.
 
 Every real API 1104 section, subsection, table, figure, and annex location cited in this
-chapter is a `[VERIFY]` fact — confirm it against the table of contents of your own exact
+chapter is a real, edition-specific fact — confirm it against the table of contents of your own exact
 code edition before relying on it. Items tagged **(Practice Clause Set)** instead use this
-book's own invented practice structure and carry no `[VERIFY]`, since we invented them.
+book's own invented practice structure and are not real code facts, since we invented them.
 
 \newpage
 
@@ -452,7 +452,7 @@ The ten drills in this block run against the invented **WeldPass Practice Clause
 built later in this book for readers studying without access to a real code copy — the
 same shared invented practice structure used earlier in the D1.1 track's own drill
 chapter. Every location cited here is our own invented structure — none of it is a real
-API 1104 fact, so none of it carries `[VERIFY]`. Use this block to rehearse the
+API 1104 fact, so none of it is a real code fact. Use this block to rehearse the
 find-the-section skill itself even before your own code book, or the full Practice
 Clause Set chapter, is in hand.
 

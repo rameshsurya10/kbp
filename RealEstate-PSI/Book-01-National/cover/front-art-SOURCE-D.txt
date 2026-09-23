@@ -1,0 +1,39 @@
+Cover front-art source record, DIRECTION D: PSI National Real Estate License Exam Prep (Book 1)
+================================================================================
+File:        cover/front-art-D.png  (derived from cover/candidates-D/px_7599735.jpg)
+Source:      Pexels. Photo page:
+             https://www.pexels.com/photo/person-with-keys-for-real-estate-7599735/
+             Download used: https://images.pexels.com/photos/7599735/pexels-photo-7599735.jpeg
+             (the original file, no resize parameters)
+Photographer: Atlantic Ambience  (https://www.pexels.com/@freestockpro/)
+Description: "Close-up of a hand holding keys with a miniature wooden house in the
+             background, symbolizing real estate investment."
+Licence:     Pexels License (https://www.pexels.com/license/). Free for commercial use,
+             no attribution required, modification allowed. The page lists it as "Free".
+Dimensions:  4000 x 6000 px, native. It is only ever DOWNSCALED. On print the photo band
+             is cover-fitted to a 2588 px-wide front panel, a 0.65x scale. On the eBook it
+             is about 0.40x.
+Downloaded:  2026-09-22 with curl.
+SHA-256:     523d0bc6f98d32609719bdd0d4ec3ec0b1e9544968e2d23533521d14021f03a7 (original jpg)
+Nature:      A real photograph with camera grain and optical bokeh. Not AI-generated, not a
+             ChatGPT mockup, not a Freepik file.
+
+RETOUCH: an embossed maker's mark on the black key head was faintly readable at full
+size, at about x=1560-1760, y=3200-3260. It was covered with the plain black plastic
+cloned from 130 px above, under a feathered mask.
+Before/after: cover/candidates-D/_z_keyhead.png and _z_keyhead_after.png.
+
+TEXT-FREE CHECK (after the retouch): no signage, logos, numbers or watermarks.
+NO CALCULATOR anywhere in the frame (required). Subjects: a light-wood laser-cut model
+house with a picket fence, a hand holding a ring of house keys, a warm table, and a
+bright, airy off-white background.
+
+STYLE NOTE: the user's Freepik "Annual Report Template" was used as a STYLE REFERENCE
+ONLY. None of its pixels, photo or layout geometry are used here. Its photo contains a
+calculator, which this book must not show.
+
+Rejected candidates (in cover/candidates-D/):
+  px_20208884 wooden houses on printed charts: readable chart labels ("Insurance Expenditures")
+  px_12955837 wooden house, keys, contract: readable contract text, barcode, "WELCOME" mat
+  px_28914932 / 33305255 and others: calculators and/or euro banknotes
+  rdne 8293715/16/20: dark or pink backgrounds, not airy

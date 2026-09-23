@@ -25,6 +25,7 @@ Requires:
 """
 
 import argparse
+import os
 import re
 import shutil
 import subprocess
@@ -32,7 +33,12 @@ import sys
 from pathlib import Path
 
 PROJECT_ROOT = Path(__file__).parent
-MANUSCRIPT_DIR = PROJECT_ROOT / "manuscript"
+# MANUSCRIPT_DIR_OVERRIDE lets a publish build read from manuscript-publish/
+# (the [VERIFY]-stripped copy produced by strip_verify.py) instead of the
+# SME-facing manuscript/. Without it, a publish build ships the tags.
+MANUSCRIPT_DIR = (Path(os.environ["MANUSCRIPT_DIR_OVERRIDE"])
+                  if os.environ.get("MANUSCRIPT_DIR_OVERRIDE")
+                  else PROJECT_ROOT / "manuscript")
 OUTPUT_DIR = PROJECT_ROOT / "output"
 CSS_PATH = PROJECT_ROOT / "kdp_style.css"
 KINDLE_CSS_PATH = PROJECT_ROOT / "kindle_style.css"  # optional; falls back if absent
@@ -47,6 +53,7 @@ SLUG = "CWI-PartC-CodeNav"
 # manuscript fills in batch by batch.
 CHAPTER_ORDER = [
     "00-front-matter.md",
+    "00b-contents.md",
     "01-partc-at-a-glance.md",
     "02-code-anatomy.md",
     "03-tab-and-index.md",

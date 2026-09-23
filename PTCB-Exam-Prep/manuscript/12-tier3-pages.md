@@ -24,7 +24,6 @@ motivational filler, no fabricated reader quotes, no outcome promises.
 
 ## Distractor Decoder
 
-*[BUILD: place at the opening of Part 7, before Test 1.]*
 
 Every PTCE question has one correct answer and three wrong answers. The wrong answers are not randomly wrong. They follow patterns. If you can name the pattern in a wrong answer, you can usually find the right answer faster — and you can recover when your first instinct doesn't match any option.
 
@@ -66,7 +65,6 @@ The patterns repeat. The topics change.
 
 ## Day-0: Exam-Day Protocol
 
-*[BUILD: back matter, single tear-out page. Design-to-tear: perforation along the spine edge so the page can be removed and folded into a pocket without harming the book's binding.]*
 
 This page is for the morning of your exam. Read it through once a week before. Read it again the night before. Then fold it into your pocket and bring it with you to the Pearson VUE center. You will not be allowed to consult it once you're checked in — but you'll have already read it.
 
@@ -194,7 +192,6 @@ There is no time pressure that justifies a rushed retake. The 60-day wait is man
 
 ## The 60-Day Retake Playbook
 
-*[BUILD: back matter, 3 pages. Pages 1–2 contain the score-band plans; page 3 contains the weekly check-in template that the reader copies into a notebook.]*
 
 The waiting period between PTCE attempts is 60 days for your second attempt. Use the full 60 days. A rushed retake that fails again is far more costly — financially, emotionally, and toward your lifetime four-attempt cap — than a paced retake that succeeds.
 
@@ -284,7 +281,6 @@ Reviewing these check-ins at week 8 of a 9-week plan tells you whether you're pl
 
 ## Score Tracker
 
-*[BUILD: this is the INSIDE BACK COVER of the book. The final printed page. Designed for write-in by the reader using a pen.]*
 
 Use this page to log every full test and drill kit you take from this book. At a glance, the tracker shows whether you're improving and where.
 

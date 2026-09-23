@@ -1,0 +1,45 @@
+Cover front-art source record, DIRECTION E2 (diagonal torn edge): PSI National Real Estate License Exam Prep (Book 1)
+================================================================================
+CHOSEN: "porch"  ->  cover/front-art-E2-porch.png
+
+Source:      Pexels, https://www.pexels.com/photo/steps-to-a-door-of-a-suburban-house-8364961/
+             Download used: https://images.pexels.com/photos/8364961/pexels-photo-8364961.jpeg
+             (the original file)
+Photographer: Brett Sayles  (https://www.pexels.com/@brett-sayles/)
+Description: "Inviting front porch of a suburban house featuring a wooden door and vibrant garden."
+Licence:     Pexels License (https://www.pexels.com/license/). Free for commercial use, no
+             attribution required, modification allowed. The page lists it as "Free".
+Dimensions:  3948 x 5636 px native (short side 3948, well over 3000). On print it is
+             DOWNSCALED to fill the 3375 px-tall right strip; it is never upscaled.
+             compose_cover.py refuses to build if any photo would be scaled above 1.0x.
+SHA-256:     0b950a20d489fbae15e66ecb97eb7c5db8ce09b5a83554aa11b6cbe7b1490ea9 (original jpg)
+Sharpness:   a daylight, deep-focus shot: the door grain, hardware, railings and steps are
+             all crisp. It is a real photograph, not AI.
+RETOUCH:     (1) the house-number plaque "1212" above the door (about x=1795-2265, y=655-800)
+             was covered with the soffit and teal band cloned 520 px from its left, under a
+             feathered mask. Before: candidates-E2/_z_porch_top.png. After: _after_porch.png.
+             (2) a small yellow box on the porch floor with faint printed marks (about
+             x=1064-1134, y=3178-3282) was covered with concrete cloned 70 px to its left.
+             (Checked visually at 2x zoom after the retouch.)
+Placement:   the photo fills the upper-left triangle above the diagonal tear at 0.80x
+             (downscale), with the door placed at the triangle's centroid.
+Text-free check (after the retouch): no signs, logos or readable numbers. The door mat is
+             plain. There is no calculator.
+
+SHORTLIST (all rendered at 160 px in cover/thumbs-E2-160px.png as E2:porch / E2:brick / E2:palm)
+  (the chosen photo was also compared with the others at 160 px; it has the clearest single
+   subject, a sunlit front door, which still reads in the small triangle)
+  brick: Pexels 33264465, "Pexels User" (@pexels-user-2154523014), Pexels License,
+         3891 x 5837. SHA-256 d8d8cd650a8e3138c96904c0df9d3e7b2815f74327c2a220309d27b198e52173.
+         https://www.pexels.com/photo/charming-suburban-house-at-twilight-with-blossoming-tree-33264465/
+         Retouch: unit-number plaque above the door painted out -> cover/front-art-E2-brick.png
+         Not chosen: in the triangle the flowering tree dominates and the house reads less.
+  palm:  Pexels 36676402, Petra Nesti (@petra-nesti-1766376), Pexels License, 4284 x 5712.
+         SHA-256 0378f3b690b7a6ef680a9c6717792e3441f7e898606ff3d0928fb1502d2bf46a.
+         https://www.pexels.com/photo/modern-californian-suburb-with-palm-trees-at-sunset-36676402/
+         Retouch: "BEWARE of DOG" sign on the gate painted out -> cover/front-art-E2-palm.png
+         Not chosen: the palm tree dominates the triangle. It is also region-specific
+         (California), which is off-message for a national-portion book.
+Rejected before the shortlist: Pexels 29561705 (alarm-box "ACTION" labels, a road sign, and
+  a UK look); 18493366 (painted house numbers); 20081378 (foggy and grainy, i.e. soft);
+  28408465 (short side 2533 px, under 3000).

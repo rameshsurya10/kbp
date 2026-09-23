@@ -160,6 +160,35 @@ fast, apply it clean.*
 
 
 
+# Contents
+
+| | |
+|---|---:|
+| Chapter 1 · Part C at a Glance | 11 |
+| Chapter 2 · Code Anatomy — The Universal Parts of a Welding Code | 23 |
+| Chapter 3 · Tab-and-Index Setup — Building Your Own Fast Path | 43 |
+| Chapter 4 · Tables and Figures — Reading Them Fast, Without Slipping a Column | 60 |
+| Chapter 5 · Find-the-Clause Method — A Repeatable Four-Step Lookup | 80 |
+| Mixed Review 1 — The Navigation Method (Chapters 1–5) | 95 |
+| Chapter 6 · Which Code Should You Pick? — D1.1 vs API 1104 | 104 |
+| Chapter 10 · AWS D1.1 Structure Map — Clause by Clause, Location Only | 116 |
+| Chapter 11 · High-Frequency D1.1 Lookups and Navigation Traps | 136 |
+| Chapter 12 · Timed Navigation Drills — AWS D1.1 | 160 |
+| Mixed Review 2 — D1.1 Track | 182 |
+| Chapter 13 · API 1104 Structure Map — Section by Section, Location Only | 190 |
+| Chapter 14 · High-Frequency API 1104 Lookups and Navigation Traps | 210 |
+| Chapter 15 · Timed Navigation Drills — API 1104 | 233 |
+| Mixed Review 3 — API 1104 Track | 10 |
+| Chapter 20 · WeldPass Practice Clause Set, Rev. A | 265 |
+| Simulated Part C Exam — AWS D1.1 | 274 |
+| Simulated Part C Exam — API 1104 | 291 |
+| Chapter 24 · Rapid-Fire Review Drill | 308 |
+
+
+
+
+
+
 # Chapter 1 · Part C at a Glance
 
 Before you crack open a code book against a clock, get the shape of Part C
@@ -204,11 +233,11 @@ answer is somewhere in its pages, not in your head.
 
 Unlike Part B, where AWS supplies the specification, Part C is worked against
 a code book the **candidate provides**. Candidates bring their own copy of a
-recognized welding code [VERIFY] — the same book they intend to use on the
+recognized welding code — the same book they intend to use on the
 job — rather than being handed one at the exam station. Confirm the current
 code-provisioning rule and any restrictions on tabbing or annotating your
 copy with AWS before your exam date, since exam-administration policy is
-subject to change [VERIFY].
+subject to change.
 
 Critically, **you choose which code you sit Part C against.** Most candidates
 pick the code that matches their industry. This book covers the two most
@@ -241,9 +270,9 @@ you do.**
 ## 1.3 The clock — navigate, don't memorize
 
 Part C runs against a real clock, and the clock is unforgiving. Each question
-is budgeted at roughly **2.5 to 3.3 minutes** [VERIFY], and the sitting covers
-somewhere in the neighborhood of **40 questions** [VERIFY] across a window of
-approximately **2 hours** [VERIFY]. Confirm the current figures with AWS
+is budgeted at roughly **2.5 to 3.3 minutes**, and the sitting covers
+somewhere in the neighborhood of **40 questions** across a window of
+approximately **2 hours**. Confirm the current figures with AWS
 before your exam date, because question counts and time allotments are
 subject to revision.
 
@@ -287,7 +316,7 @@ Strip away the specific code and what Part C is really measuring is a
 Part C is scored as its own section, independent of Part A and Part B. A
 strong Part A score does not offset a weak Part C score, and vice versa —
 each part carries its own passing mark, and a candidate who falls short on
-one part generally retests only that part [VERIFY]. AWS does not publish a
+one part generally retests only that part. AWS does not publish a
 simple raw percentage cutoff for Part C, so treat "pass" as "clear your own
 part's mark," not a fixed number to chase.
 
@@ -328,7 +357,7 @@ D. Part B uses a specification AWS supplies at the exam; Part C uses a code book
 
 **Q4.** For Part C, who is generally responsible for providing the code book used at the exam?  
 A. AWS supplies an identical code book to every candidate at the station  
-B. The candidate brings their own copy of their chosen code [VERIFY]  
+B. The candidate brings their own copy of their chosen code  
 C. The proctor selects a code book based on the candidate's stated specialty  
 D. Candidates share a limited set of code books provided by the test center  
 
@@ -341,14 +370,14 @@ D. AWS D1.1 and ASME Section V
 **Q6.** Approximately how much time is budgeted per question on Part C?  
 A. About 10 to 15 minutes per question  
 B. About 30 seconds per question  
-C. Roughly 2.5 to 3.3 minutes per question [VERIFY]  
+C. Roughly 2.5 to 3.3 minutes per question  
 D. Exactly 5 minutes per question, fixed by AWS policy  
 
 **Q7.** Approximately how many questions and how much total time make up a typical Part C sitting?  
 A. A single long-form scenario with no fixed question count  
 B. About 10 questions across 15 minutes  
 C. About 200 questions across a full day  
-D. About 40 questions across roughly 2 hours [VERIFY]  
+D. About 40 questions across roughly 2 hours  
 
 **Q8.** The series describes Part C as a "navigation test" rather than a "memory test" because:  
 A. The skill being timed is finding and applying the right provision quickly, not reciting it  
@@ -371,7 +400,7 @@ D. Part C is not scored; it is graded pass/fail by the proctor's judgment alone
 **Q11.** A candidate passes Part A and Part B but does not reach the passing mark on Part C. What is the general outcome?  
 A. The entire examination must be retaken from the beginning  
 B. The certification is granted because two of three parts were passed  
-C. Only Part C must generally be retested [VERIFY]  
+C. Only Part C must generally be retested  
 D. The candidate is granted a provisional certificate pending manual review  
 
 **Q12.** According to this chapter, does AWS publish a single fixed raw percentage cutoff for passing Part C?  
@@ -405,14 +434,14 @@ D. Reading the entire code book once from cover to cover before the exam
 **Q1: C** — Part C is the open-book section where candidates locate and apply code provisions under a timed clock.  
 **Q2: D** — Part A tests memory with no book; Part C tests open-book lookup and application.  
 **Q3: D** — Part B works from a specification AWS supplies at the exam; Part C works from a code book the candidate provides.  
-**Q4: B** — The candidate brings their own copy of their chosen code [VERIFY]; confirm current provisioning rules with AWS.  
+**Q4: B** — The candidate brings their own copy of their chosen code; confirm current provisioning rules with AWS.  
 **Q5: A** — This guide's two tracks cover AWS D1.1 (Structural Steel) and API 1104 (Pipeline).  
-**Q6: C** — Part C questions run against a budget of roughly 2.5 to 3.3 minutes each [VERIFY].  
-**Q7: D** — A typical sitting is approximately 40 questions across roughly 2 hours [VERIFY]; confirm current figures with AWS.  
+**Q6: C** — Part C questions run against a budget of roughly 2.5 to 3.3 minutes each.  
+**Q7: D** — A typical sitting is approximately 40 questions across roughly 2 hours; confirm current figures with AWS.  
 **Q8: A** — "Navigation test" means the timed skill is finding and applying the right provision, not reciting it from memory.  
 **Q9: C** — Reading a clause end-to-end while hunting for an answer signals the candidate is behind pace; a faster targeted lookup path should be used.  
 **Q10: B** — Part C carries its own passing mark and is scored independently of Part A and Part B.  
-**Q11: C** — Because parts are scored independently, only the failed part — Part C — generally needs to be retested [VERIFY].  
+**Q11: C** — Because parts are scored independently, only the failed part — Part C — generally needs to be retested.  
 **Q12: B** — AWS does not publish a simple raw percentage cutoff; this book treats "pass" as clearing your own part's mark.  
 **Q13: A** — The loop is correct identification of the governing topic followed by fast, accurate lookup and application.  
 **Q14: B** — Read Part 1 (the universal method) once, then go directly to your chosen code's self-contained track.  
@@ -1015,7 +1044,7 @@ rules about tabbing, highlighting, underlining, and handwritten notes in the mar
 These rules can vary and can change, so the specific limits (which marks are permitted,
 which are not, and any restrictions on what a tab or note may say) must be confirmed
 against the current official exam-administration policy before you build your tabbing
-system [VERIFY].
+system.
 
 **why it matters.** Building an elaborate marking system that violates exam policy is
 worse than building none at all — it risks the book being rejected at check-in or the
@@ -1024,7 +1053,7 @@ day itself.
 
 **on the test.** Confirm current pre-marking rules early in your prep, not the week
 before your exam date, so your tabbing and color-coding system can be built (or
-adjusted) well within whatever limits apply [VERIFY].
+adjusted) well within whatever limits apply.
 
 **memory hook.** **Check the rules before you mark the book — a disallowed tab is worse
 than no tab.**
@@ -1135,7 +1164,7 @@ confirmation against current official policy?
 A. Which categories are most commonly tested on Part C  
 B. Which code, D1.1 or API 1104, is more commonly chosen by candidates  
 C. How many total questions appear on Part C  
-D. What tabbing, highlighting, and note-marking a candidate's own code book is permitted to carry into the exam [VERIFY]  
+D. What tabbing, highlighting, and note-marking a candidate's own code book is permitted to carry into the exam  
 
 **Q14.** Why does the chapter say an elaborate marking system that violates exam policy  
 is "worse than building none at all"?
@@ -1147,7 +1176,7 @@ D. Because exam proctors are required to confiscate any tabbed book
 **Q15.** When does this chapter recommend confirming current pre-marking rules?  
 A. During the exam itself, when a proctor first inspects the book  
 B. Only if the candidate plans to use color-coding rather than plain tabs  
-C. Early in preparation, well before exam day, so the tabbing system can be built within whatever limits apply [VERIFY]  
+C. Early in preparation, well before exam day, so the tabbing system can be built within whatever limits apply  
 D. There is no need to confirm, since marking rules never change between administrations  
 
 **Q16.** What does "rehearsing the system" mean in the context of this chapter?  
@@ -1236,9 +1265,9 @@ D. To guarantee a passing score regardless of how the located provision is appli
 **Q10: A** — A personal quick-index is a hand-built list of a candidate's own frequent-lookup locations with plain-language descriptions, drawn from practice.  
 **Q11: C** — The quick-index is organized around the candidate's own frequent or difficult lookups; the printed index is comprehensive and alphabetical for any reader.  
 **Q12: B** — The quick-index grows as a byproduct of practice: any location that is slow to find during drilling becomes a candidate for the list.  
-**Q13: D** — What marking, tabbing, and highlighting a candidate's own code book may carry into the exam is a real administrative policy fact requiring confirmation [VERIFY].  
+**Q13: D** — What marking, tabbing, and highlighting a candidate's own code book may carry into the exam is a real administrative policy fact requiring confirmation.  
 **Q14: B** — A disallowed marking system risks the book being rejected or the marks disallowed at check-in, losing the prepared navigation system on exam day itself.  
-**Q15: C** — Confirm current pre-marking rules early in preparation, well before exam day, so the system can be built within whatever limits apply [VERIFY].  
+**Q15: C** — Confirm current pre-marking rules early in preparation, well before exam day, so the system can be built within whatever limits apply.  
 **Q16: A** — Rehearsal means running timed practice lookups against the candidate's own tabbed, color-coded copy until navigation becomes automatic.  
 **Q17: A** — Practicing with the actual tabbed copy builds the muscle memory that makes reaching for the right tab and color automatic under time pressure.  
 **Q18: D** — Without rehearsal, reaching for the correct tab still requires conscious thought at exactly the moment speed matters most.  
@@ -2117,7 +2146,7 @@ D. Over-tabbing always violates copyright rules
 system?
 A. Whether the code publisher has approved that candidate's specific color choices  
 B. Whether every clause in the book has been read at least once  
-C. Current exam-administration policy on what marking, tabbing, and highlighting is permitted in a candidate's own code book [VERIFY]  
+C. Current exam-administration policy on what marking, tabbing, and highlighting is permitted in a candidate's own code book  
 D. Whether the tabs are visible from outside the exam room  
 
 **Q7.** A category-band table row is worded "over 3/4 in to 1-1/2 in." A scenario  
@@ -2224,7 +2253,7 @@ D. API 1104 and ASME Section IX
 **Q3: A** — Each added decimal level nests a narrower provision inside the broader topic above it.  
 **Q4: D** — A normative annex carries binding requirements like a main clause; an informative annex offers non-binding background or guidance.  
 **Q5: C** — A book tabbed on nearly every page loses the speed advantage of tabbing, since tabs work by concentrating attention on a small set of high-traffic locations.  
-**Q6: C** — What marking, tabbing, and highlighting a candidate's own code book may carry into the exam is a real administrative policy fact requiring confirmation [VERIFY].  
+**Q6: C** — What marking, tabbing, and highlighting a candidate's own code book may carry into the exam is a real administrative policy fact requiring confirmation.  
 **Q7: A** — "Over 3/4 in" excludes 3/4 in itself, so the boundary value belongs to the row ending "to 3/4 in" instead.  
 **Q8: C** — Anchoring on the header before tracing down a row is the recommended defense against a column-slip.  
 **Q9: A** — The four-step method opens with classifying the question type before any page is opened.  
@@ -2256,11 +2285,11 @@ come back to it if you are still unsure after skimming Chapters 10 and 13.
 
 **what it is.** The two dominant Part C codes are not close to the same size.
 AWS D1.1 is a large, dense document — on the order of 600-plus pages in its
-current published edition [VERIFY] — covering structural steel welding end to
+current published edition — covering structural steel welding end to
 end: base metals, joint design, qualification, fabrication, inspection, and
 acceptance criteria, organized across many clauses, annexes, and mandatory and
 non-mandatory appendices. API 1104 is, by comparison, compact — on the order of
-roughly 50 pages in its current published edition [VERIFY] — covering pipeline
+roughly 50 pages in its current published edition — covering pipeline
 girth-weld qualification, production welding, and inspection in a much smaller,
 tighter document.
 
@@ -2309,7 +2338,7 @@ in API 1104-track material (Chapters 10-15 cover each track in full).
 **what it is.** Here is the fact most candidates never hear until after they
 have already agonized over this choice: which code you test on for Part C does
 not permanently lock which code you are qualified to work under as a certified
-CWI [VERIFY]. Your CWI certification is not tied exclusively to your Part C
+CWI. Your CWI certification is not tied exclusively to your Part C
 code choice — a CWI who tested on API 1104 is not barred for life from
 structural work, and one who tested on D1.1 is not barred for life from
 pipeline work.
@@ -2325,7 +2354,7 @@ best odds of a strong Part C score.
 background context, not exam content. But it is worth knowing before you
 choose, and worth confirming against current AWS certification policy and your
 employer's expectations before treating it as settled for your situation
-[VERIFY].
+.
 
 **memory hook.** **The exam choice is not a life sentence — it is one clock,
 one document, one day.**
@@ -2350,7 +2379,7 @@ for every candidate.
 AWS D1.1 and API 1104 are not the only documents a candidate can present for
 Part C — ASME Section IX, the ASME B31 pressure-piping series, and a handful of
 niche or client-specific codes are also valid options for some candidates,
-depending on employer and industry [VERIFY]. This book focuses on the two
+depending on employer and industry. This book focuses on the two
 dominant, most commonly chosen codes and does not build a dedicated track for
 ASME or niche codes; a candidate planning to test on one of those should treat
 Chapters 1 through 5 (the universal method) as fully applicable, then study
@@ -2502,8 +2531,7 @@ figure *says*. Everything in it tells you *where that content lives*, so that on
 your hand goes to the right page on the first try instead of the third.
 
 Every clause number, table number, figure number, and annex letter in this chapter is a
-real fact about the current AWS D1.1 code's organization, and every one of those facts
-carries a `[VERIFY]` tag — confirm each one against the front matter and table of contents
+real fact about the current AWS D1.1 code's organization — confirm each one against the front matter and table of contents
 of the exact code edition permitted for your exam sitting before you rely on it. Code
 editions get revised; clause numbers have moved before and can move again. The skill this
 chapter builds — reading a table of contents and building your own accurate map — matters
@@ -2513,21 +2541,21 @@ more than any single number printed here.
 
 **what it is.** In the current (2020-and-later) edition of AWS D1.1, the code's technical
 content is organized into eleven numbered clauses, each dedicated to one phase of
-structural welding work [VERIFY]:
+structural welding work:
 
 | Clause | Topic |
 |--------|-------|
-| 1 | General Requirements [VERIFY] |
-| 2 | Normative References [VERIFY] |
-| 3 | Terms and Definitions [VERIFY] |
-| 4 | Design of Welded Connections [VERIFY] |
-| 5 | Prequalification of WPSs [VERIFY] |
-| 6 | Qualification [VERIFY] |
-| 7 | Fabrication [VERIFY] |
-| 8 | Inspection [VERIFY] |
-| 9 | Stud Welding [VERIFY] |
-| 10 | Tubular Structures [VERIFY] |
-| 11 | Strengthening and Repair of Existing Structures [VERIFY] |
+| 1 | General Requirements |
+| 2 | Normative References |
+| 3 | Terms and Definitions |
+| 4 | Design of Welded Connections |
+| 5 | Prequalification of WPSs |
+| 6 | Qualification |
+| 7 | Fabrication |
+| 8 | Inspection |
+| 9 | Stud Welding |
+| 10 | Tubular Structures |
+| 11 | Strengthening and Repair of Existing Structures |
 
 Beyond Clause 11, the code carries a set of lettered annexes (covered in 10.5).
 
@@ -2550,7 +2578,7 @@ automatic.
 Older printings of AWS D1.1 (editions before 2020) used a different, shorter nine-clause
 scheme, without separate clauses for normative references or terms and definitions, and
 with Strengthening/Repair and Tubular Structures in the reverse clause order from the
-current scheme [VERIFY]. A candidate who studied from an old prep sheet, an old textbook
+current scheme. A candidate who studied from an old prep sheet, an old textbook
 excerpt, or a hand-me-down set of tabs can walk into the exam with clause numbers that are
 two off from the actual code book in front of them. This is a real, documented trap, not a
 hypothetical one — **always confirm your clause skeleton against the table of contents of
@@ -2558,24 +2586,24 @@ the exact copy on your desk**, never against memory of a number you learned once
 
 ## 10.2 Design, Prequalification, and Qualification — Clauses 4, 5, 6
 
-**Design of Welded Connections — Clause 4 [VERIFY].** Engineering-level requirements for
+**Design of Welded Connections — Clause 4.** Engineering-level requirements for
 how a welded connection is designed live here, including the design distinction between
 statically loaded and cyclically loaded structures, which governs which downstream
 requirements (including certain annex content — see 10.5) apply to a given structure.
 
-**Prequalification of WPSs — Clause 5 [VERIFY].** This is where a Welding Procedure
+**Prequalification of WPSs — Clause 5.** This is where a Welding Procedure
 Specification can qualify for use **without** a Procedure Qualification Record test, provided
 every variable falls inside the limits the clause states. Two of the most-used lookup
 targets in the whole book live here:
 
-- **Preheat requirements** — Table 5.8 [VERIFY].
-- **Prequalified joint details** — Figures 5.1 and 5.2 [VERIFY], the joint-configuration
+- **Preheat requirements** — Table 5.8.
+- **Prequalified joint details** — Figures 5.1 and 5.2, the joint-configuration
   drawings a candidate matches a described joint against.
 - **Base-metal and filler-metal grouping** — reference tables including Table 5.3 and
-  Table 5.4 [VERIFY], used to confirm a given base metal / filler metal combination is
+  Table 5.4, used to confirm a given base metal / filler metal combination is
   inside the prequalified envelope at all before checking any other prequalified limit.
 
-**Qualification — Clause 6 [VERIFY].** Once a WPS or a welder falls **outside** the
+**Qualification — Clause 6.** Once a WPS or a welder falls **outside** the
 prequalified envelope, this is the clause governing how it gets qualified by test instead —
 essential-variable tables, the ranges a passed test qualifies a welder or a procedure for,
 and the required test coupons and mechanical tests. Do not confuse Clause 5 (prequalified,
@@ -2593,22 +2621,22 @@ what passed a test.**
 
 ## 10.3 Fabrication and Inspection — Clauses 7, 8
 
-**Fabrication — Clause 7 [VERIFY].** Shop and field workmanship requirements — base
+**Fabrication — Clause 7.** Shop and field workmanship requirements — base
 material and consumable handling, fit-up, and weld-size requirements applied during actual
 construction — live here. One frequently tested lookup target:
 
-- **Minimum fillet weld size by material thickness** — Table 7.7 [VERIFY].
+- **Minimum fillet weld size by material thickness** — Table 7.7.
 
-**Inspection — Clause 8 [VERIFY].** Inspector qualification, responsibility, and the
+**Inspection — Clause 8.** Inspector qualification, responsibility, and the
 acceptance-criteria tables an inspector applies to a finished weld all live here. This is
 the single most heavily tested clause on Part C for a D1.1 candidate, because it is where
 every NDE method's acceptance criteria live:
 
-- **Visual acceptance criteria** — Table 8.1 [VERIFY].
-- **Ultrasonic testing (UT) acceptance criteria** — Table 8.2 [VERIFY].
+- **Visual acceptance criteria** — Table 8.1.
+- **Ultrasonic testing (UT) acceptance criteria** — Table 8.2.
 - **Radiographic (RT) acceptance criteria for welder/welding-operator qualification test
-  welds** — subclause 8.12.2 [VERIFY]; production-weld RT acceptance criteria are governed
-  by a separate location within the clause [VERIFY] — do not assume the qualification-test
+  welds** — subclause 8.12.2; production-weld RT acceptance criteria are governed
+  by a separate location within the clause — do not assume the qualification-test
   RT criteria and the production-weld RT criteria sit in the same spot without checking.
 
 **why it matters.** Chapter 11 goes deep on exactly this cluster of lookups, because it is
@@ -2621,13 +2649,13 @@ accept/reject table lives.**
 
 ## 10.4 Stud Welding, Tubular Structures, and Strengthening/Repair — Clauses 9, 10, 11
 
-**Stud Welding — Clause 9 [VERIFY].** A self-contained clause covering the stud welding
+**Stud Welding — Clause 9.** A self-contained clause covering the stud welding
 process end to end — equipment, procedure qualification specific to studs, and the bend
 test used to confirm an installed stud. Because stud welding is its own process (not a
 variant of arc welding covered elsewhere), a stud-specific scenario should send you to
 Clause 9 directly rather than to Clause 6's general qualification provisions.
 
-**Tubular Structures — Clause 10 [VERIFY].** Requirements specific to round and box
+**Tubular Structures — Clause 10.** Requirements specific to round and box
 (tubular) connections — the geometry, joint types, and qualification provisions that do not
 apply to the flat-plate connections covered by Clauses 4-6 — are collected here rather than
 scattered as sub-notes inside the general clauses. A scenario describing a pipe-to-pipe or
@@ -2635,7 +2663,7 @@ tube-to-tube connection is a Clause 10 flag, even if the underlying question (a 
 qualification, an inspection criterion) resembles something covered elsewhere for
 non-tubular work.
 
-**Strengthening and Repair of Existing Structures — Clause 11 [VERIFY].** Provisions
+**Strengthening and Repair of Existing Structures — Clause 11.** Provisions
 specific to welding on a structure that is already in service — as opposed to new
 fabrication — live here, separate from Clause 7's new-construction fabrication provisions.
 
@@ -2650,7 +2678,7 @@ for them inside Design or Fabrication.**
 ## 10.5 How the Annexes Are Organized
 
 **what it is.** Past Clause 11, AWS D1.1 carries a set of lettered annexes split into two
-categories [VERIFY]:
+categories:
 
 - **Normative annexes** carry binding requirements — content a normative annex states is
   as enforceable as content in a numbered clause.
@@ -2658,11 +2686,11 @@ categories [VERIFY]:
   but not binding requirements on their own.
 
 The normative/informative split is stated for each annex individually, near its title, in
-the front matter or at the start of the annex itself [VERIFY] — it is not something you can
+the front matter or at the start of the annex itself — it is not something you can
 guess from an annex's position or length.
 
 Some annexes a D1.1 candidate should be able to name on sight, with their general subject
-[VERIFY for exact letter/title against your edition]:
+:
 
 - An early-lettered **normative** annex on effective throats of fillet welds in skewed
   T-joints.
@@ -2696,12 +2724,12 @@ it binds.**
 terminology-adjacent general provisions. Where do you look first?
 A. Clause 8, Inspection  
 B. Clause 4, Design of Welded Connections  
-C. Clause 1, General Requirements [VERIFY]  
+C. Clause 1, General Requirements  
 D. Annex J, Sample Welding Forms  
 
 **Q2.** A scenario requires you to confirm the definition of a specific weld-related term  
 used elsewhere in the code. Which clause is built for exactly that lookup?
-A. Clause 3, Terms and Definitions [VERIFY]  
+A. Clause 3, Terms and Definitions  
 B. Clause 1, General Requirements  
 C. Clause 6, Qualification  
 D. Clause 9, Stud Welding  
@@ -2709,7 +2737,7 @@ D. Clause 9, Stud Welding
 **Q3.** A scenario describes an engineer deciding how a connection should be designed for a  
 cyclically loaded structure. Which clause governs this design decision?
 A. Clause 2, Normative References  
-B. Clause 4, Design of Welded Connections [VERIFY]  
+B. Clause 4, Design of Welded Connections  
 C. Clause 7, Fabrication  
 D. Clause 5, Prequalification of WPSs  
 
@@ -2718,11 +2746,11 @@ qualification testing, based solely on falling inside stated limits. Which claus
 A. Clause 6, Qualification  
 B. Clause 8, Inspection  
 C. Clause 11, Strengthening and Repair  
-D. Clause 5, Prequalification of WPSs [VERIFY]  
+D. Clause 5, Prequalification of WPSs  
 
 **Q5.** A welder has just completed a qualification test coupon and the results need to be  
 checked against essential-variable ranges. Which clause governs this check?
-A. Clause 6, Qualification [VERIFY]  
+A. Clause 6, Qualification  
 B. Clause 5, Prequalification of WPSs  
 C. Clause 9, Stud Welding  
 D. Clause 2, Normative References  
@@ -2732,18 +2760,18 @@ actual shop construction. Which clause is the correct target?
 A. Clause 3, Terms and Definitions  
 B. Clause 4, Design of Welded Connections  
 C. Clause 10, Tubular Structures  
-D. Clause 7, Fabrication [VERIFY]  
+D. Clause 7, Fabrication  
 
 **Q7.** A candidate must find the acceptance criteria an inspector applies to a completed  
 weld. Which clause houses that content?
 A. Clause 5, Prequalification of WPSs  
 B. Clause 6, Qualification  
-C. Clause 8, Inspection [VERIFY]  
+C. Clause 8, Inspection  
 D. Clause 7, Fabrication  
 
 **Q8.** A scenario involves a stud being attached to a beam flange, including the process  
 equipment and the bend test used to confirm the installed stud. Which clause applies?
-A. Clause 9, Stud Welding [VERIFY]  
+A. Clause 9, Stud Welding  
 B. Clause 6, Qualification  
 C. Clause 7, Fabrication  
 D. Clause 4, Design of Welded Connections  
@@ -2751,7 +2779,7 @@ D. Clause 4, Design of Welded Connections
 **Q9.** A scenario describes a round pipe-to-pipe connection with joint geometry that does  
 not match any flat-plate joint detail. Which clause is built specifically for this case?
 A. Clause 4, Design of Welded Connections  
-B. Clause 10, Tubular Structures [VERIFY]  
+B. Clause 10, Tubular Structures  
 C. Clause 11, Strengthening and Repair  
 D. Clause 8, Inspection  
 
@@ -2759,26 +2787,26 @@ D. Clause 8, Inspection
 as a repair rather than as new construction. Which clause applies?
 A. Clause 7, Fabrication  
 B. Clause 5, Prequalification of WPSs  
-C. Clause 11, Strengthening and Repair of Existing Structures [VERIFY]  
+C. Clause 11, Strengthening and Repair of Existing Structures  
 D. Clause 9, Stud Welding  
 
 **Q11.** Where does the preheat requirements table live?  
 A. Table 8.1, Clause 8  
 B. Table 6.1, Clause 6  
 C. Table 7.7, Clause 7  
-D. Table 5.8, Clause 5 [VERIFY]  
+D. Table 5.8, Clause 5  
 
 **Q12.** A candidate needs to match a described groove joint to its prequalified joint  
 detail drawing. Which figures are the correct target?
 A. Figures 8.1 and 8.2, Clause 8  
-B. Figures 5.1 and 5.2, Clause 5 [VERIFY]  
+B. Figures 5.1 and 5.2, Clause 5  
 C. Figures 4.1 and 4.2, Clause 4  
 D. Figures 7.1 and 7.2, Clause 7  
 
 **Q13.** Before applying any other prequalified limit, a candidate must confirm the stated  
 base metal and filler metal combination is inside the prequalified envelope at all. Which
 tables support that first check?
-A. Tables 5.3 and 5.4, Clause 5 [VERIFY]  
+A. Tables 5.3 and 5.4, Clause 5  
 B. Tables 8.1 and 8.2, Clause 8  
 C. Table 7.7, Clause 7  
 D. Annex K  
@@ -2786,7 +2814,7 @@ D. Annex K
 **Q14.** Where does the minimum fillet weld size table (by material thickness) live?  
 A. Table 5.8, Clause 5  
 B. Table 8.1, Clause 8  
-C. Table 7.7, Clause 7 [VERIFY]  
+C. Table 7.7, Clause 7  
 D. Table 6.1, Clause 6  
 
 **Q15.** A scenario asks whether a completed weld's surface condition passes a straight  
@@ -2794,12 +2822,12 @@ visual inspection. Which table is the correct target?
 A. Table 8.2, Clause 8  
 B. Table 5.8, Clause 5  
 C. Table 7.7, Clause 7  
-D. Table 8.1, Clause 8 [VERIFY]  
+D. Table 8.1, Clause 8  
 
 **Q16.** A scenario supplies a UT scan reading and asks whether the indication is  
 acceptable. Which table is the correct target?
 A. Table 8.1, Clause 8  
-B. Table 8.2, Clause 8 [VERIFY]  
+B. Table 8.2, Clause 8  
 C. Table 5.3, Clause 5  
 D. Table 7.7, Clause 7  
 
@@ -2808,12 +2836,12 @@ a welder qualification test weld specifically. Where should the candidate look f
 A. Table 7.7, Clause 7  
 B. Table 5.8, Clause 5  
 C. Annex G  
-D. Subclause 8.12.2, Clause 8 [VERIFY]  
+D. Subclause 8.12.2, Clause 8  
 
 **Q18.** True or not: a candidate assumes the RT acceptance criteria for a welder  
 qualification test weld and the RT acceptance criteria for a production weld sit at the
 identical location in Clause 8. What is the correct navigation caution here?
-A. These two criteria sets are not guaranteed to share the same location within Clause 8 and must each be confirmed separately before use [VERIFY]  
+A. These two criteria sets are not guaranteed to share the same location within Clause 8 and must each be confirmed separately before use  
 B. This assumption is safe; the two always share one table  
 C. Production-weld RT criteria are found in Clause 6, not Clause 8  
 D. Qualification-test RT criteria are found in Clause 5, not Clause 8  
@@ -2823,19 +2851,19 @@ Connections" as Clause 2. The candidate's actual code book lists it as Clause 4.
 the most likely explanation?
 A. The candidate misread the table of contents  
 B. Design was moved to an annex in a recent edition  
-C. The prep sheet used the pre-2020 nine-clause numbering scheme, and the candidate's copy uses the current eleven-clause scheme [VERIFY]  
+C. The prep sheet used the pre-2020 nine-clause numbering scheme, and the candidate's copy uses the current eleven-clause scheme  
 D. Clause 2 and Clause 4 are interchangeable in every edition  
 
 **Q20.** What is the single safest habit for avoiding the edition-numbering trap described  
 in 10.1?
 A. Memorize the clause numbers from any one prep source and trust them for every edition  
-B. Confirm the clause skeleton against the table of contents printed in the exact code copy on the desk, every time [VERIFY]  
+B. Confirm the clause skeleton against the table of contents printed in the exact code copy on the desk, every time  
 C. Use whichever numbering the exam proctor mentions verbally, without checking further  
 D. Assume all editions use identical clause numbers, since the topics stay the same  
 
 **Q21.** A scenario requires locating whether a given annex's content is binding on the  
 scenario or only offered as background. What single label must the candidate check first?
-A. Whether the annex is labeled normative or informative [VERIFY]  
+A. Whether the annex is labeled normative or informative  
 B. Whether the annex appears before or after Clause 11  
 C. Whether the annex contains a figure  
 D. Whether the annex letter is early or late in the alphabet  
@@ -2845,13 +2873,13 @@ informative annex?
 A. Only normative annexes are numbered  
 B. A normative annex is always longer  
 C. Only informative annexes contain tables  
-D. A normative annex carries binding requirements; an informative annex carries background or reference material without binding force [VERIFY]  
+D. A normative annex carries binding requirements; an informative annex carries background or reference material without binding force  
 
 **Q23.** A candidate needs the annex addressing effective throats of fillet welds in  
 skewed T-joints. What kind of annex is this, and roughly where should the candidate expect
 to find its normative/informative label stated?
 A. An informative annex; the label appears only in Clause 1  
-B. A normative annex; a label near its own title states this [VERIFY]  
+B. A normative annex; a label near its own title states this  
 C. A normative annex; the label appears only in the index at the very back  
 D. It is not an annex at all — it is folded into Clause 4  
 
@@ -2859,7 +2887,7 @@ D. It is not an annex at all — it is folded into Clause 4
 What category of annex is this?
 A. Informative  
 B. A subclause of Clause 6, not an annex  
-C. Normative [VERIFY]  
+C. Normative  
 D. Not part of D1.1 at all  
 
 **Q25.** A candidate is asked to locate an annex on qualification and calibration of  
@@ -2868,18 +2896,18 @@ this, and why does that category matter?
 A. Informative — but treated as binding by convention only  
 B. Informative — meaning it can be skipped safely  
 C. Normative — but only for tubular structures  
-D. Normative — meaning its content is binding, not merely reference material [VERIFY]  
+D. Normative — meaning its content is binding, not merely reference material  
 
 **Q26.** A candidate needs the annex specifically covering phased array ultrasonic testing  
 (PAUT). What category of annex is this?
 A. Informative  
 B. Not addressed anywhere in D1.1  
-C. Normative [VERIFY]  
+C. Normative  
 D. A subclause inside Clause 8, not a standalone annex  
 
 **Q27.** A candidate needs symbols used specifically for tubular connection weld design.  
 Which category of annex houses this content?
-A. Normative [VERIFY]  
+A. Normative  
 B. Informative  
 C. Not part of the annex system — folded into Clause 10 directly  
 D. Located only in the definitions clause  
@@ -2889,19 +2917,19 @@ requirement, just a usable example format. What category of annex is the correct
 A. Normative  
 B. Not present in D1.1 at all  
 C. A subclause of Clause 7  
-D. Informative [VERIFY]  
+D. Informative  
 
 **Q29.** A candidate needs a summary of what content a prequalified WPS document is  
 expected to contain, in reference form. Which category of annex is the best fit?
 A. Normative  
-B. Informative [VERIFY]  
+B. Informative  
 C. Clause 5 directly, with no annex involved  
 D. Clause 6 directly, with no annex involved  
 
 **Q30.** A candidate wants guidance on how to properly submit a technical inquiry to the  
 code committee. Which category of resource is the correct target, and roughly where in
 the annex lettering should the candidate expect to find it?
-A. An informative annex, late in the lettering [VERIFY]  
+A. An informative annex, late in the lettering  
 B. Clause 1, General Requirements  
 C. A normative annex, early in the lettering  
 D. Not addressed anywhere in D1.1  
@@ -2911,7 +2939,7 @@ clause's design provisions branch based on that load classification. Which claus
 correct target?
 A. Clause 8, Inspection  
 B. Clause 9, Stud Welding  
-C. Clause 4, Design of Welded Connections [VERIFY]  
+C. Clause 4, Design of Welded Connections  
 D. Clause 6, Qualification  
 
 **Q32.** A candidate confuses a Clause 5 lookup (prequalified, no test required) with a  
@@ -2920,70 +2948,69 @@ a Clause 6 lookup instead of a Clause 5 lookup?
 A. The scenario mentions a joint configuration drawing  
 B. The scenario mentions a preheat value  
 C. The scenario mentions filler metal grouping  
-D. The scenario names a specific test coupon or a mechanical test result (bend, tensile) that was produced [VERIFY]  
+D. The scenario names a specific test coupon or a mechanical test result (bend, tensile) that was produced  
 
 **Q33.** A scenario describes a connection using a round tubular member and asks about its  
 qualification provisions specifically. Which clause should the candidate check even though
 qualification, in general, is covered elsewhere?
 A. Clause 6, Qualification, exclusively  
-B. Clause 10, Tubular Structures [VERIFY]  
+B. Clause 10, Tubular Structures  
 C. Clause 9, Stud Welding  
 D. Clause 11, Strengthening and Repair  
 
 **Q34.** A candidate is deciding between Clause 7 (Fabrication) and Clause 11  
 (Strengthening and Repair) for a scenario describing welding performed on a bridge already
 in service. Which clause applies?
-A. Clause 11, because the work is performed on an existing, in-service structure rather than new construction [VERIFY]  
+A. Clause 11, because the work is performed on an existing, in-service structure rather than new construction  
 B. Both clauses equally, with no way to distinguish  
 C. Clause 7, because all welding on structural steel is fabrication by definition  
 D. Neither — this scenario is governed by Clause 9  
 
-**Q35.** What is the primary reason this chapter presents clause and annex numbers as  
-`[VERIFY]`-tagged facts rather than fixed, unqualified numbers?
+**Q35.** Why should you confirm every clause and annex number in this chapter against your own copy of the code rather than treating it as fixed?  
 A. Because the numbers are entirely invented for teaching purposes  
 B. Because AWS revises clause numbers weekly  
-C. Because clause and annex numbers are real, code-sourced facts that can shift between editions and must be confirmed by the reader against their own current code copy before being relied on [VERIFY]  
+C. Because clause and annex numbers are real, code-sourced facts that can shift between editions and must be confirmed by the reader against their own current code copy before being relied on  
 D. Because Part C never actually requires knowing clause numbers  
 
 <div class="pagebreak"></div>
 
 ### Answer key
 
-**Q1: C** — Clause 1 (General Requirements) is where scope and other book-wide general provisions live [VERIFY].  
-**Q2: A** — Clause 3 (Terms and Definitions) is the dedicated definitions clause in the current numbering scheme [VERIFY].  
-**Q3: B** — Clause 4 (Design of Welded Connections) governs design decisions, including the statically-loaded/cyclically-loaded distinction [VERIFY].  
-**Q4: D** — Clause 5 (Prequalification of WPSs) is where a WPS can qualify for use without a procedure qualification test by falling inside stated limits [VERIFY].  
-**Q5: A** — Clause 6 (Qualification) governs checking a completed qualification test's results against essential-variable ranges [VERIFY].  
-**Q6: D** — Clause 7 (Fabrication) covers workmanship and fit-up requirements applied during shop or field construction [VERIFY].  
-**Q7: C** — Clause 8 (Inspection) houses the acceptance-criteria tables an inspector applies to a completed weld [VERIFY].  
-**Q8: A** — Clause 9 (Stud Welding) is the self-contained clause covering the stud welding process, including its bend test [VERIFY].  
-**Q9: B** — Clause 10 (Tubular Structures) is built specifically for round/box tubular connection geometry not covered by the flat-plate clauses [VERIFY].  
-**Q10: C** — Clause 11 (Strengthening and Repair of Existing Structures) governs welding performed on an already-in-service structure, as distinct from new-construction fabrication [VERIFY].  
-**Q11: D** — The preheat requirements table is Table 5.8, inside Clause 5 (Prequalification) [VERIFY].  
-**Q12: B** — Prequalified joint details are shown in Figures 5.1 and 5.2, inside Clause 5 [VERIFY].  
-**Q13: A** — Base-metal and filler-metal grouping reference tables (including Tables 5.3 and 5.4) confirm the combination is inside the prequalified envelope before any other prequalified limit is checked [VERIFY].  
-**Q14: C** — The minimum fillet weld size table is Table 7.7, inside Clause 7 (Fabrication) [VERIFY].  
-**Q15: D** — Visual acceptance criteria live in Table 8.1, inside Clause 8 (Inspection) [VERIFY].  
-**Q16: B** — Ultrasonic testing (UT) acceptance criteria live in Table 8.2, inside Clause 8 [VERIFY].  
-**Q17: D** — RT acceptance criteria for welder/welding-operator qualification test welds are addressed at subclause 8.12.2, inside Clause 8 [VERIFY].  
-**Q18: A** — The qualification-test RT criteria and the production-weld RT criteria are not guaranteed to sit at the same location within Clause 8; each must be confirmed separately [VERIFY].  
-**Q19: C** — Editions before 2020 used a shorter nine-clause numbering scheme without the current edition's separate Normative References and Terms/Definitions clauses, shifting Design from Clause 2 (old) to Clause 4 (current) [VERIFY].  
-**Q20: B** — Confirming the clause skeleton against the exact code copy's own table of contents, every time, is the safest defense against the edition-numbering trap [VERIFY].  
-**Q21: A** — Whether an annex is labeled normative or informative is the single check that determines whether its content binds the scenario [VERIFY].  
-**Q22: D** — A normative annex carries binding requirements the same way a numbered clause does; an informative annex offers background or reference material without binding force [VERIFY].  
-**Q23: B** — Effective throats of fillet welds in skewed T-joints is covered by a normative annex, with the normative/informative label stated near the annex's own title [VERIFY].  
-**Q24: C** — Alternative methods for determining preheat is covered by a normative annex [VERIFY].  
-**Q25: D** — Qualification and calibration of UT units against approved reference blocks is covered by a normative annex, meaning its content is binding rather than merely reference material [VERIFY].  
-**Q26: C** — Phased array ultrasonic testing (PAUT) is addressed in a normative annex [VERIFY].  
-**Q27: A** — Symbols for tubular connection weld design are addressed in a normative annex [VERIFY].  
-**Q28: D** — Sample welding forms are provided in an informative annex — useful examples, not binding requirements [VERIFY].  
-**Q29: B** — A summary of prequalified WPS document contents is provided in an informative annex [VERIFY].  
-**Q30: A** — Guidelines for preparing technical inquiries to the code committee are provided in an informative annex, positioned late in the annex lettering [VERIFY].  
-**Q31: C** — Clause 4 (Design of Welded Connections) branches its design provisions on whether a structure is statically or cyclically loaded [VERIFY].  
-**Q32: D** — A scenario naming a specific test coupon or mechanical test result that was actually produced points to a Clause 6 qualification-by-test lookup rather than a Clause 5 prequalification lookup [VERIFY].  
-**Q33: B** — Clause 10 (Tubular Structures) carries qualification provisions specific to tubular connections, separate from the general Clause 6 provisions [VERIFY].  
-**Q34: A** — Welding performed on a structure already in service, rather than new construction, is governed by Clause 11 (Strengthening and Repair of Existing Structures) [VERIFY].  
-**Q35: C** — Clause and annex numbers are real facts sourced from the code itself, subject to revision between editions, so this chapter tags each one for reader confirmation against their own current copy rather than presenting it as a fixed, unqualified number [VERIFY].  
+**Q1: C** — Clause 1 (General Requirements) is where scope and other book-wide general provisions live.  
+**Q2: A** — Clause 3 (Terms and Definitions) is the dedicated definitions clause in the current numbering scheme.  
+**Q3: B** — Clause 4 (Design of Welded Connections) governs design decisions, including the statically-loaded/cyclically-loaded distinction.  
+**Q4: D** — Clause 5 (Prequalification of WPSs) is where a WPS can qualify for use without a procedure qualification test by falling inside stated limits.  
+**Q5: A** — Clause 6 (Qualification) governs checking a completed qualification test's results against essential-variable ranges.  
+**Q6: D** — Clause 7 (Fabrication) covers workmanship and fit-up requirements applied during shop or field construction.  
+**Q7: C** — Clause 8 (Inspection) houses the acceptance-criteria tables an inspector applies to a completed weld.  
+**Q8: A** — Clause 9 (Stud Welding) is the self-contained clause covering the stud welding process, including its bend test.  
+**Q9: B** — Clause 10 (Tubular Structures) is built specifically for round/box tubular connection geometry not covered by the flat-plate clauses.  
+**Q10: C** — Clause 11 (Strengthening and Repair of Existing Structures) governs welding performed on an already-in-service structure, as distinct from new-construction fabrication.  
+**Q11: D** — The preheat requirements table is Table 5.8, inside Clause 5 (Prequalification).  
+**Q12: B** — Prequalified joint details are shown in Figures 5.1 and 5.2, inside Clause 5.  
+**Q13: A** — Base-metal and filler-metal grouping reference tables (including Tables 5.3 and 5.4) confirm the combination is inside the prequalified envelope before any other prequalified limit is checked.  
+**Q14: C** — The minimum fillet weld size table is Table 7.7, inside Clause 7 (Fabrication).  
+**Q15: D** — Visual acceptance criteria live in Table 8.1, inside Clause 8 (Inspection).  
+**Q16: B** — Ultrasonic testing (UT) acceptance criteria live in Table 8.2, inside Clause 8.  
+**Q17: D** — RT acceptance criteria for welder/welding-operator qualification test welds are addressed at subclause 8.12.2, inside Clause 8.  
+**Q18: A** — The qualification-test RT criteria and the production-weld RT criteria are not guaranteed to sit at the same location within Clause 8; each must be confirmed separately.  
+**Q19: C** — Editions before 2020 used a shorter nine-clause numbering scheme without the current edition's separate Normative References and Terms/Definitions clauses, shifting Design from Clause 2 (old) to Clause 4 (current).  
+**Q20: B** — Confirming the clause skeleton against the exact code copy's own table of contents, every time, is the safest defense against the edition-numbering trap.  
+**Q21: A** — Whether an annex is labeled normative or informative is the single check that determines whether its content binds the scenario.  
+**Q22: D** — A normative annex carries binding requirements the same way a numbered clause does; an informative annex offers background or reference material without binding force.  
+**Q23: B** — Effective throats of fillet welds in skewed T-joints is covered by a normative annex, with the normative/informative label stated near the annex's own title.  
+**Q24: C** — Alternative methods for determining preheat is covered by a normative annex.  
+**Q25: D** — Qualification and calibration of UT units against approved reference blocks is covered by a normative annex, meaning its content is binding rather than merely reference material.  
+**Q26: C** — Phased array ultrasonic testing (PAUT) is addressed in a normative annex.  
+**Q27: A** — Symbols for tubular connection weld design are addressed in a normative annex.  
+**Q28: D** — Sample welding forms are provided in an informative annex — useful examples, not binding requirements.  
+**Q29: B** — A summary of prequalified WPS document contents is provided in an informative annex.  
+**Q30: A** — Guidelines for preparing technical inquiries to the code committee are provided in an informative annex, positioned late in the annex lettering.  
+**Q31: C** — Clause 4 (Design of Welded Connections) branches its design provisions on whether a structure is statically or cyclically loaded.  
+**Q32: D** — A scenario naming a specific test coupon or mechanical test result that was actually produced points to a Clause 6 qualification-by-test lookup rather than a Clause 5 prequalification lookup.  
+**Q33: B** — Clause 10 (Tubular Structures) carries qualification provisions specific to tubular connections, separate from the general Clause 6 provisions.  
+**Q34: A** — Welding performed on a structure already in service, rather than new construction, is governed by Clause 11 (Strengthening and Repair of Existing Structures).  
+**Q35: C** — Clause and annex numbers are real facts sourced from the code itself, subject to revision between editions, so this chapter tags each one for reader confirmation against their own current copy rather than presenting it as a fixed, unqualified number.  
 
 
 
@@ -2995,8 +3022,7 @@ disproportionate share of every D1.1 Part C exam — plus the specific ways cand
 lose points on those exact lookups even when they land on the right general clause.
 
 As in every chapter in this track: nothing here states what a table, figure, or clause
-*says*. Every entry states where it *lives* and how to *get there fast*, and every real
-location fact carries a `[VERIFY]` tag for confirmation against your own current code copy.
+*says*. Every entry states where it *lives* and how to *get there fast*, and every real location fact should be confirmed against your own current code copy.
 
 ## 11.1 The High-Frequency Lookup List
 
@@ -3006,13 +3032,13 @@ path, not value — removes the single biggest source of wasted clock time on th
 
 | # | Navigation target | Location | Path |
 |---|---|---|---|
-| 1 | Visual acceptance criteria | Table 8.1, Clause 8 [VERIFY] | Clause 8 → acceptance-criteria tables → visual |
-| 2 | Ultrasonic testing (UT) acceptance criteria | Table 8.2, Clause 8 [VERIFY] | Clause 8 → acceptance-criteria tables → UT |
-| 3 | Radiographic (RT) acceptance criteria, qualification test weld | Subclause 8.12.2, Clause 8 [VERIFY] | Clause 8 → qualification-testing subclauses → RT |
-| 4 | Preheat requirements | Table 5.8, Clause 5 [VERIFY] | Clause 5 → prequalification tables → preheat |
-| 5 | Prequalified joint details | Figures 5.1-5.2, Clause 5 [VERIFY] | Clause 5 → joint-detail figures |
-| 6 | WPS/welder qualification ranges (essential variables) | Clause 6 [VERIFY] | Clause 6 → essential-variable tables |
-| 7 | Minimum fillet weld size by thickness | Table 7.7, Clause 7 [VERIFY] | Clause 7 → fabrication tables → fillet size |
+| 1 | Visual acceptance criteria | Table 8.1, Clause 8 | Clause 8 → acceptance-criteria tables → visual |
+| 2 | Ultrasonic testing (UT) acceptance criteria | Table 8.2, Clause 8 | Clause 8 → acceptance-criteria tables → UT |
+| 3 | Radiographic (RT) acceptance criteria, qualification test weld | Subclause 8.12.2, Clause 8 | Clause 8 → qualification-testing subclauses → RT |
+| 4 | Preheat requirements | Table 5.8, Clause 5 | Clause 5 → prequalification tables → preheat |
+| 5 | Prequalified joint details | Figures 5.1-5.2, Clause 5 | Clause 5 → joint-detail figures |
+| 6 | WPS/welder qualification ranges (essential variables) | Clause 6 | Clause 6 → essential-variable tables |
+| 7 | Minimum fillet weld size by thickness | Table 7.7, Clause 7 | Clause 7 → fabrication tables → fillet size |
 
 **why it matters.** These seven targets alone cover the acceptance decision (items 1-3),
 the process-setup decision (item 4), the joint-identification decision (item 5), the
@@ -3045,14 +3071,14 @@ signals an error, which is what makes this trap so costly.
 - **Table 8.1 (visual) swapped for Table 8.2 (UT), or the reverse** — both sit inside
   Clause 8's acceptance-criteria run, both organized around a similar structure, and a
   scenario that only implies its NDE method ("an indication was found" without saying how)
-  can pull a rushed candidate toward whichever table they read most recently [VERIFY].
+  can pull a rushed candidate toward whichever table they read most recently.
 - **Table 5.8 (preheat) swapped for Table 7.7 (minimum fillet size)**, or the reverse —
   both are "look up a value by a size/thickness input" tables, but they sit in different
-  clauses (5 vs 7) and answer completely different questions [VERIFY].
+  clauses (5 vs 7) and answer completely different questions.
 - **Qualification-test RT criteria (subclause 8.12.2) swapped for production-weld RT
   criteria** — both are RT acceptance criteria, both inside Clause 8, but they are not
   guaranteed to be the same location, and a scenario about a qualification test coupon is
-  not automatically answered by a production-weld RT table [VERIFY].
+  not automatically answered by a production-weld RT table.
 
 **memory hook.** **Same neighborhood is not the same address — confirm the table title,
 not just the clause.**
@@ -3060,7 +3086,7 @@ not just the clause.**
 ## 11.3 Trap: Imperial vs SI Columns
 
 **what it is.** AWS D1.1 is published as a dual-unit document (the "D1.1M" designation
-denotes the metric companion content bound alongside the US customary content) [VERIFY].
+denotes the metric companion content bound alongside the US customary content).
 Tables and figures that carry both unit systems side by side — or as parallel tables — can
 be misread by a candidate who grabs the first number that looks plausible without
 confirming which unit system the scenario actually specified.
@@ -3072,8 +3098,7 @@ the wrong unit system, producing a number that is numerically wrong for the scen
 **on the test.** Two situations to watch for:
 
 - A scenario states its values in millimeters, but the candidate defaults to the inch
-  column out of habit, because most of their practice used inch values [VERIFY for
-  which specific tables carry parallel SI columns vs. separate SI tables in your edition].
+  column out of habit, because most of their practice used inch values.
 - A scenario states its values in inches, but a table the candidate is using presents SI
   values first (left-to-right or top-to-bottom ordering varies by table) and the candidate
   reads the first column reflexively.
@@ -3092,13 +3117,13 @@ a structural classification stated (or implied) in the scenario. Two branches ac
 most of the D1.1 track's connection-type traps:
 
 - **Statically loaded vs. cyclically loaded structures.** Clause 4's design provisions
-  branch on this classification [VERIFY], and it also determines which of two parallel
+  branch on this classification, and it also determines which of two parallel
   normative annexes governs girder-web flatness — one annex for statically loaded
-  structures, a separate annex for cyclically loaded structures [VERIFY]. Applying the
+  structures, a separate annex for cyclically loaded structures. Applying the
   statically-loaded annex to a cyclically loaded scenario (or the reverse) is a real trap,
   not a hypothetical one.
 - **Tubular vs. non-tubular connections.** A connection involving round or box tubular
-  members routes to Clause 10 for its connection-specific provisions [VERIFY], even when
+  members routes to Clause 10 for its connection-specific provisions, even when
   the underlying question type (a qualification range, an inspection criterion) resembles
   something the candidate already knows how to find for non-tubular work in Clauses 4-8.
   Applying a non-tubular clause's provisions to a tubular scenario, purely out of habit,
@@ -3125,10 +3150,10 @@ distinction becomes a live trap in two directions:
 
 - **Treating an informative annex as binding** — for example, pulling a sample form from
   an informative annex and treating its example content as a requirement the scenario must
-  satisfy, when the annex itself only offers a non-binding example [VERIFY].
+  satisfy, when the annex itself only offers a non-binding example.
 - **Treating a normative annex as optional** — for example, skipping content in a
   normative annex (such as the annex governing alternative preheat determination methods,
-  or the annex governing UT unit qualification and calibration [VERIFY]) because it "is
+  or the annex governing UT unit qualification and calibration) because it "is
   only in an annex," when that annex's content is exactly as binding as a numbered clause.
 
 **why it matters.** Both directions of this trap produce a wrong answer for the same
@@ -3151,7 +3176,7 @@ book on a different clause count than the current edition, so a clause number th
 one topic in a pre-2020 printing can point somewhere else in a newer one — the References and
 Definitions material was pulled into its own numbered clauses, which pushed the design,
 prequalification, qualification, fabrication, and inspection clauses to higher numbers
-[VERIFY]. A lookup target you memorized from an old study guide, an old instructor's notes, or
+. A lookup target you memorized from an old study guide, an old instructor's notes, or
 a borrowed codebook may be off by that offset.
 
 **why it matters.** Part C is scored on the copy of the code in front of you. If you walk in
@@ -3173,7 +3198,7 @@ name.**
 
 **Q1.** A scenario asks whether a completed weld's surface passes a straight visual  
 inspection. What is the fastest correct lookup path?
-A. Clause 8 → acceptance-criteria tables → visual → Table 8.1 [VERIFY]  
+A. Clause 8 → acceptance-criteria tables → visual → Table 8.1  
 B. Clause 5 → prequalification tables → Table 5.8  
 C. Clause 7 → fabrication tables → Table 7.7  
 D. Clause 6 → essential-variable tables  
@@ -3181,7 +3206,7 @@ D. Clause 6 → essential-variable tables
 **Q2.** A scenario supplies a UT scan reading and asks for an accept/reject call. What is  
 the fastest correct lookup path?
 A. Clause 8 → acceptance-criteria tables → visual → Table 8.1  
-B. Clause 8 → acceptance-criteria tables → UT → Table 8.2 [VERIFY]  
+B. Clause 8 → acceptance-criteria tables → UT → Table 8.2  
 C. Clause 5 → Figures 5.1-5.2  
 D. Clause 9 → stud bend test criteria  
 
@@ -3189,7 +3214,7 @@ D. Clause 9 → stud bend test criteria
 asks whether an indication is acceptable. Where should the candidate look?
 A. Table 5.8, Clause 5  
 B. Table 7.7, Clause 7  
-C. Subclause 8.12.2, Clause 8 [VERIFY]  
+C. Subclause 8.12.2, Clause 8  
 D. Annex J, informative  
 
 **Q4.** A scenario asks what preheat condition should be confirmed before a groove weld  
@@ -3197,11 +3222,11 @@ starts, with no unusual circumstances stated. What is the fastest correct lookup
 A. Clause 8 → Table 8.1  
 B. Clause 6 → essential-variable tables  
 C. Clause 7 → Table 7.7  
-D. Clause 5 → prequalification tables → preheat → Table 5.8 [VERIFY]  
+D. Clause 5 → prequalification tables → preheat → Table 5.8  
 
 **Q5.** A scenario describes a groove joint configuration and asks the candidate to match  
 it to its prequalified detail. What is the fastest correct lookup path?
-A. Clause 5 → joint-detail figures → Figures 5.1-5.2 [VERIFY]  
+A. Clause 5 → joint-detail figures → Figures 5.1-5.2  
 B. Clause 8 → Table 8.2  
 C. Clause 10 → tubular connection figures  
 D. Clause 4 → design provisions text only, no figures  
@@ -3209,7 +3234,7 @@ D. Clause 4 → design provisions text only, no figures
 **Q6.** A welder's qualification test coupon result needs to be checked against the range  
 it qualifies the welder for. What is the fastest correct lookup path?
 A. Clause 5 → prequalification tables  
-B. Clause 6 → essential-variable tables [VERIFY]  
+B. Clause 6 → essential-variable tables  
 C. Clause 9 → stud welding tables  
 D. Clause 11 → repair provisions  
 
@@ -3217,13 +3242,13 @@ D. Clause 11 → repair provisions
 weld size. What is the fastest correct lookup path?
 A. Clause 5 → Table 5.8  
 B. Clause 8 → Table 8.1  
-C. Clause 7 → fabrication tables → Table 7.7 [VERIFY]  
+C. Clause 7 → fabrication tables → Table 7.7  
 D. Clause 6 → essential-variable tables  
 
 **Q8.** Before applying a preheat value from Table 5.8, a candidate must first confirm  
 the stated base metal and filler metal fall inside the prequalified envelope at all. Where
 does that first check happen?
-A. Tables 5.3 and 5.4, Clause 5 [VERIFY]  
+A. Tables 5.3 and 5.4, Clause 5  
 B. Table 8.1, Clause 8  
 C. Annex J, informative  
 D. Clause 9, Stud Welding  
@@ -3232,13 +3257,13 @@ D. Clause 9, Stud Welding
 T-joint fillet weld configuration. Which annex is the correct target?
 A. Annex J, informative  
 B. Annex G, normative  
-C. Annex A, normative [VERIFY]  
+C. Annex A, normative  
 D. Annex T, informative  
 
 **Q10.** A scenario requires an alternative method for determining preheat outside the  
 standard table lookup. Which annex is the correct target?
 A. Annex A, normative  
-B. Annex B, normative [VERIFY]  
+B. Annex B, normative  
 C. Annex K, informative  
 D. Annex H, normative  
 
@@ -3246,7 +3271,7 @@ D. Annex H, normative
 against approved reference blocks. Which annex is the correct target?
 A. Annex J, informative  
 B. Annex B, normative  
-C. Annex G, normative [VERIFY]  
+C. Annex G, normative  
 D. Annex L, informative  
 
 **Q12.** A candidate wants a sample welding form for reference purposes only, not a  
@@ -3254,12 +3279,12 @@ binding requirement. Which annex is the correct target?
 A. Annex A, normative  
 B. Annex G, normative  
 C. Annex H, normative  
-D. Annex J, informative [VERIFY]  
+D. Annex J, informative  
 
 **Q13.** A scenario only states "an indication was found" without naming the NDE method  
 used, and a rushed candidate defaults to whichever acceptance table they read most
 recently. What trap is this?
-A. A wrong-table swap between Table 8.1 (visual) and Table 8.2 (UT) inside Clause 8 [VERIFY]  
+A. A wrong-table swap between Table 8.1 (visual) and Table 8.2 (UT) inside Clause 8  
 B. An imperial/SI column trap  
 C. A normative/informative annex trap  
 D. A connection-type branch trap  
@@ -3267,7 +3292,7 @@ D. A connection-type branch trap
 **Q14.** A candidate needs a minimum fillet weld size and instead reads a value from  
 Table 5.8. What error occurred?
 A. A connection-type branch error  
-B. A wrong-table trap — Table 5.8 (preheat, Clause 5) was read instead of Table 7.7 (minimum fillet size, Clause 7) because both are "value by thickness" tables [VERIFY]  
+B. A wrong-table trap — Table 5.8 (preheat, Clause 5) was read instead of Table 7.7 (minimum fillet size, Clause 7) because both are "value by thickness" tables  
 C. An imperial/SI unit mismatch  
 D. A normative/informative annex mismatch  
 
@@ -3276,25 +3301,25 @@ actually describes a welder qualification test weld's radiograph. What is the ri
 A. There is no risk; both are always in the same location  
 B. This is only a risk in the SI-unit tables  
 C. This is only a risk for tubular connections  
-D. Qualification-test RT criteria and production-weld RT criteria are not guaranteed to share the same location within Clause 8, so this substitution can produce a wrong answer [VERIFY]  
+D. Qualification-test RT criteria and production-weld RT criteria are not guaranteed to share the same location within Clause 8, so this substitution can produce a wrong answer  
 
 **Q16.** A scenario states its values in millimeters, but a candidate reflexively reads  
 the inch column of a dual-unit table. What is the correct first defense against this?
 A. Assume all D1.1 tables print inch values first, so read the leftmost column  
 B. Ignore the stated unit and use whichever column has smaller numbers  
 C. Convert every SI table value to inches by memory before reading  
-D. Confirm the scenario's stated unit system before opening the table, then confirm the table or column header's unit before reading a value [VERIFY]  
+D. Confirm the scenario's stated unit system before opening the table, then confirm the table or column header's unit before reading a value  
 
 **Q17.** Why is the "D1.1M" designation relevant to the imperial/SI trap?  
 A. It has no relevance; D1.1 and D1.1M are unrelated documents  
 B. It means D1.1M only covers tubular structures  
-C. It denotes the metric companion content bound alongside the US customary content, meaning dual-unit tables and figures are a real feature of the code, not an edge case [VERIFY]  
+C. It denotes the metric companion content bound alongside the US customary content, meaning dual-unit tables and figures are a real feature of the code, not an edge case  
 D. It means all SI content is located in a single separate annex only  
 
 **Q18.** A scenario names a structure as "cyclically loaded" before asking a design  
 question. What must the candidate do before opening any table?
 A. Ignore the load classification; it never changes which provisions apply  
-B. Resolve the statically-loaded/cyclically-loaded branch first, since Clause 4's design provisions branch on this classification [VERIFY]  
+B. Resolve the statically-loaded/cyclically-loaded branch first, since Clause 4's design provisions branch on this classification  
 C. Assume statically loaded is always the default regardless of scenario wording  
 D. Treat the classification as relevant only to Clause 9  
 
@@ -3303,7 +3328,7 @@ asks a qualification-range question. What should the candidate do differently th
 non-tubular qualification-range question?
 A. Nothing; Clause 6's general provisions always apply regardless of member geometry  
 B. Use Clause 9's stud welding provisions instead  
-C. Check Clause 10's tubular-specific provisions rather than assuming the general non-tubular provisions apply without modification [VERIFY]  
+C. Check Clause 10's tubular-specific provisions rather than assuming the general non-tubular provisions apply without modification  
 D. Use Clause 11's repair provisions instead  
 
 **Q20.** A candidate pulls a sample form from an informative annex and treats its example  
@@ -3311,21 +3336,21 @@ content as a binding requirement the scenario must satisfy. What is wrong with t
 A. Nothing; all annex content is equally binding  
 B. The candidate should have used Clause 6 instead of any annex  
 C. Informative annex content is not part of D1.1 at all  
-D. An informative annex offers non-binding example or reference material — it does not carry a requirement the way a normative annex or numbered clause does [VERIFY]  
+D. An informative annex offers non-binding example or reference material — it does not carry a requirement the way a normative annex or numbered clause does  
 
 **Q21.** A candidate skips a requirement stated inside a normative annex, reasoning that  
 "it's just an annex, not a real clause." What is wrong with this reasoning?
 A. Nothing; annex content is always optional  
 B. This reasoning is correct only for stud welding provisions  
 C. This reasoning is correct only for tubular structures  
-D. A normative annex's content is binding, exactly as binding as content in a numbered clause — it is not optional simply because it is located in an annex [VERIFY]  
+D. A normative annex's content is binding, exactly as binding as content in a numbered clause — it is not optional simply because it is located in an annex  
 
 **Q22.** A candidate studying from an old prep sheet expects "Prequalification of WPSs"  
 at Clause 3, but their current code copy places it at Clause 5. What should the candidate
 do?
 A. Trust the prep sheet's numbering since it was studied first  
 B. Assume the topic was removed from the code entirely  
-C. Confirm the clause skeleton against the current code copy's own table of contents, since this is the documented pre-2020/post-2020 numbering shift [VERIFY]  
+C. Confirm the clause skeleton against the current code copy's own table of contents, since this is the documented pre-2020/post-2020 numbering shift  
 D. Split the difference and check Clause 4 only  
 
 **Q23.** A candidate finds the baseline preheat value in Table 5.8, but the scenario  
@@ -3333,13 +3358,13 @@ describes an unusual field condition that the standard table does not address di
 What should the candidate do?
 A. Use the Table 5.8 baseline value regardless, since no other option exists  
 B. Assume no preheat requirement applies under unusual conditions  
-C. Check whether the normative annex covering alternative methods for determining preheat applies to the stated condition [VERIFY]  
+C. Check whether the normative annex covering alternative methods for determining preheat applies to the stated condition  
 D. Switch to Table 7.7 instead, since it is the next closest "value by thickness" table  
 
 **Q24.** A candidate applies Clause 6's general welder-qualification ranges directly to a  
 scenario describing a tubular connection, without checking Clause 10. What is the risk?
 A. There is no risk; Clause 6 always overrides Clause 10 for qualification questions  
-B. Clause 10 carries tubular-specific provisions that may modify or add to the general Clause 6 provisions, so skipping that check risks a wrong answer [VERIFY]  
+B. Clause 10 carries tubular-specific provisions that may modify or add to the general Clause 6 provisions, so skipping that check risks a wrong answer  
 C. This risk applies only to visual acceptance criteria, not qualification  
 D. Clause 10 only applies to stud welding, not to general tubular connections  
 
@@ -3347,13 +3372,13 @@ D. Clause 10 only applies to stud welding, not to general tubular connections
 structure. Which annex is the correct target, and what happens if the candidate instead
 uses the annex written for cyclically loaded structures?
 A. The annex for cyclically loaded structures is always the safe default for any structure  
-B. The annex written for statically loaded structures is correct; using the cyclically loaded annex instead applies the wrong classification's requirement to the scenario [VERIFY]  
+B. The annex written for statically loaded structures is correct; using the cyclically loaded annex instead applies the wrong classification's requirement to the scenario  
 C. Girder-web flatness is not covered by any annex  
 D. Both annexes are interchangeable regardless of load classification  
 
 **Q26.** A preheat scenario states its temperature and thickness values in SI (metric)  
 units. What is the correct navigation approach?
-A. Use Table 5.8 as usual, but confirm the SI-unit values or column before reading, rather than defaulting to the inch presentation [VERIFY]  
+A. Use Table 5.8 as usual, but confirm the SI-unit values or column before reading, rather than defaulting to the inch presentation  
 B. Switch to Table 7.7 since it is the SI-only table  
 C. Skip Table 5.8 entirely; SI scenarios use a different clause  
 D. Convert the scenario to inches by rounding before opening any table  
@@ -3364,11 +3389,11 @@ weld. What is the correct order of operations?
 A. Read whichever RT table appears first in Clause 8, regardless of weld type  
 B. Skip the RT check entirely if the weld type is not stated in the first sentence  
 C. Average the two possible criteria sets  
-D. Determine whether the weld is a qualification test weld or a production weld first, since that determines which RT acceptance criteria location applies, then read that specific location [VERIFY]  
+D. Determine whether the weld is a qualification test weld or a production weld first, since that determines which RT acceptance criteria location applies, then read that specific location  
 
 **Q28.** A scenario asks for the range of amperage and travel speed a specific welder  
 qualified for, based on a completed test. What is the fastest correct lookup path?
-A. Clause 6 → essential-variable tables, applied to the welder's specific test results [VERIFY]  
+A. Clause 6 → essential-variable tables, applied to the welder's specific test results  
 B. Clause 5 → prequalification tables  
 C. Clause 8 → acceptance-criteria tables  
 D. Clause 9 → stud welding tables  
@@ -3376,7 +3401,7 @@ D. Clause 9 → stud welding tables
 **Q29.** A candidate is about to read a preheat value from Table 5.8 for a base  
 metal/filler metal combination they have not yet confirmed is inside the prequalified
 envelope. What is the correct order of operations?
-A. Confirm the base metal/filler metal grouping in Tables 5.3-5.4 first, then read Table 5.8 only if the combination is confirmed prequalified [VERIFY]  
+A. Confirm the base metal/filler metal grouping in Tables 5.3-5.4 first, then read Table 5.8 only if the combination is confirmed prequalified  
 B. Read Table 5.8 first; grouping tables are only relevant to fabrication  
 C. Skip the grouping check entirely if the scenario does not mention it explicitly  
 D. Read Table 7.7 instead, since it does not require a grouping check  
@@ -3384,13 +3409,13 @@ D. Read Table 7.7 instead, since it does not require a grouping check
 **Q30.** A candidate is deciding whether Annex G (UT unit qualification/calibration) or  
 Annex J (sample welding forms) is binding on a scenario. What determines the answer?
 A. Whichever annex letter comes first alphabetically is always binding  
-B. Annex G is normative and therefore binding; Annex J is informative and therefore not binding on its own — the printed label, not the letter or topic, determines this [VERIFY]  
+B. Annex G is normative and therefore binding; Annex J is informative and therefore not binding on its own — the printed label, not the letter or topic, determines this  
 C. Neither annex is ever binding; only numbered clauses bind a scenario  
 D. Both annexes are equally binding regardless of their labels  
 
 **Q31.** A UT scenario states its indication length in millimeters. What is the correct  
 navigation approach for Table 8.2?
-A. Use Table 8.2 as usual, confirming the SI-unit presentation or column matches the scenario's stated unit before reading a value [VERIFY]  
+A. Use Table 8.2 as usual, confirming the SI-unit presentation or column matches the scenario's stated unit before reading a value  
 B. Switch to Table 8.1 since SI scenarios always route to visual criteria  
 C. Convert the millimeter value to a rounded inch estimate before opening the table  
 D. Skip Table 8.2 and use the preheat table instead  
@@ -3399,7 +3424,7 @@ D. Skip Table 8.2 and use the preheat table instead
 value found anywhere in Clause 8 can answer any NDE-method question. What is wrong with
 this assumption?
 A. Nothing; all Clause 8 tables are interchangeable across NDE methods  
-B. Clause 8 contains separate, method-specific acceptance-criteria tables (visual, UT, RT, and others), and reading the wrong method's table produces a wrong-table error even though the clause itself was correct [VERIFY]  
+B. Clause 8 contains separate, method-specific acceptance-criteria tables (visual, UT, RT, and others), and reading the wrong method's table produces a wrong-table error even though the clause itself was correct  
 C. Clause 8 only covers visual inspection; UT and RT are covered elsewhere  
 D. This assumption is correct only for tubular structures  
 
@@ -3409,7 +3434,7 @@ step?
 A. Keep the Table 8.2 value, since re-reading wastes time  
 B. Average the Table 8.1 and Table 8.2 values  
 C. Switch to Clause 7's fabrication tables instead  
-D. Re-enter Clause 8's acceptance-criteria tables at Table 8.1, confirming the table title matches "visual" before reading a new value [VERIFY]  
+D. Re-enter Clause 8's acceptance-criteria tables at Table 8.1, confirming the table title matches "visual" before reading a new value  
 
 **Q34.** A candidate realizes mid-scenario that they applied general Clause 6  
 qualification ranges to a tubular connection without checking Clause 10. What is the
@@ -3417,11 +3442,11 @@ correct recovery step?
 A. Keep the Clause 6-only answer, since Clause 10 only affects design, not qualification  
 B. Discard qualification entirely and treat the scenario as unanswerable  
 C. Switch to Clause 9's stud welding provisions instead  
-D. Return to Clause 10 to confirm whether any tubular-specific qualification provision modifies or adds to the general Clause 6 result before finalizing an answer [VERIFY]  
+D. Return to Clause 10 to confirm whether any tubular-specific qualification provision modifies or adds to the general Clause 6 result before finalizing an answer  
 
 **Q35.** A scenario gives a specific material thickness bracket and asks for the minimum  
 fillet weld size within that bracket. What is the fastest correct lookup path?
-A. Clause 7 → fabrication tables → Table 7.7 → the row matching the stated thickness bracket [VERIFY]  
+A. Clause 7 → fabrication tables → Table 7.7 → the row matching the stated thickness bracket  
 B. Clause 5 → Table 5.8 → the row matching the stated thickness bracket  
 C. Clause 8 → Table 8.1 → the row matching the stated thickness bracket  
 D. Clause 6 → essential-variable tables → the row matching the stated thickness bracket  
@@ -3430,12 +3455,12 @@ D. Clause 6 → essential-variable tables → the row matching the stated thickn
 scenario explicitly describing a cyclically loaded structure. What is the error?
 A. There is no error; the two annexes are interchangeable  
 B. The candidate should have used Clause 9 instead of any annex  
-C. The candidate applied the wrong load-classification annex — cyclically loaded structures require the annex written for that classification, not the statically loaded one [VERIFY]  
+C. The candidate applied the wrong load-classification annex — cyclically loaded structures require the annex written for that classification, not the statically loaded one  
 D. The candidate should have used Clause 10 instead of any annex  
 
 **Q37.** A candidate applies the cyclically loaded girder-web flatness annex to a scenario  
 explicitly describing a statically loaded structure. What is the error?
-A. The candidate applied the wrong load-classification annex — statically loaded structures require the annex written for that classification, not the cyclically loaded one [VERIFY]  
+A. The candidate applied the wrong load-classification annex — statically loaded structures require the annex written for that classification, not the cyclically loaded one  
 B. There is no error; flatness requirements ignore load classification entirely  
 C. The candidate should have used Clause 7 instead of any annex  
 D. The candidate should have used Clause 11 instead of any annex  
@@ -3444,13 +3469,13 @@ D. The candidate should have used Clause 11 instead of any annex
 decides whether an annex's content can determine (not merely support) a scenario's answer?
 A. The annex's position relative to Clause 11  
 B. The annex's length in pages  
-C. Whether the annex is labeled normative or informative [VERIFY]  
+C. Whether the annex is labeled normative or informative  
 D. The number of tables the annex contains  
 
 **Q39.** Across every wrong-table trap in this chapter, what single habit most reliably  
 prevents grabbing a lookalike table by mistake?
 A. Reading only the first table found in the relevant clause  
-B. Confirming the exact table title (not just the clause and general neighborhood) matches the scenario's actual question before reading a value [VERIFY]  
+B. Confirming the exact table title (not just the clause and general neighborhood) matches the scenario's actual question before reading a value  
 C. Memorizing every table number in advance and never re-checking during the exam  
 D. Always preferring the lower-numbered table when two tables look similar  
 
@@ -3460,52 +3485,52 @@ single best action before relying on any clause number in this chapter?
 A. Assume the current eleven-clause numbering always applies, without checking  
 B. Assume the pre-2020 numbering always applies, without checking  
 C. Guess based on how thick the code book appears to be  
-D. Check the table of contents printed in the exact code copy in front of them before relying on any clause number cited in this book or elsewhere [VERIFY]  
+D. Check the table of contents printed in the exact code copy in front of them before relying on any clause number cited in this book or elsewhere  
 
 <div class="pagebreak"></div>
 
 ### Answer key
 
-**Q1: A** — Visual acceptance criteria are reached via Clause 8's acceptance-criteria tables at Table 8.1 [VERIFY].  
-**Q2: B** — UT acceptance criteria are reached via Clause 8's acceptance-criteria tables at Table 8.2 [VERIFY].  
-**Q3: C** — RT acceptance criteria for a welder qualification test weld are addressed at subclause 8.12.2 in Clause 8 [VERIFY].  
-**Q4: D** — Baseline preheat requirements are reached via Clause 5's prequalification tables at Table 5.8 [VERIFY].  
-**Q5: A** — Prequalified joint details are matched using Figures 5.1-5.2 in Clause 5 [VERIFY].  
-**Q6: B** — A completed qualification test result is checked against Clause 6's essential-variable tables [VERIFY].  
-**Q7: C** — Minimum fillet weld size by thickness is reached via Clause 7's fabrication tables at Table 7.7 [VERIFY].  
-**Q8: A** — The base metal/filler metal grouping check that confirms the prequalified envelope happens at Tables 5.3 and 5.4 in Clause 5, before Table 5.8 is used [VERIFY].  
-**Q9: C** — Effective throat on a skewed T-joint fillet weld is addressed by the normative Annex A [VERIFY].  
-**Q10: B** — Alternative methods for determining preheat are addressed by the normative Annex B [VERIFY].  
-**Q11: C** — UT unit qualification and calibration against approved reference blocks is addressed by the normative Annex G [VERIFY].  
-**Q12: D** — Sample welding forms are provided in the informative Annex J, for reference rather than as a binding requirement [VERIFY].  
-**Q13: A** — Defaulting to whichever acceptance table was read most recently, without confirming the NDE method stated, is the classic Table 8.1/Table 8.2 wrong-table swap inside Clause 8 [VERIFY].  
-**Q14: B** — Reading Table 5.8 (preheat, Clause 5) instead of Table 7.7 (minimum fillet size, Clause 7) is a wrong-table trap caused by both tables sharing a "value by thickness" shape [VERIFY].  
-**Q15: D** — Qualification-test RT criteria and production-weld RT criteria are not guaranteed to share one location within Clause 8, so substituting one for the other risks a wrong answer [VERIFY].  
-**Q16: D** — Confirming the scenario's stated unit system before opening the table, then confirming the header's unit before reading a value, is the correct defense against the imperial/SI trap [VERIFY].  
-**Q17: C** — The "D1.1M" designation denotes the metric companion content bound alongside the US customary content, making dual-unit tables and figures a real, common feature rather than an edge case [VERIFY].  
-**Q18: B** — Clause 4's design provisions branch depending on whether the structure is statically or cyclically loaded, so this classification must be resolved before opening any design table [VERIFY].  
-**Q19: C** — A tubular connection routes to Clause 10's tubular-specific provisions, which may modify or add to the general non-tubular provisions found elsewhere [VERIFY].  
-**Q20: D** — An informative annex offers non-binding example or reference material; it does not carry a requirement the way a normative annex or numbered clause does [VERIFY].  
-**Q21: D** — A normative annex's content is binding, exactly as binding as content in a numbered clause, regardless of its location in an annex rather than a clause [VERIFY].  
-**Q22: C** — This is the documented pre-2020/post-2020 clause-numbering shift; the candidate must confirm the current code copy's own table of contents rather than trust an outdated prep sheet [VERIFY].  
-**Q23: C** — When an unusual condition falls outside the standard preheat table, the normative annex covering alternative preheat-determination methods is the correct next check [VERIFY].  
-**Q24: B** — Clause 10 carries tubular-specific provisions that may modify or add to Clause 6's general qualification provisions, so skipping that check risks a wrong answer [VERIFY].  
-**Q25: B** — The annex written for statically loaded structures is the correct target for a statically loaded scenario; using the cyclically loaded annex instead applies the wrong classification's requirement [VERIFY].  
-**Q26: A** — Table 5.8 remains the correct table for an SI-stated preheat scenario, but the SI-unit values or column must be confirmed before reading, rather than defaulting to the inch presentation [VERIFY].  
-**Q27: D** — Determining whether the weld is a qualification test weld or a production weld comes first, since that determines which RT acceptance-criteria location applies, before that specific location is read [VERIFY].  
-**Q28: A** — A specific welder's qualified range, based on completed test results, is found in Clause 6's essential-variable tables applied to that welder's own test data [VERIFY].  
-**Q29: A** — Confirming the base metal/filler metal grouping in Tables 5.3-5.4 comes before reading Table 5.8, since Table 5.8 only applies once the combination is confirmed inside the prequalified envelope [VERIFY].  
-**Q30: B** — Annex G is normative and therefore binding; Annex J is informative and therefore not binding on its own — the printed label determines this, not the annex letter or general topic [VERIFY].  
-**Q31: A** — Table 8.2 remains correct for an SI-stated UT scenario, but the SI-unit presentation or column must be confirmed before a value is read [VERIFY].  
-**Q32: B** — Clause 8 contains separate, method-specific acceptance-criteria tables, so reading the wrong method's table produces a wrong-table error even though the clause itself was correctly identified [VERIFY].  
-**Q33: D** — The correct recovery is re-entering Clause 8's acceptance-criteria tables at Table 8.1 and confirming the table title matches visual before reading a new value [VERIFY].  
-**Q34: D** — The correct recovery is returning to Clause 10 to confirm whether a tubular-specific provision modifies or adds to the general Clause 6 result before finalizing an answer [VERIFY].  
-**Q35: A** — A minimum fillet weld size for a stated thickness bracket is found in Clause 7's fabrication tables at Table 7.7, in the row matching that bracket [VERIFY].  
-**Q36: C** — Applying the statically loaded flatness annex to a cyclically loaded scenario is the wrong load-classification annex for that structure [VERIFY].  
-**Q37: A** — Applying the cyclically loaded flatness annex to a statically loaded scenario is the wrong load-classification annex for that structure [VERIFY].  
-**Q38: C** — Whether an annex is labeled normative or informative is the single printed detail that decides whether its content can determine, rather than merely support, a scenario's answer [VERIFY].  
-**Q39: B** — Confirming the exact table title matches the scenario's actual question, rather than relying on clause and general neighborhood alone, is the most reliable defense against a wrong-table trap [VERIFY].  
-**Q40: D** — Checking the table of contents in the exact code copy in front of the candidate, before relying on any clause number from any source, is the single best defense against the edition-numbering trap [VERIFY].  
+**Q1: A** — Visual acceptance criteria are reached via Clause 8's acceptance-criteria tables at Table 8.1.  
+**Q2: B** — UT acceptance criteria are reached via Clause 8's acceptance-criteria tables at Table 8.2.  
+**Q3: C** — RT acceptance criteria for a welder qualification test weld are addressed at subclause 8.12.2 in Clause 8.  
+**Q4: D** — Baseline preheat requirements are reached via Clause 5's prequalification tables at Table 5.8.  
+**Q5: A** — Prequalified joint details are matched using Figures 5.1-5.2 in Clause 5.  
+**Q6: B** — A completed qualification test result is checked against Clause 6's essential-variable tables.  
+**Q7: C** — Minimum fillet weld size by thickness is reached via Clause 7's fabrication tables at Table 7.7.  
+**Q8: A** — The base metal/filler metal grouping check that confirms the prequalified envelope happens at Tables 5.3 and 5.4 in Clause 5, before Table 5.8 is used.  
+**Q9: C** — Effective throat on a skewed T-joint fillet weld is addressed by the normative Annex A.  
+**Q10: B** — Alternative methods for determining preheat are addressed by the normative Annex B.  
+**Q11: C** — UT unit qualification and calibration against approved reference blocks is addressed by the normative Annex G.  
+**Q12: D** — Sample welding forms are provided in the informative Annex J, for reference rather than as a binding requirement.  
+**Q13: A** — Defaulting to whichever acceptance table was read most recently, without confirming the NDE method stated, is the classic Table 8.1/Table 8.2 wrong-table swap inside Clause 8.  
+**Q14: B** — Reading Table 5.8 (preheat, Clause 5) instead of Table 7.7 (minimum fillet size, Clause 7) is a wrong-table trap caused by both tables sharing a "value by thickness" shape.  
+**Q15: D** — Qualification-test RT criteria and production-weld RT criteria are not guaranteed to share one location within Clause 8, so substituting one for the other risks a wrong answer.  
+**Q16: D** — Confirming the scenario's stated unit system before opening the table, then confirming the header's unit before reading a value, is the correct defense against the imperial/SI trap.  
+**Q17: C** — The "D1.1M" designation denotes the metric companion content bound alongside the US customary content, making dual-unit tables and figures a real, common feature rather than an edge case.  
+**Q18: B** — Clause 4's design provisions branch depending on whether the structure is statically or cyclically loaded, so this classification must be resolved before opening any design table.  
+**Q19: C** — A tubular connection routes to Clause 10's tubular-specific provisions, which may modify or add to the general non-tubular provisions found elsewhere.  
+**Q20: D** — An informative annex offers non-binding example or reference material; it does not carry a requirement the way a normative annex or numbered clause does.  
+**Q21: D** — A normative annex's content is binding, exactly as binding as content in a numbered clause, regardless of its location in an annex rather than a clause.  
+**Q22: C** — This is the documented pre-2020/post-2020 clause-numbering shift; the candidate must confirm the current code copy's own table of contents rather than trust an outdated prep sheet.  
+**Q23: C** — When an unusual condition falls outside the standard preheat table, the normative annex covering alternative preheat-determination methods is the correct next check.  
+**Q24: B** — Clause 10 carries tubular-specific provisions that may modify or add to Clause 6's general qualification provisions, so skipping that check risks a wrong answer.  
+**Q25: B** — The annex written for statically loaded structures is the correct target for a statically loaded scenario; using the cyclically loaded annex instead applies the wrong classification's requirement.  
+**Q26: A** — Table 5.8 remains the correct table for an SI-stated preheat scenario, but the SI-unit values or column must be confirmed before reading, rather than defaulting to the inch presentation.  
+**Q27: D** — Determining whether the weld is a qualification test weld or a production weld comes first, since that determines which RT acceptance-criteria location applies, before that specific location is read.  
+**Q28: A** — A specific welder's qualified range, based on completed test results, is found in Clause 6's essential-variable tables applied to that welder's own test data.  
+**Q29: A** — Confirming the base metal/filler metal grouping in Tables 5.3-5.4 comes before reading Table 5.8, since Table 5.8 only applies once the combination is confirmed inside the prequalified envelope.  
+**Q30: B** — Annex G is normative and therefore binding; Annex J is informative and therefore not binding on its own — the printed label determines this, not the annex letter or general topic.  
+**Q31: A** — Table 8.2 remains correct for an SI-stated UT scenario, but the SI-unit presentation or column must be confirmed before a value is read.  
+**Q32: B** — Clause 8 contains separate, method-specific acceptance-criteria tables, so reading the wrong method's table produces a wrong-table error even though the clause itself was correctly identified.  
+**Q33: D** — The correct recovery is re-entering Clause 8's acceptance-criteria tables at Table 8.1 and confirming the table title matches visual before reading a new value.  
+**Q34: D** — The correct recovery is returning to Clause 10 to confirm whether a tubular-specific provision modifies or adds to the general Clause 6 result before finalizing an answer.  
+**Q35: A** — A minimum fillet weld size for a stated thickness bracket is found in Clause 7's fabrication tables at Table 7.7, in the row matching that bracket.  
+**Q36: C** — Applying the statically loaded flatness annex to a cyclically loaded scenario is the wrong load-classification annex for that structure.  
+**Q37: A** — Applying the cyclically loaded flatness annex to a statically loaded scenario is the wrong load-classification annex for that structure.  
+**Q38: C** — Whether an annex is labeled normative or informative is the single printed detail that decides whether its content can determine, rather than merely support, a scenario's answer.  
+**Q39: B** — Confirming the exact table title matches the scenario's actual question, rather than relying on clause and general neighborhood alone, is the most reliable defense against a wrong-table trap.  
+**Q40: D** — Checking the table of contents in the exact code copy in front of the candidate, before relying on any clause number from any source, is the single best defense against the edition-numbering trap.  
 
 
 
@@ -3523,10 +3548,9 @@ minute; that pace is only realistic once the Chapter 10 clause skeleton and the 
 before checking that block's key, the same way you would work a full page of a real exam
 before flipping back to second-guess an earlier answer.
 
-Every real AWS D1.1 clause, table, figure, and annex location cited in this chapter is a
-`[VERIFY]` fact — confirm it against the table of contents of your own exact code edition
+Every real AWS D1.1 clause, table, figure, and annex location cited in this chapter is a real, edition-specific fact — confirm it against the table of contents of your own exact code edition
 before relying on it. Items tagged **(Practice Clause Set)** instead use this book's own
-invented practice structure and carry no `[VERIFY]`, since we invented them.
+invented practice structure and are not real code facts, since we invented them.
 
 <div class="pagebreak"></div>
 
@@ -3539,7 +3563,7 @@ binding?
 A. Clause 1, General Requirements  
 B. Clause 3, Terms and Definitions  
 C. Clause 8, Inspection  
-D. Clause 2, Normative References [VERIFY]  
+D. Clause 2, Normative References  
 
 **Q2.** A scenario uses a specialized weld-related term the candidate has not seen  
 defined anywhere else, and the answer depends on the code's own definition of that term.
@@ -3547,26 +3571,26 @@ Which clause is built for exactly that lookup?
 A. Clause 6, Qualification  
 B. Clause 9, Stud Welding  
 C. Clause 1, General Requirements  
-D. Clause 3, Terms and Definitions [VERIFY]  
+D. Clause 3, Terms and Definitions  
 
 **Q3.** An engineer is deciding how a connection should be designed, and the scenario  
 specifically raises whether the structure will see cyclic loading over its service life.
 Which clause governs that design decision?
 A. Clause 8, Inspection  
-B. Clause 4, Design of Welded Connections [VERIFY]  
+B. Clause 4, Design of Welded Connections  
 C. Clause 11, Strengthening and Repair  
 D. Clause 6, Qualification  
 
 **Q4.** A WPS is being checked against stated limits to see whether it can be used  
 without any procedure qualification test at all. Which clause covers that check?
 A. Clause 6, Qualification  
-B. Clause 5, Prequalification of WPSs [VERIFY]  
+B. Clause 5, Prequalification of WPSs  
 C. Clause 9, Stud Welding  
 D. Clause 7, Fabrication  
 
 **Q5.** A welder has just finished a qualification test coupon, and the bend-test result  
 now needs to be checked against essential-variable ranges. Which clause applies?
-A. Clause 6, Qualification [VERIFY]  
+A. Clause 6, Qualification  
 B. Clause 5, Prequalification of WPSs  
 C. Clause 10, Tubular Structures  
 D. Clause 2, Normative References  
@@ -3574,7 +3598,7 @@ D. Clause 2, Normative References
 **Q6.** A scenario describes fit-up tolerances and base-material handling being checked  
 during actual shop erection, not during design or testing. Which clause is the right
 target?
-A. Clause 7, Fabrication [VERIFY]  
+A. Clause 7, Fabrication  
 B. Clause 4, Design of Welded Connections  
 C. Clause 11, Strengthening and Repair  
 D. Clause 3, Terms and Definitions  
@@ -3584,19 +3608,19 @@ a completed weld, across every NDE method the code addresses. Which clause is th
 A. Clause 5, Prequalification of WPSs  
 B. Clause 7, Fabrication  
 C. Clause 6, Qualification  
-D. Clause 8, Inspection [VERIFY]  
+D. Clause 8, Inspection  
 
 **Q8.** A scenario centers on stud-welding equipment settings and the bend test used to  
 confirm an installed stud. Which clause is written specifically for this process?
 A. Clause 6, Qualification  
 B. Clause 4, Design of Welded Connections  
-C. Clause 9, Stud Welding [VERIFY]  
+C. Clause 9, Stud Welding  
 D. Clause 7, Fabrication  
 
 **Q9.** A scenario describes a connection between two round HSS members with a geometry  
 that does not match any flat-plate joint detail. Which clause is written specifically
 for this case?
-A. Clause 10, Tubular Structures [VERIFY]  
+A. Clause 10, Tubular Structures  
 B. Clause 4, Design of Welded Connections  
 C. Clause 8, Inspection  
 D. Clause 6, Qualification  
@@ -3606,12 +3630,12 @@ traffic, framed as a repair rather than new construction. Which clause governs?
 A. Clause 7, Fabrication  
 B. Clause 9, Stud Welding  
 C. Clause 5, Prequalification of WPSs  
-D. Clause 11, Strengthening and Repair of Existing Structures [VERIFY]  
+D. Clause 11, Strengthening and Repair of Existing Structures  
 
 **Q11.** A candidate needs the section of the code defining its own overall scope —  
 which structures, materials, and processes it covers at all — before running any other
 lookup. Which clause is that?
-A. Clause 1, General Requirements [VERIFY]  
+A. Clause 1, General Requirements  
 B. Clause 3, Terms and Definitions  
 C. Clause 2, Normative References  
 D. Clause 8, Inspection  
@@ -3620,17 +3644,17 @@ D. Clause 8, Inspection
 
 ### Block 1 Answer key
 
-**Q1: D** — Clause 2 (Normative References) lists the outside standards AWS D1.1 recognizes as binding for a governed WPS [VERIFY].  
-**Q2: D** — Clause 3 (Terms and Definitions) is the dedicated definitions clause in the current numbering scheme [VERIFY].  
-**Q3: B** — Clause 4 (Design of Welded Connections) governs the design decision, including the statically/cyclically loaded distinction [VERIFY].  
-**Q4: B** — Clause 5 (Prequalification of WPSs) covers whether a WPS qualifies for use without a procedure qualification test [VERIFY].  
-**Q5: A** — Clause 6 (Qualification) covers checking a completed test's results against essential-variable ranges [VERIFY].  
-**Q6: A** — Clause 7 (Fabrication) covers fit-up and workmanship requirements applied during actual construction [VERIFY].  
-**Q7: D** — Clause 8 (Inspection) houses the acceptance-criteria tables an inspector applies to a completed weld [VERIFY].  
-**Q8: C** — Clause 9 (Stud Welding) is the self-contained clause covering the stud-welding process, including its bend test [VERIFY].  
-**Q9: A** — Clause 10 (Tubular Structures) is written specifically for round/box tubular connection geometry [VERIFY].  
-**Q10: D** — Clause 11 (Strengthening and Repair of Existing Structures) governs welding performed on an already-in-service structure [VERIFY].  
-**Q11: A** — Clause 1 (General Requirements) states the code's overall scope [VERIFY].  
+**Q1: D** — Clause 2 (Normative References) lists the outside standards AWS D1.1 recognizes as binding for a governed WPS.  
+**Q2: D** — Clause 3 (Terms and Definitions) is the dedicated definitions clause in the current numbering scheme.  
+**Q3: B** — Clause 4 (Design of Welded Connections) governs the design decision, including the statically/cyclically loaded distinction.  
+**Q4: B** — Clause 5 (Prequalification of WPSs) covers whether a WPS qualifies for use without a procedure qualification test.  
+**Q5: A** — Clause 6 (Qualification) covers checking a completed test's results against essential-variable ranges.  
+**Q6: A** — Clause 7 (Fabrication) covers fit-up and workmanship requirements applied during actual construction.  
+**Q7: D** — Clause 8 (Inspection) houses the acceptance-criteria tables an inspector applies to a completed weld.  
+**Q8: C** — Clause 9 (Stud Welding) is the self-contained clause covering the stud-welding process, including its bend test.  
+**Q9: A** — Clause 10 (Tubular Structures) is written specifically for round/box tubular connection geometry.  
+**Q10: D** — Clause 11 (Strengthening and Repair of Existing Structures) governs welding performed on an already-in-service structure.  
+**Q11: A** — Clause 1 (General Requirements) states the code's overall scope.  
 
 <div class="pagebreak"></div>
 
@@ -3640,7 +3664,7 @@ D. Clause 8, Inspection
 the minimum preheat condition required for the stated base metal and thickness. Which
 table is the fastest correct target?
 A. Table 7.7, Clause 7  
-B. Table 5.8, Clause 5 [VERIFY]  
+B. Table 5.8, Clause 5  
 C. Table 8.1, Clause 8  
 D. Table 8.2, Clause 8  
 
@@ -3648,20 +3672,20 @@ D. Table 8.2, Clause 8
 match it to its prequalified detail drawing. Which figures are the correct target?
 A. Figures 8.1-8.2, Clause 8  
 B. Figures 4.1-4.2, Clause 4  
-C. Figures 5.1-5.2, Clause 5 [VERIFY]  
+C. Figures 5.1-5.2, Clause 5  
 D. Figures 7.1-7.2, Clause 7  
 
 **Q14.** Before trusting any prequalified limit at all, a candidate must first confirm  
 that a stated base metal and filler metal combination actually falls inside the
 prequalified envelope. Which tables handle that first check?
 A. Table 7.7, Clause 7  
-B. Tables 5.3-5.4, Clause 5 [VERIFY]  
+B. Tables 5.3-5.4, Clause 5  
 C. Table 8.1, Clause 8  
 D. Table 6.1, Clause 6  
 
 **Q15.** A scenario gives a plate thickness and asks for the smallest allowed fillet  
 weld leg size. Which table is the correct target?
-A. Table 7.7, Clause 7 [VERIFY]  
+A. Table 7.7, Clause 7  
 B. Table 5.8, Clause 5  
 C. Table 8.1, Clause 8  
 D. Figures 5.1-5.2, Clause 5  
@@ -3672,26 +3696,26 @@ target?
 A. Table 8.2, Clause 8  
 B. Table 5.8, Clause 5  
 C. Table 7.7, Clause 7  
-D. Table 8.1, Clause 8 [VERIFY]  
+D. Table 8.1, Clause 8  
 
 **Q17.** A scenario supplies an ultrasonic scan reading and asks for an accept/reject  
 call. Which table is the correct target?
 A. Table 8.1, Clause 8  
 B. Table 5.8, Clause 5  
 C. Tables 5.3-5.4, Clause 5  
-D. Table 8.2, Clause 8 [VERIFY]  
+D. Table 8.2, Clause 8  
 
 **Q18.** A scenario describes a radiograph of a welder qualification test weld and asks  
 whether an indication is acceptable. Where does the candidate look first?
 A. Table 5.8, Clause 5  
 B. Table 7.7, Clause 7  
-C. Subclause 8.12.2, Clause 8 [VERIFY]  
+C. Subclause 8.12.2, Clause 8  
 D. Figures 5.1-5.2, Clause 5  
 
 **Q19.** A candidate assumes the RT acceptance criteria used for a welder qualification  
 test weld and the RT acceptance criteria used for a production weld sit at the exact
 same spot inside Clause 8. What is the correct navigation caution here?
-A. The two criteria sets are not guaranteed to share one location and must each be confirmed separately before use [VERIFY]  
+A. The two criteria sets are not guaranteed to share one location and must each be confirmed separately before use  
 B. This assumption is always safe, since both criteria sets are identical  
 C. Production-weld RT criteria actually sit in Clause 6, not Clause 8  
 D. Qualification-test RT criteria actually sit in Clause 5, not Clause 8  
@@ -3700,21 +3724,21 @@ D. Qualification-test RT criteria actually sit in Clause 5, not Clause 8
 preheat condition for a groove weld. What went wrong?
 A. Nothing; Table 7.7 covers preheat as well as fillet size  
 B. The candidate should have used Table 8.1 instead  
-C. Table 7.7 covers minimum fillet weld size, not preheat — the preheat table, Table 5.8, sits in a different clause entirely [VERIFY]  
+C. Table 7.7 covers minimum fillet weld size, not preheat — the preheat table, Table 5.8, sits in a different clause entirely  
 D. The candidate should have used Figures 5.1-5.2 instead  
 
 **Q21.** A scenario asks for the amperage and travel-speed range a specific welder  
 qualified for, based on their own completed test. Which clause's tables answer this, and
 applied to what?
 A. Clause 5's prequalification tables, applied to the base metal alone  
-B. Clause 6's essential-variable tables, applied to that welder's own test results [VERIFY]  
+B. Clause 6's essential-variable tables, applied to that welder's own test results  
 C. Clause 8's acceptance-criteria tables, applied to the finished weld's surface  
 D. Clause 9's stud-welding tables, applied to the stud diameter  
 
 **Q22.** A candidate is about to read a preheat value out of Table 5.8 for a base  
 metal/filler metal pairing they have not yet confirmed is inside the prequalified
 envelope. What should happen first?
-A. Confirm the pairing in Tables 5.3-5.4 before relying on any Table 5.8 value for it [VERIFY]  
+A. Confirm the pairing in Tables 5.3-5.4 before relying on any Table 5.8 value for it  
 B. Read Table 5.8 first; the grouping tables only matter for fabrication  
 C. Skip the grouping check whenever the scenario doesn't mention it directly  
 D. Use Table 7.7 instead, since it never requires a grouping check  
@@ -3723,17 +3747,17 @@ D. Use Table 7.7 instead, since it never requires a grouping check
 
 ### Block 2 Answer key
 
-**Q12: B** — Table 5.8, in Clause 5, is the fastest correct target for a baseline preheat lookup [VERIFY].  
-**Q13: C** — Prequalified joint details are matched using Figures 5.1-5.2, in Clause 5 [VERIFY].  
-**Q14: B** — Tables 5.3-5.4, in Clause 5, confirm the base metal/filler metal combination is inside the prequalified envelope before any other limit is checked [VERIFY].  
-**Q15: A** — Table 7.7, in Clause 7, is the minimum fillet weld size table [VERIFY].  
-**Q16: D** — Table 8.1, in Clause 8, houses visual acceptance criteria [VERIFY].  
-**Q17: D** — Table 8.2, in Clause 8, houses UT acceptance criteria [VERIFY].  
-**Q18: C** — Subclause 8.12.2, in Clause 8, addresses RT acceptance criteria for a welder qualification test weld [VERIFY].  
-**Q19: A** — Qualification-test RT criteria and production-weld RT criteria are not guaranteed to share one location within Clause 8 and must each be confirmed separately [VERIFY].  
-**Q20: C** — Table 7.7 covers minimum fillet size, not preheat; the preheat table is Table 5.8, in a different clause [VERIFY].  
-**Q21: B** — Clause 6's essential-variable tables, applied to that specific welder's own completed test results, answer this [VERIFY].  
-**Q22: A** — Confirming the pairing in Tables 5.3-5.4 comes before relying on any Table 5.8 value for that pairing [VERIFY].  
+**Q12: B** — Table 5.8, in Clause 5, is the fastest correct target for a baseline preheat lookup.  
+**Q13: C** — Prequalified joint details are matched using Figures 5.1-5.2, in Clause 5.  
+**Q14: B** — Tables 5.3-5.4, in Clause 5, confirm the base metal/filler metal combination is inside the prequalified envelope before any other limit is checked.  
+**Q15: A** — Table 7.7, in Clause 7, is the minimum fillet weld size table.  
+**Q16: D** — Table 8.1, in Clause 8, houses visual acceptance criteria.  
+**Q17: D** — Table 8.2, in Clause 8, houses UT acceptance criteria.  
+**Q18: C** — Subclause 8.12.2, in Clause 8, addresses RT acceptance criteria for a welder qualification test weld.  
+**Q19: A** — Qualification-test RT criteria and production-weld RT criteria are not guaranteed to share one location within Clause 8 and must each be confirmed separately.  
+**Q20: C** — Table 7.7 covers minimum fillet size, not preheat; the preheat table is Table 5.8, in a different clause.  
+**Q21: B** — Clause 6's essential-variable tables, applied to that specific welder's own completed test results, answer this.  
+**Q22: A** — Confirming the pairing in Tables 5.3-5.4 comes before relying on any Table 5.8 value for that pairing.  
 
 <div class="pagebreak"></div>
 
@@ -3744,13 +3768,13 @@ weld joining two members at a skewed angle. Which annex is the correct target, a
 kind of annex is it?
 A. Annex J, informative  
 B. Annex B, normative  
-C. Annex A, normative [VERIFY]  
+C. Annex A, normative  
 D. Annex G, normative  
 
 **Q24.** A scenario requires an alternative method for determining preheat, outside the  
 standard table lookup. Which annex is the correct target?
 A. Annex A, normative  
-B. Annex B, normative [VERIFY]  
+B. Annex B, normative  
 C. Annex G, normative  
 D. Annex J, informative  
 
@@ -3758,19 +3782,19 @@ D. Annex J, informative
 and calibrated against approved reference blocks. Which annex covers that?
 A. Annex J, informative  
 B. Annex B, normative  
-C. Annex G, normative [VERIFY]  
+C. Annex G, normative  
 D. Annex A, normative  
 
 **Q26.** A candidate wants a sample welding form purely for reference, not as anything  
 binding. Which annex is that, and what category is it?
 A. Annex G, normative  
-B. Annex J, informative [VERIFY]  
+B. Annex J, informative  
 C. Annex A, normative  
 D. Annex B, normative  
 
 **Q27.** A scenario requires the annex written specifically for phased array ultrasonic  
 testing (PAUT). What category of annex should the candidate expect?
-A. A normative annex — PAUT content is binding, not merely reference material [VERIFY for the exact letter against your edition]  
+A. A normative annex — PAUT content is binding, not merely reference material  
 B. An informative annex, since PAUT is treated as an emerging method only  
 C. Not addressed by any annex — folded directly into Clause 8's body text  
 D. A normative annex, but only for tubular structures specifically  
@@ -3780,20 +3804,20 @@ connection weld design. What category of annex is this?
 A. Informative  
 B. Not part of the annex system — folded into Clause 10 directly  
 C. Not addressed anywhere in D1.1  
-D. Normative [VERIFY for the exact letter against your edition]  
+D. Normative  
 
 **Q29.** A candidate wants a reference summary of what content a prequalified WPS  
 document is expected to contain. Which category of annex is the best fit?
 A. Normative  
 B. Clause 5 directly, with no annex involved  
 C. Clause 6 directly, with no annex involved  
-D. Informative [VERIFY for the exact letter against your edition]  
+D. Informative  
 
 **Q30.** A candidate wants background reference information on filler metal strength  
 properties, not a binding acceptance limit. Which category of annex fits?
 A. Normative  
 B. Not addressed by any annex — filler metal strength lives only in Clause 5's grouping tables  
-C. Informative [VERIFY for the exact letter against your edition]  
+C. Informative  
 D. A subclause of Clause 6, not an annex  
 
 **Q31.** A candidate wants guidance on how to properly submit a technical inquiry to the  
@@ -3801,13 +3825,13 @@ code committee, and expects to find it toward the back of the alphabet among the
 letters. Which category of resource is correct?
 A. A normative annex, early in the lettering  
 B. Clause 1, General Requirements  
-C. An informative annex, late in the lettering [VERIFY]  
+C. An informative annex, late in the lettering  
 D. Not addressed anywhere in D1.1  
 
 **Q32.** A candidate must decide whether a given annex's content is allowed to decide a  
 scenario's answer outright, or only support it. What single check settles that?
 A. Whether the annex appears before or after Clause 11  
-B. Whether the annex is labeled normative or informative [VERIFY]  
+B. Whether the annex is labeled normative or informative  
 C. Whether the annex contains a table  
 D. Whether the annex's letter is early or late in the alphabet  
 
@@ -3815,24 +3839,24 @@ D. Whether the annex's letter is early or late in the alphabet
 sample content as a requirement the scenario must satisfy. What is wrong with that?
 A. Nothing; all annex content is equally binding once printed in the code  
 B. The candidate should have used Clause 6 instead of any annex  
-C. Informative annex content is reference or example material without binding force — it does not carry a requirement the way a normative annex does [VERIFY]  
+C. Informative annex content is reference or example material without binding force — it does not carry a requirement the way a normative annex does  
 D. Informative annexes are not part of D1.1 at all  
 
 <div class="pagebreak"></div>
 
 ### Block 3 Answer key
 
-**Q23: C** — Effective throat on a skewed fillet configuration is covered by the normative Annex A [VERIFY].  
-**Q24: B** — Alternative methods for determining preheat are covered by the normative Annex B [VERIFY].  
-**Q25: C** — UT unit qualification and calibration against approved reference blocks is covered by the normative Annex G [VERIFY].  
-**Q26: B** — Sample welding forms are provided in the informative Annex J, for reference rather than as a requirement [VERIFY].  
-**Q27: A** — PAUT-specific content is addressed in a normative annex, since it is binding rather than reference-only [VERIFY for the exact letter against your edition].  
-**Q28: D** — Symbols for tubular connection weld design are addressed in a normative annex [VERIFY for the exact letter against your edition].  
-**Q29: D** — A summary of prequalified WPS document contents is provided in an informative annex [VERIFY for the exact letter against your edition].  
-**Q30: C** — Filler metal strength property background is provided in an informative annex [VERIFY for the exact letter against your edition].  
-**Q31: C** — Guidelines for technical inquiries to the code committee are in an informative annex, positioned late in the annex lettering [VERIFY].  
-**Q32: B** — Whether an annex is labeled normative or informative determines whether its content can decide, rather than merely support, an answer [VERIFY].  
-**Q33: C** — Informative annex content is reference/example material without binding force, unlike a normative annex or numbered clause [VERIFY].  
+**Q23: C** — Effective throat on a skewed fillet configuration is covered by the normative Annex A.  
+**Q24: B** — Alternative methods for determining preheat are covered by the normative Annex B.  
+**Q25: C** — UT unit qualification and calibration against approved reference blocks is covered by the normative Annex G.  
+**Q26: B** — Sample welding forms are provided in the informative Annex J, for reference rather than as a requirement.  
+**Q27: A** — PAUT-specific content is addressed in a normative annex, since it is binding rather than reference-only.  
+**Q28: D** — Symbols for tubular connection weld design are addressed in a normative annex.  
+**Q29: D** — A summary of prequalified WPS document contents is provided in an informative annex.  
+**Q30: C** — Filler metal strength property background is provided in an informative annex.  
+**Q31: C** — Guidelines for technical inquiries to the code committee are in an informative annex, positioned late in the annex lettering.  
+**Q32: B** — Whether an annex is labeled normative or informative determines whether its content can decide, rather than merely support, an answer.  
+**Q33: C** — Informative annex content is reference/example material without binding force, unlike a normative annex or numbered clause.  
 
 <div class="pagebreak"></div>
 
@@ -3841,7 +3865,7 @@ D. Informative annexes are not part of D1.1 at all
 **Q34.** A scenario says only "an indication was found," without naming which NDE method  
 produced it, and a rushed candidate grabs whichever acceptance table they last had open.
 What trap is this?
-A. A wrong-table swap between Table 8.1 (visual) and Table 8.2 (UT), both inside Clause 8 [VERIFY]  
+A. A wrong-table swap between Table 8.1 (visual) and Table 8.2 (UT), both inside Clause 8  
 B. An imperial/SI column trap  
 C. A normative/informative annex trap  
 D. A connection-type branch trap  
@@ -3849,7 +3873,7 @@ D. A connection-type branch trap
 **Q35.** A candidate needs a minimum fillet weld size for a stated thickness and instead  
 pulls a number from Table 5.8. What happened?
 A. Nothing; Table 5.8 covers fillet size as well as preheat  
-B. A wrong-table trap — Table 5.8 (preheat, Clause 5) was read instead of Table 7.7 (minimum fillet size, Clause 7), since both are "value by thickness" tables [VERIFY]  
+B. A wrong-table trap — Table 5.8 (preheat, Clause 5) was read instead of Table 7.7 (minimum fillet size, Clause 7), since both are "value by thickness" tables  
 C. An imperial/SI unit mismatch  
 D. A normative/informative annex mismatch  
 
@@ -3858,41 +3882,41 @@ reads the inch-labeled column of a dual-unit table. What is the correct first de
 A. Assume every D1.1 table prints inch values in the leftmost column  
 B. Ignore the stated unit and use whichever column shows the smaller number  
 C. Convert every SI table entry to inches from memory before reading  
-D. Confirm the scenario's stated unit system first, then confirm the table or column header's unit before reading any value [VERIFY]  
+D. Confirm the scenario's stated unit system first, then confirm the table or column header's unit before reading any value  
 
 **Q37.** Why does the "D1.1M" designation matter to a candidate worried about the  
 imperial/SI trap?
 A. It has no bearing; D1.1 and D1.1M are unrelated documents  
 B. It means D1.1M covers tubular structures exclusively  
 C. It means all SI content sits in one separate, isolated annex  
-D. It denotes the metric companion content bound alongside the US customary content, so dual-unit tables and figures are a routine feature, not an edge case [VERIFY]  
+D. It denotes the metric companion content bound alongside the US customary content, so dual-unit tables and figures are a routine feature, not an edge case  
 
 **Q38.** A scenario names a structure as cyclically loaded, then asks a design question.  
 What must the candidate resolve before opening any table?
 A. Nothing; load classification never changes which provisions apply  
 B. Whether the structure also involves tubular members, since that alone controls the answer  
-C. The statically-loaded/cyclically-loaded branch, since Clause 4's design provisions split on this classification [VERIFY]  
+C. The statically-loaded/cyclically-loaded branch, since Clause 4's design provisions split on this classification  
 D. Whether the weld is a qualification test weld or a production weld  
 
 **Q39.** A scenario describes a qualification-range question for a connection between  
 two round HSS members. What should the candidate do differently than for an equivalent
 non-tubular question?
 A. Nothing; Clause 6's general provisions always apply regardless of member geometry  
-B. Check Clause 10's tubular-specific provisions rather than assuming the general non-tubular provisions apply unmodified [VERIFY]  
+B. Check Clause 10's tubular-specific provisions rather than assuming the general non-tubular provisions apply unmodified  
 C. Use Clause 9's stud-welding provisions instead  
 D. Use Clause 11's repair provisions instead  
 
 **Q40.** A candidate skips a requirement printed inside a normative annex, reasoning  
 that "it's only an annex, not a real clause." What is wrong with that reasoning?
 A. Nothing; annex content is always optional regardless of label  
-B. A normative annex's content is exactly as binding as content in a numbered clause — its location in an annex doesn't make it optional [VERIFY]  
+B. A normative annex's content is exactly as binding as content in a numbered clause — its location in an annex doesn't make it optional  
 C. This reasoning only fails for tubular-structure annexes  
 D. This reasoning only fails for stud-welding annexes  
 
 **Q41.** A candidate's old prep sheet lists "Design of Welded Connections" at Clause 2,  
 but the candidate's current code copy lists it at Clause 4. What is the most likely
 explanation?
-A. The prep sheet used the pre-2020 nine-clause numbering scheme, while the current copy uses the current eleven-clause scheme [VERIFY]  
+A. The prep sheet used the pre-2020 nine-clause numbering scheme, while the current copy uses the current eleven-clause scheme  
 B. The candidate misread the table of contents  
 C. Design was folded into an annex in a recent edition  
 D. Clause 2 and Clause 4 are interchangeable in every edition  
@@ -3902,21 +3926,21 @@ actually described a plain visual inspection. What is the correct recovery step?
 A. Keep the Table 8.2 value; re-reading wastes clock time  
 B. Average the Table 8.1 and Table 8.2 values  
 C. Switch to Clause 7's fabrication tables instead  
-D. Re-enter Clause 8's acceptance-criteria tables at Table 8.1, confirming the table title reads "visual" before taking a new value [VERIFY]  
+D. Re-enter Clause 8's acceptance-criteria tables at Table 8.1, confirming the table title reads "visual" before taking a new value  
 
 **Q43.** Mid-scenario, a candidate realizes they applied Clause 6's general  
 qualification ranges to a tubular connection without ever checking Clause 10. What is
 the correct recovery step?
 A. Keep the Clause-6-only answer; Clause 10 only affects design questions, not qualification  
 B. Discard the qualification question entirely as unanswerable  
-C. Return to Clause 10 to confirm whether a tubular-specific provision modifies or adds to the Clause 6 result before finalizing an answer [VERIFY]  
+C. Return to Clause 10 to confirm whether a tubular-specific provision modifies or adds to the Clause 6 result before finalizing an answer  
 D. Switch to Clause 9's stud-welding provisions instead  
 
 **Q44.** Across every annex-related trap covered so far, which single printed detail  
 decides whether an annex's content can determine — not just support — a scenario's
 answer?
 A. The annex's position relative to Clause 11  
-B. Whether the annex is labeled normative or informative [VERIFY]  
+B. Whether the annex is labeled normative or informative  
 C. The number of tables inside the annex  
 D. The annex's length in pages  
 
@@ -3924,17 +3948,17 @@ D. The annex's length in pages
 
 ### Block 4 Answer key
 
-**Q34: A** — Not naming the NDE method and defaulting to a recently-read table is the classic Table 8.1/Table 8.2 wrong-table swap inside Clause 8 [VERIFY].  
-**Q35: B** — Table 5.8 (preheat, Clause 5) and Table 7.7 (minimum fillet size, Clause 7) share a "value by thickness" shape but answer different questions [VERIFY].  
-**Q36: D** — Confirming the scenario's stated unit system, then the table/column header's unit, is the correct defense against the imperial/SI trap [VERIFY].  
-**Q37: D** — "D1.1M" denotes the metric companion content bound alongside US customary content, making dual-unit tables routine rather than an edge case [VERIFY].  
-**Q38: C** — Clause 4's design provisions branch on statically vs. cyclically loaded classification, which must be resolved before opening any table [VERIFY].  
-**Q39: B** — A tubular connection routes to Clause 10's tubular-specific provisions in addition to the general non-tubular provisions [VERIFY].  
-**Q40: B** — A normative annex's content binds exactly as a numbered clause does, regardless of its location in an annex [VERIFY].  
-**Q41: A** — This is the documented pre-2020/current eleven-clause numbering shift [VERIFY].  
-**Q42: D** — The correct recovery is re-entering Clause 8 at Table 8.1 and confirming the table title matches "visual" before reading a new value [VERIFY].  
-**Q43: C** — The correct recovery is returning to Clause 10 to confirm whether a tubular-specific provision modifies the Clause 6 result before finalizing [VERIFY].  
-**Q44: B** — Whether an annex is labeled normative or informative is the single detail that decides whether its content can determine, not merely support, an answer [VERIFY].  
+**Q34: A** — Not naming the NDE method and defaulting to a recently-read table is the classic Table 8.1/Table 8.2 wrong-table swap inside Clause 8.  
+**Q35: B** — Table 5.8 (preheat, Clause 5) and Table 7.7 (minimum fillet size, Clause 7) share a "value by thickness" shape but answer different questions.  
+**Q36: D** — Confirming the scenario's stated unit system, then the table/column header's unit, is the correct defense against the imperial/SI trap.  
+**Q37: D** — "D1.1M" denotes the metric companion content bound alongside US customary content, making dual-unit tables routine rather than an edge case.  
+**Q38: C** — Clause 4's design provisions branch on statically vs. cyclically loaded classification, which must be resolved before opening any table.  
+**Q39: B** — A tubular connection routes to Clause 10's tubular-specific provisions in addition to the general non-tubular provisions.  
+**Q40: B** — A normative annex's content binds exactly as a numbered clause does, regardless of its location in an annex.  
+**Q41: A** — This is the documented pre-2020/current eleven-clause numbering shift.  
+**Q42: D** — The correct recovery is re-entering Clause 8 at Table 8.1 and confirming the table title matches "visual" before reading a new value.  
+**Q43: C** — The correct recovery is returning to Clause 10 to confirm whether a tubular-specific provision modifies the Clause 6 result before finalizing.  
+**Q44: B** — Whether an annex is labeled normative or informative is the single detail that decides whether its content can determine, not merely support, an answer.  
 
 <div class="pagebreak"></div>
 
@@ -3943,7 +3967,7 @@ D. The annex's length in pages
 The eleven drills in this block run against the invented **WeldPass Practice Clause
 Set**, built later in this book for readers studying without access to a real code copy.
 Every location cited here is our own invented structure — none of it is a real AWS D1.1
-fact, so none of it carries `[VERIFY]`. Use this block to rehearse the find-the-clause
+fact, so none of it is a real code fact. Use this block to rehearse the find-the-clause
 skill itself even before your own code book, or the full Practice Clause Set chapter, is
 in hand.
 
@@ -4064,19 +4088,19 @@ in three separate piles.
 completed weld, across every NDE method AWS D1.1 addresses?
 A. Clause 5, Prequalification of WPSs  
 B. Clause 6, Qualification  
-C. Clause 8, Inspection [VERIFY]  
+C. Clause 8, Inspection  
 D. Clause 7, Fabrication  
 
 **Q2.** A scenario needs the code's own definition of a specialized weld-related term.  
 Which clause is built for exactly that lookup?
 A. Clause 1, General Requirements  
 B. Clause 2, Normative References  
-C. Clause 3, Terms and Definitions [VERIFY]  
+C. Clause 3, Terms and Definitions  
 D. Clause 9, Stud Welding  
 
 **Q3.** A candidate needs the baseline preheat requirement for a standard groove weld.  
 Which table is the fastest correct target?
-A. Table 5.8, Clause 5 [VERIFY]  
+A. Table 5.8, Clause 5  
 B. Table 7.7, Clause 7  
 C. Table 8.1, Clause 8  
 D. Table 8.2, Clause 8  
@@ -4084,13 +4108,13 @@ D. Table 8.2, Clause 8
 **Q4.** A scenario gives a material thickness and asks for the minimum allowed fillet  
 weld leg size. Which table is correct?
 A. Table 5.8, Clause 5  
-B. Table 7.7, Clause 7 [VERIFY]  
+B. Table 7.7, Clause 7  
 C. Table 8.2, Clause 8  
 D. Figures 5.1-5.2, Clause 5  
 
 **Q5.** A scenario asks whether a completed weld passes a straight visual inspection,  
 with no other NDE method mentioned. Which table is correct?
-A. Table 8.1, Clause 8 [VERIFY]  
+A. Table 8.1, Clause 8  
 B. Table 8.2, Clause 8  
 C. Table 5.8, Clause 5  
 D. Table 7.7, Clause 7  
@@ -4098,13 +4122,13 @@ D. Table 7.7, Clause 7
 **Q6.** A scenario supplies a UT scan reading and asks for an accept/reject call. Which  
 table is correct?
 A. Table 8.1, Clause 8  
-B. Table 8.2, Clause 8 [VERIFY]  
+B. Table 8.2, Clause 8  
 C. Table 5.8, Clause 5  
 D. Tables 5.3-5.4, Clause 5  
 
 **Q7.** A scenario describes a radiograph of a welder qualification test weld and asks  
 whether an indication is acceptable. Where should the candidate look first?
-A. Subclause 8.12.2, Clause 8 [VERIFY]  
+A. Subclause 8.12.2, Clause 8  
 B. Table 7.7, Clause 7  
 C. Table 5.8, Clause 5  
 D. Annex J, informative  
@@ -4113,7 +4137,7 @@ D. Annex J, informative
 weld joining two members at a skewed angle. Which annex is the correct target?
 A. Annex J, informative  
 B. Annex G, normative  
-C. Annex A, normative [VERIFY]  
+C. Annex A, normative  
 D. Annex B, normative  
 
 **Q9.** A candidate wants a sample welding form purely for reference, not as anything  
@@ -4121,11 +4145,11 @@ binding. What category of annex is that?
 A. Normative  
 B. A subclause of Clause 7  
 C. Not part of D1.1's annex system at all  
-D. Informative [VERIFY]  
+D. Informative  
 
 **Q10.** A candidate's old prep sheet lists "Design of Welded Connections" at Clause 2,  
 but the current code copy lists it at Clause 4. What is the most likely explanation?
-A. The prep sheet used the pre-2020 nine-clause numbering scheme, while the current copy uses the current eleven-clause scheme [VERIFY]  
+A. The prep sheet used the pre-2020 nine-clause numbering scheme, while the current copy uses the current eleven-clause scheme  
 B. The candidate misread the table of contents  
 C. Design was folded into an annex in a recent edition  
 D. Clause 2 and Clause 4 are interchangeable in every edition  
@@ -4136,20 +4160,20 @@ question would not require?
 A. Clause 9's stud-welding provisions  
 B. Clause 11's repair provisions  
 C. Clause 5's prequalification tables only  
-D. Clause 10's tubular-specific provisions, in addition to Clause 6's general provisions [VERIFY]  
+D. Clause 10's tubular-specific provisions, in addition to Clause 6's general provisions  
 
 **Q12.** A scenario states its dimensions in millimeters, but the candidate reflexively  
 reads the inch-labeled column of a dual-unit table. What is the correct first defense?
 A. Assume every D1.1 table prints inch values in the leftmost column  
 B. Convert every SI value to inches from memory before reading  
 C. Ignore the stated unit and use whichever column has the smaller number  
-D. Confirm the scenario's stated unit system first, then confirm the table or column header's unit before reading a value [VERIFY]  
+D. Confirm the scenario's stated unit system first, then confirm the table or column header's unit before reading a value  
 
 **Q13.** A scenario says only "an indication was found," without naming the NDE method,  
 and a rushed candidate defaults to whichever acceptance table was read most recently.
 What trap is this?
 A. An edition-numbering trap  
-B. A wrong-table swap between Table 8.1 (visual) and Table 8.2 (UT), both inside Clause 8 [VERIFY]  
+B. A wrong-table swap between Table 8.1 (visual) and Table 8.2 (UT), both inside Clause 8  
 C. A normative/informative annex trap  
 D. A connection-type branch trap  
 
@@ -4170,13 +4194,13 @@ D. Subsection 4.5
 **Q16.** A candidate must decide whether a given annex's content is allowed to decide a  
 scenario's answer outright, or only support it. What single check settles that?
 A. Whether the annex appears before or after Clause 11  
-B. Whether the annex is labeled normative or informative [VERIFY]  
+B. Whether the annex is labeled normative or informative  
 C. Whether the annex contains a table  
 D. Whether the annex's letter is early or late in the alphabet  
 
 **Q17.** A scenario names a structure as cyclically loaded, then asks a design question.  
 What must the candidate resolve before opening any table?
-A. The statically-loaded/cyclically-loaded branch, since Clause 4's design provisions split on this classification [VERIFY]  
+A. The statically-loaded/cyclically-loaded branch, since Clause 4's design provisions split on this classification  
 B. Whether the weld is a qualification test weld or a production weld  
 C. Nothing; load classification never changes which provisions apply  
 D. Whether the structure also involves tubular members  
@@ -4186,13 +4210,13 @@ qualified for, based on a completed test. What is the fastest correct lookup pat
 A. Clause 5's prequalification tables  
 B. Clause 8's acceptance-criteria tables  
 C. Clause 9's stud-welding tables  
-D. Clause 6's essential-variable tables, applied to that welder's own test results [VERIFY]  
+D. Clause 6's essential-variable tables, applied to that welder's own test results  
 
 **Q19.** Before applying any preheat value out of Table 5.8, a candidate must first  
 confirm the stated base metal/filler metal combination falls inside the prequalified
 envelope. Where does that check happen?
 A. Table 7.7, Clause 7  
-B. Tables 5.3-5.4, Clause 5 [VERIFY]  
+B. Tables 5.3-5.4, Clause 5  
 C. Table 8.1, Clause 8  
 D. Annex J, informative  
 
@@ -4201,32 +4225,32 @@ in Chapter 10 and Chapter 11?
 A. Trust whichever numbering a prep source used, since topics stay the same across editions  
 B. Assume the current eleven-clause scheme always applies, without checking  
 C. Guess based on how thick the code book appears to be  
-D. Confirm the clause skeleton against the table of contents printed in the exact code copy on the desk, every time [VERIFY]  
+D. Confirm the clause skeleton against the table of contents printed in the exact code copy on the desk, every time  
 
 <div class="pagebreak"></div>
 
 ### Mixed Review 2 — Answer Key
 
-**Q1: C** — Clause 8 (Inspection) houses the acceptance-criteria tables an inspector applies to a completed weld [VERIFY].  
-**Q2: C** — Clause 3 (Terms and Definitions) is the dedicated definitions clause [VERIFY].  
-**Q3: A** — Table 5.8, in Clause 5, is the baseline preheat table [VERIFY].  
-**Q4: B** — Table 7.7, in Clause 7, is the minimum fillet weld size table [VERIFY].  
-**Q5: A** — Table 8.1, in Clause 8, houses visual acceptance criteria [VERIFY].  
-**Q6: B** — Table 8.2, in Clause 8, houses UT acceptance criteria [VERIFY].  
-**Q7: A** — Subclause 8.12.2, in Clause 8, addresses RT acceptance criteria for a welder qualification test weld [VERIFY].  
-**Q8: C** — Effective throat on a skewed fillet configuration is covered by the normative Annex A [VERIFY].  
-**Q9: D** — Sample welding forms are provided in an informative annex — reference material, not a binding requirement [VERIFY].  
-**Q10: A** — This is the documented pre-2020/current eleven-clause numbering shift [VERIFY].  
-**Q11: D** — A tubular connection routes to Clause 10's tubular-specific provisions in addition to Clause 6's general provisions [VERIFY].  
-**Q12: D** — Confirming the scenario's stated unit system, then the header's unit, is the correct defense against the imperial/SI trap [VERIFY].  
-**Q13: B** — Defaulting to a recently-read table without confirming the NDE method is the classic Table 8.1/Table 8.2 wrong-table swap [VERIFY].  
+**Q1: C** — Clause 8 (Inspection) houses the acceptance-criteria tables an inspector applies to a completed weld.  
+**Q2: C** — Clause 3 (Terms and Definitions) is the dedicated definitions clause.  
+**Q3: A** — Table 5.8, in Clause 5, is the baseline preheat table.  
+**Q4: B** — Table 7.7, in Clause 7, is the minimum fillet weld size table.  
+**Q5: A** — Table 8.1, in Clause 8, houses visual acceptance criteria.  
+**Q6: B** — Table 8.2, in Clause 8, houses UT acceptance criteria.  
+**Q7: A** — Subclause 8.12.2, in Clause 8, addresses RT acceptance criteria for a welder qualification test weld.  
+**Q8: C** — Effective throat on a skewed fillet configuration is covered by the normative Annex A.  
+**Q9: D** — Sample welding forms are provided in an informative annex — reference material, not a binding requirement.  
+**Q10: A** — This is the documented pre-2020/current eleven-clause numbering shift.  
+**Q11: D** — A tubular connection routes to Clause 10's tubular-specific provisions in addition to Clause 6's general provisions.  
+**Q12: D** — Confirming the scenario's stated unit system, then the header's unit, is the correct defense against the imperial/SI trap.  
+**Q13: B** — Defaulting to a recently-read table without confirming the NDE method is the classic Table 8.1/Table 8.2 wrong-table swap.  
 **Q14: C** — (Practice Clause Set) The minimum preheat table is Table 4.2, in Section 4.  
 **Q15: C** — (Practice Clause Set) Visual acceptance criteria are in Table 6.1, in Section 6.  
-**Q16: B** — Whether an annex is labeled normative or informative determines whether its content can decide, rather than merely support, an answer [VERIFY].  
-**Q17: A** — Clause 4's design provisions branch on statically vs. cyclically loaded classification, which must be resolved before opening any table [VERIFY].  
-**Q18: D** — A specific welder's qualified range, based on completed test results, is found in Clause 6's essential-variable tables [VERIFY].  
-**Q19: B** — Tables 5.3-5.4, in Clause 5, confirm the prequalified envelope before Table 5.8 is used [VERIFY].  
-**Q20: D** — Confirming the clause skeleton against the exact code copy's own table of contents, every time, is the safest defense against the edition-numbering trap [VERIFY].  
+**Q16: B** — Whether an annex is labeled normative or informative determines whether its content can decide, rather than merely support, an answer.  
+**Q17: A** — Clause 4's design provisions branch on statically vs. cyclically loaded classification, which must be resolved before opening any table.  
+**Q18: D** — A specific welder's qualified range, based on completed test results, is found in Clause 6's essential-variable tables.  
+**Q19: B** — Tables 5.3-5.4, in Clause 5, confirm the prequalified envelope before Table 5.8 is used.  
+**Q20: D** — Confirming the clause skeleton against the exact code copy's own table of contents, every time, is the safest defense against the edition-numbering trap.  
 
 
 
@@ -4242,39 +4266,38 @@ Nothing here tells you what a section, table, or figure *says*. Everything tells
 it lives*, so your hand goes to the right page on the first try.
 
 Every section number, subsection number, table number, figure number, and annex letter in
-this chapter is a real fact about API 1104's organization, and every one of those facts
-carries a `[VERIFY]` tag — confirm each one against the front matter and table of contents
+this chapter is a real fact about API 1104's organization — confirm each one against the front matter and table of contents
 of the exact code edition permitted for your exam sitting before you rely on it. API 1104
 has been reissued across multiple editions, and, like AWS D1.1, its section numbering is not
-guaranteed to be identical from one edition to the next [VERIFY].
+guaranteed to be identical from one edition to the next.
 
 ## 13.1 The Section Skeleton — and Why This Code Is a Popular Part C Choice
 
 **what it is.** API 1104's technical content is organized into thirteen numbered sections,
-each dedicated to one phase of pipeline welding work [VERIFY]:
+each dedicated to one phase of pipeline welding work:
 
 | Section | Topic |
 |---------|-------|
-| 1 | Scope [VERIFY] |
-| 2 | Normative References [VERIFY] |
-| 3 | Terms, Definitions, Acronyms, and Abbreviations [VERIFY] |
-| 4 | Specifications (Equipment, Materials) [VERIFY] |
-| 5 | Qualification of Welding Procedures with Filler Metal Additions [VERIFY] |
-| 6 | Qualification of Welders [VERIFY] |
-| 7 | Design and Preparation of a Joint for Production Welding [VERIFY] |
-| 8 | Inspection and Testing of Production Welds [VERIFY] |
-| 9 | Acceptance Standards for NDT [VERIFY] |
-| 10 | Repair and Removal of Weld Defects [VERIFY] |
-| 11 | Procedures for NDT [VERIFY] |
-| 12 | Mechanized Welding with Filler Metal Additions [VERIFY] |
-| 13 | Automatic Welding Without Filler Metal Additions [VERIFY] |
+| 1 | Scope |
+| 2 | Normative References |
+| 3 | Terms, Definitions, Acronyms, and Abbreviations |
+| 4 | Specifications (Equipment, Materials) |
+| 5 | Qualification of Welding Procedures with Filler Metal Additions |
+| 6 | Qualification of Welders |
+| 7 | Design and Preparation of a Joint for Production Welding |
+| 8 | Inspection and Testing of Production Welds |
+| 9 | Acceptance Standards for NDT |
+| 10 | Repair and Removal of Weld Defects |
+| 11 | Procedures for NDT |
+| 12 | Mechanized Welding with Filler Metal Additions |
+| 13 | Automatic Welding Without Filler Metal Additions |
 
 Past Section 13, the code carries a short set of normative annexes, lettered A through C
-[VERIFY] (covered in 13.6).
+ (covered in 13.6).
 
 **why it matters.** One of the reasons candidates gravitate toward API 1104 for Part C is
 that it is a noticeably more compact document than AWS D1.1 — a recent edition's technical
-content and annexes run to roughly a hundred-some pages [VERIFY], well under the length of
+content and annexes run to roughly a hundred-some pages, well under the length of
 D1.1's combined clause-and-annex volume. Fewer pages does not mean fewer traps (Chapter 14
 covers plenty), but it does mean a well-drilled candidate can physically flip the whole
 document faster, which matters under a fixed per-question clock.
@@ -4282,7 +4305,7 @@ document faster, which matters under a fixed per-question clock.
 **a numbering note.** One more structural habit worth learning before the drill: API 1104's
 tables and figures number sequentially straight through the entire document — Table 1,
 Table 2, Table 3, and so on — rather than carrying a section-number prefix the way some
-other codes do [VERIFY]. A bare table number by itself does not tell you which section it
+other codes do. A bare table number by itself does not tell you which section it
 belongs to; confirm the section from the surrounding text, not from the number alone.
 
 **on the test.** Part C scenarios describe a pipeline welding situation — a girth weld
@@ -4297,33 +4320,33 @@ then automatic.** Say the thirteen topics in order until it is automatic.
 
 Like AWS D1.1, API 1104 has been revised and reissued across editions, and a candidate
 studying from an older printing, an old prep sheet, or a hand-me-down tab set can carry
-section numbers that do not match the exact copy in front of them on exam day [VERIFY].
+section numbers that do not match the exact copy in front of them on exam day.
 **Always confirm your section skeleton against the table of contents of the exact copy on
 your desk** — never against memory of a number learned from a single source, including
 this book.
 
 ## 13.2 Procedure Qualification, Specifications, and Design/Prep — Sections 4, 5, 7
 
-**Specifications — Section 4 [VERIFY].** Baseline equipment and materials requirements that
+**Specifications — Section 4.** Baseline equipment and materials requirements that
 apply before any procedure or welder qualification work begins live here.
 
-**Qualification of Welding Procedures with Filler Metal Additions — Section 5 [VERIFY].**
+**Qualification of Welding Procedures with Filler Metal Additions — Section 5.**
 This is the home section for qualifying a manual or semiautomatic Welding Procedure
 Specification (WPS) by test. Several of the most-used lookup targets in the whole track
 live inside this one section:
 
-- **The Welding Procedure Specification itself** — subsection 5.3 [VERIFY], which is also
-  where a sample WPS form is shown as Figure 1 [VERIFY].
-- **Essential variables for procedure qualification** — subsection 5.4 [VERIFY].
-- **Welding and testing of test joints, butt welds** — subsections 5.5-5.6 [VERIFY].
-- **Welding and testing of test joints, fillet welds** — subsections 5.7-5.8 [VERIFY].
+- **The Welding Procedure Specification itself** — subsection 5.3, which is also
+  where a sample WPS form is shown as Figure 1.
+- **Essential variables for procedure qualification** — subsection 5.4.
+- **Welding and testing of test joints, butt welds** — subsections 5.5-5.6.
+- **Welding and testing of test joints, fillet welds** — subsections 5.7-5.8.
 
-**Design and Preparation of a Joint for Production Welding — Section 7 [VERIFY].**
+**Design and Preparation of a Joint for Production Welding — Section 7.**
 Workmanship-adjacent production requirements — alignment, lineup clamp use, bevel,
 weather conditions, clearance, cleaning between beads, position and roll welding, weld
 identification, and preheat/PWHT — are collected in subsections across this section
-[VERIFY]. **Preheat and PWHT** specifically sits at the end of this section's subsection
-run [VERIFY].
+. **Preheat and PWHT** specifically sits at the end of this section's subsection
+run.
 
 **on the test.** Do not confuse Section 5 (qualifying the *procedure* by test, with filler
 metal, manual/semiautomatic) with Section 7 (governing *production joint* workmanship on
@@ -4337,15 +4360,15 @@ test. Design/prep says how the joint gets built once the procedure is already go
 ## 13.3 Welder Qualification — Section 6
 
 **what it is.** Section 6 governs qualifying an individual welder, separate from the
-procedure qualification covered in Section 5 [VERIFY]. Inside this section:
+procedure qualification covered in Section 5. Inside this section:
 
-- **Single qualification** — subsection 6.2 [VERIFY].
-- **Multiple qualification** — subsection 6.3 [VERIFY], covering a welder qualifying to
+- **Single qualification** — subsection 6.2.
+- **Multiple qualification** — subsection 6.3, covering a welder qualifying to
   weld more than one position/diameter/thickness combination from one test.
-- **Visual examination of the welder's test weld** — subsection 6.4 [VERIFY].
-- **Destructive testing of the welder's test weld** — subsection 6.5 [VERIFY].
-- **Nondestructive testing (NDT), butt welds only** — subsection 6.6 [VERIFY].
-- **Retesting** — subsection 6.7 [VERIFY].
+- **Visual examination of the welder's test weld** — subsection 6.4.
+- **Destructive testing of the welder's test weld** — subsection 6.5.
+- **Nondestructive testing (NDT), butt welds only** — subsection 6.6.
+- **Retesting** — subsection 6.7.
 
 **why it matters.** A scenario that names a welder by role ("a welder is being qualified to
 weld on multiple diameters from a single test") is a Section 6 lookup, not a Section 5
@@ -4360,27 +4383,27 @@ Section 6.
 
 ## 13.4 Inspection, Acceptance, and NDT Procedures — Sections 8, 9, 11
 
-**Inspection and Testing of Production Welds — Section 8 [VERIFY].** Who has the right to
+**Inspection and Testing of Production Welds — Section 8.** Who has the right to
 inspect, what methods are used, and how inspection and NDT personnel themselves are
 qualified/certified all live here — subsections for rights of inspection, methods of
 inspection, qualification of inspection personnel, and certification of NDT personnel
-[VERIFY]. Section 8 governs the inspection *process and personnel*, not the accept/reject
+. Section 8 governs the inspection *process and personnel*, not the accept/reject
 values themselves.
 
-**Acceptance Standards for NDT — Section 9 [VERIFY].** This is the single most heavily
+**Acceptance Standards for NDT — Section 9.** This is the single most heavily
 tested section on the API 1104 track, because it is where the accept/reject criteria for
-every major NDE method live, one subsection per method [VERIFY]:
+every major NDE method live, one subsection per method:
 
-- **Radiographic testing acceptance** — subsection 9.3 [VERIFY].
-- **Magnetic particle testing acceptance** — subsection 9.4 [VERIFY].
-- **Liquid penetrant testing acceptance** — subsection 9.5 [VERIFY].
-- **Ultrasonic testing acceptance** — subsection 9.6 [VERIFY].
-- **Visual acceptance standards for undercutting** — subsection 9.7 [VERIFY], paired with a
-  table of maximum undercut dimensions [VERIFY].
+- **Radiographic testing acceptance** — subsection 9.3.
+- **Magnetic particle testing acceptance** — subsection 9.4.
+- **Liquid penetrant testing acceptance** — subsection 9.5.
+- **Ultrasonic testing acceptance** — subsection 9.6.
+- **Visual acceptance standards for undercutting** — subsection 9.7, paired with a
+  table of maximum undercut dimensions.
 
-**Procedures for NDT — Section 11 [VERIFY].** A separate section, positioned after Repair
+**Procedures for NDT — Section 11.** A separate section, positioned after Repair
 (Section 10), covers *how each NDE method is technically performed* — radiographic,
-magnetic particle, liquid penetrant, and ultrasonic test methods [VERIFY] — as distinct from
+magnetic particle, liquid penetrant, and ultrasonic test methods — as distinct from
 Section 9's accept/reject values for the results those methods produce.
 
 **why it matters.** Chapter 14 goes deep on exactly this cluster, because it is where the
@@ -4392,22 +4415,22 @@ This section only establishes the addresses.
 
 ## 13.5 Repair, Mechanized Welding, and Automatic Welding — Sections 10, 12, 13
 
-**Repair and Removal of Weld Defects — Section 10 [VERIFY].** A self-contained section
+**Repair and Removal of Weld Defects — Section 10.** A self-contained section
 covering authorization for repair, repair procedure, repair welder qualification,
 supervision, and the repair section's own acceptance criteria — separate from Section 9's
-original production-weld acceptance criteria [VERIFY].
+original production-weld acceptance criteria.
 
-**Mechanized Welding with Filler Metal Additions — Section 12 [VERIFY].** A parallel track
+**Mechanized Welding with Filler Metal Additions — Section 12.** A parallel track
 to Section 5, but for mechanized (rather than manual/semiautomatic) welding that still adds
 filler metal — with its own procedure qualification, its own essential variables
 subsection, and its own equipment/operator qualification subsection, all inside Section 12
-rather than folded into Section 5 or Section 6 [VERIFY].
+rather than folded into Section 5 or Section 6.
 
-**Automatic Welding Without Filler Metal Additions — Section 13 [VERIFY].** A further
+**Automatic Welding Without Filler Metal Additions — Section 13.** A further
 parallel track — for automatic welding processes (such as flash-butt welding) that join
 metal without adding filler — with its own procedure qualification, essential variables,
 and equipment/operator qualification subsections, again self-contained inside Section 13
-rather than scattered into the general sections [VERIFY].
+rather than scattered into the general sections.
 
 **on the test.** A scenario naming "mechanized" or "automatic" welding is a signal to leave
 Sections 5/6 and check Sections 12/13 instead, even when the underlying question type
@@ -4421,26 +4444,26 @@ parallel track — don't go looking for them inside Section 5 or Section 6.**
 
 **what it is.** Past Section 13, API 1104 carries three lettered annexes, and — unlike AWS
 D1.1's mixed normative/informative annex set — all three are labeled normative in a recent
-edition [VERIFY]:
+edition:
 
-- **Annex A (normative) — Alternative Acceptance Standards for Girth Welds** [VERIFY]. This
+- **Annex A (normative) — Alternative Acceptance Standards for Girth Welds**. This
   is the fitness-for-service branch: a route for evaluating girth-weld imperfections against
   engineering-critical-assessment-based limits instead of Section 9's standard
   workmanship-based limits, available only when the governing project specification and
-  supporting procedures meet this annex's own stated prerequisites [VERIFY]. Chapter 14
+  supporting procedures meet this annex's own stated prerequisites. Chapter 14
   covers this branch as a dedicated trap.
-- **Annex B (normative) — In-service Welding** [VERIFY]. Provisions specific to welding
+- **Annex B (normative) — In-service Welding**. Provisions specific to welding
   performed on a pipeline or facility that remains in service — as distinct from new
   construction covered by the numbered sections — live here, with their own qualification
-  test specimen tables [VERIFY].
+  test specimen tables.
 - **Annex C (normative) — Requests for Interpretation and Request for Revision to the
-  Document** [VERIFY]. An administrative annex covering how a user submits an interpretation
+  Document**. An administrative annex covering how a user submits an interpretation
   or revision request to the code body, not a technical welding annex.
 
 **why it matters.** A candidate carrying a D1.1-trained habit of treating "annex" as a
 signal to check normative-versus-informative status should still check the label every
 time — but should not assume API 1104 mirrors D1.1's mix. In a recent edition, none of API
-1104's three lettered annexes is informative [VERIFY]; all carry binding content once their
+1104's three lettered annexes is informative; all carry binding content once their
 own applicability conditions are met.
 
 **on the test.** Before relying on annex content, confirm two things: (1) which annex letter
@@ -4459,12 +4482,12 @@ but Annex A still has to be switched on by the scenario, not assumed.**
 1104 as a whole. Where do you look first?
 A. Section 4, Specifications  
 B. Section 6, Qualification of Welders  
-C. Section 1, Scope [VERIFY]  
+C. Section 1, Scope  
 D. Annex C, Requests for Interpretation  
 
 **Q2.** A scenario requires confirming which other standards API 1104 points to for  
 supporting requirements. Which section is built for that lookup?
-A. Section 2, Normative References [VERIFY]  
+A. Section 2, Normative References  
 B. Section 3, Terms, Definitions, Acronyms, and Abbreviations  
 C. Section 9, Acceptance Standards for NDT  
 D. Section 11, Procedures for NDT  
@@ -4472,7 +4495,7 @@ D. Section 11, Procedures for NDT
 **Q3.** A scenario requires confirming the meaning of a specific weld-related acronym used  
 elsewhere in the code. Which section is the correct target?
 A. Section 1, Scope  
-B. Section 3, Terms, Definitions, Acronyms, and Abbreviations [VERIFY]  
+B. Section 3, Terms, Definitions, Acronyms, and Abbreviations  
 C. Section 7, Design and Preparation of a Joint for Production Welding  
 D. Section 12, Mechanized Welding with Filler Metal Additions  
 
@@ -4481,25 +4504,25 @@ satisfied before any procedure qualification work begins. Which section applies?
 A. Section 8, Inspection and Testing of Production Welds  
 B. Section 5, Qualification of Welding Procedures with Filler Metal Additions  
 C. Section 10, Repair and Removal of Weld Defects  
-D. Section 4, Specifications [VERIFY]  
+D. Section 4, Specifications  
 
 **Q5.** A scenario describes a manual welding procedure being qualified by test, with  
 filler metal added. Which section governs?
 A. Section 6, Qualification of Welders  
 B. Section 13, Automatic Welding Without Filler Metal Additions  
 C. Section 12, Mechanized Welding with Filler Metal Additions  
-D. Section 5, Qualification of Welding Procedures with Filler Metal Additions [VERIFY]  
+D. Section 5, Qualification of Welding Procedures with Filler Metal Additions  
 
 **Q6.** A candidate needs to locate the sample Welding Procedure Specification form itself.  
 Which subsection and figure are the correct targets?
 A. Subsection 6.4 and Figure 12  
 B. Subsection 9.3 and Figure 13  
-C. Subsection 5.3 and Figure 1 [VERIFY]  
+C. Subsection 5.3 and Figure 1  
 D. Subsection 7.11 and Figure 8  
 
 **Q7.** A scenario asks where the essential variables governing a manual/semiautomatic  
 procedure qualification are located. Which subsection is correct?
-A. Subsection 5.4 [VERIFY]  
+A. Subsection 5.4  
 B. Subsection 6.6  
 C. Subsection 9.6  
 D. Subsection 13.5  
@@ -4507,7 +4530,7 @@ D. Subsection 13.5
 **Q8.** A welder has just completed a test and the results must be checked to confirm the  
 welder (not the procedure) is qualified. Which section governs this check?
 A. Section 5, Qualification of Welding Procedures with Filler Metal Additions  
-B. Section 6, Qualification of Welders [VERIFY]  
+B. Section 6, Qualification of Welders  
 C. Section 10, Repair and Removal of Weld Defects  
 D. Section 4, Specifications  
 
@@ -4515,7 +4538,7 @@ D. Section 4, Specifications
 combinations from a single test. Which subsection is the correct target?
 A. Subsection 6.2, Single Qualification  
 B. Subsection 5.4, Essential Variables  
-C. Subsection 6.3, Multiple Qualification [VERIFY]  
+C. Subsection 6.3, Multiple Qualification  
 D. Subsection 9.7, Visual Acceptance Standards for Undercutting  
 
 **Q10.** A scenario describes fit-up, alignment, and joint preparation being applied to a  
@@ -4524,12 +4547,12 @@ target?
 A. Section 5, Qualification of Welding Procedures with Filler Metal Additions  
 B. Section 6, Qualification of Welders  
 C. Section 12, Mechanized Welding with Filler Metal Additions  
-D. Section 7, Design and Preparation of a Joint for Production Welding [VERIFY]  
+D. Section 7, Design and Preparation of a Joint for Production Welding  
 
 **Q11.** Within Section 7, where does the preheat and PWHT subsection sit relative to the  
 other production joint topics?
 A. First, before alignment  
-B. At the end of the section's subsection run [VERIFY]  
+B. At the end of the section's subsection run  
 C. It is not part of Section 7 at all  
 D. In the middle, directly after bevel  
 
@@ -4538,19 +4561,19 @@ section is the correct target?
 A. Section 9, Acceptance Standards for NDT  
 B. Section 6, Qualification of Welders  
 C. Section 11, Procedures for NDT  
-D. Section 8, Inspection and Testing of Production Welds [VERIFY]  
+D. Section 8, Inspection and Testing of Production Welds  
 
 **Q13.** A candidate needs the accept/reject values applied to a completed production  
 weld's test results. Which section houses those values?
 A. Section 8, Inspection and Testing of Production Welds  
 B. Section 11, Procedures for NDT  
-C. Section 9, Acceptance Standards for NDT [VERIFY]  
+C. Section 9, Acceptance Standards for NDT  
 D. Section 7, Design and Preparation of a Joint for Production Welding  
 
 **Q14.** Where does the acceptance standard for a radiographic test of a production weld  
 live?
 A. Subsection 9.6, Ultrasonic Testing  
-B. Subsection 9.3, Radiographic Testing [VERIFY]  
+B. Subsection 9.3, Radiographic Testing  
 C. Subsection 11.1, Radiographic Test Methods  
 D. Subsection 6.6, Nondestructive Testing  
 
@@ -4559,11 +4582,11 @@ Which subsection and supporting table are correct?
 A. Subsection 9.4 and its magnetic particle table  
 B. Subsection 6.5 and its destructive-test table  
 C. Subsection 5.4 and its essential-variables table  
-D. Subsection 9.7 and its undercut dimensions table [VERIFY]  
+D. Subsection 9.7 and its undercut dimensions table  
 
 **Q16.** A scenario supplies an ultrasonic scan reading on a production weld and asks for  
 an accept/reject call. Which subsection is correct?
-A. Subsection 9.6, Ultrasonic Testing [VERIFY]  
+A. Subsection 9.6, Ultrasonic Testing  
 B. Subsection 11.4, Ultrasonic Test Methods  
 C. Subsection 9.3, Radiographic Testing  
 D. Subsection 6.6, Nondestructive Testing  
@@ -4573,7 +4596,7 @@ whether a given reading is acceptable. Which section is the correct target inste
 Section 9?
 A. Section 8, Inspection and Testing of Production Welds  
 B. Section 6, Qualification of Welders  
-C. Section 11, Procedures for NDT [VERIFY]  
+C. Section 11, Procedures for NDT  
 D. Section 10, Repair and Removal of Weld Defects  
 
 **Q18.** A scenario describes a defect found in a production weld that must be  
@@ -4581,11 +4604,11 @@ authorized, repaired, and re-tested. Which section is the correct target?
 A. Section 9, Acceptance Standards for NDT  
 B. Section 7, Design and Preparation of a Joint for Production Welding  
 C. Section 5, Qualification of Welding Procedures with Filler Metal Additions  
-D. Section 10, Repair and Removal of Weld Defects [VERIFY]  
+D. Section 10, Repair and Removal of Weld Defects  
 
 **Q19.** Within Section 10, where does the acceptance criteria specific to a repaired weld  
 live, relative to Section 9's original production-weld acceptance criteria?
-A. In its own subsection inside Section 10, separate from Section 9 [VERIFY]  
+A. In its own subsection inside Section 10, separate from Section 9  
 B. Nowhere; repaired welds use Section 9 exclusively with no separate subsection  
 C. Inside Section 9 itself, as a sub-note  
 D. Inside Annex C  
@@ -4594,12 +4617,12 @@ D. Inside Annex C
 and asks which section governs its procedure qualification. Which section applies?
 A. Section 5, Qualification of Welding Procedures with Filler Metal Additions  
 B. Section 13, Automatic Welding Without Filler Metal Additions  
-C. Section 12, Mechanized Welding with Filler Metal Additions [VERIFY]  
+C. Section 12, Mechanized Welding with Filler Metal Additions  
 D. Section 6, Qualification of Welders  
 
 **Q21.** A scenario describes a flash-butt welding process that joins metal without adding  
 filler, and asks which section governs its procedure qualification. Which section applies?
-A. Section 13, Automatic Welding Without Filler Metal Additions [VERIFY]  
+A. Section 13, Automatic Welding Without Filler Metal Additions  
 B. Section 5, Qualification of Welding Procedures with Filler Metal Additions  
 C. Section 12, Mechanized Welding with Filler Metal Additions  
 D. Section 7, Design and Preparation of a Joint for Production Welding  
@@ -4608,7 +4631,7 @@ D. Section 7, Design and Preparation of a Joint for Production Welding
 to study?
 A. It has no relevance; every code takes the same time to search regardless of length  
 B. A shorter, more compact document is one real reason many candidates favor it for a  
-   timed, navigation-based exam [VERIFY]
+   timed, navigation-based exam 
 C. Page count determines the passing score  
 D. Longer codes are always faster to search under a clock  
 
@@ -4618,13 +4641,13 @@ engineering critical assessment. Which annex is the correct target?
 A. Annex B, In-service Welding  
 B. Annex C, Requests for Interpretation  
 C. Section 9, Acceptance Standards for NDT, exclusively  
-D. Annex A, Alternative Acceptance Standards for Girth Welds [VERIFY]  
+D. Annex A, Alternative Acceptance Standards for Girth Welds  
 
 **Q24.** A scenario describes welding performed on a pipeline segment that remains in  
 service throughout the work, rather than new construction. Which annex is the correct
 target?
 A. Annex A, Alternative Acceptance Standards for Girth Welds  
-B. Annex B, In-service Welding [VERIFY]  
+B. Annex B, In-service Welding  
 C. Section 7, Design and Preparation of a Joint for Production Welding, exclusively  
 D. Annex C, Requests for Interpretation  
 
@@ -4632,12 +4655,12 @@ D. Annex C, Requests for Interpretation
 revise a specific provision. Which annex is the correct target?
 A. Annex A, Alternative Acceptance Standards for Girth Welds  
 B. Annex B, In-service Welding  
-C. Annex C, Requests for Interpretation and Request for Revision to the Document [VERIFY]  
+C. Annex C, Requests for Interpretation and Request for Revision to the Document  
 D. Section 2, Normative References  
 
 **Q26.** What do all three of API 1104's lettered annexes share, in a recent edition, that  
 differs from how AWS D1.1 organizes its own annex set?
-A. All three are labeled normative, with no informative annex in the set [VERIFY]  
+A. All three are labeled normative, with no informative annex in the set  
 B. All three are labeled informative  
 C. None of the three carry any binding content  
 D. Each annex duplicates a numbered section exactly  
@@ -4648,7 +4671,7 @@ correct approach?
 A. Assume both drawings share one figure number without checking titles  
 B. Confirm the specific figure title matches "specimen locations" rather than "test jig,"  
    even though both figures sit in the same general qualification-testing neighborhood
-   [VERIFY]
+ 
 C. Use whichever figure number is lower  
 D. Skip the figure and rely on the subsection text alone  
 
@@ -4656,7 +4679,7 @@ D. Skip the figure and rely on the subsection text alone
 numbered simply "Table 4," with no section prefix in front of the number. What does this
 indicate about API 1104's table numbering?
 A. Table numbers run sequentially through the whole document rather than being prefixed by  
-   section number [VERIFY]
+   section number 
 B. The table must belong to Section 4 specifically  
 C. This is a misprint; all API 1104 tables carry section prefixes  
 D. The table is actually part of an annex, not a numbered section  
@@ -4665,53 +4688,51 @@ D. The table is actually part of an annex, not a numbered section
 welder is now qualified for. Which section governs this specific check?
 A. Section 5, Qualification of Welding Procedures with Filler Metal Additions  
 B. Section 9, Acceptance Standards for NDT  
-C. Section 6, Qualification of Welders [VERIFY]  
+C. Section 6, Qualification of Welders  
 D. Section 11, Procedures for NDT  
 
-**Q30.** What is the primary reason this chapter presents section, subsection, table,  
-figure, and annex numbers as `[VERIFY]`-tagged facts rather than fixed, unqualified
-numbers?
+**Q30.** Why should you confirm every section, subsection, table, figure, and annex number in this chapter against your own copy of the code rather than treating it as fixed?  
 A. Because API never revises its numbering between editions  
 B. Because Part C never actually requires knowing section numbers  
 C. Because the numbers in this chapter are entirely invented for teaching purposes  
 D. Because section, subsection, table, figure, and annex numbers are real, code-sourced  
    facts that can shift between editions and must be confirmed by the reader against their
-   own current code copy before being relied on [VERIFY]
+   own current code copy before being relied on 
 
 <div class="pagebreak"></div>
 
 ### Answer key
 
-**Q1: C** — Section 1 (Scope) defines API 1104's scope and applicability [VERIFY].  
-**Q2: A** — Section 2 (Normative References) is the dedicated references section [VERIFY].  
-**Q3: B** — Section 3 (Terms, Definitions, Acronyms, and Abbreviations) is the dedicated definitions/acronyms section [VERIFY].  
-**Q4: D** — Section 4 (Specifications) covers baseline equipment and material requirements before qualification work begins [VERIFY].  
-**Q5: D** — Section 5 (Qualification of Welding Procedures with Filler Metal Additions) governs manual/semiautomatic procedure qualification by test [VERIFY].  
-**Q6: C** — The sample Welding Procedure Specification form is shown at subsection 5.3, Figure 1 [VERIFY].  
-**Q7: A** — Essential variables for manual/semiautomatic procedure qualification are at subsection 5.4 [VERIFY].  
-**Q8: B** — Section 6 (Qualification of Welders) governs checking a completed welder qualification test [VERIFY].  
-**Q9: C** — Multiple qualification (a welder qualifying multiple combinations from one test) is at subsection 6.3 [VERIFY].  
-**Q10: D** — Section 7 (Design and Preparation of a Joint for Production Welding) governs production-joint fit-up and preparation once the procedure is already qualified [VERIFY].  
-**Q11: B** — Preheat and PWHT sits at the end of Section 7's subsection run [VERIFY].  
-**Q12: D** — Section 8 (Inspection and Testing of Production Welds) covers rights of inspection [VERIFY].  
-**Q13: C** — Section 9 (Acceptance Standards for NDT) houses the accept/reject values for production weld test results [VERIFY].  
-**Q14: B** — Radiographic testing acceptance for a production weld is at subsection 9.3 [VERIFY].  
-**Q15: D** — Undercut dimensions are governed by subsection 9.7 and its supporting maximum-undercut table [VERIFY].  
-**Q16: A** — Ultrasonic testing acceptance for a production weld is at subsection 9.6 [VERIFY].  
-**Q17: C** — Section 11 (Procedures for NDT) covers how each NDE method is technically performed, separate from Section 9's accept/reject values [VERIFY].  
-**Q18: D** — Section 10 (Repair and Removal of Weld Defects) governs authorization, repair, and re-testing of a defect [VERIFY].  
-**Q19: A** — Section 10 carries its own repair-specific acceptance criteria in a subsection separate from Section 9's original production-weld criteria [VERIFY].  
-**Q20: C** — Section 12 (Mechanized Welding with Filler Metal Additions) governs procedure qualification for mechanized welding that still adds filler metal [VERIFY].  
-**Q21: A** — Section 13 (Automatic Welding Without Filler Metal Additions) governs procedure qualification for a filler-free automatic process such as flash-butt welding [VERIFY].  
-**Q22: B** — A more compact document is one real, practical reason many candidates favor API 1104 for a timed, navigation-based Part C exam [VERIFY].  
-**Q23: D** — Annex A (Alternative Acceptance Standards for Girth Welds) is the fitness-for-service/engineering-critical-assessment branch [VERIFY].  
-**Q24: B** — Annex B (In-service Welding) governs welding performed on a pipeline or facility that remains in service [VERIFY].  
-**Q25: C** — Annex C (Requests for Interpretation and Request for Revision to the Document) is the administrative annex for interpretation/revision requests [VERIFY].  
-**Q26: A** — In a recent edition, all three of API 1104's lettered annexes are labeled normative, unlike AWS D1.1's mixed normative/informative annex set [VERIFY].  
-**Q27: B** — Confirming the specific figure title, not just the general qualification-testing neighborhood, is the correct way to distinguish two nearby figures [VERIFY].  
-**Q28: A** — API 1104 tables number sequentially through the document rather than carrying a section-number prefix [VERIFY].  
-**Q29: C** — Section 6 (Qualification of Welders) governs checking a welder's qualification test result against the range it qualifies the welder for [VERIFY].  
-**Q30: D** — Section, subsection, table, figure, and annex numbers are real facts sourced from the code itself, subject to revision between editions, so this chapter tags each one for reader confirmation against their own current copy rather than presenting it as a fixed, unqualified number [VERIFY].  
+**Q1: C** — Section 1 (Scope) defines API 1104's scope and applicability.  
+**Q2: A** — Section 2 (Normative References) is the dedicated references section.  
+**Q3: B** — Section 3 (Terms, Definitions, Acronyms, and Abbreviations) is the dedicated definitions/acronyms section.  
+**Q4: D** — Section 4 (Specifications) covers baseline equipment and material requirements before qualification work begins.  
+**Q5: D** — Section 5 (Qualification of Welding Procedures with Filler Metal Additions) governs manual/semiautomatic procedure qualification by test.  
+**Q6: C** — The sample Welding Procedure Specification form is shown at subsection 5.3, Figure 1.  
+**Q7: A** — Essential variables for manual/semiautomatic procedure qualification are at subsection 5.4.  
+**Q8: B** — Section 6 (Qualification of Welders) governs checking a completed welder qualification test.  
+**Q9: C** — Multiple qualification (a welder qualifying multiple combinations from one test) is at subsection 6.3.  
+**Q10: D** — Section 7 (Design and Preparation of a Joint for Production Welding) governs production-joint fit-up and preparation once the procedure is already qualified.  
+**Q11: B** — Preheat and PWHT sits at the end of Section 7's subsection run.  
+**Q12: D** — Section 8 (Inspection and Testing of Production Welds) covers rights of inspection.  
+**Q13: C** — Section 9 (Acceptance Standards for NDT) houses the accept/reject values for production weld test results.  
+**Q14: B** — Radiographic testing acceptance for a production weld is at subsection 9.3.  
+**Q15: D** — Undercut dimensions are governed by subsection 9.7 and its supporting maximum-undercut table.  
+**Q16: A** — Ultrasonic testing acceptance for a production weld is at subsection 9.6.  
+**Q17: C** — Section 11 (Procedures for NDT) covers how each NDE method is technically performed, separate from Section 9's accept/reject values.  
+**Q18: D** — Section 10 (Repair and Removal of Weld Defects) governs authorization, repair, and re-testing of a defect.  
+**Q19: A** — Section 10 carries its own repair-specific acceptance criteria in a subsection separate from Section 9's original production-weld criteria.  
+**Q20: C** — Section 12 (Mechanized Welding with Filler Metal Additions) governs procedure qualification for mechanized welding that still adds filler metal.  
+**Q21: A** — Section 13 (Automatic Welding Without Filler Metal Additions) governs procedure qualification for a filler-free automatic process such as flash-butt welding.  
+**Q22: B** — A more compact document is one real, practical reason many candidates favor API 1104 for a timed, navigation-based Part C exam.  
+**Q23: D** — Annex A (Alternative Acceptance Standards for Girth Welds) is the fitness-for-service/engineering-critical-assessment branch.  
+**Q24: B** — Annex B (In-service Welding) governs welding performed on a pipeline or facility that remains in service.  
+**Q25: C** — Annex C (Requests for Interpretation and Request for Revision to the Document) is the administrative annex for interpretation/revision requests.  
+**Q26: A** — In a recent edition, all three of API 1104's lettered annexes are labeled normative, unlike AWS D1.1's mixed normative/informative annex set.  
+**Q27: B** — Confirming the specific figure title, not just the general qualification-testing neighborhood, is the correct way to distinguish two nearby figures.  
+**Q28: A** — API 1104 tables number sequentially through the document rather than carrying a section-number prefix.  
+**Q29: C** — Section 6 (Qualification of Welders) governs checking a welder's qualification test result against the range it qualifies the welder for.  
+**Q30: D** — Section, subsection, table, figure, and annex numbers are real facts sourced from the code itself, subject to revision between editions, so this chapter tags each one for reader confirmation against their own current copy rather than presenting it as a fixed, unqualified number.  
 
 
 
@@ -4723,8 +4744,7 @@ share of every API 1104 Part C exam — plus the specific ways candidates lose p
 those exact lookups even when they land on the right general section.
 
 As in every chapter in this track: nothing here states what a section, table, or figure
-*says*. Every entry states where it *lives* and how to *get there fast*, and every real
-location fact carries a `[VERIFY]` tag for confirmation against your own current code copy.
+*says*. Every entry states where it *lives* and how to *get there fast*, and every real location fact should be confirmed against your own current code copy.
 
 ## 14.1 The High-Frequency Lookup List
 
@@ -4734,19 +4754,19 @@ value — removes the single biggest source of wasted clock time on the exam.
 
 | # | Navigation target | Location | Path |
 |---|---|---|---|
-| 1 | Radiographic (RT) acceptance | Subsection 9.3 [VERIFY] | Section 9 → acceptance-standards subsections → RT |
-| 2 | Magnetic particle (MT) acceptance | Subsection 9.4 [VERIFY] | Section 9 → acceptance-standards subsections → MT |
-| 3 | Liquid penetrant (PT) acceptance | Subsection 9.5 [VERIFY] | Section 9 → acceptance-standards subsections → PT |
-| 4 | Ultrasonic (UT) acceptance | Subsection 9.6 [VERIFY] | Section 9 → acceptance-standards subsections → UT |
-| 5 | Visual acceptance — undercutting | Subsection 9.7 + undercut dimensions table, Table 4 [VERIFY] | Section 9 → acceptance-standards subsections → visual/undercut |
-| 6 | Essential variables, manual/semiautomatic procedure | Subsection 5.4 [VERIFY] | Section 5 → procedure qualification → essential variables |
-| 7 | Essential variables, mechanized procedure | Subsection 12.5 [VERIFY] | Section 12 → procedure qualification → essential variables |
-| 8 | Essential variables, automatic procedure (no filler) | Subsection 13.5 [VERIFY] | Section 13 → procedure qualification → essential variables |
-| 9 | Welder qualification range/records | Section 6 [VERIFY] | Section 6 → single/multiple qualification |
-| 10 | Repair procedure qualification specimen counts | Table 5 [VERIFY] | Section 10 → repair procedure qualification → specimen table |
-| 11 | Repair weld maximum hardness values | Table 6 [VERIFY] | Section 10 → repair procedure qualification → hardness table |
-| 12 | Filler metal / base metal compatibility groups | Table 1, Filler Metal Groups [VERIFY] | Flat, sequential table numbering — confirm by table title, not by guessing a section from the number |
-| 13 | Test specimen counts, automatic/flash welding qualification | Table 10, Type and Number of Test Specimens (Flash Weld Only) [VERIFY] | Section 13 → procedure qualification → specimen table |
+| 1 | Radiographic (RT) acceptance | Subsection 9.3 | Section 9 → acceptance-standards subsections → RT |
+| 2 | Magnetic particle (MT) acceptance | Subsection 9.4 | Section 9 → acceptance-standards subsections → MT |
+| 3 | Liquid penetrant (PT) acceptance | Subsection 9.5 | Section 9 → acceptance-standards subsections → PT |
+| 4 | Ultrasonic (UT) acceptance | Subsection 9.6 | Section 9 → acceptance-standards subsections → UT |
+| 5 | Visual acceptance — undercutting | Subsection 9.7 + undercut dimensions table, Table 4 | Section 9 → acceptance-standards subsections → visual/undercut |
+| 6 | Essential variables, manual/semiautomatic procedure | Subsection 5.4 | Section 5 → procedure qualification → essential variables |
+| 7 | Essential variables, mechanized procedure | Subsection 12.5 | Section 12 → procedure qualification → essential variables |
+| 8 | Essential variables, automatic procedure (no filler) | Subsection 13.5 | Section 13 → procedure qualification → essential variables |
+| 9 | Welder qualification range/records | Section 6 | Section 6 → single/multiple qualification |
+| 10 | Repair procedure qualification specimen counts | Table 5 | Section 10 → repair procedure qualification → specimen table |
+| 11 | Repair weld maximum hardness values | Table 6 | Section 10 → repair procedure qualification → hardness table |
+| 12 | Filler metal / base metal compatibility groups | Table 1, Filler Metal Groups | Flat, sequential table numbering — confirm by table title, not by guessing a section from the number |
+| 13 | Test specimen counts, automatic/flash welding qualification | Table 10, Type and Number of Test Specimens (Flash Weld Only) | Section 13 → procedure qualification → specimen table |
 
 **why it matters.** These thirteen targets alone cover the pass/fail decision across every
 major NDE method (items 1-5), the process-setup decision across every welding process type
@@ -4767,21 +4787,21 @@ welder, then repair's own specimen and hardness tables.**
 
 - API 1104 keeps separate reference tables for ASTM-based and ISO-based wire-type image
   quality indicators (IQI), so a radiographic setup must be matched to whichever wire-type
-  standard the scenario specifies before either table is read [VERIFY].
+  standard the scenario specifies before either table is read.
 - The sample Welding Procedure Specification form shown at subsection 5.3, Figure 1 (see
   Chapter 13) illustrates a usable layout only — the binding content requirements for a WPS
-  live in Section 5's own subsection text, not in the sample form itself [VERIFY].
+  live in Section 5's own subsection text, not in the sample form itself.
 - Section 5's procedure-qualification testing subsections carry more than one figure,
   including a guided-bend test jig drawing and a separate test-specimen-location drawing, so
   confirming the exact figure title — not just its general neighborhood — is required before
-  relying on either one [VERIFY].
+  relying on either one.
 
 ## 14.2 Trap: Wrong Section (Accept/Reject vs. How-To vs. Who-Can-Inspect)
 
 **what it is.** Three sections sit close together in subject matter — Section 8
 (inspection process and personnel), Section 9 (accept/reject values), and Section 11
 (how an NDE method is technically performed) — and a candidate who lands in the right
-general neighborhood can still open the wrong one of the three [VERIFY].
+general neighborhood can still open the wrong one of the three.
 
 **why it matters.** All three produce real, correctly-worded content about NDT. Nothing
 about the process signals an error — the candidate just answers a question about
@@ -4792,14 +4812,14 @@ inspection rights when the scenario asked about an accept/reject value, or vice 
 - **Section 9 (accept/reject values) swapped for Section 11 (how the test method is run)**
   — a scenario about how a radiograph is technically produced is a Section 11 lookup; a
   scenario about whether a radiograph's indication is acceptable is a Section 9 lookup
-  [VERIFY].
+.
 - **Section 8 (who may inspect, and how inspection personnel are qualified) swapped for
   Section 9 (whether a specific result passes)** — a scenario asking who holds the right to
   reject a weld is Section 8; a scenario asking whether a specific indication is within
-  limits is Section 9 [VERIFY].
+  limits is Section 9.
 - **Section 6 (qualifying the welder) swapped for Section 12's own equipment/operator
   qualification subsection** when the scenario actually names a mechanized process — covered
-  further in 14.5 [VERIFY].
+  further in 14.5.
 
 **memory hook.** **Section 8 is who and how-qualified. Section 9 is pass or fail. Section 11
 is the technical how-to. Don't let "NDT" alone send you to the wrong one of the three.**
@@ -4810,14 +4830,14 @@ is the technical how-to. Don't let "NDT" alone send you to the wrong one of the 
 model into an API 1104 exam and misapply it. Two specific differences matter most:
 
 - API 1104's numbered top-level divisions are called **Sections**, while AWS D1.1's are
-  called **Clauses** [VERIFY]. This is a labeling difference, not just a synonym — a
+  called **Clauses**. This is a labeling difference, not just a synonym — a
   candidate reading Section 9 on an API 1104 tab and expecting the content of D1.1's Clause
-  9 (Stud Welding, in the D1.1 numbering this book uses [VERIFY]) will be looking at an
+  9 (Stud Welding, in the D1.1 numbering this book uses) will be looking at an
   entirely unrelated topic.
 - API 1104's tables and figures are numbered **sequentially through the whole document**
   (Table 1, Table 2 ... Table 10, then Annex-prefixed A.1, A.2 ...), rather than
   **section-prefixed** the way AWS D1.1 numbers its own tables (Table 5.8, Table 8.1)
-  [VERIFY]. A candidate expecting every API 1104 table number to start with its section
+. A candidate expecting every API 1104 table number to start with its section
   number, out of D1.1 habit, will misjudge which section a bare "Table 4" or "Table 6"
   belongs to without checking the surrounding text.
 
@@ -4837,21 +4857,21 @@ book — the number alone won't tell you the section.**
 **what it is.** API 1104 has a real, well-established branch that AWS D1.1's Part C track
 does not: an alternative to the standard workmanship-based acceptance criteria in Section
 9, found in Annex A, based on an engineering critical assessment (ECA) using
-fracture-mechanics data such as CTOD test results [VERIFY]. This is the code's
+fracture-mechanics data such as CTOD test results. This is the code's
 fitness-for-service route — larger imperfections can be judged acceptable than Section 9's
 standard limits would allow, provided the annex's own prerequisites are actually satisfied
-[VERIFY].
+.
 
 **why it matters.** Two opposite mistakes are both common:
 
 - **Defaulting to Section 9 when the scenario has already established an ECA basis** — a
   scenario that mentions fracture-mechanics data, CTOD results, or an engineering critical
   assessment performed for the project is signaling Annex A, not the standard Section 9
-  criteria [VERIFY].
+  criteria.
 - **Assuming Annex A applies automatically to any girth weld** — Annex A only applies when
   the governing project specification and the qualified procedures/inspection method meet
   the annex's own stated prerequisites; a scenario that does not establish those
-  prerequisites should stay on Section 9's standard criteria [VERIFY].
+  prerequisites should stay on Section 9's standard criteria.
 
 **on the test.** Read for two signals before choosing a branch: (1) does the scenario name
 an engineering critical assessment, fracture mechanics, or CTOD data at all, and (2) does
@@ -4865,7 +4885,7 @@ scenario, not assumed for every girth weld.**
 
 **what it is.** Three separate, self-contained tracks exist for three different welding
 process categories — Section 5 (manual/semiautomatic, with filler metal), Section 12
-(mechanized, with filler metal), and Section 13 (automatic, without filler metal) [VERIFY].
+(mechanized, with filler metal), and Section 13 (automatic, without filler metal).
 Each has its own procedure qualification, essential variables subsection, and
 equipment/operator qualification approach. Applying one track's provisions to a scenario
 that actually names a different process category is a real trap.
@@ -4876,8 +4896,8 @@ process name in the scenario is what tells you which section to open.
 
 **on the test.** A scenario naming "mechanized" welding routes to Section 12, including its
 own equipment/operator qualification subsection, rather than to Section 6's general welder
-qualification provisions [VERIFY]. A scenario naming an automatic, filler-free process
-(such as flash-butt welding) routes to Section 13 [VERIFY]. Neither substitutes for Section
+qualification provisions. A scenario naming an automatic, filler-free process
+(such as flash-butt welding) routes to Section 13. Neither substitutes for Section
 5's manual/semiautomatic provisions, and Section 5's provisions do not substitute for
 either of them.
 
@@ -4890,7 +4910,7 @@ is Section 13 — match the process word in the scenario to its own section, eve
 
 **what it is.** API 1104 has been revised and reissued across multiple editions, and, like
 AWS D1.1, its section and subsection numbers are not guaranteed to be identical from one
-edition to the next [VERIFY]. A candidate carrying a section number from an old prep sheet,
+edition to the next. A candidate carrying a section number from an old prep sheet,
 an old instructor's notes, or a borrowed codebook may be relying on a number that has since
 shifted.
 
@@ -4915,7 +4935,7 @@ but keep the name, exactly like D1.1.**
 **Q1.** A scenario describes a radiograph of a production girth weld and asks whether an  
 indication is acceptable. What is the fastest correct lookup path?
 A. Section 11 → Radiographic Test Methods  
-B. Section 9 → acceptance-standards subsections → Radiographic Testing, subsection 9.3 [VERIFY]  
+B. Section 9 → acceptance-standards subsections → Radiographic Testing, subsection 9.3  
 C. Section 8 → Rights of Inspection  
 D. Section 6 → Qualification of Welders  
 
@@ -4924,11 +4944,11 @@ for an accept/reject call. What is the fastest correct lookup path?
 A. Section 9 → acceptance-standards subsections → Ultrasonic Testing  
 B. Section 11 → Magnetic Particle Test Method  
 C. Section 8 → Methods of Inspection  
-D. Section 9 → acceptance-standards subsections → Magnetic Particle Testing, subsection 9.4 [VERIFY]  
+D. Section 9 → acceptance-standards subsections → Magnetic Particle Testing, subsection 9.4  
 
 **Q3.** A scenario supplies a liquid penetrant indication and asks whether it is  
 acceptable. What is the fastest correct lookup path?
-A. Section 9 → acceptance-standards subsections → Liquid Penetrant Testing, subsection 9.5 [VERIFY]  
+A. Section 9 → acceptance-standards subsections → Liquid Penetrant Testing, subsection 9.5  
 B. Section 11 → Liquid Penetrant Test Method  
 C. Section 6 → Destructive Testing  
 D. Section 10 → Repair Acceptance Criteria  
@@ -4937,19 +4957,19 @@ D. Section 10 → Repair Acceptance Criteria
 accept/reject call. What is the fastest correct lookup path?
 A. Section 11 → Ultrasonic Test Methods  
 B. Section 9 → acceptance-standards subsections → Radiographic Testing  
-C. Section 9 → acceptance-standards subsections → Ultrasonic Testing, subsection 9.6 [VERIFY]  
+C. Section 9 → acceptance-standards subsections → Ultrasonic Testing, subsection 9.6  
 D. Section 8 → Qualification of Inspection Personnel  
 
 **Q5.** A scenario asks for the maximum allowed undercut dimension on a completed weld.  
 What is the fastest correct lookup path?
 A. Section 9 → acceptance-standards subsections → Radiographic Testing  
-B. Section 9 → acceptance-standards subsections → visual acceptance for undercutting, subsection 9.7 and its dimensions table [VERIFY]  
+B. Section 9 → acceptance-standards subsections → visual acceptance for undercutting, subsection 9.7 and its dimensions table  
 C. Section 7 → Preheat and PWHT  
 D. Section 11 → Radiographic Test Methods  
 
 **Q6.** A scenario asks where the essential variables for a manual, filler-metal WPS  
 qualification are found. What is the fastest correct lookup path?
-A. Section 5 → procedure qualification → essential variables, subsection 5.4 [VERIFY]  
+A. Section 5 → procedure qualification → essential variables, subsection 5.4  
 B. Section 12 → essential variables, subsection 12.5  
 C. Section 6 → single qualification  
 D. Section 13 → essential variables  
@@ -4959,27 +4979,27 @@ variables. What is the fastest correct lookup path?
 A. Section 5 → essential variables, subsection 5.4  
 B. Section 6 → multiple qualification  
 C. Section 13 → essential variables, subsection 13.5  
-D. Section 12 → procedure qualification → essential variables, subsection 12.5 [VERIFY]  
+D. Section 12 → procedure qualification → essential variables, subsection 12.5  
 
 **Q8.** A scenario describes an automatic, filler-free welding procedure (such as  
 flash-butt welding) and asks for its essential variables. What is the fastest correct
 lookup path?
 A. Section 5 → essential variables, subsection 5.4  
 B. Section 12 → essential variables, subsection 12.5  
-C. Section 13 → procedure qualification → essential variables, subsection 13.5 [VERIFY]  
+C. Section 13 → procedure qualification → essential variables, subsection 13.5  
 D. Section 9 → acceptance standards  
 
 **Q9.** A scenario describes a welder qualifying to weld only one specific  
 position/diameter/thickness combination. Which subsection is the correct target?
 A. Subsection 6.3, Multiple Qualification  
-B. Subsection 6.2, Single Qualification [VERIFY]  
+B. Subsection 6.2, Single Qualification  
 C. Subsection 5.4, Essential Variables  
 D. Subsection 12.6, Qualification of Welding Equipment and Operators  
 
 **Q10.** A scenario asks how many test specimens are required per repair type for a repair  
 procedure qualification. What is the fastest correct lookup path?
 A. Section 9 → acceptance standards  
-B. Section 10 → repair procedure qualification → specimen table [VERIFY]  
+B. Section 10 → repair procedure qualification → specimen table  
 C. Section 6 → destructive testing  
 D. Section 5 → testing of welded joints  
 
@@ -4988,19 +5008,19 @@ weld. What is the fastest correct lookup path?
 A. Section 9 → acceptance standards  
 B. Section 6 → destructive testing  
 C. Section 5 → testing of welded joints  
-D. Section 10 → repair procedure qualification → hardness table [VERIFY]  
+D. Section 10 → repair procedure qualification → hardness table  
 
 **Q12.** A scenario asks how a radiographic test should be technically performed  
 (technique, exposure, equipment), not whether a result is acceptable. Which section is the
 correct target?
 A. Section 9, Acceptance Standards for NDT  
 B. Section 8, Inspection and Testing of Production Welds  
-C. Section 11, Procedures for NDT [VERIFY]  
+C. Section 11, Procedures for NDT  
 D. Section 6, Qualification of Welders  
 
 **Q13.** A scenario asks who holds the authority to reject a completed production weld.  
 Which section is the correct target?
-A. Section 8, Inspection and Testing of Production Welds [VERIFY]  
+A. Section 8, Inspection and Testing of Production Welds  
 B. Section 9, Acceptance Standards for NDT  
 C. Section 10, Repair and Removal of Weld Defects  
 D. Section 11, Procedures for NDT  
@@ -5011,12 +5031,12 @@ wrong with this expectation?
 A. Nothing; both codes number identical topics identically  
 B. API 1104 has no Section 9 at all  
 C. This expectation only fails for tubular structures  
-D. API 1104 uses "Sections," AWS D1.1 uses "Clauses," and the two numbering schemes cover unrelated topics at the same number — Section 9 here is Acceptance Standards for NDT, not Stud Welding [VERIFY]  
+D. API 1104 uses "Sections," AWS D1.1 uses "Clauses," and the two numbering schemes cover unrelated topics at the same number — Section 9 here is Acceptance Standards for NDT, not Stud Welding  
 
 **Q15.** A candidate expects every API 1104 table number to begin with its governing  
 section number, the way AWS D1.1 numbers its own tables. What is the correct expectation
 instead?
-A. API 1104 numbers its tables sequentially through the whole document, not prefixed by section number, so a bare "Table 4" must be confirmed against surrounding text rather than assumed to belong to Section 4 [VERIFY]  
+A. API 1104 numbers its tables sequentially through the whole document, not prefixed by section number, so a bare "Table 4" must be confirmed against surrounding text rather than assumed to belong to Section 4  
 B. API 1104 and AWS D1.1 use identical table-numbering conventions  
 C. API 1104 has no numbered tables at all, only figures  
 D. API 1104 only numbers tables inside its annexes  
@@ -5025,13 +5045,13 @@ D. API 1104 only numbers tables inside its annexes
 lettered annexes must be informative. What is the actual situation in a recent edition?
 A. All three annexes are informative  
 B. Only Annex C is informative  
-C. All three lettered annexes are labeled normative, with no informative annex in the current set [VERIFY]  
+C. All three lettered annexes are labeled normative, with no informative annex in the current set  
 D. Annex status alternates by edition on a fixed schedule  
 
 **Q17.** A scenario states that an engineering critical assessment using CTOD  
 fracture-mechanics data has been performed for a girth weld, and that the project
 specification invokes the alternative route. Which annex is the correct target?
-A. Annex A, Alternative Acceptance Standards for Girth Welds [VERIFY]  
+A. Annex A, Alternative Acceptance Standards for Girth Welds  
 B. Annex B, In-service Welding  
 C. Section 9, Acceptance Standards for NDT, exclusively  
 D. Annex C, Requests for Interpretation  
@@ -5042,7 +5062,7 @@ workmanship-based criteria anyway. What is wrong with this?
 A. Nothing; Section 9 always governs regardless of any ECA basis  
 B. Section 9 only applies to repair welds, never to girth welds  
 C. This default is only wrong for mechanized welding  
-D. The scenario has already established the prerequisites for Annex A's alternative route, so defaulting to Section 9's standard criteria skips the branch the scenario is pointing to [VERIFY]  
+D. The scenario has already established the prerequisites for Annex A's alternative route, so defaulting to Section 9's standard criteria skips the branch the scenario is pointing to  
 
 **Q19.** A candidate assumes Annex A's alternative acceptance route applies automatically  
 to any girth weld, without checking whether the project specification and qualified
@@ -5051,20 +5071,20 @@ assumption?
 A. Annex A cannot apply to girth welds under any circumstance  
 B. This assumption is correct; Annex A always overrides Section 9  
 C. Annex A only applies to repair welds, never to original production welds  
-D. Annex A applies only when its own stated prerequisites are actually satisfied — it is not a default that displaces Section 9 for every girth weld [VERIFY]  
+D. Annex A applies only when its own stated prerequisites are actually satisfied — it is not a default that displaces Section 9 for every girth weld  
 
 **Q20.** A scenario names a mechanized welding process explicitly and asks which section  
 governs its procedure qualification. Which section should the candidate check instead of
 Section 5?
 A. Section 6, Qualification of Welders  
 B. Section 9, Acceptance Standards for NDT  
-C. Section 12, Mechanized Welding with Filler Metal Additions [VERIFY]  
+C. Section 12, Mechanized Welding with Filler Metal Additions  
 D. Section 13, Automatic Welding Without Filler Metal Additions  
 
 **Q21.** A scenario names an automatic, filler-free process such as flash-butt welding and  
 asks which section governs its procedure qualification. Which section applies?
 A. Section 5, Qualification of Welding Procedures with Filler Metal Additions  
-B. Section 13, Automatic Welding Without Filler Metal Additions [VERIFY]  
+B. Section 13, Automatic Welding Without Filler Metal Additions  
 C. Section 12, Mechanized Welding with Filler Metal Additions  
 D. Section 6, Qualification of Welders  
 
@@ -5072,7 +5092,7 @@ D. Section 6, Qualification of Welders
 to a scenario naming a mechanized welding operator, without checking Section 12. What is
 the risk?
 A. There is no risk; Section 6 always governs every operator regardless of process  
-B. Section 12 carries its own equipment/operator qualification subsection specific to mechanized welding, so skipping that check risks applying the wrong provisions [VERIFY]  
+B. Section 12 carries its own equipment/operator qualification subsection specific to mechanized welding, so skipping that check risks applying the wrong provisions  
 C. This risk applies only to automatic welding, not mechanized welding  
 D. Section 12 only addresses essential variables, never operator qualification  
 
@@ -5081,21 +5101,21 @@ weld, as distinct from an original production weld's Section 9 criteria. Which l
 correct?
 A. Section 9, Acceptance Standards for NDT, exclusively  
 B. Section 8, Inspection and Testing of Production Welds  
-C. Section 10's own acceptance criteria subsection, separate from Section 9's original production-weld criteria [VERIFY]  
+C. Section 10's own acceptance criteria subsection, separate from Section 9's original production-weld criteria  
 D. Annex A, Alternative Acceptance Standards for Girth Welds  
 
 **Q24.** A scenario describes welding performed on a pipeline segment that remains in  
 service throughout the work, rather than as new construction. Which location is correct,
 and what should the candidate avoid assuming?
 A. Section 7, Design and Preparation of a Joint for Production Welding, exclusively  
-B. Annex B, In-service Welding — the candidate should not assume Section 7's new-construction provisions cover this situation without checking Annex B [VERIFY]  
+B. Annex B, In-service Welding — the candidate should not assume Section 7's new-construction provisions cover this situation without checking Annex B  
 C. Annex A, Alternative Acceptance Standards for Girth Welds  
 D. Section 10, Repair and Removal of Weld Defects, exclusively  
 
 **Q25.** A candidate studying from an older prep sheet expects "Acceptance Standards for  
 NDT" at a different section number than their current code copy shows. What is the most
 likely explanation and the correct response?
-A. The prep sheet reflects an earlier edition's numbering, and the candidate should confirm the section title against the current copy's own table of contents rather than trust the prep sheet's number [VERIFY]  
+A. The prep sheet reflects an earlier edition's numbering, and the candidate should confirm the section title against the current copy's own table of contents rather than trust the prep sheet's number  
 B. The topic was removed from the code entirely  
 C. Both numbers are correct simultaneously and either may be used  
 D. The candidate misread the table of contents; no edition difference is possible  
@@ -5105,18 +5125,18 @@ in this chapter?
 A. Memorize section numbers from any one prep source and trust them for every edition  
 B. Assume all editions of API 1104 use identical section numbers, since the topics stay the same  
 C. Use whichever numbering a fellow candidate mentions verbally, without checking further  
-D. Confirm the section skeleton against the table of contents printed in the exact code copy on the desk, every time [VERIFY]  
+D. Confirm the section skeleton against the table of contents printed in the exact code copy on the desk, every time  
 
 **Q27.** A candidate needs the maximum undercut dimension for a completed weld and instead  
 reads a value from the filler metal groups table. What error occurred?
 A. A process-type branch error  
 B. An edition-numbering error  
-C. A wrong-table trap — the filler metal groups table (Table 1) was read instead of the undercut dimensions table (paired with subsection 9.7) because both are short reference tables [VERIFY]  
+C. A wrong-table trap — the filler metal groups table (Table 1) was read instead of the undercut dimensions table (paired with subsection 9.7) because both are short reference tables  
 D. A normative/informative annex mismatch  
 
 **Q28.** A candidate needs to confirm a base metal and filler metal are compatible before  
 relying on any procedure qualification result. Which table is the correct reference?
-A. Table 1, Filler Metal Groups [VERIFY]  
+A. Table 1, Filler Metal Groups  
 B. Table 4, Maximum Dimensions of Undercutting  
 C. Table 6, Repair Weld Maximum Hardness Values  
 D. Table 10, Type and Number of Test Specimens (Flash Weld Only)  
@@ -5125,7 +5145,7 @@ D. Table 10, Type and Number of Test Specimens (Flash Weld Only)
 wire-type standard are being used for a radiographic setup, but a candidate reads a value
 from the table built for ISO wire-type IQIs instead. What is the correct defense against
 this trap?
-A. Confirm which wire-type IQI standard (ASTM or ISO) the scenario specifies before reading either the ASTM-based or ISO-based weld-thickness-versus-diameter table, since the two live in separate, similarly structured tables [VERIFY]  
+A. Confirm which wire-type IQI standard (ASTM or ISO) the scenario specifies before reading either the ASTM-based or ISO-based weld-thickness-versus-diameter table, since the two live in separate, similarly structured tables  
 B. Always default to the ASTM-based table regardless of what the scenario specifies  
 C. Always default to the ISO-based table regardless of what the scenario specifies  
 D. Skip the IQI table entirely; wire type is never relevant to radiographic setup  
@@ -5136,21 +5156,21 @@ is wrong with this?
 A. Nothing; the sample form is binding in its own right  
 B. The figure is not part of API 1104 at all  
 C. The sample form only applies to mechanized welding  
-D. The sample form illustrates a usable layout, but the binding content requirements for a WPS live in the subsection text itself, not in the sample form alone [VERIFY]  
+D. The sample form illustrates a usable layout, but the binding content requirements for a WPS live in the subsection text itself, not in the sample form alone  
 
 **Q31.** A candidate is looking for the guided-bend test jig drawing but instead opens the  
 test-specimen-location drawing for a procedure qualification test butt weld, because both
 sit in the same general qualification-testing neighborhood. What is the correct recovery?
 A. Keep using the specimen-location drawing; it is close enough  
 B. Assume both drawings are interchangeable for any bend-test question  
-C. Re-enter the qualification-testing figures and confirm the exact figure title matches "guided-bend test jig" before relying on it, rather than the first similarly-located figure found [VERIFY]  
+C. Re-enter the qualification-testing figures and confirm the exact figure title matches "guided-bend test jig" before relying on it, rather than the first similarly-located figure found  
 D. Switch to Section 9's acceptance tables instead  
 
 **Q32.** A candidate realizes mid-scenario that an ECA basis and an alternative-route  
 project specification were both stated, but the candidate had already started applying
 Section 9's standard criteria. What is the correct recovery step?
 A. Continue with the Section 9 result, since switching mid-scenario wastes time  
-B. Re-check whether Annex A's stated prerequisites are met by the scenario's ECA basis and project specification, and if so, apply Annex A's criteria instead of Section 9's [VERIFY]  
+B. Re-check whether Annex A's stated prerequisites are met by the scenario's ECA basis and project specification, and if so, apply Annex A's criteria instead of Section 9's  
 C. Average the Section 9 and Annex A results  
 D. Switch to Annex B instead, since it is the next annex in order  
 
@@ -5160,11 +5180,11 @@ variables. What is the correct recovery step?
 A. Keep whichever subsection was read first  
 B. Discard the essential-variables lookup entirely as unanswerable  
 C. Switch to Section 5's essential variables instead, regardless of process type  
-D. Confirm whether the scenario's process adds filler metal (mechanized, Section 12) or does not (automatic, Section 13) before finalizing which section's essential variables apply [VERIFY]  
+D. Confirm whether the scenario's process adds filler metal (mechanized, Section 12) or does not (automatic, Section 13) before finalizing which section's essential variables apply  
 
 **Q34.** Across every wrong-section trap in this chapter, what single habit most reliably  
 prevents landing in the right neighborhood but the wrong specific section or subsection?
-A. Confirming the exact section/subsection title and its stated scope, not just general subject-matter proximity, before relying on its content [VERIFY]  
+A. Confirming the exact section/subsection title and its stated scope, not just general subject-matter proximity, before relying on its content  
 B. Always preferring the lower-numbered section when two sections look similar  
 C. Reading only the first section found in the table of contents  
 D. Memorizing every section number in advance and never re-checking during the exam  
@@ -5174,48 +5194,48 @@ API 1104 edition, given the section-numbering differences discussed in this chap
 is the single best action before relying on any section number from any source?
 A. Assume the most recently studied numbering always applies, without checking  
 B. Guess based on how thick the code book appears to be  
-C. Check the table of contents printed in the exact code copy in front of them before relying on any section number cited in this book or elsewhere [VERIFY]  
+C. Check the table of contents printed in the exact code copy in front of them before relying on any section number cited in this book or elsewhere  
 D. Assume all editions use identical section numbers, since the underlying welding topics stay the same  
 
 <div class="pagebreak"></div>
 
 ### Answer key
 
-**Q1: B** — RT acceptance for a production weld is reached via Section 9's acceptance-standards subsections at subsection 9.3 [VERIFY].  
-**Q2: D** — MT acceptance for a production weld is reached via Section 9's acceptance-standards subsections at subsection 9.4 [VERIFY].  
-**Q3: A** — PT acceptance for a production weld is reached via Section 9's acceptance-standards subsections at subsection 9.5 [VERIFY].  
-**Q4: C** — UT acceptance for a production weld is reached via Section 9's acceptance-standards subsections at subsection 9.6 [VERIFY].  
-**Q5: B** — Undercut acceptance is reached via Section 9's subsection 9.7 and its supporting dimensions table [VERIFY].  
-**Q6: A** — Essential variables for a manual, filler-metal WPS qualification are at subsection 5.4 [VERIFY].  
-**Q7: D** — Essential variables for a mechanized procedure are at subsection 12.5 [VERIFY].  
-**Q8: C** — Essential variables for an automatic, filler-free procedure are at subsection 13.5 [VERIFY].  
-**Q9: B** — A welder qualifying one specific combination is a Single Qualification case, subsection 6.2 [VERIFY].  
-**Q10: B** — Repair procedure qualification specimen counts are found in Section 10's own specimen table [VERIFY].  
-**Q11: D** — Repair weld maximum hardness values are found in Section 10's own hardness table [VERIFY].  
-**Q12: C** — Section 11 (Procedures for NDT) covers how an NDE method is technically performed, separate from Section 9's accept/reject values [VERIFY].  
-**Q13: A** — Section 8 (Inspection and Testing of Production Welds) covers the authority to reject a completed weld [VERIFY].  
-**Q14: D** — API 1104 numbers its top-level divisions as Sections, AWS D1.1 as Clauses, and the same number covers unrelated topics across the two codes — API 1104's Section 9 is Acceptance Standards for NDT, not Stud Welding [VERIFY].  
-**Q15: A** — API 1104 tables are numbered sequentially through the document, not section-prefixed, so a bare table number must be confirmed against surrounding text [VERIFY].  
-**Q16: C** — In a recent edition, all three of API 1104's lettered annexes are labeled normative, with no informative annex in the current set [VERIFY].  
-**Q17: A** — An ECA basis with CTOD data and a project specification invoking the alternative route points to Annex A, Alternative Acceptance Standards for Girth Welds [VERIFY].  
-**Q18: D** — When the scenario has already established Annex A's prerequisites, defaulting to Section 9's standard criteria skips the branch the scenario is actually pointing to [VERIFY].  
-**Q19: D** — Annex A only applies once its own stated prerequisites are satisfied; it is not an automatic default for every girth weld [VERIFY].  
-**Q20: C** — A named mechanized process routes to Section 12 (Mechanized Welding with Filler Metal Additions) rather than Section 5 [VERIFY].  
-**Q21: B** — A named automatic, filler-free process such as flash-butt welding routes to Section 13 (Automatic Welding Without Filler Metal Additions) [VERIFY].  
-**Q22: B** — Section 12 carries its own equipment/operator qualification subsection specific to mechanized welding, so skipping that check risks applying the wrong provisions [VERIFY].  
-**Q23: C** — Section 10 carries its own repair-specific acceptance criteria subsection, separate from Section 9's original production-weld criteria [VERIFY].  
-**Q24: B** — Annex B (In-service Welding) governs welding performed on a pipeline that remains in service; the candidate should not assume Section 7 alone covers this without checking Annex B [VERIFY].  
-**Q25: A** — The prep sheet likely reflects an earlier edition's numbering; the candidate should confirm the section title against the current copy's table of contents rather than trust the outdated number [VERIFY].  
-**Q26: D** — Confirming the section skeleton against the exact code copy's own table of contents, every time, is the safest defense against the edition-numbering trap [VERIFY].  
-**Q27: C** — Reading the filler metal groups table (Table 1) instead of the undercut dimensions table is a wrong-table trap caused by both being short reference tables [VERIFY].  
-**Q28: A** — Base metal/filler metal compatibility is confirmed using Table 1, Filler Metal Groups [VERIFY].  
-**Q29: A** — Confirming whether the scenario specifies ASTM or ISO wire-type IQIs before reading the matching weld-thickness-versus-diameter table is the correct defense against this wrong-table trap [VERIFY].  
-**Q30: D** — The sample WPS form illustrates a usable layout; the binding content requirements for a WPS live in the subsection text itself, not the sample form alone [VERIFY].  
-**Q31: C** — The correct recovery is re-entering the qualification-testing figures and confirming the exact figure title matches the guided-bend test jig before relying on it [VERIFY].  
-**Q32: B** — The correct recovery is re-checking whether Annex A's prerequisites are actually met and, if so, applying Annex A's criteria instead of Section 9's [VERIFY].  
-**Q33: D** — The correct recovery is confirming whether filler metal is added (Section 12, mechanized) or not (Section 13, automatic) before finalizing which section's essential variables apply [VERIFY].  
-**Q34: A** — Confirming the exact section/subsection title and stated scope, rather than relying on general subject-matter proximity, is the most reliable defense against a wrong-section trap [VERIFY].  
-**Q35: C** — Checking the table of contents in the exact code copy in front of the candidate, before relying on any section number from any source, is the single best defense against the edition-numbering trap [VERIFY].  
+**Q1: B** — RT acceptance for a production weld is reached via Section 9's acceptance-standards subsections at subsection 9.3.  
+**Q2: D** — MT acceptance for a production weld is reached via Section 9's acceptance-standards subsections at subsection 9.4.  
+**Q3: A** — PT acceptance for a production weld is reached via Section 9's acceptance-standards subsections at subsection 9.5.  
+**Q4: C** — UT acceptance for a production weld is reached via Section 9's acceptance-standards subsections at subsection 9.6.  
+**Q5: B** — Undercut acceptance is reached via Section 9's subsection 9.7 and its supporting dimensions table.  
+**Q6: A** — Essential variables for a manual, filler-metal WPS qualification are at subsection 5.4.  
+**Q7: D** — Essential variables for a mechanized procedure are at subsection 12.5.  
+**Q8: C** — Essential variables for an automatic, filler-free procedure are at subsection 13.5.  
+**Q9: B** — A welder qualifying one specific combination is a Single Qualification case, subsection 6.2.  
+**Q10: B** — Repair procedure qualification specimen counts are found in Section 10's own specimen table.  
+**Q11: D** — Repair weld maximum hardness values are found in Section 10's own hardness table.  
+**Q12: C** — Section 11 (Procedures for NDT) covers how an NDE method is technically performed, separate from Section 9's accept/reject values.  
+**Q13: A** — Section 8 (Inspection and Testing of Production Welds) covers the authority to reject a completed weld.  
+**Q14: D** — API 1104 numbers its top-level divisions as Sections, AWS D1.1 as Clauses, and the same number covers unrelated topics across the two codes — API 1104's Section 9 is Acceptance Standards for NDT, not Stud Welding.  
+**Q15: A** — API 1104 tables are numbered sequentially through the document, not section-prefixed, so a bare table number must be confirmed against surrounding text.  
+**Q16: C** — In a recent edition, all three of API 1104's lettered annexes are labeled normative, with no informative annex in the current set.  
+**Q17: A** — An ECA basis with CTOD data and a project specification invoking the alternative route points to Annex A, Alternative Acceptance Standards for Girth Welds.  
+**Q18: D** — When the scenario has already established Annex A's prerequisites, defaulting to Section 9's standard criteria skips the branch the scenario is actually pointing to.  
+**Q19: D** — Annex A only applies once its own stated prerequisites are satisfied; it is not an automatic default for every girth weld.  
+**Q20: C** — A named mechanized process routes to Section 12 (Mechanized Welding with Filler Metal Additions) rather than Section 5.  
+**Q21: B** — A named automatic, filler-free process such as flash-butt welding routes to Section 13 (Automatic Welding Without Filler Metal Additions).  
+**Q22: B** — Section 12 carries its own equipment/operator qualification subsection specific to mechanized welding, so skipping that check risks applying the wrong provisions.  
+**Q23: C** — Section 10 carries its own repair-specific acceptance criteria subsection, separate from Section 9's original production-weld criteria.  
+**Q24: B** — Annex B (In-service Welding) governs welding performed on a pipeline that remains in service; the candidate should not assume Section 7 alone covers this without checking Annex B.  
+**Q25: A** — The prep sheet likely reflects an earlier edition's numbering; the candidate should confirm the section title against the current copy's table of contents rather than trust the outdated number.  
+**Q26: D** — Confirming the section skeleton against the exact code copy's own table of contents, every time, is the safest defense against the edition-numbering trap.  
+**Q27: C** — Reading the filler metal groups table (Table 1) instead of the undercut dimensions table is a wrong-table trap caused by both being short reference tables.  
+**Q28: A** — Base metal/filler metal compatibility is confirmed using Table 1, Filler Metal Groups.  
+**Q29: A** — Confirming whether the scenario specifies ASTM or ISO wire-type IQIs before reading the matching weld-thickness-versus-diameter table is the correct defense against this wrong-table trap.  
+**Q30: D** — The sample WPS form illustrates a usable layout; the binding content requirements for a WPS live in the subsection text itself, not the sample form alone.  
+**Q31: C** — The correct recovery is re-entering the qualification-testing figures and confirming the exact figure title matches the guided-bend test jig before relying on it.  
+**Q32: B** — The correct recovery is re-checking whether Annex A's prerequisites are actually met and, if so, applying Annex A's criteria instead of Section 9's.  
+**Q33: D** — The correct recovery is confirming whether filler metal is added (Section 12, mechanized) or not (Section 13, automatic) before finalizing which section's essential variables apply.  
+**Q34: A** — Confirming the exact section/subsection title and stated scope, rather than relying on general subject-matter proximity, is the most reliable defense against a wrong-section trap.  
+**Q35: C** — Checking the table of contents in the exact code copy in front of the candidate, before relying on any section number from any source, is the single best defense against the edition-numbering trap.  
 
 
 
@@ -5234,9 +5254,9 @@ checking that block's key, the same way you would work a full page of a real exa
 flipping back to second-guess an earlier answer.
 
 Every real API 1104 section, subsection, table, figure, and annex location cited in this
-chapter is a `[VERIFY]` fact — confirm it against the table of contents of your own exact
+chapter is a real, edition-specific fact — confirm it against the table of contents of your own exact
 code edition before relying on it. Items tagged **(Practice Clause Set)** instead use this
-book's own invented practice structure and carry no `[VERIFY]`, since we invented them.
+book's own invented practice structure and are not real code facts, since we invented them.
 
 <div class="pagebreak"></div>
 
@@ -5247,12 +5267,12 @@ spelled out anywhere else in the problem, and the answer depends on the code's o
 definition of that acronym. Which section is built for exactly that lookup?
 A. Section 8, Inspection and Testing of Production Welds  
 B. Section 1, Scope  
-C. Section 3, Terms, Definitions, Acronyms, and Abbreviations [VERIFY]  
+C. Section 3, Terms, Definitions, Acronyms, and Abbreviations  
 D. Section 11, Procedures for NDT  
 
 **Q2.** A candidate needs the section stating the overall scope and applicability of the  
 code as a whole, before running any other lookup on a scenario. Which section is that?
-A. Section 1, Scope [VERIFY]  
+A. Section 1, Scope  
 B. Section 4, Specifications  
 C. Section 9, Acceptance Standards for NDT  
 D. Section 6, Qualification of Welders  
@@ -5263,20 +5283,20 @@ standard, where does a candidate confirm which external documents the code recog
 A. Section 5, Qualification of Welding Procedures with Filler Metal Additions  
 B. Section 10, Repair and Removal of Weld Defects  
 C. Section 3, Terms, Definitions, Acronyms, and Abbreviations  
-D. Section 2, Normative References [VERIFY]  
+D. Section 2, Normative References  
 
 **Q4.** A scenario lists baseline equipment and material requirements that must already  
 be satisfied before any procedure or welder qualification work starts. Which section is
 the correct target?
 A. Section 7, Design and Preparation of a Joint for Production Welding  
-B. Section 4, Specifications [VERIFY]  
+B. Section 4, Specifications  
 C. Section 12, Mechanized Welding with Filler Metal Additions  
 D. Section 9, Acceptance Standards for NDT  
 
 **Q5.** A scenario describes a manual welding procedure being qualified by test, with  
 filler metal added, and asks which section decides whether the procedure itself passed.
 Which section governs?
-A. Section 5, Qualification of Welding Procedures with Filler Metal Additions [VERIFY]  
+A. Section 5, Qualification of Welding Procedures with Filler Metal Additions  
 B. Section 13, Automatic Welding Without Filler Metal Additions  
 C. Section 6, Qualification of Welders  
 D. Section 8, Inspection and Testing of Production Welds  
@@ -5287,13 +5307,13 @@ applies?
 A. Section 5, Qualification of Welding Procedures with Filler Metal Additions  
 B. Section 9, Acceptance Standards for NDT  
 C. Section 4, Specifications  
-D. Section 6, Qualification of Welders [VERIFY]  
+D. Section 6, Qualification of Welders  
 
 **Q7.** A scenario describes fit-up, alignment, and joint cleanliness being checked on a  
 production joint whose procedure has already been qualified. Which section is the correct
 target?
 A. Section 5, Qualification of Welding Procedures with Filler Metal Additions  
-B. Section 7, Design and Preparation of a Joint for Production Welding [VERIFY]  
+B. Section 7, Design and Preparation of a Joint for Production Welding  
 C. Section 10, Repair and Removal of Weld Defects  
 D. Section 12, Mechanized Welding with Filler Metal Additions  
 
@@ -5302,7 +5322,7 @@ from any question about whether a specific result passes. Which section is the c
 target?
 A. Section 9, Acceptance Standards for NDT  
 B. Section 11, Procedures for NDT  
-C. Section 8, Inspection and Testing of Production Welds [VERIFY]  
+C. Section 8, Inspection and Testing of Production Welds  
 D. Section 6, Qualification of Welders  
 
 **Q9.** A candidate needs the section housing the accept/reject values applied to a  
@@ -5311,12 +5331,12 @@ that?
 A. Section 8, Inspection and Testing of Production Welds  
 B. Section 11, Procedures for NDT  
 C. Section 7, Design and Preparation of a Joint for Production Welding  
-D. Section 9, Acceptance Standards for NDT [VERIFY]  
+D. Section 9, Acceptance Standards for NDT  
 
 **Q10.** A scenario describes a defect found in a production weld that must be  
 authorized for repair, actually repaired, and then re-tested. Which section governs the
 whole sequence?
-A. Section 10, Repair and Removal of Weld Defects [VERIFY]  
+A. Section 10, Repair and Removal of Weld Defects  
 B. Section 9, Acceptance Standards for NDT  
 C. Section 5, Qualification of Welding Procedures with Filler Metal Additions  
 D. Section 7, Design and Preparation of a Joint for Production Welding  
@@ -5325,16 +5345,16 @@ D. Section 7, Design and Preparation of a Joint for Production Welding
 
 ### Block 1 Answer key
 
-**Q1: C** — Section 3 (Terms, Definitions, Acronyms, and Abbreviations) is the dedicated lookup for a specialized acronym [VERIFY].  
-**Q2: A** — Section 1 (Scope) states the code's overall scope and applicability before any other lookup [VERIFY].  
-**Q3: D** — Section 2 (Normative References) lists the outside standards the code recognizes as binding [VERIFY].  
-**Q4: B** — Section 4 (Specifications) covers baseline equipment and material requirements before qualification work begins [VERIFY].  
-**Q5: A** — Section 5 governs manual procedure qualification by test with filler metal added [VERIFY].  
-**Q6: D** — Section 6 (Qualification of Welders) governs whether the specific welder, not the procedure, is qualified [VERIFY].  
-**Q7: B** — Section 7 governs production-joint fit-up and preparation once the procedure is already qualified [VERIFY].  
-**Q8: C** — Section 8 (Inspection and Testing of Production Welds) covers the right to inspect, separate from pass/fail values [VERIFY].  
-**Q9: D** — Section 9 (Acceptance Standards for NDT) houses the accept/reject values across every major NDE method [VERIFY].  
-**Q10: A** — Section 10 (Repair and Removal of Weld Defects) governs authorization, repair, and re-test of a found defect [VERIFY].  
+**Q1: C** — Section 3 (Terms, Definitions, Acronyms, and Abbreviations) is the dedicated lookup for a specialized acronym.  
+**Q2: A** — Section 1 (Scope) states the code's overall scope and applicability before any other lookup.  
+**Q3: D** — Section 2 (Normative References) lists the outside standards the code recognizes as binding.  
+**Q4: B** — Section 4 (Specifications) covers baseline equipment and material requirements before qualification work begins.  
+**Q5: A** — Section 5 governs manual procedure qualification by test with filler metal added.  
+**Q6: D** — Section 6 (Qualification of Welders) governs whether the specific welder, not the procedure, is qualified.  
+**Q7: B** — Section 7 governs production-joint fit-up and preparation once the procedure is already qualified.  
+**Q8: C** — Section 8 (Inspection and Testing of Production Welds) covers the right to inspect, separate from pass/fail values.  
+**Q9: D** — Section 9 (Acceptance Standards for NDT) houses the accept/reject values across every major NDE method.  
+**Q10: A** — Section 10 (Repair and Removal of Weld Defects) governs authorization, repair, and re-test of a found defect.  
 
 <div class="pagebreak"></div>
 
@@ -5343,7 +5363,7 @@ D. Section 7, Design and Preparation of a Joint for Production Welding
 **Q11.** A scenario supplies a magnetic particle indication on a production weld and asks  
 for an accept/reject call. Which subsection is the fastest correct target?
 A. Subsection 9.3, Radiographic Testing  
-B. Subsection 9.4, Magnetic Particle Testing [VERIFY]  
+B. Subsection 9.4, Magnetic Particle Testing  
 C. Subsection 9.6, Ultrasonic Testing  
 D. Subsection 11.2, Magnetic Particle Test Methods  
 
@@ -5352,18 +5372,18 @@ combination from a single test. Which subsection is the correct target?
 A. Subsection 6.2, Single Qualification  
 B. Subsection 5.4, Essential Variables  
 C. Subsection 6.5, Destructive Testing  
-D. Subsection 6.3, Multiple Qualification [VERIFY]  
+D. Subsection 6.3, Multiple Qualification  
 
 **Q13.** A scenario supplies an ultrasonic scan reading on a production weld and asks for  
 an accept/reject call. Which subsection is the correct target?
 A. Subsection 9.4, Magnetic Particle Testing  
 B. Subsection 11.4, Ultrasonic Test Methods  
-C. Subsection 9.6, Ultrasonic Testing [VERIFY]  
+C. Subsection 9.6, Ultrasonic Testing  
 D. Subsection 9.3, Radiographic Testing  
 
 **Q14.** A scenario asks for the maximum allowed undercut dimension on a finished weld,  
 with no other NDE method mentioned. Which subsection and supporting table are correct?
-A. Subsection 9.7 and its undercut dimensions table, Table 4 [VERIFY]  
+A. Subsection 9.7 and its undercut dimensions table, Table 4  
 B. Subsection 9.3 and its radiographic reference table  
 C. Subsection 6.4 and its visual-examination subsection  
 D. Subsection 5.4 and its essential-variables table  
@@ -5371,7 +5391,7 @@ D. Subsection 5.4 and its essential-variables table
 **Q15.** A scenario describes a mechanized welding procedure that adds filler metal and  
 asks where its essential variables are located. Which subsection is correct?
 A. Subsection 5.4, Essential Variables  
-B. Subsection 12.5, Essential Variables [VERIFY]  
+B. Subsection 12.5, Essential Variables  
 C. Subsection 13.5, Essential Variables  
 D. Subsection 6.3, Multiple Qualification  
 
@@ -5380,11 +5400,11 @@ welding and asks where its essential variables are located. Which subsection is 
 A. Subsection 5.4, Essential Variables  
 B. Subsection 12.5, Essential Variables  
 C. Subsection 6.6, Nondestructive Testing  
-D. Subsection 13.5, Essential Variables [VERIFY]  
+D. Subsection 13.5, Essential Variables  
 
 **Q17.** A scenario asks how many test specimens are required, by repair type, for a  
 repair procedure qualification. Which table is the correct target?
-A. Table 5, inside Section 10's repair procedure qualification [VERIFY]  
+A. Table 5, inside Section 10's repair procedure qualification  
 B. Table 1, Filler Metal Groups  
 C. Table 10, Type and Number of Test Specimens (Flash Weld Only)  
 D. Table 4, Maximum Dimensions of Undercutting  
@@ -5393,14 +5413,14 @@ D. Table 4, Maximum Dimensions of Undercutting
 weld. Which table is the correct target?
 A. Table 4, Maximum Dimensions of Undercutting  
 B. Table 1, Filler Metal Groups  
-C. Table 6, inside Section 10's repair procedure qualification [VERIFY]  
+C. Table 6, inside Section 10's repair procedure qualification  
 D. Table 10, Type and Number of Test Specimens (Flash Weld Only)  
 
 **Q19.** Before trusting any procedure qualification result at all, a candidate must  
 confirm that a stated base metal and filler metal combination are actually compatible.
 Which table handles that check?
 A. Table 4, Maximum Dimensions of Undercutting  
-B. Table 1, Filler Metal Groups [VERIFY]  
+B. Table 1, Filler Metal Groups  
 C. Table 6, Repair Weld Maximum Hardness Values  
 D. Table 5, Repair Procedure Qualification Specimen Counts  
 
@@ -5410,22 +5430,22 @@ instead of the acceptance-standards section?
 A. Section 8, Inspection and Testing of Production Welds  
 B. Section 9, Acceptance Standards for NDT  
 C. Section 6, Qualification of Welders  
-D. Section 11, Procedures for NDT [VERIFY]  
+D. Section 11, Procedures for NDT  
 
 <div class="pagebreak"></div>
 
 ### Block 2 Answer key
 
-**Q11: B** — Subsection 9.4 houses magnetic particle testing acceptance [VERIFY].  
-**Q12: D** — Subsection 6.3 (Multiple Qualification) covers a welder qualifying more than one combination from a single test [VERIFY].  
-**Q13: C** — Subsection 9.6 houses ultrasonic testing acceptance [VERIFY].  
-**Q14: A** — Subsection 9.7 and its supporting undercut dimensions table, Table 4, govern maximum undercut [VERIFY].  
-**Q15: B** — Subsection 12.5 houses essential variables for a mechanized, filler-metal procedure [VERIFY].  
-**Q16: D** — Subsection 13.5 houses essential variables for an automatic, filler-free procedure [VERIFY].  
-**Q17: A** — Table 5, inside Section 10, gives repair procedure qualification specimen counts by repair type [VERIFY].  
-**Q18: C** — Table 6, inside Section 10, gives the maximum hardness value for a qualified repair weld [VERIFY].  
-**Q19: B** — Table 1 (Filler Metal Groups) confirms base metal/filler metal compatibility before any qualification result is relied on [VERIFY].  
-**Q20: D** — Section 11 (Procedures for NDT) covers how an NDE method is technically performed, separate from Section 9's accept/reject values [VERIFY].  
+**Q11: B** — Subsection 9.4 houses magnetic particle testing acceptance.  
+**Q12: D** — Subsection 6.3 (Multiple Qualification) covers a welder qualifying more than one combination from a single test.  
+**Q13: C** — Subsection 9.6 houses ultrasonic testing acceptance.  
+**Q14: A** — Subsection 9.7 and its supporting undercut dimensions table, Table 4, govern maximum undercut.  
+**Q15: B** — Subsection 12.5 houses essential variables for a mechanized, filler-metal procedure.  
+**Q16: D** — Subsection 13.5 houses essential variables for an automatic, filler-free procedure.  
+**Q17: A** — Table 5, inside Section 10, gives repair procedure qualification specimen counts by repair type.  
+**Q18: C** — Table 6, inside Section 10, gives the maximum hardness value for a qualified repair weld.  
+**Q19: B** — Table 1 (Filler Metal Groups) confirms base metal/filler metal compatibility before any qualification result is relied on.  
+**Q20: D** — Section 11 (Procedures for NDT) covers how an NDE method is technically performed, separate from Section 9's accept/reject values.  
 
 <div class="pagebreak"></div>
 
@@ -5434,7 +5454,7 @@ D. Section 11, Procedures for NDT [VERIFY]
 **Q21.** A scenario describes a girth-weld imperfection being evaluated against  
 fracture-mechanics-based limits from an engineering critical assessment, instead of the
 standard workmanship-based limits. Which annex is the correct target?
-A. Annex A, Alternative Acceptance Standards for Girth Welds [VERIFY]  
+A. Annex A, Alternative Acceptance Standards for Girth Welds  
 B. Annex B, In-service Welding  
 C. Section 9, Acceptance Standards for NDT, exclusively  
 D. Annex C, Requests for Interpretation  
@@ -5444,7 +5464,7 @@ service throughout the work, rather than as part of new construction. Which anne
 correct target?
 A. Annex A, Alternative Acceptance Standards for Girth Welds  
 B. Section 7, Design and Preparation of a Joint for Production Welding, exclusively  
-C. Annex B, In-service Welding [VERIFY]  
+C. Annex B, In-service Welding  
 D. Annex C, Requests for Interpretation  
 
 **Q23.** A user wants to submit a formal request asking the code body to interpret or  
@@ -5452,19 +5472,19 @@ revise a specific provision. Which annex handles that administrative process?
 A. Annex A, Alternative Acceptance Standards for Girth Welds  
 B. Annex B, In-service Welding  
 C. Section 2, Normative References  
-D. Annex C, Requests for Interpretation and Request for Revision to the Document [VERIFY]  
+D. Annex C, Requests for Interpretation and Request for Revision to the Document  
 
 **Q24.** A candidate carrying an AWS D1.1 habit expects at least one of this code's three  
 lettered annexes to be informative. What is the actual situation in a recent edition?
 A. All three are informative  
-B. All three lettered annexes are labeled normative, with no informative annex in the current set [VERIFY]  
+B. All three lettered annexes are labeled normative, with no informative annex in the current set  
 C. Only Annex C is informative  
 D. Annex status alternates by edition on a fixed schedule  
 
 **Q25.** A candidate reads "Section 9" on this code's exam tab and expects it to cover  
 the same topic as "Clause 9" from the AWS D1.1 track covered earlier in this book. What is
 wrong with that expectation?
-A. This code uses "Sections" where AWS D1.1 uses "Clauses," and the same number covers unrelated topics across the two codes — Section 9 here is Acceptance Standards for NDT, not Stud Welding [VERIFY]  
+A. This code uses "Sections" where AWS D1.1 uses "Clauses," and the same number covers unrelated topics across the two codes — Section 9 here is Acceptance Standards for NDT, not Stud Welding  
 B. Nothing; both codes number identical topics identically  
 C. This code has no Section 9 at all  
 D. The expectation only fails for tubular structures  
@@ -5474,7 +5494,7 @@ with no section prefix in front of the number. What does this indicate about the
 table numbering?
 A. The table must belong to Section 6 specifically  
 B. This is a misprint; every table in this code carries a section prefix  
-C. Table numbers run sequentially through the whole document rather than being prefixed by section number [VERIFY]  
+C. Table numbers run sequentially through the whole document rather than being prefixed by section number  
 D. The table is actually part of an annex, not a numbered section  
 
 **Q27.** A candidate's prep sheet lists "Acceptance Standards for NDT" at a different  
@@ -5483,20 +5503,20 @@ correct response?
 A. Both numbers are correct simultaneously and either may be used  
 B. The topic was removed from the code entirely  
 C. The candidate misread the table of contents; no edition difference is possible  
-D. The prep sheet reflects an earlier edition's numbering, and the candidate should confirm the section title against the current copy's own table of contents [VERIFY]  
+D. The prep sheet reflects an earlier edition's numbering, and the candidate should confirm the section title against the current copy's own table of contents  
 
 **Q28.** A candidate needs to decide, from a scenario about NDT, whether the question is  
 really about who may inspect, whether a result passes, or how a test method is
 technically run. What single fact distinguishes these three?
 A. Whichever section is printed first in the table of contents always governs  
-B. Section 8 covers inspection rights and personnel, Section 9 covers pass/fail values, and Section 11 covers how a method is technically performed — three separate, easily confused sections [VERIFY]  
+B. Section 8 covers inspection rights and personnel, Section 9 covers pass/fail values, and Section 11 covers how a method is technically performed — three separate, easily confused sections  
 C. All three sections are functionally interchangeable  
 D. Only Section 9 actually exists; 8 and 11 are informal names for the same section  
 
 **Q29.** A scenario specifies that ISO wire-type image quality indicators are being used  
 for a radiographic setup, but a candidate reaches for the reference table built for ASTM
 wire types instead. What is the correct defense?
-A. Confirm which wire-type IQI standard (ASTM or ISO) the scenario specifies before reading either reference table, since the two live in separate, similarly structured tables [VERIFY]  
+A. Confirm which wire-type IQI standard (ASTM or ISO) the scenario specifies before reading either reference table, since the two live in separate, similarly structured tables  
 B. Always default to the ASTM-based table regardless of what the scenario specifies  
 C. Always default to the ISO-based table regardless of what the scenario specifies  
 D. Skip the IQI table entirely; wire type never affects radiographic setup  
@@ -5506,23 +5526,23 @@ figure as if it were itself the binding requirement text for what a WPS must con
 What is wrong with this?
 A. Nothing; the sample form is binding in its own right  
 B. The figure is not part of this code at all  
-C. The sample form illustrates a usable layout, but the binding content requirements for a WPS live in the subsection text itself, not the sample form alone [VERIFY]  
+C. The sample form illustrates a usable layout, but the binding content requirements for a WPS live in the subsection text itself, not the sample form alone  
 D. The sample form only applies to mechanized welding  
 
 <div class="pagebreak"></div>
 
 ### Block 3 Answer key
 
-**Q21: A** — Annex A (Alternative Acceptance Standards for Girth Welds) is the fitness-for-service/ECA branch [VERIFY].  
-**Q22: C** — Annex B (In-service Welding) governs welding performed on a pipeline that remains in service [VERIFY].  
-**Q23: D** — Annex C (Requests for Interpretation and Request for Revision to the Document) is the administrative annex for interpretation/revision requests [VERIFY].  
-**Q24: B** — In a recent edition, all three lettered annexes are labeled normative, unlike AWS D1.1's mixed set [VERIFY].  
-**Q25: A** — This code labels its top-level divisions as Sections rather than Clauses, and the same number covers unrelated topics across the two codes [VERIFY].  
-**Q26: C** — Tables number sequentially through the document rather than carrying a section-number prefix [VERIFY].  
-**Q27: D** — The prep sheet likely reflects an earlier edition's numbering; confirm the section title against the current copy's table of contents [VERIFY].  
-**Q28: B** — Section 8 (inspection rights/personnel), Section 9 (pass/fail values), and Section 11 (technical how-to) are three distinct sections often confused with each other [VERIFY].  
-**Q29: A** — Confirming which wire-type IQI standard the scenario specifies, before reading either reference table, is the correct defense [VERIFY].  
-**Q30: C** — The sample WPS form illustrates a usable layout; binding content requirements live in the subsection text itself [VERIFY].  
+**Q21: A** — Annex A (Alternative Acceptance Standards for Girth Welds) is the fitness-for-service/ECA branch.  
+**Q22: C** — Annex B (In-service Welding) governs welding performed on a pipeline that remains in service.  
+**Q23: D** — Annex C (Requests for Interpretation and Request for Revision to the Document) is the administrative annex for interpretation/revision requests.  
+**Q24: B** — In a recent edition, all three lettered annexes are labeled normative, unlike AWS D1.1's mixed set.  
+**Q25: A** — This code labels its top-level divisions as Sections rather than Clauses, and the same number covers unrelated topics across the two codes.  
+**Q26: C** — Tables number sequentially through the document rather than carrying a section-number prefix.  
+**Q27: D** — The prep sheet likely reflects an earlier edition's numbering; confirm the section title against the current copy's table of contents.  
+**Q28: B** — Section 8 (inspection rights/personnel), Section 9 (pass/fail values), and Section 11 (technical how-to) are three distinct sections often confused with each other.  
+**Q29: A** — Confirming which wire-type IQI standard the scenario specifies, before reading either reference table, is the correct defense.  
+**Q30: C** — The sample WPS form illustrates a usable layout; binding content requirements live in the subsection text itself.  
 
 <div class="pagebreak"></div>
 
@@ -5534,19 +5554,19 @@ the candidate open instead of the manual/semiautomatic section?
 A. Section 6, Qualification of Welders  
 B. Section 9, Acceptance Standards for NDT  
 C. Section 13, Automatic Welding Without Filler Metal Additions  
-D. Section 12, Mechanized Welding with Filler Metal Additions [VERIFY]  
+D. Section 12, Mechanized Welding with Filler Metal Additions  
 
 **Q32.** A scenario names an automatic, filler-free process such as flash-butt welding  
 and asks which section governs its procedure qualification. Which section applies?
 A. Section 5, Qualification of Welding Procedures with Filler Metal Additions  
-B. Section 13, Automatic Welding Without Filler Metal Additions [VERIFY]  
+B. Section 13, Automatic Welding Without Filler Metal Additions  
 C. Section 12, Mechanized Welding with Filler Metal Additions  
 D. Section 6, Qualification of Welders  
 
 **Q33.** A candidate applies Section 6's general welder qualification provisions  
 directly to a scenario naming a mechanized welding operator, without ever checking
 Section 12. What is the risk?
-A. Section 12 carries its own equipment/operator qualification content specific to mechanized welding, so skipping that check risks applying the wrong provisions [VERIFY]  
+A. Section 12 carries its own equipment/operator qualification content specific to mechanized welding, so skipping that check risks applying the wrong provisions  
 B. There is no risk; Section 6 always governs every operator regardless of process  
 C. This risk applies only to automatic welding, not mechanized welding  
 D. Section 12 only addresses essential variables, never operator qualification  
@@ -5556,7 +5576,7 @@ but a rushed candidate answers from the accept/reject values section instead. Wh
 wrong?
 A. Nothing; both sections cover the same authority  
 B. The candidate should have used Section 11 instead  
-C. The scenario asked about inspection authority, which is Section 8, not the pass/fail values housed in Section 9 [VERIFY]  
+C. The scenario asked about inspection authority, which is Section 8, not the pass/fail values housed in Section 9  
 D. The candidate should have used Section 6 instead  
 
 **Q35.** Mid-scenario, a candidate realizes an engineering critical assessment basis and  
@@ -5566,12 +5586,12 @@ recovery step?
 A. Continue with the standard-criteria result, since switching mid-scenario wastes time  
 B. Average the standard-criteria and alternative-route results  
 C. Switch to Annex B instead, since it is the next annex in order  
-D. Re-check whether Annex A's stated prerequisites are met by the scenario's ECA basis and project specification, and apply Annex A's criteria instead if so [VERIFY]  
+D. Re-check whether Annex A's stated prerequisites are met by the scenario's ECA basis and project specification, and apply Annex A's criteria instead if so  
 
 **Q36.** Mid-scenario, a candidate realizes Section 12 and Section 13 subsections were  
 mixed together while looking up essential variables for a process. What is the correct
 recovery step?
-A. Confirm whether the scenario's process adds filler metal (Section 12) or does not (Section 13) before finalizing which section's essential variables apply [VERIFY]  
+A. Confirm whether the scenario's process adds filler metal (Section 12) or does not (Section 13) before finalizing which section's essential variables apply  
 B. Keep whichever subsection was read first  
 C. Discard the essential-variables lookup entirely as unanswerable  
 D. Switch to Section 5's essential variables instead, regardless of process type  
@@ -5581,7 +5601,7 @@ the test-specimen-location drawing for a procedure qualification test butt weld,
 both sit in the same general qualification-testing neighborhood. What is the correct
 recovery?
 A. Keep using the specimen-location drawing; it is close enough  
-B. Re-enter the qualification-testing figures and confirm the exact figure title matches "guided-bend test jig" before relying on it [VERIFY]  
+B. Re-enter the qualification-testing figures and confirm the exact figure title matches "guided-bend test jig" before relying on it  
 C. Assume both drawings are interchangeable for any bend-test question  
 D. Switch to Section 9's acceptance tables instead  
 
@@ -5590,21 +5610,21 @@ prevents landing in the right neighborhood but the wrong specific section or sub
 A. Always preferring the lower-numbered section when two sections look similar  
 B. Reading only the first section found in the table of contents  
 C. Memorizing every section number in advance and never re-checking during the exam  
-D. Confirming the exact section/subsection title and its stated scope, not just general subject-matter proximity, before relying on its content [VERIFY]  
+D. Confirming the exact section/subsection title and its stated scope, not just general subject-matter proximity, before relying on its content  
 
 **Q39.** A scenario asks for the acceptance criteria applied specifically to a repaired  
 weld, as distinct from an original production weld's standard criteria. Which location is
 correct?
 A. Section 9, Acceptance Standards for NDT, exclusively  
 B. Section 8, Inspection and Testing of Production Welds  
-C. Section 10's own acceptance criteria subsection, separate from Section 9's original production-weld criteria [VERIFY]  
+C. Section 10's own acceptance criteria subsection, separate from Section 9's original production-weld criteria  
 D. Annex A, Alternative Acceptance Standards for Girth Welds  
 
 **Q40.** A candidate treats a scenario about production-joint fit-up and field  
 cleanliness as if it were a procedure-qualification-by-test question, and opens the
 procedure qualification section instead. What is the correct distinction?
 A. There is no distinction; both sections cover the same content  
-B. Section 5 covers qualifying the procedure by test; Section 7 covers production-joint workmanship on an already-qualified procedure — the two are not interchangeable [VERIFY]  
+B. Section 5 covers qualifying the procedure by test; Section 7 covers production-joint workmanship on an already-qualified procedure — the two are not interchangeable  
 C. The candidate should have opened Section 12 instead  
 D. The candidate should have opened Section 6 instead  
 
@@ -5612,16 +5632,16 @@ D. The candidate should have opened Section 6 instead
 
 ### Block 4 Answer key
 
-**Q31: D** — A named mechanized process routes to Section 12 rather than Section 5 [VERIFY].  
-**Q32: B** — A named automatic, filler-free process such as flash-butt welding routes to Section 13 [VERIFY].  
-**Q33: A** — Section 12 carries its own equipment/operator qualification content specific to mechanized welding, distinct from Section 6's general provisions [VERIFY].  
-**Q34: C** — Inspection authority is a Section 8 question, separate from Section 9's pass/fail values [VERIFY].  
-**Q35: D** — The correct recovery is re-checking whether Annex A's prerequisites are met and applying its criteria instead of the standard section's if so [VERIFY].  
-**Q36: A** — Confirming whether filler metal is added (Section 12) or not (Section 13) resolves which section's essential variables apply [VERIFY].  
-**Q37: B** — Re-entering the qualification-testing figures and confirming the exact figure title is the correct recovery [VERIFY].  
-**Q38: D** — Confirming the exact section/subsection title and stated scope, not mere proximity, is the most reliable defense [VERIFY].  
-**Q39: C** — Section 10 carries its own repair-specific acceptance criteria subsection, separate from Section 9's original criteria [VERIFY].  
-**Q40: B** — Section 5 qualifies the procedure by test; Section 7 governs production-joint workmanship on an already-qualified procedure [VERIFY].  
+**Q31: D** — A named mechanized process routes to Section 12 rather than Section 5.  
+**Q32: B** — A named automatic, filler-free process such as flash-butt welding routes to Section 13.  
+**Q33: A** — Section 12 carries its own equipment/operator qualification content specific to mechanized welding, distinct from Section 6's general provisions.  
+**Q34: C** — Inspection authority is a Section 8 question, separate from Section 9's pass/fail values.  
+**Q35: D** — The correct recovery is re-checking whether Annex A's prerequisites are met and applying its criteria instead of the standard section's if so.  
+**Q36: A** — Confirming whether filler metal is added (Section 12) or not (Section 13) resolves which section's essential variables apply.  
+**Q37: B** — Re-entering the qualification-testing figures and confirming the exact figure title is the correct recovery.  
+**Q38: D** — Confirming the exact section/subsection title and stated scope, not mere proximity, is the most reliable defense.  
+**Q39: C** — Section 10 carries its own repair-specific acceptance criteria subsection, separate from Section 9's original criteria.  
+**Q40: B** — Section 5 qualifies the procedure by test; Section 7 governs production-joint workmanship on an already-qualified procedure.  
 
 <div class="pagebreak"></div>
 
@@ -5631,7 +5651,7 @@ The ten drills in this block run against the invented **WeldPass Practice Clause
 built later in this book for readers studying without access to a real code copy — the
 same shared invented practice structure used earlier in the D1.1 track's own drill
 chapter. Every location cited here is our own invented structure — none of it is a real
-API 1104 fact, so none of it carries `[VERIFY]`. Use this block to rehearse the
+API 1104 fact, so none of it is a real code fact. Use this block to rehearse the
 find-the-section skill itself even before your own code book, or the full Practice
 Clause Set chapter, is in hand.
 
@@ -5742,7 +5762,7 @@ in three separate piles.
 **Q1.** Which section is the single most heavily tested section on the API 1104 track,  
 housing the accept/reject criteria for every major NDE method?
 A. Section 8, Inspection and Testing of Production Welds  
-B. Section 9, Acceptance Standards for NDT [VERIFY]  
+B. Section 9, Acceptance Standards for NDT  
 C. Section 11, Procedures for NDT  
 D. Section 6, Qualification of Welders  
 
@@ -5751,11 +5771,11 @@ acronym. Which section is built for exactly that lookup?
 A. Section 1, Scope  
 B. Section 8, Inspection and Testing of Production Welds  
 C. Section 9, Acceptance Standards for NDT  
-D. Section 3, Terms, Definitions, Acronyms, and Abbreviations [VERIFY]  
+D. Section 3, Terms, Definitions, Acronyms, and Abbreviations  
 
 **Q3.** A scenario lists baseline equipment and material requirements to satisfy before  
 any qualification work begins. Which section is correct?
-A. Section 4, Specifications [VERIFY]  
+A. Section 4, Specifications  
 B. Section 7, Design and Preparation of a Joint for Production Welding  
 C. Section 12, Mechanized Welding with Filler Metal Additions  
 D. Section 10, Repair and Removal of Weld Defects  
@@ -5764,19 +5784,19 @@ D. Section 10, Repair and Removal of Weld Defects
 combination. Which subsection is correct?
 A. Subsection 6.3, Multiple Qualification  
 B. Subsection 5.4, Essential Variables  
-C. Subsection 6.2, Single Qualification [VERIFY]  
+C. Subsection 6.2, Single Qualification  
 D. Subsection 12.6, Qualification of Welding Equipment and Operators  
 
 **Q5.** A scenario describes an automatic, filler-free process such as flash-butt  
 welding and asks where its essential variables are located. Which subsection is correct?
 A. Subsection 5.4, Essential Variables  
-B. Subsection 13.5, Essential Variables [VERIFY]  
+B. Subsection 13.5, Essential Variables  
 C. Subsection 12.5, Essential Variables  
 D. Subsection 6.6, Nondestructive Testing  
 
 **Q6.** A candidate needs the maximum hardness value permitted on a qualified repair  
 weld. Which table is correct?
-A. Table 6, inside Section 10's repair procedure qualification [VERIFY]  
+A. Table 6, inside Section 10's repair procedure qualification  
 B. Table 1, Filler Metal Groups  
 C. Table 4, Maximum Dimensions of Undercutting  
 D. Table 10, Type and Number of Test Specimens (Flash Weld Only)  
@@ -5786,19 +5806,19 @@ relying on any procedure qualification result. Which table is correct?
 A. Table 4, Maximum Dimensions of Undercutting  
 B. Table 6, Repair Weld Maximum Hardness Values  
 C. Table 5, Repair Procedure Qualification Specimen Counts  
-D. Table 1, Filler Metal Groups [VERIFY]  
+D. Table 1, Filler Metal Groups  
 
 **Q8.** A scenario asks how an ultrasonic test should technically be performed, not  
 whether a specific reading is acceptable. Which section is correct?
 A. Section 9, Acceptance Standards for NDT  
 B. Section 8, Inspection and Testing of Production Welds  
-C. Section 11, Procedures for NDT [VERIFY]  
+C. Section 11, Procedures for NDT  
 D. Section 6, Qualification of Welders  
 
 **Q9.** A scenario describes a girth-weld imperfection evaluated against  
 fracture-mechanics-based limits from an engineering critical assessment. Which annex is
 correct?
-A. Annex A, Alternative Acceptance Standards for Girth Welds [VERIFY]  
+A. Annex A, Alternative Acceptance Standards for Girth Welds  
 B. Annex B, In-service Welding  
 C. Annex C, Requests for Interpretation  
 D. Section 9, Acceptance Standards for NDT, exclusively  
@@ -5806,7 +5826,7 @@ D. Section 9, Acceptance Standards for NDT, exclusively
 **Q10.** A scenario describes welding performed on a pipeline segment that remains in  
 service throughout the work. Which annex is correct?
 A. Annex A, Alternative Acceptance Standards for Girth Welds  
-B. Annex B, In-service Welding [VERIFY]  
+B. Annex B, In-service Welding  
 C. Annex C, Requests for Interpretation  
 D. Section 7, Design and Preparation of a Joint for Production Welding, exclusively  
 
@@ -5815,25 +5835,25 @@ that differs from AWS D1.1's own annex set?
 A. All three are informative  
 B. Only Annex C is informative  
 C. None of the three carry any binding content  
-D. All three are labeled normative, with no informative annex in the set [VERIFY]  
+D. All three are labeled normative, with no informative annex in the set  
 
 **Q12.** A candidate expects "Section 9" here to cover the same topic as "Clause 9" from  
 the AWS D1.1 track. What is wrong with this expectation?
 A. Nothing; both codes number identical topics identically  
 B. This code has no Section 9 at all  
-C. This code uses "Sections" where D1.1 uses "Clauses," and the same number covers unrelated topics across the two codes [VERIFY]  
+C. This code uses "Sections" where D1.1 uses "Clauses," and the same number covers unrelated topics across the two codes  
 D. This expectation only fails for tubular structures  
 
 **Q13.** A candidate finds a value under a table numbered simply "Table 4," with no  
 section prefix. What does this indicate?
 A. The table must belong to Section 4 specifically  
-B. Table numbers run sequentially through the whole document rather than being prefixed by section number [VERIFY]  
+B. Table numbers run sequentially through the whole document rather than being prefixed by section number  
 C. This is a misprint  
 D. The table is actually part of an annex  
 
 **Q14.** A candidate's prep sheet lists a topic at a different section number than the  
 current code copy shows. What is the most likely explanation and correct response?
-A. The prep sheet reflects an earlier edition's numbering; confirm the section title against the current copy's own table of contents [VERIFY]  
+A. The prep sheet reflects an earlier edition's numbering; confirm the section title against the current copy's own table of contents  
 B. The topic was removed entirely  
 C. Both numbers are correct simultaneously  
 D. The candidate misread the table of contents; no edition difference is possible  
@@ -5844,14 +5864,14 @@ the manual/semiautomatic section?
 A. Section 6, Qualification of Welders  
 B. Section 9, Acceptance Standards for NDT  
 C. Section 13, Automatic Welding Without Filler Metal Additions  
-D. Section 12, Mechanized Welding with Filler Metal Additions [VERIFY]  
+D. Section 12, Mechanized Welding with Filler Metal Additions  
 
 **Q16.** A scenario establishes an ECA basis with CTOD data and a project specification  
 invoking the alternative route, but a candidate defaults to the standard
 workmanship-based criteria anyway. What is wrong with this?
 A. Nothing; the standard criteria always governs regardless of any ECA basis  
 B. The standard criteria section only applies to repair welds, never girth welds  
-C. The scenario has already established the prerequisites for the alternative annex, so defaulting to the standard criteria skips the branch the scenario points to [VERIFY]  
+C. The scenario has already established the prerequisites for the alternative annex, so defaulting to the standard criteria skips the branch the scenario points to  
 D. This default is only wrong for mechanized welding  
 
 **Q17.** (Practice Clause Set) A candidate needs the minimum preheat condition before  
@@ -5872,7 +5892,7 @@ D. Annex I, informative
 the test-specimen-location drawing, since both sit in the same general
 qualification-testing neighborhood. What is the correct approach?
 A. Assume both drawings are interchangeable for any bend-test question  
-B. Confirm the exact figure title matches "guided-bend test jig" before relying on it, rather than the first similarly-located figure found [VERIFY]  
+B. Confirm the exact figure title matches "guided-bend test jig" before relying on it, rather than the first similarly-located figure found  
 C. Use whichever figure number is lower  
 D. Skip the figure and rely on the subsection text alone  
 
@@ -5880,33 +5900,33 @@ D. Skip the figure and rely on the subsection text alone
 across this track?
 A. Memorize section numbers from any one prep source and trust them for every edition  
 B. Assume all editions use identical section numbers, since topics stay the same  
-C. Confirm the section skeleton against the table of contents printed in the exact code copy on the desk, every time [VERIFY]  
+C. Confirm the section skeleton against the table of contents printed in the exact code copy on the desk, every time  
 D. Use whichever numbering a fellow candidate mentions verbally, without checking further  
 
 <div class="pagebreak"></div>
 
 ### Mixed Review 3 — Answer Key
 
-**Q1: B** — Section 9 (Acceptance Standards for NDT) is the single most heavily tested section, housing accept/reject criteria for every major NDE method [VERIFY].  
-**Q2: D** — Section 3 (Terms, Definitions, Acronyms, and Abbreviations) is the dedicated definitions/acronyms section [VERIFY].  
-**Q3: A** — Section 4 (Specifications) covers baseline equipment/material requirements before qualification work begins [VERIFY].  
-**Q4: C** — Subsection 6.2 (Single Qualification) covers a welder qualifying one specific combination [VERIFY].  
-**Q5: B** — Subsection 13.5 houses essential variables for an automatic, filler-free procedure [VERIFY].  
-**Q6: A** — Table 6, inside Section 10, gives the maximum hardness value for a qualified repair weld [VERIFY].  
-**Q7: D** — Table 1 (Filler Metal Groups) confirms base metal/filler metal compatibility [VERIFY].  
-**Q8: C** — Section 11 (Procedures for NDT) covers how an NDE method is technically performed, separate from Section 9's values [VERIFY].  
-**Q9: A** — Annex A (Alternative Acceptance Standards for Girth Welds) is the ECA/fitness-for-service branch [VERIFY].  
-**Q10: B** — Annex B (In-service Welding) governs welding performed on a pipeline that remains in service [VERIFY].  
-**Q11: D** — All three lettered annexes are labeled normative in a recent edition, unlike AWS D1.1's mixed set [VERIFY].  
-**Q12: C** — This code labels its top-level divisions as Sections rather than Clauses, and the same number covers unrelated topics across the two codes [VERIFY].  
-**Q13: B** — Tables number sequentially through the document rather than carrying a section-number prefix [VERIFY].  
-**Q14: A** — The prep sheet likely reflects an earlier edition's numbering; confirm the section title against the current copy's table of contents [VERIFY].  
-**Q15: D** — A named mechanized process routes to Section 12 rather than Section 5 [VERIFY].  
-**Q16: C** — The scenario has already established the alternative annex's prerequisites, so defaulting to the standard criteria skips the branch the scenario points to [VERIFY].  
+**Q1: B** — Section 9 (Acceptance Standards for NDT) is the single most heavily tested section, housing accept/reject criteria for every major NDE method.  
+**Q2: D** — Section 3 (Terms, Definitions, Acronyms, and Abbreviations) is the dedicated definitions/acronyms section.  
+**Q3: A** — Section 4 (Specifications) covers baseline equipment/material requirements before qualification work begins.  
+**Q4: C** — Subsection 6.2 (Single Qualification) covers a welder qualifying one specific combination.  
+**Q5: B** — Subsection 13.5 houses essential variables for an automatic, filler-free procedure.  
+**Q6: A** — Table 6, inside Section 10, gives the maximum hardness value for a qualified repair weld.  
+**Q7: D** — Table 1 (Filler Metal Groups) confirms base metal/filler metal compatibility.  
+**Q8: C** — Section 11 (Procedures for NDT) covers how an NDE method is technically performed, separate from Section 9's values.  
+**Q9: A** — Annex A (Alternative Acceptance Standards for Girth Welds) is the ECA/fitness-for-service branch.  
+**Q10: B** — Annex B (In-service Welding) governs welding performed on a pipeline that remains in service.  
+**Q11: D** — All three lettered annexes are labeled normative in a recent edition, unlike AWS D1.1's mixed set.  
+**Q12: C** — This code labels its top-level divisions as Sections rather than Clauses, and the same number covers unrelated topics across the two codes.  
+**Q13: B** — Tables number sequentially through the document rather than carrying a section-number prefix.  
+**Q14: A** — The prep sheet likely reflects an earlier edition's numbering; confirm the section title against the current copy's table of contents.  
+**Q15: D** — A named mechanized process routes to Section 12 rather than Section 5.  
+**Q16: C** — The scenario has already established the alternative annex's prerequisites, so defaulting to the standard criteria skips the branch the scenario points to.  
 **Q17: A** — (Practice Clause Set) The minimum preheat table is Table 4.2, Section 4.  
 **Q18: D** — (Practice Clause Set) The sample inspection report form is in Annex I, informative — reference only, not binding.  
-**Q19: B** — Confirming the exact figure title before relying on it is the correct approach when two figures sit in the same neighborhood [VERIFY].  
-**Q20: C** — Confirming the section skeleton against the exact code copy's own table of contents, every time, is the safest defense against the edition-numbering trap [VERIFY].  
+**Q19: B** — Confirming the exact figure title before relying on it is the correct approach when two figures sit in the same neighborhood.  
+**Q20: C** — Confirming the section skeleton against the exact code copy's own table of contents, every time, is the safest defense against the edition-numbering trap.  
 
 
 
@@ -6157,8 +6177,7 @@ topic to location within the Practice Clause Set.
 
 # Simulated Part C Exam — AWS D1.1
 
-**Target time: approximately 2 hours for these 45 items [VERIFY exact Part C session time
-limit and per-question budget with AWS before your test date].** Work exactly as you will on
+**Target time: approximately 2 hours for these 45 items.** Work exactly as you will on
 exam day: open-book against **your own permitted copy of AWS D1.1** — no notes, no prep
 sheets, no memorized tables from this or any other study guide. If a real clause, table, or
 figure number is unclear to you, that is the point of this rehearsal: go find it in your own
@@ -6177,7 +6196,7 @@ taught in Chapter 5's timing discipline.
 **Q1.** A Part C scenario asks which clause a candidate should check to confirm the code's  
 overall scope and general applicability provisions before any technical lookup begins. Which
 clause?
-A. Clause 1, General Requirements [VERIFY]  
+A. Clause 1, General Requirements  
 B. Clause 8, Inspection  
 C. Clause 4, Design of Welded Connections  
 D. Annex J, Sample Welding Forms (informative)  
@@ -6186,14 +6205,14 @@ D. Annex J, Sample Welding Forms (informative)
 anywhere else in the scenario. Which clause resolves the meaning of that term?
 A. Clause 1, General Requirements  
 B. Clause 6, Qualification  
-C. Clause 3, Terms and Definitions [VERIFY]  
+C. Clause 3, Terms and Definitions  
 D. Clause 9, Stud Welding  
 
 **Q3.** An engineer must decide how a connection is designed once the structure has been  
 classified as cyclically loaded rather than statically loaded. Which clause's provisions
 branch on that classification?
 A. Clause 7, Fabrication  
-B. Clause 4, Design of Welded Connections [VERIFY]  
+B. Clause 4, Design of Welded Connections  
 C. Clause 6, Qualification  
 D. Clause 10, Tubular Structures  
 
@@ -6205,18 +6224,18 @@ A. The annex chosen alphabetically first
 B. The clause under which the girder happens to be fabricated  
 C. The material thickness alone, independent of load classification  
 D. The statically-loaded/cyclically-loaded classification established under Clause 4 selects  
-   which of the two parallel normative annexes applies [VERIFY]
+   which of the two parallel normative annexes applies 
 
 **Q5.** A WPS is being checked against stated limits to see whether it can be used without  
 any procedure qualification test. Which clause is the correct target?
 A. Clause 6, Qualification  
-B. Clause 5, Prequalification of WPSs [VERIFY]  
+B. Clause 5, Prequalification of WPSs  
 C. Clause 8, Inspection  
 D. Clause 11, Strengthening and Repair  
 
 **Q6.** A scenario states a base metal group and thickness and asks for the minimum preheat  
 and interpass temperature. Which table is the correct target?
-A. Table 5.8, Clause 5 [VERIFY]  
+A. Table 5.8, Clause 5  
 B. Table 7.7, Clause 7  
 C. Table 8.1, Clause 8  
 D. Table 6.1, Clause 6  
@@ -6226,20 +6245,20 @@ joint-detail drawing. Which figures are correct?
 A. Figures 8.1-8.2, Clause 8  
 B. Figures 4.1-4.2, Clause 4  
 C. Figures 7.1-7.2, Clause 7  
-D. Figures 5.1-5.2, Clause 5 [VERIFY]  
+D. Figures 5.1-5.2, Clause 5  
 
 **Q8.** Before applying any prequalified preheat or joint-detail limit, a candidate must  
 confirm the stated base metal and filler metal combination is inside the prequalified
 envelope at all. Which tables perform that first check?
 A. Table 7.7, Clause 7  
 B. Table 8.2, Clause 8  
-C. Tables 5.3 and 5.4, Clause 5 [VERIFY]  
+C. Tables 5.3 and 5.4, Clause 5  
 D. Annex G, normative  
 
 **Q9.** A welder has completed a qualification test coupon, and the recorded amperage now  
 needs to be checked against the range that single test qualifies the welder for. Which clause
 governs this check?
-A. Clause 6, Qualification [VERIFY]  
+A. Clause 6, Qualification  
 B. Clause 5, Prequalification of WPSs  
 C. Clause 9, Stud Welding  
 D. Clause 4, Design of Welded Connections  
@@ -6247,7 +6266,7 @@ D. Clause 4, Design of Welded Connections
 **Q10.** A scenario describes fit-up tolerances being checked during actual shop construction  
 of a structural connection. Which clause applies?
 A. Clause 4, Design of Welded Connections  
-B. Clause 7, Fabrication [VERIFY]  
+B. Clause 7, Fabrication  
 C. Clause 8, Inspection  
 D. Clause 6, Qualification  
 
@@ -6256,25 +6275,25 @@ allowed fillet weld size. Which table is correct?
 A. Table 5.8, Clause 5  
 B. Table 8.1, Clause 8  
 C. Table 6.1, Clause 6  
-D. Table 7.7, Clause 7 [VERIFY]  
+D. Table 7.7, Clause 7  
 
 **Q12.** A candidate must find the clause that houses every NDE method's acceptance-criteria  
 tables for a completed structural weld. Which clause?
 A. Clause 5, Prequalification of WPSs  
 B. Clause 7, Fabrication  
-C. Clause 8, Inspection [VERIFY]  
+C. Clause 8, Inspection  
 D. Clause 11, Strengthening and Repair  
 
 **Q13.** An inspector performs a straight visual examination of a completed weld with no NDE  
 equipment involved and needs the applicable acceptance table. Which one?
 A. Table 8.2, Clause 8  
-B. Table 8.1, Clause 8 [VERIFY]  
+B. Table 8.1, Clause 8  
 C. Table 5.8, Clause 5  
 D. Table 7.7, Clause 7  
 
 **Q14.** A scenario supplies a UT indication rating on a completed weld and asks for the  
 accept/reject call. Which table?
-A. Table 8.2, Clause 8 [VERIFY]  
+A. Table 8.2, Clause 8  
 B. Table 8.1, Clause 8  
 C. Table 5.3, Clause 5  
 D. Table 7.7, Clause 7  
@@ -6285,7 +6304,7 @@ first?
 A. Table 7.7, Clause 7  
 B. Table 5.8, Clause 5  
 C. Annex G, normative  
-D. Subclause 8.12.2, Clause 8 [VERIFY]  
+D. Subclause 8.12.2, Clause 8  
 
 **Q16.** A candidate assumes the RT acceptance criteria for a production weld and the RT  
 acceptance criteria for a welder qualification test weld sit at the exact same subclause
@@ -6293,12 +6312,12 @@ inside Clause 8. What is the correct caution here?
 A. This assumption is safe because both criteria sets always share the identical subclause  
 B. Production-weld RT criteria are actually found in Clause 6  
 C. The two criteria sets are not guaranteed to share the same location within Clause 8, and  
-   each must be confirmed separately before use [VERIFY]
+   each must be confirmed separately before use 
 D. Qualification-test RT criteria are actually found in Clause 5  
 
 **Q17.** A scenario describes a shear stud being attached to a beam flange, including the  
 bend test used to confirm the installed stud. Which clause applies?
-A. Clause 9, Stud Welding [VERIFY]  
+A. Clause 9, Stud Welding  
 B. Clause 6, Qualification  
 C. Clause 7, Fabrication  
 D. Clause 4, Design of Welded Connections  
@@ -6306,7 +6325,7 @@ D. Clause 4, Design of Welded Connections
 **Q18.** A scenario describes a round HSS-to-HSS connection whose joint geometry does not  
 match any flat-plate detail. Which clause is built specifically for this?
 A. Clause 4, Design of Welded Connections  
-B. Clause 10, Tubular Structures [VERIFY]  
+B. Clause 10, Tubular Structures  
 C. Clause 11, Strengthening and Repair  
 D. Clause 8, Inspection  
 
@@ -6315,20 +6334,20 @@ traffic, as a repair rather than new fabrication. Which clause applies?
 A. Clause 7, Fabrication  
 B. Clause 5, Prequalification of WPSs  
 C. Clause 9, Stud Welding  
-D. Clause 11, Strengthening and Repair of Existing Structures [VERIFY]  
+D. Clause 11, Strengthening and Repair of Existing Structures  
 
 **Q20.** A scenario needs the method for determining effective throat on a fillet weld  
 joining two members at a skewed angle rather than a standard right-angle T-joint. What kind
 of annex houses this content, and roughly where is it in the lettering?
 A. An informative annex, late in the lettering  
 B. Not addressed anywhere in D1.1  
-C. An early-lettered normative annex [VERIFY]  
+C. An early-lettered normative annex  
 D. A subclause folded into Clause 4, not a standalone annex  
 
 **Q21.** A scenario needs an alternative method for determining minimum preheat outside the  
 standard table lookup. Which category of annex is the correct target?
 A. Informative  
-B. Normative [VERIFY]  
+B. Normative  
 C. Not part of D1.1's annex system  
 D. A subclause of Clause 6  
 
@@ -6338,11 +6357,11 @@ category of annex governs this?
 A. Informative, meaning it can be treated as optional background  
 B. Not addressed by any annex  
 C. Informative, but binding by convention only  
-D. Normative — its content is binding, not merely reference material [VERIFY]  
+D. Normative — its content is binding, not merely reference material  
 
 **Q23.** A scenario names phased array ultrasonic testing (PAUT) as the inspection method  
 used. What category of annex specifically addresses PAUT?
-A. Normative [VERIFY]  
+A. Normative  
 B. Informative  
 C. Not addressed anywhere in D1.1  
 D. A subclause inside Clause 7, not a standalone annex  
@@ -6351,13 +6370,13 @@ D. A subclause inside Clause 7, not a standalone annex
 designs on a drawing. Which category of annex houses this?
 A. Informative  
 B. Not part of the annex system — folded into Clause 10 directly  
-C. Normative [VERIFY]  
+C. Normative  
 D. Located only in Clause 3's definitions  
 
 **Q25.** A scenario needs a usable example layout for a welding form, not a binding  
 requirement. Which category of annex is the correct target?
 A. Normative  
-B. Informative [VERIFY]  
+B. Informative  
 C. A subclause of Clause 7  
 D. Not present in D1.1 at all  
 
@@ -6366,11 +6385,11 @@ expected to contain. Which category of annex fits best?
 A. Normative  
 B. Clause 5 directly, with no annex involved  
 C. Clause 6 directly, with no annex involved  
-D. Informative [VERIFY]  
+D. Informative  
 
 **Q27.** A scenario needs reference data on filler metal strength properties, offered for  
 background rather than as a binding requirement. Which category of annex is correct?
-A. Informative [VERIFY]  
+A. Informative  
 B. Normative  
 C. Not addressed by any annex  
 D. A subclause of Clause 5  
@@ -6379,7 +6398,7 @@ D. A subclause of Clause 5
 committee. Which category of resource is correct, and roughly where in the lettering?
 A. A normative annex, early in the lettering  
 B. Clause 1, General Requirements  
-C. An informative annex, late in the lettering [VERIFY]  
+C. An informative annex, late in the lettering  
 D. Not addressed anywhere in D1.1  
 
 **Q29.** A candidate's old prep sheet lists "Fabrication" as Clause 5. The candidate's actual  
@@ -6388,13 +6407,13 @@ A. The candidate misread the table of contents
 B. Fabrication was moved into an annex in a recent edition  
 C. Clause 5 and Clause 7 are interchangeable in every edition  
 D. The prep sheet used the pre-2020 nine-clause numbering scheme, and the candidate's copy  
-   uses the current eleven-clause scheme [VERIFY]
+   uses the current eleven-clause scheme 
 
 **Q30.** A scenario states its dimensions in millimeters, but a candidate reflexively reads  
 the inch column of a dual-unit table out of habit. What is the correct first defense?
 A. Assume the leftmost column is always inch values and read it anyway  
 B. Confirm the scenario's stated unit system first, then confirm the table or column header's  
-   unit before reading any value [VERIFY]
+   unit before reading any value 
 C. Convert every SI value to inches from memory before opening the table  
 D. Use whichever column has the larger printed numbers  
 
@@ -6402,7 +6421,7 @@ D. Use whichever column has the larger printed numbers
 from Clause 6, but the connection described uses round tubular members. What should the
 candidate do differently?
 A. Check Clause 10's tubular-specific provisions instead of applying Clause 6's general  
-   provisions out of habit [VERIFY]
+   provisions out of habit 
 B. Apply Clause 6 exactly as written for any connection type  
 C. Apply Clause 9's stud-welding provisions instead  
 D. Treat tubular and non-tubular connections as identical for qualification purposes  
@@ -6412,7 +6431,7 @@ for first regarding load classification?
 A. Whether the structure uses a specific named steel grade  
 B. Whether the welder is certified in more than one process  
 C. A load-classification word — statically loaded or cyclically loaded — because it  
-   determines which branch of Clause 4's provisions applies [VERIFY]
+   determines which branch of Clause 4's provisions applies 
 D. Whether the connection is welded or bolted  
 
 **Q33.** A scenario states only "an indication was found" without naming the NDE method, and  
@@ -6421,23 +6440,22 @@ A. An imperial/SI column trap
 B. A normative/informative annex trap  
 C. A connection-type branch trap  
 D. A wrong-table swap between Table 8.1 (visual) and Table 8.2 (UT), both inside Clause 8  
-   [VERIFY]
+ 
 
 **Q34.** A candidate needs a minimum fillet weld size and instead reads a value from the  
 preheat table. What error occurred?
 A. A connection-type branch error  
 B. A wrong-table trap — Table 5.8 (preheat, Clause 5) was read instead of Table 7.7 (minimum  
-   fillet size, Clause 7), because both are value-by-thickness tables [VERIFY]
+   fillet size, Clause 7), because both are value-by-thickness tables 
 C. An imperial/SI unit mismatch  
 D. A normative/informative annex mismatch  
 
-**Q35.** Why does this exam tag every real clause, table, figure, and annex location with  
-`[VERIFY]` rather than presenting it as a fixed, unqualified number?
+**Q35.** Why should every real clause, table, figure, and annex location in this exam be confirmed against your own code copy rather than treated as a fixed, unqualified number?  
 A. Because the numbers in this exam are entirely invented for teaching purposes  
 B. Because AWS revises clause numbers weekly  
 C. Because these are real, code-sourced facts that can shift between editions and must be  
    confirmed by the candidate against their own current code copy before being relied on
-   [VERIFY]
+ 
 D. Because Part C never actually requires knowing clause numbers  
 
 ---
@@ -6445,8 +6463,7 @@ D. Because Part C never actually requires knowing clause numbers
 ## Block: Practice Clause Set Application (Q36-Q45)
 
 The next ten items use the WeldPass Practice Clause Set (Chapter 20) only. Every value below
-traces to Chapter 20's end-of-file VALUES-INDEX; none of it is real D1.1 content, so none of
-it carries `[VERIFY]`.
+traces to Chapter 20's end-of-file VALUES-INDEX; none of it is real D1.1 content, so none of it is a real code fact.
 
 **Q36. (Practice Clause Set)** A Group I base metal plate 3/8 in thick is about to be welded.  
 What is the minimum preheat/interpass condition per Table 4.2?
@@ -6532,79 +6549,79 @@ D. 400 × 0.30 = 120, which rounds up to the nearest 25°F = 125°F
 ### Answer key
 
 **Q1: A** — Clause 1 (General Requirements) states scope and other book-wide general  
-provisions [VERIFY].
+provisions.
 **Q2: C** — Clause 3 (Terms and Definitions) is the dedicated definitions clause in the  
-current numbering scheme [VERIFY].
+current numbering scheme.
 **Q3: B** — Clause 4 (Design of Welded Connections) branches its design provisions on the  
-statically-loaded/cyclically-loaded classification [VERIFY].
+statically-loaded/cyclically-loaded classification.
 **Q4: D** — The Clause 4 load classification is exactly what selects which of the two  
-parallel normative annexes governs girder-web flatness [VERIFY].
+parallel normative annexes governs girder-web flatness.
 **Q5: B** — Clause 5 (Prequalification of WPSs) is where a WPS can qualify for use without a  
-procedure qualification test by falling inside stated limits [VERIFY].
-**Q6: A** — The preheat requirements table is Table 5.8, inside Clause 5 [VERIFY].  
+procedure qualification test by falling inside stated limits.
+**Q6: A** — The preheat requirements table is Table 5.8, inside Clause 5.  
 **Q7: D** — Prequalified joint details are shown in Figures 5.1 and 5.2, inside Clause 5  
-[VERIFY].
+.
 **Q8: C** — Tables 5.3 and 5.4, inside Clause 5, confirm the base metal/filler metal  
 combination is inside the prequalified envelope before any other prequalified limit is
-checked [VERIFY].
+checked.
 **Q9: A** — Clause 6 (Qualification) governs checking a completed qualification test's  
-results against essential-variable ranges [VERIFY].
+results against essential-variable ranges.
 **Q10: B** — Clause 7 (Fabrication) covers workmanship and fit-up requirements applied during  
-shop or field construction [VERIFY].
-**Q11: D** — The minimum fillet weld size table is Table 7.7, inside Clause 7 [VERIFY].  
+shop or field construction.
+**Q11: D** — The minimum fillet weld size table is Table 7.7, inside Clause 7.  
 **Q12: C** — Clause 8 (Inspection) houses the acceptance-criteria tables an inspector applies  
-to a completed weld [VERIFY].
-**Q13: B** — Visual acceptance criteria live in Table 8.1, inside Clause 8 [VERIFY].  
+to a completed weld.
+**Q13: B** — Visual acceptance criteria live in Table 8.1, inside Clause 8.  
 **Q14: A** — Ultrasonic testing (UT) acceptance criteria live in Table 8.2, inside Clause 8  
-[VERIFY].
+.
 **Q15: D** — RT acceptance criteria for a welder qualification test weld are addressed at  
-subclause 8.12.2, inside Clause 8 [VERIFY].
+subclause 8.12.2, inside Clause 8.
 **Q16: C** — Qualification-test RT criteria and production-weld RT criteria are not  
 guaranteed to share the same location within Clause 8; each must be confirmed separately
-[VERIFY].
+.
 **Q17: A** — Clause 9 (Stud Welding) is the self-contained clause covering the stud welding  
-process, including its bend test [VERIFY].
+process, including its bend test.
 **Q18: B** — Clause 10 (Tubular Structures) is built specifically for round/box tubular  
-connection geometry not covered by the flat-plate clauses [VERIFY].
+connection geometry not covered by the flat-plate clauses.
 **Q19: D** — Clause 11 (Strengthening and Repair of Existing Structures) governs welding on  
 an already-in-service structure, distinct from Clause 7's new-construction fabrication
-[VERIFY].
+.
 **Q20: C** — Effective throats of fillet welds in skewed T-joints is covered by an  
-early-lettered normative annex [VERIFY].
+early-lettered normative annex.
 **Q21: B** — An alternative method for determining preheat is covered by a normative annex  
-[VERIFY].
+.
 **Q22: D** — UT unit qualification and calibration against approved reference blocks is  
-covered by a normative annex, meaning its content is binding [VERIFY].
+covered by a normative annex, meaning its content is binding.
 **Q23: A** — Phased array ultrasonic testing (PAUT) is addressed in a normative annex  
-[VERIFY].
+.
 **Q24: C** — Symbols for tubular connection weld design are addressed in a normative annex  
-[VERIFY].
+.
 **Q25: B** — Sample welding forms are provided in an informative annex — useful examples, not  
-binding requirements [VERIFY].
+binding requirements.
 **Q26: D** — A summary of prequalified WPS document contents is provided in an informative  
-annex [VERIFY].
-**Q27: A** — Filler metal strength properties are provided in an informative annex [VERIFY].  
+annex.
+**Q27: A** — Filler metal strength properties are provided in an informative annex.  
 **Q28: C** — Guidelines for submitting a technical inquiry to the code committee are provided  
-in an informative annex, positioned late in the annex lettering [VERIFY].
+in an informative annex, positioned late in the annex lettering.
 **Q29: D** — Editions before 2020 used a shorter nine-clause scheme without the current  
 edition's separate References and Definitions clauses, shifting later clauses like
-Fabrication to higher numbers [VERIFY].
+Fabrication to higher numbers.
 **Q30: B** — Confirming the scenario's stated unit system first, then the table/column  
-header's unit, is the correct defense against the imperial/SI trap [VERIFY].
+header's unit, is the correct defense against the imperial/SI trap.
 **Q31: A** — A tubular connection routes to Clause 10's tubular-specific provisions instead  
 of Clause 6's general provisions, even though the underlying question type looks identical
-[VERIFY].
+.
 **Q32: C** — A load-classification word (statically/cyclically loaded) determines which  
 branch of Clause 4's provisions applies, and must be resolved before any table is opened
-[VERIFY].
+.
 **Q33: D** — This is the classic wrong-table swap between Table 8.1 (visual) and Table 8.2  
-(UT), both inside Clause 8 [VERIFY].
+(UT), both inside Clause 8.
 **Q34: B** — This is a wrong-table trap: Table 5.8 (preheat, Clause 5) instead of Table 7.7  
 (minimum fillet size, Clause 7) — both are value-by-thickness tables but answer different
-questions [VERIFY].
+questions.
 **Q35: C** — Clause, table, figure, and annex numbers are real facts sourced from the code  
 itself, subject to revision between editions, so every one is tagged for the candidate's own
-confirmation rather than presented as fixed [VERIFY].
+confirmation rather than presented as fixed.
 **Q36: A** — Group I, thickness ≤ 1/2 in: Table 4.2 requires no preheat beyond the 50°F  
 (10°C) minimum ambient.
 **Q37: D** — Group III, thickness > 1 in: Table 4.2 requires 325°F (163°C).  
@@ -6632,8 +6649,7 @@ qualified.
 
 # Simulated Part C Exam — API 1104
 
-**Target time: approximately 2 hours for these 45 items [VERIFY exact Part C session time
-limit and per-question budget with AWS before your test date].** Work exactly as you will on
+**Target time: approximately 2 hours for these 45 items.** Work exactly as you will on
 exam day: open-book against **your own permitted copy of API 1104** — no notes, no prep
 sheets, no memorized tables from this or any other study guide. If a real section,
 subsection, table, or figure number is unclear to you, that is the point of this rehearsal:
@@ -6652,7 +6668,7 @@ own time per item, and flag any you are unsure of for a second pass.
 **Q1.** A Part C scenario asks which section defines API 1104's overall scope and  
 applicability before any technical lookup begins. Which section?
 A. Section 4, Specifications  
-B. Section 1, Scope [VERIFY]  
+B. Section 1, Scope  
 C. Section 6, Qualification of Welders  
 D. Annex C, Requests for Interpretation  
 
@@ -6661,11 +6677,11 @@ supporting requirements on a girth weld. Which section is built for that lookup?
 A. Section 9, Acceptance Standards for NDT  
 B. Section 3, Terms, Definitions, Acronyms, and Abbreviations  
 C. Section 11, Procedures for NDT  
-D. Section 2, Normative References [VERIFY]  
+D. Section 2, Normative References  
 
 **Q3.** A scenario uses an acronym the candidate does not recognize. Which section resolves  
 it?
-A. Section 3, Terms, Definitions, Acronyms, and Abbreviations [VERIFY]  
+A. Section 3, Terms, Definitions, Acronyms, and Abbreviations  
 B. Section 1, Scope  
 C. Section 7, Design and Preparation of a Joint for Production Welding  
 D. Section 12, Mechanized Welding with Filler Metal Additions  
@@ -6674,7 +6690,7 @@ D. Section 12, Mechanized Welding with Filler Metal Additions
 satisfied before any procedure qualification work begins. Which section applies?
 A. Section 8, Inspection and Testing of Production Welds  
 B. Section 5, Qualification of Welding Procedures with Filler Metal Additions  
-C. Section 4, Specifications [VERIFY]  
+C. Section 4, Specifications  
 D. Section 10, Repair and Removal of Weld Defects  
 
 **Q5.** A manual welding procedure with filler metal added is being qualified by test. Which  
@@ -6682,12 +6698,12 @@ section governs?
 A. Section 6, Qualification of Welders  
 B. Section 13, Automatic Welding Without Filler Metal Additions  
 C. Section 12, Mechanized Welding with Filler Metal Additions  
-D. Section 5, Qualification of Welding Procedures with Filler Metal Additions [VERIFY]  
+D. Section 5, Qualification of Welding Procedures with Filler Metal Additions  
 
 **Q6.** A candidate needs the sample Welding Procedure Specification form itself, for layout  
 reference. Which subsection and figure are correct?
 A. Subsection 9.3 and Figure 13  
-B. Subsection 5.3 and Figure 1 [VERIFY]  
+B. Subsection 5.3 and Figure 1  
 C. Subsection 6.4 and Figure 12  
 D. Subsection 7.11 and Figure 8  
 
@@ -6695,12 +6711,12 @@ D. Subsection 7.11 and Figure 8
 procedure qualification are located. Which subsection?
 A. Subsection 6.6  
 B. Subsection 9.6  
-C. Subsection 5.4 [VERIFY]  
+C. Subsection 5.4  
 D. Subsection 13.5  
 
 **Q8.** A welder has just completed a test, and the result must be checked to confirm the  
 welder — not the procedure — is qualified. Which section governs?
-A. Section 6, Qualification of Welders [VERIFY]  
+A. Section 6, Qualification of Welders  
 B. Section 5, Qualification of Welding Procedures with Filler Metal Additions  
 C. Section 10, Repair and Removal of Weld Defects  
 D. Section 4, Specifications  
@@ -6710,25 +6726,25 @@ position/diameter/thickness combination. Which subsection is correct?
 A. Subsection 6.3, Multiple Qualification  
 B. Subsection 5.4, Essential Variables  
 C. Subsection 12.6, Qualification of Welding Equipment and Operators  
-D. Subsection 6.2, Single Qualification [VERIFY]  
+D. Subsection 6.2, Single Qualification  
 
 **Q10.** A scenario describes a welder qualifying to weld multiple diameter/thickness  
 combinations from one test. Which subsection is correct?
 A. Subsection 6.2, Single Qualification  
 B. Subsection 5.4, Essential Variables  
-C. Subsection 6.3, Multiple Qualification [VERIFY]  
+C. Subsection 6.3, Multiple Qualification  
 D. Subsection 9.7, Visual Acceptance Standards for Undercutting  
 
 **Q11.** A scenario describes alignment, lineup clamp use, and bevel preparation being  
 applied to a production joint whose procedure is already qualified. Which section applies?
 A. Section 5, Qualification of Welding Procedures with Filler Metal Additions  
-B. Section 7, Design and Preparation of a Joint for Production Welding [VERIFY]  
+B. Section 7, Design and Preparation of a Joint for Production Welding  
 C. Section 12, Mechanized Welding with Filler Metal Additions  
 D. Section 6, Qualification of Welders  
 
 **Q12.** Within Section 7, where does the preheat and PWHT subsection sit relative to the  
 section's other production joint topics?
-A. At the end of the section's subsection run [VERIFY]  
+A. At the end of the section's subsection run  
 B. First, before alignment  
 C. It is not part of Section 7 at all  
 D. In the middle, directly after bevel  
@@ -6738,18 +6754,18 @@ section is correct?
 A. Section 9, Acceptance Standards for NDT  
 B. Section 6, Qualification of Welders  
 C. Section 11, Procedures for NDT  
-D. Section 8, Inspection and Testing of Production Welds [VERIFY]  
+D. Section 8, Inspection and Testing of Production Welds  
 
 **Q14.** A candidate needs the accept/reject values applied to a completed production weld's  
 test results. Which section houses those values?
 A. Section 8, Inspection and Testing of Production Welds  
 B. Section 11, Procedures for NDT  
-C. Section 9, Acceptance Standards for NDT [VERIFY]  
+C. Section 9, Acceptance Standards for NDT  
 D. Section 7, Design and Preparation of a Joint for Production Welding  
 
 **Q15.** A scenario describes a radiograph of a production girth weld and asks whether an  
 indication is acceptable. Which subsection?
-A. Subsection 9.3, Radiographic Testing [VERIFY]  
+A. Subsection 9.3, Radiographic Testing  
 B. Subsection 9.6, Ultrasonic Testing  
 C. Subsection 11.1, Radiographic Test Methods  
 D. Subsection 6.6, Nondestructive Testing  
@@ -6757,7 +6773,7 @@ D. Subsection 6.6, Nondestructive Testing
 **Q16.** A scenario supplies a magnetic particle indication on a production weld and asks  
 for an accept/reject call. Which subsection?
 A. Subsection 9.6, Ultrasonic Testing  
-B. Subsection 9.4, Magnetic Particle Testing [VERIFY]  
+B. Subsection 9.4, Magnetic Particle Testing  
 C. Subsection 9.5, Liquid Penetrant Testing  
 D. Subsection 11.2, Magnetic Particle Test Methods  
 
@@ -6766,11 +6782,11 @@ Which subsection?
 A. Subsection 9.4, Magnetic Particle Testing  
 B. Subsection 11.3, Liquid Penetrant Test Methods  
 C. Subsection 6.5, Destructive Testing  
-D. Subsection 9.5, Liquid Penetrant Testing [VERIFY]  
+D. Subsection 9.5, Liquid Penetrant Testing  
 
 **Q18.** A scenario supplies a UT scan reading on a production weld and asks for an  
 accept/reject call. Which subsection?
-A. Subsection 9.6, Ultrasonic Testing [VERIFY]  
+A. Subsection 9.6, Ultrasonic Testing  
 B. Subsection 9.3, Radiographic Testing  
 C. Subsection 11.4, Ultrasonic Test Methods  
 D. Subsection 8.2, Methods of Inspection  
@@ -6779,13 +6795,13 @@ D. Subsection 8.2, Methods of Inspection
 Which subsection and supporting table are correct?
 A. Subsection 9.4 and its magnetic particle table  
 B. Subsection 6.5 and its destructive-test table  
-C. Subsection 9.7 and its undercut dimensions table [VERIFY]  
+C. Subsection 9.7 and its undercut dimensions table  
 D. Subsection 5.4 and its essential-variables table  
 
 **Q20.** A scenario describes a defect found in a production weld that must be authorized,  
 repaired, and re-tested. Which section applies?
 A. Section 9, Acceptance Standards for NDT  
-B. Section 10, Repair and Removal of Weld Defects [VERIFY]  
+B. Section 10, Repair and Removal of Weld Defects  
 C. Section 7, Design and Preparation of a Joint for Production Welding  
 D. Section 5, Qualification of Welding Procedures with Filler Metal Additions  
 
@@ -6794,19 +6810,19 @@ live, relative to Section 9's original production-weld acceptance criteria?
 A. Inside Section 9 itself, as a sub-note  
 B. Nowhere; repaired welds use Section 9 exclusively  
 C. Inside Annex C  
-D. In its own subsection inside Section 10, separate from Section 9 [VERIFY]  
+D. In its own subsection inside Section 10, separate from Section 9  
 
 **Q22.** A scenario asks how a radiograph should be technically produced — exposure,  
 technique, equipment — rather than whether a result passes. Which section is correct instead
 of Section 9?
 A. Section 8, Inspection and Testing of Production Welds  
 B. Section 6, Qualification of Welders  
-C. Section 11, Procedures for NDT [VERIFY]  
+C. Section 11, Procedures for NDT  
 D. Section 10, Repair and Removal of Weld Defects  
 
 **Q23.** A scenario describes a mechanized welding procedure with filler metal added, and  
 asks where its essential variables live. Which subsection?
-A. Subsection 12.5, Section 12 [VERIFY]  
+A. Subsection 12.5, Section 12  
 B. Subsection 5.4, Section 5  
 C. Subsection 13.5, Section 13  
 D. Subsection 6.3, Section 6  
@@ -6814,7 +6830,7 @@ D. Subsection 6.3, Section 6
 **Q24.** A scenario describes a flash-butt welding process that joins metal without adding  
 filler, and asks where its essential variables live. Which subsection?
 A. Subsection 5.4, Section 5  
-B. Subsection 13.5, Section 13 [VERIFY]  
+B. Subsection 13.5, Section 13  
 C. Subsection 12.5, Section 12  
 D. Subsection 9.6, Section 9  
 
@@ -6827,11 +6843,11 @@ B. Yes — Annex A applies automatically to every girth weld regardless of the s
 C. No — Annex A can never apply to a girth weld under any circumstances  
 D. No — Annex A only applies when the governing project specification and qualified  
    procedures actually invoke and satisfy its own stated prerequisites, not merely because
-   CTOD data exists somewhere [VERIFY]
+   CTOD data exists somewhere 
 
 **Q26.** A scenario describes welding performed on a pipeline segment that remains in service  
 throughout the work. Which annex is correct?
-A. Annex B, In-service Welding [VERIFY]  
+A. Annex B, In-service Welding  
 B. Annex A, Alternative Acceptance Standards for Girth Welds  
 C. Section 7, Design and Preparation of a Joint for Production Welding, exclusively  
 D. Annex C, Requests for Interpretation  
@@ -6840,13 +6856,13 @@ D. Annex C, Requests for Interpretation
 a specific provision. Which annex is correct?
 A. Annex A, Alternative Acceptance Standards for Girth Welds  
 B. Annex B, In-service Welding  
-C. Annex C, Requests for Interpretation and Request for Revision to the Document [VERIFY]  
+C. Annex C, Requests for Interpretation and Request for Revision to the Document  
 D. Section 2, Normative References  
 
 **Q28.** What do all three of API 1104's lettered annexes share in a recent edition, unlike  
 AWS D1.1's own annex set?
 A. None carry any binding content  
-B. All three are labeled normative, with no informative annex in the set [VERIFY]  
+B. All three are labeled normative, with no informative annex in the set  
 C. All three are labeled informative  
 D. Each annex duplicates a numbered section exactly  
 
@@ -6856,7 +6872,7 @@ A. The table must belong to Section 6 specifically
 B. This is a misprint; all API 1104 tables carry section prefixes  
 C. The table is actually part of an annex, not a numbered section  
 D. Table numbers run sequentially through the whole document rather than being prefixed by  
-   section number [VERIFY]
+   section number 
 
 **Q30.** A candidate reads "Section 9" on an API 1104 tab and expects the same subject as  
 "Clause 9" from the AWS D1.1 track studied earlier. What is wrong with this expectation?
@@ -6864,7 +6880,7 @@ A. Nothing; both codes number identical topics identically
 B. API 1104 has no Section 9 at all  
 C. API 1104 uses "Sections" and AWS D1.1 uses "Clauses" — the same number covers unrelated  
    topics in each code; Section 9 here is Acceptance Standards for NDT, not D1.1's Clause 9
-   subject [VERIFY]
+   subject 
 D. This expectation only fails for tubular structures  
 
 **Q31.** A candidate's old prep sheet lists a subsection number for welder qualification that  
@@ -6872,14 +6888,14 @@ does not match the section printed in the current copy on the desk. What is the 
 response?
 A. Trust the prep sheet, since section numbers never change between editions  
 B. Confirm the section skeleton against the table of contents of the exact code copy on the  
-   desk, using the section title rather than the remembered number [VERIFY]
+   desk, using the section title rather than the remembered number 
 C. Split the difference and average the two numbers  
 D. Assume the prep sheet is correct because it is more recent than the current sitting  
 
 **Q32.** A candidate answers a question about who holds the right to reject a completed weld  
 by citing accept/reject values instead of inspection authority. What error occurred?
 A. A wrong-section trap — Section 8 (who may inspect) was needed, not Section 9 (accept/  
-   reject values) [VERIFY]
+   reject values) 
 B. A wrong-annex trap  
 C. A process-type branch trap  
 D. An edition-numbering trap  
@@ -6891,7 +6907,7 @@ A. Section 6, Qualification of Welders
 B. Section 8, Inspection and Testing of Production Welds  
 C. Section 10, Repair and Removal of Weld Defects  
 D. Section 11, Procedures for NDT — it covers how each NDE method is technically performed,  
-   separate from Section 9's pass/fail values [VERIFY]
+   separate from Section 9's pass/fail values 
 
 **Q34.** A scenario names a mechanized welding process and a candidate defaults to Section  
 6's general welder qualification provisions out of habit. What is the correct target
@@ -6899,14 +6915,13 @@ instead?
 A. Section 5, Qualification of Welding Procedures with Filler Metal Additions  
 B. Section 13, Automatic Welding Without Filler Metal Additions  
 C. Section 12, Mechanized Welding with Filler Metal Additions, including its own  
-   equipment/operator qualification subsection [VERIFY]
+   equipment/operator qualification subsection 
 D. Section 9, Acceptance Standards for NDT  
 
-**Q35.** Why does this exam tag every real section, subsection, table, figure, and annex  
-location with `[VERIFY]` rather than presenting it as a fixed, unqualified number?
+**Q35.** Why should every real section, subsection, table, figure, and annex location in this exam be confirmed against your own code copy rather than treated as a fixed, unqualified number?  
 A. Because these are real, code-sourced facts that can shift between editions and must be  
    confirmed by the candidate against their own current code copy before being relied on
-   [VERIFY]
+ 
 B. Because API never revises its numbering between editions  
 C. Because the numbers in this exam are entirely invented for teaching purposes  
 D. Because Part C never actually requires knowing section numbers  
@@ -6918,7 +6933,7 @@ D. Because Part C never actually requires knowing section numbers
 The next ten items use the WeldPass Practice Clause Set (Chapter 20) only — the same
 code-agnostic reference used in Chapter 21's D1.1 exam, with different numeric scenarios.
 Every value below traces to Chapter 20's end-of-file VALUES-INDEX; none of it is real API
-1104 content, so none of it carries `[VERIFY]`.
+1104 content, so none of it is a real code fact.
 
 **Q36. (Practice Clause Set)** A Group II base metal plate 0.4 in thick is about to be  
 welded. What is the minimum preheat/interpass temperature per Table 4.2?
@@ -7005,73 +7020,73 @@ D. A wrong-table trap — Table 4.2 (minimum preheat, by group and thickness) wa
 
 ### Answer key
 
-**Q1: B** — Section 1 (Scope) defines API 1104's scope and applicability [VERIFY].  
-**Q2: D** — Section 2 (Normative References) is the dedicated references section [VERIFY].  
+**Q1: B** — Section 1 (Scope) defines API 1104's scope and applicability.  
+**Q2: D** — Section 2 (Normative References) is the dedicated references section.  
 **Q3: A** — Section 3 (Terms, Definitions, Acronyms, and Abbreviations) is the dedicated  
-definitions/acronyms section [VERIFY].
+definitions/acronyms section.
 **Q4: C** — Section 4 (Specifications) covers baseline equipment and material requirements  
-before qualification work begins [VERIFY].
+before qualification work begins.
 **Q5: D** — Section 5 (Qualification of Welding Procedures with Filler Metal Additions)  
-governs manual/semiautomatic procedure qualification by test [VERIFY].
-**Q6: B** — The sample WPS form is shown at subsection 5.3, Figure 1 [VERIFY].  
+governs manual/semiautomatic procedure qualification by test.
+**Q6: B** — The sample WPS form is shown at subsection 5.3, Figure 1.  
 **Q7: C** — Essential variables for manual/semiautomatic procedure qualification are at  
-subsection 5.4 [VERIFY].
+subsection 5.4.
 **Q8: A** — Section 6 (Qualification of Welders) governs checking a completed welder  
-qualification test [VERIFY].
+qualification test.
 **Q9: D** — Single qualification (one position/diameter/thickness combination) is at  
-subsection 6.2 [VERIFY].
+subsection 6.2.
 **Q10: C** — Multiple qualification (a welder qualifying multiple combinations from one  
-test) is at subsection 6.3 [VERIFY].
+test) is at subsection 6.3.
 **Q11: B** — Section 7 (Design and Preparation of a Joint for Production Welding) governs  
-production-joint fit-up and preparation once the procedure is already qualified [VERIFY].
-**Q12: A** — Preheat and PWHT sits at the end of Section 7's subsection run [VERIFY].  
+production-joint fit-up and preparation once the procedure is already qualified.
+**Q12: A** — Preheat and PWHT sits at the end of Section 7's subsection run.  
 **Q13: D** — Section 8 (Inspection and Testing of Production Welds) covers rights of  
-inspection [VERIFY].
+inspection.
 **Q14: C** — Section 9 (Acceptance Standards for NDT) houses the accept/reject values for  
-production weld test results [VERIFY].
+production weld test results.
 **Q15: A** — Radiographic testing acceptance for a production weld is at subsection 9.3  
-[VERIFY].
-**Q16: B** — Magnetic particle testing acceptance is at subsection 9.4 [VERIFY].  
-**Q17: D** — Liquid penetrant testing acceptance is at subsection 9.5 [VERIFY].  
-**Q18: A** — Ultrasonic testing acceptance is at subsection 9.6 [VERIFY].  
+.
+**Q16: B** — Magnetic particle testing acceptance is at subsection 9.4.  
+**Q17: D** — Liquid penetrant testing acceptance is at subsection 9.5.  
+**Q18: A** — Ultrasonic testing acceptance is at subsection 9.6.  
 **Q19: C** — Undercut dimensions are governed by subsection 9.7 and its supporting maximum  
-undercut table [VERIFY].
+undercut table.
 **Q20: B** — Section 10 (Repair and Removal of Weld Defects) governs authorization, repair,  
-and re-testing of a defect [VERIFY].
+and re-testing of a defect.
 **Q21: D** — Section 10 carries its own repair-specific acceptance criteria in a subsection  
-separate from Section 9's original production-weld criteria [VERIFY].
+separate from Section 9's original production-weld criteria.
 **Q22: C** — Section 11 (Procedures for NDT) covers how each NDE method is technically  
-performed, separate from Section 9's accept/reject values [VERIFY].
+performed, separate from Section 9's accept/reject values.
 **Q23: A** — Essential variables for a mechanized procedure are at subsection 12.5, inside  
-Section 12 [VERIFY].
+Section 12.
 **Q24: B** — Essential variables for an automatic, filler-free procedure (such as flash-butt  
-welding) are at subsection 13.5, inside Section 13 [VERIFY].
+welding) are at subsection 13.5, inside Section 13.
 **Q25: D** — Annex A only applies when the project specification and qualified procedures  
 actually invoke and satisfy its own prerequisites — not merely because ECA/CTOD data exists
-somewhere [VERIFY].
+somewhere.
 **Q26: A** — Annex B (In-service Welding) governs welding performed on a pipeline or  
-facility that remains in service [VERIFY].
+facility that remains in service.
 **Q27: C** — Annex C (Requests for Interpretation and Request for Revision to the Document)  
-is the administrative annex for interpretation/revision requests [VERIFY].
+is the administrative annex for interpretation/revision requests.
 **Q28: B** — In a recent edition, all three of API 1104's lettered annexes are labeled  
-normative, unlike AWS D1.1's mixed normative/informative annex set [VERIFY].
+normative, unlike AWS D1.1's mixed normative/informative annex set.
 **Q29: D** — API 1104 tables number sequentially through the document rather than carrying a  
-section-number prefix [VERIFY].
+section-number prefix.
 **Q30: C** — API 1104 uses "Sections," AWS D1.1 uses "Clauses" — the same number covers  
-unrelated topics in each code [VERIFY].
+unrelated topics in each code.
 **Q31: B** — Confirming the section skeleton against the exact code copy's own table of  
 contents, using the title, is the safest defense against the edition-numbering trap
-[VERIFY].
+.
 **Q32: A** — This is a wrong-section trap: Section 8 (who may inspect) was needed, not  
-Section 9 (accept/reject values) [VERIFY].
+Section 9 (accept/reject values).
 **Q33: D** — Section 11 (Procedures for NDT) covers how the test method is technically  
-performed, separate from Section 9's pass/fail values [VERIFY].
+performed, separate from Section 9's pass/fail values.
 **Q34: C** — Section 12 (Mechanized Welding with Filler Metal Additions), including its own  
 equipment/operator qualification subsection, governs a mechanized process instead of Section
-6's general provisions [VERIFY].
+6's general provisions.
 **Q35: A** — Section, subsection, table, figure, and annex numbers are real facts sourced  
 from the code itself, subject to revision between editions, so every one is tagged for the
-candidate's own confirmation [VERIFY].
+candidate's own confirmation.
 **Q36: B** — Group II, thickness ≤ 1/2 in: Table 4.2 requires 100°F (38°C).  
 **Q37: D** — Group II, thickness > 1 in: Table 4.2 requires 250°F (121°C).  
 **Q38: C** — Thickness of the thicker part = 0.4 in, which falls in the "> 1/4-1/2 in" row of  
@@ -7118,8 +7133,8 @@ from Part B, where the specification is supplied for you at the station.
 Independently — each part has its own pass mark, and only a failed part is retested.
 
 **4. Roughly how many questions and how much time does Part C give you?**  
-About 40 questions across roughly 2 hours [VERIFY] — call it about 2.5 to 3.3 minutes per
-question [VERIFY].
+About 40 questions across roughly 2 hours — call it about 2.5 to 3.3 minutes per
+question.
 
 **5. What are the two codes this book covers for Part C?**  
 AWS D1.1 (Structural Steel) and API 1104 (Pipeline) — the candidate chooses one.
@@ -7146,126 +7161,126 @@ your desk, every time — never against memory.
 ## D1.1: Structure Map
 
 **11. D1.1: How many numbered clauses does the current edition use?**  
-Eleven [VERIFY].
+Eleven.
 
 **12. D1.1: Which clause is the dedicated definitions clause?**  
-Clause 3, Terms and Definitions [VERIFY].
+Clause 3, Terms and Definitions.
 
 **13. D1.1: Which clause lets a WPS qualify for use without a procedure qualification test?**  
-Clause 5, Prequalification of WPSs [VERIFY].
+Clause 5, Prequalification of WPSs.
 
 **14. D1.1: Which clause governs qualifying a WPS or welder by test instead?**  
-Clause 6, Qualification [VERIFY].
+Clause 6, Qualification.
 
 **15. D1.1: Which clause houses every NDE method's acceptance-criteria tables?**  
-Clause 8, Inspection [VERIFY].
+Clause 8, Inspection.
 
 **16. D1.1: Which clause is self-contained for stud welding?**  
-Clause 9, Stud Welding [VERIFY].
+Clause 9, Stud Welding.
 
 **17. D1.1: Which clause governs round or box tubular connections?**  
-Clause 10, Tubular Structures [VERIFY].
+Clause 10, Tubular Structures.
 
 **18. D1.1: Which clause governs welding on an already-in-service structure?**  
-Clause 11, Strengthening and Repair of Existing Structures [VERIFY].
+Clause 11, Strengthening and Repair of Existing Structures.
 
 **19. D1.1: What single check determines whether an annex's content is binding?**  
 Whether the annex is labeled normative or informative — never guess from position or
-length [VERIFY].
+length.
 
 **20. D1.1: What changed between the pre-2020 nine-clause scheme and the current scheme?**  
 References and Definitions became their own numbered clauses, pushing Design,
-Prequalification, Qualification, Fabrication, and Inspection to higher numbers [VERIFY].
+Prequalification, Qualification, Fabrication, and Inspection to higher numbers.
 
 ## D1.1: High-Frequency Lookups
 
 **21. D1.1: Where do visual acceptance criteria live?**  
-Table 8.1, Clause 8 [VERIFY].
+Table 8.1, Clause 8.
 
 **22. D1.1: Where do UT acceptance criteria live?**  
-Table 8.2, Clause 8 [VERIFY].
+Table 8.2, Clause 8.
 
 **23. D1.1: Where are RT acceptance criteria for a qualification test weld?**  
-Subclause 8.12.2, Clause 8 [VERIFY].
+Subclause 8.12.2, Clause 8.
 
 **24. D1.1: Where does the preheat requirements table live?**  
-Table 5.8, Clause 5 [VERIFY].
+Table 5.8, Clause 5.
 
 **25. D1.1: Where are the prequalified joint detail drawings?**  
-Figures 5.1 and 5.2, Clause 5 [VERIFY].
+Figures 5.1 and 5.2, Clause 5.
 
 **26. D1.1: Which tables confirm a base metal/filler metal combination is inside the  
 prequalified envelope at all?**
-Tables 5.3 and 5.4, Clause 5 [VERIFY].
+Tables 5.3 and 5.4, Clause 5.
 
 **27. D1.1: Where does the minimum fillet weld size table (by thickness) live?**  
-Table 7.7, Clause 7 [VERIFY].
+Table 7.7, Clause 7.
 
 **28. D1.1: Name the classic wrong-table pair candidates swap inside Clause 8.**  
 Table 8.1 (visual) and Table 8.2 (UT) — both share a similar shape and live in the same
-clause [VERIFY].
+clause.
 
 ## API 1104: Structure Map
 
 **29. API 1104: How many numbered sections does a recent edition use?**  
-Thirteen [VERIFY].
+Thirteen.
 
 **30. API 1104: Which section is the dedicated definitions/acronyms section?**  
-Section 3, Terms, Definitions, Acronyms, and Abbreviations [VERIFY].
+Section 3, Terms, Definitions, Acronyms, and Abbreviations.
 
 **31. API 1104: Which section qualifies a manual/semiautomatic WPS by test?**  
-Section 5, Qualification of Welding Procedures with Filler Metal Additions [VERIFY].
+Section 5, Qualification of Welding Procedures with Filler Metal Additions.
 
 **32. API 1104: Which section qualifies the welder rather than the procedure?**  
-Section 6, Qualification of Welders [VERIFY].
+Section 6, Qualification of Welders.
 
 **33. API 1104: Which section governs production-joint fit-up once the procedure is already  
 qualified?**
-Section 7, Design and Preparation of a Joint for Production Welding [VERIFY].
+Section 7, Design and Preparation of a Joint for Production Welding.
 
 **34. API 1104: Which section covers who may inspect and how inspection personnel are  
 qualified?**
-Section 8, Inspection and Testing of Production Welds [VERIFY].
+Section 8, Inspection and Testing of Production Welds.
 
 **35. API 1104: Which section houses accept/reject values for every major NDE method?**  
-Section 9, Acceptance Standards for NDT [VERIFY].
+Section 9, Acceptance Standards for NDT.
 
 **36. API 1104: Which section covers authorization, repair, and re-testing of a defect?**  
-Section 10, Repair and Removal of Weld Defects [VERIFY].
+Section 10, Repair and Removal of Weld Defects.
 
 **37. API 1104: Which section covers how each NDE method is technically performed?**  
-Section 11, Procedures for NDT [VERIFY].
+Section 11, Procedures for NDT.
 
 **38. API 1104: What do all three lettered annexes share, unlike AWS D1.1's mixed set?**  
 All three are labeled normative — there is no informative annex in API 1104's set
-[VERIFY].
+.
 
 ## API 1104: High-Frequency Lookups
 
 **39. API 1104: Where does RT acceptance for a production weld live?**  
-Subsection 9.3 [VERIFY].
+Subsection 9.3.
 
 **40. API 1104: Where does UT acceptance for a production weld live?**  
-Subsection 9.6 [VERIFY].
+Subsection 9.6.
 
 **41. API 1104: Where does the maximum allowed undercut dimension live?**  
-Subsection 9.7, with its supporting undercut dimensions table [VERIFY].
+Subsection 9.7, with its supporting undercut dimensions table.
 
 **42. API 1104: Where do essential variables for a manual/semiautomatic procedure live?**  
-Subsection 5.4 [VERIFY].
+Subsection 5.4.
 
 **43. API 1104: Where do essential variables for a mechanized procedure live?**  
-Subsection 12.5, Section 12 [VERIFY].
+Subsection 12.5, Section 12.
 
 **44. API 1104: Where do essential variables for an automatic, filler-free procedure live?**  
-Subsection 13.5, Section 13 [VERIFY].
+Subsection 13.5, Section 13.
 
 **45. API 1104: Which annex is the fitness-for-service/ECA branch, and is it automatic?**  
 Annex A — but it only applies when the scenario's own project specification actually
-invokes and satisfies its prerequisites, never assumed by default [VERIFY].
+invokes and satisfies its prerequisites, never assumed by default.
 
 **46. API 1104: Which annex governs welding performed on a pipeline that stays in service?**  
-Annex B, In-service Welding [VERIFY].
+Annex B, In-service Welding.
 
 ## Traps — Both Codes
 
@@ -7360,14 +7375,14 @@ annex's letter alone says nothing about whether it binds; only its printed **nor
 **informative** label does.
 
 **Clause** — AWS D1.1's term for its top-level numbered divisions (Clause 1 through
-Clause 11 in the current edition [VERIFY]). API 1104 calls the equivalent division a
+Clause 11 in the current edition). API 1104 calls the equivalent division a
 **Section** instead — a labeling difference, not a synonym, and the same number covers
 unrelated topics in each code.
 
 **Edition-numbering trap** — the risk that a clause, section, or annex number memorized
 from an old prep sheet, an old instructor's notes, or a borrowed code copy no longer matches
 the edition on the candidate's own desk, because both AWS D1.1 and API 1104 have been
-renumbered across editions [VERIFY]. The defense is always the same: confirm the title in
+renumbered across editions. The defense is always the same: confirm the title in
 the table of contents of the exact copy in hand, not the remembered number.
 
 **Essential variable** — a welding condition (amperage, thickness range, position, and
@@ -7398,7 +7413,7 @@ that is approved for use without a separate qualification test, provided it fall
 inside the stated limits.
 
 **Section** — API 1104's term for its top-level numbered divisions (Section 1 through
-Section 13 in a recent edition [VERIFY]).
+Section 13 in a recent edition).
 
 **Table of contents (TOC)** — the front-of-book listing of clause or section titles and
 page numbers; the fastest entry point when the candidate already knows the broad topic area
@@ -7419,13 +7434,13 @@ page keeps it sharp for the one day it counts.
 
 - **Bring your own permitted code copy.** Part C is open-book in the sense that you supply
   the code — confirm with AWS which editions and annotation rules (tabbing, highlighting)
-  are currently permitted before your test date [VERIFY].
+  are currently permitted before your test date.
 - **Confirm your logistics.** Location, required identification, what you may bring to the
   station beyond your code book, and your reporting time. Surprises cost focus before you
   have opened the book once.
 - **Confirm the current format.** Question count, time limit, and passing score are all
   subject to change; verify the current figures with AWS ahead of your exam date rather than
-  relying on any single study guide's numbers [VERIFY].
+  relying on any single study guide's numbers.
 
 ## The find-the-clause method — run it on every item
 
@@ -7453,7 +7468,7 @@ page keeps it sharp for the one day it counts.
 ## Time budget
 
 - Set an informal per-question time budget from the total time and question count given at
-  your station before you start the clock [VERIFY exact figures with AWS].
+  your station before you start the clock.
 - If one question is running long, record your best current answer, flag it, and move on. A
   flagged answer beats a blank one; a blank one beats a rushed pass through everything that
   follows it.

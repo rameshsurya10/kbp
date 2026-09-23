@@ -188,7 +188,7 @@ A double is a tractor pulling two trailers. The trick is that a trailer's kingpi
 
 The Doubles and Triples knowledge test is multiple choice. Most states use **20 questions**, and you need **80% correct to pass — that's 16 of 20 right.**
 
-The T endorsement is added by passing this **written test**; there is no separate driving test just for the T endorsement itself. [VERIFY: knowledge-test-only — driving-tests.org / ELDT Nation; confirm vs. your state DMV — 2026-06-24] Because doubles and triples are combination vehicles, the endorsement goes on a **Class A CDL.** [VERIFY: Class A only — ELDT Nation / Mass.gov; not stated verbatim in AAMVA §7 — 2026-06-24]
+The T endorsement is added by passing this **written test**; there is no separate driving test just for the T endorsement itself. Because doubles and triples are combination vehicles, the endorsement goes on a **Class A CDL.** 
 
 **why it matters.** Eighty percent leaves room to miss only four questions. The high-yield topics — the crack-the-whip rollover, trailer order, coupling and uncoupling, and the air-brake check — are where the points are. Drill those and you've covered most of the test.
 
@@ -317,8 +317,8 @@ So the **last trailer in the line is the one most likely to roll over.** It feel
 
 Here is what the swing grows to:
 
-- With a set of **doubles**, the rear trailer is about **twice as likely** to turn over as the tractor — a rearward amplification of about **2.0.** [VERIFY: AAMVA §6 (Figure 6-1) — 2026-06-24]
-- With a set of **triples**, you can roll the last trailer about **3.5 times as easily** as a normal five-axle tractor-semi. [VERIFY: AAMVA §6 (Figure 6-1) — 2026-06-24]
+- With a set of **doubles**, the rear trailer is about **twice as likely** to turn over as the tractor — a rearward amplification of about **2.0.** 
+- With a set of **triples**, you can roll the last trailer about **3.5 times as easily** as a normal five-axle tractor-semi. 
 
 Doubles and triples are also less stable than other commercial vehicles. There are more joints, more trailers, and more things that can go wrong.
 
@@ -367,7 +367,7 @@ The thread through all of it: a long rig can't react fast, so you react early fo
 
 When you build a double or a triple, the order of the trailers matters. The rule is short:
 
-The **more heavily loaded** trailer goes **first** — directly behind the tractor. The **lighter** trailer goes at the **rear.** [VERIFY: AAMVA §7.2 — 2026-06-24]
+The **more heavily loaded** trailer goes **first** — directly behind the tractor. The **lighter** trailer goes at the **rear.** 
 
 Never put a lighter trailer ahead of a heavier one. A light trailer at the back is steadier and less likely to be thrown around by the crack-the-whip effect. A heavy trailer riding last would swing harder and roll easier — the opposite of what you want.
 
@@ -537,7 +537,7 @@ Putting a double or a triple together is mostly about doing the right steps in t
 
 Before you couple anything, the second (rear) trailer has to be held still so it can't roll while you work behind it. There are three ways to do that, and any one of them counts.
 
-- **Set its spring (emergency) brakes.** Drive the tractor close, connect the emergency air line, charge the trailer's air tank, then disconnect the emergency line. That sets the emergency brakes — as long as the slack adjusters are right. [VERIFY: AAMVA §7.2 — 2026-06-24]
+- **Set its spring (emergency) brakes.** Drive the tractor close, connect the emergency air line, charge the trailer's air tank, then disconnect the emergency line. That sets the emergency brakes — as long as the slack adjusters are right. 
 - **Use the parking-brake control.** If the trailer or dolly has a parking-brake control, set it.
 - **Chock the wheels.** Put blocks at the wheels. If you have any doubt the brakes will hold, chock them.
 
@@ -549,9 +549,9 @@ Before you couple anything, the second (rear) trailer has to be held still so it
 
 ## 3.2 The converter dolly
 
-A double's second trailer can't hook straight to the first one. A small coupling unit fills the gap. It is the **converter dolly:** one or two axles with a fifth wheel on top, so a trailer can hook to the rear of the rig and make a double. [VERIFY: AAMVA §7.2 — 2026-06-24]
+A double's second trailer can't hook straight to the first one. A small coupling unit fills the gap. It is the **converter dolly:** one or two axles with a fifth wheel on top, so a trailer can hook to the rear of the rig and make a double. 
 
-To start, you get the dolly into place in front of the rear trailer. Release the dolly brakes first — open the air-tank petcock, or use the dolly parking-brake control if it has spring brakes. Not every converter dolly has spring brakes, so on some you may have to chock its wheels instead to hold it. [VERIFY: AAMVA §7.2 — 2026-06-24] Then move it into position. If it's close, you can wheel it by hand. If not, use the tractor and first trailer to push it into place. Either way, line the dolly up so it sits **in line with the kingpin** of the rear trailer.
+To start, you get the dolly into place in front of the rear trailer. Release the dolly brakes first — open the air-tank petcock, or use the dolly parking-brake control if it has spring brakes. Not every converter dolly has spring brakes, so on some you may have to chock its wheels instead to hold it. Then move it into position. If it's close, you can wheel it by hand. If not, use the tractor and first trailer to push it into place. Either way, line the dolly up so it sits **in line with the kingpin** of the rear trailer.
 
 **why it matters.** The dolly carries its own fifth wheel and locking jaws. It is the part that lets a second or third trailer join the rig at all.
 
@@ -563,15 +563,15 @@ To start, you get the dolly into place in front of the rear trailer. Release the
 
 This is the high-yield part. Once the rear trailer is secure and the dolly is in line with the kingpin, you couple in this order. Do not skip a step or trade two of them around.
 
-- **Check the trailer height.** The rear trailer must sit **slightly lower than the center of the fifth wheel.** That way the trailer lifts a little as the dolly pushes under it, and the jaws can close. Too high and you ride over the kingpin; too low and you slam the fifth wheel. [VERIFY: AAMVA §7.2 — 2026-06-24]
+- **Check the trailer height.** The rear trailer must sit **slightly lower than the center of the fifth wheel.** That way the trailer lifts a little as the dolly pushes under it, and the jaws can close. Too high and you ride over the kingpin; too low and you slam the fifth wheel. 
 - **Back the dolly under** the rear trailer.
 - **Raise the landing gear slightly** off the ground, so nothing gets torn off if the trailer shifts.
 - **Test the coupling** by pulling the dolly forward against the kingpin of the second trailer. It should hold.
-- **Make the visual check.** Get under and look. There must be **no space between the upper and lower fifth wheel,** and the **locking jaws must be closed around the kingpin.** If you see daylight between the plates, the coupling is not safe. [VERIFY: AAMVA §7.2 — 2026-06-24]
+- **Make the visual check.** Get under and look. There must be **no space between the upper and lower fifth wheel,** and the **locking jaws must be closed around the kingpin.** If you see daylight between the plates, the coupling is not safe. 
 - **Connect the lines:** safety chains, air hoses, and light cords.
-- **Set the rear shut-off valves.** Close the converter dolly's air-tank petcock, and close the shut-off valves at the **rear of the second (last) trailer.** Then **open** the shut-off valves at the **rear of the first (front) trailer.** [VERIFY: AAMVA §7.2 — 2026-06-24]
+- **Set the rear shut-off valves.** Close the converter dolly's air-tank petcock, and close the shut-off valves at the **rear of the second (last) trailer.** Then **open** the shut-off valves at the **rear of the first (front) trailer.** 
 - **Raise the landing gear all the way up.**
-- **Charge the trailers and check for air at the rear.** Push the air-supply knob in to send air back. Then go to the **rear of the second trailer** and open the emergency-line shut-off — you should hear air. If there's no air at the back, something is wrong and the brakes won't work. [VERIFY: AAMVA §7.2 — 2026-06-24]
+- **Charge the trailers and check for air at the rear.** Push the air-supply knob in to send air back. Then go to the **rear of the second trailer** and open the emergency-line shut-off — you should hear air. If there's no air at the back, something is wrong and the brakes won't work. 
 
 **why it matters.** Each step guards a real failure. Wrong height bends parts or skips the lock. A skipped visual check lets a rig roll with the jaws open. Wrong valve settings, or no air at the rear, leave the back trailer with no brakes.
 
@@ -583,7 +583,7 @@ This is the high-yield part. Once the rear trailer is secure and the dolly is in
 
 A triple is just a double with one more trailer and one more dolly. You build it back-to-front, using the doubles method twice. The order matters here too.
 
-- **Couple trailers two and three first,** using the same doubles steps from 3.3 — dolly in line with the kingpin, back under, visual check, valves, air. [VERIFY: AAMVA §7.2 — 2026-06-24]
+- **Couple trailers two and three first,** using the same doubles steps from 3.3 — dolly in line with the kingpin, back under, visual check, valves, air. 
 - **Uncouple the tractor** and pull it away from that pair.
 - **Couple the tractor to the first trailer,** the normal tractor-and-trailer way.
 - **Dolly the first trailer to the second.** Move the dolly into place and couple the first to the second with the doubles method. The triple is now built.
@@ -851,7 +851,7 @@ Taking a double or triple apart is a step-by-step job, just like putting it toge
 
 To drop the rear trailer of a double, you pull the converter dolly out from under it. You do not just unhook the dolly where it sits. Here is the order:
 
-1. **Park the rig in a straight line on firm, level ground.** [VERIFY: AAMVA §7.2 — 2026-06-24]
+1. **Park the rig in a straight line on firm, level ground.** 
 2. **Set the parking brakes** so the rig won't move.
 3. **Chock the second trailer's wheels** if it has no spring brakes.
 4. **Lower the second trailer's landing gear** enough to take some weight off the dolly.
@@ -863,7 +863,7 @@ To drop the rear trailer of a double, you pull the converter dolly out from unde
 
 **why it matters.** Each early step holds the rear trailer in place before you free the dolly. Lowering the landing gear first means the trailer is already carrying its own weight, so it won't drop when the dolly slides out. Pulling the dolly out from under the trailer — instead of unhooking it in place — is what keeps you safe (4.2).
 
-**on the test.** Expect a question on the order. The big ones: park on level ground first, take weight off the dolly with the landing gear, and **pull the dolly out from under the rear trailer last.** [VERIFY: AAMVA §7.2 — 2026-06-24]
+**on the test.** Expect a question on the order. The big ones: park on level ground first, take weight off the dolly with the landing gear, and **pull the dolly out from under the rear trailer last.** 
 
 **memory hook.** **Park, brake, chock, lower — then free the dolly and pull out.** Lock it down before you let it go.
 
@@ -879,7 +879,7 @@ Once the dolly is out from under the rear trailer, it is still hooked to the fir
 
 The key safety rule sits behind all of this:
 
-**what the rule is.** **Never unlock the pintle hook while the dolly is still under the rear trailer.** [VERIFY: AAMVA §7.2 — 2026-06-24] That is why 4.1 has you pull the dolly out first, and only then release the pintle hook here in 4.2.
+**what the rule is.** **Never unlock the pintle hook while the dolly is still under the rear trailer.** That is why 4.1 has you pull the dolly out first, and only then release the pintle hook here in 4.2.
 
 **why it matters.** If the dolly is still under the loaded rear trailer and you pop the pintle hook, the dolly tow bar can fly up. That can hurt you, and it leaves the dolly in a spot where re-coupling is very hard. Get the dolly out from under the trailer first — then it's safe to unhook.
 
@@ -891,7 +891,7 @@ The key safety rule sits behind all of this:
 
 Steps 1 and 2 of 4.1 are not throwaway lines. They set up everything else.
 
-**what the rule is.** Before you uncouple, park the whole rig **in a straight line** on **firm, level ground**, then **set the parking brakes.** [VERIFY: AAMVA §7.2 — 2026-06-24] Add wheel chocks to the trailer that has no spring brakes.
+**what the rule is.** Before you uncouple, park the whole rig **in a straight line** on **firm, level ground**, then **set the parking brakes.** Add wheel chocks to the trailer that has no spring brakes.
 
 **why it matters.** A trailer parked on a slope wants to roll the moment you free it. Level ground takes that pull away. A straight line keeps the dolly from binding sideways as you pull it out, so it slides free instead of jamming. Parking brakes and chocks are the backup that holds the rig still while your hands are down between the trailers.
 
@@ -1051,7 +1051,7 @@ You still do the normal seven-step inspection from Section 2, including the walk
 This is the heart of the chapter. Walk each connection where one trailer meets the next and check both the lower and upper fifth wheel, the pintle hook, and the safety chains.
 
 - **Lower fifth wheel** — securely mounted to the frame, no missing or damaged parts, and enough grease. There should be **no space** between the upper and lower fifth wheel.
-- **Locking jaws** — the jaws must close **around the shank, not the head, of the kingpin.** [VERIFY: AAMVA §7.3 — 2026-06-24]
+- **Locking jaws** — the jaws must close **around the shank, not the head, of the kingpin.** 
 - **Safety latch** — the release arm seated and the safety latch (lock) engaged.
 - **Upper fifth wheel** — the glide plate securely mounted to the trailer frame, and the kingpin not damaged.
 - **Pintle hook** — latched, with the **pintle-eye of the dolly seated in the pintle hook** of the trailer.
@@ -1094,9 +1094,9 @@ If the tractor has a sliding fifth wheel, and on every trailer's landing gear, c
 
 This is the most-tested inspection fact in the chapter, and the direction matters. The shut-off valves sit at the rear of each trailer, where the air lines would pass to a trailer behind. They control whether air can flow on past.
 
-- **Front trailers** — the rear shut-off valves on the front trailer(s) are **OPEN**, so air passes back to the next trailer. [VERIFY: AAMVA §7.3 — 2026-06-24]
-- **Last trailer** — the rear shut-off valves on the **last (rear) trailer are CLOSED**, because there is no trailer behind it to feed. [VERIFY: AAMVA §7.3 — 2026-06-24]
-- **Converter dolly** — the converter dolly **air-tank drain valve is CLOSED.** [VERIFY: AAMVA §7.3 — 2026-06-24]
+- **Front trailers** — the rear shut-off valves on the front trailer(s) are **OPEN**, so air passes back to the next trailer. 
+- **Last trailer** — the rear shut-off valves on the **last (rear) trailer are CLOSED**, because there is no trailer behind it to feed. 
+- **Converter dolly** — the converter dolly **air-tank drain valve is CLOSED.** 
 
 **why it matters.** Air has to reach every trailer's brakes. If a front trailer's rear valve is closed, air stops there and the trailers behind it have no brakes. If the last trailer's rear valve is open, air leaks out the back and you can lose pressure for the whole rig.
 
@@ -1361,7 +1361,7 @@ A double or triple is only as safe as the air that reaches its brakes. With two 
 
 Start by making sure the rig can't roll. Set the tractor parking brake and chock the wheels. Let the air pressure build to normal. Then push in the red **"trailer air supply"** knob — that charges the emergency (supply) lines back through the trailers.
 
-Now prove the air made it all the way back. Walk to the rear of the **last** trailer and open the **emergency-line shut-off valve** there. On the last trailer that rear valve is **normally kept closed** (you set it that way when you coupled); you **open it only for this check,** listen, then **close it again.** You should **hear air escaping.** That hiss tells you the whole system is charged, front to back. Close the valve. Check the service line the same way, with the trailer brakes applied. [VERIFY: AAMVA §7.4 — open the emergency line at the rear of the LAST trailer; you should HEAR air — 2026-06-24]
+Now prove the air made it all the way back. Walk to the rear of the **last** trailer and open the **emergency-line shut-off valve** there. On the last trailer that rear valve is **normally kept closed** (you set it that way when you coupled); you **open it only for this check,** listen, then **close it again.** You should **hear air escaping.** That hiss tells you the whole system is charged, front to back. Close the valve. Check the service line the same way, with the trailer brakes applied. 
 
 If you **don't** hear air, the shut-off valves on the trailers or dollies aren't all open. You must have air all the way to the back, or the rear brakes are dead weight.
 
@@ -1375,7 +1375,7 @@ If you **don't** hear air, the shut-off valves on the trailers or dollies aren't
 
 The tractor protection valve guards your tractor's air if a trailer line breaks. Test it like this. Charge the system to normal pressure with the air-supply knob in. Shut the engine off. Then step **on and off** the brake pedal several times to bleed the tank pressure down.
 
-Watch the **trailer air supply / tractor protection control.** As pressure drops, it should **pop out** on its own — moving from "normal" to "emergency." It usually pops in the **20 to 45 psi** range, depending on the maker. [VERIFY: AAMVA §7.4 — tractor protection control pops out, usually 20–45 psi — 2026-06-24]
+Watch the **trailer air supply / tractor protection control.** As pressure drops, it should **pop out** on its own — moving from "normal" to "emergency." It usually pops in the **20 to 45 psi** range, depending on the maker. 
 
 **why it matters.** If this valve doesn't pop out, a leak in an air hose or a trailer brake could drain all the tractor's air. The emergency brakes could slam on while you're moving, and you could lose control.
 
@@ -1403,7 +1403,7 @@ One thing to keep straight: you **test** the trailer brakes with the **hand valv
 
 Most rigs have an **antilock braking system (ABS).** Here is the plain truth about what it does.
 
-ABS only acts when a wheel is **about to lock up.** It eases off that wheel just enough to keep it turning. That lets you **keep steering** while you brake hard. It does **not** necessarily make you stop in a shorter distance. [VERIFY: AAMVA/ABS — ABS does NOT necessarily shorten stopping distance — 2026-06-24] ABS is about staying in **control,** not stopping shorter.
+ABS only acts when a wheel is **about to lock up.** It eases off that wheel just enough to keep it turning. That lets you **keep steering** while you brake hard. It does **not** necessarily make you stop in a shorter distance. ABS is about staying in **control,** not stopping shorter.
 
 If the ABS fails, you **still have normal brakes.** The rig brakes the way it would without ABS. Drive normally and get the system serviced soon.
 
@@ -2694,7 +2694,7 @@ These are the extra parts you check on a double or triple, on top of the normal 
 | **Landing gear** | Fully raised, not bent, crank handle stowed, no leaks if power operated |
 | **Shut-off valve states** | Set right at the rear of each trailer and on the dolly (see the rule below) |
 
-**The shut-off rule:** the rear valves on the **front** trailers are **OPEN**, the rear valves on the **last** trailer are **CLOSED**, and the converter dolly's air-tank drain valve is **CLOSED.** [VERIFY: AAMVA §7.3 — 2026-06-24]
+**The shut-off rule:** the rear valves on the **front** trailers are **OPEN**, the rear valves on the **last** trailer are **CLOSED**, and the converter dolly's air-tank drain valve is **CLOSED.** 
 
 <div class="pagebreak"></div>
 
@@ -2704,7 +2704,7 @@ This is the spine of the whole book. Learn it cold.
 
 **Why the rear trailer is the dangerous one.** A steering move you make at the tractor doesn't stay the same size as it travels back. It **grows.** By the time it reaches the last trailer, a gentle move up front can become a hard swing at the back — hard enough to flip it. Drivers call it the **crack-the-whip** effect; engineers call it **rearward amplification.** The **last trailer is the one most likely to roll.**
 
-**How much it grows.** A rearward amplification of about **2.0** means the rear trailer of a set of doubles is roughly **twice** as likely to roll as the tractor. With triples it's about **3.5** — you can roll the last trailer of a triple about three and a half times as easily as a normal five-axle tractor-semi. [VERIFY: AAMVA §6 amplification 2.0 / 3.5 — 2026-06-24]
+**How much it grows.** A rearward amplification of about **2.0** means the rear trailer of a set of doubles is roughly **twice** as likely to roll as the tractor. With triples it's about **3.5** — you can roll the last trailer of a triple about three and a half times as easily as a normal five-axle tractor-semi. 
 
 **What to do about it.** Steer **gently.** Slow down **before** curves, ramps, and lane changes — not in them. A quick lane change is what snaps the rear trailer over.
 
@@ -2759,11 +2759,11 @@ These are the spots where a quick guess goes wrong. Each one catches test-takers
 
 2. **The heaviest trailer goes first.** Heaviest behind the tractor, lightest at the rear — never the other way around. (See 2.4)
 
-3. **Never unlock the pintle hook with the dolly still under the trailer.** The tow bar can fly up and hurt you, and it's hard to re-couple. Pull the dolly out first. (See 4.2) [VERIFY: AAMVA §7.2 — 2026-06-24]
+3. **Never unlock the pintle hook with the dolly still under the trailer.** The tow bar can fly up and hurt you, and it's hard to re-couple. Pull the dolly out first. (See 4.2) 
 
 4. **The trailer sits slightly LOWER than the fifth wheel.** Set it a little low so the dolly raises it as it slides under. Too high and the dolly won't seat. (See 3.3)
 
-5. **Shut-off valve states.** Rear valves OPEN on the front trailers, CLOSED on the last trailer, dolly drain CLOSED. (See 5.5) [VERIFY: AAMVA §7.3 — 2026-06-24]
+5. **Shut-off valve states.** Rear valves OPEN on the front trailers, CLOSED on the last trailer, dolly drain CLOSED. (See 5.5) 
 
 6. **You must hear air at the rear of the last trailer.** Open the emergency line valve at the very back and listen. No air there means the brakes back there won't work. (See 6.1)
 
@@ -2771,7 +2771,7 @@ These are the spots where a quick guess goes wrong. Each one catches test-takers
 
 8. **Locking jaws grip the shank, not the head.** On the coupling check, the jaws must close around the shank of the kingpin. (See 5.2)
 
-9. **The tractor protection valve pops out at about 20 to 45 psi.** When air drops into that range, the trailer air supply control snaps from "normal" to "emergency." (See 6.2) [VERIFY: AAMVA §7.4 — 2026-06-24]
+9. **The tractor protection valve pops out at about 20 to 45 psi.** When air drops into that range, the trailer air supply control snaps from "normal" to "emergency." (See 6.2) 
 
 10. **Quick lane changes roll the rear trailer.** The crack-the-whip wave from a fast lane change is what flips the back. Change lanes slowly and gently. (See 2.2)
 
@@ -2816,18 +2816,6 @@ Plain-English meanings of the terms used most on the Doubles and Triples test.
 **ABS (Antilock Braking System)** — A system that keeps the wheels from locking during hard braking so the driver can steer. It does not shorten stopping distance.
 
 **Yellow ABS malfunction lamp** — A warning light for an ABS fault. On a trailer or dolly it's on the left side. The vehicle still has normal brakes, but the ABS should be serviced.
-
-<div class="pagebreak"></div>
-
-## Audio and Flashcards
-
-This book is complete on its own. You can study it cover to cover and sit the test without anything extra.
-
-For drivers who learn better by listening or by quick review, there is companion **audio narration** and a set of **flashcards** for the key facts — the crack-the-whip effect and trailer order, the coupling and uncoupling steps, and the air-brake check that gets air all the way to the back. Listen on a break or run the cards before the test.
-
-To reach them, scan the code below.
-
-[QR CODE PLACEHOLDER — companion audio + flashcards, wired at production]
 
 <div class="pagebreak"></div>
 

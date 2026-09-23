@@ -18,13 +18,13 @@ def build_paperback_cover():
         <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;600&display=swap" rel="stylesheet">
         <style>
             @page {{
-                size: 12.619in 9.25in;
+                size: 12.6238in 9.25in;
                 margin: 0;
             }}
             body {{
                 margin: 0;
                 padding: 0;
-                width: 12.619in;
+                width: 12.6238in;
                 height: 9.25in;
                 background-color: #F4EFE6;
                 display: flex;
@@ -59,9 +59,9 @@ def build_paperback_cover():
                 font-size: 10pt;
             }}
             
-            /* Spine (164 pages × 0.002252 = 0.369in) */
+            /* Spine (166 pages × 0.002252 = 0.3738in) */
             .spine {{
-                width: 0.369in;
+                width: 0.3738in;
                 height: 9.25in;
                 background-color: #F4EFE6;
                 position: relative;
@@ -121,7 +121,9 @@ def build_paperback_cover():
             <div class="back-bottom">
                 <p><strong>Crafts, Hobbies & Home / Pets & Pet Care / Rabbits</strong></p>
                 <p>Bruce Nik is a long-time house rabbit owner who advocates for free-roam indoor living and modern enrichment-based care.</p>
-                <div style="width: 2in; height: 1.2in; background: white; border: 1px solid #ccc; margin-top: 10px; display: flex; align-items: center; justify-content: center; color: #999;">ISBN Barcode</div>
+                <!-- Barcode area intentionally left EMPTY: KDP overlays its own white-backed
+                     barcode bottom-right of the back cover. Never draw a white block or a
+                     placeholder label here - it prints. -->
             </div>
         </div>
         <div class="spine">

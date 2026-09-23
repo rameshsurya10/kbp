@@ -305,8 +305,7 @@ C. Section 12, Mechanized Welding with Filler Metal Additions, including its own
    equipment/operator qualification subsection [VERIFY]
 D. Section 9, Acceptance Standards for NDT
 
-**Q35.** Why does this exam tag every real section, subsection, table, figure, and annex
-location with `[VERIFY]` rather than presenting it as a fixed, unqualified number?
+**Q35.** Why should every real section, subsection, table, figure, and annex location in this exam be confirmed against your own code copy rather than treated as a fixed, unqualified number?
 A. Because these are real, code-sourced facts that can shift between editions and must be
    confirmed by the candidate against their own current code copy before being relied on
    [VERIFY]
@@ -321,7 +320,7 @@ D. Because Part C never actually requires knowing section numbers
 The next ten items use the WeldPass Practice Clause Set (Chapter 20) only — the same
 code-agnostic reference used in Chapter 21's D1.1 exam, with different numeric scenarios.
 Every value below traces to Chapter 20's end-of-file VALUES-INDEX; none of it is real API
-1104 content, so none of it carries `[VERIFY]`.
+1104 content, so none of it is a real code fact.
 
 **Q36. (Practice Clause Set)** A Group II base metal plate 0.4 in thick is about to be
 welded. What is the minimum preheat/interpass temperature per Table 4.2?

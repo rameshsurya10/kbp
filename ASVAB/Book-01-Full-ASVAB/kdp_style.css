@@ -1,0 +1,212 @@
+/*
+ * Haul Pass — CDL Tank Vehicles Endorsement Study Guide 2026 — KDP interior stylesheet
+ * Trim: 6 × 9 in (paperback). Body + headings set in Times New Roman for a
+ * classic, professional study-guide look. Reusable across all Haul Pass books.
+ */
+
+/*
+ * KDP margin spec, 6×9, B&W white paper:
+ *   - Gutter (inner): min 0.375 in (24–150 pp) / 0.5 in (151–300 pp)
+ *   - Outer / top / bottom: min 0.25 in
+ * Uniform 0.5 in all around: above every KDP minimum for this page range AND
+ * avoids KDP's checker misreading alternating :left/:right margins. Text
+ * block = 5 × 8 in.
+ */
+@page {
+    size: 6in 9in;
+    margin: 0.5in;
+    @bottom-center {
+        content: counter(page);
+        font-family: "Times New Roman", "Tinos", "Liberation Serif", Times, serif;
+        font-size: 9pt;
+        color: #666;
+        /* Anchor page number to top of the 0.5in bottom margin so it clears
+           KDP's 0.25in no-print zone (avoids the "text outside margins" error). */
+        vertical-align: top;
+    }
+}
+
+/* ------- type stack ------- */
+
+body {
+    font-family: "Times New Roman", "Tinos", "Liberation Serif", Times, serif;
+    font-size: 11pt;
+    line-height: 15pt;
+    color: #1A1A1A;
+    text-align: left;
+    hyphens: none;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: "Times New Roman", "Tinos", "Liberation Serif", Times, serif;
+    color: #1A1A1A;
+    line-height: 1.2;
+    margin-top: 16pt;
+    margin-bottom: 7pt;
+    page-break-after: avoid;
+}
+
+h1 {
+    font-size: 23pt;
+    font-weight: 700;
+    page-break-before: always;
+    margin-top: 26pt;
+    margin-bottom: 12pt;
+}
+
+h2 {
+    font-size: 16pt;
+    font-weight: 700;
+}
+
+h3 {
+    font-size: 13pt;
+    font-weight: 700;
+}
+
+h4 {
+    font-size: 11.5pt;
+    font-weight: 700;
+    font-style: italic;
+}
+
+p {
+    margin: 0 0 7pt 0;
+    orphans: 2;
+    widows: 2;
+}
+
+/* ------- tables (hazard-class charts, placard tables, study plans) ------- */
+
+table {
+    width: 100%;
+    max-width: 100%;
+    table-layout: fixed;
+    border-collapse: collapse;
+    margin: 9pt 0;
+    font-size: 9pt;
+    line-height: 11.5pt;
+    word-wrap: break-word;
+    overflow-wrap: anywhere;
+    overflow: hidden;
+}
+
+th, td {
+    border: 0.5pt solid #CCCCCC;
+    padding: 3pt 5pt;
+    vertical-align: top;
+    text-align: left;
+    word-wrap: break-word;
+    overflow-wrap: anywhere;
+    word-break: break-word;
+    hyphens: auto;
+    overflow: hidden;
+}
+
+th {
+    background: #F5F5F5;
+    font-family: "Times New Roman", "Tinos", "Liberation Serif", Times, serif;
+    font-weight: 700;
+}
+
+thead { display: table-header-group; }
+tr { page-break-inside: avoid; }
+
+img { max-width: 100%; height: auto; }
+html, body { overflow-wrap: break-word; }
+
+/* ------- callout boxes (memory hooks, traps, notes) ------- */
+
+blockquote {
+    border-left: 2.5pt solid #5C666E; /* Tanker accent: steel gray */
+    margin: 8pt 0;
+    padding: 6pt 10pt;
+    background: #F2F4F6;
+    font-style: normal;
+    font-size: 10.5pt;
+    page-break-inside: avoid;
+}
+
+/* ------- code / monospace (rarely used) ------- */
+
+code, pre {
+    font-family: "Source Code Pro", "DejaVu Sans Mono", monospace;
+    font-size: 9.5pt;
+}
+
+pre {
+    background: #F5F5F5;
+    border: 0.5pt solid #CCCCCC;
+    padding: 8pt;
+    margin: 8pt 0;
+    page-break-inside: avoid;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    max-width: 100%;
+}
+
+/* ------- page breaks, rules, lists ------- */
+
+.pagebreak { page-break-after: always; }
+
+hr {
+    border: 0;
+    border-top: 0.5pt solid #CCCCCC;
+    margin: 11pt 0;
+}
+
+ul, ol {
+    margin: 4pt 0 7pt 0;
+    padding-left: 16pt;
+}
+
+li { margin-bottom: 2pt; }
+
+strong { font-weight: 600; }
+em { font-style: italic; }
+
+/* ---------------------------------------------------------------------------
+   Table of contents (print). pandoc emits <nav id="TOC"> with nested <ul>.
+   WeasyPrint resolves target-counter() at layout time, which is what puts a
+   real PAGE NUMBER against each entry — a print TOC of bare links is useless.
+   --------------------------------------------------------------------------- */
+#TOC {
+    page-break-before: always;
+    page-break-after: always;
+}
+#TOC > ul > li > ul {
+    margin-top: 0.15em;
+}
+#TOC::before {
+    content: "Contents";
+    display: block;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 20pt;
+    font-weight: bold;
+    margin: 0 0 0.9em 0;
+}
+#TOC ul {
+    list-style: none;
+    margin: 0;
+    padding-left: 0;
+}
+#TOC > ul > li {
+    margin: 0.55em 0 0 0;
+    font-weight: bold;
+    font-size: 11pt;
+}
+#TOC > ul > li > ul > li {
+    margin: 0.12em 0 0 1.1em;
+    font-weight: normal;
+    font-size: 10pt;
+}
+#TOC a {
+    text-decoration: none;
+    color: #000;
+}
+/* dot leader + page number */
+#TOC a::after {
+    content: " " leader('.') " " target-counter(attr(href), page);
+    font-weight: normal;
+}

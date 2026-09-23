@@ -183,18 +183,6 @@ Plain-English meanings of the terms used most on the Doubles and Triples test.
 
 \newpage
 
-## Audio and Flashcards
-
-This book is complete on its own. You can study it cover to cover and sit the test without anything extra.
-
-For drivers who learn better by listening or by quick review, there is companion **audio narration** and a set of **flashcards** for the key facts — the crack-the-whip effect and trailer order, the coupling and uncoupling steps, and the air-brake check that gets air all the way to the back. Listen on a break or run the cards before the test.
-
-To reach them, scan the code below.
-
-[QR CODE PLACEHOLDER — companion audio + flashcards, wired at production]
-
-\newpage
-
 ## About the Haul Pass Series
 
 This is **Book 6 of the Haul Pass series** of CDL study guides. Each book covers one endorsement or restriction, teaches the rules in plain words, and gives practice questions built to match the real test.

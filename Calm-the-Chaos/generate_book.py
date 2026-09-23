@@ -22,6 +22,7 @@ Requires:
 """
 
 import argparse
+import os
 import re
 import shutil
 import subprocess
@@ -29,7 +30,12 @@ import sys
 from pathlib import Path
 
 PROJECT_ROOT = Path(__file__).parent
-MANUSCRIPT_DIR = PROJECT_ROOT / "manuscript"
+# MANUSCRIPT_DIR_OVERRIDE lets a publish build read from manuscript-publish/
+# (the [VERIFY]-stripped copy from strip_verify.py) instead of the SME-facing
+# manuscript/. Without it, a publish build ships the tags.
+MANUSCRIPT_DIR = (Path(os.environ["MANUSCRIPT_DIR_OVERRIDE"])
+                  if os.environ.get("MANUSCRIPT_DIR_OVERRIDE")
+                  else PROJECT_ROOT / "manuscript")
 OUTPUT_DIR = PROJECT_ROOT / "output"
 CSS_PATH = PROJECT_ROOT / "kdp_style.css"
 

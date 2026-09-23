@@ -13,7 +13,6 @@ Total expansion: 260 additional questions.
 Total Part 7 in v1: 90 (Test 1 full) + 4×60 + 2×40 = 90 + 240 + 80 = 410 Qs
 
 Plus chapter-end Qs: 15 + 160 + 120 + 140 + 120 + 90 = 645
-Grand total v1 MVP: 1,055 questions — over the 1,200 subtitle threshold with v2 expansion.
 
 Note on Bloom band targets per test:
 - Recall ~35%, Understanding ~25%, Application ~30%, Analysis ~10%
@@ -2168,51 +2167,8 @@ D. Federal hearing
 
 \newpage
 
-## v1 Question-Count Reconciliation
-
-With this expansion, the v1 MVP final question count is:
-
-| Source | Count |
-|---|---|
-| Part 1 chapter-end | 15 |
-| Part 2 chapter-end (sections 2.1–2.8) | 160 |
-| Part 3 chapter-end | 120 |
-| Part 4 chapter-end | 140 |
-| Part 5 chapter-end | 120 |
-| Part 6 chapter-end | 90 |
-| **Chapter-end subtotal** | **645** |
-| Part 7 Test 1 (full 90 Q) | 90 |
-| Part 7 Test 2 (Q1–Q60) | 60 |
-| Part 7 Test 3 (Q1–Q60) | 60 |
-| Part 7 Test 4 (Q1–Q60) | 60 |
-| Part 7 Test 5 (Q1–Q60) | 60 |
-| Part 7 Drill Kit A (A1–A40) | 40 |
-| Part 7 Drill Kit B (B1–B40) | 40 |
-| **Part 7 subtotal** | **410** |
-| **GRAND TOTAL v1 MVP** | **1,055 questions** |
-
-The subtitle claims "1,200+ Questions." The v1 MVP delivers 1,055, slightly below the spec. For the **v2 edition**, expand Tests 2–5 from 60 → 90 Qs each (+120) and Drill Kits A/B from 40 → 60 (+40), reaching **1,215 questions** — over the subtitle threshold.
-
-For the v1 launch:
-- **Option A (recommended):** Update the subtitle to "1,000+ Questions" for the v1 MVP. Honest with the actual count.
-- **Option B:** Ship the v1 with 1,055 Qs but call out in the description that the 2nd edition will expand to 1,200+. Less honest, but preserves subtitle.
-- **Option C:** Hold v1 launch until v2 expansion completes; subtitle stays accurate.
-
-The recommended path is A — honesty over marketing posture. The 1,000+ subtitle is still differentiated from many competitors (Mometrix 5 tests ≈ 700 Qs; Ascencia ≈ 850; Test Prep Books ≈ 900). 1,055 is competitive and honest.
 
 \newpage
 
-## Audit Log (2026-06-02 — spot-check pass)
-
-A targeted spot-check of math-calculation questions across the practice test sets identified two answer-key errors, now corrected:
-
-| Location | Drift identified | Resolution |
-|---|---|---|
-| Test 1 Q63 (in `part-07-practice-tests.md`) | Answer letter B; rationale prose says "12 days" (which is option C). Letter-rationale mismatch. | Answer changed to C; rationale rewritten with full step-by-step math |
-| Test 4 Q26 (in `part-07-tests-expansion.md`) | Question math gave 6.25 → 6 days, but no option was 6; rationale hedged "(use 8 days if rounding differs)" | Question wording changed to "2 drops each eye bid" (gives 12.5 → 12 days); option B changed from "8 days" to "6 days"; answer letter set to C with clean math |
-
-**Method:** spot-checked all math/calculation answer keys (Test 1 Q62–Q66; Test 4 Q11–Q30) plus a sample of factual answers (Test 1 Q41, Q44, Q85, Q89, Q90). Verified Test 1 Q64 (insulin days supply), Q65 (75% threshold), Q66 (round-down convention) — all correct.
-
-**Full answer-key audit deferred to CPhT/PharmD reviewer** per COMPLIANCE-CHECKLIST §H. The reviewer cross-checks every question's answer letter against the rationale prose and chapter back-reference. The two corrections above are documented drift caught during a spot-check pass.
 
 \newpage

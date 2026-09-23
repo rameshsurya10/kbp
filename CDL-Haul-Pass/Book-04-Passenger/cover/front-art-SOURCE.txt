@@ -1,0 +1,10 @@
+Cropped from the book's own portrait cover art:
+  output/ChatGPT Image Jun 19, 2026, 05_42_37 PM.png  (1024x1536)
+Crop box (0,175,1024,415) — the photo band BELOW the baked 'HAUL PASS'
+wordmark and ABOVE the white/green swoosh (swoosh starts ~y420 at the left).
+Verified text-free and swoosh-free. Used as a feathered front band, the same
+approach as Book-03 School Bus.
+
+Replaces the flat ChatGPT wrap KDP REJECTED 2026-09-16: the baked title sat
+5px from the SOURCE art's own right edge (0.000in in the wrap, needs 0.375in)
+and the author line was 0.227in from the bottom. Not fixable by resizing.

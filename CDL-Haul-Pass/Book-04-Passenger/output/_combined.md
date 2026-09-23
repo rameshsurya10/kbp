@@ -4,7 +4,7 @@
 
 
 
-<div class="pagebreak"></div>
+
 
 # CDL Passenger Endorsement Study Guide 2026
 
@@ -162,10 +162,7 @@ Don't guess whether you're ready — check it. You're ready to schedule the test
 
 If any box is empty, you know exactly what to work on next. If all four are checked, schedule your test.
 
-<div class="pagebreak"></div>
 
-
-<div class="pagebreak"></div>
 
 # Chapter 1 · The Passenger Test at a Glance
 
@@ -232,83 +229,80 @@ After each chapter you'll answer practice questions on just that topic. Three Mi
 
 ## Chapter 1 — Practice Questions
 
-**Q1.** The "P" endorsement on a CDL allows a driver to:
-A. Carry hazardous materials
-B. Drive a bus or vehicle built to carry passengers
-C. Pull double trailers
-D. Operate a tank vehicle
+**Q1.** The "P" endorsement on a CDL allows a driver to:  
+A. Carry hazardous materials  
+B. Drive a bus or vehicle built to carry passengers  
+C. Pull double trailers  
+D. Operate a tank vehicle  
 
-**Q2.** To get the Passenger (P) endorsement, besides the written test you must:
-A. Take a skills test in a bus
-B. Hold the license for two years
-C. Pass a separate background check
-D. Pay a federal permit fee
+**Q2.** To get the Passenger (P) endorsement, besides the written test you must:  
+A. Take a skills test in a bus  
+B. Hold the license for two years  
+C. Pass a separate background check  
+D. Pay a federal permit fee  
 
-**Q3.** Most states' Passenger knowledge test has about how many questions?
-A. About 10
-B. About 20
-C. About 50
-D. About 100
+**Q3.** Most states' Passenger knowledge test has about how many questions?  
+A. About 10  
+B. About 20  
+C. About 50  
+D. About 100  
 
-**Q4.** What score do you need to pass the Passenger test?
-A. 60%
-B. 70%
-C. 80%
-D. 100%
+**Q4.** What score do you need to pass the Passenger test?  
+A. 60%  
+B. 70%  
+C. 80%  
+D. 100%  
 
-**Q5.** A driver who wants to drive a school bus must first hold which endorsement?
-A. Hazmat (H)
-B. Passenger (P)
-C. Tanker (N)
-D. Doubles/Triples (T)
+**Q5.** A driver who wants to drive a school bus must first hold which endorsement?  
+A. Hazmat (H)  
+B. Passenger (P)  
+C. Tanker (N)  
+D. Doubles/Triples (T)  
 
-**Q6.** Which of these is one of the four high-yield areas of the P test?
-A. Engine rebuilding
-B. Loading and the standee line
-C. Fuel taxes
-D. Tire manufacturing
+**Q6.** Which of these is one of the four high-yield areas of the P test?  
+A. Engine rebuilding  
+B. Loading and the standee line  
+C. Fuel taxes  
+D. Tire manufacturing  
 
-**Q7.** The Passenger endorsement covers vehicles such as:
-A. Only school buses
-B. Transit buses, motorcoaches, and charter buses
-C. Only tanker trucks
-D. Only farm equipment
+**Q7.** The Passenger endorsement covers vehicles such as:  
+A. Only school buses  
+B. Transit buses, motorcoaches, and charter buses  
+C. Only tanker trucks  
+D. Only farm equipment  
 
-**Q8.** The correct order for a future school bus driver is:
-A. S first, then P
-B. P first, then S
-C. They are the same endorsement
-D. Neither is required
+**Q8.** The correct order for a future school bus driver is:  
+A. S first, then P  
+B. P first, then S  
+C. They are the same endorsement  
+D. Neither is required  
 
-**Q9.** The written Passenger test questions are in what format?
-A. True or false
-B. Multiple choice with four options
-C. Short written answers
-D. Spoken to an examiner
+**Q9.** The written Passenger test questions are in what format?  
+A. True or false  
+B. Multiple choice with four options  
+C. Short written answers  
+D. Spoken to an examiner  
 
-**Q10.** The Passenger test is built mainly around:
-A. Keeping passengers safe
-B. Saving fuel
-C. Cargo weight limits
-D. Engine performance
+**Q10.** The Passenger test is built mainly around:  
+A. Keeping passengers safe  
+B. Saving fuel  
+C. Cargo weight limits  
+D. Engine performance  
 
 ### Answer Key — Chapter 1
 
-**Q1: B** — The P endorsement allows driving a vehicle built to carry passengers. (See 1.1)
-**Q2: A** — You also take a skills test in a bus. (See 1.1)
-**Q3: B** — Most states use about 20 questions on the Passenger test. (See 1.2)
-**Q4: C** — You need 80% to pass, the standard CDL passing score. (See 1.2)
-**Q5: B** — A school bus driver must first hold the Passenger (P) endorsement. (See 1.3)
-**Q6: B** — Loading and the standee line is one of the four high-yield areas. (See 1.4)
-**Q7: B** — P covers transit buses, motorcoaches, and charter buses. (See 1.1)
-**Q8: B** — Passenger (P) comes first, then School Bus (S). (See 1.3)
-**Q9: B** — The test is multiple choice with four options. (See 1.2)
-**Q10: A** — The whole test is built around keeping passengers safe. (See 1.4)
-
-<div class="pagebreak"></div>
+**Q1: B** — The P endorsement allows driving a vehicle built to carry passengers. (See 1.1)  
+**Q2: A** — You also take a skills test in a bus. (See 1.1)  
+**Q3: B** — Most states use about 20 questions on the Passenger test. (See 1.2)  
+**Q4: C** — You need 80% to pass, the standard CDL passing score. (See 1.2)  
+**Q5: B** — A school bus driver must first hold the Passenger (P) endorsement. (See 1.3)  
+**Q6: B** — Loading and the standee line is one of the four high-yield areas. (See 1.4)  
+**Q7: B** — P covers transit buses, motorcoaches, and charter buses. (See 1.1)  
+**Q8: B** — Passenger (P) comes first, then School Bus (S). (See 1.3)  
+**Q9: B** — The test is multiple choice with four options. (See 1.2)  
+**Q10: A** — The whole test is built around keeping passengers safe. (See 1.4)  
 
 
-<div class="pagebreak"></div>
 
 # Chapter 2 · Inspecting a Passenger Vehicle
 
@@ -354,139 +348,136 @@ Some defects make a bus unsafe to operate at all. If the inspection turns up a p
 
 ## Chapter 2 — Practice Questions
 
-**Q1.** A passenger driver's inspection includes:
-A. Only the passenger items
-B. The normal CDL inspection plus passenger-specific items
-C. Only the brakes
-D. Only the tires
+**Q1.** A passenger driver's inspection includes:  
+A. Only the passenger items  
+B. The normal CDL inspection plus passenger-specific items  
+C. Only the brakes  
+D. Only the tires  
 
-**Q2.** The emergency-exit warning buzzer should sound when:
-A. The engine overheats
-B. An emergency exit is opened with the ignition on
-C. The bus is refueled
-D. A passenger sits down
+**Q2.** The emergency-exit warning buzzer should sound when:  
+A. The engine overheats  
+B. An emergency exit is opened with the ignition on  
+C. The bus is refueled  
+D. A passenger sits down  
 
-**Q3.** During the inspection, bus seats should be:
-A. Loose so they can be moved
-B. Securely fastened to the floor, frames not broken
-C. Removed for cleaning
-D. Folded against the wall
+**Q3.** During the inspection, bus seats should be:  
+A. Loose so they can be moved  
+B. Securely fastened to the floor, frames not broken  
+C. Removed for cleaning  
+D. Folded against the wall  
 
-**Q4.** Signaling devices on a bus are the:
-A. Headlights
-B. Passenger stop-request buzzers or cords
-C. Engine gauges
-D. Tire pressure monitors
+**Q4.** Signaling devices on a bus are the:  
+A. Headlights  
+B. Passenger stop-request buzzers or cords  
+C. Engine gauges  
+D. Tire pressure monitors  
 
-**Q5.** Stepwells and aisles must be:
-A. Carpeted
-B. Clear of obstructions, with treads in good shape
-C. Painted yellow
-D. Filled with baggage
+**Q5.** Stepwells and aisles must be:  
+A. Carpeted  
+B. Clear of obstructions, with treads in good shape  
+C. Painted yellow  
+D. Filled with baggage  
 
-**Q6.** If the inspection finds a serious brake defect, the driver should:
-A. Drive carefully anyway
-B. Not drive the bus until it is repaired
-C. Carry fewer passengers
-D. Drive only on side streets
+**Q6.** If the inspection finds a serious brake defect, the driver should:  
+A. Drive carefully anyway  
+B. Not drive the bus until it is repaired  
+C. Carry fewer passengers  
+D. Drive only on side streets  
 
-**Q7.** Which of these is a passenger-specific inspection item?
-A. The emergency exits
-B. The fuel economy
-C. The radio station
-D. The paint color
+**Q7.** Which of these is a passenger-specific inspection item?  
+A. The emergency exits  
+B. The fuel economy  
+C. The radio station  
+D. The paint color  
 
-**Q8.** Handholds and railings should be checked because they:
-A. Hold up the roof
-B. Help riders steady themselves and must be secure
-C. Store baggage
-D. Control the brakes
+**Q8.** Handholds and railings should be checked because they:  
+A. Hold up the roof  
+B. Help riders steady themselves and must be secure  
+C. Store baggage  
+D. Control the brakes  
 
-**Q9.** Access doors and panels (engine, battery, fuel) should be:
-A. Left open for cooling
-B. Closed and latched before driving
-C. Removed
-D. Taped shut
+**Q9.** Access doors and panels (engine, battery, fuel) should be:  
+A. Left open for cooling  
+B. Closed and latched before driving  
+C. Removed  
+D. Taped shut  
 
-**Q10.** Why are the passenger items the focus of the P test?
-A. They are the only items that exist
-B. They are the items that protect riders specifically
-C. They are easier to check
-D. They never fail
+**Q10.** Why are the passenger items the focus of the P test?  
+A. They are the only items that exist  
+B. They are the items that protect riders specifically  
+C. They are easier to check  
+D. They never fail  
 
-**Q11.** Every emergency exit must:
-A. Be welded shut for safety
-B. Open, close, and latch properly
-C. Be blocked by a seat
-D. Stay open while driving
+**Q11.** Every emergency exit must:  
+A. Be welded shut for safety  
+B. Open, close, and latch properly  
+C. Be blocked by a seat  
+D. Stay open while driving  
 
-**Q12.** A bus with a defective signaling device should:
-A. Carry passengers normally
-B. Not be driven with passengers until repaired
-C. Be driven only at night
-D. Have the device removed
+**Q12.** A bus with a defective signaling device should:  
+A. Carry passengers normally  
+B. Not be driven with passengers until repaired  
+C. Be driven only at night  
+D. Have the device removed  
 
-**Q13.** Interior and emergency lighting should be:
-A. Turned off to save power
-B. Working
-C. Replaced with candles
-D. Covered
+**Q13.** Interior and emergency lighting should be:  
+A. Turned off to save power  
+B. Working  
+C. Replaced with candles  
+D. Covered  
 
-**Q14.** "Doors, exits, seats, signals, steps, lights" helps you remember:
-A. The braking method
-B. The passenger-specific inspection items
-C. The standee line
-D. The drawbridge rule
+**Q14.** "Doors, exits, seats, signals, steps, lights" helps you remember:  
+A. The braking method  
+B. The passenger-specific inspection items  
+C. The standee line  
+D. The drawbridge rule  
 
-**Q15.** Mirrors on a bus should be:
-A. Removed for charter trips
-B. Clean and properly adjusted
-C. Tinted dark
-D. Folded in
+**Q15.** Mirrors on a bus should be:  
+A. Removed for charter trips  
+B. Clean and properly adjusted  
+C. Tinted dark  
+D. Folded in  
 
-**Q16.** The rule when a safety defect is found is:
-A. Fix it next week
-B. Do not drive until it is repaired
-C. Drive with fewer riders
-D. Ignore it if minor
+**Q16.** The rule when a safety defect is found is:  
+A. Fix it next week  
+B. Do not drive until it is repaired  
+C. Drive with fewer riders  
+D. Ignore it if minor  
 
-**Q17.** Service and entry doors should:
-A. Stick slightly for safety
-B. Open, close, and seal smoothly and securely
-C. Be propped open
-D. Only open from outside
+**Q17.** Service and entry doors should:  
+A. Stick slightly for safety  
+B. Open, close, and seal smoothly and securely  
+C. Be propped open  
+D. Only open from outside  
 
-**Q18.** Which item is most-asked on the P test?
-A. The cup holders
-B. The emergency exits and their warning buzzer
-C. The seat fabric
-D. The wheel covers
+**Q18.** Which item is most-asked on the P test?  
+A. The cup holders  
+B. The emergency exits and their warning buzzer  
+C. The seat fabric  
+D. The wheel covers  
 
 ### Answer Key — Chapter 2
 
-**Q1: B** — The inspection is the normal CDL pre-trip plus passenger-specific items. (See 2.1)
-**Q2: B** — The buzzer sounds when an emergency exit is opened with the ignition on. (See 2.2)
-**Q3: B** — Seats must be securely fastened with unbroken frames. (See 2.2)
-**Q4: B** — Signaling devices are the passenger stop-request buzzers or cords. (See 2.2)
-**Q5: B** — Stepwells and aisles must be clear with treads in good shape. (See 2.2)
-**Q6: B** — A serious safety defect means don't drive until repaired. (See 2.3)
-**Q7: A** — The emergency exits are a passenger-specific item. (See 2.2)
-**Q8: B** — Handholds and railings help riders steady themselves and must be secure. (See 2.2)
-**Q9: B** — Access doors and panels must be closed and latched before driving. (See 2.2)
-**Q10: B** — The passenger items protect riders specifically. (See 2.1)
-**Q11: B** — Every emergency exit must open, close, and latch. (See 2.2)
-**Q12: B** — Don't carry passengers with a defective signaling device until repaired. (See 2.3)
-**Q13: B** — Interior and emergency lighting must be working. (See 2.2)
-**Q14: B** — That phrase lists the passenger-specific inspection items. (See 2.2)
-**Q15: B** — Mirrors must be clean and properly adjusted. (See 2.2)
-**Q16: B** — A safety defect means do not drive until repaired. (See 2.3)
-**Q17: B** — Doors should open, close, and seal smoothly and securely. (See 2.2)
-**Q18: B** — The emergency exits and their warning buzzer are the most-asked. (See 2.2)
-
-<div class="pagebreak"></div>
+**Q1: B** — The inspection is the normal CDL pre-trip plus passenger-specific items. (See 2.1)  
+**Q2: B** — The buzzer sounds when an emergency exit is opened with the ignition on. (See 2.2)  
+**Q3: B** — Seats must be securely fastened with unbroken frames. (See 2.2)  
+**Q4: B** — Signaling devices are the passenger stop-request buzzers or cords. (See 2.2)  
+**Q5: B** — Stepwells and aisles must be clear with treads in good shape. (See 2.2)  
+**Q6: B** — A serious safety defect means don't drive until repaired. (See 2.3)  
+**Q7: A** — The emergency exits are a passenger-specific item. (See 2.2)  
+**Q8: B** — Handholds and railings help riders steady themselves and must be secure. (See 2.2)  
+**Q9: B** — Access doors and panels must be closed and latched before driving. (See 2.2)  
+**Q10: B** — The passenger items protect riders specifically. (See 2.1)  
+**Q11: B** — Every emergency exit must open, close, and latch. (See 2.2)  
+**Q12: B** — Don't carry passengers with a defective signaling device until repaired. (See 2.3)  
+**Q13: B** — Interior and emergency lighting must be working. (See 2.2)  
+**Q14: B** — That phrase lists the passenger-specific inspection items. (See 2.2)  
+**Q15: B** — Mirrors must be clean and properly adjusted. (See 2.2)  
+**Q16: B** — A safety defect means do not drive until repaired. (See 2.3)  
+**Q17: B** — Doors should open, close, and seal smoothly and securely. (See 2.2)  
+**Q18: B** — The emergency exits and their warning buzzer are the most-asked. (See 2.2)  
 
 
-<div class="pagebreak"></div>
 
 # Chapter 3 · Loading and Starting the Trip
 
@@ -546,256 +537,250 @@ Also watch riders boarding with everyday hazards — a **car battery**, a **can 
 
 ## Chapter 3 — Practice Questions
 
-**Q1.** The standee line marks the point where:
-A. Riders pay their fare
-B. No rider may stand forward of it while the bus moves
-C. Baggage is stored
-D. The driver sits
+**Q1.** The standee line marks the point where:  
+A. Riders pay their fare  
+B. No rider may stand forward of it while the bus moves  
+C. Baggage is stored  
+D. The driver sits  
 
-**Q2.** No rider may stand forward of:
-A. The middle of the bus
-B. The rear of the driver's seat
-C. The back door
-D. The last row of seats
+**Q2.** No rider may stand forward of:  
+A. The middle of the bus  
+B. The rear of the driver's seat  
+C. The back door  
+D. The last row of seats  
 
-**Q3.** The standee line is usually:
-A. A 2-inch line on the floor
-B. A rope across the aisle
-C. A row of red seats
-D. A painted ceiling stripe
+**Q3.** The standee line is usually:  
+A. A 2-inch line on the floor  
+B. A rope across the aisle  
+C. A row of red seats  
+D. A painted ceiling stripe  
 
-**Q4.** Baggage and cargo must never:
-A. Be placed in the luggage bay
-B. Block an aisle or emergency exit
-C. Be tagged with a name
-D. Weigh under 50 pounds
+**Q4.** Baggage and cargo must never:  
+A. Be placed in the luggage bay  
+B. Block an aisle or emergency exit  
+C. Be tagged with a name  
+D. Weigh under 50 pounds  
 
-**Q5.** Which hazardous material is forbidden on a bus?
-A. Division 2.3 poison gas
-B. Small-arms ammunition
-C. Emergency hospital supplies
-D. Medically prescribed oxygen for personal use
+**Q5.** Which hazardous material is forbidden on a bus?  
+A. Division 2.3 poison gas  
+B. Small-arms ammunition  
+C. Emergency hospital supplies  
+D. Medically prescribed oxygen for personal use  
 
-**Q6.** The maximum total weight of allowed hazardous materials on a bus is:
-A. 100 pounds
-B. 250 pounds
-C. 500 pounds
-D. 1,000 pounds
+**Q6.** The maximum total weight of allowed hazardous materials on a bus is:  
+A. 100 pounds  
+B. 250 pounds  
+C. 500 pounds  
+D. 1,000 pounds  
 
-**Q7.** The maximum weight of any one class of allowed hazardous material is:
-A. 50 pounds
-B. 100 pounds
-C. 300 pounds
-D. 500 pounds
+**Q7.** The maximum weight of any one class of allowed hazardous material is:  
+A. 50 pounds  
+B. 100 pounds  
+C. 300 pounds  
+D. 500 pounds  
 
-**Q8.** Explosives in the space where people sit are:
-A. Always allowed
-B. Forbidden, except small-arms ammunition
-C. Allowed up to 500 pounds
-D. Allowed if labeled
+**Q8.** Explosives in the space where people sit are:  
+A. Always allowed  
+B. Forbidden, except small-arms ammunition  
+C. Allowed up to 500 pounds  
+D. Allowed if labeled  
 
-**Q9.** A rider tries to board with a can of gasoline. You should:
-A. Allow it in the aisle
-B. Not allow it on the bus
-C. Allow it if under 5 gallons
-D. Store it near the engine
+**Q9.** A rider tries to board with a can of gasoline. You should:  
+A. Allow it in the aisle  
+B. Not allow it on the bus  
+C. Allow it if under 5 gallons  
+D. Store it near the engine  
 
-**Q10.** Before the bus starts moving, standees must be:
-A. Seated only
-B. Behind the standee line
-C. Near the front door
-D. Holding the fare box
+**Q10.** Before the bus starts moving, standees must be:  
+A. Seated only  
+B. Behind the standee line  
+C. Near the front door  
+D. Holding the fare box  
 
-**Q11.** Which of these is allowed on a bus in small amounts?
-A. Tear gas
-B. Liquid Class 6 poison
-C. Emergency hospital supplies and drugs
-D. Labeled radioactive material in the rider space
+**Q11.** Which of these is allowed on a bus in small amounts?  
+A. Tear gas  
+B. Liquid Class 6 poison  
+C. Emergency hospital supplies and drugs  
+D. Labeled radioactive material in the rider space  
 
-**Q12.** Cargo that blocks the driver's view or movement is:
-A. Fine if light
-B. Not allowed
-C. Allowed on charters
-D. Allowed if behind a seat
+**Q12.** Cargo that blocks the driver's view or movement is:  
+A. Fine if light  
+B. Not allowed  
+C. Allowed on charters  
+D. Allowed if behind a seat  
 
-**Q13.** Solid Class 6 (Division 6.1) poison is forbidden in amounts over:
-A. 10 pounds
-B. 100 pounds
-C. 250 pounds
-D. 500 pounds
+**Q13.** Solid Class 6 (Division 6.1) poison is forbidden in amounts over:  
+A. 10 pounds  
+B. 100 pounds  
+C. 250 pounds  
+D. 500 pounds  
 
-**Q14.** "500 total, 100 per class" refers to:
-A. Passenger capacity
-B. The hazardous materials limits on a bus
-C. Baggage weight
-D. The standee line
+**Q14.** "500 total, 100 per class" refers to:  
+A. Passenger capacity  
+B. The hazardous materials limits on a bus  
+C. Baggage weight  
+D. The standee line  
 
-**Q15.** Why is a rider not allowed to stand ahead of the driver's seat?
-A. It blocks the fare box
-B. They can block the driver's view or be thrown forward in a stop
-C. It is bad manners
-D. It slows boarding
+**Q15.** Why is a rider not allowed to stand ahead of the driver's seat?  
+A. It blocks the fare box  
+B. They can block the driver's view or be thrown forward in a stop  
+C. It is bad manners  
+D. It slows boarding  
 
-**Q16.** Labeled radioactive material in the space where people sit is:
-A. Allowed up to 100 pounds
-B. Forbidden
-C. Allowed if shielded
-D. Allowed on charters
+**Q16.** Labeled radioactive material in the space where people sit is:  
+A. Allowed up to 100 pounds  
+B. Forbidden  
+C. Allowed if shielded  
+D. Allowed on charters  
 
-**Q17.** Loose baggage in a crash is dangerous because it can:
-A. Get lost
-B. Become a projectile and injure riders
-C. Slow the bus
-D. Block the radio
+**Q17.** Loose baggage in a crash is dangerous because it can:  
+A. Get lost  
+B. Become a projectile and injure riders  
+C. Slow the bus  
+D. Block the radio  
 
-**Q18.** A bus may carry small-arms ammunition if it is:
-A. Loose in the aisle
-B. Labeled ORM-D and within the weight limits
-C. Over 500 pounds
-D. In the engine compartment
+**Q18.** A bus may carry small-arms ammunition if it is:  
+A. Loose in the aisle  
+B. Labeled ORM-D and within the weight limits  
+C. Over 500 pounds  
+D. In the engine compartment  
 
 ### Answer Key — Chapter 3
 
-**Q1: B** — The standee line marks where no rider may stand forward of it while moving. (See 3.1)
-**Q2: B** — No rider may stand forward of the rear of the driver's seat. (See 3.1)
-**Q3: A** — The standee line is usually a 2-inch line on the floor. (See 3.1)
-**Q4: B** — Baggage and cargo must never block an aisle or emergency exit. (See 3.2)
-**Q5: A** — Division 2.3 poison gas is forbidden on a bus. (See 3.3)
-**Q6: C** — The total allowed hazardous materials is no more than 500 pounds. (See 3.3)
-**Q7: B** — No more than 100 pounds of any one class. (See 3.3)
-**Q8: B** — Explosives in the rider space are forbidden, except small-arms ammunition. (See 3.3)
-**Q9: B** — Don't allow a can of gasoline on the bus. (See 3.3)
-**Q10: B** — Standees must be behind the standee line before the bus moves. (See 3.1)
-**Q11: C** — Emergency hospital supplies and drugs are allowed in small amounts. (See 3.3)
-**Q12: B** — Cargo that blocks the driver's view or movement is not allowed. (See 3.2)
-**Q13: B** — Solid Class 6 poison is forbidden in amounts over 100 pounds. (See 3.3)
-**Q14: B** — "500 total, 100 per class" are the hazmat limits on a bus. (See 3.3)
-**Q15: B** — A rider up front can block your view or be thrown forward in a hard stop. (See 3.1)
-**Q16: B** — Labeled radioactive material in the rider space is forbidden. (See 3.3)
-**Q17: B** — Loose baggage can become a projectile and injure riders. (See 3.2)
-**Q18: B** — Small-arms ammunition is allowed if labeled ORM-D and within the limits. (See 3.3)
-
-<div class="pagebreak"></div>
+**Q1: B** — The standee line marks where no rider may stand forward of it while moving. (See 3.1)  
+**Q2: B** — No rider may stand forward of the rear of the driver's seat. (See 3.1)  
+**Q3: A** — The standee line is usually a 2-inch line on the floor. (See 3.1)  
+**Q4: B** — Baggage and cargo must never block an aisle or emergency exit. (See 3.2)  
+**Q5: A** — Division 2.3 poison gas is forbidden on a bus. (See 3.3)  
+**Q6: C** — The total allowed hazardous materials is no more than 500 pounds. (See 3.3)  
+**Q7: B** — No more than 100 pounds of any one class. (See 3.3)  
+**Q8: B** — Explosives in the rider space are forbidden, except small-arms ammunition. (See 3.3)  
+**Q9: B** — Don't allow a can of gasoline on the bus. (See 3.3)  
+**Q10: B** — Standees must be behind the standee line before the bus moves. (See 3.1)  
+**Q11: C** — Emergency hospital supplies and drugs are allowed in small amounts. (See 3.3)  
+**Q12: B** — Cargo that blocks the driver's view or movement is not allowed. (See 3.2)  
+**Q13: B** — Solid Class 6 poison is forbidden in amounts over 100 pounds. (See 3.3)  
+**Q14: B** — "500 total, 100 per class" are the hazmat limits on a bus. (See 3.3)  
+**Q15: B** — A rider up front can block your view or be thrown forward in a hard stop. (See 3.1)  
+**Q16: B** — Labeled radioactive material in the rider space is forbidden. (See 3.3)  
+**Q17: B** — Loose baggage can become a projectile and injure riders. (See 3.2)  
+**Q18: B** — Small-arms ammunition is allowed if labeled ORM-D and within the limits. (See 3.3)  
 
 
-<div class="pagebreak"></div>
 
 # Mixed Review 1 — Chapters 1–3
 
 Take this a few days after you finish Chapter 3. It mixes the test basics, the vehicle inspection, and loading — including the standee line and hazmat limits. The real exam jumps between topics, so practicing that way teaches you to spot what each question is asking. Answer all fifteen before you check the key.
 
-**Q1.** A driver who wants to drive a school bus must first hold which endorsement?
-A. Hazmat (H)
-B. Passenger (P)
-C. Tanker (N)
-D. Doubles/Triples (T)
+**Q1.** A driver who wants to drive a school bus must first hold which endorsement?  
+A. Hazmat (H)  
+B. Passenger (P)  
+C. Tanker (N)  
+D. Doubles/Triples (T)  
 
-**Q2.** No rider may stand forward of:
-A. The middle of the bus
-B. The rear of the driver's seat
-C. The back door
-D. The last seat
+**Q2.** No rider may stand forward of:  
+A. The middle of the bus  
+B. The rear of the driver's seat  
+C. The back door  
+D. The last seat  
 
-**Q3.** The emergency-exit warning buzzer should sound when:
-A. The bus is refueled
-B. An emergency exit is opened with the ignition on
-C. A rider sits down
-D. The engine starts
+**Q3.** The emergency-exit warning buzzer should sound when:  
+A. The bus is refueled  
+B. An emergency exit is opened with the ignition on  
+C. A rider sits down  
+D. The engine starts  
 
-**Q4.** The maximum total weight of allowed hazardous materials on a bus is:
-A. 100 pounds
-B. 250 pounds
-C. 500 pounds
-D. 1,000 pounds
+**Q4.** The maximum total weight of allowed hazardous materials on a bus is:  
+A. 100 pounds  
+B. 250 pounds  
+C. 500 pounds  
+D. 1,000 pounds  
 
-**Q5.** What score do you need to pass the Passenger test?
-A. 60%
-B. 70%
-C. 80%
-D. 90%
+**Q5.** What score do you need to pass the Passenger test?  
+A. 60%  
+B. 70%  
+C. 80%  
+D. 90%  
 
-**Q6.** Division 2.3 poison gas on a bus is:
-A. Allowed up to 100 pounds
-B. Forbidden
-C. Allowed if labeled
-D. Allowed on charters
+**Q6.** Division 2.3 poison gas on a bus is:  
+A. Allowed up to 100 pounds  
+B. Forbidden  
+C. Allowed if labeled  
+D. Allowed on charters  
 
-**Q7.** Bus seats should be:
-A. Loose for cleaning
-B. Securely fastened to the floor
-C. Removed on long trips
-D. Folded against the wall
+**Q7.** Bus seats should be:  
+A. Loose for cleaning  
+B. Securely fastened to the floor  
+C. Removed on long trips  
+D. Folded against the wall  
 
-**Q8.** The standee line is usually:
-A. A 2-inch line on the floor
-B. A rope across the aisle
-C. A row of red seats
-D. A ceiling stripe
+**Q8.** The standee line is usually:  
+A. A 2-inch line on the floor  
+B. A rope across the aisle  
+C. A row of red seats  
+D. A ceiling stripe  
 
-**Q9.** Besides the written test, the P endorsement requires:
-A. A skills test in a bus
-B. A two-year wait
-C. A federal fee
-D. A medical waiver
+**Q9.** Besides the written test, the P endorsement requires:  
+A. A skills test in a bus  
+B. A two-year wait  
+C. A federal fee  
+D. A medical waiver  
 
-**Q10.** Baggage and cargo must never:
-A. Be tagged
-B. Block an aisle or emergency exit
-C. Weigh under 50 pounds
-D. Go in the luggage bay
+**Q10.** Baggage and cargo must never:  
+A. Be tagged  
+B. Block an aisle or emergency exit  
+C. Weigh under 50 pounds  
+D. Go in the luggage bay  
 
-**Q11.** The maximum weight of any one class of allowed hazmat is:
-A. 50 pounds
-B. 100 pounds
-C. 300 pounds
-D. 500 pounds
+**Q11.** The maximum weight of any one class of allowed hazmat is:  
+A. 50 pounds  
+B. 100 pounds  
+C. 300 pounds  
+D. 500 pounds  
 
-**Q12.** A serious brake defect found during inspection means:
-A. Drive carefully anyway
-B. Do not drive until repaired
-C. Carry fewer riders
-D. Drive only on side streets
+**Q12.** A serious brake defect found during inspection means:  
+A. Drive carefully anyway  
+B. Do not drive until repaired  
+C. Carry fewer riders  
+D. Drive only on side streets  
 
-**Q13.** Explosives in the space where people sit are:
-A. Always allowed
-B. Forbidden, except small-arms ammunition
-C. Allowed up to 500 pounds
-D. Allowed if boxed
+**Q13.** Explosives in the space where people sit are:  
+A. Always allowed  
+B. Forbidden, except small-arms ammunition  
+C. Allowed up to 500 pounds  
+D. Allowed if boxed  
 
-**Q14.** The Passenger endorsement covers:
-A. Only school buses
-B. Transit buses, motorcoaches, and charter buses
-C. Only tankers
-D. Only farm equipment
+**Q14.** The Passenger endorsement covers:  
+A. Only school buses  
+B. Transit buses, motorcoaches, and charter buses  
+C. Only tankers  
+D. Only farm equipment  
 
-**Q15.** A rider tries to board with a can of gasoline. You should:
-A. Allow it in the aisle
-B. Not allow it on the bus
-C. Allow it if under 5 gallons
-D. Store it by the engine
+**Q15.** A rider tries to board with a can of gasoline. You should:  
+A. Allow it in the aisle  
+B. Not allow it on the bus  
+C. Allow it if under 5 gallons  
+D. Store it by the engine  
 
 ### Answer Key — Mixed Review 1
 
-**Q1: B** — A school bus driver must first hold the Passenger (P) endorsement. (See 1.3)
-**Q2: B** — No rider may stand forward of the rear of the driver's seat. (See 3.1)
-**Q3: B** — The buzzer sounds when an emergency exit is opened with the ignition on. (See 2.2)
-**Q4: C** — The total allowed hazmat is no more than 500 pounds. (See 3.3)
-**Q5: C** — You need 80% to pass. (See 1.2)
-**Q6: B** — Division 2.3 poison gas is forbidden on a bus. (See 3.3)
-**Q7: B** — Seats must be securely fastened to the floor. (See 2.2)
-**Q8: A** — The standee line is usually a 2-inch line on the floor. (See 3.1)
-**Q9: A** — The P endorsement also requires a skills test in a bus. (See 1.1)
-**Q10: B** — Baggage and cargo must never block an aisle or emergency exit. (See 3.2)
-**Q11: B** — No more than 100 pounds of any one class. (See 3.3)
-**Q12: B** — A serious safety defect means don't drive until repaired. (See 2.3)
-**Q13: B** — Explosives in the rider space are forbidden, except small-arms ammunition. (See 3.3)
-**Q14: B** — P covers transit buses, motorcoaches, and charter buses. (See 1.1)
-**Q15: B** — Don't allow a can of gasoline on the bus. (See 3.3)
-
-<div class="pagebreak"></div>
+**Q1: B** — A school bus driver must first hold the Passenger (P) endorsement. (See 1.3)  
+**Q2: B** — No rider may stand forward of the rear of the driver's seat. (See 3.1)  
+**Q3: B** — The buzzer sounds when an emergency exit is opened with the ignition on. (See 2.2)  
+**Q4: C** — The total allowed hazmat is no more than 500 pounds. (See 3.3)  
+**Q5: C** — You need 80% to pass. (See 1.2)  
+**Q6: B** — Division 2.3 poison gas is forbidden on a bus. (See 3.3)  
+**Q7: B** — Seats must be securely fastened to the floor. (See 2.2)  
+**Q8: A** — The standee line is usually a 2-inch line on the floor. (See 3.1)  
+**Q9: A** — The P endorsement also requires a skills test in a bus. (See 1.1)  
+**Q10: B** — Baggage and cargo must never block an aisle or emergency exit. (See 3.2)  
+**Q11: B** — No more than 100 pounds of any one class. (See 3.3)  
+**Q12: B** — A serious safety defect means don't drive until repaired. (See 2.3)  
+**Q13: B** — Explosives in the rider space are forbidden, except small-arms ammunition. (See 3.3)  
+**Q14: B** — P covers transit buses, motorcoaches, and charter buses. (See 1.1)  
+**Q15: B** — Don't allow a can of gasoline on the bus. (See 3.3)  
 
 
-<div class="pagebreak"></div>
 
 # Chapter 4 · On the Road: Managing Passengers
 
@@ -839,125 +824,122 @@ Sometimes a rider causes trouble. Handle it for the safety of everyone — but *
 
 ## Chapter 4 — Practice Questions
 
-**Q1.** Stops should be announced:
-A. Only at the final destination
-B. Clearly and early, so riders have time to get ready
-C. After the bus has stopped
-D. Only if a rider asks
+**Q1.** Stops should be announced:  
+A. Only at the final destination  
+B. Clearly and early, so riders have time to get ready  
+C. After the bus has stopped  
+D. Only if a rider asks  
 
-**Q2.** Besides regular stops, the driver should announce:
-A. The fuel level
-B. Transfer points, rest stops, and major destinations
-C. The engine temperature
-D. The tire pressure
+**Q2.** Besides regular stops, the driver should announce:  
+A. The fuel level  
+B. Transfer points, rest stops, and major destinations  
+C. The engine temperature  
+D. The tire pressure  
 
-**Q3.** Most passenger accidents happen:
-A. On the open highway
-B. At stops, in closing doors, and during sudden speed changes
-C. While parked overnight
-D. During fueling only
+**Q3.** Most passenger accidents happen:  
+A. On the open highway  
+B. At stops, in closing doors, and during sudden speed changes  
+C. While parked overnight  
+D. During fueling only  
 
-**Q4.** A rider can be hurt in a closing door if the driver:
-A. Announces the stop
-B. Closes it without watching
-C. Drives smoothly
-D. Waits for riders to sit
+**Q4.** A rider can be hurt in a closing door if the driver:  
+A. Announces the stop  
+B. Closes it without watching  
+C. Drives smoothly  
+D. Waits for riders to sit  
 
-**Q5.** Sudden starts and stops are dangerous mainly to:
-A. The engine
-B. Standing or moving riders
-C. The tires
-D. The fuel system
+**Q5.** Sudden starts and stops are dangerous mainly to:  
+A. The engine  
+B. Standing or moving riders  
+C. The tires  
+D. The fuel system  
 
-**Q6.** A disruptive rider should be discharged:
-A. At any roadside
-B. At a safe, scheduled, or well-lit stop
-C. Wherever the trouble starts
-D. On a bridge
+**Q6.** A disruptive rider should be discharged:  
+A. At any roadside  
+B. At a safe, scheduled, or well-lit stop  
+C. Wherever the trouble starts  
+D. On a bridge  
 
-**Q7.** The driver's attention on the road should be on:
-A. The radio
-B. Driving safely and watching the riders
-C. The fare box only
-D. The scenery
+**Q7.** The driver's attention on the road should be on:  
+A. The radio  
+B. Driving safely and watching the riders  
+C. The fare box only  
+D. The scenery  
 
-**Q8.** Announcing a stop early helps riders:
-A. Pay faster
-B. Get ready while still seated
-C. Open the windows
-D. Change seats
+**Q8.** Announcing a stop early helps riders:  
+A. Pay faster  
+B. Get ready while still seated  
+C. Open the windows  
+D. Change seats  
 
-**Q9.** Watching riders get on and off helps prevent:
-A. Engine trouble
-B. Falls and door injuries
-C. Flat tires
-D. Fuel waste
+**Q9.** Watching riders get on and off helps prevent:  
+A. Engine trouble  
+B. Falls and door injuries  
+C. Flat tires  
+D. Fuel waste  
 
-**Q10.** You should never put a disruptive rider off the bus:
-A. At a scheduled stop
-B. In an unsafe place
-C. At a transit center
-D. In a well-lit area
+**Q10.** You should never put a disruptive rider off the bus:  
+A. At a scheduled stop  
+B. In an unsafe place  
+C. At a transit center  
+D. In a well-lit area  
 
-**Q11.** Smooth speed changes help prevent:
-A. Riders being thrown off balance
-B. Better fuel mileage only
-C. Door jams
-D. Engine wear
+**Q11.** Smooth speed changes help prevent:  
+A. Riders being thrown off balance  
+B. Better fuel mileage only  
+C. Door jams  
+D. Engine wear  
 
-**Q12.** "Stops, doors, jolts" reminds you:
-A. Where riders most often get hurt
-B. The braking method
-C. The standee line
-D. The hazmat limits
+**Q12.** "Stops, doors, jolts" reminds you:  
+A. Where riders most often get hurt  
+B. The braking method  
+C. The standee line  
+D. The hazmat limits  
 
-**Q13.** When a rider is moving in the aisle near a stop, the driver should:
-A. Accelerate quickly
-B. Slow down and watch them
-C. Close the doors fast
-D. Ignore them
+**Q13.** When a rider is moving in the aisle near a stop, the driver should:  
+A. Accelerate quickly  
+B. Slow down and watch them  
+C. Close the doors fast  
+D. Ignore them  
 
-**Q14.** Handling a disruptive rider should follow:
-A. The driver's mood
-B. Company policy and the law
-C. The riders' vote
-D. No rules
+**Q14.** Handling a disruptive rider should follow:  
+A. The driver's mood  
+B. Company policy and the law  
+C. The riders' vote  
+D. No rules  
 
-**Q15.** Discharging a disruptive rider in a dark, isolated spot is:
-A. Fine if they misbehaved
-B. Unsafe and not allowed
-C. Required by law
-D. A good deterrent
+**Q15.** Discharging a disruptive rider in a dark, isolated spot is:  
+A. Fine if they misbehaved  
+B. Unsafe and not allowed  
+C. Required by law  
+D. A good deterrent  
 
-**Q16.** The best way to reduce stop-and-start injuries is to:
-A. Drive faster between stops
-B. Make smooth, gradual speed changes
-C. Skip announcements
-D. Keep the doors open
+**Q16.** The best way to reduce stop-and-start injuries is to:  
+A. Drive faster between stops  
+B. Make smooth, gradual speed changes  
+C. Skip announcements  
+D. Keep the doors open  
 
 ### Answer Key — Chapter 4
 
-**Q1: B** — Announce stops clearly and early so riders can get ready. (See 4.1)
-**Q2: B** — Announce transfer points, rest stops, and major destinations. (See 4.1)
-**Q3: B** — Most accidents happen at stops, in closing doors, and during sudden speed changes. (See 4.2)
-**Q4: B** — Closing a door without watching can catch a rider. (See 4.2)
-**Q5: B** — Sudden starts and stops endanger standing or moving riders. (See 4.2)
-**Q6: B** — Discharge a disruptive rider at a safe, scheduled, or well-lit stop. (See 4.3)
-**Q7: B** — Drive safely and watch the riders. (See 4.1)
-**Q8: B** — Early announcements let riders get ready while seated. (See 4.1)
-**Q9: B** — Watching riders board and exit prevents falls and door injuries. (See 4.1)
-**Q10: B** — Never put a disruptive rider off in an unsafe place. (See 4.3)
-**Q11: A** — Smooth speed changes keep riders from being thrown off balance. (See 4.2)
-**Q12: A** — "Stops, doors, jolts" is where riders most often get hurt. (See 4.2)
-**Q13: B** — Slow down and watch a rider moving near a stop. (See 4.2)
-**Q14: B** — Handle disruptive riders per company policy and the law. (See 4.3)
-**Q15: B** — Discharging a rider in a dark, isolated spot is unsafe and not allowed. (See 4.3)
-**Q16: B** — Smooth, gradual speed changes reduce stop-and-start injuries. (See 4.2)
-
-<div class="pagebreak"></div>
+**Q1: B** — Announce stops clearly and early so riders can get ready. (See 4.1)  
+**Q2: B** — Announce transfer points, rest stops, and major destinations. (See 4.1)  
+**Q3: B** — Most accidents happen at stops, in closing doors, and during sudden speed changes. (See 4.2)  
+**Q4: B** — Closing a door without watching can catch a rider. (See 4.2)  
+**Q5: B** — Sudden starts and stops endanger standing or moving riders. (See 4.2)  
+**Q6: B** — Discharge a disruptive rider at a safe, scheduled, or well-lit stop. (See 4.3)  
+**Q7: B** — Drive safely and watch the riders. (See 4.1)  
+**Q8: B** — Early announcements let riders get ready while seated. (See 4.1)  
+**Q9: B** — Watching riders board and exit prevents falls and door injuries. (See 4.1)  
+**Q10: B** — Never put a disruptive rider off in an unsafe place. (See 4.3)  
+**Q11: A** — Smooth speed changes keep riders from being thrown off balance. (See 4.2)  
+**Q12: A** — "Stops, doors, jolts" is where riders most often get hurt. (See 4.2)  
+**Q13: B** — Slow down and watch a rider moving near a stop. (See 4.2)  
+**Q14: B** — Handle disruptive riders per company policy and the law. (See 4.3)  
+**Q15: B** — Discharging a rider in a dark, isolated spot is unsafe and not allowed. (See 4.3)  
+**Q16: B** — Smooth, gradual speed changes reduce stop-and-start injuries. (See 4.2)  
 
 
-<div class="pagebreak"></div>
 
 # Chapter 5 · Special Hazards: Railroad Crossings, Drawbridges, and After-Trip
 
@@ -1010,242 +992,236 @@ When the trip or shift ends, **inspect the bus.** If you drive for an interstate
 
 ## Chapter 5 — Practice Questions
 
-**Q1.** A bus carrying passengers must stop how far from the nearest rail at a railroad crossing?
-A. 5 to 10 feet
-B. 15 to 50 feet
-C. 60 to 100 feet
-D. On the tracks
+**Q1.** A bus carrying passengers must stop how far from the nearest rail at a railroad crossing?  
+A. 5 to 10 feet  
+B. 15 to 50 feet  
+C. 60 to 100 feet  
+D. On the tracks  
 
-**Q2.** While crossing railroad tracks, the driver should:
-A. Shift to a higher gear midway
-B. Not change gears
-C. Shift down on the tracks
-D. Put the bus in neutral
+**Q2.** While crossing railroad tracks, the driver should:  
+A. Shift to a higher gear midway  
+B. Not change gears  
+C. Shift down on the tracks  
+D. Put the bus in neutral  
 
-**Q3.** After stopping at a railroad crossing, the driver should:
-A. Cross immediately
-B. Look and listen in both directions for a train
-C. Honk and go
-D. Turn off the engine
+**Q3.** After stopping at a railroad crossing, the driver should:  
+A. Cross immediately  
+B. Look and listen in both directions for a train  
+C. Honk and go  
+D. Turn off the engine  
 
-**Q4.** At which crossing may a bus proceed without stopping?
-A. One with a green traffic signal
-B. Every crossing
-C. One with no signs at all
-D. One in the country
+**Q4.** At which crossing may a bus proceed without stopping?  
+A. One with a green traffic signal  
+B. Every crossing  
+C. One with no signs at all  
+D. One in the country  
 
-**Q5.** A bus must stop how far before the draw of a drawbridge (with no signal or attendant)?
-A. 10 feet
-B. At least 50 feet
-C. 100 feet
-D. On the bridge
+**Q5.** A bus must stop how far before the draw of a drawbridge (with no signal or attendant)?  
+A. 10 feet  
+B. At least 50 feet  
+C. 100 feet  
+D. On the bridge  
 
-**Q6.** A bus does NOT have to stop at a drawbridge when:
-A. It is raining
-B. A traffic light shows green or an attendant controls traffic
-C. The bridge is old
-D. No cars are around
+**Q6.** A bus does NOT have to stop at a drawbridge when:  
+A. It is raining  
+B. A traffic light shows green or an attendant controls traffic  
+C. The bridge is old  
+D. No cars are around  
 
-**Q7.** Before crossing a drawbridge, the driver must be sure the draw is:
-A. Partly open
-B. Completely closed
-C. Painted
-D. Lit at night
+**Q7.** Before crossing a drawbridge, the driver must be sure the draw is:  
+A. Partly open  
+B. Completely closed  
+C. Painted  
+D. Lit at night  
 
-**Q8.** The after-trip inspection is done:
-A. Before loading passengers
-B. At the end of the trip or shift
-C. Only once a month
-D. During fueling
+**Q8.** The after-trip inspection is done:  
+A. Before loading passengers  
+B. At the end of the trip or shift  
+C. Only once a month  
+D. During fueling  
 
-**Q9.** An interstate bus driver must complete a written inspection report:
-A. Only after a crash
-B. For each bus, noting any safety defect
-C. Only if the bus breaks down
-D. Never
+**Q9.** An interstate bus driver must complete a written inspection report:  
+A. Only after a crash  
+B. For each bus, noting any safety defect  
+C. Only if the bus breaks down  
+D. Never  
 
-**Q10.** Stopping 15 to 50 feet from the rail gives the driver room to:
-A. Save fuel
-B. Look, listen, and cross in one gear
-C. Let passengers off
-D. Turn around
+**Q10.** Stopping 15 to 50 feet from the rail gives the driver room to:  
+A. Save fuel  
+B. Look, listen, and cross in one gear  
+C. Let passengers off  
+D. Turn around  
 
-**Q11.** "Fifteen to fifty, look and listen, one gear across" describes:
-A. The drawbridge rule
-B. The railroad-crossing procedure
-C. The standee line
-D. The hazmat limits
+**Q11.** "Fifteen to fifty, look and listen, one gear across" describes:  
+A. The drawbridge rule  
+B. The railroad-crossing procedure  
+C. The standee line  
+D. The hazmat limits  
 
-**Q12.** Crossing a drawbridge while the draw is opening is:
-A. Allowed if slow
-B. Extremely dangerous and not allowed
-C. Fine with passengers
-D. Required at night
+**Q12.** Crossing a drawbridge while the draw is opening is:  
+A. Allowed if slow  
+B. Extremely dangerous and not allowed  
+C. Fine with passengers  
+D. Required at night  
 
-**Q13.** Which is an exempt or no-stop railroad crossing?
-A. One marked with an "Exempt" sign
-B. One with flashing red lights
-C. One with a lowered gate
-D. One with an approaching train
+**Q13.** Which is an exempt or no-stop railroad crossing?  
+A. One marked with an "Exempt" sign  
+B. One with flashing red lights  
+C. One with a lowered gate  
+D. One with an approaching train  
 
-**Q14.** A bus is long and heavy, so at railroad tracks the driver must:
-A. Speed across quickly
-B. Stop, look, listen, and clear the tracks without shifting
-C. Stop on the tracks to check
-D. Follow the car ahead closely
+**Q14.** A bus is long and heavy, so at railroad tracks the driver must:  
+A. Speed across quickly  
+B. Stop, look, listen, and clear the tracks without shifting  
+C. Stop on the tracks to check  
+D. Follow the car ahead closely  
 
-**Q15.** "Fifty feet back, unless green or guarded" is a reminder for:
-A. Railroad crossings
-B. Drawbridges
-C. The standee line
-D. Fueling
+**Q15.** "Fifty feet back, unless green or guarded" is a reminder for:  
+A. Railroad crossings  
+B. Drawbridges  
+C. The standee line  
+D. Fueling  
 
-**Q16.** The after-trip written report should note:
-A. The weather
-B. Any defect that affects safety or could cause a breakdown
-C. The number of riders
-D. The fuel brand
+**Q16.** The after-trip written report should note:  
+A. The weather  
+B. Any defect that affects safety or could cause a breakdown  
+C. The number of riders  
+D. The fuel brand  
 
 ### Answer Key — Chapter 5
 
-**Q1: B** — Stop 15 to 50 feet from the nearest rail. (See 5.1)
-**Q2: B** — Don't change gears while crossing. (See 5.1)
-**Q3: B** — Look and listen in both directions for a train. (See 5.1)
-**Q4: A** — A crossing with a green traffic signal may be crossed without stopping (with care). (See 5.1)
-**Q5: B** — Stop at least 50 feet before the draw. (See 5.2)
-**Q6: B** — No stop is required with a green light or an attendant controlling traffic. (See 5.2)
-**Q7: B** — Be sure the draw is completely closed before crossing. (See 5.2)
-**Q8: B** — The after-trip inspection is done at the end of the trip or shift. (See 5.3)
-**Q9: B** — An interstate driver completes a written report for each bus, noting safety defects. (See 5.3)
-**Q10: B** — The 15–50 ft stop lets you look, listen, and cross in one gear. (See 5.1)
-**Q11: B** — That phrase is the railroad-crossing procedure. (See 5.1)
-**Q12: B** — Crossing while the draw is opening is extremely dangerous and not allowed. (See 5.2)
-**Q13: A** — A crossing marked with an "Exempt" sign is a no-stop crossing. (See 5.1)
-**Q14: B** — Stop, look, listen, and clear the tracks without shifting. (See 5.1)
-**Q15: B** — "Fifty feet back, unless green or guarded" is the drawbridge rule. (See 5.2)
-**Q16: B** — The report notes any defect affecting safety or that could cause a breakdown. (See 5.3)
-
-<div class="pagebreak"></div>
+**Q1: B** — Stop 15 to 50 feet from the nearest rail. (See 5.1)  
+**Q2: B** — Don't change gears while crossing. (See 5.1)  
+**Q3: B** — Look and listen in both directions for a train. (See 5.1)  
+**Q4: A** — A crossing with a green traffic signal may be crossed without stopping (with care). (See 5.1)  
+**Q5: B** — Stop at least 50 feet before the draw. (See 5.2)  
+**Q6: B** — No stop is required with a green light or an attendant controlling traffic. (See 5.2)  
+**Q7: B** — Be sure the draw is completely closed before crossing. (See 5.2)  
+**Q8: B** — The after-trip inspection is done at the end of the trip or shift. (See 5.3)  
+**Q9: B** — An interstate driver completes a written report for each bus, noting safety defects. (See 5.3)  
+**Q10: B** — The 15–50 ft stop lets you look, listen, and cross in one gear. (See 5.1)  
+**Q11: B** — That phrase is the railroad-crossing procedure. (See 5.1)  
+**Q12: B** — Crossing while the draw is opening is extremely dangerous and not allowed. (See 5.2)  
+**Q13: A** — A crossing marked with an "Exempt" sign is a no-stop crossing. (See 5.1)  
+**Q14: B** — Stop, look, listen, and clear the tracks without shifting. (See 5.1)  
+**Q15: B** — "Fifty feet back, unless green or guarded" is the drawbridge rule. (See 5.2)  
+**Q16: B** — The report notes any defect affecting safety or that could cause a breakdown. (See 5.3)  
 
 
-<div class="pagebreak"></div>
 
 # Mixed Review 2 — Chapters 4–5
 
 Take this a few days after Chapter 5. It mixes managing passengers on the road with the special hazards — railroad crossings and drawbridges. Answer all fifteen, then score and reread anything you miss.
 
-**Q1.** Most passenger accidents happen:
-A. On the open highway
-B. At stops, in closing doors, and during sudden speed changes
-C. While parked
-D. During fueling
+**Q1.** Most passenger accidents happen:  
+A. On the open highway  
+B. At stops, in closing doors, and during sudden speed changes  
+C. While parked  
+D. During fueling  
 
-**Q2.** A bus carrying passengers must stop how far from the nearest rail?
-A. 5 to 10 feet
-B. 15 to 50 feet
-C. 60 to 100 feet
-D. On the tracks
+**Q2.** A bus carrying passengers must stop how far from the nearest rail?  
+A. 5 to 10 feet  
+B. 15 to 50 feet  
+C. 60 to 100 feet  
+D. On the tracks  
 
-**Q3.** A bus must stop how far before the draw of a drawbridge (no signal or attendant)?
-A. 10 feet
-B. At least 50 feet
-C. 100 feet
-D. On the bridge
+**Q3.** A bus must stop how far before the draw of a drawbridge (no signal or attendant)?  
+A. 10 feet  
+B. At least 50 feet  
+C. 100 feet  
+D. On the bridge  
 
-**Q4.** Stops should be announced:
-A. After the bus stops
-B. Clearly and early, so riders have time to get ready
-C. Only at the last stop
-D. Only if asked
+**Q4.** Stops should be announced:  
+A. After the bus stops  
+B. Clearly and early, so riders have time to get ready  
+C. Only at the last stop  
+D. Only if asked  
 
-**Q5.** While crossing railroad tracks, the driver should:
-A. Shift up midway
-B. Not change gears
-C. Shift down on the tracks
-D. Shift to neutral
+**Q5.** While crossing railroad tracks, the driver should:  
+A. Shift up midway  
+B. Not change gears  
+C. Shift down on the tracks  
+D. Shift to neutral  
 
-**Q6.** A disruptive rider should be discharged:
-A. At any roadside
-B. At a safe, scheduled, or well-lit stop
-C. Wherever the trouble starts
-D. On a bridge
+**Q6.** A disruptive rider should be discharged:  
+A. At any roadside  
+B. At a safe, scheduled, or well-lit stop  
+C. Wherever the trouble starts  
+D. On a bridge  
 
-**Q7.** A bus does NOT have to stop at a drawbridge when:
-A. It is raining
-B. A green light or an attendant controls traffic
-C. The bridge is old
-D. No cars are near
+**Q7.** A bus does NOT have to stop at a drawbridge when:  
+A. It is raining  
+B. A green light or an attendant controls traffic  
+C. The bridge is old  
+D. No cars are near  
 
-**Q8.** After stopping at a railroad crossing, the driver should:
-A. Cross immediately
-B. Look and listen in both directions for a train
-C. Honk and go
-D. Turn off the engine
+**Q8.** After stopping at a railroad crossing, the driver should:  
+A. Cross immediately  
+B. Look and listen in both directions for a train  
+C. Honk and go  
+D. Turn off the engine  
 
-**Q9.** Sudden starts and stops most endanger:
-A. The engine
-B. Standing or moving riders
-C. The tires
-D. The fuel system
+**Q9.** Sudden starts and stops most endanger:  
+A. The engine  
+B. Standing or moving riders  
+C. The tires  
+D. The fuel system  
 
-**Q10.** Before crossing a drawbridge, the driver must be sure the draw is:
-A. Partly open
-B. Completely closed
-C. Painted
-D. Lit
+**Q10.** Before crossing a drawbridge, the driver must be sure the draw is:  
+A. Partly open  
+B. Completely closed  
+C. Painted  
+D. Lit  
 
-**Q11.** At which railroad crossing may a bus proceed without stopping?
-A. One with a green traffic signal
-B. Every crossing
-C. One with lowered gates
-D. One with a train approaching
+**Q11.** At which railroad crossing may a bus proceed without stopping?  
+A. One with a green traffic signal  
+B. Every crossing  
+C. One with lowered gates  
+D. One with a train approaching  
 
-**Q12.** The after-trip inspection is done:
-A. Before loading
-B. At the end of the trip or shift
-C. Once a month
-D. During fueling
+**Q12.** The after-trip inspection is done:  
+A. Before loading  
+B. At the end of the trip or shift  
+C. Once a month  
+D. During fueling  
 
-**Q13.** Watching riders get on and off helps prevent:
-A. Engine trouble
-B. Falls and door injuries
-C. Flat tires
-D. Fuel waste
+**Q13.** Watching riders get on and off helps prevent:  
+A. Engine trouble  
+B. Falls and door injuries  
+C. Flat tires  
+D. Fuel waste  
 
-**Q14.** An interstate bus driver must complete a written inspection report:
-A. Only after a crash
-B. For each bus, noting any safety defect
-C. Only if it breaks down
-D. Never
+**Q14.** An interstate bus driver must complete a written inspection report:  
+A. Only after a crash  
+B. For each bus, noting any safety defect  
+C. Only if it breaks down  
+D. Never  
 
-**Q15.** You should never put a disruptive rider off the bus:
-A. At a scheduled stop
-B. In an unsafe place
-C. At a transit center
-D. In a well-lit area
+**Q15.** You should never put a disruptive rider off the bus:  
+A. At a scheduled stop  
+B. In an unsafe place  
+C. At a transit center  
+D. In a well-lit area  
 
 ### Answer Key — Mixed Review 2
 
-**Q1: B** — Most accidents happen at stops, in closing doors, and during sudden speed changes. (See 4.2)
-**Q2: B** — Stop 15 to 50 feet from the nearest rail. (See 5.1)
-**Q3: B** — Stop at least 50 feet before the draw. (See 5.2)
-**Q4: B** — Announce stops clearly and early. (See 4.1)
-**Q5: B** — Don't change gears while crossing. (See 5.1)
-**Q6: B** — Discharge a disruptive rider at a safe, scheduled, or well-lit stop. (See 4.3)
-**Q7: B** — No stop is required with a green light or an attendant. (See 5.2)
-**Q8: B** — Look and listen in both directions for a train. (See 5.1)
-**Q9: B** — Sudden starts and stops endanger standing or moving riders. (See 4.2)
-**Q10: B** — Be sure the draw is completely closed before crossing. (See 5.2)
-**Q11: A** — A crossing with a green traffic signal may be crossed without stopping. (See 5.1)
-**Q12: B** — The after-trip inspection is done at the end of the trip or shift. (See 5.3)
-**Q13: B** — Watching riders board and exit prevents falls and door injuries. (See 4.1)
-**Q14: B** — An interstate driver completes a written report for each bus. (See 5.3)
-**Q15: B** — Never put a disruptive rider off in an unsafe place. (See 4.3)
-
-<div class="pagebreak"></div>
+**Q1: B** — Most accidents happen at stops, in closing doors, and during sudden speed changes. (See 4.2)  
+**Q2: B** — Stop 15 to 50 feet from the nearest rail. (See 5.1)  
+**Q3: B** — Stop at least 50 feet before the draw. (See 5.2)  
+**Q4: B** — Announce stops clearly and early. (See 4.1)  
+**Q5: B** — Don't change gears while crossing. (See 5.1)  
+**Q6: B** — Discharge a disruptive rider at a safe, scheduled, or well-lit stop. (See 4.3)  
+**Q7: B** — No stop is required with a green light or an attendant. (See 5.2)  
+**Q8: B** — Look and listen in both directions for a train. (See 5.1)  
+**Q9: B** — Sudden starts and stops endanger standing or moving riders. (See 4.2)  
+**Q10: B** — Be sure the draw is completely closed before crossing. (See 5.2)  
+**Q11: A** — A crossing with a green traffic signal may be crossed without stopping. (See 5.1)  
+**Q12: B** — The after-trip inspection is done at the end of the trip or shift. (See 5.3)  
+**Q13: B** — Watching riders board and exit prevents falls and door injuries. (See 4.1)  
+**Q14: B** — An interstate driver completes a written report for each bus. (See 5.3)  
+**Q15: B** — Never put a disruptive rider off in an unsafe place. (See 4.3)  
 
 
-<div class="pagebreak"></div>
 
 # Chapter 6 · Prohibited Practices, Braking, and ABS
 
@@ -1283,684 +1259,669 @@ What ABS does **not** do: it doesn't shorten your stopping distance, doesn't let
 
 ## Chapter 6 — Practice Questions
 
-**Q1.** Fueling a bus with passengers aboard in a closed building is:
-A. Fine if quick
-B. Never allowed
-C. Allowed at night
-D. Required by law
+**Q1.** Fueling a bus with passengers aboard in a closed building is:  
+A. Fine if quick  
+B. Never allowed  
+C. Allowed at night  
+D. Required by law  
 
-**Q2.** While the bus is moving, the driver should:
-A. Chat with riders to be friendly
-B. Avoid talking to passengers or other distractions
-C. Read the route map
-D. Use a phone
+**Q2.** While the bus is moving, the driver should:  
+A. Chat with riders to be friendly  
+B. Avoid talking to passengers or other distractions  
+C. Read the route map  
+D. Use a phone  
 
-**Q3.** Towing a disabled bus with riders aboard is:
-A. Always fine
-B. Not done unless getting off would be unsafe
-C. Required
-D. Allowed on highways only
+**Q3.** Towing a disabled bus with riders aboard is:  
+A. Always fine  
+B. Not done unless getting off would be unsafe  
+C. Required  
+D. Allowed on highways only  
 
-**Q4.** ABS on a bus helps the driver:
-A. Stop in a much shorter distance
-B. Keep steering control in a hard stop
-C. Drive faster safely
-D. Skip the brake check
+**Q4.** ABS on a bus helps the driver:  
+A. Stop in a much shorter distance  
+B. Keep steering control in a hard stop  
+C. Drive faster safely  
+D. Skip the brake check  
 
-**Q5.** If the ABS fails, the driver:
-A. Loses all braking
-B. Still has normal brakes
-C. Must stop and not move
-D. Can only use the parking brake
+**Q5.** If the ABS fails, the driver:  
+A. Loses all braking  
+B. Still has normal brakes  
+C. Must stop and not move  
+D. Can only use the parking brake  
 
-**Q6.** A yellow ABS warning lamp means:
-A. The fuel is low
-B. The ABS has a fault and should be serviced
-C. The doors are open
-D. A passenger pressed the buzzer
+**Q6.** A yellow ABS warning lamp means:  
+A. The fuel is low  
+B. The ABS has a fault and should be serviced  
+C. The doors are open  
+D. A passenger pressed the buzzer  
 
-**Q7.** Buses should be braked:
-A. Hard and late
-B. Smoothly, to avoid throwing riders around
-C. Only with the parking brake
-D. As little as possible
+**Q7.** Buses should be braked:  
+A. Hard and late  
+B. Smoothly, to avoid throwing riders around  
+C. Only with the parking brake  
+D. As little as possible  
 
-**Q8.** If a bus must be fueled with passengers aboard, the driver should:
-A. Do it in any closed garage
-B. Avoid it when possible, and never in an enclosed space
-C. Have riders smoke outside
-D. Fuel faster
+**Q8.** If a bus must be fueled with passengers aboard, the driver should:  
+A. Do it in any closed garage  
+B. Avoid it when possible, and never in an enclosed space  
+C. Have riders smoke outside  
+D. Fuel faster  
 
-**Q9.** ABS does NOT:
-A. Help you steer in a hard stop
-B. Shorten your stopping distance
-C. Keep wheels from locking
-D. Work during hard braking
+**Q9.** ABS does NOT:  
+A. Help you steer in a hard stop  
+B. Shorten your stopping distance  
+C. Keep wheels from locking  
+D. Work during hard braking  
 
-**Q10.** Distracting activity while driving a bus is dangerous because it:
-A. Wastes fuel
-B. Takes the driver's attention off the road
-C. Annoys riders
-D. Drains the battery
+**Q10.** Distracting activity while driving a bus is dangerous because it:  
+A. Wastes fuel  
+B. Takes the driver's attention off the road  
+C. Annoys riders  
+D. Drains the battery  
 
-**Q11.** When you must move a disabled bus with riders aboard, you go:
-A. As far as the depot
-B. Only to the nearest safe place to let riders off
-C. To the next city
-D. Back to the start
+**Q11.** When you must move a disabled bus with riders aboard, you go:  
+A. As far as the depot  
+B. Only to the nearest safe place to let riders off  
+C. To the next city  
+D. Back to the start  
 
-**Q12.** A bus full of riders needs, above all, what in a hard stop?
-A. A shorter stop
-B. Control and steering
-C. More speed
-D. Louder brakes
+**Q12.** A bus full of riders needs, above all, what in a hard stop?  
+A. A shorter stop  
+B. Control and steering  
+C. More speed  
+D. Louder brakes  
 
-**Q13.** "ABS = steering, not a shorter stop" reminds you:
-A. To follow closer
-B. What anti-lock brakes actually do
-C. The standee line
-D. The fueling rule
+**Q13.** "ABS = steering, not a shorter stop" reminds you:  
+A. To follow closer  
+B. What anti-lock brakes actually do  
+C. The standee line  
+D. The fueling rule  
 
-**Q14.** The three prohibited practices in this chapter are no enclosed-space fueling with riders, no distractions, and:
-A. No towing a disabled bus with riders (except when getting off is unsafe)
-B. No air conditioning
-C. No mirrors
-D. No announcements
+**Q14.** The three prohibited practices in this chapter are no enclosed-space fueling with riders, no distractions, and:  
+A. No towing a disabled bus with riders (except when getting off is unsafe)  
+B. No air conditioning  
+C. No mirrors  
+D. No announcements  
 
 ### Answer Key — Chapter 6
 
-**Q1: B** — Fueling with passengers aboard in a closed building is never allowed. (See 6.1)
-**Q2: B** — Avoid talking to passengers or other distractions while driving. (See 6.1)
-**Q3: B** — Don't tow a disabled bus with riders unless getting off would be unsafe. (See 6.1)
-**Q4: B** — ABS helps you keep steering control in a hard stop. (See 6.2)
-**Q5: B** — If ABS fails, you still have normal brakes. (See 6.2)
-**Q6: B** — A yellow ABS lamp means the ABS has a fault and should be serviced. (See 6.2)
-**Q7: B** — Brake smoothly to avoid throwing riders around. (See 6.2)
-**Q8: B** — Avoid fueling with passengers aboard when possible, and never in an enclosed space. (See 6.1)
-**Q9: B** — ABS does not shorten your stopping distance. (See 6.2)
-**Q10: B** — Distraction takes the driver's attention off the road. (See 6.1)
-**Q11: B** — Move a disabled bus only to the nearest safe place to let riders off. (See 6.1)
-**Q12: B** — A bus full of riders needs control and steering in a hard stop. (See 6.2)
-**Q13: B** — That phrase describes what ABS actually does. (See 6.2)
-**Q14: A** — The third is no towing a disabled bus with riders, except when getting off is unsafe. (See 6.1)
-
-<div class="pagebreak"></div>
+**Q1: B** — Fueling with passengers aboard in a closed building is never allowed. (See 6.1)  
+**Q2: B** — Avoid talking to passengers or other distractions while driving. (See 6.1)  
+**Q3: B** — Don't tow a disabled bus with riders unless getting off would be unsafe. (See 6.1)  
+**Q4: B** — ABS helps you keep steering control in a hard stop. (See 6.2)  
+**Q5: B** — If ABS fails, you still have normal brakes. (See 6.2)  
+**Q6: B** — A yellow ABS lamp means the ABS has a fault and should be serviced. (See 6.2)  
+**Q7: B** — Brake smoothly to avoid throwing riders around. (See 6.2)  
+**Q8: B** — Avoid fueling with passengers aboard when possible, and never in an enclosed space. (See 6.1)  
+**Q9: B** — ABS does not shorten your stopping distance. (See 6.2)  
+**Q10: B** — Distraction takes the driver's attention off the road. (See 6.1)  
+**Q11: B** — Move a disabled bus only to the nearest safe place to let riders off. (See 6.1)  
+**Q12: B** — A bus full of riders needs control and steering in a hard stop. (See 6.2)  
+**Q13: B** — That phrase describes what ABS actually does. (See 6.2)  
+**Q14: A** — The third is no towing a disabled bus with riders, except when getting off is unsafe. (See 6.1)  
 
 
-<div class="pagebreak"></div>
 
 # Mixed Review 3 — Cumulative (Chapters 1–6)
 
 This one pulls from the whole book, with extra weight on Chapter 6. Take it a few days after Chapter 6, before the full-length tests. Answer all fifteen, then score and reread any section you miss.
 
-**Q1.** Fueling a bus with passengers aboard in a closed building is:
-A. Fine if quick
-B. Never allowed
-C. Allowed at night
-D. Required
+**Q1.** Fueling a bus with passengers aboard in a closed building is:  
+A. Fine if quick  
+B. Never allowed  
+C. Allowed at night  
+D. Required  
 
-**Q2.** ABS on a bus helps the driver:
-A. Stop in a much shorter distance
-B. Keep steering control in a hard stop
-C. Drive faster
-D. Skip the brake check
+**Q2.** ABS on a bus helps the driver:  
+A. Stop in a much shorter distance  
+B. Keep steering control in a hard stop  
+C. Drive faster  
+D. Skip the brake check  
 
-**Q3.** No rider may stand forward of:
-A. The middle of the bus
-B. The rear of the driver's seat
-C. The back door
-D. The last row
+**Q3.** No rider may stand forward of:  
+A. The middle of the bus  
+B. The rear of the driver's seat  
+C. The back door  
+D. The last row  
 
-**Q4.** A bus must stop how far from the nearest rail at a railroad crossing?
-A. 5 to 10 feet
-B. 15 to 50 feet
-C. On the tracks
-D. 100 feet
+**Q4.** A bus must stop how far from the nearest rail at a railroad crossing?  
+A. 5 to 10 feet  
+B. 15 to 50 feet  
+C. On the tracks  
+D. 100 feet  
 
-**Q5.** If the ABS fails, the driver:
-A. Loses all braking
-B. Still has normal brakes
-C. Must stop and not move
-D. Can use only the parking brake
+**Q5.** If the ABS fails, the driver:  
+A. Loses all braking  
+B. Still has normal brakes  
+C. Must stop and not move  
+D. Can use only the parking brake  
 
-**Q6.** The maximum total allowed hazmat on a bus is:
-A. 100 pounds
-B. 250 pounds
-C. 500 pounds
-D. 1,000 pounds
+**Q6.** The maximum total allowed hazmat on a bus is:  
+A. 100 pounds  
+B. 250 pounds  
+C. 500 pounds  
+D. 1,000 pounds  
 
-**Q7.** While driving, a bus driver should:
-A. Chat with riders
-B. Avoid talking to passengers and other distractions
-C. Read the route map
-D. Use a phone
+**Q7.** While driving, a bus driver should:  
+A. Chat with riders  
+B. Avoid talking to passengers and other distractions  
+C. Read the route map  
+D. Use a phone  
 
-**Q8.** A bus must stop how far before a drawbridge with no signal or attendant?
-A. 10 feet
-B. At least 50 feet
-C. 100 feet
-D. On the bridge
+**Q8.** A bus must stop how far before a drawbridge with no signal or attendant?  
+A. 10 feet  
+B. At least 50 feet  
+C. 100 feet  
+D. On the bridge  
 
-**Q9.** A school bus driver must first hold which endorsement?
-A. Hazmat
-B. Passenger (P)
-C. Tanker
-D. Doubles/Triples
+**Q9.** A school bus driver must first hold which endorsement?  
+A. Hazmat  
+B. Passenger (P)  
+C. Tanker  
+D. Doubles/Triples  
 
-**Q10.** A yellow ABS warning lamp means:
-A. Low fuel
-B. The ABS has a fault and should be serviced
-C. The doors are open
-D. A buzzer was pressed
+**Q10.** A yellow ABS warning lamp means:  
+A. Low fuel  
+B. The ABS has a fault and should be serviced  
+C. The doors are open  
+D. A buzzer was pressed  
 
-**Q11.** Towing a disabled bus with riders aboard is:
-A. Always fine
-B. Not done unless getting off would be unsafe
-C. Required
-D. Allowed on highways only
+**Q11.** Towing a disabled bus with riders aboard is:  
+A. Always fine  
+B. Not done unless getting off would be unsafe  
+C. Required  
+D. Allowed on highways only  
 
-**Q12.** Explosives in the rider space are forbidden, except:
-A. Dynamite
-B. Small-arms ammunition
-C. Fireworks
-D. Road flares
+**Q12.** Explosives in the rider space are forbidden, except:  
+A. Dynamite  
+B. Small-arms ammunition  
+C. Fireworks  
+D. Road flares  
 
-**Q13.** While crossing railroad tracks, the driver should:
-A. Shift gears midway
-B. Not change gears
-C. Stop on the tracks
-D. Speed up and shift
+**Q13.** While crossing railroad tracks, the driver should:  
+A. Shift gears midway  
+B. Not change gears  
+C. Stop on the tracks  
+D. Speed up and shift  
 
-**Q14.** Most passenger injuries happen:
-A. On the highway
-B. At stops, in doors, and during sudden speed changes
-C. While parked
-D. During inspection
+**Q14.** Most passenger injuries happen:  
+A. On the highway  
+B. At stops, in doors, and during sudden speed changes  
+C. While parked  
+D. During inspection  
 
-**Q15.** "ABS = steering, not a shorter stop" reminds you to:
-A. Follow closer
-B. Not expect ABS to shorten your stopping distance
-C. Skip the brake check
-D. Drive faster
+**Q15.** "ABS = steering, not a shorter stop" reminds you to:  
+A. Follow closer  
+B. Not expect ABS to shorten your stopping distance  
+C. Skip the brake check  
+D. Drive faster  
 
 ### Answer Key — Mixed Review 3
 
-**Q1: B** — Fueling with passengers aboard in a closed building is never allowed. (See 6.1)
-**Q2: B** — ABS helps you keep steering control in a hard stop. (See 6.2)
-**Q3: B** — No rider may stand forward of the rear of the driver's seat. (See 3.1)
-**Q4: B** — Stop 15 to 50 feet from the nearest rail. (See 5.1)
-**Q5: B** — If ABS fails, you still have normal brakes. (See 6.2)
-**Q6: C** — The total allowed hazmat is no more than 500 pounds. (See 3.3)
-**Q7: B** — Avoid talking to passengers and other distractions while driving. (See 6.1)
-**Q8: B** — Stop at least 50 feet before the draw. (See 5.2)
-**Q9: B** — A school bus driver must first hold the Passenger (P) endorsement. (See 1.3)
-**Q10: B** — A yellow ABS lamp means the ABS has a fault and should be serviced. (See 6.2)
-**Q11: B** — Don't tow a disabled bus with riders unless getting off would be unsafe. (See 6.1)
-**Q12: B** — Explosives in the rider space are forbidden, except small-arms ammunition. (See 3.3)
-**Q13: B** — Don't change gears while crossing. (See 5.1)
-**Q14: B** — Most injuries happen at stops, in doors, and during sudden speed changes. (See 4.2)
-**Q15: B** — Don't expect ABS to shorten your stopping distance. (See 6.2)
-
-<div class="pagebreak"></div>
+**Q1: B** — Fueling with passengers aboard in a closed building is never allowed. (See 6.1)  
+**Q2: B** — ABS helps you keep steering control in a hard stop. (See 6.2)  
+**Q3: B** — No rider may stand forward of the rear of the driver's seat. (See 3.1)  
+**Q4: B** — Stop 15 to 50 feet from the nearest rail. (See 5.1)  
+**Q5: B** — If ABS fails, you still have normal brakes. (See 6.2)  
+**Q6: C** — The total allowed hazmat is no more than 500 pounds. (See 3.3)  
+**Q7: B** — Avoid talking to passengers and other distractions while driving. (See 6.1)  
+**Q8: B** — Stop at least 50 feet before the draw. (See 5.2)  
+**Q9: B** — A school bus driver must first hold the Passenger (P) endorsement. (See 1.3)  
+**Q10: B** — A yellow ABS lamp means the ABS has a fault and should be serviced. (See 6.2)  
+**Q11: B** — Don't tow a disabled bus with riders unless getting off would be unsafe. (See 6.1)  
+**Q12: B** — Explosives in the rider space are forbidden, except small-arms ammunition. (See 3.3)  
+**Q13: B** — Don't change gears while crossing. (See 5.1)  
+**Q14: B** — Most injuries happen at stops, in doors, and during sudden speed changes. (See 4.2)  
+**Q15: B** — Don't expect ABS to shorten your stopping distance. (See 6.2)  
 
 
-<div class="pagebreak"></div>
 
 # Practice Test 1 · Diagnostic
 
 Twenty questions, like the real Passenger test. Take this one first, before you've polished everything, to find your weak spots. It leans hard on the high-yield topics — the passenger inspection, the standee line, hazardous materials, and the railroad and drawbridge rules. Answer every question before checking the key. **You need 16 of 20 right to pass (80%).** Mark the ones you miss and reread those sections.
 
-**Q1.** The "P" endorsement lets a driver operate:
-A. A vehicle built to carry passengers
-B. A tank vehicle
-C. Double trailers
-D. A hazmat load
+**Q1.** The "P" endorsement lets a driver operate:  
+A. A vehicle built to carry passengers  
+B. A tank vehicle  
+C. Double trailers  
+D. A hazmat load  
 
-**Q2.** Besides the written test, the Passenger endorsement requires:
-A. A skills test taken in a bus
-B. Two years of driving
-C. A federal permit fee
-D. A separate medical exam
+**Q2.** Besides the written test, the Passenger endorsement requires:  
+A. A skills test taken in a bus  
+B. Two years of driving  
+C. A federal permit fee  
+D. A separate medical exam  
 
-**Q3.** A driver who wants to drive a school bus must first hold the:
-A. Hazmat (H) endorsement
-B. Passenger (P) endorsement
-C. Tanker (N) endorsement
-D. Doubles (T) endorsement
+**Q3.** A driver who wants to drive a school bus must first hold the:  
+A. Hazmat (H) endorsement  
+B. Passenger (P) endorsement  
+C. Tanker (N) endorsement  
+D. Doubles (T) endorsement  
 
-**Q4.** A passenger driver's pre-trip inspection includes:
-A. Only the passenger items
-B. The normal CDL inspection plus passenger-specific items
-C. Only the brakes and tires
-D. Only the emergency exits
+**Q4.** A passenger driver's pre-trip inspection includes:  
+A. Only the passenger items  
+B. The normal CDL inspection plus passenger-specific items  
+C. Only the brakes and tires  
+D. Only the emergency exits  
 
-**Q5.** The emergency-exit warning buzzer should sound when:
-A. The engine overheats
-B. An emergency exit is opened with the ignition on
-C. The bus is refueled
-D. A rider presses the stop buzzer
+**Q5.** The emergency-exit warning buzzer should sound when:  
+A. The engine overheats  
+B. An emergency exit is opened with the ignition on  
+C. The bus is refueled  
+D. A rider presses the stop buzzer  
 
-**Q6.** If the inspection finds a serious brake defect, the driver should:
-A. Drive carefully anyway
-B. Not drive the bus until it is repaired
-C. Carry fewer passengers
-D. Drive only on side streets
+**Q6.** If the inspection finds a serious brake defect, the driver should:  
+A. Drive carefully anyway  
+B. Not drive the bus until it is repaired  
+C. Carry fewer passengers  
+D. Drive only on side streets  
 
-**Q7.** No rider may stand forward of:
-A. The middle of the bus
-B. The rear of the driver's seat
-C. The back door
-D. The last row of seats
+**Q7.** No rider may stand forward of:  
+A. The middle of the bus  
+B. The rear of the driver's seat  
+C. The back door  
+D. The last row of seats  
 
-**Q8.** The standee line is usually:
-A. A 2-inch line on the floor
-B. A rope across the aisle
-C. A row of marked seats
-D. A stripe on the ceiling
+**Q8.** The standee line is usually:  
+A. A 2-inch line on the floor  
+B. A rope across the aisle  
+C. A row of marked seats  
+D. A stripe on the ceiling  
 
-**Q9.** Which hazardous material is forbidden on a bus?
-A. Division 2.3 poison gas
-B. Small-arms ammunition
-C. Emergency hospital supplies
-D. Labeled emergency drugs
+**Q9.** Which hazardous material is forbidden on a bus?  
+A. Division 2.3 poison gas  
+B. Small-arms ammunition  
+C. Emergency hospital supplies  
+D. Labeled emergency drugs  
 
-**Q10.** The most total weight of allowed hazardous materials on a bus is:
-A. 100 pounds
-B. 250 pounds
-C. 500 pounds
-D. 1,000 pounds
+**Q10.** The most total weight of allowed hazardous materials on a bus is:  
+A. 100 pounds  
+B. 250 pounds  
+C. 500 pounds  
+D. 1,000 pounds  
 
-**Q11.** The most weight of any one class of allowed hazardous material is:
-A. 50 pounds
-B. 100 pounds
-C. 300 pounds
-D. 500 pounds
+**Q11.** The most weight of any one class of allowed hazardous material is:  
+A. 50 pounds  
+B. 100 pounds  
+C. 300 pounds  
+D. 500 pounds  
 
-**Q12.** A rider tries to board with a can of gasoline. You should:
-A. Allow it in the aisle
-B. Not allow it on the bus
-C. Allow it if under 5 gallons
-D. Store it near the engine
+**Q12.** A rider tries to board with a can of gasoline. You should:  
+A. Allow it in the aisle  
+B. Not allow it on the bus  
+C. Allow it if under 5 gallons  
+D. Store it near the engine  
 
-**Q13.** Most passenger accidents happen:
-A. On the open highway
-B. At stops, in closing doors, and during sudden speed changes
-C. While parked overnight
-D. During fueling only
+**Q13.** Most passenger accidents happen:  
+A. On the open highway  
+B. At stops, in closing doors, and during sudden speed changes  
+C. While parked overnight  
+D. During fueling only  
 
-**Q14.** A disruptive rider should be discharged:
-A. At any roadside
-B. At a safe, scheduled, or well-lit stop
-C. Wherever the trouble starts
-D. On a bridge
+**Q14.** A disruptive rider should be discharged:  
+A. At any roadside  
+B. At a safe, scheduled, or well-lit stop  
+C. Wherever the trouble starts  
+D. On a bridge  
 
-**Q15.** A bus carrying passengers must stop how far from the nearest rail at a railroad crossing?
-A. 5 to 10 feet
-B. 15 to 50 feet
-C. 60 to 100 feet
-D. On the tracks
+**Q15.** A bus carrying passengers must stop how far from the nearest rail at a railroad crossing?  
+A. 5 to 10 feet  
+B. 15 to 50 feet  
+C. 60 to 100 feet  
+D. On the tracks  
 
-**Q16.** While crossing railroad tracks, the driver should:
-A. Shift to a higher gear midway
-B. Not change gears
-C. Shift down on the tracks
-D. Put the bus in neutral
+**Q16.** While crossing railroad tracks, the driver should:  
+A. Shift to a higher gear midway  
+B. Not change gears  
+C. Shift down on the tracks  
+D. Put the bus in neutral  
 
-**Q17.** A bus must stop how far before the draw of a drawbridge with no signal or attendant?
-A. 10 feet
-B. At least 50 feet
-C. 100 feet
-D. On the bridge
+**Q17.** A bus must stop how far before the draw of a drawbridge with no signal or attendant?  
+A. 10 feet  
+B. At least 50 feet  
+C. 100 feet  
+D. On the bridge  
 
-**Q18.** A bus does NOT have to stop at a drawbridge when:
-A. It is raining
-B. A traffic light shows green or an attendant controls traffic
-C. The bridge looks old
-D. No cars are around
+**Q18.** A bus does NOT have to stop at a drawbridge when:  
+A. It is raining  
+B. A traffic light shows green or an attendant controls traffic  
+C. The bridge looks old  
+D. No cars are around  
 
-**Q19.** Fueling a bus with passengers aboard in a closed building is:
-A. Fine if quick
-B. Never allowed
-C. Allowed at night
-D. Required by law
+**Q19.** Fueling a bus with passengers aboard in a closed building is:  
+A. Fine if quick  
+B. Never allowed  
+C. Allowed at night  
+D. Required by law  
 
-**Q20.** ABS on a bus helps the driver:
-A. Stop in a much shorter distance
-B. Keep steering control in a hard stop
-C. Drive faster safely
-D. Skip the brake check
+**Q20.** ABS on a bus helps the driver:  
+A. Stop in a much shorter distance  
+B. Keep steering control in a hard stop  
+C. Drive faster safely  
+D. Skip the brake check  
 
 ### Answer Key — Practice Test 1
 
-**Q1: A** — The P endorsement lets you drive a vehicle built to carry passengers. (See 1.1)
-**Q2: A** — You also take a skills test in a bus. (See 1.1)
-**Q3: B** — A school bus driver must first hold the Passenger (P) endorsement. (See 1.3)
-**Q4: B** — The inspection is the normal CDL pre-trip plus passenger-specific items. (See 2.1)
-**Q5: B** — The buzzer sounds when an emergency exit is opened with the ignition on. (See 2.2)
-**Q6: B** — A serious safety defect means don't drive until repaired. (See 2.3)
-**Q7: B** — No rider may stand forward of the rear of the driver's seat. (See 3.1)
-**Q8: A** — The standee line is usually a 2-inch line on the floor. (See 3.1)
-**Q9: A** — Division 2.3 poison gas is forbidden on a bus. (See 3.3)
-**Q10: C** — The total allowed hazardous materials is no more than 500 pounds. (See 3.3)
-**Q11: B** — No more than 100 pounds of any one class. (See 3.3)
-**Q12: B** — Don't allow a can of gasoline on the bus. (See 3.3)
-**Q13: B** — Most accidents happen at stops, in closing doors, and during sudden speed changes. (See 4.2)
-**Q14: B** — Discharge a disruptive rider at a safe, scheduled, or well-lit stop. (See 4.3)
-**Q15: B** — Stop 15 to 50 feet from the nearest rail. (See 5.1)
-**Q16: B** — Don't change gears while crossing. (See 5.1)
-**Q17: B** — Stop at least 50 feet before the draw. (See 5.2)
-**Q18: B** — No stop is required with a green light or an attendant controlling traffic. (See 5.2)
-**Q19: B** — Fueling with passengers aboard in a closed building is never allowed. (See 6.1)
-**Q20: B** — ABS helps you keep steering control in a hard stop. (See 6.2)
-
-<div class="pagebreak"></div>
+**Q1: A** — The P endorsement lets you drive a vehicle built to carry passengers. (See 1.1)  
+**Q2: A** — You also take a skills test in a bus. (See 1.1)  
+**Q3: B** — A school bus driver must first hold the Passenger (P) endorsement. (See 1.3)  
+**Q4: B** — The inspection is the normal CDL pre-trip plus passenger-specific items. (See 2.1)  
+**Q5: B** — The buzzer sounds when an emergency exit is opened with the ignition on. (See 2.2)  
+**Q6: B** — A serious safety defect means don't drive until repaired. (See 2.3)  
+**Q7: B** — No rider may stand forward of the rear of the driver's seat. (See 3.1)  
+**Q8: A** — The standee line is usually a 2-inch line on the floor. (See 3.1)  
+**Q9: A** — Division 2.3 poison gas is forbidden on a bus. (See 3.3)  
+**Q10: C** — The total allowed hazardous materials is no more than 500 pounds. (See 3.3)  
+**Q11: B** — No more than 100 pounds of any one class. (See 3.3)  
+**Q12: B** — Don't allow a can of gasoline on the bus. (See 3.3)  
+**Q13: B** — Most accidents happen at stops, in closing doors, and during sudden speed changes. (See 4.2)  
+**Q14: B** — Discharge a disruptive rider at a safe, scheduled, or well-lit stop. (See 4.3)  
+**Q15: B** — Stop 15 to 50 feet from the nearest rail. (See 5.1)  
+**Q16: B** — Don't change gears while crossing. (See 5.1)  
+**Q17: B** — Stop at least 50 feet before the draw. (See 5.2)  
+**Q18: B** — No stop is required with a green light or an attendant controlling traffic. (See 5.2)  
+**Q19: B** — Fueling with passengers aboard in a closed building is never allowed. (See 6.1)  
+**Q20: B** — ABS helps you keep steering control in a hard stop. (See 6.2)  
 
 
-<div class="pagebreak"></div>
 
 # Practice Test 2 · Exam Simulation
 
 Twenty questions that mix every topic the way the real test does — no warning which chapter a question comes from. Treat it like the real thing: sit down, work straight through, and answer each one before you look at the key. **You need 16 of 20 right to pass (80%).** Circle every miss and run it back through the chapter it points to.
 
-**Q1.** The Passenger endorsement covers vehicles such as:
-A. Only school buses
-B. Transit buses, motorcoaches, and charter buses
-C. Only tank trucks
-D. Only farm equipment
+**Q1.** The Passenger endorsement covers vehicles such as:  
+A. Only school buses  
+B. Transit buses, motorcoaches, and charter buses  
+C. Only tank trucks  
+D. Only farm equipment  
 
-**Q2.** The Passenger written test is in what format?
-A. True or false
-B. Multiple choice with four options
-C. Short written answers
-D. Spoken to an examiner
+**Q2.** The Passenger written test is in what format?  
+A. True or false  
+B. Multiple choice with four options  
+C. Short written answers  
+D. Spoken to an examiner  
 
-**Q3.** Signaling devices on a bus are the:
-A. Headlights
-B. Passenger stop-request buzzers or cords
-C. Engine gauges
-D. Tire monitors
+**Q3.** Signaling devices on a bus are the:  
+A. Headlights  
+B. Passenger stop-request buzzers or cords  
+C. Engine gauges  
+D. Tire monitors  
 
-**Q4.** Every emergency exit on a bus must:
-A. Be welded shut for safety
-B. Open, close, and latch properly
-C. Stay open while driving
-D. Be blocked by a seat
+**Q4.** Every emergency exit on a bus must:  
+A. Be welded shut for safety  
+B. Open, close, and latch properly  
+C. Stay open while driving  
+D. Be blocked by a seat  
 
-**Q5.** Bus seats should be:
-A. Loose so they can be moved
-B. Securely fastened to the floor, frames not broken
-C. Removed for cleaning
-D. Folded against the wall
+**Q5.** Bus seats should be:  
+A. Loose so they can be moved  
+B. Securely fastened to the floor, frames not broken  
+C. Removed for cleaning  
+D. Folded against the wall  
 
-**Q6.** Before the bus starts moving, standees must be:
-A. Seated only
-B. Behind the standee line
-C. Near the front door
-D. Holding the fare box
+**Q6.** Before the bus starts moving, standees must be:  
+A. Seated only  
+B. Behind the standee line  
+C. Near the front door  
+D. Holding the fare box  
 
-**Q7.** Baggage and cargo must never:
-A. Be placed in the luggage bay
-B. Block an aisle or emergency exit
-C. Carry a name tag
-D. Weigh under 50 pounds
+**Q7.** Baggage and cargo must never:  
+A. Be placed in the luggage bay  
+B. Block an aisle or emergency exit  
+C. Carry a name tag  
+D. Weigh under 50 pounds  
 
-**Q8.** Explosives in the space where people sit are:
-A. Always allowed
-B. Forbidden, except small-arms ammunition
-C. Allowed up to 500 pounds
-D. Allowed if labeled
+**Q8.** Explosives in the space where people sit are:  
+A. Always allowed  
+B. Forbidden, except small-arms ammunition  
+C. Allowed up to 500 pounds  
+D. Allowed if labeled  
 
-**Q9.** "500 total, 100 per class" refers to:
-A. Passenger capacity
-B. The hazardous materials limits on a bus
-C. Baggage weight
-D. The standee line
+**Q9.** "500 total, 100 per class" refers to:  
+A. Passenger capacity  
+B. The hazardous materials limits on a bus  
+C. Baggage weight  
+D. The standee line  
 
-**Q10.** Stops should be announced:
-A. Only at the final stop
-B. Clearly and early, so riders have time to get ready
-C. After the bus has stopped
-D. Only if a rider asks
+**Q10.** Stops should be announced:  
+A. Only at the final stop  
+B. Clearly and early, so riders have time to get ready  
+C. After the bus has stopped  
+D. Only if a rider asks  
 
-**Q11.** Watching riders get on and off helps prevent:
-A. Engine trouble
-B. Falls and door injuries
-C. Flat tires
-D. Fuel waste
+**Q11.** Watching riders get on and off helps prevent:  
+A. Engine trouble  
+B. Falls and door injuries  
+C. Flat tires  
+D. Fuel waste  
 
-**Q12.** You should never put a disruptive rider off the bus:
-A. At a scheduled stop
-B. In an unsafe place
-C. At a transit center
-D. In a well-lit area
+**Q12.** You should never put a disruptive rider off the bus:  
+A. At a scheduled stop  
+B. In an unsafe place  
+C. At a transit center  
+D. In a well-lit area  
 
-**Q13.** After stopping at a railroad crossing, the driver should:
-A. Cross right away
-B. Look and listen in both directions for a train
-C. Honk and go
-D. Turn off the engine
+**Q13.** After stopping at a railroad crossing, the driver should:  
+A. Cross right away  
+B. Look and listen in both directions for a train  
+C. Honk and go  
+D. Turn off the engine  
 
-**Q14.** At which crossing may a bus proceed without stopping?
-A. One with a green traffic signal
-B. Every crossing
-C. One with no signs at all
-D. One out in the country
+**Q14.** At which crossing may a bus proceed without stopping?  
+A. One with a green traffic signal  
+B. Every crossing  
+C. One with no signs at all  
+D. One out in the country  
 
-**Q15.** Before crossing a drawbridge, the driver must be sure the draw is:
-A. Partly open
-B. Completely closed
-C. Freshly painted
-D. Lit at night
+**Q15.** Before crossing a drawbridge, the driver must be sure the draw is:  
+A. Partly open  
+B. Completely closed  
+C. Freshly painted  
+D. Lit at night  
 
-**Q16.** While the bus is moving, the driver should:
-A. Chat with riders to be friendly
-B. Avoid talking to passengers or other distractions
-C. Read the route map
-D. Use a phone
+**Q16.** While the bus is moving, the driver should:  
+A. Chat with riders to be friendly  
+B. Avoid talking to passengers or other distractions  
+C. Read the route map  
+D. Use a phone  
 
-**Q17.** If the ABS fails, the driver:
-A. Loses all braking
-B. Still has normal brakes
-C. Must stop and not move
-D. Can only use the parking brake
+**Q17.** If the ABS fails, the driver:  
+A. Loses all braking  
+B. Still has normal brakes  
+C. Must stop and not move  
+D. Can only use the parking brake  
 
-**Q18.** An interstate bus driver must complete a written inspection report:
-A. Only after a crash
-B. For each bus, noting any safety defect
-C. Only if the bus breaks down
-D. Never
+**Q18.** An interstate bus driver must complete a written inspection report:  
+A. Only after a crash  
+B. For each bus, noting any safety defect  
+C. Only if the bus breaks down  
+D. Never  
 
-**Q19.** Labeled radioactive material in the space where people sit is:
-A. Allowed up to 100 pounds
-B. Forbidden
-C. Allowed if shielded
-D. Allowed on charters
+**Q19.** Labeled radioactive material in the space where people sit is:  
+A. Allowed up to 100 pounds  
+B. Forbidden  
+C. Allowed if shielded  
+D. Allowed on charters  
 
-**Q20.** A yellow ABS warning lamp means:
-A. The fuel is low
-B. The ABS has a fault and should be serviced
-C. The doors are open
-D. A passenger pressed the buzzer
+**Q20.** A yellow ABS warning lamp means:  
+A. The fuel is low  
+B. The ABS has a fault and should be serviced  
+C. The doors are open  
+D. A passenger pressed the buzzer  
 
 ### Answer Key — Practice Test 2
 
-**Q1: B** — P covers transit buses, motorcoaches, and charter buses. (See 1.1)
-**Q2: B** — The test is multiple choice with four options. (See 1.2)
-**Q3: B** — Signaling devices are the passenger stop-request buzzers or cords. (See 2.2)
-**Q4: B** — Every emergency exit must open, close, and latch. (See 2.2)
-**Q5: B** — Seats must be securely fastened with unbroken frames. (See 2.2)
-**Q6: B** — Standees must be behind the standee line before the bus moves. (See 3.1)
-**Q7: B** — Baggage and cargo must never block an aisle or emergency exit. (See 3.2)
-**Q8: B** — Explosives in the rider space are forbidden, except small-arms ammunition. (See 3.3)
-**Q9: B** — "500 total, 100 per class" are the hazmat limits on a bus. (See 3.3)
-**Q10: B** — Announce stops clearly and early so riders can get ready. (See 4.1)
-**Q11: B** — Watching riders board and exit prevents falls and door injuries. (See 4.1)
-**Q12: B** — Never put a disruptive rider off in an unsafe place. (See 4.3)
-**Q13: B** — Look and listen in both directions for a train. (See 5.1)
-**Q14: A** — A crossing with a green traffic signal may be crossed without stopping, with care. (See 5.1)
-**Q15: B** — Be sure the draw is completely closed before crossing. (See 5.2)
-**Q16: B** — Avoid talking to passengers or other distractions while driving. (See 6.1)
-**Q17: B** — If ABS fails, you still have normal brakes. (See 6.2)
-**Q18: B** — An interstate driver completes a written report for each bus, noting safety defects. (See 5.3)
-**Q19: B** — Labeled radioactive material in the rider space is forbidden. (See 3.3)
-**Q20: B** — A yellow ABS lamp means the ABS has a fault and should be serviced. (See 6.2)
-
-<div class="pagebreak"></div>
+**Q1: B** — P covers transit buses, motorcoaches, and charter buses. (See 1.1)  
+**Q2: B** — The test is multiple choice with four options. (See 1.2)  
+**Q3: B** — Signaling devices are the passenger stop-request buzzers or cords. (See 2.2)  
+**Q4: B** — Every emergency exit must open, close, and latch. (See 2.2)  
+**Q5: B** — Seats must be securely fastened with unbroken frames. (See 2.2)  
+**Q6: B** — Standees must be behind the standee line before the bus moves. (See 3.1)  
+**Q7: B** — Baggage and cargo must never block an aisle or emergency exit. (See 3.2)  
+**Q8: B** — Explosives in the rider space are forbidden, except small-arms ammunition. (See 3.3)  
+**Q9: B** — "500 total, 100 per class" are the hazmat limits on a bus. (See 3.3)  
+**Q10: B** — Announce stops clearly and early so riders can get ready. (See 4.1)  
+**Q11: B** — Watching riders board and exit prevents falls and door injuries. (See 4.1)  
+**Q12: B** — Never put a disruptive rider off in an unsafe place. (See 4.3)  
+**Q13: B** — Look and listen in both directions for a train. (See 5.1)  
+**Q14: A** — A crossing with a green traffic signal may be crossed without stopping, with care. (See 5.1)  
+**Q15: B** — Be sure the draw is completely closed before crossing. (See 5.2)  
+**Q16: B** — Avoid talking to passengers or other distractions while driving. (See 6.1)  
+**Q17: B** — If ABS fails, you still have normal brakes. (See 6.2)  
+**Q18: B** — An interstate driver completes a written report for each bus, noting safety defects. (See 5.3)  
+**Q19: B** — Labeled radioactive material in the rider space is forbidden. (See 3.3)  
+**Q20: B** — A yellow ABS lamp means the ABS has a fault and should be serviced. (See 6.2)  
 
 
-<div class="pagebreak"></div>
 
 # Practice Test 3 · Final
 
 This is the hardest of the three. The questions are worded the way a tired test-writer words them — more scenarios, more "what do you do," fewer giveaways. If you pass this one clean, you're ready. **You need 16 of 20 right to pass (80%).** Answer each before checking the key, then run the miss loop one last time on anything you get wrong.
 
-**Q1.** You are about to pull away, but a rider is standing in the aisle just behind your seat, ahead of the standee line. You should:
-A. Drive slowly so they can sit
-B. Wait until they are behind the standee line before moving
-C. Ask them to hold a railing and go
-D. Let them stand if the bus is full
+**Q1.** You are about to pull away, but a rider is standing in the aisle just behind your seat, ahead of the standee line. You should:  
+A. Drive slowly so they can sit  
+B. Wait until they are behind the standee line before moving  
+C. Ask them to hold a railing and go  
+D. Let them stand if the bus is full  
 
-**Q2.** A passenger boards holding a sealed box marked as a car battery. You should:
-A. Allow it under a seat
-B. Not allow it on the bus
-C. Allow it if the bus is half empty
-D. Store it in the stepwell
+**Q2.** A passenger boards holding a sealed box marked as a car battery. You should:  
+A. Allow it under a seat  
+B. Not allow it on the bus  
+C. Allow it if the bus is half empty  
+D. Store it in the stepwell  
 
-**Q3.** During your pre-trip, the emergency-exit buzzer does not sound when you open the rear exit with the ignition on. This means:
-A. The bus is fine to drive
-B. A safety defect that must be fixed before carrying riders
-C. You should open a window instead
-D. You can drive if you tell riders
+**Q3.** During your pre-trip, the emergency-exit buzzer does not sound when you open the rear exit with the ignition on. This means:  
+A. The bus is fine to drive  
+B. A safety defect that must be fixed before carrying riders  
+C. You should open a window instead  
+D. You can drive if you tell riders  
 
-**Q4.** A bus may carry which of these in small amounts?
-A. Tear gas
-B. Liquid Class 6 poison
-C. Emergency hospital supplies and drugs
-D. Division 2.3 poison gas
+**Q4.** A bus may carry which of these in small amounts?  
+A. Tear gas  
+B. Liquid Class 6 poison  
+C. Emergency hospital supplies and drugs  
+D. Division 2.3 poison gas  
 
-**Q5.** You are loading freight in the passenger area. The safe choice is to secure it so it cannot:
-A. Get a name tag
-B. Block an aisle or exit, block your view, or fall on a rider
-C. Be counted by riders
-D. Be seen from outside
+**Q5.** You are loading freight in the passenger area. The safe choice is to secure it so it cannot:  
+A. Get a name tag  
+B. Block an aisle or exit, block your view, or fall on a rider  
+C. Be counted by riders  
+D. Be seen from outside  
 
-**Q6.** You approach a railroad crossing with a green highway traffic signal showing. You may:
-A. Stop on the tracks to look
-B. Proceed with care without a full stop
-C. Speed up to beat any train
-D. Reverse and find another route
+**Q6.** You approach a railroad crossing with a green highway traffic signal showing. You may:  
+A. Stop on the tracks to look  
+B. Proceed with care without a full stop  
+C. Speed up to beat any train  
+D. Reverse and find another route  
 
-**Q7.** Your manual-transmission bus is part way across the tracks. You should:
-A. Shift up to clear faster
-B. Hold the gear you are in and finish crossing
-C. Shift to neutral
-D. Stop to check for a train
+**Q7.** Your manual-transmission bus is part way across the tracks. You should:  
+A. Shift up to clear faster  
+B. Hold the gear you are in and finish crossing  
+C. Shift to neutral  
+D. Stop to check for a train  
 
-**Q8.** A drawbridge ahead has no signal light and no attendant. You should:
-A. Cross at normal speed
-B. Stop at least 50 feet before the draw and confirm it is closed
-C. Stop only if a car is ahead
-D. Cross if the gate is up
+**Q8.** A drawbridge ahead has no signal light and no attendant. You should:  
+A. Cross at normal speed  
+B. Stop at least 50 feet before the draw and confirm it is closed  
+C. Stop only if a car is ahead  
+D. Cross if the gate is up  
 
-**Q9.** A rider near the rear exit is becoming loud and disruptive late at night on a dark stretch of highway. You should:
-A. Put them off at the next dark shoulder
-B. Keep them aboard until a safe, well-lit, scheduled stop
-C. Stop in the travel lane and argue
-D. Speed to the end of the route
+**Q9.** A rider near the rear exit is becoming loud and disruptive late at night on a dark stretch of highway. You should:  
+A. Put them off at the next dark shoulder  
+B. Keep them aboard until a safe, well-lit, scheduled stop  
+C. Stop in the travel lane and argue  
+D. Speed to the end of the route  
 
-**Q10.** You must move forward, but freight is stacked where it blocks your view of the right mirror. You should:
-A. Lean over and drive anyway
-B. Re-secure the freight so it does not block your view
-C. Remove the mirror
-D. Drive using only the left mirror
+**Q10.** You must move forward, but freight is stacked where it blocks your view of the right mirror. You should:  
+A. Lean over and drive anyway  
+B. Re-secure the freight so it does not block your view  
+C. Remove the mirror  
+D. Drive using only the left mirror  
 
-**Q11.** The most weight of any single class of allowed hazmat a bus may carry is 100 pounds, and the total may not exceed:
-A. 250 pounds
-B. 500 pounds
-C. 750 pounds
-D. 1,000 pounds
+**Q11.** The most weight of any single class of allowed hazmat a bus may carry is 100 pounds, and the total may not exceed:  
+A. 250 pounds  
+B. 500 pounds  
+C. 750 pounds  
+D. 1,000 pounds  
 
-**Q12.** A rider stands up well before their stop, while the bus is still moving. The best practice that prevents this is to:
-A. Drive faster to the stop
-B. Announce stops clearly and early so riders ready themselves while seated
-C. Keep the doors open
-D. Skip the announcement
+**Q12.** A rider stands up well before their stop, while the bus is still moving. The best practice that prevents this is to:  
+A. Drive faster to the stop  
+B. Announce stops clearly and early so riders ready themselves while seated  
+C. Keep the doors open  
+D. Skip the announcement  
 
-**Q13.** Your bus becomes disabled with riders aboard on a busy road. Getting off would be more dangerous than staying. You may:
-A. Tow it with riders only to the nearest safe place to let them off
-B. Tow it all the way to the depot with riders
-C. Push it across an intersection with riders
-D. Leave riders on the road
+**Q13.** Your bus becomes disabled with riders aboard on a busy road. Getting off would be more dangerous than staying. You may:  
+A. Tow it with riders only to the nearest safe place to let them off  
+B. Tow it all the way to the depot with riders  
+C. Push it across an intersection with riders  
+D. Leave riders on the road  
 
-**Q14.** At an "Exempt"-marked crossing, a bus carrying passengers:
-A. Must always make a full stop
-B. Need not stop, but proceeds with care
-C. Must reverse and detour
-D. Must sound the horn and stop
+**Q14.** At an "Exempt"-marked crossing, a bus carrying passengers:  
+A. Must always make a full stop  
+B. Need not stop, but proceeds with care  
+C. Must reverse and detour  
+D. Must sound the horn and stop  
 
-**Q15.** You feel the wheels begin to lock during a hard stop, and the bus has ABS. The ABS will:
-A. Shorten your stopping distance
-B. Keep the wheels from locking so you can steer
-C. Let you brake later next time
-D. Replace your normal brakes
+**Q15.** You feel the wheels begin to lock during a hard stop, and the bus has ABS. The ABS will:  
+A. Shorten your stopping distance  
+B. Keep the wheels from locking so you can steer  
+C. Let you brake later next time  
+D. Replace your normal brakes  
 
-**Q16.** During the after-trip check on an interstate run, you find a cracked step tread. You should:
-A. Ignore it until next week
-B. Record it on the written inspection report
-C. Tell no one
-D. Fix it only if a rider complains
+**Q16.** During the after-trip check on an interstate run, you find a cracked step tread. You should:  
+A. Ignore it until next week  
+B. Record it on the written inspection report  
+C. Tell no one  
+D. Fix it only if a rider complains  
 
-**Q17.** A rider asks you a long question while you are driving in traffic. You should:
-A. Turn around to answer fully
-B. Keep your attention on the road and avoid the distraction
-C. Pull a phone to look it up
-D. Close your eyes to think
+**Q17.** A rider asks you a long question while you are driving in traffic. You should:  
+A. Turn around to answer fully  
+B. Keep your attention on the road and avoid the distraction  
+C. Pull a phone to look it up  
+D. Close your eyes to think  
 
-**Q18.** You need to fuel the bus and riders are still aboard. The rule is:
-A. Fuel in any closed garage
-B. Avoid it when you can, and never fuel in an enclosed space with riders aboard
-C. Have riders step into the building
-D. Fuel faster than usual
+**Q18.** You need to fuel the bus and riders are still aboard. The rule is:  
+A. Fuel in any closed garage  
+B. Avoid it when you can, and never fuel in an enclosed space with riders aboard  
+C. Have riders step into the building  
+D. Fuel faster than usual  
 
-**Q19.** A passenger insists on standing right beside your seat, ahead of the standee line, because the bus is crowded. The correct response is:
-A. Allow it since the bus is full
-B. Keep the standee line clear — no one stands forward of it
-C. Allow it for short trips
-D. Allow it if they hold a rail
+**Q19.** A passenger insists on standing right beside your seat, ahead of the standee line, because the bus is crowded. The correct response is:  
+A. Allow it since the bus is full  
+B. Keep the standee line clear — no one stands forward of it  
+C. Allow it for short trips  
+D. Allow it if they hold a rail  
 
-**Q20.** The four high-yield areas of the Passenger test are the inspection, loading and the standee line, managing the ride, and:
-A. Fuel taxes
-B. Special hazards like railroad crossings and drawbridges
-C. Engine repair
-D. Tire selection
+**Q20.** The four high-yield areas of the Passenger test are the inspection, loading and the standee line, managing the ride, and:  
+A. Fuel taxes  
+B. Special hazards like railroad crossings and drawbridges  
+C. Engine repair  
+D. Tire selection  
 
 ### Answer Key — Practice Test 3
 
-**Q1: B** — Wait until standees are behind the standee line before moving. (See 3.1)
-**Q2: B** — Don't allow a car battery on the bus. (See 3.3)
-**Q3: B** — A buzzer that won't sound is a safety defect; fix it before carrying riders. (See 2.2)
-**Q4: C** — Emergency hospital supplies and drugs are allowed in small amounts. (See 3.3)
-**Q5: B** — Secure cargo so it can't block an aisle/exit, block your view, or fall on a rider. (See 3.2)
-**Q6: B** — A green traffic signal lets you proceed with care, no full stop. (See 5.1)
-**Q7: B** — Don't change gears while crossing; hold your gear and finish. (See 5.1)
-**Q8: B** — Stop at least 50 feet before the draw and confirm it is closed. (See 5.2)
-**Q9: B** — Keep a disruptive rider aboard until a safe, well-lit, scheduled stop. (See 4.3)
-**Q10: B** — Re-secure freight so it does not block your view. (See 3.2)
-**Q11: B** — The total may not exceed 500 pounds. (See 3.3)
-**Q12: B** — Early, clear announcements let riders ready themselves while seated. (See 4.1)
-**Q13: A** — Tow a disabled bus with riders only to the nearest safe place to let them off. (See 6.1)
-**Q14: B** — At an "Exempt" crossing, a bus need not stop but proceeds with care. (See 5.1)
-**Q15: B** — ABS keeps the wheels from locking so you can steer. (See 6.2)
-**Q16: B** — Record any safety defect on the written after-trip report. (See 5.3)
-**Q17: B** — Keep your attention on the road; avoid distractions while driving. (See 6.1)
-**Q18: B** — Avoid fueling with riders aboard, and never in an enclosed space. (See 6.1)
-**Q19: B** — No one stands forward of the standee line, even on a crowded bus. (See 3.1)
-**Q20: B** — Special hazards — railroad crossings and drawbridges — are the fourth high-yield area. (See 1.4)
-
-<div class="pagebreak"></div>
+**Q1: B** — Wait until standees are behind the standee line before moving. (See 3.1)  
+**Q2: B** — Don't allow a car battery on the bus. (See 3.3)  
+**Q3: B** — A buzzer that won't sound is a safety defect; fix it before carrying riders. (See 2.2)  
+**Q4: C** — Emergency hospital supplies and drugs are allowed in small amounts. (See 3.3)  
+**Q5: B** — Secure cargo so it can't block an aisle/exit, block your view, or fall on a rider. (See 3.2)  
+**Q6: B** — A green traffic signal lets you proceed with care, no full stop. (See 5.1)  
+**Q7: B** — Don't change gears while crossing; hold your gear and finish. (See 5.1)  
+**Q8: B** — Stop at least 50 feet before the draw and confirm it is closed. (See 5.2)  
+**Q9: B** — Keep a disruptive rider aboard until a safe, well-lit, scheduled stop. (See 4.3)  
+**Q10: B** — Re-secure freight so it does not block your view. (See 3.2)  
+**Q11: B** — The total may not exceed 500 pounds. (See 3.3)  
+**Q12: B** — Early, clear announcements let riders ready themselves while seated. (See 4.1)  
+**Q13: A** — Tow a disabled bus with riders only to the nearest safe place to let them off. (See 6.1)  
+**Q14: B** — At an "Exempt" crossing, a bus need not stop but proceeds with care. (See 5.1)  
+**Q15: B** — ABS keeps the wheels from locking so you can steer. (See 6.2)  
+**Q16: B** — Record any safety defect on the written after-trip report. (See 5.3)  
+**Q17: B** — Keep your attention on the road; avoid distractions while driving. (See 6.1)  
+**Q18: B** — Avoid fueling with riders aboard, and never in an enclosed space. (See 6.1)  
+**Q19: B** — No one stands forward of the standee line, even on a crowded bus. (See 3.1)  
+**Q20: B** — Special hazards — railroad crossings and drawbridges — are the fourth high-yield area. (See 1.4)  
 
 
-<div class="pagebreak"></div>
 
 # Rapid-Review Drill — 75 Questions
 
@@ -1968,550 +1929,547 @@ Use this drill **a few days after you finish the chapters**, not the same day �
 
 ## Drill A — The Test and the P→S Path
 
-**Q1.** The Passenger endorsement is coded:
-A. "H"
-B. "P"
-C. "S"
-D. "T"
+**Q1.** The Passenger endorsement is coded:  
+A. "H"  
+B. "P"  
+C. "S"  
+D. "T"  
 
-**Q2.** The P endorsement lets a driver operate:
-A. A vehicle built to carry passengers
-B. A tank vehicle
-C. Double trailers
-D. Farm equipment
+**Q2.** The P endorsement lets a driver operate:  
+A. A vehicle built to carry passengers  
+B. A tank vehicle  
+C. Double trailers  
+D. Farm equipment  
 
-**Q3.** Besides the written test, the P endorsement requires:
-A. A skills test in a bus
-B. A background check only
-C. Two years of experience
-D. A federal permit fee
+**Q3.** Besides the written test, the P endorsement requires:  
+A. A skills test in a bus  
+B. A background check only  
+C. Two years of experience  
+D. A federal permit fee  
 
-**Q4.** A driver who wants to drive a school bus must first hold:
-A. Hazmat (H)
-B. Passenger (P)
-C. Tanker (N)
-D. Doubles (T)
+**Q4.** A driver who wants to drive a school bus must first hold:  
+A. Hazmat (H)  
+B. Passenger (P)  
+C. Tanker (N)  
+D. Doubles (T)  
 
-**Q5.** The correct order of endorsements is:
-A. S first, then P
-B. P first, then S
-C. They are the same
-D. Neither is required
+**Q5.** The correct order of endorsements is:  
+A. S first, then P  
+B. P first, then S  
+C. They are the same  
+D. Neither is required  
 
-**Q6.** Most states' Passenger test has about how many questions?
-A. About 10
-B. About 20
-C. About 50
-D. About 100
+**Q6.** Most states' Passenger test has about how many questions?  
+A. About 10  
+B. About 20  
+C. About 50  
+D. About 100  
 
-**Q7.** The score you need to pass is:
-A. 60%
-B. 70%
-C. 80%
-D. 100%
+**Q7.** The score you need to pass is:  
+A. 60%  
+B. 70%  
+C. 80%  
+D. 100%  
 
-**Q8.** The Passenger written test is in what format?
-A. True or false
-B. Multiple choice with four options
-C. Short written answers
-D. Spoken to an examiner
+**Q8.** The Passenger written test is in what format?  
+A. True or false  
+B. Multiple choice with four options  
+C. Short written answers  
+D. Spoken to an examiner  
 
-**Q9.** The Passenger endorsement covers:
-A. Only school buses
-B. Transit buses, motorcoaches, and charter buses
-C. Only tank trucks
-D. Only vans under 10 seats
+**Q9.** The Passenger endorsement covers:  
+A. Only school buses  
+B. Transit buses, motorcoaches, and charter buses  
+C. Only tank trucks  
+D. Only vans under 10 seats  
 
-**Q10.** The whole Passenger test is built around:
-A. Keeping passengers safe
-B. Saving fuel
-C. Cargo weight
-D. Engine care
+**Q10.** The whole Passenger test is built around:  
+A. Keeping passengers safe  
+B. Saving fuel  
+C. Cargo weight  
+D. Engine care  
 
 ## Drill B — Inspection
 
-**Q11.** A passenger driver's inspection includes:
-A. Only the passenger items
-B. The normal CDL inspection plus passenger-specific items
-C. Only the brakes
-D. Only the tires
+**Q11.** A passenger driver's inspection includes:  
+A. Only the passenger items  
+B. The normal CDL inspection plus passenger-specific items  
+C. Only the brakes  
+D. Only the tires  
 
-**Q12.** The emergency-exit warning buzzer should sound when:
-A. The engine overheats
-B. An emergency exit is opened with the ignition on
-C. The bus is refueled
-D. A rider sits down
+**Q12.** The emergency-exit warning buzzer should sound when:  
+A. The engine overheats  
+B. An emergency exit is opened with the ignition on  
+C. The bus is refueled  
+D. A rider sits down  
 
-**Q13.** Every emergency exit must:
-A. Be welded shut
-B. Open, close, and latch properly
-C. Stay open while driving
-D. Be blocked by a seat
+**Q13.** Every emergency exit must:  
+A. Be welded shut  
+B. Open, close, and latch properly  
+C. Stay open while driving  
+D. Be blocked by a seat  
 
-**Q14.** Bus seats should be:
-A. Loose to move
-B. Securely fastened to the floor, frames not broken
-C. Removed for cleaning
-D. Folded up
+**Q14.** Bus seats should be:  
+A. Loose to move  
+B. Securely fastened to the floor, frames not broken  
+C. Removed for cleaning  
+D. Folded up  
 
-**Q15.** Signaling devices on a bus are the:
-A. Headlights
-B. Passenger stop-request buzzers or cords
-C. Engine gauges
-D. Tire monitors
+**Q15.** Signaling devices on a bus are the:  
+A. Headlights  
+B. Passenger stop-request buzzers or cords  
+C. Engine gauges  
+D. Tire monitors  
 
-**Q16.** Handholds and railings are checked because they:
-A. Hold up the roof
-B. Help riders steady themselves and must be secure
-C. Store baggage
-D. Control the brakes
+**Q16.** Handholds and railings are checked because they:  
+A. Hold up the roof  
+B. Help riders steady themselves and must be secure  
+C. Store baggage  
+D. Control the brakes  
 
-**Q17.** Stepwells and aisles must be:
-A. Carpeted
-B. Clear of obstructions, with treads in good shape
-C. Painted yellow
-D. Filled with baggage
+**Q17.** Stepwells and aisles must be:  
+A. Carpeted  
+B. Clear of obstructions, with treads in good shape  
+C. Painted yellow  
+D. Filled with baggage  
 
-**Q18.** Access doors and panels (engine, battery, fuel) should be:
-A. Left open for cooling
-B. Closed and latched before driving
-C. Removed
-D. Taped shut
+**Q18.** Access doors and panels (engine, battery, fuel) should be:  
+A. Left open for cooling  
+B. Closed and latched before driving  
+C. Removed  
+D. Taped shut  
 
-**Q19.** Mirrors on a bus should be:
-A. Removed for charters
-B. Clean and properly adjusted
-C. Tinted dark
-D. Folded in
+**Q19.** Mirrors on a bus should be:  
+A. Removed for charters  
+B. Clean and properly adjusted  
+C. Tinted dark  
+D. Folded in  
 
-**Q20.** Interior and emergency lighting should be:
-A. Off to save power
-B. Working
-C. Replaced with candles
-D. Covered
+**Q20.** Interior and emergency lighting should be:  
+A. Off to save power  
+B. Working  
+C. Replaced with candles  
+D. Covered  
 
-**Q21.** If a safety defect is found, the rule is:
-A. Fix it next week
-B. Do not drive until it is repaired
-C. Drive with fewer riders
-D. Ignore it if minor
+**Q21.** If a safety defect is found, the rule is:  
+A. Fix it next week  
+B. Do not drive until it is repaired  
+C. Drive with fewer riders  
+D. Ignore it if minor  
 
-**Q22.** The most-asked inspection item on the P test is:
-A. The cup holders
-B. The emergency exits and their warning buzzer
-C. The seat fabric
-D. The wheel covers
+**Q22.** The most-asked inspection item on the P test is:  
+A. The cup holders  
+B. The emergency exits and their warning buzzer  
+C. The seat fabric  
+D. The wheel covers  
 
-**Q23.** "Doors, exits, seats, signals, steps, lights" lists:
-A. The braking method
-B. The passenger-specific inspection items
-C. The standee line
-D. The drawbridge rule
+**Q23.** "Doors, exits, seats, signals, steps, lights" lists:  
+A. The braking method  
+B. The passenger-specific inspection items  
+C. The standee line  
+D. The drawbridge rule  
 
 ## Drill C — Loading and the Standee Line
 
-**Q24.** No rider may stand forward of:
-A. The middle of the bus
-B. The rear of the driver's seat
-C. The back door
-D. The last row
+**Q24.** No rider may stand forward of:  
+A. The middle of the bus  
+B. The rear of the driver's seat  
+C. The back door  
+D. The last row  
 
-**Q25.** The standee line is usually:
-A. A 2-inch line on the floor
-B. A rope across the aisle
-C. A row of red seats
-D. A ceiling stripe
+**Q25.** The standee line is usually:  
+A. A 2-inch line on the floor  
+B. A rope across the aisle  
+C. A row of red seats  
+D. A ceiling stripe  
 
-**Q26.** Before the bus moves, standees must be:
-A. Seated only
-B. Behind the standee line
-C. At the front door
-D. Holding the fare box
+**Q26.** Before the bus moves, standees must be:  
+A. Seated only  
+B. Behind the standee line  
+C. At the front door  
+D. Holding the fare box  
 
-**Q27.** A rider up front, ahead of the driver's seat, is a danger because they can:
-A. Block the fare box
-B. Block your view or be thrown forward in a hard stop
-C. Slow boarding
-D. Annoy others
+**Q27.** A rider up front, ahead of the driver's seat, is a danger because they can:  
+A. Block the fare box  
+B. Block your view or be thrown forward in a hard stop  
+C. Slow boarding  
+D. Annoy others  
 
-**Q28.** Don't overload means:
-A. Carry as many as fit
-B. Don't carry more than the bus is designed and authorized to carry
-C. Limit baggage only
-D. Drive slower
+**Q28.** Don't overload means:  
+A. Carry as many as fit  
+B. Don't carry more than the bus is designed and authorized to carry  
+C. Limit baggage only  
+D. Drive slower  
 
-**Q29.** Baggage and cargo must never:
-A. Be placed in the luggage bay
-B. Block an aisle or emergency exit
-C. Carry a name tag
-D. Weigh under 50 pounds
+**Q29.** Baggage and cargo must never:  
+A. Be placed in the luggage bay  
+B. Block an aisle or emergency exit  
+C. Carry a name tag  
+D. Weigh under 50 pounds  
 
-**Q30.** Cargo that blocks the driver's view or movement is:
-A. Fine if light
-B. Not allowed
-C. Allowed on charters
-D. Allowed behind a seat
+**Q30.** Cargo that blocks the driver's view or movement is:  
+A. Fine if light  
+B. Not allowed  
+C. Allowed on charters  
+D. Allowed behind a seat  
 
-**Q31.** Loose baggage in a crash is dangerous because it can:
-A. Get lost
-B. Become a projectile and injure riders
-C. Slow the bus
-D. Block the radio
+**Q31.** Loose baggage in a crash is dangerous because it can:  
+A. Get lost  
+B. Become a projectile and injure riders  
+C. Slow the bus  
+D. Block the radio  
 
 ## Drill D — Hazmat on Buses
 
-**Q32.** Which hazardous material is forbidden on a bus?
-A. Division 2.3 poison gas
-B. Small-arms ammunition
-C. Emergency hospital supplies
-D. Emergency drugs
+**Q32.** Which hazardous material is forbidden on a bus?  
+A. Division 2.3 poison gas  
+B. Small-arms ammunition  
+C. Emergency hospital supplies  
+D. Emergency drugs  
 
-**Q33.** Liquid Class 6 (Division 6.1) poison on a bus is:
-A. Allowed up to 100 pounds
-B. Forbidden
-C. Allowed if labeled
-D. Allowed on charters
+**Q33.** Liquid Class 6 (Division 6.1) poison on a bus is:  
+A. Allowed up to 100 pounds  
+B. Forbidden  
+C. Allowed if labeled  
+D. Allowed on charters  
 
-**Q34.** Tear gas and irritating material on a bus are:
-A. Allowed in small amounts
-B. Forbidden
-C. Allowed if sealed
-D. Allowed up to 500 pounds
+**Q34.** Tear gas and irritating material on a bus are:  
+A. Allowed in small amounts  
+B. Forbidden  
+C. Allowed if sealed  
+D. Allowed up to 500 pounds  
 
-**Q35.** Explosives in the space where people sit are:
-A. Always allowed
-B. Forbidden, except small-arms ammunition
-C. Allowed up to 500 pounds
-D. Allowed if labeled
+**Q35.** Explosives in the space where people sit are:  
+A. Always allowed  
+B. Forbidden, except small-arms ammunition  
+C. Allowed up to 500 pounds  
+D. Allowed if labeled  
 
-**Q36.** Labeled radioactive material in the rider space is:
-A. Allowed up to 100 pounds
-B. Forbidden
-C. Allowed if shielded
-D. Allowed on charters
+**Q36.** Labeled radioactive material in the rider space is:  
+A. Allowed up to 100 pounds  
+B. Forbidden  
+C. Allowed if shielded  
+D. Allowed on charters  
 
-**Q37.** Solid Class 6 (Division 6.1) poison is forbidden in amounts over:
-A. 10 pounds
-B. 100 pounds
-C. 250 pounds
-D. 500 pounds
+**Q37.** Solid Class 6 (Division 6.1) poison is forbidden in amounts over:  
+A. 10 pounds  
+B. 100 pounds  
+C. 250 pounds  
+D. 500 pounds  
 
-**Q38.** The most total weight of allowed hazmat on a bus is:
-A. 100 pounds
-B. 250 pounds
-C. 500 pounds
-D. 1,000 pounds
+**Q38.** The most total weight of allowed hazmat on a bus is:  
+A. 100 pounds  
+B. 250 pounds  
+C. 500 pounds  
+D. 1,000 pounds  
 
-**Q39.** The most weight of any one class of allowed hazmat is:
-A. 50 pounds
-B. 100 pounds
-C. 300 pounds
-D. 500 pounds
+**Q39.** The most weight of any one class of allowed hazmat is:  
+A. 50 pounds  
+B. 100 pounds  
+C. 300 pounds  
+D. 500 pounds  
 
-**Q40.** Which is allowed on a bus in small amounts?
-A. Tear gas
-B. Liquid Class 6 poison
-C. Emergency hospital supplies and drugs
-D. Radioactive material in the rider space
+**Q40.** Which is allowed on a bus in small amounts?  
+A. Tear gas  
+B. Liquid Class 6 poison  
+C. Emergency hospital supplies and drugs  
+D. Radioactive material in the rider space  
 
-**Q41.** A bus may carry small-arms ammunition if it is:
-A. Loose in the aisle
-B. Labeled ORM-D and within the weight limits
-C. Over 500 pounds
-D. In the engine compartment
+**Q41.** A bus may carry small-arms ammunition if it is:  
+A. Loose in the aisle  
+B. Labeled ORM-D and within the weight limits  
+C. Over 500 pounds  
+D. In the engine compartment  
 
-**Q42.** A rider tries to board with a can of gasoline. You should:
-A. Allow it in the aisle
-B. Not allow it on the bus
-C. Allow it if under 5 gallons
-D. Store it by the engine
+**Q42.** A rider tries to board with a can of gasoline. You should:  
+A. Allow it in the aisle  
+B. Not allow it on the bus  
+C. Allow it if under 5 gallons  
+D. Store it by the engine  
 
-**Q43.** "500 total, 100 per class" refers to:
-A. Passenger capacity
-B. The hazmat limits on a bus
-C. Baggage weight
-D. The standee line
+**Q43.** "500 total, 100 per class" refers to:  
+A. Passenger capacity  
+B. The hazmat limits on a bus  
+C. Baggage weight  
+D. The standee line  
 
 ## Drill E — On the Road
 
-**Q44.** Stops should be announced:
-A. Only at the final stop
-B. Clearly and early, so riders can get ready
-C. After the bus stops
-D. Only if asked
+**Q44.** Stops should be announced:  
+A. Only at the final stop  
+B. Clearly and early, so riders can get ready  
+C. After the bus stops  
+D. Only if asked  
 
-**Q45.** Besides regular stops, the driver should announce:
-A. The fuel level
-B. Transfer points, rest stops, and major destinations
-C. The engine temperature
-D. The tire pressure
+**Q45.** Besides regular stops, the driver should announce:  
+A. The fuel level  
+B. Transfer points, rest stops, and major destinations  
+C. The engine temperature  
+D. The tire pressure  
 
-**Q46.** Most passenger accidents happen:
-A. On the open highway
-B. At stops, in closing doors, and during sudden speed changes
-C. While parked overnight
-D. During fueling only
+**Q46.** Most passenger accidents happen:  
+A. On the open highway  
+B. At stops, in closing doors, and during sudden speed changes  
+C. While parked overnight  
+D. During fueling only  
 
-**Q47.** Sudden starts and stops are dangerous mainly to:
-A. The engine
-B. Standing or moving riders
-C. The tires
-D. The fuel system
+**Q47.** Sudden starts and stops are dangerous mainly to:  
+A. The engine  
+B. Standing or moving riders  
+C. The tires  
+D. The fuel system  
 
-**Q48.** Watching riders get on and off helps prevent:
-A. Engine trouble
-B. Falls and door injuries
-C. Flat tires
-D. Fuel waste
+**Q48.** Watching riders get on and off helps prevent:  
+A. Engine trouble  
+B. Falls and door injuries  
+C. Flat tires  
+D. Fuel waste  
 
-**Q49.** Announcing a stop early helps riders:
-A. Pay faster
-B. Get ready while still seated
-C. Open the windows
-D. Change seats
+**Q49.** Announcing a stop early helps riders:  
+A. Pay faster  
+B. Get ready while still seated  
+C. Open the windows  
+D. Change seats  
 
-**Q50.** Smooth speed changes help prevent:
-A. Riders being thrown off balance
-B. Better mileage only
-C. Door jams
-D. Engine wear
+**Q50.** Smooth speed changes help prevent:  
+A. Riders being thrown off balance  
+B. Better mileage only  
+C. Door jams  
+D. Engine wear  
 
-**Q51.** A disruptive rider should be discharged:
-A. At any roadside
-B. At a safe, scheduled, or well-lit stop
-C. Wherever the trouble starts
-D. On a bridge
+**Q51.** A disruptive rider should be discharged:  
+A. At any roadside  
+B. At a safe, scheduled, or well-lit stop  
+C. Wherever the trouble starts  
+D. On a bridge  
 
-**Q52.** You should never put a disruptive rider off the bus:
-A. At a scheduled stop
-B. In an unsafe place
-C. At a transit center
-D. In a well-lit area
+**Q52.** You should never put a disruptive rider off the bus:  
+A. At a scheduled stop  
+B. In an unsafe place  
+C. At a transit center  
+D. In a well-lit area  
 
-**Q53.** Handling a disruptive rider should follow:
-A. The driver's mood
-B. Company policy and the law
-C. The riders' vote
-D. No rules
+**Q53.** Handling a disruptive rider should follow:  
+A. The driver's mood  
+B. Company policy and the law  
+C. The riders' vote  
+D. No rules  
 
-**Q54.** "Stops, doors, jolts" reminds you:
-A. Where riders most often get hurt
-B. The braking method
-C. The standee line
-D. The hazmat limits
+**Q54.** "Stops, doors, jolts" reminds you:  
+A. Where riders most often get hurt  
+B. The braking method  
+C. The standee line  
+D. The hazmat limits  
 
 ## Drill F — Railroad Crossings and Drawbridges
 
-**Q55.** A bus carrying passengers stops how far from the nearest rail?
-A. 5 to 10 feet
-B. 15 to 50 feet
-C. 60 to 100 feet
-D. On the tracks
+**Q55.** A bus carrying passengers stops how far from the nearest rail?  
+A. 5 to 10 feet  
+B. 15 to 50 feet  
+C. 60 to 100 feet  
+D. On the tracks  
 
-**Q56.** After stopping at a railroad crossing, the driver should:
-A. Cross right away
-B. Look and listen in both directions for a train
-C. Honk and go
-D. Turn off the engine
+**Q56.** After stopping at a railroad crossing, the driver should:  
+A. Cross right away  
+B. Look and listen in both directions for a train  
+C. Honk and go  
+D. Turn off the engine  
 
-**Q57.** While crossing the tracks, the driver should:
-A. Shift up midway
-B. Not change gears
-C. Shift down on the tracks
-D. Coast in neutral
+**Q57.** While crossing the tracks, the driver should:  
+A. Shift up midway  
+B. Not change gears  
+C. Shift down on the tracks  
+D. Coast in neutral  
 
-**Q58.** At which crossing may a bus proceed without stopping?
-A. One with a green traffic signal
-B. Every crossing
-C. One with no signs
-D. One in the country
+**Q58.** At which crossing may a bus proceed without stopping?  
+A. One with a green traffic signal  
+B. Every crossing  
+C. One with no signs  
+D. One in the country  
 
-**Q59.** Which is an exempt or no-stop railroad crossing?
-A. One marked with an "Exempt" sign
-B. One with flashing red lights
-C. One with a lowered gate
-D. One with an approaching train
+**Q59.** Which is an exempt or no-stop railroad crossing?  
+A. One marked with an "Exempt" sign  
+B. One with flashing red lights  
+C. One with a lowered gate  
+D. One with an approaching train  
 
-**Q60.** A bus must stop how far before the draw of a drawbridge with no signal or attendant?
-A. 10 feet
-B. At least 50 feet
-C. 100 feet
-D. On the bridge
+**Q60.** A bus must stop how far before the draw of a drawbridge with no signal or attendant?  
+A. 10 feet  
+B. At least 50 feet  
+C. 100 feet  
+D. On the bridge  
 
-**Q61.** A bus does NOT have to stop at a drawbridge when:
-A. It is raining
-B. A traffic light shows green or an attendant controls traffic
-C. The bridge is old
-D. No cars are around
+**Q61.** A bus does NOT have to stop at a drawbridge when:  
+A. It is raining  
+B. A traffic light shows green or an attendant controls traffic  
+C. The bridge is old  
+D. No cars are around  
 
-**Q62.** Before crossing a drawbridge, the driver must be sure the draw is:
-A. Partly open
-B. Completely closed
-C. Painted
-D. Lit at night
+**Q62.** Before crossing a drawbridge, the driver must be sure the draw is:  
+A. Partly open  
+B. Completely closed  
+C. Painted  
+D. Lit at night  
 
-**Q63.** "Fifteen to fifty, look and listen, one gear across" describes:
-A. The drawbridge rule
-B. The railroad-crossing procedure
-C. The standee line
-D. The hazmat limits
+**Q63.** "Fifteen to fifty, look and listen, one gear across" describes:  
+A. The drawbridge rule  
+B. The railroad-crossing procedure  
+C. The standee line  
+D. The hazmat limits  
 
-**Q64.** "Fifty feet back, unless green or guarded" is a reminder for:
-A. Railroad crossings
-B. Drawbridges
-C. The standee line
-D. Fueling
+**Q64.** "Fifty feet back, unless green or guarded" is a reminder for:  
+A. Railroad crossings  
+B. Drawbridges  
+C. The standee line  
+D. Fueling  
 
 ## Drill G — Prohibited Practices and ABS
 
-**Q65.** Fueling a bus with passengers aboard in a closed building is:
-A. Fine if quick
-B. Never allowed
-C. Allowed at night
-D. Required by law
+**Q65.** Fueling a bus with passengers aboard in a closed building is:  
+A. Fine if quick  
+B. Never allowed  
+C. Allowed at night  
+D. Required by law  
 
-**Q66.** While the bus is moving, the driver should:
-A. Chat with riders
-B. Avoid talking to passengers or other distractions
-C. Read the route map
-D. Use a phone
+**Q66.** While the bus is moving, the driver should:  
+A. Chat with riders  
+B. Avoid talking to passengers or other distractions  
+C. Read the route map  
+D. Use a phone  
 
-**Q67.** Towing a disabled bus with riders aboard is:
-A. Always fine
-B. Not done unless getting off would be unsafe
-C. Required
-D. Allowed on highways only
+**Q67.** Towing a disabled bus with riders aboard is:  
+A. Always fine  
+B. Not done unless getting off would be unsafe  
+C. Required  
+D. Allowed on highways only  
 
-**Q68.** When you must move a disabled bus with riders aboard, you go:
-A. As far as the depot
-B. Only to the nearest safe place to let riders off
-C. To the next city
-D. Back to the start
+**Q68.** When you must move a disabled bus with riders aboard, you go:  
+A. As far as the depot  
+B. Only to the nearest safe place to let riders off  
+C. To the next city  
+D. Back to the start  
 
-**Q69.** ABS on a bus helps the driver:
-A. Stop in a much shorter distance
-B. Keep steering control in a hard stop
-C. Drive faster safely
-D. Skip the brake check
+**Q69.** ABS on a bus helps the driver:  
+A. Stop in a much shorter distance  
+B. Keep steering control in a hard stop  
+C. Drive faster safely  
+D. Skip the brake check  
 
-**Q70.** ABS does NOT:
-A. Help you steer in a hard stop
-B. Shorten your stopping distance
-C. Keep wheels from locking
-D. Work during hard braking
+**Q70.** ABS does NOT:  
+A. Help you steer in a hard stop  
+B. Shorten your stopping distance  
+C. Keep wheels from locking  
+D. Work during hard braking  
 
-**Q71.** If the ABS fails, the driver:
-A. Loses all braking
-B. Still has normal brakes
-C. Must stop and not move
-D. Can only use the parking brake
+**Q71.** If the ABS fails, the driver:  
+A. Loses all braking  
+B. Still has normal brakes  
+C. Must stop and not move  
+D. Can only use the parking brake  
 
-**Q72.** A yellow ABS warning lamp means:
-A. The fuel is low
-B. The ABS has a fault and should be serviced
-C. The doors are open
-D. A rider pressed the buzzer
+**Q72.** A yellow ABS warning lamp means:  
+A. The fuel is low  
+B. The ABS has a fault and should be serviced  
+C. The doors are open  
+D. A rider pressed the buzzer  
 
-**Q73.** Buses should be braked:
-A. Hard and late
-B. Smoothly, to avoid throwing riders around
-C. Only with the parking brake
-D. As little as possible
+**Q73.** Buses should be braked:  
+A. Hard and late  
+B. Smoothly, to avoid throwing riders around  
+C. Only with the parking brake  
+D. As little as possible  
 
-**Q74.** The after-trip inspection is done:
-A. Before loading passengers
-B. At the end of the trip or shift
-C. Once a month
-D. During fueling
+**Q74.** The after-trip inspection is done:  
+A. Before loading passengers  
+B. At the end of the trip or shift  
+C. Once a month  
+D. During fueling  
 
-**Q75.** An interstate bus driver's written report should note:
-A. The weather
-B. Any defect that affects safety or could cause a breakdown
-C. The number of riders
-D. The fuel brand
+**Q75.** An interstate bus driver's written report should note:  
+A. The weather  
+B. Any defect that affects safety or could cause a breakdown  
+C. The number of riders  
+D. The fuel brand  
 
 <div class="pagebreak"></div>
 
 ### Answer Key — Rapid-Review Drill
 
-**Q1: B** — The Passenger endorsement is the "P" endorsement. (See 1.1)
-**Q2: A** — P lets you drive a vehicle built to carry passengers. (See 1.1)
-**Q3: A** — It also requires a skills test in a bus. (See 1.1)
-**Q4: B** — You must first hold the Passenger (P) endorsement. (See 1.3)
-**Q5: B** — Passenger (P) first, then School Bus (S). (See 1.3)
-**Q6: B** — Most states use about 20 questions. (See 1.2)
-**Q7: C** — You need 80% to pass. (See 1.2)
-**Q8: B** — The test is multiple choice with four options. (See 1.2)
-**Q9: B** — P covers transit buses, motorcoaches, and charter buses. (See 1.1)
-**Q10: A** — The whole test is built around keeping passengers safe. (See 1.4)
-**Q11: B** — The inspection is the normal CDL pre-trip plus passenger items. (See 2.1)
-**Q12: B** — The buzzer sounds when an exit is opened with the ignition on. (See 2.2)
-**Q13: B** — Every emergency exit must open, close, and latch. (See 2.2)
-**Q14: B** — Seats must be securely fastened with unbroken frames. (See 2.2)
-**Q15: B** — Signaling devices are the passenger stop-request buzzers or cords. (See 2.2)
-**Q16: B** — Handholds and railings help riders steady themselves and must be secure. (See 2.2)
-**Q17: B** — Stepwells and aisles must be clear with treads in good shape. (See 2.2)
-**Q18: B** — Access doors and panels must be closed and latched before driving. (See 2.2)
-**Q19: B** — Mirrors must be clean and properly adjusted. (See 2.2)
-**Q20: B** — Interior and emergency lighting must be working. (See 2.2)
-**Q21: B** — A safety defect means do not drive until repaired. (See 2.3)
-**Q22: B** — The emergency exits and their warning buzzer are the most-asked. (See 2.2)
-**Q23: B** — That phrase lists the passenger-specific inspection items. (See 2.2)
-**Q24: B** — No rider may stand forward of the rear of the driver's seat. (See 3.1)
-**Q25: A** — The standee line is usually a 2-inch line on the floor. (See 3.1)
-**Q26: B** — Standees must be behind the standee line before the bus moves. (See 3.1)
-**Q27: B** — A rider up front can block your view or be thrown forward in a hard stop. (See 3.1)
-**Q28: B** — Don't carry more than the bus is designed and authorized to carry. (See 3.2)
-**Q29: B** — Baggage and cargo must never block an aisle or emergency exit. (See 3.2)
-**Q30: B** — Cargo that blocks the driver's view or movement is not allowed. (See 3.2)
-**Q31: B** — Loose baggage can become a projectile and injure riders. (See 3.2)
-**Q32: A** — Division 2.3 poison gas is forbidden on a bus. (See 3.3)
-**Q33: B** — Liquid Class 6 poison is forbidden on a bus. (See 3.3)
-**Q34: B** — Tear gas and irritating material are forbidden. (See 3.3)
-**Q35: B** — Explosives in the rider space are forbidden, except small-arms ammunition. (See 3.3)
-**Q36: B** — Labeled radioactive material in the rider space is forbidden. (See 3.3)
-**Q37: B** — Solid Class 6 poison is forbidden in amounts over 100 pounds. (See 3.3)
-**Q38: C** — The total allowed hazmat is no more than 500 pounds. (See 3.3)
-**Q39: B** — No more than 100 pounds of any one class. (See 3.3)
-**Q40: C** — Emergency hospital supplies and drugs are allowed in small amounts. (See 3.3)
-**Q41: B** — Small-arms ammunition is allowed if labeled ORM-D and within the limits. (See 3.3)
-**Q42: B** — Don't allow a can of gasoline on the bus. (See 3.3)
-**Q43: B** — "500 total, 100 per class" are the hazmat limits on a bus. (See 3.3)
-**Q44: B** — Announce stops clearly and early so riders can get ready. (See 4.1)
-**Q45: B** — Announce transfer points, rest stops, and major destinations. (See 4.1)
-**Q46: B** — Most accidents happen at stops, in closing doors, and during sudden speed changes. (See 4.2)
-**Q47: B** — Sudden starts and stops endanger standing or moving riders. (See 4.2)
-**Q48: B** — Watching riders board and exit prevents falls and door injuries. (See 4.1)
-**Q49: B** — Early announcements let riders get ready while seated. (See 4.1)
-**Q50: A** — Smooth speed changes keep riders from being thrown off balance. (See 4.2)
-**Q51: B** — Discharge a disruptive rider at a safe, scheduled, or well-lit stop. (See 4.3)
-**Q52: B** — Never put a disruptive rider off in an unsafe place. (See 4.3)
-**Q53: B** — Handle disruptive riders per company policy and the law. (See 4.3)
-**Q54: A** — "Stops, doors, jolts" is where riders most often get hurt. (See 4.2)
-**Q55: B** — Stop 15 to 50 feet from the nearest rail. (See 5.1)
-**Q56: B** — Look and listen in both directions for a train. (See 5.1)
-**Q57: B** — Don't change gears while crossing. (See 5.1)
-**Q58: A** — A green traffic signal lets you proceed without stopping, with care. (See 5.1)
-**Q59: A** — A crossing marked "Exempt" is a no-stop crossing. (See 5.1)
-**Q60: B** — Stop at least 50 feet before the draw. (See 5.2)
-**Q61: B** — No stop with a green light or an attendant controlling traffic. (See 5.2)
-**Q62: B** — Be sure the draw is completely closed before crossing. (See 5.2)
-**Q63: B** — That phrase is the railroad-crossing procedure. (See 5.1)
-**Q64: B** — "Fifty feet back, unless green or guarded" is the drawbridge rule. (See 5.2)
-**Q65: B** — Fueling with passengers aboard in a closed building is never allowed. (See 6.1)
-**Q66: B** — Avoid talking to passengers or other distractions while driving. (See 6.1)
-**Q67: B** — Don't tow a disabled bus with riders unless getting off would be unsafe. (See 6.1)
-**Q68: B** — Move a disabled bus only to the nearest safe place to let riders off. (See 6.1)
-**Q69: B** — ABS helps you keep steering control in a hard stop. (See 6.2)
-**Q70: B** — ABS does not shorten your stopping distance. (See 6.2)
-**Q71: B** — If ABS fails, you still have normal brakes. (See 6.2)
-**Q72: B** — A yellow ABS lamp means the ABS has a fault and should be serviced. (See 6.2)
-**Q73: B** — Brake smoothly to avoid throwing riders around. (See 6.2)
-**Q74: B** — The after-trip inspection is done at the end of the trip or shift. (See 5.3)
-**Q75: B** — The report notes any defect affecting safety or that could cause a breakdown. (See 5.3)
-
-<div class="pagebreak"></div>
-
+**Q1: B** — The Passenger endorsement is the "P" endorsement. (See 1.1)  
+**Q2: A** — P lets you drive a vehicle built to carry passengers. (See 1.1)  
+**Q3: A** — It also requires a skills test in a bus. (See 1.1)  
+**Q4: B** — You must first hold the Passenger (P) endorsement. (See 1.3)  
+**Q5: B** — Passenger (P) first, then School Bus (S). (See 1.3)  
+**Q6: B** — Most states use about 20 questions. (See 1.2)  
+**Q7: C** — You need 80% to pass. (See 1.2)  
+**Q8: B** — The test is multiple choice with four options. (See 1.2)  
+**Q9: B** — P covers transit buses, motorcoaches, and charter buses. (See 1.1)  
+**Q10: A** — The whole test is built around keeping passengers safe. (See 1.4)  
+**Q11: B** — The inspection is the normal CDL pre-trip plus passenger items. (See 2.1)  
+**Q12: B** — The buzzer sounds when an exit is opened with the ignition on. (See 2.2)  
+**Q13: B** — Every emergency exit must open, close, and latch. (See 2.2)  
+**Q14: B** — Seats must be securely fastened with unbroken frames. (See 2.2)  
+**Q15: B** — Signaling devices are the passenger stop-request buzzers or cords. (See 2.2)  
+**Q16: B** — Handholds and railings help riders steady themselves and must be secure. (See 2.2)  
+**Q17: B** — Stepwells and aisles must be clear with treads in good shape. (See 2.2)  
+**Q18: B** — Access doors and panels must be closed and latched before driving. (See 2.2)  
+**Q19: B** — Mirrors must be clean and properly adjusted. (See 2.2)  
+**Q20: B** — Interior and emergency lighting must be working. (See 2.2)  
+**Q21: B** — A safety defect means do not drive until repaired. (See 2.3)  
+**Q22: B** — The emergency exits and their warning buzzer are the most-asked. (See 2.2)  
+**Q23: B** — That phrase lists the passenger-specific inspection items. (See 2.2)  
+**Q24: B** — No rider may stand forward of the rear of the driver's seat. (See 3.1)  
+**Q25: A** — The standee line is usually a 2-inch line on the floor. (See 3.1)  
+**Q26: B** — Standees must be behind the standee line before the bus moves. (See 3.1)  
+**Q27: B** — A rider up front can block your view or be thrown forward in a hard stop. (See 3.1)  
+**Q28: B** — Don't carry more than the bus is designed and authorized to carry. (See 3.2)  
+**Q29: B** — Baggage and cargo must never block an aisle or emergency exit. (See 3.2)  
+**Q30: B** — Cargo that blocks the driver's view or movement is not allowed. (See 3.2)  
+**Q31: B** — Loose baggage can become a projectile and injure riders. (See 3.2)  
+**Q32: A** — Division 2.3 poison gas is forbidden on a bus. (See 3.3)  
+**Q33: B** — Liquid Class 6 poison is forbidden on a bus. (See 3.3)  
+**Q34: B** — Tear gas and irritating material are forbidden. (See 3.3)  
+**Q35: B** — Explosives in the rider space are forbidden, except small-arms ammunition. (See 3.3)  
+**Q36: B** — Labeled radioactive material in the rider space is forbidden. (See 3.3)  
+**Q37: B** — Solid Class 6 poison is forbidden in amounts over 100 pounds. (See 3.3)  
+**Q38: C** — The total allowed hazmat is no more than 500 pounds. (See 3.3)  
+**Q39: B** — No more than 100 pounds of any one class. (See 3.3)  
+**Q40: C** — Emergency hospital supplies and drugs are allowed in small amounts. (See 3.3)  
+**Q41: B** — Small-arms ammunition is allowed if labeled ORM-D and within the limits. (See 3.3)  
+**Q42: B** — Don't allow a can of gasoline on the bus. (See 3.3)  
+**Q43: B** — "500 total, 100 per class" are the hazmat limits on a bus. (See 3.3)  
+**Q44: B** — Announce stops clearly and early so riders can get ready. (See 4.1)  
+**Q45: B** — Announce transfer points, rest stops, and major destinations. (See 4.1)  
+**Q46: B** — Most accidents happen at stops, in closing doors, and during sudden speed changes. (See 4.2)  
+**Q47: B** — Sudden starts and stops endanger standing or moving riders. (See 4.2)  
+**Q48: B** — Watching riders board and exit prevents falls and door injuries. (See 4.1)  
+**Q49: B** — Early announcements let riders get ready while seated. (See 4.1)  
+**Q50: A** — Smooth speed changes keep riders from being thrown off balance. (See 4.2)  
+**Q51: B** — Discharge a disruptive rider at a safe, scheduled, or well-lit stop. (See 4.3)  
+**Q52: B** — Never put a disruptive rider off in an unsafe place. (See 4.3)  
+**Q53: B** — Handle disruptive riders per company policy and the law. (See 4.3)  
+**Q54: A** — "Stops, doors, jolts" is where riders most often get hurt. (See 4.2)  
+**Q55: B** — Stop 15 to 50 feet from the nearest rail. (See 5.1)  
+**Q56: B** — Look and listen in both directions for a train. (See 5.1)  
+**Q57: B** — Don't change gears while crossing. (See 5.1)  
+**Q58: A** — A green traffic signal lets you proceed without stopping, with care. (See 5.1)  
+**Q59: A** — A crossing marked "Exempt" is a no-stop crossing. (See 5.1)  
+**Q60: B** — Stop at least 50 feet before the draw. (See 5.2)  
+**Q61: B** — No stop with a green light or an attendant controlling traffic. (See 5.2)  
+**Q62: B** — Be sure the draw is completely closed before crossing. (See 5.2)  
+**Q63: B** — That phrase is the railroad-crossing procedure. (See 5.1)  
+**Q64: B** — "Fifty feet back, unless green or guarded" is the drawbridge rule. (See 5.2)  
+**Q65: B** — Fueling with passengers aboard in a closed building is never allowed. (See 6.1)  
+**Q66: B** — Avoid talking to passengers or other distractions while driving. (See 6.1)  
+**Q67: B** — Don't tow a disabled bus with riders unless getting off would be unsafe. (See 6.1)  
+**Q68: B** — Move a disabled bus only to the nearest safe place to let riders off. (See 6.1)  
+**Q69: B** — ABS helps you keep steering control in a hard stop. (See 6.2)  
+**Q70: B** — ABS does not shorten your stopping distance. (See 6.2)  
+**Q71: B** — If ABS fails, you still have normal brakes. (See 6.2)  
+**Q72: B** — A yellow ABS lamp means the ABS has a fault and should be serviced. (See 6.2)  
+**Q73: B** — Brake smoothly to avoid throwing riders around. (See 6.2)  
+**Q74: B** — The after-trip inspection is done at the end of the trip or shift. (See 5.3)  
+**Q75: B** — The report notes any defect affecting safety or that could cause a breakdown. (See 5.3)  
 
 <div class="pagebreak"></div>
 
@@ -2676,18 +2634,6 @@ Plain-English meanings of the terms used most on the Passenger test.
 **ABS (Antilock Braking System)** — A system that keeps the wheels from locking during hard braking so the driver can steer. It does not shorten stopping distance.
 
 **Yellow ABS malfunction lamp** — A dash light that warns the ABS has a fault. The bus still has normal brakes, but the ABS should be serviced.
-
-<div class="pagebreak"></div>
-
-## Audio and Flashcards
-
-This book is complete on its own. You can study it cover to cover and sit the test without anything extra.
-
-For drivers who learn better by listening or by quick review, there is companion **audio narration** and a set of **flashcards** for the key facts — the standee-line rule, the hazmat limits, and the railroad and drawbridge distances. Listen on a break or run the cards before the test.
-
-To reach them, scan the code below.
-
-[QR CODE PLACEHOLDER — companion audio + flashcards, wired at production]
 
 <div class="pagebreak"></div>
 

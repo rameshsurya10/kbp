@@ -108,6 +108,31 @@ rule, and call it — every time.*
 
 
 
+# Contents
+
+| | |
+|---|---:|
+| Chapter 1 · Part B at a Glance | 9 |
+| Chapter 2 · Inspection Tools — The Gauges | 18 |
+| Chapter 3 · Reading Replicas — Recognizing Discontinuities on Specimens | 39 |
+| Chapter 4 · Dimensional Measurement — Reading the Number and Recording It | 67 |
+| Mixed Review 1 — Chapters 1–4 | 93 |
+| Chapter 5 · Working the Spec — Finding the Right Number Fast | 103 |
+| Chapter 6 · Report Forms — Recording the Measurement and Making the Call | 120 |
+| Mixed Review 2 — Chapters 5–6 | 138 |
+| Chapter 7 · Specimen Judgment Scenarios | 149 |
+| Chapter 8 · Traps & Timing | 198 |
+| Chapter 20 · WeldPass Sample Specification, Rev. A | 214 |
+| Simulated Part B Exam 1 | 223 |
+| Simulated Part B Exam 2 | 246 |
+| Simulated Part B Exam 3 | 269 |
+| Chapter 24 · Rapid-Fire Review Drill | 294 |
+
+
+
+
+
+
 # Chapter 1 · Part B at a Glance
 
 Before you pick up a single gauge, get the shape of Part B clear. Candidates who
@@ -154,12 +179,12 @@ inspection tools to the CWI exam; the kit is provided. Expect:
 - **Weld replica specimens.** Plastic or cast replicas that mimic common weld
   configurations and discontinuities — groove welds, fillet welds, and plate or
   pipe profiles. The number of specimens in the kit is set by AWS and may change;
-  confirm the current count [VERIFY].
+  confirm the current count.
 - **Inspection gauges.** A set that typically includes a fillet weld gauge, a
   Hi-Lo (root-alignment) gauge, an undercut gauge or V-WAC gauge, a bridge cam
   gauge, and possibly a caliper or ruler. You are expected to know which gauge
   measures which feature and how to read it correctly.
-- **A magnifier (loupe).** A 10× [VERIFY] handheld lens for examining the surface
+- **A magnifier (loupe).** A 10× handheld lens for examining the surface
   of specimens for fine discontinuities such as cracks, porosity, and overlap.
 - **The supplied Book of Specifications.** An AWS-written specification booklet,
   the same for every candidate. It contains acceptance criteria, reject limits,
@@ -191,13 +216,13 @@ Part A does not offset a weak Part B, and vice versa. You must reach the passing
 mark on each part independently to earn the CWI certification; if you fall short
 on one part, only that part is retested.
 
-The approximate question count for Part B is around **46 questions** [VERIFY], and
-the time window is approximately **2 hours** [VERIFY]. Confirm the current figures
+The approximate question count for Part B is around **46 questions**, and
+the time window is approximately **2 hours**. Confirm the current figures
 with AWS before your exam date, because the question count and allotted time are
 subject to revision.
 
-Do the math: 2 hours [VERIFY] for roughly 46 questions [VERIFY] averages to
-about **2.6 minutes per question** [VERIFY]. That sounds comfortable until you
+Do the math: 2 hours for roughly 46 questions averages to
+about **2.6 minutes per question**. That sounds comfortable until you
 realize each question may involve picking up a specimen, finding the right gauge,
 taking the measurement, locating the applicable clause in the spec book, and
 recording the result before moving on. The time pressure is real.
@@ -285,14 +310,14 @@ D. The certification is granted because two of three parts were passed
 
 **Q6.** Approximately how many questions appear on Part B?  
 A. About 150 questions  
-B. About 46 questions [VERIFY]  
+B. About 46 questions  
 C. About 25 questions  
 D. About 100 questions  
 
 **Q7.** Which tool in the Part B exam kit is used to examine the surface of specimens for fine discontinuities?  
 A. The fillet weld gauge  
 B. The bridge cam gauge  
-C. A 10× magnifier (loupe) [VERIFY]  
+C. A 10× magnifier (loupe)  
 D. The Hi-Lo gauge  
 
 **Q8.** What are the only two valid outcomes for judging each specimen feature on the report form?  
@@ -322,9 +347,9 @@ D. Is scored together with Part A to form the practical portion of the CWI exam
 **Q3: B** — The supplied specification provides the acceptance criteria the candidate must apply to each replica specimen.  
 **Q4: D** — Part B is scored independently; scores are not averaged and cannot be offset across parts.  
 **Q5: C** — Because parts are scored independently, only the failed part — Part B — must be retested.  
-**Q6: B** — Part B carries approximately 46 questions [VERIFY]; confirm the current count with AWS.  
-**Q7: C** — A 10× magnifier (loupe) [VERIFY] is used to examine specimen surfaces for fine discontinuities such as cracks and porosity.  
-**Q8: D** — The form requires "Accept" or "Reject" [VERIFY]; intermediate judgments are not an option.  
+**Q6: B** — Part B carries approximately 46 questions; confirm the current count with AWS.  
+**Q7: C** — A 10× magnifier (loupe) is used to examine specimen surfaces for fine discontinuities such as cracks and porosity.  
+**Q8: D** — The form requires "Accept" or "Reject"; intermediate judgments are not an option.  
 **Q9: B** — Both steps of the measure-and-judge loop must be correct; consistently wrong calls despite correct measurements point to a spec-reading error.  
 **Q10: A** — The hook captures what Part B demands: accurate measurement and correct judgment using the provided kit and specification.  
 
@@ -346,8 +371,7 @@ families cover this task in the field and on the exam.
 
 The **multi-blade (or combination) fillet gauge** looks like a folding pocket knife. Each
 blade is a thin steel profile cut to a specific fillet size — for example, one blade matches
-a 3/16 in leg, the next a 1/4 in leg, then 5/16 in, 3/8 in, and so on [VERIFY for the
-exact blade set supplied in the Part B kit]. To use it, fan out each blade, fit it to the toe
+a 3/16 in leg, the next a 1/4 in leg, then 5/16 in, 3/8 in, and so on. To use it, fan out each blade, fit it to the toe
 of the weld, and find the blade that rests flush against both the face of the weld and the base
 metal without rocking or gapping. The blade designation is the measured leg size.
 
@@ -359,9 +383,9 @@ face of the gauge measures excess convexity (the weld crown is too full) and the
 measures underfill or concavity (the face dips below a straight line between the two toes).
 To read convexity: fit the gauge so its straight edge bridges both toes of the fillet; the
 gap between the gauge edge and the highest point of the weld face, read on the scale, is the
-convexity dimension [VERIFY]. To read concavity: invert the gauge so the curved reference
+convexity dimension. To read concavity: invert the gauge so the curved reference
 face contacts the weld; the gap behind the concave face indicates how far the weld dips below
-the ideal profile [VERIFY].
+the ideal profile.
 
 **why it matters.** Fillet leg size controls the strength and fatigue life of the joint. An
 oversized fillet wastes material and can put heat-affected zones in the wrong place. An
@@ -369,7 +393,7 @@ undersized fillet is the more dangerous failure — it will not carry the design
 adds stress-concentration at the toes; a weld that crowns too high acts like a notch in fatigue.
 
 **on the test.** You will be asked to identify the leg size (run the blade flush), to state
-the effective throat (roughly 0.707 × leg for an equal-leg fillet [VERIFY]), and to evaluate
+the effective throat (roughly 0.707 × leg for an equal-leg fillet), and to evaluate
 whether convexity or concavity is within limits per the supplied specification.
 
 **memory hook.** **Blade-to-toe, flush is the goal — rocking blade, wrong size.**
@@ -398,7 +422,7 @@ short, rigid bar with a sliding pin and a fixed step on one face. Its two jobs a
    than the other on the inside face, the difference is the "hi-lo" — a potentially serious
    fit-up problem. The gauge straddles the joint from the outside. One face of the gauge
    contacts the higher piece; the sliding pin drops down to contact the lower piece. The scale
-   on the pin reads the step height [VERIFY for resolution]. This is the dimension your spec
+   on the pin reads the step height. This is the dimension your spec
    limits.
 
 2. **Measuring root-opening or joint gap (on some designs).** A notched ledge on one end of
@@ -407,11 +431,11 @@ short, rigid bar with a sliding pin and a fixed step on one face. Its two jobs a
 
 3. **Measuring weld reinforcement height (on some multi-function versions).** A stepped or
    tapered section on the gauge body can bridge the weld bead and read its crown height above
-   the base-metal surface on the same scale [VERIFY].
+   the base-metal surface on the same scale.
 
 **why it matters.** Misalignment concentrates stress at the root of a weld. Even a weld made
 correctly through the full thickness has elevated stress if the inner surfaces are not flush.
-Codes limit hi-lo tightly — fractions of an inch typically matter [VERIFY]. Poor fit-up also
+Codes limit hi-lo tightly — fractions of an inch typically matter. Poor fit-up also
 makes it harder for the welder to achieve full penetration. The Hi-Lo gauge catches this
 before or after welding.
 
@@ -433,8 +457,7 @@ because it creates a sharp stress-concentration notch at the weld boundary. The 
 gauge** is a small dial-or-needle tool — essentially a depth gauge with a fine-tipped probe
 that rides into the undercut groove. You seat the flat base of the gauge on the base metal
 surface adjacent to the toe, then lower the probe tip into the bottom of the undercut channel.
-The depth reading on the dial (or on a ruled stem) is the undercut depth [VERIFY for
-resolution of the dial]. That single number is what you compare to the spec limit.
+The depth reading on the dial (or on a ruled stem) is the undercut depth. That single number is what you compare to the spec limit.
 
 **why it matters.** Depth is the critical parameter. A wide but very shallow undercut groove
 may be acceptable; a narrow but deep groove is typically a reject because the notch effect is
@@ -456,7 +479,7 @@ gauges covering Visual Weld Acceptance Criteria. The same gauge body commonly re
 - **Undercut depth** (using the depth probe feature, same principle as above)
 - **Porosity diameter** — a series of reference circles stamped or etched on one face of the
   gauge; you hold the face alongside a surface pore on the specimen and find the reference
-  circle that matches the pore's apparent diameter, reading the corresponding label [VERIFY]
+  circle that matches the pore's apparent diameter, reading the corresponding label 
 - **Weld reinforcement (crown height)** — a tapered or stepped arm bridges the weld bead;
   the mark at the base-metal surface reads the crown height
 - **Fillet leg or weld size** on some designs (overlapping with the fillet gauge capability)
@@ -485,12 +508,12 @@ because it reads five separate features:
 
 1. **Angle of preparation (bevel angle).** The pivoting arm is set against the bevel face of
    a groove weld preparation; the calibrated arc scale reads the angle from vertical or from
-   the plate face, depending on orientation [VERIFY].
+   the plate face, depending on orientation.
 
 2. **Excess weld reinforcement (crown height).** The flat bridge foot rests on the base metal
    on both sides of the weld. The center body drops to contact the weld crown. A scale on the
    center rod reads the height of the crown above the bridge foot baseline — which equals the
-   height above the plate surface [VERIFY].
+   height above the plate surface.
 
 3. **Fillet weld leg length.** The sliding arm seats at the toe on one plate; the body
    contacts the other plate; the scale on the arm reads the leg length.
@@ -523,7 +546,7 @@ square** — fill in wherever a precise linear measurement is needed outside the
 gauges.
 
 A **steel rule or pocket scale** is a rigid, marked straight edge, typically 6 in or 12 in
-[VERIFY]. You place it directly against the specimen or its cross-section and read the mark
+. You place it directly against the specimen or its cross-section and read the mark
 that aligns with the feature being measured. Use it for overall joint width, weld length, or
 any feature that is simply a distance along a flat surface.
 
@@ -532,8 +555,7 @@ external dimensions (width, length, diameter of a round pore). Inner jaws measur
 dimensions (groove width, slot openings). The depth rod measures depth of a hole or channel.
 Read the vernier scale by noting the main beam graduation at the zero of the vernier, then
 finding the vernier graduation that aligns exactly with a main scale graduation — the vernier
-number is the decimal fraction to add [VERIFY for vernier resolution, typically 0.001 in or
-0.02 mm].
+number is the decimal fraction to add.
 
 **why it matters.** Some Part B specimens have features — stud diameters, overall weld
 lengths, plate thickness measurements — that require a rule or caliper rather than a
@@ -552,10 +574,10 @@ the vernier but introduce the risk of a dead battery — confirm the zero before
 **what it is.** Not all inspection aids are mechanical gauges. Three simple tools extend what
 your naked eye can see during specimen examination:
 
-**10× loupe (magnifier).** A handheld, pocket-sized magnifier, typically 10× power [VERIFY],
+**10× loupe (magnifier).** A handheld, pocket-sized magnifier, typically 10× power,
 used to examine the surface of a weld specimen for fine discontinuities: hairline cracks,
 small porosity pits, tight overlap toes, arc strikes, and surface slag inclusions. Bring the
-loupe to within its working distance (a centimeter or two [VERIFY]) of the surface, then
+loupe to within its working distance (a centimeter or two) of the surface, then
 close one eye and focus. A small LED ring light on some loupes illuminates the surface
 directly.
 
@@ -602,7 +624,7 @@ D. With the straight edge bridging both weld toes while the scale reads the gap 
 **Q3.** The "effective throat" of an equal-leg fillet weld is approximately:  
 A. Equal to the leg size  
 B. Twice the leg size  
-C. 0.707 × the leg size [VERIFY]  
+C. 0.707 × the leg size  
 D. 1.414 × the leg size  
 
 **Q4.** What does the sliding pin of a Hi-Lo gauge contact during a misalignment measurement?  
@@ -624,7 +646,7 @@ C. Too shallow, because the base lifts off the plate surface and reduces effecti
 D. Accurate, because the probe tip self-centers in the groove  
 
 **Q7.** Which feature of the V-WAC gauge allows the inspector to estimate the diameter of a surface pore?  
-A. A set of reference circles of known diameters etched on the gauge face [VERIFY]  
+A. A set of reference circles of known diameters etched on the gauge face  
 B. A tapered arm that bridges the weld crown  
 C. A sliding vernier scale calibrated in pore-diameter units  
 D. A depth probe that also reads pore width when inserted  
@@ -650,7 +672,7 @@ D. The bridge foot contacts base metal on both sides while the center rod touche
 **Q11.** The bridge cam gauge reads bevel angle by:  
 A. Measuring the height of the weld crown on the face bead  
 B. Comparing the leg length to the throat using a mathematical ratio  
-C. Setting the pivoting arm against the bevel face and reading the calibrated arc scale [VERIFY]  
+C. Setting the pivoting arm against the bevel face and reading the calibrated arc scale  
 D. Dropping the depth probe to the bottom of the bevel groove  
 
 **Q12.** A candidate notices that the bridge cam gauge bridge foot rocks when placed across a butt-weld joint. This most likely indicates:  
@@ -660,7 +682,7 @@ C. The weld reinforcement is below the accept limit
 D. An incomplete root penetration below the gauge reach  
 
 **Q13.** What is the primary advantage of a vernier caliper over a standard steel rule for weld inspection measurements?  
-A. The vernier caliper provides finer resolution than a steel rule for small gap or diameter measurements [VERIFY]  
+A. The vernier caliper provides finer resolution than a steel rule for small gap or diameter measurements  
 B. The vernier caliper reads in millimeters only, which is the Part B standard unit  
 C. The vernier caliper does not require zeroing before use  
 D. The vernier caliper is less likely to leave tool marks on the specimen  
@@ -687,7 +709,7 @@ D. To heat the specimen surface enough to reveal subsurface cracks by thermal ex
 A. Root concavity on the inside of a pipe  
 B. Incomplete fusion below the weld surface  
 C. Lamination in the base metal beneath the heat-affected zone  
-D. Fine surface cracks and small porosity pits not visible to the naked eye [VERIFY]  
+D. Fine surface cracks and small porosity pits not visible to the naked eye  
 
 **Q18.** An inspection mirror is most useful when:  
 A. Checking the root side or an otherwise inaccessible surface without repositioning the specimen  
@@ -711,7 +733,7 @@ D. The blade matching the leg size will sit flat at the toes but gap away from t
 A. Excess convexity — the weld crown is too high  
 B. Incomplete fusion — the toe has separated from the base metal  
 C. Correct profile — a small gap on the concave face is the target condition  
-D. Underfill or concavity — the weld face dips below the ideal profile [VERIFY]  
+D. Underfill or concavity — the weld face dips below the ideal profile  
 
 **Q22.** The Hi-Lo gauge is placed on the outside of a pipe-to-pipe butt joint. The pin reads 1/8 in. The inspector should:  
 A. Record "hi-lo (internal misalignment) = 1/8 in" and compare to the spec limit  
@@ -741,7 +763,7 @@ D. The fine-tipped depth probe lowered into the groove
 A. Subtracting the zero-error reading from the current closed-jaw reading  
 B. Multiplying the main scale reading by the number of vernier divisions  
 C. Reading the upper scale for whole millimeters and the lower scale for inches  
-D. Finding the vernier graduation that aligns exactly with any main scale graduation [VERIFY]  
+D. Finding the vernier graduation that aligns exactly with any main scale graduation  
 
 **Q27.** A Part B specimen shows a bead with a smooth crown and a narrow groove burned into the base metal at each weld toe. The correct gauge to measure the depth of those grooves is:  
 A. Undercut gauge or bridge cam gauge  
@@ -752,7 +774,7 @@ D. Skew-T fillet gauge set on the concave face
 **Q28.** Which statement about the V-WAC gauge's porosity-sizing function is correct?  
 A. It detects subsurface porosity through a piezoelectric sensor built into the gauge handle  
 B. It measures porosity depth using a thin probe that penetrates the pore  
-C. It sizes surface pore diameter by comparing the pore to reference circles on the gauge body [VERIFY]  
+C. It sizes surface pore diameter by comparing the pore to reference circles on the gauge body  
 D. It measures pore length by tracing the circumference with a flexible scale  
 
 **Q29.** A bridge cam gauge is used to confirm that a bevel preparation is at the specified angle before welding. The inspector places the pivoting arm against the bevel face and reads the arc scale. This measurement is used to:  
@@ -773,32 +795,32 @@ D. Record the crack as a reject discontinuity because it is a real surface featu
 
 **Q1: A** — The correct blade rests flush against both the weld face and both plates without rocking or gapping; any other condition means the blade is the wrong size.  
 **Q2: D** — Convexity is the height of the crown above a straight line between the toes; the straight edge of the gauge bridges both toes and the scale reads the gap to the crown.  
-**Q3: C** — The effective throat of an equal-leg fillet is the shortest distance from the root to the face, which equals leg × sin 45° ≈ 0.707 × leg [VERIFY].  
+**Q3: C** — The effective throat of an equal-leg fillet is the shortest distance from the root to the face, which equals leg × sin 45° ≈ 0.707 × leg.  
 **Q4: A** — The pin drops to the lower (inner) surface; the step between pin contact and fixed body reads the misalignment height.  
 **Q5: B** — A Hi-Lo gauge on a pipe or plate joint measures the step between inner surfaces — internal misalignment — not reinforcement or undercut.  
 **Q6: C** — Tilting the gauge lifts one edge of the base off the plate surface; the probe does not travel as deep, producing a falsely shallow reading.  
-**Q7: A** — Reference circles of known diameters are etched on the V-WAC gauge face; the inspector matches the pore to the closest circle to determine its diameter [VERIFY].  
+**Q7: A** — Reference circles of known diameters are etched on the V-WAC gauge face; the inspector matches the pore to the closest circle to determine its diameter.  
 **Q8: D** — Hold the gauge face alongside the pore and match it to the reference circle that most closely equals the pore's width at the surface.  
 **Q9: B** — Electrode extension (stick-out) is a process-setup measurement, not a weld-inspection measurement; the bridge cam covers prep angle, crown, leg, undercut, and misalignment.  
 **Q10: D** — The bridge foot sits on the base metal on both sides while the center rod descends to contact the crown; the scale on the rod reads the crown height above the foot baseline.  
-**Q11: C** — The pivoting arm is placed against the bevel face and the arc scale (calibrated in degrees) reads the angle directly [VERIFY].  
+**Q11: C** — The pivoting arm is placed against the bevel face and the arc scale (calibrated in degrees) reads the angle directly.  
 **Q12: B** — The bridge foot rocks when one side of the joint is higher than the other — that is surface misalignment (hi-lo).  
-**Q13: A** — A vernier caliper resolves to 0.001 in (or 0.02 mm) [VERIFY], far finer than the typical 1/64 in limit of a steel rule for small features.  
+**Q13: A** — A vernier caliper resolves to 0.001 in (or 0.02 mm), far finer than the typical 1/64 in limit of a steel rule for small features.  
 **Q14: A** — Outer jaws span the widest external dimension of the pore cluster; inner jaws and depth rod are for internal and depth measurements, not cluster width.  
 **Q15: B** — Always close the jaws and verify or reset the digital readout to zero before measuring to eliminate any zero error.  
 **Q16: C** — Low-angle (raking) light casts shadows in surface irregularities, making undercut grooves, overlap toes, and other relief features visible.  
-**Q17: D** — The 10× loupe reveals fine surface cracks and small porosity pits that are invisible or ambiguous to the naked eye [VERIFY]; it cannot see below the surface.  
+**Q17: D** — The 10× loupe reveals fine surface cracks and small porosity pits that are invisible or ambiguous to the naked eye; it cannot see below the surface.  
 **Q18: A** — A mirror on a wand lets the inspector see the root side or any otherwise inaccessible face without repositioning or cutting the specimen.  
 **Q19: C** — Visual methods including the loupe are limited to surface and very near-surface features; subsurface discontinuities require volumetric NDE (RT, UT).  
 **Q20: D** — On a convex weld, the correct-size blade seats at the toes but the crown pushes the blade away from the face center; the gap between blade and face at the crown is the convexity.  
-**Q21: D** — When the concave reference face is toward the weld and a gap appears, the weld face is below the ideal line — indicating underfill or concavity [VERIFY].  
+**Q21: D** — When the concave reference face is toward the weld and a gap appears, the weld face is below the ideal line — indicating underfill or concavity.  
 **Q22: A** — The reading represents the internal misalignment (hi-lo) between the two pipe faces; record it and compare it to the spec limit, do not assume acceptability.  
 **Q23: C** — A 10× loupe magnifies fine surface cracks; raking light casts shadows that help locate and confirm them. Together they are the standard approach for surface-crack detection.  
 **Q24: B** — When the larger blade rocks and the smaller blade gaps, the true leg is between the two sizes; report the range and, if precision is critical, use a continuous-reading gauge.  
 **Q25: D** — When the bridge cam gauge is used for undercut, the fine-tipped probe descends into the groove and the scale reads depth.  
-**Q26: D** — On a vernier caliper, read the main beam at the zero mark of the vernier, then find which vernier line aligns exactly with a main line — that vernier number is the decimal [VERIFY].  
+**Q26: D** — On a vernier caliper, read the main beam at the zero mark of the vernier, then find which vernier line aligns exactly with a main line — that vernier number is the decimal.  
 **Q27: A** — The groove at the weld toe is undercut; the undercut gauge or the bridge cam's depth-probe function measures its depth directly.  
-**Q28: C** — The V-WAC's porosity-sizing function uses reference circles; size is estimated by visual comparison to the circle that best matches the pore's surface diameter [VERIFY].  
+**Q28: C** — The V-WAC's porosity-sizing function uses reference circles; size is estimated by visual comparison to the circle that best matches the pore's surface diameter.  
 **Q29: B** — Checking bevel angle before welding confirms it matches the drawing specification; a wrong angle affects fit-up, root gap, and the welder's ability to achieve full fusion.  
 **Q30: D** — If a surface crack is visible using proper visual technique (loupe + raking light), it is a real surface discontinuity and must be recorded and judged per the specification.  
 
@@ -1483,7 +1505,7 @@ the unit (in or mm). If it brackets, record both boundary values and note "betwe
 
 **what it is.** For an equal-leg fillet, the **theoretical throat** is the shortest distance
 from the root to the face of the weld, calculated as: theoretical throat = leg × 0.707
-[VERIFY effective-throat formula]. This assumes a flat face connecting the two toes. The
+. This assumes a flat face connecting the two toes. The
 **actual throat** (sometimes called the effective throat for a convex weld) is the measured
 shortest distance from the root to the actual weld face, which may be longer if the weld is
 convex, or shorter if the weld is concave.
@@ -1493,7 +1515,7 @@ from the measured leg.
 
 **step-by-step read.**
 1. Measure the leg size using the blade gauge as above.
-2. If the spec requires theoretical throat only: multiply the leg by 0.707 [VERIFY].
+2. If the spec requires theoretical throat only: multiply the leg by 0.707.
 3. If the spec requires actual throat: use the skew-T gauge throat-reading position, seating
    the tool so one arm contacts the root and the other reads the face, or use a caliper to
    measure directly to the deepest weld-face point.
@@ -1699,7 +1721,7 @@ accumulated in 12 in zone = Z in." Always state the zone length used.
 
 The five examples below use invented numbers and the WeldPass Sample Specification limits
 for illustration. In each case the limit stated is from that sample specification and must
-not be taken as a real code requirement [VERIFY all limits against your governing document].
+not be taken as a real code requirement.
 
 ---
 
@@ -1710,7 +1732,7 @@ per the drawing is 5/16 in. The multi-blade gauge shows the 5/16 in blade sits f
 toes with no gap at the face. The 3/8 in blade rocks at the root. **Leg reading = 5/16 in.**
 
 Next, convexity is checked. The skew-T gauge bridges the two toes and the scale reads 3/32 in
-of crown above the toe-to-toe line. The sample spec limit for convexity is 3/16 in [VERIFY].
+of crown above the toe-to-toe line. The sample spec limit for convexity is 3/16 in.
 
 Check: 3/32 in = 0.094 in; spec limit = 3/16 in = 0.188 in. 0.094 < 0.188.
 **Result: Leg accept (equals minimum); convexity accept (0.094 in < 0.188 in limit).**
@@ -1722,7 +1744,7 @@ Check: 3/32 in = 0.094 in; spec limit = 3/16 in = 0.188 in. 0.094 < 0.188.
 A groove weld on a 3/8 in thick plate is measured for face reinforcement. The bridge cam
 bridge foot contacts the base metal on each side. The center rod reads 7/32 in. The sample
 spec permits face reinforcement between 0 in and 3/16 in (0.188 in) for this plate thickness
-[VERIFY].
+.
 
 Check: 7/32 in = 0.219 in. The spec maximum is 3/16 in = 0.188 in. 0.219 > 0.188.
 **Result: Reject — face reinforcement of 0.219 in exceeds the 0.188 in maximum.**
@@ -1735,7 +1757,7 @@ Record: "Face reinforcement = 7/32 in (0.219 in); limit = 3/16 in (0.188 in). RE
 
 A plate-to-plate butt joint is measured at three stations along its length with the Hi-Lo
 gauge. Readings are: Station 1 = 1/16 in, Station 2 = 3/32 in, Station 3 = 1/16 in. The
-sample spec limit for hi-lo on this joint is 1/8 in (0.125 in) [VERIFY].
+sample spec limit for hi-lo on this joint is 1/8 in (0.125 in).
 
 Maximum reading = 3/32 in = 0.094 in. Spec limit = 1/8 in = 0.125 in. 0.094 < 0.125.
 **Result: Accept — maximum hi-lo of 3/32 in is within the 1/8 in limit.**
@@ -1748,13 +1770,13 @@ Record: "Hi-lo (max) = 3/32 in at Station 2; limit = 1/8 in. ACCEPT."
 
 A fillet weld specimen shows undercut at the weld toe on the horizontal plate. The undercut
 gauge is walked along the toe. Maximum depth reading = 5/64 in (0.078 in). The sample spec
-limit for undercut depth is 1/32 in (0.031 in) for this weld type [VERIFY].
+limit for undercut depth is 1/32 in (0.031 in) for this weld type.
 
 Check: 0.078 in > 0.031 in. The maximum depth exceeds the limit.
 **Result: Reject — undercut depth of 5/64 in (0.078 in) exceeds the 1/32 in limit.**
 
 The inspector also measures the undercut run length: 1-7/8 in continuous. Even though the
-length would be within the accumulated-length limit (3 in per 12 in of weld [VERIFY]), the
+length would be within the accumulated-length limit (3 in per 12 in of weld), the
 depth rejection stands. Both criteria must be met; failing either makes it reject.
 
 ---
@@ -1764,7 +1786,7 @@ depth rejection stands. Both criteria must be met; failing either makes it rejec
 A Class 1 groove weld face shows three separate clusters of porosity. Using a rule, the inspector
 measures the extent of each cluster: Cluster A = 1/2 in, Cluster B = 3/8 in, Cluster C =
 7/16 in. All three clusters fall within the same 12 in zone. The sample spec limits
-Class 1 accumulated porosity extent to 1 in per 12 in of weld length [VERIFY].
+Class 1 accumulated porosity extent to 1 in per 12 in of weld length.
 
 Arithmetic: 1/2 + 3/8 + 7/16 = 8/16 + 6/16 + 7/16 = 21/16 in = 1-5/16 in = 1.313 in.
 Spec limit = 1 in = 1.000 in. 1.313 > 1.000.
@@ -1793,7 +1815,7 @@ D. The blade fits flush at one toe but not the other
 **Q3.** The theoretical throat of an equal-leg fillet weld with a 1/2 in leg is:  
 A. 1/2 in  
 B. 5/8 in  
-C. Approximately 0.354 in (1/2 × 0.707) [VERIFY]  
+C. Approximately 0.354 in (1/2 × 0.707)  
 D. 1/4 in  
 
 **Q4.** An inspector finds that the 3/8 in blade sits flush and the 7/16 in blade rocks on a fillet weld. The correct record entry is:  
@@ -1918,7 +1940,7 @@ D. Zero — the gauge cannot operate with one foot on the weld
 
 **Q24.** The skew-T gauge is inverted to its concave reference face. An inspector seats it across a fillet weld and observes a gap between the gauge face and the weld surface at the midpoint. This gap represents:  
 A. Excess convexity — the weld is too high  
-B. Fillet concavity — the weld face dips below the ideal profile line [VERIFY]  
+B. Fillet concavity — the weld face dips below the ideal profile line  
 C. Incomplete leg size — the leg is smaller than the gauge reference  
 D. Correct profile — a small gap on the concave face is the design target  
 
@@ -1946,9 +1968,9 @@ B. Causes the weld crown to interfere with adjacent structural members
 C. Reduces the effective throat of the fillet below the design minimum  
 D. Makes the weld appearance unacceptable, which is always rejectable for aesthetic reasons  
 
-**Q29.** An inspector measures the theoretical throat on a 3/8 in equal-leg fillet weld. Using the 0.707 factor [VERIFY], the theoretical throat is approximately:  
+**Q29.** An inspector measures the theoretical throat on a 3/8 in equal-leg fillet weld. Using the 0.707 factor, the theoretical throat is approximately:  
 A. 3/16 in  
-B. 17/64 in (approximately 0.707 × 0.375 in ≈ 0.265 in, nearest 64th = 17/64 in) [VERIFY]  
+B. 17/64 in (approximately 0.707 × 0.375 in ≈ 0.265 in, nearest 64th = 17/64 in)  
 C. 3/8 in  
 D. 1/2 in  
 
@@ -1994,7 +2016,7 @@ D. Average all accept measurements and all reject measurements to produce a sing
 
 **Q1: B** — Fillet leg is measured along the base metal plate surface from the root to the weld toe; it is not across the throat or the hypotenuse.  
 **Q2: A** — A rocking blade at the root indicates the blade is too large; the blade's legs exceed the actual leg size, so the blade cannot seat fully in the corner.  
-**Q3: C** — Theoretical throat = 0.707 × leg; 0.707 × 1/2 in ≈ 0.354 in; that is approximately 23/64 in [VERIFY].  
+**Q3: C** — Theoretical throat = 0.707 × leg; 0.707 × 1/2 in ≈ 0.354 in; that is approximately 23/64 in.  
 **Q4: A** — The flush blade defines the leg size; the rocking (too large) blade establishes only the upper bound, and the 3/8 in flush blade is the correct measurement.  
 **Q5: D** — Convexity is the height the weld face rises above the straight line connecting both toes; it is measured from that toe-to-toe reference line to the crown.  
 **Q6: B** — The straight-edge arm bridges both toes without touching the weld face; the gap between the arm and the crown is the convexity dimension.  
@@ -2015,12 +2037,12 @@ D. Average all accept measurements and all reject measurements to produce a sing
 **Q21: D** — A reading at exactly the spec limit meets the requirement; spec limits are expressed as equal-to-or-less-than the stated value for most weld dimensions.  
 **Q22: C** — Single run length is the extent of one continuous indication; accumulated length is the total of all individual run lengths added together within a defined zone length.  
 **Q23: A** — Placing a foot on the weld metal raises that side of the bridge, lifting the reference level and making the rod read less height than the actual crown; the reading is falsely low.  
-**Q24: B** — When the concave reference face is toward the weld and a gap appears at the midpoint, the weld face is below the ideal profile — that gap is the concavity (underfill on the fillet face) [VERIFY].  
+**Q24: B** — When the concave reference face is toward the weld and a gap appears at the midpoint, the weld face is below the ideal profile — that gap is the concavity (underfill on the fillet face).  
 **Q25: D** — A steel rule placed along the weld toe is the correct tool for measuring the length of a continuous undercut run; fillet blades and porosity circles do not measure linear run length.  
 **Q26: C** — Each surface is compared to the same limit independently; 1/4 in (0.250 in) exceeds 3/16 in (0.188 in) on the face → reject; 1/16 in (0.063 in) is within 3/16 in on the root → accept.  
 **Q27: A** — Maximum reading = 5/32 in = 0.156 in; spec limit = 3/16 in = 0.188 in; 0.156 < 0.188, so accept. Maximum governs, not the average.  
 **Q28: C** — A concave fillet face reduces the effective throat of the fillet below the design value; the load-carrying cross-section is less than what the leg size implies.  
-**Q29: B** — 0.707 × 0.375 in = 0.265 in; the nearest 64th is 17/64 in (0.266 in) [VERIFY]; approximately 17/64 in is the correct answer.  
+**Q29: B** — 0.707 × 0.375 in = 0.265 in; the nearest 64th is 17/64 in (0.266 in); approximately 17/64 in is the correct answer.  
 **Q30: C** — Face and root reinforcement are independent measurements on opposite sides of the joint and are always recorded separately with their own spec comparisons.  
 **Q31: C** — The "max" notation means the reported value is the worst case (largest individual reading) found along the weld during inspection; it is not an average or an estimate.  
 **Q32: A** — 5/32 in = 0.156 in; spec limit = 3/16 in = 0.188 in; 0.156 < 0.188 → accept. The reading is clearly below the limit.  
@@ -2118,7 +2140,7 @@ D. Name all discontinuities, look up all spec limits, measure all dimensions, th
 **Q13.** A 10× loupe reveals a fine line at the weld toe with irregular edges, slight branching, and darker coloration than the surrounding metal. No raised ridge or groove is visible to the naked eye. This is most consistent with:  
 A. A scratch caused by the gauge probe during measurement  
 B. A grinding mark from surface preparation prior to the inspection  
-C. A surface toe crack — a real weld discontinuity requiring a reject call [VERIFY]  
+C. A surface toe crack — a real weld discontinuity requiring a reject call  
 D. A porosity-pit chain aligned with the toe  
 
 **Q14.** An undercut gauge reads a maximum depth of 3/64 in at one location along the weld toe. The sample spec limit is 1/32 in (2/64 in). The inspector's call is:  
@@ -2167,7 +2189,7 @@ D. Pass/fail only, with no numeric score reported to the candidate
 
 ### Mixed Review 1 — Answer Key
 
-**Q1: B** — Part B uses a specification AWS supplies at the exam; candidates do not bring their own. This is the intended setup and is not an error. [VERIFY current exam administration procedures]  
+**Q1: B** — Part B uses a specification AWS supplies at the exam; candidates do not bring their own. This is the intended setup and is not an error.  
 **Q2: C** — The Hi-Lo gauge is designed for this measurement; the sliding pin drops to the lower piece and the scale reads the step height between the two inner surfaces.  
 **Q3: A** — When the smaller blade gaps and the larger blade rocks, the true leg is between those two sizes; record the range and note that a continuous-reading gauge would be needed for a precise measurement.  
 **Q4: D** — A smooth groove burned into the base metal parallel to the weld toe is undercut; overlap produces a raised ridge, grinding marks are mechanical and parallel, and arc strikes are spotted on the base metal away from the toe.  
@@ -2179,14 +2201,14 @@ D. Pass/fail only, with no numeric score reported to the candidate
 **Q10: A** — Porosity voids reduce the effective cross-sectional area of the weld, directly reducing its load-carrying capacity; the other options describe incorrect effects.  
 **Q11: D** — A star-pattern or radiating crack from an unfilled crater at the weld termination is a crater crack; transverse cracks cut across the bead, not from the crater center.  
 **Q12: B** — Find it, name it, measure it, look it up, call it — this is the complete and correct Part B workflow; the other options disrupt the sequence in ways that cause errors.  
-**Q13: C** — An irregular, branching, dark line at the weld toe under the loupe is consistent with a surface toe crack; scratches are parallel and uniform; grinding marks are regularly spaced; porosity is rounded [VERIFY].  
+**Q13: C** — An irregular, branching, dark line at the weld toe under the loupe is consistent with a surface toe crack; scratches are parallel and uniform; grinding marks are regularly spaced; porosity is rounded.  
 **Q14: A** — 3/64 in = 0.047 in; 1/32 in = 2/64 in = 0.031 in; 0.047 > 0.031 → the reading exceeds the limit → reject.  
 **Q15: D** — 5/32 in = 0.156 in; 1/8 in = 4/32 in = 0.125 in; 0.156 > 0.125 → the reading exceeds the spec limit → reject. Gauge measurement results are not rounded to reduce apparent values.  
 **Q16: B** — A raised shelf of weld metal at the toe with no downward groove is overlap (cold lap); undercut produces a groove, not a raised shelf; excess reinforcement is at the crown, not the plate toe.  
 **Q17: C** — The bridge cam gauge crown-height function, with both feet on the base metal and the center rod reading the gap to the crown, is the correct setup for groove weld reinforcement height.  
 **Q18: A** — Fine cracks and small porosity may only be visible under raking light and magnification; naked-eye pass is not sufficient to conclude the surface is clean — apply the loupe and raking light before recording.  
 **Q19: D** — Each pore is compared individually against the 1/8 in diameter limit; 3/32 in = 0.094 in < 1/8 in = 0.125 in; all three are within the individual diameter limit and are individually acceptable (accumulated limits are a separate criterion to check).  
-**Q20: A** — Part B is scored independently; it is passed or failed on its own without averaging with Part A or Part C scores [VERIFY].  
+**Q20: A** — Part B is scored independently; it is passed or failed on its own without averaging with Part A or Part C scores.  
 
 
 
@@ -2218,9 +2240,9 @@ clarify how a dimension is taken.
 precious time. Once you understand the structure, you can open the spec to the right section
 in seconds because you know the architecture of the document.
 
-**on the test.** The spec is handed to you — not memorized [VERIFY]. Speed comes from
+**on the test.** The spec is handed to you — not memorized. Speed comes from
 knowing where to look, not from memorizing the values. The exam is structured so that
-you cannot do it from memory alone; the spec is there because you need it. [VERIFY]
+you cannot do it from memory alone; the spec is there because you need it. 
 
 **memory hook.** **Scope → Definitions → Acceptance table → Figures. That is the map.
 Go straight to the table.**
@@ -2260,7 +2282,7 @@ groove), primary vs. secondary structural members, or different base-metal thick
 Before reading the limit, you must identify which column applies to your specimen. If the
 exam question or the scenario description does not state the loading condition, default to
 the most conservative (strictest) column unless instructed otherwise — or flag it and move
-on [VERIFY typical Part B column-selection guidance].
+on.
 
 The table below illustrates an ORIGINAL, invented two-column format (not from any real spec):
 
@@ -2279,8 +2301,7 @@ left-to-right and takes the first number they see.
 
 **on the test.** Questions that supply two limits — "the limit is either X or Y depending on
 loading condition" — test whether you applied the correct column. If the question specifies
-"statically loaded," match that word to the matching column header. [VERIFY whether Part B
-exam questions always specify loading condition explicitly]
+"statically loaded," match that word to the matching column header. 
 
 **memory hook.** **Condition first, column second, number third. Never read across before you
 know which lane you are in.**
@@ -2297,7 +2318,7 @@ it automatic, which prevents the costly "which row did I use?" second-guessing.
 1. **Name it.** What is the discontinuity? (Undercut? Porosity? Overlap? Cracks? Reinforcement?)
 2. **Measure is done.** Record the gauge reading before opening the spec — write it down.
 3. **Open to the acceptance table.** Use any tab or folded-corner (exam rules permitting
-   [VERIFY]) to go directly to the criteria section.
+) to go directly to the criteria section.
 4. **Row match.** Run your finger down the discontinuity-type column until you hit the row
    that names what you have.
 5. **Column match → read limit → compare.** Identify the applicable condition column, read
@@ -2543,7 +2564,7 @@ D. Confirming the row matches the discontinuity type and the column matches the 
 
 **Q18: A** — If accumulated length means the sum of all runs in a zone, treating it as individual run length means only looking at the longest single run — which is smaller than the sum — so runs that collectively exceed the limit appear to pass.  
 
-**Q19: C** — In Part B, the examinees use only the supplied specification; all specimens are judged against that single document regardless of joint type, within the scope of what the exam provides [VERIFY whether a single spec covers all specimen types].  
+**Q19: C** — In Part B, the examinees use only the supplied specification; all specimens are judged against that single document regardless of joint type, within the scope of what the exam provides.  
 
 **Q20: B** — The specimen is identified as a primary member, so the PM column limits apply directly; SM limits apply only to secondary members.  
 
@@ -2569,7 +2590,7 @@ four most common entry errors that cost candidates points.
 
 The report form used in this chapter is an ORIGINAL WeldPass layout — a teaching tool
 designed to mirror the purpose and structure of an inspection form without reproducing any
-official exam form wording [VERIFY exact fields required on the Part B exam form].
+official exam form wording.
 
 ## 6.1 Fields of an Original Inspection Report Layout
 
@@ -2596,9 +2617,8 @@ record what you measured, state the limit you are comparing against, and then ma
 Skipping fields shortcuts the traceability of the decision — if you wrote "accept" without a
 limit entered, there is no way to check whether the right limit was used.
 
-**on the test.** You will be given a form to fill in as part of Part B [VERIFY form-type
-provided at the exam]. The exam is scored on both the recorded measurements and the resulting
-calls [VERIFY]. A misrecorded unit or a call that contradicts the limit-versus-measurement
+**on the test.** You will be given a form to fill in as part of Part B. The exam is scored on both the recorded measurements and the resulting
+calls. A misrecorded unit or a call that contradicts the limit-versus-measurement
 comparison can each cost points.
 
 **memory hook.** **Describe → Measure → Record limit → Call → Sign. Every line, every field.**
@@ -2661,7 +2681,7 @@ In Part B, plotting indications shows that the inspector worked the entire speci
 than measuring only obvious areas.
 
 **on the test.** If the exam form includes a weld map section, leave no indication unplotted
-[VERIFY whether the Part B exam form includes a required weld map section].
+.
 
 **memory hook.** **S to F on the rectangle. Symbol + ID number for every indication found.**
 
@@ -2677,7 +2697,7 @@ above a minimum limit.
 
 **Rule 2 — Exactly at the limit accepts.** A measurement that equals the stated limit exactly
 meets the requirement — it is an accept, not a reject, unless the spec uses exclusive language
-("less than" rather than "equal to or less than") [VERIFY spec language convention].
+("less than" rather than "equal to or less than").
 
 **Rule 3 — Most-restrictive governs (multiple dimensions).** When a specimen has multiple
 measured dimensions, each dimension is judged independently against its own limit. If any one
@@ -2723,8 +2743,7 @@ line of their own form. Cross-checking the dimension name against the row header
 of entry catches this.
 
 **Error 4 — Blank call.** Filling in the measurement and the limit but leaving the Call
-column blank. Blank cells may be scored as wrong answers [VERIFY Part B scoring of blank
-cells]. Make the call immediately — do not leave it for a "second pass" that may not happen.
+column blank. Blank cells may be scored as wrong answers. Make the call immediately — do not leave it for a "second pass" that may not happen.
 
 **why it matters.** Each of these errors requires no gauge mistake; the gauge was read
 correctly. The loss comes entirely from recording or comparison errors — avoidable with a
@@ -2814,7 +2833,7 @@ D. The specimen ID auto-fills the weld-type field, eliminating one entry step
 
 **Q12.** The weld map's "S" and "F" labels on the weld-face rectangle stand for:  
 A. "Score" and "Finish" — the first and last graded measurement zones on the specimen  
-B. The start end and finish end of the weld, providing location orientation for indicated discontinuity positions [VERIFY typical weld-map conventions]  
+B. The start end and finish end of the weld, providing location orientation for indicated discontinuity positions  
 C. "Surface" and "Face" — the two sides of the plate visible during inspection  
 D. "Standard" and "Flaw" — the compliant and non-compliant halves of the weld  
 
@@ -2834,7 +2853,7 @@ D. Indicate the candidate's confidence level in each measurement taken
 **Q15.** A candidate completes all measurement entries and calls, then runs out of time before  
 signing the Signature field. The most likely consequence for the report is:
 A. No consequence — the signature is a formality and is not scored  
-B. The report may be considered incomplete or invalid, depending on exam rules [VERIFY]  
+B. The report may be considered incomplete or invalid, depending on exam rules  
 C. All calls are reversed to "Reject" because an unsigned report defaults to maximum conservatism  
 D. The exam system auto-signs the form using the candidate ID number  
 
@@ -2925,7 +2944,7 @@ D. Find limit → record limit → plot on map → measure → compare → make 
 
 **Q7: C** — Under the most-restrictive-governs rule, one reject call makes the overall specimen reject regardless of how many dimensions accepted.  
 
-**Q8: B** — A measurement that exactly equals the stated maximum satisfies the "equal to or less than" requirement and is an accept; the limit is inclusive unless the spec uses exclusive language [VERIFY].  
+**Q8: B** — A measurement that exactly equals the stated maximum satisfies the "equal to or less than" requirement and is an accept; the limit is inclusive unless the spec uses exclusive language.  
 
 **Q9: D** — Recording fillet leg size in the undercut depth row is a wrong-row error; the measurement itself may be correct, but it has been filed under the wrong dimension name.  
 
@@ -2933,13 +2952,13 @@ D. Find limit → record limit → plot on map → measure → compare → make 
 
 **Q11: B** — The specimen ID links the physical specimen to the specific report form; without it, measurements could be accidentally applied to the wrong specimen's evaluation.  
 
-**Q12: C** — Wait — C reads "Surface and Face," which are not the conventional meanings. The correct answer is B: "S" marks the start end and "F" marks the finish end, giving location orientation for indication placement [VERIFY standard weld-map labeling].  
+**Q12: B** — "S" marks the start end and "F" marks the finish end of the weld, giving location orientation for indication placement.  
 
 **Q13: D** — Four accepts and one reject still result in an overall reject under the most-restrictive rule; every dimension must independently meet its limit.  
 
 **Q14: A** — Remarks appropriately document atypical conditions such as surface contamination that affected gauge seating; calibration records, co-inspector names, and confidence levels are not standard remarks content.  
 
-**Q15: B** — An unsigned report may be considered incomplete or invalid depending on exam rules; candidates should complete the signature field before time is called [VERIFY Part B form-completion requirements].  
+**Q15: B** — An unsigned report may be considered incomplete or invalid depending on exam rules; candidates should complete the signature field before time is called.  
 
 **Q16: D** — 3/8 in (0.375 in) exceeds the 5/16 in (0.313 in) minimum, meaning the weld meets and exceeds the minimum size requirement — the correct call is Accept, not Reject; the candidate made a comparison error by treating a minimum limit as a maximum.  
 
@@ -2949,7 +2968,7 @@ D. Find limit → record limit → plot on map → measure → compare → make 
 
 **Q19: B** — Each indication is marked at its actual location on the weld map — porosity at mid-length and undercut at the start end — so the map accurately represents the specimen.  
 
-**Q20: D** — A measured value equal to the stated maximum is within the limit and is an accept call; "maximum" limits are inclusive unless the specification says otherwise [VERIFY].  
+**Q20: D** — A measured value equal to the stated maximum is within the limit and is an accept call; "maximum" limits are inclusive unless the specification says otherwise.  
 
 **Q21: C** — Writing "mm" for an inch reading makes the comparison invalid; for example, 3/64 in ≈ 0.047 in, but labeled as mm it becomes numerically equivalent to 47 mm, a completely different value compared to any inch-based spec limit.  
 
@@ -4223,7 +4242,7 @@ The mistake is silent until the reported call is checked against the actual spec
 **on the test.** Before recording any gauge reading, confirm which scale you are on and which
 function that scale measures — leg size, convexity, undercut depth, hi-lo — before writing the
 number down. Treat this confirmation as part of the measurement step itself, not an optional
-double-check [VERIFY exact gauge models issued at the real Part B station].
+double-check.
 
 **memory hook.** **Name the scale before you trust the number.**
 
@@ -4281,8 +4300,7 @@ reject-on-detection with no tolerance at all.
 
 **on the test.** Slow down on any indication before naming it. Confirm what you are looking at
 before you decide which limit or rule applies — the identification step and the measurement step
-are both required, in that order [VERIFY specimen presentation format — replica vs. cross-section —
-at the real Part B station].
+are both required, in that order.
 
 **memory hook.** **Name it right before you measure it — the wrong name means the wrong rule.**
 
@@ -4307,7 +4325,7 @@ zone and comparing that sum to the accumulated limit before finalizing an accept
 ## 8.6 Time-Management Tactics
 
 **what it is.** Part B divides a fixed time budget across a fixed number of specimens and report
-items [VERIFY exact Part B time limit and specimen count]. Spending too long on one difficult
+items. Spending too long on one difficult
 specimen directly reduces the time available for every specimen that follows it.
 
 **why it matters.** A specimen left completely blank scores no better than a specimen answered
@@ -4315,7 +4333,7 @@ wrong, but a rushed guess on every remaining specimen because time ran out is fa
 calm, correctly-paced pass through all of them.
 
 **on the test.** Set an informal per-specimen time budget before you start, based on the total
-time and specimen count given at your station [VERIFY]. If a specimen is taking meaningfully
+time and specimen count given at your station. If a specimen is taking meaningfully
 longer than that budget, record your best current reading and call, flag it for a return pass if
 time allows, and move on — do not let one hard specimen consume time that belongs to three easy
 ones.
@@ -4660,8 +4678,7 @@ surface on the root side of a full-penetration groove weld.
 | Root reinforcement — maximum | 1/8 in (0.125 in) | 3/16 in (0.188 in) |
 | Root reinforcement — minimum | 0 in (flush or higher) | 0 in (flush or higher) |
 
-[VERIFY pedagogical plausibility: face limit tighter than root limit is intentional in this
-invented spec, to give scenario writers a clear "read the right row" trap between the two.]
+ 
 
 **how to read this table.** Face and root reinforcement are measured with the bridge cam gauge
 (Chapter 4, Section 4.2) and compared independently — a specimen can pass face reinforcement and
@@ -4719,8 +4736,7 @@ measured-maximum row to decide accept/reject. Depth and length are two independe
 shallow-but-long undercut can still be rejected on accumulated length even if it passes on depth,
 and a deep-but-short undercut can be rejected on depth even if it passes on length.
 
-[VERIFY pedagogical plausibility: visual screening threshold set at half the measured maximum, to
-keep the visual/measured distinction easy to teach without making it a trivial ratio.]
+ 
 
 ---
 
@@ -4802,9 +4818,7 @@ two-part depth-and-length test structure as the undersize fillet tolerance in Se
 the depth limit and the length limit must be met to accept an underfill reading; exceeding either
 one is a reject.
 
-[VERIFY pedagogical plausibility: underfill given a tolerance while incomplete fusion/overlap are
-not, to teach the contrast between "cosmetic-adjacent" shortfall conditions and true fusion
-defects — confirm this contrast reads clearly to a student on first pass.]
+ 
 
 ---
 
@@ -4842,7 +4856,7 @@ detailed section tables above (20.3-20.9), not just this summary, so the *method
 
 # Simulated Part B Exam 1
 
-**Target time: 2 hours for 46 items [VERIFY exact Part B session time limit].** Work closed to
+**Target time: 2 hours for 46 items.** Work closed to
 notes — the only reference on the desk is the WeldPass Sample Specification (Chapter 20), exactly
 as the real exam supplies the AWS Book of Specifications. Read each stem once, measure or locate
 the governing limit, compare, and record a call before moving on. Unless a stem states a load
@@ -5399,7 +5413,7 @@ The correct disposition follows the Class 1 default. Reject.
 
 # Simulated Part B Exam 2
 
-**Target time: 2 hours for 46 items [VERIFY exact Part B session time limit].** Work closed to
+**Target time: 2 hours for 46 items.** Work closed to
 notes — the only reference on the desk is the WeldPass Sample Specification (Chapter 20), exactly
 as the real exam supplies the AWS Book of Specifications. Read each stem once, measure or locate
 the governing limit, compare, and record a call before moving on. Unless a stem states a load
@@ -5958,7 +5972,7 @@ The correct disposition follows the Class 1 default. Reject.
 
 # Simulated Part B Exam 3
 
-**Target time: 2 hours for 46 items [VERIFY exact Part B session time limit].** Work closed to
+**Target time: 2 hours for 46 items.** Work closed to
 notes — the only reference on the desk is the WeldPass Sample Specification (Chapter 20), exactly
 as the real exam supplies the AWS Book of Specifications. Read each stem once, measure or locate
 the governing limit, compare, and record a call before moving on. Unless a stem states a load
@@ -6587,15 +6601,15 @@ Independently — each part has its own pass mark, and only a failed part is
 retested.
 
 **4. Roughly how many questions and how much time does Part B give you?**  
-About 46 questions [VERIFY] in about 2 hours [VERIFY] — call it roughly 2.6
-minutes per question [VERIFY], and every question can involve a full
+About 46 questions in about 2 hours — call it roughly 2.6
+minutes per question, and every question can involve a full
 measure-then-judge cycle.
 
 **5. Name the three things at the Part B station that must each work for you.**  
 The gauge kit, the supplied spec book, and the report form.
 
 **6. What magnification is the standard inspection loupe?**  
-Around 10x [VERIFY] — used for fine surface discontinuities like hairline cracks
+Around 10x — used for fine surface discontinuities like hairline cracks
 and small pores.
 
 ## Gauges & Tools
@@ -6900,11 +6914,11 @@ sharp for the one day it counts.
 - **Expect the kit to be provided.** Weld replica specimens, inspection
   gauges, a loupe, the supplied Book of Specifications, and report forms are
   all furnished at the station — you are not expected to bring your own
-  gauges [VERIFY current kit contents with AWS before your test date].
+  gauges.
 - **Confirm the current format.** Question count, specimen count, and time
   limit are all subject to change; verify the current figures with AWS
   ahead of your exam date rather than relying on any single study guide's
-  numbers [VERIFY].
+  numbers.
 
 ## The lookup routine — run it on every item
 
@@ -6921,8 +6935,7 @@ sharp for the one day it counts.
 ## Time budget
 
 - Set an informal per-specimen time budget from the total time and specimen
-  count given at your station before you start the clock [VERIFY exact
-  figures with AWS].
+  count given at your station before you start the clock.
 - If one specimen is running long, record your best current reading and
   call, flag it, and move on. A flagged answer beats a blank one; a blank one
   beats a rushed pass through everything that follows it.

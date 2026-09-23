@@ -31,7 +31,7 @@ MUTED = (150, 162, 176)
 
 # ---- KDP geometry (px @ 300 DPI), 6x9, white paper ----
 DPI = 300
-PAGE_COUNT = 311                       # final interior (Book 2 Part B, 2026-07-01)
+PAGE_COUNT = 310                       # final interior (Book 2 Part B, 2026-07-01)
 SPINE_IN = PAGE_COUNT * 0.002252       # white paper: in/page
 PANEL_PX = round(6.125 * DPI)          # trim 6in + one 0.125in outer bleed = 1838
 SPINE_PX = round(SPINE_IN * DPI)

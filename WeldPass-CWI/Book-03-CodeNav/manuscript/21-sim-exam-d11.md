@@ -306,8 +306,7 @@ B. A wrong-table trap — Table 5.8 (preheat, Clause 5) was read instead of Tabl
 C. An imperial/SI unit mismatch
 D. A normative/informative annex mismatch
 
-**Q35.** Why does this exam tag every real clause, table, figure, and annex location with
-`[VERIFY]` rather than presenting it as a fixed, unqualified number?
+**Q35.** Why should every real clause, table, figure, and annex location in this exam be confirmed against your own code copy rather than treated as a fixed, unqualified number?
 A. Because the numbers in this exam are entirely invented for teaching purposes
 B. Because AWS revises clause numbers weekly
 C. Because these are real, code-sourced facts that can shift between editions and must be
@@ -320,8 +319,7 @@ D. Because Part C never actually requires knowing clause numbers
 ## Block: Practice Clause Set Application (Q36-Q45)
 
 The next ten items use the WeldPass Practice Clause Set (Chapter 20) only. Every value below
-traces to Chapter 20's end-of-file VALUES-INDEX; none of it is real D1.1 content, so none of
-it carries `[VERIFY]`.
+traces to Chapter 20's end-of-file VALUES-INDEX; none of it is real D1.1 content, so none of it is a real code fact.
 
 **Q36. (Practice Clause Set)** A Group I base metal plate 3/8 in thick is about to be welded.
 What is the minimum preheat/interpass condition per Table 4.2?

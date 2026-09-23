@@ -1,4 +1,4 @@
-# Photo Manifest — Burrow & Bond Color Insert
+# Photo Manifest — Burrow & Bond Photo Insert
 
 | File | Source | License | Notes |
 |---|---|---|---|
@@ -18,5 +18,5 @@
 | insert-page-14-mini-rex.jpg | Gemini 3.1 Pro (High) | AI-generated, KDP-disclosed | Mini Rex breed reference |
 | insert-page-15-bonded-eating.jpg | Gemini 3.1 Pro (High) | AI-generated, KDP-disclosed | Two rabbits sharing hay |
 | insert-page-16-mutual-grooming.jpg | Gemini 3.1 Pro (High) | AI-generated, KDP-disclosed | Two rabbits mutual grooming |
-| insert-page-17-hay-spread.jpg | Placehold.co | CC0 (Placeholder) | Generated placeholder image due to API Quota Limit |
-| insert-page-18-greens-spread.jpg | Placehold.co | CC0 (Placeholder) | Generated placeholder image due to API Quota Limit |
+| insert-page-17-hay-spread.jpg | Unsplash photo-1619277418608 | Unsplash License (free commercial) | Loose dried hay, close-up. REPLACED the Placehold.co placeholder that shipped in the live book, 2026-09-15 |
+| insert-page-18-greens-spread.jpg | Unsplash photo-1779173932688 | Unsplash License (free commercial) | Fresh herbs (parsley, dill), brightened for B&W print. REPLACED the Placehold.co placeholder that shipped in the live book, 2026-09-15 |
