@@ -336,9 +336,3 @@ This list applies to handwritten orders, free-text computer entry, and pre-print
 | **USP** | United States Pharmacopeia |
 
 \newpage
-
-## Index
-
-*(Auto-generated at typeset; placeholder.)*
-
-\newpage

@@ -51,9 +51,13 @@ def build_paperback_cover():
                 line-height: 1.6;
                 margin-bottom: 1in;
             }}
+            /* Sits ABOVE the barcode band. KDP overlays a ~2 x 1.2in barcode at the
+               bottom-right of the back cover (0.25in from the trim edges), and the
+               print previewer showed it printing straight over the category line and
+               the author bio. Anchoring at 1.65in keeps this block clear of it. */
             .back-bottom {{
                 position: absolute;
-                bottom: 0.5in;
+                bottom: 1.65in;
                 left: 1in;
                 right: 1in;
                 font-size: 10pt;
@@ -78,9 +82,14 @@ def build_paperback_cover():
                 font-size: 14pt;
                 letter-spacing: 2px;
             }}
+            /* KDP rejected this cover on 2026-09-24: spine text must sit at least
+               0.375in from the trimmed top and bottom edges. The element rotates
+               about its own centre, so half the text length extends BELOW this
+               anchor: at bottom 0.5in the glyphs reached ~0.07in from the trim
+               line. 1.3in leaves roughly 0.77in of clearance. */
             .spine-author {{
                 position: absolute;
-                bottom: 0.5in;
+                bottom: 1.3in;
                 left: 50%;
                 transform: translateX(-50%) rotate(-90deg);
                 white-space: nowrap;

@@ -1,0 +1,166 @@
+{
+ "dims_in": [
+  17.9,
+  11.25,
+  0.6508
+ ],
+ "dims_ok": true,
+ "zone_violations": [],
+ "spine_ends_in": [
+  1.203,
+  1.223
+ ],
+ "fold_nearwhite_px": [
+  0,
+  0
+ ],
+ "fold_maxdev_from_spine": [
+  0,
+  0
+ ],
+ "barcode_text_hits": [],
+ "barcode_area_min_lum": 243,
+ "contrast": [
+  [
+   "front title:1",
+   10.02
+  ],
+  [
+   "front title:2",
+   9.93
+  ],
+  [
+   "front subtitle:1",
+   5.27
+  ],
+  [
+   "front subtitle:2",
+   8.5
+  ],
+  [
+   "front subtitle:2",
+   8.5
+  ],
+  [
+   "front author",
+   9.5
+  ],
+  [
+   "eBook title:1",
+   10.02
+  ],
+  [
+   "eBook title:2",
+   9.93
+  ],
+  [
+   "eBook subtitle:1",
+   5.32
+  ],
+  [
+   "eBook subtitle:2",
+   8.57
+  ],
+  [
+   "eBook subtitle:2",
+   8.5
+  ],
+  [
+   "eBook author",
+   9.5
+  ],
+  [
+   "back ATI TEAS 7  \u00b7  FULL-COLOR STUDY GU",
+   5.37
+  ],
+  [
+   "back LEARN IT. PRACTICE IT.",
+   10.02
+  ],
+  [
+   "back WALK IN READY.",
+   5.37
+  ],
+  [
+   "back This full-color guide covers all f",
+   8.57
+  ],
+  [
+   "back Reading, Mathematics, Science, and",
+   8.57
+  ],
+  [
+   "back chapter teaches the skills first, ",
+   8.57
+  ],
+  [
+   "back to apply them.",
+   8.57
+  ],
+  [
+   "back WHAT'S INSIDE",
+   9.85
+  ],
+  [
+   "back 800 practice questions, all printe",
+   8.5
+  ],
+  [
+   "back An explanation for every answer, i",
+   8.5
+  ],
+  [
+   "back 2 full-length practice tests of 15",
+   8.5
+  ],
+  [
+   "back Full-color anatomy and science fig",
+   8.42
+  ],
+  [
+   "back Six-week, two-week, and weekend st",
+   8.42
+  ],
+  [
+   "back A formula sheet and a glossary of ",
+   8.42
+  ],
+  [
+   "back No QR codes, no website, no app: e",
+   9.76
+  ],
+  [
+   "back disclaimer",
+   6.29
+  ],
+  [
+   "back disclaimer",
+   6.29
+  ],
+  [
+   "back disclaimer",
+   6.24
+  ],
+  [
+   "spine title",
+   10.29
+  ],
+  [
+   "spine author",
+   6.15
+  ]
+ ],
+ "min_contrast": 5.27,
+ "trademark_verbatim": true,
+ "retired_palette_px": {
+  "terracotta": 0,
+  "peach": 0,
+  "royal_blue": 0,
+  "navy": 0,
+  "scrub_blue": 0
+ },
+ "spelling_unknown": [
+  "ATI",
+  "LLC"
+ ]
+}

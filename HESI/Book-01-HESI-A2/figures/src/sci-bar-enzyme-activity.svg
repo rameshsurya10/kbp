@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 468 300" font-family="Georgia, 'Times New Roman', serif">
+  <!-- Original illustration for this book: bar graph of relative enzyme activity (%) at five incubation temperatures, a common TEAS Scientific Reasoning data-interpretation topic (fact pattern: activity rises with temperature toward the enzyme's optimum near human body temperature, then falls sharply once the enzyme denatures)
+       Credit line: original illustration by the author. See figures/SOURCES.md. -->
+  <rect x="0" y="0" width="468" height="300" fill="#FFFFFF" />
+  <text x="234.0" y="20" text-anchor="middle" font-size="14" font-weight="bold" fill="#1A1A1A">Relative enzyme activity by incubation temperature</text>
+  <line x1="56" y1="250" x2="452" y2="250" stroke="#1A1A1A" stroke-width="1.2" />
+  <line x1="56" y1="250" x2="56" y2="40" stroke="#1A1A1A" stroke-width="1.2" />
+  <line x1="56" y1="250.0" x2="452" y2="250.0" stroke="#BBBBBB" stroke-width="0.75" />
+  <text x="48" y="253.0" text-anchor="end" font-size="10" fill="#555555">0</text>
+  <line x1="56" y1="197.5" x2="452" y2="197.5" stroke="#BBBBBB" stroke-width="0.75" />
+  <text x="48" y="200.5" text-anchor="end" font-size="10" fill="#555555">25</text>
+  <line x1="56" y1="145.0" x2="452" y2="145.0" stroke="#BBBBBB" stroke-width="0.75" />
+  <text x="48" y="148.0" text-anchor="end" font-size="10" fill="#555555">50</text>
+  <line x1="56" y1="92.5" x2="452" y2="92.5" stroke="#BBBBBB" stroke-width="0.75" />
+  <text x="48" y="95.5" text-anchor="end" font-size="10" fill="#555555">75</text>
+  <line x1="56" y1="40.0" x2="452" y2="40.0" stroke="#BBBBBB" stroke-width="0.75" />
+  <text x="48" y="43.0" text-anchor="end" font-size="10" fill="#555555">100</text>
+  <text x="20" y="145.0" text-anchor="middle" font-size="10" fill="#555555" transform="rotate(-90 20 145.0)">Relative activity (%)</text>
+  <rect x="75.3" y="229.0" width="56" height="21.0" fill="#B23A48" stroke="#1A1A1A" stroke-width="0.75" />
+  <text x="103.3" y="223.0" text-anchor="middle" font-size="10" fill="#1A1A1A">10%</text>
+  <text x="103.3" y="266.0" text-anchor="middle" font-size="10.5" fill="#1A1A1A">10°C</text>
+  <rect x="150.7" y="182.8" width="56" height="67.2" fill="#B23A48" stroke="#1A1A1A" stroke-width="0.75" />
+  <text x="178.7" y="176.8" text-anchor="middle" font-size="10" fill="#1A1A1A">32%</text>
+  <text x="178.7" y="266.0" text-anchor="middle" font-size="10.5" fill="#1A1A1A">20°C</text>
+  <rect x="226.0" y="107.2" width="56" height="142.8" fill="#B23A48" stroke="#1A1A1A" stroke-width="0.75" />
+  <text x="254.0" y="101.2" text-anchor="middle" font-size="10" fill="#1A1A1A">68%</text>
+  <text x="254.0" y="266.0" text-anchor="middle" font-size="10.5" fill="#1A1A1A">30°C</text>
+  <rect x="301.3" y="40.0" width="56" height="210.0" fill="#B23A48" stroke="#1A1A1A" stroke-width="0.75" />
+  <text x="329.3" y="34.0" text-anchor="middle" font-size="10" fill="#1A1A1A">100%</text>
+  <text x="329.3" y="266.0" text-anchor="middle" font-size="10.5" fill="#1A1A1A">37°C</text>
+  <rect x="376.7" y="220.6" width="56" height="29.4" fill="#B23A48" stroke="#1A1A1A" stroke-width="0.75" />
+  <text x="404.7" y="214.6" text-anchor="middle" font-size="10" fill="#1A1A1A">14%</text>
+  <text x="404.7" y="266.0" text-anchor="middle" font-size="10.5" fill="#1A1A1A">50°C</text>
+  <text x="254.0" y="292" text-anchor="middle" font-size="10.5" fill="#555555">Incubation temperature</text>
+</svg>

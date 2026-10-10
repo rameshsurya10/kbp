@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 468 300" font-family="Georgia, 'Times New Roman', serif">
+  <!-- Original illustration for this book: line graph of oral body temperature (deg F) recorded every 4 hours over a 24-hour fever episode, a data-interpretation exercise for the Scientific Reasoning content area
+       Credit line: original illustration by the author. See figures/SOURCES.md. -->
+  <rect x="0" y="0" width="468" height="300" fill="#FFFFFF" />
+  <text x="234.0" y="20" text-anchor="middle" font-size="14" font-weight="bold" fill="#1A1A1A">Body temperature over a 24-hour fever episode</text>
+  <line x1="56" y1="250" x2="452" y2="250" stroke="#1A1A1A" stroke-width="1.2" />
+  <line x1="56" y1="250" x2="56" y2="40" stroke="#1A1A1A" stroke-width="1.2" />
+  <line x1="56" y1="250.0" x2="452" y2="250.0" stroke="#BBBBBB" stroke-width="0.6" />
+  <text x="48" y="253.0" text-anchor="end" font-size="10" fill="#555555">97</text>
+  <line x1="56" y1="220.0" x2="452" y2="220.0" stroke="#BBBBBB" stroke-width="0.6" />
+  <text x="48" y="223.0" text-anchor="end" font-size="10" fill="#555555">98</text>
+  <line x1="56" y1="190.0" x2="452" y2="190.0" stroke="#BBBBBB" stroke-width="0.6" />
+  <text x="48" y="193.0" text-anchor="end" font-size="10" fill="#555555">99</text>
+  <line x1="56" y1="160.0" x2="452" y2="160.0" stroke="#BBBBBB" stroke-width="0.6" />
+  <text x="48" y="163.0" text-anchor="end" font-size="10" fill="#555555">100</text>
+  <line x1="56" y1="130.0" x2="452" y2="130.0" stroke="#BBBBBB" stroke-width="0.6" />
+  <text x="48" y="133.0" text-anchor="end" font-size="10" fill="#555555">101</text>
+  <line x1="56" y1="100.0" x2="452" y2="100.0" stroke="#BBBBBB" stroke-width="0.6" />
+  <text x="48" y="103.0" text-anchor="end" font-size="10" fill="#555555">102</text>
+  <line x1="56" y1="70.0" x2="452" y2="70.0" stroke="#BBBBBB" stroke-width="0.6" />
+  <text x="48" y="73.0" text-anchor="end" font-size="10" fill="#555555">103</text>
+  <line x1="56" y1="40.0" x2="452" y2="40.0" stroke="#BBBBBB" stroke-width="0.6" />
+  <text x="48" y="43.0" text-anchor="end" font-size="10" fill="#555555">104</text>
+  <text x="20" y="145.0" text-anchor="middle" font-size="10" fill="#555555" transform="rotate(-90 20 145.0)">Temperature (°F)</text>
+  <!-- Round 5 (N17): point labels moved to the side of each point away from
+       both adjoining line segments so no label touches the line. -->
+  <polyline points="56.0,202.0 122.0,175.0 188.0,124.0 254.0,70.0 320.0,97.0 386.0,148.0 452.0,202.0" fill="none" stroke="#B23A48" stroke-width="2.5" />
+  <circle cx="56.0" cy="202.0" r="3.5" fill="#B23A48" />
+  <text x="62.0" y="216.0" text-anchor="start" font-size="9.5" fill="#1A1A1A">98.6</text>
+  <circle cx="122.0" cy="175.0" r="3.5" fill="#B23A48" />
+  <text x="116.0" y="168.0" text-anchor="end" font-size="9.5" fill="#1A1A1A">99.5</text>
+  <circle cx="188.0" cy="124.0" r="3.5" fill="#B23A48" />
+  <text x="182.0" y="121.0" text-anchor="end" font-size="9.5" fill="#1A1A1A">101.2</text>
+  <circle cx="254.0" cy="70.0" r="3.5" fill="#B23A48" />
+  <text x="254.0" y="61.0" text-anchor="middle" font-size="9.5" fill="#1A1A1A">103.0</text>
+  <circle cx="320.0" cy="97.0" r="3.5" fill="#B23A48" />
+  <text x="327.0" y="93.0" text-anchor="start" font-size="9.5" fill="#1A1A1A">102.1</text>
+  <circle cx="386.0" cy="148.0" r="3.5" fill="#B23A48" />
+  <text x="393.0" y="146.0" text-anchor="start" font-size="9.5" fill="#1A1A1A">100.4</text>
+  <circle cx="452.0" cy="202.0" r="3.5" fill="#B23A48" />
+  <text x="448.0" y="216.0" text-anchor="middle" font-size="9.5" fill="#1A1A1A">98.6</text>
+  <text x="56.0" y="266.0" text-anchor="middle" font-size="10" fill="#1A1A1A">0 h</text>
+  <text x="122.0" y="266.0" text-anchor="middle" font-size="10" fill="#1A1A1A">4 h</text>
+  <text x="188.0" y="266.0" text-anchor="middle" font-size="10" fill="#1A1A1A">8 h</text>
+  <text x="254.0" y="266.0" text-anchor="middle" font-size="10" fill="#1A1A1A">12 h</text>
+  <text x="320.0" y="266.0" text-anchor="middle" font-size="10" fill="#1A1A1A">16 h</text>
+  <text x="386.0" y="266.0" text-anchor="middle" font-size="10" fill="#1A1A1A">20 h</text>
+  <text x="452.0" y="266.0" text-anchor="middle" font-size="10" fill="#1A1A1A">24 h</text>
+  <text x="254.0" y="292" text-anchor="middle" font-size="10.5" fill="#555555">Hours since fever onset</text>
+</svg>

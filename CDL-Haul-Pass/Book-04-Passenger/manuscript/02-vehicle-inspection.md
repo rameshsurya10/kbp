@@ -51,8 +51,8 @@ C. Only the brakes
 D. Only the tires
 
 **Q2.** The emergency-exit warning buzzer should sound when:
-A. The engine overheats
-B. An emergency exit is opened with the ignition on
+A. An emergency exit is opened with the ignition on
+B. The engine overheats
 C. The bus is refueled
 D. A passenger sits down
 
@@ -64,20 +64,20 @@ D. Folded against the wall
 
 **Q4.** Signaling devices on a bus are the:
 A. Headlights
-B. Passenger stop-request buzzers or cords
+B. Tire pressure monitors
 C. Engine gauges
-D. Tire pressure monitors
+D. Passenger stop-request buzzers or cords
 
 **Q5.** Stepwells and aisles must be:
 A. Carpeted
-B. Clear of obstructions, with treads in good shape
+B. Filled with baggage
 C. Painted yellow
-D. Filled with baggage
+D. Clear of obstructions, with treads in good shape
 
 **Q6.** If the inspection finds a serious brake defect, the driver should:
 A. Drive carefully anyway
-B. Not drive the bus until it is repaired
-C. Carry fewer passengers
+B. Carry fewer passengers
+C. Not drive the bus until it is repaired
 D. Drive only on side streets
 
 **Q7.** Which of these is a passenger-specific inspection item?
@@ -88,14 +88,14 @@ D. The paint color
 
 **Q8.** Handholds and railings should be checked because they:
 A. Hold up the roof
-B. Help riders steady themselves and must be secure
+B. Control the brakes
 C. Store baggage
-D. Control the brakes
+D. Help riders steady themselves and must be secure
 
 **Q9.** Access doors and panels (engine, battery, fuel) should be:
 A. Left open for cooling
-B. Closed and latched before driving
-C. Removed
+B. Removed
+C. Closed and latched before driving
 D. Taped shut
 
 **Q10.** Why are the passenger items the focus of the P test?
@@ -105,15 +105,15 @@ C. They are easier to check
 D. They never fail
 
 **Q11.** Every emergency exit must:
-A. Be welded shut for safety
-B. Open, close, and latch properly
+A. Open, close, and latch properly
+B. Be welded shut for safety
 C. Be blocked by a seat
 D. Stay open while driving
 
 **Q12.** A bus with a defective signaling device should:
 A. Carry passengers normally
-B. Not be driven with passengers until repaired
-C. Be driven only at night
+B. Be driven only at night
+C. Not be driven with passengers until repaired
 D. Have the device removed
 
 **Q13.** Interior and emergency lighting should be:
@@ -124,53 +124,53 @@ D. Covered
 
 **Q14.** "Doors, exits, seats, signals, steps, lights" helps you remember:
 A. The braking method
-B. The passenger-specific inspection items
-C. The standee line
+B. The standee line
+C. The passenger-specific inspection items
 D. The drawbridge rule
 
 **Q15.** Mirrors on a bus should be:
-A. Removed for charter trips
-B. Clean and properly adjusted
+A. Clean and properly adjusted
+B. Removed for charter trips
 C. Tinted dark
 D. Folded in
 
 **Q16.** The rule when a safety defect is found is:
 A. Fix it next week
-B. Do not drive until it is repaired
+B. Ignore it if minor
 C. Drive with fewer riders
-D. Ignore it if minor
+D. Do not drive until it is repaired
 
 **Q17.** Service and entry doors should:
 A. Stick slightly for safety
-B. Open, close, and seal smoothly and securely
+B. Only open from outside
 C. Be propped open
-D. Only open from outside
+D. Open, close, and seal smoothly and securely
 
 **Q18.** Which item is most-asked on the P test?
-A. The cup holders
-B. The emergency exits and their warning buzzer
+A. The emergency exits and their warning buzzer
+B. The cup holders
 C. The seat fabric
 D. The wheel covers
 
 ### Answer Key — Chapter 2
 
 **Q1: B** — The inspection is the normal CDL pre-trip plus passenger-specific items. (See 2.1)
-**Q2: B** — The buzzer sounds when an emergency exit is opened with the ignition on. (See 2.2)
+**Q2: A** — The buzzer sounds when an emergency exit is opened with the ignition on. (See 2.2)
 **Q3: B** — Seats must be securely fastened with unbroken frames. (See 2.2)
-**Q4: B** — Signaling devices are the passenger stop-request buzzers or cords. (See 2.2)
-**Q5: B** — Stepwells and aisles must be clear with treads in good shape. (See 2.2)
-**Q6: B** — A serious safety defect means don't drive until repaired. (See 2.3)
+**Q4: D** — Signaling devices are the passenger stop-request buzzers or cords. (See 2.2)
+**Q5: D** — Stepwells and aisles must be clear with treads in good shape. (See 2.2)
+**Q6: C** — A serious safety defect means don't drive until repaired. (See 2.3)
 **Q7: A** — The emergency exits are a passenger-specific item. (See 2.2)
-**Q8: B** — Handholds and railings help riders steady themselves and must be secure. (See 2.2)
-**Q9: B** — Access doors and panels must be closed and latched before driving. (See 2.2)
+**Q8: D** — Handholds and railings help riders steady themselves and must be secure. (See 2.2)
+**Q9: C** — Access doors and panels must be closed and latched before driving. (See 2.2)
 **Q10: B** — The passenger items protect riders specifically. (See 2.1)
-**Q11: B** — Every emergency exit must open, close, and latch. (See 2.2)
-**Q12: B** — Don't carry passengers with a defective signaling device until repaired. (See 2.3)
+**Q11: A** — Every emergency exit must open, close, and latch. (See 2.2)
+**Q12: C** — Don't carry passengers with a defective signaling device until repaired. (See 2.3)
 **Q13: B** — Interior and emergency lighting must be working. (See 2.2)
-**Q14: B** — That phrase lists the passenger-specific inspection items. (See 2.2)
-**Q15: B** — Mirrors must be clean and properly adjusted. (See 2.2)
-**Q16: B** — A safety defect means do not drive until repaired. (See 2.3)
-**Q17: B** — Doors should open, close, and seal smoothly and securely. (See 2.2)
-**Q18: B** — The emergency exits and their warning buzzer are the most-asked. (See 2.2)
+**Q14: C** — That phrase lists the passenger-specific inspection items. (See 2.2)
+**Q15: A** — Mirrors must be clean and properly adjusted. (See 2.2)
+**Q16: D** — A safety defect means do not drive until repaired. (See 2.3)
+**Q17: D** — Doors should open, close, and seal smoothly and securely. (See 2.2)
+**Q18: A** — The emergency exits and their warning buzzer are the most-asked. (See 2.2)
 
 \newpage

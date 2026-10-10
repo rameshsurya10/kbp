@@ -14,6 +14,14 @@ each). Sequence shuffled by construction (not a rotational A-B-C-D cycle); no
 same-letter adjacency anywhere (longest run = 1).
 Full sequence (Q1-Q20): B,D,A,C,B,A,D,C,A,B,D,C,B,A,D,C,A,D,B,C
 Comment stripped at build.
+
+2026-09-24 count-overclaim fix (whole-book: 535 -> 605 unique MCQ items + 65
+flashcards = 670 unique practice items, 0 verbatim duplicate stems, so the cover's
+"600 Practice Items" is now met on unique MCQ items alone). This file: Q5, Q17 and Q18 rewritten (each was a verbatim duplicate of an earlier chapter's stem); key letters B, A, D preserved.
+Every item written in this pass is either a Practice-Clause-Set item (invented content,
+exempt from per BOOK3-DRAFTING-CONVENTIONS.md) or a navigation-method item
+asserting no real clause, table, figure, annex or edition — so no new tag was
+created and no real code text or paraphrase was introduced.
 -->
 
 \newpage
@@ -61,12 +69,13 @@ B. Subsection 5.4, Essential Variables
 C. Subsection 6.2, Single Qualification 
 D. Subsection 12.6, Qualification of Welding Equipment and Operators
 
-**Q5.** A scenario describes an automatic, filler-free process such as flash-butt
-welding and asks where its essential variables are located. Which subsection is correct?
-A. Subsection 5.4, Essential Variables
-B. Subsection 13.5, Essential Variables 
-C. Subsection 12.5, Essential Variables
-D. Subsection 6.6, Nondestructive Testing
+**Q5.** A candidate has confirmed which qualification section governs a named process
+but still has to reach that section's essential variables. What is the fastest reliable
+next move?
+A. Search the index a second time under the process name
+B. Read down that section's own subsection headings and stop on the one whose title names essential variables
+C. Go back to the table of contents and restart the lookup from the top
+D. Read the section straight through until the phrase appears
 
 **Q6.** A candidate needs the maximum hardness value permitted on a qualified repair
 weld. Which table is correct?
@@ -148,19 +157,20 @@ B. The standard criteria section only applies to repair welds, never girth welds
 C. The scenario has already established the prerequisites for the alternative annex, so defaulting to the standard criteria skips the branch the scenario points to 
 D. This default is only wrong for mechanized welding
 
-**Q17.** (Practice Clause Set) A candidate needs the minimum preheat condition before
-starting a standard groove weld on a stated thickness. Which location is correct?
-A. Table 4.2, Section 4
-B. Table 6.1, Section 6
-C. Subsection 4.5
-D. Annex I
+**Q17.** (Practice Clause Set) The most crack-sensitive of the Practice Clause Set's
+three base metal groups is specified for a 3/4 in plate. What minimum preheat does
+Table 4.2 return for that combination?
+A. 250°F (121°C)
+B. 175°F (79°C)
+C. 325°F (163°C)
+D. No preheat beyond the minimum ambient temperature
 
-**Q18.** (Practice Clause Set) A candidate wants a non-binding sample inspection report
-form for reference only. Which location is correct, and what category is it?
-A. Subsection 4.5, binding
-B. Table 6.1, binding
-C. Annex N, normative
-D. Annex I, informative
+**Q18.** (Practice Clause Set) A radiograph has been shot on a coupon welded solely to
+qualify a welder. Which subsection of Section 6 applies, and why?
+A. Subsection 6.3, because every radiograph is judged against the production-weld criteria
+B. Table 6.1, because visual criteria govern every examination method
+C. Either 6.3 or 6.4, since the two are interchangeable
+D. Subsection 6.4, because the coupon is a qualification test weld rather than a production weld
 
 **Q19.** A candidate is looking for the guided-bend test jig drawing but instead opens
 the test-specimen-location drawing, since both sit in the same general
@@ -185,7 +195,7 @@ D. Use whichever numbering a fellow candidate mentions verbally, without checkin
 **Q2: D** — Section 3 (Terms, Definitions, Acronyms, and Abbreviations) is the dedicated definitions/acronyms section.
 **Q3: A** — Section 4 (Specifications) covers baseline equipment/material requirements before qualification work begins.
 **Q4: C** — Subsection 6.2 (Single Qualification) covers a welder qualifying one specific combination.
-**Q5: B** — Subsection 13.5 houses essential variables for an automatic, filler-free procedure.
+**Q5: B** — Once the governing section is confirmed, its own subsection headings reach the target faster than a second index search or a full read-through.
 **Q6: A** — Table 6, inside Section 10, gives the maximum hardness value for a qualified repair weld.
 **Q7: D** — Table 1 (Filler Metal Groups) confirms base metal/filler metal compatibility.
 **Q8: C** — Section 11 (Procedures for NDT) covers how an NDE method is technically performed, separate from Section 9's values.
@@ -197,8 +207,8 @@ D. Use whichever numbering a fellow candidate mentions verbally, without checkin
 **Q14: A** — The prep sheet likely reflects an earlier edition's numbering; confirm the section title against the current copy's table of contents.
 **Q15: D** — A named mechanized process routes to Section 12 rather than Section 5.
 **Q16: C** — The scenario has already established the alternative annex's prerequisites, so defaulting to the standard criteria skips the branch the scenario points to.
-**Q17: A** — (Practice Clause Set) The minimum preheat table is Table 4.2, Section 4.
-**Q18: D** — (Practice Clause Set) The sample inspection report form is in Annex I, informative — reference only, not binding.
+**Q17: A** — (Practice Clause Set) Group III crossed with the “over 1/2 in to 1 in” thickness column gives 250°F (121°C).
+**Q18: D** — (Practice Clause Set) Section 6 splits its RT criteria by weld purpose: 6.3 covers a production weld and 6.4 covers a qualification test weld, and the two are not interchangeable.
 **Q19: B** — Confirming the exact figure title before relying on it is the correct approach when two figures sit in the same neighborhood.
 **Q20: C** — Confirming the section skeleton against the exact code copy's own table of contents, every time, is the safest defense against the edition-numbering trap.
 

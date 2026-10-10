@@ -4,147 +4,147 @@
 
 Twenty questions that mix every topic the way the real test does — no warning which chapter a question comes from. Treat it like the real thing: sit down, work straight through, and answer each one before you look at the key. **You need 16 of 20 right to pass (80%).** Circle every miss and run it back through the chapter it points to.
 
-**Q1.** The Passenger endorsement covers vehicles such as:
-A. Only school buses
-B. Transit buses, motorcoaches, and charter buses
-C. Only tank trucks
-D. Only farm equipment
+**Q1.** Holding the P endorsement is required before a driver can add:
+A. School Bus (S)
+B. Hazmat (H)
+C. Tanker (N)
+D. Doubles/Triples (T)
 
 **Q2.** The Passenger written test is in what format?
-A. True or false
-B. Multiple choice with four options
+A. Multiple choice with four options
+B. True or false
 C. Short written answers
 D. Spoken to an examiner
 
-**Q3.** Signaling devices on a bus are the:
-A. Headlights
-B. Passenger stop-request buzzers or cords
-C. Engine gauges
-D. Tire monitors
+**Q3.** A stop-request cord that does not work is:
+A. A defect that must be fixed before the bus carries riders
+B. Ignored until the next service
+C. Repaired by the riders
+D. Normal wear
 
 **Q4.** Every emergency exit on a bus must:
 A. Be welded shut for safety
-B. Open, close, and latch properly
-C. Stay open while driving
+B. Stay open while driving
+C. Open, close, and latch properly
 D. Be blocked by a seat
 
-**Q5.** Bus seats should be:
-A. Loose so they can be moved
-B. Securely fastened to the floor, frames not broken
-C. Removed for cleaning
-D. Folded against the wall
+**Q5.** During the pre-trip, a bus seat that is not fastened securely to the floor should be:
+A. Left as it is
+B. Used only by children
+C. Removed by the driver
+D. Reported and repaired
 
-**Q6.** Before the bus starts moving, standees must be:
-A. Seated only
-B. Behind the standee line
-C. Near the front door
-D. Holding the fare box
+**Q6.** The standee line exists so that riders do not stand:
+A. Near the rear door
+B. Ahead of the rear of the driver's seat
+C. In the aisle at all
+D. Near the exits
 
-**Q7.** Baggage and cargo must never:
-A. Be placed in the luggage bay
-B. Block an aisle or emergency exit
-C. Carry a name tag
-D. Weigh under 50 pounds
+**Q7.** Cargo carried in the passenger area must not fall and:
+A. Get dirty
+B. Injure a rider
+C. Block the fare box
+D. Shift the load
 
-**Q8.** Explosives in the space where people sit are:
-A. Always allowed
-B. Forbidden, except small-arms ammunition
-C. Allowed up to 500 pounds
-D. Allowed if labeled
+**Q8.** Division 2.3 poison gas may be carried on a bus:
+A. Up to 100 pounds
+B. Up to 500 pounds
+C. Not at all
+D. Only if it is labeled
 
-**Q9.** "500 total, 100 per class" refers to:
-A. Passenger capacity
-B. The hazardous materials limits on a bus
-C. Baggage weight
-D. The standee line
+**Q9.** Adding up every allowed hazardous material aboard, a bus may not exceed:
+A. 100 pounds
+B. 250 pounds
+C. 500 pounds
+D. 1,000 pounds
 
-**Q10.** Stops should be announced:
-A. Only at the final stop
-B. Clearly and early, so riders have time to get ready
-C. After the bus has stopped
-D. Only if a rider asks
+**Q10.** A rider who knows a stop is coming can:
+A. Pay later
+B. Stand ahead of the line
+C. Open the door
+D. Get ready while still seated
 
-**Q11.** Watching riders get on and off helps prevent:
-A. Engine trouble
-B. Falls and door injuries
-C. Flat tires
-D. Fuel waste
+**Q11.** The driver should watch riders:
+A. Inside the bus and as they get on and off
+B. Only while they board
+C. Only at the last stop
+D. Only when the bus is full
 
-**Q12.** You should never put a disruptive rider off the bus:
-A. At a scheduled stop
-B. In an unsafe place
-C. At a transit center
-D. In a well-lit area
+**Q12.** A well-lit place where a rider can get help is:
+A. A poor choice
+B. An acceptable place to discharge a disruptive rider
+C. Required for every stop
+D. For school buses only
 
-**Q13.** After stopping at a railroad crossing, the driver should:
-A. Cross right away
-B. Look and listen in both directions for a train
-C. Honk and go
-D. Turn off the engine
+**Q13.** A bus stopped at a railroad crossing proceeds:
+A. As soon as the engine is warm
+B. When a horn sounds
+C. After thirty seconds
+D. Only when the driver is sure it is safe
 
-**Q14.** At which crossing may a bus proceed without stopping?
-A. One with a green traffic signal
-B. Every crossing
-C. One with no signs at all
-D. One out in the country
+**Q14.** A crossing marked with a sign as abandoned is:
+A. Always a required stop
+B. Treated as a drawbridge
+C. Closed to all traffic
+D. A crossing a bus may pass without stopping
 
-**Q15.** Before crossing a drawbridge, the driver must be sure the draw is:
-A. Partly open
-B. Completely closed
-C. Freshly painted
-D. Lit at night
+**Q15.** A driver who cannot tell whether the draw is fully closed should:
+A. Cross slowly
+B. Not cross until certain the draw is completely closed
+C. Sound the horn and cross
+D. Back away and turn around
 
-**Q16.** While the bus is moving, the driver should:
-A. Chat with riders to be friendly
-B. Avoid talking to passengers or other distractions
-C. Read the route map
-D. Use a phone
+**Q16.** Anything that takes the driver's attention off the road and traffic is:
+A. Fine on a straight road
+B. A distraction to avoid while driving
+C. Required
+D. Allowed at low speed
 
-**Q17.** If the ABS fails, the driver:
-A. Loses all braking
-B. Still has normal brakes
-C. Must stop and not move
-D. Can only use the parking brake
+**Q17.** A bus whose ABS lamp stays on after start-up:
+A. Has an ABS fault that should be repaired
+B. Has lost all braking
+C. Cannot be steered
+D. Is low on fuel
 
-**Q18.** An interstate bus driver must complete a written inspection report:
-A. Only after a crash
-B. For each bus, noting any safety defect
-C. Only if the bus breaks down
-D. Never
+**Q18.** The written inspection report an interstate driver files covers:
+A. Only the tires
+B. Only the first bus of the day
+C. Each bus the driver drove
+D. Only rented buses
 
-**Q19.** Labeled radioactive material in the space where people sit is:
-A. Allowed up to 100 pounds
-B. Forbidden
-C. Allowed if shielded
-D. Allowed on charters
+**Q19.** Labeled radioactive material may not ride:
+A. In the luggage bay
+B. Anywhere on any vehicle
+C. In the space where people sit
+D. On a charter bus only
 
-**Q20.** A yellow ABS warning lamp means:
-A. The fuel is low
-B. The ABS has a fault and should be serviced
-C. The doors are open
-D. A passenger pressed the buzzer
+**Q20.** Driving faster because the bus has ABS is:
+A. Safe
+B. Required
+C. Allowed on highways
+D. Wrong — ABS does not let you drive faster
 
 ### Answer Key — Practice Test 2
 
-**Q1: B** — P covers transit buses, motorcoaches, and charter buses. (See 1.1)
-**Q2: B** — The test is multiple choice with four options. (See 1.2)
-**Q3: B** — Signaling devices are the passenger stop-request buzzers or cords. (See 2.2)
-**Q4: B** — Every emergency exit must open, close, and latch. (See 2.2)
-**Q5: B** — Seats must be securely fastened with unbroken frames. (See 2.2)
-**Q6: B** — Standees must be behind the standee line before the bus moves. (See 3.1)
-**Q7: B** — Baggage and cargo must never block an aisle or emergency exit. (See 3.2)
-**Q8: B** — Explosives in the rider space are forbidden, except small-arms ammunition. (See 3.3)
-**Q9: B** — "500 total, 100 per class" are the hazmat limits on a bus. (See 3.3)
-**Q10: B** — Announce stops clearly and early so riders can get ready. (See 4.1)
-**Q11: B** — Watching riders board and exit prevents falls and door injuries. (See 4.1)
-**Q12: B** — Never put a disruptive rider off in an unsafe place. (See 4.3)
-**Q13: B** — Look and listen in both directions for a train. (See 5.1)
-**Q14: A** — A crossing with a green traffic signal may be crossed without stopping, with care. (See 5.1)
+**Q1: A** — P comes before S: you can't hold School Bus without Passenger. (See 1.3)
+**Q2: A** — The test is multiple choice with four options. (See 1.2)
+**Q3: A** — A defective signaling device keeps the bus parked until it is repaired. (See 2.3)
+**Q4: C** — Every emergency exit must open, close, and latch. (See 2.2)
+**Q5: D** — Seats must be securely fastened to the floor; report and repair any that are not. (See 2.2)
+**Q6: B** — No rider may stand forward of the rear of the driver's seat. (See 3.1)
+**Q7: B** — Secure cargo so it cannot fall on or injure riders. (See 3.2)
+**Q8: C** — Division 2.3 poison gas is forbidden on a bus. (See 3.3)
+**Q9: C** — The total allowed hazardous materials is no more than 500 pounds. (See 3.3)
+**Q10: D** — Early announcements let riders get ready while they are still seated. (See 4.1)
+**Q11: A** — Watch your riders inside the bus and as they get on and off. (See 4.1)
+**Q12: B** — Discharge a disruptive rider at a scheduled stop or another safe, well-lit place. (See 4.3)
+**Q13: D** — Cross only when you are sure it is clear. (See 5.1)
+**Q14: D** — An abandoned crossing marked with a sign does not require a stop. (See 5.1)
 **Q15: B** — Be sure the draw is completely closed before crossing. (See 5.2)
-**Q16: B** — Avoid talking to passengers or other distractions while driving. (See 6.1)
-**Q17: B** — If ABS fails, you still have normal brakes. (See 6.2)
-**Q18: B** — An interstate driver completes a written report for each bus, noting safety defects. (See 5.3)
-**Q19: B** — Labeled radioactive material in the rider space is forbidden. (See 3.3)
-**Q20: B** — A yellow ABS lamp means the ABS has a fault and should be serviced. (See 6.2)
+**Q16: B** — Keep your attention on the road and traffic, not on distractions. (See 6.1)
+**Q17: A** — A lamp that stays on means the ABS has a fault and should be serviced. (See 6.2)
+**Q18: C** — The report is completed for each bus driven. (See 5.3)
+**Q19: C** — Labeled radioactive material is forbidden in the space where people sit. (See 3.3)
+**Q20: D** — ABS does not let you drive faster, follow closer, or brake less carefully. (See 6.2)
 
 \newpage

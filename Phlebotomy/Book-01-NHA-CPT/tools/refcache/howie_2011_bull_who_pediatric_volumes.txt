@@ -1,0 +1,235 @@
+https://pmc.ncbi.nlm.nih.gov/articles/PMC3040020/	fetched 2026-10-08
+Bull World Health Organ. 2010 Sep 10;89(1):46–53. doi: 10.2471/BLT.10.080010
+Show available content in
+English
+Arabic
+French
+Spanish
+Russian
+Chinese
+Blood sample volumes in child health research: review of safe limits
+Stephen RC Howie a,✉
+Author information
+Article notes
+Copyright and License information
+PMCID: PMC3040020  PMID: 21346890
+Abstract
+Objective
+
+To determine paediatric blood sample volume limits that are consistent with physiological “minimal risk.”
+
+Methods
+
+A literature review was performed to search for evidence concerning the adverse effects of blood sampling in children and for guidelines on sampling volume in paediatric research. The search included Medline, EMBASE, other web-based and non-web-based sources and the bibliographies of the sources identified. Experts were also consulted.
+
+Findings
+
+Five studies and nine guidelines were identified. Existing guidelines specify paediatric blood sample volume limits ranging from 1% to 5% of total blood volume (TBV) over 24 hours and up to 10% of TBV over 8 weeks. The evidence available is limited and includes findings from non-randomized studies showing a minimal risk with one-off sampling of up to 5% of TBV.
+
+Conclusion
+
+The evidence available is consistent with the conclusion that all identified guidelines are within the limits of “minimal risk.” However, more and better evidence is required to draw firmer conclusions. Researchers and institutional review boards need to take into account the total sampling volume needed for both clinical care and research rather than for each alone. The child’s general state of health should be considered and extra caution should be observed particularly with children whose illness can deplete blood volume or haemoglobin or hinder their replenishment. Local policies must also address the appropriateness and local acceptability of collection procedures and of the blood volumes drawn.
+
+Introduction
+
+Safeguarding the interests of research participants is an ethical imperative that is conveyed in all accepted research guidelines and standards, and most prominently in the Declaration of Helsinki.1 Because children are vulnerable, we have a special obligation to ensure their safety when they become research subjects. Blood sampling in children who participate in medical research is an issue of concern to parents, researchers and research ethics committees alike.
+
+The Gambia Government–Medical Research Council Joint Ethics Committee, a long-established entity2 of which the author is a member, frequently discusses blood sample volumes when considering research projects for approval. The committee decided to reassess its policy on safe limits for paediatric blood samples and asked the author to review the subject to assist its deliberations.
+
+The concept of “minimal risk” is useful for the protection of children who take part in clinical research and was the guiding principle for the review. A full discussion of minimal risk, which figures prominently in research regulation in the United States of America,3 is beyond the scope of this paper, but it is defined, in essence, as a low risk outweighed or balanced by potential benefits to the individual, society or both. Regulation in the United States, as elsewhere, recognizes that in certain situations consideration should be given to research that carries a greater than minimal risk to the participant, but stronger justification would be required in terms of the resulting benefit and far more stringent case-by-case assessment by the responsible ethics committee or institutional review board.
+
+The objective of this review is to determine paediatric blood sample volume limits that are consistent with physiological “minimal risk.” The review does not address other considerations that might influence local policy in this area, such as volume acceptability (to parents and society, for instance) or the most appropriate means of collecting blood samples.
+
+Methods
+
+Data for this review were identified by searching Medline, EMBASE, the Cochrane Library,4 Clinical Evidence,5 BloodMed,6 the web sites of the American Academy of Paediatrics7 and the Royal College of Paediatrics and Child Health,8 Google,9 paediatric texts (Nelson,10 Rudolph11) and the reference lists of relevant articles for all the literature published up to September 2009 on safe blood draw volume limits in persons less than 18 years of age (the United Nations definition of a child). The Medline search was undertaken in two parts: (i) To identify the literature on the adverse effects of blood sampling, the following search strategy and terms were used: (blood specimen collection) AND (infant OR child, preschool OR child OR adolescent OR paediatrics) AND (anaemia OR adverse effect); (ii) to identify the literature on recommendations for blood sampling in clinical research, the following search strategy and terms were used: (blood specimen collection) AND (infant OR child, preschool OR child OR adolescent OR paediatrics) AND (guidelines OR practice guidelines). A similar strategy was followed for the EMBASE search using equivalent EMTREE terms. No language restrictions were placed on the Medline and EMBASE searches. The titles and abstracts of the references returned by these searches were screened and the full manuscripts of all references relevant to the review question were obtained.
+
+The review was originally undertaken in October 2006 and updated in August and September 2009. In addition, on 17 October 2006 a draft of the review report was sent to 32 health professionals with relevant expertise, both within and outside the Medical Research Council’s Gambian unit. Feedback was received from 14 of them and the report was revised accordingly.
+
+Ethics approval: approval to undertake and publish this review was granted by the Gambia Government–Medical Research Council Joint Ethics Committee (L2009.E10).
+
+Results
+
+The references identified through the literature search are shown in Table 1. No review of the evidence surrounding the question of safe blood sampling volume limits was identified in Medline, the Cochrane Library or any other source. Several relevant sources addressing the underlying physiology and pathology of the effects of blood sampling were identified, together with several guidelines that are summarized in Table 2. The data collected are presented in sections on basic physiology and pathology, the empirical evidence available and existing guidelines. Key recommendations are provided in Box 1.
+
+Table 1. References identified in literature review of blood volume sample safety limits in paediatric clinical research.
+Source Total Relevant references
+
+No. Citation
+Medline searcha 179 3 Madsen et al. 200012
+Testa et al. 200613
+Broder-Fingert et al. 200914
+Medline searchb 58 2 Cole et al. 200615
+Broder-Fingert et al. 200914
+EMBASE searcha 325 1 Hack et al. 200816
+EMBASE searchb 62 0 –
+Otherc NA 13 US Department of Health and Human Services17
+Pearson et al. 200318
+Gibson et al. 200419
+Cable et al. 200220
+Schwartz et al. 200021
+USC-LA Children’s Hospital22
+Wayne State University23
+Partners Human Research Committee24
+University of California Davis25
+Duke University26
+KEMRI–Wellcome Trust Research Programme, Kilifi, Kenyad
+Gambia Government–MRC Joint Ethics Committee27
+Kauffman 200028
+Open in a new tab
+
+MRC, Medical Research Council; NA, not available.
+
+a For adverse effects of blood sampling in children.
+
+b For guidelines and policies for blood sampling in paediatric research.
+
+c Cochrane Library; Clinical Evidence; American Academy of Paediatrics; Royal College of Paediatrics and Child Health; Google; BloodMed; paediatrics textbooks (Nelson, Rudolph); review of bibliographies; expert consultation.
+
+d Provided by the KEMRI–Wellcome Trust Research Programme, Kilifi, Kenya, October 2006 with an updated version provided to the author in August 2009.
+
+Table 2. Policies and recommendations on safe blood sample volume limits for paediatric clinical research as identified through a review of the literature.
+Institution/Body Maximum volume allowed for a single draw
+Maximum cumulative draw volume allowed
+% of TBV ml/kg
+Toronto Hospital for Sick Children Research Ethics Board29 5 3.75–4.0a 5% of TBV within 3 months
+USC/LA Children’s Hospital22 2.5–2.7 (within 24 hour)a 2 4 ml/kg within 30 days
+Wayne State University23 1 0.8 10% of TBV or 8 ml/kg within 8 weeks
+Partners Human Research Committee24 3.6–3.9a < 3 < 3 ml/kg within 8 weeks
+University of California Davis25 2.5
+Note: Minimum blood Hb required at time of blood draw, 7 g/dl (9–10 g/dl if cardiorespiratory compromise present) 2a 5% of TBV within 30 days
+Duke University26 For expedited IRB approval 3 ml/kg or 50 ml total (whichever is less) over 8 weeks
+2.5a
+(for review by convened IRB; note: special precautions and justification required for more than this limit) 2, up to 200 ml total 7 ml/kg over 8 weeks (up to 5 draws of 7 ml/kg per year)
+KEMRI–Wellcome Trust Research Programme, Kilifi, Kenyab 1.9–2.3a
+(2005 guideline for total volume drawn) 1.7–2.4 Not stated
+1.3a
+(2008 guideline for volume drawn for research purposes in addition to volume needed for routine care) 1 5 ml/kg within 8 weeks
+US Dept of Health and Human Services, Office for Human Research Protections17 3.8a 3, up to 50 ml total 3 ml/kg, up to 50 ml total within 8 weeks
+Kauffman 200028 3.0 2.4a Not stated
+Gambia Government–MRC Joint Ethics Committee27 Range: 2.4 (e.g.1-kg infant) to 0.3 (e.g. 20-kg 4-year-old or 30-kg 9-year-old)a 2, up to max 5 ml (age 0–4 yr); 10 ml (age 5–9 yr); 15 ml (age 10–14 yr); 30 ml (age ≥ 15 yr) Within 3 months same as for one draw, “usually”
+Open in a new tab
+
+Hb, haemoglobin; IRB, institutional review board; ml/kg, millilitres per kilogram of body weight; MRC, Medical Research Council; TBV, total blood volume.
+
+a Calculated on the basis of a TBV of 75–80 ml/kg (in neonates, 100 ml/kg). Non-italicised content is quoted directly from the sources.
+
+b Provided by the KEMRI–Wellcome Trust Research Programme, Kilifi, Kenya, in October 2006 with an updated version provided to the author in August 2009. These are local practice guidelines reflecting the latest recommendations of this institution.
+
+Box 1. Key recommendations regarding blood sampling in children involved in clinical research.
+
+Existing guidelines for blood sample volume limits (ranging from 1–5% of total blood volume within 24 hours and up to 10% of total blood volume over 8 weeks) are consistent with the limited evidence available on “minimal risk” to children.
+
+Lower limits for sick children are advisable, and a maximum of 3 ml/kg post-neonatally within 24 hours (3.8% of total blood volume), in line with United States policy, seems to be a reasonable guideline, although each study must be judged on its own merits and greater caution may be needed in children with illnesses that impair the replenishment of blood volume or haemoglobin.
+
+The blood volumes needed for clinical care and research should be carefully assessed and a clear justification should be provided to institutional review boards and ethics committees, which they can then assess and monitor.
+
+Effective coordination of clinical and research activities is needed to minimize the burden to the child.
+
+Collection procedures should minimize discomfort for the child as much as practically possible.
+
+Blood collection volumes and procedures should be acceptable to the community in which the research is conducted.
+
+More research on the impact of blood sampling is needed to better assess appropriate blood volume limits in particular patient groups.
+
+Basic physiology and pathology
+Total blood volume
+
+A person’s total blood volume (TBV) is related to body weight. The TBV of a child is around 75–80 ml/kg and is higher in the neonatal period (from 85 ml/kg it rises to a peak of 105 ml/kg by the end of the first month and then drops progressively over ensuing months).18 Thus, the TBV of a 3.5-kg 2-week-old will be about 350 ml while that of a 10-kg 15-month-old will be about 800 ml.
+
+Impact of blood sampling on the circulation
+
+A large acute loss of blood volume may compromise the circulation, though the blood volumes required for this to occur are generally much higher than those taken in child health research. According to the British Committee for Standards in Haematology Transfusion Task Force Guidelines for Transfusion,19 in children having blood collected for possible future autologous transfusion it is safe to draw up to 12% of TBV (around 10 ml/kg) at each donation, provided the child is in a stable condition and has a normal blood haemoglobin (Hb) level.
+
+Replenishing lost red cells and Hb
+
+Red cells are usually replenished fairly rapidly, since the marrow can acutely double or triple its usual red cell replacement rate of 1% per day if necessary.30,31 In patients with iron deficiency anaemia, blood Hb rises by up to 0.2–0.3 g/dl per day in adults on iron supplements31,32 and possibly higher in children who have received iron supplements for a few days.21 In a study of girls with central precocious puberty, Hb levels had recovered after 3 months of iron supplementation following a maximum draw of 12% of TBV, though how quickly recovery was achieved within those 3 months is not known.14 Slower red cell replenishment is seen in patients with aplastic anaemia, renal failure and a variety of chronic conditions in which erythropoiesis is inhibited.33
+
+Empirical evidence
+Impact of blood sampling on Hb in children
+
+Two studies that attempted to measure the impact of blood sampling for research in children were identified. The first was a retrospective review of 11 children (aged 1–19 years) undergoing chemotherapy.15 In a single chemotherapy cycle (out of a total of six cycles given to each patient), between 1% and 15% of TBV was drawn for research purposes over a 3-day period, in addition to the blood samples needed for clinical care. The differences between pre-treatment Hb level and the lowest Hb level after treatment during “research” and “non-research” cycles were compared. The data were inconclusive. Overall Hb levels dropped by an additional 1.5 g/dl on average when research samples were taken, but unexpectedly no relationship was found between the change in Hb in an individual patient and the volume of blood drawn (as a percentage of TBV). The data showed that among children who lost around 5% or less of TBV over 3 days no meaningful change in Hb occurred (an average 0.1 g/dl increase, n = 9 children), while among those who lost well over 5% of TBV there was an appreciable drop in Hb (a drop of 2.75 g/dl on average, n = 2 children). These data need to be interpreted cautiously as the numbers were small and the study was open to confounders, such as differences in blood transfusion practice among physicians.
+
+The second study prospectively followed 34 girls aged 1.6 to 9.2 years who underwent repeated blood sampling as part of an intervention study for central precocious puberty in the United States.14 Participants had 6–10 ml/kg of blood (7.5–12.5% of TBV) drawn over a 24-hour period every 3 to 6 months for up to 3 years. After each blood draw patients were given an equivalent volume of normal saline intravenously plus 1–6 mg/kg daily of elemental iron for 6 weeks. At first sampling, the average acute drop in blood Hb was 1.2 g/dl, and the maximum drop was 2.3 g/dl. Subsequent pre-sampling Hb levels, measured every 3 months, averaged 12.5 g/dl and did not differ significantly from baseline levels. In the author’s view, the need for volume replacement and iron therapy along with the appreciable drop in Hb the participants experienced, albeit temporarily, places this volume of sampling in a category of greater than minimal risk. Nevertheless, the study provides direct evidence that supports the British Committee for Standards in Haematology Transfusion Task Force Guidelines for Transfusion policy in terms of the amount of blood that can be safely collected for autologous blood transfusion (10 ml/kg, or around 12.5% of TBV) and that is useful for ethics committees or institutional review boards attempting to quantify the risks and benefits associated with sampling in the “greater than minimal risk” category.
+
+Neonates are one group in which the impact of blood sampling on Hb levels is particularly concerning. Three studies in neonates that were indirectly relevant to the question posed in the review were identified. The first was a study from a developed country in which 99 very premature neonates (gestational age 24–32 weeks) had an average of 13.6 ml/kg of blood (equivalent to around 13% of TBV) drawn for testing during the first month after birth, and 19% of the 99 neonates received at least one blood transfusion.12 This study did not quantify the impact of blood sampling on Hb levels and did not attempt to separate the impact of blood loss through sampling from the effect of neonatal illness, but the findings do suggest that this level of sampling was often associated with the need for transfusion, which takes it out of the minimal risk category. This conclusion is consistent with the findings of a similar study of 253 premature infants (gestational age 25–32 weeks) that showed a strong correlation between blood sample volume and the need for transfusion.16 A median of 18 ml/kg (18% of TBV) of blood was taken and 53% of the infants required transfusion during their neonatal intensive care admission (median admission duration: 12 days; range: 0–135 days). A third study followed 50 very-low-birth-weight infants whose Hb was measured on admission and on day 8, along with the volume of blood taken for sampling.13 The average blood volume collected was 4.5% of TBV and the average drop in Hb was 3.4 g/dl (from a mean of 19.8 g/dl to 16.4 g/dl). A proportion of this drop would be expected to result from the physiological fall in Hb that is expected in the neonatal period, but the contribution of this was not assessed. However, multiple regression analysis (which included severity of illness and blood volume in the regression model, but not birth weight or gestational age) indicated that illness severity had a greater impact on the drop in Hb than blood sampling losses. The fact that blood sampling can exacerbate the effect of illness on Hb levels should be taken into account when determining appropriate blood sample volumes in sick children.
+
+Existing guidelines
+Indirect guidance from transfusion guidelines
+
+The British Committee for Standards in Haematology endorses the following formula for calculating the volume of packed red cells that should be given to a patient for a top-up transfusion:19
+
+Volume to transfuse = (desired Hb – actual Hb) × weight × 3
+
+where Hb is measured in g/dl and weight in kg. So for example, to raise the Hb from 6.5 g/dl to 7.5 g/dl in an anaemic 10-kg 18-month-old one would need to give 30 ml (3 ml/kg, or 4% of TBV) of packed red cells. Packed red cells have a Hb level around twice as high as a normal child’s blood (haematocrit 50–80% versus around 33–40%)20 so, conversely, the taking of 30 ml as a sample from a normal child would be presumed to drop the Hb by half as much as the giving of 30 ml of packed red cells would raise it (and the drop may be less than half as much if the child were anaemic given that the absolute loss of Hb would be less). Therefore a sample of 3 ml/kg (4% of TBV) taken on one occasion in the same 10-kg 18-month-old with a Hb of 7.5 g/dl would be expected to reduce the Hb to no less than 7.0 g/dl. This loss would normally be replenished within days.
+
+Existing policies on blood draw volumes in paediatric research
+
+Nine policies or guidelines directly relevant to this report were identified and their contents are summarized in Table 2, along with the Gambian Government–Medical Research Council Joint Ethics Committee policy.17,22–29 Overall the policies and guidelines identified specify blood volume limits between 1% and 5% of TBV on a single draw (or over 24 hours) and of up to 10% of TBV over 8 weeks.
+
+Discussion
+
+This review has shown that while several guidelines are available for reference, there is a limited amount of direct evidence on which to base them. It is apparent that safety guidelines should be based on the size of the child instead of on his or her age. Beyond this, the evidence concerning the impact of blood sampling on a child’s Hb or general well-being comes from specific contexts from which general guidelines should be cautiously drawn. Nevertheless, on the whole the available data are consistent with the conclusion that all guidelines for blood draw volumes identified in this review are within the limits of “minimal risk” to study participants. Notably, no reports of adverse events associated with the use of any of these guidelines were identified in the course of this review, although no data are available to indicate how well such guidelines are being followed. In any case, better evidence, based on larger numbers of study subjects, a wider range of study contexts and more robust study designs (randomized trials ideally), is clearly needed before firmer conclusions can be reached. Good studies conducted in important participant groups from which no data are currently available, such as children in resource-poor countries, would be particularly useful.
+
+While the literature search for this review was comprehensive, some relevant data may not have been identified, particularly in the grey literature. Such a limitation is potentially more important in an area such as this, which has a very small body of evidence.
+
+Ethics committees and institutional review boards should consider several factors when deciding how to apply general volume guidelines for blood sampling. A lower blood volume limit for sick children, i.e. children with either acute or chronic disease, is advisable, and a maximum of 3 ml/kg within 24 hours (3.8% of TBV) post-neonatally is in line with United States policy applying to instances where expedited institutional review board chair’s approval for a research project could be given.17 However, a more cautious approach will be needed in the presence of particular illnesses, such as those associated with a low blood Hb level or blood volume depletion. Renal failure, bone marrow dysfunction, a variety of chronic illnesses and certain treatments can inhibit erythropoiesis and shorten red cell survival, thereby reducing the body’s ability to replenish the blood taken through sampling. Chemotherapy is an example of such a treatment, which makes the data supplied by Cole and colleagues particularly relevant.15 Illnesses associated with depletion of blood volume and Hb, especially when this is rapid (such as severe malaria or disseminated intravascular coagulation from severe sepsis), also call for greater caution. Baseline anaemia itself requires caution, particularly if the Hb is very low or is associated with haemodynamic compromise. In settings where environmental factors such as endemic malaria or widespread iron deficiency tend to lower average Hb levels and may slow the recovery of Hb levels after sampling, these factors should also be taken into account.
+
+The limits discussed here are total blood sample volumes that include what is required for both clinical care and for research purposes exclusively. It is very important that an ethics committee or institutional review board have a full picture of the sampling demands that will be placed on a child in a particular study, including those for routine clinical care, to best determine what limits should be placed on volumes.
+
+To put these limits in perspective, most paediatric research that calls for blood sampling would not require blood volumes anywhere near the higher limits seen in the guidelines reviewed. Nonetheless, it is important to decide where to set the limits for minimal risk. Ethics committees and institutional review boards may consider approving studies involving larger volumes of blood than those associated with minimal risk, but only after fully weighing the risks and benefits and the well-being of the child participant. Pharmacokinetic research is an area with comparatively large sampling requirements and a dearth of paediatric data, partly because of the large sampling requirements. As the regulatory environment pushes sampling requirements further, sound paediatric data may become even scarcer, placing an onus on institutional review boards and regulators to walk a fine line between over-caution and under-caution.34,35
+
+One issue not addressed in this review but that should be addressed in local policies is the means by which blood is obtained, for instance, the acceptable number of needle pricks. Policy applied in this area may, in many studies, have a greater impact on a child’s overall well-being than the question of blood volume, to the point of restricting the blood volume obtainable to far less than is allowed by physically safe limits. Blood drawing by experienced phlebotomy staff and the use of local anaesthetic creams can make the experience less traumatic for the child. It is very important that the blood required for clinical care and for research be collected at the same time whenever possible to minimize discomfort for the child, and this requires effective coordination. In some settings communication between health-care and research staff may not be good and research samples may be taken without regard for the sample volumes already obtained for clinical care. It is up to researchers to show ethics committees and institutional review boards that systems are in place to ensure that the procedures followed and the combined blood volumes obtained are within the limits established by agreed guidelines. Having been satisfied on this point at the approval stage, ethics committees and institutional review boards can assess compliance by requiring that blood sampling be included in monitoring and progress reports on the study.
+
+Most policies identified by this review set blood drawing limits well below the boundaries of what is likely to represent “minimal risk,” and relaxing those limits might enhance the potential benefits of research for children overall. However, while good health policy takes account of physiology, it must also take account of acceptability within the population it serves. Data regarding the limits of physical safety can make an important contribution to locally-formulated policy but are not sufficient in isolation to determine that policy. The outcome of the policy reappraisal that prompted this review is an example of this. After the review, the Gambian ethics committee felt reassured that its policy on blood drawing was well within physically safe limits, based on the available evidence, but did not change its guideline except to allow requests for greater volumes to be judged on a case-by-case basis. A conservative guideline was deemed appropriate in a setting where much of the population does not consider blood a “renewable resource.”27 Responsible bodies should determine how to apply the available safety information in their local context in a manner that both protects the immediate well-being of children who participate in clinical research and also promotes the future well-being of all children.
+
+Acknowledgements
+
+I thank the Gambia Government–Medical Research Council Joint Ethics Committee for initiating this review and for appraising the report on which this paper is based. I am also grateful to others who reviewed the report or who provided additional information: Climent Casals, Bouke DeJong, Godwin Enwere, Brian Greenwood, Philip Hill, Ross Howie, Paul Knight, Kathryn Maitland, Jenny Mueller, Kim Mulholland, Onike Rodrigues, Martin Ota, Michael Walther, Hilton Whittle, and the KEMRI–Wellcome Trust Research Programme in Kilifi, Kenya. The responsibility for this review and its conclusions, including any errors, are the author’s.
+
+Funding:
+
+The UK Medical Research Council funded this study.
+
+Competing interests:
+
+None declared.
+
+References
+1.Declaration of Helsinki: ethical principles for medical research involving human subjects (2008 amendment). Ferney-Voltaire: World Medical Association; 1964 Available from: http://www.wma.net/en/30publications/10policies/b3/17c.pdf [accessed 22 September 2010].
+2.The ethics of research related to healthcare in developing countries. London: Nuffield Council on Bioethics; 2002. Available from: http://www.nuffieldbioethics.org/go/ourwork/developingcountries/publication_309.html [accessed 22 September 2010 ].
+3.Code of Federal Regulations. Title 45 “Public welfare”, Part 46 “Protection of human subjects” (revised 23 June 2005). Washington: United States Department of Health and Human Services; 2005. Available from: http://www.hhs.gov/ohrp/humansubjects/guidance/45cfr46.htm [accessed 22 September 2010]. [Google Scholar]
+4.The Cochrane Library [Internet]. Oxford: UK Cochrane Centre. Available from: http://cochrane.co.uk/en/clib.html [accessed 22 September 2010 ].
+5.Clinical evidence [Internet]. London: BMJ Group. Available from: http://clinicalevidence.bmj.com/ceweb/index.jsp [accessed 22 September 2010].
+6.BloodMed.com. the global source for hematology education, practice and research [Internet]. Oxford: Blackwell Publishing Ltd. Available from: http://www.bloodmed.com [accessed 22 September 2010].
+7.American Academy of Pediatrics Policy [Internet]. Elk Grove Village: American Academy of Pediatrics. Available from: http://aappolicy.aappublications.org [accessed 22 September 2010].
+8.Royal College of Paediatrics and Child Health: leading the way in children’s health [Internet]. London: Royal College of Paediatrics and Child Health. Available from: http://www.rcpch.ac.uk [accessed 22 September 2010].
+9.Google search engine [Internet]. Mountain View: Google Inc. Available from: http://www.google.com [accessed 22 September 2010].
+10.Behrman R, Kliegman R, Jenson H, editors. Nelson textbook of pediatrics 17th ed. Philadelphia: WB Saunders; 2000. [Google Scholar]
+11.Rudolph C, Rudolph A, editors. Rudolph’s pediatrics 21st ed. New York: McGraw-Hill; 2003. [Google Scholar]
+12.Madsen LP, Rasmussen MK, Bjerregaard LL, Nøhr SB, Ebbesen F. Impact of blood sampling in very preterm infants. Scand J Clin Lab Invest. 2000;60:125–32. doi: 10.1080/00365510050184949. [DOI] [PubMed] [Google Scholar]
+13.Testa M, Birocchi F, Carta P, Fanos V. Causes of anaemia in very low birth weight infants. Phlebotomy losses are not the first accused. Minerva Pediatr. 2006;58:263–7. [PubMed] [Google Scholar]
+14.Broder-Fingert S, Crowley WF, Jr, Boepple PA. Safety of frequent venous blood sampling in a pediatric research population. J Pediatr. 2009;154:578–81. doi: 10.1016/j.jpeds.2008.10.007. [DOI] [PMC free article] [PubMed] [Google Scholar]
+15.Cole M, Boddy AV, Kearns P, Teh KH, Price L, Parry A, et al. UKCCSG Pharmacology group Potential clinical impact of taking multiple blood samples for research studies in paediatric oncology: how much do we really know? Pediatr Blood Cancer. 2006;46:723–7. doi: 10.1002/pbc.20463. [DOI] [PubMed] [Google Scholar]
+16.Hack KE, Khodabux CM, von Lindern JS, Brouwers HA, Scherjon SA, van Rijn HJ, et al. [Need for blood transfusion in premature infants in 2 Dutch perinatology centres particularly determined by blood sampling for diagnosis]. Ned Tijdschr Geneeskd. 2008;152:1419–25. [PubMed] [Google Scholar]
+17.Categories of research that may be reviewed by the institutional review board (IRB) through an expedited review procedure Rockville: US Department of Health and Human Services, Office for Human Research Protections. Available from: http://www.hhs.gov/ohrp/humansubjects/guidance/expedited98.htm [accessed 22 September 2010].
+18.Pearson H. Blood and blood forming tissues. In: Rudolph C, Rudolph A, editors. Rudolph’s pediatrics 21st ed. New York: McGraw-Hill; 2003. p. 1521. [Google Scholar]
+19.Gibson BE, Todd A, Roberts I, Pamphilon D, Rodeck C, Bolton-Maggs P, et al. British Committee for Standards in Haematology Transfusion Task Force: Writing group Transfusion guidelines for neonates and older children. Br J Haematol. 2004;124:433–53. doi: 10.1111/j.1365-2141.2004.04815.x. [DOI] [PubMed] [Google Scholar]
+20.Cable R, Carlson B, Chambers L, Kolins J, Murphy S, Tilzer L, et al. Practice guidelines for blood transfusion: a compilation of recent peer-reviewed literature - Second edition Washington: American National Red Cross; 2007. Available from: http://www.redcrossblood.org/sites/arc/files/pdf/practiceguidelinesforbloodtrans.pdf [accessed 22 September 2010]. [Google Scholar]
+21.Schwartz E. Iron deficiency anemia. In: Nelson textbook of pediatrics 16th ed. Philadelphia: WB Saunders; 2000. p. 1471. [Google Scholar]
+22.USC-LA Childrens Hospital. New study application smart form guidance. Section 22d.2.Available from: https://istar-chla.usc.edu/istar/Rooms/DisplayPages/LayoutInitial?Container=com.webridge.entity.Entity[OID[B9C8FE3780E19D4F9DB0D872221A43C6] [accessed 22 September 2010].
+23.Research studies involving the collection of blood samples (HIC research policy/procedure). Detroit: Wayne State University Human Investigation Committee; 2008. Available from: http://www.hic.wayne.edu/policies/12-3_research_studies_involving_the_collection_of_blood_samples.pdf [accessed 22 September 2010].
+24.Blood sampling guidelines. Boston: Partners Human Research Committee. Available from: http://healthcare.partners.org/phsirb/bldsamp.htm [accessed 22 September 2010].
+25.CMRC IRB maximum allowable total blood draw volumes (clinical + research) Davis: University of California; 2006. Available from: http://www.ucdmc.ucdavis.edu/clinicaltrials/documents/Blood_Draws_Maximum_Allowable.doc [accessed 9 October 2009].
+26.Blood drawing for human subject research Durham: Duke University; 2008. Available from: http://irb.duhs.duke.edu/wysiwyg/downloads/Blood_Collect_Policy_Statement_Revised.pdf [accessed 22 September 2010].
+27.Guidelines for scientists. Banjul: Gambia Government–Medical Research Council Joint Ethics Committee; 2000.
+28.Kauffman RE. Clinical trials in children: problems and pitfalls. Paediatr Drugs. 2000;2:411–8. doi: 10.2165/00128072-200002060-00001. [DOI] [PubMed] [Google Scholar]
+29.Blood sampling guidelines Toronto: The Hospital for Sick Children (SickKids) Research Ethics Board; 2004. Available from: http://www.sickkids.ca/pdfs/Research/REB/12349-Bloodguidelines.pdf [accessed 22 September 2010].
+30.Segel G. Hemolytic anemias. In: Nelson textbook of pediatrics 16th ed. Philadelphia: WB Saunders; 2000. p. 1472. [Google Scholar]
+31.Sánchez-Medal L, Pizzuto J, Rodríguez-Moyado H, Espósito L. Haemolysis and erythropoiesis. II. Reticulocytosis and rate of haemoglobin rise in haemolytic and deficiency anaemias. Br J Haematol. 1969;17:343–50. doi: 10.1111/j.1365-2141.1969.tb01380.x. [DOI] [PubMed] [Google Scholar]
+32.Swan HT, Jowett GH. Treatment of iron deficiency with ferrous fumarate. Assessment by a statistically accurate method. BMJ. 1959;2:782–7. doi: 10.1136/bmj.2.5155.782. [DOI] [PMC free article] [PubMed] [Google Scholar]
+33.Nemeth E, Rivera S, Gabayan V, Keller C, Taudorf S, Pedersen BK, et al. IL-6 mediates hypoferremia of inflammation by inducing the synthesis of the iron regulatory hormone hepcidin. J Clin Invest. 2004;113:1271–6. doi: 10.1172/JCI20945. [DOI] [PMC free article] [PubMed] [Google Scholar]
+34.Guideline on the investigation of bioequivalence (Doc. ref. CPMP/EWP/QWP/1401/98 Rev. 1/ Corr). London: Committee for Medicinal Products for Human Use, European Medicines Agency; 2010.
+35.Committee for Medicinal Products for Human Use (CHMP). Guideline on the role of pharmacokinetics in the development of medicinal products in the paediatric population (Doc. ref. EMEA/CHMP/EWP/147013/2004 Corrigendum). London: European Medicines Agency; 2006.
+
+Articles from Bulletin of the World Health Organization are provided here courtesy of World Health Organization

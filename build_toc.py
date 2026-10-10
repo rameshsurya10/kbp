@@ -3,7 +3,8 @@
 build_toc.py — add a real table of contents (with true page numbers) to any book
 in this repo that has a generate_book.py with a CHAPTER_ORDER list.
 
-    python3 build_toc.py <book-dir> [--src manuscript-publish]
+    python3 build_toc.py <book-dir> [--src manuscript-publish] [--include-back]
+    (--include-back also lists the 99- back-matter "# " headings)
 
 Two passes: write a placeholder TOC of a FIXED line count and build, read where each
 chapter actually starts, then rewrite the TOC with those numbers at the SAME length so
@@ -50,11 +51,13 @@ def set_order(book, files):
     p.write_text(s, encoding="utf-8")
 
 
-def headings(book, src, order):
-    """Top-level '# ...' headings, skipping front/back matter and the TOC itself."""
+def headings(book, src, order, include_back=False):
+    """Top-level '# ...' headings, skipping front matter, the TOC itself and
+    (unless include_back) the 99- back matter."""
     out = []
+    skip = ("00-", "00b-") if include_back else ("00-", "00b-", "99-")
     for fn in order:
-        if fn.startswith(("00-", "00b-", "99-")):
+        if fn.startswith(skip):
             continue
         f = book / src / fn
         if not f.exists():
@@ -100,6 +103,23 @@ def find_pages(pdf, titles):
                          capture_output=True, text=True).stdout
     pages = txt.split("\f")
     toc_pages = {i for i, pg in enumerate(pages) if re.search(r"^\s*Contents\s*$", pg, re.M)}
+    # A long contents list spills onto following pages that carry no "Contents"
+    # heading. Those pages still hold every chapter title, so a heading lookup
+    # matches the TOC row instead of the chapter (CWI Part C put "Mixed Review 3"
+    # at page 10 - its own contents spill page - instead of 283). Treat a page
+    # that follows a TOC page and is mostly "title ... number" rows as TOC too.
+    # Page numbers are placeholders on the first pass, so counting "title ... 123"
+    # rows is not reliable. Count how many of the TOC's own titles appear instead.
+    keys = [norm(t)[:26] for t in titles if norm(t)]
+
+    def is_toc_spill(pg):
+        flat = norm(pg)
+        return sum(1 for k in keys if k and k in flat) >= 3
+    for i in sorted(toc_pages):
+        j = i + 1
+        while j < len(pages) and is_toc_spill(pages[j]):
+            toc_pages.add(j)
+            j += 1
     start = (max(toc_pages) + 1) if toc_pages else 0
     found = []
     for t in titles:
@@ -120,6 +140,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("book")
     ap.add_argument("--src", default=None)
+    ap.add_argument("--include-back", action="store_true")
     a = ap.parse_args()
     book = Path(a.book).resolve()
     src = a.src or ("manuscript-publish" if (book / "manuscript-publish").is_dir()
@@ -129,7 +150,7 @@ def main():
     if auto:
         skip = build_exclude(book)
         order = sorted(f.name for f in (book / src).glob("*.md") if f.name not in skip)
-    titles = headings(book, src, order)
+    titles = headings(book, src, order, include_back=a.include_back)
     print(f"  {book.name}: src={src}  {len(titles)} headings")
     if not titles:
         sys.exit("  no headings found")

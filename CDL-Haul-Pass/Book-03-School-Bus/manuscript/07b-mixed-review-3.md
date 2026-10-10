@@ -10,11 +10,11 @@ B. There is a large blind zone behind the bus where a child can't be seen
 C. It is illegal everywhere
 D. It wears the tires
 
-**Q2.** A school bus can have a tail swing of up to about:
-A. 6 inches
-B. 3 feet
-C. 10 feet
-D. 30 feet
+**Q2.** When a school bus turns, the rear of the bus swings out:
+A. In the same direction as the turn
+B. In the opposite direction of the turn
+C. Straight upward
+D. Not at all
 
 **Q3.** The post-trip walk-through is most importantly a check for:
 A. Fuel level
@@ -34,17 +34,17 @@ B. 30 feet
 C. 50 feet
 D. 100 feet
 
-**Q6.** A roof strobe light should be used:
-A. All the time
-B. Only in reduced visibility, like fog or snow
-C. Only at school
-D. Never
+**Q6.** The purpose of a roof strobe light is to:
+A. Light the inside of the bus
+B. Help others see a large, slow vehicle in bad weather
+C. Signal students to cross
+D. Take the place of the stop arm
 
-**Q7.** A bus stalled on railroad tracks calls for:
-A. Restarting repeatedly
-B. Immediate evacuation off and away from the tracks
-C. Waiting inside
-D. Honking and staying
+**Q7.** After an evacuation, students stay at the safe place until:
+A. The bus is restarted
+B. Help arrives or the driver gives other directions
+C. A student decides to leave
+D. The next bus goes by
 
 **Q8.** "Fire, Rails, Roll, Crash, Spill" helps you remember:
 A. The mirror set
@@ -58,11 +58,11 @@ B. Only at school or the student's designated stop
 C. At the nearest store
 D. Anywhere safe-looking
 
-**Q10.** In high winds, a school bus driver should:
-A. Speed up
-B. Slow down, and pull off and wait if control is threatened
-C. Open the windows
-D. Turn off the mirrors
+**Q10.** A driver who pulls off the road because of high wind should also:
+A. Let students off to wait outside
+B. Contact the dispatcher per the district's procedure
+C. Open all the windows
+D. Switch off the warning lights
 
 **Q11.** The railroad-crossing stop is:
 A. 5 to 10 feet from the rail
@@ -97,15 +97,15 @@ D. S first, then P
 ### Answer Key — Mixed Review 3
 
 **Q1: B** — There's a large blind zone behind the bus where a child can't be seen. (See 7.1)
-**Q2: B** — Tail swing can reach up to about 3 feet. (See 7.2)
+**Q2: B** — The rear swings out in the direction opposite the turn. (See 7.2)
 **Q3: B** — The walk-through checks for sleeping students or any child left behind. (See 7.4)
 **Q4: B** — ABS helps keep steering control in a hard stop. (See 7.5)
 **Q5: A** — The danger zone is about 10 feet on the sides in most manuals (some states 12). (See 2.1)
-**Q6: B** — Use the strobe only in reduced visibility. (See 7.3)
-**Q7: B** — A bus stalled on tracks requires immediate evacuation. (See 4.4, 5.2)
+**Q6: B** — The strobe helps others see a big, slow vehicle in bad weather. (See 7.3)
+**Q7: B** — Keep students there until help arrives or you give other directions. (See 5.3)
 **Q8: B** — That phrase lists the situations that require evacuation. (See 5.2)
 **Q9: B** — Only at school or the student's designated stop. (See 6.2)
-**Q10: B** — Slow down, and pull off and wait if control is threatened. (See 7.3)
+**Q10: B** — Contact your dispatcher per the district's procedure. (See 7.3)
 **Q11: B** — Stop 15 to 50 feet from the nearest rail. (See 4.1)
 **Q12: B** — If ABS fails, you still have normal brakes. (See 7.5)
 **Q13: B** — Cross well in front of the bus, on the driver's signal. (See 3.5)

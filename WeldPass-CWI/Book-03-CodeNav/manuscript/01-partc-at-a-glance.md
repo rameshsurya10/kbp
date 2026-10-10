@@ -13,6 +13,14 @@ anywhere in this chapter — AWS does not publish one, so scoring is described q
 Chapter 1. Drill covers orientation knowledge only; no real clause/table locations are
 cited here. Correct-answer spread across the 15-item drill: A×4, B×4, C×4, D×3.
 Comment stripped at build.
+
+2026-09-24 count-overclaim fix (whole-book: 535 -> 605 unique MCQ items + 65
+flashcards = 670 unique practice items, 0 verbatim duplicate stems, so the cover's
+"600 Practice Items" is now met on unique MCQ items alone). This file: Q16-Q20 appended (15 -> 20 items).
+Every item written in this pass is either a Practice-Clause-Set item (invented content,
+exempt from [VERIFY] per BOOK3-DRAFTING-CONVENTIONS.md) or a navigation-method item
+asserting no real clause, table, figure, annex or edition — so no new [VERIFY] tag was
+created and no real code text or paraphrase was introduced.
 -->
 
 \newpage
@@ -255,6 +263,41 @@ B. Speed alone, regardless of whether the located provision is correct
 C. Memorizing as much of the code as possible before exam day
 D. Reading the entire code book once from cover to cover before the exam
 
+**Q16.** This book calls Part C a navigation test rather than a memory test. What is the
+basis for that description?
+A. Part C questions are shorter than Part A's
+B. The code book supplies the answers directly in its own index
+C. What is being timed is the speed of a correct lookup, not the depth of what the candidate already knows by heart
+D. Part C questions never involve welding theory at all
+
+**Q17.** What does this book treat as the practical difference, for preparation purposes,
+between the document used in Part B and the one used in Part C?
+A. Part C's document is one the candidate selects and gets to know in advance; Part B's is read cold at the station
+B. Both are handed over at the station, but Part C's is longer
+C. Part C supplies a short code excerpt while Part B requires memorization
+D. Neither part involves a document at all
+
+**Q18.** A candidate notices they are reading a clause end to end, hunting for the right
+sentence. What does this chapter say that signals?
+A. That the clause is poorly written and the question should be skipped
+B. That the candidate picked the wrong code and should switch
+C. That the scenario has no answer anywhere in the code
+D. That the candidate is already behind, and needs the faster path Part 1 of this book trains
+
+**Q19.** This chapter describes the skill Part C scores as a two-part loop repeated once
+per question. What are the two parts?
+A. Memorizing the governing clause, then reciting it
+B. Correct identification of the governing topic, then fast and accurate lookup and application
+C. Reading the index, then reading the table of contents
+D. Measuring the specimen, then judging it against a specification
+
+**Q20.** Why does this chapter say to practice on the same physical copy you intend to
+carry?
+A. Because navigating an unfamiliar copy at the station costs time the candidate does not have
+B. Because a second copy would be confiscated at check-in
+C. Because different copies carry different clause content
+D. Because a visibly used copy scores better
+
 \newpage
 
 ### Answer Key
@@ -274,5 +317,10 @@ D. Reading the entire code book once from cover to cover before the exam
 **Q13: A** — The loop is correct identification of the governing topic followed by fast, accurate lookup and application.
 **Q14: B** — Read Part 1 (the universal method) once, then go directly to your chosen code's self-contained track.
 **Q15: A** — The hook emphasizes identifying the right topic first, then navigating to it quickly and accurately — not speed alone or raw memorization.
+**Q16: C** — Part C times the speed of a correct lookup, not the depth of memorized knowledge, which is exactly what makes it a navigation test.
+**Q17: A** — Part C is worked from a code the candidate chooses and prepares in advance; Part B works from a specification read cold at the station.
+**Q18: D** — Reading a clause end to end hunting for a sentence means the candidate is already behind and needs the faster path Part 1 trains.
+**Q19: B** — The loop is correct identification of the governing topic, followed by fast, accurate lookup and application.
+**Q20: A** — An unfamiliar copy costs navigation time at the station; practicing on the copy you will carry removes that cost.
 
 \newpage

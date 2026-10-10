@@ -17,6 +17,14 @@ facts, so they are untagged per BOOK3-DRAFTING-CONVENTIONS.md rule 2). 15-item d
 correct-answer spread: A×4 (Q2,Q5,Q9,Q11), B×4 (Q3,Q6,Q10,Q15), C×3 (Q4,Q8,Q12), D×4
 (Q1,Q7,Q13,Q14) — every letter used, D appears 4 times (~27%).
 Comment stripped at build.
+
+2026-09-24 count-overclaim fix (whole-book: 535 -> 605 unique MCQ items + 65
+flashcards = 670 unique practice items, 0 verbatim duplicate stems, so the cover's
+"600 Practice Items" is now met on unique MCQ items alone). This file: Q16-Q20 appended (15 -> 20 items).
+Every item written in this pass is either a Practice-Clause-Set item (invented content,
+exempt from [VERIFY] per BOOK3-DRAFTING-CONVENTIONS.md) or a navigation-method item
+asserting no real clause, table, figure, annex or edition — so no new [VERIFY] tag was
+created and no real code text or paraphrase was introduced.
 -->
 
 \newpage
@@ -250,6 +258,39 @@ B. Commit to that choice and study the matching track fully, since each track is
 C. Re-read this chapter before every drill in the chosen track
 D. Switch codes partway through preparation to build familiarity with both
 
+**Q16.** In this chapter's recommendation framework, in what order are the three factors
+weighed?
+A. Speed first, stakes second, sector fit last
+B. Sector fit first, navigation speed second, the stakes of the decision last
+C. Stakes first, sector fit second, speed last
+D. All three carry equal weight and are weighed at once
+
+**Q17.** Per this chapter's guidance table, which factor decides for a candidate with
+limited study time and no strong sector tie either way?
+A. Whichever code the candidate's employer purchased most recently
+B. Whichever code carries more annexes
+C. Sector fit, applied to the candidate's most recent job
+D. The navigation learning curve — the smaller document is the shorter curve
+
+**Q18.** Per the guidance table, what changes for a candidate who is already confident
+tabbing and navigating a large document?
+A. Document size stops being the deciding factor, so sector fit can lead instead
+B. The candidate should still take the smaller document
+C. The candidate should prepare both codes and decide later
+D. The candidate can skip the tab-and-index chapter
+
+**Q19.** What does this chapter tell a candidate who is still undecided after reading it?
+A. Choose at random, since the two options are equivalent
+B. Delay the exam by one testing cycle
+C. Skim the opening structure chapter of each track before committing, since seeing each structure firsthand often resolves the tie
+D. Study both tracks fully and decide at the exam station
+
+**Q20.** Once a code has been chosen, what does this chapter direct about study time?
+A. Split it evenly across both tracks as insurance
+B. Commit to the chosen track and study it fully, since each track is self-contained
+C. Study the other track first, to build contrast
+D. Study only the universal method chapters and stop there
+
 \newpage
 
 ### Answer key
@@ -269,5 +310,10 @@ D. Switch codes partway through preparation to build familiarity with both
 **Q13: D** — The chapter acknowledges ASME Section IX, B31, and niche codes as valid options for some candidates but does not build a dedicated track for them, focusing instead on the two dominant codes.
 **Q14: D** — The recommendation framework weighs sector fit first, navigation speed second, and reminds the candidate of the portability point last, rather than declaring one code universally correct.
 **Q15: B** — Once chosen, a candidate should commit to and fully study the matching self-contained track rather than splitting time across both.
+**Q16: B** — The framework weighs sector fit first, navigation speed second, and the stakes of the decision last.
+**Q17: D** — With short study time and no sector tie, the shorter navigation learning curve is the deciding factor.
+**Q18: A** — Once navigation is genuinely drilled, size stops deciding, and sector fit can lead instead.
+**Q19: C** — An undecided candidate should skim each track's structure chapter first, since seeing the structures firsthand usually settles it.
+**Q20: B** — Commit to the chosen track and work it fully; each track is self-contained, so splitting attention buys nothing.
 
 \newpage

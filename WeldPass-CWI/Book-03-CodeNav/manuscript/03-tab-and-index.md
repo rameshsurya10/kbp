@@ -13,6 +13,14 @@ quick-index) describes a generic study method, not a real-code claim, so it carr
 [VERIFY]. No "shall be"/"shall not" code language used anywhere. 25 drill Qs,
 correct-answer spread: A×7, B×6, C×6, D×6 — every letter used, no letter exceeds 28%.
 Comment stripped at build.
+
+2026-09-24 count-overclaim fix (whole-book: 535 -> 605 unique MCQ items + 65
+flashcards = 670 unique practice items, 0 verbatim duplicate stems, so the cover's
+"600 Practice Items" is now met on unique MCQ items alone). This file: Q26-Q35 appended (25 -> 35 items).
+Every item written in this pass is either a Practice-Clause-Set item (invented content,
+exempt from [VERIFY] per BOOK3-DRAFTING-CONVENTIONS.md) or a navigation-method item
+asserting no real clause, table, figure, annex or edition — so no new [VERIFY] tag was
+created and no real code text or paraphrase was introduced.
 -->
 
 \newpage
@@ -347,6 +355,76 @@ B. To replace the code's own definitions section with a personal glossary
 C. To reduce the time spent physically locating a governing provision, so more of the clock is available for reading and applying it correctly
 D. To guarantee a passing score regardless of how the located provision is applied
 
+**Q26.** What is the practical consequence of tabbing many more pages than this chapter
+recommends?
+A. The book falls open more reliably at every page
+B. The edge of the book stops working as a visual index, so finding a tab becomes no faster than finding an untabbed page
+C. The tabs become binding on the exam administrator
+D. The code's own index becomes unnecessary
+
+**Q27.** Which set best matches the six high-traffic categories this chapter recommends
+tabbing?
+A. Scope, references, definitions, symbols, units, index
+B. Cover, spine, foreword, preface, appendix, index
+C. Every clause heading, every table, every figure, every annex, every footnote, every page
+D. Definitions, acceptance criteria, tables, figures, prequalified joint details, qualification
+
+**Q28.** What single rule does this chapter place above the particular colors chosen for
+a tab system?
+A. Consistency — the same color always means the same category, and no color is ever reused for two categories in the same book
+B. Brightness — the colors have to be fluorescent to register quickly
+C. Quantity — more colors always navigate faster
+D. Order — the colors have to run in rainbow sequence from front to back
+
+**Q29.** A scenario clearly does not belong to any of the six tabbed categories. What
+does this chapter direct?
+A. Guess at the nearest tab and read outward from it
+B. Add a new tab on the spot during the exam
+C. Fall back to the index or the table of contents rather than hunting near an unrelated tab
+D. Skip the question and do not return to it
+
+**Q30.** Where does the content of a personal quick-index come from?
+A. The code's own index, copied onto a single sheet
+B. The candidate's own practice — every location that took longer to find than it should have
+C. A list published by the certifying body
+D. The table of contents, transcribed in full
+
+**Q31.** Which kind of location is better served by a personal quick-index than by a
+page-edge tab?
+A. The definitions section, opened on nearly every ambiguous scenario
+B. The acceptance-criteria tables, opened on a large share of scenarios
+C. The qualification clauses, a recurring scenario category in their own right
+D. A location needed only occasionally, which would otherwise consume page-edge space
+
+**Q32.** When does this chapter say to confirm what pre-marking your exam copy is allowed
+to carry?
+A. Early in preparation, so the tabbing and color system can be built or adjusted within whatever limits apply
+B. On exam day, at check-in
+C. Only if the book is turned away at the door
+D. After a first attempt, if that attempt is unsuccessful
+
+**Q33.** Why does this chapter insist on drilling against your own tabbed copy rather
+than a clean one?
+A. Because a clean copy is not permitted in the exam room
+B. Because tabs wear out and have to be replaced shortly before the exam
+C. Because the speed of the system comes from muscle memory, and muscle memory only builds on the copy you will actually carry
+D. Because a clean copy carries a different table of contents
+
+**Q34.** A candidate with a well-tabbed book still answers a question wrong after landing
+on exactly the right page. What does this chapter say that failure demonstrates?
+A. That the tab was the wrong color for the category
+B. That tabbing speeds up arrival but never substitutes for understanding how to read what is there
+C. That the index should have been used instead of the tab
+D. That the code edition must be wrong
+
+**Q35.** A scenario plainly asks for an accept/reject call. In a working color-coded
+system, what should be happening before the candidate has finished re-reading the
+scenario?
+A. The index should already be open at the term
+B. The table of contents should already be open
+C. A fresh tab should be going onto the page
+D. The hand should already be moving toward the acceptance-criteria color
+
 \newpage
 
 ### Answer key
@@ -376,5 +454,15 @@ D. To guarantee a passing score regardless of how the located provision is appli
 **Q23: A** — Figures showing joint configurations or repeated measurement points are referenced often enough across scenarios to justify direct tabbing, even though the limit itself usually lives in a nearby table or clause.
 **Q24: A** — Tab locations used constantly; reserve the personal quick-index for locations that come up only occasionally.
 **Q25: C** — The system's goal is to minimize time spent physically locating a provision, freeing more of the clock for reading and applying it correctly.
+**Q26: B** — Over-tabbing destroys the visual index the system depends on; a book tabbed everywhere is no faster than a book tabbed nowhere.
+**Q27: D** — The six recommended categories are definitions, acceptance criteria, tables, figures, prequalified joint details, and qualification.
+**Q28: A** — Consistency outranks the particular colors: one color per category, never reused, every time.
+**Q29: C** — A scenario outside the tabbed categories is the signal to fall back on the index or table of contents, not to hunt near an unrelated tab.
+**Q30: B** — A personal quick-index is a byproduct of practice, built from the locations that actually slowed the candidate down.
+**Q31: D** — Tab what is used every time; reserve the quick-index for locations needed only occasionally, which would otherwise cost page-edge space.
+**Q32: A** — Confirm pre-marking rules early in preparation so the system can be built or adjusted well inside whatever limits apply.
+**Q33: C** — The system's speed is muscle memory, and muscle memory only builds on the copy the candidate will actually carry.
+**Q34: B** — Landing on the right page and still misreading it shows that a tab speeds arrival but never replaces understanding the code's anatomy.
+**Q35: D** — In a working system the hand reaches the acceptance-criteria color while the eyes are still finishing the scenario.
 
 \newpage

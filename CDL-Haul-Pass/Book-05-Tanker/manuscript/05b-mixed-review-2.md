@@ -63,11 +63,11 @@ B. Brake early
 C. Keep steady pressure
 D. Look far ahead
 
-**Q10.** Different liquids need different amounts of outage because they:
-A. Cost different amounts
-B. Expand by different amounts
-C. Weigh the same
-D. Are all food-grade
+**Q10.** A tank's size alone does not decide how much you may load, because you must also stay within:
+A. The tank's paint warranty
+B. Outage and the legal weight limits
+C. The number of compartments
+D. The posted ramp speed
 
 **Q11.** A tank driver should keep a following distance that is:
 A. Shorter than normal
@@ -87,11 +87,11 @@ B. Resale price
 C. Manufacturer
 D. Color code
 
-**Q14.** Most tanker rollovers happen:
-A. While parked
-B. In curves and on ramps taken too fast
-C. On straight, flat roads
-D. During inspection
+**Q14.** A tank driver brakes early and stays farther back because the load:
+A. Gets lighter as the truck slows
+B. Keeps moving after you do and pushes the truck
+C. Locks the wheels by itself
+D. Lowers the center of gravity
 
 **Q15.** A partly full tank of a dense liquid still presents:
 A. No surge at all
@@ -110,11 +110,11 @@ D. An empty load
 **Q7: C** — Liquids expand as they warm, so you leave outage. (See 4.1)
 **Q8: D** — Take curves and ramps well below the posted speed. (See 5.3)
 **Q9: A** — Don't release the brakes too soon; surge can shove the truck. (See 5.4)
-**Q10: B** — Different liquids expand by different amounts. (See 4.2)
+**Q10: B** — Volume is not the only limit; outage and the legal weight limits apply at the same time. (See 4.3)
 **Q11: C** — Keep a longer following distance than normal. (See 5.4)
 **Q12: D** — Surge can shove the truck forward when you release too soon. (See 5.4)
 **Q13: A** — The driver must know the load's outage requirement. (See 4.2)
-**Q14: B** — Most rollovers happen in curves and on ramps taken too fast. (See 5.3)
+**Q14: B** — The load doesn't stop when you do; it keeps moving and pushes the truck. (See 5.4)
 **Q15: C** — A partly full tank of any liquid still surges strongly. (See 4.4, and 3.1)
 
 \newpage

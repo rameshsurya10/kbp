@@ -428,17 +428,17 @@ D. Federal Requirements
 
 **Q5.** Which of the following is NEW to the 2026 PTCE outline?
 
-A. Sterile compounding
+A. DSCSA serialization and tracking
 B. CSA scheduling
-C. DSCSA serialization and tracking
+C. Sterile compounding
 D. HIPAA
 
 **Q6.** Which topic was REMOVED from the 2026 PTCE outline?
 
 A. USP <797>
-B. Non-sterile compounding procedures
+B. CSA Schedule II procedures
 C. Drug interactions
-D. CSA Schedule II procedures
+D. Non-sterile compounding procedures
 
 **Q7.** What is the passing scaled score for the PTCE?
 
@@ -515,9 +515,9 @@ D. 22
 
 **Q4: D** — Federal Requirements increased from 12.5% to 18.75%, a 6.25 percentage-point increase — the largest single shift in the 2026 outline. (See 1.2)
 
-**Q5: C** — FDA product serialization and tracking under the DSCSA is new to the 2026 outline. Sterile compounding, CSA scheduling, and HIPAA were all on the previous outline. (See 1.2)
+**Q5: A** — FDA product serialization and tracking under the DSCSA is new to the 2026 outline. Sterile compounding, CSA scheduling, and HIPAA were all on the previous outline. (See 1.2)
 
-**Q6: B** — Non-sterile compounding procedures were removed from the 2026 outline. USP <797> (sterile), drug interactions, and CSA Schedule II procedures all remain testable. (See 1.2)
+**Q6: D** — Non-sterile compounding procedures were removed from the 2026 outline. USP <797> (sterile), drug interactions, and CSA Schedule II procedures all remain testable. (See 1.2)
 
 **Q7: C** — The passing scaled score is 1,400 on a 1,000–1,600 scale. (See 1.4)
 
@@ -1069,30 +1069,30 @@ The FDA replaced the A/B/C/D/X pregnancy category system in **December 2014** wi
 
 ## End-of-Part Questions — Part 2
 
-*160 practice questions across eight sections, 20 per sub-chapter.*
+*184 practice questions: 20 per sub-chapter across eight sections, plus a 24-question cross-section mixed review.*
 
 ### Section 2.1 — Cardiovascular (20 questions)
 
 **Q1.** ACE inhibitors are recognized by which generic-name suffix?
 
-A. -sartan
-B. -pril
+A. -pril
+B. -sartan
 C. -dipine
 D. -olol
 
 **Q2.** ARBs are recognized by which suffix?
 
-A. -sartan
+A. -olol
 B. -pril
 C. -dipine
-D. -olol
+D. -sartan
 
 **Q3.** Lisinopril belongs to which class?
 
-A. ACE inhibitor
+A. Beta-blocker
 B. ARB
 C. CCB
-D. Beta-blocker
+D. ACE inhibitor
 
 **Q4.** Metoprolol succinate (Toprol XL) and metoprolol tartrate (Lopressor) are:
 
@@ -1103,22 +1103,22 @@ D. Both immediate-release
 
 **Q5.** A patient taking lisinopril develops a persistent dry cough. The most appropriate switch is to:
 
-A. Increase the dose
-B. Discontinue and switch to an ARB
+A. Discontinue and switch to an ARB
+B. Increase the dose
 C. Add an antihistamine
 D. Switch to a beta-blocker
 
 **Q6.** Which is a dihydropyridine calcium channel blocker?
 
-A. Verapamil
+A. Amlodipine
 B. Diltiazem
-C. Amlodipine
+C. Verapamil
 D. Digoxin
 
 **Q7.** Atorvastatin (Lipitor) belongs to which class?
 
-A. ACE inhibitor
-B. Statin (HMG-CoA reductase inhibitor)
+A. Statin (HMG-CoA reductase inhibitor)
+B. ACE inhibitor
 C. ARB
 D. Beta-blocker
 
@@ -1132,23 +1132,23 @@ D. 4.0–5.0
 **Q9.** The reversal agent for warfarin overdose is:
 
 A. Protamine sulfate
-B. Vitamin K
+B. Flumazenil
 C. Naloxone
-D. Flumazenil
+D. Vitamin K
 
 **Q10.** The reversal agent for heparin overdose is:
 
-A. Protamine sulfate
+A. Naloxone
 B. Vitamin K
-C. Naloxone
+C. Protamine sulfate
 D. Flumazenil
 
 **Q11.** A patient on spironolactone and lisinopril has a DUR alert. The likely concern is:
 
-A. Hyperkalemia
+A. Hyperglycemia
 B. Hypokalemia
 C. Hyponatremia
-D. Hyperglycemia
+D. Hyperkalemia
 
 **Q12.** Amlodipine commonly causes:
 
@@ -1160,9 +1160,9 @@ D. Hyperkalemia
 **Q13.** Which drug-food interaction should patients on simvastatin avoid?
 
 A. Dairy
-B. Grapefruit juice
+B. Coffee
 C. Spinach
-D. Coffee
+D. Grapefruit juice
 
 **Q14.** A patient on warfarin should maintain consistent dietary intake of:
 
@@ -1173,16 +1173,16 @@ D. Calcium
 
 **Q15.** Apixaban (Eliquis) is a:
 
-A. Direct thrombin inhibitor
-B. Factor Xa inhibitor (DOAC)
+A. Factor Xa inhibitor (DOAC)
+B. Direct thrombin inhibitor
 C. Vitamin K antagonist
 D. P2Y12 antiplatelet
 
 **Q16.** Idarucizumab is the reversal agent for:
 
 A. Apixaban
-B. Dabigatran
-C. Heparin
+B. Heparin
+C. Dabigatran
 D. Warfarin
 
 **Q17.** Nitroglycerin sublingual is dosed for acute chest pain as:
@@ -1196,8 +1196,8 @@ D. As needed without limit
 
 A. Thyroid
 B. Lung
-C. Kidney
-D. Liver
+C. Liver
+D. Kidney
 
 **Q19.** Digoxin has a narrow therapeutic index of approximately:
 
@@ -1209,9 +1209,9 @@ D. 100–200 mcg/mL
 **Q20.** Which is a cardioselective (β1) beta-blocker?
 
 A. Propranolol
-B. Carvedilol
+B. Metoprolol
 C. Labetalol
-D. Metoprolol
+D. Carvedilol
 
 ### Section 2.2 — Endocrine (20 questions)
 
@@ -1224,37 +1224,37 @@ D. 24+ hours
 
 **Q22.** Insulin lispro (Humalog) is:
 
-A. Rapid-acting analog
+A. Ultra-long
 B. Long-acting
 C. Intermediate
-D. Ultra-long
+D. Rapid-acting analog
 
 **Q23.** Insulin storage rule for unopened vials is:
 
 A. Room temperature
-B. Refrigerator 2–8 °C
-C. Freezer
+B. Freezer
+C. Refrigerator 2–8 °C
 D. Above 30 °C
 
 **Q24.** Can insulin glargine be mixed with regular insulin in the same syringe?
 
 A. Yes, always
-B. No — glargine cannot be mixed with other insulins
-C. Yes, if drawn quickly
+B. Yes, if drawn quickly
+C. No — glargine cannot be mixed with other insulins
 D. Yes, with NPH only
 
 **Q25.** Metformin should be held before:
 
 A. Meals
-B. IV contrast administration
-C. Bedtime
+B. Bedtime
+C. IV contrast administration
 D. Exercise
 
 **Q26.** Which drug is on the Beers list for elderly hypoglycemia risk?
 
-A. Metformin
+A. Glyburide
 B. Glipizide
-C. Glyburide
+C. Metformin
 D. Sitagliptin
 
 **Q27.** Sitagliptin (Januvia) is a:
@@ -1287,8 +1287,8 @@ D. Sulfonylurea
 
 **Q31.** Levothyroxine should be taken:
 
-A. With meals
-B. On empty stomach with water, 30–60 min before food and other drugs
+A. On empty stomach with water, 30–60 min before food and other drugs
+B. With meals
 C. At bedtime with milk
 D. With calcium supplements
 
@@ -1302,28 +1302,28 @@ D. Loratadine
 **Q33.** Prednisone is converted in the liver to:
 
 A. Hydrocortisone
-B. Prednisolone (active form)
+B. Dexamethasone
 C. Methylprednisolone
-D. Dexamethasone
+D. Prednisolone (active form)
 
 **Q34.** A patient taking long-term prednisone should NOT:
 
-A. Stop abruptly — adrenal insufficiency risk
+A. Monitor blood glucose
 B. Take with food
-C. Monitor blood glucose
+C. Stop abruptly — adrenal insufficiency risk
 D. Watch for infection
 
 **Q35.** Pioglitazone carries a warning for:
 
-A. Heart failure
+A. Hyperthyroidism
 B. Hypoglycemia
 C. Pancreatitis
-D. Hyperthyroidism
+D. Heart failure
 
 **Q36.** Rybelsus (oral semaglutide) should be taken:
 
-A. With food
-B. On empty stomach with up to 4 oz water, no food for 30 min
+A. On empty stomach with up to 4 oz water, no food for 30 min
+B. With food
 C. At bedtime
 D. With milk
 
@@ -1331,8 +1331,8 @@ D. With milk
 
 A. Take together
 B. Separate by 4 hours
-C. Take calcium first
-D. Stop levothyroxine
+C. Stop levothyroxine
+D. Take calcium first
 
 **Q38.** Methimazole is most commonly used for:
 
@@ -1344,8 +1344,8 @@ D. Cushing's
 **Q39.** A Medrol Dosepak contains:
 
 A. Hydrocortisone
-B. Methylprednisolone (6-day taper)
-C. Prednisone
+B. Prednisone
+C. Methylprednisolone (6-day taper)
 D. Fludrocortisone
 
 **Q40.** Testosterone is classified as a:
@@ -1359,8 +1359,8 @@ D. OTC
 
 **Q41.** Omeprazole belongs to which class?
 
-A. H2 blocker
-B. PPI
+A. PPI
+B. H2 blocker
 C. Antacid
 D. Antiemetic
 
@@ -1374,9 +1374,9 @@ D. 90 days
 **Q43.** Long-term PPI use is associated with deficiency of:
 
 A. Iron
-B. B12 and magnesium
+B. Sodium
 C. Vitamin C
-D. Sodium
+D. B12 and magnesium
 
 **Q44.** Famotidine (Pepcid) is a:
 
@@ -1387,58 +1387,58 @@ D. Anti-cholinergic
 
 **Q45.** Ondansetron (Zofran) is most associated with which adverse effect concern?
 
-A. QT prolongation
+A. Hyperkalemia
 B. Hypertension
-C. Hyperkalemia
+C. QT prolongation
 D. Bradycardia
 
 **Q46.** Metoclopramide carries a boxed warning for:
 
-A. Tardive dyskinesia with long-term use
+A. Hypotension
 B. Hyperkalemia
-C. Hypotension
+C. Tardive dyskinesia with long-term use
 D. Reye's syndrome
 
 **Q47.** Albuterol is a:
 
 A. ICS
-B. LABA
-C. SABA (short-acting beta-2 agonist)
+B. SABA (short-acting beta-2 agonist)
+C. LABA
 D. Anticholinergic
 
 **Q48.** Salmeterol is a:
 
-A. SABA
-B. LABA
+A. LABA
+B. SABA
 C. ICS
 D. Antihistamine
 
 **Q49.** LABA monotherapy in asthma is:
 
-A. Recommended
-B. Contraindicated — must combine with ICS
+A. Contraindicated — must combine with ICS
+B. Recommended
 C. Used for rescue
 D. The standard of care
 
 **Q50.** Advair contains:
 
-A. Fluticasone (ICS) + salmeterol (LABA)
+A. Montelukast only
 B. Albuterol only
 C. Tiotropium only
-D. Montelukast only
+D. Fluticasone (ICS) + salmeterol (LABA)
 
 **Q51.** Montelukast (Singulair) carries a boxed warning for:
 
-A. Neuropsychiatric events
-B. Hyperkalemia
+A. Hyperkalemia
+B. Neuropsychiatric events
 C. Tardive dyskinesia
 D. SJS
 
 **Q52.** Loratadine (Claritin) is a:
 
 A. 1st-generation antihistamine
-B. 2nd-generation antihistamine (non-sedating)
-C. PPI
+B. PPI
+C. 2nd-generation antihistamine (non-sedating)
 D. Decongestant
 
 **Q53.** Diphenhydramine (Benadryl) is:
@@ -1450,9 +1450,9 @@ D. A LABA
 
 **Q54.** Pseudoephedrine is regulated under:
 
-A. HIPAA
+A. CMEA — behind-counter logbook, 3.6 g/day, 9 g/30 days, 2-year retention
 B. CSA Schedule II
-C. CMEA — behind-counter logbook, 3.6 g/day, 9 g/30 days, 2-year retention
+C. HIPAA
 D. USP <797>
 
 **Q55.** Ranitidine (Zantac) was withdrawn from the US market in 2020 due to:
@@ -1465,23 +1465,23 @@ D. Hepatotoxicity
 **Q56.** Tiotropium (Spiriva) is a:
 
 A. SABA
-B. LABA
-C. Long-acting inhaled anticholinergic
+B. Long-acting inhaled anticholinergic
+C. LABA
 D. ICS
 
 **Q57.** Promethazine IV carries a boxed warning for:
 
-A. Tissue injury — use deep IM or central line
-B. Hyperkalemia
+A. Hyperkalemia
+B. Tissue injury — use deep IM or central line
 C. SJS
 D. Hepatotoxicity
 
 **Q58.** A patient asks if ranitidine is still available. The technician should:
 
 A. Order ranitidine
-B. Inform that ranitidine was withdrawn in 2020; current "Zantac" branded OTC contains famotidine
+B. Refuse to discuss
 C. Provide a generic substitute
-D. Refuse to discuss
+D. Inform that ranitidine was withdrawn in 2020; current "Zantac" branded OTC contains famotidine
 
 **Q59.** Oxymetazoline nasal spray should not be used for longer than:
 
@@ -1492,8 +1492,8 @@ D. 6 months
 
 **Q60.** Loperamide cardiac arrhythmia risk is seen with:
 
-A. Standard OTC dose
-B. Megadose abuse
+A. Megadose abuse
+B. Standard OTC dose
 C. Single dose
 D. Never reported
 
@@ -1501,24 +1501,24 @@ D. Never reported
 
 **Q61.** Fluoxetine (Prozac) belongs to which class?
 
-A. SSRI
+A. MAOI
 B. SNRI
 C. TCA
-D. MAOI
+D. SSRI
 
 **Q62.** Duloxetine (Cymbalta) belongs to:
 
 A. SSRI
-B. SNRI
-C. TCA
+B. TCA
+C. SNRI
 D. Atypical
 
 **Q63.** Bupropion (Wellbutrin) is used for:
 
 A. Hypertension
-B. Depression and smoking cessation
+B. Anxiety only
 C. Diabetes
-D. Anxiety only
+D. Depression and smoking cessation
 
 **Q64.** Combining an SSRI with an MAOI risks:
 
@@ -1537,9 +1537,9 @@ D. Unchanged since 2010
 **Q66.** Risperidone, olanzapine, and quetiapine are:
 
 A. Typical antipsychotics
-B. Atypical antipsychotics
+B. Mood stabilizers
 C. SSRIs
-D. Mood stabilizers
+D. Atypical antipsychotics
 
 **Q67.** Lithium therapeutic range is approximately:
 
@@ -1550,10 +1550,10 @@ D. 200–400 mg/L
 
 **Q68.** Carbamazepine (Tegretol) carries a BBW for SJS in patients with:
 
-A. HLA-B*1502 (some Asian ancestries)
+A. Sulfa allergy
 B. HLA-B*5701
 C. Any patient with allergies
-D. Sulfa allergy
+D. HLA-B*1502 (some Asian ancestries)
 
 **Q69.** Methylphenidate (Ritalin, Concerta) is classified as:
 
@@ -1578,10 +1578,10 @@ D. Non-controlled
 
 **Q72.** The reversal agent for benzodiazepine overdose is:
 
-A. Flumazenil
+A. Atropine
 B. Naloxone
 C. Vitamin K
-D. Atropine
+D. Flumazenil
 
 **Q73.** A patient takes buprenorphine for opioid use disorder. The schedule is:
 
@@ -1592,8 +1592,8 @@ D. Schedule V
 
 **Q74.** The MAT Act of 2022 eliminated:
 
-A. Schedule II for methadone
-B. The DATA-2000 X-waiver for buprenorphine
+A. The DATA-2000 X-waiver for buprenorphine
+B. Schedule II for methadone
 C. HIPAA
 D. DSCSA
 
@@ -1613,16 +1613,16 @@ D. Schedule V
 
 **Q77.** A patient on warfarin is also prescribed valproic acid. The DUR alert is:
 
-A. Valproic acid is on NIOSH Table 2 — hazardous drug; teratogen
+A. Hyperkalemia
 B. No concern
-C. Hyperkalemia
+C. Valproic acid is on NIOSH Table 2 — hazardous drug; teratogen
 D. CYP2D6 inhibition only
 
 **Q78.** Lamotrigine (Lamictal) requires:
 
 A. Loading dose
-B. Slow titration — SJS risk
-C. Daily monitoring
+B. Daily monitoring
+C. Slow titration — SJS risk
 D. Refrigerator storage
 
 **Q79.** Mifepristone REMS replaces the now-removed:
@@ -1672,9 +1672,9 @@ D. Schedule V
 **Q85.** Hydromorphone (Dilaudid) is approximately how much more potent than morphine?
 
 A. Equal potency
-B. 5–7× more potent
+B. Less potent
 C. 100× more potent
-D. Less potent
+D. 5–7× more potent
 
 **Q86.** Tramadol is classified as:
 
@@ -1692,31 +1692,31 @@ D. Schedule V
 
 **Q88.** Naloxone:
 
-A. Reverses opioid overdose; standing order in all 50 states
+A. Reverses warfarin
 B. Reverses benzodiazepine overdose
-C. Reverses warfarin
+C. Reverses opioid overdose; standing order in all 50 states
 D. Reverses heparin
 
 **Q89.** Sumatriptan is a:
 
 A. NSAID
-B. Triptan (serotonin agonist) for migraine
-C. Opioid
+B. Opioid
+C. Triptan (serotonin agonist) for migraine
 D. CGRP antagonist
 
 **Q90.** Allopurinol carries SJS risk in patients with:
 
-A. HLA-B*1502
-B. HLA-B*5801 (some Asian ancestries)
+A. HLA-B*5801 (some Asian ancestries)
+B. HLA-B*1502
 C. Sulfa allergy
 D. Penicillin allergy
 
 **Q91.** Colchicine is most commonly used for:
 
-A. Acute gout
+A. GERD
 B. Chronic hypertension
 C. Diabetes
-D. GERD
+D. Acute gout
 
 **Q92.** Carisoprodol (Soma) is classified as:
 
@@ -1727,16 +1727,16 @@ D. Schedule V
 
 **Q93.** Combining an opioid with a benzodiazepine carries a BBW for:
 
-A. Respiratory depression and death
+A. SJS
 B. Hyperkalemia
-C. SJS
+C. Respiratory depression and death
 D. Hepatotoxicity
 
 **Q94.** Cyclobenzaprine is on the Beers list because of:
 
-A. Anticholinergic effects in the elderly
+A. CYP3A4 induction
 B. Hyperkalemia risk
-C. CYP3A4 induction
+C. Anticholinergic effects in the elderly
 D. Bone density
 
 **Q95.** The CDC opioid guidance threshold for caution is roughly:
@@ -1748,16 +1748,16 @@ D. 1,000 MME/day
 
 **Q96.** Aspirin should be avoided in children <19 years due to risk of:
 
-A. Reye's syndrome
-B. Hyperkalemia
+A. Hyperkalemia
+B. Reye's syndrome
 C. Hepatotoxicity
 D. Asthma
 
 **Q97.** Ketorolac is most often used:
 
 A. Long-term chronic pain
-B. Short-term moderate to severe pain (5-day max)
-C. Migraine
+B. Migraine
+C. Short-term moderate to severe pain (5-day max)
 D. Hypertension
 
 **Q98.** Celecoxib (Celebrex) is a:
@@ -1770,14 +1770,14 @@ D. Acetaminophen alternative
 **Q99.** A patient on warfarin asks about taking aspirin for headache. The technician should:
 
 A. Recommend aspirin
-B. Route to pharmacist — bleeding risk
-C. Substitute ibuprofen
+B. Substitute ibuprofen
+C. Route to pharmacist — bleeding risk
 D. Refuse to discuss
 
 **Q100.** Vincristine is fatal if administered:
 
-A. By mouth
-B. Intrathecally
+A. Intrathecally
+B. By mouth
 C. Topically
 D. Subcutaneously
 
@@ -1785,8 +1785,8 @@ D. Subcutaneously
 
 **Q101.** Amoxicillin belongs to which class?
 
-A. Cephalosporin
-B. Penicillin (aminopenicillin)
+A. Penicillin (aminopenicillin)
+B. Cephalosporin
 C. Macrolide
 D. Fluoroquinolone
 
@@ -1801,8 +1801,8 @@ D. 0%
 
 A. Penicillin
 B. Cephalosporin
-C. Macrolide
-D. Fluoroquinolone
+C. Fluoroquinolone
+D. Macrolide
 
 **Q104.** Ciprofloxacin and levofloxacin belong to which class?
 
@@ -1821,9 +1821,9 @@ D. SJS
 **Q106.** Doxycycline should NOT be taken with:
 
 A. Water
-B. Dairy, iron, calcium, magnesium, aluminum, zinc (chelation)
+B. Fruit juice (any)
 C. Empty stomach
-D. Fruit juice (any)
+D. Dairy, iron, calcium, magnesium, aluminum, zinc (chelation)
 
 **Q107.** Sulfamethoxazole/trimethoprim (Bactrim) interacts with warfarin by:
 
@@ -1835,37 +1835,37 @@ D. Reducing absorption
 **Q108.** Vancomycin "red man" syndrome is caused by:
 
 A. True allergic reaction
-B. Rapid IV infusion rate — not true allergy
+B. Concomitant statins
 C. Dose too low
-D. Concomitant statins
+D. Rapid IV infusion rate — not true allergy
 
 **Q109.** Metronidazole (Flagyl) requires avoidance of:
 
 A. Dairy
-B. Alcohol (disulfiram-like reaction)
+B. Grapefruit
 C. Caffeine
-D. Grapefruit
+D. Alcohol (disulfiram-like reaction)
 
 **Q110.** Nitrofurantoin (Macrobid) should be avoided in patients with:
 
-A. CrCl <30 mL/min
+A. Diabetes
 B. Hypertension
-C. Diabetes
+C. CrCl <30 mL/min
 D. Asthma
 
 **Q111.** Oseltamivir (Tamiflu) is used for:
 
 A. HIV
-B. Influenza
+B. Herpes
 C. Hepatitis C
-D. Herpes
+D. Influenza
 
 **Q112.** Valacyclovir (Valtrex) is used for:
 
-A. Herpes
+A. HCV
 B. Influenza
 C. HIV
-D. HCV
+D. Herpes
 
 **Q113.** Sofosbuvir/velpatasvir (Epclusa) is used for:
 
@@ -1877,23 +1877,23 @@ D. Herpes
 **Q114.** Paxlovid contains:
 
 A. Remdesivir
-B. Nirmatrelvir + ritonavir (CYP3A4 inhibition)
+B. Oseltamivir
 C. Molnupiravir
-D. Oseltamivir
+D. Nirmatrelvir + ritonavir (CYP3A4 inhibition)
 
 **Q115.** A patient on a statin is prescribed Paxlovid. The pharmacist may:
 
 A. Dispense without review
-B. Review the interaction (Paxlovid contains ritonavir — CYP3A4 inhibitor)
-C. Substitute aspirin
+B. Substitute aspirin
+C. Review the interaction (Paxlovid contains ritonavir — CYP3A4 inhibitor)
 D. Refuse Paxlovid
 
 **Q116.** Fluconazole (Diflucan) is a:
 
 A. Polyene antifungal
-B. Azole antifungal
+B. Allylamine
 C. Echinocandin
-D. Allylamine
+D. Azole antifungal
 
 **Q117.** Caspofungin and micafungin are:
 
@@ -1911,15 +1911,15 @@ D. Hepatotoxicity
 
 **Q119.** Oral vancomycin is used for:
 
-A. UTI
-B. *Clostridioides difficile* infection
+A. *Clostridioides difficile* infection
+B. UTI
 C. Influenza
 D. HIV
 
 **Q120.** Clindamycin carries a boxed warning for:
 
-A. *C. difficile*
-B. Hyperkalemia
+A. Hyperkalemia
+B. *C. difficile*
 C. SJS
 D. Cardiotoxicity
 
@@ -1928,16 +1928,16 @@ D. Cardiotoxicity
 **Q121.** Cyclophosphamide is classified as a:
 
 A. Taxane
-B. Alkylating agent
-C. Anthracycline
+B. Anthracycline
+C. Alkylating agent
 D. Vinca alkaloid
 
 **Q122.** Methotrexate is an:
 
-A. Antimetabolite (folate antagonist)
+A. Platinum
 B. Alkylating agent
 C. Anthracycline
-D. Platinum
+D. Antimetabolite (folate antagonist)
 
 **Q123.** Vincristine must NEVER be given:
 
@@ -1949,14 +1949,14 @@ D. Subcutaneously
 **Q124.** Doxorubicin's major dose-limiting toxicity is:
 
 A. Hepatotoxicity
-B. Cumulative cardiotoxicity
-C. Renal toxicity
+B. Renal toxicity
+C. Cumulative cardiotoxicity
 D. Pulmonary fibrosis
 
 **Q125.** Tamoxifen is a:
 
-A. SERM (selective estrogen receptor modulator)
-B. Aromatase inhibitor
+A. Aromatase inhibitor
+B. SERM (selective estrogen receptor modulator)
 C. Anthracycline
 D. Vinca alkaloid
 
@@ -1969,16 +1969,16 @@ D. Platinum
 
 **Q127.** REVLIMID REMS applies to:
 
-A. Lenalidomide
+A. Vincristine
 B. Methotrexate
 C. Doxorubicin
-D. Vincristine
+D. Lenalidomide
 
 **Q128.** iPLEDGE REMS applies to:
 
 A. Methotrexate
-B. Isotretinoin
-C. Clozapine
+B. Clozapine
+C. Isotretinoin
 D. Warfarin
 
 **Q129.** Capecitabine is the:
@@ -1991,22 +1991,22 @@ D. Vinca alkaloid
 **Q130.** Hydroxychloroquine (Plaquenil) requires routine monitoring of:
 
 A. Renal function
-B. Retinal exams
-C. Thyroid
+B. Thyroid
+C. Retinal exams
 D. Glucose
 
 **Q131.** Methotrexate for rheumatoid arthritis is dosed:
 
 A. Daily
-B. Weekly (NOT daily)
-C. Hourly
+B. Hourly
+C. Weekly (NOT daily)
 D. Monthly
 
 **Q132.** TNF inhibitors (adalimumab, etanercept) require screening before initiation for:
 
-A. TB and HBV
+A. Hypertension
 B. Diabetes
-C. Hypertension
+C. TB and HBV
 D. Migraine
 
 **Q133.** Live vaccines (MMR, varicella) are contraindicated in patients on:
@@ -2019,16 +2019,16 @@ D. Antihistamines
 **Q134.** Tofacitinib (Xeljanz) is a:
 
 A. TNF inhibitor
-B. JAK inhibitor (BBW CV/malignancy)
+B. Aromatase inhibitor
 C. SERM
-D. Aromatase inhibitor
+D. JAK inhibitor (BBW CV/malignancy)
 
 **Q135.** Oral chemotherapy is:
 
 A. Not hazardous (lower exposure)
-B. Still hazardous under USP <800> — handling requirements apply
+B. Schedule II
 C. OTC
-D. Schedule II
+D. Still hazardous under USP <800> — handling requirements apply
 
 **Q136.** Imatinib (Gleevec) is a:
 
@@ -2053,17 +2053,17 @@ D. Both tables
 
 **Q139.** Cisplatin's dose-limiting toxicity is:
 
-A. Cardiotoxicity
-B. Nephrotoxicity (and ototoxicity)
+A. Nephrotoxicity (and ototoxicity)
+B. Cardiotoxicity
 C. Hepatic toxicity
 D. SJS
 
 **Q140.** Immune checkpoint inhibitors (pembrolizumab, nivolumab) cause:
 
 A. Predictable cardiotoxicity
-B. Immune-related adverse events (colitis, pneumonitis, endocrinopathies)
+B. Renal toxicity primarily
 C. Pulmonary fibrosis only
-D. Renal toxicity primarily
+D. Immune-related adverse events (colitis, pneumonitis, endocrinopathies)
 
 ### Section 2.8 — OTC and Supplements (20 questions)
 
@@ -2083,8 +2083,8 @@ D. 3,000 mg/day
 
 **Q143.** Aspirin 81 mg is used for:
 
-A. Acute pain
-B. Cardioprotection (antiplatelet effect)
+A. Cardioprotection (antiplatelet effect)
+B. Acute pain
 C. Fever
 D. Sleep
 
@@ -2104,31 +2104,31 @@ D. 24 hours
 
 **Q146.** Diphenhydramine OTC is found in:
 
-A. Tylenol PM, ZzzQuil, Sominex
+A. Pepcid AC
 B. Mucinex
-C. Pepcid AC
+C. Tylenol PM, ZzzQuil, Sominex
 D. Tums
 
 **Q147.** Pseudoephedrine sale requires:
 
 A. No restrictions
-B. Behind-counter logbook, photo ID, 3.6 g/day, 9 g/30 days, 2-year retention
+B. Pharmacy refusal
 C. Schedule II prescription
-D. Pharmacy refusal
+D. Behind-counter logbook, photo ID, 3.6 g/day, 9 g/30 days, 2-year retention
 
 **Q148.** St. John's Wort interacts with warfarin by:
 
-A. Inducing CYP3A4 — decreases warfarin effect
+A. Direct binding
 B. Inhibiting CYP3A4 — increases warfarin effect
-C. Direct binding
+C. Inducing CYP3A4 — decreases warfarin effect
 D. No interaction
 
 **Q149.** Grapefruit juice interacts with simvastatin by:
 
 A. Inducing CYP3A4 — decreases simvastatin
-B. Inhibiting CYP3A4 — increases simvastatin (myopathy risk)
+B. No interaction
 C. Direct binding
-D. No interaction
+D. Inhibiting CYP3A4 — increases simvastatin (myopathy risk)
 
 **Q150.** A patient on warfarin asks about taking ginkgo biloba. The pharmacist may flag:
 
@@ -2139,29 +2139,29 @@ D. SJS
 
 **Q151.** Kava is associated with:
 
-A. Hepatotoxicity advisory
+A. SJS
 B. Hyperkalemia
-C. SJS
+C. Hepatotoxicity advisory
 D. Renal toxicity
 
 **Q152.** Pregnancy category A/B/C/D/X labeling was replaced by:
 
-A. PLLR (Pregnancy and Lactation Labeling Rule) narrative labeling, December 2014
+A. The NDC system
 B. Schedule II labeling
 C. The Joint Commission
-D. The NDC system
+D. PLLR (Pregnancy and Lactation Labeling Rule) narrative labeling, December 2014
 
 **Q153.** Loperamide (Imodium) cardiac arrhythmia is associated with:
 
 A. Standard OTC dosing
-B. Megadose abuse
-C. Single use
+B. Single use
+C. Megadose abuse
 D. Pediatric use
 
 **Q154.** A patient asks for a melatonin recommendation. The technician notes that melatonin is:
 
-A. A controlled substance
-B. A supplement, not FDA-regulated as a drug
+A. A supplement, not FDA-regulated as a drug
+B. A controlled substance
 C. Schedule IV
 D. Behind-counter only
 
@@ -2182,15 +2182,15 @@ D. Hypoglycemia
 **Q157.** OTC famotidine (Pepcid AC) is a:
 
 A. PPI
-B. H2 blocker
+B. Antiemetic
 C. Antacid
-D. Antiemetic
+D. H2 blocker
 
 **Q158.** Loratadine, cetirizine, and fexofenadine are:
 
 A. 1st-generation antihistamines
-B. 2nd-generation antihistamines (non-sedating preferred)
-C. PPIs
+B. PPIs
+C. 2nd-generation antihistamines (non-sedating preferred)
 D. Decongestants
 
 **Q159.** Levothyroxine separation from iron and calcium supplements is recommended at:
@@ -2202,10 +2202,181 @@ D. 24 hours
 
 **Q160.** A patient on simvastatin should NOT consume:
 
-A. Grapefruit juice
+A. Water
 B. Orange juice
 C. Apple juice
-D. Water
+D. Grapefruit juice
+
+
+### Mixed Review — Cross-Section Medications (24 questions)
+
+**Q161.** Chlorthalidone is best classified as:
+
+A. A thiazide diuretic
+B. A loop diuretic
+C. A potassium-sparing diuretic
+D. A carbonic anhydrase inhibitor
+
+**Q162.** Which diuretic class is most associated with ototoxicity at high intravenous doses?
+
+A. Thiazides
+B. Osmotic diuretics
+C. Potassium-sparing diuretics
+D. Loop diuretics
+
+**Q163.** Nimodipine (Nimotop) is indicated only for:
+
+A. Essential hypertension
+B. Subarachnoid hemorrhage
+C. Atrial fibrillation rate control
+D. Stable angina
+
+**Q164.** Oral semaglutide (Rybelsus) must be taken:
+
+A. With a full meal
+B. At bedtime with milk
+C. On an empty stomach with up to 4 oz of water, and no food for 30 minutes
+D. Immediately after breakfast
+
+**Q165.** Propylthiouracil (PTU) is preferred over methimazole in:
+
+A. Elderly patients
+B. Renal impairment
+C. Pediatric patients
+D. First-trimester pregnancy and thyroid storm
+
+**Q166.** Promethazine (Phenergan) injection carries a boxed warning for:
+
+A. QT prolongation
+B. Tardive dyskinesia
+C. Severe tissue injury
+D. Hepatotoxicity
+
+**Q167.** Metoclopramide (Reglan) carries a boxed warning for:
+
+A. Hypoglycemia
+B. Aortic aneurysm
+C. Neuropsychiatric events
+D. Tardive dyskinesia with long-term use
+
+**Q168.** A scopolamine transdermal patch for motion sickness is applied:
+
+A. To the upper arm for 24 hours
+B. Behind the ear for 72 hours
+C. To the chest for 7 days
+D. To the abdomen for 12 hours
+
+**Q169.** Which sleep aid is NOT a federally controlled substance?
+
+A. Zolpidem
+B. Eszopiclone
+C. Ramelteon
+D. Temazepam
+
+**Q170.** Under the MAT Act of 2022, a practitioner who wishes to prescribe buprenorphine for opioid use disorder must hold:
+
+A. A DEA registration that includes Schedule III
+B. A DATA-2000 X-waiver
+C. A separate opioid treatment program license
+D. A state-issued MAT certificate
+
+**Q171.** Erenumab (Aimovig) belongs to which migraine drug class?
+
+A. Triptans
+B. CGRP antagonists
+C. Ergot alkaloids
+D. NSAIDs
+
+**Q172.** FDA approved Narcan nasal spray for over-the-counter sale in:
+
+A. March 2020
+B. March 2023
+C. June 2025
+D. December 2014
+
+**Q173.** Terbinafine (Lamisil), used for onychomycosis, requires monitoring for:
+
+A. Hepatotoxicity
+B. Nephrotoxicity
+C. Ototoxicity
+D. Retinal toxicity
+
+**Q174.** Before starting a TNF inhibitor such as adalimumab (Humira), the patient must be screened for:
+
+A. G6PD deficiency
+B. Tuberculosis and hepatitis B
+C. HLA-B*1502
+D. Sulfa allergy
+
+**Q175.** Ibuprofen's over-the-counter maximum daily dose is:
+
+A. 800 mg
+B. 1.2 g
+C. 2.4 g
+D. 3.2 g
+
+**Q176.** Which beta-blocker is non-selective and also blocks alpha receptors?
+
+A. Atenolol
+B. Bisoprolol
+C. Carvedilol
+D. Metoprolol succinate
+
+**Q177.** Among the calcium channel blockers, verapamil is most associated with:
+
+A. Peripheral edema
+B. Hyperkalemia
+C. Dry cough
+D. Constipation
+
+**Q178.** Which insulin pair may be mixed in the same syringe, with the regular insulin drawn up first?
+
+A. Glargine and lispro
+B. Degludec and aspart
+C. Detemir and NPH
+D. NPH and regular
+
+**Q179.** Cimetidine (Tagamet) is distinguished from the other H2 blockers by:
+
+A. Being a CYP inhibitor with many drug interactions
+B. Being available only by prescription
+C. Having no OTC form
+D. Causing photosensitivity
+
+**Q180.** Lithium's narrow therapeutic index requires ongoing monitoring of:
+
+A. Liver enzymes only
+B. Renal and thyroid function
+C. Bone density
+D. Visual fields
+
+**Q181.** Which gout agent is used for the acute attack rather than long-term urate lowering?
+
+A. Allopurinol
+B. Colchicine
+C. Febuxostat
+D. Probenecid
+
+**Q182.** Aminoglycosides such as gentamicin and tobramycin are:
+
+A. Oral only
+B. Topical only
+C. IV or IM only, and both nephrotoxic and ototoxic
+D. Inhaled only
+
+**Q183.** Low-dose methotrexate for rheumatoid arthritis is dosed:
+
+A. Once weekly
+B. Once daily
+C. Twice daily
+D. Every 8 hours
+
+**Q184.** Which herbal product carries a hepatotoxicity advisory?
+
+A. Kava
+B. Ginkgo biloba
+C. Saw palmetto
+D. Echinacea
 
 <div class="pagebreak"></div>
 
@@ -2213,166 +2384,190 @@ D. Water
 
 *(Each answer key entry: correct letter, brief rationale, chapter back-reference, source tag where applicable. For Part 7 full-length tests, the 4-move rationale format applies.)*
 
-**Q1: B** — ACE inhibitors end in -pril. (See 2.1)
-**Q2: A** — ARBs end in -sartan. (See 2.1)
-**Q3: A** — Lisinopril is an ACE inhibitor. (See 2.1) `[FDA PI: lisinopril]`
+**Q1: A** — ACE inhibitors end in -pril. (See 2.1)
+**Q2: D** — ARBs end in -sartan. (See 2.1)
+**Q3: D** — Lisinopril is an ACE inhibitor. (See 2.1) `[FDA PI: lisinopril]`
 **Q4: B** — Succinate ER (once daily) vs tartrate IR (twice daily); not interchangeable. (See 2.1) `[FDA PI: metoprolol]`
-**Q5: B** — Switch from ACE to ARB for persistent dry cough. (See 2.1)
-**Q6: C** — Amlodipine is a dihydropyridine CCB. (See 2.1)
-**Q7: B** — Atorvastatin is a statin (HMG-CoA reductase inhibitor). (See 2.1)
+**Q5: A** — Switch from ACE to ARB for persistent dry cough. (See 2.1)
+**Q6: A** — Amlodipine is a dihydropyridine CCB. (See 2.1)
+**Q7: A** — Atorvastatin is a statin (HMG-CoA reductase inhibitor). (See 2.1)
 **Q8: C** — INR therapeutic range 2.0–3.0 for most indications. (See 2.1) `[ISMP]`
-**Q9: B** — Vitamin K reverses warfarin. (See 2.1)
-**Q10: A** — Protamine sulfate reverses heparin. (See 2.1)
-**Q11: A** — Spironolactone + ACE inhibitor = hyperkalemia. (See 2.1)
+**Q9: D** — Vitamin K reverses warfarin. (See 2.1)
+**Q10: C** — Protamine sulfate reverses heparin. (See 2.1)
+**Q11: D** — Spironolactone + ACE inhibitor = hyperkalemia. (See 2.1)
 **Q12: B** — Amlodipine commonly causes peripheral edema. (See 2.1)
-**Q13: B** — Grapefruit juice with simvastatin = CYP3A4 inhibition, myopathy risk. (See 2.1)
+**Q13: D** — Grapefruit juice with simvastatin = CYP3A4 inhibition, myopathy risk. (See 2.1)
 **Q14: A** — Consistent vitamin K intake (leafy greens) on warfarin. (See 2.1)
-**Q15: B** — Apixaban is a factor Xa inhibitor (DOAC). (See 2.1)
-**Q16: B** — Idarucizumab reverses dabigatran. (See 2.1)
+**Q15: A** — Apixaban is a factor Xa inhibitor (DOAC). (See 2.1)
+**Q16: C** — Idarucizumab reverses dabigatran. (See 2.1)
 **Q17: A** — Nitroglycerin SL: 1 tab every 5 min × 3, call 911 if not relieved. (See 2.1)
-**Q18: C** — Amiodarone toxicity: thyroid, lung, liver, eyes, skin — not primary renal. (See 2.1)
+**Q18: D** — Amiodarone toxicity: thyroid, lung, liver, eyes, skin — not primary renal. (See 2.1)
 **Q19: A** — Digoxin TI 0.8–2.0 ng/mL. (See 2.1)
-**Q20: D** — Metoprolol is cardioselective (β1). (See 2.1)
+**Q20: B** — Metoprolol is cardioselective (β1). (See 2.1)
 **Q21: D** — Insulin glargine duration is 24+ hours. (See 2.2) `[Lantus PI]`
-**Q22: A** — Insulin lispro is a rapid-acting analog. (See 2.2)
-**Q23: B** — Unopened insulin: refrigerator 2–8 °C. (See 2.2)
-**Q24: B** — Glargine cannot be mixed with other insulins. (See 2.2)
-**Q25: B** — Hold metformin before IV contrast administration. (See 2.2)
-**Q26: C** — Glyburide is on the Beers list. (See 2.2)
+**Q22: D** — Insulin lispro is a rapid-acting analog. (See 2.2)
+**Q23: C** — Unopened insulin: refrigerator 2–8 °C. (See 2.2)
+**Q24: C** — Glargine cannot be mixed with other insulins. (See 2.2)
+**Q25: C** — Hold metformin before IV contrast administration. (See 2.2)
+**Q26: A** — Glyburide is on the Beers list. (See 2.2)
 **Q27: A** — Sitagliptin is a DPP-4 inhibitor. (See 2.2)
 **Q28: B** — Empagliflozin is an SGLT2 inhibitor. (See 2.2)
 **Q29: B** — Semaglutide is SQ; Rybelsus is the oral form. (See 2.2)
 **Q30: B** — Tirzepatide is a dual GIP/GLP-1 agonist. (See 2.2)
-**Q31: B** — Levothyroxine on empty stomach with water 30–60 min before food/drugs. (See 2.2)
+**Q31: A** — Levothyroxine on empty stomach with water 30–60 min before food/drugs. (See 2.2)
 **Q32: B** — Brand consistency matters for levothyroxine (NTI). (See 2.2)
-**Q33: B** — Prednisone is the prodrug → prednisolone. (See 2.2)
-**Q34: A** — Do not stop long-term steroids abruptly. (See 2.2)
-**Q35: A** — Pioglitazone carries a heart failure warning. (See 2.2)
-**Q36: B** — Rybelsus: empty stomach, ≤ 4 oz water, no food 30 min. (See 2.2)
-**Q37: C** — Separate levothyroxine and calcium by 4 hours. (See 2.2)
+**Q33: D** — Prednisone is the prodrug → prednisolone. (See 2.2)
+**Q34: C** — Do not stop long-term steroids abruptly. (See 2.2)
+**Q35: D** — Pioglitazone carries a heart failure warning. (See 2.2)
+**Q36: A** — Rybelsus: empty stomach, ≤ 4 oz water, no food 30 min. (See 2.2)
+**Q37: D** — Separate levothyroxine and calcium by 4 hours. (See 2.2)
 **Q38: B** — Methimazole is for hyperthyroidism. (See 2.2)
-**Q39: B** — Medrol Dosepak = methylprednisolone 6-day taper. (See 2.2)
+**Q39: C** — Medrol Dosepak = methylprednisolone 6-day taper. (See 2.2)
 **Q40: A** — Testosterone is Schedule III. (See 2.2)
-**Q41: B** — Omeprazole is a PPI. (See 2.3)
+**Q41: A** — Omeprazole is a PPI. (See 2.3)
 **Q42: B** — OTC PPIs labeled for 14-day course. (See 2.3)
-**Q43: B** — Long-term PPIs: B12, magnesium deficiency. (See 2.3) `[FDA DSC]`
+**Q43: D** — Long-term PPIs: B12, magnesium deficiency. (See 2.3) `[FDA DSC]`
 **Q44: B** — Famotidine is an H2 blocker. (See 2.3)
-**Q45: A** — Ondansetron — QT prolongation. (See 2.3)
-**Q46: A** — Metoclopramide — tardive dyskinesia BBW. (See 2.3)
-**Q47: C** — Albuterol is a SABA. (See 2.3)
-**Q48: B** — Salmeterol is a LABA. (See 2.3)
-**Q49: B** — LABA monotherapy in asthma is contraindicated. (See 2.3) `[FDA DSC]`
-**Q50: A** — Advair = fluticasone (ICS) + salmeterol (LABA). (See 2.3)
-**Q51: A** — Montelukast — neuropsychiatric BBW. (See 2.3) `[FDA DSC, March 4, 2020]`
-**Q52: B** — Loratadine is 2nd-gen, non-sedating. (See 2.3)
+**Q45: C** — Ondansetron — QT prolongation. (See 2.3)
+**Q46: C** — Metoclopramide — tardive dyskinesia BBW. (See 2.3)
+**Q47: B** — Albuterol is a SABA. (See 2.3)
+**Q48: A** — Salmeterol is a LABA. (See 2.3)
+**Q49: A** — LABA monotherapy in asthma is contraindicated. (See 2.3) `[FDA DSC]`
+**Q50: D** — Advair = fluticasone (ICS) + salmeterol (LABA). (See 2.3)
+**Q51: B** — Montelukast — neuropsychiatric BBW. (See 2.3) `[FDA DSC, March 4, 2020]`
+**Q52: C** — Loratadine is 2nd-gen, non-sedating. (See 2.3)
 **Q53: B** — Diphenhydramine: 1st-gen, sedating, Beers list. (See 2.3)
-**Q54: C** — Pseudoephedrine CMEA: 3.6 g/day, 9 g/30 days, 2-year log retention. (See 2.3)
+**Q54: A** — Pseudoephedrine CMEA: 3.6 g/day, 9 g/30 days, 2-year log retention. (See 2.3)
 **Q55: A** — Ranitidine NDMA contamination — withdrawn April 2020. (See 2.3) `[FDA DSC]`
-**Q56: C** — Tiotropium is long-acting inhaled anticholinergic. (See 2.3)
-**Q57: A** — Promethazine IV — tissue injury BBW. (See 2.3)
-**Q58: B** — Ranitidine was withdrawn in 2020; "Zantac" OTC now contains famotidine. (See 2.3)
+**Q56: B** — Tiotropium is long-acting inhaled anticholinergic. (See 2.3)
+**Q57: B** — Promethazine IV — tissue injury BBW. (See 2.3)
+**Q58: D** — Ranitidine was withdrawn in 2020; "Zantac" OTC now contains famotidine. (See 2.3)
 **Q59: B** — Oxymetazoline ≤ 3 days to prevent rebound. (See 2.3)
-**Q60: B** — Loperamide arrhythmia at megadose abuse. (See 2.3)
-**Q61: A** — Fluoxetine is an SSRI. (See 2.4)
-**Q62: B** — Duloxetine is an SNRI. (See 2.4)
-**Q63: B** — Bupropion: depression and smoking cessation. (See 2.4)
+**Q60: A** — Loperamide arrhythmia at megadose abuse. (See 2.3)
+**Q61: D** — Fluoxetine is an SSRI. (See 2.4)
+**Q62: C** — Duloxetine is an SNRI. (See 2.4)
+**Q63: D** — Bupropion: depression and smoking cessation. (See 2.4)
 **Q64: A** — SSRI + MAOI = serotonin syndrome. (See 2.4)
 **Q65: B** — Clozapine REMS removed June 13, 2025. (See 2.4) `[FDA DSC]`
-**Q66: B** — Atypical antipsychotics. (See 2.4)
+**Q66: D** — Atypical antipsychotics. (See 2.4)
 **Q67: A** — Lithium TI 0.6–1.2 mEq/L. (See 2.4)
-**Q68: A** — Carbamazepine HLA-B*1502 BBW. (See 2.4)
+**Q68: D** — Carbamazepine HLA-B*1502 BBW. (See 2.4)
 **Q69: A** — Methylphenidate is Schedule II. (See 2.4)
 **Q70: C** — Alprazolam is Schedule IV. (See 2.4)
 **Q71: C** — Zolpidem is Schedule IV. (See 2.4)
-**Q72: A** — Flumazenil reverses benzodiazepines. (See 2.4)
+**Q72: D** — Flumazenil reverses benzodiazepines. (See 2.4)
 **Q73: B** — Buprenorphine is Schedule III. (See 2.4)
-**Q74: B** — MAT Act 2022 eliminated the X-waiver. (See 2.4) `[MAT Act, Consolidated Appropriations Act 2023]`
+**Q74: A** — MAT Act 2022 eliminated the X-waiver. (See 2.4) `[MAT Act, Consolidated Appropriations Act 2023]`
 **Q75: C** — Gabapentin federally non-controlled; some states schedule it. (See 2.4)
 **Q76: D** — Pregabalin federally Schedule V. (See 2.4)
-**Q77: A** — Valproic acid on NIOSH 2024 Table 2. (See 2.4) `[NIOSH 2024]`
-**Q78: B** — Lamotrigine requires slow titration (SJS). (See 2.4)
+**Q77: C** — Valproic acid on NIOSH 2024 Table 2. (See 2.4) `[NIOSH 2024]`
+**Q78: C** — Lamotrigine requires slow titration (SJS). (See 2.4)
 **Q79: B** — Mifepristone REMS replaces clozapine as ETASU archetype. (See 2.4)
 **Q80: A** — Linezolid has MAOI properties — serotonin syndrome risk. (See 2.4)
 **Q81: C** — Acetaminophen adult max 4 g/day (healthy). (See 2.5)
 **Q82: B** — NAC is the acetaminophen antidote. (See 2.5)
 **Q83: A** — Ketorolac 5-day max. (See 2.5)
 **Q84: B** — Major opioids are Schedule II. (See 2.5)
-**Q85: B** — Hydromorphone 5–7× more potent than morphine. (See 2.5)
+**Q85: D** — Hydromorphone 5–7× more potent than morphine. (See 2.5)
 **Q86: C** — Tramadol Schedule IV (2014). (See 2.5)
 **Q87: B** — Buprenorphine Schedule III. (See 2.5)
-**Q88: A** — Naloxone reverses opioid overdose; standing order all 50 states. (See 2.5)
-**Q89: B** — Sumatriptan is a triptan for migraine. (See 2.5)
-**Q90: B** — Allopurinol — HLA-B*5801 (Asian ancestries) SJS risk. (See 2.5)
-**Q91: A** — Colchicine for acute gout. (See 2.5)
+**Q88: C** — Naloxone reverses opioid overdose; standing order all 50 states. (See 2.5)
+**Q89: C** — Sumatriptan is a triptan for migraine. (See 2.5)
+**Q90: A** — Allopurinol — HLA-B*5801 (Asian ancestries) SJS risk. (See 2.5)
+**Q91: D** — Colchicine for acute gout. (See 2.5)
 **Q92: B** — Carisoprodol Schedule IV (abuse potential). (See 2.5)
-**Q93: A** — Opioid + benzo BBW respiratory depression and death. (See 2.5)
-**Q94: A** — Cyclobenzaprine anticholinergic in the elderly. (See 2.5)
+**Q93: C** — Opioid + benzo BBW respiratory depression and death. (See 2.5)
+**Q94: C** — Cyclobenzaprine anticholinergic in the elderly. (See 2.5)
 **Q95: B** — CDC: 50 MME/day caution, 90 MME/day high risk. (See 2.5) `[CDC Opioid Guidance 2022]`
-**Q96: A** — Aspirin in children <19 — Reye's syndrome. (See 2.5)
-**Q97: B** — Ketorolac for short-term moderate-severe pain (5-day max). (See 2.5)
+**Q96: B** — Aspirin in children <19 — Reye's syndrome. (See 2.5)
+**Q97: C** — Ketorolac for short-term moderate-severe pain (5-day max). (See 2.5)
 **Q98: B** — Celecoxib is COX-2 selective with CV BBW. (See 2.5)
-**Q99: B** — Warfarin + aspirin = bleeding risk; route to pharmacist. (See 2.5)
-**Q100: B** — Vincristine intrathecal is fatal. (See 2.5, 2.7) `[ISMP; WHO]`
-**Q101: B** — Amoxicillin is an aminopenicillin. (See 2.6)
+**Q99: C** — Warfarin + aspirin = bleeding risk; route to pharmacist. (See 2.5)
+**Q100: A** — Vincristine intrathecal is fatal. (See 2.5, 2.7) `[ISMP; WHO]`
+**Q101: A** — Amoxicillin is an aminopenicillin. (See 2.6)
 **Q102: C** — Current cephalosporin cross-reactivity ~1%. (See 2.6)
-**Q103: C** — Azithromycin is a macrolide. (See 2.6)
+**Q103: D** — Azithromycin is a macrolide. (See 2.6)
 **Q104: D** — Cipro/levo = fluoroquinolones. (See 2.6)
 **Q105: A** — FQ BBW: tendinitis/rupture, peripheral neuropathy, CNS, aortic aneurysm. (See 2.6) `[FDA PI]`
-**Q106: B** — Doxycycline chelates with dairy, iron, Ca, Mg, Al, Zn. (See 2.6)
+**Q106: D** — Doxycycline chelates with dairy, iron, Ca, Mg, Al, Zn. (See 2.6)
 **Q107: B** — Bactrim potentiates warfarin → bleeding risk. (See 2.6)
-**Q108: B** — Vancomycin red man = infusion rate, not allergy. (See 2.6)
-**Q109: B** — Metronidazole + alcohol = disulfiram-like reaction. (See 2.6)
-**Q110: A** — Avoid nitrofurantoin in CrCl < 30. (See 2.6)
-**Q111: B** — Oseltamivir for influenza. (See 2.6)
-**Q112: A** — Valacyclovir for herpes. (See 2.6)
+**Q108: D** — Vancomycin red man = infusion rate, not allergy. (See 2.6)
+**Q109: D** — Metronidazole + alcohol = disulfiram-like reaction. (See 2.6)
+**Q110: C** — Avoid nitrofurantoin in CrCl < 30. (See 2.6)
+**Q111: D** — Oseltamivir for influenza. (See 2.6)
+**Q112: D** — Valacyclovir for herpes. (See 2.6)
 **Q113: B** — Sofosbuvir/velpatasvir (Epclusa) for HCV. (See 2.6)
-**Q114: B** — Paxlovid = nirmatrelvir + ritonavir (CYP3A4 inhibitor). (See 2.6)
-**Q115: B** — Review the statin–Paxlovid interaction (ritonavir CYP3A4). (See 2.6)
-**Q116: B** — Fluconazole is an azole antifungal. (See 2.6)
+**Q114: D** — Paxlovid = nirmatrelvir + ritonavir (CYP3A4 inhibitor). (See 2.6)
+**Q115: C** — Review the statin–Paxlovid interaction (ritonavir CYP3A4). (See 2.6)
+**Q116: D** — Fluconazole is an azole antifungal. (See 2.6)
 **Q117: C** — Caspofungin and micafungin are IV echinocandins. (See 2.6)
 **Q118: A** — Linezolid + SSRI = serotonin syndrome (MAOI-like). (See 2.6)
-**Q119: B** — Oral vancomycin for *C. difficile*. (See 2.6)
-**Q120: A** — Clindamycin BBW: *C. difficile*. (See 2.6)
-**Q121: B** — Cyclophosphamide is an alkylating agent. (See 2.7)
-**Q122: A** — Methotrexate is an antimetabolite (folate antagonist). (See 2.7)
+**Q119: A** — Oral vancomycin for *C. difficile*. (See 2.6)
+**Q120: B** — Clindamycin BBW: *C. difficile*. (See 2.6)
+**Q121: C** — Cyclophosphamide is an alkylating agent. (See 2.7)
+**Q122: D** — Methotrexate is an antimetabolite (folate antagonist). (See 2.7)
 **Q123: B** — Vincristine intrathecal is fatal. (See 2.7)
-**Q124: B** — Doxorubicin: cumulative cardiotoxicity. (See 2.7)
-**Q125: A** — Tamoxifen is a SERM. (See 2.7)
+**Q124: C** — Doxorubicin: cumulative cardiotoxicity. (See 2.7)
+**Q125: B** — Tamoxifen is a SERM. (See 2.7)
 **Q126: B** — Pembrolizumab is a PD-1 immune checkpoint inhibitor. (See 2.7)
-**Q127: A** — REVLIMID REMS = lenalidomide. (See 2.7)
-**Q128: B** — iPLEDGE = isotretinoin. (See 2.7)
+**Q127: D** — REVLIMID REMS = lenalidomide. (See 2.7)
+**Q128: C** — iPLEDGE = isotretinoin. (See 2.7)
 **Q129: A** — Capecitabine is oral 5-FU prodrug. (See 2.7)
-**Q130: B** — Hydroxychloroquine: routine retinal exams. (See 2.7)
-**Q131: B** — Methotrexate for RA is **weekly**, not daily. (See 2.7)
-**Q132: A** — TNF inhibitors: screen for TB and HBV before initiation. (See 2.7)
+**Q130: C** — Hydroxychloroquine: routine retinal exams. (See 2.7)
+**Q131: C** — Methotrexate for RA is **weekly**, not daily. (See 2.7)
+**Q132: C** — TNF inhibitors: screen for TB and HBV before initiation. (See 2.7)
 **Q133: B** — Live vaccines contraindicated with significant immunosuppression. (See 2.7)
-**Q134: B** — Tofacitinib is a JAK inhibitor with CV/malignancy BBW. (See 2.7)
-**Q135: B** — Oral chemo: USP <800> still applies. (See 2.7)
+**Q134: D** — Tofacitinib is a JAK inhibitor with CV/malignancy BBW. (See 2.7)
+**Q135: D** — Oral chemo: USP <800> still applies. (See 2.7)
 **Q136: A** — Imatinib is a TKI. (See 2.7)
 **Q137: B** — 2024 NIOSH uses 2 tables. (See 2.7, 3.5) `[NIOSH 2024]`
 **Q138: B** — Warfarin on Table 2 (reproductive hazard column). (See 2.7)
-**Q139: B** — Cisplatin: nephrotoxicity, ototoxicity. (See 2.7)
-**Q140: B** — Immune checkpoint inhibitors: immune-related adverse events. (See 2.7)
+**Q139: A** — Cisplatin: nephrotoxicity, ototoxicity. (See 2.7)
+**Q140: D** — Immune checkpoint inhibitors: immune-related adverse events. (See 2.7)
 **Q141: B** — OTC ibuprofen max 1,200 mg/day. (See 2.8)
 **Q142: B** — Naproxen OTC max 660 mg/day. (See 2.8)
-**Q143: B** — Aspirin 81 mg cardioprotective. (See 2.8)
+**Q143: A** — Aspirin 81 mg cardioprotective. (See 2.8)
 **Q144: A** — Aspirin in children <19 — Reye's syndrome. (See 2.8)
 **Q145: A** — OTC PPI 14-day course; max 3 per year. (See 2.8)
-**Q146: A** — Diphenhydramine in Tylenol PM, ZzzQuil, Sominex. (See 2.8)
-**Q147: B** — Pseudoephedrine: CMEA logbook, photo ID, 3.6 g/day, 9 g/30 days, 2-year retention. (See 2.8)
-**Q148: A** — St. John's Wort induces CYP3A4 → decreases warfarin effect. (See 2.8)
-**Q149: B** — Grapefruit inhibits CYP3A4 → increases simvastatin → myopathy. (See 2.8)
+**Q146: C** — Diphenhydramine in Tylenol PM, ZzzQuil, Sominex. (See 2.8)
+**Q147: D** — Pseudoephedrine: CMEA logbook, photo ID, 3.6 g/day, 9 g/30 days, 2-year retention. (See 2.8)
+**Q148: C** — St. John's Wort induces CYP3A4 → decreases warfarin effect. (See 2.8)
+**Q149: D** — Grapefruit inhibits CYP3A4 → increases simvastatin → myopathy. (See 2.8)
 **Q150: A** — Ginkgo + warfarin = bleeding risk. (See 2.8)
-**Q151: A** — Kava hepatotoxicity advisory. (See 2.8)
-**Q152: A** — PLLR (Pregnancy and Lactation Labeling Rule), December 2014. (See 2.8) `[FDA PLLR Final Rule]`
-**Q153: B** — Loperamide arrhythmia in megadose abuse. (See 2.8)
-**Q154: B** — Melatonin is a supplement (not FDA-regulated as drug). (See 2.8)
+**Q151: C** — Kava hepatotoxicity advisory. (See 2.8)
+**Q152: D** — PLLR (Pregnancy and Lactation Labeling Rule), December 2014. (See 2.8) `[FDA PLLR Final Rule]`
+**Q153: C** — Loperamide arrhythmia in megadose abuse. (See 2.8)
+**Q154: A** — Melatonin is a supplement (not FDA-regulated as drug). (See 2.8)
 **Q155: B** — Acetaminophen 3 g/day max in alcohol or hepatic concerns. (See 2.8)
 **Q156: A** — Bismuth subsalicylate — Reye's risk in children. (See 2.8)
-**Q157: B** — OTC famotidine is an H2 blocker. (See 2.8)
-**Q158: B** — Loratadine, cetirizine, fexofenadine = 2nd-gen, non-sedating. (See 2.8)
+**Q157: D** — OTC famotidine is an H2 blocker. (See 2.8)
+**Q158: C** — Loratadine, cetirizine, fexofenadine = 2nd-gen, non-sedating. (See 2.8)
 **Q159: C** — Separate levothyroxine and iron/calcium by 4 hours. (See 2.8)
-**Q160: A** — Avoid grapefruit juice with simvastatin. (See 2.8)
+**Q160: D** — Avoid grapefruit juice with simvastatin. (See 2.8)
+**Q161: A** — Chlorthalidone is a thiazide diuretic used for hypertension; thiazides are associated with hypokalemia, hyperuricemia, and hyperglycemia. (See 2.1)
+**Q162: D** — Loop diuretics such as furosemide carry ototoxicity risk at high IV doses, along with hypokalemia, hyponatremia, and nephrotoxicity. (See 2.1)
+**Q163: B** — Nimodipine is the dihydropyridine reserved for subarachnoid hemorrhage; the other dihydropyridines are used for hypertension and angina. (See 2.1)
+**Q164: C** — Rybelsus is the one oral GLP-1 agonist and has a strict empty-stomach administration window; the rest of the class is subcutaneous. (See 2.2) `[Rybelsus PI]`
+**Q165: D** — PTU is preferred in first-trimester pregnancy and in thyroid storm; methimazole is otherwise the usual agent. (See 2.2)
+**Q166: C** — Promethazine IV carries a boxed warning for severe tissue injury; deep IM or central line administration is preferred. (See 2.3)
+**Q167: D** — Metoclopramide's boxed warning covers tardive dyskinesia, which is why courses are kept short. (See 2.3)
+**Q168: B** — The scopolamine patch is placed behind the ear and worn for 72 hours. (See 2.3)
+**Q169: C** — Ramelteon is a melatonin receptor agonist and is non-controlled; zolpidem and eszopiclone are Schedule IV and temazepam is a Schedule IV benzodiazepine. (See 2.4)
+**Q170: A** — The MAT Act eliminated the X-waiver; any DEA-registered Schedule III practitioner may now prescribe buprenorphine for OUD. (See 2.4)
+**Q171: B** — Erenumab is an injectable CGRP antagonist; ubrogepant and rimegepant are the oral CGRP agents and sumatriptan is a triptan. (See 2.5)
+**Q172: B** — Narcan nasal spray became OTC in March 2023; naloxone standing orders exist in all 50 states. (See 2.5)
+**Q173: A** — Terbinafine carries hepatotoxicity risk; hydroxychloroquine is the agent associated with retinal monitoring. (See 2.6)
+**Q174: B** — TNF inhibitors require TB and HBV screening before initiation, and live vaccines are contraindicated during therapy. (See 2.7)
+**Q175: B** — OTC ibuprofen is capped at 1.2 g/day; the prescription maximum is 3.2 g/day. (See 2.8, 2.5)
+**Q176: C** — Carvedilol and labetalol are non-selective beta-blockers that also block alpha receptors; atenolol, bisoprolol, and metoprolol are cardioselective. (See 2.1)
+**Q177: D** — Constipation is verapamil's signature adverse effect; peripheral edema belongs to the dihydropyridines, especially amlodipine. (See 2.1)
+**Q178: D** — NPH and regular may be mixed, drawing the clear regular insulin before the cloudy NPH. Glargine, detemir, and degludec are never mixed. (See 2.2)
+**Q179: A** — Cimetidine inhibits CYP enzymes and carries far more interactions than famotidine or nizatidine. (See 2.3)
+**Q180: B** — Lithium runs a 0.6–1.2 mEq/L window with renal and thyroid monitoring. (See 2.4)
+**Q181: B** — Colchicine treats the acute attack; allopurinol and febuxostat lower urate long term and probenecid is uricosuric. (See 2.5)
+**Q182: C** — Aminoglycosides are given IV or IM and carry nephrotoxicity and ototoxicity risk. (See 2.6)
+**Q183: A** — Low-dose methotrexate for RA is weekly, not daily; daily dosing is a documented fatal-error scenario. (See 2.7)
+**Q184: A** — Kava is the anxiolytic herb with a hepatotoxicity advisory; ginkgo and saw palmetto are flagged for bleeding risk. (See 2.8)
 
 <div class="pagebreak"></div>
 
@@ -3101,7 +3296,7 @@ Recall handling is covered in detail in Part 5.4 (Federal Requirements). At the 
 
 ## End-of-Part Questions — Part 3
 
-*120 practice questions across six sections, 20 per sub-chapter. 10 quick-recall + 8 application + 2 mixed per section.*
+*140 practice questions: 20 per sub-chapter across six sections (10 quick-recall + 8 application + 2 mixed), plus a 20-question cross-section mixed review.*
 
 ### Section 3.1 — High-Alert Medications (20 questions)
 
@@ -3109,28 +3304,28 @@ Recall handling is covered in detail in Part 5.4 (Federal Requirements). At the 
 
 A. FDA
 B. DEA
-C. ISMP
-D. USP
+C. USP
+D. ISMP
 
 **Q2.** Which of the following is on the ISMP Acute Care high-alert list?
 
 A. Acetaminophen
-B. Insulin (all formulations)
+B. Cetirizine
 C. Loratadine
-D. Cetirizine
+D. Insulin (all formulations)
 
 **Q3.** Concentrated potassium chloride injection (≥ 0.4 mEq/mL) is generally recommended to be:
 
-A. Stocked on every patient care unit
-B. Removed from patient care units; pharmacy-dispensed only
+A. Removed from patient care units; pharmacy-dispensed only
+B. Stocked on every patient care unit
 C. Stocked OTC
 D. Refrigerated at all times
 
 **Q4.** Which of the following is classified as high-alert in the acute care setting?
 
-A. Cyclophosphamide
+A. Acetaminophen
 B. Loratadine
-C. Acetaminophen
+C. Cyclophosphamide
 D. Diphenhydramine
 
 **Q5.** Independent double-check (IDC) is most commonly applied to:
@@ -3142,37 +3337,37 @@ D. OTC sales
 
 **Q6.** Which insulin formulation is so concentrated that ISMP recommends segregated storage?
 
-A. U-100 regular insulin
-B. U-500 insulin
+A. U-500 insulin
+B. U-100 regular insulin
 C. NPH insulin
 D. Glargine
 
 **Q7.** Which of the following pairs are both high-alert AND controlled substances?
 
 A. Lisinopril and acetaminophen
-B. Oxycodone and morphine
+B. Aspirin and ibuprofen
 C. Loratadine and famotidine
-D. Aspirin and ibuprofen
+D. Oxycodone and morphine
 
 **Q8.** A 2024 addition to the ISMP Acute Care high-alert list was:
 
-A. Acetaminophen
-B. Tranexamic acid injection
+A. Tranexamic acid injection
+B. Acetaminophen
 C. Loratadine
 D. Aspirin
 
 **Q9.** Neuromuscular blocking agents (paralytics) such as succinylcholine are dangerous because they:
 
 A. Cause severe hypertension
-B. Cause respiratory arrest if administered without ventilation
+B. Are inexpensive
 C. Are habit-forming
-D. Are inexpensive
+D. Cause respiratory arrest if administered without ventilation
 
 **Q10.** Which of the following is NOT considered high-alert in most settings?
 
-A. Insulin
+A. Loratadine
 B. Heparin
-C. Loratadine
+C. Insulin
 D. Warfarin
 
 **Q11.** A pharmacy technician notices a vial of concentrated KCl placed next to D5W bags in the IV room. The most appropriate action is to:
@@ -3184,45 +3379,45 @@ D. Dilute the KCl in place
 
 **Q12.** A patient is prescribed warfarin and the pharmacy is asked to verify a new INR before refilling. The technician should:
 
-A. Refuse to refill until the INR is provided
-B. Route the request to the pharmacist with the warfarin flag noted
+A. Route the request to the pharmacist with the warfarin flag noted
+B. Refuse to refill until the INR is provided
 C. Discard the prescription
 D. Sell warfarin OTC
 
 **Q13.** A standardized concentration policy for IV opioid drips is intended to:
 
 A. Lower drug cost
-B. Reduce dose calculation errors and pump programming errors
-C. Increase variety of available formulations
+B. Increase variety of available formulations
+C. Reduce dose calculation errors and pump programming errors
 D. Bypass DUR
 
 **Q14.** Which of the following is the antidote stocked for warfarin reversal?
 
 A. Naloxone
-B. Vitamin K
+B. Protamine
 C. Flumazenil
-D. Protamine
+D. Vitamin K
 
 **Q15.** Which of the following is the antidote stocked for opioid overdose reversal?
 
-A. Naloxone
+A. Andexanet alfa
 B. Flumazenil
 C. Vitamin K
-D. Andexanet alfa
+D. Naloxone
 
 **Q16.** Smart-pump dose-limit programming is part of which safe-use strategy for high-alert medications?
 
 A. Independent double-check
-B. Engineering controls that prevent errors at the pump
-C. Standardized concentration
+B. Standardized concentration
+C. Engineering controls that prevent errors at the pump
 D. Pre-filled syringe use
 
 **Q17.** A pharmacy receives an order for insulin U-500. The most appropriate storage and labeling practice is:
 
 A. Stock next to U-100 vials with no extra labeling
-B. Segregate U-500 and label "CONCENTRATED — U-500"
+B. Discard the order
 C. Stock OTC
-D. Discard the order
+D. Segregate U-500 and label "CONCENTRATED — U-500"
 
 **Q18.** Which of the following correctly describes an Independent Double Check (IDC)?
 
@@ -3234,15 +3429,15 @@ D. The pharmacy software auto-checks
 **Q19.** A 2024 NIOSH high-alert update relevant to pediatric emergencies is tranexamic acid because errors involve:
 
 A. Wrong patient
-B. Intrathecal administration confused with other clear-fluid vials
-C. Refrigerator storage
+B. Refrigerator storage
+C. Intrathecal administration confused with other clear-fluid vials
 D. Generic substitution
 
 **Q20.** Which classification overlaps with high-alert most clearly?
 
-A. OTC products
+A. Controlled substances (some, not all, e.g., opioids and some sedatives)
 B. Vitamins
-C. Controlled substances (some, not all, e.g., opioids and some sedatives)
+C. OTC products
 D. Veterinary drugs
 
 ### Section 3.2 — LASA + Tall Man Lettering (20 questions)
@@ -3251,49 +3446,49 @@ D. Veterinary drugs
 
 A. FDA
 B. DEA
-C. ISMP
-D. USP
+C. USP
+D. ISMP
 
 **Q22.** hydrOXYzine and hydrALAZINE are confused because they:
 
-A. Have identical packaging
-B. Have similar generic names; hydrOXYzine = antihistamine; hydrALAZINE = antihypertensive
+A. Have similar generic names; hydrOXYzine = antihistamine; hydrALAZINE = antihypertensive
+B. Have identical packaging
 C. Are the same drug class
 D. Are both controlled substances
 
 **Q23.** Tall man lettering is best described as:
 
-A. A federal regulation requiring capitalization on labels
-B. A recommended practice that capitalizes the differing portion of similar drug names
+A. A recommended practice that capitalizes the differing portion of similar drug names
+B. A federal regulation requiring capitalization on labels
 C. A pharmacy CPOE requirement
 D. An OSHA rule
 
 **Q24.** Which of the following correctly pairs the drug to its indication?
 
 A. cloNIDine = benzodiazepine
-B. clonazePAM = alpha-2 agonist
-C. metFORMIN = biguanide for type 2 diabetes
+B. metFORMIN = biguanide for type 2 diabetes
+C. clonazePAM = alpha-2 agonist
 D. metroNIDAZOLE = diabetes drug
 
 **Q25.** Vincristine route of administration is critical because:
 
 A. It must be IM only
-B. It is fatal if administered intrathecally — must be IV only
+B. It is rectal
 C. It must be subcutaneous
-D. It is rectal
+D. It is fatal if administered intrathecally — must be IV only
 
 **Q26.** cycloSPORINE is used as:
 
-A. An antibiotic
-B. An immunosuppressant
+A. An immunosuppressant
+B. An antibiotic
 C. An anticonvulsant
 D. An antifungal
 
 **Q27.** cycloSERINE is used as:
 
 A. An immunosuppressant
-B. An antitubercular antibiotic
-C. An NSAID
+B. An NSAID
+C. An antitubercular antibiotic
 D. A diuretic
 
 **Q28.** Tall man lettering on the FDA Name Differentiation Project list applies to approximately:
@@ -3313,15 +3508,15 @@ D. Cipro
 **Q30.** traMADol and traZODone are confused because they:
 
 A. Have identical labels
-B. Have similar-looking generic names but different classes (opioid analgesic vs antidepressant)
+B. Have the same dose
 C. Are both controlled substances
-D. Have the same dose
+D. Have similar-looking generic names but different classes (opioid analgesic vs antidepressant)
 
 **Q31.** A patient asks for "Zyrtec" but the technician is shown a bottle of Zyprexa. The technician should:
 
 A. Dispense Zyprexa
-B. Verify with the patient and check the prescription — Zyrtec is cetirizine (OTC antihistamine); Zyprexa is olanzapine (antipsychotic)
-C. Substitute Zantac
+B. Substitute Zantac
+C. Verify with the patient and check the prescription — Zyrtec is cetirizine (OTC antihistamine); Zyprexa is olanzapine (antipsychotic)
 D. Discard the prescription
 
 **Q32.** prednisoLONE differs from predniSONE most importantly in:
@@ -3333,37 +3528,37 @@ D. Route only
 
 **Q33.** Which drug is appropriate ONLY for subarachnoid hemorrhage among the three similar names?
 
-A. niCARdipine
+A. niMODipine
 B. NIFEdipine
-C. niMODipine
+C. niCARdipine
 D. Verapamil
 
 **Q34.** lamoTRIgine is an anticonvulsant and mood stabilizer; lamiVUDine is an:
 
-A. Antifungal
-B. Antiretroviral used for HIV and hepatitis B
+A. Antiretroviral used for HIV and hepatitis B
+B. Antifungal
 C. Anticoagulant
 D. Antihypertensive
 
 **Q35.** -LOG and -LIN suffixes in insulin brand families generally distinguish:
 
 A. Color of packaging
-B. -LOG = rapid-acting analog; -LIN = human insulin (regular or NPH)
-C. Schedule of controlled status
+B. Schedule of controlled status
+C. -LOG = rapid-acting analog; -LIN = human insulin (regular or NPH)
 D. Price
 
 **Q36.** A common retail counter LASA at the OTC shelf is among:
 
-A. Zantac (famotidine), Zyrtec (cetirizine), Zyprexa (olanzapine)
+A. Tylenol PM and Advil PM
 B. Ibuprofen, acetaminophen, naproxen
 C. Multivitamin A, B, C
-D. Tylenol PM and Advil PM
+D. Zantac (famotidine), Zyrtec (cetirizine), Zyprexa (olanzapine)
 
 **Q37.** The principal regulatory body that "requires" tall man lettering (functionally, via accreditation) is:
 
-A. FDA
+A. The Joint Commission via NPSGs
 B. DEA
-C. The Joint Commission via NPSGs
+C. FDA
 D. USP
 
 **Q38.** Which of the following pairs is NOT a classic LASA pair?
@@ -3375,15 +3570,15 @@ D. metFORMIN vs metroNIDAZOLE
 
 **Q39.** DOPamine and DOBUTamine are confused because they have similar names but DOPamine is:
 
-A. Solely an inotrope
-B. A mixed pressor with α, β, and dopaminergic effects
+A. A mixed pressor with α, β, and dopaminergic effects
+B. Solely an inotrope
 C. An antihistamine
 D. An NSAID
 
 **Q40.** chlorproMAZINE vs chlorproPAMIDE — the former is an antipsychotic and the latter is a:
 
-A. Diuretic
-B. Sulfonylurea
+A. Sulfonylurea
+B. Diuretic
 C. Statin
 D. Beta-blocker
 
@@ -3393,63 +3588,63 @@ D. Beta-blocker
 
 A. Right patient
 B. Right drug
-C. Right reimbursement
-D. Right dose
+C. Right dose
+D. Right reimbursement
 
 **Q42.** An Independent Double Check (IDC) is most accurately defined as:
 
-A. One person verifying another's completed work
-B. Two qualified individuals independently performing the verification and comparing results
+A. Two qualified individuals independently performing the verification and comparing results
+B. One person verifying another's completed work
 C. A pharmacy software check
 D. A patient identity check at pickup
 
 **Q43.** A "near miss" is best defined as:
 
-A. An error that reached the patient and caused harm
-B. An error caught before it reached the patient
+A. An error caught before it reached the patient
+B. An error that reached the patient and caused harm
 C. A patient refusal
 D. A claim rejection
 
 **Q44.** ISMP MERP is operated by:
 
 A. FDA
-B. A nonprofit (ISMP)
+B. DEA
 C. CMS
-D. DEA
+D. A nonprofit (ISMP)
 
 **Q45.** FDA MedWatch Form 3500 is for:
 
 A. Manufacturer mandatory reporting
-B. Consumer reporting
-C. Voluntary reporting by healthcare professionals
+B. Voluntary reporting by healthcare professionals
+C. Consumer reporting
 D. Recall confirmation
 
 **Q46.** A sentinel event is most accurately:
 
-A. A near miss
-B. An unexpected occurrence involving death, permanent harm, or severe temporary harm — triggers mandatory RCA
+A. An unexpected occurrence involving death, permanent harm, or severe temporary harm — triggers mandatory RCA
+B. A near miss
 C. A claim rejection
 D. A patient refusal
 
 **Q47.** A "just culture" framework distinguishes among:
 
 A. Federal vs state rules
-B. Human error, at-risk behavior, and reckless behavior — with system-level responses
-C. Insurance plans
+B. Insurance plans
+C. Human error, at-risk behavior, and reckless behavior — with system-level responses
 D. Pharmacy chains
 
 **Q48.** A patient reports an unexpected rash after starting a new medication. The pharmacy technician should:
 
-A. Document the report and route it to the pharmacist immediately
+A. Discard the prescription
 B. Dispense an antihistamine
 C. Tell the patient to stop the drug without consultation
-D. Discard the prescription
+D. Document the report and route it to the pharmacist immediately
 
 **Q49.** Which form is mandatory reporting by drug manufacturers and importers?
 
 A. MedWatch Form 3500
-B. MedWatch Form 3500A
-C. MedWatch Form 3500B
+B. MedWatch Form 3500B
+C. MedWatch Form 3500A
 D. NCC MERP Form
 
 **Q50.** Root-cause analysis using "Five Whys" typically reaches a system-level cause after:
@@ -3476,37 +3671,37 @@ D. None — it is unstructured
 **Q53.** An Adverse Drug Reaction (ADR) is:
 
 A. Always caused by an error
-B. Harm at normal therapeutic doses — a subset of ADE not caused by error
-C. The same as a sentinel event
+B. The same as a sentinel event
+C. Harm at normal therapeutic doses — a subset of ADE not caused by error
 D. A refill rejection
 
 **Q54.** A cross-check (as opposed to IDC) generally has:
 
-A. Higher catch rate than IDC
-B. Roughly 30% catch rate vs. roughly 95% for true IDC
+A. Roughly 30% catch rate vs. roughly 95% for true IDC
+B. Higher catch rate than IDC
 C. The same catch rate as IDC
 D. Zero catch rate
 
 **Q55.** A pharmacy technician witnesses a sentinel event. Their immediate role is to:
 
 A. File MedWatch Form 3500
-B. Notify the pharmacist and document the incident per pharmacy policy
+B. Issue a recall
 C. Contact the patient's family
-D. Issue a recall
+D. Notify the pharmacist and document the incident per pharmacy policy
 
 **Q56.** A patient's mother calls asking about her adult daughter's prescription. Without prior authorization, the technician should:
 
-A. Provide details freely
-B. Decline disclosure per HIPAA; follow pharmacy policy
+A. Decline disclosure per HIPAA; follow pharmacy policy
+B. Provide details freely
 C. Provide only the brand name
 D. Provide the dose
 
 **Q57.** Which of the following is the MOST appropriate response to a Reject 88 (DUR reject error)?
 
 A. Resubmit the same claim without changes
-B. Route to the pharmacist to review the DUR alert before any override
+B. Auto-override with code "X9"
 C. Dispense without DUR review
-D. Auto-override with code "X9"
+D. Route to the pharmacist to review the DUR alert before any override
 
 **Q58.** A patient receives an antibiotic the prescriber did not order. This is:
 
@@ -3519,14 +3714,14 @@ D. A sentinel event by definition
 
 A. FDA
 B. DEA
-C. ISMP
-D. CMS
+C. CMS
+D. ISMP
 
 **Q60.** A "reverse distributor" handles:
 
 A. New drug shipments to the pharmacy
-B. Recalled and expired product returns from the pharmacy
-C. Patient counseling
+B. Patient counseling
+C. Recalled and expired product returns from the pharmacy
 D. Insurance claims
 
 ### Section 3.4 — USP <797> Sterile Compounding (20 questions)
@@ -3561,8 +3756,8 @@ D. Unclassified air
 
 **Q65.** The buffer room (SEC for non-HD) must meet:
 
-A. ISO Class 5
-B. ISO Class 7
+A. ISO Class 7
+B. ISO Class 5
 C. ISO Class 8
 D. Unclassified
 
@@ -3576,9 +3771,9 @@ D. 60
 **Q67.** Sterile gloves are donned at what point in the garbing sequence?
 
 A. First — before shoe covers
-B. Last — inside the buffer area after hand hygiene and gowning
+B. Optional
 C. Second — after shoe covers
-D. Optional
+D. Last — inside the buffer area after hand hygiene and gowning
 
 **Q68.** Hand hygiene before garbing requires soap and water for at least:
 
@@ -3603,17 +3798,17 @@ D. Patient Education Cabinet
 
 **Q71.** A technician asks where the BSC fits in the framework. The BSC is a type of:
 
-A. SEC
-B. PEC for HD compounding
+A. PEC for HD compounding
+B. SEC
 C. Reverse distributor
 D. Spill kit
 
 **Q72.** A pharmacy uses an unclassified SCA for Category 1 CSPs. Which is true?
 
 A. The SCA must be ISO 7
-B. The PEC inside the SCA must provide ISO 5; the room itself is unclassified
+B. Category 2 with 90-day frozen BUD may be made here
 C. Category 3 CSPs may be made here
-D. Category 2 with 90-day frozen BUD may be made here
+D. The PEC inside the SCA must provide ISO 5; the room itself is unclassified
 
 **Q73.** Disinfection of gloved hands during compounding uses:
 
@@ -3633,8 +3828,8 @@ D. Every month
 
 A. Negative
 B. Neutral
-C. Positive — minimum +0.020 inches water column
-D. No specification
+C. No specification
+D. Positive — minimum +0.020 inches water column
 
 **Q76.** A pharmacy fails a media-fill test. The appropriate action is:
 
@@ -3660,14 +3855,14 @@ D. 90 days
 **Q79.** The ante-room ISO classification when serving a positive-pressure buffer room is:
 
 A. ISO Class 5
-B. ISO Class 8 (or ISO 7 if buffer is negative)
-C. Unclassified
+B. Unclassified
+C. ISO Class 8 (or ISO 7 if buffer is negative)
 D. ISO Class 9
 
 **Q80.** USP <795> nonsterile compounding is:
 
-A. The most-tested section of the 2026 outline
-B. Removed from the 2026 PTCE outline
+A. Removed from the 2026 PTCE outline
+B. The most-tested section of the 2026 outline
 C. The same as USP <797>
 D. Replaced by USP <800>
 
@@ -3676,8 +3871,8 @@ D. Replaced by USP <800>
 **Q81.** USP <800> applies to:
 
 A. All prescription drugs
-B. Drugs meeting NIOSH HD criteria
-C. OTC drugs only
+B. OTC drugs only
+C. Drugs meeting NIOSH HD criteria
 D. Vaccines only
 
 **Q82.** The NIOSH 2024 List of Hazardous Drugs uses how many tables?
@@ -3696,15 +3891,15 @@ D. Combined with Table 1
 
 **Q84.** A C-PEC for sterile HD compounding must:
 
-A. Provide ISO Class 5 air and be externally vented
+A. Be a LAFW
 B. Be unvented to save energy
 C. Provide ISO Class 7 air
-D. Be a LAFW
+D. Provide ISO Class 5 air and be externally vented
 
 **Q85.** HD cleanrooms (C-SECs) maintain:
 
-A. Positive pressure
-B. Negative pressure, −0.01 to −0.03 inches water column
+A. Negative pressure, −0.01 to −0.03 inches water column
+B. Positive pressure
 C. Zero pressure differential
 D. Variable pressure
 
@@ -3717,8 +3912,8 @@ D. Controlled substances only
 
 **Q87.** Chemo gloves should be changed:
 
-A. Once per shift
-B. Every 30 minutes or immediately if torn, punctured, or contaminated
+A. Every 30 minutes or immediately if torn, punctured, or contaminated
+B. Once per shift
 C. Every 2 hours
 D. After every patient
 
@@ -3739,9 +3934,9 @@ D. Vaccines
 **Q90.** Which of the following Table 2 drugs is most likely to surprise candidates because it appears in routine outpatient workflow?
 
 A. Cyclophosphamide
-B. Warfarin (teratogen)
+B. Doxorubicin
 C. Cisplatin
-D. Doxorubicin
+D. Warfarin (teratogen)
 
 **Q91.** A pharmacy receives a hazardous-drug shipment with a damaged outer container and visible powder residue. The most appropriate action is to:
 
@@ -3753,16 +3948,16 @@ D. Ignore the damage
 **Q92.** The C-SCA may be used only for:
 
 A. Category 3 sterile HD compounding
-B. Low- and medium-risk sterile HD compounding and nonsterile HD compounding
+B. Non-HD compounding only
 C. All HD compounding
-D. Non-HD compounding only
+D. Low- and medium-risk sterile HD compounding and nonsterile HD compounding
 
 **Q93.** Assessment of Risk (AoR) under USP <800> applies to:
 
 A. All HDs
-B. HDs in final dosage forms requiring only counting or repackaging
+B. OTC drugs
 C. Antineoplastic HDs requiring manipulation
-D. OTC drugs
+D. HDs in final dosage forms requiring only counting or repackaging
 
 **Q94.** The 2024 NIOSH list moved how many drug categories to Table 1?
 
@@ -3774,21 +3969,21 @@ D. None
 **Q95.** A C-SCA (Containment SCA) is acceptable for:
 
 A. Category 3 HD compounding
-B. Low/medium-risk HD compounding
-C. All HD compounding
+B. All HD compounding
+C. Low/medium-risk HD compounding
 D. Non-HD compounding
 
 **Q96.** A spill kit covers spills up to its stated capacity. Spills larger than the kit's capacity require:
 
 A. Continued use of the kit
-B. Institutional spill response team with PAPR
+B. Calling 911 only
 C. Letting the spill evaporate
-D. Calling 911 only
+D. Institutional spill response team with PAPR
 
 **Q97.** Medical surveillance for HD-handling personnel includes:
 
-A. Baseline assessment, periodic monitoring, exit examination
-B. Annual chest X-ray only
+A. Annual chest X-ray only
+B. Baseline assessment, periodic monitoring, exit examination
 C. No requirement
 D. Only after exposure events
 
@@ -3802,14 +3997,14 @@ D. Vaccines are stored
 **Q99.** Sterile gloves used for HD compounding are donned:
 
 A. Single layer outside the C-PEC
-B. Double-gloved, with the outer layer changed every 30 minutes
-C. Single layer inside the C-PEC
+B. Single layer inside the C-PEC
+C. Double-gloved, with the outer layer changed every 30 minutes
 D. Once per shift
 
 **Q100.** The four-step HD cleaning order is:
 
-A. Deactivate → Decontaminate → Clean → Disinfect
-B. Clean → Disinfect → Deactivate → Decontaminate
+A. Clean → Disinfect → Deactivate → Decontaminate
+B. Deactivate → Decontaminate → Clean → Disinfect
 C. Disinfect → Clean → Decontaminate → Deactivate
 D. Decontaminate → Deactivate → Clean → Disinfect
 
@@ -3838,23 +4033,23 @@ D. 60
 
 **Q104.** Universal precautions require that:
 
-A. All blood and OPIM be treated as infectious
+A. PPE is optional
 B. Only HIV-positive blood be treated as infectious
-C. PPE is optional
+C. All blood and OPIM be treated as infectious
 D. Sharps containers be reused
 
 **Q105.** Sharps containers should be sealed when they are at most:
 
-A. ¼ full
-B. ¾ full
+A. ¾ full
+B. ¼ full
 C. Completely full
 D. Empty
 
 **Q106.** Following a needle-stick injury, the first step is:
 
 A. Continue working
-B. Wash the wound with soap and water; do not squeeze; flush mucous membranes
-C. Squeeze the wound to expel blood
+B. Squeeze the wound to expel blood
+C. Wash the wound with soap and water; do not squeeze; flush mucous membranes
 D. Apply a bandage and continue
 
 **Q107.** Post-exposure HIV PEP should be started:
@@ -3875,21 +4070,21 @@ D. 10 years
 
 A. Sharps containers
 B. Safer needle devices (retractable, shielded)
-C. Needleless systems
-D. Spoken warnings
+C. Spoken warnings
+D. Needleless systems
 
 **Q110.** A pharmacy technician administering an immunization is covered by which standard?
 
 A. CSA
-B. OSHA Bloodborne Pathogens Standard
-C. HIPAA
+B. HIPAA
+C. OSHA Bloodborne Pathogens Standard
 D. NCPDP
 
 **Q111.** A pharmacy technician notices the sharps container is full. The most appropriate action is to:
 
 A. Continue using it
-B. Seal it, label it, and replace with a new sharps container per facility policy
-C. Empty and reuse
+B. Empty and reuse
+C. Seal it, label it, and replace with a new sharps container per facility policy
 D. Discard in regular trash
 
 **Q112.** Source patient testing after a needle-stick exposure is performed for:
@@ -3902,23 +4097,23 @@ D. Pregnancy only
 **Q113.** Following exposure, the employee receives confidential medical evaluation at:
 
 A. Employee expense
-B. Employer expense, at no cost to the employee
-C. Government expense
+B. Government expense
+C. Employer expense, at no cost to the employee
 D. Hospital expense
 
 **Q114.** A recall notice arrives for a specific lot of a high-volume drug. The first technician action is to:
 
 A. Continue dispensing until stock is depleted
-B. Pull and quarantine affected stock immediately by NDC and lot
-C. Discount the drug
+B. Discount the drug
+C. Pull and quarantine affected stock immediately by NDC and lot
 D. Discard the notice
 
 **Q115.** A reverse distributor is best defined as:
 
 A. A pharmacy chain
-B. An FDA-registered firm that handles recalled and expired product returns
+B. An insurance plan
 C. A patient counseling service
-D. An insurance plan
+D. An FDA-registered firm that handles recalled and expired product returns
 
 **Q116.** The chemotherapy spill response framework lives in:
 
@@ -3937,148 +4132,311 @@ D. 10 years
 **Q118.** A blood splash to the face that contacts the mucous membranes should be:
 
 A. Wiped with a dry cloth
-B. Flushed with water or saline; medical evaluation per protocol
+B. Treated only if the patient is HIV-positive
 C. Ignored
-D. Treated only if the patient is HIV-positive
+D. Flushed with water or saline; medical evaluation per protocol
 
 **Q119.** Regulated medical waste is typically disposed of in:
 
 A. Regular trash
-B. Red bags with biohazard labels per state DEP rules
+B. Black bags
 C. Recycling bins
-D. Black bags
+D. Red bags with biohazard labels per state DEP rules
 
 **Q120.** A patient calls about a recall. The technician should:
 
 A. Refuse to discuss the recall
-B. Provide accurate recall-notice-based information per pharmacy policy
+B. Disregard the call
 C. Tell the patient to call FDA
-D. Disregard the call
+D. Provide accurate recall-notice-based information per pharmacy policy
+
+
+### Mixed Review — Cross-Section Patient Safety (20 questions)
+
+**Q121.** Which drug was added to the ISMP Acute Care high-alert list in the January 2024 update?
+
+A. Acetaminophen injection
+B. Tranexamic acid injection
+C. Ondansetron injection
+D. Famotidine injection
+
+**Q122.** Neuromuscular blocking agents are high-alert medications because they:
+
+A. Cause hyperkalemia
+B. Stain the skin
+C. Are Schedule II controlled substances
+D. Cause respiratory arrest if given without ventilatory support
+
+**Q123.** Which statement about high-alert status and DEA scheduling is correct?
+
+A. Every high-alert drug is a controlled substance
+B. Every Schedule II drug is high-alert
+C. The two classifications track separately — insulin is high-alert and not scheduled
+D. Only Schedule I drugs are high-alert
+
+**Q124.** In the confused pair EPINEPHrine / ePHEDrine, ePHEDrine is used for:
+
+A. Anaphylaxis and code blue
+B. Hypotension in the operating room, and as an oral decongestant
+C. Asthma maintenance
+D. Hypertension
+
+**Q125.** lamiVUDine and lamoTRIgine are a tall man lettering pair. lamoTRIgine is:
+
+A. An antiretroviral
+B. An antifungal
+C. An anticonvulsant and mood stabilizer
+D. A statin
+
+**Q126.** Under NCC MERP terminology, harm occurring at normal therapeutic doses and not caused by an error is:
+
+A. An adverse drug reaction
+B. A near miss
+C. A medication error
+D. A sentinel event
+
+**Q127.** The NCC MERP Severity Index contains how many categories?
+
+A. Three
+B. Five
+C. Eighteen
+D. Nine
+
+**Q128.** In a just culture framework, at-risk behavior is addressed by:
+
+A. Discipline
+B. Termination
+C. Coaching
+D. No response at all
+
+**Q129.** Which root-cause analysis tool maps causes across People, Process, Equipment, Environment, Materials, and Management?
+
+A. Five Whys
+B. The NCC MERP Severity Index
+C. RCA²
+D. The fishbone (Ishikawa) diagram
+
+**Q130.** A Category 2 CSP that was terminally sterilized and passed sterility testing has a frozen beyond-use date of:
+
+A. 45 days
+B. 60 days
+C. 90 days
+D. 180 days
+
+**Q131.** Surface sampling in a Category 3 compounding area is performed:
+
+A. Every month
+B. Every week
+C. Every 6 months
+D. Annually
+
+**Q132.** A CACI differs from a CAI in that the CACI is used for:
+
+A. Nonsterile compounding only
+B. Storage only
+C. Repackaging only
+D. Hazardous drug compounding
+
+**Q133.** Under USP <800>, a closed-system transfer device must be used when antineoplastic hazardous drugs are:
+
+A. Compounded
+B. Received
+C. Administered
+D. Stored
+
+**Q134.** An Assessment of Risk may NOT be used for:
+
+A. Counting tablets in a final dosage form
+B. Antineoplastic hazardous drugs requiring manipulation beyond counting or repackaging
+C. Repackaging intact capsules
+D. Storing intact vials
+
+**Q135.** Under the OSHA Bloodborne Pathogens Standard, employee medical records must be retained for:
+
+A. 3 years
+B. 6 years
+C. 30 years past employment
+D. Indefinitely
+
+**Q136.** Glipizide and glyburide fall under which ISMP community/ambulatory high-alert category?
+
+A. Oral antineoplastic agents
+B. Anticoagulants
+C. Immunosuppressants
+D. Oral hypoglycemics
+
+**Q137.** In the confused pair predniSONE / prednisoLONE, prednisoLONE is preferred in:
+
+A. Healthy adults
+B. Pediatric and hepatic-impaired patients
+C. Renal impairment
+D. Pregnancy
+
+**Q138.** The ante-room serving a Category 2 cleanroom suite must be at least:
+
+A. ISO Class 5
+B. ISO Class 7 in all cases
+C. ISO Class 8, or ISO Class 7 if the buffer room is negative pressure
+D. Unclassified
+
+**Q139.** USP <800> requires a hazardous drug gown to be changed at least every:
+
+A. 30 minutes
+B. 2–3 hours, or immediately after a spill or splash
+C. 8 hours
+D. Shift
+
+**Q140.** A sharps container must be sealed once it is filled to no more than:
+
+A. Three-quarters capacity
+B. One-half capacity
+C. One-quarter capacity
+D. Full capacity
 
 <div class="pagebreak"></div>
 
 ### Part 3 — Answer Key
 
-**Q1: C** — ISMP (Institute for Safe Medication Practices) maintains the high-alert medication list. (See 3.1) `[ISMP High-Alert Medications]`
-**Q2: B** — Insulin is on the ISMP Acute Care high-alert list. (See 3.1) `[ISMP High-Alert Acute Care List 2024]`
-**Q3: B** — Concentrated KCl is generally removed from patient care units; pharmacy-dispensed only. (See 3.1) `[ISMP KCl guidance]`
-**Q4: A** — Cyclophosphamide (chemotherapy) is high-alert. (See 3.1) `[ISMP High-Alert Acute Care List 2024]`
+**Q1: D** — ISMP (Institute for Safe Medication Practices) maintains the high-alert medication list. (See 3.1) `[ISMP High-Alert Medications]`
+**Q2: D** — Insulin is on the ISMP Acute Care high-alert list. (See 3.1) `[ISMP High-Alert Acute Care List 2024]`
+**Q3: A** — Concentrated KCl is generally removed from patient care units; pharmacy-dispensed only. (See 3.1) `[ISMP KCl guidance]`
+**Q4: C** — Cyclophosphamide (chemotherapy) is high-alert. (See 3.1) `[ISMP High-Alert Acute Care List 2024]`
 **Q5: B** — IDC is most commonly applied to high-alert IV preparations. (See 3.1) `[ISMP IDC guidance]`
-**Q6: B** — U-500 insulin is segregated due to concentration risk. (See 3.1) `[ISMP High-Alert Acute Care List 2024]`
-**Q7: B** — Oxycodone and morphine are both high-alert AND Schedule II controlled. (See 3.1) `[ISMP-CSA cross-reference]`
-**Q8: B** — Tranexamic acid injection was added to the Acute Care list in the January 2024 update. (See 3.1) `[ISMP High-Alert Acute Care List, January 2024 update]`
-**Q9: B** — Paralytics cause respiratory arrest if administered without ventilation. (See 3.1) `[ISMP High-Alert Acute Care List 2024]`
-**Q10: C** — Loratadine is not high-alert. Insulin, heparin, and warfarin are. (See 3.1)
+**Q6: A** — U-500 insulin is segregated due to concentration risk. (See 3.1) `[ISMP High-Alert Acute Care List 2024]`
+**Q7: D** — Oxycodone and morphine are both high-alert AND Schedule II controlled. (See 3.1) `[ISMP-CSA cross-reference]`
+**Q8: A** — Tranexamic acid injection was added to the Acute Care list in the January 2024 update. (See 3.1) `[ISMP High-Alert Acute Care List, January 2024 update]`
+**Q9: D** — Paralytics cause respiratory arrest if administered without ventilation. (See 3.1) `[ISMP High-Alert Acute Care List 2024]`
+**Q10: A** — Loratadine is not high-alert. Insulin, heparin, and warfarin are. (See 3.1)
 **Q11: B** — Move KCl to its segregated, labeled storage and notify the pharmacist. (See 3.1)
-**Q12: B** — Route the request to the pharmacist with the warfarin flag noted. (See 3.1)
-**Q13: B** — Standardized concentration reduces dose calculation and pump programming errors. (See 3.1)
-**Q14: B** — Vitamin K is the antidote for warfarin reversal. (See 3.1)
-**Q15: A** — Naloxone is the opioid overdose reversal agent. (See 3.1)
-**Q16: B** — Smart-pump dose-limit programming is an engineering control that prevents errors at the pump. (See 3.1)
-**Q17: B** — U-500 insulin is segregated and labeled "CONCENTRATED — U-500." (See 3.1)
+**Q12: A** — Route the request to the pharmacist with the warfarin flag noted. (See 3.1)
+**Q13: C** — Standardized concentration reduces dose calculation and pump programming errors. (See 3.1)
+**Q14: D** — Vitamin K is the antidote for warfarin reversal. (See 3.1)
+**Q15: D** — Naloxone is the opioid overdose reversal agent. (See 3.1)
+**Q16: C** — Smart-pump dose-limit programming is an engineering control that prevents errors at the pump. (See 3.1)
+**Q17: D** — U-500 insulin is segregated and labeled "CONCENTRATED — U-500." (See 3.1)
 **Q18: B** — IDC = two people each solve independently and compare. (See 3.3 for IDC definition; cross-referenced here.)
-**Q19: B** — Tranexamic acid errors involve intrathecal administration confused with other clear-fluid vials. (See 3.1) `[ISMP January 2024 update]`
-**Q20: C** — Controlled substances overlap with high-alert (some, not all; e.g., opioids and some sedatives). (See 3.1)
-**Q21: C** — ISMP publishes the Confused Drug Names list. (See 3.2) `[ISMP List of Confused Drug Names 2023]`
-**Q22: B** — hydrOXYzine = antihistamine; hydrALAZINE = antihypertensive. (See 3.2) `[ISMP LASA list]`
-**Q23: B** — Tall man lettering is a recommendation that capitalizes the differing portion of names. (See 3.2) `[FDA Name Differentiation Project; ISMP TML List]`
-**Q24: C** — metFORMIN = biguanide for type 2 diabetes. (See 3.2)
-**Q25: B** — Vincristine is fatal if administered intrathecally — must be IV only. (See 3.2) `[ISMP/WHO vincristine guidance]`
-**Q26: B** — cycloSPORINE is an immunosuppressant. (See 3.2)
-**Q27: B** — cycloSERINE is an antitubercular antibiotic. (See 3.2)
+**Q19: C** — Tranexamic acid errors involve intrathecal administration confused with other clear-fluid vials. (See 3.1) `[ISMP January 2024 update]`
+**Q20: A** — Controlled substances overlap with high-alert (some, not all; e.g., opioids and some sedatives). (See 3.1)
+**Q21: D** — ISMP publishes the Confused Drug Names list. (See 3.2) `[ISMP List of Confused Drug Names 2023]`
+**Q22: A** — hydrOXYzine = antihistamine; hydrALAZINE = antihypertensive. (See 3.2) `[ISMP LASA list]`
+**Q23: A** — Tall man lettering is a recommendation that capitalizes the differing portion of names. (See 3.2) `[FDA Name Differentiation Project; ISMP TML List]`
+**Q24: B** — metFORMIN = biguanide for type 2 diabetes. (See 3.2)
+**Q25: D** — Vincristine is fatal if administered intrathecally — must be IV only. (See 3.2) `[ISMP/WHO vincristine guidance]`
+**Q26: A** — cycloSPORINE is an immunosuppressant. (See 3.2)
+**Q27: C** — cycloSERINE is an antitubercular antibiotic. (See 3.2)
 **Q28: B** — The FDA Name Differentiation Project list includes approximately 16 generic-generic pairs. (See 3.2) `[FDA Name Differentiation Project]`
 **Q29: A** — Celebrex is most often confused with Celexa or Cerebyx. (See 3.2)
-**Q30: B** — traMADol and traZODone have similar generics but different classes (opioid analgesic vs antidepressant). (See 3.2)
-**Q31: B** — Verify with the patient and check the prescription — Zyrtec ≠ Zyprexa. (See 3.2)
+**Q30: D** — traMADol and traZODone have similar generics but different classes (opioid analgesic vs antidepressant). (See 3.2)
+**Q31: C** — Verify with the patient and check the prescription — Zyrtec ≠ Zyprexa. (See 3.2)
 **Q32: B** — Prednisone is a prodrug activated to prednisolone in the liver. (See 3.2)
-**Q33: C** — niMODipine is the dihydropyridine CCB used only for subarachnoid hemorrhage. (See 3.2)
-**Q34: B** — lamiVUDine is an antiretroviral used for HIV and hepatitis B. (See 3.2)
-**Q35: B** — -LOG = rapid-acting analog; -LIN = human insulin (regular or NPH). (See 3.2)
-**Q36: A** — Zantac (famotidine), Zyrtec (cetirizine), Zyprexa (olanzapine) is a classic retail-counter LASA cluster. (See 3.2)
-**Q37: C** — The Joint Commission, via National Patient Safety Goals, functionally requires tall man lettering for accredited hospitals. (See 3.2)
+**Q33: A** — niMODipine is the dihydropyridine CCB used only for subarachnoid hemorrhage. (See 3.2)
+**Q34: A** — lamiVUDine is an antiretroviral used for HIV and hepatitis B. (See 3.2)
+**Q35: C** — -LOG = rapid-acting analog; -LIN = human insulin (regular or NPH). (See 3.2)
+**Q36: D** — Zantac (famotidine), Zyrtec (cetirizine), Zyprexa (olanzapine) is a classic retail-counter LASA cluster. (See 3.2)
+**Q37: A** — The Joint Commission, via National Patient Safety Goals, functionally requires tall man lettering for accredited hospitals. (See 3.2)
 **Q38: C** — Acetaminophen and ibuprofen are different drug classes and not a classic LASA pair. (See 3.2)
-**Q39: B** — DOPamine is a mixed pressor with α, β, and dopaminergic effects. (See 3.2)
-**Q40: B** — chlorproPAMIDE is a sulfonylurea. (See 3.2)
-**Q41: C** — The classical Five Rights do not include "right reimbursement." (See 3.3) `[IHI Five Rights]`
-**Q42: B** — IDC = two qualified individuals independently verify and compare results. (See 3.3) `[ISMP IDC guidance]`
-**Q43: B** — A near miss is an error caught before it reached the patient. (See 3.3) `[NCC MERP Taxonomy]`
-**Q44: B** — ISMP MERP is operated by ISMP, a nonprofit. (See 3.3) `[ISMP MERP]`
-**Q45: C** — Form 3500 is for voluntary reporting by healthcare professionals. (See 3.3) `[FDA MedWatch 3500]`
-**Q46: B** — A sentinel event is an unexpected occurrence involving death, permanent harm, or severe temporary harm. (See 3.3) `[Joint Commission Sentinel Event Policy]`
-**Q47: B** — Just culture distinguishes human error, at-risk behavior, and reckless behavior with system-level responses. (See 3.3) `[Reason/Marx Just Culture model]`
-**Q48: A** — Document the report and route it to the pharmacist immediately. (See 3.3)
-**Q49: B** — Form 3500A is mandatory reporting by manufacturers, distributors, importers, and user facilities. (See 3.3) `[FDA MedWatch 3500A]`
+**Q39: A** — DOPamine is a mixed pressor with α, β, and dopaminergic effects. (See 3.2)
+**Q40: A** — chlorproPAMIDE is a sulfonylurea. (See 3.2)
+**Q41: D** — The classical Five Rights do not include "right reimbursement." (See 3.3) `[IHI Five Rights]`
+**Q42: A** — IDC = two qualified individuals independently verify and compare results. (See 3.3) `[ISMP IDC guidance]`
+**Q43: A** — A near miss is an error caught before it reached the patient. (See 3.3) `[NCC MERP Taxonomy]`
+**Q44: D** — ISMP MERP is operated by ISMP, a nonprofit. (See 3.3) `[ISMP MERP]`
+**Q45: B** — Form 3500 is for voluntary reporting by healthcare professionals. (See 3.3) `[FDA MedWatch 3500]`
+**Q46: A** — A sentinel event is an unexpected occurrence involving death, permanent harm, or severe temporary harm. (See 3.3) `[Joint Commission Sentinel Event Policy]`
+**Q47: C** — Just culture distinguishes human error, at-risk behavior, and reckless behavior with system-level responses. (See 3.3) `[Reason/Marx Just Culture model]`
+**Q48: D** — Document the report and route it to the pharmacist immediately. (See 3.3)
+**Q49: C** — Form 3500A is mandatory reporting by manufacturers, distributors, importers, and user facilities. (See 3.3) `[FDA MedWatch 3500A]`
 **Q50: B** — Five Whys typically reaches a system-level cause after 3 to 5 iterations. (See 3.3) `[CMS Five Whys Tool]`
 **Q51: B** — Reprint the label and notify the pharmacist; document the near-miss. (See 3.3)
 **Q52: B** — NCC MERP Severity Index uses 9 categories (A through I). (See 3.3) `[NCC MERP Severity Index]`
-**Q53: B** — An ADR is harm at normal therapeutic doses — a subset of ADE not caused by error. (See 3.3) `[NCC MERP Taxonomy]`
-**Q54: B** — Cross-check has roughly 30% catch rate vs. roughly 95% for true IDC in published studies. (See 3.3) `[ISMP IDC guidance]`
-**Q55: B** — Notify the pharmacist and document the incident per pharmacy policy. (See 3.3)
-**Q56: B** — Decline disclosure per HIPAA; follow pharmacy policy. (See 3.3, with HIPAA detail in Part 5.5.)
-**Q57: B** — Route to the pharmacist to review the DUR alert before any override. (See 3.3)
+**Q53: C** — An ADR is harm at normal therapeutic doses — a subset of ADE not caused by error. (See 3.3) `[NCC MERP Taxonomy]`
+**Q54: A** — Cross-check has roughly 30% catch rate vs. roughly 95% for true IDC in published studies. (See 3.3) `[ISMP IDC guidance]`
+**Q55: D** — Notify the pharmacist and document the incident per pharmacy policy. (See 3.3)
+**Q56: A** — Decline disclosure per HIPAA; follow pharmacy policy. (See 3.3, with HIPAA detail in Part 5.5.)
+**Q57: D** — Route to the pharmacist to review the DUR alert before any override. (See 3.3)
 **Q58: B** — Dispensing a drug the prescriber did not order is a medication error reaching the patient. (See 3.3) `[NCC MERP Taxonomy]`
-**Q59: C** — ISMP publishes the Confused Drug Names list. (See 3.3, 3.2)
-**Q60: B** — A reverse distributor handles recalled and expired product returns from the pharmacy. (See 3.6)
+**Q59: D** — ISMP publishes the Confused Drug Names list. (See 3.3, 3.2)
+**Q60: C** — A reverse distributor handles recalled and expired product returns from the pharmacy. (See 3.6)
 **Q61: B** — The 2023 revision uses a three-category system (Category 1, 2, 3). (See 3.4) `[USP <797> 2023 revision]`
 **Q62: A** — Category 1 BUD ≤ 12 hours room temp / ≤ 24 hours refrigerated. (See 3.4) `[USP <797> §14.2]`
 **Q63: C** — Category 3 BUD up to 180 days when all Category 3 requirements are met. (See 3.4) `[USP <797> §14.4]`
 **Q64: A** — The PEC provides ISO Class 5 air. (See 3.4) `[USP <797> §4]`
-**Q65: B** — The buffer room (SEC for non-HD) is ISO Class 7. (See 3.4) `[USP <797> §4]`
+**Q65: A** — The buffer room (SEC for non-HD) is ISO Class 7. (See 3.4) `[USP <797> §4]`
 **Q66: C** — ISO Class 7 buffer rooms require minimum 30 ACPH. (See 3.4) `[USP <797> §4.3]`
-**Q67: B** — Sterile gloves are donned last, inside the buffer area, after hand hygiene and gowning. (See 3.4) `[USP <797> §3.1]`
+**Q67: D** — Sterile gloves are donned last, inside the buffer area, after hand hygiene and gowning. (See 3.4) `[USP <797> §3.1]`
 **Q68: C** — Hand hygiene requires soap and water for at least 30 seconds, up to the elbows. (See 3.4) `[USP <797> §3.2]`
 **Q69: C** — Category 2 aseptically processed CSP with passing sterility testing has a refrigerated BUD of 45 days. (See 3.4) `[USP <797> §14.3]`
 **Q70: A** — PEC = Primary Engineering Control. (See 3.4)
-**Q71: B** — BSC = Biological Safety Cabinet — a PEC for HD compounding. (See 3.4, 3.5)
-**Q72: B** — In an SCA, the PEC provides ISO 5; the room itself is unclassified. (See 3.4) `[USP <797> §4.2]`
+**Q71: A** — BSC = Biological Safety Cabinet — a PEC for HD compounding. (See 3.4, 3.5)
+**Q72: D** — In an SCA, the PEC provides ISO 5; the room itself is unclassified. (See 3.4) `[USP <797> §4.2]`
 **Q73: A** — Gloves are disinfected during compounding with sterile 70% isopropyl alcohol. (See 3.4) `[USP <797> §3.2]`
 **Q74: D** — Category 3 viable air sampling is every month. (See 3.4) `[USP <797> §6.3]`
-**Q75: C** — Non-HD cleanrooms maintain positive pressure, minimum +0.020 inches water column. (See 3.4) `[USP <797> §4.3]`
+**Q75: D** — Non-HD cleanrooms maintain positive pressure, minimum +0.020 inches water column. (See 3.4) `[USP <797> §4.3]`
 **Q76: B** — Failed media-fill test: retrain the operator and retest before resuming compounding. (See 3.4) `[USP <797> §6.2]`
 **Q77: B** — PEC is the cabinet (ISO 5); SEC is the room around it (ISO 7 buffer / ISO 8 ante). (See 3.4)
 **Q78: B** — Category 2 terminally sterilized without sterility testing has a 45-day frozen BUD. (See 3.4) `[USP <797> §14.3]`
-**Q79: B** — The ante-room is ISO Class 8 (or ISO 7 if the buffer is negative pressure). (See 3.4) `[USP <797> §4]`
-**Q80: B** — USP <795> is removed from the 2026 PTCE outline. (See 3.4) `[PTCE Content Outline Jan 2026]`
-**Q81: B** — USP <800> applies to drugs meeting NIOSH HD criteria. (See 3.5) `[USP <800> §2; NIOSH 2024 List]`
+**Q79: C** — The ante-room is ISO Class 8 (or ISO 7 if the buffer is negative pressure). (See 3.4) `[USP <797> §4]`
+**Q80: A** — USP <795> is removed from the 2026 PTCE outline. (See 3.4) `[PTCE Content Outline Jan 2026]`
+**Q81: C** — USP <800> applies to drugs meeting NIOSH HD criteria. (See 3.5) `[USP <800> §2; NIOSH 2024 List]`
 **Q82: B** — The NIOSH 2024 list uses 2 tables (restructured from 3). (See 3.5) `[NIOSH 2024 List]`
 **Q83: B** — Reproductive hazard is a column flag on Table 2 under the 2024 framework. (See 3.5) `[NIOSH 2024 List]`
-**Q84: A** — C-PEC for sterile HD compounding must provide ISO Class 5 air and be externally vented. (See 3.5) `[USP <800> §5.3]`
-**Q85: B** — HD cleanrooms maintain negative pressure, −0.01 to −0.03 inches water column. (See 3.5) `[USP <800> §5.3]`
+**Q84: D** — C-PEC for sterile HD compounding must provide ISO Class 5 air and be externally vented. (See 3.5) `[USP <800> §5.3]`
+**Q85: A** — HD cleanrooms maintain negative pressure, −0.01 to −0.03 inches water column. (See 3.5) `[USP <800> §5.3]`
 **Q86: B** — ASTM D6978-compliant gloves are required for hazardous drugs. (See 3.5) `[USP <800> §7]`
-**Q87: B** — Chemo gloves are changed every 30 minutes or immediately if torn, punctured, or contaminated. (See 3.5) `[USP <800> §7]`
+**Q87: A** — Chemo gloves are changed every 30 minutes or immediately if torn, punctured, or contaminated. (See 3.5) `[USP <800> §7]`
 **Q88: C** — The four-step HD cleaning order begins with deactivation. (See 3.5) `[USP <800> §15]`
 **Q89: B** — USP <800> requires CSTD use for administration of antineoplastic HDs when dosage form allows. (See 3.5) `[USP <800> §13]`
-**Q90: B** — Warfarin (Table 2 — teratogen) often surprises candidates. (See 3.5) `[NIOSH 2024 Table 2]`
+**Q90: D** — Warfarin (Table 2 — teratogen) often surprises candidates. (See 3.5) `[NIOSH 2024 Table 2]`
 **Q91: B** — Quarantine, notify the PIC, treat as a spill until verified safe. (See 3.5)
-**Q92: B** — C-SCA is for low/medium-risk sterile HD compounding and nonsterile HD compounding. (See 3.5) `[USP <800> §5.3]`
-**Q93: B** — AoR applies to HDs in final dosage forms requiring only counting or repackaging. (See 3.5) `[USP <800> §2]`
+**Q92: D** — C-SCA is for low/medium-risk sterile HD compounding and nonsterile HD compounding. (See 3.5) `[USP <800> §5.3]`
+**Q93: D** — AoR applies to HDs in final dosage forms requiring only counting or repackaging. (See 3.5) `[USP <800> §2]`
 **Q94: B** — Approximately 15 drugs moved to Table 1 in the 2024 update, including estrogens and combinations. (See 3.5) `[NIOSH 2024 List]`
-**Q95: B** — C-SCA is acceptable for low- and medium-risk HD compounding. (See 3.5) `[USP <800> §5.3]`
-**Q96: B** — Large spills require an institutional spill response team with PAPR. (See 3.5) `[USP <800> §15]`
-**Q97: A** — Medical surveillance includes baseline assessment, periodic monitoring, and exit examination. (See 3.5) `[USP <800> §18]`
+**Q95: C** — C-SCA is acceptable for low- and medium-risk HD compounding. (See 3.5) `[USP <800> §5.3]`
+**Q96: D** — Large spills require an institutional spill response team with PAPR. (See 3.5) `[USP <800> §15]`
+**Q97: B** — Medical surveillance includes baseline assessment, periodic monitoring, and exit examination. (See 3.5) `[USP <800> §18]`
 **Q98: A** — Class II Type B2 BSC is typically used when volatile hazardous drugs are present. (See 3.5) `[USP <800> §5.3]`
-**Q99: B** — Sterile gloves for HD compounding are double-gloved with the outer layer changed every 30 minutes. (See 3.5) `[USP <800> §7]`
-**Q100: A** — The four-step order is Deactivate → Decontaminate → Clean → Disinfect. (See 3.5) `[USP <800> §15]`
+**Q99: C** — Sterile gloves for HD compounding are double-gloved with the outer layer changed every 30 minutes. (See 3.5) `[USP <800> §7]`
+**Q100: B** — The four-step order is Deactivate → Decontaminate → Clean → Disinfect. (See 3.5) `[USP <800> §15]`
 **Q101: A** — OSHA Bloodborne Pathogens Standard = 29 CFR § 1910.1030. (See 3.6) `[29 CFR § 1910.1030]`
 **Q102: B** — The Needlestick Safety and Prevention Act was enacted in 2000. (See 3.6) `[Pub. L. 106-430]`
 **Q103: B** — Hepatitis B vaccination must be offered within 10 working days of assignment. (See 3.6) `[29 CFR § 1910.1030(f)(2)(i)]`
-**Q104: A** — Universal precautions require treating all blood and OPIM as infectious. (See 3.6) `[29 CFR § 1910.1030]`
-**Q105: B** — Sharps containers should be sealed when they are at most ¾ full. (See 3.6)
-**Q106: B** — Wash with soap and water; do not squeeze; flush mucous membranes. (See 3.6)
+**Q104: C** — Universal precautions require treating all blood and OPIM as infectious. (See 3.6) `[29 CFR § 1910.1030]`
+**Q105: A** — Sharps containers should be sealed when they are at most ¾ full. (See 3.6)
+**Q106: C** — Wash with soap and water; do not squeeze; flush mucous membranes. (See 3.6)
 **Q107: B** — HIV PEP should be started as soon as possible after exposure. (See 3.6) `[CDC/USPHS PEP guidelines]`
 **Q108: B** — OSHA medical records are retained for 30 years past employment. (See 3.6) `[29 CFR § 1910.1030]`
-**Q109: D** — Engineering controls are physical/equipment controls — spoken warnings are not engineering controls. (See 3.6)
-**Q110: B** — A pharmacy technician administering immunizations is covered by the OSHA Bloodborne Pathogens Standard. (See 3.6) `[29 CFR § 1910.1030]`
-**Q111: B** — Seal it, label it, replace with a new sharps container per facility policy. (See 3.6)
+**Q109: C** — Engineering controls are physical/equipment controls — spoken warnings are not engineering controls. (See 3.6)
+**Q110: C** — A pharmacy technician administering immunizations is covered by the OSHA Bloodborne Pathogens Standard. (See 3.6) `[29 CFR § 1910.1030]`
+**Q111: C** — Seal it, label it, replace with a new sharps container per facility policy. (See 3.6)
 **Q112: B** — Source patient testing covers HBV, HCV, and HIV — with consent per state law. (See 3.6)
-**Q113: B** — Post-exposure evaluation is at employer expense, at no cost to the employee. (See 3.6) `[29 CFR § 1910.1030]`
-**Q114: B** — First action: pull and quarantine affected stock immediately by NDC and lot. (See 3.6, cross-ref Part 5.4)
-**Q115: B** — A reverse distributor is an FDA-registered firm that handles recalled and expired product returns. (See 3.6)
+**Q113: C** — Post-exposure evaluation is at employer expense, at no cost to the employee. (See 3.6) `[29 CFR § 1910.1030]`
+**Q114: C** — First action: pull and quarantine affected stock immediately by NDC and lot. (See 3.6, cross-ref Part 5.4)
+**Q115: D** — A reverse distributor is an FDA-registered firm that handles recalled and expired product returns. (See 3.6)
 **Q116: B** — Chemotherapy spill response framework lives in USP <800>. (See 3.5, 3.6)
 **Q117: A** — OSHA training records are retained for 3 years. (See 3.6) `[29 CFR § 1910.1030]`
-**Q118: B** — A blood splash to mucous membranes is flushed with water or saline; medical evaluation per protocol. (See 3.6)
-**Q119: B** — Regulated medical waste goes in red bags with biohazard labels per state DEP rules. (See 3.6)
-**Q120: B** — Provide accurate recall-notice-based information per pharmacy policy. (See 3.6, cross-ref Part 5.4)
+**Q118: D** — A blood splash to mucous membranes is flushed with water or saline; medical evaluation per protocol. (See 3.6)
+**Q119: D** — Regulated medical waste goes in red bags with biohazard labels per state DEP rules. (See 3.6)
+**Q120: D** — Provide accurate recall-notice-based information per pharmacy policy. (See 3.6, cross-ref Part 5.4)
+**Q121: B** — Tranexamic acid injection was added in the January 2024 update after fatal intrathecal route errors from vial confusion. (See 3.1) `[ISMP High-Alert Acute Care List, January 2024 update]`
+**Q122: D** — Paralytics such as succinylcholine, rocuronium, and vecuronium cause respiratory arrest without ventilation; vial confusion with non-paralytic drugs has produced sentinel events. (See 3.1)
+**Q123: C** — High-alert status reflects harm severity when an error occurs; CSA scheduling reflects abuse potential. Concentrated KCl injection is high-alert and not controlled. (See 3.1)
+**Q124: B** — EPINEPHrine is the anaphylaxis and code drug; ePHEDrine is used for operative hypotension and as an oral decongestant. (See 3.2)
+**Q125: C** — lamoTRIgine is an anticonvulsant and mood stabilizer requiring slow titration for SJS risk; lamiVUDine is the antiretroviral. (See 3.2, 2.4)
+**Q126: A** — An adverse drug reaction is harm at normal therapeutic doses and is a subset of adverse drug events; it is not error-driven. (See 3.3) `[NCC MERP Taxonomy]`
+**Q127: D** — The index runs from Category A (circumstance with potential for error) through Category I (error contributed to death) — nine categories. (See 3.3)
+**Q128: C** — Just culture consoles human error, coaches at-risk behavior, and disciplines reckless behavior. (See 3.3)
+**Q129: D** — The fishbone diagram is the visual cause-and-effect tool organized by those categories; Five Whys is the iterative questioning tool. (See 3.3)
+**Q130: C** — Terminally sterilized with passing sterility testing gives 45 days room temperature, 60 days refrigerated, and 90 days frozen. (See 3.4) `[USP <797> §14.3]`
+**Q131: B** — Category 3 tightens surface sampling to weekly and viable air sampling to monthly. (See 3.4) `[USP <797> §8]`
+**Q132: D** — The containment isolator (CACI) is the hazardous-drug counterpart of the CAI, alongside the Class II or Class III BSC. (See 3.4, 3.5)
+**Q133: C** — USP <800> says a CSTD should be used for compounding when the dosage form allows, but must be used for administration. (See 3.5)
+**Q134: B** — Antineoplastic HDs that require any manipulation beyond counting or repackaging get full USP <800> controls with no AoR alternative. (See 3.5)
+**Q135: C** — Medical records are kept 30 years past employment; training records are kept 3 years. (See 3.6) `[29 CFR § 1910.1030]`
+**Q136: D** — Sulfonylureas are the oral hypoglycemic category on the ISMP community/ambulatory high-alert list. (See 3.1)
+**Q137: B** — Prednisone is a prodrug activated to prednisolone in the liver, so the active form is preferred in pediatric and hepatic-impaired patients. (See 3.2, 2.2)
+**Q138: C** — The ante-room is ISO Class 8, tightened to ISO Class 7 when the buffer room runs negative pressure. (See 3.4) `[USP <797> §4]`
+**Q139: B** — Gowns change every 2–3 hours or per the manufacturer, and immediately after a spill or splash; the 30-minute interval belongs to chemo gloves. (See 3.5)
+**Q140: A** — Sharps containers are sealed at three-quarters capacity and are never re-opened. (See 3.6)
 
 <div class="pagebreak"></div>
 
@@ -4556,7 +4914,7 @@ When a recall notice arrives — from the manufacturer, FDA MedWatch, or a whole
 
 ## End-of-Part Questions — Part 4
 
-*140 practice questions across seven sections, 20 per sub-chapter. 10 quick-recall + 8 application + 2 mixed per section.*
+*149 practice questions: 20 per sub-chapter across seven sections (10 quick-recall + 8 application + 2 mixed), plus a 9-question cross-section mixed review.*
 
 ### Section 4.1 — Prescription Workflow (20 questions)
 
@@ -4570,15 +4928,15 @@ D. 4 — Pharmacist Verification
 **Q2.** Under federal floor rules, which step may NOT be delegated to a pharmacy technician?
 
 A. Intake / Data Entry
-B. Fill / Labeling
-C. Final pharmacist verification
+B. Final pharmacist verification
+C. Fill / Labeling
 D. Counseling Offer
 
 **Q3.** OBRA-90 requires the pharmacy to:
 
-A. Conduct prospective DUR and offer to counsel patients
+A. Dispense generics only
 B. Refuse to dispense to uninsured patients
-C. Dispense generics only
+C. Conduct prospective DUR and offer to counsel patients
 D. Report all prescriptions to a federal registry
 
 **Q4.** Patient counseling under OBRA-90 must be:
@@ -4591,37 +4949,37 @@ D. Provided only by physicians
 **Q5.** Tech-check-tech (TCT) is most accurately described as:
 
 A. A federal mandate in all 50 states
-B. A practice authorized in some states for specific prescription types, typically chronic refills
+B. Required for all controlled substances
 C. The same as final pharmacist verification
-D. Required for all controlled substances
+D. A practice authorized in some states for specific prescription types, typically chronic refills
 
 **Q6.** A pharmacy technician receives a new phoned-in prescription. The most accurate federal-floor rule is:
 
 A. The technician may always accept new phoned prescriptions
-B. The technician may accept phoned prescriptions unless state law restricts to pharmacist only
-C. Only pharmacists may accept any phoned prescriptions
+B. Only pharmacists may accept any phoned prescriptions
+C. The technician may accept phoned prescriptions unless state law restricts to pharmacist only
 D. Phoned prescriptions are illegal
 
 **Q7.** A patient declines counseling. The pharmacy should:
 
-A. Document the offer and the patient's refusal
+A. Discard the prescription
 B. Refuse to dispense the prescription
 C. Force counseling
-D. Discard the prescription
+D. Document the offer and the patient's refusal
 
 **Q8.** Which of the following is the pharmacist's responsibility at the prescription workflow?
 
-A. Counting tablets
-B. Final accuracy verification of the filled prescription
+A. Final accuracy verification of the filled prescription
+B. Counting tablets
 C. Labeling the bottle
 D. Inputting demographics
 
 **Q9.** A "phoned-in" Schedule II prescription is permitted under federal law:
 
 A. Never
-B. Only in genuine emergencies, with written follow-up within 7 days
+B. Only by mid-level practitioners
 C. Routinely
-D. Only by mid-level practitioners
+D. Only in genuine emergencies, with written follow-up within 7 days
 
 **Q10.** A technician is filling a prescription and notices a DUR alert. The most appropriate next step is:
 
@@ -4632,43 +4990,43 @@ D. Dispense without further review
 
 **Q11.** A state has mandatory counseling for all new prescriptions. The technician should:
 
-A. Offer counseling at pickup
-B. Route every new-fill patient to the pharmacist for counseling
+A. Route every new-fill patient to the pharmacist for counseling
+B. Offer counseling at pickup
 C. Skip counseling for refills
 D. Bill insurance for counseling
 
 **Q12.** A technician receives an e-prescription for a controlled substance. The most appropriate first action is:
 
 A. Refuse the prescription
-B. Verify the e-prescription was sent through an EPCS-certified system; process under EPCS rules
+B. Dispense without verification
 C. Print and require a written copy
-D. Dispense without verification
+D. Verify the e-prescription was sent through an EPCS-certified system; process under EPCS rules
 
 **Q13.** Final verification of a new prescription may be performed by:
 
 A. Any pharmacy employee
-B. The pharmacist only
+B. A pharmacy intern alone
 C. A senior technician
-D. A pharmacy intern alone
+D. The pharmacist only
 
 **Q14.** Receipt of a faxed prescription for a non-controlled drug is generally:
 
-A. Permitted under federal floor rules; state may add restrictions
+A. Allowed only with patient signature
 B. Prohibited
-C. Allowed only with patient signature
+C. Permitted under federal floor rules; state may add restrictions
 D. Allowed only for Schedule II
 
 **Q15.** A patient asks the technician a clinical question about side effects. The technician should:
 
 A. Provide the clinical answer
-B. Route the patient to the pharmacist
-C. Discourage the patient from taking the drug
+B. Discourage the patient from taking the drug
+C. Route the patient to the pharmacist
 D. Discard the prescription
 
 **Q16.** State pharmacy practice acts:
 
-A. Cannot exceed federal floor requirements
-B. May add stricter rules on top of federal floor
+A. May add stricter rules on top of federal floor
+B. Cannot exceed federal floor requirements
 C. Are advisory only
 D. Are the same in all states
 
@@ -4676,21 +5034,21 @@ D. Are the same in all states
 
 A. Name and description of medication
 B. Dosage form and route
-C. Insurance copay amount
-D. Common side effects
+C. Common side effects
+D. Insurance copay amount
 
 **Q18.** The technician's role at step 5 (Counseling Offer) is to:
 
 A. Conduct counseling
-B. Offer counseling and route to pharmacist if accepted; document refusal if declined
-C. Refuse to interact with the patient
+B. Refuse to interact with the patient
+C. Offer counseling and route to pharmacist if accepted; document refusal if declined
 D. Bill counseling separately
 
 **Q19.** A new prescription arrives for a patient with a documented sulfa allergy. The system flags a DUR alert. The technician should:
 
 A. Override and dispense
-B. Document the allergy on file and route the alert to the pharmacist
-C. Discard the prescription
+B. Discard the prescription
+C. Document the allergy on file and route the alert to the pharmacist
 D. Tell the patient to ignore the allergy
 
 **Q20.** The pharmacy receives an Rx for an OTC product paid through insurance. Order entry proceeds:
@@ -4705,15 +5063,15 @@ D. Without counseling
 **Q21.** The sig "bid" means:
 
 A. Once daily
-B. Twice daily
-C. Three times daily
+B. Three times daily
+C. Twice daily
 D. Four times daily
 
 **Q22.** The sig "qhs" means:
 
 A. Every morning
-B. At bedtime
-C. Every 6 hours
+B. Every 6 hours
+C. At bedtime
 D. As needed
 
 **Q23.** The sig "prn" means:
@@ -4726,8 +5084,8 @@ D. Sublingual
 **Q24.** Which abbreviation appears on the Joint Commission Official Do Not Use List?
 
 A. PO
-B. QD
-C. mL
+B. mL
+C. QD
 D. mg
 
 **Q25.** The Joint Commission requires writing "International Unit" instead of:
@@ -4739,8 +5097,8 @@ D. mEq
 
 **Q26.** The trailing zero in "5.0 mg" is problematic because:
 
-A. It looks like 50 mg if the decimal is missed
-B. It looks like 0.5 mg
+A. It looks like 0.5 mg
+B. It looks like 50 mg if the decimal is missed
 C. It violates HIPAA
 D. It increases cost
 
@@ -4761,29 +5119,29 @@ D. As directed
 **Q29.** The sig abbreviation "stat" means:
 
 A. As needed
-B. Immediately
+B. By mouth
 C. With food
-D. By mouth
+D. Immediately
 
 **Q30.** Which of the following is on the Joint Commission Do Not Use list?
 
 A. PO
 B. IM
-C. U (for unit)
-D. mg
+C. mg
+D. U (for unit)
 
 **Q31.** A prescription reads "Insulin 10 U SQ qd." The technician should:
 
 A. Dispense as written
-B. Contact the prescriber to clarify — multiple DNU abbreviations are present (U, SQ, qd)
-C. Refuse the prescription
+B. Refuse the prescription
+C. Contact the prescriber to clarify — multiple DNU abbreviations are present (U, SQ, qd)
 D. Substitute a different insulin
 
 **Q32.** Microgram should be written as:
 
-A. µg
+A. mcg
 B. mg
-C. mcg
+C. µg
 D. ug
 
 **Q33.** "Take 1 tab PO bid pc" means:
@@ -4802,22 +5160,22 @@ D. Before 6 hours
 
 **Q35.** "Susp" in a sig refers to:
 
-A. Suspension — shake well before use
+A. Sustained release
 B. Suspended therapy
 C. Suspected drug
-D. Sustained release
+D. Suspension — shake well before use
 
 **Q36.** The technician reads "lasix 40 mg po qd #30" on a prescription. The MOST appropriate action is:
 
 A. Dispense as written
-B. Contact the prescriber — "qd" is on the Joint Commission Do Not Use list
+B. Substitute a different diuretic
 C. Refuse the prescription entirely
-D. Substitute a different diuretic
+D. Contact the prescriber — "qd" is on the Joint Commission Do Not Use list
 
 **Q37.** "ad lib" means:
 
-A. As needed
-B. As desired / freely
+A. As desired / freely
+B. As needed
 C. At bedtime
 D. With meals
 
@@ -4837,8 +5195,8 @@ D. 30
 
 **Q40.** "qs" in a compounding context means:
 
-A. Quick start
-B. Quantum sufficit — as much as is sufficient
+A. Quantum sufficit — as much as is sufficient
+B. Quick start
 C. Quality sample
 D. Quarterly supply
 
@@ -4846,9 +5204,9 @@ D. Quarterly supply
 
 **Q41.** NDC structure is defined by:
 
-A. CSA 1970
+A. The Drug Listing Act of 1972 (21 USC § 360); 21 CFR § 207.33
 B. HIPAA
-C. The Drug Listing Act of 1972 (21 USC § 360); 21 CFR § 207.33
+C. CSA 1970
 D. CARES Act
 
 **Q42.** The NDC labeler code is assigned by:
@@ -4861,9 +5219,9 @@ D. CMS
 **Q43.** The NDC product code is assigned by:
 
 A. FDA
-B. The labeler (manufacturer/repackager)
+B. CMS
 C. DEA
-D. CMS
+D. The labeler (manufacturer/repackager)
 
 **Q44.** A 10-digit NDC has how many segments?
 
@@ -4888,8 +5246,8 @@ D. No segment
 
 **Q47.** Converting a 5-3-2 NDC to 11-digit requires inserting a leading zero in:
 
-A. The labeler segment
-B. The product segment
+A. The product segment
+B. The labeler segment
 C. The package segment
 D. No segment
 
@@ -4897,8 +5255,8 @@ D. No segment
 
 A. The labeler segment
 B. The product segment
-C. The package segment
-D. No segment
+C. No segment
+D. The package segment
 
 **Q49.** Reject 21 most likely indicates:
 
@@ -4909,8 +5267,8 @@ D. PA required
 
 **Q50.** Reject 54 most likely indicates:
 
-A. Days supply error
-B. NDC not in the plan's drug database
+A. NDC not in the plan's drug database
+B. Days supply error
 C. Birth date error
 D. PA required
 
@@ -4924,22 +5282,22 @@ D. The DEA schedule
 **Q52.** A 100-count and a 1,000-count bottle of the same drug share:
 
 A. Identical NDCs
-B. The same labeler and product codes; different package codes
+B. No common segments
 C. Different labeler codes
-D. No common segments
+D. The same labeler and product codes; different package codes
 
 **Q53.** A pharmacy receives a prescription with an NDC that returns Reject 21. The technician should:
 
 A. Discard the prescription
-B. Verify the NDC against the NDC Directory; correct and resubmit
-C. Substitute a different drug
+B. Substitute a different drug
+C. Verify the NDC against the NDC Directory; correct and resubmit
 D. Bill the patient cash
 
 **Q54.** Five-digit labeler codes became standard because:
 
 A. FDA mandated it
-B. FDA exhausted the four-digit labeler space
-C. CMS required it
+B. CMS required it
+C. FDA exhausted the four-digit labeler space
 D. DEA required it
 
 **Q55.** A 4-4-2 NDC `1234-5678-90` converted to 11-digit becomes:
@@ -4952,15 +5310,15 @@ D. `1234-5678-090`
 **Q56.** A 5-3-2 NDC `12345-678-90` converted to 11-digit becomes:
 
 A. `01234-5678-90`
-B. `12345-0678-90`
+B. `12345-678-90`
 C. `12345-678-090`
-D. `12345-678-90`
+D. `12345-0678-90`
 
 **Q57.** A 5-4-1 NDC `12345-6789-0` converted to 11-digit becomes:
 
-A. `12345-6789-00`
+A. `12345-06789-0`
 B. `01234-6789-0`
-C. `12345-06789-0`
+C. `12345-6789-00`
 D. `12345-6789-0`
 
 **Q58.** Which segment of an NDC is FDA-assigned?
@@ -4980,9 +5338,9 @@ D. None
 **Q60.** A drug under a Schedule III classification:
 
 A. Has the schedule embedded in the NDC
-B. Has DEA scheduling tracked separately from the NDC
+B. Cannot have an NDC
 C. Has the schedule embedded in segment 2
-D. Cannot have an NDC
+D. Has DEA scheduling tracked separately from the NDC
 
 ### Section 4.4 — Days Supply (20 questions)
 
@@ -5066,9 +5424,9 @@ D. Discard the prescription
 **Q72.** A Reject 79 returns. The technician should:
 
 A. Resubmit the same claim
-B. Check the last fill date and calculate expected exhaustion; consider an override request or wait
+B. Substitute a generic
 C. Discard the prescription
-D. Substitute a generic
+D. Check the last fill date and calculate expected exhaustion; consider an override request or wait
 
 **Q73.** A 5 mL suspension eye drop (12 gtt/mL), 1 drop in each eye qid. Days supply is:
 
@@ -5093,9 +5451,9 @@ D. 50 days
 
 **Q76.** A 30-day Rx, 30 tablets. Patient asks for a 90-day supply. The pharmacy should:
 
-A. Dispense 90 tablets if the prescriber wrote for 90 or refills allow
+A. Refuse
 B. Always dispense 90 tablets regardless of Rx
-C. Refuse
+C. Dispense 90 tablets if the prescriber wrote for 90 or refills allow
 D. Discount the patient
 
 **Q77.** Schedule II early refill thresholds are typically:
@@ -5107,24 +5465,24 @@ D. 90% or barred entirely
 
 **Q78.** The minimum days supply that a Reject 19 ("M/I Days Supply") would flag is typically:
 
-A. Days supply field blank or implausibly low/high
+A. Never
 B. Always 30 days
 C. Only for controlled substances
-D. Never
+D. Days supply field blank or implausibly low/high
 
 **Q79.** A vacation override for an extended supply is typically justified by:
 
 A. Going to the next county
-B. Documented travel of 90+ days out of the country
-C. A 2-day trip
+B. A 2-day trip
+C. Documented travel of 90+ days out of the country
 D. Family pressure
 
 **Q80.** Insulin pen priming subtraction is:
 
 A. Universal across all PBMs
-B. Plan-specific (varies)
+B. Not relevant
 C. Required by federal law
-D. Not relevant
+D. Plan-specific (varies)
 
 ### Section 4.5 — DUR (20 questions)
 
@@ -5137,8 +5495,8 @@ D. CARES Act 2020
 
 **Q82.** "DD" in DUR refers to:
 
-A. Drug-drug interaction
-B. Drug-disease contraindication
+A. Drug-disease contraindication
+B. Drug-drug interaction
 C. Days supply
 D. Duplicate diagnosis
 
@@ -5158,9 +5516,9 @@ D. Excessive dose
 
 **Q85.** "HD" in DUR refers to:
 
-A. High dose (above standard maximum)
+A. Heart disease
 B. Hospital discharge
-C. Heart disease
+C. High dose (above standard maximum)
 D. Hydrocodone
 
 **Q86.** "LD" in DUR refers to:
@@ -5172,45 +5530,45 @@ D. Local delivery
 
 **Q87.** "MX" in DUR refers to:
 
-A. Maximum dose
-B. Excessive duration of therapy
+A. Excessive duration of therapy
+B. Maximum dose
 C. Medication exchange
 D. Mixed therapy
 
 **Q88.** A Reject 88 is best resolved by:
 
 A. Resubmitting the same claim
-B. Routing to the pharmacist for clinical review and override-code selection
+B. Charging the patient cash
 C. Discarding the prescription
-D. Charging the patient cash
+D. Routing to the pharmacist for clinical review and override-code selection
 
 **Q89.** "M0" in DUR override fields means:
 
 A. Medical office
-B. Prescriber consulted
+B. Medication added
 C. Patient consulted
-D. Medication added
+D. Prescriber consulted
 
 **Q90.** "P0" in DUR override fields means:
 
 A. Pharmacy
-B. Patient consulted
+B. Plan
 C. Prescriber consulted
-D. Plan
+D. Patient consulted
 
 **Q91.** Override code "1A" means:
 
-A. Filled as is, false positive
-B. Refused
+A. Refused
+B. Filled as is, false positive
 C. Substituted
 D. Discontinued
 
 **Q92.** Override code "1B" means:
 
 A. Filled as is, false positive
-B. Filled, prescriber approved
+B. Substituted
 C. Refused
-D. Substituted
+D. Filled, prescriber approved
 
 **Q93.** Override code "2A" means:
 
@@ -5222,28 +5580,28 @@ D. Filled with different drug
 **Q94.** The technician's role in DUR is to:
 
 A. Select override codes
-B. Acknowledge and route alerts to the pharmacist; document patient-reported allergies
+B. Decide whether to dispense
 C. Resolve clinical interactions
-D. Decide whether to dispense
+D. Acknowledge and route alerts to the pharmacist; document patient-reported allergies
 
 **Q95.** A patient reports a sulfa allergy. The system flags a drug-allergy alert on a thiazide diuretic. The pharmacist may:
 
-A. Override after confirming the allergy is to sulfonamide antibiotics, not thiazides
+A. Substitute morphine
 B. Dispense without review
 C. Refuse to clarify
-D. Substitute morphine
+D. Override after confirming the allergy is to sulfonamide antibiotics, not thiazides
 
 **Q96.** Therapeutic duplication (TD) refers to:
 
-A. Same active ingredient in two products
-B. Two drugs in the same therapeutic class
+A. Two drugs in the same therapeutic class
+B. Same active ingredient in two products
 C. The same drug at two strengths
 D. Two prescribers for the same drug
 
 **Q97.** Ingredient duplication (ID) refers to:
 
-A. Two drugs in the same therapeutic class
-B. Same active ingredient in two products
+A. Same active ingredient in two products
+B. Two drugs in the same therapeutic class
 C. Two prescribers
 D. Two pharmacies
 
@@ -5257,86 +5615,86 @@ D. Filled with different quantity
 **Q99.** A Reject 88 indicates the plan requires:
 
 A. A new prescription
-B. Documented DUR override before payment
+B. Prior authorization
 C. Patient cash payment
-D. Prior authorization
+D. Documented DUR override before payment
 
 **Q100.** The Beers Criteria are most relevant to which DUR trigger?
 
-A. PA (drug-age) — geriatric inappropriate medications
+A. MX (excessive duration)
 B. DA (drug-allergy)
 C. SX (drug-gender)
-D. MX (excessive duration)
+D. PA (drug-age) — geriatric inappropriate medications
 
 ### Section 4.6 — Third-Party Billing (20 questions)
 
 **Q101.** The BIN on a pharmacy insurance card identifies:
 
 A. The patient
-B. The processor / PBM
+B. The drug
 C. The employer group
-D. The drug
+D. The processor / PBM
 
 **Q102.** The PCN identifies:
 
 A. The processor
-B. The specific plan within the processor
-C. The patient
+B. The patient
+C. The specific plan within the processor
 D. The drug
 
 **Q103.** The Group ID identifies:
 
-A. The processor
-B. The employer group / plan sponsor
+A. The employer group / plan sponsor
+B. The processor
 C. The patient
 D. The drug
 
 **Q104.** The Member ID identifies:
 
 A. The processor
-B. The plan
-C. The individual policyholder
+B. The individual policyholder
+C. The plan
 D. The drug
 
 **Q105.** The Person Code distinguishes:
 
-A. Different employers
-B. Different individuals on a shared family policy
+A. Different individuals on a shared family policy
+B. Different employers
 C. Different drugs
 D. Different pharmacies
 
 **Q106.** A patient's card shows RxBIN, RxPCN, RxGrp, Member ID. The 5th critical field (for family plans) is:
 
-A. Group address
-B. Person Code
+A. Person Code
+B. Group address
 C. Diagnosis code
 D. Prescriber NPI
 
 **Q107.** A pharmacy receives a Reject 07. The technician should:
 
 A. Discard the claim
-B. Verify the Member ID and resubmit
-C. Call the prescriber
+B. Call the prescriber
+C. Verify the Member ID and resubmit
 D. Initiate PA
 
 **Q108.** A Reject 75 returns. The technician should:
 
-A. Resubmit the same claim
-B. Initiate the PA workflow with the prescriber
+A. Initiate the PA workflow with the prescriber
+B. Resubmit the same claim
 C. Discard the claim
 D. Substitute a different drug
 
 **Q109.** A Reject 70 returns. The technician should:
 
 A. Resubmit the same claim
-B. Call the prescriber for a formulary alternative or initiate PA
+B. Increase the days supply
 C. Discard the claim
-D. Increase the days supply
+D. Call the prescriber for a formulary alternative or initiate PA
 
 **Q110.** A Reject 65 returns. The technician should:
 
-A. Resubmit the same claim
-B. Call insurance — patient is not currently covered
+A. Call insurance — patient is not currently covered
+B. Resubmit the same claim
 C. Initiate PA
 D. Discard the claim
 
@@ -5364,8 +5722,8 @@ D. Prescriber error
 **Q114.** A Reject 88 (DUR Reject Error) is best resolved by:
 
 A. Auto-resubmit
-B. Pharmacist clinical review and override-code population
-C. Discarding the prescription
+B. Discarding the prescription
+C. Pharmacist clinical review and override-code population
 D. Substituting a different drug
 
 **Q115.** A claim returns Reject 19. The technician should:
@@ -5385,28 +5743,28 @@ D. Resubmit unchanged
 **Q117.** A claim returns Reject 39. The technician should:
 
 A. Call insurance
-B. Call the prescriber to request the diagnosis (ICD-10) code
-C. Discard the claim
+B. Discard the claim
+C. Call the prescriber to request the diagnosis (ICD-10) code
 D. Resubmit unchanged
 
 **Q118.** A claim returns Reject 76 (Plan Limitations Exceeded). The technician may:
 
-A. Discard the claim
-B. Recalculate quantity or days supply; contact plan for override; reduce dispensed quantity
+A. Recalculate quantity or days supply; contact plan for override; reduce dispensed quantity
+B. Discard the claim
 C. Substitute a different drug class
 D. Increase the dose
 
 **Q119.** A "vacation override" is typically requested when:
 
-A. Patient travels out of the country for 90+ days
-B. Patient travels in-state
+A. Patient travels in-state
+B. Patient travels out of the country for 90+ days
 C. Patient changes plans
 D. Patient changes pharmacy
 
 **Q120.** Without a Group ID, a claim:
 
-A. Cannot reach any plan
-B. Reaches the plan but cannot find the correct formulary
+A. Reaches the plan but cannot find the correct formulary
+B. Cannot reach any plan
 C. Pays automatically
 D. Is rejected as fraud
 
@@ -5414,36 +5772,36 @@ D. Is rejected as fraud
 
 **Q121.** "Par level" refers to:
 
-A. The maximum stock allowed
-B. The minimum stock level that triggers reordering
+A. The minimum stock level that triggers reordering
+B. The maximum stock allowed
 C. The reorder cost
 D. The shelf cost
 
 **Q122.** Perpetual inventory:
 
 A. Counts stock at fixed intervals
-B. Maintains a running real-time balance at every receipt, dispense, and adjustment
-C. Is illegal
+B. Is illegal
+C. Maintains a running real-time balance at every receipt, dispense, and adjustment
 D. Is required only for OTC
 
 **Q123.** Periodic inventory:
 
-A. Maintains running real-time balance
-B. Counts physical stock at set intervals
+A. Counts physical stock at set intervals
+B. Maintains running real-time balance
 C. Is required daily
 D. Is required hourly
 
 **Q124.** DEA requires controlled-substance inventory at minimum:
 
 A. Daily
-B. Weekly
-C. Biennially
+B. Biennially
+C. Weekly
 D. Annually
 
 **Q125.** FEFO stands for:
 
-A. First Entry, First Out
-B. First Expiry, First Out
+A. First Expiry, First Out
+B. First Entry, First Out
 C. Final Examination, Final Out
 D. First Eligible, First Out
 
@@ -5454,24 +5812,24 @@ B. 30 days
 C. 60–90 days
 D. 180 days
 
-**Q127.** A reverse distributor is best defined as:
+**Q127.** A reverse distributor that accepts controlled substances must additionally hold:
 
-A. A wholesaler that sells new stock
-B. An FDA-registered firm that handles recalled and expired product returns
-C. A pharmacy chain
-D. An insurance plan
+A. A state medical license
+B. An FDA device listing
+C. Its own DEA registration
+D. A Medicare provider number
 
 **Q128.** Recalled product is generally:
 
 A. Returned directly to the manufacturer
-B. Sent to a reverse distributor per the recall notice's routing
-C. Destroyed on-site without record
+B. Destroyed on-site without record
+C. Sent to a reverse distributor per the recall notice's routing
 D. Returned to inventory
 
 **Q129.** A Class I recall requires:
 
-A. Patient notification per the recall notice
-B. Shelf-level removal only
+A. Shelf-level removal only
+B. Patient notification per the recall notice
 C. No action
 D. Refund only
 
@@ -5485,16 +5843,16 @@ D. Has no action
 **Q131.** A reverse distributor handling controlled substances must hold:
 
 A. A pharmacy license only
-B. A separate DEA registration
-C. No special authorization
+B. No special authorization
+C. A separate DEA registration
 D. State board approval only
 
 **Q132.** A pharmacy receives an expired drug from inventory. The most appropriate action is:
 
 A. Dispense at discount
-B. Pull from saleable stock and route to reverse distributor or destruction process
+B. Discard in regular trash
 C. Return to the patient
-D. Discard in regular trash
+D. Pull from saleable stock and route to reverse distributor or destruction process
 
 **Q133.** A pharmacy needs to return expired stock to a manufacturer. Credit recovery is typically:
 
@@ -5506,37 +5864,37 @@ D. Patient-funded
 **Q134.** A monthly check of stock expiring in the next 60–90 days is called:
 
 A. Daily count
-B. Short-date review
+B. DEA inventory
 C. Annual audit
-D. DEA inventory
+D. Short-date review
 
 **Q135.** A pharmacy receives a recall notice. The first technician action is:
 
-A. Continue dispensing
-B. Identify affected stock by NDC and lot, quarantine immediately
+A. Identify affected stock by NDC and lot, quarantine immediately
+B. Continue dispensing
 C. Discard the notice
 D. Discount affected stock
 
 **Q136.** A high-cost specialty drug typically has:
 
-A. A higher par level than fast movers
-B. A lower par level than fast movers
+A. A lower par level than fast movers
+B. A higher par level than fast movers
 C. No par level
 D. Daily par recalculation
 
 **Q137.** The maximum stock level is:
 
-A. The same as par
-B. The ceiling above which capital is unnecessarily tied up
+A. The ceiling above which capital is unnecessarily tied up
+B. The same as par
 C. A federal requirement
 D. Set by FDA
 
 **Q138.** Schedule II inventory must be:
 
 A. Mixed with non-controlled stock
-B. Stored in a securely locked, substantially constructed cabinet or vault
+B. Sold OTC
 C. Stored in the OTC aisle
-D. Sold OTC
+D. Stored in a securely locked, substantially constructed cabinet or vault
 
 **Q139.** A pharmacy biennial controlled-substance inventory must be retained for at least:
 
@@ -5548,74 +5906,140 @@ D. 10 years
 **Q140.** A patient calls about a recalled medication. The technician should:
 
 A. Refuse to discuss
-B. Provide accurate recall-notice-based information per pharmacy policy
+B. Refer to FDA only
 C. Dispense replacement immediately
-D. Refer to FDA only
+D. Provide accurate recall-notice-based information per pharmacy policy
+
+
+### Mixed Review — Cross-Section Order Entry (9 questions)
+
+**Q141.** The abbreviation "NTE" on a prescription means:
+
+A. Next to eye
+B. Nothing to eat
+C. No therapeutic equivalent
+D. Not to exceed
+
+**Q142.** Days supply for a topical cream is calculated using:
+
+A. Milliliters per application
+B. Drops per application
+C. Grams per application
+D. Actuations per application
+
+**Q143.** The PCN field on a pharmacy insurance card tells the processor:
+
+A. Which patient is being billed
+B. Which plan or benefit package adjudicates the claim
+C. Which drug is being dispensed
+D. Which pharmacy submitted the claim
+
+**Q144.** A common retail par-level target for routine stock is roughly:
+
+A. 3 days on hand
+B. 30 days on hand
+C. 90 days on hand
+D. 1 year on hand
+
+**Q145.** Which symbol does ISMP flag because it is mistaken for the numeral 2?
+
+A. cc
+B. @
+C. mcg
+D. gtt
+
+**Q146.** The product code segment of an NDC is assigned by:
+
+A. FDA
+B. DEA
+C. The labeler
+D. CMS
+
+**Q147.** Ophthalmic suspensions are calculated using a drop factor of approximately:
+
+A. 20 drops/mL
+B. 12–15 drops/mL
+C. 30 drops/mL
+D. 5 drops/mL
+
+**Q148.** The DUR trigger code "PA" flags:
+
+A. Prior authorization
+B. Patient adherence
+C. Drug-pregnancy
+D. Drug-age, such as a Beers Criteria geriatric flag
+
+**Q149.** Which NCPDP reject code indicates the claim does not match the prior authorization on file?
+
+A. 64
+B. 65
+C. 75
+D. 76
 
 <div class="pagebreak"></div>
 
 ### Part 4 — Answer Key
 
 **Q1: D** — Final pharmacist verification = step 4. (See 4.1)
-**Q2: C** — Final pharmacist verification cannot be delegated under federal floor. (See 4.1) `[ASHP Statement on Pharmacy Technician Role]`
-**Q3: A** — OBRA-90 requires prospective DUR and offer to counsel. (See 4.1) `[OBRA-90 § 4401]`
+**Q2: B** — Final pharmacist verification cannot be delegated under federal floor. (See 4.1) `[ASHP Statement on Pharmacy Technician Role]`
+**Q3: C** — OBRA-90 requires prospective DUR and offer to counsel. (See 4.1) `[OBRA-90 § 4401]`
 **Q4: A** — Counseling is offered; the patient may decline. (See 4.1) `[42 USC § 1396r-8]`
-**Q5: B** — TCT is authorized in some states for specific Rx types. (See 4.1)
-**Q6: B** — State may restrict; absent state restriction, technician may accept. (See 4.1)
-**Q7: A** — Document offer and patient refusal. (See 4.1)
-**Q8: B** — Final accuracy verification = pharmacist. (See 4.1)
-**Q9: B** — Schedule II oral only in emergencies with written follow-up within 7 days. (See 4.1, also Part 5)
+**Q5: D** — TCT is authorized in some states for specific Rx types. (See 4.1)
+**Q6: C** — State may restrict; absent state restriction, technician may accept. (See 4.1)
+**Q7: D** — Document offer and patient refusal. (See 4.1)
+**Q8: A** — Final accuracy verification = pharmacist. (See 4.1)
+**Q9: D** — Schedule II oral only in emergencies with written follow-up within 7 days. (See 4.1, also Part 5)
 **Q10: B** — Route DUR alerts to pharmacist. (See 4.1, 4.5)
-**Q11: B** — Mandatory-counseling states route every new-fill patient to pharmacist. (See 4.1)
-**Q12: B** — EPCS verification; process under EPCS rules. (See 4.1, also Part 5)
-**Q13: B** — Only the pharmacist may perform final verification. (See 4.1)
-**Q14: A** — Federal floor permits fax for non-controlled; state may add restrictions. (See 4.1)
-**Q15: B** — Route clinical questions to the pharmacist. (See 4.1)
-**Q16: B** — State practice acts may exceed federal floor. (See 4.1)
-**Q17: C** — Insurance copay is not part of OBRA-90 counseling content. (See 4.1) `[OBRA-90 § 4401]`
-**Q18: B** — Technician offers; pharmacist counsels; document refusal. (See 4.1)
-**Q19: B** — Document allergy and route alert to pharmacist. (See 4.1, 4.5)
+**Q11: A** — Mandatory-counseling states route every new-fill patient to pharmacist. (See 4.1)
+**Q12: D** — EPCS verification; process under EPCS rules. (See 4.1, also Part 5)
+**Q13: D** — Only the pharmacist may perform final verification. (See 4.1)
+**Q14: C** — Federal floor permits fax for non-controlled; state may add restrictions. (See 4.1)
+**Q15: C** — Route clinical questions to the pharmacist. (See 4.1)
+**Q16: A** — State practice acts may exceed federal floor. (See 4.1)
+**Q17: D** — Insurance copay is not part of OBRA-90 counseling content. (See 4.1) `[OBRA-90 § 4401]`
+**Q18: C** — Technician offers; pharmacist counsels; document refusal. (See 4.1)
+**Q19: C** — Document allergy and route alert to pharmacist. (See 4.1, 4.5)
 **Q20: A** — Insurance-billed OTC follows full workflow. (See 4.1)
-**Q21: B** — bid = twice daily. (See 4.2)
-**Q22: B** — qhs = at bedtime (hs = hora somni). (See 4.2)
+**Q21: C** — bid = twice daily. (See 4.2)
+**Q22: C** — qhs = at bedtime (hs = hora somni). (See 4.2)
 **Q23: B** — prn = as needed (pro re nata). (See 4.2)
-**Q24: B** — QD is on the Joint Commission DNU list. (See 4.2) `[Joint Commission DNU List]`
+**Q24: C** — QD is on the Joint Commission DNU list. (See 4.2) `[Joint Commission DNU List]`
 **Q25: B** — Write "International Unit" instead of IU. (See 4.2) `[Joint Commission DNU List]`
-**Q26: A** — Trailing zero risks tenfold overdose if decimal is missed. (See 4.2) `[ISMP Error-Prone Abbreviations]`
+**Q26: B** — Trailing zero risks tenfold overdose if decimal is missed. (See 4.2) `[ISMP Error-Prone Abbreviations]`
 **Q27: B** — OS = left eye. (See 4.2)
 **Q28: A** — AD = right ear (auris dextra). (See 4.2)
-**Q29: B** — stat = immediately (statim). (See 4.2)
-**Q30: C** — U (for unit) is on the Joint Commission DNU list. (See 4.2)
-**Q31: B** — Contact prescriber; multiple DNU abbreviations present. (See 4.2)
-**Q32: C** — Microgram should be written as "mcg." (See 4.2) `[ISMP Error-Prone Abbreviations]`
+**Q29: D** — stat = immediately (statim). (See 4.2)
+**Q30: D** — U (for unit) is on the Joint Commission DNU list. (See 4.2)
+**Q31: C** — Contact prescriber; multiple DNU abbreviations present. (See 4.2)
+**Q32: A** — Microgram should be written as "mcg." (See 4.2) `[ISMP Error-Prone Abbreviations]`
 **Q33: A** — "1 tab PO bid pc" = 1 tablet by mouth twice daily after meals. (See 4.2)
 **Q34: A** — q6h = every 6 hours. (See 4.2)
-**Q35: A** — susp = suspension; shake well. (See 4.2)
-**Q36: B** — Contact prescriber; "qd" is on the DNU list. (See 4.2)
-**Q37: B** — ad lib = as desired / freely. (See 4.2)
+**Q35: D** — susp = suspension; shake well. (See 4.2)
+**Q36: D** — Contact prescriber; "qd" is on the DNU list. (See 4.2)
+**Q37: A** — ad lib = as desired / freely. (See 4.2)
 **Q38: B** — IVPB = intravenous piggyback. (See 4.2)
 **Q39: C** — 500 mg × 2 (bid) × 10 days = 20 tablets. (See 4.2)
-**Q40: B** — qs = quantum sufficit (as much as is sufficient). (See 4.2)
-**Q41: C** — Drug Listing Act 1972 (21 USC § 360); implementing reg 21 CFR § 207.33. (See 4.3) `[21 CFR § 207.33]`
+**Q40: A** — qs = quantum sufficit (as much as is sufficient). (See 4.2)
+**Q41: A** — Drug Listing Act 1972 (21 USC § 360); implementing reg 21 CFR § 207.33. (See 4.3) `[21 CFR § 207.33]`
 **Q42: A** — FDA assigns the labeler code. (See 4.3)
-**Q43: B** — Labeler assigns the product code. (See 4.3)
+**Q43: D** — Labeler assigns the product code. (See 4.3)
 **Q44: B** — 10-digit NDC has 3 segments. (See 4.3)
 **Q45: C** — 11-digit billing NDC = 5-4-2. (See 4.3) `[CMS NCPDP Pharmacy ID Specifications]`
 **Q46: A** — 4-4-2 → insert zero in labeler segment. (See 4.3)
-**Q47: B** — 5-3-2 → insert zero in product segment. (See 4.3)
-**Q48: C** — 5-4-1 → insert zero in package segment. (See 4.3)
+**Q47: A** — 5-3-2 → insert zero in product segment. (See 4.3)
+**Q48: D** — 5-4-1 → insert zero in package segment. (See 4.3)
 **Q49: B** — Reject 21 = M/I Product/Service ID (NDC error). (See 4.3) `[NCPDP Reject Code 21]`
-**Q50: B** — Reject 54 = NDC Not on File. (See 4.3) `[NCPDP Reject Code 54]`
+**Q50: A** — Reject 54 = NDC Not on File. (See 4.3) `[NCPDP Reject Code 54]`
 **Q51: C** — Package code identifies the package size and type. (See 4.3)
-**Q52: B** — Same labeler and product; different package codes. (See 4.3)
-**Q53: B** — Verify NDC; correct and resubmit. (See 4.3)
-**Q54: B** — FDA exhausted the 4-digit labeler space. (See 4.3)
+**Q52: D** — Same labeler and product; different package codes. (See 4.3)
+**Q53: C** — Verify NDC; correct and resubmit. (See 4.3)
+**Q54: C** — FDA exhausted the 4-digit labeler space. (See 4.3)
 **Q55: A** — `1234-5678-90` → `01234-5678-90`. (See 4.3)
-**Q56: B** — `12345-678-90` → `12345-0678-90`. (See 4.3)
-**Q57: A** — `12345-6789-0` → `12345-6789-00`. (See 4.3)
+**Q56: D** — `12345-678-90` → `12345-0678-90`. (See 4.3)
+**Q57: C** — `12345-6789-0` → `12345-6789-00`. (See 4.3)
 **Q58: A** — Only segment 1 (labeler) is FDA-assigned. (See 4.3)
 **Q59: B** — Segments 2 and 3 are labeler-assigned. (See 4.3)
-**Q60: B** — DEA scheduling is tracked separately from the NDC. (See 4.3)
+**Q60: D** — DEA scheduling is tracked separately from the NDC. (See 4.3)
 **Q61: C** — Solutions default to 20 drops/mL. (See 4.4) `[PAAS National — Days Supply for Eye Medications]`
 **Q62: B** — Suspensions = 12–15 drops/mL. (See 4.4)
 **Q63: D** — 5 mL × 20 = 100 drops; 1 drop/day = 100 days. (See 4.4)
@@ -5627,75 +6051,84 @@ D. Refer to FDA only
 **Q69: B** — Always round down. (See 4.4)
 **Q70: B** — 28-day pack = 28 days regardless of placebo composition. (See 4.4)
 **Q71: B** — Refuse; threshold not met; refill eligible Day 23. (See 4.4)
-**Q72: B** — Check last fill, calculate exhaustion, consider override or wait. (See 4.4)
+**Q72: D** — Check last fill, calculate exhaustion, consider override or wait. (See 4.4)
 **Q73: A** — 5 × 12 = 60 drops; 8 drops/day = 7.5 → rounded down to 7 days. (See 4.4) — Actually for 1 drop in each eye qid: 8 drops/day; 60/8 = 7.5 → 7 days. The intended answer is B (7 days).
 **Q74: C** — 300 units ÷ 25 = 12 days. (See 4.4)
 **Q75: B** — 200 ÷ 8 puffs/day (2 × 4) = 25 days. (See 4.4)
-**Q76: A** — Dispense 90 only if prescriber wrote for 90 or refills allow. (See 4.4)
+**Q76: C** — Dispense 90 only if prescriber wrote for 90 or refills allow. (See 4.4)
 **Q77: D** — Schedule II thresholds are typically 90% or barred entirely. (See 4.4)
-**Q78: A** — Reject 19 flags blank or implausible days supply. (See 4.4)
-**Q79: B** — Vacation override typically requires 90+ days out of country. (See 4.4)
-**Q80: B** — Pen priming subtraction is plan-specific. (See 4.4)
+**Q78: D** — Reject 19 flags blank or implausible days supply. (See 4.4)
+**Q79: C** — Vacation override typically requires 90+ days out of country. (See 4.4)
+**Q80: D** — Pen priming subtraction is plan-specific. (See 4.4)
 **Q81: C** — OBRA-90 mandated prospective DUR. (See 4.5) `[OBRA-90 § 4401]`
-**Q82: A** — DD = drug-drug interaction. (See 4.5)
+**Q82: B** — DD = drug-drug interaction. (See 4.5)
 **Q83: B** — TD = therapeutic duplication. (See 4.5)
 **Q84: B** — ER = early refill. (See 4.5)
-**Q85: A** — HD = high dose. (See 4.5)
+**Q85: C** — HD = high dose. (See 4.5)
 **Q86: B** — LD = low dose. (See 4.5)
-**Q87: B** — MX = excessive duration. (See 4.5)
-**Q88: B** — Reject 88 requires pharmacist clinical review. (See 4.5)
-**Q89: B** — M0 = prescriber consulted. (See 4.5) `[NCPDP External Code List]`
-**Q90: B** — P0 = patient consulted. (See 4.5)
-**Q91: A** — 1A = filled as is, false positive. (See 4.5)
-**Q92: B** — 1B = filled, prescriber approved. (See 4.5)
+**Q87: A** — MX = excessive duration. (See 4.5)
+**Q88: D** — Reject 88 requires pharmacist clinical review. (See 4.5)
+**Q89: D** — M0 = prescriber consulted. (See 4.5) `[NCPDP External Code List]`
+**Q90: D** — P0 = patient consulted. (See 4.5)
+**Q91: B** — 1A = filled as is, false positive. (See 4.5)
+**Q92: D** — 1B = filled, prescriber approved. (See 4.5)
 **Q93: C** — 2A = prescription not filled. (See 4.5)
-**Q94: B** — Technician acknowledges and routes; pharmacist resolves. (See 4.5)
-**Q95: A** — Pharmacist may override after confirming allergy specificity. (See 4.5)
-**Q96: B** — TD = two drugs in the same therapeutic class. (See 4.5)
-**Q97: B** — ID = same active ingredient in two products. (See 4.5)
+**Q94: D** — Technician acknowledges and routes; pharmacist resolves. (See 4.5)
+**Q95: D** — Pharmacist may override after confirming allergy specificity. (See 4.5)
+**Q96: A** — TD = two drugs in the same therapeutic class. (See 4.5)
+**Q97: A** — ID = same active ingredient in two products. (See 4.5)
 **Q98: C** — 1E = filled with different drug. (See 4.5)
-**Q99: B** — Reject 88 requires documented DUR override. (See 4.5)
-**Q100: A** — Beers Criteria are most relevant to PA (drug-age) — geriatric inappropriate drugs. (See 4.5)
-**Q101: B** — BIN identifies the processor / PBM. (See 4.6) `[NCPDP Telecommunication Standard D.0]`
-**Q102: B** — PCN identifies the plan within the processor. (See 4.6)
-**Q103: B** — Group ID identifies the employer / plan sponsor. (See 4.6)
-**Q104: C** — Member ID identifies the individual policyholder. (See 4.6)
-**Q105: B** — Person Code distinguishes family members on shared policy. (See 4.6)
-**Q106: B** — Person Code is the 5th critical field. (See 4.6)
-**Q107: B** — Reject 07 = M/I Cardholder ID; verify and resubmit. (See 4.6)
-**Q108: B** — Reject 75 = initiate PA workflow. (See 4.6)
-**Q109: B** — Reject 70 = call prescriber for formulary alternative. (See 4.6)
-**Q110: B** — Reject 65 = patient not covered; call insurance. (See 4.6)
+**Q99: D** — Reject 88 requires documented DUR override. (See 4.5)
+**Q100: D** — Beers Criteria are most relevant to PA (drug-age) — geriatric inappropriate drugs. (See 4.5)
+**Q101: D** — BIN identifies the processor / PBM. (See 4.6) `[NCPDP Telecommunication Standard D.0]`
+**Q102: C** — PCN identifies the plan within the processor. (See 4.6)
+**Q103: A** — Group ID identifies the employer / plan sponsor. (See 4.6)
+**Q104: B** — Member ID identifies the individual policyholder. (See 4.6)
+**Q105: A** — Person Code distinguishes family members on shared policy. (See 4.6)
+**Q106: A** — Person Code is the 5th critical field. (See 4.6)
+**Q107: C** — Reject 07 = M/I Cardholder ID; verify and resubmit. (See 4.6)
+**Q108: A** — Reject 75 = initiate PA workflow. (See 4.6)
+**Q109: D** — Reject 70 = call prescriber for formulary alternative. (See 4.6)
+**Q110: A** — Reject 65 = patient not covered; call insurance. (See 4.6)
 **Q111: B** — Medicare Part D standard PA = 72 hours. (See 4.6) `[CMS Medicare Part D Manual]`
 **Q112: A** — Medicare Part D expedited PA = 24 hours. (See 4.6)
 **Q113: A** — Reject 64 = claim does not match PA. (See 4.6)
-**Q114: B** — Reject 88 requires pharmacist clinical review. (See 4.6)
+**Q114: C** — Reject 88 requires pharmacist clinical review. (See 4.6)
 **Q115: B** — Reject 19 = recalculate days supply and resubmit. (See 4.6)
 **Q116: B** — Reject 25 = verify prescriber NPI. (See 4.6)
-**Q117: B** — Reject 39 = call prescriber for ICD-10. (See 4.6)
-**Q118: B** — Reject 76 = recalculate or get plan override. (See 4.6)
-**Q119: A** — Vacation override = out of country 90+ days. (See 4.6)
-**Q120: B** — Without Group ID, claim reaches plan but no formulary match. (See 4.6)
-**Q121: B** — Par = minimum stock that triggers reordering. (See 4.7)
-**Q122: B** — Perpetual = real-time running balance. (See 4.7)
-**Q123: B** — Periodic = physical counts at set intervals. (See 4.7)
-**Q124: C** — DEA = biennial controlled-substance inventory minimum. (See 4.7) `[DEA 21 CFR § 1304]`
-**Q125: B** — FEFO = First Expiry, First Out. (See 4.7)
+**Q117: C** — Reject 39 = call prescriber for ICD-10. (See 4.6)
+**Q118: A** — Reject 76 = recalculate or get plan override. (See 4.6)
+**Q119: B** — Vacation override = out of country 90+ days. (See 4.6)
+**Q120: A** — Without Group ID, claim reaches plan but no formulary match. (See 4.6)
+**Q121: A** — Par = minimum stock that triggers reordering. (See 4.7)
+**Q122: C** — Perpetual = real-time running balance. (See 4.7)
+**Q123: A** — Periodic = physical counts at set intervals. (See 4.7)
+**Q124: B** — DEA = biennial controlled-substance inventory minimum. (See 4.7) `[DEA 21 CFR § 1304]`
+**Q125: A** — FEFO = First Expiry, First Out. (See 4.7)
 **Q126: C** — Short-date review covers next 60–90 days. (See 4.7)
-**Q127: B** — Reverse distributor handles recalled and expired returns. (See 4.7)
-**Q128: B** — Recalled product is routed per the recall notice (often reverse distributor). (See 4.7)
-**Q129: A** — Class I recall requires patient notification per the notice. (See 4.7) `[FDA 21 CFR § 7]`
+**Q127: C** — Reverse distributors handling controlled substances must be separately DEA-registered; pulled controlled stock cannot be shipped to an unregistered firm. (See 4.7)
+**Q128: C** — Recalled product is routed per the recall notice (often reverse distributor). (See 4.7)
+**Q129: B** — Class I recall requires patient notification per the notice. (See 4.7) `[FDA 21 CFR § 7]`
 **Q130: B** — Class III = shelf-level removal only; typically no patient notification. (See 4.7)
-**Q131: B** — Reverse distributor handling controlled substances needs separate DEA registration. (See 4.7)
-**Q132: B** — Pull from saleable stock and route to reverse distributor or destruction. (See 4.7)
+**Q131: C** — Reverse distributor handling controlled substances needs separate DEA registration. (See 4.7)
+**Q132: D** — Pull from saleable stock and route to reverse distributor or destruction. (See 4.7)
 **Q133: B** — Credit recovery is roughly 85–90% when returned in window. (See 4.7)
-**Q134: B** — Monthly short-date review covers next 60–90 days. (See 4.7)
-**Q135: B** — First action: identify by NDC and lot, quarantine. (See 4.7)
-**Q136: B** — High-cost specialty drugs have lower par levels. (See 4.7)
-**Q137: B** — Max stock = ceiling above which capital is tied up. (See 4.7)
-**Q138: B** — Schedule II inventory in locked, substantially constructed cabinet/vault. (See 4.7, Part 5) `[21 CFR § 1304]`
+**Q134: D** — Monthly short-date review covers next 60–90 days. (See 4.7)
+**Q135: A** — First action: identify by NDC and lot, quarantine. (See 4.7)
+**Q136: A** — High-cost specialty drugs have lower par levels. (See 4.7)
+**Q137: A** — Max stock = ceiling above which capital is tied up. (See 4.7)
+**Q138: D** — Schedule II inventory in locked, substantially constructed cabinet/vault. (See 4.7, Part 5) `[21 CFR § 1304]`
 **Q139: B** — DEA inventory records retained 2 years. (See 4.7) `[21 CFR § 1304.04]`
-**Q140: B** — Provide accurate recall-notice-based info per pharmacy policy. (See 4.7)
+**Q140: D** — Provide accurate recall-notice-based info per pharmacy policy. (See 4.7)
+**Q141: D** — NTE means not to exceed and normally pairs with a maximum-dose limit on a PRN order. (See 4.2)
+**Q142: C** — Creams are billed in grams per application, not milliliters; one fingertip unit is roughly 0.5 g. (See 4.4)
+**Q143: B** — BIN routes to the processor, PCN selects the plan engine within it, Group ID selects the formulary, and Member ID plus Person Code identify the patient. (See 4.6)
+**Q144: B** — Roughly 30 days on hand is the common retail target; fast movers hold less and slow or high-cost stock holds more. (See 4.7)
+**Q145: B** — The @ symbol is read as a 2 and must be written out as "at"; cc is mistaken for U and is written as mL. (See 4.2)
+**Q146: C** — FDA assigns only the labeler code; the labeler assigns both the product code and the package code. (See 4.3)
+**Q147: B** — Suspensions form larger drops, so most PBMs use 12–15 drops/mL; solutions use the 20 drops/mL convention. (See 4.4)
+**Q148: D** — PA is the drug-age trigger covering Beers Criteria geriatric flags and pediatric weight limits; PG is drug-pregnancy. (See 4.5)
+**Q149: A** — Reject 64 is "Claim Does Not Match Prior Authorization" — pull the PA details, correct the claim, and resubmit. Reject 75 means a PA is required. (See 4.6)
 
 <div class="pagebreak"></div>
 
@@ -6089,7 +6522,7 @@ The CARES Act of 2020 modernized the monograph system, replacing the slow rulema
 
 ## End-of-Part Questions — Part 5
 
-*120 practice questions across all six sections, structured per the locked architecture: 10 quick-recall + 8 application + 2 mixed per section.*
+*126 practice questions: 20 per section across six sections (10 quick-recall + 8 application + 2 mixed), plus a 6-question cross-section mixed review.*
 
 ### Section 5.1 — Controlled Substances Act (20 questions)
 
@@ -6102,16 +6535,16 @@ D. Schedule IV
 
 **Q2.** Which of the following is a Schedule II controlled substance?
 
-A. Lorazepam
+A. Oxycodone
 B. Codeine + acetaminophen
-C. Oxycodone
+C. Lorazepam
 D. Pregabalin
 
 **Q3.** Which of the following is a Schedule IV controlled substance?
 
 A. Hydrocodone
-B. Buprenorphine
-C. Alprazolam
+B. Alprazolam
+C. Buprenorphine
 D. Pregabalin
 
 **Q4.** What is the maximum number of refills allowed for a Schedule III prescription?
@@ -6139,8 +6572,8 @@ D. Unlimited within 6 months
 
 A. Never
 B. Only for hospice patients
-C. Only in genuine emergencies, with follow-up written prescription within 7 days
-D. Routinely, like Schedule III prescriptions
+C. Routinely, like Schedule III prescriptions
+D. Only in genuine emergencies, with follow-up written prescription within 7 days
 
 **Q8.** Under CARA 2016, Schedule II partial-fill remainders must be dispensed within how many days of the original prescription date?
 
@@ -6152,22 +6585,22 @@ D. 90 days
 **Q9.** Under DEA's 2023 EPCS final rule (21 CFR § 1306.27), an unfilled electronic Schedule II prescription may be transferred between EPCS-certified pharmacies how many times?
 
 A. Zero — Schedule II prescriptions can never be transferred under any circumstance
-B. One time only, at the patient's request, with prescriber and DEA-registered transfer protocols followed
-C. Up to five transfers
+B. Up to five transfers
+C. One time only, at the patient's request, with prescriber and DEA-registered transfer protocols followed
 D. Unlimited transfers within 6 months
 
 **Q10.** Which of the following is a Schedule V controlled substance?
 
-A. Methamphetamine
-B. Pregabalin
+A. Pregabalin
+B. Methamphetamine
 C. Methylphenidate
 D. Diazepam
 
 **Q11.** A patient brings in a Schedule II prescription dated 6 months ago. What is the most appropriate action?
 
 A. Fill it normally
-B. Fill it but call the prescriber to verify
-C. Refuse to fill — the prescription is generally considered stale and a new prescription is required
+B. Refuse to fill — the prescription is generally considered stale and a new prescription is required
+C. Fill it but call the prescriber to verify
 D. Fill it for half the quantity
 
 **Q12.** A prescription for hydrocodone-acetaminophen has the DEA number "AB1234563". The technician computes (1+3+5) + 2×(2+4+6) = 9 + 24 = 33. The last digit, 3, matches the 7th digit of the DEA number. What has the technician verified?
@@ -6180,16 +6613,16 @@ D. The prescription is legitimate and ready to fill
 **Q13.** A patient asks if their hydrocodone-acetaminophen (Schedule II) can be refilled. The pharmacy technician should:
 
 A. Refill it if there are refills written on the prescription
-B. Refill it because Schedule II allows up to 5 refills within 6 months
-C. Inform the patient that Schedule II prescriptions cannot be refilled and a new prescription is needed
+B. Inform the patient that Schedule II prescriptions cannot be refilled and a new prescription is needed
+C. Refill it because Schedule II allows up to 5 refills within 6 months
 D. Transfer the prescription to another pharmacy
 
 **Q14.** A Schedule II controlled substance is being delivered. The receiving area must be:
 
 A. Open to all employees
-B. Locked away in a substantially constructed cabinet or vault
+B. Returned to the wholesaler
 C. Stored in the OTC section
-D. Returned to the wholesaler
+D. Locked away in a substantially constructed cabinet or vault
 
 **Q15.** Under federal law, Schedule II controlled substances may be dispensed:
 
@@ -6201,14 +6634,14 @@ D. Without a prescription if the buyer signs an age-verification form
 **Q16.** A patient presents a prescription for alprazolam 0.5 mg #60 with 5 refills. The prescription is dated 8 months ago and 3 refills have been used. The pharmacy technician should:
 
 A. Refill it because refills remain
-B. Refuse — the 6-month window for Schedule IV refills has expired; a new prescription is required
-C. Refill it but call the prescriber
+B. Refill it but call the prescriber
+C. Refuse — the 6-month window for Schedule IV refills has expired; a new prescription is required
 D. Refill it for half the quantity
 
 **Q17.** Which of these prescribers commonly holds a DEA number beginning with the letter "M"?
 
-A. Veterinarian
-B. Mid-level practitioner (e.g., nurse practitioner)
+A. Mid-level practitioner (e.g., nurse practitioner)
+B. Veterinarian
 C. Pharmacist
 D. Hospital pharmacist
 
@@ -6229,17 +6662,17 @@ D. The remaining 30 expires immediately and a new prescription is required
 **Q20.** Loss of a sealed bottle of oxycodone is most likely classified as:
 
 A. Routine inventory variance — no report needed
-B. Significant loss — DEA-106 filed promptly
+B. Damage — file an insurance claim only
 C. Discrepancy — verify count tomorrow
-D. Damage — file an insurance claim only
+D. Significant loss — DEA-106 filed promptly
 
 ### Section 5.2 — DEA procedures (20 questions)
 
 **Q21.** DEA Form 222 is used for:
 
 A. Reporting theft of controlled substances
-B. Ordering Schedule II controlled substances from a wholesaler
-C. Patient counseling documentation
+B. Patient counseling documentation
+C. Ordering Schedule II controlled substances from a wholesaler
 D. Inventory reporting
 
 **Q22.** The electronic equivalent of DEA Form 222 is:
@@ -6259,8 +6692,8 @@ D. 5 years
 **Q24.** A controlled substance inventory must be conducted:
 
 A. Daily
-B. Weekly
-C. Every 2 years (biennial)
+B. Every 2 years (biennial)
+C. Weekly
 D. Every 5 years
 
 **Q25.** DEA Form 106 is used for:
@@ -6280,15 +6713,15 @@ D. 30 days
 **Q27.** Schedule III–V controlled substances may be:
 
 A. Stored only in a locked cabinet
-B. Stored separately OR dispersed throughout regular stock
-C. Stored only in the refrigerator
+B. Stored only in the refrigerator
+C. Stored separately OR dispersed throughout regular stock
 D. Stored only in the safe with Schedule II
 
 **Q28.** Which of the following is required on DEA Form 222 (paper version)?
 
 A. Pharmacist's home address
-B. Date of order, supplier name and DEA number, drugs ordered with quantities
-C. Patient name
+B. Patient name
+C. Date of order, supplier name and DEA number, drugs ordered with quantities
 D. Insurance billing information
 
 **Q29.** A pharmacy discovers that 100 tablets of hydrocodone are missing. What is the most appropriate first action?
@@ -6308,9 +6741,9 @@ D. 5 years
 **Q31.** A pharmacy technician receives a Schedule II shipment. Who must verify the receipt against the original DEA Form 222 or CSOS order?
 
 A. The technician alone, under federal law
-B. The pharmacist (or a designee permitted by state law)
+B. The DEA field office representative
 C. The wholesaler, before delivery is accepted
-D. The DEA field office representative
+D. The pharmacist (or a designee permitted by state law)
 
 **Q32.** Schedule II partial fill remainder must be dispensed at:
 
@@ -6321,17 +6754,17 @@ D. The prescriber's office
 
 **Q33.** A common-trap scenario: a patient receives a Schedule II partial fill on Day 1 and returns on Day 35 asking for the remainder. The remainder:
 
-A. May be dispensed against the original prescription
-B. Requires a new prescription because more than 30 days have elapsed from the original prescription date
+A. Requires a new prescription because more than 30 days have elapsed from the original prescription date
+B. May be dispensed against the original prescription
 C. May be dispensed for half the remainder
 D. May be transferred to another pharmacy
 
 **Q34.** The biennial inventory of controlled substances must include:
 
 A. Schedule I only
-B. All schedules of controlled substances handled by the pharmacy
+B. Non-controlled drugs only
 C. Schedule V only
-D. Non-controlled drugs only
+D. All schedules of controlled substances handled by the pharmacy
 
 **Q35.** Schedule II partial fills became broadly permitted under which federal law?
 
@@ -6343,16 +6776,16 @@ D. DSCSA 2013
 **Q36.** A DEA Form 222 has been completed incorrectly. What's the correct action?
 
 A. Erase the error and overwrite
-B. Cross out the error, initial, and complete a new form for the corrected order
-C. Tear up the form and start over without documentation
+B. Tear up the form and start over without documentation
+C. Cross out the error, initial, and complete a new form for the corrected order
 D. Submit the incorrect form
 
 **Q37.** An emergency Schedule II oral prescription is permitted. The pharmacy notifies DEA if:
 
 A. The patient does not return for a refill
-B. The follow-up written prescription does not arrive within 7 days
+B. The prescriber retires
 C. The patient is hospitalized
-D. The prescriber retires
+D. The follow-up written prescription does not arrive within 7 days
 
 **Q38.** A pharmacy receives a shipment that includes 100 oxycodone 5 mg tablets but the packing slip says 90 tablets. The most appropriate action is:
 
@@ -6363,15 +6796,15 @@ D. Sell the extra 10 tablets
 
 **Q39.** Which of these is true about DEA Form 222?
 
-A. It can be used for ordering Schedule III–V substances
+A. It is specifically for Schedule II substances
 B. It can be used for ordering any prescription drug
-C. It is specifically for Schedule II substances
+C. It can be used for ordering Schedule III–V substances
 D. It is used for HIPAA disclosures
 
 **Q40.** A pharmacy technician suspects a Schedule II prescription is fraudulent. What is the most appropriate action?
 
-A. Fill it and report to authorities afterward
-B. Refuse to fill, document the encounter, retain the prescription (or copy), and inform the pharmacist and DEA per pharmacy policy
+A. Refuse to fill, document the encounter, retain the prescription (or copy), and inform the pharmacist and DEA per pharmacy policy
+B. Fill it and report to authorities afterward
 C. Confront the patient
 D. Tear up the prescription
 
@@ -6387,8 +6820,8 @@ D. 2020
 **Q42.** The DSCSA requires that every prescription drug sold in the US be tracked using a:
 
 A. Lot number only
-B. Manufacturer name
-C. Standardized Numerical Identifier (SNI) — a unique serial number per package — along with lot number, expiration date, and NDC
+B. Standardized Numerical Identifier (SNI) — a unique serial number per package — along with lot number, expiration date, and NDC
+C. Manufacturer name
 D. Generic drug name
 
 **Q43.** When was the DSCSA interoperable electronic traceability requirement fully enforced?
@@ -6408,22 +6841,22 @@ D. DEA Form 222
 **Q45.** A package's 2D data matrix barcode under DSCSA encodes:
 
 A. Patient name
-B. Insurance group number
-C. The Product Identifier including SNI, lot number, expiration date, and NDC
+B. The Product Identifier including SNI, lot number, expiration date, and NDC
+C. Insurance group number
 D. Pharmacist license number
 
 **Q46.** "Suspect product" under DSCSA is defined as a drug that:
 
 A. Is more than 6 months old
-B. May be counterfeit, diverted, contaminated, intentionally adulterated, or unfit for distribution — requires verification before dispensing
+B. Is generic
 C. Has been recalled
-D. Is generic
+D. May be counterfeit, diverted, contaminated, intentionally adulterated, or unfit for distribution — requires verification before dispensing
 
 **Q47.** When suspect-product status is confirmed (now "illegitimate"), the pharmacy reports via:
 
-A. DEA Form 106
+A. FDA Form 3911
 B. FDA Form 3500
-C. FDA Form 3911
+C. DEA Form 106
 D. HHS OCR portal
 
 **Q48.** DSCSA records must be retained for:
@@ -6450,23 +6883,23 @@ D. 6 / 6
 **Q51.** A shipment arrives with a damaged outer container, broken seal, and an unscannable Product Identifier. What is the appropriate first action?
 
 A. Accept and place in regular stock
-B. Quarantine the product, investigate by contacting the previous trading partner, and report if illegitimate via FDA Form 3911
+B. Destroy in the parking lot
 C. Sell to a discount wholesaler
-D. Destroy in the parking lot
+D. Quarantine the product, investigate by contacting the previous trading partner, and report if illegitimate via FDA Form 3911
 
 **Q52.** Which T3 piece is signed by the seller attesting compliance with DSCSA?
 
-A. Transaction Information (TI)
+A. Transaction Statement (TS)
 B. Transaction History (TH)
-C. Transaction Statement (TS)
+C. Transaction Information (TI)
 D. T3 Receipt
 
 **Q53.** Under DSCSA, a pharmacy may receive prescription drugs from:
 
 A. Any vendor offering competitive pricing
-B. Only Authorized Trading Partners — FDA-registered manufacturers, state-licensed wholesalers, FDA-registered repackagers
+B. Online auction sites
 C. Patients reselling their unused medications
-D. Online auction sites
+D. Only Authorized Trading Partners — FDA-registered manufacturers, state-licensed wholesalers, FDA-registered repackagers
 
 **Q54.** The Product Identifier under DSCSA must appear in:
 
@@ -6478,15 +6911,15 @@ D. QR code only
 **Q55.** The DSCSA was enacted as Title II of which broader 2013 law?
 
 A. The Affordable Care Act
-B. The Drug Quality and Security Act (DQSA)
+B. The Modernization Act
 C. The 21st Century Cures Act
-D. The Modernization Act
+D. The Drug Quality and Security Act (DQSA)
 
 **Q56.** A pharmacy returns expired stock to its wholesaler. Under DSCSA, the return must:
 
 A. Not include any documentation
-B. Include the T3 information so the wholesaler can validate origin
-C. Be accompanied by a DEA Form 222
+B. Be accompanied by a DEA Form 222
+C. Include the T3 information so the wholesaler can validate origin
 D. Be reported to the FDA
 
 **Q57.** DSCSA enforcement at the dispenser (pharmacy) level for receiving and quarantining suspect product was a key milestone in:
@@ -6499,21 +6932,21 @@ D. 2030
 **Q58.** Which of the following best describes a "Standardized Numerical Identifier" (SNI)?
 
 A. The drug's generic name
-B. A unique serial number per individual saleable unit
+B. The pharmacy's NDC code
 C. The manufacturer's batch ID
-D. The pharmacy's NDC code
+D. A unique serial number per individual saleable unit
 
 **Q59.** Why was DSCSA added to the PTCE outline in January 2026?
 
-A. It became operationally mature after November 2023 full-enforcement
+A. It replaced the CSA
 B. PTCB always adds new federal acts
-C. It replaced the CSA
+C. It became operationally mature after November 2023 full-enforcement
 D. It is now the leading cause of drug recalls
 
 **Q60.** Counterfeit drugs detected in the US prescription supply chain pre-DSCSA were estimated to have caused harm at the patient level. DSCSA's primary purpose is to:
 
-A. Reduce drug prices
-B. Provide an interoperable, package-level traceability mechanism that allows participants in the supply chain to detect and quarantine illegitimate product before it reaches the patient
+A. Provide an interoperable, package-level traceability mechanism that allows participants in the supply chain to detect and quarantine illegitimate product before it reaches the patient
+B. Reduce drug prices
 C. Set minimum drug prices
 D. Replace the CSA
 
@@ -6542,38 +6975,38 @@ D. Class IV
 
 **Q64.** Most drug recalls are initiated by:
 
-A. The FDA mandatorily
-B. The manufacturer voluntarily (often after FDA notification of concerns)
+A. The manufacturer voluntarily (often after FDA notification of concerns)
+B. The FDA mandatorily
 C. The state board of pharmacy
 D. The DEA
 
 **Q65.** Which of the following statements about FDA recall authority for human prescription drugs is correct?
 
 A. FDA holds general mandatory recall authority under FFDCA Section 506C
-B. FDA holds general mandatory recall authority under 21 CFR Part 7
-C. FDA does not hold general mandatory recall authority for human prescription drugs; recalls remain technically voluntary, though FDA may pursue seizure or injunction if a firm refuses
+B. FDA does not hold general mandatory recall authority for human prescription drugs; recalls remain technically voluntary, though FDA may pursue seizure or injunction if a firm refuses
+C. FDA holds general mandatory recall authority under 21 CFR Part 7
 D. FDA holds mandatory recall authority for all drugs except controlled substances
 
 **Q66.** Pharmacy technicians do not typically file MedWatch reports themselves; however, they should know that the form for healthcare-professional voluntary reporting is:
 
-A. FDA Form 3500
+A. DEA Form 106
 B. FDA Form 3500A
 C. FDA Form 3911
-D. DEA Form 106
+D. FDA Form 3500
 
 **Q67.** The form for DSCSA suspect-product reporting is:
 
 A. FDA Form 3500
 B. FDA Form 3500A
-C. FDA Form 3911
-D. DEA Form 106
+C. DEA Form 106
+D. FDA Form 3911
 
 **Q68.** A pharmacy receives a Class I recall notice. The first action should be to:
 
 A. Continue dispensing until current stock is depleted
-B. Identify affected stock by NDC and lot number, pull from saleable inventory immediately, quarantine in a clearly labeled container
+B. Issue a refund to all patients
 C. Wait for FDA to send pickup personnel
-D. Issue a refund to all patients
+D. Identify affected stock by NDC and lot number, pull from saleable inventory immediately, quarantine in a clearly labeled container
 
 **Q69.** Which of these is true about a Class III recall?
 
@@ -6585,9 +7018,9 @@ D. Class III applies only to controlled substances
 **Q70.** A "reverse distributor" in the recall context is:
 
 A. The original manufacturer
-B. An FDA-registered firm that handles returns of recalled product from pharmacies back to the manufacturer
+B. The pharmacist-in-charge
 C. A wholesale distributor
-D. The pharmacist-in-charge
+D. An FDA-registered firm that handles returns of recalled product from pharmacies back to the manufacturer
 
 **Q71.** When a recall notice arrives, three pieces of information identify affected stock:
 
@@ -6599,49 +7032,49 @@ D. Prescriber DEA, NDC, refill count
 **Q72.** A patient calls to ask about a recall. The pharmacist or pharmacy technician should:
 
 A. Refuse to discuss the recall
-B. Provide accurate, recall-notice-based information about what stock is affected and what the patient should do — following pharmacy policy
+B. Tell the patient the recall is not their concern
 C. Direct the patient to call FDA
-D. Tell the patient the recall is not their concern
+D. Provide accurate, recall-notice-based information about what stock is affected and what the patient should do — following pharmacy policy
 
 **Q73.** A Class I recall is associated with:
 
 A. Subpotent drug
-B. Mislabeled drug with allergen present that could cause serious adverse reaction
+B. Minor labeling typo
 C. Container defect not affecting product safety
-D. Minor labeling typo
+D. Mislabeled drug with allergen present that could cause serious adverse reaction
 
 **Q74.** A Class II recall is most associated with:
 
 A. Counterfeit injectable contaminated with bacteria
-B. Subpotent or superpotent oral drug — adverse health consequences possible but generally reversible
+B. Container size discrepancy
 C. Minor labeling typo
-D. Container size discrepancy
+D. Subpotent or superpotent oral drug — adverse health consequences possible but generally reversible
 
 **Q75.** When stock is pulled for recall, it is most often:
 
-A. Returned to the original manufacturer directly by the pharmacy
-B. Sent to a reverse distributor or returned per the manufacturer's recall instructions
+A. Sent to a reverse distributor or returned per the manufacturer's recall instructions
+B. Returned to the original manufacturer directly by the pharmacy
 C. Destroyed on-site without record
 D. Put back in inventory
 
 **Q76.** Patient notification for a Class I recall is:
 
 A. Optional in all cases
-B. Generally required and documented per the recall notice's instructions
-C. Performed only by mail
+B. Performed only by mail
+C. Generally required and documented per the recall notice's instructions
 D. Performed only by the prescriber
 
 **Q77.** A common-trap scenario: the recall notice includes BOTH a manufacturer return address AND a reverse-distributor contact. The pharmacy should:
 
-A. Ignore the reverse-distributor contact
+A. Follow the recall notice's specific routing instructions — most often shipping to the reverse distributor as designated
 B. Send the product to whichever is closer
-C. Follow the recall notice's specific routing instructions — most often shipping to the reverse distributor as designated
+C. Ignore the reverse-distributor contact
 D. Hold the product indefinitely
 
 **Q78.** A pharmacist receives a drug-quality complaint from a patient. The pharmacist may report to FDA via:
 
-A. DEA Form 222
-B. MedWatch (FDA Form 3500 for healthcare professional voluntary reporting)
+A. MedWatch (FDA Form 3500 for healthcare professional voluntary reporting)
+B. DEA Form 222
 C. CSOS
 D. DSCSA T3
 
@@ -6671,22 +7104,22 @@ D. 2010
 **Q82.** Which of the following is one of the 18 identifiers that classify health information as PHI?
 
 A. Generic name of a prescribed medication
-B. Patient address (street, city, ZIP)
+B. Pharmacy hours
 C. Drug class
-D. Pharmacy hours
+D. Patient address (street, city, ZIP)
 
 **Q83.** The "Minimum Necessary" standard requires that PHI use, disclosure, or request be limited to:
 
-A. The minimum needed to accomplish the purpose
+A. Whatever the prescriber requests
 B. The maximum available
 C. Whatever the patient consents to in writing
-D. Whatever the prescriber requests
+D. The minimum needed to accomplish the purpose
 
 **Q84.** PHI may be disclosed without patient authorization for:
 
-A. Marketing
+A. Treatment, Payment, or Healthcare Operations (TPO)
 B. Research
-C. Treatment, Payment, or Healthcare Operations (TPO)
+C. Marketing
 D. Personal interest
 
 **Q85.** Under HIPAA, patients have the right to access their own PHI within:
@@ -6699,23 +7132,23 @@ D. 90 days
 **Q86.** A breach of PHI affecting more than 500 individuals in a state requires notification to:
 
 A. The patient only
-B. The patient, HHS, and prominent media outlets in the state — within 60 days of discovery
-C. The patient and HHS only
+B. The patient and HHS only
+C. The patient, HHS, and prominent media outlets in the state — within 60 days of discovery
 D. The pharmacist's spouse
 
 **Q87.** A patient's son calls the pharmacy asking what medications his mother is on. The technician should:
 
 A. Provide all information
-B. Confirm only public information
-C. Without prior patient authorization, deny the request unless the son is the patient's personal representative under HIPAA (e.g., legal guardian); follow pharmacy policy
+B. Without prior patient authorization, deny the request unless the son is the patient's personal representative under HIPAA (e.g., legal guardian); follow pharmacy policy
+C. Confirm only public information
 D. Provide the information only if the son works in healthcare
 
 **Q88.** Which is generally NOT PHI?
 
 A. Patient SSN
 B. Patient ZIP code combined with date of birth
-C. Generic name of a medication, with no patient identifier attached
-D. Patient's medication list
+C. Patient's medication list
+D. Generic name of a medication, with no patient identifier attached
 
 **Q89.** A pharmacy fax containing PHI is sent to the wrong number. This is:
 
@@ -6747,10 +7180,10 @@ D. Tell the patient to call instead
 
 **Q93.** The HIPAA Privacy Rule applies to:
 
-A. Covered entities (healthcare providers, health plans, healthcare clearinghouses) and their business associates
+A. Pharmacy employees only
 B. All employees of any company
 C. Federal employees only
-D. Pharmacy employees only
+D. Covered entities (healthcare providers, health plans, healthcare clearinghouses) and their business associates
 
 **Q94.** ePHI is:
 
@@ -6762,8 +7195,8 @@ D. PHI on paper
 **Q95.** When PHI is de-identified (all 18 identifiers removed), it:
 
 A. Remains PHI under all circumstances
-B. Is no longer PHI and may be used without HIPAA authorization
-C. Must still be retained for 7 years
+B. Must still be retained for 7 years
+C. Is no longer PHI and may be used without HIPAA authorization
 D. Becomes Schedule II controlled information
 
 **Q96.** A patient may file a HIPAA complaint with:
@@ -6776,46 +7209,46 @@ D. Only the prescriber
 **Q97.** "Minimum Necessary" does NOT apply to disclosures:
 
 A. To the patient about their own PHI
-B. For treatment between healthcare providers
-C. For payment
+B. For payment
+C. For treatment between healthcare providers
 D. For healthcare operations
 
 **Q98.** A pharmacy technician finds a printout of a patient's PHI on a public hallway. The most appropriate action is:
 
 A. Discard in any nearby trash
-B. Bring the document to the pharmacist immediately for proper secure disposal and breach assessment
+B. Take it home for safekeeping
 C. Ignore it
-D. Take it home for safekeeping
+D. Bring the document to the pharmacist immediately for proper secure disposal and breach assessment
 
 **Q99.** The HIPAA Security Rule specifically addresses:
 
-A. PHI stored or transmitted electronically (ePHI)
+A. Drug labeling
 B. PHI on paper only
 C. Pharmacy facility security
-D. Drug labeling
+D. PHI stored or transmitted electronically (ePHI)
 
 **Q100.** A common-trap scenario: a pharmacy demographic report says "12 patients born in 1965 had prescriptions filled last week in ZIP code 90210." This is:
 
 A. Not PHI because no name is attached
-B. PHI because the combination of ZIP, birth year, and small group becomes individually identifiable
+B. Required by HIPAA to be published
 C. Public information
-D. Required by HIPAA to be published
+D. PHI because the combination of ZIP, birth year, and small group becomes individually identifiable
 
 ### Section 5.6 — OBRA '90, FDCA, REMS (20 questions)
 
 **Q101.** OBRA '90 requires the pharmacist to:
 
-A. Refuse to dispense to uninsured patients
-B. Conduct prospective drug utilization review AND offer to counsel Medicaid patients (broadly extended by states to all patients)
+A. Conduct prospective drug utilization review AND offer to counsel Medicaid patients (broadly extended by states to all patients)
+B. Refuse to dispense to uninsured patients
 C. Dispense generics only
 D. Report all prescriptions to a federal registry
 
-**Q102.** Patient counseling under OBRA '90 must be:
+**Q102.** Prospective DUR under OBRA '90 screens for therapeutic duplication, drug-disease contraindications, drug-drug interactions, incorrect dosage, drug-allergy interactions, and:
 
-A. Offered, not mandated
-B. Refused
-C. Provided only on first fills
-D. Provided only by physicians
+A. Clinical abuse or misuse
+B. Insurance eligibility
+C. Prescriber licensure status
+D. Generic substitution rules
 
 **Q103.** Which of these established the modern generic-drug approval pathway (ANDA)?
 
@@ -6840,16 +7273,16 @@ D. FDAMA 1997
 
 **Q106.** Which of the following requires the dispensing pharmacy to verify patient enrollment in a registry?
 
-A. CSA
+A. REMS (Risk Evaluation and Mitigation Strategies) for certain drugs (e.g., clozapine, isotretinoin)
 B. HIPAA
-C. REMS (Risk Evaluation and Mitigation Strategies) for certain drugs (e.g., clozapine, isotretinoin)
+C. CSA
 D. DSCSA
 
 **Q107.** A medication guide is required to be given to the patient with each dispense under:
 
 A. CSA
-B. HIPAA
-C. FDA REMS requirements for certain drugs
+B. FDA REMS requirements for certain drugs
+C. HIPAA
 D. DSCSA
 
 **Q108.** Which of the following is an example of a drug with a current restricted distribution REMS program (as of 2026)?
@@ -6862,9 +7295,9 @@ D. Metformin
 **Q109.** What is iPLEDGE associated with?
 
 A. Anticoagulant management
-B. Isotretinoin REMS (acne medication with significant teratogenicity risk)
+B. Vaccine scheduling
 C. Diabetes management
-D. Vaccine scheduling
+D. Isotretinoin REMS (acne medication with significant teratogenicity risk)
 
 **Q110.** The original Federal Food, Drug, and Cosmetic Act was enacted in:
 
@@ -6876,21 +7309,21 @@ D. 1996
 **Q111.** Patient counseling under OBRA '90 includes:
 
 A. Only generic substitution
-B. Name and description of the medication, dosage form and route, special directions, common side effects, self-monitoring, proper storage, refill information, and missed-dose instructions
+B. Insurance information
 C. Only price information
-D. Insurance information
+D. Name and description of the medication, dosage form and route, special directions, common side effects, self-monitoring, proper storage, refill information, and missed-dose instructions
 
 **Q112.** "Rx-to-OTC switch" of omeprazole 20 mg:
 
 A. Reclassified ALL omeprazole as OTC
-B. Reclassified only the 20 mg strength for short-duration heartburn — higher strengths and longer use remain prescription-only
-C. Reclassified all PPIs as OTC
+B. Reclassified all PPIs as OTC
+C. Reclassified only the 20 mg strength for short-duration heartburn — higher strengths and longer use remain prescription-only
 D. Was reversed by FDA
 
 **Q113.** PDUFA (Prescription Drug User Fee Act) of 1992:
 
-A. Created REMS
-B. Established industry user fees to fund and accelerate FDA review of drug applications
+A. Established industry user fees to fund and accelerate FDA review of drug applications
+B. Created REMS
 C. Created the DEA
 D. Established the OTC monograph system
 
@@ -6917,16 +7350,16 @@ D. Done only by the technician
 
 **Q117.** The CARES Act 2020 modernized:
 
-A. The DEA
-B. The OTC Drug Monograph system, including user fees
+A. The OTC Drug Monograph system, including user fees
+B. The DEA
 C. HIPAA
 D. The CSA
 
 **Q118.** A current 2026 REMS program requires the patient to enroll, the prescriber to complete certification, and a pregnancy test to be documented before each dispense. This is most likely:
 
 A. Acetaminophen REMS
-B. Isotretinoin (iPLEDGE) REMS
-C. Lisinopril REMS
+B. Lisinopril REMS
+C. Isotretinoin (iPLEDGE) REMS
 D. Loratadine REMS
 
 **Q119.** Hatch-Waxman 1984 is best known for:
@@ -6939,134 +7372,185 @@ D. Establishing the CSA
 **Q120.** A common-trap scenario: omeprazole 20 mg is OTC, but omeprazole 40 mg is Rx. This is because:
 
 A. The chemical entity is different
-B. Strength and indication, not the chemical entity, determine Rx-vs-OTC status under the Rx-to-OTC switch framework
+B. HIPAA requires it
 C. The DEA scheduled 40 mg
-D. HIPAA requires it
+D. Strength and indication, not the chemical entity, determine Rx-vs-OTC status under the Rx-to-OTC switch framework
+
+
+### Mixed Review — Cross-Section Federal Requirements (6 questions)
+
+**Q121.** In a DEA number, the letter M in the first position identifies:
+
+A. A hospital
+B. A mid-level practitioner
+C. A manufacturer
+D. A military prescriber
+
+**Q122.** Where a state permits the OTC sale of a Schedule V codeine cough preparation, federal rule requires the buyer to be at least:
+
+A. 16 years old
+B. 18 years old
+C. 21 years old
+D. 25 years old
+
+**Q123.** An emergency oral Schedule II prescription that is partially filled must have its remainder dispensed within:
+
+A. 24 hours
+B. 72 hours of the emergency dispense
+C. 7 days
+D. 30 days
+
+**Q124.** Which T3 element is the seller's signed attestation that the product was handled in compliance with DSCSA?
+
+A. Transaction Information
+B. Transaction History
+C. Transaction Statement
+D. Transaction Identifier
+
+**Q125.** Section 506C of the FFDCA (21 U.S.C. § 356c) requires manufacturers to notify FDA of:
+
+A. A permanent discontinuance or production interruption of certain critical drugs
+B. A drug recall
+C. A REMS modification
+D. A labeling change
+
+**Q126.** Under the OTC drug monograph system, a product whose active ingredients, strengths, and labeling conform to an applicable monograph may be marketed:
+
+A. Without separate FDA approval
+B. Only after a new drug application is approved
+C. Only under a REMS
+D. Only by prescription
 
 <div class="pagebreak"></div>
 
 ### Part 5 — Answer Key
 
 **Q1: A** — Schedule I substances have no currently accepted medical use at the federal level (e.g., heroin, LSD, federally-scheduled marijuana). (See 5.1)
-**Q2: C** — Oxycodone is Schedule II. Lorazepam is IV; codeine combination is III; pregabalin is V. (See 5.1)
-**Q3: C** — Alprazolam is Schedule IV. Hydrocodone is II; buprenorphine is III; pregabalin is V. (See 5.1)
+**Q2: A** — Oxycodone is Schedule II. Lorazepam is IV; codeine combination is III; pregabalin is V. (See 5.1)
+**Q3: B** — Alprazolam is Schedule IV. Hydrocodone is II; buprenorphine is III; pregabalin is V. (See 5.1)
 **Q4: C** — Schedule III–V permits up to 5 refills within 6 months of original issue. (See 5.1)
 **Q5: C** — 6 months from the original date of issue. (See 5.1)
 **Q6: A** — Schedule II prescriptions cannot be refilled — zero refills. (See 5.1)
-**Q7: C** — Schedule II oral prescriptions allowed only in genuine emergency with written follow-up within 7 days. (See 5.1)
+**Q7: D** — Schedule II oral prescriptions allowed only in genuine emergency with written follow-up within 7 days. (See 5.1)
 **Q8: C** — 30 days from the original prescription date. (See 5.1, also 5.2)
-**Q9: B** — Per 21 CFR § 1306.27 (DEA Final Rule effective 2023), an unfilled electronic Schedule II prescription may be transferred one time only between EPCS-certified pharmacies at the patient's request. Option A is the older rule that applied before the 2023 final rule and still applies to paper Schedule II prescriptions. (See 5.1)
-**Q10: B** — Pregabalin is Schedule V. (See 5.1)
-**Q11: C** — A Schedule II prescription 6 months old is generally stale; a new prescription is required (state rules may apply stricter rules). (See 5.1)
+**Q9: C** — Per 21 CFR § 1306.27 (DEA Final Rule effective 2023), an unfilled electronic Schedule II prescription may be transferred one time only between EPCS-certified pharmacies at the patient's request. Option A is the older rule that applied before the 2023 final rule and still applies to paper Schedule II prescriptions. (See 5.1)
+**Q10: A** — Pregabalin is Schedule V. (See 5.1)
+**Q11: B** — A Schedule II prescription 6 months old is generally stale; a new prescription is required (state rules may apply stricter rules). (See 5.1)
 **Q12: A** — The DEA checksum verifies only mathematical internal consistency of the number. Active registration status (B), authorization to prescribe at the location (C), and prescription legitimacy as a whole (D) all require additional verification — typically against the DEA registration database via pharmacy software. A valid checksum on a forged prescription does not make it legitimate. (See 5.1)
-**Q13: C** — Schedule II prescriptions cannot be refilled; a new prescription is required. (See 5.1)
-**Q14: B** — Schedule II inventory must be locked in a substantially constructed cabinet/vault. (See 5.1)
+**Q13: B** — Schedule II prescriptions cannot be refilled; a new prescription is required. (See 5.1)
+**Q14: D** — Schedule II inventory must be locked in a substantially constructed cabinet/vault. (See 5.1)
 **Q15: B** — Schedule II substances may not be sold over the counter under federal law in any state. A valid Schedule II prescription is required for every dispense. Logbook OTC sales are permitted only for certain Schedule V substances (e.g., low-strength codeine cough syrups) in states whose pharmacy practice acts allow it. (See 5.1)
-**Q16: B** — Schedule IV refills must be within 6 months of original issue; 8 months means a new prescription is needed. (See 5.1)
-**Q17: B** — "M" DEA registrant letter typically indicates Mid-level Practitioner (e.g., NP, PA). (See 5.1)
+**Q16: C** — Schedule IV refills must be within 6 months of original issue; 8 months means a new prescription is needed. (See 5.1)
+**Q17: A** — "M" DEA registrant letter typically indicates Mid-level Practitioner (e.g., NP, PA). (See 5.1)
 **Q18: D** — 21st Century Cures Act enabled e-prescribing of controlled substances. (See 5.1)
 **Q19: B** — Partial fill remainder must be filled at the same pharmacy within 30 days of the original prescription date. (See 5.1, 5.2)
-**Q20: B** — Loss of a sealed bottle is generally a significant loss → DEA-106 filed promptly. (See 5.2)
-**Q21: B** — Form 222 orders Schedule II from a wholesaler. (See 5.2)
+**Q20: D** — Loss of a sealed bottle is generally a significant loss → DEA-106 filed promptly. (See 5.2)
+**Q21: C** — Form 222 orders Schedule II from a wholesaler. (See 5.2)
 **Q22: A** — CSOS is the electronic equivalent of Form 222. (See 5.2)
 **Q23: C** — DEA Form 222 retained for 2 years. (See 5.2)
-**Q24: C** — Biennial controlled substance inventory (every 2 years). Some states require annual. (See 5.2)
+**Q24: B** — Biennial controlled substance inventory (every 2 years). Some states require annual. (See 5.2)
 **Q25: B** — DEA-106 is for theft or significant loss. (See 5.2)
 **Q26: B** — Emergency Schedule II oral prescription requires written follow-up within 7 days. (See 5.2)
-**Q27: B** — Schedule III–V may be stored separately OR dispersed throughout regular stock. (See 5.2)
-**Q28: B** — Form 222 requires date, supplier name and DEA, drugs ordered with quantities. (See 5.2)
+**Q27: C** — Schedule III–V may be stored separately OR dispersed throughout regular stock. (See 5.2)
+**Q28: C** — Form 222 requires date, supplier name and DEA, drugs ordered with quantities. (See 5.2)
 **Q29: B** — Conduct investigation, notify PIC, file DEA-106 promptly. (See 5.2)
 **Q30: C** — Inventory records retained for 2 years. (See 5.2)
-**Q31: B** — Federal regulations require the pharmacist (or a designee permitted by state law) to verify the Schedule II receipt against the original DEA Form 222 or CSOS order. The technician may participate in receiving and physical verification, but the pharmacist holds the accountability. Options A, C, and D each misplace the verification responsibility. (See 5.2)
+**Q31: D** — Federal regulations require the pharmacist (or a designee permitted by state law) to verify the Schedule II receipt against the original DEA Form 222 or CSOS order. The technician may participate in receiving and physical verification, but the pharmacist holds the accountability. Options A, C, and D each misplace the verification responsibility. (See 5.2)
 **Q32: C** — Same pharmacy as original, within 30 days of original prescription date. (See 5.2)
-**Q33: B** — More than 30 days elapsed → new prescription required. (See 5.2)
-**Q34: B** — Biennial inventory covers all schedules handled. (See 5.2)
+**Q33: A** — More than 30 days elapsed → new prescription required. (See 5.2)
+**Q34: D** — Biennial inventory covers all schedules handled. (See 5.2)
 **Q35: C** — CARA 2016 broadly permitted Schedule II partial fills. (See 5.2)
-**Q36: B** — Cross out, initial, and complete a new form for the corrected order; retain original. (See 5.2)
-**Q37: B** — DEA notified if written follow-up does not arrive within 7 days. (See 5.2)
+**Q36: C** — Cross out, initial, and complete a new form for the corrected order; retain original. (See 5.2)
+**Q37: D** — DEA notified if written follow-up does not arrive within 7 days. (See 5.2)
 **Q38: B** — Discrepancy: notify PIC and wholesaler; quarantine; document. (See 5.2)
-**Q39: C** — Form 222 is for Schedule II only. (See 5.2)
-**Q40: B** — Refuse, document, retain copy of prescription, inform pharmacist and follow pharmacy policy for DEA notification. (See 5.2)
+**Q39: A** — Form 222 is for Schedule II only. (See 5.2)
+**Q40: A** — Refuse, document, retain copy of prescription, inform pharmacist and follow pharmacy policy for DEA notification. (See 5.2)
 **Q41: C** — DSCSA enacted 2013 (Title II of the Drug Quality and Security Act). (See 5.3)
-**Q42: C** — SNI + lot + expiration + NDC = the Product Identifier. (See 5.3)
+**Q42: B** — SNI + lot + expiration + NDC = the Product Identifier. (See 5.3)
 **Q43: C** — November 2023 was the operational deadline for interoperable electronic traceability. (See 5.3)
 **Q44: B** — Transaction Information, Transaction History, Transaction Statement — the T3. (See 5.3)
-**Q45: C** — The 2D data matrix encodes the Product Identifier. (See 5.3)
-**Q46: B** — Suspect product = potentially counterfeit, diverted, contaminated, adulterated, or unfit. Requires verification. (See 5.3)
-**Q47: C** — FDA Form 3911 for illegitimate product. (See 5.3, 5.4)
+**Q45: B** — The 2D data matrix encodes the Product Identifier. (See 5.3)
+**Q46: D** — Suspect product = potentially counterfeit, diverted, contaminated, adulterated, or unfit. Requires verification. (See 5.3)
+**Q47: A** — FDA Form 3911 for illegitimate product. (See 5.3, 5.4)
 **Q48: C** — DSCSA records retained 6 years. (See 5.3)
 **Q49: D** — All three: FDA-registered manufacturers, state-licensed wholesalers, FDA-registered repackagers. (See 5.3)
 **Q50: B** — DSCSA = 6 years; DEA controlled-substance records = 2 years. (See 5.3)
-**Q51: B** — Quarantine, investigate with prior trading partner, report via Form 3911 if illegitimate. (See 5.3)
-**Q52: C** — Transaction Statement is the signed attestation. (See 5.3)
-**Q53: B** — Only Authorized Trading Partners. (See 5.3)
+**Q51: D** — Quarantine, investigate with prior trading partner, report via Form 3911 if illegitimate. (See 5.3)
+**Q52: A** — Transaction Statement is the signed attestation. (See 5.3)
+**Q53: D** — Only Authorized Trading Partners. (See 5.3)
 **Q54: C** — Both human-readable and machine-readable (2D data matrix) forms. (See 5.3)
-**Q55: B** — Drug Quality and Security Act (DQSA). (See 5.3)
-**Q56: B** — Returns must include T3 information. (See 5.3)
+**Q55: D** — Drug Quality and Security Act (DQSA). (See 5.3)
+**Q56: C** — Returns must include T3 information. (See 5.3)
 **Q57: C** — 2023 is the operational milestone. (See 5.3)
-**Q58: B** — SNI = unique serial number per saleable unit. (See 5.3)
-**Q59: A** — DSCSA became operationally mature post-November 2023; PTCB added to 2026 outline. (See 5.3, also 1.2)
-**Q60: B** — DSCSA's primary purpose is package-level traceability to detect/quarantine illegitimate product. (See 5.3)
+**Q58: D** — SNI = unique serial number per saleable unit. (See 5.3)
+**Q59: C** — DSCSA became operationally mature post-November 2023; PTCB added to 2026 outline. (See 5.3, also 1.2)
+**Q60: A** — DSCSA's primary purpose is package-level traceability to detect/quarantine illegitimate product. (See 5.3)
 **Q61: A** — Class I = reasonable probability of serious adverse health consequences or death. (See 5.4)
 **Q62: B** — Class II = temporary or medically reversible. (See 5.4)
 **Q63: C** — Class III = not likely to cause adverse health consequences. (See 5.4)
-**Q64: B** — Most recalls are voluntary, often initiated after FDA notification of concerns. (See 5.4)
-**Q65: C** — FDA does not hold general mandatory recall authority for human prescription drugs; recalls are governed by 21 CFR Part 7 and remain technically voluntary. FDA can request a recall and pursue seizure or injunction if a firm refuses. Section 506C (21 U.S.C. § 356c) is the manufacturer-discontinuance notification statute, not a recall authority. Mandatory recall authority does exist for medical devices, biologics, food, infant formula, and tobacco products under separate statutes. (See 5.4)
-**Q66: A** — FDA Form 3500 for healthcare-professional voluntary MedWatch reporting. (See 5.4)
-**Q67: C** — FDA Form 3911 for DSCSA suspect-product reporting. (See 5.4)
-**Q68: B** — Identify by NDC + lot, pull from saleable inventory immediately, quarantine. (See 5.4)
+**Q64: A** — Most recalls are voluntary, often initiated after FDA notification of concerns. (See 5.4)
+**Q65: B** — FDA does not hold general mandatory recall authority for human prescription drugs; recalls are governed by 21 CFR Part 7 and remain technically voluntary. FDA can request a recall and pursue seizure or injunction if a firm refuses. Section 506C (21 U.S.C. § 356c) is the manufacturer-discontinuance notification statute, not a recall authority. Mandatory recall authority does exist for medical devices, biologics, food, infant formula, and tobacco products under separate statutes. (See 5.4)
+**Q66: D** — FDA Form 3500 for healthcare-professional voluntary MedWatch reporting. (See 5.4)
+**Q67: D** — FDA Form 3911 for DSCSA suspect-product reporting. (See 5.4)
+**Q68: D** — Identify by NDC + lot, pull from saleable inventory immediately, quarantine. (See 5.4)
 **Q69: B** — Class III generally requires stock removal but not patient notification. (See 5.4)
-**Q70: B** — Reverse distributor handles returns of recalled product from pharmacies. (See 5.4)
+**Q70: D** — Reverse distributor handles returns of recalled product from pharmacies. (See 5.4)
 **Q71: A** — Affected stock identified by NDC + lot + expiration. (See 5.4)
-**Q72: B** — Provide accurate recall-notice-based information per pharmacy policy. (See 5.4)
-**Q73: B** — Mislabeled drug with undeclared allergen is a Class I scenario. (See 5.4)
-**Q74: B** — Subpotent or superpotent oral drug — reversible consequences. (See 5.4)
-**Q75: B** — Pulled stock sent to reverse distributor or returned per manufacturer's recall instructions. (See 5.4)
-**Q76: B** — Class I patient notification is generally required and documented. (See 5.4)
-**Q77: C** — Follow the recall notice's specific routing instructions (usually reverse distributor). (See 5.4)
-**Q78: B** — MedWatch (FDA Form 3500). (See 5.4)
+**Q72: D** — Provide accurate recall-notice-based information per pharmacy policy. (See 5.4)
+**Q73: D** — Mislabeled drug with undeclared allergen is a Class I scenario. (See 5.4)
+**Q74: D** — Subpotent or superpotent oral drug — reversible consequences. (See 5.4)
+**Q75: A** — Pulled stock sent to reverse distributor or returned per manufacturer's recall instructions. (See 5.4)
+**Q76: C** — Class I patient notification is generally required and documented. (See 5.4)
+**Q77: A** — Follow the recall notice's specific routing instructions (usually reverse distributor). (See 5.4)
+**Q78: A** — MedWatch (FDA Form 3500). (See 5.4)
 **Q79: B** — Classes reflect health-risk severity. (See 5.4)
 **Q80: B** — Class I recalls: same-day stock removal and rapid patient notification per recall instructions. (See 5.4)
 **Q81: B** — HIPAA enacted 1996. (See 5.5)
-**Q82: B** — Patient address (street, city, ZIP) is one of the 18 identifiers. (See 5.5)
-**Q83: A** — Minimum Necessary = limit to what's needed for the purpose. (See 5.5)
-**Q84: C** — TPO (Treatment, Payment, Healthcare Operations) does not require authorization. (See 5.5)
+**Q82: D** — Patient address (street, city, ZIP) is one of the 18 identifiers. (See 5.5)
+**Q83: D** — Minimum Necessary = limit to what's needed for the purpose. (See 5.5)
+**Q84: A** — TPO (Treatment, Payment, Healthcare Operations) does not require authorization. (See 5.5)
 **Q85: C** — 30 days, with one 30-day extension permitted. (See 5.5)
-**Q86: B** — More than 500 individuals in a state: patient + HHS + prominent media outlets, within 60 days. (See 5.5)
-**Q87: C** — Deny without prior authorization or personal-representative status; follow pharmacy policy. (See 5.5)
-**Q88: C** — A generic name alone, with no patient identifier, is not PHI. (See 5.5)
+**Q86: C** — More than 500 individuals in a state: patient + HHS + prominent media outlets, within 60 days. (See 5.5)
+**Q87: B** — Deny without prior authorization or personal-representative status; follow pharmacy policy. (See 5.5)
+**Q88: D** — A generic name alone, with no patient identifier, is not PHI. (See 5.5)
 **Q89: B** — Misdirected fax is a potential breach requiring breach assessment under HIPAA. (See 5.5)
 **Q90: B** — Refuse — disclosing PHI without authorization violates HIPAA. (See 5.5)
 **Q91: D** — Per HHS Final Rule at 90 FR 24850 (June 12, 2025), codified at 45 CFR § 102.3, the per-violation maximum and annual cap for willful neglect not corrected within 30 days is $2,134,831 for 2025. (HHS publishes inflation-adjusted figures annually.) (See 5.5)
 **Q92: B** — Honor the request for confidential communications under HIPAA. (See 5.5)
-**Q93: A** — Covered entities + business associates. (See 5.5)
+**Q93: D** — Covered entities + business associates. (See 5.5)
 **Q94: A** — ePHI = PHI in electronic form. (See 5.5)
-**Q95: B** — Properly de-identified information is no longer PHI. (See 5.5)
+**Q95: C** — Properly de-identified information is no longer PHI. (See 5.5)
 **Q96: C** — Patient may complain to covered entity, OCR/HHS, or both. (See 5.5)
-**Q97: B** — Minimum Necessary does not apply to provider-to-provider treatment disclosures. (See 5.5)
-**Q98: B** — Secure and report; potential breach. (See 5.5)
-**Q99: A** — HIPAA Security Rule addresses ePHI. (See 5.5)
-**Q100: B** — Combination of ZIP + birth year + small group can be individually identifiable. (See 5.5)
-**Q101: B** — Prospective DUR and offer to counsel — Medicaid framework extended by states. (See 5.6)
-**Q102: A** — Counseling is offered; the patient may decline. (See 5.6)
+**Q97: C** — Minimum Necessary does not apply to provider-to-provider treatment disclosures. (See 5.5)
+**Q98: D** — Secure and report; potential breach. (See 5.5)
+**Q99: D** — HIPAA Security Rule addresses ePHI. (See 5.5)
+**Q100: D** — Combination of ZIP + birth year + small group can be individually identifiable. (See 5.5)
+**Q101: A** — Prospective DUR and offer to counsel — Medicaid framework extended by states. (See 5.6)
+**Q102: A** — Clinical abuse/misuse is one of the six prospective DUR screening categories OBRA '90 names. (See 5.6, 4.5)
 **Q103: C** — Hatch-Waxman 1984 created the ANDA pathway. (See 5.6)
 **Q104: A** — Durham-Humphrey 1951 created Rx vs OTC. (See 5.6)
 **Q105: B** — Kefauver-Harris 1962 added efficacy requirement. (See 5.6)
-**Q106: C** — REMS programs require registry enrollment for certain drugs. (See 5.6)
-**Q107: C** — REMS medication guides are required for certain drugs. (See 5.6)
+**Q106: A** — REMS programs require registry enrollment for certain drugs. (See 5.6)
+**Q107: B** — REMS medication guides are required for certain drugs. (See 5.6)
 **Q108: B** — Lenalidomide (REVLIMID REMS) is a current restricted-distribution REMS drug with patient enrollment and prescriber/pharmacy certification due to teratogenicity risk. Clozapine REMS was removed effective June 13, 2025 and is no longer an active REMS program (ANC monitoring remains in labeling but is no longer REMS-enforced). (See 5.6)
-**Q109: B** — iPLEDGE is isotretinoin REMS. (See 5.6)
+**Q109: D** — iPLEDGE is isotretinoin REMS. (See 5.6)
 **Q110: B** — FDCA originally enacted 1938. (See 5.6)
-**Q111: B** — OBRA '90 counseling includes name/description, dosage form/route, special directions, common side effects, self-monitoring, storage, refill info, missed-dose. (See 5.6)
-**Q112: B** — Omeprazole 20 mg OTC for short heartburn use; higher strengths and longer use remain Rx. (See 5.6)
-**Q113: B** — PDUFA established industry user fees to fund FDA review. (See 5.6)
+**Q111: D** — OBRA '90 counseling includes name/description, dosage form/route, special directions, common side effects, self-monitoring, storage, refill info, missed-dose. (See 5.6)
+**Q112: C** — Omeprazole 20 mg OTC for short heartburn use; higher strengths and longer use remain Rx. (See 5.6)
+**Q113: A** — PDUFA established industry user fees to fund FDA review. (See 5.6)
 **Q114: A** — Orphan Drug Act: < 200,000 US patients. (See 5.6)
 **Q115: A** — FDAAA 2007 (Section 505-1 of FDCA) created REMS authority. (See 5.6)
 **Q116: B** — Offer and refusal documentation is important; protects in audit. (See 5.6)
-**Q117: B** — CARES Act 2020 modernized OTC Monograph system. (See 5.6)
-**Q118: B** — Isotretinoin (iPLEDGE) REMS: patient enrollment, prescriber certification, and documented pregnancy testing before each dispense (due to severe teratogenicity). iPLEDGE REMS was modified February 9, 2026 to reduce burden but the three-element structure remains intact. Clozapine is no longer an active REMS as of June 13, 2025. (See 5.6)
+**Q117: A** — CARES Act 2020 modernized OTC Monograph system. (See 5.6)
+**Q118: C** — Isotretinoin (iPLEDGE) REMS: patient enrollment, prescriber certification, and documented pregnancy testing before each dispense (due to severe teratogenicity). iPLEDGE REMS was modified February 9, 2026 to reduce burden but the three-element structure remains intact. Clozapine is no longer an active REMS as of June 13, 2025. (See 5.6)
 **Q119: A** — Hatch-Waxman established ANDA generic-drug approval. (See 5.6)
-**Q120: B** — Strength + indication determine Rx-vs-OTC, not chemical entity. (See 5.6)
+**Q120: D** — Strength + indication determine Rx-vs-OTC, not chemical entity. (See 5.6)
+**Q121: B** — A and B are the common practitioner and hospital prefixes; M designates a mid-level practitioner. The second letter is the first letter of the prescriber's last name. (See 5.1)
+**Q122: B** — The federal floor requires the buyer to be 18 or older, to sign a logbook, and limits quantity per 48-hour period; many states prohibit the sale entirely. (See 5.1)
+**Q123: B** — For an emergency oral Schedule II the remainder window is 72 hours; for a written or e-prescribed Schedule II it is 30 days from the prescription date. (See 5.2) `[21 CFR § 1306.13]`
+**Q124: C** — The Transaction Statement is the signed compliance attestation; Transaction Information carries the product and party data. (See 5.3)
+**Q125: A** — Section 506C is the drug-shortage notification statute, not a recall provision; recalls of human prescription drugs run under 21 CFR Part 7. (See 5.4)
+**Q126: A** — A conforming product may be marketed OTC without a separate FDA approval; the CARES Act of 2020 replaced monograph rulemaking with an administrative order process. (See 5.6)
 
 <div class="pagebreak"></div>
 
@@ -8218,21 +8702,21 @@ Log the pattern on each missed question. If the same pattern catches you twice, 
 
 A. -pril
 B. -sartan
-C. -statin
-D. -olol
+C. -olol
+D. -statin
 
-**Q2.** Lisinopril belongs to which class?
+**Q2.** Nitroglycerin transdermal patches are applied on a 12-hour-on, 12-hour-off schedule in order to:
 
-A. Beta-blocker
-B. ACE inhibitor
-C. ARB
-D. Calcium channel blocker
+A. Prevent nitrate tolerance
+B. Reduce the cost of therapy
+C. Improve patch adhesion
+D. Avoid photosensitivity
 
 **Q3.** The most common adverse effect of an ACE inhibitor is:
 
 A. Hypoglycemia
-B. Persistent dry cough
-C. Tachycardia
+B. Tachycardia
+C. Persistent dry cough
 D. Constipation
 
 **Q4.** Metoprolol succinate (Toprol XL) and metoprolol tartrate (Lopressor) differ in:
@@ -8242,25 +8726,25 @@ B. Release profile — succinate ER vs tartrate IR; not interchangeable
 C. FDA approval status
 D. Active ingredient
 
-**Q5.** The reversal agent for warfarin overdose is:
+**Q5.** Enoxaparin (Lovenox) is best classified as:
 
-A. Naloxone
-B. Vitamin K
-C. Protamine sulfate
-D. Flumazenil
+A. A low-molecular-weight heparin
+B. A vitamin K antagonist
+C. A direct thrombin inhibitor
+D. An oral factor Xa inhibitor
 
 **Q6.** Spironolactone combined with an ACE inhibitor risks:
 
-A. Hyperkalemia
-B. Hypokalemia
+A. Hypokalemia
+B. Hyperkalemia
 C. Hyponatremia
 D. Hyperglycemia
 
 **Q7.** Insulin glargine (Lantus) is best described as:
 
 A. Rapid-acting
-B. Long-acting
-C. Intermediate
+B. Intermediate
+C. Long-acting
 D. Premixed
 
 **Q8.** Insulin glargine may be mixed in the same syringe with:
@@ -8270,18 +8754,18 @@ B. Regular insulin
 C. Lispro
 D. No other insulin — must be administered separately
 
-**Q9.** Metformin should be held before:
+**Q9.** Which corticosteroid is the longest-acting of the commonly dispensed agents?
 
-A. Bedtime
-B. IV iodinated contrast
-C. Exercise
-D. Meals
+A. Hydrocortisone
+B. Dexamethasone
+C. Prednisone
+D. Fludrocortisone
 
 **Q10.** Levothyroxine is best taken:
 
 A. With milk
-B. On empty stomach with water, 30–60 min before food and other drugs
-C. With breakfast
+B. With breakfast
+C. On empty stomach with water, 30–60 min before food and other drugs
 D. At bedtime with calcium
 
 **Q11.** A patient on warfarin and sulfamethoxazole/trimethoprim has a DUR alert. The concern is:
@@ -8291,12 +8775,12 @@ B. Increased INR — bleeding risk
 C. Drug-allergy match
 D. Therapeutic duplication
 
-**Q12.** Omeprazole belongs to which class?
+**Q12.** The OTC product currently marketed under the Zantac brand name contains:
 
-A. H2 blocker
-B. Proton pump inhibitor
-C. Antacid
-D. 5-HT3 antagonist
+A. Famotidine
+B. Ranitidine
+C. Omeprazole
+D. Cimetidine
 
 **Q13.** OTC omeprazole is labeled for a maximum course of:
 
@@ -8305,19 +8789,19 @@ B. 14 days
 C. 30 days
 D. 90 days
 
-**Q14.** Albuterol is a:
+**Q14.** Tiotropium (Spiriva) is best classified as:
 
-A. Short-acting beta-2 agonist (SABA)
-B. Long-acting beta-2 agonist (LABA)
-C. Inhaled corticosteroid
-D. Inhaled anticholinergic
+A. A short-acting beta-2 agonist
+B. An inhaled corticosteroid
+C. An inhaled anticholinergic
+D. A leukotriene modifier
 
-**Q15.** LABA monotherapy in asthma is:
+**Q15.** Which inhaler class requires the patient to rinse the mouth after each use?
 
-A. First-line
-B. Contraindicated — boxed warning; must combine with ICS
-C. Reserved for rescue
-D. Acceptable for adults only
+A. Short-acting beta-2 agonist
+B. Leukotriene modifier
+C. Inhaled anticholinergic
+D. Inhaled corticosteroid
 
 **Q16.** Diphenhydramine is on the Beers list for elderly patients because of:
 
@@ -8328,17 +8812,17 @@ D. CYP3A4 induction
 
 **Q17.** Sertraline (Zoloft) belongs to which class?
 
-A. SSRI
-B. SNRI
+A. SNRI
+B. SSRI
 C. TCA
 D. Atypical antipsychotic
 
-**Q18.** Combining an SSRI with an MAOI risks:
+**Q18.** Carbamazepine (Tegretol) carries a boxed warning for Stevens-Johnson syndrome in patients who carry:
 
-A. Hyperkalemia
-B. Serotonin syndrome
-C. Cardiac arrhythmia
-D. SJS
+A. HLA-B*5801
+B. HLA-B*1502
+C. CYP2D6 ultrarapid metabolizer status
+D. G6PD deficiency
 
 **Q19.** Methylphenidate (Concerta) is classified as:
 
@@ -8347,19 +8831,19 @@ B. Schedule III
 C. Schedule IV
 D. Non-controlled
 
-**Q20.** Alprazolam (Xanax) is classified as:
+**Q20.** The reversal agent stocked for benzodiazepine oversedation is:
 
-A. Schedule II
-B. Schedule III
-C. Schedule IV
-D. Schedule V
+A. Naloxone
+B. Protamine sulfate
+C. Flumazenil
+D. Andexanet alfa
 
-**Q21.** Tramadol is classified as:
+**Q21.** Ketorolac (Toradol) therapy is limited to a maximum of:
 
-A. Schedule II
-B. Schedule III
-C. Schedule IV
-D. Non-controlled
+A. 3 days
+B. 5 days
+C. 10 days
+D. 14 days
 
 **Q22.** Adult acetaminophen daily maximum in a healthy patient is:
 
@@ -8371,156 +8855,156 @@ D. 8 g
 **Q23.** The acetaminophen overdose antidote is:
 
 A. Naloxone
-B. N-acetylcysteine
+B. Vitamin K
 C. Protamine
-D. Vitamin K
+D. N-acetylcysteine
 
 **Q24.** Ciprofloxacin belongs to which class?
 
-A. Penicillin
+A. Fluoroquinolone
 B. Macrolide
-C. Fluoroquinolone
+C. Penicillin
 D. Sulfa
 
-**Q25.** Fluoroquinolones carry a boxed warning for:
+**Q25.** Linezolid (Zyvox) must be screened against serotonergic drugs because it:
 
-A. Tendinitis and rupture
-B. Hyperkalemia
-C. Hypoglycemia
-D. SJS
+A. Has monoamine oxidase inhibitor properties
+B. Inhibits CYP3A4
+C. Chelates with calcium
+D. Prolongs the QT interval
 
 **Q26.** Doxycycline should NOT be taken concurrently with:
 
-A. Water
+A. Dairy, iron, calcium, magnesium (chelation)
 B. Empty stomach
-C. Dairy, iron, calcium, magnesium (chelation)
+C. Water
 D. Fruit juice
 
-**Q27.** Vancomycin "red man" syndrome is caused by:
+**Q27.** Nitrofurantoin (Macrobid) should be avoided when creatinine clearance falls below:
 
-A. Allergic reaction
-B. Rapid IV infusion rate — not allergy
-C. Dose too low
-D. Sulfa cross-reactivity
+A. 10 mL/min
+B. 30 mL/min
+C. 60 mL/min
+D. 90 mL/min
 
 **Q28.** Metronidazole counseling includes:
 
-A. Avoid alcohol — disulfiram-like reaction
+A. Avoid dairy
 B. Take with grapefruit
 C. Take on empty stomach
-D. Avoid dairy
+D. Avoid alcohol — disulfiram-like reaction
 
 **Q29.** Vincristine is fatal if administered by which route?
 
-A. Oral
-B. Intrathecal
+A. Intrathecal
+B. Oral
 C. Intravenous
 D. Subcutaneous
 
-**Q30.** The 2024 NIOSH list of hazardous drugs uses:
+**Q30.** Under the 2024 NIOSH restructure, a drug flagged only for reproductive or developmental hazard now appears in:
 
-A. 1 table
-B. 2 tables
-C. 3 tables
-D. 5 tables
+A. Table 1
+B. An appendix outside the tables
+C. Table 3
+D. Table 2, marked by a column flag
 
 **Q31.** St. John's Wort affects warfarin by:
 
-A. Inducing CYP3A4 — decreased warfarin effect
+A. No interaction
 B. Inhibiting CYP3A4 — increased warfarin effect
 C. Direct binding
-D. No interaction
+D. Inducing CYP3A4 — decreased warfarin effect
 
 **Q32.** Grapefruit juice affects simvastatin by:
 
 A. Inducing CYP3A4 — decreased simvastatin
-B. Inhibiting CYP3A4 — increased simvastatin (myopathy risk)
-C. Direct binding
+B. Direct binding
+C. Inhibiting CYP3A4 — increased simvastatin (myopathy risk)
 D. No interaction
 
 ### Patient Safety and QA (Q33–Q53)
 
 **Q33.** The organization that publishes the high-alert medications list is:
 
-A. FDA
+A. ISMP
 B. DEA
-C. ISMP
+C. FDA
 D. USP
 
 **Q34.** Which is on the ISMP Acute Care high-alert list?
 
 A. Acetaminophen
 B. Loratadine
-C. Insulin
-D. Aspirin
+C. Aspirin
+D. Insulin
 
 **Q35.** Concentrated potassium chloride injection is generally recommended to be:
 
 A. Stocked on every patient care unit
-B. Removed from patient care units; pharmacy-dispensed only
+B. Stored in the refrigerator
 C. Sold OTC
-D. Stored in the refrigerator
+D. Removed from patient care units; pharmacy-dispensed only
 
 **Q36.** An Independent Double Check is:
 
-A. One person verifying another's completed work
-B. Two qualified people independently performing the calculation/verification and comparing results
+A. Two qualified people independently performing the calculation/verification and comparing results
+B. One person verifying another's completed work
 C. Pharmacy software auto-check
 D. Patient identity check at pickup
 
-**Q37.** hydrOXYzine and hydrALAZINE are confused because they:
+**Q37.** cloNIDine and clonazePAM are given tall man letters because:
 
-A. Have identical packaging
-B. Have similar generic names; hydrOXYzine = antihistamine, hydrALAZINE = antihypertensive
-C. Are the same drug
-D. Are both controlled substances
+A. They share an active ingredient
+B. Their generic names look alike; cloNIDine is an alpha-2 agonist and clonazePAM is a benzodiazepine
+C. They are packaged identically
+D. Both are Schedule II
 
 **Q38.** Tall man lettering is most accurately:
 
-A. A federal regulation
-B. A recommended practice that capitalizes the differing portion of similar names
+A. A recommended practice that capitalizes the differing portion of similar names
+B. A federal regulation
 C. A DEA requirement
 D. A USP <797> requirement
 
 **Q39.** Vincristine must be:
 
-A. Administered intrathecally
-B. Administered IV only, in a minibag (never syringe)
+A. Administered IV only, in a minibag (never syringe)
+B. Administered intrathecally
 C. Administered subcutaneously
 D. Administered orally
 
-**Q40.** ISMP MERP is operated by:
+**Q40.** Which reporting program is confidential and voluntary, offers an anonymous option, and publishes a medication safety newsletter?
 
-A. FDA
-B. ISMP (a nonprofit)
-C. CMS
-D. DEA
+A. FDA MedWatch
+B. The DEA theft and loss database
+C. ISMP MERP
+D. The Joint Commission sentinel event database
 
 **Q41.** A "sentinel event" is best defined as:
 
 A. A near miss
-B. An unexpected occurrence involving death, permanent harm, or severe temporary harm — triggers mandatory RCA
-C. A claim rejection
+B. A claim rejection
+C. An unexpected occurrence involving death, permanent harm, or severe temporary harm — triggers mandatory RCA
 D. A refill request
 
-**Q42.** FDA MedWatch Form 3500 is for:
+**Q42.** Under MedWatch, which reporter type files Form 3500B?
 
-A. Manufacturer mandatory reporting
-B. Voluntary reporting by healthcare professionals
-C. Consumer reporting
-D. Recall confirmation
+A. Healthcare professionals
+B. Manufacturers and distributors
+C. State boards of pharmacy
+D. Consumers and patients
 
 **Q43.** Form 3500A is mandatory reporting by:
 
-A. Healthcare professionals
-B. Manufacturers, distributors, importers, user facilities
+A. Manufacturers, distributors, importers, user facilities
+B. Healthcare professionals
 C. Patients
 D. Pharmacists only
 
 **Q44.** Form 3911 is for:
 
-A. MedWatch HCP voluntary
-B. DSCSA suspect/illegitimate product reporting
+A. DSCSA suspect/illegitimate product reporting
+B. MedWatch HCP voluntary
 C. DEA theft/loss reporting
 D. HIPAA breach reporting
 
@@ -8538,12 +9022,12 @@ B. 30 days
 C. 180 days (with full Category 3 controls)
 D. 1 year
 
-**Q47.** Sterile gloves are donned at what point in the garbing sequence?
+**Q47.** In the garbing sequence, shoe covers are donned:
 
-A. First, before shoe covers
-B. After hand hygiene and gowning, inside the buffer area
-C. Second
-D. Optional
+A. Before the head cover and face mask, one at a time across the line of demarcation
+B. After the gown
+C. After sterile gloves
+D. Only when compounding hazardous drugs
 
 **Q48.** ISO Class 7 buffer rooms require a minimum of:
 
@@ -8555,30 +9039,30 @@ D. 60 ACPH
 **Q49.** Non-HD cleanrooms maintain what pressure relative to adjacent areas?
 
 A. Negative
-B. Positive — minimum +0.020 inches water column
+B. Variable
 C. Neutral
-D. Variable
+D. Positive — minimum +0.020 inches water column
 
-**Q50.** HD cleanrooms (C-SECs) maintain:
+**Q50.** A containment secondary engineering control (C-SEC) must provide a minimum of:
 
-A. Positive pressure
-B. Negative pressure, −0.01 to −0.03 inches water column
-C. Zero pressure differential
-D. Variable
+A. 12 ACPH
+B. 20 ACPH
+C. 30 ACPH
+D. 60 ACPH
 
-**Q51.** Chemo gloves should be changed:
+**Q51.** Chemotherapy gloves used for hazardous drug handling must be:
 
-A. Once per shift
-B. Every 30 minutes or immediately if torn/punctured/contaminated
-C. Every 2 hours
-D. After every patient
+A. Powdered and worn singly
+B. ASTM D6978-compliant, powder-free, and double-gloved
+C. Latex-free and worn singly
+D. Sterile only for nonsterile compounding
 
-**Q52.** The four-step HD cleaning order begins with:
+**Q52.** In the four-step hazardous drug cleaning sequence, disinfection is performed:
 
-A. Disinfection
-B. Cleaning
-C. Deactivation
-D. Decontamination
+A. First, before deactivation
+B. Second, immediately after deactivation
+C. Never — it is not part of the sequence
+D. Last, and only in sterile compounding areas
 
 **Q53.** OSHA Bloodborne Pathogens Standard requires Hepatitis B vaccination to be offered within how many working days of assignment?
 
@@ -8592,51 +9076,51 @@ D. 60
 **Q54.** Final pharmacist verification of a new prescription:
 
 A. May be delegated to a technician
-B. Is a pharmacist-only act under federal floor
+B. Is done by the patient
 C. Is optional
-D. Is done by the patient
+D. Is a pharmacist-only act under federal floor
 
-**Q55.** OBRA-90 requires the pharmacy to:
+**Q55.** Tech-check-tech (TCT), where a state authorizes it, is typically limited to:
 
-A. Refuse uninsured patients
-B. Conduct prospective DUR and offer to counsel
-C. Bill counseling separately
-D. Dispense generics only
+A. New controlled-substance prescriptions
+B. Chronic refill prescriptions in specific settings
+C. All prescriptions in every state
+D. Compounded sterile preparations only
 
-**Q56.** The sig "qhs" means:
+**Q56.** The sig abbreviation "pc" directs the patient to take the dose:
 
-A. Every hour
-B. At bedtime
-C. As needed
-D. Every 6 hours
+A. Before meals
+B. After meals
+C. At bedtime
+D. As needed
 
 **Q57.** The Joint Commission "Do Not Use" list includes:
 
 A. PO
-B. QD (write "daily")
+B. bid
 C. mL
-D. bid
+D. QD (write "daily")
 
 **Q58.** A trailing zero ("5.0 mg") is problematic because:
 
-A. It causes overdose if the decimal is missed (looks like 50 mg)
+A. It looks unprofessional
 B. It causes underdose
-C. It looks unprofessional
+C. It causes overdose if the decimal is missed (looks like 50 mg)
 D. It violates HIPAA
 
-**Q59.** NDC structure is defined by:
+**Q59.** Two pack sizes of the same drug from the same manufacturer differ in which NDC segment?
 
-A. CSA 1970
-B. HIPAA
-C. The Drug Listing Act of 1972 (21 USC § 360); 21 CFR § 207.33
-D. CARES Act
+A. The labeler code
+B. The product code
+C. The package code
+D. All three segments
 
-**Q60.** The NDC labeler code is assigned by:
+**Q60.** A claim returns Reject 54 ("Non-Matched NDC Number"). The technician should first:
 
-A. FDA
-B. The labeler
-C. DEA
-D. CMS
+A. Route the claim to the pharmacist for a DUR override
+B. Process the prescription as a cash sale
+C. Call the prescriber for a new prescription
+D. Verify that the NDC entered is current and matches the stock bottle
 
 **Q61.** An 11-digit billing NDC is in:
 
@@ -8673,33 +9157,33 @@ B. Day 22 (round)
 C. Day 23
 D. Day 30
 
-**Q66.** Days supply should be rounded:
+**Q66.** A 28-day oral contraceptive pack containing 21 active and 7 placebo tablets is billed as a days supply of:
 
-A. Up to nearest whole day
-B. Down to nearest whole day
-C. To 2 decimal places
-D. To the nearest week
+A. 21 days
+B. 24 days
+C. 28 days
+D. 30 days
 
-**Q67.** "DD" in DUR refers to:
+**Q67.** The DUR trigger code "TD" flags:
 
-A. Drug-drug interaction
-B. Drug-disease contraindication
-C. Days supply
-D. Drug-allergy
+A. Drug-allergy
+B. Therapeutic duplication
+C. High dose
+D. Excessive duration of therapy
 
-**Q68.** A Reject 88 (DUR Reject Error) is best resolved by:
+**Q68.** Which DUR override field records what the pharmacist did about the alert?
 
-A. Resubmitting unchanged
-B. Routing to the pharmacist for clinical review and override-code selection
-C. Discarding the prescription
-D. Patient cash payment
+A. Reason for Service
+B. Prior Authorization Type
+C. Result of Service
+D. Professional Service
 
-**Q69.** The BIN on a pharmacy insurance card identifies:
+**Q69.** The Person Code on a pharmacy insurance card is used to:
 
-A. The patient
-B. The processor / PBM
-C. The employer group
-D. The drug
+A. Route the claim to the correct processor
+B. Identify the drug's formulary tier
+C. Identify the employer group
+D. Identify which individual on a shared family policy is being billed
 
 **Q70.** A Reject 75 ("Prior Authorization Required") is best resolved by:
 
@@ -8711,16 +9195,16 @@ D. Substituting a different drug
 **Q71.** A reverse distributor:
 
 A. Sells new stock to pharmacies
-B. Handles recalled and expired product returns
+B. Is a pharmacy chain
 C. Counsels patients
-D. Is a pharmacy chain
+D. Handles recalled and expired product returns
 
-**Q72.** DEA requires controlled-substance inventory at minimum:
+**Q72.** FEFO stock rotation means product is dispensed:
 
-A. Daily
-B. Weekly
-C. Biennially
-D. Annually
+A. First expiry, first out
+B. First in, first out
+C. Highest cost first
+D. Largest package first
 
 **Q73.** A Class I FDA recall requires:
 
@@ -8754,24 +9238,24 @@ D. 6 months
 
 **Q77.** Phone-in oral Schedule II prescriptions are permitted under federal law:
 
-A. Routinely
-B. Only in genuine emergencies, with written follow-up within 7 days
+A. Only in genuine emergencies, with written follow-up within 7 days
+B. Routinely
 C. Never under any circumstances
 D. Only by mid-level practitioners
 
-**Q78.** DEA Form 222 is used for:
+**Q78.** The electronic system that has largely replaced the paper DEA Form 222 is:
 
-A. Theft/loss reporting
-B. Ordering Schedule II controlled substances from a wholesaler
-C. Patient counseling
-D. Inventory reporting
+A. CSOS
+B. EPCS
+C. PDMP
+D. NCPDP D.0
 
-**Q79.** DEA Form 106 is used for:
+**Q79.** A paper DEA Form 222, if used, must be retained for:
 
-A. Ordering Schedule II
-B. Reporting theft or significant loss of controlled substances
-C. Recording counseling
-D. Filing a HIPAA complaint
+A. 1 year
+B. 2 years from the date of the order
+C. 5 years
+D. 6 years
 
 **Q80.** DSCSA (Drug Supply Chain Security Act) became law in:
 
@@ -8782,17 +9266,17 @@ D. 2020
 
 **Q81.** Suspect product determined illegitimate is reported via:
 
-A. DEA Form 106
+A. FDA Form 3911 within 24 hours
 B. FDA Form 3500
-C. FDA Form 3911 within 24 hours
+C. DEA Form 106
 D. HHS OCR portal
 
-**Q82.** DSCSA records must be retained for:
+**Q82.** Under DSCSA, the Product Identifier must include the NDC, lot number, expiration date, and:
 
-A. 1 year
-B. 2 years
-C. 6 years
-D. 10 years
+A. The prescriber's NPI
+B. The average wholesale price
+C. The wholesaler's DEA number
+D. A standardized numerical identifier unique to that package
 
 **Q83.** DEA controlled-substance records are retained for at least:
 
@@ -8804,30 +9288,30 @@ D. 10 years
 **Q84.** Which classes of products have FDA mandatory recall authority?
 
 A. All human prescription drugs
-B. Medical devices, biologics, food, infant formula, tobacco (not general human Rx drugs)
+B. Controlled substances only
 C. OTC only
-D. Controlled substances only
+D. Medical devices, biologics, food, infant formula, tobacco (not general human Rx drugs)
 
 **Q85.** A Class I FDA recall is defined as:
 
-A. Reasonable probability of serious adverse health consequences or death
+A. Not likely to cause adverse effects
 B. Temporary, medically reversible adverse effects
-C. Not likely to cause adverse effects
+C. Reasonable probability of serious adverse health consequences or death
 D. Cosmetic defect only
 
 **Q86.** A Class II FDA recall is defined as:
 
 A. Reasonable probability of serious adverse health consequences
-B. Temporary or medically reversible adverse effects
+B. Cosmetic defect only
 C. Not likely to cause adverse effects
-D. Cosmetic defect only
+D. Temporary or medically reversible adverse effects
 
-**Q87.** HIPAA was enacted in:
+**Q87.** A patient requests a copy of their own pharmacy records. HIPAA requires the covered entity to respond within:
 
-A. 1990
-B. 1996
-C. 2003
-D. 2013
+A. 10 days
+B. 30 days, with one 30-day extension permitted
+C. 60 days
+D. 90 days
 
 **Q88.** Under HIPAA, PHI may be disclosed without patient authorization for:
 
@@ -8838,17 +9322,17 @@ D. Insurance underwriting
 
 **Q89.** REMS was created under:
 
-A. FDAAA 2007 (Section 505-1 of FDCA)
+A. CSA
 B. HIPAA
-C. CSA
+C. FDAAA 2007 (Section 505-1 of FDCA)
 D. DSCSA
 
-**Q90.** Clozapine REMS was:
+**Q90.** Which REMS program requires a documented pregnancy test before each dispense along with prescriber, patient, and pharmacy certification?
 
-A. Created in 2025
-B. Removed effective June 13, 2025
-C. Unchanged since 2002
-D. Expanded in 2025
+A. REVLIMID REMS
+B. TIRF REMS
+C. Opioid Analgesic REMS
+D. iPLEDGE REMS
 
 <div class="pagebreak"></div>
 
@@ -8856,96 +9340,96 @@ D. Expanded in 2025
 
 *Each rationale: state correct + reference chapter; some include closest-distractor elimination.*
 
-**Q1: C** — Statins end in -statin. (See 2.1) — Other suffixes: -pril = ACE; -sartan = ARB; -olol = beta-blocker.
-**Q2: B** — Lisinopril is an ACE inhibitor. (See 2.1)
-**Q3: B** — Persistent dry cough (10–20%) is the classic ACE adverse effect. (See 2.1)
+**Q1: D** — Statins end in -statin. (See 2.1) — Other suffixes: -pril = ACE; -sartan = ARB; -olol = beta-blocker.
+**Q2: A** — A daily nitrate-free interval prevents tolerance; the patch is worn 12 hours on, 12 hours off. (See 2.1)
+**Q3: C** — Persistent dry cough (10–20%) is the classic ACE adverse effect. (See 2.1)
 **Q4: B** — Different release profiles; not interchangeable. (See 2.1)
-**Q5: B** — Vitamin K reverses warfarin. (See 2.1) — Protamine = heparin; naloxone = opioids; flumazenil = benzo.
-**Q6: A** — Hyperkalemia is the dominant risk. (See 2.1)
-**Q7: B** — Long-acting (≥ 24 hr). (See 2.2)
+**Q5: A** — Enoxaparin is a low-molecular-weight heparin; protamine sulfate gives only partial reversal. (See 2.1) — Warfarin is the vitamin K antagonist; dabigatran is the direct thrombin inhibitor.
+**Q6: B** — Hyperkalemia is the dominant risk. (See 2.1)
+**Q7: C** — Long-acting (≥ 24 hr). (See 2.2)
 **Q8: D** — Glargine cannot be mixed with other insulins. (See 2.2)
-**Q9: B** — Hold metformin before IV iodinated contrast (lactic acidosis risk). (See 2.2)
-**Q10: B** — Empty stomach, water only, 30–60 min before food. (See 2.2)
+**Q9: B** — Dexamethasone is the longest-acting; fludrocortisone is used for its mineralocorticoid activity in Addison's disease. (See 2.2)
+**Q10: C** — Empty stomach, water only, 30–60 min before food. (See 2.2)
 **Q11: B** — Bactrim potentiates warfarin → bleeding risk. (See 2.6)
-**Q12: B** — PPI. (See 2.3)
+**Q12: A** — Ranitidine was withdrawn from the US market in April 2020 over NDMA contamination; the current Zantac-branded OTC product contains famotidine. (See 2.3) `[FDA Drug Safety Communication, April 2020]`
 **Q13: B** — 14-day course max; no more than 3 courses/year. (See 2.3)
-**Q14: A** — SABA. (See 2.3)
-**Q15: B** — LABA monotherapy in asthma carries a boxed warning. (See 2.3)
+**Q14: C** — Tiotropium is an inhaled anticholinergic used primarily in COPD; ipratropium (Atrovent) is the other inhaled anticholinergic. (See 2.3)
+**Q15: D** — Inhaled corticosteroid maintenance inhalers require mouth rinsing after each use to reduce oral candidiasis. (See 2.3)
 **Q16: B** — Anticholinergic effects. (See 2.4, 2.8)
-**Q17: A** — SSRI. (See 2.4)
-**Q18: B** — Serotonin syndrome. (See 2.4)
+**Q17: B** — SSRI. (See 2.4)
+**Q18: B** — Carbamazepine's boxed warning ties SJS/TEN risk to HLA-B*1502, most prevalent in patients of Asian ancestry. (See 2.4) — HLA-B*5801 is the allopurinol marker.
 **Q19: A** — Schedule II. (See 2.4, 5.1)
-**Q20: C** — Schedule IV. (See 2.4, 5.1)
-**Q21: C** — Tramadol Schedule IV. (See 2.5, 5.1)
+**Q20: C** — Flumazenil reverses benzodiazepines; naloxone reverses opioids. (See 2.4, 3.1)
+**Q21: B** — Ketorolac carries a 5-day maximum across all routes combined because of GI bleeding and renal risk. (See 2.5)
 **Q22: C** — 4 g/day (healthy adult). (See 2.5, 2.8)
-**Q23: B** — N-acetylcysteine. (See 2.5)
-**Q24: C** — Fluoroquinolone. (See 2.6)
-**Q25: A** — Tendinitis and rupture (with peripheral neuropathy, CNS, aortic aneurysm). (See 2.6)
-**Q26: C** — Chelates with dairy, iron, Ca, Mg, Al, Zn. (See 2.6)
-**Q27: B** — Infusion rate, not allergy. (See 2.6)
-**Q28: A** — Avoid alcohol — disulfiram-like reaction. (See 2.6)
-**Q29: B** — Vincristine intrathecal is fatal. (See 2.7, 3.1)
-**Q30: B** — 2 tables. (See 3.5)
-**Q31: A** — Induces CYP3A4. (See 2.8)
-**Q32: B** — Inhibits CYP3A4 → ↑ simvastatin → myopathy. (See 2.8)
-**Q33: C** — ISMP. (See 3.1)
-**Q34: C** — Insulin. (See 3.1)
-**Q35: B** — Removed from patient care units. (See 3.1)
-**Q36: B** — Two qualified people, independent verification, compare results. (See 3.3)
-**Q37: B** — Antihistamine vs antihypertensive. (See 3.2)
-**Q38: B** — Recommendation, not federal regulation. (See 3.2)
-**Q39: B** — IV only, in a minibag. (See 3.1, 2.7)
-**Q40: B** — ISMP nonprofit (not FDA). (See 3.3)
-**Q41: B** — Sentinel event = death, permanent harm, or severe temporary harm. (See 3.3)
-**Q42: B** — Voluntary HCP. (See 3.3)
-**Q43: B** — Mandatory for manufacturers, etc. (See 3.3)
-**Q44: B** — DSCSA suspect/illegitimate product. (See 3.3, 5.3)
+**Q23: D** — N-acetylcysteine. (See 2.5)
+**Q24: A** — Fluoroquinolone. (See 2.6)
+**Q25: A** — Linezolid has MAOI properties, so combining it with SSRIs, SNRIs, or tramadol creates serotonin syndrome risk. (See 2.6, 2.4)
+**Q26: A** — Chelates with dairy, iron, Ca, Mg, Al, Zn. (See 2.6)
+**Q27: B** — Nitrofurantoin needs adequate renal function to reach therapeutic urinary concentrations and is avoided below CrCl 30 mL/min. (See 2.6)
+**Q28: D** — Avoid alcohol — disulfiram-like reaction. (See 2.6)
+**Q29: A** — Vincristine intrathecal is fatal. (See 2.7, 3.1)
+**Q30: D** — The 2024 list folded the former Table 3 into Table 2 and marks reproductive/developmental hazard in a column. (See 2.7, 3.5) `[NIOSH 2024 List]`
+**Q31: D** — Induces CYP3A4. (See 2.8)
+**Q32: C** — Inhibits CYP3A4 → ↑ simvastatin → myopathy. (See 2.8)
+**Q33: A** — ISMP. (See 3.1)
+**Q34: D** — Insulin. (See 3.1)
+**Q35: D** — Removed from patient care units. (See 3.1)
+**Q36: A** — Two qualified people, independent verification, compare results. (See 3.3)
+**Q37: B** — cloNIDine treats hypertension and ADHD; clonazePAM is a Schedule IV benzodiazepine. Tall man letters highlight the differing letters. (See 3.2)
+**Q38: A** — Recommendation, not federal regulation. (See 3.2)
+**Q39: A** — IV only, in a minibag. (See 3.1, 2.7)
+**Q40: C** — ISMP MERP is the nonprofit, confidential, voluntary program whose analyses feed the *ISMP Medication Safety Alert* newsletter. (See 3.3)
+**Q41: C** — Sentinel event = death, permanent harm, or severe temporary harm. (See 3.3)
+**Q42: D** — 3500B is the consumer/patient voluntary form; 3500 is the healthcare professional voluntary form and 3500A is the mandatory industry form. (See 3.3)
+**Q43: A** — Mandatory for manufacturers, etc. (See 3.3)
+**Q44: A** — DSCSA suspect/illegitimate product. (See 3.3, 5.3)
 **Q45: A** — ≤ 12 hr room / ≤ 24 hr refrigerated. (See 3.4)
 **Q46: C** — 180 days max with Category 3 controls. (See 3.4)
-**Q47: B** — Sterile gloves last, inside buffer area. (See 3.4)
+**Q47: A** — Shoe covers come first among the garb items, donned one at a time while crossing the line of demarcation. (See 3.4)
 **Q48: C** — 30 ACPH. (See 3.4)
-**Q49: B** — Positive ≥ +0.020 in. w.c. (See 3.4)
-**Q50: B** — Negative −0.01 to −0.03 in. w.c. (See 3.5)
-**Q51: B** — Every 30 minutes or sooner if compromised. (See 3.5)
-**Q52: C** — Deactivation first. (See 3.5)
+**Q49: D** — Positive ≥ +0.020 in. w.c. (See 3.4)
+**Q50: A** — USP <800> sets a minimum 12 ACPH for the C-SEC, which must also be externally vented and negative pressure. (See 3.5)
+**Q51: B** — USP <800> requires ASTM D6978-tested, powder-free chemotherapy gloves worn double. (See 3.5)
+**Q52: D** — The order is deactivate, decontaminate, clean, then disinfect; the disinfection step applies to sterile compounding areas. (See 3.5)
 **Q53: B** — Within 10 working days. (See 3.6)
-**Q54: B** — Pharmacist-only act. (See 4.1)
-**Q55: B** — Prospective DUR and offer to counsel. (See 4.1)
-**Q56: B** — qhs = at bedtime. (See 4.2)
-**Q57: B** — QD on the DNU list. (See 4.2)
-**Q58: A** — Looks like 50 mg if decimal missed. (See 4.2)
-**Q59: C** — Drug Listing Act 1972; 21 CFR § 207.33. (See 4.3)
-**Q60: A** — FDA assigns labeler code. (See 4.3)
+**Q54: D** — Pharmacist-only act. (See 4.1)
+**Q55: B** — Most states do not authorize TCT at all; where authorized it covers chronic refills in defined settings, never final verification of a new prescription. (See 4.1)
+**Q56: B** — "pc" is *post cibum*, after meals; "ac" (*ante cibum*) is before meals. (See 4.2)
+**Q57: D** — QD on the DNU list. (See 4.2)
+**Q58: C** — Looks like 50 mg if decimal missed. (See 4.2)
+**Q59: C** — Labeler and product codes stay the same; only the third segment, the package code, changes with package size. (See 4.3)
+**Q60: D** — Reject 54 is a product-identification problem; verify the NDC against the stock bottle, correct the zero-padding or discontinued NDC, and resubmit. (See 4.3, 4.6)
 **Q61: C** — 5-4-2 format. (See 4.3)
 **Q62: C** — 20 drops/mL standard for solutions. (See 4.4)
 **Q63: C** — 5 mL × 20 gtt/mL = 100 drops; 1 drop × 4 doses × 2 eyes = 8 drops/day; 100 ÷ 8 = 12.5 → round down to 12 days. (See 4.4)
 **Q64: B** — 1,000 ÷ 40 = 25 days. (See 4.4)
 **Q65: C** — 30 × 0.75 = 22.5 → eligible Day 23. (See 4.4)
-**Q66: B** — Round down. (See 4.4)
-**Q67: A** — Drug-drug interaction. (See 4.5)
-**Q68: B** — Pharmacist clinical review. (See 4.5)
-**Q69: B** — Processor/PBM. (See 4.6)
+**Q66: C** — Every conventional pack covers 28 days regardless of the active/placebo split; extended-cycle products such as Seasonale cover 84 days. (See 4.4)
+**Q67: B** — TD is therapeutic duplication, two drugs in the same therapeutic class; ID flags duplication of the same active ingredient. (See 4.5)
+**Q68: D** — Reason for Service names the problem, Professional Service records the pharmacist's action (for example M0, prescriber consulted), and Result of Service records the outcome. (See 4.5)
+**Q69: D** — 01 is the cardholder, 02 the spouse, and 03 and above dependents; the BIN is what routes the claim to the processor. (See 4.6)
 **Q70: B** — Initiate PA workflow. (See 4.6)
-**Q71: B** — Recalled/expired product returns. (See 4.7)
-**Q72: C** — Biennial. (See 4.7, 5.2)
+**Q71: D** — Recalled/expired product returns. (See 4.7)
+**Q72: A** — FEFO rotates the soonest-expiring stock to the front; rotating strictly FIFO without checking expiration dates lets expired stock reach patients. (See 4.7)
 **Q73: A** — Class I = patient notification per the recall notice. (See 4.7, 5.4)
 **Q74: A** — Zero refills. (See 5.1)
 **Q75: C** — 6 months of original date of issue. (See 5.1)
 **Q76: B** — 30 days from original prescription date. (See 5.1, 5.2)
-**Q77: B** — Emergency only with written follow-up within 7 days. (See 5.1)
-**Q78: B** — Schedule II ordering. (See 5.2)
-**Q79: B** — Theft/significant loss. (See 5.2)
+**Q77: A** — Emergency only with written follow-up within 7 days. (See 5.1)
+**Q78: A** — The Controlled Substance Ordering System (CSOS) uses a DEA-issued digital certificate to sign Schedule II orders electronically. (See 5.2)
+**Q79: B** — 21 CFR § 1304.04(a) sets 2-year retention, and Schedule I and II records must be kept separately from other records. (See 5.2)
 **Q80: C** — 2013 (Title II of DQSA). (See 5.3)
-**Q81: C** — FDA Form 3911 within 24 hours. (See 5.3, 5.4)
-**Q82: C** — 6 years. (See 5.3)
+**Q81: A** — FDA Form 3911 within 24 hours. (See 5.3, 5.4)
+**Q82: D** — The SNI is what distinguishes one package from every other package of the same drug and makes serialized tracing possible. (See 5.3)
 **Q83: B** — 2 years (21 CFR § 1304.04). (See 5.2)
-**Q84: B** — Devices, biologics, food, infant formula, tobacco — not general human Rx drugs. (See 5.4)
-**Q85: A** — Reasonable probability of serious health consequences/death. (See 5.4)
-**Q86: B** — Temporary/medically reversible. (See 5.4)
-**Q87: B** — HIPAA 1996. (See 5.5)
+**Q84: D** — Devices, biologics, food, infant formula, tobacco — not general human Rx drugs. (See 5.4)
+**Q85: C** — Reasonable probability of serious health consequences/death. (See 5.4)
+**Q86: D** — Temporary/medically reversible. (See 5.4)
+**Q87: B** — Patients have a right of access to their own PHI within 30 days of the request; one 30-day extension is permitted. (See 5.5)
 **Q88: B** — Treatment, Payment, Healthcare Operations. (See 5.5)
-**Q89: A** — FDAAA 2007 § 505-1. (See 5.6)
-**Q90: B** — Removed June 13, 2025. (See 5.6, 2.4)
+**Q89: C** — FDAAA 2007 § 505-1. (See 5.6)
+**Q90: D** — iPLEDGE is the prototypical shared-system ETASU for isotretinoin, requiring certification at all three levels plus pregnancy testing before each dispense. (See 5.6, 2.7)
 
 **Scoring:** Each correct answer = 1 point. **Passing threshold = 64/90 (71%) — approximate scaled estimate 1,400+.** Use the Score Tracker in the back matter to log this score and compare against subsequent tests.
 
@@ -8959,16 +9443,16 @@ D. Expanded in 2025
 **Q1.** Atorvastatin and rosuvastatin both belong to which class?
 
 A. Fibrates
-B. HMG-CoA reductase inhibitors (statins)
+B. Bile acid sequestrants
 C. PCSK9 inhibitors
-D. Bile acid sequestrants
+D. HMG-CoA reductase inhibitors (statins)
 
 **Q2.** A patient on amlodipine reports peripheral edema. The most likely explanation is:
 
-A. A class effect of dihydropyridine CCBs
+A. Drug allergy
 B. Renal failure
 C. Heart failure exacerbation
-D. Drug allergy
+D. A class effect of dihydropyridine CCBs
 
 **Q3.** A patient taking apixaban for atrial fibrillation has a routine office visit. The reversal agent stocked for emergencies should be:
 
@@ -8986,38 +9470,38 @@ D. Discontinue iron
 
 **Q5.** A patient on Ozempic (semaglutide) asks about administration. The correct counseling is:
 
-A. Once-weekly subcutaneous injection
+A. Once-monthly IM
 B. Once-daily oral with food
-C. Once-monthly IM
+C. Once-weekly subcutaneous injection
 D. Continuous IV
 
 **Q6.** A 7-day course of doxycycline is prescribed. The counseling includes:
 
-A. Take with dairy
-B. Avoid dairy, iron, calcium, magnesium; use sunscreen (photosensitivity)
+A. Avoid dairy, iron, calcium, magnesium; use sunscreen (photosensitivity)
+B. Take with dairy
 C. Take only with grapefruit juice
 D. Take only at bedtime
 
 **Q7.** A patient on Paxlovid is also taking simvastatin. The pharmacist should:
 
 A. Dispense without review
-B. Flag the drug interaction — ritonavir is a CYP3A4 inhibitor increasing simvastatin levels
+B. Substitute aspirin
 C. Increase simvastatin dose
-D. Substitute aspirin
+D. Flag the drug interaction — ritonavir is a CYP3A4 inhibitor increasing simvastatin levels
 
 **Q8.** Naloxone (Narcan) is available:
 
-A. OTC nasal spray; standing order in all 50 states
-B. Schedule II only
+A. Schedule II only
+B. OTC nasal spray; standing order in all 50 states
 C. Prescription-only
 D. Behind the counter
 
 **Q9.** A patient on warfarin develops a productive cough. They consider OTC cough medicine. The technician should:
 
 A. Recommend any cough medicine
-B. Route to the pharmacist — drug interactions and bleeding considerations
+B. Direct to a different pharmacy
 C. Refuse
-D. Direct to a different pharmacy
+D. Route to the pharmacist — drug interactions and bleeding considerations
 
 **Q10.** A patient on bupropion (Wellbutrin) for depression and smoking cessation should avoid:
 
@@ -9043,14 +9527,14 @@ D. 1996
 **Q2.** Schedule II prescriptions:
 
 A. May be refilled up to 5 times
-B. Cannot be refilled (zero refills allowed)
+B. May be transferred unlimited times
 C. May be refilled within 6 months
-D. May be transferred unlimited times
+D. Cannot be refilled (zero refills allowed)
 
 **Q3.** A pharmacy receives a Schedule II shipment. The receipt must be verified against the original order by:
 
-A. The technician alone
-B. The pharmacist (or state-designated personnel)
+A. The pharmacist (or state-designated personnel)
+B. The technician alone
 C. The wholesaler driver
 D. The DEA representative
 
@@ -9070,16 +9554,16 @@ D. Three types of audits
 
 **Q6.** Suspect product is verified by contacting:
 
-A. The previous trading partner
+A. The pharmacist board
 B. The patient
-C. The pharmacist board
+C. The previous trading partner
 D. The local DEA office
 
 **Q7.** Illegitimate product is reported via:
 
-A. DEA Form 106
+A. FDA Form 3911 within 24 hours
 B. FDA Form 3500
-C. FDA Form 3911 within 24 hours
+C. DEA Form 106
 D. NCPDP
 
 **Q8.** DSCSA records are retained for:
@@ -9091,15 +9575,15 @@ D. 10 years
 
 **Q9.** Class I recalls under FDA carry:
 
-A. Reasonable probability of serious adverse health consequences or death
+A. No likely adverse effects
 B. Temporary medical reversibility
-C. No likely adverse effects
+C. Reasonable probability of serious adverse health consequences or death
 D. Cosmetic only
 
 **Q10.** HIPAA PHI may be disclosed without patient authorization for:
 
-A. Treatment, Payment, Healthcare Operations
-B. Marketing
+A. Marketing
+B. Treatment, Payment, Healthcare Operations
 C. Research without IRB
 D. Insurance underwriting only
 
@@ -9152,33 +9636,33 @@ B. 6 mEq/hr
 C. 8 mEq/hr
 D. 10 mEq/hr
 
-**Q7.** A 4-4-2 NDC `1234-5678-90` converted to 11-digit becomes:
+**Q7.** A prescription for 240 mL of amoxicillin suspension 250 mg/5 mL directs 5 mL three times daily. The days supply is:
 
-A. `01234-5678-90`
-B. `12340-5678-90`
-C. `1234-05678-90`
-D. `1234-5678-090`
+A. 8 days
+B. 12 days
+C. 16 days
+D. 24 days
 
-**Q8.** A 5-3-2 NDC `12345-678-90` converted to 11-digit becomes:
+**Q8.** A claim is rejected with Reject 21 ("M/I Product/Service ID"). The most likely cause is:
 
-A. `01234-5678-90`
-B. `12345-0678-90`
-C. `12345-678-090`
-D. `12345-0678-090`
+A. The NDC was zero-padded into the wrong segment
+B. The patient's date of birth was entered incorrectly
+C. The prescriber NPI is missing
+D. The plan has terminated
 
 **Q9.** A patient's card shows: RxBIN 003858, RxPCN ASPROD1, RxGrp WAEPDP. The field that routes the claim to the correct processor is:
 
-A. RxPCN
-B. RxBIN
+A. RxBIN
+B. RxPCN
 C. RxGrp
 D. Member ID
 
 **Q10.** A Reject 79 ("Refill Too Soon") returns. The technician should:
 
 A. Resubmit unchanged
-B. Check last fill date, calculate exhaustion; request override if justified or wait
+B. Switch to generic
 C. Discard the prescription
-D. Switch to generic
+D. Check last fill date, calculate exhaustion; request override if justified or wait
 
 
 <div class="pagebreak"></div>
@@ -9190,9 +9674,9 @@ D. Switch to generic
 **Q1.** A patient on metformin needs an IV iodinated contrast scan. The pharmacist may recommend:
 
 A. Continue metformin
-B. Hold metformin before and 48 hours after contrast; check renal function
+B. Increase metformin dose
 C. Discontinue metformin permanently
-D. Increase metformin dose
+D. Hold metformin before and 48 hours after contrast; check renal function
 
 **Q2.** A pediatric prescription reads "amoxicillin 250 mg/5 mL, give 1 teaspoon tid x 10 days." Total mL needed:
 
@@ -9204,8 +9688,8 @@ D. 200 mL
 **Q3.** A patient on Suboxone for OUD is concerned about combining with a benzodiazepine prescription. The pharmacist may:
 
 A. Dispense without review
-B. Flag the combination — opioid + benzo BBW respiratory depression
-C. Substitute morphine
+B. Substitute morphine
+C. Flag the combination — opioid + benzo BBW respiratory depression
 D. Refuse both prescriptions
 
 **Q4.** A pharmacy receives a Class I recall notice for a sterile injectable lot. The first technician action is:
@@ -9222,12 +9706,12 @@ B. 28 days
 C. 45 days
 D. 90 days
 
-**Q6.** A reverse distributor:
+**Q6.** A technician finds a sealed bottle of oxycodone missing from the safe with no matching dispensing record. The pharmacy must:
 
-A. Sells new stock to pharmacies
-B. Handles recalled and expired stock returns, including manufacturer credit processing
-C. Counsels patients
-D. Replaces wholesalers
+A. Adjust the perpetual inventory and continue
+B. File DEA Form 106 for theft or significant loss with the local DEA field office
+C. Wait for the next biennial inventory
+D. File FDA Form 3911
 
 **Q7.** A Schedule II prescription was originally for #60 oxycodone 5 mg. The patient requests a partial fill of 30. Per CARA 2016, the remaining 30 must be dispensed:
 
@@ -9239,15 +9723,15 @@ D. Cannot be partial-filled
 **Q8.** A patient on Paxlovid for COVID-19 takes daily simvastatin. The pharmacist:
 
 A. Dispenses without review
-B. Reviews the CYP3A4 interaction — likely temporarily holds simvastatin or selects an alternative
-C. Increases simvastatin
+B. Increases simvastatin
+C. Reviews the CYP3A4 interaction — likely temporarily holds simvastatin or selects an alternative
 D. Substitutes aspirin
 
 **Q9.** A patient with sulfa allergy is prescribed sulfamethoxazole/trimethoprim (Bactrim). The pharmacist:
 
 A. Dispenses
-B. Routes to the pharmacist — drug-allergy alert; sulfa allergy match
-C. Substitutes amoxicillin
+B. Substitutes amoxicillin
+C. Routes to the pharmacist — drug-allergy alert; sulfa allergy match
 D. Increases dose
 
 **Q10.** A pharmacy technician witnesses the pharmacist drop concentrated KCl injection on the floor. The most appropriate immediate action is:
@@ -9267,9 +9751,9 @@ D. Save for later analysis
 
 **A1.** A patient is prescribed atorvastatin 40 mg. The class is:
 
-A. ACE inhibitor
+A. HMG-CoA reductase inhibitor (statin)
 B. ARB
-C. HMG-CoA reductase inhibitor (statin)
+C. ACE inhibitor
 D. Beta-blocker
 
 **A2.** Insulin glargine duration is:
@@ -9289,30 +9773,30 @@ D. Hyperkalemia only
 **A4.** A patient on sertraline starts linezolid. The risk is:
 
 A. Hyperkalemia
-B. Serotonin syndrome
+B. SJS
 C. Cardiac arrhythmia
-D. SJS
+D. Serotonin syndrome
 
 **A5.** Metoprolol succinate (Toprol XL) versus tartrate (Lopressor) differ in:
 
 A. Drug class
-B. Release profile (ER vs IR); not interchangeable
-C. FDA approval
+B. FDA approval
+C. Release profile (ER vs IR); not interchangeable
 D. Active ingredient
 
 **A6.** A patient on a NIOSH Table 1 oral chemotherapy drug is dispensed at retail. The pharmacy must:
 
 A. Dispense without special handling
-B. Apply USP <800> hazardous-drug handling including PPE
+B. Discard immediately
 C. Use any container
-D. Discard immediately
+D. Apply USP <800> hazardous-drug handling including PPE
 
 **A7.** Vincristine is fatal if administered:
 
 A. Orally
-B. Intrathecally
+B. Subcutaneously
 C. Intravenously
-D. Subcutaneously
+D. Intrathecally
 
 **A8.** A patient asks for "Celebrex" but is shown Celexa. The technician should:
 
@@ -9324,14 +9808,14 @@ D. Discard
 **A9.** A Toprol XL prescription for once-daily dosing should be filled with:
 
 A. Metoprolol tartrate
-B. Metoprolol succinate (ER) — to maintain release profile
+B. Carvedilol
 C. Any beta-blocker
-D. Carvedilol
+D. Metoprolol succinate (ER) — to maintain release profile
 
 **A10.** A patient on clopidogrel is also taking omeprazole. The pharmacist may flag:
 
-A. CYP2C19 interaction — reduced clopidogrel activation
-B. No interaction
+A. No interaction
+B. CYP2C19 interaction — reduced clopidogrel activation
 C. Hyperkalemia
 D. SJS
 
@@ -9374,9 +9858,9 @@ D. Non-controlled
 **B5.** DSCSA was enacted as Title II of which 2013 law?
 
 A. ACA
-B. DQSA (Drug Quality and Security Act)
+B. FDASIA
 C. 21st Century Cures Act
-D. FDASIA
+D. DQSA (Drug Quality and Security Act)
 
 **B6.** DSCSA T3 information includes Transaction:
 
@@ -9408,10 +9892,10 @@ D. 2013
 
 **B10.** PHI may be disclosed without authorization for:
 
-A. Treatment, Payment, Healthcare Operations
+A. All non-clinical purposes
 B. Marketing
 C. Research without IRB
-D. All non-clinical purposes
+D. Treatment, Payment, Healthcare Operations
 
 
 <div class="pagebreak"></div>
@@ -9437,17 +9921,17 @@ D. They can be taken together
 
 **Q12.** Amlodipine 10 mg daily produces ankle edema in many patients. This adverse effect is:
 
-A. A class effect of dihydropyridine CCBs
+A. Allergy
 B. Renal failure
 C. Heart failure
-D. Allergy
+D. A class effect of dihydropyridine CCBs
 
 **Q13.** A 70-year-old patient taking diphenhydramine for sleep is on the Beers criteria list because of:
 
-A. Anticholinergic effects increasing fall and cognition risk
+A. Cardiac arrhythmia
 B. Hyperkalemia
 C. SJS
-D. Cardiac arrhythmia
+D. Anticholinergic effects increasing fall and cognition risk
 
 **Q14.** Naproxen sodium (Aleve) OTC daily maximum is:
 
@@ -9458,22 +9942,22 @@ D. 3,000 mg
 
 **Q15.** A patient asks about taking aspirin 81 mg daily for cardioprotection. Aspirin's mechanism is:
 
-A. COX-1 antiplatelet
+A. Beta-blocker
 B. ARB
 C. Statin
-D. Beta-blocker
+D. COX-1 antiplatelet
 
 **Q16.** Doxycycline interacts with which substance via chelation?
 
-A. Water
-B. Dairy, iron, calcium, magnesium, aluminum, zinc
+A. Dairy, iron, calcium, magnesium, aluminum, zinc
+B. Water
 C. Apple juice
 D. Empty stomach
 
 **Q17.** A patient on warfarin reports starting St. John's Wort. The pharmacist may flag:
 
-A. CYP3A4 induction → reduced warfarin → thrombosis risk
-B. Hyperkalemia
+A. Hyperkalemia
+B. CYP3A4 induction → reduced warfarin → thrombosis risk
 C. Increased INR
 D. No interaction
 
@@ -9486,9 +9970,9 @@ D. 5 weeks
 
 **Q19.** A patient on simvastatin 40 mg asks about grapefruit juice. The pharmacist flags:
 
-A. CYP3A4 inhibition → ↑ simvastatin → myopathy risk
+A. No interaction
 B. CYP3A4 induction → ↓ simvastatin
-C. No interaction
+C. CYP3A4 inhibition → ↑ simvastatin → myopathy risk
 D. Hyperkalemia
 
 **Q20.** A patient is taking tramadol and citalopram. The DUR alert is:
@@ -9508,30 +9992,30 @@ D. 6 hours
 **Q22.** A patient asks if Ozempic (semaglutide) can be taken orally. The technician should:
 
 A. Yes, all formulations are oral
-B. No — Ozempic is SQ; oral semaglutide is the separate product Rybelsus
-C. Yes with food
+B. Yes with food
+C. No — Ozempic is SQ; oral semaglutide is the separate product Rybelsus
 D. No, it's IV only
 
 **Q23.** Carvedilol blocks which receptors?
 
-A. β1, β2, and α1 (mixed)
-B. β1 only
+A. β1 only
+B. β1, β2, and α1 (mixed)
 C. α only
 D. ACE
 
 **Q24.** An infant is prescribed amoxicillin 250 mg/5 mL suspension. Storage after reconstitution is:
 
 A. Room temperature
-B. Refrigerator
-C. Freezer
+B. Freezer
+C. Refrigerator
 D. Body temperature
 
 **Q25.** A patient on warfarin has an INR of 4.5. The likely concern is:
 
-A. Bleeding risk; route to pharmacist
+A. Standard therapy
 B. Clotting risk
 C. No concern
-D. Standard therapy
+D. Bleeding risk; route to pharmacist
 
 **Q26.** Lipitor and Crestor both belong to the:
 
@@ -9542,8 +10026,8 @@ D. CCB class
 
 **Q27.** A patient on metformin needs an MRI with gadolinium contrast. Metformin should:
 
-A. Be discontinued
-B. Be continued (gadolinium is not iodinated; not the same risk as IV iodinated contrast)
+A. Be continued (gadolinium is not iodinated; not the same risk as IV iodinated contrast)
+B. Be discontinued
 C. Be doubled
 D. Be replaced with insulin
 
@@ -9563,10 +10047,10 @@ D. Hepatotoxicity
 
 **Q30.** Naloxone (Narcan) is FDA-approved as:
 
-A. OTC nasal spray
+A. Behind-the-counter
 B. Prescription-only
 C. Schedule II
-D. Behind-the-counter
+D. OTC nasal spray
 
 **Q31.** Tramadol federal scheduling is:
 
@@ -9591,24 +10075,24 @@ D. 200 mg
 
 **Q34.** A patient takes Plavix (clopidogrel) and asks for omeprazole. The pharmacist may flag:
 
-A. CYP2C19 interaction → reduced clopidogrel activation
+A. Hypoglycemia
 B. Hyperkalemia
-C. Hypoglycemia
+C. CYP2C19 interaction → reduced clopidogrel activation
 D. SJS
 
 **Q35.** A patient asks for cetirizine (Zyrtec). It is a:
 
-A. 1st-generation antihistamine
-B. 2nd-generation antihistamine (non-sedating preferred)
+A. 2nd-generation antihistamine (non-sedating preferred)
+B. 1st-generation antihistamine
 C. PPI
 D. NSAID
 
 **Q36.** Fluconazole interacts with warfarin by:
 
-A. CYP3A4 inhibition → ↑ warfarin effect
+A. Direct binding
 B. CYP3A4 induction
 C. No interaction
-D. Direct binding
+D. CYP3A4 inhibition → ↑ warfarin effect
 
 **Q37.** A patient on Vyvanse for ADHD also takes citalopram. The schedule of Vyvanse is:
 
@@ -9620,29 +10104,29 @@ D. Non-controlled
 **Q38.** Metoprolol succinate (Toprol XL) is dosed:
 
 A. Twice daily
-B. Once daily (extended-release)
+B. As needed
 C. Three times daily
-D. As needed
+D. Once daily (extended-release)
 
-**Q39.** Pioglitazone carries a warning for:
+**Q39.** Canagliflozin (Invokana) belongs to a class counseled for genital mycotic infection, urinary tract infection, and:
 
-A. Heart failure
-B. Hypoglycemia
-C. SJS
-D. Tachycardia
+A. Lactic acidosis
+B. Diabetic ketoacidosis risk
+C. Hypokalemia
+D. Tendon rupture
 
 **Q40.** A patient on warfarin develops a UTI. They receive sulfamethoxazole/trimethoprim. The concern is:
 
-A. INR will likely increase — bleeding risk
+A. Hyperkalemia only
 B. INR will decrease
 C. No interaction
-D. Hyperkalemia only
+D. INR will likely increase — bleeding risk
 
 **Q41.** A pediatric patient (age 7) needs an antibiotic for strep throat. Doxycycline is:
 
 A. Preferred
-B. Contraindicated in children under 8 (permanent tooth staining)
-C. OK for short courses
+B. OK for short courses
+C. Contraindicated in children under 8 (permanent tooth staining)
 D. OK if used with milk
 
 **Q42.** Suboxone (buprenorphine/naloxone) is:
@@ -9655,8 +10139,8 @@ D. Non-controlled
 **Q43.** Sublingual administration of Suboxone means:
 
 A. Swallow whole
-B. Place under the tongue and allow to dissolve
-C. Inject
+B. Inject
+C. Place under the tongue and allow to dissolve
 D. Inhale
 
 **Q44.** Empagliflozin (Jardiance) is:
@@ -9668,31 +10152,31 @@ D. A sulfonylurea
 
 **Q45.** A patient on Paxlovid is taking simvastatin 40 mg daily. The most likely action is:
 
-A. Hold simvastatin during Paxlovid course (ritonavir-related CYP3A4 inhibition)
-B. Increase simvastatin
+A. Increase simvastatin
+B. Hold simvastatin during Paxlovid course (ritonavir-related CYP3A4 inhibition)
 C. Substitute aspirin
 D. Add another statin
 
 **Q46.** Sumatriptan is used for:
 
-A. Migraine
-B. Hypertension
+A. Hypertension
+B. Migraine
 C. Diabetes
 D. Anxiety
 
 **Q47.** Cyclobenzaprine (Flexeril) Beers concern is:
 
-A. Anticholinergic effects in the elderly
+A. Tachycardia
 B. Hyperkalemia
-C. Tachycardia
+C. Anticholinergic effects in the elderly
 D. Hypertension
 
-**Q48.** Allopurinol carries SJS risk in patients with:
+**Q48.** Febuxostat (Uloric) carries a boxed warning for:
 
-A. HLA-B*1502
-B. HLA-B*5801 (some Asian ancestries)
-C. Sulfa allergy
-D. Penicillin allergy
+A. Cardiovascular death risk
+B. Tendon rupture
+C. Hepatic failure
+D. Hyperkalemia
 
 **Q49.** A patient on warfarin asks about cranberry juice. The pharmacist may flag:
 
@@ -9710,128 +10194,138 @@ D. 6,000 mg
 
 **Q51.** A patient on aspirin is prescribed warfarin. The DUR alert is:
 
-A. Bleeding risk
-B. Hyperkalemia
+A. Hyperkalemia
+B. Bleeding risk
 C. Hypoglycemia
 D. SJS
 
-**Q52.** OTC famotidine (Pepcid AC) is a:
+**Q52.** Oxymetazoline (Afrin) nasal spray should not be used continuously for longer than:
 
-A. PPI
-B. H2 blocker
-C. Antacid
-D. Antiemetic
+A. 3 days
+B. 7 days
+C. 14 days
+D. 30 days
 
 **Q53.** Sertraline is a:
 
-A. SSRI
+A. TCA
 B. SNRI
-C. TCA
+C. SSRI
 D. Atypical antipsychotic
 
 **Q54.** A patient on warfarin asks about acetaminophen for a headache. The most appropriate response is:
 
-A. Acetaminophen is generally safer than NSAIDs in warfarin patients (no antiplatelet)
-B. Avoid acetaminophen
+A. Avoid acetaminophen
+B. Acetaminophen is generally safer than NSAIDs in warfarin patients (no antiplatelet)
 C. Switch to ibuprofen
 D. Refuse to discuss
 
 **Q55.** Vincristine must be administered:
 
 A. By mouth
-B. Intravenously, in a minibag
+B. Subcutaneously
 C. Intrathecally
-D. Subcutaneously
+D. Intravenously, in a minibag
 
 **Q56.** A 30-year-old patient on isotretinoin must be enrolled in:
 
-A. iPLEDGE REMS
+A. Mifepristone REMS
 B. REVLIMID REMS
-C. Mifepristone REMS
+C. iPLEDGE REMS
 D. No REMS
 
 **Q57.** A patient asks about taking grapefruit with simvastatin. The pharmacist:
 
-A. Recommends grapefruit freely
-B. Advises avoidance — CYP3A4 inhibition increases simvastatin → myopathy
+A. Advises avoidance — CYP3A4 inhibition increases simvastatin → myopathy
+B. Recommends grapefruit freely
 C. Recommends switching to a fruit-free diet
 D. Recommends doubling simvastatin
 
 **Q58.** A patient is dispensed Toprol XL 50 mg. The form is:
 
-A. Immediate-release tablet
-B. Extended-release tablet (metoprolol succinate)
+A. Extended-release tablet (metoprolol succinate)
+B. Immediate-release tablet
 C. Solution
 D. Injection
 
 **Q59.** Tirzepatide (Mounjaro / Zepbound) is unique because it:
 
 A. Is the only insulin
-B. Acts on both GIP and GLP-1 receptors (dual agonist)
+B. Is a thiazide
 C. Is a sulfonylurea
-D. Is a thiazide
+D. Acts on both GIP and GLP-1 receptors (dual agonist)
 
 **Q60.** A patient on amiodarone develops a blue-gray skin color. The likely explanation is:
 
-A. A known adverse effect of long-term amiodarone (skin photosensitivity / deposit)
+A. Hypothermia
 B. Acute allergy
-C. Hypothermia
+C. A known adverse effect of long-term amiodarone (skin photosensitivity / deposit)
 D. Drug overdose
 
 <div class="pagebreak"></div>
 
-### Test 2 — Answer Key (Q11–Q60)
+### Test 2 — Answer Key (Q1–Q60)
 
+**Q1: D** — Atorvastatin and rosuvastatin are both HMG-CoA reductase inhibitors (statins). (See 2.1)
+**Q2: D** — Peripheral edema is a class effect of the dihydropyridine CCBs, amlodipine most of all. (See 2.1)
+**Q3: C** — Andexanet alfa reverses the factor Xa inhibitors apixaban and rivaroxaban; idarucizumab reverses dabigatran. (See 2.1)
+**Q4: B** — Levothyroxine is separated from iron, calcium, magnesium, and aluminum-containing antacids by 4 hours. (See 2.2)
+**Q5: C** — Ozempic is once-weekly subcutaneous semaglutide; Rybelsus is the oral form. (See 2.2)
+**Q6: A** — Tetracyclines chelate with dairy, iron, calcium, magnesium, aluminum, and zinc, and cause photosensitivity. (See 2.6)
+**Q7: D** — Paxlovid contains ritonavir, a CYP3A4 inhibitor that raises simvastatin levels and myopathy risk. (See 2.6, 2.8)
+**Q8: B** — Narcan nasal spray became OTC in March 2023, and naloxone standing orders exist in all 50 states. (See 2.5)
+**Q9: D** — Warfarin carries many interactions and bleeding considerations; OTC selection for a warfarin patient is routed to the pharmacist. (See 2.1, 2.8)
+**Q10: B** — Bupropion lowers the seizure threshold, so stacking it with other seizure-threshold-lowering drugs is the flagged combination. (See 2.4)
 **Q11: B** — Separate by 4 hours. (See 2.2, 2.8)
-**Q12: A** — DHP CCB peripheral edema is a class effect. (See 2.1)
-**Q13: A** — Diphenhydramine anticholinergic → falls, cognition (Beers). (See 2.4, 2.8)
+**Q12: D** — DHP CCB peripheral edema is a class effect. (See 2.1)
+**Q13: D** — Diphenhydramine anticholinergic → falls, cognition (Beers). (See 2.4, 2.8)
 **Q14: B** — Naproxen OTC max 660 mg/day. (See 2.5, 2.8)
-**Q15: A** — Aspirin = COX-1 antiplatelet. (See 2.1, 2.5)
-**Q16: B** — Doxy chelates with dairy/iron/Ca/Mg/Al/Zn. (See 2.6)
-**Q17: A** — St. John's Wort induces CYP3A4 → ↓ warfarin → thrombosis risk. (See 2.8)
+**Q15: D** — Aspirin = COX-1 antiplatelet. (See 2.1, 2.5)
+**Q16: A** — Doxy chelates with dairy/iron/Ca/Mg/Al/Zn. (See 2.6)
+**Q17: B** — St. John's Wort induces CYP3A4 → ↓ warfarin → thrombosis risk. (See 2.8)
 **Q18: D** — Fluoxetine washout = 5 weeks before MAOI. (See 2.4)
-**Q19: A** — Grapefruit inhibits CYP3A4 → ↑ simvastatin → myopathy. (See 2.8)
+**Q19: C** — Grapefruit inhibits CYP3A4 → ↑ simvastatin → myopathy. (See 2.8)
 **Q20: A** — Tramadol + SSRI = serotonin syndrome risk. (See 2.4, 2.5)
 **Q21: A** — Lispro onset 15 min (rapid analog). (See 2.2)
-**Q22: B** — Ozempic SQ; Rybelsus is the oral. (See 2.2)
-**Q23: A** — Carvedilol blocks β1, β2, α1. (See 2.1)
-**Q24: B** — Amoxicillin suspension is refrigerated after reconstitution. (See 2.6)
-**Q25: A** — INR 4.5 → bleeding risk; route to pharmacist. (See 2.1)
+**Q22: C** — Ozempic SQ; Rybelsus is the oral. (See 2.2)
+**Q23: B** — Carvedilol blocks β1, β2, α1. (See 2.1)
+**Q24: C** — Amoxicillin suspension is refrigerated after reconstitution. (See 2.6)
+**Q25: D** — INR 4.5 → bleeding risk; route to pharmacist. (See 2.1)
 **Q26: C** — Statins. (See 2.1)
-**Q27: B** — Gadolinium is not iodinated; metformin hold rule is for iodinated contrast. (See 2.2)
+**Q27: A** — Gadolinium is not iodinated; metformin hold rule is for iodinated contrast. (See 2.2)
 **Q28: A** — Lithium 0.6–1.2 mEq/L. (See 2.4)
 **Q29: A** — Opioid + benzo BBW. (See 2.4, 2.5)
-**Q30: A** — Naloxone OTC nasal spray (March 2023). (See 2.5)
+**Q30: D** — Naloxone OTC nasal spray (March 2023). (See 2.5)
 **Q31: C** — Tramadol Schedule IV. (See 2.5, 5.1)
 **Q32: A** — Linezolid MAOI-like + sertraline = serotonin syndrome. (See 2.6)
 **Q33: C** — 22 lb ÷ 2.2 = 10 kg; 10 × 15 = 150 mg. (See 2.5, 6.2)
-**Q34: A** — Omeprazole inhibits CYP2C19 → reduces clopidogrel activation. (See 2.3)
-**Q35: B** — Cetirizine 2nd-gen, non-sedating preferred. (See 2.3, 2.8)
-**Q36: A** — Fluconazole inhibits CYP3A4 → ↑ warfarin effect. (See 2.6)
+**Q34: C** — Omeprazole inhibits CYP2C19 → reduces clopidogrel activation. (See 2.3)
+**Q35: A** — Cetirizine 2nd-gen, non-sedating preferred. (See 2.3, 2.8)
+**Q36: D** — Fluconazole inhibits CYP3A4 → ↑ warfarin effect. (See 2.6)
 **Q37: A** — Vyvanse Schedule II. (See 2.4, 5.1)
-**Q38: B** — Toprol XL = succinate ER, once daily. (See 2.1)
-**Q39: A** — Pioglitazone heart-failure warning. (See 2.2)
-**Q40: A** — Bactrim potentiates warfarin → bleeding. (See 2.6)
-**Q41: B** — Doxy contraindicated <8 years. (See 2.6)
+**Q38: D** — Toprol XL = succinate ER, once daily. (See 2.1)
+**Q39: B** — SGLT2 inhibitors are counseled for UTI, genital mycotic infection, and DKA risk. (See 2.2)
+**Q40: D** — Bactrim potentiates warfarin → bleeding. (See 2.6)
+**Q41: C** — Doxy contraindicated <8 years. (See 2.6)
 **Q42: B** — Suboxone (buprenorphine combo) Schedule III. (See 2.4)
-**Q43: B** — Sublingual = under tongue. (See 2.4)
+**Q43: C** — Sublingual = under tongue. (See 2.4)
 **Q44: B** — Empagliflozin SGLT2 inhibitor. (See 2.2)
-**Q45: A** — Hold simvastatin during Paxlovid (CYP3A4). (See 2.6)
-**Q46: A** — Sumatriptan = migraine triptan. (See 2.5)
-**Q47: A** — Cyclobenzaprine anticholinergic (Beers). (See 2.5)
-**Q48: B** — Allopurinol HLA-B*5801 SJS risk. (See 2.5)
+**Q45: B** — Hold simvastatin during Paxlovid (CYP3A4). (See 2.6)
+**Q46: B** — Sumatriptan = migraine triptan. (See 2.5)
+**Q47: C** — Cyclobenzaprine anticholinergic (Beers). (See 2.5)
+**Q48: A** — Febuxostat carries a cardiovascular boxed warning; allopurinol remains the usual first-line urate-lowering agent. (See 2.5)
 **Q49: A** — Cranberry may potentiate warfarin. (See 2.1, 2.8)
 **Q50: B** — Ibuprofen OTC max 1,200 mg/day. (See 2.5, 2.8)
-**Q51: A** — Aspirin + warfarin = bleeding risk. (See 2.1, 2.5)
-**Q52: B** — Famotidine = H2 blocker. (See 2.3, 2.8)
-**Q53: A** — Sertraline = SSRI. (See 2.4)
-**Q54: A** — Acetaminophen is generally safer than NSAIDs in warfarin patients. (See 2.5)
-**Q55: B** — Vincristine IV only, in a minibag. (See 2.7, 3.1)
-**Q56: A** — Isotretinoin = iPLEDGE REMS. (See 2.7, 5.6)
-**Q57: B** — Avoid grapefruit with simvastatin. (See 2.1, 2.8)
-**Q58: B** — Toprol XL = ER metoprolol succinate. (See 2.1)
-**Q59: B** — Tirzepatide = dual GIP/GLP-1. (See 2.2)
-**Q60: A** — Amiodarone long-term skin discoloration. (See 2.1)
+**Q51: B** — Aspirin + warfarin = bleeding risk. (See 2.1, 2.5)
+**Q52: A** — Topical decongestants cause rebound congestion beyond roughly 3 days of continuous use. (See 2.8)
+**Q53: C** — Sertraline = SSRI. (See 2.4)
+**Q54: B** — Acetaminophen is generally safer than NSAIDs in warfarin patients. (See 2.5)
+**Q55: D** — Vincristine IV only, in a minibag. (See 2.7, 3.1)
+**Q56: C** — Isotretinoin = iPLEDGE REMS. (See 2.7, 5.6)
+**Q57: A** — Avoid grapefruit with simvastatin. (See 2.1, 2.8)
+**Q58: A** — Toprol XL = ER metoprolol succinate. (See 2.1)
+**Q59: D** — Tirzepatide = dual GIP/GLP-1. (See 2.2)
+**Q60: C** — Amiodarone long-term skin discoloration. (See 2.1)
 
 <div class="pagebreak"></div>
 
@@ -9860,12 +10354,12 @@ B. 3 months
 C. 6 months
 D. 12 months
 
-**Q14.** DEA Form 222 is used for:
+**Q14.** Schedule II controlled substances must be stored in:
 
-A. Theft/loss reporting
-B. Ordering Schedule II from a wholesaler
-C. Refilling Schedule III
-D. Patient counseling
+A. Any open shelf within the pharmacy
+B. A locked drawer at the register
+C. The refrigerator
+D. A securely locked, substantially constructed cabinet or vault
 
 **Q15.** A Schedule II partial fill remainder must be dispensed at:
 
@@ -9883,22 +10377,22 @@ D. 5 years
 
 **Q17.** A DEA "M" prefix on a registration number typically identifies:
 
-A. Pharmacist
-B. Mid-level practitioner (NP, PA)
+A. Mid-level practitioner (NP, PA)
+B. Pharmacist
 C. Hospital
 D. Wholesaler
 
 **Q18.** The MAT Act eliminated which prescriber requirement for buprenorphine?
 
-A. The DATA-2000 X-waiver
+A. All training requirements
 B. Schedule III classification
-C. All training requirements
+C. The DATA-2000 X-waiver
 D. Patient enrollment
 
 **Q19.** Schedule II prescriptions may be partially filled because of:
 
-A. CARA 2016 (21 U.S.C. § 829(f))
-B. CSA 1970
+A. CSA 1970
+B. CARA 2016 (21 U.S.C. § 829(f))
 C. HIPAA
 D. DSCSA
 
@@ -9916,12 +10410,12 @@ B. CSA was amended
 C. HIPAA expanded
 D. DEA mandated
 
-**Q22.** Suspect product is verified by contacting:
+**Q22.** Under FDA's October 2024 waivers and exemptions guidance, a "small dispenser" is a parent company with:
 
-A. The previous trading partner
-B. The patient
-C. The state board
-D. The local police
+A. 25 or fewer FTE licensed pharmacists or qualified pharmacy technicians
+B. Fewer than 5 retail locations
+C. Less than $1 million in annual revenue
+D. No wholesale distribution license
 
 **Q23.** A pharmacy may receive prescription drugs from:
 
@@ -9946,10 +10440,10 @@ D. November 27, 2030
 
 **Q26.** A drug recall classified Class I requires:
 
-A. Patient notification per the recall notice
+A. State board hearing
 B. Shelf-level removal only
 C. No action
-D. State board hearing
+D. Patient notification per the recall notice
 
 **Q27.** FDA Form 3500 is used for:
 
@@ -9961,35 +10455,35 @@ D. DSCSA suspect product
 **Q28.** FDA Form 3500A is used by:
 
 A. Healthcare professionals voluntarily
-B. Manufacturers, distributors, importers, user facilities — mandatory
+B. DEA
 C. Consumers
-D. DEA
+D. Manufacturers, distributors, importers, user facilities — mandatory
 
-**Q29.** A reverse distributor:
+**Q29.** Which pharmacy record carries the longest federal retention period?
 
-A. Sells new stock
-B. Handles recalled and expired product returns
-C. Counsels patients
-D. Replaces wholesalers
+A. DEA controlled substance dispensing records
+B. A paper DEA Form 222
+C. DSCSA transaction records
+D. All three carry the same period
 
-**Q30.** HIPAA was enacted in:
+**Q30.** Under the HITECH breach-notification rules, affected individuals must be notified within:
 
-A. 1990
-B. 1996
-C. 2003
-D. 2013
+A. 24 hours of discovery
+B. 30 days of discovery
+C. 60 days of discovery
+D. 6 months of discovery
 
 **Q31.** PHI may be disclosed without authorization for:
 
-A. Treatment, Payment, Operations
+A. Insurance underwriting
 B. Marketing
 C. Research without IRB
-D. Insurance underwriting
+D. Treatment, Payment, Operations
 
 **Q32.** A pharmacy breach affecting more than 500 individuals requires notification to:
 
-A. Patient only
-B. Patient, HHS, and prominent media — within 60 days
+A. Patient, HHS, and prominent media — within 60 days
+B. Patient only
 C. HHS only
 D. State only
 
@@ -10028,33 +10522,33 @@ B. CSA 1970
 C. HIPAA 1996
 D. DSCSA 2013
 
-**Q38.** REVLIMID REMS applies to:
+**Q38.** Mifepristone REMS restricts dispensing to:
 
-A. Lenalidomide — teratogenicity
-B. Methotrexate
-C. Doxorubicin
-D. Vincristine
+A. Any retail pharmacy
+B. Certified prescribers and certified pharmacies
+C. Hospital inpatient units only
+D. Mail order pharmacies only
 
-**Q39.** iPLEDGE REMS applies to:
+**Q39.** A Medication Guide required under a REMS program must be:
 
-A. Isotretinoin
-B. Methotrexate
-C. Clozapine
-D. Lithium
+A. Filed with the state board monthly
+B. Mailed to the prescriber
+C. Posted in the pharmacy waiting area
+D. Given to the patient with each dispense
 
-**Q40.** Clozapine REMS was:
+**Q40.** Which pair of REMS programs is testable as the class-wide opioid example?
 
-A. Created in 2025
-B. Removed effective June 13, 2025
-C. Unchanged
-D. Expanded in 2025
+A. iPLEDGE and REVLIMID REMS
+B. Mifepristone REMS and Pomalyst REMS
+C. Opioid Analgesic (OA) REMS and TIRF REMS
+D. Thalomid REMS and iPLEDGE REMS
 
 **Q41.** A drug recall arrives at the pharmacy. The first technician action is:
 
 A. Continue dispensing
-B. Identify affected stock by NDC and lot; quarantine immediately
+B. Notify FDA
 C. Refund all patients
-D. Notify FDA
+D. Identify affected stock by NDC and lot; quarantine immediately
 
 **Q42.** Schedule II controlled substance e-prescribing under federal law requires:
 
@@ -10066,9 +10560,9 @@ D. Verbal acceptable
 **Q43.** Under the SUPPORT Act, Medicare Part D controlled substance prescriptions must be:
 
 A. Paper only
-B. Electronic (EPCS) as of phased mandate
+B. Verbal only
 C. Fax only
-D. Verbal only
+D. Electronic (EPCS) as of phased mandate
 
 **Q44.** A Schedule II prescription has the DEA number "AB1234563." The checksum: (1+3+5) + 2×(2+4+6) = 9 + 24 = 33. The last digit (3) matches the 7th digit (3). This verifies:
 
@@ -10079,8 +10573,8 @@ D. The patient is enrolled
 
 **Q45.** A Class II recall is most likely:
 
-A. Subpotent oral drug
-B. Mislabeled drug with allergen
+A. Mislabeled drug with allergen
+B. Subpotent oral drug
 C. Container defect only
 D. Minor typographical error
 
@@ -10093,15 +10587,15 @@ D. Class I rebranding
 
 **Q47.** A pharmacy technician notices a fraudulent-looking Schedule II prescription. The most appropriate action is:
 
-A. Dispense and report afterward
-B. Refuse, document, retain copy, inform pharmacist and follow policy
+A. Refuse, document, retain copy, inform pharmacist and follow policy
+B. Dispense and report afterward
 C. Argue with the patient
 D. Tear up the prescription
 
 **Q48.** Federal law on Schedule II e-transfer (21 CFR § 1306.27) permits:
 
-A. Unlimited e-transfers
-B. One-time transfer of unfilled C-II between EPCS-certified pharmacies at patient request
+A. One-time transfer of unfilled C-II between EPCS-certified pharmacies at patient request
+B. Unlimited e-transfers
 C. Daily transfers
 D. Paper transfers only
 
@@ -10114,17 +10608,17 @@ D. 1996
 
 **Q50.** Durham-Humphrey Amendment (1951) established:
 
-A. Rx vs OTC distinction (legend drug)
+A. ANDA pathway
 B. CSA scheduling
 C. HIPAA
-D. ANDA pathway
+D. Rx vs OTC distinction (legend drug)
 
 **Q51.** Hatch-Waxman Act (1984) established:
 
-A. Modern generic-drug ANDA pathway
+A. DSCSA
 B. CSA scheduling
 C. HIPAA
-D. DSCSA
+D. Modern generic-drug ANDA pathway
 
 **Q52.** The original FDCA was passed in:
 
@@ -10143,23 +10637,23 @@ D. DSCSA
 **Q54.** A pharmacy receives a recalled medication. The pharmacy ships the product to:
 
 A. The patient
-B. A reverse distributor or per the manufacturer's recall instructions
-C. The manufacturer directly without notification
+B. The manufacturer directly without notification
+C. A reverse distributor or per the manufacturer's recall instructions
 D. The DEA
 
 **Q55.** A pharmacy technician reports a drug-quality complaint to MedWatch. The form used (voluntary HCP) is:
 
-A. Form 3500
+A. Form 3911
 B. Form 3500A
 C. Form 3500B
-D. Form 3911
+D. Form 3500
 
-**Q56.** The CARES Act 2020 modernized:
+**Q56.** Which FDCA amendment created the Breakthrough Therapy designation?
 
-A. The CSA
-B. The OTC Drug Monograph system
-C. HIPAA
-D. DSCSA
+A. FDAMA 1997
+B. FDASIA 2012
+C. PDUFA 1992
+D. The Orphan Drug Act 1983
 
 **Q57.** An orphan drug treats a US patient population of:
 
@@ -10170,79 +10664,89 @@ D. > 200,000
 
 **Q58.** Pharmacy compounding under § 503A is:
 
-A. Patient-specific prescription compounding by a state-licensed pharmacy
+A. Not permitted
 B. Office-use batch compounding under FDA registration
 C. cGMP-required
-D. Not permitted
+D. Patient-specific prescription compounding by a state-licensed pharmacy
 
 **Q59.** Pharmacy compounding under § 503B is:
 
 A. Patient-specific prescription compounding
-B. Outsourcing facility compounding under FDA registration; cGMP-required
+B. Not permitted
 C. State-level only
-D. Not permitted
+D. Outsourcing facility compounding under FDA registration; cGMP-required
 
 **Q60.** DSCSA was enacted as Title II of:
 
 A. ACA
-B. DQSA (Drug Quality and Security Act, 2013)
+B. FDASIA
 C. 21st Century Cures Act
-D. FDASIA
+D. DQSA (Drug Quality and Security Act, 2013)
 
 <div class="pagebreak"></div>
 
-### Test 3 — Answer Key (Q11–Q60)
+### Test 3 — Answer Key (Q1–Q60)
 
+**Q1: C** — The Controlled Substances Act was enacted October 27, 1970 as Title II of the Comprehensive Drug Abuse Prevention and Control Act. (See 5.1)
+**Q2: D** — Schedule II prescriptions carry zero refills; a new prescription is required each time. (See 5.1)
+**Q3: A** — The pharmacist, or personnel designated under state law, verifies the Schedule II receipt against the original Form 222 or CSOS order. (See 5.2)
+**Q4: B** — Under CARA 2016 the remainder of a written or e-prescribed Schedule II must be dispensed within 30 days of the original prescription date. (See 5.1, 5.2)
+**Q5: A** — The T3 is Transaction Information, Transaction History, and Transaction Statement. (See 5.3)
+**Q6: C** — Verification of suspect product starts by contacting the previous trading partner. (See 5.3)
+**Q7: A** — Confirmed illegitimate product is reported to FDA on Form 3911 within 24 hours. (See 5.3, 5.4)
+**Q8: C** — DSCSA transaction records are retained 6 years — longer than DEA's 2 years. (See 5.3)
+**Q9: C** — Class I means a reasonable probability of serious adverse health consequences or death. (See 5.4)
+**Q10: B** — Treatment, payment, and healthcare operations are the three purposes permitted without patient authorization. (See 5.5)
 **Q11: A** — Federal no time limit; state typically caps; pharmacist judgment. (See 5.1)
 **Q12: B** — 7 days for emergency C-II oral follow-up. (See 5.1)
 **Q13: C** — 6 months. (See 5.1)
-**Q14: B** — Schedule II ordering. (See 5.2)
+**Q14: D** — Schedule II stock is kept in a securely locked, substantially constructed cabinet or vault; Schedule III–V may be stored separately or dispersed through the stock. (See 5.2)
 **Q15: B** — Same pharmacy, 30 days of original Rx date. (See 5.2)
 **Q16: C** — DEA registration renewed every 3 years. (See 5.2)
-**Q17: B** — "M" = mid-level practitioner. (See 5.1)
-**Q18: A** — MAT Act eliminated X-waiver. (See 5.6, 2.4)
-**Q19: A** — CARA 2016 permitted Schedule II partial fills broadly. (See 5.1)
+**Q17: A** — "M" = mid-level practitioner. (See 5.1)
+**Q18: C** — MAT Act eliminated X-waiver. (See 5.6, 2.4)
+**Q19: B** — CARA 2016 permitted Schedule II partial fills broadly. (See 5.1)
 **Q20: B** — 2 years (21 CFR § 1304.04). (See 5.2)
 **Q21: A** — DSCSA matured operationally November 2023. (See 5.3)
-**Q22: A** — Verify with the previous trading partner. (See 5.3)
+**Q22: A** — The guidance exempts small dispensers from § 582(g)(1) through November 27, 2026; trading-partner verification, suspect-product quarantine, and Form 3911 reporting continue with no enforcement discretion. (See 5.3)
 **Q23: B** — Authorized Trading Partners only. (See 5.3)
 **Q24: C** — Both human-readable and 2D machine-readable. (See 5.3)
 **Q25: C** — Small-dispenser exemption through Nov 27, 2026. (See 5.3)
-**Q26: A** — Class I patient notification per the recall notice. (See 5.4)
+**Q26: D** — Class I patient notification per the recall notice. (See 5.4)
 **Q27: B** — Form 3500 = voluntary HCP. (See 5.4, 3.3)
-**Q28: B** — Form 3500A = mandatory manufacturer/distributor. (See 5.4)
-**Q29: B** — Reverse distributor = recalled/expired returns. (See 5.4)
-**Q30: B** — HIPAA 1996. (See 5.5)
-**Q31: A** — TPO disclosures permitted. (See 5.5)
-**Q32: B** — > 500: patient + HHS + media within 60 days. (See 5.5)
+**Q28: D** — Form 3500A = mandatory manufacturer/distributor. (See 5.4)
+**Q29: C** — DSCSA transaction records are retained 6 years; DEA controlled-substance records and paper Form 222 are retained 2 years. (See 5.2, 5.3)
+**Q30: C** — Affected individuals are notified within 60 days of discovery; breaches affecting more than 500 people in a state also require media notification within 60 days. (See 5.5)
+**Q31: D** — TPO disclosures permitted. (See 5.5)
+**Q32: A** — > 500: patient + HHS + media within 60 days. (See 5.5)
 **Q33: B** — Access within 30 days; one 30-day extension. (See 5.5)
 **Q34: C** — $250,000 and 10 years for knowing disclosure for sale. (See 5.5)
 **Q35: D** — $2,134,831 (2025). (See 5.5)
 **Q36: B** — OBRA-90 enacted 1990. (See 5.6)
 **Q37: A** — FDAAA 2007 § 505-1. (See 5.6)
-**Q38: A** — Lenalidomide. (See 5.6, 2.7)
-**Q39: A** — Isotretinoin. (See 5.6, 2.7)
-**Q40: B** — Removed June 13, 2025. (See 5.6, 2.4)
-**Q41: B** — Identify by NDC and lot; quarantine immediately. (See 5.4, 4.7)
+**Q38: B** — Mifepristone REMS is a restricted-distribution program limited to certified prescribers and certified pharmacies. (See 5.6, 2.7)
+**Q39: D** — A Medication Guide is a REMS element that must accompany the product to the patient at every dispense. (See 5.6)
+**Q40: C** — The Opioid Analgesic REMS and the TIRF REMS are the class-wide opioid REMS programs named in the outline. (See 5.6)
+**Q41: D** — Identify by NDC and lot; quarantine immediately. (See 5.4, 4.7)
 **Q42: A** — EPCS certification on both ends; 2FA on prescriber. (See 5.1)
-**Q43: B** — Electronic (EPCS) mandate phased. (See 5.1)
+**Q43: D** — Electronic (EPCS) mandate phased. (See 5.1)
 **Q44: A** — Mathematical consistency only; not active status. (See 5.1)
-**Q45: A** — Class II = subpotent / reversible. (See 5.4)
+**Q45: B** — Class II = subpotent / reversible. (See 5.4)
 **Q46: C** — Class III = minor labeling or container defect. (See 5.4)
-**Q47: B** — Refuse, document, retain, inform pharmacist. (See 5.2)
-**Q48: B** — One-time e-transfer between EPCS pharmacies. (See 5.1)
+**Q47: A** — Refuse, document, retain, inform pharmacist. (See 5.2)
+**Q48: A** — One-time e-transfer between EPCS pharmacies. (See 5.1)
 **Q49: B** — FDCA 1938. (See 5.6)
-**Q50: A** — Durham-Humphrey created Rx vs OTC. (See 5.6)
-**Q51: A** — Hatch-Waxman created ANDA. (See 5.6)
+**Q50: D** — Durham-Humphrey created Rx vs OTC. (See 5.6)
+**Q51: D** — Hatch-Waxman created ANDA. (See 5.6)
 **Q52: B** — FDCA 1938. (See 5.6)
 **Q53: A** — FDA OTC Drug Monograph. (See 5.6)
-**Q54: B** — Reverse distributor per recall notice routing. (See 5.4)
-**Q55: A** — Form 3500 = voluntary HCP. (See 5.4)
-**Q56: B** — CARES 2020 modernized OTC monograph system. (See 5.6)
+**Q54: C** — Reverse distributor per recall notice routing. (See 5.4)
+**Q55: D** — Form 3500 = voluntary HCP. (See 5.4)
+**Q56: B** — FDASIA 2012 established Breakthrough Therapy designation; FDAMA 1997 expanded fast track and PDUFA 1992 created user fees. (See 5.6)
 **Q57: A** — Orphan drug < 200,000 US patients. (See 5.6)
-**Q58: A** — § 503A = patient-specific Rx, state-licensed pharmacy. (See 3.4, 5.6)
-**Q59: B** — § 503B = outsourcing facility, FDA-registered, cGMP. (See 3.4, 5.6)
-**Q60: B** — DSCSA = Title II of DQSA 2013. (See 5.3)
+**Q58: D** — § 503A = patient-specific Rx, state-licensed pharmacy. (See 3.4, 5.6)
+**Q59: D** — § 503B = outsourcing facility, FDA-registered, cGMP. (See 3.4, 5.6)
+**Q60: D** — DSCSA = Title II of DQSA 2013. (See 5.3)
 
 <div class="pagebreak"></div>
 
@@ -10420,36 +10924,36 @@ D. `12340-5678-90`
 
 **Q35.** A 5-3-2 NDC `12345-678-90` converts to 11-digit as:
 
-A. `01234-5678-90`
-B. `12345-0678-90`
+A. `12345-0678-90`
+B. `01234-5678-90`
 C. `12345-678-090`
 D. `12345-678-90`
 
 **Q36.** A 5-4-1 NDC `12345-6789-0` converts to 11-digit as:
 
-A. `12345-6789-00`
+A. `12345-6789-0`
 B. `12345-06789-0`
 C. `01234-6789-0`
-D. `12345-6789-0`
+D. `12345-6789-00`
 
 **Q37.** RxBIN on an insurance card identifies:
 
-A. The processor / PBM
+A. The patient
 B. The plan
 C. The employer
-D. The patient
+D. The processor / PBM
 
 **Q38.** RxPCN identifies:
 
 A. The processor
-B. The plan within the processor
-C. The patient
+B. The patient
+C. The plan within the processor
 D. The drug
 
 **Q39.** Group ID identifies:
 
-A. The processor
-B. The employer group / plan sponsor
+A. The employer group / plan sponsor
+B. The processor
 C. The patient
 D. The drug
 
@@ -10470,36 +10974,36 @@ D. Refill too soon
 **Q42.** Reject 70 means:
 
 A. Refill too soon
-B. Product/Service Not Covered
+B. Plan limitations
 C. PA required
-D. Plan limitations
+D. Product/Service Not Covered
 
 **Q43.** Reject 75 means:
 
 A. Refill too soon
-B. PA required
+B. NDC error
 C. Birth date error
-D. NDC error
+D. PA required
 
 **Q44.** Reject 76 means:
 
 A. Refill too soon
 B. PA required
-C. Plan limitations exceeded
-D. Birth date
+C. Birth date
+D. Plan limitations exceeded
 
 **Q45.** Reject 79 means:
 
-A. Refill too soon
+A. Birth date error
 B. PA required
-C. Birth date error
+C. Refill too soon
 D. Plan limitations
 
 **Q46.** Reject 88 means:
 
-A. DUR reject error
+A. PA required
 B. Refill too soon
-C. PA required
+C. DUR reject error
 D. NDC error
 
 **Q47.** A 30-day Rx with #30 tabs and 5 refills covers:
@@ -10518,24 +11022,24 @@ D. No claims
 
 **Q49.** A prior authorization (PA) reference number:
 
-A. Tied to specific drug, strength, quantity, date range
+A. Is patient-specific only
 B. Is permanent
-C. Is patient-specific only
+C. Tied to specific drug, strength, quantity, date range
 D. Is prescriber-specific only
 
-**Q50.** Medicare Part D standard PA must be decided within:
+**Q50.** A claim returns Reject 76 ("Plan Limitations Exceeded"). The technician's first step is to:
 
-A. 24 hours
-B. 72 hours
-C. 7 days
-D. 30 days
+A. Route the claim to the pharmacist for a DUR override
+B. Process the prescription as a cash sale
+C. Call the prescriber for a different drug
+D. Recheck the quantity and days supply, then call the plan for an override if the prescription is correct as written
 
-**Q51.** Medicare Part D expedited PA must be decided within:
+**Q51.** A claim returns Reject 70 ("Product/Service Not Covered"). The technician should:
 
-A. 24 hours
-B. 72 hours
-C. 7 days
-D. 30 days
+A. Call the prescriber to request a formulary alternative or initiate prior authorization
+B. Resubmit the claim unchanged
+C. Route the claim to the pharmacist for a DUR override
+D. Recalculate the days supply
 
 **Q52.** A pharmacy's annual COGS is $1,500,000; average inventory is $125,000. Turnover ratio:
 
@@ -10553,38 +11057,38 @@ D. 90 days
 
 **Q54.** Par level is best defined as:
 
-A. Minimum quantity that triggers reorder
+A. Weekly count
 B. Maximum stock
 C. Daily count
-D. Weekly count
+D. Minimum quantity that triggers reorder
 
-**Q55.** Perpetual inventory:
+**Q55.** Stock returned to the manufacturer inside the accepted short-date window typically recovers:
 
-A. Counts at intervals
-B. Tracks running balance in real time
-C. Requires manual count daily
-D. Is OTC only
+A. No credit at all
+B. Full retail value
+C. Roughly 85–90% of wholesale value
+D. Twice the acquisition cost
 
 **Q56.** A pharmacy receives a 100-mL Schedule II shipment. Receipt is verified against the original DEA Form 222 or CSOS by:
 
-A. The pharmacist or state-designated personnel
+A. The DEA
 B. The delivery driver
 C. The patient
-D. The DEA
+D. The pharmacist or state-designated personnel
 
 **Q57.** A patient is prescribed cefdinir suspension. After reconstitution, storage is:
 
-A. Room temperature
-B. Refrigerator
+A. Refrigerator
+B. Room temperature
 C. Freezer
 D. Body temperature
 
 **Q58.** Topical fluticasone (Flonase) is dosed:
 
-A. Daily intranasally, not PRN
+A. As needed only
 B. Every 4 hours
 C. PO twice daily
-D. As needed only
+D. Daily intranasally, not PRN
 
 **Q59.** A 60-tab Rx of amoxicillin 500 mg, "1 cap tid." Days supply:
 
@@ -10602,8 +11106,18 @@ D. Day 30
 
 <div class="pagebreak"></div>
 
-### Test 4 — Answer Key (Q11–Q60)
+### Test 4 — Answer Key (Q1–Q60)
 
+**Q1: C** — 30 × 0.75 = 22.5 days of supply used; the refill becomes eligible on day 23. (See 4.4)
+**Q2: D** — 5 mL × 20 drops/mL = 100 drops; 1 drop in one eye at bedtime = 1 drop/day; 100 ÷ 1 = 100 days. (See 4.4)
+**Q3: B** — A 10-mL U-100 vial holds 1,000 units; 30 units × 3 = 90 units/day; 1,000 ÷ 90 = 11.1, rounded down to 11 days. (See 4.4)
+**Q4: B** — 24 ÷ 4 = 6 doses/day × 2 puffs = 12 puffs/day; 100 ÷ 12 = 8.3, rounded down to 8 days. (See 4.4)
+**Q5: B** — 1,000 mL ÷ 8 hours = 125 mL/hr. (See 6.3)
+**Q6: B** — The bag holds 60 mEq in 1,000 mL, or 0.06 mEq/mL; at 100 mL/hr that delivers 6 mEq/hr. (See 6.3, 6.4)
+**Q7: C** — 5 mL × 3 doses = 15 mL/day; 240 ÷ 15 = 16 days. (See 4.4)
+**Q8: A** — Reject 21 is "M/I Product/Service ID" — most often the 10-to-11-digit NDC was zero-padded into the wrong segment. (See 4.3, 4.6)
+**Q9: A** — The BIN routes the claim to the processor or PBM; the PCN selects the plan engine and the Group ID the formulary. (See 4.6)
+**Q10: D** — Reject 79 means the patient still has supply under the plan threshold; check the last fill date, then wait or request a documented override. (See 4.4, 4.6)
 **Q11: C** — 0.5 g = 500 mg. (See 6.1)
 **Q12: B** — 2,500 mcg = 2.5 mg. (See 6.1)
 **Q13: C** — 33 lb ÷ 2.2 = 15 kg. (See 6.1)
@@ -10628,30 +11142,30 @@ D. Day 30
 **Q32: C** — $40 × 1.50 = $60. (See 6.6)
 **Q33: A** — $200 × 0.80 = $160. (See 6.6)
 **Q34: A** — Insert zero in labeler segment. (See 4.3)
-**Q35: B** — Insert zero in product segment. (See 4.3)
-**Q36: A** — Insert zero in package segment. (See 4.3)
-**Q37: A** — BIN = processor/PBM. (See 4.6)
-**Q38: B** — PCN = plan within processor. (See 4.6)
-**Q39: B** — Group ID = employer group / plan sponsor. (See 4.6)
+**Q35: A** — Insert zero in product segment. (See 4.3)
+**Q36: D** — Insert zero in package segment. (See 4.3)
+**Q37: D** — BIN = processor/PBM. (See 4.6)
+**Q38: C** — PCN = plan within processor. (See 4.6)
+**Q39: A** — Group ID = employer group / plan sponsor. (See 4.6)
 **Q40: A** — Person Code = family members on shared policy. (See 4.6)
 **Q41: A** — Reject 07 = M/I Cardholder ID. (See 4.6)
-**Q42: B** — Reject 70 = Product/Service Not Covered. (See 4.6)
-**Q43: B** — Reject 75 = PA Required. (See 4.6)
-**Q44: C** — Reject 76 = Plan Limitations. (See 4.6)
-**Q45: A** — Reject 79 = Refill Too Soon. (See 4.6)
-**Q46: A** — Reject 88 = DUR Reject Error. (See 4.6)
+**Q42: D** — Reject 70 = Product/Service Not Covered. (See 4.6)
+**Q43: D** — Reject 75 = PA Required. (See 4.6)
+**Q44: D** — Reject 76 = Plan Limitations. (See 4.6)
+**Q45: C** — Reject 79 = Refill Too Soon. (See 4.6)
+**Q46: C** — Reject 88 = DUR Reject Error. (See 4.6)
 **Q47: D** — 30 × (1 original + 5 refills) = 180 days. (See 4.4)
 **Q48: A** — Medicaid; states extend. (See 4.5, 5.6)
-**Q49: A** — PA tied to specific drug/strength/quantity/date range. (See 4.6)
-**Q50: B** — Standard PA = 72 hours. (See 4.6)
-**Q51: A** — Expedited PA = 24 hours. (See 4.6)
+**Q49: C** — PA tied to specific drug/strength/quantity/date range. (See 4.6)
+**Q50: D** — Reject 76 is a plan-limit problem, not a clinical one; recalculate first, then seek a plan override. (See 4.6)
+**Q51: A** — Reject 70 means the drug is non-formulary; the fix comes from the prescriber, either a covered alternative or a PA. (See 4.6)
 **Q52: B** — $1,500,000 ÷ $125,000 = 12. (See 6.6)
 **Q53: A** — 365 ÷ 12 ≈ 30 days. (See 6.6)
-**Q54: A** — Par = min that triggers reorder. (See 4.7)
-**Q55: B** — Perpetual = real-time running balance. (See 4.7)
-**Q56: A** — Pharmacist or state-designee verifies. (See 5.2)
-**Q57: B** — Cefdinir suspension refrigerated post-reconstitution. (See 2.6)
-**Q58: A** — Intranasal fluticasone daily, not PRN. (See 2.3)
+**Q54: D** — Par = min that triggers reorder. (See 4.7)
+**Q55: C** — Returns made inside the manufacturer's window recover roughly 85–90% of wholesale value; far-past-expiry stock receives no credit. (See 4.7)
+**Q56: D** — Pharmacist or state-designee verifies. (See 5.2)
+**Q57: A** — Cefdinir suspension refrigerated post-reconstitution. (See 2.6)
+**Q58: D** — Intranasal fluticasone daily, not PRN. (See 2.3)
 **Q59: B** — 60 ÷ 3 = 20 days. (See 4.4)
 **Q60: B** — Day 23 (30 × 0.75 = 22.5 → 23). (See 4.4)
 
@@ -10677,8 +11191,8 @@ D. Vial only
 
 **Q13.** A pharmacy receives a Schedule II shipment with damaged outer packaging. The technician should:
 
-A. Accept and shelf
-B. Notify pharmacist; treat as discrepancy; quarantine; document
+A. Notify pharmacist; treat as discrepancy; quarantine; document
+B. Accept and shelf
 C. Discard
 D. Continue inventory
 
@@ -10691,44 +11205,44 @@ D. 90 days
 
 **Q15.** A pharmacy compounds in a Category 3 system. Sampling cadence for viable air is:
 
-A. Every 6 months
+A. Every month
 B. Every 3 months
-C. Every month
+C. Every 6 months
 D. Annually
 
 **Q16.** A patient on warfarin starts azithromycin. The pharmacist may flag:
 
-A. Macrolide CYP3A4 inhibition → ↑ INR → bleeding risk
+A. Hypoglycemia
 B. Hyperkalemia
-C. Hypoglycemia
+C. Macrolide CYP3A4 inhibition → ↑ INR → bleeding risk
 D. SJS
 
 **Q17.** Vincristine intrathecal administration:
 
 A. Is permissible
-B. Is fatal
+B. Is preferred
 C. Is required for solid tumors
-D. Is preferred
+D. Is fatal
 
 **Q18.** Independent double-check (IDC):
 
 A. Two people verify together
-B. Two qualified people verify independently and compare results
-C. One person verifies twice
+B. One person verifies twice
+C. Two qualified people verify independently and compare results
 D. Software auto-check only
 
 **Q19.** A patient asks if grapefruit juice affects all statins. The pharmacist may explain:
 
-A. Significant for simvastatin and lovastatin; minimal for atorvastatin and rosuvastatin
+A. Only pravastatin
 B. None affected
 C. All affected equally
-D. Only pravastatin
+D. Significant for simvastatin and lovastatin; minimal for atorvastatin and rosuvastatin
 
 **Q20.** A patient on isotretinoin must be enrolled in:
 
-A. iPLEDGE REMS
+A. Mifepristone REMS
 B. REVLIMID REMS
-C. Mifepristone REMS
+C. iPLEDGE REMS
 D. None
 
 **Q21.** A child weighs 22 lb. Acetaminophen 15 mg/kg dose is:
@@ -10740,10 +11254,10 @@ D. 200 mg
 
 **Q22.** A patient is prescribed Paxlovid for COVID-19. The pharmacist screens for:
 
-A. CYP3A4 interactions — many drugs affected
+A. Penicillin allergy only
 B. Hyperkalemia only
 C. NSAIDs only
-D. Penicillin allergy only
+D. CYP3A4 interactions — many drugs affected
 
 **Q23.** A patient is dispensed 30 tablets of oxycodone 5 mg. Schedule classification is:
 
@@ -10762,35 +11276,35 @@ D. Schedule V
 **Q25.** A patient brings a recall notice for a specific lot of valsartan. The technician:
 
 A. Discards the notice
-B. Identifies affected stock, quarantines, and follows the notice's return routing
+B. Refunds
 C. Bills the patient
-D. Refunds
+D. Identifies affected stock, quarantines, and follows the notice's return routing
 
 **Q26.** USP <797> requires sterile compounding personnel to undergo media-fill testing at Category 2 cadence of:
 
-A. Every 6 months
+A. Annually
 B. Every 3 months
-C. Annually
+C. Every 6 months
 D. Every month
 
 **Q27.** A pharmacy technician finds a printout of patient PHI in a public hallway. The action is:
 
-A. Discard
-B. Secure for proper disposal; notify pharmacist; assess as potential breach
+A. Secure for proper disposal; notify pharmacist; assess as potential breach
+B. Discard
 C. Take home
 D. Ignore
 
 **Q28.** A patient on amiodarone develops shortness of breath. The pharmacist suspects:
 
-A. Pulmonary toxicity (amiodarone)
+A. Acute infection
 B. Asthma
 C. Allergy
-D. Acute infection
+D. Pulmonary toxicity (amiodarone)
 
 **Q29.** A patient on warfarin is also taking ibuprofen. The DUR alert is:
 
-A. NSAID reduces renal function and bleeding risk synergy
-B. Hyperkalemia
+A. Hyperkalemia
+B. NSAID reduces renal function and bleeding risk synergy
 C. SJS
 D. Hypoglycemia
 
@@ -10803,10 +11317,10 @@ D. Adding another antihistamine
 
 **Q31.** Vincristine fatal IT misadministration is prevented by:
 
-A. Dispensing in a minibag (never syringe)
+A. Triple labeling
 B. Verbal verification
 C. Color-coding
-D. Triple labeling
+D. Dispensing in a minibag (never syringe)
 
 **Q32.** A patient is prescribed Vyvanse 50 mg daily. Schedule classification:
 
@@ -10817,64 +11331,64 @@ D. Non-controlled
 
 **Q33.** USP <800> requires chemo glove changes:
 
-A. Once per shift
-B. Every 30 minutes or immediately if torn/punctured/contaminated
+A. Every 30 minutes or immediately if torn/punctured/contaminated
+B. Once per shift
 C. Every 2 hours
 D. After every patient
 
 **Q34.** A pharmacy compounds isotretinoin under iPLEDGE. The patient must:
 
-A. Be enrolled in iPLEDGE
+A. Avoid pregnancy testing
 B. Show ID only
 C. Bring a written letter
-D. Avoid pregnancy testing
+D. Be enrolled in iPLEDGE
 
 **Q35.** Schedule II e-transfer under 21 CFR § 1306.27:
 
 A. Allows unlimited transfers
-B. Allows one-time e-transfer between EPCS-certified pharmacies at patient request
+B. Is paper only
 C. Allows daily transfers
-D. Is paper only
+D. Allows one-time e-transfer between EPCS-certified pharmacies at patient request
 
 **Q36.** A pharmacy technician witnesses possible Schedule II diversion by a coworker. The action is:
 
 A. Confront the coworker
-B. Report to the pharmacist-in-charge per facility policy
+B. Take the controlled substances
 C. Ignore
-D. Take the controlled substances
+D. Report to the pharmacist-in-charge per facility policy
 
-**Q37.** Hydromorphone (Dilaudid) is approximately how much more potent than morphine?
+**Q37.** A prescription reads "MSO4 4 mg IV q4h prn." The technician's correct action is to:
 
-A. 1×
-B. 5–7×
-C. 50×
-D. 100×
+A. Contact the prescriber — MSO4 is on the Joint Commission Do Not Use list and may mean morphine sulfate or magnesium sulfate
+B. Dispense morphine sulfate as written
+C. Dispense magnesium sulfate
+D. Reject the prescription without contacting the prescriber
 
 **Q38.** Vincristine dispensing under ISMP guidance requires:
 
-A. Minibag preparation; never in a syringe
+A. Color coding only
 B. Triple labels
-C. Color coding only
+C. Minibag preparation; never in a syringe
 D. Verbal verification only
 
 **Q39.** A patient on quetiapine reports significant weight gain. The pharmacist may flag:
 
-A. Atypical antipsychotic metabolic syndrome risk
+A. No concern
 B. Lithium toxicity
 C. SJS
-D. No concern
+D. Atypical antipsychotic metabolic syndrome risk
 
 **Q40.** A patient takes carbamazepine and has Asian ancestry. Before initiation, the pharmacist may consider:
 
-A. HLA-B*1502 screening (SJS BBW)
-B. No screening
+A. No screening
+B. HLA-B*1502 screening (SJS BBW)
 C. Add prophylaxis
 D. Start at high dose
 
 **Q41.** A pharmacy receives a Suboxone film prescription. Dispensing under MAT requires:
 
-A. X-waiver verification of the prescriber
-B. Verification that the prescriber has a current DEA registration; no X-waiver needed (MAT Act eliminated)
+A. Verification that the prescriber has a current DEA registration; no X-waiver needed (MAT Act eliminated)
+B. X-waiver verification of the prescriber
 C. Patient enrollment in REMS
 D. Refusal
 
@@ -10887,9 +11401,9 @@ D. Schedule II
 
 **Q43.** A 70-year-old patient is prescribed glyburide. The pharmacist may flag:
 
-A. Beers list — high hypoglycemia risk in elderly
+A. Hyperkalemia
 B. SJS
-C. Hyperkalemia
+C. Beers list — high hypoglycemia risk in elderly
 D. Bone density
 
 **Q44.** A Class II BSC Type B2 is used:
@@ -10901,15 +11415,15 @@ D. For vaccines
 
 **Q45.** A pharmacy receives a recall notice for a Class I sterile injectable. The first action is:
 
-A. Continue dispensing
-B. Identify affected stock by NDC and lot; quarantine immediately
+A. Identify affected stock by NDC and lot; quarantine immediately
+B. Continue dispensing
 C. Issue refund
 D. Notify DEA
 
 **Q46.** A patient on clopidogrel is asked about omeprazole. The pharmacist may flag:
 
-A. CYP2C19 interaction — reduced clopidogrel activation
-B. Hyperkalemia
+A. Hyperkalemia
+B. CYP2C19 interaction — reduced clopidogrel activation
 C. Hypoglycemia
 D. SJS
 
@@ -10923,8 +11437,8 @@ D. MAOI
 **Q48.** A patient takes Suboxone and presents with an Rx for an opioid for acute pain. The pharmacist may:
 
 A. Dispense both
-B. Flag the combination — review with prescriber for clinical appropriateness
-C. Refuse all opioids
+B. Refuse all opioids
+C. Flag the combination — review with prescriber for clinical appropriateness
 D. Increase Suboxone
 
 **Q49.** A patient asks for an OTC sleep aid. Common OTC options include:
@@ -10936,10 +11450,10 @@ D. Loratadine only
 
 **Q50.** A patient on phenytoin has gingival hyperplasia. The pharmacist explains:
 
-A. A known adverse effect of phenytoin
+A. No relation
 B. Allergy
 C. Cancer
-D. No relation
+D. A known adverse effect of phenytoin
 
 **Q51.** A 30-mL bottle of OTC acetaminophen oral suspension contains 160 mg/5 mL. A 5-mL teaspoon dose contains:
 
@@ -10965,36 +11479,36 @@ D. Non-controlled
 **Q54.** A pharmacy receives an oncology biologic recall. The pharmacist:
 
 A. Discards
-B. Identifies stock, quarantines, follows USP <800> handling for hazardous drug return
+B. Bills insurance
 C. Notifies the patient
-D. Bills insurance
+D. Identifies stock, quarantines, follows USP <800> handling for hazardous drug return
 
 **Q55.** A patient asks about taking ibuprofen with warfarin. The pharmacist:
 
 A. Recommends ibuprofen
-B. Flags significant bleeding risk and suggests acetaminophen instead
+B. Refuses to discuss
 C. Adds aspirin
-D. Refuses to discuss
+D. Flags significant bleeding risk and suggests acetaminophen instead
 
 **Q56.** A patient on sertraline starts tramadol. The pharmacist:
 
-A. Flags serotonin syndrome risk
-B. Discontinues sertraline
+A. Discontinues sertraline
+B. Flags serotonin syndrome risk
 C. No concern
 D. Adds linezolid
 
 **Q57.** A patient on metoprolol succinate is dispensed metoprolol tartrate by mistake. The technician:
 
 A. Continues dispensing
-B. Notifies the pharmacist; the drugs are not interchangeable
+B. Discards
 C. Substitutes a different beta-blocker
-D. Discards
+D. Notifies the pharmacist; the drugs are not interchangeable
 
 **Q58.** A patient on a NIOSH Table 1 oral chemotherapy fills at retail. USP <800> handling:
 
 A. Not required for oral
-B. Required even for oral chemotherapy
-C. Optional
+B. Optional
+C. Required even for oral chemotherapy
 D. Required only for IV
 
 **Q59.** A patient is dispensed Suboxone film. SL administration:
@@ -11013,56 +11527,66 @@ D. Add aspirin
 
 <div class="pagebreak"></div>
 
-### Test 5 — Answer Key (Q11–Q60)
+### Test 5 — Answer Key (Q1–Q60)
 
+**Q1: D** — Metformin is held around IV iodinated contrast with renal function rechecked before restarting, because of lactic acidosis risk. (See 2.2)
+**Q2: C** — 1 teaspoon = 5 mL; 5 mL × 3 doses × 10 days = 150 mL. (See 4.2, 6.1)
+**Q3: C** — Opioids combined with benzodiazepines carry a boxed warning for respiratory depression and death; the combination is flagged to the pharmacist. (See 2.4, 2.5)
+**Q4: B** — The first bench action on any recall is to identify affected stock by NDC and lot and quarantine it in a labeled "DO NOT DISPENSE" bin. (See 4.7, 5.4)
+**Q5: C** — Category 2, aseptically processed, sterility test passed: 30 days room temperature, 45 days refrigerated, 60 days frozen. (See 3.4)
+**Q6: B** — A missing sealed bottle with no dispensing record is a significant loss, reported to the local DEA field office on Form 106. (See 5.2)
+**Q7: B** — Under CARA 2016 the balance is dispensed at the same pharmacy within 30 days of the original prescription date. (See 5.1, 5.2)
+**Q8: C** — Ritonavir in Paxlovid inhibits CYP3A4 and raises simvastatin levels; the statin is usually held or switched for the course. (See 2.6, 2.8)
+**Q9: C** — A sulfa allergy against sulfamethoxazole/trimethoprim is a true drug-allergy DUR match and is routed to the pharmacist. (See 2.6, 4.5)
+**Q10: B** — Concentrated KCl is high-alert; follow the facility spill response — PPE, contain, deactivate, decontaminate — then document and report. (See 3.1, 3.5)
 **Q11: B** — Hold 48 hr; check renal. (See 2.2)
 **Q12: B** — Minibag only; intrathecal-route prevention. (See 2.7, 3.1)
-**Q13: B** — Notify; discrepancy; quarantine; document. (See 5.2)
+**Q13: A** — Notify; discrepancy; quarantine; document. (See 5.2)
 **Q14: C** — 45 days refrigerated. (See 3.4)
-**Q15: C** — Category 3 viable air sampling monthly. (See 3.4)
-**Q16: A** — Azithromycin macrolide CYP3A4 inhibition. (See 2.6)
-**Q17: B** — Vincristine intrathecal is fatal. (See 2.7, 3.1)
-**Q18: B** — IDC = independent verification + comparison. (See 3.3)
-**Q19: A** — Significant for simvastatin/lovastatin; minimal for atorva/rosuva. (See 2.1, 2.8)
-**Q20: A** — iPLEDGE for isotretinoin. (See 2.7, 5.6)
+**Q15: A** — Category 3 viable air sampling monthly. (See 3.4)
+**Q16: C** — Azithromycin macrolide CYP3A4 inhibition. (See 2.6)
+**Q17: D** — Vincristine intrathecal is fatal. (See 2.7, 3.1)
+**Q18: C** — IDC = independent verification + comparison. (See 3.3)
+**Q19: D** — Significant for simvastatin/lovastatin; minimal for atorva/rosuva. (See 2.1, 2.8)
+**Q20: C** — iPLEDGE for isotretinoin. (See 2.7, 5.6)
 **Q21: C** — 22 lb = 10 kg; 10 × 15 = 150 mg. (See 6.2)
-**Q22: A** — Paxlovid CYP3A4 interactions extensive. (See 2.6)
+**Q22: D** — Paxlovid CYP3A4 interactions extensive. (See 2.6)
 **Q23: B** — Oxycodone Schedule II. (See 2.5, 5.1)
 **Q24: B** — Tylenol with codeine #3 is Schedule III. (See 2.5, 5.1)
-**Q25: B** — Identify, quarantine, follow notice routing. (See 5.4, 4.7)
-**Q26: A** — Category 2 media-fill every 6 months. (See 3.4)
-**Q27: B** — Secure, notify, breach assessment. (See 5.5)
-**Q28: A** — Amiodarone pulmonary fibrosis/toxicity. (See 2.1)
-**Q29: A** — NSAID + warfarin: bleeding + renal. (See 2.1, 2.5)
+**Q25: D** — Identify, quarantine, follow notice routing. (See 5.4, 4.7)
+**Q26: C** — Category 2 media-fill every 6 months. (See 3.4)
+**Q27: A** — Secure, notify, breach assessment. (See 5.5)
+**Q28: D** — Amiodarone pulmonary fibrosis/toxicity. (See 2.1)
+**Q29: B** — NSAID + warfarin: bleeding + renal. (See 2.1, 2.5)
 **Q30: B** — Diphenhydramine Beers; review safer alternatives. (See 2.4, 2.8)
-**Q31: A** — Minibag only. (See 2.7, 3.1)
+**Q31: D** — Minibag only. (See 2.7, 3.1)
 **Q32: A** — Vyvanse Schedule II. (See 2.4)
-**Q33: B** — Every 30 minutes. (See 3.5)
-**Q34: A** — iPLEDGE enrollment required. (See 2.7, 5.6)
-**Q35: B** — One-time e-transfer between EPCS pharmacies. (See 5.1)
-**Q36: B** — Report to pharmacist-in-charge per facility policy. (See 5.2)
-**Q37: B** — Hydromorphone 5–7× more potent than morphine. (See 2.5)
-**Q38: A** — Minibag preparation; never syringe. (See 2.7, 3.1)
-**Q39: A** — Atypical antipsychotic metabolic syndrome. (See 2.4)
-**Q40: A** — HLA-B*1502 screening for SJS. (See 2.4)
-**Q41: B** — DEA registration verified; no X-waiver since MAT Act. (See 5.6, 2.4)
+**Q33: A** — Every 30 minutes. (See 3.5)
+**Q34: D** — iPLEDGE enrollment required. (See 2.7, 5.6)
+**Q35: D** — One-time e-transfer between EPCS pharmacies. (See 5.1)
+**Q36: D** — Report to pharmacist-in-charge per facility policy. (See 5.2)
+**Q37: A** — MS, MSO4, and MgSO4 are all on the Do Not Use list because morphine sulfate and magnesium sulfate are confused; clarify in full drug names before dispensing. (See 4.2, 3.2)
+**Q38: C** — Minibag preparation; never syringe. (See 2.7, 3.1)
+**Q39: D** — Atypical antipsychotic metabolic syndrome. (See 2.4)
+**Q40: B** — HLA-B*1502 screening for SJS. (See 2.4)
+**Q41: A** — DEA registration verified; no X-waiver since MAT Act. (See 5.6, 2.4)
 **Q42: A** — KCl removed from patient care units per ISMP. (See 3.1)
-**Q43: A** — Glyburide Beers list — elderly hypoglycemia. (See 2.2)
+**Q43: C** — Glyburide Beers list — elderly hypoglycemia. (See 2.2)
 **Q44: B** — Class II Type B2 BSC for volatile HDs. (See 3.5)
-**Q45: B** — Identify, quarantine. (See 5.4)
-**Q46: A** — Omeprazole CYP2C19 → reduced clopidogrel. (See 2.3)
+**Q45: A** — Identify, quarantine. (See 5.4)
+**Q46: B** — Omeprazole CYP2C19 → reduced clopidogrel. (See 2.3)
 **Q47: A** — Lexapro = SSRI. (See 2.4)
-**Q48: B** — Flag and review with prescriber. (See 2.4, 2.5)
+**Q48: C** — Flag and review with prescriber. (See 2.4, 2.5)
 **Q49: A** — Diphenhydramine, doxylamine, melatonin. (See 2.4, 2.8)
-**Q50: A** — Phenytoin gingival hyperplasia is known. (See 2.4)
+**Q50: D** — Phenytoin gingival hyperplasia is known. (See 2.4)
 **Q51: A** — 160 mg per 5 mL. (See 6.2)
 **Q52: A** — Benzodiazepine sedation; review. (See 2.4)
 **Q53: A** — Lisdexamfetamine Schedule II. (See 2.4)
-**Q54: B** — USP <800> handling for hazardous return. (See 2.7, 3.5)
-**Q55: B** — Significant bleeding risk; suggest acetaminophen. (See 2.1, 2.5)
-**Q56: A** — Sertraline + tramadol = serotonin syndrome. (See 2.4, 2.5)
-**Q57: B** — Not interchangeable; notify pharmacist. (See 2.1)
-**Q58: B** — Oral chemo still requires USP <800> handling. (See 2.7, 3.5)
+**Q54: D** — USP <800> handling for hazardous return. (See 2.7, 3.5)
+**Q55: D** — Significant bleeding risk; suggest acetaminophen. (See 2.1, 2.5)
+**Q56: B** — Sertraline + tramadol = serotonin syndrome. (See 2.4, 2.5)
+**Q57: D** — Not interchangeable; notify pharmacist. (See 2.1)
+**Q58: C** — Oral chemo still requires USP <800> handling. (See 2.7, 3.5)
 **Q59: A** — SL = under tongue, allow to dissolve. (See 2.4, 2.5)
 **Q60: B** — INR 5.2 = high bleeding risk; route to pharmacist. (See 2.1)
 
@@ -11075,14 +11599,14 @@ D. Add aspirin
 **A11.** A patient is dispensed Toprol XL 50 mg. Substituting with metoprolol tartrate 50 mg IR is:
 
 A. Acceptable (same drug)
-B. NOT acceptable — different release profile; requires pharmacist approval
-C. Standard practice
+B. Standard practice
+C. NOT acceptable — different release profile; requires pharmacist approval
 D. Required
 
 **A12.** A patient on aspirin asks about adding clopidogrel. The pharmacist may flag:
 
-A. Combined antiplatelet bleeding risk
-B. Hyperkalemia
+A. Hyperkalemia
+B. Combined antiplatelet bleeding risk
 C. SJS
 D. Hypoglycemia
 
@@ -11095,15 +11619,15 @@ D. Hypothermia
 
 **A14.** A patient takes metoprolol and is prescribed verapamil. The pharmacist may flag:
 
-A. Beta-blocker + non-DHP CCB = bradycardia, hypotension
+A. Hypoglycemia
 B. Hyperkalemia
 C. SJS
-D. Hypoglycemia
+D. Beta-blocker + non-DHP CCB = bradycardia, hypotension
 
 **A15.** A pediatric patient is prescribed amoxicillin 500 mg/5 mL suspension. After reconstitution, storage is:
 
-A. Room temperature
-B. Refrigerator
+A. Refrigerator
+B. Room temperature
 C. Freezer
 D. Body temperature
 
@@ -11116,64 +11640,64 @@ D. Refuses
 
 **A17.** A patient is dispensed amiodarone. The pharmacist notes long-term toxicities:
 
-A. Thyroid, lung, liver, corneal, skin
+A. Hyperkalemia
 B. Renal only
-C. Hyperkalemia
+C. Thyroid, lung, liver, corneal, skin
 D. No toxicity
 
 **A18.** A pediatric patient (age 6) is prescribed doxycycline for Lyme disease. The pharmacist:
 
 A. Dispenses freely
-B. Verifies the prescription — doxycycline is contraindicated <8 years for tooth-staining concerns (some current guidelines allow short courses for Lyme; verify)
+B. Refuses
 C. Substitutes amoxicillin
-D. Refuses
+D. Verifies the prescription — doxycycline is contraindicated <8 years for tooth-staining concerns (some current guidelines allow short courses for Lyme; verify)
 
 **A19.** A patient on warfarin takes a 2-week course of metronidazole. The pharmacist:
 
-A. Flags increased INR — bleeding risk; close monitoring
+A. Recommends alcohol
 B. No interaction
-C. Recommends alcohol
+C. Flags increased INR — bleeding risk; close monitoring
 D. Hyperkalemia
 
 **A20.** A patient on simvastatin 40 mg drinks grapefruit juice daily. The pharmacist:
 
-A. Recommends discontinuing grapefruit (CYP3A4 inhibition increases simvastatin → myopathy)
+A. Doubles statin
 B. No concern
-C. Doubles statin
+C. Recommends discontinuing grapefruit (CYP3A4 inhibition increases simvastatin → myopathy)
 D. Substitutes pravastatin (less CYP3A4 affected)
 
 **A21.** HumaLOG and HumuLIN R differ in:
 
-A. Onset and duration (lispro rapid vs regular short)
-B. Drug class
+A. Drug class
+B. Onset and duration (lispro rapid vs regular short)
 C. Administration route
 D. Cost only
 
 **A22.** A patient asks for "Zantac." The pharmacist explains the current product:
 
-A. Contains famotidine (ranitidine withdrawn April 2020 for NDMA contamination)
+A. Is OTC aspirin
 B. Contains ranitidine
 C. Is OTC simvastatin
-D. Is OTC aspirin
+D. Contains famotidine (ranitidine withdrawn April 2020 for NDMA contamination)
 
 **A23.** A patient on Paxlovid takes tamoxifen. The pharmacist may flag:
 
-A. CYP3A4 interactions (paxlovid contains ritonavir)
+A. Hyperkalemia
 B. No interaction
-C. Hyperkalemia
+C. CYP3A4 interactions (paxlovid contains ritonavir)
 D. SJS
 
 **A24.** Hydralazine and hydroxyzine LASA pair: hydralazine is:
 
-A. Antihypertensive
+A. NSAID
 B. Antihistamine
 C. Antibiotic
-D. NSAID
+D. Antihypertensive
 
 **A25.** Clonidine and clonazepam LASA pair: clonazepam is:
 
-A. Alpha-2 agonist
-B. Benzodiazepine
+A. Benzodiazepine
+B. Alpha-2 agonist
 C. ARB
 D. Statin
 
@@ -11187,8 +11711,8 @@ D. Statin
 **A27.** Bupropion and buspirone LASA pair: buspirone is:
 
 A. Antidepressant
-B. Anxiolytic
-C. Antibiotic
+B. Antibiotic
+C. Anxiolytic
 D. Antihistamine
 
 **A28.** A patient is prescribed amitriptyline 25 mg at bedtime. The class is:
@@ -11214,16 +11738,16 @@ D. Substitutes IV vancomycin
 
 **A31.** A patient on warfarin starts azithromycin. The pharmacist may flag:
 
-A. Macrolide CYP3A4 inhibition → ↑ INR → bleeding
+A. Hyperkalemia
 B. No interaction
-C. Hyperkalemia
+C. Macrolide CYP3A4 inhibition → ↑ INR → bleeding
 D. Hypoglycemia
 
 **A32.** A patient with sulfa allergy is prescribed Bactrim for UTI. The pharmacist:
 
-A. Routes to pharmacist — drug-allergy match
+A. Doubles the dose
 B. Dispenses freely
-C. Doubles the dose
+C. Routes to pharmacist — drug-allergy match
 D. Refuses
 
 **A33.** A patient is dispensed insulin lispro (HumaLOG). HumuLIN R contains:
@@ -11235,15 +11759,15 @@ D. Glargine
 
 **A34.** Vincristine in a 1-mg vial is mistakenly drawn into a syringe. The pharmacist:
 
-A. Dispenses
-B. Returns it; vincristine must be in a minibag (intrathecal-route prevention)
+A. Returns it; vincristine must be in a minibag (intrathecal-route prevention)
+B. Dispenses
 C. Verbal warning
 D. Adds a label only
 
 **A35.** A patient on alprazolam asks about taking it with hydrocodone for pain. The pharmacist:
 
-A. Flags BBW for opioid + benzodiazepine
-B. Recommends
+A. Recommends
+B. Flags BBW for opioid + benzodiazepine
 C. Doubles alprazolam
 D. Has no concern
 
@@ -11257,16 +11781,16 @@ D. Protamine
 **A37.** A patient on warfarin takes 600 mg ibuprofen daily for arthritis. The pharmacist:
 
 A. No concern
-B. Flags bleeding risk and renal compromise; suggests acetaminophen alternative
-C. Doubles warfarin
+B. Doubles warfarin
+C. Flags bleeding risk and renal compromise; suggests acetaminophen alternative
 D. Substitutes aspirin
 
 **A38.** A patient on quetiapine reports prolonged QT. The pharmacist may flag:
 
-A. Atypical antipsychotic QT prolongation risk
+A. SJS
 B. No concern
 C. Hyperkalemia
-D. SJS
+D. Atypical antipsychotic QT prolongation risk
 
 **A39.** A patient on Suboxone is also prescribed alprazolam by another prescriber. The pharmacist:
 
@@ -11277,45 +11801,55 @@ D. Dispenses both without consultation
 
 **A40.** A patient with HIV starts Paxlovid for COVID-19. The pharmacist:
 
-A. Reviews CYP3A4 interactions extensively across all HIV/COVID medications
-B. Dispenses without review
+A. Dispenses without review
+B. Reviews CYP3A4 interactions extensively across all HIV/COVID medications
 C. Discontinues HIV therapy
 D. Substitutes aspirin
 
 <div class="pagebreak"></div>
 
-### Drill Kit A — Answer Key (A11–A40)
+### Drill Kit A — Answer Key (A1–A40)
 
-**A11: B** — Not interchangeable; requires pharmacist approval. (See 2.1)
-**A12: A** — Combined antiplatelet bleeding risk. (See 2.1)
+**A1: A** — Atorvastatin is an HMG-CoA reductase inhibitor (statin). (See 2.1)
+**A2: D** — Insulin glargine is long-acting, with a duration of 24+ hours. (See 2.2)
+**A3: A** — Sulfamethoxazole/trimethoprim potentiates warfarin, raising INR and bleeding risk. (See 2.1, 2.6)
+**A4: D** — Linezolid has MAOI properties; combined with sertraline it creates serotonin syndrome risk. (See 2.4, 2.6)
+**A5: C** — Succinate is the extended-release form dosed once daily; tartrate is immediate-release dosed twice daily. Not interchangeable. (See 2.1)
+**A6: D** — Oral chemotherapy is still a hazardous drug under USP <800>; handling requirements apply even at retail. (See 2.7, 3.5)
+**A7: D** — Vincristine is fatal intrathecally; ISMP requires it be dispensed in a minibag, never a syringe. (See 2.7, 3.2)
+**A8: B** — Celebrex is celecoxib, an NSAID; Celexa is citalopram, an SSRI. Verify before dispensing. (See 3.2)
+**A9: D** — Toprol XL is metoprolol succinate ER; substituting tartrate changes the release profile. (See 2.1)
+**A10: B** — Omeprazole inhibits CYP2C19, which clopidogrel requires for activation, so the pair is flagged for reduced antiplatelet effect. (See 2.1, 2.3)
+**A11: C** — Not interchangeable; requires pharmacist approval. (See 2.1)
+**A12: B** — Combined antiplatelet bleeding risk. (See 2.1)
 **A13: A** — Sulfonylurea Beers concern. (See 2.2)
-**A14: A** — Beta-blocker + non-DHP CCB = bradycardia, hypotension. (See 2.1)
-**A15: B** — Amoxicillin suspension refrigerated. (See 2.6)
+**A14: D** — Beta-blocker + non-DHP CCB = bradycardia, hypotension. (See 2.1)
+**A15: A** — Amoxicillin suspension refrigerated. (See 2.6)
 **A16: B** — Bactrim potentiates warfarin. (See 2.6)
-**A17: A** — Amiodarone multi-organ tox. (See 2.1)
-**A18: B** — Verify Rx; doxycycline classically contraindicated <8 y. (See 2.6)
-**A19: A** — Metronidazole + warfarin = ↑ INR. (See 2.6)
-**A20: A** — Discontinue grapefruit with simvastatin. (See 2.1, 2.8)
-**A21: A** — Lispro rapid; regular short-acting. (See 2.2)
-**A22: A** — "Zantac" now contains famotidine. (See 2.3)
-**A23: A** — Paxlovid CYP3A4 interactions. (See 2.6, 2.7)
-**A24: A** — Hydralazine = antihypertensive. (See 3.2, 2.1)
-**A25: B** — Clonazepam = benzodiazepine. (See 3.2, 2.4)
+**A17: C** — Amiodarone multi-organ tox. (See 2.1)
+**A18: D** — Verify Rx; doxycycline classically contraindicated <8 y. (See 2.6)
+**A19: C** — Metronidazole + warfarin = ↑ INR. (See 2.6)
+**A20: C** — Discontinue grapefruit with simvastatin. (See 2.1, 2.8)
+**A21: B** — Lispro rapid; regular short-acting. (See 2.2)
+**A22: D** — "Zantac" now contains famotidine. (See 2.3)
+**A23: C** — Paxlovid CYP3A4 interactions. (See 2.6, 2.7)
+**A24: D** — Hydralazine = antihypertensive. (See 3.2, 2.1)
+**A25: A** — Clonazepam = benzodiazepine. (See 3.2, 2.4)
 **A26: B** — Metronidazole = antibiotic/antiprotozoal. (See 3.2, 2.6)
-**A27: B** — Buspirone = anxiolytic. (See 3.2, 2.4)
+**A27: C** — Buspirone = anxiolytic. (See 3.2, 2.4)
 **A28: B** — Amitriptyline = TCA. (See 2.4)
 **A29: A** — Linezolid + SSRI = serotonin syndrome. (See 2.6)
 **A30: A** — Verify CrCl > 30. (See 2.6, 4.6)
-**A31: A** — Azithromycin CYP3A4 → ↑ INR. (See 2.6, 2.1)
-**A32: A** — Sulfa allergy match → route to pharmacist. (See 2.6)
+**A31: C** — Azithromycin CYP3A4 → ↑ INR. (See 2.6, 2.1)
+**A32: C** — Sulfa allergy match → route to pharmacist. (See 2.6)
 **A33: B** — HumuLIN R = regular short-acting. (See 2.2)
-**A34: B** — Minibag only for vincristine. (See 2.7, 3.1)
-**A35: A** — Opioid + benzo BBW. (See 2.4, 2.5)
+**A34: A** — Minibag only for vincristine. (See 2.7, 3.1)
+**A35: B** — Opioid + benzo BBW. (See 2.4, 2.5)
 **A36: A** — NAC for acetaminophen overdose. (See 2.5)
-**A37: B** — NSAID + warfarin = bleeding + renal; substitute acetaminophen. (See 2.1, 2.5)
-**A38: A** — Atypical antipsychotic QT risk. (See 2.4)
+**A37: C** — NSAID + warfarin = bleeding + renal; substitute acetaminophen. (See 2.1, 2.5)
+**A38: D** — Atypical antipsychotic QT risk. (See 2.4)
 **A39: A** — Opioid + benzo BBW. (See 2.4, 2.5)
-**A40: A** — Paxlovid CYP3A4 storm with HIV regimens; review extensively. (See 2.6)
+**A40: B** — Paxlovid CYP3A4 storm with HIV regimens; review extensively. (See 2.6)
 
 <div class="pagebreak"></div>
 
@@ -11326,9 +11860,9 @@ D. Substitutes aspirin
 **B11.** DSCSA Title II was enacted as part of:
 
 A. ACA
-B. DQSA (Drug Quality and Security Act, 2013)
+B. FDASIA
 C. 21st Century Cures
-D. FDASIA
+D. DQSA (Drug Quality and Security Act, 2013)
 
 **B12.** The DSCSA T3 information includes:
 
@@ -11339,17 +11873,17 @@ D. Transaction Item, Handler, Site
 
 **B13.** Suspect product is verified by contacting:
 
-A. The previous trading partner
+A. The DEA
 B. The patient
 C. The state board
-D. The DEA
+D. The previous trading partner
 
 **B14.** Authorized Trading Partners under DSCSA include:
 
-A. FDA-registered manufacturers, state-licensed wholesalers, FDA-registered repackagers
+A. Patient resale
 B. Any vendor
 C. Online auctions
-D. Patient resale
+D. FDA-registered manufacturers, state-licensed wholesalers, FDA-registered repackagers
 
 **B15.** A pharmacy with ≤25 FTE licensed pharmacists/qualified technicians is exempt from § 582(g)(1) through:
 
@@ -11361,8 +11895,8 @@ D. November 27, 2030
 **B16.** Illegitimate product is reported via:
 
 A. DEA Form 106
-B. FDA Form 3500
-C. FDA Form 3911 within 24 hours
+B. FDA Form 3911 within 24 hours
+C. FDA Form 3500
 D. State board
 
 **B17.** DSCSA records are retained for:
@@ -11389,9 +11923,9 @@ D. After the next inventory
 **B20.** A pharmacy receives a shipment with a damaged tamper-evident seal. The action is:
 
 A. Accept and shelf
-B. Quarantine; investigate as suspect product
+B. Discard
 C. Continue dispensing
-D. Discard
+D. Quarantine; investigate as suspect product
 
 **B21.** The DSCSA was enacted in:
 
@@ -11402,9 +11936,9 @@ D. 2020
 
 **B22.** Pharmacy returns to wholesalers under DSCSA must include:
 
-A. T3 information for the return
+A. Only the prescription
 B. No documentation
-C. Only the prescription
+C. T3 information for the return
 D. Patient information
 
 **B23.** DSCSA's full enforcement of interoperable electronic traceability reached operational status in:
@@ -11416,9 +11950,9 @@ D. November 2030
 
 **B24.** A pharmacy receiving prescription drugs from an unlicensed source violates:
 
-A. CSA
+A. DSCSA Authorized Trading Partner rule
 B. HIPAA
-C. DSCSA Authorized Trading Partner rule
+C. CSA
 D. OSHA
 
 **B25.** Pharmacy DSCSA recordkeeping retention is shorter than which federal recordkeeping?
@@ -11444,9 +11978,9 @@ D. Fundraising without authorization
 
 **B28.** A patient's request to receive only paper records is:
 
-A. A right to request confidential communications
+A. Optional
 B. Refused
-C. Optional
+C. A right to request confidential communications
 D. Limited to specific cases
 
 **B29.** Patient PHI access must be provided within:
@@ -11458,10 +11992,10 @@ D. 6 months
 
 **B30.** A breach affecting fewer than 500 individuals must be reported to HHS:
 
-A. Annually
+A. Never
 B. Within 60 days
 C. Monthly
-D. Never
+D. Annually
 
 **B31.** HIPAA criminal penalties for intent to sell PHI can reach:
 
@@ -11472,22 +12006,22 @@ D. $250,000 and 10 years imprisonment
 
 **B32.** PHI de-identification removes all 18 identifiers including:
 
-A. Names, dates, geographic codes, biometric IDs, etc.
+A. Only addresses
 B. Only names
-C. Only addresses
+C. Names, dates, geographic codes, biometric IDs, etc.
 D. Only insurance info
 
 **B33.** "Minimum necessary" applies to:
 
-A. All PHI uses except patient access to own PHI, provider-to-provider treatment, and certain authorized disclosures
-B. None
+A. None
+B. All PHI uses except patient access to own PHI, provider-to-provider treatment, and certain authorized disclosures
 C. Marketing only
 D. Research only
 
 **B34.** A pharmacy fax containing PHI is misdirected. The action is:
 
-A. Ignore
-B. Treat as potential breach; document; perform breach assessment
+A. Treat as potential breach; document; perform breach assessment
+B. Ignore
 C. Continue
 D. Discard the original
 
@@ -11514,10 +12048,10 @@ D. CARES 2020
 
 **B38.** A patient on isotretinoin must be enrolled in:
 
-A. iPLEDGE REMS
+A. No REMS
 B. REVLIMID REMS
 C. Mifepristone REMS
-D. No REMS
+D. iPLEDGE REMS
 
 **B39.** Clozapine REMS was:
 
@@ -11528,45 +12062,55 @@ D. Expanded in 2025
 
 **B40.** A Class I recall requires:
 
-A. Patient notification per the recall notice
-B. Shelf-level removal only
+A. Shelf-level removal only
+B. Patient notification per the recall notice
 C. No action
 D. Federal hearing
 
 <div class="pagebreak"></div>
 
-### Drill Kit B — Answer Key (B11–B40)
+### Drill Kit B — Answer Key (B1–B40)
 
-**B11: B** — DSCSA = Title II of DQSA 2013. (See 5.3)
+**B1: C** — The Controlled Substances Act was enacted in 1970. (See 5.1)
+**B2: B** — Methadone is Schedule II; for opioid use disorder it is dispensed only through licensed opioid treatment programs. (See 2.4, 5.1)
+**B3: B** — Buprenorphine is Schedule III; the MAT Act of 2022 eliminated the X-waiver requirement. (See 2.4, 5.1)
+**B4: C** — Tramadol was federally scheduled in 2014 as Schedule IV. (See 2.5, 5.1)
+**B5: D** — DSCSA is Title II of the Drug Quality and Security Act of 2013. (See 5.3)
+**B6: A** — The T3 is Transaction Information, Transaction History, and Transaction Statement. (See 5.3)
+**B7: D** — Confirmed illegitimate product is reported on FDA Form 3911 within 24 hours. (See 5.3, 5.4)
+**B8: A** — Class I means a reasonable probability of serious adverse health consequences or death. (See 5.4)
+**B9: B** — HIPAA was enacted in 1996. (See 5.5)
+**B10: D** — Treatment, payment, and healthcare operations. (See 5.5)
+**B11: D** — DSCSA = Title II of DQSA 2013. (See 5.3)
 **B12: A** — Transaction Information, History, Statement. (See 5.3)
-**B13: A** — Verify with previous trading partner. (See 5.3)
-**B14: A** — Authorized Trading Partners: manufacturer/wholesaler/repackager. (See 5.3)
+**B13: D** — Verify with previous trading partner. (See 5.3)
+**B14: D** — Authorized Trading Partners: manufacturer/wholesaler/repackager. (See 5.3)
 **B15: C** — Small-dispenser exemption through Nov 27, 2026. (See 5.3)
-**B16: C** — FDA Form 3911 within 24 hours. (See 5.3, 5.4)
+**B16: B** — FDA Form 3911 within 24 hours. (See 5.3, 5.4)
 **B17: C** — 6 years. (See 5.3)
 **B18: C** — Both human-readable and 2D machine-readable. (See 5.3)
 **B19: A** — Promptly. (See 5.3)
-**B20: B** — Quarantine; suspect product. (See 5.3)
+**B20: D** — Quarantine; suspect product. (See 5.3)
 **B21: C** — DSCSA 2013. (See 5.3)
-**B22: A** — Returns include T3. (See 5.3)
+**B22: C** — Returns include T3. (See 5.3)
 **B23: B** — November 2023 milestone. (See 5.3)
-**B24: C** — DSCSA Authorized Trading Partner rule. (See 5.3)
+**B24: A** — DSCSA Authorized Trading Partner rule. (See 5.3)
 **B25: A** — DSCSA 6 years longer than DEA 2 years. (See 5.3, 5.2)
 **B26: B** — HIPAA enacted 1996; Privacy Rule compliance 2003. (See 5.5)
 **B27: A** — TPO disclosures. (See 5.5)
-**B28: A** — Confidential-communications right. (See 5.5)
+**B28: C** — Confidential-communications right. (See 5.5)
 **B29: A** — 30 days; one 30-day extension. (See 5.5)
-**B30: A** — < 500 reported annually. (See 5.5)
+**B30: D** — < 500 reported annually. (See 5.5)
 **B31: D** — $250,000 and 10 years for intent to sell. (See 5.5)
-**B32: A** — 18 identifiers removed. (See 5.5)
-**B33: A** — Applies to most disclosures with named exceptions. (See 5.5)
-**B34: B** — Treat as potential breach. (See 5.5)
+**B32: C** — 18 identifiers removed. (See 5.5)
+**B33: B** — Applies to most disclosures with named exceptions. (See 5.5)
+**B34: A** — Treat as potential breach. (See 5.5)
 **B35: A** — Covered entity AND HHS OCR. (See 5.5)
 **B36: B** — OBRA-90 = 1990. (See 5.6, 4.1)
 **B37: C** — REMS = FDAAA 2007 § 505-1. (See 5.6)
-**B38: A** — iPLEDGE for isotretinoin. (See 5.6, 2.7)
+**B38: D** — iPLEDGE for isotretinoin. (See 5.6, 2.7)
 **B39: B** — Removed June 13, 2025. (See 5.6, 2.4)
-**B40: A** — Class I = patient notification per recall notice. (See 5.4)
+**B40: B** — Class I = patient notification per recall notice. (See 5.4)
 
 <div class="pagebreak"></div>
 
@@ -12218,11 +12762,5 @@ This list applies to handwritten orders, free-text computer entry, and pre-print
 | **TPO** | Treatment, Payment, Operations (HIPAA) |
 | **UFH** | Unfractionated Heparin |
 | **USP** | United States Pharmacopeia |
-
-<div class="pagebreak"></div>
-
-## Index
-
-*(Auto-generated at typeset; placeholder.)*
 
 <div class="pagebreak"></div>

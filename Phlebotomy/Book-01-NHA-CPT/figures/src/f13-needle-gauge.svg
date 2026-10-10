@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 468 230" width="468pt" height="230pt" font-family="'Liberation Sans', Arial, Helvetica, sans-serif">
+  <!-- F13. Needle gauge compared with outer diameter drawn to scale: a higher gauge number means a thinner needle, with typical uses. Original drawing
+       Credit line: original illustration by the author. See figures/SOURCES.md. -->
+  <rect x="0" y="0" width="468" height="230" fill="#ffffff"/>
+  <text x="6.0" y="14.0" font-size="8.5" font-weight="bold" fill="#1a1a1a" text-anchor="start">Outer diameter, drawn to the same scale</text>
+  <text x="462.0" y="14.0" font-size="8.5" font-weight="bold" fill="#1d4e89" text-anchor="end">Higher gauge number = thinner needle</text>
+  <circle cx="44.0" cy="60" r="28.1" fill="#9aa3ab" stroke="#3c4650" stroke-width="0.8"/>
+  <text x="44.0" y="104.0" font-size="10" font-weight="bold" fill="#1a1a1a" text-anchor="middle">16 G</text>
+  <text x="44.0" y="116.0" font-size="7.5" fill="#4a4a4a" text-anchor="middle">1.65 mm</text>
+  <text x="44.0" y="132.0" font-size="7.5" fill="#1a1a1a" text-anchor="middle">Blood donation</text>
+  <circle cx="120.0" cy="60" r="21.6" fill="#9aa3ab" stroke="#3c4650" stroke-width="0.8"/>
+  <text x="120.0" y="104.0" font-size="10" font-weight="bold" fill="#1a1a1a" text-anchor="middle">18 G</text>
+  <text x="120.0" y="116.0" font-size="7.5" fill="#4a4a4a" text-anchor="middle">1.27 mm</text>
+  <text x="120.0" y="132.0" font-size="7.5" fill="#1a1a1a" text-anchor="middle">Blood donation</text>
+  <circle cx="196.0" cy="60" r="13.9" fill="#9aa3ab" stroke="#3c4650" stroke-width="0.8"/>
+  <text x="196.0" y="104.0" font-size="10" font-weight="bold" fill="#1a1a1a" text-anchor="middle">21 G</text>
+  <text x="196.0" y="116.0" font-size="7.5" fill="#4a4a4a" text-anchor="middle">0.82 mm</text>
+  <text x="196.0" y="132.0" font-size="7.5" fill="#1a1a1a" text-anchor="middle">Routine adult draw</text>
+  <circle cx="272.0" cy="60" r="12.2" fill="#9aa3ab" stroke="#3c4650" stroke-width="0.8"/>
+  <text x="272.0" y="104.0" font-size="10" font-weight="bold" fill="#1a1a1a" text-anchor="middle">22 G</text>
+  <text x="272.0" y="116.0" font-size="7.5" fill="#4a4a4a" text-anchor="middle">0.72 mm</text>
+  <text x="272.0" y="132.0" font-size="7.5" fill="#1a1a1a" text-anchor="middle">Adults; also smaller</text>
+  <text x="272.0" y="141.2" font-size="7.5" fill="#1a1a1a" text-anchor="middle">veins</text>
+  <circle cx="348.0" cy="60" r="10.9" fill="#9aa3ab" stroke="#3c4650" stroke-width="0.8"/>
+  <text x="348.0" y="104.0" font-size="10" font-weight="bold" fill="#1a1a1a" text-anchor="middle">23 G</text>
+  <text x="348.0" y="116.0" font-size="7.5" fill="#4a4a4a" text-anchor="middle">0.64 mm</text>
+  <text x="348.0" y="132.0" font-size="7.5" fill="#1a1a1a" text-anchor="middle">Winged set: small or</text>
+  <text x="348.0" y="141.2" font-size="7.5" fill="#1a1a1a" text-anchor="middle">fragile veins,</text>
+  <text x="348.0" y="150.4" font-size="7.5" fill="#1a1a1a" text-anchor="middle">children, older adults</text>
+  <circle cx="424.0" cy="60" r="8.7" fill="#9aa3ab" stroke="#3c4650" stroke-width="0.8"/>
+  <text x="424.0" y="104.0" font-size="10" font-weight="bold" fill="#1a1a1a" text-anchor="middle">25 G</text>
+  <text x="424.0" y="116.0" font-size="7.5" fill="#4a4a4a" text-anchor="middle">0.51 mm</text>
+  <text x="424.0" y="132.0" font-size="7.5" fill="#1a1a1a" text-anchor="middle">Usually avoided for</text>
+  <text x="424.0" y="141.2" font-size="7.5" fill="#1a1a1a" text-anchor="middle">blood: hemolysis risk</text>
+  <path d="M16.0,176.0 L452.0,176.0" fill="none" stroke="#1d4e89" stroke-width="1.2"/>
+  <path d="M452.0,176.0 L447.9,178.0 L447.9,174.0 Z" fill="#1d4e89"/>
+  <text x="16.0" y="190.0" font-size="7.5" fill="#4a4a4a" text-anchor="start">wider needle</text>
+  <text x="452.0" y="190.0" font-size="7.5" fill="#4a4a4a" text-anchor="end">narrower needle: more risk of hemolysis</text>
+  <rect x="6.0" y="198.0" width="456.0" height="26.0" rx="4" fill="#fff8e6" stroke="#d9b25c" stroke-width="0.8"/>
+  <text x="14.0" y="211.0" font-size="7.5" fill="#1a1a1a" text-anchor="start">Read the gauge printed on the package; do not rely on hub or cap color. Diameters are nominal outer sizes.</text>
+</svg>

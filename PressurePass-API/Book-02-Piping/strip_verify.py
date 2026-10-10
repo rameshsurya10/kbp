@@ -255,7 +255,7 @@ def verify_output(originals: dict[str, str]) -> bool:
               "uses of the English word \"verify\" remain in body prose — expected, "
               "not a tag, left untouched per spec)")
 
-    # 3. Item counts unchanged (685 stems / 685 keys / 60 flashcards, and
+    # 3. Item counts unchanged (690 stems / 690 keys / 60 flashcards, and
     #    matching per-file counts too).
     src_totals = {"stems": 0, "keys": 0, "flash": 0}
     pub_totals = {"stems": 0, "keys": 0, "flash": 0}
@@ -275,9 +275,9 @@ def verify_output(originals: dict[str, str]) -> bool:
     else:
         print(f"✓ item counts unchanged: stems {pub_totals['stems']}, "
               f"keys {pub_totals['keys']}, flashcards {pub_totals['flash']}")
-    if pub_totals != {"stems": 685, "keys": 685, "flash": 60}:
+    if pub_totals != {"stems": 690, "keys": 690, "flash": 60}:
         ok = False
-        print(f"✗ FAIL: expected 685/685/60, got {pub_totals}")
+        print(f"✗ FAIL: expected 690/690/60, got {pub_totals}")
 
     # 4. Key letters byte-identical, in order, per file.
     letter_mismatches = []

@@ -520,7 +520,7 @@ Recall handling is covered in detail in Part 5.4 (Federal Requirements). At the 
 
 ## End-of-Part Questions — Part 3
 
-*120 practice questions across six sections, 20 per sub-chapter. 10 quick-recall + 8 application + 2 mixed per section.*
+*140 practice questions: 20 per sub-chapter across six sections (10 quick-recall + 8 application + 2 mixed), plus a 20-question cross-section mixed review.*
 
 ### Section 3.1 — High-Alert Medications (20 questions)
 
@@ -528,28 +528,28 @@ Recall handling is covered in detail in Part 5.4 (Federal Requirements). At the 
 
 A. FDA
 B. DEA
-C. ISMP
-D. USP
+C. USP
+D. ISMP
 
 **Q2.** Which of the following is on the ISMP Acute Care high-alert list?
 
 A. Acetaminophen
-B. Insulin (all formulations)
+B. Cetirizine
 C. Loratadine
-D. Cetirizine
+D. Insulin (all formulations)
 
 **Q3.** Concentrated potassium chloride injection (≥ 0.4 mEq/mL) is generally recommended to be:
 
-A. Stocked on every patient care unit
-B. Removed from patient care units; pharmacy-dispensed only
+A. Removed from patient care units; pharmacy-dispensed only
+B. Stocked on every patient care unit
 C. Stocked OTC
 D. Refrigerated at all times
 
 **Q4.** Which of the following is classified as high-alert in the acute care setting?
 
-A. Cyclophosphamide
+A. Acetaminophen
 B. Loratadine
-C. Acetaminophen
+C. Cyclophosphamide
 D. Diphenhydramine
 
 **Q5.** Independent double-check (IDC) is most commonly applied to:
@@ -561,37 +561,37 @@ D. OTC sales
 
 **Q6.** Which insulin formulation is so concentrated that ISMP recommends segregated storage?
 
-A. U-100 regular insulin
-B. U-500 insulin
+A. U-500 insulin
+B. U-100 regular insulin
 C. NPH insulin
 D. Glargine
 
 **Q7.** Which of the following pairs are both high-alert AND controlled substances?
 
 A. Lisinopril and acetaminophen
-B. Oxycodone and morphine
+B. Aspirin and ibuprofen
 C. Loratadine and famotidine
-D. Aspirin and ibuprofen
+D. Oxycodone and morphine
 
 **Q8.** A 2024 addition to the ISMP Acute Care high-alert list was:
 
-A. Acetaminophen
-B. Tranexamic acid injection
+A. Tranexamic acid injection
+B. Acetaminophen
 C. Loratadine
 D. Aspirin
 
 **Q9.** Neuromuscular blocking agents (paralytics) such as succinylcholine are dangerous because they:
 
 A. Cause severe hypertension
-B. Cause respiratory arrest if administered without ventilation
+B. Are inexpensive
 C. Are habit-forming
-D. Are inexpensive
+D. Cause respiratory arrest if administered without ventilation
 
 **Q10.** Which of the following is NOT considered high-alert in most settings?
 
-A. Insulin
+A. Loratadine
 B. Heparin
-C. Loratadine
+C. Insulin
 D. Warfarin
 
 **Q11.** A pharmacy technician notices a vial of concentrated KCl placed next to D5W bags in the IV room. The most appropriate action is to:
@@ -603,45 +603,45 @@ D. Dilute the KCl in place
 
 **Q12.** A patient is prescribed warfarin and the pharmacy is asked to verify a new INR before refilling. The technician should:
 
-A. Refuse to refill until the INR is provided
-B. Route the request to the pharmacist with the warfarin flag noted
+A. Route the request to the pharmacist with the warfarin flag noted
+B. Refuse to refill until the INR is provided
 C. Discard the prescription
 D. Sell warfarin OTC
 
 **Q13.** A standardized concentration policy for IV opioid drips is intended to:
 
 A. Lower drug cost
-B. Reduce dose calculation errors and pump programming errors
-C. Increase variety of available formulations
+B. Increase variety of available formulations
+C. Reduce dose calculation errors and pump programming errors
 D. Bypass DUR
 
 **Q14.** Which of the following is the antidote stocked for warfarin reversal?
 
 A. Naloxone
-B. Vitamin K
+B. Protamine
 C. Flumazenil
-D. Protamine
+D. Vitamin K
 
 **Q15.** Which of the following is the antidote stocked for opioid overdose reversal?
 
-A. Naloxone
+A. Andexanet alfa
 B. Flumazenil
 C. Vitamin K
-D. Andexanet alfa
+D. Naloxone
 
 **Q16.** Smart-pump dose-limit programming is part of which safe-use strategy for high-alert medications?
 
 A. Independent double-check
-B. Engineering controls that prevent errors at the pump
-C. Standardized concentration
+B. Standardized concentration
+C. Engineering controls that prevent errors at the pump
 D. Pre-filled syringe use
 
 **Q17.** A pharmacy receives an order for insulin U-500. The most appropriate storage and labeling practice is:
 
 A. Stock next to U-100 vials with no extra labeling
-B. Segregate U-500 and label "CONCENTRATED — U-500"
+B. Discard the order
 C. Stock OTC
-D. Discard the order
+D. Segregate U-500 and label "CONCENTRATED — U-500"
 
 **Q18.** Which of the following correctly describes an Independent Double Check (IDC)?
 
@@ -653,15 +653,15 @@ D. The pharmacy software auto-checks
 **Q19.** A 2024 NIOSH high-alert update relevant to pediatric emergencies is tranexamic acid because errors involve:
 
 A. Wrong patient
-B. Intrathecal administration confused with other clear-fluid vials
-C. Refrigerator storage
+B. Refrigerator storage
+C. Intrathecal administration confused with other clear-fluid vials
 D. Generic substitution
 
 **Q20.** Which classification overlaps with high-alert most clearly?
 
-A. OTC products
+A. Controlled substances (some, not all, e.g., opioids and some sedatives)
 B. Vitamins
-C. Controlled substances (some, not all, e.g., opioids and some sedatives)
+C. OTC products
 D. Veterinary drugs
 
 ### Section 3.2 — LASA + Tall Man Lettering (20 questions)
@@ -670,49 +670,49 @@ D. Veterinary drugs
 
 A. FDA
 B. DEA
-C. ISMP
-D. USP
+C. USP
+D. ISMP
 
 **Q22.** hydrOXYzine and hydrALAZINE are confused because they:
 
-A. Have identical packaging
-B. Have similar generic names; hydrOXYzine = antihistamine; hydrALAZINE = antihypertensive
+A. Have similar generic names; hydrOXYzine = antihistamine; hydrALAZINE = antihypertensive
+B. Have identical packaging
 C. Are the same drug class
 D. Are both controlled substances
 
 **Q23.** Tall man lettering is best described as:
 
-A. A federal regulation requiring capitalization on labels
-B. A recommended practice that capitalizes the differing portion of similar drug names
+A. A recommended practice that capitalizes the differing portion of similar drug names
+B. A federal regulation requiring capitalization on labels
 C. A pharmacy CPOE requirement
 D. An OSHA rule
 
 **Q24.** Which of the following correctly pairs the drug to its indication?
 
 A. cloNIDine = benzodiazepine
-B. clonazePAM = alpha-2 agonist
-C. metFORMIN = biguanide for type 2 diabetes
+B. metFORMIN = biguanide for type 2 diabetes
+C. clonazePAM = alpha-2 agonist
 D. metroNIDAZOLE = diabetes drug
 
 **Q25.** Vincristine route of administration is critical because:
 
 A. It must be IM only
-B. It is fatal if administered intrathecally — must be IV only
+B. It is rectal
 C. It must be subcutaneous
-D. It is rectal
+D. It is fatal if administered intrathecally — must be IV only
 
 **Q26.** cycloSPORINE is used as:
 
-A. An antibiotic
-B. An immunosuppressant
+A. An immunosuppressant
+B. An antibiotic
 C. An anticonvulsant
 D. An antifungal
 
 **Q27.** cycloSERINE is used as:
 
 A. An immunosuppressant
-B. An antitubercular antibiotic
-C. An NSAID
+B. An NSAID
+C. An antitubercular antibiotic
 D. A diuretic
 
 **Q28.** Tall man lettering on the FDA Name Differentiation Project list applies to approximately:
@@ -732,15 +732,15 @@ D. Cipro
 **Q30.** traMADol and traZODone are confused because they:
 
 A. Have identical labels
-B. Have similar-looking generic names but different classes (opioid analgesic vs antidepressant)
+B. Have the same dose
 C. Are both controlled substances
-D. Have the same dose
+D. Have similar-looking generic names but different classes (opioid analgesic vs antidepressant)
 
 **Q31.** A patient asks for "Zyrtec" but the technician is shown a bottle of Zyprexa. The technician should:
 
 A. Dispense Zyprexa
-B. Verify with the patient and check the prescription — Zyrtec is cetirizine (OTC antihistamine); Zyprexa is olanzapine (antipsychotic)
-C. Substitute Zantac
+B. Substitute Zantac
+C. Verify with the patient and check the prescription — Zyrtec is cetirizine (OTC antihistamine); Zyprexa is olanzapine (antipsychotic)
 D. Discard the prescription
 
 **Q32.** prednisoLONE differs from predniSONE most importantly in:
@@ -752,37 +752,37 @@ D. Route only
 
 **Q33.** Which drug is appropriate ONLY for subarachnoid hemorrhage among the three similar names?
 
-A. niCARdipine
+A. niMODipine
 B. NIFEdipine
-C. niMODipine
+C. niCARdipine
 D. Verapamil
 
 **Q34.** lamoTRIgine is an anticonvulsant and mood stabilizer; lamiVUDine is an:
 
-A. Antifungal
-B. Antiretroviral used for HIV and hepatitis B
+A. Antiretroviral used for HIV and hepatitis B
+B. Antifungal
 C. Anticoagulant
 D. Antihypertensive
 
 **Q35.** -LOG and -LIN suffixes in insulin brand families generally distinguish:
 
 A. Color of packaging
-B. -LOG = rapid-acting analog; -LIN = human insulin (regular or NPH)
-C. Schedule of controlled status
+B. Schedule of controlled status
+C. -LOG = rapid-acting analog; -LIN = human insulin (regular or NPH)
 D. Price
 
 **Q36.** A common retail counter LASA at the OTC shelf is among:
 
-A. Zantac (famotidine), Zyrtec (cetirizine), Zyprexa (olanzapine)
+A. Tylenol PM and Advil PM
 B. Ibuprofen, acetaminophen, naproxen
 C. Multivitamin A, B, C
-D. Tylenol PM and Advil PM
+D. Zantac (famotidine), Zyrtec (cetirizine), Zyprexa (olanzapine)
 
 **Q37.** The principal regulatory body that "requires" tall man lettering (functionally, via accreditation) is:
 
-A. FDA
+A. The Joint Commission via NPSGs
 B. DEA
-C. The Joint Commission via NPSGs
+C. FDA
 D. USP
 
 **Q38.** Which of the following pairs is NOT a classic LASA pair?
@@ -794,15 +794,15 @@ D. metFORMIN vs metroNIDAZOLE
 
 **Q39.** DOPamine and DOBUTamine are confused because they have similar names but DOPamine is:
 
-A. Solely an inotrope
-B. A mixed pressor with α, β, and dopaminergic effects
+A. A mixed pressor with α, β, and dopaminergic effects
+B. Solely an inotrope
 C. An antihistamine
 D. An NSAID
 
 **Q40.** chlorproMAZINE vs chlorproPAMIDE — the former is an antipsychotic and the latter is a:
 
-A. Diuretic
-B. Sulfonylurea
+A. Sulfonylurea
+B. Diuretic
 C. Statin
 D. Beta-blocker
 
@@ -812,63 +812,63 @@ D. Beta-blocker
 
 A. Right patient
 B. Right drug
-C. Right reimbursement
-D. Right dose
+C. Right dose
+D. Right reimbursement
 
 **Q42.** An Independent Double Check (IDC) is most accurately defined as:
 
-A. One person verifying another's completed work
-B. Two qualified individuals independently performing the verification and comparing results
+A. Two qualified individuals independently performing the verification and comparing results
+B. One person verifying another's completed work
 C. A pharmacy software check
 D. A patient identity check at pickup
 
 **Q43.** A "near miss" is best defined as:
 
-A. An error that reached the patient and caused harm
-B. An error caught before it reached the patient
+A. An error caught before it reached the patient
+B. An error that reached the patient and caused harm
 C. A patient refusal
 D. A claim rejection
 
 **Q44.** ISMP MERP is operated by:
 
 A. FDA
-B. A nonprofit (ISMP)
+B. DEA
 C. CMS
-D. DEA
+D. A nonprofit (ISMP)
 
 **Q45.** FDA MedWatch Form 3500 is for:
 
 A. Manufacturer mandatory reporting
-B. Consumer reporting
-C. Voluntary reporting by healthcare professionals
+B. Voluntary reporting by healthcare professionals
+C. Consumer reporting
 D. Recall confirmation
 
 **Q46.** A sentinel event is most accurately:
 
-A. A near miss
-B. An unexpected occurrence involving death, permanent harm, or severe temporary harm — triggers mandatory RCA
+A. An unexpected occurrence involving death, permanent harm, or severe temporary harm — triggers mandatory RCA
+B. A near miss
 C. A claim rejection
 D. A patient refusal
 
 **Q47.** A "just culture" framework distinguishes among:
 
 A. Federal vs state rules
-B. Human error, at-risk behavior, and reckless behavior — with system-level responses
-C. Insurance plans
+B. Insurance plans
+C. Human error, at-risk behavior, and reckless behavior — with system-level responses
 D. Pharmacy chains
 
 **Q48.** A patient reports an unexpected rash after starting a new medication. The pharmacy technician should:
 
-A. Document the report and route it to the pharmacist immediately
+A. Discard the prescription
 B. Dispense an antihistamine
 C. Tell the patient to stop the drug without consultation
-D. Discard the prescription
+D. Document the report and route it to the pharmacist immediately
 
 **Q49.** Which form is mandatory reporting by drug manufacturers and importers?
 
 A. MedWatch Form 3500
-B. MedWatch Form 3500A
-C. MedWatch Form 3500B
+B. MedWatch Form 3500B
+C. MedWatch Form 3500A
 D. NCC MERP Form
 
 **Q50.** Root-cause analysis using "Five Whys" typically reaches a system-level cause after:
@@ -895,37 +895,37 @@ D. None — it is unstructured
 **Q53.** An Adverse Drug Reaction (ADR) is:
 
 A. Always caused by an error
-B. Harm at normal therapeutic doses — a subset of ADE not caused by error
-C. The same as a sentinel event
+B. The same as a sentinel event
+C. Harm at normal therapeutic doses — a subset of ADE not caused by error
 D. A refill rejection
 
 **Q54.** A cross-check (as opposed to IDC) generally has:
 
-A. Higher catch rate than IDC
-B. Roughly 30% catch rate vs. roughly 95% for true IDC
+A. Roughly 30% catch rate vs. roughly 95% for true IDC
+B. Higher catch rate than IDC
 C. The same catch rate as IDC
 D. Zero catch rate
 
 **Q55.** A pharmacy technician witnesses a sentinel event. Their immediate role is to:
 
 A. File MedWatch Form 3500
-B. Notify the pharmacist and document the incident per pharmacy policy
+B. Issue a recall
 C. Contact the patient's family
-D. Issue a recall
+D. Notify the pharmacist and document the incident per pharmacy policy
 
 **Q56.** A patient's mother calls asking about her adult daughter's prescription. Without prior authorization, the technician should:
 
-A. Provide details freely
-B. Decline disclosure per HIPAA; follow pharmacy policy
+A. Decline disclosure per HIPAA; follow pharmacy policy
+B. Provide details freely
 C. Provide only the brand name
 D. Provide the dose
 
 **Q57.** Which of the following is the MOST appropriate response to a Reject 88 (DUR reject error)?
 
 A. Resubmit the same claim without changes
-B. Route to the pharmacist to review the DUR alert before any override
+B. Auto-override with code "X9"
 C. Dispense without DUR review
-D. Auto-override with code "X9"
+D. Route to the pharmacist to review the DUR alert before any override
 
 **Q58.** A patient receives an antibiotic the prescriber did not order. This is:
 
@@ -938,14 +938,14 @@ D. A sentinel event by definition
 
 A. FDA
 B. DEA
-C. ISMP
-D. CMS
+C. CMS
+D. ISMP
 
 **Q60.** A "reverse distributor" handles:
 
 A. New drug shipments to the pharmacy
-B. Recalled and expired product returns from the pharmacy
-C. Patient counseling
+B. Patient counseling
+C. Recalled and expired product returns from the pharmacy
 D. Insurance claims
 
 ### Section 3.4 — USP <797> Sterile Compounding (20 questions)
@@ -980,8 +980,8 @@ D. Unclassified air
 
 **Q65.** The buffer room (SEC for non-HD) must meet:
 
-A. ISO Class 5
-B. ISO Class 7
+A. ISO Class 7
+B. ISO Class 5
 C. ISO Class 8
 D. Unclassified
 
@@ -995,9 +995,9 @@ D. 60
 **Q67.** Sterile gloves are donned at what point in the garbing sequence?
 
 A. First — before shoe covers
-B. Last — inside the buffer area after hand hygiene and gowning
+B. Optional
 C. Second — after shoe covers
-D. Optional
+D. Last — inside the buffer area after hand hygiene and gowning
 
 **Q68.** Hand hygiene before garbing requires soap and water for at least:
 
@@ -1022,17 +1022,17 @@ D. Patient Education Cabinet
 
 **Q71.** A technician asks where the BSC fits in the framework. The BSC is a type of:
 
-A. SEC
-B. PEC for HD compounding
+A. PEC for HD compounding
+B. SEC
 C. Reverse distributor
 D. Spill kit
 
 **Q72.** A pharmacy uses an unclassified SCA for Category 1 CSPs. Which is true?
 
 A. The SCA must be ISO 7
-B. The PEC inside the SCA must provide ISO 5; the room itself is unclassified
+B. Category 2 with 90-day frozen BUD may be made here
 C. Category 3 CSPs may be made here
-D. Category 2 with 90-day frozen BUD may be made here
+D. The PEC inside the SCA must provide ISO 5; the room itself is unclassified
 
 **Q73.** Disinfection of gloved hands during compounding uses:
 
@@ -1052,8 +1052,8 @@ D. Every month
 
 A. Negative
 B. Neutral
-C. Positive — minimum +0.020 inches water column
-D. No specification
+C. No specification
+D. Positive — minimum +0.020 inches water column
 
 **Q76.** A pharmacy fails a media-fill test. The appropriate action is:
 
@@ -1079,14 +1079,14 @@ D. 90 days
 **Q79.** The ante-room ISO classification when serving a positive-pressure buffer room is:
 
 A. ISO Class 5
-B. ISO Class 8 (or ISO 7 if buffer is negative)
-C. Unclassified
+B. Unclassified
+C. ISO Class 8 (or ISO 7 if buffer is negative)
 D. ISO Class 9
 
 **Q80.** USP <795> nonsterile compounding is:
 
-A. The most-tested section of the 2026 outline
-B. Removed from the 2026 PTCE outline
+A. Removed from the 2026 PTCE outline
+B. The most-tested section of the 2026 outline
 C. The same as USP <797>
 D. Replaced by USP <800>
 
@@ -1095,8 +1095,8 @@ D. Replaced by USP <800>
 **Q81.** USP <800> applies to:
 
 A. All prescription drugs
-B. Drugs meeting NIOSH HD criteria
-C. OTC drugs only
+B. OTC drugs only
+C. Drugs meeting NIOSH HD criteria
 D. Vaccines only
 
 **Q82.** The NIOSH 2024 List of Hazardous Drugs uses how many tables?
@@ -1115,15 +1115,15 @@ D. Combined with Table 1
 
 **Q84.** A C-PEC for sterile HD compounding must:
 
-A. Provide ISO Class 5 air and be externally vented
+A. Be a LAFW
 B. Be unvented to save energy
 C. Provide ISO Class 7 air
-D. Be a LAFW
+D. Provide ISO Class 5 air and be externally vented
 
 **Q85.** HD cleanrooms (C-SECs) maintain:
 
-A. Positive pressure
-B. Negative pressure, −0.01 to −0.03 inches water column
+A. Negative pressure, −0.01 to −0.03 inches water column
+B. Positive pressure
 C. Zero pressure differential
 D. Variable pressure
 
@@ -1136,8 +1136,8 @@ D. Controlled substances only
 
 **Q87.** Chemo gloves should be changed:
 
-A. Once per shift
-B. Every 30 minutes or immediately if torn, punctured, or contaminated
+A. Every 30 minutes or immediately if torn, punctured, or contaminated
+B. Once per shift
 C. Every 2 hours
 D. After every patient
 
@@ -1158,9 +1158,9 @@ D. Vaccines
 **Q90.** Which of the following Table 2 drugs is most likely to surprise candidates because it appears in routine outpatient workflow?
 
 A. Cyclophosphamide
-B. Warfarin (teratogen)
+B. Doxorubicin
 C. Cisplatin
-D. Doxorubicin
+D. Warfarin (teratogen)
 
 **Q91.** A pharmacy receives a hazardous-drug shipment with a damaged outer container and visible powder residue. The most appropriate action is to:
 
@@ -1172,16 +1172,16 @@ D. Ignore the damage
 **Q92.** The C-SCA may be used only for:
 
 A. Category 3 sterile HD compounding
-B. Low- and medium-risk sterile HD compounding and nonsterile HD compounding
+B. Non-HD compounding only
 C. All HD compounding
-D. Non-HD compounding only
+D. Low- and medium-risk sterile HD compounding and nonsterile HD compounding
 
 **Q93.** Assessment of Risk (AoR) under USP <800> applies to:
 
 A. All HDs
-B. HDs in final dosage forms requiring only counting or repackaging
+B. OTC drugs
 C. Antineoplastic HDs requiring manipulation
-D. OTC drugs
+D. HDs in final dosage forms requiring only counting or repackaging
 
 **Q94.** The 2024 NIOSH list moved how many drug categories to Table 1?
 
@@ -1193,21 +1193,21 @@ D. None
 **Q95.** A C-SCA (Containment SCA) is acceptable for:
 
 A. Category 3 HD compounding
-B. Low/medium-risk HD compounding
-C. All HD compounding
+B. All HD compounding
+C. Low/medium-risk HD compounding
 D. Non-HD compounding
 
 **Q96.** A spill kit covers spills up to its stated capacity. Spills larger than the kit's capacity require:
 
 A. Continued use of the kit
-B. Institutional spill response team with PAPR
+B. Calling 911 only
 C. Letting the spill evaporate
-D. Calling 911 only
+D. Institutional spill response team with PAPR
 
 **Q97.** Medical surveillance for HD-handling personnel includes:
 
-A. Baseline assessment, periodic monitoring, exit examination
-B. Annual chest X-ray only
+A. Annual chest X-ray only
+B. Baseline assessment, periodic monitoring, exit examination
 C. No requirement
 D. Only after exposure events
 
@@ -1221,14 +1221,14 @@ D. Vaccines are stored
 **Q99.** Sterile gloves used for HD compounding are donned:
 
 A. Single layer outside the C-PEC
-B. Double-gloved, with the outer layer changed every 30 minutes
-C. Single layer inside the C-PEC
+B. Single layer inside the C-PEC
+C. Double-gloved, with the outer layer changed every 30 minutes
 D. Once per shift
 
 **Q100.** The four-step HD cleaning order is:
 
-A. Deactivate → Decontaminate → Clean → Disinfect
-B. Clean → Disinfect → Deactivate → Decontaminate
+A. Clean → Disinfect → Deactivate → Decontaminate
+B. Deactivate → Decontaminate → Clean → Disinfect
 C. Disinfect → Clean → Decontaminate → Deactivate
 D. Decontaminate → Deactivate → Clean → Disinfect
 
@@ -1257,23 +1257,23 @@ D. 60
 
 **Q104.** Universal precautions require that:
 
-A. All blood and OPIM be treated as infectious
+A. PPE is optional
 B. Only HIV-positive blood be treated as infectious
-C. PPE is optional
+C. All blood and OPIM be treated as infectious
 D. Sharps containers be reused
 
 **Q105.** Sharps containers should be sealed when they are at most:
 
-A. ¼ full
-B. ¾ full
+A. ¾ full
+B. ¼ full
 C. Completely full
 D. Empty
 
 **Q106.** Following a needle-stick injury, the first step is:
 
 A. Continue working
-B. Wash the wound with soap and water; do not squeeze; flush mucous membranes
-C. Squeeze the wound to expel blood
+B. Squeeze the wound to expel blood
+C. Wash the wound with soap and water; do not squeeze; flush mucous membranes
 D. Apply a bandage and continue
 
 **Q107.** Post-exposure HIV PEP should be started:
@@ -1294,21 +1294,21 @@ D. 10 years
 
 A. Sharps containers
 B. Safer needle devices (retractable, shielded)
-C. Needleless systems
-D. Spoken warnings
+C. Spoken warnings
+D. Needleless systems
 
 **Q110.** A pharmacy technician administering an immunization is covered by which standard?
 
 A. CSA
-B. OSHA Bloodborne Pathogens Standard
-C. HIPAA
+B. HIPAA
+C. OSHA Bloodborne Pathogens Standard
 D. NCPDP
 
 **Q111.** A pharmacy technician notices the sharps container is full. The most appropriate action is to:
 
 A. Continue using it
-B. Seal it, label it, and replace with a new sharps container per facility policy
-C. Empty and reuse
+B. Empty and reuse
+C. Seal it, label it, and replace with a new sharps container per facility policy
 D. Discard in regular trash
 
 **Q112.** Source patient testing after a needle-stick exposure is performed for:
@@ -1321,23 +1321,23 @@ D. Pregnancy only
 **Q113.** Following exposure, the employee receives confidential medical evaluation at:
 
 A. Employee expense
-B. Employer expense, at no cost to the employee
-C. Government expense
+B. Government expense
+C. Employer expense, at no cost to the employee
 D. Hospital expense
 
 **Q114.** A recall notice arrives for a specific lot of a high-volume drug. The first technician action is to:
 
 A. Continue dispensing until stock is depleted
-B. Pull and quarantine affected stock immediately by NDC and lot
-C. Discount the drug
+B. Discount the drug
+C. Pull and quarantine affected stock immediately by NDC and lot
 D. Discard the notice
 
 **Q115.** A reverse distributor is best defined as:
 
 A. A pharmacy chain
-B. An FDA-registered firm that handles recalled and expired product returns
+B. An insurance plan
 C. A patient counseling service
-D. An insurance plan
+D. An FDA-registered firm that handles recalled and expired product returns
 
 **Q116.** The chemotherapy spill response framework lives in:
 
@@ -1356,147 +1356,310 @@ D. 10 years
 **Q118.** A blood splash to the face that contacts the mucous membranes should be:
 
 A. Wiped with a dry cloth
-B. Flushed with water or saline; medical evaluation per protocol
+B. Treated only if the patient is HIV-positive
 C. Ignored
-D. Treated only if the patient is HIV-positive
+D. Flushed with water or saline; medical evaluation per protocol
 
 **Q119.** Regulated medical waste is typically disposed of in:
 
 A. Regular trash
-B. Red bags with biohazard labels per state DEP rules
+B. Black bags
 C. Recycling bins
-D. Black bags
+D. Red bags with biohazard labels per state DEP rules
 
 **Q120.** A patient calls about a recall. The technician should:
 
 A. Refuse to discuss the recall
-B. Provide accurate recall-notice-based information per pharmacy policy
+B. Disregard the call
 C. Tell the patient to call FDA
-D. Disregard the call
+D. Provide accurate recall-notice-based information per pharmacy policy
+
+
+### Mixed Review — Cross-Section Patient Safety (20 questions)
+
+**Q121.** Which drug was added to the ISMP Acute Care high-alert list in the January 2024 update?
+
+A. Acetaminophen injection
+B. Tranexamic acid injection
+C. Ondansetron injection
+D. Famotidine injection
+
+**Q122.** Neuromuscular blocking agents are high-alert medications because they:
+
+A. Cause hyperkalemia
+B. Stain the skin
+C. Are Schedule II controlled substances
+D. Cause respiratory arrest if given without ventilatory support
+
+**Q123.** Which statement about high-alert status and DEA scheduling is correct?
+
+A. Every high-alert drug is a controlled substance
+B. Every Schedule II drug is high-alert
+C. The two classifications track separately — insulin is high-alert and not scheduled
+D. Only Schedule I drugs are high-alert
+
+**Q124.** In the confused pair EPINEPHrine / ePHEDrine, ePHEDrine is used for:
+
+A. Anaphylaxis and code blue
+B. Hypotension in the operating room, and as an oral decongestant
+C. Asthma maintenance
+D. Hypertension
+
+**Q125.** lamiVUDine and lamoTRIgine are a tall man lettering pair. lamoTRIgine is:
+
+A. An antiretroviral
+B. An antifungal
+C. An anticonvulsant and mood stabilizer
+D. A statin
+
+**Q126.** Under NCC MERP terminology, harm occurring at normal therapeutic doses and not caused by an error is:
+
+A. An adverse drug reaction
+B. A near miss
+C. A medication error
+D. A sentinel event
+
+**Q127.** The NCC MERP Severity Index contains how many categories?
+
+A. Three
+B. Five
+C. Eighteen
+D. Nine
+
+**Q128.** In a just culture framework, at-risk behavior is addressed by:
+
+A. Discipline
+B. Termination
+C. Coaching
+D. No response at all
+
+**Q129.** Which root-cause analysis tool maps causes across People, Process, Equipment, Environment, Materials, and Management?
+
+A. Five Whys
+B. The NCC MERP Severity Index
+C. RCA²
+D. The fishbone (Ishikawa) diagram
+
+**Q130.** A Category 2 CSP that was terminally sterilized and passed sterility testing has a frozen beyond-use date of:
+
+A. 45 days
+B. 60 days
+C. 90 days
+D. 180 days
+
+**Q131.** Surface sampling in a Category 3 compounding area is performed:
+
+A. Every month
+B. Every week
+C. Every 6 months
+D. Annually
+
+**Q132.** A CACI differs from a CAI in that the CACI is used for:
+
+A. Nonsterile compounding only
+B. Storage only
+C. Repackaging only
+D. Hazardous drug compounding
+
+**Q133.** Under USP <800>, a closed-system transfer device must be used when antineoplastic hazardous drugs are:
+
+A. Compounded
+B. Received
+C. Administered
+D. Stored
+
+**Q134.** An Assessment of Risk may NOT be used for:
+
+A. Counting tablets in a final dosage form
+B. Antineoplastic hazardous drugs requiring manipulation beyond counting or repackaging
+C. Repackaging intact capsules
+D. Storing intact vials
+
+**Q135.** Under the OSHA Bloodborne Pathogens Standard, employee medical records must be retained for:
+
+A. 3 years
+B. 6 years
+C. 30 years past employment
+D. Indefinitely
+
+**Q136.** Glipizide and glyburide fall under which ISMP community/ambulatory high-alert category?
+
+A. Oral antineoplastic agents
+B. Anticoagulants
+C. Immunosuppressants
+D. Oral hypoglycemics
+
+**Q137.** In the confused pair predniSONE / prednisoLONE, prednisoLONE is preferred in:
+
+A. Healthy adults
+B. Pediatric and hepatic-impaired patients
+C. Renal impairment
+D. Pregnancy
+
+**Q138.** The ante-room serving a Category 2 cleanroom suite must be at least:
+
+A. ISO Class 5
+B. ISO Class 7 in all cases
+C. ISO Class 8, or ISO Class 7 if the buffer room is negative pressure
+D. Unclassified
+
+**Q139.** USP <800> requires a hazardous drug gown to be changed at least every:
+
+A. 30 minutes
+B. 2–3 hours, or immediately after a spill or splash
+C. 8 hours
+D. Shift
+
+**Q140.** A sharps container must be sealed once it is filled to no more than:
+
+A. Three-quarters capacity
+B. One-half capacity
+C. One-quarter capacity
+D. Full capacity
 
 \newpage
 
 ### Part 3 — Answer Key
 
-**Q1: C** — ISMP (Institute for Safe Medication Practices) maintains the high-alert medication list. (See 3.1) `[ISMP High-Alert Medications]`
-**Q2: B** — Insulin is on the ISMP Acute Care high-alert list. (See 3.1) `[ISMP High-Alert Acute Care List 2024]`
-**Q3: B** — Concentrated KCl is generally removed from patient care units; pharmacy-dispensed only. (See 3.1) `[ISMP KCl guidance]`
-**Q4: A** — Cyclophosphamide (chemotherapy) is high-alert. (See 3.1) `[ISMP High-Alert Acute Care List 2024]`
+**Q1: D** — ISMP (Institute for Safe Medication Practices) maintains the high-alert medication list. (See 3.1) `[ISMP High-Alert Medications]`
+**Q2: D** — Insulin is on the ISMP Acute Care high-alert list. (See 3.1) `[ISMP High-Alert Acute Care List 2024]`
+**Q3: A** — Concentrated KCl is generally removed from patient care units; pharmacy-dispensed only. (See 3.1) `[ISMP KCl guidance]`
+**Q4: C** — Cyclophosphamide (chemotherapy) is high-alert. (See 3.1) `[ISMP High-Alert Acute Care List 2024]`
 **Q5: B** — IDC is most commonly applied to high-alert IV preparations. (See 3.1) `[ISMP IDC guidance]`
-**Q6: B** — U-500 insulin is segregated due to concentration risk. (See 3.1) `[ISMP High-Alert Acute Care List 2024]`
-**Q7: B** — Oxycodone and morphine are both high-alert AND Schedule II controlled. (See 3.1) `[ISMP-CSA cross-reference]`
-**Q8: B** — Tranexamic acid injection was added to the Acute Care list in the January 2024 update. (See 3.1) `[ISMP High-Alert Acute Care List, January 2024 update]`
-**Q9: B** — Paralytics cause respiratory arrest if administered without ventilation. (See 3.1) `[ISMP High-Alert Acute Care List 2024]`
-**Q10: C** — Loratadine is not high-alert. Insulin, heparin, and warfarin are. (See 3.1)
+**Q6: A** — U-500 insulin is segregated due to concentration risk. (See 3.1) `[ISMP High-Alert Acute Care List 2024]`
+**Q7: D** — Oxycodone and morphine are both high-alert AND Schedule II controlled. (See 3.1) `[ISMP-CSA cross-reference]`
+**Q8: A** — Tranexamic acid injection was added to the Acute Care list in the January 2024 update. (See 3.1) `[ISMP High-Alert Acute Care List, January 2024 update]`
+**Q9: D** — Paralytics cause respiratory arrest if administered without ventilation. (See 3.1) `[ISMP High-Alert Acute Care List 2024]`
+**Q10: A** — Loratadine is not high-alert. Insulin, heparin, and warfarin are. (See 3.1)
 **Q11: B** — Move KCl to its segregated, labeled storage and notify the pharmacist. (See 3.1)
-**Q12: B** — Route the request to the pharmacist with the warfarin flag noted. (See 3.1)
-**Q13: B** — Standardized concentration reduces dose calculation and pump programming errors. (See 3.1)
-**Q14: B** — Vitamin K is the antidote for warfarin reversal. (See 3.1)
-**Q15: A** — Naloxone is the opioid overdose reversal agent. (See 3.1)
-**Q16: B** — Smart-pump dose-limit programming is an engineering control that prevents errors at the pump. (See 3.1)
-**Q17: B** — U-500 insulin is segregated and labeled "CONCENTRATED — U-500." (See 3.1)
+**Q12: A** — Route the request to the pharmacist with the warfarin flag noted. (See 3.1)
+**Q13: C** — Standardized concentration reduces dose calculation and pump programming errors. (See 3.1)
+**Q14: D** — Vitamin K is the antidote for warfarin reversal. (See 3.1)
+**Q15: D** — Naloxone is the opioid overdose reversal agent. (See 3.1)
+**Q16: C** — Smart-pump dose-limit programming is an engineering control that prevents errors at the pump. (See 3.1)
+**Q17: D** — U-500 insulin is segregated and labeled "CONCENTRATED — U-500." (See 3.1)
 **Q18: B** — IDC = two people each solve independently and compare. (See 3.3 for IDC definition; cross-referenced here.)
-**Q19: B** — Tranexamic acid errors involve intrathecal administration confused with other clear-fluid vials. (See 3.1) `[ISMP January 2024 update]`
-**Q20: C** — Controlled substances overlap with high-alert (some, not all; e.g., opioids and some sedatives). (See 3.1)
-**Q21: C** — ISMP publishes the Confused Drug Names list. (See 3.2) `[ISMP List of Confused Drug Names 2023]`
-**Q22: B** — hydrOXYzine = antihistamine; hydrALAZINE = antihypertensive. (See 3.2) `[ISMP LASA list]`
-**Q23: B** — Tall man lettering is a recommendation that capitalizes the differing portion of names. (See 3.2) `[FDA Name Differentiation Project; ISMP TML List]`
-**Q24: C** — metFORMIN = biguanide for type 2 diabetes. (See 3.2)
-**Q25: B** — Vincristine is fatal if administered intrathecally — must be IV only. (See 3.2) `[ISMP/WHO vincristine guidance]`
-**Q26: B** — cycloSPORINE is an immunosuppressant. (See 3.2)
-**Q27: B** — cycloSERINE is an antitubercular antibiotic. (See 3.2)
+**Q19: C** — Tranexamic acid errors involve intrathecal administration confused with other clear-fluid vials. (See 3.1) `[ISMP January 2024 update]`
+**Q20: A** — Controlled substances overlap with high-alert (some, not all; e.g., opioids and some sedatives). (See 3.1)
+**Q21: D** — ISMP publishes the Confused Drug Names list. (See 3.2) `[ISMP List of Confused Drug Names 2023]`
+**Q22: A** — hydrOXYzine = antihistamine; hydrALAZINE = antihypertensive. (See 3.2) `[ISMP LASA list]`
+**Q23: A** — Tall man lettering is a recommendation that capitalizes the differing portion of names. (See 3.2) `[FDA Name Differentiation Project; ISMP TML List]`
+**Q24: B** — metFORMIN = biguanide for type 2 diabetes. (See 3.2)
+**Q25: D** — Vincristine is fatal if administered intrathecally — must be IV only. (See 3.2) `[ISMP/WHO vincristine guidance]`
+**Q26: A** — cycloSPORINE is an immunosuppressant. (See 3.2)
+**Q27: C** — cycloSERINE is an antitubercular antibiotic. (See 3.2)
 **Q28: B** — The FDA Name Differentiation Project list includes approximately 16 generic-generic pairs. (See 3.2) `[FDA Name Differentiation Project]`
 **Q29: A** — Celebrex is most often confused with Celexa or Cerebyx. (See 3.2)
-**Q30: B** — traMADol and traZODone have similar generics but different classes (opioid analgesic vs antidepressant). (See 3.2)
-**Q31: B** — Verify with the patient and check the prescription — Zyrtec ≠ Zyprexa. (See 3.2)
+**Q30: D** — traMADol and traZODone have similar generics but different classes (opioid analgesic vs antidepressant). (See 3.2)
+**Q31: C** — Verify with the patient and check the prescription — Zyrtec ≠ Zyprexa. (See 3.2)
 **Q32: B** — Prednisone is a prodrug activated to prednisolone in the liver. (See 3.2)
-**Q33: C** — niMODipine is the dihydropyridine CCB used only for subarachnoid hemorrhage. (See 3.2)
-**Q34: B** — lamiVUDine is an antiretroviral used for HIV and hepatitis B. (See 3.2)
-**Q35: B** — -LOG = rapid-acting analog; -LIN = human insulin (regular or NPH). (See 3.2)
-**Q36: A** — Zantac (famotidine), Zyrtec (cetirizine), Zyprexa (olanzapine) is a classic retail-counter LASA cluster. (See 3.2)
-**Q37: C** — The Joint Commission, via National Patient Safety Goals, functionally requires tall man lettering for accredited hospitals. (See 3.2)
+**Q33: A** — niMODipine is the dihydropyridine CCB used only for subarachnoid hemorrhage. (See 3.2)
+**Q34: A** — lamiVUDine is an antiretroviral used for HIV and hepatitis B. (See 3.2)
+**Q35: C** — -LOG = rapid-acting analog; -LIN = human insulin (regular or NPH). (See 3.2)
+**Q36: D** — Zantac (famotidine), Zyrtec (cetirizine), Zyprexa (olanzapine) is a classic retail-counter LASA cluster. (See 3.2)
+**Q37: A** — The Joint Commission, via National Patient Safety Goals, functionally requires tall man lettering for accredited hospitals. (See 3.2)
 **Q38: C** — Acetaminophen and ibuprofen are different drug classes and not a classic LASA pair. (See 3.2)
-**Q39: B** — DOPamine is a mixed pressor with α, β, and dopaminergic effects. (See 3.2)
-**Q40: B** — chlorproPAMIDE is a sulfonylurea. (See 3.2)
-**Q41: C** — The classical Five Rights do not include "right reimbursement." (See 3.3) `[IHI Five Rights]`
-**Q42: B** — IDC = two qualified individuals independently verify and compare results. (See 3.3) `[ISMP IDC guidance]`
-**Q43: B** — A near miss is an error caught before it reached the patient. (See 3.3) `[NCC MERP Taxonomy]`
-**Q44: B** — ISMP MERP is operated by ISMP, a nonprofit. (See 3.3) `[ISMP MERP]`
-**Q45: C** — Form 3500 is for voluntary reporting by healthcare professionals. (See 3.3) `[FDA MedWatch 3500]`
-**Q46: B** — A sentinel event is an unexpected occurrence involving death, permanent harm, or severe temporary harm. (See 3.3) `[Joint Commission Sentinel Event Policy]`
-**Q47: B** — Just culture distinguishes human error, at-risk behavior, and reckless behavior with system-level responses. (See 3.3) `[Reason/Marx Just Culture model]`
-**Q48: A** — Document the report and route it to the pharmacist immediately. (See 3.3)
-**Q49: B** — Form 3500A is mandatory reporting by manufacturers, distributors, importers, and user facilities. (See 3.3) `[FDA MedWatch 3500A]`
+**Q39: A** — DOPamine is a mixed pressor with α, β, and dopaminergic effects. (See 3.2)
+**Q40: A** — chlorproPAMIDE is a sulfonylurea. (See 3.2)
+**Q41: D** — The classical Five Rights do not include "right reimbursement." (See 3.3) `[IHI Five Rights]`
+**Q42: A** — IDC = two qualified individuals independently verify and compare results. (See 3.3) `[ISMP IDC guidance]`
+**Q43: A** — A near miss is an error caught before it reached the patient. (See 3.3) `[NCC MERP Taxonomy]`
+**Q44: D** — ISMP MERP is operated by ISMP, a nonprofit. (See 3.3) `[ISMP MERP]`
+**Q45: B** — Form 3500 is for voluntary reporting by healthcare professionals. (See 3.3) `[FDA MedWatch 3500]`
+**Q46: A** — A sentinel event is an unexpected occurrence involving death, permanent harm, or severe temporary harm. (See 3.3) `[Joint Commission Sentinel Event Policy]`
+**Q47: C** — Just culture distinguishes human error, at-risk behavior, and reckless behavior with system-level responses. (See 3.3) `[Reason/Marx Just Culture model]`
+**Q48: D** — Document the report and route it to the pharmacist immediately. (See 3.3)
+**Q49: C** — Form 3500A is mandatory reporting by manufacturers, distributors, importers, and user facilities. (See 3.3) `[FDA MedWatch 3500A]`
 **Q50: B** — Five Whys typically reaches a system-level cause after 3 to 5 iterations. (See 3.3) `[CMS Five Whys Tool]`
 **Q51: B** — Reprint the label and notify the pharmacist; document the near-miss. (See 3.3)
 **Q52: B** — NCC MERP Severity Index uses 9 categories (A through I). (See 3.3) `[NCC MERP Severity Index]`
-**Q53: B** — An ADR is harm at normal therapeutic doses — a subset of ADE not caused by error. (See 3.3) `[NCC MERP Taxonomy]`
-**Q54: B** — Cross-check has roughly 30% catch rate vs. roughly 95% for true IDC in published studies. (See 3.3) `[ISMP IDC guidance]`
-**Q55: B** — Notify the pharmacist and document the incident per pharmacy policy. (See 3.3)
-**Q56: B** — Decline disclosure per HIPAA; follow pharmacy policy. (See 3.3, with HIPAA detail in Part 5.5.)
-**Q57: B** — Route to the pharmacist to review the DUR alert before any override. (See 3.3)
+**Q53: C** — An ADR is harm at normal therapeutic doses — a subset of ADE not caused by error. (See 3.3) `[NCC MERP Taxonomy]`
+**Q54: A** — Cross-check has roughly 30% catch rate vs. roughly 95% for true IDC in published studies. (See 3.3) `[ISMP IDC guidance]`
+**Q55: D** — Notify the pharmacist and document the incident per pharmacy policy. (See 3.3)
+**Q56: A** — Decline disclosure per HIPAA; follow pharmacy policy. (See 3.3, with HIPAA detail in Part 5.5.)
+**Q57: D** — Route to the pharmacist to review the DUR alert before any override. (See 3.3)
 **Q58: B** — Dispensing a drug the prescriber did not order is a medication error reaching the patient. (See 3.3) `[NCC MERP Taxonomy]`
-**Q59: C** — ISMP publishes the Confused Drug Names list. (See 3.3, 3.2)
-**Q60: B** — A reverse distributor handles recalled and expired product returns from the pharmacy. (See 3.6)
+**Q59: D** — ISMP publishes the Confused Drug Names list. (See 3.3, 3.2)
+**Q60: C** — A reverse distributor handles recalled and expired product returns from the pharmacy. (See 3.6)
 **Q61: B** — The 2023 revision uses a three-category system (Category 1, 2, 3). (See 3.4) `[USP <797> 2023 revision]`
 **Q62: A** — Category 1 BUD ≤ 12 hours room temp / ≤ 24 hours refrigerated. (See 3.4) `[USP <797> §14.2]`
 **Q63: C** — Category 3 BUD up to 180 days when all Category 3 requirements are met. (See 3.4) `[USP <797> §14.4]`
 **Q64: A** — The PEC provides ISO Class 5 air. (See 3.4) `[USP <797> §4]`
-**Q65: B** — The buffer room (SEC for non-HD) is ISO Class 7. (See 3.4) `[USP <797> §4]`
+**Q65: A** — The buffer room (SEC for non-HD) is ISO Class 7. (See 3.4) `[USP <797> §4]`
 **Q66: C** — ISO Class 7 buffer rooms require minimum 30 ACPH. (See 3.4) `[USP <797> §4.3]`
-**Q67: B** — Sterile gloves are donned last, inside the buffer area, after hand hygiene and gowning. (See 3.4) `[USP <797> §3.1]`
+**Q67: D** — Sterile gloves are donned last, inside the buffer area, after hand hygiene and gowning. (See 3.4) `[USP <797> §3.1]`
 **Q68: C** — Hand hygiene requires soap and water for at least 30 seconds, up to the elbows. (See 3.4) `[USP <797> §3.2]`
 **Q69: C** — Category 2 aseptically processed CSP with passing sterility testing has a refrigerated BUD of 45 days. (See 3.4) `[USP <797> §14.3]`
 **Q70: A** — PEC = Primary Engineering Control. (See 3.4)
-**Q71: B** — BSC = Biological Safety Cabinet — a PEC for HD compounding. (See 3.4, 3.5)
-**Q72: B** — In an SCA, the PEC provides ISO 5; the room itself is unclassified. (See 3.4) `[USP <797> §4.2]`
+**Q71: A** — BSC = Biological Safety Cabinet — a PEC for HD compounding. (See 3.4, 3.5)
+**Q72: D** — In an SCA, the PEC provides ISO 5; the room itself is unclassified. (See 3.4) `[USP <797> §4.2]`
 **Q73: A** — Gloves are disinfected during compounding with sterile 70% isopropyl alcohol. (See 3.4) `[USP <797> §3.2]`
 **Q74: D** — Category 3 viable air sampling is every month. (See 3.4) `[USP <797> §6.3]`
-**Q75: C** — Non-HD cleanrooms maintain positive pressure, minimum +0.020 inches water column. (See 3.4) `[USP <797> §4.3]`
+**Q75: D** — Non-HD cleanrooms maintain positive pressure, minimum +0.020 inches water column. (See 3.4) `[USP <797> §4.3]`
 **Q76: B** — Failed media-fill test: retrain the operator and retest before resuming compounding. (See 3.4) `[USP <797> §6.2]`
 **Q77: B** — PEC is the cabinet (ISO 5); SEC is the room around it (ISO 7 buffer / ISO 8 ante). (See 3.4)
 **Q78: B** — Category 2 terminally sterilized without sterility testing has a 45-day frozen BUD. (See 3.4) `[USP <797> §14.3]`
-**Q79: B** — The ante-room is ISO Class 8 (or ISO 7 if the buffer is negative pressure). (See 3.4) `[USP <797> §4]`
-**Q80: B** — USP <795> is removed from the 2026 PTCE outline. (See 3.4) `[PTCE Content Outline Jan 2026]`
-**Q81: B** — USP <800> applies to drugs meeting NIOSH HD criteria. (See 3.5) `[USP <800> §2; NIOSH 2024 List]`
+**Q79: C** — The ante-room is ISO Class 8 (or ISO 7 if the buffer is negative pressure). (See 3.4) `[USP <797> §4]`
+**Q80: A** — USP <795> is removed from the 2026 PTCE outline. (See 3.4) `[PTCE Content Outline Jan 2026]`
+**Q81: C** — USP <800> applies to drugs meeting NIOSH HD criteria. (See 3.5) `[USP <800> §2; NIOSH 2024 List]`
 **Q82: B** — The NIOSH 2024 list uses 2 tables (restructured from 3). (See 3.5) `[NIOSH 2024 List]`
 **Q83: B** — Reproductive hazard is a column flag on Table 2 under the 2024 framework. (See 3.5) `[NIOSH 2024 List]`
-**Q84: A** — C-PEC for sterile HD compounding must provide ISO Class 5 air and be externally vented. (See 3.5) `[USP <800> §5.3]`
-**Q85: B** — HD cleanrooms maintain negative pressure, −0.01 to −0.03 inches water column. (See 3.5) `[USP <800> §5.3]`
+**Q84: D** — C-PEC for sterile HD compounding must provide ISO Class 5 air and be externally vented. (See 3.5) `[USP <800> §5.3]`
+**Q85: A** — HD cleanrooms maintain negative pressure, −0.01 to −0.03 inches water column. (See 3.5) `[USP <800> §5.3]`
 **Q86: B** — ASTM D6978-compliant gloves are required for hazardous drugs. (See 3.5) `[USP <800> §7]`
-**Q87: B** — Chemo gloves are changed every 30 minutes or immediately if torn, punctured, or contaminated. (See 3.5) `[USP <800> §7]`
+**Q87: A** — Chemo gloves are changed every 30 minutes or immediately if torn, punctured, or contaminated. (See 3.5) `[USP <800> §7]`
 **Q88: C** — The four-step HD cleaning order begins with deactivation. (See 3.5) `[USP <800> §15]`
 **Q89: B** — USP <800> requires CSTD use for administration of antineoplastic HDs when dosage form allows. (See 3.5) `[USP <800> §13]`
-**Q90: B** — Warfarin (Table 2 — teratogen) often surprises candidates. (See 3.5) `[NIOSH 2024 Table 2]`
+**Q90: D** — Warfarin (Table 2 — teratogen) often surprises candidates. (See 3.5) `[NIOSH 2024 Table 2]`
 **Q91: B** — Quarantine, notify the PIC, treat as a spill until verified safe. (See 3.5)
-**Q92: B** — C-SCA is for low/medium-risk sterile HD compounding and nonsterile HD compounding. (See 3.5) `[USP <800> §5.3]`
-**Q93: B** — AoR applies to HDs in final dosage forms requiring only counting or repackaging. (See 3.5) `[USP <800> §2]`
+**Q92: D** — C-SCA is for low/medium-risk sterile HD compounding and nonsterile HD compounding. (See 3.5) `[USP <800> §5.3]`
+**Q93: D** — AoR applies to HDs in final dosage forms requiring only counting or repackaging. (See 3.5) `[USP <800> §2]`
 **Q94: B** — Approximately 15 drugs moved to Table 1 in the 2024 update, including estrogens and combinations. (See 3.5) `[NIOSH 2024 List]`
-**Q95: B** — C-SCA is acceptable for low- and medium-risk HD compounding. (See 3.5) `[USP <800> §5.3]`
-**Q96: B** — Large spills require an institutional spill response team with PAPR. (See 3.5) `[USP <800> §15]`
-**Q97: A** — Medical surveillance includes baseline assessment, periodic monitoring, and exit examination. (See 3.5) `[USP <800> §18]`
+**Q95: C** — C-SCA is acceptable for low- and medium-risk HD compounding. (See 3.5) `[USP <800> §5.3]`
+**Q96: D** — Large spills require an institutional spill response team with PAPR. (See 3.5) `[USP <800> §15]`
+**Q97: B** — Medical surveillance includes baseline assessment, periodic monitoring, and exit examination. (See 3.5) `[USP <800> §18]`
 **Q98: A** — Class II Type B2 BSC is typically used when volatile hazardous drugs are present. (See 3.5) `[USP <800> §5.3]`
-**Q99: B** — Sterile gloves for HD compounding are double-gloved with the outer layer changed every 30 minutes. (See 3.5) `[USP <800> §7]`
-**Q100: A** — The four-step order is Deactivate → Decontaminate → Clean → Disinfect. (See 3.5) `[USP <800> §15]`
+**Q99: C** — Sterile gloves for HD compounding are double-gloved with the outer layer changed every 30 minutes. (See 3.5) `[USP <800> §7]`
+**Q100: B** — The four-step order is Deactivate → Decontaminate → Clean → Disinfect. (See 3.5) `[USP <800> §15]`
 **Q101: A** — OSHA Bloodborne Pathogens Standard = 29 CFR § 1910.1030. (See 3.6) `[29 CFR § 1910.1030]`
 **Q102: B** — The Needlestick Safety and Prevention Act was enacted in 2000. (See 3.6) `[Pub. L. 106-430]`
 **Q103: B** — Hepatitis B vaccination must be offered within 10 working days of assignment. (See 3.6) `[29 CFR § 1910.1030(f)(2)(i)]`
-**Q104: A** — Universal precautions require treating all blood and OPIM as infectious. (See 3.6) `[29 CFR § 1910.1030]`
-**Q105: B** — Sharps containers should be sealed when they are at most ¾ full. (See 3.6)
-**Q106: B** — Wash with soap and water; do not squeeze; flush mucous membranes. (See 3.6)
+**Q104: C** — Universal precautions require treating all blood and OPIM as infectious. (See 3.6) `[29 CFR § 1910.1030]`
+**Q105: A** — Sharps containers should be sealed when they are at most ¾ full. (See 3.6)
+**Q106: C** — Wash with soap and water; do not squeeze; flush mucous membranes. (See 3.6)
 **Q107: B** — HIV PEP should be started as soon as possible after exposure. (See 3.6) `[CDC/USPHS PEP guidelines]`
 **Q108: B** — OSHA medical records are retained for 30 years past employment. (See 3.6) `[29 CFR § 1910.1030]`
-**Q109: D** — Engineering controls are physical/equipment controls — spoken warnings are not engineering controls. (See 3.6)
-**Q110: B** — A pharmacy technician administering immunizations is covered by the OSHA Bloodborne Pathogens Standard. (See 3.6) `[29 CFR § 1910.1030]`
-**Q111: B** — Seal it, label it, replace with a new sharps container per facility policy. (See 3.6)
+**Q109: C** — Engineering controls are physical/equipment controls — spoken warnings are not engineering controls. (See 3.6)
+**Q110: C** — A pharmacy technician administering immunizations is covered by the OSHA Bloodborne Pathogens Standard. (See 3.6) `[29 CFR § 1910.1030]`
+**Q111: C** — Seal it, label it, replace with a new sharps container per facility policy. (See 3.6)
 **Q112: B** — Source patient testing covers HBV, HCV, and HIV — with consent per state law. (See 3.6)
-**Q113: B** — Post-exposure evaluation is at employer expense, at no cost to the employee. (See 3.6) `[29 CFR § 1910.1030]`
-**Q114: B** — First action: pull and quarantine affected stock immediately by NDC and lot. (See 3.6, cross-ref Part 5.4)
-**Q115: B** — A reverse distributor is an FDA-registered firm that handles recalled and expired product returns. (See 3.6)
+**Q113: C** — Post-exposure evaluation is at employer expense, at no cost to the employee. (See 3.6) `[29 CFR § 1910.1030]`
+**Q114: C** — First action: pull and quarantine affected stock immediately by NDC and lot. (See 3.6, cross-ref Part 5.4)
+**Q115: D** — A reverse distributor is an FDA-registered firm that handles recalled and expired product returns. (See 3.6)
 **Q116: B** — Chemotherapy spill response framework lives in USP <800>. (See 3.5, 3.6)
 **Q117: A** — OSHA training records are retained for 3 years. (See 3.6) `[29 CFR § 1910.1030]`
-**Q118: B** — A blood splash to mucous membranes is flushed with water or saline; medical evaluation per protocol. (See 3.6)
-**Q119: B** — Regulated medical waste goes in red bags with biohazard labels per state DEP rules. (See 3.6)
-**Q120: B** — Provide accurate recall-notice-based information per pharmacy policy. (See 3.6, cross-ref Part 5.4)
+**Q118: D** — A blood splash to mucous membranes is flushed with water or saline; medical evaluation per protocol. (See 3.6)
+**Q119: D** — Regulated medical waste goes in red bags with biohazard labels per state DEP rules. (See 3.6)
+**Q120: D** — Provide accurate recall-notice-based information per pharmacy policy. (See 3.6, cross-ref Part 5.4)
+**Q121: B** — Tranexamic acid injection was added in the January 2024 update after fatal intrathecal route errors from vial confusion. (See 3.1) `[ISMP High-Alert Acute Care List, January 2024 update]`
+**Q122: D** — Paralytics such as succinylcholine, rocuronium, and vecuronium cause respiratory arrest without ventilation; vial confusion with non-paralytic drugs has produced sentinel events. (See 3.1)
+**Q123: C** — High-alert status reflects harm severity when an error occurs; CSA scheduling reflects abuse potential. Concentrated KCl injection is high-alert and not controlled. (See 3.1)
+**Q124: B** — EPINEPHrine is the anaphylaxis and code drug; ePHEDrine is used for operative hypotension and as an oral decongestant. (See 3.2)
+**Q125: C** — lamoTRIgine is an anticonvulsant and mood stabilizer requiring slow titration for SJS risk; lamiVUDine is the antiretroviral. (See 3.2, 2.4)
+**Q126: A** — An adverse drug reaction is harm at normal therapeutic doses and is a subset of adverse drug events; it is not error-driven. (See 3.3) `[NCC MERP Taxonomy]`
+**Q127: D** — The index runs from Category A (circumstance with potential for error) through Category I (error contributed to death) — nine categories. (See 3.3)
+**Q128: C** — Just culture consoles human error, coaches at-risk behavior, and disciplines reckless behavior. (See 3.3)
+**Q129: D** — The fishbone diagram is the visual cause-and-effect tool organized by those categories; Five Whys is the iterative questioning tool. (See 3.3)
+**Q130: C** — Terminally sterilized with passing sterility testing gives 45 days room temperature, 60 days refrigerated, and 90 days frozen. (See 3.4) `[USP <797> §14.3]`
+**Q131: B** — Category 3 tightens surface sampling to weekly and viable air sampling to monthly. (See 3.4) `[USP <797> §8]`
+**Q132: D** — The containment isolator (CACI) is the hazardous-drug counterpart of the CAI, alongside the Class II or Class III BSC. (See 3.4, 3.5)
+**Q133: C** — USP <800> says a CSTD should be used for compounding when the dosage form allows, but must be used for administration. (See 3.5)
+**Q134: B** — Antineoplastic HDs that require any manipulation beyond counting or repackaging get full USP <800> controls with no AoR alternative. (See 3.5)
+**Q135: C** — Medical records are kept 30 years past employment; training records are kept 3 years. (See 3.6) `[29 CFR § 1910.1030]`
+**Q136: D** — Sulfonylureas are the oral hypoglycemic category on the ISMP community/ambulatory high-alert list. (See 3.1)
+**Q137: B** — Prednisone is a prodrug activated to prednisolone in the liver, so the active form is preferred in pediatric and hepatic-impaired patients. (See 3.2, 2.2)
+**Q138: C** — The ante-room is ISO Class 8, tightened to ISO Class 7 when the buffer room runs negative pressure. (See 3.4) `[USP <797> §4]`
+**Q139: B** — Gowns change every 2–3 hours or per the manufacturer, and immediately after a spill or splash; the 30-minute interval belongs to chemo gloves. (See 3.5)
+**Q140: A** — Sharps containers are sealed at three-quarters capacity and are never re-opened. (See 3.6)
 
 \newpage

@@ -7,11 +7,11 @@
  *
  * Trim:        8.5 × 11 paperback
  * Spine:       0.6637 in (295 pp × 0.00225 in/page white-paper B&W)
- * Wrap total:  17.9137 × 11.25 in (incl. 0.125 in bleed each edge)
+ * Wrap total:  17.9632 × 11.25 in (incl. 0.125 in bleed each edge)
  */
 
 @page {
-    size: 17.9137in 11.25in;
+    size: 17.9632in 11.25in;
     margin: 0;
     background: #1F4E5F;
 }
@@ -19,13 +19,13 @@
 * { margin: 0; padding: 0; box-sizing: border-box; }
 
 body.wrap {
-    width: 17.9137in;
+    width: 17.9632in;
     height: 11.25in;
     background: #1F4E5F;
 }
 
 .wrap-image {
-    width: 17.9137in;
+    width: 17.9632in;
     height: 11.25in;
     background-image: url("wrap-full.png");
     background-repeat: no-repeat;

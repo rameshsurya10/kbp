@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 468 240" font-family="Georgia, 'Times New Roman', serif">
+  <!-- Original illustration for this book: worked chemical-equation-balancing layout for the combustion of methane (CH4 + 2 O2 -> CO2 + 2 H2O), with an atom-count check table, for the chemistry portion of Scientific Reasoning
+       Credit line: original illustration by the author. See figures/SOURCES.md. -->
+  <rect x="0" y="0" width="468" height="240" fill="#FFFFFF" />
+  <text x="234.0" y="20" text-anchor="middle" font-size="14" font-weight="bold" fill="#1A1A1A">Balancing a chemical equation</text>
+  <text x="234.0" y="56" text-anchor="middle" font-size="17" fill="#1A1A1A">CH<tspan baseline-shift="sub" font-size="11">4</tspan> + <tspan fill="#B23A48" font-weight="bold">2</tspan> O<tspan baseline-shift="sub" font-size="11">2</tspan>  →  CO<tspan baseline-shift="sub" font-size="11">2</tspan> + <tspan fill="#B23A48" font-weight="bold">2</tspan> H<tspan baseline-shift="sub" font-size="11">2</tspan>O</text>
+  <text x="234.0" y="74" text-anchor="middle" font-size="10" fill="#555555">(coefficients shown in color are the numbers added to balance the equation)</text>
+  <rect x="90" y="100" width="90" height="26" fill="#F6E7E9" stroke="#1A1A1A" stroke-width="0.75" />
+  <text x="135.0" y="117" text-anchor="middle" font-size="10" font-weight="bold" fill="#1A1A1A">Element</text>
+  <rect x="180" y="100" width="130" height="26" fill="#F6E7E9" stroke="#1A1A1A" stroke-width="0.75" />
+  <text x="245.0" y="117" text-anchor="middle" font-size="10" font-weight="bold" fill="#1A1A1A">Reactants (left)</text>
+  <rect x="310" y="100" width="130" height="26" fill="#F6E7E9" stroke="#1A1A1A" stroke-width="0.75" />
+  <text x="375.0" y="117" text-anchor="middle" font-size="10" font-weight="bold" fill="#1A1A1A">Products (right)</text>
+  <rect x="90" y="126" width="90" height="26" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.75" />
+  <text x="135.0" y="143" text-anchor="middle" font-size="11" fill="#1A1A1A">C</text>
+  <rect x="180" y="126" width="130" height="26" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.75" />
+  <text x="245.0" y="143" text-anchor="middle" font-size="9.5" fill="#1A1A1A">1 (from CH₄)</text>
+  <rect x="310" y="126" width="130" height="26" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.75" />
+  <text x="375.0" y="143" text-anchor="middle" font-size="9.5" fill="#1A1A1A">1 (from CO₂)</text>
+  <rect x="90" y="152" width="90" height="26" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.75" />
+  <text x="135.0" y="169" text-anchor="middle" font-size="11" fill="#1A1A1A">H</text>
+  <rect x="180" y="152" width="130" height="26" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.75" />
+  <text x="245.0" y="169" text-anchor="middle" font-size="9.5" fill="#1A1A1A">4 (from CH₄)</text>
+  <rect x="310" y="152" width="130" height="26" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.75" />
+  <text x="375.0" y="169" text-anchor="middle" font-size="9.5" fill="#1A1A1A">4 (from 2 H₂O)</text>
+  <rect x="90" y="178" width="90" height="26" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.75" />
+  <text x="135.0" y="195" text-anchor="middle" font-size="11" fill="#1A1A1A">O</text>
+  <rect x="180" y="178" width="130" height="26" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.75" />
+  <text x="245.0" y="195" text-anchor="middle" font-size="9.5" fill="#1A1A1A">4 (from 2 O₂)</text>
+  <rect x="310" y="178" width="130" height="26" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.75" />
+  <text x="375.0" y="195" text-anchor="middle" font-size="9.5" fill="#1A1A1A">4 (from CO₂ + 2 H₂O)</text>
+  <text x="234.0" y="228" text-anchor="middle" font-size="10.5" fill="#1A1A1A">Every element's atom count matches on both sides: the equation is balanced.</text>
+</svg>

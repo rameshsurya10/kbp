@@ -32,7 +32,7 @@ MUTED = (176, 190, 208)
 # Derived from PAGE_COUNT so the spine tracks the interior. The formula reproduces
 # the previous hardcoded 144pp values exactly (W=3772, SPINE_L=1837, SPINE_R=1934).
 DPI = 300
-PAGE_COUNT = 149                # final interior -- RECOMPUTE BEFORE UPLOAD
+PAGE_COUNT = 150                # final interior -- RECOMPUTE BEFORE UPLOAD
 SPINE_PX = round(PAGE_COUNT * 0.002252 * DPI)
 W = round((12.25 + PAGE_COUNT * 0.002252) * DPI)
 H = round(9.25 * DPI)

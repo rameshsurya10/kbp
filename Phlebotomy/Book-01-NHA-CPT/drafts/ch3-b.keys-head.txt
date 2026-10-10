@@ -1,0 +1,2 @@
+Q56-Q58 key letters (controller only): B B C
+(Set after reading ch3-a.keys-tail.txt: Q56 differs from Part A Q55; Part A + Part B concatenated = max run 2, 0 repeated 4-windows. Seam fixed by swapping option order inside 12 items, content unchanged.)

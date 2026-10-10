@@ -18,11 +18,11 @@ B. "N"
 C. "P"
 D. "T"
 
-**Q2.** The N endorsement lets a driver:
-A. Pull triples
-B. Carry passengers
-C. Haul liquid or gas in bulk in a tank
-D. Drive a school bus
+**Q2.** Each question on the N test gives you:
+A. Two choices
+B. Three choices
+C. Four answer choices
+D. An "all of the above" option
 
 **Q3.** You earn the N endorsement by:
 A. A federal permit
@@ -48,11 +48,11 @@ B. No — only hazmat counts
 C. Only on interstates
 D. Only for fuel
 
-**Q7.** The X endorsement combines:
-A. P and S
-B. H and N
-C. N and T
-D. H and P
+**Q7.** The four areas the N test hammers are inspection, surge and tank types, loading and weight, and:
+A. Engine repair
+B. Driving safely
+C. Fuel taxes
+D. Trailer hitching
 
 **Q8.** X is required to haul:
 A. Passengers
@@ -160,11 +160,11 @@ D. Spare tires
 
 ## Drill C — Surge and Tank Types
 
-**Q25.** Liquid surge happens in a tank that is:
-A. Completely full
-B. Partly filled
-C. Empty
-D. New
+**Q25.** When the wave rolls toward the rear, it shoves the truck:
+A. Downward
+B. Backward
+C. Sideways only
+D. Nowhere
 
 **Q26.** When you stop, the liquid first surges:
 A. Down
@@ -264,11 +264,11 @@ B. Outage
 C. A baffle
 D. Following distance
 
-**Q42.** Outage is needed because liquids:
-A. Stay the same
-B. Shrink when warm
-C. Expand when warm
-D. Get lighter
+**Q42.** The legal weight limit is the most weight that may be carried by:
+A. One compartment
+B. The manhole cover
+C. The axles and the rig
+D. The baffles
 
 **Q43.** Different liquids need different outage because they:
 A. Are all hazmat
@@ -454,11 +454,11 @@ B. Have no brakes
 C. Must stop forever
 D. Should speed up
 
-**Q73.** With ABS, in a hard stop you should be able to:
-A. Stop in half the distance
-B. Steer around an obstacle while braking
-C. Follow closer safely
-D. Skip the inspection
+**Q73.** ABS is no substitute for:
+A. A valid CDL
+B. Good braking technique
+C. The manhole gasket
+D. The retarder
 
 **Q74.** Recover from a skid on a top-heavy tank:
 A. By accelerating
@@ -475,12 +475,12 @@ D. Stay smooth; avoid over-correcting
 ### Answer Key — Rapid-Review Drill
 
 **Q1: B** — Tank Vehicles is the "N" endorsement. (See 1.1)
-**Q2: C** — N covers hauling liquid or gas in bulk in a tank. (See 1.1)
+**Q2: C** — The test is multiple choice with four answer choices and no "all of the above." (See 1.3)
 **Q3: D** — N is earned on a written test; no separate N driving test. (See 1.1)
 **Q4: B** — One tank rated over 119 gallons. (See 1.2)
 **Q5: B** — Total rated capacity of 1,000 gallons or more. (See 1.2)
 **Q6: A** — The rule is about tank size, not cargo; milk or water can trigger N. (See 1.2)
-**Q7: B** — X = H + N. (See 1.4)
+**Q7: B** — The fourth high-yield area is driving safely. (See 1.5)
 **Q8: C** — X is required to haul liquid hazmat in bulk. (See 1.4)
 **Q9: B** — About 20 questions (can vary by state). (See 1.3)
 **Q10: C** — 80% to pass. (See 1.3)
@@ -498,7 +498,7 @@ D. Stay smooth; avoid over-correcting
 **Q22: C** — A missing gasket lets the load leak. (See 2.2)
 **Q23: D** — A serious safety defect means don't drive until repaired. (See 2.4)
 **Q24: A** — Manhole covers and gaskets, with valves and vents, are most-asked. (See 2.2)
-**Q25: B** — Surge happens in a partly filled tank. (See 3.1)
+**Q25: B** — The load pushes the truck in whatever direction the wave moves — back wave, backward push. (See 3.1)
 **Q26: C** — When you stop, the liquid first surges forward. (See 3.1)
 **Q27: D** — Surge pushes the truck in the direction the wave moves. (See 3.1)
 **Q28: A** — Surge can shove a stopped truck forward on ice. (See 3.1)
@@ -515,7 +515,7 @@ D. Stay smooth; avoid over-correcting
 **Q39: D** — Balance the weight across axles. (See 3.4)
 **Q40: A** — Never load a cargo tank completely full. (See 4.1)
 **Q41: B** — The expansion space is called outage. (See 4.1)
-**Q42: C** — Liquids expand when warm, so you leave outage. (See 4.1)
+**Q42: C** — Legal weight limits are the maximum the axles and rig are allowed to carry. (See 4.3)
 **Q43: D** — Different liquids expand by different amounts. (See 4.2)
 **Q44: A** — Outage depends on the load's temperature when filled. (See 4.2)
 **Q45: B** — The three limits are outage, legal weight, and the liquid's weight (density). (See 4.3)
@@ -546,7 +546,7 @@ D. Stay smooth; avoid over-correcting
 **Q70: C** — The ABS malfunction lamp is yellow. (See 6.4)
 **Q71: D** — It lights briefly at start-up, then goes out. (See 6.4)
 **Q72: A** — A lit lamp means an ABS fault; you still have normal brakes. (See 6.4)
-**Q73: B** — With ABS you should be able to steer around an obstacle while braking. (See 6.3)
+**Q73: B** — ABS does not replace good braking technique. (See 6.3)
 **Q74: C** — Recover gently, without over-correcting. (See 6.5)
 **Q75: D** — Stay smooth and avoid over-correcting. (See 6.5)
 

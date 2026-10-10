@@ -133,11 +133,11 @@ B. 45 seconds
 C. 3 minutes
 D. 10 minutes
 
-**Q4.** The low air pressure warning must come on before pressure drops below about:
-A. 20 psi
-B. 45 psi
-C. 60 psi
-D. 100 psi
+**Q4.** Across state manuals, the low air pressure warning is described as coming on somewhere in the band of:
+A. 20 to 45 psi
+B. 55 to 75 psi
+C. 85 to 100 psi
+D. 120 to 140 psi
 
 **Q5.** Spring brakes on a truck or tractor come fully on by themselves at about:
 A. 20 to 45 psi
@@ -228,7 +228,7 @@ D. Start at 10 and subtract
 **Q1: C** — The governor cut-out, where the compressor stops, is about 125 psi. (See 5.2)
 **Q2: B** — The governor cut-in, where the compressor starts, is about 100 psi. (See 5.2)
 **Q3: B** — On a dual air system, pressure should build 85 to 100 psi within 45 seconds. (See 5.3)
-**Q4: C** — The low air warning must come on before pressure drops below about 60 psi. (See 5.4)
+**Q4: B** — State manuals describe the warning in the 55 to 75 psi band; the rule of thumb is by about 60. (See 5.4)
 **Q5: A** — Spring brakes come fully on by themselves at about 20 to 45 psi. (See 5.5)
 **Q6: C** — The safety valve is usually set to open at 150 psi. (See 5.1)
 **Q7: B** — The low air warning (about 60) comes on at a higher pressure than the spring brakes (20–45). (See 5.5)

@@ -165,24 +165,24 @@ fast, apply it clean.*
 | | |
 |---|---:|
 | Chapter 1 · Part C at a Glance | 11 |
-| Chapter 2 · Code Anatomy — The Universal Parts of a Welding Code | 23 |
-| Chapter 3 · Tab-and-Index Setup — Building Your Own Fast Path | 43 |
-| Chapter 4 · Tables and Figures — Reading Them Fast, Without Slipping a Column | 60 |
-| Chapter 5 · Find-the-Clause Method — A Repeatable Four-Step Lookup | 80 |
-| Mixed Review 1 — The Navigation Method (Chapters 1–5) | 95 |
-| Chapter 6 · Which Code Should You Pick? — D1.1 vs API 1104 | 104 |
-| Chapter 10 · AWS D1.1 Structure Map — Clause by Clause, Location Only | 116 |
-| Chapter 11 · High-Frequency D1.1 Lookups and Navigation Traps | 136 |
-| Chapter 12 · Timed Navigation Drills — AWS D1.1 | 160 |
-| Mixed Review 2 — D1.1 Track | 182 |
-| Chapter 13 · API 1104 Structure Map — Section by Section, Location Only | 190 |
-| Chapter 14 · High-Frequency API 1104 Lookups and Navigation Traps | 210 |
-| Chapter 15 · Timed Navigation Drills — API 1104 | 233 |
-| Mixed Review 3 — API 1104 Track | 10 |
-| Chapter 20 · WeldPass Practice Clause Set, Rev. A | 265 |
-| Simulated Part C Exam — AWS D1.1 | 274 |
-| Simulated Part C Exam — API 1104 | 291 |
-| Chapter 24 · Rapid-Fire Review Drill | 308 |
+| Chapter 2 · Code Anatomy — The Universal Parts of a Welding Code | 25 |
+| Chapter 3 · Tab-and-Index Setup — Building Your Own Fast Path | 49 |
+| Chapter 4 · Tables and Figures — Reading Them Fast, Without Slipping a Column | 68 |
+| Chapter 5 · Find-the-Clause Method — A Repeatable Four-Step Lookup | 92 |
+| Mixed Review 1 — The Navigation Method (Chapters 1–5) | 111 |
+| Chapter 6 · Which Code Should You Pick? — D1.1 vs API 1104 | 120 |
+| Chapter 10 · AWS D1.1 Structure Map — Clause by Clause, Location Only | 133 |
+| Chapter 11 · High-Frequency D1.1 Lookups and Navigation Traps | 153 |
+| Chapter 12 · Timed Navigation Drills — AWS D1.1 | 177 |
+| Mixed Review 2 — D1.1 Track | 203 |
+| Chapter 13 · API 1104 Structure Map — Section by Section, Location Only | 212 |
+| Chapter 14 · High-Frequency API 1104 Lookups and Navigation Traps | 232 |
+| Chapter 15 · Timed Navigation Drills — API 1104 | 255 |
+| Mixed Review 3 — API 1104 Track | 283 |
+| Chapter 20 · WeldPass Practice Clause Set, Rev. A | 292 |
+| Simulated Part C Exam — AWS D1.1 | 301 |
+| Simulated Part C Exam — API 1104 | 318 |
+| Chapter 24 · Rapid-Fire Review Drill | 336 |
 
 
 
@@ -427,6 +427,41 @@ B. Speed alone, regardless of whether the located provision is correct
 C. Memorizing as much of the code as possible before exam day  
 D. Reading the entire code book once from cover to cover before the exam  
 
+**Q16.** This book calls Part C a navigation test rather than a memory test. What is the  
+basis for that description?
+A. Part C questions are shorter than Part A's  
+B. The code book supplies the answers directly in its own index  
+C. What is being timed is the speed of a correct lookup, not the depth of what the candidate already knows by heart  
+D. Part C questions never involve welding theory at all  
+
+**Q17.** What does this book treat as the practical difference, for preparation purposes,  
+between the document used in Part B and the one used in Part C?
+A. Part C's document is one the candidate selects and gets to know in advance; Part B's is read cold at the station  
+B. Both are handed over at the station, but Part C's is longer  
+C. Part C supplies a short code excerpt while Part B requires memorization  
+D. Neither part involves a document at all  
+
+**Q18.** A candidate notices they are reading a clause end to end, hunting for the right  
+sentence. What does this chapter say that signals?
+A. That the clause is poorly written and the question should be skipped  
+B. That the candidate picked the wrong code and should switch  
+C. That the scenario has no answer anywhere in the code  
+D. That the candidate is already behind, and needs the faster path Part 1 of this book trains  
+
+**Q19.** This chapter describes the skill Part C scores as a two-part loop repeated once  
+per question. What are the two parts?
+A. Memorizing the governing clause, then reciting it  
+B. Correct identification of the governing topic, then fast and accurate lookup and application  
+C. Reading the index, then reading the table of contents  
+D. Measuring the specimen, then judging it against a specification  
+
+**Q20.** Why does this chapter say to practice on the same physical copy you intend to  
+carry?
+A. Because navigating an unfamiliar copy at the station costs time the candidate does not have  
+B. Because a second copy would be confiscated at check-in  
+C. Because different copies carry different clause content  
+D. Because a visibly used copy scores better  
+
 <div class="pagebreak"></div>
 
 ### Answer Key
@@ -446,6 +481,11 @@ D. Reading the entire code book once from cover to cover before the exam
 **Q13: A** — The loop is correct identification of the governing topic followed by fast, accurate lookup and application.  
 **Q14: B** — Read Part 1 (the universal method) once, then go directly to your chosen code's self-contained track.  
 **Q15: A** — The hook emphasizes identifying the right topic first, then navigating to it quickly and accurately — not speed alone or raw memorization.  
+**Q16: C** — Part C times the speed of a correct lookup, not the depth of memorized knowledge, which is exactly what makes it a navigation test.  
+**Q17: A** — Part C is worked from a code the candidate chooses and prepares in advance; Part B works from a specification read cold at the station.  
+**Q18: D** — Reading a clause end to end hunting for a sentence means the candidate is already behind and needs the faster path Part 1 trains.  
+**Q19: B** — The loop is correct identification of the governing topic, followed by fast, accurate lookup and application.  
+**Q20: A** — An unfamiliar copy costs navigation time at the station; practicing on the copy you will carry removes that cost.  
 
 
 
@@ -882,6 +922,79 @@ B. Read the entire book start to finish, then answer
 C. Identify the governing topic/clause area, jump there via the TOC or tabs, then follow any cross-reference to the table or figure that supplies the actual value  
 D. Open the informative annex first, then work backward toward the clause text  
 
+**Q31.** A candidate is reading a provision numbered three levels deep and needs the  
+broader requirement that frames it. Where do they read next?
+A. Upward through the two shallower levels, since each one frames the level nested inside it  
+B. Downward into the next level of decimal detail, since deeper levels restate the broader rule  
+C. Into the index, under the first digit of the number  
+D. Into the nearest informative annex  
+
+**Q32.** Two tables inside the same clause both return a value keyed to thickness, but  
+only one of them also requires a material category. A scenario supplies both a thickness
+and a category. What does that tell the candidate?
+A. Either table may be used, since both are keyed to thickness  
+B. The table requiring fewer inputs is faster and therefore the correct choice  
+C. The extra detail is a signal about which table the scenario expects — but the table's own title, not the number of inputs, is what confirms the match  
+D. The category can be ignored once the thickness row has been located  
+
+**Q33.** A candidate finds a figure whose drawn shape matches the scenario's joint, but  
+whose caption names a measurement point the scenario never mentions. What is the correct
+reading?
+A. The figure governs, because the shape matched  
+B. The figure is misprinted and should be disregarded  
+C. The scenario cannot be answered from any figure  
+D. A shape match alone is not enough — the labeled point has to match what the scenario asks about before the figure is used  
+
+**Q34.** Why can a code's definitions section change the answer to a question that never  
+mentions a definition at all?
+A. Because definitions sections carry the acceptance tables  
+B. Because a defined term used inside a clause carries the code's meaning rather than everyday shop-floor usage, and that can change which clause governs  
+C. Because definitions are numbered last and therefore override earlier clauses  
+D. Because a definitions section restates every requirement in plainer words  
+
+**Q35.** A candidate reads a passage that explains why a requirement exists and what  
+problem it prevents, but that states no requirement of its own. What have they most
+likely found?
+A. Commentary — explanatory material supporting the adjacent numbered clause without replacing it  
+B. A normative annex  
+C. A definitions entry  
+D. A table footnote  
+
+**Q36.** A clause resolves its requirement by pointing to a document outside the code  
+itself. What has to happen before that requirement can be applied?
+A. Substitute the nearest comparable value found elsewhere inside the code  
+B. Treat the pointer as optional, since only the code itself is binding  
+C. Confirm which outside document the code actually recognizes, since the pointer — not the candidate's memory — decides which one applies  
+D. Skip the question, since an outside document is never on the desk  
+
+**Q37.** A candidate knows the exact term a scenario turns on but has no idea which  
+clause discusses it. Which tool is built for exactly that situation?
+A. The table of contents, because it lists every term alphabetically  
+B. A table footnote  
+C. The nearest figure caption  
+D. The index, because it is organized around vocabulary and points to where a term is discussed  
+
+**Q38.** What does an annex's letter tell a candidate about whether its content is  
+binding?
+A. Earlier letters are binding; later letters are reference only  
+B. Nothing — only the printed label, normative or informative, settles binding status  
+C. A lettered annex is always binding while a numbered appendix never is  
+D. The letter indicates how many tables the annex contains  
+
+**Q39.** A superscript symbol sits on one single cell of a table rather than on the  
+column header. What is the correct reading of that symbol's scope?
+A. It modifies the entire column beneath the header  
+B. It modifies the entire table  
+C. It modifies only the marked cell, unless the note itself states a wider scope  
+D. It marks a value the code has withdrawn  
+
+**Q40.** A scenario could plausibly be answered from a clause, from a table, and from an  
+informative annex, all on the same topic. Which does the candidate apply, and why?
+A. The clause and the table it points to, because an informative annex cannot impose a requirement  
+B. The informative annex, because it is written in plainer language  
+C. Whichever is reached first, because all three say the same thing  
+D. The table alone, because a table always overrides clause text  
+
 <div class="pagebreak"></div>
 
 ### Answer key
@@ -916,6 +1029,16 @@ D. Open the informative annex first, then work backward toward the clause text
 **Q28: B** — Skipping the normative/informative check risks either treating guidance as binding or skipping a real requirement — either produces a wrong answer.  
 **Q29: B** — Decimal depth signals specificity and nesting, letting a reader narrow a search fast without reading unrelated material.  
 **Q30: C** — Identify the governing topic, jump there via the TOC or tabs, then follow any cross-reference to the table or figure supplying the value — the fastest general path.  
+**Q31: A** — Each shallower decimal level frames the level nested inside it, so the broader requirement is read upward, never downward.  
+**Q32: C** — The scenario's extra detail hints at which table is intended, but only the table's own title confirms it.  
+**Q33: D** — A figure is matched on its labels, not its silhouette; the named point has to appear on the figure before it can be used.  
+**Q34: B** — A defined term carries the code's own meaning inside a clause, and that meaning can send the candidate to a different clause entirely.  
+**Q35: A** — Explanatory material that states no requirement of its own, sitting beside the clause it explains, is commentary.  
+**Q36: C** — A cross-reference to an outside document is a required stop; the code itself names which document applies.  
+**Q37: D** — The index is organized by vocabulary and is the right tool when the term is known but its location is not.  
+**Q38: B** — An annex letter carries no meaning about binding status; only the printed normative or informative label does.  
+**Q39: C** — A symbol attached to a single cell modifies that cell alone unless the note itself states otherwise.  
+**Q40: A** — The numbered clause and the table it points to carry the requirement; an informative annex can support an answer but cannot impose one.  
 
 
 
@@ -1249,6 +1372,76 @@ B. To replace the code's own definitions section with a personal glossary
 C. To reduce the time spent physically locating a governing provision, so more of the clock is available for reading and applying it correctly  
 D. To guarantee a passing score regardless of how the located provision is applied  
 
+**Q26.** What is the practical consequence of tabbing many more pages than this chapter  
+recommends?
+A. The book falls open more reliably at every page  
+B. The edge of the book stops working as a visual index, so finding a tab becomes no faster than finding an untabbed page  
+C. The tabs become binding on the exam administrator  
+D. The code's own index becomes unnecessary  
+
+**Q27.** Which set best matches the six high-traffic categories this chapter recommends  
+tabbing?
+A. Scope, references, definitions, symbols, units, index  
+B. Cover, spine, foreword, preface, appendix, index  
+C. Every clause heading, every table, every figure, every annex, every footnote, every page  
+D. Definitions, acceptance criteria, tables, figures, prequalified joint details, qualification  
+
+**Q28.** What single rule does this chapter place above the particular colors chosen for  
+a tab system?
+A. Consistency — the same color always means the same category, and no color is ever reused for two categories in the same book  
+B. Brightness — the colors have to be fluorescent to register quickly  
+C. Quantity — more colors always navigate faster  
+D. Order — the colors have to run in rainbow sequence from front to back  
+
+**Q29.** A scenario clearly does not belong to any of the six tabbed categories. What  
+does this chapter direct?
+A. Guess at the nearest tab and read outward from it  
+B. Add a new tab on the spot during the exam  
+C. Fall back to the index or the table of contents rather than hunting near an unrelated tab  
+D. Skip the question and do not return to it  
+
+**Q30.** Where does the content of a personal quick-index come from?  
+A. The code's own index, copied onto a single sheet  
+B. The candidate's own practice — every location that took longer to find than it should have  
+C. A list published by the certifying body  
+D. The table of contents, transcribed in full  
+
+**Q31.** Which kind of location is better served by a personal quick-index than by a  
+page-edge tab?
+A. The definitions section, opened on nearly every ambiguous scenario  
+B. The acceptance-criteria tables, opened on a large share of scenarios  
+C. The qualification clauses, a recurring scenario category in their own right  
+D. A location needed only occasionally, which would otherwise consume page-edge space  
+
+**Q32.** When does this chapter say to confirm what pre-marking your exam copy is allowed  
+to carry?
+A. Early in preparation, so the tabbing and color system can be built or adjusted within whatever limits apply  
+B. On exam day, at check-in  
+C. Only if the book is turned away at the door  
+D. After a first attempt, if that attempt is unsuccessful  
+
+**Q33.** Why does this chapter insist on drilling against your own tabbed copy rather  
+than a clean one?
+A. Because a clean copy is not permitted in the exam room  
+B. Because tabs wear out and have to be replaced shortly before the exam  
+C. Because the speed of the system comes from muscle memory, and muscle memory only builds on the copy you will actually carry  
+D. Because a clean copy carries a different table of contents  
+
+**Q34.** A candidate with a well-tabbed book still answers a question wrong after landing  
+on exactly the right page. What does this chapter say that failure demonstrates?
+A. That the tab was the wrong color for the category  
+B. That tabbing speeds up arrival but never substitutes for understanding how to read what is there  
+C. That the index should have been used instead of the tab  
+D. That the code edition must be wrong  
+
+**Q35.** A scenario plainly asks for an accept/reject call. In a working color-coded  
+system, what should be happening before the candidate has finished re-reading the
+scenario?
+A. The index should already be open at the term  
+B. The table of contents should already be open  
+C. A fresh tab should be going onto the page  
+D. The hand should already be moving toward the acceptance-criteria color  
+
 <div class="pagebreak"></div>
 
 ### Answer key
@@ -1278,6 +1471,16 @@ D. To guarantee a passing score regardless of how the located provision is appli
 **Q23: A** — Figures showing joint configurations or repeated measurement points are referenced often enough across scenarios to justify direct tabbing, even though the limit itself usually lives in a nearby table or clause.  
 **Q24: A** — Tab locations used constantly; reserve the personal quick-index for locations that come up only occasionally.  
 **Q25: C** — The system's goal is to minimize time spent physically locating a provision, freeing more of the clock for reading and applying it correctly.  
+**Q26: B** — Over-tabbing destroys the visual index the system depends on; a book tabbed everywhere is no faster than a book tabbed nowhere.  
+**Q27: D** — The six recommended categories are definitions, acceptance criteria, tables, figures, prequalified joint details, and qualification.  
+**Q28: A** — Consistency outranks the particular colors: one color per category, never reused, every time.  
+**Q29: C** — A scenario outside the tabbed categories is the signal to fall back on the index or table of contents, not to hunt near an unrelated tab.  
+**Q30: B** — A personal quick-index is a byproduct of practice, built from the locations that actually slowed the candidate down.  
+**Q31: D** — Tab what is used every time; reserve the quick-index for locations needed only occasionally, which would otherwise cost page-edge space.  
+**Q32: A** — Confirm pre-marking rules early in preparation so the system can be built or adjusted well inside whatever limits apply.  
+**Q33: C** — The system's speed is muscle memory, and muscle memory only builds on the copy the candidate will actually carry.  
+**Q34: B** — Landing on the right page and still misreading it shows that a tab speeds arrival but never replaces understanding the code's anatomy.  
+**Q35: D** — In a working system the hand reaches the acceptance-criteria color while the eyes are still finishing the scenario.  
 
 
 
@@ -1701,6 +1904,74 @@ B. Because every code merges its tables and figures into one combined appendix
 C. Because a realistic Part C scenario often requires locating the right figure to understand where a measurement applies and the right table to learn the limit that applies there — both skills are used together on the same lookup  
 D. Because footnotes appear exclusively in figures, requiring the two to be cross-checked  
 
+**Q31.** Using Table WP-4.1, a scenario states a thickness of 1/2 in and Treatment  
+Group B. What is the minimum hold time?
+A. 15 minutes  
+B. 35 minutes  
+C. 25 minutes  
+D. 40 minutes  
+
+**Q32.** A scenario gives a thickness of 2 in, Treatment Group B, and ambient conditions  
+in Temperature Band 1. Using Table WP-4.1, what is the minimum hold time?
+A. 60 minutes — the footnote is attached only to the Category IV, Group A cell, so it does not reach Group B  
+B. 70 minutes — the footnote's 10 minutes is added  
+C. 80 minutes  
+D. 40 minutes  
+
+**Q33.** Now change two of the three inputs from the previous question, keeping  
+Temperature Band 1: Treatment Group A, at a thickness of 1-3/4 in. Using Table WP-4.1,
+what is the minimum hold time?
+A. 40 minutes  
+B. 25 minutes  
+C. 55 minutes  
+D. 50 minutes — the marked cell's footnote adds 10 minutes under Band 1 conditions  
+
+**Q34.** Using Table WP-4.2, what value applies at a thickness of 0.750 in?  
+A. 20, by rounding down to the nearer printed thickness  
+B. 30, by linear interpolation between the two printed points  
+C. 40, by rounding up to the nearer printed thickness  
+D. No value applies, because 0.750 in is not printed  
+
+**Q35.** Using Table WP-4.2, what value applies at a thickness of 0.625 in?  
+A. 25  
+B. 20  
+C. 30  
+D. 35  
+
+**Q36.** Using Table WP-4.1, a scenario states a thickness of exactly 3/8 in. Which  
+category applies?
+A. Category II, because "over 3/8 in" takes in 3/8 in itself  
+B. Either Category I or Category II, since the boundary is ambiguous  
+C. Category I, because its row reads "up to 3/8 in" while Category II starts above 3/8 in  
+D. Category III  
+
+**Q37.** A scenario asks about a step height measured at the inner surfaces of two butted  
+pieces. Which of this chapter's illustrative figures is the match, and on what basis?
+A. Figure WP-4.1, because a groove weld is made in a butt joint  
+B. Figure WP-4.2, because it labels a vertex  
+C. Figure WP-4.1, because Point R is a root-side point  
+D. Figure WP-4.3, because it is the figure labeling the inner-surface step-height reference point the scenario names  
+
+**Q38.** A scenario names the leg of a fillet weld as the feature in question. Which  
+labeled point on Figure WP-4.2 corresponds?
+A. Point H  
+B. Point L  
+C. Point V  
+D. Point T  
+
+**Q39.** What physical habit does this chapter give as the defense against a  
+column-slip?
+A. Anchor a fingertip at the target column's header, confirm the header text, then trace straight down to the row  
+B. Read the row from right to left instead of left to right  
+C. Cover the table with a sheet of paper and reveal one cell at a time  
+D. Read every cell in the row and choose the most plausible value  
+
+**Q40.** Why is a column-slip harder to catch than a misread row?  
+A. Because rows are always printed in bold  
+B. Because a column-slip makes the table unreadable  
+C. Because it returns a real, in-range, table-sourced number that simply answers a different question than the one asked  
+D. Because column headers are never printed on the same page as the values  
+
 <div class="pagebreak"></div>
 
 ### Answer key
@@ -1735,6 +2006,16 @@ D. Because footnotes appear exclusively in figures, requiring the two to be cros
 **Q28: C** — An invented, clearly labeled table teaches the same row/column/footnote lookup skill without any risk of reproducing real, copyrighted code table values.  
 **Q29: A** — The row wording "over 3/4 in to 1-1/2 in" includes 1-1/2 in as its own upper boundary, so an exact 1.500 in value belongs to that row (Category III).  
 **Q30: C** — Realistic Part C scenarios frequently require both a figure (to locate a feature) and a table (to learn its limit) on the same lookup, which is why the two skills are taught together.  
+**Q31: C** — 1/2 in falls in Category II ("over 3/8 in to 3/4 in"); Category II crossed with Group B gives 25 minutes.  
+**Q32: A** — 2 in is Category IV and Group B reads 60 minutes; the dagger footnote is attached to the Category IV, Group A cell only, so Band 1 adds nothing here.  
+**Q33: D** — 1-3/4 in is Category IV and Group A reads 40 minutes, and this is the one marked cell, so Band 1 conditions add the footnote's 10 minutes for 50 minutes.  
+**Q34: B** — 0.750 in sits halfway between the two printed points, so the value is halfway between 20 and 40 — that is 30, by interpolation rather than rounding.  
+**Q35: A** — 0.625 in sits one quarter of the way from 0.500 in to 1.000 in, so the value is one quarter of the way from 20 to 40 — that is 25.  
+**Q36: C** — Category I reads "up to 3/8 in" and so includes 3/8 in itself; Category II begins above that value.  
+**Q37: D** — Figure WP-4.3 is the figure whose labels name the inner-surface step-height reference point, which is the term the scenario actually uses.  
+**Q38: B** — Point L is the labeled leg point on each plate in Figure WP-4.2; H is the face and V is the vertex.  
+**Q39: A** — Anchor at the header, confirm the header text, then trace straight down — the fix for a column-slip is physical, not just mental.  
+**Q40: C** — A column-slip returns a genuine, in-range, table-sourced number, so nothing about the result looks wrong on its face.  
 
 
 
@@ -2063,6 +2344,75 @@ B. To eliminate the need to read the located clause before applying it
 C. To replace Step 1's classification with a random guess whenever time is short  
 D. To make each individual lookup fast and repeatable while protecting the overall clock across the full sitting, so no single question can derail the rest  
 
+**Q26.** A scenario supplies a measured dimension and asks whether the weld passes.  
+Which of the four question types is that, and what follows from it?
+A. A definition question, so the definitions section is the entry point  
+B. An acceptance question, so the entry point is whatever holds pass/fail limits — a tabbed acceptance-criteria category if one exists  
+C. A qualification question, so the qualification clauses are the entry point  
+D. A requirement question, so the general provisions are the entry point  
+
+**Q27.** A scenario asks whether a welder is approved to make a given production weld  
+before any welding starts. Which of the four question types is that?
+A. Definition  
+B. Acceptance  
+C. Requirement  
+D. Qualification  
+
+**Q28.** A scenario turns on a term the candidate has never seen and cannot associate  
+with any clause number. Which entry point does Step 2 select, no matter how well the book
+is tabbed?
+A. The index, because it is built around vocabulary  
+B. The tabs, because tabs are always the fastest route  
+C. The table of contents, because it lists topics in structural order  
+D. The nearest table, because tables are the fastest lookups in the book  
+
+**Q29.** What is the default order of speed among entry points when more than one is  
+plausible?
+A. Index, then tabs, then table of contents  
+B. Table of contents, then index, then tabs  
+C. Tabs, then table of contents, then index  
+D. Whichever was used last, to build a single consistent habit  
+
+**Q30.** Step 3 has two halves, and both are required. What specifically does the confirm  
+half read?
+A. The page number, checked against the index entry that sent you there  
+B. The heading of the clause landed on, checked against what the scenario is asking about  
+C. The last sentence of the clause, checked for a cross-reference  
+D. The table footnotes, checked for a modifier  
+
+**Q31.** Why does Step 4 treat "apply" and "move on" as a single motion rather than two  
+separate decisions?
+A. Because re-reading a clause is against exam rules  
+B. Because an answer locks as soon as it is entered  
+C. Because a second reading always changes the answer  
+D. Because once a provision has been correctly located and applied, further re-reading adds time without adding accuracy  
+
+**Q32.** Under the skip-and-return rule, when does a candidate come back to a flagged  
+question?
+A. Only after every question that fit inside the time budget has been answered  
+B. Immediately, after one more attempt at the same lookup  
+C. At the halfway point of the sitting, regardless of progress  
+D. Never — a flagged question is left blank  
+
+**Q33.** A flagged question still resists the four-step method on the second pass, with  
+little clock left. What does this chapter direct?
+A. Leave it blank rather than risk a wrong answer  
+B. Spend the remaining clock on it, since everything else is already answered  
+C. Select the best available choice rather than leaving it blank  
+D. Go back to Step 1 and re-read the whole scenario a third time  
+
+**Q34.** At what point in the sequence does classification happen?  
+A. After the first flip, once the neighborhood is visible  
+B. Before the book is opened at all, on one full read of the scenario  
+C. After the value has been read, as a check on the answer  
+D. Only for scenarios that obviously turn on a defined term  
+
+**Q35.** What does this chapter say classification costs, and what does it buy?  
+A. It costs minutes and buys seconds  
+B. It costs nothing and buys nothing measurable  
+C. It costs seconds and buys a second opinion on the answer already chosen  
+D. It costs seconds and saves minutes, by turning "where do I even start" into a targeted first move  
+
 <div class="pagebreak"></div>
 
 ### Answer key
@@ -2092,6 +2442,16 @@ D. To make each individual lookup fast and repeatable while protecting the overa
 **Q23: D** — Applying before confirming risks applying a provision from a clause that only appeared to match, since the confirm step is what actually verifies the match.  
 **Q24: A** — The correct sequence is classify the question, pick the entry point, jump and confirm the clause number, then apply and move on.  
 **Q25: D** — Combining the method with timing discipline makes each lookup fast and repeatable while protecting the clock across the whole sitting, so no single question derails the rest.  
+**Q26: B** — A supplied measurement plus a pass/fail question is an acceptance-type question, which points at whatever holds the pass/fail limits.  
+**Q27: D** — Approval of a welder, procedure, or process before production welding begins is a qualification-type question.  
+**Q28: A** — A genuinely unfamiliar term sends the candidate to the index regardless of how well the book is tabbed.  
+**Q29: C** — Tabs first, table of contents second, index third — but the scenario's own content, not habit, makes the final call.  
+**Q30: B** — The confirm half reads the heading landed on and verifies its topic actually matches the scenario before anything else is read.  
+**Q31: D** — Once a provision is located and applied correctly, re-reading spends clock without improving the answer.  
+**Q32: A** — Flagged questions are revisited only after every question that fit the budget has been answered.  
+**Q33: C** — On a second failed pass, select the best available choice rather than leaving the question blank.  
+**Q34: B** — Classification happens on a single full read of the scenario, before the book is opened at all.  
+**Q35: D** — Classification costs seconds and saves minutes by replacing an aimless search with a targeted first move.  
 
 
 
@@ -2129,11 +2489,12 @@ B. That the provision belongs to an annex, not a clause
 C. That the provision is informative rather than binding  
 D. That the provision was added in a recent edition of the code  
 
-**Q4.** What distinguishes a normative annex from an informative annex?  
-A. A normative annex is always placed before the numbered clauses  
-B. An informative annex always contains more tables than a normative annex  
-C. There is no meaningful distinction between the two  
-D. A normative annex carries binding requirements; an informative annex provides non-binding background or guidance  
+**Q4.** A candidate's lookup on a single question runs well past the per-question time  
+budget. Under the four-step method, what does that overrun most often signal?
+A. That the governing clause is simply longer than average and needs more reading time  
+B. That the candidate's code copy is the wrong edition  
+C. That every remaining question should be given a smaller budget to compensate  
+D. That Step 1 or Step 2 went wrong — the question type was misclassified, or the wrong entry point was chosen  
 
 **Q5.** Why does over-tabbing (marking too many pages) defeat the purpose of a tab  
 system?
@@ -2251,7 +2612,7 @@ D. API 1104 and ASME Section IX
 **Q1: B** — Part C measures the ability to find and correctly apply a governing provision quickly under a clock, not to recite it from memory.  
 **Q2: A** — Part C is scored independently of Part A and Part B, with its own passing mark.  
 **Q3: A** — Each added decimal level nests a narrower provision inside the broader topic above it.  
-**Q4: D** — A normative annex carries binding requirements like a main clause; an informative annex offers non-binding background or guidance.  
+**Q4: D** — An overrun usually traces back to a misclassified question type or a wrongly chosen entry point, not to a clause that simply takes longer to read.  
 **Q5: C** — A book tabbed on nearly every page loses the speed advantage of tabbing, since tabs work by concentrating attention on a small set of high-traffic locations.  
 **Q6: C** — What marking, tabbing, and highlighting a candidate's own code book may carry into the exam is a real administrative policy fact requiring confirmation.  
 **Q7: A** — "Over 3/4 in" excludes 3/4 in itself, so the boundary value belongs to the row ending "to 3/4 in" instead.  
@@ -2500,6 +2861,39 @@ B. Commit to that choice and study the matching track fully, since each track is
 C. Re-read this chapter before every drill in the chosen track  
 D. Switch codes partway through preparation to build familiarity with both  
 
+**Q16.** In this chapter's recommendation framework, in what order are the three factors  
+weighed?
+A. Speed first, stakes second, sector fit last  
+B. Sector fit first, navigation speed second, the stakes of the decision last  
+C. Stakes first, sector fit second, speed last  
+D. All three carry equal weight and are weighed at once  
+
+**Q17.** Per this chapter's guidance table, which factor decides for a candidate with  
+limited study time and no strong sector tie either way?
+A. Whichever code the candidate's employer purchased most recently  
+B. Whichever code carries more annexes  
+C. Sector fit, applied to the candidate's most recent job  
+D. The navigation learning curve — the smaller document is the shorter curve  
+
+**Q18.** Per the guidance table, what changes for a candidate who is already confident  
+tabbing and navigating a large document?
+A. Document size stops being the deciding factor, so sector fit can lead instead  
+B. The candidate should still take the smaller document  
+C. The candidate should prepare both codes and decide later  
+D. The candidate can skip the tab-and-index chapter  
+
+**Q19.** What does this chapter tell a candidate who is still undecided after reading it?  
+A. Choose at random, since the two options are equivalent  
+B. Delay the exam by one testing cycle  
+C. Skim the opening structure chapter of each track before committing, since seeing each structure firsthand often resolves the tie  
+D. Study both tracks fully and decide at the exam station  
+
+**Q20.** Once a code has been chosen, what does this chapter direct about study time?  
+A. Split it evenly across both tracks as insurance  
+B. Commit to the chosen track and study it fully, since each track is self-contained  
+C. Study the other track first, to build contrast  
+D. Study only the universal method chapters and stop there  
+
 <div class="pagebreak"></div>
 
 ### Answer key
@@ -2519,6 +2913,11 @@ D. Switch codes partway through preparation to build familiarity with both
 **Q13: D** — The chapter acknowledges ASME Section IX, B31, and niche codes as valid options for some candidates but does not build a dedicated track for them, focusing instead on the two dominant codes.  
 **Q14: D** — The recommendation framework weighs sector fit first, navigation speed second, and reminds the candidate of the portability point last, rather than declaring one code universally correct.  
 **Q15: B** — Once chosen, a candidate should commit to and fully study the matching self-contained track rather than splitting time across both.  
+**Q16: B** — The framework weighs sector fit first, navigation speed second, and the stakes of the decision last.  
+**Q17: D** — With short study time and no sector tie, the shorter navigation learning curve is the deciding factor.  
+**Q18: A** — Once navigation is genuinely drilled, size stops deciding, and sector fit can lead instead.  
+**Q19: C** — An undecided candidate should skim each track's structure chapter first, since seeing the structures firsthand usually settles it.  
+**Q20: B** — Commit to the chosen track and work it fully; each track is self-contained, so splitting attention buys nothing.  
 
 
 
@@ -3771,12 +4170,13 @@ B. Annex B, normative
 C. Annex A, normative  
 D. Annex G, normative  
 
-**Q24.** A scenario requires an alternative method for determining preheat, outside the  
-standard table lookup. Which annex is the correct target?
-A. Annex A, normative  
-B. Annex B, normative  
-C. Annex G, normative  
-D. Annex J, informative  
+**Q24.** Two annexes both appear, from their titles alone, to touch the subject of the  
+scenario in front of the candidate. Under the clock, what resolves which of the two
+actually governs?
+A. Choosing whichever annex is shorter, since a shorter annex is faster to read through  
+B. Reading each annex's own stated scope and its normative/informative label, then keeping only the one whose stated scope actually covers the condition described  
+C. Choosing whichever annex the index happens to list first under the scenario's key term  
+D. Applying both annexes and reporting whichever result is more conservative  
 
 **Q25.** A candidate must confirm that a UT unit used on the job was properly qualified  
 and calibrated against approved reference blocks. Which annex covers that?
@@ -3847,7 +4247,7 @@ D. Informative annexes are not part of D1.1 at all
 ### Block 3 Answer key
 
 **Q23: C** — Effective throat on a skewed fillet configuration is covered by the normative Annex A.  
-**Q24: B** — Alternative methods for determining preheat are covered by the normative Annex B.  
+**Q24: B** — An annex's own stated scope and binding label decide which one governs; similar-sounding titles, annex order, and index position never do.  
 **Q25: C** — UT unit qualification and calibration against approved reference blocks is covered by the normative Annex G.  
 **Q26: B** — Sample welding forms are provided in the informative Annex J, for reference rather than as a requirement.  
 **Q27: A** — PAUT-specific content is addressed in a normative annex, since it is binding rather than reference-only.  
@@ -4067,6 +4467,108 @@ D. Annex I
 **Q54: C** — (Practice Clause Set) Table 4.2 covers preheat, not fillet size; the fillet-size table is the separate Table 5.1, a wrong-table trap inside our own practice structure.  
 **Q55: A** — (Practice Clause Set) Section 1 (Scope and General) states what the Practice Clause Set covers before any other lookup applies.  
 
+<div class="pagebreak"></div>
+
+## Drill Block 6 — Practice Clause Set, Apply the Value (Q56–Q65)
+
+Block 5 drilled *where* a provision lives in the invented **WeldPass Practice Clause
+Set**. This block drills the half-step that follows: once you have landed on the right
+table or subsection, read the correct cell and apply it to the stated condition. Every
+location and value below comes from the Practice Clause Set chapter later in this book —
+none of it is real AWS D1.1 content, and none of it is a real acceptance limit. Work the
+motion, not the numbers.
+
+**Q56.** (Practice Clause Set) A fabricator is setting up to groove weld a 3/8 in plate  
+that the job paperwork identifies as Group II. What minimum preheat does Table 4.2 call
+for?
+A. No preheat beyond the minimum ambient temperature  
+B. 175°F (79°C)  
+C. 100°F (38°C)  
+D. 250°F (121°C)  
+
+**Q57.** (Practice Clause Set) A heavy Group I section, 1-1/4 in through the joint, is  
+queued for welding on a cold morning. Reading Table 4.2 at that group and thickness, what
+minimum preheat applies?
+A. 175°F (79°C)  
+B. 100°F (38°C)  
+C. 250°F (121°C)  
+D. No preheat beyond the minimum ambient temperature  
+
+**Q58.** (Practice Clause Set) An inspector checks a fillet weld whose heavier member  
+gauges exactly 1/4 in — a value printed as a row boundary in Table 5.1. What is the
+smallest leg size the table permits?
+A. 3/16 in, because the row reading "over 1/4 in to 1/2 in" takes in 1/4 in itself  
+B. 1/4 in, matching the plate thickness  
+C. Cannot be determined until the base metal group is known  
+D. 1/8 in, because the row reading "1/4 in or less" takes in 1/4 in itself  
+
+**Q59.** (Practice Clause Set) A detail drawing calls out a fillet weld between a 1 in  
+member and a lighter one. Entering Table 5.1 correctly, what minimum leg size is
+permitted?
+A. 1/4 in  
+B. 5/16 in  
+C. 3/8 in  
+D. 3/16 in  
+
+**Q60.** (Practice Clause Set) A completed weld shows a single surface pore measuring  
+0.140 in across. Against Table 6.1, what is the correct call?
+A. Reject — the measured pore exceeds the stated maximum individual pore diameter of 1/8 in  
+B. Accept — surface porosity is limited only by accumulated length  
+C. Accept — 0.140 in is under the stated maximum  
+D. Cannot be determined until the plate thickness is known  
+
+**Q61.** (Practice Clause Set) A UT technician reports an indication rating of 1.6 in on  
+a finished weld in 2 in material. Applying Table 6.2, does the weld pass?
+A. Accept — 1.6 in is within the rating allowed for the thickest row  
+B. Cannot be determined until the base metal group is known  
+C. Accept — thicknesses over 1-1/2 in are outside Table 6.2's scope  
+D. Reject — the thickest row allows a maximum indication rating of 1-1/2 in, which 1.6 in exceeds  
+
+**Q62.** (Practice Clause Set) A welder's qualification test weld was recorded at 160 A.  
+Per Subsection 4.5, what amperage range does that test qualify?
+A. 160 A only  
+B. 136 A to 184 A  
+C. 80 A to 320 A  
+D. 145 A to 175 A  
+
+**Q63.** (Practice Clause Set) A field repair is planned on salvaged material whose group  
+nobody can establish; the documented carbon equivalent is only 0.10. Run Annex N's method
+— what minimum preheat does it produce?
+A. 40°F  
+B. 25°F  
+C. 50°F  
+D. 100°F  
+
+**Q64.** (Practice Clause Set) A candidate determines preheat by Annex N's alternate  
+method rather than by reading Table 4.2. How binding is that result?
+A. Advisory only, because an annex can never carry the same weight as a numbered section  
+B. Binding only if the employer's procedure adopts it  
+C. Binding only for repairs, never for new construction  
+D. Exactly as binding as a value read from Table 4.2, because Annex N is labeled normative  
+
+**Q65.** (Practice Clause Set) A scenario describes a groove joint prepared with a  
+backing strip and asks whether it matches the Practice Clause Set's prequalified joint
+detail. What is the correct answer?
+A. No — Figure 3.1 shows the only prequalified detail, and it is drawn without backing, welded from both sides  
+B. Yes — backing is optional on any prequalified detail  
+C. Yes, provided the base metal is Group I  
+D. Cannot be determined until the plate thickness is known  
+
+<div class="pagebreak"></div>
+
+### Block 6 Answer key
+
+**Q56: C** — (Practice Clause Set) Group II crossed with the "1/2 in or less" thickness column gives 100°F (38°C).  
+**Q57: A** — (Practice Clause Set) Group I crossed with the "over 1 in" thickness column gives 175°F (79°C).  
+**Q58: D** — (Practice Clause Set) Table 5.1's first row reads "1/4 in or less" and so takes in 1/4 in itself, returning 1/8 in; reading the next row down is the boundary trap here.  
+**Q59: B** — (Practice Clause Set) A 1 in thicker part falls in the "over 3/4 in to 1-1/2 in" row, returning 5/16 in.  
+**Q60: A** — (Practice Clause Set) Table 6.1 caps an individual surface pore at 1/8 in (0.125 in), and the measured 0.140 in is over that limit.  
+**Q61: D** — (Practice Clause Set) A 2 in plate falls in Table 6.2's "over 1-1/2 in" row, whose maximum indication rating is 1-1/2 in; a 1.6 in rating exceeds it.  
+**Q62: B** — (Practice Clause Set) Subsection 4.5 states the qualified amperage range as the tested amperage plus or minus 15 percent: 160 A × 0.85 = 136 A, and 160 A × 1.15 = 184 A.  
+**Q63: C** — (Practice Clause Set) Annex N's formula gives 400 × 0.10 = 40°F, which is below the stated 50°F floor, so 50°F governs.  
+**Q64: D** — (Practice Clause Set) Annex N is labeled normative, so its result binds exactly as a value read from Table 4.2 does — it is a second binding path, not a reference note.  
+**Q65: A** — (Practice Clause Set) Figure 3.1 is the single prequalified detail and is drawn as a double-vee joint welded from both sides with no backing required or shown, so a backed joint is not a match.  
+
 
 
 # Mixed Review 2 — D1.1 Track
@@ -4162,12 +4664,13 @@ B. Clause 11's repair provisions
 C. Clause 5's prequalification tables only  
 D. Clause 10's tubular-specific provisions, in addition to Clause 6's general provisions  
 
-**Q12.** A scenario states its dimensions in millimeters, but the candidate reflexively  
-reads the inch-labeled column of a dual-unit table. What is the correct first defense?
-A. Assume every D1.1 table prints inch values in the leftmost column  
-B. Convert every SI value to inches from memory before reading  
-C. Ignore the stated unit and use whichever column has the smaller number  
-D. Confirm the scenario's stated unit system first, then confirm the table or column header's unit before reading a value  
+**Q12.** A candidate has confirmed that a scenario states its dimensions in millimeters  
+and has already located the correct row of a dual-unit table. What is the last check
+before reading a value out of that row?
+A. That the table's own title contains the word "metric"  
+B. That the value selected is the smaller of the two printed numbers  
+C. That the row was reached from the index rather than from the table of contents  
+D. That the column header the value sits under is the metric column, not the inch column  
 
 **Q13.** A scenario says only "an indication was found," without naming the NDE method,  
 and a rushed candidate defaults to whichever acceptance table was read most recently.
@@ -4184,26 +4687,27 @@ B. Subsection 4.5
 C. Table 4.2, Section 4  
 D. Figure 3.1, Section 3  
 
-**Q15.** (Practice Clause Set) A candidate needs the visual acceptance criteria for a  
-completed weld, with no other NDE method mentioned. Which location is correct?
-A. Table 6.2, Section 6  
-B. Table 5.1, Section 5  
-C. Table 6.1, Section 6  
-D. Subsection 4.5  
+**Q15.** (Practice Clause Set) A completed weld's face reinforcement measures 3/32 in  
+above the base metal surface. Against Table 6.1, what is the correct call?
+A. Reject — reinforcement of any measurable height is not permitted  
+B. Reject — the measured height exceeds the stated maximum  
+C. Accept — the measured height is below the stated maximum of 1/8 in  
+D. Cannot be determined without the base metal group  
 
-**Q16.** A candidate must decide whether a given annex's content is allowed to decide a  
-scenario's answer outright, or only support it. What single check settles that?
-A. Whether the annex appears before or after Clause 11  
-B. Whether the annex is labeled normative or informative  
-C. Whether the annex contains a table  
-D. Whether the annex's letter is early or late in the alphabet  
+**Q16.** A candidate lands on a clause whose heading matches the scenario, and that  
+clause sends them onward to a numbered table for the actual value. The clock is tight.
+What is the correct move?
+A. Answer from the clause heading alone, since the heading already matched the scenario  
+B. Follow the cross-reference to the named table and confirm the table's own title before reading a value from it  
+C. Read from the nearest table on the same page, since the clause referenced a table on that topic  
+D. Return to the index and restart the lookup from the scenario's key term  
 
-**Q17.** A scenario names a structure as cyclically loaded, then asks a design question.  
-What must the candidate resolve before opening any table?
-A. The statically-loaded/cyclically-loaded branch, since Clause 4's design provisions split on this classification  
-B. Whether the weld is a qualification test weld or a production weld  
-C. Nothing; load classification never changes which provisions apply  
-D. Whether the structure also involves tubular members  
+**Q17.** A scenario opens with two or three classifying details before it asks anything  
+at all. What is the correct use of those details under the four-step method?
+A. Treat them as the row-and-column identifiers that pin down which branch, table, and cell the lookup must land on, and resolve them before opening any table  
+B. Treat them as distractors added to consume clock, and read past them to the question  
+C. Hold them back and use them only after a value has been read, as a sanity check  
+D. Use them to decide whether the question can be answered from the index alone  
 
 **Q18.** A candidate needs the range of amperage and travel speed a specific welder  
 qualified for, based on a completed test. What is the fastest correct lookup path?
@@ -4242,12 +4746,12 @@ D. Confirm the clause skeleton against the table of contents printed in the exac
 **Q9: D** — Sample welding forms are provided in an informative annex — reference material, not a binding requirement.  
 **Q10: A** — This is the documented pre-2020/current eleven-clause numbering shift.  
 **Q11: D** — A tubular connection routes to Clause 10's tubular-specific provisions in addition to Clause 6's general provisions.  
-**Q12: D** — Confirming the scenario's stated unit system, then the header's unit, is the correct defense against the imperial/SI trap.  
+**Q12: D** — A confirmed row is only half the lookup; anchoring on the column header's unit before reading the cell is what stops the imperial/SI slip.  
 **Q13: B** — Defaulting to a recently-read table without confirming the NDE method is the classic Table 8.1/Table 8.2 wrong-table swap.  
 **Q14: C** — (Practice Clause Set) The minimum preheat table is Table 4.2, in Section 4.  
-**Q15: C** — (Practice Clause Set) Visual acceptance criteria are in Table 6.1, in Section 6.  
-**Q16: B** — Whether an annex is labeled normative or informative determines whether its content can decide, rather than merely support, an answer.  
-**Q17: A** — Clause 4's design provisions branch on statically vs. cyclically loaded classification, which must be resolved before opening any table.  
+**Q15: C** — (Practice Clause Set) Table 6.1 caps face reinforcement at 1/8 in (0.125 in); the measured 3/32 in (0.094 in) is under that limit, and Table 6.1 carries no group column.  
+**Q16: B** — A cross-reference is a required stop, and the destination still gets its own confirm step: match the table's title before reading a value from it.  
+**Q17: A** — Classifying details are the row-and-column identifiers of the lookup; resolving them before opening a table is what keeps the search targeted.  
 **Q18: D** — A specific welder's qualified range, based on completed test results, is found in Clause 6's essential-variable tables.  
 **Q19: B** — Tables 5.3-5.4, in Clause 5, confirm the prequalified envelope before Table 5.8 is used.  
 **Q20: D** — Confirming the clause skeleton against the exact code copy's own table of contents, every time, is the safest defense against the edition-numbering trap.  
@@ -5521,13 +6025,13 @@ B. Always default to the ASTM-based table regardless of what the scenario specif
 C. Always default to the ISO-based table regardless of what the scenario specifies  
 D. Skip the IQI table entirely; wire type never affects radiographic setup  
 
-**Q30.** A candidate treats the sample Welding Procedure Specification form shown as a  
-figure as if it were itself the binding requirement text for what a WPS must contain.
-What is wrong with this?
-A. Nothing; the sample form is binding in its own right  
-B. The figure is not part of this code at all  
-C. The sample form illustrates a usable layout, but the binding content requirements for a WPS live in the subsection text itself, not the sample form alone  
-D. The sample form only applies to mechanized welding  
+**Q30.** A candidate is about to answer a question directly from a sample form  
+reproduced as a figure in their code. Before doing so, what confirms whether that form
+can settle the question at all?
+A. Whether the form is printed on a right-hand or a left-hand page  
+B. Whether the form carries more fields than the scenario mentions  
+C. Checking the subsection that introduces the form, since a reproduced sample illustrates a usable layout while the content actually required is set out in the subsection's own text  
+D. Whether the form appears before or after the last table in the same section  
 
 <div class="pagebreak"></div>
 
@@ -5542,7 +6046,7 @@ D. The sample form only applies to mechanized welding
 **Q27: D** — The prep sheet likely reflects an earlier edition's numbering; confirm the section title against the current copy's table of contents.  
 **Q28: B** — Section 8 (inspection rights/personnel), Section 9 (pass/fail values), and Section 11 (technical how-to) are three distinct sections often confused with each other.  
 **Q29: A** — Confirming which wire-type IQI standard the scenario specifies, before reading either reference table, is the correct defense.  
-**Q30: C** — The sample WPS form illustrates a usable layout; binding content requirements live in the subsection text itself.  
+**Q30: C** — A reproduced sample form shows a workable layout; what a document must actually contain is set out in the introducing subsection's own text, so confirm there before answering.  
 
 <div class="pagebreak"></div>
 
@@ -5556,12 +6060,13 @@ B. Section 9, Acceptance Standards for NDT
 C. Section 13, Automatic Welding Without Filler Metal Additions  
 D. Section 12, Mechanized Welding with Filler Metal Additions  
 
-**Q32.** A scenario names an automatic, filler-free process such as flash-butt welding  
-and asks which section governs its procedure qualification. Which section applies?
-A. Section 5, Qualification of Welding Procedures with Filler Metal Additions  
-B. Section 13, Automatic Welding Without Filler Metal Additions  
-C. Section 12, Mechanized Welding with Filler Metal Additions  
-D. Section 6, Qualification of Welders  
+**Q32.** Two neighboring qualification sections in the candidate's code cover closely  
+related process families, and the scenario names only the process. What is the fastest
+reliable way to choose between them?
+A. Take the earlier-numbered section, since codes run from general to specific  
+B. Read each section's own stated scope line and match it against the named process before reading anything else in either section  
+C. Take the section that carries the larger number of essential-variable subsections  
+D. Answer from the index entry for the process name alone, without opening either section  
 
 **Q33.** A candidate applies Section 6's general welder qualification provisions  
 directly to a scenario naming a mechanized welding operator, without ever checking
@@ -5633,7 +6138,7 @@ D. The candidate should have opened Section 6 instead
 ### Block 4 Answer key
 
 **Q31: D** — A named mechanized process routes to Section 12 rather than Section 5.  
-**Q32: B** — A named automatic, filler-free process such as flash-butt welding routes to Section 13.  
+**Q32: B** — Each section states its own scope; matching the named process against those scope lines settles the choice faster and far more reliably than section order or index position.  
 **Q33: A** — Section 12 carries its own equipment/operator qualification content specific to mechanized welding, distinct from Section 6's general provisions.  
 **Q34: C** — Inspection authority is a Section 8 question, separate from Section 9's pass/fail values.  
 **Q35: D** — The correct recovery is re-checking whether Annex A's prerequisites are met and applying its criteria instead of the standard section's if so.  
@@ -5655,12 +6160,13 @@ API 1104 fact, so none of it is a real code fact. Use this block to rehearse the
 find-the-section skill itself even before your own code book, or the full Practice
 Clause Set chapter, is in hand.
 
-**Q41.** (Practice Clause Set) A candidate needs the visual acceptance criteria for a  
-completed weld, with no other NDE method mentioned. Which location is correct?
-A. Table 6.2, Section 6  
-B. Subsection 4.5  
-C. Table 6.1, Section 6  
-D. Annex N  
+**Q41.** (Practice Clause Set) A finished weld in material gauging exactly 3/4 in — a  
+value printed as a row boundary in Table 6.2 — returns a UT indication rating of 0.70 in.
+What is the correct disposition?
+A. Reject — 3/4 in belongs to the "over 3/4 in to 1-1/2 in" row  
+B. Cannot be determined until the base metal group is known  
+C. Accept — exactly 3/4 in belongs to the "3/4 in or less" row, whose maximum indication rating is 3/4 in, and 0.70 in sits under it  
+D. Reject — any recordable indication in a completed weld is cause for rejection  
 
 **Q42.** (Practice Clause Set) A candidate has a stated plate thickness and needs the  
 minimum allowed fillet weld leg size. Which location is correct?
@@ -5690,57 +6196,160 @@ B. Annex I
 C. Subsection 6.4, Section 6  
 D. Table 5.1, Section 5  
 
-**Q46.** (Practice Clause Set) A candidate needs the prequalified groove joint detail  
-drawing matching a described joint configuration. Which location is correct?
-A. Figure 3.1, Section 3  
-B. Table 4.2, Section 4  
-C. Annex N  
-D. Table 6.1, Section 6  
+**Q46.** (Practice Clause Set) A fillet weld joins a 1/4 in plate to a 3/4 in plate.  
+Which minimum fillet leg size does Table 5.1 give?
+A. 1/4 in — Table 5.1 is entered on the thicker part joined, which is 3/4 in  
+B. 1/8 in — Table 5.1 is entered on the thinner part joined  
+C. 3/16 in — the average of the two thicknesses selects the row  
+D. Cannot be determined until the base metal group is known  
 
-**Q47.** (Practice Clause Set) A welder's completed test result needs to be checked  
-against the essential-variable ranges it qualifies for. Which location is correct?
-A. Table 5.1, Section 5  
-B. Table 6.1, Section 6  
-C. Annex I  
-D. Subsection 4.5  
+**Q47.** (Practice Clause Set) A welder's qualification test coupon measured 1 in thick.  
+Per Subsection 4.5, which range of production thicknesses does that single test qualify
+the welder for?
+A. 1 in only — a test qualifies the thickness tested and nothing beyond it  
+B. 0.85 in to 1.15 in  
+C. 1 in to 2 in  
+D. 1/2 in to 2 in  
 
-**Q48.** (Practice Clause Set) A candidate wants a non-binding sample inspection report  
-form for reference only. Which location is correct, and what category is it?
-A. Subsection 4.5, binding  
-B. Annex I, informative  
-C. Table 6.1, binding  
-D. Annex N, normative  
+**Q48.** (Practice Clause Set) A weld repair is specified on base metal whose group is  
+unknown but whose carbon equivalent is documented at 0.45. Applying Annex N's alternate
+method, what minimum preheat results?
+A. 180°F  
+B. 200°F  
+C. 175°F  
+D. 150°F  
 
-**Q49.** (Practice Clause Set) A candidate needs an alternate method for determining  
-preheat outside the standard table, for an unusual field condition. Which location is
-correct, and what category is it?
-A. Annex I, informative  
-B. Table 4.2, Section 4  
-C. Annex N, normative  
-D. Subsection 4.5  
+**Q49.** (Practice Clause Set) Undercut along a completed weld gauges 0.020 in deep at  
+its worst point but accumulates to 2-1/2 in of length within a single 12 in stretch of
+weld. Against Table 6.1, what is the correct call?
+A. Accept — the depth is under the stated maximum, and depth is the only undercut limit stated  
+B. Cannot be determined until a UT scan is run  
+C. Reject — Table 6.1 states a separate accumulated-length limit of 2 in per 12 in of weld, which 2-1/2 in exceeds  
+D. Accept — an accumulated-length limit applies only to surface porosity  
 
-**Q50.** (Practice Clause Set) A candidate needs the section defining what welding  
-processes and base metals the Practice Clause Set covers at all, before running any
-other lookup. Which location is correct?
-A. Section 1, Scope and General  
-B. Section 6, Inspection and Acceptance  
-C. Section 4, Qualification  
-D. Annex I  
+**Q50.** (Practice Clause Set) A scenario gives a plate thickness of 5/8 in and asks for  
+minimum preheat, but never names a base metal group. What does the Practice Clause Set
+direct the candidate to do?
+A. Default to Group II per Section 1, note the assumption, and read 175°F from Table 4.2  
+B. Default to Group I as the least crack-sensitive group and read 100°F  
+C. Treat the scenario as unanswerable and skip it  
+D. Read the largest value in that thickness column, 250°F, as the conservative answer  
 
 <div class="pagebreak"></div>
 
 ### Block 5 Answer key
 
-**Q41: C** — (Practice Clause Set) Visual acceptance criteria are in Table 6.1, Section 6.  
+**Q41: C** — (Practice Clause Set) The row wording takes 3/4 in as its own upper boundary, so the maximum rating is 3/4 in and a 0.70 in reading is inside it; Table 6.2 carries no group column.  
 **Q42: A** — (Practice Clause Set) The minimum fillet leg size table is Table 5.1, Section 5.  
 **Q43: B** — (Practice Clause Set) The minimum preheat table is Table 4.2, Section 4.  
 **Q44: D** — (Practice Clause Set) UT acceptance criteria are in Table 6.2, Section 6.  
 **Q45: C** — (Practice Clause Set) RT acceptance criteria for a qualification test weld are in Subsection 6.4, Section 6.  
-**Q46: A** — (Practice Clause Set) Prequalified joint details are shown in Figure 3.1, Section 3.  
-**Q47: D** — (Practice Clause Set) A completed test result is checked against Subsection 4.5's essential-variable ranges.  
-**Q48: B** — (Practice Clause Set) The sample inspection report form is in Annex I, informative — reference only, not binding.  
-**Q49: C** — (Practice Clause Set) The alternate preheat method is in Annex N, normative — binding, not merely reference.  
-**Q50: A** — (Practice Clause Set) Section 1 (Scope and General) states what the Practice Clause Set covers before any other lookup applies.  
+**Q46: A** — (Practice Clause Set) Table 5.1 is entered on the thickness of the thicker part joined; 3/4 in falls in the “over 1/2 in to 3/4 in” row, returning 1/4 in. Group never enters this table.  
+**Q47: D** — (Practice Clause Set) Subsection 4.5 states the qualified thickness range as half the tested coupon thickness up to twice it, which is 1/2 in through 2 in.  
+**Q48: B** — (Practice Clause Set) Annex N's formula gives 400 × 0.45 = 180°F, which then rounds up to the nearest 25°F — 200°F.  
+**Q49: C** — (Practice Clause Set) Table 6.1 limits undercut on two independent criteria; clearing the depth limit does not excuse exceeding the 2 in accumulated length per 12 in of weld.  
+**Q50: A** — (Practice Clause Set) Section 1 sets Group II as the stated default when a scenario omits the group; Group II crossed with the “over 1/2 in to 1 in” column gives 175°F.  
+
+<div class="pagebreak"></div>
+
+## Drill Block 6 — Practice Clause Set, Apply the Value (Q51–Q60)
+
+Block 5 drilled *where* a provision lives inside the invented **WeldPass Practice Clause
+Set**. This block drills the step that follows: having landed on the right table or
+subsection, read the correct cell and apply it to the stated condition. Every location
+and value below is drawn from the Practice Clause Set chapter later in this book — none
+of it is real API 1104 content, and none of it is a real acceptance limit. Drill the
+motion, not the numbers.
+
+**Q51.** (Practice Clause Set) Job paperwork identifies a 1-1/2 in plate as Group II and  
+calls for a groove weld. Reading Table 4.2, what minimum preheat applies?
+A. 175°F (79°C)  
+B. 250°F (121°C)  
+C. 325°F (163°C)  
+D. 100°F (38°C)  
+
+**Q52.** (Practice Clause Set) A welder asks whether any preheat is needed before  
+starting on a 5/8 in Group I member. What does Table 4.2 return?
+A. 175°F (79°C)  
+B. No preheat beyond the minimum ambient temperature  
+C. 250°F (121°C)  
+D. 100°F (38°C)  
+
+**Q53.** (Practice Clause Set) An inspector is verifying fillet size on a connection  
+whose heavier member gauges 3/8 in. What minimum leg size does Table 5.1 permit?
+A. 3/16 in  
+B. 1/8 in  
+C. 1/4 in  
+D. Cannot be determined until the base metal group is known  
+
+**Q54.** (Practice Clause Set) The heavier member of a fillet-welded connection measures  
+exactly 1-1/2 in — a value printed as a row boundary in Table 5.1. Which leg size does
+the table return?
+A. 3/8 in, because the row reading "over 1-1/2 in" takes in 1-1/2 in itself  
+B. 1/4 in  
+C. 5/16 in, because the row reading "over 3/4 in to 1-1/2 in" takes 1-1/2 in as its own upper boundary  
+D. Cannot be determined until the base metal group is known  
+
+**Q55.** (Practice Clause Set) Undercut on a completed weld gauges exactly 1/32 in deep,  
+with no other discontinuity present. Against Table 6.1, what is the correct call?
+A. Reject — any measurable undercut is cause for rejection  
+B. Cannot be determined until the plate thickness is known  
+C. Accept on this criterion — 1/32 in is the stated maximum undercut depth, not a value above it  
+D. Reject — the measured depth exceeds the stated maximum  
+
+**Q56.** (Practice Clause Set) Base metal thickness at the joint is 1 in, and the  
+recorded UT indication rating is 0.90 in. Which Table 6.2 row governs, and what
+disposition follows?
+A. Accept — 1 in plate falls in the "over 3/4 in to 1-1/2 in" row, whose maximum indication rating is 1 in  
+B. Reject — the rating exceeds the maximum for that row  
+C. Cannot be determined until the base metal group is known  
+D. Reject — any indication over 3/4 in is rejectable at every thickness  
+
+**Q57.** (Practice Clause Set) A welder qualified on a test coupon measuring 0.4 in  
+thick is assigned a production weld in 0.15 in material. Per Subsection 4.5, what is the
+correct determination?
+A. Qualified — a thinner production weld is always covered by a thicker test  
+B. Qualified — thickness is not an essential variable  
+C. Cannot be determined until the amperage is known  
+D. Not qualified — the qualified range runs from half the tested thickness, 0.2 in, up to twice it, and 0.15 in falls below that floor  
+
+**Q58.** (Practice Clause Set) A scenario supplies a completed weld and an accept/reject  
+question but never names the examination method used. What does Section 6 require before
+any of its tables can be read?
+A. Default to the visual criteria, since visual examination applies to every weld  
+B. Identify the examination method first, because Section 6 is organized by method and no table can be selected until the method is known  
+C. Read whichever Section 6 table was most recently open  
+D. Apply all three sets of criteria and take the strictest result  
+
+**Q59.** (Practice Clause Set) An inspector's own report form captures every field listed  
+in Annex I but arranges them in a different order. What is the correct determination?
+A. Acceptable — Annex I is informative, so its field order is an example rather than a requirement  
+B. Not acceptable — Annex I's field order is binding on every report  
+C. Not acceptable unless the base metal group is recorded first  
+D. Cannot be determined without checking Section 6  
+
+**Q60.** (Practice Clause Set) A scenario turns on a Practice-Clause-Set term the  
+candidate has not seen defined anywhere else in the chapter. Which location resolves it
+before any other lookup is attempted?
+A. Table 6.1, Section 6  
+B. Annex N  
+C. Section 2, Definitions  
+D. Subsection 4.5  
+
+<div class="pagebreak"></div>
+
+### Block 6 Answer key
+
+**Q51: B** — (Practice Clause Set) Group II crossed with the "over 1 in" thickness column gives 250°F (121°C).  
+**Q52: D** — (Practice Clause Set) Group I crossed with the "over 1/2 in to 1 in" thickness column gives 100°F (38°C).  
+**Q53: A** — (Practice Clause Set) A 3/8 in thicker part falls in Table 5.1's "over 1/4 in to 1/2 in" row, returning 3/16 in; Table 5.1 carries no group column.  
+**Q54: C** — (Practice Clause Set) The row wording takes 1-1/2 in as its own upper boundary, so an exact 1-1/2 in thicker part stays in that row and returns 5/16 in.  
+**Q55: C** — (Practice Clause Set) Table 6.1 states 1/32 in as the maximum undercut depth, so a reading at exactly that value is at the limit rather than over it.  
+**Q56: A** — (Practice Clause Set) A 1 in plate falls in Table 6.2's "over 3/4 in to 1-1/2 in" row, whose maximum indication rating is 1 in, and 0.90 in sits under it.  
+**Q57: D** — (Practice Clause Set) Subsection 4.5 qualifies from half the tested coupon thickness, 0.2 in, up to twice it, 0.8 in; a 0.15 in production weld falls below the floor.  
+**Q58: B** — (Practice Clause Set) Section 6 is organized by examination method first, so the method has to be identified before any of its tables can be selected.  
+**Q59: A** — (Practice Clause Set) Annex I is informative, so its layout is an example only; any report capturing the same information is acceptable.  
+**Q60: C** — (Practice Clause Set) Section 2 is the dedicated definitions section and is the first stop whenever an undefined term decides the scenario.  
 
 
 
@@ -5787,12 +6396,13 @@ B. Subsection 5.4, Essential Variables
 C. Subsection 6.2, Single Qualification  
 D. Subsection 12.6, Qualification of Welding Equipment and Operators  
 
-**Q5.** A scenario describes an automatic, filler-free process such as flash-butt  
-welding and asks where its essential variables are located. Which subsection is correct?
-A. Subsection 5.4, Essential Variables  
-B. Subsection 13.5, Essential Variables  
-C. Subsection 12.5, Essential Variables  
-D. Subsection 6.6, Nondestructive Testing  
+**Q5.** A candidate has confirmed which qualification section governs a named process  
+but still has to reach that section's essential variables. What is the fastest reliable
+next move?
+A. Search the index a second time under the process name  
+B. Read down that section's own subsection headings and stop on the one whose title names essential variables  
+C. Go back to the table of contents and restart the lookup from the top  
+D. Read the section straight through until the phrase appears  
 
 **Q6.** A candidate needs the maximum hardness value permitted on a qualified repair  
 weld. Which table is correct?
@@ -5874,19 +6484,20 @@ B. The standard criteria section only applies to repair welds, never girth welds
 C. The scenario has already established the prerequisites for the alternative annex, so defaulting to the standard criteria skips the branch the scenario points to  
 D. This default is only wrong for mechanized welding  
 
-**Q17.** (Practice Clause Set) A candidate needs the minimum preheat condition before  
-starting a standard groove weld on a stated thickness. Which location is correct?
-A. Table 4.2, Section 4  
-B. Table 6.1, Section 6  
-C. Subsection 4.5  
-D. Annex I  
+**Q17.** (Practice Clause Set) The most crack-sensitive of the Practice Clause Set's  
+three base metal groups is specified for a 3/4 in plate. What minimum preheat does
+Table 4.2 return for that combination?
+A. 250°F (121°C)  
+B. 175°F (79°C)  
+C. 325°F (163°C)  
+D. No preheat beyond the minimum ambient temperature  
 
-**Q18.** (Practice Clause Set) A candidate wants a non-binding sample inspection report  
-form for reference only. Which location is correct, and what category is it?
-A. Subsection 4.5, binding  
-B. Table 6.1, binding  
-C. Annex N, normative  
-D. Annex I, informative  
+**Q18.** (Practice Clause Set) A radiograph has been shot on a coupon welded solely to  
+qualify a welder. Which subsection of Section 6 applies, and why?
+A. Subsection 6.3, because every radiograph is judged against the production-weld criteria  
+B. Table 6.1, because visual criteria govern every examination method  
+C. Either 6.3 or 6.4, since the two are interchangeable  
+D. Subsection 6.4, because the coupon is a qualification test weld rather than a production weld  
 
 **Q19.** A candidate is looking for the guided-bend test jig drawing but instead opens  
 the test-specimen-location drawing, since both sit in the same general
@@ -5911,7 +6522,7 @@ D. Use whichever numbering a fellow candidate mentions verbally, without checkin
 **Q2: D** — Section 3 (Terms, Definitions, Acronyms, and Abbreviations) is the dedicated definitions/acronyms section.  
 **Q3: A** — Section 4 (Specifications) covers baseline equipment/material requirements before qualification work begins.  
 **Q4: C** — Subsection 6.2 (Single Qualification) covers a welder qualifying one specific combination.  
-**Q5: B** — Subsection 13.5 houses essential variables for an automatic, filler-free procedure.  
+**Q5: B** — Once the governing section is confirmed, its own subsection headings reach the target faster than a second index search or a full read-through.  
 **Q6: A** — Table 6, inside Section 10, gives the maximum hardness value for a qualified repair weld.  
 **Q7: D** — Table 1 (Filler Metal Groups) confirms base metal/filler metal compatibility.  
 **Q8: C** — Section 11 (Procedures for NDT) covers how an NDE method is technically performed, separate from Section 9's values.  
@@ -5923,8 +6534,8 @@ D. Use whichever numbering a fellow candidate mentions verbally, without checkin
 **Q14: A** — The prep sheet likely reflects an earlier edition's numbering; confirm the section title against the current copy's table of contents.  
 **Q15: D** — A named mechanized process routes to Section 12 rather than Section 5.  
 **Q16: C** — The scenario has already established the alternative annex's prerequisites, so defaulting to the standard criteria skips the branch the scenario points to.  
-**Q17: A** — (Practice Clause Set) The minimum preheat table is Table 4.2, Section 4.  
-**Q18: D** — (Practice Clause Set) The sample inspection report form is in Annex I, informative — reference only, not binding.  
+**Q17: A** — (Practice Clause Set) Group III crossed with the “over 1/2 in to 1 in” thickness column gives 250°F (121°C).  
+**Q18: D** — (Practice Clause Set) Section 6 splits its RT criteria by weld purpose: 6.3 covers a production weld and 6.4 covers a qualification test weld, and the two are not interchangeable.  
 **Q19: B** — Confirming the exact figure title before relying on it is the correct approach when two figures sit in the same neighborhood.  
 **Q20: C** — Confirming the section skeleton against the exact code copy's own table of contents, every time, is the safest defense against the edition-numbering trap.  
 
@@ -6756,12 +7367,14 @@ B. Section 6, Qualification of Welders
 C. Section 11, Procedures for NDT  
 D. Section 8, Inspection and Testing of Production Welds  
 
-**Q14.** A candidate needs the accept/reject values applied to a completed production weld's  
-test results. Which section houses those values?
-A. Section 8, Inspection and Testing of Production Welds  
-B. Section 11, Procedures for NDT  
-C. Section 9, Acceptance Standards for NDT  
-D. Section 7, Design and Preparation of a Joint for Production Welding  
+**Q14.** A scenario supplies nondestructive test results on a completed production weld and  
+asks for an accept/reject call. Two sections are plausibly in play — one describing how the
+examination is performed, the other stating the values results are judged against. What settles
+which to open?
+A. Open whichever of the two is nearer an existing tab  
+B. Open the section describing how the examination is performed, since it defines the method  
+C. Match the scenario's actual question against each section's stated purpose, and open the one whose purpose is stating acceptance values — a procedure section describes how to examine, not what passes  
+D. Open both and report whichever result is more conservative  
 
 **Q15.** A scenario describes a radiograph of a production girth weld and asks whether an  
 indication is acceptable. Which subsection?
@@ -6805,12 +7418,13 @@ B. Section 10, Repair and Removal of Weld Defects
 C. Section 7, Design and Preparation of a Joint for Production Welding  
 D. Section 5, Qualification of Welding Procedures with Filler Metal Additions  
 
-**Q21.** Within Section 10, where does the acceptance criteria specific to a repaired weld  
-live, relative to Section 9's original production-weld acceptance criteria?
-A. Inside Section 9 itself, as a sub-note  
-B. Nowhere; repaired welds use Section 9 exclusively  
-C. Inside Annex C  
-D. In its own subsection inside Section 10, separate from Section 9  
+**Q21.** A scenario concerns a weld that has already been repaired once, and asks which  
+acceptance criteria apply to the repair. What is the correct navigation habit before
+answering?
+A. Assume the original production-weld criteria always carry over to a repair unchanged  
+B. Assume a repaired weld cannot be accepted under any criteria  
+C. Look only in the annexes, since a repair is always treated as an alternative case  
+D. Check whether the repair section states acceptance criteria of its own before falling back on the original production-weld criteria  
 
 **Q22.** A scenario asks how a radiograph should be technically produced — exposure,  
 technique, equipment — rather than whether a result passes. Which section is correct instead
@@ -6845,12 +7459,13 @@ D. No — Annex A only applies when the governing project specification and qual
    procedures actually invoke and satisfy its own stated prerequisites, not merely because
    CTOD data exists somewhere 
 
-**Q26.** A scenario describes welding performed on a pipeline segment that remains in service  
-throughout the work. Which annex is correct?
-A. Annex B, In-service Welding  
-B. Annex A, Alternative Acceptance Standards for Girth Welds  
-C. Section 7, Design and Preparation of a Joint for Production Welding, exclusively  
-D. Annex C, Requests for Interpretation  
+**Q26.** A scenario states that the line being welded stays in service throughout the work.  
+Under the four-step method, what does that single stated operating condition do to the
+lookup?
+A. It acts as a scope selector, routing the candidate to the provisions written for that condition rather than to the general production-welding provisions  
+B. It is background color and changes nothing about which provisions apply  
+C. It means no code provision applies and the answer must come from the employer's procedure  
+D. It means the candidate should answer straight from the index entry without confirming a heading  
 
 **Q27.** A user wants to submit a formal request asking the code body to interpret or revise  
 a specific provision. Which annex is correct?
@@ -7042,8 +7657,8 @@ production-joint fit-up and preparation once the procedure is already qualified.
 **Q12: A** — Preheat and PWHT sits at the end of Section 7's subsection run.  
 **Q13: D** — Section 8 (Inspection and Testing of Production Welds) covers rights of  
 inspection.
-**Q14: C** — Section 9 (Acceptance Standards for NDT) houses the accept/reject values for  
-production weld test results.
+**Q14: C** — An accept/reject call is answered by the section whose stated purpose is to give  
+acceptance values, not by the one describing how the examination is carried out.
 **Q15: A** — Radiographic testing acceptance for a production weld is at subsection 9.3  
 .
 **Q16: B** — Magnetic particle testing acceptance is at subsection 9.4.  
@@ -7053,8 +7668,8 @@ production weld test results.
 undercut table.
 **Q20: B** — Section 10 (Repair and Removal of Weld Defects) governs authorization, repair,  
 and re-testing of a defect.
-**Q21: D** — Section 10 carries its own repair-specific acceptance criteria in a subsection  
-separate from Section 9's original production-weld criteria.
+**Q21: D** — Check the repair section for acceptance criteria of its own first; fall back on the  
+original production-weld criteria only if the repair section states none.
 **Q22: C** — Section 11 (Procedures for NDT) covers how each NDE method is technically  
 performed, separate from Section 9's accept/reject values.
 **Q23: A** — Essential variables for a mechanized procedure are at subsection 12.5, inside  
@@ -7064,8 +7679,8 @@ welding) are at subsection 13.5, inside Section 13.
 **Q25: D** — Annex A only applies when the project specification and qualified procedures  
 actually invoke and satisfy its own prerequisites — not merely because ECA/CTOD data exists
 somewhere.
-**Q26: A** — Annex B (In-service Welding) governs welding performed on a pipeline or  
-facility that remains in service.
+**Q26: A** — A stated operating condition is a scope selector: it routes the lookup to the  
+provisions written for that condition instead of the general production-welding provisions.
 **Q27: C** — Annex C (Requests for Interpretation and Request for Revision to the Document)  
 is the administrative annex for interpretation/revision requests.
 **Q28: B** — In a recent edition, all three of API 1104's lettered annexes are labeled  

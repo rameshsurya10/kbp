@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 468 300" font-family="Georgia, 'Times New Roman', serif">
+  <!-- Original illustration for this book: scatter plot of plant height (cm) against weekly sunlight exposure (hours), with a linear trend line, illustrating positive correlation for the Scientific Reasoning content area
+       Credit line: original illustration by the author. See figures/SOURCES.md. -->
+  <rect x="0" y="0" width="468" height="300" fill="#FFFFFF" />
+  <text x="234.0" y="20" text-anchor="middle" font-size="14" font-weight="bold" fill="#1A1A1A">Plant height vs. weekly sunlight exposure</text>
+  <line x1="56" y1="250" x2="452" y2="250" stroke="#1A1A1A" stroke-width="1.2" />
+  <line x1="56" y1="250" x2="56" y2="40" stroke="#1A1A1A" stroke-width="1.2" />
+  <line x1="56.0" y1="250" x2="56.0" y2="40" stroke="#BBBBBB" stroke-width="0.6" />
+  <text x="56.0" y="266.0" text-anchor="middle" font-size="10" fill="#1A1A1A">5</text>
+  <line x1="112.6" y1="250" x2="112.6" y2="40" stroke="#BBBBBB" stroke-width="0.6" />
+  <text x="112.6" y="266.0" text-anchor="middle" font-size="10" fill="#1A1A1A">10</text>
+  <line x1="225.7" y1="250" x2="225.7" y2="40" stroke="#BBBBBB" stroke-width="0.6" />
+  <text x="225.7" y="266.0" text-anchor="middle" font-size="10" fill="#1A1A1A">20</text>
+  <line x1="338.9" y1="250" x2="338.9" y2="40" stroke="#BBBBBB" stroke-width="0.6" />
+  <text x="338.9" y="266.0" text-anchor="middle" font-size="10" fill="#1A1A1A">30</text>
+  <line x1="452.0" y1="250" x2="452.0" y2="40" stroke="#BBBBBB" stroke-width="0.6" />
+  <text x="452.0" y="266.0" text-anchor="middle" font-size="10" fill="#1A1A1A">40</text>
+  <line x1="169.1" y1="250" x2="169.1" y2="40" stroke="#BBBBBB" stroke-width="0.6" />
+  <text x="169.1" y="266.0" text-anchor="middle" font-size="10" fill="#1A1A1A">15</text>
+  <line x1="282.3" y1="250" x2="282.3" y2="40" stroke="#BBBBBB" stroke-width="0.6" />
+  <text x="282.3" y="266.0" text-anchor="middle" font-size="10" fill="#1A1A1A">25</text>
+  <line x1="395.4" y1="250" x2="395.4" y2="40" stroke="#BBBBBB" stroke-width="0.6" />
+  <text x="395.4" y="266.0" text-anchor="middle" font-size="10" fill="#1A1A1A">35</text>
+  <line x1="56" y1="250.0" x2="452" y2="250.0" stroke="#BBBBBB" stroke-width="0.6" />
+  <text x="48" y="253.0" text-anchor="end" font-size="10" fill="#555555">0</text>
+  <line x1="56" y1="203.3" x2="452" y2="203.3" stroke="#BBBBBB" stroke-width="0.6" />
+  <text x="48" y="206.3" text-anchor="end" font-size="10" fill="#555555">10</text>
+  <line x1="56" y1="156.7" x2="452" y2="156.7" stroke="#BBBBBB" stroke-width="0.6" />
+  <text x="48" y="159.7" text-anchor="end" font-size="10" fill="#555555">20</text>
+  <line x1="56" y1="110.0" x2="452" y2="110.0" stroke="#BBBBBB" stroke-width="0.6" />
+  <text x="48" y="113.0" text-anchor="end" font-size="10" fill="#555555">30</text>
+  <line x1="56" y1="63.3" x2="452" y2="63.3" stroke="#BBBBBB" stroke-width="0.6" />
+  <text x="48" y="66.3" text-anchor="end" font-size="10" fill="#555555">40</text>
+  <text x="20" y="145.0" text-anchor="middle" font-size="10" fill="#555555" transform="rotate(-90 20 145.0)">Plant height (cm)</text>
+  <text x="254.0" y="292" text-anchor="middle" font-size="10.5" fill="#555555">Sunlight exposure (hours/week)</text>
+  <circle cx="89.9" cy="203.3" r="4" fill="#B23A48" fill-opacity="0.85" />
+  <circle cx="135.2" cy="180.0" r="4" fill="#B23A48" fill-opacity="0.85" />
+  <circle cx="169.1" cy="161.3" r="4" fill="#B23A48" fill-opacity="0.85" />
+  <circle cx="203.1" cy="152.0" r="4" fill="#B23A48" fill-opacity="0.85" />
+  <circle cx="225.7" cy="147.3" r="4" fill="#B23A48" fill-opacity="0.85" />
+  <circle cx="248.3" cy="124.0" r="4" fill="#B23A48" fill-opacity="0.85" />
+  <circle cx="282.3" cy="124.0" r="4" fill="#B23A48" fill-opacity="0.85" />
+  <circle cx="304.9" cy="110.0" r="4" fill="#B23A48" fill-opacity="0.85" />
+  <circle cx="338.9" cy="100.7" r="4" fill="#B23A48" fill-opacity="0.85" />
+  <circle cx="361.5" cy="91.3" r="4" fill="#B23A48" fill-opacity="0.85" />
+  <circle cx="395.4" cy="82.0" r="4" fill="#B23A48" fill-opacity="0.85" />
+  <circle cx="429.4" cy="68.0" r="4" fill="#B23A48" fill-opacity="0.85" />
+  <line x1="56.0" y1="209.5" x2="452.0" y2="56.6" stroke="#1A1A1A" stroke-width="1.5" stroke-dasharray="5,3" />
+  <text x="66" y="56" font-size="10" fill="#1A1A1A">trend line (least-squares fit)</text>
+</svg>

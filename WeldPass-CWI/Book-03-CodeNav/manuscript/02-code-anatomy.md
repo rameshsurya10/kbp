@@ -13,6 +13,14 @@ none of it requires [VERIFY] under BOOK3-DRAFTING-CONVENTIONS.md (that tag is re
 for real, code-specific, unconfirmed facts). No "shall be"/"shall not" code language is
 used anywhere in this chapter. 30 drill Qs, correct-answer spread: A×7, B×8, C×8, D×7 —
 every letter used, no letter exceeds 27%. Comment stripped at build.
+
+2026-09-24 count-overclaim fix (whole-book: 535 -> 605 unique MCQ items + 65
+flashcards = 670 unique practice items, 0 verbatim duplicate stems, so the cover's
+"600 Practice Items" is now met on unique MCQ items alone). This file: Q31-Q40 appended (30 -> 40 items).
+Every item written in this pass is either a Practice-Clause-Set item (invented content,
+exempt from [VERIFY] per BOOK3-DRAFTING-CONVENTIONS.md) or a navigation-method item
+asserting no real clause, table, figure, annex or edition — so no new [VERIFY] tag was
+created and no real code text or paraphrase was introduced.
 -->
 
 \newpage
@@ -450,6 +458,79 @@ B. Read the entire book start to finish, then answer
 C. Identify the governing topic/clause area, jump there via the TOC or tabs, then follow any cross-reference to the table or figure that supplies the actual value
 D. Open the informative annex first, then work backward toward the clause text
 
+**Q31.** A candidate is reading a provision numbered three levels deep and needs the
+broader requirement that frames it. Where do they read next?
+A. Upward through the two shallower levels, since each one frames the level nested inside it
+B. Downward into the next level of decimal detail, since deeper levels restate the broader rule
+C. Into the index, under the first digit of the number
+D. Into the nearest informative annex
+
+**Q32.** Two tables inside the same clause both return a value keyed to thickness, but
+only one of them also requires a material category. A scenario supplies both a thickness
+and a category. What does that tell the candidate?
+A. Either table may be used, since both are keyed to thickness
+B. The table requiring fewer inputs is faster and therefore the correct choice
+C. The extra detail is a signal about which table the scenario expects — but the table's own title, not the number of inputs, is what confirms the match
+D. The category can be ignored once the thickness row has been located
+
+**Q33.** A candidate finds a figure whose drawn shape matches the scenario's joint, but
+whose caption names a measurement point the scenario never mentions. What is the correct
+reading?
+A. The figure governs, because the shape matched
+B. The figure is misprinted and should be disregarded
+C. The scenario cannot be answered from any figure
+D. A shape match alone is not enough — the labeled point has to match what the scenario asks about before the figure is used
+
+**Q34.** Why can a code's definitions section change the answer to a question that never
+mentions a definition at all?
+A. Because definitions sections carry the acceptance tables
+B. Because a defined term used inside a clause carries the code's meaning rather than everyday shop-floor usage, and that can change which clause governs
+C. Because definitions are numbered last and therefore override earlier clauses
+D. Because a definitions section restates every requirement in plainer words
+
+**Q35.** A candidate reads a passage that explains why a requirement exists and what
+problem it prevents, but that states no requirement of its own. What have they most
+likely found?
+A. Commentary — explanatory material supporting the adjacent numbered clause without replacing it
+B. A normative annex
+C. A definitions entry
+D. A table footnote
+
+**Q36.** A clause resolves its requirement by pointing to a document outside the code
+itself. What has to happen before that requirement can be applied?
+A. Substitute the nearest comparable value found elsewhere inside the code
+B. Treat the pointer as optional, since only the code itself is binding
+C. Confirm which outside document the code actually recognizes, since the pointer — not the candidate's memory — decides which one applies
+D. Skip the question, since an outside document is never on the desk
+
+**Q37.** A candidate knows the exact term a scenario turns on but has no idea which
+clause discusses it. Which tool is built for exactly that situation?
+A. The table of contents, because it lists every term alphabetically
+B. A table footnote
+C. The nearest figure caption
+D. The index, because it is organized around vocabulary and points to where a term is discussed
+
+**Q38.** What does an annex's letter tell a candidate about whether its content is
+binding?
+A. Earlier letters are binding; later letters are reference only
+B. Nothing — only the printed label, normative or informative, settles binding status
+C. A lettered annex is always binding while a numbered appendix never is
+D. The letter indicates how many tables the annex contains
+
+**Q39.** A superscript symbol sits on one single cell of a table rather than on the
+column header. What is the correct reading of that symbol's scope?
+A. It modifies the entire column beneath the header
+B. It modifies the entire table
+C. It modifies only the marked cell, unless the note itself states a wider scope
+D. It marks a value the code has withdrawn
+
+**Q40.** A scenario could plausibly be answered from a clause, from a table, and from an
+informative annex, all on the same topic. Which does the candidate apply, and why?
+A. The clause and the table it points to, because an informative annex cannot impose a requirement
+B. The informative annex, because it is written in plainer language
+C. Whichever is reached first, because all three say the same thing
+D. The table alone, because a table always overrides clause text
+
 \newpage
 
 ### Answer key
@@ -484,5 +565,15 @@ D. Open the informative annex first, then work backward toward the clause text
 **Q28: B** — Skipping the normative/informative check risks either treating guidance as binding or skipping a real requirement — either produces a wrong answer.
 **Q29: B** — Decimal depth signals specificity and nesting, letting a reader narrow a search fast without reading unrelated material.
 **Q30: C** — Identify the governing topic, jump there via the TOC or tabs, then follow any cross-reference to the table or figure supplying the value — the fastest general path.
+**Q31: A** — Each shallower decimal level frames the level nested inside it, so the broader requirement is read upward, never downward.
+**Q32: C** — The scenario's extra detail hints at which table is intended, but only the table's own title confirms it.
+**Q33: D** — A figure is matched on its labels, not its silhouette; the named point has to appear on the figure before it can be used.
+**Q34: B** — A defined term carries the code's own meaning inside a clause, and that meaning can send the candidate to a different clause entirely.
+**Q35: A** — Explanatory material that states no requirement of its own, sitting beside the clause it explains, is commentary.
+**Q36: C** — A cross-reference to an outside document is a required stop; the code itself names which document applies.
+**Q37: D** — The index is organized by vocabulary and is the right tool when the term is known but its location is not.
+**Q38: B** — An annex letter carries no meaning about binding status; only the printed normative or informative label does.
+**Q39: C** — A symbol attached to a single cell modifies that cell alone unless the note itself states otherwise.
+**Q40: A** — The numbered clause and the table it points to carry the requirement; an informative annex can support an answer but cannot impose one.
 
 \newpage

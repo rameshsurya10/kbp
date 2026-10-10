@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 468 302" width="468pt" height="302pt" font-family="'Liberation Sans', Arial, Helvetica, sans-serif">
+  <!-- F9. Chain of infection as six linked steps in a loop, each with a phlebotomy example and one way to break the link. Original drawing
+       Credit line: original illustration by the author. See figures/SOURCES.md. -->
+  <rect x="0" y="0" width="468" height="302" fill="#ffffff"/>
+  <ellipse cx="234.0" cy="150" rx="165.6" ry="120" fill="none" stroke="#9aa5b1" stroke-width="7"/>
+  <path d="M290.6,37.2 L340.4,58.1" fill="none" stroke="#1d4e89" stroke-width="1.6"/>
+  <path d="M340.4,58.1 L334.5,58.4 L336.5,53.6 Z" fill="#1d4e89"/>
+  <path d="M397.1,129.2 L397.1,170.8" fill="none" stroke="#1d4e89" stroke-width="1.6"/>
+  <path d="M397.1,170.8 L394.5,165.4 L399.7,165.4 Z" fill="#1d4e89"/>
+  <path d="M340.4,241.9 L314.3,255.0" fill="none" stroke="#1d4e89" stroke-width="1.6"/>
+  <path d="M314.3,255.0 L318.0,250.2 L320.3,254.9 Z" fill="#1d4e89"/>
+  <path d="M177.4,262.8 L127.6,241.9" fill="none" stroke="#1d4e89" stroke-width="1.6"/>
+  <path d="M127.6,241.9 L133.5,241.6 L131.5,246.4 Z" fill="#1d4e89"/>
+  <path d="M70.9,170.8 L70.9,129.2" fill="none" stroke="#1d4e89" stroke-width="1.6"/>
+  <path d="M70.9,129.2 L73.5,134.6 L68.3,134.6 Z" fill="#1d4e89"/>
+  <path d="M127.6,58.1 L153.7,45.0" fill="none" stroke="#1d4e89" stroke-width="1.6"/>
+  <path d="M153.7,45.0 L150.0,49.8 L147.7,45.1 Z" fill="#1d4e89"/>
+  <rect x="154.0" y="6.0" width="160.0" height="48.0" rx="10" fill="#ffffff" stroke="#1d4e89" stroke-width="1.2"/>
+  <circle cx="165.0" cy="17.0" r="7.5" fill="#1d4e89"/>
+  <text x="165.0" y="20.1" font-size="8.25" font-weight="bold" fill="#ffffff" text-anchor="middle">1</text>
+  <text x="176.0" y="20.0" font-size="8.5" font-weight="bold" fill="#1a1a1a" text-anchor="start">Infectious agent</text>
+  <text x="162.0" y="33.0" font-size="7.5" fill="#4a4a4a" text-anchor="start">e.g. hepatitis B virus, HIV, bacteria</text>
+  <text x="162.0" y="45.0" font-size="7.5" font-weight="bold" fill="#2f7d4f" text-anchor="start">Break it: clean and disinfect</text>
+  <rect x="297.4" y="66.0" width="160.0" height="48.0" rx="10" fill="#ffffff" stroke="#1d4e89" stroke-width="1.2"/>
+  <circle cx="308.4" cy="77.0" r="7.5" fill="#1d4e89"/>
+  <text x="308.4" y="80.2" font-size="8.25" font-weight="bold" fill="#ffffff" text-anchor="middle">2</text>
+  <text x="319.4" y="80.0" font-size="8.5" font-weight="bold" fill="#1a1a1a" text-anchor="start">Reservoir</text>
+  <text x="305.4" y="93.0" font-size="7.5" fill="#4a4a4a" text-anchor="start">infected person, soiled surface</text>
+  <text x="305.4" y="105.0" font-size="7.5" font-weight="bold" fill="#2f7d4f" text-anchor="start">Break it: clean work surfaces</text>
+  <rect x="297.4" y="186.0" width="160.0" height="48.0" rx="10" fill="#ffffff" stroke="#1d4e89" stroke-width="1.2"/>
+  <circle cx="308.4" cy="197.0" r="7.5" fill="#1d4e89"/>
+  <text x="308.4" y="200.2" font-size="8.25" font-weight="bold" fill="#ffffff" text-anchor="middle">3</text>
+  <text x="319.4" y="200.0" font-size="8.5" font-weight="bold" fill="#1a1a1a" text-anchor="start">Portal of exit</text>
+  <text x="305.4" y="213.0" font-size="7.5" fill="#4a4a4a" text-anchor="start">blood, body fluids, a cough</text>
+  <text x="305.4" y="225.0" font-size="7.5" font-weight="bold" fill="#2f7d4f" text-anchor="start">Break it: cover wounds, contain spills</text>
+  <rect x="154.0" y="246.0" width="160.0" height="48.0" rx="10" fill="#ffffff" stroke="#1d4e89" stroke-width="1.2"/>
+  <circle cx="165.0" cy="257.0" r="7.5" fill="#1d4e89"/>
+  <text x="165.0" y="260.1" font-size="8.25" font-weight="bold" fill="#ffffff" text-anchor="middle">4</text>
+  <text x="176.0" y="260.0" font-size="8.5" font-weight="bold" fill="#1a1a1a" text-anchor="start">Mode of transmission</text>
+  <text x="162.0" y="273.0" font-size="7.5" fill="#4a4a4a" text-anchor="start">hands, needlestick, droplets</text>
+  <text x="162.0" y="285.0" font-size="7.5" font-weight="bold" fill="#2f7d4f" text-anchor="start">Break it: hand hygiene, safety needles</text>
+  <rect x="10.6" y="186.0" width="160.0" height="48.0" rx="10" fill="#ffffff" stroke="#1d4e89" stroke-width="1.2"/>
+  <circle cx="21.6" cy="197.0" r="7.5" fill="#1d4e89"/>
+  <text x="21.6" y="200.2" font-size="8.25" font-weight="bold" fill="#ffffff" text-anchor="middle">5</text>
+  <text x="32.6" y="200.0" font-size="8.5" font-weight="bold" fill="#1a1a1a" text-anchor="start">Portal of entry</text>
+  <text x="18.6" y="213.0" font-size="7.5" fill="#4a4a4a" text-anchor="start">broken skin, eyes, mouth</text>
+  <text x="18.6" y="225.0" font-size="7.5" font-weight="bold" fill="#2f7d4f" text-anchor="start">Break it: gloves, face protection</text>
+  <rect x="10.6" y="66.0" width="160.0" height="48.0" rx="10" fill="#ffffff" stroke="#1d4e89" stroke-width="1.2"/>
+  <circle cx="21.6" cy="77.0" r="7.5" fill="#1d4e89"/>
+  <text x="21.6" y="80.1" font-size="8.25" font-weight="bold" fill="#ffffff" text-anchor="middle">6</text>
+  <text x="32.6" y="80.0" font-size="8.5" font-weight="bold" fill="#1a1a1a" text-anchor="start">Susceptible host</text>
+  <text x="18.6" y="93.0" font-size="7.5" fill="#4a4a4a" text-anchor="start">anyone without immunity</text>
+  <text x="18.6" y="105.0" font-size="7.5" font-weight="bold" fill="#2f7d4f" text-anchor="start">Break it: hepatitis B vaccine</text>
+  <text x="234.0" y="146.0" font-size="8.5" font-weight="bold" fill="#1a1a1a" text-anchor="middle">Infection spreads only</text>
+  <text x="234.0" y="158.0" font-size="8.5" font-weight="bold" fill="#1a1a1a" text-anchor="middle">when every link holds.</text>
+  <text x="234.0" y="172.0" font-size="7.5" fill="#4a4a4a" text-anchor="middle">Break any one link to stop it.</text>
+</svg>

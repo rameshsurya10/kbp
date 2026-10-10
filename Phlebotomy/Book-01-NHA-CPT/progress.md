@@ -1,0 +1,1 @@
+Task 10 (Ch7): implementer DONE 50 d4, all gates PASS; 23pp draft vs 20 budget (judge at publish build). SME rows 34-51. Refcache index verified consistent (156 disk = 156 rows). Decisions: (1) shrink Ch7 critical-values para to a pointer to Ch8; (2) regulation alone suffices for donor/DOT numbers (primary authority); (3) no trim until publish build. Review dispatched.

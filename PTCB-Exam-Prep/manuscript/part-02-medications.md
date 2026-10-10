@@ -550,30 +550,30 @@ The FDA replaced the A/B/C/D/X pregnancy category system in **December 2014** wi
 
 ## End-of-Part Questions — Part 2
 
-*160 practice questions across eight sections, 20 per sub-chapter.*
+*184 practice questions: 20 per sub-chapter across eight sections, plus a 24-question cross-section mixed review.*
 
 ### Section 2.1 — Cardiovascular (20 questions)
 
 **Q1.** ACE inhibitors are recognized by which generic-name suffix?
 
-A. -sartan
-B. -pril
+A. -pril
+B. -sartan
 C. -dipine
 D. -olol
 
 **Q2.** ARBs are recognized by which suffix?
 
-A. -sartan
+A. -olol
 B. -pril
 C. -dipine
-D. -olol
+D. -sartan
 
 **Q3.** Lisinopril belongs to which class?
 
-A. ACE inhibitor
+A. Beta-blocker
 B. ARB
 C. CCB
-D. Beta-blocker
+D. ACE inhibitor
 
 **Q4.** Metoprolol succinate (Toprol XL) and metoprolol tartrate (Lopressor) are:
 
@@ -584,22 +584,22 @@ D. Both immediate-release
 
 **Q5.** A patient taking lisinopril develops a persistent dry cough. The most appropriate switch is to:
 
-A. Increase the dose
-B. Discontinue and switch to an ARB
+A. Discontinue and switch to an ARB
+B. Increase the dose
 C. Add an antihistamine
 D. Switch to a beta-blocker
 
 **Q6.** Which is a dihydropyridine calcium channel blocker?
 
-A. Verapamil
+A. Amlodipine
 B. Diltiazem
-C. Amlodipine
+C. Verapamil
 D. Digoxin
 
 **Q7.** Atorvastatin (Lipitor) belongs to which class?
 
-A. ACE inhibitor
-B. Statin (HMG-CoA reductase inhibitor)
+A. Statin (HMG-CoA reductase inhibitor)
+B. ACE inhibitor
 C. ARB
 D. Beta-blocker
 
@@ -613,23 +613,23 @@ D. 4.0–5.0
 **Q9.** The reversal agent for warfarin overdose is:
 
 A. Protamine sulfate
-B. Vitamin K
+B. Flumazenil
 C. Naloxone
-D. Flumazenil
+D. Vitamin K
 
 **Q10.** The reversal agent for heparin overdose is:
 
-A. Protamine sulfate
+A. Naloxone
 B. Vitamin K
-C. Naloxone
+C. Protamine sulfate
 D. Flumazenil
 
 **Q11.** A patient on spironolactone and lisinopril has a DUR alert. The likely concern is:
 
-A. Hyperkalemia
+A. Hyperglycemia
 B. Hypokalemia
 C. Hyponatremia
-D. Hyperglycemia
+D. Hyperkalemia
 
 **Q12.** Amlodipine commonly causes:
 
@@ -641,9 +641,9 @@ D. Hyperkalemia
 **Q13.** Which drug-food interaction should patients on simvastatin avoid?
 
 A. Dairy
-B. Grapefruit juice
+B. Coffee
 C. Spinach
-D. Coffee
+D. Grapefruit juice
 
 **Q14.** A patient on warfarin should maintain consistent dietary intake of:
 
@@ -654,16 +654,16 @@ D. Calcium
 
 **Q15.** Apixaban (Eliquis) is a:
 
-A. Direct thrombin inhibitor
-B. Factor Xa inhibitor (DOAC)
+A. Factor Xa inhibitor (DOAC)
+B. Direct thrombin inhibitor
 C. Vitamin K antagonist
 D. P2Y12 antiplatelet
 
 **Q16.** Idarucizumab is the reversal agent for:
 
 A. Apixaban
-B. Dabigatran
-C. Heparin
+B. Heparin
+C. Dabigatran
 D. Warfarin
 
 **Q17.** Nitroglycerin sublingual is dosed for acute chest pain as:
@@ -677,8 +677,8 @@ D. As needed without limit
 
 A. Thyroid
 B. Lung
-C. Kidney
-D. Liver
+C. Liver
+D. Kidney
 
 **Q19.** Digoxin has a narrow therapeutic index of approximately:
 
@@ -690,9 +690,9 @@ D. 100–200 mcg/mL
 **Q20.** Which is a cardioselective (β1) beta-blocker?
 
 A. Propranolol
-B. Carvedilol
+B. Metoprolol
 C. Labetalol
-D. Metoprolol
+D. Carvedilol
 
 ### Section 2.2 — Endocrine (20 questions)
 
@@ -705,37 +705,37 @@ D. 24+ hours
 
 **Q22.** Insulin lispro (Humalog) is:
 
-A. Rapid-acting analog
+A. Ultra-long
 B. Long-acting
 C. Intermediate
-D. Ultra-long
+D. Rapid-acting analog
 
 **Q23.** Insulin storage rule for unopened vials is:
 
 A. Room temperature
-B. Refrigerator 2–8 °C
-C. Freezer
+B. Freezer
+C. Refrigerator 2–8 °C
 D. Above 30 °C
 
 **Q24.** Can insulin glargine be mixed with regular insulin in the same syringe?
 
 A. Yes, always
-B. No — glargine cannot be mixed with other insulins
-C. Yes, if drawn quickly
+B. Yes, if drawn quickly
+C. No — glargine cannot be mixed with other insulins
 D. Yes, with NPH only
 
 **Q25.** Metformin should be held before:
 
 A. Meals
-B. IV contrast administration
-C. Bedtime
+B. Bedtime
+C. IV contrast administration
 D. Exercise
 
 **Q26.** Which drug is on the Beers list for elderly hypoglycemia risk?
 
-A. Metformin
+A. Glyburide
 B. Glipizide
-C. Glyburide
+C. Metformin
 D. Sitagliptin
 
 **Q27.** Sitagliptin (Januvia) is a:
@@ -768,8 +768,8 @@ D. Sulfonylurea
 
 **Q31.** Levothyroxine should be taken:
 
-A. With meals
-B. On empty stomach with water, 30–60 min before food and other drugs
+A. On empty stomach with water, 30–60 min before food and other drugs
+B. With meals
 C. At bedtime with milk
 D. With calcium supplements
 
@@ -783,28 +783,28 @@ D. Loratadine
 **Q33.** Prednisone is converted in the liver to:
 
 A. Hydrocortisone
-B. Prednisolone (active form)
+B. Dexamethasone
 C. Methylprednisolone
-D. Dexamethasone
+D. Prednisolone (active form)
 
 **Q34.** A patient taking long-term prednisone should NOT:
 
-A. Stop abruptly — adrenal insufficiency risk
+A. Monitor blood glucose
 B. Take with food
-C. Monitor blood glucose
+C. Stop abruptly — adrenal insufficiency risk
 D. Watch for infection
 
 **Q35.** Pioglitazone carries a warning for:
 
-A. Heart failure
+A. Hyperthyroidism
 B. Hypoglycemia
 C. Pancreatitis
-D. Hyperthyroidism
+D. Heart failure
 
 **Q36.** Rybelsus (oral semaglutide) should be taken:
 
-A. With food
-B. On empty stomach with up to 4 oz water, no food for 30 min
+A. On empty stomach with up to 4 oz water, no food for 30 min
+B. With food
 C. At bedtime
 D. With milk
 
@@ -812,8 +812,8 @@ D. With milk
 
 A. Take together
 B. Separate by 4 hours
-C. Take calcium first
-D. Stop levothyroxine
+C. Stop levothyroxine
+D. Take calcium first
 
 **Q38.** Methimazole is most commonly used for:
 
@@ -825,8 +825,8 @@ D. Cushing's
 **Q39.** A Medrol Dosepak contains:
 
 A. Hydrocortisone
-B. Methylprednisolone (6-day taper)
-C. Prednisone
+B. Prednisone
+C. Methylprednisolone (6-day taper)
 D. Fludrocortisone
 
 **Q40.** Testosterone is classified as a:
@@ -840,8 +840,8 @@ D. OTC
 
 **Q41.** Omeprazole belongs to which class?
 
-A. H2 blocker
-B. PPI
+A. PPI
+B. H2 blocker
 C. Antacid
 D. Antiemetic
 
@@ -855,9 +855,9 @@ D. 90 days
 **Q43.** Long-term PPI use is associated with deficiency of:
 
 A. Iron
-B. B12 and magnesium
+B. Sodium
 C. Vitamin C
-D. Sodium
+D. B12 and magnesium
 
 **Q44.** Famotidine (Pepcid) is a:
 
@@ -868,58 +868,58 @@ D. Anti-cholinergic
 
 **Q45.** Ondansetron (Zofran) is most associated with which adverse effect concern?
 
-A. QT prolongation
+A. Hyperkalemia
 B. Hypertension
-C. Hyperkalemia
+C. QT prolongation
 D. Bradycardia
 
 **Q46.** Metoclopramide carries a boxed warning for:
 
-A. Tardive dyskinesia with long-term use
+A. Hypotension
 B. Hyperkalemia
-C. Hypotension
+C. Tardive dyskinesia with long-term use
 D. Reye's syndrome
 
 **Q47.** Albuterol is a:
 
 A. ICS
-B. LABA
-C. SABA (short-acting beta-2 agonist)
+B. SABA (short-acting beta-2 agonist)
+C. LABA
 D. Anticholinergic
 
 **Q48.** Salmeterol is a:
 
-A. SABA
-B. LABA
+A. LABA
+B. SABA
 C. ICS
 D. Antihistamine
 
 **Q49.** LABA monotherapy in asthma is:
 
-A. Recommended
-B. Contraindicated — must combine with ICS
+A. Contraindicated — must combine with ICS
+B. Recommended
 C. Used for rescue
 D. The standard of care
 
 **Q50.** Advair contains:
 
-A. Fluticasone (ICS) + salmeterol (LABA)
+A. Montelukast only
 B. Albuterol only
 C. Tiotropium only
-D. Montelukast only
+D. Fluticasone (ICS) + salmeterol (LABA)
 
 **Q51.** Montelukast (Singulair) carries a boxed warning for:
 
-A. Neuropsychiatric events
-B. Hyperkalemia
+A. Hyperkalemia
+B. Neuropsychiatric events
 C. Tardive dyskinesia
 D. SJS
 
 **Q52.** Loratadine (Claritin) is a:
 
 A. 1st-generation antihistamine
-B. 2nd-generation antihistamine (non-sedating)
-C. PPI
+B. PPI
+C. 2nd-generation antihistamine (non-sedating)
 D. Decongestant
 
 **Q53.** Diphenhydramine (Benadryl) is:
@@ -931,9 +931,9 @@ D. A LABA
 
 **Q54.** Pseudoephedrine is regulated under:
 
-A. HIPAA
+A. CMEA — behind-counter logbook, 3.6 g/day, 9 g/30 days, 2-year retention
 B. CSA Schedule II
-C. CMEA — behind-counter logbook, 3.6 g/day, 9 g/30 days, 2-year retention
+C. HIPAA
 D. USP <797>
 
 **Q55.** Ranitidine (Zantac) was withdrawn from the US market in 2020 due to:
@@ -946,23 +946,23 @@ D. Hepatotoxicity
 **Q56.** Tiotropium (Spiriva) is a:
 
 A. SABA
-B. LABA
-C. Long-acting inhaled anticholinergic
+B. Long-acting inhaled anticholinergic
+C. LABA
 D. ICS
 
 **Q57.** Promethazine IV carries a boxed warning for:
 
-A. Tissue injury — use deep IM or central line
-B. Hyperkalemia
+A. Hyperkalemia
+B. Tissue injury — use deep IM or central line
 C. SJS
 D. Hepatotoxicity
 
 **Q58.** A patient asks if ranitidine is still available. The technician should:
 
 A. Order ranitidine
-B. Inform that ranitidine was withdrawn in 2020; current "Zantac" branded OTC contains famotidine
+B. Refuse to discuss
 C. Provide a generic substitute
-D. Refuse to discuss
+D. Inform that ranitidine was withdrawn in 2020; current "Zantac" branded OTC contains famotidine
 
 **Q59.** Oxymetazoline nasal spray should not be used for longer than:
 
@@ -973,8 +973,8 @@ D. 6 months
 
 **Q60.** Loperamide cardiac arrhythmia risk is seen with:
 
-A. Standard OTC dose
-B. Megadose abuse
+A. Megadose abuse
+B. Standard OTC dose
 C. Single dose
 D. Never reported
 
@@ -982,24 +982,24 @@ D. Never reported
 
 **Q61.** Fluoxetine (Prozac) belongs to which class?
 
-A. SSRI
+A. MAOI
 B. SNRI
 C. TCA
-D. MAOI
+D. SSRI
 
 **Q62.** Duloxetine (Cymbalta) belongs to:
 
 A. SSRI
-B. SNRI
-C. TCA
+B. TCA
+C. SNRI
 D. Atypical
 
 **Q63.** Bupropion (Wellbutrin) is used for:
 
 A. Hypertension
-B. Depression and smoking cessation
+B. Anxiety only
 C. Diabetes
-D. Anxiety only
+D. Depression and smoking cessation
 
 **Q64.** Combining an SSRI with an MAOI risks:
 
@@ -1018,9 +1018,9 @@ D. Unchanged since 2010
 **Q66.** Risperidone, olanzapine, and quetiapine are:
 
 A. Typical antipsychotics
-B. Atypical antipsychotics
+B. Mood stabilizers
 C. SSRIs
-D. Mood stabilizers
+D. Atypical antipsychotics
 
 **Q67.** Lithium therapeutic range is approximately:
 
@@ -1031,10 +1031,10 @@ D. 200–400 mg/L
 
 **Q68.** Carbamazepine (Tegretol) carries a BBW for SJS in patients with:
 
-A. HLA-B*1502 (some Asian ancestries)
+A. Sulfa allergy
 B. HLA-B*5701
 C. Any patient with allergies
-D. Sulfa allergy
+D. HLA-B*1502 (some Asian ancestries)
 
 **Q69.** Methylphenidate (Ritalin, Concerta) is classified as:
 
@@ -1059,10 +1059,10 @@ D. Non-controlled
 
 **Q72.** The reversal agent for benzodiazepine overdose is:
 
-A. Flumazenil
+A. Atropine
 B. Naloxone
 C. Vitamin K
-D. Atropine
+D. Flumazenil
 
 **Q73.** A patient takes buprenorphine for opioid use disorder. The schedule is:
 
@@ -1073,8 +1073,8 @@ D. Schedule V
 
 **Q74.** The MAT Act of 2022 eliminated:
 
-A. Schedule II for methadone
-B. The DATA-2000 X-waiver for buprenorphine
+A. The DATA-2000 X-waiver for buprenorphine
+B. Schedule II for methadone
 C. HIPAA
 D. DSCSA
 
@@ -1094,16 +1094,16 @@ D. Schedule V
 
 **Q77.** A patient on warfarin is also prescribed valproic acid. The DUR alert is:
 
-A. Valproic acid is on NIOSH Table 2 — hazardous drug; teratogen
+A. Hyperkalemia
 B. No concern
-C. Hyperkalemia
+C. Valproic acid is on NIOSH Table 2 — hazardous drug; teratogen
 D. CYP2D6 inhibition only
 
 **Q78.** Lamotrigine (Lamictal) requires:
 
 A. Loading dose
-B. Slow titration — SJS risk
-C. Daily monitoring
+B. Daily monitoring
+C. Slow titration — SJS risk
 D. Refrigerator storage
 
 **Q79.** Mifepristone REMS replaces the now-removed:
@@ -1153,9 +1153,9 @@ D. Schedule V
 **Q85.** Hydromorphone (Dilaudid) is approximately how much more potent than morphine?
 
 A. Equal potency
-B. 5–7× more potent
+B. Less potent
 C. 100× more potent
-D. Less potent
+D. 5–7× more potent
 
 **Q86.** Tramadol is classified as:
 
@@ -1173,31 +1173,31 @@ D. Schedule V
 
 **Q88.** Naloxone:
 
-A. Reverses opioid overdose; standing order in all 50 states
+A. Reverses warfarin
 B. Reverses benzodiazepine overdose
-C. Reverses warfarin
+C. Reverses opioid overdose; standing order in all 50 states
 D. Reverses heparin
 
 **Q89.** Sumatriptan is a:
 
 A. NSAID
-B. Triptan (serotonin agonist) for migraine
-C. Opioid
+B. Opioid
+C. Triptan (serotonin agonist) for migraine
 D. CGRP antagonist
 
 **Q90.** Allopurinol carries SJS risk in patients with:
 
-A. HLA-B*1502
-B. HLA-B*5801 (some Asian ancestries)
+A. HLA-B*5801 (some Asian ancestries)
+B. HLA-B*1502
 C. Sulfa allergy
 D. Penicillin allergy
 
 **Q91.** Colchicine is most commonly used for:
 
-A. Acute gout
+A. GERD
 B. Chronic hypertension
 C. Diabetes
-D. GERD
+D. Acute gout
 
 **Q92.** Carisoprodol (Soma) is classified as:
 
@@ -1208,16 +1208,16 @@ D. Schedule V
 
 **Q93.** Combining an opioid with a benzodiazepine carries a BBW for:
 
-A. Respiratory depression and death
+A. SJS
 B. Hyperkalemia
-C. SJS
+C. Respiratory depression and death
 D. Hepatotoxicity
 
 **Q94.** Cyclobenzaprine is on the Beers list because of:
 
-A. Anticholinergic effects in the elderly
+A. CYP3A4 induction
 B. Hyperkalemia risk
-C. CYP3A4 induction
+C. Anticholinergic effects in the elderly
 D. Bone density
 
 **Q95.** The CDC opioid guidance threshold for caution is roughly:
@@ -1229,16 +1229,16 @@ D. 1,000 MME/day
 
 **Q96.** Aspirin should be avoided in children <19 years due to risk of:
 
-A. Reye's syndrome
-B. Hyperkalemia
+A. Hyperkalemia
+B. Reye's syndrome
 C. Hepatotoxicity
 D. Asthma
 
 **Q97.** Ketorolac is most often used:
 
 A. Long-term chronic pain
-B. Short-term moderate to severe pain (5-day max)
-C. Migraine
+B. Migraine
+C. Short-term moderate to severe pain (5-day max)
 D. Hypertension
 
 **Q98.** Celecoxib (Celebrex) is a:
@@ -1251,14 +1251,14 @@ D. Acetaminophen alternative
 **Q99.** A patient on warfarin asks about taking aspirin for headache. The technician should:
 
 A. Recommend aspirin
-B. Route to pharmacist — bleeding risk
-C. Substitute ibuprofen
+B. Substitute ibuprofen
+C. Route to pharmacist — bleeding risk
 D. Refuse to discuss
 
 **Q100.** Vincristine is fatal if administered:
 
-A. By mouth
-B. Intrathecally
+A. Intrathecally
+B. By mouth
 C. Topically
 D. Subcutaneously
 
@@ -1266,8 +1266,8 @@ D. Subcutaneously
 
 **Q101.** Amoxicillin belongs to which class?
 
-A. Cephalosporin
-B. Penicillin (aminopenicillin)
+A. Penicillin (aminopenicillin)
+B. Cephalosporin
 C. Macrolide
 D. Fluoroquinolone
 
@@ -1282,8 +1282,8 @@ D. 0%
 
 A. Penicillin
 B. Cephalosporin
-C. Macrolide
-D. Fluoroquinolone
+C. Fluoroquinolone
+D. Macrolide
 
 **Q104.** Ciprofloxacin and levofloxacin belong to which class?
 
@@ -1302,9 +1302,9 @@ D. SJS
 **Q106.** Doxycycline should NOT be taken with:
 
 A. Water
-B. Dairy, iron, calcium, magnesium, aluminum, zinc (chelation)
+B. Fruit juice (any)
 C. Empty stomach
-D. Fruit juice (any)
+D. Dairy, iron, calcium, magnesium, aluminum, zinc (chelation)
 
 **Q107.** Sulfamethoxazole/trimethoprim (Bactrim) interacts with warfarin by:
 
@@ -1316,37 +1316,37 @@ D. Reducing absorption
 **Q108.** Vancomycin "red man" syndrome is caused by:
 
 A. True allergic reaction
-B. Rapid IV infusion rate — not true allergy
+B. Concomitant statins
 C. Dose too low
-D. Concomitant statins
+D. Rapid IV infusion rate — not true allergy
 
 **Q109.** Metronidazole (Flagyl) requires avoidance of:
 
 A. Dairy
-B. Alcohol (disulfiram-like reaction)
+B. Grapefruit
 C. Caffeine
-D. Grapefruit
+D. Alcohol (disulfiram-like reaction)
 
 **Q110.** Nitrofurantoin (Macrobid) should be avoided in patients with:
 
-A. CrCl <30 mL/min
+A. Diabetes
 B. Hypertension
-C. Diabetes
+C. CrCl <30 mL/min
 D. Asthma
 
 **Q111.** Oseltamivir (Tamiflu) is used for:
 
 A. HIV
-B. Influenza
+B. Herpes
 C. Hepatitis C
-D. Herpes
+D. Influenza
 
 **Q112.** Valacyclovir (Valtrex) is used for:
 
-A. Herpes
+A. HCV
 B. Influenza
 C. HIV
-D. HCV
+D. Herpes
 
 **Q113.** Sofosbuvir/velpatasvir (Epclusa) is used for:
 
@@ -1358,23 +1358,23 @@ D. Herpes
 **Q114.** Paxlovid contains:
 
 A. Remdesivir
-B. Nirmatrelvir + ritonavir (CYP3A4 inhibition)
+B. Oseltamivir
 C. Molnupiravir
-D. Oseltamivir
+D. Nirmatrelvir + ritonavir (CYP3A4 inhibition)
 
 **Q115.** A patient on a statin is prescribed Paxlovid. The pharmacist may:
 
 A. Dispense without review
-B. Review the interaction (Paxlovid contains ritonavir — CYP3A4 inhibitor)
-C. Substitute aspirin
+B. Substitute aspirin
+C. Review the interaction (Paxlovid contains ritonavir — CYP3A4 inhibitor)
 D. Refuse Paxlovid
 
 **Q116.** Fluconazole (Diflucan) is a:
 
 A. Polyene antifungal
-B. Azole antifungal
+B. Allylamine
 C. Echinocandin
-D. Allylamine
+D. Azole antifungal
 
 **Q117.** Caspofungin and micafungin are:
 
@@ -1392,15 +1392,15 @@ D. Hepatotoxicity
 
 **Q119.** Oral vancomycin is used for:
 
-A. UTI
-B. *Clostridioides difficile* infection
+A. *Clostridioides difficile* infection
+B. UTI
 C. Influenza
 D. HIV
 
 **Q120.** Clindamycin carries a boxed warning for:
 
-A. *C. difficile*
-B. Hyperkalemia
+A. Hyperkalemia
+B. *C. difficile*
 C. SJS
 D. Cardiotoxicity
 
@@ -1409,16 +1409,16 @@ D. Cardiotoxicity
 **Q121.** Cyclophosphamide is classified as a:
 
 A. Taxane
-B. Alkylating agent
-C. Anthracycline
+B. Anthracycline
+C. Alkylating agent
 D. Vinca alkaloid
 
 **Q122.** Methotrexate is an:
 
-A. Antimetabolite (folate antagonist)
+A. Platinum
 B. Alkylating agent
 C. Anthracycline
-D. Platinum
+D. Antimetabolite (folate antagonist)
 
 **Q123.** Vincristine must NEVER be given:
 
@@ -1430,14 +1430,14 @@ D. Subcutaneously
 **Q124.** Doxorubicin's major dose-limiting toxicity is:
 
 A. Hepatotoxicity
-B. Cumulative cardiotoxicity
-C. Renal toxicity
+B. Renal toxicity
+C. Cumulative cardiotoxicity
 D. Pulmonary fibrosis
 
 **Q125.** Tamoxifen is a:
 
-A. SERM (selective estrogen receptor modulator)
-B. Aromatase inhibitor
+A. Aromatase inhibitor
+B. SERM (selective estrogen receptor modulator)
 C. Anthracycline
 D. Vinca alkaloid
 
@@ -1450,16 +1450,16 @@ D. Platinum
 
 **Q127.** REVLIMID REMS applies to:
 
-A. Lenalidomide
+A. Vincristine
 B. Methotrexate
 C. Doxorubicin
-D. Vincristine
+D. Lenalidomide
 
 **Q128.** iPLEDGE REMS applies to:
 
 A. Methotrexate
-B. Isotretinoin
-C. Clozapine
+B. Clozapine
+C. Isotretinoin
 D. Warfarin
 
 **Q129.** Capecitabine is the:
@@ -1472,22 +1472,22 @@ D. Vinca alkaloid
 **Q130.** Hydroxychloroquine (Plaquenil) requires routine monitoring of:
 
 A. Renal function
-B. Retinal exams
-C. Thyroid
+B. Thyroid
+C. Retinal exams
 D. Glucose
 
 **Q131.** Methotrexate for rheumatoid arthritis is dosed:
 
 A. Daily
-B. Weekly (NOT daily)
-C. Hourly
+B. Hourly
+C. Weekly (NOT daily)
 D. Monthly
 
 **Q132.** TNF inhibitors (adalimumab, etanercept) require screening before initiation for:
 
-A. TB and HBV
+A. Hypertension
 B. Diabetes
-C. Hypertension
+C. TB and HBV
 D. Migraine
 
 **Q133.** Live vaccines (MMR, varicella) are contraindicated in patients on:
@@ -1500,16 +1500,16 @@ D. Antihistamines
 **Q134.** Tofacitinib (Xeljanz) is a:
 
 A. TNF inhibitor
-B. JAK inhibitor (BBW CV/malignancy)
+B. Aromatase inhibitor
 C. SERM
-D. Aromatase inhibitor
+D. JAK inhibitor (BBW CV/malignancy)
 
 **Q135.** Oral chemotherapy is:
 
 A. Not hazardous (lower exposure)
-B. Still hazardous under USP <800> — handling requirements apply
+B. Schedule II
 C. OTC
-D. Schedule II
+D. Still hazardous under USP <800> — handling requirements apply
 
 **Q136.** Imatinib (Gleevec) is a:
 
@@ -1534,17 +1534,17 @@ D. Both tables
 
 **Q139.** Cisplatin's dose-limiting toxicity is:
 
-A. Cardiotoxicity
-B. Nephrotoxicity (and ototoxicity)
+A. Nephrotoxicity (and ototoxicity)
+B. Cardiotoxicity
 C. Hepatic toxicity
 D. SJS
 
 **Q140.** Immune checkpoint inhibitors (pembrolizumab, nivolumab) cause:
 
 A. Predictable cardiotoxicity
-B. Immune-related adverse events (colitis, pneumonitis, endocrinopathies)
+B. Renal toxicity primarily
 C. Pulmonary fibrosis only
-D. Renal toxicity primarily
+D. Immune-related adverse events (colitis, pneumonitis, endocrinopathies)
 
 ### Section 2.8 — OTC and Supplements (20 questions)
 
@@ -1564,8 +1564,8 @@ D. 3,000 mg/day
 
 **Q143.** Aspirin 81 mg is used for:
 
-A. Acute pain
-B. Cardioprotection (antiplatelet effect)
+A. Cardioprotection (antiplatelet effect)
+B. Acute pain
 C. Fever
 D. Sleep
 
@@ -1585,31 +1585,31 @@ D. 24 hours
 
 **Q146.** Diphenhydramine OTC is found in:
 
-A. Tylenol PM, ZzzQuil, Sominex
+A. Pepcid AC
 B. Mucinex
-C. Pepcid AC
+C. Tylenol PM, ZzzQuil, Sominex
 D. Tums
 
 **Q147.** Pseudoephedrine sale requires:
 
 A. No restrictions
-B. Behind-counter logbook, photo ID, 3.6 g/day, 9 g/30 days, 2-year retention
+B. Pharmacy refusal
 C. Schedule II prescription
-D. Pharmacy refusal
+D. Behind-counter logbook, photo ID, 3.6 g/day, 9 g/30 days, 2-year retention
 
 **Q148.** St. John's Wort interacts with warfarin by:
 
-A. Inducing CYP3A4 — decreases warfarin effect
+A. Direct binding
 B. Inhibiting CYP3A4 — increases warfarin effect
-C. Direct binding
+C. Inducing CYP3A4 — decreases warfarin effect
 D. No interaction
 
 **Q149.** Grapefruit juice interacts with simvastatin by:
 
 A. Inducing CYP3A4 — decreases simvastatin
-B. Inhibiting CYP3A4 — increases simvastatin (myopathy risk)
+B. No interaction
 C. Direct binding
-D. No interaction
+D. Inhibiting CYP3A4 — increases simvastatin (myopathy risk)
 
 **Q150.** A patient on warfarin asks about taking ginkgo biloba. The pharmacist may flag:
 
@@ -1620,29 +1620,29 @@ D. SJS
 
 **Q151.** Kava is associated with:
 
-A. Hepatotoxicity advisory
+A. SJS
 B. Hyperkalemia
-C. SJS
+C. Hepatotoxicity advisory
 D. Renal toxicity
 
 **Q152.** Pregnancy category A/B/C/D/X labeling was replaced by:
 
-A. PLLR (Pregnancy and Lactation Labeling Rule) narrative labeling, December 2014
+A. The NDC system
 B. Schedule II labeling
 C. The Joint Commission
-D. The NDC system
+D. PLLR (Pregnancy and Lactation Labeling Rule) narrative labeling, December 2014
 
 **Q153.** Loperamide (Imodium) cardiac arrhythmia is associated with:
 
 A. Standard OTC dosing
-B. Megadose abuse
-C. Single use
+B. Single use
+C. Megadose abuse
 D. Pediatric use
 
 **Q154.** A patient asks for a melatonin recommendation. The technician notes that melatonin is:
 
-A. A controlled substance
-B. A supplement, not FDA-regulated as a drug
+A. A supplement, not FDA-regulated as a drug
+B. A controlled substance
 C. Schedule IV
 D. Behind-counter only
 
@@ -1663,15 +1663,15 @@ D. Hypoglycemia
 **Q157.** OTC famotidine (Pepcid AC) is a:
 
 A. PPI
-B. H2 blocker
+B. Antiemetic
 C. Antacid
-D. Antiemetic
+D. H2 blocker
 
 **Q158.** Loratadine, cetirizine, and fexofenadine are:
 
 A. 1st-generation antihistamines
-B. 2nd-generation antihistamines (non-sedating preferred)
-C. PPIs
+B. PPIs
+C. 2nd-generation antihistamines (non-sedating preferred)
 D. Decongestants
 
 **Q159.** Levothyroxine separation from iron and calcium supplements is recommended at:
@@ -1683,10 +1683,181 @@ D. 24 hours
 
 **Q160.** A patient on simvastatin should NOT consume:
 
-A. Grapefruit juice
+A. Water
 B. Orange juice
 C. Apple juice
-D. Water
+D. Grapefruit juice
+
+
+### Mixed Review — Cross-Section Medications (24 questions)
+
+**Q161.** Chlorthalidone is best classified as:
+
+A. A thiazide diuretic
+B. A loop diuretic
+C. A potassium-sparing diuretic
+D. A carbonic anhydrase inhibitor
+
+**Q162.** Which diuretic class is most associated with ototoxicity at high intravenous doses?
+
+A. Thiazides
+B. Osmotic diuretics
+C. Potassium-sparing diuretics
+D. Loop diuretics
+
+**Q163.** Nimodipine (Nimotop) is indicated only for:
+
+A. Essential hypertension
+B. Subarachnoid hemorrhage
+C. Atrial fibrillation rate control
+D. Stable angina
+
+**Q164.** Oral semaglutide (Rybelsus) must be taken:
+
+A. With a full meal
+B. At bedtime with milk
+C. On an empty stomach with up to 4 oz of water, and no food for 30 minutes
+D. Immediately after breakfast
+
+**Q165.** Propylthiouracil (PTU) is preferred over methimazole in:
+
+A. Elderly patients
+B. Renal impairment
+C. Pediatric patients
+D. First-trimester pregnancy and thyroid storm
+
+**Q166.** Promethazine (Phenergan) injection carries a boxed warning for:
+
+A. QT prolongation
+B. Tardive dyskinesia
+C. Severe tissue injury
+D. Hepatotoxicity
+
+**Q167.** Metoclopramide (Reglan) carries a boxed warning for:
+
+A. Hypoglycemia
+B. Aortic aneurysm
+C. Neuropsychiatric events
+D. Tardive dyskinesia with long-term use
+
+**Q168.** A scopolamine transdermal patch for motion sickness is applied:
+
+A. To the upper arm for 24 hours
+B. Behind the ear for 72 hours
+C. To the chest for 7 days
+D. To the abdomen for 12 hours
+
+**Q169.** Which sleep aid is NOT a federally controlled substance?
+
+A. Zolpidem
+B. Eszopiclone
+C. Ramelteon
+D. Temazepam
+
+**Q170.** Under the MAT Act of 2022, a practitioner who wishes to prescribe buprenorphine for opioid use disorder must hold:
+
+A. A DEA registration that includes Schedule III
+B. A DATA-2000 X-waiver
+C. A separate opioid treatment program license
+D. A state-issued MAT certificate
+
+**Q171.** Erenumab (Aimovig) belongs to which migraine drug class?
+
+A. Triptans
+B. CGRP antagonists
+C. Ergot alkaloids
+D. NSAIDs
+
+**Q172.** FDA approved Narcan nasal spray for over-the-counter sale in:
+
+A. March 2020
+B. March 2023
+C. June 2025
+D. December 2014
+
+**Q173.** Terbinafine (Lamisil), used for onychomycosis, requires monitoring for:
+
+A. Hepatotoxicity
+B. Nephrotoxicity
+C. Ototoxicity
+D. Retinal toxicity
+
+**Q174.** Before starting a TNF inhibitor such as adalimumab (Humira), the patient must be screened for:
+
+A. G6PD deficiency
+B. Tuberculosis and hepatitis B
+C. HLA-B*1502
+D. Sulfa allergy
+
+**Q175.** Ibuprofen's over-the-counter maximum daily dose is:
+
+A. 800 mg
+B. 1.2 g
+C. 2.4 g
+D. 3.2 g
+
+**Q176.** Which beta-blocker is non-selective and also blocks alpha receptors?
+
+A. Atenolol
+B. Bisoprolol
+C. Carvedilol
+D. Metoprolol succinate
+
+**Q177.** Among the calcium channel blockers, verapamil is most associated with:
+
+A. Peripheral edema
+B. Hyperkalemia
+C. Dry cough
+D. Constipation
+
+**Q178.** Which insulin pair may be mixed in the same syringe, with the regular insulin drawn up first?
+
+A. Glargine and lispro
+B. Degludec and aspart
+C. Detemir and NPH
+D. NPH and regular
+
+**Q179.** Cimetidine (Tagamet) is distinguished from the other H2 blockers by:
+
+A. Being a CYP inhibitor with many drug interactions
+B. Being available only by prescription
+C. Having no OTC form
+D. Causing photosensitivity
+
+**Q180.** Lithium's narrow therapeutic index requires ongoing monitoring of:
+
+A. Liver enzymes only
+B. Renal and thyroid function
+C. Bone density
+D. Visual fields
+
+**Q181.** Which gout agent is used for the acute attack rather than long-term urate lowering?
+
+A. Allopurinol
+B. Colchicine
+C. Febuxostat
+D. Probenecid
+
+**Q182.** Aminoglycosides such as gentamicin and tobramycin are:
+
+A. Oral only
+B. Topical only
+C. IV or IM only, and both nephrotoxic and ototoxic
+D. Inhaled only
+
+**Q183.** Low-dose methotrexate for rheumatoid arthritis is dosed:
+
+A. Once weekly
+B. Once daily
+C. Twice daily
+D. Every 8 hours
+
+**Q184.** Which herbal product carries a hepatotoxicity advisory?
+
+A. Kava
+B. Ginkgo biloba
+C. Saw palmetto
+D. Echinacea
 
 \newpage
 
@@ -1694,165 +1865,189 @@ D. Water
 
 *(Each answer key entry: correct letter, brief rationale, chapter back-reference, source tag where applicable. For Part 7 full-length tests, the 4-move rationale format applies.)*
 
-**Q1: B** — ACE inhibitors end in -pril. (See 2.1)
-**Q2: A** — ARBs end in -sartan. (See 2.1)
-**Q3: A** — Lisinopril is an ACE inhibitor. (See 2.1) `[FDA PI: lisinopril]`
+**Q1: A** — ACE inhibitors end in -pril. (See 2.1)
+**Q2: D** — ARBs end in -sartan. (See 2.1)
+**Q3: D** — Lisinopril is an ACE inhibitor. (See 2.1) `[FDA PI: lisinopril]`
 **Q4: B** — Succinate ER (once daily) vs tartrate IR (twice daily); not interchangeable. (See 2.1) `[FDA PI: metoprolol]`
-**Q5: B** — Switch from ACE to ARB for persistent dry cough. (See 2.1)
-**Q6: C** — Amlodipine is a dihydropyridine CCB. (See 2.1)
-**Q7: B** — Atorvastatin is a statin (HMG-CoA reductase inhibitor). (See 2.1)
+**Q5: A** — Switch from ACE to ARB for persistent dry cough. (See 2.1)
+**Q6: A** — Amlodipine is a dihydropyridine CCB. (See 2.1)
+**Q7: A** — Atorvastatin is a statin (HMG-CoA reductase inhibitor). (See 2.1)
 **Q8: C** — INR therapeutic range 2.0–3.0 for most indications. (See 2.1) `[ISMP]`
-**Q9: B** — Vitamin K reverses warfarin. (See 2.1)
-**Q10: A** — Protamine sulfate reverses heparin. (See 2.1)
-**Q11: A** — Spironolactone + ACE inhibitor = hyperkalemia. (See 2.1)
+**Q9: D** — Vitamin K reverses warfarin. (See 2.1)
+**Q10: C** — Protamine sulfate reverses heparin. (See 2.1)
+**Q11: D** — Spironolactone + ACE inhibitor = hyperkalemia. (See 2.1)
 **Q12: B** — Amlodipine commonly causes peripheral edema. (See 2.1)
-**Q13: B** — Grapefruit juice with simvastatin = CYP3A4 inhibition, myopathy risk. (See 2.1)
+**Q13: D** — Grapefruit juice with simvastatin = CYP3A4 inhibition, myopathy risk. (See 2.1)
 **Q14: A** — Consistent vitamin K intake (leafy greens) on warfarin. (See 2.1)
-**Q15: B** — Apixaban is a factor Xa inhibitor (DOAC). (See 2.1)
-**Q16: B** — Idarucizumab reverses dabigatran. (See 2.1)
+**Q15: A** — Apixaban is a factor Xa inhibitor (DOAC). (See 2.1)
+**Q16: C** — Idarucizumab reverses dabigatran. (See 2.1)
 **Q17: A** — Nitroglycerin SL: 1 tab every 5 min × 3, call 911 if not relieved. (See 2.1)
-**Q18: C** — Amiodarone toxicity: thyroid, lung, liver, eyes, skin — not primary renal. (See 2.1)
+**Q18: D** — Amiodarone toxicity: thyroid, lung, liver, eyes, skin — not primary renal. (See 2.1)
 **Q19: A** — Digoxin TI 0.8–2.0 ng/mL. (See 2.1)
-**Q20: D** — Metoprolol is cardioselective (β1). (See 2.1)
+**Q20: B** — Metoprolol is cardioselective (β1). (See 2.1)
 **Q21: D** — Insulin glargine duration is 24+ hours. (See 2.2) `[Lantus PI]`
-**Q22: A** — Insulin lispro is a rapid-acting analog. (See 2.2)
-**Q23: B** — Unopened insulin: refrigerator 2–8 °C. (See 2.2)
-**Q24: B** — Glargine cannot be mixed with other insulins. (See 2.2)
-**Q25: B** — Hold metformin before IV contrast administration. (See 2.2)
-**Q26: C** — Glyburide is on the Beers list. (See 2.2)
+**Q22: D** — Insulin lispro is a rapid-acting analog. (See 2.2)
+**Q23: C** — Unopened insulin: refrigerator 2–8 °C. (See 2.2)
+**Q24: C** — Glargine cannot be mixed with other insulins. (See 2.2)
+**Q25: C** — Hold metformin before IV contrast administration. (See 2.2)
+**Q26: A** — Glyburide is on the Beers list. (See 2.2)
 **Q27: A** — Sitagliptin is a DPP-4 inhibitor. (See 2.2)
 **Q28: B** — Empagliflozin is an SGLT2 inhibitor. (See 2.2)
 **Q29: B** — Semaglutide is SQ; Rybelsus is the oral form. (See 2.2)
 **Q30: B** — Tirzepatide is a dual GIP/GLP-1 agonist. (See 2.2)
-**Q31: B** — Levothyroxine on empty stomach with water 30–60 min before food/drugs. (See 2.2)
+**Q31: A** — Levothyroxine on empty stomach with water 30–60 min before food/drugs. (See 2.2)
 **Q32: B** — Brand consistency matters for levothyroxine (NTI). (See 2.2)
-**Q33: B** — Prednisone is the prodrug → prednisolone. (See 2.2)
-**Q34: A** — Do not stop long-term steroids abruptly. (See 2.2)
-**Q35: A** — Pioglitazone carries a heart failure warning. (See 2.2)
-**Q36: B** — Rybelsus: empty stomach, ≤ 4 oz water, no food 30 min. (See 2.2)
-**Q37: C** — Separate levothyroxine and calcium by 4 hours. (See 2.2)
+**Q33: D** — Prednisone is the prodrug → prednisolone. (See 2.2)
+**Q34: C** — Do not stop long-term steroids abruptly. (See 2.2)
+**Q35: D** — Pioglitazone carries a heart failure warning. (See 2.2)
+**Q36: A** — Rybelsus: empty stomach, ≤ 4 oz water, no food 30 min. (See 2.2)
+**Q37: D** — Separate levothyroxine and calcium by 4 hours. (See 2.2)
 **Q38: B** — Methimazole is for hyperthyroidism. (See 2.2)
-**Q39: B** — Medrol Dosepak = methylprednisolone 6-day taper. (See 2.2)
+**Q39: C** — Medrol Dosepak = methylprednisolone 6-day taper. (See 2.2)
 **Q40: A** — Testosterone is Schedule III. (See 2.2)
-**Q41: B** — Omeprazole is a PPI. (See 2.3)
+**Q41: A** — Omeprazole is a PPI. (See 2.3)
 **Q42: B** — OTC PPIs labeled for 14-day course. (See 2.3)
-**Q43: B** — Long-term PPIs: B12, magnesium deficiency. (See 2.3) `[FDA DSC]`
+**Q43: D** — Long-term PPIs: B12, magnesium deficiency. (See 2.3) `[FDA DSC]`
 **Q44: B** — Famotidine is an H2 blocker. (See 2.3)
-**Q45: A** — Ondansetron — QT prolongation. (See 2.3)
-**Q46: A** — Metoclopramide — tardive dyskinesia BBW. (See 2.3)
-**Q47: C** — Albuterol is a SABA. (See 2.3)
-**Q48: B** — Salmeterol is a LABA. (See 2.3)
-**Q49: B** — LABA monotherapy in asthma is contraindicated. (See 2.3) `[FDA DSC]`
-**Q50: A** — Advair = fluticasone (ICS) + salmeterol (LABA). (See 2.3)
-**Q51: A** — Montelukast — neuropsychiatric BBW. (See 2.3) `[FDA DSC, March 4, 2020]`
-**Q52: B** — Loratadine is 2nd-gen, non-sedating. (See 2.3)
+**Q45: C** — Ondansetron — QT prolongation. (See 2.3)
+**Q46: C** — Metoclopramide — tardive dyskinesia BBW. (See 2.3)
+**Q47: B** — Albuterol is a SABA. (See 2.3)
+**Q48: A** — Salmeterol is a LABA. (See 2.3)
+**Q49: A** — LABA monotherapy in asthma is contraindicated. (See 2.3) `[FDA DSC]`
+**Q50: D** — Advair = fluticasone (ICS) + salmeterol (LABA). (See 2.3)
+**Q51: B** — Montelukast — neuropsychiatric BBW. (See 2.3) `[FDA DSC, March 4, 2020]`
+**Q52: C** — Loratadine is 2nd-gen, non-sedating. (See 2.3)
 **Q53: B** — Diphenhydramine: 1st-gen, sedating, Beers list. (See 2.3)
-**Q54: C** — Pseudoephedrine CMEA: 3.6 g/day, 9 g/30 days, 2-year log retention. (See 2.3)
+**Q54: A** — Pseudoephedrine CMEA: 3.6 g/day, 9 g/30 days, 2-year log retention. (See 2.3)
 **Q55: A** — Ranitidine NDMA contamination — withdrawn April 2020. (See 2.3) `[FDA DSC]`
-**Q56: C** — Tiotropium is long-acting inhaled anticholinergic. (See 2.3)
-**Q57: A** — Promethazine IV — tissue injury BBW. (See 2.3)
-**Q58: B** — Ranitidine was withdrawn in 2020; "Zantac" OTC now contains famotidine. (See 2.3)
+**Q56: B** — Tiotropium is long-acting inhaled anticholinergic. (See 2.3)
+**Q57: B** — Promethazine IV — tissue injury BBW. (See 2.3)
+**Q58: D** — Ranitidine was withdrawn in 2020; "Zantac" OTC now contains famotidine. (See 2.3)
 **Q59: B** — Oxymetazoline ≤ 3 days to prevent rebound. (See 2.3)
-**Q60: B** — Loperamide arrhythmia at megadose abuse. (See 2.3)
-**Q61: A** — Fluoxetine is an SSRI. (See 2.4)
-**Q62: B** — Duloxetine is an SNRI. (See 2.4)
-**Q63: B** — Bupropion: depression and smoking cessation. (See 2.4)
+**Q60: A** — Loperamide arrhythmia at megadose abuse. (See 2.3)
+**Q61: D** — Fluoxetine is an SSRI. (See 2.4)
+**Q62: C** — Duloxetine is an SNRI. (See 2.4)
+**Q63: D** — Bupropion: depression and smoking cessation. (See 2.4)
 **Q64: A** — SSRI + MAOI = serotonin syndrome. (See 2.4)
 **Q65: B** — Clozapine REMS removed June 13, 2025. (See 2.4) `[FDA DSC]`
-**Q66: B** — Atypical antipsychotics. (See 2.4)
+**Q66: D** — Atypical antipsychotics. (See 2.4)
 **Q67: A** — Lithium TI 0.6–1.2 mEq/L. (See 2.4)
-**Q68: A** — Carbamazepine HLA-B*1502 BBW. (See 2.4)
+**Q68: D** — Carbamazepine HLA-B*1502 BBW. (See 2.4)
 **Q69: A** — Methylphenidate is Schedule II. (See 2.4)
 **Q70: C** — Alprazolam is Schedule IV. (See 2.4)
 **Q71: C** — Zolpidem is Schedule IV. (See 2.4)
-**Q72: A** — Flumazenil reverses benzodiazepines. (See 2.4)
+**Q72: D** — Flumazenil reverses benzodiazepines. (See 2.4)
 **Q73: B** — Buprenorphine is Schedule III. (See 2.4)
-**Q74: B** — MAT Act 2022 eliminated the X-waiver. (See 2.4) `[MAT Act, Consolidated Appropriations Act 2023]`
+**Q74: A** — MAT Act 2022 eliminated the X-waiver. (See 2.4) `[MAT Act, Consolidated Appropriations Act 2023]`
 **Q75: C** — Gabapentin federally non-controlled; some states schedule it. (See 2.4)
 **Q76: D** — Pregabalin federally Schedule V. (See 2.4)
-**Q77: A** — Valproic acid on NIOSH 2024 Table 2. (See 2.4) `[NIOSH 2024]`
-**Q78: B** — Lamotrigine requires slow titration (SJS). (See 2.4)
+**Q77: C** — Valproic acid on NIOSH 2024 Table 2. (See 2.4) `[NIOSH 2024]`
+**Q78: C** — Lamotrigine requires slow titration (SJS). (See 2.4)
 **Q79: B** — Mifepristone REMS replaces clozapine as ETASU archetype. (See 2.4)
 **Q80: A** — Linezolid has MAOI properties — serotonin syndrome risk. (See 2.4)
 **Q81: C** — Acetaminophen adult max 4 g/day (healthy). (See 2.5)
 **Q82: B** — NAC is the acetaminophen antidote. (See 2.5)
 **Q83: A** — Ketorolac 5-day max. (See 2.5)
 **Q84: B** — Major opioids are Schedule II. (See 2.5)
-**Q85: B** — Hydromorphone 5–7× more potent than morphine. (See 2.5)
+**Q85: D** — Hydromorphone 5–7× more potent than morphine. (See 2.5)
 **Q86: C** — Tramadol Schedule IV (2014). (See 2.5)
 **Q87: B** — Buprenorphine Schedule III. (See 2.5)
-**Q88: A** — Naloxone reverses opioid overdose; standing order all 50 states. (See 2.5)
-**Q89: B** — Sumatriptan is a triptan for migraine. (See 2.5)
-**Q90: B** — Allopurinol — HLA-B*5801 (Asian ancestries) SJS risk. (See 2.5)
-**Q91: A** — Colchicine for acute gout. (See 2.5)
+**Q88: C** — Naloxone reverses opioid overdose; standing order all 50 states. (See 2.5)
+**Q89: C** — Sumatriptan is a triptan for migraine. (See 2.5)
+**Q90: A** — Allopurinol — HLA-B*5801 (Asian ancestries) SJS risk. (See 2.5)
+**Q91: D** — Colchicine for acute gout. (See 2.5)
 **Q92: B** — Carisoprodol Schedule IV (abuse potential). (See 2.5)
-**Q93: A** — Opioid + benzo BBW respiratory depression and death. (See 2.5)
-**Q94: A** — Cyclobenzaprine anticholinergic in the elderly. (See 2.5)
+**Q93: C** — Opioid + benzo BBW respiratory depression and death. (See 2.5)
+**Q94: C** — Cyclobenzaprine anticholinergic in the elderly. (See 2.5)
 **Q95: B** — CDC: 50 MME/day caution, 90 MME/day high risk. (See 2.5) `[CDC Opioid Guidance 2022]`
-**Q96: A** — Aspirin in children <19 — Reye's syndrome. (See 2.5)
-**Q97: B** — Ketorolac for short-term moderate-severe pain (5-day max). (See 2.5)
+**Q96: B** — Aspirin in children <19 — Reye's syndrome. (See 2.5)
+**Q97: C** — Ketorolac for short-term moderate-severe pain (5-day max). (See 2.5)
 **Q98: B** — Celecoxib is COX-2 selective with CV BBW. (See 2.5)
-**Q99: B** — Warfarin + aspirin = bleeding risk; route to pharmacist. (See 2.5)
-**Q100: B** — Vincristine intrathecal is fatal. (See 2.5, 2.7) `[ISMP; WHO]`
-**Q101: B** — Amoxicillin is an aminopenicillin. (See 2.6)
+**Q99: C** — Warfarin + aspirin = bleeding risk; route to pharmacist. (See 2.5)
+**Q100: A** — Vincristine intrathecal is fatal. (See 2.5, 2.7) `[ISMP; WHO]`
+**Q101: A** — Amoxicillin is an aminopenicillin. (See 2.6)
 **Q102: C** — Current cephalosporin cross-reactivity ~1%. (See 2.6)
-**Q103: C** — Azithromycin is a macrolide. (See 2.6)
+**Q103: D** — Azithromycin is a macrolide. (See 2.6)
 **Q104: D** — Cipro/levo = fluoroquinolones. (See 2.6)
 **Q105: A** — FQ BBW: tendinitis/rupture, peripheral neuropathy, CNS, aortic aneurysm. (See 2.6) `[FDA PI]`
-**Q106: B** — Doxycycline chelates with dairy, iron, Ca, Mg, Al, Zn. (See 2.6)
+**Q106: D** — Doxycycline chelates with dairy, iron, Ca, Mg, Al, Zn. (See 2.6)
 **Q107: B** — Bactrim potentiates warfarin → bleeding risk. (See 2.6)
-**Q108: B** — Vancomycin red man = infusion rate, not allergy. (See 2.6)
-**Q109: B** — Metronidazole + alcohol = disulfiram-like reaction. (See 2.6)
-**Q110: A** — Avoid nitrofurantoin in CrCl < 30. (See 2.6)
-**Q111: B** — Oseltamivir for influenza. (See 2.6)
-**Q112: A** — Valacyclovir for herpes. (See 2.6)
+**Q108: D** — Vancomycin red man = infusion rate, not allergy. (See 2.6)
+**Q109: D** — Metronidazole + alcohol = disulfiram-like reaction. (See 2.6)
+**Q110: C** — Avoid nitrofurantoin in CrCl < 30. (See 2.6)
+**Q111: D** — Oseltamivir for influenza. (See 2.6)
+**Q112: D** — Valacyclovir for herpes. (See 2.6)
 **Q113: B** — Sofosbuvir/velpatasvir (Epclusa) for HCV. (See 2.6)
-**Q114: B** — Paxlovid = nirmatrelvir + ritonavir (CYP3A4 inhibitor). (See 2.6)
-**Q115: B** — Review the statin–Paxlovid interaction (ritonavir CYP3A4). (See 2.6)
-**Q116: B** — Fluconazole is an azole antifungal. (See 2.6)
+**Q114: D** — Paxlovid = nirmatrelvir + ritonavir (CYP3A4 inhibitor). (See 2.6)
+**Q115: C** — Review the statin–Paxlovid interaction (ritonavir CYP3A4). (See 2.6)
+**Q116: D** — Fluconazole is an azole antifungal. (See 2.6)
 **Q117: C** — Caspofungin and micafungin are IV echinocandins. (See 2.6)
 **Q118: A** — Linezolid + SSRI = serotonin syndrome (MAOI-like). (See 2.6)
-**Q119: B** — Oral vancomycin for *C. difficile*. (See 2.6)
-**Q120: A** — Clindamycin BBW: *C. difficile*. (See 2.6)
-**Q121: B** — Cyclophosphamide is an alkylating agent. (See 2.7)
-**Q122: A** — Methotrexate is an antimetabolite (folate antagonist). (See 2.7)
+**Q119: A** — Oral vancomycin for *C. difficile*. (See 2.6)
+**Q120: B** — Clindamycin BBW: *C. difficile*. (See 2.6)
+**Q121: C** — Cyclophosphamide is an alkylating agent. (See 2.7)
+**Q122: D** — Methotrexate is an antimetabolite (folate antagonist). (See 2.7)
 **Q123: B** — Vincristine intrathecal is fatal. (See 2.7)
-**Q124: B** — Doxorubicin: cumulative cardiotoxicity. (See 2.7)
-**Q125: A** — Tamoxifen is a SERM. (See 2.7)
+**Q124: C** — Doxorubicin: cumulative cardiotoxicity. (See 2.7)
+**Q125: B** — Tamoxifen is a SERM. (See 2.7)
 **Q126: B** — Pembrolizumab is a PD-1 immune checkpoint inhibitor. (See 2.7)
-**Q127: A** — REVLIMID REMS = lenalidomide. (See 2.7)
-**Q128: B** — iPLEDGE = isotretinoin. (See 2.7)
+**Q127: D** — REVLIMID REMS = lenalidomide. (See 2.7)
+**Q128: C** — iPLEDGE = isotretinoin. (See 2.7)
 **Q129: A** — Capecitabine is oral 5-FU prodrug. (See 2.7)
-**Q130: B** — Hydroxychloroquine: routine retinal exams. (See 2.7)
-**Q131: B** — Methotrexate for RA is **weekly**, not daily. (See 2.7)
-**Q132: A** — TNF inhibitors: screen for TB and HBV before initiation. (See 2.7)
+**Q130: C** — Hydroxychloroquine: routine retinal exams. (See 2.7)
+**Q131: C** — Methotrexate for RA is **weekly**, not daily. (See 2.7)
+**Q132: C** — TNF inhibitors: screen for TB and HBV before initiation. (See 2.7)
 **Q133: B** — Live vaccines contraindicated with significant immunosuppression. (See 2.7)
-**Q134: B** — Tofacitinib is a JAK inhibitor with CV/malignancy BBW. (See 2.7)
-**Q135: B** — Oral chemo: USP <800> still applies. (See 2.7)
+**Q134: D** — Tofacitinib is a JAK inhibitor with CV/malignancy BBW. (See 2.7)
+**Q135: D** — Oral chemo: USP <800> still applies. (See 2.7)
 **Q136: A** — Imatinib is a TKI. (See 2.7)
 **Q137: B** — 2024 NIOSH uses 2 tables. (See 2.7, 3.5) `[NIOSH 2024]`
 **Q138: B** — Warfarin on Table 2 (reproductive hazard column). (See 2.7)
-**Q139: B** — Cisplatin: nephrotoxicity, ototoxicity. (See 2.7)
-**Q140: B** — Immune checkpoint inhibitors: immune-related adverse events. (See 2.7)
+**Q139: A** — Cisplatin: nephrotoxicity, ototoxicity. (See 2.7)
+**Q140: D** — Immune checkpoint inhibitors: immune-related adverse events. (See 2.7)
 **Q141: B** — OTC ibuprofen max 1,200 mg/day. (See 2.8)
 **Q142: B** — Naproxen OTC max 660 mg/day. (See 2.8)
-**Q143: B** — Aspirin 81 mg cardioprotective. (See 2.8)
+**Q143: A** — Aspirin 81 mg cardioprotective. (See 2.8)
 **Q144: A** — Aspirin in children <19 — Reye's syndrome. (See 2.8)
 **Q145: A** — OTC PPI 14-day course; max 3 per year. (See 2.8)
-**Q146: A** — Diphenhydramine in Tylenol PM, ZzzQuil, Sominex. (See 2.8)
-**Q147: B** — Pseudoephedrine: CMEA logbook, photo ID, 3.6 g/day, 9 g/30 days, 2-year retention. (See 2.8)
-**Q148: A** — St. John's Wort induces CYP3A4 → decreases warfarin effect. (See 2.8)
-**Q149: B** — Grapefruit inhibits CYP3A4 → increases simvastatin → myopathy. (See 2.8)
+**Q146: C** — Diphenhydramine in Tylenol PM, ZzzQuil, Sominex. (See 2.8)
+**Q147: D** — Pseudoephedrine: CMEA logbook, photo ID, 3.6 g/day, 9 g/30 days, 2-year retention. (See 2.8)
+**Q148: C** — St. John's Wort induces CYP3A4 → decreases warfarin effect. (See 2.8)
+**Q149: D** — Grapefruit inhibits CYP3A4 → increases simvastatin → myopathy. (See 2.8)
 **Q150: A** — Ginkgo + warfarin = bleeding risk. (See 2.8)
-**Q151: A** — Kava hepatotoxicity advisory. (See 2.8)
-**Q152: A** — PLLR (Pregnancy and Lactation Labeling Rule), December 2014. (See 2.8) `[FDA PLLR Final Rule]`
-**Q153: B** — Loperamide arrhythmia in megadose abuse. (See 2.8)
-**Q154: B** — Melatonin is a supplement (not FDA-regulated as drug). (See 2.8)
+**Q151: C** — Kava hepatotoxicity advisory. (See 2.8)
+**Q152: D** — PLLR (Pregnancy and Lactation Labeling Rule), December 2014. (See 2.8) `[FDA PLLR Final Rule]`
+**Q153: C** — Loperamide arrhythmia in megadose abuse. (See 2.8)
+**Q154: A** — Melatonin is a supplement (not FDA-regulated as drug). (See 2.8)
 **Q155: B** — Acetaminophen 3 g/day max in alcohol or hepatic concerns. (See 2.8)
 **Q156: A** — Bismuth subsalicylate — Reye's risk in children. (See 2.8)
-**Q157: B** — OTC famotidine is an H2 blocker. (See 2.8)
-**Q158: B** — Loratadine, cetirizine, fexofenadine = 2nd-gen, non-sedating. (See 2.8)
+**Q157: D** — OTC famotidine is an H2 blocker. (See 2.8)
+**Q158: C** — Loratadine, cetirizine, fexofenadine = 2nd-gen, non-sedating. (See 2.8)
 **Q159: C** — Separate levothyroxine and iron/calcium by 4 hours. (See 2.8)
-**Q160: A** — Avoid grapefruit juice with simvastatin. (See 2.8)
+**Q160: D** — Avoid grapefruit juice with simvastatin. (See 2.8)
+**Q161: A** — Chlorthalidone is a thiazide diuretic used for hypertension; thiazides are associated with hypokalemia, hyperuricemia, and hyperglycemia. (See 2.1)
+**Q162: D** — Loop diuretics such as furosemide carry ototoxicity risk at high IV doses, along with hypokalemia, hyponatremia, and nephrotoxicity. (See 2.1)
+**Q163: B** — Nimodipine is the dihydropyridine reserved for subarachnoid hemorrhage; the other dihydropyridines are used for hypertension and angina. (See 2.1)
+**Q164: C** — Rybelsus is the one oral GLP-1 agonist and has a strict empty-stomach administration window; the rest of the class is subcutaneous. (See 2.2) `[Rybelsus PI]`
+**Q165: D** — PTU is preferred in first-trimester pregnancy and in thyroid storm; methimazole is otherwise the usual agent. (See 2.2)
+**Q166: C** — Promethazine IV carries a boxed warning for severe tissue injury; deep IM or central line administration is preferred. (See 2.3)
+**Q167: D** — Metoclopramide's boxed warning covers tardive dyskinesia, which is why courses are kept short. (See 2.3)
+**Q168: B** — The scopolamine patch is placed behind the ear and worn for 72 hours. (See 2.3)
+**Q169: C** — Ramelteon is a melatonin receptor agonist and is non-controlled; zolpidem and eszopiclone are Schedule IV and temazepam is a Schedule IV benzodiazepine. (See 2.4)
+**Q170: A** — The MAT Act eliminated the X-waiver; any DEA-registered Schedule III practitioner may now prescribe buprenorphine for OUD. (See 2.4)
+**Q171: B** — Erenumab is an injectable CGRP antagonist; ubrogepant and rimegepant are the oral CGRP agents and sumatriptan is a triptan. (See 2.5)
+**Q172: B** — Narcan nasal spray became OTC in March 2023; naloxone standing orders exist in all 50 states. (See 2.5)
+**Q173: A** — Terbinafine carries hepatotoxicity risk; hydroxychloroquine is the agent associated with retinal monitoring. (See 2.6)
+**Q174: B** — TNF inhibitors require TB and HBV screening before initiation, and live vaccines are contraindicated during therapy. (See 2.7)
+**Q175: B** — OTC ibuprofen is capped at 1.2 g/day; the prescription maximum is 3.2 g/day. (See 2.8, 2.5)
+**Q176: C** — Carvedilol and labetalol are non-selective beta-blockers that also block alpha receptors; atenolol, bisoprolol, and metoprolol are cardioselective. (See 2.1)
+**Q177: D** — Constipation is verapamil's signature adverse effect; peripheral edema belongs to the dihydropyridines, especially amlodipine. (See 2.1)
+**Q178: D** — NPH and regular may be mixed, drawing the clear regular insulin before the cloudy NPH. Glargine, detemir, and degludec are never mixed. (See 2.2)
+**Q179: A** — Cimetidine inhibits CYP enzymes and carries far more interactions than famotidine or nizatidine. (See 2.3)
+**Q180: B** — Lithium runs a 0.6–1.2 mEq/L window with renal and thyroid monitoring. (See 2.4)
+**Q181: B** — Colchicine treats the acute attack; allopurinol and febuxostat lower urate long term and probenecid is uricosuric. (See 2.5)
+**Q182: C** — Aminoglycosides are given IV or IM and carry nephrotoxicity and ototoxicity risk. (See 2.6)
+**Q183: A** — Low-dose methotrexate for RA is weekly, not daily; daily dosing is a documented fatal-error scenario. (See 2.7)
+**Q184: A** — Kava is the anxiolytic herb with a hepatotoxicity advisory; ginkgo and saw palmetto are flagged for bleeding risk. (See 2.8)
 
 \newpage

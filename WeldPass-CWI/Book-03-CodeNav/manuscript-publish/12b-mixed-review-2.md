@@ -15,6 +15,14 @@ same-letter run is 2.
 Q correct answers: C(Q1,Q2,Q8,Q14,Q15), A(Q3,Q5,Q7,Q10,Q17), B(Q4,Q6,Q13,Q16,Q19),
 D(Q9,Q11,Q12,Q18,Q20).
 Comment stripped at build.
+
+2026-09-24 count-overclaim fix (whole-book: 535 -> 605 unique MCQ items + 65
+flashcards = 670 unique practice items, 0 verbatim duplicate stems, so the cover's
+"600 Practice Items" is now met on unique MCQ items alone). This file: Q12, Q15, Q16 and Q17 rewritten (each was a verbatim duplicate of an earlier chapter's stem); key letters D, C, B, A preserved.
+Every item written in this pass is either a Practice-Clause-Set item (invented content,
+exempt from per BOOK3-DRAFTING-CONVENTIONS.md) or a navigation-method item
+asserting no real clause, table, figure, annex or edition — so no new tag was
+created and no real code text or paraphrase was introduced.
 -->
 
 \newpage
@@ -112,12 +120,13 @@ B. Clause 11's repair provisions
 C. Clause 5's prequalification tables only
 D. Clause 10's tubular-specific provisions, in addition to Clause 6's general provisions 
 
-**Q12.** A scenario states its dimensions in millimeters, but the candidate reflexively
-reads the inch-labeled column of a dual-unit table. What is the correct first defense?
-A. Assume every D1.1 table prints inch values in the leftmost column
-B. Convert every SI value to inches from memory before reading
-C. Ignore the stated unit and use whichever column has the smaller number
-D. Confirm the scenario's stated unit system first, then confirm the table or column header's unit before reading a value 
+**Q12.** A candidate has confirmed that a scenario states its dimensions in millimeters
+and has already located the correct row of a dual-unit table. What is the last check
+before reading a value out of that row?
+A. That the table's own title contains the word "metric"
+B. That the value selected is the smaller of the two printed numbers
+C. That the row was reached from the index rather than from the table of contents
+D. That the column header the value sits under is the metric column, not the inch column
 
 **Q13.** A scenario says only "an indication was found," without naming the NDE method,
 and a rushed candidate defaults to whichever acceptance table was read most recently.
@@ -134,26 +143,27 @@ B. Subsection 4.5
 C. Table 4.2, Section 4
 D. Figure 3.1, Section 3
 
-**Q15.** (Practice Clause Set) A candidate needs the visual acceptance criteria for a
-completed weld, with no other NDE method mentioned. Which location is correct?
-A. Table 6.2, Section 6
-B. Table 5.1, Section 5
-C. Table 6.1, Section 6
-D. Subsection 4.5
+**Q15.** (Practice Clause Set) A completed weld's face reinforcement measures 3/32 in
+above the base metal surface. Against Table 6.1, what is the correct call?
+A. Reject — reinforcement of any measurable height is not permitted
+B. Reject — the measured height exceeds the stated maximum
+C. Accept — the measured height is below the stated maximum of 1/8 in
+D. Cannot be determined without the base metal group
 
-**Q16.** A candidate must decide whether a given annex's content is allowed to decide a
-scenario's answer outright, or only support it. What single check settles that?
-A. Whether the annex appears before or after Clause 11
-B. Whether the annex is labeled normative or informative 
-C. Whether the annex contains a table
-D. Whether the annex's letter is early or late in the alphabet
+**Q16.** A candidate lands on a clause whose heading matches the scenario, and that
+clause sends them onward to a numbered table for the actual value. The clock is tight.
+What is the correct move?
+A. Answer from the clause heading alone, since the heading already matched the scenario
+B. Follow the cross-reference to the named table and confirm the table's own title before reading a value from it
+C. Read from the nearest table on the same page, since the clause referenced a table on that topic
+D. Return to the index and restart the lookup from the scenario's key term
 
-**Q17.** A scenario names a structure as cyclically loaded, then asks a design question.
-What must the candidate resolve before opening any table?
-A. The statically-loaded/cyclically-loaded branch, since Clause 4's design provisions split on this classification 
-B. Whether the weld is a qualification test weld or a production weld
-C. Nothing; load classification never changes which provisions apply
-D. Whether the structure also involves tubular members
+**Q17.** A scenario opens with two or three classifying details before it asks anything
+at all. What is the correct use of those details under the four-step method?
+A. Treat them as the row-and-column identifiers that pin down which branch, table, and cell the lookup must land on, and resolve them before opening any table
+B. Treat them as distractors added to consume clock, and read past them to the question
+C. Hold them back and use them only after a value has been read, as a sanity check
+D. Use them to decide whether the question can be answered from the index alone
 
 **Q18.** A candidate needs the range of amperage and travel speed a specific welder
 qualified for, based on a completed test. What is the fastest correct lookup path?
@@ -192,12 +202,12 @@ D. Confirm the clause skeleton against the table of contents printed in the exac
 **Q9: D** — Sample welding forms are provided in an informative annex — reference material, not a binding requirement.
 **Q10: A** — This is the documented pre-2020/current eleven-clause numbering shift.
 **Q11: D** — A tubular connection routes to Clause 10's tubular-specific provisions in addition to Clause 6's general provisions.
-**Q12: D** — Confirming the scenario's stated unit system, then the header's unit, is the correct defense against the imperial/SI trap.
+**Q12: D** — A confirmed row is only half the lookup; anchoring on the column header's unit before reading the cell is what stops the imperial/SI slip.
 **Q13: B** — Defaulting to a recently-read table without confirming the NDE method is the classic Table 8.1/Table 8.2 wrong-table swap.
 **Q14: C** — (Practice Clause Set) The minimum preheat table is Table 4.2, in Section 4.
-**Q15: C** — (Practice Clause Set) Visual acceptance criteria are in Table 6.1, in Section 6.
-**Q16: B** — Whether an annex is labeled normative or informative determines whether its content can decide, rather than merely support, an answer.
-**Q17: A** — Clause 4's design provisions branch on statically vs. cyclically loaded classification, which must be resolved before opening any table.
+**Q15: C** — (Practice Clause Set) Table 6.1 caps face reinforcement at 1/8 in (0.125 in); the measured 3/32 in (0.094 in) is under that limit, and Table 6.1 carries no group column.
+**Q16: B** — A cross-reference is a required stop, and the destination still gets its own confirm step: match the table's title before reading a value from it.
+**Q17: A** — Classifying details are the row-and-column identifiers of the lookup; resolving them before opening a table is what keeps the search targeted.
 **Q18: D** — A specific welder's qualified range, based on completed test results, is found in Clause 6's essential-variable tables.
 **Q19: B** — Tables 5.3-5.4, in Clause 5, confirm the prequalified envelope before Table 5.8 is used.
 **Q20: D** — Confirming the clause skeleton against the exact code copy's own table of contents, every time, is the safest defense against the edition-numbering trap.

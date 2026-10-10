@@ -1,0 +1,31 @@
+Cover art source record: ATI TEAS 7 Study Guide (Book 1), Leah Brennan
+================================================================================
+FINAL COVER (2026-09-30): DIRECTION G2, geometric "progress" design.
+
+NO PHOTOGRAPH, NO STOCK IMAGE AND NO TEMPLATE ARTWORK ARE USED.
+Every element on the front, spine and back is original geometry drawn in code
+by compose_cover.py (Pillow/NumPy):
+  - a white field with very subtle light-grey vertical streaks (procedural noise)
+  - a dark teal panel with an angled top-left corner (polygon, vertical gradient)
+  - an orange-to-gold chevron ribbon pointing up (two gradient polygons, a
+    blurred shadow wedge and a light crease line)
+  - a thin gold-to-orange vertical stripe and four stepped teal-grey lines
+  - back: an outer-edge teal strip, a gold/orange stripe and a spine-teal fold band
+All text is set live at 300 DPI in Montserrat (SIL Open Font License, cover/fonts/).
+
+The user supplied a stock "corporate book cover" template image for STYLE
+DIRECTION ONLY. Nothing was traced, copied or sampled from it. None of its
+elements appear: no logo block, no QR code, no placeholder text.
+
+Outputs: output/TEAS7-Cover-Wrap-final.pdf/.png, output/TEAS7-Cover-eBook-final.jpg.
+Audit: output/cover-audit.json.
+
+HISTORY (retired, for the record; the files were deleted 2026-09-30)
+Earlier cover directions used three Pexels photographs under the Pexels License.
+None of them is used in the final cover:
+  - Pexels 12512669, stethoscope on blue (Etatics Inc.): option A
+  - Pexels 19963184, nurse in scrubs (Tessy Agbonome): option B, then the
+    terracotta and BV1-3 recolours; BV2 was briefly the final
+  - Pexels 5722164, scrubs and stethoscope (cottonbro studio): option C
+A navy-and-gold line-art direction (N1/N2) was started from a style reference
+and abandoned before completion. Nothing from it is used.

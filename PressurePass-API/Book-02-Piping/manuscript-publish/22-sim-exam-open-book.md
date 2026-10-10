@@ -15,8 +15,8 @@ sim files draw only on already-tracked Ch 13 locations).
 
 Final topic mix (target vs. actual, both hit exactly): navigation-style items 25,
 calculation items 25, record-review/applied-judgment items 10. Total = 60. Navigation-item
-document coverage: API 570 4, RP 571 2, RP 574 2, RP 576 1, RP 577 1, RP 578 1, ASME Section
-V 3, ASME Section IX 2, ASME B16.5 2, ASME B31.3 5, ASME PCC-2 2 = 25 — weighted toward
+document coverage: API 570 4, RP 571 1, RP 574 3, RP 576 1, RP 577 1, RP 578 1, ASME Section
+V 4, ASME Section IX 1, ASME B16.5 2, ASME B31.3 5, ASME PCC-2 2 = 25 — weighted toward
 B31.3 (the calculation code this exam's math is built on) and API 570 itself, mirroring Ch
 13's own drill weighting. Calculation-item station coverage (Ch 12/12b's nine stations):
 corrosion rate/remaining life logic (Station 1) 4, Ej/Ec quality-factor selection (Station
@@ -34,17 +34,21 @@ Calc(46-50), Nav(51-55), Calc(56-60).
 Correct-answer sequence (generated programmatically before drafting against the full
 gameability rule set below, options placed directly at their planned letter per
 convention; generator script + verification output in the Task 11 report):
-DAABACBADCAACBDDBAABDCCAADBDAACDABDDCCDDCACBBADABBCBCCDBDCDB
-Tally: A x16 (26.7%), B x14 (23.3%), C x14 (23.3%), D x16 (26.7%) — within the ~25% band
-for a 60-item file, D present at over 1-in-4. Longest same-letter run = 2 (no run > 2
-anywhere). Offset-match check (k=1..4): 22.0% / 13.8% / 22.8% / 26.8% — all comfortably
+DBBCACBADCAACBDBBACADCCAADDCACCDABDDCCDDABCDCADABBABCCBBDCDB
+Tally: A x14 (23.3%), B x14 (23.3%), C x17 (28.3%), D x15 (25.0%) — within the ~25% band
+for a 60-item file, D present at 1-in-4. Longest same-letter run = 2 (no run > 2
+anywhere). Offset-match check (k=1..4): 22.0% / 13.8% / 21.1% / 25.0% — all comfortably
 under the 40% defect threshold. 4-window check (strict, any-position rule): all 57
 four-letter windows across the 60-item sequence are pairwise distinct — zero duplicate
 windows, clearing the no-repeated-4-window requirement outright.
 
- discipline: every navigation item's answer-key rationale carries,
-cross-referenced to the matching Chapter 13 map/location it restates (no new real-fact
-claims). Calculation items built on this book's own formulas, the Practice Weld-Joint/
+Tag discipline: the four original navigation items still in this file carry a bracketed
+SME tag in their answer-key rationale, cross-referenced to the matching Chapter 13 map/location
+they restate (no new real-fact claims). The 21 navigation items rewritten in the 2026-09
+duplicate-question remediation pass (see below) carry a plain "(see Ch 13 §13.x)" pointer
+to the same maps instead of a bracketed tag, so that no bracketed tag can ever reach a
+reader through this file even if the strip pass is skipped; their locations are drawn from
+exactly the same already-tracked Chapter 13 map rows and need no new punchlist row. Calculation items built on this book's own formulas, the Practice Weld-Joint/
 Casting Quality Factor Tables, the invented Impact-Exemption Reference Table, the invented
 Preheat/PWHT Requirement Table, or the Practice Flange Table carry no tag — our
 own construct, verified by construction, per Ch 12/12b's established convention. No
@@ -72,6 +76,19 @@ answers and reworded a couple of distractors to drop the trigger word; no numeri
 value is systematically the largest or middle option among the 25 calc items. All four
 option lines are formatted identically in every item; every explanatory note lives in the
 answer-key line only. Comment block stripped at build.
+
+2026-09 DUPLICATE-QUESTION REMEDIATION: 21 of this file's 25 navigation items (Q1-Q4, Q16,
+Q19, Q20, Q26-Q30, Q41-Q45, Q51-Q53, Q55) repeated a Chapter 13 §13.16 drill item's stem
+verbatim or near-verbatim, so the book delivered 664 distinct questions against a cover and
+listing claim of 685. All 21 were rewritten as fresh scenarios, deliberately routed to
+Chapter 13 map rows the §13.16 drill did not already use where one was available (RP 574
+injection-point / small-bore-threaded / CUI content; RP 576 Section 7; RP 577
+process-overview content; RP 578 risk-ranking content; ASME Section V Articles 2, 6 and 10;
+ASME Section IX QW-400; B16.5 markings and gasket-dimension content; B31.3 Table 302.3.4,
+304.5.3, 345.5, 323.3/Table 323.3.5 and Chapter VI; PCC-2 Article 304). Topic mix, the
+25/25/10 split, the interleave pattern and every calculation item are unchanged. The
+correct-answer sequence, tally, run/offset and 4-window checks above were all recomputed
+against the rewritten file.
 -->
 
 \newpage
@@ -103,37 +120,41 @@ in Exam I. Score yourself once the timer stops.
 
 ## Exam II — Questions
 
-**Q1.** A scenario supplies two thickness readings taken a known time apart on a piping
-circuit and asks for the corrosion rate itself. Which paragraph is the target?
+**Q1.** A circuit file already holds an established corrosion rate along with the current
+actual thickness and the required thickness, and the scenario asks how many years of
+service the circuit has left. Which API 570 paragraph is the target?
+
+A. API 570, 6.3.3
+B. API 570, 7.1.2
+C. API 570, 7.5
+D. API 570, 7.2
+
+**Q2.** A circuit's remaining life has just been recalculated, and the scenario asks which
+API 570 location caps how long the owner/user may wait before the next thickness survey.
+Where do you look?
 
 A. API 570, 7.2
-B. API 570, 6.3.3
+B. API 570, 6.3.3 and Table 1
 C. API 570, 7.5
 D. API 570, 7.1.2
 
-**Q2.** A scenario asks which paragraph governs how the next thickness-measurement
-interval gets set for a piping circuit. Where do you look first?
+**Q3.** A scenario describes an insulated line with a breached jacket seam and asks which
+content area covers how such piping should be inspected — an inspection-practice question,
+not a description of the mechanism itself. Where do you look?
 
-A. API 570, 6.3.3 and Table 1
-B. API 570, 7.1.2
-C. API 570, 7.2
-D. API 570, 7.5
+A. RP 571, 3.22
+B. RP 574's CUI content
+C. RP 574's soil-to-air interface content
+D. RP 571, Section 2
 
-**Q3.** A scenario asks you to confirm RP 571's general terminology, not a specific
-mechanism. Where do you look first?
+**Q4.** A scenario describes a chemical injected into a flowing process line and asks how
+far along the circuit the associated inspection extent should reach. Which RP 574 content
+area is the fastest route?
 
-A. RP 571, Section 2
-B. RP 571, 3.22
-C. RP 571, 3.45
-D. RP 571, 3.61
-
-**Q4.** A scenario describes a branch line that rarely flows and collects stagnant fluid,
-and asks which RP 574 content area addresses its inspection. Where do you look?
-
-A. RP 574's injection-point content
-B. RP 574's deadleg content
-C. RP 574's CUI content
-D. RP 574's CML-placement content
+A. RP 574's small-bore/threaded content
+B. RP 574's CML-placement content
+C. RP 574's injection-point content
+D. RP 574's deadleg content
 
 **Q5.** A scenario asks a general question about calibration expectations that applies
 across NDE methods, without naming a specific examination technique. Which Article
@@ -232,13 +253,14 @@ B. The gap only matters if the device has already failed a prior test
 C. This is a PMI documentation issue, not a relief-device servicing issue
 D. The record lacks a documented, risk-appropriate basis for the chosen interval, not simply a test date
 
-**Q16.** A scenario asks for a corroded pipe's MAWP, compensating for the corrosion
-expected by the next inspection. Which paragraph governs?
+**Q16.** A circuit has lost measurable wall, and an engineer needs the pressure the pipe
+can still carry once the metal expected to be lost before the next scheduled inspection is
+also taken off. Which API 570 paragraph supplies that calculation?
 
-A. API 570, 7.1.2
-B. API 570, 6.3.3
-C. API 570, 7.2
-D. API 570, 7.5
+A. API 570, 7.2
+B. API 570, 7.5
+C. API 570, 7.1.2
+D. API 570, 6.3.3
 
 **Q17.** A scenario needs to confirm repair/alteration/rerating authority content within
 API 570 itself, not a calculation paragraph. Where in the document does that content
@@ -257,22 +279,23 @@ B. 3.45
 C. 3.22
 D. 3.17
 
-**Q19.** A scenario asks where to place condition-monitoring locations along a piping
-circuit generally, not at any one special feature. Which RP 574 content area governs?
+**Q19.** A scenario describes a threaded three-quarter-inch branch connection on a
+vibration-prone pump discharge line and asks which RP 574 content area covers its
+inspection practice. Where do you look?
 
-A. RP 574's CML-placement content
-B. RP 574's injection-point content
-C. RP 574's deadleg content
-D. RP 574's soil-to-air interface content
+A. RP 574's injection-point content
+B. RP 574's CML-placement content
+C. RP 574's small-bore/threaded content
+D. RP 574's deadleg content
 
-**Q20.** A scenario asks you to review a Welding Procedure Specification and its
-supporting Procedure Qualification Record. Which numbering series of ASME Section IX is
-the fastest route?
+**Q20.** A scenario asks whether a proposed change to a welding parameter would force the
+procedure to be requalified, and you first need the definition of the variable class that
+decides it. Which ASME Section IX numbering series is the target?
 
-A. The QW-100 series
-B. The QW-200 series
-C. The QW-300 series
-D. The QW-400 series
+A. The QW-400 series
+B. The QW-100 series
+C. The QW-200 series
+D. The QW-300 series
 
 **Q21.** A pipe section has outside diameter 6.625 in, allowable stress 16,000 psi,
 weld-joint quality factor Ej = 0.85, temperature coefficient Y = 0.40, and a latest actual
@@ -319,45 +342,49 @@ B. 418.0 psig
 C. 541.5 psig
 D. 361.0 psig
 
-**Q26.** A scenario asks you to identify a specific relief-device type and its general
-description. Where within RP 576 is that content found?
+**Q26.** A relief-device scenario's subject matter falls outside both the device-type
+descriptions and the inspection/servicing-interval bands, yet the topic is still tested.
+Which RP 576 section is the remaining in-scope location?
 
-A. RP 576, Sections 6.1 through 6.5
-B. RP 576, Section 7
-C. RP 576's excluded annexes
-D. RP 576, Section 5
+A. RP 576, Section 5
+B. RP 576, Sections 6.1 through 6.5
+C. RP 576's annexes
+D. RP 576, Section 7
 
-**Q27.** How much of API RP 577 is fair game on exam day?
+**Q27.** A scenario asks for a general overview of a named welding process — SMAW, GTAW,
+GMAW, or SAW — rather than for a heat-treatment concept or an inspection-oversight
+practice. Which RP 577 content area is the fastest route?
 
-A. Its introductory sections alone
-B. The entire document
-C. Only its metallurgy-related content
-D. RP 577 is not part of the reference stack at all
+A. RP 577's metallurgy content
+B. RP 577's inspection-guidance content
+C. ASME Section IX, the QW-100 series
+D. RP 577's process-overview content
 
-**Q28.** A scenario asks you to compare a portable XRF reading against an OES reading for
-the same piping component. Where within RP 578 does that method-comparison content live?
+**Q28.** A scenario asks which piping populations at a facility need material verification
+at all, rather than how any one reading is physically taken. Which RP 578 content area
+governs?
 
-A. RP 578's risk-ranking content
-B. ASME Section V, Article 6
-C. API 570, Section 6
-D. RP 578's method-description content
+A. RP 578's method-description content
+B. RP 578's program-requirements content
+C. RP 578's risk-ranking content
+D. API 570, Section 6
 
-**Q29.** A scenario describes examining a piping weld by eye, unaided or lightly aided,
-and asks which Article's physical requirements govern. Which Article — and is it in this
-exam's scope?
+**Q29.** A scenario describes examining a piping weld for surface-breaking flaws with a
+dye and a developer, and asks which Section V Article — including its mandatory
+appendices — supplies the physical requirements. Which is it?
 
-A. Article 9, visual examination
-B. Article 6, liquid penetrant
-C. Article 1, general calibration only
-D. Article 2, radiography
+A. Article 6, liquid penetrant
+B. Article 7, magnetic particle
+C. Article 2, radiography
+D. Article 9, visual
 
-**Q30.** A scenario asks you to check whether a welder's performance-qualification test
-coupon and results are acceptable. Which numbering series governs?
+**Q30.** A scenario describes a piping weld examined volumetrically using penetrating
+radiation, and asks which Section V Article governs. Which is it?
 
-A. The QW-300 series
-B. The QW-100 series
-C. The QW-200 series
-D. The QW-400 series
+A. Article 23, SE-797
+B. Article 9
+C. Article 2
+D. Article 10
 
 **Q31.** A circuit's file documents an engineer's calculation supporting a proposed higher
 rating and the owner/user's formal acceptance of that new rating, but no field
@@ -449,46 +476,47 @@ B. Preheat required at 250 °F minimum; PWHT required
 C. Preheat required at 175 °F minimum; PWHT required, since thickness exceeds the family trigger
 D. Preheat required at 175 °F minimum; PWHT not required, since 0.500 in is below this family's 0.625 in trigger
 
-**Q41.** A scenario asks for the working pressure of a specified flange material and class
-at a given design temperature. Which B16.5 location is the fastest route?
+**Q41.** A scenario asks which identifying markings a finished flange is required to carry
+on the flange itself. Which B16.5 content area governs?
 
-A. Tables 7 through 22
-B. ASME B31.3, 304.5.3
-C. Section 2 and Table 1.1-1, plus Tables 2-1.1 through 2-3.19
-D. ASME PCC-2, Article 501
-
-**Q42.** A scenario asks for a specific flange's bolt-circle diameter and thickness. Which
-B16.5 location governs?
-
-A. Tables 7 through 22
-B. Section 2 and Table 1.1-1
-C. ASME B31.3, 304.1.2
+A. B16.5's markings content
+B. Tables 7 through 22
+C. Section 2 and Table 1.1-1
 D. Tables 2-1.1 through 2-3.19
 
-**Q43.** A scenario gives a cast piping component's supplemental examination level and
-asks for its casting quality factor, Ec. Which paragraph and table govern?
+**Q42.** A scenario asks for the limiting dimensions of a gasket intended to seat on a
+given flange. Which B16.5 content area governs?
 
-A. B31.3, 302.3.4 and Table A-1B
-B. B31.3, 304.1.1 and 304.1.2
-C. B31.3, 302.3.3(b) and Table A-1A
-D. B31.3, 345.4
+A. Tables 7 through 22
+B. B16.5's gasket-dimension content
+C. Section 2 and Table 1.1-1
+D. Tables 2-1.1 through 2-3.19
 
-**Q44.** A scenario gives a longitudinal weld seam's examination level and asks for its
-weld joint quality factor, Ej. Which paragraph and table govern?
+**Q43.** A scenario states that supplemental nondestructive examination beyond the base
+requirement was performed on a longitudinal seam, and asks for the increased joint quality
+factor that credit allows. Which B31.3 location supplies it?
 
 A. B31.3, 302.3.3(b) and Table A-1A
 B. B31.3, 302.3.4 and Table A-1B
-C. B31.3, 330 and Table 330.1.1
-D. B31.3, 323.3 and Table 323.3.5
+C. B31.3, Table 302.3.4
+D. B31.3, 304.1.1 and 304.1.2
 
-**Q45.** A scenario gives a straight pipe section's design pressure, outside diameter, and
-allowable stress, and asks for its pressure-design thickness under internal pressure
-only. Which paragraphs govern?
+**Q44.** A scenario asks for the required thickness of a permanent blank installed in a
+process piping line. Which B31.3 paragraph governs?
 
-A. B31.3, 304.5.3
-B. B31.3, 304.1.1 and 304.1.2
-C. B31.3, 345.4 and 345.5
-D. API 570, 7.5
+A. B31.3, 304.1.1 and 304.1.2
+B. B31.3, 302.3.4
+C. B31.3, 345.4
+D. B31.3, 304.5.3
+
+**Q45.** A scenario asks about B31.3's own general nondestructive-examination rules for
+new construction, rather than about an ASME Section V method's physical requirements. Which
+part of B31.3 collects that material?
+
+A. B31.3, Chapter V
+B. B31.3, 345.4 and 345.5
+C. B31.3, Chapter VI
+D. B31.3, 323.2.2
 
 **Q46.** Per the PressurePass Practice Preheat/PWHT Requirement Table, a weld is P-No. 8
 (austenitic stainless) material with a governing thickness of 0.600 in. Does this weld
@@ -535,30 +563,31 @@ B. 259.9 psig
 C. 249.1 psig
 D. 294.0 psig
 
-**Q51.** A scenario walks through the steps of a hydrostatic leak test on process piping.
-Which paragraph governs?
+**Q51.** A scenario describes a leak test performed with gas rather than liquid, and asks
+which B31.3 paragraph sets out that test's own procedure. Which is it?
 
 A. B31.3, 345.5
-B. B31.3, 304.1.2
-C. B31.3, 345.4
-D. B31.3, 330
+B. B31.3, 345.4
+C. B31.3, 330
+D. B31.3, 304.1.1
 
-**Q52.** A scenario asks how cold a specific material/thickness combination can go before
-impact testing becomes mandatory. Which paragraph/figure/table family governs?
+**Q52.** A scenario has already established that impact testing is required and now asks
+for the absorbed-energy value the material must actually achieve. Which B31.3 paragraph and
+table supply that floor?
 
-A. B31.3, 330 and Table 330.1.1
-B. B31.3, 323.2.2, Figure 323.2.2A, and Table A-1
-C. B31.3, 345.4 and 345.5
-D. B31.3, 304.1.1 and 304.1.2
+A. B31.3, 323.2.2 and Figure 323.2.2A
+B. B31.3, 323.3 and Table 323.3.5
+C. B31.3, 330 and Table 330.1.1
+D. B31.3, 302.3.4 and Table A-1B
 
-**Q53.** A scenario describes general or localized wall loss on a piping run needing
-reinforcement without cutting out the affected section. Which PCC-2 article is the
-fastest route?
+**Q53.** A scenario describes a discrete, bounded flaw in a piping component that the
+inspector expects can be fully removed by excavation and then restored by welding. Which
+PCC-2 article is the fastest route?
 
-A. Article 201
-B. Article 212
-C. Article 206
-D. Article 304
+A. Article 206
+B. Article 306
+C. Article 304
+D. Article 101
 
 **Q54.** A scenario describes a repaired boundary where isolating, draining, and
 refilling for a pressure test is impractical. Which PCC-2 article addresses the accepted
@@ -569,13 +598,14 @@ B. Article 209
 C. Article 502
 D. Article 306
 
-**Q55.** A scenario describes a manual ultrasonic pulse-echo thickness reading on a piping
-wall. Which Article/practice governs?
+**Q55.** A scenario describes a piping leak test in which the component is pressurized and
+a solution applied to the surface is watched for bubbles. Which Section V Article,
+including its mandatory appendix, governs?
 
-A. Article 7
-B. Article 6
-C. Article 2
-D. Article 23, SE-797
+A. Article 1
+B. Article 10
+C. Article 23, SE-797
+D. Article 2
 
 **Q56.** Per the Practice Flange Table, a system needs at least 400 psig of rated working
 pressure at 400 °F. Compare PG-A Class 300 (459.9 psig, cost index 1.00) against PG-B
@@ -628,10 +658,10 @@ D. 0.7335 in
 
 ### Answer key
 
-**Q1: D** Corrosion rate = API 570, 7.1.2.
-**Q2: A** Inspection interval rule = API 570, 6.3.3 and Table 1.
-**Q3: A** RP 571's general terms/definitions sit at Section 2.
-**Q4: B** Deadleg susceptibility/inspection content sits in RP 574's deadleg content.
+**Q1: D** Remaining life = API 570, 7.2 (see Ch 13 §13.5).
+**Q2: B** The interval rule itself = API 570, 6.3.3 and Table 1, distinct from the 7.2 remaining-life math that feeds it (see Ch 13 §13.5).
+**Q3: B** Inspection practice for CUI-susceptible piping sits in RP 574's CUI content; RP 571, 3.22 describes the mechanism, a different question (see Ch 13 §13.6 and §13.7).
+**Q4: C** Injection-point circuit inspection extent sits in RP 574's injection-point content (see Ch 13 §13.7).
 **Q5: A** General calibration/requirements content applicable across NDE methods sits in Article 1.
 **Q6: C** rate = (0.560 − 0.480) × 1,000 ÷ 9 = 8.89 mil/yr. Wrong paths: A = a 10-year divisor was used instead of 9; B = an 8-year divisor was used instead of 9; D = the thickness difference in mils was reported without dividing by the elapsed years.
 **Q7: B** remaining life = (0.310 − 0.140) × 1,000 ÷ 5.0 = 34.0 yr. Wrong paths: A = the actual thickness alone was divided by the rate, without subtracting the required thickness; C = the rate was misread as 10 mil/yr instead of 5.0; D = the rate was misread as 50 mil/yr, a decimal-place slip.
@@ -643,21 +673,21 @@ D. 0.7335 in
 **Q13: C** A WPQ test coupon must be produced under a qualified WPS matching the intended production work, not an unrelated qualified WPS.
 **Q14: B** Repair/alteration history belongs in a circuit's record file; its absence, despite two documented repairs, is a real gap.
 **Q15: D** The record lacks a documented, risk-appropriate basis for the chosen servicing interval, not simply proof a test occurred.
-**Q16: D** Corroded-pipe MAWP, adjusted to the next inspection, = API 570, 7.5.
+**Q16: B** Corroded-pipe MAWP, adjusted forward to the next scheduled inspection, = API 570, 7.5 (see Ch 13 §13.5).
 **Q17: B** Repair/alteration/rerating authority content sits later in API 570, after the roles/definitions area.
 **Q18: A** Sulfidation sits at RP 571, 3.61.
-**Q19: A** General CML-placement guidance sits in RP 574's CML-placement content.
-**Q20: B** WPS/PQR review is a QW-200-series lookup.
+**Q19: C** Small-bore and threaded connection practice sits in RP 574's small-bore/threaded content (see Ch 13 §13.7).
+**Q20: A** Essential, nonessential, and supplementary essential variable definitions sit in the QW-400 series (see Ch 13 §13.12).
 **Q21: D** MAWP = 2 × 16,000 × 0.85 × 0.250 ÷ (6.625 − 2 × 0.40 × 0.250) = 6,800 ÷ 6.425 = 1,058.4 psig. Wrong paths: A = the weld-joint quality factor was left at 1.00 instead of 0.85; B = the entire Y-term correction in the denominator was dropped, using D alone; C = the factor of 2 on the Y-term was dropped, using D − Yt instead of D − 2Yt.
 **Q22: C** t = 600 × 10.750 ÷ (2 × (20,000 × 1.00 + 600 × 0.40)) = 6,450 ÷ 40,480 = 0.1593 in. Wrong paths: A = the factor of 2 in the denominator was dropped; B = the pressure-times-Y correction term was dropped entirely; D = the outside diameter was mistakenly halved to a radius before use.
 **Q23: C** ratio = 19,800 ÷ 17,200 = 1.15116; test pressure = 1.5 × 320 × 1.15116 = 552.6 psig. Wrong paths: A = the stress-ratio correction was omitted, using the multiplier alone; B = the ratio was inverted (S ÷ S-test instead of S-test ÷ S); D = the 1.5 multiplier was omitted, using MAWP × ratio alone.
 **Q24: A** ratio = 16,000 ÷ 14,500 = 1.10345; test pressure = 1.5 × 150 × 1.10345 = 248.3 psig. Wrong paths: B = the stress-ratio correction was omitted; C = the ratio was inverted; D = the 1.5 multiplier was omitted.
 **Q25: A** test pressure = 1.1 × 380 × 0.95 = 397.1 psig. Wrong paths: B = the stress ratio was omitted, using the pneumatic multiplier alone; C = the hydrostatic multiplier (1.5) was mistakenly used instead of the pneumatic multiplier (1.1); D = the multiplier was omitted, using MAWP × ratio alone.
-**Q26: D** Relief-device type descriptions sit at RP 576, Section 5.
-**Q27: B** RP 577 is tested in its entirety.
-**Q28: D** XRF-vs-OES method comparison sits in RP 578's method-description content.
-**Q29: A** Visual examination by eye, unaided or lightly aided, is Article 9 — in scope for this exam.
-**Q30: A** A welder's performance-qualification coupon and results are a QW-300-series lookup.
+**Q26: D** RP 576's tested scope is Sections 5, 6.1-6.5, and 7; content beyond the first two bands sits in Section 7, never in the excluded annexes (see Ch 13 §13.8).
+**Q27: D** Welding-process overviews sit in RP 577's process-overview content, ahead of its inspection-guidance and metallurgy areas (see Ch 13 §13.9).
+**Q28: C** Deciding what gets checked is a risk-ranking/verification-extent lookup; the method-description content answers how a reading is taken, a different question (see Ch 13 §13.10).
+**Q29: A** Liquid penetrant examination, including Mandatory Appendices II and III, is Article 6 (see Ch 13 §13.11).
+**Q30: C** Radiographic examination is Article 2; Article 23, SE-797 is the ultrasonic thickness pairing, not the radiographic one (see Ch 13 §13.11).
 **Q31: C** A complete rerate needs the inspector's field confirmation that current condition supports the new rating, in addition to the engineer's calculation and the owner/user's acceptance.
 **Q32: D** A required-but-undocumented verification is a program-compliance gap, not an acceptable absence.
 **Q33: A** Cracking in warm, chloride-bearing austenitic stainless steel service is the signature of Chloride Stress Corrosion Cracking, not general corrosion.
@@ -668,21 +698,21 @@ D. 0.7335 in
 **Q38: C** PX-2, ≤ 0.300 in band → reference temperature −55 °F; −40 °F is warmer than −55 °F, so the table alone supports exemption.
 **Q39: D** PX-1, 0.300-0.500 in band → reference temperature −10 °F; −35 °F is colder, so the table alone does not clear it, but the on-file tested basis (−40 °F, colder than the −35 °F intended MDMT) provides adequate margin and supports exemption.
 **Q40: D** P-No. 3 → preheat 175 °F minimum, required regardless of thickness; PWHT trigger 0.625 in; 0.500 in is below that trigger, so PWHT is not required.
-**Q41: C** Flange working pressure by material/class/temperature sits at B16.5, Section 2 and Table 1.1-1, plus Tables 2-1.1 through 2-3.19.
-**Q42: A** Flange bolt-circle and thickness dimensions sit at B16.5, Tables 7 through 22.
-**Q43: C** Casting quality factor, Ec, sits at B31.3, 302.3.3(b) and Table A-1A.
-**Q44: B** Weld joint quality factor, Ej, sits at B31.3, 302.3.4 and Table A-1B.
-**Q45: B** Straight-pipe pressure-design thickness under internal pressure only sits at B31.3, 304.1.1 and 304.1.2.
+**Q41: A** Markings a finished flange must carry sit in B16.5's markings content, in neither of the two numeric table families (see Ch 13 §13.13).
+**Q42: B** Limiting gasket dimensions for a given flange sit in B16.5's gasket-dimension content, not in the flange dimension tables (see Ch 13 §13.13).
+**Q43: C** An increased joint quality factor earned through supplemental NDE sits at B31.3, Table 302.3.4, distinct from the baseline Ej lookup at 302.3.4 and Table A-1B (see Ch 13 §13.14).
+**Q44: D** Permanent blank required thickness sits at B31.3, 304.5.3; 304.1.1 and 304.1.2 are the straight-pipe pairing, not the blank one (see Ch 13 §13.14).
+**Q45: C** B31.3's general NDE rules for new construction sit in Chapter VI; Chapter V is the general welding-rules pairing (see Ch 13 §13.14).
 **Q46: A** P-No. 8 requires neither a preheat floor nor a PWHT trigger under this table.
 **Q47: D** dL = (200 × 12) × 7.0e-6 × (470 − 70) = 2,400 × 7.0e-6 × 400 = 6.72 in. Wrong paths: A = the feet-to-inches conversion was skipped, using 200 directly as if already in inches; B = the raw operating temperature (470 °F) was used in place of the delta-T (400 °F); C = the temperature coefficient was misread with an extra decimal place (7.0e-5 instead of 7.0e-6).
 **Q48: A** dL = (90 × 12) × 7.3e-6 × (600 − 70) = 1,080 × 7.3e-6 × 530 = 4.18 in. Wrong paths: B = the feet-to-inches conversion was skipped; C = the raw operating temperature (600 °F) was used in place of the delta-T (530 °F); D = the temperature coefficient was misread with an extra decimal place.
 **Q49: B** PG-A Class 300 at 300 °F = 522.6 psig, an exact tabulated row (Practice Flange Table). Wrong paths: A = the 200 °F row was read instead of 300 °F; C = the 400 °F row was read instead of 300 °F; D = the Class 600 column was read instead of Class 300.
 **Q50: B** Straight-line interpolation at the temperature midpoint: (270.7 + 249.1) ÷ 2 = 259.9 psig (Practice Flange Table). Wrong paths: A = the 300 °F row was reported directly with no interpolation; C = the 400 °F row was reported directly with no interpolation; D = the wrong pair of rows (100 °F/200 °F: 300.0 and 288.0) was averaged instead of the 300 °F/400 °F pair.
-**Q51: C** Hydrostatic leak test procedure sits at B31.3, 345.4.
-**Q52: B** Impact-test exemption / minimum metal temperature sits at B31.3, 323.2.2, Figure 323.2.2A, and Table A-1.
-**Q53: C** Reinforcement without cutting the line out is Article 206, full encirclement steel reinforcing sleeve.
+**Q51: A** Pneumatic leak testing is B31.3, 345.5; 345.4 is the hydrostatic pairing (see Ch 13 §13.14).
+**Q52: B** The required Charpy V-notch energy floor sits at B31.3, 323.3 and Table 323.3.5; the 323.2.2 family decides whether testing is required at all, not how much energy is needed (see Ch 13 §13.14).
+**Q53: C** A discrete, bounded flaw likely fully removable points to PCC-2, Article 304, flaw excavation and weld repair (see Ch 13 §13.15).
 **Q54: C** An accepted substitute where pressure testing is impractical is Article 502, NDE in lieu of pressure testing.
-**Q55: D** Manual ultrasonic pulse-echo thickness measurement is Article 23, SE-797.
+**Q55: B** Leak testing, including the mandatory-appendix direct-pressure bubble test, is Article 10 — one of the two Articles added for this exam's piping stack (see Ch 13 §13.11).
 **Q56: B** PG-A Class 300 (459.9 psig at 400 °F, cost index 1.00) meets the 400 psig requirement at the lowest cost index of the two options (Practice Flange Table).
 **Q57: D** hydrotest = 1.5 × 1,058.0 = 1,587.0 psig (Practice Flange Table). Wrong paths: A = the 1.5 multiplier was omitted; B = the multiplier was applied as division instead of multiplication; C = the 500 °F row (917.2 psig) was used instead of the required 100 °F row.
 **Q58: C** PG-A Class 600 meets the 900 psig requirement at 400 °F (900.2 psig) but fails it at 500 °F (765.4 psig), making 400 °F the highest tabulated row that still clears the requirement (Practice Flange Table).

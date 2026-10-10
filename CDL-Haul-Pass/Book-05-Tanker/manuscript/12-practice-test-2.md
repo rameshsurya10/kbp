@@ -8,11 +8,11 @@ Practice Test 2 (mixed exam simulation), 20 Q, even spread across Ch 1-6. Facts 
 
 Twenty questions, mixed across every chapter, the way the real exam moves. Take this after you've worked the chapters and Test 1. Sit it in one go, like the real thing. **You need 16 of 20 right to pass (80%).** Check the key only after you've answered all twenty.
 
-**Q1.** You earn the Tank Vehicles (N) endorsement by:
-A. Paying a federal fee
-B. Taking a separate tank driving test
-C. Holding a CDL for two years
-D. Passing a written knowledge test
+**Q1.** Unlike the Passenger and School Bus endorsements, the Tank Vehicles endorsement requires:
+A. A road test in a loaded tanker
+B. A federal background check
+C. Two years of driving experience
+D. No separate driving test — the written test is the whole exam
 
 **Q2.** When a tanker slows or stops, the liquid first surges:
 A. Forward
@@ -20,11 +20,11 @@ B. Backward
 C. Straight down
 D. It does not move
 
-**Q3.** A clogged vapor/pressure-relief vent can:
-A. Improve mileage
-B. Build dangerous pressure or vacuum in the tank
-C. Stop the surge
-D. Lower the load
+**Q3.** A tank driver's pre-trip covers everything a regular CDL inspection covers, plus:
+A. A second brake test at every stop
+B. The tank-specific items such as valves, vents, and covers
+C. Only the tires and lights
+D. Nothing extra
 
 **Q4.** The three limits on how much liquid you can load are outage, legal weight limits, and:
 A. The number of vents
@@ -68,23 +68,23 @@ B. Easy to stop short
 C. Light in curves
 D. Safe from surge
 
-**Q11.** Even with baffles, a tanker can still roll over because baffles don't stop:
-A. Forward surge
-B. Side-to-side surge
-C. The brakes
-D. The engine
+**Q11.** Surge is most likely to take control away from a driver when:
+A. The truck is parked overnight
+B. Braking at a light, turning a corner, or stopping on a grade
+C. The tank is completely empty
+D. Driving straight on a dry, level road
 
-**Q12.** At start-up, the yellow ABS lamp should:
-A. Stay on the whole trip
-B. Never light
-C. Light briefly, then go out
-D. Flash without stopping
+**Q12.** If the yellow ABS lamp stays lit while you drive, it is telling you there is a fault:
+A. In the tank's vent system
+B. In the cargo seal
+C. At one or more wheels
+D. In the fuel gauge
 
-**Q13.** Different liquids need different amounts of outage because they:
-A. Cost different amounts
-B. Are all food-grade
-C. Weigh the same
-D. Expand by different amounts
+**Q13.** The amount of outage a tank load needs is decided by:
+A. The driver's usual habit
+B. The dispatcher's schedule
+C. The tank's age
+D. The liquid being hauled
 
 **Q14.** When loading a compartmented tank, balance the weight so that:
 A. No axle is overloaded
@@ -130,9 +130,9 @@ D. 100%
 
 ### Answer Key — Practice Test 2
 
-**Q1: D** — N is earned on a written knowledge test; there's no separate N driving test. (See 1.1)
+**Q1: D** — There is no separate driving test for N; the written knowledge test is the whole exam. (See 1.1)
 **Q2: A** — When you slow or stop, the liquid first surges forward. (See 3.1)
-**Q3: B** — A clogged vent can build dangerous pressure or vacuum. (See 2.2)
+**Q3: B** — The tank inspection is the normal CDL pre-trip plus the tank-specific items. (See 2.1)
 **Q4: C** — The three limits are outage, legal weight, and the liquid's weight (density). (See 4.3)
 **Q5: D** — Baffles have holes that let liquid pass slowly; solid walls are bulkheads. (See 3.2, 3.4)
 **Q6: A** — Take curves and ramps well below the posted speed. (See 5.3)
@@ -140,9 +140,9 @@ D. 100%
 **Q8: C** — On a slippery road a retarder can make the drive wheels skid. (See 6.2)
 **Q9: D** — The rule is about tank capacity, not the cargo; bulk milk or water can trigger N. (See 1.2)
 **Q10: A** — A high center of gravity makes the rig top-heavy and easy to roll. (See 5.1)
-**Q11: B** — Baffles don't stop side-to-side surge, which rolls the rig. (See 3.2)
-**Q12: C** — The yellow lamp lights briefly at start-up, then goes out. (See 6.4)
-**Q13: D** — Different liquids expand by different amounts, so they need different outage. (See 4.2)
+**Q11: B** — Surge takes control away right when you need it — braking, turning, or stopping on a grade. (See 3.1)
+**Q12: C** — A lamp that stays on means an ABS fault at one or more wheels. (See 6.4)
+**Q13: D** — Outage is set by the load, not by habit; you match the outage to the liquid. (See 4.2)
 **Q14: A** — Balance the weight so no axle is overloaded. (See 3.4)
 **Q15: B** — If ABS fails you still have normal brakes; service it soon. (See 6.4)
 **Q16: C** — Surge keeps acting after a stop and can push a truck forward on ice. (See 3.1)

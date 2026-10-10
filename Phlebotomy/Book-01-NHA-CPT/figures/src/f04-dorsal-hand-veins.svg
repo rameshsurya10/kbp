@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 456" width="400pt" height="456pt" font-family="'Liberation Sans', Arial, Helvetica, sans-serif">
+  <!-- F4. Back of the right hand with the dorsal metacarpal veins joining the dorsal venous network, which drains to the cephalic vein on the thumb side and the basilic vein on the little-finger side, and the no-draw zones at the wrist. Original drawing
+       Credit line: original illustration by the author. See figures/SOURCES.md. -->
+  <rect x="0" y="0" width="400" height="456" fill="#ffffff"/>
+  <path d="M174,396 L172,266 C152,246 132,216 114,176 C106,156 118,144 132,156 L156,184 L156,106 C156,96 164,86 170,86 L170,36 C170,22 190,22 190,36 L192,84 L196,24 C196,10 218,10 218,24 L218,84 L222,32 C222,18 242,18 242,32 L242,92 L248,56 C248,44 266,44 266,56 L264,136 C268,186 262,236 252,266 L250,396 Z" fill="#f6e3d3" stroke="#8a6a55" stroke-width="1"/>
+  <path d="M192,100 C192,126 188,156 188,197" fill="none" stroke="#1f4f9e" stroke-width="4.800000000000001" stroke-linecap="round"/>
+  <path d="M192,100 C192,126 188,156 188,197" fill="none" stroke="#5b8fd6" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M218,100 C218,126 214,156 214,198" fill="none" stroke="#1f4f9e" stroke-width="4.800000000000001" stroke-linecap="round"/>
+  <path d="M218,100 C218,126 214,156 214,198" fill="none" stroke="#5b8fd6" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M242,100 C242,126 236,156 236,192" fill="none" stroke="#1f4f9e" stroke-width="4.800000000000001" stroke-linecap="round"/>
+  <path d="M242,100 C242,126 236,156 236,192" fill="none" stroke="#5b8fd6" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M146,186 C172,202 232,202 258,174" fill="none" stroke="#1f4f9e" stroke-width="5.2" stroke-linecap="round"/>
+  <path d="M146,186 C172,202 232,202 258,174" fill="none" stroke="#5b8fd6" stroke-width="3.6" stroke-linecap="round"/>
+  <path d="M152,188 C168,236 178,276 182,396" fill="none" stroke="#1f4f9e" stroke-width="5.6" stroke-linecap="round"/>
+  <path d="M152,188 C168,236 178,276 182,396" fill="none" stroke="#5b8fd6" stroke-width="4" stroke-linecap="round"/>
+  <path d="M256,178 C250,236 246,276 242,396" fill="none" stroke="#1f4f9e" stroke-width="5.6" stroke-linecap="round"/>
+  <path d="M256,178 C250,236 246,276 242,396" fill="none" stroke="#5b8fd6" stroke-width="4" stroke-linecap="round"/>
+  <line x1="214.0" y1="136.0" x2="295.0" y2="93.0" stroke="#4a4a4a" stroke-width="0.7"/>
+  <circle cx="214" cy="136" r="1.8" fill="#1a1a1a"/>
+  <text x="298.0" y="96.0" font-size="8" fill="#1a1a1a" text-anchor="start">Dorsal metacarpal</text>
+  <text x="298.0" y="105.5" font-size="8" fill="#1a1a1a" text-anchor="start">veins</text>
+  <line x1="224.0" y1="197.0" x2="295.0" y2="173.0" stroke="#4a4a4a" stroke-width="0.7"/>
+  <circle cx="224" cy="197" r="1.8" fill="#1a1a1a"/>
+  <text x="298.0" y="176.0" font-size="8" fill="#1a1a1a" text-anchor="start">Dorsal venous</text>
+  <text x="298.0" y="185.5" font-size="8" fill="#1a1a1a" text-anchor="start">network</text>
+  <line x1="249.0" y1="266.0" x2="295.0" y2="247.0" stroke="#4a4a4a" stroke-width="0.7"/>
+  <circle cx="249" cy="266" r="1.8" fill="#1a1a1a"/>
+  <text x="298.0" y="250.0" font-size="8" fill="#1a1a1a" text-anchor="start">Basilic vein</text>
+  <text x="298.0" y="259.5" font-size="8" fill="#1a1a1a" text-anchor="start">(little-finger side)</text>
+  <line x1="164.0" y1="228.0" x2="107.0" y2="211.0" stroke="#4a4a4a" stroke-width="0.7"/>
+  <circle cx="164" cy="228" r="1.8" fill="#1a1a1a"/>
+  <text x="104.0" y="214.0" font-size="8" fill="#1a1a1a" text-anchor="end">Cephalic vein</text>
+  <text x="104.0" y="223.5" font-size="8" fill="#1a1a1a" text-anchor="end">(thumb side)</text>
+  <text x="104.0" y="150.0" font-size="7.5" fill="#4a4a4a" text-anchor="end">Thumb</text>
+  <defs><pattern id="nodraw" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><rect width="5" height="5" fill="#f6d0c8"/><line x1="0" y1="0" x2="0" y2="5" stroke="#9a3412" stroke-width="1.6"/></pattern></defs>
+  <path d="M172,260 L196,260 L198,396 L174,396 Z" fill="url(#nodraw)" fill-opacity="0.85" stroke="#9a3412" stroke-width="1" stroke-dasharray="3,2"/>
+  <line x1="173.0" y1="328.0" x2="108.0" y2="312.0" stroke="#9a3412" stroke-width="0.8"/>
+  <text x="104.0" y="300.0" font-size="8" font-weight="bold" fill="#9a3412" text-anchor="end">NO-DRAW ZONE</text>
+  <text x="104.0" y="310.0" font-size="7.5" fill="#1a1a1a" text-anchor="end">thumb side of the</text>
+  <text x="104.0" y="319.5" font-size="7.5" fill="#1a1a1a" text-anchor="end">wrist up to mid-</text>
+  <text x="104.0" y="329.0" font-size="7.5" fill="#1a1a1a" text-anchor="end">forearm (nerve risk)</text>
+  <text x="212.0" y="407.0" font-size="7" font-style="italic" fill="#4a4a4a" text-anchor="middle">drawing ends at mid-forearm</text>
+  <text x="212.0" y="8.0" font-size="7.5" fill="#4a4a4a" text-anchor="middle">back of right hand</text>
+  <rect x="6.0" y="416.0" width="388.0" height="34.0" rx="4" fill="#fff8e6" stroke="#d9b25c" stroke-width="0.8"/>
+  <text x="14.0" y="429.0" font-size="7.5" fill="#1a1a1a" text-anchor="start">Hand veins are an alternative when arm veins are not suitable. Do not draw from the palm side of the wrist or</text>
+  <text x="14.0" y="438.4" font-size="7.5" fill="#1a1a1a" text-anchor="start">from the thumb side of the wrist up to mid-forearm (nerve injury risk). Hand veins are small, so a winged set is</text>
+  <text x="14.0" y="447.8" font-size="7.5" fill="#1a1a1a" text-anchor="start">often used.</text>
+</svg>

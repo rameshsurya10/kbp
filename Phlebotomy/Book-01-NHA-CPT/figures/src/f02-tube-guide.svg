@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 468 366" width="468pt" height="366pt" font-family="'Liberation Sans', Arial, Helvetica, sans-serif">
+  <!-- F2. Tube guide table: cap named in text, additive, how the additive works, commonly published inversion counts with a follow the manufacturer note, specimen type and example tests. Facts checked against two free sources each; see SOURCES.md
+       Credit line: original illustration by the author. See figures/SOURCES.md. -->
+  <rect x="0" y="0" width="468" height="366" fill="#ffffff"/>
+  <rect x="4.0" y="4.0" width="460.0" height="18.0" rx="2" fill="#1d4e89" stroke="#1d4e89" stroke-width="0.8"/>
+  <text x="8.0" y="16.0" font-size="7.5" font-weight="bold" fill="#ffffff" text-anchor="start">Cap (named)</text>
+  <text x="84.0" y="16.0" font-size="7.5" font-weight="bold" fill="#ffffff" text-anchor="start">Additive</text>
+  <text x="156.0" y="16.0" font-size="7.5" font-weight="bold" fill="#ffffff" text-anchor="start">How it works</text>
+  <text x="238.0" y="16.0" font-size="7.5" font-weight="bold" fill="#ffffff" text-anchor="start">Inversions*</text>
+  <text x="290.0" y="16.0" font-size="7.5" font-weight="bold" fill="#ffffff" text-anchor="start">Specimen</text>
+  <text x="340.0" y="16.0" font-size="7.5" font-weight="bold" fill="#ffffff" text-anchor="start">Common tests (examples)</text>
+  <rect x="4.0" y="22.0" width="460.0" height="46.8" rx="0" fill="#f3f5f8" stroke="#c3ccd6" stroke-width="0.5"/>
+  <rect x="8.0" y="27.0" width="16.0" height="9.0" rx="1.5" fill="#cfd4da" stroke="#333" stroke-width="0.6"/>
+  <text x="30.0" y="34.0" font-size="7.5" font-weight="bold" fill="#1a1a1a" text-anchor="start">Blood</text>
+  <text x="30.0" y="43.2" font-size="7.5" font-weight="bold" fill="#1a1a1a" text-anchor="start">culture</text>
+  <text x="30.0" y="52.4" font-size="7.5" font-weight="bold" fill="#1a1a1a" text-anchor="start">bottles (set</text>
+  <text x="30.0" y="61.6" font-size="7.5" font-weight="bold" fill="#1a1a1a" text-anchor="start">of two)</text>
+  <text x="84.0" y="34.0" font-size="7.5" fill="#1a1a1a" text-anchor="start">Nutrient broth</text>
+  <text x="156.0" y="34.0" font-size="7.5" fill="#1a1a1a" text-anchor="start">Keeps microbes alive</text>
+  <text x="156.0" y="43.2" font-size="7.5" fill="#1a1a1a" text-anchor="start">so they can grow</text>
+  <text x="238.0" y="34.0" font-size="7.5" font-weight="bold" fill="#1a1a1a" text-anchor="start">Mix gently as</text>
+  <text x="238.0" y="43.2" font-size="7.5" font-weight="bold" fill="#1a1a1a" text-anchor="start">the bottle</text>
+  <text x="238.0" y="52.4" font-size="7.5" font-weight="bold" fill="#1a1a1a" text-anchor="start">maker</text>
+  <text x="238.0" y="61.6" font-size="7.5" font-weight="bold" fill="#1a1a1a" text-anchor="start">directs</text>
+  <text x="290.0" y="34.0" font-size="7.5" fill="#1a1a1a" text-anchor="start">Whole blood</text>
+  <text x="290.0" y="43.2" font-size="7.5" fill="#1a1a1a" text-anchor="start">in broth</text>
+  <text x="340.0" y="34.0" font-size="7.5" fill="#1a1a1a" text-anchor="start">Blood culture for a suspected</text>
+  <text x="340.0" y="43.2" font-size="7.5" fill="#1a1a1a" text-anchor="start">bloodstream infection</text>
+  <rect x="4.0" y="68.8" width="460.0" height="34.0" rx="0" fill="#ffffff" stroke="#c3ccd6" stroke-width="0.5"/>
+  <rect x="8.0" y="73.8" width="16.0" height="9.0" rx="1" fill="#79c2ea" stroke="#333" stroke-width="0.6"/>
+  <text x="30.0" y="80.8" font-size="7.5" font-weight="bold" fill="#1a1a1a" text-anchor="start">Light blue</text>
+  <text x="84.0" y="80.8" font-size="7.5" fill="#1a1a1a" text-anchor="start">Sodium citrate</text>
+  <text x="84.0" y="90.0" font-size="7.5" fill="#1a1a1a" text-anchor="start">3.2%</text>
+  <text x="156.0" y="80.8" font-size="7.5" fill="#1a1a1a" text-anchor="start">Binds calcium, so the</text>
+  <text x="156.0" y="90.0" font-size="7.5" fill="#1a1a1a" text-anchor="start">blood cannot clot</text>
+  <text x="238.0" y="80.8" font-size="7.5" font-weight="bold" fill="#1a1a1a" text-anchor="start">3 to 4</text>
+  <text x="290.0" y="80.8" font-size="7.5" fill="#1a1a1a" text-anchor="start">Plasma</text>
+  <text x="340.0" y="80.8" font-size="7.5" fill="#1a1a1a" text-anchor="start">PT/INR, aPTT, D-dimer, fibrinogen</text>
+  <rect x="4.0" y="102.8" width="460.0" height="37.6" rx="0" fill="#f3f5f8" stroke="#c3ccd6" stroke-width="0.5"/>
+  <rect x="8.0" y="107.8" width="16.0" height="9.0" rx="1" fill="#c62828" stroke="#333" stroke-width="0.6"/>
+  <text x="30.0" y="114.8" font-size="7.5" font-weight="bold" fill="#1a1a1a" text-anchor="start">Red (plastic)</text>
+  <text x="84.0" y="114.8" font-size="7.5" fill="#1a1a1a" text-anchor="start">Clot activator (a</text>
+  <text x="84.0" y="124.0" font-size="7.5" fill="#1a1a1a" text-anchor="start">glass red tube has</text>
+  <text x="84.0" y="133.2" font-size="7.5" fill="#1a1a1a" text-anchor="start">none)</text>
+  <text x="156.0" y="114.8" font-size="7.5" fill="#1a1a1a" text-anchor="start">Speeds clotting</text>
+  <text x="238.0" y="114.8" font-size="7.5" font-weight="bold" fill="#1a1a1a" text-anchor="start">5 (glass:</text>
+  <text x="238.0" y="124.0" font-size="7.5" font-weight="bold" fill="#1a1a1a" text-anchor="start">none)</text>
+  <text x="290.0" y="114.8" font-size="7.5" fill="#1a1a1a" text-anchor="start">Serum</text>
+  <text x="340.0" y="114.8" font-size="7.5" fill="#1a1a1a" text-anchor="start">Chemistry, serology, drug and</text>
+  <text x="340.0" y="124.0" font-size="7.5" fill="#1a1a1a" text-anchor="start">toxicology testing</text>
+  <rect x="4.0" y="140.4" width="460.0" height="37.6" rx="0" fill="#ffffff" stroke="#c3ccd6" stroke-width="0.5"/>
+  <rect x="8.0" y="145.4" width="16.0" height="9.0" rx="1" fill="#e2a600" stroke="#333" stroke-width="0.6"/>
+  <text x="30.0" y="152.4" font-size="7.5" font-weight="bold" fill="#1a1a1a" text-anchor="start">Gold</text>
+  <text x="84.0" y="152.4" font-size="7.5" fill="#1a1a1a" text-anchor="start">Clot activator and</text>
+  <text x="84.0" y="161.6" font-size="7.5" fill="#1a1a1a" text-anchor="start">separator gel</text>
+  <text x="156.0" y="152.4" font-size="7.5" fill="#1a1a1a" text-anchor="start">Clots; the gel sits</text>
+  <text x="156.0" y="161.6" font-size="7.5" fill="#1a1a1a" text-anchor="start">between serum and</text>
+  <text x="156.0" y="170.8" font-size="7.5" fill="#1a1a1a" text-anchor="start">cells after spinning</text>
+  <text x="238.0" y="152.4" font-size="7.5" font-weight="bold" fill="#1a1a1a" text-anchor="start">5</text>
+  <text x="290.0" y="152.4" font-size="7.5" fill="#1a1a1a" text-anchor="start">Serum</text>
+  <text x="340.0" y="152.4" font-size="7.5" fill="#1a1a1a" text-anchor="start">Chemistry panels, lipid panel,</text>
+  <text x="340.0" y="161.6" font-size="7.5" fill="#1a1a1a" text-anchor="start">hepatitis and HIV antibody tests</text>
+  <rect x="4.0" y="178.0" width="460.0" height="37.6" rx="0" fill="#f3f5f8" stroke="#c3ccd6" stroke-width="0.5"/>
+  <rect x="8.0" y="183.0" width="8.0" height="9.0" rx="1" fill="#2e7d32" stroke="#333" stroke-width="0.6"/>
+  <rect x="16.0" y="183.0" width="8.0" height="9.0" rx="1" fill="#93cc80" stroke="#333" stroke-width="0.6"/>
+  <text x="30.0" y="190.0" font-size="7.5" font-weight="bold" fill="#1a1a1a" text-anchor="start">Green or</text>
+  <text x="30.0" y="199.2" font-size="7.5" font-weight="bold" fill="#1a1a1a" text-anchor="start">light green</text>
+  <text x="84.0" y="190.0" font-size="7.5" fill="#1a1a1a" text-anchor="start">Lithium or sodium</text>
+  <text x="84.0" y="199.2" font-size="7.5" fill="#1a1a1a" text-anchor="start">heparin (light</text>
+  <text x="84.0" y="208.4" font-size="7.5" fill="#1a1a1a" text-anchor="start">green adds gel)</text>
+  <text x="156.0" y="190.0" font-size="7.5" fill="#1a1a1a" text-anchor="start">Blocks thrombin, so</text>
+  <text x="156.0" y="199.2" font-size="7.5" fill="#1a1a1a" text-anchor="start">the blood stays liquid</text>
+  <text x="238.0" y="190.0" font-size="7.5" font-weight="bold" fill="#1a1a1a" text-anchor="start">8 to 10</text>
+  <text x="290.0" y="190.0" font-size="7.5" fill="#1a1a1a" text-anchor="start">Plasma</text>
+  <text x="340.0" y="190.0" font-size="7.5" fill="#1a1a1a" text-anchor="start">STAT chemistry; ammonia (on ice);</text>
+  <text x="340.0" y="199.2" font-size="7.5" fill="#1a1a1a" text-anchor="start">use sodium heparin for a lithium</text>
+  <text x="340.0" y="208.4" font-size="7.5" fill="#1a1a1a" text-anchor="start">level</text>
+  <rect x="4.0" y="215.6" width="460.0" height="37.6" rx="0" fill="#ffffff" stroke="#c3ccd6" stroke-width="0.5"/>
+  <rect x="8.0" y="220.6" width="8.0" height="9.0" rx="1" fill="#9a70c4" stroke="#333" stroke-width="0.6"/>
+  <rect x="16.0" y="220.6" width="8.0" height="9.0" rx="1" fill="#f29dc0" stroke="#333" stroke-width="0.6"/>
+  <text x="30.0" y="227.6" font-size="7.5" font-weight="bold" fill="#1a1a1a" text-anchor="start">Lavender or</text>
+  <text x="30.0" y="236.8" font-size="7.5" font-weight="bold" fill="#1a1a1a" text-anchor="start">pink</text>
+  <text x="84.0" y="227.6" font-size="7.5" fill="#1a1a1a" text-anchor="start">K2EDTA</text>
+  <text x="156.0" y="227.6" font-size="7.5" fill="#1a1a1a" text-anchor="start">Binds calcium, so the</text>
+  <text x="156.0" y="236.8" font-size="7.5" fill="#1a1a1a" text-anchor="start">blood cannot clot</text>
+  <text x="238.0" y="227.6" font-size="7.5" font-weight="bold" fill="#1a1a1a" text-anchor="start">8 to 10</text>
+  <text x="290.0" y="227.6" font-size="7.5" fill="#1a1a1a" text-anchor="start">Whole blood</text>
+  <text x="340.0" y="227.6" font-size="7.5" fill="#1a1a1a" text-anchor="start">Lavender: CBC, hemoglobin A1c,</text>
+  <text x="340.0" y="236.8" font-size="7.5" fill="#1a1a1a" text-anchor="start">ESR. Pink: blood type and antibody</text>
+  <text x="340.0" y="246.0" font-size="7.5" fill="#1a1a1a" text-anchor="start">screen</text>
+  <rect x="4.0" y="253.2" width="460.0" height="46.8" rx="0" fill="#f3f5f8" stroke="#c3ccd6" stroke-width="0.5"/>
+  <rect x="8.0" y="258.2" width="16.0" height="9.0" rx="1" fill="#9b9b9b" stroke="#333" stroke-width="0.6"/>
+  <text x="30.0" y="265.2" font-size="7.5" font-weight="bold" fill="#1a1a1a" text-anchor="start">Gray</text>
+  <text x="84.0" y="265.2" font-size="7.5" fill="#1a1a1a" text-anchor="start">Sodium fluoride</text>
+  <text x="84.0" y="274.4" font-size="7.5" fill="#1a1a1a" text-anchor="start">and potassium</text>
+  <text x="84.0" y="283.6" font-size="7.5" fill="#1a1a1a" text-anchor="start">oxalate</text>
+  <text x="156.0" y="265.2" font-size="7.5" fill="#1a1a1a" text-anchor="start">Fluoride stops cells</text>
+  <text x="156.0" y="274.4" font-size="7.5" fill="#1a1a1a" text-anchor="start">from using up</text>
+  <text x="156.0" y="283.6" font-size="7.5" fill="#1a1a1a" text-anchor="start">glucose; oxalate binds</text>
+  <text x="156.0" y="292.8" font-size="7.5" fill="#1a1a1a" text-anchor="start">calcium</text>
+  <text x="238.0" y="265.2" font-size="7.5" font-weight="bold" fill="#1a1a1a" text-anchor="start">8 to 10</text>
+  <text x="290.0" y="265.2" font-size="7.5" fill="#1a1a1a" text-anchor="start">Plasma</text>
+  <text x="340.0" y="265.2" font-size="7.5" fill="#1a1a1a" text-anchor="start">Fasting and timed glucose, lactate,</text>
+  <text x="340.0" y="274.4" font-size="7.5" fill="#1a1a1a" text-anchor="start">blood alcohol</text>
+  <line x1="80.0" y1="22.0" x2="80.0" y2="300.0" stroke="#c3ccd6" stroke-width="0.5"/>
+  <line x1="152.0" y1="22.0" x2="152.0" y2="300.0" stroke="#c3ccd6" stroke-width="0.5"/>
+  <line x1="234.0" y1="22.0" x2="234.0" y2="300.0" stroke="#c3ccd6" stroke-width="0.5"/>
+  <line x1="286.0" y1="22.0" x2="286.0" y2="300.0" stroke="#c3ccd6" stroke-width="0.5"/>
+  <line x1="336.0" y1="22.0" x2="336.0" y2="300.0" stroke="#c3ccd6" stroke-width="0.5"/>
+  <text x="8.0" y="312.0" font-size="7.5" fill="#4a4a4a" text-anchor="start">* Inversions: the counts commonly published by tube makers and U.S. laboratories. Other lab guides use one count for every tube (6 to</text>
+  <text x="8.0" y="321.2" font-size="7.5" fill="#4a4a4a" text-anchor="start">8, or 8 to 10). Follow the tube maker's instructions and your facility.</text>
+  <text x="8.0" y="332.4" font-size="7.5" fill="#4a4a4a" text-anchor="start">Other caps you may see: royal blue (trace elements; a serum version with no anticoagulant, or an EDTA version), yellow with ACD</text>
+  <text x="8.0" y="341.6" font-size="7.5" fill="#4a4a4a" text-anchor="start">solution (tissue typing, DNA and paternity testing), tan (lead testing; EDTA). Always read the tube label: never identify a tube by cap</text>
+  <text x="8.0" y="350.8" font-size="7.5" fill="#4a4a4a" text-anchor="start">color alone.</text>
+</svg>

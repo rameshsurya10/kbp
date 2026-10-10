@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 468 488" width="468pt" height="488pt" font-family="'Liberation Sans', Arial, Helvetica, sans-serif">
+  <!-- F1. Venipuncture order of draw for evacuated tubes, six steps from first to last, each with cap color named in text, additive and the reason for its place. Facts checked against at least two free U.S. laboratory sources and the 2010 WHO guideline; see SOURCES.md
+       Credit line: original illustration by the author. See figures/SOURCES.md. -->
+  <rect x="0" y="0" width="468" height="488" fill="#ffffff"/>
+  <text x="6.0" y="12.0" font-size="7.5" font-weight="bold" fill="#1d4e89" text-anchor="start">DRAW FIRST</text>
+  <path d="M56.0,9.0 L402.0,9.0" fill="none" stroke="#1d4e89" stroke-width="1.4"/>
+  <path d="M402.0,9.0 L397.9,11.0 L397.9,7.0 Z" fill="#1d4e89"/>
+  <text x="462.0" y="12.0" font-size="7.5" font-weight="bold" fill="#1d4e89" text-anchor="end">DRAW LAST</text>
+  <rect x="6.0" y="22.0" width="223.0" height="104.0" rx="4" fill="#f3f5f8" stroke="#c3ccd6" stroke-width="0.8"/>
+  <circle cx="19.0" cy="35.0" r="8.5" fill="#1d4e89"/>
+  <text x="19.0" y="38.6" font-size="9.350000000000001" font-weight="bold" fill="#ffffff" text-anchor="middle">1</text>
+  <rect x="26.0" y="52.0" width="18.0" height="8.0" rx="1.5" fill="#cfd4da" stroke="#333" stroke-width="0.7"/>
+  <rect x="29.0" y="60.0" width="12.0" height="5.0" rx="0" fill="#eeeeee" stroke="#555" stroke-width="0.7"/>
+  <rect x="11.0" y="65.0" width="48.0" height="46.0" rx="5" fill="#fbfbfb" stroke="#555" stroke-width="0.7"/>
+  <rect x="12.0" y="88.0" width="46.0" height="22.0" rx="4" fill="#e8d9a8" stroke="none" stroke-width="0.8"/>
+  <text x="35.0" y="76.0" font-size="7" font-weight="bold" fill="#1a1a1a" text-anchor="middle">BLOOD</text>
+  <text x="35.0" y="84.0" font-size="7" font-weight="bold" fill="#1a1a1a" text-anchor="middle">CULTURE</text>
+  <text x="66.0" y="38.0" font-size="8.5" font-weight="bold" fill="#1a1a1a" text-anchor="start">BLOOD CULTURE BOTTLES</text>
+  <text x="66.0" y="51.0" font-size="7.5" fill="#1a1a1a" text-anchor="start">Additive: Nutrient broth (one aerobic and one</text>
+  <text x="66.0" y="60.4" font-size="7.5" fill="#1a1a1a" text-anchor="start">anaerobic bottle)</text>
+  <text x="66.0" y="72.8" font-size="7.5" fill="#4a4a4a" text-anchor="start">Why first: the sterile culture sample is taken</text>
+  <text x="66.0" y="82.1" font-size="7.5" fill="#4a4a4a" text-anchor="start">before any tube stopper or additive can</text>
+  <text x="66.0" y="91.5" font-size="7.5" fill="#4a4a4a" text-anchor="start">contaminate it.</text>
+  <rect x="239.0" y="22.0" width="223.0" height="104.0" rx="4" fill="#f3f5f8" stroke="#c3ccd6" stroke-width="0.8"/>
+  <circle cx="252.0" cy="35.0" r="8.5" fill="#1d4e89"/>
+  <text x="252.0" y="38.6" font-size="9.350000000000001" font-weight="bold" fill="#ffffff" text-anchor="middle">2</text>
+  <rect x="256.5" y="52.0" width="20.0" height="11.0" rx="1.5" fill="#79c2ea" stroke="#333" stroke-width="0.7"/>
+  <path d="M259,63 L259,105.5 A7.5,7.5 0 0 0 274,105.5 L274,63 Z" fill="#fbfbfb" stroke="#555" stroke-width="0.7"/>
+  <path d="M259.6,82.0 L259.6,105.5 A6.9,6.9 0 0 0 273.4,105.5 L273.4,82.0 Z" fill="#a5171d"/>
+  <text x="299.0" y="38.0" font-size="8.5" font-weight="bold" fill="#1a1a1a" text-anchor="start">LIGHT BLUE CAP</text>
+  <text x="299.0" y="51.0" font-size="7.5" fill="#1a1a1a" text-anchor="start">Additive: Sodium citrate (3.2%)</text>
+  <text x="299.0" y="63.4" font-size="7.5" fill="#4a4a4a" text-anchor="start">Why here: clotting tests are thrown off by clot</text>
+  <text x="299.0" y="72.8" font-size="7.5" fill="#4a4a4a" text-anchor="start">activator or heparin carried over from other</text>
+  <text x="299.0" y="82.1" font-size="7.5" fill="#4a4a4a" text-anchor="start">tubes. Fill the tube to its fill line (full draw).</text>
+  <rect x="6.0" y="138.0" width="223.0" height="104.0" rx="4" fill="#f3f5f8" stroke="#c3ccd6" stroke-width="0.8"/>
+  <circle cx="19.0" cy="151.0" r="8.5" fill="#1d4e89"/>
+  <text x="19.0" y="154.6" font-size="9.350000000000001" font-weight="bold" fill="#ffffff" text-anchor="middle">3</text>
+  <rect x="23.5" y="168.0" width="10.0" height="11.0" rx="1.5" fill="#c62828" stroke="#333" stroke-width="0.7"/>
+  <rect x="33.5" y="168.0" width="10.0" height="11.0" rx="1.5" fill="#e2a600" stroke="#333" stroke-width="0.7"/>
+  <path d="M26,179 L26,221.5 A7.5,7.5 0 0 0 41,221.5 L41,179 Z" fill="#fbfbfb" stroke="#555" stroke-width="0.7"/>
+  <path d="M26.6,198.0 L26.6,221.5 A6.9,6.9 0 0 0 40.4,221.5 L40.4,198.0 Z" fill="#a5171d"/>
+  <text x="66.0" y="154.0" font-size="8.5" font-weight="bold" fill="#1a1a1a" text-anchor="start">RED CAP  or  GOLD CAP</text>
+  <text x="66.0" y="167.0" font-size="7.5" fill="#1a1a1a" text-anchor="start">Additive: Clot activator; the gold tube adds</text>
+  <text x="66.0" y="176.4" font-size="7.5" fill="#1a1a1a" text-anchor="start">separator gel</text>
+  <text x="66.0" y="188.8" font-size="7.5" fill="#4a4a4a" text-anchor="start">Why here: these serum tubes come after</text>
+  <text x="66.0" y="198.1" font-size="7.5" fill="#4a4a4a" text-anchor="start">citrate, so their clot activator cannot reach the</text>
+  <text x="66.0" y="207.5" font-size="7.5" fill="#4a4a4a" text-anchor="start">coagulation sample. Whether red or gold goes</text>
+  <text x="66.0" y="216.9" font-size="7.5" fill="#4a4a4a" text-anchor="start">first differs by facility.</text>
+  <rect x="239.0" y="138.0" width="223.0" height="104.0" rx="4" fill="#f3f5f8" stroke="#c3ccd6" stroke-width="0.8"/>
+  <circle cx="252.0" cy="151.0" r="8.5" fill="#1d4e89"/>
+  <text x="252.0" y="154.6" font-size="9.350000000000001" font-weight="bold" fill="#ffffff" text-anchor="middle">4</text>
+  <rect x="256.5" y="168.0" width="10.0" height="11.0" rx="1.5" fill="#2e7d32" stroke="#333" stroke-width="0.7"/>
+  <rect x="266.5" y="168.0" width="10.0" height="11.0" rx="1.5" fill="#93cc80" stroke="#333" stroke-width="0.7"/>
+  <path d="M259,179 L259,221.5 A7.5,7.5 0 0 0 274,221.5 L274,179 Z" fill="#fbfbfb" stroke="#555" stroke-width="0.7"/>
+  <path d="M259.6,198.0 L259.6,221.5 A6.9,6.9 0 0 0 273.4,221.5 L273.4,198.0 Z" fill="#a5171d"/>
+  <text x="299.0" y="154.0" font-size="8.5" font-weight="bold" fill="#1a1a1a" text-anchor="start">GREEN CAP  (light green adds gel)</text>
+  <text x="299.0" y="167.0" font-size="7.5" fill="#1a1a1a" text-anchor="start">Additive: Lithium heparin or sodium heparin</text>
+  <text x="299.0" y="179.4" font-size="7.5" fill="#4a4a4a" text-anchor="start">Why here: heparin blocks clotting, so it must</text>
+  <text x="299.0" y="188.8" font-size="7.5" fill="#4a4a4a" text-anchor="start">not be carried into the citrate or serum tubes</text>
+  <text x="299.0" y="198.1" font-size="7.5" fill="#4a4a4a" text-anchor="start">drawn before it.</text>
+  <rect x="6.0" y="254.0" width="223.0" height="104.0" rx="4" fill="#f3f5f8" stroke="#c3ccd6" stroke-width="0.8"/>
+  <circle cx="19.0" cy="267.0" r="8.5" fill="#1d4e89"/>
+  <text x="19.0" y="270.6" font-size="9.350000000000001" font-weight="bold" fill="#ffffff" text-anchor="middle">5</text>
+  <rect x="23.5" y="284.0" width="10.0" height="11.0" rx="1.5" fill="#9a70c4" stroke="#333" stroke-width="0.7"/>
+  <rect x="33.5" y="284.0" width="10.0" height="11.0" rx="1.5" fill="#f29dc0" stroke="#333" stroke-width="0.7"/>
+  <path d="M26,295 L26,337.5 A7.5,7.5 0 0 0 41,337.5 L41,295 Z" fill="#fbfbfb" stroke="#555" stroke-width="0.7"/>
+  <path d="M26.6,314.0 L26.6,337.5 A6.9,6.9 0 0 0 40.4,337.5 L40.4,314.0 Z" fill="#a5171d"/>
+  <text x="66.0" y="270.0" font-size="8.5" font-weight="bold" fill="#1a1a1a" text-anchor="start">LAVENDER CAP  or  PINK CAP</text>
+  <text x="66.0" y="283.0" font-size="7.5" fill="#1a1a1a" text-anchor="start">Additive: K2EDTA (an EDTA salt that contains</text>
+  <text x="66.0" y="292.4" font-size="7.5" fill="#1a1a1a" text-anchor="start">potassium)</text>
+  <text x="66.0" y="304.8" font-size="7.5" fill="#4a4a4a" text-anchor="start">Why here: EDTA binds calcium and adds</text>
+  <text x="66.0" y="314.1" font-size="7.5" fill="#4a4a4a" text-anchor="start">potassium, so it is drawn late, where it cannot</text>
+  <text x="66.0" y="323.5" font-size="7.5" fill="#4a4a4a" text-anchor="start">be carried into the chemistry tubes.</text>
+  <rect x="239.0" y="254.0" width="223.0" height="104.0" rx="4" fill="#f3f5f8" stroke="#c3ccd6" stroke-width="0.8"/>
+  <circle cx="252.0" cy="267.0" r="8.5" fill="#1d4e89"/>
+  <text x="252.0" y="270.6" font-size="9.350000000000001" font-weight="bold" fill="#ffffff" text-anchor="middle">6</text>
+  <rect x="256.5" y="284.0" width="20.0" height="11.0" rx="1.5" fill="#9b9b9b" stroke="#333" stroke-width="0.7"/>
+  <path d="M259,295 L259,337.5 A7.5,7.5 0 0 0 274,337.5 L274,295 Z" fill="#fbfbfb" stroke="#555" stroke-width="0.7"/>
+  <path d="M259.6,314.0 L259.6,337.5 A6.9,6.9 0 0 0 273.4,337.5 L273.4,314.0 Z" fill="#a5171d"/>
+  <text x="299.0" y="270.0" font-size="8.5" font-weight="bold" fill="#1a1a1a" text-anchor="start">GRAY CAP</text>
+  <text x="299.0" y="283.0" font-size="7.5" fill="#1a1a1a" text-anchor="start">Additive: Sodium fluoride with potassium</text>
+  <text x="299.0" y="292.4" font-size="7.5" fill="#1a1a1a" text-anchor="start">oxalate</text>
+  <text x="299.0" y="304.8" font-size="7.5" fill="#4a4a4a" text-anchor="start">Why last: fluoride preserves glucose and</text>
+  <text x="299.0" y="314.1" font-size="7.5" fill="#4a4a4a" text-anchor="start">oxalate binds calcium; neither should reach</text>
+  <text x="299.0" y="323.5" font-size="7.5" fill="#4a4a4a" text-anchor="start">another tube.</text>
+  <path d="M230.0,74.0 L238.0,74.0" fill="none" stroke="#1d4e89" stroke-width="1.2"/>
+  <path d="M238.0,74.0 L233.9,76.0 L233.9,72.0 Z" fill="#1d4e89"/>
+  <path d="M230.0,190.0 L238.0,190.0" fill="none" stroke="#1d4e89" stroke-width="1.2"/>
+  <path d="M238.0,190.0 L233.9,192.0 L233.9,188.0 Z" fill="#1d4e89"/>
+  <path d="M230.0,306.0 L238.0,306.0" fill="none" stroke="#1d4e89" stroke-width="1.2"/>
+  <path d="M238.0,306.0 L233.9,308.0 L233.9,304.0 Z" fill="#1d4e89"/>
+  <path d="M350.5,127.0 L350.5,132.0 L117.5,132.0 L117.5,137.0" fill="none" stroke="#1d4e89" stroke-width="1.2"/>
+  <path d="M117.5,137.0 L115.5,132.9 L119.5,132.9 Z" fill="#1d4e89"/>
+  <path d="M350.5,243.0 L350.5,248.0 L117.5,248.0 L117.5,253.0" fill="none" stroke="#1d4e89" stroke-width="1.2"/>
+  <path d="M117.5,253.0 L115.5,248.9 L119.5,248.9 Z" fill="#1d4e89"/>
+  <rect x="6.0" y="370.0" width="456.0" height="112.0" rx="4" fill="#fff8e6" stroke="#d9b25c" stroke-width="0.8"/>
+  <text x="14.0" y="383.0" font-size="8.5" font-weight="bold" fill="#1a1a1a" text-anchor="start">Variations to know</text>
+  <text x="16.0" y="396.0" font-size="7.5" fill="#1a1a1a" text-anchor="start">•</text>
+  <text x="24.0" y="396.0" font-size="7.5" fill="#1a1a1a" text-anchor="start">Winged set with a light blue tube as the first tube: draw a discard tube (plain or citrate) first to fill the air space in the tubing. The</text>
+  <text x="24.0" y="405.4" font-size="7.5" fill="#1a1a1a" text-anchor="start">discard tube does not need to be full.</text>
+  <text x="16.0" y="417.2" font-size="7.5" fill="#1a1a1a" text-anchor="start">•</text>
+  <text x="24.0" y="417.2" font-size="7.5" fill="#1a1a1a" text-anchor="start">Royal blue cap (trace elements): draw it with the group that matches its additive. No additive: with the serum tubes. EDTA: with</text>
+  <text x="24.0" y="426.6" font-size="7.5" fill="#1a1a1a" text-anchor="start">the lavender tubes.</text>
+  <text x="16.0" y="438.5" font-size="7.5" fill="#1a1a1a" text-anchor="start">•</text>
+  <text x="24.0" y="438.5" font-size="7.5" fill="#1a1a1a" text-anchor="start">Yellow cap with ACD solution: published guides disagree. Some U.S. laboratory guides place it after gray; others, and the 2010</text>
+  <text x="24.0" y="447.9" font-size="7.5" fill="#1a1a1a" text-anchor="start">WHO guideline, place it just before gray.</text>
+  <text x="16.0" y="459.8" font-size="7.5" fill="#1a1a1a" text-anchor="start">•</text>
+  <text x="24.0" y="459.8" font-size="7.5" fill="#1a1a1a" text-anchor="start">This is the sequence commonly published by U.S. clinical laboratories, based on CLSI guidance. Always follow your facility's</text>
+  <text x="24.0" y="469.1" font-size="7.5" fill="#1a1a1a" text-anchor="start">procedure.</text>
+</svg>

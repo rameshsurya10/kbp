@@ -16,11 +16,11 @@ B. Passenger (P)
 C. Tanker (N)
 D. Doubles/Triples (T)
 
-**Q3.** The outside flat ("West Coast") mirrors are mainly used to:
-A. See the area directly in front of the bumper
-B. Watch traffic, clearances, and students along the sides and rear
-C. Read the route sheet
-D. Check the engine
+**Q3.** The outside flat mirrors should be adjusted so the driver can see:
+A. Only the front bumper
+B. Down the full length of each side and well behind the bus
+C. The inside aisle
+D. The roof of the bus
 
 **Q4.** The convex mirrors give the driver:
 A. A narrow, distant view
@@ -64,11 +64,11 @@ B. Stop, open door and window, quiet the noise, look and listen, then cross
 C. Honk, then cross
 D. Speed up to clear quickly
 
-**Q11.** Stopping no closer than 15 feet from the rail helps:
-A. Keep the bus clear of an overhanging train
-B. Save fuel
-C. Cool the brakes
-D. Charge the battery
+**Q11.** Opening the door and window at a crossing matters most when a train is:
+A. Clearly visible far down the track
+B. Hidden around a bend or behind trees
+C. Already past the crossing
+D. Parked at a station
 
 **Q12.** Before starting across the tracks, the driver must be sure that:
 A. The radio is turned on
@@ -82,23 +82,23 @@ B. A student is talking loudly
 C. The bus is running a few minutes late
 D. The radio stops working
 
-**Q14.** A bus stalled on railroad tracks calls for:
-A. Waiting inside for a tow
-B. Immediate evacuation off and away from the tracks
-C. Restarting the engine repeatedly
-D. Honking and staying put
+**Q14.** With the bus trapped on a crossing, the driver should spend no time:
+A. Getting students off
+B. Trying to restart the engine
+C. Leading students away from the rails
+D. Choosing a safe exit
 
-**Q15.** Who is in charge of a school bus evacuation?
-A. The oldest student
-B. The driver
+**Q15.** Leading the evacuated group to the safe place is a job the driver may give to:
+A. The bus mechanic
+B. A responsible older student
 C. A passing motorist
-D. The dispatcher by radio
+D. The youngest student aboard
 
-**Q16.** A driver may discharge a student:
-A. Anywhere the student misbehaves
-B. Only at the school or the student's designated stop
-C. At the nearest gas station
-D. Wherever traffic is light
+**Q16.** The two concerns behind every student-management rule are:
+A. Speed and fuel use
+B. Not creating a driving hazard, and never leaving a child somewhere unsafe
+C. Paperwork and radio use
+D. Seating charts and grade levels
 
 **Q17.** When a behavior problem comes up, the driver should handle it:
 A. While driving, by turning around
@@ -112,11 +112,11 @@ B. Only when visibility is reduced, like in fog or snow
 C. Only at the school
 D. Never
 
-**Q19.** The most important reason for the post-trip walk-through is to check for:
-A. The fuel level
-B. Sleeping students or any child left behind
-C. Tire pressure
-D. The radio station
+**Q19.** The post-trip check gives extra attention to which bus-only items?
+A. The mirrors, flashing warning lights, and stop arm
+B. The fuel cap and oil filter
+C. The seats and floor mats
+D. The route sheet and radio
 
 **Q20.** If the ABS fails while driving, the driver:
 A. Loses all braking
@@ -128,7 +128,7 @@ D. Can only use the parking brake
 
 **Q1: C** — The School Bus endorsement is the "S" endorsement. (See 1.1)
 **Q2: B** — You must also hold the Passenger (P) endorsement. (See 1.2)
-**Q3: B** — Flat mirrors watch traffic, clearances, and students at the sides and rear. (See 2.2)
+**Q3: B** — Adjust them to see down the full length of each side and well behind. (See 2.2)
 **Q4: B** — Convex mirrors give a wide-angle view of the sides. (See 2.2)
 **Q5: B** — The blind spot directly behind the bus is large and stretches well back. (See 2.3)
 **Q6: B** — Scan all the mirrors to be sure no child is in a danger zone before moving. (See 2.3)
@@ -136,15 +136,15 @@ D. Can only use the parking brake
 **Q8: B** — Don't back up; find a safe, legal way around. (See 3.6)
 **Q9: A** — Confirm all students are in a safe place before moving. (See 3.3)
 **Q10: B** — Stop, open door and window, quiet the noise, look and listen, then cross. (See 4.2)
-**Q11: A** — Fifteen feet keeps the bus clear of an overhanging train. (See 4.1)
+**Q11: B** — Opening up and quieting down lets you hear a train you might not see. (See 4.2)
 **Q12: B** — Be sure there's room to get completely across without stopping. (See 4.3)
 **Q13: A** — Evacuate when staying on the bus is more dangerous than getting off. (See 5.1)
-**Q14: B** — A bus stalled on tracks requires immediate evacuation off and away. (See 5.2, 5.4)
-**Q15: B** — The driver is in charge of the evacuation. (See 5.3)
-**Q16: B** — Discharge a student only at school or their designated stop. (See 6.2)
+**Q14: B** — There is no waiting and no trying to restart — you evacuate. (See 4.4)
+**Q15: B** — Assign a responsible older student to lead the group to a safe place. (See 5.3)
+**Q16: B** — Handle problems without creating a driving hazard or leaving a child somewhere unsafe. (See 6.1, 6.2)
 **Q17: B** — Deal with behavior problems only when safe; pull over if needed. (See 6.1)
 **Q18: B** — Use the strobe only when visibility is reduced. (See 7.3)
-**Q19: B** — The walk-through checks for sleeping students or any child left behind. (See 7.4)
+**Q19: A** — Give extra attention to the mirrors, flashing warning lights, and stop arm. (See 7.4)
 **Q20: B** — If ABS fails, you still have normal brakes. (See 7.5)
 
 \newpage

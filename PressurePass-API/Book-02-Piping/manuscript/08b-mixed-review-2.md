@@ -126,13 +126,12 @@ B. Neither document applies and local practice governs instead
 C. The two documents are treated as functionally identical
 D. API 570's rule governs over the B31.3 Chapter V rule [VERIFY]
 
-**Q13.** What is the defining timing characteristic of delayed hydrogen cracking, per
-Chapter 7?
+**Q13.** Per Chapter 7, why does undercut at a weld toe matter to a piping inspector?
 
-A. It develops hours or days after welding is done
-B. It appears during PWHT itself, not during welding
-C. It appears while the arc is active, not afterward
-D. It appears instantly, before the weld pool solidifies
+A. It creates a local stress concentration and thins the base metal right at the weld toe
+B. It is the only discontinuity that can be found without any visual examination at all
+C. It signals that the weld metal never bonded to the base metal anywhere along the joint
+D. It appears hours or days later, after the weld has cooled and passed a visual check
 
 **Q14.** Why does preheat help reduce cracking risk in many piping steels, per
 Chapter 7?
@@ -212,8 +211,9 @@ without authorization.
 separate shielding gas.  
 **Q12: D** API 570's welding rule governs over the B31.3 Chapter V rule wherever the two
 overlap [VERIFY].  
-**Q13: A** Delayed hydrogen cracking develops hours to days after welding, once the weld
-already looked sound.  
+**Q13: A** Undercut is a groove melted into the base metal at the weld toe and left
+unfilled, so it both concentrates stress and locally thins the pipe wall right where the
+weld meets it.  
 **Q14: D** Preheat slows the cooling rate, giving trapped hydrogen more time to diffuse
 out.  
 **Q15: D** PWHT relieves residual stress and, for some steels, tempers a hardened

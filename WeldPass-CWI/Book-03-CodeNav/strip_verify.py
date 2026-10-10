@@ -143,6 +143,12 @@ def strip_verify_tags(text: str) -> tuple[str, int]:
 # about — see OPTION_LINE / QUIZ_STEM_LINE / QUIZ_KEY_LINE / FLASH_LINE there)
 # ---------------------------------------------------------------------------
 
+# Expected whole-book item totals, asserted as a drift guard after stripping.
+# Raised from 535/535/65 to 605/605/65 on the 2026-09-24 duplicate-item fix:
+# 20 verbatim-duplicate stems were rewritten and 70 new items added so the
+# book's advertised "600 Practice Items" is met on unique items alone.
+EXPECTED_ITEM_COUNTS = {"stems": 605, "keys": 605, "flash": 65}
+
 STEM_RE = re.compile(r"^\*\*Q(\d+)\.", re.MULTILINE)
 KEY_RE = re.compile(r"^\*\*Q(\d+):\s*([A-D])\b", re.MULTILINE)
 FLASH_RE = re.compile(r"^\*\*(\d+)\.\s", re.MULTILINE)
@@ -255,7 +261,7 @@ def verify_output(originals: dict[str, str]) -> bool:
               "uses of the English word \"verify\" remain in body prose — expected, "
               "not a tag, left untouched per spec)")
 
-    # 3. Item counts unchanged (535 stems / 535 keys / 65 flashcards, and
+    # 3. Item counts unchanged (per EXPECTED_ITEM_COUNTS, and
     #    matching per-file counts too).
     src_totals = {"stems": 0, "keys": 0, "flash": 0}
     pub_totals = {"stems": 0, "keys": 0, "flash": 0}
@@ -275,9 +281,9 @@ def verify_output(originals: dict[str, str]) -> bool:
     else:
         print(f"✓ item counts unchanged: stems {pub_totals['stems']}, "
               f"keys {pub_totals['keys']}, flashcards {pub_totals['flash']}")
-    if pub_totals != {"stems": 535, "keys": 535, "flash": 65}:
+    if pub_totals != EXPECTED_ITEM_COUNTS:
         ok = False
-        print(f"✗ FAIL: expected 535/535/65, got {pub_totals}")
+        print(f"✗ FAIL: expected {EXPECTED_ITEM_COUNTS}, got {pub_totals}")
 
     # 4. Key letters byte-identical, in order, per file.
     letter_mismatches = []

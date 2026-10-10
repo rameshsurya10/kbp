@@ -20,11 +20,11 @@ B. The brakes
 C. Side-to-side surge
 D. The engine
 
-**Q3.** You should never load a cargo tank:
-A. In the morning
-B. Without a placard
-C. With water
-D. Completely full
+**Q3.** Besides the kind of liquid, the outage a load needs depends on its:
+A. Resale value
+B. Shipper
+C. Delivery distance
+D. Temperature when it is filled
 
 **Q4.** Tank vehicles roll over easily because of their:
 A. High center of gravity
@@ -44,11 +44,11 @@ B. Fuel lamp
 C. ABS malfunction lamp
 D. Door lamp
 
-**Q7.** A smooth-bore (unbaffled) tank has:
-A. Solid bulkheads
-B. The weakest surge
-C. No surge
-D. The strongest surge
+**Q7.** Counting on baffles to keep a tanker upright is a mistake because baffles are:
+A. Illegal on most tanks
+B. Found only on food tankers
+C. Installed outside the shell
+D. Partial help against surge, not full protection
 
 **Q8.** The X endorsement combines:
 A. Tank (N) and Hazmat (H)
@@ -80,40 +80,40 @@ B. Shrink when warm
 C. Never change size
 D. Get lighter
 
-**Q13.** On a slippery road, a retarder can cause:
-A. Better grip
-B. The drive wheels to skid
-C. A lower load
-D. The tank to seal
+**Q13.** A retarder slows the truck without the brakes and may be:
+A. Mounted inside the tank
+B. An engine, exhaust, or driveline type
+C. Part of the manhole cover
+D. A kind of baffle
 
-**Q14.** A bulkhead differs from a baffle because a bulkhead is:
-A. Outside the tank
-B. Full of holes
-C. Solid and separates compartments
-D. Part of the engine
+**Q14.** Besides ice, surge can shove a stopped truck forward on a surface that is:
+A. Freshly swept
+B. Dry and level
+C. Slick with wet paint or oil
+D. Newly paved
 
-**Q15.** The overall technique for driving a loaded tanker is to:
-A. Keep the tank full
-B. Drive fast between stops
-C. Brake only in curves
-D. Be smooth and leave extra room
+**Q15.** Compared with another rig, a loaded tanker should begin braking:
+A. At the same point
+B. Only after the wheels lock
+C. At the very last moment
+D. Earlier, because the load keeps moving
 
 ### Answer Key — Mixed Review 3
 
 **Q1: B** — Tank Vehicles is the N endorsement. (See 1.1)
 **Q2: C** — Baffles don't control side-to-side surge. (See 3.2)
-**Q3: D** — Never load a cargo tank completely full. (See 4.1)
+**Q3: D** — A load's temperature when filled decides how much it will expand, so it sets the outage too. (See 4.2)
 **Q4: A** — A high center of gravity makes tankers roll easily. (See 5.1)
 **Q5: B** — Never drive with an open valve or open manhole cover. (See 2.3)
 **Q6: C** — The ABS malfunction lamp is yellow. (See 6.4)
-**Q7: D** — Smooth-bore tanks have the strongest surge. (See 3.3)
+**Q7: D** — Baffles are partial help; they do nothing for the side-to-side wave that rolls a rig. (See 3.2)
 **Q8: A** — X = Tank (N) + Hazmat (H). (See 1.4)
 **Q9: B** — A dense liquid hits the weight limit before the tank fills. (See 4.4)
 **Q10: C** — Slow before the curve, not in it. (See 5.3)
 **Q11: D** — ABS keeps wheels from locking so you can steer while braking. (See 6.3)
 **Q12: A** — Liquids expand when warm, so you leave outage. (See 4.1)
-**Q13: B** — On a slippery road a retarder can make the drive wheels skid. (See 6.2)
-**Q14: C** — A bulkhead is solid and separates compartments; a baffle has holes. (See 3.4)
-**Q15: D** — The whole technique is to be smooth and leave extra room. (See 5.2–5.4)
+**Q13: B** — Retarders come in engine, exhaust, and driveline types. (See 6.2)
+**Q14: C** — Any slick surface — ice, wet paint, oil — lets surge push a stopped truck. (See 3.1)
+**Q15: D** — Brake well in advance; a tanker takes longer to stop and the load keeps pushing. (See 5.4)
 
 \newpage

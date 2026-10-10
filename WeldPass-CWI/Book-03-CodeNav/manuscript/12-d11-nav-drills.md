@@ -36,6 +36,14 @@ was flagged previously in this series.
 Correct-answer spread verified by grep after drafting: A=14, B=14, C=14, D=13
 (D = 23.6%, within the ~25% target). Sequence shuffled by construction (not a rotational
 A-B-C-D cycle); longest same-letter run is 2. Comment stripped at build.
+
+2026-09-24 count-overclaim fix (whole-book: 535 -> 605 unique MCQ items + 65
+flashcards = 670 unique practice items, 0 verbatim duplicate stems, so the cover's
+"600 Practice Items" is now met on unique MCQ items alone). This file: Q24 rewritten (was a verbatim duplicate of Ch 11 Q10); key letter B preserved. New Drill Block 6 (Q56-Q65) appended: Practice-Clause-Set apply-the-value items, 55 -> 65 items. Block 6 letters A=3 B=2 C=2 D=3.
+Every item written in this pass is either a Practice-Clause-Set item (invented content,
+exempt from [VERIFY] per BOOK3-DRAFTING-CONVENTIONS.md) or a navigation-method item
+asserting no real clause, table, figure, annex or edition — so no new [VERIFY] tag was
+created and no real code text or paraphrase was introduced.
 -->
 
 \newpage
@@ -277,12 +285,13 @@ B. Annex B, normative
 C. Annex A, normative [VERIFY]
 D. Annex G, normative
 
-**Q24.** A scenario requires an alternative method for determining preheat, outside the
-standard table lookup. Which annex is the correct target?
-A. Annex A, normative
-B. Annex B, normative [VERIFY]
-C. Annex G, normative
-D. Annex J, informative
+**Q24.** Two annexes both appear, from their titles alone, to touch the subject of the
+scenario in front of the candidate. Under the clock, what resolves which of the two
+actually governs?
+A. Choosing whichever annex is shorter, since a shorter annex is faster to read through
+B. Reading each annex's own stated scope and its normative/informative label, then keeping only the one whose stated scope actually covers the condition described
+C. Choosing whichever annex the index happens to list first under the scenario's key term
+D. Applying both annexes and reporting whichever result is more conservative
 
 **Q25.** A candidate must confirm that a UT unit used on the job was properly qualified
 and calibrated against approved reference blocks. Which annex covers that?
@@ -353,7 +362,7 @@ D. Informative annexes are not part of D1.1 at all
 ### Block 3 Answer key
 
 **Q23: C** — Effective throat on a skewed fillet configuration is covered by the normative Annex A [VERIFY].
-**Q24: B** — Alternative methods for determining preheat are covered by the normative Annex B [VERIFY].
+**Q24: B** — An annex's own stated scope and binding label decide which one governs; similar-sounding titles, annex order, and index position never do.
 **Q25: C** — UT unit qualification and calibration against approved reference blocks is covered by the normative Annex G [VERIFY].
 **Q26: B** — Sample welding forms are provided in the informative Annex J, for reference rather than as a requirement [VERIFY].
 **Q27: A** — PAUT-specific content is addressed in a normative annex, since it is binding rather than reference-only [VERIFY for the exact letter against your edition].
@@ -572,5 +581,107 @@ D. Annex I
 **Q53: A** — (Practice Clause Set) The alternate preheat method is in Annex N, normative — binding, not merely reference.
 **Q54: C** — (Practice Clause Set) Table 4.2 covers preheat, not fillet size; the fillet-size table is the separate Table 5.1, a wrong-table trap inside our own practice structure.
 **Q55: A** — (Practice Clause Set) Section 1 (Scope and General) states what the Practice Clause Set covers before any other lookup applies.
+
+\newpage
+
+## Drill Block 6 — Practice Clause Set, Apply the Value (Q56–Q65)
+
+Block 5 drilled *where* a provision lives in the invented **WeldPass Practice Clause
+Set**. This block drills the half-step that follows: once you have landed on the right
+table or subsection, read the correct cell and apply it to the stated condition. Every
+location and value below comes from the Practice Clause Set chapter later in this book —
+none of it is real AWS D1.1 content, and none of it is a real acceptance limit. Work the
+motion, not the numbers.
+
+**Q56.** (Practice Clause Set) A fabricator is setting up to groove weld a 3/8 in plate
+that the job paperwork identifies as Group II. What minimum preheat does Table 4.2 call
+for?
+A. No preheat beyond the minimum ambient temperature
+B. 175°F (79°C)
+C. 100°F (38°C)
+D. 250°F (121°C)
+
+**Q57.** (Practice Clause Set) A heavy Group I section, 1-1/4 in through the joint, is
+queued for welding on a cold morning. Reading Table 4.2 at that group and thickness, what
+minimum preheat applies?
+A. 175°F (79°C)
+B. 100°F (38°C)
+C. 250°F (121°C)
+D. No preheat beyond the minimum ambient temperature
+
+**Q58.** (Practice Clause Set) An inspector checks a fillet weld whose heavier member
+gauges exactly 1/4 in — a value printed as a row boundary in Table 5.1. What is the
+smallest leg size the table permits?
+A. 3/16 in, because the row reading "over 1/4 in to 1/2 in" takes in 1/4 in itself
+B. 1/4 in, matching the plate thickness
+C. Cannot be determined until the base metal group is known
+D. 1/8 in, because the row reading "1/4 in or less" takes in 1/4 in itself
+
+**Q59.** (Practice Clause Set) A detail drawing calls out a fillet weld between a 1 in
+member and a lighter one. Entering Table 5.1 correctly, what minimum leg size is
+permitted?
+A. 1/4 in
+B. 5/16 in
+C. 3/8 in
+D. 3/16 in
+
+**Q60.** (Practice Clause Set) A completed weld shows a single surface pore measuring
+0.140 in across. Against Table 6.1, what is the correct call?
+A. Reject — the measured pore exceeds the stated maximum individual pore diameter of 1/8 in
+B. Accept — surface porosity is limited only by accumulated length
+C. Accept — 0.140 in is under the stated maximum
+D. Cannot be determined until the plate thickness is known
+
+**Q61.** (Practice Clause Set) A UT technician reports an indication rating of 1.6 in on
+a finished weld in 2 in material. Applying Table 6.2, does the weld pass?
+A. Accept — 1.6 in is within the rating allowed for the thickest row
+B. Cannot be determined until the base metal group is known
+C. Accept — thicknesses over 1-1/2 in are outside Table 6.2's scope
+D. Reject — the thickest row allows a maximum indication rating of 1-1/2 in, which 1.6 in exceeds
+
+**Q62.** (Practice Clause Set) A welder's qualification test weld was recorded at 160 A.
+Per Subsection 4.5, what amperage range does that test qualify?
+A. 160 A only
+B. 136 A to 184 A
+C. 80 A to 320 A
+D. 145 A to 175 A
+
+**Q63.** (Practice Clause Set) A field repair is planned on salvaged material whose group
+nobody can establish; the documented carbon equivalent is only 0.10. Run Annex N's method
+— what minimum preheat does it produce?
+A. 40°F
+B. 25°F
+C. 50°F
+D. 100°F
+
+**Q64.** (Practice Clause Set) A candidate determines preheat by Annex N's alternate
+method rather than by reading Table 4.2. How binding is that result?
+A. Advisory only, because an annex can never carry the same weight as a numbered section
+B. Binding only if the employer's procedure adopts it
+C. Binding only for repairs, never for new construction
+D. Exactly as binding as a value read from Table 4.2, because Annex N is labeled normative
+
+**Q65.** (Practice Clause Set) A scenario describes a groove joint prepared with a
+backing strip and asks whether it matches the Practice Clause Set's prequalified joint
+detail. What is the correct answer?
+A. No — Figure 3.1 shows the only prequalified detail, and it is drawn without backing, welded from both sides
+B. Yes — backing is optional on any prequalified detail
+C. Yes, provided the base metal is Group I
+D. Cannot be determined until the plate thickness is known
+
+\newpage
+
+### Block 6 Answer key
+
+**Q56: C** — (Practice Clause Set) Group II crossed with the "1/2 in or less" thickness column gives 100°F (38°C).
+**Q57: A** — (Practice Clause Set) Group I crossed with the "over 1 in" thickness column gives 175°F (79°C).
+**Q58: D** — (Practice Clause Set) Table 5.1's first row reads "1/4 in or less" and so takes in 1/4 in itself, returning 1/8 in; reading the next row down is the boundary trap here.
+**Q59: B** — (Practice Clause Set) A 1 in thicker part falls in the "over 3/4 in to 1-1/2 in" row, returning 5/16 in.
+**Q60: A** — (Practice Clause Set) Table 6.1 caps an individual surface pore at 1/8 in (0.125 in), and the measured 0.140 in is over that limit.
+**Q61: D** — (Practice Clause Set) A 2 in plate falls in Table 6.2's "over 1-1/2 in" row, whose maximum indication rating is 1-1/2 in; a 1.6 in rating exceeds it.
+**Q62: B** — (Practice Clause Set) Subsection 4.5 states the qualified amperage range as the tested amperage plus or minus 15 percent: 160 A × 0.85 = 136 A, and 160 A × 1.15 = 184 A.
+**Q63: C** — (Practice Clause Set) Annex N's formula gives 400 × 0.10 = 40°F, which is below the stated 50°F floor, so 50°F governs.
+**Q64: D** — (Practice Clause Set) Annex N is labeled normative, so its result binds exactly as a value read from Table 4.2 does — it is a second binding path, not a reference note.
+**Q65: A** — (Practice Clause Set) Figure 3.1 is the single prequalified detail and is drawn as a double-vee joint welded from both sides with no backing required or shown, so a backed joint is not a match.
 
 \newpage

@@ -39,7 +39,7 @@ MUTED = (176, 190, 208)
 
 # ---- KDP geometry (px @ 300 DPI), 6x9 trim, derived from page count ----------
 DPI = 300
-PAGE_COUNT = 118
+PAGE_COUNT = 117
 SPINE_IN = round(PAGE_COUNT * 0.002252, 4)     # white paper: 0.002252 in/page
 BLEED_IN, TRIM_W, TRIM_H = 0.125, 6.0, 9.0
 PANEL_W_IN = TRIM_W + BLEED_IN                  # 6.125 in (one outer bleed edge)

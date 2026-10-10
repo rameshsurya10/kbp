@@ -401,7 +401,7 @@ The CARES Act of 2020 modernized the monograph system, replacing the slow rulema
 
 ## End-of-Part Questions — Part 5
 
-*120 practice questions across all six sections, structured per the locked architecture: 10 quick-recall + 8 application + 2 mixed per section.*
+*126 practice questions: 20 per section across six sections (10 quick-recall + 8 application + 2 mixed), plus a 6-question cross-section mixed review.*
 
 ### Section 5.1 — Controlled Substances Act (20 questions)
 
@@ -414,16 +414,16 @@ D. Schedule IV
 
 **Q2.** Which of the following is a Schedule II controlled substance?
 
-A. Lorazepam
+A. Oxycodone
 B. Codeine + acetaminophen
-C. Oxycodone
+C. Lorazepam
 D. Pregabalin
 
 **Q3.** Which of the following is a Schedule IV controlled substance?
 
 A. Hydrocodone
-B. Buprenorphine
-C. Alprazolam
+B. Alprazolam
+C. Buprenorphine
 D. Pregabalin
 
 **Q4.** What is the maximum number of refills allowed for a Schedule III prescription?
@@ -451,8 +451,8 @@ D. Unlimited within 6 months
 
 A. Never
 B. Only for hospice patients
-C. Only in genuine emergencies, with follow-up written prescription within 7 days
-D. Routinely, like Schedule III prescriptions
+C. Routinely, like Schedule III prescriptions
+D. Only in genuine emergencies, with follow-up written prescription within 7 days
 
 **Q8.** Under CARA 2016, Schedule II partial-fill remainders must be dispensed within how many days of the original prescription date?
 
@@ -464,22 +464,22 @@ D. 90 days
 **Q9.** Under DEA's 2023 EPCS final rule (21 CFR § 1306.27), an unfilled electronic Schedule II prescription may be transferred between EPCS-certified pharmacies how many times?
 
 A. Zero — Schedule II prescriptions can never be transferred under any circumstance
-B. One time only, at the patient's request, with prescriber and DEA-registered transfer protocols followed
-C. Up to five transfers
+B. Up to five transfers
+C. One time only, at the patient's request, with prescriber and DEA-registered transfer protocols followed
 D. Unlimited transfers within 6 months
 
 **Q10.** Which of the following is a Schedule V controlled substance?
 
-A. Methamphetamine
-B. Pregabalin
+A. Pregabalin
+B. Methamphetamine
 C. Methylphenidate
 D. Diazepam
 
 **Q11.** A patient brings in a Schedule II prescription dated 6 months ago. What is the most appropriate action?
 
 A. Fill it normally
-B. Fill it but call the prescriber to verify
-C. Refuse to fill — the prescription is generally considered stale and a new prescription is required
+B. Refuse to fill — the prescription is generally considered stale and a new prescription is required
+C. Fill it but call the prescriber to verify
 D. Fill it for half the quantity
 
 **Q12.** A prescription for hydrocodone-acetaminophen has the DEA number "AB1234563". The technician computes (1+3+5) + 2×(2+4+6) = 9 + 24 = 33. The last digit, 3, matches the 7th digit of the DEA number. What has the technician verified?
@@ -492,16 +492,16 @@ D. The prescription is legitimate and ready to fill
 **Q13.** A patient asks if their hydrocodone-acetaminophen (Schedule II) can be refilled. The pharmacy technician should:
 
 A. Refill it if there are refills written on the prescription
-B. Refill it because Schedule II allows up to 5 refills within 6 months
-C. Inform the patient that Schedule II prescriptions cannot be refilled and a new prescription is needed
+B. Inform the patient that Schedule II prescriptions cannot be refilled and a new prescription is needed
+C. Refill it because Schedule II allows up to 5 refills within 6 months
 D. Transfer the prescription to another pharmacy
 
 **Q14.** A Schedule II controlled substance is being delivered. The receiving area must be:
 
 A. Open to all employees
-B. Locked away in a substantially constructed cabinet or vault
+B. Returned to the wholesaler
 C. Stored in the OTC section
-D. Returned to the wholesaler
+D. Locked away in a substantially constructed cabinet or vault
 
 **Q15.** Under federal law, Schedule II controlled substances may be dispensed:
 
@@ -513,14 +513,14 @@ D. Without a prescription if the buyer signs an age-verification form
 **Q16.** A patient presents a prescription for alprazolam 0.5 mg #60 with 5 refills. The prescription is dated 8 months ago and 3 refills have been used. The pharmacy technician should:
 
 A. Refill it because refills remain
-B. Refuse — the 6-month window for Schedule IV refills has expired; a new prescription is required
-C. Refill it but call the prescriber
+B. Refill it but call the prescriber
+C. Refuse — the 6-month window for Schedule IV refills has expired; a new prescription is required
 D. Refill it for half the quantity
 
 **Q17.** Which of these prescribers commonly holds a DEA number beginning with the letter "M"?
 
-A. Veterinarian
-B. Mid-level practitioner (e.g., nurse practitioner)
+A. Mid-level practitioner (e.g., nurse practitioner)
+B. Veterinarian
 C. Pharmacist
 D. Hospital pharmacist
 
@@ -541,17 +541,17 @@ D. The remaining 30 expires immediately and a new prescription is required
 **Q20.** Loss of a sealed bottle of oxycodone is most likely classified as:
 
 A. Routine inventory variance — no report needed
-B. Significant loss — DEA-106 filed promptly
+B. Damage — file an insurance claim only
 C. Discrepancy — verify count tomorrow
-D. Damage — file an insurance claim only
+D. Significant loss — DEA-106 filed promptly
 
 ### Section 5.2 — DEA procedures (20 questions)
 
 **Q21.** DEA Form 222 is used for:
 
 A. Reporting theft of controlled substances
-B. Ordering Schedule II controlled substances from a wholesaler
-C. Patient counseling documentation
+B. Patient counseling documentation
+C. Ordering Schedule II controlled substances from a wholesaler
 D. Inventory reporting
 
 **Q22.** The electronic equivalent of DEA Form 222 is:
@@ -571,8 +571,8 @@ D. 5 years
 **Q24.** A controlled substance inventory must be conducted:
 
 A. Daily
-B. Weekly
-C. Every 2 years (biennial)
+B. Every 2 years (biennial)
+C. Weekly
 D. Every 5 years
 
 **Q25.** DEA Form 106 is used for:
@@ -592,15 +592,15 @@ D. 30 days
 **Q27.** Schedule III–V controlled substances may be:
 
 A. Stored only in a locked cabinet
-B. Stored separately OR dispersed throughout regular stock
-C. Stored only in the refrigerator
+B. Stored only in the refrigerator
+C. Stored separately OR dispersed throughout regular stock
 D. Stored only in the safe with Schedule II
 
 **Q28.** Which of the following is required on DEA Form 222 (paper version)?
 
 A. Pharmacist's home address
-B. Date of order, supplier name and DEA number, drugs ordered with quantities
-C. Patient name
+B. Patient name
+C. Date of order, supplier name and DEA number, drugs ordered with quantities
 D. Insurance billing information
 
 **Q29.** A pharmacy discovers that 100 tablets of hydrocodone are missing. What is the most appropriate first action?
@@ -620,9 +620,9 @@ D. 5 years
 **Q31.** A pharmacy technician receives a Schedule II shipment. Who must verify the receipt against the original DEA Form 222 or CSOS order?
 
 A. The technician alone, under federal law
-B. The pharmacist (or a designee permitted by state law)
+B. The DEA field office representative
 C. The wholesaler, before delivery is accepted
-D. The DEA field office representative
+D. The pharmacist (or a designee permitted by state law)
 
 **Q32.** Schedule II partial fill remainder must be dispensed at:
 
@@ -633,17 +633,17 @@ D. The prescriber's office
 
 **Q33.** A common-trap scenario: a patient receives a Schedule II partial fill on Day 1 and returns on Day 35 asking for the remainder. The remainder:
 
-A. May be dispensed against the original prescription
-B. Requires a new prescription because more than 30 days have elapsed from the original prescription date
+A. Requires a new prescription because more than 30 days have elapsed from the original prescription date
+B. May be dispensed against the original prescription
 C. May be dispensed for half the remainder
 D. May be transferred to another pharmacy
 
 **Q34.** The biennial inventory of controlled substances must include:
 
 A. Schedule I only
-B. All schedules of controlled substances handled by the pharmacy
+B. Non-controlled drugs only
 C. Schedule V only
-D. Non-controlled drugs only
+D. All schedules of controlled substances handled by the pharmacy
 
 **Q35.** Schedule II partial fills became broadly permitted under which federal law?
 
@@ -655,16 +655,16 @@ D. DSCSA 2013
 **Q36.** A DEA Form 222 has been completed incorrectly. What's the correct action?
 
 A. Erase the error and overwrite
-B. Cross out the error, initial, and complete a new form for the corrected order
-C. Tear up the form and start over without documentation
+B. Tear up the form and start over without documentation
+C. Cross out the error, initial, and complete a new form for the corrected order
 D. Submit the incorrect form
 
 **Q37.** An emergency Schedule II oral prescription is permitted. The pharmacy notifies DEA if:
 
 A. The patient does not return for a refill
-B. The follow-up written prescription does not arrive within 7 days
+B. The prescriber retires
 C. The patient is hospitalized
-D. The prescriber retires
+D. The follow-up written prescription does not arrive within 7 days
 
 **Q38.** A pharmacy receives a shipment that includes 100 oxycodone 5 mg tablets but the packing slip says 90 tablets. The most appropriate action is:
 
@@ -675,15 +675,15 @@ D. Sell the extra 10 tablets
 
 **Q39.** Which of these is true about DEA Form 222?
 
-A. It can be used for ordering Schedule III–V substances
+A. It is specifically for Schedule II substances
 B. It can be used for ordering any prescription drug
-C. It is specifically for Schedule II substances
+C. It can be used for ordering Schedule III–V substances
 D. It is used for HIPAA disclosures
 
 **Q40.** A pharmacy technician suspects a Schedule II prescription is fraudulent. What is the most appropriate action?
 
-A. Fill it and report to authorities afterward
-B. Refuse to fill, document the encounter, retain the prescription (or copy), and inform the pharmacist and DEA per pharmacy policy
+A. Refuse to fill, document the encounter, retain the prescription (or copy), and inform the pharmacist and DEA per pharmacy policy
+B. Fill it and report to authorities afterward
 C. Confront the patient
 D. Tear up the prescription
 
@@ -699,8 +699,8 @@ D. 2020
 **Q42.** The DSCSA requires that every prescription drug sold in the US be tracked using a:
 
 A. Lot number only
-B. Manufacturer name
-C. Standardized Numerical Identifier (SNI) — a unique serial number per package — along with lot number, expiration date, and NDC
+B. Standardized Numerical Identifier (SNI) — a unique serial number per package — along with lot number, expiration date, and NDC
+C. Manufacturer name
 D. Generic drug name
 
 **Q43.** When was the DSCSA interoperable electronic traceability requirement fully enforced?
@@ -720,22 +720,22 @@ D. DEA Form 222
 **Q45.** A package's 2D data matrix barcode under DSCSA encodes:
 
 A. Patient name
-B. Insurance group number
-C. The Product Identifier including SNI, lot number, expiration date, and NDC
+B. The Product Identifier including SNI, lot number, expiration date, and NDC
+C. Insurance group number
 D. Pharmacist license number
 
 **Q46.** "Suspect product" under DSCSA is defined as a drug that:
 
 A. Is more than 6 months old
-B. May be counterfeit, diverted, contaminated, intentionally adulterated, or unfit for distribution — requires verification before dispensing
+B. Is generic
 C. Has been recalled
-D. Is generic
+D. May be counterfeit, diverted, contaminated, intentionally adulterated, or unfit for distribution — requires verification before dispensing
 
 **Q47.** When suspect-product status is confirmed (now "illegitimate"), the pharmacy reports via:
 
-A. DEA Form 106
+A. FDA Form 3911
 B. FDA Form 3500
-C. FDA Form 3911
+C. DEA Form 106
 D. HHS OCR portal
 
 **Q48.** DSCSA records must be retained for:
@@ -762,23 +762,23 @@ D. 6 / 6
 **Q51.** A shipment arrives with a damaged outer container, broken seal, and an unscannable Product Identifier. What is the appropriate first action?
 
 A. Accept and place in regular stock
-B. Quarantine the product, investigate by contacting the previous trading partner, and report if illegitimate via FDA Form 3911
+B. Destroy in the parking lot
 C. Sell to a discount wholesaler
-D. Destroy in the parking lot
+D. Quarantine the product, investigate by contacting the previous trading partner, and report if illegitimate via FDA Form 3911
 
 **Q52.** Which T3 piece is signed by the seller attesting compliance with DSCSA?
 
-A. Transaction Information (TI)
+A. Transaction Statement (TS)
 B. Transaction History (TH)
-C. Transaction Statement (TS)
+C. Transaction Information (TI)
 D. T3 Receipt
 
 **Q53.** Under DSCSA, a pharmacy may receive prescription drugs from:
 
 A. Any vendor offering competitive pricing
-B. Only Authorized Trading Partners — FDA-registered manufacturers, state-licensed wholesalers, FDA-registered repackagers
+B. Online auction sites
 C. Patients reselling their unused medications
-D. Online auction sites
+D. Only Authorized Trading Partners — FDA-registered manufacturers, state-licensed wholesalers, FDA-registered repackagers
 
 **Q54.** The Product Identifier under DSCSA must appear in:
 
@@ -790,15 +790,15 @@ D. QR code only
 **Q55.** The DSCSA was enacted as Title II of which broader 2013 law?
 
 A. The Affordable Care Act
-B. The Drug Quality and Security Act (DQSA)
+B. The Modernization Act
 C. The 21st Century Cures Act
-D. The Modernization Act
+D. The Drug Quality and Security Act (DQSA)
 
 **Q56.** A pharmacy returns expired stock to its wholesaler. Under DSCSA, the return must:
 
 A. Not include any documentation
-B. Include the T3 information so the wholesaler can validate origin
-C. Be accompanied by a DEA Form 222
+B. Be accompanied by a DEA Form 222
+C. Include the T3 information so the wholesaler can validate origin
 D. Be reported to the FDA
 
 **Q57.** DSCSA enforcement at the dispenser (pharmacy) level for receiving and quarantining suspect product was a key milestone in:
@@ -811,21 +811,21 @@ D. 2030
 **Q58.** Which of the following best describes a "Standardized Numerical Identifier" (SNI)?
 
 A. The drug's generic name
-B. A unique serial number per individual saleable unit
+B. The pharmacy's NDC code
 C. The manufacturer's batch ID
-D. The pharmacy's NDC code
+D. A unique serial number per individual saleable unit
 
 **Q59.** Why was DSCSA added to the PTCE outline in January 2026?
 
-A. It became operationally mature after November 2023 full-enforcement
+A. It replaced the CSA
 B. PTCB always adds new federal acts
-C. It replaced the CSA
+C. It became operationally mature after November 2023 full-enforcement
 D. It is now the leading cause of drug recalls
 
 **Q60.** Counterfeit drugs detected in the US prescription supply chain pre-DSCSA were estimated to have caused harm at the patient level. DSCSA's primary purpose is to:
 
-A. Reduce drug prices
-B. Provide an interoperable, package-level traceability mechanism that allows participants in the supply chain to detect and quarantine illegitimate product before it reaches the patient
+A. Provide an interoperable, package-level traceability mechanism that allows participants in the supply chain to detect and quarantine illegitimate product before it reaches the patient
+B. Reduce drug prices
 C. Set minimum drug prices
 D. Replace the CSA
 
@@ -854,38 +854,38 @@ D. Class IV
 
 **Q64.** Most drug recalls are initiated by:
 
-A. The FDA mandatorily
-B. The manufacturer voluntarily (often after FDA notification of concerns)
+A. The manufacturer voluntarily (often after FDA notification of concerns)
+B. The FDA mandatorily
 C. The state board of pharmacy
 D. The DEA
 
 **Q65.** Which of the following statements about FDA recall authority for human prescription drugs is correct?
 
 A. FDA holds general mandatory recall authority under FFDCA Section 506C
-B. FDA holds general mandatory recall authority under 21 CFR Part 7
-C. FDA does not hold general mandatory recall authority for human prescription drugs; recalls remain technically voluntary, though FDA may pursue seizure or injunction if a firm refuses
+B. FDA does not hold general mandatory recall authority for human prescription drugs; recalls remain technically voluntary, though FDA may pursue seizure or injunction if a firm refuses
+C. FDA holds general mandatory recall authority under 21 CFR Part 7
 D. FDA holds mandatory recall authority for all drugs except controlled substances
 
 **Q66.** Pharmacy technicians do not typically file MedWatch reports themselves; however, they should know that the form for healthcare-professional voluntary reporting is:
 
-A. FDA Form 3500
+A. DEA Form 106
 B. FDA Form 3500A
 C. FDA Form 3911
-D. DEA Form 106
+D. FDA Form 3500
 
 **Q67.** The form for DSCSA suspect-product reporting is:
 
 A. FDA Form 3500
 B. FDA Form 3500A
-C. FDA Form 3911
-D. DEA Form 106
+C. DEA Form 106
+D. FDA Form 3911
 
 **Q68.** A pharmacy receives a Class I recall notice. The first action should be to:
 
 A. Continue dispensing until current stock is depleted
-B. Identify affected stock by NDC and lot number, pull from saleable inventory immediately, quarantine in a clearly labeled container
+B. Issue a refund to all patients
 C. Wait for FDA to send pickup personnel
-D. Issue a refund to all patients
+D. Identify affected stock by NDC and lot number, pull from saleable inventory immediately, quarantine in a clearly labeled container
 
 **Q69.** Which of these is true about a Class III recall?
 
@@ -897,9 +897,9 @@ D. Class III applies only to controlled substances
 **Q70.** A "reverse distributor" in the recall context is:
 
 A. The original manufacturer
-B. An FDA-registered firm that handles returns of recalled product from pharmacies back to the manufacturer
+B. The pharmacist-in-charge
 C. A wholesale distributor
-D. The pharmacist-in-charge
+D. An FDA-registered firm that handles returns of recalled product from pharmacies back to the manufacturer
 
 **Q71.** When a recall notice arrives, three pieces of information identify affected stock:
 
@@ -911,49 +911,49 @@ D. Prescriber DEA, NDC, refill count
 **Q72.** A patient calls to ask about a recall. The pharmacist or pharmacy technician should:
 
 A. Refuse to discuss the recall
-B. Provide accurate, recall-notice-based information about what stock is affected and what the patient should do — following pharmacy policy
+B. Tell the patient the recall is not their concern
 C. Direct the patient to call FDA
-D. Tell the patient the recall is not their concern
+D. Provide accurate, recall-notice-based information about what stock is affected and what the patient should do — following pharmacy policy
 
 **Q73.** A Class I recall is associated with:
 
 A. Subpotent drug
-B. Mislabeled drug with allergen present that could cause serious adverse reaction
+B. Minor labeling typo
 C. Container defect not affecting product safety
-D. Minor labeling typo
+D. Mislabeled drug with allergen present that could cause serious adverse reaction
 
 **Q74.** A Class II recall is most associated with:
 
 A. Counterfeit injectable contaminated with bacteria
-B. Subpotent or superpotent oral drug — adverse health consequences possible but generally reversible
+B. Container size discrepancy
 C. Minor labeling typo
-D. Container size discrepancy
+D. Subpotent or superpotent oral drug — adverse health consequences possible but generally reversible
 
 **Q75.** When stock is pulled for recall, it is most often:
 
-A. Returned to the original manufacturer directly by the pharmacy
-B. Sent to a reverse distributor or returned per the manufacturer's recall instructions
+A. Sent to a reverse distributor or returned per the manufacturer's recall instructions
+B. Returned to the original manufacturer directly by the pharmacy
 C. Destroyed on-site without record
 D. Put back in inventory
 
 **Q76.** Patient notification for a Class I recall is:
 
 A. Optional in all cases
-B. Generally required and documented per the recall notice's instructions
-C. Performed only by mail
+B. Performed only by mail
+C. Generally required and documented per the recall notice's instructions
 D. Performed only by the prescriber
 
 **Q77.** A common-trap scenario: the recall notice includes BOTH a manufacturer return address AND a reverse-distributor contact. The pharmacy should:
 
-A. Ignore the reverse-distributor contact
+A. Follow the recall notice's specific routing instructions — most often shipping to the reverse distributor as designated
 B. Send the product to whichever is closer
-C. Follow the recall notice's specific routing instructions — most often shipping to the reverse distributor as designated
+C. Ignore the reverse-distributor contact
 D. Hold the product indefinitely
 
 **Q78.** A pharmacist receives a drug-quality complaint from a patient. The pharmacist may report to FDA via:
 
-A. DEA Form 222
-B. MedWatch (FDA Form 3500 for healthcare professional voluntary reporting)
+A. MedWatch (FDA Form 3500 for healthcare professional voluntary reporting)
+B. DEA Form 222
 C. CSOS
 D. DSCSA T3
 
@@ -983,22 +983,22 @@ D. 2010
 **Q82.** Which of the following is one of the 18 identifiers that classify health information as PHI?
 
 A. Generic name of a prescribed medication
-B. Patient address (street, city, ZIP)
+B. Pharmacy hours
 C. Drug class
-D. Pharmacy hours
+D. Patient address (street, city, ZIP)
 
 **Q83.** The "Minimum Necessary" standard requires that PHI use, disclosure, or request be limited to:
 
-A. The minimum needed to accomplish the purpose
+A. Whatever the prescriber requests
 B. The maximum available
 C. Whatever the patient consents to in writing
-D. Whatever the prescriber requests
+D. The minimum needed to accomplish the purpose
 
 **Q84.** PHI may be disclosed without patient authorization for:
 
-A. Marketing
+A. Treatment, Payment, or Healthcare Operations (TPO)
 B. Research
-C. Treatment, Payment, or Healthcare Operations (TPO)
+C. Marketing
 D. Personal interest
 
 **Q85.** Under HIPAA, patients have the right to access their own PHI within:
@@ -1011,23 +1011,23 @@ D. 90 days
 **Q86.** A breach of PHI affecting more than 500 individuals in a state requires notification to:
 
 A. The patient only
-B. The patient, HHS, and prominent media outlets in the state — within 60 days of discovery
-C. The patient and HHS only
+B. The patient and HHS only
+C. The patient, HHS, and prominent media outlets in the state — within 60 days of discovery
 D. The pharmacist's spouse
 
 **Q87.** A patient's son calls the pharmacy asking what medications his mother is on. The technician should:
 
 A. Provide all information
-B. Confirm only public information
-C. Without prior patient authorization, deny the request unless the son is the patient's personal representative under HIPAA (e.g., legal guardian); follow pharmacy policy
+B. Without prior patient authorization, deny the request unless the son is the patient's personal representative under HIPAA (e.g., legal guardian); follow pharmacy policy
+C. Confirm only public information
 D. Provide the information only if the son works in healthcare
 
 **Q88.** Which is generally NOT PHI?
 
 A. Patient SSN
 B. Patient ZIP code combined with date of birth
-C. Generic name of a medication, with no patient identifier attached
-D. Patient's medication list
+C. Patient's medication list
+D. Generic name of a medication, with no patient identifier attached
 
 **Q89.** A pharmacy fax containing PHI is sent to the wrong number. This is:
 
@@ -1059,10 +1059,10 @@ D. Tell the patient to call instead
 
 **Q93.** The HIPAA Privacy Rule applies to:
 
-A. Covered entities (healthcare providers, health plans, healthcare clearinghouses) and their business associates
+A. Pharmacy employees only
 B. All employees of any company
 C. Federal employees only
-D. Pharmacy employees only
+D. Covered entities (healthcare providers, health plans, healthcare clearinghouses) and their business associates
 
 **Q94.** ePHI is:
 
@@ -1074,8 +1074,8 @@ D. PHI on paper
 **Q95.** When PHI is de-identified (all 18 identifiers removed), it:
 
 A. Remains PHI under all circumstances
-B. Is no longer PHI and may be used without HIPAA authorization
-C. Must still be retained for 7 years
+B. Must still be retained for 7 years
+C. Is no longer PHI and may be used without HIPAA authorization
 D. Becomes Schedule II controlled information
 
 **Q96.** A patient may file a HIPAA complaint with:
@@ -1088,46 +1088,46 @@ D. Only the prescriber
 **Q97.** "Minimum Necessary" does NOT apply to disclosures:
 
 A. To the patient about their own PHI
-B. For treatment between healthcare providers
-C. For payment
+B. For payment
+C. For treatment between healthcare providers
 D. For healthcare operations
 
 **Q98.** A pharmacy technician finds a printout of a patient's PHI on a public hallway. The most appropriate action is:
 
 A. Discard in any nearby trash
-B. Bring the document to the pharmacist immediately for proper secure disposal and breach assessment
+B. Take it home for safekeeping
 C. Ignore it
-D. Take it home for safekeeping
+D. Bring the document to the pharmacist immediately for proper secure disposal and breach assessment
 
 **Q99.** The HIPAA Security Rule specifically addresses:
 
-A. PHI stored or transmitted electronically (ePHI)
+A. Drug labeling
 B. PHI on paper only
 C. Pharmacy facility security
-D. Drug labeling
+D. PHI stored or transmitted electronically (ePHI)
 
 **Q100.** A common-trap scenario: a pharmacy demographic report says "12 patients born in 1965 had prescriptions filled last week in ZIP code 90210." This is:
 
 A. Not PHI because no name is attached
-B. PHI because the combination of ZIP, birth year, and small group becomes individually identifiable
+B. Required by HIPAA to be published
 C. Public information
-D. Required by HIPAA to be published
+D. PHI because the combination of ZIP, birth year, and small group becomes individually identifiable
 
 ### Section 5.6 — OBRA '90, FDCA, REMS (20 questions)
 
 **Q101.** OBRA '90 requires the pharmacist to:
 
-A. Refuse to dispense to uninsured patients
-B. Conduct prospective drug utilization review AND offer to counsel Medicaid patients (broadly extended by states to all patients)
+A. Conduct prospective drug utilization review AND offer to counsel Medicaid patients (broadly extended by states to all patients)
+B. Refuse to dispense to uninsured patients
 C. Dispense generics only
 D. Report all prescriptions to a federal registry
 
-**Q102.** Patient counseling under OBRA '90 must be:
+**Q102.** Prospective DUR under OBRA '90 screens for therapeutic duplication, drug-disease contraindications, drug-drug interactions, incorrect dosage, drug-allergy interactions, and:
 
-A. Offered, not mandated
-B. Refused
-C. Provided only on first fills
-D. Provided only by physicians
+A. Clinical abuse or misuse
+B. Insurance eligibility
+C. Prescriber licensure status
+D. Generic substitution rules
 
 **Q103.** Which of these established the modern generic-drug approval pathway (ANDA)?
 
@@ -1152,16 +1152,16 @@ D. FDAMA 1997
 
 **Q106.** Which of the following requires the dispensing pharmacy to verify patient enrollment in a registry?
 
-A. CSA
+A. REMS (Risk Evaluation and Mitigation Strategies) for certain drugs (e.g., clozapine, isotretinoin)
 B. HIPAA
-C. REMS (Risk Evaluation and Mitigation Strategies) for certain drugs (e.g., clozapine, isotretinoin)
+C. CSA
 D. DSCSA
 
 **Q107.** A medication guide is required to be given to the patient with each dispense under:
 
 A. CSA
-B. HIPAA
-C. FDA REMS requirements for certain drugs
+B. FDA REMS requirements for certain drugs
+C. HIPAA
 D. DSCSA
 
 **Q108.** Which of the following is an example of a drug with a current restricted distribution REMS program (as of 2026)?
@@ -1174,9 +1174,9 @@ D. Metformin
 **Q109.** What is iPLEDGE associated with?
 
 A. Anticoagulant management
-B. Isotretinoin REMS (acne medication with significant teratogenicity risk)
+B. Vaccine scheduling
 C. Diabetes management
-D. Vaccine scheduling
+D. Isotretinoin REMS (acne medication with significant teratogenicity risk)
 
 **Q110.** The original Federal Food, Drug, and Cosmetic Act was enacted in:
 
@@ -1188,21 +1188,21 @@ D. 1996
 **Q111.** Patient counseling under OBRA '90 includes:
 
 A. Only generic substitution
-B. Name and description of the medication, dosage form and route, special directions, common side effects, self-monitoring, proper storage, refill information, and missed-dose instructions
+B. Insurance information
 C. Only price information
-D. Insurance information
+D. Name and description of the medication, dosage form and route, special directions, common side effects, self-monitoring, proper storage, refill information, and missed-dose instructions
 
 **Q112.** "Rx-to-OTC switch" of omeprazole 20 mg:
 
 A. Reclassified ALL omeprazole as OTC
-B. Reclassified only the 20 mg strength for short-duration heartburn — higher strengths and longer use remain prescription-only
-C. Reclassified all PPIs as OTC
+B. Reclassified all PPIs as OTC
+C. Reclassified only the 20 mg strength for short-duration heartburn — higher strengths and longer use remain prescription-only
 D. Was reversed by FDA
 
 **Q113.** PDUFA (Prescription Drug User Fee Act) of 1992:
 
-A. Created REMS
-B. Established industry user fees to fund and accelerate FDA review of drug applications
+A. Established industry user fees to fund and accelerate FDA review of drug applications
+B. Created REMS
 C. Created the DEA
 D. Established the OTC monograph system
 
@@ -1229,16 +1229,16 @@ D. Done only by the technician
 
 **Q117.** The CARES Act 2020 modernized:
 
-A. The DEA
-B. The OTC Drug Monograph system, including user fees
+A. The OTC Drug Monograph system, including user fees
+B. The DEA
 C. HIPAA
 D. The CSA
 
 **Q118.** A current 2026 REMS program requires the patient to enroll, the prescriber to complete certification, and a pregnancy test to be documented before each dispense. This is most likely:
 
 A. Acetaminophen REMS
-B. Isotretinoin (iPLEDGE) REMS
-C. Lisinopril REMS
+B. Lisinopril REMS
+C. Isotretinoin (iPLEDGE) REMS
 D. Loratadine REMS
 
 **Q119.** Hatch-Waxman 1984 is best known for:
@@ -1251,133 +1251,184 @@ D. Establishing the CSA
 **Q120.** A common-trap scenario: omeprazole 20 mg is OTC, but omeprazole 40 mg is Rx. This is because:
 
 A. The chemical entity is different
-B. Strength and indication, not the chemical entity, determine Rx-vs-OTC status under the Rx-to-OTC switch framework
+B. HIPAA requires it
 C. The DEA scheduled 40 mg
-D. HIPAA requires it
+D. Strength and indication, not the chemical entity, determine Rx-vs-OTC status under the Rx-to-OTC switch framework
+
+
+### Mixed Review — Cross-Section Federal Requirements (6 questions)
+
+**Q121.** In a DEA number, the letter M in the first position identifies:
+
+A. A hospital
+B. A mid-level practitioner
+C. A manufacturer
+D. A military prescriber
+
+**Q122.** Where a state permits the OTC sale of a Schedule V codeine cough preparation, federal rule requires the buyer to be at least:
+
+A. 16 years old
+B. 18 years old
+C. 21 years old
+D. 25 years old
+
+**Q123.** An emergency oral Schedule II prescription that is partially filled must have its remainder dispensed within:
+
+A. 24 hours
+B. 72 hours of the emergency dispense
+C. 7 days
+D. 30 days
+
+**Q124.** Which T3 element is the seller's signed attestation that the product was handled in compliance with DSCSA?
+
+A. Transaction Information
+B. Transaction History
+C. Transaction Statement
+D. Transaction Identifier
+
+**Q125.** Section 506C of the FFDCA (21 U.S.C. § 356c) requires manufacturers to notify FDA of:
+
+A. A permanent discontinuance or production interruption of certain critical drugs
+B. A drug recall
+C. A REMS modification
+D. A labeling change
+
+**Q126.** Under the OTC drug monograph system, a product whose active ingredients, strengths, and labeling conform to an applicable monograph may be marketed:
+
+A. Without separate FDA approval
+B. Only after a new drug application is approved
+C. Only under a REMS
+D. Only by prescription
 
 \newpage
 
 ### Part 5 — Answer Key
 
 **Q1: A** — Schedule I substances have no currently accepted medical use at the federal level (e.g., heroin, LSD, federally-scheduled marijuana). (See 5.1)
-**Q2: C** — Oxycodone is Schedule II. Lorazepam is IV; codeine combination is III; pregabalin is V. (See 5.1)
-**Q3: C** — Alprazolam is Schedule IV. Hydrocodone is II; buprenorphine is III; pregabalin is V. (See 5.1)
+**Q2: A** — Oxycodone is Schedule II. Lorazepam is IV; codeine combination is III; pregabalin is V. (See 5.1)
+**Q3: B** — Alprazolam is Schedule IV. Hydrocodone is II; buprenorphine is III; pregabalin is V. (See 5.1)
 **Q4: C** — Schedule III–V permits up to 5 refills within 6 months of original issue. (See 5.1)
 **Q5: C** — 6 months from the original date of issue. (See 5.1)
 **Q6: A** — Schedule II prescriptions cannot be refilled — zero refills. (See 5.1)
-**Q7: C** — Schedule II oral prescriptions allowed only in genuine emergency with written follow-up within 7 days. (See 5.1)
+**Q7: D** — Schedule II oral prescriptions allowed only in genuine emergency with written follow-up within 7 days. (See 5.1)
 **Q8: C** — 30 days from the original prescription date. (See 5.1, also 5.2)
-**Q9: B** — Per 21 CFR § 1306.27 (DEA Final Rule effective 2023), an unfilled electronic Schedule II prescription may be transferred one time only between EPCS-certified pharmacies at the patient's request. Option A is the older rule that applied before the 2023 final rule and still applies to paper Schedule II prescriptions. (See 5.1)
-**Q10: B** — Pregabalin is Schedule V. (See 5.1)
-**Q11: C** — A Schedule II prescription 6 months old is generally stale; a new prescription is required (state rules may apply stricter rules). (See 5.1)
+**Q9: C** — Per 21 CFR § 1306.27 (DEA Final Rule effective 2023), an unfilled electronic Schedule II prescription may be transferred one time only between EPCS-certified pharmacies at the patient's request. Option A is the older rule that applied before the 2023 final rule and still applies to paper Schedule II prescriptions. (See 5.1)
+**Q10: A** — Pregabalin is Schedule V. (See 5.1)
+**Q11: B** — A Schedule II prescription 6 months old is generally stale; a new prescription is required (state rules may apply stricter rules). (See 5.1)
 **Q12: A** — The DEA checksum verifies only mathematical internal consistency of the number. Active registration status (B), authorization to prescribe at the location (C), and prescription legitimacy as a whole (D) all require additional verification — typically against the DEA registration database via pharmacy software. A valid checksum on a forged prescription does not make it legitimate. (See 5.1)
-**Q13: C** — Schedule II prescriptions cannot be refilled; a new prescription is required. (See 5.1)
-**Q14: B** — Schedule II inventory must be locked in a substantially constructed cabinet/vault. (See 5.1)
+**Q13: B** — Schedule II prescriptions cannot be refilled; a new prescription is required. (See 5.1)
+**Q14: D** — Schedule II inventory must be locked in a substantially constructed cabinet/vault. (See 5.1)
 **Q15: B** — Schedule II substances may not be sold over the counter under federal law in any state. A valid Schedule II prescription is required for every dispense. Logbook OTC sales are permitted only for certain Schedule V substances (e.g., low-strength codeine cough syrups) in states whose pharmacy practice acts allow it. (See 5.1)
-**Q16: B** — Schedule IV refills must be within 6 months of original issue; 8 months means a new prescription is needed. (See 5.1)
-**Q17: B** — "M" DEA registrant letter typically indicates Mid-level Practitioner (e.g., NP, PA). (See 5.1)
+**Q16: C** — Schedule IV refills must be within 6 months of original issue; 8 months means a new prescription is needed. (See 5.1)
+**Q17: A** — "M" DEA registrant letter typically indicates Mid-level Practitioner (e.g., NP, PA). (See 5.1)
 **Q18: D** — 21st Century Cures Act enabled e-prescribing of controlled substances. (See 5.1)
 **Q19: B** — Partial fill remainder must be filled at the same pharmacy within 30 days of the original prescription date. (See 5.1, 5.2)
-**Q20: B** — Loss of a sealed bottle is generally a significant loss → DEA-106 filed promptly. (See 5.2)
-**Q21: B** — Form 222 orders Schedule II from a wholesaler. (See 5.2)
+**Q20: D** — Loss of a sealed bottle is generally a significant loss → DEA-106 filed promptly. (See 5.2)
+**Q21: C** — Form 222 orders Schedule II from a wholesaler. (See 5.2)
 **Q22: A** — CSOS is the electronic equivalent of Form 222. (See 5.2)
 **Q23: C** — DEA Form 222 retained for 2 years. (See 5.2)
-**Q24: C** — Biennial controlled substance inventory (every 2 years). Some states require annual. (See 5.2)
+**Q24: B** — Biennial controlled substance inventory (every 2 years). Some states require annual. (See 5.2)
 **Q25: B** — DEA-106 is for theft or significant loss. (See 5.2)
 **Q26: B** — Emergency Schedule II oral prescription requires written follow-up within 7 days. (See 5.2)
-**Q27: B** — Schedule III–V may be stored separately OR dispersed throughout regular stock. (See 5.2)
-**Q28: B** — Form 222 requires date, supplier name and DEA, drugs ordered with quantities. (See 5.2)
+**Q27: C** — Schedule III–V may be stored separately OR dispersed throughout regular stock. (See 5.2)
+**Q28: C** — Form 222 requires date, supplier name and DEA, drugs ordered with quantities. (See 5.2)
 **Q29: B** — Conduct investigation, notify PIC, file DEA-106 promptly. (See 5.2)
 **Q30: C** — Inventory records retained for 2 years. (See 5.2)
-**Q31: B** — Federal regulations require the pharmacist (or a designee permitted by state law) to verify the Schedule II receipt against the original DEA Form 222 or CSOS order. The technician may participate in receiving and physical verification, but the pharmacist holds the accountability. Options A, C, and D each misplace the verification responsibility. (See 5.2)
+**Q31: D** — Federal regulations require the pharmacist (or a designee permitted by state law) to verify the Schedule II receipt against the original DEA Form 222 or CSOS order. The technician may participate in receiving and physical verification, but the pharmacist holds the accountability. Options A, C, and D each misplace the verification responsibility. (See 5.2)
 **Q32: C** — Same pharmacy as original, within 30 days of original prescription date. (See 5.2)
-**Q33: B** — More than 30 days elapsed → new prescription required. (See 5.2)
-**Q34: B** — Biennial inventory covers all schedules handled. (See 5.2)
+**Q33: A** — More than 30 days elapsed → new prescription required. (See 5.2)
+**Q34: D** — Biennial inventory covers all schedules handled. (See 5.2)
 **Q35: C** — CARA 2016 broadly permitted Schedule II partial fills. (See 5.2)
-**Q36: B** — Cross out, initial, and complete a new form for the corrected order; retain original. (See 5.2)
-**Q37: B** — DEA notified if written follow-up does not arrive within 7 days. (See 5.2)
+**Q36: C** — Cross out, initial, and complete a new form for the corrected order; retain original. (See 5.2)
+**Q37: D** — DEA notified if written follow-up does not arrive within 7 days. (See 5.2)
 **Q38: B** — Discrepancy: notify PIC and wholesaler; quarantine; document. (See 5.2)
-**Q39: C** — Form 222 is for Schedule II only. (See 5.2)
-**Q40: B** — Refuse, document, retain copy of prescription, inform pharmacist and follow pharmacy policy for DEA notification. (See 5.2)
+**Q39: A** — Form 222 is for Schedule II only. (See 5.2)
+**Q40: A** — Refuse, document, retain copy of prescription, inform pharmacist and follow pharmacy policy for DEA notification. (See 5.2)
 **Q41: C** — DSCSA enacted 2013 (Title II of the Drug Quality and Security Act). (See 5.3)
-**Q42: C** — SNI + lot + expiration + NDC = the Product Identifier. (See 5.3)
+**Q42: B** — SNI + lot + expiration + NDC = the Product Identifier. (See 5.3)
 **Q43: C** — November 2023 was the operational deadline for interoperable electronic traceability. (See 5.3)
 **Q44: B** — Transaction Information, Transaction History, Transaction Statement — the T3. (See 5.3)
-**Q45: C** — The 2D data matrix encodes the Product Identifier. (See 5.3)
-**Q46: B** — Suspect product = potentially counterfeit, diverted, contaminated, adulterated, or unfit. Requires verification. (See 5.3)
-**Q47: C** — FDA Form 3911 for illegitimate product. (See 5.3, 5.4)
+**Q45: B** — The 2D data matrix encodes the Product Identifier. (See 5.3)
+**Q46: D** — Suspect product = potentially counterfeit, diverted, contaminated, adulterated, or unfit. Requires verification. (See 5.3)
+**Q47: A** — FDA Form 3911 for illegitimate product. (See 5.3, 5.4)
 **Q48: C** — DSCSA records retained 6 years. (See 5.3)
 **Q49: D** — All three: FDA-registered manufacturers, state-licensed wholesalers, FDA-registered repackagers. (See 5.3)
 **Q50: B** — DSCSA = 6 years; DEA controlled-substance records = 2 years. (See 5.3)
-**Q51: B** — Quarantine, investigate with prior trading partner, report via Form 3911 if illegitimate. (See 5.3)
-**Q52: C** — Transaction Statement is the signed attestation. (See 5.3)
-**Q53: B** — Only Authorized Trading Partners. (See 5.3)
+**Q51: D** — Quarantine, investigate with prior trading partner, report via Form 3911 if illegitimate. (See 5.3)
+**Q52: A** — Transaction Statement is the signed attestation. (See 5.3)
+**Q53: D** — Only Authorized Trading Partners. (See 5.3)
 **Q54: C** — Both human-readable and machine-readable (2D data matrix) forms. (See 5.3)
-**Q55: B** — Drug Quality and Security Act (DQSA). (See 5.3)
-**Q56: B** — Returns must include T3 information. (See 5.3)
+**Q55: D** — Drug Quality and Security Act (DQSA). (See 5.3)
+**Q56: C** — Returns must include T3 information. (See 5.3)
 **Q57: C** — 2023 is the operational milestone. (See 5.3)
-**Q58: B** — SNI = unique serial number per saleable unit. (See 5.3)
-**Q59: A** — DSCSA became operationally mature post-November 2023; PTCB added to 2026 outline. (See 5.3, also 1.2)
-**Q60: B** — DSCSA's primary purpose is package-level traceability to detect/quarantine illegitimate product. (See 5.3)
+**Q58: D** — SNI = unique serial number per saleable unit. (See 5.3)
+**Q59: C** — DSCSA became operationally mature post-November 2023; PTCB added to 2026 outline. (See 5.3, also 1.2)
+**Q60: A** — DSCSA's primary purpose is package-level traceability to detect/quarantine illegitimate product. (See 5.3)
 **Q61: A** — Class I = reasonable probability of serious adverse health consequences or death. (See 5.4)
 **Q62: B** — Class II = temporary or medically reversible. (See 5.4)
 **Q63: C** — Class III = not likely to cause adverse health consequences. (See 5.4)
-**Q64: B** — Most recalls are voluntary, often initiated after FDA notification of concerns. (See 5.4)
-**Q65: C** — FDA does not hold general mandatory recall authority for human prescription drugs; recalls are governed by 21 CFR Part 7 and remain technically voluntary. FDA can request a recall and pursue seizure or injunction if a firm refuses. Section 506C (21 U.S.C. § 356c) is the manufacturer-discontinuance notification statute, not a recall authority. Mandatory recall authority does exist for medical devices, biologics, food, infant formula, and tobacco products under separate statutes. (See 5.4)
-**Q66: A** — FDA Form 3500 for healthcare-professional voluntary MedWatch reporting. (See 5.4)
-**Q67: C** — FDA Form 3911 for DSCSA suspect-product reporting. (See 5.4)
-**Q68: B** — Identify by NDC + lot, pull from saleable inventory immediately, quarantine. (See 5.4)
+**Q64: A** — Most recalls are voluntary, often initiated after FDA notification of concerns. (See 5.4)
+**Q65: B** — FDA does not hold general mandatory recall authority for human prescription drugs; recalls are governed by 21 CFR Part 7 and remain technically voluntary. FDA can request a recall and pursue seizure or injunction if a firm refuses. Section 506C (21 U.S.C. § 356c) is the manufacturer-discontinuance notification statute, not a recall authority. Mandatory recall authority does exist for medical devices, biologics, food, infant formula, and tobacco products under separate statutes. (See 5.4)
+**Q66: D** — FDA Form 3500 for healthcare-professional voluntary MedWatch reporting. (See 5.4)
+**Q67: D** — FDA Form 3911 for DSCSA suspect-product reporting. (See 5.4)
+**Q68: D** — Identify by NDC + lot, pull from saleable inventory immediately, quarantine. (See 5.4)
 **Q69: B** — Class III generally requires stock removal but not patient notification. (See 5.4)
-**Q70: B** — Reverse distributor handles returns of recalled product from pharmacies. (See 5.4)
+**Q70: D** — Reverse distributor handles returns of recalled product from pharmacies. (See 5.4)
 **Q71: A** — Affected stock identified by NDC + lot + expiration. (See 5.4)
-**Q72: B** — Provide accurate recall-notice-based information per pharmacy policy. (See 5.4)
-**Q73: B** — Mislabeled drug with undeclared allergen is a Class I scenario. (See 5.4)
-**Q74: B** — Subpotent or superpotent oral drug — reversible consequences. (See 5.4)
-**Q75: B** — Pulled stock sent to reverse distributor or returned per manufacturer's recall instructions. (See 5.4)
-**Q76: B** — Class I patient notification is generally required and documented. (See 5.4)
-**Q77: C** — Follow the recall notice's specific routing instructions (usually reverse distributor). (See 5.4)
-**Q78: B** — MedWatch (FDA Form 3500). (See 5.4)
+**Q72: D** — Provide accurate recall-notice-based information per pharmacy policy. (See 5.4)
+**Q73: D** — Mislabeled drug with undeclared allergen is a Class I scenario. (See 5.4)
+**Q74: D** — Subpotent or superpotent oral drug — reversible consequences. (See 5.4)
+**Q75: A** — Pulled stock sent to reverse distributor or returned per manufacturer's recall instructions. (See 5.4)
+**Q76: C** — Class I patient notification is generally required and documented. (See 5.4)
+**Q77: A** — Follow the recall notice's specific routing instructions (usually reverse distributor). (See 5.4)
+**Q78: A** — MedWatch (FDA Form 3500). (See 5.4)
 **Q79: B** — Classes reflect health-risk severity. (See 5.4)
 **Q80: B** — Class I recalls: same-day stock removal and rapid patient notification per recall instructions. (See 5.4)
 **Q81: B** — HIPAA enacted 1996. (See 5.5)
-**Q82: B** — Patient address (street, city, ZIP) is one of the 18 identifiers. (See 5.5)
-**Q83: A** — Minimum Necessary = limit to what's needed for the purpose. (See 5.5)
-**Q84: C** — TPO (Treatment, Payment, Healthcare Operations) does not require authorization. (See 5.5)
+**Q82: D** — Patient address (street, city, ZIP) is one of the 18 identifiers. (See 5.5)
+**Q83: D** — Minimum Necessary = limit to what's needed for the purpose. (See 5.5)
+**Q84: A** — TPO (Treatment, Payment, Healthcare Operations) does not require authorization. (See 5.5)
 **Q85: C** — 30 days, with one 30-day extension permitted. (See 5.5)
-**Q86: B** — More than 500 individuals in a state: patient + HHS + prominent media outlets, within 60 days. (See 5.5)
-**Q87: C** — Deny without prior authorization or personal-representative status; follow pharmacy policy. (See 5.5)
-**Q88: C** — A generic name alone, with no patient identifier, is not PHI. (See 5.5)
+**Q86: C** — More than 500 individuals in a state: patient + HHS + prominent media outlets, within 60 days. (See 5.5)
+**Q87: B** — Deny without prior authorization or personal-representative status; follow pharmacy policy. (See 5.5)
+**Q88: D** — A generic name alone, with no patient identifier, is not PHI. (See 5.5)
 **Q89: B** — Misdirected fax is a potential breach requiring breach assessment under HIPAA. (See 5.5)
 **Q90: B** — Refuse — disclosing PHI without authorization violates HIPAA. (See 5.5)
 **Q91: D** — Per HHS Final Rule at 90 FR 24850 (June 12, 2025), codified at 45 CFR § 102.3, the per-violation maximum and annual cap for willful neglect not corrected within 30 days is $2,134,831 for 2025. (HHS publishes inflation-adjusted figures annually.) (See 5.5)
 **Q92: B** — Honor the request for confidential communications under HIPAA. (See 5.5)
-**Q93: A** — Covered entities + business associates. (See 5.5)
+**Q93: D** — Covered entities + business associates. (See 5.5)
 **Q94: A** — ePHI = PHI in electronic form. (See 5.5)
-**Q95: B** — Properly de-identified information is no longer PHI. (See 5.5)
+**Q95: C** — Properly de-identified information is no longer PHI. (See 5.5)
 **Q96: C** — Patient may complain to covered entity, OCR/HHS, or both. (See 5.5)
-**Q97: B** — Minimum Necessary does not apply to provider-to-provider treatment disclosures. (See 5.5)
-**Q98: B** — Secure and report; potential breach. (See 5.5)
-**Q99: A** — HIPAA Security Rule addresses ePHI. (See 5.5)
-**Q100: B** — Combination of ZIP + birth year + small group can be individually identifiable. (See 5.5)
-**Q101: B** — Prospective DUR and offer to counsel — Medicaid framework extended by states. (See 5.6)
-**Q102: A** — Counseling is offered; the patient may decline. (See 5.6)
+**Q97: C** — Minimum Necessary does not apply to provider-to-provider treatment disclosures. (See 5.5)
+**Q98: D** — Secure and report; potential breach. (See 5.5)
+**Q99: D** — HIPAA Security Rule addresses ePHI. (See 5.5)
+**Q100: D** — Combination of ZIP + birth year + small group can be individually identifiable. (See 5.5)
+**Q101: A** — Prospective DUR and offer to counsel — Medicaid framework extended by states. (See 5.6)
+**Q102: A** — Clinical abuse/misuse is one of the six prospective DUR screening categories OBRA '90 names. (See 5.6, 4.5)
 **Q103: C** — Hatch-Waxman 1984 created the ANDA pathway. (See 5.6)
 **Q104: A** — Durham-Humphrey 1951 created Rx vs OTC. (See 5.6)
 **Q105: B** — Kefauver-Harris 1962 added efficacy requirement. (See 5.6)
-**Q106: C** — REMS programs require registry enrollment for certain drugs. (See 5.6)
-**Q107: C** — REMS medication guides are required for certain drugs. (See 5.6)
+**Q106: A** — REMS programs require registry enrollment for certain drugs. (See 5.6)
+**Q107: B** — REMS medication guides are required for certain drugs. (See 5.6)
 **Q108: B** — Lenalidomide (REVLIMID REMS) is a current restricted-distribution REMS drug with patient enrollment and prescriber/pharmacy certification due to teratogenicity risk. Clozapine REMS was removed effective June 13, 2025 and is no longer an active REMS program (ANC monitoring remains in labeling but is no longer REMS-enforced). (See 5.6)
-**Q109: B** — iPLEDGE is isotretinoin REMS. (See 5.6)
+**Q109: D** — iPLEDGE is isotretinoin REMS. (See 5.6)
 **Q110: B** — FDCA originally enacted 1938. (See 5.6)
-**Q111: B** — OBRA '90 counseling includes name/description, dosage form/route, special directions, common side effects, self-monitoring, storage, refill info, missed-dose. (See 5.6)
-**Q112: B** — Omeprazole 20 mg OTC for short heartburn use; higher strengths and longer use remain Rx. (See 5.6)
-**Q113: B** — PDUFA established industry user fees to fund FDA review. (See 5.6)
+**Q111: D** — OBRA '90 counseling includes name/description, dosage form/route, special directions, common side effects, self-monitoring, storage, refill info, missed-dose. (See 5.6)
+**Q112: C** — Omeprazole 20 mg OTC for short heartburn use; higher strengths and longer use remain Rx. (See 5.6)
+**Q113: A** — PDUFA established industry user fees to fund FDA review. (See 5.6)
 **Q114: A** — Orphan Drug Act: < 200,000 US patients. (See 5.6)
 **Q115: A** — FDAAA 2007 (Section 505-1 of FDCA) created REMS authority. (See 5.6)
 **Q116: B** — Offer and refusal documentation is important; protects in audit. (See 5.6)
-**Q117: B** — CARES Act 2020 modernized OTC Monograph system. (See 5.6)
-**Q118: B** — Isotretinoin (iPLEDGE) REMS: patient enrollment, prescriber certification, and documented pregnancy testing before each dispense (due to severe teratogenicity). iPLEDGE REMS was modified February 9, 2026 to reduce burden but the three-element structure remains intact. Clozapine is no longer an active REMS as of June 13, 2025. (See 5.6)
+**Q117: A** — CARES Act 2020 modernized OTC Monograph system. (See 5.6)
+**Q118: C** — Isotretinoin (iPLEDGE) REMS: patient enrollment, prescriber certification, and documented pregnancy testing before each dispense (due to severe teratogenicity). iPLEDGE REMS was modified February 9, 2026 to reduce burden but the three-element structure remains intact. Clozapine is no longer an active REMS as of June 13, 2025. (See 5.6)
 **Q119: A** — Hatch-Waxman established ANDA generic-drug approval. (See 5.6)
-**Q120: B** — Strength + indication determine Rx-vs-OTC, not chemical entity. (See 5.6)
+**Q120: D** — Strength + indication determine Rx-vs-OTC, not chemical entity. (See 5.6)
+**Q121: B** — A and B are the common practitioner and hospital prefixes; M designates a mid-level practitioner. The second letter is the first letter of the prescriber's last name. (See 5.1)
+**Q122: B** — The federal floor requires the buyer to be 18 or older, to sign a logbook, and limits quantity per 48-hour period; many states prohibit the sale entirely. (See 5.1)
+**Q123: B** — For an emergency oral Schedule II the remainder window is 72 hours; for a written or e-prescribed Schedule II it is 30 days from the prescription date. (See 5.2) `[21 CFR § 1306.13]`
+**Q124: C** — The Transaction Statement is the signed compliance attestation; Transaction Information carries the product and party data. (See 5.3)
+**Q125: A** — Section 506C is the drug-shortage notification statute, not a recall provision; recalls of human prescription drugs run under 21 CFR Part 7. (See 5.4)
+**Q126: A** — A conforming product may be marketed OTC without a separate FDA approval; the CARES Act of 2020 replaced monograph rulemaking with an administrative order process. (See 5.6)
 
 \newpage

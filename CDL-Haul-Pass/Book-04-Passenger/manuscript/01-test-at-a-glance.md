@@ -97,33 +97,33 @@ D. Doubles/Triples (T)
 
 **Q6.** Which of these is one of the four high-yield areas of the P test?
 A. Engine rebuilding
-B. Loading and the standee line
-C. Fuel taxes
+B. Fuel taxes
+C. Loading and the standee line
 D. Tire manufacturing
 
 **Q7.** The Passenger endorsement covers vehicles such as:
 A. Only school buses
-B. Transit buses, motorcoaches, and charter buses
-C. Only tanker trucks
+B. Only tanker trucks
+C. Transit buses, motorcoaches, and charter buses
 D. Only farm equipment
 
 **Q8.** The correct order for a future school bus driver is:
 A. S first, then P
-B. P first, then S
+B. Neither is required
 C. They are the same endorsement
-D. Neither is required
+D. P first, then S
 
 **Q9.** The written Passenger test questions are in what format?
-A. True or false
-B. Multiple choice with four options
+A. Multiple choice with four options
+B. True or false
 C. Short written answers
 D. Spoken to an examiner
 
 **Q10.** The Passenger test is built mainly around:
-A. Keeping passengers safe
+A. Engine performance
 B. Saving fuel
 C. Cargo weight limits
-D. Engine performance
+D. Keeping passengers safe
 
 ### Answer Key — Chapter 1
 
@@ -132,10 +132,10 @@ D. Engine performance
 **Q3: B** — Most states use about 20 questions on the Passenger test. (See 1.2)
 **Q4: C** — You need 80% to pass, the standard CDL passing score. (See 1.2)
 **Q5: B** — A school bus driver must first hold the Passenger (P) endorsement. (See 1.3)
-**Q6: B** — Loading and the standee line is one of the four high-yield areas. (See 1.4)
-**Q7: B** — P covers transit buses, motorcoaches, and charter buses. (See 1.1)
-**Q8: B** — Passenger (P) comes first, then School Bus (S). (See 1.3)
-**Q9: B** — The test is multiple choice with four options. (See 1.2)
-**Q10: A** — The whole test is built around keeping passengers safe. (See 1.4)
+**Q6: C** — Loading and the standee line is one of the four high-yield areas. (See 1.4)
+**Q7: C** — P covers transit buses, motorcoaches, and charter buses. (See 1.1)
+**Q8: D** — Passenger (P) comes first, then School Bus (S). (See 1.3)
+**Q9: A** — The test is multiple choice with four options. (See 1.2)
+**Q10: D** — The whole test is built around keeping passengers safe. (See 1.4)
 
 \newpage

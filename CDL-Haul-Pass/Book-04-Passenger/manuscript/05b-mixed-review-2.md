@@ -4,11 +4,11 @@
 
 Take this a few days after Chapter 5. It mixes managing passengers on the road with the special hazards — railroad crossings and drawbridges. Answer all fifteen, then score and reread anything you miss.
 
-**Q1.** Most passenger accidents happen:
-A. On the open highway
-B. At stops, in closing doors, and during sudden speed changes
-C. While parked
-D. During fueling
+**Q1.** A rider caught in a closing door is an injury the driver prevents by:
+A. Watching riders as they get on and off
+B. Closing the doors faster
+C. Announcing the fare
+D. Braking harder
 
 **Q2.** A bus carrying passengers must stop how far from the nearest rail?
 A. 5 to 10 feet
@@ -22,47 +22,47 @@ B. At least 50 feet
 C. 100 feet
 D. On the bridge
 
-**Q4.** Stops should be announced:
-A. After the bus stops
-B. Clearly and early, so riders have time to get ready
-C. Only at the last stop
-D. Only if asked
+**Q4.** Which of these is announced along with the regular stops?
+A. The fuel level
+B. The bus number
+C. Rest stops and major destinations
+D. The driver's name
 
-**Q5.** While crossing railroad tracks, the driver should:
-A. Shift up midway
-B. Not change gears
-C. Shift down on the tracks
-D. Shift to neutral
+**Q5.** A bus driver should pick a gear before the tracks that:
+A. Is the highest available
+B. Can be changed midway
+C. Is neutral
+D. Lets the bus clear the crossing without shifting
 
-**Q6.** A disruptive rider should be discharged:
-A. At any roadside
-B. At a safe, scheduled, or well-lit stop
-C. Wherever the trouble starts
-D. On a bridge
+**Q6.** Handling a disruptive rider is done first and foremost for:
+A. The safety of everyone aboard
+B. The fare box
+C. The schedule
+D. The driver's convenience
 
-**Q7.** A bus does NOT have to stop at a drawbridge when:
-A. It is raining
-B. A green light or an attendant controls traffic
-C. The bridge is old
-D. No cars are near
+**Q7.** At a crossing where a flagman is directing traffic, a bus carrying passengers:
+A. Must always stop
+B. Must turn around
+C. Must back up
+D. Need not stop, but must proceed safely
 
-**Q8.** After stopping at a railroad crossing, the driver should:
-A. Cross immediately
-B. Look and listen in both directions for a train
-C. Honk and go
-D. Turn off the engine
+**Q8.** A drawbridge with a green traffic light still requires the driver to:
+A. Stop 50 feet back
+B. Sound the horn
+C. Slow down and make sure it is safe
+D. Set the parking brake
 
 **Q9.** Sudden starts and stops most endanger:
 A. The engine
-B. Standing or moving riders
-C. The tires
+B. The tires
+C. Standing or moving riders
 D. The fuel system
 
-**Q10.** Before crossing a drawbridge, the driver must be sure the draw is:
-A. Partly open
-B. Completely closed
-C. Painted
-D. Lit
+**Q10.** A railroad crossing marked with an "Exempt" sign is usually:
+A. A main line
+B. An industrial or spur-line crossing
+C. A highway bridge
+D. A tunnel
 
 **Q11.** At which railroad crossing may a bus proceed without stopping?
 A. One with a green traffic signal
@@ -70,46 +70,46 @@ B. Every crossing
 C. One with lowered gates
 D. One with a train approaching
 
-**Q12.** The after-trip inspection is done:
-A. Before loading
-B. At the end of the trip or shift
-C. Once a month
-D. During fueling
+**Q12.** The after-trip inspection catches a problem before:
+A. The fuel runs out
+B. The warranty expires
+C. The next driver or the next load of riders finds it
+D. The bus is washed
 
-**Q13.** Watching riders get on and off helps prevent:
-A. Engine trouble
-B. Falls and door injuries
-C. Flat tires
-D. Fuel waste
+**Q13.** A rider who stands up at the last second for a stop is most likely to:
+A. Miss the fare
+B. Fall when the bus slows or lurches
+C. Open an exit
+D. Ring the buzzer twice
 
-**Q14.** An interstate bus driver must complete a written inspection report:
-A. Only after a crash
-B. For each bus, noting any safety defect
-C. Only if it breaks down
-D. Never
+**Q14.** A written inspection report is required of:
+A. Interstate bus drivers, for each bus driven
+B. Every driver in every state
+C. Mechanics only
+D. School bus drivers only
 
-**Q15.** You should never put a disruptive rider off the bus:
-A. At a scheduled stop
-B. In an unsafe place
-C. At a transit center
-D. In a well-lit area
+**Q15.** A bus must stop at a drawbridge that has:
+A. A green light showing
+B. An attendant on duty
+C. A police officer directing traffic
+D. No signal light and no attendant
 
 ### Answer Key — Mixed Review 2
 
-**Q1: B** — Most accidents happen at stops, in closing doors, and during sudden speed changes. (See 4.2)
+**Q1: A** — Watching riders board and exit is what prevents door injuries. (See 4.1)
 **Q2: B** — Stop 15 to 50 feet from the nearest rail. (See 5.1)
 **Q3: B** — Stop at least 50 feet before the draw. (See 5.2)
-**Q4: B** — Announce stops clearly and early. (See 4.1)
-**Q5: B** — Don't change gears while crossing. (See 5.1)
-**Q6: B** — Discharge a disruptive rider at a safe, scheduled, or well-lit stop. (See 4.3)
-**Q7: B** — No stop is required with a green light or an attendant. (See 5.2)
-**Q8: B** — Look and listen in both directions for a train. (See 5.1)
-**Q9: B** — Sudden starts and stops endanger standing or moving riders. (See 4.2)
-**Q10: B** — Be sure the draw is completely closed before crossing. (See 5.2)
+**Q4: C** — Announce transfer points, rest stops, and major destinations too. (See 4.1)
+**Q5: D** — Choose a gear that clears the crossing without changing gears. (See 5.1)
+**Q6: A** — Disruptive riders are handled for the safety of all the passengers. (See 4.3)
+**Q7: D** — A crossing where an officer or flagman directs traffic is a no-stop crossing; proceed safely. (See 5.1)
+**Q8: C** — With a green light you need not stop, but you still slow down and make sure it is safe. (See 5.2)
+**Q9: C** — Sudden starts and stops endanger standing or moving riders. (See 4.2)
+**Q10: B** — "Exempt" signs mark industrial or spur-line crossings. (See 5.1)
 **Q11: A** — A crossing with a green traffic signal may be crossed without stopping. (See 5.1)
-**Q12: B** — The after-trip inspection is done at the end of the trip or shift. (See 5.3)
-**Q13: B** — Watching riders board and exit prevents falls and door injuries. (See 4.1)
-**Q14: B** — An interstate driver completes a written report for each bus. (See 5.3)
-**Q15: B** — Never put a disruptive rider off in an unsafe place. (See 4.3)
+**Q12: C** — The after-trip check finds the defect before the next driver or the next riders do. (See 5.3)
+**Q13: B** — A rider who stands too late falls when the bus slows or lurches. (See 4.1)
+**Q14: A** — Interstate drivers complete a written report for each bus driven. (See 5.3)
+**Q15: D** — The stop is required at a drawbridge with no signal light and no attendant. (See 5.2)
 
 \newpage

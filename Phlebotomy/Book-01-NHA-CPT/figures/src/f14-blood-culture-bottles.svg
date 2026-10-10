@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 468 252" width="468pt" height="252pt" font-family="'Liberation Sans', Arial, Helvetica, sans-serif">
+  <!-- F14. Blood-culture bottle sequence for a winged set or tube holder compared with a needle and syringe, with the reason for each and a facility-procedure hedge. Original drawing
+       Credit line: original illustration by the author. See figures/SOURCES.md. -->
+  <rect x="0" y="0" width="468" height="252" fill="#ffffff"/>
+  <rect x="6.0" y="6.0" width="222.0" height="200.0" rx="4" fill="#f3f5f8" stroke="#c3ccd6" stroke-width="0.8"/>
+  <text x="117.0" y="22.0" font-size="8.5" font-weight="bold" fill="#1a1a1a" text-anchor="middle">Winged set (butterfly) or tube holder</text>
+  <rect x="43.0" y="34.0" width="18.0" height="8.0" rx="1.5" fill="#cfd4da" stroke="#333" stroke-width="0.7"/>
+  <rect x="46.0" y="42.0" width="12.0" height="5.0" rx="0" fill="#eeeeee" stroke="#555" stroke-width="0.7"/>
+  <rect x="28.0" y="47.0" width="48.0" height="46.0" rx="5" fill="#fbfbfb" stroke="#555" stroke-width="0.7"/>
+  <rect x="29.0" y="70.0" width="46.0" height="22.0" rx="4" fill="#e8d9a8" stroke="none" stroke-width="0.8"/>
+  <text x="52.0" y="58.0" font-size="7" font-weight="bold" fill="#1a1a1a" text-anchor="middle">AEROBIC</text>
+  <circle cx="24.0" cy="40.0" r="8" fill="#1d4e89"/>
+  <text x="24.0" y="43.4" font-size="8.8" font-weight="bold" fill="#ffffff" text-anchor="middle">1</text>
+  <path d="M79.0,70.0 L99.0,70.0" fill="none" stroke="#1d4e89" stroke-width="1.2"/>
+  <path d="M99.0,70.0 L94.9,72.0 L94.9,68.0 Z" fill="#1d4e89"/>
+  <rect x="119.0" y="34.0" width="18.0" height="8.0" rx="1.5" fill="#cfd4da" stroke="#333" stroke-width="0.7"/>
+  <rect x="122.0" y="42.0" width="12.0" height="5.0" rx="0" fill="#eeeeee" stroke="#555" stroke-width="0.7"/>
+  <rect x="104.0" y="47.0" width="48.0" height="46.0" rx="5" fill="#fbfbfb" stroke="#555" stroke-width="0.7"/>
+  <rect x="105.0" y="70.0" width="46.0" height="22.0" rx="4" fill="#e8d9a8" stroke="none" stroke-width="0.8"/>
+  <line x1="106.0" y1="71.0" x2="110.0" y2="91.0" stroke="#7a6a3a" stroke-width="0.6"/>
+  <line x1="112.0" y1="71.0" x2="116.0" y2="91.0" stroke="#7a6a3a" stroke-width="0.6"/>
+  <line x1="118.0" y1="71.0" x2="122.0" y2="91.0" stroke="#7a6a3a" stroke-width="0.6"/>
+  <line x1="124.0" y1="71.0" x2="128.0" y2="91.0" stroke="#7a6a3a" stroke-width="0.6"/>
+  <line x1="130.0" y1="71.0" x2="134.0" y2="91.0" stroke="#7a6a3a" stroke-width="0.6"/>
+  <line x1="136.0" y1="71.0" x2="140.0" y2="91.0" stroke="#7a6a3a" stroke-width="0.6"/>
+  <line x1="142.0" y1="71.0" x2="146.0" y2="91.0" stroke="#7a6a3a" stroke-width="0.6"/>
+  <text x="128.0" y="58.0" font-size="7" font-weight="bold" fill="#1a1a1a" text-anchor="middle">ANAEROBIC</text>
+  <circle cx="100.0" cy="40.0" r="8" fill="#1d4e89"/>
+  <text x="100.0" y="43.4" font-size="8.8" font-weight="bold" fill="#ffffff" text-anchor="middle">2</text>
+  <path d="M155.0,70.0 L178.0,70.0" fill="none" stroke="#4a4a4a" stroke-width="1.2"/>
+  <path d="M178.0,70.0 L173.9,72.0 L173.9,68.0 Z" fill="#4a4a4a"/>
+  <rect x="185.5" y="46.0" width="17.0" height="11.0" rx="1.5" fill="#cfd4da" stroke="#333" stroke-width="0.7"/>
+  <path d="M188,57 L188,85.0 A6.0,6.0 0 0 0 200,85.0 L200,57 Z" fill="#fbfbfb" stroke="#555" stroke-width="0.7"/>
+  <path d="M188.6,69.92 L188.6,85.0 A5.4,5.4 0 0 0 199.4,85.0 L199.4,69.92 Z" fill="#a5171d"/>
+  <text x="194.0" y="104.0" font-size="7.5" fill="#4a4a4a" text-anchor="middle">tubes</text>
+  <text x="18.0" y="112.0" font-size="8" font-weight="bold" fill="#1a1a1a" text-anchor="start">1  Aerobic bottle</text>
+  <text x="18.0" y="123.5" font-size="8" font-weight="bold" fill="#1a1a1a" text-anchor="start">2  Anaerobic bottle</text>
+  <text x="18.0" y="135.0" font-size="8" font-weight="bold" fill="#1a1a1a" text-anchor="start">3  Other tubes, in the usual order of draw</text>
+  <text x="18.0" y="152.5" font-size="7.5" fill="#4a4a4a" text-anchor="start">Why: air in the winged-set tubing enters the first bottle</text>
+  <text x="18.0" y="161.9" font-size="7.5" fill="#4a4a4a" text-anchor="start">filled. Oxygen does no harm in the aerobic bottle but would</text>
+  <text x="18.0" y="171.2" font-size="7.5" fill="#4a4a4a" text-anchor="start">spoil the anaerobic one.</text>
+  <rect x="240.0" y="6.0" width="222.0" height="200.0" rx="4" fill="#f3f5f8" stroke="#c3ccd6" stroke-width="0.8"/>
+  <text x="351.0" y="22.0" font-size="8.5" font-weight="bold" fill="#1a1a1a" text-anchor="middle">Needle and syringe (transfer device)</text>
+  <rect x="277.0" y="34.0" width="18.0" height="8.0" rx="1.5" fill="#cfd4da" stroke="#333" stroke-width="0.7"/>
+  <rect x="280.0" y="42.0" width="12.0" height="5.0" rx="0" fill="#eeeeee" stroke="#555" stroke-width="0.7"/>
+  <rect x="262.0" y="47.0" width="48.0" height="46.0" rx="5" fill="#fbfbfb" stroke="#555" stroke-width="0.7"/>
+  <rect x="263.0" y="70.0" width="46.0" height="22.0" rx="4" fill="#e8d9a8" stroke="none" stroke-width="0.8"/>
+  <line x1="264.0" y1="71.0" x2="268.0" y2="91.0" stroke="#7a6a3a" stroke-width="0.6"/>
+  <line x1="270.0" y1="71.0" x2="274.0" y2="91.0" stroke="#7a6a3a" stroke-width="0.6"/>
+  <line x1="276.0" y1="71.0" x2="280.0" y2="91.0" stroke="#7a6a3a" stroke-width="0.6"/>
+  <line x1="282.0" y1="71.0" x2="286.0" y2="91.0" stroke="#7a6a3a" stroke-width="0.6"/>
+  <line x1="288.0" y1="71.0" x2="292.0" y2="91.0" stroke="#7a6a3a" stroke-width="0.6"/>
+  <line x1="294.0" y1="71.0" x2="298.0" y2="91.0" stroke="#7a6a3a" stroke-width="0.6"/>
+  <line x1="300.0" y1="71.0" x2="304.0" y2="91.0" stroke="#7a6a3a" stroke-width="0.6"/>
+  <text x="286.0" y="58.0" font-size="7" font-weight="bold" fill="#1a1a1a" text-anchor="middle">ANAEROBIC</text>
+  <circle cx="258.0" cy="40.0" r="8" fill="#1d4e89"/>
+  <text x="258.0" y="43.4" font-size="8.8" font-weight="bold" fill="#ffffff" text-anchor="middle">1</text>
+  <path d="M313.0,70.0 L333.0,70.0" fill="none" stroke="#1d4e89" stroke-width="1.2"/>
+  <path d="M333.0,70.0 L328.9,72.0 L328.9,68.0 Z" fill="#1d4e89"/>
+  <rect x="353.0" y="34.0" width="18.0" height="8.0" rx="1.5" fill="#cfd4da" stroke="#333" stroke-width="0.7"/>
+  <rect x="356.0" y="42.0" width="12.0" height="5.0" rx="0" fill="#eeeeee" stroke="#555" stroke-width="0.7"/>
+  <rect x="338.0" y="47.0" width="48.0" height="46.0" rx="5" fill="#fbfbfb" stroke="#555" stroke-width="0.7"/>
+  <rect x="339.0" y="70.0" width="46.0" height="22.0" rx="4" fill="#e8d9a8" stroke="none" stroke-width="0.8"/>
+  <text x="362.0" y="58.0" font-size="7" font-weight="bold" fill="#1a1a1a" text-anchor="middle">AEROBIC</text>
+  <circle cx="334.0" cy="40.0" r="8" fill="#1d4e89"/>
+  <text x="334.0" y="43.4" font-size="8.8" font-weight="bold" fill="#ffffff" text-anchor="middle">2</text>
+  <path d="M389.0,70.0 L412.0,70.0" fill="none" stroke="#4a4a4a" stroke-width="1.2"/>
+  <path d="M412.0,70.0 L407.9,72.0 L407.9,68.0 Z" fill="#4a4a4a"/>
+  <rect x="419.5" y="46.0" width="17.0" height="11.0" rx="1.5" fill="#cfd4da" stroke="#333" stroke-width="0.7"/>
+  <path d="M422,57 L422,85.0 A6.0,6.0 0 0 0 434,85.0 L434,57 Z" fill="#fbfbfb" stroke="#555" stroke-width="0.7"/>
+  <path d="M422.6,69.92 L422.6,85.0 A5.4,5.4 0 0 0 433.4,85.0 L433.4,69.92 Z" fill="#a5171d"/>
+  <text x="428.0" y="104.0" font-size="7.5" fill="#4a4a4a" text-anchor="middle">tubes</text>
+  <text x="252.0" y="112.0" font-size="8" font-weight="bold" fill="#1a1a1a" text-anchor="start">1  Anaerobic bottle</text>
+  <text x="252.0" y="123.5" font-size="8" font-weight="bold" fill="#1a1a1a" text-anchor="start">2  Aerobic bottle</text>
+  <text x="252.0" y="135.0" font-size="8" font-weight="bold" fill="#1a1a1a" text-anchor="start">3  Other tubes, through the transfer device</text>
+  <text x="252.0" y="152.5" font-size="7.5" fill="#4a4a4a" text-anchor="start">Why: this keeps air out of the anaerobic bottle and gives it</text>
+  <text x="252.0" y="161.9" font-size="7.5" fill="#4a4a4a" text-anchor="start">its full volume. If the draw is short, the aerobic bottle gets</text>
+  <text x="252.0" y="171.2" font-size="7.5" fill="#4a4a4a" text-anchor="start">the blood first. Some laboratories fill the aerobic bottle first</text>
+  <text x="252.0" y="180.6" font-size="7.5" fill="#4a4a4a" text-anchor="start">with a syringe as well.</text>
+  <text x="18.0" y="220.0" font-size="7.5" fill="#4a4a4a" text-anchor="start">Striped body = anaerobic bottle in this figure (a drawing convention, not a real bottle marking).</text>
+  <text x="18.0" y="232.0" font-size="7.5" fill="#4a4a4a" text-anchor="start">Bottle cap colors differ by maker. Read the bottle label. Published procedures differ on the syringe order: follow your facility's</text>
+  <text x="18.0" y="241.4" font-size="7.5" fill="#4a4a4a" text-anchor="start">procedure.</text>
+</svg>

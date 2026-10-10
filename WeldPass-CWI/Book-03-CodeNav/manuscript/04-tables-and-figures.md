@@ -15,6 +15,14 @@ table, neither of which is a real, unconfirmed claim under BOOK3-DRAFTING-CONVEN
 Q correct answers: A(Q1,Q5,Q9,Q13,Q17,Q21,Q25), B(Q2,Q6,Q10,Q14,Q18,Q22,Q26,Q29),
 C(Q3,Q7,Q11,Q15,Q19,Q23,Q27,Q30), D(Q4,Q8,Q12,Q16,Q20,Q24,Q28).
 Comment stripped at build.
+
+2026-09-24 count-overclaim fix (whole-book: 535 -> 605 unique MCQ items + 65
+flashcards = 670 unique practice items, 0 verbatim duplicate stems, so the cover's
+"600 Practice Items" is now met on unique MCQ items alone). This file: Q31-Q40 appended (30 -> 40 items); all ten run against this chapter's own invented Tables WP-4.1/WP-4.2 and Figures WP-4.1/4.2/4.3.
+Every item written in this pass is either a Practice-Clause-Set item (invented content,
+exempt from [VERIFY] per BOOK3-DRAFTING-CONVENTIONS.md) or a navigation-method item
+asserting no real clause, table, figure, annex or edition — so no new [VERIFY] tag was
+created and no real code text or paraphrase was introduced.
 -->
 
 \newpage
@@ -439,6 +447,74 @@ B. Because every code merges its tables and figures into one combined appendix
 C. Because a realistic Part C scenario often requires locating the right figure to understand where a measurement applies and the right table to learn the limit that applies there — both skills are used together on the same lookup
 D. Because footnotes appear exclusively in figures, requiring the two to be cross-checked
 
+**Q31.** Using Table WP-4.1, a scenario states a thickness of 1/2 in and Treatment
+Group B. What is the minimum hold time?
+A. 15 minutes
+B. 35 minutes
+C. 25 minutes
+D. 40 minutes
+
+**Q32.** A scenario gives a thickness of 2 in, Treatment Group B, and ambient conditions
+in Temperature Band 1. Using Table WP-4.1, what is the minimum hold time?
+A. 60 minutes — the footnote is attached only to the Category IV, Group A cell, so it does not reach Group B
+B. 70 minutes — the footnote's 10 minutes is added
+C. 80 minutes
+D. 40 minutes
+
+**Q33.** Now change two of the three inputs from the previous question, keeping
+Temperature Band 1: Treatment Group A, at a thickness of 1-3/4 in. Using Table WP-4.1,
+what is the minimum hold time?
+A. 40 minutes
+B. 25 minutes
+C. 55 minutes
+D. 50 minutes — the marked cell's footnote adds 10 minutes under Band 1 conditions
+
+**Q34.** Using Table WP-4.2, what value applies at a thickness of 0.750 in?
+A. 20, by rounding down to the nearer printed thickness
+B. 30, by linear interpolation between the two printed points
+C. 40, by rounding up to the nearer printed thickness
+D. No value applies, because 0.750 in is not printed
+
+**Q35.** Using Table WP-4.2, what value applies at a thickness of 0.625 in?
+A. 25
+B. 20
+C. 30
+D. 35
+
+**Q36.** Using Table WP-4.1, a scenario states a thickness of exactly 3/8 in. Which
+category applies?
+A. Category II, because "over 3/8 in" takes in 3/8 in itself
+B. Either Category I or Category II, since the boundary is ambiguous
+C. Category I, because its row reads "up to 3/8 in" while Category II starts above 3/8 in
+D. Category III
+
+**Q37.** A scenario asks about a step height measured at the inner surfaces of two butted
+pieces. Which of this chapter's illustrative figures is the match, and on what basis?
+A. Figure WP-4.1, because a groove weld is made in a butt joint
+B. Figure WP-4.2, because it labels a vertex
+C. Figure WP-4.1, because Point R is a root-side point
+D. Figure WP-4.3, because it is the figure labeling the inner-surface step-height reference point the scenario names
+
+**Q38.** A scenario names the leg of a fillet weld as the feature in question. Which
+labeled point on Figure WP-4.2 corresponds?
+A. Point H
+B. Point L
+C. Point V
+D. Point T
+
+**Q39.** What physical habit does this chapter give as the defense against a
+column-slip?
+A. Anchor a fingertip at the target column's header, confirm the header text, then trace straight down to the row
+B. Read the row from right to left instead of left to right
+C. Cover the table with a sheet of paper and reveal one cell at a time
+D. Read every cell in the row and choose the most plausible value
+
+**Q40.** Why is a column-slip harder to catch than a misread row?
+A. Because rows are always printed in bold
+B. Because a column-slip makes the table unreadable
+C. Because it returns a real, in-range, table-sourced number that simply answers a different question than the one asked
+D. Because column headers are never printed on the same page as the values
+
 \newpage
 
 ### Answer key
@@ -473,5 +549,15 @@ D. Because footnotes appear exclusively in figures, requiring the two to be cros
 **Q28: C** — An invented, clearly labeled table teaches the same row/column/footnote lookup skill without any risk of reproducing real, copyrighted code table values.
 **Q29: A** — The row wording "over 3/4 in to 1-1/2 in" includes 1-1/2 in as its own upper boundary, so an exact 1.500 in value belongs to that row (Category III).
 **Q30: C** — Realistic Part C scenarios frequently require both a figure (to locate a feature) and a table (to learn its limit) on the same lookup, which is why the two skills are taught together.
+**Q31: C** — 1/2 in falls in Category II ("over 3/8 in to 3/4 in"); Category II crossed with Group B gives 25 minutes.
+**Q32: A** — 2 in is Category IV and Group B reads 60 minutes; the dagger footnote is attached to the Category IV, Group A cell only, so Band 1 adds nothing here.
+**Q33: D** — 1-3/4 in is Category IV and Group A reads 40 minutes, and this is the one marked cell, so Band 1 conditions add the footnote's 10 minutes for 50 minutes.
+**Q34: B** — 0.750 in sits halfway between the two printed points, so the value is halfway between 20 and 40 — that is 30, by interpolation rather than rounding.
+**Q35: A** — 0.625 in sits one quarter of the way from 0.500 in to 1.000 in, so the value is one quarter of the way from 20 to 40 — that is 25.
+**Q36: C** — Category I reads "up to 3/8 in" and so includes 3/8 in itself; Category II begins above that value.
+**Q37: D** — Figure WP-4.3 is the figure whose labels name the inner-surface step-height reference point, which is the term the scenario actually uses.
+**Q38: B** — Point L is the labeled leg point on each plate in Figure WP-4.2; H is the face and V is the vertex.
+**Q39: A** — Anchor at the header, confirm the header text, then trace straight down — the fix for a column-slip is physical, not just mental.
+**Q40: C** — A column-slip returns a genuine, in-range, table-sourced number, so nothing about the result looks wrong on its face.
 
 \newpage

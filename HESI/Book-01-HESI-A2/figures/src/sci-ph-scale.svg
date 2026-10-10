@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 468 220" font-family="Georgia, 'Times New Roman', serif">
+  <!-- Original illustration for this book: pH scale from 0 to 14 with approximate pH values of common substances, color-graded acidic (red) to neutral (yellow-green) to basic (blue), for the chemistry portion of the Scientific Reasoning content area. Approximate pH values are standard reference figures cross-checked against general chemistry references before use
+       Credit line: original illustration by the author. See figures/SOURCES.md. -->
+  <rect x="0" y="0" width="468" height="220" fill="#FFFFFF" />
+  <text x="234.0" y="20" text-anchor="middle" font-size="14" font-weight="bold" fill="#1A1A1A">The pH scale</text>
+  <rect x="30.0" y="60" width="29.1" height="26" fill="#B0182A" />
+  <rect x="59.1" y="60" width="29.1" height="26" fill="#C23A2E" />
+  <rect x="88.3" y="60" width="29.1" height="26" fill="#D35E2E" />
+  <rect x="117.4" y="60" width="29.1" height="26" fill="#E3862E" />
+  <rect x="146.6" y="60" width="29.1" height="26" fill="#EDAB2E" />
+  <rect x="175.7" y="60" width="29.1" height="26" fill="#F0C93A" />
+  <rect x="204.9" y="60" width="29.1" height="26" fill="#DFE04A" />
+  <rect x="234.0" y="60" width="29.1" height="26" fill="#B6D94F" />
+  <rect x="263.1" y="60" width="29.1" height="26" fill="#7FCB6B" />
+  <rect x="292.3" y="60" width="29.1" height="26" fill="#4FBE8D" />
+  <rect x="321.4" y="60" width="29.1" height="26" fill="#3AAAC0" />
+  <rect x="350.6" y="60" width="29.1" height="26" fill="#3A8AD0" />
+  <rect x="379.7" y="60" width="29.1" height="26" fill="#3A66C7" />
+  <rect x="408.9" y="60" width="29.1" height="26" fill="#4A45B8" />
+  <rect x="30" y="60" width="408" height="26" fill="none" stroke="#1A1A1A" stroke-width="1" />
+  <line x1="30.0" y1="60" x2="30.0" y2="90" stroke="#1A1A1A" stroke-width="0.75" />
+  <text x="30.0" y="102" text-anchor="middle" font-size="10" fill="#1A1A1A">0</text>
+  <line x1="59.1" y1="60" x2="59.1" y2="90" stroke="#1A1A1A" stroke-width="0.75" />
+  <text x="59.1" y="102" text-anchor="middle" font-size="10" fill="#1A1A1A">1</text>
+  <line x1="88.3" y1="60" x2="88.3" y2="90" stroke="#1A1A1A" stroke-width="0.75" />
+  <text x="88.3" y="102" text-anchor="middle" font-size="10" fill="#1A1A1A">2</text>
+  <line x1="117.4" y1="60" x2="117.4" y2="90" stroke="#1A1A1A" stroke-width="0.75" />
+  <text x="117.4" y="102" text-anchor="middle" font-size="10" fill="#1A1A1A">3</text>
+  <line x1="146.6" y1="60" x2="146.6" y2="90" stroke="#1A1A1A" stroke-width="0.75" />
+  <text x="146.6" y="102" text-anchor="middle" font-size="10" fill="#1A1A1A">4</text>
+  <line x1="175.7" y1="60" x2="175.7" y2="90" stroke="#1A1A1A" stroke-width="0.75" />
+  <text x="175.7" y="102" text-anchor="middle" font-size="10" fill="#1A1A1A">5</text>
+  <line x1="204.9" y1="60" x2="204.9" y2="90" stroke="#1A1A1A" stroke-width="0.75" />
+  <text x="204.9" y="102" text-anchor="middle" font-size="10" fill="#1A1A1A">6</text>
+  <line x1="234.0" y1="60" x2="234.0" y2="90" stroke="#1A1A1A" stroke-width="0.75" />
+  <text x="234.0" y="102" text-anchor="middle" font-size="10" fill="#1A1A1A">7</text>
+  <line x1="263.1" y1="60" x2="263.1" y2="90" stroke="#1A1A1A" stroke-width="0.75" />
+  <text x="263.1" y="102" text-anchor="middle" font-size="10" fill="#1A1A1A">8</text>
+  <line x1="292.3" y1="60" x2="292.3" y2="90" stroke="#1A1A1A" stroke-width="0.75" />
+  <text x="292.3" y="102" text-anchor="middle" font-size="10" fill="#1A1A1A">9</text>
+  <line x1="321.4" y1="60" x2="321.4" y2="90" stroke="#1A1A1A" stroke-width="0.75" />
+  <text x="321.4" y="102" text-anchor="middle" font-size="10" fill="#1A1A1A">10</text>
+  <line x1="350.6" y1="60" x2="350.6" y2="90" stroke="#1A1A1A" stroke-width="0.75" />
+  <text x="350.6" y="102" text-anchor="middle" font-size="10" fill="#1A1A1A">11</text>
+  <line x1="379.7" y1="60" x2="379.7" y2="90" stroke="#1A1A1A" stroke-width="0.75" />
+  <text x="379.7" y="102" text-anchor="middle" font-size="10" fill="#1A1A1A">12</text>
+  <line x1="408.9" y1="60" x2="408.9" y2="90" stroke="#1A1A1A" stroke-width="0.75" />
+  <text x="408.9" y="102" text-anchor="middle" font-size="10" fill="#1A1A1A">13</text>
+  <line x1="438.0" y1="60" x2="438.0" y2="90" stroke="#1A1A1A" stroke-width="0.75" />
+  <text x="438.0" y="102" text-anchor="middle" font-size="10" fill="#1A1A1A">14</text>
+  <text x="88.3" y="52" text-anchor="middle" font-size="10" fill="#555555">acidic</text>
+  <text x="234.0" y="52" text-anchor="middle" font-size="10" fill="#555555">neutral</text>
+  <text x="379.7" y="52" text-anchor="middle" font-size="10" fill="#555555">basic</text>
+  <line x1="38.7" y1="108" x2="38.7" y2="112" stroke="#555555" stroke-width="0.75" />
+  <text x="38.7" y="120.0" text-anchor="middle" font-size="9.5" fill="#1A1A1A">Battery acid</text>
+  <line x1="88.3" y1="108" x2="88.3" y2="142" stroke="#555555" stroke-width="0.75" />
+  <text x="88.3" y="150.0" text-anchor="middle" font-size="9.5" fill="#1A1A1A">Gastric acid</text>
+  <line x1="175.7" y1="108" x2="175.7" y2="112" stroke="#555555" stroke-width="0.75" />
+  <text x="175.7" y="120.0" text-anchor="middle" font-size="9.5" fill="#1A1A1A">Black coffee</text>
+  <line x1="234.0" y1="108" x2="234.0" y2="142" stroke="#555555" stroke-width="0.75" />
+  <text x="234.0" y="150.0" text-anchor="middle" font-size="9.5" fill="#1A1A1A">Pure water</text>
+  <line x1="271.9" y1="108" x2="271.9" y2="112" stroke="#555555" stroke-width="0.75" />
+  <text x="271.9" y="120.0" text-anchor="middle" font-size="9.5" fill="#1A1A1A">Baking soda</text>
+  <line x1="397.2" y1="108" x2="397.2" y2="142" stroke="#555555" stroke-width="0.75" />
+  <text x="397.2" y="150.0" text-anchor="middle" font-size="9.5" fill="#1A1A1A">Bleach</text>
+</svg>

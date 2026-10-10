@@ -32,7 +32,7 @@ OUTPUT_DIR = PROJECT_ROOT / "output"
 # Locked 2026-06-09 (v4): 302 pages after drug-cards section was redesigned
 # from 9-column tables to 2-column card-box grid (clean typography, no more
 # ugly mid-word breaks like 'Synthroi/d').
-PAGE_COUNT = 295
+PAGE_COUNT = 317
 SPINE_IN = round(PAGE_COUNT * 0.00225, 4)
 BLEED_IN = 0.125
 TRIM_W_IN = 8.5

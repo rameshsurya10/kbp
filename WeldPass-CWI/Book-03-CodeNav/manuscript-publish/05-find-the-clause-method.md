@@ -13,6 +13,14 @@ C×6, D×7 — every letter used, none exceeds 28%.
 Q correct answers: A(Q1,Q5,Q9,Q13,Q17,Q21), B(Q2,Q6,Q10,Q14,Q18,Q22),
 C(Q3,Q7,Q11,Q15,Q19,Q23), D(Q4,Q8,Q12,Q16,Q20,Q24,Q25).
 Comment stripped at build.
+
+2026-09-24 count-overclaim fix (whole-book: 535 -> 605 unique MCQ items + 65
+flashcards = 670 unique practice items, 0 verbatim duplicate stems, so the cover's
+"600 Practice Items" is now met on unique MCQ items alone). This file: Q26-Q35 appended (25 -> 35 items).
+Every item written in this pass is either a Practice-Clause-Set item (invented content,
+exempt from per BOOK3-DRAFTING-CONVENTIONS.md) or a navigation-method item
+asserting no real clause, table, figure, annex or edition — so no new tag was
+created and no real code text or paraphrase was introduced.
 -->
 
 \newpage
@@ -342,6 +350,75 @@ B. To eliminate the need to read the located clause before applying it
 C. To replace Step 1's classification with a random guess whenever time is short
 D. To make each individual lookup fast and repeatable while protecting the overall clock across the full sitting, so no single question can derail the rest
 
+**Q26.** A scenario supplies a measured dimension and asks whether the weld passes.
+Which of the four question types is that, and what follows from it?
+A. A definition question, so the definitions section is the entry point
+B. An acceptance question, so the entry point is whatever holds pass/fail limits — a tabbed acceptance-criteria category if one exists
+C. A qualification question, so the qualification clauses are the entry point
+D. A requirement question, so the general provisions are the entry point
+
+**Q27.** A scenario asks whether a welder is approved to make a given production weld
+before any welding starts. Which of the four question types is that?
+A. Definition
+B. Acceptance
+C. Requirement
+D. Qualification
+
+**Q28.** A scenario turns on a term the candidate has never seen and cannot associate
+with any clause number. Which entry point does Step 2 select, no matter how well the book
+is tabbed?
+A. The index, because it is built around vocabulary
+B. The tabs, because tabs are always the fastest route
+C. The table of contents, because it lists topics in structural order
+D. The nearest table, because tables are the fastest lookups in the book
+
+**Q29.** What is the default order of speed among entry points when more than one is
+plausible?
+A. Index, then tabs, then table of contents
+B. Table of contents, then index, then tabs
+C. Tabs, then table of contents, then index
+D. Whichever was used last, to build a single consistent habit
+
+**Q30.** Step 3 has two halves, and both are required. What specifically does the confirm
+half read?
+A. The page number, checked against the index entry that sent you there
+B. The heading of the clause landed on, checked against what the scenario is asking about
+C. The last sentence of the clause, checked for a cross-reference
+D. The table footnotes, checked for a modifier
+
+**Q31.** Why does Step 4 treat "apply" and "move on" as a single motion rather than two
+separate decisions?
+A. Because re-reading a clause is against exam rules
+B. Because an answer locks as soon as it is entered
+C. Because a second reading always changes the answer
+D. Because once a provision has been correctly located and applied, further re-reading adds time without adding accuracy
+
+**Q32.** Under the skip-and-return rule, when does a candidate come back to a flagged
+question?
+A. Only after every question that fit inside the time budget has been answered
+B. Immediately, after one more attempt at the same lookup
+C. At the halfway point of the sitting, regardless of progress
+D. Never — a flagged question is left blank
+
+**Q33.** A flagged question still resists the four-step method on the second pass, with
+little clock left. What does this chapter direct?
+A. Leave it blank rather than risk a wrong answer
+B. Spend the remaining clock on it, since everything else is already answered
+C. Select the best available choice rather than leaving it blank
+D. Go back to Step 1 and re-read the whole scenario a third time
+
+**Q34.** At what point in the sequence does classification happen?
+A. After the first flip, once the neighborhood is visible
+B. Before the book is opened at all, on one full read of the scenario
+C. After the value has been read, as a check on the answer
+D. Only for scenarios that obviously turn on a defined term
+
+**Q35.** What does this chapter say classification costs, and what does it buy?
+A. It costs minutes and buys seconds
+B. It costs nothing and buys nothing measurable
+C. It costs seconds and buys a second opinion on the answer already chosen
+D. It costs seconds and saves minutes, by turning "where do I even start" into a targeted first move
+
 \newpage
 
 ### Answer key
@@ -371,5 +448,15 @@ D. To make each individual lookup fast and repeatable while protecting the overa
 **Q23: D** — Applying before confirming risks applying a provision from a clause that only appeared to match, since the confirm step is what actually verifies the match.
 **Q24: A** — The correct sequence is classify the question, pick the entry point, jump and confirm the clause number, then apply and move on.
 **Q25: D** — Combining the method with timing discipline makes each lookup fast and repeatable while protecting the clock across the whole sitting, so no single question derails the rest.
+**Q26: B** — A supplied measurement plus a pass/fail question is an acceptance-type question, which points at whatever holds the pass/fail limits.
+**Q27: D** — Approval of a welder, procedure, or process before production welding begins is a qualification-type question.
+**Q28: A** — A genuinely unfamiliar term sends the candidate to the index regardless of how well the book is tabbed.
+**Q29: C** — Tabs first, table of contents second, index third — but the scenario's own content, not habit, makes the final call.
+**Q30: B** — The confirm half reads the heading landed on and verifies its topic actually matches the scenario before anything else is read.
+**Q31: D** — Once a provision is located and applied correctly, re-reading spends clock without improving the answer.
+**Q32: A** — Flagged questions are revisited only after every question that fit the budget has been answered.
+**Q33: C** — On a second failed pass, select the best available choice rather than leaving the question blank.
+**Q34: B** — Classification happens on a single full read of the scenario, before the book is opened at all.
+**Q35: D** — Classification costs seconds and saves minutes by replacing an aimless search with a targeted first move.
 
 \newpage

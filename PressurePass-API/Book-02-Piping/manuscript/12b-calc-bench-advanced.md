@@ -215,9 +215,9 @@ C. Impact testing is required whenever the governing thickness exceeds the table
    listed band
 D. Impact testing is required for circuits operating above 200 °F, per this scenario
 
-**Q7.** Using the Practice Piping Impact-Exemption Reference Table, what reference temperature
-applies to Practice Exemption Class PX-2 material at a governing thickness of 0.450 in (the
-0.300–0.500 in band)?
+**Q7.** For Practice Exemption Class PX-2 material at a governing thickness of 0.450 in
+(the 0.300–0.500 in band), what reference temperature does the Practice Piping
+Impact-Exemption Reference Table give?
 
 A. −55 °F (−48.3 °C)
 B. −25 °F (−31.7 °C)

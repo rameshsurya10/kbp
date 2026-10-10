@@ -41,7 +41,7 @@ MUTED = (92, 112, 97)          # secondary copy
 
 # ---- KDP geometry (px @ 300 DPI), 6x9 trim, derived from page count ----------
 DPI = 300
-PAGE_COUNT = 112
+PAGE_COUNT = 114
 SPINE_IN = round(PAGE_COUNT * 0.002252, 4)
 BLEED_IN, TRIM_W, TRIM_H = 0.125, 6.0, 9.0
 PANEL_W_IN = TRIM_W + BLEED_IN

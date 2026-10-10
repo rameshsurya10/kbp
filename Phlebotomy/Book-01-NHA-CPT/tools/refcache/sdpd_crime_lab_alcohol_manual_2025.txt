@@ -1,0 +1,1074 @@
+https://www.sandiego.gov/sites/default/files/2025-08/2025-jul-fcu-alcohol-2025.pdf	fetched 2026-10-08
+         SAN DIEGO POLICE DEPARTMENT
+              CRIME LABORATORY
+      FORENSIC CHEMISTRY
+             UNIT
+               ALCOHOL MANUAL
+      Approved by: Alyson Talbot, Supervising Criminalist July 2, 2025
+Page 1 of 36
+                  1.0 INTRODUCTION
+ 1.1 GENERAL GUIDELINES
+1.1.1   A gas chromatographic method is utilized for the analysis of ethanol in blood
+        collected from living subjects. The method includes the use of an automatic
+        headspace sampler, flame ionization detector, and a gas chromatography data
+        handling system. The gas chromatograph is calibrated with alcohol standards
+        providing a calibration curve for quantitative analysis of the ethanol content in
+        unknown samples. Standards, controls, and reference materials must be fully
+        documented in the case packet. In the event that new procedures,
+        methodology, or instrumentation must be utilized in an analysis, the new
+        method must be validated and approved in accordance with laboratory
+        procedures prior to use.
+ 1.2 UNIT DESCRIPTION
+1.2.1   The Forensic Chemistry Unit is budgeted for nine positions: one Supervising
+        Criminalist, six Criminalists, and two laboratory technicians.
+1.2.2   The unit is located at Police Headquarters. Alcohol analysis is performed on
+        the 6th floor in the Forensic Chemistry Unit, located in rooms 617 and 618.
+1.2.3   The criminalist positions in the unit are governed by civil service requirements
+        that call for a four-year science degree as a minimum expectation.
+ 1.3 UNIT FUNCTIONS
+1.3.1   This unit performs controlled substance analysis and ethanol analysis.
+1.3.2   General duties performed include:
+        1.3.2.1       Performing analysis of blood samples for ethanol concentration.
+        1.3.2.2       Court testimony regarding all aspects of analysis and
+                      interpretation of results.
+        1.3.2.3       Providing breath instrument operator training and support to
+                      law enforcement and personnel.
+    Page 2 of 36                 Alcohol Manual                Approval date: July 2, 2025
+             2.0 PERSONNEL AND JOB
+                 DESCRIPTIONS
+ 2.1 SUPERVISING CRIMINALIST
+2.1.1      The duties of the supervisor in the Forensic Chemistry Unit are covered by
+           their specific Performance Plan.
+ 2.2 CRIMINALIST I & CRIMINALIST II
+2.2.1      The duties of the Criminalists in the Forensic Chemistry Unit are covered by
+           their specific Performance Plan.
+ 2.3 CRIMINALIST III (Technical Lead)
+2.3.1      The duties of the Criminalist III in the Forensic Chemistry Unit are covered by
+           their specific Performance Plan.
+ 2.4 LABORATORY TECHNICIAN
+2.4.       The duties of the laboratory technician in the Forensic Chemistry Unit are
+           covered by their specific Performance Plan.
+  2.5 BLOOD DRAW CONTRACT EMPLOYEES
+2.5.1      Outside staff is contracted to provide phlebotomy services for the laboratory.
+2.5.2      Per Vehicle Code Section 23158, the contract blood draw provider must staff
+           properly licensed or certified individuals.
+2.5.3. The Forensic Chemistry Unit supervisor and Purchasing handle the
+       contracting of blood drawing services.
+       Page 3 of 36                 Alcohol Manual               Approval date: July 2, 2025
+          3.0               SUBMISSIONS AND
+                             HANDLING
+ 3.1 IMPOUND SUBMISSIONS
+3.1.1   Blood evidence is impounded under an incident number and will be identified
+        with unique barcode numbers. One barcode number can be used to identify
+        one or more tubes of blood collected at the same time from the same subject.
+ 3.2 IMPOUND RECEIPT AND RETURN
+3.2.1   Impounds are generally stored in the Narcotics Vault. Each criminalist must
+        sign for custody of the item from Property or Narcotics Vault personnel.
+        3.2.1.1           Samples kept overnight will be stored in a working refrigerator.
+        3.2.1.2           Following analysis, the samples are returned sealed to the
+                          Narcotics Vault by the analyst.
+ 3.3 BLOOD ALCOHOL DISCREPANCY POLICY
+3.3.1   If an impound discrepancy occurs on a blood sample, the nature of the
+        discrepancy will be evaluated to determine if testing can continue.
+        3.3.1.1              If the discrepancy is a minor administrative error (such as a
+                             misspelling in the name) that can easily be addressed at the
+                             Vault or analyst level. The error will be corrected and the
+                             sample will be analyzed.
+                   3.3.1.1.1         A note regarding the correction will be put in the
+                                     EvidenceOnQ system or in analyst’s notes.
+        3.3.1.2           If the error is grievous (such as a misidentification or wrong
+                          label), the Vault Personnel or the criminalist will notify the
+                          officer. It is the impounding officer’s responsibility to rectify
+                          the error themselves or to provide the correct information to the
+                          vault personnel or criminalist so they can do it. Once the error is
+                          corrected, analysis may still be conducted.
+3.3.2   If the sample is analyzed prior to the error being noted, the correction process
+        will be documented in the criminalist’s notes and a corrected report will be
+        issued.
+3.3.3   If the sample is not analyzed a note will be added to EvidenceOnQ and the
+        external agency (City District Attorney’s Office) and impounding officer will be
+        notified.
+    Page 4 of 36                      Alcohol Manual                Approval date: July 2, 2025
+ 3.4 BLOOD DRAW GENERAL INFORMATION
+3.4.1   Blood draws are performed by licensed or certified contract personnel.
+3.4.2   The laboratory technician or criminalist will check for expired blood vials
+        during restocking. Criminalists will also check prior to transferring blood
+        samples to new tubes.
+3.4.3   All blood draws must be witnessed by an officer.
+3.4.4   The phlebotomist will initial and note the time of collection on the label. The
+        blood label, which should be generated through EvidenceOnQ, will be placed
+        onto the vial.
+3.4.5   Two vials of blood are recommended to be drawn into gray-top tubes for all
+        requests.
+3.4.6   Outer plastic storage tubes are used to house blood vials for testing.
+        3.4.6.1       The blood vials will be placed in the provided tubes, capped, and
+                      sealed.
+        3.4.6.2       Evidence tape should cover the tube cap and extend onto the
+                      sides of the container with the initials of the person sealing it
+                      across the tape and onto the container.
+        3.4.6.3       A second blood vial label, generated using EvidenceOnQ, will be
+                      placed on the storage tube.
+3.4.7   Analysis for blood alcohol concentration will only be performed if the sample
+        was collected 24 hours or less from the time of the incident.
+ 3.5 IMPROPERLY COLLECTED SAMPLES
+3.5.1   Blood samples submitted for alcohol analysis are typically collected in 10-mL
+        gray-stoppered blood vials containing sodium fluoride (100 mg), preservative,
+        and potassium oxalate (20 mg), anticoagulant. Standard 0.25% sodium
+        fluoride and 0.20% potassium oxalate vials may also be used. Any deviation
+        from expected sample vial conditions will be handled as follows:
+        3.5.1.1       The color of the stopper will be documented in the case notes
+                      for any color other than gray.
+        3.5.1.2       Samples from serum separator/plasma vials will not be
+                      analyzed.
+  3.6 DOCUMENTATION OF BLOOD SAMPLE COLLECTIONS
+3.6.1   Blood draws performed in Room 138 or off site will be entered into the
+        EvidenceOnQ system.
+    Page 5 of 36                  Alcohol Manual               Approval date: July 2, 2025
+3.6.2   The Subject’s name must be entered into the Owner field in EvidenceOnQ.
+        3.6.2.1           Samples drawn for the Medical Assistance Unit or Internal
+                          Affairs may be confidential. In those cases, case numbers may
+                          be used in place of subject names.
+  3.7 GENERAL SAMPLE HANDLING PROCEDURES
+3.7.1   Protective clothing will be worn when handling biological samples, including
+        lab coats, gloves, and full protective facemask when samples are opened.
+  3.8 TURN AROUND TIMES
+3.8.1   Routine alcohol analysis is typically completed within one week of
+        impounding.
+3.8.2   Felony blood sample analysis is typically completed within one business day of
+        impounding.
+  3.9 ALCOHOL SAMPLES SUBMITTED WITH A TOXICOLOGY REQUEST
+3.9.1   DUI alcohol results less than 0.100g%, those with 23152(f), 23152(g), 23153, or
+        191 charges, and those marked as having a DRE evaluation done will be
+        submitted to a contract laboratory for toxicology analysis. No action is
+        required by the submitting officer.
+        3.9.1.2            The general toxicology request form is generated in
+                           EvidenceOnQ using the following steps:
+                   3.9.1.2.1     Use barcode number to pull up the case in EvidenceOnQ.
+                   3.9.1.2.2     Check the boxes for Drug Testing, Comprehensive Drug
+                                 Panel, and Stop if General Positive
+                   3.9.1.2.3     Click save
+                   3.9.1.2.4     From the menu bar select Reports, then select External
+                                 Reports, followed by Biotox Lab. The system will
+                                 automatically prepare the Biotox form.
+                   3.9.1.2.5     Print this form, review and sign it, and provide it to the
+                                 Narcotics Vault personnel when you return the samples.
+3.9.2   If the alcohol results are > 0.100g%, and no justification was provided, the
+        sample will not be sent for toxicology analysis.
+3.9.3   A toxicology request can be completed by a detective for alcohol analysis of
+        non-DUI violations. These requests will generally be from the Sex Crimes,
+        Vice, or Homicide units.
+        3.9.3.1           The work requests are submitted to the clerical unit where they
+                          will be processed.
+        3.9.3.2           The clerical staff will enter the case completion information into
+                          the laboratory database system.
+    Page 6 of 36                     Alcohol Manual               Approval date: July 2, 2025
+        3.9.3.3       A copy of the request goes to the vault so the sample can be
+                      pulled for analysis.
+3.9.4   For samples collected for violations other than DUI, samples will be sent for
+        toxicology analysis using the following guidelines:
+        3.9.4.1       General Drug Panel – if collection was within 72 hours of the
+                      incident
+        3.9.4.2       Comprehensive Drug Panel – if collection was within 48 hours
+                      of the incident
+        3.9.4.3       Special Drugs and GHB – if collection was within 8 hours of the
+                      incident
+  3.10 BREATH ALCOHOL INSTRUMENTS AND SUBJECT TESTING
+        See Breath Alcohol Manual
+   Page 7 of 36                  Alcohol Manual               Approval date: July 2, 2025
+                          4.0 POLICIES
+  4.1 ALCOHOL ANALYSIS
+4.1.1   Criminalists must be thoroughly familiar with Title 17 of the California Code of
+        Regulations.
+4.1.2   Only one blood vial will be opened at any one time.
+4.1.3   Blood alcohol results are reported to three decimal places due to the accuracy,
+        sensitivity, and calculated uncertainty of measurement of our process.
+4.1.4   Blood alcohol results of greater than 0.000% but less than 0.010% are reported
+        as “negative.”
+4.1.5   Blood alcohol results of greater than 0.010% but less than 0.020% are reported
+        as “Ethanol Detected.”
+4.1.6   Blood alcohol results over 0.500 grams% are reported as “Greater than 0.500
+        g%.”
+4.1.7   Urine samples will not be routinely analyzed for alcohol.
+        4.1.7.1        Urine samples will only be tested if they are second void
+                       samples and no blood is available.
+  4.2 ACCEPTABLE CRITERIA FOR REPORTS
+4.2.1   All testing will require instrumental testing of two aliquots.
+4.2.2   Calibration requirements and calculated control values must meet
+        acceptability criteria in sections 9.1 and 9.2.
+4.2.3   Aliquots meet acceptability criteria in section 10.2.2.
+4.2.4   The criminalist may only report out results for those items that have been
+        analyzed.
+4.2.5   All reports will be technically and administratively reviewed prior to release.
+ 4.3 CONSUMING SAMPLES FOR ANALYSIS
+4.3.1   Occasionally, consuming a sample during analysis is required. In these
+        instances, the unit supervisor is notified. In addition, permission to consume
+        the sample should be obtained from the attorney assigned to the case or, if an
+        attorney has not been assigned to the case, the detective assigned to the case.
+        Three business days will be allowed after the criminalist has reached out to the
+    Page 8 of 36                  Alcohol Manual                  Approval date: July 2, 2025
+        attorney or detective before proceeding with evidence consumption in the
+        absence of a response. This process should be documented in the case notes.
+ 4.4 MARKING ANALYZED ITEMS
+4.4.1   Individual containers housing blood tubes, as well as the blood tubes, will be
+        marked with the criminalist’s initials.
+ 4.5 REQUESTS FOR EVIDENCE
+4.5.1   The laboratory will comply with court orders for release or splits of evidence.
+4.5.2   Samples will not be released until laboratory analysis has been completed.
+4.5.3   Whenever possible, the original criminalist will prepare the sample for release.
+4.5.4   The case packet will be annotated indicating the approximate volume, in
+        milliliters, of the material prepared, the incident number, barcode, date and
+        initials of the criminalist. A copy of the court order will be attached to the case
+        packet.
+4.5.5   The item to be released, and the copy of the court order received, will be
+        turned in to the Narcotics Vault for release.
+    Page 9 of 36                  Alcohol Manual                Approval date: July 2, 2025
+  5.0 CASE DOCUMENTATION
+ 5.1 NOTES
+5.1.1    Case note requirements follow the requirements stated in the laboratory
+         quality assurance manual for technical records.
+5.1.2    All note pages will contain the criminalist’s initials, page number, and the
+         date. Barcodes are used to identify items within the note pages.
+5.1.3    Notes must be legible and permanent ink must be used.
+5.1.4    Any irregularities, such as clotting, low sample volume, etc, will be
+         documented contemporaneously on the sequence sheet.
+         5.1.4.1        Biotox requires a minimum of 2 mL of blood for testing. Any
+                        sample estimated to contain less than this amount will be
+                        considered to have a low sample volume. The amount of blood
+                        can be estimated visually by using the graduated gray-top tube
+                        located in the blood alcohol room.
+5.1.5    Evidence disposition must be listed in notes packet.
+5.1.6    Notes must include the start and end dates of analysis
+5.1.7    Opinions and interpretations will be included in the notes.
+5.1.8    Calibrator and control lot numbers will be documented.
+5.1.9    All quantitative alcohol results will be recorded to six decimal places.
+5.1.10 Any printouts not used to form final conclusions, interpretations, or opinions
+       (ex: the run had to be repeated due to the failure of a control) may be
+       discarded, but the notes of the subsequent run must indicate that the test was
+       conducted and why the data was not kept.
+         5.1.10.1       If any portion of that run is to be reported, the notes packet
+                        must also indicate that any discarded test was conducted and
+                        why the data was not kept.
+5.1.11   Administrative documents will be included in the case packet as notes. All
+         pertinent case information, the criminalist’s initials, and date of inclusion
+         must be present.
+5.1.12 Communications affecting testing, or giving opinions or results beyond those
+       already released, must be documented.
+         5.1.12.1       The criminalist may document the communication via a printed
+                        email added to the case packet, by writing it into the case notes
+    Page 10 of 36                  Alcohol Manual                Approval date: July 2, 2025
+                             pages, or by using a communication log, with the exception of
+                             opinions for hypotheticals.
+                    5.1.12.1.1      Opinions for hypotheticals will be kept, by barcode
+                                    number, electronically or in a binder in the Forensic
+                                    Chemistry Unit.
+         5.1.12.2          The documentation must include who the communication was
+                           between, the date, a brief description of the topics or results
+                           discussed, and any decisions made during the communication.
+5.1.13   Quality incident summary forms, if applicable.
+ 5.2 REPORT FORMAT
+5.2.1    Criminalist’s conclusions are entered into the Narcotics Database.
+5.2.2    A Microsoft Excel report template is used to generate the report and must
+         include:
+         5.2.2.1           The last name/identifier of the defendant(s) listed on the
+                           barcodes analyzed
+         5.2.2.2           Blood draw date
+         5.2.2.3           Barcode numbers of the items analyzed
+         5.2.2.4           Bottle or vial type containing the sample
+         5.2.2.5           Criminalist’s name and PD ID number
+         5.2.2.6           Analysis performed
+         5.2.2.7            Results obtained
+                    5.2.2.7.1      Numerical results will be given to three decimal places.
+                    5.2.2.7.2      The associated current uncertainty of measurement will
+                                   be listed for all results between 0.020% and 0.500%.
+                    5.2.2.7.3      Results of less than 0.020%, and those greater than
+                                   0.500% will not have an uncertainty of measurement.
+         5.2.2.8           Date of Issuance
+         5.2.2.9           Initials of the technical and administrative reviewers and dates
+                           of reviews
+         5.2.2.10          Disposition of evidence
+5.2.3    The alcohol analysis report must contain specific information for the DMV
+         admin per se program. That includes the subject’s name, draw date, barcode
+         number, date of analysis, dates data is compiled and the report is generated,
+         results, analyst’s name, title, and signature.
+    Page 11 of 36                     Alcohol Manual               Approval date: July 2, 2025
+  5.3 DISTRIBUTION AND RETENTION
+5.3.1   Original case packets, identified by the date of analysis and the criminalist’s
+        initials, will be filed in the laboratory.
+5.3.2   Case packets are filed after scanning.
+5.3.3   Requests for copies of reports will be referred to the clerical staff.
+5.3.4   Defense attorneys will be referred to the prosecutor’s office for copies of
+        reports involving criminal cases.
+5.3.5   Requests for copies of reports for civil cases will be referred to the unit
+        supervisor.
+5.3.6   Copies of breath alcohol maintenance records, calibration check reports, and
+        GC instrument maintenance logs will be provided to the clerical staff by the
+        Forensic Chemistry Unit staff at the beginning of each month for distribution
+        to the appropriate end user.
+        5.3.6.1        Original records will be kept in the Forensic Chemistry Unit.
+5.3.7   All alcohol records will be maintained according to the Quality Assurance
+        policies.
+5.3.8   Subjects must personally appear at the Headquarters front desk of the Police
+        Department with their driver’s license, or DMV identification and photo
+        identification if their license was relinquished, to receive their results.
+ 5.4 NARCOTICS DATABASE
+5.4.1   Each impound must be imported into the Narcotics Database from the
+        EvidenceOnQ database by the case criminalist. Impounds are imported using
+        the following steps:
+        5.4.1.1        Open the Narcotics Database.
+        5.4.1.2        Click the “Scan Barcode” button.
+        5.4.1.3        Type or scan the barcode numbers of the items to be reported,
+                       this can be done individually or in a batch.
+        5.4.1.4        Select “Import.”
+        5.4.1.5        If you need to export data to Excel, click “Export.”
+        5.4.1.6        Close the window by selecting “Return” after the hourglass
+                       disappears.
+5.4.2   To enter data into the database
+    Page 12 of 36                 Alcohol Manual                 Approval date: July 2, 2025
+        5.4.2.1           Type or scan the barcode of one of the items. All previously
+                          entered items for that incident number should populate.
+        5.4.2.2           Click on the barcode item line and then click edit.
+        5.4.2.3           Add all necessary information and click “save” and then
+                          “return”
+        5.4.2.4           Repeat for all items to be reported.
+5.4.3   Reviewing and releasing results
+        5.4.3.1             After conducting a technical review of the case packet, the
+                            reviewer will review the data entered into the Narcotics
+                            Database and notify the analyst if any edits need to be made.
+                   5.4.3.1.1        Click “Bar Code” or “Incident Number” and type in the
+                                    appropriate number.
+                   5.4.3.1.2        For each barcode click the line of that item then click
+                                    “Edit” and ensure that all of the item testing
+                                    information matches the report and notes.
+                            5.4.3.1.2.1     Click “Return” after reviewing each one.
+                   5.4.3.1.3        For each item, if the information is correct, click the line
+                                    of that item and then click “Review.” This will release
+                                    the results.
+                   5.4.3.1.4        If any information is incorrect, work with the Criminalist
+                                    who did the work to correct the issues.
+        5.4.3.2           After conducting an administrative review of the case packet,
+                          the reviewer verify the release of the data entered into the
+                          Narcotics Database.
+   Page 13 of 36                      Alcohol Manual                 Approval date: July 2, 2025
+                    6.0 EQUIPMENT
+ 6.1 ALCOHOL EQUIPMENT LIST
+6.1.1   The Forensic Chemistry Unit utilizes the following items of equipment (see
+        chart below for specifics):
+        6.1.1.1       A Clarus 590 Gas Chromatograph, with a Turbo-matrix 110
+                      Headspace Sampler: for quantitating blood alcohol
+                      concentrations.
+        6.1.1.2       A Clarus 690 Gas Chromatograph, with a Turbo-matrix 110
+                      Headspace Sampler: for quantitating blood alcohol
+                      concentrations.
+        6.1.1.3       Auto Pipette/Dilutor: to draw up a preset amount of blood and
+                      internal standard then dispense both into a sample vial.
+        6.1.1.4       Refrigerator: for storage of standards and samples.
+        6.1.1.5       Tube Rocker: for mixing blood and samples prior to analysis.
+        6.1.1.6       Analytical Pipettes: to obtain specific quantities of components
+                      used to prepare solutions.
+ 6.2 HEADSPACE GC (HSGC) PERFORMANCE CHECKS
+6.2.1   Calibrators and controls (to include positive and negative controls, and a
+        specificity check solution) will be run with every batch of case samples and
+        after any maintenance that could affect calibration or retention time.
+        6.2.1.1       This system check will ensure that each compound of interest
+                      can be separated and identified, and that the quantitation being
+                      performed is accurate.
+        6.2.1.2       When these checks are run as the result of maintenance, the
+                      results will be evaluated as per sections 9.1 and 9.2 by a
+                      criminalist and initialed before being filed in the instrument’s
+                      binder.
+        6.2.1.3       If the result of the checks do not meet acceptable criteria, no
+                      casework will be conducted using that instrument until the
+                      problem is resolved. See section 7.4.
+6.2.2   Unit criminalists and laboratory technicians can conduct periodic cleaning and
+        maintenance of the HSGCs when needed.
+    Page 14 of 36                Alcohol Manual                Approval date: July 2, 2025
+6.2.3   Problems, maintenance, etc., are documented in the individual instrument’s
+        maintenance binder located in the alcohol analysis room.
+ 6.3 DILUTOR CALIBRATION AND PERFORMANCE CHECKS
+6.3.1   The dilutors are covered by outside vendor service contracts for repairs,
+        maintenance, and calibration, per Lab Quality Manual.
+6.3.2   Calibration will be performed by an outside vendor annually proving
+        traceability to NIST.
+        6.3.2.1       A label affixed to the dilutor will indicate the date of last
+                      calibration and due date of the next.
+        6.3.2.2       The Quality Assurance Manager will make arrangements for the
+                      calibration.
+6.3.3   Performance checks will be done quarterly on all dilutors in service.
+        6.3.3.1       An analytical balance, with current calibration, will be used to
+                      dynamically weigh three separate pipettings of 1000uL of
+                      distilled water and three separate pipettings of 1050uL of
+                      distilled water.
+        6.3.3.2       Each weighing will be done to two decimal places.
+        6.3.3.3       Each result must be 1.00g +/- the current balance UM and 1.05 g
+                      +/- the current balance UM, respectively.
+6.3.4   After any maintenance (with the exclusion of changing tubing), the dilutor
+        will either be recalibrated by an outside vendor (see 6.3.2) or performance
+        checks will be done (see 6.3.3).
+        6.3.4.1       Following the successful completion of the above, the dilutor
+                      can be placed back into service.
+6.3.5   Unit Criminalists and laboratory technicians can conduct periodic cleaning and
+        maintenance of the dilutors when needed.
+6.3.6   Problems, maintenance, etc., are documented in the maintenance binder
+        located in the alcohol analysis room.
+  6.4 UNCERTAINTY OF MEASUREMENT FOR BLOOD RESULTS
+6.4.1   The uncertainty of measurement (UM) will be determined for each instrument
+        which performs alcohol quantitation of blood samples.
+        6.4.1.1       The maximum calculated repeatability and accuracy and
+                      linearity measurements are incorporated in the calculation of
+                      combined standard uncertainty.
+        6.4.1.2       Expanded uncertainties will be calculated at the 95.45%
+                      confidence level
+    Page 15 of 36                Alcohol Manual                 Approval date: July 2, 2025
+                   6.4.1.2.1       Per Title 17 requirements, this value must be ≤ 0.005g%
+                                   for values under 0.100g% and ≤ 5% for values of
+                                   0.100g% or higher to be acceptable.
+        6.4.1.3            Standards must be Certified Reference Material (CRM) with
+                           values traceable to NIST Standardized Reference Material (SRM).
+        6.4.1.4            Analytical data and calculations used to determine the UM will
+                           be maintained in an uncertainty binder in the Forensic
+                           Chemistry Unit.
+        6.4.1.5            For initial UM calculations, over the course of five days (not
+                           necessarily consecutive), criminalists perform calibrations and
+                           quantitations using NIST traceable standards.
+                   6.4.1.5.1       New calibrations curves will be run with each sample set.
+                   6.4.1.5.2       Criminalists will run a minimum of 5 replicated each of
+                                   four standards of different ethanol concentrations with
+                                   each calibration curve.
+        6.4.1.6            The following formula will be used for the expanded
+                           uncertainty:
+                           U = u (repeatability ) + u (accuracy and linearity )
+                                                   2                              2
+                               c
+U = k × Uc         Where U is the expanded uncertainty and k is the coverage factor.
+6.4.2   The measured uncertainty will be re-established if the quantitation capability
+        of an instrument is affected through repair.
+        6.4.2.1            When a new criminalist is added to the unit, they will perform
+                           the above runs to calculate their contribution to the uncertainty
+                           of measurement. The values will be evaluated to confirm that
+                           the newly calculated UM is not higher than the one currently
+                           reported. If it is higher, the reported uncertainty of
+                           measurement will be recalculated.
+        6.4.2.2            When a change is made to the UM, all worksheets and
+                           workbooks used for calculations and reporting must be updated.
+                   6.4.2.2.1     Changes to calculations and equations must be checked
+                                 by a second analyst for accuracy prior to use in casework.
+                                 Predetermined values will be used and a record of these
+                                 checks will be kept.
+6.4.3   Control charts will used to look for trends and to evaluate the diluter, controls,
+        and material used in the analysis of blood samples, as well as to assess the UM
+        on an ongoing basis.
+        6.4.3.1            The charts will be updated by the analyst with every blood run
+                           and will be monitored by the Technical Lead.
+        6.4.3.2            Control chart values will be used to update the UM as needed.
+   Page 16 of 36                      Alcohol Manual                Approval date: July 2, 2025
+ 6.5 OTHER EQUIPMENT PERFORMANCE EVALUATION
+6.5.1   Refrigerators and freezers containing standards have thermometers and are
+        checked weekly to ensure they are within established ranges.
+        6.5.1.1       Current records are kept on the individual refrigerator and
+                      archived records will be kept in binders in the unit.
+        6.5.1.2       If temperatures are found to be out of range, temperature
+                      sensitive materials will be moved to another suitable location.
+6.5.2   Hoods are checked on a monthly basis by a Lab Safety representative.
+ 6.6 USE OF EQUIPMENT
+6.6.1   Use and maintenance of equipment will be restricted to those properly trained
+        to do so.
+6.6.2   Alcohols and other volatile organic solvents will not be used to wash or rinse
+        glassware used for alcohol analysis.
+ 6.7 STANDARD PREPARATION
+6.7.1   A standard log will be maintained on all standards used within the unit and
+        will include:
+        6.7.1.1       Name of the standard
+        6.7.1.2       Storage location
+        6.7.1.3       Manufacturer lot number
+        6.7.1.4       Expiration dates, if known
+        6.7.1.5       Lab standard or lot number
+6.7.2   Verification of standards will be done prior to casework via instrumental
+        analysis or manufacturer certificates.
+        6.7.2.1       The instrumental data will be evaluated as outlined in sections
+                      9.1 and 9.2.
+        6.7.2.2       Standards that do not pass verification will not be used.
+6.7.3   Verification information and manufacturer certificates of analysis will be kept
+        in binders labeled “Standard Verifications,” located in the Forensic Chemistry
+        Lab or will be kept electronically.
+6.7.4   Standards will be stored according to manufacturer specifications.
+        6.7.4.1       Standards stored refrigerated or frozen will be monitored
+                      weekly using thermometers.
+    Page 17 of 36                Alcohol Manual               Approval date: July 2, 2025
+                    6.7.4.1.1      If temperatures fall out of range, the standard will be
+                                   verified before use. If the standard cannot be verified it
+                                   will be discarded.
+6.7.5   Standards must be labeled with the name of the standard, lab standard
+        number, the date received or date inspected, and initials.
+  6.8 SOLUTION PREPARATION/TESTING
+6.8.1   A solution log will be maintained on all solutions used within
+        the unit and will include:
+        6.8.1.1             Name of the solution
+        6.8.1.2             What it is used for
+        6.8.1.3             Specific directions for preparation (see section 16)
+        6.8.1.4             The test used to verify the reagent and the
+                            expected results
+        6.8.1.5             Verification test results
+6.8.2   Each solution will be tested by a criminalist prior to use in casework.
+        6.8.2.1             The lot number for the new solution will not be assigned until
+                            the solution has been verified.
+                    6.8.2.1.1      The test date will indicate the first date of use and will be
+                                   used as the lot number for the solution except in the case
+                                   of the internal standard (see section 12.1).
+        6.8.2.2             Results of testing will be recorded in the solution log along with
+                            the initials of the Criminalist performing the test.
+        6.8.2.3             If the expected results are not obtained during solution
+                            verification, the solution will not be put in to use. See section
+                            7.4.
+6.8.3   Stock bottles containing solutions will be identified by the name of the
+        solution, lot number, and include any appropriate signal words.
+        6.8.3.1             Working solutions obtained from the stock bottles will be
+                            labeled with the same lot number, as well as with the name of
+                            the solution and specific hazards.
+6.8.4   Chemical and standard containers will be labeled with the date received, and
+        initials of the person checking them in.
+    Page 18 of 36                      Alcohol Manual                 Approval date: July 2, 2025
+        7.0 QUALITY ASSURANCE
+ 7.1 GENERAL QUALITY ASSURANCE
+7.1.1   General Quality Assurance Policies are covered by the Quality Manual.
+ 7.2 DEFINITIONS
+7.2.1   Annual – 12 months
+7.2.2   Weekly – Calendar week (Sunday-Saturday)
+ 7.3 MAINTENANCE LOGS
+7.3.1   Maintenance logs must be kept for the following instrumentation:
+        7.3.1.1       HSGCs
+        7.3.1.2       Dilutors
+7.3.2   Maintenance logs will contain the following information:
+        7.3.2.1       Make, model, and serial number
+        7.3.2.2       Record of all internal or external maintenance (ex: trimming the
+                      column, PM, etc), who performed it, and the date
+        7.3.2.3       Dates the instrument was removed from service
+        7.3.2.4       Testing results to return the instrument to service, who tested
+                      it, and the date
+ 7.4 CALIBRATION AND PERFORMANCE CHECKS
+7.4.1   If the result of any calibration or performance check does not meet acceptable
+        criteria, no casework will be conducted using that piece of equipment,
+        solution, or standard until the problem is resolved.
+        7.4.1.1       A Quality Incident Summary Form will be filled out, if applicable
+                      (see section 7.8).
+7.4.2   Whenever possible, the criminalist or laboratory technician discovering the
+        problem should attempt to troubleshoot the issue while communicating with
+        the rest of the unit that the piece of equipment, solution, or standard should
+        temporarily not be used in casework (does not need to be recorded in the
+        maintenance log). This communication must be done through the use of a
+        filled out “Troubleshooting” tag, at a minimum.
+    Page 19 of 36                Alcohol Manual               Approval date: July 2, 2025
+7.4.3   If troubleshooting fails, or the issue is persistent, the Technical Lead or
+        Supervisor will be notified to determine if the piece of equipment, solution, or
+        standard needs to be pulled from service.
+        7.4.3.1       If the equipment, solution, or standard needs to be pulled from
+                      service, this must be communicated to the rest of the unit
+                      through the use of a filled out “Out of Service” tag, at a
+                      minimum.
+7.4.4   If the issue has potentially affected released casework results the Technical
+        Lead and supervisor should be notified immediately to evaluate.
+7.4.5   All equipment maintenance, and any time a piece of equipment is removed
+        from or returned to service, it must be documented in the applicable
+        maintenance log.
+ 7.5 TECHNICAL AND ADMINISTRATIVE REVIEWS
+7.5.1   Reports will be technically and administratively reviewed prior to
+        dissemination following established review criteria.
+        7.5.1.1       Results can be released following a technical review.
+7.5.2   Technical reviewers must have a current satisfactory proficiency test or be
+        signed off in alcohol analysis in forensic chemistry.
+7.5.3   The reviewers will look at all technical worksheets, datasheets, and printouts
+        within the case packet.
+7.5.4   At the completion of their review, the reviewer will sign and date the report
+        and the first page of the criminalist’s notes.
+7.5.5   Administrative reviews are generally performed by the unit supervisor.
+7.5.6   The type of review conducted must be identifiable. If not otherwise specified,
+        a “T” by the initials indicates a technical review, and an “A” indicates an
+        administrative review.
+7.5.7   Narcotics database entries are checked and released by the admin reviewer
+        (see section 5.4.3).
+7.5.8   The criminalist that performed the work must address (correct or otherwise
+        resolve) all concerns raised by the technical reviewer.
+        7.5.8.1       Cases may not be transferred to another technical reviewer
+                      because of disagreements in the review process.
+        7.5.8.2       If no agreement can be reached, the criminalist will consult
+                      with the Technical Lead, together with the technical reviewer, to
+                      resolve the disagreement.
+    Page 20 of 36                Alcohol Manual                Approval date: July 2, 2025
+        7.5.8.3.      Quality Incident Summary Forms must be filled out, if
+                      applicable (see section 7.9).
+ 7.6 CASE REVIEW CRITERIA
+                             TECHNICIAL REVIEW
+                  Performed by a qualified Criminalist on all reports.
+ Barcodes and dates are properly recorded on notes and reports
+ Incident numbers and name(s) are properly recorded on reports when needed (ex:
+ reports for sexual assaults or homicides)
+ Evidence tubes or bottles are described
+ Proper laboratory approved procedures were used
+ Tests conducted or attempted and results obtained were documented
+ Appropriate controls, standards, and blanks were used
+ Supporting data, records, printouts, etc. are included
+ Instrument operating parameters are recorded
+ Criminalist’s results or conclusions are reasonable, appropriate, and supported by
+ the data, notes, and comments
+ Addresses all technical concerns with the criminalist who performed the analysis.
+ Consults with the Technical Lead, together with the criminalist who performed the
+ analysis, to resolve any conflicts that arise during technical review as necessary
+ Control charts have been updated.
+                         ADMINISTRATIVE REVIEW
+                       Performed by unit supervisor or designee.
+ Reports are complete
+ All pages are numbered appropriately
+ Writing is legible
+ Notes and records are permanent (i.e. ink)
+ Corrections are made by an initialed single strikeout, and date if needed; no info is
+ obliterated or erased
+ Criminalist’s initials and dates are on each page
+ A technical review has been performed by a qualified criminalist
+ 7.7 PROFICIENCY TESTING PROGRAM
+7.7.1   Each criminalist signed off to do alcohol analysis must satisfactorily complete
+        one proficiency test in alcohol analysis per calendar year.
+7.7.2   Analysis of the samples will follow the procedures and policies used to test
+        unknown case samples.
+7.7.3   All results of proficiency testing must be consistent with the test provider’s
+        results to be deemed satisfactory.
+        7.7.3.1       If the test results are unsatisfactory, the Technical Lead and
+                      Supervisor will assess the situation and determine the best
+                      course of action.
+    Page 21 of 36                 Alcohol Manual               Approval date: July 2, 2025
+                    7.7.3.1.1     Actions may include, but are not limited to, change in
+                                  procedure, reanalysis of samples, retraining, and
+                                  removal from casework.
+7.7.4   Criminalists will be notified of proficiency test results via a Proficiency Test
+        Record form.
+ 7.8 QUALITY INCIDENT SUMMARY FORM
+7.8.1   For any equipment failure, unexpected control result, or when a technical
+        policy is violated in the process of analysis, a Quality Incident Summary Form
+        (QIS) must be filled out.
+7.8.2   QISs will be filled out by the criminalist or laboratory technician who
+        discovered the issue when the issue is regarding an equipment failure or
+        unexpected control result. When the issue is regarding a failure to follow a
+        technical policy, the criminalist conducting the analysis will fill out the form.
+7.8.3   After filling out all pertinent information on the QIS, the form, along with all
+        supporting documentation, will be submitted to the Technical Lead for
+        tracking and any necessary follow up.
+7.8.4   QISs will be tracked and monitored by the Technical Lead to check for trends
+        that could indicate issues such as problems with lab equipment, training
+        inadequacies, or process failures.
+        7.8.4.1             The Technical Lead will follow up on each issue, and as
+                            appropriate:
+                    7.8.4.1.1     Take action to control and correct the issue.
+                    7.8.4.1.2     Address the consequences, to include evaluating
+                                  potentially effected casework.
+                    7.8.4.1.3     Ensure follow up action is completed and is effective.
+                    7.8.4.1.4     Escalate the issue to a CAR (see Quality Manual).
+7.8.5   Copies of QISs will be kept in maintenance, reagent, or standards binders,
+        associated case packets, and/or electronically as appropriate.
+        7.8.5.1            QISs included in case packets will be treated as notes.
+    Page 22 of 36                     Alcohol Manual               Approval date: July 2, 2025
+                    8.0 INSTRUMENTAL
+                       PREPARATION
+ 8.1 HSGC PREPARATION
+8.1.1   The current validated methods for each instrument, along with the settings,
+        will be maintained in a binder in the Forensic Chemistry Unit.
+        8.1.1.1        The method is capable of the analysis of a reference sample of
+                       known alcohol concentration within accuracy and precision
+                       limits determined by the uncertainty of measurement, and Title
+                       17.
+        8.1.1.2        The method is free from interference from anticoagulants and
+                       preservatives added to the sample.
+        8.1.1.3        The method gives test results that are always less than 0.010
+                       grams % when living subjects free of alcohol are tested.
+        8.1.1.4        The method is capable of analyzing ethanol with a specificity
+                       that is adequate and appropriate for traffic law enforcement.
+8.1.2   Baking out the instrument for at least one hour prior to running samples is
+        strongly recommended.
+        8.1.2.1        To bake out, turn the temperatures for the HS oven, GC oven,
+                       and needle to 200°C
+8.1.3   Ensure that all gas tanks have a minimum of 200 PSI remaining.
+8.1.4   Light the flame on the detectors, if they do not ignite automatically.
+8.1.5   At the completion of analysis turn off the flame gasses.
+8.1.6   Before making any GC parameter changes on the Perkin Elmer instruments,
+        you must release control of the instrument from the computer. See section
+        8.3.6.
+ 8.2 SOFTWARE PREPARATION
+8.2.1   Set up a data folder for the run.
+        8.2.1.1        Name using the date of the run in the following format
+                       MMDDYY. If there are multiple runs on one day, each
+                       subsequent run will have a unique sequence name (ex:
+                       MMDDYY-2, MMDDYYB, etc)
+    Page 23 of 36                 Alcohol Manual               Approval date: July 2, 2025
+8.2.2   Build a run sequence in TC Navigator
+        8.2.2.1           Open a recently used sequence and save it to the data folder you
+                          created.
+                  8.2.2.1.1      Give the sequence the same name as the folder.
+        8.2.2.2           Enter your run information on this template by scanning, or
+                          typing, in the sample barcodes.
+        8.2.2.3           Update the “number” and “data” fields for Channel A with
+                          consecutive numbers, then do the same for the “datb” field for
+                          Channel B.
+        8.2.2.4           After you have finished entering your run information, save the
+                          updated sequence.
+        8.2.2.5           Print a copy of the sequence for you case packet.
+                  8.2.2.5.1      Uncheck the “process information” box before printing.
+ 8.3 RUNNING THE SEQUENCE
+8.3.1   Load vials into their appropriate positions in the autosampler tray.
+8.3.2   From the Actions tab, choose “Set Up”
+        8.3.2.1           Click the box marked “Store Data in the above Paths” and select
+                          the data folder created for this run for the Raw and Results file
+                          pathways.
+        8.3.2.2            Set the starting row as 1 and the ending row as the row number
+                          of the calplot.exe. Click Ok
+8.3.3   On the headspace display, adjust the vial numbers to run to match the starting
+        and ending row numbers you set in the computer and press start.
+        8.3.3.1           The calibrators, controls, and line must be run and evaluated
+                          prior to running any casework samples.
+8.3.4   To run case samples, repeat the set up steps in the Actions tab and on the
+        headspace, entering the first case sample as the starting row and the final
+        control as the ending row.
+8.3.5   When the run is finished release control through the Run tab.
+    Page 24 of 36                   Alcohol Manual                Approval date: July 2, 2025
+        9.0 SAMPLE PREPARATION
+ 9.1 CALIBRATION PROCEDURE
+9.1.1   This method is calibrated for each run with a minimum of five different
+        concentrations of alcohol standards.
+        9.1.1.1       The line will not be forced through zero
+        9.1.1.2       The standards are purchased as Certified Reference Material
+                      (CRM) with values traceable to NIST Standardized Reference
+                      Material (SRM).
+9.1.2   The software calculates the calibration of the gas chromatograph from the
+        analysis of the alcohol standards.
+9.1.3   The results are reported to six decimal places for each standard and plotted on
+        a graph.
+9.1.4   The best fit line equation and R2 value are included on the calibration curve
+        printout.
+        9.1.4.1       The R2 value must be greater than or equal to 0.998 and
+                      recorded in the notes. A truncated value can be recorded if it is
+                      clear that the requirement has been met (ex: 0.998709 can be
+                      recorded as 0.998).
+        9.1.4.2       The calibrator concentration values are recalculated based on
+                      the newly created line. These calculated values must be within
+                      10% of the known value.
+        9.1.4.3       If the R2 and calibrators do not meet acceptable criteria, no
+                      casework will be conducted using that instrument until the
+                      problem is resolved. See section 7.4.
+ 9.2 INTERNAL STANDARD RECOVERY
+9.2.1   Using Channel A data, the area under the curve for the internal standard
+        component (internal standard recovery) of each of the five calibrators will be
+        averaged.
+9.2.2   The Channel A internal standard recovery for each control and sample will be
+        compared to this average.
+    Page 25 of 36                Alcohol Manual                Approval date: July 2, 2025
+        9.2.2.1          The internal standard recovery of the controls and samples
+                         must be within 10% of the average established by the calibrators
+                         to be acceptable.
+ 9.3 CALIBRATION CHECKS
+9.3.1   Controls are run to check the calibration and performance of the instrument.
+        9.3.1.1          Results of all controls will be documented in the case packet.
+9.3.2   Prior to running the calibrators, a specificity check solution (see section 12 for
+        composition) will be run.
+        9.3.2.1          The instrument must be capable of integrating and identifying
+                         all 5 peaks from the mixture in addition to the internal standard
+                         peak on both channels.
+        9.3.2.2          Ethanol and N-propanol must be fully resolved from every other
+                         compound.
+9.3.3   After the 0.5000% calibrator, a negative control will be run.
+        9.3.3.1          The negative control must be free of any ethanol and have no
+                         discernable, well-formed peaks other than n-propanol.
+9.3.4   Following the calibrators, 0.050%, 0.080%, 0.150%, and 0.400% NIST
+        traceable ethanol controls will be run.
+        9.3.4.1           The range of acceptable results for each of these controls is the
+                          value of the control +/- the current UM.
+                  9.3.4.1.1      Per Title 17, the UM at a 95% confidence interval cannot
+                                 exceed +/- 5% of the known value for sample at or above
+                                 0.100g% or +/- 0.005 of the known value for samples
+                                 under 0.100g% to be acceptable.
+9.3.5   A whole blood ethanol control will be run following the 0.400% control.
+        9.3.5.1          The whole blood ethanol control is analyzed in duplicate and
+                         must meet the requirements for case samples set out in section
+                         10.2.
+9.3.6   If the results of any of the above checks do not meet acceptable criteria, no
+        casework will be conducted using that instrument until the problem is
+        resolved. See section 7.4.9.2.7.
+9.3.7   After every 12 subject samples (24 injections) a set of 0.080% and 0.150%
+        NIST traceable ethanol controls will be run, which must meet the same criteria
+        as in 9. 3.4.1.
+    Page 26 of 36                   Alcohol Manual               Approval date: July 2, 2025
+        9.3.7.1            All samples (calibrators, controls, and subject samples) will be
+                           pipette consecutively and in the order in which they will be run.
+        9.3.7.2            Subject samples will only be reported if the control sets before
+                           and after the sample were each within acceptable limits.
+9.3.8. The last two injections of the run sequence will be a set of 0.080% and 0.150%
+       NIST traceable ethanol controls, which must meet the same criteria as in
+       9.3.4.1.
+ 9.4 WORKSHEET PREPARATION
+9.4.1   Samples must be imported into the Narcotics database from EvidenceOnQ, and
+        subsequently exported to Excel to be used to prepare the worksheet. See
+        section 5.4.
+        9.4.1.1       After exporting, the Excel sheet will automatically populate with
+                      the Barcode Number, Blood Draw Date, and Subject Name for
+                      each samples.
+        9.4.1.2            Close the Import/Export window.
+        9.4.1.3            Copy the information into a notes page.
+        9.4.1.4            Include the charge and number of vials on the worksheet.
+ 9.5 SAMPLE PREPARATION
+9.5.1   Prior to sampling, gently mix the samples on a tube rocker while pipetting the
+        calibrators and controls, allowing the samples to mix thoroughly and come to
+        room temperature.
+9.5.2   Check the headspace vials with a sizing cylinder prior to use. They must fit
+        easily without protruding out the bottom of the cylinder.
+9.5.3   The dilutor settings will be set to add 50 µL of the sample and 1000 µL of
+        internal standard.
+        9.5.3.1            Ensure that enough internal standard is in the reservoir for the
+                           entire run.
+        9.5.3.2             Prime the internal standard solution through the dilutor to
+                            remove all air bubbles and add fresh solution in the syringe and
+                            tubes.
+                    9.5.3.2.1      The dilutor should be primed any time bubbles are seen
+                                   building up during a run.
+                    9.5.3.2.2      Bubbles can indicate a leak in the system and the diluter
+                                   must be primed in an attempt to remove the bubbles
+                                   before continuing with sample preparation.
+    Page 27 of 36                     Alcohol Manual               Approval date: July 2, 2025
+                      9.5.3.2.2.1      If the problem continues, the dilutor will be
+                                       removed from service until the problem is
+                                       resolved. See section 7.4.
+        9.5.3.3       If necessary, wipe the pipette tip clean with a tissue to remove
+                      excess liquid. Be careful to avoid touching the end of the pipette
+                      tip.
+9.5.4   Universal biohazard precautions will be taken at all times.
+9.5.5   Verify the barcode number and sample name on the outer plastic tube against
+        the worksheet before opening it.
+        9.5.5.1       Initial and date the sample barcode label in the appropriate
+                      space.
+9.5.6   Remove the blood vial from its outer tube.
+        9.5.6.1       Verify the barcode number and sample name on the blood vial,
+                      if available, against the worksheet.
+        9.5.6.2       Initial and date the sample barcode label in the appropriate
+                      space
+9.5.7   Use a “Safe Needle” to extract a sample from the vial and dispense it into a
+        small disposable sample cup (0.5 mL).
+9.5.8   Place the dilutor pipette tip into the sample to be analyzed and push the
+        button on the handle to activate the dilutor sampling. Remove the pipette tip
+        from the solution and wipe the sides of the pipette with a tissue if needed,
+        being careful to avoid touching the end of the pipette tip.
+9.5.9   Verify the barcode number on the sample and write a corresponding unique
+        identifier on the headspace cap or vial.
+        9.5.9.1       Caps or vials may be labeled ahead of time but must be verified
+                      at time of sampling.
+9.5.10 Place the dilutor pipette tip into the appropriate headspace vial and push the
+       button on the pipette handle again to dispense the liquid into the vial.
+        9.5.10.1      All case samples are run in duplicate, so two vials will be
+                      prepared for each.
+9.5.11 Stopper the headspace vial with a gray butyl stopper and seal with an
+       aluminum crimp cap.
+9.5.12 Wipe the dilutor pipette tip clean and flush with internal standard when
+       needed.
+   Page 28 of 36                    Alcohol Manual              Approval date: July 2, 2025
+9.5.13 Place sealed vials in the instrument autosampler tray ensuring that the vial
+       location correctly corresponds to the run sequence.
+9.5.14 Discard the headspace vials into appropriate sharps containers at the
+       completion of the run.
+   Page 29 of 36                Alcohol Manual               Approval date: July 2, 2025
+                       10.0 RESULTS and
+                        CALCULATIONS
+ 10.1 INSTRUMENT CALCULATIONS
+10.1.1   The software calculates the amount of ethanol present in a sample using the
+         ratio of the peak area of ethanol to that of the internal standard and dividing
+         by the slope of the calibration line.
+ 10.2 SUBJECT SAMPLE CALCULATIONS
+10.2.1 Subject sample results will be recorded into the notes to six decimal places.
+10.2.2 Determine the average of the duplicates and then round to three decimal
+       places to get the result.
+         10.2.2.1          For results within the quantitation range, apply the current
+                           uncertainty of measurement to the rounded result to calculate
+                           the acceptability range for the duplicates.
+         10.2.2.2          Verify that the values of the duplicates, when rounded to three
+                           decimal places, are within the acceptability range.
+         10.2.2.3          If the values of the duplicates are within the acceptability range,
+                           report the average of the duplicates to three decimal places.
+         10.2.2.4           If the values of the duplicates are not within the acceptability
+                            range, the results will not be reported.
+                    10.2.2.4.1      In place of a result, the analyst will write “repeat” in the
+                                    results column of the notes.
+                            10.2.2.4.1.1    The notes will also indicate the reason that
+                                            sample must be repeated (i.e.: duplicates out of
+                                            range, failed control, etc).
+                    10.2.2.4.2      When repeat analyses are conducted, the notes of the
+                                    subsequent run will document which samples are being
+                                    repeated and the date of the original analysis.
+         10.2.2.5          For results outside of the quantitation range there are no
+                           calculated UM values. The average value will be used to
+                           determine which wording will be included on the report (see
+                           section 4.1). No additional calculations are required.
+10.2.3 Subject samples will only be reported if the control sets before and after the
+       sample were each within acceptable limits. If a control failed, see 10.2.2.4.1.
+    Page 30 of 36                      Alcohol Manual                Approval date: July 2, 2025
+                              11.0 COURT
+ 11.1 GENERAL COURT POLICIES
+11.1.1   General court policies are covered by the following references:
+         11.1.1.1       Quality Manual
+         11.1.1.2       City of San Diego Employee Code of Conduct Handbook
+         11.1.1.3       SDPD Procedure 1.11
+ 11.2 TESTIMONY REGARDING EFFECTS
+11.2.1   Testimony to the physiological effects of ethanol are handled by criminalists
+         fully trained to the effects. Being authorized to run blood samples and/or to
+         work the breath alcohol instruments is not sufficient.
+ 11.3 COURT EVALUATIONS
+11.3.1   Evaluations will be done a minimum of once per accreditation cycle in each
+         discipline.
+11.3.2   Evaluations will be performed by another qualified Criminalist.
+11.3.3   If a criminalist has not testified in a discipline during the accreditation cycle,
+         they will notify unit supervisor by email.
+11.3.4 Evaluation forms or emails are kept by QA and unit supervisor.
+ 11.4 COURT POLICY
+11.4.1   Criminalists generally operate on an “on-call” basis and should not appear on
+         the basis of a subpoena alone.
+11.4.2 A criminalist should be placed on-call when the actual date of the trial is
+       finalized and no later than the day before they are needed to allow time to
+       prepare the court packet.
+11.4.3 The prosecuting agency should maintain close communication with the
+       Criminalist on the day needed and allow a one-hour response time for court.
+11.4.4 If a Criminalist is unavailable for court, the unit supervisor will have the
+       technical reviewer testify.
+11.4.5 One analyst is assigned each month as the primary on-call trial analyst for
+       alcohol trials.
+    Page 31 of 36                  Alcohol Manual                 Approval date: July 2, 2025
+         11.4.5.1      This individual typically covers all breath alcohol trials for the
+                       month, DMV testimony, as well as testifying to the effects of
+                       alcohol for blood samples tested by a criminalist not qualified to
+                       make such testimony.
+                       11.4.5.1.1      When the qualified criminalists have agreed to a
+                                       1:1 rotation, the on-call analyst will be
+                                       responsible for tracking and disseminating the
+                                       above requests for the month.
+         11.4.5.2      If the on-call individual is not available, the supervisor will
+                       assign a qualified criminalists to testify.
+11.4.6 When a Criminalist is planning to be away from the office for three or more
+       business days, they must have an out of office memo issued to the district and
+       city attorneys, put an out of office autoreply on their email, and change their
+       voicemail to an out of office message for the duration of their absence.
+ 11.5 PROCESSING SUBPOENAS FOR ALCOHOL CASES
+11.5.1   Subpoenas are placed in the Forensic Chemistry Supervisor’s bin for
+         dissemination.
+11.5.2 Each criminalist is responsible to follow-up on their subpoenas.
+ 11.6 SUBPOENAS FOR CONTRACT PERSONNEL
+11.6.1   The laboratory is not responsible for receipt or distribution of subpoenas for
+         contract personnel.
+ 11.7 DISCOVERY REQUESTS
+11.7.1 Refer to the Quality Manual.
+    Page 32 of 36                 Alcohol Manual                Approval date: July 2, 2025
+       12.0 REAGENT and
+    SOLUTION PREPARATION
+12.1 Internal Standard Solution ~0.01g%
+     12.1.1               Partially fill a class A 2-liter volumetric flask with distilled
+                          water.
+     12.1.2               Add 0.25 mL of certified n-propanol (Fisher Scientific or
+                          equivalent) with an adjustable micropipette.
+     12.1.3               Stopper and mix.
+     12.1.4               Bring to volume with distilled H2O.
+     12.1.5               Stopper and mix thoroughly.
+     12.1.6               Label appropriately and store in the flask at room temperature
+                          or in the refrigerator.
+     12.1.7               The internal standard must be checked for extraneous peaks
+                          prior to use in casework samples.
+                 12.7.1.1         A sample is prepared like as a negative control and must
+                                  be run using the current blood alcohol method.
+                 12.7.1.2         If no additional peaks are seen, a lot number is assigned.
+                                  The lot number is given sequentially.
+                 12.7.1.3         If additional peaks are found, the solution will be
+                                  discarded and remade. Note: an investigation may be
+                                  needed to determine and address the source of the
+                                  additional peaks.
+12.2 Individual Specificity Check Solutions
+     12.2.1          Label five 2-liter volumetric flasks with the following:
+                 12.2.1.1    Acetaldehyde
+                 12.2.1.2    Methanol
+                 12.2.1.3    Isopropanol
+                 12.2.1.4    Acetone
+                 12.2.1.5    Ethanol.
+     12.2.2          Partially fill each with distilled H2O.
+     12.2.3          With an adjustable micropipettor and clean disposable tips,
+                     pipette the following amounts into its appropriately labeled
+                     flask:
+            12.2.3.1         0.25 mL of acetaldehyde (Acetaldehyde, ACS reagent,
+                             Mallinckrodt or equivalent)
+            12.2.3.2         0.25 mL of methanol (Methanol, GC Grade Reagent,
+                             Fisher Scientific or equivalent)
+            12.2.3.3         0.25 mL of isopropanol (Isopropanol, Spectral Grade 99.8
+                             %, EM Industries or equivalent)
+ Page 33 of 36                     Alcohol Manual                 Approval date: July 2, 2025
+                 12.2.3.4       0.25 mL of acetone (Acetone, Certified A.C.S. Reagent,
+                                Fisher Scientific or equivalent)
+                 12.2.3.5       0.40 mL absolute ethanol (Ethanol, 200 proof, Roseville
+                                or equivalent)
+     12.2.4              Stopper and mix each flask.
+     12.2.5              Bring each flask to volume with distilled H2O.
+     12.2.6              Stopper and mix each flask thoroughly.
+     12.2.7              Analyze the solutions to determine the retention time of each
+                         analyte.
+     12.2.8              The solution can be stored in labeled, capped glass bottles at
+                         room temperature indefinitely.
+12.3 Specificity Check Solution
+     12.3.1               Partially fill a 2-liter volumetric flask with distilled H2O.
+     12.3.2               With an adjustable micropipettor and clean disposable tips,
+                          pipette the following amounts into the flask:
+                 12.3.2.1         0.50 mL of acetaldehyde
+                 12.3.2.2         0.50 mL of methanol
+                 12.3.2.3         0.50 mL of isopropanol
+                 12.3.2.4         0.50 mL of acetone
+                 12.3.2.5         0.80 mL absolute ethanol.
+     12.3.3               Stopper and mix.
+     12.3.4               Bring to volume with distilled H2O.
+     12.3.5               Stopper and mix thoroughly.
+     12.3.6               Transfer the solution to red stopper vials using a winged
+                          infusion set (see 12.4).
+     12.3.7               Label vials appropriately.
+     12.3.8               Store at 2 to 8°C indefinitely after transferring.
+     12.3.9               The approximate ethanol concentration in the mixture is 0.030
+                          grams%.
+12.4 Procedure to Transfer Solutions from Flasks to Vacutainers ®
+     12.4.1               Equipment Required:
+                 12.4.1.1       Two winged infusion sets
+                 12.4.1.2       Two Vacutainer® holders
+                 12.4.1.3       Metal weight covered with parafilm
+                 12.4.1.4       Two Leur adapters
+     12.4.2             Each winged infusion set is connected to a Vacutainer® holder
+                        by means of a Leur adapter. See Figure 1.
+     12.4.3             The tubing is cut just above the needles and the needles are
+                        disposed of in a sharps container.
+     12.4.4             The tubing is held together in three places with Parafilm.
+     12.4.5             The weight is attached near the cut end of the tubing with
+                        Parafilm.
+ Page 34 of 36                    Alcohol Manual               Approval date: July 2, 2025
+    12.4.6      The tubing of the specially adapted winged infusion sets are
+                dropped into the container containing the solution.
+    12.4.7      One Vacutainer® tube is pushed onto each of the adapters in the
+                Vacutainer® holder.
+    12.4.8      The suction created by the vacuum draws the solution until the
+                tubes are full.
+    12.4.9      The first two tubes filled with the solution will be discarded as
+                they serve the purpose of flushing the transfer equipment.
+                                 Figure 1
+ WINGED INFUSION SET ADAPTED FOR TRANSFER OF ALCOHOL SOLUTIONS
+                    INTO VACUTAINER® TUBES
+Page 35 of 36             Alcohol Manual               Approval date: July 2, 2025
+                      13.0 APPROVED
+                      ABBREVIATIONS
+                                                                  Abbreviation
+                  Definition
+                                                       (no regard to capitalization or periods)
+Acetaldehyde detected                           AAD
+Acetone detected                                ACD
+Barcode label added                             B
+Blue-top tube                                   BT
+Drug Recognition Expert                         DRE
+Gray-top tube                                   GT
+Green-top tube                                  GNT
+Isopropanol detected                            IsoD
+Low sample volume                               LSV
+Methanol detected                               MET
+No initials on seal                             NIOS
+Not sealed                                      NS
+Purple-top tube                                 PT
+Sending to Biotox                               T
+Transferred, from - to                          →
+  Page 36 of 36                Alcohol Manual                       Approval date: July 2, 2025

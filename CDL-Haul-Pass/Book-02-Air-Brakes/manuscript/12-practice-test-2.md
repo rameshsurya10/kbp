@@ -4,11 +4,11 @@
 
 Another twenty-five questions, mixed across the whole book. Treat this like the real thing: no notes, answer every question, then score out of 25. **20 right passes.** Run the miss loop on anything you get wrong.
 
-**Q1.** A driver passes the written air brakes test but takes the road test in a vehicle without air brakes. The result is:
-A. The "L" restriction is removed
-B. The "L" restriction stays on the license
-C. The written test must be retaken
-D. The license is suspended
+**Q1.** Most states use about 25 questions on the air brakes knowledge test, with a passing score of:
+A. 60%
+B. 70%
+C. 80%
+D. 100%
 
 **Q2.** The governor lets the compressor start pumping again (cut-in) at about:
 A. 60 psi
@@ -34,11 +34,11 @@ B. 45 psi
 C. 60 psi
 D. 100 psi
 
-**Q6.** The alcohol evaporator helps:
-A. Cool the brakes on hills
-B. Reduce ice in the air system in cold weather
-C. Clean the linings
-D. Raise tank pressure
+**Q6.** In cold weather, the alcohol in the alcohol evaporator should be:
+A. Drained once a month
+B. Checked and refilled daily
+C. Replaced with water
+D. Left alone all winter
 
 **Q7.** Which braking method is correct for a hard stop in a vehicle WITHOUT ABS?
 A. Controlled braking — as hard as you can without locking the wheels
@@ -52,11 +52,11 @@ B. Chock the wheels and let the brakes cool
 C. Drain the tanks first
 D. Release the trailer air supply
 
-**Q9.** The application pressure gauge shows:
-A. How much air is in the tanks
-B. How much air pressure you are sending to the brakes
-C. The cut-out pressure
-D. The outside temperature
+**Q9.** Which of these is NOT fitted to every vehicle?
+A. A supply pressure gauge
+B. An application pressure gauge
+C. A brake pedal
+D. An air compressor
 
 **Q10.** On a trailer, the yellow ABS malfunction lamp is on the:
 A. Roof
@@ -94,11 +94,11 @@ B. The air build-up rate
 C. The spring-brake pressure
 D. The safety valve setting
 
-**Q16.** The stop-light switch turns on the brake lights when you:
-A. Start the engine
-B. Apply the brakes
-C. Drain the tanks
-D. Release the parking brake
+**Q16.** The stop-light switch is best described as:
+A. A hand-operated switch in the cab
+B. An air-operated electrical switch
+C. A mechanical low-air arm
+D. A type of slack adjuster
 
 **Q17.** A vehicle pulls hard to one side during the rolling service-brake test. This means:
 A. The brakes are working well
@@ -148,30 +148,30 @@ B. Three inches
 C. Six inches
 D. It should not move at all
 
-**Q25.** If you lose your brakes on a mountain grade, you should:
-A. Shut off the engine and coast
-B. Use a runaway-truck escape ramp
-C. Pull only the trailer air supply
-D. Speed up to the bottom
+**Q25.** A runaway-truck escape ramp is usually a long bed of:
+A. Gravel or sand
+B. Fresh asphalt
+C. Steel plate
+D. Water
 
 ### Answer Key — Practice Test 2
 
-**Q1: B** — Testing in a non-air-brake vehicle leaves the "L" restriction in place. (See 1.4)
+**Q1: C** — You need 80% to pass, which is 20 right out of 25. (See 1.2)
 **Q2: B** — The governor cut-in is about 100 psi. (See 5.2)
 **Q3: B** — Needing more pedal for the same speed is brake fade. (See 3.6, 7.3)
 **Q4: B** — Pulling the yellow diamond knob out sets the parking brakes. (See 4.3)
 **Q5: C** — The warning should come on by about 60 psi. (See 6.2)
-**Q6: B** — The alcohol evaporator reduces ice in cold weather. (See 3.3)
+**Q6: B** — In cold weather, check and refill the alcohol daily. (See 3.3)
 **Q7: A** — Controlled braking is braking hard without locking the wheels. (See 7.2)
 **Q8: B** — Don't set the parking brake on hot brakes; chock the wheels and let them cool. (See 4.4)
-**Q9: B** — The application gauge shows how much air you're sending to the brakes. (See 3.6)
+**Q9: B** — Not every vehicle has an application pressure gauge. (See 3.6)
 **Q10: B** — The trailer ABS lamp is on the left side. (See 8.3)
 **Q11: B** — Applied, a single vehicle loses no more than 3 psi per minute. (See 5.6)
 **Q12: B** — The slack adjuster turns the S-cam. (See 3.4)
 **Q13: B** — With ABS, press firmly and hold steady pressure. (See 8.2)
 **Q14: B** — Cross deep water slowly in low gear with light, steady pressure. (See 7.5)
 **Q15: B** — The air build-up rate has a time limit (85→100 in 45 sec). (See 5.3)
-**Q16: B** — The stop-light switch lights the brake lights when you apply the brakes. (See 3.6)
+**Q16: B** — It is an air-operated electrical switch that lights the brake lights. (See 3.6)
 **Q17: B** — Pulling to one side points to a brake problem. (See 6.2, 8.5)
 **Q18: B** — A heavy vehicle can be impossible to downshift once speed builds. (See 7.4)
 **Q19: B** — Released, a combination vehicle loses no more than 3 psi per minute. (See 5.6)
@@ -180,6 +180,6 @@ D. Speed up to the bottom
 **Q22: B** — Oil- or grease-soaked linings reduce braking and are a defect. (See 3.5)
 **Q23: B** — The warning (about 60) comes first; the spring brakes (20–45) act later. (See 5.5)
 **Q24: A** — In the driver check, a slack adjuster should move no more than about one inch. (See 6.4)
-**Q25: B** — Use a runaway-truck escape ramp if you lose your brakes. (See 7.4)
+**Q25: A** — Escape ramps are long beds of gravel or sand that stop a runaway truck. (See 7.4)
 
 \newpage

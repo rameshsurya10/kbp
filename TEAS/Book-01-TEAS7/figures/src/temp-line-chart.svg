@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 340" font-family="Georgia, 'Times New Roman', serif">
+  <!-- Original illustration for this book: line graph of Chart 2's hourly
+       temperature readings (8 AM 58, 10 AM 64, 12 PM 71, 2 PM 75, 4 PM 69),
+       drawn as plain SVG so no external figure source is needed. See
+       figures/SOURCES.md for the credit-line entry. -->
+  <rect x="0" y="0" width="560" height="340" fill="#FFFFFF" />
+  <text x="280" y="24" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Hourly temperature readings</text>
+
+  <!-- axes -->
+  <line x1="70" y1="270" x2="520" y2="270" stroke="#333333" stroke-width="1.5" />
+  <line x1="70" y1="40" x2="70" y2="270" stroke="#333333" stroke-width="1.5" />
+
+  <!-- horizontal gridlines + y labels (50 to 80 F, step 10) -->
+  <g font-size="12" fill="#444444">
+    <line x1="70" y1="270" x2="520" y2="270" stroke="#DDDDDD" stroke-width="1" />
+    <text x="60" y="274" text-anchor="end">50</text>
+    <line x1="70" y1="212" x2="520" y2="212" stroke="#DDDDDD" stroke-width="1" />
+    <text x="60" y="216" text-anchor="end">60</text>
+    <line x1="70" y1="154" x2="520" y2="154" stroke="#DDDDDD" stroke-width="1" />
+    <text x="60" y="158" text-anchor="end">70</text>
+    <line x1="70" y1="96" x2="520" y2="96" stroke="#DDDDDD" stroke-width="1" />
+    <text x="60" y="100" text-anchor="end">80</text>
+  </g>
+  <text x="24" y="155" text-anchor="middle" font-size="12" fill="#444444" transform="rotate(-90 24 155)">Temperature (deg F)</text>
+
+  <!-- data: 8AM=58 10AM=64 12PM=71 2PM=75 4PM=69, y = 270 - (v-50)*5.8
+       (points recomputed from this exact formula, fix round 2 finding N-3:
+       the first draft's points were 0.9 to 1.9 degF off their own axis) -->
+  <polyline points="110,223.6 210,188.8 310,148.2 410,125.0 510,159.8"
+            fill="none" stroke="#2E7D32" stroke-width="2.5" />
+  <g fill="#2E7D32">
+    <circle cx="110" cy="223.6" r="4" />
+    <circle cx="210" cy="188.8" r="4" />
+    <circle cx="310" cy="148.2" r="4" />
+    <circle cx="410" cy="125.0" r="4" />
+    <circle cx="510" cy="159.8" r="4" />
+  </g>
+  <g font-size="12" fill="#111111" text-anchor="middle">
+    <text x="110" y="210.6">58</text>
+    <text x="210" y="175.8">64</text>
+    <text x="310" y="135.2">71</text>
+    <text x="410" y="112.0">75</text>
+    <text x="510" y="146.8">69</text>
+  </g>
+
+  <!-- x labels -->
+  <g font-size="12" fill="#444444" text-anchor="middle">
+    <text x="110" y="290">8 AM</text>
+    <text x="210" y="290">10 AM</text>
+    <text x="310" y="290">12 PM</text>
+    <text x="410" y="290">2 PM</text>
+    <text x="510" y="290">4 PM</text>
+  </g>
+  <text x="295" y="316" text-anchor="middle" font-size="12" fill="#444444">Time of day</text>
+</svg>

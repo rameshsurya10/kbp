@@ -1,0 +1,301 @@
+{
+ "style": "P. Premium S-curve: light field + royal blue, gold ribbon, typography, medallion",
+ "dims_in": [
+  17.9167,
+  11.25,
+  0.6666
+ ],
+ "dims_ok": true,
+ "zone_violations": [],
+ "spine_ends_in": [
+  1.38,
+  1.387
+ ],
+ "fold_maxdev_from_spine_row": [
+  0,
+  1
+ ],
+ "barcode_text_hits": [],
+ "barcode_area_range": 3,
+ "contrast": [
+  [
+   "front kicker",
+   5.27
+  ],
+  [
+   "front title:HESI",
+   15.1
+  ],
+  [
+   "front title:A2",
+   7.73
+  ],
+  [
+   "front title:STUDY",
+   14.85
+  ],
+  [
+   "front title:GUIDE",
+   14.94
+  ],
+  [
+   "front subtitle:1",
+   7.71
+  ],
+  [
+   "front subtitle:2",
+   10.37
+  ],
+  [
+   "front subtitle:2",
+   10.35
+  ],
+  [
+   "front check:All 7 academic sec",
+   15.39
+  ],
+  [
+   "front check:Every answer expla",
+   15.35
+  ],
+  [
+   "front check:Full-length 310-qu",
+   15.23
+  ],
+  [
+   "front check:Full-length 310-qu",
+   15.23
+  ],
+  [
+   "front check:Full-color medical",
+   15.1
+  ],
+  [
+   "front check:Full-color medical",
+   15.1
+  ],
+  [
+   "front badge:number",
+   8.89
+  ],
+  [
+   "front badge:practice",
+   8.73
+  ],
+  [
+   "front badge:questions",
+   8.52
+  ],
+  [
+   "front exam:+ FULL-LENGTH",
+   5.28
+  ],
+  [
+   "front exam:310-QUESTION",
+   8.17
+  ],
+  [
+   "front exam:PRACTICE EXAM",
+   8.29
+  ],
+  [
+   "front author",
+   8.4
+  ],
+  [
+   "eBook kicker",
+   5.27
+  ],
+  [
+   "eBook title:HESI",
+   14.85
+  ],
+  [
+   "eBook title:A2",
+   7.73
+  ],
+  [
+   "eBook title:STUDY",
+   14.82
+  ],
+  [
+   "eBook title:GUIDE",
+   14.85
+  ],
+  [
+   "eBook subtitle:1",
+   7.71
+  ],
+  [
+   "eBook subtitle:2",
+   10.43
+  ],
+  [
+   "eBook subtitle:2",
+   10.37
+  ],
+  [
+   "eBook check:All 7 academic sec",
+   15.39
+  ],
+  [
+   "eBook check:Every answer expla",
+   15.35
+  ],
+  [
+   "eBook check:Full-length 310-qu",
+   15.35
+  ],
+  [
+   "eBook check:Full-length 310-qu",
+   15.23
+  ],
+  [
+   "eBook check:Full-color medical",
+   15.23
+  ],
+  [
+   "eBook check:Full-color medical",
+   15.1
+  ],
+  [
+   "eBook badge:number",
+   8.89
+  ],
+  [
+   "eBook badge:practice",
+   8.73
+  ],
+  [
+   "eBook badge:questions",
+   8.52
+  ],
+  [
+   "eBook exam:+ FULL-LENGTH",
+   5.21
+  ],
+  [
+   "eBook exam:310-QUESTION",
+   8.06
+  ],
+  [
+   "eBook exam:PRACTICE EXAM",
+   8.06
+  ],
+  [
+   "eBook author",
+   8.42
+  ],
+  [
+   "back HESI A2  \u00b7  FULL-COLOR STUDY GUIDE",
+   5.36
+  ],
+  [
+   "back SECTION BY SECTION.",
+   8.42
+  ],
+  [
+   "back SHOW UP READY.",
+   5.53
+  ],
+  [
+   "back This full-color guide covers all s",
+   7.62
+  ],
+  [
+   "back Reading Comprehension, Vocabulary,",
+   7.72
+  ],
+  [
+   "back Anatomy and Physiology. Every chap",
+   7.74
+  ],
+  [
+   "back closes with a full practice set, s",
+   7.85
+  ],
+  [
+   "back WHAT'S INSIDE",
+   5.97
+  ],
+  [
+   "back 800 practice questions, all printe",
+   8.09
+  ],
+  [
+   "back An explanation for every answer, i",
+   8.11
+  ],
+  [
+   "back A full-length 310-question practic",
+   8.22
+  ],
+  [
+   "back Full-color medical illustrations",
+   8.34
+  ],
+  [
+   "back A formula and conversion sheet and",
+   8.38
+  ],
+  [
+   "back No QR codes, no website, no app: e",
+   9.96
+  ],
+  [
+   "back disclaimer",
+   6.38
+  ],
+  [
+   "back disclaimer",
+   6.46
+  ],
+  [
+   "back disclaimer",
+   6.46
+  ],
+  [
+   "spine title vs sp_top",
+   8.03
+  ],
+  [
+   "spine title vs sp_bot",
+   10.6
+  ],
+  [
+   "spine author vs sp_top",
+   5.19
+  ],
+  [
+   "spine author vs sp_bot",
+   6.85
+  ]
+ ],
+ "min_contrast": 5.19,
+ "min_contrast_at": "spine author vs sp_top",
+ "trademark_verbatim": true,
+ "teas_palette_px": {
+  "teas_teal": 0,
+  "teas_teal_top": 0,
+  "teas_orange": 0,
+  "teas_gold": 0
+ },
+ "teas_px_inside_licensed_art": {
+  "teas_teal": 0,
+  "teas_teal_top": 0,
+  "teas_orange": 0,
+  "teas_gold": 0
+ },
+ "teas_guard_nudged_px": [
+  182,
+  400
+ ],
+ "spelling_unknown": [
+  "Elsevier",
+  "HESI"
+ ],
+ "spelling_unknown_extra": [],
+ "placeholder_hits": [],
+ "pagecount": "OK (296)",
+ "AUDIT": "ALL PASS"
+}

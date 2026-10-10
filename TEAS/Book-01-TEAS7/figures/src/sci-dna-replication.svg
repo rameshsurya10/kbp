@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" font-family="Georgia, 'Times New Roman', serif">
+  <!-- Original illustration for this book: schematic of DNA replication (semiconservative copying) showing 5'->3' polarity: the parent double helix unzips at a replication fork that moves toward the still-intact parent duplex; the leading strand (whose template has its 3' end at the fork) is synthesized continuously toward the fork, and the lagging strand (whose template has its 5' end at the fork) is synthesized as discontinuous Okazaki fragments, each growing away from the fork. Substitutes for a figure the Servier Medical Art Nucleic-acids deck does not include (see task-6-report.md); directionality cross-checked against a general biology reference before use
+       Credit line: original illustration by the author. See figures/SOURCES.md. -->
+  <rect x="0" y="0" width="400" height="600" fill="#FFFFFF" />
+  <text x="200.0" y="24" text-anchor="middle" font-size="15" font-weight="bold" fill="#1A1A1A">DNA replication</text>
+  <text x="200.0" y="42" text-anchor="middle" font-size="9.5" fill="#555555">original double helix</text>
+  <!-- Round 5 (N17): strand-end labels moved beside the strand tops, clear of the heading. -->
+  <line x1="165" y1="58" x2="165" y2="170" stroke="#1A1A1A" stroke-width="3" />
+  <line x1="235" y1="58" x2="235" y2="170" stroke="#1A1A1A" stroke-width="3" />
+  <line x1="165" y1="74" x2="235" y2="74" stroke="#B23A48" stroke-width="2.5" />
+  <line x1="165" y1="96" x2="235" y2="96" stroke="#B23A48" stroke-width="2.5" />
+  <line x1="165" y1="118" x2="235" y2="118" stroke="#B23A48" stroke-width="2.5" />
+  <line x1="165" y1="140" x2="235" y2="140" stroke="#B23A48" stroke-width="2.5" />
+  <text x="158" y="66" text-anchor="end" font-size="9" fill="#1A1A1A">3'</text>
+  <text x="242" y="66" text-anchor="start" font-size="9" fill="#1A1A1A">5'</text>
+  <text x="200" y="186" text-anchor="middle" font-size="9" fill="#555555">replication fork</text>
+  <path d="M165,170 C155,210 85,230 70,250 L70,500" fill="none" stroke="#1A1A1A" stroke-width="3" />
+  <path d="M235,170 C245,210 315,230 330,250 L330,500" fill="none" stroke="#1A1A1A" stroke-width="3" />
+  <text x="70" y="516" text-anchor="middle" font-size="8.5" fill="#1A1A1A">5'</text>
+  <text x="330" y="516" text-anchor="middle" font-size="8.5" fill="#1A1A1A">3'</text>
+  <line x1="130" y1="265" x2="130" y2="320" stroke="#B23A48" stroke-width="3" />
+  <path d="M125,310 L130,320 L135,310" fill="none" stroke="#B23A48" stroke-width="2.5" />
+  <line x1="130" y1="342" x2="130" y2="397" stroke="#B23A48" stroke-width="3" />
+  <path d="M125,387 L130,397 L135,387" fill="none" stroke="#B23A48" stroke-width="2.5" />
+  <line x1="130" y1="419" x2="130" y2="474" stroke="#B23A48" stroke-width="3" />
+  <path d="M125,464 L130,474 L135,464" fill="none" stroke="#B23A48" stroke-width="2.5" />
+  <text x="130" y="255" text-anchor="middle" font-size="8" fill="#B23A48">5'</text>
+  <text x="130" y="516" text-anchor="middle" font-size="8.5" fill="#B23A48">3'</text>
+  <line x1="270" y1="265" x2="270" y2="500" stroke="#B23A48" stroke-width="3" />
+  <path d="M265,277 L270,265 L275,277" fill="none" stroke="#B23A48" stroke-width="2.5" />
+  <text x="270" y="255" text-anchor="middle" font-size="8" fill="#B23A48">3'</text>
+  <text x="270" y="516" text-anchor="middle" font-size="8.5" fill="#B23A48">5'</text>
+  <line x1="70" y1="281" x2="130" y2="281" stroke="#BBBBBB" stroke-width="2" />
+  <line x1="270" y1="281" x2="330" y2="281" stroke="#BBBBBB" stroke-width="2" />
+  <line x1="70" y1="303" x2="130" y2="303" stroke="#BBBBBB" stroke-width="2" />
+  <line x1="270" y1="303" x2="330" y2="303" stroke="#BBBBBB" stroke-width="2" />
+  <line x1="70" y1="325" x2="130" y2="325" stroke="#BBBBBB" stroke-width="2" />
+  <line x1="70" y1="347" x2="130" y2="347" stroke="#BBBBBB" stroke-width="2" />
+  <line x1="270" y1="347" x2="330" y2="347" stroke="#BBBBBB" stroke-width="2" />
+  <line x1="70" y1="369" x2="130" y2="369" stroke="#BBBBBB" stroke-width="2" />
+  <line x1="270" y1="369" x2="330" y2="369" stroke="#BBBBBB" stroke-width="2" />
+  <line x1="70" y1="391" x2="130" y2="391" stroke="#BBBBBB" stroke-width="2" />
+  <line x1="270" y1="391" x2="330" y2="391" stroke="#BBBBBB" stroke-width="2" />
+  <line x1="70" y1="413" x2="130" y2="413" stroke="#BBBBBB" stroke-width="2" />
+  <line x1="70" y1="435" x2="130" y2="435" stroke="#BBBBBB" stroke-width="2" />
+  <line x1="270" y1="435" x2="330" y2="435" stroke="#BBBBBB" stroke-width="2" />
+  <line x1="70" y1="457" x2="130" y2="457" stroke="#BBBBBB" stroke-width="2" />
+  <line x1="270" y1="457" x2="330" y2="457" stroke="#BBBBBB" stroke-width="2" />
+  <line x1="70" y1="479" x2="130" y2="479" stroke="#BBBBBB" stroke-width="2" />
+  <text x="70" y="534" text-anchor="middle" font-size="8.5" fill="#1A1A1A">original</text>
+  <text x="130" y="534" text-anchor="middle" font-size="8.5" fill="#B23A48">lagging (new)</text>
+  <text x="270" y="534" text-anchor="middle" font-size="8.5" fill="#B23A48">leading (new)</text>
+  <text x="330" y="534" text-anchor="middle" font-size="8.5" fill="#1A1A1A">original</text>
+  <text x="200.0" y="558" text-anchor="middle" font-size="9.5" fill="#555555">DNA polymerase builds new strands 5′ to 3′ only: the leading</text>
+  <text x="200.0" y="574" text-anchor="middle" font-size="9.5" fill="#555555">strand grows in one piece; the lagging strand grows as</text>
+  <text x="200.0" y="590" text-anchor="middle" font-size="9.5" fill="#555555">short Okazaki fragments later joined by DNA ligase.</text>
+</svg>

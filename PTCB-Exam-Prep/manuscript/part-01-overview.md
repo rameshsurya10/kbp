@@ -200,17 +200,17 @@ D. Federal Requirements
 
 **Q5.** Which of the following is NEW to the 2026 PTCE outline?
 
-A. Sterile compounding
+A. DSCSA serialization and tracking
 B. CSA scheduling
-C. DSCSA serialization and tracking
+C. Sterile compounding
 D. HIPAA
 
 **Q6.** Which topic was REMOVED from the 2026 PTCE outline?
 
 A. USP <797>
-B. Non-sterile compounding procedures
+B. CSA Schedule II procedures
 C. Drug interactions
-D. CSA Schedule II procedures
+D. Non-sterile compounding procedures
 
 **Q7.** What is the passing scaled score for the PTCE?
 
@@ -287,9 +287,9 @@ D. 22
 
 **Q4: D** — Federal Requirements increased from 12.5% to 18.75%, a 6.25 percentage-point increase — the largest single shift in the 2026 outline. (See 1.2)
 
-**Q5: C** — FDA product serialization and tracking under the DSCSA is new to the 2026 outline. Sterile compounding, CSA scheduling, and HIPAA were all on the previous outline. (See 1.2)
+**Q5: A** — FDA product serialization and tracking under the DSCSA is new to the 2026 outline. Sterile compounding, CSA scheduling, and HIPAA were all on the previous outline. (See 1.2)
 
-**Q6: B** — Non-sterile compounding procedures were removed from the 2026 outline. USP <797> (sterile), drug interactions, and CSA Schedule II procedures all remain testable. (See 1.2)
+**Q6: D** — Non-sterile compounding procedures were removed from the 2026 outline. USP <797> (sterile), drug interactions, and CSA Schedule II procedures all remain testable. (See 1.2)
 
 **Q7: C** — The passing scaled score is 1,400 on a 1,000–1,600 scale. (See 1.4)
 

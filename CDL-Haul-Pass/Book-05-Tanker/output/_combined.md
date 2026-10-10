@@ -730,11 +730,11 @@ B. Forward surge
 C. The engine  
 D. Side-to-side surge  
 
-**Q5.** You should never drive a tank vehicle with:  
-A. An open valve or open manhole cover  
-B. A baffled tank  
-C. The headlights on  
-D. A full fuel tank  
+**Q5.** If a tank is fitted with a built-in fire extinguisher, the driver must check that it is:  
+A. Present and working  
+B. Removed before loading  
+C. Stored loose in the cab instead  
+D. Empty and unpressurized  
 
 **Q6.** The tank type with the strongest surge is the:  
 A. Baffled tank  
@@ -772,11 +772,11 @@ B. 20 questions, 80%
 C. 50 questions, 70%  
 D. 100 questions, 90%  
 
-**Q12.** Before driving, the intake, discharge, and cut-off valves should be:  
-A. Open  
-B. Removed  
-C. Closed and not leaking  
-D. Painted  
+**Q12.** Along with tank defects, a rig also stays parked for an out-of-service problem with the:  
+A. Sun visor or seat covers  
+B. Trailer lettering  
+C. Brakes, steering, tires, or lights  
+D. Sleeper bunk  
 
 **Q13.** Surge is especially dangerous on ice because it can:  
 A. Freeze the load  
@@ -790,11 +790,11 @@ B. Only if the liquid is hazardous
 C. Only for fuel  
 D. Only on interstate trips  
 
-**Q15.** When loading a compartmented tank, you should:  
-A. Put all the weight on the rear  
-B. Balance the weight so no axle is overloaded  
-C. Fill only the front compartment  
-D. Leave the manhole covers open  
+**Q15.** A tank is built with several compartments so that one rig can:  
+A. Eliminate surge entirely  
+B. Carry different products or make several deliveries  
+C. Ride with no outage  
+D. Skip the pre-trip inspection  
 
 ### Answer Key — Mixed Review 1
 
@@ -802,17 +802,17 @@ D. Leave the manhole covers open
 **Q2: B** — X = Hazmat (H) + Tank Vehicles (N). (See 1.4)  
 **Q3: C** — Surge is the wave action in a partly filled tank. (See 3.1)  
 **Q4: D** — Baffles control front-to-back surge, not side-to-side. (See 3.2)  
-**Q5: A** — Never drive with an open valve or open manhole cover. (See 2.3)  
+**Q5: A** — Special-purpose equipment, including a built-in fire extinguisher, must be present and working. (See 2.2)  
 **Q6: B** — Smooth-bore (unbaffled) tanks have the strongest surge. (See 3.3)  
 **Q7: C** — N is earned on the written knowledge test; there's no separate N driving test. (See 1.1)  
 **Q8: D** — A clogged vent can build dangerous pressure or vacuum. (See 2.2)  
 **Q9: A** — A bulkhead is solid and separates compartments; a baffle has holes. (See 3.4)  
 **Q10: B** — Food tanks are smooth-bore so the inside can be fully, sanitarily cleaned. (See 3.3)  
 **Q11: B** — About 20 questions, 80% to pass (count can vary by state). (See 1.3)  
-**Q12: C** — Valves must be closed and not leaking before driving. (See 2.2)  
+**Q12: C** — Standard out-of-service problems with the brakes, steering, tires, or lights park the tank too. (See 2.4)  
 **Q13: D** — Surge keeps acting after a stop and can push a truck forward on ice. (See 3.1)  
 **Q14: A** — The rule is about tank capacity, not the cargo; bulk milk or water can trigger N. (See 1.2)  
-**Q15: B** — Balance the weight so no axle is overloaded. (See 3.4)  
+**Q15: B** — Compartments let one rig carry different products or deliver to several stops. (See 3.4)  
 
 
 
@@ -1241,11 +1241,11 @@ B. Brake early
 C. Keep steady pressure  
 D. Look far ahead  
 
-**Q10.** Different liquids need different amounts of outage because they:  
-A. Cost different amounts  
-B. Expand by different amounts  
-C. Weigh the same  
-D. Are all food-grade  
+**Q10.** A tank's size alone does not decide how much you may load, because you must also stay within:  
+A. The tank's paint warranty  
+B. Outage and the legal weight limits  
+C. The number of compartments  
+D. The posted ramp speed  
 
 **Q11.** A tank driver should keep a following distance that is:  
 A. Shorter than normal  
@@ -1265,11 +1265,11 @@ B. Resale price
 C. Manufacturer  
 D. Color code  
 
-**Q14.** Most tanker rollovers happen:  
-A. While parked  
-B. In curves and on ramps taken too fast  
-C. On straight, flat roads  
-D. During inspection  
+**Q14.** A tank driver brakes early and stays farther back because the load:  
+A. Gets lighter as the truck slows  
+B. Keeps moving after you do and pushes the truck  
+C. Locks the wheels by itself  
+D. Lowers the center of gravity  
 
 **Q15.** A partly full tank of a dense liquid still presents:  
 A. No surge at all  
@@ -1288,11 +1288,11 @@ D. An empty load
 **Q7: C** — Liquids expand as they warm, so you leave outage. (See 4.1)  
 **Q8: D** — Take curves and ramps well below the posted speed. (See 5.3)  
 **Q9: A** — Don't release the brakes too soon; surge can shove the truck. (See 5.4)  
-**Q10: B** — Different liquids expand by different amounts. (See 4.2)  
+**Q10: B** — Volume is not the only limit; outage and the legal weight limits apply at the same time. (See 4.3)  
 **Q11: C** — Keep a longer following distance than normal. (See 5.4)  
 **Q12: D** — Surge can shove the truck forward when you release too soon. (See 5.4)  
 **Q13: A** — The driver must know the load's outage requirement. (See 4.2)  
-**Q14: B** — Most rollovers happen in curves and on ramps taken too fast. (See 5.3)  
+**Q14: B** — The load doesn't stop when you do; it keeps moving and pushes the truck. (See 5.4)  
 **Q15: C** — A partly full tank of any liquid still surges strongly. (See 4.4, and 3.1)  
 
 
@@ -1496,11 +1496,11 @@ B. The brakes
 C. Side-to-side surge  
 D. The engine  
 
-**Q3.** You should never load a cargo tank:  
-A. In the morning  
-B. Without a placard  
-C. With water  
-D. Completely full  
+**Q3.** Besides the kind of liquid, the outage a load needs depends on its:  
+A. Resale value  
+B. Shipper  
+C. Delivery distance  
+D. Temperature when it is filled  
 
 **Q4.** Tank vehicles roll over easily because of their:  
 A. High center of gravity  
@@ -1520,11 +1520,11 @@ B. Fuel lamp
 C. ABS malfunction lamp  
 D. Door lamp  
 
-**Q7.** A smooth-bore (unbaffled) tank has:  
-A. Solid bulkheads  
-B. The weakest surge  
-C. No surge  
-D. The strongest surge  
+**Q7.** Counting on baffles to keep a tanker upright is a mistake because baffles are:  
+A. Illegal on most tanks  
+B. Found only on food tankers  
+C. Installed outside the shell  
+D. Partial help against surge, not full protection  
 
 **Q8.** The X endorsement combines:  
 A. Tank (N) and Hazmat (H)  
@@ -1556,41 +1556,41 @@ B. Shrink when warm
 C. Never change size  
 D. Get lighter  
 
-**Q13.** On a slippery road, a retarder can cause:  
-A. Better grip  
-B. The drive wheels to skid  
-C. A lower load  
-D. The tank to seal  
+**Q13.** A retarder slows the truck without the brakes and may be:  
+A. Mounted inside the tank  
+B. An engine, exhaust, or driveline type  
+C. Part of the manhole cover  
+D. A kind of baffle  
 
-**Q14.** A bulkhead differs from a baffle because a bulkhead is:  
-A. Outside the tank  
-B. Full of holes  
-C. Solid and separates compartments  
-D. Part of the engine  
+**Q14.** Besides ice, surge can shove a stopped truck forward on a surface that is:  
+A. Freshly swept  
+B. Dry and level  
+C. Slick with wet paint or oil  
+D. Newly paved  
 
-**Q15.** The overall technique for driving a loaded tanker is to:  
-A. Keep the tank full  
-B. Drive fast between stops  
-C. Brake only in curves  
-D. Be smooth and leave extra room  
+**Q15.** Compared with another rig, a loaded tanker should begin braking:  
+A. At the same point  
+B. Only after the wheels lock  
+C. At the very last moment  
+D. Earlier, because the load keeps moving  
 
 ### Answer Key — Mixed Review 3
 
 **Q1: B** — Tank Vehicles is the N endorsement. (See 1.1)  
 **Q2: C** — Baffles don't control side-to-side surge. (See 3.2)  
-**Q3: D** — Never load a cargo tank completely full. (See 4.1)  
+**Q3: D** — A load's temperature when filled decides how much it will expand, so it sets the outage too. (See 4.2)  
 **Q4: A** — A high center of gravity makes tankers roll easily. (See 5.1)  
 **Q5: B** — Never drive with an open valve or open manhole cover. (See 2.3)  
 **Q6: C** — The ABS malfunction lamp is yellow. (See 6.4)  
-**Q7: D** — Smooth-bore tanks have the strongest surge. (See 3.3)  
+**Q7: D** — Baffles are partial help; they do nothing for the side-to-side wave that rolls a rig. (See 3.2)  
 **Q8: A** — X = Tank (N) + Hazmat (H). (See 1.4)  
 **Q9: B** — A dense liquid hits the weight limit before the tank fills. (See 4.4)  
 **Q10: C** — Slow before the curve, not in it. (See 5.3)  
 **Q11: D** — ABS keeps wheels from locking so you can steer while braking. (See 6.3)  
 **Q12: A** — Liquids expand when warm, so you leave outage. (See 4.1)  
-**Q13: B** — On a slippery road a retarder can make the drive wheels skid. (See 6.2)  
-**Q14: C** — A bulkhead is solid and separates compartments; a baffle has holes. (See 3.4)  
-**Q15: D** — The whole technique is to be smooth and leave extra room. (See 5.2–5.4)  
+**Q13: B** — Retarders come in engine, exhaust, and driveline types. (See 6.2)  
+**Q14: C** — Any slick surface — ice, wet paint, oil — lets surge push a stopped truck. (See 3.1)  
+**Q15: D** — Brake well in advance; a tanker takes longer to stop and the load keeps pushing. (See 5.4)  
 
 
 
@@ -1610,29 +1610,29 @@ B. Partly filled
 C. Empty  
 D. Brand new  
 
-**Q3.** Baffles control front-to-back surge but do not control:  
-A. The engine  
-B. The brakes  
-C. Side-to-side surge  
-D. Forward surge  
+**Q3.** The walls inside a baffled tank are:  
+A. Solid, with no way for liquid to pass  
+B. Mounted on the outside of the shell  
+C. Bulkheads with holes spaced along the tank  
+D. Loose panels that float on the liquid  
 
-**Q4.** You should never load a cargo tank:  
-A. Before lunch  
-B. In cold weather  
-C. With food  
-D. Completely full  
+**Q4.** A tank filled to the very top and then left to warm is most likely to:  
+A. Get lighter  
+B. Stop surging  
+C. Ride lower  
+D. Build pressure and force the load out  
 
-**Q5.** Tank vehicles roll over easily because they have a:  
-A. High center of gravity  
-B. Low center of gravity  
-C. Light load  
-D. Short tank  
+**Q5.** A sudden swerve or lane change in a tanker is dangerous because it:  
+A. Throws the load sideways  
+B. Cools the brake drums  
+C. Empties the vents  
+D. Lowers the center of gravity  
 
-**Q6.** Never drive a tank vehicle with:  
-A. A baffled tank  
-B. An open valve or open manhole cover  
-C. The headlights on  
-D. A full load  
+**Q6.** The tank shell and body are inspected for:  
+A. Correct lettering  
+B. Dents and leaks  
+C. Tire wear  
+D. Radio reception  
 
 **Q7.** A smooth-bore (unbaffled) tank has surge that is:  
 A. Not present  
@@ -1646,17 +1646,17 @@ B. Get heavier when cold
 C. Never change  
 D. Expand when warm  
 
-**Q9.** The X endorsement is made up of:  
-A. Hazmat (H) and Tank (N)  
-B. Passenger (P) and School Bus (S)  
-C. Tank (N) and Doubles (T)  
-D. Hazmat (H) and Passenger (P)  
+**Q9.** The Hazmat side of the X endorsement carries extra steps of its own, namely:  
+A. A separate knowledge test and a background check  
+B. A second road test in a loaded tanker  
+C. A five-year waiting period  
+D. A federal tank-building permit  
 
-**Q10.** You should slow down for a curve:  
-A. While in it  
-B. Before entering it  
-C. After leaving it  
-D. Only when raining  
+**Q10.** Braking while already in a curve is risky for a tanker because it puts together:  
+A. Cold brakes and warm tires  
+B. Surge, a side load, and a high center of gravity  
+C. A full tank and an empty tank  
+D. Two different liquids  
 
 **Q11.** A vehicle is a "tank vehicle" when one tank holds more than 119 gallons and the total is at least:  
 A. 1,000 gallons  
@@ -1664,23 +1664,23 @@ B. 250 gallons
 C. 100 gallons  
 D. 10,000 gallons  
 
-**Q12.** Smooth-bore tanks are common for milk because:  
-A. Milk does not surge  
-B. They are the cheapest  
-C. The inside must be fully cleaned, and baffles would block the wash  
-D. Milk is never bulk-hauled  
+**Q12.** In a compartmented tank, liquid in one compartment:  
+A. Mixes freely with the next compartment  
+B. Drains into the lowest compartment  
+C. Cannot pass into the next compartment  
+D. Seeps slowly through holes in the bulkhead  
 
-**Q13.** Before driving, the intake, discharge, and cut-off valves should be:  
-A. Open  
-B. Painted  
-C. Removed  
-D. Closed and not leaking  
+**Q13.** A valve left open after loading is especially dangerous because it can:  
+A. Raise the tank pressure safely  
+B. Cool the load in transit  
+C. Make the engine easier to start  
+D. Leave a slick, dangerous trail down the road  
 
-**Q14.** A dense (heavy) liquid is often hauled partly full because:  
-A. The legal weight limit is reached before the tank fills  
-B. It cannot be cleaned  
-C. It does not surge  
-D. The tank is too small  
+**Q14.** A load put into the tank cold and headed somewhere warm will need:  
+A. More outage than a load filled warm  
+B. No outage at all  
+C. Less outage than usual  
+D. A smaller tank  
 
 **Q15.** When stopping a tanker, you should not:  
 A. Brake early  
@@ -1712,34 +1712,34 @@ B. Longer
 C. The same  
 D. As short as safe  
 
-**Q20.** The overall technique for driving a loaded tanker is to:  
-A. Brake only inside curves  
-B. Drive fast between stops  
-C. Be smooth and leave extra room  
-D. Keep the tank completely full  
+**Q20.** A tank driver leaves extra following distance mainly because surge and a high center of gravity:  
+A. Make the tank lighter  
+B. Improve the brakes  
+C. Stretch out safe stopping and shrink room to react  
+D. Keep the load from moving  
 
 ### Answer Key — Practice Test 1
 
 **Q1: A** — The N endorsement covers hauling liquids or gases in bulk in a tank. (See 1.1)  
 **Q2: B** — Surge is the wave action in a partly filled tank. (See 3.1)  
-**Q3: C** — Baffles don't control side-to-side surge. (See 3.2)  
-**Q4: D** — Never load a cargo tank completely full. (See 4.1)  
-**Q5: A** — A high center of gravity makes tankers roll easily. (See 5.1)  
-**Q6: B** — Never drive with an open valve or open manhole cover. (See 2.3)  
+**Q3: C** — A baffled tank has bulkheads with holes in them spaced along the tank. (See 3.2)  
+**Q4: D** — With no room to expand, pressure rises and the load can be forced out. (See 4.1)  
+**Q5: A** — A yank of the wheel throws the load sideways, so turns and lane changes must be smooth. (See 5.2)  
+**Q6: B** — Check the tank shell and body for dents and leaks. (See 2.2)  
 **Q7: C** — Smooth-bore (unbaffled) tanks have the strongest surge. (See 3.3)  
 **Q8: D** — Liquids expand when warm, so you leave outage. (See 4.1)  
-**Q9: A** — X = Hazmat (H) + Tank (N). (See 1.4)  
-**Q10: B** — Slow before entering the curve. (See 5.3)  
+**Q9: A** — The H endorsement adds its own knowledge test and a background check. (See 1.4)  
+**Q10: B** — Braking in the curve combines surge, a side load, and a high center of gravity. (See 5.3)  
 **Q11: A** — Total capacity of 1,000 gallons or more, with one tank over 119 gallons. (See 1.2)  
-**Q12: C** — Food tanks are smooth-bore so the inside can be fully cleaned. (See 3.3)  
-**Q13: D** — Valves must be closed and not leaking before driving. (See 2.2)  
-**Q14: A** — A dense liquid reaches the weight limit before the tank fills. (See 4.4)  
+**Q12: C** — A bulkhead is solid, so liquid cannot pass from one compartment to the next. (See 3.4)  
+**Q13: D** — An open valve drains product and can leave a slick, dangerous trail. (See 2.3)  
+**Q14: A** — The colder you load it relative to where it's headed, the more it expands, so leave more room. (See 4.2)  
 **Q15: B** — Don't release the brakes too soon; surge can shove the truck. (See 5.4)  
 **Q16: C** — The yellow lamp warns of an ABS (antilock braking) fault. (See 6.4)  
 **Q17: D** — A bulkhead is solid and separates compartments; a baffle has holes. (See 3.4)  
 **Q18: A** — ABS keeps wheels from locking so you can steer while braking. (See 6.3)  
 **Q19: B** — Keep a longer following distance than other vehicles. (See 5.4)  
-**Q20: C** — The whole technique is to be smooth and leave extra room. (See 5.2–5.4)  
+**Q20: C** — Surge and the high center of gravity stretch out safe stopping and shrink your room to react. (See 5.4)  
 
 
 
@@ -1747,11 +1747,11 @@ D. Keep the tank completely full
 
 Twenty questions, mixed across every chapter, the way the real exam moves. Take this after you've worked the chapters and Test 1. Sit it in one go, like the real thing. **You need 16 of 20 right to pass (80%).** Check the key only after you've answered all twenty.
 
-**Q1.** You earn the Tank Vehicles (N) endorsement by:  
-A. Paying a federal fee  
-B. Taking a separate tank driving test  
-C. Holding a CDL for two years  
-D. Passing a written knowledge test  
+**Q1.** Unlike the Passenger and School Bus endorsements, the Tank Vehicles endorsement requires:  
+A. A road test in a loaded tanker  
+B. A federal background check  
+C. Two years of driving experience  
+D. No separate driving test — the written test is the whole exam  
 
 **Q2.** When a tanker slows or stops, the liquid first surges:  
 A. Forward  
@@ -1759,11 +1759,11 @@ B. Backward
 C. Straight down  
 D. It does not move  
 
-**Q3.** A clogged vapor/pressure-relief vent can:  
-A. Improve mileage  
-B. Build dangerous pressure or vacuum in the tank  
-C. Stop the surge  
-D. Lower the load  
+**Q3.** A tank driver's pre-trip covers everything a regular CDL inspection covers, plus:  
+A. A second brake test at every stop  
+B. The tank-specific items such as valves, vents, and covers  
+C. Only the tires and lights  
+D. Nothing extra  
 
 **Q4.** The three limits on how much liquid you can load are outage, legal weight limits, and:  
 A. The number of vents  
@@ -1807,23 +1807,23 @@ B. Easy to stop short
 C. Light in curves  
 D. Safe from surge  
 
-**Q11.** Even with baffles, a tanker can still roll over because baffles don't stop:  
-A. Forward surge  
-B. Side-to-side surge  
-C. The brakes  
-D. The engine  
+**Q11.** Surge is most likely to take control away from a driver when:  
+A. The truck is parked overnight  
+B. Braking at a light, turning a corner, or stopping on a grade  
+C. The tank is completely empty  
+D. Driving straight on a dry, level road  
 
-**Q12.** At start-up, the yellow ABS lamp should:  
-A. Stay on the whole trip  
-B. Never light  
-C. Light briefly, then go out  
-D. Flash without stopping  
+**Q12.** If the yellow ABS lamp stays lit while you drive, it is telling you there is a fault:  
+A. In the tank's vent system  
+B. In the cargo seal  
+C. At one or more wheels  
+D. In the fuel gauge  
 
-**Q13.** Different liquids need different amounts of outage because they:  
-A. Cost different amounts  
-B. Are all food-grade  
-C. Weigh the same  
-D. Expand by different amounts  
+**Q13.** The amount of outage a tank load needs is decided by:  
+A. The driver's usual habit  
+B. The dispatcher's schedule  
+C. The tank's age  
+D. The liquid being hauled  
 
 **Q14.** When loading a compartmented tank, balance the weight so that:  
 A. No axle is overloaded  
@@ -1869,9 +1869,9 @@ D. 100%
 
 ### Answer Key — Practice Test 2
 
-**Q1: D** — N is earned on a written knowledge test; there's no separate N driving test. (See 1.1)  
+**Q1: D** — There is no separate driving test for N; the written knowledge test is the whole exam. (See 1.1)  
 **Q2: A** — When you slow or stop, the liquid first surges forward. (See 3.1)  
-**Q3: B** — A clogged vent can build dangerous pressure or vacuum. (See 2.2)  
+**Q3: B** — The tank inspection is the normal CDL pre-trip plus the tank-specific items. (See 2.1)  
 **Q4: C** — The three limits are outage, legal weight, and the liquid's weight (density). (See 4.3)  
 **Q5: D** — Baffles have holes that let liquid pass slowly; solid walls are bulkheads. (See 3.2, 3.4)  
 **Q6: A** — Take curves and ramps well below the posted speed. (See 5.3)  
@@ -1879,9 +1879,9 @@ D. 100%
 **Q8: C** — On a slippery road a retarder can make the drive wheels skid. (See 6.2)  
 **Q9: D** — The rule is about tank capacity, not the cargo; bulk milk or water can trigger N. (See 1.2)  
 **Q10: A** — A high center of gravity makes the rig top-heavy and easy to roll. (See 5.1)  
-**Q11: B** — Baffles don't stop side-to-side surge, which rolls the rig. (See 3.2)  
-**Q12: C** — The yellow lamp lights briefly at start-up, then goes out. (See 6.4)  
-**Q13: D** — Different liquids expand by different amounts, so they need different outage. (See 4.2)  
+**Q11: B** — Surge takes control away right when you need it — braking, turning, or stopping on a grade. (See 3.1)  
+**Q12: C** — A lamp that stays on means an ABS fault at one or more wheels. (See 6.4)  
+**Q13: D** — Outage is set by the load, not by habit; you match the outage to the liquid. (See 4.2)  
 **Q14: A** — Balance the weight so no axle is overloaded. (See 3.4)  
 **Q15: B** — If ABS fails you still have normal brakes; service it soon. (See 6.4)  
 **Q16: C** — Surge keeps acting after a stop and can push a truck forward on ice. (See 3.1)  
@@ -2053,11 +2053,11 @@ B. "N"
 C. "P"  
 D. "T"  
 
-**Q2.** The N endorsement lets a driver:  
-A. Pull triples  
-B. Carry passengers  
-C. Haul liquid or gas in bulk in a tank  
-D. Drive a school bus  
+**Q2.** Each question on the N test gives you:  
+A. Two choices  
+B. Three choices  
+C. Four answer choices  
+D. An "all of the above" option  
 
 **Q3.** You earn the N endorsement by:  
 A. A federal permit  
@@ -2083,11 +2083,11 @@ B. No — only hazmat counts
 C. Only on interstates  
 D. Only for fuel  
 
-**Q7.** The X endorsement combines:  
-A. P and S  
-B. H and N  
-C. N and T  
-D. H and P  
+**Q7.** The four areas the N test hammers are inspection, surge and tank types, loading and weight, and:  
+A. Engine repair  
+B. Driving safely  
+C. Fuel taxes  
+D. Trailer hitching  
 
 **Q8.** X is required to haul:  
 A. Passengers  
@@ -2195,11 +2195,11 @@ D. Spare tires
 
 ## Drill C — Surge and Tank Types
 
-**Q25.** Liquid surge happens in a tank that is:  
-A. Completely full  
-B. Partly filled  
-C. Empty  
-D. New  
+**Q25.** When the wave rolls toward the rear, it shoves the truck:  
+A. Downward  
+B. Backward  
+C. Sideways only  
+D. Nowhere  
 
 **Q26.** When you stop, the liquid first surges:  
 A. Down  
@@ -2299,11 +2299,11 @@ B. Outage
 C. A baffle  
 D. Following distance  
 
-**Q42.** Outage is needed because liquids:  
-A. Stay the same  
-B. Shrink when warm  
-C. Expand when warm  
-D. Get lighter  
+**Q42.** The legal weight limit is the most weight that may be carried by:  
+A. One compartment  
+B. The manhole cover  
+C. The axles and the rig  
+D. The baffles  
 
 **Q43.** Different liquids need different outage because they:  
 A. Are all hazmat  
@@ -2489,11 +2489,11 @@ B. Have no brakes
 C. Must stop forever  
 D. Should speed up  
 
-**Q73.** With ABS, in a hard stop you should be able to:  
-A. Stop in half the distance  
-B. Steer around an obstacle while braking  
-C. Follow closer safely  
-D. Skip the inspection  
+**Q73.** ABS is no substitute for:  
+A. A valid CDL  
+B. Good braking technique  
+C. The manhole gasket  
+D. The retarder  
 
 **Q74.** Recover from a skid on a top-heavy tank:  
 A. By accelerating  
@@ -2510,12 +2510,12 @@ D. Stay smooth; avoid over-correcting
 ### Answer Key — Rapid-Review Drill
 
 **Q1: B** — Tank Vehicles is the "N" endorsement. (See 1.1)  
-**Q2: C** — N covers hauling liquid or gas in bulk in a tank. (See 1.1)  
+**Q2: C** — The test is multiple choice with four answer choices and no "all of the above." (See 1.3)  
 **Q3: D** — N is earned on a written test; no separate N driving test. (See 1.1)  
 **Q4: B** — One tank rated over 119 gallons. (See 1.2)  
 **Q5: B** — Total rated capacity of 1,000 gallons or more. (See 1.2)  
 **Q6: A** — The rule is about tank size, not cargo; milk or water can trigger N. (See 1.2)  
-**Q7: B** — X = H + N. (See 1.4)  
+**Q7: B** — The fourth high-yield area is driving safely. (See 1.5)  
 **Q8: C** — X is required to haul liquid hazmat in bulk. (See 1.4)  
 **Q9: B** — About 20 questions (can vary by state). (See 1.3)  
 **Q10: C** — 80% to pass. (See 1.3)  
@@ -2533,7 +2533,7 @@ D. Stay smooth; avoid over-correcting
 **Q22: C** — A missing gasket lets the load leak. (See 2.2)  
 **Q23: D** — A serious safety defect means don't drive until repaired. (See 2.4)  
 **Q24: A** — Manhole covers and gaskets, with valves and vents, are most-asked. (See 2.2)  
-**Q25: B** — Surge happens in a partly filled tank. (See 3.1)  
+**Q25: B** — The load pushes the truck in whatever direction the wave moves — back wave, backward push. (See 3.1)  
 **Q26: C** — When you stop, the liquid first surges forward. (See 3.1)  
 **Q27: D** — Surge pushes the truck in the direction the wave moves. (See 3.1)  
 **Q28: A** — Surge can shove a stopped truck forward on ice. (See 3.1)  
@@ -2550,7 +2550,7 @@ D. Stay smooth; avoid over-correcting
 **Q39: D** — Balance the weight across axles. (See 3.4)  
 **Q40: A** — Never load a cargo tank completely full. (See 4.1)  
 **Q41: B** — The expansion space is called outage. (See 4.1)  
-**Q42: C** — Liquids expand when warm, so you leave outage. (See 4.1)  
+**Q42: C** — Legal weight limits are the maximum the axles and rig are allowed to carry. (See 4.3)  
 **Q43: D** — Different liquids expand by different amounts. (See 4.2)  
 **Q44: A** — Outage depends on the load's temperature when filled. (See 4.2)  
 **Q45: B** — The three limits are outage, legal weight, and the liquid's weight (density). (See 4.3)  
@@ -2581,7 +2581,7 @@ D. Stay smooth; avoid over-correcting
 **Q70: C** — The ABS malfunction lamp is yellow. (See 6.4)  
 **Q71: D** — It lights briefly at start-up, then goes out. (See 6.4)  
 **Q72: A** — A lit lamp means an ABS fault; you still have normal brakes. (See 6.4)  
-**Q73: B** — With ABS you should be able to steer around an obstacle while braking. (See 6.3)  
+**Q73: B** — ABS does not replace good braking technique. (See 6.3)  
 **Q74: C** — Recover gently, without over-correcting. (See 6.5)  
 **Q75: D** — Stay smooth and avoid over-correcting. (See 6.5)  
 

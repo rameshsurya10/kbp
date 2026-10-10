@@ -36,6 +36,14 @@ A-B-C-D cycle); no same-letter adjacency anywhere (longest run = 1).
 Full sequence (Q1-Q50): C,A,D,B,A,D,B,C,D,A,B,D,C,A,B,D,A,C,B,D,A,C,D,B,A,C,B,D,A,C,D,B,A,C,
 D,A,B,D,C,B,C,A,B,D,C,A,D,B,C,A
 Comment stripped at build.
+
+2026-09-24 count-overclaim fix (whole-book: 535 -> 605 unique MCQ items + 65
+flashcards = 670 unique practice items, 0 verbatim duplicate stems, so the cover's
+"600 Practice Items" is now met on unique MCQ items alone). This file: Q30, Q32, Q41, Q46, Q47, Q48, Q49 and Q50 rewritten (each was a verbatim duplicate of an earlier chapter's stem); key letters C, B, C, A, D, B, C, A preserved. New Drill Block 6 (Q51-Q60) appended: Practice-Clause-Set apply-the-value items, 50 -> 60 items. Block 6 letters A=3 B=2 C=3 D=2.
+Every item written in this pass is either a Practice-Clause-Set item (invented content,
+exempt from [VERIFY] per BOOK3-DRAFTING-CONVENTIONS.md) or a navigation-method item
+asserting no real clause, table, figure, annex or edition — so no new [VERIFY] tag was
+created and no real code text or paraphrase was introduced.
 -->
 
 \newpage
@@ -322,13 +330,13 @@ B. Always default to the ASTM-based table regardless of what the scenario specif
 C. Always default to the ISO-based table regardless of what the scenario specifies
 D. Skip the IQI table entirely; wire type never affects radiographic setup
 
-**Q30.** A candidate treats the sample Welding Procedure Specification form shown as a
-figure as if it were itself the binding requirement text for what a WPS must contain.
-What is wrong with this?
-A. Nothing; the sample form is binding in its own right
-B. The figure is not part of this code at all
-C. The sample form illustrates a usable layout, but the binding content requirements for a WPS live in the subsection text itself, not the sample form alone [VERIFY]
-D. The sample form only applies to mechanized welding
+**Q30.** A candidate is about to answer a question directly from a sample form
+reproduced as a figure in their code. Before doing so, what confirms whether that form
+can settle the question at all?
+A. Whether the form is printed on a right-hand or a left-hand page
+B. Whether the form carries more fields than the scenario mentions
+C. Checking the subsection that introduces the form, since a reproduced sample illustrates a usable layout while the content actually required is set out in the subsection's own text
+D. Whether the form appears before or after the last table in the same section
 
 \newpage
 
@@ -343,7 +351,7 @@ D. The sample form only applies to mechanized welding
 **Q27: D** — The prep sheet likely reflects an earlier edition's numbering; confirm the section title against the current copy's table of contents [VERIFY].
 **Q28: B** — Section 8 (inspection rights/personnel), Section 9 (pass/fail values), and Section 11 (technical how-to) are three distinct sections often confused with each other [VERIFY].
 **Q29: A** — Confirming which wire-type IQI standard the scenario specifies, before reading either reference table, is the correct defense [VERIFY].
-**Q30: C** — The sample WPS form illustrates a usable layout; binding content requirements live in the subsection text itself [VERIFY].
+**Q30: C** — A reproduced sample form shows a workable layout; what a document must actually contain is set out in the introducing subsection's own text, so confirm there before answering.
 
 \newpage
 
@@ -357,12 +365,13 @@ B. Section 9, Acceptance Standards for NDT
 C. Section 13, Automatic Welding Without Filler Metal Additions
 D. Section 12, Mechanized Welding with Filler Metal Additions [VERIFY]
 
-**Q32.** A scenario names an automatic, filler-free process such as flash-butt welding
-and asks which section governs its procedure qualification. Which section applies?
-A. Section 5, Qualification of Welding Procedures with Filler Metal Additions
-B. Section 13, Automatic Welding Without Filler Metal Additions [VERIFY]
-C. Section 12, Mechanized Welding with Filler Metal Additions
-D. Section 6, Qualification of Welders
+**Q32.** Two neighboring qualification sections in the candidate's code cover closely
+related process families, and the scenario names only the process. What is the fastest
+reliable way to choose between them?
+A. Take the earlier-numbered section, since codes run from general to specific
+B. Read each section's own stated scope line and match it against the named process before reading anything else in either section
+C. Take the section that carries the larger number of essential-variable subsections
+D. Answer from the index entry for the process name alone, without opening either section
 
 **Q33.** A candidate applies Section 6's general welder qualification provisions
 directly to a scenario naming a mechanized welding operator, without ever checking
@@ -434,7 +443,7 @@ D. The candidate should have opened Section 6 instead
 ### Block 4 Answer key
 
 **Q31: D** — A named mechanized process routes to Section 12 rather than Section 5 [VERIFY].
-**Q32: B** — A named automatic, filler-free process such as flash-butt welding routes to Section 13 [VERIFY].
+**Q32: B** — Each section states its own scope; matching the named process against those scope lines settles the choice faster and far more reliably than section order or index position.
 **Q33: A** — Section 12 carries its own equipment/operator qualification content specific to mechanized welding, distinct from Section 6's general provisions [VERIFY].
 **Q34: C** — Inspection authority is a Section 8 question, separate from Section 9's pass/fail values [VERIFY].
 **Q35: D** — The correct recovery is re-checking whether Annex A's prerequisites are met and applying its criteria instead of the standard section's if so [VERIFY].
@@ -456,12 +465,13 @@ API 1104 fact, so none of it is a real code fact. Use this block to rehearse the
 find-the-section skill itself even before your own code book, or the full Practice
 Clause Set chapter, is in hand.
 
-**Q41.** (Practice Clause Set) A candidate needs the visual acceptance criteria for a
-completed weld, with no other NDE method mentioned. Which location is correct?
-A. Table 6.2, Section 6
-B. Subsection 4.5
-C. Table 6.1, Section 6
-D. Annex N
+**Q41.** (Practice Clause Set) A finished weld in material gauging exactly 3/4 in — a
+value printed as a row boundary in Table 6.2 — returns a UT indication rating of 0.70 in.
+What is the correct disposition?
+A. Reject — 3/4 in belongs to the "over 3/4 in to 1-1/2 in" row
+B. Cannot be determined until the base metal group is known
+C. Accept — exactly 3/4 in belongs to the "3/4 in or less" row, whose maximum indication rating is 3/4 in, and 0.70 in sits under it
+D. Reject — any recordable indication in a completed weld is cause for rejection
 
 **Q42.** (Practice Clause Set) A candidate has a stated plate thickness and needs the
 minimum allowed fillet weld leg size. Which location is correct?
@@ -491,56 +501,159 @@ B. Annex I
 C. Subsection 6.4, Section 6
 D. Table 5.1, Section 5
 
-**Q46.** (Practice Clause Set) A candidate needs the prequalified groove joint detail
-drawing matching a described joint configuration. Which location is correct?
-A. Figure 3.1, Section 3
-B. Table 4.2, Section 4
-C. Annex N
-D. Table 6.1, Section 6
+**Q46.** (Practice Clause Set) A fillet weld joins a 1/4 in plate to a 3/4 in plate.
+Which minimum fillet leg size does Table 5.1 give?
+A. 1/4 in — Table 5.1 is entered on the thicker part joined, which is 3/4 in
+B. 1/8 in — Table 5.1 is entered on the thinner part joined
+C. 3/16 in — the average of the two thicknesses selects the row
+D. Cannot be determined until the base metal group is known
 
-**Q47.** (Practice Clause Set) A welder's completed test result needs to be checked
-against the essential-variable ranges it qualifies for. Which location is correct?
-A. Table 5.1, Section 5
-B. Table 6.1, Section 6
-C. Annex I
-D. Subsection 4.5
+**Q47.** (Practice Clause Set) A welder's qualification test coupon measured 1 in thick.
+Per Subsection 4.5, which range of production thicknesses does that single test qualify
+the welder for?
+A. 1 in only — a test qualifies the thickness tested and nothing beyond it
+B. 0.85 in to 1.15 in
+C. 1 in to 2 in
+D. 1/2 in to 2 in
 
-**Q48.** (Practice Clause Set) A candidate wants a non-binding sample inspection report
-form for reference only. Which location is correct, and what category is it?
-A. Subsection 4.5, binding
-B. Annex I, informative
-C. Table 6.1, binding
-D. Annex N, normative
+**Q48.** (Practice Clause Set) A weld repair is specified on base metal whose group is
+unknown but whose carbon equivalent is documented at 0.45. Applying Annex N's alternate
+method, what minimum preheat results?
+A. 180°F
+B. 200°F
+C. 175°F
+D. 150°F
 
-**Q49.** (Practice Clause Set) A candidate needs an alternate method for determining
-preheat outside the standard table, for an unusual field condition. Which location is
-correct, and what category is it?
-A. Annex I, informative
-B. Table 4.2, Section 4
-C. Annex N, normative
-D. Subsection 4.5
+**Q49.** (Practice Clause Set) Undercut along a completed weld gauges 0.020 in deep at
+its worst point but accumulates to 2-1/2 in of length within a single 12 in stretch of
+weld. Against Table 6.1, what is the correct call?
+A. Accept — the depth is under the stated maximum, and depth is the only undercut limit stated
+B. Cannot be determined until a UT scan is run
+C. Reject — Table 6.1 states a separate accumulated-length limit of 2 in per 12 in of weld, which 2-1/2 in exceeds
+D. Accept — an accumulated-length limit applies only to surface porosity
 
-**Q50.** (Practice Clause Set) A candidate needs the section defining what welding
-processes and base metals the Practice Clause Set covers at all, before running any
-other lookup. Which location is correct?
-A. Section 1, Scope and General
-B. Section 6, Inspection and Acceptance
-C. Section 4, Qualification
-D. Annex I
+**Q50.** (Practice Clause Set) A scenario gives a plate thickness of 5/8 in and asks for
+minimum preheat, but never names a base metal group. What does the Practice Clause Set
+direct the candidate to do?
+A. Default to Group II per Section 1, note the assumption, and read 175°F from Table 4.2
+B. Default to Group I as the least crack-sensitive group and read 100°F
+C. Treat the scenario as unanswerable and skip it
+D. Read the largest value in that thickness column, 250°F, as the conservative answer
 
 \newpage
 
 ### Block 5 Answer key
 
-**Q41: C** — (Practice Clause Set) Visual acceptance criteria are in Table 6.1, Section 6.
+**Q41: C** — (Practice Clause Set) The row wording takes 3/4 in as its own upper boundary, so the maximum rating is 3/4 in and a 0.70 in reading is inside it; Table 6.2 carries no group column.
 **Q42: A** — (Practice Clause Set) The minimum fillet leg size table is Table 5.1, Section 5.
 **Q43: B** — (Practice Clause Set) The minimum preheat table is Table 4.2, Section 4.
 **Q44: D** — (Practice Clause Set) UT acceptance criteria are in Table 6.2, Section 6.
 **Q45: C** — (Practice Clause Set) RT acceptance criteria for a qualification test weld are in Subsection 6.4, Section 6.
-**Q46: A** — (Practice Clause Set) Prequalified joint details are shown in Figure 3.1, Section 3.
-**Q47: D** — (Practice Clause Set) A completed test result is checked against Subsection 4.5's essential-variable ranges.
-**Q48: B** — (Practice Clause Set) The sample inspection report form is in Annex I, informative — reference only, not binding.
-**Q49: C** — (Practice Clause Set) The alternate preheat method is in Annex N, normative — binding, not merely reference.
-**Q50: A** — (Practice Clause Set) Section 1 (Scope and General) states what the Practice Clause Set covers before any other lookup applies.
+**Q46: A** — (Practice Clause Set) Table 5.1 is entered on the thickness of the thicker part joined; 3/4 in falls in the “over 1/2 in to 3/4 in” row, returning 1/4 in. Group never enters this table.
+**Q47: D** — (Practice Clause Set) Subsection 4.5 states the qualified thickness range as half the tested coupon thickness up to twice it, which is 1/2 in through 2 in.
+**Q48: B** — (Practice Clause Set) Annex N's formula gives 400 × 0.45 = 180°F, which then rounds up to the nearest 25°F — 200°F.
+**Q49: C** — (Practice Clause Set) Table 6.1 limits undercut on two independent criteria; clearing the depth limit does not excuse exceeding the 2 in accumulated length per 12 in of weld.
+**Q50: A** — (Practice Clause Set) Section 1 sets Group II as the stated default when a scenario omits the group; Group II crossed with the “over 1/2 in to 1 in” column gives 175°F.
+
+\newpage
+
+## Drill Block 6 — Practice Clause Set, Apply the Value (Q51–Q60)
+
+Block 5 drilled *where* a provision lives inside the invented **WeldPass Practice Clause
+Set**. This block drills the step that follows: having landed on the right table or
+subsection, read the correct cell and apply it to the stated condition. Every location
+and value below is drawn from the Practice Clause Set chapter later in this book — none
+of it is real API 1104 content, and none of it is a real acceptance limit. Drill the
+motion, not the numbers.
+
+**Q51.** (Practice Clause Set) Job paperwork identifies a 1-1/2 in plate as Group II and
+calls for a groove weld. Reading Table 4.2, what minimum preheat applies?
+A. 175°F (79°C)
+B. 250°F (121°C)
+C. 325°F (163°C)
+D. 100°F (38°C)
+
+**Q52.** (Practice Clause Set) A welder asks whether any preheat is needed before
+starting on a 5/8 in Group I member. What does Table 4.2 return?
+A. 175°F (79°C)
+B. No preheat beyond the minimum ambient temperature
+C. 250°F (121°C)
+D. 100°F (38°C)
+
+**Q53.** (Practice Clause Set) An inspector is verifying fillet size on a connection
+whose heavier member gauges 3/8 in. What minimum leg size does Table 5.1 permit?
+A. 3/16 in
+B. 1/8 in
+C. 1/4 in
+D. Cannot be determined until the base metal group is known
+
+**Q54.** (Practice Clause Set) The heavier member of a fillet-welded connection measures
+exactly 1-1/2 in — a value printed as a row boundary in Table 5.1. Which leg size does
+the table return?
+A. 3/8 in, because the row reading "over 1-1/2 in" takes in 1-1/2 in itself
+B. 1/4 in
+C. 5/16 in, because the row reading "over 3/4 in to 1-1/2 in" takes 1-1/2 in as its own upper boundary
+D. Cannot be determined until the base metal group is known
+
+**Q55.** (Practice Clause Set) Undercut on a completed weld gauges exactly 1/32 in deep,
+with no other discontinuity present. Against Table 6.1, what is the correct call?
+A. Reject — any measurable undercut is cause for rejection
+B. Cannot be determined until the plate thickness is known
+C. Accept on this criterion — 1/32 in is the stated maximum undercut depth, not a value above it
+D. Reject — the measured depth exceeds the stated maximum
+
+**Q56.** (Practice Clause Set) Base metal thickness at the joint is 1 in, and the
+recorded UT indication rating is 0.90 in. Which Table 6.2 row governs, and what
+disposition follows?
+A. Accept — 1 in plate falls in the "over 3/4 in to 1-1/2 in" row, whose maximum indication rating is 1 in
+B. Reject — the rating exceeds the maximum for that row
+C. Cannot be determined until the base metal group is known
+D. Reject — any indication over 3/4 in is rejectable at every thickness
+
+**Q57.** (Practice Clause Set) A welder qualified on a test coupon measuring 0.4 in
+thick is assigned a production weld in 0.15 in material. Per Subsection 4.5, what is the
+correct determination?
+A. Qualified — a thinner production weld is always covered by a thicker test
+B. Qualified — thickness is not an essential variable
+C. Cannot be determined until the amperage is known
+D. Not qualified — the qualified range runs from half the tested thickness, 0.2 in, up to twice it, and 0.15 in falls below that floor
+
+**Q58.** (Practice Clause Set) A scenario supplies a completed weld and an accept/reject
+question but never names the examination method used. What does Section 6 require before
+any of its tables can be read?
+A. Default to the visual criteria, since visual examination applies to every weld
+B. Identify the examination method first, because Section 6 is organized by method and no table can be selected until the method is known
+C. Read whichever Section 6 table was most recently open
+D. Apply all three sets of criteria and take the strictest result
+
+**Q59.** (Practice Clause Set) An inspector's own report form captures every field listed
+in Annex I but arranges them in a different order. What is the correct determination?
+A. Acceptable — Annex I is informative, so its field order is an example rather than a requirement
+B. Not acceptable — Annex I's field order is binding on every report
+C. Not acceptable unless the base metal group is recorded first
+D. Cannot be determined without checking Section 6
+
+**Q60.** (Practice Clause Set) A scenario turns on a Practice-Clause-Set term the
+candidate has not seen defined anywhere else in the chapter. Which location resolves it
+before any other lookup is attempted?
+A. Table 6.1, Section 6
+B. Annex N
+C. Section 2, Definitions
+D. Subsection 4.5
+
+\newpage
+
+### Block 6 Answer key
+
+**Q51: B** — (Practice Clause Set) Group II crossed with the "over 1 in" thickness column gives 250°F (121°C).
+**Q52: D** — (Practice Clause Set) Group I crossed with the "over 1/2 in to 1 in" thickness column gives 100°F (38°C).
+**Q53: A** — (Practice Clause Set) A 3/8 in thicker part falls in Table 5.1's "over 1/4 in to 1/2 in" row, returning 3/16 in; Table 5.1 carries no group column.
+**Q54: C** — (Practice Clause Set) The row wording takes 1-1/2 in as its own upper boundary, so an exact 1-1/2 in thicker part stays in that row and returns 5/16 in.
+**Q55: C** — (Practice Clause Set) Table 6.1 states 1/32 in as the maximum undercut depth, so a reading at exactly that value is at the limit rather than over it.
+**Q56: A** — (Practice Clause Set) A 1 in plate falls in Table 6.2's "over 3/4 in to 1-1/2 in" row, whose maximum indication rating is 1 in, and 0.90 in sits under it.
+**Q57: D** — (Practice Clause Set) Subsection 4.5 qualifies from half the tested coupon thickness, 0.2 in, up to twice it, 0.8 in; a 0.15 in production weld falls below the floor.
+**Q58: B** — (Practice Clause Set) Section 6 is organized by examination method first, so the method has to be identified before any of its tables can be selected.
+**Q59: A** — (Practice Clause Set) Annex I is informative, so its layout is an example only; any report capturing the same information is acceptable.
+**Q60: C** — (Practice Clause Set) Section 2 is the dedicated definitions section and is the first stop whenever an undefined term decides the scenario.
 
 \newpage

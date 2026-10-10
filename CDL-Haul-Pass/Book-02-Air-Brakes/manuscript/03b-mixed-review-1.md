@@ -70,11 +70,11 @@ B. 40 psi
 C. 60 psi
 D. 100 psi
 
-**Q12.** A manually operated tank drain should be opened:
-A. Once a month
-B. At the end of each driving day
-C. Only when the warning light comes on
-D. Only during a state inspection
+**Q12.** Compressed air delivered to the tanks always carries a little:
+A. Brake fluid
+B. Water and compressor oil
+C. Engine coolant
+D. Alcohol and nothing else
 
 **Q13.** The supply pressure gauge tells you:
 A. How much air is in the tanks
@@ -107,7 +107,7 @@ D. Drain valve
 **Q9: A** — The compressor pumps air into the storage tanks. (See 2.3)
 **Q10: B** — Fade comes from too much heat from overusing the brakes. (See 3.5)
 **Q11: C** — The warning must come on before about 60 psi. (See 3.6)
-**Q12: B** — Open a manual drain at the end of each driving day. (See 3.2)
+**Q12: B** — Compressed air carries water and compressor oil, and both settle in the tanks. (See 3.2)
 **Q13: A** — The supply pressure gauge shows how much air is in the tanks. (See 3.6)
 **Q14: B** — A small leak doesn't empty the system at once because the compressor keeps refilling. (See 2.1)
 **Q15: B** — The slack adjuster turns the S-cam, which spreads the brake shoes. (See 3.4)

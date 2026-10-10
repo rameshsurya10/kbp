@@ -28,11 +28,11 @@ B. 100 psi in both systems
 C. 150 psi in the primary system
 D. 20 psi in either system
 
-**Q5.** What is the FIRST step of the seven-step air brake check?
-A. Test the low air warning
-B. Test the governor cut-out and cut-in
-C. Test the service brakes
-D. Test the air build-up
+**Q5.** Engine off, wheels chocked, parking brakes released, and your foot off the pedal describes the setup for:
+A. The governor test
+B. The released leak test
+C. The air build-up test
+D. The rolling service-brake test
 
 **Q6.** The parking brake knob is:
 A. Yellow and diamond-shaped
@@ -100,7 +100,7 @@ D. White and square
 **Q2: B** — Air pressure holds the spring brakes off during normal driving. (See 4.2)
 **Q3: A** — Spring brakes come fully on at about 20 to 45 psi. (See 4.2)
 **Q4: B** — Build at least 100 psi in both systems before driving. (See 4.1)
-**Q5: B** — Step 1 is the governor cut-out and cut-in test. (See 6.2)
+**Q5: B** — That setup is the released leak test, Step 2. (See 6.2)
 **Q6: A** — The parking brake knob is yellow and diamond-shaped. (See 4.3)
 **Q7: A** — Released, a single vehicle should lose no more than 2 psi per minute. (See 5.6)
 **Q8: B** — Applied, a combination vehicle should lose no more than 4 psi per minute. (See 5.6)

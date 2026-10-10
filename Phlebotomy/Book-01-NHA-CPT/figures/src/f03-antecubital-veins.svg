@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 468 402" width="468pt" height="402pt" font-family="'Liberation Sans', Arial, Helvetica, sans-serif">
+  <!-- F3. Antecubital veins of the right arm, palm up, in the two common patterns (H and M), with the usual first choice ranked and the basilic side marked as last choice. Original drawing
+       Credit line: original illustration by the author. See figures/SOURCES.md. -->
+  <rect x="0" y="0" width="468" height="402" fill="#ffffff"/>
+  <text x="111.0" y="11.0" font-size="9" font-weight="bold" fill="#1a1a1a" text-anchor="middle">H pattern</text>
+  <path d="M44,32 C38,102 32,152 40,192 C46,232 58,282 66,322 L156,322 C164,282 176,232 182,192 C190,152 184,102 178,32 Z" fill="#f6e3d3" stroke="#8a6a55" stroke-width="1"/>
+  <path d="M54,182 C94,192 130,192 170,182" fill="none" stroke="#b08a70" stroke-width="0.8" stroke-dasharray="3,2"/>
+  <text x="18.0" y="332.0" font-size="7.5" fill="#4a4a4a" text-anchor="start">Thumb side</text>
+  <text x="204.0" y="332.0" font-size="7.5" fill="#4a4a4a" text-anchor="end">Little-finger side</text>
+  <path d="M54,34 C50,122 54,202 80,320" fill="none" stroke="#1f4f9e" stroke-width="7.6" stroke-linecap="round"/>
+  <path d="M54,34 C50,122 54,202 80,320" fill="none" stroke="#5b8fd6" stroke-width="6" stroke-linecap="round"/>
+  <path d="M166,102 C172,182 164,252 142,320" fill="none" stroke="#1f4f9e" stroke-width="7.6" stroke-linecap="round"/>
+  <path d="M166,102 C172,182 164,252 142,320" fill="none" stroke="#5b8fd6" stroke-width="6" stroke-linecap="round"/>
+  <path d="M58,228 C94,202 134,172 167,150" fill="none" stroke="#1f4f9e" stroke-width="8.1" stroke-linecap="round"/>
+  <path d="M58,228 C94,202 134,172 167,150" fill="none" stroke="#5b8fd6" stroke-width="6.5" stroke-linecap="round"/>
+  <rect x="80.2" y="178.5" width="63.5" height="21.0" rx="3" fill="#ffffff" stroke="#1f4f9e" stroke-width="0.7" fill-opacity="0.93"/>
+  <text x="112.0" y="188.0" font-size="8" font-weight="bold" fill="#1a1a1a" text-anchor="middle">Median cubital</text>
+  <text x="112.0" y="197.0" font-size="7.5" font-weight="bold" fill="#2f7d4f" text-anchor="middle">1st choice</text>
+  <rect x="31.9" y="113.5" width="44.1" height="21.0" rx="3" fill="#ffffff" stroke="#1f4f9e" stroke-width="0.7" fill-opacity="0.93"/>
+  <text x="54.0" y="123.0" font-size="8" font-weight="bold" fill="#1a1a1a" text-anchor="middle">Cephalic</text>
+  <text x="54.0" y="132.0" font-size="7.5" fill="#1a1a1a" text-anchor="middle">2nd choice</text>
+  <rect x="138.8" y="226.5" width="58.4" height="21.0" rx="3" fill="#ffffff" stroke="#1f4f9e" stroke-width="0.7" fill-opacity="0.93"/>
+  <text x="168.0" y="236.0" font-size="8" font-weight="bold" fill="#1a1a1a" text-anchor="middle">Basilic</text>
+  <text x="168.0" y="245.0" font-size="7.5" fill="#9a3412" text-anchor="middle">3rd: last choice</text>
+  <line x1="171.0" y1="182.0" x2="188.0" y2="182.0" stroke="#b08a70" stroke-width="0.8" stroke-dasharray="3,2"/>
+  <text x="190.0" y="180.0" font-size="7" font-style="italic" fill="#4a4a4a" text-anchor="start">elbow</text>
+  <text x="190.0" y="188.0" font-size="7" font-style="italic" fill="#4a4a4a" text-anchor="start">crease</text>
+  <text x="111.0" y="29.0" font-size="7.5" fill="#4a4a4a" text-anchor="middle">right arm, palm up</text>
+  <text x="341.0" y="11.0" font-size="9" font-weight="bold" fill="#1a1a1a" text-anchor="middle">M pattern</text>
+  <path d="M274,32 C268,102 262,152 270,192 C276,232 288,282 296,322 L386,322 C394,282 406,232 412,192 C420,152 414,102 408,32 Z" fill="#f6e3d3" stroke="#8a6a55" stroke-width="1"/>
+  <path d="M284,182 C324,192 360,192 400,182" fill="none" stroke="#b08a70" stroke-width="0.8" stroke-dasharray="3,2"/>
+  <text x="248.0" y="332.0" font-size="7.5" fill="#4a4a4a" text-anchor="start">Thumb side</text>
+  <text x="434.0" y="332.0" font-size="7.5" fill="#4a4a4a" text-anchor="end">Little-finger side</text>
+  <path d="M284,34 C280,122 284,202 310,320" fill="none" stroke="#1f4f9e" stroke-width="7.6" stroke-linecap="round"/>
+  <path d="M284,34 C280,122 284,202 310,320" fill="none" stroke="#5b8fd6" stroke-width="6" stroke-linecap="round"/>
+  <path d="M396,102 C402,182 394,252 372,320" fill="none" stroke="#1f4f9e" stroke-width="7.6" stroke-linecap="round"/>
+  <path d="M396,102 C402,182 394,252 372,320" fill="none" stroke="#5b8fd6" stroke-width="6" stroke-linecap="round"/>
+  <path d="M342,320 C342,282 342,247 342,228" fill="none" stroke="#1f4f9e" stroke-width="7.1" stroke-linecap="round"/>
+  <path d="M342,320 C342,282 342,247 342,228" fill="none" stroke="#5b8fd6" stroke-width="5.5" stroke-linecap="round"/>
+  <path d="M342,228 C324,207 304,182 285,160" fill="none" stroke="#1f4f9e" stroke-width="7.1" stroke-linecap="round"/>
+  <path d="M342,228 C324,207 304,182 285,160" fill="none" stroke="#5b8fd6" stroke-width="5.5" stroke-linecap="round"/>
+  <path d="M342,228 C360,207 380,182 398,156" fill="none" stroke="#1f4f9e" stroke-width="7.1" stroke-linecap="round"/>
+  <path d="M342,228 C360,207 380,182 398,156" fill="none" stroke="#5b8fd6" stroke-width="5.5" stroke-linecap="round"/>
+  <rect x="313.0" y="261.5" width="58.0" height="21.0" rx="3" fill="#ffffff" stroke="#1f4f9e" stroke-width="0.7" fill-opacity="0.93"/>
+  <text x="342.0" y="271.0" font-size="8" font-weight="bold" fill="#1a1a1a" text-anchor="middle">Median vein</text>
+  <text x="342.0" y="280.0" font-size="7.5" fill="#1a1a1a" text-anchor="middle">center of the M</text>
+  <line x1="316.0" y1="138.0" x2="310.0" y2="190.0" stroke="#1a1a1a" stroke-width="0.8"/>
+  <circle cx="310" cy="190" r="2" fill="#1a1a1a"/>
+  <rect x="281.1" y="126.0" width="69.8" height="12.0" rx="3" fill="#ffffff" stroke="#1f4f9e" stroke-width="0.7" fill-opacity="0.93"/>
+  <text x="316.0" y="135.5" font-size="8" font-weight="bold" fill="#1a1a1a" text-anchor="middle">Median cephalic</text>
+  <line x1="356.0" y1="162.5" x2="372.0" y2="190.0" stroke="#1a1a1a" stroke-width="0.8"/>
+  <circle cx="372" cy="190" r="2" fill="#1a1a1a"/>
+  <rect x="324.7" y="141.5" width="62.6" height="21.0" rx="3" fill="#ffffff" stroke="#1f4f9e" stroke-width="0.7" fill-opacity="0.93"/>
+  <text x="356.0" y="151.0" font-size="8" font-weight="bold" fill="#1a1a1a" text-anchor="middle">Median basilic</text>
+  <text x="356.0" y="160.0" font-size="7.5" fill="#9a3412" text-anchor="middle">last choice</text>
+  <rect x="263.3" y="70.0" width="41.4" height="12.0" rx="3" fill="#ffffff" stroke="#1f4f9e" stroke-width="0.7" fill-opacity="0.93"/>
+  <text x="284.0" y="79.5" font-size="8" font-weight="bold" fill="#1a1a1a" text-anchor="middle">Cephalic</text>
+  <rect x="377.3" y="253.5" width="43.4" height="21.0" rx="3" fill="#ffffff" stroke="#1f4f9e" stroke-width="0.7" fill-opacity="0.93"/>
+  <text x="399.0" y="263.0" font-size="8" font-weight="bold" fill="#1a1a1a" text-anchor="middle">Basilic</text>
+  <text x="399.0" y="272.0" font-size="7.5" fill="#9a3412" text-anchor="middle">last choice</text>
+  <line x1="401.0" y1="182.0" x2="418.0" y2="182.0" stroke="#b08a70" stroke-width="0.8" stroke-dasharray="3,2"/>
+  <text x="420.0" y="180.0" font-size="7" font-style="italic" fill="#4a4a4a" text-anchor="start">elbow</text>
+  <text x="420.0" y="188.0" font-size="7" font-style="italic" fill="#4a4a4a" text-anchor="start">crease</text>
+  <text x="341.0" y="29.0" font-size="7.5" fill="#4a4a4a" text-anchor="middle">right arm, palm up</text>
+  <rect x="6.0" y="354.0" width="456.0" height="42.0" rx="4" fill="#fff8e6" stroke="#d9b25c" stroke-width="0.8"/>
+  <text x="14.0" y="367.0" font-size="7.5" fill="#1a1a1a" text-anchor="start">Why the little-finger side ranks last: the brachial artery and the median nerve run close beneath the basilic vein, so a puncture there</text>
+  <text x="14.0" y="376.4" font-size="7.5" fill="#1a1a1a" text-anchor="start">risks nerve and artery injury and is more painful. Veins vary from person to person: palpate before choosing, and follow your facility's</text>
+  <text x="14.0" y="385.8" font-size="7.5" fill="#1a1a1a" text-anchor="start">procedure.</text>
+</svg>

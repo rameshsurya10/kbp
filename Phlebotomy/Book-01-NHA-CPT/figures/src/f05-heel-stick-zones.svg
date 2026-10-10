@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 404" width="400pt" height="404pt" font-family="'Liberation Sans', Arial, Helvetica, sans-serif">
+  <!-- F5. Sole of an infant foot showing the two heel-stick safe zones on the big-toe side and little-toe side edges of the heel, bounded by imaginary lines, and the areas to avoid. Original drawing; facts from U.S. newborn-screening procedures and the WHO guideline
+       Credit line: original illustration by the author. See figures/SOURCES.md. -->
+  <rect x="0" y="0" width="400" height="404" fill="#ffffff"/>
+  <defs><pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="5" height="5" fill="#bfe3c9"/><line x1="0" y1="0" x2="0" y2="5" stroke="#2f7d4f" stroke-width="1.6"/></pattern></defs>
+  <path d="M140,74 C130,134 140,184 148,214 C154,244 130,284 144,314 C160,349 230,349 244,314 C256,284 250,234 254,194 C260,144 260,104 250,74 C230,54 160,54 140,74 Z" fill="#f6e3d3" stroke="#8a6a55" stroke-width="1.1"/>
+  <ellipse cx="152" cy="48" rx="15" ry="19" fill="#f6e3d3" stroke="#8a6a55" stroke-width="1"/>
+  <ellipse cx="180" cy="40" rx="10" ry="12" fill="#f6e3d3" stroke="#8a6a55" stroke-width="1"/>
+  <ellipse cx="202" cy="40" rx="9" ry="11" fill="#f6e3d3" stroke="#8a6a55" stroke-width="1"/>
+  <ellipse cx="222" cy="46" rx="8" ry="10" fill="#f6e3d3" stroke="#8a6a55" stroke-width="1"/>
+  <ellipse cx="240" cy="56" rx="7" ry="9" fill="#f6e3d3" stroke="#8a6a55" stroke-width="1"/>
+  <line x1="152.0" y1="64.0" x2="152.0" y2="340.0" stroke="#333" stroke-width="0.9" stroke-dasharray="4,3"/>
+  <line x1="231.0" y1="64.0" x2="231.0" y2="340.0" stroke="#333" stroke-width="0.9" stroke-dasharray="4,3"/>
+  <clipPath id="footclip"><path d="M140,74 C130,134 140,184 148,214 C154,244 130,284 144,314 C160,349 230,349 244,314 C256,284 250,234 254,194 C260,144 260,104 250,74 C230,54 160,54 140,74 Z"/></clipPath>
+  <rect x="110" y="276" width="42" height="80" fill="url(#hatch)" clip-path="url(#footclip)"/>
+  <rect x="231" y="276" width="39" height="80" fill="url(#hatch)" clip-path="url(#footclip)"/>
+  <text x="192.0" y="314.0" font-size="8" font-weight="bold" fill="#9a3412" text-anchor="middle">AVOID</text>
+  <text x="192.0" y="324.0" font-size="7.5" fill="#9a3412" text-anchor="middle">center of heel</text>
+  <text x="194.0" y="204.0" font-size="8" font-weight="bold" fill="#9a3412" text-anchor="middle">AVOID</text>
+  <text x="194.0" y="214.0" font-size="7.5" fill="#9a3412" text-anchor="middle">arch</text>
+  <line x1="140.0" y1="306.0" x2="100.0" y2="287.0" stroke="#4a4a4a" stroke-width="0.7"/>
+  <circle cx="140" cy="306" r="1.8" fill="#1a1a1a"/>
+  <text x="96.0" y="290.0" font-size="8" font-weight="bold" fill="#2f7d4f" text-anchor="end">SAFE ZONE</text>
+  <text x="96.0" y="299.5" font-size="7.5" fill="#2f7d4f" text-anchor="end">big-toe side</text>
+  <text x="96.0" y="309.0" font-size="7.5" fill="#2f7d4f" text-anchor="end">(medial)</text>
+  <line x1="244.0" y1="306.0" x2="282.0" y2="287.0" stroke="#4a4a4a" stroke-width="0.7"/>
+  <circle cx="244" cy="306" r="1.8" fill="#1a1a1a"/>
+  <text x="286.0" y="290.0" font-size="8" font-weight="bold" fill="#2f7d4f" text-anchor="start">SAFE ZONE</text>
+  <text x="286.0" y="299.5" font-size="7.5" fill="#2f7d4f" text-anchor="start">little-toe side</text>
+  <text x="286.0" y="309.0" font-size="7.5" fill="#2f7d4f" text-anchor="start">(lateral)</text>
+  <line x1="152.0" y1="134.0" x2="100.0" y2="121.0" stroke="#4a4a4a" stroke-width="0.7"/>
+  <circle cx="152" cy="134" r="1.8" fill="#1a1a1a"/>
+  <text x="96.0" y="124.0" font-size="8" fill="#1a1a1a" text-anchor="end">Line back from the</text>
+  <text x="96.0" y="133.5" font-size="7.5" fill="#1a1a1a" text-anchor="end">middle of the big toe</text>
+  <line x1="231.0" y1="134.0" x2="282.0" y2="121.0" stroke="#4a4a4a" stroke-width="0.7"/>
+  <circle cx="231" cy="134" r="1.8" fill="#1a1a1a"/>
+  <text x="286.0" y="124.0" font-size="8" fill="#1a1a1a" text-anchor="start">Line back from between</text>
+  <text x="286.0" y="133.5" font-size="7.5" fill="#1a1a1a" text-anchor="start">the 4th and 5th toes</text>
+  <line x1="210.0" y1="340.0" x2="282.0" y2="355.0" stroke="#4a4a4a" stroke-width="0.7"/>
+  <circle cx="210" cy="340" r="1.8" fill="#1a1a1a"/>
+  <text x="286.0" y="358.0" font-size="8" font-weight="bold" fill="#9a3412" text-anchor="start">AVOID: back curve</text>
+  <text x="286.0" y="367.5" font-size="7.5" fill="#9a3412" text-anchor="start">of the heel</text>
+  <text x="194.0" y="10.0" font-size="7.5" fill="#4a4a4a" text-anchor="middle">sole of left foot</text>
+  <rect x="6.0" y="374.0" width="388.0" height="24.0" rx="4" fill="#fff8e6" stroke="#d9b25c" stroke-width="0.8"/>
+  <text x="14.0" y="389.0" font-size="7.5" fill="#1a1a1a" text-anchor="start">Puncture no deeper than 2.0 mm. Wipe away the first drop of blood. Safe zones are shown hatched.</text>
+</svg>

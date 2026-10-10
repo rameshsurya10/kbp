@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400pt" height="300pt" font-family="'Liberation Sans', Arial, Helvetica, sans-serif">
+  <!-- F8. Two spun tubes compared: an anticoagulant tube separating into plasma, a buffy coat and red cells, and a gel serum tube separating into serum, gel and clot. Original drawing
+       Credit line: original illustration by the author. See figures/SOURCES.md. -->
+  <rect x="0" y="0" width="400" height="300" fill="#ffffff"/>
+  <text x="93.0" y="22.0" font-size="8.5" font-weight="bold" fill="#1a1a1a" text-anchor="middle">Anticoagulant tube, spun</text>
+  <text x="93.0" y="32.0" font-size="7.5" fill="#4a4a4a" text-anchor="middle">dark green (no-gel) tubes separate the same way</text>
+  <rect x="67.0" y="40.0" width="52.0" height="16.0" rx="2" fill="#9a70c4" stroke="#333" stroke-width="0.8"/>
+  <text x="124.0" y="51.0" font-size="7.5" font-weight="bold" fill="#1a1a1a" text-anchor="start">Lavender cap</text>
+  <path d="M70,56 L70,253.0 A23.0,23.0 0 0 0 116,253.0 L116,56 Z" fill="#fbfbfb" stroke="#555" stroke-width="0.8"/>
+  <clipPath id="c7070"><path d="M70.8,56 L70.8,253.0 A22.2,22.2 0 0 0 115.2,253.0 L115.2,56 Z"/></clipPath>
+  <rect x="70" y="70.0" width="46" height="113.3" fill="#f2d98c" clip-path="url(#c7070)"/>
+  <clipPath id="c70183"><path d="M70.8,56 L70.8,253.0 A22.2,22.2 0 0 0 115.2,253.0 L115.2,56 Z"/></clipPath>
+  <rect x="70" y="183.3" width="46" height="4.1" fill="#f7f7f2" clip-path="url(#c70183)"/>
+  <clipPath id="c70187"><path d="M70.8,56 L70.8,253.0 A22.2,22.2 0 0 0 115.2,253.0 L115.2,56 Z"/></clipPath>
+  <rect x="70" y="187.4" width="46" height="118.6" fill="#a5171d" clip-path="url(#c70187)"/>
+  <text x="273.0" y="22.0" font-size="8.5" font-weight="bold" fill="#1a1a1a" text-anchor="middle">Gel serum tube, clotted then spun</text>
+  <text x="273.0" y="32.0" font-size="7.5" fill="#4a4a4a" text-anchor="middle">clot activator and gel, no anticoagulant</text>
+  <rect x="247.0" y="40.0" width="52.0" height="16.0" rx="2" fill="#e2a600" stroke="#333" stroke-width="0.8"/>
+  <text x="304.0" y="51.0" font-size="7.5" font-weight="bold" fill="#1a1a1a" text-anchor="start">Gold cap</text>
+  <path d="M250,56 L250,253.0 A23.0,23.0 0 0 0 296,253.0 L296,56 Z" fill="#fbfbfb" stroke="#555" stroke-width="0.8"/>
+  <clipPath id="c25070"><path d="M250.8,56 L250.8,253.0 A22.2,22.2 0 0 0 295.2,253.0 L295.2,56 Z"/></clipPath>
+  <rect x="250" y="70.0" width="46" height="103.0" fill="#f2d98c" clip-path="url(#c25070)"/>
+  <clipPath id="c250173"><path d="M250.8,56 L250.8,253.0 A22.2,22.2 0 0 0 295.2,253.0 L295.2,56 Z"/></clipPath>
+  <rect x="250" y="173.0" width="46" height="12.4" fill="#e2ddc6" clip-path="url(#c250173)"/>
+  <clipPath id="c250185"><path d="M250.8,56 L250.8,253.0 A22.2,22.2 0 0 0 295.2,253.0 L295.2,56 Z"/></clipPath>
+  <rect x="250" y="185.4" width="46" height="120.6" fill="#8c1218" clip-path="url(#c250185)"/>
+  <line x1="90.0" y1="126.7" x2="63.0" y2="113.7" stroke="#4a4a4a" stroke-width="0.7"/>
+  <circle cx="90" cy="126.65" r="1.8" fill="#1a1a1a"/>
+  <text x="60.0" y="116.7" font-size="8" font-weight="bold" fill="#1a1a1a" text-anchor="end">PLASMA</text>
+  <text x="60.0" y="126.2" font-size="7.5" fill="#1a1a1a" text-anchor="end">about 55%</text>
+  <text x="60.0" y="135.7" font-size="7.5" fill="#1a1a1a" text-anchor="end">liquid that still</text>
+  <text x="60.0" y="145.2" font-size="7.5" fill="#1a1a1a" text-anchor="end">has fibrinogen</text>
+  <line x1="92.0" y1="185.4" x2="63.0" y2="200.4" stroke="#4a4a4a" stroke-width="0.7"/>
+  <circle cx="92" cy="185.36" r="1.8" fill="#1a1a1a"/>
+  <text x="60.0" y="203.4" font-size="8" font-weight="bold" fill="#1a1a1a" text-anchor="end">BUFFY COAT</text>
+  <text x="60.0" y="212.9" font-size="7.5" fill="#1a1a1a" text-anchor="end">thin layer: white</text>
+  <text x="60.0" y="222.4" font-size="7.5" fill="#1a1a1a" text-anchor="end">cells, platelets</text>
+  <line x1="92.0" y1="231.7" x2="63.0" y2="238.7" stroke="#4a4a4a" stroke-width="0.7"/>
+  <circle cx="92" cy="231.71" r="1.8" fill="#1a1a1a"/>
+  <text x="60.0" y="241.7" font-size="8" font-weight="bold" fill="#1a1a1a" text-anchor="end">RED CELLS</text>
+  <text x="60.0" y="251.2" font-size="7.5" fill="#1a1a1a" text-anchor="end">about 45%</text>
+  <line x1="276.0" y1="121.5" x2="303.0" y2="108.5" stroke="#4a4a4a" stroke-width="0.7"/>
+  <circle cx="276" cy="121.5" r="1.8" fill="#1a1a1a"/>
+  <text x="306.0" y="111.5" font-size="8" font-weight="bold" fill="#1a1a1a" text-anchor="start">SERUM</text>
+  <text x="306.0" y="121.0" font-size="7.5" fill="#1a1a1a" text-anchor="start">liquid left after</text>
+  <text x="306.0" y="130.5" font-size="7.5" fill="#1a1a1a" text-anchor="start">clotting; fibrinogen</text>
+  <text x="306.0" y="140.0" font-size="7.5" fill="#1a1a1a" text-anchor="start">used up in the clot</text>
+  <line x1="278.0" y1="179.2" x2="303.0" y2="182.2" stroke="#4a4a4a" stroke-width="0.7"/>
+  <circle cx="278" cy="179.18" r="1.8" fill="#1a1a1a"/>
+  <text x="306.0" y="185.2" font-size="8" font-weight="bold" fill="#1a1a1a" text-anchor="start">GEL BARRIER</text>
+  <text x="306.0" y="194.7" font-size="7.5" fill="#1a1a1a" text-anchor="start">separates serum</text>
+  <text x="306.0" y="204.2" font-size="7.5" fill="#1a1a1a" text-anchor="start">from cells</text>
+  <line x1="278.0" y1="230.7" x2="303.0" y2="237.7" stroke="#4a4a4a" stroke-width="0.7"/>
+  <circle cx="278" cy="230.68" r="1.8" fill="#1a1a1a"/>
+  <text x="306.0" y="240.7" font-size="8" font-weight="bold" fill="#1a1a1a" text-anchor="start">CLOT</text>
+  <text x="306.0" y="250.2" font-size="7.5" fill="#1a1a1a" text-anchor="start">cells trapped</text>
+  <text x="306.0" y="259.7" font-size="7.5" fill="#1a1a1a" text-anchor="start">in fibrin</text>
+</svg>

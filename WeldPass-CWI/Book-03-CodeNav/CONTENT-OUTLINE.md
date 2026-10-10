@@ -80,22 +80,30 @@ Manuscript file list (`CHAPTER_ORDER`), grouped by Part:
 99-back-matter.md
 ```
 
-Per-chapter item budget (sums to 600):
+Per-chapter item budget (as built, 2026-09-24 — sums to 670):
 
 | File | Items | File | Items |
 |---|---|---|---|
-| 01-partc-at-a-glance | 15 | 12b-mixed-review-2 | 20 |
-| 02-code-anatomy | 30 | 13-api1104-structure-map | 30 |
-| 03-tab-and-index | 25 | 14-api1104-lookups-traps | 35 |
-| 04-tables-and-figures | 30 | 15-api1104-nav-drills | 50 |
-| 05-find-the-clause-method | 25 | 15b-mixed-review-3 | 20 |
+| 01-partc-at-a-glance | 20 | 12b-mixed-review-2 | 20 |
+| 02-code-anatomy | 40 | 13-api1104-structure-map | 30 |
+| 03-tab-and-index | 35 | 14-api1104-lookups-traps | 35 |
+| 04-tables-and-figures | 40 | 15-api1104-nav-drills | 60 |
+| 05-find-the-clause-method | 35 | 15b-mixed-review-3 | 20 |
 | 05b-mixed-review-1 | 20 | 20-practice-clause-set | 0 (reference) |
-| 06-which-code-decision | 15 | 21-sim-exam-d11 | 45 |
+| 06-which-code-decision | 20 | 21-sim-exam-d11 | 45 |
 | 10-d11-structure-map | 35 | 22-sim-exam-api1104 | 45 |
 | 11-d11-lookups-traps | 40 | 24-rapid-fire-drill | 65 |
-| 12-d11-nav-drills | 55 | **TOTAL** | **600** |
+| 12-d11-nav-drills | 65 | **TOTAL** | **670** |
 
-**Total practice-item target: 600.** Part 1 (the universal method) carries the
+**Total practice items: 670 — 605 multiple-choice items plus the 65-item rapid-fire
+drill, every one of them unique (0 verbatim duplicate stems).** The original budget was
+600 across the same files, but 20 of those stems turned out to be verbatim repeats of an
+earlier chapter's stem, leaving only 580 genuinely distinct items behind a cover that
+advertises "600 Practice Items." The 2026-09-24 pass rewrote all 20 repeats and added 70
+new items, so the 600 claim now holds on the multiple-choice items alone (605), with the
+65 flashcards on top of it rather than counted into it. All 90 items written in that pass
+are either Practice-Clause-Set items or navigation-method items that cite no real clause,
+table, figure, annex or edition, so none of them carries a `[VERIFY]` tag. Part 1 (the universal method) carries the
 foundation; Part 3 and Part 4 are weighted heaviest because each is a self-contained
 track a single-code buyer will work end to end; Part 5 (the two sim exams + rapid-fire)
 is the final rehearsal layer. `20-practice-clause-set` is a reference appendix with

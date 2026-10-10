@@ -22,12 +22,14 @@ existing piping populations); 10.3 method families (XRF, OES) and trade-offs; 10
 concepts (extent of verification, dispositioning nonconforming material, records); 10.5 the
 Authorized Piping Inspector's role relative to the program.
 
-15 drill Qs (stems-only). Coverage: §10.1 x3, §10.2 x3, §10.3 x4, §10.4 x3, §10.5 x2.
+20 drill Qs (stems-only). Coverage: §10.1 x4, §10.2 x4, §10.3 x6, §10.4 x4, §10.5 x2.
+(Q16-Q20 appended in the 2026-09 duplicate-question remediation pass; the statistical
+self-checks recorded below were computed on the original Q1-Q15 set.)
 Correct-answer sequence (generated programmatically with an offset-periodicity and
 repeated-4-window check before drafting; options placed directly at their planned letter
 while drafting, per convention):
-A,A,C,D,C,B,A,B,D,D,C,B,B,D,A
-Tally: A x4 (26.7%), B x4 (26.7%), C x3 (20.0%), D x4 (26.7%). Longest same-letter run = 2
+A,A,C,D,C,B,A,B,D,D,C,B,B,D,A,A,C,B,D,A
+Tally (20 items): A x6 (30.0%), B x4 (20.0%), C x5 (25.0%), D x5 (25.0%). Longest same-letter run = 2
 (Q1-Q2 "A,A"; Q9-Q10 "D,D"; Q12-Q13 "B,B"). Offset-periodicity check (k=1..4): 21.4% /
 15.4% / 0.0% / 18.2% — all under the 40% defect threshold. No repeated 4-letter window at
 any pair of positions. No tag sits on a wrong distractor. No RP 578 text quoted or
@@ -308,6 +310,48 @@ C. Recognizing that verification is said to be unnecessary for like-for-like rep
 D. Recognizing that mainly rerating actions are said to require a documented verification
    step
 
+**Q16.** An otherwise-unexplained failure occurs in a service known for one specific damage
+mechanism. What does this chapter say such a scenario is testing?
+
+A. Whether a wrong-material installation is weighed as a candidate root cause, not just
+   accelerated normal wear
+B. Whether the circuit's thickness survey frequency was doubled after the failure
+C. Whether the failed component's paint code matched the facility's own coding standard
+D. Whether the component's supports were rated for its installed weight
+
+**Q17.** Why can a wrong-material fitting installed in a piping circuit go unnoticed for
+years after installation?
+
+A. Because a portable analyzer cannot read a component once it carries process fluid
+B. Because a mill test report is reissued each time the circuit is reinspected
+C. Once welded in and covered by insulation or coating, nothing about it visibly changes
+D. Because an alloy substitution only becomes detectable during a hydrostatic test
+
+**Q18.** What makes portable XRF especially practical for surveying a large population of
+small-bore fittings and flanges?
+
+A. It reads carbon content more reliably than any other available field technique
+B. It is fast and largely nondestructive to the surface, so many components can be
+   spot-checked quickly
+C. It removes the need for the program to define an extent of verification at all
+D. It leaves a permanent physical mark that doubles as the inspection record itself
+
+**Q19.** A verified component turns out not to match its required alloy, and the program
+now weighs whether the material actually found is still fit for the intended service.
+Whose call is that decision?
+
+A. The technician who ran the field reading, as the person who saw the result first
+B. The component's original fabricator, as the party that supplied the material
+C. The coating inspector, as the party with working access to the component's surface
+D. Engineering judgment, not the technician who ran the field test
+
+**Q20.** Which elements is portable XRF well suited to identify in a piping component?
+
+A. Chromium, molybdenum, nickel, and similar heavier alloying elements
+B. Carbon above all others, which is what makes it the carbon-confirmation tool
+C. Only those elements present above half the component's total mass
+D. Dissolved gases carried by the process fluid inside the component
+
 ### Answer key
 
 **Q1: A** Verification confirms actual alloy rather than trusting a mark, tag, or purchase
@@ -337,4 +381,15 @@ fitness evaluation.
 **Q14: D** The inspector ensures verification happened, fit the question, and findings were
 dispositioned and documented.  
 **Q15: A** A missing verification step on a completed repair is a program failure the
-inspector should have caught.
+inspector should have caught.  
+**Q16: A** An unexplained failure in a service known for a specific damage mechanism is
+testing whether a wrong-material installation is weighed as a candidate root cause, not
+just accelerated normal wear.  
+**Q17: C** Once a fitting is welded in and covered by insulation or coating, nothing about
+it visibly changes, so the error can sit undetected for years.  
+**Q18: B** XRF is fast and largely nondestructive to the surface, which makes spot-checking
+a large population of small-bore fittings and flanges practical.  
+**Q19: D** Whether nonconforming material found is still fit for the intended service is an
+engineering-judgment decision, not one for the technician who ran the field test.  
+**Q20: A** XRF excites the surface and reads back which heavier alloying elements are
+present — chromium, molybdenum, nickel and similar — and roughly how much of each.

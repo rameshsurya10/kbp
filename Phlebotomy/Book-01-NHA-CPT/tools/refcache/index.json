@@ -1,0 +1,1250 @@
+[
+ {
+  "file": "osha_29cfr1910_1030.txt",
+  "title": "OSHA Bloodborne Pathogens Standard, 29 CFR 1910.1030 (eCFR)",
+  "url": "https://www.ecfr.gov/current/title-29/section-1910.1030",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 8184
+ },
+ {
+  "file": "publ_106_430_needlestick_act.txt",
+  "title": "Needlestick Safety and Prevention Act, Pub. L. 106-430 (enrolled text)",
+  "url": "https://www.govinfo.gov/content/pkg/PLAW-106publ430/html/PLAW-106publ430.htm",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 1363
+ },
+ {
+  "file": "cdc_hand_hygiene_hcp.txt",
+  "title": "CDC, Clinical Safety: Hand Hygiene for Healthcare Workers",
+  "url": "https://www.cdc.gov/clean-hands/hcp/clinical-safety/index.html",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 1233
+ },
+ {
+  "file": "cdc_isolation_precautions_2007.txt",
+  "title": "CDC/HICPAC 2007 Guideline for Isolation Precautions (full text)",
+  "url": "https://www.cdc.gov/infection-control/media/pdfs/Guideline-Isolation-H.pdf",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 83874
+ },
+ {
+  "file": "cdc_ppe_sequence.txt",
+  "title": "CDC, Sequence for Putting On and Removing PPE",
+  "url": "https://www.cdc.gov/hai/pdfs/ppe/ppe-sequence.pdf",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 907
+ },
+ {
+  "file": "cdc_ready_set_test_2024.txt",
+  "title": "CDC, Ready? Set? Test! (waived testing booklet, 2024)",
+  "url": "https://www.cdc.gov/lab-quality/docs/waived-tests/ReadySetTest_2024_Final.pdf",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 14532
+ },
+ {
+  "file": "cdc_standard_precautions.txt",
+  "title": "CDC, Standard Precautions for All Patient Care",
+  "url": "https://www.cdc.gov/infection-control/hcp/basics/standard-precautions.html",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 272
+ },
+ {
+  "file": "cdc_transmission_based_precautions.txt",
+  "title": "CDC, Transmission-Based Precautions",
+  "url": "https://www.cdc.gov/infection-control/hcp/basics/transmission-based-precautions.html",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 820
+ },
+ {
+  "file": "cdc_core_ipc_practices.txt",
+  "title": "CDC, Core Infection Prevention and Control Practices (incl. injection/sharps safety)",
+  "url": "https://www.cdc.gov/infection-control/hcp/core-practices/index.html",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 3142
+ },
+ {
+  "file": "cdc_newborn_screening.txt",
+  "title": "CDC, About Newborn Dried Blood Spot Screening",
+  "url": "https://www.cdc.gov/newborn-screening/about/index.html",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 350
+ },
+ {
+  "file": "hrsa_newborn_screening_process.txt",
+  "title": "HRSA, Newborn Screening Process",
+  "url": "https://newbornscreening.hrsa.gov/newborn-screening-process",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 2385
+ },
+ {
+  "file": "hhs_hipaa_privacy_rule_summary.txt",
+  "title": "HHS, Summary of the HIPAA Privacy Rule",
+  "url": "https://www.hhs.gov/hipaa/for-professionals/privacy/laws-regulations/index.html",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 11073
+ },
+ {
+  "file": "fda_21cfr630_10.txt",
+  "title": "FDA, 21 CFR 630.10 General donor eligibility requirements (eCFR)",
+  "url": "https://www.ecfr.gov/current/title-21/section-630.10",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 1997
+ },
+ {
+  "file": "joint-commission-2026-hospital-npg.txt",
+  "title": "The Joint Commission, National Performance Goals effective January 2026, Hospital Program (replaces the NPSG chapter)",
+  "url": "https://digitalassets.jointcommission.org/api/public/content/9ca80055182b4274842a5780a94f2c82",
+  "fetched": "2026-10-08",
+  "licence": "(c) The Joint Commission; fact-check only; nothing copied",
+  "words": 15739
+ },
+ {
+  "file": "joint-commission-2026-hospital-npg-goals-list.txt",
+  "title": "The Joint Commission, 2026 Hospital NPGs goal list",
+  "url": "https://digitalassets.jointcommission.org/api/public/content/8d49c3ffa9934ffda2ff83b5ad860ea7?v=aae10901",
+  "fetched": "2026-10-08",
+  "licence": "(c) The Joint Commission; fact-check only; nothing copied",
+  "words": 235
+ },
+ {
+  "file": "medlineplus_venipuncture.txt",
+  "title": "MedlinePlus Medical Encyclopedia, Venipuncture",
+  "url": "https://medlineplus.gov/ency/article/003423.htm",
+  "fetched": "2026-10-08",
+  "licence": "(c) A.D.A.M. (MedlinePlus encyclopedia); fact-check only; nothing copied",
+  "words": 580
+ },
+ {
+  "file": "medlineplus_blood_culture.txt",
+  "title": "MedlinePlus Medical Encyclopedia, Blood culture",
+  "url": "https://medlineplus.gov/ency/article/003744.htm",
+  "fetched": "2026-10-08",
+  "licence": "(c) A.D.A.M. (MedlinePlus encyclopedia); fact-check only; nothing copied",
+  "words": 678
+ },
+ {
+  "file": "medlineplus_glucose_tolerance.txt",
+  "title": "MedlinePlus Medical Encyclopedia, Glucose tolerance test",
+  "url": "https://medlineplus.gov/ency/article/003466.htm",
+  "fetched": "2026-10-08",
+  "licence": "(c) A.D.A.M. (MedlinePlus encyclopedia); fact-check only; nothing copied",
+  "words": 1091
+ },
+ {
+  "file": "medlineplus_newborn_screening.txt",
+  "title": "MedlinePlus Medical Encyclopedia, Newborn screening tests",
+  "url": "https://medlineplus.gov/ency/article/007257.htm",
+  "fetched": "2026-10-08",
+  "licence": "(c) A.D.A.M. (MedlinePlus encyclopedia); fact-check only; nothing copied",
+  "words": 833
+ },
+ {
+  "file": "medlineplus_drug_testing.txt",
+  "title": "MedlinePlus Lab Tests, Drug Testing",
+  "url": "https://medlineplus.gov/lab-tests/drug-testing/",
+  "fetched": "2026-10-08",
+  "licence": "NLM MedlinePlus; fact-check only; nothing copied",
+  "words": 1996
+ },
+ {
+  "file": "medlineplus_blood_alcohol.txt",
+  "title": "MedlinePlus Lab Tests, Blood Alcohol Level",
+  "url": "https://medlineplus.gov/lab-tests/blood-alcohol-level/",
+  "fetched": "2026-10-08",
+  "licence": "NLM MedlinePlus; fact-check only; nothing copied",
+  "words": 1562
+ },
+ {
+  "file": "vcu_order_of_draw_rev2_2025.txt",
+  "title": "VCU Health Pathology, Order of Draw Guide rev. 2.2025",
+  "url": "https://pathology.vcu.edu/media/pathology/catalog/PathologyOrderofDrawGuiderev2.2025.pdf",
+  "fetched": "2026-10-08",
+  "licence": "(c) VCU Health; fact-check only; nothing copied",
+  "words": 401
+ },
+ {
+  "file": "umich_mlabs_order_of_draw.txt",
+  "title": "Michigan Medicine MLabs, Order of draw for multiple tube collections",
+  "url": "https://mlabs.umich.edu/media/179",
+  "fetched": "2026-10-08",
+  "licence": "(c) Regents of the University of Michigan; fact-check only; nothing copied",
+  "words": 733
+ },
+ {
+  "file": "who_drawing_blood_2010.txt",
+  "title": "WHO Guidelines on Drawing Blood: Best Practices in Phlebotomy (2010)",
+  "url": "https://iris.who.int/items/5f1beec7-cb76-4699-a226-433c09de6145 (PDF: https://iris.who.int/server/api/core/bitstreams/10682984-b7a0-4e4b-bd32-0cbc7d22136b/content)",
+  "fetched": "2026-10-08",
+  "licence": "(c) WHO 2010, CC BY-NC-SA terms; fact-check only; nothing copied",
+  "words": 36486
+ },
+ {
+  "file": "howie_2011_bull_who_pediatric_volumes.txt",
+  "title": "Howie SRC. Blood sample volumes in child health research: review of safe limits. Bull WHO 2011;89:46-53",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3040020/",
+  "fetched": "2026-10-08",
+  "licence": "(c) WHO Bulletin; fact-check only; nothing copied",
+  "words": 5378
+ },
+ {
+  "file": "nha_cpt_test_plan_REFERENCE_ONLY.txt",
+  "title": "NHA, Test Plan for the CPT Exam (2024 job analysis)",
+  "url": "https://info.nhanow.com/hubfs/Test%20Plans/nha-2025-cpt-test-plan.pdf",
+  "fetched": "2026-10-08",
+  "licence": "(c) NHA/ATI; REFERENCE CORPUS ONLY (proves no task statement is transcribed)",
+  "words": 2239
+ },
+ {
+  "file": "seer_blood_vessels.txt",
+  "title": "NCI SEER Training, Classification & Structure of Blood Vessels",
+  "url": "https://training.seer.cancer.gov/anatomy/cardiovascular/blood/classification.html",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 1223
+ },
+ {
+  "file": "seer_circulatory_pathways.txt",
+  "title": "NCI SEER Training, Circulatory Pathways",
+  "url": "https://training.seer.cancer.gov/anatomy/cardiovascular/blood/pathways.html",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 985
+ },
+ {
+  "file": "seer_heart_structure.txt",
+  "title": "NCI SEER Training, Structure of the Heart",
+  "url": "https://training.seer.cancer.gov/anatomy/cardiovascular/heart/structure.html",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 1031
+ },
+ {
+  "file": "seer_circulation_physiology.txt",
+  "title": "NCI SEER Training, Physiology of Circulation",
+  "url": "https://training.seer.cancer.gov/anatomy/cardiovascular/blood/physiology.html",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 961
+ },
+ {
+  "file": "medlineplus_blood_topic.txt",
+  "title": "MedlinePlus health topic: Blood",
+  "url": "https://medlineplus.gov/blood.html",
+  "fetched": "2026-10-08",
+  "licence": "MedlinePlus (NLM), US government work; paraphrase only",
+  "words": 829
+ },
+ {
+  "file": "medlineplus_blood_typing.txt",
+  "title": "MedlinePlus encyclopedia: Blood typing",
+  "url": "https://medlineplus.gov/ency/article/003345.htm",
+  "fetched": "2026-10-08",
+  "licence": "MedlinePlus encyclopedia (c) A.D.A.M.; fact-check only",
+  "words": 1528
+ },
+ {
+  "file": "medlineplus_rh_incompatibility.txt",
+  "title": "MedlinePlus encyclopedia: Rh incompatibility",
+  "url": "https://medlineplus.gov/ency/article/001600.htm",
+  "fetched": "2026-10-08",
+  "licence": "MedlinePlus encyclopedia (c) A.D.A.M.; fact-check only",
+  "words": 1317
+ },
+ {
+  "file": "medlineplus_bleeding_disorders.txt",
+  "title": "MedlinePlus encyclopedia: Bleeding disorders",
+  "url": "https://medlineplus.gov/ency/article/001304.htm",
+  "fetched": "2026-10-08",
+  "licence": "MedlinePlus encyclopedia (c) A.D.A.M.; fact-check only",
+  "words": 1195
+ },
+ {
+  "file": "medlineplus_pt_inr.txt",
+  "title": "MedlinePlus lab tests: Prothrombin Time Test and INR",
+  "url": "https://medlineplus.gov/lab-tests/prothrombin-time-test-and-inr-ptinr/",
+  "fetched": "2026-10-08",
+  "licence": "MedlinePlus (NLM), US government work; paraphrase only",
+  "words": 1890
+ },
+ {
+  "file": "medlineplus_ptt.txt",
+  "title": "MedlinePlus lab tests: Partial Thromboplastin Time (PTT) Test",
+  "url": "https://medlineplus.gov/lab-tests/partial-thromboplastin-time-ptt-test/",
+  "fetched": "2026-10-08",
+  "licence": "MedlinePlus (NLM), US government work; paraphrase only",
+  "words": 1845
+ },
+ {
+  "file": "medlineplus_word_parts_a.txt",
+  "title": "MedlinePlus Appendix A: Word parts and what they mean",
+  "url": "https://medlineplus.gov/appendixa.html",
+  "fetched": "2026-10-08",
+  "licence": "MedlinePlus (NLM), US government work; paraphrase only",
+  "words": 1276
+ },
+ {
+  "file": "medlineplus_word_parts_b.txt",
+  "title": "MedlinePlus Appendix B: Some common abbreviations",
+  "url": "https://medlineplus.gov/appendixb.html",
+  "fetched": "2026-10-08",
+  "licence": "MedlinePlus (NLM), US government work; paraphrase only",
+  "words": 1594
+ },
+ {
+  "file": "nci_dictionary_serum.txt",
+  "title": "NCI Dictionary of Cancer Terms: serum (definition via NCI glossary API)",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/serum",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 18
+ },
+ {
+  "file": "nci_dictionary_plasma.txt",
+  "title": "NCI Dictionary of Cancer Terms: plasma (definition via NCI glossary API)",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/plasma",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 22
+ },
+ {
+  "file": "statpearls_hemostasis.txt",
+  "title": "StatPearls: Physiology, Hemostasis (NBK545263)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK545263/",
+  "fetched": "2026-10-08",
+  "licence": "StatPearls (NCBI Bookshelf), CC BY-NC-ND 4.0; fact-check only",
+  "words": 2321
+ },
+ {
+  "file": "statpearls_coagulation_pathways.txt",
+  "title": "StatPearls: Physiology, Coagulation Pathways (NBK482253)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK482253/",
+  "fetched": "2026-10-08",
+  "licence": "StatPearls (NCBI Bookshelf), CC BY-NC-ND 4.0; fact-check only",
+  "words": 2893
+ },
+ {
+  "file": "statpearls_phlebotomy.txt",
+  "title": "StatPearls: Phlebotomy (NBK574569)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK574569/",
+  "fetched": "2026-10-08",
+  "licence": "StatPearls (NCBI Bookshelf), CC BY-NC-ND 4.0; fact-check only",
+  "words": 5135
+ },
+ {
+  "file": "statpearls_upper_limb_veins.txt",
+  "title": "StatPearls: Anatomy, Shoulder and Upper Limb, Veins (NBK546676)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK546676/",
+  "fetched": "2026-10-08",
+  "licence": "StatPearls (NCBI Bookshelf), CC BY-NC-ND 4.0; fact-check only",
+  "words": 2700
+ },
+ {
+  "file": "statpearls_cubital_fossa.txt",
+  "title": "StatPearls: Anatomy, Shoulder and Upper Limb, Cubital Fossa (NBK551674)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK551674/",
+  "fetched": "2026-10-08",
+  "licence": "StatPearls (NCBI Bookshelf), CC BY-NC-ND 4.0; fact-check only",
+  "words": 2199
+ },
+ {
+  "file": "statpearls_abo_blood_group.txt",
+  "title": "StatPearls: ABO Blood Group System (NBK580518)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK580518/",
+  "fetched": "2026-10-08",
+  "licence": "StatPearls (NCBI Bookshelf), CC BY-NC-ND 4.0; fact-check only",
+  "words": 2439
+ },
+ {
+  "file": "statpearls_rh_blood_group.txt",
+  "title": "StatPearls: Rh Blood Group System (NBK594252)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK594252/",
+  "fetched": "2026-10-08",
+  "licence": "StatPearls (NCBI Bookshelf), CC BY-NC-ND 4.0; fact-check only",
+  "words": 5233
+ },
+ {
+  "file": "statpearls_lab_test_overview.txt",
+  "title": "StatPearls: Overview on Ordering and Evaluation of Laboratory Tests (NBK570615)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK570615/",
+  "fetched": "2026-10-08",
+  "licence": "StatPearls (NCBI Bookshelf), CC BY-NC-ND 4.0; fact-check only",
+  "words": 8264
+ },
+ {
+  "file": "nha_candidate_handbook_2026-10-05_REFERENCE_ONLY.txt",
+  "title": "NHA Candidate Handbook (Updated 10/05/2026; EXAM-FACTS S2)",
+  "url": "https://www.nhanow.com/docs/default-source/test-plans/candidate_handbook.pdf",
+  "fetched": "2026-10-08",
+  "licence": "(c) ATI/NHA; REFERENCE CORPUS ONLY (proves no handbook sentence is transcribed)",
+  "words": 16238
+ },
+ {
+  "file": "statpearls_hematocrit.txt",
+  "title": "StatPearls: Hematocrit (NBK542276)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK542276/",
+  "fetched": "2026-10-08",
+  "licence": "StatPearls (NCBI Bookshelf), CC BY-NC-ND 4.0; fact-check only",
+  "words": 3155
+ },
+ {
+  "file": "nci_dictionary_hemolysis.txt",
+  "title": "NCI Dictionary of Cancer Terms: hemolysis (definition via NCI glossary API)",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/hemolysis",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 23
+ },
+ {
+  "file": "cdc_chain_of_infection.txt",
+  "title": "CDC, Principles of Epidemiology in Public Health Practice 3rd ed., Lesson 1 Section 10: Chain of Infection (CDC archive)",
+  "url": "https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson1/section10.html",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 2147
+ },
+ {
+  "file": "cdc_occupational_exposure_blood.txt",
+  "title": "CDC, Best Practices for Occupational Exposure to Blood (exposure first aid steps)",
+  "url": "https://www.cdc.gov/dental-infection-control/hcp/dental-ipc-faqs/occupational-exposure.html",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 815
+ },
+ {
+  "file": "cdc_hand_hygiene_hcp_expanded.txt",
+  "title": "CDC, Clinical Safety: Hand Hygiene for Healthcare Workers (accordion content expanded)",
+  "url": "https://www.cdc.gov/clean-hands/hcp/clinical-safety/index.html",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 3454
+ },
+ {
+  "file": "cdc_env_services_spills.txt",
+  "title": "CDC/HICPAC Environmental Infection Control Guidelines, E. Environmental Services (incl. E.3 spills of blood and body substances)",
+  "url": "https://www.cdc.gov/infection-control/hcp/environmental-control/environmental-services.html",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 10151
+ },
+ {
+  "file": "osha_factsheet_exposure_incidents.txt",
+  "title": "OSHA Fact Sheet: Bloodborne Pathogen Exposure Incidents (DSG 1/2011)",
+  "url": "https://www.osha.gov/sites/default/files/publications/bbfact04.pdf",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 846
+ },
+ {
+  "file": "osha_factsheet_hbv_vaccine.txt",
+  "title": "OSHA Fact Sheet: Hepatitis B Vaccination Protection",
+  "url": "https://www.osha.gov/sites/default/files/publications/bbfact05.pdf",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 848
+ },
+ {
+  "file": "osha_factsheet_bbp_standard.txt",
+  "title": "OSHA Fact Sheet: OSHA's Bloodborne Pathogens Standard",
+  "url": "https://www.osha.gov/sites/default/files/publications/bbfact01.pdf",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 1061
+ },
+ {
+  "fetched": "2026-10-08",
+  "file": "cdc_low_blood_sugar.txt",
+  "licence": "US government work (public domain); paraphrase only",
+  "title": "CDC, Low Blood Sugar (Hypoglycemia)",
+  "url": "https://www.cdc.gov/diabetes/about/low-blood-sugar-hypoglycemia.html",
+  "words": 599
+ },
+ {
+  "fetched": "2026-10-08",
+  "file": "cdc_low_blood_sugar_treatment.txt",
+  "licence": "US government work (public domain); paraphrase only",
+  "title": "CDC, Treatment of Low Blood Sugar (Hypoglycemia) (15-15 rule)",
+  "url": "https://www.cdc.gov/diabetes/treatment/treatment-low-blood-sugar-hypoglycemia.html",
+  "words": 723
+ },
+ {
+  "fetched": "2026-10-08",
+  "file": "cdc_diabetic_ketoacidosis.txt",
+  "licence": "US government work (public domain); paraphrase only",
+  "title": "CDC, Diabetic Ketoacidosis",
+  "url": "https://www.cdc.gov/diabetes/about/diabetic-ketoacidosis.html",
+  "words": 749
+ },
+ {
+  "fetched": "2026-10-08",
+  "file": "aha_what_is_cpr.txt",
+  "licence": "(c) American Heart Association; fact-check only",
+  "title": "American Heart Association, What is CPR",
+  "url": "https://cpr.heart.org/en/resources/what-is-cpr",
+  "words": 865
+ },
+ {
+  "fetched": "2026-10-08",
+  "file": "aha_chain_of_survival.txt",
+  "licence": "(c) American Heart Association; fact-check only",
+  "title": "American Heart Association, Chain of Survival",
+  "url": "https://cpr.heart.org/en/resources/cpr-facts-and-stats/chain-of-survival",
+  "words": 174
+ },
+ {
+  "fetched": "2026-10-08",
+  "file": "bls_ooh_phlebotomists.txt",
+  "licence": "US government work (public domain); paraphrase only",
+  "title": "BLS Occupational Outlook Handbook, Phlebotomists (What They Do; How to Become One)",
+  "url": "https://www.bls.gov/ooh/healthcare/phlebotomists.htm",
+  "words": 668
+ },
+ {
+  "fetched": "2026-10-08",
+  "file": "medlineplus_fainting.txt",
+  "licence": "(c) A.D.A.M.; fact-check only",
+  "title": "MedlinePlus encyclopedia, Fainting",
+  "url": "https://medlineplus.gov/ency/article/003092.htm",
+  "words": 913
+ },
+ {
+  "fetched": "2026-10-08",
+  "file": "medlineplus_bleeding.txt",
+  "licence": "(c) A.D.A.M.; fact-check only",
+  "title": "MedlinePlus encyclopedia, Bleeding (first aid)",
+  "url": "https://medlineplus.gov/ency/article/000045.htm",
+  "words": 1594
+ },
+ {
+  "fetched": "2026-10-08",
+  "file": "ahrq_psnet_reporting_events.txt",
+  "licence": "AHRQ-funded, UC Davis authored; fact-check only",
+  "title": "AHRQ PSNet primer, Reporting Patient Safety Events (UC Davis editorial team, 2025)",
+  "url": "https://psnet.ahrq.gov/primer/reporting-patient-safety-events",
+  "words": 2536
+ },
+ {
+  "fetched": "2026-10-08",
+  "file": "aha_patient_care_partnership.txt",
+  "licence": "(c) American Hospital Association; fact-check only",
+  "title": "American Hospital Association, The Patient Care Partnership",
+  "url": "https://www.aha.org/system/files/2018-01/aha-patient-care-partnership.pdf",
+  "words": 1151
+ },
+ {
+  "file": "nationwide_childrens_blood_collection.txt",
+  "title": "Nationwide Children's Hospital Laboratory Services, Blood Collection Guidelines (PDF)",
+  "url": "https://www.nationwidechildrens.org/-/media/nch/specialties/laboratory-services/live-sitecore-lab-services-documents/blood-collection-guidelines.pdf",
+  "fetched": "2026-10-08",
+  "licence": "(c) Nationwide Children's Hospital; fact-check only",
+  "words": 1717
+ },
+ {
+  "file": "akron_childrens_performing_venipuncture.txt",
+  "title": "Akron Children's Hospital laboratory, Performing a Venipuncture",
+  "url": "https://akronchildrens.org/lab_test_specimen_procedures/PERFORMING_A_VENIPUNCTURE.html",
+  "fetched": "2026-10-08",
+  "licence": "(c) Akron Children's Hospital; fact-check only",
+  "words": 1924
+ },
+ {
+  "file": "medlineplus_potassium_test.txt",
+  "title": "MedlinePlus encyclopedia: Potassium test (003484)",
+  "url": "https://medlineplus.gov/ency/article/003484.htm",
+  "fetched": "2026-10-08",
+  "licence": "MedlinePlus encyclopedia (c) A.D.A.M.; fact-check only",
+  "words": 711
+ },
+ {
+  "file": "pmc9256478_cubital_fossa_vein_patterns.txt",
+  "title": "Patterns of superficial veins in the cubital fossa (PMC9256478)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9256478/",
+  "fetched": "2026-10-08",
+  "licence": "CC BY-NC 4.0 journal article; fact-check only",
+  "words": 4495
+ },
+ {
+  "file": "libretexts_jmu_hemostasis_overview.txt",
+  "title": "LibreTexts (JMU A&P), 14.5A Overview of Hemostasis",
+  "url": "https://med.libretexts.org/Courses/James_Madison_University/A_and_P_for_STEM_Educators/14%3A_Cardiovascular_System_-_Blood/14.05%3A_Hemostasis/14.5A%3A_Overview_of_Hemostasis",
+  "fetched": "2026-10-08",
+  "licence": "LibreTexts open textbook (CC licence varies by page); fact-check only",
+  "words": 942
+ },
+ {
+  "file": "libretexts_jmu_fibrinolysis.txt",
+  "title": "LibreTexts (JMU A&P), 14.5G Fibrinolysis",
+  "url": "https://med.libretexts.org/Courses/James_Madison_University/A_and_P_for_STEM_Educators/14%3A_Cardiovascular_System_-_Blood/14.05%3A_Hemostasis/14.5G%3A_Fibrinolysis",
+  "fetched": "2026-10-08",
+  "licence": "LibreTexts open textbook (CC licence varies by page); fact-check only",
+  "words": 1670
+ },
+ {
+  "file": "medlineplus_fasting_blood_test.txt",
+  "title": "MedlinePlus (NLM), Fasting for a Blood Test",
+  "url": "https://medlineplus.gov/lab-tests/fasting-for-a-blood-test/",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 1584
+ },
+ {
+  "file": "medlineplus_therapeutic_drug_monitoring.txt",
+  "title": "MedlinePlus (NLM), Therapeutic Drug Monitoring",
+  "url": "https://medlineplus.gov/lab-tests/therapeutic-drug-monitoring/",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 1634
+ },
+ {
+  "file": "medlineplus_urine_crystals_clean_catch.txt",
+  "title": "MedlinePlus (NLM), Crystals in Urine (clean-catch and 24-hour collection steps)",
+  "url": "https://medlineplus.gov/lab-tests/crystals-in-urine/",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 2216
+ },
+ {
+  "file": "medlineplus_sputum_culture.txt",
+  "title": "MedlinePlus (NLM), Sputum Culture",
+  "url": "https://medlineplus.gov/lab-tests/sputum-culture/",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 2118
+ },
+ {
+  "file": "medlineplus_semen_analysis.txt",
+  "title": "MedlinePlus (NLM), Semen Analysis",
+  "url": "https://medlineplus.gov/lab-tests/semen-analysis/",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 2082
+ },
+ {
+  "file": "medlineplus_fobt.txt",
+  "title": "MedlinePlus (NLM), Fecal Occult Blood Test",
+  "url": "https://medlineplus.gov/lab-tests/fecal-occult-blood-test-fobt/",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 2301
+ },
+ {
+  "file": "medlineplus_cortisol_test.txt",
+  "title": "MedlinePlus (NLM), Cortisol Test",
+  "url": "https://medlineplus.gov/lab-tests/cortisol-test/",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 2354
+ },
+ {
+  "file": "medlineplus_latex_allergy.txt",
+  "title": "MedlinePlus (NLM), Latex Allergy health topic",
+  "url": "https://medlineplus.gov/latexallergy.html",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 567
+ },
+ {
+  "file": "cms_icd10.txt",
+  "title": "CMS, ICD-10 codes (ICD-10-CM diagnoses, ICD-10-PCS inpatient procedures)",
+  "url": "https://www.cms.gov/medicare/coding-billing/icd-10-codes",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 4675
+ },
+ {
+  "file": "cdc_nchs_icd10cm.txt",
+  "title": "CDC NCHS, ICD-10-CM",
+  "url": "https://www.cdc.gov/nchs/icd/icd-10-cm/index.html",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 437
+ },
+ {
+  "file": "healthcare_gov_copayment.txt",
+  "title": "HealthCare.gov glossary, Copayment",
+  "url": "https://www.healthcare.gov/glossary/co-payment/",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 586
+ },
+ {
+  "file": "healthcare_gov_deductible.txt",
+  "title": "HealthCare.gov glossary, Deductible",
+  "url": "https://www.healthcare.gov/glossary/deductible/",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 544
+ },
+ {
+  "file": "healthcare_gov_coinsurance.txt",
+  "title": "HealthCare.gov glossary, Coinsurance",
+  "url": "https://www.healthcare.gov/glossary/co-insurance/",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 723
+ },
+ {
+  "file": "ahrq_teach_back.txt",
+  "title": "AHRQ Health Literacy Universal Precautions Toolkit, Tool 5: Teach-Back",
+  "url": "https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 2366
+ },
+ {
+  "file": "healthit_what_are_ehrs.txt",
+  "title": "HealthIT.gov (ONC), What are electronic health records (EHRs)?",
+  "url": "https://www.healthit.gov/topic/health-it-and-health-information-exchange-basics/what-are-electronic-health-records-ehrs",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 2629
+ },
+ {
+  "file": "ecfr_45cfr92_201_language_access.txt",
+  "title": "45 CFR 92.201, Meaningful access for individuals with limited English proficiency (eCFR)",
+  "url": "https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-A/part-92/subpart-C/section-92.201",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 1966
+ },
+ {
+  "file": "hhs_ocr_lep.txt",
+  "title": "HHS OCR, Limited English Proficiency (language assistance free of charge)",
+  "url": "https://www.hhs.gov/civil-rights/for-individuals/special-topics/limited-english-proficiency/index.html",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 559
+ },
+ {
+  "file": "uiowa_tobramycin_peak_trough.txt",
+  "title": "University of Iowa Health Care Pathology Handbook, Tobramycin drug level (peak/trough timing)",
+  "url": "https://www.healthcare.uiowa.edu/path_handbook/rhandbook/test1843.html",
+  "fetched": "2026-10-08",
+  "licence": "(c) owner; fact-check only, nothing copied",
+  "words": 289
+ },
+ {
+  "file": "downstate_venipuncture_policy.txt",
+  "title": "SUNY Downstate University Hospital, Policy VEN-1 Venipuncture (no ID band, refusal, fistula, STAT/timed)",
+  "url": "https://www.downstate.edu/patient-care/lab-services/_documents/ven-01.pdf",
+  "fetched": "2026-10-08",
+  "licence": "(c) owner; fact-check only, nothing copied",
+  "words": 830
+ },
+ {
+  "file": "tmh_lab_services_manual.txt",
+  "title": "Tallahassee Memorial Hospital Laboratory Services Manual (requisitions, priorities, urine and stool collection)",
+  "url": "https://www.tmh.org/sites/default/files/hg_features/mercury_standard_layout/99d794fb07014cca540606a7493adb4b.pdf",
+  "fetched": "2026-10-08",
+  "licence": "(c) owner; fact-check only, nothing copied",
+  "words": 11417
+ },
+ {
+  "file": "utoledo_phlebotomy_guidelines_2025.txt",
+  "title": "University of Toledo Medical Center Policy 3364-107-109 Phlebotomy Guidelines (eff. 01/04/2025)",
+  "url": "https://www.utoledo.edu/policies/utmc/laboratory/pdfs/3364-107-109.pdf",
+  "fetched": "2026-10-08",
+  "licence": "(c) owner; fact-check only, nothing copied",
+  "words": 630
+ },
+ {
+  "file": "statpearls_informed_consent.txt",
+  "title": "StatPearls, Informed Consent NBK430827",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK430827/",
+  "fetched": "2026-10-08",
+  "licence": "CC BY-NC-ND; fact-check only",
+  "words": 5247
+ },
+ {
+  "file": "pmc4925362_informed_consent.txt",
+  "title": "Krishnan & Kasthuri, Informed Consent, Med J Armed Forces India (PMC4925362): implied vs expressed consent",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4925362/",
+  "fetched": "2026-10-08",
+  "licence": "(c) publisher; fact-check only",
+  "words": 2061
+ },
+ {
+  "file": "uta_gender_affirming_language.txt",
+  "title": "UT Arlington Academic Partnerships, Respecting Patient Pronouns and Using Gender-Affirming Language",
+  "url": "https://academicpartnerships.uta.edu/healthcare-nursing-online-programs/rn-to-bsn/respecting-patient-pronouns-medical-care/",
+  "fetched": "2026-10-08",
+  "licence": "(c) owner; fact-check only, nothing copied",
+  "words": 2985
+ },
+ {
+  "file": "pmc5804645_cephalic_vein_venipuncture_anatomy.txt",
+  "title": "Clinical anatomy of the cephalic vein for safe performance of venipuncture (PMC5804645): superficial radial nerve near the cephalic vein at the wrist",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5804645/",
+  "fetched": "2026-10-08",
+  "licence": "(c) authors/publisher; fact-check only",
+  "words": 1967
+ },
+ {
+  "fetched": "2026-10-08",
+  "file": "niosh_97_111_sharps_containers.txt",
+  "licence": "US government work (public domain); paraphrase only",
+  "title": "NIOSH Pub. 97-111, Selecting, Evaluating, and Using Sharps Disposal Containers (1998)",
+  "url": "https://stacks.cdc.gov/view/cdc/6386 (PDF cdc_6386_DS1.pdf)",
+  "words": 10368
+ },
+ {
+  "file": "tube_maker_order_of_draw_sheet.txt",
+  "title": "Tube maker's order-of-draw sheet with mixing counts (2010), as hosted by Texas DSHS Laboratory",
+  "url": "https://www.dshs.texas.gov/sites/default/files/lab/STL/t5orderOfDraw.pdf",
+  "fetched": "2026-10-08",
+  "licence": "manufacturer sheet; fact check only, no wording, no brand names",
+  "words": 385
+ },
+ {
+  "file": "quest_specimen_collection_tubes.txt",
+  "title": "Quest Diagnostics, Specimen Collection Tubes",
+  "url": "https://questdiagnostics.com/content/dam/corporate/restricted/documents/test-center/specimen_collection_tubes/specimen_collection_tubes.pdf",
+  "fetched": "2026-10-08",
+  "licence": "lab sheet; fact check only",
+  "words": 518
+ },
+ {
+  "file": "conway_order_of_draw.txt",
+  "title": "Conway Medical Center, LAB-SPC-04.02 Order of Draw for Blood Collections",
+  "url": "https://www.conwaymedicalcenter.com/wp-content/uploads/2018/09/LAB04.02.pdf",
+  "fetched": "2026-10-08",
+  "licence": "lab procedure; fact check only",
+  "words": 261
+ },
+ {
+  "file": "arup_hemostasis_specimen_collection.txt",
+  "title": "ARUP Laboratories, Hemostasis/Thrombosis Specimen Collection and Handling",
+  "url": "https://ltd.aruplab.com/Tests/Pdf/60",
+  "fetched": "2026-10-08",
+  "licence": "lab sheet; fact check only",
+  "words": 711
+ },
+ {
+  "file": "osha_interp_2002_06_12_tube_holders.txt",
+  "title": "OSHA standard interpretation 2002-06-12, re-use of blood tube holders (1910.1030(d)(2)(vii)(A))",
+  "url": "https://www.osha.gov/laws-regs/standardinterpretations/2002-06-12",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 892
+ },
+ {
+  "file": "pmc8047790_order_of_draw_potassium.txt",
+  "title": "PMC8047790, Order of draw of blood samples affect potassium results without K-EDTA contamination (Biochem Med 2021)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8047790/",
+  "fetched": "2026-10-08",
+  "licence": "open-access article; fact check only",
+  "words": 5406
+ },
+ {
+  "file": "caromont_specimen_collection.txt",
+  "title": "CaroMont Health Laboratory, Specimen Collection and Preparation",
+  "url": "https://www.caromonthealth.org/media/ybpnhmuh/page-5c_specimen-collection-and-preparation.pdf",
+  "fetched": "2026-10-08",
+  "licence": "lab manual page; fact check only",
+  "words": 796
+ },
+ {
+  "file": "downstate_ven2_venipuncture.txt",
+  "title": "SUNY Downstate Laboratory Services, VEN-2 venipuncture procedure",
+  "url": "https://www.downstate.edu/patient-care/lab-services/_documents/VEN-2.pdf",
+  "fetched": "2026-10-08",
+  "licence": "lab procedure; fact check only",
+  "words": 4273
+ },
+ {
+  "file": "acl_blood_culture_preparation_2023.txt",
+  "title": "ACL Laboratories (Ascend Clinical), Blood Culture Collection / Preparation sheet REV.2023.09 (skin prep, 8-10 mL fill, aerobic then anaerobic with a holder)",
+  "url": "https://referencemanual.aclab.com/wp-content/uploads/2023/08/BloodCulturePreparation823.pdf",
+  "fetched": "2026-10-08",
+  "licence": "(c) lab sheet; fact-check only",
+  "words": 423
+ },
+ {
+  "file": "akron_childrens_blood_culture.txt",
+  "title": "Akron Children's Hospital laboratory, Blood Culture test page (CHG 30 s scrub + 30 s dry; syringe: anaerobic then aerobic; one bottle: aerobic; CVAD draw)",
+  "url": "https://www.akronchildrens.org/lab_tests/Blood-Culture.html",
+  "fetched": "2026-10-08",
+  "licence": "(c) lab page; fact-check only",
+  "words": 1599
+ },
+ {
+  "file": "brant_blood_culture.txt",
+  "title": "Brant Community Healthcare System (Ontario), Blood Culture (CHG 30 s, 8-10 mL adult, 2-4 mL pediatric, aerobic first for all methods)",
+  "url": "https://www.bchsys.org/lab-testing-info/a-z-services-microbiology/b/blood-culture/",
+  "fetched": "2026-10-08",
+  "licence": "(c) lab page; fact-check only",
+  "words": 1170
+ },
+ {
+  "file": "ecfr_21cfr630_15.txt",
+  "title": "FDA 21 CFR 630.15, donor eligibility specific to Whole Blood (no more than once in 8 weeks) (eCFR versioner API)",
+  "url": "https://www.ecfr.gov/current/title-21/section-630.15",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 1272
+ },
+ {
+  "file": "redcross_donor_eligibility.txt",
+  "title": "American Red Cross, Eligibility Requirements (110 lb, every 56 days)",
+  "url": "https://www.redcrossblood.org/donate-blood/how-to-donate/eligibility-requirements.html",
+  "fetched": "2026-10-08",
+  "licence": "(c) American Red Cross; fact-check only",
+  "words": 857
+ },
+ {
+  "file": "niddk_diabetes_tests_diagnosis.txt",
+  "title": "NIDDK, Diabetes Tests & Diagnosis (FPG, glucose challenge, OGTT 8 h fast + 2 h sample)",
+  "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/tests-diagnosis",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 1732
+ },
+ {
+  "file": "labcorp_gtt_101200.txt",
+  "title": "Labcorp test 101200, Glucose Tolerance Test, Two-hour (Oral WHO Protocol): collection, patient preparation, remain seated, label time intervals",
+  "url": "https://www.labcorp.com/tests/101200/glucose-tolerance-test-gtt-two-hour-oral-who-protocol",
+  "fetched": "2026-10-08",
+  "licence": "(c) Labcorp; fact-check only",
+  "words": 1227
+ },
+ {
+  "file": "childrensmn_max_phlebotomy_volumes.txt",
+  "title": "Children's Minnesota Laboratory, Appropriate Maximum Phlebotomy Volumes (per-day chart; total blood volume by age)",
+  "url": "https://www.childrensmn.org/departments/lab/pdf/phleb2.pdf",
+  "fetched": "2026-10-08",
+  "licence": "(c) hospital lab; fact-check only",
+  "words": 464
+ },
+ {
+  "file": "childrensmn_throat_culture.txt",
+  "title": "Children's Minnesota Laboratory, Throat Culture, Routine (collection steps)",
+  "url": "https://www.childrensmn.org/Manuals/Lab/microbioviral/throat-culture-routine.pdf",
+  "fetched": "2026-10-08",
+  "licence": "(c) hospital lab; fact-check only",
+  "words": 914
+ },
+ {
+  "file": "childrensmn_ethyl_alcohol.txt",
+  "title": "Children's Minnesota Laboratory, Alcohol, Ethyl (do not use alcohol to clean the site; povidone-iodine; keep tube sealed)",
+  "url": "https://www.childrensmn.org/Manuals/Lab/chemistry/alcohol-ethyl.pdf",
+  "fetched": "2026-10-08",
+  "licence": "(c) hospital lab; fact-check only",
+  "words": 453
+ },
+ {
+  "file": "pa_doh_throat_swab_culture.txt",
+  "title": "Pennsylvania Department of Health HAIP, How to Collect a Throat Swab for Culture (3/2025)",
+  "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/haip-as/How%20to%20Collect%20a%20Throat%20Swab%20for%20Culture.pdf",
+  "fetched": "2026-10-08",
+  "licence": "US state government; paraphrase only",
+  "words": 238
+ },
+ {
+  "file": "pa_doh_wound_culture.txt",
+  "title": "Pennsylvania Department of Health HAIP, How to Collect a Wound Culture v3 (saline rinse, Levine technique)",
+  "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/haip-as/How%20to%20Collect%20a%20Wound%20Culture_v3.pdf",
+  "fetched": "2026-10-08",
+  "licence": "US state government; paraphrase only",
+  "words": 359
+ },
+ {
+  "file": "cdc_covid_clinical_specimen_guidelines.txt",
+  "title": "CDC, Interim Guidelines for Collecting and Handling of Clinical Specimens for COVID-19 Testing (NP, OP, nasal swab technique) (Playwright innerText)",
+  "url": "https://www.cdc.gov/covid/hcp/clinical-care/clinical-specimen-guidelines.html",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 2082
+ },
+ {
+  "file": "medlineplus_throat_swab_culture.txt",
+  "title": "MedlinePlus encyclopedia, Throat swab culture (003746)",
+  "url": "https://medlineplus.gov/ency/article/003746.htm",
+  "fetched": "2026-10-08",
+  "licence": "encyclopedia (c) A.D.A.M.; fact-check only",
+  "words": 520
+ },
+ {
+  "file": "medlineplus_nasopharyngeal_culture.txt",
+  "title": "MedlinePlus encyclopedia, Nasopharyngeal culture (003747)",
+  "url": "https://medlineplus.gov/ency/article/003747.htm",
+  "fetched": "2026-10-08",
+  "licence": "encyclopedia (c) A.D.A.M.; fact-check only",
+  "words": 567
+ },
+ {
+  "file": "ecfr_49cfr40_drug_testing.txt",
+  "title": "DOT 49 CFR Part 40, Procedures for Transportation Workplace Drug and Alcohol Testing (eCFR versioner API, 2026-10-01): 45 mL, temperature within 4 minutes 32-38 C, split 30/15 mL, bluing agent, CCF",
+  "url": "https://www.ecfr.gov/current/title-49/subtitle-A/part-40",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 70099
+ },
+ {
+  "file": "sdpd_crime_lab_alcohol_manual_2025.txt",
+  "title": "San Diego Police Department Crime Laboratory, Alcohol Manual (approved July 2, 2025): gray-top vials, witnessed draw, evidence seal with initials",
+  "url": "https://www.sandiego.gov/sites/default/files/2025-08/2025-jul-fcu-alcohol-2025.pdf",
+  "fetched": "2026-10-08",
+  "licence": "US local government; paraphrase only",
+  "words": 8934
+ },
+ {
+  "file": "cms_clia_certificate_brochure.txt",
+  "title": "CMS, How to Obtain a CLIA Certificate (certificate types incl. Certificate of Waiver; waived tests defined)",
+  "url": "https://www.cms.gov/regulations-and-guidance/legislation/clia/downloads/howobtaincertificateofwaiver.pdf",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 2392
+ },
+ {
+  "file": "fda_home_pregnancy_tests.txt",
+  "title": "FDA, Home Use Tests: Pregnancy (urine hCG, qualitative, first morning urine)",
+  "url": "https://www.fda.gov/medical-devices/home-use-tests/pregnancy",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 825
+ },
+ {
+  "file": "fda_blood_glucose_monitoring_devices.txt",
+  "title": "FDA, Blood Glucose Monitoring Devices (meter + strips, storage, interfering substances)",
+  "url": "https://www.fda.gov/medical-devices/in-vitro-diagnostics/blood-glucose-monitoring-devices",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 1642
+ },
+ {
+  "file": "osha_quickfacts_centrifuges.txt",
+  "title": "OSHA QuickFacts, Laboratory Safety: Centrifuges (OSHA 3406, 2011)",
+  "url": "https://www.osha.gov/sites/default/files/publications/OSHAquickfacts-lab-safety-centrifuges.pdf",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 376
+ },
+ {
+  "file": "chi_health_best_specimens.txt",
+  "title": "CHI Health Laboratory, Best Specimens for the Laboratory (processing, centrifugation, storage, transport; rev. 2/24/26)",
+  "url": "https://www.chihealth.com/content/dam/chihealthcom/documents/services/laboratory/best-specimens-for-laboratory.pdf",
+  "fetched": "2026-10-08",
+  "licence": "lab procedure; fact check only",
+  "words": 467
+ },
+ {
+  "file": "mlabs_test_ammonia.txt",
+  "title": "Michigan Medicine MLabs test directory: Ammonia",
+  "url": "https://mlabs.umich.edu/tests/ammonia",
+  "fetched": "2026-10-08",
+  "licence": "lab test directory; fact check only",
+  "words": 268
+ },
+ {
+  "file": "mlabs_test_bilirubin_total.txt",
+  "title": "Michigan Medicine MLabs test directory: Bilirubin, Total",
+  "url": "https://mlabs.umich.edu/tests/bilirubin-total",
+  "fetched": "2026-10-08",
+  "licence": "lab test directory; fact check only",
+  "words": 259
+ },
+ {
+  "file": "mlabs_test_lactic_acid_plasma.txt",
+  "title": "Michigan Medicine MLabs test directory: Lactic Acid, Plasma",
+  "url": "https://mlabs.umich.edu/tests/lactic-acid-plasma",
+  "fetched": "2026-10-08",
+  "licence": "lab test directory; fact check only",
+  "words": 279
+ },
+ {
+  "file": "mlabs_test_cold_agglutinins.txt",
+  "title": "Michigan Medicine MLabs test directory: Cold Agglutinins",
+  "url": "https://mlabs.umich.edu/tests/cold-agglutinins",
+  "fetched": "2026-10-08",
+  "licence": "lab test directory; fact check only",
+  "words": 585
+ },
+ {
+  "file": "mlabs_submitting_specimen.txt",
+  "title": "Michigan Medicine MLabs: Submitting a Specimen (shipping, labeling)",
+  "url": "https://mlabs.umich.edu/tests/submitting-specimen",
+  "fetched": "2026-10-08",
+  "licence": "lab page; fact check only",
+  "words": 277
+ },
+ {
+  "file": "uw_testguide_cryoglobulin.txt",
+  "title": "UW Medicine Laboratory Test Guide: Cryoglobulins (CRYOG)",
+  "url": "https://testguide.labmed.uw.edu/view/CRYOG?tabs=no",
+  "fetched": "2026-10-08",
+  "licence": "lab test directory; fact check only",
+  "words": 435
+ },
+ {
+  "file": "ummc_cryoglobulin.txt",
+  "title": "University of Mississippi Medical Center Lab Services: Cryoglobulin",
+  "url": "https://umc.edu/som/Departments%20and%20Offices/SOM%20Departments/Pathology/UMMC%20Lab%20Services/Lab%20Test%20List/Laboratory/Tests/Cryoglobulin.html",
+  "fetched": "2026-10-08",
+  "licence": "lab test directory; fact check only",
+  "words": 196
+ },
+ {
+  "file": "ummc_lactate.txt",
+  "title": "University of Mississippi Medical Center Lab Services: Lactate (Lactic Acid)",
+  "url": "https://umc.edu/som/Departments%20and%20Offices/SOM%20Departments/Pathology/UMMC%20LAb%20Services/Lab%20Test%20List/Laboratory/Tests/Lactate--Lactic-Acid-.html",
+  "fetched": "2026-10-08",
+  "licence": "lab test directory; fact check only",
+  "words": 182
+ },
+ {
+  "file": "ummc_ammonia.txt",
+  "title": "University of Mississippi Medical Center Lab Services: Ammonia",
+  "url": "https://umc.edu/som/Departments%20and%20Offices/SOM%20Departments/Pathology/UMMC%20Lab%20Services/Lab%20Test%20List/Laboratory/Tests/Ammonia.html",
+  "fetched": "2026-10-08",
+  "licence": "lab test directory; fact check only",
+  "words": 160
+ },
+ {
+  "file": "utmb_bilirubin_delta.txt",
+  "title": "UTMB Laboratory Services test directory: Bilirubin (Delta)",
+  "url": "https://www.utmb.edu/lsg2/Home/Details?id=1556",
+  "fetched": "2026-10-08",
+  "licence": "lab test directory; fact check only",
+  "words": 176
+ },
+ {
+  "file": "akron_childrens_lactic_acid.txt",
+  "title": "Akron Children's Hospital lab test directory: Lactic Acid",
+  "url": "https://akronchildrens.org/lab_tests/Lactic-Acid3.html",
+  "fetched": "2026-10-08",
+  "licence": "lab test directory; fact check only",
+  "words": 198
+ },
+ {
+  "file": "ecfr_49cfr173_199_category_b.txt",
+  "title": "49 CFR 173.199 Category B infectious substances (eCFR)",
+  "url": "https://www.ecfr.gov/current/title-49/section-173.199",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 1708
+ },
+ {
+  "file": "ecfr_49cfr40_3_definitions.txt",
+  "title": "49 CFR 40.3 Definitions (DOT drug and alcohol testing; chain of custody) (eCFR)",
+  "url": "https://www.ecfr.gov/current/title-49/section-40.3",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 2719
+ },
+ {
+  "file": "ecfr_49cfr40_83_lab_accessioning.txt",
+  "title": "49 CFR 40.83 How laboratories process incoming specimens (eCFR)",
+  "url": "https://www.ecfr.gov/current/title-49/section-40.83",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 982
+ },
+ {
+  "file": "labcorp_2h_postprandial_002022.txt",
+  "title": "Labcorp test 002022, Glucose, Two-hour Postprandial (collect two hours from the beginning of the meal; meal finished in 15-20 minutes)",
+  "url": "https://www.labcorp.com/tests/002022/glucose-two-hour-postprandial",
+  "fetched": "2026-10-08",
+  "licence": "(c) Labcorp; fact-check only",
+  "words": 634
+ },
+ {
+  "file": "mn_mdh_newborn_blood_specimen_procedure.txt",
+  "title": "Minnesota Department of Health, Newborn Screening Blood Specimen Collection and Handling Procedure (rev 1/2020)",
+  "url": "https://www.health.state.mn.us/people/newbornscreening/providers/bloodspecimenprocedure.pdf",
+  "fetched": "2026-10-08",
+  "licence": "US state government work; paraphrase only",
+  "words": 333
+ },
+ {
+  "file": "wv_ols_newborn_specimen_collection.txt",
+  "title": "West Virginia Office of Laboratory Services, Blood Collection on Filter Paper for Newborn Screening",
+  "url": "https://dhhr.wv.gov/ols/labs/Documents/NBS/Newborn%20Specimen%20Collection%20Procedure.pdf",
+  "fetched": "2026-10-08",
+  "licence": "US state government work; paraphrase only",
+  "words": 1889
+ },
+ {
+  "file": "mainline_micro_blood_collection.txt",
+  "title": "Main Line Health Laboratories, Micro Blood Collection (finger-stick, heel-stick, capillary order)",
+  "url": "https://www.mainlinehealth.org/specialties/pathology/services-for-health-care-professionals/micro-blood-collection",
+  "fetched": "2026-10-08",
+  "licence": "(c) Main Line Health; fact-check only",
+  "words": 1376
+ },
+ {
+  "file": "uf_health_venipuncture_procedure.txt",
+  "title": "UF Health Pathology Laboratories, Routine Venipuncture Guidelines",
+  "url": "https://pathlabs.ufl.edu/wordpress/files/2019/10/uf-health-pathology-laboratories-venipuncture-procedure.pdf",
+  "fetched": "2026-10-08",
+  "licence": "(c) UF Health; fact-check only",
+  "words": 1596
+ },
+ {
+  "file": "utah_webpath_phlebotomy_tutorial.txt",
+  "title": "University of Utah WebPath, Phlebotomy tutorial (routine venipuncture, troubleshooting, fingerstick, heelstick)",
+  "url": "https://webpath.med.utah.edu/TUTORIAL/PHLEB/PHLEB.html",
+  "fetched": "2026-10-08",
+  "licence": "(c) University of Utah; fact-check only",
+  "words": 4834
+ },
+ {
+  "file": "henry_ford_venipuncture_policy.txt",
+  "title": "Henry Ford Health Lab User's Guide, Venipuncture and Arterial Puncture Policy (PRC-PALM-SPC-5.51)",
+  "url": "https://lug.hfhs.org/veni.htm",
+  "fetched": "2026-10-08",
+  "licence": "(c) Henry Ford Health; fact-check only",
+  "words": 1268
+ },
+ {
+  "file": "hamad_venous_collection_complications.txt",
+  "title": "Hamad Medical Corporation Lab Guide, Adult Venous Blood Collection: Complications",
+  "url": "https://hamad.qa/EN/LabGuide/Adult-Venous-Blood-Collection/Pages/Complications.aspx",
+  "fetched": "2026-10-08",
+  "licence": "(c) HMC; fact-check only",
+  "words": 254
+ },
+ {
+  "file": "cdc_seizure_first_aid.txt",
+  "title": "CDC, First Aid for Seizures (Epilepsy)",
+  "url": "https://www.cdc.gov/epilepsy/first-aid-for-seizures/index.html",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 709
+ },
+ {
+  "file": "medlineplus_bleeding_into_skin.txt",
+  "title": "MedlinePlus Medical Encyclopedia, Bleeding into the skin (petechiae)",
+  "url": "https://medlineplus.gov/ency/article/003235.htm",
+  "fetched": "2026-10-08",
+  "licence": "(c) A.D.A.M.; fact-check only",
+  "words": 548
+ },
+ {
+  "file": "akron_childrens_ammonia.txt",
+  "title": "Akron Children's Hospital lab test directory: Ammonia",
+  "url": "https://akronchildrens.org/lab_tests/Ammonia.html",
+  "fetched": "2026-10-08",
+  "licence": "lab test directory; fact check only",
+  "words": 246
+ },
+ {
+  "file": "bassett_bilirubin_direct.txt",
+  "title": "Bassett Healthcare Network laboratory testing directory: Bilirubin, Direct",
+  "url": "https://www.bassett.org/sites/default/files/lab-manual/testing-directory/b-files/Bilirubin%2C%20Direct.pdf",
+  "fetched": "2026-10-08",
+  "licence": "lab test directory; fact check only",
+  "words": 241
+ }
+]

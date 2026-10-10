@@ -29,6 +29,14 @@ consecutive items anywhere across all 45, and the sequence is not a repeating AB
 cycle at any point. All four letters used as correct answers, including D at close to 27%
 (12/45), well clear of the ~1-in-4 minimum. Distinct sequence from Chapter 21's D1.1 exam so
 the two exams are independent rehearsals. Comment stripped at build.
+
+2026-09-24 count-overclaim fix (whole-book: 535 -> 605 unique MCQ items + 65
+flashcards = 670 unique practice items, 0 verbatim duplicate stems, so the cover's
+"600 Practice Items" is now met on unique MCQ items alone). This file: Q14, Q21 and Q26 rewritten (each was a verbatim duplicate of an earlier chapter's stem); key letters C, D and A preserved, so the answer-letter summary block above is unchanged.
+Every item written in this pass is either a Practice-Clause-Set item (invented content,
+exempt from [VERIFY] per BOOK3-DRAFTING-CONVENTIONS.md) or a navigation-method item
+asserting no real clause, table, figure, annex or edition — so no new [VERIFY] tag was
+created and no real code text or paraphrase was introduced.
 -->
 
 \newpage
@@ -143,12 +151,14 @@ B. Section 6, Qualification of Welders
 C. Section 11, Procedures for NDT
 D. Section 8, Inspection and Testing of Production Welds [VERIFY]
 
-**Q14.** A candidate needs the accept/reject values applied to a completed production weld's
-test results. Which section houses those values?
-A. Section 8, Inspection and Testing of Production Welds
-B. Section 11, Procedures for NDT
-C. Section 9, Acceptance Standards for NDT [VERIFY]
-D. Section 7, Design and Preparation of a Joint for Production Welding
+**Q14.** A scenario supplies nondestructive test results on a completed production weld and
+asks for an accept/reject call. Two sections are plausibly in play — one describing how the
+examination is performed, the other stating the values results are judged against. What settles
+which to open?
+A. Open whichever of the two is nearer an existing tab
+B. Open the section describing how the examination is performed, since it defines the method
+C. Match the scenario's actual question against each section's stated purpose, and open the one whose purpose is stating acceptance values — a procedure section describes how to examine, not what passes
+D. Open both and report whichever result is more conservative
 
 **Q15.** A scenario describes a radiograph of a production girth weld and asks whether an
 indication is acceptable. Which subsection?
@@ -192,12 +202,13 @@ B. Section 10, Repair and Removal of Weld Defects [VERIFY]
 C. Section 7, Design and Preparation of a Joint for Production Welding
 D. Section 5, Qualification of Welding Procedures with Filler Metal Additions
 
-**Q21.** Within Section 10, where does the acceptance criteria specific to a repaired weld
-live, relative to Section 9's original production-weld acceptance criteria?
-A. Inside Section 9 itself, as a sub-note
-B. Nowhere; repaired welds use Section 9 exclusively
-C. Inside Annex C
-D. In its own subsection inside Section 10, separate from Section 9 [VERIFY]
+**Q21.** A scenario concerns a weld that has already been repaired once, and asks which
+acceptance criteria apply to the repair. What is the correct navigation habit before
+answering?
+A. Assume the original production-weld criteria always carry over to a repair unchanged
+B. Assume a repaired weld cannot be accepted under any criteria
+C. Look only in the annexes, since a repair is always treated as an alternative case
+D. Check whether the repair section states acceptance criteria of its own before falling back on the original production-weld criteria
 
 **Q22.** A scenario asks how a radiograph should be technically produced — exposure,
 technique, equipment — rather than whether a result passes. Which section is correct instead
@@ -232,12 +243,13 @@ D. No — Annex A only applies when the governing project specification and qual
    procedures actually invoke and satisfy its own stated prerequisites, not merely because
    CTOD data exists somewhere [VERIFY]
 
-**Q26.** A scenario describes welding performed on a pipeline segment that remains in service
-throughout the work. Which annex is correct?
-A. Annex B, In-service Welding [VERIFY]
-B. Annex A, Alternative Acceptance Standards for Girth Welds
-C. Section 7, Design and Preparation of a Joint for Production Welding, exclusively
-D. Annex C, Requests for Interpretation
+**Q26.** A scenario states that the line being welded stays in service throughout the work.
+Under the four-step method, what does that single stated operating condition do to the
+lookup?
+A. It acts as a scope selector, routing the candidate to the provisions written for that condition rather than to the general production-welding provisions
+B. It is background color and changes nothing about which provisions apply
+C. It means no code provision applies and the answer must come from the employer's procedure
+D. It means the candidate should answer straight from the index entry without confirming a heading
 
 **Q27.** A user wants to submit a formal request asking the code body to interpret or revise
 a specific provision. Which annex is correct?
@@ -429,8 +441,8 @@ production-joint fit-up and preparation once the procedure is already qualified 
 **Q12: A** — Preheat and PWHT sits at the end of Section 7's subsection run [VERIFY].
 **Q13: D** — Section 8 (Inspection and Testing of Production Welds) covers rights of
 inspection [VERIFY].
-**Q14: C** — Section 9 (Acceptance Standards for NDT) houses the accept/reject values for
-production weld test results [VERIFY].
+**Q14: C** — An accept/reject call is answered by the section whose stated purpose is to give
+acceptance values, not by the one describing how the examination is carried out.
 **Q15: A** — Radiographic testing acceptance for a production weld is at subsection 9.3
 [VERIFY].
 **Q16: B** — Magnetic particle testing acceptance is at subsection 9.4 [VERIFY].
@@ -440,8 +452,8 @@ production weld test results [VERIFY].
 undercut table [VERIFY].
 **Q20: B** — Section 10 (Repair and Removal of Weld Defects) governs authorization, repair,
 and re-testing of a defect [VERIFY].
-**Q21: D** — Section 10 carries its own repair-specific acceptance criteria in a subsection
-separate from Section 9's original production-weld criteria [VERIFY].
+**Q21: D** — Check the repair section for acceptance criteria of its own first; fall back on the
+original production-weld criteria only if the repair section states none.
 **Q22: C** — Section 11 (Procedures for NDT) covers how each NDE method is technically
 performed, separate from Section 9's accept/reject values [VERIFY].
 **Q23: A** — Essential variables for a mechanized procedure are at subsection 12.5, inside
@@ -451,8 +463,8 @@ welding) are at subsection 13.5, inside Section 13 [VERIFY].
 **Q25: D** — Annex A only applies when the project specification and qualified procedures
 actually invoke and satisfy its own prerequisites — not merely because ECA/CTOD data exists
 somewhere [VERIFY].
-**Q26: A** — Annex B (In-service Welding) governs welding performed on a pipeline or
-facility that remains in service [VERIFY].
+**Q26: A** — A stated operating condition is a scope selector: it routes the lookup to the
+provisions written for that condition instead of the general production-welding provisions.
 **Q27: C** — Annex C (Requests for Interpretation and Request for Revision to the Document)
 is the administrative annex for interpretation/revision requests [VERIFY].
 **Q28: B** — In a recent edition, all three of API 1104's lettered annexes are labeled

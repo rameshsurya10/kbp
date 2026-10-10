@@ -33,11 +33,11 @@ B. Forward surge
 C. The engine
 D. Side-to-side surge
 
-**Q5.** You should never drive a tank vehicle with:
-A. An open valve or open manhole cover
-B. A baffled tank
-C. The headlights on
-D. A full fuel tank
+**Q5.** If a tank is fitted with a built-in fire extinguisher, the driver must check that it is:
+A. Present and working
+B. Removed before loading
+C. Stored loose in the cab instead
+D. Empty and unpressurized
 
 **Q6.** The tank type with the strongest surge is the:
 A. Baffled tank
@@ -75,11 +75,11 @@ B. 20 questions, 80%
 C. 50 questions, 70%
 D. 100 questions, 90%
 
-**Q12.** Before driving, the intake, discharge, and cut-off valves should be:
-A. Open
-B. Removed
-C. Closed and not leaking
-D. Painted
+**Q12.** Along with tank defects, a rig also stays parked for an out-of-service problem with the:
+A. Sun visor or seat covers
+B. Trailer lettering
+C. Brakes, steering, tires, or lights
+D. Sleeper bunk
 
 **Q13.** Surge is especially dangerous on ice because it can:
 A. Freeze the load
@@ -93,11 +93,11 @@ B. Only if the liquid is hazardous
 C. Only for fuel
 D. Only on interstate trips
 
-**Q15.** When loading a compartmented tank, you should:
-A. Put all the weight on the rear
-B. Balance the weight so no axle is overloaded
-C. Fill only the front compartment
-D. Leave the manhole covers open
+**Q15.** A tank is built with several compartments so that one rig can:
+A. Eliminate surge entirely
+B. Carry different products or make several deliveries
+C. Ride with no outage
+D. Skip the pre-trip inspection
 
 ### Answer Key — Mixed Review 1
 
@@ -105,16 +105,16 @@ D. Leave the manhole covers open
 **Q2: B** — X = Hazmat (H) + Tank Vehicles (N). (See 1.4)
 **Q3: C** — Surge is the wave action in a partly filled tank. (See 3.1)
 **Q4: D** — Baffles control front-to-back surge, not side-to-side. (See 3.2)
-**Q5: A** — Never drive with an open valve or open manhole cover. (See 2.3)
+**Q5: A** — Special-purpose equipment, including a built-in fire extinguisher, must be present and working. (See 2.2)
 **Q6: B** — Smooth-bore (unbaffled) tanks have the strongest surge. (See 3.3)
 **Q7: C** — N is earned on the written knowledge test; there's no separate N driving test. (See 1.1)
 **Q8: D** — A clogged vent can build dangerous pressure or vacuum. (See 2.2)
 **Q9: A** — A bulkhead is solid and separates compartments; a baffle has holes. (See 3.4)
 **Q10: B** — Food tanks are smooth-bore so the inside can be fully, sanitarily cleaned. (See 3.3)
 **Q11: B** — About 20 questions, 80% to pass (count can vary by state). (See 1.3)
-**Q12: C** — Valves must be closed and not leaking before driving. (See 2.2)
+**Q12: C** — Standard out-of-service problems with the brakes, steering, tires, or lights park the tank too. (See 2.4)
 **Q13: D** — Surge keeps acting after a stop and can push a truck forward on ice. (See 3.1)
 **Q14: A** — The rule is about tank capacity, not the cargo; bulk milk or water can trigger N. (See 1.2)
-**Q15: B** — Balance the weight so no axle is overloaded. (See 3.4)
+**Q15: B** — Compartments let one rig carry different products or deliver to several stops. (See 3.4)
 
 \newpage

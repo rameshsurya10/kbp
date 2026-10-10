@@ -38,15 +38,15 @@ What ABS does **not** do: it doesn't shorten your stopping distance, doesn't let
 
 **Q1.** Fueling a bus with passengers aboard in a closed building is:
 A. Fine if quick
-B. Never allowed
+B. Required by law
 C. Allowed at night
-D. Required by law
+D. Never allowed
 
 **Q2.** While the bus is moving, the driver should:
 A. Chat with riders to be friendly
-B. Avoid talking to passengers or other distractions
+B. Use a phone
 C. Read the route map
-D. Use a phone
+D. Avoid talking to passengers or other distractions
 
 **Q3.** Towing a disabled bus with riders aboard is:
 A. Always fine
@@ -55,44 +55,44 @@ C. Required
 D. Allowed on highways only
 
 **Q4.** ABS on a bus helps the driver:
-A. Stop in a much shorter distance
-B. Keep steering control in a hard stop
+A. Keep steering control in a hard stop
+B. Stop in a much shorter distance
 C. Drive faster safely
 D. Skip the brake check
 
 **Q5.** If the ABS fails, the driver:
 A. Loses all braking
-B. Still has normal brakes
+B. Can only use the parking brake
 C. Must stop and not move
-D. Can only use the parking brake
+D. Still has normal brakes
 
 **Q6.** A yellow ABS warning lamp means:
 A. The fuel is low
-B. The ABS has a fault and should be serviced
-C. The doors are open
+B. The doors are open
+C. The ABS has a fault and should be serviced
 D. A passenger pressed the buzzer
 
 **Q7.** Buses should be braked:
 A. Hard and late
-B. Smoothly, to avoid throwing riders around
-C. Only with the parking brake
+B. Only with the parking brake
+C. Smoothly, to avoid throwing riders around
 D. As little as possible
 
 **Q8.** If a bus must be fueled with passengers aboard, the driver should:
-A. Do it in any closed garage
-B. Avoid it when possible, and never in an enclosed space
+A. Avoid it when possible, and never in an enclosed space
+B. Do it in any closed garage
 C. Have riders smoke outside
 D. Fuel faster
 
 **Q9.** ABS does NOT:
 A. Help you steer in a hard stop
-B. Shorten your stopping distance
-C. Keep wheels from locking
+B. Keep wheels from locking
+C. Shorten your stopping distance
 D. Work during hard braking
 
 **Q10.** Distracting activity while driving a bus is dangerous because it:
-A. Wastes fuel
-B. Takes the driver's attention off the road
+A. Takes the driver's attention off the road
+B. Wastes fuel
 C. Annoys riders
 D. Drains the battery
 
@@ -103,8 +103,8 @@ C. To the next city
 D. Back to the start
 
 **Q12.** A bus full of riders needs, above all, what in a hard stop?
-A. A shorter stop
-B. Control and steering
+A. Control and steering
+B. A shorter stop
 C. More speed
 D. Louder brakes
 
@@ -115,26 +115,26 @@ C. The standee line
 D. The fueling rule
 
 **Q14.** The three prohibited practices in this chapter are no enclosed-space fueling with riders, no distractions, and:
-A. No towing a disabled bus with riders (except when getting off is unsafe)
+A. No announcements
 B. No air conditioning
 C. No mirrors
-D. No announcements
+D. No towing a disabled bus with riders (except when getting off is unsafe)
 
 ### Answer Key — Chapter 6
 
-**Q1: B** — Fueling with passengers aboard in a closed building is never allowed. (See 6.1)
-**Q2: B** — Avoid talking to passengers or other distractions while driving. (See 6.1)
+**Q1: D** — Fueling with passengers aboard in a closed building is never allowed. (See 6.1)
+**Q2: D** — Avoid talking to passengers or other distractions while driving. (See 6.1)
 **Q3: B** — Don't tow a disabled bus with riders unless getting off would be unsafe. (See 6.1)
-**Q4: B** — ABS helps you keep steering control in a hard stop. (See 6.2)
-**Q5: B** — If ABS fails, you still have normal brakes. (See 6.2)
-**Q6: B** — A yellow ABS lamp means the ABS has a fault and should be serviced. (See 6.2)
-**Q7: B** — Brake smoothly to avoid throwing riders around. (See 6.2)
-**Q8: B** — Avoid fueling with passengers aboard when possible, and never in an enclosed space. (See 6.1)
-**Q9: B** — ABS does not shorten your stopping distance. (See 6.2)
-**Q10: B** — Distraction takes the driver's attention off the road. (See 6.1)
+**Q4: A** — ABS helps you keep steering control in a hard stop. (See 6.2)
+**Q5: D** — If ABS fails, you still have normal brakes. (See 6.2)
+**Q6: C** — A yellow ABS lamp means the ABS has a fault and should be serviced. (See 6.2)
+**Q7: C** — Brake smoothly to avoid throwing riders around. (See 6.2)
+**Q8: A** — Avoid fueling with passengers aboard when possible, and never in an enclosed space. (See 6.1)
+**Q9: C** — ABS does not shorten your stopping distance. (See 6.2)
+**Q10: A** — Distraction takes the driver's attention off the road. (See 6.1)
 **Q11: B** — Move a disabled bus only to the nearest safe place to let riders off. (See 6.1)
-**Q12: B** — A bus full of riders needs control and steering in a hard stop. (See 6.2)
+**Q12: A** — A bus full of riders needs control and steering in a hard stop. (See 6.2)
 **Q13: B** — That phrase describes what ABS actually does. (See 6.2)
-**Q14: A** — The third is no towing a disabled bus with riders, except when getting off is unsafe. (See 6.1)
+**Q14: D** — The third is no towing a disabled bus with riders, except when getting off is unsafe. (See 6.1)
 
 \newpage

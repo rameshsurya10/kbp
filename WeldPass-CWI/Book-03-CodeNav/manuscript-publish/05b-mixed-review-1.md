@@ -16,6 +16,14 @@ C×5, D×5 — exactly 25% each.
 Q correct answers: A(Q1,Q5,Q9,Q13,Q17), B(Q2,Q6,Q10,Q14,Q18),
 C(Q3,Q7,Q11,Q15,Q19), D(Q4,Q8,Q12,Q16,Q20).
 Comment stripped at build.
+
+2026-09-24 count-overclaim fix (whole-book: 535 -> 605 unique MCQ items + 65
+flashcards = 670 unique practice items, 0 verbatim duplicate stems, so the cover's
+"600 Practice Items" is now met on unique MCQ items alone). This file: Q4 rewritten (was a verbatim duplicate of Ch 2 Q3); key letter D preserved.
+Every item written in this pass is either a Practice-Clause-Set item (invented content,
+exempt from per BOOK3-DRAFTING-CONVENTIONS.md) or a navigation-method item
+asserting no real clause, table, figure, annex or edition — so no new tag was
+created and no real code text or paraphrase was introduced.
 -->
 
 \newpage
@@ -54,11 +62,12 @@ B. That the provision belongs to an annex, not a clause
 C. That the provision is informative rather than binding
 D. That the provision was added in a recent edition of the code
 
-**Q4.** What distinguishes a normative annex from an informative annex?
-A. A normative annex is always placed before the numbered clauses
-B. An informative annex always contains more tables than a normative annex
-C. There is no meaningful distinction between the two
-D. A normative annex carries binding requirements; an informative annex provides non-binding background or guidance
+**Q4.** A candidate's lookup on a single question runs well past the per-question time
+budget. Under the four-step method, what does that overrun most often signal?
+A. That the governing clause is simply longer than average and needs more reading time
+B. That the candidate's code copy is the wrong edition
+C. That every remaining question should be given a smaller budget to compensate
+D. That Step 1 or Step 2 went wrong — the question type was misclassified, or the wrong entry point was chosen
 
 **Q5.** Why does over-tabbing (marking too many pages) defeat the purpose of a tab
 system?
@@ -176,7 +185,7 @@ D. API 1104 and ASME Section IX
 **Q1: B** — Part C measures the ability to find and correctly apply a governing provision quickly under a clock, not to recite it from memory.
 **Q2: A** — Part C is scored independently of Part A and Part B, with its own passing mark.
 **Q3: A** — Each added decimal level nests a narrower provision inside the broader topic above it.
-**Q4: D** — A normative annex carries binding requirements like a main clause; an informative annex offers non-binding background or guidance.
+**Q4: D** — An overrun usually traces back to a misclassified question type or a wrongly chosen entry point, not to a clause that simply takes longer to read.
 **Q5: C** — A book tabbed on nearly every page loses the speed advantage of tabbing, since tabs work by concentrating attention on a small set of high-traffic locations.
 **Q6: C** — What marking, tabbing, and highlighting a candidate's own code book may carry into the exam is a real administrative policy fact requiring confirmation.
 **Q7: A** — "Over 3/4 in" excludes 3/4 in itself, so the boundary value belongs to the row ending "to 3/4 in" instead.

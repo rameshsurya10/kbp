@@ -4,65 +4,65 @@
 
 Take this a few days after you finish Chapter 3. It mixes the test basics, the vehicle inspection, and loading — including the standee line and hazmat limits. The real exam jumps between topics, so practicing that way teaches you to spot what each question is asking. Answer all fifteen before you check the key.
 
-**Q1.** A driver who wants to drive a school bus must first hold which endorsement?
-A. Hazmat (H)
-B. Passenger (P)
-C. Tanker (N)
-D. Doubles/Triples (T)
+**Q1.** A driver who holds P but not S may legally drive:
+A. A school bus
+B. A transit bus
+C. A tank vehicle
+D. Double trailers
 
-**Q2.** No rider may stand forward of:
-A. The middle of the bus
-B. The rear of the driver's seat
-C. The back door
-D. The last seat
+**Q2.** Standing riders must stay behind the standee line:
+A. Whenever the bus is moving
+B. Only at night
+C. Only on the highway
+D. Only when every seat is full
 
-**Q3.** The emergency-exit warning buzzer should sound when:
-A. The bus is refueled
-B. An emergency exit is opened with the ignition on
-C. A rider sits down
-D. The engine starts
+**Q3.** A mirror that is dirty or out of adjustment should be:
+A. Folded in
+B. Left as it is
+C. Removed
+D. Cleaned and adjusted before the trip
 
-**Q4.** The maximum total weight of allowed hazardous materials on a bus is:
-A. 100 pounds
-B. 250 pounds
-C. 500 pounds
-D. 1,000 pounds
+**Q4.** Emergency hospital supplies and drugs on a bus are:
+A. Forbidden
+B. Allowed in small amounts
+C. Allowed up to 1,000 pounds
+D. Allowed only with an H endorsement
 
-**Q5.** What score do you need to pass the Passenger test?
-A. 60%
-B. 70%
-C. 80%
-D. 90%
+**Q5.** The skills test for the P endorsement must be taken in:
+A. A bus representative of the group the driver will drive
+B. A passenger car
+C. Any commercial vehicle
+D. A tank vehicle
 
 **Q6.** Division 2.3 poison gas on a bus is:
 A. Allowed up to 100 pounds
-B. Forbidden
-C. Allowed if labeled
+B. Allowed if labeled
+C. Forbidden
 D. Allowed on charters
 
 **Q7.** Bus seats should be:
 A. Loose for cleaning
-B. Securely fastened to the floor
+B. Folded against the wall
 C. Removed on long trips
-D. Folded against the wall
+D. Securely fastened to the floor
 
-**Q8.** The standee line is usually:
-A. A 2-inch line on the floor
+**Q8.** A bus built to let riders stand must have:
+A. A line on the floor showing where riders may not stand
 B. A rope across the aisle
-C. A row of red seats
-D. A ceiling stripe
+C. Extra seats up front
+D. A second driver
 
 **Q9.** Besides the written test, the P endorsement requires:
-A. A skills test in a bus
+A. A medical waiver
 B. A two-year wait
 C. A federal fee
-D. A medical waiver
+D. A skills test in a bus
 
-**Q10.** Baggage and cargo must never:
-A. Be tagged
-B. Block an aisle or emergency exit
-C. Weigh under 50 pounds
-D. Go in the luggage bay
+**Q10.** Which of these must a driver refuse to let a rider bring aboard?
+A. A wrapped gift
+B. A suitcase
+C. A car battery
+D. A backpack
 
 **Q11.** The maximum weight of any one class of allowed hazmat is:
 A. 50 pounds
@@ -71,45 +71,45 @@ C. 300 pounds
 D. 500 pounds
 
 **Q12.** A serious brake defect found during inspection means:
-A. Drive carefully anyway
-B. Do not drive until repaired
+A. Do not drive until repaired
+B. Drive carefully anyway
 C. Carry fewer riders
 D. Drive only on side streets
 
-**Q13.** Explosives in the space where people sit are:
-A. Always allowed
-B. Forbidden, except small-arms ammunition
-C. Allowed up to 500 pounds
-D. Allowed if boxed
+**Q13.** The emergency exits on a bus include:
+A. Only the front door
+B. The engine access panel
+C. Only the rear window
+D. Doors, windows, and roof hatches
 
 **Q14.** The Passenger endorsement covers:
 A. Only school buses
-B. Transit buses, motorcoaches, and charter buses
-C. Only tankers
+B. Only tankers
+C. Transit buses, motorcoaches, and charter buses
 D. Only farm equipment
 
-**Q15.** A rider tries to board with a can of gasoline. You should:
-A. Allow it in the aisle
-B. Not allow it on the bus
-C. Allow it if under 5 gallons
-D. Store it by the engine
+**Q15.** Step lights, where the bus has them, should be:
+A. Removed
+B. Working
+C. Taped over
+D. Turned off at night
 
 ### Answer Key — Mixed Review 1
 
-**Q1: B** — A school bus driver must first hold the Passenger (P) endorsement. (See 1.3)
-**Q2: B** — No rider may stand forward of the rear of the driver's seat. (See 3.1)
-**Q3: B** — The buzzer sounds when an emergency exit is opened with the ignition on. (See 2.2)
-**Q4: C** — The total allowed hazmat is no more than 500 pounds. (See 3.3)
-**Q5: C** — You need 80% to pass. (See 1.2)
-**Q6: B** — Division 2.3 poison gas is forbidden on a bus. (See 3.3)
-**Q7: B** — Seats must be securely fastened to the floor. (See 2.2)
-**Q8: A** — The standee line is usually a 2-inch line on the floor. (See 3.1)
-**Q9: A** — The P endorsement also requires a skills test in a bus. (See 1.1)
-**Q10: B** — Baggage and cargo must never block an aisle or emergency exit. (See 3.2)
+**Q1: B** — P covers passenger buses; a school bus also requires the School Bus (S) endorsement. (See 1.3)
+**Q2: A** — All standees stay behind the line while the bus is moving. (See 3.1)
+**Q3: D** — Mirrors must be clean and properly adjusted. (See 2.2)
+**Q4: B** — Emergency hospital supplies and drugs are allowed in small amounts. (See 3.3)
+**Q5: A** — The skills test is taken in a bus representative of the group you will drive. (See 1.1)
+**Q6: C** — Division 2.3 poison gas is forbidden on a bus. (See 3.3)
+**Q7: D** — Seats must be securely fastened to the floor. (See 2.2)
+**Q8: A** — A bus designed for standees has a floor line marking where riders may not stand. (See 3.1)
+**Q9: D** — The P endorsement also requires a skills test in a bus. (See 1.1)
+**Q10: C** — A car battery is an everyday hazard riders may not bring aboard. (See 3.3)
 **Q11: B** — No more than 100 pounds of any one class. (See 3.3)
-**Q12: B** — A serious safety defect means don't drive until repaired. (See 2.3)
-**Q13: B** — Explosives in the rider space are forbidden, except small-arms ammunition. (See 3.3)
-**Q14: B** — P covers transit buses, motorcoaches, and charter buses. (See 1.1)
-**Q15: B** — Don't allow a can of gasoline on the bus. (See 3.3)
+**Q12: A** — A serious safety defect means don't drive until repaired. (See 2.3)
+**Q13: D** — Emergency exits include doors, windows, and roof hatches. (See 2.2)
+**Q14: C** — P covers transit buses, motorcoaches, and charter buses. (See 1.1)
+**Q15: B** — Step lights, where fitted, must be working. (See 2.2)
 
 \newpage

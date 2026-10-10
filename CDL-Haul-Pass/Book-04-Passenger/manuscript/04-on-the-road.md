@@ -49,22 +49,22 @@ C. After the bus has stopped
 D. Only if a rider asks
 
 **Q2.** Besides regular stops, the driver should announce:
-A. The fuel level
-B. Transfer points, rest stops, and major destinations
+A. Transfer points, rest stops, and major destinations
+B. The fuel level
 C. The engine temperature
 D. The tire pressure
 
 **Q3.** Most passenger accidents happen:
-A. On the open highway
-B. At stops, in closing doors, and during sudden speed changes
+A. At stops, in closing doors, and during sudden speed changes
+B. On the open highway
 C. While parked overnight
 D. During fueling only
 
 **Q4.** A rider can be hurt in a closing door if the driver:
 A. Announces the stop
-B. Closes it without watching
+B. Waits for riders to sit
 C. Drives smoothly
-D. Waits for riders to sit
+D. Closes it without watching
 
 **Q5.** Sudden starts and stops are dangerous mainly to:
 A. The engine
@@ -73,34 +73,34 @@ C. The tires
 D. The fuel system
 
 **Q6.** A disruptive rider should be discharged:
-A. At any roadside
-B. At a safe, scheduled, or well-lit stop
+A. At a safe, scheduled, or well-lit stop
+B. At any roadside
 C. Wherever the trouble starts
 D. On a bridge
 
 **Q7.** The driver's attention on the road should be on:
 A. The radio
-B. Driving safely and watching the riders
-C. The fare box only
+B. The fare box only
+C. Driving safely and watching the riders
 D. The scenery
 
 **Q8.** Announcing a stop early helps riders:
 A. Pay faster
-B. Get ready while still seated
+B. Change seats
 C. Open the windows
-D. Change seats
+D. Get ready while still seated
 
 **Q9.** Watching riders get on and off helps prevent:
 A. Engine trouble
-B. Falls and door injuries
+B. Fuel waste
 C. Flat tires
-D. Fuel waste
+D. Falls and door injuries
 
 **Q10.** You should never put a disruptive rider off the bus:
 A. At a scheduled stop
-B. In an unsafe place
+B. In a well-lit area
 C. At a transit center
-D. In a well-lit area
+D. In an unsafe place
 
 **Q11.** Smooth speed changes help prevent:
 A. Riders being thrown off balance
@@ -109,9 +109,9 @@ C. Door jams
 D. Engine wear
 
 **Q12.** "Stops, doors, jolts" reminds you:
-A. Where riders most often get hurt
+A. The standee line
 B. The braking method
-C. The standee line
+C. Where riders most often get hurt
 D. The hazmat limits
 
 **Q13.** When a rider is moving in the aisle near a stop, the driver should:
@@ -128,33 +128,33 @@ D. No rules
 
 **Q15.** Discharging a disruptive rider in a dark, isolated spot is:
 A. Fine if they misbehaved
-B. Unsafe and not allowed
-C. Required by law
+B. Required by law
+C. Unsafe and not allowed
 D. A good deterrent
 
 **Q16.** The best way to reduce stop-and-start injuries is to:
 A. Drive faster between stops
-B. Make smooth, gradual speed changes
-C. Skip announcements
+B. Skip announcements
+C. Make smooth, gradual speed changes
 D. Keep the doors open
 
 ### Answer Key — Chapter 4
 
 **Q1: B** — Announce stops clearly and early so riders can get ready. (See 4.1)
-**Q2: B** — Announce transfer points, rest stops, and major destinations. (See 4.1)
-**Q3: B** — Most accidents happen at stops, in closing doors, and during sudden speed changes. (See 4.2)
-**Q4: B** — Closing a door without watching can catch a rider. (See 4.2)
+**Q2: A** — Announce transfer points, rest stops, and major destinations. (See 4.1)
+**Q3: A** — Most accidents happen at stops, in closing doors, and during sudden speed changes. (See 4.2)
+**Q4: D** — Closing a door without watching can catch a rider. (See 4.2)
 **Q5: B** — Sudden starts and stops endanger standing or moving riders. (See 4.2)
-**Q6: B** — Discharge a disruptive rider at a safe, scheduled, or well-lit stop. (See 4.3)
-**Q7: B** — Drive safely and watch the riders. (See 4.1)
-**Q8: B** — Early announcements let riders get ready while seated. (See 4.1)
-**Q9: B** — Watching riders board and exit prevents falls and door injuries. (See 4.1)
-**Q10: B** — Never put a disruptive rider off in an unsafe place. (See 4.3)
+**Q6: A** — Discharge a disruptive rider at a safe, scheduled, or well-lit stop. (See 4.3)
+**Q7: C** — Drive safely and watch the riders. (See 4.1)
+**Q8: D** — Early announcements let riders get ready while seated. (See 4.1)
+**Q9: D** — Watching riders board and exit prevents falls and door injuries. (See 4.1)
+**Q10: D** — Never put a disruptive rider off in an unsafe place. (See 4.3)
 **Q11: A** — Smooth speed changes keep riders from being thrown off balance. (See 4.2)
-**Q12: A** — "Stops, doors, jolts" is where riders most often get hurt. (See 4.2)
+**Q12: C** — "Stops, doors, jolts" is where riders most often get hurt. (See 4.2)
 **Q13: B** — Slow down and watch a rider moving near a stop. (See 4.2)
 **Q14: B** — Handle disruptive riders per company policy and the law. (See 4.3)
-**Q15: B** — Discharging a rider in a dark, isolated spot is unsafe and not allowed. (See 4.3)
-**Q16: B** — Smooth, gradual speed changes reduce stop-and-start injuries. (See 4.2)
+**Q15: C** — Discharging a rider in a dark, isolated spot is unsafe and not allowed. (See 4.3)
+**Q16: C** — Smooth, gradual speed changes reduce stop-and-start injuries. (See 4.2)
 
 \newpage

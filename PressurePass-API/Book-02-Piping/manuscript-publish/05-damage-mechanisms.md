@@ -573,8 +573,8 @@ rest.**
 
 The table below maps each mechanism taught in this chapter to the RP 571 paragraph the
 exam's Body of Knowledge references it under, feeding the navigation work in Chapter 13.
-Every location in this table is a real, unconfirmed fact — this
-is the same claim already tracked as SME-PUNCHLIST.md row 5.
+Paragraph numbers follow the structure of RP 571. Editions are revised, so confirm each
+location against your own copy before exam day. 
 
 | Mechanism | RP 571 paragraph |
 |---|---|
@@ -813,8 +813,8 @@ B. A small-bore instrument connection near a reciprocating compressor
 C. A liquid/vapor interface on a caustic-handling line
 D. The soil-to-air transition where a buried line rises above grade
 
-**Q27.** Which combination of factors does this chapter identify as the dominant levers
-behind Soil Corrosion?
+**Q27.** For Soil Corrosion, which combination of factors does this chapter identify as
+the dominant levers?
 
 A. Fluid velocity, entrained solids, and flow-geometry changes together
 B. Coating integrity, soil moisture and resistivity, cathodic-protection function
@@ -890,8 +890,8 @@ B. Caustic Corrosion
 C. Erosion / Erosion-Corrosion
 D. Microbiologically Influenced Corrosion
 
-**Q36.** Which combination of factors does this chapter identify as the dominant drivers
-of Erosion / Erosion-Corrosion?
+**Q36.** For Erosion / Erosion-Corrosion, which combination of factors does this chapter
+identify as the dominant drivers?
 
 A. Water stagnation and nutrient availability for a microbial colony
 B. Fluid velocity, entrained solids or droplets, and flow-geometry changes
@@ -908,8 +908,8 @@ B. Chloride Stress Corrosion Cracking
 C. Sulfidation
 D. Soil Corrosion
 
-**Q38.** Which combination of factors does this chapter identify as the dominant drivers
-behind Mechanical Fatigue in piping?
+**Q38.** For Mechanical Fatigue in piping, which combination of factors does this chapter
+identify as the dominant drivers?
 
 A. Caustic concentration and hot-wall evaporation acting in combination
 B. Cyclic stress, a stress concentrator, and inadequate bracing or support

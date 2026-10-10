@@ -1,0 +1,331 @@
+https://psnet.ahrq.gov/primer/reporting-patient-safety-events	fetched 2026-10-08
+Reporting Patient Safety Events | PSNet
+ Skip to main content
+Reporting Patient Safety Events
+ Citation Text:
+Reporting Patient Safety Events. PSNet [internet]. Rockville (MD): Agency for Healthcare Research and Quality, US Department of Health and Human Services. 2019.
+Copy Citation
+ Format:
+ Google ScholarBibTeXEndNote X3 XMLEndNote 7 XMLEndnote taggedPubMedIdRIS
+Download Citation
+Save
+ Save to your library
+ Print
+ Download PDF
+Share
+ Facebook
+ Twitter
+ Linkedin
+Copy URL
+ Cite
+ Citation
+ Citation Text:
+Reporting Patient Safety Events. PSNet [internet]. Rockville (MD): Agency for Healthcare Research and Quality, US Department of Health and Human Services. 2019.
+ Copy Citation
+ Format:
+ Google ScholarBibTeXEndNote X3 XMLEndNote 7 XMLEndnote taggedPubMedIdRIS
+Download Citation
+UC Davis PSNet Editorial Team | March 15, 2025
+PSNet primers are regularly reviewed and updated by the UC Davis PSNet Editorial Team to ensure that they reflect current research and practice in the patient safety field. Last reviewed in 2025.
+Background
+Patient safety event reporting systems are ubiquitous in hospitals and are a mainstay of efforts to detect patient safety events and quality problems. Incident reporting is frequently used as a general term for all voluntary patient safety event reporting systems, which rely on those involved in events to provide detailed information. Initial reports often come from the frontline personnel directly involved in an event or the actions leading up to it (e.g., the nurse, pharmacist, or physician caring for a patient when a medication error occurred), rather than management or patient safety professionals. Voluntary event reporting is therefore a passive form of surveillance for near misses or unsafe conditions, in contrast to more active methods of surveillance such as direct observation of providers or chart review using trigger tools. The Patient Safety Primer Detection of Safety Hazards provides a detailed discussion of other methods of identifying errors and latent safety problems.Characteristics of Incident Reporting Systems
+An effective event reporting system should have four key attributes:
+A supportive environment for event reporting that protects the privacy of staff who report occurrences.
+Reports are received from a broad range of personnel.
+Summaries of reported events are disseminated in a timely fashion.
+A structured mechanism is in place for reviewing reports and developing action plans.
+While traditional event reporting systems have been paper based, technological enhancements have allowed the development of web-based systems and systems that can receive information from electronic medical records. Specialized systems have also been developed for specific settings, such as the Intensive Care Unit Safety Reporting System and systems for reporting surgical and anesthesia-related errors.
+Voluntary event reporting systems need not be confined to a single hospital or organization. The United Kingdom's National Patient Safety Agency maintains the National Reporting and Learning System, a nationwide voluntary event reporting system, and the MEDMARX voluntary medication error reporting system in the U.S. has led to much valuable research.
+The advantages of voluntary event reporting systems include their relative acceptability and the involvement of frontline personnel in identifying safety hazards for the organization. Because event reports usually are submitted by personnel involved in the events themselves, these caregivers may have legitimate concerns about the effects reporting will have on their performance records. Voluntary event reporting systems are generally confidential, in that the identity of the reporter is known, but legal protection is provided unless professional misconduct or criminal acts took place. Some systems, such as the ICU Safety Reporting System, are entirely anonymous–neither the patient nor the reporter can be identified.
+Studies of electronic hospital event reporting systems generally show that medication errors and patient falls are among the most frequently reported events.Limitations of Event Reporting
+The limitations of voluntary event reporting systems have been well documented. Event reports are subject to selection bias due to their voluntary nature. Compared with medical record review and direct observation, event reports capture only a fraction of events and may not reliably identify serious events. The spectrum of reported events is limited, in part due to the fact that physicians generally do not utilize voluntary event reporting systems.
+A 2008 study of over 1600 U.S. hospitals evaluated their event reporting systems using the criteria above (Box) and concluded that according to these standards, most hospitals do not maintain effective event reporting systems. In addition to lack of physician reporting, most hospitals surveyed did not have robust processes for analyzing and acting upon aggregated event reports. Failure to receive feedback after reporting an event is a commonly cited barrier to event reporting by both physicians and allied health professionals.
+While event reports may highlight specific concerns that are worthy of attention, they do not provide insights into the epidemiology of safety problems. In a sense, event reports supply the numerator (the number of events of a particular type–and even here, this number only reflects a fraction of all such events) but do not supply the denominator (the number of patients vulnerable to such an event) or the number of "near misses." Event reports therefore provide a snapshot of safety issues, but on their own, cannot place the reported problems into the appropriate institutional context. One way to appreciate this issue is to observe that some institutions celebrate an increase in event reports as a reflection of a "reporting culture," while others celebrate a reduction in event reports, assuming that such a reduction is due to fewer events.Using Event Reports to Improve Safety
+A 2016 article contrasted event reporting in health care with event reporting in other high-risk industries (such as aviation), pointing out that event reporting systems in health care have placed too much emphasis on collecting reports instead of learning from the events that have been reported. Event reporting systems are best used as a way of identifying issues that require further, more detailed investigation. While event reporting utilization can be a marker of a positive safety culture within an organization, organizations should resist the temptation to encourage event reporting without a concrete plan for following up on reported events. A PSNet perspective described a framework for incorporating voluntary event reports into a cohesive plan for improving safety. The framework emphasizes analysis of the events and documenting process improvements arising from event analysis, rather than encouraging event reporting for its own sake.
+Current Context
+At the national level, regulations implementing the Patient Safety and Quality Improvement Act became effective on January 19, 2009. The legislation provides confidentiality and privilege protections for patient safety information when health care providers work with new expert entities known as Patient Safety Organizations (PSOs). Health care providers may choose to work with a PSO and specify the scope and volume of patient safety information to share with a PSO. Because health care providers can set limits on the ability of PSOs to use and share their information, this system does not follow the pattern of traditional voluntary reporting systems. However, health care providers and PSOs may aggregate patient safety event information on a voluntary basis, and AHRQ will establish a network of patient safety databases that can receive and aggregate nonidentifiable data that are submitted voluntarily. AHRQ has also developed Common Formats—standardized definitions and reporting formats for patient safety events—in order to facilitate aggregation of patient safety information. Since their initial release in 2009, the Common Formats have been updated and expanded to cover a broad range of safety events.
+As all hospitals are required to maintain a confidential event reporting system, existing voluntary reporting systems have a shared interest in developing ways to compare and benchmark safety data. AHRQ will encourage use of the initial set of Common Formats by hospitals in their internal event reporting systems and encourage other voluntary reporting systems to consider adopting the Common Formats as well. Future Common Formats will address other sites of care and other stages of the improvement process (such as forms for reporting root cause analyses).
+This project was funded under contract number 75Q80119C00004 from the Agency for Healthcare Research and Quality (AHRQ), U.S. Department of Health and Human Services. The authors are solely responsible for this report’s contents, findings, and conclusions, which do not necessarily represent the views of AHRQ. Readers should not interpret any statement in this report as an official position of AHRQ or of the U.S. Department of Health and Human Services. None of the authors has any affiliation or financial involvement that conflicts with the material presented in this report. View AHRQ Disclaimers
+Save
+ Save to your library
+ Print
+ Download PDF
+Share
+ Facebook
+ Twitter
+ Linkedin
+Copy URL
+ Cite
+ Citation
+ Citation Text:
+Reporting Patient Safety Events. PSNet [internet]. Rockville (MD): Agency for Healthcare Research and Quality, US Department of Health and Human Services. 2019.
+ Copy Citation
+ Format:
+ Google ScholarBibTeXEndNote X3 XMLEndNote 7 XMLEndnote taggedPubMedIdRIS
+Download Citation
+Sections
+Background
+Current Context
+Related Patient Safety Primers
+Strategies and Approaches for Investigating Patient Safety Events
+March 30, 2022
+Culture of Safety
+September 15, 2024
+Editor's Picks
+Integrating incident data from five reporting systems to assess patient safety: making sense of the elephant.
+March 21, 2017
+The elephant of patient safety: what you see depends on how you look.
+June 6, 2018
+Hospital Incident Reporting Systems Do Not Capture Most Patient Harm. 
+October 16, 2012
+Patient safety reporting systems: sustained quality improvement using a multidisciplinary team and "Good Catch" awards.
+January 3, 2017
+ View More
+Related Resources
+Patient Safety Primers
+Individual Clinician Performance Issues
+March 15, 2025
+Patient Safety Primers
+Systems Approach
+September 15, 2024
+Patient Safety Primers
+Never Events
+September 15, 2024
+Interview
+In Conversation With...Amy Helwig about Health Plan Patient Safety Initiatives
+July 10, 2024
+Perspectives on Safety
+Health Plan Patient Safety Initiatives
+July 10, 2024
+Patient Safety Primers
+Retained Surgical Items: Definition and Epidemiology.
+January 4, 2024
+Interview
+In Conversation With... Dr. Michelle Schreiber on Measuring Patient Safety
+December 14, 2022
+Perspective
+Measuring Patient Safety
+December 14, 2022
+Patient Safety Primers
+Strategies and Approaches for Investigating Patient Safety Events
+March 30, 2022
+ Predictors of nursing home nurses' willingness to report medication near-misses.
+May 13, 2020
+ View More
+See More About The Topic
+ Error Reporting
+ Institutional Reporting
+ Back To Top
+The PSNet Collection
+Classics
+Perspectives
+Past Weekly Issues
+Curated Libraries
+Clinical Areas
+Patient Safety 101
+Primers
+Topics
+Glossary
+Training and Education
+Continuing Education
+WebM&M: Case Studies
+Training Catalog
+Improvement Resources
+Innovations
+Toolkits
+About PSNet
+Editorial Team
+Technical Expert Panel
+ Terms and Conditions |
+ Privacy Policy |
+ External Link Disclaimer |
+ RSS Feed
+Connect With Us
+Agency for Healthcare Research and Quality
+5600 Fishers Lane
+ Rockville, MD 20857
+ Telephone: (301) 427-1364
+ Careers
+ Contact Us
+ Español
+ FAQs
+ Accessibility
+ Disclaimers
+ EEO
+ Electronic
+ Policies
+ FOIA
+ HHS Digital
+ Strategy
+ HHS Nondiscrimination Notice
+ Inspector General
+ Plain
+ Writing Act
+ Privacy
+ Policy
+ Viewers & Players
+U.S. Department of Health & Human Services
+The White House
+USA.gov
+Login to PSNet
+Access your account by entering your password or receive a one-time link, a temporary and highly secure method for accessing your account. For security, please select the reCAPTCHA checkbox below.
+ Email
+ Enter your email address or username.
+ Password
+Forgot password?
+ Middle Name
+Login with Password
+Login with One-Time Link
+ Keep me signed in
+Don't have an account?
+Submit Your Innovations
+Please select your preferred way to submit an innovation.
+ Continue as a Guest
+Track and save your innovation
+in My Innovations
+Edit your innovation as a draft
+ Continue Anonymously
+ Continue Logged In
+Track and save your innovation
+in My Innovations
+Edit your innovation as a draft
+ Continue Logged In
+Submit Your Innovations
+Please select your preferred way to submit an innovation. Note that even if you have an account, you can still choose to submit an innovation as a guest. 
+ Continue as a Guest
+Track and save your innovation
+in My Innovations
+Edit your innovation as a draft
+ Continue Anonymously
+ Continue logged in
+Track and save your innovation
+in My Innovations
+Edit your innovation as a draft
+ Continue Logged In
+ New Users to the PSNet site
+Access to quizzes and start earning
+CME, CEU, or Trainee Certification.
+Get email alerts when new content
+matching your topics of interest
+publishes.
+Track and save your innovation
+in My Innovations.
+ Register
+Submit Your Training
+Please select your preferred way to submit a training.
+ Continue as a Guest
+Track and save your training in My
+Trainings
+Edit your training as a draft
+ Continue Anonymously
+ Continue Logged In
+Track and save your training in My
+Trainings
+Edit your training as a draft
+ Continue Logged In
+Submit Your Training
+Please select your preferred way to submit a training. Note that even if you have an account, you can still choose to submit a training as a guest.
+ Continue as a Guest
+Track and save your training in My
+Trainings
+Edit your training as a draft
+ Continue Anonymously
+ Continue Logged In
+Track and save your training in My
+Trainings
+Edit your training as a draft
+ Continue Logged In
+ New Users to the PSNet site
+Access to quizzes and start earning
+ CME, CEU,
+ or
+ Trainee Certification.
+Get email alerts when new content
+matching your topics of interest
+publishes.
+ Track and save your training
+ in My
+Training.
+ Register
+Submit Your Toolkit
+Please select your preferred way to submit a toolkit.
+ Continue as a Guest
+Track and save your toolkit in My
+Toolkits
+Edit your toolkit as a draft
+ Continue Anonymously
+ Continue Logged In
+Track and save your toolkit in My
+Toolkits
+Edit your toolkit as a draft
+ Continue Logged In
+Submit Your Toolkit
+Please select your preferred way to submit a toolkit. Note that even if you have an account, you can still choose to submit a toolkit as a guest.
+ Continue as a Guest
+Track and save your toolkit in My
+Toolkits
+Edit your toolkit as a draft
+ Continue Anonymously
+ Continue Logged In
+Track and save your toolkit in My
+Toolkits
+Edit your toolkit as a draft
+ Continue Logged In
+ New Users to the PSNet site
+Access to quizzes and start earning
+ CME, CEU,
+ or
+ Trainee Certification.
+Get email alerts when new content
+matching your topics of interest
+publishes.
+ Track and save your toolkit
+ in My
+Toolkit.
+ Register
+Submit Your WebM&M Case
+Please select your preferred way to submit a case.
+ Continue as a Guest
+Track and save your case in My
+Cases
+Edit your case as a draft
+Your name will not be publicly
+associated with the case
+ Continue Anonymously
+ Continue Logged In
+Track and save your case in My
+Cases
+Edit your case as a draft
+Your name will not be publicly
+associated with the case
+ Continue Logged In
+Submit Your WebM&M Case
+Please select your preferred way to submit a case. Note that even if you have an account, you can still choose to submit a case as a guest. And if you do choose to submit as a logged-in user, your name will not be publicly associated with the case.
+ Learn more information here.
+ Continue as a Guest
+Track and save your case in My
+Cases
+Edit your case as a draft
+Your name will not be publicly
+associated with the case
+ Continue Anonymously
+ Already have a PSNet
+ Account?
+Track and save your case in My
+Cases
+Edit your case as a draft
+Your name will not be publicly
+associated with the case
+ Continue Logged In
+ New Users
+Access to quizzes and start earning
+ CME, CEU,
+ or
+ Trainee Certification.
+Get email alerts when new content
+matching your topics of interest
+publishes.
+ Track and save your case
+ in My
+Cases.
+ Register
