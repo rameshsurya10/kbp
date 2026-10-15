@@ -87,3 +87,18 @@ def test_mandated_servier_attribution_exempt_but_neighbors_checked(tmp_path):
     md.write_text(other + "\n")
     r = subprocess.run([sys.executable, str(TOOL), str(md), "--corpus", str(corpus), "--ref", str(ref)], capture_output=True, text=True)
     assert r.returncode == 1 and "FAIL" in r.stdout
+
+
+def test_citation_lines_exempt_only_inside_sources_block(tmp_path):
+    """A generated "- Title. <URL>" line inside the SOURCES markers repeats the
+    cached source's title and address by design and is exempt; the same text
+    outside the markers, or prose inside them, is still checked."""
+    cite = "- " + REF.split(". ")[0] + ". <https://example.org/a/b>"
+    inside = "<!-- SOURCES:BEGIN -->\n" + cite + "\n<!-- SOURCES:END -->"
+    rc, out = run(tmp_path, inside)
+    assert rc == 0, out
+    rc, out = run(tmp_path, cite)
+    assert rc == 1 and "FAIL" in out
+    prose = "<!-- SOURCES:BEGIN -->\n" + REF.split(". ")[0] + ".\n<!-- SOURCES:END -->"
+    rc, out = run(tmp_path, prose)
+    assert rc == 1 and "FAIL" in out

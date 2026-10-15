@@ -1,0 +1,265 @@
+{
+ "style": "R. Red curve: ivory paper, crimson curved field, red-duotone photo, serif title, laurel seal",
+ "dims_in": [
+  17.7933,
+  11.25,
+  0.545
+ ],
+ "dims_ok": true,
+ "zone_violations": [],
+ "spine_ends_in": [
+  1.05,
+  1.047
+ ],
+ "fold_maxdev_from_spine_row": [
+  0,
+  1
+ ],
+ "barcode_text_hits": [],
+ "barcode_area_range": 18,
+ "contrast": [
+  [
+   "front title:1",
+   8.57
+  ],
+  [
+   "front title:2",
+   6.43
+  ],
+  [
+   "front title:band",
+   7.62
+  ],
+  [
+   "front badge:number",
+   6.73
+  ],
+  [
+   "front badge:practice",
+   14.66
+  ],
+  [
+   "front badge:questions",
+   14.81
+  ],
+  [
+   "front author",
+   13.3
+  ],
+  [
+   "front subtitle:1",
+   13.06
+  ],
+  [
+   "front subtitle:1",
+   13.06
+  ],
+  [
+   "front subtitle:1",
+   13.02
+  ],
+  [
+   "front subtitle:2",
+   6.19
+  ],
+  [
+   "front subtitle:2",
+   6.26
+  ],
+  [
+   "eBook title:1",
+   11.69
+  ],
+  [
+   "eBook title:2",
+   7.17
+  ],
+  [
+   "eBook title:band",
+   8.38
+  ],
+  [
+   "eBook badge:number",
+   6.79
+  ],
+  [
+   "eBook badge:practice",
+   14.55
+  ],
+  [
+   "eBook badge:questions",
+   14.55
+  ],
+  [
+   "eBook author",
+   13.18
+  ],
+  [
+   "eBook subtitle:1",
+   13.27
+  ],
+  [
+   "eBook subtitle:1",
+   13.3
+  ],
+  [
+   "eBook subtitle:1",
+   13.17
+  ],
+  [
+   "eBook subtitle:2",
+   6.21
+  ],
+  [
+   "eBook subtitle:2",
+   6.21
+  ],
+  [
+   "back kicker",
+   6.55
+  ],
+  [
+   "back title:1",
+   14.54
+  ],
+  [
+   "back title:2",
+   6.5
+  ],
+  [
+   "back title:3",
+   14.16
+  ],
+  [
+   "back byline",
+   14.69
+  ],
+  [
+   "back body",
+   13.43
+  ],
+  [
+   "back body",
+   13.52
+  ],
+  [
+   "back body",
+   13.68
+  ],
+  [
+   "back body",
+   14.55
+  ],
+  [
+   "back head:1",
+   7.41
+  ],
+  [
+   "back head:2",
+   7.53
+  ],
+  [
+   "back inside",
+   6.17
+  ],
+  [
+   "back bullet",
+   7.79
+  ],
+  [
+   "back bullet",
+   7.86
+  ],
+  [
+   "back bullet",
+   7.92
+  ],
+  [
+   "back bullet",
+   8.01
+  ],
+  [
+   "back bullet",
+   8.13
+  ],
+  [
+   "back bullet",
+   8.2
+  ],
+  [
+   "back audience",
+   8.35
+  ],
+  [
+   "back disclaimer",
+   7.07
+  ],
+  [
+   "back disclaimer",
+   7.15
+  ],
+  [
+   "back disclaimer",
+   7.15
+  ],
+  [
+   "back disclaimer",
+   7.21
+  ],
+  [
+   "back disclaimer",
+   7.26
+  ],
+  [
+   "spine title vs sp_top",
+   14.75
+  ],
+  [
+   "spine title vs sp_bot",
+   16.27
+  ],
+  [
+   "spine author vs sp_top",
+   7.67
+  ],
+  [
+   "spine author vs sp_bot",
+   8.46
+  ]
+ ],
+ "min_contrast": 6.17,
+ "min_contrast_at": "back inside",
+ "trademark_verbatim": true,
+ "teas_palette_px": {
+  "teas_teal": 0,
+  "teas_teal_top": 0,
+  "teas_orange": 0,
+  "teas_gold": 0
+ },
+ "teas_px_inside_licensed_art": {
+  "teas_teal": 0,
+  "teas_teal_top": 0,
+  "teas_orange": 0,
+  "teas_gold": 0
+ },
+ "teas_guard_nudged_px": [
+  0,
+  0
+ ],
+ "spelling_unknown": [
+  "CPT",
+  "Healthcareer",
+  "NHA",
+  "PHLEBOTOMY",
+  "Phlebotomy"
+ ],
+ "spelling_unknown_extra": [
+  "CPT",
+  "NHA",
+  "PHLEBOTOMY",
+  "Phlebotomy"
+ ],
+ "placeholder_hits": [],
+ "pagecount": "OK (242)",
+ "AUDIT": "ALL PASS"
+}

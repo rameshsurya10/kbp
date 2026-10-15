@@ -1,6 +1,6 @@
 <!-- drafting-notes
 Chapter 6, Task 9. 60 items tagged d3. Every fact carries a VERIFY tag naming a
-file in tools/refcache/ (fetched 2026-10-08). Figures F5, F6 and F7 (Task 4) are
+file in tools/refcache/ (fetched 2026-10-08). Figures F13, F12 and F11 (Task 4) are
 placed at their design widths. Patient ID, consent and site selection are taught
 in Chapter 4; equipment, tubes, venous order of draw, discard tube, 9:1 and
 inversions in Chapter 5; first aid for fainting in Chapter 3. This chapter points
@@ -69,9 +69,9 @@ Uncap the needle and look at the tip; a bent or burred needle is replaced (Chapt
 
 Anchor the vein with the thumb of your free hand placed below the site, pulling the skin toward the wrist until it is taut. A taut skin keeps the vein from rolling away from the needle. Do not anchor with a finger above the site, in the path of the needle: that is how phlebotomists stick themselves. [VERIFY: Akron Children's, Procedure, anchoring (akron_childrens_performing_venipuncture.txt) + WHO 2010, 2.2.3 Step 6 (who_drawing_blood_2010.txt)]
 
-Insert the needle with the bevel up at an angle of **15 to 30 degrees** to the skin, in one quick, smooth motion, following the line of the vein. [VERIFY: Nationwide Children's, venipuncture 2.f (nationwide_childrens_blood_collection.txt) + Akron Children's, Procedure (akron_childrens_performing_venipuncture.txt) + Henry Ford Venipuncture Policy, section 6 (henry_ford_venipuncture_policy.txt)] The WHO guideline states the angle as 30 degrees or less. [VERIFY: WHO 2010, 2.2.3 Step 6 (who_drawing_blood_2010.txt)] A shallow angle lets the needle enter the top wall of the vein and stay in the channel; a steep one is more likely to go through the far wall and leave a hematoma. Figure F7 shows both angles and the bevel.
+Insert the needle with the bevel up at an angle of **15 to 30 degrees** to the skin, in one quick, smooth motion, following the line of the vein. [VERIFY: Nationwide Children's, venipuncture 2.f (nationwide_childrens_blood_collection.txt) + Akron Children's, Procedure (akron_childrens_performing_venipuncture.txt) + Henry Ford Venipuncture Policy, section 6 (henry_ford_venipuncture_policy.txt)] The WHO guideline states the angle as 30 degrees or less. [VERIFY: WHO 2010, 2.2.3 Step 6 (who_drawing_blood_2010.txt)] A shallow angle lets the needle enter the top wall of the vein and stay in the channel; a steep one is more likely to go through the far wall and leave a hematoma. Figure F11 shows both angles and the bevel.
 
-![Figure F7. Bevel up and the 15- to 30-degree insertion angle, with the thumb anchoring the skin below the site](../figures/src/f07-bevel-angle.svg "Figure F7"){width=6.5in}
+![Figure F11. Bevel up and the 15- to 30-degree insertion angle, with the thumb anchoring the skin below the site](../figures/src/f07-bevel-angle.svg "Figure F11"){width=6.5in}
 
 *Figure: original illustration by the author.*
 
@@ -118,7 +118,7 @@ Two limits apply to every difficult draw:
 
 ## Capillary (dermal) puncture
 
-A skin puncture collects a few drops of blood from the tiny vessels just under the skin. It suits small volumes: point-of-care tests, many pediatric tests, newborn screening, and adults whose veins are poor or must be saved. [VERIFY: WHO 2010, 7 Capillary sampling and 7.1.1 (who_drawing_blood_2010.txt) + Main Line Health Laboratories, Micro Blood Collection (mainline_micro_blood_collection.txt)]
+A skin puncture collects a few drops of blood from the tiny vessels just under the skin. It suits tests that need only a small amount of blood, at any age: point-of-care tests, many pediatric tests and newborn screening among them. [VERIFY: WHO 2010, 7 Capillary sampling and 7.1.1 (who_drawing_blood_2010.txt) + Main Line Health Laboratories, Micro Blood Collection (mainline_micro_blood_collection.txt) + WV OLS Newborn Screening, 2.1.1.1 (wv_ols_newborn_specimen_collection.txt)]
 
 Write "skin puncture" on the label or the requisition. The laboratory needs to know, because a drop from the skin is not pure venous blood: it comes from the smallest arteries, veins and capillaries together, with some fluid from the surrounding tissue mixed in. [VERIFY: Main Line Health Laboratories, Heel-Stick Collection (mainline_micro_blood_collection.txt)] Some tests cannot be done on it at all, so check your laboratory's test directory before you choose this route.
 <!-- FACT-CHECK: some tests (e.g., standard coagulation tubes) are not collected by skin puncture | Main Line Health note; SME to confirm scope -->
@@ -137,13 +137,13 @@ Infant fingers are not used. The distance from the skin to the bone in a newborn
 ### Choosing the finger
 
 - **Which finger.** The middle or ring finger, preferably on the nondominant hand. Avoid the thumb, the index finger (calluses are common there, and its many nerve endings make the stick hurt more) and the little finger (too little tissue over the bone). [VERIFY: WHO 2010, Table 7.1 (who_drawing_blood_2010.txt) + Main Line Health Laboratories, Finger-Stick site selection (mainline_micro_blood_collection.txt) + Utah WebPath, fingerstick (utah_webpath_phlebotomy_tutorial.txt)]
-- **Where on the finger.** The fleshy pad of the last segment on the palm side, slightly off center. The very tip and the side edges have about half as much tissue and are avoided. [VERIFY: Nationwide Children's, finger puncture B.1.a.i (nationwide_childrens_blood_collection.txt) + Main Line Health Laboratories, site selection]
+- **Where on the finger.** The fleshy pad of the last segment on the palm side, slightly off center. The very tip and the side edges have about half as much tissue and are avoided. [VERIFY: Nationwide Children's, finger puncture B.1.a.i (nationwide_childrens_blood_collection.txt) + Main Line Health Laboratories, site selection + Utah WebPath, fingerstick, just off the center (utah_webpath_phlebotomy_tutorial.txt)]
 - **Which direction.** Across the fingerprint lines, not along them. A cut across the lines lets the blood bead up into a drop; a cut along them lets it run down the grooves. [VERIFY: Main Line Health Laboratories, site selection (mainline_micro_blood_collection.txt) + Nationwide Children's, finger puncture B.1.a.i + WHO 2010, Table 7.1]
 - **Skip** a finger that is swollen, cold to the touch or bluish. [VERIFY: Main Line Health Laboratories, Preparing the Finger (mainline_micro_blood_collection.txt)]
 
-Published sources describe the spot a little differently: some U.S. laboratory guides say the palm-side pad, avoiding the side; the WHO guideline places it toward the side of the fingertip pad. Figure F6 shows the U.S. laboratory version. Follow your facility's procedure. [VERIFY: figures/SOURCES.md conflict C8 (Nationwide Children's vs WHO 2010 Table 7.1)]
+Published sources describe the spot a little differently: some U.S. laboratory guides say the palm-side pad, avoiding the side; the WHO guideline places it toward the side of the fingertip pad. Figure F12 shows the U.S. laboratory version. Follow your facility's procedure. [VERIFY: figures/SOURCES.md conflict C8 (Nationwide Children's vs WHO 2010 Table 7.1)]
 
-![Figure F6. Finger-stick site: the middle or ring finger, on the palm-side pad, with the cut made across the print lines](../figures/src/f06-finger-stick.svg "Figure F6"){width=6.5in}
+![Figure F12. Finger-stick site: the middle or ring finger, on the palm-side pad, with the cut made across the print lines](../figures/src/f06-finger-stick.svg "Figure F12"){width=6.5in}
 
 *Figure: original illustration by the author.*
 
@@ -151,21 +151,21 @@ Published sources describe the spot a little differently: some U.S. laboratory g
 
 Only two areas of the heel are used, both on the bottom (plantar) surface: the inner (medial) edge, on the big-toe side of an imaginary line running back from the middle of the big toe, and the outer (lateral) edge, on the little-toe side of a line running back from between the fourth and fifth toes. [VERIFY: Nationwide Children's, heel puncture B.1.b (nationwide_childrens_blood_collection.txt) + Main Line Health Laboratories, Heel-Stick site selection (mainline_micro_blood_collection.txt) + WV OLS Newborn Screening, 2.1.1.1]
 
-![Figure F5. Infant heel-stick safe zones on the medial and lateral plantar heel, with the areas to avoid](../figures/src/f05-heel-stick-zones.svg "Figure F5"){width=5.56in}
+![Figure F13. Infant heel-stick safe zones on the medial and lateral plantar heel, with the areas to avoid](../figures/src/f05-heel-stick-zones.svg "Figure F13"){width=5.56in}
 
 *Figure: original illustration by the author.*
 
 Everything else is off limits:
 
-- the center of the heel and the arch, where nerves, tendons and cartilage lie close to the surface; [VERIFY: WV OLS Newborn Screening, 2.1.1.2 (wv_ols_newborn_specimen_collection.txt) + Utah WebPath, blood collection on babies]
+- the center of the heel, where the bone lies close to the skin, and the arch, where nerves, tendons and cartilage are at risk; [VERIFY: WV OLS Newborn Screening, 2.1.1.2 (wv_ols_newborn_specimen_collection.txt) + Utah WebPath, blood collection on babies]
 - the back curve of the heel, where the bone is closest to the skin; [VERIFY: WHO 2010, 7.1.2 (who_drawing_blood_2010.txt) + Main Line Health Laboratories, Heel-Stick site selection]
 - any earlier puncture site, which invites infection. [VERIFY: Main Line Health Laboratories, Heel-Stick note (mainline_micro_blood_collection.txt) + WV OLS Newborn Screening, 2.1.1.1]
 
-**Depth.** U.S. newborn-screening programs specify a lancet whose tip is about 2.0 mm long, and Figure F5 prints 2.0 mm as the limit. The WHO guideline sets the outer limit at 2.4 mm. Use the lancet your facility supplies for the patient's size. [VERIFY: WV OLS Newborn Screening, 2.2.4 (wv_ols_newborn_specimen_collection.txt) + Minnesota Department of Health, Blood Specimen Collection and Handling Procedure, step 2 (mn_mdh_newborn_blood_specimen_procedure.txt) + WHO 2010, 7.1.2] A puncture that is too deep can reach the heel bone (calcaneus) and cause a bone infection (osteomyelitis). [VERIFY: WHO 2010, 7.1.4 (who_drawing_blood_2010.txt)]
+**Depth.** U.S. newborn-screening programs specify a lancet whose tip is about 2.0 mm long, and Figure F13 prints 2.0 mm as the limit. The WHO guideline sets the outer limit at 2.4 mm. Use the lancet your facility supplies for the patient's size. [VERIFY: WV OLS Newborn Screening, 2.2.4 (wv_ols_newborn_specimen_collection.txt) + Minnesota Department of Health, Blood Specimen Collection and Handling Procedure, step 2 (mn_mdh_newborn_blood_specimen_procedure.txt) + WHO 2010, 7.1.2] A puncture that is too deep can reach the heel bone (calcaneus) and cause a bone infection (osteomyelitis). [VERIFY: WHO 2010, 7.1.4 (who_drawing_blood_2010.txt)]
 
 ### Performing a skin puncture
 
-1. Warm the site if blood flow is likely to be poor, especially before a heel stick: a warm, moist cloth or a commercial warmer for about 3 to 5 minutes, no hotter than about 42 °C (107.6 °F), because an infant's skin burns easily.
+1. Warm the site if blood flow is likely to be poor, especially before a heel stick: a warm, moist cloth or a commercial warmer for about 3 to 5 minutes, kept below the limit your facility's procedure sets (published limits range from about 40 to 42 °C, or 104 to 107.6 °F), because an infant's skin burns easily.
 2. Clean with 70% alcohol and let the skin air-dry. Leftover alcohol can break red cells and dilute the drop. The WHO guideline advises against povidone-iodine for skin punctures on infants and children.
 3. Hold the finger or heel firmly. For a heel, wrap your fingers around the arch and keep your thumb well below the puncture site.
 4. Press the lancet flat against the skin and trigger it in one quick, deliberate motion. Discard it straight into the sharps container; a lancet is used once.
@@ -176,7 +176,7 @@ Everything else is off limits:
 9. Label the containers before you leave the patient, noting that the blood came from a skin puncture.
 
 [VERIFY: Nationwide Children's, A.5-A.7 and B.1.a-d (nationwide_childrens_blood_collection.txt) + WV OLS Newborn Screening, 2.2.2-2.2.5 (wv_ols_newborn_specimen_collection.txt) + Minnesota Department of Health, steps 6-8 (mn_mdh_newborn_blood_specimen_procedure.txt) + Main Line Health Laboratories, Micro Blood Collection (mainline_micro_blood_collection.txt) + WHO 2010, 7.2.1-7.2.2 (who_drawing_blood_2010.txt)]
-<!-- FACT-CHECK: warming temperature differs between sources (Nationwide and WV 42 C; Minnesota 41 C; Main Line 40 C) | book prints "no hotter than about 42 C"; SME to confirm -->
+<!-- FACT-CHECK: warming temperature differs between sources (Nationwide and WV 42 C; Minnesota 41 C; Main Line 40 C) | book now prints the range "about 40 to 42 C" with "the limit your facility sets" (Task 14 fix I3); hedge in place, row closed -->
 
 A new puncture needs a new lancet and, ideally, a new site; never re-puncture through the same opening. [VERIFY: WHO 2010, 7.2.1 (who_drawing_blood_2010.txt) + Main Line Health Laboratories, additional puncture (mainline_micro_blood_collection.txt)]
 
@@ -222,11 +222,11 @@ A patient who feels nauseated gets the same first step: stop collecting. Give an
 
 A needle that touches a nerve causes a pain unlike the ordinary sting: sharp, shooting or electric, often with tingling or numbness running up or down the arm. Withdraw the needle **immediately**, even if the tubes are not full, and collect from a different site if the specimen is still needed. Tell your supervisor, and document what happened. [VERIFY: Akron Children's, Procedure, nerve (akron_childrens_performing_venipuncture.txt) + Henry Ford Venipuncture Policy, wrist veins (henry_ford_venipuncture_policy.txt)] Most such injuries recover within a day, but some take months. [VERIFY: WHO 2010, Table 4.1, nerve damage (who_drawing_blood_2010.txt)]
 
-Prevention is in the choices covered earlier: the median cubital vein before the basilic, careful palpation, a shallow angle, no probing, and no draws on the wrist zones in Figure F4 (Chapter 2). [VERIFY: Akron Children's, preventing injury to a nerve (akron_childrens_performing_venipuncture.txt) + WHO 2010, 2.2.3 Step 3]
+Prevention is in the choices covered earlier: the median cubital vein before the basilic, careful palpation, a shallow angle, no probing, and no draws on the wrist zones in Figure F3 (Chapter 2). [VERIFY: Akron Children's, preventing injury to a nerve (akron_childrens_performing_venipuncture.txt) + WHO 2010, 2.2.3 Step 3]
 
 ### Arterial puncture
 
-Blood from an artery is bright red rather than dark, and it may pulse into the tube or fill it unusually fast; a hematoma can form quickly. Withdraw the needle and press firmly on the site for **at least 5 minutes**, and until the bleeding has stopped, which is longer than for a vein because arterial pressure is higher. Notify the nurse and your supervisor, and document the event. [VERIFY: Akron Children's, Procedure, arterial puncture (akron_childrens_performing_venipuncture.txt) + Hamad Medical Corporation, Complications 2 (hamad_venous_collection_complications.txt) + Utah WebPath, problems other than an incomplete collection (utah_webpath_phlebotomy_tutorial.txt)]
+Blood from an artery is bright red rather than dark, and it may pulse into the tube or fill it unusually fast; a hematoma can form quickly. Withdraw the needle and press firmly on the site for **at least 5 minutes** (one hospital procedure asks for at least 10), and until the bleeding has stopped, which is longer than for a vein because arterial pressure is higher. Notify the nurse and your supervisor, and document the event. [VERIFY: Akron Children's, Procedure, arterial puncture (akron_childrens_performing_venipuncture.txt) + Hamad Medical Corporation, Complications 2 (hamad_venous_collection_complications.txt) + Utah WebPath, problems other than an incomplete collection (utah_webpath_phlebotomy_tutorial.txt)]
 <!-- FACT-CHECK: whether a specimen collected from an accidental arterial puncture is sent, and how it is labeled, is facility policy | not covered by the fetched sources; SME to confirm -->
 
 ### Petechiae and prolonged bleeding
@@ -260,8 +260,8 @@ Before the patient leaves, look at the site, not just the gauze:
 - **Pressure until it stops.** Hold, or have a capable adult patient hold, firm pressure on the gauze until the bleeding has stopped. Some procedures set a floor, such as at least 2 minutes. [VERIFY: UF Health, procedure 11 (uf_health_venipuncture_procedure.txt) + Henry Ford Venipuncture Policy, section 6 (henry_ford_venipuncture_policy.txt)]
 - **Check, then cover.** Lift the gauze and confirm the bleeding has stopped before the bandage goes on; a bandage is not a substitute for pressure. [VERIFY: Henry Ford Venipuncture Policy, section 6 + Downstate VEN-2, step 21.a]
 - **How long to keep it on.** Hospital procedures commonly ask the patient to leave the bandage in place for at least 15 to 20 minutes. [VERIFY: Downstate VEN-2, step 21 (downstate_ven2_venipuncture.txt) + Nationwide Children's, venipuncture 2.o + Henry Ford Venipuncture Policy, section 6]
-- **Young children.** A small bandage can be pulled off and swallowed, so pediatric laboratories often skip it for very young children and hold pressure instead; one children's hospital sets the cutoff at 36 months. [VERIFY: Nationwide Children's, B.1.e.ii (nationwide_childrens_blood_collection.txt)]
-- **The patient, too.** Ask how the patient feels before they stand. Clear the tray: needles and lancets in the sharps container, other waste as your facility directs, gloves off, hands clean. [VERIFY: UF Health, safety and procedure 10-11 (uf_health_venipuncture_procedure.txt) + Nationwide Children's, venipuncture 2.q]
+- **Young children.** A small bandage can be pulled off and swallowed, so some pediatric laboratories skip it for very young children and hold pressure instead; one children's hospital sets the cutoff at 36 months. [VERIFY: Nationwide Children's, B.1.e.ii (nationwide_childrens_blood_collection.txt)]
+- **The patient, too.** Ask how the patient feels before they stand. Clear the tray: needles and lancets in the sharps container, other waste as your facility directs, gloves off, hands clean. [VERIFY: UF Health, safety and procedure 10-11 (uf_health_venipuncture_procedure.txt) + Nationwide Children's, venipuncture 2.q + WHO 2010, 2.2.3 Step 9, ask how the patient is feeling (who_drawing_blood_2010.txt)]
 
 ## Labeling at the bedside
 
@@ -281,7 +281,7 @@ Your initials or code show who collected the specimen. Some hospital procedures 
 
 Printed bar-code labels speed this up but do not replace the check: compare the printed label with the patient's identifiers, and when the patient is able, ask them to look at the label and confirm the spelling of the name. [VERIFY: Nationwide Children's, venipuncture 2.p (nationwide_childrens_blood_collection.txt) + Henry Ford Venipuncture Policy, section 6 (henry_ford_venipuncture_policy.txt)] Destroy any extra printed labels for that patient so they cannot end up on someone else's tube; labels with patient information go in the confidential waste. [VERIFY: Downstate VEN-2, step 24 note (downstate_ven2_venipuncture.txt)]
 
-Add anything the laboratory needs to read the result correctly: skin-puncture collection, a draw below an IV, or a timed draw's actual collection time (Chapter 4). [VERIFY: Main Line Health Laboratories, Heel-Stick Collection (mainline_micro_blood_collection.txt) + Akron Children's, intravenous therapy (akron_childrens_performing_venipuncture.txt)]
+Add anything the laboratory needs to read the result correctly: skin-puncture collection, a draw made above an IV, or a timed draw's actual collection time (Chapter 4). [VERIFY: Main Line Health Laboratories, Heel-Stick Collection (mainline_micro_blood_collection.txt) + Akron Children's, intravenous therapy (akron_childrens_performing_venipuncture.txt)]
 
 ## Practice items
 
@@ -367,7 +367,7 @@ C. A fingertip resting on the vein just past the entry point
 D. No anchoring, so the skin stays soft and relaxed
 
 ### Answer key
-**Q7: B** — Correct: the thumb of the free hand, below the site, pulls the skin taut and keeps the hand out of the needle's path [VERIFY: Akron Children's, Procedure, anchoring + WHO 2010, 2.2.3 Step 6]. Why not the others: A puts a finger in the line of the needle, a known cause of self-sticks; C places a finger over the vein where the needle is heading, which WHO warns against; D leaves the vein free to roll away.
+**Q7: B** — Correct: the thumb of the free hand, below the site, pulls the skin taut and keeps the hand out of the needle's path [VERIFY: Akron Children's, Procedure, anchoring + WHO 2010, 2.2.3 Steps 5-6]. Why not the others: A puts a finger in the line of the needle, a known cause of self-sticks; C places a finger over the vein where the needle is heading, which WHO warns against; D leaves the vein free to roll away.
 
 <!-- TAG: d3 -->
 
@@ -625,7 +625,7 @@ C. The back curve of the heel, just above the sole
 D. The arch, midway between the heel and the toes
 
 ### Answer key
-**Q28: A** — Correct: only the inner and outer edges of the sole of the heel are used, beyond imaginary lines running back from the middle of the big toe and from the gap between the last two toes [VERIFY: Nationwide Children's, heel puncture B.1.b + WV OLS Newborn Screening, 2.1.1.1]. Why not the others: B and D lie over nerves, tendons and cartilage close to the surface; C is where the heel bone is nearest the skin.
+**Q28: A** — Correct: only the inner and outer edges of the sole of the heel are used, beyond imaginary lines running back from the middle of the big toe and from the gap between the last two toes [VERIFY: Nationwide Children's, heel puncture B.1.b + WV OLS Newborn Screening, 2.1.1.1 + Utah WebPath, blood collection on babies]. Why not the others: B, the center of the heel, sits close to the heel bone; C is where the heel bone is nearest the skin; D, the arch, lies over nerves, tendons and cartilage.
 
 <!-- TAG: d3 -->
 
@@ -709,7 +709,7 @@ C. Hot, running tap water over the foot
 D. A hair dryer held close to the skin
 
 ### Answer key
-**Q35: A** — Correct: a warm, moist cloth or a commercial warmer, no hotter than about 42 °C, for about 3 to 5 minutes increases blood flow without burning the skin [VERIFY: Nationwide Children's, A.5 + WV OLS Newborn Screening, 2.2.2 + Minnesota Department of Health, step 6]. Why not the others: B applies strong heat for far too long to skin that burns easily; C uses water of unknown temperature and wets the site; D blows uncontrolled hot air at thin infant skin.
+**Q35: A** — Correct: a warm, moist cloth or a commercial warmer for about 3 to 5 minutes, kept below the procedure's temperature limit (published limits range from about 40 to 42 °C), increases blood flow without burning the skin [VERIFY: Nationwide Children's, A.5 (42 °C) + WV OLS Newborn Screening, 2.2.2 (42 °C) + Minnesota Department of Health, step 6 (41 °C) + Main Line Health Laboratories, warming (40 °C) (mainline_micro_blood_collection.txt)]. Why not the others: B applies strong heat for far too long to skin that burns easily; C uses water of unknown temperature and wets the site; D blows uncontrolled hot air at thin infant skin.
 
 <!-- TAG: d3 -->
 
@@ -795,7 +795,7 @@ C. Inserting the needle at a steeper angle
 D. Drawing from the palm side of the wrist
 
 ### Answer key
-**Q42: A** — Correct: careful palpation, a proper angle and no probing are the stated ways to prevent nerve injury [VERIFY: Akron Children's, preventing injury to a nerve + Downstate VEN-2, note on probing]. Why not the others: B picks the basilic vein, the last-resort choice because a nerve and the brachial artery run close to it [VERIFY: Akron Children's, site selection]; C drives the tip deeper, toward structures under the vein; D uses a no-draw zone where nerves lie close to the surface (Figure F4, Chapter 2).
+**Q42: A** — Correct: careful palpation, a proper angle and no probing are the stated ways to prevent nerve injury [VERIFY: Akron Children's, preventing injury to a nerve + Downstate VEN-2, note on probing]. Why not the others: B picks the basilic vein, the last-resort choice because a nerve and the brachial artery run close to it [VERIFY: Akron Children's, site selection]; C drives the tip deeper, toward structures under the vein; D uses a no-draw zone where nerves lie close to the surface (Figure F3, Chapter 2).
 
 <!-- TAG: d3 -->
 

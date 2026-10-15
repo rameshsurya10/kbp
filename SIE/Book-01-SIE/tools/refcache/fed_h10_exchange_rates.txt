@@ -1,0 +1,520 @@
+https://www.federalreserve.gov/releases/h10/current/	fetched 2026-10-13
+Skip to main content
+
+An official website of the United States Government
+Official websites use .gov
+A
+.gov
+website belongs to an official government organization in the United States.
+Secure .gov websites use HTTPS
+A
+lock
+(
+) or
+https://
+means you've safely connected to the .gov website. Share sensitive information only on official, secure websites.
+
+Back to Home
+
+Board of Governors of the Federal Reserve System
+
+Stay Connected
+
+Federal Reserve Facebook Page
+
+Federal Reserve Instagram Page
+
+Federal Reserve YouTube Page
+
+Federal Reserve Flickr Page
+
+Federal Reserve LinkedIn Page
+
+Federal Reserve Threads Page
+
+Federal Reserve Twitter Page
+
+Subscribe to RSS
+
+Subscribe to Email
+
+Recent Postings
+
+Calendar
+
+Publications
+
+Site Map
+
+A-Z index
+
+Careers
+
+FAQs
+
+Videos
+
+Contact
+
+Toggle Dropdown Menu
+
+Sections
+
+Home
+
+Data
+
+Foreign Exchange Rates - H.10
+
+Current Release
+
+Release Dates
+
+Country Data
+
+Nominal/Real Indexes
+
+Currency Weights
+
+G.5
+
+G.5A
+
+About
+
+Announcements
+
+Technical Q&As
+
+During the week of November 9, the “Build Your Package” feature in the Data Download Program (DDP) will be removed in preparation for the
+eventual retirement of the DDP
+. Users can access data and expanded download options through the Federal Reserve Bank of St. Louis's
+
+Federal Reserve Economic Data (FRED)
+. Learn more about the
+
+DDP and FRED partnership
+.
+
+RSS
+
+Data Download
+
+FRED
+
+XML
+
+Effective June 24, 2019, the Federal Reserve Board staff will make a change
+to the indexation of the daily Broad, AFE, and EME dollar indexes. For more
+information, see the
+
+"Technical Q&As"
+.
+
+Release Date: October 5, 2026
+
+Foreign Exchange Rates -- H.10 Weekly
+
+(Rates in currency units per U.S. dollar except as noted by an asterisk)
+
+COUNTRY
+
+CURRENCY
+
+Sep. 28
+
+Sep. 29
+
+Sep. 30
+
+Oct. 1
+
+Oct. 2
+
+*AUSTRALIA
+
+DOLLAR
+
+0.7020
+
+0.6979
+
+0.6952
+
+0.6911
+
+0.6953
+
+BRAZIL
+
+REAL
+
+5.2198
+
+5.2323
+
+5.1818
+
+5.2329
+
+5.2222
+
+CANADA
+
+DOLLAR
+
+1.4169
+
+1.4189
+
+1.4210
+
+1.4253
+
+1.4253
+
+CHINA, P.R.
+
+YUAN
+
+6.7103
+
+6.7030
+
+6.7045
+
+6.7038
+
+6.7038
+
+DENMARK
+
+KRONE
+
+6.5768
+
+6.5935
+
+6.5888
+
+6.6553
+
+6.6574
+
+*EMU MEMBERS
+
+EURO
+
+1.1367
+
+1.1336
+
+1.1345
+
+1.1232
+
+1.1259
+
+HONG KONG
+
+DOLLAR
+
+7.8447
+
+7.8463
+
+7.8467
+
+7.8453
+
+7.8470
+
+INDIA
+
+RUPEE
+
+95.9800
+
+95.9800
+
+95.8300
+
+96.3200
+
+96.3100
+
+JAPAN
+
+YEN
+
+157.4400
+
+157.5000
+
+157.2500
+
+157.6300
+
+157.8100
+
+MALAYSIA
+
+RINGGIT
+
+4.0805
+
+4.0798
+
+4.0775
+
+4.0820
+
+4.0810
+
+MEXICO
+
+PESO
+
+17.8439
+
+18.0534
+
+18.0609
+
+18.4001
+
+18.1920
+
+*NEW ZEALAND
+
+DOLLAR
+
+0.5668
+
+0.5635
+
+0.5640
+
+0.5600
+
+0.5612
+
+NORWAY
+
+KRONE
+
+9.5258
+
+9.6072
+
+9.6048
+
+9.6386
+
+9.6386
+
+SINGAPORE
+
+DOLLAR
+
+1.2781
+
+1.2786
+
+1.2772
+
+1.2816
+
+1.2787
+
+SOUTH AFRICA
+
+RAND
+
+16.4282
+
+16.4299
+
+16.4228
+
+16.7097
+
+16.6685
+
+SOUTH KOREA
+
+WON
+
+1359.7800
+
+1355.4000
+
+1355.9100
+
+1364.8300
+
+1345.7500
+
+SRI LANKA
+
+RUPEE
+
+330.3600
+
+330.7500
+
+330.7300
+
+330.5500
+
+330.5500
+
+SWEDEN
+
+KRONA
+
+9.9612
+
+10.0097
+
+9.9969
+
+10.0664
+
+10.0688
+
+SWITZERLAND
+
+FRANC
+
+0.8322
+
+0.8347
+
+0.8348
+
+0.8314
+
+0.8293
+
+TAIWAN
+
+DOLLAR
+
+31.8200
+
+31.9000
+
+31.8500
+
+32.0100
+
+32.0100
+
+THAILAND
+
+BAHT
+
+33.6100
+
+33.5700
+
+33.6000
+
+33.6900
+
+33.5800
+
+*UNITED KINGDOM
+
+POUND
+
+1.3257
+
+1.3212
+
+1.3267
+
+1.3196
+
+1.3234
+
+VENEZUELA
+
+BOLIVAR
+
+854.8633
+
+855.7429
+
+856.9152
+
+858.0249
+
+864.3948
+
+Memo:
+
+UNITED STATES
+
+DOLLAR
+
+1) BROAD
+
+JAN06=100
+
+120.6958
+
+121.0296
+
+120.9693
+
+121.7882
+
+121.3848
+
+2) AFE
+
+JAN06=100
+
+114.1681
+
+114.4364
+
+114.3837
+
+115.0598
+
+114.8831
+
+3) EME
+
+JAN06=100
+
+129.0379
+
+129.4469
+
+129.3778
+
+130.3614
+
+129.7052
+
+* U.S. dollars per currency unit.
+
+ND = No data for this date.
+
+Please visit the Currency Weights page (http://www.federalreserve.gov/releases/H10/Weights) for current weights and country composition of the Broad Index.
+
+1) A weighted average of the foreign exchange value of the U.S. dollar against the currencies of a broad group of major U.S. trading partners.
+
+2) A weighted average of the foreign exchange value of the U.S. dollar against a subset of the broad index currencies that are advanced foreign economies.
+
+3) A weighted average of the foreign exchange value of the U.S. dollar against a subset of the broad index currencies that are emerging market economies.
+
+Back to Top
+
+Last Update: October 05, 2026
+
+Back to Top

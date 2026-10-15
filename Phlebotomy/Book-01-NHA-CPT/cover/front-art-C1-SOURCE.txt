@@ -1,0 +1,12 @@
+front-art-C1.jpg — concept C1 (crimson/teal photo hero)
+Source:       Pexels photo 8460346, "Person holding a blood sample in a test tube"
+Page:         https://www.pexels.com/photo/person-holding-a-blood-sample-in-a-test-tube-8460346/
+File URL:     https://images.pexels.com/photos/8460346/pexels-photo-8460346.jpeg (original, 4000 x 6000 px)
+Photographer: Los Muertos Crew (https://www.pexels.com/@cristian-rojas/)
+License:      Pexels License (https://www.pexels.com/license/): free for commercial use,
+              modification allowed, attribution not required. Real photograph (not AI).
+Fetched:      2026-10-10
+Checks (full-size zooms, 2026-10-10): no readable text, logo or maker mark on the held
+  lavender-cap tube or on the blurred rack (green/red/gold/light-blue caps); no face
+  (torso in navy scrubs, cropped at the shoulder); gloved hands only. Not modified
+  except crop/scale; text is composited live by compose_cover_v2.py.

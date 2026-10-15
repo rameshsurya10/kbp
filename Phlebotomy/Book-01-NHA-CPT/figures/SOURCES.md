@@ -1,5 +1,8 @@
 # Figure sources
 
+> **Figure renumbering 2026-10-10 (Task 15 review):** figures were renumbered F1–F14 by order of first appearance. Old → new: F11→F1, F3→F2, F4→F3, F8→F4, F12→F5, F9→F6, F10→F7, F13→F8, F2→F9, F1→F10, F7→F11, F6→F12, F5→F13, F14→F14. File names (f01-…svg etc.) were NOT renamed. Ledgers in sme/, CONVENTIONS.md and SME-PUNCHLIST.md written before this date use the OLD numbers.
+
+
 Every figure file used anywhere in `manuscript/*.md` must have exactly one row
 here, keyed by filename. `qa/fig_credit_check.py` checks this table
 mechanically. A figure used in the manuscript but not listed here fails the
@@ -25,7 +28,7 @@ An original row's `book` reads `original`, `url` reads `n/a`, `license` reads
 equals its design (placed) width in points, recorded in
 `figures/design-widths.json`. The manuscript `{width=}` must equal that value
 (`qa/fig_width_check.py`). so every font-size in the file is
-the printed size; the generator refuses any label under 7 pt. F11 is built by
+the printed size; the generator refuses any label under 7 pt. F1 is built by
 `figures/servier/build_f11.py` from two per-shape Servier extractions kept in
 `figures/servier/originals/`; label endpoints are proven by the crosshair crops
 in `figures/servier/proofs/`. The Servier license was re-read on the Servier
@@ -33,29 +36,29 @@ site (CC BY 4.0) on 2026-10-08; the decks were downloaded the same day.
 
 | file | book | figure number | url | license | modified |
 |---|---|---|---|---|---|
-| f01-order-of-draw.svg | original | F1 order of draw (6 steps + variations box) | n/a | author, all rights reserved | no |
-| f02-tube-guide.svg | original | F2 tube guide table | n/a | author, all rights reserved | no |
-| f03-antecubital-veins.svg | original | F3 antecubital veins, H and M patterns | n/a | author, all rights reserved | no |
-| f04-dorsal-hand-veins.svg | original | F4 dorsal hand veins with wrist no-draw zones | n/a | author, all rights reserved | no |
-| f05-heel-stick-zones.svg | original | F5 infant heel-stick safe zones | n/a | author, all rights reserved | no |
-| f06-finger-stick.svg | original | F6 finger-stick site and cut direction | n/a | author, all rights reserved | no |
-| f07-bevel-angle.svg | original | F7 bevel up and insertion angle | n/a | author, all rights reserved | no |
-| f08-centrifuged-tubes.svg | original | F8 spun anticoagulant tube vs gel serum tube | n/a | author, all rights reserved | no |
-| f09-chain-of-infection.svg | original | F9 chain of infection | n/a | author, all rights reserved | no |
-| f10-ppe-sequence.svg | original | F10 PPE donning and doffing (CDC sequence, paraphrased) | n/a | author, all rights reserved | no |
-| f11-capillary-bed-vein-valve.png | Servier Medical Art | F11. Veins deck, slide "Capillaries (1)", shape "Group 3" (300 dpi) beside slide "Veins (2)", shapes "Group 94" and "Group 139" (400 dpi) | https://smart.servier.com/wp-content/uploads/2016/10/SMART-Veins.pptx | CC BY 4.0 | yes (each panel extracted from the deck by per-object extraction (tools/figtools), no slide chrome, not cropped or masked; both panels downscaled to a common height and placed side by side; author added 2 panel titles, a "toward the heart" arrow and 5 labels (arteriole, capillaries, venule, open valve, closed valve), each endpoint proven by crosshair crop; Servier's own flow arrows kept) |
-| f12-hemostasis.svg | original | F12 hemostasis: 4 stages (vascular, platelet, coagulation, fibrinolysis) | n/a | author, all rights reserved | no |
-| f13-needle-gauge.svg | original | F13 needle gauge vs outer diameter | n/a | author, all rights reserved | no |
-| f14-blood-culture-bottles.svg | original | F14 blood-culture bottle sequence | n/a | author, all rights reserved | no |
+| f01-order-of-draw.svg | original | F10 order of draw (6 steps + variations box) [printed in Ch5] | n/a | author, all rights reserved | no |
+| f02-tube-guide.svg | original | F9 tube guide table [printed in Ch5] | n/a | author, all rights reserved | no |
+| f03-antecubital-veins.svg | original | F2 antecubital veins, H and M patterns [printed in Ch2] | n/a | author, all rights reserved | no |
+| f04-dorsal-hand-veins.svg | original | F3 dorsal hand veins with wrist no-draw zones [printed in Ch2] | n/a | author, all rights reserved | no |
+| f05-heel-stick-zones.svg | original | F13 infant heel-stick safe zones [printed in Ch6] | n/a | author, all rights reserved | no |
+| f06-finger-stick.svg | original | F12 finger-stick site and cut direction [printed in Ch6] | n/a | author, all rights reserved | no |
+| f07-bevel-angle.svg | original | F11 bevel up and insertion angle [printed in Ch6] | n/a | author, all rights reserved | no |
+| f08-centrifuged-tubes.svg | original | F4 spun anticoagulant tube vs gel serum tube [printed in Ch2] | n/a | author, all rights reserved | no |
+| f09-chain-of-infection.svg | original | F6 chain of infection [printed in Ch3] | n/a | author, all rights reserved | no |
+| f10-ppe-sequence.svg | original | F7 PPE donning and doffing (CDC sequence, paraphrased) [printed in Ch3] | n/a | author, all rights reserved | no |
+| f11-capillary-bed-vein-valve.png | Servier Medical Art | F1. Veins deck, slide "Capillaries (1)", shape "Group 3" (300 dpi) beside slide "Veins (2)", shapes "Group 94" and "Group 139" (400 dpi) [printed in Ch2] | https://smart.servier.com/wp-content/uploads/2016/10/SMART-Veins.pptx | CC BY 4.0 | yes (each panel extracted from the deck by per-object extraction (tools/figtools), no slide chrome, not cropped or masked; both panels downscaled to a common height and placed side by side; author added 2 panel titles, a "toward the heart" arrow and 5 labels (arteriole, capillaries, venule, open valve, closed valve), each endpoint proven by crosshair crop; Servier's own flow arrows kept) |
+| f12-hemostasis.svg | original | F5 hemostasis: 4 stages (vascular, platelet, coagulation, fibrinolysis) [printed in Ch2] | n/a | author, all rights reserved | no |
+| f13-needle-gauge.svg | original | F8 needle gauge vs outer diameter [printed in Ch5] | n/a | author, all rights reserved | no |
+| f14-blood-culture-bottles.svg | original | F14 blood-culture bottle sequence [printed in Ch7] | n/a | author, all rights reserved | no |
 
 Servier attribution sentence for the back matter, verbatim: "Image(s) provided
 by Servier Medical Art (https://smart.servier.com), licensed under CC BY 4.0
 (https://creativecommons.org/licenses/by/4.0/)."
 
-**Servier search for F3 (spec section 7).** All 34 slides of the Veins deck
+**Servier search for F2 (spec section 7).** All 34 slides of the Veins deck
 were rendered and viewed on 2026-10-08. The only upper-limb vein art is the
 whole-body "Venous circulation" figure, which is far too small to show the
-antecubital veins. F3 is therefore an original drawing. The Arteries-physiology
+antecubital veins. F2 is therefore an original drawing. The Arteries-physiology
 deck has no arm-vein art either.
 
 ---
@@ -80,7 +83,7 @@ artwork or wording. All sources fetched 2026-10-08.
 | S8 | Akron Children's Hospital laboratory, Blood Culture test page | https://www.akronchildrens.org/lab_tests/Blood-Culture.html |
 | S9 | ACL Laboratories, Blood Culture Preparation (08/2023) | https://referencemanual.aclab.com/wp-content/uploads/2023/08/BloodCulturePreparation823.pdf |
 | S10 | Brant Community Healthcare System (Ontario), Blood Culture | https://www.bchsys.org/lab-testing-info/a-z-services-microbiology/b/blood-culture/ |
-| S11 | Blood-culture bottle maker's needle-and-syringe collection poster, 2026 (fact check only) | https://www.biomerieux.com/content/dam/biomerieux-com/product-education-hub/bact-alert/new-pdf-n-s/Poster_Blood_Culture_Collection_NEEDLE_SYRINGE_Color_GLB_2026.pdf.coredownload.pdf |
+| S11 | Blood-culture bottle maker's needle-and-syringe collection poster, 2026 (fact check only; refcache `bottle_maker_syringe_poster_2026.txt`) | https://www.biomerieux.com/content/dam/biomerieux-com/product-education-hub/bact-alert/new-pdf-n-s/Poster_Blood_Culture_Collection_NEEDLE_SYRINGE_Color_GLB_2026.pdf.coredownload.pdf |
 | S12 | West Virginia DHHR Office of Laboratory Services, Newborn Specimen Collection Procedure | https://dhhr.wv.gov/ols/labs/Documents/NBS/Newborn%20Specimen%20Collection%20Procedure.pdf |
 | S13 | Newborn Screening Ontario, Heel Stick Method | https://submitterhub.newbornscreening.on.ca/dried-blood-spot/collection-procedure/heel-stick-method/ |
 | S14 | Minnesota Department of Health, newborn blood specimen procedure | https://www.health.state.mn.us/people/newbornscreening/providers/bloodspecimenprocedure.pdf |
@@ -88,11 +91,11 @@ artwork or wording. All sources fetched 2026-10-08.
 | S16 | StatPearls, Physiology, Hemostasis (NBK545263; refcache `statpearls_hemostasis.txt`) | https://www.ncbi.nlm.nih.gov/books/NBK545263/ |
 | S17 | CDC, Sequence for Putting On / How to Safely Remove PPE (CS250672-E; refcache `cdc_ppe_sequence.txt`) | https://www.cdc.gov/infection-control/media/pdfs/Toolkits-PPE-Sequence-P.pdf |
 | S18 | CDC, Principles of Epidemiology, Lesson 1 Section 10 (chain of infection) | https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson1/section10.html |
-| S19 | Wikipedia, Birmingham gauge (hypodermic needle table) | https://en.wikipedia.org/wiki/Birmingham_gauge |
+| S19 | Darwin Microfluidics, Syringe Needle Gauge Table (outer diameters in mm and inches; replaces a Wikipedia table, Task 14 fix) | https://blog.darwin-microfluidics.com/syringe-needle-gauge-table/ |
 | S20 | Caltech, needle gauge chart | https://leech.caltech.edu/cntl/?p=303 |
 | S21 | Wikipedia, Dorsal venous network of hand | https://en.wikipedia.org/wiki/Dorsal_venous_network_of_hand |
 | S22 | Cubital fossa superficial vein patterns (PMC open-access study) | https://pmc.ncbi.nlm.nih.gov/articles/PMC9256478 |
-| S23 | American Society of Hematology, Blood Basics | https://www.hematology.org/education/patients/blood-basics |
+| S23 | American Society of Hematology, Blood Basics (refcache `ash_blood_basics.txt`) | https://www.hematology.org/education/patients/blood-basics |
 | S24 | LibreTexts (JMU A&P), 14.1A Components of Blood | https://med.libretexts.org/Courses/James_Madison_University/A_and_P_for_STEM_Educators/14%3A_Cardiovascular_System_-_Blood/14.01%3A_Overview_of_Blood/14.1A%3A_Components_of_Blood |
 | S25 | LibreTexts (JMU A&P), 14.5A Overview of Hemostasis and 14.5G Fibrinolysis | https://med.libretexts.org/Courses/James_Madison_University/A_and_P_for_STEM_Educators/14%3A_Cardiovascular_System_-_Blood/14.05%3A_Hemostasis/14.5G%3A_Fibrinolysis |
 | S26 | Conway Medical Center, LAB-SPC-04.02 Order of Draw for Blood Collections | https://www.conwaymedicalcenter.com/wp-content/uploads/2018/09/LAB04.02.pdf |
@@ -104,51 +107,51 @@ conflict; the figure prints a hedge (see Conflicts).
 
 | fact (as printed) | figure | sources | agree | hedge printed |
 |---|---|---|---|---|
-| Order: blood culture, light blue citrate, serum (red/gold), green heparin, lavender/pink EDTA, gray fluoride/oxalate | F1, F2 | S2, S3, S1 (Table 2.3), S6, S7, S5 | Y (core sequence) | "commonly published by U.S. clinical laboratories, based on CLSI guidance. Always follow your facility's procedure." |
-| Red vs gold within the serum step | F1 | S1, S7 (red first); S5, S26 (gold first); S3, S4 (same step) | C1 | "Whether red or gold goes first differs by facility." |
-| Yellow ACD placement | F1 | S2, S3, S5 (after gray); S1, S7 (before gray) | C2 | variations box states the disagreement |
-| Royal blue goes with its additive group (none: serum; EDTA: lavender) | F1, F2 | S3 (both groups), S5 (EDTA royal blue with EDTA tubes) | Y | "draw it with the group that matches its additive" |
-| Discard tube when a winged set is used and citrate is the first tube; need not be full | F1 | S2, S4 | Y (S3 and S1 add other discard cases, not printed) | none needed |
-| Inversions: citrate 3-4, red plastic 5 (glass none), gold 5, heparin 8-10, EDTA 8-10, gray 8-10 | F2 | S4, S5, S26 | C3 (other labs: one count for all tubes) | footnote: other guides use 6-8 or 8-10 for every tube; follow the tube maker and facility |
-| Culture bottles: mix gently as the bottle maker directs (no count printed) | F2 | S5 gives 8-10 for bottles; S4's 8-10 is for SPS **tubes**, not bottles. Single source for a bottle count, so the number was dropped (fix round 1, ruling: single-source facts hedged or dropped) | single source | cell reads "Mix gently as the bottle maker directs" |
-| Additives and actions (citrate and EDTA bind calcium; heparin blocks thrombin; fluoride stops glycolysis; clot activator; gel separates) | F1, F2, F8 | S1 (Table 2.3), S3, S5 | Y | none |
-| Tests per tube (PT/INR, aPTT, D-dimer, fibrinogen; chemistry, lipid, hepatitis/HIV serology; STAT chemistry, ammonia on ice; sodium heparin for lithium; CBC, HbA1c, ESR; pink blood bank; glucose, lactate, blood alcohol on gray; red for toxicology) | F2 | S2 (all lists), S1 (lithium, chemistry), S5 (toxicology, blood bank) | Y | "examples" in the column head |
-| Light blue filled to its fill line (full draw) | F1 | S1 (Table 2.3 "requires full draw"), S2 (vacuum fully exhausted) | Y | none (9:1 ratio not printed in figures) |
-| Blood culture bottles drawn before other tubes | F1, F14 | S2, S3, S1, S6, S7 | Y (S10 differs, see C5) | none |
-| Winged set or holder: aerobic bottle first, then anaerobic | F14 | S9, S10 | Y | none |
+| Order: blood culture, light blue citrate, serum (red/gold), green heparin, lavender/pink EDTA, gray fluoride/oxalate | F10, F9 | S2, S3, S1 (Table 2.3), S6, S7, S5 | Y (core sequence) | "commonly published by U.S. clinical laboratories, based on CLSI guidance. Always follow your facility's procedure." |
+| Red vs gold within the serum step | F10 | S1, S7 (red first); S5, S26 (gold first); S3, S4 (same step) | C1 | "Whether red or gold goes first differs by facility." |
+| Yellow ACD placement | F10 | S2, S3, S5 (after gray); S1, S7 (before gray) | C2 | variations box states the disagreement |
+| Royal blue goes with its additive group (serum version, no anticoagulant: serum step; EDTA: lavender). F10 wording changed 2026-10-10 from "No additive" because MLabs Group 6 lists the serum royal blue with clot activator (SME row 1) | F10, F9 | S3 (both groups), S5 (EDTA royal blue with EDTA tubes) | Y | "draw it with the group that matches its additive" |
+| Discard tube when a winged set is used and citrate is the first tube; need not be full | F10 | S2, S4 | Y (S3 and S1 add other discard cases, not printed) | none needed |
+| Inversions: citrate 3-4, red plastic 5 (glass none), gold 5, heparin 8-10, EDTA 8-10, gray 8-10 | F9 | S4, S5, S26 | C3 (other labs: one count for all tubes) | footnote: other guides use 6-8 or 8-10 for every tube; follow the tube maker and facility |
+| Culture bottles: mix gently as the bottle maker directs (no count printed) | F9 | S5 gives 8-10 for bottles; S4's 8-10 is for SPS **tubes**, not bottles. Single source for a bottle count, so the number was dropped (fix round 1, ruling: single-source facts hedged or dropped) | single source | cell reads "Mix gently as the bottle maker directs" |
+| Additives and actions (citrate and EDTA bind calcium; heparin blocks thrombin; fluoride stops glycolysis; clot activator; gel separates) | F10, F9, F4 | S1 (Table 2.3), S3, S5 | Y | none |
+| Tests per tube (PT/INR, aPTT, D-dimer, fibrinogen; chemistry, lipid, hepatitis/HIV serology; STAT chemistry, ammonia on ice; sodium heparin for lithium; CBC, HbA1c, ESR; pink blood bank; glucose, lactate, blood alcohol on gray; red for toxicology) | F9 | S2 (all lists), S1 (lithium, chemistry), S5 (toxicology, blood bank) | Y | "examples" in the column head |
+| Light blue filled to its fill line (full draw) | F10 | S1 (Table 2.3 "requires full draw"), S2 (vacuum fully exhausted) | Y | none (9:1 ratio not printed in figures) |
+| Blood culture bottles drawn before other tubes | F10, F14 | S2, S3, S1, S6, S7 | Y (S10 differs, see C5) | none |
+| Winged set or holder: aerobic bottle first, then anaerobic; reason: air in winged-set tubing goes into the first bottle | F14 | S9, S10 (order); S10, Royal United Hospitals Bath (refcache `ruh_bath_blood_cultures.txt`), S11 (no air into the anaerobic bottle) for the reason | Y (re-checked 2026-10-10, SME row 60) | none |
 | Syringe: anaerobic first; short draw: aerobic first | F14 | S8, S11 (anaerobic first); S10 (aerobic first); S8, S11 (short draw aerobic) | C4 | "Published procedures differ on the syringe order: follow your facility's procedure." and "Some laboratories fill the aerobic bottle first" |
-| Antecubital ranking (H pattern; "more common" removed from the title, fix round 1): median cubital 1st, cephalic 2nd, basilic last (artery and nerve nearby) | F3 | S6, S7, S15, S1 (section 2.2.3) | Y | "palpate before choosing, and follow your facility's procedure" |
-| H and M pattern anatomy (median cubital cephalic-to-basilic; median vein splitting into median cephalic and median basilic) | F3 | S22, S6 | Y | none |
-| M pattern: median basilic "last choice" | F3 | inferred from basilic risk (S1, S7, S15); no free authoritative source ranks the M branches | single-source inference | no numeric rank printed for the M pattern; SME check |
-| Dorsal metacarpal veins join the dorsal venous network, draining to cephalic (thumb side) and basilic (little-finger side) | F4 | S21, S7 (dorsal hand veins acceptable) | Y | none |
-| Hand veins are an alternative; do not draw from the palm side of the wrist or from the thumb side of the wrist up to mid-forearm (nerve risk) | F4 | S6 ("palmar surface of the wrist and the lateral wrist above the thumb to the mid-forearm"), S7 (wrist veins avoided) | Y | none |
-| Small veins: winged set often used | F4, F13 | S1 (Table 3.1 23 G winged set for small veins) , S6 (hand veins alternative) | Y | none |
-| Heel safe zones: medial and lateral plantar heel, bounded by lines from the middle of the big toe and from between the 4th and 5th toes; avoid arch, center, back curve | F5 | S6 (lines and zones), S12 (medial/lateral plantar, not the arch), S13 (avoid arch/central), S1 (posterior heel avoided) | Y | none |
-| Heel puncture depth no more than 2.0 mm | F5 | S12, S13, S14 (2.0 mm); S1 (2.4 mm) | C7 | none in figure (prints the U.S. 2.0 mm) |
-| Wipe away the first drop | F5, F6 | S1 (7.2.2), S6, S12, S13 | Y | none |
-| Finger: middle or ring; avoid thumb, index (calluses), little (thin tissue) | F6 | S1 (Table 7.1), S6 (middle or ring, never thumb) | Y | none |
-| Cut across (perpendicular to) the print lines; parallel cut lets blood run | F6 | S1 (Table 7.1), S6 | Y | none |
-| Site: palm side of the fingertip, not the tip or the side edge | F6 | S6 ("palmar surface of the distal phalanx ... avoid the side or tip"); S1 ("side of the ball of the finger") | C8 | none (prints S6) |
-| Bevel up, 15 to 30 degrees; thumb anchors below the site | F7 | S6, S7, S15 (15-30); S1 ("30 degrees or less", thumb below) | Y (S1 wording differs) | note quotes WHO's "30 degrees or less" |
-| Plasma about 55%, red cells about 45%, white cells and platelets under 1% (buffy coat) | F8 | S23, S24 | Y | "about" |
-| Serum: fluid after clotting, fibrinogen used in the clot; plasma keeps fibrinogen; gel separates serum from cells | F8 | S1 (Table 2.3), S25 (fibrin from fibrinogen), S3 | Y | none |
-| Chain of infection links: agent, reservoir, portal of exit, mode of transmission, portal of entry, susceptible host | F9 | S18 | single source (standard CDC model) | none |
-| PPE on: gown, mask/respirator, goggles/face shield, gloves. Off (example 1): gloves, goggles/face shield, gown, mask/respirator (respirator after leaving the room), hand hygiene; gown and gloves together is CDC example 2 | F10 | S17 | single source (spec names CDC) | "Follow your facility's procedure." |
-| Hemostasis, phlebotomy-textbook model (controller ruling, fix round 1): 1 vascular phase, 2 platelet phase, 3 coagulation phase ending in a fibrin clot, 4 fibrinolysis by plasmin after healing | F12 | controller ruling (standard phlebotomy-textbook model); S25 (vascular spasm, platelet plug, coagulation as three stages, fibrinolysis by plasmin in a separate section); S16 (same events, but counts constriction, plug, cascade, fibrin plug as its four and dissolution after) | C11 (stage grouping) | "Some physiology sources group or split these stages differently." |
-| Gauge outer diameters: 16 G 1.65, 18 G 1.27, 21 G 0.82, 22 G 0.72, 23 G 0.64, 25 G 0.51 mm | F13 | S19, S20 | Y | "nominal outer sizes" |
-| Gauge uses: 16-18 donation; 21 adult; 22 adult and smaller veins; 23 winged set for small/fragile veins, children, older adults; 25 usually avoided (hemolysis) | F13 | S1 (Table 3.1; 16 G donation section 4; avoid 25 G or more, paediatric chapter) | single source for the 25 G line | "Read the gauge printed on the package; do not rely on hub or cap color." (no color code printed) |
+| Antecubital ranking (H pattern; "more common" removed from the title, fix round 1): median cubital 1st, cephalic 2nd, basilic last (artery and nerve nearby) | F2 | S6, S7, S15, S1 (section 2.2.3) | Y | "palpate before choosing, and follow your facility's procedure" |
+| H and M pattern anatomy (median cubital cephalic-to-basilic; median vein splitting into median cephalic and median basilic) | F2 | S22, S6 | Y | none |
+| M pattern: median basilic "last choice" | F2 | inferred from basilic risk (S1, S7, S15); no free authoritative source ranks the M branches | single-source inference | no numeric rank printed for the M pattern; SME check |
+| Dorsal metacarpal veins join the dorsal venous network, draining to cephalic (thumb side) and basilic (little-finger side) | F3 | S21, S7 (dorsal hand veins acceptable) | Y | none |
+| Hand veins are an alternative; do not draw from the palm side of the wrist or from the thumb side of the wrist up to mid-forearm (nerve risk) | F3 | S6 ("palmar surface of the wrist and the lateral wrist above the thumb to the mid-forearm"), S7 (wrist veins avoided) | Y | none |
+| Small veins: winged set often used | F3, F8 | S1 (Table 3.1 23 G winged set for small veins) , S6 (hand veins alternative) | Y | none |
+| Heel safe zones: medial and lateral plantar heel, bounded by lines from the middle of the big toe and from between the 4th and 5th toes; avoid arch, center, back curve | F13 | S6 (lines and zones), S12 (medial/lateral plantar, not the arch), S13 (avoid arch/central), S1 (posterior heel avoided) | Y | none |
+| Heel puncture depth no more than 2.0 mm | F13 | S12, S13, S14 (2.0 mm); S1 (2.4 mm) | C7 | none in figure (prints the U.S. 2.0 mm) |
+| Wipe away the first drop | F13, F12 | S1 (7.2.2), S6, S12, S13 | Y | none |
+| Finger: middle or ring; avoid thumb, index (calluses), little (thin tissue) | F12 | S1 (Table 7.1), S6 (middle or ring, never thumb) | Y | none |
+| Cut across (perpendicular to) the print lines; parallel cut lets blood run | F12 | S1 (Table 7.1), S6 | Y | none |
+| Site: palm side of the fingertip, not the tip or the side edge | F12 | S6 ("palmar surface of the distal phalanx ... avoid the side or tip"); S1 ("side of the ball of the finger") | C8 | none (prints S6) |
+| Bevel up, 15 to 30 degrees; thumb anchors below the site | F11 | S6, S7, S15 (15-30); S1 ("30 degrees or less", thumb below) | Y (S1 wording differs) | note quotes WHO's "30 degrees or less" |
+| Plasma about 55%, red cells about 45%, white cells and platelets under 1% (buffy coat) | F4 | S23, S24 | Y | "about" |
+| Serum: fluid after clotting, fibrinogen used in the clot; plasma keeps fibrinogen; gel separates serum from cells | F4 | S1 (Table 2.3), S25 (fibrin from fibrinogen), S3 | Y | none |
+| Chain of infection links: agent, reservoir, portal of exit, mode of transmission, portal of entry, susceptible host | F6 | S18 | single source (standard CDC model) | none |
+| PPE on: gown, mask/respirator, goggles/face shield, gloves. Off (example 1): gloves, goggles/face shield, gown, mask/respirator (respirator after leaving the room), hand hygiene; gown and gloves together is CDC example 2 | F7 | S17 | single source (spec names CDC) | "Follow your facility's procedure." |
+| Hemostasis, phlebotomy-textbook model (controller ruling, fix round 1): 1 vascular phase, 2 platelet phase, 3 coagulation phase ending in a fibrin clot, 4 fibrinolysis by plasmin after healing | F5 | controller ruling (standard phlebotomy-textbook model); S25 (vascular spasm, platelet plug, coagulation as three stages, fibrinolysis by plasmin in a separate section); S16 (same events, but counts constriction, plug, cascade, fibrin plug as its four and dissolution after) | C11 (stage grouping) | "Some physiology sources group or split these stages differently." |
+| Gauge outer diameters: 16 G 1.65, 18 G 1.27, 21 G 0.82, 22 G 0.72, 23 G 0.64, 25 G 0.51 mm | F8 | S19, S20 | Y | "nominal outer sizes" |
+| Gauge uses: 16-18 donation; 21 adult; 22 adult and smaller veins; 23 winged set for small/fragile veins, children, older adults; 25 usually avoided (hemolysis) | F8 | S1 (Table 3.1; 16 G donation section 4; avoid 25 G or more, paediatric chapter) | single source for the 25 G line | "Read the gauge printed on the package; do not rely on hub or cap color." (no color code printed) |
 
 ### Conflicts found (flag for SME)
 
 - **C1 Red vs gold.** WHO 2010 and Akron Children's put the plain red tube before the gold gel tube. Quest and Conway Medical Center put gold before red. Michigan MLabs and the tube maker's sheet treat them as one step. Figure prints "same step; order differs by facility".
 - **C2 Yellow ACD.** VCU, Michigan MLabs and Quest place it after gray (last). WHO 2010 and Akron Children's place it just before gray.
 - **C3 Inversions.** The tube maker's sheet, Quest and Conway give per-tube counts (3-4 / 5 / 8-10). VCU says 8-10 for every tube. Michigan MLabs and Nationwide Children's say 6-8 for every tube. Akron Children's says 5-10. WHO says "as specified by the local laboratory". ARUP coagulation sheet says 5-6 for citrate.
-- **C4 Blood-culture bottles with a syringe.** Akron Children's and the bottle maker's poster: anaerobic first (aerobic first only if the draw is short). Brant Community Healthcare (Ontario): aerobic first for every method.
-- **C5 Culture bottles vs other tubes with a tube holder.** Brant Community Healthcare says to collect the other tubes first and the culture bottles after. Every U.S. source and WHO put culture bottles first. Not printed.
-- **C6 Discard tube scope.** VCU and the tube maker's sheet: discard only when a winged set is used and citrate is first. Michigan MLabs: discard before any coagulation-only draw. WHO 2010: a non-additive tube first if tissue-fluid contamination is a concern. F1 prints the winged-set rule only.
-- **C7 Heel depth.** U.S. state newborn-screening programs and Ontario: 2.0 mm. WHO 2010: 2.4 mm. F5 prints 2.0 mm.
-- **C8 Finger site.** Nationwide Children's: palm side of the fingertip, avoid the side and tip. WHO 2010: "side of the ball of the finger". F6 prints the Nationwide Children's wording.
-- **C9 Capillary order (not in a figure; for Chapter 6).** Nationwide Children's: EDTA first, then blood gas and ionized calcium, then chemistry, blood bank, plain red. WHO 2010: hematology, then chemistry, then blood bank. Where blood gases fall in the capillary order is not settled by these two sources; verify before printing.
-- **C10 Tourniquet (not in a figure).** WHO 2010: 4-5 finger widths above the site, off before 2 minutes. Nationwide Children's: no longer than 1 minute.
-- **C11 Hemostasis stage grouping.** Phlebotomy texts count four stages ending in fibrinolysis (controller ruling). LibreTexts (S25) lists three stages and covers fibrinolysis separately. StatPearls (S16) counts constriction, plug, cascade and fibrin plug as its four, with dissolution after. Controller ruling: the book uses the phlebotomy model; F12 prints a one-line note that some sources group the stages differently.
-- **F13 25 G line (review m8).** WHO 2010 section 6 says avoid 25 G or more, while its Fig 6.1 says 23 or 25 G is usual for paediatric draws. The wording "Usually avoided for blood: hemolysis risk" is kept to match the Ch2 controller ruling on needle gauge; SME row 14.
+- **C4 Blood-culture bottles with a syringe.** Akron Children's and the bottle maker's poster: anaerobic first (aerobic first only if the draw is short; the poster adds that the order is otherwise flexible provided no air enters the anaerobic bottle). Brant Community Healthcare (Ontario): aerobic first for every method. Printed in F14 and Chapter 7 as a disagreement with "follow your facility's procedure".
+- **C5 Culture bottles vs other tubes with a tube holder.** Brant Community Healthcare says to collect the other tubes first and the culture bottles after. Every U.S. source and WHO put culture bottles first. Printed as a hedge in Chapter 7 ("one Ontario hospital fills the other tubes first when a tube holder is used, so follow your facility's procedure"); F10 and F14 show the U.S. order.
+- **C6 Discard tube scope.** VCU and the tube maker's sheet: discard only when a winged set is used and citrate is first. Michigan MLabs: discard before any coagulation-only draw. WHO 2010: a non-additive tube first if tissue-fluid contamination is a concern. F10 prints the winged-set rule only.
+- **C7 Heel depth.** U.S. state newborn-screening programs and Ontario: 2.0 mm. WHO 2010: 2.4 mm. F13 prints 2.0 mm.
+- **C8 Finger site.** Nationwide Children's: palm side of the fingertip, avoid the side and tip. WHO 2010: "side of the ball of the finger". F12 prints the Nationwide Children's wording.
+- **C9 Capillary order (not in a figure; for Chapter 6).** Nationwide Children's: EDTA first, then blood gas and ionized calcium, then chemistry, blood bank, plain red. WHO 2010: hematology, then chemistry, then blood bank. Where blood gases fall in the capillary order is not settled by these two sources. Chapter 6 prints the hedge "Where capillary blood gases fall in this order varies between laboratories" and cites Nationwide Children's for the after-EDTA placement.
+- **C10 Tourniquet (not in a figure).** WHO 2010: 4-5 finger widths above the site, off before 2 minutes. Nationwide Children's: no longer than 1 minute. Chapters 2, 4 and 6 print the controller-ruling hedge (about 1 minute, a common U.S. laboratory limit; WHO allows up to 2 minutes; follow your facility).
+- **C11 Hemostasis stage grouping.** Phlebotomy texts count four stages ending in fibrinolysis (controller ruling). LibreTexts (S25) lists three stages and covers fibrinolysis separately. StatPearls (S16) counts constriction, plug, cascade and fibrin plug as its four, with dissolution after. Controller ruling: the book uses the phlebotomy model; F5 prints a one-line note that some sources group the stages differently.
+- **F8 25 G line (review m8).** WHO 2010 section 6 says avoid 25 G or more, while its Fig 6.1 says 23 or 25 G is usual for paediatric draws. The wording "Usually avoided for blood: hemolysis risk" is kept to match the Ch2 controller ruling on needle gauge; SME row 14.

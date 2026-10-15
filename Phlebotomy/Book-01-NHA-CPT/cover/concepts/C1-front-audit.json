@@ -1,0 +1,180 @@
+{
+ "paperback": {
+  "concept": "C1. Crimson/teal photo hero: two-line title, teal band, starburst, gloved hands + tube rack",
+  "canvas_px": [
+   2588,
+   3376
+  ],
+  "trim_px": [
+   2550,
+   3300
+  ],
+  "bleed_px": 38,
+  "min_contrast": 4.84,
+  "min_contrast_at": "title:1",
+  "safe_zone_violations": [],
+  "teas_palette_px_design": {
+   "teas_teal": 0,
+   "teas_teal_top": 0,
+   "teas_orange": 0,
+   "teas_gold": 0
+  },
+  "teas_palette_px_in_photo": {
+   "teas_teal": 0,
+   "teas_teal_top": 0,
+   "teas_orange": 0,
+   "teas_gold": 77
+  },
+  "spelling_unknown": [],
+  "placeholder_hits": [],
+  "all_cover_text_rendered": true,
+  "trademark_rule_hits": [],
+  "px_height_at_150w": {
+   "title:1": 18.0,
+   "title:2": 22.9,
+   "title:band": 6.3,
+   "author": 2.1,
+   "subtitle": 3.8,
+   "badge:number": 7.1,
+   "badge:practice": 2.1,
+   "badge:questions": 2.6
+  },
+  "thumb_title_ok": true,
+  "contrast": [
+   [
+    "title:1",
+    4.84
+   ],
+   [
+    "title:2",
+    7.05
+   ],
+   [
+    "title:band",
+    5.33
+   ],
+   [
+    "author",
+    16.95
+   ],
+   [
+    "subtitle:1",
+    14.99
+   ],
+   [
+    "subtitle:1",
+    15.02
+   ],
+   [
+    "subtitle:2",
+    11.51
+   ],
+   [
+    "subtitle:2",
+    11.51
+   ],
+   [
+    "badge:number",
+    5.7
+   ],
+   [
+    "badge:practice",
+    6.03
+   ],
+   [
+    "badge:questions",
+    6.28
+   ]
+  ],
+  "AUDIT": "ALL PASS"
+ },
+ "ebook": {
+  "concept": "C1. Crimson/teal photo hero: two-line title, teal band, starburst, gloved hands + tube rack",
+  "canvas_px": [
+   1600,
+   2560
+  ],
+  "trim_px": [
+   1600,
+   2560
+  ],
+  "bleed_px": 0,
+  "min_contrast": 4.84,
+  "min_contrast_at": "title:1",
+  "safe_zone_violations": [],
+  "teas_palette_px_design": {
+   "teas_teal": 0,
+   "teas_teal_top": 0,
+   "teas_orange": 0,
+   "teas_gold": 0
+  },
+  "teas_palette_px_in_photo": {
+   "teas_teal": 0,
+   "teas_teal_top": 0,
+   "teas_orange": 0,
+   "teas_gold": 30
+  },
+  "spelling_unknown": [],
+  "placeholder_hits": [],
+  "all_cover_text_rendered": true,
+  "trademark_rule_hits": [],
+  "px_height_at_150w": {
+   "title:1": 18.1,
+   "title:2": 23.1,
+   "title:band": 6.3,
+   "author": 2.1,
+   "subtitle": 3.8,
+   "badge:number": 7.1,
+   "badge:practice": 2.2,
+   "badge:questions": 2.6
+  },
+  "thumb_title_ok": true,
+  "contrast": [
+   [
+    "title:1",
+    4.84
+   ],
+   [
+    "title:2",
+    7.05
+   ],
+   [
+    "title:band",
+    5.25
+   ],
+   [
+    "author",
+    17.11
+   ],
+   [
+    "subtitle:1",
+    15.15
+   ],
+   [
+    "subtitle:1",
+    15.15
+   ],
+   [
+    "subtitle:2",
+    11.61
+   ],
+   [
+    "subtitle:2",
+    11.62
+   ],
+   [
+    "badge:number",
+    5.7
+   ],
+   [
+    "badge:practice",
+    6.03
+   ],
+   [
+    "badge:questions",
+    6.28
+   ]
+  ],
+  "AUDIT": "ALL PASS"
+ }
+}

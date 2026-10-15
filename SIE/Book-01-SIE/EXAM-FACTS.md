@@ -159,3 +159,4 @@ company's study product. Do not use "Smart SIE" anywhere.
 - [ ] Rule 3290 effective date announced? Update the box
 - [ ] IRS 2027 IRA / 401(k) limits published? Decide which tax year the book states
 - [ ] Non-cash comp rules (2310/2320/2341/5110) aligned to $300?
+- [ ] Rule 4210 intraday margin: any FINRA update to the Oct 20, 2027 phase-in, or new guidance? Re-check the dated passage in Ch13 (no item keys on it)

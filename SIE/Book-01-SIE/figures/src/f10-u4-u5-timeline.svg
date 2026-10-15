@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Figure F10: Form U4 and Form U5 filing deadlines, in calendar days. Original illustration by the author (SIE Book 1, figures/build_svgs.py). -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 468 288" width="468pt" height="288pt" font-family="'Liberation Sans', Arial, Helvetica, sans-serif">
+<title>Figure F10: Form U4 and Form U5 filing deadlines, in calendar days.</title>
+<defs><pattern id="hatch" patternUnits="userSpaceOnUse" width="5" height="5"><rect width="5" height="5" fill="#ffffff"/><path d="M0,5 L5,0 M-1,1 L1,-1 M4,6 L6,4" stroke="#4d4d4d" stroke-width="0.9"/></pattern><pattern id="hatchlight" patternUnits="userSpaceOnUse" width="6" height="6"><rect width="6" height="6" fill="#ffffff"/><path d="M0,0 L6,6 M-1,5 L1,7 M5,-1 L7,1" stroke="#8c8c8c" stroke-width="0.7"/></pattern><pattern id="cross" patternUnits="userSpaceOnUse" width="5" height="5"><rect width="5" height="5" fill="#ffffff"/><path d="M0,0 L5,5 M5,0 L0,5" stroke="#4d4d4d" stroke-width="0.7"/></pattern></defs>
+<rect x="0" y="0" width="468" height="288" fill="#ffffff"/>
+<text x="8" y="14" font-size="9" text-anchor="start" fill="#1a1a1a" font-weight="bold">Days after the trigger shown on each bar</text>
+<line x1="150" y1="22" x2="150" y2="244" stroke="#4d4d4d" stroke-width="0.6" stroke-dasharray="2 2"/>
+<text x="150" y="256" font-size="8" text-anchor="middle" fill="#1a1a1a">day 0</text>
+<line x1="250" y1="22" x2="250" y2="244" stroke="#4d4d4d" stroke-width="0.6" stroke-dasharray="2 2"/>
+<text x="250" y="256" font-size="8" text-anchor="middle" fill="#1a1a1a" font-weight="bold">day 10</text>
+<line x1="350" y1="22" x2="350" y2="244" stroke="#8c8c8c" stroke-width="0.6" stroke-dasharray="2 2"/>
+<text x="350" y="256" font-size="8" text-anchor="middle" fill="#1a1a1a">day 20</text>
+<line x1="450" y1="22" x2="450" y2="244" stroke="#4d4d4d" stroke-width="0.6" stroke-dasharray="2 2"/>
+<text x="450" y="256" font-size="8" text-anchor="middle" fill="#1a1a1a" font-weight="bold">day 30</text>
+<text x="8" y="40" font-size="9.5" text-anchor="start" fill="#1a1a1a" font-weight="bold">Form U4</text>
+<text x="8" y="52" font-size="7.5" text-anchor="start" fill="#1a1a1a" font-style="italic">registration form; the firm keeps it</text>
+<text x="8" y="61.38" font-size="7.5" text-anchor="start" fill="#1a1a1a" font-style="italic">current</text>
+<rect x="149.5" y="32.76" width="221.55" height="10.16" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="151" y="40" font-size="8" text-anchor="start" fill="#1a1a1a">Statutory disqualification: amend within 10 days after it occurs</text>
+<rect x="150" y="44" width="100" height="10" rx="0" fill="url(#hatch)" stroke="#1a1a1a" stroke-width="0.8"/>
+<line x1="250" y1="41" x2="250" y2="57" stroke="#1a1a1a" stroke-width="2"/>
+<rect x="149.5" y="62.76" width="211.3" height="10.16" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="151" y="70" font-size="8" text-anchor="start" fill="#1a1a1a">Any other change: amend within 30 days after learning of it</text>
+<rect x="150" y="74" width="300" height="10" rx="0" fill="#cfcfcf" stroke="#1a1a1a" stroke-width="0.8"/>
+<line x1="450" y1="71" x2="450" y2="87" stroke="#1a1a1a" stroke-width="2"/>
+<line x1="4" y1="96" x2="464" y2="96" stroke="#1a1a1a" stroke-width="0.8"/>
+<text x="8" y="114" font-size="9.5" text-anchor="start" fill="#1a1a1a" font-weight="bold">Form U5</text>
+<text x="8" y="126" font-size="7.5" text-anchor="start" fill="#1a1a1a" font-style="italic">notice that a registered person's</text>
+<text x="8" y="135.38" font-size="7.5" text-anchor="start" fill="#1a1a1a" font-style="italic">association has ended</text>
+<rect x="149.5" y="106.76" width="260.05" height="10.16" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="151" y="114" font-size="8" text-anchor="start" fill="#1a1a1a">File within 30 days after termination; copy to the person at the same time</text>
+<rect x="150" y="118" width="300" height="10" rx="0" fill="#cfcfcf" stroke="#1a1a1a" stroke-width="0.8"/>
+<line x1="450" y1="115" x2="450" y2="131" stroke="#1a1a1a" stroke-width="2"/>
+<rect x="149.5" y="136.76" width="276.6" height="10.16" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="151" y="144" font-size="8" text-anchor="start" fill="#1a1a1a">U5 found inaccurate or incomplete: amend within 30 days; copy to the person</text>
+<rect x="150" y="148" width="300" height="10" rx="0" fill="#cfcfcf" stroke="#1a1a1a" stroke-width="0.8"/>
+<line x1="450" y1="145" x2="450" y2="161" stroke="#1a1a1a" stroke-width="2"/>
+<line x1="4" y1="170" x2="464" y2="170" stroke="#1a1a1a" stroke-width="0.8"/>
+<text x="8" y="188" font-size="9.5" text-anchor="start" fill="#1a1a1a" font-weight="bold">Rule 4530</text>
+<text x="8" y="200" font-size="7.5" text-anchor="start" fill="#1a1a1a" font-style="italic">the firm's reports of specified events</text>
+<text x="8" y="209.38" font-size="7.5" text-anchor="start" fill="#1a1a1a" font-style="italic">(the firm or its people)</text>
+<rect x="149.5" y="180.76" width="264.65" height="10.16" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="151" y="188" font-size="8" text-anchor="start" fill="#1a1a1a">Report within 30 calendar days after the firm knows or should have known</text>
+<rect x="150" y="192" width="300" height="10" rx="0" fill="#cfcfcf" stroke="#1a1a1a" stroke-width="0.8"/>
+<line x1="450" y1="189" x2="450" y2="205" stroke="#1a1a1a" stroke-width="2"/>
+<text x="234" y="278" font-size="7.5" text-anchor="middle" fill="#1a1a1a" font-style="italic">Hatched bar: the 10-day deadline. Gray bars: 30-day deadlines.</text>
+</svg>

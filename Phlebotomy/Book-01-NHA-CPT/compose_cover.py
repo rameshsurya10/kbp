@@ -58,7 +58,7 @@ DPI = 300
 TRIM_W_IN, TRIM_H_IN = 8.5, 11.0
 BLEED_IN = 0.125
 IN_PER_PAGE_WHITE = 0.002252         # KDP: standard color, white paper
-PAGE_COUNT = 265                     # PLACEHOLDER (plan budget); set to pdfinfo output/NHACPT-KDP.pdf in Task 15
+PAGE_COUNT = 242                     # Task 15 publish build (pdfinfo output/NHACPT-KDP.pdf, 2026-10-10)
 # Derived from PAGE_COUNT by KDP's formula (the TEAS 289pp calculator values
 # 17.901 x 11.25 / 0.651 satisfy it). Re-confirm on the cover calculator at
 # the final page count.
@@ -367,20 +367,31 @@ def back_geo_bg(pw, ph):
     return bg
 
 
-# BACK copy (US English): PLACEHOLDERS until Task 16, so the audit fails on
-# them. Task 16 writes NEW copy (not TEAS/HESI back-cover lines, HESI ledger
-# L107): no real-exam/official claim, no pass guarantee, no "390 = %", no
-# online/QR content, no NHA endorsement, no superlatives, counts = built book.
+# BACK copy (US English), Task 16 Step 4, 2026-10-10. NEW copy: shared_runs 7
+# = 0 against the TEAS and HESI manuscripts, KDP-LISTING.md and cover scripts.
+# Every claim checked against manuscript-publish/ (strip_verify: 650 stems /
+# 650 keys = 450 chapter items in 02-08 + 2 x 100 in 09/10; exam headings
+# "100 questions, 100 minutes"; Score-by-Domain Worksheet, Tube and
+# Order-of-Draw Quick Reference and Glossary in 99; figures F1, F2, F5, F13).
+# No real-exam/official claim, no pass guarantee, no endorsement, no QR.
 # =========================================================================
-BACK_KICK = "PLACEHOLDER back kicker (Task 16)"
-BACK_HEAD = ["PLACEHOLDER HEADLINE", "(TASK 16)"]
-BACK_BODY = "PLACEHOLDER back-cover body copy (Task 16)."
+BACK_KICK = "CERTIFIED PHLEBOTOMY TECHNICIAN (CPT) EXAM PREP"
+BACK_HEAD = ["LEARN THE DRAW.", "PRACTICE THE EXAM."]
+BACK_BODY = ("Eight chapters walk you through the five domains of the current test plan, "
+             "from safety and patient identification to equipment, the order of draw, "
+             "capillary sticks, special collections and specimen processing. Chapters 2 "
+             "through 8 close with practice sets, so you check each skill while it is fresh.")
 BACK_INSIDE_HEAD = "WHAT'S INSIDE"
 BACK_INSIDE = [
-    "PLACEHOLDER inside bullet 1 (Task 16; counts must equal the built book)",
+    "650 practice questions, each explained choice by choice: why the key is right and why the others are not",
+    "2 full-length practice exams of 100 questions each, timed at 100 minutes",
+    "A score-by-domain worksheet for each exam, to show where to focus",
+    "Full-color figures, including the order of draw, a tube guide, heel-stick safe zones and needle gauges",
+    "A tube and order-of-draw quick reference, plus a glossary",
 ]
-BACK_AUDIENCE = "PLACEHOLDER audience line (Task 16)."
-BACK_DISCLAIMER = TRADEMARK + " PLACEHOLDER: Task 16 confirms the final back disclaimer."
+BACK_AUDIENCE = ("Every question is printed in the book. No downloads, no links, "
+                 "no email sign-ups.")
+BACK_DISCLAIMER = TRADEMARK
 
 
 def back_word_count():

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate the original code-drawn figures F1-F10, F12-F14 into figures/src/.
+"""Generate the original code-drawn figures F10-F7, F5-F14 into figures/src/.
 
 Every SVG uses a viewBox whose width equals the placed width in points
 (SVG_WIDTH_IN in tools/figtools/build_legibility_test.py x 72), so a
@@ -159,10 +159,10 @@ def bottle(s, x, y, label_lines, striped=False, w=48):
         yy += 8
 
 
-# ---------------------------------------------------------------- F1 order of draw
+# ---------------------------------------------------------------- F10 order of draw
 def f1():
     W, H = 468, 488
-    s = Svg(W, H, 'F1. Venipuncture order of draw for evacuated tubes, six steps from first to last, '
+    s = Svg(W, H, 'F10. Venipuncture order of draw for evacuated tubes, six steps from first to last, '
             'each with cap color named in text, additive and the reason for its place. Facts checked against '
             'at least two free U.S. laboratory sources and the 2010 WHO guideline; see SOURCES.md')
     s.text(6, 12, 'DRAW FIRST', 7.5, bold=True, fill=ACCENT)
@@ -219,8 +219,8 @@ def f1():
     notes = [
         'Winged set with a light blue tube as the first tube: draw a discard tube (plain or citrate) first '
         'to fill the air space in the tubing. The discard tube does not need to be full.',
-        'Royal blue cap (trace elements): draw it with the group that matches its additive. No additive: '
-        'with the serum tubes. EDTA: with the lavender tubes.',
+        'Royal blue cap (trace elements): draw it with the group that matches its additive. Serum version (no '
+        'anticoagulant): with the serum tubes. EDTA version: with the lavender tubes.',
         'Yellow cap with ACD solution: published guides disagree. Some U.S. laboratory guides place it after '
         'gray; others, and the 2010 WHO guideline, place it just before gray.',
         'This is the sequence commonly published by U.S. clinical laboratories, based on CLSI guidance. Always '
@@ -234,7 +234,7 @@ def f1():
     s.save('f01-order-of-draw.svg')
 
 
-# ---------------------------------------------------------------- F2 tube guide
+# ---------------------------------------------------------------- F9 tube guide
 def f2():
     W = 468
     cols = [('Cap (named)', 76), ('Additive', 72), ('How it works', 82), ('Inversions*', 52),
@@ -278,7 +278,7 @@ def f2():
     foot_lines = [wrap(t, 7.5, W - 16) for t in foot]
     foot_h = sum(len(f) for f in foot_lines) * 9.2 + 14
     H = int(4 + head_h + sum(heights) + foot_h + 6)
-    s = Svg(W, H, 'F2. Tube guide table: cap named in text, additive, how the additive works, commonly '
+    s = Svg(W, H, 'F9. Tube guide table: cap named in text, additive, how the additive works, commonly '
             'published inversion counts with a follow the manufacturer note, specimen type and example tests. '
             'Facts checked against two free sources each; see SOURCES.md')
     x0, y = 4, 4
@@ -319,7 +319,7 @@ def f2():
     s.save('f02-tube-guide.svg')
 
 
-# ---------------------------------------------------------------- F3 antecubital veins
+# ---------------------------------------------------------------- F2 antecubital veins
 def arm_outline(s, ox, oy):
     # ventral (palm-up) right arm from mid upper arm to mid forearm; thumb side on the viewer's left
     s.add(f'<path d="M{ox + 30},{oy} C{ox + 24},{oy + 70} {ox + 18},{oy + 120} {ox + 26},{oy + 160} '
@@ -339,7 +339,7 @@ def vein(s, d, w=6):
 
 def f3():
     W, H = 468, 402
-    s = Svg(W, H, 'F3. Antecubital veins of the right arm, palm up, in the two common patterns (H and M), '
+    s = Svg(W, H, 'F2. Antecubital veins of the right arm, palm up, in the two common patterns (H and M), '
             'with the usual first choice ranked and the basilic side marked as last choice. Original drawing')
     for k, (ox, title) in enumerate([(14, 'H pattern'), (244, 'M pattern')]):
         s.text(ox + 97, 11, title, 9, bold=True, anchor='middle')
@@ -397,10 +397,10 @@ def f3():
     s.save('f03-antecubital-veins.svg')
 
 
-# ---------------------------------------------------------------- F4 dorsal hand veins
+# ---------------------------------------------------------------- F3 dorsal hand veins
 def f4():
     W, H = 400, 456
-    s = Svg(W, H, 'F4. Back of the right hand with the dorsal metacarpal veins joining the dorsal venous '
+    s = Svg(W, H, 'F3. Back of the right hand with the dorsal metacarpal veins joining the dorsal venous '
             'network, which drains to the cephalic vein on the thumb side and the basilic vein on the '
             'little-finger side, and the no-draw zones at the wrist. Original drawing')
     ox, oy = 112, 16
@@ -450,10 +450,10 @@ def f4():
     s.save('f04-dorsal-hand-veins.svg')
 
 
-# ---------------------------------------------------------------- F5 heel stick
+# ---------------------------------------------------------------- F13 heel stick
 def f5():
     W, H = 400, 404
-    s = Svg(W, H, 'F5. Sole of an infant foot showing the two heel-stick safe zones on the big-toe side and '
+    s = Svg(W, H, 'F13. Sole of an infant foot showing the two heel-stick safe zones on the big-toe side and '
             'little-toe side edges of the heel, bounded by imaginary lines, and the areas to avoid. Original '
             'drawing; facts from U.S. newborn-screening procedures and the WHO guideline')
     s.add('<defs><pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse" '
@@ -509,10 +509,10 @@ def f5():
     s.save('f05-heel-stick-zones.svg')
 
 
-# ---------------------------------------------------------------- F6 finger stick
+# ---------------------------------------------------------------- F12 finger stick
 def f6():
     W, H = 468, 256
-    s = Svg(W, H, 'F6. Finger-stick site: middle or ring finger, palm side of the fingertip pad, with the '
+    s = Svg(W, H, 'F12. Finger-stick site: middle or ring finger, palm side of the fingertip pad, with the '
             'lancet cut made across the fingerprint lines so the drop beads up. Original drawing')
     # left: palm-up hand with recommended fingers marked
     ox, oy = 18, 18
@@ -559,11 +559,11 @@ def f6():
     s.save('f06-finger-stick.svg')
 
 
-# ---------------------------------------------------------------- F7 bevel and angle
+# ---------------------------------------------------------------- F11 bevel and angle
 def f7():
     import math
     W, H = 468, 240
-    s = Svg(W, H, 'F7. Side view of a needle entering the skin bevel up at an angle between 15 and 30 degrees '
+    s = Svg(W, H, 'F11. Side view of a needle entering the skin bevel up at an angle between 15 and 30 degrees '
             'and reaching a vein, with a close-up of the bevel. Original drawing')
     skin_y, vtop, vbot = 112, 152, 174
     s.rect(0, skin_y, 332, 82, fill='#f3dcc8', stroke='none', rx=0)
@@ -613,10 +613,10 @@ def f7():
     s.save('f07-bevel-angle.svg')
 
 
-# ---------------------------------------------------------------- F8 centrifuged tubes
+# ---------------------------------------------------------------- F4 centrifuged tubes
 def f8():
     W, H = 400, 300
-    s = Svg(W, H, 'F8. Two spun tubes compared: an anticoagulant tube separating into plasma, a buffy coat '
+    s = Svg(W, H, 'F4. Two spun tubes compared: an anticoagulant tube separating into plasma, a buffy coat '
             'and red cells, and a gel serum tube separating into serum, gel and clot. Original drawing')
 
     def spun(x, y, layers, title, cap, cap_label):
@@ -664,11 +664,11 @@ def f8():
     s.save('f08-centrifuged-tubes.svg')
 
 
-# ---------------------------------------------------------------- F9 chain of infection
+# ---------------------------------------------------------------- F6 chain of infection
 def f9():
     import math
     W, H = 468, 302
-    s = Svg(W, H, 'F9. Chain of infection as six linked steps in a loop, each with a phlebotomy example '
+    s = Svg(W, H, 'F6. Chain of infection as six linked steps in a loop, each with a phlebotomy example '
             'and one way to break the link. Original drawing')
     links = [
         ('Infectious agent', 'e.g. hepatitis B virus, HIV, bacteria', 'Break it: clean and disinfect'),
@@ -704,10 +704,10 @@ def f9():
     s.save('f09-chain-of-infection.svg')
 
 
-# ---------------------------------------------------------------- F10 PPE
+# ---------------------------------------------------------------- F7 PPE
 def f10():
     W, H = 468, 300
-    s = Svg(W, H, 'F10. Order for putting on and taking off personal protective equipment, paraphrased from '
+    s = Svg(W, H, 'F7. Order for putting on and taking off personal protective equipment, paraphrased from '
             'the CDC sequence, with hand hygiene after removal. Original drawing')
     on = [('Gown', 'covers neck to knees; tie at neck and waist'),
           ('Mask or respirator', 'fit the nose band; snug under the chin'),
@@ -742,10 +742,10 @@ def f10():
     s.save('f10-ppe-sequence.svg')
 
 
-# ---------------------------------------------------------------- F12 hemostasis
+# ---------------------------------------------------------------- F5 hemostasis
 def f12():
     W, H = 468, 170
-    s = Svg(W, H, 'F12. Hemostasis in the four stages used in phlebotomy texts: vascular phase, platelet '
+    s = Svg(W, H, 'F5. Hemostasis in the four stages used in phlebotomy texts: vascular phase, platelet '
             'phase, coagulation phase ending in a fibrin clot, and fibrinolysis after the vessel heals. '
             'Original drawing')
     steps = [('Vascular phase', 'The injured vessel constricts (spasm) to slow blood loss.'),
@@ -795,10 +795,10 @@ def f12():
     s.save('f12-hemostasis.svg')
 
 
-# ---------------------------------------------------------------- F13 gauge
+# ---------------------------------------------------------------- F8 gauge
 def f13():
     W, H = 468, 230
-    s = Svg(W, H, 'F13. Needle gauge compared with outer diameter drawn to scale: a higher gauge number '
+    s = Svg(W, H, 'F8. Needle gauge compared with outer diameter drawn to scale: a higher gauge number '
             'means a thinner needle, with typical uses. Original drawing')
     data = [(16, 1.651, 'Blood donation'), (18, 1.270, 'Blood donation'),
             (21, 0.819, 'Routine adult draw'), (22, 0.718, 'Adults; also smaller veins'),

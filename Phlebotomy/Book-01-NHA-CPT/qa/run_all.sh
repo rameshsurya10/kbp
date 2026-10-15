@@ -40,6 +40,7 @@ python3 qa/intra_overlap.py manuscript || rc=1
 python3 qa/cross_dupe.py manuscript || rc=1   # item-level copies inside this book, incl. both exams
 python3 qa/fig_credit_check.py manuscript/*.md || rc=1
 python3 qa/fig_width_check.py manuscript/*.md || rc=1   # placed {width=} = design width (7 pt floor)
+python3 qa/brand_domain_check.py manuscript/*.md || rc=1   # no maker names, incl. inside Sources URLs (Task 14 fix I1)
 python3 qa/source_overlap.py manuscript/*.md || rc=1   # no 12+-word run shared with the refcache (fact-check sources + test plan)
 python3 qa/giveaway_check.py manuscript || rc=1   # exams vs teaching, rationales, chapter items, glossary
 python3 qa/domain_mix.py manuscript || rc=1       # exams exactly 26/20/28/12/14; chapter tags (counts gated with --strict at Task 15)

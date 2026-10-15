@@ -89,4 +89,17 @@ def test_file_patterns():
     for f in ("09-practice-exam-1.md", "10-practice-exam-2.md"):
         assert gb.EXAM_KEYED_FILE.match(f) and gb.PRACTICE_TEST_FILE.match(f)
     assert not gb.EXAM_KEYED_FILE.match("08-processing.md")
-    assert gb.SLUG == "NHACPT" and gb.PAGE_COUNT == 265
+    assert gb.SLUG == "NHACPT" and gb.PAGE_COUNT == 242
+
+
+def test_relocated_exam_keys_carry_domain_label(tmp_path, monkeypatch):
+    text = exam(1, "AB").replace("<!-- TAG: d1 -->", "<!-- TAG: d5 -->", 1)
+    md = build(tmp_path, monkeypatch, {"09-practice-exam-1.md": text,
+                                       "99-back-matter.md": "# Glossary\n\nx\n"})
+    assert "**Q1: A** *(Processing)* —" in md
+    assert "**Q2: B** *(Safety and Compliance)* —" in md
+
+
+def test_chapter_keys_have_no_domain_label(tmp_path, monkeypatch):
+    md = build(tmp_path, monkeypatch, {"02-core-knowledge.md": CHAPTER})
+    assert "*(" not in md.split("Chapter rationale")[0].split("**Q1: C**")[1]

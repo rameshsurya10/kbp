@@ -57,6 +57,16 @@ SERVIER_ATTRIBUTION = (
 )
 
 
+# Bibliography lines (Task 14): tools/build_sources.py prints each cited
+# source as "- <title>. <URL>" between these markers. A citation necessarily
+# repeats the source's own title and address, which the refcache stores on
+# line 1, so ONLY lines of exactly that shape inside the markers are exempt;
+# any other line in the block (prose, a list item without a URL) is checked.
+SOURCES_BEGIN = "<!-- SOURCES:BEGIN -->"
+SOURCES_END = "<!-- SOURCES:END -->"
+CITATION_RE = re.compile(r"^- [^<>]+\. <https?://[^\s<>]+>\s*$")
+
+
 def normalize(text: str) -> list[str]:
     text = text.lower()
     text = re.sub(r"[^a-z0-9]+", " ", text)
@@ -115,8 +125,15 @@ def shared_runs(words: list[str], shingles: set[int]) -> list[tuple[int, int]]:
 def scan(paths: list[str], corpora: list[tuple[str, set[int]]], near: bool) -> int:
     fails = warns = 0
     for p in paths:
+        in_sources = False
         for n, line in enumerate(Path(p).read_text(encoding="utf-8").splitlines(), 1):
+            if line.strip() == SOURCES_BEGIN:
+                in_sources = True
+            elif line.strip() == SOURCES_END:
+                in_sources = False
             if CREDIT_RE.match(line) or line.strip() == SERVIER_ATTRIBUTION:
+                continue
+            if in_sources and CITATION_RE.match(line):
                 continue
             words = normalize(VERIFY_RE.sub(" ", line))
             if len(words) < SHINGLE:

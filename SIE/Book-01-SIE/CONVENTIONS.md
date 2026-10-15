@@ -1,0 +1,1 @@
+../../.superpowers/sdd/2026-10-13-sie-book1/CONVENTIONS.md

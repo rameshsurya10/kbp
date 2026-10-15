@@ -1,0 +1,151 @@
+https://www.clevelandfed.org/center-for-inflation-research/consumer-price-data	fetched 2026-10-13
+Home
+
+›
+
+Center for Inflation Research
+
+Share
+
+Consumer Price Data and Measures Explained
+
+Consumer prices are what consumers pay for goods and services, which informs the public and policymakers about the cost of living.
+
+The two most widely followed measures of consumer prices in the United States are the consumer price index (CPI) and the personal consumption expenditures (PCE) price index. We discuss how these indexes are computed and the differences between them. To learn more about basic inflation concepts, visit our
+Inflation Explained
+section.
+
+Consumer price index (CPI)
+
+The CPI is used to measure the change in the out-of-pocket expenditures of all urban households for a particular set of goods and services. In terms of its coverage, the CPI measures the cost of spending made directly by households for the items in its market basket, with the notable exception that it also includes a measure of the cost that homeowners implicitly pay instead of renting their home.
+
+The CPI is constructed by the
+Bureau of Labor Statistics
+and is released around the middle of each month, with a one-month publication lag. More detailed information on the CPI is available
+in this presentation
+.
+
+Personal consumption expenditures (PCE) price index
+
+The PCE price index measures the change in the prices of goods and services consumed by all households and nonprofit institutions serving households. Compared with the CPI, the PCE price index has broader coverage because it includes spending made directly by or on behalf of households, and it includes a broader range of nonmarket prices for goods and services for which households receive some benefit.
+
+The PCE price index is constructed by the
+Bureau of Economic Analysis
+and is released toward the end of each month, with a one-month publication lag. More detailed information on the PCE index is available
+in this presentation
+.
+
+Differences between the CPI and the PCE price index
+
+While the CPI and PCE price index both provide measures of how prices are changing over time, they are not constructed in the same way.
+
+One difference is the smaller number of items in the market basket of the CPI. The CPI reflects out-of-pocket expenditures of all urban households, while the PCE price index also includes goods and services purchased on behalf of households. In the case of medical care outlays, for example, the PCE price index would not only include the out-of-pocket expenses paid for by households, but also the medical care services paid for by an employer and by the government.
+
+Another difference is the expenditure weights assigned to each of the CPI and PCE categories of items. Part of the reason for the different weights reflects the different coverage of the indexes—there are items in the PCE price index that are not in the CPI.
+
+In addition, the indexes use different data sources for the weights, with the weights in the PCE price index updated more frequently depending on changes in households’ spending patterns.
+
+There are other differences that include the source(s) used for an item’s price and seasonal adjustment procedures.
+
+Taken together, the differences in the two indexes result in CPI inflation readings that are generally higher than PCE inflation readings, as shown in the chart for the last 10-year period.
+
+12-month growth rates of CPI and PCE price indexes
+
+The PCE price index has several advantages over the CPI that include its ability to capture the changing composition of spending that is more consistent with consumer behavior (including consumers’ substitution toward relatively cheaper items) as well as weights that are based on a more comprehensive and timely measure of expenditures.
+
+One drawback of the PCE price index, however, is that it can be substantially revised, while the (non-seasonally adjusted) CPI is never revised. This could give an edge to the CPI for some purposes (for example, contract indexation) and also explains its use for Treasury Inflation-Protected Securities (TIPS).
+
+A more detailed discussion of the differences between the CPI and PCE price index can be found in this Cleveland Fed
+Economic Trends
+article.
+
+Measures of underlying inflation
+
+Inflation rates tend to exhibit both temporary and persistent movements. Because economists are often interested in the persistent movements in inflation, they have proposed a number of measures to capture this particular component, which can be thought of as the inflation trend or underlying inflation.
+
+Three of the best-known measures of underlying inflation are median inflation, trimmed-mean inflation, and core inflation (all items excluding food and energy). All start with an aggregate price index such as the CPI or PCE price index, and then adjustments are made to remove transitory changes in the index (“noise”) so that a measure of the underlying (persistent) component of inflation can be calculated.
+
+The median and trimmed mean are both based on the notion that the source of the noise in the price data is the lowest and highest price changes in the basket. The difference between the median and trimmed mean is the location of the cutoffs for the lowest and highest price changes to be excluded from the index. The core measure is based on the idea that the source of the noise in the price data is associated with particular items.
+
+Medians
+
+Medians eliminate all price changes in an index except “the one in the middle.” The median price change is found by ranking all the price changes of the goods and services components in the index from smallest to largest, accumulating the weight of each item (the share of total expenditures it accounts for), and then selecting the price change of the item whose expenditure share is the 50th percentile.
+
+The median CPI is constructed monthly by the Federal Reserve Bank of Cleveland.
+
+View more details and the series
+
+Median PCE inflation is constructed monthly by the Federal Reserve Bank of Cleveland.
+
+View more details and the series
+
+Trimmed means
+
+Trimmed means are similar to medians in that they rank the price changes in the index in ascending order and then remove some portion of the highest and lowest price changes using a cut-off percentage based on the expenditure weights. Any percentage cut-off can be specified, but the goal is to find the percentages that eliminate as much noise as possible while retaining enough of the price change data to be informative about the underlying inflation rate. Once the cut-off percentages are determined, the trimmed mean is constructed as a weighted average of the remaining price changes wherein original weights are rescaled to sum to 100.
+
+The 16% trimmed-mean CPI is constructed on a monthly basis by the Federal Reserve Bank of Cleveland. The 16% trimmed-mean CPI ranks all the price changes of goods and services components of the CPI from smallest to largest, then removes price changes whose expenditure shares fall below the 8th percentile and above the 92nd percentile.
+
+View more details and the series
+
+The trimmed-mean PCE inflation rate is constructed on a monthly basis by the Federal Reserve Bank of Dallas. The trimmed mean ranks all the price changes of goods and services components of the PCE from smallest to largest, removes price changes whose expenditure shares fall below the 24th percentile and above the 69th percentile, and then calculates a reweighted average of the remaining price changes.
+
+View more details and the series
+
+Core measures
+
+Core measures remove specific components from the price index, usually those that appear in the food and energy categories (although in other countries other items can be removed). The core price index is then constructed as a reweighted price index using a similar approach to that for the trimmed mean—the expenditure weights of the remaining items are rescaled to sum to 100.
+
+The core CPI is constructed on a monthly basis by the Bureau of Labor Statistics. In contrast to the median and trimmed-mean measures, the core CPI associates the noise in an aggregate price index with particular items—food and energy—and excludes their prices from the CPI.
+
+The core PCE price index is constructed on a monthly basis by the Bureau of Economic Analysis. Conceptually similar to the core CPI, the core PCE index excludes food and energy prices from the PCE index. However, while core CPI excludes all food, core PCE excludes only food purchased for consumption at home; food services (that is, food purchased for off-premises consumption) are included in core PCE.
+
+Other measures of consumer price inflation
+
+There are other measures of consumer price inflation that either provide alternatives to or a different focus than those previously discussed.
+
+Sticky and flexible CPI
+
+The Federal Reserve Bank of Atlanta Sticky and Flexible CPI recognizes that the frequency of price changes of all goods and services is not the same. That is, the prices of some items change more frequently and are “flexible” compared with prices of items that change less often and are “sticky.” The differences in price-setting behavior across these types of items can have implications for inflation. Because sticky prices usually change infrequently, they may be more likely to respond to persistent factors driving inflation, whereas flexible prices may be more likely to respond to transitory factors.
+
+View more details and the series
+
+Multivariate core trend
+
+The Federal Reserve Bank of New York has developed a Multivariate Core Trend (MCT) measure of inflation. The MCT model provides a measure of the trend or “persistent” component of inflation using seventeen core sectors of the personal consumption expenditures (PCE) price index.
+
+View more details and the series
+
+Subscribe to receive the Center for Inflation Research newsletter
+
+The Center’s newsletter provides inflation-related information from the Cleveland Fed. After submitting your email you'll receive the latest newsletter direct to your inbox.
+Learn more about the Center for Inflation Research.
+
+Email Subscriptions
+
+Be the first to know when we've launched new publications, indicators, and other resources.
+
+Learn more
+
+Indicators and Data
+
+The Cleveland Fed maintains a broad range of indicators and datasets that are available for download, including median CPI, median PCE inflation, inflation expectations, yield curve and GDP growth, and simple monetary policy rules.
+
+Learn more
+
+Median CPI
+
+The median CPI is a measure of inflation computed by the Federal Reserve Bank of Cleveland. It ranks the components of CPI inflation and picks the one in the middle. Its construction makes it less sensitive to short-lived price fluctuations, thereby better capturing the trend in prices. Released monthly.
+
+Learn more
+
+Median PCE Inflation
+
+Median PCE inflation is a measure of inflation computed by the Federal Reserve Bank of Cleveland. It ranks the components of PCE inflation and picks the one in the middle. Its construction makes it less sensitive to short-lived price fluctuations, thereby better capturing the trend in prices. Released monthly.
+
+Learn more
+
+Inflation Charting
+
+Examine and compare the behavior of various measures of total inflation and underlying inflation.
+
+Learn more

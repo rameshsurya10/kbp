@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 468 488" width="468pt" height="488pt" font-family="'Liberation Sans', Arial, Helvetica, sans-serif">
-  <!-- F1. Venipuncture order of draw for evacuated tubes, six steps from first to last, each with cap color named in text, additive and the reason for its place. Facts checked against at least two free U.S. laboratory sources and the 2010 WHO guideline; see SOURCES.md
+  <!-- F10. Venipuncture order of draw for evacuated tubes, six steps from first to last, each with cap color named in text, additive and the reason for its place. Facts checked against at least two free U.S. laboratory sources and the 2010 WHO guideline; see SOURCES.md
        Credit line: original illustration by the author. See figures/SOURCES.md. -->
   <rect x="0" y="0" width="468" height="488" fill="#ffffff"/>
   <text x="6.0" y="12.0" font-size="7.5" font-weight="bold" fill="#1d4e89" text-anchor="start">DRAW FIRST</text>
@@ -99,8 +99,8 @@
   <text x="24.0" y="396.0" font-size="7.5" fill="#1a1a1a" text-anchor="start">Winged set with a light blue tube as the first tube: draw a discard tube (plain or citrate) first to fill the air space in the tubing. The</text>
   <text x="24.0" y="405.4" font-size="7.5" fill="#1a1a1a" text-anchor="start">discard tube does not need to be full.</text>
   <text x="16.0" y="417.2" font-size="7.5" fill="#1a1a1a" text-anchor="start">•</text>
-  <text x="24.0" y="417.2" font-size="7.5" fill="#1a1a1a" text-anchor="start">Royal blue cap (trace elements): draw it with the group that matches its additive. No additive: with the serum tubes. EDTA: with</text>
-  <text x="24.0" y="426.6" font-size="7.5" fill="#1a1a1a" text-anchor="start">the lavender tubes.</text>
+  <text x="24.0" y="417.2" font-size="7.5" fill="#1a1a1a" text-anchor="start">Royal blue cap (trace elements): draw it with the group that matches its additive. Serum version (no anticoagulant): with the</text>
+  <text x="24.0" y="426.6" font-size="7.5" fill="#1a1a1a" text-anchor="start">serum tubes. EDTA version: with the lavender tubes.</text>
   <text x="16.0" y="438.5" font-size="7.5" fill="#1a1a1a" text-anchor="start">•</text>
   <text x="24.0" y="438.5" font-size="7.5" fill="#1a1a1a" text-anchor="start">Yellow cap with ACD solution: published guides disagree. Some U.S. laboratory guides place it after gray; others, and the 2010</text>
   <text x="24.0" y="447.9" font-size="7.5" fill="#1a1a1a" text-anchor="start">WHO guideline, place it just before gray.</text>

@@ -1,0 +1,157 @@
+#!/usr/bin/env python3
+"""outline_coverage.py -- every chapter item points at the heading that teaches it.
+
+SIE plan "Accuracy" / spec §6.6 (answers the shelf's top review complaint:
+questions on material the book never taught). Tag grammar, one per item:
+
+    <!-- TAG: s2 | OUTLINE: 2.1.3 | TEACH: ch08-breakeven -->
+
+and every teaching section heading carries its outline code(s) and an anchor:
+
+    ## Breakeven, maximum gain and maximum loss (2.1.3) {#ch08-breakeven}
+    ## Offerings and the primary market (1.2.1, 1.4) {#ch03-offerings}
+
+Checks (all BLOCKING):
+  - Chapter files (02-17): every item has a tag with OUTLINE and TEACH; the
+    TEACH anchor is defined on a heading IN THE SAME FILE; that heading lists
+    the item's OUTLINE code. An anchor found only in another file is reported
+    with that file's name.
+  - Exam files (18-, 19-): every item carries OUTLINE (TEACH is exempt: exam
+    items mix chapters).
+  - Every OUTLINE code (on items and headings) is a real code from the FINRA
+    SIE content outline, October 2025 (OUTLINE_CODES), and an item's code sits
+    in its own section (s2 -> 2.x).
+  - No anchor is defined twice in the book (pandoc ids must be unique).
+Other files (00-, 01-, 99-) are not read.
+
+Usage: python3 qa/outline_coverage.py [manuscript_dir]
+Exit 0 = PASS, 1 = FAIL.
+"""
+import re
+import sys
+from pathlib import Path
+
+# Every heading code in SIE_Content_Outline_2025-10.txt (tested against the file).
+OUTLINE_CODES = (
+    "1.1", "1.1.1", "1.1.2", "1.1.3", "1.1.4", "1.2", "1.2.1",
+    "1.3", "1.3.1", "1.3.2", "1.3.3", "1.4",
+    "2.1", "2.1.1", "2.1.2", "2.1.3", "2.1.4", "2.1.5", "2.1.6", "2.1.7", "2.1.8", "2.1.9", "2.2",
+    "3.1", "3.1.1", "3.1.2", "3.1.3", "3.1.4", "3.2", "3.2.1", "3.2.2", "3.2.3", "3.2.4", "3.2.5",
+    "3.3", "3.3.1", "3.3.2", "3.3.3",
+    "4.1", "4.1.1", "4.2", "4.2.1", "4.2.2",
+)
+CHAPTER_FILE = re.compile(r"^(0[2-9]|1[0-7])-.*\.md$")
+EXAM_FILE = re.compile(r"^(18|19)-.*\.md$")
+
+STEM = re.compile(r"^\*\*Q(\d+)\.\*\*")
+TAG = re.compile(r"<!--\s*TAG:\s*([^>]*?)\s*-->")
+# a heading line that defines an anchor; the codes, if any, sit in the last (...) before it
+HEADING = re.compile(r"^#{1,6}\s+(.*?)\s*\{#([\w:.-]+)[^}]*\}\s*$")
+CODES_IN_HEADING = re.compile(r"\(\s*(\d+(?:\.\d+)+(?:\s*[,;]\s*\d+(?:\.\d+)+)*)\s*\)\s*$")
+COMMENT = re.compile(r"<!--.*?-->", re.S)
+
+
+def parse_tag(body: str) -> dict:
+    """'s2 | OUTLINE: 2.1.3 | TEACH: x' -> {'section': 's2', 'OUTLINE': '2.1.3', 'TEACH': 'x'}."""
+    fields = [f.strip() for f in body.split("|")]
+    out = {"section": fields[0]}
+    for f in fields[1:]:
+        if ":" in f:
+            k, v = f.split(":", 1)
+            out[k.strip().upper()] = v.strip()
+    return out
+
+
+def anchors(text: str) -> dict:
+    """anchor -> list of outline codes on its heading ([] if the heading has none)."""
+    out = {}
+    for line in COMMENT.sub("", text).splitlines():
+        m = HEADING.match(line)
+        if m:
+            c = CODES_IN_HEADING.search(m.group(1))
+            out[m.group(2)] = [x.strip() for x in re.split(r"[,;]", c.group(1))] if c else []
+    return out
+
+
+def items(text: str):
+    """(q, [tag dicts]) per item; an item's block runs to the next stem."""
+    lines = text.splitlines()
+    starts = [i for i, ln in enumerate(lines) if STEM.match(ln)]
+    for n, i in enumerate(starts):
+        block = "\n".join(lines[i:starts[n + 1] if n + 1 < len(starts) else len(lines)])
+        yield int(STEM.match(lines[i]).group(1)), [parse_tag(t) for t in TAG.findall(block)]
+
+
+def code_problem(code: str, section: str) -> str | None:
+    if code not in OUTLINE_CODES:
+        return f"OUTLINE {code} is not a code in the SIE content outline"
+    if re.fullmatch(r"s[1-4]", section or "") and code.split(".")[0] != section[1]:
+        return f"OUTLINE {code} is outside section {section}"
+    return None
+
+
+def main(argv: list[str]) -> int:
+    if "-h" in argv or "--help" in argv:
+        print(__doc__)
+        return 0
+    mdir = Path(argv[0]) if argv else Path(__file__).resolve().parent.parent / "manuscript"
+    files = sorted(p for p in mdir.glob("*.md") if CHAPTER_FILE.match(p.name) or EXAM_FILE.match(p.name))
+    texts = {p.name: p.read_text(encoding="utf-8") for p in files}
+    book_anchors = {name: anchors(t) for name, t in texts.items() if CHAPTER_FILE.match(name)}
+    fails = n_ch = n_ex = 0
+
+    def fail(msg):
+        nonlocal fails
+        fails += 1
+        print(msg)
+
+    seen: dict = {}
+    for name, anc in book_anchors.items():
+        for a, codes in anc.items():
+            if a in seen:
+                fail(f"duplicate anchor {{#{a}}} in {seen[a]} and {name}")
+            seen.setdefault(a, name)
+            for c in codes:
+                if c not in OUTLINE_CODES:
+                    fail(f"{name} heading {{#{a}}}: ({c}) is not a code in the SIE content outline")
+
+    for name, text in texts.items():
+        exam = bool(EXAM_FILE.match(name))
+        for q, tags in items(text):
+            n_ex += exam
+            n_ch += not exam
+            where = f"{name} Q{q}"
+            if len(tags) != 1:
+                fail(f"{where}: {'no TAG comment' if not tags else 'more than one TAG comment'}")
+                continue
+            t = tags[0]
+            code = t.get("OUTLINE")
+            if not code:
+                fail(f"{where}: TAG has no OUTLINE code")
+            else:
+                why = code_problem(code, t["section"])
+                if why:
+                    fail(f"{where}: {why}")
+            if exam:
+                continue
+            teach = t.get("TEACH")
+            if not teach:
+                fail(f"{where}: chapter item has no TEACH anchor")
+                continue
+            own = book_anchors.get(name, {})
+            if teach not in own:
+                elsewhere = [f for f, anc in book_anchors.items() if teach in anc and f != name]
+                fail(f"{where}: TEACH {{#{teach}}} is not a heading in this chapter"
+                     + (f" (it is in {', '.join(elsewhere)})" if elsewhere else ""))
+            elif code and code not in own[teach]:
+                fail(f"{where}: TEACH {{#{teach}}} heading carries "
+                     f"({', '.join(own[teach]) or 'no outline code'}), not OUTLINE {code}")
+
+    print(f"outline_coverage: {n_ch} chapter item(s), {n_ex} exam item(s), "
+          f"{sum(len(a) for a in book_anchors.values())} anchored heading(s); {fails} finding(s)   gate 0")
+    print("RESULT: PASS" if fails == 0 else "RESULT: FAIL")
+    return 1 if fails else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))

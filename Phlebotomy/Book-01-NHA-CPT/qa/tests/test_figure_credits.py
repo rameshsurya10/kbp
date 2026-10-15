@@ -14,16 +14,19 @@ spec.loader.exec_module(bfc)
 import pytest
 
 # These two tests run against the live manuscript: manuscript/99-back-matter.md
-# (its FIGURE-CREDITS block) and the figures referenced in the chapters. At
-# scaffold time (Task 1) neither exists, so they SKIP. Task 14 (back matter +
-# figure audit) must DELETE this skip so that a missing back matter or an empty
-# figure list fails instead of silently skipping (HESI Task 12 pattern).
-_BACK_READY = (bfc.BACK.is_file() and bfc.BEGIN in bfc.BACK.read_text(encoding="utf-8")
-               and bool(bfc.figures_in_book_order()))
-live = pytest.mark.skipif(not _BACK_READY, reason="no back-matter credits block / no figures yet: re-enable in Task 14")
+# (its FIGURE-CREDITS block) and the figures referenced in the chapters. The
+# Task 1 skip was removed in Task 14 (back matter written), so a missing back
+# matter, a missing marker or an empty figure list now FAILS instead of
+# silently skipping (HESI Task 12 pattern).
 
 
-@live
+def test_back_matter_has_credits_block_and_figures():
+    assert bfc.BACK.is_file()
+    text = bfc.BACK.read_text(encoding="utf-8")
+    assert bfc.BEGIN in text and bfc.END in text
+    assert bfc.figures_in_book_order()
+
+
 def test_block_is_current():
     r = subprocess.run([sys.executable, str(TOOL), "--check"], capture_output=True, text=True)
     assert r.returncode == 0, r.stdout
@@ -33,7 +36,6 @@ def test_verbatim_servier_sentence():
     assert bfc.SERVIER_SENTENCE in bfc.build_block()
 
 
-@live
 def test_every_book_figure_listed_once_with_matching_source():
     block = bfc.build_block()
     sources = bfc.read_sources()

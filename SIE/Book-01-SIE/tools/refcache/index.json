@@ -1,0 +1,1490 @@
+[
+ {
+  "file": "finra_rule_1210.txt",
+  "title": "FINRA Rule 1210, Registration Requirements",
+  "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/1210",
+  "fetched": "2026-10-13",
+  "licence": "(c) FINRA; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 3591
+ },
+ {
+  "file": "finra_rule_2010.txt",
+  "title": "FINRA Rule 2010, Standards of Commercial Honor and Principles of Trade",
+  "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2010",
+  "fetched": "2026-10-13",
+  "licence": "(c) FINRA; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 441
+ },
+ {
+  "file": "finra_rule_2020.txt",
+  "title": "FINRA Rule 2020, Use of Manipulative, Deceptive or Other Fraudulent Devices",
+  "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2020",
+  "fetched": "2026-10-13",
+  "licence": "(c) FINRA; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 349
+ },
+ {
+  "file": "finra_rule_2090.txt",
+  "title": "FINRA Rule 2090, Know Your Customer",
+  "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2090",
+  "fetched": "2026-10-13",
+  "licence": "(c) FINRA; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 187
+ },
+ {
+  "file": "finra_rule_2111.txt",
+  "title": "FINRA Rule 2111, Suitability",
+  "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2111",
+  "fetched": "2026-10-13",
+  "licence": "(c) FINRA; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 1531
+ },
+ {
+  "file": "finra_rule_2165.txt",
+  "title": "FINRA Rule 2165, Financial Exploitation of Specified Adults",
+  "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2165",
+  "fetched": "2026-10-13",
+  "licence": "(c) FINRA; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 1305
+ },
+ {
+  "file": "finra_rule_2210.txt",
+  "title": "FINRA Rule 2210, Communications with the Public",
+  "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2210",
+  "fetched": "2026-10-13",
+  "licence": "(c) FINRA; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 5909
+ },
+ {
+  "file": "finra_rule_2241.txt",
+  "title": "FINRA Rule 2241, Research Analysts and Research Reports",
+  "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2241",
+  "fetched": "2026-10-13",
+  "licence": "(c) FINRA; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 5737
+ },
+ {
+  "file": "finra_rule_2310.txt",
+  "title": "FINRA Rule 2310, Direct Participation Programs",
+  "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2310",
+  "fetched": "2026-10-13",
+  "licence": "(c) FINRA; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 7512
+ },
+ {
+  "file": "finra_rule_2320.txt",
+  "title": "FINRA Rule 2320, Variable Contracts of an Insurance Company",
+  "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2320",
+  "fetched": "2026-10-13",
+  "licence": "(c) FINRA; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 1483
+ },
+ {
+  "file": "finra_rule_2341.txt",
+  "title": "FINRA Rule 2341, Investment Company Securities",
+  "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2341",
+  "fetched": "2026-10-13",
+  "licence": "(c) FINRA; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 5109
+ },
+ {
+  "file": "finra_rule_5110.txt",
+  "title": "FINRA Rule 5110, Corporate Financing Rule",
+  "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/5110",
+  "fetched": "2026-10-13",
+  "licence": "(c) FINRA; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 9216
+ },
+ {
+  "file": "finra_rule_3110.txt",
+  "title": "FINRA Rule 3110, Supervision",
+  "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/3110",
+  "fetched": "2026-10-13",
+  "licence": "(c) FINRA; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 6738
+ },
+ {
+  "file": "finra_rule_3220.txt",
+  "title": "FINRA Rule 3220, Influencing or Rewarding Employees of Others",
+  "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/3220",
+  "fetched": "2026-10-13",
+  "licence": "(c) FINRA; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 1270
+ },
+ {
+  "file": "finra_rule_3240.txt",
+  "title": "FINRA Rule 3240, Borrowing From or Lending to Customers",
+  "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/3240",
+  "fetched": "2026-10-13",
+  "licence": "(c) FINRA; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 635
+ },
+ {
+  "file": "finra_rule_3270.txt",
+  "title": "FINRA Rule 3270, Outside Business Activities of Registered Persons",
+  "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/3270",
+  "fetched": "2026-10-13",
+  "licence": "(c) FINRA; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 477
+ },
+ {
+  "file": "finra_rule_3280.txt",
+  "title": "FINRA Rule 3280, Private Securities Transactions of an Associated Person",
+  "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/3280",
+  "fetched": "2026-10-13",
+  "licence": "(c) FINRA; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 560
+ },
+ {
+  "file": "finra_rule_3310.txt",
+  "title": "FINRA Rule 3310, Anti-Money Laundering Compliance Program",
+  "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/3310",
+  "fetched": "2026-10-13",
+  "licence": "(c) FINRA; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 811
+ },
+ {
+  "file": "finra_rule_4210.txt",
+  "title": "FINRA Rule 4210, Margin Requirements",
+  "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/4210",
+  "fetched": "2026-10-13",
+  "licence": "(c) FINRA; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 26643
+ },
+ {
+  "file": "finra_rule_4370.txt",
+  "title": "FINRA Rule 4370, Business Continuity Plans and Emergency Contact Information",
+  "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/4370",
+  "fetched": "2026-10-13",
+  "licence": "(c) FINRA; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 980
+ },
+ {
+  "file": "finra_rule_4511.txt",
+  "title": "FINRA Rule 4511, General Requirements (books and records)",
+  "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/4511",
+  "fetched": "2026-10-13",
+  "licence": "(c) FINRA; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 178
+ },
+ {
+  "file": "finra_rule_4512.txt",
+  "title": "FINRA Rule 4512, Customer Account Information",
+  "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/4512",
+  "fetched": "2026-10-13",
+  "licence": "(c) FINRA; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 1541
+ },
+ {
+  "file": "finra_rule_4530.txt",
+  "title": "FINRA Rule 4530, Reporting Requirements",
+  "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/4530",
+  "fetched": "2026-10-13",
+  "licence": "(c) FINRA; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 2731
+ },
+ {
+  "file": "finra_rule_5130.txt",
+  "title": "FINRA Rule 5130, Restrictions on the Purchase and Sale of Initial Equity Public Offerings",
+  "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/5130",
+  "fetched": "2026-10-13",
+  "licence": "(c) FINRA; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 3514
+ },
+ {
+  "file": "finra_rule_5270.txt",
+  "title": "FINRA Rule 5270, Front Running of Block Transactions",
+  "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/5270",
+  "fetched": "2026-10-13",
+  "licence": "(c) FINRA; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 968
+ },
+ {
+  "file": "finra_sr_2026_014.txt",
+  "title": "FINRA rule filing SR-FINRA-2026-014 (Rule 1210 waiting periods)",
+  "url": "https://www.finra.org/sites/default/files/2026-06/SR-FINRA-2026-014.pdf",
+  "fetched": "2026-10-13",
+  "licence": "(c) FINRA; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 6053
+ },
+ {
+  "file": "finra_weekly_2026_07_01.txt",
+  "title": "FINRA Key Topics weekly update, July 1, 2026 (exam retake waiting periods)",
+  "url": "https://www.finra.org/compliance-tools/weekly-archive/07012026",
+  "fetched": "2026-10-13",
+  "licence": "(c) FINRA; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 1463
+ },
+ {
+  "file": "finra_weekly_2026_09_16.txt",
+  "title": "FINRA weekly update, September 16, 2026 (Rule 3290 outside activities)",
+  "url": "https://www.finra.org/compliance-tools/weekly-archive/09162026",
+  "fetched": "2026-10-13",
+  "licence": "(c) FINRA; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 1039
+ },
+ {
+  "file": "finra_weekly_2026_02_18.txt",
+  "title": "FINRA weekly update, February 18, 2026 (gift limit increased to $300)",
+  "url": "https://www.finra.org/compliance-tools/weekly-archive/02182026",
+  "fetched": "2026-10-13",
+  "licence": "(c) FINRA; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 1811
+ },
+ {
+  "file": "finra_notice_26_05.txt",
+  "title": "FINRA Regulatory Notice 26-05, Gifts Rule amendments (Rule 3220)",
+  "url": "https://www.finra.org/sites/default/files/2026-02/Regulatory-Notice-26-05.pdf",
+  "fetched": "2026-10-13",
+  "licence": "(c) FINRA; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 1972
+ },
+ {
+  "file": "finra_sie_exam_page.txt",
+  "title": "FINRA, Securities Industry Essentials (SIE) Exam page",
+  "url": "https://www.finra.org/registration-exams-ce/qualification-exams/securities-industry-essentials-exam",
+  "fetched": "2026-10-13",
+  "licence": "(c) FINRA; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 870
+ },
+ {
+  "file": "finra_sie_faq.txt",
+  "title": "FINRA, SIE and Exam Restructuring FAQ",
+  "url": "https://www.finra.org/registration-exams-ce/qualification-exams/sie-and-exam-restructuring-faq",
+  "fetched": "2026-10-13",
+  "licence": "(c) FINRA; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 1026
+ },
+ {
+  "file": "finra_gifts_key_topic.txt",
+  "title": "FINRA Key Topic, Gifts, Gratuities and Non-Cash Compensation",
+  "url": "https://www.finra.org/rules-guidance/key-topics/gifts-gratuities-and-non-cash-compensation",
+  "fetched": "2026-10-13",
+  "licence": "(c) FINRA; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 1750
+ },
+ {
+  "file": "finra_rule_1240.txt",
+  "title": "FINRA Rule 1240, Continuing Education Requirements",
+  "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/1240",
+  "fetched": "2026-10-13",
+  "licence": "(c) FINRA; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 2663
+ },
+ {
+  "file": "finra_bylaws_art_v_sec2_application.txt",
+  "title": "FINRA By-Laws, Article V, Section 2, Application for Registration (keeping Form U4 current)",
+  "url": "https://www.finra.org/rules-guidance/rulebooks/corporate-organization/application-registration",
+  "fetched": "2026-10-13",
+  "licence": "(c) FINRA; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 297
+ },
+ {
+  "file": "finra_bylaws_art_v_sec3_termination.txt",
+  "title": "FINRA By-Laws, Article V, Section 3, Notification by Member of Termination (Form U5)",
+  "url": "https://www.finra.org/rules-guidance/rulebooks/corporate-organization/notification-member-corporation-and-associated",
+  "fetched": "2026-10-13",
+  "licence": "(c) FINRA; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 356
+ },
+ {
+  "file": "finra_notice_25_09.txt",
+  "title": "FINRA Regulatory Notice 25-09 (Form U5 filing and delivery)",
+  "url": "https://www.finra.org/sites/default/files/2025-08/regulatory-notice-25-09.pdf",
+  "fetched": "2026-10-13",
+  "licence": "(c) FINRA; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 2053
+ },
+ {
+  "file": "usc_15_78c.txt",
+  "title": "15 U.S.C. 78c (2023 ed., govinfo), Securities Exchange Act of 1934 Section 3 (definitions, incl. 3(a)(39) statutory disqualification)",
+  "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap2B-sec78c.htm",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 26120
+ },
+ {
+  "file": "sec_reg_sp_2024_fact_sheet.txt",
+  "title": "SEC fact sheet, Regulation S-P amendments (Release 34-100155)",
+  "url": "https://www.sec.gov/files/34-100155-fact-sheet.pdf",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 808
+ },
+ {
+  "file": "finra_notice_26_10.txt",
+  "title": "FINRA Regulatory Notice 26-10, Intraday margin standards replace the day trading margin requirements (Rule 4210)",
+  "url": "https://www.finra.org/sites/default/files/2026-04/Regulatory-Notice-26-10.pdf",
+  "fetched": "2026-10-13",
+  "licence": "(c) FINRA; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 2663
+ },
+ {
+  "file": "finra_notice_26_11.txt",
+  "title": "FINRA Regulatory Notice 26-11, Updated Rule 4210 interpretations (intraday margin)",
+  "url": "https://www.finra.org/rules-guidance/notices/26-11",
+  "fetched": "2026-10-13",
+  "licence": "(c) FINRA; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 669
+ },
+ {
+  "file": "finra_weekly_2026_04_15.txt",
+  "title": "FINRA weekly update, April 15, 2026 (new intraday margin standards replace day trading margin requirements)",
+  "url": "https://www.finra.org/compliance-tools/weekly-archive/04152026",
+  "fetched": "2026-10-13",
+  "licence": "(c) FINRA; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 1698
+ },
+ {
+  "file": "finra_investor_intraday_margin.txt",
+  "title": "FINRA Investor Insights, Understanding the New Intraday Margin Requirements",
+  "url": "https://www.finra.org/investors/insights/intraday-margin-requirements",
+  "fetched": "2026-10-13",
+  "licence": "(c) FINRA; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 656
+ },
+ {
+  "file": "ecfr_17cfr240_15c6_1.txt",
+  "title": "17 CFR 240.15c6-1, Settlement cycle (T+1)",
+  "url": "https://www.ecfr.gov/current/title-17/section-240.15c6-1",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 488
+ },
+ {
+  "file": "ecfr_17cfr240_15l_1.txt",
+  "title": "17 CFR 240.15l-1, Regulation Best Interest",
+  "url": "https://www.ecfr.gov/current/title-17/section-240.15l-1",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1016
+ },
+ {
+  "file": "ecfr_17cfr240_17a_14.txt",
+  "title": "17 CFR 240.17a-14, Form CRS",
+  "url": "https://www.ecfr.gov/current/title-17/section-240.17a-14",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 761
+ },
+ {
+  "file": "ecfr_17cfr240_17a_3.txt",
+  "title": "17 CFR 240.17a-3, Records to be made by brokers and dealers",
+  "url": "https://www.ecfr.gov/current/title-17/section-240.17a-3",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 6374
+ },
+ {
+  "file": "ecfr_17cfr240_17a_4.txt",
+  "title": "17 CFR 240.17a-4, Records to be preserved by brokers and dealers",
+  "url": "https://www.ecfr.gov/current/title-17/section-240.17a-4",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 6053
+ },
+ {
+  "file": "ecfr_17cfr230_144.txt",
+  "title": "17 CFR 230.144, Rule 144 (restricted and control securities)",
+  "url": "https://www.ecfr.gov/current/title-17/section-230.144",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 6554
+ },
+ {
+  "file": "ecfr_17cfr230_501.txt",
+  "title": "17 CFR 230.501, Regulation D definitions (accredited investor)",
+  "url": "https://www.ecfr.gov/current/title-17/section-230.501",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 2956
+ },
+ {
+  "file": "ecfr_17cfr230_502.txt",
+  "title": "17 CFR 230.502, Regulation D general conditions",
+  "url": "https://www.ecfr.gov/current/title-17/section-230.502",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 2069
+ },
+ {
+  "file": "ecfr_17cfr230_503.txt",
+  "title": "17 CFR 230.503, Form D filing",
+  "url": "https://www.ecfr.gov/current/title-17/section-230.503",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 704
+ },
+ {
+  "file": "ecfr_17cfr230_504.txt",
+  "title": "17 CFR 230.504, Regulation D small offerings exemption",
+  "url": "https://www.ecfr.gov/current/title-17/section-230.504",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 661
+ },
+ {
+  "file": "ecfr_17cfr230_506.txt",
+  "title": "17 CFR 230.506, Regulation D Rule 506 exemption",
+  "url": "https://www.ecfr.gov/current/title-17/section-230.506",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 2516
+ },
+ {
+  "file": "ecfr_31cfr1010_311.txt",
+  "title": "31 CFR 1010.311, Currency transaction reports (filing obligations)",
+  "url": "https://www.ecfr.gov/current/title-31/section-1010.311",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 91
+ },
+ {
+  "file": "ecfr_31cfr1023_320.txt",
+  "title": "31 CFR 1023.320, Suspicious activity reports by brokers or dealers",
+  "url": "https://www.ecfr.gov/current/title-31/section-1023.320",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1892
+ },
+ {
+  "file": "ecfr_17cfr248_subpart_a.txt",
+  "title": "17 CFR Part 248 Subpart A, Regulation S-P (privacy and safeguarding)",
+  "url": "https://www.ecfr.gov/current/title-17/part-248/subpart-A",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 18211
+ },
+ {
+  "file": "ecfr_12cfr220.txt",
+  "title": "12 CFR Part 220, Regulation T (credit by brokers and dealers)",
+  "url": "https://www.ecfr.gov/current/title-12/part-220",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 20693
+ },
+ {
+  "file": "sec_t1_investor_bulletin.txt",
+  "title": "SEC/Investor.gov, New \"T+1\" Settlement Cycle: What Investors Need to Know (Investor Bulletin)",
+  "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/new-t1-settlement-cycle-what-investors-need-know-investor-bulletin",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 508
+ },
+ {
+  "file": "sec_t1_fact_sheet.txt",
+  "title": "SEC fact sheet, Reducing Risk in Clearance and Settlement (Release 34-96930)",
+  "url": "https://www.sec.gov/files/34-96930-fact-sheet_0.pdf",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 819
+ },
+ {
+  "file": "sec_notice_34_105885.txt",
+  "title": "SEC notice of filing, SR-FINRA-2026-014 (Release 34-105885)",
+  "url": "https://www.sec.gov/files/rules/sro/finra/2026/34-105885.pdf",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 2890
+ },
+ {
+  "file": "msrb_rule_g_20.txt",
+  "title": "MSRB Rule G-20, Gifts, Gratuities, Non-Cash Compensation and Expenses of Issuance",
+  "url": "https://www.msrb.org/Rules-and-Interpretations/MSRB-Rules/General/Rule-G-20",
+  "fetched": "2026-10-13",
+  "licence": "(c) MSRB; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 6005
+ },
+ {
+  "file": "msrb_notice_2026_04.txt",
+  "title": "MSRB Notice 2026-04 (Rule G-20 gift limit)",
+  "url": "https://www.msrb.org/sites/default/files/2026-05/MSRB%20Notice%202026-04.pdf",
+  "fetched": "2026-10-13",
+  "licence": "(c) MSRB; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 4696
+ },
+ {
+  "file": "msrb_rule_g_37.txt",
+  "title": "MSRB Rule G-37, Political Contributions and Prohibitions on Municipal Securities Business",
+  "url": "https://www.msrb.org/Rules-and-Interpretations/MSRB-Rules/General/Rule-G-37",
+  "fetched": "2026-10-13",
+  "licence": "(c) MSRB; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 40445
+ },
+ {
+  "file": "msrb_rule_g_15.txt",
+  "title": "MSRB Rule G-15, Confirmation, Clearance, Settlement and Other Uniform Practice Requirements",
+  "url": "https://www.msrb.org/Rules-and-Interpretations/MSRB-Rules/General/Rule-G-15",
+  "fetched": "2026-10-13",
+  "licence": "(c) MSRB; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 49533
+ },
+ {
+  "file": "msrb_rule_g_17.txt",
+  "title": "MSRB Rule G-17, Conduct of Municipal Securities and Municipal Advisory Activities",
+  "url": "https://www.msrb.org/Rules-and-Interpretations/MSRB-Rules/General/Rule-G-17",
+  "fetched": "2026-10-13",
+  "licence": "(c) MSRB; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 35745
+ },
+ {
+  "file": "irs_pub_590a.txt",
+  "title": "IRS Publication 590-A, Contributions to Individual Retirement Arrangements (IRAs)",
+  "url": "https://www.irs.gov/publications/p590a",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 42365
+ },
+ {
+  "file": "irs_pub_590b.txt",
+  "title": "IRS Publication 590-B, Distributions from Individual Retirement Arrangements (IRAs)",
+  "url": "https://www.irs.gov/publications/p590b",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 43593
+ },
+ {
+  "file": "irs_ir_2025_111_2026_limits.txt",
+  "title": "IRS news release IR-2025-111, 401(k) limit increases to $24,500 for 2026, IRA limit increases to $7,500",
+  "url": "https://www.irs.gov/newsroom/401k-limit-increases-to-24500-for-2026-ira-limit-increases-to-7500",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 834
+ },
+ {
+  "file": "irs_rmd_topic.txt",
+  "title": "IRS, Retirement topics: Required minimum distributions (RMDs)",
+  "url": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-required-minimum-distributions-rmds",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 928
+ },
+ {
+  "file": "irs_ira_contribution_limits.txt",
+  "title": "IRS, Retirement topics: IRA contribution limits",
+  "url": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-ira-contribution-limits",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 758
+ },
+ {
+  "file": "irs_able_accounts.txt",
+  "title": "IRS, ABLE accounts: tax benefit for people with disabilities",
+  "url": "https://www.irs.gov/government-entities/federal-state-local-governments/able-accounts-tax-benefit-for-people-with-disabilities",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 335
+ },
+ {
+  "file": "irs_529_plans_qa.txt",
+  "title": "IRS, 529 plans: Questions and answers",
+  "url": "https://www.irs.gov/newsroom/529-plans-questions-and-answers",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1162
+ },
+ {
+  "file": "fincen_ctr_faq.txt",
+  "title": "FinCEN, Frequently Asked Questions Regarding the FinCEN Currency Transaction Report (CTR)",
+  "url": "https://www.fincen.gov/resources/frequently-asked-questions-regarding-fincen-currency-transaction-report-ctr",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 6067
+ },
+ {
+  "file": "fincen_sar_faq_2025_10.txt",
+  "title": "FinCEN, SAR Frequently Asked Questions (October 2025)",
+  "url": "https://www.fincen.gov/system/files/2025-10/SAR-FAQs-October-2025.pdf",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1707
+ },
+ {
+  "file": "ofac_faq_91_lists.txt",
+  "title": "OFAC FAQ 91, What lists does OFAC maintain?",
+  "url": "https://ofac.treasury.gov/faqs/91",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 256
+ },
+ {
+  "file": "ofac_sanctions_list_service.txt",
+  "title": "OFAC, Sanctions List Service",
+  "url": "https://ofac.treasury.gov/sanctions-list-service",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 486
+ },
+ {
+  "file": "sipc_what_sipc_protects.txt",
+  "title": "SIPC, What SIPC Protects",
+  "url": "https://www.sipc.org/for-investors/what-sipc-protects",
+  "fetched": "2026-10-13",
+  "licence": "(c) SIPC; fact-check and paraphrase only, never copied",
+  "words": 943
+ },
+ {
+  "file": "fed_open_market_operations.txt",
+  "title": "Federal Reserve Board, Open Market Operations",
+  "url": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1102
+ },
+ {
+  "file": "investor_gov_ex_dividend.txt",
+  "title": "Investor.gov, Ex-Dividend Dates: When Are You Entitled to Stock and Cash Dividends (fact-check only)",
+  "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/ex-dividend-dates-when-are-you-entitled-stock-and",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 694
+ },
+ {
+  "file": "investor_gov_bonds.txt",
+  "title": "Investor.gov, Bonds (fact-check only)",
+  "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/bonds-or-fixed-income-products/bonds",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1047
+ },
+ {
+  "file": "investor_gov_breakpoint_discounts.txt",
+  "title": "Investor.gov glossary, Breakpoint Discounts or Sales Charge Discounts (fact-check only)",
+  "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/breakpoint-discounts",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 422
+ },
+ {
+  "file": "investor_gov_sales_charge.txt",
+  "title": "Investor.gov glossary, Sales Charge or Sales Load (fact-check only)",
+  "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/sales-charge-or-load",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 38
+ },
+ {
+  "file": "_reference_only/finra_sie_content_outline_2025_10.txt",
+  "title": "FINRA SIE Content Outline (October 2025) -- REFERENCE CORPUS ONLY, never cited or transcribed",
+  "url": "https://www.finra.org/sites/default/files/2025-10/SIE_Content_Outline.pdf",
+  "fetched": "2026-10-13",
+  "licence": "(c) FINRA; reference corpus only",
+  "words": 3388
+ },
+ {
+  "file": "_reference_only/finra_sie_content_outline_2024.txt",
+  "title": "FINRA SIE Content Outline (2024 edition, superseded) -- dated history only: 85 items (75 scored + 10 pretest); REFERENCE CORPUS, never transcribed",
+  "url": "https://www.finra.org/sites/default/files/SIE_Content_Outline.pdf",
+  "fetched": "2026-10-13",
+  "licence": "(c) FINRA; reference corpus only",
+  "words": 3391
+ },
+ {
+  "file": "finra_qualification_exams_page.txt",
+  "title": "FINRA, Qualification Exams page (exam list incl. representative-level and NASAA state law exams)",
+  "url": "https://www.finra.org/registration-exams-ce/qualification-exams",
+  "fetched": "2026-10-13",
+  "licence": "(c) FINRA; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 3769
+ },
+ {
+  "file": "investor_gov_stocks.txt",
+  "title": "Investor.gov, Stocks (liquidation order: bondholders, then preferred, then common; fact-check only)",
+  "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/stocks",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1174
+ },
+ {
+  "file": "sec_ib_corporate_bonds.txt",
+  "title": "SEC Office of Investor Education and Advocacy, Investor Bulletin: What Are Corporate Bonds? (claim priority; premium/discount yields)",
+  "url": "https://www.sec.gov/files/ib_corporatebonds.pdf",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 3031
+ },
+ {
+  "file": "finra_investor_bond_yield.txt",
+  "title": "FINRA Investor Insights, Bond Yield and Return (coupon, current yield, YTM, YTC)",
+  "url": "https://www.finra.org/investors/insights/bond-yield-return",
+  "fetched": "2026-10-13",
+  "licence": "(c) FINRA; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 1097
+ },
+ {
+  "file": "msrb_about.txt",
+  "title": "MSRB, About the Municipal Securities Rulemaking Board (rules enforced by the SEC, FINRA and bank regulators)",
+  "url": "https://www.msrb.org/About-Municipal-Securities-Rulemaking-Board",
+  "fetched": "2026-10-13",
+  "licence": "(c) MSRB; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 659
+ },
+ {
+  "file": "finra_about.txt",
+  "title": "FINRA, About FINRA (SRO for member broker-dealers under SEC oversight)",
+  "url": "https://www.finra.org/about",
+  "fetched": "2026-10-13",
+  "licence": "(c) FINRA; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 479
+ },
+ {
+  "file": "investor_gov_state_regulators.txt",
+  "title": "Investor.gov glossary, State Securities Regulators (blue-sky laws; fact-check only)",
+  "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/state-securities-regulators",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 278
+ },
+ {
+  "file": "irs_irm_4_26_1.txt",
+  "title": "IRS Internal Revenue Manual 4.26.1, Introduction and Program Structure (BSA; money laundering placement, layering, integration)",
+  "url": "https://www.irs.gov/irm/part4/irm_04-026-001",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 3660
+ },
+ {
+  "file": "investor_gov_primary_market.txt",
+  "title": "Investor.gov glossary, Primary Market (fact-check only)",
+  "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/primary-market",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 18
+ },
+ {
+  "file": "investor_gov_secondary_market.txt",
+  "title": "Investor.gov glossary, Secondary Market (fact-check only)",
+  "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/secondary-market",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 10
+ },
+ {
+  "file": "msrb_rule_g_11.txt",
+  "title": "MSRB Rule G-11, Primary Offering Practices (syndicate, syndicate manager, selling group)",
+  "url": "https://www.msrb.org/Rules-and-Interpretations/MSRB-Rules/General/Rule-G-11",
+  "fetched": "2026-10-13",
+  "licence": "(c) MSRB; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 12472
+ },
+ {
+  "file": "finra_investor_options.txt",
+  "title": "FINRA Investor Insights, Options (holder max loss = premium; writer max profit = premium; uncovered call)",
+  "url": "https://www.finra.org/investors/investing/investment-products/options",
+  "fetched": "2026-10-13",
+  "licence": "(c) FINRA; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 4467
+ },
+ {
+  "file": "sec_about_mission.txt",
+  "title": "SEC, Mission (About the SEC)",
+  "url": "https://www.sec.gov/about/mission",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 489
+ },
+ {
+  "file": "sec_about.txt",
+  "title": "SEC, About the SEC",
+  "url": "https://www.sec.gov/about",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 168
+ },
+ {
+  "file": "investor_gov_role_sec.txt",
+  "title": "Investor.gov, The Role of the SEC",
+  "url": "https://www.investor.gov/introduction-investing/investing-basics/role-sec",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 163
+ },
+ {
+  "file": "investor_gov_laws_govern.txt",
+  "title": "Investor.gov, The Laws That Govern the Securities Industry",
+  "url": "https://www.investor.gov/introduction-investing/investing-basics/role-sec/laws-govern-securities-industry",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1618
+ },
+ {
+  "file": "sec_transfer_agents.txt",
+  "title": "SEC Division of Trading and Markets, Transfer Agents",
+  "url": "https://www.sec.gov/about/divisions-offices/division-trading-markets/transfer-agents",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1604
+ },
+ {
+  "file": "finra_rule_2266.txt",
+  "title": "FINRA Rule 2266, SIPC Information",
+  "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2266",
+  "fetched": "2026-10-13",
+  "licence": "(c) FINRA; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 221
+ },
+ {
+  "file": "finra_rule_4311.txt",
+  "title": "FINRA Rule 4311, Carrying Agreements",
+  "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/4311",
+  "fetched": "2026-10-13",
+  "licence": "(c) FINRA; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 1897
+ },
+ {
+  "file": "finra_rule_5250.txt",
+  "title": "FINRA Rule 5250, Payments for Market Making",
+  "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/5250",
+  "fetched": "2026-10-13",
+  "licence": "(c) FINRA; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 467
+ },
+ {
+  "file": "msrb_rule_g_42.txt",
+  "title": "MSRB Rule G-42, Duties of Non-Solicitor Municipal Advisors",
+  "url": "https://www.msrb.org/Rules-and-Interpretations/MSRB-Rules/General/Rule-G-42",
+  "fetched": "2026-10-13",
+  "licence": "(c) MSRB; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 12767
+ },
+ {
+  "file": "fed_who_we_are.txt",
+  "title": "Federal Reserve Board, Who We Are (the Fed explained)",
+  "url": "https://www.federalreserve.gov/aboutthefed/fedexplained/who-we-are.htm",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1735
+ },
+ {
+  "file": "fdic_understanding_deposit_insurance.txt",
+  "title": "FDIC, Understanding Deposit Insurance",
+  "url": "https://www.fdic.gov/resources/deposit-insurance/understanding-deposit-insurance",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 666
+ },
+ {
+  "file": "treasury_role.txt",
+  "title": "U.S. Department of the Treasury, Role of the Treasury",
+  "url": "https://home.treasury.gov/about/general-information/role-of-the-treasury",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 423
+ },
+ {
+  "file": "ecfr_17cfr230_144a.txt",
+  "title": "17 CFR 230.144A, Private resales of securities to institutions (qualified institutional buyer)",
+  "url": "https://www.ecfr.gov/current/title-17/section-230.144A",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 2984
+ },
+ {
+  "file": "sec_tm_national_securities_exchanges.txt",
+  "title": "SEC Division of Trading and Markets, National Securities Exchanges (list of registered exchanges)",
+  "url": "https://www.sec.gov/about/divisions-offices/division-trading-markets/national-securities-exchanges",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 441
+ },
+ {
+  "file": "sec_tm_clearing_agencies.txt",
+  "title": "SEC Division of Trading and Markets, Clearing Agencies (registered clearing agencies)",
+  "url": "https://www.sec.gov/about/divisions-offices/division-trading-markets/clearing-agencies",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1203
+ },
+ {
+  "file": "fed_designated_fmus.txt",
+  "title": "Federal Reserve Board, Designated Financial Market Utilities (DTC, NSCC, OCC descriptions)",
+  "url": "https://www.federalreserve.gov/paymentsystems/designated_fmu_about.htm",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1449
+ },
+ {
+  "file": "investor_gov_state_securities_regulators.txt",
+  "title": "Investor.gov, State Securities Regulators (fact-check only)",
+  "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/state-securities-regulators",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 277
+ },
+ {
+  "file": "investor_gov_blue_sky_laws.txt",
+  "title": "Investor.gov, Blue Sky Laws (fact-check only)",
+  "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/blue-sky-laws",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 84
+ },
+ {
+  "file": "usc_15_78o_4.txt",
+  "title": "15 U.S.C. 78o-4 (2023 ed., govinfo), Securities Exchange Act Section 15B, Municipal securities (MSRB; municipal advisors)",
+  "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap2B-sec78o-4.htm",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 8358
+ },
+ {
+  "file": "usc_15_80b_2.txt",
+  "title": "15 U.S.C. 80b-2 (2023 ed., govinfo), Investment Advisers Act Section 202, Definitions (investment adviser)",
+  "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap2D-subchapII-sec80b-2.htm",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 5052
+ },
+ {
+  "file": "usc_15_77b.txt",
+  "title": "15 U.S.C. 77b (2023 ed., govinfo), Securities Act Section 2, Definitions (issuer, underwriter)",
+  "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap2A-subchapI-sec77b.htm",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 4167
+ },
+ {
+  "file": "usc_15_78ccc.txt",
+  "title": "15 U.S.C. 78ccc (2023 ed., govinfo), SIPA Section 3, Securities Investor Protection Corporation (membership)",
+  "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap2B-1-sec78ccc.htm",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 2807
+ },
+ {
+  "file": "usc_15_80a_17.txt",
+  "title": "15 U.S.C. 80a-17 (2023 ed., govinfo), Investment Company Act Section 17, Transactions of certain affiliated persons and underwriters (17(f) custody of fund assets)",
+  "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap2D-subchapI-sec80a-17.htm",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 2838
+ },
+ {
+  "file": "irs_agency_mission.txt",
+  "title": "IRS, The Agency, its Mission and Statutory Authority",
+  "url": "https://www.irs.gov/about-irs/the-agency-its-mission-and-statutory-authority",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 264
+ },
+ {
+  "file": "usc_15_77w.txt",
+  "title": "15 U.S.C. 77w (2023 ed., govinfo), Securities Act Section 23, Unlawful representations",
+  "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap2A-subchapI-sec77w.htm",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 216
+ },
+ {
+  "file": "ecfr_17cfr229_202.txt",
+  "title": "17 CFR 229.202, Regulation S-K Item 202, Description of registrant's securities (dividend, conversion, redemption, voting, liquidation, preemption; warrants and rights; depositary receipts)",
+  "url": "https://www.ecfr.gov/current/title-17/section-229.202",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 2513
+ },
+ {
+  "file": "finra_rule_11840.txt",
+  "title": "FINRA Rule 11840, Rights and Warrants",
+  "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/11840",
+  "fetched": "2026-10-13",
+  "licence": "(c) FINRA; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 615
+ },
+ {
+  "file": "sec_adr_investor_bulletin.txt",
+  "title": "SEC Office of Investor Education and Advocacy, Investor Bulletin: American Depositary Receipts (August 2012)",
+  "url": "https://www.sec.gov/investor/alerts/adr-bulletin.pdf",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1406
+ },
+ {
+  "file": "investor_gov_adrs.txt",
+  "title": "Investor.gov glossary, American Depositary Receipts (ADRs) (fact-check only)",
+  "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/american-depositary-receipts-adrs",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 119
+ },
+ {
+  "file": "investor_gov_convertible_securities.txt",
+  "title": "Investor.gov glossary, Convertible Securities (fact-check only)",
+  "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/convertible-securities",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 896
+ },
+ {
+  "file": "investor_gov_cumulative_voting.txt",
+  "title": "Investor.gov glossary, Cumulative Voting (fact-check only)",
+  "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/cumulative-voting",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 153
+ },
+ {
+  "file": "investor_gov_restricted_securities.txt",
+  "title": "Investor.gov glossary, Restricted Securities (fact-check only)",
+  "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/restricted-securities",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 279
+ },
+ {
+  "file": "investor_gov_callable_bonds.txt",
+  "title": "Investor.gov glossary, Callable or Redeemable Bonds (fact-check only)",
+  "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/callable-or-redeemable-bonds",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 294
+ },
+ {
+  "file": "finra_investor_stocks.txt",
+  "title": "FINRA Investors, Stocks (types of stock: common, preferred, classes)",
+  "url": "https://www.finra.org/investors/investing/investment-products/stocks",
+  "fetched": "2026-10-13",
+  "licence": "(c) FINRA; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 3760
+ },
+ {
+  "file": "finra_investor_bankruptcy_shareholders.txt",
+  "title": "FINRA Investor Insights, What a Corporate Bankruptcy Means for Shareholders (2021-11-16)",
+  "url": "https://www.finra.org/investors/insights/what-corporate-bankruptcy-means-shareholders",
+  "fetched": "2026-10-13",
+  "licence": "(c) FINRA; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 681
+ },
+ {
+  "file": "finra_investor_spac_warrants.txt",
+  "title": "FINRA Investor Insights, SPAC Warrants: 5 Tips to Avoid Missed Opportunities",
+  "url": "https://www.finra.org/investors/insights/spac-warrants-5-tips",
+  "fetched": "2026-10-13",
+  "licence": "(c) FINRA; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 1080
+ },
+ {
+  "file": "usc_15_77d.txt",
+  "title": "15 U.S.C. 77d (2023 ed., govinfo), Securities Act of 1933 Section 4 (exempted transactions)",
+  "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap2A-subchapI-sec77d.htm",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 4008
+ },
+ {
+  "file": "usc_15_77e.txt",
+  "title": "15 U.S.C. 77e (2023 ed., govinfo), Securities Act of 1933 Section 5 (prohibitions before registration)",
+  "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap2A-subchapI-sec77e.htm",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 2720
+ },
+ {
+  "file": "usc_15_77h.txt",
+  "title": "15 U.S.C. 77h (2023 ed., govinfo), Securities Act of 1933 Section 8 (taking effect of registration statements)",
+  "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap2A-subchapI-sec77h.htm",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 879
+ },
+ {
+  "file": "usc_15_77j.txt",
+  "title": "15 U.S.C. 77j (2023 ed., govinfo), Securities Act of 1933 Section 10 (information required in prospectus)",
+  "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap2A-subchapI-sec77j.htm",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1007
+ },
+ {
+  "file": "usc_15_77r.txt",
+  "title": "15 U.S.C. 77r (2023 ed., govinfo), Securities Act of 1933 Section 18 (covered securities, state preemption)",
+  "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap2A-subchapI-sec77r.htm",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 2742
+ },
+ {
+  "file": "ecfr_17cfr230_415.txt",
+  "title": "17 CFR 230.415, Rule 415 (delayed or continuous offering: shelf registration)",
+  "url": "https://www.ecfr.gov/current/title-17/section-230.415",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1319
+ },
+ {
+  "file": "ecfr_17cfr230_147.txt",
+  "title": "17 CFR 230.147, Rule 147 (intrastate offers and sales)",
+  "url": "https://www.ecfr.gov/current/title-17/section-230.147",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1645
+ },
+ {
+  "file": "ecfr_17cfr230_430.txt",
+  "title": "17 CFR 230.430, Rule 430 (prospectus before effective date)",
+  "url": "https://www.ecfr.gov/current/title-17/section-230.430",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 406
+ },
+ {
+  "file": "ecfr_17cfr230_134.txt",
+  "title": "17 CFR 230.134, Rule 134 (communications not deemed a prospectus)",
+  "url": "https://www.ecfr.gov/current/title-17/section-230.134",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1655
+ },
+ {
+  "file": "ecfr_17cfr230_215.txt",
+  "title": "17 CFR 230.215, Rule 215 (accredited investor)",
+  "url": "https://www.ecfr.gov/current/title-17/section-230.215",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 54
+ },
+ {
+  "file": "ecfr_17cfr230_145.txt",
+  "title": "17 CFR 230.145, Rule 145 (reclassifications, mergers)",
+  "url": "https://www.ecfr.gov/current/title-17/section-230.145",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1334
+ },
+ {
+  "file": "usc_15_77c.txt",
+  "title": "15 U.S.C. 77c (2023 ed., govinfo), Securities Act of 1933 Section 3 (exempted securities)",
+  "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap2A-subchapI-sec77c.htm",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 6298
+ },
+ {
+  "file": "investor_gov_quiet_period.txt",
+  "title": "Investor.gov glossary, Quiet period",
+  "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/quiet-period",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); fact-check only, never copied",
+  "words": 233
+ },
+ {
+  "file": "investor_gov_reg_d.txt",
+  "title": "Investor.gov glossary, Regulation D offerings",
+  "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/regulation-d-offerings",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); fact-check only, never copied",
+  "words": 326
+ },
+ {
+  "file": "sec_ipo_investor_bulletin.txt",
+  "title": "SEC Investor Bulletin: Investing in an IPO (PDF)",
+  "url": "https://www.sec.gov/files/ipo-investorbulletin.pdf",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); fact-check only, never copied",
+  "words": 3873
+ },
+ {
+  "file": "sec_rule_144_fast_answer.txt",
+  "title": "SEC: Rule 144 selling restricted and control securities",
+  "url": "https://www.sec.gov/about/reports-publications/investorpubsrule144",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); fact-check only, never copied",
+  "words": 1209
+ },
+ {
+  "file": "ecfr_17cfr229_508.txt",
+  "title": "17 CFR 229.508, Regulation S-K Item 508 (plan of distribution)",
+  "url": "https://www.ecfr.gov/current/title-17/section-229.508",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1704
+ },
+ {
+  "file": "ecfr_17cfr240_15c2_12.txt",
+  "title": "17 CFR 240.15c2-12, Municipal securities disclosure (official statement)",
+  "url": "https://www.ecfr.gov/current/title-17/section-240.15c2-12",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 3659
+ },
+ {
+  "file": "msrb_rule_g_32.txt",
+  "title": "MSRB Rule G-32, Disclosures in connection with primary offerings",
+  "url": "https://www.msrb.org/Rules-and-Interpretations/MSRB-Rules/General/Rule-G-32",
+  "fetched": "2026-10-13",
+  "licence": "(c) MSRB; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 23878
+ },
+ {
+  "file": "msrb_rule_g_34.txt",
+  "title": "MSRB Rule G-34, CUSIP numbers, new issue and market information",
+  "url": "https://www.msrb.org/Rules-and-Interpretations/MSRB-Rules/General/Rule-G-34",
+  "fetched": "2026-10-13",
+  "licence": "(c) MSRB; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 12243
+ },
+ {
+  "file": "msrb_529_customer_protection.txt",
+  "title": "MSRB, Customer Protection Obligations Relating to the Marketing of 529 College Savings Plans",
+  "url": "https://www.msrb.org/Customer-Protection-Obligations-Relating-Marketing-529-College-Savings-Plans",
+  "fetched": "2026-10-13",
+  "licence": "(c) MSRB; fact-check and paraphrase only, never copied",
+  "words": 3657
+ },
+ {
+  "file": "msrb_529_plan_basics.txt",
+  "title": "MSRB, 529 Plan Basics",
+  "url": "https://www.msrb.org/529-Plan-Basics",
+  "fetched": "2026-10-13",
+  "licence": "(c) MSRB; fact-check and paraphrase only, never copied",
+  "words": 519
+ },
+ {
+  "file": "fed_discount_rate.txt",
+  "title": "Federal Reserve Board, The discount rate (discount window)",
+  "url": "https://www.federalreserve.gov/monetarypolicy/discountrate.htm",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 2375
+ },
+ {
+  "file": "fed_reserve_requirements.txt",
+  "title": "Federal Reserve Board, Reserve requirements",
+  "url": "https://www.federalreserve.gov/monetarypolicy/reservereq.htm",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 5589
+ },
+ {
+  "file": "fed_fomc.txt",
+  "title": "Federal Reserve Board, Federal Open Market Committee",
+  "url": "https://www.federalreserve.gov/monetarypolicy/fomc.htm",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 884
+ },
+ {
+  "file": "fed_h10_exchange_rates.txt",
+  "title": "Federal Reserve Board, H.10 Foreign exchange rates release",
+  "url": "https://www.federalreserve.gov/releases/h10/current/",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 592
+ },
+ {
+  "file": "bea_what_to_know_gdp.txt",
+  "title": "BEA, What to know about GDP",
+  "url": "https://www.bea.gov/resources/learning-center/what-to-know-gdp",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 643
+ },
+ {
+  "file": "bea_gdp.txt",
+  "title": "BEA, Gross domestic product",
+  "url": "https://www.bea.gov/data/gdp/gross-domestic-product",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 517
+ },
+ {
+  "file": "bea_international_transactions.txt",
+  "title": "BEA, U.S. international transactions",
+  "url": "https://www.bea.gov/data/intl-trade-investment/international-transactions",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 597
+ },
+ {
+  "file": "finra_notice_98_05.txt",
+  "title": "NASD Notice to Members 98-05, third market trading rules",
+  "url": "https://www.finra.org/rules-guidance/notices/98-05",
+  "fetched": "2026-10-13",
+  "licence": "(c) FINRA; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 2963
+ },
+ {
+  "file": "bea_nipa_glossary.txt",
+  "title": "BEA, Glossary: National Income and Product Accounts (NIPA handbook, Nov 2019)",
+  "url": "https://www.bea.gov/resources/methodologies/nipa-handbook/pdf/glossary.pdf",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 13479
+ },
+ {
+  "file": "fed_faq_monetary_vs_fiscal.txt",
+  "title": "Federal Reserve Board FAQ, What is the difference between monetary policy and fiscal policy",
+  "url": "https://www.federalreserve.gov/faqs/money_12855.htm",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 465
+ },
+ {
+  "file": "fed_pf_conducting_monetary_policy.txt",
+  "title": "Federal Reserve, Purposes and Functions, Section 3: Conducting Monetary Policy",
+  "url": "https://www.federalreserve.gov/aboutthefed/files/pf_3.pdf",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 12433
+ },
+ {
+  "file": "sec_beginners_guide_financial_statements.txt",
+  "title": "SEC, Beginners' Guide to Financial Statements",
+  "url": "https://www.sec.gov/about/reports-publications/beginners-guide-financial-statements",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); fact-check only, never copied",
+  "words": 3066
+ },
+ {
+  "file": "ecfr_17cfr242_300.txt",
+  "title": "17 CFR 242.300, Regulation ATS definitions (alternative trading system)",
+  "url": "https://www.ecfr.gov/current/title-17/section-242.300",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 688
+ },
+ {
+  "file": "usc_15_77ooo.txt",
+  "title": "15 U.S.C. 77ooo (2023 ed., govinfo), Trust Indenture Act Section 315, Duties and responsibility of the trustee",
+  "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap2A-subchapIII-sec77ooo.htm",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1119
+ },
+ {
+  "file": "sec_edgar_participating_preferred_cod.txt",
+  "title": "Issuer certificate of designations, Series A Junior Participating Preferred Stock (SEC EDGAR 8-K exhibit 3.1, filed 2012-01-26)",
+  "url": "https://www.sec.gov/Archives/edgar/data/1110803/000119312512024545/d288494dex31.htm",
+  "fetched": "2026-10-13",
+  "licence": "issuer filing on SEC EDGAR; fact-check of a feature definition only, paraphrase, never copied; issuer not named in print",
+  "words": 2795
+ },
+ {
+  "file": "sec_edgar_cumulative_preferred_424b5.txt",
+  "title": "Issuer prospectus supplement, cumulative redeemable perpetual preferred shares (SEC EDGAR 424B5, filed 2021-05-05)",
+  "url": "https://www.sec.gov/Archives/edgar/data/1166663/000119312521151937/d400966d424b5.htm",
+  "fetched": "2026-10-13",
+  "licence": "issuer filing on SEC EDGAR; fact-check of a feature definition only, paraphrase, never copied; issuer not named in print",
+  "words": 39131
+ },
+ {
+  "file": "sec_edgar_noncumulative_preferred_424b5.txt",
+  "title": "Issuer prospectus supplement, fixed rate noncumulative perpetual preferred stock (SEC EDGAR 424B5, filed 2023-05-15)",
+  "url": "https://www.sec.gov/Archives/edgar/data/899051/000110465923060326/tm2310215-1_424b5.htm",
+  "fetched": "2026-10-13",
+  "licence": "issuer filing on SEC EDGAR; fact-check of a feature definition only, paraphrase, never copied; issuer not named in print",
+  "words": 48067
+ },
+ {
+  "file": "bea_composite_indexes_1980.txt",
+  "title": "BEA news release, Composite Indexes of Leading, Coincident, and Lagging Indicators (June 30, 1980; FRASER)",
+  "url": "https://fraser.stlouisfed.org/files/docs/publications/bea/newsreleases/bea_newsreleases_19800630.pdf",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); fact-check only, never copied",
+  "words": 1858
+ },
+ {
+  "file": "dallasfed_trade_deficits_2025.txt",
+  "title": "Dallas Fed, Are trade deficits good or bad, and can tariffs reduce them? (2025)",
+  "url": "https://www.dallasfed.org/research/economics/2025/0904",
+  "fetched": "2026-10-13",
+  "licence": "(c) Federal Reserve Bank; fact-check only, never copied",
+  "words": 2159
+ },
+ {
+  "file": "richmondfed_dollar_appreciation_2022.txt",
+  "title": "Richmond Fed Macro Minute, Dollar Appreciation and Inflation (Oct 18, 2022)",
+  "url": "https://www.richmondfed.org/research/national_economy/macro_minute/2022/mm_10_18_22",
+  "fetched": "2026-10-13",
+  "licence": "(c) Federal Reserve Bank; fact-check only, never copied",
+  "words": 482
+ },
+ {
+  "file": "richmondfed_friedman_dissenter_2024.txt",
+  "title": "Richmond Fed Econ Focus Q3 2024, Economic History: Milton Friedman, Dissenter",
+  "url": "https://www.richmondfed.org/publications/research/econ_focus/2024/q3_economic_history",
+  "fetched": "2026-10-13",
+  "licence": "(c) Federal Reserve Bank; fact-check only, never copied",
+  "words": 3131
+ },
+ {
+  "file": "richmondfed_business_cycles_2026.txt",
+  "title": "Richmond Fed Economic Brief 26-07, Business Cycles (2026)",
+  "url": "https://www.richmondfed.org/publications/research/economic_brief/2026/eb_26-07",
+  "fetched": "2026-10-13",
+  "licence": "(c) Federal Reserve Bank; fact-check only, never copied",
+  "words": 1552
+ },
+ {
+  "file": "clevelandfed_consumer_price_data.txt",
+  "title": "Cleveland Fed, Consumer Price Data and Measures Explained",
+  "url": "https://www.clevelandfed.org/center-for-inflation-research/consumer-price-data",
+  "fetched": "2026-10-13",
+  "licence": "(c) Federal Reserve Bank; fact-check only, never copied",
+  "words": 1795
+ },
+ {
+  "file": "clevelandfed_how_inflation_measured.txt",
+  "title": "Cleveland Fed, How is Inflation Measured?",
+  "url": "https://www.clevelandfed.org/center-for-inflation-research/inflation-explained-your-guide-to-inflation-basics/how-is-inflation-measured",
+  "fetched": "2026-10-13",
+  "licence": "(c) Federal Reserve Bank; fact-check only, never copied",
+  "words": 1831
+ },
+ {
+  "file": "bea_prices_inflation.txt",
+  "title": "BEA, What to know: Prices and inflation",
+  "url": "https://www.bea.gov/resources/learning-center/what-to-know-prices-inflation",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); fact-check only, never copied",
+  "words": 670
+ },
+ {
+  "file": "fed_fomc_longer_run_goals.txt",
+  "title": "FOMC Statement on Longer-Run Goals and Monetary Policy Strategy",
+  "url": "https://www.federalreserve.gov/monetarypolicy/files/FOMC_LongerRunGoals.pdf",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); fact-check only, never copied",
+  "words": 658
+ },
+ {
+  "file": "ecfr_17cfr230_431.txt",
+  "title": "17 CFR 230.431, Rule 431 (summary prospectuses)",
+  "url": "https://www.ecfr.gov/current/title-17/section-230.431",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1079
+ },
+ {
+  "file": "ecfr_17cfr230_164.txt",
+  "title": "17 CFR 230.164, Rule 164 (post-filing free writing prospectuses)",
+  "url": "https://www.ecfr.gov/current/title-17/section-230.164",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1002
+ },
+ {
+  "file": "ecfr_17cfr230_433.txt",
+  "title": "17 CFR 230.433, Rule 433 (conditions to permissible post-filing free writing prospectuses)",
+  "url": "https://www.ecfr.gov/current/title-17/section-230.433",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 4056
+ },
+ {
+  "file": "ecfr_17cfr230_172.txt",
+  "title": "17 CFR 230.172, Rule 172 (delivery of prospectuses)",
+  "url": "https://www.ecfr.gov/current/title-17/section-230.172",
+  "fetched": "2026-10-13",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 499
+ },
+ {
+  "file": "finra_rule_2269.txt",
+  "title": "FINRA Rule 2269, Disclosure of Participation or Interest in Primary or Secondary Distribution",
+  "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2269",
+  "fetched": "2026-10-13",
+  "licence": "(c) FINRA; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 144
+ }
+]

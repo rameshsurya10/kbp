@@ -18,7 +18,7 @@ A note on sources. In this chapter, federal workplace rules come from OSHA (the 
 
 ## How infections spread: the chain of infection
 
-CDC describes the spread of an infection as a chain. An infectious agent lives in a reservoir, leaves it by a portal of exit, travels by some mode of transmission, gets in through a portal of entry, and infects a susceptible host. [VERIFY: CDC Principles of Epidemiology, Lesson 1 Section 10 (cdc_chain_of_infection.txt)] Figure F9 draws the six links as a loop and gives a phlebotomy example of each.
+CDC describes the spread of an infection as a chain. An infectious agent lives in a reservoir, leaves it by a portal of exit, travels by some mode of transmission, gets in through a portal of entry, and infects a susceptible host. [VERIFY: CDC Principles of Epidemiology, Lesson 1 Section 10 (cdc_chain_of_infection.txt)] Figure F6 draws the six links as a loop and gives a phlebotomy example of each.
 
 - **Infectious agent.** The organism itself. For a phlebotomist the agents of most concern are the bloodborne ones, such as hepatitis B virus (HBV) and the human immunodeficiency virus (HIV). [VERIFY: OSHA 29 CFR 1910.1030(b), Bloodborne Pathogens (osha_29cfr1910_1030.txt)]
 - **Reservoir.** The place where the agent normally lives and multiplies. People, animals and the environment can all be reservoirs, and a person can carry an agent with no symptoms at all; chronic carriers of hepatitis B are one example. [VERIFY: CDC Principles of Epidemiology L1 S10, Reservoir (cdc_chain_of_infection.txt)]
@@ -29,7 +29,7 @@ CDC describes the spread of an infection as a chain. An infectious agent lives i
 
 Infection control works by cutting the chain. Control measures are usually aimed at whichever link is easiest to break in the setting at hand: cleaning removes a reservoir, hand hygiene interrupts transmission, gloves and face protection guard the portals of entry, and vaccination makes the host resistant. [VERIFY: CDC Principles of Epidemiology L1 S10, Implications for public health (cdc_chain_of_infection.txt)] Remove one link and the agent cannot complete its trip.
 
-![Figure F9. The six links of the chain of infection, with a way to break each one at the draw station](../figures/src/f09-chain-of-infection.svg "Figure F9"){width=6.5in}
+![Figure F6. The six links of the chain of infection, with a way to break each one at the draw station](../figures/src/f09-chain-of-infection.svg "Figure F6"){width=6.5in}
 
 *Figure: original illustration by the author.*
 
@@ -94,7 +94,7 @@ A garment that blood soaks through comes off immediately or as soon as feasible.
 
 ### Putting PPE on and taking it off
 
-The order matters because the outside of used PPE is the dirtiest surface you will touch. CDC publishes one sequence for putting PPE on (donning) and two acceptable ones for taking it off (doffing); Figure F10 follows its first example. [VERIFY: CDC Sequence for Putting On and Removing PPE, CS250672-E (cdc_ppe_sequence.txt)]
+The order matters because the outside of used PPE is the dirtiest surface you will touch. CDC publishes one sequence for putting PPE on (donning) and two acceptable ones for taking it off (doffing); Figure F7 follows its first example. [VERIFY: CDC Sequence for Putting On and Removing PPE, CS250672-E (cdc_ppe_sequence.txt)]
 
 **Donning, in order:**
 
@@ -119,7 +119,7 @@ While you work, keep gloved hands away from your face, touch as few surfaces as 
 
 Everything except a respirator comes off before you leave the patient's room. A respirator comes off after you are out of the room and the door is closed. If your hands become contaminated at any step, clean them before going on. CDC's second example removes the gown and gloves together in one motion, peeling the gloves off as the gown is rolled inside out; follow whichever method your facility teaches. [VERIFY: CDC How to Safely Remove PPE, Examples 1 and 2 (cdc_ppe_sequence.txt)]
 
-![Figure F10. Donning and doffing order for gown, mask or respirator, eye protection and gloves](../figures/src/f10-ppe-sequence.svg "Figure F10"){width=6.5in}
+![Figure F7. Donning and doffing order for gown, mask or respirator, eye protection and gloves](../figures/src/f10-ppe-sequence.svg "Figure F7"){width=6.5in}
 
 *Figure: original illustration by the author.*
 
@@ -133,7 +133,7 @@ Some infections need more than Standard Precautions. CDC's **Transmission-Based 
 | Droplet | Large droplets from coughing, sneezing or talking, over a short distance | Influenza, pertussis (whooping cough) | A mask, put on as you enter; the patient wears a mask if moved |
 | Airborne | Tiny particles that stay infectious in the air over distance | Tuberculosis, measles, chickenpox | A fit-tested N95 or higher respirator; the patient stays in an airborne infection isolation room |
 
-[VERIFY: CDC Transmission-Based Precautions (cdc_transmission_based_precautions.txt) + CDC Isolation Precautions 2007 I.B.3.a-c (cdc_isolation_precautions_2007.txt)]
+[VERIFY: CDC Transmission-Based Precautions (cdc_transmission_based_precautions.txt) + CDC Isolation Precautions 2007 I.B.3.a-c, I.C.1.a (cdc_isolation_precautions_2007.txt)]
 
 **Contact Precautions.** Patients are placed in a single room where one is available. Wear a gown and gloves for every interaction that may involve touching the patient or the patient's surroundings; put them on when you enter and take them off before you leave. Equipment should be disposable or dedicated to that patient; anything that must be shared, such as a blood pressure cuff, is cleaned and disinfected before it is used on anyone else. [VERIFY: CDC Transmission-Based Precautions, Contact (cdc_transmission_based_precautions.txt)]
 
@@ -393,7 +393,7 @@ Fainting (syncope) happens when the brain is briefly short of blood and the pers
 
 Prevention starts before the needle. Ask whether the patient has fainted during earlier draws; a patient who has should lie down for the collection. [VERIFY: MedlinePlus Fainting, Home Care (medlineplus_fainting.txt) + WHO 2010, 2.2.3 Step 2 (who_drawing_blood_2010.txt)]
 
-If a patient starts to faint during a draw, stop: release the tourniquet, withdraw the needle and hold pressure, and keep the patient from falling. [VERIFY: WHO 2010, 4.2.3 Table 4.1, mild vasovagal reaction (who_drawing_blood_2010.txt)] Once the patient is safely down, match your response to what you see:
+If a patient starts to faint during a draw, stop: release the tourniquet, withdraw the needle and hold pressure, and keep the patient from falling. [VERIFY: WHO 2010, 4.2.3 Table 4.1, mild vasovagal reaction (who_drawing_blood_2010.txt) + Hamad Medical Corporation lab guide, Complications, 3. Dizziness / Syncope (hamad_venous_collection_complications.txt)] Once the patient is safely down, match your response to what you see:
 
 | What you see | What you do |
 |---|---|
@@ -1642,7 +1642,7 @@ C. Have him lie down for the draw
 D. Tell him to skip the test and reschedule with his provider
 
 ### Answer key
-**Q97: C** — Correct: a patient who faints with blood draws should lie down for the test, which keeps blood flowing to the brain and prevents a fall [VERIFY: MedlinePlus Fainting, Home Care + StatPearls Phlebotomy NBK574569]. Why not the others: A changes the speed but not the risk, and a rushed draw is harder to stop safely; B puts him in the position from which a faint causes the worst fall; D withholds a test the provider ordered when a simple change in position can manage the risk.
+**Q97: C** — Correct: a patient who faints with blood draws should lie down for the test, which keeps blood flowing to the brain and prevents a fall [VERIFY: MedlinePlus Fainting, Home Care + WHO 2010, 2.2.3 Step 2]. Why not the others: A changes the speed but not the risk, and a rushed draw is harder to stop safely; B puts him in the position from which a faint causes the worst fall; D withholds a test the provider ordered when a simple change in position can manage the risk.
 
 <!-- TAG: d1 -->
 

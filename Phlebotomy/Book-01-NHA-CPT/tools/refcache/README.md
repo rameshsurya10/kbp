@@ -125,3 +125,32 @@ MedlinePlus page (Playwright `innerText`; curl gets 403 from CDC).
 sampling* article, not the heel-stick page. Nothing in the manuscript cites it.
 
 Added 2026-10-08 (Task 11, Ch8 processing; 18 files, curl + HTML/PDF to text): osha_quickfacts_centrifuges.txt, ecfr_49cfr173_199_category_b.txt, ecfr_49cfr40_3_definitions.txt, ecfr_49cfr40_83_lab_accessioning.txt (US gov; paraphrase only); chi_health_best_specimens.txt, mlabs_test_ammonia.txt, mlabs_test_bilirubin_total.txt, mlabs_test_lactic_acid_plasma.txt, mlabs_test_cold_agglutinins.txt, mlabs_submitting_specimen.txt, uw_testguide_cryoglobulin.txt, ummc_cryoglobulin.txt, ummc_lactate.txt, ummc_ammonia.txt, utmb_bilirubin_delta.txt, akron_childrens_lactic_acid.txt, akron_childrens_ammonia.txt, bassett_bilirubin_direct.txt (lab test directories and handling guides; fact check only). PHMSA's infectious-substances guide returned 403 to curl, so shipping rests on the eCFR text of 49 CFR 173.199.
+
+### Added 2026-10-10 (Task 14 Step 2, Ch5 ledger)
+
+| File | Source | Copy status |
+|---|---|---|
+| ~~wikipedia_birmingham_gauge.txt~~ | REMOVED in the Task 14 fix round (Wikipedia is not an acceptable source); replaced by darwin_needle_gauge_table.txt | n/a |
+| caltech_needle_gauge_chart.txt | Caltech Neurotechnology Laboratory, Syringe needle gauge chart (figure source S20), curl + HTML to text | (c); fact-check only |
+| cpe_order_of_draw_part6_gray_tube.txt | Center for Phlebotomy Education, Order of Draw Series Part Six (gray tube: oxalate removes calcium; fluoride inhibits glycolysis), curl + HTML to text | (c); fact-check only |
+| uf_pathlabs_lithium_serum.txt | UF Health Pathology Laboratories test directory, Lithium, Serum (red-top or gel-barrier tube: a serum-tube alternative to sodium heparin), curl + HTML to text | lab directory; fact-check only |
+| tube_maker2_order_of_draw_inversion_sheet.txt | Second tube maker's public order-of-draw flyer L0742003 R7 ("one complete inversion" defined; mix gently on removal), curl + pdftotext | (c) manufacturer; fact-check only, no brand names in the book |
+
+Added 2026-10-10 (Task 14 Step 2, Ch8 per-tag verification; curl + eCFR XML API / pdftotext / HTML to text): ecfr_49cfr173_134_infectious_definitions.txt (US gov; paraphrase only; Category B = UN3373, diagnostic purposes); ascend_gel_clot_activator_tube.txt (Ascend Clinical reference manual, gel serum tube: separate within 2 h; fact check only); usask_centrifuge_safe_handling_sop.txt, utk_ehs_centrifuge_safety.txt (university centrifuge SOPs: pairs directly opposite, attend to tube volumes; fact check only).
+
+### Added 2026-10-10 (Task 14 Step 2, Ch4 ledger)
+
+| File | Source | Copy status |
+|---|---|---|
+| alabama_adph_stool_collection.txt | Alabama Department of Public Health, Bureau of Clinical Laboratories, Collect Stool Specimens At Home Instructions (curl + pdftotext): no toilet-bowl collection; no toilet paper, water or soap in the sample | US state gov; paraphrase |
+
+### Added and removed 2026-10-10 (Task 14 fix round)
+
+| File | Source | Copy status |
+|---|---|---|
+| darwin_needle_gauge_table.txt | Darwin Microfluidics, Syringe Needle Gauge Table (Marquet, 2023): outer and inner diameters by gauge, mm and inches; figure source S19, replaces the Wikipedia table. A lab-supply vendor, not a blood-collection device maker; no university or hospital outer-diameter table could be found (search log in task-14-fix-report.md). Its values equal the Caltech chart's, so treat the two as one lineage | (c); fact-check only |
+| medlineplus_hyperhidrosis.txt | MedlinePlus Medical Encyclopedia, Hyperhidrosis (Alternative Names: "Diaphoresis"), curl + HTML to text; replaces wikipedia_perspiration.txt for the Exam 2 Q54 FACT-CHECK | (c) A.D.A.M.; fact-check only |
+| mgh_post_fall_algorithm_2014.txt, fraser_health_post_fall_algorithm.txt | post-fall assessment algorithms (patient not moved until assessed); clear Ch3 rows 127/257 | (c); fact-check only |
+| quest_specimen_handling_whole_blood.txt | Quest Diagnostics, specimen handling: serum, plasma, whole blood (do not freeze whole blood); clears Ch8 row 94 | (c); fact-check only |
+| REMOVED: wikipedia_birmingham_gauge.txt, wikipedia_perspiration.txt | Wikipedia caches deleted with their index rows | n/a |
+

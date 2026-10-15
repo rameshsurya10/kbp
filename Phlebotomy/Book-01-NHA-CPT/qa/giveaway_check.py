@@ -52,6 +52,9 @@ TEACH_GLOB = "0[2-8]*.md"                    # teaching chapters (their items ar
 EXAM_GLOBS = ["09-*.md", "10-*.md"]          # the two practice exams
 BACK_FILE = "99-back-matter.md"
 GLOSSARY_HEADING = r"^# Glossary\b"           # section runs to the next "# " heading
+# Task 14 fix (plan Step 4 "incl. glossary + quick reference"): the back-matter
+# quick reference is probed against the exams exactly like the glossary.
+QUICKREF_HEADING = r"^# Tube and Order-of-Draw Quick Reference\b"
 CHECK_TAGS: set | None = set()               # tags whose KEY/stem-term is probed (ruling above); None = all
 SCENARIO_RUN = 8                             # words shared with one source unit = a reused scenario
 # One-word keys that are the taught rule itself (only used for untagged items here).
@@ -112,14 +115,23 @@ def rationale_prose(text: str) -> str:
     return "".join(rationale_lines(text))
 
 
-def glossary_text(mdir: Path) -> str:
+def back_section_text(mdir: Path, heading: str) -> str:
+    """A back-matter h1 section (heading to the next "# "), comments removed."""
     back = read(mdir / BACK_FILE)
-    m = re.search(GLOSSARY_HEADING, back, re.M)
+    m = re.search(heading, back, re.M)
     if not m:
         return ""
     rest = back[m.end():]
     e = re.search(r"^# ", rest, re.M)
     return COMMENT.sub(" ", rest[:e.start()] if e else rest)
+
+
+def glossary_text(mdir: Path) -> str:
+    return back_section_text(mdir, GLOSSARY_HEADING)
+
+
+def quickref_text(mdir: Path) -> str:
+    return back_section_text(mdir, QUICKREF_HEADING)
 
 
 def glossary(mdir: Path) -> str:
@@ -250,7 +262,7 @@ def main() -> int:
         own_units = [(f"{p.name} teaching", u) for u in teaching_units(texts[p.name])]
         h, w, c = check(p.name, texts[p.name], teach[p.name], f"{p.name} teaching (advisory)", "WARN", own_units)
         warns += h + w; n_ch += c
-    all_teach = ("".join(teach.values()) + glossary(mdir)
+    all_teach = ("".join(teach.values()) + glossary(mdir) + norm(quickref_text(mdir))
                  + "".join(rationale_prose(texts[p.name]) for p in chapters))
     units = []
     for p in chapters:
@@ -258,9 +270,10 @@ def main() -> int:
         units += [(f"{p.name} rationale", u) for u in rationale_lines(texts[p.name])]
         units += [(f"{p.name} item", u) for u in item_units(texts[p.name])]
     units += [("the glossary", norm(l)) for l in glossary_text(mdir).splitlines() if l.strip()]
+    units += [("the quick reference", norm(l)) for l in quickref_text(mdir).splitlines() if l.strip()]
     for p in exams:
         h, w, c = check(p.name, texts[p.name], all_teach,
-                        "chapter teaching, rationales or the glossary", "GIVEAWAY", units)
+                        "chapter teaching, rationales, the glossary or the quick reference", "GIVEAWAY", units)
         hits += h; warns += w; n_ex += c
     if not exams:
         print(f"no {' / '.join(EXAM_GLOBS)} exam file yet: 0 exam test items")

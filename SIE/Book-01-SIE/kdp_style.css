@@ -1,0 +1,326 @@
+/*
+ * SIE Exam Study Guide 2027 (SIE Book 1). Cloned 2026-10-13 from the
+ * Phlebotomy Book 1 stylesheet; black-and-white palette and mirrored
+ * margins ported from RealEstate-PSI/Book-01-National/kdp_style.css.
+ * KDP paperback interior stylesheet (WeasyPrint).
+ * Trim: 8.5 x 11 in, no bleed, BLACK-AND-WHITE interior: every color value
+ * in this file is a neutral grey (R = G = B). Never add a hue here.
+ */
+
+/*
+ * KDP margin spec (kdp.amazon.com/en_US/help/topic/GVBQ3CMEQW3W2VL6):
+ *   - Inside (gutter): 0.625 in (301-500 pp) / 0.75 in (501-700 pp)
+ *   - Outside / top / bottom (no bleed): at least 0.25 in
+ *   - 8.5 x 11 maximum: 590 pp white paper, 550 pp cream
+ * Uniform 0.75 in on all four sides meets the 501-700 pp gutter band and keeps
+ * a comfortable reading margin; uniform margins also avoid KDP's checker
+ * misreading alternating :left/:right margins. Text block = 7 x 9.5 in.
+ * Running header and page number sit inside the top/bottom margin boxes,
+ * anchored toward the text block so they stay well clear of the 0.25 in zone.
+ */
+:root {
+    --page-margin: 0.75in;
+    --serif: "Times New Roman", "Tinos", "Liberation Serif", Times, serif;
+    --ink: #1A1A1A;
+    --rule: #BBBBBB;
+    --muted: #555555;
+    --hang: 1.55em;          /* option hanging indent: width of "A." + gap */
+    --callout-rule: #5C5C5C;  /* callout / blockquote left rule (grey) */
+    --callout-tint: #F2F2F2;  /* callout / blockquote background (grey) */
+}
+
+@page {
+    size: 8.5in 11in;
+    margin: 0.75in;
+    @top-center {
+        content: string(chapter, first-except);
+        font-family: "Times New Roman", "Tinos", "Liberation Serif", Times, serif;
+        font-size: 8.5pt;
+        font-style: italic;
+        color: #555555;
+        vertical-align: bottom;
+        padding-bottom: 12pt;
+    }
+    @bottom-center {
+        content: counter(page);
+        font-family: "Times New Roman", "Tinos", "Liberation Serif", Times, serif;
+        font-size: 9pt;
+        color: #555555;
+        vertical-align: top;
+        padding-top: 12pt;
+    }
+}
+
+/* KDP's previewer flagged "insufficient gutter" at a uniform 0.75 in: text
+   sat exactly on the 0.75 in line. Shift 0.125 in toward the outside so the
+   gutter has a buffer. The text block stays 7 in wide, so nothing reflows. */
+@page :right { margin-left: 0.875in; margin-right: 0.625in; }
+@page :left  { margin-left: 0.625in; margin-right: 0.875in; }
+
+/* Front matter (title, copyright, notices, contents): no page number, no
+   running header. Pages are still counted, so body page numbers equal the
+   physical page index build_toc.py reads. */
+@page front {
+    @top-center { content: none; }
+    @bottom-center { content: none; }
+}
+.frontmatter { page: front; }
+
+/* ------- type stack ------- */
+
+/* Neutralize pandoc's standalone-template screen CSS (max-width: 36em plus
+   50px padding would shrink the 7 in text block to about 5.3 in). */
+html { background: #FFFFFF; }
+body {
+    max-width: none;
+    margin: 0;
+    padding: 0;
+    font-family: var(--serif);
+    font-size: 11pt;
+    line-height: 14.5pt;
+    color: var(--ink);
+    text-align: left;
+    hyphens: manual;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--serif);
+    color: var(--ink);
+    line-height: 1.2;
+    margin-top: 12pt;
+    margin-bottom: 5pt;
+    break-after: avoid;
+    page-break-after: avoid;
+    break-inside: avoid;
+}
+
+h1 {
+    font-size: 22pt;
+    font-weight: 700;
+    break-before: page;
+    page-break-before: always;
+    margin-top: 0.4in;
+    margin-bottom: 12pt;
+    string-set: chapter content();
+}
+
+h2 { font-size: 15pt; font-weight: 700; margin-top: 15pt; }
+h3 { font-size: 12.5pt; font-weight: 700; }
+h4 { font-size: 11pt; font-weight: 700; font-style: italic; }
+
+p {
+    margin: 0 0 6.5pt 0;
+    orphans: 2;
+    widows: 2;
+}
+
+/* ------- title page ------- */
+
+.titlepage { text-align: center; padding-top: 2.2in; }
+.titlepage h1 {
+    font-size: 30pt;
+    line-height: 1.15;
+    margin: 0 0 22pt 0;
+    string-set: none;
+}
+.titlepage p { margin: 0 0 16pt 0; }
+.titlepage .subtitle {
+    display: block;
+    font-size: 14pt;
+    line-height: 1.35;
+    margin: 0 0.5in;
+}
+.titlepage .series {
+    display: block;
+    font-size: 11pt;
+    font-style: italic;
+    color: var(--muted);
+    margin-top: 0.5in;
+}
+.titlepage .byline {
+    display: block;
+    font-size: 16pt;
+    margin-top: 1.4in;
+}
+.frontmatter h1 { string-set: none; }
+
+/* ------- practice items ------- */
+
+/* A-D options: one paragraph each with a hanging indent. The letter is an
+   inline-block of fixed width pulled into the indent; its right margin of
+   -0.25em cancels the following word space (0.25em in Times/Liberation Serif),
+   so the first line's text starts exactly where wrapped lines start. */
+/* Keep a stem with its options, and an option set on one page. */
+.options {
+    margin: 0 0 10pt 0;
+    break-before: avoid;
+    page-break-before: avoid;
+    break-inside: avoid;
+    page-break-inside: avoid;
+}
+.options p {
+    margin: 0 0 2pt 0;
+    padding-left: var(--hang);
+}
+.opt-letter {
+    display: inline-block;
+    width: var(--hang);
+    margin-left: calc(-1 * var(--hang));
+    margin-right: -0.25em;
+}
+
+/* ------- tables ------- */
+
+table {
+    width: 100%;
+    max-width: 100%;
+    table-layout: auto;
+    border-collapse: collapse;
+    margin: 8pt 0;
+    font-size: 9.5pt;
+    line-height: 12pt;
+    break-inside: auto;
+}
+
+th, td {
+    border: 0.5pt solid #CCCCCC;
+    padding: 3pt 5pt;
+    vertical-align: top;
+    text-align: left;
+    hyphens: manual;
+    word-break: normal;
+    overflow-wrap: break-word;   /* last resort only; URLs break at <wbr> slashes */
+}
+
+th {
+    background: #F2F2F2;
+    font-family: var(--serif);
+    font-weight: 700;
+}
+
+/* Contents table (build_toc.py) has an empty header row; hide it. */
+.frontmatter thead { display: none; }
+.frontmatter table { font-size: 10.5pt; line-height: 15pt; }
+.frontmatter td { border: 0; border-bottom: 0.5pt dotted #BBBBBB; }
+
+thead { display: table-header-group; }
+tr { break-inside: avoid; page-break-inside: avoid; }
+
+img { max-width: 100%; height: auto; }
+
+/* Figures: drop the user-agent 40px side margins on <figure> so an image
+   placed with a pandoc {width=...} attribute renders at that width (the UA
+   margins capped every figure at about 6.17 in and shrank baked-in labels).
+   Keep each figure, its caption, and the image together on one page. */
+figure { margin: 8pt 0; text-align: center; break-inside: avoid; page-break-inside: avoid;
+         break-after: avoid; page-break-after: avoid; }  /* keep the credit line that follows on the same page */
+figcaption { font-size: 9.5pt; margin-top: 3pt; text-align: center; }
+html, body { overflow-wrap: break-word; }
+
+/* ------- callout boxes (memory hooks, traps, notes) ------- */
+
+blockquote {
+    border-left: 2.5pt solid var(--callout-rule);
+    margin: 7pt 0;
+    padding: 5pt 10pt;
+    background: var(--callout-tint);
+    font-style: normal;
+    font-size: 10pt;
+    break-inside: avoid;
+    page-break-inside: avoid;
+}
+
+/* .callout: a fenced-div box (::: {.callout} ... :::) for memory hooks, traps,
+   dated "check whether it is in effect" boxes and notes, distinct from a
+   blockquote. Greyscale only (B&W interior): a grey left rule and a light grey
+   tint. Meaning is never carried by tone alone; every callout opens with a
+   bold label. */
+.callout {
+    border-left: 2.5pt solid var(--callout-rule);
+    margin: 8pt 0;
+    padding: 6pt 11pt;
+    background: var(--callout-tint);
+    color: var(--ink);
+    font-size: 10pt;
+    break-inside: avoid;
+    page-break-inside: avoid;
+}
+.callout p:last-child { margin-bottom: 0; }
+blockquote p:last-child { margin-bottom: 0; }
+
+/* ------- code / monospace (rarely used) ------- */
+
+code, pre {
+    font-family: "Source Code Pro", "DejaVu Sans Mono", monospace;
+    font-size: 9pt;
+}
+
+pre {
+    background: #F5F5F5;
+    border: 0.5pt solid #CCCCCC;
+    padding: 7pt;
+    margin: 7pt 0;
+    break-inside: avoid;
+    white-space: pre-wrap;
+    overflow-wrap: break-word;
+    max-width: 100%;
+}
+
+/* ------- page breaks, rules, lists ------- */
+
+.pagebreak { break-after: page; page-break-after: always; }
+
+hr {
+    border: 0;
+    border-top: 0.5pt solid #CCCCCC;
+    margin: 9pt 0;
+}
+
+ul, ol {
+    margin: 3pt 0 6pt 0;
+    padding-left: 16pt;
+}
+
+li { margin-bottom: 1.5pt; }
+
+strong { font-weight: 600; }
+em { font-style: italic; }
+
+/* .test-item: generate_book.py wraps every practice-exam item (18-, 19-) in
+   this div so that a stem, its lead-in and its four options never split
+   across a page break. Checked on the PDF by qa/page_split_check.py. */
+.test-item {
+    break-inside: avoid;
+    page-break-inside: avoid;
+}
+
+/* ------- back matter: compact reference tables -------
+   99-back-matter.md may wrap its quick-reference tables and glossary in
+   ::: {.compact} so each fits its page budget. */
+.compact table { font-size: 9pt; line-height: 10.5pt; margin: 4pt 0 6pt 0; }
+.compact th, .compact td { padding: 1pt 4pt; }
+.compact h4 { margin-top: 8pt; margin-bottom: 2pt; }
+.compact p { font-size: 9.5pt; line-height: 12pt; margin-top: 3pt; margin-bottom: 3pt; }
+.compact ul { margin: 2pt 0 4pt 0; padding-left: 14pt; }
+.compact li { font-size: 9.5pt; line-height: 12pt; margin: 0 0 2pt 0; }
+
+/* A back-matter h1 that may share a page with the section before it. */
+h1.runon { break-before: auto; page-break-before: auto; margin-top: 20pt; }
+
+/* Glossary: one paragraph per term, set in two columns. */
+.glossary { column-count: 2; column-gap: 16pt; }
+.glossary p { font-size: 9pt; line-height: 11pt; margin: 0 0 4pt 0; text-align: left; }
+
+/* Sources: one list item per source, small type, long URLs allowed to wrap. */
+.sources h4 { font-size: 9.5pt; margin-top: 8pt; margin-bottom: 2pt; }
+.sources { column-count: 2; column-gap: 14pt; }
+.sources ul { margin: 0; padding-left: 10pt; }
+.sources li { font-size: 8pt; line-height: 9.5pt; margin: 0 0 2pt 0; overflow-wrap: anywhere; }
+
+/* Answers-and-explanations sections (generate_book.py wraps them in .answers):
+   set a step smaller than the teaching text to hold the page count (an
+   earlier book's print-cost lesson: 320 -> 300 pp). Covers chapter-end answers
+   and each practice exam's key, which prints on a new page right after its
+   exam. Still well above KDP's legibility floor. */
+.answers p { font-size: 9.5pt; line-height: 1.3; margin: 0 0 4pt 0; }
+.answers h4 { font-size: 10pt; margin-top: 8pt; }

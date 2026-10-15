@@ -1,0 +1,811 @@
+https://www.msrb.org/Rules-and-Interpretations/MSRB-Rules/General/Rule-G-34	fetched 2026-10-13
+Rule G-34
+
+CUSIP Numbers, New Issue, and Market Information Requirements
+
+Rule
+
+Interpretive Guidance
+
+Rule History
+
+Compliance Resource
+
+Rule
+
+Summary
+Establishes requirements relating to CUSIP numbers for dealers and, in competitive offerings, municipal advisors; requires underwriter participation in the New Issue Information Dissemination Service (NIIDS); and requires submission of certain information and documents related to auction rate securities and variable rate demand obligations to the SHORT system.
+
+(a)
+New Issue Securities
+.
+(i)
+Assignment and Affixture of CUSIP Numbers.
+(A) Except as otherwise provided in this section (a) and section (d), a broker, dealer or municipal securities dealer acting as an underwriter in a new issue of municipal securities, and a municipal advisor advising the issuer with respect to a competitive sale of a new issue of municipal securities, shall apply in accordance with the procedures of the designee to the designee of the Board for assignment of a CUSIP number or numbers to such new issue, as follows:
+(1) The underwriter in a negotiated sale shall make an application by no later than the time that pricing information for the issue is finalized. Such application for CUSIP number assignment shall be made at a time sufficient to ensure final CUSIP number assignment occurs prior to the formal award of the issue.
+(2) The underwriter in a competitive sale for which no CUSIP numbers have been pre-assigned shall make an application immediately after receiving notification of the award from the issuer. The underwriter in a competitive sale shall ensure that CUSIP numbers are assigned prior to disseminating the Time of First Execution required under paragraph (a)(ii)(C) of this Rule G-34.
+(3) A municipal advisor advising the issuer with respect to a competitive sale of a new issue of municipal securities for which no CUSIP numbers have been pre-assigned, shall make an application for CUSIP numbers at a time sufficient to ensure final CUSIP number assignment occurs prior to the award of the issue.
+(4) In making applications for CUSIP number assignment, the underwriter or municipal advisor shall provide the information required by the designee of the Board for such application.
+(5) Any changes to information identified in subparagraph (a)(i)(A)(4) and included in an application for CUSIP number assignment shall be provided to the Board's designee as soon as they are known but no later than a time sufficient to ensure final CUSIP number assignment occurs prior to disseminating the time of first execution required under subparagraph (a)(ii)(C)(1)(b) of this Rule G-34.
+(B) The information required by subparagraph (i)(A)(4) of this section (a) shall be provided in accordance with the provisions of this paragraph. The application shall include a copy of a notice of sale, official statement, legal opinion, or other similar documentation prepared by or on behalf of the issuer, or portions of such documentation, reflecting the information required by subparagraph (i)(A)(4) of this section (a). Such documentation may be submitted in preliminary form if no final documentation is available at the time of application. In such event the final documentation, or the relevant portions of such documentation, reflecting any changes in the information required by subparagraph (i)(A)(4) of this section (a) shall be submitted when such documentation becomes available. If no such documentation, whether in preliminary or final form, is available at the time application for CUSIP number assignment is made, such copy shall be provided promptly after the documentation becomes available.
+(C) The provisions of subsection (i) of this section (a) shall not apply with respect to any new issue of municipal securities on which CUSIP numbers have been preassigned by the designee of the Board or on which the issuer or a person acting on behalf of the issuer has submitted an application for assignment of a CUSIP number or numbers.
+(D) In the event that the proceeds of the new issue will be used, in whole or in part, to refund an outstanding issue or issues of municipal securities in such a way that part but not all of the outstanding issue or issues previously assigned a single CUSIP number is to be refunded to one or more redemption date(s) and price(s) (or all of an outstanding issue is to be refunded to more than one redemption date and price), the broker, dealer or municipal securities dealer shall apply in writing to the designee of the Board for a reassignment of a CUSIP number to each part of the outstanding issue refunded to a particular redemption date and price and shall provide to the designee of the Board the information required by the designee of the Board.
+(E) The underwriter, prior to the delivery of a new issue of municipal securities to any other person, shall affix to, or arrange to have affixed to, the securities certificates of such new issue the CUSIP number assigned to such new issue. If more than one CUSIP number is assigned to the new issue, each such number shall be affixed to the securities certificates of that part of the issue to which such number relates.
+(F) A broker, dealer or municipal securities dealer acting as an underwriter of a new issue of municipal securities, or a municipal advisor advising the issuer with respect to a competitive sale of a new issue, which is being purchased directly by a bank, any entity directly or indirectly controlled by the bank or under common control with the bank, other than a broker, dealer or municipal securities dealer registered under the Securities Exchange Act of 1934, or a consortium of such entities; or by a municipal entity with funds that are, at least in part, proceeds of, or fully or partially secure or pay, the purchasing entity’s issue of municipal obligations (
+e.g.,
+state revolving fund or bond bank), may elect not to apply for assignment of a CUSIP number or numbers if the underwriter or municipal advisor reasonably believes (
+e.g.,
+by obtaining a written representation) that the present intent of the purchasing entity or entities is to hold the municipal securities to maturity or earlier redemption or mandatory tender.
+(ii) Application for Depository Eligibility and Dissemination of New Issue Information. Each underwriter shall carry out the following functions:
+(A) Except as otherwise provided in this paragraph (ii)(A) and section (d), the underwriter shall apply to a securities depository registered with the Securities and Exchange Commission, in accordance with the rules and procedures of such depository, to make such new issue depository-eligible. The application required by this paragraph (ii)(A) shall be made as promptly as possible, but in no event later than one business day after award from the issuer (in the case of a competitive sale) or one business day after the execution of the contract to purchase the securities from the issuer (in the case of a negotiated sale). In the event that the full documentation and information required to establish depository eligibility is not available at the time the initial application is submitted to the depository, the underwriter shall forward such documentation as soon as it is available; provided, however, this paragraph (ii)(A) of this rule shall not apply to:
+(1) an issue of municipal securities that fails to meet the criteria for depository eligibility at all depositories that accept municipal securities for deposit; or
+(2) any new issue maturing in 60 days or less; or
+(3) a new issue of municipal securities purchased directly by a bank, any entity directly or indirectly controlled by the bank or under common control with the bank, other than a broker, dealer or municipal securities dealer registered under the Securities Exchange Act of 1934, or a consortium of such entities; or by a municipal entity with funds that are, at least in part, proceeds of, or fully or partially secure or pay, the purchasing entity’s issue of municipal obligations (
+e.g.,
+state revolving fund or bond bank), from an issuer in which an underwriter reasonably believes (
+e.g.,
+by obtaining a written representation) that the present intent of the purchasing entity or entities is to hold the municipal securities to maturity or earlier redemption or mandatory tender.
+(B) Prior to acting as underwriter for a new issue of municipal securities eligible for submission to NIIDS:
+(1) each broker, dealer or municipal securities dealer must register to use NIIDS with DTCC and shall test its capability to use NIIDS by successfully submitting two test new issues using the NIIDS Web Interface; and
+(2) each broker, dealer or municipal securities dealer that plans to establish computer-to-computer connections with NIIDS (either directly or through a vendor) shall test its capability to use NIIDS by successfully submitting two test new issues using computer-to-computer connections.
+(C) The underwriter of a new issue of municipal securities, which has been made depository eligible pursuant to paragraph (ii)(A) above, shall communicate information about the new issue in accordance with the requirements of this paragraph (a)(ii)(C) to ensure that other brokers, dealers and municipal securities dealers have timely access to information necessary to report, compare, confirm, and settle transactions in the new issue and to ensure that registered securities clearing agencies receive information necessary to provide comparison, clearance and depository services for the new issue; provided, however, that this paragraph (a)(ii)(C) shall not apply to commercial paper.
+(1) The underwriter shall ensure that the following information is submitted to NIIDS in the manner described in the written procedures for system users and that changes or corrections to submitted information are made as soon as possible:
+(a) the time of formal award.
+(i) For purposes of this paragraph (a)(ii)(C), the "time of formal award" means:
+(A) for competitive issues, the later of the time the issuer announces the award or the time the issuer notifies the underwriter of the award, and
+(B) for negotiated issues, the later of the time the contract to purchase the securities from the issuer is executed or the time the issuer notifies the underwriter of its execution.
+(ii) If the underwriter and issuer have agreed in advance on a time of formal award, that time may be submitted to NIIDS in advance of the actual time of formal award.
+(b) the time of first execution.
+(i) For purposes of this paragraph (a)(ii)(C), the "time of first execution" means the time the underwriter plans to execute its first transactions in the new issue.
+(ii) The underwriter shall designate a time of first execution that is:
+(A) for new issues consisting of variable rate instruments for which transactions occurring on the first day of trading are expected to settle on a same-day or next-day basis, any time after all information required by paragraph (a)(ii)(C) has been transmitted to NIIDS; or
+(B) for all other new issues, no less than two business hours after all information required by paragraph (a)(ii)(C) has been transmitted to NIIDS; provided that the time of first execution may be designated as 9:00 A.M. Eastern Time or later on the RTRS business day following the day on which all information required by paragraph (a)(ii)(C) has been transmitted to NIIDS without regard to whether two business hours have elapsed.
+(c) All other information identified as required for "Trade Eligibility" in NIIDS.
+(2) The underwriter shall ensure that all information identified in this paragraph (a)(ii)(C) is transmitted to NIIDS no later than two business hours after the time of formal award. For purposes of this paragraph (a)(ii)(C):
+(a) “business hours” shall include only the hours from 9:00 A.M. to 5:00 P.M. Eastern Time on an RTRS business day.
+(b) “RTRS business day” shall have the meaning set forth in Rule G-14 RTRS Procedures subsection (d)(ii).
+(3) For purposes of paragraphs (B) and (C) of this subsection (a)(ii):
+(a) “DTCC” means The Depository Trust and Clearing Corporation, a securities clearing agency registered with the Commission providing depository services for municipal securities.
+(b) “NIIDS” means the New Issue Information Dissemination Service, an automated, electronic system operated by DTCC as part of its underwriting eligibility request platform, UW Source, that receives comprehensive new issue information for municipal securities on a market-wide basis for the purposes of establishing depository eligibility and immediately re-disseminating such information to information vendors supplying formatted municipal securities information for use in automated trade processing systems.
+(D) The underwriter of any new issue of municipal securities consisting of commercial paper shall, as promptly as possible, announce each item of information listed below in a manner reasonably designed to reach market participants that may trade the new issue. All information shall be announced no later than the time of the first execution of a transaction in the new issue by the underwriter.
+(1) the CUSIP number or numbers assigned to the issue and descriptive information sufficient to identify the CUSIP number corresponding to each part of the issue assigned a specific CUSIP number; and
+(2) the time of formal award as defined in subparagraph (a)(ii)(C)(1)(a).
+(E) For any new issue of municipal securities eligible for comparison through the automated comparison facilities of a registered clearing agency under section (f) of rule G-12, the underwriter shall provide the registered securities clearing agency responsible for comparing when, as and if issued transactions with:
+(1) final interest rate maturity information about the new issue as soon as it is available; and
+(2) the settlement date of the new issue as soon as it is known and shall immediately inform the registered clearing agency of any changes in such settlement date.
+(iii)
+Underwriting Syndicate
+. In the event a syndicate or similar account has been formed for the purchase of a new issue of municipal securities, the managing underwriter shall take the actions required of the underwriter under the provisions of this section (a).
+(iv)
+Limited Use of NRO Designation
+. From and after the time of initial award of a new issue of municipal securities, a broker, dealer or municipal securities dealer may not use the term “not reoffered” or other comparable term or designation without also including the applicable price or yield information about the securities in any of its written communications, electronic or otherwise, sent by it or on its behalf. For purposes of this subsection (iv), the “time of initial award” means the earlier of (A) the time of formal award as defined in subparagraph (a)(ii)(C)(1)(a), or (B) if applicable, the time at which the issuer initially accepts the terms of a new issue of municipal securities subject to subsequent formal award.
+
+(b)
+Secondary Market Securities
+.
+(i) Each broker, dealer, or municipal securities dealer that, in connection with a sale or an offering for sale of part of a maturity of an issue of municipal securities, acquires or arranges for the acquisition of a transferable instrument applicable to such part which alters the security or source of payment of such part shall apply in writing to the Board or its designee for the assignment of a CUSIP number to designate the part of the maturity of the issue which is the subject of the instrument when traded with the instrument attached. Such instruments shall include (A) insurance with respect to the payment of debt service on such portion, (B) a put option or tender option, (C) a letter of credit or guarantee, or (D) any other similar device. This paragraph (i) shall not apply with respect to any part of an outstanding maturity of an issue of municipal securities with respect to which a CUSIP number that is applicable to such part when traded with an instrument which alters the security or source of payment of such part has already been assigned.
+(ii) Each broker, dealer or municipal securities dealer, in connection with a sale or an offering for sale of part of a maturity of an issue of municipal securities which is assigned a CUSIP number that no longer designates securities identical with respect to all features of the issue listed in items (a) through (h) of subparagraph (a)(i)(A)(4) of this rule, shall apply in writing to the Board or its designee for a new CUSIP number or numbers to designate the part or parts of the maturity which are identical with respect to items (a) through (h) of subparagraph (a)(i)(A)(4).
+(iii) The broker, dealer or municipal securities dealer shall make the application required under this section (b) as promptly as possible, and shall provide to the Board or its designee:
+(A) the previously assigned CUSIP number;
+(B) all information on the features of the maturity of the issue listed in items (a) through (h) of subparagraph (a)(i)(A)(4) of this rule and documentation of the features of such maturity sufficient to evidence the basis for CUSIP number assignment; and,
+(C) if the application is based on an instrument affecting the source of payment or security for a part of a maturity of an issue, information on the nature of the instrument, including the name of any party obligated with respect to debt service under the terms of such instrument and documentation sufficient to evidence the nature of the instrument.
+
+(c)
+Variable Rate Security Market Information
+.
+(i) Auction Rate Securities.
+(A) Auction Rate Securities Data.
+(1) Each broker, dealer or municipal securities dealer that submits an order directly to an Auction Agent for its own account or on behalf of another account to buy, hold or sell an Auction Rate Security through the auction process ("program dealer") shall report, or ensure the reporting of, the following information about the auction rate security and concerning the results of the auction to the Board:
+(a) CUSIP number;
+(b) Interest rate produced by the auction process and designation of whether the interest rate is a maximum rate, all hold rate, or rate set by auction;
+(c) Identity of all program dealers that submitted orders, including but not limited to hold orders;
+(d) Date and time of the auction;
+(e) Length of time, in days, that the interest rate produced by the auction process is applicable;
+(f) Minimum denomination;
+(g) Minimum and maximum rates, if any, applicable at the time of the auction or, if not calculable as of the time of auction, indication that such rate or rates are not calculable.
+(h) Date and time the interest rate determined as a result of the auction process was communicated to program dealers;
+(i) Aggregate par amount of orders to sell at any interest rate and aggregate par amount of such orders that were executed;
+(j) Interest rate(s) and aggregate par amount(s) of orders to hold at a specific interest rate and aggregate par amount of such orders that were successfully held;
+(k) Interest rate(s) and aggregate par amount(s) of orders to buy and aggregate par amount of such orders that were executed;
+(l) Interest rate(s), aggregate par amount(s), and type of order – either buy, sell or hold – for a program dealer for its own account and aggregate par amounts of such orders, by type, that were executed; and
+(m) Interest rate(s), aggregate par amount(s), and type of order – either buy, sell or hold – for an issuer or conduit borrower for such auction rate security.
+(2) Information identified in paragraph (c)(i)(A) shall be provided to the Board by no later than 6:30 P.M. Eastern Time on the date on which an auction occurs if such date is an RTRS business day as defined in Rule G-14 RTRS Procedures subsection (d)(ii). In the event that any item of information identified in subparagraph (c)(i)(A)(1) is not available by the deadline in this subparagraph (c)(i)(A)(2), such item shall be provided to the Board as soon as it is available. In the event that an auction occurs on a non-RTRS business day, the information identified in subparagraph (c)(i)(A)(1) shall be reported by no later than 6:30 P.M. Eastern Time on the next RTRS business day.
+(3) A program dealer may designate an agent to report the information identified in subparagraph (c)(i)(A)(1) to the Board, provided that an auction agent may submit information on behalf of a program dealer absent such designation by the program dealer. The failure of a designated agent to comply with any requirement of this subsection (c)(i) shall be considered a failure by such program dealer to so comply; provided that if an auction agent has, within the time periods required under subparagraph (c)(i)(A)(2), reported the information required under subparagraph (c)(i)(A)(1), the program dealer may rely on the accuracy of such information if the program dealer makes a good faith and reasonable effort to cause the auction agent to correct any inaccuracies known to the program dealer.
+(4) For Auction Rate Securities in which there are multiple program dealers, each program dealer must only report for items (i) through (m) of the items of information identified in subparagraph (c)(i)(A)(1) information reflective of the program dealer’s involvement in the auction. A designated agent as described in subparagraph (c)(i)(A)(3) reporting results of an auction on behalf of multiple program dealers must report for items (i) through (m) of the items information identified in subparagraph (c)(i)(A)(1) information reflective of the aggregate of all such program dealers’ involvement in the auction for which the designated agent is making a report. A program dealer may rely on the reporting of information by an auction agent as provided in subparagraph (c)(i)(A)(3) if the auction agent has undertaken to report, and the program dealer does not have reason to believe that the auction agent is not accurately reporting, all items of information identified in subparagraph (c)(i)(A)(1), to the extent applicable, for an auction that is reflective of all program dealers that were involved in the auction.
+(5) Information reported to the Board pursuant to this subsection (c)(i) shall be submitted in the manner described in the written procedures for SHORT system users and changes to submitted information must be made as soon as possible.
+(6) Every broker, dealer or municipal securities dealer that submits an order to a program dealer on behalf of an issuer or conduit borrower for such auction rate securities shall disclose at the time of the submission of such order that the order is on behalf of an issuer or conduit borrower for such auction rate securities.
+(B) Auction Rate Securities Documents.
+(1) Each program dealer shall submit to the Board current documents setting forth auction procedures and interest rate setting mechanisms associated with an outstanding auction rate security for which it acts as a program dealer by no later than September 22, 2011 and shall submit to the Board any future, subsequently amended or new versions of such documents no later than five business days after they are made available to the program dealer.
+(2) All submissions of documents required under subparagraph (c)(i)(B)(1) shall be made by electronic submissions to the SHORT system in a designated electronic format (as defined in Rule G-32) at such time and in such manner as specified herein and in the SHORT System Users Manual.
+(ii) Variable Rate Demand Obligations.
+(A) Variable Rate Demand Obligations Data.
+(1) Each remarketing agent for a variable rate demand obligation shall report the following information to the Board about the variable rate demand obligation applicable at the time of and concerning the results of an interest rate reset:
+(a) CUSIP number;
+(b) Interest rate and designation of whether the interest rate is a maximum rate, set by formula or set by the remarketing agent;
+(c) Identity of the remarketing agent;
+(d) Date and time of the interest rate reset;
+(e) Effective date and length of time, in days, that the interest rate is applicable;
+(f) Minimum denomination;
+(g) Length of Notification Period;
+(h) Minimum and maximum rates, if any, applicable at time of the interest rate reset or, if not calculable as of the time of interest rate reset, indication that such rate or rates are not calculable;
+(i) Identity of liquidity provider, type and expiration date of each liquidity facility applicable to the variable rate demand obligation;
+(j) Identity of the agent of the issuer to which bondholders may tender their security (“tender agent”); and
+(k) Aggregate par amount, if any, of the variable rate demand obligation held by a liquidity provider(s) (par amount held as “bank bonds”), and aggregate par amount, if any, of the variable rate demand obligation held by parties other than a liquidity provider(s), including the par amounts held by the remarketing agent and by investors.
+(2) Information identified in subparagraph (c)(ii)(A)(1) shall be provided to the Board by no later than 6:30 P.M. Eastern Time on the date on which an interest rate reset occurs if such date is an RTRS business day as defined in Rule G-14 RTRS Procedures subsection (d)(ii). In the event that any item of information identified in subparagraph (c)(ii)(A)(1) is not available by the deadline in this subparagraph (c)(ii)(A)(2), such item shall be provided to the Board as soon as it is available provided that items (i) through (k) of the information identified in subparagraph (c)(ii)(A)(1) shall reflect the information available to the remarketing agent as of the date and time of the interest rate reset. In the event that an interest rate reset occurs on a non-RTRS business day, the information identified in subparagraph (c)(ii)(A)(1) shall be reported by no later than 6:30 P.M. Eastern Time on the next RTRS business day.
+(3) A remarketing agent may designate an agent to report the information identified in subparagraph (c)(ii)(A)(1) to the Board. The failure of a designated agent to comply with any requirement of this paragraph (c)(ii) shall be considered a failure by such remarketing agent to so comply.
+(4) Information reported to the Board pursuant to this subsection (c)(ii) shall be submitted in the manner described in the written procedures for SHORT system users and changes to submitted information must be made as soon as possible.
+(B) Variable Rate Demand Obligations Documents.
+(1) Each remarketing agent shall use best efforts to obtain and shall submit to the SHORT system the current versions of the following documents detailing provisions of liquidity facilities associated with the variable rate demand obligation for which it acts as a remarketing agent by no later than September 22, 2011 and shall submit to the SHORT system any future, subsequently amended or new versions of such documents no later than five business days after they are made available to the remarketing agent:
+(a) Stand-by bond purchase agreement;
+(b) Letter of credit agreement; and
+(c) any other document that establishes an obligation to provide liquidity.
+(2) All submissions of documents required under this rule shall be made by electronic submissions to the SHORT system in a designated electronic format (as defined in Rule G-32) at such time and in such manner as specified herein and in the SHORT System Users Manual.
+(3) In the event that a document described in subparagraph (c)(ii)(B)(1) is not able to be obtained through the best efforts of the remarketing agent, the remarketing agent shall submit notice to the SHORT system that such document will not be provided at such times as specified herein and in the SHORT System Users Manual.
+
+(d)
+Exemptions
+. The provisions of this rule shall not apply to an issue of municipal securities (or for the purpose of section (b) any part of an outstanding maturity of an issue) which (i) does not meet the eligibility criteria for CUSIP number assignment or (ii) consists entirely of municipal fund securities.
+
+(e)
+Definitions.
+For purposes of this rule, the following terms have the following meanings:
+(i) The term “auction agent” shall mean the agent responsible for conducting the auction process for auction rate securities on behalf of the issuer or other obligated person with respect to such securities and that receives orders from brokers, dealers and municipal securities dealers.
+(ii) The term “auction rate security” shall mean municipal securities in which the interest rate resets on a periodic basis under an auction process conducted by an auction agent.
+(iii) The term “notification period” shall mean the specified advance notice period during which an investor in a variable rate demand obligation has the option to put the issue back to the trustee, tender agent or other agent of the issuer or obligated person.
+(iv) The term “program dealer” shall mean each broker, dealer or municipal securities dealer that submits an order directly to an auction agent for its own account or on behalf of another account to buy, hold or sell an auction rate security through the auction process.
+(v) The term “remarketing agent” shall mean, with respect to variable rate demand obligations, the broker, dealer or municipal securities dealer responsible for reselling to new investors securities that have been tendered for purchase by a holder.
+(vi) The term “SHORT system” shall mean the Short-term Obligation Rate Transparency System, a facility operated by the Board for the collection and public dissemination of information and documents about securities bearing interest at short-term rates.
+(vii) The term “underwriter” shall mean an underwriter as defined in Securities Exchange Act Rule 15c2-12(f)(8) and includes a dealer acting as a placement agent.
+(viii) The term “variable rate demand obligation” shall mean securities in which the interest rate resets on a periodic basis with a frequency of up to and including every nine months, where an investor has the option to put the issue back to the trustee, tender agent or other agent of the issuer or obligated person at any time, typically within a notification period, and a broker, dealer or municipal securities dealer acts as a remarketing agent responsible for reselling to new investors securities that have been tendered for purchase by a holder.
+
+Supplementary Material
+
+.01 Board’s Designee.
+In 1983, the Board designated the CUSIP Service Bureau (currently known as CUSIP Global Services) as its designee to assign CUSIP numbers to new issues of municipal securities.
+
+Share
+
+Compliance Resources
+
+Compliance Resource
+
+Publication date:
+03/02/2023
+
+Compliance Tip of the Week Archive
+
+Rule Number:
+
+Rule G-3
+,
+
+Rule G-7
+,
+
+Rule G-8
+,
+
+Rule G-9
+,
+
+Rule G-10
+,
+
+Rule G-11
+,
+
+Rule G-12
+,
+
+Rule G-13
+,
+
+Rule G-14
+,
+
+Rule G-15
+,
+
+Rule G-17
+,
+
+Rule G-18
+,
+
+Rule G-19
+,
+
+Rule G-20
+,
+
+Rule G-21
+,
+
+Rule G-23
+,
+
+Rule G-27
+,
+
+Rule G-32
+,
+
+Rule G-34
+,
+
+Rule G-37
+,
+
+Rule G-40
+,
+
+Rule G-42
+,
+
+Rule G-44
+,
+
+Rule G-45
+,
+
+Rule G-47
+,
+
+Rule G-48
+,
+
+Rule A-11
+,
+
+Rule A-12
+,
+
+Rule A-13
+,
+
+Rule D-10
+
+Compliance Resource
+
+Publication date:
+02/01/2019
+
+Resources Related to 2019 Municipal Securities Examination Priorities
+
+Rule Number:
+
+Rule G-2
+,
+
+Rule G-3
+,
+
+Rule G-8
+,
+
+Rule G-15
+,
+
+Rule G-17
+,
+
+Rule G-19
+,
+
+Rule G-21
+,
+
+Rule G-27
+,
+
+Rule G-30
+,
+
+Rule G-34
+,
+
+Rule G-40
+,
+
+Rule G-42
+,
+
+Rule A-12
+
+Rule History
+
+Rule G-34 Amendment History (since 2003)
+Release No. 34-95602 (August 25, 2022), 87 FR 53526 (August 31, 2022)
+;
+MSRB Notice 2022-08 (August 26, 2022)
+Release No. 34-82321 (December 14, 2017), 82 FR 60433 (December 20, 2017)
+;
+MSRB Notice 2017-25 (December 15, 2017)
+Release No. 34-68472 (December 19, 2012), 77 FR 76146 (December 26, 2012)
+;
+MSRB Notice 2012-64 (December 24, 2012)
+Release No. 34-67908 (September 21, 2012, 77 FR 59427 (September 27, 2012)
+;
+MSRB Notice 2012-48 (September 24, 2012)
+Release No. 34-62755 (August 20, 2010), 75 FR 52793 (August 27, 2010)
+;
+MSRB Notice 2010-31 (August 26, 2010)
+Release No. 34-59212 (January 7, 2009), 74 FR 1741 (January 13, 2009)
+;
+MSRB Notice 2009-04 (January 9, 2009)
+Release No. 34-58016 (June 25, 2008), 73 FR 37518 (July 1, 2008)
+;
+MSRB Notice 2008-28 (June 27, 2008)
+Release No. 34-51000 (January 7, 2005), 70 FR 2684 (January 14, 2005)
+;
+MSRB Notice 2005-03 (January 12, 2005)
+
+Interpretive Guidance
+
+Interpretive Guidance - Interpretive Notices
+
+Publication date:
+11/20/1998
+
+Electronic Delivery and Receipt of Information by Brokers, Dealers and Municipal Securities Dealers
+
+Show Less
+
+On May 9, 1996, the Securities and Exchange Commission (the “SEC”) issued an interpretative release expressing its views on the use of electronic media for delivery of information by, among others, brokers and dealers.
+[1]
+The SEC stated that brokers, dealers and others may satisfy their delivery obligations under federal securities laws by using electronic media as an alternative to paper-based media within the framework established in the SEC’s October 1995 interpretive release on the use of electronic media for delivery purposes.
+[2]
+The SEC also indicated that an electronic communication from a customer to a broker or dealer generally would satisfy the requirements for written consent or acknowledgment under the federal securities laws.
+
+The Municipal Securities Rulemaking Board (the “Board”) is publishing this notice to address the use by brokers, dealers and municipal securities dealers (“dealers”) of electronic media to deliver and receive information under Board rules.
+[3]
+The Board will permit dealers to transmit documents electronically that they are required or permitted to furnish to customers under Board rules provided that they adhere to the standards set forth in the SEC Releases and summarized below.
+[4]
+Dealers also may receive consents and acknowledgments from customers electronically in satisfaction of required written consents and acknowledgments. Furthermore, the Board believes that the standards applied by the SEC to communications with customers should also apply to communications among dealers and between dealers and issuers. However, although it is the Board’s goal ultimately to permit dealers to make required submissions of materials to the Board electronically if possible, this notice does not affect existing requirements for the submission of materials to the Board, its designees and certain other entities to which information is required to be delivered under Board rules.
+[5]
+
+Dealers are urged to review the SEC Releases in their entirety to ensure that they comply with all aspects of the SEC’s electronic delivery requirements. Although the examples provided in the SEC Releases are based on SEC rules, the examples nonetheless provide important guidance as to the intended application of the standards set out by the SEC with respect to electronic communications.
+
+Electronic Communications from Dealers to Customers
+
+General
+. According to the standards established by the SEC, dealers may use electronic media to satisfy their delivery obligations to customers under Board rules, provided that the electronic communication satisfies the following principles:
+[6]
+
+1. Notice
+– The electronic communication should provide timely and adequate notice to customers that the information is available electronically.
+[7]
+Since certain forms of electronic delivery may not always provide a likelihood of notice that recipients have received information that they may wish to review, dealers should consider supplementing such forms of electronic communication with a separate communication, providing notice similar to that provided by delivery in paper through the postal mail, that information has been sent electronically that the recipients may wish to review.
+[8]
+
+2. Access
+– Customers who are provided information through electronic delivery should have access to that information comparable to the access that would be provided if the information were delivered in paper form.
+[9]
+The use of a particular electronic medium should not be so burdensome that intended recipients cannot effectively access the information provided.
+[10]
+A recipient should have the opportunity to retain the information through the selected medium (
+e.g.
+, by downloading or printing the information) or have ongoing access equivalent to personal retention.
+[11]
+Also, as a matter of policy, the SEC believes that a person who has a right to receive a document under the federal securities laws and chooses to receive it electronically should be provided with a paper version of the document upon specific request or if consent to receive documents electronically is revoked.
+[12]
+
+3. Evidence to Show Delivery
+– Dealers must have reason to believe that electronically delivered information will result in the satisfaction of the delivery requirements under the federal securities laws. Dealers should consider the need to establish procedures to ensure that applicable delivery obligations are met, including recordkeeping procedures to evidence such satisfaction.
+[13]
+Such procedures should also be designed to ensure the integrity and security of information being delivered so as to ensure that it is the information that was intended to be delivered.
+[14]
+Dealers may be able to evidence satisfaction of delivery obligations, for example, by:
+
+(1) obtaining the intended recipient’s informed consent
+[15]
+to delivery through a specified electronic medium and ensuring that the recipient has appropriate notice and access;
+
+(2) obtaining evidence that the intended recipient actually received the information, such as by an electronic mail return-receipt
+[16]
+or by confirmation that the information was accessed, downloaded, or printed; or
+
+(3) disseminating information through certain facsimile methods (
+e.g.
+, faxing information to a customer who has requested the information and has provided the telephone number for the fax machine).
+
+Personal Financial Information.
+The SEC has noted, and the Board agrees, that special precautions are appropriate when dealers are delivering information to customers that is specific to that particular customer’s personal financial information, including but not limited to information contained on confirmations and account statements.
+[17]
+In transmitting such personal financial information, dealers should consider the following factors:
+
+1. Confidentiality and Security
+– Dealers sending personal financial information through electronic means or in paper form should take reasonable precautions to ensure the integrity, confidentiality, and security of that information. Dealers transmitting personal financial information electronically must tailor those precautions to the medium used in order to ensure that the information is reasonably secure from tampering or alteration.
+
+2. Consent
+– Unless a dealer is responding to a request for information that is made through electronic media or the person making the request specifies delivery through a particular electronic medium, the dealer should obtain the intended recipient’s informed consent prior to delivering personal financial information electronically. The customer’s consent may be made either by a manual signature or by electronic means.
+
+Electronic Communications from Customers to Dealers
+
+Consistent with the position taken by the SEC, dealers may rely on consents and acknowledgments received from customers by electronic means for purposes of Board rules. In relying on such communications from customers, dealers must be cognizant of their responsibilities to prevent, and the potential liability associated with, unauthorized transactions. In this regard, the SEC states, and the Board agrees, that dealers should have reasonable assurance that the communication from a customer is authentic.
+
+Electronic Transmission of Non-Required Communications
+
+The 1996 SEC Release states that the above standards are intended to permit dealers to comply with their delivery obligations under federal securities laws when using electronic media. While compliance with the guidelines is not mandatory for the electronic delivery of non-required information that, in some cases, is being provided voluntarily to customers, the Board believes adherence to the guidelines should be considered, especially with respect to delivery of personal financial information.
+
+Electronic Communications Among Dealers and Between Dealers and Issuers
+
+The Board believes that the standards applied by the SEC to communications with customers should also apply to mandated communications among dealers and between dealers and issuers. Thus, a dealer that undertakes communications required under Board rules with other dealers and with issuers in a manner that conforms with the principles stated above relating to customer communications will have met its obligations with respect to such communications. In addition, a dealer may rely on consents and acknowledgments received from other dealers or issuers by electronic means for purposes of Board rules, provided that the dealer should have reasonable assurance that the communication from such other party is authentic. However, any Board rule that explicitly requires that a dealer enter into a written agreement with another party will continue to require that such agreement be in written form.
+[18]
+Financial information, as well as other privileged or confidential information, relating to another dealer or an issuer (or relating to another person or entity contained in a transmission between a dealer and another dealer or an issuer) should be transmitted using precautions similar to those used by a dealer in transmitting personal financial information to a customer.
+
+Rules to Which this Notice Applies
+
+Set forth below is a list of current Board rules to which dealers may apply the guidance provided in this notice. The Board believes that the list sets forth all of the rules that require or permit communications among dealers and between dealers and customers and issuers.
+[19]
+The summaries provided of the delivery obligations under the listed rules is intended for ease of reference only and are not intended to be complete statements of all the requirements under such rules.
+
+Rule G-8, on books and records to be made by dealers, prohibits dealers from obtaining or submitting for payment a check, draft or other form of negotiable paper drawn on a customer’s checking, savings, share or similar account without the customer’s express written authorization.
+
+Rule G-10, on delivery of investor brochure, requires dealers to deliver a copy of the investor brochure to a customer upon receipt of a complaint by the customer.
+
+Rule G-11, on sales of new issue municipal securities during the underwriting period, requires certain communications between senior syndicate managers and other members of the syndicate.
+[20]
+
+Rule G-12, on uniform practice, provides for confirmation of inter-dealer transactions and certain other inter-dealer communications.
+[21]
+
+Rule G-15, on confirmation, clearance and settlement of transactions with customers, provides for confirmation of transactions with customers and the provision of additional information to customers upon request.
+[22]
+
+Rule G-19, on suitability of recommendations and transactions and discretionary accounts, requires that dealers obtain certain information from their customers in connection with transactions and recommendations and also receive customer authorizations with respect to discretionary account transactions.
+
+Rule G-22, on control relationships, requires certain disclosures from a dealer effecting a transaction for a customer in municipal securities with respect to which such dealer has a control relationship and customer authorization of such transaction with respect to discretionary accounts.
+
+Rule G-23, on activities of financial advisors, requires that, under certain circumstances, dealers acting as financial advisors to issuers provide various disclosures to issuers and customers and receive certain consents and acknowledgments from issuers.
+[23]
+
+Rule G-24, on use of ownership information obtained in fiduciary or agency capacity, requires a dealer seeking to use for its own purposes information obtained while acting in a fiduciary or agency capacity for an issuer or other dealer to receive consents to the use of such information.
+
+Rule G-25, on improper use of assets, provides that put options and repurchase agreements will not be deemed to be guaranties against loss if their terms are provided in writing to customers with or on the transaction confirmation.
+
+Rule G-26, on customer account transfers, provides for written notice from customers requesting account transfers between dealers and the use of Form G-26 to effect such transfer.
+[24]
+
+Rule G-28, on transactions with employees and partners of other municipal securities professionals, requires that a dealer opening an account for a customer who is an employee or partner of another dealer must provide notice and copies of confirmations to such other dealer and permits such other dealers to provide instructions for handling of transactions with such customer.
+
+Rule G-29, on availability of Board rules, provides that dealers must make available to customers for examination promptly upon request a copy of the Board’s rules required to be kept in their offices.
+[25]
+
+Rule G-32, on disclosures in connection with new issues, requires dealers selling new issue municipal securities to customers to deliver official statements
+[26]
+and certain other information by settlement and requires selling dealers, managing underwriters and certain dealers acting as financial advisors to deliver such materials to dealers purchasing new issue municipal securities, upon request.
+[27]
+
+Rule G-34, on CUSIP numbers and new issue requirements, requires underwriters to communicate information regarding CUSIP numbers and initial trade date to syndicate and selling group members.
+[28]
+
+Rule G-38, on consultants, requires dealers to provide certain information to issuers regarding consulting arrangements.
+[29]
+
+Rule G-39, on telemarketing, prohibits certain telemarketing calls without the prior consent of the person being called.
+[30]
+
+ENDNOTES
+
+[1]
+See
+Securities Act Release No. 7288, Exchange Act Release No. 37182 (May 9, 1996), 61 FR 24644 (May 15, 1996) (the “1996 SEC Release”).
+
+[2]
+
+See
+Securities Act Release No. 7233, Exchange Act Release No. 36345 (October 6, 1995), 60 FR 53458 (October 13, 1995) (the “1995 SEC Release” and, together with the 1996 SEC Release, the “SEC Releases”).
+
+[3]
+This notice has been filed with the SEC as File No. SR-MSRB-98-12.
+
+[4]
+The Board also reminds dealers that the SEC indicated in the 1996 SEC Release that dealers may fulfill their obligation to deliver to customers, upon request, preliminary official statements and final official statements in connection with primary offerings of municipal securities subject to SEC Rule 15c2-12 by electronic means, subject to the guidelines set forth in the 1996 SEC Release.
+See
+1996 SEC Release at note 47.
+
+[5]
+For example, this notice does not apply to any requirements that dealers supply the Board with written information pursuant to Board rules A-12, A-14, A-15, G-36, G-37 and G-38. The Board has begun the planning process for electronic submission of information required under rule A-15 and of Form G-37/G-38 under rules G-37 and G-38. At such time as electronic submission becomes available, the Board will publish notice thereof and of the procedures to be used for such submission. Although submission of Forms G-36(OS) and G-36(ARD) under rule G-36 could also be made electronically by means similar to those which the Board may develop for Form G-37/G-38, such electronic submission is complicated by the requirement that Forms G-36(OS) and G-36(ARD) be accompanied by an official statement or advance refunding document, as appropriate. Given the current debate and lack of consensus among the various sectors of the municipal securities industry regarding electronic formatting of disclosure materials, and since the Board does not have the authority to dictate the format of issuer documents, the Board believes that any further action regarding electronic submissions under rule G-36 should await resolution of these issues. Finally, the Board does not at this time anticipate permitting electronic submission of information required under rules A-12 and A-14 since such information must be accompanied by payment of certain required fees.
+
+Electronic submission of information under rule G-14 will continue to be governed by rule G-14 and associated Transaction Reporting Procedures. In addition, this notice does not alter the current submission standards applicable to the Board’s Continuing Disclosure Information (CDI) System of the Municipal Securities Information Library[®] (MSIL[®]) system. The Municipal Securities Information Library and MSIL are registered trademarks of the Board.
+
+Furthermore, submission of information to the Board’s designees or certain other designated entities under Board rules must continue to be done in accordance with the procedures established by such designees or other entities. Board rules in which such requirements currently appear include rules G-7 (with respect to information required to be filed with the appropriate enforcement agencies), G-12 and G-15 (with respect to information to be submitted to registered clearing agencies and registered securities depositories), G-26 (with respect to customer account transfer instructions (other than Form G-26) required by registered clearing agencies), G-34 (with respect to information to be submitted to the Board’s designee for assignment of CUSIP numbers and to registered securities depositories) and G-37 (with respect to application to the appropriate enforcement agencies for exemptions from the ban on municipal securities business).
+
+[6]
+Dealers that structure their deliveries in accordance with the principles set forth in this notice can be assured, except where otherwise noted, that they have satisfied their delivery obligations under Board rules. However, as the SEC stated in the 1995 SEC Release, the three enumerated principles are not the only factors relevant to determining whether the legal requirements pertaining to delivery of documents have been satisfied. Consistent with the SEC’s view, the Board believes that, if a dealer develops a method of electronic delivery that differs from the principles discussed herein, but provides assurance comparable to paper delivery that the required information will be delivered, that method may satisfy delivery obligations.
+See
+1995 SEC Release, text following note 22. For example, a dealer can satisfy its obligation to send a confirmation to a customer under rule G-15 by electronic means in a manner that meets the principles set forth in this notice. In addition, dealers may continue to deliver confirmations electronically through the OASYS Global system established by Thomson Financial Services, Inc. on the conditions described in the Board’s
+Notice Concerning Use of the OASYS Global Trade Confirmation System to Satisfy Rule G-15(a)
+, dated June 6, 1994, without specifically complying with the principles described in this notice.
+See
+
+MSRB Reports
+, Vol. 14, No. 3 (June 1994) at 37.
+See also
+1996 SEC Release, note 38, and 1995 SEC Release, note 12. Also, rule G-29 provides that dealers must make available to customers for examination promptly upon request a copy of the Board’s rules required to be kept in their offices. Dealers may continue to comply with such requirement by giving customers access to the rules either in printed form or by viewing the rules on screen from the Board’s Internet web site (www.msrb.org) or from software products produced by other companies.
+See Interpretive Notice on Availability of Board Rules
+, dated May 20, 1998, in
+MSRB Reports
+, Vol. 18, No. 2 (August 1998) at 37.
+
+[7]
+
+See
+1996 SEC Release, text at note 20.
+
+[8]
+See
+1996 SEC Release, text at note 21, and 1995 SEC Release, text at note 23. The SEC notes, for example, that if information is provided by physically delivering material (such as a diskette or CD-ROM) or by electronic mail, such communication itself generally should be sufficient notice. However, if information is made available electronically through a passive delivery system, such as an Internet web site, separate notice would be necessary to satisfy the delivery requirements unless the dealer can otherwise evidence that delivery to the customer has been satisfied. 1996 SEC Release, note 21.
+
+[9]
+The SEC states that, regardless of whether information is delivered in paper form or by electronic means, it should convey all material and required information. For example, if a paper document is required to present information in a certain order, then the information delivered electronically should be in substantially the same order. 1996 SEC Release, text at note 14.
+
+[10]
+The SEC notes, for example, that if a customer must proceed through a confusing series of ever-changing menus to access a required document so that it is not reasonable to expect that access would generally occur, this procedure would likely be viewed as unduly burdensome. In that case, the SEC would deem delivery not to have occurred unless delivery otherwise could be shown. 1995 SEC Release, note 24.
+
+[11]
+See
+1996 SEC Release, note 22 and accompanying text, and 1995 SEC Release, notes 25-26 and accompanying text.
+
+[12]
+
+See
+1996 SEC Release, note 17 and accompanying text, and 1995 SEC Release, note 27 and accompanying text.
+
+[13]
+See
+1996 SEC Release, text following note 22, and 1995 SEC Release, note 22 and text at note 28. The Board is of the view that dealers that choose to deliver information to customers electronically should consider establishing systems and procedures for providing paper copies or using alternate electronic means in a timely manner should the primary electronic media fail for any reason.
+
+[14]
+See
+1996 SEC Release, text at note 25, and 1995 SEC Release, note 22. Dealers also should consider the need for systems and procedures to deter or detect misconduct by firm personnel in connection with the delivery of information, whether by electronic or paper means. 1996 SEC Release, text at note 16.
+
+[15]
+In order for a consent to be an informed consent, the SEC has stated that the consent should specify the electronic medium or source through which the information will be delivered and the period during which the consent will be effective, describe the information that will be delivered using such means, and disclose the potential for the customer to incur costs in accessing the information.
+See
+1996 SEC Release, note 23, and 1995 SEC Release, note 29.
+
+[16]
+To the extent that material is distributed as an attachment to an electronic mail transmission, dealers must have a reasonable basis for believing that the attachment will in fact be transmitted along with the electronic mail transmission and that the attachment will be received by the recipient in an accessible format.
+
+[17]
+In addition, the Board believes that other information that is privileged or confidential, regardless of whether such information is financial in nature, should be accorded the same precautions as is personal financial information.
+
+[18]
+For example, the written agreements required under rules G-20(c), G-23(c) and G-38(b) must continue to be entered into in paper form.
+
+[19]
+Unless otherwise provided in connection with the adoption by the Board of any new rules or amendments to existing rules that require or permit communications among dealers and between dealers and customers, issuers and others, the guidance provided in this notice would also apply to any such communications.
+
+[20]
+Rule G-11 also requires that syndicate members furnish certain information to others, upon request. The Board believes that, solely for purposes of this requirement under rule G-11, such information may be provided to others by electronic means so long as the standards established in this notice with respect to electronic deliveries to customers are met.
+
+[21]
+
+See
+, however, note 5 above with respect to information to be submitted to registered clearing agencies and registered securities depositories.
+
+[22]
+
+See
+, however, note 5 above with respect to information to be submitted to registered clearing agencies and registered securities depositories.
+See also
+note 6 above regarding alternate electronic means previously reviewed by the Board.
+
+[23]
+
+See
+, however, note 18 above and accompanying text regarding the written agreement to be entered into between a dealer acting as financial advisor and the issuer.
+
+[24]
+
+See
+, however, note 5 above with respect to use of customer account transfer instructions (other than Form G-26).
+
+[25]
+
+See
+note 6 above regarding alternate electronic means previously reviewed by the Board.
+
+[26]
+The Board believes that dealers must be particularly cautious in delivering official statements by electronic means since they may present special challenges in ensuring that they are received by customers and other dealers without material omissions or distortions in formatting (for example, tables in which data is more than negligibly misaligned) that may cause such materials not to meet the standard for electronically transmitted information comparable to information delivered in paper form.
+See
+note 9 above and accompanying text.
+
+[27]
+The Board believes that, to the extent that rule G-32(b)(i) [currently codified at rule G-32(c)(i)] obligates a managing or sole underwriter to provide, upon request, multiple copies of the official statement to a dealer with respect to new issue municipal securities sold by such dealer to customers, such obligation must continue to be met with paper copies of the official statement unless the purchasing dealer has consented to electronic delivery of the official statement in lieu of delivery of multiple paper copies.
+Compare
+1995 SEC Release, example 11.
+
+[28]
+
+See
+, however, note 5 above with respect to information to be submitted to the Board’s designee with respect to CUSIP number assignment and to registered securities depositories.
+
+[29]
+
+See
+, however, note 18 above and accompanying text regarding the written agreement to be entered into between a dealer and its consultant and note 5 above with respect to submission of Form G-37/G-38 to the Board.
+
+[30]
+Although the person receiving such telemarketing call may in many cases not be a customer, the Board believes that, solely for purposes of this provision of rule G-39, such consent may be accepted by the dealer by electronic means so long as the standards established in this notice with respect to electronic communications from customers to dealers are met.
+
+Interpretation on the Application of Rules G-32 and G-36 to New Issue Offerings Through Auction Procedures
+
+March 26, 2001
+
+Traditionally, brokers, dealers and municipal securities dealers (“dealers”) have underwritten new issue municipal securities through syndicates in which one dealer serves as the managing underwriter. In some cases, a single dealer may serve as the sole underwriter for a new issue. Typically, these underwritings are effected on an “all-or-none” basis, meaning that the underwriters bid on the entire new issue. In addition, new issues are occasionally sold to two or more underwriters that have not formed a syndicate but instead each underwriter has purchased a separate portion of the new issue (in effect, each underwriter serving as the sole underwriter for its respective portion of the new issue).
+
+In the primary market in recent years, some issuers have issued their new offerings through an electronic “auction” process that permits the taking of bids from both dealers and investors directly. In some cases, these bids may be taken on other than an all-or-none basis, with bidders making separate bids on each maturity of a new issue. The issuer may engage a dealer as an auction agent to conduct the auction process on its behalf. In addition, to effectuate the transfer of the securities from the issuer to the winning bidders and for certain other purposes connected with the auction process, the issuer may engage a dealer to serve in the role of settlement agent or in some other intermediary role.
+
+Although the Municipal Securities Rulemaking Board (the “MSRB”) has not examined all forms that these auction agent, settlement agent or other intermediary roles (collectively referred to as “dealer-intermediaries”) may take, it believes that in most cases such dealer-intermediary is effecting a transaction between the issuer and each of the winning bidders. The MSRB also believes that in many cases such dealer-intermediary may be acting as an underwriter, as such term is defined in Rule 15c2-12(f)(8) under the Securities Exchange Act of 1934, as amended (the “Exchange Act”).
+[1]
+A dealer-intermediary that is effecting transactions in connection with such an auction process has certain obligations under rule G-32. If it is also an underwriter with respect to an offering, it has certain additional obligations under rules G-32 and G-36.
+
+Application of Rule G-32, on Disclosures in Connection with New Issues
+
+Rule G-32(a) generally requires that any dealer (
+i.e.
+, not just the underwriter) selling municipal securities to a customer during the issue’s underwriting period must deliver the official statement in final form, if any, to the customer by settlement of the transaction. Any dealer selling a new issue municipal security to another dealer is obligated under rule G-32(b) to send such official statement to the purchasing dealer within one business day of request. In addition, under rule G-32(c), the managing or sole underwriter for new issue municipal securities is obligated to send to any dealer purchasing such securities (regardless of whether the securities were purchased from such managing or sole underwriter or from another dealer), within one business day of request, one official statement plus one additional copy per $100,000 par value of the new issue municipal securities sold by such dealer to customers. Where multiple underwriters underwrite a new issue without forming an underwriting syndicate, each underwriter is considered a sole underwriter for purposes of rule G-32 and therefore each must undertake the official statement delivery obligation described in the preceding sentence.
+
+If a dealer-intermediary is involved in an auction or similar process of primary offering of municipal securities in which all or a portion of the securities are sold directly to investors that have placed winning bids with the issuer, the dealer-intermediary is obligated under rule G-32(a) to deliver an official statement to such investors by settlement of their purchases. If all or a portion of the securities are sold to other dealers that have placed winning bids with the issuer, the dealer-intermediary is obligated under rule G-32(b) to send an official statement to such purchasing dealers within one business day of a request. Further, to the extent that the dealer-intermediary is an underwriter, such dealer-intermediary typically would have the obligations of a sole underwriter under rule G-32(c) to distribute the official statement to any other dealer that subsequently purchases the securities during the underwriting period and requests a copy. Any dealer that has placed a winning bid in a new issue auction would have the same distribution responsibility under rule G-32(c), to the extent that it is acting as an underwriter.
+
+The MSRB views rule G-32 as permitting one or more dealer-intermediaries involved in an auction process to enter into an agreement with one or more other dealers that have purchased securities through a winning bid in which the parties agree that one such dealer (
+i.e.
+, a dealer-intermediary or one of the winning bidders) will serve in the role of managing underwriter for purposes of rule G-32. In such a case, such single dealer (rather than all dealers individually) would have the responsibility for distribution of official statements to the marketplace typically undertaken by a managing or sole underwriter under rule G-32(c).
+[2]
+Such an agreement may be entered into by less than all dealers that have purchased securities through the auction process. All dealers that agree to delegate this duty to a single dealer may rely on such delegation to the same extent as if they had in fact formed an underwriting syndicate.
+
+Application of Rule G-36, on Delivery of Official Statements, Advance Refunding Documents and Forms G-36(OS) and G-36(ARD) to the MSRB
+
+Rule G-36 requires that the managing or sole underwriter for most primary offerings send the official statement and Form G-36(OS) to the MSRB within certain time frames set forth in the rule. In addition, if the new issue is an advance refunding and an advance refunding document has been prepared, the advance refunding document and Form G-36(ARD) also must be sent to the MSRB by the managing or sole underwriter. Where multiple underwriters underwrite an offering without forming an underwriting syndicate, the MSRB has stated that each underwriter would have the role of sole underwriter for purposes of rule G-36 and therefore each would have a separate obligation to send official statements, advance refunding documents and Forms G-36(OS) and G-36(ARD) to the MSRB.
+[3]
+
+To the extent that the dealer-intermediary in an auction or similar process of primary offering of municipal securities is an underwriter for purposes of the Exchange Act, such dealer-intermediary would have obligations under rule G-36. If all or a portion of the securities are sold directly to investors that have placed winning bids with the issuer, the dealer-intermediary would be obligated to send the official statement and Form G-36(OS) (as well as any applicable advance refunding document and Form G-36(ARD)) to the MSRB with respect to the issue or portion thereof purchased by investors. If all or a portion of the securities are sold to other dealers that have placed winning bids with the issuer, the dealer-intermediary and each of the purchasing dealers (to the extent that they are underwriters for purposes of the Exchange Act) also typically would be separately obligated to send such documents to the MSRB with respect to the issue or portion thereof purchased by dealers.
+
+To avoid duplicative filings under rule G-36, the MSRB believes that one or more dealer-intermediaries involved in an auction process may enter into an agreement with one or more other dealers that have purchased securities through a winning bid in which the parties agree that one such dealer (
+i.e.
+, a dealer-intermediary or one of the winning bidders) will serve in the role of managing underwriter for purposes of rule G-36. In such a case, such single dealer (rather than all dealers individually) would have the responsibility for sending the official statement, advance refunding document and Forms G-36(OS) and G-36(ARD) to the MSRB.
+[4]
+Such an agreement may be entered into by less than all dealers that have purchased securities. All dealers that agree to delegate this duty to a single dealer may rely on such delegation to the same extent as if they had in fact formed an underwriting syndicate.
+
+ENDNOTES
+
+1
+Questions regarding whether an entity acting in an intermediary role is effecting a transaction or whether a dealer acting in such an intermediary role for a particular primary offering of municipal securities would constitute an underwriter should be addressed to staff of the Securities and Exchange Commission.
+
+2
+Each dealer that is party to this agreement would be required to inform any dealer seeking copies of the official statement from such dealer under rule G-32(c) of the identity of the dealer that has by agreement undertaken this obligation or, in the alternative, may fulfill the request for official statements. In either case, the dealer would be required to act promptly so as either to permit the dealer undertaking the distribution obligation to fulfill its duty in a timely manner or to provide the official statement itself in the time required by the rule. Such agreement would not affect the obligation of a dealer that sells new issue securities to another dealer to provide a copy of the official statement to such dealer upon request as required under rule G-32(b), nor would it affect the obligation to deliver official statements to customers as required under rule G-32(a).
+
+3
+See
+Rule G-36 Interpretive Letter – Multiple underwriters, MSRB interpretation of January 30, 1998,
+MSRB Rule Book
+(January 1, 2001) at 189.
+
+4
+The dealer designated to act as managing underwriter for purposes of rule G-36 would be billed the full amount of any applicable underwriting assessment due under rule A-13, on underwriting and transaction assessments. Such dealer would be permitted, in turn, to bill each other dealer that is party to the agreement for its share of the assessment.
+
+Read More
+
+Show Less
+
+Interpretive Guidance - Interpretive Notices
+
+Publication date:
+11/13/1989
+
+CUSIP Numbers for Callable Multi-Series GOs: Rule G-34
+
+Show Less
+
+Rule G-34 requires underwriters and dealers participating in the placement of a new issue of municipal securities to ensure that an application is made for CUSIP numbers for the new issue.
+[1]
+The CUSIP Service Bureau assigns CUSIP numbers to reflect the differences in securities that are relevant to trading and investment decisions.
+[2]
+In addition, Board rules G-12 and G-15 require that CUSIP numbers appear on confirmations of transactions and that the securities delivered on those transactions match the CUSIP numbers appearing on the confirmations.
+[3]
+
+Recently, certain questions have arisen about the proper method for assignment of CUSIP numbers to certain general obligation securities that have been issued in multiple series. In these issues, the issuer uses the proceeds from each series to fund a separate project, but the project itself offers bondholders no additional security for payment beyond that provided by the full faith and credit of the issuer. Securities within multiple series may be identical with respect to dated date, maturity, security and source of payment. However, an individual series may be called, in whole or part, at the option of the issuer, based on the series designation. In addition, the securities are subject to certain mandatory redemption features, which are exercisable by series and which are dependent upon the status of the project funded by the series.
+
+Underwriters have encountered confusion as to whether each series within these issues should be assigned separate CUSIP numbers or whether the CUSIP number assignment for the issues should ignore the series designation. The Board wishes to clarify that, because of the possibility that the securities will be subject to early redemption by series designation, separate CUSIP numbers for each series are required.
+
+The Board previously has indicated that a designation of multiple "purposes" for general obligation debt does not require separate CUSIP numbers for each purpose if the securities otherwise are identical.
+[4]
+Accordingly, there are a number of outstanding multi-series general obligation issues which are assigned one CUSIP number for each maturity and which are traded, cleared, and settled without regard to series designation. While the Board does not wish to change this general rule, it believes that separate CUSIP number assignment is required for those multi-series issues which can be called by series. The Board notes that the probability of a partial or "in-whole" redemption of a series has the potential to become a significant factor to investors and that it therefore is necessary to preserve distinctions among the various series when trading, clearing and settling these securities.
+
+The Board has consulted with the CUSIP Service Bureau in this matter and the Service Bureau has agreed to assign separate CUSIP numbers to multi-series general obligation issues which can be called by series. Dealers serving as underwriters for these issues therefore should not request the Service Bureau to ignore the series designation when assigning numbers to these issues.
+
+[1]
+The rule applies to all issues eligible for CUSIP number assignment. This includes nearly all new issue securities over three months in maturity.
+
+[2]
+CUSIP numbers are assigned to municipal issues by their issuer title, dated date, interest rate, and maturity date. Municipal securities which are identical as to these four elements are assigned different numbers if there is a further distinction between the securities involving any of the following:
+
+(1) the call features (
+i.e.
+, whether or not securities are callable, date or terms of call feature, etc.);
+
+(2) any limitation of the pledge on a general obligation bond (
+e.g.
+, limited tax versus full faith and credit);
+
+(3) any distinction in the secondary security or the source of payment of a revenue bond;
+
+(4) the identity of any entity, besides the issuer, obligated on the debt service of the securities (
+e.g.
+, two pollution control revenue bonds secured by different corporate obligors); and
+
+(5) any distinction in the secondary security or the source of payment of a general obligation bond.
+
+[3]
+Certain exceptions to these rules exist for securities which have not been assigned CUSIP numbers and instances in which the CUSIP number on a confirmation and the CUSIP number assigned to securities differ only because of a transposition or transcription error.
+
+[4]
+See
+MSRB Reports
+Vol. 2, No. 1, (January 1982), p. 3. Of course, if specific portions of a general obligation issue are additionally backed by the revenues from various issuer activity or proceeds from various projects (so-called "double-barrelled" issues), separate CUSIP numbers are required to reflect these distinctions.
+
+Read More
+
+Show Less
+
+Interpretive Guidance - Interpretive Letters
+
+Publication date:
+12/01/1982
+
+Securities Description: Revenue Securities
+
+Show Less
+
+Securities description: revenue securities.
+
+I am writing in response to your letter of September 30, 1982 regarding the confirmation description of revenue securities. In your letter you note that the designation "revenue" is often not included in the title of the security, and you raise several questions concerning the method of deriving a proper confirmation description of revenue securities.
+
+As you know, rule G-15(a)(v)
+[*]
+requires that customer confirmations set forth a description of the securities [involved in the transaction] including at a minimum the name of the issuer, interest rate, maturity date and
+if the securities are ... revenue bonds, an indication to such effect, including in the case of revenue bonds the type of revenue, if necessary for a materially complete description of the securities...
+[1]
+[emphasis added]
+
+The rule requires, therefore, that revenue securities be designated as such, regardless of whether or not such designation appears in the formal title of the security. The dealer preparing the confirmation is responsible for ensuring that the designation is included in the securities description. In circumstances in which standard sources of descriptive information (
+e.g.
+, official statements, rating agency and service bureau publications, and the like) do not include such a designation in the security title, therefore, the dealer must augment this title to include the requisite information.
+
+In your letter you inquire as to who is responsible for providing this type of descriptive information to the facilities manager of the CUSIP system. Although the Board does not currently have any requirements concerning this matter, proposed rule G-34 will, when approved by the Securities and Exchange Commission, require that the managing underwriter of a new issue of municipal securities apply for the assignment of CUSIP numbers of such new issue if no other person (
+i.e.
+, the issuer or a person acting on behalf of the issuer) has already applied for number assignment. In connection with such application, if one is necessary, the managing underwriter is required, under the proposed rule, to provide certain information about the new issue, including a designation of the "type of issue (
+e.g
+., general obligation, limited tax, or revenue)" and an indication of the "type of revenue, if the issue is a revenue issue."
+
+In your letter you also ask for "the official definition of a 'revenue' issue." There is no "official definition" of what constitutes a revenue issue. Various publications include a definition of the term (
+e.g.
+, the PSA's
+Fundamentals of Municipal Bonds
+, the State of Florida's
+Glossary of Municipal Securities Terms
+, etc.) and I would urge you to consult these for further information.
+MSRB interpretation of December 1, 1982.
+
+[1]
+Rule G-12(c)(v)(E) sets forth the same requirement with respect to inter-dealer confirmations.
+
+[*]
+[Currently codified at rules G-15(a)(i)(B) and G-15(a)(i)(C)]
+
+Read More
+
+Show Less
+
+Accept Terms of Use
+
+By clicking on the "Accept" box, I am indicating that I have read, agree to and intend to be legally bound by the Terms of Use and the Privacy Policy. I understand that the Terms of Use are a contract.
+
+Terms of Use
+
+Privacy Policy
+
+* Terms must be accepted to use the site.

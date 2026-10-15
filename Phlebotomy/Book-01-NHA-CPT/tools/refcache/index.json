@@ -1246,5 +1246,253 @@
   "fetched": "2026-10-08",
   "licence": "lab test directory; fact check only",
   "words": 241
+ },
+ {
+  "file": "caltech_needle_gauge_chart.txt",
+  "title": "Caltech Neurotechnology Laboratory, Syringe needle gauge chart (figure source S20)",
+  "url": "https://leech.caltech.edu/cntl/?p=303",
+  "fetched": "2026-10-10",
+  "licence": "(c) Caltech; fact-check only",
+  "words": 242
+ },
+ {
+  "file": "alabama_adph_stool_collection.txt",
+  "title": "Alabama Department of Public Health, Bureau of Clinical Laboratories, Collect Stool Specimens At Home Instructions",
+  "url": "https://www.alabamapublichealth.gov/infectiousdiseases/assets/bcl_collect_stool.pdf",
+  "fetched": "2026-10-10",
+  "licence": "US state government; paraphrase only",
+  "words": 275
+ },
+ {
+  "file": "cpe_order_of_draw_part6_gray_tube.txt",
+  "title": "Center for Phlebotomy Education, The Order of Draw Series Part Six: Potassium Oxalate & Sodium Fluoride Tubes",
+  "url": "https://centerforphlebotomyeducation.substack.com/p/the-order-of-draw-series-part-six",
+  "fetched": "2026-10-10",
+  "licence": "(c) Center for Phlebotomy Education; fact-check only",
+  "words": 3010
+ },
+ {
+  "file": "uf_health_capillary_puncture_procedure.txt",
+  "title": "UF Health Pathology Laboratories, Routine Capillary Puncture Blood Collection Guidelines (PDF)",
+  "url": "https://pathlabs.ufl.edu/wordpress/files/2019/10/uf-health-pathology-laboratories-capillary-puncture-procedure.pdf",
+  "fetched": "2026-10-10",
+  "licence": "(c) UF Health; fact-check only",
+  "words": 1135
+ },
+ {
+  "file": "uf_pathlabs_lithium_serum.txt",
+  "title": "UF Health Pathology Laboratories test directory, Lithium (serum): red-top or gel-barrier tube",
+  "url": "https://pathlabs.ufl.edu/tests/test-directory-l/lithium-eskalithr-serum/",
+  "fetched": "2026-10-10",
+  "licence": "lab test directory; fact check only",
+  "words": 436
+ },
+ {
+  "file": "ruh_bath_blood_cultures.txt",
+  "title": "Royal United Hospitals Bath NHS, Pathology phlebotomy: blood cultures (butterfly order of collection)",
+  "url": "https://www.ruh.nhs.uk/pathology/phlebotomy/cultures.asp?menu_id=6",
+  "fetched": "2026-10-10",
+  "licence": "(c) NHS trust page; fact check only",
+  "words": 178
+ },
+ {
+  "file": "hhs_faq_waiting_room_names.txt",
+  "title": "HHS HIPAA FAQ, May physician's offices use patient sign-in sheets or call out the names of their patients in their waiting rooms?",
+  "url": "https://www.hhs.gov/hipaa/for-professionals/faq/may-health-care-providers-use-sign-in-sheets/index.html",
+  "fetched": "2026-10-10",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 164
+ },
+ {
+  "file": "creighton_cln29_obtaining_blood_sample.txt",
+  "title": "Creighton University Research and Compliance SOP CLN-29.00, Obtaining a Blood Sample (rev. 8/30/2010)",
+  "url": "https://creighton.edu/sites/default/files/2024-03/CLN-29_00_Obtaining_a_Blood_Sample.pdf",
+  "fetched": "2026-10-10",
+  "licence": "(c) Creighton University; fact-check only; nothing copied",
+  "words": 1150
+ },
+ {
+  "file": "mainline_venous_blood_collection.txt",
+  "title": "Main Line Health Laboratories, Venous Blood Collection (tube to holder guideline; premature vacuum loss; puncture then push tube)",
+  "url": "https://www.mainlinehealth.org/specialties/pathology/services-for-health-care-professionals/venous-blood-collection",
+  "fetched": "2026-10-10",
+  "licence": "(c) Main Line Health; fact-check only",
+  "words": 637
+ },
+ {
+  "file": "hhs_hipaa_faq_201_charts_in_box.txt",
+  "title": "HHS OCR HIPAA FAQ 201, patient charts in a box outside the exam room (front cover facing the wall as a reasonable safeguard)",
+  "url": "https://www.hhs.gov/hipaa/for-professionals/faq/may-health-care-providers-place-medical-charts-on-doors/index.html",
+  "fetched": "2026-10-10",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 258
+ },
+ {
+  "file": "pmc6527085_antibiotic_pretreatment_blood_cultures.txt",
+  "title": "Cheng et al. 2019, Open Forum Infect Dis, Hourly Effect of Pretreatment With IV Antibiotics on Blood Culture Positivity Rate (PMC6527085)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6527085/",
+  "fetched": "2026-10-10",
+  "licence": "journal article (Oxford/IDSA open access); fact-check only",
+  "words": 2406
+ },
+ {
+  "file": "cornell_ehs_centrifuges.txt",
+  "title": "Cornell University EHS, Centrifuges (biosafety manual; water blank tube to balance an odd number)",
+  "url": "https://ehs.cornell.edu/research-safety/biosafety-biosecurity/biological-safety-manuals-and-other-documents/centrifuges",
+  "fetched": "2026-10-10",
+  "licence": "(c) Cornell University; fact-check only",
+  "words": 570
+ },
+ {
+  "file": "ada_effective_communication.txt",
+  "title": "U.S. DOJ ADA.gov, ADA Requirements: Effective Communication (large print, qualified reader, written materials)",
+  "url": "https://www.ada.gov/resources/effective-communication/",
+  "fetched": "2026-10-10",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 2945
+ },
+ {
+  "file": "ada_business_brief_hospital_deaf.txt",
+  "title": "U.S. DOJ ADA.gov, ADA Business Brief: Communicating with People Who Are Deaf or Hard of Hearing in Hospital Settings (written notes, lip reading)",
+  "url": "https://www.ada.gov/resources/business-brief-hospital/",
+  "fetched": "2026-10-10",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 1691
+ },
+ {
+  "file": "mlabs_test_glucose_serum.txt",
+  "title": "Michigan Medicine MLabs test directory: Glucose, Serum (uncentrifuged >4 h may falsely decrease glucose)",
+  "url": "https://mlabs.umich.edu/tests/glucose-serum",
+  "fetched": "2026-10-10",
+  "licence": "(c) Michigan Medicine; fact-check only",
+  "words": 343
+ },
+ {
+  "file": "ummc_ethanol_blood.txt",
+  "title": "University of Mississippi Medical Center Lab Services, Ethanol, Blood (no alcohol or volatile disinfectant at the site)",
+  "url": "https://umc.edu/som/Departments%20and%20Offices/SOM%20Departments/Pathology/UMMC%20Lab%20Services/Lab%20Test%20List/Laboratory/Tests/Ethanol--Blood.html",
+  "fetched": "2026-10-10",
+  "licence": "lab test directory; fact check only",
+  "words": 507
+ },
+ {
+  "file": "bassett_ethanol.txt",
+  "title": "Bassett Healthcare Network laboratory testing directory, Ethanol (non-alcohol germicidal skin prep)",
+  "url": "https://www.bassett.org/sites/default/files/lab-manual/testing-directory/e-files/Ethanol.pdf",
+  "fetched": "2026-10-10",
+  "licence": "lab test directory; fact check only",
+  "words": 248
+ },
+ {
+  "file": "duke_sputum_collection_instructions.txt",
+  "title": "Duke University Health System Clinical Microbiology Laboratory, Patient Instructions for Sputum Collection (AFB; rinse with plain water or brush teeth, no mouthwash)",
+  "url": "https://clinlabs.duke.edu/sites/default/files/2026-04/AFB%20sputum%20outpatient%20collection%20instructions__0.pdf",
+  "fetched": "2026-10-10",
+  "licence": "(c) Duke University Health System; fact-check only",
+  "words": 359
+ },
+ {
+  "file": "tx_dshs_fingerstick_guide.txt",
+  "title": "Texas DSHS (THSteps) Fingerstick Blood Specimen Collection guide (nondominant hand, third/fourth finger)",
+  "url": "https://www.dshs.texas.gov/lab/fingerstickGuide.pdf",
+  "fetched": "2026-10-10",
+  "licence": "US state government; paraphrase only",
+  "words": 750
+ },
+ {
+  "file": "tube_maker2_order_of_draw_inversion_sheet.txt",
+  "title": "Second tube maker's public order-of-draw flyer (L0742003 R7): one complete inversion defined, mixing guidance (fact check only; no brand names in the book)",
+  "url": "https://www.gbo.com/fileadmin/media/USA/02_Downloads_Preanalytics/SALES_Flyers/L0742003R7_Order_of_Draw_web.pdf",
+  "fetched": "2026-10-10",
+  "licence": "(c) manufacturer; fact check only",
+  "words": 370
+ },
+ {
+  "file": "ecfr_49cfr173_134_infectious_definitions.txt",
+  "title": "49 CFR 173.134 Class 6, Division 6.2 definitions and exceptions (Category B for diagnostic purposes, UN3373, patient specimens)",
+  "url": "https://www.ecfr.gov/current/title-49/section-173.134",
+  "fetched": "2026-10-10",
+  "licence": "US gov; paraphrase only",
+  "words": 2527
+ },
+ {
+  "file": "ascend_gel_clot_activator_tube.txt",
+  "title": "Ascend Clinical reference manual, Red/Yellow Top Tube (gel, clot activator): clot 30 min to 2 h, separate serum within 2 h of collection, never re-spin the same tube",
+  "url": "https://referencemanual.aclab.com/?p=53",
+  "fetched": "2026-10-10",
+  "licence": "(c) laboratory; fact check only",
+  "words": 179
+ },
+ {
+  "file": "usask_centrifuge_safe_handling_sop.txt",
+  "title": "University of Saskatchewan SOP TE0005 Centrifuge Safe Handling (balance with containers in pairs directly opposite; inspect tubes)",
+  "url": "https://engineering.usask.ca/documents/depts/mech/safety/biomechanics-and-bioengineering%20documents/te0005---centrifuge-safe-handling.pdf",
+  "fetched": "2026-10-10",
+  "licence": "(c) university; fact check only",
+  "words": 1626
+ },
+ {
+  "file": "utk_ehs_centrifuge_safety.txt",
+  "title": "University of Tennessee EHS LS-BIO-004 Centrifuge Safety (balance tubes, pay attention to volumes; stop on vibration)",
+  "url": "https://ehs.utk.edu/wp-content/uploads/2025/01/LS-BIO-004_Centrifuge-Safety.pdf",
+  "fetched": "2026-10-10",
+  "licence": "(c) university; fact check only",
+  "words": 1252
+ },
+ {
+  "file": "bottle_maker_syringe_poster_2026.txt",
+  "title": "Blood-culture bottle maker's needle-and-syringe collection poster, 2026 (figure source S11; no brand names used in the book)",
+  "url": "https://www.biomerieux.com/content/dam/biomerieux-com/product-education-hub/bact-alert/new-pdf-n-s/Poster_Blood_Culture_Collection_NEEDLE_SYRINGE_Color_GLB_2026.pdf.coredownload.pdf",
+  "fetched": "2026-10-10",
+  "licence": "(c) manufacturer; fact check only",
+  "words": 497
+ },
+ {
+  "file": "ash_blood_basics.txt",
+  "title": "American Society of Hematology, Blood Basics (figure source S23: about 55% plasma, 45% cells)",
+  "url": "https://www.hematology.org/education/patients/blood-basics",
+  "fetched": "2026-10-10",
+  "licence": "(c) ASH; fact check only",
+  "words": 1172
+ },
+ {
+  "file": "darwin_needle_gauge_table.txt",
+  "title": "Darwin Microfluidics, Syringe Needle Gauge Table (Marquet, 2023)",
+  "url": "https://blog.darwin-microfluidics.com/syringe-needle-gauge-table/",
+  "fetched": "2026-10-10",
+  "licence": "(c) owner; fact-check only (lab-supply vendor, not a blood-collection device maker)",
+  "words": 547
+ },
+ {
+  "file": "medlineplus_hyperhidrosis.txt",
+  "title": "MedlinePlus Medical Encyclopedia, Hyperhidrosis (alternative names include Diaphoresis)",
+  "url": "https://medlineplus.gov/ency/article/007259.htm",
+  "fetched": "2026-10-10",
+  "licence": "(c) A.D.A.M. (MedlinePlus encyclopedia); fact-check only",
+  "words": 972
+ },
+ {
+  "file": "mgh_post_fall_algorithm_2014.txt",
+  "title": "Massachusetts General Hospital, First Responders Guide to Patient Falls (Post-Fall Algorithm, 2014)",
+  "url": "https://mghpcs.org/eed/Falls/Assets/documents/falls/toolbox/Post-Fall-Algorithm-2014.pdf",
+  "fetched": "2026-10-10",
+  "licence": "(c) MGH; fact-check only",
+  "words": 194
+ },
+ {
+  "file": "fraser_health_post_fall_algorithm.txt",
+  "title": "Fraser Health, Post-Fall Assessment and Management Algorithm, Acute Care (April 2021)",
+  "url": "https://www.fraserhealth.ca/-/media/Project/FraserHealth/FraserHealth/employees/clinical-resources/acute-care-orientation/Post-Fall-AlgorithmAcute-care-April-2021.pdf",
+  "fetched": "2026-10-10",
+  "licence": "(c) Fraser Health; fact-check only",
+  "words": 470
+ },
+ {
+  "file": "quest_specimen_handling_whole_blood.txt",
+  "title": "Quest Diagnostics, Specimen Handling: Serum, Plasma, Whole Blood",
+  "url": "https://www.questdiagnostics.com/healthcare-professionals/test-directory/specimen-handling/serum-plasma-whole-blood",
+  "fetched": "2026-10-10",
+  "licence": "lab page; fact check only",
+  "words": 2516
  }
 ]

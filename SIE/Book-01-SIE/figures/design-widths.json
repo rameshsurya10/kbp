@@ -1,0 +1,15 @@
+{
+  "_comment": "Design (placed) width in inches for every book figure. The manuscript {width=} for each figure must equal this value (qa/fig_width_check.py). SVG: viewBox width / 72, so SVG font sizes are printed points at this width. Empty at the SIE scaffold; rows are added with the figures (Task 4).",
+  "widths_in": {
+    "f01-regulator-map.svg": 6.5,
+    "f02-primary-secondary-market.svg": 6.5,
+    "f03-underwriting-syndicate.svg": 6.5,
+    "f04-liquidation-order.svg": 6.5,
+    "f05-price-yield-seesaw.svg": 6.5,
+    "f06-yield-ladder.svg": 6.5,
+    "f07-option-payoffs.svg": 6.5,
+    "f08-dividend-dates-t1.svg": 6.5,
+    "f09-aml-stages.svg": 6.5,
+    "f10-u4-u5-timeline.svg": 6.5
+  }
+}

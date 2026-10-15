@@ -2,8 +2,8 @@
 Chapter 2, Task 5. 30 items tagged core. Every fact carries a VERIFY tag that
 names a file in tools/refcache/ (fetched 2026-10-08). Written fresh against the
 sibling avoid-list in task-5-report.md (no valve route, no donor/recipient typing items, no oxygen-carrier or platelet-plug option sets, no "named by
-direction" framing, no leg-valve "gravity" item). Figures F3, F4, F8, F11 and
-F12 are made by Task 4 (file names match figures/SOURCES.md).
+direction" framing, no leg-valve "gravity" item). Figures F2, F3, F4, F1 and
+F5 are made by Task 4 (file names match figures/SOURCES.md).
 -->
 
 ::: {.sec-core}
@@ -16,13 +16,13 @@ Every domain on the exam leans on the same background: which vessel the needle e
 
 A venipuncture taps the circuit on its way home. On the outbound leg, blood moves through arteries and then their finest branches, the arterioles, into the capillaries. After the capillaries it collects in venules, which feed the veins that return it to the heart. [VERIFY: SEER Training, Classification & Structure of Blood Vessels (seer_blood_vessels.txt)]
 
-**Arteries** work under the highest pressure in the circuit. Their walls carry more smooth muscle and connective tissue than vein walls do, and in the systemic circuit they deliver blood rich in oxygen to the tissues. [VERIFY: SEER Training, Classification & Structure of Blood Vessels (seer_blood_vessels.txt)]
+**Arteries** work under the highest pressure in the circuit. Their walls carry more smooth muscle and connective tissue than vein walls do, and in the systemic circuit they deliver blood rich in oxygen to the tissues. [VERIFY: SEER Training, Classification & Structure of Blood Vessels (seer_blood_vessels.txt) + Physiology of Circulation, Blood Flow (seer_circulation_physiology.txt)]
 
 **Capillaries** are the exchange vessels: oxygen, nutrients and wastes cross their walls. Blood moves more slowly here than anywhere else in the circuit, which gives the exchange time to happen. [VERIFY: SEER Training, Physiology of Circulation (seer_circulation_physiology.txt)] When you puncture the skin of a finger or heel, the drop you collect comes from these small vessels. Its oxygen content is close to that of arterial blood, and it is more likely than a venous sample to pick up skin bacteria. [VERIFY: WHO Guidelines on Drawing Blood 2010, 6.1.1 (who_drawing_blood_2010.txt)]
 
-**Veins** hold most of the body's blood at any moment, close to 70 percent of it, and the pressure inside them is far lower than in arteries. Their walls are thinner: the three layers are all there, but with less muscle and connective tissue. Valves inside the medium and large veins stop blood from slipping backward, a job that matters most in the limbs. [VERIFY: SEER Training, Classification & Structure of Blood Vessels (seer_blood_vessels.txt)] Figure F11 shows a capillary network and a vein valve.
+**Veins** hold most of the body's blood at any moment, close to 70 percent of it, and the pressure inside them is far lower than in arteries. Their walls are thinner: the three layers are all there, but with less muscle and connective tissue. Valves inside the medium and large veins stop blood from slipping backward, a job that matters most in the limbs. [VERIFY: SEER Training, Classification & Structure of Blood Vessels (seer_blood_vessels.txt)] Figure F1 shows a capillary network and a vein valve.
 
-![Figure F11. A capillary network between an arteriole and a venule, and a valve inside a vein](../figures/servier/f11-capillary-bed-vein-valve.png "Figure F11"){width=6.9in}
+![Figure F1. A capillary network between an arteriole and a venule, and a valve inside a vein](../figures/servier/f11-capillary-bed-vein-valve.png "Figure F1"){width=6.9in}
 
 *Figure: Servier Medical Art (smart.servier.com), CC BY 4.0, modified*
 
@@ -34,13 +34,13 @@ The tourniquet works because of the pressure difference between the two vessel t
 
 ### Where a venous sample was heading
 
-You rarely need the inside of the heart at the draw station, but one route is worth knowing. Systemic veins collect blood that has given up oxygen in the tissues and return it to the right atrium. [VERIFY: SEER Training, Classification & Structure of Blood Vessels (seer_blood_vessels.txt)] The veins of the arm end in the subclavian veins and then the superior vena cava, which empties into the right atrium. [VERIFY: StatPearls, Upper Limb Veins NBK546676 (statpearls_upper_limb_veins.txt) + SEER Training, Circulatory Pathways (seer_circulatory_pathways.txt)] From the right side of the heart, blood goes to the lungs to take on oxygen, comes back to the left side, and leaves through the aorta for the rest of the body. [VERIFY: SEER Training, Classification & Structure of Blood Vessels (seer_blood_vessels.txt)]
+You rarely need the inside of the heart at the draw station, but one route is worth knowing. Systemic veins collect blood that has given up oxygen in the tissues and return it to the right atrium. [VERIFY: SEER Training, Classification & Structure of Blood Vessels (seer_blood_vessels.txt)] The veins of the arm end in the subclavian veins and then the superior vena cava, which empties into the right atrium. [VERIFY: StatPearls, Upper Limb Veins NBK546676 (statpearls_upper_limb_veins.txt) + SEER Training, Circulatory Pathways (seer_circulatory_pathways.txt)] From the right side of the heart, blood goes to the lungs to take on oxygen, comes back to the left side, and leaves through the aorta for the rest of the body. [VERIFY: SEER Training, Classification & Structure of Blood Vessels (seer_blood_vessels.txt) + Circulatory Pathways, aorta (seer_circulatory_pathways.txt)]
 
 ## Veins of the arm, hand and foot
 
 ### The antecubital fossa
 
-The antecubital fossa is the shallow hollow on the front of the elbow. Three superficial veins there do most of the work in routine collection (Figure F3).
+The antecubital fossa is the shallow hollow on the front of the elbow. Three superficial veins there do most of the work in routine collection (Figure F2).
 
 - The **median cubital vein** slants across the fossa and links the other two. It lies near the surface over a band of tendon tissue (the bicipital aponeurosis), and its fairly thick wall tolerates the vacuum of a collection tube. It is the usual first choice and is generally the easiest of the three to puncture. [VERIFY: StatPearls, Phlebotomy NBK574569, Anatomy and Physiology (statpearls_phlebotomy.txt) + WHO 2010, 2.2.3 (who_drawing_blood_2010.txt)]
 - The **cephalic vein** begins on the thumb side of the wrist and runs up the thumb side (the radial side) of the forearm and arm. [VERIFY: StatPearls, Cubital Fossa NBK551674 + Upper Limb Veins NBK546676]
@@ -51,19 +51,19 @@ The brachial artery and the median nerve both pass through the fossa on its inne
 Arms do not all match the drawing. Many show what is often called the H pattern: a median cubital vein slanting across the fossa from the cephalic to the basilic vein. [VERIFY: StatPearls, Cubital Fossa NBK551674, Anatomical Variations (statpearls_cubital_fossa.txt)] In the M pattern, a large median vein of the forearm climbs into the fossa and splits, sending one branch to each side. [VERIFY: PMC9256478 cubital vein patterns (pmc9256478_cubital_fossa_vein_patterns.txt)] A few arms have no link between the cephalic and basilic veins at all. [VERIFY: StatPearls, Cubital Fossa NBK551674, Anatomical Variations (statpearls_cubital_fossa.txt)] So feel before you choose, and pick a straight stretch of vein: a fork, where two veins meet, is where hematomas start. [VERIFY: WHO 2010, 2.2.3 (who_drawing_blood_2010.txt)]
 <!-- FACT-CHECK: the name "H pattern" for the median-cubital link (the PMC9256478 study calls its common type N-shaped; StatPearls lists the variant unnamed) | SME -->
 
-![Figure F3. Veins of the antecubital fossa in the H and M patterns, ranked by first choice](../figures/src/f03-antecubital-veins.svg "Figure F3"){width=6.5in}
+![Figure F2. Veins of the antecubital fossa in the H and M patterns, ranked by first choice](../figures/src/f03-antecubital-veins.svg "Figure F2"){width=6.5in}
 
 *Figure: original illustration by the author.*
 
 ### The back of the hand
 
-When the elbow veins cannot be used, the back of the hand is the next common site for venipuncture. [VERIFY: MedlinePlus Venipuncture (medlineplus_venipuncture.txt)] The superficial veins there form the dorsal venous arch, which drains into the cephalic and basilic veins (Figure F4). [VERIFY: StatPearls, Upper Limb Veins NBK546676 (statpearls_upper_limb_veins.txt)] Hand veins are smaller, so Chapters 5 and 6 cover the equipment and technique that suit them.
+When the elbow veins cannot be used, the back of the hand is the next common site for venipuncture. [VERIFY: MedlinePlus Venipuncture (medlineplus_venipuncture.txt)] The superficial veins there form the dorsal venous arch, which drains into the cephalic and basilic veins (Figure F3). [VERIFY: StatPearls, Upper Limb Veins NBK546676 (statpearls_upper_limb_veins.txt)] Hand veins are smaller, so Chapters 5 and 6 cover the equipment and technique that suit them.
 
-![Figure F4. Superficial veins on the back of the hand, with the no-draw zones on the palm side and thumb side of the wrist](../figures/src/f04-dorsal-hand-veins.svg "Figure F4"){width=5.56in}
+![Figure F3. Superficial veins on the back of the hand, with the no-draw zones on the palm side and thumb side of the wrist](../figures/src/f04-dorsal-hand-veins.svg "Figure F3"){width=5.56in}
 
 *Figure: original illustration by the author.*
 
-The deep veins of the forearm are a different matter. They travel in pairs alongside the radial and ulnar arteries, which puts them out of bounds for routine collection. [VERIFY: StatPearls, Upper Limb Veins NBK546676 (statpearls_upper_limb_veins.txt)]
+The deep veins of the forearm are a different matter. They travel in pairs alongside the radial and ulnar arteries, which puts them out of bounds for routine collection. [VERIFY: StatPearls, Upper Limb Veins NBK546676 (statpearls_upper_limb_veins.txt) + Akron Children's, site selection (akron_childrens_performing_venipuncture.txt)]
 
 ### The foot and ankle
 
@@ -88,9 +88,9 @@ The rest is cells and cell fragments, the formed elements. The bone marrow makes
 
 ### Layers after centrifuging
 
-Spin a tube of anticoagulated blood and it separates into three layers. Red cells pack at the bottom. A thin middle band holds the white cells and platelets; laboratories call it the buffy coat. Plasma sits on top. [VERIFY: StatPearls, Hematocrit NBK542276 (statpearls_hematocrit.txt)] The share of the column taken up by packed red cells is the hematocrit, also called the packed cell volume. [VERIFY: StatPearls, Hematocrit NBK542276 (statpearls_hematocrit.txt)] Figure F8 sets the layers of an anticoagulated tube beside a clotted one.
+Spin a tube of anticoagulated blood and it separates into three layers. Red cells pack at the bottom. A thin middle band holds the white cells and platelets; laboratories call it the buffy coat. Plasma sits on top. [VERIFY: StatPearls, Hematocrit NBK542276 (statpearls_hematocrit.txt)] The share of the column taken up by packed red cells is the hematocrit, also called the packed cell volume. [VERIFY: StatPearls, Hematocrit NBK542276 (statpearls_hematocrit.txt)] Figure F4 sets the layers of an anticoagulated tube beside a clotted one.
 
-![Figure F8. A centrifuged tube with anticoagulant (plasma, buffy coat, red cells) beside a clotted gel tube (serum above the gel barrier and clot)](../figures/src/f08-centrifuged-tubes.svg "Figure F8"){width=5.56in}
+![Figure F4. A centrifuged tube with anticoagulant (plasma, buffy coat, red cells) beside a clotted gel tube (serum above the gel barrier and clot)](../figures/src/f08-centrifuged-tubes.svg "Figure F4"){width=5.56in}
 
 *Figure: original illustration by the author.*
 
@@ -102,7 +102,7 @@ A quick test of the idea: serum is what plasma becomes once clotting has removed
 
 ### When red cells break
 
-Hemolysis means that red cells have been destroyed: they break apart. [VERIFY: NCI Dictionary, hemolysis (nci_dictionary_hemolysis.txt)] Inside the body, disease, drugs and toxins can cause it. In a collection tube, it is usually a handling error, and it is one of the three main ways a poorly collected sample goes wrong, along with contamination and labeling mistakes. [VERIFY: WHO 2010, 1.1.1 (who_drawing_blood_2010.txt)] Potassium is the classic casualty: nearly all of the body's potassium sits inside cells, so red cells damaged during a hard draw spill it into the specimen and the result reads falsely high. [VERIFY: MedlinePlus, Potassium test (medlineplus_potassium_test.txt) + StatPearls NBK570615, potassium (statpearls_lab_test_overview.txt)] The section on pre-analytical error below lists the handling mistakes that cause it.
+Hemolysis means that red cells have been destroyed: they break apart. [VERIFY: NCI Dictionary, hemolysis (nci_dictionary_hemolysis.txt)] Inside the body, disease, drugs and toxins can cause it. In a collection tube, it is usually a handling error, and it is one of the three main ways a poorly collected sample goes wrong, along with contamination and labeling mistakes. [VERIFY: WHO 2010, 1.1.1 (who_drawing_blood_2010.txt)] Potassium is the classic casualty: red cells damaged during a hard draw release it into the specimen, and the result reads falsely high. [VERIFY: MedlinePlus, Potassium test (medlineplus_potassium_test.txt) + StatPearls NBK570615, potassium (statpearls_lab_test_overview.txt)] The section on pre-analytical error below lists the handling mistakes that cause it.
 
 ## ABO and Rh blood groups
 
@@ -125,7 +125,7 @@ Your one specimen lets the laboratory read the group from both sides:
 | Mixed with | Anti-A and anti-B reagents | Red cells of known type A and type B |
 | What clumping reveals | Which antigens the cells carry | Which antibodies the serum holds |
 
-[VERIFY: MedlinePlus, Blood typing (medlineplus_blood_typing.txt)]
+[VERIFY: MedlinePlus, Blood typing (medlineplus_blood_typing.txt) + StatPearls ABO NBK580518, forward and reverse typing (statpearls_abo_blood_group.txt)]
 
 An **Rh** result is reported as positive when the Rh protein is present on the red cells and negative when it is absent. [VERIFY: MedlinePlus, Blood typing (medlineplus_blood_typing.txt)] It carries special weight in prenatal care. Rh immune globulin, given to Rh-negative mothers, almost completely prevents a problem that otherwise arises only when the mother is Rh-negative and her baby is Rh-positive: her body can form antibodies against the baby's red cells, and those antibodies can harm a later Rh-positive baby. That is why Rh-negative pregnant patients are followed closely. [VERIFY: MedlinePlus, Rh incompatibility (medlineplus_rh_incompatibility.txt)]
 
@@ -133,7 +133,7 @@ For a transfusion, the stakes run the other way. Donor blood must closely match 
 
 ## Hemostasis and coagulation
 
-Hemostasis is the body's way of stopping bleeding. Phlebotomy texts teach it as four stages, and Figure F12 draws them in the same order: [VERIFY: controller ruling (phlebotomy-textbook model) + LibreTexts JMU 14.5A and 14.5G (libretexts_jmu_hemostasis_overview.txt, libretexts_jmu_fibrinolysis.txt) + StatPearls Hemostasis NBK545263 (statpearls_hemostasis.txt)]
+Hemostasis is the body's way of stopping bleeding. Phlebotomy texts teach it as four stages, and Figure F5 draws them in the same order: [VERIFY: controller ruling (phlebotomy-textbook model) + LibreTexts JMU 14.5A and 14.5G (libretexts_jmu_hemostasis_overview.txt, libretexts_jmu_fibrinolysis.txt) + StatPearls Hemostasis NBK545263 (statpearls_hemostasis.txt)]
 
 1. **Vascular phase.** The injured vessel constricts (vascular spasm), slowing the blood loss.
 2. **Platelet phase.** Platelets stick to the exposed wall and to each other, forming a plug.
@@ -142,7 +142,7 @@ Hemostasis is the body's way of stopping bleeding. Phlebotomy texts teach it as 
 
 Some physiology sources group or count these stages differently, so expect the same events under other labels. Two more terms appear on exams and in charts: the platelet plug is called **primary hemostasis**, and the clotting-factor cascade that builds the fibrin is **secondary hemostasis**. [VERIFY: StatPearls, Physiology, Coagulation Pathways NBK482253 (statpearls_coagulation_pathways.txt)]
 
-![Figure F12. The four stages of hemostasis: vascular, platelet, coagulation and fibrinolysis](../figures/src/f12-hemostasis.svg "Figure F12"){width=6.5in}
+![Figure F5. The four stages of hemostasis: vascular, platelet, coagulation and fibrinolysis](../figures/src/f12-hemostasis.svg "Figure F5"){width=6.5in}
 
 *Figure: original illustration by the author.*
 
@@ -196,9 +196,9 @@ Common pre-analytical errors, and what each does to the specimen:
 - **Tourniquet left on too long.** Under a band left in place, larger molecules and blood cells become more concentrated (hemoconcentration), and results for them can read high. [VERIFY: Akron Children's, Performing a Venipuncture, preventing hemoconcentration + StatPearls Phlebotomy NBK574569] Keep it on no longer than about 1 minute, a common U.S. laboratory limit; WHO's guideline allows up to 2 minutes. Follow your facility's procedure. [VERIFY: Nationwide Children's Blood Collection Guidelines (nationwide_childrens_blood_collection.txt) + Akron Children's (akron_childrens_performing_venipuncture.txt) + WHO 2010, 2.2.3]
 - **Drawing from an existing IV site.** The sample can go wrong in several ways at once: it may carry the infused fluid or the drug itself, and it may also be hemolyzed or contaminated. [VERIFY: WHO 2010, 2.2.3, hospitalized patients (who_drawing_blood_2010.txt)]
 - **Squeezing a finger or heel hard.** Red cells can break, and tissue fluid thins the drop. [VERIFY: WHO 2010, 7.2.2 (who_drawing_blood_2010.txt)]
-- **Handling that damages red cells.** Forcing blood from a syringe into a tube with the plunger can break red cells, and so can a needle that does not suit the vein. Chapter 5 shows which gauges are routine (Figure F13). [VERIFY: WHO 2010, 1.1.1 (who_drawing_blood_2010.txt) + Akron Children's, preventing hemolysis (akron_childrens_performing_venipuncture.txt)]
+- **Handling that damages red cells.** Forcing blood from a syringe into a tube with the plunger can break red cells, and so can a needle that does not suit the vein. Chapter 5 shows which gauges are routine (Figure F8). [VERIFY: WHO 2010, 1.1.1 (who_drawing_blood_2010.txt) + Akron Children's, preventing hemolysis (akron_childrens_performing_venipuncture.txt)]
 - **Underfilling an anticoagulant tube.** It leaves too much anticoagulant for the amount of blood. [VERIFY: WHO 2010, 1.1.1 (who_drawing_blood_2010.txt)]
-- **Labeling errors.** A mislabeled specimen is one of the main collection errors, and no later step can correct it. [VERIFY: WHO 2010, 1.1.1 (who_drawing_blood_2010.txt)]
+- **Labeling errors.** A mislabeled specimen is one of the main collection errors, and no later step can correct it. [VERIFY: WHO 2010, 1.1.1 (who_drawing_blood_2010.txt) + CaroMont, Specimen Labeling (caromont_specimen_collection.txt)]
 
 Chapters 4 through 8 return to each of these at the step where it happens.
 
@@ -348,7 +348,7 @@ C. White cells and platelets, red cells, then plasma
 D. Plasma, red cells, then white cells and platelets
 
 ### Answer key
-**Q12: B** — Correct: plasma rises to the top, white cells and platelets form a thin middle band, and red cells pack at the bottom (Figure F8) [VERIFY: StatPearls Hematocrit NBK542276]. Why not the others: A puts the red cells on top and the plasma in the middle; C puts the middle band on top and plasma at the bottom; D swaps the bottom two layers, putting the white cells and platelets under the red cells.
+**Q12: B** — Correct: plasma rises to the top, white cells and platelets form a thin middle band, and red cells pack at the bottom (Figure F4) [VERIFY: StatPearls Hematocrit NBK542276]. Why not the others: A puts the red cells on top and the plasma in the middle; C puts the middle band on top and plasma at the bottom; D swaps the bottom two layers, putting the white cells and platelets under the red cells.
 
 <!-- TAG: core -->
 
@@ -436,7 +436,7 @@ C. Fibrin strands form a mesh
 D. Clotting factors are switched on
 
 ### Answer key
-**Q19: B** — Correct: hemostasis opens with the vascular phase, in which the injured vessel constricts, before the platelet phase, the coagulation phase and fibrinolysis (Figure F12) [VERIFY: controller ruling + LibreTexts JMU 14.5A + StatPearls Hemostasis NBK545263]. Why not the others: A is fibrinolysis, the fourth and last stage, which begins once the vessel heals; C is the end of the coagulation phase, when the stable fibrin clot forms; D is the start of the coagulation phase, the third stage, which follows the vascular and platelet phases.
+**Q19: B** — Correct: hemostasis opens with the vascular phase, in which the injured vessel constricts, before the platelet phase, the coagulation phase and fibrinolysis (Figure F5) [VERIFY: controller ruling + LibreTexts JMU 14.5A + StatPearls Hemostasis NBK545263]. Why not the others: A is fibrinolysis, the fourth and last stage, which begins once the vessel heals; C is the end of the coagulation phase, when the stable fibrin clot forms; D is the start of the coagulation phase, the third stage, which follows the vascular and platelet phases.
 
 <!-- TAG: core -->
 

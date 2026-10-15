@@ -64,7 +64,8 @@ def headings(book, src, order, include_back=False):
             continue
         body = re.sub(r"<!--.*?-->", "", f.read_text(encoding="utf-8", errors="replace"), flags=re.S)
         for m in re.finditer(r"^#\s+(.+?)\s*$", body, re.M):
-            out.append(m.group(1).strip())
+            # drop a trailing pandoc attribute block, e.g. "{.runon}" or "{#id .class}"
+            out.append(re.sub(r"\s*\{[^{}]*\}$", "", m.group(1)).strip())
     return out
 
 
@@ -132,6 +133,14 @@ def find_pages(pdf, titles):
             if head and key and key in norm(" ".join(head)):
                 hit = i + 1
                 break
+        if not hit and key:
+            # a run-on heading (e.g. "{.runon}") starts mid-page: match a whole line
+            for i, pg in enumerate(pages):
+                if i < start or i in toc_pages:
+                    continue
+                if any(norm(l) == norm(t) for l in pg.split("\n")):
+                    hit = i + 1
+                    break
         found.append(hit)
     return found
 

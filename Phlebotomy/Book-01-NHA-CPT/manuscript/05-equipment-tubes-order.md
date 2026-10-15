@@ -1,8 +1,8 @@
 <!-- drafting-notes
 Chapter 5, Task 8. 58 items tagged d3. Every fact carries a VERIFY tag naming a
-file in tools/refcache/ (fetched 2026-10-08). Figures F1, F2 and F13 (Task 4)
+file in tools/refcache/ (fetched 2026-10-08). Figures F10, F9 and F8 (Task 4)
 are placed at their design widths. Order of draw, additive, discard-tube and
-inversion statements follow the approved F1/F2/F13 text and the hedges in
+inversion statements follow the approved F10/F9/F8 text and the hedges in
 figures/SOURCES.md (C1 red vs gold, C2 yellow ACD, C3 inversions, C6 discard
 scope). No brand names; no CLSI text. Written fresh: no sibling (TEAS, HESI,
 PTCB) covers tubes or collection equipment; the Ch3 holder-disposal item (Q44)
@@ -21,7 +21,7 @@ Two habits run through the whole chapter. First, read the tube label, not just t
 
 ### What the gauge number tells you
 
-A needle's gauge describes how wide it is, and the scale runs backward: the higher the number, the narrower the needle. A 23 G needle is thinner than a 21 G needle, and a 16 G needle is much wider than either. Figure F13 draws the common sizes at the same scale. [VERIFY: Birmingham gauge table (S19) + Caltech gauge chart (S20), figures/SOURCES.md F13 row]
+A needle's gauge describes how wide it is, and the scale runs backward: the higher the number, the narrower the needle. A 23 G needle is thinner than a 21 G needle, and a 16 G needle is much wider than either. Figure F8 draws the common sizes at the same scale. [VERIFY: Darwin Microfluidics needle gauge table S19 (darwin_needle_gauge_table.txt) + Caltech gauge chart S20 (caltech_needle_gauge_chart.txt), figures/SOURCES.md F8 row]
 
 How the sizes are used in practice:
 
@@ -33,11 +33,11 @@ How the sizes are used in practice:
 | 23 G | Usually on a winged set, for small or fragile veins, children and older adults |
 | 25 G | Usually avoided for blood collection because of the risk of hemolysis |
 
-[VERIFY: WHO 2010, Table 3.1 and section 6 (who_drawing_blood_2010.txt) + figures/SOURCES.md F13 rows]
+[VERIFY: WHO 2010, Table 3.1 and section 6 (who_drawing_blood_2010.txt) + figures/SOURCES.md F8 rows]
 
 A needle that is too narrow for the job forces blood through a tight opening, which can damage red cells; a needle that is too wide for the vein can tear it and cause a hematoma. Choose the size that fits the vein you have. [VERIFY: WHO 2010, 3.1.1 Choice of gauge (who_drawing_blood_2010.txt)] The gauge is printed on the needle package. Read it there, and do not rely on the color of the hub or cap.
 
-![Figure F13. Common needle gauges drawn to scale, with the typical use of each size](../figures/src/f13-needle-gauge.svg "Figure F13"){width=6.5in}
+![Figure F8. Common needle gauges drawn to scale, with the typical use of each size](../figures/src/f13-needle-gauge.svg "Figure F8"){width=6.5in}
 
 *Figure: original illustration by the author.*
 
@@ -57,11 +57,11 @@ Holders are single-use. Taking a used needle off a holder means handling a devic
 
 ### Safety features
 
-Needles, winged sets and holders come with built-in sharps injury protection: a shield that slides over the needle, a hinged cover, or a mechanism that pulls the needle back into the device. [VERIFY: WHO 2010, 3.1.1 (who_drawing_blood_2010.txt) + OSHA interpretation letter 2002-06-12 (osha_interp_2002_06_12_tube_holders.txt)] Each design works a little differently, so learn the ones your facility stocks, and activate the feature as the device's instructions direct, before the device leaves your hand.
+Needles, winged sets and holders come with built-in sharps injury protection: a sheath or cover that closes over the used needle, or a mechanism that pulls the needle back into the device. [VERIFY: WHO 2010, 3.1.1 (who_drawing_blood_2010.txt) + OSHA 29 CFR 1910.1030(b), engineering controls, self-sheathing needles (osha_29cfr1910_1030.txt) + Akron Children's, safety device covers the needle (akron_childrens_performing_venipuncture.txt) + OSHA interpretation letter 2002-06-12 (osha_interp_2002_06_12_tube_holders.txt)] Each design works a little differently, so learn the ones your facility stocks, and activate the feature as the device's instructions direct, before the device leaves your hand.
 
 ### The winged collection set
 
-A **winged collection set** (often called a butterfly) is a short needle with flexible plastic wings, joined to a length of thin tubing. The tubing ends in a connector that fits a tube holder or a syringe. [VERIFY: WHO 2010, 3.1.1 and section 6 (who_drawing_blood_2010.txt)] Holding the wings flat gives you fine control of a short needle, which is why the set suits small or fragile veins, hand veins, children and older adults (Figure F13). [VERIFY: WHO 2010, Table 3.1 and section 6 (who_drawing_blood_2010.txt) + figures/SOURCES.md F13 row]
+A **winged collection set** (often called a butterfly) is a short needle with flexible plastic wings, joined to a length of thin tubing. The tubing ends in a connector that fits a tube holder or a syringe. [VERIFY: WHO 2010, 3.1.1 and section 6 (who_drawing_blood_2010.txt)] Holding the wings flat gives you fine control of a short needle, which is why the set suits small or fragile veins, hand veins, children and older adults (Figure F8). [VERIFY: WHO 2010, Table 3.1 and section 6 (who_drawing_blood_2010.txt) + figures/SOURCES.md F8 row]
 
 The tubing has a cost. It starts out full of air, and the first tube filled through it receives that air in place of some blood. For most tubes the shortfall does not matter; for a citrate tube it does. The order-of-draw section below explains the fix, the discard tube.
 
@@ -87,13 +87,13 @@ The additives you will meet:
 - **Heparin** (lithium or sodium) stops clotting by inactivating thrombin. [VERIFY: WHO 2010, Table 2.3 (who_drawing_blood_2010.txt) + figures/SOURCES.md additives row]
 - **Clot activator** speeds clotting so serum can be separated. [VERIFY: WHO 2010, Table 2.3 + Quest Specimen Collection Tubes]
 - **Separator gel** settles between the liquid and the cells when the tube is centrifuged and holds them apart. [VERIFY: WHO 2010, Table 2.3 + MLabs Order of Draw, Groups 5 and 7 (umich_mlabs_order_of_draw.txt)]
-- **Sodium fluoride** stops blood cells from using up glucose after collection; the **potassium oxalate** beside it binds calcium so the tube gives plasma. [VERIFY: WHO 2010, Table 2.3 + Quest Specimen Collection Tubes, gray row]
+- **Sodium fluoride** stops blood cells from using up glucose after collection; the **potassium oxalate** beside it binds calcium so the tube gives plasma. [VERIFY: WHO 2010, Table 2.3 + Quest Specimen Collection Tubes, gray row + CPE Order of Draw Part Six, oxalate removes calcium (cpe_order_of_draw_part6_gray_tube.txt)]
 
 ### The tube guide
 
-Figure F2 sets out each common tube by its cap and additive, with the specimen it gives and some typical tests. Tests per tube vary by laboratory, so treat the last column as examples and check your laboratory's test directory. [VERIFY: VCU Order of Draw 2025 (vcu_order_of_draw_rev2_2025.txt) + WHO 2010, Table 2.3 + Quest Specimen Collection Tubes]
+Figure F9 sets out each common tube by its cap and additive, with the specimen it gives and some typical tests. Tests per tube vary by laboratory, so treat the last column as examples and check your laboratory's test directory. [VERIFY: VCU Order of Draw 2025 (vcu_order_of_draw_rev2_2025.txt) + WHO 2010, Table 2.3 + Quest Specimen Collection Tubes]
 
-![Figure F2. Common collection tubes by cap and additive, with the action, mixing count, specimen type and example tests for each](../figures/src/f02-tube-guide.svg "Figure F2"){width=6.5in}
+![Figure F9. Common collection tubes by cap and additive, with the action, mixing count, specimen type and example tests for each](../figures/src/f02-tube-guide.svg "Figure F9"){width=6.5in}
 
 *Figure: original illustration by the author.*
 
@@ -102,7 +102,7 @@ A few pairings are worth committing to memory, because they are where requisitio
 - **Coagulation tests** (PT/INR, aPTT, D-dimer, fibrinogen) go in the **light blue sodium citrate** tube. [VERIFY: VCU Order of Draw 2025 (vcu_order_of_draw_rev2_2025.txt) + Quest Specimen Collection Tubes]
 - **Hematology** (CBC, hemoglobin A1c, ESR) goes in the **lavender K2EDTA** tube; blood bank typing and antibody screens commonly use the **pink K2EDTA** tube. [VERIFY: VCU Order of Draw 2025 + MLabs Order of Draw, Group 8 (umich_mlabs_order_of_draw.txt)]
 - **Glucose that must hold steady** before testing (fasting or timed glucose), lactate and blood alcohol go in the **gray sodium fluoride/potassium oxalate** tube. [VERIFY: VCU Order of Draw 2025 + WHO 2010, Table 2.3]
-- **A lithium level** collected in a heparin tube must use **sodium heparin**, never the lithium heparin tube, which would add lithium to the specimen; some laboratories use a serum tube instead. [VERIFY: WHO 2010, Table 2.3 + VCU Order of Draw 2025, green (sodium heparin) list]
+- **A lithium level** collected in a heparin tube must use **sodium heparin**, never the lithium heparin tube, which would add lithium to the specimen; some laboratories use a serum tube instead. [VERIFY: WHO 2010, Table 2.3 + VCU Order of Draw 2025, green (sodium heparin) list + UF Health Pathology Laboratories, Lithium serum test (uf_pathlabs_lithium_serum.txt)]
 - **STAT chemistry** often goes in the **light green lithium heparin tube with gel**: it gives plasma, so there is no wait for a clot. [VERIFY: VCU Order of Draw 2025, "If ordered STAT, draw light green tube" + MLabs Order of Draw, Group 7]
 - **Ammonia** is commonly collected in a **heparin** tube and sent on ice, though some laboratories specify an EDTA tube instead, so check the test directory. [VERIFY: VCU Order of Draw 2025, ammonia (transport on ice) + WHO 2010, Table 2.3, ammonia + mlabs_test_ammonia + ummc_ammonia (EDTA)]
 - The **red** serum tube in plastic contains clot activator; a red tube made of glass has no additive at all. [VERIFY: Quest Specimen Collection Tubes, red row (quest_specimen_collection_tubes.txt) + MLabs Order of Draw, Group 5]
@@ -115,7 +115,7 @@ Cap colors are a convention, and conventions vary. Two caps can look alike, colo
 
 ### The sequence
 
-When one puncture fills several tubes, the tubes go in a fixed sequence. The order shown in Figure F1 is the sequence commonly published by U.S. clinical laboratories, based on CLSI guidance: [VERIFY: VCU Order of Draw 2025 (vcu_order_of_draw_rev2_2025.txt) + MLabs Order of Draw (umich_mlabs_order_of_draw.txt) + WHO 2010, Table 2.3 + Nationwide Children's, syringe step j]
+When one puncture fills several tubes, the tubes go in a fixed sequence. The order shown in Figure F10 is the sequence commonly published by U.S. clinical laboratories, based on CLSI guidance: [VERIFY: VCU Order of Draw 2025 (vcu_order_of_draw_rev2_2025.txt) + MLabs Order of Draw (umich_mlabs_order_of_draw.txt) + WHO 2010, Table 2.3 + Nationwide Children's, syringe step j]
 
 1. Blood culture bottles
 2. Light blue tube: sodium citrate
@@ -126,7 +126,7 @@ When one puncture fills several tubes, the tubes go in a fixed sequence. The ord
 
 The same sequence applies whether the tubes are filled straight from the vein through a holder or from a syringe through a transfer device. [VERIFY: Conway Medical Center LAB-SPC-04.02 (conway_order_of_draw.txt) + Akron Children's, order of draw (akron_childrens_performing_venipuncture.txt)] Always follow your facility's procedure.
 
-![Figure F1. The order of draw for multiple tubes, with the additive in each tube and the reason it sits at its step](../figures/src/f01-order-of-draw.svg "Figure F1"){width=6.5in}
+![Figure F10. The order of draw for multiple tubes, with the additive in each tube and the reason it sits at its step](../figures/src/f01-order-of-draw.svg "Figure F10"){width=6.5in}
 
 *Figure: original illustration by the author.*
 
@@ -140,7 +140,7 @@ As the back of the needle passes through one stopper after another, a trace of o
 - **EDTA late.** K2EDTA removes calcium and contains potassium, so it is drawn after the chemistry tubes, where none of it can be carried into them. [VERIFY: Quest Specimen Collection Tubes, K2EDTA (quest_specimen_collection_tubes.txt) + WHO 2010, Table 2.3] Studies disagree on how often carryover actually happens with modern closed systems, but the sequence is still the standard. [VERIFY: PMC8047790, order of draw and potassium (pmc8047790_order_of_draw_potassium.txt)]
 - **Fluoride last.** Its fluoride and oxalate should not reach any other tube. [VERIFY: figures/SOURCES.md order row + MLabs Order of Draw, Group 9]
 
-If you drew the wrong tube, collect the right one. Never pour blood from one tube into another: the blood already carries the first tube's additive. [VERIFY: Downstate VEN-2, step 16 note (downstate_ven2_venipuncture.txt) + WHO 2010, section 6, preparation (decanting blood)]
+If you drew the wrong tube, collect the right one. Never pour blood from one tube into another: the blood already carries the first tube's additive. [VERIFY: Downstate VEN-2, step 16 note (downstate_ven2_venipuncture.txt) + WHO 2010, 2.1.4 supplies (decanting blood)]
 
 ### Where published orders differ
 
@@ -173,7 +173,7 @@ A short draw leaves too much citrate for the blood in the tube, which makes the 
 
 ### Mix by gentle inversion
 
-As soon as an additive tube comes off the needle, turn it gently upside down and back, again and again. One inversion is a full turn over and back. Mixing spreads an anticoagulant through the blood before clots can form, and spreads clot activator so the blood clots evenly. Do not shake a tube: rough mixing can break red cells. [VERIFY: Quest Specimen Collection Tubes, inversion notes (quest_specimen_collection_tubes.txt) + Akron Children's, preventing hemolysis (akron_childrens_performing_venipuncture.txt) + WHO 2010, 1.1.1]
+As soon as an additive tube comes off the needle, turn it gently upside down and back, again and again. One inversion is a full turn over and back. Mixing spreads an anticoagulant through the blood before clots can form, and spreads clot activator so the blood clots evenly. Do not shake a tube: rough mixing can break red cells. [VERIFY: Quest Specimen Collection Tubes, inversion notes (quest_specimen_collection_tubes.txt) + second tube maker's sheet, one complete inversion (tube_maker2_order_of_draw_inversion_sheet.txt) + Akron Children's, preventing hemolysis (akron_childrens_performing_venipuncture.txt) + WHO 2010, 1.1.1]
 
 How many inversions? The counts commonly published by tube makers and U.S. laboratories are:
 
@@ -209,7 +209,7 @@ C. It has the wider bore of the two
 D. It is the size used for blood donation
 
 ### Answer key
-**Q1: A** — Correct: the gauge scale runs backward, so a higher number means a narrower needle; the 23 G is thinner than the 21 G (Figure F13) [VERIFY: Birmingham gauge table (S19) + Caltech gauge chart (S20)]. Why not the others: B confuses gauge with length, which is a separate measurement; C reverses the scale, since the 21 G is the wider needle; D names the job of the widest needles, 16 to 18 G.
+**Q1: A** — Correct: the gauge scale runs backward, so a higher number means a narrower needle; the 23 G is thinner than the 21 G (Figure F8) [VERIFY: Darwin Microfluidics needle gauge table S19 (darwin_needle_gauge_table.txt) + Caltech gauge chart S20 (caltech_needle_gauge_chart.txt)]. Why not the others: B confuses gauge with length, which is a separate measurement; C reverses the scale, since the 21 G is the wider needle; D names the job of the widest needles, 16 to 18 G.
 
 <!-- TAG: d3 -->
 
@@ -221,7 +221,7 @@ C. 23 G
 D. 25 G
 
 ### Answer key
-**Q2: A** — Correct: collecting blood for transfusion calls for a wider needle than a routine draw, and 16 to 18 G is the donation range [VERIFY: WHO 2010, section 4 and Table 3.1 + figures/SOURCES.md F13 rows]. Why not the others: B is the routine range for an adult laboratory draw, not a donation; C is a winged-set size for small or fragile veins; D is narrow enough that it is usually avoided for blood collection because of hemolysis risk.
+**Q2: A** — Correct: collecting blood for transfusion calls for a wider needle than a routine draw, and 16 to 18 G is the donation range [VERIFY: WHO 2010, section 4 and Table 3.1 + figures/SOURCES.md F8 rows]. Why not the others: B is the routine range for an adult laboratory draw, not a donation; C is a winged-set size for small or fragile veins; D is narrow enough that it is usually avoided for blood collection because of hemolysis risk.
 
 <!-- TAG: d3 -->
 
@@ -233,7 +233,7 @@ C. 25 G
 D. 27 G
 
 ### Answer key
-**Q3: B** — Correct: a 23 G needle on a winged set is the common choice for small or fragile veins, children and older adults (Figure F13) [VERIFY: WHO 2010, Table 3.1 and section 6]. Why not the others: A is a donation-range needle, far too wide for a small hand vein; C is usually avoided for blood collection because of hemolysis risk; D is thinner still than 25 G, so it carries the same problem.
+**Q3: B** — Correct: a 23 G needle on a winged set is the common choice for small or fragile veins, children and older adults (Figure F8) [VERIFY: WHO 2010, Table 3.1 and section 6]. Why not the others: A is a donation-range needle, far too wide for a small hand vein; C is usually avoided for blood collection because of hemolysis risk; D is thinner still than 25 G, so it carries the same problem.
 
 <!-- TAG: d3 -->
 
@@ -269,7 +269,7 @@ C. Its wings and tubing remove the need for a tourniquet
 D. Its tubing and needle fill tubes faster than a holder
 
 ### Answer key
-**Q6: B** — Correct: held by its flat wings, the short needle of a winged set is easy to place and steady in a small vein, which is why the set is the usual choice for small or fragile veins [VERIFY: WHO 2010, Table 3.1 and section 6 + figures/SOURCES.md F13 row]. Why not the others: A is false, since the tubing and connector hold no additive and only carry blood to the tube or syringe; C is wrong, since the choice of device does not decide whether a tourniquet is used; D is false, since the tubes still fill by their own vacuum, and the set's tubing first has to clear its air space.
+**Q6: B** — Correct: held by its flat wings, the short needle of a winged set is easy to place and steady in a small vein, which is why the set is the usual choice for small or fragile veins [VERIFY: WHO 2010, Table 3.1 and section 6 + figures/SOURCES.md F8 row]. Why not the others: A is false, since the tubing and connector hold no additive and only carry blood to the tube or syringe; C is wrong, since the choice of device does not decide whether a tourniquet is used; D is false, since the tubes still fill by their own vacuum, and the set's tubing first has to clear its air space.
 
 <!-- TAG: d3 -->
 
@@ -391,7 +391,7 @@ C. Add a few drops of EDTA solution to the gold tube
 D. Collect a new specimen in a lavender K2EDTA tube
 
 ### Answer key
-**Q16: D** — Correct: the right tube is collected; blood is never poured from one tube to another, because it already carries the first tube's additive [VERIFY: Downstate VEN-2, step 16 note + WHO 2010, section 6, preparation]. Why not the others: A moves blood that already holds clot activator into the EDTA tube; B sends a specimen that has begun to clot, which cannot give whole blood for a CBC; C adds a chemical by hand to a tube built for a different purpose.
+**Q16: D** — Correct: the right tube is collected; blood is never poured from one tube to another, because it already carries the first tube's additive [VERIFY: Downstate VEN-2, step 16 note + WHO 2010, 2.1.4 supplies (decanting blood)]. Why not the others: A moves blood that already holds clot activator into the EDTA tube; B sends a specimen that has begun to clot, which cannot give whole blood for a CBC; C adds a chemical by hand to a tube built for a different purpose.
 
 <!-- TAG: d3 -->
 
@@ -441,7 +441,7 @@ C. The tube's gel keeps cells away from the glucose
 D. The fluoride stops cells from using up the glucose
 
 ### Answer key
-**Q20: D** — Correct: sodium fluoride stops blood cells from consuming glucose after collection, so the level holds steady until testing; the oxalate binds calcium so the tube gives plasma [VERIFY: WHO 2010, Table 2.3 + Quest Specimen Collection Tubes, gray row]. Why not the others: A reverses the oxalate's role, since it prevents clotting; B is false, since no additive adds glucose; C describes a gel tube, and this tube has no gel.
+**Q20: D** — Correct: sodium fluoride stops blood cells from consuming glucose after collection, so the level holds steady until testing; the oxalate binds calcium so the tube gives plasma [VERIFY: WHO 2010, Table 2.3 + Quest Specimen Collection Tubes, gray row + CPE Order of Draw Part Six (cpe_order_of_draw_part6_gray_tube.txt)]. Why not the others: A reverses the oxalate's role, since it prevents clotting; B is false, since no additive adds glucose; C describes a gel tube, and this tube has no gel.
 
 <!-- TAG: d3 -->
 
@@ -611,7 +611,7 @@ C. Clot activator and gel, lithium heparin, sodium citrate
 D. Sodium citrate, lithium heparin, clot activator and gel
 
 ### Answer key
-**Q34: A** — Correct: the sequence commonly published by U.S. clinical laboratories, based on CLSI guidance, runs citrate, then serum, then heparin (Figure F1) [VERIFY: VCU Order of Draw 2025 + MLabs Order of Draw + WHO 2010, Table 2.3]. Why not the others: B puts heparin first, where it could reach both the coagulation and serum tubes; C ends with the citrate tube, after clot activator and heparin have both passed through the needle; D puts heparin ahead of the serum tube, so heparin could keep that tube from clotting.
+**Q34: A** — Correct: the sequence commonly published by U.S. clinical laboratories, based on CLSI guidance, runs citrate, then serum, then heparin (Figure F10) [VERIFY: VCU Order of Draw 2025 + MLabs Order of Draw + WHO 2010, Table 2.3]. Why not the others: B puts heparin first, where it could reach both the coagulation and serum tubes; C ends with the citrate tube, after clot activator and heparin have both passed through the needle; D puts heparin ahead of the serum tube, so heparin could keep that tube from clotting.
 
 <!-- TAG: d3 -->
 
@@ -647,7 +647,7 @@ C. Clot activator carried over from a serum tube could alter clotting tests
 D. Serum tubes might not clot if they are filled early in a draw
 
 ### Answer key
-**Q37: C** — Correct: if a serum tube came first, a trace of its clot activator could ride into the citrate tube and throw off the coagulation results (Figure F1) [VERIFY: figures/SOURCES.md order row + Akron Children's, order of draw + WHO 2010, 2.2.3 step 8]. Why not the others: A gives a size reason the sequence does not use; B is backward, since citrate prevents clotting and the order is designed to stop additives moving between tubes; D is false, since serum tubes clot normally early in a draw: what would stop them clotting is heparin carried in from a tube drawn before them.
+**Q37: C** — Correct: if a serum tube came first, a trace of its clot activator could ride into the citrate tube and throw off the coagulation results (Figure F10) [VERIFY: figures/SOURCES.md order row + Akron Children's, order of draw + WHO 2010, 2.2.3 step 8]. Why not the others: A gives a size reason the sequence does not use; B is backward, since citrate prevents clotting and the order is designed to stop additives moving between tubes; D is false, since serum tubes clot normally early in a draw: what would stop them clotting is heparin carried in from a tube drawn before them.
 
 <!-- TAG: d3 -->
 

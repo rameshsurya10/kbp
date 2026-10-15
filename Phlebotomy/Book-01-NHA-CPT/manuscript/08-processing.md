@@ -75,7 +75,7 @@ Tubes with an anticoagulant are different: they give plasma, there is no clot to
 
 ### Separating within the time limit
 
-Once the clot has formed, do not let the tube sit. Serum or plasma is commonly separated from the cells within 2 hours of collection, and some laboratories ask for sooner. [VERIFY: CHI Health Best Specimens, Specimen Processing and Centrifugation + UTMB Bilirubin (Delta), Specimen Preparation + Bassett Bilirubin, Direct] Left in contact, the cells and the liquid keep trading substances, and the results drift. One hospital laboratory recommends recollecting a gel tube that was not spun within 2 hours. [VERIFY: CHI Health Best Specimens, Specimen Processing and Centrifugation]
+Once the clot has formed, do not let the tube sit. Serum or plasma is commonly separated from the cells within 2 hours of collection, and some laboratories ask for sooner. [VERIFY: CHI Health Best Specimens, Specimen Processing and Centrifugation + UTMB Bilirubin (Delta), Specimen Preparation + Bassett Bilirubin, Direct + Ascend Reference Manual, Red/Yellow Top Tube (ascend_gel_clot_activator_tube.txt)] Left in contact, the cells and the liquid keep trading substances, and the results drift. One hospital laboratory recommends recollecting a gel tube that was not spun within 2 hours. [VERIFY: CHI Health Best Specimens, Specimen Processing and Centrifugation]
 <!-- FACT-CHECK: no general-procedure source states exactly 2 hours as the rule; UTMB and Bassett give it on bilirubin test sheets, CHI prefers 1 hour with recollection at 2 | SME (review M7) -->
 
 The same guide warns against spinning a gel tube a second time in its original tube; if separation is incomplete, it has the serum moved to an aliquot tube, and that tube is spun instead. [VERIFY: CHI Health Best Specimens, Centrifugation]
@@ -87,7 +87,7 @@ A centrifuge spins tubes fast enough to pack the cells at the bottom, and OSHA w
 Before, during and after a run:
 
 1. Check every tube for cracks or flaws, and do not overfill tubes. [VERIFY: OSHA QuickFacts, Centrifuges]
-2. Load the tubes in a balanced pattern: tubes of the same size and fill, placed opposite each other. If one tube has no partner, add a balance tube of the same size, filled to the same level. [VERIFY: OSHA QuickFacts, Centrifuges (matched sets, balanced in the rotor) + CHI Health Best Specimens, Centrifugation (balanced properly)]
+2. Load the tubes in a balanced pattern: tubes of the same size and fill, placed opposite each other. If one tube has no partner, add a balance tube of the same size, filled to the same level. [VERIFY: OSHA QuickFacts, Centrifuges (matched sets, balanced in the rotor) + CHI Health Best Specimens, Centrifugation (balanced properly) + USask SOP TE0005, 5.2 (pairs directly opposite) (usask_centrifuge_safe_handling_sop.txt) + UTK EHS Centrifuge Safety, before centrifugation (volumes in tubes) (utk_ehs_centrifuge_safety.txt)]
 3. Use the safety cups the centrifuge provides to contain spills and aerosols, and close the lid before starting. [VERIFY: OSHA QuickFacts, Centrifuges]
 4. Run it at the speed and time your procedure sets, never above the rotor's maximum. [VERIFY: OSHA QuickFacts, Centrifuges] Times depend on the machine. One hospital laboratory, for example, gives 15 minutes in a fixed-angle centrifuge and 10 minutes in a swinging-bucket one. [VERIFY: CHI Health Best Specimens, Centrifugation]
 5. Stay until it is running normally, and keep the lid closed until the rotor has stopped completely. For infectious materials, OSHA advises waiting 10 minutes after the rotor stops before opening the lid. [VERIFY: OSHA QuickFacts, Centrifuges, page 2]
@@ -101,7 +101,7 @@ A worked example of placing a balance tube. In a rotor with 12 positions, the po
 An **aliquot** is a portion of the separated serum or plasma moved into its own tube. Aliquots let one specimen go to several departments, travel to an outside laboratory, or be frozen while the original stays behind. [VERIFY: MLabs Ammonia and Bilirubin, Collection Instructions (aliquot into a plastic vial) + ARUP Hemostasis/Thrombosis, step 5]
 
 - **Label every aliquot** before it leaves your hands, with the same patient identifiers as the original tube and the kind of specimen it holds (serum or plasma). [VERIFY: MLabs Submitting a Specimen, labeling (mlabs_submitting_specimen.txt) + ARUP Hemostasis/Thrombosis, step 5 (mark the vial contents as plasma)]
-- **Use plastic.** Laboratories ask for plastic aliquot or transport tubes, and a coagulation reference laboratory rejects glass vials. [VERIFY: MLabs Bilirubin, Collection Instructions + UMMC Cryoglobulin, Reference Clients + ARUP Hemostasis/Thrombosis, step 5]
+- **Use plastic.** Laboratories ask for plastic aliquot or transport tubes, and a coagulation reference laboratory rejects glass vials. [VERIFY: MLabs Bilirubin, Collection Instructions + UTMB Bilirubin (Delta), Specimen Preparation (plastic transport tube) + ARUP Hemostasis/Thrombosis, step 5]
 - **Take the liquid, not the cells.** Draw the serum or plasma off with a transfer pipette and leave the red cells and gel behind. [VERIFY: CHI Health Best Specimens, Centrifugation + ARUP Hemostasis/Thrombosis, step 5]
 - **Cap and store** each aliquot as the directory says, and freeze it if the test calls for frozen plasma. [VERIFY: ARUP Hemostasis/Thrombosis, step 6 + MLabs Ammonia, Collection Instructions]
 
@@ -149,7 +149,7 @@ The everyday version is the specimen bag: a sealable, leak-proof biohazard bag w
 
 ### Shipping to another laboratory
 
-Diagnostic specimens shipped by courier or air are usually handled under the U.S. Department of Transportation category for Category B infectious substances (UN3373). The rules, paraphrased: [VERIFY: 49 CFR 173.199 (ecfr_49cfr173_199_category_b.txt)]
+Diagnostic specimens shipped by courier or air are usually handled under the U.S. Department of Transportation category for Category B infectious substances (UN3373). The rules, paraphrased: [VERIFY: 49 CFR 173.199 (ecfr_49cfr173_199_category_b.txt) + 49 CFR 173.134(a)(1)(ii), Category B, diagnostic purposes, UN3373 (ecfr_49cfr173_134_infectious_definitions.txt)]
 
 - **Triple packaging.** The tube is the inner, leakproof layer; a leakproof second layer holds it; a sturdy, cushioned outer box holds both.
 - **Absorbent material** between the primary and secondary packaging, enough to soak up all the liquid; fragile tubes packed together are wrapped or separated so they cannot touch.
@@ -168,7 +168,7 @@ The **laboratory information system (LIS)** is the computer system that tracks a
 - **Orders.** In many hospitals, orders entered in the system generate the collection list, and printed labels carry a barcode. [VERIFY: Downstate Venipuncture Policy (downstate_venipuncture_policy.txt) + Nationwide Children's Blood Collection, labeling (nationwide_childrens_blood_collection.txt)]
 - **Receipt.** Specimens are delivered to the laboratory's accessioning area, where they are received before testing. [VERIFY: TMH Laboratory Services Manual, cytology delivery to accessioning (tmh_lab_services_manual.txt)] Chapter 4 covers what you record at collection.
 - **Results.** Finished results pass from the LIS to the hospital's record system by electronic interface, where clinicians view them in the chart; results for outside clients go out by interface, printed report or fax. [VERIFY: TMH Laboratory Services Manual, Appendix Q, Laboratory Report Distribution]
-- **Access.** Look up only what your job needs, and give test reports only to authorized persons. [VERIFY: CDC Ready? Set? Test! 2024, Recording Results (cdc_ready_set_test_2024.txt)] Chapter 3 covers HIPAA.
+- **Access.** Look up only what your job needs, and give test reports only to authorized persons. [VERIFY: CDC Ready? Set? Test! 2024, Recording Results (cdc_ready_set_test_2024.txt) + HHS Summary of the HIPAA Privacy Rule, Minimum Necessary and Access and Uses (hhs_hipaa_privacy_rule_summary.txt)] Chapter 3 covers HIPAA.
 
 ## Critical values
 
@@ -232,7 +232,7 @@ C. The cold broke red cells and diluted the serum
 D. The cold let bacteria break the antibodies down
 
 ### Answer key
-**Q4: B** — Correct: cold agglutinins are antibodies against red-cell antigens, and laboratories require the blood to stay at 37 °C until separation and reject a specimen refrigerated first, because a chilled tube loses the antibodies to the cells [VERIFY: MLabs Cold Agglutinins (mlabs_test_cold_agglutinins.txt) + UW Cryoglobulins, processing (trapped in clot)]. Why not the others: A blames the serum volume, which chilling does not reduce; C describes hemolysis, which is not the reason these specimens are kept warm; D invents bacterial action, which cold slows rather than speeds.
+**Q4: B** — Correct: cold agglutinins are antibodies against red-cell antigens, and laboratories require the blood to stay at 37 °C until separation and reject a specimen refrigerated first, because a chilled tube loses the antibodies to the cells [VERIFY: MLabs Cold Agglutinins (mlabs_test_cold_agglutinins.txt) + MLabs Cold Agglutinins, Test Limitations (false negatives if refrigerated on the clot)]. Why not the others: A blames the serum volume, which chilling does not reduce; C describes hemolysis, which is not the reason these specimens are kept warm; D invents bacterial action, which cold slows rather than speeds.
 
 <!-- FACT-CHECK: cold agglutinins bind red cells as the specimen cools (cold-reacting antibodies), so chilling before separation loses them with the cells | MLabs Cold Agglutinins + UW Cryoglobulins (trapped in clot); SME -->
 
@@ -356,7 +356,7 @@ C. 8
 D. 9
 
 ### Answer key
-**Q14: D** — Correct: the balance tube goes directly across the rotor, which is half of the 12 positions away: 3 + 6 = 9 [VERIFY: OSHA QuickFacts, Centrifuges (osha_quickfacts_centrifuges.txt) + CHI Health Best Specimens, Centrifugation]. Why not the others: A puts the second tube right beside the first, so the load sits on one side; B is the number of positions to count across, not the slot itself; C stops one position short of the opposite slot.
+**Q14: D** — Correct: the balance tube goes directly across the rotor, which is half of the 12 positions away: 3 + 6 = 9 [VERIFY: OSHA QuickFacts, Centrifuges (osha_quickfacts_centrifuges.txt) + CHI Health Best Specimens, Centrifugation + USask SOP TE0005, 5.2 (pairs directly opposite) (usask_centrifuge_safe_handling_sop.txt)]. Why not the others: A puts the second tube right beside the first, so the load sits on one side; B is the number of positions to count across, not the slot itself; C stops one position short of the opposite slot.
 
 <!-- FACT-CHECK: balance tubes sit directly opposite (half a rotor away) | standard practice; OSHA/CHI say only "balanced"; SME -->
 
@@ -456,7 +456,7 @@ C. A plastic pipette and a glass vial
 D. A glass pipette and a plastic tube
 
 ### Answer key
-**Q22: A** — Correct: laboratories ask for plastic aliquot tubes, and one coagulation reference laboratory uses a plastic transfer pipette because glass can activate clotting, and it rejects glass vials [VERIFY: ARUP Hemostasis/Thrombosis, step 5 (arup_hemostasis_specimen_collection.txt) + MLabs Bilirubin, Collection Instructions + UMMC Cryoglobulin, Reference Clients]. Why not the others: B uses glass at both steps; C ends in a glass vial, which that laboratory rejects; D draws the plasma through glass, which can start clotting.
+**Q22: A** — Correct: laboratories ask for plastic aliquot tubes, and one coagulation reference laboratory uses a plastic transfer pipette because glass can activate clotting, and it rejects glass vials [VERIFY: ARUP Hemostasis/Thrombosis, step 5 (arup_hemostasis_specimen_collection.txt) + MLabs Bilirubin, Collection Instructions + UTMB Bilirubin (Delta), Specimen Preparation (plastic transport tube)]. Why not the others: B uses glass at both steps; C ends in a glass vial, which that laboratory rejects; D draws the plasma through glass, which can start clotting.
 
 <!-- TAG: d5 -->
 
@@ -698,7 +698,7 @@ C. The officer writes on the requisition instead of the form
 D. The form records the giver, the receiver and the time
 
 ### Answer key
-**Q41: D** — Correct: the chain of custody documents every hand-off, so the custody form records who released the specimen, who received it, and the date and time [VERIFY: 49 CFR 40.3, Chain of custody (ecfr_49cfr40_3_definitions.txt)]. Why not the others: A opens a sealed specimen and breaks the chain; B separates the form from the specimen it must travel with; C records the hand-off on the wrong document.
+**Q41: D** — Correct: the chain of custody documents every hand-off, so the custody form records who released the specimen, who received it, and the date and time [VERIFY: 49 CFR 40.3, Chain of custody (ecfr_49cfr40_3_definitions.txt) + 49 CFR 40.79(a)(2), collector's chain-of-custody entries (ecfr_49cfr40_drug_testing.txt)]. Why not the others: A opens a sealed specimen and breaks the chain; B separates the form from the specimen it must travel with; C records the hand-off on the wrong document.
 
 <!-- FACT-CHECK: each transfer recorded on the custody form (giver, receiver, date, time) | facility/legal procedure; 49 CFR 40.3 gives the definition only; SME -->
 
@@ -812,7 +812,7 @@ C. The UN3373 mark and shipping name
 D. The ordering provider's signature and phone number
 
 ### Answer key
-**Q50: C** — Correct: the outer packaging shows the diamond-shaped UN3373 mark, with the shipping name "Biological substances, Category B" next to it [VERIFY: 49 CFR 173.199(a)(5)]. Why not the others: A puts patient information on the outside, which the rule does not call for and privacy rules discourage; B is the wrong hazard class; D is not a shipping marking.
+**Q50: C** — Correct: the outer packaging shows the diamond-shaped UN3373 mark, with the shipping name "Biological substances, Category B" next to it [VERIFY: 49 CFR 173.199(a)(5) + 49 CFR 173.134(a)(1)(ii), UN3373 (ecfr_49cfr173_134_infectious_definitions.txt)]. Why not the others: A puts patient information on the outside, which the rule does not call for and privacy rules discourage; B is the wrong hazard class; D is not a shipping marking.
 
 <!-- TAG: d5 -->
 

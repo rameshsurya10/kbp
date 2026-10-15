@@ -139,3 +139,28 @@ def test_empty_manuscript_passes(tmp_path):
     (m / "01-exam-decoded.md").write_text("# Chapter 1\n\nNo items here.\n")
     rc, out = run(m)
     assert rc == 0 and "0 test items" in out
+
+
+def test_quick_reference_scenario_with_key_is_a_giveaway(tmp_path):
+    """Task 14 fix: the back-matter quick reference is in the exam haystack."""
+    ex = item(12, "A requisition lists a lithium level and the tray holds only green heparin tubes. "
+              "Which tube is used?", ["Lithium heparin", "Sodium heparin tube", "Gray fluoride", "Lavender EDTA"],
+              "B", "d3")
+    m = build(tmp_path, "plain teaching text", exam=ex)
+    qr = ("# Tube and Order-of-Draw Quick Reference\n\n"
+          "A requisition lists a lithium level and the tray holds only green heparin tubes: "
+          "use the sodium heparin tube.\n\n")
+    back = m / "99-back-matter.md"
+    back.write_text(qr + back.read_text())
+    rc, out = run(m)
+    assert rc == 1 and "quick reference" in out, out
+
+
+def test_quick_reference_without_key_passes(tmp_path):
+    ex = item(13, "Which tube is drawn last in the venipuncture order?",
+              ["Gray", "Light blue", "Gold", "Green"], "A", "d3")
+    m = build(tmp_path, "plain teaching text", exam=ex)
+    back = m / "99-back-matter.md"
+    back.write_text("# Tube and Order-of-Draw Quick Reference\n\nRead the label, not the cap.\n\n" + back.read_text())
+    rc, out = run(m)
+    assert rc == 0, out

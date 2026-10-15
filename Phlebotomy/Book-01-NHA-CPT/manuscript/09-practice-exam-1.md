@@ -28,7 +28,7 @@ C. By reading the gauge printed on the needle package
 D. By asking a coworker which hub color is the 21 G
 
 ### Answer key
-**Q2: C** — Correct: the gauge is printed on the needle package, and it is read there rather than judged from the color of the hub or cap [VERIFY: figures/SOURCES.md F13 rows + WHO 2010, Table 3.1]. Why not the others: A relies on a color convention that can differ between products; B cannot tell close sizes apart through a cap and handles the sterile needle; D passes the check to someone relying on the same unreliable color.
+**Q2: C** — Correct: the gauge is printed on the needle package, and it is read there rather than judged from the color of the hub or cap [VERIFY: figures/SOURCES.md F8 rows + WHO 2010, Table 3.1]. Why not the others: A relies on hub color, which is no help when two hubs look nearly alike; B cannot tell close sizes apart through a cap and handles the sterile needle; D passes the check to someone relying on the same unreliable color.
 
 <!-- FACT-CHECK: read the gauge on the package, not the hub color (hub colors vary by maker) | Ch5 teaching (needles and gauge); SME to confirm -->
 
@@ -72,19 +72,21 @@ D. OSHA licenses phlebotomists in each state; the CDC writes the order of draw
 
 <!-- TAG: d1 -->
 
-**Q6.** An outpatient who speaks limited English arrives for a routine draw with her adult husband, who offers to interpret. She has not asked for him to do so, and the situation is not an emergency. The clinic receives federal health funding. What should the phlebotomist do?
+**Q6.** An outpatient with limited English speaks privately with the clinic's qualified interpreter, with her husband out of the room. She says she specifically wants her adult husband to interpret during today's routine draw, and he agrees. It is not an emergency, and the clinic receives federal health funding. What may the phlebotomist do?
 
-A. Let the husband interpret, since he is an adult family member
-B. Arrange the facility's qualified interpreter for the explanation
-C. Let the husband interpret, as long as he signs a privacy form
-D. Use simple gestures, since the husband can fill in any gaps
+A. Refuse, since a family member may never interpret for a patient
+B. Let the husband interpret, with her request and his agreement documented
+C. Let the husband interpret, with nothing written down about the request
+D. Ask her to bring a different relative to interpret at a later visit
 
 ### Answer key
-**Q6: B** — Correct: a federally funded program may not rely on an accompanying adult who is not a qualified interpreter, outside an emergency or the patient's own documented request, so the facility's qualified interpreter is used [VERIFY: 45 CFR 92.201(e)(2) + HHS OCR, Limited English Proficiency]. Why not the others: A treats being an adult relative as a qualification, which the rule does not; C adds a form but still relies on an unqualified interpreter the patient did not ask for; D skips the explanation the patient is entitled to understand before agreeing.
+**Q6: B** — Correct: a federally funded program may rely on an accompanying adult to interpret when the patient specifically asks for it in private with a qualified interpreter present, the adult agrees, the request and agreement are documented, and relying on that adult is appropriate under the circumstances [VERIFY: 45 CFR 92.201(e)(2)(ii)]. Why not the others: A turns a limit into a total ban, which the rule does not impose when the patient makes this request; C skips the documentation the exception depends on; D overrides the patient's own choice and delays her care.
+
+<!-- FACT-CHECK: the documented-request exception (patient asks in private with a qualified interpreter present; adult agrees; documented; appropriate in the circumstances) | 45 CFR 92.201(e)(2)(ii); Ch4 teaches the general rule only; facility interpreter policy; SME to confirm -->
 
 <!-- TAG: d2 -->
 
-**Q7.** A processor has three gold serum tubes ready to spin, alike in size and volume. The centrifuge holds tubes in opposing pairs. What should the processor do before starting the run?
+**Q7.** A processor has three gold serum tubes ready to spin, alike in size and volume. This centrifuge's rotor must be loaded in opposite pairs. What should the processor do before starting the run?
 
 A. Run the three tubes as they are, spaced evenly around the rotor
 B. Pour part of one tube into the others so the weights even out
@@ -114,11 +116,11 @@ D. The admitting diagnosis on the order
 
 A. In circles from the center of the site outward
 B. In circles from the outer edge in toward the site
-C. Back and forth across the site several times quickly
+C. With a few dabs on the center spot, without rubbing
 D. In one firm stroke from the wrist up toward the elbow
 
 ### Answer key
-**Q9: A** — Correct: the site is cleaned in a circular motion from the center outward so skin organisms are not dragged back over the puncture spot [VERIFY: Downstate VEN-2, step 11 + UF Health Routine Venipuncture, procedure 7 + WHO 2010, 2.2.3 Step 5]. Why not the others: B moves germs from the surrounding skin onto the spot that was just cleaned; C rubs dirty skin back over the center on every pass; D drags skin organisms from the forearm across the site.
+**Q9: A** — Correct: the site is cleaned in a circular motion from the center outward, beginning where the needle will enter, as published venipuncture procedures describe [VERIFY: Downstate VEN-2, step 11 + UF Health Routine Venipuncture, procedure 7 + WHO 2010, 2.2.3 Step 5]. Why not the others: B works from the uncleaned edge back in toward the spot that was just cleaned; C leaves the surrounding skin uncleaned and skips the rubbing the prep depends on; D wipes in one straight line instead of the outward circle the procedures describe.
 
 <!-- TAG: d3 -->
 
@@ -127,10 +129,10 @@ D. In one firm stroke from the wrist up toward the elbow
 A. Testing the patient's blood right away, with or without the patient's consent
 B. Leaving the patient unidentified, so the patient's privacy is protected
 C. Billing the patient for any testing, since the patient's blood was the source
-D. Testing the patient's blood for HBV and HIV once consent is obtained, where required
+D. Testing the patient's blood for HBV and HIV after consent is obtained
 
 ### Answer key
-**Q10: D** — Correct: the follow-up identifies the source individual and, once consent is obtained where the law requires it, tests that person's blood for HBV and HIV infectivity [VERIFY: OSHA 29 CFR 1910.1030(f)(3)(ii)]. Why not the others: A skips the consent step the standard builds in; B leaves out the source identification the follow-up requires; C puts a cost on the patient when the follow-up is the employer's obligation.
+**Q10: D** — Correct: the follow-up identifies the source individual and, once consent is obtained where the law requires it, tests that person's blood for HBV and HIV infectivity [VERIFY: OSHA 29 CFR 1910.1030(f)(3)(ii)]. Why not the others: A treats testing without consent as the general rule, when consent is sought first except where the law does not require it; B leaves out the source identification the follow-up requires; C puts a cost on the patient when the follow-up is the employer's obligation.
 
 <!-- TAG: d1 -->
 
@@ -208,17 +210,15 @@ D. Refrigerate the spun tube overnight with its cells, then freeze it the next d
 
 <!-- TAG: d5 -->
 
-**Q17.** An inpatient with dementia becomes agitated as the tourniquet goes on, pulls her arm away and shouts "No!" again and again. What should the phlebotomist do?
+**Q17.** For a routine draw from a small forearm vein in an adult, a trainee picks an 18 G needle, reasoning that a wider needle will fill the tubes faster. Which risk does this choice raise?
 
-A. Hold the arm down firmly and finish the draw quickly
-B. Ask a visitor in the hallway to pin the patient's arm
-C. Tie the arm to the bed rail with a spare tourniquet
-D. Stop, and tell the nurse the draw was not completed
+A. Results reading low because the wide bore dilutes the blood
+B. Tubes underfilling because the wide bore weakens their vacuum
+C. Blood clotting in the tube before the additive can mix in
+D. The needle tearing the vein and leaving a hematoma
 
 ### Answer key
-**Q17: D** — Correct: a patient who is resisting is not drawn by force; the attempt stops and the nurse, who knows the patient's care plan, is told so the team can decide how to proceed [VERIFY: Joint Commission 2026 Hospital NPG, NPG.07.02.01 + WHO 2010, 2.2.3 Step 2]. Why not the others: A forces a draw on a patient who is fighting it, which risks injury and a moving needle; B pulls an untrained bystander into the patient's care; C improvises a restraint the phlebotomist has no authority to apply.
-
-<!-- FACT-CHECK: a resisting patient with dementia is not drawn by force; the nurse is informed and the care team decides (surrogate consent, timing, help) | facility policy on restraint and consent; SME to confirm -->
+**Q17: D** — Correct: the needle size is matched to the vein, and a needle that is too wide for the vein can tear it and cause a hematoma [VERIFY: WHO 2010, 3.1.1 Choice of gauge + figures/SOURCES.md F8 rows]. Why not the others: A invents a dilution effect, since a needle's width adds no fluid to the specimen; B misplaces the vacuum, which belongs to the tube and does not change with the needle's bore; C is prevented by prompt mixing, not by the needle's width.
 
 <!-- TAG: d3 -->
 
@@ -230,7 +230,7 @@ C. $72
 D. $90
 
 ### Answer key
-**Q18: A** — Correct: coinsurance is the patient's percentage of the cost once the deductible is met: 90 x 0.2 = 18, so she pays $18 [VERIFY: HealthCare.gov glossary, Coinsurance + Deductible]. Why not the others: B reads the 20% as a $20 flat fee, which is how a copayment works; C is the plan's 80% share, since 90 x 0.8 = 72; D is the full allowed amount, which she would owe only while part of her deductible was still unmet.
+**Q18: A** — Correct: coinsurance is the patient's percentage of the cost once the deductible is met: 90 x 0.2 = 18, so she pays $18 [VERIFY: HealthCare.gov glossary, Coinsurance + Deductible]. Why not the others: B reads the 20% as a $20 flat fee, which is how a copayment works; C is the plan's 80% share, since 90 x 0.8 = 72; D is the full allowed amount, which she would owe if she had not yet met her deductible.
 
 <!-- TAG: d2 -->
 
@@ -254,7 +254,7 @@ C. Explain that tests need a provider's order to be drawn
 D. Explain that thyroid tests require a separate fasting visit
 
 ### Answer key
-**Q20: C** — Correct: deciding which tests a patient needs belongs to the ordering provider, so the phlebotomist collects only what has been ordered and suggests the patient ask the provider [VERIFY: BLS Occupational Outlook Handbook, Phlebotomists, What Phlebotomists Do]. Why not the others: A adds a test on the phlebotomist's own decision; B makes payment the deciding factor when the missing piece is an order; D invents a fasting requirement to avoid the question.
+**Q20: C** — Correct: deciding which tests a patient needs belongs to the ordering provider, so the phlebotomist collects only what has been ordered and suggests the patient ask the provider [VERIFY: Henry Ford Venipuncture Policy, section 2 + CDC Ready? Set? Test! 2024, glossary, Request (test)]. Why not the others: A adds a test on the phlebotomist's own decision; B makes payment the deciding factor when the missing piece is an order; D invents a fasting requirement to avoid the question.
 
 <!-- FACT-CHECK: phlebotomists collect only ordered tests; choosing tests is the provider's role | Ch3 scope teaching; no free source fetched states it directly; SME to confirm -->
 
@@ -274,7 +274,7 @@ D. Leave the field blank and draw the specimen anyway
 
 <!-- TAG: d2 -->
 
-**Q22.** Three tests will be run on serum from one gold tube, and the analyzer needs 0.5 mL, 0.4 mL and 0.3 mL of serum for them. Assume that serum makes up about 0.4 (two-fifths) of the volume of the clotted blood. What is the least whole blood to collect?
+**Q22.** Three tests will be run on serum from one gold tube, and the analyzer needs 0.5 mL, 0.4 mL and 0.3 mL of serum for them. Assume the laboratory plans on getting about 0.4 mL of serum from each 1 mL of whole blood. What is the least whole blood to collect?
 
 A. 0.48 mL
 B. 1.2 mL
@@ -282,9 +282,9 @@ C. 1.6 mL
 D. 3 mL
 
 ### Answer key
-**Q22: D** — Correct: the tests need 0.5 + 0.4 + 0.3 = 1.2 mL of serum, and serum is about 0.4 of the blood, so 1.2 / 0.4 = 3 mL of whole blood [VERIFY: CaroMont Specimen Collection and Preparation, error 1 (draw at least 2.5 times the serum needed, i.e. serum about 40%)]. Why not the others: A multiplies by the serum fraction instead of dividing, since 1.2 x 0.4 = 0.48; B collects only the serum volume, forgetting the cells; C adds the fraction to the volume, 1.2 + 0.4, which has no meaning.
+**Q22: D** — Correct: the tests need 0.5 + 0.4 + 0.3 = 1.2 mL of serum, and the laboratory counts on 0.4 mL of serum per mL of blood, so 1.2 / 0.4 = 3 mL of whole blood [VERIFY: CaroMont Specimen Collection and Preparation, error 1 (draw at least 2.5 times the serum needed, i.e. serum about 40%)]. Why not the others: A multiplies by the serum fraction instead of dividing, since 1.2 x 0.4 = 0.48; B collects only the serum volume, forgetting the cells; C adds the fraction to the volume, 1.2 + 0.4, which has no meaning.
 
-<!-- FACT-CHECK: serum as about two-fifths of clotted blood volume (equivalent to the 2.5x rule) | CaroMont rule of thumb, given in the stem as an assumption; SME to confirm -->
+<!-- FACT-CHECK: 0.4 mL serum per mL of blood as the laboratory's planning figure (equivalent to the 2.5x rule) | CaroMont rule of thumb, given in the stem as an assumption; SME to confirm -->
 
 <!-- TAG: d3 -->
 
@@ -296,7 +296,7 @@ C. Draw today, since a day's difference rarely matters
 D. Confirm with the ordering office before collecting
 
 ### Answer key
-**Q23: D** — Correct: the date and time on the order set its timing, and a field that does not fit the situation is cleared up with the ordering office before collection, not afterward [VERIFY: TMH Laboratory Services Manual, Appendix A, Specimen requisitions]. Why not the others: A alters the provider's order on the phlebotomist's own decision; B labels the tubes with a date that is not the true collection date; C assumes the timing is unimportant when the provider may have set it for a reason.
+**Q23: D** — Correct: the date and time on the order set its timing, and a field that does not fit the situation is cleared up with the ordering office before collection, not afterward [VERIFY: SUNY Downstate VEN-1, procedure (date and time of draw) + TMH Laboratory Services Manual, Appendix A, Specimen requisitions]. Why not the others: A alters the provider's order on the phlebotomist's own decision; B labels the tubes with a date that is not the true collection date; C assumes the timing is unimportant when the provider may have set it for a reason.
 
 <!-- FACT-CHECK: an order dated for a later day is confirmed with the ordering office before collection | facility policy; SME to confirm -->
 
@@ -322,7 +322,7 @@ C. By sight alone, without touching the arm
 D. By slapping the site until a vein rises
 
 ### Answer key
-**Q25: A** — Correct: the vein is palpated with the tip of the index finger, which gives the best feel for its size, depth and direction [VERIFY: Akron Children's, site selection + Nationwide Children's, venipuncture 2.a.iv + Henry Ford Venipuncture Policy, section 4]. Why not the others: B uses a less sensitive part of the hand, and the thumb has a pulse of its own that can be mistaken for the vessel's; C misses deep veins that cannot be seen and cannot tell a vein from an artery; D is rough handling that can bruise the patient and tells nothing about the vein's depth.
+**Q25: A** — Correct: the vein is palpated with the tip of the index finger, which is used to judge its size, depth and direction [VERIFY: Akron Children's, site selection + Nationwide Children's, venipuncture 2.a.iv + Henry Ford Venipuncture Policy, section 4]. Why not the others: B uses a less sensitive part of the hand, and the thumb has a pulse of its own that can be mistaken for the vessel's; C misses deep veins that cannot be seen and cannot tell a vein from an artery; D is rough handling that can bruise the patient and tells nothing about the vein's depth.
 
 <!-- FACT-CHECK: the thumb's own pulse as the reason it is not used for palpation | common phlebotomy teaching; sources name the index fingertip only; SME to confirm -->
 
@@ -396,7 +396,7 @@ C. Draw the ordered tubes, then a discard tube to clear the line
 D. Skip it, since the discard tube is for a citrate tube drawn first
 
 ### Answer key
-**Q31: D** — Correct: the discard tube's job is to push the air out of the winged-set tubing so a light blue citrate tube filled first keeps its 9:1 ratio, and for other tubes the small shortfall does not matter [VERIFY: VCU Order of Draw 2025, winged collection set note + tube maker's order-of-draw sheet]. Why not the others: A applies the citrate rule to every winged-set draw; B wastes a tube and puts an EDTA additive ahead of the serum tube; C draws a discard tube after the ordered tubes, when it would do nothing.
+**Q31: D** — Correct: the discard tube's job is to push the air out of the winged-set tubing so a light blue citrate tube filled first keeps its 9:1 ratio; published lab instructions tie it to drawing a citrate tube through a winged set [VERIFY: VCU Order of Draw 2025, winged collection set note + tube maker's order-of-draw sheet + ARUP Hemostasis/Thrombosis Specimen Collection, steps 2-3]. Why not the others: A applies the citrate rule to every winged-set draw; B wastes a tube and puts an EDTA additive ahead of the serum tube; C draws a discard tube after the ordered tubes, when it would do nothing.
 
 <!-- TAG: d3 -->
 
@@ -408,9 +408,9 @@ C. Offer a large-print copy or read the form aloud
 D. Ask her to sign now and read the form at home
 
 ### Answer key
-**Q32: C** — Correct: hospitals are expected to communicate in a way that meets the needs of a patient with a vision impairment, for example with large print [VERIFY: Joint Commission 2026 Hospital NPG, NPG.07.01.01 EP 3]. Why not the others: A signs a document for a patient who is able to sign it herself; B drops a registration step instead of making it accessible; D has her sign something she has not been able to read.
+**Q32: C** — Correct: hospitals are expected to communicate in a way that meets the needs of a patient with a vision impairment, for example with large print [VERIFY: Joint Commission 2026 Hospital NPG, NPG.07.01.01 EP 3 + ADA.gov Effective Communication, aids for vision loss (ada_effective_communication.txt)]. Why not the others: A signs a document for a patient who is able to sign it herself; B drops a registration step instead of making it accessible; D has her sign something she has not been able to read.
 
-<!-- FACT-CHECK: reading the form aloud as an alternative to large print | general accessibility practice; NPG names large print and written notes; SME to confirm -->
+<!-- FACT-CHECK: reading the form aloud as an alternative to large print | cleared: ADA.gov Effective Communication names a qualified reader and large print (ada_effective_communication.txt); NPG EP 3 gives no examples -->
 
 <!-- TAG: d2 -->
 
@@ -434,7 +434,7 @@ C. It will read falsely low
 D. It will be unaffected by the delay
 
 ### Answer key
-**Q34: C** — Correct: the cells stay alive in the tube and keep using up glucose, so a serum tube left on its cells too long gives a falsely low glucose; the gray fluoride tube exists to stop this [VERIFY: WHO 2010, Table 2.3 + Quest Specimen Collection Tubes, gray row + CHI Health Best Specimens, Specimen Processing]. Why not the others: A reverses the direction of the change; B names a different defect, since a delay before spinning lowers glucose rather than breaking red cells; D ignores that the liquid keeps changing while it sits on the cells, clotted or not.
+**Q34: C** — Correct: glucose keeps breaking down while serum sits unspun on its cells, so after several hours the result can read falsely low; the gray tube's fluoride is added to slow that breakdown [VERIFY: MLabs Glucose, Serum, Special Handling + WHO 2010, Table 2.3 + Quest Specimen Collection Tubes, gray row + CHI Health Best Specimens, Specimen Processing]. Why not the others: A reverses the direction of the change; B names a different defect, since a delay before spinning lowers glucose rather than breaking red cells; D ignores that the liquid keeps changing while it sits on the cells, clotted or not.
 
 <!-- TAG: d5 -->
 
@@ -470,7 +470,7 @@ C. Partway in, pausing to check for blood, then deeper
 D. In one quick, smooth motion following the vein's path
 
 ### Answer key
-**Q37: D** — Correct: the needle enters in one quick, smooth motion at a shallow angle, following the line of the vein [VERIFY: Nationwide Children's, venipuncture 2.f + Akron Children's, Procedure + Henry Ford Venipuncture Policy, section 6]. Why not the others: A drags the needle through the skin and makes the entry more painful; B enters far too steeply and risks going through the vein; C stops and starts, which moves the tip and can tear the vein.
+**Q37: D** — Correct: the needle enters in one quick, smooth motion at a shallow angle, following the line of the vein [VERIFY: Nationwide Children's, venipuncture 2.f + Akron Children's, Procedure + Henry Ford Venipuncture Policy, section 6 + UF Health Routine Venipuncture, procedure 8.4]. Why not the others: A drags the needle through the skin and makes the entry more painful; B enters far too steeply and risks going through the vein; C stops and starts, which moves the tip and can tear the vein.
 
 <!-- TAG: d3 -->
 
@@ -494,9 +494,9 @@ C. Explain it to the next person in the waiting room instead
 D. Skip the explanation, since she has had blood drawn before
 
 ### Answer key
-**Q39: B** — Correct: hospitals are expected to communicate in a way that meets the needs of a patient with a hearing impairment, for example with written notes, and speaking clearly helps an older patient follow along [VERIFY: Joint Commission 2026 Hospital NPG, NPG.07.01.01 EP 3]. Why not the others: A hides the speaker's lips from a patient who reads them; C shares the explanation, and her health information, with a stranger instead of the patient; D leaves out the explanation each patient is owed before agreeing to the draw.
+**Q39: B** — Correct: hospitals are expected to communicate in a way that meets the needs of a patient with a hearing impairment, for example with written notes, and speaking clearly helps an older patient follow along [VERIFY: Joint Commission 2026 Hospital NPG, NPG.07.01.01 EP 3 + ADA.gov Business Brief, Hospital Settings (ada_business_brief_hospital_deaf.txt)]. Why not the others: A hides the speaker's lips from a patient who reads them; C shares the explanation, and her health information, with a stranger instead of the patient; D leaves out the explanation each patient is owed before agreeing to the draw.
 
-<!-- FACT-CHECK: facing a lip-reading patient and speaking clearly to an older adult | Ch7 older-adult teaching (no VERIFY there) + general practice; NPG names written notes; SME to confirm -->
+<!-- FACT-CHECK: facing a lip-reading patient and speaking clearly to an older adult | ADA.gov hospital brief supports clear speech visible on the lips for lip readers and written notes; "face her" and the older-adult clause are general practice; SME to confirm -->
 
 <!-- TAG: d2 -->
 
@@ -604,19 +604,19 @@ C. Only after an exposure incident, as part of the follow-up
 D. Every five years, on her own time and at her own expense
 
 ### Answer key
-**Q48: B** — Correct: exposed workers are trained when first assigned, at least once a year after that, and when a new task changes their exposure, at no cost and during working hours [VERIFY: OSHA 29 CFR 1910.1030(g)(2)(i)-(ii)]. Why not the others: A leaves out the yearly refresher the standard requires; C waits until after the exposure the training is meant to prevent; D gives too long an interval and moves the time and cost onto the worker.
+**Q48: B** — Correct: exposed workers are trained when first assigned, at least once a year after that, and when a new task changes their exposure, at no cost and during working hours [VERIFY: OSHA 29 CFR 1910.1030(g)(2)(i)-(ii) and (v)]. Why not the others: A leaves out the yearly refresher the standard requires; C waits until after the exposure the training is meant to prevent; D gives too long an interval and moves the time and cost onto the worker.
 
 <!-- TAG: d1 -->
 
 **Q49.** A cold agglutinin specimen has been carried warm to the laboratory and incubated at 37 °C for 30 minutes so it can clot. What is the next processing step?
 
-A. Refrigerate the tube on its clot and spin it the next morning
-B. Set the tube in an ice bath for 10 minutes before spinning it
-C. Leave the tube on the counter another hour before spinning it
+A. Centrifuge it, then freeze the serum at once
+B. Centrifuge it, then hold the serum at 37 °C until testing
+C. Pour the serum off the clot without centrifuging it first
 D. Centrifuge it, then move the serum to a vial and refrigerate it
 
 ### Answer key
-**Q49: D** — Correct: after the 30-minute incubation at 37 °C, the specimen is centrifuged, and the serum is aliquoted into a plastic vial and refrigerated [VERIFY: MLabs Cold Agglutinins, Onsite Collection Instructions + UMMC Cryoglobulin, Additional Information]. Why not the others: A chills the specimen while the serum is still on the cells, so the antibodies can attach to them; B chills it before separation for the same reason; C lets the tube cool on its cells at room temperature.
+**Q49: D** — Correct: after the 30-minute incubation at 37 °C, the specimen is centrifuged, and the serum is aliquoted into a plastic vial and refrigerated [VERIFY: MLabs Cold Agglutinins, Collection Instructions]. Why not the others: A freezes serum that the laboratory's instructions say to refrigerate; B keeps the separated serum warm, when warmth is needed only until the serum is off the cells and the instructions then call for refrigeration; C skips the centrifuge step, so cells and clot fragments are carried into the serum.
 
 <!-- TAG: d5 -->
 
@@ -636,23 +636,25 @@ D. A dry sterile gauze pad
 
 A. He donates, since a value above 12.5 g/dL is accepted
 B. He donates after a repeat test on an earlobe sample
-C. He donates now and is rechecked at his next visit
+C. He is deferred, since men need at least 14 g/dL
 D. He is deferred, since men need at least 13 g/dL
 
 ### Answer key
-**Q51: D** — Correct: for an allogeneic whole blood donor, the FDA floor for men is a hemoglobin of 13 g/dL (or a hematocrit of 39%), so 12.7 g/dL does not qualify on the day of donation [VERIFY: FDA 21 CFR 630.10(f)(3) (fda_21cfr630_10.txt)]. Why not the others: A applies the 12.5 g/dL floor that the rule sets for women; B relies on earlobe blood, which the rule does not accept for the hemoglobin screen; C collects from a donor who has already failed the day's screen.
+**Q51: D** — Correct: for an allogeneic whole blood donor, the FDA floor for men is a hemoglobin of 13 g/dL (or a hematocrit of 39%), so 12.7 g/dL does not qualify on the day of donation [VERIFY: FDA 21 CFR 630.10(f)(3) (fda_21cfr630_10.txt)]. Why not the others: A applies the 12.5 g/dL floor that the rule sets for women; B relies on earlobe blood, which the rule does not accept for the hemoglobin screen; C names a floor higher than the 13 g/dL the rule sets for men.
 
 <!-- TAG: d4 -->
 
-**Q52.** As the needle goes in, the phlebotomist feels the vein slide away to one side, and no blood enters the tube. What should the phlebotomist try?
+**Q52.** A provider asks for a chemistry test to be collected by finger stick so that an adult patient can avoid a venipuncture. Before choosing the skin puncture, what should the phlebotomist usually check first?
 
-A. Tighten the tourniquet to raise the vein higher
-B. Anchor the skin more firmly with the thumb below the site
-C. Move the needle side to side until the tip meets the vein
-D. Push a fresh tube onto the holder to restart the vacuum
+A. That the patient has fasted for at least 12 hours beforehand
+B. That the test directory accepts skin-puncture blood for that test
+C. That two venipuncture attempts have already failed on that patient
+D. That a heel warmer is on hand to warm the chosen finger
 
 ### Answer key
-**Q52: B** — Correct: a vein that moves aside as the needle enters has rolled, and the fix is to re-anchor it by pulling the skin taut with the thumb below the site [VERIFY: Utah WebPath Phlebotomy Tutorial, troubleshooting guidelines (utah_webpath_phlebotomy_tutorial.txt) + Akron Children's, Procedure, anchoring (akron_childrens_performing_venipuncture.txt)]. Why not the others: A makes the band tighter without holding the vein still, and an overtight band can stop the flow; C is probing, which hurts and can injure a nerve; D treats a missed vein as a tube problem.
+**Q52: B** — Correct: blood from a skin puncture is a mix from the smallest arteries, veins and capillaries with some tissue fluid, and some tests cannot be run on it, so the laboratory's test directory is checked before this route is chosen [VERIFY: Main Line Health Laboratories, note on micro-collection limits and the Directory of Services (mainline_micro_blood_collection.txt) + WHO 2010, chapter 7 introduction, capillary sampling for specific tests (who_drawing_blood_2010.txt)]. Why not the others: A fasting depends on the test ordered, not on how the blood is collected; C two failed attempts are a reason to hand the draw to another phlebotomist, not a condition for a skin puncture; D warming helps the blood flow but does not show whether the test can use capillary blood.
+
+<!-- FACT-CHECK: check the test directory before choosing skin puncture, since some tests cannot be done on capillary blood | Ch6 teaching (Main Line Health Labs); SME -->
 
 <!-- TAG: d3 -->
 
@@ -682,7 +684,7 @@ D. Influenza
 
 <!-- TAG: d1 -->
 
-**Q55.** Midway through a draw from a small vein, after the tourniquet was released, the blood flow stops suddenly and the vein flattens under the skin. The needle has not moved. Which step does common troubleshooting suggest first?
+**Q55.** During a draw from a hand vein, with the tourniquet already released, the flow stops just after the second tube is pushed on, and the vein flattens under the skin. The needle has not moved. Which step does common troubleshooting suggest first?
 
 A. Push the needle deeper toward the vein's center
 B. Reapply the tourniquet to let the vein refill
@@ -690,31 +692,33 @@ C. Pull the tube off and shake it to restore the vacuum
 D. Ask the patient to pump the fist hard several times
 
 ### Answer key
-**Q55: B** — Correct: a vein that flattens when the flow stops has collapsed under the vacuum; reapplying the tourniquet lets it refill, and a lower-vacuum tube can follow, with the draw ended if flow does not return [VERIFY: Downstate VEN-2, if a blood sample cannot be obtained (downstate_ven2_venipuncture.txt) + Utah WebPath Phlebotomy Tutorial, troubleshooting guidelines (utah_webpath_phlebotomy_tutorial.txt)]. Why not the others: A drives the needle through a vein that is still in place, risking a hematoma; C shaking does not restore a vacuum and can damage the cells already in the tube; D repeated pumping changes some test results and does not reopen the vein.
+**Q55: B** — Correct: a vein that flattens when the flow stops has collapsed under the vacuum; reapplying the tourniquet lets it refill, and a lower-vacuum tube can follow, with the draw ended if flow does not return [VERIFY: Utah WebPath Phlebotomy Tutorial, troubleshooting guidelines, collapsed vein (utah_webpath_phlebotomy_tutorial.txt) + WHO 2010, 6.2.2, low-vacuum tubes and vein collapse (who_drawing_blood_2010.txt)]. Why not the others: A drives the needle through a vein that is still in place, risking a hematoma; C shaking does not restore a vacuum and can damage the cells already in the tube; D repeated pumping changes some test results and does not reopen the vein.
 
 <!-- TAG: d3 -->
 
-**Q56.** A fasting outpatient with diabetes is shaky and sweaty but awake and able to swallow. Following facility protocol, the phlebotomist gives half a cup of fruit juice. Under CDC's 15-15 rule, when is her blood sugar checked again?
+**Q56.** A fasting outpatient with diabetes became shaky and sweaty, and now she is very drowsy and barely responds to her name. Facility protocol lets staff give juice to an alert patient with low blood sugar. What should the phlebotomist do?
 
-A. After about 15 minutes
-B. After about 30 minutes
-C. After about 60 minutes
-D. After about 120 minutes
+A. Give nothing by mouth and call for emergency help
+B. Hold a cup of juice to her lips and help her sip
+C. Place a hard candy inside her cheek to dissolve
+D. Let her sleep it off in the chair and check later
 
 ### Answer key
-**Q56: A** — Correct: the 15-15 rule gives 15 grams of fast-acting carbohydrate, waits 15 minutes, then rechecks, repeating the steps if the level is still low [VERIFY: CDC Treatment of Low Blood Sugar, The 15-15 rule (cdc_low_blood_sugar_treatment.txt)]. Why not the others: B waits twice as long as the rule before learning whether the juice worked; C leaves a patient with low sugar unchecked for an hour; D lets a possibly worsening low go unchecked far too long.
+**Q56: A** — Correct: food or drink is given only to a person who is awake and able to swallow; a patient who is barely responsive may have severely low blood sugar, which needs emergency care outside a phlebotomist's role [VERIFY: CDC Treatment of Low Blood Sugar, Treating severely low blood sugar (cdc_low_blood_sugar_treatment.txt)]. Why not the others: B pours liquid into the mouth of a patient who may choke on it; C puts a solid in the mouth of a patient who cannot safely swallow; D leaves a worsening emergency untreated.
 
 <!-- TAG: d1 -->
 
-**Q57.** A trough level is ordered with a patient's 9:00 antibiotic dose. At 8:50 the nurse tells the phlebotomist the dose has been moved to 10:00. When should the trough be drawn?
+**Q57.** A patient will collect a semen sample at home for a fertility evaluation. Which instruction is commonly given about the collection itself?
 
-A. At 8:50, before the change takes effect
-B. At 9:00, the time on the original order
-C. Right after the 10:00 dose is given
-D. Shortly before the 10:00 dose is given
+A. Use a lubricant if needed to ease collection
+B. Collect into any clean jar from the kitchen
+C. Refrigerate the sample until the next morning
+D. Use no lubricant or saliva during collection
 
 ### Answer key
-**Q57: D** — Correct: a trough is the lowest drug level, so it is drawn shortly before the next dose actually given; coordinate with the nurse and record the true collection time [VERIFY: University of Iowa Pathology Handbook, Tobramycin drug level (uiowa_tobramycin_peak_trough.txt) + SUNY Downstate Policy VEN-1 (downstate_venipuncture_policy.txt)]. Why not the others: A collects more than an hour before the dose, not at the low point; B follows a clock time that no longer matches the dose; C catches the level as the new dose begins to raise it.
+**Q57: D** — Correct: patients are commonly told not to use lubricants or saliva during the collection, because they can harm the sperm [VERIFY: MedlinePlus Semen Analysis (medlineplus_semen_analysis.txt)]. Why not the others: A adds the very substance the instructions rule out; B the sample goes in the container the laboratory provides; C a sample collected at home is kept near body temperature and delivered promptly, not chilled overnight.
+
+<!-- FACT-CHECK: no lubricant or saliva during semen collection | MedlinePlus Semen Analysis (single source, hedged "commonly"); SME -->
 
 <!-- TAG: d2 -->
 
@@ -730,12 +734,12 @@ D. The patient's symptoms and how long they have lasted
 
 <!-- TAG: d4 -->
 
-**Q59.** A swelling rises at the site within seconds of the needle entering. The phlebotomist notices that only part of the bevel seems to have gone into the vein. Which explanation fits?
+**Q59.** A swelling rises at the site within seconds of the needle entering, while blood trickles only slowly into the tube. Which cause fits?
 
 A. The tourniquet was released too early in the draw
 B. The patient opened the hand before the first tube
 C. The alcohol on the skin had dried completely before the stick
-D. Blood is seeping out around the partly inserted bevel
+D. The bevel was only partly inside the vein
 
 ### Answer key
 **Q59: D** — Correct: a needle only partway into the vein lets blood leak out around the bevel into the tissue, one of the common causes of a hematoma [VERIFY: Akron Children's, preventing a hematoma (akron_childrens_performing_venipuncture.txt) + Hamad Medical Corporation, Complications 1 (hamad_venous_collection_complications.txt)]. Why not the others: A releasing the band once blood flows is correct practice and lowers vein pressure; B relaxing the hand is a normal step and does not push blood into the tissue; C a dry site is the goal of skin prep, not a cause of swelling.
@@ -781,16 +785,16 @@ D. A plain moisturizing cream
 **Q63.** During a draw from a seated outpatient, where should the phlebotomist keep watch so that an oncoming faint is noticed early?
 
 A. On the tube, to time each fill
-B. On the tourniquet, to check its tension
-C. On the sharps container, to keep it close
-D. On the patient's face, as well as the tube
+B. On the tourniquet, to check its tension and position
+C. On the patient's fist, to check the grip
+D. On the patient's face, to catch a color change
 
 ### Answer key
-**Q63: D** — Correct: a vasovagal reaction usually gives warning signs, such as pallor and sweating, that show on the face before the patient passes out [VERIFY: WHO 2010, Table 4.1, vasovagal reaction (who_drawing_blood_2010.txt) + Hamad Medical Corporation, Complications 3 (hamad_venous_collection_complications.txt)]. Why not the others: A watches only the tube and misses the patient's color change; B checks equipment, not the warning signs; C concerns the needle's disposal, not the patient.
+**Q63: D** — Correct: a vasovagal reaction can give warning signs, such as pallor and sweating, that show on the face before the patient passes out [VERIFY: WHO 2010, Table 4.1, vasovagal reaction + 4.2.1 step 5 (who_drawing_blood_2010.txt) + Hamad Medical Corporation, Complications 3 (hamad_venous_collection_complications.txt)]. Why not the others: A watches only the tube and misses the patient's color change; B checks equipment, not the warning signs; C watches the grip, which says nothing about an oncoming faint.
 
 <!-- TAG: d3 -->
 
-**Q64.** An outpatient is given a cup to bring in a sputum sample the next morning. What should he do just before coughing into the cup?
+**Q64.** An outpatient is given a cup to bring in a sputum sample the next morning. What is he commonly told to do just before coughing into the cup?
 
 A. Rinse his mouth with plain water
 B. Brush his teeth with toothpaste
@@ -798,21 +802,21 @@ C. Gargle with an alcohol-based mouthwash
 D. Eat a light breakfast first
 
 ### Answer key
-**Q64: A** — Correct: a plain-water rinse clears the mouth before the patient breathes deeply and coughs up sputum from the lungs [VERIFY: MedlinePlus Sputum Culture (medlineplus_sputum_culture.txt)]. Why not the others: B leaves toothpaste in the mouth to mix with the sample; C an antiseptic mouthwash can carry into the cup and affect a culture; D food particles can contaminate the sample.
+**Q64: A** — Correct: patients are commonly asked to rinse with plain water, which clears the mouth before the patient breathes deeply and coughs up sputum from the lungs [VERIFY: MedlinePlus Sputum Culture (medlineplus_sputum_culture.txt)]. Why not the others: B is not the common instruction, and some laboratories forbid toothpaste before this sample; C an antiseptic mouthwash can carry into the cup and affect a culture; D food particles can contaminate the sample.
 
 <!-- FACT-CHECK: rinse with plain water before a sputum collection; antiseptic mouthwash avoided before a culture | MedlinePlus Sputum Culture; SME -->
 
 <!-- TAG: d2 -->
 
-**Q65.** A patient begins to seize in the drawing chair. The needle is already out, and the patient has been eased to the floor. A coworker reaches for a padded tongue blade to put between the patient's teeth. What should the phlebotomist say?
+**Q65.** A patient had a seizure in the drawing area after the needle was out, and it stopped after about 2 minutes. Under CDC first-aid guidance, which event afterward calls for emergency help?
 
-A. The patient should be sat upright to clear the airway
-B. The blade should go in quickly before the jaw locks
-C. The arms and legs should be held down firmly
-D. Nothing should go into the mouth during a seizure
+A. The patient feels tired and wants to rest
+B. The patient is embarrassed about the episode
+C. The patient asks for a friend to drive him home
+D. The patient has a second seizure soon after the first
 
 ### Answer key
-**Q65: D** — Correct: CDC's seizure first aid says not to put anything in the person's mouth; instead, move hard objects away, cushion the head and roll the person onto one side [VERIFY: CDC, First Aid for Seizures, what to avoid (cdc_seizure_first_aid.txt)]. Why not the others: A sitting the patient up does not protect the airway, which is kept open by rolling the patient onto one side; B an object forced between the teeth can injure the mouth or block the airway; C holding a seizing person down can cause injury.
+**Q65: D** — Correct: CDC lists another seizure soon after the first as a reason to call for emergency help, along with trouble breathing or waking afterward and an injury during the seizure [VERIFY: CDC, First Aid for Seizures, when to call for help (cdc_seizure_first_aid.txt)]. Why not the others: A tiredness after a seizure is common and is not on CDC's list; B calls for comfort and an explanation, not an emergency call; C matches CDC's advice to offer to call someone to help the person get home.
 
 <!-- TAG: d3 -->
 
@@ -828,7 +832,7 @@ D. Ask her provider whether to pause the aspirin first
 
 <!-- TAG: d2 -->
 
-**Q67.** The last tube is off the holder, and the phlebotomist has folded gauze ready over the site. When should firm pressure be applied?
+**Q67.** The last tube is off the holder, and the phlebotomist has folded gauze ready over the site. When should pressure be applied?
 
 A. Before the needle starts to come out of the vein
 B. While the needle is halfway out of the skin
@@ -836,7 +840,7 @@ C. Once the needle is completely out of the skin
 D. After the bandage is in place over the site
 
 ### Answer key
-**Q67: C** — Correct: the gauze rests lightly over the site while the needle is withdrawn in one smooth motion, and firm pressure starts once the needle is out [VERIFY: Downstate VEN-2, steps 19-20 (downstate_ven2_venipuncture.txt) + UF Health, procedure 9 (uf_health_venipuncture_procedure.txt)]. Why not the others: A presses on a needle still in the vein, which hurts and can drag the tip through the vein; B does the same while the needle is still under the skin; D lets the site bleed until the bandage is on, and a bandage does not replace pressure.
+**Q67: C** — Correct: the gauze rests lightly over the site while the needle is withdrawn, and pressure is applied once the needle is out [VERIFY: Downstate VEN-2, steps 19-20 (downstate_ven2_venipuncture.txt) + UF Health, procedure 9 (uf_health_venipuncture_procedure.txt)]. Why not the others: A presses on a needle still in the vein, which hurts and can drag the tip through the vein; B does the same while the needle is still under the skin; D lets the site bleed until the bandage is on, and a bandage does not replace pressure.
 
 <!-- TAG: d3 -->
 
@@ -852,7 +856,7 @@ D. The employer's representative at the site
 
 <!-- TAG: d5 -->
 
-**Q69.** A patient who fainted during a draw is lying on the floor, breathing, with his feet raised. He begins to vomit. What should the phlebotomist do?
+**Q69.** A patient who fainted during a draw is lying on the floor and breathing when he begins to vomit. What should the phlebotomist do?
 
 A. Raise his head on a pillow
 B. Roll him onto one side
@@ -900,7 +904,7 @@ D. A note that the patient had asked for the draw to be done there
 
 <!-- TAG: d2 -->
 
-**Q73.** A visitor's cut hand is bleeding, and a gloved phlebotomist is pressing gauze on it. Blood soaks through the gauze. What should the phlebotomist do?
+**Q73.** A visitor scrapes her forearm on the sharp corner of a cart, and a gloved phlebotomist presses gauze on the bleeding scrape. Blood soaks through the gauze. Following common first-aid guidance, what should the phlebotomist do?
 
 A. Lift the gauze to check the wound, then replace it
 B. Leave the gauze in place and add more on top
@@ -908,7 +912,7 @@ C. Remove the gauze and rinse the wound under water
 D. Ease off the pressure so the wound can form a clot
 
 ### Answer key
-**Q73: B** — Correct: soaked gauze stays in place and fresh gauze goes on top while firm pressure continues, because lifting it disturbs the clot [VERIFY: MedlinePlus Bleeding, First Aid + Do Not (medlineplus_bleeding.txt)]. Why not the others: A lifts the gauze and pulls away the forming clot; C removes the pressure and the clot together; D firm, steady pressure is what stops the bleeding.
+**Q73: B** — Correct: soaked gauze stays in place and fresh gauze goes on top while firm pressure continues, because each disturbance of the wound makes the bleeding harder to stop [VERIFY: MedlinePlus Bleeding, First Aid + Do Not (medlineplus_bleeding.txt)]. Why not the others: A lifts the gauze and pulls away the forming clot; C removes the pressure and the clot together; D firm, steady pressure is what stops the bleeding.
 
 <!-- FACT-CHECK: soaked gauze is left in place with more added on top | MedlinePlus Bleeding; SME -->
 
@@ -934,11 +938,11 @@ C. Each tube should be inverted as soon as it comes off
 D. Mixing is needed for the final tube in the draw alone
 
 ### Answer key
-**Q75: C** — Correct: an additive tube is mixed by gentle inversion as soon as it comes off the needle, so the additive spreads through the blood before clots can form [VERIFY: Quest Specimen Collection Tubes, inversion notes (quest_specimen_collection_tubes.txt) + Akron Children's, preventing hemolysis (akron_childrens_performing_venipuncture.txt)]. Why not the others: A shaking can break red cells; B waiting until processing lets the first tubes clot; D every additive tube needs mixing, not just the last one.
+**Q75: C** — Correct: an additive tube is mixed by gentle inversion as soon as it comes off the needle, so the additive spreads through the blood before clots can form [VERIFY: Quest Specimen Collection Tubes, inversion notes (quest_specimen_collection_tubes.txt) + Akron Children's, preventing hemolysis (akron_childrens_performing_venipuncture.txt) + Downstate VEN-2, step 15 note, mix right after drawing (downstate_ven2_venipuncture.txt)]. Why not the others: A shaking can break red cells; B waiting until processing lets the first tubes clot; D every additive tube needs mixing, not just the last one.
 
 <!-- TAG: d3 -->
 
-**Q76.** A patient is given a sterile cup for a clean-catch urine sample. Which instruction about handling the cup is correct?
+**Q76.** A patient is given a sterile cup for a clean-catch urine sample. Which instruction about handling the cup is commonly given?
 
 A. Open it without touching the inside of the cup or lid
 B. Rinse the inside with tap water before collecting the urine
@@ -976,7 +980,7 @@ D. It bleeds too heavily after a puncture
 
 <!-- TAG: d3 -->
 
-**Q79.** An inpatient's chemistry specimen is rejected as hemolyzed, and a new draw is needed. Whom should the phlebotomist notify?
+**Q79.** An inpatient's chemistry specimen is rejected as hemolyzed, and a new draw is needed. Under usual hospital practice, whom should the phlebotomist notify?
 
 A. The patient's family, by phone
 B. The provider's billing office staff
@@ -984,7 +988,7 @@ C. The patient's nurse, before recollecting
 D. The hospital's admitting office
 
 ### Answer key
-**Q79: C** — Correct: a rejected specimen is fixed by a new collection, and for an inpatient the patient's nurse is told so the redraw and the delayed result can be planned [VERIFY: CaroMont Specimen Collection and Preparation, error 2 (caromont_specimen_collection.txt) + MLabs Submitting a Specimen, labeling (mlabs_submitting_specimen.txt)]. Why not the others: A shares patient information with people who are not caring for the patient; B billing staff do not arrange collections or care; D admitting handles registration, not the redraw.
+**Q79: C** — Correct: a rejected specimen is fixed by a new collection, and for an inpatient the patient's nurse is told so the redraw and the delayed result can be planned [VERIFY: CaroMont Specimen Collection and Preparation, error 2, recollection after hemolysis (caromont_specimen_collection.txt); floor notified to recollect: TMH Laboratory Services Manual, swab note (tmh_lab_services_manual.txt); nurse notification: facility policy (SME row)]. Why not the others: A shares patient information with people who are not caring for the patient; B billing staff do not arrange collections or care; D admitting handles registration, not the redraw.
 
 <!-- FACT-CHECK: for an inpatient recollection the patient's nurse is notified | Ch8 Recollection teaching; facility policy; SME -->
 
@@ -1002,15 +1006,15 @@ D. Clean the hands later, once the next patient is reached
 
 <!-- TAG: d1 -->
 
-**Q81.** A urine pregnancy cassette's instructions say to read it at 3 minutes. A busy phlebotomist reads it 20 minutes later and sees a faint line. How should this reading be treated?
+**Q81.** A clinic manager finds glucose meter test strips online at half the usual price. The listing shows that they are not authorized for sale in the United States. Which statement about using them for patient testing is accurate?
 
-A. As a valid positive, since a line appeared
-B. As unreliable, since it was read too late
-C. As a valid negative, since the line is faint
-D. As valid, since a control passed last week
+A. They may be used if they fit the clinic's meter
+B. They should not be used, since FDA warns against such strips
+C. They should not be used, since every online strip is a fake copy
+D. They may be used once a single control passes
 
 ### Answer key
-**Q81: B** — Correct: a test read after the time in its instructions can show over-developed color, a false positive, or a faded line, a false negative, so the late reading cannot be trusted [VERIFY: CDC Ready? Set? Test! 2024, Performing the Test (cdc_ready_set_test_2024.txt)]. Why not the others: A treats a line that may have formed only because of the delay as a true result; C calls a test negative when a line, faint or not, did appear; D a past control run does not fix a reading taken at the wrong time.
+**Q81: B** — Correct: FDA guidance is to use only new, unused strips that are cleared for sale in this country, and it has warned about the risks of strips that are not [VERIFY: FDA, Blood Glucose Monitoring Devices (fda_blood_glucose_monitoring_devices.txt)]. Why not the others: A fitting the meter says nothing about whether the strips give accurate results; C the problem is the strips' authorization status, not that every online seller is a fraud; D one passing control does not make unauthorized strips acceptable.
 
 <!-- TAG: d4 -->
 
@@ -1048,31 +1052,31 @@ C. The time the patient last ate a full meal that day
 D. The time the morning collection round reaches the unit
 
 ### Answer key
-**Q84: A** — Correct: a peak is drawn at a set time after a dose, and that delay depends on the drug and on how it was given, so the draw follows the timing on the order [VERIFY: University of Iowa Pathology Handbook, Tobramycin drug level (uiowa_tobramycin_peak_trough.txt) + SUNY Downstate Policy VEN-1 (downstate_venipuncture_policy.txt)]. Why not the others: B applies one delay to every drug and route, though the timing differs; C meals are a fasting issue, not what times a drug peak; D lets the routine round, not the dose, set the time of a timed draw.
+**Q84: A** — Correct: a peak is drawn at a set time after a dose, and that delay depends on the drug and on how it was given, so the draw follows the timing on the order [VERIFY: University of Iowa Pathology Handbook, Tobramycin drug level (uiowa_tobramycin_peak_trough.txt) + SUNY Downstate Policy VEN-1 (downstate_venipuncture_policy.txt) + MedlinePlus, Therapeutic Drug Monitoring (medlineplus_therapeutic_drug_monitoring.txt)]. Why not the others: B applies one delay to every drug and route, though the timing differs; C meals are a fasting issue, not what times a drug peak; D lets the routine round, not the dose, set the time of a timed draw.
 
 <!-- TAG: d2 -->
 
-**Q85.** A phlebotomist has finished a draw in the room of a patient on Contact Precautions. When should the gown and gloves come off?
+**Q85.** A phlebotomist who has been fit-tested puts on an N95 respirator outside an airborne infection isolation room. Under CDC's donning sequence, what comes next, before the eye protection goes on?
 
-A. After walking to the nurses' station
-B. Before stepping out of the patient's room
-C. After the specimens reach the laboratory
-D. Before the next patient's identity is checked
+A. A new fit test through the employer's program
+B. A fit check of how the respirator seals
+C. A surgical mask worn over the respirator
+D. A second respirator kept for the trip out
 
 ### Answer key
-**Q85: B** — Correct: under Contact Precautions the gown and gloves go on at entry and are taken off before leaving the room [VERIFY: CDC Transmission-Based Precautions, Contact (cdc_transmission_based_precautions.txt)]. Why not the others: A carries contaminated PPE through the hallway; C wears it all the way to the laboratory; D wears the same PPE out of the room and up to another patient.
+**Q85: B** — Correct: in CDC's donning steps the respirator is secured, the nose strip is shaped, and the respirator gets a fit check before goggles or a face shield go on [VERIFY: CDC Sequence for Putting On PPE, step 2 (cdc_ppe_sequence.txt)]. Why not the others: A a fit test is arranged by the employer ahead of time, not repeated each time the respirator is put on; C adds a mask the sequence does not call for; D the respirator is removed after leaving the room, not swapped for a second one.
 
 <!-- TAG: d1 -->
 
-**Q86.** A 3-year-old needs a few drops of blood by skin puncture for a point-of-care hemoglobin. Which site is usually used?
+**Q86.** A phlebotomist has chosen and cleaned a finger-stick site, and the site is clean and dry. How is the safety lancet positioned when it is triggered?
 
-A. The inner edge of the heel's bottom surface
-B. The outer edge of the big toe
-C. The palm side of the wrist
-D. The pad of the middle or ring finger
+A. Held just above the skin, not touching it
+B. Tilted at an angle, touching with one edge
+C. Drawn lightly along the skin as it fires
+D. Pressed flat and firmly against the skin
 
 ### Answer key
-**Q86: D** — Correct: the heel is the usual skin-puncture site for infants up to about 6 months, and a finger is used for older children and adults [VERIFY: WHO 2010, Table 7.1 (who_drawing_blood_2010.txt) + WV Office of Laboratory Services, Newborn Screening, 2.1.1.3 and 2.1.2.3 (wv_ols_newborn_specimen_collection.txt)]. Why not the others: A is the infant site, and a walking child's heel is the wrong choice; B the toe is not a skin-puncture site; C the palm side of the wrist is a no-draw zone because nerves lie close to the surface.
+**Q86: D** — Correct: the lancet is held on the site with firm pressure and triggered in one continuous, deliberate motion [VERIFY: Nationwide Children's, finger puncture B.1.a.iv (nationwide_childrens_blood_collection.txt) + Main Line Health Laboratories, Performing the Puncture (mainline_micro_blood_collection.txt)]. Why not the others: A lets the blade fall short of the depth the device is made for; B gives an uneven, shallow cut; C makes a scrape instead of one clean puncture.
 
 <!-- TAG: d3 -->
 
@@ -1081,10 +1085,10 @@ D. The pad of the middle or ring finger
 A. Give a second glucose drink and restart the clock
 B. Draw the 2-hour sample on schedule and tell no one about it
 C. Offer crackers and continue the test as planned
-D. Report it to the provider, who decides how to proceed
+D. Report it to the provider at once
 
 ### Answer key
-**Q87: D** — Correct: reactions after the glucose drink are reported at once; one reference laboratory treats vomiting as a reason to cancel the rest of the test, and the provider makes the call [VERIFY: Labcorp 101200, Clinical Significance (labcorp_gtt_101200.txt) + MedlinePlus, Glucose tolerance test - non-pregnant (medlineplus_glucose_tolerance.txt)]. Why not the others: A starts a new test without an order; B produces a result the vomiting has made unreliable and hides it from the provider; C food breaks the test's rule that the patient eats nothing between draws.
+**Q87: D** — Correct: vomiting after the glucose drink is reported to the provider at once, since the provider decides what happens next; one reference laboratory says vomiting likely means canceling the rest of that day's test [VERIFY: Labcorp 101200, Clinical Significance (labcorp_gtt_101200.txt) + MedlinePlus, Glucose tolerance test - non-pregnant (medlineplus_glucose_tolerance.txt)]. Why not the others: A starts a new test without an order; B produces a result the vomiting has made unreliable and hides it from the provider; C food breaks the test's rule that the patient eats nothing between draws.
 
 <!-- TAG: d4 -->
 
@@ -1120,7 +1124,7 @@ C. Squeeze the finger hard to speed the drops
 D. Let the drops run down the finger into it
 
 ### Answer key
-**Q90: A** — Correct: the container is touched to the drop rather than scraped along the skin, while gentle pressure is released and reapplied so the vessels refill [VERIFY: Nationwide Children's, finger puncture B.1 (nationwide_childrens_blood_collection.txt) + Main Line Health Laboratories, Micro Blood Collection (mainline_micro_blood_collection.txt)]. Why not the others: B scraping can damage cells and pick up skin debris; C hard squeezing dilutes the blood with tissue fluid and can cause hemolysis; D blood running over the skin gathers contamination and is lost.
+**Q90: A** — Correct: the container is touched to the drop rather than scraped along the skin, while gentle pressure is released and reapplied so the vessels refill [VERIFY: Nationwide Children's, finger puncture B.1 (nationwide_childrens_blood_collection.txt) + UF Health Pathology Laboratories, capillary puncture, finger stick step 5 (uf_health_capillary_puncture_procedure.txt) + Main Line Health Laboratories, Micro Blood Collection (mainline_micro_blood_collection.txt)]. Why not the others: B scraping can damage cells and pick up skin debris; C hard squeezing dilutes the blood with tissue fluid and can cause hemolysis; D blood running over the skin gathers contamination and is lost.
 
 <!-- TAG: d3 -->
 
@@ -1136,7 +1140,7 @@ D. "Latex makes my skin break out."
 
 <!-- TAG: d2 -->
 
-**Q92.** A courier arrives at the hospital laboratory with a bag of specimens from an outpatient clinic. Where are the specimens received before any testing begins?
+**Q92.** A courier arrives at the hospital laboratory with a bag of specimens from an outpatient clinic. Where are the specimens usually received before any testing begins?
 
 A. At the bench of the department that runs the test
 B. At the laboratory's accessioning area
@@ -1144,13 +1148,13 @@ C. At the nurses' station on the nearest floor
 D. At the hospital's main admitting desk
 
 ### Answer key
-**Q92: B** — Correct: specimens are delivered to the laboratory's accessioning area, where they are received and logged before testing [VERIFY: TMH Laboratory Services Manual, delivery to accessioning (tmh_lab_services_manual.txt)]. Why not the others: A skips the receiving step that enters the specimen in the system; C a nursing unit does not receive outside specimens for the laboratory; D admitting registers patients, not specimens.
+**Q92: B** — Correct: in a typical hospital laboratory, specimens are delivered to the laboratory's accessioning area, where they are received and logged before testing [VERIFY: TMH Laboratory Services Manual, delivery to accessioning (tmh_lab_services_manual.txt) + Downstate VEN-2, steps 25-26, Laboratory Central Receiving (downstate_ven2_venipuncture.txt)]. Why not the others: A skips the receiving step that enters the specimen in the system; C a nursing unit does not receive outside specimens for the laboratory; D admitting registers patients, not specimens.
 
 <!-- FACT-CHECK: specimens are received at the laboratory's accessioning area before testing | TMH Lab Services Manual (single source); SME -->
 
 <!-- TAG: d5 -->
 
-**Q93.** A patient doing a 24-hour urine collection started at 7:00 a.m. on Monday. What should the patient do at 7:00 a.m. on Tuesday?
+**Q93.** A patient doing a 24-hour urine collection started at 7:00 a.m. on Monday. What is the patient usually told to do at 7:00 a.m. on Tuesday?
 
 A. Urinate one last time into the container
 B. Urinate into the toilet and discard it
@@ -1208,19 +1212,19 @@ C. The green heparin container, then the serum one
 D. Both at once, from alternating drops of blood
 
 ### Answer key
-**Q97: C** — Correct: in the capillary order of draw, additive containers such as heparin come before serum containers, which are meant to clot and go last [VERIFY: Main Line Health Laboratories, Heel-Stick order of collection (mainline_micro_blood_collection.txt) + Nationwide Children's, B.1.h order of collection (nationwide_childrens_blood_collection.txt)]. Why not the others: A puts the serum container first, though it belongs at the end; B the order still applies when no EDTA is drawn; D alternating gives neither container a steady fill and delays the additive.
+**Q97: C** — Correct: in the capillary order of draw, additive containers such as heparin come before serum containers, which are meant to clot and go last; the capillary order differs from the venous tube order [VERIFY: Main Line Health Laboratories, Heel-Stick order of collection (mainline_micro_blood_collection.txt) + Nationwide Children's, B.1.h order of collection (nationwide_childrens_blood_collection.txt)]. Why not the others: A puts the serum container first, though it belongs at the end; B the order still applies when no EDTA is drawn; D alternating gives neither container a steady fill and delays the additive.
 
 <!-- TAG: d3 -->
 
-**Q98.** A newly hired phlebotomist asks whom to call when a point-of-care result is on the critical list. Where is the answer found?
+**Q98.** A laboratory receives a new supply of Category B shipping boxes from a packaging supplier. How should staff fill and close each box?
 
-A. In a national list that every laboratory shares
-B. In the package insert that is supplied with the test kit
-C. In the patient's insurance plan documents
-D. In the hospital's written critical-results procedure
+A. As the receiving laboratory's courier sheet describes
+B. With extra tape added along every seam
+C. As the facility mailroom's packing guide describes
+D. As the packaging maker's instructions direct
 
 ### Answer key
-**Q98: D** — Correct: under The Joint Commission's National Performance Goals (2026), the hospital's written procedure for critical results states what counts as critical and who reports to whom [VERIFY: Joint Commission 2026 Hospital NPG, NPG.01.02.01 EP 1 (joint-commission-2026-hospital-npg.txt) + CDC Ready? Set? Test! 2024, Guidelines for Critical Values (cdc_ready_set_test_2024.txt)]. Why not the others: A there is no national critical-value list; B the insert explains how to run the test, not the hospital's reporting chain; C insurance documents cover payment, not result reporting.
+**Q98: D** — Correct: under DOT's Category B rule, the packaging maker supplies instructions for filling and closing the package, and packages are filled and closed as those instructions direct [VERIFY: 49 CFR 173.199, filling and closing instructions (ecfr_49cfr173_199_category_b.txt)]. Why not the others: A a courier sheet covers pickup and delivery, not how this maker's box is closed; B extra tape is not the tested closure and can hide one done wrong; C a general packing guide was not written for this maker's packaging, so it may not match the tested closure.
 
 <!-- TAG: d5 -->
 
@@ -1236,14 +1240,14 @@ D. Labels are added in the laboratory after delivery
 
 <!-- TAG: d3 -->
 
-**Q100.** An outpatient with type 1 diabetes is very thirsty, has been urinating often and is breathing fast and deep. A coworker brings her a cup of juice. What should the phlebotomist do?
+**Q100.** After weeks of drawing blood, a phlebotomist develops an itchy rash from the gloves the clinic stocks. Under OSHA's Bloodborne Pathogens Standard, what must the employer do?
 
-A. Give the juice, since her sugar is likely low
-B. Give the juice with a chocolate bar for longer effect
-C. Hold the juice, since her signs point to high sugar
-D. Give the juice and send her home to rest
+A. Let the phlebotomist draw blood without gloves
+B. Have the phlebotomist pay for gloves of another type
+C. Provide hypoallergenic or powderless gloves
+D. Move the phlebotomist to a job with no draws
 
 ### Answer key
-**Q100: C** — Correct: thirst, frequent urination and fast, deep breathing point to high blood sugar and possible diabetic ketoacidosis, which sugar does not help; the nurse or provider is alerted at once [VERIFY: CDC Diabetic Ketoacidosis, Signs and symptoms (cdc_diabetic_ketoacidosis.txt)]. Why not the others: A mistakes signs of high sugar for low sugar; B adds more sugar to a patient whose sugar is already high; D sends home a patient who may have a life-threatening complication.
+**Q100: C** — Correct: the employer must make hypoallergenic gloves, glove liners, powderless gloves or similar alternatives readily accessible to workers who are allergic to the usual gloves, at no cost to them [VERIFY: OSHA 29 CFR 1910.1030(d)(3)(i), (iii) (osha_29cfr1910_1030.txt)]. Why not the others: A drops gloves, which the standard requires for venipuncture; B shifts to the worker a cost the employer must bear; D removes the worker when the rule calls for a different glove.
 
 <!-- TAG: d1 -->

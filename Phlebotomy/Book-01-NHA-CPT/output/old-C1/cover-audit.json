@@ -1,0 +1,245 @@
+{
+ "style": "C1. Crimson/teal photo hero: two-line title, teal band, starburst, gloved hands + tube rack",
+ "dims_in": [
+  17.7933,
+  11.25,
+  0.545
+ ],
+ "dims_ok": true,
+ "zone_violations": [],
+ "spine_ends_in": [
+  1.097,
+  1.1
+ ],
+ "fold_maxdev_from_spine_row": [
+  0,
+  1
+ ],
+ "barcode_text_hits": [],
+ "barcode_area_range": 4,
+ "contrast": [
+  [
+   "front title:1",
+   4.84
+  ],
+  [
+   "front title:2",
+   7.05
+  ],
+  [
+   "front title:band",
+   5.33
+  ],
+  [
+   "front author",
+   16.95
+  ],
+  [
+   "front subtitle:1",
+   14.99
+  ],
+  [
+   "front subtitle:1",
+   15.02
+  ],
+  [
+   "front subtitle:2",
+   11.51
+  ],
+  [
+   "front subtitle:2",
+   11.51
+  ],
+  [
+   "front badge:number",
+   5.7
+  ],
+  [
+   "front badge:practice",
+   6.03
+  ],
+  [
+   "front badge:questions",
+   6.28
+  ],
+  [
+   "eBook title:1",
+   4.84
+  ],
+  [
+   "eBook title:2",
+   7.05
+  ],
+  [
+   "eBook title:band",
+   5.25
+  ],
+  [
+   "eBook author",
+   17.11
+  ],
+  [
+   "eBook subtitle:1",
+   15.15
+  ],
+  [
+   "eBook subtitle:1",
+   15.15
+  ],
+  [
+   "eBook subtitle:2",
+   11.61
+  ],
+  [
+   "eBook subtitle:2",
+   11.62
+  ],
+  [
+   "eBook badge:number",
+   5.7
+  ],
+  [
+   "eBook badge:practice",
+   6.03
+  ],
+  [
+   "eBook badge:questions",
+   6.28
+  ],
+  [
+   "back CERTIFIED PHLEBOTOMY TECHNICIAN (C",
+   7.07
+  ],
+  [
+   "back LEARN THE DRAW.",
+   10.4
+  ],
+  [
+   "back PRACTICE THE EXAM.",
+   7.24
+  ],
+  [
+   "back Eight chapters walk you through th",
+   9.17
+  ],
+  [
+   "back from safety and patient identifica",
+   9.25
+  ],
+  [
+   "back capillary sticks, special collecti",
+   9.25
+  ],
+  [
+   "back through 8 close with practice sets",
+   9.32
+  ],
+  [
+   "back WHAT'S INSIDE",
+   7.85
+  ],
+  [
+   "back 650 practice questions, each expla",
+   9.61
+  ],
+  [
+   "back the others are not",
+   9.68
+  ],
+  [
+   "back 2 full-length practice exams of 10",
+   9.85
+  ],
+  [
+   "back A score-by-domain worksheet for ea",
+   9.93
+  ],
+  [
+   "back Full-color figures, including the ",
+   10.08
+  ],
+  [
+   "back needle gauges",
+   10.08
+  ],
+  [
+   "back A tube and order-of-draw quick ref",
+   10.23
+  ],
+  [
+   "back Every question is printed in the b",
+   12.59
+  ],
+  [
+   "back disclaimer",
+   8.31
+  ],
+  [
+   "back disclaimer",
+   8.31
+  ],
+  [
+   "back disclaimer",
+   8.36
+  ],
+  [
+   "back disclaimer",
+   8.37
+  ],
+  [
+   "back disclaimer",
+   8.43
+  ],
+  [
+   "spine title vs sp_top",
+   10.05
+  ],
+  [
+   "spine title vs sp_bot",
+   13.33
+  ],
+  [
+   "spine author vs sp_top",
+   6.89
+  ],
+  [
+   "spine author vs sp_bot",
+   9.14
+  ]
+ ],
+ "min_contrast": 4.84,
+ "min_contrast_at": "front title:1",
+ "trademark_verbatim": true,
+ "teas_palette_px": {
+  "teas_teal": 0,
+  "teas_teal_top": 0,
+  "teas_orange": 0,
+  "teas_gold": 0
+ },
+ "teas_px_inside_licensed_art": {
+  "teas_teal": 0,
+  "teas_teal_top": 0,
+  "teas_orange": 0,
+  "teas_gold": 77
+ },
+ "teas_guard_nudged_px": [
+  648,
+  1021
+ ],
+ "spelling_unknown": [
+  "CPT",
+  "Healthcareer",
+  "NHA",
+  "PHLEBOTOMY",
+  "Phlebotomy"
+ ],
+ "spelling_unknown_extra": [
+  "CPT",
+  "NHA",
+  "PHLEBOTOMY",
+  "Phlebotomy"
+ ],
+ "placeholder_hits": [],
+ "pagecount": "OK (242)",
+ "AUDIT": "ALL PASS"
+}

@@ -20,12 +20,12 @@ Most of your shifts will be routine venipunctures, but some orders change the ru
 
 ### Why the procedure is so strict
 
-A blood culture looks for bacteria or fungi living in the bloodstream, usually in a patient the provider suspects of sepsis. The blood goes into bottles of nutrient broth that are watched for growth. [VERIFY: MedlinePlus, Blood culture (medlineplus_blood_culture.txt)] Because the broth will grow skin bacteria just as readily as the organism causing the infection, a careless prep produces a falsely positive culture. Everything below is designed to keep outside organisms out of the bottle. [VERIFY: MedlinePlus, Blood culture + WHO 2010, Best practice in disinfection (who_drawing_blood_2010.txt)]
+A blood culture looks for bacteria or fungi living in the bloodstream, usually in a patient the provider suspects of sepsis. The blood goes into bottles of nutrient broth that are watched for growth. [VERIFY: MedlinePlus, Blood culture (medlineplus_blood_culture.txt) + Brant, Blood Culture, media and growth sensor (brant_blood_culture.txt)] Because the broth will grow skin bacteria just as readily as the organism causing the infection, a careless prep produces a falsely positive culture. Everything below is designed to keep outside organisms out of the bottle. [VERIFY: MedlinePlus, Blood culture + WHO 2010, Best practice in disinfection (who_drawing_blood_2010.txt)]
 
 ### Sets, sites and timing
 
 - A **set** is two bottles from one venipuncture: an **aerobic** bottle, which grows organisms that use oxygen, and an **anaerobic** bottle, which grows organisms that live without it. Some laboratories use a single aerobic bottle for a second set. [VERIFY: Akron Children's, Blood Culture (akron_childrens_blood_culture.txt) + Brant Community Healthcare, Blood Culture (brant_blood_culture.txt)]
-- Providers commonly order two sets, and each set comes from **its own venipuncture site**. A single set is hard to interpret, because one contaminated bottle cannot be told apart from a true infection. [VERIFY: Akron Children's, Blood Culture + Brant, Blood Culture]
+- Providers commonly order two sets, and each set comes from **its own venipuncture site**. A single set is hard to interpret, and skin bacteria that get into a bottle can make a culture look positive when there is no true infection. [VERIFY: Akron Children's, Blood Culture + Brant, Blood Culture, Lab Process Notes + MedlinePlus, Blood culture, abnormal results]
 - Some protocols space the sets in time (one Ontario laboratory asks for about 30 minutes between them), so read the order for timing. [VERIFY: Brant, Blood Culture]
 - Cultures are wanted before the first dose of antibiotics. If the antibiotic is already running, collect as ordered and tell the nurse; the provider decides how to proceed. [VERIFY: Akron Children's, Blood Culture + Brant, Blood Culture]
 <!-- FACT-CHECK: "collect as ordered and tell the nurse" when antibiotics have started is a workflow line with no fetched source; the before-antibiotics timing itself has two sources (Akron, Brant) | SME -->
@@ -45,15 +45,15 @@ Follow these steps in order. Your facility's procedure, and the instructions for
 
 ### Filling the bottles
 
-For adults, the U.S. laboratory sheets fetched for this book and one Ontario hospital agree on **8 to 10 mL of blood in each adult bottle**, and they warn against going over 10 mL. [VERIFY: ACL Blood Culture Preparation 2023 + Brant, Blood Culture + Akron Children's, Blood Culture] Volume matters in both directions. Too little blood lowers the chance that the organism is detected and can delay a positive result; too much can also distort the result. [VERIFY: Akron Children's, Blood Culture + ACL Blood Culture Preparation 2023] Children's bottles take less blood, and the volume is set by the child's weight on the facility's chart. [VERIFY: Akron Children's, Blood Culture + Brant, Blood Culture]
+For adults, a U.S. reference laboratory's collection sheet and one Ontario hospital both give **8 to 10 mL of blood in each adult bottle**, and they and a U.S. children's hospital warn against going over 10 mL. [VERIFY: ACL Blood Culture Preparation 2023 + Brant, Blood Culture + Akron Children's, Blood Culture] Volume matters in both directions. Too little blood lowers the chance that the organism is detected and can delay a positive result; too much can also distort the result. [VERIFY: Akron Children's, Blood Culture + ACL Blood Culture Preparation 2023] Children's bottles take less blood, and the volume is set by the child's weight on the facility's chart. [VERIFY: Akron Children's, Blood Culture + Brant, Blood Culture]
 
-Culture bottles pull hard. When you fill them from a syringe, control the plunger so the bottle does not draw in more than the marked amount. [VERIFY: Akron Children's, Blood Culture + Brant, Blood Culture] Mix the bottles gently as the bottle maker directs. [VERIFY: figures/SOURCES.md, culture-bottle mixing row (single source for a count, so no number is printed)]
+Culture bottles pull hard. When you fill them from a syringe, control the plunger so the bottle does not draw in more than the marked amount. [VERIFY: Akron Children's, Blood Culture + Brant, Blood Culture] Mix the bottles gently as the bottle maker directs. [VERIFY: Brant, Blood Culture, gently mix bottles (brant_blood_culture.txt) + SME-PUNCHLIST row 3 (a mixing count has a single source, so no number is printed)]
 
 ### Which bottle first
 
 In the sequence commonly published by U.S. clinical laboratories, culture bottles come before every other tube (Chapter 5); one Ontario hospital fills the other tubes first when a tube holder is used, so follow your facility's procedure. [VERIFY: VCU Order of Draw 2025 (vcu_order_of_draw_rev2_2025.txt) + MLabs Order of Draw (umich_mlabs_order_of_draw.txt) + figures/SOURCES.md conflict C5 (Brant, Blood Culture)] Which of the two culture bottles comes first depends on how the blood is collected (Figure F14).
 
-- **Winged set or tube holder:** the aerobic bottle goes first. [VERIFY: Brant, Blood Culture + ACL Blood Culture Preparation 2023, Collection] One hospital's procedure gives the reason: with a winged set, the first bottle receives the air sitting in the tubing, and that oxygen does no harm in the aerobic bottle. [VERIFY: Brant, Blood Culture (single source; also printed in F14)]
+- **Winged set or tube holder:** the aerobic bottle goes first. [VERIFY: Brant, Blood Culture + ACL Blood Culture Preparation 2023, Collection] One hospital's procedure gives the reason: with a winged set, the first bottle receives the air sitting in the tubing, and that oxygen does no harm in the aerobic bottle. [VERIFY: Brant, Blood Culture + RUH Bath blood cultures (ruh_bath_blood_cultures.txt) + bottle maker's syringe poster 2026 (bottle_maker_syringe_poster_2026.txt); also printed in F14]
 - **Needle and syringe:** published procedures disagree. A U.S. children's hospital and the bottle maker's poster inject the anaerobic bottle first, and give the blood to the aerobic bottle when there is only enough for one; an Ontario hospital fills the aerobic bottle first with every method. [VERIFY: figures/SOURCES.md conflict C4 (Akron Children's, Blood Culture; bottle maker's poster; Brant, Blood Culture)] Follow your facility's procedure.
 
 ![Figure F14. Blood-culture bottle order with a winged set or tube holder, and with a needle and syringe](../figures/src/f14-blood-culture-bottles.svg "Figure F14"){width=6.5in}
@@ -85,16 +85,16 @@ The 80 mL per kilogram figure and the 2.5 percent limit are inputs for practice.
 
 ### Working with children
 
-A young child has to stay still for the needle, so plan for a second pair of hands: another staff member, or a parent who would like to help and has been shown how to hold the arm. A parent who would rather not hold the child is not asked to. Identification still uses two identifiers; when the child is too young to answer, the parent or guardian states the name for you to match against the ID band and requisition (Chapter 4). [VERIFY: WHO 2010, 6.2.1 and 6.2.2 (who_drawing_blood_2010.txt)] Equipment sized for small veins matters: a winged set with a 23-gauge needle, and a small, low-vacuum tube or a small syringe so the vein does not collapse. [VERIFY: WHO 2010, 6.2.2 + figures/SOURCES.md, F13 gauge-use row] Heel and finger punctures for infants and small children are covered in Chapter 6.
+A young child has to stay still for the needle, so plan for a second pair of hands: another staff member, or a parent who would like to help and has been shown how to hold the arm. A parent who would rather not hold the child is not asked to. Identification still uses two identifiers; when the child is too young to answer, the parent or guardian states the name for you to match against the ID band and requisition (Chapter 4). [VERIFY: WHO 2010, 6.2.1 and 6.2.2 (who_drawing_blood_2010.txt)] Equipment sized for small veins matters: a winged set with a 23-gauge needle, and a small, low-vacuum tube or a small syringe so the vein does not collapse. [VERIFY: WHO 2010, 6.2.2 + figures/SOURCES.md, F8 gauge-use row] Heel and finger punctures for infants and small children are covered in Chapter 6.
 
 ### Older adults
 
-Aging skin is thin and the veins under it are often fragile and easy to roll, and hematoma formation is a recognized problem in older patients. [VERIFY: Utah WebPath Phlebotomy Tutorial, Complications (utah_webpath_phlebotomy_tutorial.txt)] The same small-vein choices help here: a 23-gauge winged set, a smaller tube, a light tourniquet and firm pressure afterward. [VERIFY: figures/SOURCES.md, F13 gauge-use row (WHO 2010, Table 3.1)] Allow extra time, speak clearly, and confirm identity with two identifiers as you would for anyone else.
+Older adults bruise easily and often have small veins, and hematoma formation is a recognized problem in older patients. [VERIFY: Utah WebPath Phlebotomy Tutorial, Problems other than an incomplete collection (utah_webpath_phlebotomy_tutorial.txt) + MedlinePlus, Bleeding into the skin, aging skin (medlineplus_bleeding_into_skin.txt) + WHO 2010, Table 3.1, elderly with small veins (who_drawing_blood_2010.txt)] The same small-vein choices help here: a 23-gauge winged set, a smaller tube, a light tourniquet and firm pressure afterward. [VERIFY: figures/SOURCES.md, F8 gauge-use row (WHO 2010, Table 3.1)] Allow extra time, speak clearly, and confirm identity with two identifiers as you would for anyone else.
 <!-- FACT-CHECK: "light tourniquet" and "firm pressure afterward" for older adults | general technique, no single fetched source; SME -->
 
 ## Drawing from a vascular line
 
-Patients in hospitals often have an IV catheter, a central line or an implanted port. A draw through one of these spares the patient a needlestick but brings its own risks, including infection of a central line, so hospitals write specific policies for it. [VERIFY: Utah WebPath Phlebotomy Tutorial, Cannula/fistula/heparin lock + Akron Children's, Blood Culture, Line Draw Collection] In many facilities a nurse or other specially trained staff member accesses the line, and the phlebotomist assists. [VERIFY: Brant, Blood Culture, Intravascular Catheters]
+Patients in hospitals often have an IV catheter, a central line or an implanted port. A draw through one of these spares the patient a needlestick but brings its own risks, including infection of a central line, so hospitals write specific policies for it. [VERIFY: Utah WebPath Phlebotomy Tutorial, Cannula/fistula/heparin lock + Akron Children's, Blood Culture, Line Draw Collection] Who may access a line is set by facility policy, and some line-draw procedures use two people: one draws from and flushes the line, and the other transfers the blood into the containers. [VERIFY: Akron Children's, Blood Culture, Line Draw Collection, two-person note (akron_childrens_blood_culture.txt) + Utah WebPath Phlebotomy Tutorial, Cannula/fistula/heparin lock]
 <!-- FACT-CHECK: who may access central lines (nurse or specially trained staff; phlebotomist assists) is facility policy; no free source states the phlebotomist's role directly | SME -->
 
 What assisting usually means:
@@ -136,7 +136,7 @@ Donor collection is regulated by the FDA. Before collecting, the blood center co
 
 A few details round out the table. A physician may approve a donor whose blood pressure or pulse falls outside the limits, and the rule allows female donors between 12.0 and 12.5 g/dL only when the center has taken extra steps. A donor giving blood for their own later use (autologous) has a lower floor of 11.0 g/dL or 33%. [VERIFY: FDA 21 CFR 630.10(f)(2)-(4)] The hemoglobin screen may use a fingerstick or a venous sample, but never blood from the earlobe. [VERIFY: FDA 21 CFR 630.10(f)(3)] A whole blood donor may give no more than once in 8 weeks (8 x 7 = 56 days, the interval the Red Cross publishes). [VERIFY: FDA 21 CFR 630.15(a)(1)(i) (ecfr_21cfr630_15.txt) + American Red Cross, Eligibility Requirements]
 
-The collection uses a larger needle than a routine draw, typically 16 to 18 gauge (Figure F13), and a one-step chlorhexidine-in-alcohol prep held for 30 seconds and left to dry for another 30. [VERIFY: figures/SOURCES.md, F13 gauge-use row + WHO 2010, 4.1 (who_drawing_blood_2010.txt)] A donor who turns pale or sweaty, or says they feel faint, may be about to pass out, so keep watching the donor's face as well as the bag, and check the site for swelling. [VERIFY: WHO 2010, chapter 4, Step 5 (monitor the donor)]
+The collection uses a larger needle than a routine draw, typically 16 to 18 gauge (Figure F8), and a one-step chlorhexidine-in-alcohol prep held for 30 seconds and left to dry for another 30. [VERIFY: figures/SOURCES.md, F8 gauge-use row + WHO 2010, 4.2.1 Steps 3-4 (who_drawing_blood_2010.txt)] A donor who turns pale or sweaty, or says they feel faint, may be about to pass out, so keep watching the donor's face as well as the bag, and check the site for swelling. [VERIFY: WHO 2010, chapter 4, Step 5 (monitor the donor)]
 
 ## Swab collections
 
@@ -166,7 +166,7 @@ The nasopharynx is the space at the top of the throat behind the nose. CDC limit
 
 ### Wound swab
 
-A swab of the surface of a wound mostly picks up whatever is colonizing the surface. One state health department's procedure, which uses the Levine technique, works like this: [VERIFY: PA DOH, How to Collect a Wound Culture v3 (pa_doh_wound_culture.txt)]
+A wound culture is taken from clean wound tissue, not from the debris on top of it. One state health department's procedure, which uses the Levine technique, works like this: [VERIFY: PA DOH, How to Collect a Wound Culture v3 (pa_doh_wound_culture.txt)]
 
 1. Remove the dressing, change gloves, and rinse the wound with sterile normal saline.
 2. Moisten the sterile swab with saline.
@@ -220,7 +220,7 @@ An OGTT shows how the body handles a measured load of sugar. It is used to detec
 Between draws the patient stays seated at the testing site and eats nothing. [VERIFY: Labcorp 101200, Collection + MedlinePlus, Glucose tolerance test - non-pregnant] Label every tube with its interval (fasting, 2-hour) as well as the patient's identifiers; Labcorp accepts gel-barrier tubes or gray fluoride tubes for this test. [VERIFY: Labcorp 101200, Collection and Container] Laboratories differ on whether the clock starts with the first sip or the last, so use your facility's rule and record the actual times.
 <!-- FACT-CHECK: start of timing (first sip vs end of drink) differs between laboratory catalogs (search 2026-10-08); the book states no rule | SME -->
 
-Some patients feel nauseated, sweaty or light-headed after the drink. [VERIFY: MedlinePlus, Glucose tolerance test - non-pregnant] Report it at once. If the patient vomits, Labcorp's instructions treat that as a reason to cancel the rest of the test, and the provider makes the call. [VERIFY: Labcorp 101200, Clinical Significance]
+Some patients feel nauseated, sweaty or light-headed after the drink. [VERIFY: MedlinePlus, Glucose tolerance test - non-pregnant] Report it at once. If the patient vomits, Labcorp's instructions treat that as a reason to cancel the rest of the test, and the provider makes the call. [VERIFY: Labcorp 101200, Use]
 
 ### Testing in pregnancy
 
@@ -239,7 +239,7 @@ A blood alcohol (ethanol) level may be ordered for patient care, for example in 
 - **Fill the tube completely and keep it stoppered.** One children's hospital laboratory asks for this so the sample has as little contact with air as possible; follow your facility's instructions. [VERIFY: Children's Minnesota, Alcohol, Ethyl, Container and Collection]
 <!-- FACT-CHECK: antiseptic conflict -- Children's Minnesota says to use povidone-iodine preps but also lists a povidone-iodine brand as not allowed; Henry Ford names 2% tincture of iodine, an alcohol-based tincture, for ethanol testing. The book prints only the hedge (use what the facility or kit specifies) | SME -->
 
-A **legal** blood alcohol collection adds forensic steps. In one city's procedure, the crime laboratory expects gray-top sodium fluoride and potassium oxalate tubes, the draw is witnessed by an officer, the collector writes initials and the collection time on each label, and the tubes are sealed with evidence tape initialed across the seal. [VERIFY: San Diego Police Department Crime Laboratory, Alcohol Manual 2025, 3.4-3.5 (sdpd_crime_lab_alcohol_manual_2025.txt) + figures/SOURCES.md, F2 tests-per-tube row] From that point the specimen travels under a chain of custody.
+A **legal** blood alcohol collection adds forensic steps. In one city's procedure, the crime laboratory expects gray-top sodium fluoride and potassium oxalate tubes, the draw is witnessed by an officer, the collector writes initials and the collection time on each label, and the tubes are sealed with evidence tape initialed across the seal. [VERIFY: San Diego Police Department Crime Laboratory, Alcohol Manual 2025, 3.4-3.5 (sdpd_crime_lab_alcohol_manual_2025.txt) + figures/SOURCES.md, F9 tests-per-tube row] From that point the specimen travels under a chain of custody.
 
 ## Drug screens and chain of custody
 
@@ -285,7 +285,7 @@ C. Draw the second set only if the first set underfills
 D. Draw one set by venipuncture and one by fingerstick
 
 ### Answer key
-**Q2: B** — Correct: each set of two bottles comes from its own venipuncture site, so that a contaminant in one set can be told apart from a true infection found in both [VERIFY: Akron Children's, Blood Culture + Brant, Blood Culture]. Why not the others: A puts every bottle on one puncture, which defeats the comparison between sites; C makes the second set depend on fill volume, but both sets are part of the order; D uses a skin puncture, which cannot deliver the 8 to 10 mL each adult bottle needs.
+**Q2: B** — Correct: each set of two bottles comes from its own venipuncture site, and a single set is hard to interpret [VERIFY: Akron Children's, Blood Culture + Brant, Blood Culture]. Why not the others: A puts every bottle on one puncture, which defeats the comparison between sites; C makes the second set depend on fill volume, but both sets are part of the order; D uses a skin puncture, which cannot deliver the 8 to 10 mL each adult bottle needs.
 
 <!-- TAG: d4 -->
 
@@ -459,7 +459,7 @@ C. Preparing labeled tubes and filling them in order
 D. Stopping the infusion and clamping the line
 
 ### Answer key
-**Q16: C** — Correct: in an assisted line draw, the phlebotomist has the right tubes ready and labeled and fills them in the order of draw through a transfer device [VERIFY: Utah WebPath Phlebotomy Tutorial, Lines + Brant, Blood Culture, Intravascular Catheters]. Why not the others: A is part of handling the line itself, which the facility's line policy assigns to the nurse or other trained staff who access it [VERIFY: Akron Children's, Blood Culture, Line Draw Collection, steps 5-6]; B is the line policy's decision, carried out by the person accessing the line; D interrupts the infusion, also a step for the staff who manage the line [VERIFY: Akron Children's, Blood Culture, Line Draw Collection].
+**Q16: C** — Correct: in an assisted line draw, the phlebotomist has the right tubes ready and labeled and fills them in the order of draw through a transfer device [VERIFY: Akron Children's, Blood Culture, Line Draw Collection, two-person note + Utah WebPath Phlebotomy Tutorial, Lines]. Why not the others: A is part of handling the line itself, which the facility's line policy assigns to the nurse or other trained staff who access it [VERIFY: Akron Children's, Blood Culture, Line Draw Collection, steps 5-6]; B is the line policy's decision, carried out by the person accessing the line; D interrupts the infusion, also a step for the staff who manage the line [VERIFY: Akron Children's, Blood Culture, Line Draw Collection].
 
 <!-- FACT-CHECK: the division of tasks between nurse and phlebotomist in an assisted line draw is facility policy | SME -->
 
@@ -873,7 +873,7 @@ C. 60 mL
 D. 75 mL
 
 ### Answer key
-**Q49: A** — Correct: 30 + 15 = 45 mL, the minimum volume the rule requires the donor to provide [VERIFY: DOT 49 CFR 40.61(d), 40.65(a) and 40.71(b)]. Why not the others: B adds 5 mL that the rule does not require; C doubles bottle A's volume (30 x 2 = 60) instead of adding bottle B's; D adds bottle A's 30 mL a second time (45 + 30 = 75).
+**Q49: A** — Correct: 30 + 15 = 45 mL, the minimum volume the rule requires the donor to provide [VERIFY: DOT 49 CFR 40.63(d), 40.65(a) and 40.71(b)]. Why not the others: B adds 5 mL that the rule does not require; C doubles bottle A's volume (30 x 2 = 60) instead of adding bottle B's; D adds bottle A's 30 mL a second time (45 + 30 = 75).
 
 <!-- TAG: d4 -->
 

@@ -1,0 +1,143 @@
+{
+ "dims_in": [
+  18.15,
+  11.25,
+  0.9008
+ ],
+ "dims_ok": true,
+ "zone_violations": [],
+ "spine_ends_in": [
+  0.793,
+  0.8
+ ],
+ "fold_nearwhite_px": [
+  0,
+  0
+ ],
+ "fold_maxdev_from_spine": [
+  0,
+  0
+ ],
+ "barcode_text_hits": [],
+ "barcode_area_min_lum": 243,
+ "contrast": [
+  [
+   "front title:1",
+   13.74
+  ],
+  [
+   "front title:2",
+   13.62
+  ],
+  [
+   "front subtitle:1",
+   7.45
+  ],
+  [
+   "front subtitle:2",
+   8.72
+  ],
+  [
+   "front subtitle:2",
+   8.64
+  ],
+  [
+   "front author",
+   13.03
+  ],
+  [
+   "eBook title:1",
+   13.74
+  ],
+  [
+   "eBook title:2",
+   13.74
+  ],
+  [
+   "eBook subtitle:1",
+   7.45
+  ],
+  [
+   "eBook subtitle:2",
+   8.72
+  ],
+  [
+   "eBook subtitle:2",
+   8.72
+  ],
+  [
+   "eBook author",
+   13.03
+  ],
+  [
+   "back PLACEHOLDER KICKER (Task 23)",
+   7.51
+  ],
+  [
+   "back PLACEHOLDER HEADLINE",
+   13.74
+  ],
+  [
+   "back (TASK 23)",
+   7.51
+  ],
+  [
+   "back PLACEHOLDER back-cover body copy, ",
+   8.72
+  ],
+  [
+   "back WHAT'S INSIDE",
+   13.5
+  ],
+  [
+   "back PLACEHOLDER bullet 1 (Task 23): ea",
+   8.64
+  ],
+  [
+   "back PLACEHOLDER bullet 2 (Task 23)",
+   8.57
+  ],
+  [
+   "back PLACEHOLDER audience line (Task 23",
+   13.38
+  ],
+  [
+   "back disclaimer",
+   6.29
+  ],
+  [
+   "back disclaimer",
+   6.29
+  ],
+  [
+   "back disclaimer",
+   6.29
+  ],
+  [
+   "back disclaimer",
+   6.24
+  ],
+  [
+   "spine title",
+   14.1
+  ],
+  [
+   "spine author",
+   8.81
+  ]
+ ],
+ "min_contrast": 6.24,
+ "trademark_verbatim": true,
+ "sibling_palette_px": {},
+ "value_contrast": {
+  "panel vs field": 14.86,
+  "ribbon vs field": 2.83,
+  "ribbon vs panel": 3.51,
+  "ribbon_light vs panel": 6.2
+ },
+ "spelling_unknown": [
+  "FINRA",
+  "MAYFIELD",
+  "SIE"
+ ]
+}

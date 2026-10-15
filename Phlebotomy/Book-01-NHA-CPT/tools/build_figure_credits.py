@@ -57,11 +57,14 @@ def figures_in_book_order() -> list[tuple[str, str]]:
                 alt, src, title, img = m.group(1), m.group(2), m.group(3), m.group(4)
                 path = src or img
                 name = Path(path).name
-                if alt and re.match(r"Figure \d+\.\d+\.", alt):
+                if alt and re.match(r"Figure (?:F\d+|\d+\.\d+)\.", alt):
                     # Keep the credits page short: the figure number plus the
-                    # caption's first clause (up to the first comma, colon or
-                    # semicolon), not the whole caption.
-                    label = re.split(r"[,:;]", alt, maxsplit=1)[0].rstrip(".")
+                    # caption without its parentheticals, cut at the first
+                    # colon, semicolon or ", with" (where captions add detail).
+                    # A plain comma is kept: list captions (F10) need it.
+                    label = re.sub(r"\s*\([^)]*\)", "", alt)
+                    label = re.split(r"[:;]|, with ", label, maxsplit=1)[0].rstrip(". ")
+                    label = label.removeprefix("Figure ")   # column header already says Figure
                 else:
                     where = f"Chapter {chapter}" if chapter else md.stem
                     label = f"{where}, {subhead}" if subhead else where
@@ -88,12 +91,12 @@ def build_block() -> str:
         "",
         SERVIER_SENTENCE,
         "",
-        "The Servier Medical Art images in this book were taken out of Servier slide decks "
-        "one drawing at a time and reframed, so each is marked modified; several also "
-        "carry labels the author added. Figures not credited to Servier were drawn by "
-        "the author.",
+        "Each Servier Medical Art drawing used here was lifted from its slide deck as a "
+        "separate object, resized and given titles and labels written by the author, "
+        "which is why it is credited as modified. Every other figure is an original "
+        "illustration made for this book.",
         "",
-        "| Figure | Source and License |",
+        "| Figure | Credit |",
         "|---|---|",
     ]
     for label, name in figs:

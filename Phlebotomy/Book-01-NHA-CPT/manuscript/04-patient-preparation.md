@@ -1,7 +1,7 @@
 <!-- drafting-notes
 Chapter 4, Task 7. 84 items tagged d2. Every VERIFY names a file in tools/refcache/
 (fetched 2026-10-08). Patient ID uses the Joint Commission's National Performance
-Goals (2026) wording. Figures F3 and F4 are cross-referenced from Chapter 2, not
+Goals (2026) wording. Figures F2 and F3 are cross-referenced from Chapter 2, not
 re-placed here. Refusal, cultural requests and first aid for fainting are taught in
 Chapter 3 and only pointed to here.
 -->
@@ -41,7 +41,7 @@ Record the real collection time on every specimen. [VERIFY: Nationwide Children'
 
 ## Meeting the patient
 
-Introduce yourself by name and say what you are there to do. Then explain the collection in plain words: what will happen, roughly how long it takes, and what the patient may feel. [VERIFY: WHO 2010, 2.2.3 Step 2 (who_drawing_blood_2010.txt) + StatPearls Phlebotomy NBK574569, Preparation (statpearls_phlebotomy.txt)] To check that the explanation landed, use **teach-back**: ask the patient to tell you, in their own words, what is about to happen. A nod is not proof of understanding. [VERIFY: AHRQ Health Literacy Universal Precautions Toolkit, Tool 5, Teach-Back (ahrq_teach_back.txt)]
+Introduce yourself by name and say what you are there to do. Then explain the collection in plain words: what will happen and what the patient may feel. [VERIFY: WHO 2010, 2.2.3 Step 2 (who_drawing_blood_2010.txt) + StatPearls Phlebotomy NBK574569, Preparation (statpearls_phlebotomy.txt) + MedlinePlus Venipuncture, How the Test will Feel (medlineplus_venipuncture.txt)] To check that the explanation landed, use **teach-back**: ask the patient to tell you, in their own words, what is about to happen. A nod is not proof of understanding. [VERIFY: AHRQ Health Literacy Universal Precautions Toolkit, Tool 5, Teach-Back (ahrq_teach_back.txt)]
 
 ## Identifying the patient
 
@@ -101,13 +101,13 @@ Before a specimen is billed, the patient's insurance details are recorded and th
 
 **ICD-10-CM** is the U.S. code set for diagnoses and medical conditions. Clinicians assign its codes to record what is wrong with the patient, and CDC's National Center for Health Statistics maintains the U.S. version. [VERIFY: CDC NCHS, ICD-10-CM (cdc_nchs_icd10cm.txt)] U.S. health care moved from ICD-9 to ICD-10 on October 1, 2015. Inpatient hospital procedures use a companion set, ICD-10-PCS, and ICD-10 applies to every organization covered by HIPAA. [VERIFY: CMS, ICD-10 codes (cms_icd10.txt)] Outpatient procedures and laboratory services are billed with other code sets; this book does not cover them. Your job is to make sure the order and its diagnosis information travel with the specimen as received, never to choose a code.
 
-When you document a collection in the EHR or on the requisition, record what happened: when you collected it (date and clock time), your own ID code, plus anything unusual, such as a draw below an IV. [VERIFY: Nationwide Children's, labeling requirements + Akron Children's, Performing a Venipuncture, Intravenous therapy (akron_childrens_performing_venipuncture.txt)]
+When you document a collection in the EHR or on the requisition, record what happened: when you collected it (date and clock time), your own ID code, plus anything unusual, such as a draw above an IV. [VERIFY: Nationwide Children's, labeling requirements + Akron Children's, Performing a Venipuncture, Intravenous therapy (akron_childrens_performing_venipuncture.txt)]
 
 ## Testing requirements: fasting, basal state and timing
 
 **Fasting.** When a test calls for fasting, the patient has nothing to eat or drink except plain water, usually for 8 to 12 hours, and should not chew gum, smoke or exercise during that time. [VERIFY: MedlinePlus, Fasting for a Blood Test (medlineplus_fasting_blood_test.txt)] Food matters because the sugar, fat and protein absorbed from a meal change the blood levels the test is trying to measure. Glucose and lipid panels are common fasting tests. [VERIFY: MedlinePlus, Fasting for a Blood Test (medlineplus_fasting_blood_test.txt)] A patient who was not told to fast should not fast. If a patient ate before a fasting test, the provider needs to know, because the test may have to be rescheduled. [VERIFY: MedlinePlus, Fasting for a Blood Test (medlineplus_fasting_blood_test.txt)]
 
-**Basal state.** Laboratories call the body's resting, early-morning condition, after an overnight fast and before the day's food and activity, the basal state. Reference values for many tests assume it, which is why fasting draws are usually scheduled first thing in the morning, when most of the fast has happened during sleep. [VERIFY: MedlinePlus, Fasting for a Blood Test + StatPearls Phlebotomy NBK574569, fasting and morning sampling (statpearls_phlebotomy.txt)]
+**Basal state.** The body's resting, early-morning condition, after an overnight fast and before the day's food and activity, is often called the basal state. Reference values for many tests assume it, which is why fasting draws are usually scheduled first thing in the morning, when most of the fast has happened during sleep. [VERIFY: MedlinePlus, Fasting for a Blood Test + StatPearls Phlebotomy NBK574569, fasting and morning sampling (statpearls_phlebotomy.txt)]
 <!-- FACT-CHECK: the term "basal state" and its link to reference values | standard phlebotomy teaching; no free source fetched uses the term; SME to confirm -->
 
 **Medicines.** Medicines stay on their usual schedule unless the provider gives other instructions for the test. [VERIFY: MedlinePlus, Fasting for a Blood Test, medicines (medlineplus_fasting_blood_test.txt) + MedlinePlus Venipuncture (medlineplus_venipuncture.txt)] For **therapeutic drug monitoring**, which keeps hard-to-dose medicines in a range that works without being toxic, the timing of the draw against the dose is part of the order. [VERIFY: MedlinePlus, Therapeutic Drug Monitoring (medlineplus_therapeutic_drug_monitoring.txt)]
@@ -125,7 +125,7 @@ Before choosing a site, ask a few questions. The answers change your supplies, t
 - **Allergies.** Ask about latex, and about antiseptics such as iodine and alcohol. [VERIFY: WHO 2010, Table 8.1, health-worker related risk reduction (who_drawing_blood_2010.txt)] Gloves are a common latex product, and a latex glove must never be tied on as a tourniquet for a patient with a latex allergy; use latex-free supplies. [VERIFY: MedlinePlus, Latex Allergy (medlineplus_latex_allergy.txt) + WHO 2010, Annex B, Table B.1, tourniquet] If the patient reacts to your usual antiseptic, use the alternative your facility approves and record the allergy.
 <!-- FACT-CHECK: alternative antiseptic per facility policy | WHO lists the allergy question only; SME to confirm -->
 - **Fainting.** A patient who has fainted during earlier draws should lie down for this one. Chapter 3 covers what to do if a patient faints. [VERIFY: WHO 2010, Table 8.1, vasovagal reaction (who_drawing_blood_2010.txt)]
-- **Bleeding risk.** Ask about blood thinners and bleeding problems, and expect such a patient's site to need longer pressure. [VERIFY: WHO 2010, Table 8.1, extensive bleeding (who_drawing_blood_2010.txt)]
+- **Bleeding risk.** Ask about blood thinners and bleeding problems, and expect such a patient's site to need longer pressure. [VERIFY: WHO 2010, Table 8.1, extensive bleeding + 5.2.2 step 9, pressure time with anticoagulants (who_drawing_blood_2010.txt)]
 - **Surgery and vascular access.** Ask whether the patient has had a mastectomy, or has a dialysis fistula or graft, or an IV. Each one takes an arm off the list, as the next section explains.
 
 ## Positioning the patient
@@ -135,7 +135,7 @@ An outpatient sits in a blood-drawing chair, ideally one with an armrest that ca
 
 ## Choosing the site
 
-Chapter 2 introduced the veins themselves. Figure F3 in that chapter shows the antecubital veins with the median cubital as the usual first choice and the basilic ranked last; Figure F4 shows the hand's dorsal veins and marks the wrist areas to stay away from. Palpate every candidate before you commit, because arms vary.
+Chapter 2 introduced the veins themselves. Figure F2 in that chapter shows the antecubital veins with the median cubital as the usual first choice and the basilic ranked last; Figure F3 shows the hand's dorsal veins and marks the wrist areas to stay away from. Palpate every candidate before you commit, because arms vary.
 
 ### Sites to avoid
 
@@ -143,12 +143,12 @@ Chapter 2 introduced the veins themselves. Figure F3 in that chapter shows the a
 |---|---|
 | The arm on the side of a mastectomy | Use the other arm. If both sides are affected, ask the nurse or provider before choosing a site |
 | An arm with a dialysis fistula, graft or cannula | Use the other arm; that arm is used only with the provider's approval |
-| An arm with an IV running | Use the other arm. If you cannot, draw below the IV with the tourniquet between the IV and your site, and document it |
+| An arm with an IV running | Use the other arm. If you cannot, draw below the IV with the tourniquet between the IV and your site |
 | A hematoma | Never puncture through it; use another site, or a site below it if no other is available |
 | Extensive scarring or burns | Use another site |
 | Swelling with fluid (edema) | Tissue fluid can change the results; use another site |
 | Rashes, infection or open wounds | Use another site |
-| The palm side of the wrist, and the thumb side of the wrist up to about mid-forearm | Nerves run close to the surface there; these are no-draw zones (Figure F4) |
+| The palm side of the wrist, and the thumb side of the wrist up to about mid-forearm | Nerves run close to the surface there; these are no-draw zones (Figure F3) |
 | Feet and ankles | Only when your facility's written procedure allows it, and some facilities never do |
 
 [VERIFY: Akron Children's, Sites to avoid (akron_childrens_performing_venipuncture.txt) + Nationwide Children's, venipuncture site selection (nationwide_childrens_blood_collection.txt) + UToledo Policy 3364-107-109, site selection (utoledo_phlebotomy_guidelines_2025.txt) + StatPearls Phlebotomy NBK574569, contraindications]
@@ -176,9 +176,9 @@ Phlebotomists often hand out containers and explain how to collect specimens the
 | **24-hour urine** | At the start time, urinate into the toilet, discard that urine and note the time. Collect every void for the next 24 hours, keeping the container cold. At the 24-hour mark, urinate once more into the container. |
 | **Stool** | Catch the stool in a clean container or on a collection device over the toilet. Keep urine, toilet water and toilet paper out of it. |
 | **Sputum** | Rinse your mouth with water first. Breathe deeply and cough deeply into the cup: sputum comes from the lungs and is not saliva. Collection is often scheduled in the morning. |
-| **Semen** | Avoid ejaculating for the 2 to 7 days before collection, and use no lubricant. A sample collected away from the lab is kept near body temperature and delivered within the time the instructions give, usually within an hour. |
+| **Semen** | Avoid ejaculating for the 2 to 7 days before collection, and use no lubricant. A sample collected away from the lab is kept at room or body temperature, as the instructions say, and delivered within the time they give, usually within an hour. |
 
-[VERIFY: MedlinePlus, Crystals in Urine, clean catch and 24-hour urine (medlineplus_urine_crystals_clean_catch.txt) + MedlinePlus Fecal Occult Blood Test (medlineplus_fobt.txt) + TMH Appendix D, stool (tmh_lab_services_manual.txt) + MedlinePlus Sputum Culture (medlineplus_sputum_culture.txt) + MedlinePlus Semen Analysis (medlineplus_semen_analysis.txt)]
+[VERIFY: MedlinePlus, Crystals in Urine, clean catch and 24-hour urine (medlineplus_urine_crystals_clean_catch.txt) + MedlinePlus Fecal Occult Blood Test (medlineplus_fobt.txt) + TMH Appendix D, stool (tmh_lab_services_manual.txt) + Alabama ADPH, Collect Stool Specimens (alabama_adph_stool_collection.txt) + MedlinePlus Sputum Culture (medlineplus_sputum_culture.txt) + MedlinePlus Semen Analysis (medlineplus_semen_analysis.txt)]
 
 Some stool tests carry diet and medicine rules. Before certain guaiac fecal occult blood tests, for example, the provider may tell the patient to avoid red meat, aspirin and other NSAIDs, and large amounts of vitamin C. [VERIFY: MedlinePlus, Fecal Occult Blood Test, preparation (medlineplus_fobt.txt)]
 
@@ -187,7 +187,7 @@ Some stool tests carry diet and medicine rules. Before certain guaiac fecal occu
 Patients arrive frightened, rushed, in pain, hard of hearing or unsure of English. Respectful communication is part of the job, not a courtesy added to it.
 
 - **Language.** When a patient needs an interpreter or a translated document, the hospital is expected to arrange one. [VERIFY: Joint Commission 2026 Hospital NPG, NPG.07.01.01 EP 2 (joint-commission-2026-hospital-npg.txt)] In programs that receive federal health funding, language assistance is free to the patient. [VERIFY: HHS OCR, Limited English Proficiency (hhs_ocr_lep.txt) + 45 CFR 92.201(b) (ecfr_45cfr92_201_language_access.txt)] Federal rules bar such programs from requiring patients to bring or pay for their own interpreter, and from relying on a minor child to interpret except as a stopgap in an emergency. Use your facility's qualified interpreter service. [VERIFY: 45 CFR 92.201(e) (ecfr_45cfr92_201_language_access.txt)]
-- **Vision, speech, hearing or cognitive impairment.** Communicate in a way that meets the patient's needs, such as a sign-language interpreter, written notes or large print. [VERIFY: Joint Commission 2026 Hospital NPG, NPG.07.01.01 EP 3 (joint-commission-2026-hospital-npg.txt)]
+- **Vision, speech, hearing or cognitive impairment.** Communicate in a way that meets the patient's needs, such as a sign-language interpreter, written notes or large print. [VERIFY: Joint Commission 2026 Hospital NPG, NPG.07.01.01 EP 3 (joint-commission-2026-hospital-npg.txt) + ADA.gov, Effective Communication (ada_effective_communication.txt) + ADA business brief, hospitals and deaf patients (ada_business_brief_hospital_deaf.txt)]
 - **Names and forms of address.** Effective communication is a patient right. If you are not sure how a patient wishes to be addressed, ask, and use the name the patient gives; identification still rests on the band and requisition. [VERIFY: Joint Commission 2026 Hospital NPG, NPG.07.01.01 EP 1 (joint-commission-2026-hospital-npg.txt) + UT Arlington, Respecting Patient Pronouns (uta_gender_affirming_language.txt)] Some health-care training programs also advise holding off on gendered titles such as "sir" or "ma'am" until you know the patient's preference.
 <!-- FACT-CHECK: asking how a patient wishes to be addressed, and the advice on gendered titles, rest on a single non-clinical source (UTA program article) plus NPG.07.01.01 EP 1 effective communication; SME to confirm -->
 - **Fear and anxiety.** Reassure a nervous patient and ask what would make the draw easier for them. [VERIFY: WHO 2010, 2.2.3 Step 2 (who_drawing_blood_2010.txt)]
@@ -1119,7 +1119,7 @@ C. Add a little urine to keep the sample moist
 D. Wrap the sample in toilet paper before capping it
 
 ### Answer key
-**Q74: A** — Correct: stool is caught in a clean container or collection device, with no urine, water or toilet paper mixed in [VERIFY: MedlinePlus, Fecal Occult Blood Test + TMH Appendix D]. Why not the others: B takes the sample from toilet water, which is not allowed; C adds urine, which contaminates the sample; D adds toilet paper, which must be kept out.
+**Q74: A** — Correct: stool is caught in a clean container or collection device, with no urine, water or toilet paper mixed in [VERIFY: MedlinePlus, Fecal Occult Blood Test + TMH Appendix D + Alabama ADPH, Collect Stool Specimens (alabama_adph_stool_collection.txt)]. Why not the others: B takes the sample from toilet water, which is not allowed; C adds urine, which contaminates the sample; D adds toilet paper, which must be kept out.
 
 <!-- TAG: d2 -->
 

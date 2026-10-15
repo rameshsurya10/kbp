@@ -31,6 +31,11 @@ BACK = MANUSCRIPT / "99-back-matter.md"
 BEGIN = "<!-- SOURCES:BEGIN -->"
 END = "<!-- SOURCES:END -->"
 VERIFY_RE = re.compile(r"\[VERIFY:[^\]]*\]")
+# CONVENTIONS section 5: the book names no device, tube or bottle maker. A
+# source hosted on a maker's own site would print the brand in its URL, so such
+# rows are listed under a generic description with NO address. The same
+# pattern is the publish-time brand-domain grep (qa/brand_domain_check.py).
+BRAND_DOMAIN_RE = re.compile(r"biomerieux|bact-?alert|bactec|gbo\.com|greiner|bd\.com|becton", re.I)
 
 # (heading, predicate on the refcache file stem), first match wins.
 GROUPS = [
@@ -54,7 +59,11 @@ GROUPS = [
 
 # Print titles for rows whose cache title carries working notes.
 DISPLAY = {
-    "osha_29cfr1910_1030": "OSHA, Bloodborne Pathogens Standard, 29 CFR 1910.1030",
+    "bottle_maker_syringe_poster_2026": "A blood-culture bottle manufacturer's needle-and-syringe collection poster (2026)",
+    "tube_maker2_order_of_draw_inversion_sheet": "A second tube manufacturer's order-of-draw and mixing flyer",
+    "darwin_needle_gauge_table": "Darwin Microfluidics, Syringe Needle Gauge Table (2023)",
+    "caltech_needle_gauge_chart": "California Institute of Technology, Neurotechnology Laboratory, Syringe needle gauge chart",
+    "osha_29cfr1910_1030": "Occupational Safety and Health Administration, 29 CFR 1910.1030 (bloodborne pathogens)",
     "publ_106_430_needlestick_act": "Needlestick Safety and Prevention Act, Public Law 106-430",
     "fda_21cfr630_10": "FDA, 21 CFR 630.10, General donor eligibility requirements",
     "ecfr_21cfr630_15": "FDA, 21 CFR 630.15, Donor eligibility requirements specific to Whole Blood",
@@ -230,7 +239,8 @@ def build_block() -> str:
         if not rows:
             continue
         lines += [f"#### {name}", ""]
-        lines += [f"- {r['title']}. <{r['url']}>" for r in rows]
+        lines += [f"- {r['title']}." if BRAND_DOMAIN_RE.search(r["url"]) else f"- {r['title']}. <{r['url']}>"
+                  for r in rows]
         lines.append("")
     lines.append(END)
     return "\n".join(lines)

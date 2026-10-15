@@ -57,7 +57,7 @@ SLUG = "NHACPT"
 # PLACEHOLDER final interior page count of the 8.5 x 11 publish build (pdfinfo
 # of output/NHACPT-KDP.pdf), mirroring the placeholder in compose_cover.py's
 # PAGE_COUNT (plan budget 265, hard ceiling 280). Set the real count in Task 15.
-PAGE_COUNT = 265
+PAGE_COUNT = 242
 
 # Reading order = every .md in MANUSCRIPT_DIR, sorted by filename. The manuscript
 # uses zero-padded, order-encoding names (00-front-matter, 01-exam-decoded,
@@ -119,6 +119,16 @@ EXAM_KEYED_FILE = re.compile(r"^(09|10)-.*\.md$")
 EXAM_KEYS_TO_BACK_MATTER = True
 BACK_MATTER_FILE = re.compile(r"^99-.*\.md$")
 EXAM_KEYS_HEADING_PREFIX = "Answers and Explanations: "
+# Plan Task 14 Step 1: relocated exam keys carry their domain. The label comes
+# from the item's <!-- TAG: dN --> comment and prints right after "**Qn: X**".
+EXAM_DOMAIN_LABELS = {
+    "d1": "Safety and Compliance",
+    "d2": "Patient Preparation",
+    "d3": "Routine Blood Collections",
+    "d4": "Special Collections",
+    "d5": "Processing",
+}
+ITEM_TAG = re.compile(r"<!--\s*TAG:\s*([\w-]+)\s*-->")
 ANSWER_KEY_HEADING = re.compile(r"^#{2,4}\s+Answer key\s*$")
 
 # KEEP_TEST_ITEMS_TOGETHER: in the two practice exams (09-, 10-), every
@@ -259,7 +269,7 @@ def exam_title(text: str, filename: str) -> str:
     return m.group(1) if m else Path(filename).stem
 
 
-def extract_exam_keys(text: str, filename: str) -> tuple[str, str, int]:
+def extract_exam_keys(text: str, filename: str, tags: dict[int, str] | None = None) -> tuple[str, str, int]:
     """For a 09-/10- exam file: remove its keys and return (body, block, keys)
     where block is the Markdown for an h1 "Answers and Explanations: <exam
     title>" section, destined for the back matter."""
@@ -271,8 +281,32 @@ def extract_exam_keys(text: str, filename: str) -> tuple[str, str, int]:
     # the h1 already names the exam.
     if sum(1 for kind, _ in entries if kind == "group") == 1:
         entries = [e for e in entries if e[0] != "group"]
+    tags = tags if tags is not None else exam_item_tags(text)
+    entries = [(kind, label_exam_key(value, tags) if kind == "key" else value) for kind, value in entries]
     heading = f"# {EXAM_KEYS_HEADING_PREFIX}{exam_title(text, filename)}"
     return body, "\n".join(answers_block(heading, entries, newpage=False)), keys
+
+
+def exam_item_tags(text: str) -> dict[int, str]:
+    """Question number -> its TAG value (an item's block runs from its stem to
+    the next stem, as in qa/domain_mix.py; the tag follows the answer key)."""
+    lines = text.split("\n")
+    starts = [i for i, l in enumerate(lines) if QUIZ_STEM_LINE.match(l.strip())]
+    out = {}
+    for n, i in enumerate(starts):
+        block = "\n".join(lines[i:starts[n + 1] if n + 1 < len(starts) else len(lines)])
+        q = int(re.match(r"\*\*Q(\d+)\.", lines[i].strip()).group(1))
+        found = ITEM_TAG.findall(block)
+        if len(found) == 1:
+            out[q] = found[0]
+    return out
+
+
+def label_exam_key(entry: str, tags: dict[int, str]) -> str:
+    """'**Q7: B** — ...' -> '**Q7: B** *(Processing)* — ...' when Q7 is tagged."""
+    m = re.match(r"(\*\*Q(\d+):\s*[A-D]\*\*)", entry)
+    label = EXAM_DOMAIN_LABELS.get(tags.get(int(m.group(2)), "")) if m else None
+    return f"{m.group(1)} *({label})*{entry[m.end():]}" if label else entry
 
 
 def wrap_test_items(text: str) -> tuple[str, int]:
@@ -359,6 +393,8 @@ EXAM_KEY_BLOCKS: list[str] = []
 
 def clean_chapter(text: str, filename: str = "") -> str:
     """Strip drafting scaffolding and normalize a chapter into book content."""
+    # Domain tags live in HTML comments, so read them before comments go.
+    item_tags = exam_item_tags(text)
     # Cut HTML drafting-notes blocks and any other HTML comments.
     text = re.sub(r"<!--\s*drafting-notes.*?-->", "", text, flags=re.DOTALL | re.IGNORECASE)
     text = re.sub(r"<!--.*?-->", "", text, flags=re.DOTALL)
@@ -367,7 +403,7 @@ def clean_chapter(text: str, filename: str = "") -> str:
         print(f"    moved {moved} answer keys to chapter end")
     elif ANSWERS_AT_CHAPTER_END and EXAM_KEYED_FILE.match(filename):
         if EXAM_KEYS_TO_BACK_MATTER:
-            text, block, moved = extract_exam_keys(text, filename)
+            text, block, moved = extract_exam_keys(text, filename, item_tags)
             if block:
                 EXAM_KEY_BLOCKS.append(block)
             print(f"    moved {moved} exam answer keys to the back matter")

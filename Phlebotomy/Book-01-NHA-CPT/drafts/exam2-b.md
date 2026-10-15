@@ -10,41 +10,43 @@ D. The room is suitable, since pertussis spreads only by direct touch
 
 <!-- TAG: d1 -->
 
-**Q52.** An outpatient booked for a fasting lipid panel at 7:30 tomorrow asks whether she can fit in her usual early jog before coming in. She plans to drink only water. Following common fasting instructions, what should she be told?
+**Q52.** An outpatient's requisition lists a CBC, a lipid panel, a PT/INR and a blood type. Of these, which test commonly calls for fasting?
 
-A. Hold off on the jog until the draw is done
-B. Go for the jog, as only food and drinks affect the fast
-C. Go for the jog, then have a sports drink to replace fluids
-D. Skip the water too, as nothing at all is allowed by mouth
+A. The lipid panel
+B. The CBC
+C. The PT/INR
+D. The blood type
 
 ### Answer key
-**Q52: A** — Correct: common fasting instructions ask the patient to avoid exercise, as well as gum and smoking, during the fast, with plain water still allowed [VERIFY: MedlinePlus, Fasting for a Blood Test (medlineplus_fasting_blood_test.txt)]. Why not the others: B overlooks the activity limits that come with a fast; C adds a sugary drink that breaks the fast; D bans plain water, which a fasting patient may drink.
+**Q52: A** — Correct: lipid (cholesterol) panels and blood glucose tests are common examples of tests that usually call for fasting, because fats and sugar absorbed from a meal change the levels being measured [VERIFY: MedlinePlus, Fasting for a Blood Test, types of tests (medlineplus_fasting_blood_test.txt)]. Why not the others: B counts and sizes blood cells and is not on the usual fasting list; C times clotting, for example to adjust warfarin, and does not usually need a fast; D identifies the ABO and Rh type, which a meal cannot change.
 
-<!-- FACT-CHECK: exercise avoided during a fast for a blood test | MedlinePlus Fasting for a Blood Test (single source; stem hedged "common fasting instructions"); SME -->
+<!-- FACT-CHECK: lipid panel as a common fasting test; CBC, PT/INR and typing not usually fasting | MedlinePlus Fasting for a Blood Test (single source; stem hedged "commonly"); SME -->
 
 <!-- TAG: d2 -->
 
-**Q53.** An infection preventionist watches phlebotomists rub in hand sanitizer between patients. According to CDC, which areas do health care workers miss most often?
+**Q53.** At the specimen-processing bench, where blood exposure is reasonably likely, a phlebotomist's contact lens starts to slip. Under OSHA's Bloodborne Pathogens Standard, what should she do?
 
-A. The palms, the backs of the hands and the wrist creases
-B. The wrists, the forearms and the elbows
-C. The knuckles, the nail beds and the palms
-D. The thumbs, the fingertips and between the fingers
+A. Adjust the lens right there at the bench with gloves still on
+B. Adjust the lens at the bench after rubbing in sanitizer
+C. Ask a coworker at the bench to adjust it for her
+D. Leave the work area, then wash her hands and fix the lens
 
 ### Answer key
-**Q53: D** — Correct: CDC's hand hygiene guidance points to the thumbs, the fingertips and the spaces between the fingers as the areas providers frequently miss [VERIFY: CDC Hand Hygiene for Healthcare Workers, How to use ABHS (cdc_hand_hygiene_hcp_expanded.txt)]. Why not the others: A names broad flat surfaces that the rubbing usually reaches; B reaches up the arm, past the hand surfaces the rub is meant to cover; C lists areas CDC does not single out as commonly missed.
+**Q53: D** — Correct: OSHA prohibits handling contact lenses, like eating, drinking and applying lip balm, in work areas where exposure is reasonably likely, so the lens is handled away from the bench after gloves come off and the hands are washed [VERIFY: OSHA 29 CFR 1910.1030(d)(2)(ix) + (d)(2)(v) (osha_29cfr1910_1030.txt)]. Why not the others: A brings contaminated gloves to the eye in the work area; B still handles the lens at the bench, and sanitizer does not change where it is done; C moves the same act to another person's hands at the same bench.
 
 <!-- TAG: d1 -->
 
-**Q54.** A phlebotomist fills a gold tube with clot activator and gel. A trainee asks why a tube that is meant to clot is inverted at all. What is the reason?
+**Q54.** A note in an outpatient's record says she "became diaphoretic" during a past blood draw. What does diaphoretic describe?
 
-A. To melt the gel so it rises above the cells later
-B. To warm the blood so it clots faster on the bench
-C. To spread the clot activator so clotting is even
-D. To keep the blood liquid until the tube is centrifuged
+A. Her arm became swollen with fluid
+B. Her skin turned blue from poor circulation
+C. She broke out in a heavy sweat
+D. She developed a rash at the site
 
 ### Answer key
-**Q54: C** — Correct: inverting a serum tube spreads its clot activator through the blood so the whole specimen clots evenly [VERIFY: Quest Specimen Collection Tubes, inversion notes (quest_specimen_collection_tubes.txt) + tube maker's order-of-draw sheet (tube_maker_order_of_draw_sheet.txt)]. Why not the others: A gives the gel a job it does not have, since the gel moves into place during centrifuging; B credits a few turns of the tube with warming the blood; D describes an anticoagulant tube, the opposite of a tube meant to clot.
+**Q54: C** — Correct: diaphoresis means sweating, one of the warning signs that can come before a faint during a draw [VERIFY: WHO 2010, Table 4.1, vasovagal reaction (who_drawing_blood_2010.txt) + MedlinePlus Fainting, Considerations (medlineplus_fainting.txt)]. Why not the others: A describes edema; B describes cyanosis; D describes a skin reaction, not sweating.
+
+<!-- FACT-CHECK: diaphoresis = sweating (medical term) | standard terminology; Ch6 complications table; SME -->
 
 <!-- TAG: d3 -->
 
@@ -72,15 +74,15 @@ D. She is deferred unless the responsible physician approves
 
 <!-- TAG: d4 -->
 
-**Q57.** A trained health care rescuer is giving chest compressions to an adult in cardiac arrest. How deep does the American Heart Association describe each compression for an average adult?
+**Q57.** While cleaning up a spill, a phlebotomist's lab coat sleeve becomes soaked through with blood. Under OSHA's standard, when does the lab coat come off?
 
-A. At least 0.5 inch (1 cm)
-B. At least 1 inch (2.5 cm)
-C. At least 1.5 inches (4 cm)
-D. At least 2 inches (5 cm)
+A. At the end of the shift, before going home
+B. Once the spill cleanup is complete
+C. After the sleeve has been wiped dry
+D. Immediately, or as soon as feasible
 
 ### Answer key
-**Q57: D** — Correct: the AHA describes compressions at least 2 inches (5 cm) deep for an average adult [VERIFY: AHA What is CPR, How is CPR Performed (aha_what_is_cpr.txt)]. Why not the others: A is a quarter of the described depth; B is half of it; C still falls short of the depth the AHA gives.
+**Q57: D** — Correct: a garment penetrated by blood is removed immediately or as soon as feasible [VERIFY: OSHA 29 CFR 1910.1030(d)(3)(vi) (osha_29cfr1910_1030.txt)]. Why not the others: A keeps a soaked garment against the skin for the rest of the shift; B lets the blood stay in contact while the work goes on; C wipes the surface but leaves the blood that has soaked through.
 
 <!-- TAG: d1 -->
 
@@ -96,27 +98,29 @@ D. That the patient pump the fist to finish the fill
 
 <!-- TAG: d3 -->
 
-**Q59.** An outpatient seated in the drawing chair rests her arm bent across her lap while the phlebotomist prepares to choose a vein. Following WHO's phlebotomy guideline, what should she be asked to do?
+**Q59.** An outpatient hurries in from the parking lot for a routine chemistry draw and sits down in the chair. According to one clinical review of phlebotomy practice, what is advised before the draw?
 
-A. Keep the arm bent across her lap, palm facing down
-B. Let the arm hang straight down beside the chair
-C. Rest the hand on her shoulder with the elbow bent
-D. Lay the arm out on the armrest, inner elbow facing up
+A. Draw at once, while the veins are full from walking
+B. Have the patient stand at the counter to save time
+C. Have the patient lie flat for a full hour first
+D. Let the patient stay seated about 15 minutes first
 
 ### Answer key
-**Q59: D** — Correct: WHO's guideline has the arm extended so the inside of the elbow and forearm can be inspected, and the chair's armrest supports it [VERIFY: WHO 2010, 2.2.3 Step 3 (who_drawing_blood_2010.txt) + Akron Children's, Additional considerations (akron_childrens_performing_venipuncture.txt)]. Why not the others: A leaves the veins folded away out of view; B leaves the arm unsupported and the inner elbow hard to inspect; C bends the elbow closed over the veins being looked for.
+**Q59: D** — Correct: changes in posture shift some chemistry results, so one review advises that an outpatient stay seated for about 15 minutes before the draw and that any unavoidable change in position be recorded [VERIFY: StatPearls Phlebotomy NBK574569, position maintenance (statpearls_phlebotomy.txt)]. Why not the others: A draws before the effect of the change in posture has settled; B draws a standing patient, who could fall in a faint; C goes far beyond what the review describes.
+
+<!-- FACT-CHECK: seated about 15 minutes before an outpatient draw because posture changes some results | StatPearls (single source, fact-check only; stem hedged "one clinical review"); SME -->
 
 <!-- TAG: d2 -->
 
-**Q60.** Shortly after the tourniquet goes on, many tiny, flat red dots appear on the patient's forearm below the band. What are they?
+**Q60.** A large hematoma formed at an outpatient's antecubital site during a draw. An hour later she calls to say her forearm tingles. Which explanation fits?
 
-A. A rash from an allergy to the tourniquet material
-B. Small hematomas left by an earlier needle stick
-C. Specks of dried blood sitting on the skin's surface
-D. Tiny areas of bleeding into the skin
+A. The tourniquet caused an allergic reaction in the skin
+B. The alcohol pad irritated a nerve on the surface
+C. The bandage was left on longer than needed
+D. The swelling is pressing on a nearby nerve
 
 ### Answer key
-**Q60: D** — Correct: these are petechiae, small spots of bleeding into the skin, seen for example with a low platelet count or antiplatelet medicines [VERIFY: MedlinePlus, Bleeding into the skin, causes (medlineplus_bleeding_into_skin.txt)]. Why not the others: A blames an allergy for spots that appear under the band's pressure; B describes larger collections of blood from a puncture, not many pinpoint dots; C treats bleeding within the skin as something lying on top of it.
+**Q60: D** — Correct: a hematoma can cause a compression injury to a nearby nerve, which is one reason a draw ends at the first sign of swelling [VERIFY: Akron Children's, preventing a hematoma (akron_childrens_performing_venipuncture.txt) + Utah WebPath, problems other than an incomplete collection (utah_webpath_phlebotomy_tutorial.txt)]. Why not the others: A blames an allergy for symptoms that follow the swelling; B gives a skin wipe an effect on a nerve beneath it; C a bandage left on longer does not cause tingling.
 
 <!-- TAG: d3 -->
 
@@ -144,15 +148,15 @@ D. From the front, after wiping the lenses with alcohol
 
 <!-- TAG: d1 -->
 
-**Q63.** A fasting outpatient with diabetes has signs of low blood sugar, and facility protocol allows juice under CDC's 15-15 rule. The juice label lists 30 grams of carbohydrate in an 8-ounce bottle. How much juice gives 15 grams?
+**Q63.** A fasting outpatient with diabetes has signs of low blood sugar, and facility protocol allows glucose tablets under CDC's 15-15 rule. Each tablet in the clinic's bottle holds 5 grams of carbohydrate. How many tablets give 15 grams?
 
-A. 2 ounces
-B. 4 ounces
-C. 8 ounces
-D. 15 ounces
+A. 2
+B. 3
+C. 5
+D. 6
 
 ### Answer key
-**Q63: B** — Correct: 15 grams is half of the bottle's carbohydrate, since 15 / 30 = 0.5, and 0.5 x 8 = 4 ounces, the amount CDC describes as half a cup of juice [VERIFY: CDC Treatment of Low Blood Sugar, The 15-15 rule (cdc_low_blood_sugar_treatment.txt)]. Why not the others: A gives only a quarter of the bottle, since 2 / 8 = 0.25 and 0.25 x 30 = 7.5 grams; C gives the whole bottle, 30 grams, twice the rule's amount; D reads the 15 grams as 15 ounces.
+**Q63: B** — Correct: the rule calls for 15 grams of fast-acting carbohydrate, and 15 / 5 = 3 tablets [VERIFY: CDC Treatment of Low Blood Sugar, The 15-15 rule + Foods to treat low blood sugar (cdc_low_blood_sugar_treatment.txt)]. Why not the others: A gives only 2 x 5 = 10 grams; C gives 5 x 5 = 25 grams, more than the rule's amount; D gives 6 x 5 = 30 grams, twice the rule's amount.
 
 <!-- TAG: d1 -->
 
@@ -168,27 +172,27 @@ D. A normal tourniquet effect, so the draw goes on
 
 <!-- TAG: d3 -->
 
-**Q65.** A sealed chain-of-custody specimen is waiting in processing for the reference laboratory's courier. A coworker suggests opening it to check that the tube is full. What should the processor do?
+**Q65.** A waived test gives an invalid result, so the phlebotomist fixes the problem, repeats the test and gets a valid result. Following CDC's guidance for waived testing, what goes in the results log?
 
-A. Open it, check the fill, and reseal it with fresh tape
-B. Open it, and write the reason on the custody form
-C. Open it only if the courier is running late
-D. Leave it sealed and record the hand-off to the courier
+A. Only the valid result, with the invalid run erased
+B. Only the invalid result, since it came first
+C. Neither result, until a second valid run agrees
+D. Both runs, with only the final valid result reported
 
 ### Answer key
-**Q65: D** — Correct: a custody specimen stays under its tamper-evident seal, and each transfer is recorded; under the federal drug-testing rules a laboratory that finds a broken seal documents it and stops the testing [VERIFY: 49 CFR 40.3, Chain of custody (ecfr_49cfr40_3_definitions.txt) + 49 CFR 40.83(c)(5)-(6) (ecfr_49cfr40_83_lab_accessioning.txt)]. Why not the others: A breaks the seal, and new tape does not restore it; B documents the opening but still breaks the seal; C lets a schedule decide whether the evidence is opened.
+**Q65: D** — Correct: CDC's guidance records the first, invalid result, then the repeat after the problem is fixed, and reports only the final acceptable result [VERIFY: CDC Ready? Set? Test! 2024, Recording Results (cdc_ready_set_test_2024.txt)]. Why not the others: A erases a run the log is meant to keep; B reports a result that was never valid; C adds a confirmation run the guidance does not call for.
 
 <!-- TAG: d5 -->
 
-**Q66.** A finger stick will fill a lavender EDTA container and a gold serum container. A trainee who knows the venous order plans to fill the gold one first. Which container should be filled first?
+**Q66.** A plain glass red tube with no additive is filled for a serum test. Using the counts commonly published by tube makers and U.S. laboratories, how many inversions does it need?
 
-A. The lavender EDTA container
-B. The gold serum container
-C. Whichever container is closer at hand
-D. Neither, since two containers need two sticks
+A. None
+B. 3 to 4
+C. 5
+D. 8 to 10
 
 ### Answer key
-**Q66: A** — Correct: the skin-puncture order differs from the venous one, and in the sequence commonly published by U.S. laboratories the EDTA container is filled first and serum containers last [VERIFY: Main Line Health Laboratories, Heel-Stick order of collection (mainline_micro_blood_collection.txt) + Nationwide Children's, B.1.h order of collection (nationwide_childrens_blood_collection.txt)]. Why not the others: B applies the venous sequence to a skin puncture; C ignores that the order matters; D invents a rule, since several containers are filled from one puncture.
+**Q66: A** — Correct: a glass red tube has no additive to mix, so the commonly published count is none, while follow-the-maker counts apply to tubes with additives [VERIFY: Quest Specimen Collection Tubes, red row (quest_specimen_collection_tubes.txt) + tube maker's order-of-draw sheet (tube_maker_order_of_draw_sheet.txt)]. Why not the others: B is the commonly published count for a light blue citrate tube; C is the count for a plastic red tube, which holds clot activator; D is the count for tubes such as EDTA and heparin.
 
 <!-- TAG: d3 -->
 
@@ -228,27 +232,29 @@ D. At 10:25, a full hour after the dose was given
 
 <!-- TAG: d2 -->
 
-**Q70.** A phlebotomist collects a fingerstick sample for a waived hemoglobin test. A coworker says to centrifuge it first so the reading is clearer. Following CDC's guidance for waived testing, which statement is accurate?
+**Q70.** Before collecting a throat swab, what should the phlebotomist tell the patient to expect?
 
-A. Waived tests use unprocessed samples, so it is not spun
-B. Waived tests use serum only, so it is spun and separated
-C. Waived tests use plasma only, so it goes in a gel tube
-D. Waived tests use any sample, so spinning is optional
+A. A brief urge to gag when the back of the throat is touched
+B. A sharp sting that lasts for several minutes afterward
+C. Numbness of the tongue for about an hour afterward
+D. A small amount of bleeding from the tonsils afterward
 
 ### Answer key
-**Q70: A** — Correct: CDC describes waived tests as using unprocessed samples, such as fingerstick whole blood, with nothing centrifuged first [VERIFY: CDC Ready? Set? Test! 2024, Collecting Samples (cdc_ready_set_test_2024.txt)]. Why not the others: B turns a whole-blood test into a serum test; C does the same with plasma and a gel tube; D treats the sample type as a free choice, when the device's instructions set it.
+**Q70: A** — Correct: touching the back of the throat makes many patients feel like gagging, so they are warned first; the swab takes only a few seconds [VERIFY: MedlinePlus, Throat swab culture (medlineplus_throat_swab_culture.txt) + PA DOH, How to Collect a Throat Swab, step 7 (pa_doh_throat_swab_culture.txt)]. Why not the others: B describes a needle stick, not a swab; C describes an anesthetic effect the swab does not have; D describes an injury that a gentle swab should not cause.
 
 <!-- TAG: d4 -->
 
-**Q71.** A dialysis patient has a fistula in the left forearm. The veins of the right arm are badly scarred and cannot be felt. A coworker suggests the left antecubital area, above the fistula. What should happen?
+**Q71.** A patient with a long history of blood draws sits down for a routine collection. Before choosing a site, what does a published review of phlebotomy practice suggest asking the patient?
 
-A. The left arm is used only with the provider's approval
-B. The left arm is used, since the site is above the fistula
-C. The left arm is used, if the tourniquet stays loose
-D. The left arm is used, once the patient agrees to it
+A. Which collection sites have worked best before
+B. Whether a relative could do the draw instead
+C. How much blood the patient is willing to give
+D. Which tube colors the patient would prefer
 
 ### Answer key
-**Q71: A** — Correct: an arm with a dialysis fistula or graft is used only with the provider's approval [VERIFY: Akron Children's, Sites to avoid (akron_childrens_performing_venipuncture.txt) + UToledo Policy 3364-107-109, site selection (utoledo_phlebotomy_guidelines_2025.txt)]. Why not the others: B assumes distance from the fistula makes the arm safe; C relies on a loose tourniquet to protect a dialysis access; D lets the patient's agreement stand in for the provider's decision.
+**Q71: A** — Correct: one review of phlebotomy practice advises asking the patient about convenient collection sites to try first, alongside a history of fainting or fear of needles [VERIFY: StatPearls Phlebotomy NBK574569, Preparation (statpearls_phlebotomy.txt)]. Why not the others: B hands a clinical task to someone untrained; C lets the patient set a volume that the ordered tests decide; D asks about tubes, which the ordered tests and the order of draw determine.
+
+<!-- FACT-CHECK: asking the patient which sites have worked before | StatPearls (single source, fact-check only; stem hedged "a published review"); SME -->
 
 <!-- TAG: d2 -->
 
@@ -278,17 +284,17 @@ D. In the freezer, frozen solid until it is returned
 
 <!-- TAG: d2 -->
 
-**Q74.** A phlebotomist realizes an artery was entered and withdraws the needle. Why does this site need firm pressure for longer than a routine venipuncture site?
+**Q74.** A right-handed adult needs a finger stick for a point-of-care test. Following common finger-stick guidance, which finger is usually chosen?
 
-A. Arteries usually lie closer to the skin than veins do
-B. Arterial blood has no platelets to help it clot
-C. Blood in an artery is under higher pressure than in a vein
-D. Arteries have thinner walls than veins of the same size
+A. The right ring finger
+B. The left index finger
+C. The left middle finger
+D. The right middle finger
 
 ### Answer key
-**Q74: C** — Correct: blood in an artery is under higher pressure, so the site is pressed firmly for at least 5 minutes and until it stops bleeding [VERIFY: Akron Children's, Procedure, arterial puncture (akron_childrens_performing_venipuncture.txt) + Hamad Medical Corporation, Complications 2 (hamad_venous_collection_complications.txt)]. Why not the others: A reverses the anatomy, since arteries usually run deeper; B is false, since arterial blood carries platelets like any other blood; D reverses the walls, since arteries have the thicker ones.
+**Q74: C** — Correct: the middle or ring finger is used, and guidance prefers the nondominant hand, which for a right-handed patient is the left [VERIFY: Utah WebPath, fingersticks (utah_webpath_phlebotomy_tutorial.txt) + WHO 2010, Table 7.1 (who_drawing_blood_2010.txt)]. Why not the others: A and D use the dominant hand; B uses the index finger, which is often callused and more sensitive.
 
-<!-- FACT-CHECK: higher arterial pressure as the reason for longer pressure | chapter 6 teaching wording; sources give the 5-minute rule; SME -->
+<!-- FACT-CHECK: nondominant hand preferred for finger sticks | Utah WebPath (WHO names the fingers only; stem hedged "common guidance"); SME -->
 
 <!-- TAG: d3 -->
 
@@ -304,15 +310,15 @@ D. 7
 
 <!-- TAG: d4 -->
 
-**Q76.** A phlebotomist enters a patient's room, greets her and reaches straight into the glove box without cleaning her hands. Following CDC's hand hygiene guidance, what should come first?
+**Q76.** A coworker says a collapsed visitor "had a heart attack," but the responding nurse calls it cardiac arrest. How does the American Heart Association describe cardiac arrest?
 
-A. Hand hygiene, then the gloves
-B. The gloves, then sanitizer over them
-C. The gloves alone, which replace hand hygiene
-D. The gloves, with hand hygiene after the draw only
+A. An electrical problem that stops effective heartbeats
+B. A blockage of blood flow that damages part of the heart muscle
+C. A drop in blood sugar that causes a brief loss of awareness
+D. A brief faint brought on by fear or pain during a procedure
 
 ### Answer key
-**Q76: A** — Correct: when a task needs gloves, CDC calls for hand hygiene before putting them on and touching the patient [VERIFY: CDC Hand Hygiene for Healthcare Workers, gloves (cdc_hand_hygiene_hcp_expanded.txt)]. Why not the others: B traps whatever is on the hands inside the gloves and cleans the wrong surface; C treats gloves as a substitute, which they are not; D skips the moment before the patient is touched.
+**Q76: A** — Correct: the AHA calls cardiac arrest an electrical problem in which the heart stops beating effectively, while a heart attack is a blood-flow problem in the heart muscle [VERIFY: AHA What is CPR (aha_what_is_cpr.txt)]. Why not the others: B describes a heart attack; C describes severe low blood sugar; D describes a vasovagal faint.
 
 <!-- TAG: d1 -->
 
@@ -328,29 +334,29 @@ D. 126 mg/dL
 
 <!-- TAG: d1 -->
 
-**Q78.** A patient takes home a container and an instruction sheet for a semen analysis. Following common home-collection instructions, which line belongs on the sheet?
+**Q78.** A patient is told to fast 12 hours for a blood test, and her provider has also asked her to avoid alcohol for 24 hours beforehand. She plans a glass of wine with dinner 14 hours before the draw. What should she be told?
 
-A. Use a lubricant if it makes collection easier
-B. Use no lubricant during the collection
-C. Refrigerate the sample overnight before delivery
-D. Rinse the container with tap water before use
+A. Have the wine, since it falls outside the 12-hour fast
+B. Skip the wine, since the longer alcohol limit also applies
+C. Have the wine, as long as she drinks extra water
+D. Swap the wine for a beer, which has less alcohol
 
 ### Answer key
-**Q78: B** — Correct: common semen-analysis instructions say not to use lubricants or saliva, which can harm the sperm being tested [VERIFY: MedlinePlus, Semen Analysis (medlineplus_semen_analysis.txt)]. Why not the others: A adds the very product the instructions rule out; C chills a sample that is kept near body temperature and delivered promptly; D puts tap water into a clean collection container.
+**Q78: B** — Correct: some tests come with instructions beyond the usual fast, such as avoiding alcohol for a longer period, and the patient follows the longer limit her provider set [VERIFY: MedlinePlus, Fasting for a Blood Test (medlineplus_fasting_blood_test.txt)]. Why not the others: A applies only the food-and-drink fast and ignores the separate alcohol instruction; C adds water, which does not cancel the alcohol; D still drinks alcohol inside the 24 hours.
 
-<!-- FACT-CHECK: no lubricant for semen collection | MedlinePlus Semen Analysis (single source; stem hedged "common ... instructions"); SME -->
+<!-- FACT-CHECK: some tests carry a longer alcohol restriction than the fast | MedlinePlus Fasting for a Blood Test (single source; the 24-hour limit is given in the stem as the provider's instruction); SME -->
 
 <!-- TAG: d2 -->
 
-**Q79.** A coworker says a collapsed visitor "had a heart attack," but the responding nurse calls it cardiac arrest. How does the American Heart Association describe cardiac arrest?
+**Q79.** A phlebotomist is washing visibly soiled hands with soap and water. According to CDC's hand hygiene guidance for health care workers, for at least how long are the hands rubbed together before rinsing?
 
-A. A blockage of blood flow that damages part of the heart muscle
-B. A drop in blood sugar that causes a brief loss of awareness
-C. An electrical problem that stops effective heartbeats
-D. A brief faint brought on by fear or pain during a procedure
+A. At least 5 seconds
+B. At least 10 seconds
+C. At least 15 seconds
+D. At least 30 seconds
 
 ### Answer key
-**Q79: C** — Correct: the AHA calls cardiac arrest an electrical problem in which the heart stops beating effectively, while a heart attack is a blood-flow problem in the heart muscle [VERIFY: AHA What is CPR (aha_what_is_cpr.txt)]. Why not the others: A describes a heart attack; B describes severe low blood sugar; D describes a vasovagal faint.
+**Q79: C** — Correct: CDC says to rub the hands hard for at least 15 seconds, covering every surface; some organizations say 20 seconds, and CDC accepts either [VERIFY: CDC Hand Hygiene for Healthcare Workers, How to wash hands with soap and water (cdc_hand_hygiene_hcp_expanded.txt)]. Why not the others: A is a third of the CDC minimum; B is still short of it; D doubles the minimum CDC states, which is not the figure it gives.
 
 <!-- TAG: d1 -->
 
@@ -366,15 +372,15 @@ D. As a check mark in the result box
 
 <!-- TAG: d5 -->
 
-**Q81.** A patient who began seizing after a draw is on the floor, lying on his back and still jerking. The needle is already out. A coworker says not to turn him until the jerking stops. Following CDC's first-aid guidance, what should be done?
+**Q81.** An older patient with thin, fragile skin has finger sticks several times a week, each followed by an adhesive strip. WHO's guideline warns of which problem from this routine?
 
-A. Wait for the jerking to stop, then turn him
-B. Put a pillow under his neck to tilt the head back
-C. Hold his arms down so he stays on his back
-D. Roll him gently onto one side now
+A. Infection of the bone beneath the fingertip
+B. Hemolysis of the specimens collected later
+C. Calluses that make the finger hard to puncture
+D. Breakdown of the skin from the repeated strips
 
 ### Answer key
-**Q81: D** — Correct: CDC's first aid rolls a person who is lying down onto one side to keep the airway clear, without waiting for the jerking to stop [VERIFY: CDC, First Aid for Seizures, keeping someone safe (cdc_seizure_first_aid.txt)]. Why not the others: A leaves him on his back, where the airway is at risk; B keeps him on his back with the neck bent; C restrains a seizing person, which can cause injury.
+**Q81: D** — Correct: among skin-puncture complications, WHO names damage to the skin when adhesive strips are applied again and again, with the oldest and youngest patients most at risk [VERIFY: WHO 2010, 7.1.4 (who_drawing_blood_2010.txt)]. Why not the others: A is the risk of a heel stick made too deep, not of a bandage; B concerns the specimen, which a strip applied afterward cannot affect; C is a feature of the index finger, not a result of adhesive strips.
 
 <!-- TAG: d3 -->
 
@@ -392,15 +398,17 @@ D. Use the thumb, since it holds the most blood
 
 <!-- TAG: d3 -->
 
-**Q83.** Before a routine draw, a nervous outpatient asks, "Is this going to hurt?" Which reply best explains the procedure?
+**Q83.** A patient will collect a clean-catch urine sample in the clinic restroom. Following common clean-catch instructions, what does the patient do first?
 
-A. "You won't feel anything at all, so there's nothing to worry about."
-B. "It depends; some people cry, but most are fine in the end."
-C. "You'll feel a quick pinch, and the whole draw takes a few minutes."
-D. "I can't discuss pain, so please ask your doctor about it."
+A. Start urinating straight into the cup
+B. Wipe the inside of the cup with the towelette
+C. Wash and dry the hands
+D. Fill the cup from the first part of the stream
 
 ### Answer key
-**Q83: C** — Correct: explaining a draw covers what will happen, about how long it takes and what the patient may feel, said honestly and in plain words [VERIFY: WHO 2010, 2.2.3 Step 2 (who_drawing_blood_2010.txt) + StatPearls Phlebotomy NBK574569, Preparation (statpearls_phlebotomy.txt)]. Why not the others: A makes a promise that the first sting will break; B adds fear without telling the patient what to expect; D refuses a question the phlebotomist is expected to answer.
+**Q83: C** — Correct: common clean-catch instructions begin with washing and drying the hands, before the cup is opened and the genital area is cleaned [VERIFY: MedlinePlus, Crystals in Urine, clean catch (medlineplus_urine_crystals_clean_catch.txt)]. Why not the others: A skips the cleaning steps and catches the first part of the stream; B puts the wipe inside a sterile cup; D collects the first portion, which is meant to go into the toilet.
+
+<!-- FACT-CHECK: clean catch begins with hand washing | MedlinePlus (single source; stem hedged "common instructions"); SME -->
 
 <!-- TAG: d2 -->
 
@@ -428,15 +436,15 @@ D. Skip the EHR entry, since the label carries her initials
 
 <!-- TAG: d2 -->
 
-**Q86.** At the bedside, the phlebotomist needs both hands to label the tubes right after the needle is out. The outpatient is an alert adult. How is pressure kept on the site meanwhile?
+**Q86.** After a draw, a confused, drowsy inpatient keeps letting go of the gauze and picking at the site. How is pressure kept on the site?
 
-A. The patient bends the elbow up tightly over the gauze
-B. The patient presses firmly on the gauze, arm straight
-C. The bandage goes on at once so labeling can start
-D. The gauze rests on the site with no pressure on it
+A. The bandage goes on at once, before the bleeding stops
+B. The phlebotomist presses firmly until it stops
+C. The patient's arm is bent up tightly over the gauze
+D. The gauze is taped down loosely and left in place
 
 ### Answer key
-**Q86: B** — Correct: a capable adult patient may hold firm pressure on the gauze until the bleeding stops [VERIFY: UF Health, procedure 11 (uf_health_venipuncture_procedure.txt) + Henry Ford Venipuncture Policy, section 6 (henry_ford_venipuncture_policy.txt)]. Why not the others: A folds the arm over the site, a common cause of a bruise; C covers a site that is still bleeding; D leaves the puncture without the pressure that stops it.
+**Q86: B** — Correct: firm pressure is held until the bleeding stops, by the phlebotomist or by a capable adult patient, and this patient cannot reliably do it [VERIFY: UF Health, procedure 11 (uf_health_venipuncture_procedure.txt) + Akron Children's, apply adequate pressure (akron_childrens_performing_venipuncture.txt)]. Why not the others: A covers a site that is still bleeding; C folds the arm over the puncture, a common cause of a bruise; D leaves the site without real pressure, within reach of the patient's fingers.
 
 <!-- TAG: d3 -->
 
@@ -452,41 +460,41 @@ D. The steps taken in response to the event
 
 <!-- TAG: d1 -->
 
-**Q88.** During the pre-draw interview, a phlebotomist has already asked about a latex allergy. Which other allergy question matters most for the draw itself?
+**Q88.** A patient will collect a sputum sample first thing tomorrow morning and asks how to bring up enough. Following common sputum-collection instructions, what may he be encouraged to do?
 
-A. An allergy to skin antiseptics such as iodine
-B. An allergy to pollen or other seasonal plants
-C. An allergy to foods such as shellfish or nuts
-D. An allergy to pet dander or household dust
+A. Drink more water the night before
+B. Gargle with mouthwash just before coughing
+C. Eat a large breakfast before collecting
+D. Spit saliva into the cup if no sputum comes up
 
 ### Answer key
-**Q88: A** — Correct: WHO's guideline lists allergies to antiseptics such as iodine and alcohol among the questions asked before a draw, since the site prep touches the skin [VERIFY: WHO 2010, Table 8.1 (who_drawing_blood_2010.txt)]. Why not the others: B concerns airborne allergens that play no part in the draw; C concerns foods the patient will not be given; D concerns home exposures that the supplies do not involve.
+**Q88: A** — Correct: extra water the evening before can help a patient bring up more sputum, and these collections are often booked for the morning [VERIFY: MedlinePlus Sputum Culture (medlineplus_sputum_culture.txt)]. Why not the others: B an antiseptic mouthwash can carry into the cup and affect a culture; C food in the mouth can contaminate the sample, and patients may be asked not to eat for an hour or two beforehand; D saliva is not sputum, which comes up from the lungs.
+
+<!-- FACT-CHECK: extra water the night before a sputum collection | MedlinePlus Sputum Culture (single source; stem hedged "common instructions"); SME -->
 
 <!-- TAG: d2 -->
 
-**Q89.** On rounds, a nurse stops the phlebotomist and asks her to "grab a magnesium too" for a patient, but no magnesium appears on her collection list. What should the phlebotomist do?
+**Q89.** A coworker logs a point-of-care glucose result as "98" with nothing else in the result column. Following CDC's guidance for recording quantitative results, what is missing?
 
-A. Draw the extra tube and enter the order herself afterward
-B. Draw the extra tube, since a nurse's request counts as an order
-C. Skip it without comment, since it is not on her list
-D. Ask that the order be entered so it reaches her collection list
+A. The patient's diagnosis code
+B. The ordering provider's office name
+C. The time the patient last ate
+D. The unit, such as mg/dL
 
 ### Answer key
-**Q89: D** — Correct: in many hospitals the collection list comes from orders entered in the information system, so an order is entered first and the tube is drawn from it [VERIFY: Downstate Venipuncture Policy (downstate_venipuncture_policy.txt) + Nationwide Children's Blood Collection, labeling (nationwide_childrens_blood_collection.txt)]. Why not the others: A collects first and creates the order herself; B treats a hallway request as an order; C leaves the nurse unaware that nothing will be drawn.
-
-<!-- FACT-CHECK: verbal add-on requests are entered as orders before collection | facility policy; SME -->
+**Q89: D** — Correct: CDC's guidance records numerical results in the appropriate unit of measurement, as the manufacturer's instructions describe [VERIFY: CDC Ready? Set? Test! 2024, Recording Results (cdc_ready_set_test_2024.txt)]. Why not the others: A is billing information, not part of the result; B belongs to the order, not the result entry; C is history the order may carry, but it does not complete the number.
 
 <!-- TAG: d5 -->
 
-**Q90.** Before entering an airborne infection isolation room, a phlebotomist puts on an N95 respirator and shapes the nose strip. Following CDC's donning sequence, what is done next with the respirator?
+**Q90.** A phlebotomist walks beside a patient with tuberculosis, on Airborne Precautions, who is being taken to radiology. The patient is wearing a surgical mask. According to CDC's Transmission-Based Precautions guidance, what respiratory protection does the phlebotomist need in the hallway?
 
-A. Pull it down under the chin until the draw begins
-B. Loosen the bands so breathing feels easier
-C. Wear a surgical mask over it for extra cover
-D. Perform a fit check of the respirator's seal
+A. An N95 respirator, since the agent travels in the air
+B. A surgical mask worn under an N95 respirator
+C. A face shield worn over a surgical mask
+D. None, as long as the patient keeps the mask on
 
 ### Answer key
-**Q90: D** — Correct: CDC's sequence has the respirator secured, shaped over the nose bridge and snug under the chin, then fit-checked [VERIFY: CDC Sequence for Putting On PPE, step 2 (cdc_ppe_sequence.txt)]. Why not the others: A breaks the seal before entering the room; B loosens the seal the respirator depends on; C adds a layer instead of checking the fit.
+**Q90: D** — Correct: CDC says staff transporting a patient on Airborne Precautions do not need a mask or respirator during transport if the patient wears a mask and any infectious skin lesions are covered [VERIFY: CDC Transmission-Based Precautions, Airborne (cdc_transmission_based_precautions.txt)]. Why not the others: A applies the in-room respirator rule to a masked patient in transport; B stacks two layers that CDC does not call for; C adds eye and face protection, which does not address an agent carried in the air.
 
 <!-- TAG: d1 -->
 
@@ -514,15 +522,17 @@ D. At 15:20
 
 <!-- TAG: d4 -->
 
-**Q93.** An outpatient is here for a routine blood count, and the order has no fasting or medicine instructions. She mentions she took her usual blood pressure pill this morning and asks if the draw must wait. What should the phlebotomist say?
+**Q93.** An outpatient has fasted 12 hours for this morning's ordered draw. As she leaves, she mentions a long drive home. Following common fasting-test advice, what is reasonable to suggest?
 
-A. The draw waits until tomorrow, since the pill may change the count
-B. The draw goes ahead, since no instruction to hold the pill was given
-C. The draw waits until afternoon, once the pill has worn off
-D. The draw goes ahead, once she drinks extra water first
+A. Keep fasting until the results are back, in case of a redraw
+B. Eat a snack now, as feeling light-headed after a fast is common
+C. Drink only plain water for the rest of the day, to be safe
+D. Wait in the lobby an hour before eating, so the site can heal
 
 ### Answer key
-**Q93: B** — Correct: medicines stay on their usual schedule unless the provider gives other instructions for the test, and this order has none [VERIFY: MedlinePlus, Fasting for a Blood Test, medicines (medlineplus_fasting_blood_test.txt) + MedlinePlus Venipuncture (medlineplus_venipuncture.txt)]. Why not the others: A delays a draw the order does not restrict; C invents a waiting period; D adds a step the order does not call for.
+**Q93: B** — Correct: a patient may eat as soon as a fasting test is over, and since light-headedness after a fasting draw is common, bringing a snack to eat right away is advised [VERIFY: MedlinePlus, Fasting for a Blood Test (medlineplus_fasting_blood_test.txt)]. Why not the others: A extends a fast that ended with the draw; C turns a fast for one test into a whole day without food; D links eating to the puncture site, which food does not affect.
+
+<!-- FACT-CHECK: snack right after a fasting draw because light-headedness is common | MedlinePlus (single source; stem hedged "common advice"); SME -->
 
 <!-- TAG: d2 -->
 
@@ -538,15 +548,15 @@ D. Have the patient walk a short lap first
 
 <!-- TAG: d3 -->
 
-**Q95.** A phlebotomist has cleaned an adult's fingertip and let it dry. How is the safety lancet used?
+**Q95.** A 1-week-old needs a skin puncture. A parent asks why the baby's fingertip is not used, since her own blood glucose checks come from a finger. Which explanation is accurate?
 
-A. Held just above the skin and pushed in slowly by hand
-B. Rolled along the finger to lengthen the cut
-C. Pressed flat on the skin and fired in one motion
-D. Tilted so the cut runs along the fingerprint lines
+A. Its fingertip vessels are large and bleed too heavily
+B. Its finger blood clots before it can be collected
+C. Its fingertip has only a millimeter or two over the bone
+D. Its fingers are kept free for the screening card
 
 ### Answer key
-**Q95: C** — Correct: the lancet is pressed flat against the skin and triggered in one quick, deliberate motion, then discarded into the sharps container [VERIFY: Nationwide Children's, finger puncture B.1.a-b (nationwide_childrens_blood_collection.txt) + Main Line Health Laboratories, Micro Blood Collection (mainline_micro_blood_collection.txt)]. Why not the others: A gives an uneven, slow puncture with a device built to fire at once; B drags the blade through the skin; D sets the cut along the lines, so blood runs down the grooves instead of forming a drop.
+**Q95: C** — Correct: the distance from the skin to the bone in a newborn's fingertip is only about 1.2 to 2.2 mm, so a lancet can reach the bone, and infection and tissue death are known complications; the heel is used instead [VERIFY: WV OLS Newborn Screening, 2.1.1.3 (wv_ols_newborn_specimen_collection.txt) + WHO 2010, 7.1.4 (who_drawing_blood_2010.txt)]. Why not the others: A invents large vessels in a tiny fingertip; B invents a clotting difference between finger and heel blood; D invents a reserved use, since the card is filled from the heel.
 
 <!-- TAG: d3 -->
 
@@ -558,7 +568,7 @@ C. Carrying the bottles to the laboratory
 D. Reading the specimen's temperature strip
 
 ### Answer key
-**Q96: A** — Correct: after the collector seals and dates the bottles, the employee initials the tamper-evident seals [VERIFY: DOT 49 CFR 40.71 (ecfr_49cfr40_drug_testing.txt)]. Why not the others: B is the collector's job, done before sealing; C hands custody to the donor, which the rule never does; D is the collector's check, made within minutes of receiving the specimen.
+**Q96: A** — Correct: after the collector seals and dates the bottles, the employee initials the tamper-evident seals [VERIFY: DOT 49 CFR 40.71(b)(5)-(7) (ecfr_49cfr40_drug_testing.txt)]. Why not the others: B is the collector's job, done before sealing; C hands custody to the donor, which the rule never does; D is the collector's check, made within minutes of receiving the specimen.
 
 <!-- TAG: d4 -->
 
@@ -576,38 +586,40 @@ D. Label the new tubes in the lab after checking yesterday's record
 
 <!-- TAG: d5 -->
 
-**Q98.** The American Heart Association's chain of survival for an adult in cardiac arrest begins with recognizing the arrest and activating the emergency response. Which link comes next?
+**Q98.** Last month a phlebotomist reported a sharps container that kept jamming shut. She never heard what happened, and the same model is still in use. According to AHRQ, which part of an effective reporting system is missing?
 
-A. Moving the person onto a bed before any care starts
-B. Waiting for the arriving team to check for a pulse
-C. Giving sips of water to raise the blood pressure
-D. Early CPR that puts chest compressions first
+A. Anonymous forms for every report
+B. A rule that only supervisors may file reports
+C. Discipline for the person named in the report
+D. Feedback to staff about what was changed
 
 ### Answer key
-**Q98: D** — Correct: after recognition and activation, the AHA's chain of survival continues with early CPR that emphasizes chest compressions, followed by rapid defibrillation [VERIFY: AHA What is CPR, Chain of Survival (aha_what_is_cpr.txt) + AHA Chain of Survival (aha_chain_of_survival.txt)]. Why not the others: A spends the first minutes moving the person; B delays CPR until help arrives; C puts fluid in the mouth of an unresponsive person.
+**Q98: D** — Correct: AHRQ describes effective reporting systems as reviewing each report, acting on it and telling staff what changed, and it notes that receiving no feedback after a report is a common reason staff stop reporting [VERIFY: AHRQ PSNet, Reporting Patient Safety Events, Characteristics of Incident Reporting Systems (ahrq_psnet_reporting_events.txt)]. Why not the others: A changes who is named, not whether anything happens next; B narrows who may report, when any staff member should be able to; C turns a learning system into a punishing one.
 
 <!-- TAG: d1 -->
 
-**Q99.** A point-of-care glucose result is above the reference range but is not on the site's critical-value list. How is it handled?
+**Q99.** A nurse asks when the result of a timed specimen collected at 14:00 will be ready. One hospital's laboratory manual answers this for timed tests. What does it say?
 
-A. Phoned at once to the provider as a critical value
-B. Held back until a second meter confirms it
-C. Recorded and reported in the usual way
-D. Repeated on a venous sample before anyone sees it
+A. Within 15 minutes, since timed tests are handled as STAT
+B. Within one hour, like the tests on the STAT list
+C. After the laboratory's next scheduled run of that test
+D. Only on the following morning's printed report
 
 ### Answer key
-**Q99: C** — Correct: each testing site defines which tests have critical values and where the limits sit, and a result outside the reference range but off that list goes through the site's normal reporting [VERIFY: CDC Ready? Set? Test! 2024, Guidelines for Critical Values + Recording Results (cdc_ready_set_test_2024.txt) + Joint Commission 2026 Hospital NPG, NPG.01.02.01 EP 1 (joint-commission-2026-hospital-npg.txt)]. Why not the others: A treats every abnormal result as critical; B holds back a valid result; D adds an unordered test and delays the report.
+**Q99: C** — Correct: in that manual, results for timed tests are generally available after the laboratory's next run of that particular test [VERIFY: TMH Laboratory Services Manual, Appendix A, Laboratory priorities (tmh_lab_services_manual.txt)]. Why not the others: A treats a timed order as a STAT one; B borrows the one-hour turnaround the same manual gives for STAT tests; D delays every timed result to the next day.
+
+<!-- FACT-CHECK: timed-test results follow the next run of that test | TMH manual (single source; stem hedged "one hospital's manual"); SME -->
 
 <!-- TAG: d5 -->
 
-**Q100.** At the bedside, a phlebotomist checks a handwritten tube label that shows the patient's last name, date of birth, collection date and time, and her initials. What is missing?
+**Q100.** An outpatient pressed the gauze for only a few seconds before pulling her sleeve down and leaving. Twenty minutes later she returns with a bruise spreading at the site. Which cause fits best?
 
-A. The patient's room and bed number
-B. The patient's first name
-C. The ordering provider's name
-D. The patient's diagnosis
+A. The specimen tubes were inverted too few times
+B. Pressure on the site was too brief
+C. The patient was seated rather than lying down
+D. The tube holder was a single-use device
 
 ### Answer key
-**Q100: B** — Correct: each label carries the patient's full name, first and last, along with a second identifier, the date and time and the collector's initials [VERIFY: UF Health, procedure 12 (uf_health_venipuncture_procedure.txt) + Downstate VEN-2, step 23 (downstate_ven2_venipuncture.txt) + Nationwide Children's, venipuncture 2.p (nationwide_childrens_blood_collection.txt)]. Why not the others: A is a location, not part of the label; C belongs on the order, not on the tube; D is clinical information that does not go on the tube.
+**Q100: B** — Correct: inadequate pressure after the needle comes out is a common cause of a hematoma, since blood keeps leaking from the vein into the tissue [VERIFY: Akron Children's, preventing a hematoma (akron_childrens_performing_venipuncture.txt) + Hamad Medical Corporation, Complications 1 (hamad_venous_collection_complications.txt)]. Why not the others: A affects the specimen in the tube, not the patient's arm; C seating is the usual position for an outpatient and does not cause bleeding into the tissue; D concerns equipment disposal, not the puncture site.
 
 <!-- TAG: d3 -->

@@ -340,6 +340,21 @@ em { font-style: italic; }
 .compact th, .compact td { padding: 1pt 4pt; }
 .compact h4 { margin-top: 8pt; margin-bottom: 2pt; }
 .compact p { font-size: 9.5pt; line-height: 12pt; margin-top: 3pt; margin-bottom: 3pt; }
+.compact ul { margin: 2pt 0 4pt 0; padding-left: 14pt; }
+.compact li { font-size: 9.5pt; line-height: 12pt; margin: 0 0 2pt 0; }
+
+/* A back-matter h1 that may share a page with the section before it. */
+h1.runon { break-before: auto; page-break-before: auto; margin-top: 20pt; }
+
+/* Glossary: one paragraph per term, set in two columns. */
+.glossary { column-count: 2; column-gap: 16pt; }
+.glossary p { font-size: 9pt; line-height: 11pt; margin: 0 0 4pt 0; text-align: left; }
+
+/* Sources: one list item per source, small type, long URLs allowed to wrap. */
+.sources h4 { font-size: 9.5pt; margin-top: 8pt; margin-bottom: 2pt; }
+.sources { column-count: 2; column-gap: 14pt; }
+.sources ul { margin: 0; padding-left: 10pt; }
+.sources li { font-size: 8pt; line-height: 9.5pt; margin: 0 0 2pt 0; overflow-wrap: anywhere; }
 
 /* Answers-and-explanations sections (generate_book.py wraps them in .answers):
    set a step smaller than the teaching text to hold the page count (HESI
