@@ -1,0 +1,106 @@
+[
+ {
+  "file": "tjc_faq_abbreviations_do_not_use.txt",
+  "title": "The Joint Commission, Standards FAQ \"Managing Health Information: Use of Abbreviations, Acronyms, Symbols and Dose Designations\" (prohibited \"Do Not Use\" list; last updated Apr 21, 2026) + \"Do Not Use List/Prohibited Abbreviations\" page",
+  "url": "https://www.jointcommission.org/en-us/knowledge-library/support-center/standards-interpretation/standards-faqs/000001229",
+  "fetched": "2026-10-28",
+  "licence": "(c) Joint Commission; tier 2, attribute in print; paraphrase only",
+  "words": 689
+ },
+ {
+  "file": "medicare_hospice_care.txt",
+  "title": "Medicare.gov, Hospice care (coverage, eligibility)",
+  "url": "https://www.medicare.gov/coverage/hospice-care",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 1229
+ },
+ {
+  "file": "nccih_complementary_integrative.txt",
+  "title": "NIH NCCIH, Complementary, Alternative, or Integrative Health: What's In a Name?",
+  "url": "https://www.nccih.nih.gov/health/complementary-alternative-or-integrative-health-whats-in-a-name",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 1814
+ },
+ {
+  "file": "cms_value_based_programs.txt",
+  "title": "CMS, What are the value-based programs?",
+  "url": "https://www.cms.gov/medicare/quality/value-based-programs",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 223
+ },
+ {
+  "file": "healthcaregov_glossary_care_terms.txt",
+  "title": "HealthCare.gov Glossary: fee for service, accountable care organization, primary care, specialist, hospital outpatient care, inpatient care, hospice services, home health care",
+  "url": "https://www.healthcare.gov/glossary/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 267
+ },
+ {
+  "file": "medlineplus_types_of_providers.txt",
+  "title": "MedlinePlus Medical Encyclopedia, Types of health care providers",
+  "url": "https://medlineplus.gov/ency/article/001933.htm",
+  "fetched": "2026-10-28",
+  "licence": "NLM/A.D.A.M. licensed content; paraphrase only",
+  "words": 801
+ },
+ {
+  "file": "medlineplus_md_profession.txt",
+  "title": "MedlinePlus Medical Encyclopedia, Doctor of medicine profession (MD)",
+  "url": "https://medlineplus.gov/ency/article/001936.htm",
+  "fetched": "2026-10-28",
+  "licence": "NLM/A.D.A.M. licensed content; paraphrase only",
+  "words": 1722
+ },
+ {
+  "file": "medlineplus_nurse_practitioner.txt",
+  "title": "MedlinePlus Medical Encyclopedia, Nurse practitioner (NP)",
+  "url": "https://medlineplus.gov/ency/article/001934.htm",
+  "fetched": "2026-10-28",
+  "licence": "NLM/A.D.A.M. licensed content; paraphrase only",
+  "words": 541
+ },
+ {
+  "file": "medlineplus_medwords_tutorial.txt",
+  "title": "MedlinePlus, Understanding Medical Words Tutorial (PDF, NLM)",
+  "url": "https://medlineplus.gov/medwords/Tutorial_Understanding_Medical_Words.pdf",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 3378
+ },
+ {
+  "file": "bls_ooh_medical_assistants.txt",
+  "title": "BLS Occupational Outlook Handbook, Medical Assistants (PARTIAL WebFetch extract; curl refused 403)",
+  "url": "https://www.bls.gov/ooh/healthcare/medical-assistants.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 197
+ },
+ {
+  "file": "pmc3420852_prohibited_abbreviations.txt",
+  "title": "Horon K et al., Prohibited Abbreviations: Seeking to Educate, Not Enforce. Can J Hosp Pharm 2012;65(4):294-299 (PMC3420852)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3420852/",
+  "fetched": "2026-10-28",
+  "licence": "third-party article on PMC; fact-check/cross-check only; paraphrase only",
+  "words": 3606
+ },
+ {
+  "file": "pmc4252178_prohibited_abbreviations_emr.txt",
+  "title": "Ploessl C et al., Prohibited Abbreviations in Electronic Medical Records. Hosp Pharm 2014;49(9):790-791 (PMC4252178)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4252178/",
+  "fetched": "2026-10-28",
+  "licence": "third-party article on PMC; cross-check only; paraphrase only",
+  "words": 624
+ },
+ {
+  "file": "ismp_error_prone_abbreviations_page.txt",
+  "title": "ISMP, List of Error-Prone Abbreviations, Symbols, and Dose Designations (landing page; PDF not cached)",
+  "url": "https://www.ismp.org/recommendations/error-prone-abbreviations-list",
+  "fetched": "2026-10-28",
+  "licence": "(c) ISMP/ECRI; tier 2, attribute in print; paraphrase only",
+  "words": 213
+ }
+]

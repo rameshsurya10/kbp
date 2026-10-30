@@ -1,0 +1,18 @@
+[
+ {
+  "file": "finra_sie_faq_2026_10_22.txt",
+  "title": "FINRA SIE Exam and Exam Restructuring FAQ (re-fetch 2026-10-22; adds Jan 19, 2027 retake implementation date)",
+  "url": "https://www.finra.org/registration-exams-ce/qualification-exams/sie-and-exam-restructuring-faq",
+  "fetched": "2026-10-22",
+  "licence": "(c) FINRA; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 1070
+ },
+ {
+  "file": "finra_sie_exam_page_2026_10_22.txt",
+  "title": "FINRA Securities Industry Essentials (SIE) Exam page (re-fetch 2026-10-22; retake-change banner effective Jan 19, 2027)",
+  "url": "https://www.finra.org/registration-exams-ce/qualification-exams/securities-industry-essentials-exam",
+  "fetched": "2026-10-22",
+  "licence": "(c) FINRA; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 1023
+ }
+]

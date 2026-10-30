@@ -1,0 +1,43 @@
+https://www.jointcommission.org/en-us/knowledge-library/support-center/standards-interpretation/standards-faqs/000001229	fetched 2026-10-28
+Read in a Playwright browser tab 2026-10-28 (curl and WebFetch got HTTP 403); text copied from the page's accessibility snapshot. The list items below were run together on one line in the snapshot and are split one per line here; no wording changed.
+Linked as "Get the list" from https://www.jointcommission.org/en-us/knowledge-library/support-center/standards-interpretation/do-not-use-list-of-abbreviations
+
+Managing Health Information: Use of Abbreviations, Acronyms, Symbols and Dose Designations - Understanding the Requirements
+Manuals & Chapter: Ambulatory > Information Management (IM); Critical Access Hospital > IM; Office Based Surgery > IM; Behavioral Health Care and Human Services Accreditation > IM; Hospital and Hospital Clinics > IM; Home Care > IM; Laboratory > IM; Nursing Care Center > IM; Assisted Living Community > IM
+First Published: Apr 11, 2016
+Last updated: Apr 21, 2026
+
+FAQ Answer
+Any examples are for illustrative purposes only
+Intent
+Standardized formats and terminology help ensure consistency in use and understanding of information when used by different individuals for various purposes. Standardization also adds clarity to information when dealing with symbols and abbreviations that may have different meanings, depending on the context of use. Use of standardized formats for numeric values, such as medication dose designations and laboratory values add precision that reduces the risk of error when interpreting such information. The Joint Commission does not publish a list of approved abbreviations, etc.
+
+Standardization
+Organizations are expected to use standardized terminology, definitions, abbreviations, acronyms, symbols, and dose designations. Any reasonable approach to standardizing abbreviations, acronyms, symbols, etc. is acceptable. Examples include:
+Standardized abbreviations developed by the individual organization.
+Use of a published reference source. However, if multiple abbreviations, symbols, or acronyms are used for the same term, the organization clarifies what will be acceptable.
+Organizations are not required to have a list of approved abbreviations, symbols, etc., however, the organization must be able to provide evidence of their approach to standardized entries.
+
+Prohibited Abbreviations (^)
+Organizations are required to follow a list of prohibited abbreviations, acronyms, symbols, and dose designations, which, at a minimum, includes the following:
+U, u
+IU
+Q.D., QD, q.d., qd
+Q.O.D., QOD, q.o.d, qod
+Trailing zero (X.0 mg)
+Lack of leading zero (.X mg)
+MS
+MSO4
+MgSO4
+The prohibited list applies to all orders, preprinted forms, and medication-related documentation. Medication-related documentation can be either handwritten or electronic. Organizations may also wish to review other sources that have identified additional error-prone abbreviations, such as those published by the Institute for Safe Medication Practices.
+
+Use of a trailing zero
+A trailing zero may be used only when required to demonstrate the level of precision of the value being reported, such as for laboratory results, imaging studies that report the size of lesions, or catheter/tube sizes. It may not be used in medication orders or other medication-related documentation.
+
+^NOTE: Prohibited abbreviations that are hard coded into electronic health records by the software vendor in a manner that prevents the organization from editing, is acceptable. However, any user-defined or customizable fields/forms created by the organization must not include prohibited abbreviations, acronyms, etc. Medication labels that contain prohibited abbreviations from the manufacturer are acceptable. Organizations contemplating adding or upgrading CPOE/EMR systems should strive to eliminate prohibited abbreviations as well as acronyms, symbols and dose designations that may create risk from the software.
+
+--- From the linked page "Do Not Use List/Prohibited Abbreviations" (same fetch date):
+The "Do Not Use" list of abbreviations is available in the accreditation manual for hospitals and hospital clinics in the Information Management (IM) chapter as elements of performance (EPs) 2 and 3 under Standard IM.02.02.01: The hospital effectively manages the collection of health information.
+In 2001, Joint Commission issued a Sentinel Event Alert on the subject of medical abbreviations. A year later, its Board of Commissioners approved a National Patient Safety Goal requiring accredited organizations to develop and implement a list of abbreviations not to use. In 2004, Joint Commission created its "Do Not Use" list to meet that goal.
+In 2010, NPSG.02.02.01 was integrated into the Information Management (IM) chapter under Standard IM.02.02.01 as elements of performance 2 and 3 on prohibited abbreviations.
+The Institute for Safe Medication Practices has identified and published additional error-prone abbreviations.

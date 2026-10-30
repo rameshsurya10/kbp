@@ -1,0 +1,190 @@
+{
+ "paperback": {
+  "concept": "B. Charcoal + electric blue, lime seal, professional on the Manhattan waterfront",
+  "canvas_px": [
+   2588,
+   3376
+  ],
+  "trim_px": [
+   2550,
+   3300
+  ],
+  "bleed_px": 38,
+  "min_contrast": 4.83,
+  "min_contrast_at": "title:2",
+  "safe_zone_violations": [],
+  "sibling_palette_px_design": {
+   "hesi_royal": 0,
+   "hesi_gold": 0,
+   "psi_gold": 0,
+   "teas_teal": 0,
+   "teas_orange": 0,
+   "phleb_crimson": 0,
+   "phleb_crimson_dk": 0
+  },
+  "sibling_palette_px_in_photo": {
+   "hesi_royal": 0,
+   "hesi_gold": 0,
+   "psi_gold": 0,
+   "teas_teal": 3,
+   "teas_orange": 0,
+   "phleb_crimson": 0,
+   "phleb_crimson_dk": 0
+  },
+  "spelling_unknown": [],
+  "placeholder_hits": [],
+  "banned_claim_hits": [],
+  "missing_text": [],
+  "px_height_at_150w": {
+   "author": 2.2,
+   "subtitle": 3.6,
+   "title:2": 5.9,
+   "title:1": 34.1,
+   "badge:number": 7.7,
+   "badge:practice": 2.4,
+   "badge:questions": 2.9
+  },
+  "thumb_read_ok": true,
+  "sibling_guard_nudged_px": {
+   "design": 72,
+   "type_antialias": 151
+  },
+  "contrast": [
+   [
+    "author",
+    18.1
+   ],
+   [
+    "subtitle:1",
+    17.78
+   ],
+   [
+    "subtitle:1",
+    17.79
+   ],
+   [
+    "subtitle:2",
+    13.57
+   ],
+   [
+    "subtitle:2",
+    13.59
+   ],
+   [
+    "title:2",
+    4.83
+   ],
+   [
+    "title:1",
+    5.7
+   ],
+   [
+    "badge:number",
+    13.37
+   ],
+   [
+    "badge:practice",
+    13.0
+   ],
+   [
+    "badge:questions",
+    12.45
+   ]
+  ],
+  "AUDIT": "ALL PASS"
+ },
+ "ebook": {
+  "concept": "B. Charcoal + electric blue, lime seal, professional on the Manhattan waterfront",
+  "canvas_px": [
+   1600,
+   2560
+  ],
+  "trim_px": [
+   1600,
+   2560
+  ],
+  "bleed_px": 0,
+  "min_contrast": 4.83,
+  "min_contrast_at": "title:2",
+  "safe_zone_violations": [],
+  "sibling_palette_px_design": {
+   "hesi_royal": 0,
+   "hesi_gold": 0,
+   "psi_gold": 0,
+   "teas_teal": 0,
+   "teas_orange": 0,
+   "phleb_crimson": 0,
+   "phleb_crimson_dk": 0
+  },
+  "sibling_palette_px_in_photo": {
+   "hesi_royal": 0,
+   "hesi_gold": 0,
+   "psi_gold": 0,
+   "teas_teal": 1,
+   "teas_orange": 0,
+   "phleb_crimson": 0,
+   "phleb_crimson_dk": 0
+  },
+  "spelling_unknown": [],
+  "placeholder_hits": [],
+  "banned_claim_hits": [],
+  "missing_text": [],
+  "px_height_at_150w": {
+   "author": 2.1,
+   "subtitle": 3.6,
+   "title:2": 5.9,
+   "title:1": 42.0,
+   "badge:number": 7.8,
+   "badge:practice": 2.5,
+   "badge:questions": 3.1
+  },
+  "thumb_read_ok": true,
+  "sibling_guard_nudged_px": {
+   "design": 46,
+   "type_antialias": 118
+  },
+  "contrast": [
+   [
+    "author",
+    18.24
+   ],
+   [
+    "subtitle:1",
+    17.94
+   ],
+   [
+    "subtitle:1",
+    17.95
+   ],
+   [
+    "subtitle:2",
+    13.59
+   ],
+   [
+    "subtitle:2",
+    13.69
+   ],
+   [
+    "title:2",
+    4.83
+   ],
+   [
+    "title:1",
+    5.76
+   ],
+   [
+    "badge:number",
+    13.4
+   ],
+   [
+    "badge:practice",
+    13.1
+   ],
+   [
+    "badge:questions",
+    12.45
+   ]
+  ],
+  "AUDIT": "ALL PASS"
+ }
+}

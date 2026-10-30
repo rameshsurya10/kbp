@@ -1,0 +1,6523 @@
+https://healthit.gov/wp-content/uploads/2017/07/understanding-certified-health-it-2.pdf	fetched 2026-10-28
+Understanding Certified Health IT
+Browse criteria by clicking an icon from the wheel.
+
+CLINICAL
+PROCESSES
+
+Certification supports clinician
+engagement in clinical practice
+improvement and care coordination
+activities using health IT – including
+participation in CMS programs
+
+Interoperability
+is essential for systems
+
+to communicate
+
+HEALTH IT
+DESIGN &
+PERFORMANCE
+
+Patients
+
+can access and send
+their health information
+electronically
+
+Clinicians & Hospitals
+have tools for clinical processes,
+care coordination, a nd quality
+improvement
+
+CARE
+COORDINATION
+
+ELECTRONIC
+EXCHANGE
+
+2015 Edition
+Certification
+Criteria 
+Categories
+
+CLINICAL 
+QUALITY 
+MEASUREMENT
+
+Developers
+
+can assure their customers that
+their product meets recognized
+standards and functionality
+
+PRIVACY &
+SECURITY
+
+PUBLIC
+HEALTH
+PATIENT 
+ENGAGEMENT
+
+About the Certification Criteria
+There are sixty 2015 Edition health IT certification criteria, which are organized into the eight categories specified on the wheel above. ONC-Authorized
+Certification Bodies (ONC-ACBs) certify health IT products that have been successfully tested by an ONC-Authorized Testing Laboratory (ONC-ATL) to the
+certification criteria. These products are then listed on the Certified Health IT Product List (CHPL). We encourage clinicians to work with their health IT
+developers to determine if their products include the right set of certified functionality to support their practices and patients.
+Learn More
+2015 Edition Final Rule
+
+Understanding Certified Health IT
+CLINICAL
+PROCESSES
+
+Browse criteria by clicking an icon from the wheel.
+
+Interoperability
+is essential for systems
+
+to communicate
+
+Patients
+
+can access and send their health
+information electronically
+
+Clinicians & Hospitals
+have tools for clinical processes, care
+coordination, a nd quality improvement
+
+Certification supports
+
+clinician engagement in clinical practice
+improvement and care coordination
+activities using health IT – including
+participation in CMS programs
+
+CARE
+COORDINATION
+
+ELECTRONIC
+EXCHANGE
+
+HEALTH IT
+DESIGN &
+PERFORMANCE
+
+2015 Edition
+Certification
+Criteria 
+Categories
+
+CLINICAL 
+QUALITY 
+MEASUREMENT
+
+Developers
+
+can assure their customers that their product
+meets recognized standards and functionality
+
+PRIVACY &
+SECURITY
+
+PUBLIC
+HEALTH
+
+PATIENT 
+ENGAGEMENT
+
+About the Certification Criteria
+There are sixty 2015 Edition health IT certification criteria, which are
+organized into the eight categories specified on the wheel above. ONCAuthorized Certification Bodies (ONC-ACBs) certify health IT products that
+have been successfully tested by an ONC-Authorized Testing Laboratory
+(ONC-ATL) to the certification criteria. These products are then listed on the
+Certified Health IT Product List (CHPL). We encourage clinicians to work with
+their health IT developers to determine if their products include the right set
+of certified functionality to support their practices and patients.
+
+Clinical
+Processes
+1. Computerized Provider Order
+Entry (CPOE) – Medications
+
+8. Medication Allergy List
+
+2. Computerized Provider Order
+Entry (CPOE) – Laboratory
+
+10. Drug-formulary And
+Preferred Drug List Checks
+
+3. Computerized Provider Order
+Entry (CPOE) – Diagnostic Imaging
+4. Drug-drug, Drug-allergy
+Interaction Checks for CPOE
+5. Demographics
+6. Problem List
+7. Medication List
+
+9. Clinical Decision Support (CDS)
+
+11. Smoking Status
+12. Family Health History
+13. Patient-specific 
+Education Resources
+14. Implantable Device List
+15. Social, Psychological, 
+And Behavioral Data
+
+Understanding Certified Health IT
+CLINICAL
+PROCESSES
+
+Browse criteria by clicking an icon from the wheel.
+
+Certification supports
+
+Interoperability
+
+clinician engagement in clinical practice
+improvement and care coordination
+activities using health IT – including
+participation in CMS programs
+
+is essential for systems
+
+to communicate
+
+Patients
+
+can access and send their health
+information electronically
+
+Clinicians & Hospitals
+have tools for clinical processes, care
+coordination, a nd quality improvement
+
+CARE
+COORDINATION
+
+ELECTRONIC
+EXCHANGE
+
+HEALTH IT
+DESIGN &
+PERFORMANCE
+
+2015 Edition
+Certification
+Criteria 
+Categories
+
+CLINICAL 
+QUALITY 
+MEASUREMENT
+
+Developers
+
+can assure their customers that their product
+meets recognized standards and functionality
+
+PRIVACY &
+SECURITY
+
+PUBLIC
+HEALTH
+
+PATIENT 
+ENGAGEMENT
+
+1. Computerized Provider Order Entry (CPOE) — Medications
+Computerized Provider Order Entry (CPOE) allows clinicians to place orders electronically for
+transmission to the intended recipient such as a pharmacy. The CPOE certification criterion
+was split into three separate categories with each criterion focused on one of three order types:
+medications, laboratory, and diagnostic imaging. This supports health IT developers to develop
+order-specific CPOE adaptations and provide more implementation flexibility.
+CPOE for medication ordering can reduce errors related to poor handwriting or the transcription
+of medication orders. CPOE can also enable automated drug-drug and drug-allergy interaction
+checks. In addition, medication information is updated in the patient’s medical record and
+becomes easily available for follow-up visits.
+
+1. Computerized Provider Order
+Entry (CPOE) – Medications
+
+8. Medication Allergy List
+
+2. Computerized Provider Order
+Entry (CPOE) – Laboratory
+
+10. Drug-formulary And
+Preferred Drug List Checks
+
+3. Computerized Provider Order
+Entry (CPOE) – Diagnostic Imaging
+4. Drug-drug, Drug-allergy
+Interaction Checks for CPOE
+5. Demographics
+
+Supplementary Resources
+Certification Companion Guide 			
+
+Clinical
+Processes
+
+Test Procedure
+
+6. Problem List
+7. Medication List
+
+9. Clinical Decision Support (CDS)
+
+11. Smoking Status
+12. Family Health History
+13. Patient-specific 
+Education Resources
+14. Implantable Device List
+15. Social, Psychological, 
+And Behavioral Data
+
+Understanding Certified Health IT
+CLINICAL
+PROCESSES
+
+Browse criteria by clicking an icon from the wheel.
+
+Certification supports
+
+Interoperability
+
+clinician engagement in clinical practice
+improvement and care coordination
+activities using health IT – including
+participation in CMS programs
+
+is essential for systems
+
+to communicate
+
+Patients
+
+can access and send their health
+information electronically
+
+Clinicians & Hospitals
+have tools for clinical processes, care
+coordination, and quality improvement
+
+CARE
+COORDINATION
+
+ELECTRONIC
+EXCHANGE
+
+HEALTH IT
+DESIGN &
+PERFORMANCE
+
+2015 Edition
+Certification
+Criteria 
+Categories
+
+CLINICAL 
+QUALITY 
+MEASUREMENT
+
+Developers
+
+can assure their customers that their product
+meets recognized standards and functionality
+
+PRIVACY &
+SECURITY
+
+PUBLIC
+HEALTH
+
+PATIENT 
+ENGAGEMENT
+
+2. Computerized Provider Order Entry (CPOE) — Laboratory
+Computerized Provider Order Entry (CPOE) allows clinicians to place orders electronically for
+transmission to the intended recipient such as a laboratory. The CPOE certification criterion
+was split into three separate categories with each criterion focused on one of three order types:
+medications, laboratory, and diagnostic imaging. This supports health IT developers to develop
+order-specific CPOE adaptations and provide more implementation flexibility.
+In using CPOE for laboratory orders, orders are incorporated with patient information, which can
+then be transmitted quickly to the laboratory.
+
+1. Computerized Provider Order
+Entry (CPOE) – Medications
+
+8. Medication Allergy List
+
+2. Computerized Provider Order
+Entry (CPOE) – Laboratory
+
+10. Drug-formulary And
+Preferred Drug List Checks
+
+3. Computerized Provider Order
+Entry (CPOE) – Diagnostic Imaging
+4. Drug-drug, Drug-allergy
+Interaction Checks for CPOE
+
+Supplementary Resources
+Certification Companion Guide 			
+
+Clinical
+Processes
+
+Test Procedure
+
+5. Demographics
+6. Problem List
+7. Medication List
+
+9. Clinical Decision Support (CDS)
+
+11. Smoking Status
+12. Family Health History
+13. Patient-specific 
+Education Resources
+14. Implantable Device List
+15. Social, Psychological, 
+And Behavioral Data
+
+Understanding Certified Health IT
+CLINICAL
+PROCESSES
+
+Browse criteria by clicking an icon from the wheel.
+
+Certification supports
+
+Interoperability
+
+clinician engagement in clinical practice
+improvement and care coordination
+activities using health IT – including
+participation in CMS programs
+
+is essential for systems
+
+to communicate
+
+Patients
+
+can access and send their health
+information electronically
+
+Clinicians & Hospitals
+have tools for clinical processes, care
+coordination, and quality improvement
+
+CARE
+COORDINATION
+
+ELECTRONIC
+EXCHANGE
+
+HEALTH IT
+DESIGN &
+PERFORMANCE
+
+2015 Edition
+Certification
+Criteria 
+Categories
+
+CLINICAL 
+QUALITY 
+MEASUREMENT
+
+Developers
+
+can assure their customers that their product
+meets recognized standards and functionality
+
+PRIVACY &
+SECURITY
+
+PUBLIC
+HEALTH
+
+PATIENT 
+ENGAGEMENT
+
+3. Computerized Provider Order Entry (CPOE) — Diagnostic Imaging
+Computerized Provider Order Entry (CPOE) allows clinicians to place orders electronically for
+transmission to the intended recipient such as a radiology department. The CPOE certification
+criterion was split into three separate categories with each criterion focused on one of three
+order types: medications, laboratory, and diagnostic imaging. This supports health IT developers
+to develop order-specific CPOE adaptations and provide more implementation flexibility.
+In using CPOE for diagnostic imaging, orders are incorporated with patient information, which
+can then be transmitted quickly to the radiology department. This also enables computerized
+decision support to aid clinicians in choosing the best imaging to order.
+
+1. Computerized Provider Order 
+Entry (CPOE) – Medications
+
+8. Medication Allergy List
+
+2. Computerized Provider Order 
+Entry (CPOE) – Laboratory
+
+10. Drug-formulary And
+Preferred Drug List Checks
+
+3. Computerized Provider Order
+Entry (CPOE) – Diagnostic Imaging
+4. Drug-drug, Drug-allergy 
+Interaction Checks for CPOE
+5. Demographics
+
+Supplementary Resources
+Certification Companion Guide 			
+
+Clinical
+Processes
+
+Test Procedure
+
+6. Problem List
+7. Medication List
+
+9. Clinical Decision Support (CDS)
+
+11. Smoking Status
+12. Family Health History
+13. Patient-specific 
+Education Resources
+14. Implantable Device List
+15. Social, Psychological, 
+And Behavioral Data
+
+Understanding Certified Health IT
+CLINICAL
+PROCESSES
+
+Browse criteria by clicking an icon from the wheel.
+
+Certification supports
+
+Interoperability
+
+clinician engagement in clinical practice
+improvement and care coordination
+activities using health IT – including
+participation in CMS programs
+
+is essential for systems
+
+to communicate
+
+Patients
+
+can access and send their health
+information electronically
+
+Clinicians & Hospitals
+have tools for clinical processes, care
+coordination, and quality improvement
+
+CARE
+COORDINATION
+
+ELECTRONIC
+EXCHANGE
+
+HEALTH IT
+DESIGN &
+PERFORMANCE
+
+2015 Edition
+Certification
+Criteria 
+Categories
+
+CLINICAL 
+QUALITY 
+MEASUREMENT
+
+Developers
+
+can assure their customers that their product
+meets recognized standards and functionality
+
+PRIVACY &
+SECURITY
+
+PUBLIC
+HEALTH
+
+PATIENT 
+ENGAGEMENT
+
+4. Drug-drug, Drug-allergy Interaction Checks for CPOE
+CPOE drug interaction capabilities gives real-time information on contraindications and/
+or possible medication interactions at the time of ordering, minimizing the potential for
+adverse events or pharmacy call-backs. This capability can provide clinical decision support
+by displaying multiple types of information, including: drug-disease interactions, drug-allergy
+interactions, drug-frequency ranges, drug-dosage ranges, drug-drug interactions, drug-renal
+function dose adjustment, drug-laboratory monitoring requirements, and drug-age dosage
+adjustments, which can improve medication safety and effectiveness.
+
+1. Computerized Provider Order 
+Entry (CPOE) – Medications
+
+8. Medication Allergy List
+
+2. Computerized Provider Order 
+Entry (CPOE) – Laboratory
+
+10. Drug-formulary And
+Preferred Drug List Checks
+
+3. Computerized Provider Order Entry
+(CPOE) – Diagnostic Imaging
+4. Drug-drug, Drug-allergy 
+Interaction Checks for CPOE
+5. Demographics
+
+Supplementary Resources
+Certification Companion Guide 			
+
+Clinical
+Processes
+
+Test Procedure
+
+6. Problem List
+7. Medication List
+
+9. Clinical Decision Support (CDS)
+
+11. Smoking Status
+12. Family Health History
+13. Patient-specific 
+Education Resources
+14. Implantable Device List
+15. Social, Psychological, 
+And Behavioral Data
+
+Understanding Certified Health IT
+CLINICAL
+PROCESSES
+
+Browse criteria by clicking an icon from the wheel.
+
+Certification supports
+
+Interoperability
+
+clinician engagement in clinical practice
+improvement and care coordination
+activities using health IT – including
+participation in CMS programs
+
+is essential for systems
+
+to communicate
+
+Patients
+
+can access and send their health
+information electronically
+
+Clinicians & Hospitals
+have tools for clinical processes, care
+coordination, and quality improvement
+
+CARE
+COORDINATION
+
+ELECTRONIC
+EXCHANGE
+
+HEALTH IT
+DESIGN &
+PERFORMANCE
+
+2015 Edition
+Certification
+Criteria 
+Categories
+
+CLINICAL 
+QUALITY 
+MEASUREMENT
+
+Developers
+
+can assure their customers that their product
+meets recognized standards and functionality
+
+PRIVACY &
+SECURITY
+
+PUBLIC
+HEALTH
+
+PATIENT 
+ENGAGEMENT
+
+5. Demographics
+Proper patient identification, patient safety, and efficient practice management require
+capturing accurate demographic information. Maintaining these data is essential for these
+purposes and supports population health activities. The demographic certification criterion
+supports the capture of patient health information with the granularity necessary to help
+clinicians identify opportunities for care improvement. This criterion confirms that a user can
+record, change, and access patient demographic data such as race and/or races, ethnicity and/or
+ethnicities, preferred language, sex, sexual orientation, gender identity, and date of birth.
+
+Supplementary Resources
+Certification Companion Guide 			
+
+Test Procedure
+
+Clinical
+Processes
+1. Computerized Provider Order 
+Entry (CPOE) – Medications
+
+8. Medication Allergy List
+
+2. Computerized Provider Order 
+Entry (CPOE) – Laboratory
+
+10. Drug-formulary And
+Preferred Drug List Checks
+
+3. Computerized Provider Order
+Entry (CPOE) – Diagnostic Imaging
+4. Drug-drug, Drug-allergy 
+Interaction Checks for CPOE
+5. Demographics
+6. Problem List
+7. Medication List
+
+9. Clinical Decision Support (CDS)
+
+11. Smoking Status
+12. Family Health History
+13. Patient-specific 
+Education Resources
+14. Implantable Device List
+15. Social, Psychological, 
+And Behavioral Data
+
+Understanding Certified Health IT
+CLINICAL
+PROCESSES
+
+Browse criteria by clicking an icon from the wheel.
+
+Certification supports
+
+Interoperability
+
+clinician engagement in clinical practice
+improvement and care coordination
+activities using health IT – including
+participation in CMS programs
+
+is essential for systems
+
+to communicate
+
+Patients
+
+can access and send their health
+information electronically
+
+Clinicians & Hospitals
+have tools for clinical processes, care
+coordination, and quality improvement
+
+CARE
+COORDINATION
+
+ELECTRONIC
+EXCHANGE
+
+HEALTH IT
+DESIGN &
+PERFORMANCE
+
+2015 Edition
+Certification
+Criteria 
+Categories
+
+CLINICAL 
+QUALITY 
+MEASUREMENT
+
+Developers
+
+can assure their customers that their product
+meets recognized standards and functionality
+
+PRIVACY &
+SECURITY
+
+PUBLIC
+HEALTH
+
+PATIENT 
+ENGAGEMENT
+
+6. Problem List
+The problem list contains the patient’s current health problems, injuries, chronic conditions, and
+other factors that affect the overall health and well-being of the patient. The problem list may
+also contain other information such as when an illness or injury occurred, as well as when or if it
+resolved. Accurate active problem lists have been a pillar of efficient and effective primary care
+for years, providing a snapshot of a patient’s current health issues.
+
+1. Computerized Provider Order 
+Entry (CPOE) – Medications
+
+8. Medication Allergy List
+
+2. Computerized Provider Order 
+Entry (CPOE) – Laboratory
+
+10. Drug-formulary And
+Preferred Drug List Checks
+
+3. Computerized Provider Order
+Entry (CPOE) – Diagnostic Imaging
+
+Supplementary Resources
+Certification Companion Guide 			
+
+Clinical
+Processes
+
+Test Procedure
+
+4. Drug-drug, Drug-allergy 
+Interaction Checks for CPOE
+5. Demographics
+6. Problem List
+7. Medication List
+
+9. Clinical Decision Support (CDS)
+
+11. Smoking Status
+12. Family Health History
+13. Patient-specific 
+Education Resources
+14. Implantable Device List
+15. Social, Psychological, 
+And Behavioral Data
+
+Understanding Certified Health IT
+CLINICAL
+PROCESSES
+
+Browse criteria by clicking an icon from the wheel.
+
+Certification supports
+
+Interoperability
+
+clinician engagement in clinical practice
+improvement and care coordination
+activities using health IT – including
+participation in CMS programs
+
+is essential for systems
+
+to communicate
+
+Patients
+
+can access and send their health
+information electronically
+
+Clinicians & Hospitals
+have tools for clinical processes, care
+coordination, and quality improvement
+
+CARE
+COORDINATION
+
+ELECTRONIC
+EXCHANGE
+
+HEALTH IT
+DESIGN &
+PERFORMANCE
+
+2015 Edition
+Certification
+Criteria 
+Categories
+
+CLINICAL 
+QUALITY 
+MEASUREMENT
+
+Developers
+
+can assure their customers that their product
+meets recognized standards and functionality
+
+PRIVACY &
+SECURITY
+
+PUBLIC
+HEALTH
+
+PATIENT 
+ENGAGEMENT
+
+7. Medication List
+Along with an active problem list, having the electronic list of active and historical medications
+helps streamline visits, allows for the most efficient use of clinical staff, and makes on-call
+coverage safer and easier. Many practices develop a more comprehensive medication list by
+including over the counter drugs (OTCs), vitamins, and herbal or other types of nutritional
+supplements. In addition, having a current medication list for patient review at each patient visit
+
+1. Computerized Provider Order 
+Entry (CPOE) – Medications
+
+8. Medication Allergy List
+
+2. Computerized Provider Order 
+Entry (CPOE) – Laboratory
+
+10. Drug-formulary And
+Preferred Drug List Checks
+
+3. Computerized Provider Order
+Entry (CPOE) – Diagnostic Imaging
+
+helps patients to engage more fully with their care.
+
+4. Drug-drug, Drug-allergy 
+Interaction Checks for CPOE
+
+Supplementary Resources
+Certification Companion Guide 			
+
+Clinical
+Processes
+
+Test Procedure
+
+5. Demographics
+6. Problem List
+7. Medication List
+
+9. Clinical Decision Support (CDS)
+
+11. Smoking Status
+12. Family Health History
+13. Patient-specific 
+Education Resources
+14. Implantable Device List
+15. Social, Psychological, 
+And Behavioral Data
+
+Understanding Certified Health IT
+CLINICAL
+PROCESSES
+
+Browse criteria by clicking an icon from the wheel.
+
+Certification supports
+
+Interoperability
+
+clinician engagement in clinical practice
+improvement and care coordination
+activities using health IT – including
+participation in CMS programs
+
+is essential for systems
+
+to communicate
+
+Patients
+
+can access and send their health
+information electronically
+
+Clinicians & Hospitals
+have tools for clinical processes, care
+coordination, and quality improvement
+
+CARE
+COORDINATION
+
+ELECTRONIC
+EXCHANGE
+
+HEALTH IT
+DESIGN &
+PERFORMANCE
+
+2015 Edition
+Certification
+Criteria 
+Categories
+
+CLINICAL 
+QUALITY 
+MEASUREMENT
+
+Developers
+
+can assure their customers that their product
+meets recognized standards and functionality
+
+PRIVACY &
+SECURITY
+
+PUBLIC
+HEALTH
+
+PATIENT 
+ENGAGEMENT
+
+8. Medication Allergy List
+Maintaining a list of known medication allergies for each patient is essential for safe patient care.
+Having this information available electronically allows for easy review when prescribing new
+medications to a patient.
+
+Supplementary Resources
+Certification Companion Guide 			
+
+Test Procedure
+
+Clinical
+Processes
+1. Computerized Provider Order 
+Entry (CPOE) – Medications
+
+8. Medication Allergy List
+
+2. Computerized Provider Order 
+Entry (CPOE) – Laboratory
+
+10. Drug-formulary And
+Preferred Drug List Checks
+
+3. Computerized Provider Order
+Entry (CPOE) – Diagnostic Imaging
+4. Drug-drug, Drug-allergy 
+Interaction Checks for CPOE
+5. Demographics
+6. Problem List
+7. Medication List
+
+9. Clinical Decision Support (CDS)
+
+11. Smoking Status
+12. Family Health History
+13. Patient-specific 
+Education Resources
+14. Implantable Device List
+15. Social, Psychological, 
+And Behavioral Data
+
+Understanding Certified Health IT
+CLINICAL
+PROCESSES
+
+Browse criteria by clicking an icon from the wheel.
+
+Certification supports
+
+Interoperability
+
+clinician engagement in clinical practice
+improvement and care coordination
+activities using health IT – including
+participation in CMS programs
+
+is essential for systems
+
+to communicate
+
+Patients
+
+can access and send their health
+information electronically
+
+Clinicians & Hospitals
+have tools for clinical processes, care
+coordination, and quality improvement
+
+CARE
+COORDINATION
+
+ELECTRONIC
+EXCHANGE
+
+HEALTH IT
+DESIGN &
+PERFORMANCE
+
+2015 Edition
+Certification
+Criteria 
+Categories
+
+CLINICAL 
+QUALITY 
+MEASUREMENT
+
+Developers
+
+can assure their customers that their product
+meets recognized standards and functionality
+
+PRIVACY &
+SECURITY
+
+PUBLIC
+HEALTH
+
+PATIENT 
+ENGAGEMENT
+
+9. Clinical Decision Support (CDS)
+Clinical decision support provides relevant knowledge and person-specific information,
+intelligently filtered or presented at appropriate times, to increase quality of care and enhance
+health outcomes. CDS can be developed for multiple users, including clinicians, staff, and
+patients. CDS encompasses a variety of tools to enhance decision-making in the clinical
+workflow. These tools include contextually relevant reference information, clinical guidelines,
+condition-specific order sets, focused patient data reports and summaries, documentation
+templates, diagnostic support including drug-disease interaction checking, alerts, and
+reminders, among other tools.
+
+Supplementary Resources
+Certification Companion Guide 			
+
+Test Procedure
+
+Clinical
+Processes
+1. Computerized Provider Order 
+Entry (CPOE) – Medications
+
+8. Medication Allergy List
+
+2. Computerized Provider Order 
+Entry (CPOE) – Laboratory
+
+10. Drug-formulary And
+Preferred Drug List Checks
+
+3. Computerized Provider Order
+Entry (CPOE) – Diagnostic Imaging
+4. Drug-drug, Drug-allergy 
+Interaction Checks for CPOE
+5. Demographics
+6. Problem List
+7. Medication List
+
+9. Clinical Decision Support (CDS)
+
+11. Smoking Status
+12. Family Health History
+13. Patient-specific 
+Education Resources
+14. Implantable Device List
+15. Social, Psychological, 
+And Behavioral Data
+
+Understanding Certified Health IT
+CLINICAL
+PROCESSES
+
+Browse criteria by clicking an icon from the wheel.
+
+Certification supports
+
+Interoperability
+
+clinician engagement in clinical practice
+improvement and care coordination
+activities using health IT – including
+participation in CMS programs
+
+is essential for systems
+
+to communicate
+
+Patients
+
+can access and send their health
+information electronically
+
+Clinicians & Hospitals
+have tools for clinical processes, care
+coordination, and quality improvement
+
+CARE
+COORDINATION
+
+ELECTRONIC
+EXCHANGE
+
+HEALTH IT
+DESIGN &
+PERFORMANCE
+
+2015 Edition
+Certification
+Criteria 
+Categories
+
+CLINICAL 
+QUALITY 
+MEASUREMENT
+
+Developers
+
+can assure their customers that their product
+meets recognized standards and functionality
+
+PRIVACY &
+SECURITY
+
+PUBLIC
+HEALTH
+
+PATIENT 
+ENGAGEMENT
+
+10. Drug-formulary and Preferred Drug List Checks
+An automated drug-formulary and preferred drug list enables a clinician to more easily and
+effectively identify medications approved (or preferred) to be prescribed for a patient based on
+the patient’s health insurance or health system/hospital policy. This can help reduce unforeseen
+medication costs when the patient picks up their prescriptions and inform discussions between
+the patient and clinician at the point of prescribing.
+
+1. Computerized Provider Order 
+Entry (CPOE) – Medications
+
+8. Medication Allergy List
+
+2. Computerized Provider Order 
+Entry (CPOE) – Laboratory
+
+10. Drug-formulary And
+Preferred Drug List Checks
+
+3. Computerized Provider Order
+Entry (CPOE) – Diagnostic Imaging
+
+Supplementary Resources
+Certification Companion Guide 			
+
+Clinical
+Processes
+
+Test Procedure
+
+4. Drug-drug, Drug-allergy 
+Interaction Checks for CPOE
+5. Demographics
+6. Problem List
+7. Medication List
+
+9. Clinical Decision Support (CDS)
+
+11. Smoking Status
+12. Family Health History
+13. Patient-specific 
+Education Resources
+14. Implantable Device List
+15. Social, Psychological, 
+And Behavioral Data
+
+Understanding Certified Health IT
+CLINICAL
+PROCESSES
+
+Browse criteria by clicking an icon from the wheel.
+
+Certification supports
+
+Interoperability
+
+clinician engagement in clinical practice
+improvement and care coordination
+activities using health IT – including
+participation in CMS programs
+
+is essential for systems
+
+to communicate
+
+Patients
+
+can access and send their health
+information electronically
+
+Clinicians & Hospitals
+have tools for clinical processes, care
+coordination, and quality improvement
+
+CARE
+COORDINATION
+
+ELECTRONIC
+EXCHANGE
+
+HEALTH IT
+DESIGN &
+PERFORMANCE
+
+2015 Edition
+Certification
+Criteria 
+Categories
+
+CLINICAL 
+QUALITY 
+MEASUREMENT
+
+Developers
+
+can assure their customers that their product
+meets recognized standards and functionality
+
+PRIVACY &
+SECURITY
+
+PUBLIC
+HEALTH
+
+PATIENT 
+ENGAGEMENT
+
+11. Smoking Status
+Tobacco use and tobacco-related illness represents the single greatest preventable health risk
+to patients in the United States. There is clear and compelling evidence that clinician interest in
+
+Clinical
+Processes
+1. Computerized Provider Order 
+Entry (CPOE) – Medications
+
+8. Medication Allergy List
+
+use this information to tailor discussions and specific care plans with a patient.
+
+2. Computerized Provider Order 
+Entry (CPOE) – Laboratory
+
+Supplementary Resources
+
+3. Computerized Provider Order
+Entry (CPOE) – Diagnostic Imaging
+
+10. Drug-formulary And
+Preferred Drug List Checks
+
+a patient’s tobacco use can be an important first step in durable cessation, and the simple act of
+asking and recording a patient’s use of tobacco can have a profound benefit. Clinicians can also
+
+Certification Companion Guide 			
+
+Test Procedure
+
+4. Drug-drug, Drug-allergy 
+Interaction Checks for CPOE
+5. Demographics
+6. Problem List
+7. Medication List
+
+9. Clinical Decision Support (CDS)
+
+11. Smoking Status
+12. Family Health History
+13. Patient-specific 
+Education Resources
+14. Implantable Device List
+15. Social, Psychological, 
+And Behavioral Data
+
+Understanding Certified Health IT
+CLINICAL
+PROCESSES
+
+Browse criteria by clicking an icon from the wheel.
+
+Certification supports
+
+Interoperability
+
+clinician engagement in clinical practice
+improvement and care coordination
+activities using health IT – including
+participation in CMS programs
+
+is essential for systems
+
+to communicate
+
+Patients
+
+can access and send their health
+information electronically
+
+Clinicians & Hospitals
+have tools for clinical processes, care
+coordination, and quality improvement
+
+CARE
+COORDINATION
+
+ELECTRONIC
+EXCHANGE
+
+HEALTH IT
+DESIGN &
+PERFORMANCE
+
+2015 Edition
+Certification
+Criteria 
+Categories
+
+CLINICAL 
+QUALITY 
+MEASUREMENT
+
+Developers
+
+can assure their customers that their product
+meets recognized standards and functionality
+
+PRIVACY &
+SECURITY
+
+PUBLIC
+HEALTH
+
+PATIENT 
+ENGAGEMENT
+
+12. Family Health History
+Capturing family health history electronically can help to inform clinical decision support (CDS)
+for screening and prevention of illnesses or conditions that a patient may be at increased risk
+
+Clinical
+Processes
+1. Computerized Provider Order 
+Entry (CPOE) – Medications
+
+8. Medication Allergy List
+
+collection of duplicate information across settings.
+
+2. Computerized Provider Order 
+Entry (CPOE) – Laboratory
+
+Supplementary Resources
+
+3. Computerized Provider Order
+Entry (CPOE) – Diagnostic Imaging
+
+10. Drug-formulary And
+Preferred Drug List Checks
+
+for due to their family health history. In addition to potentially reducing costs and improving
+population health, capturing this information once can improve efficiencies by minimizing the
+
+Certification Companion Guide 			
+
+Test Procedure
+
+4. Drug-drug, Drug-allergy 
+Interaction Checks for CPOE
+5. Demographics
+6. Problem List
+7. Medication List
+
+9. Clinical Decision Support (CDS)
+
+11. Smoking Status
+12. Family Health History
+13. Patient-specific 
+Education Resources
+14. Implantable Device List
+15. Social, Psychological, 
+And Behavioral Data
+
+Understanding Certified Health IT
+CLINICAL
+PROCESSES
+
+Browse criteria by clicking an icon from the wheel.
+
+Certification supports
+
+Interoperability
+
+clinician engagement in clinical practice
+improvement and care coordination
+activities using health IT – including
+participation in CMS programs
+
+is essential for systems
+
+to communicate
+
+Patients
+
+can access and send their health
+information electronically
+
+Clinicians & Hospitals
+have tools for clinical processes, care
+coordination, and quality improvement
+
+CARE
+COORDINATION
+
+ELECTRONIC
+EXCHANGE
+
+HEALTH IT
+DESIGN &
+PERFORMANCE
+
+2015 Edition
+Certification
+Criteria 
+Categories
+
+CLINICAL 
+QUALITY 
+MEASUREMENT
+
+Developers
+
+can assure their customers that their product
+meets recognized standards and functionality
+
+PRIVACY &
+SECURITY
+
+PUBLIC
+HEALTH
+
+PATIENT 
+ENGAGEMENT
+
+13. Patient-specific Education Resources
+Patient-specific education is designed to help patients both understand and make better
+decisions about their health. These resources may come in the form of articles, videos, and
+images, all of which allow the patient to better understand their health and make informed
+health decisions.
+
+Supplementary Resources
+Certification Companion Guide 			
+
+Test Procedure
+
+Clinical
+Processes
+1. Computerized Provider Order 
+Entry (CPOE) – Medications
+
+8. Medication Allergy List
+
+2. Computerized Provider Order 
+Entry (CPOE) – Laboratory
+
+10. Drug-formulary And
+Preferred Drug List Checks
+
+3. Computerized Provider Order
+Entry (CPOE) – Diagnostic Imaging
+4. Drug-drug, Drug-allergy 
+Interaction Checks for CPOE
+5. Demographics
+6. Problem List
+7. Medication List
+
+9. Clinical Decision Support (CDS)
+
+11. Smoking Status
+12. Family Health History
+13. Patient-specific 
+Education Resources
+14. Implantable Device List
+15. Social, Psychological, 
+And Behavioral Data
+
+Understanding Certified Health IT
+CLINICAL
+PROCESSES
+
+Browse criteria by clicking an icon from the wheel.
+
+Certification supports
+
+Interoperability
+
+clinician engagement in clinical practice
+improvement and care coordination
+activities using health IT – including
+participation in CMS programs
+
+is essential for systems
+
+to communicate
+
+Patients
+
+can access and send their health
+information electronically
+
+Clinicians & Hospitals
+have tools for clinical processes, care
+coordination, and quality improvement
+
+CARE
+COORDINATION
+
+ELECTRONIC
+EXCHANGE
+
+HEALTH IT
+DESIGN &
+PERFORMANCE
+
+2015 Edition
+Certification
+Criteria 
+Categories
+
+CLINICAL 
+QUALITY 
+MEASUREMENT
+
+Developers
+
+can assure their customers that their product
+meets recognized standards and functionality
+
+PRIVACY &
+SECURITY
+
+PUBLIC
+HEALTH
+
+PATIENT 
+ENGAGEMENT
+
+14. Implantable Device List
+Integrating unique device identifiers (UDIs) into certified health IT supports clinicians to better
+track the safety and performance of devices used by their patients regardless of setting or
+specialty. In the event of a product recall this information can help clinicians to identify all
+potentially affected patients. It can also allow clinicians to identify trends in outcomes related
+to a particular device. Having implantable device information available across the patient’s care
+continuum can help clinicians to make the best care decisions.
+
+1. Computerized Provider Order 
+Entry (CPOE) – Medications
+
+8. Medication Allergy List
+
+2. Computerized Provider Order 
+Entry (CPOE) – Laboratory
+
+10. Drug-formulary And
+Preferred Drug List Checks
+
+3. Computerized Provider Order
+Entry (CPOE) – Diagnostic Imaging
+4. Drug-drug, Drug-allergy 
+Interaction Checks for CPOE
+
+Supplementary Resources
+Certification Companion Guide 			
+
+Clinical
+Processes
+
+Test Procedure
+
+5. Demographics
+6. Problem List
+7. Medication List
+
+9. Clinical Decision Support (CDS)
+
+11. Smoking Status
+12. Family Health History
+13. Patient-specific 
+Education Resources
+14. Implantable Device List
+15. Social, Psychological, 
+And Behavioral Data
+
+Understanding Certified Health IT
+CLINICAL
+PROCESSES
+
+Browse criteria by clicking an icon from the wheel.
+
+Certification supports
+
+Interoperability
+
+clinician engagement in clinical practice
+improvement and care coordination
+activities using health IT – including
+participation in CMS programs
+
+is essential for systems
+
+to communicate
+
+Patients
+
+can access and send their health
+information electronically
+
+Clinicians & Hospitals
+have tools for clinical processes, care
+coordination, and quality improvement
+
+CARE
+COORDINATION
+
+ELECTRONIC
+EXCHANGE
+
+HEALTH IT
+DESIGN &
+PERFORMANCE
+
+2015 Edition
+Certification
+C
+ riteria 
+Categories
+
+CLINICAL 
+QUALITY 
+MEASUREMENT
+
+Developers
+
+can assure their customers that their product
+meets recognized standards and functionality
+
+PRIVACY &
+SECURITY
+
+PUBLIC
+HEALTH
+
+PATIENT 
+ENGAGEMENT
+
+15. Social, Psychological, and Behavioral Data
+The capture of social, psychological, and behavioral data (also known as social determinants of
+health) can help to provide a more complete view of a patient’s overall health status. This in turn
+can help the clinician make more appropriate decisions, enhancing patient care and outcomes.
+This information can also help the health care team to identify patients with elevated risk factors
+and reduce health disparities. Examples of this type of information include financial resource
+strain, education level, amount of stress, depression, physical activity level, alcohol use,
+recreational drug use, social connection and isolation, and exposure to violence (i.e., intimate
+partner violence). This data can improve care coordination and lead to the identification of
+appropriate social supports and community resources.
+
+1. Computerized Provider Order
+Entry (CPOE) – Medications
+
+8. Medication Allergy List
+
+2. Computerized Provider Order
+Entry (CPOE) – Laboratory
+
+10. Drug-formulary And
+Preferred Drug List Checks
+
+3. Computerized Provider Order
+Entry (CPOE) – Diagnostic Imaging
+4. Drug-drug, Drug-allergy
+Interaction Checks for CPOE
+5. Demographics
+
+Supplementary Resources
+Certification Companion Guide
+
+Clinical
+Processes
+
+Test Procedure
+
+6. Problem List
+7. Medication List
+
+9. Clinical Decision Support (CDS)
+
+11. Smoking Status
+12. Family Health History
+13. Patient-specific
+Education Resources
+14. Implantable Device List
+15. Social, Psychological,
+And Behavioral Data
+
+Understanding Certified Health IT
+CLINICAL
+PROCESSES
+
+Browse criteria by clicking an icon from the wheel.
+
+Interoperability
+is essential for systems
+
+to communicate
+
+Patients
+
+can access and send their health
+information electronically
+
+Clinicians & Hospitals
+have tools for clinical processes, care
+coordination, and quality improvement
+
+Certification supports
+
+clinician engagement in clinical practice
+improvement and care coordination
+activities using health IT – including
+participation in CMS programs
+
+CARE
+COORDINATION
+
+ELECTRONIC
+EXCHANGE
+
+HEALTH IT
+DESIGN &
+PERFORMANCE
+
+2015 Edition
+Certification
+Criteria 
+Categories
+
+CLINICAL 
+QUALITY 
+MEASUREMENT
+
+Developers
+
+can assure their customers that their product
+meets recognized standards and functionality
+
+PRIVACY &
+SECURITY
+
+PUBLIC
+HEALTH
+
+PATIENT 
+ENGAGEMENT
+
+About the Certification Criteria
+There are sixty 2015 Edition health IT certification criteria, which are
+organized into the eight categories specified on the wheel above. ONCAuthorized Certification Bodies (ONC-ACBs) certify health IT products that
+have been successfully tested by an ONC-Authorized Testing Laboratory
+
+Care
+Coordination
+1. Transitions of Care
+2. Clinical Information Reconciliation and Incorporation
+3. Electronic Prescribing
+4. Common Clinical Data Set Summary Record—Create
+
+(ONC-ATL) to the certification criteria. These products are then listed on the
+
+5. Common Clinical Data Set Summary Record—Receive
+
+Certified Health IT Product List (CHPL). We encourage clinicians to work with
+
+6. Data Export
+
+their health IT developers to determine if their products include the right set
+
+7. Data Segmentation for Privacy—Send
+
+of certified functionality to support their practices and patients.
+
+8. Data Segmentation for Privacy—Receive
+9. Care Plan
+
+Understanding Certified Health IT
+CLINICAL
+PROCESSES
+
+Browse criteria by clicking an icon from the wheel.
+
+Certification supports
+
+Interoperability
+
+clinician engagement in clinical practice
+improvement and care coordination
+activities using health IT – including
+participation in CMS programs
+
+is essential for systems
+
+to communicate
+
+Patients
+
+can access and send their health
+information electronically
+
+Clinicians & Hospitals
+have tools for clinical processes, care
+coordination, and quality improvement
+
+CARE
+COORDINATION
+
+ELECTRONIC
+EXCHANGE
+
+HEALTH IT
+DESIGN &
+PERFORMANCE
+
+2015 Edition
+Certification
+Criteria 
+Categories
+
+Developers
+
+can assure their customers that their product
+meets recognized standards and functionality
+
+PRIVACY &
+SECURITY
+
+PUBLIC
+HEALTH
+
+PATIENT 
+ENGAGEMENT
+
+1. Transitions of Care
+A transition of care summary and referral summaries provide essential clinical information for
+the receiving care team and helps organize final clinical and administrative activities for the
+transferring care team. This summary helps ensure the coordination and continuity of health
+care as patients transfer between different clinicians at different health organizations or different
+levels of care within the same health organization. This document improves admissions,
+discharges and other transition processes, communication among clinicians, and cross-setting
+relationships which can improve care quality and safety.
+
+Care
+Coordination
+1. Transitions of Care
+2. Clinical Information Reconciliation and Incorporation
+3. Electronic Prescribing
+
+This certification criterion will rigorously assess a product’s ability to create, receive, and
+properly consume interoperable documents using a common content and transport standard
+(e.g., Consolidated Clinical Document Architecture (C-CDA) and Direct Edge Protocol,
+respectively) that include key health data (e.g., name, date of birth, medications) that should be
+accessible and available for exchange.
+
+4. Common Clinical Data Set Summary Record—Create
+
+Supplementary Resources
+
+8. Data Segmentation for Privacy—Receive
+
+Certification Companion Guide 			
+
+Test Procedure
+
+CLINICAL 
+QUALITY 
+MEASUREMENT
+
+5. Common Clinical Data Set Summary Record—Receive
+6. Data Export
+7. Data Segmentation for Privacy—Send
+9. Care Plan
+
+Understanding Certified Health IT
+CLINICAL
+PROCESSES
+
+Browse criteria by clicking an icon from the wheel.
+
+Certification supports
+
+Interoperability
+
+clinician engagement in clinical practice
+improvement and care coordination
+activities using health IT – including
+participation in CMS programs
+
+is essential for systems
+
+to communicate
+
+Patients
+
+can access and send their health
+information electronically
+
+Clinicians & Hospitals
+have tools for clinical processes, care
+coordination, and quality improvement
+
+CARE
+COORDINATION
+
+ELECTRONIC
+EXCHANGE
+
+HEALTH IT
+DESIGN &
+PERFORMANCE
+
+2015 Edition
+Certification
+Criteria 
+Categories
+
+Developers
+
+can assure their customers that their product
+meets recognized standards and functionality
+
+PRIVACY &
+SECURITY
+
+PUBLIC
+HEALTH
+
+PATIENT 
+ENGAGEMENT
+
+CIRI allows clinicians to reconcile and incorporate patient health information sent in from
+
+Care
+Coordination
+
+external sources to maintain a more accurate and up-to-date patient record. This process can
+
+1. Transitions of Care
+
+help reduce errors that are especially common among patients who use multiple pharmacies,
+
+2. Clinical Information Reconciliation and Incorporation
+
+2. Clinical Information Reconciliation and Incorporation (CIRI)
+
+have co-morbidity factors, and multiple health care clinicians. The Consolidated Clinical
+Document Architecture (C-CDA) document, shared with clinicians from external sources such as
+hospitals, Health Information Exchanges (HIEs), or other clinicians, allow the clinician to import
+
+3. Electronic Prescribing
+4. Common Clinical Data Set Summary Record—Create
+
+and reconcile health care information into their own patient record.
+
+5. Common Clinical Data Set Summary Record—Receive
+
+Supplementary Resources
+
+7. Data Segmentation for Privacy—Send
+
+Certification Companion Guide 			
+
+Test Procedure
+
+CLINICAL 
+QUALITY 
+MEASUREMENT
+
+6. Data Export
+8. Data Segmentation for Privacy—Receive
+9. Care Plan
+
+Understanding Certified Health IT
+CLINICAL
+PROCESSES
+
+Browse criteria by clicking an icon from the wheel.
+
+Certification supports
+
+Interoperability
+
+clinician engagement in clinical practice
+improvement and care coordination
+activities using health IT – including
+participation in CMS programs
+
+is essential for systems
+
+to communicate
+
+Patients
+
+can access and send their health
+information electronically
+
+Clinicians & Hospitals
+have tools for clinical processes, care
+coordination, and quality improvement
+
+CARE
+COORDINATION
+
+ELECTRONIC
+EXCHANGE
+
+HEALTH IT
+DESIGN &
+PERFORMANCE
+
+2015 Edition
+Certification
+Criteria 
+Categories
+
+Developers
+
+can assure their customers that their product
+meets recognized standards and functionality
+
+PRIVACY &
+SECURITY
+
+PUBLIC
+HEALTH
+
+PATIENT 
+ENGAGEMENT
+
+Electronic prescribing (e-Prescribing or eRx) is a fast, efficient way to write/re-order and transmit
+
+Care
+Coordination
+
+prescriptions. Electronic prescribing may also have pre-set fields so all the required information
+
+1. Transitions of Care
+
+for prescriptions are entered and automatically stored in the patient’s record for easy review
+
+2. Clinical Information Reconciliation and Incorporation
+
+3. Electronic Prescribing
+
+during follow-up visits or for transitions to other clinicians. Prescriptions can be automatically
+transmitted to a pharmacy of preference, resulting in increased overall patient satisfaction and
+convenience. Clinicians can also send and receive other prescription-related messages with the
+pharmacy, including prescription cancel requests as well as requests for a patient’s medication
+history. Using an electronic system also provides guided dose algorithms to assist clinicians.
+
+3. Electronic Prescribing
+4. Common Clinical Data Set Summary Record—Create
+5. Common Clinical Data Set Summary Record—Receive
+6. Data Export
+7. Data Segmentation for Privacy—Send
+
+Supplementary Resources
+Certification Companion Guide 			
+
+8. Data Segmentation for Privacy—Receive
+Test Procedure
+
+CLINICAL 
+QUALITY 
+MEASUREMENT
+
+9. Care Plan
+
+Understanding Certified Health IT
+CLINICAL
+PROCESSES
+
+Browse criteria by clicking an icon from the wheel.
+
+Certification supports
+
+Interoperability
+
+clinician engagement in clinical practice
+improvement and care coordination
+activities using health IT – including
+participation in CMS programs
+
+is essential for systems
+
+to communicate
+
+Patients
+
+can access and send their health
+information electronically
+
+Clinicians & Hospitals
+have tools for clinical processes, care
+coordination, and quality improvement
+
+CARE
+COORDINATION
+
+ELECTRONIC
+EXCHANGE
+
+HEALTH IT
+DESIGN &
+PERFORMANCE
+
+2015 Edition
+Certification
+Criteria 
+Categories
+
+Developers
+
+can assure their customers that their product
+meets recognized standards and functionality
+
+PRIVACY &
+SECURITY
+
+PUBLIC
+HEALTH
+
+PATIENT 
+ENGAGEMENT
+
+4. Common Clinical Data Set Summary Record – Create
+A transition of care summary and referral summaries provide essential clinical information for
+the receiving care team and helps organize final clinical and administrative activities for the
+transferring care team. This summary helps ensure the coordination and continuity of health
+care as patients transfer between different clinicians at different health organizations or different
+levels of care within the same health organization. This document improves admissions,
+discharges and other transition processes, communication among clinicians, and cross-setting
+relationships which can improve care quality and safety.
+This certification criterion will rigorously assess a product’s ability to create interoperable
+documents using a common content standard (e.g., Consolidated Clinical Document
+Architecture (C-CDA)) that include key health data (e.g., name, date of birth, medications) that
+should be accessible and available for exchange.
+
+Supplementary Resources
+Certification Companion Guide 			
+
+Care
+Coordination
+1. Transitions of Care
+2. Clinical Information Reconciliation and Incorporation
+3. Electronic Prescribing
+4. Common Clinical Data Set Summary Record—Create
+5. Common Clinical Data Set Summary Record—Receive
+6. Data Export
+7. Data Segmentation for Privacy—Send
+8. Data Segmentation for Privacy—Receive
+
+Test Procedure
+
+CLINICAL 
+QUALITY 
+MEASUREMENT
+
+9. Care Plan
+
+Understanding Certified Health IT
+CLINICAL
+PROCESSES
+
+Browse criteria by clicking an icon from the wheel.
+
+Certification supports
+
+Interoperability
+
+clinician engagement in clinical practice
+improvement and care coordination
+activities using health IT – including
+participation in CMS programs
+
+is essential for systems
+
+to communicate
+
+Patients
+
+can access and send their health
+information electronically
+
+Clinicians & Hospitals
+have tools for clinical processes, care
+coordination, and quality improvement
+
+CARE
+COORDINATION
+
+ELECTRONIC
+EXCHANGE
+
+HEALTH IT
+DESIGN &
+PERFORMANCE
+
+2015 Edition
+Certification
+Criteria 
+Categories
+
+Developers
+
+can assure their customers that their product
+meets recognized standards and functionality
+
+PRIVACY &
+SECURITY
+
+PUBLIC
+HEALTH
+
+PATIENT 
+ENGAGEMENT
+
+5. Common Clinical Data Set Summary Record- Receive
+A transition of care summary and referral summaries provide essential clinical information for
+the receiving care team and helps organize final clinical and administrative activities for the
+transferring care team. This summary helps ensure the coordination and continuity of health
+care as patients transfer between different clinicians at different health organizations or different
+levels of care within the same health organization. This document improves admissions,
+discharges and other transition processes, communication among clinicians, and cross-setting
+relationships which can improve care quality and safety.
+This certification criterion will rigorously assess a product’s ability to receive interoperable
+documents using a common content standard (e.g., Consolidated Clinical Document
+Architecture (C-CDA)) that include key health data (e.g., name, date of birth, medications) that
+should be accessible and available for exchange.
+
+Supplementary Resources
+Certification Companion Guide 			
+
+Care
+Coordination
+1. Transitions of Care
+2. Clinical Information Reconciliation and Incorporation
+3. Electronic Prescribing
+4. Common Clinical Data Set Summary Record—Create
+5. Common Clinical Data Set Summary Record—Receive
+6. Data Export
+7. Data Segmentation for Privacy—Send
+8. Data Segmentation for Privacy—Receive
+
+Test Procedure
+
+CLINICAL 
+QUALITY 
+MEASUREMENT
+
+9. Care Plan
+
+Understanding Certified Health IT
+CLINICAL
+PROCESSES
+
+Browse criteria by clicking an icon from the wheel.
+
+Certification supports
+
+Interoperability
+
+clinician engagement in clinical practice
+improvement and care coordination
+activities using health IT – including
+participation in CMS programs
+
+is essential for systems
+
+to communicate
+
+Patients
+
+can access and send their health
+information electronically
+
+Clinicians & Hospitals
+have tools for clinical processes, care
+coordination, and quality improvement
+
+CARE
+COORDINATION
+
+ELECTRONIC
+EXCHANGE
+
+HEALTH IT
+DESIGN &
+PERFORMANCE
+
+2015 Edition
+Certification
+C
+ riteria 
+Categories
+
+Developers
+
+can assure their customers that their product
+meets recognized standards and functionality
+
+PRIVACY &
+SECURITY
+
+PUBLIC
+HEALTH
+
+PATIENT 
+ENGAGEMENT
+
+Data export provides access and ability to export patient data for use in a different health
+
+Care
+Coordination
+
+IT system or a third party system for the purpose of a clinician’s choosing. This facilitates
+
+1. Transitions of Care
+
+the accessibility and exchange of data, ensuring critical data is included when creating and
+
+2. Clinical Information Reconciliation and Incorporation
+
+6. Data Export
+
+exporting key patient health information, including name, sex, date of birth, problem list,
+medication list, functional status, reason for referral, and other vital information.
+
+Certification Companion Guide 			
+
+3. Electronic Prescribing
+4. Common Clinical Data Set Summary Record—Create
+5. Common Clinical Data Set Summary Record—Receive
+
+Supplementary Resources
+Test Procedure
+
+CLINICAL 
+QUALITY 
+MEASUREMENT
+
+6. Data Export
+7. Data Segmentation for Privacy—Send
+8. Data Segmentation for Privacy—Receive
+9. Care Plan
+
+Understanding Certified Health IT
+CLINICAL
+PROCESSES
+
+Browse criteria by clicking an icon from the wheel.
+
+Certification supports
+
+Interoperability
+
+clinician engagement in clinical practice
+improvement and care coordination
+activities using health IT – including
+participation in CMS programs
+
+is essential for systems
+
+to communicate
+
+Patients
+
+can access and send their health
+information electronically
+
+Clinicians & Hospitals
+have tools for clinical processes, care
+coordination, and quality improvement
+
+CARE
+COORDINATION
+
+ELECTRONIC
+EXCHANGE
+
+HEALTH IT
+DESIGN &
+PERFORMANCE
+
+2015 Edition
+Certification
+Criteria 
+Categories
+
+Developers
+
+can assure their customers that their product
+meets recognized standards and functionality
+
+PRIVACY &
+SECURITY
+
+PUBLIC
+HEALTH
+
+PATIENT 
+ENGAGEMENT
+
+Sensitive health data is often exchanged via fax or paper-based methods, or excluded from
+
+Care
+Coordination
+
+data exchange altogether, meaning a clinician may not have all the relevant data at the point
+
+1. Transitions of Care
+
+of care. This can lead to lower quality of care for the patient and can also lead to redundant,
+
+2. Clinical Information Reconciliation and Incorporation
+
+7. Data Segmentation for Privacy – Send
+
+unnecessary, or harmful care. This criterion confirms that health IT is capable of sending a
+tagged transition of care summary document with privacy metadata that expresses the data
+classification and possible re-disclosure restrictions placed on the data by applicable law. This
+standard improves patient safety, the comprehensiveness of treatment, and quality of care, as
+well as supports and enables the delivery of more effective care to sub-groups of patients.
+
+3. Electronic Prescribing
+4. Common Clinical Data Set Summary Record—Create
+5. Common Clinical Data Set Summary Record—Receive
+6. Data Export
+7. Data Segmentation for Privacy—Send
+
+Supplementary Resources
+Certification Companion Guide 			
+
+8. Data Segmentation for Privacy—Receive
+Test Procedure
+
+CLINICAL 
+QUALITY 
+MEASUREMENT
+
+9. Care Plan
+
+Understanding Certified Health IT
+CLINICAL
+PROCESSES
+
+Browse criteria by clicking an icon from the wheel.
+
+Certification supports
+
+Interoperability
+
+clinician engagement in clinical practice
+improvement and care coordination
+activities using health IT – including
+participation in CMS programs
+
+is essential for systems
+
+to communicate
+
+Patients
+
+can access and send their health
+information electronically
+
+Clinicians & Hospitals
+have tools for clinical processes, care
+coordination, and quality improvement
+
+CARE
+COORDINATION
+
+ELECTRONIC
+EXCHANGE
+
+HEALTH IT
+DESIGN &
+PERFORMANCE
+
+2015 Edition
+Certification
+Criteria 
+Categories
+
+Developers
+
+can assure their customers that their product
+meets recognized standards and functionality
+
+PRIVACY &
+SECURITY
+
+PUBLIC
+HEALTH
+
+PATIENT 
+ENGAGEMENT
+
+Sensitive health data is often exchanged via fax or paper-based methods, or excluded from
+
+Care
+Coordination
+
+data exchange altogether, meaning a clinician may not have all the relevant data at the point
+
+1. Transitions of Care
+
+of care. This can lead to lower quality of care for the patient and can also lead to redundant,
+
+2. Clinical Information Reconciliation and Incorporation
+
+8. Data Segmentation for Privacy – Receive
+
+unnecessary, or harmful care. This criterion confirms that health IT is capable of receiving a
+tagged transition of care summary document with privacy metadata that expresses the data
+classification and possible re-disclosure restrictions placed on the data by applicable law. This
+standard improves patient safety, the comprehensiveness of treatment, and quality of care, as
+well as supports and enables the delivery of more effective care to sub-groups of patients.
+
+3. Electronic Prescribing
+4. Common Clinical Data Set Summary Record—Create
+5. Common Clinical Data Set Summary Record—Receive
+6. Data Export
+7. Data Segmentation for Privacy—Send
+
+Supplementary Resources
+Certification Companion Guide 			
+
+8. Data Segmentation for Privacy—Receive
+Test Procedure
+
+CLINICAL 
+QUALITY 
+MEASUREMENT
+
+9. Care Plan
+
+Understanding Certified Health IT
+CLINICAL
+PROCESSES
+
+Browse criteria by clicking an icon from the wheel.
+
+Certification supports
+
+Interoperability
+
+clinician engagement in clinical practice
+improvement and care coordination
+activities using health IT – including
+participation in CMS programs
+
+is essential for systems
+
+to communicate
+
+Patients
+
+can access and send their health
+information electronically
+
+Clinicians & Hospitals
+have tools for clinical processes, care
+coordination, and quality improvement
+
+CARE
+COORDINATION
+
+ELECTRONIC
+EXCHANGE
+
+HEALTH IT
+DESIGN &
+PERFORMANCE
+
+2015 Edition
+Certification
+C
+ riteria 
+Categories
+
+Developers
+
+can assure their customers that their product
+meets recognized standards and functionality
+
+PRIVACY &
+SECURITY
+
+PUBLIC
+HEALTH
+
+PATIENT 
+ENGAGEMENT
+
+The care plan can help improve coordination of care by providing a structured format for
+
+Care
+Coordination
+
+documenting patient information such as goals, health concerns, health status evaluations, and
+
+1. Transitions of Care
+
+interventions. Inclusion of this information is essential to incorporating the patient’s perspective,
+
+2. Clinical Information Reconciliation and Incorporation
+
+9. Care Plan
+
+improving outcomes, and represents an important step toward realizing a longitudinal, dynamic,
+shared care plan.
+
+Certification Companion Guide 			
+
+3. Electronic Prescribing
+4. Common Clinical Data Set Summary Record—Create
+5. Common Clinical Data Set Summary Record—Receive
+
+Supplementary Resources
+Test Procedure
+
+CLINICAL 
+QUALITY 
+MEASUREMENT
+
+6. Data Export
+7. Data Segmentation for Privacy—Send
+8. Data Segmentation for Privacy—Receive
+9. Care Plan
+
+Understanding Certified Health IT
+CLINICAL
+PROCESSES
+
+Browse criteria by clicking an icon from the wheel.
+
+Interoperability
+is essential for systems
+
+to communicate
+
+Patients
+
+can access and send their health
+information electronically
+
+Clinicians & Hospitals
+have tools for clinical processes, care
+coordination, a nd quality improvement
+
+Certification supports
+
+clinician engagement in clinical practice
+improvement and care coordination
+activities using health IT – including
+participation in CMS programs
+
+CARE
+COORDINATION
+
+ELECTRONIC
+EXCHANGE
+
+HEALTH IT
+DESIGN &
+PERFORMANCE
+
+2015 Edition
+Certification
+Criteria 
+Categories
+
+Developers
+
+can assure their customers that their product
+meets recognized standards and functionality
+
+PRIVACY &
+SECURITY
+
+PUBLIC
+HEALTH
+
+PATIENT 
+ENGAGEMENT
+
+About the Certification Criteria
+There are sixty 2015 Edition health IT certification criteria, which are
+organized into the eight categories specified on the wheel above. ONCAuthorized Certification Bodies (ONC-ACBs) certify health IT products that
+have been successfully tested by an ONC-Authorized Testing Laboratory
+(ONC-ATL) to the certification criteria. These products are then listed on the
+Certified Health IT Product List (CHPL). We encourage clinicians to work with
+their health IT developers to determine if their products include the right set
+of certified functionality to support their practices and patients.
+
+CLINICAL 
+QUALITY 
+MEASUREMENT
+
+Clinical Quality
+Measurement
+1. Clinical Quality Measures – Record and Export
+2. Clinical Quality Measures – Import and Calculate
+3. Clinical Quality Measures – Report
+4. Clinical Quality Measures - Filter
+
+Understanding Certified Health IT
+CLINICAL
+PROCESSES
+
+Browse criteria by clicking an icon from the wheel.
+
+Certification supports
+
+Interoperability
+
+clinician engagement in clinical practice
+improvement and care coordination
+activities using health IT – including
+participation in CMS programs
+
+is essential for systems
+
+to communicate
+
+Patients
+
+can access and send their health
+information electronically
+
+Clinicians & Hospitals
+have tools for clinical processes, care
+coordination, a nd quality improvement
+
+CARE
+COORDINATION
+
+ELECTRONIC
+EXCHANGE
+
+HEALTH IT
+DESIGN &
+PERFORMANCE
+
+2015 Edition
+Certification
+Criteria 
+Categories
+
+Developers
+
+can assure their customers that their product
+meets recognized standards and functionality
+
+PRIVACY &
+SECURITY
+
+PUBLIC
+HEALTH
+
+PATIENT 
+ENGAGEMENT
+
+1. Clinical Quality Measures – Record and Export
+Clinical quality measures (CQMs) can help clinicians understand and improve the quality
+of health care for their beneficiaries. CQMs are also used by CMS and other health care
+organizations for quality improvement, public reporting, and pay-for-reporting programs for
+specific health care clinicians.
+This criterion ensures that health IT systems can record and export CQM data electronically
+(eCQM). The ability to export eCQM data can help a clinician or health system to view and verify
+their eCQM results for quality improvement on a near real-time basis. The export functionality
+gives clinicians the ability to export their results to multiple programs, such as those run by CMS,
+states, and private payers.
+
+Supplementary Resources
+Certification Companion Guide 			
+
+Test Procedure
+
+CLINICAL 
+QUALITY 
+MEASUREMENT
+
+Clinical Quality
+Measurement
+1. Clinical Quality Measures – Record and Export
+2. Clinical Quality Measures – Import and Calculate
+3. Clinical Quality Measures – Report
+4. Clinical Quality Measures - Filter
+
+Understanding Certified Health IT
+CLINICAL
+PROCESSES
+
+Browse criteria by clicking an icon from the wheel.
+
+Certification supports
+
+Interoperability
+
+clinician engagement in clinical practice
+improvement and care coordination
+activities using health IT – including
+participation in CMS programs
+
+is essential for systems
+
+to communicate
+
+Patients
+
+can access and send their health
+information electronically
+
+Clinicians & Hospitals
+have tools for clinical processes, care
+coordination, a nd quality improvement
+
+CARE
+COORDINATION
+
+ELECTRONIC
+EXCHANGE
+
+HEALTH IT
+DESIGN &
+PERFORMANCE
+
+2015 Edition
+Certification
+Criteria 
+Categories
+
+Developers
+
+can assure their customers that their product
+meets recognized standards and functionality
+
+PRIVACY &
+SECURITY
+
+PUBLIC
+HEALTH
+
+PATIENT 
+ENGAGEMENT
+
+Clinical quality measures (CQMs) can help clinicians understand and improve the quality
+
+Clinical Quality
+Measurement
+
+of health care for their beneficiaries. CQMs are also used by CMS and other health care
+
+1. Clinical Quality Measures – Record and Export
+
+organizations for quality improvement, public reporting, and pay-for-reporting programs for
+
+2. Clinical Quality Measures – Import and Calculate
+
+2. Clinical Quality Measures – Import and Calculate
+
+specific health care clinicians.
+
+3. Clinical Quality Measures – Report
+
+This criterion supports streamlined clinician processes through the importing of CQM data in a
+standardized format, reducing the need for manual patient data entry. It also ensures that health
+IT systems can correctly calculate eCQM results using a standardized format.
+
+Supplementary Resources
+Certification Companion Guide 			
+
+Test Procedure
+
+CLINICAL 
+QUALITY 
+MEASUREMENT
+
+4. Clinical Quality Measures - Filter
+
+Understanding Certified Health IT
+CLINICAL
+PROCESSES
+
+Browse criteria by clicking an icon from the wheel.
+
+Certification supports
+
+Interoperability
+
+clinician engagement in clinical practice
+improvement and care coordination
+activities using health IT – including
+participation in CMS programs
+
+is essential for systems
+
+to communicate
+
+Patients
+
+can access and send their health
+information electronically
+
+Clinicians & Hospitals
+have tools for clinical processes, care
+coordination, a nd quality improvement
+
+CARE
+COORDINATION
+
+ELECTRONIC
+EXCHANGE
+
+HEALTH IT
+DESIGN &
+PERFORMANCE
+
+2015 Edition
+Certification
+Criteria 
+Categories
+
+Developers
+
+can assure their customers that their product
+meets recognized standards and functionality
+
+PRIVACY &
+SECURITY
+
+PUBLIC
+HEALTH
+
+PATIENT 
+ENGAGEMENT
+
+3. Clinical Quality Measures – Report
+Clinical quality measures (CQMs) can help clinicians understand and improve the quality of health
+care for their beneficiaries. CQMs are also used by CMS and other health care organizations for quality
+improvement, public reporting, and pay-for-reporting programs for specific health care clinicians.
+This criterion supports eCQM reporting using consensus-based industry standards (Health Level 7
+Quality Reporting Document Architecture (HL7 QRDA)) and also supports better alignment with the
+reporting requirements of CMS programs by providing a baseline for interoperability of eCQM data.
+The requirements for reporting to CMS are included as an optional provision within the criterion
+because not all certified health IT is intended to be used for CMS reporting. Additionally, the HL7 QRDA
+standards are program-agnostic and can support a number of use cases for exchanging CQM data.
+
+Supplementary Resources
+Certification Companion Guide 			
+
+Test Procedure
+
+CLINICAL 
+QUALITY 
+MEASUREMENT
+
+Clinical Quality
+Measurement
+1. Clinical Quality Measures – Record and Export
+2. Clinical Quality Measures – Import and Calculate
+3. Clinical Quality Measures – Report
+4. Clinical Quality Measures - Filter
+
+Understanding Certified Health IT
+CLINICAL
+PROCESSES
+
+Browse criteria by clicking an icon from the wheel.
+
+Certification supports
+
+Interoperability
+
+clinician engagement in clinical practice
+improvement and care coordination
+activities using health IT – including
+participation in CMS programs
+
+is essential for systems
+
+to communicate
+
+Patients
+
+can access and send their health
+information electronically
+
+Clinicians & Hospitals
+have tools for clinical processes, care
+coordination, a nd quality improvement
+
+CARE
+COORDINATION
+
+ELECTRONIC
+EXCHANGE
+
+HEALTH IT
+DESIGN &
+PERFORMANCE
+
+2015 Edition
+Certification
+Criteria 
+Categories
+
+Developers
+
+can assure their customers that their product
+meets recognized standards and functionality
+
+PRIVACY &
+SECURITY
+
+PUBLIC
+HEALTH
+
+PATIENT 
+ENGAGEMENT
+
+4. Clinical Quality Measures - Filter
+Clinical quality measures (CQMs) can help clinicians understand and improve the quality of health
+care for their beneficiaries. CQMs are also used by CMS and other health care organizations for quality
+improvement, public reporting, and pay-for-reporting programs for specific health care clinicians.
+The filter functionality included in this criterion supports the capability for a clinician to make a query
+for eCQM results using one or a combination of data captured by the certified health IT for quality
+improvement and quality reporting purposes. It can also aid in the identification of health disparities,
+enable care quality improvement, and support clinicians in delivering more effective care to their
+patient populations. This certification criterion requires a Health IT Module to be able to record
+data (according to specified standards, where applicable) and filter CQM results at both patient and
+aggregate levels. These filters include, but are not limited to, practice site address, patient age, patient
+sex, and patient problem list.
+
+Supplementary Resources
+Certification Companion Guide 			
+
+Test Procedure
+
+CLINICAL 
+QUALITY 
+MEASUREMENT
+
+Clinical Quality
+Measurement
+1. Clinical Quality Measures – Record and Export
+2. Clinical Quality Measures – Import and Calculate
+3. Clinical Quality Measures – Report
+4. Clinical Quality Measures - Filter
+
+Understanding Certified Health IT
+CLINICAL
+PROCESSES
+
+Browse criteria by clicking an icon from the wheel.
+
+Interoperability
+is essential for systems
+
+to communicate
+
+Patients
+
+can access and send their health
+information electronically
+
+Clinicians & Hospitals
+have tools for clinical processes, care
+coordination, a nd quality improvement
+
+Certification supports
+
+clinician engagement in clinical practice
+improvement and care coordination
+activities using health IT – including
+participation in CMS programs
+
+CARE
+COORDINATION
+
+ELECTRONIC
+EXCHANGE
+
+HEALTH IT
+DESIGN &
+PERFORMANCE
+
+2015 Edition
+Certification
+Criteria 
+Categories
+
+CLINICAL 
+QUALITY 
+MEASUREMENT
+
+Developers
+
+can assure their customers that their product
+meets recognized standards and functionality
+
+PRIVACY &
+SECURITY
+
+PUBLIC
+HEALTH
+
+PATIENT 
+ENGAGEMENT
+
+About the Certification Criteria
+There are sixty 2015 Edition health IT certification criteria, which are
+
+Privacy &
+Security
+
+organized into the eight categories specified on the wheel above. ONC-
+
+1. Authentication, Access
+Control, and Authorization
+
+Authorized Certification Bodies (ONC-ACBs) certify health IT products that
+
+2. Auditable Events and
+Tamper-Resistance
+
+have been successfully tested by an ONC-Authorized Testing Laboratory
+(ONC-ATL) to the certification criteria. These products are then listed on the
+Certified Health IT Product List (CHPL). We encourage clinicians to work with
+their health IT developers to determine if their products include the right set
+of certified functionality to support their practices and patients.
+
+3. Audit report(s)
+4. Amendments
+5. Automatic Access Time-out
+
+6. Emergency Access
+7. End-user Device Encryption
+8. Integrity
+9. Trusted Connection
+10. Auditing Actions
+on Health Information
+11. Accounting of Disclosures
+
+Understanding Certified Health IT
+CLINICAL
+PROCESSES
+
+Browse criteria by clicking an icon from the wheel.
+
+Certification supports
+
+Interoperability
+
+clinician engagement in clinical practice
+improvement and care coordination
+activities using health IT – including
+participation in CMS programs
+
+is essential for systems
+
+to communicate
+
+Patients
+
+can access and send their health
+information electronically
+
+Clinicians & Hospitals
+have tools for clinical processes, care
+coordination, a nd quality improvement
+
+CARE
+COORDINATION
+
+ELECTRONIC
+EXCHANGE
+
+HEALTH IT
+DESIGN &
+PERFORMANCE
+
+2015 Edition
+Certification
+Criteria 
+Categories
+
+CLINICAL 
+QUALITY 
+MEASUREMENT
+
+Developers
+
+can assure their customers that their product
+meets recognized standards and functionality
+
+PRIVACY &
+SECURITY
+
+PUBLIC
+HEALTH
+
+PATIENT 
+ENGAGEMENT
+
+1. Authentication, Access Control, and Authorization
+Maintaining the confidentiality of patient health information is an important responsibility
+for clinicians. This certification criterion supports patient information to be safeguarded by
+requiring that health IT only permit access to patient health information by users who have valid
+credentials and only allowing credentialed users to access the types of information legitimately
+needed to perform their duties.
+
+Privacy &
+Security
+1. Authentication, Access
+Control, and Authorization
+2. Auditable Events and
+Tamper-Resistance
+3. Audit report(s)
+4. Amendments
+
+Supplementary Resources
+Certification Companion Guide 			
+
+Test Procedure
+
+5. Automatic Access Time-out
+
+6. Emergency Access
+7. End-user Device Encryption
+8. Integrity
+9. Trusted Connection
+10. Auditing Actions
+on Health Information
+11. Accounting of Disclosures
+
+Understanding Certified Health IT
+CLINICAL
+PROCESSES
+
+Browse criteria by clicking an icon from the wheel.
+
+Certification supports
+
+Interoperability
+
+clinician engagement in clinical practice
+improvement and care coordination
+activities using health IT – including
+participation in CMS programs
+
+is essential for systems
+
+to communicate
+
+Patients
+
+can access and send their health
+information electronically
+
+Clinicians & Hospitals
+have tools for clinical processes, care
+coordination, a nd quality improvement
+
+CARE
+COORDINATION
+
+ELECTRONIC
+EXCHANGE
+
+HEALTH IT
+DESIGN &
+PERFORMANCE
+
+2015 Edition
+Certification
+Criteria 
+Categories
+
+CLINICAL 
+QUALITY 
+MEASUREMENT
+
+Developers
+
+can assure their customers that their product
+meets recognized standards and functionality
+
+PRIVACY &
+SECURITY
+
+PUBLIC
+HEALTH
+
+PATIENT 
+ENGAGEMENT
+
+2. Auditable Events and Tamper-Resistance
+Applying privacy and security safeguards help protect patient information and can help clinicians
+avoid common security gaps that lead to cyber-attack or data loss. This certification criterion
+requires that by default, actions related to health information are recorded, such as who has
+
+Privacy &
+Security
+1. Authentication, Access
+Control, and Authorization
+
+(coupled with other Privacy and Security criteria such as “Audit Report(s)” and “Auditing Actions on
+
+2. Auditable Events and
+Tamper-Resistance
+
+Health Information”) enables a practice to review audit logs and thereby regularly monitor access
+
+3. Audit report(s)
+
+to patient information and detect unauthorized access. This criterion also confirms that health IT
+
+4. Amendments
+
+is capable of preventing such audit logs from being changed, overwritten or deleted.
+
+5. Automatic Access Time-out
+
+accessed a patient’s information, and when, where, and how that access occurred. This capability
+
+Supplementary Resources
+Certification Companion Guide 			
+
+Test Procedure
+
+6. Emergency Access
+7. End-user Device Encryption
+8. Integrity
+9. Trusted Connection
+10. Auditing Actions
+on Health Information
+11. Accounting of Disclosures
+
+Understanding Certified Health IT
+CLINICAL
+PROCESSES
+
+Browse criteria by clicking an icon from the wheel.
+
+Certification supports
+
+Interoperability
+
+clinician engagement in clinical practice
+improvement and care coordination
+activities using health IT – including
+participation in CMS programs
+
+is essential for systems
+
+to communicate
+
+Patients
+
+can access and send their health
+information electronically
+
+Clinicians & Hospitals
+have tools for clinical processes, care
+coordination, a nd quality improvement
+
+CARE
+COORDINATION
+
+ELECTRONIC
+EXCHANGE
+
+HEALTH IT
+DESIGN &
+PERFORMANCE
+
+2015 Edition
+Certification
+Criteria 
+Categories
+
+CLINICAL 
+QUALITY 
+MEASUREMENT
+
+Developers
+
+can assure their customers that their product
+meets recognized standards and functionality
+
+PRIVACY &
+SECURITY
+
+PUBLIC
+HEALTH
+
+PATIENT 
+ENGAGEMENT
+
+3. Audit Report(s)
+Audit report(s) enables a user to create reports of events recorded in audit trails and audit logs
+(see “Auditable Events and Tamper-Resistance”). Periodic reviews of audit reports provide
+many benefits such as preparing evidence during investigations of suspected or known security
+breaches, detecting unauthorized access to patient health information, and investigating patient
+complaints or employee concerns about suspected unauthorized access to patient data.
+
+Privacy &
+Security
+1. Authentication, Access
+Control, and Authorization
+2. Auditable Events and
+Tamper-Resistance
+3. Audit report(s)
+4. Amendments
+
+Supplementary Resources
+Certification Companion Guide 			
+
+Test Procedure
+
+5. Automatic Access Time-out
+
+6. Emergency Access
+7. End-user Device Encryption
+8. Integrity
+9. Trusted Connection
+10. Auditing Actions
+on Health Information
+11. Accounting of Disclosures
+
+Understanding Certified Health IT
+CLINICAL
+PROCESSES
+
+Browse criteria by clicking an icon from the wheel.
+
+Certification supports
+
+Interoperability
+
+clinician engagement in clinical practice
+improvement and care coordination
+activities using health IT – including
+participation in CMS programs
+
+is essential for systems
+
+to communicate
+
+Patients
+
+can access and send their health
+information electronically
+
+Clinicians & Hospitals
+have tools for clinical processes, care
+coordination, a nd quality improvement
+
+CARE
+COORDINATION
+
+ELECTRONIC
+EXCHANGE
+
+HEALTH IT
+DESIGN &
+PERFORMANCE
+
+2015 Edition
+Certification
+Criteria 
+Categories
+
+CLINICAL 
+QUALITY 
+MEASUREMENT
+
+Developers
+
+can assure their customers that their product
+meets recognized standards and functionality
+
+PRIVACY &
+SECURITY
+
+PUBLIC
+HEALTH
+
+PATIENT 
+ENGAGEMENT
+
+4. Amendments
+Under the provisions of the Health Insurance Portability and Accountability Act of 1996 (HIPAA)
+Privacy Rule, patients may request corrections and amendments to their patient health
+information. This certification criterion supports the capability for clinicians to easily append the
+
+Privacy &
+Security
+1. Authentication, Access
+Control, and Authorization
+
+amendment to a patient’s health record, or provide a link that indicates an amendment’s location.
+
+2. Auditable Events and
+Tamper-Resistance
+
+Supplementary Resources
+
+3. Audit report(s)
+
+Certification Companion Guide 			
+
+Test Procedure
+
+4. Amendments
+5. Automatic Access Time-out
+
+6. Emergency Access
+7. End-user Device Encryption
+8. Integrity
+9. Trusted Connection
+10. Auditing Actions
+on Health Information
+11. Accounting of Disclosures
+
+Understanding Certified Health IT
+CLINICAL
+PROCESSES
+
+Browse criteria by clicking an icon from the wheel.
+
+Certification supports
+
+Interoperability
+
+clinician engagement in clinical practice
+improvement and care coordination
+activities using health IT – including
+participation in CMS programs
+
+is essential for systems
+
+to communicate
+
+Patients
+
+can access and send their health
+information electronically
+
+Clinicians & Hospitals
+have tools for clinical processes, care
+coordination, a nd quality improvement
+
+CARE
+COORDINATION
+
+ELECTRONIC
+EXCHANGE
+
+HEALTH IT
+DESIGN &
+PERFORMANCE
+
+2015 Edition
+Certification
+Criteria 
+Categories
+
+CLINICAL 
+QUALITY 
+MEASUREMENT
+
+Developers
+
+can assure their customers that their product
+meets recognized standards and functionality
+
+PRIVACY &
+SECURITY
+
+PUBLIC
+HEALTH
+
+PATIENT 
+ENGAGEMENT
+
+5. Automatic Access Time-Out
+Automatic access time-out prevents unauthorized users from viewing or accessing electronic
+health information from unattended system devices (e.g., laptops, tablets) after a predetermined
+period of inactivity and requires a user to re-enter their credentials (e.g., password, pin number)
+
+Privacy &
+Security
+1. Authentication, Access
+Control, and Authorization
+
+in order to resume or regain access.
+
+2. Auditable Events and
+Tamper-Resistance
+
+Supplementary Resources
+
+3. Audit report(s)
+
+Certification Companion Guide 			
+
+Test Procedure
+
+4. Amendments
+5. Automatic Access Time-out
+
+6. Emergency Access
+7. End-user Device Encryption
+8. Integrity
+9. Trusted Connection
+10. Auditing Actions
+on Health Information
+11. Accounting of Disclosures
+
+Understanding Certified Health IT
+CLINICAL
+PROCESSES
+
+Browse criteria by clicking an icon from the wheel.
+
+Certification supports
+
+Interoperability
+
+clinician engagement in clinical practice
+improvement and care coordination
+activities using health IT – including
+participation in CMS programs
+
+is essential for systems
+
+to communicate
+
+Patients
+
+can access and send their health
+information electronically
+
+Clinicians & Hospitals
+have tools for clinical processes, care
+coordination, a nd quality improvement
+
+CARE
+COORDINATION
+
+ELECTRONIC
+EXCHANGE
+
+HEALTH IT
+DESIGN &
+PERFORMANCE
+
+2015 Edition
+Certification
+Criteria 
+Categories
+
+CLINICAL 
+QUALITY 
+MEASUREMENT
+
+Developers
+
+can assure their customers that their product
+meets recognized standards and functionality
+
+PRIVACY &
+SECURITY
+
+PUBLIC
+HEALTH
+
+PATIENT 
+ENGAGEMENT
+
+6. Emergency Access
+During critical situations, clinicians may need emergency access to a patient’s health information
+to quickly provide crucial services and emergency care. Having access to patient data such as
+treatment history, known allergies, and medications can make the difference between life and
+death for patients. Practices can use this capability to assure that an identified set of users can
+access electronic health information during an emergency.
+
+Privacy &
+Security
+1. Authentication, Access
+Control, and Authorization
+2. Auditable Events and
+Tamper-Resistance
+3. Audit report(s)
+4. Amendments
+
+Supplementary Resources
+Certification Companion Guide 			
+
+Test Procedure
+
+5. Automatic Access Time-out
+
+6. Emergency Access
+7. End-user Device Encryption
+8. Integrity
+9. Trusted Connection
+10. Auditing Actions
+on Health Information
+11. Accounting of Disclosures
+
+Understanding Certified Health IT
+CLINICAL
+PROCESSES
+
+Browse criteria by clicking an icon from the wheel.
+
+Certification supports
+
+Interoperability
+
+clinician engagement in clinical practice
+improvement and care coordination
+activities using health IT – including
+participation in CMS programs
+
+is essential for systems
+
+to communicate
+
+Patients
+
+can access and send their health
+information electronically
+
+Clinicians & Hospitals
+have tools for clinical processes, care
+coordination, a nd quality improvement
+
+CARE
+COORDINATION
+
+ELECTRONIC
+EXCHANGE
+
+HEALTH IT
+DESIGN &
+PERFORMANCE
+
+2015 Edition
+Certification
+Criteria 
+Categories
+
+CLINICAL 
+QUALITY 
+MEASUREMENT
+
+Developers
+
+can assure their customers that their product
+meets recognized standards and functionality
+
+PRIVACY &
+SECURITY
+
+PUBLIC
+HEALTH
+
+PATIENT 
+ENGAGEMENT
+
+7. End-User Device Encryption
+Patient health information can be breached when unencrypted end-user devices (e.g., laptops,
+tablets, smartphones) are lost or stolen. This criterion focuses on the capability of certified
+health IT to encrypt and decrypt electronic health information managed by certified health IT on
+end-user devices if the electronic health information remains stored on the devices when they
+no longer connected to the certified health IT.
+
+Privacy &
+Security
+1. Authentication, Access
+Control, and Authorization
+2. Auditable Events and
+Tamper-Resistance
+3. Audit report(s)
+4. Amendments
+
+Supplementary Resources
+Certification Companion Guide 			
+
+Test Procedure
+
+5. Automatic Access Time-out
+
+6. Emergency Access
+7. End-user Device Encryption
+8. Integrity
+9. Trusted Connection
+10. Auditing Actions
+on Health Information
+11. Accounting of Disclosures
+
+Understanding Certified Health IT
+CLINICAL
+PROCESSES
+
+Browse criteria by clicking an icon from the wheel.
+
+Certification supports
+
+Interoperability
+
+clinician engagement in clinical practice
+improvement and care coordination
+activities using health IT – including
+participation in CMS programs
+
+is essential for systems
+
+to communicate
+
+Patients
+
+can access and send their health
+information electronically
+
+Clinicians & Hospitals
+have tools for clinical processes, care
+coordination, a nd quality improvement
+
+CARE
+COORDINATION
+
+ELECTRONIC
+EXCHANGE
+
+HEALTH IT
+DESIGN &
+PERFORMANCE
+
+2015 Edition
+Certification
+Criteria 
+Categories
+
+CLINICAL 
+QUALITY 
+MEASUREMENT
+
+Developers
+
+can assure their customers that their product
+meets recognized standards and functionality
+
+PRIVACY &
+SECURITY
+
+PUBLIC
+HEALTH
+
+PATIENT 
+ENGAGEMENT
+
+8. Integrity
+Ensuring that a patient’s record is secured, protected and contains accurate data is essential
+for both patient safety and quality of care. This certification criterion helps assure that data is
+not compromised during electronic exchange by creating a message digest verifying that the
+
+Privacy &
+Security
+1. Authentication, Access
+Control, and Authorization
+
+exchanged health information has not been altered.
+
+2. Auditable Events and
+Tamper-Resistance
+
+Supplementary Resources
+
+3. Audit report(s)
+
+Certification Companion Guide 			
+
+Test Procedure
+
+4. Amendments
+5. Automatic Access Time-out
+
+6. Emergency Access
+7. End-user Device Encryption
+8. Integrity
+9. Trusted Connection
+10. Auditing Actions
+on Health Information
+11. Accounting of Disclosures
+
+Understanding Certified Health IT
+CLINICAL
+PROCESSES
+
+Browse criteria by clicking an icon from the wheel.
+
+Certification supports
+
+Interoperability
+
+clinician engagement in clinical practice
+improvement and care coordination
+activities using health IT – including
+participation in CMS programs
+
+is essential for systems
+
+to communicate
+
+Patients
+
+can access and send their health
+information electronically
+
+Clinicians & Hospitals
+have tools for clinical processes, care
+coordination, a nd quality improvement
+
+CARE
+COORDINATION
+
+ELECTRONIC
+EXCHANGE
+
+HEALTH IT
+DESIGN &
+PERFORMANCE
+
+2015 Edition
+Certification
+Criteria 
+Categories
+
+CLINICAL 
+QUALITY 
+MEASUREMENT
+
+Developers
+
+can assure their customers that their product
+meets recognized standards and functionality
+
+PRIVACY &
+SECURITY
+
+PUBLIC
+HEALTH
+
+PATIENT 
+ENGAGEMENT
+
+9. Trusted Connection
+Establishing a trusted connection provides assurance that electronic health data being exchanged
+will remain private and secure when transferring from point A to point B. This assurance is often
+displayed as an icon or symbol (such as a “lock”) depending on the technology.
+
+1. Authentication, Access
+Control, and Authorization
+2. Auditable Events and
+Tamper-Resistance
+
+Supplementary Resources
+Certification Companion Guide 			
+
+Privacy &
+Security
+
+Test Procedure
+
+3. Audit report(s)
+4. Amendments
+5. Automatic Access Time-out
+
+6. Emergency Access
+7. End-user Device Encryption
+8. Integrity
+9. Trusted Connection
+10. Auditing Actions
+on Health Information
+11. Accounting of Disclosures
+
+Understanding Certified Health IT
+CLINICAL
+PROCESSES
+
+Browse criteria by clicking an icon from the wheel.
+
+Certification supports
+
+Interoperability
+
+clinician engagement in clinical practice
+improvement and care coordination
+activities using health IT – including
+participation in CMS programs
+
+is essential for systems
+
+to communicate
+
+Patients
+
+can access and send their health
+information electronically
+
+Clinicians & Hospitals
+have tools for clinical processes, care
+coordination, a nd quality improvement
+
+CARE
+COORDINATION
+
+ELECTRONIC
+EXCHANGE
+
+HEALTH IT
+DESIGN &
+PERFORMANCE
+
+2015 Edition
+Certification
+Criteria 
+Categories
+
+CLINICAL 
+QUALITY 
+MEASUREMENT
+
+Developers
+
+can assure their customers that their product
+meets recognized standards and functionality
+
+PRIVACY &
+SECURITY
+
+PUBLIC
+HEALTH
+
+PATIENT 
+ENGAGEMENT
+
+10. Auditing Actions on Health Information
+This certification criterion supports the recording of auditable events (see “Auditable Events
+and Tamper-Resistance”) for the purpose of creating audit logs that help a practice monitor
+access to patient health information and detect unauthorized access.
+
+1. Authentication, Access
+Control, and Authorization
+2. Auditable Events and
+Tamper-Resistance
+
+Supplementary Resources
+Certification Companion Guide 			
+
+Privacy &
+Security
+
+Test Procedure
+
+3. Audit report(s)
+4. Amendments
+5. Automatic Access Time-out
+
+6. Emergency Access
+7. End-user Device Encryption
+8. Integrity
+9. Trusted Connection
+10. Auditing Actions
+on Health Information
+11. Accounting of Disclosures
+
+Understanding Certified Health IT
+CLINICAL
+PROCESSES
+
+Browse criteria by clicking an icon from the wheel.
+
+Certification supports
+
+Interoperability
+
+clinician engagement in clinical practice
+improvement and care coordination
+activities using health IT – including
+participation in CMS programs
+
+is essential for systems
+
+to communicate
+
+Patients
+
+can access and send their health
+information electronically
+
+Clinicians & Hospitals
+have tools for clinical processes, care
+coordination, a nd quality improvement
+
+CARE
+COORDINATION
+
+ELECTRONIC
+EXCHANGE
+
+HEALTH IT
+DESIGN &
+PERFORMANCE
+
+2015 Edition
+Certification
+Criteria 
+Categories
+
+CLINICAL 
+QUALITY 
+MEASUREMENT
+
+Developers
+
+can assure their customers that their product
+meets recognized standards and functionality
+
+PRIVACY &
+SECURITY
+
+PUBLIC
+HEALTH
+
+PATIENT 
+ENGAGEMENT
+
+11. Accounting of Disclosures
+This certification criterion ensures health IT can record disclosures made for treatment,
+payment, and health care operations. This includes recording data such as the date, time,
+patient identification, user identification, and a description of disclosures as defined in the
+
+Privacy &
+Security
+1. Authentication, Access
+Control, and Authorization
+
+Health Insurance Portability and Accountability Act of 1996 (HIPAA) Rules (see 45 CFR 164.501).
+
+2. Auditable Events and
+Tamper-Resistance
+
+Supplementary Resources
+
+3. Audit report(s)
+
+Certification Companion Guide 			
+
+Test Procedure
+
+4. Amendments
+5. Automatic Access Time-out
+
+6. Emergency Access
+7. End-user Device Encryption
+8. Integrity
+9. Trusted Connection
+10. Auditing Actions
+on Health Information
+11. Accounting of Disclosures
+
+Understanding Certified Health IT
+CLINICAL
+PROCESSES
+
+Browse criteria by clicking an icon from the wheel.
+
+Interoperability
+is essential for systems
+
+to communicate
+
+Patients
+
+can access and send their health
+information electronically
+
+Clinicians & Hospitals
+have tools for clinical processes, care
+coordination, a nd quality improvement
+
+Certification supports
+
+clinician engagement in clinical practice
+improvement and care coordination
+activities using health IT – including
+participation in CMS programs
+
+CARE
+COORDINATION
+
+ELECTRONIC
+EXCHANGE
+
+HEALTH IT
+DESIGN &
+PERFORMANCE
+
+2015 Edition
+Certification
+Criteria 
+Categories
+
+Developers
+
+can assure their customers that their product
+meets recognized standards and functionality
+
+PRIVACY &
+SECURITY
+
+PUBLIC
+HEALTH
+
+PATIENT 
+ENGAGEMENT
+
+About the Certification Criteria
+There are sixty 2015 Edition health IT certification criteria, which are
+organized into the eight categories specified on the wheel above. ONCAuthorized Certification Bodies (ONC-ACBs) certify health IT products that
+have been successfully tested by an ONC-Authorized Testing Laboratory
+(ONC-ATL) to the certification criteria. These products are then listed on the
+Certified Health IT Product List (CHPL). We encourage clinicians to work with
+their health IT developers to determine if their products include the right set
+of certified functionality to support their practices and patients.
+
+CLINICAL 
+QUALITY 
+MEASUREMENT
+
+Patient
+Engagement
+1. View, Download, and Transmit to 3rd Party
+2. Secure Messaging
+3. Patient Health Information Capture
+
+Understanding Certified Health IT
+CLINICAL
+PROCESSES
+
+Browse criteria by clicking an icon from the wheel.
+
+Certification supports
+
+Interoperability
+
+clinician engagement in clinical practice
+improvement and care coordination
+activities using health IT – including
+participation in CMS programs
+
+is essential for systems
+
+to communicate
+
+Patients
+
+can access and send their health
+information electronically
+
+Clinicians & Hospitals
+have tools for clinical processes, care
+coordination, a nd quality improvement
+
+CARE
+COORDINATION
+
+ELECTRONIC
+EXCHANGE
+
+HEALTH IT
+DESIGN &
+PERFORMANCE
+
+2015 Edition
+Certification
+Criteria 
+Categories
+
+Developers
+
+can assure their customers that their product
+meets recognized standards and functionality
+
+PRIVACY &
+SECURITY
+
+PUBLIC
+HEALTH
+
+PATIENT 
+ENGAGEMENT
+
+1. View, Download, and Transmit to 3rd Party
+This certification criterion supports patient access to their health information, including via email
+transmission to any third party the patient chooses (including to any email address, so long as
+the patient is properly advised of the risks of doing so) and through a second encrypted method
+of transmission (which could be accomplished with Direct or by another encrypted means). This
+allows patients to be more engaged in their care and enhance care coordination and management.
+
+Supplementary Resources
+Certification Companion Guide 			
+
+Test Procedure
+
+CLINICAL 
+QUALITY 
+MEASUREMENT
+
+Patient
+Engagement
+1. View, Download, and Transmit to 3rd Party
+2. Secure Messaging
+3. Patient Health Information Capture
+
+Understanding Certified Health IT
+CLINICAL
+PROCESSES
+
+Browse criteria by clicking an icon from the wheel.
+
+Certification supports
+
+Interoperability
+
+clinician engagement in clinical practice
+improvement and care coordination
+activities using health IT – including
+participation in CMS programs
+
+is essential for systems
+
+to communicate
+
+Patients
+
+can access and send their health
+information electronically
+
+Clinicians & Hospitals
+have tools for clinical processes, care
+coordination, a nd quality improvement
+
+CARE
+COORDINATION
+
+ELECTRONIC
+EXCHANGE
+
+HEALTH IT
+DESIGN &
+PERFORMANCE
+
+2015 Edition
+Certification
+Criteria 
+Categories
+
+Developers
+
+can assure their customers that their product
+meets recognized standards and functionality
+
+PRIVACY &
+SECURITY
+
+PUBLIC
+HEALTH
+
+PATIENT 
+ENGAGEMENT
+
+2. Secure Messaging
+Secure messaging enables a clinician to send messages to, and receive messages from, a patient
+in a secure manner to ensure appropriate access and secure exchange of health information.
+
+Certification Companion Guide 			
+
+Patient
+Engagement
+1. View, Download, and Transmit to 3rd Party
+2. Secure Messaging
+
+Supplementary Resources
+Test Procedure
+
+CLINICAL 
+QUALITY 
+MEASUREMENT
+
+3. Patient Health Information Capture
+
+Understanding Certified Health IT
+CLINICAL
+PROCESSES
+
+Browse criteria by clicking an icon from the wheel.
+
+Certification supports
+
+Interoperability
+
+clinician engagement in clinical practice
+improvement and care coordination
+activities using health IT – including
+participation in CMS programs
+
+is essential for systems
+
+to communicate
+
+Patients
+
+can access and send their health
+information electronically
+
+Clinicians & Hospitals
+have tools for clinical processes, care
+coordination, a nd quality improvement
+
+CARE
+COORDINATION
+
+ELECTRONIC
+EXCHANGE
+
+HEALTH IT
+DESIGN &
+PERFORMANCE
+
+2015 Edition
+Certification
+Criteria 
+Categories
+
+Developers
+
+can assure their customers that their product
+meets recognized standards and functionality
+
+PRIVACY &
+SECURITY
+
+PUBLIC
+HEALTH
+
+PATIENT 
+ENGAGEMENT
+
+3. Patient Health Information Capture
+This certification criterion supports clinician acceptance of health information from patients
+which can advance patient engagement and activation, as well as support the use of patientgenerated health data (PGHD) in shared decision-making. This can help provide health
+information to clinicians and help address health disparities in populations that are less
+likely to execute health care planning documents.
+
+Supplementary Resources
+Certification Companion Guide 			
+
+Test Procedure
+
+CLINICAL 
+QUALITY 
+MEASUREMENT
+
+Patient
+Engagement
+1. View, Download, and Transmit to 3rd Party
+2. Secure Messaging
+3. Patient Health Information Capture
+
+Understanding Certified Health IT
+CLINICAL
+PROCESSES
+
+Browse criteria by clicking an icon from the wheel.
+
+Interoperability
+is essential for systems
+
+to communicate
+
+Patients
+
+can access and send their health
+information electronically
+
+Clinicians & Hospitals
+have tools for clinical processes, care
+coordination, a nd quality improvement
+
+Certification supports
+
+clinician engagement in clinical practice
+improvement and care coordination
+activities using health IT – including
+participation in CMS programs
+
+CARE
+COORDINATION
+
+ELECTRONIC
+EXCHANGE
+
+HEALTH IT
+DESIGN &
+PERFORMANCE
+
+2015 Edition
+Certification
+Criteria 
+Categories
+
+CLINICAL 
+QUALITY 
+MEASUREMENT
+
+Developers
+
+can assure their customers that their product
+meets recognized standards and functionality
+
+PRIVACY &
+SECURITY
+
+PUBLIC
+HEALTH
+
+PATIENT 
+ENGAGEMENT
+
+About the Certification Criteria
+There are sixty 2015 Edition health IT certification criteria, which are
+organized into the eight categories specified on the wheel above. ONCAuthorized Certification Bodies (ONC-ACBs) certify health IT products that
+
+Public
+Health
+1. Transmission to Immunization Registries
+2. Transmission to Public Health Agencies—Syndromic Surveillance
+
+have been successfully tested by an ONC-Authorized Testing Laboratory
+
+3. Transmission to Public Health Agencies—Reportable Laboratory Tests
+And Values/Results
+
+(ONC-ATL) to the certification criteria. These products are then listed on the
+
+4. Transmission to Cancer Registries
+
+Certified Health IT Product List (CHPL). We encourage clinicians to work with
+their health IT developers to determine if their products include the right set
+of certified functionality to support their practices and patients.
+
+5. Transmission to Public Health Agencies – Electronic Case Reporting
+6. Transmission to Public Health Agencies – Antimicrobial Use and
+Resistance Reporting
+7. Transmission to Public Health Agencies – Health Care Surveys
+
+Understanding Certified Health IT
+CLINICAL
+PROCESSES
+
+Browse criteria by clicking an icon from the wheel.
+
+Certification supports
+
+Interoperability
+
+clinician engagement in clinical practice
+improvement and care coordination
+activities using health IT – including
+participation in CMS programs
+
+is essential for systems
+
+to communicate
+
+Patients
+
+can access and send their health
+information electronically
+
+Clinicians & Hospitals
+have tools for clinical processes, care
+coordination, a nd quality improvement
+
+CARE
+COORDINATION
+
+ELECTRONIC
+EXCHANGE
+
+HEALTH IT
+DESIGN &
+PERFORMANCE
+
+2015 Edition
+Certification
+Criteria 
+Categories
+
+CLINICAL 
+QUALITY 
+MEASUREMENT
+
+Developers
+
+can assure their customers that their product
+meets recognized standards and functionality
+
+PRIVACY &
+SECURITY
+
+PUBLIC
+HEALTH
+
+PATIENT 
+ENGAGEMENT
+
+Immunization Registries provide a consolidated, reconciled source of individual level
+
+Public
+Health
+
+immunizations. Immunization registries are typically part of larger Immunization Information
+
+1. Transmission to Immunization Registries
+
+Systems (IIS) that offer services beyond the registry. IIS are managed by state and jurisdictional
+
+2. Transmission to Public Health Agencies—Syndromic Surveillance
+
+1. Transmission to Immunization Registries
+
+public health departments. They provide public health information on vaccine coverage in their
+communities, inform public health immunization policy and programs, and provide information
+to inform the outbreaks of vaccine preventable. For clinicians, IIS provide information that
+otherwise may not be found in their local health IT. IIS help prevent over vaccination, and provide
+information that can be helpful in determining “catch-up” schedules for missing vaccination.
+
+Supplementary Resources
+Certification Companion Guide 			
+
+Test Procedure
+
+3. Transmission to Public Health Agencies—Reportable Laboratory Tests
+And Values/Results
+4. Transmission to Cancer Registries
+5. Transmission to Public Health Agencies – Electronic Case Reporting
+6. Transmission to Public Health Agencies – Antimicrobial Use and
+Resistance Reporting
+7. Transmission to Public Health Agencies – Health Care Surveys
+
+Understanding Certified Health IT
+CLINICAL
+PROCESSES
+
+Browse criteria by clicking an icon from the wheel.
+
+Certification supports
+
+Interoperability
+
+clinician engagement in clinical practice
+improvement and care coordination
+activities using health IT – including
+participation in CMS programs
+
+is essential for systems
+
+to communicate
+
+Patients
+
+can access and send their health
+information electronically
+
+Clinicians & Hospitals
+have tools for clinical processes, care
+coordination, a nd quality improvement
+
+CARE
+COORDINATION
+
+ELECTRONIC
+EXCHANGE
+
+HEALTH IT
+DESIGN &
+PERFORMANCE
+
+2015 Edition
+Certification
+Criteria 
+Categories
+
+CLINICAL 
+QUALITY 
+MEASUREMENT
+
+Developers
+
+can assure their customers that their product
+meets recognized standards and functionality
+
+PRIVACY &
+SECURITY
+
+PUBLIC
+HEALTH
+
+PATIENT 
+ENGAGEMENT
+
+Syndromic Surveillance Systems (SyS) collect individual level data from hospital emergency
+
+Public
+Health
+
+departments, urgent care clinics and, in some jurisdictions, other clinicians. SyS are managed
+
+1. Transmission to Immunization Registries
+
+by state and jurisdictional public health departments. SyS were originally built to help identify
+
+2. Transmission to Public Health Agencies—Syndromic Surveillance
+
+2. Transmission to Public Health Agencies – Syndromic Surveillance
+
+potential bio-terrorism events. The data are also useful on providing indicators on many
+infectious diseases, food borne diseases, situational awareness during public health responses
+and other types of surveillance. SyS often include the ability to interoperate with additional
+statistical tools used by epidemiologists and researchers. Many states and jurisdictions are
+sharing de-identified data across boundaries.
+
+4. Transmission to Cancer Registries
+5. Transmission to Public Health Agencies – Electronic Case Reporting
+6. Transmission to Public Health Agencies – Antimicrobial Use and
+Resistance Reporting
+
+Supplementary Resources
+Certification Companion Guide 			
+
+3. Transmission to Public Health Agencies—Reportable Laboratory Tests
+And Values/Results
+
+Test Procedure
+
+7. Transmission to Public Health Agencies – Health Care Surveys
+
+Understanding Certified Health IT
+CLINICAL
+PROCESSES
+
+Browse criteria by clicking an icon from the wheel.
+
+Certification supports
+
+Interoperability
+
+clinician engagement in clinical practice
+improvement and care coordination
+activities using health IT – including
+participation in CMS programs
+
+is essential for systems
+
+to communicate
+
+Patients
+
+can access and send their health
+information electronically
+
+Clinicians & Hospitals
+have tools for clinical processes, care
+coordination, a nd quality improvement
+
+CARE
+COORDINATION
+
+ELECTRONIC
+EXCHANGE
+
+HEALTH IT
+DESIGN &
+PERFORMANCE
+
+2015 Edition
+Certification
+Criteria 
+Categories
+
+CLINICAL 
+QUALITY 
+MEASUREMENT
+
+Developers
+
+can assure their customers that their product
+meets recognized standards and functionality
+
+PRIVACY &
+SECURITY
+
+PUBLIC
+HEALTH
+
+PATIENT 
+ENGAGEMENT
+
+3. T
+ ransmission to Public Health Agencies –
+Reportable Laboratory Tests and Values/Results
+
+Public
+Health
+
+As part of state and local disease surveillance, laboratories are required to report on laboratory
+
+1. Transmission to Immunization Registries
+
+tests and results for “Reportable Diseases.” Reportable diseases differ by state, but there is a
+
+2. Transmission to Public Health Agencies—Syndromic Surveillance
+
+core set found in all public health departments. The electronic transmission has improved the
+timeliness and quality of reports. The elimination of “re-keying” data not only improves quality
+
+3. Transmission to Public Health Agencies—Reportable Laboratory Tests
+And Values/Results
+
+but frees staff resources for other tasks. Laboratory test results are sometimes the first indication
+
+4. Transmission to Cancer Registries
+
+of disease and in some cases support disease reporting from clinicians.
+
+6. Transmission to Public Health Agencies – Antimicrobial Use and
+Resistance Reporting
+
+Supplementary Resources
+Certification Companion Guide 			
+
+5. Transmission to Public Health Agencies – Electronic Case Reporting
+
+Test Procedure
+
+7. Transmission to Public Health Agencies – Health Care Surveys
+
+Understanding Certified Health IT
+CLINICAL
+PROCESSES
+
+Browse criteria by clicking an icon from the wheel.
+
+Certification supports
+
+Interoperability
+
+clinician engagement in clinical practice
+improvement and care coordination
+activities using health IT – including
+participation in CMS programs
+
+is essential for systems
+
+to communicate
+
+Patients
+
+can access and send their health
+information electronically
+
+Clinicians & Hospitals
+have tools for clinical processes, care
+coordination, a nd quality improvement
+
+CARE
+COORDINATION
+
+ELECTRONIC
+EXCHANGE
+
+HEALTH IT
+DESIGN &
+PERFORMANCE
+
+2015 Edition
+Certification
+Criteria 
+Categories
+
+CLINICAL 
+QUALITY 
+MEASUREMENT
+
+Developers
+
+can assure their customers that their product
+meets recognized standards and functionality
+
+PRIVACY &
+SECURITY
+
+PUBLIC
+HEALTH
+
+PATIENT 
+ENGAGEMENT
+
+4. Transmission to Cancer Registries
+Cancer Registries have provided detailed information on cancer for many decades. Hospital
+cancer registries report up to “centralized” cancer registries that may be at the county or state
+level. This “upward” reporting continues onto the national level at the Centers for Disease
+Control and Prevention (CDC) where de-identified data is collected and analyzed. Automating
+the complex and detailed cancer reports using information found in health IT reduces burden on
+clinicians and their staff and provides timely and accurate data on both diseases and treatment.
+
+1. Transmission to Immunization Registries
+2. Transmission to Public Health Agencies—Syndromic Surveillance
+3. Transmission to Public Health Agencies—Reportable Laboratory Tests
+And Values/Results
+4. Transmission to Cancer Registries
+5. Transmission to Public Health Agencies – Electronic Case Reporting
+
+Supplementary Resources
+Certification Companion Guide 			
+
+Public
+Health
+
+Test Procedure
+
+6. Transmission to Public Health Agencies – Antimicrobial Use and
+Resistance Reporting
+7. Transmission to Public Health Agencies – Health Care Surveys
+
+Understanding Certified Health IT
+CLINICAL
+PROCESSES
+
+Browse criteria by clicking an icon from the wheel.
+
+Certification supports
+
+Interoperability
+
+clinician engagement in clinical practice
+improvement and care coordination
+activities using health IT – including
+participation in CMS programs
+
+is essential for systems
+
+to communicate
+
+Patients
+
+can access and send their health
+information electronically
+
+Clinicians & Hospitals
+have tools for clinical processes, care
+coordination, a nd quality improvement
+
+CARE
+COORDINATION
+
+ELECTRONIC
+EXCHANGE
+
+HEALTH IT
+DESIGN &
+PERFORMANCE
+
+2015 Edition
+Certification
+Criteria 
+Categories
+
+CLINICAL 
+QUALITY 
+MEASUREMENT
+
+Developers
+
+can assure their customers that their product
+meets recognized standards and functionality
+
+PRIVACY &
+SECURITY
+
+PUBLIC
+HEALTH
+
+PATIENT 
+ENGAGEMENT
+
+State and local health departments mandate that clinicians provide information on a list of
+
+Public
+Health
+
+“Reportable Diseases.” Reportable diseases differ by state, but there is a core set found in all
+
+1. Transmission to Immunization Registries
+
+public health departments. The electronic transmission of case information from health IT
+
+2. Transmission to Public Health Agencies—Syndromic Surveillance
+
+5. Transmission to Public Health Agencies – Electronic Case Reporting
+
+improves not only the timeliness and quality of reports but reduces “under-reporting” that
+can occur for many reasons. Electronic case reporting provides additional clinical information
+beyond the data found in electronic laboratory reporting.
+
+4. Transmission to Cancer Registries
+5. Transmission to Public Health Agencies – Electronic Case Reporting
+
+Supplementary Resources
+Certification Companion Guide 			
+
+3. Transmission to Public Health Agencies—Reportable Laboratory Tests
+And Values/Results
+
+Test Procedure
+
+6. Transmission to Public Health Agencies – Antimicrobial Use and
+Resistance Reporting
+7. Transmission to Public Health Agencies – Health Care Surveys
+
+Understanding Certified Health IT
+CLINICAL
+PROCESSES
+
+Browse criteria by clicking an icon from the wheel.
+
+Certification supports
+
+Interoperability
+
+clinician engagement in clinical practice
+improvement and care coordination
+activities using health IT – including
+participation in CMS programs
+
+is essential for systems
+
+to communicate
+
+Patients
+
+can access and send their health
+information electronically
+
+Clinicians & Hospitals
+have tools for clinical processes, care
+coordination, a nd quality improvement
+
+CARE
+COORDINATION
+
+ELECTRONIC
+EXCHANGE
+
+HEALTH IT
+DESIGN &
+PERFORMANCE
+
+2015 Edition
+Certification
+Criteria 
+Categories
+
+CLINICAL 
+QUALITY 
+MEASUREMENT
+
+Developers
+
+can assure their customers that their product
+meets recognized standards and functionality
+
+PRIVACY &
+SECURITY
+
+PUBLIC
+HEALTH
+
+PATIENT 
+ENGAGEMENT
+
+6. Transmission to Public Health Agencies –
+Antimicrobial Use and Resistance Reporting
+Antimicrobial use/antimicrobial resistance (AU/AR), unlike many other public health reporting
+processes, is reported directly to Centers for Disease Control and Prevention. This type of public
+health reporting reports and analyzes antimicrobial use and/or resistance as part of local or
+regional efforts to reduce antimicrobial resistant infections. This collection and analysis on
+antimicrobial use and antimicrobial resistance are important components of antimicrobial
+stewardship programs throughout the nation and can promote timely, accurate, and complete
+
+Public
+Health
+1. Transmission to Immunization Registries
+2. Transmission to Public Health Agencies—Syndromic Surveillance
+3. Transmission to Public Health Agencies—Reportable Laboratory Tests
+And Values/Results
+4. Transmission to Cancer Registries
+
+reporting, particularly if data is extracted from health IT systems and delivered using well
+
+5. Transmission to Public Health Agencies – Electronic Case Reporting
+
+established data exchange standards to a public health registry.
+
+6. Transmission to Public Health Agencies – Antimicrobial Use and
+Resistance Reporting
+
+Supplementary Resources
+Certification Companion Guide 			
+
+7. Transmission to Public Health Agencies – Health Care Surveys
+Test Procedure
+
+Understanding Certified Health IT
+CLINICAL
+PROCESSES
+
+Browse criteria by clicking an icon from the wheel.
+
+Certification supports
+
+Interoperability
+
+clinician engagement in clinical practice
+improvement and care coordination
+activities using health IT – including
+participation in CMS programs
+
+is essential for systems
+
+to communicate
+
+Patients
+
+can access and send their health
+information electronically
+
+Clinicians & Hospitals
+have tools for clinical processes, care
+coordination, a nd quality improvement
+
+CARE
+COORDINATION
+
+ELECTRONIC
+EXCHANGE
+
+HEALTH IT
+DESIGN &
+PERFORMANCE
+
+2015 Edition
+Certification
+Criteria 
+Categories
+
+CLINICAL 
+QUALITY 
+MEASUREMENT
+
+Developers
+
+can assure their customers that their product
+meets recognized standards and functionality
+
+PRIVACY &
+SECURITY
+
+PUBLIC
+HEALTH
+
+PATIENT 
+ENGAGEMENT
+
+This certification criterion supports the transmission of health care surveys to directly to
+
+Public
+Health
+
+Centers for Disease Control and Prevention. The National Health Care Surveys are designed to
+
+1. Transmission to Immunization Registries
+
+answer key questions of interest to health care policy makers, public health professionals, and
+
+2. Transmission to Public Health Agencies—Syndromic Surveillance
+
+7. Transmission to Public Health Agencies – Health Care Surveys
+
+researchers. This may include factors that influence the use of health care resources, and the
+quality of health care such as safety, and disparities in health care services.
+
+3. Transmission to Public Health Agencies—Reportable Laboratory Tests
+And Values/Results
+4. Transmission to Cancer Registries
+
+Supplementary Resources
+Certification Companion Guide 			
+
+5. Transmission to Public Health Agencies – Electronic Case Reporting
+Test Procedure
+
+6. Transmission to Public Health Agencies – Antimicrobial Use and
+Resistance Reporting
+7. Transmission to Public Health Agencies – Health Care Surveys
+
+Understanding Certified Health IT
+CLINICAL
+PROCESSES
+
+Browse criteria by clicking an icon from the wheel.
+
+Interoperability
+is essential for systems
+
+to communicate
+
+Patients
+
+can access and send their health
+information electronically
+
+Clinicians & Hospitals
+have tools for clinical processes, care
+coordination, a nd quality improvement
+
+Certification supports
+
+clinician engagement in clinical practice
+improvement and care coordination
+activities using health IT – including
+participation in CMS programs
+
+CARE
+COORDINATION
+
+ELECTRONIC
+EXCHANGE
+
+HEALTH IT
+DESIGN &
+PERFORMANCE
+
+2015 Edition
+Certification
+Criteria 
+Categories
+
+CLINICAL 
+QUALITY 
+MEASUREMENT
+
+Developers
+
+can assure their customers that their product
+meets recognized standards and functionality
+
+PRIVACY &
+SECURITY
+
+PUBLIC
+HEALTH
+
+PATIENT 
+ENGAGEMENT
+
+About the Certification Criteria
+There are sixty 2015 Edition health IT certification criteria, which are
+organized into the eight categories specified on the wheel above. ONCAuthorized Certification Bodies (ONC-ACBs) certify health IT products that
+have been successfully tested by an ONC-Authorized Testing Laboratory
+
+Health IT Design
+and Performance
+1. Automated Numerator Recording
+2. Automated Measure Calculation
+3. Safety-Enhanced Design
+4. Quality Management System
+
+(ONC-ATL) to the certification criteria. These products are then listed on the
+
+5. Accessibility-Centered Design
+
+Certified Health IT Product List (CHPL). We encourage clinicians to work with
+
+6. Consolidated CDA Creation Performance
+
+their health IT developers to determine if their products include the right set
+
+7. Application Access – Patient Selection
+
+of certified functionality to support their practices and patients.
+
+8. Application Access – Data Category Request
+9. Application Access – All Data Request
+
+Understanding Certified Health IT
+CLINICAL
+PROCESSES
+
+Browse criteria by clicking an icon from the wheel.
+
+Certification supports
+
+Interoperability
+
+clinician engagement in clinical practice
+improvement and care coordination
+activities using health IT – including
+participation in CMS programs
+
+is essential for systems
+
+to communicate
+
+Patients
+
+can access and send their health
+information electronically
+
+Clinicians & Hospitals
+have tools for clinical processes, care
+coordination, a nd quality improvement
+
+CARE
+COORDINATION
+
+ELECTRONIC
+EXCHANGE
+
+HEALTH IT
+DESIGN &
+PERFORMANCE
+
+2015 Edition
+Certification
+Criteria 
+Categories
+
+Developers
+
+can assure their customers that their product
+meets recognized standards and functionality
+
+PRIVACY &
+SECURITY
+
+PUBLIC
+HEALTH
+
+PATIENT 
+ENGAGEMENT
+
+Clinicians participating in certain Centers for Medicare and Medicaid (CMS) payment programs,
+
+Health IT Design
+and Performance
+
+such as the EHR Incentive Programs and Quality Payment Program, are required to submit certain
+
+1. Automated Numerator Recording
+
+percentage-based measures to CMS in compliance with the program's reporting requirements.
+
+2. Automated Measure Calculation
+
+1. Automated Numerator Recording
+
+This criterion aims to ease the burden of creating a report for submission to CMS, particularly for
+smaller clinician offices and hospitals. Automated numerator recording allows a health IT user to
+automatically create a report or file that enables a user to review the patients or actions that are
+
+3. Safety-Enhanced Design
+4. Quality Management System
+
+included in a measure’s numerator.
+
+5. Accessibility-Centered Design
+
+Supplementary Resources
+
+7. Application Access – Patient Selection
+
+Certification Companion Guide 			
+
+6. Consolidated CDA Creation Performance
+Test Procedure
+
+CLINICAL 
+QUALITY 
+MEASUREMENT
+
+8. Application Access – Data Category Request
+9. Application Access – All Data Request
+
+Understanding Certified Health IT
+CLINICAL
+PROCESSES
+
+Browse criteria by clicking an icon from the wheel.
+
+Certification supports
+
+Interoperability
+
+clinician engagement in clinical practice
+improvement and care coordination
+activities using health IT – including
+participation in CMS programs
+
+is essential for systems
+
+to communicate
+
+Patients
+
+can access and send their health
+information electronically
+
+Clinicians & Hospitals
+have tools for clinical processes, care
+coordination, a nd quality improvement
+
+CARE
+COORDINATION
+
+ELECTRONIC
+EXCHANGE
+
+HEALTH IT
+DESIGN &
+PERFORMANCE
+
+2015 Edition
+Certification
+Criteria 
+Categories
+
+Developers
+
+can assure their customers that their product
+meets recognized standards and functionality
+
+PRIVACY &
+SECURITY
+
+PUBLIC
+HEALTH
+
+PATIENT 
+ENGAGEMENT
+
+Clinicians participating in certain Centers for Medicare and Medicaid (CMS) payment programs,
+
+Health IT Design
+and Performance
+
+such as the EHR Incentive Programs and Quality Payment Program, are required to submit certain
+
+1. Automated Numerator Recording
+
+percentage-based measures to CMS in compliance with the program's reporting requirements.
+
+2. Automated Measure Calculation
+
+2. Automated Measure Calculation
+
+Automated measure calculation allows a health IT user to electronically record the numerator
+and denominator for the CMS’ EHR Incentive Programs percentage-based measures and to
+create a report of the measures. This automation is intended to improve the accuracy of measure
+
+3. Safety-Enhanced Design
+4. Quality Management System
+
+calculations and to reduce burden for clinicians and hospitals in calculating and reporting measures.
+
+5. Accessibility-Centered Design
+
+Supplementary Resources
+
+7. Application Access – Patient Selection
+
+Certification Companion Guide 			
+
+Test Procedure
+
+CLINICAL 
+QUALITY 
+MEASUREMENT
+
+6. Consolidated CDA Creation Performance
+8. Application Access – Data Category Request
+9. Application Access – All Data Request
+
+Understanding Certified Health IT
+CLINICAL
+PROCESSES
+
+Browse criteria by clicking an icon from the wheel.
+
+Certification supports
+
+Interoperability
+
+clinician engagement in clinical practice
+improvement and care coordination
+activities using health IT – including
+participation in CMS programs
+
+is essential for systems
+
+to communicate
+
+Patients
+
+can access and send their health
+information electronically
+
+Clinicians & Hospitals
+have tools for clinical processes, care
+coordination, a nd quality improvement
+
+CARE
+COORDINATION
+
+ELECTRONIC
+EXCHANGE
+
+HEALTH IT
+DESIGN &
+PERFORMANCE
+
+2015 Edition
+Certification
+Criteria 
+Categories
+
+Developers
+
+can assure their customers that their product
+meets recognized standards and functionality
+
+PRIVACY &
+SECURITY
+
+PUBLIC
+HEALTH
+
+PATIENT 
+ENGAGEMENT
+
+This certification criterion focuses on health IT usability and safety. The criterion requires
+
+Health IT Design
+and Performance
+
+health IT that includes certain certified capabilities to demonstrate compliance with specified
+
+1. Automated Numerator Recording
+
+user-center design requirements. The capabilities identified are those that pose the greatest
+
+2. Automated Measure Calculation
+
+3. Safety-Enhanced Design
+
+opportunity for error prevention and improved patient safety.
+
+3. Safety-Enhanced Design
+4. Quality Management System
+5. Accessibility-Centered Design
+
+Supplementary Resources
+Certification Companion Guide 			
+
+Test Procedure
+
+CLINICAL 
+QUALITY 
+MEASUREMENT
+
+6. Consolidated CDA Creation Performance
+7. Application Access – Patient Selection
+8. Application Access – Data Category Request
+9. Application Access – All Data Request
+
+Understanding Certified Health IT
+CLINICAL
+PROCESSES
+
+Browse criteria by clicking an icon from the wheel.
+
+Certification supports
+
+Interoperability
+
+clinician engagement in clinical practice
+improvement and care coordination
+activities using health IT – including
+participation in CMS programs
+
+is essential for systems
+
+to communicate
+
+Patients
+
+can access and send their health
+information electronically
+
+Clinicians & Hospitals
+have tools for clinical processes, care
+coordination, a nd quality improvement
+
+CARE
+COORDINATION
+
+ELECTRONIC
+EXCHANGE
+
+HEALTH IT
+DESIGN &
+PERFORMANCE
+
+2015 Edition
+Certification
+Criteria 
+Categories
+
+Developers
+
+can assure their customers that their product
+meets recognized standards and functionality
+
+PRIVACY &
+SECURITY
+
+PUBLIC
+HEALTH
+
+PATIENT 
+ENGAGEMENT
+
+This certification criterion requires health IT developers to identify the quality management
+
+Health IT Design
+and Performance
+
+systems (QMS) used in the development, testing, implementation, and maintenance of certified
+
+1. Automated Numerator Recording
+
+capabilities. The QMS identified by the health IT developer must be consistent with federal QMS
+
+2. Automated Measure Calculation
+
+4. Quality Management System
+
+standards or QMS standards developed by standards developing organizations.
+
+Certification Companion Guide 			
+
+3. Safety-Enhanced Design
+4. Quality Management System
+
+Supplementary Resources
+Test Procedure
+
+CLINICAL 
+QUALITY 
+MEASUREMENT
+
+5. Accessibility-Centered Design
+6. Consolidated CDA Creation Performance
+7. Application Access – Patient Selection
+8. Application Access – Data Category Request
+9. Application Access – All Data Request
+
+Understanding Certified Health IT
+CLINICAL
+PROCESSES
+
+Browse criteria by clicking an icon from the wheel.
+
+Certification supports
+
+Interoperability
+
+clinician engagement in clinical practice
+improvement and care coordination
+activities using health IT – including
+participation in CMS programs
+
+is essential for systems
+
+to communicate
+
+Patients
+
+can access and send their health
+information electronically
+
+Clinicians & Hospitals
+have tools for clinical processes, care
+coordination, a nd quality improvement
+
+CARE
+COORDINATION
+
+ELECTRONIC
+EXCHANGE
+
+HEALTH IT
+DESIGN &
+PERFORMANCE
+
+2015 Edition
+Certification
+Criteria 
+Categories
+
+Developers
+
+can assure their customers that their product
+meets recognized standards and functionality
+
+PRIVACY &
+SECURITY
+
+PUBLIC
+HEALTH
+
+PATIENT 
+ENGAGEMENT
+
+This certification criterion encourages health IT developers to identify the accessibility standards
+
+Health IT Design
+and Performance
+
+used, and accessibility laws complied with, in the development of certified health IT. Clinicians,
+
+1. Automated Numerator Recording
+
+consumers, and other stakeholders benefit the application of user-centered design standards
+
+2. Automated Measure Calculation
+
+5. Accessibility-Centered Design
+
+for accessibility to health IT and the compliance of health IT with accessibility laws as well as
+increased transparency around such actions.
+
+Certification Companion Guide 			
+
+3. Safety-Enhanced Design
+4. Quality Management System
+5. Accessibility-Centered Design
+
+Supplementary Resources
+Test Procedure
+
+CLINICAL 
+QUALITY 
+MEASUREMENT
+
+6. Consolidated CDA Creation Performance
+7. Application Access – Patient Selection
+8. Application Access – Data Category Request
+9. Application Access – All Data Request
+
+Understanding Certified Health IT
+CLINICAL
+PROCESSES
+
+Browse criteria by clicking an icon from the wheel.
+
+Certification supports
+
+Interoperability
+
+clinician engagement in clinical practice
+improvement and care coordination
+activities using health IT – including
+participation in CMS programs
+
+is essential for systems
+
+to communicate
+
+Patients
+
+can access and send their health
+information electronically
+
+Clinicians & Hospitals
+have tools for clinical processes, care
+coordination, a nd quality improvement
+
+CARE
+COORDINATION
+
+ELECTRONIC
+EXCHANGE
+
+HEALTH IT
+DESIGN &
+PERFORMANCE
+
+2015 Edition
+Certification
+Criteria 
+Categories
+
+Developers
+
+can assure their customers that their product
+meets recognized standards and functionality
+
+PRIVACY &
+SECURITY
+
+PUBLIC
+HEALTH
+
+PATIENT 
+ENGAGEMENT
+
+This certification criterion helps to ensure the interoperability of transition of care and referral
+
+Health IT Design
+and Performance
+
+summaries sent and received to and from external organizations. No matter how data is entered
+
+1. Automated Numerator Recording
+
+into health IT – via whatever work flow and functionality – the transition of care or referral
+
+2. Automated Measure Calculation
+
+6. Consolidated CDA Creation Performance
+
+summary should reflect the data accurately and not be missing data a user otherwise recorded.
+
+3. Safety-Enhanced Design
+4. Quality Management System
+5. Accessibility-Centered Design
+
+Supplementary Resources
+Certification Companion Guide 			
+
+Test Procedure
+
+CLINICAL 
+QUALITY 
+MEASUREMENT
+
+6. Consolidated CDA Creation Performance
+7. Application Access – Patient Selection
+8. Application Access – Data Category Request
+9. Application Access – All Data Request
+
+Understanding Certified Health IT
+CLINICAL
+PROCESSES
+
+Browse criteria by clicking an icon from the wheel.
+
+Certification supports
+
+Interoperability
+
+clinician engagement in clinical practice
+improvement and care coordination
+activities using health IT – including
+participation in CMS programs
+
+is essential for systems
+
+to communicate
+
+Patients
+
+can access and send their health
+information electronically
+
+Clinicians & Hospitals
+have tools for clinical processes, care
+coordination, a nd quality improvement
+
+CARE
+COORDINATION
+
+ELECTRONIC
+EXCHANGE
+
+HEALTH IT
+DESIGN &
+PERFORMANCE
+
+2015 Edition
+Certification
+Criteria 
+Categories
+
+Developers
+
+can assure their customers that their product
+meets recognized standards and functionality
+
+7. Application Access – Patient Selection
+
+PATIENT 
+ENGAGEMENT
+
+(Patient Selection, Data Category Request, and All Data Request) with each individual criterion
+focused on specific functionality. The “application access” certification criteria require health IT
+
+1. Automated Numerator Recording
+
+to demonstrate it can provide application access to a common set of patient clinical data via an
+application programming interface (API).
+
+PRIVACY &
+SECURITY
+
+PUBLIC
+HEALTH
+
+Health IT Design
+and Performance
+
+The “application access” certification criteria are split into three separate certification criteria
+
+2. Automated Measure Calculation
+3. Safety-Enhanced Design
+
+API functionality will help address many of the challenges currently faced by individuals and
+caregivers accessing their health data, including the “multiple portal” problem, by potentially
+allowing individuals to aggregate data from multiple sources in a web or mobile application of
+their choice.
+
+4. Quality Management System
+5. Accessibility-Centered Design
+6. Consolidated CDA Creation Performance
+7. Application Access – Patient Selection
+
+Supplementary Resources
+Certification Companion Guide 			
+
+8. Application Access – Data Category Request
+Test Procedure
+
+CLINICAL 
+QUALITY 
+MEASUREMENT
+
+9. Application Access – All Data Request
+
+Understanding Certified Health IT
+CLINICAL
+PROCESSES
+
+Browse criteria by clicking an icon from the wheel.
+
+Certification supports
+
+Interoperability
+
+clinician engagement in clinical practice
+improvement and care coordination
+activities using health IT – including
+participation in CMS programs
+
+is essential for systems
+
+to communicate
+
+Patients
+
+can access and send their health
+information electronically
+
+Clinicians & Hospitals
+have tools for clinical processes, care
+coordination, a nd quality improvement
+
+CARE
+COORDINATION
+
+ELECTRONIC
+EXCHANGE
+
+HEALTH IT
+DESIGN &
+PERFORMANCE
+
+2015 Edition
+Certification
+Criteria 
+Categories
+
+Developers
+
+can assure their customers that their product
+meets recognized standards and functionality
+
+8. Application Access – Data Category Request
+
+PATIENT 
+ENGAGEMENT
+
+(Patient Selection, Data Category Request, and All Data Request) with each individual criterion
+focused on specific functionality. The “application access” certification criteria require health IT
+
+1. Automated Numerator Recording
+
+to demonstrate it can provide application access to a common set of patient clinical data via an
+application programming interface (API).
+
+PRIVACY &
+SECURITY
+
+PUBLIC
+HEALTH
+
+Health IT Design
+and Performance
+
+The “application access” certification criteria are split into three separate certification criteria
+
+2. Automated Measure Calculation
+3. Safety-Enhanced Design
+
+API functionality will help address many of the challenges currently faced by individuals and
+caregivers accessing their health data, including the “multiple portal” problem, by potentially
+allowing individuals to aggregate data from multiple sources in a web or mobile application of
+their choice.
+
+4. Quality Management System
+5. Accessibility-Centered Design
+6. Consolidated CDA Creation Performance
+7. Application Access – Patient Selection
+
+Supplementary Resources
+Certification Companion Guide 			
+
+8. Application Access – Data Category Request
+Test Procedure
+
+CLINICAL 
+QUALITY 
+MEASUREMENT
+
+9. Application Access – All Data Request
+
+Understanding Certified Health IT
+CLINICAL
+PROCESSES
+
+Browse criteria by clicking an icon from the wheel.
+
+Certification supports
+
+Interoperability
+
+clinician engagement in clinical practice
+improvement and care coordination
+activities using health IT – including
+participation in CMS programs
+
+is essential for systems
+
+to communicate
+
+Patients
+
+can access and send their health
+information electronically
+
+Clinicians & Hospitals
+have tools for clinical processes, care
+coordination, a nd quality improvement
+
+CARE
+COORDINATION
+
+ELECTRONIC
+EXCHANGE
+
+HEALTH IT
+DESIGN &
+PERFORMANCE
+
+2015 Edition
+Certification
+Criteria 
+Categories
+
+Developers
+
+can assure their customers that their product
+meets recognized standards and functionality
+
+9. Application Access – All Data Request
+
+PATIENT 
+ENGAGEMENT
+
+(Patient Selection, Data Category Request, and All Data Request) with each individual criterion
+focused on specific functionality. The “application access” certification criteria require health IT
+
+1. Automated Numerator Recording
+
+to demonstrate it can provide application access to a common set of patient clinical data via an
+application programming interface (API).
+
+PRIVACY &
+SECURITY
+
+PUBLIC
+HEALTH
+
+Health IT Design
+and Performance
+
+The “application access” certification criteria are split into three separate certification criteria
+
+2. Automated Measure Calculation
+3. Safety-Enhanced Design
+
+API functionality will help address many of the challenges currently faced by individuals and
+caregivers accessing their health data, including the “multiple portal” problem, by potentially
+allowing individuals to aggregate data from multiple sources in a web or mobile application of
+their choice.
+
+4. Quality Management System
+5. Accessibility-Centered Design
+6. Consolidated CDA Creation Performance
+7. Application Access – Patient Selection
+
+Supplementary Resources
+Certification Companion Guide 			
+
+8. Application Access – Data Category Request
+Test Procedure
+
+CLINICAL 
+QUALITY 
+MEASUREMENT
+
+9. Application Access – All Data Request
+
+Understanding Certified Health IT
+CLINICAL
+PROCESSES
+
+Browse criteria by clicking an icon from the wheel.
+
+Interoperability
+is essential for systems
+
+to communicate
+
+Patients
+
+can access and send their health
+information electronically
+
+Clinicians & Hospitals
+have tools for clinical processes, care
+coordination, and quality improvement
+
+Certification supports
+
+clinician engagement in clinical practice
+improvement and care coordination
+activities using health IT – including
+participation in CMS programs
+
+CARE
+COORDINATION
+
+ELECTRONIC
+EXCHANGE
+
+HEALTH IT
+DESIGN &
+PERFORMANCE
+
+2015 Edition
+Certification
+Criteria 
+Categories
+
+Developers
+
+can assure their customers that their product
+meets recognized standards and functionality
+
+PRIVACY &
+SECURITY
+
+PUBLIC
+HEALTH
+
+PATIENT 
+ENGAGEMENT
+
+About the Certification Criteria
+There are sixty 2015 Edition health IT certification criteria, which are
+organized into the eight categories specified on the wheel above. ONCAuthorized Certification Bodies (ONC-ACBs) certify health IT products that
+have been successfully tested by an ONC-Authorized Testing Laboratory
+(ONC-ATL) to the certification criteria. These products are then listed on the
+Certified Health IT Product List (CHPL). We encourage clinicians to work with
+their health IT developers to determine if their products include the right set
+of certified functionality to support their practices and patients.
+
+CLINICAL 
+QUALITY 
+MEASUREMENT
+
+Electronic
+Exchange
+1. Direct Project
+2. Direct Project, Edge Protocol, and XDR/XDM
+
+Understanding Certified Health IT
+CLINICAL
+PROCESSES
+
+Browse criteria by clicking an icon from the wheel.
+
+Certification supports
+
+Interoperability
+
+clinician engagement in clinical practice
+improvement and care coordination
+activities using health IT – including
+participation in CMS programs
+
+is essential for systems
+
+to communicate
+
+Patients
+
+can access and send their health
+information electronically
+
+Clinicians & Hospitals
+have tools for clinical processes, care
+coordination, and quality improvement
+
+CARE
+COORDINATION
+
+ELECTRONIC
+EXCHANGE
+
+HEALTH IT
+DESIGN &
+PERFORMANCE
+
+2015 Edition
+Certification
+Criteria 
+Categories
+
+Developers
+
+can assure their customers that their product
+meets recognized standards and functionality
+
+PRIVACY &
+SECURITY
+
+PUBLIC
+HEALTH
+
+PATIENT 
+ENGAGEMENT
+
+Despite the increase in health IT adoption, many providers and organizations still remain
+
+Electronic
+Exchange
+
+reliant on paper, phone, fax, and physical transport to exchange patient information. The
+
+1. Direct Project
+
+Direct Project is a low-cost, practical, secure mechanism for exchanging health information
+
+2. Direct Project, Edge Protocol, and XDR/XDM
+
+1. Direct Project
+
+electronically instead of relying on slow, inconvenient, expensive methods of exchange such as
+paper and faxes, providing a path to more advanced interoperability. Direct makes it possible for
+providers to securely email information to other trusted providers or parties, such as specialists,
+pharmacies, and laboratories. The Direct Project does not replace other ways of exchanging
+information electronically but rather enhances them.
+
+Supplementary Resources
+Certification Companion Guide 			
+
+Test Procedure
+
+CLINICAL 
+QUALITY 
+MEASUREMENT
+
+Understanding Certified Health IT
+CLINICAL
+PROCESSES
+
+Browse criteria by clicking an icon from the wheel.
+
+Certification supports
+
+Interoperability
+
+clinician engagement in clinical practice
+improvement and care coordination
+activities using health IT – including
+participation in CMS programs
+
+is essential for systems
+
+to communicate
+
+Patients
+
+can access and send their health
+information electronically
+
+Clinicians & Hospitals
+have tools for clinical processes, care
+coordination, and quality improvement
+
+CARE
+COORDINATION
+
+ELECTRONIC
+EXCHANGE
+
+HEALTH IT
+DESIGN &
+PERFORMANCE
+
+2015 Edition
+Certification
+C
+ riteria 
+Categories
+
+Developers
+
+can assure their customers that their product
+meets recognized standards and functionality
+
+PRIVACY &
+SECURITY
+
+PUBLIC
+HEALTH
+
+PATIENT 
+ENGAGEMENT
+
+Effective, efficient, and secure communications between health care providers is a key
+
+Electronic
+Exchange
+
+contributing factor to providing better patient care. Direct Project, Edge Protocol, and Cross-
+
+1. Direct Project
+
+enterprise Document Reliable Interchange/Cross-enterprise Document Media Interchange (XDR/
+
+2. Direct Project, Edge Protocol, and XDR/XDM
+
+2. Direct Project, Edge Protocol, and XDR/XDM
+
+XDM) allows standard protocols, along with message formats and processing requirements to
+work together to securely transport health information electronically by including three distinct
+capabilities to support interoperability and all potential certified exchange options.
+
+Supplementary Resources
+Certification Companion Guide 			
+
+Test Procedure
+
+CLINICAL 
+QUALITY 
+MEASUREMENT
+
+

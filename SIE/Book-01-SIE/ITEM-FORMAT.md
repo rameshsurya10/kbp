@@ -3,7 +3,7 @@
 Rewritten in SIE Task 2 (2026-10-13). This file records exactly what the QA
 parsers in `qa/` and `tools/` read. **If this file and a parser ever disagree,
 the parser wins**: fix this file, not the parser. Read it with `CONVENTIONS.md`
-(book-root symlink to `.superpowers/sdd/2026-10-13-sie-book1/CONVENTIONS.md`).
+(a real tracked file in the book root since 2026-10-22; the old symlink target was lost).
 
 ## 1. The parsed structures
 

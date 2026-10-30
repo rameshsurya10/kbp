@@ -653,14 +653,15 @@ def f09():
 # F10  Form U4 / U5 filing timeline (Ch17)
 # ============================================================================
 def f10():
-    g = Fig("f10-u4-u5-timeline.svg", 288, "Figure F10: Form U4 and Form U5 filing deadlines, in calendar days.")
+    g = Fig("f10-u4-u5-timeline.svg", 284,
+            "Figure F10: filing deadlines for Form U4 amendments, Form U5 and Rule 4530 reports, in calendar days.")
     x0, per = 150, 10.0                         # day 0 at x0, 10 units per day
     X = lambda d: x0 + d * per
-    top, bottom = 22, 244
+    top, bottom = 22, 240
     g.text(8, 14, "Days after the trigger shown on each bar", HEAD, bold=True)
-    for d in (0, 10, 20, 30):
-        g.line(X(d), top, X(d), bottom, stroke=MID if d not in (0, 10, 30) else DARK, sw=0.6, dash="2 2")
-        g.text(X(d), bottom + 12, f"day {d}", BODY, bold=d in (10, 30), anchor="middle")
+    for d in (0, 10, 15, 20, 30):
+        g.line(X(d), top, X(d), bottom, stroke=MID if d == 20 else DARK, sw=0.6, dash="2 2")
+        g.text(X(d), bottom + 12, f"day {d}", BODY, bold=d in (10, 15, 30), anchor="middle")
     lanes = [
         ("Form U4", "registration form; the firm keeps it current", [
             (10, "hatch", "Statutory disqualification: amend within 10 days after it occurs"),
@@ -669,7 +670,8 @@ def f10():
             (30, "light", "File within 30 days after termination; copy to the person at the same time"),
             (30, "light", "U5 found inaccurate or incomplete: amend within 30 days; copy to the person")]),
         ("Rule 4530", "the firm's reports of specified events (the firm or its people)", [
-            (30, "light", "Report within 30 calendar days after the firm knows or should have known")]),
+            (30, "light", "Report within 30 calendar days after the firm knows or should have known"),
+            (15, "open", "Quarterly complaint statistics: by the 15th of the month after quarter-end")]),
     ]
     y = top + 6
     for li, (name, sub, bars) in enumerate(lanes):
@@ -683,13 +685,17 @@ def f10():
             g.text(X(0) + 1, by, label, BODY, halo=True)
             if style == "hatch":
                 g.hatch_rect(X(0), by + 4, days * per, 10, pattern="hatch", sw=0.8)
+            elif style == "open":
+                g.rect(X(0), by + 4, days * per, 10, fill=WHITE, sw=0.8, dash="3 2")
             else:
                 g.rect(X(0), by + 4, days * per, 10, fill=LIGHT, sw=0.8)
             g.line(X(days), by + 1, X(days), by + 17, sw=2.0)
             by += 30
         y += lane_h
-    g.text(234, 278, "Hatched bar: the 10-day deadline. Gray bars: 30-day deadlines.", 7.5, italic=True,
-           anchor="middle")
+    g.text(234, 266, "Hatched bar: the 10-day deadline. Gray bars: 30-day deadlines. Dashed bar: day 0 is the",
+           7.5, italic=True, anchor="middle")
+    g.text(234, 276, "last day of the calendar quarter, so the 15th of the following month is day 15.",
+           7.5, italic=True, anchor="middle")
     g.save()
 
 

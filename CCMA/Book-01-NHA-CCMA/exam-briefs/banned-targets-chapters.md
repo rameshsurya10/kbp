@@ -1,0 +1,649 @@
+# Banned targets for the practice exams
+
+Do not reuse these scenarios, and do not key any exam item on the same fact.
+
+
+## 02-health-care-systems-terminology.md (30 items)
+
+- **02 Q1** A patient waiting for the provider shows the medical assistant a mole and asks, "Do you think this is cancer?" What is the most appropriate response? → *Note the concern and let the patient know the provider will check it*
+- **02 Q2** Which task falls within a medical assistant's usual scope of practice? → *Giving a vaccine the provider ordered, as state law permits*
+- **02 Q3** A clinic hires an advanced practice nurse who holds a graduate degree in nursing and can diagnose conditions and prescribe medicines. Which title fits this provider? → *Nurse practitioner*
+- **02 Q4** A primary care provider asks the medical assistant to set up a referral for a patient whose blood tests show declining kidney function. Which specialty should receive the referral? → *Nephrology*
+- **02 Q5** A new coworker says, "I passed a national exam, so now I have my state license as a medical assistant." What should you explain? → *The exam earns a certification; a license is issued by a state*
+- **02 Q6** According to NHA's candidate handbook, how long is each certification cycle, during which a credential holder must complete continuing education to renew? → *2 years*
+- **02 Q7** A family practice reorganizes so that a team of providers, nurses, MAs and a care coordinator manages each patient's prevention, acute and chronic care, offers after-hours phone access and tracks quality data. Which delivery model is this? → *A patient-centered medical home*
+- **02 Q8** A patient with Original Medicare asks whether joining an accountable care organization means she can no longer see a specialist outside it. Which statement is accurate? → *An ACO is not a health plan, so she may still see any provider who takes Medicare*
+- **02 Q9** A patient with advanced cancer decides to stop treatment aimed at a cure and wants care focused on comfort at home. Her doctor expects she has a few months to live. Which service fits her choice? → *Hospice care*
+- **02 Q10** A patient has a colonoscopy at a surgery center in the morning and goes home that afternoon. How is this care classified? → *Outpatient care*
+- **02 Q11** A patient with heart failure weighs himself each morning on a scale that sends the reading to the clinic, and the nurse calls if his weight jumps. What is this an example of? → *Remote patient monitoring*
+- **02 Q12** A patient asks how she can see her lab results and send her provider a nonurgent question without calling the office. What should the medical assistant suggest? → *Use the practice's secure patient portal*
+- **02 Q13** Under which payment model does a practice receive more money for each additional visit, test or procedure it bills, regardless of patient outcomes? → *Fee-for-service*
+- **02 Q14** After examining a patient's injured knee, the provider orders an x-ray and physical therapy. What kind of services are these? → *Ancillary services*
+- **02 Q15** A patient taking a prescribed pain reliever for low back pain also attends weekly acupuncture sessions. How is the acupuncture described? → *A complementary therapy*
+- **02 Q16** A provider's note says the patient has hepatomegaly. What does the term mean? → *Enlargement of the liver*
+- **02 Q17** A patient is scheduled for a procedure that will create an opening from the colon through the wall of the abdomen. Which term names this procedure? → *Colostomy*
+- **02 Q18** An MA charts an adult's pulse as 48 beats per minute and the provider calls it bradycardia. Which word part tells you the heart rate is slow? → *brady-*
+- **02 Q19** A patient with diabetes is sweaty and shaky, and her fingerstick glucose is low. Which term describes her condition? → *Hypoglycemia*
+- **02 Q20** Which term means inflammation of the kidney? → *Nephritis*
+- **02 Q21** An x-ray report describes changes in two of the bones of the spine. What is the correct plural of vertebra? → *Vertebrae*
+- **02 Q22** A patient's problem list has three separate diagnosis entries. How should the plural be written? → *Diagnoses*
+- **02 Q23** A patient's wife says her husband "had a heart attack last year." Which medical term will the medical assistant most likely find in his record? → *Myocardial infarction*
+- **02 Q24** A patient reads "HTN" on his visit summary and asks what it means. Which explanation is best? → *"It means high blood pressure, which the provider discussed with you."*
+- **02 Q25** A prescription the provider signed reads "1 tablet by mouth TID." How often will the patient take the medicine? → *Three times a day*
+- **02 Q26** While documenting a medication the provider ordered for once a day, how should the medical assistant record the frequency? → *daily*
+- **02 Q27** A handwritten order reads "insulin 4U." Why is this notation on The Joint Commission's "Do Not Use" list? → *The U can be misread as a zero or a 4, causing an overdose*
+- **02 Q28** A dose written as "5.0 mg" is misread because the decimal point is missed. How many times the ordered dose could the patient receive? → *10 times*
+- **02 Q29** While preparing a patient for a venipuncture, the medical assistant notices a small bruise on the forearm just above the wrist. Compared with the elbow, where is the bruise? → *Distal*
+- **02 Q30** An imaging report describes a view taken in a vertical plane that divides the body into right and left parts. Which plane is this? → *Sagittal*
+
+## 03-pharmacology-nutrition-psychology.md (30 items)
+
+- **03 Q1** A patient with swollen ankles from heart failure has just been started on a diuretic by the provider. Which change should the medical assistant teach the patient to expect? → *Passing urine more often than usual*
+- **03 Q2** A patient's medication list includes acetaminophen. Which statement correctly describes this drug? → *It is an analgesic that lowers pain and fever, not inflammation*
+- **03 Q3** A patient with asthma uses an inhaled medicine that opens the small airways of the lungs. To which drug class does it belong? → *Bronchodilator*
+- **03 Q4** Which substance is listed in Schedule I under federal controlled-substance law? → *Heroin*
+- **03 Q5** A family practice keeps a small stock of a Schedule IV medication. Under federal DEA rules, how must it be stored? → *Locked in a sturdy, substantially built cabinet*
+- **03 Q6** A patient taking an antihistamine for seasonal allergies says the medicine helps her sneezing but makes her a little sleepy. How is the sleepiness best described? → *A side effect of the antihistamine*
+- **03 Q7** During intake, a patient with a known bleeding disorder mentions she wants to start taking aspirin daily. How does her bleeding disorder relate to aspirin? → *It is a contraindication, a reason the drug may cause her harm*
+- **03 Q8** A parent says the pharmacy label for a child's liquid medicine reads "2 teaspoons," but the dosing syringe in the box is marked only in milliliters. Using the FDA's labeling equivalent, which mark matches the label? → *10 mL*
+- **03 Q9** A provider orders 0.5 g of an oral medication. The tablets on hand are labeled 250 mg each. After converting the order to milligrams, how many tablets match it? → *2 tablets*
+- **03 Q10** A patient weighs 176 lb on the office scale. The provider asks for the weight in kilograms. What should the medical assistant record? → *80 kg*
+- **03 Q11** The provider orders a medication in a form that is inserted into the rectum and melts at body temperature. Which dosage form is this? → *Suppository*
+- **03 Q12** Which route of administration is parenteral? → *Intramuscular*
+- **03 Q13** In what order does the body process a tablet after the patient swallows it? → *Absorption, distribution, metabolism, excretion*
+- **03 Q14** A patient with advanced kidney disease asks why the provider lowered the dose of one of his medicines. Which stage of pharmacokinetics is most directly affected by kidney disease? → *Excretion in the urine*
+- **03 Q15** A medication list prints the middle letters of one drug's name in capitals while the rest of the name stays lowercase. What is the purpose of this style? → *To highlight the letters that differ from a look-alike drug name*
+- **03 Q16** A medical assistant identified the patient correctly and gave the ordered oral medicine, in the ordered amount, at the ordered time. During a busy afternoon, the dose was never charted. Which right of medication administration was missed? → *Right documentation*
+- **03 Q17** A patient asks how to get rid of an expired bottle of prescription tablets at home. A drug take-back site is open at her pharmacy. What should the medical assistant tell her, following FDA guidance? → *Bring them to the take-back site after scratching out her name on the label*
+- **03 Q18** A pharmacist hands a patient a printed Medication Guide with a new prescription. What is it? → *FDA-approved patient labeling required for certain prescription drugs*
+- **03 Q19** A snack label lists 8 g of total fat per serving. A patient says she usually eats 2 servings at once. Using the general factor for fat, how many calories from fat does she eat? → *144 calories*
+- **03 Q20** A patient on a low-sodium diet shows you a canned soup label listing sodium at 25% DV per serving. How should the medical assistant explain that number? → *It is high, because 20% DV or more per serving is considered high*
+- **03 Q21** A patient newly diagnosed with celiac disease asks which ingredient on a cereal label means the product contains gluten. Which one should the medical assistant point out? → *Barley malt*
+- **03 Q22** A patient with chronic kidney disease asks why the provider referred him to a dietitian to review his potassium intake. Which explanation is accurate? → *Damaged kidneys may not clear potassium, and a high level may trigger heart and muscle trouble*
+- **03 Q23** A patient says he takes large doses of several vitamin supplements "because the extra just washes out." Which vitamin on his list is most likely to build up in his body? → *Vitamin D*
+- **03 Q24** A parent tells the medical assistant that her 17-year-old, who is at an average weight, often eats very large amounts of food in secret and then makes herself vomit. Which eating disorder do these behaviors match? → *Bulimia nervosa*
+- **03 Q25** During a well visit, the parent of a 15-year-old says her teen has started arguing about family rules and cares more about friends' opinions than hers. What does this behavior most likely reflect? → *A normal part of adolescence as the teen forms an identity*
+- **03 Q26** Two months after a serious car crash, a patient tells the medical assistant he has vivid flashbacks of the crash and now refuses to ride in cars. Which condition do these signs most closely match? → *Post-traumatic stress disorder*
+- **03 Q27** A patient whose biopsy showed cancer tells the medical assistant, "The lab mixed up my sample. I feel fine, so there's no need to see the specialist." Which defense mechanism is the patient most likely using? → *Denial*
+- **03 Q28** A patient with a terminal illness says, "If I can just live until my grandson's graduation, I'll accept whatever comes after." Which stage of grief does this statement reflect? → *Bargaining*
+- **03 Q29** A patient has missed three appointments since losing her job and her car. She says she wants to come but cannot get to the clinic. How are these circumstances best classified? → *Social determinants of health that act as stressors*
+- **03 Q30** At intake, which description from a patient matches the pattern NIMH describes for depression and should be reported to the provider? → *Low mood and lost interest in her usual activities for 3 weeks, present most of each day on nearly all days*
+
+## 04-anatomy-physiology-disease.md (32 items)
+
+- **04 Q1** During a training session, an instructor describes a cell structure that produces most of the chemical energy the cell needs and stores it as ATP. Which structure is she describing? → *Mitochondrion*
+- **04 Q2** Which part of a cell holds its DNA and directs how the cell is built and how it works? → *Nucleus*
+- **04 Q3** A cell structure contains digestive enzymes, breaks down worn-out cell parts and can destroy invading bacteria. What is this structure? → *Lysosome*
+- **04 Q4** A cell moves a substance from an area of lower concentration to an area of higher concentration, using a carrier molecule and energy. Which process is this? → *Active transport*
+- **04 Q5** A provider orders imaging to look at a patient's heart and lungs. In which body cavity are these organs located? → *Thoracic cavity*
+- **04 Q6** Which structure divides the ventral cavity into an upper chest portion and a lower abdominopelvic portion? → *Diaphragm*
+- **04 Q7** While rooming a patient, you note that he points to pain low on the right side of his abdomen. Which organ lies in that region? → *Appendix*
+- **04 Q8** In which division of the body cavities is the spinal cord located? → *Dorsal cavity*
+- **04 Q9** Most blood cell formation takes place in red bone marrow. Organs of which body system carry out this job? → *Skeletal system*
+- **04 Q10** Which heart chamber receives oxygen-rich blood returning from the lungs? → *Left atrium*
+- **04 Q11** Which body system returns excess tissue fluid to the bloodstream and filters that fluid through nodes that trap microorganisms? → *Lymphatic system*
+- **04 Q12** How does the endocrine system's control of the body differ from the nervous system's control? → *Its effects are slower and spread more widely*
+- **04 Q13** A patient with long-standing kidney failure is also anemic. Which kidney function helps explain the anemia? → *Secreting erythropoietin for red cell production*
+- **04 Q14** An hour after lunch, a patient's blood glucose has risen. Which response brings the level back toward normal? → *Beta cells in the pancreas release insulin*
+- **04 Q15** Which statement describes a negative feedback mechanism? → *A change triggers a response that reverses it toward a stable level*
+- **04 Q16** Which skin layer forms the tough outer barrier and contains the melanin-producing cells? → *Epidermis*
+- **04 Q17** Which of these findings is a sign rather than a symptom? → *A fever measured with a thermometer*
+- **04 Q18** A 9-year-old patient is newly diagnosed with diabetes. The provider explains that the child's immune system has destroyed the insulin-making cells of the pancreas and that the child will need insulin every day. Which type of diabetes is this? → *Type 1 diabetes*
+- **04 Q19** A patient says she feels fine and asks why the office checks her blood pressure at every visit. Which fact best explains the practice? → *High blood pressure usually causes no symptoms early on*
+- **04 Q20** A provider's note describes a progressive lung disease that includes emphysema and chronic bronchitis. Which condition is documented? → *COPD*
+- **04 Q21** A provider's note states that a patient's stroke was caused by a clot blocking an artery that supplies the brain. Which type of stroke is this? → *Ischemic stroke*
+- **04 Q22** A patient in the waiting area reports 20 minutes of chest pressure while sitting, spreading to his jaw, with heavy sweating and nausea. These symptoms most closely match which condition, so the medical assistant alerts the provider at once? → *Heart attack*
+- **04 Q23** A patient reports months of fatigue, weight gain, feeling cold when others are comfortable and dry, thinning hair. Which condition best fits these symptoms? → *Hypothyroidism*
+- **04 Q24** A patient scheduled for an imaging test asks what to expect. The scanner creates images with a strong magnet and radio waves, and she will lie still inside a long, noisy chamber. Which test is she scheduled for? → *MRI*
+- **04 Q25** A provider removes a small piece of tissue from a skin lesion and asks you to prepare it to go to a pathologist for examination. What is this procedure called? → *Biopsy*
+- **04 Q26** A patient's treatment plan says a drug will be delivered directly into the bloodstream through a vein over a period of time. Which treatment modality does this describe? → *Infusion*
+- **04 Q27** A county health report counts the number of people newly diagnosed with influenza during March. What does this figure measure? → *Incidence*
+- **04 Q28** A practice's quality report shows the share of its adult patients who have diabetes on December 31, counting everyone regardless of when they were diagnosed. Which measure is this? → *Prevalence*
+- **04 Q29** A patient with type 2 diabetes is also being treated for high blood pressure and chronic kidney disease. What term describes these coexisting conditions? → *Comorbidities*
+- **04 Q30** The provider asks you to give a patient education materials on lowering his risk of coronary heart disease. Which of his risk factors can he change? → *His smoking*
+- **04 Q31** A new strain of influenza spreads quickly across several countries and continents and sickens large numbers of people. Which term describes this event? → *Pandemic*
+- **04 Q32** A state health department notes that a disease is present in one region at about the same low level year after year. Which term describes this pattern? → *Endemic*
+
+## 05-intake-vital-signs.md (56 items)
+
+- **05 Q1** An 82-year-old patient who takes several medicines says he felt lightheaded getting out of his car. He is now seated on the raised exam table waiting for the provider. What should the medical assistant do? → *Stay with the patient, keep him seated safely, and let the provider know*
+- **05 Q2** A patient arrives in a wheelchair and needs to move onto the exam table. What should the medical assistant do before the patient stands? → *Lock both wheelchair brakes and move the footrests out of the way*
+- **05 Q3** During intake, a patient scheduled for a wound check says she gets hives from rubber gloves. What is the medical assistant's best action? → *Flag the allergy in the record and set out latex-free supplies*
+- **05 Q4** While the medical assistant is taking a history, a patient in for a medication refill grips his chest and says it feels like a heavy weight is pressing on it. What should the medical assistant do? → *Stop the intake and get the provider to the room right away*
+- **05 Q5** Which pair of identifiers best confirms a patient's identity before vital signs are recorded? → *Full name and date of birth stated by the patient*
+- **05 Q6** How should the medical assistant confirm identity with a patient who has just been called back from the waiting room? → *"What is your full name, and what is your birth date?"*
+- **05 Q7** Two patients with the same first and last name are checked in for afternoon visits. When asked, the patient in the exam room gives a birth date that does not match the chart that is open on the screen. What should the medical assistant do? → *Stop and find the correct chart by a second identifier before recording*
+- **05 Q8** A 3-year-old is brought in by her father for a sick visit. How should the medical assistant identify the child? → *Have the father state her full name and birth date, then match the record*
+- **05 Q9** A patient says, "I've had a pounding headache behind my eyes since yesterday morning." How should the medical assistant document the chief complaint? → *In the patient's words, with when it started, as the patient described it*
+- **05 Q10** During intake, a patient mentions that her mother had breast cancer at age 45. In which part of the history does this belong? → *Family history*
+- **05 Q11** Which pair of details belongs in a patient's social history? → *Occupation and how much alcohol the patient drinks*
+- **05 Q12** A clinic uses AHRQ's "5 A's" approach to tobacco use. What is the medical assistant's part in the first step during intake? → *Ask about and record tobacco use status at each visit*
+- **05 Q13** A clinic gives adult patients a short questionnaire about mood, interest in activities and sleep at their yearly visit. Which tool is this most likely to be? → *Patient Health Questionnaire-9 (PHQ-9)*
+- **05 Q14** A provider asks the medical assistant to set up a Montreal Cognitive Assessment (MoCA) for a 79-year-old patient whose daughter reports forgetfulness. What does this tool screen? → *Memory, orientation and thinking ability*
+- **05 Q15** A 34-year-old patient with no symptoms asks why the intake form offers an HIV test. Which response is accurate? → *"Guidance advises at least one HIV test for adults, symptoms or not."*
+- **05 Q16** An adult patient rates her back pain as 6 on a 0 to 10 scale but is smiling and chatting. How should the medical assistant document the pain? → *As 6/10, with the location and how she describes the pain*
+- **05 Q17** A 4-year-old with an ear infection needs a pain rating. Which tool is the best fit? → *A picture scale of faces the child can point to*
+- **05 Q18** A patient says, "My last period started on the 2nd and ended on the 6th." What date should the medical assistant record as the LMP? → *The 2nd, the day the period began*
+- **05 Q19** Why does the medical assistant ask about the last menstrual period before a provider orders an x-ray? → *To help the provider consider whether the patient could be pregnant*
+- **05 Q20** While reviewing medications, a patient lists two prescriptions but does not mention anything else. What should the medical assistant ask next? → *Whether the patient also takes any over-the-counter products or supplements*
+- **05 Q21** An adult's seated blood pressure is 124/76 mm Hg. Using the categories in MedlinePlus, which category does this reading fall into? → *Elevated*
+- **05 Q22** A patient with a large upper arm is measured with a standard adult cuff that barely closes. How is this likely to affect the reading? → *The reading will tend to be falsely high*
+- **05 Q23** A patient finishes a large coffee in the waiting room and is roomed right away for a blood pressure check. What should the medical assistant do? → *Let the patient rest, and measure about 30 minutes after the coffee, or note it*
+- **05 Q24** During a manual blood pressure, the medical assistant hears the first clear tapping sound at 132 mm Hg and the sounds stop completely at 84 mm Hg. How is the reading recorded? → *132/84 mm Hg*
+- **05 Q25** Before a manual reading, the medical assistant feels the radial pulse while inflating the cuff and notes where the pulse disappears. Why is this step done? → *To estimate the systolic pressure and avoid being misled by an auscultatory gap*
+- **05 Q26** A seated patient's blood pressure is being taken while his arm hangs straight down at his side. What should the medical assistant change? → *Rest the arm on a support so the cuff is at heart level*
+- **05 Q27** A provider orders orthostatic vital signs for an older patient who reports dizziness. Which reading serves as the baseline? → *Blood pressure and pulse taken after the patient has rested lying down*
+- **05 Q28** During orthostatic vital signs, a patient's lying blood pressure is 128/78 mm Hg. After standing it is 104/72 mm Hg, and the patient says he feels lightheaded. What should the medical assistant do? → *Document both readings with positions and the symptom, and tell the provider*
+- **05 Q29** One minute after standing for orthostatic vital signs, a patient says the room is spinning and grabs the table. What should the medical assistant do? → *Help the patient sit or lie down, stay with them, and alert the provider*
+- **05 Q30** An adult patient with a headache has a blood pressure of 186/124 mm Hg, confirmed on a second reading. What should the medical assistant do? → *Notify the provider right away*
+- **05 Q31** The medical assistant counts 22 regular radial beats in 15 seconds. What pulse rate should be recorded? → *88 bpm*
+- **05 Q32** A patient's radial pulse is hard to feel, so the medical assistant moves to the carotid site. Which technique is correct? → *Press gently on one side only while the patient is seated or lying down*
+- **05 Q33** A patient with a chest cold says it is hard to breathe and she has to work to get air in. Which term describes this? → *Dyspnea*
+- **05 Q34** The medical assistant counts 44 breaths per minute in a calm, healthy-looking 3-month-old. How should this be handled? → *Record it as falling within the typical range for an infant*
+- **05 Q35** A pulse oximeter on a patient's index finger gives no steady reading. The patient is wearing dark nail polish and reports no breathing problems. What should the medical assistant do first? → *Remove the polish or move the sensor to an approved site, then recheck*
+- **05 Q36** An adult with no known lung disease has a pulse oximetry reading of 87% on a warm finger with a good signal and is short of breath. What should the medical assistant do? → *Tell the provider right away*
+- **05 Q37** A patient finished a cup of hot tea just before being roomed. When should the medical assistant take an oral temperature? → *After waiting about 20 to 30 minutes, or by using another route*
+- **05 Q38** A patient's axillary temperature is 98.4 °F. Why must the medical assistant document the route along with the number? → *Axillary readings typically run lower than oral readings*
+- **05 Q39** A patient's oral temperature is 101.3 °F. What is this in degrees Celsius? → *38.5 °C*
+- **05 Q40** A child's temperature is recorded as 37.5 °C. What is this in degrees Fahrenheit? → *99.5 °F*
+- **05 Q41** A provider asks for a child's weight in pounds. The chart lists 35 kg. Using 1 kg = 2.2 lb, what is the weight in pounds? → *77 lb*
+- **05 Q42** A patient is 5 feet 5 inches tall. What is the height in centimeters? → *165.1 cm*
+- **05 Q43** A newborn's discharge paperwork lists a weight of 3.5 kg. Using 1 kg = 2.2 lb, what is the weight in pounds? → *7.7 lb*
+- **05 Q44** An adult weighs 81 kg and is 1.8 m tall. After calculating the BMI, which CDC adult category does it fall into? → *Overweight*
+- **05 Q45** A provider wants a waist circumference recorded for a 50-year-old. How should the medical assistant measure it? → *Standing, tape just above the hipbones, read after the patient breathes out*
+- **05 Q46** A 9-year-old's BMI plots at the 90th percentile for age and sex. Which CDC category is this? → *Overweight*
+- **05 Q47** How is an infant's head circumference measured at a well-baby visit? → *Around the widest part of the head, over the brows and the ears*
+- **05 Q48** A 15-month-old's weight and length are being plotted. Which growth charts does the CDC recommend for this child? → *The WHO growth standard charts*
+- **05 Q49** A medical assistant is measuring a 9-month-old for the growth chart. Which measurement is plotted for the baby's body size? → *Recumbent length, measured with the baby lying down*
+- **05 Q50** A patient who cannot stand needs a weight for a medication order. The office has a wheelchair scale. What is the correct approach? → *Weigh her in the wheelchair and subtract the wheelchair's weight*
+- **05 Q51** A patient's resting pulse is 54 bpm. Which item on his medication list is most likely to be related to a slow pulse? → *A beta-blocker taken for blood pressure*
+- **05 Q52** A 90-year-old resident of an assisted living facility is brought in because she is more confused than usual and coughing. Her temperature is 98.4 °F. What should the medical assistant keep in mind? → *Older adults may not run a fever with an infection, so the other findings still go to the provider*
+- **05 Q53** Which entry documents a temperature most completely? → *"T 100.9 °F, tympanic, 9:40 a.m."*
+- **05 Q54** A seated adult who has not exercised has a regular resting pulse of 128 bpm and says he feels "shaky." What should the medical assistant do? → *Record it and tell the provider promptly, including the symptom*
+- **05 Q55** After the reading, a patient asks the medical assistant, "Is my blood pressure dangerous? Should I double my pill?" What is the best response? → *"Your reading is 158/96. The provider will go over it and your medicine with you."*
+- **05 Q56** An automated cuff shows 78/40 mm Hg for a patient who is sitting up, talking comfortably and has no symptoms. What should the medical assistant do next? → *Check the cuff size and position, repeat the reading manually, then report*
+
+## 06-exam-room-procedures.md (40 items)
+
+- **06 Q1** A patient has just left exam room 3, and the next patient is waiting. What should the medical assistant do before bringing the next patient in? → *Replace the table paper and clean and disinfect the surfaces patients and staff touched*
+- **06 Q2** While setting up a room for a scheduled ear check, the medical assistant switches on the wall otoscope and the light is very dim. The patient has not arrived yet. What is the best action? → *Fix the light source now and test it before the patient arrives*
+- **06 Q3** A reusable blood pressure cuff touched only a patient's intact upper arm. Under CDC's Spaulding classification, how is it handled before the next patient? → *It gets low-level disinfection at the point of use*
+- **06 Q4** A provider asks the medical assistant to add sterile saline to the bowl on a sterile field. How should the saline be poured? → *From the side of the field into the bowl, without reaching over it*
+- **06 Q5** The medical assistant places a wrapped sterile tray on a clean, dry counter. Which flap should be opened first? → *The flap that opens away from the body*
+- **06 Q6** After setting up a sterile field for a mole removal, the medical assistant leaves the room for two minutes to answer a page. Nobody else was in the room. What should happen when she returns? → *The field is considered contaminated and is set up again*
+- **06 Q7** On a draped Mayo stand, part of the sterile drape hangs down over the edge of the stand below the tabletop. How should that hanging part be treated? → *As no longer sterile*
+- **06 Q8** Which procedure calls for a sterile field rather than clean technique alone? → *A provider cutting into the skin to remove a cyst*
+- **06 Q9** A patient scheduled for a Pap test next week asks how to prepare. Per MedlinePlus, which instruction is correct? → *No intercourse, douching or tampons for 24 hours beforehand*
+- **06 Q10** An unsteady older patient needs to walk from the exam room to the restroom with the medical assistant's help. How should a gait belt be used? → *Fastened around the waist over the patient's clothing or gown*
+- **06 Q11** The provider has ordered suture removal from a healed forearm laceration. The patient asks, "Will this be painful?" Which reply is most accurate? → *"It usually doesn't hurt, but you may feel some tugging."*
+- **06 Q12** A 5-year-old needs a fingerstick, and she asks what will happen. Which explanation best fits her age? → *"I'll clean your finger with a cold wipe, then you'll feel a quick pinch."*
+- **06 Q13** A patient is scheduled for a flexible sigmoidoscopy tomorrow. What preparation does MedlinePlus describe for this test? → *An enema to empty the bowel shortly before the test*
+- **06 Q14** A patient is having a pelvic exam with a Pap test. How should the medical assistant help position her? → *On her back, feet in the footrests, knees bent and apart*
+- **06 Q15** A provider is about to perform a flexible sigmoidoscopy. Which position does MedlinePlus describe for this test? → *On the left side, knees drawn up toward the chest*
+- **06 Q16** A patient with heart failure becomes short of breath when lying flat for an abdominal exam. Which position should the medical assistant suggest while the provider is called? → *Fowler or semi-Fowler, head of the table raised*
+- **06 Q17** Which description matches the Trendelenburg position? → *Lying on the back with the head lower than the feet*
+- **06 Q18** During an abdominal exam, the provider taps over the abdomen with the fingers and listens to the sounds produced. Which exam technique is this? → *Percussion*
+- **06 Q19** A child is seen for ear pain. Which instrument should the medical assistant have ready so the provider can view the ear canal and eardrum? → *Otoscope*
+- **06 Q20** A provider wants to compare how well a patient hears sound through the air with how well the patient hears it through the bone behind the ear. Which instrument is used in the office for this check? → *Tuning fork*
+- **06 Q21** A patient asks why some of her stitches need to be removed while others "just dissolve." Which statement is accurate? → *Absorbable sutures break down in the body; nonabsorbable ones are removed*
+- **06 Q22** While removing an interrupted suture, where should the medical assistant cut it? → *Near the skin beside the knot, then pull out by the knot*
+- **06 Q23** How does a staple extractor remove a skin staple? → *Squeezing it bends the staple so both ends lift out of the skin*
+- **06 Q24** After every other suture has been removed from a knee incision, the medical assistant sees the wound edges beginning to gap open. What should she do? → *Stop, apply adhesive closure strips and notify the provider*
+- **06 Q25** Before removing staples from an abdominal incision, why does the medical assistant count them? → *To confirm at the end that every staple came out*
+- **06 Q26** The provider orders ear irrigation for impacted wax. What temperature should the irrigating solution be? → *About body temperature, because cooler fluid can cause dizziness*
+- **06 Q27** Before an ordered ear irrigation, the patient mentions that he had ear surgery on that side last month. What should the medical assistant do? → *Hold off and tell the provider about the recent surgery*
+- **06 Q28** During ear irrigation on an adult, where should the stream of solution be aimed? → *Gently along the wall of the ear canal next to the plug*
+- **06 Q29** A patient splashes a cleaning chemical into her right eye. While flushing with water, how should her head be positioned? → *Tilted with the right eye lowest, toward the side*
+- **06 Q30** A patient cuts her hand on a broken specimen cup and the wound is bleeding steadily. What should the medical assistant do first? → *Apply firm, direct pressure with a sterile dressing*
+- **06 Q31** A coworker touches a hot autoclave door and has a red, painful patch on her palm with no blisters or broken skin. What is the best first aid? → *Cool running water, then a clean, dry dressing*
+- **06 Q32** A patient twisted his ankle an hour ago; it is swollen and bruised, and the provider will see him shortly. Which first aid fits MedlinePlus guidance for a sprain? → *Wrapped ice, a firm elastic wrap and elevation above the heart*
+- **06 Q33** A patient arrives after stepping on a board, and a long splinter of wood is lodged deep in the sole of his foot. What should the medical assistant do? → *Leave it in place and get the provider*
+- **06 Q34** A patient calls three days after a laceration repair. Which finding described on the phone most needs to be reported to the provider today? → *A red streak spreading out from the wound*
+- **06 Q35** A patient spilled hot coffee on his forearm. The area is red, swollen and painful, with several blisters. Which burn category does this describe? → *Partial-thickness (formerly second-degree)*
+- **06 Q36** A child fell on the playground. Her knee has a raw area where the top layer of skin was rubbed off, with slight oozing of blood and bits of gravel. Which injury is this? → *Abrasion*
+- **06 Q37** A provider plans to treat a patient's wart with cryosurgery. What should the medical assistant set out? → *Liquid nitrogen with an applicator or probe*
+- **06 Q38** The provider removes a skin lesion by shave excision and hands the tissue to the medical assistant. What should happen to it? → *Put it in a labeled specimen container for the lab*
+- **06 Q39** After reviewing written wound-care instructions with a patient, how can the medical assistant best confirm the patient understood them? → *Have her describe the wound care in her own phrasing*
+- **06 Q40** A patient is going home with new stitches in a scalp laceration. Which home-care instruction matches MedlinePlus guidance? → *Clean and dry for 24 to 48 hours, then gentle washing around the stitches*
+
+## 07-medication-administration.md (44 items)
+
+- **07 Q1** A patient refuses an oral medication the provider ordered, even after the medical assistant explains its purpose. What should the medical assistant do next? → *Respect the refusal, document it in the chart and notify the provider*
+- **07 Q2** Before giving an ordered injection in a busy clinic, how should the medical assistant confirm the patient's identity? → *Have the patient say their full name and birth date, then match both to the order*
+- **07 Q3** When should the medical assistant record an intramuscular injection in the patient's chart? → *Right after the injection is given, before moving on to the next task*
+- **07 Q4** While preparing an ordered injection, the medical assistant reads in the chart that the patient is allergic to the drug ordered. What should the medical assistant do? → *Hold the dose and tell the provider about the documented allergy first*
+- **07 Q5** The provider orders a sublingual tablet for a patient. Which instruction should the medical assistant give? → *Let the tablet dissolve under your tongue without chewing or swallowing it*
+- **07 Q6** The medical assistant is replacing a patient's transdermal patch as ordered. Which action is correct? → *Remove the old patch, apply the new one to clean, dry, intact skin and label it*
+- **07 Q7** A patient is learning to use a metered-dose inhaler without a spacer. After pressing the canister while breathing in slowly and deeply, what should the patient do? → *Hold the breath for a slow count of about 10, then breathe out slowly through pursed lips*
+- **07 Q8** While handing a patient a cup of oral medication, the medical assistant drops one tablet on the exam-room floor. What should happen to that tablet? → *Discard it per facility policy and prepare a new tablet for the patient*
+- **07 Q9** Before giving a patient oral medication with water, how should the medical assistant position the patient? → *Sitting upright, to lower the risk of aspiration*
+- **07 Q10** Where should the medical assistant place an ordered eye drop? → *Into the pocket formed by gently pulling the lower eyelid down*
+- **07 Q11** The provider orders ear drops for a 2-year-old patient. How should the medical assistant straighten the ear canal? → *Pull the outer ear down and back*
+- **07 Q12** A refrigerated bottle of ear drops has just been taken out for an adult patient. What should the medical assistant do before instilling the drops? → *Hold the bottle in the palm of the hand for a few minutes to warm it gently*
+- **07 Q13** The provider orders an antibiotic eye ointment. How should the medical assistant apply it? → *Lay a thin ribbon in the lower lid pocket, inner corner outward*
+- **07 Q14** The provider orders 75 mg of an oral medication. The tablets on hand contain 25 mg each. How many tablets should the medical assistant give? → *3 tablets*
+- **07 Q15** The provider orders 375 mg of an oral antibiotic suspension. The bottle label reads 250 mg per 5 mL. How many milliliters should be given? → *7.5 mL*
+- **07 Q16** An order reads 0.25 mg by mouth. The tablets on hand are labeled 125 mcg. How many tablets should be given? → *2 tablets*
+- **07 Q17** The provider orders 40 mg of a medication by intramuscular injection. The vial is labeled 80 mg/mL. How many milliliters should the medical assistant draw up? → *0.5 mL*
+- **07 Q18** An injection of 60 mg is ordered. The vial on hand contains 40 mg/mL. How much should be drawn into the syringe? → *1.5 mL*
+- **07 Q19** A child weighs 33 lb. The provider orders 6 mg per kg per day, divided into 2 equal doses. How many milligrams are in each dose? → *45 mg*
+- **07 Q20** Which needle gauge has the smallest diameter? → *25 gauge*
+- **07 Q21** The provider orders 12 units of insulin. Which syringe should the medical assistant use to measure the dose? → *An insulin syringe marked in units*
+- **07 Q22** After the medical assistant withdraws a dose from a single-dose vaccine vial, a small amount of vaccine remains. What should be done with the vial? → *Discard the vial with the leftover vaccine in it*
+- **07 Q23** The medical assistant has just withdrawn the needle after giving an intramuscular injection. What is the correct next step with the syringe? → *Activate the safety device and drop the whole unit into the sharps container*
+- **07 Q24** The medical assistant is giving a subcutaneous vaccine to an adult. Which technique is correct? → *Pinch up the skin and fat and insert the needle at 45 degrees*
+- **07 Q25** Which site is recommended for an intramuscular vaccine in a healthy adult? → *The deltoid muscle of the upper arm*
+- **07 Q26** A 4-month-old infant is due for an intramuscular vaccine. Which site should the medical assistant use? → *The vastus lateralis, on the front and outer thigh*
+- **07 Q27** The medical assistant is giving an intramuscular vaccine in the deltoid of a woman who weighs 210 lb. Per CDC's adult needle table, which needle length is appropriate? → *38 mm*
+- **07 Q28** Before pushing the plunger on an intramuscular vaccine, should the medical assistant pull back to check for blood? → *No, CDC does not recommend aspiration before giving a vaccine*
+- **07 Q29** An adult patient is receiving two intramuscular vaccines in the same deltoid at one visit. How far apart should the injection sites be, when possible? → *At least 1 inch apart, so each local reaction can be told apart later*
+- **07 Q30** After an intradermal injection on the inner forearm, a small, pale, raised bump appears over the needle tip. What does this mean? → *The dose was placed correctly in the dermis*
+- **07 Q31** A 3-year-old needs an intramuscular vaccine and a subcutaneous vaccine at the same visit. Which pairing of sites follows CDC guidance? → *IM in the deltoid; subcutaneous in the fat over the upper outer triceps*
+- **07 Q32** An adult patient who received the same vaccine last year says, "I already read that information sheet, so you can skip it." What should the medical assistant do? → *Offer the current VIS before the dose, as required for each dose*
+- **07 Q33** Right after a vaccine, a 15-year-old reports feeling lightheaded. How can the medical assistant best prevent an injury? → *Have her sit or lie down and observe her closely, typically for 15 minutes*
+- **07 Q34** Minutes after an injection, a patient develops widespread hives, swelling of the lips and a hoarse voice, and says her chest feels tight. What should the medical assistant do first? → *Stay with her, alert the provider and activate the emergency plan, including EMS*
+- **07 Q35** A patient returns for the second dose of a vaccine series. He had no problems after the first dose. What should the medical assistant do before giving the second dose? → *Screen him again for contraindications and precautions*
+- **07 Q36** A parent calls to report that her child had a high fever and a seizure the day after a vaccine. The provider is unsure the vaccine caused it. What is true about reporting this to VAERS? → *Reporting is encouraged even if the vaccine may not have caused it*
+- **07 Q37** At the start of the workday, the medical assistant checks the vaccine refrigerator. Which reading is within CDC's recommended refrigerator range? → *41 °F*
+- **07 Q38** The medical assistant finds the vaccine refrigerator's alarm sounding and the display reading above range. After notifying the vaccine coordinator, what should be done with the vaccines inside? → *Label them "Do Not Use," keep them cold and separate, and await guidance*
+- **07 Q39** A shipment of refrigerated vaccine arrives. Where should the medical assistant place it? → *In the original boxes on a middle shelf, with the older stock moved to the front*
+- **07 Q40** A box of vaccine carries an expiration date printed as "03/2027" and has no beyond-use date. Through what date may it be used if it has been stored correctly? → *Through the end of March 2027*
+- **07 Q41** For how long does CDC advise keeping vaccine storage-unit temperature logs? → *3 years*
+- **07 Q42** Which set of details must be recorded when a vaccine covered by the federal injury compensation program is given? → *Manufacturer, lot number, date given, administrator's name and title, VIS edition date*
+- **07 Q43** A patient returns 60 hours after a TB skin test. The trained reader finds a firm, raised area 8 mm across, surrounded by a wider ring of redness. How should the result be recorded? → *As "8 mm" of induration, without labeling it as positive or negative*
+- **07 Q44** Under federal DEA rules, for at least how long must a registrant keep controlled-substance records available for inspection? → *2 years*
+
+## 08-emergencies-orders-ehr.md (28 items)
+
+- **08 Q1** A patient with type 1 diabetes in the waiting room is shaky, sweaty and irritable and says she skipped lunch. She is awake and can swallow, and her fingerstick reading taken under the office protocol is 62 mg/dL. What should the medical assistant do? → *Give about 15 grams of fast-acting sugar per protocol, tell the provider and recheck in 15 minutes*
+- **08 Q2** A patient with diabetes says that for two days he has been drinking water constantly and going to the bathroom far more than usual. He is breathing fast and deeply, has been vomiting, and his breath has a fruity smell. Which emergency do these signs suggest? → *Diabetic ketoacidosis caused by too little insulin*
+- **08 Q3** On a hot afternoon, coworkers bring in a landscaper who is confused, slurring his words and has very hot skin. The provider has been paged. What should the medical assistant do next? → *Make sure 911 is called, move him to a cool area and cool him with cold wet cloths while staying with him*
+- **08 Q4** Two patients come in after working outdoors in the heat. Which finding most clearly points to heat stroke rather than heat exhaustion? → *Confusion and slurred speech*
+- **08 Q5** Several minutes after an injection, a patient says her throat feels tight. She has hives on her neck, is wheezing and speaks in a hoarse whisper. The medical assistant has called for the provider. Which action is appropriate? → *Have 911 called and get the facility's epinephrine ready for use as ordered, staying with her*
+- **08 Q6** An adult patient eating a snack in the lobby clutches his throat. He cannot speak, and his cough is weak and silent. Help has been called. What should the medical assistant do? → *Alternate 5 blows between the shoulder blades with 5 abdominal thrusts*
+- **08 Q7** A patient standing at the scale says she feels hot and sick and that her vision is "closing in." She slumps to the floor but is breathing. After calling for help, what should the medical assistant do? → *Keep her lying down, loosen tight clothing and raise her feet about 12 inches*
+- **08 Q8** A patient in an exam room falls from the chair and begins jerking all over. The medical assistant calls for help. Which action is correct? → *Clear the area, turn him onto his side and note the time it began*
+- **08 Q9** In a supply room, the medical assistant finds a coworker lying on the floor. She does not respond when tapped and shouted at, and she is only gasping. Another staff member is in the hallway. What should the medical assistant do next? → *Send the other staff member to call 911 and bring the AED, then begin chest compressions*
+- **08 Q10** Two staff members are doing CPR on an adult while they wait for responders. Per MedlinePlus's summary of the American Heart Association's 2025 guidelines, about how often should they trade the compressor role? → *Every 2 minutes*
+- **08 Q11** A medical assistant is assigned the monthly crash cart check. Which finding requires action before the assistant signs the check log? → *A vial of epinephrine is past the expiration date printed on the label*
+- **08 Q12** A medical assistant prepares a paper prescription for a Schedule IV medication for the provider to sign. It shows the date, the patient's full name and address, the drug with its strength and dosage form, the amount prescribed, the directions, and the provider's name and address. Which required element is missing? → *The provider's DEA registration number*
+- **08 Q13** A patient calls asking for a refill of a Schedule II pain medication that the provider prescribed last month. How should the medical assistant handle the request? → *Route the request to the provider, who must issue a new prescription if one is appropriate*
+- **08 Q14** Under federal DEA rules, what is the most times a Schedule III or IV prescription that authorizes refills may be refilled? → *5 times*
+- **08 Q15** A pharmacy sends an electronic refill request for a patient's blood pressure medication. What should the medical assistant do first? → *Check the chart for the last visit, labs, allergies and refills left, then route it to the provider*
+- **08 Q16** A provider orders a medication for a 3-year-old that is made only as an adult tablet, and asks that it be prepared as a flavored liquid at a child's dose. Where should the prescription be sent? → *A compounding pharmacy, which alters a drug's form for an individual patient*
+- **08 Q17** A patient's health plan rejects a new prescription at the pharmacy with the message "prior authorization required." Which statement about prior authorization is accurate? → *It is the plan's decision that the drug is medically necessary for this patient*
+- **08 Q18** Which of the following provider orders is for durable medical equipment? → *A hospital bed for a patient recovering at home after a stroke*
+- **08 Q19** A medical assistant reviews a visit note before it is closed. It lists the chief complaint, history, vital signs, the provider's assessment and the plan. Which element from CMS's general documentation principles is missing? → *The date and the identity of the person documenting*
+- **08 Q20** During intake, a patient says, "I've had this pounding headache since I woke up." Which entry is the best documentation? → *Pt. states, "I've had this pounding headache since I woke up."*
+- **08 Q21** A medical assistant notices that she entered a patient's weight in the wrong patient's chart an hour ago. What should she do? → *Use the EHR's correction function per policy so the original stays in the audit trail*
+- **08 Q22** Before an injection, the medical assistant needs to confirm whether the patient has reacted badly to any medicine in the past. Where in the EHR should this be checked and updated? → *The medication allergy list*
+- **08 Q23** While reconciling a patient's medication list, the medical assistant learns that the patient takes a daily over-the-counter pain reliever and a fish-oil supplement. What should the assistant do? → *Add both items to the medication list so the provider sees everything the patient takes*
+- **08 Q24** At check-in, an EHR alert shows that a patient is overdue for a recommended screening. The office has a standing order for that screening. What should the medical assistant do? → *Act on the alert under the standing order and make sure the provider is aware*
+- **08 Q25** A practice wants to improve its rate of a diabetes quality measure. Which task best supports that goal? → *Running an EHR report of patients with diabetes overdue for the measured test and calling them*
+- **08 Q26** A medical assistant is entering a provider's medication order through CPOE when the system displays a drug-allergy warning for the patient. What should the medical assistant do? → *Stop and bring the warning to the provider before the order is completed*
+- **08 Q27** A patient is scheduled for a first video visit with the provider next week. Under HHS telehealth guidance, what should be obtained from the patient before the appointment? → *The patient's informed consent to receive care by telehealth*
+- **08 Q28** Four patients call asking for a telehealth appointment today. Which request is the best fit for a telehealth visit? → *A patient who wants the provider to look at a common rash on her arm*
+
+## 09-infection-control-safety.md (60 items)
+
+- **09 Q1** A patient with influenza coughs, and the virus leaves her body in the spray from her airway. In the chain of infection, her respiratory tract is serving as which link? → *Portal of exit*
+- **09 Q2** A blood pressure cuff used on a patient with a skin infection is placed on the next patient without being cleaned, and the second patient later develops the same infection. Which mode of transmission does this describe? → *Indirect transmission by a fomite*
+- **09 Q3** Giving a patient a recommended vaccine interrupts the chain of infection at which link? → *Susceptible host*
+- **09 Q4** A child with measles left the waiting room an hour ago, yet another unvaccinated child who arrived later becomes infected. Which mode of transmission best explains this? → *Airborne particles that stayed suspended in the room*
+- **09 Q5** A patient asks why the bacteria that normally live on her skin never bothered her until she scraped her leg, which is now infected. Which explanation is accurate? → *Many skin bacteria do no harm on intact skin but can infect tissue through a break*
+- **09 Q6** A coworker feels completely well, but testing shows she harbors a pathogen she could pass to others. Which term describes her? → *Carrier*
+- **09 Q7** While removing a dressing, the medical assistant sees that the skin around a patient's wound is red, warm, swollen and tender, with cloudy drainage. What should the medical assistant do? → *Document the findings and report them to the provider before the patient leaves*
+- **09 Q8** A town normally sees a few cases of a stomach illness each month, but 40 people at a single school fall ill in one week. Which term best fits this local rise in cases? → *Outbreak*
+- **09 Q9** Over several years, a clinic records only an occasional case of a certain disease, with long, unpredictable gaps between cases. Which term describes this pattern? → *Sporadic cases*
+- **09 Q10** During respiratory virus season, a patient checks in at the front desk with a fever and a frequent cough. What should the medical assistant do first? → *Offer a mask and room the patient away from others as soon as possible*
+- **09 Q11** A medical assistant wakes up with a fever and has vomited twice. What is the appropriate action? → *Stay home and report the illness to the supervisor as the sick-leave policy directs*
+- **09 Q12** Standard precautions are used for which patients? → *Each patient at each visit, whatever the diagnosis*
+- **09 Q13** Under standard precautions, which body substance is the one exception that is not treated as potentially infectious? → *Sweat*
+- **09 Q14** A patient on contact precautions for a drug-resistant wound infection needs vital signs. Which approach is correct? → *Wear a gown and gloves, and use a dedicated or disinfected blood pressure cuff*
+- **09 Q15** A patient with a weeks-long cough, night sweats and weight loss is suspected of having tuberculosis. The clinic has no airborne infection isolation room. What should the medical assistant do? → *Mask the patient and place him in a single room with the door shut*
+- **09 Q16** How do universal precautions differ from standard precautions? → *Universal precautions focused on blood and certain fluids, and standard precautions cover nearly all body substances*
+- **09 Q17** A child is suspected of having pertussis (whooping cough), which spreads by respiratory droplets. Which precautions apply when the medical assistant rooms the child? → *A mask on the child, prompt rooming, and a mask for staff entering the room*
+- **09 Q18** Under the OSHA Bloodborne Pathogens Standard, how often must a medical office review and update its written exposure control plan? → *At least annually and whenever exposure-related tasks or positions change*
+- **09 Q19** A newly hired medical assistant will draw blood as part of her job. Within how many working days of her initial assignment must the employer offer her the hepatitis B vaccine series? → *10 days*
+- **09 Q20** Which is an example of an engineering control under the OSHA Bloodborne Pathogens Standard? → *A needle whose built-in shield slides over it after use*
+- **09 Q21** A medical assistant wants to keep her lunch in the laboratory refrigerator, which also holds patient blood specimens. What is the correct response? → *This is not permitted, because food cannot be stored where blood or OPIM are kept*
+- **09 Q22** Which of these is listed by OSHA as an "other potentially infectious material"? → *Cerebrospinal fluid*
+- **09 Q23** Following CDC's donning sequence, which item of PPE does the medical assistant put on first? → *Gown*
+- **09 Q24** Using the first doffing example in CDC's guidance, which item does the medical assistant remove first after caring for a patient? → *Gloves*
+- **09 Q25** A medical assistant wore an N95 respirator, gown, gloves and face shield while caring for a patient under airborne precautions. When should the respirator be removed? → *Once she is outside the room and the door is shut*
+- **09 Q26** Which technique for removing contaminated gloves keeps the bare hands clean? → *Pinch one glove's palm and peel it off, then hook bare fingers inside the second cuff*
+- **09 Q27** A medical assistant is helping a provider irrigate a draining wound, and fluid is likely to spray. Which PPE fits this task? → *Gloves, a gown, and a mask with goggles or a face shield*
+- **09 Q28** Partway through a procedure, the medical assistant notices a tear in one of her gloves. What should she do? → *Remove the gloves, perform hand hygiene and put on a new pair*
+- **09 Q29** In which situation should the medical assistant clean her hands with soap and water instead of alcohol sanitizer? → *After blood splashed onto the back of one hand*
+- **09 Q30** CDC recommends that alcohol-based hand sanitizer used in health care contain at least what concentration of alcohol? → *60%*
+- **09 Q31** After applying alcohol-based sanitizer, a medical assistant should rub all surfaces of her hands until they are dry. About how long does CDC say this typically takes? → *20 seconds*
+- **09 Q32** During a clinic outbreak of *C. difficile*, a medical assistant finishes caring for a patient with suspected infection. Which approach matches CDC guidance? → *Remove her gown and gloves carefully, then wash with soap and water*
+- **09 Q33** A medical assistant has just removed her gloves after giving an injection. What should she do next? → *Clean her hands right away*
+- **09 Q34** A reusable vaginal speculum touches mucous membranes during a pelvic exam. Using the Spaulding classification, how is it categorized and what is the minimum processing it needs? → *Semicritical; at least high-level disinfection*
+- **09 Q35** Why must used instruments be cleaned before they are disinfected or sterilized? → *Soil left on the instruments shields germs and blocks the disinfecting or sterilizing agent*
+- **09 Q36** A medical assistant is turning over an exam room between patients. Which surfaces does CDC say need cleaning and disinfection on the most frequent schedule? → *Frequently touched surfaces close to the patient, such as the table and counter*
+- **09 Q37** A tube breaks and blood pools on the lab counter. The medical assistant puts on gloves. What is her next step? → *Soak up most of the blood with absorbent material, then clean and disinfect the area*
+- **09 Q38** A disinfectant label says the surface must stay wet for 3 minutes. A medical assistant sprays the exam table and immediately wipes it dry. What is the problem? → *The product did not stay on long enough to kill the organisms on its label*
+- **09 Q39** What is the role of an ultrasonic cleaner in instrument reprocessing? → *It loosens debris with sound waves as a cleaning step before further processing*
+- **09 Q40** What does sterilization accomplish that disinfection does not? → *It destroys bacterial spores along with all other forms of microbial life*
+- **09 Q41** A reusable surgical instrument that enters sterile tissue is damaged by high heat. How should it be sterilized? → *With a low-temperature method such as ethylene oxide or hydrogen peroxide gas plasma*
+- **09 Q42** A new medical assistant asks how to choose the time and temperature for an autoclave cycle. What is the best answer? → *Follow the sterilizer and instrument manufacturers' instructions for the load*
+- **09 Q43** An instrument is soaked for 20 minutes in 2% glutaraldehyde. What level of processing has it received? → *High-level disinfection*
+- **09 Q44** How should hemostats and scissors be prepared before they are processed in the autoclave? → *Cleaned and left open, so the sterilant reaches every surface*
+- **09 Q45** Which reusable item must be sterile, not just disinfected, before use on the next patient? → *Scissors used to excise a skin lesion*
+- **09 Q46** Which task calls for surgical asepsis rather than medical asepsis? → *Opening instruments onto a sterile field and gloving for a minor skin excision*
+- **09 Q47** A medical assistant opens a sterile dressing kit. How wide a border around the inside of the opened kit is treated as not sterile? → *1 inch*
+- **09 Q48** While assisting with a sterile procedure, the medical assistant's sterile-gloved hand brushes the edge of a nonsterile supply cart. What should she do? → *Remove the gloves, clean her hands and put on a new sterile pair*
+- **09 Q49** A coworker splashes concentrated instrument disinfectant on her forearm. In which part of the product's Safety Data Sheet will the medical assistant find what to do? → *The first-aid measures section*
+- **09 Q50** One cleaning product's label carries the signal word "Danger" and another's carries "Warning." What does the difference mean? → *"Danger" marks a more severe hazard than "Warning"*
+- **09 Q51** Where should a medical office keep the Safety Data Sheets for the chemicals its staff use? → *Where employees can reach them in their work area during every shift*
+- **09 Q52** Which container meets OSHA's requirements for discarding contaminated needles? → *A closable, puncture-resistant, leakproof container with a biohazard label*
+- **09 Q53** The sharps container in an exam room has reached its fill line. What should the medical assistant do? → *Close and seal the container and replace it with an empty one*
+- **09 Q54** Which item belongs in a red biohazard bag as regulated waste? → *A gauze pad soaked enough with blood to drip if it were squeezed*
+- **09 Q55** A medical assistant has just given an injection with a safety-engineered needle. What is the correct next step? → *Activate the safety device and drop the whole unit into the nearby sharps container*
+- **09 Q56** A medical assistant sticks her finger with a used needle after a patient's injection. What should she do first? → *Clean the site with soap and water, then report the incident right away*
+- **09 Q57** While a specimen is being processed, blood splashes into a medical assistant's eyes. What should she do? → *Go to the eyewash station, irrigate her eyes with clean water, then report the exposure*
+- **09 Q58** After a medical assistant reports a needlestick exposure, what must her employer provide under the OSHA Bloodborne Pathogens Standard? → *Free medical evaluation and follow-up, kept confidential*
+- **09 Q59** Which information must be recorded in an employer's sharps injury log? → *Device type and make, where in the facility it happened, and how it occurred*
+- **09 Q60** After a needlestick, an employee agrees to have blood drawn for baseline testing but does not yet consent to HIV testing. For at least how long must the sample be preserved? → *90 days*
+
+## 10-poct-laboratory.md (36 items)
+
+- **10 Q1** Under CLIA, which feature makes a laboratory test eligible for waived status? → *It is simple and carries little risk of an erroneous result*
+- **10 Q2** A family practice holds a CLIA Certificate of Waiver. A new medical assistant asks what the certificate requires when running a rapid test. What is the best answer? → *Staff must follow the current manufacturer's instructions exactly*
+- **10 Q3** Which test appears on the federal list of waived tests in the CLIA regulations? → *Nonautomated dipstick urinalysis*
+- **10 Q4** During a rapid strep test, a line appears in the "C" window of the cassette. What does this line tell the medical assistant? → *The device worked and enough sample moved through the strip*
+- **10 Q5** A box of urine pregnancy test kits arrives with a lot number the office has not used before. What should happen before patient testing with the new kits? → *Run external controls on the new lot*
+- **10 Q6** The morning external control on the glucose meter reads outside the range printed on the control bottle. Two patients are waiting for fingerstick tests. What should the medical assistant do? → *Hold patient testing, troubleshoot, and repeat QC before reporting*
+- **10 Q7** A medical assistant is about to collect a urine sample for a waived test. Which step best confirms that the specimen comes from the right patient? → *Matching the patient's stated name and birth date to the order*
+- **10 Q8** A waived test is performed by placing a drop of blood directly into a test cassette. When should the cassette be labeled with the patient's identifier? → *Before the sample is collected*
+- **10 Q9** A medical assistant is completing a requisition for a urine culture to send to a reference laboratory. Besides the patient's name, the ordering provider and the test, which item does the federal CLIA rule say the requisition must ask for? → *Where the specimen came from and the date it was collected*
+- **10 Q10** A urine container reaches the in-office lab area with a label whose date of birth differs from the date of birth on the requisition. What should the medical assistant do? → *Withhold testing, report the mismatch and follow policy for recollection*
+- **10 Q11** A patient has cleaned the genital area with the wipe for a clean-catch urine sample. What should the patient do next? → *Start urinating into the toilet, then collect the midstream portion*
+- **10 Q12** A patient will start a 24-hour urine collection at 7 a.m. on Monday. What should the patient do with the 7 a.m. void? → *Flush it and write down the time*
+- **10 Q13** A provider orders a guaiac fecal occult blood test (gFOBT) kit for home use. Which instruction should the medical assistant reinforce? → *Avoid listed foods and medicines, and keep urine out of the sample*
+- **10 Q14** A provider orders a throat swab for suspected strep throat. Where should the swab make contact? → *The back of the throat near the tonsils*
+- **10 Q15** A patient is to give a sputum sample for culture. Which instruction is correct? → *Rinse the mouth with water, then cough deeply into the sterile cup*
+- **10 Q16** The digital display on the specimen refrigerator reads 5 °C, but the office's temperature log is kept in °F. What should the medical assistant record? → *41 °F*
+- **10 Q17** A urine culture is being shipped to a reference laboratory in triple packaging. What belongs between the leakproof primary container and the secondary packaging? → *Enough absorbent material to soak up a leak*
+- **10 Q18** An employer sends a new hire for a urine drug screen that requires chain of custody. What is the purpose of the chain-of-custody form? → *To document every person who handles the specimen from collection on*
+- **10 Q19** A patient's fasting plasma glucose, run on a lab method, is 112 mg/dL. On the NIDDK chart, which range does this value fall in? → *Prediabetes range*
+- **10 Q20** A rapid influenza test is positive. How should the medical assistant record the result? → *As the word "Positive" (or "Pos")*
+- **10 Q21** A fingerstick test run in the office returns a value that is on the office's critical-value list. What should the medical assistant do first? → *Notify the provider promptly and document when and to whom it was reported*
+- **10 Q22** On a routine urine dipstick, which finding is outside the expected result and should be reported to the provider? → *Nitrite detected*
+- **10 Q23** A medical assistant gets busy and reads a rapid test cassette 15 minutes after the reading window in the instructions closed. What is the problem? → *The reaction may have overdeveloped or faded, so the result is unreliable*
+- **10 Q24** Which of these is a preanalytical error? → *A patient eats breakfast before a fasting glucose test*
+- **10 Q25** A correctly performed hemoglobin result is entered into the record of a different patient with a similar name. In which phase did the error occur? → *Postanalytical*
+- **10 Q26** A medical assistant sets up a standard Snellen chart for a distance acuity screen. How far from the chart should the patient be? → *20 feet*
+- **10 Q27** A patient's right eye measures 20/40 on a Snellen chart. What does this mean? → *The patient read at 20 feet what a person with normal vision reads at 40 feet*
+- **10 Q28** The provider orders uncorrected distance visual acuity for a patient who wears glasses. How should the medical assistant perform it? → *Remove the glasses and test each eye separately*
+- **10 Q29** During a tuning fork screen, a patient hears the fork better through the bone behind the ear than through the air beside it. What does this pattern suggest to the provider? → *Something such as wax or fluid keeping sound from reaching the inner ear*
+- **10 Q30** A patient is having a pure-tone audiometry screen with headphones. What is the patient asked to do? → *Signal each time a tone is heard*
+- **10 Q31** During a skin prick allergy test, what does a positive reaction look like at a test site? → *A red, raised, itchy bump called a wheal*
+- **10 Q32** A patient is scheduled for allergy skin testing next week and takes an over-the-counter allergy pill daily. What should the medical assistant tell the patient? → *Follow the provider's instructions on stopping antihistamines before the test*
+- **10 Q33** In which situation is an intradermal allergy test most likely to be ordered? → *A suspected bee venom allergy after a negative prick test*
+- **10 Q34** A patient is scheduled for spirometry this afternoon. Which instruction should the medical assistant give? → *Skip smoking for 4 to 6 hours and avoid a heavy meal before the test*
+- **10 Q35** A patient with asthma blows into a peak flow meter three times with good technique. The readings are 380, 410 and 395. Which number goes in the patient's log? → *410*
+- **10 Q36** During spirometry, the medical assistant notices air escaping around the patient's lips on a forced breath. What should the medical assistant do? → *Coach the patient to seal the lips tightly and repeat the effort*
+
+## 11-phlebotomy.md (48 items)
+
+- **11 Q1** A chemistry test on the day's order list must be run on serum. Which description of serum should guide the medical assistant's tube choice? → *The liquid that separates out after the blood in the tube has clotted*
+- **11 Q2** A medical assistant spins a green-top lithium heparin tube in the centrifuge. What is the liquid layer above the cells? → *Plasma, because the heparin kept the specimen from clotting*
+- **11 Q3** While preparing a draw, a medical assistant notices the lab requisition lists the tests and the patient's identifiers but has no ordering provider. What should the medical assistant do? → *Confirm the ordering provider in the EHR order and complete the form first*
+- **11 Q4** Which requisition entry tells the laboratory and the payer why the provider ordered the test? → *The diagnosis code*
+- **11 Q5** As a patient is being prepared for a draw, the provider passes in the hallway and says, "Add a magnesium level." What is the medical assistant's best next step? → *Ask the provider to enter or sign the added test in the EHR before collecting*
+- **11 Q6** A patient scheduled for a fasting lipid panel mentions a cup of black coffee on the drive in. What should the medical assistant do? → *Tell the provider, who decides to draw as nonfasting or reschedule*
+- **11 Q7** Which patient is in a basal state for a blood draw? → *A patient seen at 7:30 a.m. after an overnight fast and no exercise yet*
+- **11 Q8** Before a routine draw, a patient says she passed out the last time she had blood taken. How should the medical assistant position her? → *Lying down on the exam table for the procedure*
+- **11 Q9** A 3-year-old patient needs a venipuncture, and a parent is in the room. How is the child kept still, following typical facility policy? → *A parent or a second trained person gently steadies the child and arm*
+- **11 Q10** An employer sends a worker for a blood alcohol test that may be used in a disciplinary hearing. Which step is essential to this collection? → *Complete a custody form that each person handling the tube signs*
+- **11 Q11** In a patient's right antecubital area, a medical assistant can feel three veins that all seem adequate. Which should be the first choice? → *The vein crossing the middle of the fossa between the other two*
+- **11 Q12** A patient had a left mastectomy with lymph node removal two years ago. Her left antecubital veins look better than her right ones. Where should the medical assistant draw? → *The right arm, unless the provider directs otherwise*
+- **11 Q13** A patient on hemodialysis has an arteriovenous fistula in the left forearm. How should the medical assistant plan the draw? → *Use the right arm and place no tourniquet or needle on the left*
+- **11 Q14** Why is the basilic vein the last choice among the antecubital veins? → *It lies just above an artery and a nerve, raising injury risk*
+- **11 Q15** Which needle gauge is typical for an adult with average antecubital veins having routine evacuated tubes drawn? → *21 gauge*
+- **11 Q16** An 88-year-old patient has thin skin and small, fragile hand veins. Which equipment choice best suits this draw? → *A 23 gauge winged set with small-volume tubes*
+- **11 Q17** After filling the last tube, a medical assistant withdraws the needle from the patient's arm. What happens to the needle and tube holder? → *Activate the safety device and discard both in the sharps container*
+- **11 Q18** A light blue tube for a PT/INR stops filling about halfway to its fill line. What should the medical assistant do? → *Collect a new light blue tube, since an underfilled one is rejected*
+- **11 Q19** One patient's orders include a blood culture, a PT/INR, a chemistry panel in a gold tube and a CBC. Which is collected first? → *The blood culture bottles*
+- **11 Q20** A new medical assistant fills a lavender tube before a gold serum tube for a chemistry panel. Which chemistry results are most likely to be falsely affected? → *Potassium falsely high and calcium falsely low*
+- **11 Q21** A requisition calls for a lavender, a light blue, a gray and a green tube. In what order should they be drawn? → *Light blue, green, lavender, gray*
+- **11 Q22** A fingerstick collection is ordered for a CBC in an EDTA microtube and a chemistry test in a serum microtube. Which is filled first, and why? → *The EDTA microtube, before platelets clump in the clotting drop*
+- **11 Q23** Where should the tourniquet go for a draw from the median cubital vein? → *Roughly 3 to 4 inches higher on the arm than the puncture site*
+- **11 Q24** A medical assistant wipes the site with 70% isopropyl alcohol and is ready to insert the needle. What should happen before the needle goes in? → *Let the alcohol air-dry completely without touching the site*
+- **11 Q25** After cleaning the site, a medical assistant loses track of which way the vein runs and wants to feel it again. What is the correct approach? → *Re-palpate as needed, then clean the site again before entering*
+- **11 Q26** How should the needle bevel face as it enters the vein? → *Facing up, away from the skin*
+- **11 Q27** At about what angle to the skin is a routine antecubital venipuncture needle inserted? → *15 to 30 degrees*
+- **11 Q28** During a three-tube draw, when should the medical assistant release the tourniquet? → *Once blood flows well, and before the needle comes out*
+- **11 Q29** A lavender tube comes off the holder full. What should the medical assistant do with it right away? → *Gently invert it the number of times on the manufacturer's chart*
+- **11 Q30** Where should a medical assistant puncture an adult's finger for a capillary hemoglobin? → *The side of the middle or ring finger pad, across the print lines*
+- **11 Q31** After a clean fingerstick, the first drop of blood appears. What should the medical assistant do with it? → *Wipe it away with gauze and collect the drops that follow*
+- **11 Q32** A 2-week-old infant needs a capillary specimen. Which site is appropriate? → *The lateral or medial edge of the plantar heel*
+- **11 Q33** A patient who takes warfarin has just had blood drawn. What should the medical assistant expect and do? → *Hold pressure longer and check that bleeding has stopped before bandaging*
+- **11 Q34** Midway through a draw, a seated patient becomes pale and sweaty and says the room is spinning. What should the medical assistant do first? → *Release the tourniquet, take out the needle and lower the patient's head*
+- **11 Q35** Just after needle entry, a patient cries out at a jolt of shock-like pain that runs toward the fingers. What should the medical assistant do? → *Remove the needle at once, apply pressure, report and document*
+- **11 Q36** An older patient with a known latex allergy and thin, fragile skin is ready for a bandage. Which dressing is most appropriate? → *Latex-free gauze held with paper tape or a self-adhering wrap*
+- **11 Q37** A provider orders blood cultures for a patient with fever and chills, plus a CBC. Which preparation is correct? → *Use the stronger skin antiseptic and fill the culture bottles first*
+- **11 Q38** A provider orders a trough level for a patient taking an antibiotic that needs drug-level monitoring. When should the medical assistant draw it? → *Shortly before the next scheduled dose*
+- **11 Q39** A medical assistant has three gold tubes to spin. How should the centrifuge be loaded? → *Add a water-filled tube so every tube has a balanced partner opposite it*
+- **11 Q40** A gold serum tube is placed in the centrifuge right after it is drawn. What problem is most likely? → *The serum will hold fibrin strands from incomplete clotting*
+- **11 Q41** A specimen for a newborn's bilirubin is collected. How should it be handled until it reaches the lab? → *Protected from light in foil or an amber container*
+- **11 Q42** When should the tubes from a venipuncture be labeled? → *At the patient's side, right after filling and before leaving*
+- **11 Q43** After a patient leaves, a medical assistant notices one of the patient's tubes has another patient's label. What should happen? → *Report it per policy and recollect the specimen*
+- **11 Q44** The reference lab calls the office with a critical potassium result on a patient. What should the medical assistant do? → *Record and read back the value, then notify the provider immediately*
+- **11 Q45** A patient's potassium comes back high, and the lab report notes the specimen was hemolyzed. What is the medical assistant's best action? → *Route the result with the hemolysis note to the provider, who may order a repeat*
+- **11 Q46** A medical assistant is packing tubes for a courier to a reference lab. Which packaging is correct? → *Leakproof tubes and absorbent in a sealed bag, inside a rigid outer box*
+- **11 Q47** The office receives an order for a test it has never sent out before. Where should the medical assistant find its tube type, storage temperature and stability? → *The reference laboratory's test directory*
+- **11 Q48** Lab results arrive for a patient whose first and last names match another patient in the practice. How should the medical assistant file them? → *Match two identifiers and route them to the ordering provider*
+
+## 12-ekg.md (24 items)
+
+- **12 Q1** A patient arrives a few minutes late for a resting EKG after hurrying up three flights of stairs, and he is finishing a large cup of ice water. What should the medical assistant do? → *Let the patient sit and rest quietly for a while before recording the tracing*
+- **12 Q2** The medical assistant is placing chest electrodes on a man with thick chest hair, and two patches keep lifting at the edges. What is the best next step? → *Clip or shave the hair at those sites, then clean, dry and reapply*
+- **12 Q3** The exam room is chilly, and an older patient is visibly shivering on the table while the medical assistant connects the lead wires. What should the medical assistant do before recording? → *Cover the patient with a blanket and wait until the shivering stops*
+- **12 Q4** A female patient is scheduled for a 12-lead EKG. Which preparation protects her privacy and still gives access to every electrode site? → *Give her a front-opening gown and drape all but the sites in use*
+- **12 Q5** Where does the medical assistant place the V1 electrode for a 12-lead EKG? → *Fourth intercostal space just to the right of the sternum*
+- **12 Q6** While placing chest electrodes, the medical assistant has finished V1 and V2. Which landmark should guide the placement of V4? → *Fifth intercostal space on the left midclavicular line*
+- **12 Q7** A new medical assistant asks how many electrodes are attached to the patient for a standard 12-lead EKG. What is the correct number? → *10 electrodes*
+- **12 Q8** Which limb electrode serves as the reference (ground) electrode in a standard 12-lead EKG? → *Right leg electrode*
+- **12 Q9** During a resting EKG, the tracing shows irregular, jagged fuzz over all the waves. The patient is chatting about her weekend and clenching her hands. What should the medical assistant do? → *Ask her to relax her hands at her sides, stay quiet and breathe normally, then record again*
+- **12 Q10** The baseline of a tracing slowly drifts up and down. The patient applied body lotion after showering this morning. What is the most likely fix? → *Clean the lotion off the sites, dry them and apply new electrodes*
+- **12 Q11** A tracing shows a steady, evenly spaced thick fuzz along the baseline in every lead. The patient is lying still and relaxed. A space heater and a phone charger are plugged in beside the table. What should the medical assistant do first? → *Unplug the nearby devices and keep the wires away from their cords*
+- **12 Q12** On the screen, the lead II tracing keeps dropping to a flat line and then returning, while the other leads look clean. What should the medical assistant check? → *The electrodes and wires that build lead II, for a loose patch or bad wire*
+- **12 Q13** A patient watching the monitor asks what the small rounded bump just before each tall spike means. Which event does that wave show? → *The atria depolarizing as the signal spreads through them*
+- **12 Q14** The EKG machine runs at the standard paper speed. How much time does one large box represent? → *0.2 second*
+- **12 Q15** On a regular rhythm strip recorded at standard speed, there are 5 large boxes between one R wave and the next. What is the estimated heart rate? → *60 bpm*
+- **12 Q16** Halfway through a resting EKG, the screen suddenly shows a chaotic, wavy line in every lead. The patient is sitting up on one elbow and asking how much longer the test will take. What should the medical assistant do first? → *Treat it as likely movement artifact: settle the patient and check the electrodes*
+- **12 Q17** During an EKG, a patient suddenly slumps over and does not respond. The monitor shows a chaotic quivering line with no recognizable complexes. What should the medical assistant do? → *Call for help, activate emergency response, and start CPR and the AED per policy*
+- **12 Q18** The medical assistant has just applied a Holter monitor. Which instruction belongs in the patient teaching? → *Write down your activities and any symptoms, with the times, while wearing it*
+- **12 Q19** A patient's palpitations happen only a few times a month. The provider orders a cardiac event monitor. Which explanation should the medical assistant give? → *Press the button when symptoms start so it saves the tracing around that moment*
+- **12 Q20** During a treadmill stress test, the patient says his chest feels tight and he is dizzy, and he looks pale and sweaty. What should the medical assistant do? → *Alert the provider at once, because these are signs of distress*
+- **12 Q21** While the medical assistant removes the electrodes, the patient asks, "So, does my heart look normal?" What is the best response? → *"The provider reviews every EKG and will go over your results with you."*
+- **12 Q22** After printing a 12-lead EKG, the medical assistant notices that the tracing header shows the name of the patient tested before this one. What should the medical assistant do? → *Correct the patient identifiers, then save or repeat the tracing before sending*
+- **12 Q23** At standard calibration, how tall should the calibration mark at the start of an EKG tracing be? → *10 mm*
+- **12 Q24** While setting up for an EKG, the medical assistant finds an open package of electrodes in the drawer. The gel on the patches is dry and stiff. What should the medical assistant do? → *Discard them and use new ones from a sealed, unexpired package*
+
+## 13-care-coordination-education.md (48 items)
+
+- **13 Q1** While reviewing tomorrow's schedule, a medical assistant opens the chart of a 58-year-old patient. A gastroenterology referral for a screening colonoscopy was sent 14 months ago, and no report from that office is on file. What should the medical assistant do? → *Find out whether the test was done, and flag the open referral for the provider*
+- **13 Q2** During a morning huddle, the provider asks the medical assistant to list each patient's care gaps. What is a care gap? → *A recommended service that is due but has no record of being done*
+- **13 Q3** Which description best fits a clinical quality measure? → *A tool that quantifies care processes, outcomes, patient experience or systems*
+- **13 Q4** A practice tracks four quality measures. Which one is an outcome measure rather than a process measure? → *The share of patients with diabetes whose latest A1C meets the practice's target*
+- **13 Q5** A patient's mammogram report from an outside imaging center was scanned into her chart as an unlabeled attachment. At year end, the practice's quality report lists her as not screened. What is the most likely reason? → *The report uses coded fields, so a result saved only as an unlabeled scan was missed*
+- **13 Q6** During intake, a patient says she had a Pap test about two years ago at a community women's clinic. The chart has no record of it. How should the medical assistant document this? → *Record it as patient-reported with the approximate date, and request the report*
+- **13 Q7** After the medical assistant explains why the provider recommends a flu vaccine, the patient declines it. What should the medical assistant do next? → *Document the offer, the teaching and the refusal, and tell the provider*
+- **13 Q8** A new adult patient has had vaccines at several pharmacies and clinics over the years and cannot remember the dates. Which resource is most likely to hold a combined record? → *The state immunization registry, if those providers reported doses to it*
+- **13 Q9** A 50-year-old patient at average risk had a screening colonoscopy in 2022 with normal results. If the provider follows the typical interval for a normal screening colonoscopy, in what year is the next one due? → *2032*
+- **13 Q10** A 24-year-old patient had a normal Pap test at age 22. No HPV test was done, and she has no history of abnormal results. Under the typical schedule for her age group, at what age is her next Pap test due? → *Age 25*
+- **13 Q11** A patient's yearly stool-based screening test (FIT) for colorectal cancer comes back positive. What test is typically needed next to complete the screening? → *A colonoscopy*
+- **13 Q12** A 52-year-old patient's health maintenance list shows a Pap test as overdue. Her history shows a total hysterectomy for fibroids, and she has never had cervical cancer or precancer. What is the best action? → *Show the history to the provider, since cervical screening is typically not needed*
+- **13 Q13** A practice wants fewer patients to fall behind on screenings. Which approach best supports tracking? → *An electronic recall list that flags patients as screenings come due*
+- **13 Q14** A 44-year-old patient says her sister's provider recommended a different mammogram schedule than her own provider did. Which response is most accurate? → *Expert groups differ, so her own provider sets her schedule by age and risk*
+- **13 Q15** The provider asks a medical assistant to teach a newly diagnosed patient how to use a blood glucose meter. What should the medical assistant do first? → *Ask what the patient already knows and how the patient likes to learn*
+- **13 Q16** Which statement by a medical assistant is the best example of the teach-back method? → *"To be sure I explained it clearly, tell me how you'll take this at home."*
+- **13 Q17** During teach-back, a patient describes the new dosing instructions incorrectly. What should the medical assistant do next? → *Explain it again a different way, then ask for teach-back again*
+- **13 Q18** A patient tells the medical assistant, "I learn best by doing things with my hands." Which method best suits this patient when learning to use an inhaler? → *Let the patient handle a practice inhaler and show you each step*
+- **13 Q19** The provider has told a patient with high blood pressure to limit sodium to 2,300 mg a day. The patient asks how much table salt that is. About how much table salt holds that much sodium? → *1 teaspoon*
+- **13 Q20** A patient on a provider-ordered low-sodium diet asks for shopping tips. Which advice fits the provider's plan? → *Choose fresh produce and check labels for sodium per serving*
+- **13 Q21** A patient who takes warfarin asks whether she must stop eating spinach and other leafy greens. Which reply reflects the usual teaching? → *Keep the amount steady week to week and ask the provider before big changes*
+- **13 Q22** A patient sees three providers and takes seven medicines, plus vitamins. Which habit best helps prevent medication problems? → *Keeping one current list of all medicines and supplements for every visit*
+- **13 Q23** A patient says he stopped taking his blood pressure medicine last week because it made him dizzy. What should the medical assistant do? → *Document what the patient reports and notify the provider promptly*
+- **13 Q24** At checkout, the provider wants to see a patient again in two weeks to recheck a wound. What best supports follow-up? → *Book the two-week visit before the patient leaves and agree on a reminder*
+- **13 Q25** The provider asks whether a Medicare patient might qualify for covered home health services. Which situation best matches Medicare's home health criteria? → *The patient is homebound and needs part-time skilled nursing a provider ordered*
+- **13 Q26** A woman who cares full time for her husband with dementia tells the medical assistant she is exhausted and needs a short break. Which service fits this need? → *Respite care*
+- **13 Q27** An older patient who lives alone needs help finding rides to appointments, meal programs and in-home help. The provider asks the medical assistant to find local services. Which resource is the best starting point? → *The local Area Agency on Aging, found through the Eldercare Locator*
+- **13 Q28** A patient's family asks the medical assistant what hospice care provides. Which description is accurate? → *Comfort-focused team care for an incurable illness, with support for the family*
+- **13 Q29** A patient in an HMO plan needs to see a dermatologist. In insurance terms, what is a referral? → *A primary care provider's written order for the patient to see a specialist*
+- **13 Q30** A health plan requires preauthorization before a patient's outpatient MRI. What does an approved preauthorization mean? → *The plan agrees the service is medically necessary, but payment is not promised*
+- **13 Q31** A medical assistant is completing a referral to a cardiologist. Which set of information belongs with the referral? → *The reason for referral, urgency, insurance and authorization details and pertinent records*
+- **13 Q32** The provider marks a referral to a surgeon as urgent. Which action best handles it? → *Call the surgeon's office for a prompt visit and send the records right away*
+- **13 Q33** A patient who speaks limited English arrives with her adult son, who offers to interpret. The practice receives federal funds. What should the medical assistant do? → *Offer the patient a qualified interpreter at no cost to her*
+- **13 Q34** A patient who is deaf and uses sign language schedules an appointment. Under the ADA, which statement is correct? → *The practice arranges an interpreter or other aid and cannot make the patient bring one*
+- **13 Q35** A patient has missed three appointments. When the medical assistant asks why, the patient says he has no car and the bus does not run near his home. What is the best response? → *Tell the provider and share information on local transportation help*
+- **13 Q36** A patient whose primary care practice belongs to an accountable care organization (ACO) sees a cardiologist and was recently in the hospital. What does team-based, accountable care add for this patient? → *Coordination among the patient's primary care provider, specialists and hospital care*
+- **13 Q37** In team-based, accountable care, how are the patient's own health goals and values handled? → *Providers work with the patient and take them into account in the plan*
+- **13 Q38** A patient asks what an accountable care organization (ACO) is. Which description is accurate? → *Doctors, hospitals and other providers coordinating care to improve outcomes and manage costs*
+- **13 Q39** Which description best defines medication reconciliation? → *Comparing the full medication list with new orders at a transition to catch errors*
+- **13 Q40** A patient was discharged from the hospital yesterday after treatment for pneumonia. The provider wants to see the patient soon. What is the medical assistant's best contribution to this transition? → *Send the discharge summary to the provider, book follow-up and track pending tests*
+- **13 Q41** At a post-hospital visit, a patient brings a bag of pill bottles. Two bottles hold the same medicine at different strengths, one from before the hospital stay and one new. What should the medical assistant do? → *Record each bottle and how the patient takes it, and flag the possible duplicate for the provider*
+- **13 Q42** During a video visit, a medical assistant is teaching a patient how to use a new inhaler. Which approach best confirms the patient's technique? → *Have the patient do each step on camera while the assistant watches*
+- **13 Q43** A patient is scheduled for her first telehealth visit. Which preparation is the medical assistant's best step? → *Confirm she can join from a private spot and that consent is on file*
+- **13 Q44** Which is an example of remote patient monitoring? → *A home blood pressure monitor that sends readings to the practice*
+- **13 Q45** A parent asks how long her child should scrub with soap during handwashing at home. What is the minimum time in the usual public teaching? → *20 seconds*
+- **13 Q46** Which instruction best teaches a patient how to cover a cough at home? → *Cough into a tissue or the elbow, discard the tissue, then clean the hands*
+- **13 Q47** A patient arrives at the front desk coughing and sneezing. Per respiratory hygiene practice, what should staff do? → *Offer a mask and seat the patient apart from others, ideally over 3 feet away*
+- **13 Q48** The medical assistant explains that a vaccine helps protect a patient from infection. Vaccination works on which part of the chain of infection? → *The susceptible host*
+
+## 14-administrative-assisting.md (48 items)
+
+- **14 Q1** A woman calls to schedule her first visit with the practice. What should the medical assistant plan for when choosing the time slot? → *A longer appointment, with a request to arrive early to complete registration forms*
+- **14 Q2** An office books three patients at 9:00, then one patient each at 9:20 and 9:40. Which scheduling method is this? → *Modified wave*
+- **14 Q3** A parent calls to book a physical so her 15-year-old can join the school soccer team. What should the medical assistant ask the parent to bring? → *The school or league form that the provider must complete*
+- **14 Q4** An established patient asks for an appointment to have a mole removed in the office. What should the medical assistant do before choosing a slot? → *Check the procedure template and the time the visit will need*
+- **14 Q5** A caller says her husband suddenly cannot raise his right arm and his speech is slurred. What should the medical assistant do first? → *Tell her to call 911 now, and then alert the provider*
+- **14 Q6** A medical assistant cannot tell from the screening protocol whether a caller's symptoms need a same-day visit. What is the best action? → *Route the call to the nurse or provider now, treating it as the more urgent level*
+- **14 Q7** A medical assistant calls a patient to reschedule a missed visit and reaches voicemail. What should the message contain? → *The medical assistant's name, the office name and a number to call back*
+- **14 Q8** What is the main reason an office calls or texts patients a day or two before their appointments? → *To reduce no-shows and allow canceled slots to be refilled*
+- **14 Q9** At check-in, how should the medical assistant confirm the identity of an arriving patient? → *Have the patient state two identifiers and check them against the record and a photo ID*
+- **14 Q10** A patient asks why she must sign an assignment of benefits form. What does the form do? → *It authorizes her insurer to send payments for covered care directly to the provider*
+- **14 Q11** A provider gave a patient an injection, but the injection was not marked on the encounter form. What happens if the medical assistant does not catch this before check-out? → *The service is never billed and the office loses that payment*
+- **14 Q12** The office's electronic tracking board shows a patient has been roomed for 40 minutes with no provider visit. What should the medical assistant do? → *Tell the provider or charge staff, and update the patient about the delay*
+- **14 Q13** A patient's plan has a $1,500 deductible, and she has paid $400 toward it this year. Which statement describes her deductible? → *She pays $1,100 more in covered costs before the plan begins sharing costs*
+- **14 Q14** A patient has met her deductible. The plan allows $200 for the visit and her plan sets a 20% coinsurance rate. What is her share? → *$40*
+- **14 Q15** A patient's HMO card lists a primary care provider at another practice. He asks to book a visit with the cardiologist in your office. What should the medical assistant check first? → *Whether his plan requires a referral before a specialist visit*
+- **14 Q16** A patient who has no insurance asks a federally funded health center about lower fees. On what is the center's sliding fee discount based? → *The patient's household income and family size*
+- **14 Q17** A provider orders an outpatient MRI. The patient's plan lists MRI as a service that needs precertification. When should the medical assistant obtain it? → *Before the MRI is performed, as part of scheduling it*
+- **14 Q18** A patient's surgery was preauthorized. She asks whether that means her plan will definitely pay for it. What is the best answer? → *No, the claim must still meet the plan's other rules*
+- **14 Q19** A medical assistant is preparing an electronic referral to a dermatologist. Which item is essential to include? → *The reason for the referral and the question to be answered*
+- **14 Q20** Three weeks after a referral to physical therapy, no report has come back. What should the medical assistant do? → *Contact the therapy office and the patient to see if the visit happened*
+- **14 Q21** A medical assistant has looked up a condition in the ICD-10-CM Alphabetic Index and found a code beside it. What comes next? → *Confirm the full code in the Tabular List before using it*
+- **14 Q22** After an office visit, the provider documents "cough and fever, rule out pneumonia" and orders a chest x-ray. How is the diagnosis coded for this outpatient visit? → *Code the cough and fever*
+- **14 Q23** Which statement about the two levels of HCPCS is accurate? → *Level I is the AMA's CPT code set, and Level II is maintained by CMS*
+- **14 Q24** While preparing a claim, a medical assistant sees a urine culture linked to a diagnosis of ankle sprain. The note documents painful urination. What should the medical assistant do? → *Ask the provider or coder to correct the diagnosis link*
+- **14 Q25** A Medicare patient was seen in the office on March 3. Under the Medicare time limit, how long does the office generally have to file the claim? → *12 months after the date of service*
+- **14 Q26** What does a clearinghouse do for a medical office? → *It edits claims and converts them to the standard format for payers*
+- **14 Q27** A patient has two health plans. The primary plan has paid its share of a claim. What should the medical assistant do next? → *Bill the secondary plan, attaching the primary plan's payment details*
+- **14 Q28** Which information should appear on a patient's statement? → *The service, charge, insurance payments, adjustments and balance due*
+- **14 Q29** A provider expects Medicare to deny a screening test for a patient in Original Medicare because the patient was screened too recently. What should happen before the test? → *Give her an ABN that names the test and the expected reason for denial*
+- **14 Q30** To save time, an office has every Medicare patient sign an ABN at each check-in for whatever services occur that day. Why is this a problem? → *Blanket notices that do not name the service and reason are not valid*
+- **14 Q31** A provider asks what MIPS measures. Which list matches the four MIPS performance categories? → *Quality, cost, improvement activities and Promoting Interoperability*
+- **14 Q32** An in-network office charges $150 for a visit. The plan's allowed amount is $95. What contractual adjustment should be posted? → *$55*
+- **14 Q33** At the end of the day, a medical assistant compares the schedule with the charges entered and finds a patient who was seen but has no charges. What is this process called? → *Charge reconciliation*
+- **14 Q34** An office manager wants to know which patient balances have gone unpaid the longest. Which report shows this? → *The aging report*
+- **14 Q35** A clearinghouse sends back a claim because the patient's insurance ID number has a missing digit. The payer never received it. What is this, and what is the fix? → *A rejection, which is corrected and sent again*
+- **14 Q36** A Medicare claim was denied, and the provider wants to request a redetermination. Counting from the day the office receives the initial determination, how long does it generally have to file the request? → *120 days*
+- **14 Q37** Over a month, a practice receives many denials for "coverage not active on date of service." Which change will prevent most of them? → *Verifying eligibility before every visit and updating coverage at check-in*
+- **14 Q38** In which section of the medical record would a patient's signed financial policy and insurance card copy be filed? → *Administrative*
+- **14 Q39** The day before clinic, a medical assistant reviews the next day's charts. Which finding should be flagged for the provider? → *A consultation report the provider requested has not come back*
+- **14 Q40** A medical assistant searches for a returning patient in the practice management system and cannot find her right away. What should be done before creating a new record? → *Search again with other identifiers, such as date of birth or a former name*
+- **14 Q41** A medical assistant opens the mail and finds a lab report for a patient. What should be done with it? → *Route it to the ordering provider for review before it is filed*
+- **14 Q42** A medical assistant must fax a patient's recent office note to a specialist. Which step best protects the patient's information? → *Use a confidentiality cover sheet, check the number and send only what is needed*
+- **14 Q43** During a safety walk-through, a medical assistant finds a box stored in front of the eyewash station. What should she do? → *Clear the station and report the hazard through the safety process*
+- **14 Q44** While checking supplies, a medical assistant finds a box of urine test strips past its expiration date. What should be done? → *Remove and discard the strips, and record the action*
+- **14 Q45** The office refrigerator that stores test kits has no temperature entries on its log for the past four days. What does this mean? → *A documentation gap that must be reported and corrected*
+- **14 Q46** A patient asks the medical assistant to set up her portal account at check-in. What should be done first? → *Confirm her identity and the contact details on file*
+- **14 Q47** At the start of a video visit, the patient can see the provider but cannot hear anything. What should the medical assistant check first? → *The device volume, mute setting and the app's audio permission*
+- **14 Q48** A patient has trouble seeing small screens and lives where the internet connection is weak. Which option best helps her get care? → *Offer a phone or in-person visit, with large-print instructions*
+
+## 15-communication-customer-service.md (48 items)
+
+- **15 Q1** A patient tells the medical assistant that she observes a religious fast from sunrise to sunset for the next month. She asks whether this will affect the blood pressure pill she normally takes with breakfast. What should the medical assistant do? → *Note the fast in her chart and tell the provider so the timing can be reviewed*
+- **15 Q2** A patient's insurance card and registration list one first name. At check-in the patient introduces themself with a different first name and says their pronouns are they/them. What is the best response? → *Address the patient by the name and pronouns they gave and note them where the chart provides*
+- **15 Q3** While reviewing medications, a patient admits he has not filled a new prescription because it costs more than he can afford this month. What should the medical assistant do? → *Acknowledge the concern without judgment and let the provider know about the cost barrier*
+- **15 Q4** Which statement correctly distinguishes gender identity from gender expression? → *Identity is a person's inner sense of their gender, and expression is how they present it outwardly*
+- **15 Q5** An 81-year-old patient asks how to see her test results. The medical assistant hands her a printout and does not mention the patient portal, assuming she would not be able to use it. What has the medical assistant done? → *Acted on an age stereotype instead of offering the same options given to other patients*
+- **15 Q6** Which description best defines implicit bias? → *An attitude held without conscious awareness that can still shape how a person acts*
+- **15 Q7** In the hallway, a coworker makes a joke about the weight of the patient who just left. No patients are nearby. What is the most professional response? → *Redirect the comment and, if it keeps happening, raise it with the supervisor*
+- **15 Q8** A patient who speaks limited English arrives with her adult son, who offers to interpret during the visit. What should the medical assistant do first? → *Offer the patient a qualified medical interpreter at no cost to her*
+- **15 Q9** The medical assistant needs to tell the provider about a change she noticed while rooming a patient. Which report is the most appropriate for this audience? → *A brief, objective report of what was measured and what the patient said, using correct terms*
+- **15 Q10** The medical assistant calls a specialist's office to arrange a referral appointment. What should the medical assistant say first? → *Her own name, the practice she is calling from, and the purpose of the call*
+- **15 Q11** A patient who is deaf and uses sign language arrives for a routine follow-up with her 12-year-old son, who offers to interpret. There is no emergency. What should the medical assistant do? → *Arrange a qualified interpreter, because a minor child is not relied on outside an emergency*
+- **15 Q12** A patient with low vision is waiting in an exam room. As the medical assistant enters to take vital signs, what should she do first? → *Say her name and role, then describe what she is about to do*
+- **15 Q13** A 4-year-old patient begins to cry when he sees the supplies for a vaccine. Which approach by the medical assistant is most appropriate? → *Kneel to his eye level and tell him in simple words that he will feel a quick pinch*
+- **15 Q14** A patient with moderate dementia comes in with his daughter, who is his caregiver. How should the medical assistant ask about his symptoms? → *Speak to the patient by name using short questions one at a time, and include the daughter as needed*
+- **15 Q15** The medical assistant is starting a video visit before the provider joins. After confirming the patient's identity, which step comes next? → *Confirm the patient is in a private place and get a callback number in case the call drops*
+- **15 Q16** During a video visit, the medical assistant wants the patient to feel that she is making eye contact. What should she do? → *Look into the camera lens when speaking to the patient*
+- **15 Q17** While scheduling a follow-up, a patient tells the medical assistant that she has no internet service at home and a phone with very little data. The provider has suggested a video visit. What should the medical assistant do? → *Offer the alternatives the practice allows, such as an in-person or audio-only visit*
+- **15 Q18** In the communication cycle, which element tells the sender whether the message was understood as intended? → *Feedback*
+- **15 Q19** A patient sighs and says, "I am so tired of coming back here for test after test." Which response by the medical assistant is an example of reflecting? → *"It sounds like all these visits have been wearing on you."*
+- **15 Q20** Which question is open-ended? → *"What brings you in to see us today?"*
+- **15 Q21** During intake for a sore throat, which question is outside the boundary of what a medical assistant should ask? → *"Where were you born, and are you a citizen?"*
+- **15 Q22** A patient gives a long, scattered account of his back pain. Before relaying it to the provider, what should the medical assistant do to make sure the message is accurate? → *Summarize the main points back to him and ask whether that is correct*
+- **15 Q23** The medical assistant is on one line when a second line rings. What should she do with the first caller? → *Ask whether she may place the caller on hold and wait for the reply*
+- **15 Q24** A caller says he is a patient's husband and asks for her lab results. The patient has not listed him as someone who may receive her information, and she is not available. What should the medical assistant do? → *Explain that she cannot release the results and offer to take a message for the patient*
+- **15 Q25** A patient's chart notes that she asked to be contacted only on her cell phone and never at her home number. The provider wants her to call back about a test. What should the medical assistant do? → *Call the cell phone number as the patient requested*
+- **15 Q26** The medical assistant reaches a patient's voicemail when returning a call about abnormal lab results. The patient has no restrictions on file. Which message is most appropriate? → *The MA's name, the practice's name and a callback number*
+- **15 Q27** A caller tells the medical assistant that her father has had crushing chest pain for 20 minutes and is now sweating. What should the medical assistant do? → *Follow the emergency step of the telephone protocol and tell her to call 911 now*
+- **15 Q28** The medical assistant needs to email the office manager about a supply shortage. Which choice reflects good email etiquette? → *A specific subject line, a short message on one topic, and a closing with her name and title*
+- **15 Q29** In which business letter format does every line, including the date and the closing, begin at the left margin? → *Full block*
+- **15 Q30** In a standard business letter, which part comes directly after the inside address and any subject line? → *Salutation*
+- **15 Q31** A patient has agreed to receive appointment reminders by text message. Which reminder is most appropriate? → *The date, time and location of the appointment with a number to call to reschedule*
+- **15 Q32** A patient at the front desk raises his voice about waiting 45 minutes past his appointment time. Other patients are watching. What should the medical assistant do first? → *Calmly invite him to a private area and listen to his concern*
+- **15 Q33** A man arrives to pick up his 6-year-old son after a visit. The child's chart contains a copy of a court order stating that this parent may not take the child from the other parent's care. What should the medical assistant do? → *Keep the child with staff, follow the facility's policy on the order, and notify the supervisor*
+- **15 Q34** A patient is upset about a billing error and asks to speak to "someone in charge". The medical assistant cannot fix the error herself. Whom should she involve first? → *Her immediate supervisor, such as the office manager*
+- **15 Q35** During check-in, a patient becomes enraged, shouts that he will "make someone pay", and reaches into his jacket as if for a weapon. What should the medical assistant do? → *Move away from the danger and alert security or call 911 under the emergency plan*
+- **15 Q36** A patient calls to complain that she was charged for a visit she believes her insurance should cover. What should the medical assistant do first? → *Let her explain the whole problem without interrupting*
+- **15 Q37** A practice mailed 60 satisfaction surveys and received 48 back. Of the returned surveys, 36 rated the visit "very satisfied". What percent of returned surveys rated the visit "very satisfied"? → *75%*
+- **15 Q38** Why does a medical office send patients satisfaction surveys? → *To learn about patients' experiences so the practice can find areas to improve*
+- **15 Q39** Two medical assistants disagree about how to split the lunch-hour phone coverage. They sit down, explain what each of them needs, and build a schedule that works for both. Which conflict style have they used? → *Collaborating*
+- **15 Q40** Which situation best fits the definition of a crucial conversation? → *Telling a coworker that a shortcut she takes puts patients at risk*
+- **15 Q41** The medical assistant is preparing an injection and notices that the dose on the provider's order does not match what she would expect from the vial's label. The provider is busy with another patient. What should she do? → *Hold the injection and tell the provider her concern, stating exactly what she saw*
+- **15 Q42** Using SBAR, the medical assistant calls the provider about a patient. Which statement is the "situation" part of her report? → *"The patient in room 3 is reporting new shortness of breath."*
+- **15 Q43** A new medical assistant confirmed both identifiers before a blood draw this morning, which she had skipped last week. Which response from her trainer is the most effective positive reinforcement? → *"Thank you for checking both identifiers before that draw."*
+- **15 Q44** A clinical team wants to cut down on morning surprises such as missing supplies and unplanned interpreter needs. Which practice best supports this goal? → *A brief huddle at the start of each day to review the schedule and special needs*
+- **15 Q45** Which choice by a medical assistant best reflects a professional presence in the clinical area? → *Wearing clean scrubs, a visible ID badge and short, natural nails*
+- **15 Q46** A patient slipped while stepping down from the exam table. Which statement belongs in the incident report? → *"Found seated on the floor beside the exam table at 10:15. Stated, 'My foot slipped off the step.'"*
+- **15 Q47** Before sending a urine specimen to the lab, the medical assistant notices it is labeled with another patient's name. She corrects the problem before the specimen leaves, and no harm results. What else should she do? → *Report it as a near miss through the facility's incident reporting process*
+- **15 Q48** After several patients were scheduled for the wrong type of visit, the practice reviews the problem. Which approach reflects a cause-and-effect analysis aimed at risk management? → *Look for underlying causes in the scheduling process, tools and training, then change them*
+
+## 16-law-ethics.md (28 items)
+
+- **16 Q1** An unencrypted office laptop holding patient files is stolen from a staff member's car. Under the HIPAA Breach Notification Rule, what is the latest point at which affected patients must be notified after the breach is discovered? → *60 calendar days*
+- **16 Q2** During a staff meeting, the office manager describes a 2009 federal law that encouraged electronic health records and added tiered civil penalties to strengthen HIPAA enforcement. Which law is she describing? → *The HITECH Act*
+- **16 Q3** A patient says the practice told her she could not see her finalized lab results in the patient portal until the provider "gets around to it," even though no law or policy exception applies. Which federal law most directly addresses practices that interfere with a patient's access to electronic health information? → *The 21st Century Cures Act*
+- **16 Q4** A patient calls and asks the medical assistant to "add a refill" to his prescription for a Schedule II pain medication because he will run out on Saturday. What does federal law require? → *A Schedule II prescription cannot be refilled, so the provider must decide on a new prescription*
+- **16 Q5** A patient asks what the "Patient's Bill of Rights" issued under the Affordable Care Act in 2010 actually did. Which protection was part of it? → *An end to lifetime dollar limits on covered care*
+- **16 Q6** An employee is caught knowingly selling patient names and diagnoses to a marketing company. Which federal agency is responsible for prosecuting this as a HIPAA crime? → *The Department of Justice*
+- **16 Q7** The medical assistant tells an adult patient that the provider has ordered a blood draw and explains what will happen. The patient nods, rolls up a sleeve and extends the arm. Which type of consent does this behavior show? → *Implied consent*
+- **16 Q8** Before an in-office mole removal, who is responsible for explaining the risks, benefits and alternatives so the patient can give informed consent? → *The provider who will perform the procedure*
+- **16 Q9** A 15-year-old who is not emancipated arrives alone for a routine sports physical and asks to be seen. Under the general rule, who gives permission for the exam? → *A parent or legal guardian, unless state law lets the minor consent to that service*
+- **16 Q10** After the provider explains a recommended joint injection, a competent adult patient says firmly that she does not want it. The order is already in the chart. What should the medical assistant do? → *Stop, tell the provider and document her refusal*
+- **16 Q11** A medical assistant notices that a patient's allergy band does not match the chart and stops the injection until it is resolved. Which ethical principle is she applying most directly? → *Nonmaleficence*
+- **16 Q12** One same-day appointment is left. The medical assistant gives it to her neighbor, who wants a routine refill visit, instead of a patient with a worsening cough who called first. Which ethical principle has she violated? → *Justice*
+- **16 Q13** A coworker shows the medical assistant a social-media post in which another staff member shared a photo of a patient's rash with the caption "worst one this week." What is the most appropriate action? → *Report it to the supervisor or privacy official per office policy*
+- **16 Q14** A patient wants to name her adult son to make medical decisions for her if she ever becomes unable to make them herself. Which document does she need? → *A durable power of attorney (POA) for health care*
+- **16 Q15** A seriously ill patient's chart holds a provider-signed form that emergency crews can follow right away and that lists which life-sustaining treatments the patient wants. What is this form? → *A POLST or MOLST form*
+- **16 Q16** During check-in, a patient hands the medical assistant a copy of his updated living will. What should the medical assistant do? → *Add it to the record, replacing the old version, and flag it for the provider per policy*
+- **16 Q17** An adult patient becomes unable to make decisions and has no advance directive and no court-appointed guardian. Who generally determines who may decide for her? → *State law, through its order of family decision-makers*
+- **16 Q18** A patient submits a written request for a copy of her medical record. Under HIPAA, how long does the practice have to act on the request, absent an extension? → *30 days*
+- **16 Q19** A local employer calls asking for a job applicant's pre-employment exam results from the provider's physical last week. What must happen before the office releases the results? → *The applicant signs a written authorization naming the employer*
+- **16 Q20** An insurance company asks for documentation to process a claim for a single office visit. What should the medical assistant send? → *Only the records needed to support that claim*
+- **16 Q21** A new medical assistant asks how long the practice must keep an adult patient's chart. Which answer is accurate? → *As long as state law and the office's retention schedule require*
+- **16 Q22** A box of paper charts has passed the retention period on the office's schedule. How should the PHI be disposed of? → *Shred it, or use a contracted shredding vendor, so it cannot be read*
+- **16 Q23** In a malpractice suit, a patient shows that the provider owed her care and that the care fell below the standard. Which element must she still prove to link that failure to her injury? → *Causation*
+- **16 Q24** A patient sues a practice for money damages, claiming a missed diagnosis caused her harm. What kind of case is this? → *A civil case based on a tort*
+- **16 Q25** While rooming a 4-year-old, the medical assistant sees bruises of different colors on the child's back. The parent says the child "fell off the couch" and the child shrinks away when the parent reaches over. What should the medical assistant do? → *Document what she saw and heard, tell the provider promptly, and follow office policy and state reporting law*
+- **16 Q26** An 82-year-old patient arrives with a bedsore, unexplained bruises on both arms and a report of unpaid utility bills despite a steady pension. Her caregiver answers every question for her. Which agency typically receives a report of suspected elder abuse? → *Adult Protective Services*
+- **16 Q27** A patient who is deaf and uses sign language is scheduled to discuss a new diagnosis and treatment options. What is the practice's responsibility under the ADA? → *Arrange a qualified sign language interpreter for the visit*
+- **16 Q28** A medical assistant's religious beliefs differ from a patient's decision to start a form of birth control the provider has prescribed. What is the most professional response? → *Give the same courteous care and raise any conflict privately with her supervisor*

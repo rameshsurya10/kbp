@@ -1,0 +1,42 @@
+[
+ {
+  "file": "ecfr_45cfr164_522.txt",
+  "title": "45 CFR 164.522, Rights to request privacy protection (restrictions; confidential communications)",
+  "url": "https://www.ecfr.gov/current/title-45/section-164.522",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 766
+ },
+ {
+  "file": "ecfr_45cfr164_514.txt",
+  "title": "45 CFR 164.514, Other requirements (de-identification, minimum necessary, verification)",
+  "url": "https://www.ecfr.gov/current/title-45/section-164.514",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 3057
+ },
+ {
+  "file": "ahrq_psnet_handoffs.txt",
+  "title": "AHRQ PSNet Primer, Handoffs and Signouts",
+  "url": "https://psnet.ahrq.gov/primer/handoffs-and-signouts",
+  "fetched": "2026-10-28",
+  "licence": "US government work (AHRQ PSNet); paraphrase only, never copied",
+  "words": 1336
+ },
+ {
+  "file": "ahrq_psnet_root_cause_analysis.txt",
+  "title": "AHRQ PSNet Primer, Root Cause Analysis",
+  "url": "https://psnet.ahrq.gov/primer/root-cause-analysis",
+  "fetched": "2026-10-28",
+  "licence": "US government work (AHRQ PSNet); paraphrase only, never copied",
+  "words": 1463
+ },
+ {
+  "file": "ahrq_psnet_culture_of_safety.txt",
+  "title": "AHRQ PSNet Primer, Culture of Safety",
+  "url": "https://psnet.ahrq.gov/primer/culture-safety",
+  "fetched": "2026-10-28",
+  "licence": "US government work (AHRQ PSNet); paraphrase only, never copied",
+  "words": 1372
+ }
+]

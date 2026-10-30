@@ -1,0 +1,66 @@
+[
+ {
+  "file": "investor_gov_ib_opening_advisory_account.txt",
+  "title": "Investor.gov, Investor Bulletin: Opening an Investment Advisory Account",
+  "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-44",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1252
+ },
+ {
+  "file": "irs_abusive_trust_qa.txt",
+  "title": "IRS, Abusive trust tax evasion schemes - Questions and answers",
+  "url": "https://www.irs.gov/businesses/small-businesses-self-employed/abusive-trust-tax-evasion-schemes-questions-and-answers",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1605
+ },
+ {
+  "file": "irs_401k_overview.txt",
+  "title": "IRS, 401(k) Plan Overview",
+  "url": "https://www.irs.gov/retirement-plans/plan-participant-employee/401k-resource-guide-plan-participants-401k-plan-overview",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1493
+ },
+ {
+  "file": "irs_403b_plans.txt",
+  "title": "IRS, IRC 403(b) Tax-Sheltered Annuity Plans",
+  "url": "https://www.irs.gov/retirement-plans/irc-403b-tax-sheltered-annuity-plans",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1405
+ },
+ {
+  "file": "investor_gov_wrap_account.txt",
+  "title": "Investor.gov glossary, Wrap Account",
+  "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/wrap-account",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 43
+ },
+ {
+  "file": "finra_rule_3260.txt",
+  "title": "FINRA Rule 3260, Discretionary Accounts",
+  "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/3260",
+  "fetched": "2026-10-22",
+  "licence": "(c) FINRA; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 477
+ },
+ {
+  "file": "finra_investor_transfer_on_death.txt",
+  "title": "FINRA Investor Insights, Plan Now to Smooth the Transfer of Your Brokerage Account Assets on Death",
+  "url": "https://www.finra.org/investors/insights/plan-ahead-transfer-your-brokerage-account-assets-death",
+  "fetched": "2026-10-22",
+  "licence": "(c) FINRA; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 1196
+ },
+ {
+  "file": "finra_notice_20_07.txt",
+  "title": "FINRA Regulatory Notice 20-07, Supervising UTMA and UGMA Accounts",
+  "url": "https://www.finra.org/rules-guidance/notices/20-07",
+  "fetched": "2026-10-22",
+  "licence": "(c) FINRA; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 1502
+ }
+]

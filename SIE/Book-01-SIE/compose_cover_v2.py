@@ -1655,6 +1655,8 @@ def back_v2(S, pw, ph, extra=0):
     for ln in al:
         L.text(xl + 50, y, ln, f_a, txt)
         y += 76
+    y += 50 + extra
+    _, y = L.text(xl, y, cc.BACK_AUTHOR, font("Montserrat-Bold.ttf", 46), txt, ls=16, label="author")
     # disclaimer (+ credit) bottom-left, clear of the barcode corner
     bz_w = round(BARCODE_ZONE_IN[0] * DPI) + round(BARCODE_INSET_IN * DPI)
     f_d = font("Montserrat-Medium.ttf", 34)

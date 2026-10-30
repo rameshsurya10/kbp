@@ -1,0 +1,10 @@
+front-art-A.jpg — concept A (emerald/black/gold, desk photo)
+Source:       Pexels photo 36766664, "Businessman Working on Laptop in Modern Office"
+Page:         https://www.pexels.com/photo/businessman-working-on-laptop-in-modern-office-36766664/
+File URL:     https://images.pexels.com/photos/36766664/pexels-photo-36766664.jpeg (original, 3800 x 2138 px)
+Photographer: Vitaly Gariev (https://www.pexels.com/@silverkblack/)
+License:      Pexels License (https://www.pexels.com/license/): free for commercial use,
+              modification allowed, attribution not required. Real photograph (not AI-generated).
+Fetched:      2026-10-22
+Checks (full-size zooms, 2026-10-22): no readable text, logo or maker mark on the laptop lid, phone, notebook or background; window string-lights cropped out.
+              Not modified except crop/scale/tone; all cover text is composited live by cover_concepts.py.

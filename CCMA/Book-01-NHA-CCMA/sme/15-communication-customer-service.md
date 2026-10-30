@@ -1,0 +1,37 @@
+# SME ledger: Chapter 15, Communication and Customer Service (manuscript/15-communication-customer-service.md)
+
+Copied from `sme/_TEMPLATE.md` 2026-10-28. One row per `[VERIFY: …]` tag, in
+file order (no FACT-CHECK comments in this chapter). Each row was re-read
+against the cached primary text on 2026-10-28. Rows 12, 14 and 17 (minimum
+necessary) also point to `sme/00-high-risk.md` row 16. No key letters here.
+
+Result codes: Y · FIXED-CITE · FETCHED-Y · CHANGED · HEDGED · SME · ESCALATE · N/A
+(see `sme/_TEMPLATE.md`).
+
+| # | file:line | claim | primary URL → passage | result | note |
+|---|---|---|---|---|---|
+| 1 | 15-communication-customer-service.md:142 | Title VI and Section 1557 require HHS-funded programs to give free language services | hhs_ocr_lep.txt l.42 'require these programs to provide language access services (LAS) free of charge' (https://www.hhs.gov/civil-rights/for-individuals/special-topics/limited-english-proficiency/index.html) | Y | statutes named at l.44-45 |
+| 2 | 15-communication-customer-service.md:146 | ADA: communicate as effectively with people with communication disabilities, using auxiliary aids | ada_effective_communication.txt l.24, l.30 'must provide auxiliary aids and services when needed' (https://www.ada.gov/resources/effective-communication/) | Y | doctor's office example at l.93 |
+| 3 | 15-communication-customer-service.md:146 | Medical history or serious diagnosis with a signing patient generally needs an interpreter | ada_effective_communication.txt l.93 'an interpreter generally will be needed for taking the medical history' | Y |  |
+| 4 | 15-communication-customer-service.md:148 | Cannot require patient to bring interpreter; adult companion 3 conditions; minor child only in emergency | ada_effective_communication.txt l.111, l.113, l.117 'This exception does not apply to minor children.' | Y |  |
+| 5 | 15-communication-customer-service.md:158 | Teach-back = patient states plan in own words; "Do you understand?" is not teach-back | ahrq_teach_back.txt l.4, l.44 '"Do you understand?" ... are NOT teach-back questions' (https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html) | Y | reworded to avoid a shared run |
+| 6 | 15-communication-customer-service.md:185 | (Q8 key) HHS-funded programs must offer language help at no charge | hhs_ocr_lep.txt l.42 'provide language access services (LAS) free of charge' | Y | same passage as row 1 |
+| 7 | 15-communication-customer-service.md:221 | (Q11 key) minor child interprets only in emergency, imminent threat, no qualified interpreter | ada_effective_communication.txt l.113 'adult or minor child ... only when a qualified interpreter is not available' | Y |  |
+| 8 | 15-communication-customer-service.md:400 | Relay service reached by dialing 7-1-1; communications assistant relays text and voice | ada_effective_communication.txt l.53 '(TRS), reached by calling 7-1-1, uses communications assistants' | Y |  |
+| 9 | 15-communication-customer-service.md:400 | Staff must treat relay calls like any other call | ada_effective_communication.txt l.97 'must treat relay calls just like other calls' | Y |  |
+| 10 | 15-communication-customer-service.md:404 | Verify identity and authority of an unknown requester before sharing PHI | ecfr_45cfr164_514.txt l.641 'verify the identity of a person requesting protected health information and the authority' (https://www.ecfr.gov/current/title-45/section-164.514) | FETCHED-Y | new cache file |
+| 11 | 15-communication-customer-service.md:405 | Family/friend involvement: patient agrees or does not object; if absent, best-interest judgment | ecfr_45cfr164_510.txt l.127, l.154-159, l.171 'determine whether the disclosure is in the best interests of the individual' | Y |  |
+| 12 | 15-communication-customer-service.md:406 | Share only the minimum necessary for the purpose | ecfr_45cfr164_502.txt l.384 'reasonable efforts to limit protected health information to the minimum necessary' | Y | high-risk row 16 |
+| 13 | 15-communication-customer-service.md:407 | Provider must accommodate reasonable confidential-communication requests; may not require a reason | ecfr_45cfr164_522.txt l.136, l.174 'may not require an explanation from the individual' (https://www.ecfr.gov/current/title-45/section-164.522) | FETCHED-Y | new cache file |
+| 14 | 15-communication-customer-service.md:408 | Sign-in sheets and calling names allowed with limited info and safeguards; no visit reason on sheet | hhs_faq_waiting_room_names.txt l.5 'sign-in sheet may not display medical information that is not necessary' | Y | high-risk row 16 (minimum necessary) |
+| 15 | 15-communication-customer-service.md:460 | (Q24 key) verify requester identity and authority before sharing PHI | ecfr_45cfr164_514.txt l.641 (as row 10) | FETCHED-Y |  |
+| 16 | 15-communication-customer-service.md:472 | (Q25 key) accommodate request for alternative means/location; no explanation required | ecfr_45cfr164_522.txt l.136, l.174 (as row 13) | FETCHED-Y |  |
+| 17 | 15-communication-customer-service.md:484 | (Q26 key) voicemail shares only the minimum necessary | ecfr_45cfr164_502.txt l.384 (as row 12) | Y | high-risk row 16; the voicemail content itself is printed as "typically" practice |
+| 18 | 15-communication-customer-service.md:563 | Parent/guardian is minor's personal representative under applicable law, with exceptions | ecfr_45cfr164_502.txt l.551-554 'If under applicable law a parent, guardian ... must treat such person as a personal representative' | HEDGED | printed "subject to state law and a few exceptions"; no item keys on state rules |
+| 19 | 15-communication-customer-service.md:598 | SBAR = Situation, Background, Assessment, Recommendation (AHRQ) | ahrq_psnet_handoffs.txt l.109-118 'Situation, Background, Assessment, Recommendation (SBAR)' (https://psnet.ahrq.gov/primer/handoffs-and-signouts) | FETCHED-Y | new cache file; MA-scope note on "assessment" added in print |
+| 20 | 15-communication-customer-service.md:614 | Reports come mostly from frontline staff; reporting also captures near misses and unsafe conditions | ahrq_psnet_reporting_events.txt l.68, l.70 'Initial reports often come from the frontline personnel directly involved' (https://psnet.ahrq.gov/primer/reporting-patient-safety-events) | Y |  |
+| 21 | 15-communication-customer-service.md:616 | Safety culture lets staff report errors and near misses without fear of punishment | ahrq_psnet_culture_of_safety.txt l.74 'report errors or near misses without fear of reprimand or punishment' (https://psnet.ahrq.gov/primer/culture-safety) | FETCHED-Y | new cache file |
+| 22 | 15-communication-customer-service.md:616 | RCA uses a systems approach, not one person's mistake | ahrq_psnet_root_cause_analysis.txt l.69 'avoiding the trap of focusing on mistakes by individuals' (https://psnet.ahrq.gov/primer/root-cause-analysis) | FETCHED-Y | new cache file |
+| 23 | 15-communication-customer-service.md:750 | (Q42 key) situation = what is happening now | ahrq_psnet_handoffs.txt l.111-112 'What is happening at the moment?' | FETCHED-Y |  |
+| 24 | 15-communication-customer-service.md:810 | (Q47 key) reporting captures near misses and unsafe conditions | ahrq_psnet_reporting_events.txt l.70 'surveillance for near misses or unsafe conditions' | Y |  |
+| 25 | 15-communication-customer-service.md:822 | (Q48 key) RCA systems approach, underlying problems | ahrq_psnet_root_cause_analysis.txt l.69 (as row 22) | FETCHED-Y |  |

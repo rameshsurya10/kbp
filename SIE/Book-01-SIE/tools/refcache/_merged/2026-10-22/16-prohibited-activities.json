@@ -1,0 +1,170 @@
+[
+ {
+  "file": "finra_rule_2150.txt",
+  "title": "FINRA Rule 2150, Improper Use of Customers' Securities or Funds; Prohibition Against Guarantees and Sharing in Accounts",
+  "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2150",
+  "fetched": "2026-10-22",
+  "licence": "(c) FINRA; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 835
+ },
+ {
+  "file": "finra_rule_2040.txt",
+  "title": "FINRA Rule 2040, Payments to Unregistered Persons",
+  "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2040",
+  "fetched": "2026-10-22",
+  "licence": "(c) FINRA; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 759
+ },
+ {
+  "file": "ecfr_17cfr240_10b_5.txt",
+  "title": "17 CFR 240.10b-5, Employment of manipulative and deceptive devices",
+  "url": "https://www.ecfr.gov/current/title-17/section-240.10b-5",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 188
+ },
+ {
+  "file": "ecfr_17cfr240_10b5_1.txt",
+  "title": "17 CFR 240.10b5-1, Trading on the basis of material nonpublic information in insider trading cases",
+  "url": "https://www.ecfr.gov/current/title-17/section-240.10b5-1",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 2021
+ },
+ {
+  "file": "ecfr_17cfr240_10b5_2.txt",
+  "title": "17 CFR 240.10b5-2, Duties of trust or confidence in misappropriation insider trading cases",
+  "url": "https://www.ecfr.gov/current/title-17/section-240.10b5-2",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 384
+ },
+ {
+  "file": "investor_gov_insider_trading.txt",
+  "title": "Investor.gov glossary, Insider Trading (fact-check only)",
+  "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/insider-trading",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 239
+ },
+ {
+  "file": "investor_gov_churning.txt",
+  "title": "Investor.gov glossary, Churning (fact-check only)",
+  "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/churning",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 178
+ },
+ {
+  "file": "investor_gov_market_manipulation.txt",
+  "title": "Investor.gov glossary, Market Manipulation (fact-check only)",
+  "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/market-manipulation",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 88
+ },
+ {
+  "file": "investor_gov_pump_and_dump.txt",
+  "title": "Investor.gov, Pump and Dump Schemes (fact-check only)",
+  "url": "https://www.investor.gov/protect-your-investments/fraud/types-fraud/pump-and-dump-schemes",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 176
+ },
+ {
+  "file": "usc_15_78u_1.txt",
+  "title": "15 U.S.C. 78u-1, Civil penalties for insider trading (2023 ed., govinfo; Exchange Act Section 21A)",
+  "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap2B-sec78u-1.htm",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 2826
+ },
+ {
+  "file": "usc_15_78ff.txt",
+  "title": "15 U.S.C. 78ff, Penalties (2023 ed., govinfo; Exchange Act Section 32)",
+  "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap2B-sec78ff.htm",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1500
+ },
+ {
+  "file": "usc_15_78i.txt",
+  "title": "15 U.S.C. 78i, Manipulation of security prices (2023 ed., govinfo; Exchange Act Section 9)",
+  "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap2B-sec78i.htm",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 3235
+ },
+ {
+  "file": "usc_15_78t_1.txt",
+  "title": "15 U.S.C. 78t-1, Liability to contemporaneous traders for insider trading (2023 ed., govinfo; Exchange Act Section 20A)",
+  "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap2B-sec78t-1.htm",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 585
+ },
+ {
+  "file": "usc_15_78o.txt",
+  "title": "15 U.S.C. 78o, Registration and regulation of brokers and dealers (2023 ed., govinfo; Exchange Act Section 15, incl. 15(g) misuse of material nonpublic information)",
+  "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap2B-sec78o.htm",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 18321
+ },
+ {
+  "file": "sec_sab_99.txt",
+  "title": "SEC Staff Accounting Bulletin No. 99, Materiality (1999)",
+  "url": "https://www.sec.gov/interps/account/sab99.htm",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 6580
+ },
+ {
+  "file": "finra_rule_5220.txt",
+  "title": "FINRA Rule 5220, Offers at Stated Prices",
+  "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/5220",
+  "fetched": "2026-10-22",
+  "licence": "(c) FINRA; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 541
+ },
+ {
+  "file": "finra_rule_5320.txt",
+  "title": "FINRA Rule 5320, Prohibition Against Trading Ahead of Customer Orders",
+  "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/5320",
+  "fetched": "2026-10-22",
+  "licence": "(c) FINRA; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 2175
+ },
+ {
+  "file": "finra_rule_8210.txt",
+  "title": "FINRA Rule 8210, Provision of Information and Testimony and Inspection and Copying of Books",
+  "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/8210",
+  "fetched": "2026-10-22",
+  "licence": "(c) FINRA; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 1536
+ },
+ {
+  "file": "finra_sanction_guidelines.txt",
+  "title": "FINRA Sanction Guidelines (forgery, falsification of records, signatures)",
+  "url": "https://www.finra.org/sites/default/files/Sanctions_Guidelines.pdf",
+  "fetched": "2026-10-22",
+  "licence": "(c) FINRA; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 23601
+ },
+ {
+  "file": "finra_rule_8310.txt",
+  "title": "FINRA Rule 8310, Sanctions for Violation of the Rules",
+  "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/8310",
+  "fetched": "2026-10-22",
+  "licence": "(c) FINRA; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 405
+ },
+ {
+  "file": "finra_rule_5210.txt",
+  "title": "FINRA Rule 5210, Publication of Transactions and Quotations",
+  "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/5210",
+  "fetched": "2026-10-22",
+  "licence": "(c) FINRA; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 966
+ }
+]

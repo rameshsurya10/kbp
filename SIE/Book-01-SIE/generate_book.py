@@ -54,10 +54,10 @@ SUBTITLE = ("750 Practice Questions, 2 Full-Length Practice Exams and Plain-Engl
 AUTHOR = "Elliot Mayfield"
 SLUG = "SIE2027"
 
-# PLACEHOLDER final interior page count of the 8.5 x 11 publish build (pdfinfo
-# of output/SIE2027-KDP.pdf), mirroring PAGE_COUNT in the cover scripts (plan
-# budget 400, hard ceiling 430). Set the real count at final QA (Task 22).
-PAGE_COUNT = 400
+# Final interior page count of the 8.5 x 11 publish build (pdfinfo of
+# output/SIE2027-KDP.pdf, 2026-10-22), mirroring PAGE_COUNT in the cover
+# scripts (plan budget 400, hard ceiling 430).
+PAGE_COUNT = 328
 PAGE_CEILING = 430
 
 # KDP paperback economics (plan "Format and price"). Black-and-white interior,

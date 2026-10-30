@@ -73,9 +73,9 @@ D. A fee from each broker-dealer that makes a market in it
 
 The outline names three kinds of secondary venue. Real trading mixes them, but the exam treats them as separate ideas.
 
-- **Exchanges.** A national securities exchange is registered with the SEC and lists the securities that trade on it [VERIFY: sec_tm_national_securities_exchanges.txt]. Exchanges once ran mostly on a physical trading floor; today most of their matching is electronic, but the exam may still call an exchange a "physical" or "listed" market.
-- **The over-the-counter (OTC) market.** OTC trading happens away from an exchange, through a network of broker-dealers. Many of those dealers act as market makers: they stand ready to buy at a quoted bid and sell at a quoted offer, and they profit from the gap between the two. The Exchange Act defines a market maker as a dealer that holds itself out as willing to buy and sell a security for itself on a regular basis [VERIFY: usc_15_78c.txt (a)(38)]. FINRA Rule 5250 bars an issuer from paying a dealer to make a market in its stock [VERIFY: finra_rule_5250.txt].
-- **Electronic venues.** Some systems bring buyers and sellers together by computer without registering as an exchange. Under the SEC's Regulation ATS, such a system is an **alternative trading system (ATS)** [VERIFY: ecfr_17cfr242_300.txt].
+- **Exchanges.** A national securities exchange is registered with the SEC and lists the securities that trade on it [VERIFY: sec_tm_national_securities_exchanges.txt; usc_15_77r.txt (b)(1)(A)]. Exchanges once ran mostly on a physical trading floor; today most of their matching is electronic, but the exam may still call an exchange a "physical" or "listed" market.
+- **The over-the-counter (OTC) market.** OTC trading happens away from an exchange, through a network of broker-dealers. Many of those dealers act as market makers: they stand ready to buy at a quoted bid and sell at a quoted offer, and they profit from the gap between the two. The Exchange Act defines a market maker as a dealer that holds itself out as willing to buy and sell a security for itself on a regular basis [VERIFY: usc_15_78c.txt (a)(38); msrb_glossary_2013.txt (OVER-THE-COUNTER MARKET)]. FINRA Rule 5250 bars a member firm from accepting payment from an issuer for making a market in the issuer's stock [VERIFY: finra_rule_5250.txt].
+- **Electronic venues.** Some systems bring buyers and sellers together by computer without registering as an exchange. Under the SEC's Regulation ATS, such a system is an **alternative trading system (ATS)** [VERIFY: ecfr_17cfr242_300.txt (a); ecfr_17cfr240_3a1_1.txt (a)(2)].
 
 ### Practice set: secondary-market venues (Q4-Q5)
 
@@ -87,7 +87,7 @@ C. Orders meet on the floor of a registered national exchange in a single auctio
 D. Dealers trade off-exchange, often with market makers quoting bids and offers
 
 ### Answer key
-**Q4: D** — Correct: OTC trading runs through a network of broker-dealers rather than an exchange, and market makers stand ready to buy at their bid and sell at their offer [VERIFY: usc_15_78c.txt (a)(38)]. Why not the others: A describes the primary market, not a trading venue for existing securities; B describes the fourth market, where no dealer stands between the two institutions; C describes exchange trading, the opposite of trading over the counter.
+**Q4: D** — Correct: OTC trading runs through a network of broker-dealers rather than an exchange, and market makers stand ready to buy at their bid and sell at their offer [VERIFY: usc_15_78c.txt (a)(38); msrb_glossary_2013.txt (OVER-THE-COUNTER MARKET)]. Why not the others: A describes the primary market, not a trading venue for existing securities; B describes the fourth market, where no dealer stands between the two institutions; C describes exchange trading, the opposite of trading over the counter.
 
 <!-- TAG: s1 | OUTLINE: 1.2.1 | TEACH: ch03-secondary-venues -->
 
@@ -99,7 +99,7 @@ C. A self-regulatory organization (SRO)
 D. A transfer agent
 
 ### Answer key
-**Q5: B** — Correct: Regulation ATS defines an alternative trading system as a system that brings buyers and sellers of securities together without being an exchange [VERIFY: ecfr_17cfr242_300.txt]. Why not the others: A names the firm that settles trades after they are made, not one that matches orders; C names a rule-writing body such as FINRA; a matching system does not become an SRO by matching orders; D names the firm that keeps an issuer's record of owners, not a trading venue.
+**Q5: B** — Correct: Regulation ATS defines an alternative trading system as a system that brings buyers and sellers of securities together without being an exchange [VERIFY: ecfr_17cfr242_300.txt (a); ecfr_17cfr240_3a1_1.txt (a)(2)]. Why not the others: A names the firm that settles trades after they are made, not one that matches orders; C names a rule-writing body such as FINRA; a matching system does not become an SRO by matching orders; D names the firm that keeps an issuer's record of owners, not a trading venue.
 
 <!-- TAG: s1 | OUTLINE: 1.2.1 | TEACH: ch03-secondary-venues -->
 
@@ -150,7 +150,7 @@ D. The fourth market
 
 ## Who brings a new issue to market (1.4) {#ch03-underwriting-roles}
 
-A company that wants to raise money rarely sells its securities to the public itself. It hires an **investment bank** to act as **underwriter**. The underwriter helps the issuer decide what to sell and when, recommends an offering price, and organizes the sale [VERIFY: sec_ipo_investor_bulletin.txt].
+A company that wants to raise money rarely sells its securities to the public itself. It hires an **investment bank** to act as **underwriter**. The underwriter manages the offering for the issuer, recommends an offering price, and sells the securities [VERIFY: sec_ipo_investor_bulletin.txt].
 
 A large issue is usually too big for one firm, so several underwriters join together in an **underwriting syndicate**. The syndicate buys the securities from the issuer and distributes them [VERIFY: msrb_rule_g_11.txt]. One firm, the **managing underwriter** (also called the syndicate manager), leads the deal: it negotiates with the issuer, keeps the order book and allocates the securities among the members [VERIFY: msrb_rule_g_11.txt].
 
@@ -294,7 +294,7 @@ The Securities Act of 1933 is the law for new issues. Unless an exemption applie
 A registered offering moves through three stages:
 
 1. **Pre-filing.** The issuer and its underwriters prepare the registration statement. Generally, no offers may be made yet [VERIFY: usc_15_77e.txt].
-2. **The cooling-off period.** This runs from filing until the registration statement becomes effective. Absent an earlier date chosen by the SEC, registration becomes effective on the twentieth day after filing, and an amendment starts that count again [VERIFY: usc_15_77h.txt]. During this period firms may take indications of interest. A customer's interest is not a purchase: it can be withdrawn at any time before the sale is confirmed after the effective date [VERIFY: ecfr_17cfr230_134.txt]. Firms may also hand out a **preliminary prospectus**. That document leaves out the final offering price and is often called a "red herring" [VERIFY: ecfr_17cfr230_430.txt]. A limited announcement that gives only basic facts about the offering, often called a tombstone, is also allowed [VERIFY: ecfr_17cfr230_134.txt]. No sales may be made, and no payment taken, until the registration is effective [VERIFY: usc_15_77e.txt].
+2. **The cooling-off period.** This runs from filing until the registration statement becomes effective. Absent an earlier date chosen by the SEC, registration becomes effective on the twentieth day after filing, and an amendment starts that count again [VERIFY: usc_15_77h.txt]. During this period firms may take indications of interest. A customer's interest is not a purchase: it can be withdrawn at any time before the sale is confirmed after the effective date [VERIFY: ecfr_17cfr230_134.txt]. Firms may also hand out a **preliminary prospectus**. That document leaves out the final offering price and is often called a "red herring" [VERIFY: ecfr_17cfr230_430.txt]. A limited announcement that gives only basic facts about the offering, often called a tombstone, is also allowed [VERIFY: ecfr_17cfr230_134.txt]. No sales may be made, and no payment taken, until the registration is effective [VERIFY: usc_15_77e.txt (a); ecfr_17cfr230_134.txt (d)].
 3. **Effective date and after.** Sales may now be confirmed. Buyers receive the **final prospectus**, which includes the price.
 
 The communication limits around filing are often called the quiet period. The term is not defined in the securities laws, but it covers at least the time from filing until the SEC staff declares the registration effective [VERIFY: investor_gov_quiet_period.txt].
@@ -506,7 +506,7 @@ D. One year
 Regulation D lets issuers raise money without registering the offering with the SEC, provided they meet its conditions [VERIFY: investor_gov_reg_d.txt]. Chapter 2 defines the **accredited investor**, the buyer Regulation D is built around. Three rules matter here:
 
 - **Rule 504** allows offerings of up to $10 million in a 12-month period [VERIFY: ecfr_17cfr230_504.txt].
-- **Rule 506(b)** has no dollar cap. It allows sales to any number of accredited investors and to no more than 35 purchasers who are not accredited [VERIFY: ecfr_17cfr230_506.txt]. The issuer may not use general solicitation or general advertising to find buyers [VERIFY: ecfr_17cfr230_502.txt].
+- **Rule 506(b)** has no dollar cap. It allows sales to any number of accredited investors and to no more than 35 purchasers who are not accredited [VERIFY: ecfr_17cfr230_506.txt (b)(2)(i); ecfr_17cfr230_501.txt (e)(1)(iv)]. The issuer may not use general solicitation or general advertising to find buyers [VERIFY: ecfr_17cfr230_502.txt].
 - **Rule 506(c)** permits general solicitation, such as advertising on a website. In exchange, every purchaser must be an accredited investor, and the issuer must take reasonable steps to verify that status [VERIFY: ecfr_17cfr230_506.txt].
 
 An issuer relying on Regulation D has 15 calendar days from its first sale to file a short notice with the SEC on Form D [VERIFY: ecfr_17cfr230_503.txt]. Form D is a notice, not a registration statement.
@@ -521,7 +521,7 @@ C. No more than 35
 D. Any number, if each gets a prospectus
 
 ### Answer key
-**Q28: C** — Correct: Rule 506(b) limits an offering to no more than 35 purchasers who are not accredited investors [VERIFY: ecfr_17cfr230_506.txt]. Why not the others: A describes Rule 506(c), where every purchaser must be accredited; B understates the number the rule allows; D turns a private placement into a public offering; Regulation D sales use no registered prospectus.
+**Q28: C** — Correct: Rule 506(b) limits an offering to no more than 35 purchasers who are not accredited investors [VERIFY: ecfr_17cfr230_506.txt (b)(2)(i); ecfr_17cfr230_501.txt (e)(1)(iv)]. Why not the others: A describes Rule 506(c), where every purchaser must be accredited; B understates the number the rule allows; D turns a private placement into a public offering; Regulation D sales use no registered prospectus.
 
 <!-- TAG: s1 | OUTLINE: 1.4 | TEACH: ch03-reg-d -->
 
@@ -546,8 +546,8 @@ Rule 144 sets the conditions for selling two kinds of stock into the public mark
 
 The main conditions, at outline depth:
 
-- **Holding period for restricted securities.** When the issuer has filed SEC reports for at least 90 days, the minimum is six months; when it has not, the minimum is one year [VERIFY: ecfr_17cfr230_144.txt].
-- **Volume limit for affiliates.** In any three months, an affiliate may sell no more than the greater of 1% of the shares of that class outstanding or, for a stock listed on an exchange, the average weekly trading volume over the four calendar weeks before the notice of sale. A stock quoted only over the counter uses the 1% test [VERIFY: sec_rule_144_fast_answer.txt].
+- **Holding period for restricted securities.** When the issuer has been subject to SEC reporting requirements for at least 90 days, the minimum is six months; when it has not, the minimum is one year [VERIFY: ecfr_17cfr230_144.txt].
+- **Volume limit for affiliates.** In any three months, an affiliate may sell no more than the greater of 1% of the shares of that class outstanding or the average weekly reported trading volume over the four calendar weeks before the notice of sale [VERIFY: ecfr_17cfr230_144.txt (e)(1)(i)-(ii)].
 - **Control securities have no holding period** when the affiliate bought them in the open market, because the holding period applies only to restricted securities. The affiliate's sales still count against the volume limit, whether or not the shares are restricted [VERIFY: ecfr_17cfr230_144.txt].
 - **Non-affiliates.** A seller who is not an affiliate, and has not been one in the three months before the sale, faces fewer conditions. Once a full year has passed since the restricted shares were acquired, such a seller can resell without the rule's remaining conditions [VERIFY: ecfr_17cfr230_144.txt].
 - **Other conditions for affiliates.** Current public information about the issuer must be available, sales must be handled as routine brokerage trades with no more than a normal commission and no soliciting of buyers, and the volume limit applies for as long as the person is an affiliate [VERIFY: sec_rule_144_fast_answer.txt].
@@ -587,7 +587,7 @@ D. 360,000 shares
 
 Federal registration is only half of the picture. Every state has its own securities law, known as its **blue-sky law**. Most require an offering to be registered in the state, and the firms and agents selling it to be registered there too, before sales are made to the state's residents [VERIFY: investor_gov_blue_sky_laws.txt]. The state securities regulator enforces these laws (Chapter 2).
 
-Federal law limits the states' role for some securities. Section 18 of the Securities Act calls them **covered securities**; they include stocks that trade on a national securities exchange, and states may not require those to be registered [VERIFY: usc_15_77r.txt]. For an unlisted offering, the issuer must look at each state where it plans to sell.
+Federal law limits the states' role for some securities. Section 18 of the Securities Act calls them **covered securities**; they include stocks listed on a national securities exchange, and states may not require those to be registered [VERIFY: usc_15_77r.txt]. For an unlisted offering, the issuer must look at each state where it plans to sell.
 
 ### Practice set: blue-sky laws (Q32)
 
@@ -595,10 +595,10 @@ Federal law limits the states' role for some securities. Section 18 of the Secur
 
 A. Stock sold only to residents of one state under Rule 147
 B. Unlisted stock sold to the public in a registered offering
-C. Common stock that trades on a national securities exchange
+C. Common stock listed on a national securities exchange
 D. Unlisted bonds of a company that has no listed securities
 
 ### Answer key
-**Q32: C** — Correct: Section 18 makes stocks that trade on a national securities exchange covered securities, which states may not require to be registered [VERIFY: usc_15_77r.txt]. Why not the others: A relies on the intrastate exemption, which Section 18 leaves to state law; B is not listed on an exchange, so the states where it is sold may require registration; D are neither listed nor senior to a listed security, so states may require registration.
+**Q32: C** — Correct: Section 18 makes stocks listed on a national securities exchange covered securities, which states may not require to be registered [VERIFY: usc_15_77r.txt]. Why not the others: A relies on the intrastate exemption, which Section 18 leaves to state law; B is not listed on an exchange, so the states where it is sold may require registration; D are neither listed nor senior to a listed security, so states may require registration.
 
 <!-- TAG: s1 | OUTLINE: 1.4 | TEACH: ch03-blue-sky -->

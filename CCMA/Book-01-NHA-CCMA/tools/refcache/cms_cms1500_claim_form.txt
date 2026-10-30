@@ -1,0 +1,32 @@
+https://www.cms.gov/medicare/billing/electronicbillingeditrans/16_1500	fetched 2026-10-28
+Professional Paper Claim Form (CMS-1500)
+
+How to Submit Claims: Claims may be electronically submitted to a Medicare carrier, Durable Medical Equipment Medicare Administrative Contractor (DMEMAC), or A/B MAC from a provider's office using a computer with software that meets electronic filing requirements as established by the HIPAA claim standard and by meeting CMS requirements contained in the provider enrollment & certification category area of this web site and the EDI Enrollment page in this section of the web site. Providers that bill an A/B MAC are also permitted to submit claims electronically via direct data entry screens.
+
+Providers can purchase software from a vendor, contract with a billing service or clearinghouse that will provide software or programming support, or use HIPAA compliant free billing software that is supplied by Medicare carriers, DMEMACs and A/B MACs. Medicare contractors are allowed to collect a fee to recoup their costs up to $25 if a provider requests a Medicare contractor to mail an initial disk or update disks for this free software. Medicare contractors also maintain a list on their providers' web page that contains the name of vendors whose software is currently being used successfully to submit HIPAA compliant claims to Medicare. This is done for the benefit of providers interested in purchasing electronic billing software for the first time or in changing their current software.
+
+How Electronic Claims Submission Works: The claim is electronically transmitted in data “packets” from the provider's computer modem to the Medicare contractor's modem over a telephone line. Medicare contractors perform a series of edits. The initial edits are to determine if the claims in a batch meet the basic requirements of the HIPAA standard. If errors are detected at this level, the entire batch of claims would be rejected for correction and resubmission. Claims that pass these initial edits, commonly known as front-end edits or pre-edits, are then edited against implementation guide requirements in those HIPAA claim standards. If errors are detected at this level, only the individual claims that included those errors would be rejected for correction and resubmission. Once the first two levels of edits are passed, each claim is edited for compliance with Medicare coverage and payment policy requirements. Edits at this level could result in rejection of individual claims for correction, or denial of individual claims. In each case, the submitter of the batch or of the individual claims is sent a response that indicates the error to be corrected or the reason for the denial. After successful transmission, an acknowledgement report is generated and is either transmitted back to the submitter of each claim, or placed in an electronic mailbox for downloading by that submitter.
+
+Electronic claims must meet the requirements in the following claim implementation guides adopted as national standard under HIPAA:
+
+•Providers billing a A/B MAC must comply with the ASC X12 837 Institutional Guide (005010X223A2).
+
+•Providers billing a Carrier or DMEMAC (for other than prescription drugs furnished by retail pharmacies) must comply with the ASC X12 837 Professional guide (005010X222A1).
+
+•Providers billing a B DMEMAC for prescription drugs furnished by a retail pharmacy must comply with the National Council for Prescription Drug Programs (NCPDP) Telecommunications Standard D.0 and Batch Standard Version 1.2.
+
+For more information please contact your local Carrier, DME MAC or A/B MAC (link below) or refer to the Medicare Claims Processing Manual (Pub.100-04), Chapter 24.
+
+Related Links
+
+U.S. Government Bookstore (CMS-1500)
+
+National Uniform Claim Committee (CMS-1500)
+
+CMS Forms
+
+Manuals
+
+Page Last Modified:
+
+09/10/2024 06:18 PM

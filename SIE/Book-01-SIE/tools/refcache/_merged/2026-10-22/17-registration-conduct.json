@@ -1,0 +1,50 @@
+[
+ {
+  "file": "finra_rule_4513.txt",
+  "title": "FINRA Rule 4513, Records of Written Customer Complaints",
+  "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/4513",
+  "fetched": "2026-10-22",
+  "licence": "(c) FINRA; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 220
+ },
+ {
+  "file": "finra_rule_1122.txt",
+  "title": "FINRA Rule 1122, Filing of Misleading Information as to Membership or Registration",
+  "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/1122",
+  "fetched": "2026-10-22",
+  "licence": "(c) FINRA; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 109
+ },
+ {
+  "file": "ecfr_17cfr240_17f_2.txt",
+  "title": "17 CFR 240.17f-2, Fingerprinting of securities industry personnel (eCFR)",
+  "url": "https://www.ecfr.gov/current/title-17/section-240.17f-2",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 2321
+ },
+ {
+  "file": "finra_form_u4.txt",
+  "title": "FINRA Form U4, Uniform Application for Securities Industry Registration or Transfer (PDF, Rev. 05/2009)",
+  "url": "https://www.finra.org/sites/default/files/form-u4.pdf",
+  "fetched": "2026-10-22",
+  "licence": "(c) FINRA; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 13965
+ },
+ {
+  "file": "finra_notices_2026_10_22.txt",
+  "title": "FINRA Notices listing (Regulatory Notices through 26-19, fetched 2026-10-22; no Rule 3290 effective-date notice)",
+  "url": "https://www.finra.org/rules-guidance/notices",
+  "fetched": "2026-10-22",
+  "licence": "(c) FINRA; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 1557
+ },
+ {
+  "file": "finra_rule_1230.txt",
+  "title": "FINRA Rule 1230, Associated Persons Exempt from Registration",
+  "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/1230",
+  "fetched": "2026-10-22",
+  "licence": "(c) FINRA; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 256
+ }
+]

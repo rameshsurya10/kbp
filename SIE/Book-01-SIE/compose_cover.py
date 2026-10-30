@@ -7,8 +7,10 @@ Task 1). This module is the KDP geometry/audit/constants module that
 compose_cover_v2.py and cover_redcurve.py import. Its own G2 drawing (below)
 is the inherited layout and is NOT this book's cover: the direction is chosen
 in Task 23 (concepts A-D, user pick, user OK on the final rendered wrap).
-Every back-cover copy string, the badge and the palette are PLACEHOLDERS
-until Task 23, so the audit FAILS ("placeholder copy") by design.
+The back-cover copy, badge and palette are FINAL (concept E, Task 23 Step 4,
+2026-10-22); the final wrap and eBook cover are built by
+`python3 cover_editorial.py` (concept B's superseded build:
+`python3 cover_concepts.py --final` -> output/old-B/).
 
 There is NO photograph and no stock or template artwork in this module. Every
 shape is drawn here in code. All text is set live at 300 DPI. The colors come
@@ -51,16 +53,17 @@ SUB2 = "Plain-English Review for the Securities Industry Essentials Exam"
 assert f"{SUB1} {SUB2}" == SUBTITLE
 AUTHOR = "ELLIOT MAYFIELD"
 SPINE_TITLE = "SIE EXAM STUDY GUIDE 2027"
-# Front badge (count seal). PLACEHOLDER until Task 23; the final badge must be
-# a true count of the built book (e.g. 750 PRACTICE QUESTIONS).
-BADGE = ("PLACEHOLDER", "BADGE", "(Task 23)")
+# Front badge (count seal), set at Task 23 Step 1 (2026-10-22): a true count of
+# the planned book (600 chapter items + 2 x 75-question exams = 750). Re-check
+# against strip_verify totals of the built book before the final wrap.
+BADGE = ("750", "PRACTICE", "QUESTIONS")
 
 # ---- KDP constants ------------------------------------------------------
 DPI = 300
 TRIM_W_IN, TRIM_H_IN = 8.5, 11.0
 BLEED_IN = 0.125
 IN_PER_PAGE_WHITE = 0.002252         # KDP: black-and-white interior, white paper
-PAGE_COUNT = 400                     # PLACEHOLDER (plan budget 400, ceiling 430); set from pdfinfo at Task 22
+PAGE_COUNT = 328                     # pdfinfo of output/SIE2027-KDP.pdf (final publish build, 2026-10-22)
 # Derived from PAGE_COUNT by KDP's formula. Re-confirm on the cover calculator
 # at the final page count.
 KDP_SPINE_IN = round(PAGE_COUNT * IN_PER_PAGE_WHITE, 3)
@@ -94,25 +97,40 @@ TRADEMARK = ("SIE®, Securities Industry Essentials® and FINRA® are registered
 # back strip); ink = title/author text; ribbon/ribbon_light/ribbon_dark = the
 # chevron, stripes and rules; accent_text = subtitle line 1 and back accents
 # (>= 4.5:1 on the white field); crease/shadow = the ribbon fold highlight.
-# PLACEHOLDER greys until Task 23 picks the cover direction (D = red-curve
-# style in a navy/emerald finance palette); the audit fails while the active
-# palette's name says PLACEHOLDER.
+# The audit still fails if the active palette's name says PLACEHOLDER.
 PALETTES = {
-    "placeholder": dict(name="PLACEHOLDER greyscale palette (Task 23 picks the cover direction)",
-                        spine=(40, 40, 40), ink=(40, 40, 40),
-                        panel_top=(64, 64, 64), panel_bot=(36, 36, 36),
-                        ribbon=(150, 150, 150), ribbon_light=(200, 200, 200), ribbon_dark=(110, 110, 110),
-                        accent_text=(80, 80, 80), grey=(70, 70, 70), line=(150, 150, 150),
-                        crease=(230, 230, 230), shadow=(0, 0, 0, 80),
-                        spine_title=WHITE, spine_author=(200, 200, 200)),
+        # Concept E (FINAL, user reference 2026-10-22): white over deep navy, dark
+    # maroon bar, spaced Playfair title. Drawn by cover_editorial.py.
+    "e": dict(name="E editorial split: white over navy, maroon bar (final, user reference 2026-10-22)",
+              spine=(34, 40, 51), ink=(28, 32, 42),
+              panel_top=(34, 40, 51), panel_bot=(34, 40, 51),
+              ribbon=(122, 42, 42), ribbon_light=(206, 212, 222), ribbon_dark=(122, 42, 42),
+              accent_text=(122, 42, 42), grey=(60, 66, 78), line=(118, 126, 140),
+              crease=(230, 236, 246), shadow=(0, 0, 0, 80),
+              spine_title=(248, 248, 246), spine_author=(206, 212, 222)),
+    # Concept B (superseded 2026-10-22; rollback files in output/old-B/).
+    "b": dict(name="B charcoal + electric blue + lime (superseded by E; output/old-B)",
+              spine=(34, 37, 44), ink=(18, 22, 26),
+              panel_top=(34, 37, 44), panel_bot=(16, 18, 22),
+              ribbon=(36, 150, 255), ribbon_light=(120, 190, 255), ribbon_dark=(22, 128, 252),
+              accent_text=(0, 96, 190), grey=(70, 74, 80), line=(150, 156, 166),
+              crease=(230, 236, 246), shadow=(0, 0, 0, 80),
+              spine_title=WHITE, spine_author=(36, 150, 255)),
 }
-# Colors of a related book's cover that this cover must not sit near (sibling
-# separation). Task 23 fills this with the PSI Real Estate cover colors (same
-# pen name); empty until then.
-SIBLING_COLOURS: dict[str, tuple[int, int, int]] = {}
-DEFAULT_PALETTE = "placeholder"
+# Colors of related books' covers that this cover must not sit near (sibling
+# separation). Accent colors measured 2026-10-22 (median of the saturated
+# pixels) on the live eBook covers: HESI A2, PSI RE (same pen name), TEAS 7 and
+# Phlebotomy. Greys, whites and near-blacks are shared by every cover and are
+# not listed.
+SIBLING_COLOURS: dict[str, tuple[int, int, int]] = {
+    "hesi_royal": (10, 78, 156), "hesi_gold": (239, 189, 23),
+    "psi_gold": (241, 190, 85),
+    "teas_teal": (12, 68, 78), "teas_orange": (214, 104, 38),
+    "phleb_crimson": (162, 40, 51), "phleb_crimson_dk": (128, 10, 28),
+}
+DEFAULT_PALETTE = "e"
 # Proper nouns the aspell audit may not know (cover copy only).
-SPELL_OK = {"SIE", "FINRA", "Mayfield", "MAYFIELD", "Inc"}
+SPELL_OK = {"SIE", "FINRA", "FINRA's", "Mayfield", "MAYFIELD", "Inc"}
 T = PALETTES[DEFAULT_PALETTE]
 
 
@@ -365,26 +383,34 @@ def back_geo_bg(pw, ph):
     return bg
 
 
-# BACK copy (US English). PLACEHOLDER until Task 23: the final copy must be
-# new (shared_runs 7 = 0 against PSI RE, KDP-LISTING.md and the cover
-# scripts), every claim checked against manuscript-publish/ (strip_verify 750
-# stems / 750 keys), with no real-exam/official claim, no pass guarantee, no
-# endorsement, no investment advice, no dollar figures and no QR.
+# BACK copy (US English), written 2026-10-22 for the final wrap (concept B).
+# New copy (not PSI RE). Every count checked against manuscript-publish/
+# (strip_verify 750 stems / 750 keys; every key has a "Why not the others"
+# rationale; 10 figures in figures/src; 180 glossary entries). No
+# real-exam/official claim, no pass guarantee or pass rate, no endorsement,
+# no investment advice, no dollar figures and no QR.
 # =========================================================================
-BACK_KICK = "PLACEHOLDER KICKER (Task 23)"
-BACK_HEAD = ["PLACEHOLDER HEADLINE", "(TASK 23)"]
-BACK_BODY = "PLACEHOLDER back-cover body copy, written and checked in Task 23."
+BACK_KICK = "SECURITIES INDUSTRY ESSENTIALS EXAM PREP"
+BACK_HEAD = ["LEARN EACH RULE.", "THEN PRACTICE IT."]
+BACK_BODY = ("The SIE covers markets, products, accounts, trading and the rules that govern "
+             "the securities industry. This guide teaches each topic in plain English, then "
+             "puts it to work in practice questions, so you can find your weak spots before "
+             "test day.")
 BACK_INSIDE_HEAD = "WHAT'S INSIDE"
 BACK_INSIDE = [
-    "PLACEHOLDER bullet 1 (Task 23): each count must equal the built book",
-    "PLACEHOLDER bullet 2 (Task 23)",
+    "750 practice questions: 600 in the chapters plus 2 full-length 75-question practice exams",
+    "An explanation for every answer, including why each wrong choice is wrong",
+    "16 teaching chapters, plus a Chapter 1 guide to how the exam works",
+    "10 original diagrams, drawn for the black-and-white page",
+    "Scoring worksheets, numbers to know, a formula sheet, a 180-term glossary and a rule-number index",
 ]
-BACK_AUDIENCE = "PLACEHOLDER audience line (Task 23)."
+BACK_AUDIENCE = "Follows FINRA's published content outline (October 2025)."
+BACK_AUTHOR = AUTHOR
 BACK_DISCLAIMER = TRADEMARK
 
 
 def back_word_count():
-    txt = " ".join(BACK_HEAD + [BACK_BODY, BACK_INSIDE_HEAD] + BACK_INSIDE + [BACK_AUDIENCE])
+    txt = " ".join(BACK_HEAD + [BACK_BODY, BACK_INSIDE_HEAD] + BACK_INSIDE + [BACK_AUDIENCE, BACK_AUTHOR])
     return len(txt.split()), len(BACK_DISCLAIMER.split())
 
 
@@ -656,7 +682,7 @@ def audit(info, ebook):
 
 def spell_check():
     words = " ".join(TITLE + [SUBTITLE, AUTHOR, SPINE_TITLE, BACK_KICK] + BACK_HEAD
-                     + [BACK_BODY, BACK_INSIDE_HEAD] + BACK_INSIDE + [BACK_AUDIENCE, BACK_DISCLAIMER])
+                     + [BACK_BODY, BACK_INSIDE_HEAD] + BACK_INSIDE + [BACK_AUDIENCE, BACK_AUTHOR, BACK_DISCLAIMER])
     out = subprocess.run(["aspell", "list", "--lang=en_US"], input=words, capture_output=True, text=True).stdout
     return sorted(set(out.split()))
 
@@ -667,7 +693,7 @@ def copy_strings():
     palette fails the audit too."""
     return (list(TITLE) + [SUBTITLE, AUTHOR, SPINE_TITLE, TRADEMARK, BACK_KICK]
             + list(BACK_HEAD) + [BACK_BODY, BACK_INSIDE_HEAD] + list(BACK_INSIDE)
-            + [BACK_AUDIENCE, BACK_DISCLAIMER] + list(BADGE) + [T["name"]])
+            + [BACK_AUDIENCE, BACK_AUTHOR, BACK_DISCLAIMER] + list(BADGE) + [T["name"]])
 
 
 def placeholder_hits(strings=None):

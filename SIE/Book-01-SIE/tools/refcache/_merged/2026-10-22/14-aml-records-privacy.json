@@ -1,0 +1,58 @@
+[
+ {
+  "file": "fincen_history_aml_laws.txt",
+  "title": "FinCEN, History of Anti-Money Laundering Laws (definition; placement, layering, integration; BSA 1970; USA PATRIOT Act)",
+  "url": "https://www.fincen.gov/history-anti-money-laundering-laws",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 788
+ },
+ {
+  "file": "ecfr_31cfr1023_220.txt",
+  "title": "31 CFR 1023.220, Customer identification programs for broker-dealers",
+  "url": "https://www.ecfr.gov/current/title-31/section-1023.220",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1913
+ },
+ {
+  "file": "ecfr_31cfr501_603.txt",
+  "title": "31 CFR 501.603, Reports of blocked property (10 business days; annual report)",
+  "url": "https://www.ecfr.gov/current/title-31/section-501.603",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 2464
+ },
+ {
+  "file": "ecfr_17cfr240_10b_10.txt",
+  "title": "17 CFR 240.10b-10, Confirmation of transactions",
+  "url": "https://www.ecfr.gov/current/title-17/section-240.10b-10",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 3441
+ },
+ {
+  "file": "ecfr_17cfr240_15c3_3.txt",
+  "title": "17 CFR 240.15c3-3, Customer protection: reserves and custody of securities",
+  "url": "https://www.ecfr.gov/current/title-17/section-240.15c3-3",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 12163
+ },
+ {
+  "file": "finra_rule_3150.txt",
+  "title": "FINRA Rule 3150, Holding of Customer Mail",
+  "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/3150",
+  "fetched": "2026-10-22",
+  "licence": "(c) FINRA; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 319
+ },
+ {
+  "file": "finra_rule_2231.txt",
+  "title": "FINRA Rule 2231, Customer Account Statements",
+  "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2231",
+  "fetched": "2026-10-22",
+  "licence": "(c) FINRA; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 2352
+ }
+]

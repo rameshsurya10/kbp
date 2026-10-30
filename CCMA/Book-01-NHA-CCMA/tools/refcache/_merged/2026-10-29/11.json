@@ -1,0 +1,146 @@
+[
+ {
+  "file": "who_drawing_blood_2010.txt",
+  "title": "WHO Guidelines on Drawing Blood: Best Practices in Phlebotomy (2010)",
+  "url": "https://iris.who.int/items/5f1beec7-cb76-4699-a226-433c09de6145 (PDF: https://iris.who.int/server/api/core/bitstreams/10682984-b7a0-4e4b-bd32-0cbc7d22136b/content)",
+  "fetched": "2026-10-08",
+  "licence": "(c) WHO 2010, CC BY-NC-SA terms; fact-check only; nothing copied",
+  "words": 36486
+ },
+ {
+  "file": "nci_dictionary_serum.txt",
+  "title": "NCI Dictionary of Cancer Terms: serum (definition via NCI glossary API)",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/serum",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 18
+ },
+ {
+  "file": "nci_dictionary_plasma.txt",
+  "title": "NCI Dictionary of Cancer Terms: plasma (definition via NCI glossary API)",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/plasma",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 22
+ },
+ {
+  "file": "nci_dictionary_hemolysis.txt",
+  "title": "NCI Dictionary of Cancer Terms: hemolysis (definition via NCI glossary API)",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/hemolysis",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 23
+ },
+ {
+  "file": "osha_interp_2002_06_12_tube_holders.txt",
+  "title": "OSHA standard interpretation 2002-06-12, re-use of blood tube holders (1910.1030(d)(2)(vii)(A))",
+  "url": "https://www.osha.gov/laws-regs/standardinterpretations/2002-06-12",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 892
+ },
+ {
+  "file": "medlineplus_cortisol_test.txt",
+  "title": "MedlinePlus (NLM), Cortisol Test",
+  "url": "https://medlineplus.gov/lab-tests/cortisol-test/",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 2354
+ },
+ {
+  "file": "vcu_order_of_draw_rev2_2025.txt",
+  "title": "VCU Health Pathology, Order of Draw Guide rev. 2.2025",
+  "url": "https://pathology.vcu.edu/media/pathology/catalog/PathologyOrderofDrawGuiderev2.2025.pdf",
+  "fetched": "2026-10-08",
+  "licence": "(c) VCU Health; fact-check only; nothing copied | TIER 3 (CCMA CONVENTIONS s4): fact-check only, never cited alone",
+  "words": 401
+ },
+ {
+  "file": "ummc_ethanol_blood.txt",
+  "title": "University of Mississippi Medical Center Lab Services, Ethanol, Blood (no alcohol or volatile disinfectant at the site)",
+  "url": "https://umc.edu/som/Departments%20and%20Offices/SOM%20Departments/Pathology/UMMC%20Lab%20Services/Lab%20Test%20List/Laboratory/Tests/Ethanol--Blood.html",
+  "fetched": "2026-10-10",
+  "licence": "lab test directory; fact check only | TIER 3 (CCMA CONVENTIONS s4): fact-check only, never cited alone",
+  "words": 507
+ },
+ {
+  "file": "ecfr_42cfr493_1241.txt",
+  "title": "42 CFR 493.1241 Standard: Test request (CLIA)",
+  "url": "https://www.ecfr.gov/current/title-42/section-493.1241",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 296
+ },
+ {
+  "file": "ecfr_42cfr493_1242.txt",
+  "title": "42 CFR 493.1242 Standard: Specimen submission, handling, and referral (CLIA)",
+  "url": "https://www.ecfr.gov/current/title-42/section-493.1242",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 141
+ },
+ {
+  "file": "ecfr_42cfr493_1291.txt",
+  "title": "42 CFR 493.1291 Standard: Test report (CLIA)",
+  "url": "https://www.ecfr.gov/current/title-42/section-493.1291",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 724
+ },
+ {
+  "file": "mlabs_test_bilirubin_total.txt",
+  "title": "Michigan Medicine MLabs test directory: Bilirubin, Total",
+  "url": "https://mlabs.umich.edu/tests/bilirubin-total",
+  "fetched": "2026-10-08",
+  "licence": "lab test directory; fact check only | TIER 3 (CCMA CONVENTIONS s4): fact-check only, never cited alone",
+  "words": 259
+ },
+ {
+  "file": "mlabs_test_ammonia.txt",
+  "title": "Michigan Medicine MLabs test directory: Ammonia",
+  "url": "https://mlabs.umich.edu/tests/ammonia",
+  "fetched": "2026-10-08",
+  "licence": "lab test directory; fact check only | TIER 3 (CCMA CONVENTIONS s4): fact-check only, never cited alone",
+  "words": 268
+ },
+ {
+  "file": "joint-commission-2026-hospital-npg.txt",
+  "title": "The Joint Commission, National Performance Goals effective January 2026, Hospital Program (replaces the NPSG chapter)",
+  "url": "https://digitalassets.jointcommission.org/api/public/content/9ca80055182b4274842a5780a94f2c82",
+  "fetched": "2026-10-08",
+  "licence": "(c) The Joint Commission; fact-check only; nothing copied | TIER 2 (CCMA CONVENTIONS s4): attribute to The Joint Commission in print",
+  "words": 15739
+ },
+ {
+  "file": "uiowa_tobramycin_peak_trough.txt",
+  "title": "University of Iowa Health Care Pathology Handbook, Tobramycin drug level (peak/trough timing)",
+  "url": "https://www.healthcare.uiowa.edu/path_handbook/rhandbook/test1843.html",
+  "fetched": "2026-10-08",
+  "licence": "(c) owner; fact-check only, nothing copied | TIER 3 (CCMA CONVENTIONS s4): fact-check only, never cited alone",
+  "words": 289
+ },
+ {
+  "file": "ecfr_49cfr40_3_definitions.txt",
+  "title": "49 CFR 40.3 Definitions (DOT drug and alcohol testing; chain of custody) (eCFR)",
+  "url": "https://www.ecfr.gov/current/title-49/section-40.3",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 2719
+ },
+ {
+  "file": "akron_childrens_performing_venipuncture.txt",
+  "title": "Akron Children's Hospital laboratory, Performing a Venipuncture",
+  "url": "https://akronchildrens.org/lab_test_specimen_procedures/PERFORMING_A_VENIPUNCTURE.html",
+  "fetched": "2026-10-08",
+  "licence": "(c) Akron Children's Hospital; fact-check only | TIER 3 (CCMA CONVENTIONS s4): fact-check only, never cited alone",
+  "words": 1924
+ },
+ {
+  "file": "henry_ford_venipuncture_policy.txt",
+  "title": "Henry Ford Health Lab User's Guide, Venipuncture and Arterial Puncture Policy (PRC-PALM-SPC-5.51)",
+  "url": "https://lug.hfhs.org/veni.htm",
+  "fetched": "2026-10-08",
+  "licence": "(c) Henry Ford Health; fact-check only | TIER 3 (CCMA CONVENTIONS s4): fact-check only, never cited alone",
+  "words": 1268
+ }
+]

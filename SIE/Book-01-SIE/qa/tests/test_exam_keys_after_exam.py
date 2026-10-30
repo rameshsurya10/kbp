@@ -108,7 +108,7 @@ def test_book_constants():
     assert gb.SUBTITLE == ("750 Practice Questions, 2 Full-Length Practice Exams and Plain-English "
                            "Review for the Securities Industry Essentials Exam")
     assert gb.AUTHOR == "Elliot Mayfield"
-    assert gb.SLUG == "SIE2027" and gb.PAGE_COUNT == 400
+    assert gb.SLUG == "SIE2027" and gb.PAGE_COUNT == 328   # final interior (pdfinfo)
 
 
 def test_print_cost_is_black_and_white():

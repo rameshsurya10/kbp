@@ -109,8 +109,6 @@ This pace is hard on a first pass. It suits someone who already works with these
 
 \newpage
 
-### About the author
-
-Elliot Mayfield writes study guides for licensing exams, including an earlier guide for a real estate license exam.
+### How this book was built
 
 This book starts from FINRA's published content outline and from primary sources: rule texts, regulators' notices and FINRA's own exam pages. Numbers that can change are dated, and no question is borrowed or adapted from another prep book or from a practice test. The aim is a book that tells you what the exam expects you to know, says plainly where a rule is changing, and leaves out what cannot be confirmed.

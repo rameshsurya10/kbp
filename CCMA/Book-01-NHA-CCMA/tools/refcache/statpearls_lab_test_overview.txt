@@ -1,0 +1,510 @@
+https://www.ncbi.nlm.nih.gov/books/NBK570615/	fetched 2026-10-08
+StatPearls [Internet].
+Show details
+Search term
+ 
+Overview on Ordering and Evaluation of Laboratory Tests
+
+Muhammad Zubair; Husam El Sharu; Marjorie V. Launico.
+
+Author Information and Affiliations
+
+Last Update: December 13, 2025.
+
+Go to:
+Continuing Education Activity
+
+Laboratory testing is central to diagnostic evaluation, yet errors can occur during the preanalytical, analytical, and postanalytical phases. These errors produce inaccurate or delayed results, compromising clinical judgment, increasing resource use, and elevating patient risk. Contributing factors include improper patient preparation, specimen collection errors, transport delays, instrument malfunction, reagent instability, transcription mistakes, and inadequate communication of critical values.
+
+Ordering and evaluation act as quality-assurance measures that ensure appropriate test selection, reliable specimen handling, and accurate interpretation. Indications include diagnostic clarification, disease staging, therapeutic monitoring, and complication assessment. Contraindications arise when results will not alter management, testing imposes unnecessary harm, or preanalytical requirements cannot be met.
+
+Challenges include hemolysis, contamination, unstable analytes, operator-dependent variability, and discordance between guideline decision limits and local reference intervals. Failure to control these factors increases false-positive and false-negative results. Proper testing minimizes misdiagnosis, inappropriate therapy, delayed intervention, and morbidity, with residual risks primarily related to specimen collection.
+
+This activity for healthcare professionals is designed to enhance the systematic integration of clinical reasoning with evidence-based practices in the ordering and evaluation of laboratory tests. Participants will examine optimal test selection, specimen handling, and error reduction across all testing phases, strengthening competence in result interpretation and clinical application to improve diagnostic accuracy and patient outcomes. Improved skills will equip clinicians to collaborate successfully with interprofessional teams caring for affected individuals.
+
+Objectives:
+
+Implement the key steps involved in ordering and evaluating laboratory tests within the preanalytical, analytical, and postanalytical phases.
+Create protocols that secure correct test ordering and specimen management, thereby maximizing diagnostic accuracy and patient outcomes.
+Interpret laboratory results accurately in the context of clinical findings to support evidence-based decision-making and enhance patient care.
+Implement effective communication and collaboration strategies among clinicians, pathologists, nurses, and allied healthcare staff to optimize test utilization.
+
+Access free multiple choice questions on this topic.
+
+Go to:
+Introduction
+
+The laboratory medicine service in a hospital addresses relevant investigations of patients’ presenting complaints and, in some cases, the detection and prevention of disease. The process includes a clinical request for a specific investigation, specimen analysis, result interpretation, and timely reporting. These functions occur within a designated area of the hospital, the pathology laboratory, supervised by a physician specialized in pathology. The pathologist issues reports and guides physician colleagues on optimal utilization of laboratory services. Laboratory size and facilities depend on hospital bed capacity, the population served, and the diversity of cases encountered.[1][2]
+
+Go to:
+Etiology and Epidemiology
+
+Laboratory investigations play a pivotal role in disease diagnosis and management. The number of tests ordered daily increases with the number and complexity of discharge diagnoses. Patients with a single diagnosis underwent an average of 7.5 tests per day. A study reported a daily average of 9.5 tests in the internal medicine department. Similar findings were observed in an American hospital, with an average of 9.67 tests per inpatient day. The average for complete blood count (CBC), a frequently ordered initial test, was 1.07 per day. The most commonly ordered analytes were serum electrolytes, particularly sodium.[3][4]
+
+Go to:
+Specimen Requirements and Procedure
+
+Blood Specimens
+
+Following patient identification, blood is collected by a phlebotomist from a suitable vein, with the antecubital fossa preferred, using a sterile syringe. The specimen is transferred into properly labeled containers. Blood should clot before processing for serological testing. During transport, the sample must be protected from extreme temperatures. For long-term storage or delayed transport, specimens should be frozen at –20 °C or lower. Serum designated for prompt serological testing should be stored at 2 °C to 8 °C until examination.[5]
+
+For blood cultures, the laboratory should be contacted to determine the appropriate culture media based on suspected pathogens. The syringe needle must be changed before inoculating the culture bottle to minimize contamination. The rubber bung of the bottle should be cleaned with iodine solution before and after blood injection. The volume of blood inoculated should generally be approximately 10% of the culture medium (eg, 3 mL of blood into 30 mL of medium). Specimens for culture should be collected, whenever possible, prior to initiating antimicrobial therapy.
+
+Samples designated for culture must be placed in sterile, leak-proof containers, and sufficient quantities should be obtained to ensure complete microbiologic and serologic examination. Collection sites should be chosen based on the clinical presentation and the location most likely to yield the etiologic agent.[6]
+
+Proper labeling of all specimens with the patient’s name, age, requested test, date, and collection site is essential for reliable analysis and traceability. Viral culture specimens should be transported frozen at –70 °C to preserve viral integrity until inoculation or molecular testing.[7]
+
+Throat and Nasal Swabs
+
+Swabs are collected under direct visibility and adequate lighting. Preferred sites include areas of exudation, inflammatory membranes, or tonsillar crypts. For nasal specimens, the patient should be seated with the head slightly tilted backward, facing the light source. Insert and rotate the swab repeatedly within 1 nasal cavity. Spread the isolate evenly on 2 to 3 smears, air-dry the slides, and send them to the laboratory for examination.[8]
+
+Sputum Specimens
+
+For diseases such as Mycobacterium tuberculosis (M. tuberculosis), a series of 3 early morning specimens, 8 to 10 mL each, should be collected and stored in a refrigerator. In uncooperative patients, M. tuberculosis may be recovered from gastric contents via stomach aspiration.[9]
+
+Fecal Samples
+
+Fecal specimens should be collected directly into a clean, dry container with a tightly fitted lid and then transferred to a properly labeled transport container. The specimen should ideally include portions containing visible abnormal material, such as pus, mucus, or blood, and represent the 1st, middle, and last parts of the stool to ensure diagnostic accuracy.
+
+For suspected cholera, approximately 1 mL (10%) of stool should be inoculated into 10 mL of alkaline peptone water for enrichment. For suspected viral infections, about 1 mL of feces should be mixed with 9 mL of sterile buffered saline and centrifuged for 30 minutes. The supernatant should then be frozen and stored below –40 °C until testing.[10]
+
+Physical examination of feces includes assessment of color, odor, consistency, parasites, and pH. Microscopic evaluation may reveal food residues, muscle fibers, fats, fatty acid crystals, starch, cellulose, cells (eg, erythrocytes, leukocytes, epithelial cells), crystals (eg, triple phosphate, calcium oxalate, cholesterol), ova and cysts of parasites, motile amoeba (with ingested erythrocytes and pseudopodia), mucus, and foreign bodies (eg, hair, wool).[11][12]
+
+Urine Specimens
+
+Patients collecting specimens themselves should receive proper instructions and use a sterile container. An uncontaminated midstream urine sample provides optimal accuracy for reporting. Physical evaluation includes assessment of volume, odor, color, appearance, pH, and specific gravity.[13] Chemical examination determines the presence and quantity of normal and abnormal elements, including proteins, glucose, reducing sugars, bile pigments (bilirubin), bile salts, blood, nitrites, ketone bodies, urobilinogen, and Bence Jones proteins.[14]
+
+Microscopic examination is a key component of urinalysis, capable of detecting ova, parasites, red blood cells (RBCs), leukocytes, casts, epithelial cells, and crystals. Additional structures visible under light microscopy include malignant cells, bacteria, yeast, Trichomonas, filaria, spermatozoa, and artifacts such as mucous threads or fat.[15] Automated analyzers, such as Clinitek 100 and Urilux, are used for routine urinalysis, providing accuracy, reducing reliance on subjective visual interpretation, enabling computerized result processing, and minimizing the need for repeat testing.[16]
+
+Body Fluid Samples
+
+Pleural, peritoneal, synovial, and pericardial fluids are aspirated aseptically into sterile containers. Appearance, including color, turbidity, viscosity, and presence of clots, should be recorded. Portions are allocated for cell count and differential, protein and glucose estimation, and microbiologic culture. Cytological examination aids in detecting malignant cells. For microbiologic culture, samples should be transported promptly at room temperature to maintain organism viability.[17]
+
+Tissue and Biopsy Specimens
+
+Biopsy or surgical tissue samples for microbiological or histopathological examination should be collected aseptically in sterile, leak-proof containers. For histopathology, tissues are preserved in 10% neutral buffered formalin. For microbiology or molecular testing, specimens should remain sterile and refrigerated at 2 °C to 8 °C, unless freezing is specifically required. Proper labeling and documentation are essential for traceability and accurate interpretation.[18]
+
+Cerebrospinal Fluid Samples
+
+Cerebrospinal fluid is collected by lumbar puncture under strict aseptic precautions, typically between the L3-L4 or L4-L5 interspaces. The specimen is distributed into 3 sterile tubes, designated for different analyses: tube 1 for chemistry and serology, tube 2 for microbiological culture and sensitivity, and tube 3 for cytological examination. Immediate processing is essential, as delays can cause cellular degeneration and alter biochemical parameters, particularly glucose concentration.[19]
+
+Cerebrospinal fluid must not be refrigerated for microbiological studies, as low temperatures can reduce the viability of pathogens such as Neisseria meningitidis and Haemophilus influenzae. Specimens should be maintained at room temperature or in an incubator enriched with carbon dioxide until examination. Proper handling and prompt analysis ensure reliable diagnostic results and prevent false-negative findings in critical neurological and infectious conditions.[20]
+
+Go to:
+Diagnostic Tests
+
+Physicians order hundreds of laboratory tests to support diagnoses, monitoring, and prognosis of various diseases. The discussion below focuses on the most commonly reported test groups.
+
+Complete Blood Count
+
+Common CBC parameters include the RBC count, hemoglobin concentration, hematocrit, and indices that describe RBC size and hemoglobin content. The RBC count reflects the number of erythrocytes per unit volume of blood, with normal ranges of 4.7 to 6.1 million cells/µL in men and 4.2 to 5.4 million cells/µL in women. Hemoglobin indicates the blood’s oxygen-carrying capacity, normally 130 to 180 g/L in men and 120 to 160 g/L in women.
+
+Hematocrit, representing the proportion of whole blood occupied by packed RBCs, ranges from 45% to 62% in men and 37% to 48% in women. Mean corpuscular volume (MCV) measures RBC size, typically 80 to 100 fL, while mean corpuscular hemoglobin (MCH) quantifies hemoglobin content per cell, 27 to 31 pg. Mean corpuscular hemoglobin concentration (MCHC), reflecting average hemoglobin concentration within RBCs, ranges from 32% to 36%. Reticulocytes, immature erythrocytes in circulation, normally comprise approximately 1% of the total RBC count.
+
+The white blood cell (WBC) count quantifies the number of leukocytes per unit volume of blood, with a normal reference range of approximately 4.3 to 11.0 × 10^9/L. The WBC differential provides the relative and absolute counts of specific leukocyte types, aiding in the assessment of immune status and detection of infections or hematologic disorders. The normal ranges for each cell type are as follows:
+
+Neutrophils: 1.8 to 7.8 × 10³/mm³
+Lymphocytes: 0.7 to 4.5 × 10³/mm³
+Monocytes: 0.1 to 1.0 × 10³/mm³
+Eosinophils: 0 to 0.4 × 10³/mm³
+Basophils: 0 to 0.2 × 10³/mm³
+
+The platelet count quantifies the number of platelets per unit volume of blood, with a normal range of 150 to 400 × 10³/µL. Thrombocytopenia, characterized by a low platelet count, may be primary, occurring in isolation without an identifiable underlying cause, or secondary, developing alongside conditions such as HIV, hepatitis C virus, systemic lupus erythematosus, or chronic lymphocytic leukemia. Drug-induced thrombocytopenia can also arise from the use of agents like aspirin, ethanol, and nonsteroidal anti-inflammatory drugs.
+
+A peripheral smear examines the size, shape, color, count, and composition of blood cells, including the presence of inclusions, compared with normal morphology. This test is typically performed when abnormalities are detected on a CBC or clinical suspicion exists for hematologic disorders such as anemia, leukemia, or platelet abnormalities.
+
+Modalities for Evaluating Hemostasis
+
+Prothrombin time, reported alongside laboratory control with a normal range of 11 to 24 seconds, assesses the extrinsic coagulation pathway, specifically factor VII, as well as the common pathway. Prolongation occurs with vitamin K or factor VII deficiency and with therapy using vitamin K antagonists, such as warfarin.
+
+The international normalized ratio (INR) has a normal range of 0.9 to 1.2. This parameter standardizes prothrombin time results and is used to monitor warfarin therapy and evaluate hepatic function.
+
+Activated partial thromboplastin time (aPTT), measured against a normal control with a reference range of 22 to 35 seconds, evaluates the activity of the intrinsic and common pathways, including factors VIII, IX, XI, and XII. This test is also employed to monitor heparin therapy and is prolonged in hemophilia A (factor VIII deficiency) and B (factor IX deficiency).
+
+Additional laboratory assessments include measurement of fibrinogen, D-dimers, specific factor assays such as factor VIII, lupus anticoagulant detection, evaluation for thrombophilias, including activated protein C resistance, and von Willebrand disease testing encompassing von Willebrand factor antigen, Ristocetin cofactor activity, and factor VIII.
+
+Diagnostic Tests in Diabetes Mellitus
+
+Diagnosis and monitoring of diabetes mellitus rely on quantitative laboratory assessments of blood glucose and long-term glycemic control. Fasting blood glucose (FBG) measures circulating glucose after an overnight fast, with a normal value of less than 100 mg/dL. Random blood glucose (RBG), obtained irrespective of the last meal, is considered normal below 140 mg/dL.
+
+Glycosylated hemoglobin, or HbA1c, reflects average blood glucose levels over the preceding 2 to 3 months, with a normal value below 5.7%. The 2-hour 75-gram oral glucose tolerance test (OGTT) evaluates the body’s ability to regulate glucose following a standardized glucose load, with a normal postload value below 140 mg/dL. These tests collectively provide essential information for diagnosing diabetes mellitus, guiding therapeutic interventions, and monitoring glycemic control to reduce the risk of acute and chronic complications.
+
+Laboratory Investigations in Hepatobiliary Disease
+
+The following laboratory tests are commonly ordered to evaluate liver function and detect hepatocellular injury. Normal reference ranges are provided for each analyte, as follows:
+
+Serum albumin: 3.5 to 5.0 g/dL
+Serum bilirubin (total): 0.1 to 1.0 mg/dL
+Serum bilirubin (direct): 0 to 0.3 mg/dL
+Alanine aminotransferase (ALT): 7 to 56 U/L
+Aspartate aminotransferase (AST): 10 to 40 U/L
+Alkaline phosphatase (ALP): 30 to 120 U/L
+γ-glutamyl transferase (GGT): 9 to 48 U/L
+Total protein: 60 to 80 g/L
+Lactate dehydrogenase: 140 to 280 U/L
+
+Reference values may vary slightly between laboratories and according to patient factors such as age and sex. Deviations from the normal measurements require correlation with clinical findings, comorbidities, and laboratory-specific standards.
+
+Go to:
+Testing Procedures
+
+Accurate laboratory testing depends on systematic control of all phases—preanalytical, analytical, and postanalytical—of the testing process. Effective quality control measures throughout the testing workflow are critical to achieving consistent and reproducible outcomes.
+
+The preanalytical phase involves proper preparation of materials, sterilization and disinfection of equipment, and strict adherence to aseptic techniques to maintain specimen integrity and prevent contamination. The analytical phase encompasses the selection and application of appropriate testing methodologies, including titration, electrophoresis, chromatography, molecular techniques, and optical or physical methods, to generate precise and reliable results. The postanalytical phase focuses on verification, interpretation, documentation, and communication of results to support meaningful clinical decision-making. Together, these phases ensure precision, reliability, and reproducibility throughout the entire testing cycle.
+
+Sterilization and Disinfection
+
+Microbiological and biochemical testing requires the use of sterile culture media, containers, and instruments free from all contaminating microorganisms. Sterilization denotes the complete elimination of all forms of microbial life, including bacteria, spores, fungi, and viruses, whether pathogenic or nonpathogenic. This procedure is applied to culture media, reagents, containers, and laboratory equipment to maintain contamination-free conditions.[21]
+
+Several methods achieve sterilization, including heat, radiation, filtration, and chemical disinfection. Heat sterilization may be performed using dry or moist heat, with the autoclave being the most commonly employed apparatus. During autoclaving, items are exposed to pressurized steam at 121 °C, which denatures proteins and destroys spores and vegetative cells. This method effectively sterilizes culture media, surgical instruments, and laboratory linen. Autoclave efficiency is verified using chemical indicators, such as the Browne tube or Bowie-Dick tape, and biological indicators, including spores of Bacillus stearothermophilus.[22]
+
+Filtration is another sterilization method employed for heat-sensitive materials, such as antisera, toxins, or enzyme solutions. Filtration techniques are classified as surface filtration, in which particles are retained on the filter surface, and depth filtration, in which particles are trapped within the filter matrix. Common materials include membrane filters, sintered glass, asbestos pads, and ceramic filters.[23]
+
+Disinfection, distinct from sterilization, refers to the destruction of most vegetative microorganisms but does not necessarily eliminate spores. Disinfectants act by disrupting proteins, lipids, or nucleic acids within microbial cells. Antiseptics are mild disinfectants suitable for application on living tissues (eg, alcohol, povidone-iodine, spirit), whereas disinfectants are more concentrated and corrosive, intended for use on inanimate objects (eg, phenol, Lysol, chlorine, formaldehyde, mercuric chloride).[24] Proper application of sterilization and disinfection procedures is essential to ensure the validity, reliability, and safety of all subsequent laboratory analyses.
+
+Basic Analytical Techniques
+
+Techniques for chemical analysis are employed to generate reliable data on the composition and concentration of substances in biological fluids and tissues. Each method provides different types of information, allowing clinicians to evaluate physiological states, monitor disease progression, and guide therapeutic decisions.
+
+Titration
+
+Titration is a fundamental quantitative analytical method for determining the concentration of an acid or base in a solution through a neutralization reaction, typically using an indicator to identify the endpoint. In clinical laboratory testing, titration is employed to measure acid and base levels in body fluids, such as gastric juice or urine, providing diagnostic information on acid-base balance.[25]
+
+Electrophoresis
+
+Electrophoresis separates charged molecules based on their mobility in an electric field, with positively charged ions migrating toward the cathode and negatively charged ions toward the anode. This technique is extensively applied for protein fractionation, hemoglobin variant detection, and lipoprotein or isoenzyme analysis. Electrophoresis yields both qualitative and quantitative data essential for diagnosing and monitoring disorders such as multiple myeloma, hemoglobinopathies, and dyslipidemias.[26]
+
+Chromatography
+
+Chromatography separates components of a mixture according to their differential movement through stationary and mobile phases. Common methods include column, thin-layer, and liquid chromatography, as well as high-performance liquid chromatography. These techniques are widely used to identify and quantify drugs, metabolites, toxic compounds, amino acids, hormones, and carbohydrates, providing high specificity and serving a critical role in clinical and toxicological testing.[27]
+
+Molecular Techniques
+
+Molecular biology encompasses the amplification of minute quantities of genetic material, including DNA and RNA, followed by detection using techniques such as electrophoresis, enzyme-linked immunosorbent assay (ELISA), and chemiluminescence. Common amplification methods include polymerase chain reaction (PCR), ligase chain reaction (LCR), nucleic acid-based amplification (NASBA), and strand displacement assays (SDA).
+
+PCR has extensive clinical applications, including the detection of infectious agents such as M. tuberculosis, hepatitis B and C viruses, Epstein-Barr virus, and HIV. PCR is also applied in the diagnosis of genetic disorders, including thalassemia, inborn errors of metabolism, insulin gene mutations, cystic fibrosis, and muscular dystrophies, as well as in antenatal screening, oncogene identification, forensic investigations, and tissue typing.[28]
+
+Optical and Physical Methods of Analysis
+
+Various optical and physical methods are used to detect, quantify, and characterize substances in clinical specimens. Different techniques offer complementary advantages in sensitivity, specificity, and applicability, enabling accurate assessment across multiple analytes and sample types.
+
+Spectrophotometry
+
+Spectrophotometry is a fundamental and widely applied optical method in the laboratory. The technique measures light absorbance by a colored or color-producing solution at a specific wavelength, based on the principle that absorbance is directly proportional to analyte concentration, enabling precise quantitative determination.[29] Spectrophotometric methods are routinely applied to assess substances such as glucose, urea, creatinine, and bilirubin, as well as enzyme activity. Ultraviolet (180–400 nm) and visible (400–700 nm) spectrophotometry accommodate a wide range of biological specimens, including serum, plasma, and urine.[30]
+
+Atomic absorption spectrometry
+
+Atomic absorption spectrometry (AAS) measures light absorption by free atoms in the gaseous state. The technique demonstrates high specificity and sensitivity for trace and ultratrace metal analysis, including calcium, magnesium, zinc, copper, and lead. Each element absorbs light at characteristic wavelengths, enabling precise quantification.[31] Two principal techniques exist: flame AAS, which atomizes samples in a flame for higher analyte concentrations, and graphite furnace AAS, which increases sensitivity for low-concentration samples by electrically vaporizing the sample in a graphite tube. AAS remains a cornerstone for trace metal analysis in clinical and toxicological laboratories.[32]
+
+Fluorometry
+
+Fluorometry, or fluorescence spectroscopy, measures light emitted by a substance following excitation at a specific wavelength. Emitted fluorescence is directly proportional to analyte concentration, allowing highly sensitive quantification, often up to a thousand times more sensitive than spectrophotometry. Applications include hormone assays, enzyme kinetics, and therapeutic drug monitoring. Specificity is enhanced by selecting excitation and emission wavelengths unique to the fluorescent compound or complex generated during the reaction.[33]
+
+Chemiluminescence
+
+Chemiluminescence relies on light emission generated by a chemical reaction rather than excitation from an external light source. Light intensity correlates directly with analyte or reaction product concentration. This method is extensively applied in immunoassays, including assays for cardiac troponins and hormones like thyroid-stimulating hormone, due to its high sensitivity, broad dynamic range, and minimal background interference. Modern automated analyzers incorporate chemiluminescent detection systems, enabling high-throughput testing with excellent precision.[34][35]
+
+Nephelometry and turbidimetry
+
+Nephelometry and turbidimetry assess light scattering caused by particles suspended in liquid samples, such as proteins or immune complexes. Turbidimetry quantifies the decrease in transmitted light intensity as light passes through the sample, whereas nephelometry measures light scattered at a defined angle relative to the incident beam. Nephelometry offers greater sensitivity and is preferred for quantitative determination of plasma proteins, including C-reactive protein, immunoglobulins, and complement components. Both methods are widely employed in immunological and protein assays where particle formation forms part of the analytical reaction.[36]
+
+Refractometry
+
+Refractometry measures the refractive index of a solution, which varies with solute concentration. This rapid and straightforward technique is used in clinical laboratories to determine urine specific gravity and estimate total plasma protein concentration. The method is based on Snell’s law, describing the bending of light as it passes between media of differing refractive indices. Despite having lower sensitivity than other optical methods, refractometry provides valuable, rapid screening data in routine urinalysis and plasma studies.[37]
+
+Polarimetry
+
+Polarimetry quantifies the rotation of plane-polarized light by optically active (chiral) compounds. Rotation magnitude depends on sample concentration, optical path length, and the compound’s specific rotation. The method is particularly effective for quantitative analysis of carbohydrates, such as glucose, and for assessing the optical purity of enantiomeric substances. In clinical chemistry, polarimetry holds historical importance in glucose analysis and remains a teaching tool for understanding optical activity in biochemical compounds.[38]
+
+Go to:
+Interfering Factors
+
+Before ordering any laboratory test, clinicians must follow a logical, clinically sound approach to ensure that testing is appropriate, meaningful, and beneficial to patient care. Tests should be relevant to the diagnostic hypothesis, directly addressing the patient’s clinical problem. Timing and necessity require consideration of whether changes in the patient’s condition justify performing or repeating the test, with repeat testing reserved for situations likely to yield new or useful information. The potential impact on management must be evaluated, including confirmation of diagnosis, guidance of therapy, or monitoring of treatment response.
+
+Safety considerations encompass risks such as invasiveness, blood volume requirements, or exposure to contrast agents or radiation. The consequences of omission should also be assessed, recognizing the potential for delayed diagnosis, missed treatment opportunities, or deterioration of the patient’s condition. Careful attention to these factors ensures that laboratory testing supports accurate diagnosis, effective treatment, patient safety, and efficient use of healthcare resources.[39]
+
+Go to:
+Results, Reporting, and Critical Findings
+
+Approach to Complete Blood Count Interpretation
+
+Understanding hematopoiesis is essential to interpreting a CBC accurately. Hemopoiesis encompasses the formation of mature blood cells from immature precursors and involves a series of distinctively recognizable stages. Production of RBCs, WBCs, platelets, and lymphocytes is termed "erythropoiesis," "granulopoiesis," "thrombopoiesis," and "lymphopoiesis," respectively. A dynamic balance exists between cell production and destruction, with each cell type maintaining a normal range in circulating blood.[40]
+
+A reduction in all cell lines is termed "pancytopenia." This condition can arise from viral infections, malignancies, bone marrow disorders, autoimmune diseases, drug-induced effects, and exposure to chemotherapy or radiotherapy.[41]
+
+Concurrent decreases in RBCs and platelets suggest a consumptive or destructive process in the peripheral blood. Microangiopathic hemolytic anemias, including thrombotic microangiopathies such as thrombotic thrombocytopenic purpura and hemolytic uremic syndrome, comprise a key group of disorders producing this pattern.[42][43] Isolated abnormalities in a single cell line direct evaluation toward that lineage. Reduced RBCs indicate anemia, prompting assessment for causes such as blood loss, hemolysis, or impaired production. A marked elevation in WBCs with immature forms raises suspicion for leukemia or a leukemoid reaction. Involvement of multiple cell lines points toward bone marrow disorders, including aplastic anemia or myelodysplastic syndrome.[44]
+
+Anemias
+
+Anemia is defined as a reduction in hemoglobin concentration or total circulating red cell mass below the reference interval for an individual’s age and sex. Common clinical manifestations include fatigue, weakness, shortness of breath, palpitations, dizziness, headache, and decreased exercise tolerance.[45] Initial diagnostic evaluation for suspected anemia typically includes a CBC with differential, reticulocyte count, and peripheral blood smear.
+
+Morphologically, anemias are classified into 3 major types. Microcytic hypochromic anemia is characterized by smaller-than-normal RBCs with reduced hemoglobin content, as seen in iron deficiency anemia, thalassemia, sideroblastic anemia, and anemia of chronic disease. Macrocytic anemia involves larger-than-normal RBCs, with hemoglobin concentration that may be normal or reduced, occurring in vitamin B12 deficiency, folate deficiency, exposure to certain drugs, alcoholism, liver disease, and hypothyroidism. Normocytic normochromic anemia features RBCs of normal size but reduced hemoglobin concentration, as observed in acute blood loss, leukemias, bone marrow infiltration, chronic renal failure, and chronic infections.
+
+Leukemias
+
+Leukemia is a hematological malignancy characterized by uncontrolled proliferation, abnormal maturation, and accumulation of immature or intermediate blood cells. Classification into acute and chronic forms depends on the rate of disease progression and the maturation stage of malignant cells in the blood and bone marrow.[46]
+
+Acute myeloid leukemia (AML) is a rapidly progressive malignancy in which myeloid cells fail to differentiate beyond the blast stage. Peripheral blood films typically reveal circulating blasts with Auer rods, representing azurophilic granules.[47] Chronic myeloid leukemia (CML) involves increased proliferation of the granulocytic lineage without loss of differentiation capacity. Peripheral blood films show a leukoerythroblastic picture with predominance of immature red cells and granulocytes. Detection of the BCR-ABL fusion gene confirms the diagnosis in over 90% of cases.
+
+Acute lymphoblastic leukemia (ALL) arises from the proliferation of early lymphoid precursor cells, which replace normal progenitor cells in the bone marrow. Leukemic lymphoblasts lack distinctive morphological features, making immunophenotyping essential for diagnosis. Cytogenetic analysis demonstrates the Philadelphia chromosome in approximately 25% of adult cases.[48] Chronic lymphocytic leukemia (CLL) is a clonal malignancy of mature B cells. CBC reveals a B-lymphocyte population exceeding 5 × 10/L, while peripheral blood films show small mature lymphocytes and numerous smudge cells.[49]
+
+Diagnostic Approach to Coagulation Abnormalities
+
+Suspected coagulation disorder cases warrant a carefully planned diagnostic strategy. A thorough history and physical examination are critical, as they help distinguish between vascular defects, platelet disorders, and deficiencies or dysfunctions of coagulation factors. Clinical findings may also indicate whether the disorder is hereditary or acquired, guiding the selection of appropriate laboratory tests. Initial screening generally includes platelet count, prothrombin time, and activated partial thromboplastin time. The results of these preliminary investigations direct further diagnostic testing.[50]
+
+Laboratory-Based Approach to Suspected Diabetes Mellitus
+
+Diabetes mellitus is a metabolic disorder marked by hyperglycemia and associated disturbances in carbohydrate, protein, and fat metabolism, arising from defects in insulin secretion, insulin action, or both. Common clinical manifestations include polyuria, polydipsia, polyphagia, unintentional weight loss, blurred vision, and increased susceptibility to infections.[51] Diabetes mellitus is broadly classified into 2 major types: type 1 diabetes mellitus, which may be immune-mediated or idiopathic, and type 2 diabetes mellitus, which is primarily associated with insulin resistance and relative insulin deficiency, often linked to obesity, sedentary lifestyle, and genetic predisposition.
+
+Any one of the following is diagnostic:
+
+FBG of at least 126 mg/dL, or
+2-hour OGTT greater than or equal to 200 mg/dL, or
+RBG no less than 200 mg/dL along with classic symptoms of diabetes mellitus, or
+HbA1c above or equal to 6.5%
+
+Patients with FBG levels between 100 and 125 mg/dL are classified as having impaired fasting glucose. These patients should undergo a 2-hour 75 g OGTT to confirm or exclude diabetes mellitus.[52]
+
+Analysis and Interpretation of Liver Function Markers
+
+Increased prothrombin time, international normalized ratio, and serum direct bilirubin, as well as disproportionate elevation of ALT or AST and reduced serum albumin, collectively point to hepatocellular dysfunction. ALT is more specific for hepatocellular injury, whereas AST is present in multiple tissues, including skeletal and cardiac muscle. An AST-to-ALT ratio greater than 2:1 suggests alcoholic liver disease.[53]
+
+Serum transaminase levels exceeding 1,000 U/L generally indicate acute hepatocellular injury, with common causes including acute viral hepatitis, drug- or toxin-induced liver injury, autoimmune hepatitis, and ischemic hepatitis.[54]
+
+Isolated elevation of ALP warrants exclusion of bone disease through ALP isoenzyme fractionation or measurement of bone-specific ALP. A disproportionate increase in ALP and GGT suggests cholestatic liver disease, including cholelithiasis, cholangiocarcinoma, or primary sclerosing cholangitis.[55]
+
+Laboratory Assessment of Kidney Function
+
+The interpretation of renal function tests requires assessment of markers reflecting glomerular filtration, tubular function, and overall kidney integrity. Serum creatinine is the most commonly used indicator of renal function, though it is influenced by factors such as muscle mass, age, and hydration status. An elevation in serum creatinine typically signifies a reduction in glomerular filtration rate (GFR), which may result from acute kidney injury or chronic kidney disease.[56]
+
+Blood urea nitrogen also reflects renal function but is less specific, as it is affected by protein intake, liver function, and hydration status. A blood urea nitrogen-to-creatinine ratio greater than 20:1 suggests a prerenal cause, such as dehydration or reduced renal perfusion. Estimated GFR (eGFR), calculated using creatinine-based equations, provides a more accurate assessment of renal function over time and is useful for staging chronic kidney disease.[57]
+
+Urinalysis and measurements of urine albumin or protein excretion offer additional insights. Proteinuria or albuminuria indicates glomerular injury, while abnormalities in urine osmolality or electrolyte handling reflect tubular dysfunction. Therefore, accurate interpretation of renal function tests requires correlation of biochemical results with clinical findings to distinguish prerenal, renal, and postrenal causes of kidney impairment.[58]
+
+Integrating Electrolyte Results with Clinical Context
+
+Accurate interpretation of electrolyte results requires integrating serum concentrations with the patient’s clinical status, fluid balance, acid-base state, and renal function. Sodium primarily reflects water balance rather than total body sodium. Therefore, hyponatremia and hypernatremia must be interpreted in the context of volume status—hypovolemic, euvolemic, or hypervolemic—as each pattern indicates different underlying mechanisms, including dehydration, syndrome of inappropriate antidiuretic hormone secretion (SIADH), or heart failure.[59]
+
+Potassium levels should be evaluated alongside renal function, medications, and acid-base balance. Hyperkalemia is commonly associated with renal impairment, hemolysis, or potassium-retaining drugs, whereas hypokalemia may result from gastrointestinal losses, diuretics, or metabolic alkalosis.[60] Chloride typically moves inversely with bicarbonate and plays a critical role in acid-base interpretation. Hypochloremia may suggest metabolic alkalosis, while hyperchloremia commonly accompanies metabolic acidosis.[61]
+
+Bicarbonate or total carbon dioxide provides insight into acid-base disturbances, with low levels indicating metabolic acidosis and elevated levels reflecting metabolic alkalosis or compensation for respiratory acidosis. Generally, electrolyte interpretation requires correlating laboratory data with clinical context, renal physiology, and acid-base balance, rather than relying solely on absolute values, to identify the underlying cause and guide management.[62]
+
+Go to:
+Clinical Significance
+
+Laboratory tests provide clinical value when they support the timely detection, diagnosis, and monitoring of disease. Testing without a clear clinical justification or interpretation in the appropriate clinical context carries risk. Unnecessary or excessive testing may lead to repeated phlebotomies that cause phlebitis, pain, or bruising, and may also delay essential diagnostic procedures. Inappropriate test utilization wastes patient and laboratory personnel time, increases healthcare costs, and creates diagnostic confusion or anxiety due to false-positive results. Optimal test use requires sound clinical evaluation, appropriate test selection, and periodic reassessment of the necessity and frequency of laboratory monitoring.
+
+The “Choosing Wisely” campaign of the American Board of Internal Medicine promotes the selection of clinically valuable tests and encourages clinicians and patients to use laboratory resources judiciously. Laboratory testing accounts for less than 5% of healthcare spending yet influences approximately 70% of major decisions regarding admission, treatment, and discharge. Studies based on clinical guideline recommendations show that 25% to 30% of repeat testing is unnecessary. Among medical specialties, family medicine practitioners order the highest volume of laboratory tests, followed by internal medicine providers.[63][64][65]
+
+Go to:
+Quality Control and Lab Safety
+
+Maintaining analytical accuracy demands robust quality control measures. Two key quality control approaches are employed, detailed below.
+
+Internal Quality Control
+
+Internal quality control consists of daily checks performed by laboratory staff to confirm that all procedures and equipment consistently deliver accurate and precise results. The process minimizes analytical variability and protects the quality of all reported values. The methods involved are explained below.
+
+Levy-Jennings charts
+
+Levy-Jennings charts assess both accuracy and precision. Serial daily control measurements are used to calculate the mean and standard deviation (SD), after which results are plotted on graph paper with horizontal lines representing the mean, ±1 SD, ±2 SD, and ±3 SD. Normal and abnormal control values are charted and monitored daily using Westgard rules.
+
+5-Cycle quality control charts
+
+Five-cycle charts facilitate daily value recording by running each control 5 consecutive times, generating a broad distribution of results. Horizontal lines are drawn at the mean and ±2 SD from the standard reference. The control is introduced randomly during daily runs, and the mean for that day is calculated and plotted. A consistent rise or fall on one side of the mean indicates an upward or downward trend.
+
+Moving 2 standard deviation charts
+
+Moving 2 SD charts contain 4 columns, with the leftmost column used to record each day’s deviation from the assigned control mean. For each control run, the mean value for that day is calculated, and the difference from the assigned mean is entered into the corresponding slot. At week’s end, the values are summed and divided by 2 to generate the moving 2 SD value. Weekly 2 SD values should not differ markedly from the assigned 2 SD value for the control.
+
+Youden plots
+
+These plots compare results from 2 controls. One control is placed on the x-axis and the other on the y-axis. Zero lines connect the axis intersection points and the ±2 SD limits. Approximately 95% of results are expected to fall within the 2 SD squares adjacent to the 0 lines.
+
+Results on a patient’s sample
+
+A specific patient sample from the previous day is selected and analyzed to assess between-run precision. A mean is calculated from results within a defined range and should remain relatively stable. The values may be displayed graphically. This method is affected by laboratory errors, as well as nonanalytical issues such as sampling and transportation problems.
+
+Cumulative sum charts
+
+Cumulative sum (CUSUM) charts are applied to daily means or control values. Each day’s SD value is added to or subtracted from the previous cumulative value, producing a cumulative sum chart instead of plotting daily means. A straight line indicates stable accuracy.
+
+External Quality Control
+
+External quality control evaluates laboratory performance by comparing results across multiple laboratories. Standardized samples are distributed to participating laboratories, and the results are analyzed critically and statistically. This approach allows comparison of different methodologies, identifies interlaboratory variability, and supports the establishment of recommended standard procedures.
+
+Laboratory Safety Practices
+
+Laboratory safety requires strict adherence to standardized procedures to prevent accidents and contamination. Hands should be thoroughly washed before and after all laboratory activities. Personal protective equipment, including gloves, masks, goggles, and gowns, must be worn when handling reagents and testing materials. Eating, drinking, and smoking are strictly prohibited on laboratory premises, and pipetting by mouth is never permitted.
+
+Work areas should remain clear of sharps, glassware, and chemicals. All laboratory equipment and chemicals must be stored according to manufacturer instructions, with containers clearly labeled in bold lettering and labels checked before use. Hazardous areas should be marked with warning signs. Operators must acquire appropriate training and proficiency before using unfamiliar equipment or techniques, and caution must be exercised when transferring or mixing chemicals.
+
+Go to:
+Enhancing Healthcare Team Outcomes
+
+Basic medical science educators serve a foundational role in developing the clinical reasoning skills of future healthcare professionals. The responsibilities of these mentors extend beyond theoretical instruction to include fostering critical thinking, emphasizing the prioritization of patient history and physical examination, and reinforcing that laboratory investigations function as diagnostic aids rather than substitutes for clinical judgment.
+
+Early exposure to principles of high-value, cost-conscious care during medical training promotes appropriate test utilization. Literature, including studies by Janssens et al, identifies education and awareness as primary strategies for reducing unnecessary laboratory testing. Despite these insights, traditional teaching hospitals face challenges, such as rapid trainee rotations and limited continuity in long-term educational programs, resulting in persistent gaps in rational test ordering.
+
+Maximizing laboratory utilization requires structured protocols grounded in clinical reasoning, ensuring that each test ordered has a documented rationale directly linked to patient management. Historically, laboratory demand increased in parallel with population growth and expanding healthcare systems. Evidence indicates that robust primary care networks and empowered frontline clinicians can mitigate unnecessary emergency visits, reduce hospital admissions, and limit defensive medical practices, thereby decreasing avoidable laboratory investigations.
+
+Optimizing laboratory test utilization is an interprofessional responsibility. Physicians, advanced practitioners, nurses, laboratory scientists, pharmacists, and quality management personnel must collaborate to ensure patient-centered care. Clinicians apply clinical judgment and evidence-based guidelines before ordering tests. Laboratory professionals maintain analytical accuracy, advise on test selection, and communicate limitations and preanalytical requirements.[66]
+
+Pharmacists review medications that may affect test results or necessitate therapeutic drug monitoring. Nursing staff ensure proper specimen collection, documentation, and patient preparation, all of which directly influence test validity. Effective communication among all team members supports coordinated care, prevents redundant testing, reduces diagnostic delays, and enhances patient safety.
+
+Through shared accountability, transparency in decision-making, and interprofessional education, healthcare teams can improve outcomes, reduce costs, and strengthen patient trust by ensuring that laboratory testing is purposeful, timely, and clinically meaningful.[67][68]
+
+Go to:
+Review Questions
+Access free multiple choice questions on this topic.
+Comment on this article.
+Go to:
+References
+1.
+Naugler C. A perspective on laboratory utilization management from Canada. Clin Chim Acta. 2014 Jan 01;427:142-4. [PubMed]
+2.
+Thomas RE, Vaska M, Naugler C, Turin TC. Interventions at the laboratory level to reduce laboratory test ordering by family physicians: Systematic review. Clin Biochem. 2015 Dec;48(18):1358-65. [PubMed]
+3.
+Sales MM, Taniguchi LU, Fonseca LA, Ferreira-Junior M, Aguiar FJ, Sumita NM, Lichtenstein A, Duarte AJ. Laboratory Tests Ordering Pattern by Medical Residents From a Brazilian University Hospital. Am J Clin Pathol. 2016 Dec;146(6):694-700. [PubMed]
+4.
+Vidyarthi AR, Hamill T, Green AL, Rosenbluth G, Baron RB. Changing resident test ordering behavior: a multilevel intervention to decrease laboratory utilization at an academic medical center. Am J Med Qual. 2015 Jan-Feb;30(1):81-7. [PubMed]
+5.
+Nybo M, Cadamuro J, Cornes MP, Gómez Rioja R, Grankvist K. Sample transportation - an overview. Diagnosis (Berl). 2019 Mar 26;6(1):39-43. [PubMed]
+6.
+Doern GV, Carroll KC, Diekema DJ, Garey KW, Rupp ME, Weinstein MP, Sexton DJ. Practical Guidance for Clinical Microbiology Laboratories: A Comprehensive Update on the Problem of Blood Culture Contamination and a Discussion of Methods for Addressing the Problem. Clin Microbiol Rev. 2019 Dec 18;33(1) [PMC free article] [PubMed]
+7.
+Dsa OC, Kadni TS, N S. From cold chain to ambient temperature: transport of viral specimens- a review. Ann Med. 2023;55(2):2257711. [PMC free article] [PubMed]
+8.
+Ali M, Han S, Gunst CJ, Lim S, Luinstra K, Smieja M. Throat and nasal swabs for molecular detection of respiratory viruses in acute pharyngitis. Virol J. 2015 Oct 29;12:178. [PMC free article] [PubMed]
+9.
+Caulfield AJ, Wengenack NL. Diagnosis of active tuberculosis disease: From microscopy to molecular techniques. J Clin Tuberc Other Mycobact Dis. 2016 Aug;4:33-43. [PMC free article] [PubMed]
+10.
+Jones J, Reinke SN, Ali A, Palmer DJ, Christophersen CT. Fecal sample collection methods and time of day impact microbiome composition and short chain fatty acid concentrations. Sci Rep. 2021 Jul 07;11(1):13964. [PMC free article] [PubMed]
+11.
+Thomas V, Clark J, Doré J. Fecal microbiota analysis: an overview of sample collection methods and sequencing strategies. Future Microbiol. 2015;10(9):1485-504. [PubMed]
+12.
+Tarazona Carrillo K, Nam SL, de la Mata AP, de Bruin OM, Doukhanine E, Harynuk J. Optimization of fecal sample homogenization for untargeted metabolomics. Metabolomics. 2023 Aug 11;19(8):74. [PubMed]
+13.
+Llor C, Moragas A, Aguilar-Sánchez M, García-Sangenís A, Monfà R, Morros R. Best methods for urine sample collection for diagnostic accuracy in women with urinary tract infection symptoms: a systematic review. Fam Pract. 2023 Feb 09;40(1):176-182. [PubMed]
+14.
+Queremel Milani DA, Jialal I. StatPearls [Internet]. StatPearls Publishing; Treasure Island (FL): May 1, 2023. Urinalysis. [PubMed]
+15.
+Becker GJ, Garigali G, Fogazzi GB. Advances in Urine Microscopy. Am J Kidney Dis. 2016 Jun;67(6):954-64. [PubMed]
+16.
+Foudraine DE, Bauer MP, Russcher A, Kusters E, Cobbaert CM, van der Beek MT, Stalenhoef JE. Use of Automated Urine Microscopy Analysis in Clinical Diagnosis of Urinary Tract Infection: Defining an Optimal Diagnostic Score in an Academic Medical Center Population. J Clin Microbiol. 2018 Jun;56(6) [PMC free article] [PubMed]
+17.
+Milevoj Kopcinovic L, Culej J, Jokic A, Bozovic M, Kocijan I. Laboratory testing of extravascular body fluids: National recommendations on behalf of the Croatian Society of Medical Biochemistry and Laboratory Medicine. Part I - Serous fluids. Biochem Med (Zagreb). 2020 Feb 15;30(1):010502. [PMC free article] [PubMed]
+18.
+Kapila SN, Boaz K, Natarajan S. The post-analytical phase of histopathology practice: Storage, retention and use of human tissue specimens. Int J Appl Basic Med Res. 2016 Jan-Mar;6(1):3-7. [PMC free article] [PubMed]
+19.
+Jane LA, Wray AA. StatPearls [Internet]. StatPearls Publishing; Treasure Island (FL): Jul 24, 2023. Lumbar Puncture. [PubMed]
+20.
+Awulachew E, Diriba K, Awoke N. Bacterial Isolates from CSF Samples and Their Antimicrobial Resistance Patterns Among Children Under Five Suspected to Have Meningitis in Dilla University Referral Hospital. Infect Drug Resist. 2020;13:4193-4202. [PMC free article] [PubMed]
+21.
+Rutala WA, Weber DJ. Disinfection and Sterilization in Health Care Facilities: An Overview and Current Issues. Infect Dis Clin North Am. 2016 Sep;30(3):609-37. [PMC free article] [PubMed]
+22.
+Lagos-Palomino L, Rueda-Torres L, Sanchez-Holguin G, Soncco-Llulluy F, Rosales-Rimache J. Performance evaluation of the sterilization process with Bowie & Dick test and biological indicator in the quality control of a blood bank in Peru. Medicine (Baltimore). 2023 Nov 10;102(45):e35293. [PMC free article] [PubMed]
+23.
+Akers MJ. Sterile Filtration. Int J Pharm Compd. 2024 Mar-Apr;28(2):120-127. [PubMed]
+24.
+McDonnell G, Russell AD. Antiseptics and disinfectants: activity, action, and resistance. Clin Microbiol Rev. 1999 Jan;12(1):147-79. [PMC free article] [PubMed]
+25.
+Quade BN, Parker MD, Occhipinti R. The therapeutic importance of acid-base balance. Biochem Pharmacol. 2021 Jan;183:114278. [PMC free article] [PubMed]
+26.
+Sonagra AD, Zubair M, Dholariya SJ. StatPearls [Internet]. StatPearls Publishing; Treasure Island (FL): Jul 14, 2025. Electrophoresis. [PubMed]
+27.
+Coskun O. Separation techniques: Chromatography. North Clin Istanb. 2016;3(2):156-160. [PMC free article] [PubMed]
+28.
+Khehra N, Padda IS, Zubair M. StatPearls [Internet]. StatPearls Publishing; Treasure Island (FL): Jul 7, 2025. Polymerase Chain Reaction (PCR) [PubMed]
+29.
+Mayerhöfer TG, Popp J. Beer's Law - Why Absorbance Depends (Almost) Linearly on Concentration. Chemphyschem. 2019 Feb 18;20(4):511-515. [PubMed]
+30.
+Gruensfelder HDR, Shofu F, Michie MS, Berezin MY, Shmuylovich L, O'Brien CM. Characterization of Biological Absorption Spectra Spanning the Visible to the Short-Wave Infrared. J Vis Exp. 2025 Jan 10;(215) [PMC free article] [PubMed]
+31.
+Krüger D, Matshwele JTP, Mukhtar MD, Baecker D. Insights into the Versatility of Using Atomic Absorption Spectrometry in Antibacterial Research. Molecules. 2024 Jun 30;29(13) [PMC free article] [PubMed]
+32.
+Mulya Harahap RI, Kurniati I, Suraya N, Rostini T, Ropii B, Bethasari M. Comparative Analysis of Serum Magnesium Ion Levels Using Three Measurement Methods: Spectrophotometry, Atomic Absorption Spectrophotometry, and Inductively Coupled Plasma With Optical Emission Spectrophotometry. Int J Anal Chem. 2025;2025:8853568. [PMC free article] [PubMed]
+33.
+Fang X, Zheng Y, Duan Y, Liu Y, Zhong W. Recent Advances in Design of Fluorescence-Based Assays for High-Throughput Screening. Anal Chem. 2019 Jan 02;91(1):482-504. [PMC free article] [PubMed]
+34.
+Rodríguez-Orozco AR, Ruiz-Reyes H, Medina-Serriteño N. Recent applications of chemiluminescence assays in clinical immunology. Mini Rev Med Chem. 2010 Dec;10(14):1393-400. [PubMed]
+35.
+Fan A, Cao Z, Li H, Kai M, Lu J. Chemiluminescence platforms in immunoassay and DNA analyses. Anal Sci. 2009 May;25(5):587-97. [PubMed]
+36.
+Correia LC, Lima JC, Gerstenblith G, Magalhães LP, Moreira A, Barbosa O, Dumet J, Passos LC, D'Oliveira Júnior A, Esteves JP. Correlation between turbidimetric and nephelometric methods of measuring C-reactive protein in patients with unstable angina or non-ST elevation acute myocardial infarction. Arq Bras Cardiol. 2003 Aug;81(2):133-6, 129-32. [PubMed]
+37.
+Wyness SP, Hunsaker JJH, Snow TM, Genzen JR. Evaluation and analytical validation of a handheld digital refractometer for urine specific gravity measurement. Pract Lab Med. 2016 Aug 01;5:65-74. [PMC free article] [PubMed]
+38.
+Kvittingen L, Sjursnes BJ. Demonstrating Basic Properties and Application of Polarimetry Using a Self-Constructed Polarimeter. J Chem Educ. 2020 Aug 11;97(8):2196-2202. [PMC free article] [PubMed]
+39.
+Houben PH, Winkens RA, van der Weijden T, Vossen RC, Naus AJ, Grol RP. Reasons for ordering laboratory tests and relationship with frequency of abnormal results. Scand J Prim Health Care. 2010 Mar;28(1):18-23. [PMC free article] [PubMed]
+40.
+Tefferi A, Hanson CA, Inwards DJ. How to interpret and pursue an abnormal complete blood cell count in adults. Mayo Clin Proc. 2005 Jul;80(7):923-36. [PMC free article] [PubMed]
+41.
+Chiravuri S, De Jesus O. StatPearls [Internet]. StatPearls Publishing; Treasure Island (FL): Aug 23, 2023. Pancytopenia. [PubMed]
+42.
+Kater AP, van der Lelie J, Levi M. [Thrombotic microangiopathy: thrombocytopenia and hemolytic anemia]. Ned Tijdschr Geneeskd. 2002 Dec 07;146(49):2343-7. [PubMed]
+43.
+Rout P, Daley SF. StatPearls [Internet]. StatPearls Publishing; Treasure Island (FL): Jun 8, 2026. Hemolytic Uremic Syndrome. [PubMed]
+44.
+Regalla DKR, Killeen RB. StatPearls [Internet]. StatPearls Publishing; Treasure Island (FL): Jul 5, 2026. Anemia. [PubMed]
+45.
+Freeman AM, Zubair M. StatPearls [Internet]. StatPearls Publishing; Treasure Island (FL): Feb 17, 2025. Anemia Screening. [PubMed]
+46.
+Chennamadhavuni A, Iyengar V, Mukkamalla SKR, Shimanovsky A. StatPearls [Internet]. StatPearls Publishing; Treasure Island (FL): Jan 17, 2023. Leukemia. [PubMed]
+47.
+Vakiti A, Reynolds SB, Mewawalla P. StatPearls [Internet]. StatPearls Publishing; Treasure Island (FL): Apr 27, 2024. Acute Myeloid Leukemia. [PubMed]
+48.
+Sin CF, Man PM. Early T-Cell Precursor Acute Lymphoblastic Leukemia: Diagnosis, Updates in Molecular Pathogenesis, Management, and Novel Therapies. Front Oncol. 2021;11:750789. [PMC free article] [PubMed]
+49.
+Strati P, Shanafelt TD. Monoclonal B-cell lymphocytosis and early-stage chronic lymphocytic leukemia: diagnosis, natural history, and risk stratification. Blood. 2015 Jul 23;126(4):454-62. [PMC free article] [PubMed]
+50.
+Bashawri LA, Ahmed MA. The approach to a patient with a bleeding disorder: for the primary care physician. J Family Community Med. 2007 May;14(2):53-8. [PMC free article] [PubMed]
+51.
+Khamis AM. Pathophysiology, Diagnostic Criteria, and Approaches to Type 2 Diabetes Remission. Cureus. 2023 Jan;15(1):e33908. [PMC free article] [PubMed]
+52.
+Zubair M, Launico MV. StatPearls [Internet]. StatPearls Publishing; Treasure Island (FL): Sep 15, 2025. Glucose Tolerance Test. [PubMed]
+53.
+Kalas MA, Chavez L, Leon M, Taweesedt PT, Surani S. Abnormal liver enzymes: A review for clinicians. World J Hepatol. 2021 Nov 27;13(11):1688-1698. [PMC free article] [PubMed]
+54.
+Galvin Z, McDonough A, Ryan J, Stewart S. Blood alanine aminotransferase levels >1,000 IU/l - causes and outcomes. Clin Med (Lond). 2015 Jun;15(3):244-7. [PMC free article] [PubMed]
+55.
+Siddique A, Kowdley KV. Approach to a patient with elevated serum alkaline phosphatase. Clin Liver Dis. 2012 May;16(2):199-229. [PMC free article] [PubMed]
+56.
+Gowda S, Desai PB, Kulkarni SS, Hull VV, Math AA, Vernekar SN. Markers of renal function tests. N Am J Med Sci. 2010 Apr;2(4):170-3. [PMC free article] [PubMed]
+57.
+Uchino S, Bellomo R, Goldsmith D. The meaning of the blood urea nitrogen/creatinine ratio in acute kidney injury. Clin Kidney J. 2012 Apr;5(2):187-191. [PMC free article] [PubMed]
+58.
+Levey AS, Becker C, Inker LA. Glomerular filtration rate and albuminuria for detection and staging of acute and chronic kidney disease in adults: a systematic review. JAMA. 2015 Feb 24;313(8):837-46. [PMC free article] [PubMed]
+59.
+Uemura O. Detection of haematuria and proteinuria reflects injury to significantly different glomerular surface areas: a quantitative hypothesis. Clin Kidney J. 2025 Aug;18(8):sfaf245. [PMC free article] [PubMed]
+60.
+Asirvatham JR, Moses V, Bjornson L. Errors in potassium measurement: a laboratory perspective for the clinician. N Am J Med Sci. 2013 Apr;5(4):255-9. [PMC free article] [PubMed]
+61.
+Sagar N, Lohiya S. A Comprehensive Review of Chloride Management in Critically Ill Patients. Cureus. 2024 Mar;16(3):e55625. [PMC free article] [PubMed]
+62.
+DiBartola SP. Interpretation of metabolic acid base disturbances using the routine serum biochemical profile. J Feline Med Surg. 2001 Dec;3(4):189-91. [PMC free article] [PubMed]
+63.
+Huang Y, Don-Wauchope AC, Grey VL, Mansour M, Brill H, Armstrong D. Improving serological test ordering patterns for the diagnosis of celiac disease through clinical laboratory audit of practice. Clin Biochem. 2012 Apr;45(6):455-9. [PubMed]
+64.
+Shalev V, Chodick G, Heymann AD. Format change of a laboratory test order form affects physician behavior. Int J Med Inform. 2009 Oct;78(10):639-44. [PubMed]
+65.
+Janssens PM. Managing the demand for laboratory testing: options and opportunities. Clin Chim Acta. 2010 Nov 11;411(21-22):1596-602. [PubMed]
+66.
+Naugler C. Laboratory test use and primary care physician supply. Can Fam Physician. 2013 May;59(5):e240-5. [PMC free article] [PubMed]
+67.
+Kravet SJ, Shore AD, Miller R, Green GB, Kolodner K, Wright SM. Health care utilization and the proportion of primary care physicians. Am J Med. 2008 Feb;121(2):142-8. [PubMed]
+68.
+Laine C. High-value testing begins with a few simple questions. Ann Intern Med. 2012 Jan 17;156(2):162-3. [PubMed]
+
+Disclosure: Muhammad Zubair declares no relevant financial relationships with ineligible companies.
+
+Disclosure: Husam El Sharu declares no relevant financial relationships with ineligible companies.
+
+Disclosure: Marjorie V Launico declares no relevant financial relationships with ineligible companies.
+
+Copyright © 2025, StatPearls Publishing LLC.
+
+This book is distributed under the terms of the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0) (http://creativecommons.org/licenses/by-nc-nd/4.0/), which permits others to distribute the work, provided that the article is not altered or used commercially. You are not required to obtain permission to distribute this article, provided that you credit the author and journal.
+
+Bookshelf ID: NBK570615PMID: 34033377

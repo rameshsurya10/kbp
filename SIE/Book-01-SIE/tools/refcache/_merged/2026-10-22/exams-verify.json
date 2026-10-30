@@ -1,0 +1,18 @@
+[
+ {
+  "file": "finra_investor_bonds.txt",
+  "title": "FINRA Investor Insights: Bonds (investment products page; Inflation Risk, TIPS)",
+  "url": "https://www.finra.org/investors/investing/investment-products/bonds",
+  "fetched": "2026-10-22",
+  "licence": "(c) FINRA; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 6388
+ },
+ {
+  "file": "finra_rule_11140.txt",
+  "title": "FINRA Rule 11140, Transactions in Securities Ex-Dividend, Ex-Rights or Ex-Warrants",
+  "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/11140",
+  "fetched": "2026-10-22",
+  "licence": "(c) FINRA; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 487
+ }
+]

@@ -1,0 +1,258 @@
+[
+ {
+  "file": "treasurydirect_bills.txt",
+  "title": "TreasuryDirect, Treasury Bills",
+  "url": "https://www.treasurydirect.gov/marketable-securities/treasury-bills/",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 247
+ },
+ {
+  "file": "treasurydirect_notes.txt",
+  "title": "TreasuryDirect, Treasury Notes",
+  "url": "https://www.treasurydirect.gov/marketable-securities/treasury-notes/",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 188
+ },
+ {
+  "file": "treasurydirect_bonds.txt",
+  "title": "TreasuryDirect, Treasury Bonds",
+  "url": "https://www.treasurydirect.gov/marketable-securities/treasury-bonds/",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 207
+ },
+ {
+  "file": "treasurydirect_tips.txt",
+  "title": "TreasuryDirect, Treasury Inflation-Protected Securities (TIPS)",
+  "url": "https://www.treasurydirect.gov/marketable-securities/tips/",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 446
+ },
+ {
+  "file": "treasurydirect_strips.txt",
+  "title": "TreasuryDirect, STRIPS",
+  "url": "https://www.treasurydirect.gov/marketable-securities/strips/",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 586
+ },
+ {
+  "file": "treasurydirect_how_auctions_work.txt",
+  "title": "TreasuryDirect, How Auctions Work",
+  "url": "https://www.treasurydirect.gov/auctions/how-auctions-work/",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 814
+ },
+ {
+  "file": "treasurydirect_understanding_pricing.txt",
+  "title": "TreasuryDirect, Understanding Pricing and Interest Rates",
+  "url": "https://www.treasurydirect.gov/marketable-securities/understanding-pricing/",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 939
+ },
+ {
+  "file": "fed_commercial_paper_about.txt",
+  "title": "Federal Reserve Board, About Commercial Paper",
+  "url": "https://www.federalreserve.gov/releases/cp/about.htm",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1529
+ },
+ {
+  "file": "nyfed_repo_reverse_repo.txt",
+  "title": "Federal Reserve Bank of New York, Repo and Reverse Repo Agreements",
+  "url": "https://www.newyorkfed.org/markets/domestic-market-operations/monetary-policy-implementation/repo-reverse-repo-agreements",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 566
+ },
+ {
+  "file": "richmondfed_imm_ch10_bankers_acceptances.txt",
+  "title": "Federal Reserve Bank of Richmond, Instruments of the Money Market, Ch. 10 Bankers Acceptances (1998; content updated 1993)",
+  "url": "https://www.richmondfed.org/-/media/richmondfedorg/publications/research/special_reports/instruments_of_the_money_market/pdf/chapter_10.pdf",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 4379
+ },
+ {
+  "file": "richmondfed_imm_ch01_money_market.txt",
+  "title": "Federal Reserve Bank of Richmond, Instruments of the Money Market, Ch. 1 The Money Market (1998; content updated 1993)",
+  "url": "https://www.richmondfed.org/-/media/richmondfedorg/publications/research/special_reports/instruments_of_the_money_market/pdf/chapter_01.pdf",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 2192
+ },
+ {
+  "file": "richmondfed_imm_ch04_large_cds.txt",
+  "title": "Federal Reserve Bank of Richmond, Instruments of the Money Market, Ch. 4 Large Negotiable CDs (1998; content updated 1993)",
+  "url": "https://www.richmondfed.org/-/media/richmondfedorg/publications/research/special_reports/instruments_of_the_money_market/pdf/chapter_04.pdf",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 5438
+ },
+ {
+  "file": "investor_gov_glossary_accrued_interest.txt",
+  "title": "Investor.gov glossary, Accrued Interest",
+  "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/accrued-interest",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 17
+ },
+ {
+  "file": "investor_gov_glossary_basis_point.txt",
+  "title": "Investor.gov glossary, Basis Point",
+  "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/basis-point",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 22
+ },
+ {
+  "file": "investor_gov_glossary_treasury_securities.txt",
+  "title": "Investor.gov glossary, Treasury Securities",
+  "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/treasury-securities",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 72
+ },
+ {
+  "file": "investor_gov_glossary_coupon.txt",
+  "title": "Investor.gov glossary, Coupon",
+  "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/coupon",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 25
+ },
+ {
+  "file": "investor_gov_glossary_current_yield.txt",
+  "title": "Investor.gov glossary, Current Yield",
+  "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/current-yield",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 50
+ },
+ {
+  "file": "investor_gov_glossary_discount.txt",
+  "title": "Investor.gov glossary, Discount",
+  "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/discount",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 62
+ },
+ {
+  "file": "investor_gov_glossary_premium.txt",
+  "title": "Investor.gov glossary, Premium",
+  "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/premium",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 59
+ },
+ {
+  "file": "investor_gov_glossary_zero_coupon_bond.txt",
+  "title": "Investor.gov glossary, Zero Coupon Bond",
+  "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/zero-coupon-bond",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 239
+ },
+ {
+  "file": "investor_gov_glossary_credit_rating_agencies.txt",
+  "title": "Investor.gov glossary, Credit Rating Agencies",
+  "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/credit-rating-agencies",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 31
+ },
+ {
+  "file": "investor_gov_glossary_investment_grade_bond.txt",
+  "title": "Investor.gov glossary, Investment-grade Bond",
+  "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/investment-grade-bond-or-high-grade-bond",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 55
+ },
+ {
+  "file": "investor_gov_glossary_high_yield_bond.txt",
+  "title": "Investor.gov glossary, High-yield Bond",
+  "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/high-yield-bond-or-junk-bond",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 69
+ },
+ {
+  "file": "investor_gov_glossary_certificate_deposit.txt",
+  "title": "Investor.gov glossary, Certificate of Deposit",
+  "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/certificate-deposit",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 97
+ },
+ {
+  "file": "investor_gov_glossary_callable_cds.txt",
+  "title": "Investor.gov glossary, Callable CDs",
+  "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/callable-cds",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 48
+ },
+ {
+  "file": "investor_gov_glossary_money_markets.txt",
+  "title": "Investor.gov glossary, Money Markets",
+  "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/money-markets",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 13
+ },
+ {
+  "file": "investor_gov_glossary_debentures.txt",
+  "title": "Investor.gov glossary, Debentures",
+  "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/debentures",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 16
+ },
+ {
+  "file": "investor_gov_glossary_yield.txt",
+  "title": "Investor.gov glossary, Yield",
+  "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/yield",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 25
+ },
+ {
+  "file": "investor_gov_glossary_discount_note.txt",
+  "title": "Investor.gov glossary, Discount Note",
+  "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/discount-note",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 53
+ },
+ {
+  "file": "investor_gov_glossary_floating_rate_bond.txt",
+  "title": "Investor.gov glossary, Floating-rate Bond",
+  "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/floating-rate-bond-or-variable-or-adjustable-rate",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 36
+ },
+ {
+  "file": "ecfr_17cfr229_1101.txt",
+  "title": "17 CFR 229.1101 (Regulation AB definitions)",
+  "url": "https://www.ecfr.gov/api/renderer/v1/content/enhanced/current/title-17?part=229&section=229.1101",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 2645
+ },
+ {
+  "file": "sec_edgar_mbs_etf_485bpos.txt",
+  "title": "Fund registration statement, mortgage-backed securities ETF (SEC EDGAR 485BPOS, 2026)",
+  "url": "https://www.sec.gov/Archives/edgar/data/1804196/000119312526022743/d72467d485bpos.htm",
+  "fetched": "2026-10-22",
+  "licence": "issuer filing on SEC EDGAR; fact-check of a feature definition only, paraphrase, never copied; issuer not named in print",
+  "words": 181844
+ }
+]

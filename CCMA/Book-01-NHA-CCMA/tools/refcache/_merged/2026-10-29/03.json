@@ -1,0 +1,186 @@
+[
+ {
+  "file": "nci_glossary_pharmacology.txt",
+  "title": "NCI Dictionary of Cancer Terms, pharmacology and drug-class definitions (glossary API)",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1315
+ },
+ {
+  "file": "psnet_med_admin_errors.txt",
+  "title": "AHRQ PSNet Primer, Medication Administration Errors",
+  "url": "https://psnet.ahrq.gov/primer/medication-administration-errors",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 2847
+ },
+ {
+  "file": "medlineplus_grief.txt",
+  "title": "MedlinePlus Medical Encyclopedia, Grief",
+  "url": "https://medlineplus.gov/ency/article/001530.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 752
+ },
+ {
+  "file": "medlineplus_vitamins.txt",
+  "title": "MedlinePlus Medical Encyclopedia, Vitamins",
+  "url": "https://medlineplus.gov/ency/article/002399.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1723
+ },
+ {
+  "file": "nimh_ptsd_pub.txt",
+  "title": "NIMH, Post-Traumatic Stress Disorder (publication)",
+  "url": "https://www.nimh.nih.gov/health/publications/post-traumatic-stress-disorder-ptsd",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 2052
+ },
+ {
+  "file": "nimh_adhd_pub.txt",
+  "title": "NIMH, ADHD in Children and Teens: What You Need to Know",
+  "url": "https://www.nimh.nih.gov/health/publications/attention-deficit-hyperactivity-disorder-in-children-and-teens-what-you-need-to-know",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 2691
+ },
+ {
+  "file": "nimh_gad_pub.txt",
+  "title": "NIMH, Generalized Anxiety Disorder: When Worry Gets Out of Control",
+  "url": "https://www.nimh.nih.gov/health/publications/generalized-anxiety-disorder-gad",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1912
+ },
+ {
+  "file": "nimh_depression_pub.txt",
+  "title": "NIMH, Depression (publication)",
+  "url": "https://www.nimh.nih.gov/health/publications/depression",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 2559
+ },
+ {
+  "file": "nimh_bipolar.txt",
+  "title": "NIMH, Bipolar Disorder (health topic)",
+  "url": "https://www.nimh.nih.gov/health/topics/bipolar-disorder",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 623
+ },
+ {
+  "file": "nimh_eating_disorders_pub.txt",
+  "title": "NIMH, Eating Disorders: About More Than Food",
+  "url": "https://www.nimh.nih.gov/health/publications/eating-disorders",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1408
+ },
+ {
+  "file": "niddk_diabetes_diet.txt",
+  "title": "NIDDK, Diabetes Diet, Eating, and Physical Activity",
+  "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/diet-eating-physical-activity",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 3031
+ },
+ {
+  "file": "niddk_ckd_eating.txt",
+  "title": "NIDDK, Eating Right for Chronic Kidney Disease",
+  "url": "https://www.niddk.nih.gov/health-information/kidney-disease/chronic-kidney-disease-ckd/eating-nutrition",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 2934
+ },
+ {
+  "file": "odphp_sdoh.txt",
+  "title": "ODPHP Healthy People 2030, Social Determinants of Health",
+  "url": "https://odphp.health.gov/healthypeople/priority-areas/social-determinants-health",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 483
+ },
+ {
+  "file": "ecfr_21cfr101_9.txt",
+  "title": "eCFR 21 CFR 101.9, Nutrition labeling of food",
+  "url": "https://www.ecfr.gov/current/title-21/section-101.9",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 19957
+ },
+ {
+  "file": "ecfr_21cfr1301_75.txt",
+  "title": "eCFR 21 CFR 1301.75, Physical security controls for practitioners",
+  "url": "https://www.ecfr.gov/current/title-21/section-1301.75",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 220
+ },
+ {
+  "file": "nist_metric_to_us.txt",
+  "title": "NIST Office of Weights and Measures, Approximate Conversions from Metric to U.S. Customary Measures",
+  "url": "https://www.nist.gov/pml/owm/approximate-conversions-metric-us-customary-measures",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 564
+ },
+ {
+  "file": "nist_us_to_metric.txt",
+  "title": "NIST Office of Weights and Measures, Approximate Conversions from U.S. Customary Measures to Metric",
+  "url": "https://www.nist.gov/pml/owm/approximate-conversions-us-customary-measures-metric",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 584
+ },
+ {
+  "file": "nist_metric_prefixes.txt",
+  "title": "NIST Office of Weights and Measures, Metric (SI) Prefixes",
+  "url": "https://www.nist.gov/pml/owm/metric-si-prefixes",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1238
+ },
+ {
+  "file": "dailymed_about.txt",
+  "title": "NLM DailyMed, About DailyMed",
+  "url": "https://dailymed.nlm.nih.gov/dailymed/about-dailymed.cfm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 319
+ },
+ {
+  "file": "fda_nutrition_facts_label.txt",
+  "title": "FDA, How to Understand and Use the Nutrition Facts Label (WebFetch excerpts)",
+  "url": "https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 253
+ },
+ {
+  "file": "medlineplus_adolescent_dev.txt",
+  "title": "MedlinePlus Medical Encyclopedia, Adolescent development",
+  "url": "https://medlineplus.gov/ency/article/002003.htm",
+  "fetched": "2026-10-29",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1704
+ },
+ {
+  "file": "medlineplus_school_age_dev.txt",
+  "title": "MedlinePlus Medical Encyclopedia, School-age children development",
+  "url": "https://medlineplus.gov/ency/article/002017.htm",
+  "fetched": "2026-10-29",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1253
+ },
+ {
+  "file": "medlineplus_toddler_dev.txt",
+  "title": "MedlinePlus Medical Encyclopedia, Developmental milestones record - 18 months",
+  "url": "https://medlineplus.gov/ency/article/002011.htm",
+  "fetched": "2026-10-29",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 493
+ }
+]

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Figure F4: the six links of the chain of infection, with a way to break each link. Original illustration by the author (CCMA Book 1, figures/build_svgs.py). -->
+<!-- Source: cdc_chain_of_infection.txt l.10-20, l.134-140 (sme/figures.md rows 17-23). -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 468 192" width="468pt" height="192pt" font-family="'Liberation Sans', Arial, Helvetica, sans-serif">
+<title>Figure F4: the six links of the chain of infection, with a way to break each link.</title>
+<defs><pattern id="hatch" patternUnits="userSpaceOnUse" width="5" height="5"><rect width="5" height="5" fill="#ffffff"/><path d="M0,5 L5,0 M-1,1 L1,-1 M4,6 L6,4" stroke="#4d4d4d" stroke-width="0.9"/></pattern><pattern id="hatchlight" patternUnits="userSpaceOnUse" width="6" height="6"><rect width="6" height="6" fill="#ffffff"/><path d="M0,0 L6,6 M-1,5 L1,7 M5,-1 L7,1" stroke="#8c8c8c" stroke-width="0.7"/></pattern><pattern id="cross" patternUnits="userSpaceOnUse" width="5" height="5"><rect width="5" height="5" fill="#ffffff"/><path d="M0,0 L5,5 M5,0 L0,5" stroke="#4d4d4d" stroke-width="0.7"/></pattern><pattern id="hlines" patternUnits="userSpaceOnUse" width="8" height="4"><rect width="8" height="4" fill="#ffffff"/><path d="M0,2 L8,2" stroke="#8c8c8c" stroke-width="0.8"/></pattern><pattern id="dots" patternUnits="userSpaceOnUse" width="6" height="6"><rect width="6" height="6" fill="#ffffff"/><circle cx="1.5" cy="1.5" r="0.8" fill="#8c8c8c"/><circle cx="4.5" cy="4.5" r="0.8" fill="#8c8c8c"/></pattern></defs>
+<rect x="0" y="0" width="468" height="192" fill="#ffffff"/>
+<rect x="4" y="6" width="140" height="74" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="1"/>
+<rect x="4" y="6" width="140" height="15" rx="0" fill="#d9d9d9" stroke="#1a1a1a" stroke-width="1"/>
+<text x="74" y="17" font-size="9" text-anchor="middle" fill="#1a1a1a" font-weight="bold">1. Infectious agent</text>
+<text x="9" y="32" font-size="8" text-anchor="start" fill="#1a1a1a">The pathogen.</text>
+<line x1="9" y1="37" x2="139" y2="37" stroke="#8c8c8c" stroke-width="0.4" stroke-dasharray="2 2"/>
+<text x="9" y="46" font-size="8" text-anchor="start" fill="#1a1a1a" font-style="italic">Break it: Treat the infection (for</text>
+<text x="9" y="56" font-size="8" text-anchor="start" fill="#1a1a1a" font-style="italic">example, antibiotics).</text>
+<rect x="164" y="6" width="140" height="74" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="1"/>
+<rect x="164" y="6" width="140" height="15" rx="0" fill="#d9d9d9" stroke="#1a1a1a" stroke-width="1"/>
+<text x="234" y="17" font-size="9" text-anchor="middle" fill="#1a1a1a" font-weight="bold">2. Reservoir</text>
+<text x="169" y="32" font-size="8" text-anchor="start" fill="#1a1a1a">Where the agent lives and</text>
+<text x="169" y="42" font-size="8" text-anchor="start" fill="#1a1a1a">multiplies: people, animals,</text>
+<text x="169" y="52" font-size="8" text-anchor="start" fill="#1a1a1a">environment.</text>
+<line x1="169" y1="57" x2="299" y2="57" stroke="#8c8c8c" stroke-width="0.4" stroke-dasharray="2 2"/>
+<text x="169" y="66" font-size="8" text-anchor="start" fill="#1a1a1a" font-style="italic">Break it: Treat infected carriers;</text>
+<text x="169" y="76" font-size="8" text-anchor="start" fill="#1a1a1a" font-style="italic">decontaminate or cover the source.</text>
+<rect x="324" y="6" width="140" height="74" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="1"/>
+<rect x="324" y="6" width="140" height="15" rx="0" fill="#d9d9d9" stroke="#1a1a1a" stroke-width="1"/>
+<text x="394" y="17" font-size="9" text-anchor="middle" fill="#1a1a1a" font-weight="bold">3. Portal of exit</text>
+<text x="329" y="32" font-size="8" text-anchor="start" fill="#1a1a1a">The path by which the agent leaves</text>
+<text x="329" y="42" font-size="8" text-anchor="start" fill="#1a1a1a">its host.</text>
+<line x1="329" y1="47" x2="459" y2="47" stroke="#8c8c8c" stroke-width="0.4" stroke-dasharray="2 2"/>
+<text x="329" y="56" font-size="8" text-anchor="start" fill="#1a1a1a" font-style="italic">Break it: Mask and gloves protect</text>
+<text x="329" y="66" font-size="8" text-anchor="start" fill="#1a1a1a" font-style="italic">others from the wearer, too.</text>
+<rect x="324" y="116" width="140" height="74" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="1"/>
+<rect x="324" y="116" width="140" height="15" rx="0" fill="#d9d9d9" stroke="#1a1a1a" stroke-width="1"/>
+<text x="394" y="127" font-size="9" text-anchor="middle" fill="#1a1a1a" font-weight="bold">4. Mode of transmission</text>
+<text x="329" y="142" font-size="8" text-anchor="start" fill="#1a1a1a">Direct (contact, droplet) or indirect</text>
+<text x="329" y="152" font-size="8" text-anchor="start" fill="#1a1a1a">(airborne, vehicle, vector).</text>
+<line x1="329" y1="157" x2="459" y2="157" stroke="#8c8c8c" stroke-width="0.4" stroke-dasharray="2 2"/>
+<text x="329" y="166" font-size="8" text-anchor="start" fill="#1a1a1a" font-style="italic">Break it: Isolation, hand washing,</text>
+<text x="329" y="176" font-size="8" text-anchor="start" fill="#1a1a1a" font-style="italic">cleaning the vehicle, air filtering.</text>
+<rect x="164" y="116" width="140" height="74" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="1"/>
+<rect x="164" y="116" width="140" height="15" rx="0" fill="#d9d9d9" stroke="#1a1a1a" stroke-width="1"/>
+<text x="234" y="127" font-size="9" text-anchor="middle" fill="#1a1a1a" font-weight="bold">5. Portal of entry</text>
+<text x="169" y="142" font-size="8" text-anchor="start" fill="#1a1a1a">How the agent enters the new host.</text>
+<line x1="169" y1="147" x2="299" y2="147" stroke="#8c8c8c" stroke-width="0.4" stroke-dasharray="2 2"/>
+<text x="169" y="156" font-size="8" text-anchor="start" fill="#1a1a1a" font-style="italic">Break it: Barriers such as gloves,</text>
+<text x="169" y="166" font-size="8" text-anchor="start" fill="#1a1a1a" font-style="italic">masks and long sleeves.</text>
+<rect x="4" y="116" width="140" height="74" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="1"/>
+<rect x="4" y="116" width="140" height="15" rx="0" fill="#d9d9d9" stroke="#1a1a1a" stroke-width="1"/>
+<text x="74" y="127" font-size="9" text-anchor="middle" fill="#1a1a1a" font-weight="bold">6. Susceptible host</text>
+<text x="9" y="142" font-size="8" text-anchor="start" fill="#1a1a1a">A person who can become infected.</text>
+<line x1="9" y1="147" x2="139" y2="147" stroke="#8c8c8c" stroke-width="0.4" stroke-dasharray="2 2"/>
+<text x="9" y="156" font-size="8" text-anchor="start" fill="#1a1a1a" font-style="italic">Break it: Vaccination.</text>
+<line x1="146" y1="43" x2="156.5" y2="43" stroke="#1a1a1a" stroke-width="1.6"/>
+<polygon points="162,43 156.5,45.48 156.5,40.52" fill="#1a1a1a" stroke="none" stroke-width="0.8" stroke-linejoin="round"/>
+<line x1="306" y1="43" x2="316.5" y2="43" stroke="#1a1a1a" stroke-width="1.6"/>
+<polygon points="322,43 316.5,45.48 316.5,40.52" fill="#1a1a1a" stroke="none" stroke-width="0.8" stroke-linejoin="round"/>
+<line x1="322" y1="153" x2="311.5" y2="153" stroke="#1a1a1a" stroke-width="1.6"/>
+<polygon points="306,153 311.5,150.53 311.5,155.47" fill="#1a1a1a" stroke="none" stroke-width="0.8" stroke-linejoin="round"/>
+<line x1="162" y1="153" x2="151.5" y2="153" stroke="#1a1a1a" stroke-width="1.6"/>
+<polygon points="146,153 151.5,150.53 151.5,155.47" fill="#1a1a1a" stroke="none" stroke-width="0.8" stroke-linejoin="round"/>
+<line x1="394" y1="82" x2="394" y2="108.5" stroke="#1a1a1a" stroke-width="1.6"/>
+<polygon points="394,114 391.52,108.5 396.48,108.5" fill="#1a1a1a" stroke="none" stroke-width="0.8" stroke-linejoin="round"/>
+<line x1="74" y1="114" x2="74" y2="87.5" stroke="#1a1a1a" stroke-width="1.6"/>
+<polygon points="74,82 76.47,87.5 71.53,87.5" fill="#1a1a1a" stroke="none" stroke-width="0.8" stroke-linejoin="round"/>
+<text x="234" y="101" font-size="9.5" text-anchor="middle" fill="#1a1a1a" font-weight="bold">Break any one link and the chain is broken.</text>
+</svg>

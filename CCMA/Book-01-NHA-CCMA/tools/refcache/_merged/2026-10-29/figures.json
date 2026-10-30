@@ -1,0 +1,38 @@
+[
+ {
+  "file": "cdc_pinkbook_ch6_vaccine_administration.txt",
+  "title": "CDC, Epidemiology and Prevention of Vaccine-Preventable Diseases (Pink Book), Chapter 6: Vaccine Administration (page dated Apr. 8, 2024)",
+  "url": "https://www.cdc.gov/pinkbook/hcp/table-of-contents/chapter-6-vaccine-administration.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 7977,
+  "note": "cdc.gov refuses scripted fetches (403); page text saved from a browser session (accordions expanded). Used by F2, F3."
+ },
+ {
+  "file": "cdc_mantoux_tst_poster.txt",
+  "title": "CDC/DTBE, Mantoux Tuberculin Skin Test poster (CDC Stacks 22018)",
+  "url": "https://stacks.cdc.gov/view/cdc/22018/cdc_22018_DS1.pdf",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 821,
+  "note": "PDF fetched inside a browser session (scripted fetch 403), text by pdftotext. Intradermal angle for F2; also covers high-risk row 14 (read at 48-72 h)."
+ },
+ {
+  "file": "statpearls_electrocardiogram.txt",
+  "title": "Sattar Y, Chhabra L. Electrocardiogram. StatPearls (NCBI Bookshelf NBK549803)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK549803/",
+  "fetched": "2026-10-28",
+  "licence": "(c) authors (NCBI Bookshelf / PMC); fact-check and paraphrase only, never copied",
+  "words": 7557,
+  "note": "NCBI serves a reCAPTCHA to scripted fetches; text saved from a browser session. Used by F8, F9."
+ },
+ {
+  "file": "openrn_advanced_skills_ch7_ecg.txt",
+  "title": "Open RN, Nursing Advanced Skills, Chapter 7 Interpret Basic ECG (NCBI Bookshelf NBK594493, CC BY 4.0)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK594493/",
+  "fetched": "2026-10-28",
+  "licence": "(c) Chippewa Valley Technical College, CC BY 4.0 (NCBI Bookshelf); fact-check and paraphrase only, never copied",
+  "words": 14841,
+  "note": "Text saved from a browser session. Cross-check for F8 (12-lead chest positions) and F9 (interval ranges)."
+ }
+]

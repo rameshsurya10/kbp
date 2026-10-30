@@ -1,0 +1,12 @@
+front-art-BP.jpg — concept A (series curve style, duotone)
+Source:       Pexels photo 7108338, "A Medical Practitioner Monitoring the Blood Pressure of the Patient"
+Page:         https://www.pexels.com/photo/a-medical-practitioner-monitoring-the-blood-pressure-of-the-patient-7108338/
+File URL:     https://images.pexels.com/photos/7108338/pexels-photo-7108338.jpeg (original, 3654 x 5473 px)
+Photographer: Pavel Danilyuk (https://www.pexels.com/@pavel-danilyuk/)
+License:      Pexels License (https://www.pexels.com/license/): free for commercial use,
+              modification allowed, attribution not required. Real photograph (not AI).
+Fetched:      2026-10-29
+Checks (full-size zoom, 2026-10-29): the aneroid gauge in the LOWER half carries a
+  readable maker brand ("microlife") -> ONLY the top 42% of the frame (cuff, bulb, hands;
+  no face) may be used; cover_concepts.py crops to y < 0.42*H. The cuff's small printed
+  artery symbol has no text. Crop/scale/duotone only; text composited live.

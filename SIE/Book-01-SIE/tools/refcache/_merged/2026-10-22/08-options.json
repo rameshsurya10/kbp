@@ -1,0 +1,18 @@
+[
+ {
+  "file": "finra_rule_2360.txt",
+  "title": "FINRA Rule 2360, Options (definitions; ODD delivery (b)(11); account approval (b)(16))",
+  "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2360",
+  "fetched": "2026-10-22",
+  "licence": "(c) FINRA; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 14607
+ },
+ {
+  "file": "ecfr_17cfr240_9b_1.txt",
+  "title": "SEC Rule 9b-1, Options disclosure document (17 CFR 240.9b-1)",
+  "url": "https://www.ecfr.gov/current/title-17/section-240.9b-1",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1012
+ }
+]

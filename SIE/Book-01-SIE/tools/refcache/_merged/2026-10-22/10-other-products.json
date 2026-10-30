@@ -1,0 +1,114 @@
+[
+ {
+  "file": "investor_gov_reits.txt",
+  "title": "Investor.gov, Real Estate Investment Trusts (REITs)",
+  "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/real-estate-investment-trusts-reits",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 886
+ },
+ {
+  "file": "investor_gov_hedge_funds.txt",
+  "title": "Investor.gov, Hedge Funds",
+  "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/private-investment-funds/hedge-funds",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 771
+ },
+ {
+  "file": "sec_ib_hedge_funds.txt",
+  "title": "SEC Investor Bulletin, Hedge Funds (PDF)",
+  "url": "https://www.sec.gov/investor/alerts/ib_hedgefunds.pdf",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 2556
+ },
+ {
+  "file": "sec_staff_hedge_funds_2003.txt",
+  "title": "SEC Staff Report, Implications of the Growth of Hedge Funds (September 2003)",
+  "url": "https://www.sec.gov/news/studies/hedgefunds0903.pdf",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 56309
+ },
+ {
+  "file": "investor_gov_private_equity.txt",
+  "title": "Investor.gov, Private Equity Funds",
+  "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/private-investment-funds/private-equity",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 872
+ },
+ {
+  "file": "investor_gov_etfs.txt",
+  "title": "Investor.gov, Exchange-Traded Funds (ETFs)",
+  "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/mutual-funds-and-exchange-traded-2",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1487
+ },
+ {
+  "file": "investor_gov_etf_bulletin.txt",
+  "title": "Investor.gov, Updated Investor Bulletin: Exchange-Traded Funds (ETFs) (Feb. 23, 2023)",
+  "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-24",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1897
+ },
+ {
+  "file": "investor_gov_leveraged_inverse_etfs.txt",
+  "title": "Investor.gov, Updated Investor Bulletin: Leveraged and Inverse ETFs",
+  "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-alerts/sec-finra",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1998
+ },
+ {
+  "file": "investor_gov_etps_glossary.txt",
+  "title": "Investor.gov glossary, Exchange-Traded Products (ETPs)",
+  "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/exchange-traded-products-etps",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 248
+ },
+ {
+  "file": "msrb_rule_d_12.txt",
+  "title": "MSRB Rule D-12, Municipal Fund Security (with interpretive guidance)",
+  "url": "https://www.msrb.org/Rules-and-Interpretations/MSRB-Rules/Definitional/Rule-D-12",
+  "fetched": "2026-10-22",
+  "licence": "(c) MSRB; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 2211
+ },
+ {
+  "file": "msrb_rule_g_45.txt",
+  "title": "MSRB Rule G-45, Reporting of Information on Municipal Fund Securities",
+  "url": "https://www.msrb.org/Rules-and-Interpretations/MSRB-Rules/General/Rule-G-45",
+  "fetched": "2026-10-22",
+  "licence": "(c) MSRB; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 1142
+ },
+ {
+  "file": "usc_26_857.txt",
+  "title": "26 U.S.C. 857, Taxation of real estate investment trusts (2023 ed., govinfo)",
+  "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title26/html/USCODE-2023-title26-subtitleA-chap1-subchapM-partII-sec857.htm",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 13613
+ },
+ {
+  "file": "irs_pub_970.txt",
+  "title": "IRS Publication 970 (2025), Tax Benefits for Education",
+  "url": "https://www.irs.gov/publications/p970",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 58590
+ },
+ {
+  "file": "finra_notice_05_18.txt",
+  "title": "NASD Notice to Members 05-18, Private Placements of Tenants-in-Common Interests",
+  "url": "https://www.finra.org/rules-guidance/notices/05-18",
+  "fetched": "2026-10-22",
+  "licence": "(c) FINRA; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 4086
+ }
+]

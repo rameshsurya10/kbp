@@ -291,7 +291,12 @@
       "WebFetch(domain:codes.iccsafe.org)",
       "Bash(grep -oE 'SECTION \\(104|105|107|113|114\\)[^\\\\\\\\\"]{0,60}' /home/development1/Desktop/kbp/.playwright-mcp/ifc2024-ch1.md)",
       "Bash(grep -ohiE \"appeals?[^.]{0,80}\\(IFC|Ch\\\\.|Sec\\)[^.]{0,40}\" manuscript/02-domain01-admin.md)",
-      "Bash(grep -viE \"\\\\.md$|_combined\")"
+      "Bash(grep -viE \"\\\\.md$|_combined\")",
+      "ClaudeInChromeDomain(www.hhs.gov)",
+      "ClaudeInChromeDomain(www.ncbi.nlm.nih.gov)",
+      "ClaudeInChromeDomain(www.ahrq.gov)",
+      "ClaudeInChromeDomain(telehealth.hhs.gov)",
+      "ClaudeInChromeDomain(www.cdc.gov)"
     ],
     "additionalDirectories": [
       "/home/development1/Desktop/Sowmiya-Portfolio/public",

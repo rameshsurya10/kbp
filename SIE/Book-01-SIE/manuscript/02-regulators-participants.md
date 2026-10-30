@@ -12,7 +12,7 @@ This chapter covers outline topic 1.1: who regulates the securities business, an
 
 ## Why securities are regulated, and the SEC (1.1.1) {#ch02-sec}
 
-After the 1929 market crash, Congress passed two federal securities laws in consecutive years. The first, the Securities Act of 1933, deals with securities being offered to the public: the buyer must get the important financial and other facts, and fraud in the sale is unlawful. [VERIFY: investor_gov_laws_govern.txt (Securities Act of 1933)] The second, the Securities Exchange Act of 1934, set up the Securities and Exchange Commission (SEC) to oversee the trading side of the business. [VERIFY: investor_gov_role_sec.txt (Congress Created the SEC)]
+After the 1929 market crash, Congress passed two federal securities laws in consecutive years. The first, the Securities Act of 1933, deals with securities being offered to the public: the buyer must get the important financial and other facts, and fraud in the sale is unlawful. [VERIFY: investor_gov_laws_govern.txt (Securities Act of 1933)] The second, the Securities Exchange Act of 1934, set up the Securities and Exchange Commission (SEC) and gave it broad authority over the securities industry, the trading side included. [VERIFY: investor_gov_role_sec.txt (Congress Created the SEC); investor_gov_laws_govern.txt (Securities Exchange Act of 1934)]
 
 The SEC states its mission in three parts. It protects investors. It works to keep markets fair, orderly and efficient. And it helps businesses raise money, which the agency calls facilitating capital formation. [VERIFY: sec_about.txt; sec_about_mission.txt] The core idea behind the federal laws is simple: a company selling securities must tell the truth about itself and the risks, and the people who sell, trade or advise must deal with investors honestly. [VERIFY: sec_about_mission.txt (Protecting Investors)]
 
@@ -107,7 +107,7 @@ Figure F1 maps the bodies in this chapter: the SEC at the top, the SROs it overs
 - running the qualification exams, the SIE among them;
 - operating a forum where investors, firms and representatives resolve disputes.
 
-FINRA can also return money to harmed customers where possible and bar violators from the industry. [VERIFY: finra_about.txt (How We Carry Out Our Mission)]
+FINRA can also return money to harmed customers where possible and bar rule violators from FINRA membership. [VERIFY: finra_about.txt (How We Carry Out Our Mission)]
 
 **The MSRB.** The Municipal Securities Rulemaking Board was created by Congress in Section 15B of the Exchange Act. [VERIFY: usc_15_78o_4.txt (b)] It writes rules for brokers and dealers that deal in municipal securities and for municipal advisors. [VERIFY: usc_15_78o_4.txt (b)(2)] The MSRB is a rulemaker, not an inspector. The law hands the testing and periodic examination of municipal securities dealers to others: FINRA examines dealers that are its members, a bank dealer is examined by its own bank regulator, and the SEC (or its designee) examines municipal advisors. [VERIFY: usc_15_78o_4.txt (c)(7)(A)] If an item asks who writes the rule for a municipal bond trade, the answer is the MSRB. If it asks who comes to a member firm to check compliance, the answer is FINRA.
 
@@ -120,7 +120,7 @@ FINRA can also return money to harmed customers where possible and bar violators
 | Whose rules | Federal securities laws and SEC rules | Its own rules, filed with the SEC |
 | Overseen by | Congress | The SEC |
 
-[VERIFY: finra_about.txt; sec_about.txt]
+[VERIFY: finra_about.txt; sec_about.txt; sec_budget_performance.txt]
 
 ### Practice set: SROs (Q6-Q11)
 
@@ -412,7 +412,7 @@ The exam sorts investors into a few groups, and the labels decide which rules ap
 **Accredited investors.** Regulation D, the SEC's set of rules for private offerings, uses the term accredited investor (Rule 501(a)). A natural person qualifies in either of two main ways:
 
 - **Net worth:** more than $1,000,000, alone or together with a spouse or spousal equivalent, leaving out the value of the person's primary residence. [VERIFY: ecfr_17cfr230_501.txt (a)(5)]
-- **Income:** more than $200,000 in each of the last two years (more than $300,000 if counted jointly with a spouse or spousal equivalent), and a reasonable belief that this year will be the same. [VERIFY: ecfr_17cfr230_501.txt (a)(6)]
+- **Income:** more than $200,000 in each of the last two years (more than $300,000 if counted jointly with a spouse or spousal equivalent), and a reasonable expectation of reaching the same level this year. [VERIFY: ecfr_17cfr230_501.txt (a)(6)]
 
 Many entities qualify too, such as banks and registered broker-dealers, and a trust with more than $5,000,000 in total assets whose purchases are directed by a sophisticated person. [VERIFY: ecfr_17cfr230_501.txt (a)(1), (a)(7)] The label matters because private offerings under Regulation D may be sold to accredited investors in ways that public offerings may not; Chapter 3 covers the details.
 
@@ -428,7 +428,7 @@ C. A person with a $900,000 net worth who also owns a $400,000 home
 D. A person with a $1,100,000 net worth, $300,000 of which is equity in a primary residence
 
 ### Answer key
-**Q24: B** — Correct: a natural person passes the income test with more than $200,000 in each of the last two years (more than $300,000 jointly with a spouse or spousal equivalent) and a reasonable belief that this year will match [VERIFY: ecfr_17cfr230_501.txt (a)(6)]. Why not the others: A falls below the $200,000 level in one of the two years; C needs a net worth above $1,000,000, and this one is below it with or without the home; D once the primary residence is left out, the remaining net worth is below $1,000,000 [VERIFY: ecfr_17cfr230_501.txt (a)(5)].
+**Q24: B** — Correct: a natural person passes the income test with more than $200,000 in each of the last two years (more than $300,000 jointly with a spouse or spousal equivalent) and a reasonable expectation of reaching the same level this year [VERIFY: ecfr_17cfr230_501.txt (a)(6)]. Why not the others: A falls below the $200,000 level in one of the two years; C needs a net worth above $1,000,000, and this one is below it with or without the home; D once the primary residence is left out, the remaining net worth is below $1,000,000 [VERIFY: ecfr_17cfr230_501.txt (a)(5)].
 
 <!-- TAG: s1 | OUTLINE: 1.1.4 | TEACH: ch02-investors -->
 
@@ -452,7 +452,7 @@ C. Anyone whose orders are routed through an introducing firm
 D. Anyone who is not an institutional investor under the rule
 
 ### Answer key
-**Q26: D** — Correct: Rule 2210 calls anyone who is not an institutional investor a retail investor, and it does not matter whether the person is a customer of a member firm [VERIFY: finra_rule_2210.txt (a)(6)]. Why not the others: A the definition has no account-size test; B holding or lacking a license is not part of the definition; C the clearing arrangement behind an account does not change the customer's category.
+**Q26: D** — Correct: Rule 2210 calls anyone who is not an institutional investor a retail investor, and it does not matter whether the person is a customer of a member firm [VERIFY: finra_rule_2210.txt (a)(6)]. Why not the others: A the definition has no account-size test; B many institutional investors, such as banks and governmental entities, hold no securities license, so lacking one does not make a person retail; C the clearing arrangement behind an account does not change the customer's category.
 
 <!-- TAG: s1 | OUTLINE: 1.1.4 | TEACH: ch02-investors -->
 

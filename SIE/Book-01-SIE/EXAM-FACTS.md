@@ -83,6 +83,17 @@ Reg S-P, Reg T. The outline cites **Rules 3270 and 3280**, not 3290 (section 6).
 
 FAQ (PRIMARY): https://www.finra.org/registration-exams-ce/qualification-exams/sie-and-exam-restructuring-faq
 
+Added 2026-10-22 (Ch1 source verification; PRIMARY, refcache line given):
+
+| Fact | Value | Source |
+|---|---|---|
+| Citizenship | Not required | FAQ (finra_sie_faq.txt l.22): "you do not have to be a U.S. citizen to take the exam" |
+| Registration category | The SIE has none | FAQ (l.59): "The SIE does not have a registration category." |
+| BrokerCheck | Passing the SIE alone does not put you in BrokerCheck | FAQ (l.61): "by only passing the SIE, you will not appear in BrokerCheck" |
+| Order of passing | SIE and rep-level exam may be passed in either order | FAQ (l.41): "The order in which you pass the exams does not matter" |
+| Rep-level exams named | Series 6, Series 7 (among others) | SIE page (finra_sie_exam_page.txt l.112-113) |
+| NASAA exams | Series 63, 65, 66 listed as NASAA exams on FINRA's exam list | finra_qualification_exams_page.txt l.163-176 |
+
 ## 5. Retake waiting periods — IN TRANSITION
 
 | | Waiting period | Source |
@@ -94,9 +105,20 @@ Status: Rule 1210 amendment filed 2026-06-29, "effective upon filing", but FINRA
 says the shorter periods "are not yet in effect"; the implementation date will
 come in a future Regulatory Notice. No such notice found as of 2026-10-08.
 
-Book wording rule: state both, dated: "FINRA has approved shorter waiting periods
-(15 and 60 days); until FINRA announces the start date, 30 and 180 days apply.
-Check finra.org before you schedule a retake." Re-check at the files lock.
+**UPDATE 2026-10-22 (PRIMARY):** FINRA Regulatory Notice 26-18 sets the
+implementation date: **January 19, 2027**. SIE page banner: "Effective January
+19, 2027, the waiting periods ... will be reduced" (15 from 30; 60 from 180);
+"January 19, 2027, is the first date FINRA is able to reduce a candidate's
+waiting period". FAQ: "The change will take effect January 19, 2027."
+Refcache: finra_sie_exam_page_2026_10_22.txt l.3-18; finra_sie_faq_2026_10_22.txt
+l.50-53 (rows pending in tools/refcache/_pending/01-sie-decoded.json). The
+notice page itself (https://www.finra.org/rules-guidance/notices/26-18) returned
+HTTP 429 on 2026-10-22 and is not cached yet.
+
+Book wording rule (replaces the 2026-10-08 wording): state both, dated: "FINRA
+has set January 19, 2027 as the start date for shorter waiting periods (15 and
+60 days); until then, 30 and 180 days apply. Check finra.org before you
+schedule a retake." Re-check at the files lock.
 
 ## 6. Rule changes 2024–2027 the book must handle
 
@@ -117,7 +139,7 @@ UNVERIFIED that none will be published before the book's launch; re-check at the
 
 ## 7. UNVERIFIED (book must hedge or omit)
 
-1. **Retake implementation date** for 15/60 days (section 5). Hedge with dated wording.
+1. **Retake implementation date** for 15/60 days (section 5). RESOLVED 2026-10-22: January 19, 2027 (Notice 26-18). Still print the dated two-version wording.
 2. **Rule 3290 effective date** (section 6). Hedge with a dated box.
 3. Whether a new SIE outline appears before Jan 2027. Re-check at the lock.
 4. Online-proctoring specifics (ID rules, room scan, breaks): not fetched from Prometric; the book should say only "test center or online" and point to FINRA/Prometric.
@@ -155,7 +177,7 @@ company's study product. Do not use "Smart SIE" anywhere.
 
 - [ ] finra.org SIE page: items, time, fee, passing score unchanged
 - [ ] Outline PDF URL still the 2025-10 version
-- [ ] Retake implementation notice issued? Update section 5 and the book wording
+- [x] Retake implementation notice issued? YES: Notice 26-18, Jan 19, 2027 (found 2026-10-22; Ch1 updated)
 - [ ] Rule 3290 effective date announced? Update the box
 - [ ] IRS 2027 IRA / 401(k) limits published? Decide which tax year the book states
 - [ ] Non-cash comp rules (2310/2320/2341/5110) aligned to $300?

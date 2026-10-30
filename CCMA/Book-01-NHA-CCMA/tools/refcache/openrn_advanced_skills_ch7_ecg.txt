@@ -1,0 +1,1212 @@
+https://www.ncbi.nlm.nih.gov/books/NBK594493/	fetched 2026-10-28
+Nursing Advanced Skills [Internet].
+Show details
+ContentsAbout Open RN
+Search term
+ 
+	
+< PrevNext >
+Chapter 7 Interpret Basic ECG
+Go to:
+7.1. INTRODUCTION
+Learning Objectives
+Describe cardiac anatomy and physiology
+Apply leads for electrocardiograms (ECGs) and cardiac monitoring
+Identify basic cardiac rhythms
+Outline nursing interventions in response to the identified cardiac rhythm
+
+Nurses assist with obtaining electrocardiograms (ECGs) and implementing cardiac monitoring to analyze the electrical activity of a client’s heart. They must be able to interpret abnormal cardiac rhythms and quickly address them or obtain emergency assistance. This chapter will review the anatomy and physiology of the cardiovascular system and the electrical conduction system and then introduce the skills of obtaining an ECG and interpreting basic electrocardiogram patterns.
+
+Go to:
+7.2. BASIC CONCEPTS
+
+Before interpreting cardiac rhythms, it is vital to understand the anatomy and physiology of the heart. Let’s begin with a basic review of the cardiovascular system. The heart is a fist-sized organ that pumps blood throughout the body. It is the primary organ of the circulatory system. The heart contains four main chambers made of muscle and powered by electrical impulses. The brain and nervous system direct the heart’s function. The electrophysiology of the heart will determine the rate and rhythm. The blood pressure is maintained by the contractility of the heart muscle.[1] See Figure 7.1[2] for an illustration of the heart.
+
+Figure 7.1
+
+The Heart
+
+The parts of the heart are similar to the parts of a house. Both the heart and a house have the following components[3]:
+
+Walls
+Chambers (the rooms)
+Valves (the doors)
+Blood vessels (the plumbing)
+Electrical conduction system (the electricity)
+
+Heart walls are muscles that contract (squeeze) and relax to send blood throughout the body. A layer of muscular tissue called the septum divides the heart walls into the left and right sides. Heart walls have three layers:
+
+Endocardium: The inner layer
+Myocardium: The muscular middle layer
+Epicardium: The protective outer layer
+
+The epicardium is one layer of the pericardium. The pericardium is a protective sac that covers the entire heart. It produces fluid to lubricate the heart and keeps it from rubbing against other organs.[4]
+
+The heart is divided into four chambers. There are two chambers on the top (called the left and right atria) and two chambers on the bottom (called the left and right ventricles). Blood flows through the chambers of the heart in the following order:
+
+Right atrium: Two large veins called the superior vena cava and the inferior vena cava deliver oxygen-poor blood to the upper right chamber of the heart called the right atrium. The superior vena cava carries deoxygenated blood from the upper body. The inferior vena cava carries deoxygenated blood from the lower body. The right atrium pumps this blood through the tricuspid valve into the right ventricle.
+Right ventricle: This lower right chamber of the heart pumps the oxygen-poor blood through the pulmonary valves and then through the pulmonary arteries to the lungs. (Note that arteries usually carry oxygenated blood, but pulmonary arteries carry deoxygenated blood to the lungs.) The lungs reload blood with oxygen while removing carbon dioxide, and the pulmonary veins carry oxygenated blood back to the left atrium. (Note that veins usually carry deoxygenated blood, but pulmonary veins are the only veins in an adult that carry oxygenated blood.)
+Left atrium: The upper left chamber of the heart receives the oxygenated blood and pumps it through the mitral valve into the left ventricle.
+Left ventricle: The lower left chamber of the heart is called the left ventricle. It is slightly larger than the right ventricle because it pumps oxygen-rich blood through the aortic valve to the coronary arteries and out to the rest of the body.[5] See Figure 7.2[6] for an illustration of blood flow through the heart.
+Figure 7.2
+
+Blood Flow Through the Heart
+
+The heart valves are like doors between the four heart chambers that open and close to allow blood to flow through while preventing blood from moving backwards through the heart. The atrioventricular (AV) valves open between the atria and the ventricles (i.e., the upper and lower chambers of the heart). There are two AV valves[7]:
+
+Tricuspid valve: The valve between the right atrium and right ventricle
+Mitral valve: The valve between the left atrium and left ventricle
+
+Semilunar (SL) valves open when blood flows out of the ventricles. SL valves include the following[8]:
+
+Pulmonary valve: The valve that opens when blood flows from the right ventricle into the pulmonary arteries (then to the lungs)
+Aortic valve: The valve that opens when blood flows out of the left ventricle to the aorta
+
+The heart pumps blood through three types of blood vessels called arteries, veins, and capillaries[9]:
+
+Arteries carry oxygen-rich blood from the heart to the body’s tissues. (As previously noted, the exception is the pulmonary arteries that carry deoxygenated blood to the lungs.) The aorta is a large artery that carries oxygen-rich blood from the heart to the rest of the body. The heart itself receives oxygen and nutrients through a network of coronary arteries that run along the heart’s surface.
+Veins carry oxygen-poor blood back to the heart. (As previously noted, the exception is the pulmonary veins that carry oxygenated blood from the lungs to the heart.)
+Capillaries are small blood vessels where the body exchanges oxygen and carbon dioxide in the blood at the cellular level.
+View a supplementary YouTube video[10] on the anatomy and physiology of the heart in a virtual reality lab: Heart Anatomy and Flow by Dr. Nick Slamon.
+
+The electrical conduction system of the heart is similar to the electrical wiring of a house. The heart has a network of electrical bundles and fibers that control the rhythm and pace of the heartbeat. The electrical conduction system includes these components[11]:
+
+Sinoatrial (SA) node: The SA node is located in the upper part of the right atrium and is a major element of the conduction system. The SA node is often referred to as the heart’s natural pacemaker. The natural pacemaker rate for the SA node is 60-100 beats per minute. It sends the signals that make the heart beat with a normal rate and rhythm.
+Atrioventricular (AV) node: The AV node is located in the lower part of the right atrium. The AV node carries electrical signals from the SA node to the ventricles. If the SA node fails to send signals, the AV node takes over. The AV node is the “backup” pacemaker if the SA node fails. The AV node will pace the heart at a rate of 40-60 beats per minute.
+Bundle of His: A collection of cardiac cells found along the septum between the ventricles that sends electrical impulses from the AV node to the left and right bundle branches.
+Left bundle branch: Offshoots from the bundle of His that send electrical impulses to the left ventricle.
+Right bundle branch: Offshoots from the bundle of His that send electrical impulses to the right ventricle.
+Purkinje fibers: A network of thin filaments that carry electrical impulses that cause the ventricles to contract and pump blood out of the heart. If all other “backup” pacemakers in the heart fail, the Purkinje fibers will pace the heart at 20-40 beats per minute. See Figure 7.3[12] for an illustration of the electrical conduction system of the heart.
+Figure 7.3
+
+Electrical Conduction System of the Heart
+
+View the following YouTube video[13] explaining the electrical conduction system of the heart: Electrical Conduction System of the Heart: Cardiac SA Node, AV Node, Bundle of His.
+Dysrhythmias
+
+Occasionally, an area of the heart other than the SA node will initiate an impulse that will be followed by a premature contraction. Premature contractions simply mean these impulses happen too soon and may originate from a different place than a regular beat. These premature contractions can happen in the atrium (premature atrial contraction), ventricle (premature ventricular contraction), or AV junction (premature junctional contractions). Such a contraction is known as an ectopic beat, and the premature contraction causes an irregular heart rate and rhythm during that beat. The underlying heart rate and rhythm can be either regular or irregular. An ectopic focus may be stimulated by localized ischemia, exposure to certain drugs, abnormal electrolytes or acid-base balance, hypoxia, elevated stimulation by both sympathetic or parasympathetic divisions of the autonomic nervous system, or several diseases or pathological conditions. Occasional occurrences of dysrhythmias are generally transitory and not life-threatening. However, if the condition becomes a chronic deviation from the normal pattern of impulse conduction and contraction, it is referred to as dysrhythmia or arrhythmia. Severe arrhythmias can lead to cardiac arrest, which is fatal if not treated within a few minutes.
+
+Electrocardiograms
+
+Electrocardiograms (ECGs) use leads with electrodes attached to the client’s body to record the electrical activity of the heart on special graph paper or on a cardiac monitor. These electrodes detect the small electrical changes of cardiac muscle depolarization followed by repolarization during each cardiac cycle (heartbeat).
+
+A paper rhythm strip is at least a 6-second tracing printed out on special graph paper that shows activity from one or two leads. See Figure 7.4[14] for an example of an ECG rhythm strip. When interpreting a paper ECG, the vertical lines indicate voltage of a given waveform. The thin lines, thick lines, and boxes along the horizontal axis represent various amounts of time as the electrical signal is conducted through the heart tissue:
+
+Figure 7.4
+
+ECG Rhythm Strip
+
+Thin lines or small box (1 mm intervals): 0.04 seconds
+Thick lines or big box (5 mm intervals): 0.2 seconds
+12-Lead ECG
+
+A 12-lead electrocardiogram is a diagnostic test that uses 12 leads to record information through 12 different perspectives of the heart to display a complete picture of its electrical activity. Electrodes are placed on the surface of the client’s chest (i.e., leads V1, V2, V3, V4, V5, and V6), and four are placed bilaterally on their upper and lower extremities (i.e., RA, LA, RL, LL). In this manner, the heart’s electrical activity is measured from twelve different angles (referred to as “leads”) to capture each moment throughout the cardiac cycle. Accurate placement of leads to obtain a 12-lead ECG is further described in “Checklist: Obtain a 12-Lead ECG.”
+
+A standard 12-lead ECG report displays a 2.5 second tracing of each of the twelve leads. The tracings are most commonly arranged in a grid of four columns and three rows. The first column is the limb leads (I, II, and III), the second column is the augmented limb leads (aVR, aVL, and aVF), and the last two columns are the precordial leads (V1 to V6). See Figure 7.5[15] for an image of a 12-lead ECG with the various waveforms.
+
+Figure 7.5
+
+12-Lead ECG
+
+Each of the 12 ECG leads records the electrical activity of the heart from a different angle and, therefore, aligns with different anatomical areas of the heart:
+
+Inferior leads (II, III, and aVF): Inferior surface of the heart
+Lateral leads (I, aVL, V5, and V6): Lateral wall of the left ventricle
+Septal leads (V1 and V2): Septal surface of the heart
+Anterior leads (V3 and V4): Anterior wall of the right and left ventricles
+
+When administered and interpreted accurately, an ECG can detect and monitor several types of heart conditions such as dysrhythmias, heart attacks (myocardial infarction), and electrolyte imbalances.
+
+Telemetry
+
+Telemetry refers to a portable device used to continuously monitor clients’ heart rhythms. While a client is on telemetry (also referred to as cardiac monitoring), their heart’s electrical patterns are displayed on a monitor. The patterns are continuously monitored by specially trained technicians and nurses who interpret the heart’s electrical activity. Nurses must be able to identify normal and abnormal heart rhythms displayed on a cardiac monitor. Health care agencies provide specialized training to nurses who work on units with clients on telemetry. See Figure 7.6[16] for an image of a client on telemetry.
+
+Figure 7.6
+
+Telemetry
+
+Artifact
+
+The monitor or ECG strip typically displays the name of the cardiac rhythm the client is experiencing, but this display is not always correct due to artifact. Artifact occurs when the electrodes are not making good contact with the skin and/or if the client moves during the tracing. See an image of artifact on an ECG strip in Figure 7.7[17]. Artifact may be interpreted by the monitor as ventricular beats or other abnormal cardiac patterns when, in reality, there are no cardiac abnormalities occurring. For this reason, it is important for nurses to observe the client to ensure what is displayed on the monitor is accurate according to the client’s condition.
+
+FIgure 7.7
+
+Artifact
+
+Components of ECG Waveforms
+
+There are five prominent components on an ECG waveform: the P wave; the Q, R, and S components (often referred to as the QRS complex); and the T wave. Each wave represents a specific electrical impulse in the heart with a specific appearance and normal ranges of measurements on the ECG graph paper. See Figure 7.8[18] for an image of these components.
+
+Figure 7.8
+
+Waveforms on an ECG
+
+The small P wave represents the depolarization of the atria. The large QRS complex represents the depolarization of the ventricles, which requires a much stronger impulse because of the larger size of the ventricular cardiac muscle. The ventricles begin to contract as the QRS reaches the peak of the R wave, causing a “heartbeat” that is felt when assessing a client’s pulse. Lastly, the T wave represents the repolarization of the ventricle.[19]
+
+Intervals between waveforms are assessed on an ECG. The P-P interval represents the duration between atrial heartbeats. The R-R interval represents the duration between the ventricular heartbeats. Both of these intervals should be consistent if the heart rhythm is regular. However, the P-P interval and the R-R interval may not be the same if a client has a dysrhythmia with different atrial and ventricular heart rates. For example, in atrial flutter the atrial rate will be much faster than the ventricular rate.
+
+The isometric line (also known as isoelectric line) is used to measure intervals. It is an imaginary line that can be drawn horizontally through the telemetry strip. This is also called the baseline and is used to determine where each component of the heartbeat starts and ends. It also helps to determine if the component has a positive or negative deflection. See Figure 7.9[20] for an illustration of the isoelectric line.
+
+Figure 7.9
+
+Isoelectric Line
+
+The PR interval is measured from the start of the P wave to the start of the QRS complex. This is where the P wave starts to have a positive deflection off the isometric line to the first negative deflection. The QRS complex is measured from the first negative deflection (Q) through the upward spike (R) to the second negative deflection (S) once it returns to the isometric line. The QT interval is measured from the first negative deflection (Q) to the end of the T wave or where the T wave returns to the isometric line.
+
+Table 7.2a reviews the characteristics of ECG components and intervals.
+
+Table 7.2
+
+a Components and Intervals on an ECG Waveform
+
+	Representation	Duration	Amplitude	Shape	Notes
+P wave	Atrial depolarization by the SA node	Less than 0.12 seconds	Less than 2.5 mm	Upward, rounded, and similar appearance	P wave may be inverted or biphasic (i.e., 2 phases) based on the lead being observed, but is typically upward and rounded.
+PR interval	Conduction from the atria through the AV node into the ventricles	0.12-0.20 seconds			Can be shortened or lengthened depending on heart rate. Lengthened past 0.2 seconds is referred to as a “heart block” dysrhythmia.
+QRS complex	Atrial repolarization and relaxation and ventricular depolarization and contraction	0.06-0.12 seconds	1.0-3.0 mm	Q: Downward deflection
+R: Upward spike; represents electrical stimulus passing through ventricles on depolarization
+S: Downward deflection; reflects final depolarization of Purkinje fibers	All 3 waves may not be visible depending on which lead is being observed.
+A Q wave duration greater than 0.04 seconds, depth greater than 1 mm, or size greater than 25% of the QRS complex amplitude is a sign of a previous myocardial infarction (commonly referred to as a pathological Q wave).
+QT interval	Ventricular depolarization and repolarization	0.36-0.44 seconds			Normal QT interval varies based on gender and heart rate. It may be lengthened (bradycardia) or shortened (tachycardia) depending on heart rate. Corrected QT interval (QTc) is typically monitored because it takes heart rate and gender into consideration. A side effect of many medications is a prolonged QTc interval.
+T wave	Ventricular repolarization		Less than 10 mm	Upward, rounded, and similar in appearance; should have a higher amplitude than P wave	Size should be between one eighth and two thirds of the size of the R wave.
+ST segment	Isoelectric period when the ventricles are in between depolarization and repolarization	0.005 – 0.150 seconds	Less than 1 mm	Flat, isoelectric section of the ECG between the end of the S wave (often referred to as the J point) and the beginning of the T wave	Depressed ST segments may indicate coronary ischemia; ST elevation may indicate myocardial infarction. ST elevation is typically seen in leads V1 and V2.
+References
+1.
+Cleveland Clinic. (2021, August 26). Heart. https://my​.clevelandclinic​.org/health/body/21704-heart ↵.
+2.
+“Heart_diagram-en​.svg” by ZooFari is licensed under CC BY-SA 3.0 ↵.
+3.
+Cleveland Clinic. (2021, August 26). Heart. https://my​.clevelandclinic​.org/health/body/21704-heart ↵.
+4.
+Cleveland Clinic. (2021, August 26). Heart. https://my​.clevelandclinic​.org/health/body/21704-heart ↵.
+5.
+Cleveland Clinic. (2021, August 26). Heart. https://my​.clevelandclinic​.org/health/body/21704-heart ↵.
+6.
+“Diagram​_of_the_human_heart.svg” by Wapcaplet, Yaddah is licensed under CC BY-SA 3.0 ↵.
+7.
+Cleveland Clinic. (2021, August 26). Heart. https://my​.clevelandclinic​.org/health/body/21704-heart ↵.
+8.
+Cleveland Clinic. (2021, August 26). Heart. https://my​.clevelandclinic​.org/health/body/21704-heart ↵.
+9.
+Cleveland Clinic. (2021, August 26). Heart. https://my​.clevelandclinic​.org/health/body/21704-heart ↵.
+10.
+Acadicus. (2021, January 21). Heart anatomy and flow by Dr. Nick Slamon [Video]. YouTube. All rights reserved. https://youtu​.be/SE9MFFjJW8A ↵.
+11.
+Cleveland Clinic. (2021, August 26). Heart. https://my​.clevelandclinic​.org/health/body/21704-heart ↵.
+12.
+“C_M3_37.jpg” by CCCOnline is licensed under CC BY-SA 4.0. Access for free at https://pressbooks​.ccconline​.org/bio106/chapter​/cardiovascular-levels-of-organization/ ↵.
+13.
+RegisteredNurseRN. (2015, May 20). Electrical conduction system of the heart cardiac | SA node, AV node, bundle of His [Video]. YouTube. All rights reserved. https://www​.youtube.com​/watch?v=-X9rYD8zSQg ↵.
+14.
+“Normal​_Sinus_Rhythm_Unlabeled.jpg” by Andrewmeyerson is licensed under CC BY-SA 3.0 ↵.
+15.
+“Sinustachy​.JPG” by James Heilman, MD is licensed under CC BY-SA 3.0 ↵.
+16.
+“Alex_CM4000​.jpg” by Misscurry is licensed under CC BY-SA 3.0 ↵.
+17.
+“Sinus Rhythm with Artifact” by Deanna Hoyord is licensed under CC BY 4.0 ↵.
+18.
+“SinusRhythmLabels​.svg” by Agateller (Anthony Atkielski) is licensed in the Public Domain. ↵.
+19.
+Physical Therapy Reviewer. (n.d.). How to read an ECG. https://ptreviewer​.com​/electrocardiogram-ecg-2​/reading-an-ecg/ ↵.
+20.
+“ECG deflection.gif” is a derivative of Tachycardia​_ECG_paper.svg by Madhero88 and licensed under CC BY-SA 3.0. Access for free at http:​//simple-cardio​.blogspot.com/2012/12/ecg-ekg-paper.html ↵.
+Go to:
+7.3. A SYSTEMATIC APPROACH TO INTERPRETING AN ECG
+
+A systematic approach to interpreting an ECG improves the speed and reliability of the assessment, especially if a dysrhythmia is present. This section outlines a systematic approach to interpreting an ECG, as well as common findings in ECG waveforms that occur during dysrhythmias. Review basic information about ECG waveforms and intervals in Table 7.2a in the “Basic Concepts” section of this chapter. Supplementary videos demonstrating how to interpret an ECG are provided at the end of this section, and an online cardiac rhythm game in the “Learning Activities” section provides practice in interpreting ECG strips.
+
+Calculate the Rate
+Calculate the ventricular and atrial rates.
+
+There are several methods to calculate the rate. The simplest method to obtain a ventricular rate is to count the number of R waves in a 6-second strip (i.e., over 30 large boxes) and multiply this number by 10. See Figure 7.10[1] for an image of counting the R waves on a 6-second strip for a ventricular heart rate of 80.
+
+Figure 7.10
+
+Calculating the Ventricular Rate by Counting the R Waves in a 6-Second Strip
+
+In a similar manner, the atrial rate can be calculated (if P waves are present) by counting the number of P waves in a 6-second strip and multiplying this number by 10. In order to ensure accuracy of this method, please make sure that the rhythm strip that is used is a 6-second strip.
+
+Determine the Regularity of the Rhythm
+Determine if the rhythm is regular or irregular.
+
+View leads I, II, aVF, and V1 for the most accurate interpretation of the rhythm.[2] Assess the distances between the R waves to determine the regularity of the rhythm using a caliper or ruler. It is important to assess the distances across the whole strip to account for any potential abnormality. See Figure 7.11[3] for an image depicting the R to R distance on an ECG strip. Cardiac rhythms are categorized into four types of rhythms:
+
+Figure 7.11
+
+Assessing the R to R Distance
+
+Regular Rhythm: The R to R distances are always equal distance apart. For example, normal sinus rhythm is a regular rhythm.
+Irregularly Irregular Rhythm: The R to R distances are never equal distances apart. For example, atrial fibrillation is an irregularly irregular rhythm.
+Regularly Irregular: The R to R distances are unequal, but there is a repetitive pattern to the unequal distances. For example, second-degree heart block type II may have a regularly irregular rhythm.
+Occasionally Irregular: The R to R distances are equal except for an occasional out of place R. For example, sporadic premature ventricular contractions (PVCs) are an occasionally irregular rhythm.
+Assess the P Waves
+
+The P waves are critical to determining the origin of a heartbeat. Assess the following characteristics related to the P waves:
+
+Are P waves present? The absence of P waves indicates the heartbeat did not originate in the SA node.
+Do all of the P waves look the same? When a heartbeat originates somewhere other than the SA node, the contour of the P wave changes.
+Do the P waves occur at a regular rate? Using a caliper or ruler, assess the distance from “P to P” waves. If this distance varies, there is an issue in conduction from the SA node to the AV node. See Figure 7.12[4] for an image of assessing the distance between P waves.
+Is there one P wave with every QRS complex? This helps to further assess conduction. Is the electrical communication between the atria and the ventricles working correctly?
+Figure 7.12
+
+Assessing the P to P Distance
+
+An example of a dysrhythmia that lacks P waves is atrial fibrillation. The presence of “irregularly irregular” narrow QRS complexes with no distinct P waves or a wavy baseline is the hallmark feature in the identification of atrial fibrillation.[5]
+
+Determine the PR Interval
+Measure the distance from the beginning of the P wave to the beginning of the QRS complex.
+
+Recall that the normal PR interval is 0.12 to 0.2 seconds (i.e., 3-5 small boxes). When the PR interval is too long, there is a problem with conduction from the SA node to the AV node. A delay in SA to AV node conduction is representative of a heart block. See Figure 7.13[6] for an image of measuring the PR interval.
+
+Figure 7.13
+
+Measuring the PR Interval
+
+The PR interval represents the time from the beginning of atrial depolarization to the start of ventricular depolarization and includes the delay at the AV node. Variations in the PR interval can be seen in various disorders. For example, a long PR interval may indicate first-degree AV block. Short PR intervals are present in conditions with accelerated AV conduction, such as Wolf-Parkinson-White syndrome, a disorder that is present at birth.[7]
+
+Determine the QRS Duration
+Measure the distance from the beginning to the end of the QRS complex.
+
+Recall that normal QRS duration is 0.04 to 0.12 seconds (i.e., 1-3 small boxes). When the QRS complex is too wide, it indicates the heartbeat did not originate in the atria. See Figure 7.14[8] for an image of measuring the QRS duration.
+
+Figure 7.14
+
+Measuring the QRS Duration
+
+The QRS complex represents ventricular depolarization as the electrical signal passes down from the AV node. A prolonged QRS may indicate hyperkalemia or bundle branch block. A premature ventricular contraction, intraventricular conduction delay (bundle branch block), or other ventricular dysrhythmias are associated with a wide QRS.[9]
+
+Evaluate the T Waves
+
+Evaluate the T waves. Do they follow the QRS complex? Are they upright and rounded?
+
+Recall the T wave represents ventricular repolarization. Its morphology is highly susceptible to cardiac and noncardiac influences such as hormonal and neurological factors. The size of a typical T wave is between one eighth and two thirds of the size of the R wave and a height of less than 10 mm.
+
+Abnormalities in the T wave morphology include inverted, flat, biphasic, or tall tented or peaked T waves. T wave changes can occur with a variety of conditions. Tall T waves in an anterior chest lead III, aVR, and V1 with a negative QRS complex may suggest acute myocardial ischemia. Other causes of T wave abnormalities are caused by temporary physiological factors (for example, after eating a high carbohydrate meal), endocrine or electrolyte imbalances, myocarditis, pericarditis, cardiomyopathy, post-cardiac surgery state, pulmonary embolism, fever, infection, anemia, acid-base disorders, drugs, endogenous catecholamines, metabolic changes, acute abdominal processes, and intracranial pathology.[10]
+
+Evaluate the ST Segment
+What is the appearance of the S-T segment? Is it isoelectric (i.e., is it on the same level of the PR segment)?
+
+Recall the ST segment depicts the interval between the end of ventricular depolarization and the beginning of ventricular repolarization. A normal ST segment falls along the isoelectric line and lies at the same level as the PR interval. See Figure 7.15[11] to review an illustration of ST segments, waves, and other intervals discussed in this section.
+
+Figure 7.15
+
+ST Segment and Other Intervals
+
+Elevation or depression of the ST segment by 1 mm or more, measured at the J point, is abnormal. The J point is a region between the QRS complex and the ST segment. ST elevation is highly specific if present in two or more contiguous leads in the setting of an acute myocardial infarction and usually indicates a complete blockage of the coronary artery. If ST elevation on the ECG tracing above the baseline after the J point is at least 1 mm in a limb lead or 2 mm in a precordial lead, it is clinically significant for diagnosing acute myocardial infarction. ST depression greater than 1 mm below the baseline is often a sign of myocardial ischemia or angina. It can appear as a downsloping, upsloping, or a horizontal segment on the ECG. ST depressions are also associated with nonischemic causes, including digoxin toxicity, hypokalemia, hypothermia, and tachycardia.[12]
+
+Determine the QT Interval Duration
+Is the QT (or QTc) interval duration within normal limits?
+
+Recall the QT interval, measured from the Q wave to the end of the T wave, represents the start of depolarization to the end of the repolarization of the ventricles. Generally, the normal QT interval is less than 0.4 to 0.44 seconds. Women usually have a slightly longer QT interval than men, and heart rate also impacts the QT interval, so typically the corrected QT interval (QTc) is monitored.
+
+A short QTc (less than 0.36 seconds) may be associated with hypercalcemia, acidosis, hyperkalemia, hyperthermia, or short QT syndrome.[13] A prolonged QTc presents an imminent risk for serious ventricular arrhythmias, including torsades de pointes, ventricular tachycardia, and ventricular fibrillation. Common causes of QTc prolongation include side effects of medications, electrolyte abnormalities such as hypocalcemia and hypomagnesemia, and congenital long QT syndrome.[14]
+
+Evaluate Other ECG Components
+Are there extra beats on the waveform? Is anything else abnormal?
+
+The U wave is a small wave that can follow the T wave, though it is not always visible. It represents the delayed repolarization of the papillary muscles or Purkinje fibers and is commonly associated with hypokalemia.[15]
+
+The J wave is an abnormal finding typically found during hypothermia. It appears as an extra deflection on an ECG at the QRS complex and ST segment junction.[16]
+
+Clinically Observe the Client
+
+When analyzing an ECG strip, it is vital to clinically observe the client for signs and symptoms that determine the significance of the dysrhythmia. For example, the more abnormal a rhythm becomes, the less blood the heart pumps, causing symptoms due to low blood pressure such as dizziness, confusion, and loss of consciousness.[17]
+
+View a supplementary YouTube video[18] on ECG interpretation basics:
+
+View a supplementary YouTube video[19] on PQRST EKG rhythm:
+
+References
+1.
+“Counting the R Waves” by Chippewa Valley Technical College is licensed by CC BY 4.0 ↵.
+2.
+This work is a derivative of StatPearls by Sattar and Chhabra and is licensed under CC BY 4.0 ↵.
+3.
+“Assessing Distance Between R Waves” by Chippewa Valley Technical College is licensed by CC BY 4.0 ↵.
+4.
+“Assessing Distance Between P Waves” by Chippewa Valley Technical College is licensed by CC BY 4.0 ↵.
+5.
+This work is a derivative of StatPearls by Sattar and Chhabra and is licensed under CC BY 4.0 ↵.
+6.
+“Measuring the PR Interval” by Chippewa Valley Technical College is licensed by CC BY 4.0 ↵.
+7.
+This work is a derivative of StatPearls by Sattar and Chhabra and is licensed under CC BY 4.0 ↵.
+8.
+“Measuring the QRS Duration” by Chippewa Valley Technical College is licensed by CC BY 4.0 ↵.
+9.
+This work is a derivative of StatPearls by Sattar and Chhabra and is licensed under CC BY 4.0 ↵.
+10.
+This work is a derivative of StatPearls by Sattar and Chhabra and is licensed under CC BY 4.0 ↵.
+11.
+“ECG-waves-segments-and-intervals-LITFL-ECG-library-3.jpg” by unknown author at LITFL is licensed under CC BY-NC-SA 4.0. Access the original image at https://litfl​.com/st-segment-ecg-library/ ↵.
+12.
+This work is a derivative of StatPearls by Sattar and Chhabra and is licensed under CC BY 4.0 ↵.
+13.
+This work is a derivative of StatPearls by Sattar and Chhabra and is licensed under CC BY 4.0 ↵.
+14.
+This work is a derivative of StatPearls by Sattar and Chhabra and is licensed under CC BY 4.0 ↵.
+15.
+This work is a derivative of StatPearls by Sattar and Chhabra and is licensed under CC BY 4.0 ↵.
+16.
+This work is a derivative of StatPearls by Sattar and Chhabra and is licensed under CC BY 4.0 ↵.
+17.
+Physical Therapy Reviewer. (n.d.). How to read an ECG. https://ptreviewer​.com​/electrocardiogram-ecg-2​/reading-an-ecg/ ↵.
+18.
+RegisteredNurseRN. (2022, March 7). EKG/ECG interpretation basics nursing NCLEX | QRS complex, P wave, T wave, PR interval [Video]. YouTube. All rights reserved. https://youtu​.be/bUF12VIgzP0 ↵.
+19.
+RegisteredNurseRN. (2015, May 21). How to memorize the PQRST EKG rhythm strip wave for anatomy & pathophysiology [Video]. YouTube. All rights reserved. https://youtu​.be/QAQiK-zRtl0 ↵.
+Go to:
+7.4. ECG PATTERNS AND DYSRHYTHMIAS
+
+Abnormal ECG waveforms indicate dysrhythmias (also referred to as arrhythmias). Some dysrhythmias can significantly affect the client’s clinical status and require rapid nurse response. Early and accurate identification of ECG patterns, assessment of the client’s clinical presentation, and knowledge of the agency’s policies and procedures regarding treatment will ensure clients receive optimal care.
+
+Recall that the electrical conduction system stimulates the mechanical pumping action of the heart. If the ventricles become unable to effectively pump blood to the rest of the body due to altered electrical signals, signs and symptoms of decreased cardiac output occur, such as decreased blood pressure and pulses, prolonged capillary refill, chest pain, shortness of breath, dizziness, confusion, or loss of consciousness. When an ECG demonstrates new abnormal findings, the nurse must immediately assess the client for signs of decreased cardiac output and respond appropriately.
+
+Some dysrhythmias can quickly lead to cardiac arrest, such as ventricular tachycardia, ventricular fibrillation, and third-degree heart block. The nurse must be aware of which rhythms require emergency assistance.
+
+Medical treatments for symptomatic dysrhythmias can include antidysrhythmic medications, cardioversion, defibrillation, and/or implantation of medical devices such as pacemakers and implantable cardioverter defibrillators (ICDs). Cardioversion and defibrillation are further discussed in the “Cardioversion and Defibrillation” section of this chapter.
+
+ECG patterns are generally classified into three categories depending on whether the signal originates from the SA node (i.e, sinus rhythms), the atria (i.e., atrial rhythms), or the ventricles (i.e., ventricular rhythms). Additionally, heart blocks refer to blocks in the normal pathway of electrical conduction through the heart and can be categorized as sinus node, atrioventricular (AV) node, or bundle branch blocks. The characteristics of each of these types of rhythms and blocks are further discussed in the following sections. A table summarizing the ECG images discussed in this chapter can be found in the “Appendix of Rhythm Strips.”
+
+Sinus Rhythms
+
+Sinus rhythm is a regular rhythm, but the rate varies depending on autonomic nervous system regulation of the sinus node. When the rhythm is regular but there is an abnormal rate, it is called “sinus arrhythmia.” Sinus arrhythmias include sinus tachycardia and sinus bradycardia. Characteristics and treatment of sinus rhythms are summarized in Table 7.4a at the end of this subsection.
+
+Normal sinus rhythm (NSR) originates from the sinus node and describes the characteristic rhythm of a healthy human heart. All components of the ECG waveform are within normal limits. See Figure 7.16[1] for an image of normal sinus rhythm.
+
+Figure 7.16
+
+Normal Sinus Rhythm
+
+A sinus rhythm faster than a normal rate (i.e., greater than 100 in adults) is called a sinus tachycardia. Sinus tachycardia is commonly caused by stress, exercise, alcohol, caffeine, and tobacco and can be resolved by addressing these causes. However, sinus tachycardia can also be caused by conditions such as hypovolemia, anemia, fever/infection, decreased oxygenation, cardiac conditions, and some medications, requiring nursing action depending upon the cause. See Figure 7.17[2] for an image of sinus tachycardia.
+
+Figure 7.17
+
+Sinus Tachycardia
+
+A sinus rhythm with a slower rate than normal range (i.e., less than 60 in an adult) is called a sinus bradycardia. Sinus bradycardia may be asymptomatic and normally occur in athletes due to a well-conditioned heart. However, it can also be symptomatic and signify a new cardiac condition or side effect of cardiac medications, requiring nursing action. See Figure 7.18[3] for an image of sinus bradycardia.
+
+Figure 7.18
+
+Sinus Bradycardia
+
+Respiratory sinus arrhythmia is typically a normal finding in young, healthy adults where the heart rhythm correlates to the respiratory cycle. As the client breathes in, the heart rate increases and then the rate slows as they breathe out.
+
+Table 7.4a
+
+Characteristics of Normal Sinus Rhythm and Common Sinus Dysrhythmias
+
+View in own window
+
+Sinus Rhythms	Patho-
+physiology	Causes	Identification	Symptoms	Nursing Interventions	Medical Treatment	Patient Education
+Normal Sinus Rhythm (NSR)	Normal conduction of the heart.	N/A	All components are within normal limits.	N/A	N/A	N/A	N/A
+Sinus Bradycardia[4]	Slowed electrical conduction in the heart.	May occur in well-conditioned athletes. Can also signify a cardiac condition or side effects of cardiac medications requiring nursing action.	All components are within normal limits except the heart rate is less than 60 beats per minute.	Many clients are asymptomatic, but if signs and symptoms occur, they are related to decreased cardiac output.	Assess for adequate cardiac output.
+Withhold cardiac medications if indicated and notify the provider.	If symptomatic, the cause is treated.
+Atropine, transcutaneous pacemaker, and placement of a permanent pacemaker may be required for chronic bradycardia.	Seek medical care for symptoms such as chest pain, shortness of breath, dizziness, confusion, or fainting.
+Sinus Tachycardia[5]	Fast electrical conduction through the heart, causing lack of filling between each beat.	Often caused by stress, exercise, alcohol, caffeine, and tobacco.
+Can also be caused by hypovolemia, anemia, fever/ infection, decreased oxygenation, cardiac conditions, and some medications.	All components are within normal limits except the heart rate is above 100 beats per minute.	Some clients are asymptomatic. Other clients have palpitations or symptoms of decreased cardiac output.	Assess for adequate cardiac output and notify the provider if indicated.
+Educate about lifestyle changes that could cause the rhythm.	If symptomatic, the underlying cause is treated. Beta-blockers, calcium channel blockers, or sinus ablation may be used to slow the rate.	Eliminate the cause of the rhythm.
+Seek medical treatment for symptoms of chest pain, shortness of breath, dizziness, confusion, or loss of consciousness.
+Respiratory Sinus Arrhythmia[6]	Rhythm correlates to the respiratory cycle; the rate increases when the client breathes in and slows when they breathe out.	Very common in young healthy adults.	All components are within normal limits except the rhythm is irregular and corresponds to the respiratory cycle.
+If the client holds their breath, the rhythm reverts to NSR.	Rare.	Notify the provider if symptomatic.	Typically, no treatment is needed.	This is a sign of a normal functioning heart.
+Atrial Rhythms
+
+Atrial rhythms originate in the atria rather than in the SA node. The P wave is positive, but its shape can be different from a normal sinus rhythm because the electrical impulse follows a different path to the AV (atrioventricular) node. Common atrial arrhythmias include premature atrial contractions, atrial fibrillation, and atrial flutter. Characteristics and treatment of common atrial dysrhythmias are summarized in Table 7.4b at the end of this subsection.
+
+Premature atrial contractions (PAC) are common in older adults and are caused by ectopic beats that originate in the atria. They are not typically treated unless the client becomes symptomatic.
+
+Atrial fibrillation (A-fib) is categorized as an “irregularly irregular rhythm.” It is characterized by atrial quivering, resulting in a lack of P waves. Clients may develop signs and symptoms of decreased cardiac output because the ventricles are not able to fill and pump the appropriate amount of blood with each beat. Nurses should assess for signs of decreased cardiac output, including fatigue, dizziness, syncope, chest pain, and shortness of breath, as well as for new signs of stroke. Clients with A-fib are at risk of stroke due to blood pooling in the atria. See Figure 7.19[7] for an image of atrial fibrillation.
+
+Figure 7.19
+
+Atrial Fibrillation
+
+Atrial flutter (A flutter) displays the atrial beats as sawtooth beats, and the PR interval is not measurable. Atrial impulses are fast and regular, with rates between 250-300, and the ventricular rate is not the same as the atrial rate. As a result, the client’s cardiac output decreases because the heart is not able to fill and pump the appropriate amount of blood with each beat. Clients with atrial flutter are also at risk for stroke. See Figure 7.20[8] for an image of atrial flutter.
+
+Figure 7.20
+
+Atrial Flutter
+
+Table 7.4b
+
+Characteristics of Common Atrial Dysrhythmias
+
+View in own window
+
+Atrial Rhythms	Pathophysiology	Causes	Identification	Symptoms	Nursing Interventions	Treatment	Patient Education
+Premature Atrial Contractions (PAC)[9]	An ectopic beat that originates in the atria.	Common in older adults; often caused by caffeine, tobacco, anxiety, and electrolyte imbalances.	Early P waves that may be closer than normal to the previous T wave.	Feelings of a skipped beat or palpitations.	Encourage lifestyle changes, such as decreased caffeine, tobacco, and alcohol intake, as well as improved stress management.	If symptomatic, then treatments are prescribed to eliminate the cause.	Seek medical treatment for symptoms of chest pain, shortness of breath, dizziness, confusion, or fainting.
+Atrial Fibrillation (A-fib)[10]	An irregular heart rhythm originating in the atria characterized by atrial quivering. This rhythm is categorized as an “irregularly irregular rhythm.”
+Clients are at increased risk for a stroke due to blood pooling in the atria.	Coronary artery disease, heart failure, high blood pressure, and cardiac irritability due to ischemia or electrolyte imbalances.	Irregular heart rate with lack of clear P waves and a wavy baseline because they are quivering.
+PR interval is not measurable.	Irregular heartbeat and possible palpitations.
+May have signs and symptoms of decreased cardiac output, including fatigue, dizziness, syncope, chest pain, and shortness of breath.	Be aware that atrial and ventricular rates are different and may affect the accuracy of blood pressure readings on automatic monitors.
+Immediately report signs of decreased cardiac output or signs of stroke.	Medications for stable A-fib include those to control rate and/or rhythm, as well as anticoagulation to prevent strokes.
+Treatments of unstable A-fib include cardioversion and/or ablation. A pacemaker may be implanted if bradycardia is present.	Seek medical care for symptoms of a stroke, such as one-sided weakness or paralysis, slurred speech, or facial drooping.
+Seek medical treatment for chest pain, shortness of breath, dizziness, confusion, or fainting.
+Atrial Flutter (A flutter)[11]	Fast, regular atrial impulses with rates between 250-300. As a result, the heart is not able to fill and pump the appropriate amount of blood with each beat. Clients are at increased risk for stroke.	Coronary artery disease, hypertension, obesity, and heart failure.	Atrial beats appear as sawtooth beats.
+PR interval is not measurable. QRS may be regular or irregular.	Shortness of breath, syncope, palpitations, and dizziness.	Be aware atrial and ventricular rates will be different.
+Monitor for signs of decreased cardiac output and stroke.	If stable, medications are prescribed for rate and/or rhythm control, as well as for anticoagulation to prevent strokes.
+If unstable, cardioversion, ablation, and/or a pacemaker may be performed.	Seek medical care for symptoms of a stroke, such as one-sided weakness or paralysis, slurred speech, or facial drooping.
+Seek medical treatment for chest pain, shortness of breath, dizziness, confusion, or fainting.
+Ventricular Rhythms
+
+Ventricular rhythms originate in the ventricles (rather than the SA node) and typically cause the heart to beat faster (i.e., ventricular tachycardia) or quiver (i.e., ventricular fibrillation). There are several different types of ventricular dysrhythmias. Many ventricular dysrhythmias are life-threatening and require immediate emergency response. Common ventricular dysrhythmias include premature ventricular tachycardia (PVC), supraventricular tachycardia, torsades de pointes, ventricular tachycardia (V-tach), and ventricular fibrillation (V-fib). Characteristics and treatment of common ventricular dysrhythmias are summarized in Table 7.4c at the end of this subsection.
+
+Some ventricular dysrhythmias may be unifocal or multifocal. Unifocal dysrhythmias causes the waveforms to look the same because the signal is originating from the same area in the heart, whereas multifocal dysrhythmias cause the waveforms to look different because the impulse is originating from different areas of the heart. Multifocal rhythms are harder to treat and are more dangerous because the impulse is not predictable and multiple areas of the heart are involved.
+
+Premature ventricular contractions (PVC) are caused by ectopic beats that originate in the ventricle, resulting in the appearance of wide, bizarre QRS complexes within an otherwise normal sinus rhythm. Although occasional PVCs are common in healthy adults with no symptoms other than occasional palpitations, increased frequency of PVCs per minute can signal a more serious condition. Bigeminy is a PVC every other beat. Trigeminy is a PVC every third beat. Couplets refer to PVCs occurring in pairs. See Figure 7.21[12] for an image of unifocal PVCs in an otherwise normal sinus rhythm. See Figure 7.22[13] for an image of PVCs occurring in couplets.
+
+Figure 7.21
+
+Sinus Rhythm With Unifocal PVCs
+
+Figure 7.22
+
+Premature Ventricular Contractions (PVCs) – Couplets
+
+R on T phenomenon occurs when a PVC occurs on a T wave and can trigger ventricular tachycardia. Medications or diseases that cause prolonged QT interval can result in R on T phenomenon.
+
+Supraventricular tachycardia (SVT) is characterized by a narrow QRS interval of 0.1 second or less and rapid heart rates over 160 beats per minute. P waves often cannot be identified due to fast rate, and cardiac output may decrease due to the inability of the ventricles to fill and pump blood. See Figure 7.23[14] for an image of supraventricular tachycardia.
+
+Figure 7.23
+
+Supraventricular Tachycardia
+
+Ventricular tachycardia (V-tach) is characterized by wide QRS complexes without visible P and T waves. The ventricular rate is often over 120 beats per minute, resulting in rapidly worsening cardiac output. The client is only able to tolerate this rapid ventricular rhythm for a short period of time before losing consciousness. V-tach requires emergency response. If the client has a pulse, synchronized cardioversion and/or intravenous antidysrhythmic medications are administered. If the client does not have a pulse, defibrillation is administered. Read details about synchronized cardioversion and defibrillation in the “Cardioversion and Defibrillation” section of this chapter. Read more information about antidysrhythmic medications in the “Antiarrhythmics” section of the “Cardiac and Renal” chapter of Open RN Nursing Pharmacology. See Figure 7.24[15] for an image of ventricular tachycardia.
+
+Figure 7.24
+
+Ventricular Tachycardia
+
+Torsades de pointes is a type of V-tach that occurs when there is a long QT interval, and a beat occurs during the QT interval. It resembles ventricular tachycardia but has a pattern of twisting points or peaks. This rhythm can rapidly develop into ventricular fibrillation and requires emergency response. See Figure 7.25[16] for an image of torsades de pointes.
+
+Figure 7.25
+
+Torsades de Pointes
+
+Ventricular fibrillation is characterized by quivering ventricles with no patterns to the waveforms, so nothing can be measured on the ECG. As a result, there are no effective contractions and no cardiac output. This is the most dangerous arrhythmia because of lack of cardiac output and requires immediate initiation of CPR and emergency response. Defibrillation is administered, along with IV antidysrhythmic medications. Read details about defibrillation in the “Cardioversion and Defibrillation” section of this chapter. Read more information about antidysrhythmic medications in the “Antiarrhythmics” section of the “Cardiac and Renal” chapter of Open RN Nursing Pharmacology. See Figure 7.26[17] for an image of ventricular fibrillation.
+
+Figure 7.26
+
+Ventricular Fibrillation
+
+Some dysrhythmias, such as asystole and pulseless electrical activity, have no electrical conduction through the ventricles, resulting in no contractions and no pulse.
+
+In asystole there are no electrical impulses, and a flat line appears on the ECG. CPR and emergency treatment are instituted, but asystole is not a shockable rhythm because there are no existing electrical impulses. See Figure 7.27[18] for an image of asystole.
+
+Figure 7.27
+
+Asystole
+
+Pulseless electrical activity (PEA) is similar to asystole because although electrical activity appears on the ECG, it is not strong enough to stimulate a ventricular contraction or a pulse. CPR and emergency treatment are initiated, but PEA is not a shockable rhythm.
+
+Table 7.4c
+
+Characteristics of Common Ventricular Dysrhythmias, Asystole, and PEA
+
+View in own window
+
+Ventricular Rhythms	Pathophysiology	Causes	Identification	Symptoms	Nursing Interventions	Treatment	Patient Education
+Premature Ventricular Contraction (PVC)[ 19 ]	Ectopic beats that originate in the ventricle. Common in healthy adults with no symptoms other than occasional palpitation.	Heart failure, high blood pressure, electrolyte imbalance, stress, alcohol, and excessive caffeine or energy drink consumption.	Wide bizarre QRS complexes within a normal underlying rhythm.
+May be single or multiple PVCs.	Palpitations and signs of decreased cardiac output depending on how frequent they are occurring.	Monitor for signs of decreased cardiac output.	If PVCs are infrequent or asymptomatic, no treatment is needed.
+Treatment for symptomatic PVCs include correcting the underlying cause and may include ablation and antiarrhythmic medication.	Educate about potential causes and lifestyle changes such as decreased caffeine and alcohol and improved stress management.
+Seek medical care for signs of decreased cardiac output.
+Supraventricular Tachycardia (SVT)[ 20 ]	The impulse to the ventricle is fast with ventricular rates often over 160 beats per minute.	Stress, caffeine, alcohol, infection, or sepsis.	Narrow-complex tachycardias with a QRS interval of 0.1 second or less. P waves cannot be identified due to the fast ventricular rate.	Chest pain, fast heartbeat, palpitations, shortness of breath, and syncope.	Prepare to administer medications to slow the heart rate.	Valsalva maneuvers and medications are used to slow the heart rate.	Seek medical care when the heart feels like it is racing or for symptoms of chest pain, shortness of breath, dizziness, confusion, or fainting.
+Ventricular Tachycardia (V-tach[ 21 ]	Ventricular rate over 120 beats per minute, causing rapidly worsening cardiac output.	Coronary artery disease, heart failure, myocarditis, heart surgery, previous damage to the heart, recreational drugs, alcohol, medications, and electrolyte imbalances.	Wide QRS complexes are the only components that are measurable.
+P and T waves are not visible.	Chest pain, shortness of breath, syncope, palpitations, and cardiac arrest. Client can only tolerate this rhythm for a short period of time before losing consciousness.	Notify the provider and obtain emergency assistance.
+Prepare to administer IV antidysrhythmic medications, cardioversion, or defibrillation.	Reversible causes are treated.
+If the client is stable, synchronized cardioversion and IV antidysrhythmic medications are administered.
+If the client is unstable, defibrillation and CPR are administered, along with IV antidysrhythmic medications.	Call 911 for chest pain, shortness of breath, or fainting.
+Torsades de Pointes[ 22 ]	A type of V-tach.	Long QT interval syndrome, certain congenital syndromes, and medications that can prolong the QT interval.	Resembles ventricular tachycardia but looks like twisting points or peaks.
+Review the first beat to determine if it started in the QT interval.	Chest pain, shortness of breath, syncope, palpitations, and cardiac arrest. Client can only tolerate this rhythm for a short period of time before losing consciousness.	Notify the provider and obtain emergency assistance. Be aware if the client is taking medications that prolong the QT interval.
+Prepare to administer IV antidysrhythmic medications, cardioversion, or defibrillation.	Reversible causes are treated.
+Synchronized cardioversion, IV magnesium, and/or IV antiarrhythmic medications are administered.
+An implantable cardiac defibrillator may be required.	Seek medical care for feelings of the heart racing or palpitations.
+Ventricular Fibrillation
+(V-fib)[ 23 ]	The ventricles are quivering with no effective contractions and no cardiac output.
+This is the most dangerous arrhythmia.	Heart disease, heart attack, heart surgery, untreated arrhythmias, electrolyte imbalances, and electrical shock.	Nothing can be measured because there is just a fibrillatory line.
+Can be coarse or fine fibrillatory waves. Coarse waves are taller than fine. Fine V-fib is harder to treat and convert to a sustaining rhythm.	Pulselessness and loss of consciousness.	Obtain emergency assistance and initiate CPR.
+Prepare to administer IV antidysrhythmic medications and defibrillation.	Reversible causes are treated. Defibrillation and IV antiarrhythmic medications administered according to ACLS algorithm.	Not applicable because the client is unconscious.
+Asystole[ 24 ]	There are no electrical impulses occurring in the heart.	Shock, heart attack, untreated arrhythmia, trauma, and toxins.	A flat line appears on the ECG.
+There is no impulse occurring, so nothing is measurable.	Client is unconscious and does not have a pulse.	Initiate CPR and obtain emergency assistance.
+Be aware systole is not a shockable rhythm.	CPR and IV epinephrine are administered, and the underlying cause is treated.	Not applicable because the client is unconscious.
+Pulseless Electrical Activity (PEA)[ 25 ]	There is electrical activity, but it is not strong enough to cause a contraction or a pulse.	Cardiac arrest, shock, untreated dysrhythmias, hypothermia, and trauma.	ECG components may be present, but the client does not have a pulse.	Client is unconscious and does not have a pulse.	Initiate CPR and obtain emergency assistance.
+Be aware PEA is not a shockable rhythm.	PEA is not a shockable rhythm. CPR and IV epinephrine are administered, and the underlying cause is treated.	Not applicable because the client is unconscious.
+Heart Block
+
+A heart block is an obstruction in the normal pathway of electrical conduction through the heart that can occur in many anatomical locations. The anatomical location of a heart block can be categorized as in the sinus node, atrioventricular (A/V) node, or bundle branches.[26]
+
+Sinus node blocks (also referred to as sinoatrial exit blocks) occur due to failed conduction of the impulses beyond the SA node, resulting in prolonger PR intervals or dropped P waves on the ECG. Common causes of sinus node blocks include sick sinus syndrome, increased vagal tone, inferior wall MI, vagal stimulation, myocarditis, and drugs (including digoxin and beta-blockers).[27]
+
+Atrioventricular (AV) blocks are conduction blocks that can occur anywhere between the SA node and Purkinje fibers. There are three variants of AV blocks: first-degree, second-degree, and third-degree. Diagnosing AV blocks requires careful measuring of the PR interval and examining the relationship of the P waves to QRS complexes.[28] Certain medications, such as beta-blockers, can contribute to or worsen AV blocks and may need adjustments per the health care provider. First-degree, second-degree, third-degree, and bundle branch blocks are further described in the following subsections. Characteristics and treatments of common heart blocks are summarized in Table 7.4d at the end of this section.
+
+First-Degree Heart Block
+
+First-degree AV block is defined as a prolonged PR interval more than 0.2 seconds. A single P wave precedes every QRS complex by a consistent length. It may be a normal finding in some individuals. Conversely, it can be an early sign of degenerative disease of the conduction system or a transient manifestation of myocarditis, drug toxicity, hypokalemia, and acute rheumatic fever. It usually does not require any treatment.[29] See Figure 7.28[30] for an image of first-degree heart block.
+
+Figure 7.28
+
+First-Degree Heart Block
+
+Second-Degree Heart Block
+
+There are two types of second-degree heart blocks: Type I and Type II.
+
+Type I
+
+Second-degree Type 1 AV block is also known as Wenckebach block. The block across the AV node or bundle of His is variable and increases with each ensuing impulse, ultimately resulting in a drop of the impulse. On an ECG, it shows a progressive prolongation of the PR interval, and then suddenly, a P wave is not followed by the QRS complex. This sequence regularly repeats itself. Most clients with Mobitz Type I second-degree AV block are asymptomatic. Mobitz Type I AV block may occur in the setting of acute myocardial ischemia or myocarditis. It may also result in clinical deterioration if the resulting ventricular rate is inadequate to maintain cardiac output. Most clients with Mobitz Type I second-degree AV block are asymptomatic and do not require specific intervention. Occasionally, clients with Mobitz Type I block are symptomatic, demonstrate hemodynamic instability, and require treatment with either atropine or cardiac pacing.[31]
+
+Type II
+
+Second-degree Type 2 AV block has a consistent PR interval and the duration may be normal, but there are dropped ventricular beats, or QRS complexes, periodically. There can be one or more dropped QRS complexes, which can result in several P waves in a row without QRS complexes following them. This is significant because when ventricular beats are dropped, there is no ventricular output, meaning there is no cardiac output for the preceding P waves. It usually occurs below the AV node at the level of the bundle of His. It clinically signifies a severe underlying heart disease that can progress to third-degree heart block. When diagnosed, it usually requires prompt treatment with a permanent pacemaker.[32] See Figure 7.29[33] for an image of second-degree heart block, Type II.
+
+Figure 7.29
+
+Second-Degree Heart Block Type II
+
+Third-Degree Heart Block
+
+Third-degree AV block, also called complete heart block, is characterized by a complete electrical dissociation between the atria and ventricles, resulting in the atria and the ventricles beating at their intrinsic rates irrespective of how the other is beating. Degenerative disease of the conduction system is the leading cause of third-degree heart block. A complete heart block may present in acute myocardial infarction. Complete heart block may be reversible with prompt revascularization, especially in inferior myocardial infarction. Elevated magnesium levels can also cause third-degree heart block. Lyme disease may be associated with a complete heart block and is potentially reversible with antibiotic therapy. In the case of irreversible or permanent complete heart block, a permanent pacemaker remains the standard treatment.[34] See Figure 7.30[35] for an image of third-degree heart block.
+
+Figure 7.30
+
+Third-Degree Heart Block
+
+Bundle Branch Blocks
+
+Bundle branch blocks (i.e., intraventricular conduction delays) result from the conduction block of either left or right bundle branches and occur within the ventricles. They are diagnosed by examining the width and configuration of the QRS complexes.[36] A generic bundle branch block is characterized by a widened QRS complex greater than 0.12 mm. To determine if it is a right or left bundle branch block, additional 12-lead EKG interpretation is necessary and is beyond the scope of this text.
+
+Table 7.4d
+
+Characteristics of Common AV Blocks
+
+AV Blocks	Pathophysiology	Causes	Identification	Symptoms	Nursing Interventions	Treatment	Patient Education
+1st-Degree AV Block	There is a slowed impulse from the AV node to the ventricles.	Heart attack, heart muscle disease, heart surgery, medications, toxins, and genetics.	The PR interval is greater than 0.20 seconds and consistent. There is one P wave for each QRS.	Typically, no symptoms.	Typically, none because asymptomatic.	Reverse underlying causes.	This is the least dangerous form of a heart block, but there is a chance it could progress to worse types of heart blocks.
+2nd-Degree Type 1 AV Block	The impulse from the AV node to the ventricles gets slower and slower with each beat until there is a dropped beat. The pattern then repeats itself.	Same as 1st-degree block.	The PR interval will become more prolonged with each beat until there is a missing beat.	Syncope, chest pain, shortness of breath, palpitations, shortness of breath, and nausea.	Treat the cause of the block if it is reversible.
+Monitor for signs of worsening decreased cardiac output.	Reverse underlying causes. If symptomatic, medications prescribed to improve cardiac output until a permanent pacemaker can be placed.	Be aware this type of block can progress to worsening blocks.
+Seek medical treatment for chest pain, shortness of breath, dizziness, confusion, or fainting.
+2nd-Degree Type 2 AV Block	The impulse from the AV node to the ventricles is variable. Some beats will be normal, and other beats will be dropped.	Same as 1st-degree block.	PR interval is consistent. It may be normal or prolonged until the QRS is dropped, resulting in only P waves for those heartbeats.	Syncope, chest pain, shortness of breath, palpitations, shortness of breath, and nausea.	Treat the cause of the block if it is reversible.
+Monitor for signs of worsening decreased cardiac output.	Reverse underlying causes.
+Symptomatic: Medications are prescribed to improve cardiac output until a permanent pacemaker can be placed.	Be aware this type of block can progress to worsening blocks.
+Seek medical treatment for chest pain, shortness of breath, dizziness, confusion, or fainting.
+3rd-Degree AV Block	The impulse from the AV node to the ventricles is blocked. The atria and ventricles beat independently of each other.	Same as 1st-degree block.	There is no correlation between the P and the QRS complex, but the P waves march out consistently and the QRS march out consistently.
+The QRS complex is the only thing that is able to be measured.	Syncope, chest pain, fatigue, and shortness of breath.	Client may have reduced cardiac output due to poor ventricular filling and slow heart rate.
+Prepare the client for a pacemaker (temporary or permanent).	Reverse underlying causes.
+A temporary pacemaker may be initiated until a permanent pacemaker can be placed.	Client will need a pacemaker. Be aware of pre-surgical treatment.
+Paced Rhythms
+
+Clients with pacemakers have a set heart rate with unique characteristics on their ECGs referred to as paced rhythms. If their heart is atrial paced (A paced), a pacer spike appears before the P wave. If their heart is ventricular paced (V paced), a pacer spike appears before the QRS complex, and the QRS complex will be wide. If their heart is atrial-ventricular (AV) paced, there will be pacer spikes before the P wave and the QRS complex, and the QRS complex will be wide. See Figure 7.31[37] for an image of a ventricular-paced rhythm with pacer spikes appearing before the QRS complex. Characteristics of paced rhythms are summarized in Table 7.4e.
+
+Figure 7.31
+
+Ventricular Paced Rhythm
+
+Table 7.4e
+
+Characteristics of Paced Rhythms
+
+View in own window
+
+Other Rhythms	Pathophysiology	Causes	Identification	Symptoms	Nursing Interventions	Treatment	Patient Education
+Paced Rhythms[38]	A client who has a pacemaker will have a set rate.	Permanent pacemakers are placed for symptomatic bradycardia, heart blocks, or other dysrhythmias.	If it is atrial paced (A paced), there is a pacer spike before the P wave.
+If it is ventricular paced (V paced), there is a pacer spike before the QRS complex. The QRS complex will be wide.
+If it is AV paced, there will be a pacer spike before the P wave and the QRS complex. The QRS complex will be wide.	No symptoms as long as the pacemaker is working appropriately.	Interpret rhythm strip; report inappropriate pacing and pacing abnormalities to the provider.	None.	Take medications as prescribed; call the provider for symptoms such as unexplained edema, shortness of breath, dizziness, hiccups or muscle twitching, or signs of infection around the insertion site. Complete pacer checks as prescribed.
+ST Segment Abnormality
+
+ST segment abnormality (elevation or depression) indicates myocardial ischemia or myocardial infarction and requires rapid emergency response. Discussion of medical treatment is beyond the scope of this text, but nurses should recognize ST abnormalities on ECGs and seek immediate emergency assistance. See Figure 7.32[39] for an image of ST elevation.
+
+Figure 7.32
+
+ST Elevation
+
+References
+1.
+“Normal Sinus Rhythm” by Deanna Hoyord is licensed under CC BY 4.0 ↵.
+2.
+“Sinus Tachycardia.jpg” by Deanna Hoyord is licensed under CC BY 4.0 ↵.
+3.
+“Sinus Bradycardia” by Deanna Hoyord is licensed under CC BY 4.0 ↵.
+4.
+Cleveland Clinic. (2022, March 7). Sinus bradycardia. https://my​.clevelandclinic​.org/health/diseases​/22473-sinus-bradycardia ↵.
+5.
+Cleveland Clinic. (2022, October 3). Tachycardia. https://my​.clevelandclinic​.org/health/diseases​/22108-tachycardia ↵.
+6.
+Cleveland Clinic. (2022, March 21). Sinus arrhythmia. http://my​.clevelandclinic​.org/health/diseases​/21666-sinus-arrhythmia ↵.
+7.
+“Atrial Fibrillation” by Deanna Hoyord is licensed under CC BY 4.0 ↵.
+8.
+“Atrial Flutter” by Deanna Hoyord is licensed under CC BY 4.0 ↵.
+9.
+Cleveland Clinic. (2021, July 27). Premature atrial contractions. https://my​.clevelandclinic​.org/health/diseases​/21700-premature-atrial-contractions ↵.
+10.
+Cleveland Clinic. (2022, May 1). Atrial fibrillation (Afib). https://my​.clevelandclinic​.org/health/diseases​/16765-atrial-fibrillation-afib ↵.
+11.
+Cleveland Clinic. (2022, September 21). Atrial flutter. https://my​.clevelandclinic​.org/health/diseases​/22885-atrial-flutter ↵.
+12.
+“Sinus Rhythm with Unifocal PVCs” by Deanna Hoyord is licensed under CC BY 4.0 ↵.
+13.
+“Bigeminy PVCs” by Deanna Hoyord is licensed under CC BY 4.0 ↵.
+14.
+“Supraventricular Tachycardia” by Deanna Hoyord is licensed under CC BY 4.0 ↵.
+15.
+“Ventricular Tachycardia” by Deanna Hoyord is licensed under CC BY 4.0 ↵.
+16.
+“Torsades de Pointes” by Deanna Hoyord is licensed under CC BY 4.0 ↵.
+17.
+“Ventricular Fibrillation” by Deanna Hoyord is licensed under CC BY 4.0 ↵.
+18.
+“Asystole” by Deanna Hoyord is licensed under CC BY 4.0 ↵.
+19.
+Cleveland Clinic. (2022, July 29). Premature ventricular contractions. https://my​.clevelandclinic​.org/health/diseases​/17381-premature-ventricular-contractions ↵.
+20.
+Cleveland Clinic. (2021, December 1). SVT (supraventricular tachycardia). https://my​.clevelandclinic​.org/health/diseases​/22152-svt-supraventricular-tachycardia ↵.
+21.
+Cleveland Clinic. (2022, June 12). Ventricular tachycardia. https://my​.clevelandclinic​.org/health/diseases​/17616-ventricular-tachycardia ↵.
+22.
+Cleveland Clinic. (2021, August 13). Torsades de pointes. https://my​.clevelandclinic​.org/health/diseases​/21915-torsades-de-pointes ↵.
+23.
+Cleveland Clinic. (2021, September 20). Ventricular fibrillation. https://my​.clevelandclinic​.org/health/diseases​/21878-ventricular-fibrillation ↵.
+24.
+Cleveland Clinic. (2022, May 3). Asystole. https://my​.clevelandclinic​.org/health/symptoms​/22920-asystole ↵.
+25.
+Cleveland Clinic. (2022, June 3). Pulseless electrical activity. https://my​.clevelandclinic​.org/health/symptoms​/23213-pulseless-electrical-activity ↵.
+26.
+This work is a derivative of StatPearls by Sattar and Chhabra and is licensed under CC BY 4.0 ↵.
+27.
+This work is a derivative of StatPearls by Sattar and Chhabra and is licensed under CC BY 4.0 ↵.
+28.
+This work is a derivative of StatPearls by Sattar and Chhabra and is licensed under CC BY 4.0 ↵.
+29.
+This work is a derivative of StatPearls by Sattar and Chhabra and is licensed under CC BY 4.0 ↵.
+30.
+“1st Degree Heart Block” by Deanna Hoyord is licensed under CC BY 4.0 ↵.
+31.
+This work is a derivative of StatPearls by Sattar and Chhabra and is licensed under CC BY 4.0 ↵.
+32.
+This work is a derivative of StatPearls by Sattar and Chhabra and is licensed under CC BY 4.0 ↵.
+33.
+“2nd Degree Type II AV Block.jpg” by Deanna Hoyord is licensed under CC BY 4.0 ↵.
+34.
+This work is a derivative of StatPearls by Sattar and Chhabra and is licensed under CC BY 4.0 ↵.
+35.
+“Third Degree Heart Block.jpg” by Deanna Hoyord is licensed under CC BY 4.0 ↵.
+36.
+This work is a derivative of StatPearls by Sattar and Chhabra and is licensed under CC BY 4.0 ↵.
+37.
+“Ventricular Paced Rhythm” by Deanna Hoyord is licensed under CC BY 4.0 ↵.
+38.
+Cleveland Clinic. (2022, February 28). Permanent pacemaker. https://my​.clevelandclinic​.org/health/symptoms​/23213-pulseless-electrical-activity ↵.
+39.
+“Sinus Inferior AMI with ST Elevation.jpg” by Deanna Hoyord is licensed under CC BY 4.0 ↵.
+Go to:
+7.5. CARDIOVERSION AND DEFIBRILLATION
+
+As a nurse becomes familiar with the various types of heart rhythms, it is important to recognize that some rhythms will require immediate intervention and an attempt to restore normal electrical activity within the heart. Without prompt intervention for certain arrhythmias, the client is at risk for cardiac arrest. With any rhythm interpretation, the nurse is responsible for assessing rhythm, identifying the rhythm, and treating the rhythm in collaboration with the medical team.
+
+The purpose of prompt rhythm identification and intervention is to reorganize the electrical conduction within the heart before significant damage can occur. In order to understand how the reorganization of electrical pathways occurs, it is important to recall the normal cardiac conduction pathways. The normal cardiac conduction pathway begins with an electrical impulse from the sinoatrial node (SA) located in the right atrium, to the atrial-ventricle node (AV) located between the atrium and ventricles, down the bundle of His branches located within the ventricular septum, to the Purkinje fibers that deliver the electrical impulses to the ventricular myocardium. As the impulses are transmitted through the ventricular myocardium, they activate the contractions of the right and left ventricles.
+
+When a client is experiencing a serious dysrhythmia, the conduction of the electrical impuse has become altered and the SA node is no longer initiating the rhythm. Cardioversion and defibrillation are used to attempt to reset the heart’s normal electrical conduction pathway and put the SA node back in charge.
+
+Cardioversion
+
+Cardioversion involves the use of low-energy electrical shocks to resume the heart’s normal electrical rhythm. It is important to remember that cardioversion is only used for dysrhythmia in which the client has a pulse. The typical rhythms that require cardioversion are paroxysmal supraventricular tachycardia (PSVT), supraventricular or narrow complex tachycardia, rapid atrial fibrillation/flutter, torsades de pointes (with a pulse), and ventricular tachycardia (with a pulse). If the client is hemodynamically stable, a provider may first attempt to convert the rhythm with the use of medications. However, if the client is unstable, immediate cardioversion may be required.
+
+When a client has a heart dysrhythmia but is hemodynamically stable, such as new onset atrial fibrillation or atrial flutter, cardioversion may be a scheduled procedure. In these cases, clients will typically have a transesophageal echocardiogram (TEE) prior to the cardioversion to assess for potential blood clots within the heart, particularly if the rhythm has persisted for greater than 48 hours or the time of rhythm onset is unknown. The TEE procedure involves the use of an ultrasound transducer inserted down into the client’s esophagus via endoscope to examine blood flow within the heart. If there is no sign of clot present, the provider can proceed to cardioversion. If a clot is present, the client may require anticoagulation or a different medical treatment to manage the arrhythmia.
+
+As with any invasive medical procedure, the client must complete informed consent prior to proceeding. The nurse ensures that a signed consent in present in the client’s medical record and the provider has explained the procedure. The nurse provides patient education about the procedure, including reminding the client they will receive sedation during the procedure, which will limit their memory of the cardioversion.
+
+When preparing the client for cardioversion, electrode patches are placed on the chest in addition to the cardioversion pads. A cardiac monitor is used to monitor the heart rhythm then synchronizes the shock to the existing electrical activity within the client’s heart. When the monitor is “synced,” it identifies the client’s R waves and administers the electrical shock during the peak of the R wave. See Figure 7.33[1] for an image of a defibrillator monitor displaying triangles above the R waves of the client’s cardiac rhythm, which indicate the monitor has been synced. This synchronization ensures the shock is delivered at the appropriate time in the electrical cycle and minimizes the risk of developing ventricular fibrillation or asystole.
+
+Figure 7.33
+
+Synchronizing the Shock With the R Wave
+
+The majority of cardiac monitors, including automated external defibrillators (AEDs), are biphasic. Biphasic monitors deliver current to the client in two directions. In the first phase, current moves from one paddle to the other. In the second phase, it reverses direction.[2] The electrical energy levels are determined by the provider and may be as low as 100 to 200 joules. To maintain a safe environment, everyone must remain clear of the client when delivering the electrical shock. No one should touch the client, and the hospital bed and oxygen equipment should be moved away from the client when the shock is delivered. Because the synced cardiac monitor will deliver the electrical shock at the optimal moment of the client’s existing cardiac electrical activity, there may be a few second delay from the time the shock is implemented to when it is actually delivered.
+
+Defibrillation
+
+Defibrillation is the immediate administration of an electrical current to help restore normal cardiac function. Defibrillation is administered when the client does not have a pulse. The typical rhythms for defibrillation are ventricular fibrillation, torsades de pointes (without a pulse), and ventricular tachycardia (without a pulse).[3] Automated external defibrillators (AEDs) search for these rhythms to determine if a client is experiencing a “shockable rhythm” that may be responsive to an electrical shock.
+
+If a client has a dysrhythmia requiring defibrillation, the nurse must understand that blood is not circulating in the client. Therefore, in addition to the shock, the client requires cardiopulmonary resuscitation (CPR) to circulate blood throughout the body. Because these dysrhythmias are life-threatening and require emergency treatment, informed consent is not obtained. It is imperative for the client to receive the defibrillation shock as rapidly as possible, but high-quality compressions must be administered to maintain perfusion of vital organs until the defibrillator is connected to the client, the rhythm interpreted by the monitor, and shock is advised.
+
+After the defibrillation monitor has arrived near the client, the pads must be placed on the client’s chest as quickly as possible to allow the monitor to analyze the rhythm. During the rhythm analysis process, is important that no one touches or moves the client. Once the monitor determines if a shock is advised, the staff should continue compressions until the monitor is charged and ready to administer shock at the required joules.
+
+The goal of rapid defibrillation is to stop the disorganized rhythm promptly so the heart’s natural pacemaker can hopefully take over with an organized rhythm. Because disorganized rhythms use a tremendous amount of oxygen in already depleted heart tissue, continuing chest compressions for at least two minutes after defibrillation is required to reoxygenate the heart tissue and decrease the risk of the heart going back into ventricular tachycardia or ventricular defibrillation.
+
+Defibrillation does not resolve asystole because an underlying electrical rhythm must be present. During asystole, the heart is in constant polarization and no electrical conduction is occurring.
+
+References
+1.
+“LIFEPAK​_20e_Defibrillator​_and_Monitor_displaying​_synchronization​_with_QRS_complexes​._(arrowheads).jpg” by StudentDoctorDG is licensed under CC BY-SA 4.0 ↵
+2.
+Li, W., Li, J., Wei, L., Wang, J., Peng, L., Wang, J., Yin, C., & Li, Y. (2021). A framework of current based defibrillation improves defibrillation efficacy of biphasic truncated exponential waveform in rabbits. Scientific Reports, 11(1), 1586-1586.  ↵10.1038/s41598-020-80521-9 [PMC free article] [PubMed] [CrossRef]
+3.
+Choi, H. J., & Noh, H. (2021). Successful defibrillation using double sequence defibrillation: Case reports. Medicine, 100(10), e24992-e24992.  ↵10.1097/MD.0000000000024992 [PMC free article] [PubMed] [CrossRef]
+Go to:
+7.6. CHECKLIST: INITIATE TELEMETRY
+
+*Disclaimer: Always follow agency policy and manufacturer recommendations
+
+Checklist: Initiate Telemetry[ 1 ],[ 2 ]
+
+Verify the provider’s order.
+Gather supplies: electrodes.
+Introduce yourself and your role to the client.
+Perform hand hygiene.
+Identify the client using two identifiers and check allergies.
+Provide privacy.
+Explain the procedure to the client regarding the purpose of telemetry, what to expect with lead placement, and telemetry monitoring.
+Prior to applying the electrodes, assess the skin and ensure it is free of excess hair and sweat. Apply the electrodes to clean, dry skin, ensuring good adherence according to manufacturer instructions. The electrodes must make contact with the skin for a clear picture of the heart’s electrical activity on the monitor.[3] Apply the electrodes to the skin. See Figure 7.34[4] for an illustration of electrode placement.[5]
+White – Right arm (RA): Infraclavicular fossa close to the right shoulder
+Black – Left arm (LA): Infraclavicular fossa close to the left shoulder
+Red – Left leg (LL): Below the rib cage on the left upper quadrant of the abdomen
+Green – Right leg (RL): Below the rib cage on the right upper quadrant of the abdomen
+Brown – (V1): Fourth intercostal space on the right sternal border
+Attach the lead wires to the electrodes.
+Observe the rhythm and print a six-second strip.
+Interpret the rhythm.
+Figure 7.34
+
+Electrode Placement for Telemetry
+
+View a YouTube video[6] showing an instructor demonstration of this skill:
+
+References
+1.
+Clinical skills: Essentials collection (1st ed.). (2021). Elsevier. ↵.
+2.
+Lippincott procedures. http://procedures​.lww.com ↵.
+3.
+Drew, B. J., Califf, R. M., Funk, M., Kaufman, E. S., Krucoff, M. W., Laks, M. M., Macfarlane, P. W., Sommargren, C., Swiryn, S., & Van Hare, G. F. (2004). Practice standards for electrocardiographic monitoring in hospital settings. Circulation , 110(17), 2721-2746. https://www​.ahajournals​.org/doi/10.1161/01​.cir.0000145144.56673.59 ↵. [PubMed]
+4.
+This image is a derivative of “Patient-monitoring-ECG-lead-configuration-A-5-electrode-lead-configuration-was-used-in.png” by Barbara Drew et al., and is licensed under CC BY 4.0. Access for free at https://www​.researchgate​.net/publication​/267740230_Insights_into​_the_Problem_of_Alarm​_Fatigue_with_Physiologic​_Monitor_Devices​_A_Comprehensive​_Observational_Study​_of_Consecutive_Intensive​_Care_Unit_Patients ↵.
+5.
+Drew, B. J., Califf, R. M., Funk, M., Kaufman, E. S., Krucoff, M. W., Laks, M. M., Macfarlane, P. W., Sommargren, C., Swiryn, S., & Van Hare, G. F. (2004). Practice standards for electrocardiographic monitoring in hospital settings. Circulation , 110(17), 2721-2746. https://www​.ahajournals​.org/doi/10.1161/01​.cir.0000145144.56673.59 ↵. [PubMed]
+6.
+Chippewa Valley Technical College. (2023, January 5). Initiating telemetry [Video]. YouTube. Video licensed under CC BY 4.0. https://youtu​.be/LvE4NrlcuE0 ↵.
+Go to:
+7.7. CHECKLIST: OBTAIN A 12-LEAD ECG
+
+*Disclaimer: Always follow agency policy and manufacturer recommendations
+
+Checklist: Obtain a 12-Lead ECG[ 1 ],[ 2 ]
+
+Verify the provider’s order.
+Obtain data related to age, gender, cardiac medications, recent blood pressure, and pain level.
+Introduce self and your role.
+Perform hand hygiene.
+Verify the client with two identifiers and check allergies.
+Explain the procedure to the client.
+Provide privacy.
+Enter demographic data as required.
+Remove oil, moisture, and/or excess hair at lead placement points.
+Open the electrode package. Check the expiration date to ensure electrodes are not expired.
+Attach four electrodes to the extremities as indicated on the electrodes.
+Attach the six chest leads in the locations described below.[3] View Figure 7.35[4] for an illustration of ECG lead placement.
+V1 – Fourth intercostal space on the right sternal border
+V2 – Fourth intercostal space at the left sternal border
+V3 – Midway between placement of V2 and V4
+V4 – Fifth intercostal space at the midclavicular line
+V5 – Left anterior axillary line on the same horizontal level as V4
+V6 – Mid-axillary line on the same horizontal level as V4 and V5
+Press the auto button and record the ECG. Ask the client to hold still while the machine is capturing the electrical activity of the heart to ensure a clear and accurate depiction of the heart’s electrical pattern.
+Inspect the tracing printout for quality. The ECG machine will provide an interpretation of the electrical activity, but a health care provider will evaluate the findings.
+If the client has an abnormal cardiac pattern, assess their level of consciousness, carotid pulse, and for complaints of chest pain or shortness of breath. Request emergency assistance if indicated.
+Remove the electrodes and clean the skin. Assess the area for redness and irritation.
+Remove gloves and perform hand hygiene.
+Provide for client comfort and safety.
+Notify the health care provider of abnormalities.
+Figure 7.35
+
+12-Lead ECG Placement
+
+View a YouTube video[5] showing an instructor demonstration of this skill:
+
+Sample Documentation:
+
+11/25/20XX 1030
+
+Obtained a routine 12-lead ECG for a client scheduled for surgery in the morning. Explained the procedure to the client. Performed the 12-lead ECG and assessed the quality of the tracing. Removed the electrodes and no signs of redness or irritation present on skin. The client tolerated the procedure well. ECG results were provided to the health care provider.
+
+Michael Jones, RN
+
+References
+1.
+Clinical skills: Essentials collection (1st ed.). (2021). Elsevier. ↵.
+2.
+Lippincott procedures. http://procedures​.lww.com ↵.
+3.
+Drew, B. J., Califf, R. M., Funk, M., Kaufman, E. S., Krucoff, M. W., Laks, M. M., Macfarlane, P. W., Sommargren, C., Swiryn, S., & Van Hare, G. F. (2004). Practice standards for electrocardiographic monitoring in hospital settings. Circulation , 110(17), 2721-2746. https://www​.ahajournals​.org/doi/10.1161/01​.cir.0000145144.56673.59 ↵. [PubMed]
+4.
+“Ecg-lead-placement.jpg” by unknown author is used under Fair Use. Access the original at https:​//nurseyourownway​.com/2016/04/20/demystifying-the-12-lead-ecg/ ↵.
+5.
+Chippewa Valley Technical College. (2023, January 5). Obtaining a 12-lead ECG [Video]. YouTube. Video licensed under CC BY 4.0. https://youtu​.be/Ud6nr-hxA80 ↵.
+Go to:
+7.8. CHECKLIST: INTERPRET AN ECG
+
+*Disclaimer: Always follow agency policy and manufacturer recommendations
+
+Checklist: Interpret an ECG
+
+Accurately calculate the ventricular rate.
+Accurately determine whether the rhythm is regular or irregular.
+Accurately assess the P waves.
+Accurately measure the PR interval.
+Accurately measure the QRS complex.
+Accurately evaluate the T waves.
+Accurately determine the QT interval.
+Accurately evaluate for other components.
+Accurately identify the type of rhythm represented.
+View a YouTube video[1] showing an instructor demonstration of this skill:
+
+References
+1.
+Chippewa Valley Technical College. (2023, January 5). Interpreting an ECG [Video]. YouTube. Video licensed under CC BY 4.0. https://youtu​.be/lMSi4LOZ7Yg ↵.
+Go to:
+7.9. SPOTLIGHT APPLICATION
+
+A 65-year-old male client with no past cardiac medical history comes into the Emergency Department complaining of palpitations and shortness of breath. He tells the triage nurse it started about two hours ago. He states he has felt these palpitations before, but they always went away after about ten minutes. The nurse attaches the ECG leads and connects the monitor. The rhythm in Figure 7.36[1] appears on the monitor.
+
+Figure 7.36
+
+Rhythm
+
+Reflection Questions:
+
+Interpret this cardiac rhythm.
+Does this rhythm require emergency assistance?
+Is this client a candidate for defibrillation or synchronized cardioversion?
+
+Answers:
+
+Here are the steps the nurse took to interpret this rhythm:
+
+The nurse calculates the ventricular rate of 120 beats per minute by counting 12 R waves in the 6-second strip (i.e., over 30 large boxes) and multiplies this by 10 to reach 120. The atrial rate cannot be calculated because there are no discernible P waves.
+The nurse classifies this rhythm as an irregularly irregular rhythm because the R waves are not equal distances apart.
+The nurse assesses the P waves. There are no P waves present, so these heartbeats are not originating in the SA node.
+The PR interval cannot be calculated because there are no P waves.
+The QRS duration ranges between 0.04 to 0.12 seconds (1 – 3 small boxes).
+The T waves cannot be evaluated in this lead because the quivering atria (i.e., P waves) obscure them.
+The ST segment cannot be evaluated in this lead because of the lack of discernible T waves.
+The QT interval cannot be evaluated in this lead because of the lack of discernible T waves.
+The quivering waves on the ECG strip between the R waves indicate the atria are quivering, which is a characteristic of atrial fibrillation.
+The nurse assesses the client for signs and symptoms of decreased cardiac output such as decreased blood pressure, decreased peripheral pulses, prolonged capillary refill, dizziness, chest pain, confusion, and loss of consciousness. The client is stable without signs of decreased cardiac output at this time.
+
+The client is diagnosed by the provider with new onset, stable atrial fibrillation. Because the client presented to the hospital within 48 hours of onset, he is a candidate for a synchronized cardioversion. The nurse anticipates an order for administration of anticoagulant medication and to set up for a cardioversion procedure by the cardiologist.
+
+The Rest of the Story:
+
+Cardioversion is completed, and the client successfully returns to a normal sinus rhythm. He is discharged the next day with a follow-up outpatient appointment with cardiology services to ensure he remains in normal sinus rhythm with prescribed medications.
+
+References
+1.
+“Rhythm​.jpg” by Deanna Hoyord is licensed under CC BY 4.0 ↵.
+Go to:
+7.10. LEARNING ACTIVITIES
+Cardiac Rhythm Flashcard Identification: Cardiac Rhythm Flashcards
+Cardiac Rhythm Interpretation Game: Rhythm Interpretation
+
+Test your knowledge using a NCLEX Next Generation-style question. You may reset and resubmit your answers to this question an unlimited number of times.
+
+Go to:
+VII. GLOSSARY
+12-lead electrocardiogram
+
+A diagnostic test (referred to as an ECG or EKG) that uses leads attached to the client’s body to record the electrical activity of the heart on special graph paper.
+
+Aorta
+
+A large artery that carries oxygen-rich blood to the rest of the body.
+
+Aortic valve
+
+The valve that opens when blood flows out of the left ventricle to the aorta.
+
+Arrhythmia
+
+Also referred to as a dysrhythmia; a chronic deviation from the normal pattern of impulse conduction and contraction.
+
+Arteries
+
+Vessels that carry oxygen-rich blood from the heart to the body’s tissues.
+
+Artifact
+
+Interference with the tracing of the cardiac pattern on an ECG.
+
+Asystole
+
+No cardiac pattern on the ECG and the client does not have a pulse.
+
+Atrial fibrillation (A-fib)
+
+An irregular heart rhythm originating in the heart’s upper chambers (atria) characterized by atrial quivering, lack of clear P waves, and a wavy baseline on the ECG tracing.
+
+Atrial flutter
+
+A condition where the heart’s upper chambers (atria) beat too quickly. This causes the heart to beat in a fast, but usually regular, rhythm and is characterized by a sawtooth pattern on the ECG tracing.
+
+Atrioventricular (AV) blocks
+
+Conduction blocks that can occur anywhere between the SA node and Purkinje fibers.
+
+Atrioventricular (AV) node
+
+Node located in the lower part of the right atrium, which carries electrical signals from the SA node to the ventricles.
+
+Atrioventricular (AV) valves
+
+The valves located between the atria and ventricles within the heart.
+
+Biphasic
+
+Two phases.
+
+Bradycardia
+
+Heart rate less than 60 beats per minute.
+
+Bundle of His
+
+A collection of cardiac cells found along the septum between the ventricles that sends electrical impulses from the AV node to the left and right bundle branches.
+
+Capillaries
+
+Small blood vessels where the body exchanges oxygen and carbon dioxide in the blood at the cellular level.
+
+Coronary arteries
+
+Blood vessels that run along the heart’s surface and carry oxygenated blood to heart tissue.
+
+Decreased cardiac output
+
+Lack of blood being pumped out of the heart by the ventricles causing signs and symptoms of decreased blood pressure, decreased pulses, increased capillary refill, dizziness, light-headedness, fainting, chest pain, or shortness of breath.
+
+Dysrhythmia
+
+Also referred to as an arrhythmia; a chronic deviation from the normal pattern of impulse conduction and contraction.
+
+Endocardium
+
+The inner layer of the heart.
+
+Epicardium
+
+The protective outer layer of the heart.
+
+Heart block
+
+A conduction block that can occur due to any obstruction in the normal pathway of electrical conduction through the heart. The anatomical location of the block can be categorized as in the sinus node, atrioventricular node, or bundle branches.
+
+Inferior vena cava
+
+Carries deoxygenated blood from the lower body.
+
+Isoelectric line
+
+The baseline of the ECG tracing.
+
+Left atrium
+
+The upper left chamber of the heart receives the oxygenated blood and pumps it through the mitral valve into the left ventricle.
+
+Left bundle branch
+
+Offshoots from the bundle of His that send electrical impulses to the left ventricle.
+
+Left ventricle
+
+The lower left chamber of the heart.
+
+Mitral valve
+
+The valve between the left atrium and left ventricle.
+
+Multifocal
+
+Dysrhythmias cause the waveforms to look different because the impulse is originating from different areas of the heart
+
+Myocardial infarction (MI)
+
+An emergency medical condition caused by a lack of blood flow to the heart muscle.
+
+Myocardium
+
+The muscular middle layer of the heart.
+
+Normal sinus rhythm (NSR)
+
+Originates from the sinus node and describes the characteristic rhythm of the healthy human heart.
+
+P-P interval
+
+The interval that represents the duration between atrial heartbeats.
+
+Pericardium
+
+The protective sac that covers the entire heart.
+
+Premature ventricular contractions (PVCs)
+
+A random ventricular contraction stimulated by an area of the heart other than the SA node and characterized by a wide, bizarre QRS complex.
+
+Pulmonary arteries
+
+Arteries that carry deoxygenated blood to the lungs.
+
+Pulmonary valve
+
+The valve that opens when blood flows from the right ventricle into the pulmonary arteries (then to the lungs).
+
+Pulmonary veins
+
+Arteries that carry oxygenated blood back to the left atrium.
+
+Purkinje fibers
+
+A network of thin filaments that carry electrical impulses that cause the ventricles to contract and pump blood out of the heart.
+
+R-R interval
+
+The interval that represents the duration between the ventricular heartbeats.
+
+R on T phenomenon
+
+When a PVC occurs on the T wave.
+
+Right atrium
+
+Two large veins called the superior vena cava and the inferior vena cava deliver oxygen-poor blood to the upper right chamber of the heart.
+
+Right bundle branch
+
+Offshoots from the bundle of His that send electrical impulses to the right ventricle.
+
+Right ventricle
+
+This lower right chamber of the heart pumps the oxygen-poor blood through the pulmonary valves and then through the pulmonary arteries to the lungs.
+
+Semilunar (SL) valves
+
+Values that open when blood flows out of the ventricles.
+
+Sinoatrial blocks
+
+Failed conduction of the impulses beyond the SA node, resulting in prolonger PR intervals or dropped P waves on the ECG
+
+Sinoatrial (SA) node
+
+Node located in the upper part of the right atrium and a major element of the conduction system.
+
+ST elevation
+
+An elevation of the ST segment on an ECG that can indicate myocardial infarction.
+
+Superior vena cava
+
+Carries deoxygenated blood from the upper body.
+
+Supraventricular tachycardia (SVT)
+
+An irregularly fast but regular heart rhythm that affects the heart’s upper chambers. SVT is also called paroxysmal supraventricular tachycardia.
+
+Tachycardia
+
+Heart rate greater than 100 bpm.
+
+Telemetry
+
+A portable device used to continuously monitor clients’ heart rhythms.
+
+Torsades de pointes
+
+A life-threatening ventricular tachycardia that can be caused from long QT intervals or magnesium deficiency.
+
+Tricuspid valve
+
+The valve between the right atrium and right ventricle.
+
+Unifocal
+
+Dysrhythmias causes the waveforms to look the same because the signal is originating from the same area in the heart
+
+Veins
+
+Carry oxygen-poor blood back to the heart.
+
+Ventricular fibrillation
+
+An abnormal heart rhythm with disorganized electrical conduction signals causing the lower chambers of the heart (ventricles) to twitch (quiver) uselessly and not pump blood to the rest of the body.
+
+Ventricular tachycardia
+
+An abnormal heart rhythm originating in the lower chambers of the heart (ventricles) characterized by regular, wide QRS complexes, no P waves, and a rate of 150-300 per minute with or without a pulse.
+
+Go to:
+APPENDIX OF RHYTHM STRIPS
+
+Alphabetized List of Selected ECG Patterns
+
+ECG Pattern	Image of Pattern
+Figure 7.37 Artifact[1]	Figure 7.37 Artifact
+Figure 7.38 Asystole[2]	Figure 7.38 Asystole
+Figure 7.39 Atrial Fibrillation[3]	Figure 7.39 Atrial Fibrillation
+Figure 7.40 Atrial Flutter[4]	Figure 7.40 Atrial Flutter
+Figure 7.41 Bradycardia[5]	Figure 7.41 Bradycardia
+Figure 7.42 First-Degree Heart Block[6]	Figure 7.42 First-Degree Heart Block
+Figure 7.43 Normal Sinus Rhythm[7]	Figure 7.43 Normal Sinus Rhythm
+Figure 7.44 Premature Ventricular Contraction (PVC) – Unifocal[8]	Figure 7.44 Premature Ventricular Contraction (PVC) – Unifocal
+Figure 7.45 Premature Ventricular Contractions (PVCs) – Couplet[9]	Figure 7.45 Premature Ventricular Contractions (PVCs) – Couplets
+Figure 7.46 Second-Degree Heart Block Type II[10]	Figure 7.46 Second-Degree Heart Block Type II
+Figure 7.47 Sinus Tachycardia[11]	Figure 7.47 Sinus Tachycardia
+Figure 7.48 ST Elevation[12]	Figure 7.48 ST Elevation
+Figure 7.49 Supraventricular Tachycardia (SVT)[13]	Figure 7.49 Supraventricular Tachycardia
+Figure 7.50 Third-Degree Heart Block[14]	Figure 7.50 Third-Degree Heart Block
+Figure 7.51 Torsades de Pointes[15]	Figure 7.51 Torsades de Pointes
+Figure 7.52 Ventricular Fibrillation[16]	Figure 7.52 Ventricular Fibrillation
+Figure 7.53 Ventricular Paced Rhythm[17]	Figure 7.53 Ventricular Paced Rhythm
+Figure 7.54 Ventricular Tachycardia[18]	Figure 7.54 Ventricular Tachycardia
+References
+1.
+“Sinus Rhythm with Artifact” by Deanna Hoyord is licensed under CC BY 4.0 ↵.
+2.
+“Asystole” by Deanna Hoyord is licensed under CC BY 4.0 ↵.
+3.
+“Atrial Fibrillation” by Deanna Hoyord is licensed under CC BY 4.0 ↵.
+4.
+“Atrial Flutter” by Deanna Hoyord is licensed under CC BY 4.0 ↵.
+5.
+“Sinus Bradycardia” by Deanna Hoyord is licensed under CC BY 4.0 ↵.
+6.
+“1st Degree Heart Block” by Deanna Hoyord is licensed under CC BY 4.0 ↵.
+7.
+“Normal Sinus Rhythm” by Deanna Hoyord is licensed under CC BY 4.0 ↵.
+8.
+“Sinus Rhythm with Unifocal PVCs” by Deanna Hoyord is licensed under CC BY 4.0 ↵.
+9.
+“Bigeminy PVCs” by Deanna Hoyord is licensed under CC BY 4.0 ↵.
+10.
+“2nd Degree Type II AV Block.jpg” by Deanna Hoyord is licensed under CC BY 4.0 ↵.
+11.
+“Sinus Tachycardia.jpg” by Deanna Hoyord is licensed under CC BY 4.0 ↵.
+12.
+“Sinus Inferior AMI with ST Elevation.jpg” by Deanna Hoyord is licensed under CC BY 4.0 ↵.
+13.
+“Supraventricular Tachycardia” by Deanna Hoyord is licensed under CC BY 4.0 ↵.
+14.
+“Third Degree Heart Block.jpg” by Deanna Hoyord is licensed under CC BY 4.0 ↵.
+15.
+“Torsades de Pointes” by Deanna Hoyord is licensed under CC BY 4.0 ↵.
+16.
+“Ventricular Fibrillation” by Deanna Hoyord is licensed under CC BY 4.0 ↵.
+17.
+“Ventricular Paced Rhythm” by Deanna Hoyord is licensed under CC BY 4.0 ↵.
+18.
+“Ventricular Tachycardia” by Deanna Hoyord is licensed under CC BY 4.0 ↵.
+Copyright Notice
+
+Licensed under a Creative Commons Attribution 4.0 International License. To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0/.
+
+Bookshelf ID: NBK594493
+Contents
+< PrevNext >

@@ -6,10 +6,12 @@ Task 1), kept as the starting point for Task 23 concept D: the red-curve style
 in a navy/emerald finance palette. Every shape, texture and line of type is
 drawn here in code; the only raster art is one licensed photo (PHOTO).
 
-AT THE SCAFFOLD the photo, the badge and the palette name are PLACEHOLDERS
-(the RGB constants below are still the clone source's crimson values), so the
-audit FAILS ("placeholder copy") and the photo step raises FileNotFoundError
-until Task 23 supplies licensed art and the finance palette.
+Task 23 Step 1 (2026-10-22) set concept D: cream paper, a deep NAVY field
+with an EMERALD accent ribbon along its lower edge and a gold hairline on its
+upper edge, a navy-duotone skyscraper photo (cover/front-art-D-SOURCE.txt),
+a Playfair title, and a muted-gold laurel seal reading 750 PRACTICE QUESTIONS
+(a true count). No crimson anywhere (Phlebotomy is cream + crimson). The back
+copy is still the compose_cover PLACEHOLDER copy (final wrap = Step 4).
 
   FRONT  paper field; a colored field whose top-left corner curves away into
          the paper, with a thin paper sliver down the upper right and a paper
@@ -23,12 +25,10 @@ until Task 23 supplies licensed art and the finance palette.
          (no box drawn).
   SPINE  dark field, serif title + author.
 
-DEPENDENCIES: cover_concepts.py (photo_fill, sibling_guard_all, FRONT_STRINGS,
-STYLES, build_final) and cover_waves.py (Canvas), which SIE plan Task 1 said
-not to copy. Until Task 23 brings them in (retitled, with the sibling-cover color guard
-named sibling_guard_all), importing this module stops with a clear message.
+DEPENDENCIES: cover_concepts.py (photo_fill, sibling_guard_all, FRONT_STRINGS)
+and cover_waves.py (Canvas), brought in at Task 23.
 
-    python3 cover_redcurve.py            # final wrap + eBook + audit + thumbs + compare sheet
+    python3 cover_concepts.py --concept d   # front concept + audit (Step 1)
 """
 import numpy as np
 from PIL import Image, ImageDraw
@@ -36,32 +36,31 @@ from scipy.ndimage import gaussian_filter, zoom as nd_zoom
 
 import compose_cover as cc
 import compose_cover_v2 as v2
-try:
-    import cover_concepts as ccp
-    import cover_waves as cw_mod
-except ImportError as exc:  # not copied at SIE Task 1 (plan); Task 23 brings them in
-    raise SystemExit("cover_redcurve.py needs cover_concepts.py and cover_waves.py, which SIE "
-                     "Task 1 did not copy. Copy and retitle them in Task 23.") from exc
+import cover_concepts as ccp
+import cover_waves as cw_mod
 from compose_cover import (BACK_AUDIENCE, BACK_BODY, BACK_DISCLAIMER, BACK_HEAD, BACK_INSIDE,
                            BACK_INSIDE_HEAD, BACK_KICK, BARCODE_INSET_IN, BARCODE_ZONE_IN, BLEED,
                            COVER, DPI, MARGIN_IN, SPINE_FOLD_CLEAR_IN, SUB1, SUB2, TH, TITLE, TW,
                            Layer, font)
 from compose_cover_v2 import circle_pts, fit, poly_alpha, put, smooth
 
-REFERENCE = COVER / "reference" / "PLACEHOLDER-style-reference.png"   # Task 23; displayed beside, never drawn from
-PHOTO = COVER / "PLACEHOLDER-front-art.jpg"   # Task 23: licensed photo + its -SOURCE.txt
+# The style reference the user sent for Phlebotomy (displayed beside, never drawn from)
+REFERENCE = COVER.parent.parent.parent / "Phlebotomy" / "Book-01-NHA-CPT" / "cover" / "reference" / "user-style-ref-envato-redcurve.png"
+PHOTO = COVER / "front-art-D.jpg"     # Pexels 30640729, see front-art-D-SOURCE.txt
 
-# ---- palette: PLACEHOLDER (clone source's crimson values) until Task 23 sets
-# the navy/emerald finance palette (no sibling-cover colors near it) ---------
-PALETTE_NAME = "PLACEHOLDER palette (Task 23: navy/emerald finance palette)"
-PAPER_C, PAPER_E = (249, 244, 235), (238, 230, 216)
-CRIMSON_T, CRIMSON_B = (178, 22, 42), (128, 10, 28)
-DUO = [(0.00, (20, 2, 6)), (0.42, (92, 8, 22)), (0.75, (162, 22, 40)), (1.00, (212, 72, 78))]   # photo tone ramp
-INK = (38, 24, 26)                    # dark serif on paper
-RED_INK = (160, 18, 36)               # red serif on paper (>= 4.5:1)
-CREAM = (250, 242, 232)               # light type on crimson
-CREAM_SOFT = (240, 214, 208)
-SPINE_T, SPINE_B = (56, 10, 20), (36, 6, 14)
+# ---- palette: navy field + emerald accent + muted gold (finance), no crimson.
+# Every value keeps clear of the sibling accents in compose_cover.SIBLING_COLOURS.
+PALETTE_NAME = "D. Navy/emerald/gold finance palette on cream paper"
+PAPER_C, PAPER_E = (249, 245, 236), (237, 231, 217)
+FIELD_T, FIELD_B = (24, 46, 88), (10, 24, 52)
+DUO = [(0.00, (4, 10, 24)), (0.42, (16, 36, 74)), (0.75, (44, 82, 130)), (1.00, (146, 172, 204))]   # photo tone ramp
+INK = (20, 30, 48)                    # dark navy serif on paper
+ACCENT_INK = (0, 100, 72)             # emerald serif on paper (>= 4.5:1)
+EMERALD, EMERALD_LT = (0, 128, 92), (96, 206, 160)
+GOLD = (176, 140, 66)                 # muted gold laurel / hairlines (not near HESI/PSI gold)
+CREAM = (250, 244, 232)               # light type on navy
+CREAM_SOFT = (214, 222, 234)
+SPINE_T, SPINE_B = (16, 32, 64), (8, 18, 40)
 FOLD_PX = 20                          # spine color carried onto front/back (KDP drift 0.0625in = 19px)
 
 # ---- shapes: (v, u) for x = F(y) edges, (u, v) for y = G(x) edges ----------
@@ -89,10 +88,10 @@ def paper(C, seed):
     C.cover[:] = 0
 
 
-def crimson(C, seed):
+def field(C, seed):
     """Crimson field color (vertical grade, faint grain) as a float image."""
     vv = np.clip(C.v, 0, 1)[..., None]
-    col = np.array(CRIMSON_T, np.float32) * (1 - vv) + np.array(CRIMSON_B, np.float32) * vv
+    col = np.array(FIELD_T, np.float32) * (1 - vv) + np.array(FIELD_B, np.float32) * vv
     col = col + 0 * C.xs[..., None]
     g = gaussian_filter(np.random.default_rng(seed).standard_normal(C.img.shape[:2]), 0.9)
     return col + (g / (g.std() + 1e-6) * 1.6)[..., None]
@@ -110,7 +109,7 @@ def duotone(img, ramp=DUO):
 
 
 def edge_shadow(C, s, inside_col, strength=0.22, width=26):
-    """Soft shadow the crimson casts onto the paper just outside an edge
+    """Soft shadow the navy field casts onto the paper just outside an edge
     (s > 0 on the paper side)."""
     k = C.k
     a = strength * np.exp(-np.maximum(s, 0) / (width * k)) * (s > 0)
@@ -149,11 +148,11 @@ def laurel(bg, cx, cy, R, k, col):
 
 
 def text_zone_guard(L, paper_a, where, pad):
-    """Every text box (+pad) must sit wholly on paper or wholly on crimson."""
+    """Every text box (+pad) must sit wholly on paper or wholly on the navy field."""
     for lab, (x0, y0, x1, y1), _ in L.items:
         reg = paper_a[max(0, y0 - pad):y1 + pad, max(0, x0 - pad):x1 + pad]
         if reg.size and reg.max() > 0.02 and reg.min() < 0.98:
-            raise SystemExit(f"{where}: text '{lab}' straddles the paper/crimson edge")
+            raise SystemExit(f"{where}: text '{lab}' straddles the paper/navy edge")
 
 
 # =========================================================================
@@ -164,6 +163,7 @@ def front_redcurve(S, tw, th, bleed):
     k = tw / TW
     y0, yb = bleed, bleed + th
     m = round(MARGIN_IN * DPI * k)
+    colw = tw - 2 * m
     C = cw_mod.Canvas(cw, ch, tw, th, 0, y0)
     paper(C, 11)
     s_tl = C.edge_sd(F_TOPLEFT, +1)                 # + on the paper (left of edge)
@@ -171,71 +171,76 @@ def front_redcurve(S, tw, th, bleed):
     s_w = v2.hcurve_sd(C, G_WAVE)                   # + on the paper (below)
     s_paper = np.maximum(np.maximum(s_tl, s_r), s_w)
     for s_ in (s_tl, s_r, s_w):
-        edge_shadow(C, s_, (70, 30, 30))
-    red_a = np.clip(0.5 - s_paper, 0, 1)            # crimson alpha
-    # crimson + duotone photo (multiplied into the crimson so it reads as one field)
-    base = crimson(C, 12)
-    pic = ccp.photo_fill(PHOTO, cw, ch, 0.56, 0.38, zoom=1.10)
+        edge_shadow(C, s_, (20, 30, 50))
+    red_a = np.clip(0.5 - s_paper, 0, 1)            # navy-field alpha
+    base = field(C, 12)
+    pic = ccp.photo_fill(PHOTO, cw, ch, 0.50, 0.45, zoom=1.0)
     duo = duotone(pic)
-    field = base * 0.08 + duo * 0.92
-    # gentle darkening toward the lower left, where the title sits
+    fld = base * 0.10 + duo * 0.90
+    # darken toward the lower left, where the title sits
     u = (C.xs - C.x0) / tw
-    dark = 1 - 0.34 * smooth((C.v - 0.26) / 0.22) * (1 - 0.45 * smooth((u - 0.60) / 0.40))
-    field *= dark[..., None]
-    C.img = C.img * (1 - red_a[..., None]) + field * red_a[..., None]
+    dark = 1 - 0.55 * smooth((C.v - 0.24) / 0.20) * (1 - 0.40 * smooth((u - 0.65) / 0.35))
+    fld *= dark[..., None]
+    C.img = C.img * (1 - red_a[..., None]) + fld * red_a[..., None]
+    # emerald accent ribbon just inside the lower wave edge, gold hairline on the top-left edge
+    rib = np.clip(np.minimum(-s_w - 14 * k, 40 * k + s_w) + 0.5, 0, 1) * (s_tl < -1) * (s_r < -1)
+    shade = 0.5 + 0.5 * np.sin((C.xs - C.x0) / (420 * k) + 0.6)
+    rcol = (np.array(EMERALD, np.float32) * (1 - shade[..., None] * 0.6)
+            + np.array(EMERALD_LT, np.float32) * shade[..., None] * 0.6)
+    C.img += (rcol - C.img) * rib[..., None]
+    hair = np.clip(3.5 * k - np.abs(s_tl + 12 * k) + 0.5, 0, 1) * (s_w < -1)
+    C.img += (np.array(GOLD, np.float32) - C.img) * hair[..., None]
     paper_a = 1 - red_a
     bg = C.rgba()
     L = Layer((cw, ch))
 
-    # ---- title on crimson, left aligned (largest the column allows)
-    lsT = int(4 * k)
-    f2 = fit(L, TITLE_W2, lambda s: pf(s, "SemiBold"), (tw - 2 * m) * 0.995, ls=lsT)
-    f1 = pf(int(f2.size * 1.42), "SemiBold")
-    f3 = fit(L, TITLE[1], lambda s: pf(s, "Regular"), (tw - 2 * m) * 0.80, ls=int(22 * k))
-    h2 = L.height(TITLE_W2, f2)
-    g1, g2 = int(0.20 * h2), int(0.42 * h2)
-    yt = y0 + round(0.355 * th)
-    xt = m - int(8 * k)
-    _, y = L.text(xt, yt, TITLE_W1, f1, WHITE_T, ls=int(10 * k), label="title:1")
-    y += g1
-    _, y = L.text(xt, y, TITLE_W2, f2, WHITE_T, ls=lsT, label="title:2")
-    y += g2
-    L.text(m, y, TITLE[1], f3, CREAM, ls=int(22 * k), label="title:band")
+    # ---- title on navy, left aligned: SIE / EXAM STUDY GUIDE / 2027
+    f1 = fit(L, TITLE_W1, lambda s: pf(s, "SemiBold"), colw * 0.66, ls=int(12 * k))
+    f1 = pf(min(f1.size, int(0.25 * th)), "SemiBold")
+    f2 = fit(L, BAND_D, lambda s: pf(s, "Regular"), colw * 0.93, ls=int(14 * k))
+    f3 = pf(int(f2.size * 1.25), "SemiBold")
+    h1 = L.height(TITLE_W1, f1)
+    yt = y0 + round(0.335 * th)
+    xt = m - int(10 * k)
+    _, y = L.text(xt, yt, TITLE_W1, f1, WHITE_T, ls=int(12 * k), label="title:1")
+    y += int(0.16 * h1)
+    _, y = L.text(m, y, BAND_D, f2, CREAM, ls=int(14 * k), label="title:2")
+    y += int(0.22 * L.height(BAND_D, f2))
+    L.text(m, y, YEAR, f3, EMERALD_LT, ls=int(10 * k), label="title:3")
 
     # ---- laurel seal in the paper corner
-    R = 0.110 * tw
+    R = 0.112 * tw
     bcx, bcy = m + R * 1.10, y0 + round(0.42 * DPI * k) + R * 1.10
-    laurel(bg, bcx, bcy, R, k, RED_INK)
+    laurel(bg, bcx, bcy, R, k, GOLD)
     fb = fit(L, BADGE_NUM, lambda s: pf(s, "Bold"), R * 0.98)
     fs = fit(L, "QUESTIONS", lambda s: font("Montserrat-Bold.ttf", s), R * 0.92, ls=int(5 * k))
     gap = int(0.07 * R)
     hb, hs = L.height(BADGE_NUM, fb), L.height("Q", fs)
     yy = bcy - (hb + 2 * hs + 2 * gap) / 2 - int(0.04 * R)
-    _, yy = L.ctext(bcx, yy, BADGE_NUM, fb, RED_INK, label="badge:number")
+    _, yy = L.ctext(bcx, yy, BADGE_NUM, fb, INK, label="badge:number")
     for s_ in ("PRACTICE", "QUESTIONS"):
-        _, yy = L.ctext(bcx, yy + gap, s_, fs, INK, ls=int(5 * k), label="badge:" + s_.lower())
+        _, yy = L.ctext(bcx, yy + gap, s_, fs, ACCENT_INK, ls=int(5 * k), label="badge:" + s_.lower())
 
     # ---- lower paper wave: subtitle (dark serif) and author, bottom-up
-    fa = pf(62 * k, "SemiBold")
+    fa = pf(60 * k, "SemiBold")
     ah = L.height("E", fa)
     ay = yb - m - ah
     L.text(m, ay, AUTHOR_SC, fa, INK, ls=int(14 * k), label="author")
     rule_y = ay - int(46 * k)
-    ImageDraw.Draw(bg).rectangle([m, rule_y, m + int(150 * k), rule_y + max(2, int(5 * k))], fill=RED_INK)
-    fsub1 = pf(60 * k, "Medium")
-    fsub2 = pf(60 * k, "Bold")
+    ImageDraw.Draw(bg).rectangle([m, rule_y, m + int(150 * k), rule_y + max(2, int(5 * k))], fill=GOLD)
+    fsub1 = pf(60 * k, "Bold")
+    fsub2 = pf(58 * k, "Medium")
     lh = int(L.height("Ag", fsub1) + 18 * k)
-    lines = [(ln, fsub1, INK) for ln in SUB1_W] + [(ln, fsub2, RED_INK) for ln in SUB2_W]
-    sy = rule_y - int(60 * k) - len(lines) * lh
-    for ln, f_, c_ in lines:
-        L.text(m, sy, ln, f_, c_, label="subtitle:" + ("2" if f_ is fsub2 else "1"))
+    lines = [(ln, fsub1, ACCENT_INK, "1") for ln in SUB1_W] + [(ln, fsub2, INK, "2") for ln in SUB2_W]
+    sy = rule_y - int(56 * k) - len(lines) * lh
+    for ln, f_, c_, n_ in lines:
+        L.text(m, sy, ln, f_, c_, label="subtitle:" + n_)
         sy += lh
 
     text_zone_guard(L, paper_a, "front", int(20 * k))
-    # badge rings + laurel must stay on paper
     disc = np.asarray(poly_alpha(bg.size, [circle_pts(bcx, bcy, R * 1.24)])) > 0
     if (red_a[disc] > 0.02).any():
-        raise SystemExit("front: laurel seal touches the crimson field")
+        raise SystemExit("front: laurel seal touches the navy field")
     a_ = np.asarray(bg.convert("RGB"), np.float32)
     L.sibling_nudged = ccp.sibling_guard_all(a_, red_a > 0.5)
     bg = Image.fromarray(np.dstack([a_, np.full(a_.shape[:2], 255, np.float32)]).astype(np.uint8), "RGBA")
@@ -246,9 +251,11 @@ def front_redcurve(S, tw, th, bleed):
     return bg, L
 
 
-TITLE_W1, TITLE_W2 = TITLE[0].split()
-WHITE_T = (252, 248, 242)
-BADGE_NUM = "PLACEHOLDER"                     # Task 23: a true count of the built book
+TITLE_W1 = ccp.EXAM                           # "SIE"
+BAND_D = ccp.BAND                             # "EXAM STUDY GUIDE"
+YEAR = ccp.YEAR                               # "2027"
+WHITE_T = (252, 249, 242)
+BADGE_NUM = cc.BADGE[0]                       # "750": a true count (600 chapter + 2 x 75)
 AUTHOR_SC = cc.AUTHOR                         # "ELLIOT MAYFIELD"
 SUB1_W = ["750 Practice Questions,", "2 Full-Length Practice Exams and"]
 SUB2_W = ["Plain-English Review for the", "Securities Industry Essentials Exam"]
@@ -264,9 +271,9 @@ def back_redcurve(S, pw, ph, extra=0):
     C = cw_mod.Canvas(pw, ph, TW, TH, pw - TW, BLEED)
     paper(C, 21)
     s = -v2.hcurve_sd(C, G_BACK)                     # + on the paper (above the curve)
-    edge_shadow(C, s, (70, 30, 30))
+    edge_shadow(C, s, (20, 30, 50))
     red_a = np.clip(0.5 - s, 0, 1)
-    C.img = C.img * (1 - red_a[..., None]) + crimson(C, 22) * red_a[..., None]
+    C.img = C.img * (1 - red_a[..., None]) + field(C, 22) * red_a[..., None]
     bg = C.rgba()
     L = Layer((pw, ph))
     m = round(MARGIN_IN * DPI)
@@ -276,13 +283,13 @@ def back_redcurve(S, pw, ph, extra=0):
     e2 = extra // 2
     # ---- paper half
     y = BLEED + int(0.62 * DPI)
-    _, y = L.ctext(cx, y, BACK_KICK, font("Montserrat-SemiBold.ttf", 36), RED_INK, ls=6, label="kicker")
+    _, y = L.ctext(cx, y, BACK_KICK, font("Montserrat-SemiBold.ttf", 36), ACCENT_INK, ls=6, label="kicker")
     y += 70 + e2
     ft = fit(L, "SIE EXAM", lambda s_: pf(s_, "SemiBold"), colw * 0.86, hi=240)
     w1, w2 = L.width(BACK_TITLE[0], ft), L.width(BACK_TITLE[1], ft)
     x0 = cx - (w1 + w2) / 2
     L.text(x0, y, BACK_TITLE[0].strip(), ft, INK, label="title:1")
-    _, y = L.text(x0 + w1, y, BACK_TITLE[1], ft, RED_INK, label="title:2")
+    _, y = L.text(x0 + w1, y, BACK_TITLE[1], ft, ACCENT_INK, label="title:2")
     y += 40
     f3 = fit(L, BACK_TITLE[2], lambda s_: pf(s_, "Regular"), colw * 0.62, ls=16, hi=200)
     _, y = L.ctext(cx, y, BACK_TITLE[2], f3, INK, ls=16, label="title:3")
@@ -290,20 +297,20 @@ def back_redcurve(S, pw, ph, extra=0):
     _, y = L.ctext(cx, y, BYLINE, pf(58, "Regular"), INK, label="byline")
     y += 60 + e2
     d = ImageDraw.Draw(bg)
-    d.rectangle([cx - 90, y, cx + 90, y + 5], fill=RED_INK)
-    put(bg, poly_alpha(bg.size, [[(cx, y - 14), (cx + 16, y + 2), (cx, y + 18), (cx - 16, y + 2)]]), RED_INK)
+    d.rectangle([cx - 90, y, cx + 90, y + 5], fill=ACCENT_INK)
+    put(bg, poly_alpha(bg.size, [[(cx, y - 14), (cx + 16, y + 2), (cx, y + 18), (cx - 16, y + 2)]]), ACCENT_INK)
     y += 70 + e2
     fb = pf(52, "Regular")
     for ln in v2.balanced_wrap(L, BACK_BODY, fb, colw) if len(L.wrap(BACK_BODY, fb, colw)) == 2 else L.wrap(BACK_BODY, fb, colw):
         L.text(xl, y, ln, fb, INK, label="body")
         y += 80
     paper_bottom = y
-    # ---- crimson half (starts below the curve's lowest point over the column)
+    # ---- navy half (starts below the curve's lowest point over the column)
     ys_curve = [BLEED + float(np.interp((x - (pw - TW)) / TW, *np.array(G_BACK).T)) * TH
                 for x in np.linspace(xl, xr, 30)]
     y = int(max(ys_curve)) + 120 + e2
     if paper_bottom > min(ys_curve) - 60:
-        raise SystemExit(f"back: description runs into the crimson curve ({paper_bottom} > {min(ys_curve) - 60:.0f})")
+        raise SystemExit(f"back: description runs into the navy curve ({paper_bottom} > {min(ys_curve) - 60:.0f})")
     fh = fit(L, BACK_HEAD[1], lambda s_: pf(s_, "Bold"), colw * 0.62, hi=150)
     _, y = L.text(xl, y, BACK_HEAD[0], fh, CREAM, label="head:1")
     y += 22
@@ -334,7 +341,7 @@ def back_redcurve(S, pw, ph, extra=0):
     if y > limit:
         raise SystemExit(f"back copy overflows (y={y}, limit={limit})")
     L.slack = limit - y
-    d.line([(xl, dy - 40), (xl + dis_w, dy - 40)], fill=(208, 120, 128), width=2)
+    d.line([(xl, dy - 40), (xl + dis_w, dy - 40)], fill=(120, 150, 190), width=2)
     for ln in dl:
         L.text(xl, dy, ln, f_d, CREAM_SOFT, label="disclaimer")
         dy += 48
@@ -386,10 +393,10 @@ def spine_serif(sw, ph, pages):
 # =========================================================================
 # Style registration + build
 # =========================================================================
-STYLE = dict(key="R", name="R. Red curve: ivory paper, crimson curved field, red-duotone photo, serif title, laurel seal",
+STYLE = dict(key="D", name="D. Cream paper, sweeping navy field with emerald ribbon, navy-duotone skyline, serif title, gold laurel seal",
              front=front_redcurve, back_fn=back_redcurve, sp_top=SPINE_T, sp_bot=SPINE_B,
-             acc=CREAM, body=CREAM, disc=CREAM_SOFT, rule=(208, 120, 128),
-             spine_title=(246, 236, 226), spine_author=(236, 150, 150), credit=None,
+             acc=CREAM, body=CREAM, disc=CREAM_SOFT, rule=(120, 150, 190),
+             spine_title=(246, 240, 228), spine_author=EMERALD_LT, credit=None,
              strings=ccp.FRONT_STRINGS + [BYLINE, " ".join(BACK_TITLE), BADGE_NUM, PALETTE_NAME])
 _orig_back, _orig_spine = v2.back_v2, cc.spine
 
@@ -399,7 +406,7 @@ def _back_dispatch(S, pw, ph, extra=0):
 
 
 def _spine_dispatch(sw, ph, pages):
-    return spine_serif(sw, ph, pages) if cc.T.get("key") == "R" else _orig_spine(sw, ph, pages)
+    return spine_serif(sw, ph, pages) if cc.T.get("key") == "D" else _orig_spine(sw, ph, pages)
 
 
 v2.back_v2 = _back_dispatch
@@ -438,6 +445,6 @@ def compare_reference():
 
 
 if __name__ == "__main__":
-    v2.FOLD_BAND_IN = FOLD_PX / DPI          # back-side fold band in v2.build_wrap: 20 px, not 0.15 in
-    ccp.build_final("redcurve")
-    compare_reference()
+    # Step 1 renders concept D through cover_concepts.py (front, audit, compare
+    # sheets). The final wrap (Step 4) is built only after the user's pick.
+    raise SystemExit("Run: python3 cover_concepts.py --concept d")

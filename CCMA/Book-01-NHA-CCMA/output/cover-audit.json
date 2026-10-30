@@ -1,0 +1,14 @@
+{
+  "geometry": {
+    "pages": 398,
+    "spine_in": 0.896,
+    "w_px": 5445,
+    "h_px": 3376,
+    "w_in": 18.15,
+    "h_in": 11.253,
+    "expected_w_in": 18.146,
+    "expected_h_in": 11.25
+  },
+  "violations": [],
+  "n_text": 55
+}

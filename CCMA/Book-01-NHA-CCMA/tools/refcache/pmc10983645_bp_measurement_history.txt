@@ -1,0 +1,1857 @@
+https://pmc.ncbi.nlm.nih.gov/articles/PMC10983645/	fetched 2026-10-29
+. 2024 Apr 1;30:9. doi:
+10.1186/s40885-024-00268-7
+
+History and evolution of blood pressure measurement
+
+Su A Noh
+
+Su A Noh
+
+1
+Cardiovascular Center, Department of Internal Medicine, Seoul National University Bundang Hospital, 82, Gumi-Ro 173 Beon-Gil, Bundang-Gu, Seongnam-Si, Gyeonggi-Do 13620 South Korea
+
+Find articles by
+Su A Noh
+
+1
+,
+Hwang-Soo Kim
+
+Hwang-Soo Kim
+
+1
+Cardiovascular Center, Department of Internal Medicine, Seoul National University Bundang Hospital, 82, Gumi-Ro 173 Beon-Gil, Bundang-Gu, Seongnam-Si, Gyeonggi-Do 13620 South Korea
+
+Find articles by
+Hwang-Soo Kim
+
+1
+,
+Si-Hyuck Kang
+
+Si-Hyuck Kang
+
+1
+Cardiovascular Center, Department of Internal Medicine, Seoul National University Bundang Hospital, 82, Gumi-Ro 173 Beon-Gil, Bundang-Gu, Seongnam-Si, Gyeonggi-Do 13620 South Korea
+
+2
+Department of Internal Medicine, Seoul National University, Seoul, South Korea
+
+Find articles by
+Si-Hyuck Kang
+
+1,
+2,
+✉
+,
+Chang-Hwan Yoon
+
+Chang-Hwan Yoon
+
+1
+Cardiovascular Center, Department of Internal Medicine, Seoul National University Bundang Hospital, 82, Gumi-Ro 173 Beon-Gil, Bundang-Gu, Seongnam-Si, Gyeonggi-Do 13620 South Korea
+
+2
+Department of Internal Medicine, Seoul National University, Seoul, South Korea
+
+Find articles by
+Chang-Hwan Yoon
+
+1,
+2
+,
+Tae-Jin Youn
+
+Tae-Jin Youn
+
+1
+Cardiovascular Center, Department of Internal Medicine, Seoul National University Bundang Hospital, 82, Gumi-Ro 173 Beon-Gil, Bundang-Gu, Seongnam-Si, Gyeonggi-Do 13620 South Korea
+
+2
+Department of Internal Medicine, Seoul National University, Seoul, South Korea
+
+Find articles by
+Tae-Jin Youn
+
+1,
+2
+,
+In-Ho Chae
+
+In-Ho Chae
+
+1
+Cardiovascular Center, Department of Internal Medicine, Seoul National University Bundang Hospital, 82, Gumi-Ro 173 Beon-Gil, Bundang-Gu, Seongnam-Si, Gyeonggi-Do 13620 South Korea
+
+2
+Department of Internal Medicine, Seoul National University, Seoul, South Korea
+
+Find articles by
+In-Ho Chae
+
+1,
+2
+
+1
+Cardiovascular Center, Department of Internal Medicine, Seoul National University Bundang Hospital, 82, Gumi-Ro 173 Beon-Gil, Bundang-Gu, Seongnam-Si, Gyeonggi-Do 13620 South Korea
+
+2
+Department of Internal Medicine, Seoul National University, Seoul, South Korea
+
+✉
+Corresponding author.
+
+Received 2023 Nov 4; Accepted 2024 Feb 27; Collection date 2024.
+
+© The Author(s) 2024
+
+Open Access
+This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article's Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not included in the article's Creative Commons licence and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission directly from the copyright holder. To view a copy of this licence, visit
+http://creativecommons.org/licenses/by/4.0/
+. The Creative Commons Public Domain Dedication waiver (
+http://creativecommons.org/publicdomain/zero/1.0/
+) applies to the data made available in this article, unless otherwise stated in a credit line to the data.
+
+PMC Copyright notice
+
+PMCID: PMC10983645 PMID:
+38556854
+
+Abstract
+
+Hypertension is the leading cause of morbidity and mortality worldwide. Hypertension mostly accompanies no symptoms, and therefore blood pressure (BP) measurement is the only way for early recognition and timely treatment. Methods for BP measurement have a long history of development and improvement. Invasive method via arterial cannulation was first proven possible in the 1800’s. Subsequent scientific progress led to the development of the auscultatory method, also known as Korotkoff’ sound, and the oscillometric method, which enabled clinically available BP measurement. However, hypertension management status is still poor. Globally, less than half of adults are aware of their hypertension diagnosis, and only one-third of them being treated are under control. Novel methods are actively investigated thanks to technological advances such as sensors and machine learning in addition to the clinical needs for easier and more convenient BP measurement. Each method adopts different technologies with its own specific advantages and disadvantages. Promises of novel methods include comprehensive information on out-of-office BP capturing dynamic short-term and long-term fluctuations. However, there are still pitfalls such as the need for regular calibration since most novel methods capture relative BP changes rather than an absolute value. In addition, there is growing concern on their accuracy and precision as conventional validation protocols are inappropriate for cuffless continuous methods. In this article, we provide a comprehensive overview of the past and present of BP measurement methods. Novel and emerging technologies are also introduced with respect to their potential applications and limitations.
+
+Graphical Abstract
+
+Keywords:
+Blood pressure, Auscultatory, Oscillometry, Photoplethysmography, Novel technology
+Introduction
+
+High blood pressure (BP) is the one of main causes of mortality and morbidity across the world [
+1
+,
+2
+]. The World Health Organization estimates that approximately 40% of adults have hypertension [
+3
+,
+4
+] and that 9.4 million deaths each year are attributable to elevated BP [
+5
+]. The prevalence is reported to be 28% among adults aged 20 in Korea [
+6
+] with large variations across the world. The number of people with hypertension doubled from 1990 to 2019 globally [
+7
+].
+
+BP measurement obtained out of office is gaining importance. BP changes every moment according to the time of a day and the season of a year, and depending on various factors such as temperature, emotion, and physical activity [
+8
+]. Single time office BP measurement does not reflect the lifetime track of a person’s BP. White-coat hypertension occurs in 15 to 30% of subjects with an elevated office BP [
+9
+], and masked hypertension is estimated to occur in 10 to 30% of adults [
+10
+]. Both conditions are associated with a high risk mortality comparable to sustained hypertension [
+11
+]. Contemporary clinical guidelines strongly recommend that the diagnosis of hypertension be confirmed by out-of-office BP measurements at least before starting treatment [
+12
+–
+14
+].
+
+The BP measurement method has a long history in clinical medicine. BP used to be measured in the office using invasive or auscultatory methods. The advent of the oscillometric method has enabled automated and out-of-office BP monitoring. Now consumers can purchase home BP devices at a reasonable price and take BP measurements at their convenience within minutes. Despite such innovations, hypertension management is still far from perfect. Novel methods for more convenient BP measurements are being pursued thanks to advances in digital technologies. Key features include cuffless measurement, wearable devices instead of a bulky machine, and ambient continuous monitoring rather than single time snapshot measurement. Many cuffless devices are present on the market [
+15
+]. Each one has a different technology and purpose and a specific pitfall as well.
+
+Novel cuffless devices hold the potential to transform hypertension management. Convenient measurement embedded in wearable devices and smartphones might help find unrecognized hypertension and better identify white-coat and masked hypertension. Continuous monitoring could guide a better lifestyle for hypertensive patients. Detailed information on ambulatory BP and circadian variations would motivate patients with hypertension to be more aware of their treatment status. However, novel technology still has limitations such as the need for calibration at regular intervals with a cuff-based device. Accuracy has been the subject of debate [
+16
+]. Lack or paucity of validation studies poses a barrier to widespread use in clinical practice [
+17
+,
+18
+].
+
+This review article has three primary objectives: (1) to provide a comprehensive overview of the history of BP measurement technologies and contemporary validation protocols, (2) to examine the evidence for novel technologies currently available in the market, and (3) to introduce emerging technologies with potential applications in the future. Science around BP measurement has a long history. Physicians and scientists have contributed to the development and validation of new technologies and devices. BP is now considered a single reliable treatment target and surrogate marker supported by sound evidence from observational studies and randomized controlled trials. For clinicians who desire to adopt a novel technology into their practice, it is crucial to understand its specific advantages and disadvantages. Scientists who are eager to develop an innovative method also need to appreciate the history of BP measurement and the importance of validation protocols.
+Current methods of BP measurement
+
+In this section, we will briefly describe BP measurement methods used currently (Fig.
+1
+). History of BP measurement dates back to approximately 300 years ago. Understanding past and contemporary methods is crucial for a critical analysis of the advantages and disadvantages of emerging technologies.
+
+Fig. 1.
+
+Open in a new tab
+
+Conventional BP measurement methods. (
+A
+) Invasive arterial BP monitor, (
+B
+) Auscultatory method, and (
+C
+) Oscillometric methods. SBP indicates systolic blood pressure; MBP, mean blood pressure; DBP, diastolic blood pressure
+Invasive method
+
+Since Stephen Hales first reported invasive BP measurement in a horse [
+19
+], invasive arterial BP (ABP) monitors have been considered the ground truth as it is the only available method to directly measure BP.
+
+ABP monitoring is an invasive procedure and requires trained personnel. Possible complications include hemorrhage, hematoma, thrombi, infection, vascular insufficiency, arterial injury, accidental intra-arterial infection of drugs and nerve injuries [
+20
+]. With the advent of non-invasive methods, ABP monitoring is currently used with limited indications such as in patients who undergo surgery or are admitted to the intensive care units (ICUs) [
+21
+,
+22
+]. In addition, it should be noted that ABP measured at the radial artery may not be the same as the aortic pressure or ABP measured at other arteries such as the aorta of brachial artery because of pulse pressure amplification due to the conducting vessel compliance and wave reflection phenomena [
+23
+].
+Auscultatory method
+
+Nicolai Sergeivich Korotkoff, a Russian surgeon, reported auscultatory BP measurement using a stethoscope and an inflatable cuff in 1905 [
+24
+,
+25
+]. A cuff that encircles the upper arm is inflated above systolic pressure to block the brachial artery blood flow. As the cuff gradually deflates, re-establishment of pulsatile blood flow generates the so-called “Korotkoff sound”. It is commonly thought that the Korotkoff sounds arise from turbulent blood flow through a collapsed artery segment. However, the exact mechanism is yet to be known and there are many other theories for the origin of the sounds [
+26
+].
+
+Korotkoff’s important contribution has made non-invasive BP measurement accessible in clinics. However, there are downsides to this method as well. First, this Korotkoff sound method tends to underestimate SBP and overestimate DBP compared to direct intra-arterial BP measurement [
+27
+,
+28
+]. It has been shown that, blood flow under the cuff does not begin when cuff pressure falls just below SBP leading to a delay in the generation of Korotkoff sounds [
+26
+]. Second, the auscultatory method may not be accurate in patients with severe atherosclerosis. The auscultatory gap refers to the phenomenon of disappearance and reappearance of Korotkoff sounds during cuff deflation usually below the systolic pressure that spans for between 10 and 50 mmHg [
+29
+]. It may cause underestimation of SBP, and has been shown to be more frequent in patients with severe vascular atherosclerosis and/or arterial stiffness [
+30
+]. Third, there may be inter-observer and intra-observer errors [
+31
+].
+
+While the mercury sphygmomanometer had long been regarded as the gold standard, medical use of mercury is now banned in many countries due to safety and environmental concerns [
+32
+]. Aneroid and hybrid sphygmomanometers are suitable alternatives [
+33
+,
+34
+]. Because their accuracy may degrade over time, they need to be calibrated at regular intervals (commonly every 6 to 12 months).
+Oscillometric method
+
+An oscillometric method has been suggested since 1870’s [
+35
+]. Posey et al. discovered in 1969 that the cuff pressure at the maximal oscillation is a reasonable estimate of the mean arterial pressure [
+36
+]. Geddes et al. subsequently reported that particular points of the oscillogram correspond with systolic and diastolic BP [
+37
+]. They suggested systolic and diastolic pressure at a point when the cuff pressure oscillations were about one half and 0.8 of their maximum amplitude, respectively. Dinamap (an acronym for “device for indirect noninvasive mean arterial pressure”) was the first commercially produced automatic oscillometric BP monitor, which was marketed Applied Medical Research in 1976 [
+38
+,
+39
+]. The device was made possible by the emergence of Intel’s first microprocessor and the availability of a new miniature pressure transducer. Since the introduction of oscillometric devices, the theory has been refined and technology has improved over time [
+40
+].
+
+As with an auscultatory method, this technique also uses a cuff that encircles and can compress limbs [
+41
+]. The main difference is its capability of sensing the parameter identification points and identifying BP values by reading the cuff pressure. Contemporary oscillometric devices mostly acquire mean BP from the maximal oscillation, but the specific algorithm to determine systolic and diastolic BP is proprietary to the manufacturers and kept confidential. Oscillometric methods have made BP measurement available both in and out of office as well as ambulatory BP monitoring without the need for trained persons.
+Validation methods for oscillometric devices
+
+There are variations in the specific algorithms between different manufacturers and different products even from the same manufacturer among oscillometric devices. Each algorithm is kept proprietary and not disclosed outside the manufacturer. No requirements exist to report even when the algorithms are modified by the device manufacturer. Obviously, different devices are not interchangeable and the accuracy and precision of each device need to be validated [
+42
+].
+
+Unfortunately, there is no validation requirement for marketing a BP device in the United States [
+43
+]. A review article by Cohen et al. nicely explains why the Food and Drug Administration (FDA) clearance (not “approval”) process for BP devices does not mandate validation data [
+44
+]. Many devices are sold on the market without rigorous validation, or manufacturers have declined to share validation data when queried [
+45
+]. There have been efforts from independent scientific societies to validate BP devices in the market and make the information available to consumers [
+46
+,
+47
+].
+
+Main validation protocols for oscillometric devices are summarized in Table
+1
+. Validation criteria for oscillometric devices worth attention for future discussion on novel cuffless devices. The protocols commonly require that test device BP be compared with reference BP measurement, typically an auscultatory method, in the same arm sequentially. Auscultation is performed simultaneously by two trained observers blinded to each other’s readings and to the measurements taken with the test device. Between-observer agreement of ≤4 mm Hg is required to obtain an acceptable reference standard measurement. Four reference standard measurements bracketing 3 device measurements taken in alternating fashion are used for analysis. Criteria for subject selection and methods of analysis are protocol specific.
+
+Table 1.
+
+Major blood pressure device validation protocols
+
+Protocol
+
+Year published
+
+Sample size required (No. of paired readings)
+
+Criteria indicating a valid device
+
+BHS [
+48
+]
+
+1990
+
+85 (255)
+
+Device graded from A to D. Grade A is the highest level of accuracy and requires that the percentage of readings with a difference between the device-under-test and the reference sphygmomanometer of ≤5, 10, and 15 mm Hg be 65, 85, and 95%, respectively.
+
+ESH International Protocol [
+49
+]
+
+2010
+
+33 (99)
+
+Pass requirements are split into 2 phases and are based on the number of measurements with differences between the device-under-test and reference sphygmomanometer of ≤5, 10, and 15 mm Hg. See protocol for details. This protocol is being phased out, to be replaced by a joint universal AAMI/ESH/ISO validation protocol requiring 85 subjects.
+
+AAMI/ANSI/ISO [
+50
+]
+
+2013
+
+85 (255)
+
+• Criterion 1: when analyzed as 255 paired determinations, the mean difference between the device-under-test and reference sphygmomanometer is < 5.0 mm Hg, and the SD of the difference is < 8.0 mm Hg.
+
+• Criterion 2: when analyzed as 85 paired determinations, the SD of the difference between the device-under-test and reference sphygmomanometer is < 4.79 to 6.95 mm Hg (the actual threshold varies according to the mean difference observed. See protocol for details).
+
+AAMI/ESH/ISO [
+51
+]
+
+2018
+
+85
+
+• A device is considered acceptable if its estimated probability of a tolerable error (≤10 mmHg) is at least 85%.
+
+• The mean BP difference (test versus reference) and its SD, criteria 1 and 2 of the ANSI/AAMI/ISO 81060–2, to be applied for systolic and diastolic BP.
+
+Open in a new tab
+
+AAMI
+indicates Association for the Advancement of Medical Instrumentation,
+ANSI
+American National Standards Institute,
+BHS
+British Hypertension Society,
+ESH
+European Society of Hypertension, and
+ISO
+International Organization for Standardization
+The AAMI/ESH/ISO standard published in 2018 is now considered the universal standard and most widely used [
+51
+]. According to the protocol, a device is considered acceptable if its estimated probability of a tolerable error (≤10 mmHg) is at least 85%. At least 85 subjects are required, and minimum numbers of subjects are suggested according to the cuff size, participants’ sex, and special populations. There are also criteria for mean BP difference (test versus reference) and its SD.
+Novel technologies
+
+Novel methods have emerged to make BP measurement more convenient and easier. The innovations are primarily spurred by technological advances such as sensors, wearable devices, and artificial intelligence. Clinical needs are also playing an important role. Growing body of evidence suggests the importance of out-of-office BP measurements to trace BP variability and to identify masked or white-coat hypertension [
+12
+,
+52
+]. BP is a continuous dynamic variable. The interest is shifting from a one-time office BP measurement to continuous lifelong BP monitoring with an analogy of snapshot photographs compared to continuous high-definition video recording [
+8
+].
+
+Cuff-based wearable device
+
+HeartGuide (Omron, Japan) is the first FDA-approved BP watch device (Fig.
+2
+A). The wearable wrist-worn watch-type BP monitoring device works with an inflatable cuff and is basically a miniaturized version of a conventional oscillometric device. BP measurement is activated only when the position sensor of the device judges that the wrist is at the level of the heart. BP readings can be transferred to and displayed on a dedicated app. Users should be careful in positioning their wrist at the level of their heart in order to get an accurate reading. According to previous studies, hydrostatic pressure of 7 mmHg can be caused for every 10 cm difference in height between the heart and the cuff position [
+53
+,
+54
+].
+
+Fig. 2.
+
+Open in a new tab
+
+(
+A
+) Heartguide, a miniaturized version of an oscillometric device (
+B
+) Galaxy watch, a smartwatch requiring regular calibration with a cuff-based device (
+C
+) Aktiia, a bracelet using PPG signal (
+D
+) BPro, a wrist-worn device using modified applanation tonometry (
+E
+) Volume clamping, a cuff-based ring-type device applying the Peñáz principle
+Kuwabara et al. validated the accuracy of the device fulfilling both validation criteria 1 and 2 of the ANSI/AAMI/ISO 81060-2:2013 guidelines when compared to BP measurements by a standard mercury sphygmomanometer [
+55
+]. Kario et al. also showed that the difference between the watch-type BP monitor and conventional ambulatory BP monitor was acceptable both in and out of the office when the two devices were simultaneously worn on the same non-dominant arm throughout the monitoring period [
+56
+]. Based on the study results, HeartGuide was cleared by the FDA for availability as a personal medical device in 2018 [
+57
+]. It was also shown that BP falls during (pre) syncope and BP elevations associated with psychological stress can be detected with the device [
+58
+,
+59
+]. Another study suggested that the wearable BP monitor might be useful in predicting target organ damage such as left ventricle hypertrophy [
+60
+].
+
+Main limitation is poor user experience. The device is bulky and uncomfortable. The strap is thick, and there is a miniaturized cuff beneath it. The gadget is solely for BP monitoring, and does not provide as many functions as contemporary smartwatches do.
+Cuffless photoplethysmography-based devices
+
+Galaxy Watch (Samsung, Seoul) is a consumer electronic device (Fig.
+2
+B). The wrist-worn smartwatch launched an app measuring BP without a cuff in 2019. The mobile app was approved as a software as a medical device by the Ministry of Food and Drug Safety of Korea and received CE mark in Europe in 2020. It has not been cleared by the US FDA as of 2023.
+
+Calibrating with a cuff-based device every 28 days is recommended to ensure watch measurement accuracy. The watch should be worn on the other wrist while calibrating it. Measurement steps are similar to those for an oscillometric device, and the arm and the device should be positioned on the table. And then, users should repeatedly measure BP values three times within 30 minutes to complete the process.
+
+While the exact algorithm of BP estimation has not been disclosed, it appears that BP is estimated from the waveform of reflective photoplethysmography (PPG) [
+61
+]. The laser in the near-infrared range around a wavelength of about 980 nm is generated, which is specifically scattered by red blood cells and then collected by an optical sensor in the device. It is unclear if pulse wave velocity (PWV) is used in the application. PPG and PWV will be further discussed later in the article. By using a specific range of light sources, PPG detects periodic blood volume changes in tissues throughout the heart cycle in a noninvasive way [
+62
+].
+
+There are concerns regarding the accuracy of the methods. Indeed, changes in PPG that use a specific range of light are correlated with BP changes. However, there are many confounding factors other than BP that determine PPG such as vasoconstriction/vasodilation, absorption and/or reflection by surrounding soft tissue and bones. Environmental factors such as temperature, humidity, and ambient pressure affect vascular smooth muscle tones and thus the vessel diameter. The watch is not fixed in the wrist, so that the location of the light emitter and receiver relative to the vessels varies from time to time. Moreover, a PPG sensor located on the back side of a wrist-worn watch should reflect blood volume changes at the capillary level rather than the radial or ulnar artery [
+63
+]. Evidence suggests PPG accuracy may be affected by skin tone, which may lead to racial bias [
+64
+,
+65
+].
+
+According to the data the manufacturer submitted to the regulatory body, the app fulfilled the AAMI/ESH/ISO 2018 Universal Standard [
+66
+]: the accuracy threshold for a standard sphygmomanometer is a bias and SD of 5 ± 8 mmHg, allowing a tolerable mechanical error of > 10 mmHg in 15% of cases. A real-world study sponsored by the Korean Society of Hypertension enrolled 760 participants who provided 35,797 BP readings and showed the feasibility of smartwatch-based cuffless out-of-office BP monitoring in the real-world setting [
+67
+]. The study showed the feasibility of out-of-office monitoring using smartwatch-based cuffless BP measurements. However, this study also raised a question on the stability of BP before and after calibration: the difference of 7-day average BP before and after calibration was 6.8 ± 5.6 mmHg, and it was greater in patients with higher BP. One study in which three wearable devices were tested in each participant sequentially with the reference oscillometric device immediately after calibration showed good correlation and agreement of the Galaxy Watch 3 [
+68
+].
+
+Another study collected data from 24-hour ambulatory blood pressure monitoring Samsung Galaxy Watch Active 2 smartwatch simultaneously on each arm in 40 patients. A systematic bias toward a calibration point was demonstrated, which means that systolic BP was overestimated at lower values and underestimated at higher values [
+69
+]. An interesting population survey titled “Daily BP measurement with your Galaxy Watch” was done in 1071 respondents in Korea [
+70
+]. The study showed that cuffless BP measurement using a smartwatch application was feasible, but that satisfaction on its accuracy was modest in general population users.
+
+Although the Samsung Galaxy app has been cleared as a medical device in Korea and Europe, its role in clinical practice is yet controversial. Recently, the Korean Society of Hypertension released a position paper on smartphone / smartwatch-based cuffless BP measurement [
+71
+]. It is acknowledged that there is a considerable discrepancy in high (≥ 160 mmHg) low BP (≤ 60 mmHg) ranges. Cautions should be taken when used in patients with underlying medical conditions such as vascular and heart disease, diabetes mellitus, end-stage renal disease, neurologic disorders such as tremor, pregnancy. The paper also underlines the importance of appropriate and timely calibration.
+
+Aktiia bracelet is a cuffless continuous BP monitoring device that collects PPG from the subject’s wrist using optical sensors (Fig.
+2
+C). The core technology is named optical BP monitoring algorithm, basically a form of pulse wave analysis using PPG obtained from the wrist (further discussed in section 4) [
+72
+,
+73
+]. A once-a-month initialization procedure is required for recalibration with the use of a dedicated cuff [
+74
+]. A sponsor-initiated trial of 86 participants demonstrated its accuracy satisfying the validation criteria 1 and 2 of AAMI/ANSI/ISO 2013 protocol within a month after calibration [
+75
+]. Aktiia received CE Mark as a Class IIa medical device in 2021.
+
+There are multiple publications either sponsored by or directly from the manufacturer. Its accuracy has been tested against the conventional oscillometric technique [
+76
+], ambulatory BP monitoring [
+77
+], and the invasive ABP from the contralateral radial artery in hemodynamic patients [
+78
+]. An experimental study showed the accuracy remained stable across sitting, lying, and standing positions at various device levels relative to the heart, unless the arm is moving [
+79
+]. A sponsor-initiated investigational study is underway in the US to compare weekly and monthly BP averages measured manually by traditional home BP monitoring to those measured automatically by the bracelet [
+80
+].
+
+Noteworthily, an independent investigator-initiated study revealed that the device did not accurately track night-time BP decline and medication-induced BP changes [
+81
+]. Finally, the NEXTGEN-BP is an investigator-driven open-label, multicenter, randomized controlled trial to evaluate the effectiveness and safety of wearable cuffless monitoring in the management of high BP in primary care [
+82
+]. The trial will enroll 600 adults with high BP, who will be randomized 1:1 to the intervention of a wearable-based remote care strategy using the Aktiia device or to usual care. The primary outcome is the difference between the two groups in change in clinic systolic BP from baseline to 12 months. The trial results are highly anticipated and are expected to have a remarkable impact on the management of hypertensive patients.
+Applanation tonometry-based device
+
+BPro is a wrist-worn device that captures the radial arterial pulse waveform using modified applanation tonometry (Fig.
+2
+D). The system consists of a monitor located on the dorsal side of the wrist, a sensor module mounted on the radial artery on the ventral side, and a wrist strap designed to firmly hold the sensor system in location. After the sensor plunger is placed on the radial artery, the system is calibrated to the brachial BP. The pulse waveform is transferred from the plunger to the internal pressure sensor, which is then translated into BP values with its proprietary algorithm [
+83
+].
+
+The device is for medical use and generates 24-hour ambulatory BP monitor readings. The ambulatory BP monitor has been cleared by the United States FDA and the European CE Mark. The accuracy has been validated according to the 2002 ESH and 2003 ANSI/AAMI protocols [
+84
+]. Komori et al. showed fair agreement with the arm monitor in the ambulatory condition, which was stable irrespective of arm positions [
+85
+]. Jakes et al. showed acceptable accuracy in pregnancy and gestational hypertensive disorders [
+86
+].
+Volume clamping method
+
+Volume clamping is a continuous noninvasive and automatic method applying the Peñáz principle which states that a force exerted by a body can be determined by measuring an opposing force that prevents physical disruption. (Fig.
+2
+E) [
+15
+,
+87
+]. A small cuff embedded with a PPG sensor is placed around a finger. Pulsatile BP waveform is acquired by controlling fast inflation and deflation of a finger cuff in combination with PPG. The BP waveform can be measured by clamping the PPG waveform during the cardiac cycle. There are two commercialized systems: Finapres (Ohmeda Monitoring Systems, Englewood, CO, USA) [
+88
+] and CNAP devices (CNSystems Medizintechnik, Graz, Austria). A paper by Fortin et al. proposed a ring-type wearable system for BP monitoring, named CNAP2GO, that directly measures BP by using a volume control technique [
+89
+].
+Emerging technologies
+
+Despite the introduction of novel devices mentioned above, cuff-based methods are yet considered as the standard. Cuffless devices require individual user calibration and have limitations that they track intra-person BP changes rather than providing absolute BP values. Accuracy has been a subject of debate for all novel methods. It is evident that further technological advancements are needed to make cuffless BP measurement both convenient and accurate. Various investigative approaches will be discussed in this chapter.
+
+PPG is worth further discussion before introducing novel research, because many approaches utilize pulse waveform acquired using PPG or other methods. A light source and a photodetector allow tracking the blood volume change across the course of the light. Different sources of light can be used according to the purpose. For example, even smartphones flash as a light source and the camera as a detector has shown to reliably measure heart rate [
+90
+]. Pulse oximeters usually use two light-emitting diodes that emit light at the 660 nm (red) and the 940 nm (near-infrared) wavelengths as a light source [
+91
+]. Oxyhemoglobin and hemoglobin have different absorption spectra at these particular wavelengths, and peripheral oxygen saturation can be calculated from the ratio of absorption. Green light (peak wavelength around 520 nm) is more often used in recent wearable devices, such as wristbands and smartwatches. Green light is well absorbed by hemoglobin and the absorption is relatively constant over a wide range of oxygen saturation levels, which makes it less prone to motion artifacts [
+92
+]. However, there are concerns that the tissue penetration depth of green light is shallower than that of red or near-infrared light [
+93
+]. Green light reaches the epidermal-dermal junction and papillary dermis, whereas red and NIR light can reach dermal, subcutaneous, and deeper layers. Green light penetration is not deep enough to reach large blood vessels, and may reflect blood flow changes only in the capillary levels.
+
+Pulse transit time (PTT) is the most widely studied variable that can be derived from PPG. PTT refers to the time taken for the arterial pulse pressure wave to travel from the aortic valve to a peripheral site. The R wave on the electrocardiogram (ECG) and the peak of the PPG at the periphery are commonly used [
+94
+]. It has long been known that PTT is inversely proportional to BP [
+95
+]. PTT has attracted much interest as a cuffless BP estimation method mainly owing to its convenience [
+96
+]. Such calculations are basically based on assumptions that the artery is a passively thin-walled, purely elastic tube [
+97
+]. However, there are many confounding factors. PTT is influenced by heart rate, BP changes and the compliance of the arteries [
+98
+]. The vessel wall varies from person to person. The BP-PTT relationship is a complex and non-linear relationship [
+99
+]. Different algorithms such as calibrations, complex regression, and sometimes machine learning are used. There are many anatomical variations measuring PTT: the fingertip can is used when pulse oximetry is used, the wrist for watch-type devices and the chest for longer-term monitoring patch devices. Besides PPG, applanation tonometry [
+100
+], radar [
+101
+], ultrasound [
+102
+], and pressure sensors [
+103
+] have been used for pulse waveform acquisition. Pulse arrival time (PAT) and PWV are similar concepts often used interchangeably. PAT is calculated as the time from the ECG’s R wave to the starting point of the PPG pulse wave. PWV refers to the velocity of the pulse transit, the distance divided by PTT. Two major vessels such as the carotid and femoral arteries or the brachial and ankle arteries are used, and PWV is generally considered as a surrogate marker for arterial stiffness.
+
+Pulse wave analysis (or pulse waveform analysis, PWA) is a broader term for processing and extracting features from PPG waveforms, which are known to reflect various physiologic factors, including left ventricular stroke volume, aortic compliance, vascular resistance, and wave reflection phenomena [
+104
+]. Speaking of PWA, readers who are familiar with central BP may recall an algorithm for estimating the central waveform from peripheral pressure waveforms. Central BP estimation applies the generalized transfer function to directly measured peripheral BP using cuff devices [
+105
+]. In the meantime, various calculations and assumptions are applied for BP estimation from pulse waveforms. The derivatives of the quadratic function are readily accessible values. With the advance of computer technology and data analysis tools, machine learning has enabled more sophisticated analysis [
+106
+]. A recent paper from Sky Labs Inc. (Seongnam-si, Korea) reported development of deep learning algorithms using invasive arterial BP data from independent 25,779 surgical cases, called PPG2BP-Net, and validation of its low mean error among separate 629 subjects [
+107
+]. It appears that Sky Labs is intending to deploy the algorithm into their ring-type PPG device, CART-I BP, which was cleared by the Korean Ministry of Food and Drug Safety in Aug 2023 [
+108
+]. However, the PPG data in the vitalDB database is acquired from finger tips using medical-grade transmissive pulse oximetry devices. It needs to be tested by future studies to see how well the algorithm works for a ring-type green-light reflective PPG device.
+
+Non-contact methods have been developed, most of which capture PPG signals from videos from face or other body parts. Readers who are interested can find more information in a review article [
+109
+]. Intuitively, non-contact video methods must be more susceptible to noise and artifacts than contact methods. Luo et al. reported an interesting study that BP can be reliably determined in a contactless manner using a smartphone-based technology called transdermal optical imaging (Fig.
+3
+A). Imperceptible facial blood flow changes are captured with a smartphone camera and advanced machine learning is used to determine BP [
+110
+]. Among 1328 enrolled adults, the reported accuracy and precision were acceptable. However, the study subjects were all normotensive and the range of BP was narrow (systolic BP between 98 and 138 mmHg; diastolic BP between 58 and 88 mmHg). The algorithm should be validated in a separate study population with a diverse BP range. D. Yang et al. demonstrate that higher BPs were underpredicted whereas lower BPs tended to be overpredicted [
+111
+]. Bias from skin color is another potential concern.
+
+Fig. 3.
+
+Open in a new tab
+
+Emerging technologies (
+A
+) Smartphone-based blood pressure measurement using transdermal optical imaging technology [
+110
+]. Licensed … (
+B
+) An iPhone application for cuff-less and calibration-free blood pressure monitoring via extension of the oscillometric cuff measurement principle [
+112
+]. Licensed under CC BY 4.0
+Mukkamala’s oscillometric finger-pressing method is a genius approach that is cuffless and calibration-free using a smartphone (Fig.
+3
+B) [
+112
+]. The front camera of a smartphone is used as the PPG sensor, the user serves as the actuator (instead of the cuff) by pressing her/his finger against the camera, and the strain gauge array under the screen (present in the latest iPhone models) is applied as a pressure sensor. First a user presses his/her fingertip against a designated area on the screen and gradually increases the pressure as the app provides visual feedback to guide the amount of finger pressure applied over time. The purpose of this step is to train the user to be able to work as a reliable actuator as the cuff of an oscillometric device does. Next the user’s fingertip is pressed against the front camera in the same way as trained in the previous step. The blood volume changes in the fingertip capillaries are recorded by the camera in an oscillation [
+113
+]. The algorithm computes BP values using algorithms similar to the oscillometric method. The device yielded errors comparable to the volume-clamping technique [
+114
+]. While the idea of cuffless oscillometric BP measurement using a smartphone is intriguing, the application appears to be less user-friendly and more complex to use than conventional cuff-based oscillometric devices.
+
+Whereas classic cuff-based devices measure absolute BP, many cuffless devices measure BP changes, require periodic calibrations with cuff devices, and/or provide automated BP measurements with sensors not positioned at the level of the heart. Cuffless BP devices have specific accuracy issues, which make the established validation protocols for cuff-based BP devices inadequate for their validation [
+115
+]. If a PPG-based device undergoes calibration and follows the conventional protocols, which involve conducting alternative test and reference measurements three times as recommended, the PPG signal should exhibit minimal changes during the validation process leading to stable BP values. Furthermore, many studies introducing new technology typically involve normotensive patients within a narrow age and BP range. The Microsoft Research Aurora Project provides important insight into cuffless BP device validation [
+116
+,
+117
+]. A total of 1125 adults were included with a wide age range, both male and female, and multiple hypertensive categories. Multiple cuffless algorithms were compared with simultaneously collected auscultatory or oscillometric references. The result was striking: cuffless BP devices added no value in estimating BP values to baseline models where no actual measurement was used. The “zero baseline” assumed the same value as the initial calibration, and the “static baseline” combined the initial visit calibration values and statistically expected fluctuations according to the time of day. In addition, errors were greater for study populations other than young normotensive patients.
+
+There are increasing needs for validation protocols dedicated for cuffless BP devices. It is needed to define demographically diverse populations and to include dynamic evaluation settings with specific conditions for each device category. Scientific societies are rigorously developing validation protocols for cuffless BP devices [
+118
+–
+120
+]. The 2023 ESH recommendation proposes six validation tests for these methods: static test, device position test, treatment test, awake/asleep test, exercise test, and recalibration test. The six tests are intended to address all types of cuffless device, thus each type of device is recommended to undergo a different subset of the tests. As discussed above (section 2–4), there are no regulatory requirements for validation studies even for oscillometric devices. Regulatory-cleared devices do not always publish their validation data, and many other devices are sold in the market as a consumer device. Picone et al. revealed that among the top 100 best-selling BP devices on a popular online site, 79% of upper arm and 83% of wrist cuff devices have not been validated [
+18
+]. Poor BP data acquired by low performance devices may have negative effects on clinical decision, hypertension management, and patient-physician relationships.
+Conclusion
+
+The evidence around hypertension and BP management has been accumulated as measured by the auscultatory and oscillometric methods. Although oscillometric methods enabled home and ambulatory BP monitoring, the BP measurement process is yet felt uncomfortable. Efforts are being made to develop more convenient novel BP measurement methods. They are mainly cuffless, and mostly provide continuous BP monitoring. In this article, we reviewed the adopted technology of each method and discussed its promises and limitations. Besides HearGuide, a cuff-based wearable device, it has been about 4–5 years since the cuffless PPG-based devices appeared on the market. The number of devices available in the market is increasing rapidly. Novel cuffless approaches have potential to improve hypertension awareness, treatment, and control.
+
+Following the initial excitement, however, there are now growing concerns on their accuracy and precision. There are ongoing efforts to develop internationally accepted validation protocols for cuffless BP devices [
+118
+–
+120
+]. In addition, inconvenience still exists for novel devices. Because most cuffless devices do not measure absolute BP value and track BP changes compared to the baseline BP, they need calibration at a regular interval with an oscillometric device. Critics may name it “cuff-dependent” rather than “cuffless”.
+
+Clinical value of novel devices for diagnostic or treatment decisions is yet unclear. Patients are increasingly interested in novel BP devices, many of which are sold in the market as a consumer device. Novel devices are strongly recommended to undergo validation studies and publish the data in order to convince physicians and patients. Observational studies assessing the prognostic value of BP measured by a novel device and randomized controlled trials with BP measured with these devices would provide better confidence and demonstrate their clinical utility.
+Acknowledgements
+
+This work was supported by the Bio & Medical Technology Development Program of the National Research Foundation (NRF) funded by the Korean government (MSIT) (NO. RS-2023-00222910).
+Abbreviations
+
+BP
+
+Blood pressure
+
+ABP
+
+Arterial blood pressure
+
+ICU
+
+Intensive care unit
+
+SBP
+
+Systolic blood pressure
+
+DBP
+
+Diastolic blood pressure
+
+AAMI
+
+Association for the advancement of medical instrumentation
+
+BHS
+
+British hypertension society
+
+ESH
+
+European society of hypertension
+
+ISO
+
+International organization for standardization
+
+ANSI
+
+American national standards institute
+
+FDA
+
+Food and drug administration
+
+PPG
+
+Photoplethysmography
+
+PWV
+
+Pulse wave velocity
+
+PTT
+
+Pulse transit time
+
+ECG
+
+Electrocardiogram
+
+PAT
+
+Pulse arrival time
+
+PWA
+
+Pulse wave analysis or pulse waveform analysis
+
+Authors’ contributions
+
+ISK, SMK, and JKK collected data and wrote the paper. THY contributed to the final version of the manuscript. All authors read and approved the final manuscript.
+Funding
+
+None.
+Availability of data and materials
+
+Not applicable.
+Declarations
+
+Ethics approval and consent to participate
+
+Not applicable.
+Consent for publication
+
+Not applicable.
+Competing interests
+
+The authors declare that they have no competing interests.
+Footnotes
+
+Publisher’s Note
+
+Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.
+
+References
+
+1.
+Kim H-L, Lee EM, Ahn SY, Kim K-I, Kim HC, Kim JH, et al. The 2022 focused update of the 2018 Korean Hypertension Society Guidelines for the management of hypertension. Clin Hypertens. 2023;29:11. doi: 10.1186/s40885-023-00234-9.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+
+2.
+GBD 2016 Risk Factors Collaborators Global, regional, and national comparative risk assessment of 84 behavioural, environmental and occupational, and metabolic risks or clusters of risks, 1990-2016: a systematic analysis for the Global Burden of Disease Study 2016. Lancet. 2017;390:1345–1422. doi: 10.1016/S0140-6736(17)32366-8.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+
+3.
+Kang S-H, Kim S-H, Cho JH, Yoon C-H, Hwang S-S, Lee H-Y, et al. Prevalence, Awareness, Treatment, and Control of Hypertension in Korea. Sci Rep. 2019;9:10970. doi: 10.1038/s41598-019-46965-4.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+
+4.
+Silent killer. A global brief on Hyper tension [Internet]. apps.who.int; 2013 [cited 2023 Oct 4]. Available from:
+https://apps.who.int/iris/bitstream/handle/10665/79059/W?sequence=1
+.
+
+5.
+Saha A, Alleyne G. Recognizing noncommunicable diseases as a global health security threat. Bull World Health Organ. 2018;96:792–793. doi: 10.2471/BLT.17.205732.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+
+6.
+Kim HC, Lee H, Lee H-H, Seo E, Kim E, Han J, et al. Korea hypertension fact sheet 2021: analysis of nationwide population-based data with special focus on hypertension in women. Clin Hypertens. 2022;28:1. doi: 10.1186/s40885-021-00188-w.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+
+7.
+NCD Risk Factor Collaboration (NCD-RisC). Worldwide trends in hypertension prevalence and progress in treatment and control from 1990 to 2019: a pooled analysis of 1201 population-representative studies with 104 million participants. Lancet. 2021(398):957–80.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+]
+
+8.
+Schutte AE, Kollias A, Stergiou GS. Blood pressure and its variability: classic and novel measurement techniques. Nat Rev Cardiol. 2022;19:643–654. doi: 10.1038/s41569-022-00690-0.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+
+9.
+Franklin SS, Thijs L, Hansen TW, O’Brien E, Staessen JA. White-coat hypertension: new insights from recent studies. Hypertension. 2013;62:982–987. doi: 10.1161/HYPERTENSIONAHA.113.01275.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+
+10.
+Rhee M-Y, Kim S-W, Choi E-H, Kim J-H, Nah D-Y, Shin S-J, et al. Prevalence of Masked Hypertension: a Population-Based Survey in a Large City by Using 24-Hour Ambulatory Blood Pressure Monitoring. Korean Circ J. 2016;46:681–687. doi: 10.4070/kcj.2016.46.5.681.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+
+11.
+Banegas JR, Ruilope LM, de la Sierra A, Vinyoles E, Gorostidi M, de la Cruz JJ, et al. Relationship between Clinic and Ambulatory Blood-Pressure Measurements and Mortality. N Engl J Med. 2018;378:1509–1520. doi: 10.1056/NEJMoa1712231.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+
+12.
+Whelton PK, Carey RM, Aronow WS, Casey DE, Jr, Collins KJ, Dennison Himmelfarb C, et al. 2017 ACC/AHA/AAPA/ABC/ACPM/AGS/APhA/ASH/ASPC/NMA/PCNA Guideline for the Prevention, Detection, Evaluation, and Management of High Blood Pressure in Adults: A Report of the American College of Cardiology/American Heart Association Task Force on Clinical Practice Guidelines. Hypertension. 2018;71:e13–115. doi: 10.1161/HYP.0000000000000065.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+
+13.
+Mancia G, Kreutz R, Brunström M, Burnier M, Grassi G, Januszewicz A, et al. ESH Guidelines for the management of arterial hypertension The Task Force for the management of arterial hypertension of the European Society of Hypertension Endorsed by the International Society of Hypertension (ISH) and the European Renal Association (ERA). J Hypertens [Internet]. 2023;2023 10.1097/HJH.0000000000003480.
+[
+DOI
+] [
+PubMed
+]
+
+14.
+Lee H-Y, Shin J, Kim G-H, Park S, Ihm S-H, Kim HC, et al. 2018 Korean Society of Hypertension Guidelines for the management of hypertension: part II-diagnosis and treatment of hypertension. Clin Hypertens. 2019;25:20. doi: 10.1186/s40885-019-0124-x.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+
+15.
+Mukkamala R, Stergiou GS, Avolio AP. Cuffless Blood Pressure Measurement. Annu Rev Biomed Eng. 2022;24:203–230. doi: 10.1146/annurev-bioeng-110220-014644.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+
+16.
+Mukkamala R, Yavarimanesh M, Natarajan K, Hahn J-O, Kyriakoulis KG, Avolio AP, et al. Evaluation of the Accuracy of Cuffless Blood Pressure Measurement Devices: Challenges and Proposals. Hypertension. 2021;78:1161–1167. doi: 10.1161/HYPERTENSIONAHA.121.17747.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+
+17.
+Picone DS, Deshpande RA, Schultz MG, Fonseca R, Campbell NRC, Delles C, et al. Nonvalidated Home Blood Pressure Devices Dominate the Online Marketplace in Australia: Major Implications for Cardiovascular Risk Management. Hypertension. 2020;75:1593–1599. doi: 10.1161/HYPERTENSIONAHA.120.14719.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+
+18.
+Picone DS, Chapman N, Schultz MG, Schutte AE, Stergiou GS, Whelton PK, et al. Availability, Cost, and Consumer Ratings of Popular Nonvalidated vs Validated Blood Pressure–Measuring Devices Sold Online in 10 Countries. JAMA. 2023;329:1514–1516. doi: 10.1001/jama.2023.2661.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+
+19.
+Hales S. Statical Essays: Haemastatics [Internet]. 1740 [cited 2023 Oct 11]. Available from:
+https://books.google.co.kr/books?id=uDQ-AAAAcAAJ&redir_esc=y
+.
+
+20.
+Goodman CTD, Kitchen GB. Measuring arterial blood pressure. Anaesth Intensive Care Med. 2021;22:49–53. doi: 10.1016/j.mpaic.2020.11.007.
+[
+DOI
+] [
+Google Scholar
+]
+
+21.
+Naylor AJ, Sessler DI, Maheshwari K, Khanna AK, Yang D, Mascha EJ, et al. Arterial Catheters for Early Detection and Treatment of Hypotension During Major Noncardiac Surgery: A Randomized Trial. Anesth Analg. 2020;131:1540–1550. doi: 10.1213/ANE.0000000000004370.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+
+22.
+Riley LE, Chen GJ, Latham HE. Comparison of noninvasive blood pressure monitoring with invasive arterial pressure monitoring in medical ICU patients with septic shock. Blood Press Monit. 2017;22:202–207. doi: 10.1097/MBP.0000000000000258.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+
+23.
+Saugel B, Kouz K, Scheeren TWL, Greiwe G, Hoppe P, Romagnoli S, et al. Cardiac output estimation using pulse wave analysis—physiology, algorithms, and technologies: a narrative review. Br J Anaesth. 2021;126:67–76. doi: 10.1016/j.bja.2020.09.049.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+
+24.
+Vischer AS, Burkard T. Principles of Blood Pressure Measurement - Current Techniques, Office vs Ambulatory Blood Pressure Measurement. Adv Exp Med Biol. 2017;956:85–96. doi: 10.1007/5584_2016_49.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+
+25.
+Pickering TG, Hall JE, Appel LJ, Falkner BE, Graves J, Hill MN, et al. Recommendations for blood pressure measurement in humans and experimental animals: Part 1: blood pressure measurement in humans: a statement for professionals from the Subcommittee of Professional and Public Education of the American Heart Association Council on High Blood Pressure Research. Hypertension. 2005;45:142–161. doi: 10.1161/01.HYP.0000150859.47929.8e.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+
+26.
+Celler BG, Butlin M, Argha A, Tan I, Yong A, Avolio A. Are Korotkoff Sounds Reliable Markers for Accurate Estimation of Systolic and Diastolic Pressure Using Brachial Cuff Sphygmomanometry? IEEE Trans Biomed Eng. 2021;68:3593–3601. doi: 10.1109/TBME.2021.3079578.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+
+27.
+Hunyor SN, Flynn JM, Cochineas C. Comparison of performance of various sphygmomanometers with intra-arterial blood-pressure readings. Br Med J. 1978;2:159–162. doi: 10.1136/bmj.2.6131.159.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+
+28.
+Roberts LN, Smiley JR, Manning GW. A comparison of direct and indirect blood-pressure determinations. Circulation. 1953;8:232–242. doi: 10.1161/01.CIR.8.2.232.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+
+29.
+Mudd SG, White PD. The auscultatory gap in sphygmomanometry. Arch Intern Med. 1928;41:249–256. doi: 10.1001/archinte.1928.00130140111008.
+[
+DOI
+] [
+Google Scholar
+]
+
+30.
+Cavallini MC, Roman MJ, Blank SG, Pini R, Pickering TG, Devereux RB. Association of the auscultatory gap with vascular disease in hypertensive patients. Ann Intern Med. 1996;124:877–883. doi: 10.7326/0003-4819-124-10-199605150-00003.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+
+31.
+Neufeld PD, Johnson DL. Observer error in blood pressure measurement. CMAJ. 1986;135:633–637.
+[
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+
+32.
+National Clinical Guideline Centre (UK). Hypertension: The Clinical Management of Primary Hypertension in Adults: Update of Clinical Guidelines 18 and 34. London: Royal College of Physicians (UK).
+[
+PubMed
+]
+
+33.
+The Scientific Committee on Emerging and Newly Identified Health Risks (SCENIHR) [Internet]. sphygmomanometers. 2009 [cited 2023 Oct 4]. Available from:
+https://ec.europa.eu/health/scientific_committees/opinions_layman/sphygmomanometers/en/index.htm
+.
+
+34.
+Pickering T. The case for a hybrid sphygmomanometer. Blood Press Monit. 2001;6:177–179. doi: 10.1097/00126097-200108000-00002.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+
+35.
+Marey EJ. Pression et vitesse dn sang. Paris Pratique des heutes: Physiologie Experimentale; 1876.
+[
+Google Scholar
+]
+
+36.
+Posey JA, Geddes LA, Williams H, Moore AG. The meaning of the point of maximum oscillations in cuff pressure in the indirect measurement of blood pressure. 1. Cardiovasc Res Cent Bull. 1969;8:15–25.
+[
+PubMed
+] [
+Google Scholar
+]
+
+37.
+Geddes LA, Voelz M, Combs C, Reiner D, Babbs CF. Characterization of the oscillometric method for measuring indirect blood pressure. Ann Biomed Eng. 1982;10:271–280. doi: 10.1007/BF02367308.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+
+38.
+Ramsey M., 3rd Noninvasive automatic determination of mean arterial pressure. Med Biol Eng Comput. 1979;17:11–18. doi: 10.1007/BF02440948.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+
+39.
+Szeto AYJ. Mike Ramsey--a medical device entrepreneur. IEEE Eng Med Biol Mag. 2002;21:12–13. doi: 10.1109/MEMB.2002.1175133.
+[
+DOI
+] [
+Google Scholar
+]
+
+40.
+Alpert BS, Quinn D, Gallick D. Oscillometric blood pressure: a review for clinicians. J Am Soc Hypertens. 2014;8:930–938. doi: 10.1016/j.jash.2014.08.014.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+
+41.
+Ramsey M., 3rd Blood pressure monitoring: automated oscillometric devices. J Clin Monit. 1991;7:56–67. doi: 10.1007/BF01617900.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+
+42.
+Muntner P, Shimbo D, Carey RM, Charleston JB, Gaillard T, Misra S, et al. Measurement of Blood Pressure in Humans: A Scientific Statement From the American Heart Association. Hypertension. 2019;73:e35–e66. doi: 10.1161/HYP.0000000000000087.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+
+43.
+Alpert BS. Can “FDA-cleared” blood pressure devices be trusted? A call to action. Blood Press Monit. 2017;22:179–181. doi: 10.1097/MBP.0000000000000279.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+
+44.
+Cohen JB, Padwal RS, Gutkin M, Green BB, Bloch MJ, Germino FW, et al. History and Justification of a National Blood Pressure Measurement Validated Device Listing. Hypertension. 2019;73:258–264. doi: 10.1161/HYPERTENSIONAHA.118.11990.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+
+45.
+O’Brien E, Alpert BS, Stergiou GS. Accurate blood pressure measuring devices: Influencing users in the 21st century. J Clin Hypertens. 2018;20:1138–1141. doi: 10.1111/jch.13278.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+
+46.
+STRIDE BP [Internet]. [cited 2023 Oct 4]. Available from:
+https://www.stridebp.org/bp-monitors
+.
+
+47.
+Validate BP [Internet]. [cited 2023 Oct 4]. Available from:
+https://www.validatebp.org/
+.
+
+48.
+O’Brien E, Petrie J, Littler W, de Swiet M, Padfield PL, O’Malley K, et al. The British Hypertension Society protocol for the evaluation of automated and semi-automated blood pressure measuring devices with special reference to ambulatory systems. J Hypertens. 1990;8:607–619. doi: 10.1097/00004872-199007000-00004.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+
+49.
+O’Brien E, Atkins N, Stergiou G, Karpettas N, Parati G, Asmar R, et al. European Society of Hypertension International Protocol revision 2010 for the validation of blood pressure measuring devices in adults. Blood Press Monit. 2010;15:23–38. doi: 10.1097/MBP.0b013e3283360e98.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+
+50.
+Association for the Advancement of Medical Instrumentation. Non-Invasive Sphygmomanometers – Part 2: Clinical Validation of Automated Measurement Type. ANSI/AAMI/ISO 81060–2: 2009 [Internet]. 2009 [cited 2023 Oct 11]. Available from:
+https://www.iso.org/standard/50814.html
+.
+
+51.
+Stergiou GS, Alpert B, Mieke S, Asmar R, Atkins N, Eckert S, et al. A Universal Standard for the Validation of Blood Pressure Measuring Devices. Hypertension. 2018;71:368–374. doi: 10.1161/HYPERTENSIONAHA.117.10237.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+
+52.
+Williams B, Mancia G, Spiering W, Agabiti Rosei E, Azizi M, Burnier M, et al. 2018 ESC/ESH Guidelines for the management of arterial hypertension. Eur Heart J. 2018;39:3021–104.
+[
+DOI
+] [
+PubMed
+]
+
+53.
+Kikuya M, Chonan K, Imai Y, Goto E, Ishii M. Research Group to Assess the Validity of Automated Blood Pressure Measurement Devices in Japan. Accuracy and reliability of wrist-cuff devices for self-measurement of blood pressure. J Hypertens. 2002;20:629–638. doi: 10.1097/00004872-200204000-00019.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+
+54.
+Yarows SA. Comparison of the Omron HEM-637 wrist monitor to the auscultation method with the wrist position sensor on or disabled. Am J Hypertens. 2004;17:54–58. doi: 10.1016/j.amjhyper.2003.09.003.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+
+55.
+Kuwabara M, Harada K, Hishiki Y, Kario K. Validation of two watch-type wearable blood pressure monitors according to the ANSI/AAMI/ISO81060-2:2013 guidelines: Omron HEM-6410T-ZM and HEM-6410T-ZL. J Clin Hypertens. 2019;21:853–858. doi: 10.1111/jch.13499.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+
+56.
+Kario K, Shimbo D, Tomitani N, Kanegae H, Schwartz JE, Williams B. The first study comparing a wearable watch-type blood pressure monitor with a conventional ambulatory blood pressure monitor on in-office and out-of-office settings. J Clin Hypertens. 2020;22:135–141. doi: 10.1111/jch.13799.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+
+57.
+k182166.pdf. 2018. [cited 2023 Oct 4]. Available from:
+https://www.accessdata.fda.gov/cdrh_docs/pdf18/k182166.pdf
+.
+
+58.
+Groppelli A, Rafanelli M, Testa GD, Agusto S, Rivasi G, Ungar A, et al. Feasibility of Blood Pressure Measurement With a Wearable (Watch-Type) Monitor During Impending Syncopal Episodes. J Am Heart Assoc. 2022;11:e026420. doi: 10.1161/JAHA.122.026420.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+
+59.
+Tomitani N, Kanegae H, Kario K. Self-monitoring of psychological stress-induced blood pressure in daily life using a wearable watch-type oscillometric device in working individuals with hypertension. Hypertens Res. 2022;45:1531–1537. doi: 10.1038/s41440-022-00946-9.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+
+60.
+Kario K, Tomitani N, Morimoto T, Kanegae H, Lacy P, Williams B. Relationship between blood pressure repeatedly measured by a wrist-cuff oscillometric wearable blood pressure monitoring device and left ventricular mass index in working hypertensive patients. Hypertens Res. 2022;45:87–96. doi: 10.1038/s41440-021-00758-3.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+
+61.
+Maksim Alexeevich Vilenskii, Mikhail Vyacheslavovich Popov, Andrey Vladimirovich Kletsov, Jae-geol Cho, Yongin-si, Dmitry Alexandrovich Zimnykov, Sergey Alexeevich Yuvchenko. US 20190167118A1 [Internet]. Patent Application Publication. June. 6 2019. Available from:
+https://patentimages.storage.googleapis.com/da/da/76/62f31fb12d759b/US20190167118A1.pdf
+.
+
+62.
+Qin C, Wang X, Xu G, Ma X. Advances in Cuffless Continuous Blood Pressure Monitoring Technology Based on PPG Signals. Biomed Res Int. 2022;2022:8094351. doi: 10.1155/2022/8094351.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+
+63.
+Colvonen PJ, DeYoung PN, Bosompra N-OA, Owens RL. Limiting racial disparities and bias for wearable devices in health science research. Sleep [Internet]. 2020:43. 10.1093/sleep/zsaa159.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+]
+
+64.
+Fallow BA, Tarumi T, Tanaka H. Influence of skin type and wavelength on light wave reflectance. J Clin Monit Comput. 2013;27:313–317. doi: 10.1007/s10877-013-9436-7.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+
+65.
+Sjoding MW, Dickson RP, Iwashyna TJ, Gay SE, Valley TS. Racial Bias in Pulse Oximetry Measurement. N Engl J Med. 2020;383:2477–8.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+]
+
+66.
+Ministry of Food and Drug Safety [Internet]. [cited 2023 Oct 11]. Available from:
+https://www.mfds.go.kr/index.do
+.
+
+67.
+Han M, Lee Y-R, Park T, Ihm S-H, Pyun WB, Burkard T, et al. Feasibility and measurement stability of smartwatch-based cuffless blood pressure monitoring: A real-world prospective observational study. Hypertens Res. 2023;46:922–931. doi: 10.1038/s41440-023-01215-z.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+
+68.
+Feasibility of Blood Pressure Measurement through Wearable Devices: Analysis of Smartwatches Performance [Internet]. [cited 2023 Oct 4]. Available from:
+https://ieeexplore.ieee.org/abstract/document/9856533/
+.
+
+69.
+Falter M, Scherrenberg M, Driesen K, Pieters Z, Kaihara T, Xu L, et al. Smartwatch-Based Blood Pressure Measurement Demonstrates Insufficient Accuracy. Front Cardiovasc Med. 2022;9:958212. doi: 10.3389/fcvm.2022.958212.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+
+70.
+Jang Y, Seo J-M, Ihm S-H, Lee HY, Korean Society of Hypertension Feasibility, credence, and usefulness of out-of-office cuffless blood pressure monitoring using smartwatch: a population survey. Clin Hypertens. 2023;29:15. doi: 10.1186/s40885-023-00242-9.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+
+71.
+Lee HY, Lee D-J, Seo J, Ihm S-H, Kim K-I, Cho EJ, et al. Smartphone / smartwatch-based cuffless blood pressure measurement : a position paper from the Korean Society of Hypertension. Clin Hypertens. 2021;27:4. doi: 10.1186/s40885-020-00158-8.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+
+72.
+Sola J, Bertschi M, Krauss J. Measuring Pressure: Introducing oBPM, the Optical Revolution for Blood Pressure Monitoring. IEEE Pulse. 2018;9:31–33. doi: 10.1109/MPUL.2018.2856960.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+
+73.
+Caros JMS, Olivero E, Grossenbacher O, De Marco B, Ignjatovic N, Ignjatovic B, et al. Method for monitoring blood pressure of a user using a cuffless monitoring device [Internet] US Patent; 2023.
+[
+Google Scholar
+]
+
+74.
+Alexandre J, Tan K, Almeida TP, Sola J, Alpert BS, Shah J. Validation of the Aktiia blood pressure cuff for clinical use according to the ANSI/AAMI/ISO 81060-2:2013 protocol. Blood Press Monit. 2023;28:109–112. doi: 10.1097/MBP.0000000000000639.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+
+75.
+Vybornova A, Polychronopoulou E, Wurzner-Ghajarzadeh A, Fallet S, Sola J, Wuerzner G. Blood pressure from the optical Aktiia Bracelet: a 1-month validation study using an extended ISO81060-2 protocol adapted for a cuffless wrist device. Blood Press Monit. 2021;26:305–311. doi: 10.1097/MBP.0000000000000531.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+
+76.
+Solā J, Vybornova A, Fallet S, Grossenbacher O, De Marco B, Olivero E, et al. Aktiia Bracelet: monitoring of blood pressure using off-the-shelf optical sensors. Algorithms. 2019;1:0–7.
+
+77.
+Almeida TP, Cortés M, Perruchoud D, Alexandre J, Vermare P, Sola J, et al. Aktiia cuffless blood pressure monitor yields equivalent daytime blood pressure measurements compared to a 24-h ambulatory blood pressure monitor: Preliminary results from a prospective single-center study. Hypertens Res. 2023;46:1456–1461. doi: 10.1038/s41440-023-01258-2.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+
+78.
+Pellaton C, Vybornova A, Fallet S, Marques L, Grossenbacher O, De Marco B, et al. Accuracy testing of a new optical device for noninvasive estimation of systolic and diastolic blood pressure compared to intra-arterial measurements. Blood Press Monit. 2020;25:105–109. doi: 10.1097/MBP.0000000000000421.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+
+79.
+Sola J, Vybornova A, Fallet S, Polychronopoulou E, Wurzner-Ghajarzadeh A, Wuerzner G. Validation of the optical Aktiia bracelet in different body positions for the persistent monitoring of blood pressure. Sci Rep. 2021;11:20644. doi: 10.1038/s41598-021-99294-w.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+
+80.
+COOL-BP study: Continuous Versus Occasional Blood Pressure Study [Internet]. [cited 2023 Oct 4]. Available from:
+https://classic.clinicaltrials.gov/ct2/show/NCT05211648?term=Naomi+Fisher&draw=2&rank=2
+.
+
+81.
+Tan I, Gnanenthiran SR, Chan J, Kyriakoulis KG, Schlaich MP, Rodgers A, et al. Evaluation of the ability of a commercially available cuffless wearable device to track blood pressure changes. J Hypertens. 2023;41:1003–1010. doi: 10.1097/HJH.0000000000003428.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+
+82.
+Gnanenthiran SR, Tan I, Atkins ER, Avolio A, Bennett B, Chapman N, et al. Transforming blood pressure control in primary care through a novel remote decision support strategy based on wearable blood pressure monitoring: The NEXTGEN-BP randomized trial protocol. Am Heart J. 2023;265:50–8.
+[
+DOI
+] [
+PubMed
+]
+
+83.
+Ng K-G, Ting C-M, Yeo J-H, Sim K-W, Peh W-L, Chua N-H, et al. Progress on the development of the MediWatch ambulatory blood pressure monitor and related devices. Blood Press Monit. 2004;9:149–165. doi: 10.1097/01.mbp.0000130432.57658.f7.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+
+84.
+Nair D, Tan S-Y, Gan H-W, Lim S-F, Tan J, Zhu M, et al. The use of ambulatory tonometric radial arterial wave capture to measure ambulatory blood pressure: the validation of a novel wrist-bound device in adults. J Hum Hypertens. 2008;22:220–2.
+[
+DOI
+] [
+PubMed
+]
+
+85.
+Komori T, Eguchi K, Hoshide S, Williams B, Kario K. Comparison of wrist-type and arm-type 24-h blood pressure monitoring devices for ambulatory use. Blood Press Monit. 2013;18:57–62. doi: 10.1097/MBP.0b013e32835d124f.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+
+86.
+Jakes A, Wade J, Vowles Z, Seed PT, Shennan AH, Chappell LC, et al. Validation of the BPro radial pulse waveform acquisition device in pregnancy and gestational hypertensive disorders. Blood Press Monit. 2021;26:380–384. doi: 10.1097/MBP.0000000000000552.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+
+87.
+Fortin J, Marte W, Grüllenberger R, Hacker A, Habenbacher W, Heller A, et al. Continuous non-invasive blood pressure monitoring using concentrically interlocking control loops. Comput Biol Med. 2006;36:941–957. doi: 10.1016/j.compbiomed.2005.04.003.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+
+88.
+Imholz BP, Wieling W, van Montfrans GA, Wesseling KH. Fifteen years experience with finger arterial pressure monitoring: assessment of the technology. Cardiovasc Res. 1998;38:605–616. doi: 10.1016/S0008-6363(98)00067-4.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+
+89.
+Fortin J, Rogge DE, Fellner C, Flotzinger D, Grond J, Lerche K, et al. A novel art of continuous noninvasive blood pressure measurement. Nat Commun. 2021;12:1–14. doi: 10.1038/s41467-021-21271-8.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+
+90.
+Bae S, Borac S, Emre Y, Wang J, Wu J, Kashyap M, et al. Prospective validation of smartphone-based heart rate and respiratory rate measurement algorithms. Commun Med. 2022;2:40. doi: 10.1038/s43856-022-00102-x.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+
+91.
+Jubran A. Pulse oximetry. Crit Care. 1999;3:R11–R17. doi: 10.1186/cc341.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+
+92.
+Kim KB, Baek HJ. Photoplethysmography in Wearable Devices: A Comprehensive Review of Technological Advances, Current Challenges, and Future Directions. Electronics. 2023;12:2923. doi: 10.3390/electronics12132923.
+[
+DOI
+] [
+Google Scholar
+]
+
+93.
+Sviridova N, Zhao T, Aihara K, Nakamura K, Nakano A. Photoplethysmogram at green light: Where does chaos arise from? Chaos Solitons Fractals. 2018;116:157–165. doi: 10.1016/j.chaos.2018.09.016.
+[
+DOI
+] [
+Google Scholar
+]
+
+94.
+Miglis MG. Sleep and Neurologic Disease. Academic Press; 2017.
+[
+Google Scholar
+]
+
+95.
+Pitson DJ, Sandell A, van den Hout R, Stradling JR. Use of pulse transit time as a measure of inspiratory effort in patients with obstructive sleep apnoea. Eur Respir J. 1995;8:1669–1674. doi: 10.1183/09031936.95.08101669.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+
+96.
+Sola J, D-GR. The Handbook of Cuffless Blood Pressure Monitoring. Springer International Publishing. 2019.
+
+97.
+Liu Q, Yan BP, Yu C-M, Zhang Y-T, Poon CCY. Attenuation of systolic blood pressure and pulse transit time hysteresis during exercise and recovery in cardiovascular patients. IEEE Trans Biomed Eng. 2014;61:346–352. doi: 10.1109/TBME.2013.2286998.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+
+98.
+Drinnan MJ, Allen J, Murray A. Relation between heart rate and pulse transit time during paced respiration. Physiol Meas. 2001;22:425–432. doi: 10.1088/0967-3334/22/3/301.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+
+99.
+Lin W-H, Wang H, Samuel OW, Liu G, Huang Z, Li G. New photoplethysmogram indicators for improving cuffless and continuous blood pressure estimation accuracy. Physiol Meas. 2018;39:025005. doi: 10.1088/1361-6579/aaa454.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+
+100.
+Greiwe G, Hoffmann S, Herich L, Winkler MS, Trepte CJ, Behem CR, et al. Comparison of blood pressure monitoring by applanation tonometry and invasively assessed blood pressure in cardiological patients. J Clin Monit Comput. 2018;32:817–823. doi: 10.1007/s10877-017-0089-9.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+
+101.
+Vysotskaya N, Will C, Servadei L, Maul N, Mandl C, Nau M, et al. Continuous Non-Invasive Blood Pressure Measurement Using 60 GHz-Radar—A Feasibility Study. Sensors. 2023;23:4111. doi: 10.3390/s23084111.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+
+102.
+Weber S, Scharfschwerdt P, Schauer T, Seel T, Kertzscher U, Affeld K. Continuous Wrist Blood Pressure Measurement with Ultrasound. Biomed Tech [Internet]. 2013;58(Suppl):1. doi: 10.1515/bmt-2013-4124.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+
+103.
+Wang T-W, Lin S-F. Wearable Piezoelectric-Based System for Continuous Beat-to-Beat Blood Pressure Measurement. Sensors [Internet]. 2020:20. 10.3390/s20030851.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+]
+
+104.
+Kouz K, Scheeren TWL, de Backer D, Saugel B. Pulse Wave Analysis to Estimate Cardiac Output. Anesthesiology. 2021;134:119–126. doi: 10.1097/ALN.0000000000003553.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+
+105.
+McEniery CM, Cockcroft JR, Roman MJ, Franklin SS, Wilkinson IB. Central blood pressure: current evidence and clinical importance. Eur Heart J. 2014;35:1719–1725. doi: 10.1093/eurheartj/eht565.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+
+106.
+El-Hajj C, Kyriacou PA. A review of machine learning techniques in photoplethysmography for the non-invasive cuff-less measurement of blood pressure. Biomed Signal Process Control. 2020;58:101870. doi: 10.1016/j.bspc.2020.101870.
+[
+DOI
+] [
+Google Scholar
+]
+
+107.
+Joung J, Jung C-W, Lee H-C, Chae M-J, Kim H-S, Park J, et al. Continuous cuffless blood pressure monitoring using photoplethysmography-based PPG2BP-net for high intrasubject blood pressure variations. Sci Rep. 2023;13:8605. doi: 10.1038/s41598-023-35492-y.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+
+108.
+Sky Labs’ Paper on Cuffless Blood Pressure Measurement Technology Published in Scientific Reports [Internet]. 2023 [cited 2023 Oct 4]. Available from:
+https://www.businesswire.com/news/home/20230627956930/en/Sky-Labs%E2%80%99-Paper-on-Cuffless-Blood-Pressure-Measurement-Technology-Published-in-Scientific-Reports
+
+109.
+Steinman J, Barszczyk A, Sun H-S, Lee K, Feng Z-P. Smartphones and Video Cameras: Future Methods for Blood Pressure Measurement. Front Digit Health. 2021;3:770096. doi: 10.3389/fdgth.2021.770096.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+
+110.
+Luo H, Yang D, Barszczyk A, Vempala N, Wei J, Wu SJ, et al. Smartphone-Based Blood Pressure Measurement Using Transdermal Optical Imaging Technology. Circ Cardiovasc Imaging. 2019;12:e008857. doi: 10.1161/CIRCIMAGING.119.008857.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+
+111.
+Yang D, Xiao G, Wei J, Luo H. Preliminary assessment of video-based blood pressure measurement according to ANSI/AAMI/ISO81060-2: 2013 guideline accuracy criteria: Anura smartphone app with transdermal optimal imaging technology. Blood Press Monit. 2020;25:295–298. doi: 10.1097/MBP.0000000000000467.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+
+112.
+Chandrasekhar A, Natarajan K, Yavarimanesh M, Mukkamala R. An iPhone Application for Blood Pressure Monitoring via the Oscillometric Finger Pressing Method. Sci Rep. 2018;8:13136. doi: 10.1038/s41598-018-31632-x.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+
+113.
+Chandrasekhar A, Kim C-S, Naji M, Natarajan K, Hahn J-O, Mukkamala R. Smartphone-based blood pressure monitoring via the oscillometric finger-pressing method. Sci Transl Med [Internet]. 2018;10 10.1126/scitranslmed.aap8674.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+]
+
+114.
+Freithaler M, Chandrasekhar A, Dhamotharan V, Landry C, Shroff SG, Mukkamala R. Smartphone-Based Blood Pressure Monitoring via the Oscillometric Finger Pressing Method: Analysis of Oscillation Width Variations Can Improve Diastolic Pressure Computation. IEEE Trans Biomed Eng. 2023;70:1–11. doi: 10.1109/TBME.2023.3275031.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+
+115.
+Stergiou GS, Mukkamala R, Avolio A, Kyriakoulis KG, Mieke S, Murray A, et al. Cuffless blood pressure measuring devices: review and statement by the European Society of Hypertension Working Group on Blood Pressure Monitoring and Cardiovascular Variability. J Hypertens. 2022;40:1449–1460. doi: 10.1097/HJH.0000000000003224.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+
+116.
+Mieloszyk R, Twede H, Lester J, Wander J, Basu S, Cohn G, et al. A Comparison of Wearable Tonometry, Photoplethysmography, and Electrocardiography for Cuffless Measurement of Blood Pressure in an Ambulatory Setting. IEEE J Biomed Health Inform. 2022;26:2864–2875. doi: 10.1109/JBHI.2022.3153259.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+
+117.
+Mukkamala R, Shroff SG, Landry C, Kyriakoulis KG, Avolio AP, Stergiou GS. The Microsoft Research Aurora Project: Important Findings on Cuffless Blood Pressure Measurement. Hypertension. 2023;80:534–540. doi: 10.1161/HYPERTENSIONAHA.122.20410.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+
+118.
+IEEE Standard for Wearable, Cuffless Blood Pressure Measuring Devices - Amendment 1 IEEE Std 1708a-2019 Amend IEEE Std 1708-2014. 2019. p. 1–35. [cited 2023 Oct 4]. Available from:
+https://standards.ieee.org/ieee/1708a/7336/
+.
+
+119.
+Association for the Advancement of Medical Instrumentation. Non-Invasive Sphygmomanometers — Part 3: Clinical Investigation of Continuous Automated Measurement Type. ANSI/AAMI/ISO 81060-3:2022. [cited 2023 Oct 4]. Available from:
+https://www.iso.org/standard/71161.html
+.
+
+120.
+Stergiou GS, Avolio AP, Palatini P, Kyriakoulis KG, Schutte AE, Mieke S, et al. European Society of Hypertension recommendations for the validation of cuffless blood pressure measuring devices: European Society of Hypertension Working Group on Blood Pressure Monitoring and Cardiovascular Variability. J Hypertens. 2023; 10.1097/HJH.0000000000003483.
+[
+DOI
+] [
+PubMed
+]
+
+Associated Data
+
+This section collects any data citations, data availability statements, or supplementary materials included in this article.
+
+Data Availability Statement
+
+Not applicable.

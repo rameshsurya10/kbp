@@ -1,0 +1,705 @@
+https://pmc.ncbi.nlm.nih.gov/articles/PMC8047790/	fetched 2026-10-08
+
+            Order of draw of blood samples affect potassium results without K-EDTA contamination during routine workflow - PMC
+      Skip to main content
+                        An official website of the United States government
+Here's how you know
+Here's how you know
+Official websites use .gov
+                            A
+.gov
+ website belongs to an official
+                            government organization in the United States.
+Secure .gov websites use HTTPS
+                            A 
+lock
+ (
+Lock
+                                    Locked padlock icon
+) or 
+https://
+ means you've safely
+                                connected to the .gov website. Share sensitive
+                                information only on official, secure websites.
+                            Search
+Log in
+            Dashboard
+            Publications
+            Account settings
+        Log out
+                        Search…
+                            Search NCBI
+            Primary site navigation
+                    Search
+                    Logged in as:
+            Dashboard
+            Publications
+            Account settings
+        Log in
+Search PMC Full-Text Archive
+Search in PMC
+                                Journal List
+                                User Guide
+PERMALINK
+Copy
+    As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with,
+    the contents by NLM or the National Institutes of Health.
+    Learn more:
+PMC Disclaimer
+    |
+        PMC Copyright Notice
+Biochem Med (Zagreb)
+. 2021 Apr 15;31(2):020704. doi: 
+10.11613/BM.2021.020704
+Search in PMC
+Search in PubMed
+View in NLM Catalog
+Add to search
+Order of draw of blood samples affect potassium results without K-EDTA contamination during routine workflow
+Şerif Ercan
+Şerif Ercan
+1
+Department of Medical Biochemistry, Lüleburgaz State Hospital, Kırklareli, Turkey
+Find articles by 
+Şerif Ercan
+1,
+*
+, 
+Bahri Ramadan
+Bahri Ramadan
+2
+Department of Anesthesiology and Reanimation, Lüleburgaz State Hospital, Kırklareli, Turkey
+Find articles by 
+Bahri Ramadan
+2
+, 
+Ozan Gerenli
+Ozan Gerenli
+3
+Department of Internal Medicine, Lüleburgaz State Hospital, Kırklareli, Turkey
+Find articles by 
+Ozan Gerenli
+3
+Author information
+Article notes
+Copyright and License information
+1
+Department of Medical Biochemistry, Lüleburgaz State Hospital, Kırklareli, Turkey
+2
+Department of Anesthesiology and Reanimation, Lüleburgaz State Hospital, Kırklareli, Turkey
+3
+Department of Internal Medicine, Lüleburgaz State Hospital, Kırklareli, Turkey
+*
+Corresponding author: 
+serifercan@yahoo.com.tr
+Received 2020 Dec 17; Accepted 2021 Feb 25; Issue date 2021 Jun 15.
+Croatian Society of Medical Biochemistry and Laboratory Medicine.
+This is an Open Access article distributed under the terms of the Creative Commons Attribution (
+http://creativecommons.org/licenses/by/4.0/
+) which permits unrestricted non-commercial use, distribution, and reproduction in any medium, provided the original work is properly cited.
+PMC Copyright notice
+PMCID: PMC8047790  PMID: 
+33927554
+Abstract
+Introduction
+A specific sequence is recommended for filling blood tubes during blood collection to prevent erroneous test results due to carryover of additives. However, requirement of this procedure is still debatable. This study was aimed to investigate the potassium ethylenediaminetetraacetic acid (K-EDTA) contamination in blood samples taken after a tube containing the additive during routine workflow. The study was also carried out to examine the effect of order of draw on potassium results, regardless of K-EDTA contamination.
+Materials and methods
+In 388 outpatients, to determine the probability of K-EDTA cross-contamination, blood was drawn sequentially into a serum tube, followed by a tube containing K-EDTA, and by another serum tube. In another 405 outpatients, to evaluate the effect of order of draw blood unrelated to K-EDTA contamination, two serum tube were successively collected. Potassium was measured on Cobas 6000 c501 analyser (Roche Diagnostic GmbH, Mannheim, Germany) by indirect ion selective electrode method.
+Results
+Of paired samples collected before and after a K-EDTA tube, 24% had a potassium difference of above 0.3 mmol/L. However, no EDTA contamination was detected in these samples as well as 95% confidence intervals (CI) of limits of agreement for calcium were within the allowable error limits based on reference change values. Interestingly, of blood samples drawn successively, 24% had also a difference greater than 0.3 mmol/L for potassium.
+Conclusion
+Incorrect order of draw using closed blood collection system does not cause K-EDTA contamination, even in routine workflow. However, regardless of K-EDTA contamination, order of draw has significant influence on the potassium results.
+Keywords: 
+ EDTA contamination, order of draw, patient safety, phlebotomy, preanalytical phase, pseudohyperkalaemia
+Introduction
+Spurious hyperkalaemia or pseudohyperkalaemia is a phenomenon frequently encountered in clinical laboratory (
+1
+). It can occur due to patient-related factors including leukocytosis, thrombocytosis, familial pseudohyperkalaemia, reverse pseudohyperkalaemia (
+1
+, 
+2
+). There are also several preanalytical variables that affect potassium concentrations artefactually. Haemolysis, traumatic venipuncture, fist clenching, delay in centrifugation are often listed among preanalytical causes of pseudohyperkalaemia (
+1
+, 
+2
+). Potassium ethylenediaminetetraacetic acid (K-EDTA) contamination is also a significant preanalytical cause of pseudohyperkalaemia (
+3
+).
+Anticoagulant K-EDTA is frequently used as a sample tube anticoagulant for laboratory assays including complete blood count, glycated haemoglobin and blood typing. When blood is collected into a tube with K-EDTA and a serum tube in a single venipuncture, the spurious hyperkalaemia due to K-EDTA contamination has been reported for both open and closed blood collection systems in case reports as well as in studies that aimed to determine frequency of K-EDTA contamination (
+4
+-
+11
+). In observational studies, the prevalence of K-EDTA contamination have been variously described as ranging from 3% to 25%. To minimize the probability of K-EDTA contamination in serum samples, in guidelines regarding blood collection practices published by several organizations, it has been recommended that serum tubes should be taken prior to K-EDTA containing tubes (
+12
+-
+14
+).
+Although findings from epidemiologic studies and case reports shown that K-EDTA contamination is relatively common, it could not been confirmed by the studies that tried to mimic the error regarding order of draw during blood collection (
+15
+-
+18
+). In these studies, blood collection has been carried out in ideal phlebotomy conditions from study populations with small sample size, which might be reason of the failure to confirm K-EDTA contamination.
+This study, which was designed with large sample size, aimed to investigate the K-EDTA carryover during routine workflow. We also examined the effect of the order of filling the tubes on potassium results without the contamination of K-EDTA by comparing the results obtained from the two serum tubes filled successively.
+Materials and methods
+Subjects
+This study was designed as a cross-sectional study. A total of 793 outpatients who have been asked for a blood collection by physician for performing clinical chemistry tests, immunoassay tests and complete blood count in a single venipuncture were enrolled to the study. In our hospital, routinely, blood samples are collected into separate serum tubes for clinical chemistry tests and immunoassay tests. An additional tube of blood was therefore not drawn from any participants in the study. All participants were aged between 18 and 65 years and had no pregnancy status.
+The participants were separated into two groups. In the first group (Group 1), which consisted of 388 participants, to determine the probability of K-EDTA cross-contamination during blood collection, blood was drawn sequentially into serum tube with gel separator (8 mL, VACUETTE Z Serum Sep Clot Activator, Greiner Bio-One, Kremsmünster, Austria), followed by a tube containing K-EDTA (2 mL, 3.4 mg K
+2
+EDTA, BD Vacutainer, Plymouth, UK), followed by another serum tube with gel separator (8 mL, VACUETTE Z Serum Sep Clot Activator, Greiner Bio-One, Kremsmünster, Austria).
+In the other group (Group 2) comprised of 405 participants, to evaluate the effect of order of draw blood unrelated to K-EDTA contamination, two serum tubes with gel separator (8 mL, VACUETTE Z Serum Sep Clot Activator, Greiner Bio-One, Kremsmünster, Austria) were filled successively.
+All blood samples were drawn from a vein of the upper limb in outpatient collection room during routine workflow using a closed vacuum system consisting of a needle (21 gauge), a tube holder, and the evacuated tubes. The venipuncture was performed by two trained phlebotomist. For patients enrolled to the present study, blood tube which would be used for clinical chemistry tests was labelled with a coloured sticker additional to patient barcode. In this way, phlebotomists had been informed about order of draw which needed to follow. If blood was drawn from the cubital fossa by first attempt, phlebotomists have been requested to sign the sticker.
+The research related to human use and complied with all the relevant national regulations, institutional policies and in accordance the tenets of the Helsinki Declaration, and has been approved by Kırklareli Provincial Health Directorate Review Board (Approval Number: 18.07.2019/31).
+Methods
+All serum tubes were allowed to clot for 30 minutes at room temperature and then centrifuged at 2000xg for 10 minutes.
+Sodium, potassium and chloride were measured on Cobas 6000 c501 analyser (Roche Diagnostic GmbH, Mannheim, Germany) by indirect ion selective electrode method in all serum samples obtained from both groups.
+Moreover, in Group 1, if the difference between potassium results obtained from the serum tubes filled before and after the tube with K-EDTA was above 0.3 mmo/L, which is total allowable error limit proposed by Clinical Laboratory Improvement Amendments 2019, serum calcium and EDTA concentrations were also determined in these samples (
+19
+). Calcium concentrations were measured on Cobas 6000 c501 analyser (Roche Diagnostic GmbH, Mannheim, Germany) by colorimetric assay method using the chromophore 5-nitro-5’-methyl-(1,2-bis(o-aminophenoxy)ethan-N,N,N’,N’-tetraacetic acid (NM-BAPTA). Serum EDTA was assayed on Cobas 6000 c501 analyser (Roche Diagnostic GmbH, Mannheim, Germany) by a previously described method based on its ability to extract copper ions from 1-(2-pyridylazo)-2-naphthol-copper(II) (
+20
+). For EDTA, the lower limit of detection was 0.05 mmol/L with an analytical range up to 0.5 mmol/L. Lima-Oliveira 
+et al
+. reported that K-EDTA contamination of 0.09 mg/mL (approximately 0.307 mmol/L) have increased potassium concentration by 0.6 mmol/L (
+21
+). Similarly, Chadwick 
+et al.
+ noted that K-EDTA contamination of 0.142 mmol/L could cause a bias of 0.37 mmol/L for potassium (
+22
+). Therefore, when a K-EDTA contamination increasing potassium concentration of 0.3 mmol/L is present, the method with the lower limit of detection of 0.05 mmol/L for EDTA is able to detect this contamination.
+Sodium, potassium, chloride and calcium concentrations were measured using fresh serum samples within 2 hours after blood collection. For EDTA measurements, serum samples were transferred to microtubes and stored at - 20 °C.
+For sodium, potassium, chloride and calcium, analytical variation was estimated from analysis of duplicates of the samples that firstly filled during blood collection using the Dahlberg formula (
+23
+). To determine repeatability and within-laboratory precision for EDTA assay method, the serum samples containing EDTA of 0.15 mmol/L and 0.25 mmol/L were measured during 20 days, with two runs per day and two measurements 
+per
+ run (
+24
+).
+For all samples, the haemolysis index (HI) was also quantitatively estimated by bichromatic wavelength paired measurement at 570 and 600 nm on Cobas 6000 c501 analyser (Roche Diagnostic GmbH, Mannheim, Germany). The samples with HI of above 50 (approximately haemoglobin concentration of 0.5 g/L) were excluded from the study.
+Statistical analysis
+The statistical significance of the differences between results obtained from serum tubes was determined by the paired samples t-test or the Wilcoxon signed-rank test after identifying whether data was normally distributed or not. Normality was checked by the Shapiro-Wilk test.
+For sodium, potassium, chloride and calcium, Bland-Altman plots were also used to describe agreement between the results from the paired serum tubes. If the 95% confidence interval (CI) of upper and lower limits of agreement exceeded the reference change values (RCVs) derived from within-subject biological variation and analytical variation, it was considered clinically significant. Reference change values for increases and decreases in analyte concentration were separately determined using the log normal approach defined by Fokkema 
+et al.
+ (
+25
+). Biological variation values were obtained from The European Federation of Clinical Chemistry and Laboratory Medicine European Biological Variation Study (
+26
+). Within-subject biological variation values have been reported to be 0.53%, 3.92%, 0.98% and 1.81% for sodium, potassium, chloride and calcium, respectively (
+26
+).
+All statistical analyses were performed using MedCalc Statistical Software version 19.1 (MedCalc Software Ltd, Ostend, Belgium) and Minitab 17 (Minitab, LLC, Pennsylvania, USA). All P values less than 0.05 were considered to be statistically significant.
+Results
+In Group 1, the median age of participants was 48 and 77% was female. In Group 2, similarly, the median age of participants was 47 and 78% was female.
+Analytical variation was determined 0.7%, 0.62%, 0.53% and 1.45% for sodium, potassium, chloride and calcium, respectively, using the results obtained from duplicate analysis of the serum tubes that filled before the tube with K-EDTA. The repeatability of EDTA assay method was estimated to be 4.01% and 3.14% in the sample containing EDTA of 0.15 mmol/L and 0.25 mmol/L, respectively. The within-laboratory precision for EDTA was also determined to be 5.04% and 4.81% for samples with EDTA of 0.15 mmol/L and 0.25 mmol/L, respectively.
+Reference change values for decreases/increases in analyte concentration were estimated as - 2.0% / 2.1%, - 8.8% / 9.7%, - 2.6% / 2.6% and - 5.3% / 5.6% for sodium, potassium, chloride and calcium, respectively.
+In Group 1, 5 participants were excluded since the HI values were above than 50 in one of paired serum samples. In this way, the effect of haemolysis on potassium results was eliminated for all serum samples. The sodium, potassium and chloride results from a total of 383 subjects were used in final data analysis.
+Table 1
+ shows the mean bias between the results obtained from the serum tubes filled before and after the tube with K-EDTA. In paired statistical analysis, there was a significant difference for sodium (P < 0.001), potassium (P < 0.001), and chloride (P = 0.021). In Bland-Altman analysis, 95% CI of limits of agreement were found to be lower for sodium and chloride than allowable error limits based on RCVs. However, for potassium, the lower limit of agreement was determined to be - 11.3%, which is higher than acceptable limit based on RCV. Bland-Altman plots are shown in 
+Figure 1
+.
+Table 1. Results of investigated parameters in blood samples collected before and after the tube containing K-EDTA.
+Analyte
+Before EDTA,
+Mean ± SD
+After EDTA,
+Mean ± SD
+Mean Difference (CI)*
+Sodium (mmol/L)
+141.5 ± 2.4
+141.8 ± 2.5
+- 0.27 (- 0.39 to - 0.16)
+†
+Potassium (mmol/L)
+4.56 ± 0.39
+4.65 ± 0.39
+- 0.09 (- 0.11 to - 0.06)
+†
+Chloride (mmol/L)
+100.1 ± 2.4
+100.2 ± 2.4
+- 0.11 (- 0.20 to - 0.02)
+‡
+Calcium (mmol/L)
+2.4 ± 0.1
+2.43 ± 0.1
+- 0.03 (- 0.04 to - 0.01)
+†
+EDTA (mmol/L)
+< 0.05
+< 0.05
+/
+Haemolysis Index
+14.9 ± 8.4
+13 ± 6.9
+/
+*The difference of test results obtained from the paired samples was statistically evaluated by paired t-test (for calcium) or Wilcoxon signed ranks test (for sodium, potassium and chloride) (
+†
+P < 0.001, 
+‡
+P < 0.05). SD - standard deviation, CI - confidence interval. EDTA - ethylenediaminetetraacetic acid.
+Open in a new tab
+Figure 1.
+Open in a new tab
+The Bland-Altman plots comparing the results of sodium (A), potassium (B), chloride (C) and calcium (D) obtained from the serum tubes filled before and after the tube with K-EDTA. The straight line indicates the mean difference with 95% confidence intervals, the deshed lines shows the upper and lower limits of agreement with 95% confidence intervals. K-EDTA - potassium ethylenediaminetetraacetic acid.
+In addition, EDTA and calcium concentrations were measured in 92 paired serum tubes that was observed a difference of above 0.3 mmol/L for potassium. Although there was a significant difference for calcium in paired statistical analysis (P < 0.001), 95% CI of limits of agreement were found to be within allowable error limits (
+Table 1
+) (
+Figure 1
+). Of these 92 paired samples, none had detectable EDTA concentration which was 0.05 mmol/L.
+In Group 2, 6 participants were excluded since the HI values were above than 50 in one of paired serum samples. Therefore, the sodium, potassium and chloride results from a total of 399 subjects were included in data analysis.
+The mean differences between the paired serum tubes are shown in 
+Table 2
+. By paired statistical analysis, when compared the results of sodium, potassium and chloride obtained from the serum tubes consecutively filled, a significant difference have been found for potassium (P < 0.001) and chloride (P = 0.014), but not sodium (P = 0.096).
+Table 2. Serum sodium, potassium and chloride values in blood samples drawn successively.
+Analyte
+First tube,
+Mean ± SD
+Second tube, Mean ± SD
+Mean Difference (CI)*
+Sodium (mmol/L)
+140.9 ± 2.4
+140.7 ± 2.4
+0.1 (- 0.01 to 0.22)
+Potassium (mmol/L)
+4.57 ± 0.34
+4.7 ± 0.36
+- 0.12 (- 0.14 to - 0.1)
+†
+Chloride (mmol/L)
+99.7 ± 2.4
+99.6 ± 2.4
+0.1 (0 to 0.2)
+‡
+Haemolysis Index
+15.9 ± 7.7
+16 ± 7.9
+/
+*The difference of test results obtained from the paired samples was statistically evaluated by paired t-test (for calcium) or Wilcoxon signed ranks test (for sodium, potassium and chloride) (
+†
+P < 0.001, 
+‡
+P < 0.05). SD - standard deviation, CI - confidence interval.
+Open in a new tab
+In 
+Figure 2
+, Bland-Altman plots shows that 95% CI of limits of agreement were within the allowable error limits based on RCV for sodium and chloride. However, for potassium, the lower limit of agreement (10%) was found to be beyond acceptable limit.
+Figure 2.
+Open in a new tab
+The Bland-Altman plots for sodium (A), potassium (B) and chloride (C) from blood samples collected successively. The straight line indicates the mean difference with 95% confidence intervals, the dashed lines show the upper and lower limits of agreement with 95% confidence intervals.
+Discussion
+In the present study, clinically significant difference was found for potassium results obtained from the serum tubes filled before and after the tube containing K-EDTA. A total of 18% of blood samples collected after the tube containing K-EDTA had higher potassium values of at least 0.3 mmol/L than those of the samples collected before. Moreover, higher potassium values were encountered in 6% of the serum tubes taken before K-EDTA by at least 0.3 mmol/L. However, any trace of EDTA concentration was not determined in any of these samples. In addition, there was no clinically significant difference between calcium results from these samples. Interestingly, similar to the findings from comparing the results obtained from the serum tubes filled before and after the tube containing K-EDTA, it was also determined a difference higher than 0.3 mmol/L for potassium in 24% of blood samples drawn successively.
+A few previous studies, in controlled laboratory environment, aimed to investigate whether the incorrect order of draw result in EDTA contamination by comparing the results from the tubes filled before and after the tube with EDTA. Majid 
+et al.
+ compared potassium and calcium results from the vacuum tubes (Becton Dickinson) containing no anticoagulant filled before and after the tube containing EDTA in 34 inpatients (
+15
+). They also assessed the difference between serum tubes filled sequentially. In their study, it has been found that there was no significant difference between non-anticoagulated sample pairs for both of two groups.
+In another study comprised of 10 healthy volunteers, Sulaiman 
+et al.
+ reported that the blood collection for clinical chemistry analytes after an EDTA sample using Sarstedt S-Monovette venipuncture system has no effect on potassium and calcium results as well as other analytes measured (
+16
+). They also measured EDTA concentrations in all serum samples and could not detect any trace of it.
+Similar to these findings, Cornes 
+et al
+. noticed that potassium and calcium values were undistinguished in blood samples drawn before and after the tube with K-EDTA from 11 healthy volunteers using the Becton Dickinson Vacutainer system (
+17
+). They have also determined an EDTA concentrations of below 0.2 mmol/L in all samples.
+In a more recent study which consisted of 58 healthy volunteers, the findings supporting those of previous studies in this field have been reported by Salvagno 
+et al
+. using Terumo Europe Venosafe evacuated blood tubes (
+18
+). They suggested that the order of draw has a negligible effect on sample quality and should not be used as a quality criterion when evaluating the performance of phlebotomist.
+Our findings regarding EDTA and calcium is in concordance with those of the previous studies (
+15
+-
+18
+). However, for potassium, our results differ from those of these studies. For potassium, the difference in the findings from the present study with those of previous studies may be related to sample size of studies. Our study have a large sample size with 383 subjects, whereas sample size of others was ranging from 10 to 58. Conditions contributing to the difference in potassium results may differ among individuals. To determine the cumulative effect of these, larger sample size is more appropriate. On other hand, in previous studies, blood collection have been performed from healthy volunteers in ideal phlebotomy conditions (
+16
+-
+18
+). In contrast, the current study consisted of outpatients with blood collection conducted in routine workflow.
+Majid 
+et al.
+ suggested that the effect of difficult venipuncture, which lead to local tissue damage and then induces release of potassium from damaged cells, is more important than order of draw of blood samples (
+15
+). This may partly explain the bias determined for potassium in the present study. We thought that local tissue damage might occur, even if difficult venipuncture is not a case, and might reach a degree altering potassium results. There are inter-individual variability in diameter of superficial veins of the upper arm as well as in the thickness of the surrounding tissues, which could cause inter-individual variation in local tissue damage (
+27
+).
+Another factor contributing to occurrence of difference in potassium results in the present study might be variability in tourniquet application duration and strength during routine workflow. Lippi 
+et al.
+ reported that venous stasis by prolonged application of a tourniquet during blood collection could cause decreased potassium results (
+28
+). In contrast, in another study, elevated potassium results was reported related to the tourniquet induced venous stasis (
+29
+). The guidelines regarding blood collection recommends that the release of the tourniquet should be carried out as soon as the blood flows into the first tube (
+13
+, 
+14
+). However, this may not be possible at all times if multiple specimens are obtained from a patient. Moreover, in situations at which the tourniquet is not released after blood begins to flow, the mixing of the tube containing K-EDTA, which is necessary to prevent the clotting of collected blood, could lead to filling of first and second serum tube at different tourniquet times. Unfortunately, we have no data regarding the release moment of tourniquet during blood collection in the present study.
+In the current study, the nurses asked the patients to forms a fist, but not pumping, during phlebotomy to make the veins more prominent. Although this practice is common and is not in contradiction with recommendations of guidelines regarding blood collection procedures, to standardize the strength of fist as well as duration is not easy during phlebotomy (
+12
+-
+14
+). In a study conducted by Seimiya 
+et al.
+, when blood collection was performed after fist making, in 25.6% of samples, potassium concentrations have been found to be higher in the first serum tube than those of third tube by at least 0.2 mmol/L (
+30
+). Therefore, making fist during phlebotomy might be a reason for elevated potassium concentrations in the first serum tube in the present study.
+For sodium and chloride, no clinically significant differences were found between the results from the serum tubes collected before and after the tube with K-EDTA as well as collected successively. There are limited studies comparing sodium and chloride results obtained from the serum tubes drawn in different order. Our findings were in line with those of earlier studies for sodium and chloride (
+18
+, 
+30
+).
+This study have some limitations. Using only one brand of evacuated serum tubes is one of limitations. In the current study, blood collection was performed using Greiner Bio-One blood collection systems, which has not been investigated in previous studies (
+15
+-
+18
+). It seems that incorrect order of draw does not cause carryover of K-EDTA regardless of brand of evacuated blood tubes used. However, we have no data regarding whether the findings of this study may be applicable to evacuated blood tubes with different brand or not. Another limitation is that blood drawing was only carried out using the evacuated blood collection system consisted of tube holder and needle. Therefore, the findings of this study may not be applicable to other blood collection systems including syringe or winged blood collection device.
+In conclusion, the reversed order of draw using closed blood collection system does not cause carryover of K-EDTA, even in routine workflow. However, irrespective of K-EDTA contamination, order of draw has significant influence on the potassium results. Following the order of draw during blood collection have potential to diminish this effect.
+Acknowledgments
+The authors would like to thank Naciye Şentürk, Zekiye Pangal Çalışkan, Yalçın Beyreli, Kader Köse and İpek Pusunç for excellent technical assistance.
+Footnotes
+Potential conflict of interest
+None declared.
+References
+1.
+Liamis G, Liberopoulos E, Barkas F, Elisaf M. Spurious electrolyte disorders: a diagnostic challenge for clinicians.
+Am J Nephrol. 2013;38:50–7. 10.1159/000351804
+ [
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+2.
+Meng QH, Wagar EA. Pseudohyperkalemia: A new twist on an old phenomenon.
+Crit Rev Clin Lab Sci. 2015;52:45–55. 10.3109/10408363.2014.966898
+ [
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+3.
+Cornes M, van Dongen-Lases E, Grankvist K, Ibarz M, Kristensen G, Lippi G, et al. 
+Order of blood draw: Opinion paper by the European Federation for Clinical Chemistry and Laboratory Medicine (EFLM) Working Group for the Preanalytical Phase (WG-PRE).
+Clin Chem Lab Med. 2017;55:27–31. 10.1515/cclm-2016-0426
+ [
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+4.
+Calam RR, Cooper MH. Recommended “order of draw” for collecting blood specimens into additive-containing tubes.
+Clin Chem. 1982;28:1399. 10.1093/clinchem/28.6.1399
+ [
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+5.
+Naguib MT, Evans N. Combined false hyperkalemia and hypocalcemia due to specimen contamination during routine phlebotomy.
+South Med J. 2002;95:1218–20. 10.1097/00007611-200295100-00025
+ [
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+6.
+Lima-Oliveira G, Lippi G, Salvagno GL, Montagnana M, Picheth G, Guidi GC. Incorrect order of draw could be mitigate the patient safety: a phlebotomy management case report.
+Biochem Med (Zagreb). 2013;23:218–23. 10.11613/BM.2013.026
+ [
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+7.
+Cornes MP, Ford C, Gama R. Spurious hyperkalaemia due to EDTA contamination: common and not always easy to identify.
+Ann Clin Biochem. 2008;45:601–3. 10.1258/acb.2008.007241
+ [
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+8.
+Sharratt CL, Gilbert CJ, Cornes MC, Ford C, Gama R. EDTA sample contamination is common and often undetected, putting patients at unnecessary risk of harm.
+Int J Clin Pract. 2009;63:1259–62. 10.1111/j.1742-1241.2008.01981.x
+ [
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+9.
+Cornes MP, Davidson F, Darwin L, Gay C, Redpath M, Waldron JL, et al. 
+Multi-centre observational study of spurious hyperkalaemia due to EDTA contamination.
+Clin Lab. 2010;56:597–9.
+ [
+PubMed
+] [
+Google Scholar
+]
+10.
+White G. Serum ethylenediaminetetraacetic acid concentrations in routine samples submitted for biochemical analysis.
+Ann Clin Biochem. 2010;47:485–6. 10.1258/acb.2010.009306
+ [
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+11.
+Bouzid K, Bartkiz A, Bouzainne A, Cherif S, Ramdhani S, Zairi A, et al. 
+How to reduce EDTA contamination in laboratory specimens: a Tunisian experience.
+Clin Chem Lab Med. 2015;53:e9–12. 10.1515/cclm-2014-0686
+ [
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+12.
+World Health Organization (WHO). WHO guidelines on drawing blood. Available at: 
+http://whqlibdoc.who.int/publications/2010/9789241599221_eng.pdf
+. Accessed July 11th 2020.
+13.
+Clinical Laboratory Standards Institute (CLSI). Collection of diagnostic venous blood specimens. CLSI standard GP41, 7th ed. CLSI; Wayne, PA, USA: 2017.
+ [
+Google Scholar
+]
+14.
+Simundic AM, Bölenius K, Cadamuro J, Church S, Cornes MP, van Dongen-Lases EC, et al. 
+Joint EFLM-COLABIOCLI Recommendation for venous blood sampling.
+Clin Chem Lab Med. 2018;56:2015–38. 10.1515/cclm-2018-0602
+ [
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+15.
+Majid A, Heaney DC, Padmanabhan N, Spooner R. The order of draw of blood specimens into additive containing tubes not affect potassium and calcium measurements.
+J Clin Pathol. 1996;49:1019–20. 10.1136/jcp.49.12.1019
+ [
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+16.
+Sulaiman RA, Cornes MP, Whitehead SJ, Othonos N, Ford C, Gama R. Effect of order of draw of blood samples during phlebotomy on routine biochemistry results.
+J Clin Pathol. 2011;64:1019–20. 10.1136/jclinpath-2011-200206
+ [
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+17.
+Cornes MR, Sulaiman RA, Whitehead SJ, Othonos N, Ford C, Gama R. Incorrect order of draw of blood samples does not cause potassium EDTA sample contamination.
+Br J Biomed Sci. 2012;69:136–8. 10.1080/09674845.2012.12069141
+ [
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+18.
+Salvagno G, Lima-Oliveira G, Brocco G, Danese E, Guidi GC, Lippi G. The order of draw: myth or science?
+Clin Chem Lab Med. 2013;51:2281–5. 10.1515/cclm-2013-0412
+ [
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+19.
+Centers for Medicare and Medicaid Services . Clinical Laboratory Improvement Amendments of 1988 (CLIA) Proficiency testing regulations related to analytes and acceptable performance.
+Fed Regist. 2019;84:1536–67.
+ [
+Google Scholar
+]
+20.
+Davidson DF. EDTA analysis on the Roche MODULAR analyser.
+Ann Clin Biochem. 2007;44:294–6. 10.1258/000456307780480846
+ [
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+21.
+Lima-Oliveira G, Salvagno GL, Danese E, Brocco G, Guidi GC, Lippi G. Contamination of lithium heparin blood by K2-ethylenediaminetetraacetic acid (EDTA): an experimental evaluation.
+Biochem Med (Zagreb). 2014;24:359–67. 10.11613/BM.2014.038
+ [
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+22.
+Chadwick K, Whitehead SJ, Ford C, Gama R. kEDTA sample contamination: A reappraisal.
+J Appl Lab Med. 2019;3:925–35. 10.1373/jalm.2018.027920
+ [
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+23.
+Dahlberg G, editor. Statistical Methods for Medical and Biological Students. 1st eds. London: George Allen and Unwin, 1940.
+ [
+Google Scholar
+]
+24.
+Clinical and Laboratory Standards Institute (CLSI). Evaluation of Precision of Quantitative Measurement Procedures. CLSI document EP05-A3, 3th ed. CLSI; Wayne, PA, USA: 2014.
+ [
+Google Scholar
+]
+25.
+Fokkema MR, Herrmann Z, Muskiet FA, Moecks J. Reference change values for brain natriuretic peptides revisited.
+Clin Chem. 2006;52:1602–3. 10.1373/clinchem.2006.069369
+ [
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+26.
+Aarsand AK, Díaz-Garzón J, Fernandez-Calle P, Guerra E, Locatelli M, Bartlett WA, et al. 
+The EuBIVAS: Within- and Between-Subject Biological Variation Data for Electrolytes, Lipids, Urea, Uric Acid, Total Protein, Total Bilirubin, Direct Bilirubin, and Glucose.
+Clin Chem. 2018;64:1380–93. 10.1373/clinchem.2018.288415
+ [
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+27.
+Ialongo C, Bernardini S. Phlebotomy, a bridge between laboratory and patient.
+Biochem Med (Zagreb). 2016;26:17–33. 10.11613/BM.2016.002
+ [
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+28.
+Lippi G, Salvagno GL, Montagnana M, Brocco G, Guidi GC. Influence of short-term venous stasis on clinical chemistry testing.
+Clin Chem Lab Med. 2005;43:869–75. 10.1515/CCLM.2005.146
+ [
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+29.
+Lima-Oliveira G, Lippi G, Salvagno GL, Montagnana M, PitanManguera CLP, Sumita NM, et al. New ways to deal with known preanalytical issues: use of transilluminator instead of tourniquet for easing vein access and eliminating stasis on clinical biochemistry.
+Biochem Med (Zagreb). 2011;21:152–9. 10.11613/BM.2011.024
+ [
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+30.
+Seimiya M, Yoshida T, Sawabe Y, Sogawa K, Umemura H, Matsushita K, et al. 
+Reducing the incidence of pseudohyperkalemia by avoiding making a fist during phlebotomy: a quality improvement report.
+Am J Kidney Dis. 2010;56:686–92. 10.1053/j.ajkd.2010.06.014
+ [
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+Articles from Biochemia Medica are provided here courtesy of 
+Croatian Society for Medical Biochemistry and Laboratory Medicine
+ACTIONS
+View on publisher site
+PDF (224.2 KB)
+Cite
+Collections
+Permalink
+PERMALINK
+Copy
+RESOURCES
+                            Similar articles
+                             Cited by other articles
+                                 Links to NCBI Databases
+Cite
+Copy
+Download .nbib
+.nbib
+Format:
+        AMA
+        APA
+        MLA
+        NLM
+Add to Collections
+Create a new collection
+Add to an existing collection
+                Name your collection
+*
+                Choose a collection
+                Unable to load your collection due to an error
+Please try again
+          Add
+          Cancel
+                Follow NCBI
+NCBI on X (formerly known as Twitter)
+NCBI on Facebook
+NCBI on LinkedIn
+NCBI on GitHub
+NCBI RSS feed
+                            Connect with NLM
+NLM on X (formerly known as Twitter)
+NLM on Facebook
+NLM on YouTube
+National Library of Medicine
+ 8600 Rockville Pike
+ Bethesda, MD 20894
+            Web Policies
+            FOIA
+            HHS Vulnerability Disclosure
+            Help
+            Accessibility
+            Careers
+            NLM
+            NIH
+            HHS
+            USA.gov
+Back to Top

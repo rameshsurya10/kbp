@@ -1,0 +1,200 @@
+{
+ "paperback": {
+  "concept": "D. Cream paper, sweeping navy field with emerald ribbon, navy-duotone skyline, serif title, gold laurel seal",
+  "canvas_px": [
+   2588,
+   3376
+  ],
+  "trim_px": [
+   2550,
+   3300
+  ],
+  "bleed_px": 38,
+  "min_contrast": 5.52,
+  "min_contrast_at": "subtitle:1",
+  "safe_zone_violations": [],
+  "sibling_palette_px_design": {
+   "hesi_royal": 0,
+   "hesi_gold": 0,
+   "psi_gold": 0,
+   "teas_teal": 0,
+   "teas_orange": 0,
+   "phleb_crimson": 0,
+   "phleb_crimson_dk": 0
+  },
+  "sibling_palette_px_in_photo": {
+   "hesi_royal": 0,
+   "hesi_gold": 0,
+   "psi_gold": 0,
+   "teas_teal": 15,
+   "teas_orange": 0,
+   "phleb_crimson": 0,
+   "phleb_crimson_dk": 0
+  },
+  "spelling_unknown": [],
+  "placeholder_hits": [],
+  "banned_claim_hits": [],
+  "missing_text": [],
+  "px_height_at_150w": {
+   "title:1": 35.6,
+   "title:2": 8.5,
+   "title:3": 9.9,
+   "badge:number": 7.4,
+   "badge:practice": 1.5,
+   "badge:questions": 1.9,
+   "author": 2.6,
+   "subtitle": 3.4
+  },
+  "thumb_read_ok": true,
+  "sibling_guard_nudged_px": {
+   "design": 0,
+   "type_antialias": 0
+  },
+  "contrast": [
+   [
+    "title:1",
+    14.59
+   ],
+   [
+    "title:2",
+    16.08
+   ],
+   [
+    "title:3",
+    8.73
+   ],
+   [
+    "badge:number",
+    14.04
+   ],
+   [
+    "badge:practice",
+    6.17
+   ],
+   [
+    "badge:questions",
+    6.27
+   ],
+   [
+    "author",
+    13.05
+   ],
+   [
+    "subtitle:1",
+    5.52
+   ],
+   [
+    "subtitle:1",
+    5.53
+   ],
+   [
+    "subtitle:2",
+    12.93
+   ],
+   [
+    "subtitle:2",
+    13.02
+   ]
+  ],
+  "AUDIT": "ALL PASS"
+ },
+ "ebook": {
+  "concept": "D. Cream paper, sweeping navy field with emerald ribbon, navy-duotone skyline, serif title, gold laurel seal",
+  "canvas_px": [
+   1600,
+   2560
+  ],
+  "trim_px": [
+   1600,
+   2560
+  ],
+  "bleed_px": 0,
+  "min_contrast": 5.63,
+  "min_contrast_at": "subtitle:1",
+  "safe_zone_violations": [],
+  "sibling_palette_px_design": {
+   "hesi_royal": 0,
+   "hesi_gold": 0,
+   "psi_gold": 0,
+   "teas_teal": 0,
+   "teas_orange": 0,
+   "phleb_crimson": 0,
+   "phleb_crimson_dk": 0
+  },
+  "sibling_palette_px_in_photo": {
+   "hesi_royal": 0,
+   "hesi_gold": 0,
+   "psi_gold": 0,
+   "teas_teal": 15,
+   "teas_orange": 0,
+   "phleb_crimson": 0,
+   "phleb_crimson_dk": 0
+  },
+  "spelling_unknown": [],
+  "placeholder_hits": [],
+  "banned_claim_hits": [],
+  "missing_text": [],
+  "px_height_at_150w": {
+   "title:1": 39.9,
+   "title:2": 8.6,
+   "title:3": 9.9,
+   "badge:number": 7.5,
+   "badge:practice": 1.4,
+   "badge:questions": 1.8,
+   "author": 2.7,
+   "subtitle": 3.5
+  },
+  "thumb_read_ok": true,
+  "sibling_guard_nudged_px": {
+   "design": 0,
+   "type_antialias": 0
+  },
+  "contrast": [
+   [
+    "title:1",
+    14.59
+   ],
+   [
+    "title:2",
+    16.12
+   ],
+   [
+    "title:3",
+    8.84
+   ],
+   [
+    "badge:number",
+    14.17
+   ],
+   [
+    "badge:practice",
+    6.21
+   ],
+   [
+    "badge:questions",
+    6.17
+   ],
+   [
+    "author",
+    12.81
+   ],
+   [
+    "subtitle:1",
+    5.63
+   ],
+   [
+    "subtitle:1",
+    5.63
+   ],
+   [
+    "subtitle:2",
+    12.93
+   ],
+   [
+    "subtitle:2",
+    12.93
+   ]
+  ],
+  "AUDIT": "ALL PASS"
+ }
+}

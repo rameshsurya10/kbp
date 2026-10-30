@@ -1,0 +1,19 @@
+https://www.cancer.gov/publications/dictionaries/cancer-terms	fetched 2026-10-28
+NCI Dictionary of Cancer Terms (patient definitions, via the NCI glossary API https://webapis.cancer.gov/glossary/v1/Terms/Cancer.gov/Patient/en/<term>)
+
+comorbidity: The condition of having two or more diseases at the same time.
+
+risk factor: Something that increases the chance of developing a disease. Some examples of risk factors for cancer are age, a family history of certain cancers, use of tobacco products, being exposed to radiation or certain chemicals, infection with certain viruses or bacteria, and certain genetic changes.
+
+sign: In medicine, a sign is something found during a physical exam or as a result of a laboratory or imaging test that shows that a person may have a condition or disease. Signs can be observed by a health care provider or other person. Some examples of signs are fever, swelling, skin rash, high blood pressure, and high blood glucose.
+
+symptom: Something that a person feels or experiences that may indicate that they have a disease or condition. Symptoms can only be reported by the person experiencing them. They cannot be observed by a health care provider or other person and do not show up on medical tests. Some examples of symptoms are pain, nausea, fatigue, and anxiety.
+
+etiology: The cause or origin of disease.
+
+infusion: A method of putting fluids, including drugs, into the bloodstream. Also called intravenous infusion.
+
+biopsy: The removal of cells or tissues for examination by a pathologist. The pathologist may study the tissue under a microscope or perform other tests on the cells or tissue. There are many different types of biopsy procedures. The most common types include: (1) incisional biopsy, in which only a sample of tissue is removed; (2) excisional biopsy, in which an entire lump or suspicious area is removed; and (3) needle biopsy, in which a sample of tissue or fluid is removed with a needle. When a wide needle is used, the procedure is called a core biopsy. When a thin needle is used, the procedure is called a fine-needle aspiration biopsy.
+
+chemotherapy: Treatment that uses drugs to stop the growth of cancer cells, either by killing the cells or by stopping them from dividing. Chemotherapy may be given by mouth, injection, or infusion, or on the skin, depending on the type and stage of the cancer being treated. It may be given alone or with other treatments, such as surgery, radiation therapy, or biologic therapy.
+

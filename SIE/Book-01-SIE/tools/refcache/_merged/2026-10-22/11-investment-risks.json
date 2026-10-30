@@ -1,0 +1,74 @@
+[
+ {
+  "file": "investor_gov_what_is_risk.txt",
+  "title": "Investor.gov, What is Risk?",
+  "url": "https://www.investor.gov/introduction-investing/investing-basics/what-risk",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 755
+ },
+ {
+  "file": "investor_gov_asset_allocation.txt",
+  "title": "Investor.gov, Asset Allocation and Diversification",
+  "url": "https://www.investor.gov/introduction-investing/getting-started/asset-allocation",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 762
+ },
+ {
+  "file": "finra_investor_risk.txt",
+  "title": "FINRA Investing Basics, Risk",
+  "url": "https://www.finra.org/investors/investing/investing-basics/risk",
+  "fetched": "2026-10-22",
+  "licence": "(c) FINRA; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 945
+ },
+ {
+  "file": "finra_investor_asset_allocation_diversification.txt",
+  "title": "FINRA Investing Basics, Asset Allocation and Diversification",
+  "url": "https://www.finra.org/investors/investing/investing-basics/asset-allocation-diversification",
+  "fetched": "2026-10-22",
+  "licence": "(c) FINRA; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 1006
+ },
+ {
+  "file": "investor_gov_glossary_prepayment_risk.txt",
+  "title": "Investor.gov glossary, Prepayment Risk",
+  "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/prepayment-risk",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 19
+ },
+ {
+  "file": "investor_gov_glossary_diversification.txt",
+  "title": "Investor.gov glossary, Diversification",
+  "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/diversification",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 44
+ },
+ {
+  "file": "investor_gov_glossary_rebalancing.txt",
+  "title": "Investor.gov glossary, Rebalancing",
+  "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/rebalancing",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 34
+ },
+ {
+  "file": "investor_gov_international_investing.txt",
+  "title": "Investor.gov Investor Bulletin, International Investing (Dec. 8, 2016)",
+  "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/international-investing",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 2645
+ },
+ {
+  "file": "investor_gov_glossary_mbs_cmo.txt",
+  "title": "Investor.gov glossary, Mortgage-Backed Securities and Collateralized Mortgage Obligations",
+  "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/mortgage-backed-securities-and-collateralized",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 361
+ }
+]

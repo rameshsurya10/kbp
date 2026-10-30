@@ -32,10 +32,12 @@ def parse_args(argv):
     ap.add_argument("--lo", type=int, default=18, help="minimum count per key letter (default 18)")
     ap.add_argument("--hi", type=int, default=20, help="maximum count per key letter (default 20)")
     ap.add_argument("--apply", action="store_true", help="write the option swaps to the file")
+    ap.add_argument("--freeze", type=lambda v: {int(x) for x in v.split(",") if x}, default=set(),
+                    help="comma list of item numbers never changed (all-numeric items are frozen automatically)")
     return ap.parse_args(argv)
 
 
-def search(cur, N, FIXED, LO, HI):
+def search(cur, N, FIXED, LO, HI, frozen=frozenset()):
     best = [None, 10 ** 9]
     counts = dict.fromkeys('ABCD', 0)
     wins = set()
@@ -48,7 +50,7 @@ def search(cur, N, FIXED, LO, HI):
             if all(LO <= counts[c] <= HI for c in 'ABCD'):
                 best[0], best[1] = seq[:], changes
             return
-        opts = [cur[i]] + ([c for c in 'ABCD' if c != cur[i]] if i >= FIXED else [])
+        opts = [cur[i]] + ([c for c in 'ABCD' if c != cur[i]] if i >= FIXED and (i + 1) not in frozen else [])
         for c in opts:
             seq.append(c)
             w = tuple(seq[-4:]) if len(seq) >= 4 else None
@@ -65,6 +67,25 @@ def search(cur, N, FIXED, LO, HI):
 
     go([], 0)
     return best[0]
+
+
+NUMERIC_OPT = re.compile(r"^\$?-?[\d,]*\.?\d+\s*(?:%|bp|percent|basis points|days?|business days|shares?|years?|months?)?$", re.I)
+
+
+def numeric_items(text):
+    """Item numbers whose four options are all numbers (these must stay in ascending order)."""
+    out, q, opts = set(), None, []
+    for line in text.split('\n'):
+        m = re.match(r'^\*\*Q(\d+)\.\*\*', line)
+        if m:
+            q, opts = int(m.group(1)), []
+            continue
+        m = re.match(r'^([A-D])\.\s+(.*)$', line)
+        if m and q is not None and len(opts) < 4:
+            opts.append(m.group(2).strip())
+            if len(opts) == 4 and all(NUMERIC_OPT.match(o) for o in opts):
+                out.add(q)
+    return out
 
 
 def apply(lines, q, old, new):
@@ -93,7 +114,9 @@ def main(argv):
         print(f'expected keys for Q1..Q{N}, found {len(keys)}')
         return 1
     cur = [keys[i] for i in range(1, N + 1)]
-    target = search(cur, N, a.fixed, a.lo, a.hi)
+    # Numeric options stay ascending (ITEM-FORMAT 1b), so an all-numeric item is never re-lettered.
+    frozen = set(a.freeze) | numeric_items(text)
+    target = search(cur, N, a.fixed, a.lo, a.hi, frozen)
     if target is None:
         print('no sequence found within the letter-balance limits')
         return 1

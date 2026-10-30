@@ -1,0 +1,362 @@
+[
+ {
+  "file": "cdc_epi_lesson1_s11.txt",
+  "title": "CDC, Principles of Epidemiology, Lesson 1 Section 11: Epidemic Disease Occurrence",
+  "url": "https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson1/section11.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1811
+ },
+ {
+  "file": "medlineplus_appendicitis.txt",
+  "title": "MedlinePlus, Appendicitis",
+  "url": "https://medlineplus.gov/appendicitis.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 480
+ },
+ {
+  "file": "medlineplus_diagnostic_imaging.txt",
+  "title": "MedlinePlus, Diagnostic Imaging",
+  "url": "https://medlineplus.gov/diagnosticimaging.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 515
+ },
+ {
+  "file": "nci_diagnosis.txt",
+  "title": "NCI, How Cancer Is Diagnosed",
+  "url": "https://www.cancer.gov/about-cancer/diagnosis-staging/diagnosis",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 2390
+ },
+ {
+  "file": "nci_dictionary_terms.txt",
+  "title": "NCI Dictionary of Cancer Terms (comorbidity, risk factor, sign, symptom, etiology, infusion, biopsy, chemotherapy)",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 393
+ },
+ {
+  "file": "nci_seer_body_organization.txt",
+  "title": "NCI SEER Training, Review: Introduction to the Human Body",
+  "url": "https://training.seer.cancer.gov/anatomy/body/review.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 264
+ },
+ {
+  "file": "nci_seer_cardiovascular.txt",
+  "title": "NCI SEER Training, Introduction to the Cardiovascular System",
+  "url": "https://training.seer.cancer.gov/anatomy/cardiovascular/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 315
+ },
+ {
+  "file": "nci_seer_cell_function.txt",
+  "title": "NCI SEER Training, Cell Function",
+  "url": "https://training.seer.cancer.gov/anatomy/cells_tissues_membranes/cells/function.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 581
+ },
+ {
+  "file": "nci_seer_digestive.txt",
+  "title": "NCI SEER Training, Introduction to the Digestive System",
+  "url": "https://training.seer.cancer.gov/anatomy/digestive/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 545
+ },
+ {
+  "file": "nci_seer_digestive_accessory.txt",
+  "title": "NCI SEER Training, Accessory Organs (liver, gallbladder, pancreas)",
+  "url": "https://training.seer.cancer.gov/anatomy/digestive/regions/accessory.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 529
+ },
+ {
+  "file": "nci_seer_endocrine.txt",
+  "title": "NCI SEER Training, Introduction to the Endocrine System",
+  "url": "https://training.seer.cancer.gov/anatomy/endocrine/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 257
+ },
+ {
+  "file": "nci_seer_heart_structure.txt",
+  "title": "NCI SEER Training, Structure of the Heart",
+  "url": "https://training.seer.cancer.gov/anatomy/cardiovascular/heart/structure.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 610
+ },
+ {
+  "file": "nci_seer_hormone_regulation.txt",
+  "title": "NCI SEER Training, Characteristics of Hormones",
+  "url": "https://training.seer.cancer.gov/anatomy/endocrine/hormones.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 446
+ },
+ {
+  "file": "nci_seer_kidney.txt",
+  "title": "NCI SEER Training, Kidneys",
+  "url": "https://training.seer.cancer.gov/anatomy/urinary/components/kidney.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 601
+ },
+ {
+  "file": "nci_seer_lymphatic.txt",
+  "title": "NCI SEER Training, Introduction to the Lymphatic System",
+  "url": "https://training.seer.cancer.gov/anatomy/lymphatic/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 333
+ },
+ {
+  "file": "nci_seer_muscular.txt",
+  "title": "NCI SEER Training, Introduction to the Muscular System",
+  "url": "https://training.seer.cancer.gov/anatomy/muscular/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 272
+ },
+ {
+  "file": "nci_seer_nervous.txt",
+  "title": "NCI SEER Training, Introduction to the Nervous System",
+  "url": "https://training.seer.cancer.gov/anatomy/nervous/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 341
+ },
+ {
+  "file": "nci_seer_pancreas.txt",
+  "title": "NCI SEER Training, Pancreas, Islets of Langerhans",
+  "url": "https://training.seer.cancer.gov/anatomy/endocrine/glands/pancreas.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 161
+ },
+ {
+  "file": "nci_seer_reproductive.txt",
+  "title": "NCI SEER Training, Introduction to the Reproductive System",
+  "url": "https://training.seer.cancer.gov/anatomy/reproductive/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 239
+ },
+ {
+  "file": "nci_seer_respiratory.txt",
+  "title": "NCI SEER Training, Introduction to the Respiratory System",
+  "url": "https://training.seer.cancer.gov/anatomy/respiratory/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 245
+ },
+ {
+  "file": "nci_seer_respiratory_conducting.txt",
+  "title": "NCI SEER Training, Conducting Passages",
+  "url": "https://training.seer.cancer.gov/anatomy/respiratory/passages/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 158
+ },
+ {
+  "file": "nci_seer_skeletal.txt",
+  "title": "NCI SEER Training, Introduction to the Skeletal System",
+  "url": "https://training.seer.cancer.gov/anatomy/skeletal/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 394
+ },
+ {
+  "file": "nci_seer_skin.txt",
+  "title": "NCI SEER Training, Anatomy of the Skin (Melanoma module)",
+  "url": "https://training.seer.cancer.gov/melanoma/anatomy/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 695
+ },
+ {
+  "file": "nci_seer_stomach.txt",
+  "title": "NCI SEER Training, Stomach",
+  "url": "https://training.seer.cancer.gov/anatomy/digestive/regions/stomach.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 333
+ },
+ {
+  "file": "nci_seer_urinary.txt",
+  "title": "NCI SEER Training, Introduction to the Urinary System",
+  "url": "https://training.seer.cancer.gov/anatomy/urinary/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 283
+ },
+ {
+  "file": "nci_treatment_types.txt",
+  "title": "NCI, Types of Cancer Treatment",
+  "url": "https://www.cancer.gov/about-cancer/treatment/types",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 307
+ },
+ {
+  "file": "nhgri_lysosome.txt",
+  "title": "NHGRI Talking Glossary, Lysosome",
+  "url": "https://www.genome.gov/genetics-glossary/Lysosome",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 328
+ },
+ {
+  "file": "nhgri_mitochondria.txt",
+  "title": "NHGRI Talking Glossary, Mitochondria",
+  "url": "https://www.genome.gov/genetics-glossary/Mitochondria",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 262
+ },
+ {
+  "file": "nhgri_ribosome.txt",
+  "title": "NHGRI Talking Glossary, Ribosome",
+  "url": "https://www.genome.gov/genetics-glossary/Ribosome",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 195
+ },
+ {
+  "file": "nhlbi_anemia.txt",
+  "title": "NHLBI, What Is Anemia?",
+  "url": "https://www.nhlbi.nih.gov/health/anemia",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 386
+ },
+ {
+  "file": "nhlbi_asthma.txt",
+  "title": "NHLBI, What Is Asthma?",
+  "url": "https://www.nhlbi.nih.gov/health/asthma",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 330
+ },
+ {
+  "file": "nhlbi_chd_risk.txt",
+  "title": "NHLBI, Coronary Heart Disease: Causes and Risk Factors",
+  "url": "https://www.nhlbi.nih.gov/health/coronary-heart-disease/risk-factors",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1918
+ },
+ {
+  "file": "nhlbi_copd.txt",
+  "title": "NHLBI, What Is COPD?",
+  "url": "https://www.nhlbi.nih.gov/health/copd",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 785
+ },
+ {
+  "file": "nhlbi_heart_attack_symptoms.txt",
+  "title": "NHLBI, Heart Attack Symptoms",
+  "url": "https://www.nhlbi.nih.gov/health/heart-attack/symptoms",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 592
+ },
+ {
+  "file": "nhlbi_heart_failure.txt",
+  "title": "NHLBI, What Is Heart Failure?",
+  "url": "https://www.nhlbi.nih.gov/health/heart-failure",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 388
+ },
+ {
+  "file": "nhlbi_high_blood_pressure_symptoms.txt",
+  "title": "NHLBI, High Blood Pressure Symptoms",
+  "url": "https://www.nhlbi.nih.gov/health/high-blood-pressure/symptoms",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 450
+ },
+ {
+  "file": "nhlbi_stroke.txt",
+  "title": "NHLBI, What Is a Stroke?",
+  "url": "https://www.nhlbi.nih.gov/health/stroke",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 390
+ },
+ {
+  "file": "niams_osteoarthritis.txt",
+  "title": "NIAMS, Osteoarthritis",
+  "url": "https://www.niams.nih.gov/health-topics/osteoarthritis",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 804
+ },
+ {
+  "file": "niams_osteoporosis.txt",
+  "title": "NIAMS, Osteoporosis",
+  "url": "https://www.niams.nih.gov/health-topics/osteoporosis",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1238
+ },
+ {
+  "file": "niddk_ckd.txt",
+  "title": "NIDDK, What Is Chronic Kidney Disease in Adults?",
+  "url": "https://www.niddk.nih.gov/health-information/kidney-disease/chronic-kidney-disease-ckd/what-is-chronic-kidney-disease",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1194
+ },
+ {
+  "file": "niddk_diabetes_what_is.txt",
+  "title": "NIDDK, What Is Diabetes?",
+  "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 791
+ },
+ {
+  "file": "niddk_gerd.txt",
+  "title": "NIDDK, Definition and Facts for GER and GERD",
+  "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/acid-reflux-ger-gerd-adults/definition-facts",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 511
+ },
+ {
+  "file": "niddk_hypothyroidism.txt",
+  "title": "NIDDK, Hypothyroidism (Underactive Thyroid)",
+  "url": "https://www.niddk.nih.gov/health-information/endocrine-diseases/hypothyroidism",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1754
+ },
+ {
+  "file": "niddk_uti.txt",
+  "title": "NIDDK, Bladder Infection (UTI) in Adults",
+  "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/bladder-infection-uti-in-adults",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 400
+ },
+ {
+  "file": "nimh_what_is_prevalence.txt",
+  "title": "NIMH, What Is Prevalence?",
+  "url": "https://www.nimh.nih.gov/health/statistics/what-is-prevalence",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 412
+ }
+]

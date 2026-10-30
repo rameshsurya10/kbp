@@ -1,0 +1,201 @@
+# Exam lane allocation (generated 2026-10-29)
+
+Each teaching section (anchor) belongs to exactly ONE exam half. An exam item may only key on a fact taught under an anchor in its own lane. Domain quotas per half: see EXAM-BRIEF.md.
+
+
+## E1a — drafts/exam1-a.md (Q1-75)
+
+- d1 `ch02-ma-role` (1A) The medical assistant's role and scope
+- d1 `ch02-telehealth` (1A) Telehealth and patient portals
+- d1 `ch02-plurals` (1B) Making medical words plural
+- d1 `ch02-directional-terms` (1B) Positional and directional terms and body planes
+- d1 `ch03-measurement` (1C) Measurement systems and conversions
+- d1 `ch03-rights` (1C) The rights of medication administration
+- d1 `ch03-therapeutic-diets` (1D) Diets for diseases and conditions
+- d1 `ch03-mental-health` (1E) Signs of common mental health conditions
+- d2 `ch04-cell-structure` (2A) The cell and its parts
+- d2 `ch04-common-diseases` (2B) Common diseases and conditions by body system
+- d3a `ch05-clinical-safety` (3A1) Keeping patients safe in the clinical area
+- d3a `ch05-pain-lmp` (3A3) Pain, menstrual status and the LMP
+- d3a `ch05-respirations` (3A4) Respirations
+- d3a `ch05-anthropometrics` (3A6) Height, weight, BMI and body measurements
+- d3b `ch06-exam-room` (3B1) Preparing the exam room
+- d3b `ch06-exam-equipment` (3B4) Instruments and equipment for general and specialty exams
+- d3b `ch06-injuries` (3B12) Common injuries and signs of wound infection
+- d3b `ch07-nonparenteral` (3B5) Medication forms and nonparenteral routes
+- d3b `ch07-injection-technique` (3B6) Injection technique: angles, sites and needle length
+- d3b `ch08-recognize-emergencies` (3B11) Recognizing urgent and emergency situations
+- d3b `ch08-documentation` (3B17) Documenting patient care
+- d3c `ch09-chain-of-infection` (3C1) Microorganisms and the chain of infection
+- d3c `ch09-ppe` (3C3) Personal protective equipment: choosing, donning and doffing
+- d3c `ch09-asepsis` (3C7) Medical and surgical asepsis
+- d3d `ch10-clia-waived` (3D2) Point-of-care testing and CLIA waived status
+- d3d `ch10-handling-transport` (3D5, 3D4) Handling, storage, transport and chain of custody
+- d3d `ch10-hearing` (3D6) Hearing tests
+- d3e `ch11-blood-components` (3E10) Blood and its components
+- d3e `ch11-site-selection` (3E4) Choosing the site
+- d3e `ch11-site-prep` (3E5) Preparing the site
+- d3e `ch11-special-collections` (3E10) Special collections
+- d3e `ch11-reference-lab` (3E14) Preparing specimens for a reference laboratory
+- d3f `ch12-patient-prep` (3F1) Preparing the patient for an EKG
+- d3f `ch12-emergent-rhythms` (3F4) Abnormal and emergent rhythms versus artifact
+- d4 `ch13-previsit-review` (4A) Reviewing the chart before the visit
+- d4 `ch13-teaching-methods` (4F, 4I) Teaching patients: methods, learning preferences and teach-back
+- d4 `ch13-referrals` (4E) Referrals and coordinating care
+- d4 `ch13-telehealth-education` (4I) Education through telehealth
+- d5 `ch14-scheduling` (5A, 5B) Scheduling and types of appointments
+- d5 `ch14-authorizations-referrals` (5H, 5P) Prior authorizations and referrals
+- d5 `ch14-charge-reconciliation` (5K) Posting payments and managing accounts
+- d5 `ch14-safety-inventory` (5S, 5T) Office safety, inventory and equipment logs
+- d6 `ch15-diversity` (6A) Culture, beliefs and identity
+- d6 `ch15-telehealth` (6E) In person versus telehealth
+- d6 `ch15-written` (6H) Written and electronic correspondence
+- d6 `ch15-teamwork` (6L) Teamwork, coaching and feedback
+- d7 `ch16-federal-laws` (7A) Federal laws a medical assistant works under
+- d7 `ch16-advance-directives` (7D) Advance directives, POA and guardianship
+- d7 `ch16-mandatory-reporting` (7F) Mandatory reporting and signs of abuse
+
+## E1b — drafts/exam1-b.md (Q76-150)
+
+- d1 `ch02-providers` (1A) Providers and allied health professionals
+- d1 `ch02-payment-models` (1A) How care is paid for
+- d1 `ch02-lay-terms` (1B) Lay terms and medical terms
+- d1 `ch03-drug-classes` (1C) Drug classes and what they treat
+- d1 `ch03-forms-routes` (1C) Dosage forms and routes
+- d1 `ch03-storage-disposal` (1C) Storage and disposal
+- d1 `ch03-vitamins` (1D) Vitamins and dietary supplements
+- d1 `ch03-stressors` (1E) Stressors, disability and chronic illness
+- d2 `ch04-body-structures` (2A) Body cavities, quadrants and organ locations
+- d2 `ch04-diagnosis-treatment` (2B) Diagnostic measures and treatment modalities
+- d3a `ch05-patient-id` (3A2) Identifying the patient
+- d3a `ch05-blood-pressure` (3A4) Blood pressure
+- d3a `ch05-pulse-ox` (3A4) Pulse oximetry
+- d3a `ch05-pediatric-growth` (3A6) Pediatric measurements and growth charts
+- d3b `ch06-sterile-field` (3B2) Sterile technique and the sterile field
+- d3b `ch06-suture-staple` (3B8) Sutures and staples: types and removal
+- d3b `ch06-minor-surgery` (3B13) Assisting with minor office surgery
+- d3b `ch07-eye-ear` (3B5) Eye and ear medications
+- d3b `ch07-vaccine-safety` (3B6) Before and after a vaccine: screening, VIS, allergies and VAERS
+- d3b `ch08-emergency-plan-cpr` (3B11) Emergency action plans, the crash cart and CPR/AED
+- d3b `ch08-ehr` (3B18, 3B19) Working in the EHR: basic functions, updates and alerts
+- d3c `ch09-infectious-disease` (3C2) Recognizing infection and protecting the community
+- d3c `ch09-hand-hygiene` (3C4) Hand hygiene
+- d3c `ch09-chemical-safety` (3C2) Chemical safety: Safety Data Sheets and labels
+- d3d `ch10-quality-control` (3D2) Quality control for waived tests
+- d3d `ch10-results` (3D3) Common waived tests and reading results
+- d3d `ch10-allergy` (3D7) Allergy skin testing
+- d3e `ch11-order-requisition` (3E2) Verifying the order and requisition
+- d3e `ch11-supplies` (3E3) Collection systems and needles
+- d3e `ch11-venipuncture` (3E7) Performing the venipuncture
+- d3e `ch11-processing` (3E11) Processing: centrifuge, aliquot, light and temperature
+- d3e `ch11-distributing-results` (3E15) Distributing laboratory results
+- d3f `ch12-leads-placement` (3F2) Leads and electrode placement
+- d3f `ch12-ambulatory` (3F5) Ambulatory monitoring and stress testing
+- d4 `ch13-quality-measures` (4A) Clinical quality measures
+- d4 `ch13-nutrition-education` (4F) Nutrition education
+- d4 `ch13-barriers` (4E) Barriers to care
+- d4 `ch13-communicable-disease` (4J) Teaching communicable disease prevention
+- d5 `ch14-urgency-calls` (5C, 5Q) Urgency screening, follow-up calls and confirmations
+- d5 `ch14-coding` (5G, 5I) Diagnosis and procedure codes
+- d5 `ch14-denials-appeals` (5M) Denials, rejections and appeals
+- d5 `ch14-portals-telehealth` (5U, 5V) Patient portals and telehealth support
+- d6 `ch15-bias` (6B) Stereotypes and bias
+- d6 `ch15-communication-cycle` (6F) The communication cycle and therapeutic communication
+- d6 `ch15-difficult` (6I) Difficult situations and escalation
+- d6 `ch15-professionalism` (6M) Professionalism and incident reports
+- d7 `ch16-patient-rights` (7A) Patient rights and the Patient's Bill of Rights
+- d7 `ch16-privacy-release` (7E) Privacy, confidentiality and release of information
+- d7 `ch16-unbiased-care` (7G) Providing unbiased care
+
+## E2a — drafts/exam2-a.md (Q1-75)
+
+- d1 `ch02-licensing-certification` (1A) Licensure versus certification
+- d1 `ch02-specialty-ancillary` (1A) General, specialty, ancillary and complementary care
+- d1 `ch02-abbreviations` (1B) Abbreviations, acronyms and symbols
+- d1 `ch03-schedules` (1C) Controlled substances and the five schedules
+- d1 `ch03-pharmacokinetics` (1C) Pharmacokinetics: what the body does to a drug
+- d1 `ch03-drug-info` (1C) Drug references and the FDA's role
+- d1 `ch03-eating-disorders` (1D) Eating disorders
+- d1 `ch03-defense-mechanisms` (1E) Defense mechanisms
+- d2 `ch04-organ-systems` (2A) Organ systems: structure and function
+- d2 `ch04-epidemiology-terms` (2B) Incidence, prevalence, risk factors and comorbidities
+- d3a `ch05-intake-history` (3A3) The intake interview: purpose of the visit and history
+- d3a `ch05-orthostatics` (3A4) Orthostatic vital signs
+- d3a `ch05-temperature` (3A4) Temperature
+- d3a `ch05-vs-factors` (3A7) Factors that affect vital signs
+- d3b `ch06-patient-prep` (3B3) Preparing and educating the patient
+- d3b `ch06-irrigation` (3B9) Ear and eye irrigation
+- d3b `ch06-discharge` (3B14) Discharge instructions and the plan of care
+- d3b `ch07-dosage-math` (3B5, 3B6) Dosage calculations for oral and injectable doses
+- d3b `ch07-storage` (3B6, 3B7) Storing medications and vaccines
+- d3b `ch08-prescriptions` (3B15) Prescriptions, refills and specialty pharmacies
+- d3b `ch08-cpoe` (3B20) Computerized provider order entry
+- d3c `ch09-precautions` (3C1) Standard, universal and transmission-based precautions
+- d3c `ch09-cleaning-disinfection` (3C5) Cleaning, sanitization and disinfection
+- d3c `ch09-biohazard-disposal` (3C8) Biohazard and sharps disposal
+- d3d `ch10-requisition-labeling` (3D4) The requisition, labeling and matching
+- d3d `ch10-testing-errors` (3D9) Testing errors before, during and after the test
+- d3d `ch10-spirometry-peak-flow` (3D8) Spirometry and peak flow
+- d3e `ch11-patient-prep` (3E1) Preparing the patient
+- d3e `ch11-tubes-additives` (3E3) Tubes, additives, inversions and fill
+- d3e `ch11-capillary` (3E8) Capillary puncture
+- d3e `ch11-labeling` (3E12) Labeling and matching
+- d3f `ch12-performing` (3F3) Performing the EKG and fixing artifacts
+- d3f `ch12-transmit` (3F6) Transmitting and reporting results
+- d4 `ch13-preventive-documentation` (4B) Documenting preventive care
+- d4 `ch13-adherence` (4F) Adherence and follow-up
+- d4 `ch13-team-care` (4G) Team-based care: the medical home and ACOs
+- d5 `ch14-check-in-out` (5D, 5F) Check-in, check-out and patient flow
+- d5 `ch14-claims` (5I, 5L) Claims and billing
+- d5 `ch14-records` (5N, 5R) Medical records and data entry
+- d6 `ch15-audience` (6C) Matching the message to the audience
+- d6 `ch15-questioning` (6F) Questioning and active listening
+- d6 `ch15-complaints` (6J) Conflict, complaints and satisfaction surveys
+- d7 `ch16-consent` (7B) Consent: informed, implied and for minors
+- d7 `ch16-records-retention` (7E) Records retention, storage and disposal
+
+## E2b — drafts/exam2-b.md (Q76-150)
+
+- d1 `ch02-care-settings` (1A) Care settings and delivery models
+- d1 `ch02-word-building` (1B) Building medical words
+- d1 `ch02-do-not-use` (1B) The Joint Commission's "Do Not Use" list
+- d1 `ch03-effects` (1C) Side effects, adverse effects, indications and contraindications
+- d1 `ch03-lasa` (1C) Look-alike and sound-alike drug names
+- d1 `ch03-nutrients-labels` (1D) Nutrients and the Nutrition Facts label
+- d1 `ch03-development` (1E) Developmental stages
+- d1 `ch03-grief` (1E) Grief and the end of life
+- d2 `ch04-homeostasis` (2A) Homeostasis: how the systems work together
+- d2 `ch04-epidemics` (2B) Epidemics and pandemics
+- d3a `ch05-screenings` (3A3) Screenings and wellness questions
+- d3a `ch05-pulse` (3A4) Pulse
+- d3a `ch05-conversions` (3A5) Converting vital-sign measurements
+- d3a `ch05-reporting` (3A7) Documenting and reporting abnormal findings
+- d3b `ch06-positioning` (3B3, 3B4) Positioning and draping
+- d3b `ch06-first-aid` (3B10) First aid and basic wound care
+- d3b `ch07-rights` (3B5, 3B6) The rights of medication administration
+- d3b `ch07-injection-supplies` (3B6) Injection supplies: syringes, needles and vials
+- d3b `ch07-logs` (3B7) Injection, immunization, TB and controlled-substance logs
+- d3b `ch08-prior-auth-dme` (3B16) Prior authorization and durable medical equipment
+- d3b `ch08-telehealth` (3B21) Telehealth visits and screenings
+- d3c `ch09-bbp-standard` (3C2) The OSHA bloodborne pathogens standard
+- d3c `ch09-sterilization` (3C6) Sterilization and the autoclave
+- d3c `ch09-post-exposure` (3C9) After an exposure: needle safety and post-exposure steps
+- d3d `ch10-nonblood-specimens` (3D1) Collecting nonblood specimens
+- d3d `ch10-vision` (3D6) Vision tests
+- d3e `ch11-special-needs` (3E1) Special needs, witnesses and chain of custody
+- d3e `ch11-order-of-draw` (3E6) Order of draw
+- d3e `ch11-post-care` (3E9) After the draw: care and complications
+- d3e `ch11-critical-results` (3E13) Out-of-range and critical results
+- d3f `ch12-waveforms` (3F4) Waveforms, intervals and the EKG paper
+- d3f `ch12-equipment` (3F7) Calibration, supplies and equipment care
+- d4 `ch13-screening-timelines` (4C) Screening timelines and tracking
+- d4 `ch13-community-resources` (4D) Community and clinical resources
+- d4 `ch13-transitions` (4H) Transitions of care
+- d5 `ch14-insurance` (5E) Insurance basics and verifying eligibility
+- d5 `ch14-abn-regulations` (5J) Government and payer documentation requirements
+- d5 `ch14-mail-fax` (5O) Office mail and faxes
+- d6 `ch15-special-needs` (6D) Special considerations: age, senses and cognition
+- d6 `ch15-telephone` (6G) Telephone etiquette and HIPAA on the phone
+- d6 `ch15-crucial` (6K) Crucial conversations
+- d7 `ch16-ethics` (7C) Ethics in daily practice
+- d7 `ch16-civil-criminal` (7F) Civil and criminal law, negligence and malpractice

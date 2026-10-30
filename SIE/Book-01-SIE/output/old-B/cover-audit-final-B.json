@@ -1,0 +1,444 @@
+{
+ "style": "B. Charcoal + electric blue, lime seal, professional on the Manhattan waterfront",
+ "dims_in": [
+  17.99,
+  11.25,
+  0.7387
+ ],
+ "dims_ok": true,
+ "zone_violations": [],
+ "spine_ends_in": [
+  0.793,
+  0.8
+ ],
+ "fold_maxdev_from_spine_row": [
+  0,
+  1
+ ],
+ "barcode_text_hits": [],
+ "barcode_area_range": 3,
+ "contrast": [
+  [
+   "front author",
+   18.1
+  ],
+  [
+   "front subtitle:1",
+   17.78
+  ],
+  [
+   "front subtitle:1",
+   17.79
+  ],
+  [
+   "front subtitle:2",
+   13.57
+  ],
+  [
+   "front subtitle:2",
+   13.59
+  ],
+  [
+   "front title:2",
+   4.83
+  ],
+  [
+   "front title:1",
+   5.7
+  ],
+  [
+   "front badge:number",
+   13.37
+  ],
+  [
+   "front badge:practice",
+   13.0
+  ],
+  [
+   "front badge:questions",
+   12.45
+  ],
+  [
+   "eBook author",
+   18.24
+  ],
+  [
+   "eBook subtitle:1",
+   17.94
+  ],
+  [
+   "eBook subtitle:1",
+   17.95
+  ],
+  [
+   "eBook subtitle:2",
+   13.59
+  ],
+  [
+   "eBook subtitle:2",
+   13.69
+  ],
+  [
+   "eBook title:2",
+   4.83
+  ],
+  [
+   "eBook title:1",
+   5.76
+  ],
+  [
+   "eBook badge:number",
+   13.4
+  ],
+  [
+   "eBook badge:practice",
+   13.1
+  ],
+  [
+   "eBook badge:questions",
+   12.45
+  ],
+  [
+   "back SECURITIES INDUSTRY ESSENTIALS EXA",
+   13.72
+  ],
+  [
+   "back LEARN EACH RULE.",
+   15.06
+  ],
+  [
+   "back THEN PRACTICE IT.",
+   13.9
+  ],
+  [
+   "back The SIE covers markets, products, ",
+   13.38
+  ],
+  [
+   "back the securities industry. This guid",
+   13.42
+  ],
+  [
+   "back puts it to work in practice questi",
+   13.42
+  ],
+  [
+   "back test day.",
+   13.58
+  ],
+  [
+   "back WHAT'S INSIDE",
+   14.74
+  ],
+  [
+   "back 750 practice questions: 600 in the",
+   13.88
+  ],
+  [
+   "back exams",
+   13.89
+  ],
+  [
+   "back An explanation for every answer, i",
+   14.04
+  ],
+  [
+   "back 16 teaching chapters, plus a Chapt",
+   14.14
+  ],
+  [
+   "back 10 original diagrams, drawn for th",
+   14.29
+  ],
+  [
+   "back Scoring worksheets, numbers to kno",
+   14.33
+  ],
+  [
+   "back rule-number index",
+   14.44
+  ],
+  [
+   "back Follows FINRA's published content ",
+   17.15
+  ],
+  [
+   "back author",
+   17.32
+  ],
+  [
+   "back disclaimer",
+   11.19
+  ],
+  [
+   "back disclaimer",
+   11.28
+  ],
+  [
+   "back disclaimer",
+   11.29
+  ],
+  [
+   "back disclaimer",
+   11.29
+  ],
+  [
+   "spine title vs sp_top",
+   14.93
+  ],
+  [
+   "spine title vs sp_bot",
+   18.25
+  ],
+  [
+   "spine author vs sp_top",
+   5.03
+  ],
+  [
+   "spine author vs sp_bot",
+   6.14
+  ]
+ ],
+ "min_contrast": 4.83,
+ "min_contrast_at": "front title:2",
+ "trademark_verbatim": true,
+ "sibling_palette_px": {
+  "hesi_royal": 0,
+  "hesi_gold": 0,
+  "psi_gold": 0,
+  "teas_teal": 0,
+  "teas_orange": 0,
+  "phleb_crimson": 0,
+  "phleb_crimson_dk": 0
+ },
+ "sibling_px_inside_licensed_art": {
+  "hesi_royal": 0,
+  "hesi_gold": 0,
+  "psi_gold": 0,
+  "teas_teal": 3,
+  "teas_orange": 0,
+  "phleb_crimson": 0,
+  "phleb_crimson_dk": 0
+ },
+ "spine_ends_in_pixels": [
+  0.793,
+  0.803
+ ],
+ "front_wrap": {
+  "concept": "B. Charcoal + electric blue, lime seal, professional on the Manhattan waterfront",
+  "canvas_px": [
+   2588,
+   3376
+  ],
+  "trim_px": [
+   2550,
+   3300
+  ],
+  "bleed_px": 38,
+  "min_contrast": 4.83,
+  "min_contrast_at": "title:2",
+  "safe_zone_violations": [],
+  "sibling_palette_px_design": {
+   "hesi_royal": 0,
+   "hesi_gold": 0,
+   "psi_gold": 0,
+   "teas_teal": 0,
+   "teas_orange": 0,
+   "phleb_crimson": 0,
+   "phleb_crimson_dk": 0
+  },
+  "sibling_palette_px_in_photo": {
+   "hesi_royal": 0,
+   "hesi_gold": 0,
+   "psi_gold": 0,
+   "teas_teal": 3,
+   "teas_orange": 0,
+   "phleb_crimson": 0,
+   "phleb_crimson_dk": 0
+  },
+  "spelling_unknown": [],
+  "placeholder_hits": [],
+  "banned_claim_hits": [],
+  "missing_text": [],
+  "px_height_at_150w": {
+   "author": 2.2,
+   "subtitle": 3.6,
+   "title:2": 5.9,
+   "title:1": 34.1,
+   "badge:number": 7.7,
+   "badge:practice": 2.4,
+   "badge:questions": 2.9
+  },
+  "thumb_read_ok": true,
+  "sibling_guard_nudged_px": {
+   "design": 72,
+   "type_antialias": null
+  },
+  "contrast": [
+   [
+    "author",
+    18.1
+   ],
+   [
+    "subtitle:1",
+    17.78
+   ],
+   [
+    "subtitle:1",
+    17.79
+   ],
+   [
+    "subtitle:2",
+    13.57
+   ],
+   [
+    "subtitle:2",
+    13.59
+   ],
+   [
+    "title:2",
+    4.83
+   ],
+   [
+    "title:1",
+    5.7
+   ],
+   [
+    "badge:number",
+    13.37
+   ],
+   [
+    "badge:practice",
+    13.0
+   ],
+   [
+    "badge:questions",
+    12.45
+   ]
+  ],
+  "AUDIT": "ALL PASS"
+ },
+ "front_ebook": {
+  "concept": "B. Charcoal + electric blue, lime seal, professional on the Manhattan waterfront",
+  "canvas_px": [
+   1600,
+   2560
+  ],
+  "trim_px": [
+   1600,
+   2560
+  ],
+  "bleed_px": 0,
+  "min_contrast": 4.83,
+  "min_contrast_at": "title:2",
+  "safe_zone_violations": [],
+  "sibling_palette_px_design": {
+   "hesi_royal": 0,
+   "hesi_gold": 0,
+   "psi_gold": 0,
+   "teas_teal": 0,
+   "teas_orange": 0,
+   "phleb_crimson": 0,
+   "phleb_crimson_dk": 0
+  },
+  "sibling_palette_px_in_photo": {
+   "hesi_royal": 0,
+   "hesi_gold": 0,
+   "psi_gold": 0,
+   "teas_teal": 1,
+   "teas_orange": 0,
+   "phleb_crimson": 0,
+   "phleb_crimson_dk": 0
+  },
+  "spelling_unknown": [],
+  "placeholder_hits": [],
+  "banned_claim_hits": [],
+  "missing_text": [],
+  "px_height_at_150w": {
+   "author": 2.1,
+   "subtitle": 3.6,
+   "title:2": 5.9,
+   "title:1": 42.0,
+   "badge:number": 7.8,
+   "badge:practice": 2.5,
+   "badge:questions": 3.1
+  },
+  "thumb_read_ok": true,
+  "sibling_guard_nudged_px": {
+   "design": 46,
+   "type_antialias": 118
+  },
+  "contrast": [
+   [
+    "author",
+    18.24
+   ],
+   [
+    "subtitle:1",
+    17.94
+   ],
+   [
+    "subtitle:1",
+    17.95
+   ],
+   [
+    "subtitle:2",
+    13.59
+   ],
+   [
+    "subtitle:2",
+    13.69
+   ],
+   [
+    "title:2",
+    4.83
+   ],
+   [
+    "title:1",
+    5.76
+   ],
+   [
+    "badge:number",
+    13.4
+   ],
+   [
+    "badge:practice",
+    13.1
+   ],
+   [
+    "badge:questions",
+    12.45
+   ]
+  ],
+  "AUDIT": "ALL PASS"
+ },
+ "back_banned_hits": [],
+ "placeholder_hits": [],
+ "spelling_unknown": [],
+ "outline_line_on_back": true,
+ "badge": {
+  "badge": 750,
+  "strip_verify_expected": 750,
+  "publish_keys": 750,
+  "exam_stems": [
+   75,
+   75
+  ],
+  "ok": true
+ },
+ "pagecount": "OK (328; pdfinfo agrees)",
+ "kdp_expected_in": [
+  17.989,
+  11.25,
+  0.739
+ ],
+ "wrap_px": [
+  5397,
+  3375
+ ],
+ "ebook_px": [
+  1600,
+  2560
+ ],
+ "AUDIT": "ALL PASS"
+}

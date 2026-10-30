@@ -1,0 +1,178 @@
+[
+ {
+  "file": "investor_gov_types_of_orders.txt",
+  "title": "Investor.gov, Types of Orders",
+  "url": "https://www.investor.gov/introduction-investing/investing-basics/how-stock-markets-work/types-orders",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 309
+ },
+ {
+  "file": "investor_gov_reverse_stock_splits.txt",
+  "title": "Investor.gov glossary, Reverse Stock Splits",
+  "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/reverse-stock-splits",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 300
+ },
+ {
+  "file": "investor_gov_tender_offer.txt",
+  "title": "Investor.gov glossary, Tender Offer",
+  "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/tender-offer",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 602
+ },
+ {
+  "file": "irs_topic_409.txt",
+  "title": "IRS Topic No. 409, Capital Gains and Losses",
+  "url": "https://www.irs.gov/taxtopics/tc409",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 979
+ },
+ {
+  "file": "irs_topic_703.txt",
+  "title": "IRS Topic No. 703, Basis of Assets",
+  "url": "https://www.irs.gov/taxtopics/tc703",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 296
+ },
+ {
+  "file": "irs_topic_404.txt",
+  "title": "IRS Topic No. 404, Dividends",
+  "url": "https://www.irs.gov/taxtopics/tc404",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 820
+ },
+ {
+  "file": "finra_investor_stock_splits.txt",
+  "title": "FINRA, Stock Splits",
+  "url": "https://www.finra.org/investors/investing/investment-products/stocks/stock-splits",
+  "fetched": "2026-10-22",
+  "licence": "(c) FINRA; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 770
+ },
+ {
+  "file": "sec_regsho_key_points.txt",
+  "title": "SEC, Key Points About Regulation SHO",
+  "url": "https://www.sec.gov/investor/pubs/regsho.htm",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 6122
+ },
+ {
+  "file": "ecfr_17cfr240_10b_10.txt",
+  "title": "17 CFR 240.10b-10, Confirmation of transactions",
+  "url": "https://www.ecfr.gov/api/renderer/v1/content/enhanced/current/title-17?part=240&section=240.10b-10",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 3441
+ },
+ {
+  "file": "sec_proxy_voting_mechanics.txt",
+  "title": "SEC Spotlight on Proxy Matters, The Mechanics of Voting",
+  "url": "https://www.sec.gov/spotlight/proxymatters/voting_mechanics.shtml",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1175
+ },
+ {
+  "file": "investor_gov_glossary_stop_order.txt",
+  "title": "Investor.gov glossary, Stop Order",
+  "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/stop-order",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 109
+ },
+ {
+  "file": "investor_gov_glossary_stock_split.txt",
+  "title": "Investor.gov glossary, Stock Split",
+  "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/stock-split",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 100
+ },
+ {
+  "file": "investor_gov_glossary_mergers.txt",
+  "title": "Investor.gov glossary, Mergers",
+  "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/mergers",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 364
+ },
+ {
+  "file": "investor_gov_glossary_day_order.txt",
+  "title": "Investor.gov glossary, Day Order",
+  "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/day-order",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 61
+ },
+ {
+  "file": "investor_gov_glossary_market_order.txt",
+  "title": "Investor.gov glossary, Market Order",
+  "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/market-order",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 77
+ },
+ {
+  "file": "investor_gov_glossary_limit_orders.txt",
+  "title": "Investor.gov glossary, Limit Orders",
+  "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/limit-orders",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 45
+ },
+ {
+  "file": "investor_gov_glossary_bid_ask.txt",
+  "title": "Investor.gov glossary, Bid Price/Ask Price",
+  "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/ask-price",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 70
+ },
+ {
+  "file": "investor_gov_glossary_proxy_statements.txt",
+  "title": "Investor.gov glossary, Proxy Statements",
+  "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/proxy-statements",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 46
+ },
+ {
+  "file": "investor_gov_glossary_proxy_voting.txt",
+  "title": "Investor.gov glossary, Proxy Voting",
+  "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/proxy-voting",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 23
+ },
+ {
+  "file": "investor_gov_glossary_short_sales.txt",
+  "title": "Investor.gov glossary, Short Sales",
+  "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/short-sales",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 63
+ },
+ {
+  "file": "investor_gov_glossary_capital_gain.txt",
+  "title": "Investor.gov glossary, Capital Gain",
+  "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/capital-gain",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 19
+ },
+ {
+  "file": "finra_investor_order_types.txt",
+  "title": "FINRA Investor Insights, Order Types",
+  "url": "https://www.finra.org/investors/investing/investment-products/stocks/order-types",
+  "fetched": "2026-10-22",
+  "licence": "(c) FINRA; reference corpus only, paraphrase and cite by rule number, never copied",
+  "words": 1020
+ }
+]

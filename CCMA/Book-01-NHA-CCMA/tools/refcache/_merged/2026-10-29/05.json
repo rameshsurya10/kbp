@@ -1,0 +1,170 @@
+[
+ {
+  "file": "medlineplus_pulse_oximetry_test.txt",
+  "title": "MedlinePlus Lab Tests, Pulse Oximetry",
+  "url": "https://medlineplus.gov/lab-tests/pulse-oximetry/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1198
+ },
+ {
+  "file": "medlineplus_measuring_blood_pressure.txt",
+  "title": "MedlinePlus Lab Tests, Measuring Blood Pressure",
+  "url": "https://medlineplus.gov/lab-tests/measuring-blood-pressure/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 2471
+ },
+ {
+  "file": "medlineplus_temperature_measurement.txt",
+  "title": "MedlinePlus Medical Encyclopedia, Temperature measurement",
+  "url": "https://medlineplus.gov/ency/article/003400.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 919
+ },
+ {
+  "file": "medlineplus_aging_vital_signs.txt",
+  "title": "MedlinePlus Medical Encyclopedia, Aging changes in vital signs",
+  "url": "https://medlineplus.gov/ency/article/004019.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 646
+ },
+ {
+  "file": "medlineplus_hypoventilation.txt",
+  "title": "MedlinePlus Medical Encyclopedia, Hypoventilation",
+  "url": "https://medlineplus.gov/ency/article/002377.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 130
+ },
+ {
+  "file": "medlineplus_head_circumference.txt",
+  "title": "MedlinePlus Medical Encyclopedia, Head circumference",
+  "url": "https://medlineplus.gov/ency/article/002379.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 321
+ },
+ {
+  "file": "medlineplus_vital_signs_ency.txt",
+  "title": "MedlinePlus Medical Encyclopedia, Vital signs (normal adult ranges)",
+  "url": "https://medlineplus.gov/ency/article/002341.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 221
+ },
+ {
+  "file": "medlineplus_breathing_difficulty.txt",
+  "title": "MedlinePlus Medical Encyclopedia, Breathing difficulty",
+  "url": "https://medlineplus.gov/ency/article/003075.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 912
+ },
+ {
+  "file": "medlineplus_apnea.txt",
+  "title": "MedlinePlus Medical Encyclopedia, Breathing - slowed or stopped (apnea)",
+  "url": "https://medlineplus.gov/ency/article/003069.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 738
+ },
+ {
+  "file": "medlineplus_depression_screening.txt",
+  "title": "MedlinePlus Lab Tests, Depression Screening",
+  "url": "https://medlineplus.gov/lab-tests/depression-screening/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1872
+ },
+ {
+  "file": "medlineplus_mental_status_tests.txt",
+  "title": "MedlinePlus Medical Encyclopedia, Mental status testing",
+  "url": "https://medlineplus.gov/ency/article/003326.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 800
+ },
+ {
+  "file": "nhlbi_low_blood_pressure.txt",
+  "title": "NHLBI, Low Blood Pressure",
+  "url": "https://www.nhlbi.nih.gov/health/low-blood-pressure",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 741
+ },
+ {
+  "file": "nhlbi_assessing_weight_risk.txt",
+  "title": "NHLBI, Assessing Your Weight and Health Risk (waist circumference)",
+  "url": "https://www.nhlbi.nih.gov/health/educational/lose_wt/risk.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 476
+ },
+ {
+  "file": "ninds_glossary_neurological_terms.txt",
+  "title": "NINDS, Glossary of Neurological Terms (served at the orthostatic-hypotension URL)",
+  "url": "https://www.ninds.nih.gov/health-information/disorders/orthostatic-hypotension",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 2095
+ },
+ {
+  "file": "ahrq_tobacco_5as.txt",
+  "title": "AHRQ, Five Major Steps to Intervention (The 5 A's)",
+  "url": "https://www.ahrq.gov/prevention/guidelines/tobacco/5steps.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 205
+ },
+ {
+  "file": "owh_menstrual_cycle.txt",
+  "title": "HHS Office on Women's Health, Your Menstrual Cycle",
+  "url": "https://womenshealth.gov/menstrual-cycle/your-menstrual-cycle",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 2439
+ },
+ {
+  "file": "nia_falls_prevention.txt",
+  "title": "NIA, Falls and Fractures in Older Adults: Causes and Prevention",
+  "url": "https://www.nia.nih.gov/health/falls-and-falls-prevention/falls-and-fractures-older-adults-causes-and-prevention",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1625
+ },
+ {
+  "file": "nci_pain_pdq_hp.txt",
+  "title": "NCI, Cancer Pain (PDQ) Health Professional Version",
+  "url": "https://www.cancer.gov/about-cancer/treatment/side-effects/pain/pain-hp-pdq",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 30596
+ },
+ {
+  "file": "pmc5278896_bp_measurement_inaccuracy.txt",
+  "title": "Kallioinen N et al. Sources of inaccuracy in the measurement of adult patients' resting blood pressure in clinical settings: a systematic review. J Hypertens 2017 (PMC5278896)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5278896/",
+  "fetched": "2026-10-29",
+  "licence": "(c) authors (NCBI Bookshelf / PMC); fact-check and paraphrase only, never copied",
+  "words": 24559
+ },
+ {
+  "file": "pmc10983645_bp_measurement_history.txt",
+  "title": "Noh et al. History and evolution of blood pressure measurement. Clin Hypertens 2024 (PMC10983645)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10983645/",
+  "fetched": "2026-10-29",
+  "licence": "(c) authors (NCBI Bookshelf / PMC); fact-check and paraphrase only, never copied",
+  "words": 11742
+ },
+ {
+  "file": "pmc3087253_palpatory_bp.txt",
+  "title": "Sahu D, Bhaskaran M. Palpatory method of measuring diastolic blood pressure. J Anaesthesiol Clin Pharmacol 2010 (PMC3087253)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3087253/",
+  "fetched": "2026-10-29",
+  "licence": "(c) authors (NCBI Bookshelf / PMC); fact-check and paraphrase only, never copied",
+  "words": 1984
+ }
+]

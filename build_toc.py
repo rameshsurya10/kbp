@@ -126,6 +126,9 @@ def find_pages(pdf, titles):
     for t in titles:
         key = norm(t)[:26]   # alphanumeric-only, wrap-proof
         hit = 0
+        # Titles are in book order, so search from the previous title's page on;
+        # otherwise a short title ("Abbreviations") matches an earlier chapter page.
+        start = max([start] + [f - 1 for f in found if f])
         for i, pg in enumerate(pages):
             if i < start or i in toc_pages:
                 continue

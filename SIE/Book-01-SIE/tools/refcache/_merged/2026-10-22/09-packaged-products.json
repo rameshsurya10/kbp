@@ -1,0 +1,178 @@
+[
+ {
+  "file": "investor_gov_mutual_funds.txt",
+  "title": "Investor.gov, Mutual Funds (fact-check only)",
+  "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/mutual-funds-and-exchange-traded-1",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1486
+ },
+ {
+  "file": "investor_gov_variable_annuities.txt",
+  "title": "Investor.gov, Variable Annuities (fact-check only)",
+  "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/insurance-products/variable-annuities",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 2314
+ },
+ {
+  "file": "investor_gov_nav.txt",
+  "title": "Investor.gov glossary, Net Asset Value (fact-check only)",
+  "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/net-asset-value",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 345
+ },
+ {
+  "file": "investor_gov_12b1_fees.txt",
+  "title": "Investor.gov glossary, Distribution and/or Service (12b-1) Fees (fact-check only)",
+  "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/distribution-andor-service-12b-1-fees",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 151
+ },
+ {
+  "file": "investor_gov_expense_ratio.txt",
+  "title": "Investor.gov glossary, Expense Ratio (fact-check only)",
+  "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/expense-ratio",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 50
+ },
+ {
+  "file": "investor_gov_mutual_fund_classes.txt",
+  "title": "Investor.gov glossary, Mutual Fund Classes (fact-check only)",
+  "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/mutual-fund-classes",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 105
+ },
+ {
+  "file": "investor_gov_deferred_sales_charge.txt",
+  "title": "Investor.gov glossary, Deferred Sales Charge (fact-check only)",
+  "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/deferred-sales-charge",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 37
+ },
+ {
+  "file": "investor_gov_front_end_load.txt",
+  "title": "Investor.gov glossary, Front-End Load (fact-check only)",
+  "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/front-end-load",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 59
+ },
+ {
+  "file": "investor_gov_surrender_charge.txt",
+  "title": "Investor.gov glossary, Surrender Charge (fact-check only)",
+  "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/surrender-charge",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 141
+ },
+ {
+  "file": "usc_15_80a_4.txt",
+  "title": "15 U.S.C. 80a-4 (2023 ed., govinfo), Investment Company Act Section 4, Classification of investment companies",
+  "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap2D-subchapI-sec80a-4.htm",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 237
+ },
+ {
+  "file": "usc_15_80a_5.txt",
+  "title": "15 U.S.C. 80a-5 (2023 ed., govinfo), Investment Company Act Section 5, Subclassification (open-end, closed-end; diversified)",
+  "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap2D-subchapI-sec80a-5.htm",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 396
+ },
+ {
+  "file": "usc_15_80a_22.txt",
+  "title": "15 U.S.C. 80a-22 (2023 ed., govinfo), Investment Company Act Section 22, Distribution, redemption, and repurchase of redeemable securities",
+  "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap2D-subchapI-sec80a-22.htm",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 2005
+ },
+ {
+  "file": "ecfr_17cfr270_22c_1.txt",
+  "title": "17 CFR 270.22c-1, Pricing of redeemable securities for distribution, redemption and repurchase (forward pricing)",
+  "url": "https://www.ecfr.gov/current/title-17/section-270.22c-1",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 2056
+ },
+ {
+  "file": "investor_gov_uits.txt",
+  "title": "Investor.gov glossary, Unit Investment Trusts (UITs) (fact-check only)",
+  "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/unit-investment-trusts-uits",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 409
+ },
+ {
+  "file": "investor_gov_publicly_traded_cefs.txt",
+  "title": "Investor.gov, Publicly Traded Closed-End Funds (fact-check only)",
+  "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/closed-end-funds/publicly-traded-closed-end-funds",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 433
+ },
+ {
+  "file": "investor_gov_mf_etf_characteristics.txt",
+  "title": "Investor.gov Investor Bulletin, Characteristics of Mutual Funds and Exchange-Traded Funds (fact-check only)",
+  "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/characteristics-mutual-funds-exchange-traded-funds",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1643
+ },
+ {
+  "file": "investor_gov_mf_etf_fees_bulletin.txt",
+  "title": "Investor.gov Investor Bulletin, Mutual Fund and ETF Fees and Expenses (fact-check only)",
+  "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-20",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 2809
+ },
+ {
+  "file": "investor_gov_mf_classes_bulletin.txt",
+  "title": "Investor.gov Updated Investor Bulletin, Mutual Fund Classes (fact-check only)",
+  "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-61",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1908
+ },
+ {
+  "file": "sec_form_n4.txt",
+  "title": "SEC Form N-4 (registration form for variable annuity separate accounts; general instructions and items: accumulation units, assumed investment return, separate account)",
+  "url": "https://www.sec.gov/files/formn-4.pdf",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 26776
+ },
+ {
+  "file": "sec_edgar_va_sai_497.txt",
+  "title": "SEC EDGAR, Statement of Additional Information (Form 497) for a deferred variable annuity separate account, May 1, 2022 (feature definitions only: annuity units, AIR; issuer never named in print)",
+  "url": "https://www.sec.gov/Archives/edgar/data/1034027/000119312522136725/d348568d497.htm",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 2185
+ },
+ {
+  "file": "irs_pub_575.txt",
+  "title": "IRS Publication 575 (2025), Pension and Annuity Income (Tax on Early Distributions: 10% additional tax before age 59 1/2, nonqualified annuity contracts)",
+  "url": "https://www.irs.gov/publications/p575",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 38178
+ },
+ {
+  "file": "sec_edgar_mf_prospectus_loi_497.txt",
+  "title": "SEC EDGAR, mutual fund prospectus (Form 497), January 3, 2025 (feature definition only: Class A letter of intent, 13-month period; issuer never named in print)",
+  "url": "https://www.sec.gov/Archives/edgar/data/873803/000110465925000705/tm2428722d2_497.htm",
+  "fetched": "2026-10-22",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 22450
+ }
+]

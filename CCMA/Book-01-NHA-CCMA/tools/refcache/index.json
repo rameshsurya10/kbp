@@ -1,0 +1,3539 @@
+[
+ {
+  "file": "_reference_only/nha_ccma_test_plan_2022.txt",
+  "title": "NHA, Test Plan for the CCMA Exam (job analysis completed 2022) -- REFERENCE CORPUS ONLY",
+  "url": "https://www.nhanow.com/docs/default-source/test-plans/nha_ccma_test_plan_2022.pdf",
+  "fetched": "2026-10-28",
+  "licence": "(c) Assessment Technologies Institute / NHA; REFERENCE CORPUS ONLY, never transcribed",
+  "words": 3957
+ },
+ {
+  "file": "nha_candidate_handbook_2026_10.txt",
+  "title": "NHA Candidate Handbook (Updated 10/05/2026)",
+  "url": "https://www.nhanow.com/docs/default-source/test-plans/candidate_handbook.pdf?sfvrsn=523d64d7_39",
+  "fetched": "2026-10-28",
+  "licence": "(c) Assessment Technologies Institute / NHA; exam facts only, paraphrase, never copied",
+  "words": 16241
+ },
+ {
+  "file": "nha_ccma_page.txt",
+  "title": "NHA, Certified Clinical Medical Assistant (CCMA) certification page",
+  "url": "https://www.nhanow.com/certifications/clinical-medical-assistant",
+  "fetched": "2026-10-28",
+  "licence": "(c) Assessment Technologies Institute / NHA; exam facts only, paraphrase, never copied",
+  "words": 988
+ },
+ {
+  "file": "nha_news_ccma_3_0.txt",
+  "title": "NHA News Center, Now Available: CCMA 3.0 Certification Exam & Study Materials (May 2023)",
+  "url": "https://info.nhanow.com/mediacenter/coming-soon-new-ccma-certification-exam-study-materials",
+  "fetched": "2026-10-28",
+  "licence": "(c) Assessment Technologies Institute / NHA; exam facts only, paraphrase, never copied",
+  "words": 655
+ },
+ {
+  "file": "nha_news_cet_update_2027.txt",
+  "title": "NHA News Center, Updated CET Certification Exam & Study Materials Coming in 2027/28 (Sep 2026)",
+  "url": "https://info.nhanow.com/mediacenter/updated-cet-certification-exam-study-materials-coming",
+  "fetched": "2026-10-28",
+  "licence": "(c) Assessment Technologies Institute / NHA; exam facts only, paraphrase, never copied",
+  "words": 684
+ },
+ {
+  "file": "nha_annual_pass_rates.txt",
+  "title": "NHA, Annual exam volumes and pass rates (PDF)",
+  "url": "https://www.nhanow.com/docs/default-source/annual-pass-rates/nha-annual-pass-rates.pdf",
+  "fetched": "2026-10-28",
+  "licence": "(c) Assessment Technologies Institute / NHA; exam facts only, paraphrase, never copied",
+  "words": 142
+ },
+ {
+  "file": "osha_29cfr1910_1030.txt",
+  "title": "29 CFR 1910.1030, Bloodborne Pathogens",
+  "url": "https://www.ecfr.gov/current/title-29/section-1910.1030",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 8184
+ },
+ {
+  "file": "osha_29cfr1910_1200.txt",
+  "title": "29 CFR 1910.1200, Hazard Communication (Safety Data Sheets)",
+  "url": "https://www.ecfr.gov/current/title-29/section-1910.1200",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 47125
+ },
+ {
+  "file": "osha_29cfr1910_151.txt",
+  "title": "29 CFR 1910.151, Medical services and first aid (eyewash)",
+  "url": "https://www.ecfr.gov/current/title-29/section-1910.151",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 452
+ },
+ {
+  "file": "osha_factsheet_bbp_standard.txt",
+  "title": "OSHA Fact Sheet, Bloodborne Pathogen Standard",
+  "url": "https://www.osha.gov/sites/default/files/publications/bbfact01.pdf",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1058
+ },
+ {
+  "file": "osha_factsheet_exposure_incidents.txt",
+  "title": "OSHA Fact Sheet, Reporting Exposure Incidents",
+  "url": "https://www.osha.gov/sites/default/files/publications/bbfact04.pdf",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 843
+ },
+ {
+  "file": "osha_factsheet_hbv_vaccine.txt",
+  "title": "OSHA Fact Sheet, Hepatitis B Vaccination",
+  "url": "https://www.osha.gov/sites/default/files/publications/bbfact05.pdf",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 845
+ },
+ {
+  "file": "cdc_standard_precautions.txt",
+  "title": "CDC, Standard Precautions for All Patient Care [copied from Phlebotomy Book 1 refcache 2026-10-28; source host refuses scripted fetches]",
+  "url": "https://www.cdc.gov/infection-control/hcp/basics/standard-precautions.html",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 272
+ },
+ {
+  "file": "cdc_transmission_based_precautions.txt",
+  "title": "CDC, Transmission-Based Precautions [copied from Phlebotomy Book 1 refcache 2026-10-28; source host refuses scripted fetches]",
+  "url": "https://www.cdc.gov/infection-control/hcp/basics/transmission-based-precautions.html",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 820
+ },
+ {
+  "file": "cdc_core_ipc_practices.txt",
+  "title": "CDC, Core Infection Prevention and Control Practices (incl. injection/sharps safety) [copied from Phlebotomy Book 1 refcache 2026-10-28; source host refuses scripted fetches]",
+  "url": "https://www.cdc.gov/infection-control/hcp/core-practices/index.html",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 3142
+ },
+ {
+  "file": "cdc_isolation_precautions_2007.txt",
+  "title": "CDC/HICPAC 2007 Guideline for Isolation Precautions (full text) [copied from Phlebotomy Book 1 refcache 2026-10-28; source host refuses scripted fetches]",
+  "url": "https://www.cdc.gov/infection-control/media/pdfs/Guideline-Isolation-H.pdf",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 83874
+ },
+ {
+  "file": "cdc_hand_hygiene_hcp.txt",
+  "title": "CDC, Clinical Safety: Hand Hygiene for Healthcare Workers [copied from Phlebotomy Book 1 refcache 2026-10-28; source host refuses scripted fetches]",
+  "url": "https://www.cdc.gov/clean-hands/hcp/clinical-safety/index.html",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 1233
+ },
+ {
+  "file": "cdc_ppe_sequence.txt",
+  "title": "CDC, Sequence for Putting On and Removing PPE [copied from Phlebotomy Book 1 refcache 2026-10-28; source host refuses scripted fetches]",
+  "url": "https://www.cdc.gov/hai/pdfs/ppe/ppe-sequence.pdf",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 907
+ },
+ {
+  "file": "cdc_chain_of_infection.txt",
+  "title": "CDC, Principles of Epidemiology, Lesson 1 Section 10: Chain of Infection",
+  "url": "https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson1/section10.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 3064
+ },
+ {
+  "file": "cdc_env_services_spills.txt",
+  "title": "CDC/HICPAC Environmental Infection Control Guidelines, E. Environmental Services (incl. E.3 spills of blood and body substances) [copied from Phlebotomy Book 1 refcache 2026-10-28; source host refuses scripted fetches]",
+  "url": "https://www.cdc.gov/infection-control/hcp/environmental-control/environmental-services.html",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 10151
+ },
+ {
+  "file": "cdc_occupational_exposure_blood.txt",
+  "title": "CDC, Best Practices for Occupational Exposure to Blood (exposure first aid steps) [copied from Phlebotomy Book 1 refcache 2026-10-28; source host refuses scripted fetches]",
+  "url": "https://www.cdc.gov/dental-infection-control/hcp/dental-ipc-faqs/occupational-exposure.html",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 815
+ },
+ {
+  "file": "hhs_vaers_about.txt",
+  "title": "HHS, Vaccine Adverse Event Reporting System (VAERS), About",
+  "url": "https://vaers.hhs.gov/about.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 545
+ },
+ {
+  "file": "cdc_ready_set_test_2024.txt",
+  "title": "CDC, Ready? Set? Test! (waived testing booklet, 2024) [copied from Phlebotomy Book 1 refcache 2026-10-28; source host refuses scripted fetches]",
+  "url": "https://www.cdc.gov/lab-quality/docs/waived-tests/ReadySetTest_2024_Final.pdf",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 14532
+ },
+ {
+  "file": "cms_clia_certificate_brochure.txt",
+  "title": "CMS, How to Obtain a CLIA Certificate of Waiver",
+  "url": "https://www.cms.gov/regulations-and-guidance/legislation/clia/downloads/howobtaincertificateofwaiver.pdf",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 2389
+ },
+ {
+  "file": "fda_blood_glucose_monitoring_devices.txt",
+  "title": "FDA, Blood Glucose Monitoring Devices (meter + strips, storage, interfering substances) [copied from Phlebotomy Book 1 refcache 2026-10-28; source host refuses scripted fetches]",
+  "url": "https://www.fda.gov/medical-devices/in-vitro-diagnostics/blood-glucose-monitoring-devices",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 1642
+ },
+ {
+  "file": "medlineplus_vital_signs.txt",
+  "title": "MedlinePlus, Vital Signs",
+  "url": "https://medlineplus.gov/vitalsigns.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 440
+ },
+ {
+  "file": "medlineplus_blood_pressure.txt",
+  "title": "MedlinePlus, Understanding your blood pressure / High blood pressure",
+  "url": "https://medlineplus.gov/highbloodpressure.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1468
+ },
+ {
+  "file": "nhlbi_high_blood_pressure.txt",
+  "title": "NHLBI, High Blood Pressure: Diagnosis",
+  "url": "https://www.nhlbi.nih.gov/health/high-blood-pressure/diagnosis",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1101
+ },
+ {
+  "file": "medlineplus_pulse.txt",
+  "title": "MedlinePlus, Pulse",
+  "url": "https://medlineplus.gov/ency/article/003399.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 730
+ },
+ {
+  "file": "medlineplus_body_temperature.txt",
+  "title": "MedlinePlus, Body temperature norms",
+  "url": "https://medlineplus.gov/ency/article/001982.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 237
+ },
+ {
+  "file": "medlineplus_breathing_rate.txt",
+  "title": "MedlinePlus, Rapid shallow breathing (tachypnea) / respiratory rate",
+  "url": "https://medlineplus.gov/ency/article/007198.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 588
+ },
+ {
+  "file": "medlineplus_orthostatic_hypotension.txt",
+  "title": "MedlinePlus, Low blood pressure / orthostatic hypotension",
+  "url": "https://medlineplus.gov/ency/article/007278.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 985
+ },
+ {
+  "file": "medlineplus_word_parts_a.txt",
+  "title": "MedlinePlus, Appendix A: Word parts and what they mean",
+  "url": "https://medlineplus.gov/appendixa.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1093
+ },
+ {
+  "file": "medlineplus_word_parts_b.txt",
+  "title": "MedlinePlus, Appendix B: Some common abbreviations",
+  "url": "https://medlineplus.gov/appendixb.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1417
+ },
+ {
+  "file": "nci_seer_body_systems.txt",
+  "title": "NCI SEER Training, Body Functions and Life Process / organ systems",
+  "url": "https://training.seer.cancer.gov/anatomy/body/functions.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 953
+ },
+ {
+  "file": "nci_seer_cell_structure.txt",
+  "title": "NCI SEER Training, Cell Structure",
+  "url": "https://training.seer.cancer.gov/anatomy/cells_tissues_membranes/cells/structure.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 464
+ },
+ {
+  "file": "nci_seer_directional_terms.txt",
+  "title": "NCI SEER Training, Directional Terms",
+  "url": "https://training.seer.cancer.gov/anatomy/body/terminology.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 664
+ },
+ {
+  "file": "nimh_depression.txt",
+  "title": "NIMH, Depression",
+  "url": "https://www.nimh.nih.gov/health/topics/depression",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 714
+ },
+ {
+  "file": "nimh_anxiety.txt",
+  "title": "NIMH, Anxiety Disorders",
+  "url": "https://www.nimh.nih.gov/health/topics/anxiety-disorders",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 642
+ },
+ {
+  "file": "medlineplus_ekg.txt",
+  "title": "MedlinePlus, Electrocardiogram",
+  "url": "https://medlineplus.gov/ency/article/003868.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 711
+ },
+ {
+  "file": "medlineplus_holter.txt",
+  "title": "MedlinePlus, Holter heart monitor (24h)",
+  "url": "https://medlineplus.gov/ency/article/003877.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 709
+ },
+ {
+  "file": "medlineplus_stress_test.txt",
+  "title": "MedlinePlus, Exercise stress test",
+  "url": "https://medlineplus.gov/ency/article/003878.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1104
+ },
+ {
+  "file": "nhlbi_arrhythmias.txt",
+  "title": "NHLBI, Arrhythmias: Types",
+  "url": "https://www.nhlbi.nih.gov/health/arrhythmias/types",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 680
+ },
+ {
+  "file": "medlineplus_anaphylaxis.txt",
+  "title": "MedlinePlus, Anaphylaxis",
+  "url": "https://medlineplus.gov/ency/article/000844.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1028
+ },
+ {
+  "file": "cdc_seizure_first_aid.txt",
+  "title": "CDC, First Aid for Seizures (Epilepsy) [copied from Phlebotomy Book 1 refcache 2026-10-28; source host refuses scripted fetches]",
+  "url": "https://www.cdc.gov/epilepsy/first-aid-for-seizures/index.html",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 709
+ },
+ {
+  "fetched": "2026-10-08",
+  "file": "cdc_low_blood_sugar.txt",
+  "licence": "US government work (public domain); paraphrase only",
+  "title": "CDC, Low Blood Sugar (Hypoglycemia) [copied from Phlebotomy Book 1 refcache 2026-10-28; source host refuses scripted fetches]",
+  "url": "https://www.cdc.gov/diabetes/about/low-blood-sugar-hypoglycemia.html",
+  "words": 599
+ },
+ {
+  "file": "medlineplus_choking_adult.txt",
+  "title": "MedlinePlus, Choking - adult or child over 1 year",
+  "url": "https://medlineplus.gov/ency/article/000049.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1331
+ },
+ {
+  "file": "medlineplus_fainting.txt",
+  "title": "MedlinePlus, Fainting",
+  "url": "https://medlineplus.gov/ency/article/003092.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 850
+ },
+ {
+  "file": "medlineplus_suture_removal.txt",
+  "title": "MedlinePlus, Taking care of your wound after surgery / stitches",
+  "url": "https://medlineplus.gov/ency/patientinstructions/000040.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1062
+ },
+ {
+  "file": "ecfr_21cfr1308_11.txt",
+  "title": "21 CFR 1308.11, Schedule I",
+  "url": "https://www.ecfr.gov/current/title-21/section-1308.11",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 4316
+ },
+ {
+  "file": "niddk_celiac_eating.txt",
+  "title": "NIDDK, Eating, Diet, & Nutrition for Celiac Disease",
+  "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/celiac-disease/eating-diet-nutrition",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1237
+ },
+ {
+  "file": "nimh_eating_disorders.txt",
+  "title": "NIMH, Eating Disorders",
+  "url": "https://www.nimh.nih.gov/health/topics/eating-disorders",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 551
+ },
+ {
+  "file": "cms_abn.txt",
+  "title": "CMS, FFS Advance Beneficiary Notice of Noncoverage (ABN)",
+  "url": "https://www.cms.gov/medicare/forms-notices/beneficiary-notices-initiative/ffs-abn",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 148
+ },
+ {
+  "file": "cms_icd10.txt",
+  "title": "CMS, ICD-10 Codes",
+  "url": "https://www.cms.gov/medicare/coding-billing/icd-10-codes",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 2404
+ },
+ {
+  "file": "cms_hcpcs_overview.txt",
+  "title": "CMS, HCPCS Level II Coding Procedures / overview",
+  "url": "https://www.cms.gov/medicare/coding-billing/healthcare-common-procedure-system",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1015
+ },
+ {
+  "file": "hhs_onc_information_blocking.txt",
+  "title": "ASTP/ONC, Information Blocking (21st Century Cures Act)",
+  "url": "https://www.healthit.gov/topic/information-blocking",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1763
+ },
+ {
+  "file": "hhs_hipaa_privacy_rule_summary.txt",
+  "title": "HHS, Summary of the HIPAA Privacy Rule [copied from Phlebotomy Book 1 refcache 2026-10-28; source host refuses scripted fetches]",
+  "url": "https://www.hhs.gov/hipaa/for-professionals/privacy/laws-regulations/index.html",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 11073
+ },
+ {
+  "file": "medlineplus_advance_directives.txt",
+  "title": "MedlinePlus, Advance Directives",
+  "url": "https://medlineplus.gov/advancedirectives.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 451
+ },
+ {
+  "file": "cms_patient_rights_acp.txt",
+  "title": "CMS, Advance care planning (Medicare)",
+  "url": "https://www.medicare.gov/coverage/advance-care-planning",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 442
+ },
+ {
+  "file": "ada_effective_communication.txt",
+  "title": "DOJ ADA, Effective Communication",
+  "url": "https://www.ada.gov/resources/effective-communication/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 3081
+ },
+ {
+  "file": "hhs_ocr_lep.txt",
+  "title": "HHS OCR, Limited English Proficiency (language assistance free of charge) [copied from Phlebotomy Book 1 refcache 2026-10-28; source host refuses scripted fetches]",
+  "url": "https://www.hhs.gov/civil-rights/for-individuals/special-topics/limited-english-proficiency/index.html",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 559
+ },
+ {
+  "file": "ahrq_teach_back.txt",
+  "title": "AHRQ, Health Literacy Universal Precautions Toolkit, Tool 5: Teach-Back",
+  "url": "https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1194
+ },
+ {
+  "file": "ahrq_psnet_reporting_events.txt",
+  "title": "AHRQ PSNet, Reporting Patient Safety Events",
+  "url": "https://psnet.ahrq.gov/primer/reporting-patient-safety-events",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1670
+ },
+ {
+  "file": "statpearls_informed_consent.txt",
+  "title": "StatPearls, Informed Consent NBK430827 [copied from Phlebotomy Book 1 refcache 2026-10-28; source host refuses scripted fetches]",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK430827/",
+  "fetched": "2026-10-08",
+  "licence": "CC BY-NC-ND; fact-check only",
+  "words": 5247
+ },
+ {
+  "file": "medlineplus_venipuncture.txt",
+  "title": "MedlinePlus, Venipuncture",
+  "url": "https://medlineplus.gov/ency/article/003423.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 560
+ },
+ {
+  "file": "statpearls_phlebotomy.txt",
+  "title": "StatPearls: Phlebotomy (NBK574569) [copied from Phlebotomy Book 1 refcache 2026-10-28; source host refuses scripted fetches]",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK574569/",
+  "fetched": "2026-10-08",
+  "licence": "StatPearls (NCBI Bookshelf), CC BY-NC-ND 4.0; fact-check only",
+  "words": 5135
+ },
+ {
+  "file": "medlineplus_fasting_blood_test.txt",
+  "title": "MedlinePlus, Fasting for a Blood Test",
+  "url": "https://medlineplus.gov/lab-tests/fasting-for-a-blood-test/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1280
+ },
+ {
+  "file": "medlineplus_blood_culture.txt",
+  "title": "MedlinePlus, Blood culture",
+  "url": "https://medlineplus.gov/ency/article/003744.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 657
+ },
+ {
+  "file": "ecfr_45cfr160_103.txt",
+  "title": "45 CFR 160.103, Definitions (protected health information, covered entity)",
+  "url": "https://www.ecfr.gov/current/title-45/section-160.103",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 4032
+ },
+ {
+  "file": "ecfr_45cfr164_502.txt",
+  "title": "45 CFR 164.502, Uses and disclosures of PHI: general rules (minimum necessary)",
+  "url": "https://www.ecfr.gov/current/title-45/section-164.502",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 3440
+ },
+ {
+  "file": "ecfr_45cfr164_508.txt",
+  "title": "45 CFR 164.508, Uses and disclosures for which an authorization is required",
+  "url": "https://www.ecfr.gov/current/title-45/section-164.508",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1827
+ },
+ {
+  "file": "ecfr_45cfr164_510.txt",
+  "title": "45 CFR 164.510, Uses and disclosures requiring an opportunity to agree or object",
+  "url": "https://www.ecfr.gov/current/title-45/section-164.510",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1107
+ },
+ {
+  "file": "ecfr_45cfr164_512.txt",
+  "title": "45 CFR 164.512, Uses and disclosures without authorization (public health, abuse reporting)",
+  "url": "https://www.ecfr.gov/current/title-45/section-164.512",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 6331
+ },
+ {
+  "file": "ecfr_45cfr164_524.txt",
+  "title": "45 CFR 164.524, Access of individuals to PHI",
+  "url": "https://www.ecfr.gov/current/title-45/section-164.524",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 2129
+ },
+ {
+  "file": "ecfr_45cfr164_404.txt",
+  "title": "45 CFR 164.404, Breach notification to individuals",
+  "url": "https://www.ecfr.gov/current/title-45/section-164.404",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 846
+ },
+ {
+  "file": "ecfr_45cfr164_308.txt",
+  "title": "45 CFR 164.308, Security Rule administrative safeguards",
+  "url": "https://www.ecfr.gov/current/title-45/section-164.308",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1094
+ },
+ {
+  "file": "ecfr_21cfr1306_04.txt",
+  "title": "21 CFR 1306.04, Purpose of issue of prescription",
+  "url": "https://www.ecfr.gov/current/title-21/section-1306.04",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 332
+ },
+ {
+  "file": "ecfr_21cfr1306_12.txt",
+  "title": "21 CFR 1306.12, Refilling prescriptions; Schedule II",
+  "url": "https://www.ecfr.gov/current/title-21/section-1306.12",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 289
+ },
+ {
+  "file": "ecfr_21cfr1306_22.txt",
+  "title": "21 CFR 1306.22, Refilling of prescriptions; Schedules III and IV",
+  "url": "https://www.ecfr.gov/current/title-21/section-1306.22",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1264
+ },
+ {
+  "file": "ecfr_21cfr1308_12.txt",
+  "title": "21 CFR 1308.12, Schedule II",
+  "url": "https://www.ecfr.gov/current/title-21/section-1308.12",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 867
+ },
+ {
+  "file": "ecfr_21cfr1308_13.txt",
+  "title": "21 CFR 1308.13, Schedule III",
+  "url": "https://www.ecfr.gov/current/title-21/section-1308.13",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1454
+ },
+ {
+  "file": "ecfr_21cfr1308_14.txt",
+  "title": "21 CFR 1308.14, Schedule IV",
+  "url": "https://www.ecfr.gov/current/title-21/section-1308.14",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 631
+ },
+ {
+  "file": "ecfr_21cfr1308_15.txt",
+  "title": "21 CFR 1308.15, Schedule V",
+  "url": "https://www.ecfr.gov/current/title-21/section-1308.15",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 550
+ },
+ {
+  "file": "ecfr_42cfr493_15.txt",
+  "title": "42 CFR 493.15, Laboratories performing waived tests",
+  "url": "https://www.ecfr.gov/current/title-42/section-493.15",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 407
+ },
+ {
+  "file": "ecfr_42cfr411_408.txt",
+  "title": "42 CFR 411.408, Limitation on liability (advance beneficiary notice basis)",
+  "url": "https://www.ecfr.gov/current/title-42/section-411.408",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 714
+ },
+ {
+  "file": "cdc_hand_hygiene_hcp_expanded.txt",
+  "title": "CDC, Clinical Safety: Hand Hygiene for Healthcare Workers (accordion content expanded) [copied from Phlebotomy Book 1 refcache 2026-10-28; source host refuses scripted fetches]",
+  "url": "https://www.cdc.gov/clean-hands/hcp/clinical-safety/index.html",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 3454
+ },
+ {
+  "fetched": "2026-10-08",
+  "file": "cdc_low_blood_sugar_treatment.txt",
+  "licence": "US government work (public domain); paraphrase only",
+  "title": "CDC, Treatment of Low Blood Sugar (Hypoglycemia) (15-15 rule) [copied from Phlebotomy Book 1 refcache 2026-10-28; source host refuses scripted fetches]",
+  "url": "https://www.cdc.gov/diabetes/treatment/treatment-low-blood-sugar-hypoglycemia.html",
+  "words": 723
+ },
+ {
+  "fetched": "2026-10-08",
+  "file": "cdc_diabetic_ketoacidosis.txt",
+  "licence": "US government work (public domain); paraphrase only",
+  "title": "CDC, Diabetic Ketoacidosis [copied from Phlebotomy Book 1 refcache 2026-10-28; source host refuses scripted fetches]",
+  "url": "https://www.cdc.gov/diabetes/about/diabetic-ketoacidosis.html",
+  "words": 749
+ },
+ {
+  "file": "hhs_faq_waiting_room_names.txt",
+  "title": "HHS HIPAA FAQ, May physician's offices use patient sign-in sheets or call out the names of their patients in their waiting rooms? [copied from Phlebotomy Book 1 refcache 2026-10-28; source host refuses scripted fetches]",
+  "url": "https://www.hhs.gov/hipaa/for-professionals/faq/may-health-care-providers-use-sign-in-sheets/index.html",
+  "fetched": "2026-10-10",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 164
+ },
+ {
+  "file": "hhs_hipaa_faq_201_charts_in_box.txt",
+  "title": "HHS OCR HIPAA FAQ 201, patient charts in a box outside the exam room (front cover facing the wall as a reasonable safeguard) [copied from Phlebotomy Book 1 refcache 2026-10-28; source host refuses scripted fetches]",
+  "url": "https://www.hhs.gov/hipaa/for-professionals/faq/may-health-care-providers-place-medical-charts-on-doors/index.html",
+  "fetched": "2026-10-10",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 258
+ },
+ {
+  "file": "statpearls_upper_limb_veins.txt",
+  "title": "StatPearls: Anatomy, Shoulder and Upper Limb, Veins (NBK546676) [copied from Phlebotomy Book 1 refcache 2026-10-28; source host refuses scripted fetches]",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK546676/",
+  "fetched": "2026-10-08",
+  "licence": "StatPearls (NCBI Bookshelf), CC BY-NC-ND 4.0; fact-check only",
+  "words": 2700
+ },
+ {
+  "file": "statpearls_cubital_fossa.txt",
+  "title": "StatPearls: Anatomy, Shoulder and Upper Limb, Cubital Fossa (NBK551674) [copied from Phlebotomy Book 1 refcache 2026-10-28; source host refuses scripted fetches]",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK551674/",
+  "fetched": "2026-10-08",
+  "licence": "StatPearls (NCBI Bookshelf), CC BY-NC-ND 4.0; fact-check only",
+  "words": 2199
+ },
+ {
+  "file": "fda_home_pregnancy_tests.txt",
+  "title": "FDA, Home Use Tests: Pregnancy (urine hCG, qualitative, first morning urine) [copied from Phlebotomy Book 1 refcache 2026-10-28; source host refuses scripted fetches]",
+  "url": "https://www.fda.gov/medical-devices/home-use-tests/pregnancy",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 825
+ },
+ {
+  "file": "cdc_nchs_icd10cm.txt",
+  "title": "CDC NCHS, ICD-10-CM [copied from Phlebotomy Book 1 refcache 2026-10-28; source host refuses scripted fetches]",
+  "url": "https://www.cdc.gov/nchs/icd/icd-10-cm/index.html",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 437
+ },
+ {
+  "fetched": "2026-10-08",
+  "file": "niosh_97_111_sharps_containers.txt",
+  "licence": "US government work (public domain); paraphrase only",
+  "title": "NIOSH Pub. 97-111, Selecting, Evaluating, and Using Sharps Disposal Containers (1998) [copied from Phlebotomy Book 1 refcache 2026-10-28; source host refuses scripted fetches]",
+  "url": "https://stacks.cdc.gov/view/cdc/6386 (PDF cdc_6386_DS1.pdf)",
+  "words": 10368
+ },
+ {
+  "file": "medlineplus_latex_allergy.txt",
+  "title": "MedlinePlus (NLM), Latex Allergy health topic [copied from Phlebotomy Book 1 refcache 2026-10-28; source host refuses scripted fetches]",
+  "url": "https://medlineplus.gov/latexallergy.html",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 567
+ },
+ {
+  "file": "medlineplus_throat_swab_culture.txt",
+  "title": "MedlinePlus encyclopedia, Throat swab culture (003746) [copied from Phlebotomy Book 1 refcache 2026-10-28; source host refuses scripted fetches]",
+  "url": "https://medlineplus.gov/ency/article/003746.htm",
+  "fetched": "2026-10-08",
+  "licence": "encyclopedia (c) A.D.A.M.; fact-check only",
+  "words": 520
+ },
+ {
+  "file": "medlineplus_urine_crystals_clean_catch.txt",
+  "title": "MedlinePlus (NLM), Crystals in Urine (clean-catch and 24-hour collection steps) [copied from Phlebotomy Book 1 refcache 2026-10-28; source host refuses scripted fetches]",
+  "url": "https://medlineplus.gov/lab-tests/crystals-in-urine/",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 2216
+ },
+ {
+  "file": "medlineplus_sputum_culture.txt",
+  "title": "MedlinePlus (NLM), Sputum Culture [copied from Phlebotomy Book 1 refcache 2026-10-28; source host refuses scripted fetches]",
+  "url": "https://medlineplus.gov/lab-tests/sputum-culture/",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 2118
+ },
+ {
+  "file": "medlineplus_fobt.txt",
+  "title": "MedlinePlus (NLM), Fecal Occult Blood Test [copied from Phlebotomy Book 1 refcache 2026-10-28; source host refuses scripted fetches]",
+  "url": "https://medlineplus.gov/lab-tests/fecal-occult-blood-test-fobt/",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 2301
+ },
+ {
+  "fetched": "2026-10-08",
+  "file": "medlineplus_bleeding.txt",
+  "licence": "(c) A.D.A.M.; fact-check only",
+  "title": "MedlinePlus encyclopedia, Bleeding (first aid) [copied from Phlebotomy Book 1 refcache 2026-10-28; source host refuses scripted fetches]",
+  "url": "https://medlineplus.gov/ency/article/000045.htm",
+  "words": 1594
+ },
+ {
+  "file": "osha_quickfacts_centrifuges.txt",
+  "title": "OSHA QuickFacts, Laboratory Safety: Centrifuges (OSHA 3406, 2011) [copied from Phlebotomy Book 1 refcache 2026-10-28; source host refuses scripted fetches]",
+  "url": "https://www.osha.gov/sites/default/files/publications/OSHAquickfacts-lab-safety-centrifuges.pdf",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 376
+ },
+ {
+  "file": "ecfr_49cfr173_199_category_b.txt",
+  "title": "49 CFR 173.199 Category B infectious substances (eCFR) [copied from Phlebotomy Book 1 refcache 2026-10-28; source host refuses scripted fetches]",
+  "url": "https://www.ecfr.gov/current/title-49/section-173.199",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 1708
+ },
+ {
+  "file": "pmc8047790_order_of_draw_potassium.txt",
+  "title": "PMC8047790, Order of draw of blood samples affect potassium results without K-EDTA contamination (Biochem Med 2021) [copied from Phlebotomy Book 1 refcache 2026-10-28; source host refuses scripted fetches]",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8047790/",
+  "fetched": "2026-10-08",
+  "licence": "open-access article; fact check only",
+  "words": 5406
+ },
+ {
+  "file": "medlineplus_therapeutic_drug_monitoring.txt",
+  "title": "MedlinePlus (NLM), Therapeutic Drug Monitoring [copied from Phlebotomy Book 1 refcache 2026-10-28; source host refuses scripted fetches]",
+  "url": "https://medlineplus.gov/lab-tests/therapeutic-drug-monitoring/",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 1634
+ },
+ {
+  "file": "niddk_diabetes_tests_diagnosis.txt",
+  "title": "NIDDK, Diabetes Tests & Diagnosis (FPG, glucose challenge, OGTT 8 h fast + 2 h sample) [copied from Phlebotomy Book 1 refcache 2026-10-28; source host refuses scripted fetches]",
+  "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/tests-diagnosis",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 1732
+ },
+ {
+  "file": "medlineplus_glucose_tolerance.txt",
+  "title": "MedlinePlus Medical Encyclopedia, Glucose tolerance test [copied from Phlebotomy Book 1 refcache 2026-10-28; source host refuses scripted fetches]",
+  "url": "https://medlineplus.gov/ency/article/003466.htm",
+  "fetched": "2026-10-08",
+  "licence": "(c) A.D.A.M. (MedlinePlus encyclopedia); fact-check only; nothing copied",
+  "words": 1091
+ },
+ {
+  "file": "cdc_covid_clinical_specimen_guidelines.txt",
+  "title": "CDC, Interim Guidelines for Collecting and Handling of Clinical Specimens for COVID-19 Testing (NP, OP, nasal swab technique) (Playwright innerText) [copied from Phlebotomy Book 1 refcache 2026-10-28; source host refuses scripted fetches]",
+  "url": "https://www.cdc.gov/covid/hcp/clinical-care/clinical-specimen-guidelines.html",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 2082
+ },
+ {
+  "file": "medlineplus_visual_acuity_test.txt",
+  "title": "MedlinePlus Medical Encyclopedia, Visual acuity test",
+  "url": "https://medlineplus.gov/ency/article/003396.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 845
+ },
+ {
+  "file": "medlineplus_color_vision_test.txt",
+  "title": "MedlinePlus Medical Encyclopedia, Color vision test",
+  "url": "https://medlineplus.gov/ency/article/003387.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 699
+ },
+ {
+  "file": "medlineplus_audiometry.txt",
+  "title": "MedlinePlus Medical Encyclopedia, Audiometry",
+  "url": "https://medlineplus.gov/ency/article/003341.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 959
+ },
+ {
+  "file": "medlineplus_hearing_tests_adults.txt",
+  "title": "MedlinePlus, Hearing Tests for Adults",
+  "url": "https://medlineplus.gov/lab-tests/hearing-tests-for-adults/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 2438
+ },
+ {
+  "file": "medlineplus_vision_screening.txt",
+  "title": "MedlinePlus, Vision Screening",
+  "url": "https://medlineplus.gov/lab-tests/vision-screening/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 2045
+ },
+ {
+  "file": "medlineplus_allergy_testing_skin.txt",
+  "title": "MedlinePlus Medical Encyclopedia, Allergy testing - skin",
+  "url": "https://medlineplus.gov/ency/article/003519.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1010
+ },
+ {
+  "file": "medlineplus_allergy_skin_test.txt",
+  "title": "MedlinePlus, Allergy Skin Test",
+  "url": "https://medlineplus.gov/lab-tests/allergy-skin-test/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1857
+ },
+ {
+  "file": "medlineplus_pulmonary_function_tests.txt",
+  "title": "MedlinePlus Medical Encyclopedia, Pulmonary function tests",
+  "url": "https://medlineplus.gov/ency/article/003853.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1085
+ },
+ {
+  "file": "medlineplus_peak_flow_meter_use.txt",
+  "title": "MedlinePlus patient instructions, How to use your peak flow meter",
+  "url": "https://medlineplus.gov/ency/patientinstructions/000043.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 977
+ },
+ {
+  "file": "medlineplus_peak_flow_habit.txt",
+  "title": "MedlinePlus patient instructions, Make peak flow a habit",
+  "url": "https://medlineplus.gov/ency/patientinstructions/000046.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 737
+ },
+ {
+  "file": "medlineplus_urinalysis.txt",
+  "title": "MedlinePlus Medical Encyclopedia, Urinalysis",
+  "url": "https://medlineplus.gov/ency/article/003579.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 680
+ },
+ {
+  "file": "medlineplus_stool_culture.txt",
+  "title": "MedlinePlus Medical Encyclopedia, Stool culture",
+  "url": "https://medlineplus.gov/ency/article/003758.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 612
+ },
+ {
+  "file": "medlineplus_drug_testing.txt",
+  "title": "MedlinePlus, Drug Testing",
+  "url": "https://medlineplus.gov/lab-tests/drug-testing/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1967
+ },
+ {
+  "file": "medlineplus_strep_a_test.txt",
+  "title": "MedlinePlus, Strep A Test",
+  "url": "https://medlineplus.gov/lab-tests/strep-a-test/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1972
+ },
+ {
+  "file": "medlineplus_hemoglobin_test.txt",
+  "title": "MedlinePlus, Hemoglobin Test",
+  "url": "https://medlineplus.gov/lab-tests/hemoglobin-test/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1255
+ },
+ {
+  "file": "medlineplus_hematocrit_test.txt",
+  "title": "MedlinePlus, Hematocrit Test",
+  "url": "https://medlineplus.gov/lab-tests/hematocrit-test/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1442
+ },
+ {
+  "file": "medlineplus_a1c_test.txt",
+  "title": "MedlinePlus, Hemoglobin A1C (HbA1c) Test",
+  "url": "https://medlineplus.gov/lab-tests/hemoglobin-a1c-hba1c-test/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1624
+ },
+ {
+  "file": "medlineplus_cholesterol_levels.txt",
+  "title": "MedlinePlus, Cholesterol Levels",
+  "url": "https://medlineplus.gov/lab-tests/cholesterol-levels/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 2173
+ },
+ {
+  "file": "medlineplus_pregnancy_test.txt",
+  "title": "MedlinePlus, Pregnancy Test",
+  "url": "https://medlineplus.gov/lab-tests/pregnancy-test/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1918
+ },
+ {
+  "file": "medlineplus_blood_glucose_test.txt",
+  "title": "MedlinePlus, Blood Glucose Test",
+  "url": "https://medlineplus.gov/lab-tests/blood-glucose-test/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 2717
+ },
+ {
+  "file": "medlineplus_bacteria_culture_test.txt",
+  "title": "MedlinePlus, Bacteria Culture Test",
+  "url": "https://medlineplus.gov/lab-tests/bacteria-culture-test/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1483
+ },
+ {
+  "file": "medlineplus_understand_lab_results.txt",
+  "title": "MedlinePlus, How to Understand Your Lab Results",
+  "url": "https://medlineplus.gov/lab-tests/how-to-understand-your-lab-results/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1899
+ },
+ {
+  "file": "medlineplus_sensitivity_analysis.txt",
+  "title": "MedlinePlus Medical Encyclopedia, Sensitivity analysis",
+  "url": "https://medlineplus.gov/ency/article/003741.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 351
+ },
+ {
+  "file": "ecfr_49cfr40_drug_testing.txt",
+  "title": "DOT 49 CFR Part 40, Procedures for Transportation Workplace Drug and Alcohol Testing (eCFR versioner API, 2026-10-01): 45 mL, temperature within 4 minutes 32-38 C, split 30/15 mL, bluing agent, CCF [copied from Phlebotomy Book 1 refcache 2026-10-28; source host refuses scripted fetches]",
+  "url": "https://www.ecfr.gov/current/title-49/subtitle-A/part-40",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 70099
+ },
+ {
+  "file": "ecfr_49cfr40_3_definitions.txt",
+  "title": "49 CFR 40.3 Definitions (DOT drug and alcohol testing; chain of custody) (eCFR) [copied from Phlebotomy Book 1 refcache 2026-10-28; source host refuses scripted fetches]",
+  "url": "https://www.ecfr.gov/current/title-49/section-40.3",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 2719
+ },
+ {
+  "file": "statpearls_lab_test_overview.txt",
+  "title": "StatPearls: Overview on Ordering and Evaluation of Laboratory Tests (NBK570615) [copied from Phlebotomy Book 1 refcache 2026-10-28; source host refuses scripted fetches]",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK570615/",
+  "fetched": "2026-10-08",
+  "licence": "StatPearls (NCBI Bookshelf), CC BY-NC-ND 4.0; fact-check only",
+  "words": 8264
+ },
+ {
+  "file": "cdc_epi_lesson1_s11.txt",
+  "title": "CDC, Principles of Epidemiology, Lesson 1 Section 11: Epidemic Disease Occurrence",
+  "url": "https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson1/section11.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1811
+ },
+ {
+  "file": "medlineplus_appendicitis.txt",
+  "title": "MedlinePlus, Appendicitis",
+  "url": "https://medlineplus.gov/appendicitis.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 480
+ },
+ {
+  "file": "medlineplus_diagnostic_imaging.txt",
+  "title": "MedlinePlus, Diagnostic Imaging",
+  "url": "https://medlineplus.gov/diagnosticimaging.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 515
+ },
+ {
+  "file": "nci_diagnosis.txt",
+  "title": "NCI, How Cancer Is Diagnosed",
+  "url": "https://www.cancer.gov/about-cancer/diagnosis-staging/diagnosis",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 2390
+ },
+ {
+  "file": "nci_dictionary_terms.txt",
+  "title": "NCI Dictionary of Cancer Terms (comorbidity, risk factor, sign, symptom, etiology, infusion, biopsy, chemotherapy)",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 393
+ },
+ {
+  "file": "nci_seer_body_organization.txt",
+  "title": "NCI SEER Training, Review: Introduction to the Human Body",
+  "url": "https://training.seer.cancer.gov/anatomy/body/review.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 264
+ },
+ {
+  "file": "nci_seer_cardiovascular.txt",
+  "title": "NCI SEER Training, Introduction to the Cardiovascular System",
+  "url": "https://training.seer.cancer.gov/anatomy/cardiovascular/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 315
+ },
+ {
+  "file": "nci_seer_cell_function.txt",
+  "title": "NCI SEER Training, Cell Function",
+  "url": "https://training.seer.cancer.gov/anatomy/cells_tissues_membranes/cells/function.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 581
+ },
+ {
+  "file": "nci_seer_digestive.txt",
+  "title": "NCI SEER Training, Introduction to the Digestive System",
+  "url": "https://training.seer.cancer.gov/anatomy/digestive/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 545
+ },
+ {
+  "file": "nci_seer_digestive_accessory.txt",
+  "title": "NCI SEER Training, Accessory Organs (liver, gallbladder, pancreas)",
+  "url": "https://training.seer.cancer.gov/anatomy/digestive/regions/accessory.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 529
+ },
+ {
+  "file": "nci_seer_endocrine.txt",
+  "title": "NCI SEER Training, Introduction to the Endocrine System",
+  "url": "https://training.seer.cancer.gov/anatomy/endocrine/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 257
+ },
+ {
+  "file": "nci_seer_heart_structure.txt",
+  "title": "NCI SEER Training, Structure of the Heart",
+  "url": "https://training.seer.cancer.gov/anatomy/cardiovascular/heart/structure.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 610
+ },
+ {
+  "file": "nci_seer_hormone_regulation.txt",
+  "title": "NCI SEER Training, Characteristics of Hormones",
+  "url": "https://training.seer.cancer.gov/anatomy/endocrine/hormones.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 446
+ },
+ {
+  "file": "nci_seer_kidney.txt",
+  "title": "NCI SEER Training, Kidneys",
+  "url": "https://training.seer.cancer.gov/anatomy/urinary/components/kidney.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 601
+ },
+ {
+  "file": "nci_seer_lymphatic.txt",
+  "title": "NCI SEER Training, Introduction to the Lymphatic System",
+  "url": "https://training.seer.cancer.gov/anatomy/lymphatic/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 333
+ },
+ {
+  "file": "nci_seer_muscular.txt",
+  "title": "NCI SEER Training, Introduction to the Muscular System",
+  "url": "https://training.seer.cancer.gov/anatomy/muscular/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 272
+ },
+ {
+  "file": "nci_seer_nervous.txt",
+  "title": "NCI SEER Training, Introduction to the Nervous System",
+  "url": "https://training.seer.cancer.gov/anatomy/nervous/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 341
+ },
+ {
+  "file": "nci_seer_pancreas.txt",
+  "title": "NCI SEER Training, Pancreas, Islets of Langerhans",
+  "url": "https://training.seer.cancer.gov/anatomy/endocrine/glands/pancreas.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 161
+ },
+ {
+  "file": "nci_seer_reproductive.txt",
+  "title": "NCI SEER Training, Introduction to the Reproductive System",
+  "url": "https://training.seer.cancer.gov/anatomy/reproductive/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 239
+ },
+ {
+  "file": "nci_seer_respiratory.txt",
+  "title": "NCI SEER Training, Introduction to the Respiratory System",
+  "url": "https://training.seer.cancer.gov/anatomy/respiratory/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 245
+ },
+ {
+  "file": "nci_seer_respiratory_conducting.txt",
+  "title": "NCI SEER Training, Conducting Passages",
+  "url": "https://training.seer.cancer.gov/anatomy/respiratory/passages/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 158
+ },
+ {
+  "file": "nci_seer_skeletal.txt",
+  "title": "NCI SEER Training, Introduction to the Skeletal System",
+  "url": "https://training.seer.cancer.gov/anatomy/skeletal/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 394
+ },
+ {
+  "file": "nci_seer_skin.txt",
+  "title": "NCI SEER Training, Anatomy of the Skin (Melanoma module)",
+  "url": "https://training.seer.cancer.gov/melanoma/anatomy/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 695
+ },
+ {
+  "file": "nci_seer_stomach.txt",
+  "title": "NCI SEER Training, Stomach",
+  "url": "https://training.seer.cancer.gov/anatomy/digestive/regions/stomach.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 333
+ },
+ {
+  "file": "nci_seer_urinary.txt",
+  "title": "NCI SEER Training, Introduction to the Urinary System",
+  "url": "https://training.seer.cancer.gov/anatomy/urinary/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 283
+ },
+ {
+  "file": "nci_treatment_types.txt",
+  "title": "NCI, Types of Cancer Treatment",
+  "url": "https://www.cancer.gov/about-cancer/treatment/types",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 307
+ },
+ {
+  "file": "nhgri_lysosome.txt",
+  "title": "NHGRI Talking Glossary, Lysosome",
+  "url": "https://www.genome.gov/genetics-glossary/Lysosome",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 328
+ },
+ {
+  "file": "nhgri_mitochondria.txt",
+  "title": "NHGRI Talking Glossary, Mitochondria",
+  "url": "https://www.genome.gov/genetics-glossary/Mitochondria",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 262
+ },
+ {
+  "file": "nhgri_ribosome.txt",
+  "title": "NHGRI Talking Glossary, Ribosome",
+  "url": "https://www.genome.gov/genetics-glossary/Ribosome",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 195
+ },
+ {
+  "file": "nhlbi_anemia.txt",
+  "title": "NHLBI, What Is Anemia?",
+  "url": "https://www.nhlbi.nih.gov/health/anemia",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 386
+ },
+ {
+  "file": "nhlbi_asthma.txt",
+  "title": "NHLBI, What Is Asthma?",
+  "url": "https://www.nhlbi.nih.gov/health/asthma",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 330
+ },
+ {
+  "file": "nhlbi_chd_risk.txt",
+  "title": "NHLBI, Coronary Heart Disease: Causes and Risk Factors",
+  "url": "https://www.nhlbi.nih.gov/health/coronary-heart-disease/risk-factors",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1918
+ },
+ {
+  "file": "nhlbi_copd.txt",
+  "title": "NHLBI, What Is COPD?",
+  "url": "https://www.nhlbi.nih.gov/health/copd",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 785
+ },
+ {
+  "file": "nhlbi_heart_attack_symptoms.txt",
+  "title": "NHLBI, Heart Attack Symptoms",
+  "url": "https://www.nhlbi.nih.gov/health/heart-attack/symptoms",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 592
+ },
+ {
+  "file": "nhlbi_heart_failure.txt",
+  "title": "NHLBI, What Is Heart Failure?",
+  "url": "https://www.nhlbi.nih.gov/health/heart-failure",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 388
+ },
+ {
+  "file": "nhlbi_high_blood_pressure_symptoms.txt",
+  "title": "NHLBI, High Blood Pressure Symptoms",
+  "url": "https://www.nhlbi.nih.gov/health/high-blood-pressure/symptoms",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 450
+ },
+ {
+  "file": "nhlbi_stroke.txt",
+  "title": "NHLBI, What Is a Stroke?",
+  "url": "https://www.nhlbi.nih.gov/health/stroke",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 390
+ },
+ {
+  "file": "niams_osteoarthritis.txt",
+  "title": "NIAMS, Osteoarthritis",
+  "url": "https://www.niams.nih.gov/health-topics/osteoarthritis",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 804
+ },
+ {
+  "file": "niams_osteoporosis.txt",
+  "title": "NIAMS, Osteoporosis",
+  "url": "https://www.niams.nih.gov/health-topics/osteoporosis",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1238
+ },
+ {
+  "file": "niddk_ckd.txt",
+  "title": "NIDDK, What Is Chronic Kidney Disease in Adults?",
+  "url": "https://www.niddk.nih.gov/health-information/kidney-disease/chronic-kidney-disease-ckd/what-is-chronic-kidney-disease",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1194
+ },
+ {
+  "file": "niddk_diabetes_what_is.txt",
+  "title": "NIDDK, What Is Diabetes?",
+  "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 791
+ },
+ {
+  "file": "niddk_gerd.txt",
+  "title": "NIDDK, Definition and Facts for GER and GERD",
+  "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/acid-reflux-ger-gerd-adults/definition-facts",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 511
+ },
+ {
+  "file": "niddk_hypothyroidism.txt",
+  "title": "NIDDK, Hypothyroidism (Underactive Thyroid)",
+  "url": "https://www.niddk.nih.gov/health-information/endocrine-diseases/hypothyroidism",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1754
+ },
+ {
+  "file": "niddk_uti.txt",
+  "title": "NIDDK, Bladder Infection (UTI) in Adults",
+  "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/bladder-infection-uti-in-adults",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 400
+ },
+ {
+  "file": "nimh_what_is_prevalence.txt",
+  "title": "NIMH, What Is Prevalence?",
+  "url": "https://www.nimh.nih.gov/health/statistics/what-is-prevalence",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 412
+ },
+ {
+  "file": "nhlbi_heart_tests.txt",
+  "title": "NHLBI, Heart Tests (EKG, Holter and event monitors, stress test)",
+  "url": "https://www.nhlbi.nih.gov/health/heart-tests",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 4508
+ },
+ {
+  "file": "medlineplus_cardiac_event_monitors.txt",
+  "title": "MedlinePlus Medical Encyclopedia, Cardiac event monitors",
+  "url": "https://medlineplus.gov/ency/article/007700.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1213
+ },
+ {
+  "file": "pmc1122339_abc_ecg_leads_rate.txt",
+  "title": "Meek S, Morris F. ABC of clinical electrocardiography. Introduction I: leads, rate, rhythm and cardiac axis. BMJ 2002 (PMC1122339)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1122339/",
+  "fetched": "2026-10-28",
+  "licence": "(c) authors (NCBI Bookshelf / PMC); fact-check and paraphrase only, never copied",
+  "words": 1918
+ },
+ {
+  "file": "pmc12781007_ecg_interpretation.txt",
+  "title": "Namjouyan K et al. Precision Medicine for Electrocardiogram Interpretation. Rev Cardiovasc Med 2025 (PMC12781007, CC BY 4.0)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12781007/",
+  "fetched": "2026-10-28",
+  "licence": "(c) authors (NCBI Bookshelf / PMC); fact-check and paraphrase only, never copied",
+  "words": 13285
+ },
+ {
+  "file": "pmc8346990_biosignal_artifacts.txt",
+  "title": "Martinek R et al. Advanced Bioelectrical Signal Processing Methods Part I: Cardiac Signals. Sensors 2021 (PMC8346990, CC BY 4.0)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8346990/",
+  "fetched": "2026-10-28",
+  "licence": "(c) authors (NCBI Bookshelf / PMC); fact-check and paraphrase only, never copied",
+  "words": 20449
+ },
+ {
+  "file": "pmc12929211_ecg_procedure_quality.txt",
+  "title": "Quality Control Circles in Remote ECG Network Management to Standardize ECG Operational Procedures. Risk Manag Healthc Policy 2026 (PMC12929211, CC BY-NC 4.0)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12929211/",
+  "fetched": "2026-10-28",
+  "licence": "(c) authors (NCBI Bookshelf / PMC); fact-check and paraphrase only, never copied",
+  "words": 5332
+ },
+ {
+  "file": "pmc13198073_ecg_artifacts_mimics.txt",
+  "title": "Aboulmaaty M. When the ECG Misleads: Artifacts, Mimics, and the Art of Interpretation. JACC Case Rep 2026 (PMC13198073, CC BY)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13198073/",
+  "fetched": "2026-10-28",
+  "licence": "(c) authors (NCBI Bookshelf / PMC); fact-check and paraphrase only, never copied",
+  "words": 742
+ },
+ {
+  "file": "pmc8245052_prone_supine_ecg.txt",
+  "title": "Prone and Supine 12-Lead ECG Comparisons. JACC Clin Electrophysiol 2021 (PMC8245052)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8245052/",
+  "fetched": "2026-10-28",
+  "licence": "(c) authors (NCBI Bookshelf / PMC); fact-check and paraphrase only, never copied",
+  "words": 6926
+ },
+ {
+  "file": "pmc1123332_abc_pediatric_ecg.txt",
+  "title": "ABC of clinical electrocardiography: Paediatric electrocardiography. BMJ 2002 (PMC1123332)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1123332/",
+  "fetched": "2026-10-28",
+  "licence": "(c) authors (NCBI Bookshelf / PMC); fact-check and paraphrase only, never copied",
+  "words": 2166
+ },
+ {
+  "file": "pmc1122515_abc_atrial_arrhythmias.txt",
+  "title": "ABC of clinical electrocardiography: Atrial arrhythmias. BMJ 2002 (PMC1122515)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1122515/",
+  "fetched": "2026-10-28",
+  "licence": "(c) authors (NCBI Bookshelf / PMC); fact-check and paraphrase only, never copied",
+  "words": 1886
+ },
+ {
+  "file": "who_drawing_blood_2010.txt",
+  "title": "WHO Guidelines on Drawing Blood: Best Practices in Phlebotomy (2010)",
+  "url": "https://iris.who.int/items/5f1beec7-cb76-4699-a226-433c09de6145 (PDF: https://iris.who.int/server/api/core/bitstreams/10682984-b7a0-4e4b-bd32-0cbc7d22136b/content)",
+  "fetched": "2026-10-08",
+  "licence": "(c) WHO 2010, CC BY-NC-SA terms; fact-check only; nothing copied",
+  "words": 36486
+ },
+ {
+  "file": "nci_dictionary_serum.txt",
+  "title": "NCI Dictionary of Cancer Terms: serum (definition via NCI glossary API)",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/serum",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 18
+ },
+ {
+  "file": "nci_dictionary_plasma.txt",
+  "title": "NCI Dictionary of Cancer Terms: plasma (definition via NCI glossary API)",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/plasma",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 22
+ },
+ {
+  "file": "nci_dictionary_hemolysis.txt",
+  "title": "NCI Dictionary of Cancer Terms: hemolysis (definition via NCI glossary API)",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/hemolysis",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 23
+ },
+ {
+  "file": "osha_interp_2002_06_12_tube_holders.txt",
+  "title": "OSHA standard interpretation 2002-06-12, re-use of blood tube holders (1910.1030(d)(2)(vii)(A))",
+  "url": "https://www.osha.gov/laws-regs/standardinterpretations/2002-06-12",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 892
+ },
+ {
+  "file": "medlineplus_cortisol_test.txt",
+  "title": "MedlinePlus (NLM), Cortisol Test",
+  "url": "https://medlineplus.gov/lab-tests/cortisol-test/",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 2354
+ },
+ {
+  "file": "vcu_order_of_draw_rev2_2025.txt",
+  "title": "VCU Health Pathology, Order of Draw Guide rev. 2.2025",
+  "url": "https://pathology.vcu.edu/media/pathology/catalog/PathologyOrderofDrawGuiderev2.2025.pdf",
+  "fetched": "2026-10-08",
+  "licence": "(c) VCU Health; fact-check only; nothing copied | TIER 3 (CCMA CONVENTIONS s4): fact-check only, never cited alone",
+  "words": 401
+ },
+ {
+  "file": "ummc_ethanol_blood.txt",
+  "title": "University of Mississippi Medical Center Lab Services, Ethanol, Blood (no alcohol or volatile disinfectant at the site)",
+  "url": "https://umc.edu/som/Departments%20and%20Offices/SOM%20Departments/Pathology/UMMC%20Lab%20Services/Lab%20Test%20List/Laboratory/Tests/Ethanol--Blood.html",
+  "fetched": "2026-10-10",
+  "licence": "lab test directory; fact check only | TIER 3 (CCMA CONVENTIONS s4): fact-check only, never cited alone",
+  "words": 507
+ },
+ {
+  "file": "ecfr_42cfr493_1241.txt",
+  "title": "42 CFR 493.1241 Standard: Test request (CLIA)",
+  "url": "https://www.ecfr.gov/current/title-42/section-493.1241",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 296
+ },
+ {
+  "file": "ecfr_42cfr493_1242.txt",
+  "title": "42 CFR 493.1242 Standard: Specimen submission, handling, and referral (CLIA)",
+  "url": "https://www.ecfr.gov/current/title-42/section-493.1242",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 141
+ },
+ {
+  "file": "ecfr_42cfr493_1291.txt",
+  "title": "42 CFR 493.1291 Standard: Test report (CLIA)",
+  "url": "https://www.ecfr.gov/current/title-42/section-493.1291",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 724
+ },
+ {
+  "file": "mlabs_test_bilirubin_total.txt",
+  "title": "Michigan Medicine MLabs test directory: Bilirubin, Total",
+  "url": "https://mlabs.umich.edu/tests/bilirubin-total",
+  "fetched": "2026-10-08",
+  "licence": "lab test directory; fact check only | TIER 3 (CCMA CONVENTIONS s4): fact-check only, never cited alone",
+  "words": 259
+ },
+ {
+  "file": "mlabs_test_ammonia.txt",
+  "title": "Michigan Medicine MLabs test directory: Ammonia",
+  "url": "https://mlabs.umich.edu/tests/ammonia",
+  "fetched": "2026-10-08",
+  "licence": "lab test directory; fact check only | TIER 3 (CCMA CONVENTIONS s4): fact-check only, never cited alone",
+  "words": 268
+ },
+ {
+  "file": "joint-commission-2026-hospital-npg.txt",
+  "title": "The Joint Commission, National Performance Goals effective January 2026, Hospital Program (replaces the NPSG chapter)",
+  "url": "https://digitalassets.jointcommission.org/api/public/content/9ca80055182b4274842a5780a94f2c82",
+  "fetched": "2026-10-08",
+  "licence": "(c) The Joint Commission; fact-check only; nothing copied | TIER 2 (CCMA CONVENTIONS s4): attribute to The Joint Commission in print",
+  "words": 15739
+ },
+ {
+  "file": "uiowa_tobramycin_peak_trough.txt",
+  "title": "University of Iowa Health Care Pathology Handbook, Tobramycin drug level (peak/trough timing)",
+  "url": "https://www.healthcare.uiowa.edu/path_handbook/rhandbook/test1843.html",
+  "fetched": "2026-10-08",
+  "licence": "(c) owner; fact-check only, nothing copied | TIER 3 (CCMA CONVENTIONS s4): fact-check only, never cited alone",
+  "words": 289
+ },
+ {
+  "file": "cdc_imz_child_schedule.txt",
+  "title": "CDC, Child and Adolescent Immunization Schedule by Age (July 2, 2025 schedule; current per Mar 16 2026 court stay)",
+  "url": "https://www.cdc.gov/vaccines/hcp/imz-schedules/child-adolescent-age.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 1234
+ },
+ {
+  "file": "cdc_imz_child_notes.txt",
+  "title": "CDC, Child and Adolescent Immunization Schedule Notes",
+  "url": "https://www.cdc.gov/vaccines/hcp/imz-schedules/child-adolescent-notes.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 9220
+ },
+ {
+  "file": "cdc_imz_adult_schedule.txt",
+  "title": "CDC, Adult Immunization Schedule by Age (July 2, 2025 schedule)",
+  "url": "https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-age.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 1064
+ },
+ {
+  "file": "cdc_imz_adult_notes.txt",
+  "title": "CDC, Adult Immunization Schedule Notes",
+  "url": "https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 6164
+ },
+ {
+  "file": "cdc_vsh_toolkit_index.txt",
+  "title": "CDC, Vaccine Storage and Handling Toolkit (overview, updated 7/14/2026)",
+  "url": "https://www.cdc.gov/vaccines/hcp/storage-handling/index.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 1508
+ },
+ {
+  "file": "cdc_vsh_cold_chain.txt",
+  "title": "CDC Vaccine Storage and Handling Toolkit, The Vaccine Cold Chain",
+  "url": "https://www.cdc.gov/vaccines/hcp/storage-handling/cold-chain.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 802
+ },
+ {
+  "file": "cdc_vsh_storage_units.txt",
+  "title": "CDC Vaccine Storage and Handling Toolkit, Vaccine Storage Units",
+  "url": "https://www.cdc.gov/vaccines/hcp/storage-handling/equipment.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 2515
+ },
+ {
+  "file": "cdc_vsh_temp_monitoring.txt",
+  "title": "CDC Vaccine Storage and Handling Toolkit, Temperature Monitoring",
+  "url": "https://www.cdc.gov/vaccines/hcp/storage-handling/temp-monitoring.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 1178
+ },
+ {
+  "file": "cdc_vis_about.txt",
+  "title": "CDC, About Vaccine Information Statements (VISs) -- legal requirement",
+  "url": "https://www.cdc.gov/vaccines/hcp/about-vis/index.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 1068
+ },
+ {
+  "file": "cdc_vis_instructions.txt",
+  "title": "CDC, Instructions for Using VISs",
+  "url": "https://www.cdc.gov/vaccines/hcp/about-vis/instructions.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 869
+ },
+ {
+  "file": "cdc_vis_faq.txt",
+  "title": "CDC, VIS Frequently Asked Questions",
+  "url": "https://www.cdc.gov/vaccines/hcp/about-vis/faq.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 2879
+ },
+ {
+  "file": "cdc_vis_current_list.txt",
+  "title": "CDC, Current Vaccine Information Statements (list)",
+  "url": "https://www.cdc.gov/vaccines/hcp/current-vis/index.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 655
+ },
+ {
+  "file": "cdc_vaccine_admin_before.txt",
+  "title": "CDC, Vaccine Administration: Before Giving Vaccine",
+  "url": "https://www.cdc.gov/vaccines/hcp/administration/before.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 765
+ },
+ {
+  "file": "cdc_vaccine_admin_during.txt",
+  "title": "CDC, Vaccine Administration: During Vaccination (routes, sites, needle length/gauge)",
+  "url": "https://www.cdc.gov/vaccines/hcp/administration/during.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 2472
+ },
+ {
+  "file": "cdc_vaccine_admin_after.txt",
+  "title": "CDC, Vaccine Administration: After Giving Vaccine",
+  "url": "https://www.cdc.gov/vaccines/hcp/administration/after.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 1268
+ },
+ {
+  "file": "cdc_pinkbook_ch6_vaccine_admin.txt",
+  "title": "CDC Pink Book (14th ed.), Chapter 6: Vaccine Administration",
+  "url": "https://www.cdc.gov/pinkbook/hcp/table-of-contents/chapter-6-vaccine-administration.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 8161
+ },
+ {
+  "file": "cdc_tb_skin_test.txt",
+  "title": "CDC, Clinical Testing Guidance for Tuberculosis: Tuberculin Skin Test",
+  "url": "https://www.cdc.gov/tb/hcp/testing-diagnosis/tuberculin-skin-test.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 2664
+ },
+ {
+  "file": "cdc_bmi_adult_categories.txt",
+  "title": "CDC, Adult BMI Categories",
+  "url": "https://www.cdc.gov/bmi/adult-calculator/bmi-categories.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 836
+ },
+ {
+  "file": "cdc_growth_charts_what_to_know.txt",
+  "title": "CDC NCHS, Growth Charts: What to Know (clinical use; WHO <2 y, CDC 2-19 y)",
+  "url": "https://www.cdc.gov/growthcharts/information-for-healthcare-professionals.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 3146
+ },
+ {
+  "file": "cdc_growth_charts_about.txt",
+  "title": "CDC NCHS, Growth Charts - About",
+  "url": "https://www.cdc.gov/growthcharts/background.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 600
+ },
+ {
+  "file": "cdc_ds_definitions.txt",
+  "title": "CDC/HICPAC Guideline for Disinfection and Sterilization (2008, upd.), Introduction, Methods, Definition of Terms",
+  "url": "https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/introduction-methods-definition-of-terms.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 1371
+ },
+ {
+  "file": "cdc_ds_rational_approach_spaulding.txt",
+  "title": "CDC/HICPAC Guideline for Disinfection and Sterilization, A Rational Approach (Spaulding classification)",
+  "url": "https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/rational-approach.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 2169
+ },
+ {
+  "file": "cdc_ds_cleaning.txt",
+  "title": "CDC/HICPAC Guideline for Disinfection and Sterilization, Cleaning",
+  "url": "https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/cleaning.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 1589
+ },
+ {
+  "file": "cdc_ds_methods_table1.txt",
+  "title": "CDC/HICPAC Guideline for Disinfection and Sterilization, Table 1 Methods of sterilization and disinfection",
+  "url": "https://www.cdc.gov/infection-control/hcp/disinfection-and-sterilization/methods.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 2537
+ },
+ {
+  "file": "cdc_niosh_heat_illnesses.txt",
+  "title": "CDC NIOSH, Heat-related Illnesses (signs, symptoms, first aid)",
+  "url": "https://www.cdc.gov/niosh/heat-stress/about/illnesses.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 1099
+ },
+ {
+  "file": "cdc_heat_health_about.txt",
+  "title": "CDC Heat Health, About Heat and Your Health (symptoms of overheating)",
+  "url": "https://www.cdc.gov/heat-health/about/index.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 649
+ },
+ {
+  "file": "cdc_niosh_bloodborne_risk.txt",
+  "title": "CDC NIOSH, Bloodborne Infectious Disease Risk Factors (sharps injuries, prevention)",
+  "url": "https://www.cdc.gov/niosh/healthcare/risk-factors/bloodborne-infectious-diseases.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 1196
+ },
+ {
+  "file": "cdc_flu_vaccine_keyfacts.txt",
+  "title": "CDC, Key Facts About Seasonal Flu Vaccine",
+  "url": "https://www.cdc.gov/flu/vaccines/keyfacts.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 3282
+ },
+ {
+  "file": "fda_medication_guides.txt",
+  "title": "FDA, Patient Labeling Resources (Medication Guides)",
+  "url": "https://www.fda.gov/drugs/fdas-labeling-resources-human-prescription-drugs/patient-labeling-resources#medication-guides",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 1340
+ },
+ {
+  "file": "fda_drug_disposal_overview.txt",
+  "title": "FDA, Disposal of Unused Medicines: What You Should Know",
+  "url": "https://www.fda.gov/drugs/safe-disposal-medicines/disposal-unused-medicines-what-you-should-know",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 956
+ },
+ {
+  "file": "fda_flush_list.txt",
+  "title": "FDA, Drug Disposal: FDA's Flush List for Certain Medicines",
+  "url": "https://www.fda.gov/drugs/disposal-unused-medicines-what-you-should-know/drug-disposal-fdas-flush-list-certain-medicines",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 1017
+ },
+ {
+  "file": "fda_take_back.txt",
+  "title": "FDA, Drug Disposal: Drug Take-Back Options",
+  "url": "https://www.fda.gov/drugs/disposal-unused-medicines-what-you-should-know/drug-disposal-drug-take-back-options",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 768
+ },
+ {
+  "file": "fda_non_flush_trash.txt",
+  "title": "FDA, Drug Disposal: Dispose Non-Flush List Medicine in Trash",
+  "url": "https://www.fda.gov/drugs/disposal-unused-medicines-what-you-should-know/drug-disposal-dispose-non-flush-list-medicine-trash",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 489
+ },
+ {
+  "file": "fda_otc_drug_facts_label.txt",
+  "title": "FDA, The Over-the-Counter Drug Facts Label",
+  "url": "https://www.fda.gov/drugs/understanding-over-counter-medicines/over-counter-drug-facts-label",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 963
+ },
+ {
+  "file": "fda_medication_errors.txt",
+  "title": "FDA, Medication Errors Related to CDER-Regulated Drug Products (incl. name confusion)",
+  "url": "https://www.fda.gov/drugs/drug-safety-and-availability/medication-errors-related-cder-regulated-drug-products",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 1545
+ },
+ {
+  "file": "nih_ods_factsheets_list.txt",
+  "title": "NIH Office of Dietary Supplements, Dietary Supplement Fact Sheets (index)",
+  "url": "https://ods.od.nih.gov/factsheets/list-all/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 1075
+ },
+ {
+  "file": "nih_ods_wyntk_consumer.txt",
+  "title": "NIH ODS, Dietary Supplements: What You Need to Know",
+  "url": "https://ods.od.nih.gov/factsheets/WYNTK-Consumer/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 2060
+ },
+ {
+  "file": "tjc_do_not_use_faq.txt",
+  "title": "The Joint Commission, Standards FAQ: Use of Abbreviations, Acronyms, Symbols and Dose Designations (prohibited 'Do Not Use' list; upd. Apr 21 2026)",
+  "url": "https://www.jointcommission.org/en-us/knowledge-library/support-center/standards-interpretation/standards-faqs/000001229",
+  "fetched": "2026-10-28",
+  "licence": "(c) The Joint Commission; tier-2 professional body, fact-check and paraphrase only, attribute in print",
+  "words": 945
+ },
+ {
+  "file": "cms_qpp_overview.txt",
+  "title": "CMS, Quality Payment Program (MACRA: MIPS & APMs)",
+  "url": "https://www.cms.gov/medicare/quality/value-based-programs/quality-payment-program",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 390
+ },
+ {
+  "file": "hhs_telehealth_getting_started.txt",
+  "title": "HHS Telehealth.HHS.gov, Getting started with telehealth",
+  "url": "https://telehealth.hhs.gov/providers/getting-started",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 982
+ },
+ {
+  "file": "hhs_telehealth_types.txt",
+  "title": "HHS Telehealth.HHS.gov, What are different types of telehealth?",
+  "url": "https://telehealth.hhs.gov/patients/what-are-different-types-telehealth",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 517
+ },
+ {
+  "file": "hhs_telehealth_legal.txt",
+  "title": "HHS Telehealth.HHS.gov, Legal considerations",
+  "url": "https://telehealth.hhs.gov/providers/legal-considerations",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 544
+ },
+ {
+  "file": "hhs_telehealth_hipaa.txt",
+  "title": "HHS Telehealth.HHS.gov, HIPAA Rules for telehealth technology",
+  "url": "https://telehealth.hhs.gov/providers/telehealth-policy/hipaa-for-telehealth-technology",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 329
+ },
+ {
+  "file": "childwelfare_mandatory_reporters_page.txt",
+  "title": "HHS/ACF Child Welfare Information Gateway, Mandatory Reporting of Child Abuse and Neglect (State Statutes Series, current through May 2023) -- landing page",
+  "url": "https://www.childwelfare.gov/resources/mandatory-reporting-child-abuse-and-neglect/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 403
+ },
+ {
+  "file": "dea_drug_scheduling.txt",
+  "title": "DEA, Drug Scheduling (Schedules I-V)",
+  "url": "https://www.dea.gov/drug-information/drug-scheduling",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 1082
+ },
+ {
+  "file": "childwelfare_mandatory_reporters.txt",
+  "title": "Child Welfare Information Gateway (HHS/ACF), Mandatory Reporting of Child Abuse and Neglect, State Statutes Series PDF (current through May 2023)",
+  "url": "https://artifacts.childwelfare.gov/public/documents/mandatory-reporting-abuse-neglect.pdf",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain; Information Gateway asks for credit); paraphrase only",
+  "words": 3312
+ },
+ {
+  "file": "medlineplus_patient_ed_materials.txt",
+  "title": "MedlinePlus, Choosing effective patient education materials",
+  "url": "https://medlineplus.gov/ency/patientinstructions/000455.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 649
+ },
+ {
+  "file": "medlineplus_patient_communicating.txt",
+  "title": "MedlinePlus, Communicating with patients",
+  "url": "https://medlineplus.gov/ency/patientinstructions/000456.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 718
+ },
+ {
+  "file": "medlineplus_health_screen_women_40_64.txt",
+  "title": "MedlinePlus, Health screenings for women ages 40 to 64",
+  "url": "https://medlineplus.gov/ency/article/007467.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 2526
+ },
+ {
+  "file": "medlineplus_health_screen_men_40_64.txt",
+  "title": "MedlinePlus, Health screenings for men ages 40 to 64",
+  "url": "https://medlineplus.gov/ency/article/007465.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 2221
+ },
+ {
+  "file": "medlineplus_health_screen_women_18_39.txt",
+  "title": "MedlinePlus, Health screenings for women ages 18 to 39",
+  "url": "https://medlineplus.gov/ency/article/007462.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 2254
+ },
+ {
+  "file": "medlineplus_teaching_moment.txt",
+  "title": "MedlinePlus, Maximizing your teaching moment",
+  "url": "https://medlineplus.gov/ency/patientinstructions/000460.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 946
+ },
+ {
+  "file": "medlineplus_hospice_care.txt",
+  "title": "MedlinePlus, Hospice care",
+  "url": "https://medlineplus.gov/ency/patientinstructions/000467.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 783
+ },
+ {
+  "file": "medicare_home_health.txt",
+  "title": "Medicare.gov, Home health services coverage",
+  "url": "https://www.medicare.gov/coverage/home-health-services",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 995
+ },
+ {
+  "file": "cms_aco.txt",
+  "title": "CMS, Accountable Care Organizations (ACOs)",
+  "url": "https://www.cms.gov/priorities/innovation/innovation-models/aco",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 995
+ },
+ {
+  "file": "cms_quality_measures.txt",
+  "title": "CMS, Quality Measures",
+  "url": "https://www.cms.gov/medicare/quality/measures",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 191
+ },
+ {
+  "file": "healthcare_gov_referral.txt",
+  "title": "HealthCare.gov Glossary, Referral",
+  "url": "https://www.healthcare.gov/glossary/referral/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 63
+ },
+ {
+  "file": "healthcare_gov_preauthorization.txt",
+  "title": "HealthCare.gov Glossary, Preauthorization",
+  "url": "https://www.healthcare.gov/glossary/preauthorization/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 76
+ },
+ {
+  "file": "acl_eldercare_locator.txt",
+  "title": "ACL, Eldercare Locator",
+  "url": "https://eldercare.acl.gov/home",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 223
+ },
+ {
+  "file": "nia_adult_day_respite.txt",
+  "title": "NIA, What Is Respite Care? (adult day care)",
+  "url": "https://www.nia.nih.gov/health/caregiving/what-respite-care",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 789
+ },
+ {
+  "file": "medlineplus_warfarin_diet.txt",
+  "title": "MedlinePlus, Taking warfarin (diet and vitamin K)",
+  "url": "https://medlineplus.gov/ency/patientinstructions/000292.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 999
+ },
+ {
+  "file": "psnet_care_transitions.txt",
+  "title": "AHRQ PSNet, Readmissions and Adverse Events After Discharge (care transitions)",
+  "url": "https://psnet.ahrq.gov/primer/readmissions-and-adverse-events-after-discharge",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1476
+ },
+ {
+  "file": "psnet_med_reconciliation.txt",
+  "title": "AHRQ PSNet, Medication Reconciliation",
+  "url": "https://psnet.ahrq.gov/primer/medication-reconciliation",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1348
+ },
+ {
+  "file": "medlineplus_telehealth.txt",
+  "title": "MedlinePlus, Telehealth",
+  "url": "https://medlineplus.gov/telehealth.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 812
+ },
+ {
+  "file": "medicare_telehealth.txt",
+  "title": "Medicare.gov, Telehealth coverage",
+  "url": "https://www.medicare.gov/coverage/telehealth",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 406
+ },
+ {
+  "file": "medlineplus_low_salt_diet.txt",
+  "title": "MedlinePlus, Low-salt diet",
+  "url": "https://medlineplus.gov/ency/patientinstructions/000109.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 978
+ },
+ {
+  "file": "psnet_health_literacy.txt",
+  "title": "AHRQ PSNet, Health Literacy primer",
+  "url": "https://psnet.ahrq.gov/primer/health-literacy",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 2795
+ },
+ {
+  "file": "psnet_care_coordination.txt",
+  "title": "AHRQ PSNet, Care coordination / handoffs and signouts",
+  "url": "https://psnet.ahrq.gov/primer/handoffs-and-signouts",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1336
+ },
+ {
+  "file": "medlineplus_food_drug.txt",
+  "title": "MedlinePlus, Medicines (taking medicines safely incl. food)",
+  "url": "https://medlineplus.gov/medicines.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 788
+ },
+ {
+  "file": "medlineplus_health_screen_men_65.txt",
+  "title": "MedlinePlus, Health screenings for men age 65 and older",
+  "url": "https://medlineplus.gov/ency/article/007466.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 2207
+ },
+ {
+  "file": "medlineplus_immunizations.txt",
+  "title": "MedlinePlus, Immunization (health topic)",
+  "url": "https://medlineplus.gov/immunization.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1157
+ },
+ {
+  "file": "medlineplus_stds_prevention.txt",
+  "title": "MedlinePlus, Sexually Transmitted Infections (prevention)",
+  "url": "https://medlineplus.gov/sexuallytransmittedinfections.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1304
+ },
+ {
+  "file": "medlineplus_germs_hygiene.txt",
+  "title": "MedlinePlus, Germs and Hygiene",
+  "url": "https://medlineplus.gov/germsandhygiene.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 804
+ },
+ {
+  "file": "medlineplus_adherence.txt",
+  "title": "MedlinePlus, Taking medicines - what to ask your doctor / managing",
+  "url": "https://medlineplus.gov/ency/patientinstructions/000883.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 927
+ },
+ {
+  "file": "nia_aging_in_place.txt",
+  "title": "NIA, Aging in Place: Growing Older at Home (community services, transportation, meals)",
+  "url": "https://www.nia.nih.gov/health/aging-place/aging-place-growing-older-home",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1598
+ },
+ {
+  "file": "ecfr_45cfr164_522.txt",
+  "title": "45 CFR 164.522, Rights to request privacy protection (restrictions; confidential communications)",
+  "url": "https://www.ecfr.gov/current/title-45/section-164.522",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 766
+ },
+ {
+  "file": "ecfr_45cfr164_514.txt",
+  "title": "45 CFR 164.514, Other requirements (de-identification, minimum necessary, verification)",
+  "url": "https://www.ecfr.gov/current/title-45/section-164.514",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 3057
+ },
+ {
+  "file": "ahrq_psnet_handoffs.txt",
+  "title": "AHRQ PSNet Primer, Handoffs and Signouts",
+  "url": "https://psnet.ahrq.gov/primer/handoffs-and-signouts",
+  "fetched": "2026-10-28",
+  "licence": "US government work (AHRQ PSNet); paraphrase only, never copied",
+  "words": 1336
+ },
+ {
+  "file": "ahrq_psnet_root_cause_analysis.txt",
+  "title": "AHRQ PSNet Primer, Root Cause Analysis",
+  "url": "https://psnet.ahrq.gov/primer/root-cause-analysis",
+  "fetched": "2026-10-28",
+  "licence": "US government work (AHRQ PSNet); paraphrase only, never copied",
+  "words": 1463
+ },
+ {
+  "file": "ahrq_psnet_culture_of_safety.txt",
+  "title": "AHRQ PSNet Primer, Culture of Safety",
+  "url": "https://psnet.ahrq.gov/primer/culture-safety",
+  "fetched": "2026-10-28",
+  "licence": "US government work (AHRQ PSNet); paraphrase only, never copied",
+  "words": 1372
+ },
+ {
+  "file": "cdc_pinkbook_ch6_vaccine_administration.txt",
+  "title": "CDC, Epidemiology and Prevention of Vaccine-Preventable Diseases (Pink Book), Chapter 6: Vaccine Administration (page dated Apr. 8, 2024)",
+  "url": "https://www.cdc.gov/pinkbook/hcp/table-of-contents/chapter-6-vaccine-administration.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 7977,
+  "note": "cdc.gov refuses scripted fetches (403); page text saved from a browser session (accordions expanded). Used by F2, F3."
+ },
+ {
+  "file": "cdc_mantoux_tst_poster.txt",
+  "title": "CDC/DTBE, Mantoux Tuberculin Skin Test poster (CDC Stacks 22018)",
+  "url": "https://stacks.cdc.gov/view/cdc/22018/cdc_22018_DS1.pdf",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 821,
+  "note": "PDF fetched inside a browser session (scripted fetch 403), text by pdftotext. Intradermal angle for F2; also covers high-risk row 14 (read at 48-72 h)."
+ },
+ {
+  "file": "statpearls_electrocardiogram.txt",
+  "title": "Sattar Y, Chhabra L. Electrocardiogram. StatPearls (NCBI Bookshelf NBK549803)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK549803/",
+  "fetched": "2026-10-28",
+  "licence": "(c) authors (NCBI Bookshelf / PMC); fact-check and paraphrase only, never copied",
+  "words": 7557,
+  "note": "NCBI serves a reCAPTCHA to scripted fetches; text saved from a browser session. Used by F8, F9."
+ },
+ {
+  "file": "openrn_advanced_skills_ch7_ecg.txt",
+  "title": "Open RN, Nursing Advanced Skills, Chapter 7 Interpret Basic ECG (NCBI Bookshelf NBK594493, CC BY 4.0)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK594493/",
+  "fetched": "2026-10-28",
+  "licence": "(c) Chippewa Valley Technical College, CC BY 4.0 (NCBI Bookshelf); fact-check and paraphrase only, never copied",
+  "words": 14841,
+  "note": "Text saved from a browser session. Cross-check for F8 (12-lead chest positions) and F9 (interval ranges)."
+ },
+ {
+  "file": "hhs_faq_records_retention.txt",
+  "title": "HHS HIPAA FAQ 580, Does the Privacy Rule require covered entities to keep medical records for any period?",
+  "url": "https://www.hhs.gov/hipaa/for-professionals/faq/580/does-hipaa-require-covered-entities-to-keep-medical-records-for-any-period/index.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 97
+ },
+ {
+  "file": "hhs_faq_phi_disposal.txt",
+  "title": "HHS HIPAA FAQ 575, Disposal of protected health information",
+  "url": "https://www.hhs.gov/hipaa/for-professionals/faq/575/what-does-hipaa-require-of-covered-entities-when-they-dispose-information/index.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 621
+ },
+ {
+  "file": "hhs_breach_notification_rule.txt",
+  "title": "HHS, HIPAA Breach Notification Rule (45 CFR 164.400-414) overview",
+  "url": "https://www.hhs.gov/hipaa/for-professionals/breach-notification/index.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 752
+ },
+ {
+  "file": "hhs_hitech_enforcement_ifr.txt",
+  "title": "HHS, HITECH Act Enforcement Interim Final Rule",
+  "url": "https://www.hhs.gov/hipaa/for-professionals/special-topics/hitech-act-enforcement-interim-final-rule/index.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 268
+ },
+ {
+  "file": "hhs_belmont_report.txt",
+  "title": "HHS OHRP, The Belmont Report (1979), Parts B and C.1 excerpt",
+  "url": "https://www.hhs.gov/ohrp/regulations-and-policy/belmont-report/read-the-belmont-report/index.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 491
+ },
+ {
+  "file": "cms_aca_patients_bill_of_rights.txt",
+  "title": "CMS CCIIO, Patient's Bill of Rights (Affordable Care Act, 2010)",
+  "url": "https://www.cms.gov/cciio/programs-and-initiatives/health-insurance-market-reforms/patients-bill-of-rights",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 143
+ },
+ {
+  "file": "childwelfare_mandatory_reporting.txt",
+  "title": "Child Welfare Information Gateway (HHS Children's Bureau), Mandatory Reporting of Child Abuse and Neglect, State Statutes current through May 2023",
+  "url": "https://artifacts.childwelfare.gov/public/documents/mandatory-reporting-abuse-neglect.pdf",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 3312
+ },
+ {
+  "file": "childwelfare_recognizing_signs.txt",
+  "title": "Child Welfare Information Gateway (HHS Children's Bureau), What Is Child Abuse and Neglect? Recognizing the Signs and Symptoms (2019)",
+  "url": "https://artifacts.childwelfare.gov/public/documents/what-is-child-abuse-neglect-recognizing-signs-symptoms.pdf",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 3714
+ },
+ {
+  "file": "nia_elder_abuse.txt",
+  "title": "National Institute on Aging, Elder Abuse",
+  "url": "https://www.nia.nih.gov/health/elder-abuse/elder-abuse",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1437
+ },
+ {
+  "file": "nia_advance_directives.txt",
+  "title": "National Institute on Aging, Advance Care Planning: Advance Directives for Health Care",
+  "url": "https://www.nia.nih.gov/health/advance-care-planning/advance-care-planning-advance-directives-health-care",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 2357
+ },
+ {
+  "file": "ecfr_42cfr489_102.txt",
+  "title": "42 CFR 489.102, Requirements for providers (advance directives, Patient Self-Determination Act)",
+  "url": "https://www.ecfr.gov/current/title-42/section-489.102",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 986
+ },
+ {
+  "file": "pmc2628513_medical_malpractice.txt",
+  "title": "Bal BS, An Introduction to Medical Malpractice in the United States, Clin Orthop Relat Res 2009 (PMC2628513)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2628513/",
+  "fetched": "2026-10-28",
+  "licence": "(c) authors (NCBI Bookshelf / PMC); fact-check and paraphrase only, never copied",
+  "words": 7745
+ },
+ {
+  "file": "nia_choosing_proxy.txt",
+  "title": "National Institute on Aging, Choosing a Health Care Proxy",
+  "url": "https://www.nia.nih.gov/health/advance-care-planning/choosing-health-care-proxy",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1159
+ },
+ {
+  "file": "pmc4925362_informed_consent.txt",
+  "title": "Krishnan NR, Informed Consent, Med J Armed Forces India (PMC4925362)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4925362/",
+  "fetched": "2026-10-28",
+  "licence": "(c) authors (NCBI Bookshelf / PMC); fact-check and paraphrase only, never copied",
+  "words": 2234
+ },
+ {
+  "file": "tjc_faq_abbreviations_do_not_use.txt",
+  "title": "The Joint Commission, Standards FAQ \"Managing Health Information: Use of Abbreviations, Acronyms, Symbols and Dose Designations\" (prohibited \"Do Not Use\" list; last updated Apr 21, 2026) + \"Do Not Use List/Prohibited Abbreviations\" page",
+  "url": "https://www.jointcommission.org/en-us/knowledge-library/support-center/standards-interpretation/standards-faqs/000001229",
+  "fetched": "2026-10-28",
+  "licence": "(c) Joint Commission; tier 2, attribute in print; paraphrase only",
+  "words": 689
+ },
+ {
+  "file": "medicare_hospice_care.txt",
+  "title": "Medicare.gov, Hospice care (coverage, eligibility)",
+  "url": "https://www.medicare.gov/coverage/hospice-care",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 1229
+ },
+ {
+  "file": "nccih_complementary_integrative.txt",
+  "title": "NIH NCCIH, Complementary, Alternative, or Integrative Health: What's In a Name?",
+  "url": "https://www.nccih.nih.gov/health/complementary-alternative-or-integrative-health-whats-in-a-name",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 1814
+ },
+ {
+  "file": "cms_value_based_programs.txt",
+  "title": "CMS, What are the value-based programs?",
+  "url": "https://www.cms.gov/medicare/quality/value-based-programs",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 223
+ },
+ {
+  "file": "healthcaregov_glossary_care_terms.txt",
+  "title": "HealthCare.gov Glossary: fee for service, accountable care organization, primary care, specialist, hospital outpatient care, inpatient care, hospice services, home health care",
+  "url": "https://www.healthcare.gov/glossary/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 267
+ },
+ {
+  "file": "medlineplus_types_of_providers.txt",
+  "title": "MedlinePlus Medical Encyclopedia, Types of health care providers",
+  "url": "https://medlineplus.gov/ency/article/001933.htm",
+  "fetched": "2026-10-28",
+  "licence": "NLM/A.D.A.M. licensed content; paraphrase only",
+  "words": 801
+ },
+ {
+  "file": "medlineplus_md_profession.txt",
+  "title": "MedlinePlus Medical Encyclopedia, Doctor of medicine profession (MD)",
+  "url": "https://medlineplus.gov/ency/article/001936.htm",
+  "fetched": "2026-10-28",
+  "licence": "NLM/A.D.A.M. licensed content; paraphrase only",
+  "words": 1722
+ },
+ {
+  "file": "medlineplus_nurse_practitioner.txt",
+  "title": "MedlinePlus Medical Encyclopedia, Nurse practitioner (NP)",
+  "url": "https://medlineplus.gov/ency/article/001934.htm",
+  "fetched": "2026-10-28",
+  "licence": "NLM/A.D.A.M. licensed content; paraphrase only",
+  "words": 541
+ },
+ {
+  "file": "medlineplus_medwords_tutorial.txt",
+  "title": "MedlinePlus, Understanding Medical Words Tutorial (PDF, NLM)",
+  "url": "https://medlineplus.gov/medwords/Tutorial_Understanding_Medical_Words.pdf",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 3378
+ },
+ {
+  "file": "bls_ooh_medical_assistants.txt",
+  "title": "BLS Occupational Outlook Handbook, Medical Assistants (PARTIAL WebFetch extract; curl refused 403)",
+  "url": "https://www.bls.gov/ooh/healthcare/medical-assistants.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 197
+ },
+ {
+  "file": "pmc3420852_prohibited_abbreviations.txt",
+  "title": "Horon K et al., Prohibited Abbreviations: Seeking to Educate, Not Enforce. Can J Hosp Pharm 2012;65(4):294-299 (PMC3420852)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3420852/",
+  "fetched": "2026-10-28",
+  "licence": "third-party article on PMC; fact-check/cross-check only; paraphrase only",
+  "words": 3606
+ },
+ {
+  "file": "pmc4252178_prohibited_abbreviations_emr.txt",
+  "title": "Ploessl C et al., Prohibited Abbreviations in Electronic Medical Records. Hosp Pharm 2014;49(9):790-791 (PMC4252178)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4252178/",
+  "fetched": "2026-10-28",
+  "licence": "third-party article on PMC; cross-check only; paraphrase only",
+  "words": 624
+ },
+ {
+  "file": "ismp_error_prone_abbreviations_page.txt",
+  "title": "ISMP, List of Error-Prone Abbreviations, Symbols, and Dose Designations (landing page; PDF not cached)",
+  "url": "https://www.ismp.org/recommendations/error-prone-abbreviations-list",
+  "fetched": "2026-10-28",
+  "licence": "(c) ISMP/ECRI; tier 2, attribute in print; paraphrase only",
+  "words": 213
+ },
+ {
+  "file": "nci_glossary_pharmacology.txt",
+  "title": "NCI Dictionary of Cancer Terms, pharmacology and drug-class definitions (glossary API)",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1315
+ },
+ {
+  "file": "psnet_med_admin_errors.txt",
+  "title": "AHRQ PSNet Primer, Medication Administration Errors",
+  "url": "https://psnet.ahrq.gov/primer/medication-administration-errors",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 2847
+ },
+ {
+  "file": "medlineplus_grief.txt",
+  "title": "MedlinePlus Medical Encyclopedia, Grief",
+  "url": "https://medlineplus.gov/ency/article/001530.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 752
+ },
+ {
+  "file": "medlineplus_vitamins.txt",
+  "title": "MedlinePlus Medical Encyclopedia, Vitamins",
+  "url": "https://medlineplus.gov/ency/article/002399.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1723
+ },
+ {
+  "file": "nimh_ptsd_pub.txt",
+  "title": "NIMH, Post-Traumatic Stress Disorder (publication)",
+  "url": "https://www.nimh.nih.gov/health/publications/post-traumatic-stress-disorder-ptsd",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 2052
+ },
+ {
+  "file": "nimh_adhd_pub.txt",
+  "title": "NIMH, ADHD in Children and Teens: What You Need to Know",
+  "url": "https://www.nimh.nih.gov/health/publications/attention-deficit-hyperactivity-disorder-in-children-and-teens-what-you-need-to-know",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 2691
+ },
+ {
+  "file": "nimh_gad_pub.txt",
+  "title": "NIMH, Generalized Anxiety Disorder: When Worry Gets Out of Control",
+  "url": "https://www.nimh.nih.gov/health/publications/generalized-anxiety-disorder-gad",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1912
+ },
+ {
+  "file": "nimh_depression_pub.txt",
+  "title": "NIMH, Depression (publication)",
+  "url": "https://www.nimh.nih.gov/health/publications/depression",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 2559
+ },
+ {
+  "file": "nimh_bipolar.txt",
+  "title": "NIMH, Bipolar Disorder (health topic)",
+  "url": "https://www.nimh.nih.gov/health/topics/bipolar-disorder",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 623
+ },
+ {
+  "file": "nimh_eating_disorders_pub.txt",
+  "title": "NIMH, Eating Disorders: About More Than Food",
+  "url": "https://www.nimh.nih.gov/health/publications/eating-disorders",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1408
+ },
+ {
+  "file": "niddk_diabetes_diet.txt",
+  "title": "NIDDK, Diabetes Diet, Eating, and Physical Activity",
+  "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/diet-eating-physical-activity",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 3031
+ },
+ {
+  "file": "niddk_ckd_eating.txt",
+  "title": "NIDDK, Eating Right for Chronic Kidney Disease",
+  "url": "https://www.niddk.nih.gov/health-information/kidney-disease/chronic-kidney-disease-ckd/eating-nutrition",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 2934
+ },
+ {
+  "file": "odphp_sdoh.txt",
+  "title": "ODPHP Healthy People 2030, Social Determinants of Health",
+  "url": "https://odphp.health.gov/healthypeople/priority-areas/social-determinants-health",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 483
+ },
+ {
+  "file": "ecfr_21cfr101_9.txt",
+  "title": "eCFR 21 CFR 101.9, Nutrition labeling of food",
+  "url": "https://www.ecfr.gov/current/title-21/section-101.9",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 19957
+ },
+ {
+  "file": "ecfr_21cfr1301_75.txt",
+  "title": "eCFR 21 CFR 1301.75, Physical security controls for practitioners",
+  "url": "https://www.ecfr.gov/current/title-21/section-1301.75",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 220
+ },
+ {
+  "file": "nist_metric_to_us.txt",
+  "title": "NIST Office of Weights and Measures, Approximate Conversions from Metric to U.S. Customary Measures",
+  "url": "https://www.nist.gov/pml/owm/approximate-conversions-metric-us-customary-measures",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 564
+ },
+ {
+  "file": "nist_us_to_metric.txt",
+  "title": "NIST Office of Weights and Measures, Approximate Conversions from U.S. Customary Measures to Metric",
+  "url": "https://www.nist.gov/pml/owm/approximate-conversions-us-customary-measures-metric",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 584
+ },
+ {
+  "file": "nist_metric_prefixes.txt",
+  "title": "NIST Office of Weights and Measures, Metric (SI) Prefixes",
+  "url": "https://www.nist.gov/pml/owm/metric-si-prefixes",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1238
+ },
+ {
+  "file": "dailymed_about.txt",
+  "title": "NLM DailyMed, About DailyMed",
+  "url": "https://dailymed.nlm.nih.gov/dailymed/about-dailymed.cfm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 319
+ },
+ {
+  "file": "fda_nutrition_facts_label.txt",
+  "title": "FDA, How to Understand and Use the Nutrition Facts Label (WebFetch excerpts)",
+  "url": "https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 253
+ },
+ {
+  "file": "medlineplus_adolescent_dev.txt",
+  "title": "MedlinePlus Medical Encyclopedia, Adolescent development",
+  "url": "https://medlineplus.gov/ency/article/002003.htm",
+  "fetched": "2026-10-29",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1704
+ },
+ {
+  "file": "medlineplus_school_age_dev.txt",
+  "title": "MedlinePlus Medical Encyclopedia, School-age children development",
+  "url": "https://medlineplus.gov/ency/article/002017.htm",
+  "fetched": "2026-10-29",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1253
+ },
+ {
+  "file": "medlineplus_toddler_dev.txt",
+  "title": "MedlinePlus Medical Encyclopedia, Developmental milestones record - 18 months",
+  "url": "https://medlineplus.gov/ency/article/002011.htm",
+  "fetched": "2026-10-29",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 493
+ },
+ {
+  "file": "medlineplus_pulse_oximetry_test.txt",
+  "title": "MedlinePlus Lab Tests, Pulse Oximetry",
+  "url": "https://medlineplus.gov/lab-tests/pulse-oximetry/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1198
+ },
+ {
+  "file": "medlineplus_measuring_blood_pressure.txt",
+  "title": "MedlinePlus Lab Tests, Measuring Blood Pressure",
+  "url": "https://medlineplus.gov/lab-tests/measuring-blood-pressure/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 2471
+ },
+ {
+  "file": "medlineplus_temperature_measurement.txt",
+  "title": "MedlinePlus Medical Encyclopedia, Temperature measurement",
+  "url": "https://medlineplus.gov/ency/article/003400.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 919
+ },
+ {
+  "file": "medlineplus_aging_vital_signs.txt",
+  "title": "MedlinePlus Medical Encyclopedia, Aging changes in vital signs",
+  "url": "https://medlineplus.gov/ency/article/004019.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 646
+ },
+ {
+  "file": "medlineplus_hypoventilation.txt",
+  "title": "MedlinePlus Medical Encyclopedia, Hypoventilation",
+  "url": "https://medlineplus.gov/ency/article/002377.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 130
+ },
+ {
+  "file": "medlineplus_head_circumference.txt",
+  "title": "MedlinePlus Medical Encyclopedia, Head circumference",
+  "url": "https://medlineplus.gov/ency/article/002379.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 321
+ },
+ {
+  "file": "medlineplus_vital_signs_ency.txt",
+  "title": "MedlinePlus Medical Encyclopedia, Vital signs (normal adult ranges)",
+  "url": "https://medlineplus.gov/ency/article/002341.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 221
+ },
+ {
+  "file": "medlineplus_breathing_difficulty.txt",
+  "title": "MedlinePlus Medical Encyclopedia, Breathing difficulty",
+  "url": "https://medlineplus.gov/ency/article/003075.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 912
+ },
+ {
+  "file": "medlineplus_apnea.txt",
+  "title": "MedlinePlus Medical Encyclopedia, Breathing - slowed or stopped (apnea)",
+  "url": "https://medlineplus.gov/ency/article/003069.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 738
+ },
+ {
+  "file": "medlineplus_depression_screening.txt",
+  "title": "MedlinePlus Lab Tests, Depression Screening",
+  "url": "https://medlineplus.gov/lab-tests/depression-screening/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1872
+ },
+ {
+  "file": "medlineplus_mental_status_tests.txt",
+  "title": "MedlinePlus Medical Encyclopedia, Mental status testing",
+  "url": "https://medlineplus.gov/ency/article/003326.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 800
+ },
+ {
+  "file": "nhlbi_low_blood_pressure.txt",
+  "title": "NHLBI, Low Blood Pressure",
+  "url": "https://www.nhlbi.nih.gov/health/low-blood-pressure",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 741
+ },
+ {
+  "file": "nhlbi_assessing_weight_risk.txt",
+  "title": "NHLBI, Assessing Your Weight and Health Risk (waist circumference)",
+  "url": "https://www.nhlbi.nih.gov/health/educational/lose_wt/risk.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 476
+ },
+ {
+  "file": "ninds_glossary_neurological_terms.txt",
+  "title": "NINDS, Glossary of Neurological Terms (served at the orthostatic-hypotension URL)",
+  "url": "https://www.ninds.nih.gov/health-information/disorders/orthostatic-hypotension",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 2095
+ },
+ {
+  "file": "ahrq_tobacco_5as.txt",
+  "title": "AHRQ, Five Major Steps to Intervention (The 5 A's)",
+  "url": "https://www.ahrq.gov/prevention/guidelines/tobacco/5steps.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 205
+ },
+ {
+  "file": "owh_menstrual_cycle.txt",
+  "title": "HHS Office on Women's Health, Your Menstrual Cycle",
+  "url": "https://womenshealth.gov/menstrual-cycle/your-menstrual-cycle",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 2439
+ },
+ {
+  "file": "nia_falls_prevention.txt",
+  "title": "NIA, Falls and Fractures in Older Adults: Causes and Prevention",
+  "url": "https://www.nia.nih.gov/health/falls-and-falls-prevention/falls-and-fractures-older-adults-causes-and-prevention",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1625
+ },
+ {
+  "file": "nci_pain_pdq_hp.txt",
+  "title": "NCI, Cancer Pain (PDQ) Health Professional Version",
+  "url": "https://www.cancer.gov/about-cancer/treatment/side-effects/pain/pain-hp-pdq",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 30596
+ },
+ {
+  "file": "pmc5278896_bp_measurement_inaccuracy.txt",
+  "title": "Kallioinen N et al. Sources of inaccuracy in the measurement of adult patients' resting blood pressure in clinical settings: a systematic review. J Hypertens 2017 (PMC5278896)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5278896/",
+  "fetched": "2026-10-29",
+  "licence": "(c) authors (NCBI Bookshelf / PMC); fact-check and paraphrase only, never copied",
+  "words": 24559
+ },
+ {
+  "file": "pmc10983645_bp_measurement_history.txt",
+  "title": "Noh et al. History and evolution of blood pressure measurement. Clin Hypertens 2024 (PMC10983645)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10983645/",
+  "fetched": "2026-10-29",
+  "licence": "(c) authors (NCBI Bookshelf / PMC); fact-check and paraphrase only, never copied",
+  "words": 11742
+ },
+ {
+  "file": "pmc3087253_palpatory_bp.txt",
+  "title": "Sahu D, Bhaskaran M. Palpatory method of measuring diastolic blood pressure. J Anaesthesiol Clin Pharmacol 2010 (PMC3087253)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3087253/",
+  "fetched": "2026-10-29",
+  "licence": "(c) authors (NCBI Bookshelf / PMC); fact-check and paraphrase only, never copied",
+  "words": 1984
+ },
+ {
+  "file": "medlineplus_laceration_sutures_staples.txt",
+  "title": "MedlinePlus Medical Encyclopedia, Laceration - sutures or staples - at home",
+  "url": "https://medlineplus.gov/ency/patientinstructions/000498.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 787
+ },
+ {
+  "file": "medlineplus_cuts_puncture_wounds.txt",
+  "title": "MedlinePlus Medical Encyclopedia, Cuts and puncture wounds",
+  "url": "https://medlineplus.gov/ency/article/000043.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 817
+ },
+ {
+  "file": "medlineplus_how_wounds_heal.txt",
+  "title": "MedlinePlus Medical Encyclopedia, How wounds heal",
+  "url": "https://medlineplus.gov/ency/patientinstructions/000741.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1083
+ },
+ {
+  "file": "medlineplus_surgical_wound_infection.txt",
+  "title": "MedlinePlus Medical Encyclopedia, Surgical wound infection - treatment",
+  "url": "https://medlineplus.gov/ency/article/007645.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 978
+ },
+ {
+  "file": "medlineplus_burns.txt",
+  "title": "MedlinePlus Medical Encyclopedia, Burns",
+  "url": "https://medlineplus.gov/ency/article/000030.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1667
+ },
+ {
+  "file": "medlineplus_sprains.txt",
+  "title": "MedlinePlus Medical Encyclopedia, Sprains",
+  "url": "https://medlineplus.gov/ency/article/000041.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 566
+ },
+ {
+  "file": "medlineplus_scrape.txt",
+  "title": "MedlinePlus Medical Encyclopedia, Scrape",
+  "url": "https://medlineplus.gov/ency/article/007212.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 316
+ },
+ {
+  "file": "medlineplus_broken_bone.txt",
+  "title": "MedlinePlus Medical Encyclopedia, Broken bone",
+  "url": "https://medlineplus.gov/ency/article/000001.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1137
+ },
+ {
+  "file": "medlineplus_ear_wax.txt",
+  "title": "MedlinePlus Medical Encyclopedia, Ear wax",
+  "url": "https://medlineplus.gov/ency/article/000979.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 822
+ },
+ {
+  "file": "medlineplus_ear_examination.txt",
+  "title": "MedlinePlus Medical Encyclopedia, Ear examination",
+  "url": "https://medlineplus.gov/ency/article/003340.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 740
+ },
+ {
+  "file": "medlineplus_eye_emergencies.txt",
+  "title": "MedlinePlus Medical Encyclopedia, Eye emergencies",
+  "url": "https://medlineplus.gov/ency/article/000054.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1610
+ },
+ {
+  "file": "medlineplus_colposcopy.txt",
+  "title": "MedlinePlus Medical Tests, Colposcopy",
+  "url": "https://medlineplus.gov/lab-tests/colposcopy/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1583
+ },
+ {
+  "file": "medlineplus_pap_test.txt",
+  "title": "MedlinePlus Medical Encyclopedia, Pap test",
+  "url": "https://medlineplus.gov/ency/article/003911.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1111
+ },
+ {
+  "file": "medlineplus_cryotherapy_skin.txt",
+  "title": "MedlinePlus Medical Encyclopedia, Cryotherapy for the skin",
+  "url": "https://medlineplus.gov/ency/article/007506.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 439
+ },
+ {
+  "file": "medlineplus_epidermoid_cyst.txt",
+  "title": "MedlinePlus Medical Encyclopedia, Epidermoid cyst",
+  "url": "https://medlineplus.gov/ency/article/000842.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 585
+ },
+ {
+  "file": "medlineplus_skin_lesion_removal.txt",
+  "title": "MedlinePlus Medical Encyclopedia, Skin lesion removal",
+  "url": "https://medlineplus.gov/ency/article/007673.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1213
+ },
+ {
+  "file": "medlineplus_skin_lesion_removal_aftercare.txt",
+  "title": "MedlinePlus Medical Encyclopedia, Skin lesion removal - aftercare",
+  "url": "https://medlineplus.gov/ency/patientinstructions/000918.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 948
+ },
+ {
+  "file": "medlineplus_physical_examination.txt",
+  "title": "MedlinePlus Medical Encyclopedia, Physical examination",
+  "url": "https://medlineplus.gov/ency/article/002274.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 139
+ },
+ {
+  "file": "medlineplus_sigmoidoscopy.txt",
+  "title": "MedlinePlus Medical Encyclopedia, Sigmoidoscopy",
+  "url": "https://medlineplus.gov/ency/article/003885.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 902
+ },
+ {
+  "file": "medlineplus_neurological_exam.txt",
+  "title": "MedlinePlus Medical Tests, Neurological Exam",
+  "url": "https://medlineplus.gov/lab-tests/neurological-exam/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1842
+ },
+ {
+  "file": "medlineplus_standard_eye_exam.txt",
+  "title": "MedlinePlus Medical Encyclopedia, Standard eye exam",
+  "url": "https://medlineplus.gov/ency/article/003434.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1097
+ },
+ {
+  "file": "openrn_skills_4_3_aseptic_technique.txt",
+  "title": "Open RN, Nursing Skills 2e, 4.3 Aseptic Technique",
+  "url": "https://wtcs.pressbooks.pub/nursingskills/chapter/4-3-asceptic-technique/",
+  "fetched": "2026-10-28",
+  "licence": "(c) Chippewa Valley Technical College / WisTech Open, CC BY 4.0; third-party, procedure detail only, cross-checked; paraphrase, never copied",
+  "words": 1166
+ },
+ {
+  "file": "openrn_skills_4_4_sterile_fields.txt",
+  "title": "Open RN, Nursing Skills 2e, 4.4 Sterile Fields",
+  "url": "https://wtcs.pressbooks.pub/nursingskills/chapter/4-4-sterile-fields/",
+  "fetched": "2026-10-28",
+  "licence": "(c) Chippewa Valley Technical College / WisTech Open, CC BY 4.0; third-party, procedure detail only, cross-checked; paraphrase, never copied",
+  "words": 946
+ },
+ {
+  "file": "openrn_skills_20_2_wound_concepts.txt",
+  "title": "Open RN, Nursing Skills 2e, 20.2 Basic Concepts Related to Wounds",
+  "url": "https://wtcs.pressbooks.pub/nursingskills/chapter/20-2-basic-concepts-related-to-wounds/",
+  "fetched": "2026-10-28",
+  "licence": "(c) Chippewa Valley Technical College / WisTech Open, CC BY 4.0; third-party, procedure detail only, cross-checked; paraphrase, never copied",
+  "words": 4549
+ },
+ {
+  "file": "openrn_skills_20_3_assessing_wounds.txt",
+  "title": "Open RN, Nursing Skills 2e, 20.3 Assessing Wounds",
+  "url": "https://wtcs.pressbooks.pub/nursingskills/chapter/20-3-assessing-wounds/",
+  "fetched": "2026-10-28",
+  "licence": "(c) Chippewa Valley Technical College / WisTech Open, CC BY 4.0; third-party, procedure detail only, cross-checked; paraphrase, never copied",
+  "words": 1400
+ },
+ {
+  "file": "openrn_skills_20_10_suture_removal.txt",
+  "title": "Open RN, Nursing Skills 2e, 20.10 Checklist for Intermittent Suture Removal",
+  "url": "https://wtcs.pressbooks.pub/nursingskills/chapter/20-10-checklist-for-intermittent-suture-removal/",
+  "fetched": "2026-10-28",
+  "licence": "(c) Chippewa Valley Technical College / WisTech Open, CC BY 4.0; third-party, procedure detail only, cross-checked; paraphrase, never copied",
+  "words": 1040
+ },
+ {
+  "file": "openrn_skills_20_11_staple_removal.txt",
+  "title": "Open RN, Nursing Skills 2e, 20.11 Checklist for Staple Removal",
+  "url": "https://wtcs.pressbooks.pub/nursingskills/chapter/20-11-checklist-for-staple-removal/",
+  "fetched": "2026-10-28",
+  "licence": "(c) Chippewa Valley Technical College / WisTech Open, CC BY 4.0; third-party, procedure detail only, cross-checked; paraphrase, never copied",
+  "words": 906
+ },
+ {
+  "file": "openrn_fund_13_2_mobility.txt",
+  "title": "Open RN, Nursing Fundamentals 2e, 13.2 Mobility Basic Concepts (positions, gait belts)",
+  "url": "https://wtcs.pressbooks.pub/nursingfundamentals/chapter/13-2-basic-concepts/",
+  "fetched": "2026-10-28",
+  "licence": "(c) Chippewa Valley Technical College / WisTech Open, CC BY 4.0; third-party, procedure detail only, cross-checked; paraphrase, never copied",
+  "words": 8614
+ },
+ {
+  "file": "openrn_skills_15_2_med_admin.txt",
+  "title": "Open RN Nursing Skills 2e, 15.2 Basic Concepts of Administering Medications (rights of medication administration, oral/sublingual/buccal, controlled-substance counts)",
+  "url": "https://wtcs.pressbooks.pub/nursingskills/chapter/15-2-basic-concepts-of-administering-medications/",
+  "fetched": "2026-10-28",
+  "licence": "(c) WisTech Open (Open RN Nursing Skills 2e), CC BY 4.0; third-party: fact-check and paraphrase only, never copied; clears procedure detail only with a second-source cross-check",
+  "words": 8420,
+  "note": "fetched by curl (scripted fetch allowed) for Ch7; text extracted from HTML"
+ },
+ {
+  "file": "openrn_skills_16_2_other_routes.txt",
+  "title": "Open RN Nursing Skills 2e, 16.2 Basic Concepts (transdermal, eye, ear, nasal, inhaled routes)",
+  "url": "https://wtcs.pressbooks.pub/nursingskills/chapter/16-2-basic-concepts/",
+  "fetched": "2026-10-28",
+  "licence": "(c) WisTech Open (Open RN Nursing Skills 2e), CC BY 4.0; third-party: fact-check and paraphrase only, never copied; clears procedure detail only with a second-source cross-check",
+  "words": 3286,
+  "note": "fetched by curl (scripted fetch allowed) for Ch7; text extracted from HTML"
+ },
+ {
+  "file": "openrn_skills_18_2_parenteral_basics.txt",
+  "title": "Open RN Nursing Skills 2e, 18.2 Basic Concepts (syringes, needles, gauge, Table 18.2 injection summary, vials and ampules)",
+  "url": "https://wtcs.pressbooks.pub/nursingskills/chapter/18-2-basic-concepts/",
+  "fetched": "2026-10-28",
+  "licence": "(c) WisTech Open (Open RN Nursing Skills 2e), CC BY 4.0; third-party: fact-check and paraphrase only, never copied; clears procedure detail only with a second-source cross-check",
+  "words": 2038,
+  "note": "fetched by curl (scripted fetch allowed) for Ch7; text extracted from HTML"
+ },
+ {
+  "file": "openrn_skills_18_4_intradermal.txt",
+  "title": "Open RN Nursing Skills 2e, 18.4 Administering Intradermal Medications",
+  "url": "https://wtcs.pressbooks.pub/nursingskills/chapter/18-4-administering-intradermal-medication/",
+  "fetched": "2026-10-28",
+  "licence": "(c) WisTech Open (Open RN Nursing Skills 2e), CC BY 4.0; third-party: fact-check and paraphrase only, never copied; clears procedure detail only with a second-source cross-check",
+  "words": 888,
+  "note": "fetched by curl (scripted fetch allowed) for Ch7; text extracted from HTML"
+ },
+ {
+  "file": "openrn_skills_18_5_subcutaneous.txt",
+  "title": "Open RN Nursing Skills 2e, 18.5 Administering Subcutaneous Medications (incl. insulin syringes, U-100)",
+  "url": "https://wtcs.pressbooks.pub/nursingskills/chapter/18-5-administering-subcutaneous-medication/",
+  "fetched": "2026-10-28",
+  "licence": "(c) WisTech Open (Open RN Nursing Skills 2e), CC BY 4.0; third-party: fact-check and paraphrase only, never copied; clears procedure detail only with a second-source cross-check",
+  "words": 3623,
+  "note": "fetched by curl (scripted fetch allowed) for Ch7; text extracted from HTML"
+ },
+ {
+  "file": "openrn_skills_18_6_intramuscular.txt",
+  "title": "Open RN Nursing Skills 2e, 18.6 Administering Intramuscular Medications (sites, Z-track, dorsogluteal avoided)",
+  "url": "https://wtcs.pressbooks.pub/nursingskills/chapter/18-6-administering-intramuscular-medications/",
+  "fetched": "2026-10-28",
+  "licence": "(c) WisTech Open (Open RN Nursing Skills 2e), CC BY 4.0; third-party: fact-check and paraphrase only, never copied; clears procedure detail only with a second-source cross-check",
+  "words": 1995,
+  "note": "fetched by curl (scripted fetch allowed) for Ch7; text extracted from HTML"
+ },
+ {
+  "file": "medlineplus_ear_drops.txt",
+  "title": "MedlinePlus Drug Information, How to Use Ear Drops",
+  "url": "https://medlineplus.gov/druginfo/meds/a601169.html",
+  "fetched": "2026-10-28",
+  "licence": "MedlinePlus drug-information page (AHFS content, (c) ASHP); paraphrase only, never copied",
+  "words": 255,
+  "note": "fetched by curl (scripted fetch allowed) for Ch7; text extracted from HTML"
+ },
+ {
+  "file": "medlineplus_eye_drops.txt",
+  "title": "MedlinePlus Drug Information, How to Use Eyedrops",
+  "url": "https://medlineplus.gov/druginfo/meds/a601171.html",
+  "fetched": "2026-10-28",
+  "licence": "MedlinePlus drug-information page (AHFS content, (c) ASHP); paraphrase only, never copied",
+  "words": 267,
+  "note": "fetched by curl (scripted fetch allowed) for Ch7; text extracted from HTML"
+ },
+ {
+  "file": "medlineplus_inhaler_no_spacer.txt",
+  "title": "MedlinePlus Medical Encyclopedia, How to use an inhaler - no spacer",
+  "url": "https://medlineplus.gov/ency/patientinstructions/000041.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 656,
+  "note": "fetched by curl (scripted fetch allowed) for Ch7; text extracted from HTML"
+ },
+ {
+  "file": "ecfr_21cfr1304_04.txt",
+  "title": "21 CFR 1304.04, Maintenance of records and inventories (eCFR)",
+  "url": "https://www.ecfr.gov/current/title-21/section-1304.04",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1340,
+  "note": "fetched by curl (scripted fetch allowed) for Ch7; text extracted from HTML"
+ },
+ {
+  "file": "openrn_skills_5_4_equivalencies.txt",
+  "title": "Open RN Nursing Skills 2e, 5.4 Equivalencies (household and metric)",
+  "url": "https://wtcs.pressbooks.pub/nursingskills/chapter/5-4-equivalencies/",
+  "fetched": "2026-10-28",
+  "licence": "(c) WisTech Open (Open RN Nursing Skills 2e), CC BY 4.0; third-party: fact-check and paraphrase only, never copied; clears procedure detail only with a second-source cross-check",
+  "words": 827,
+  "note": "fetched by curl for Ch7; text extracted from HTML"
+ },
+ {
+  "file": "openrn_skills_5_8_tablet_dosage.txt",
+  "title": "Open RN Nursing Skills 2e, 5.8 Tablet Dosage",
+  "url": "https://wtcs.pressbooks.pub/nursingskills/chapter/5-8-tablet-dosage/",
+  "fetched": "2026-10-28",
+  "licence": "(c) WisTech Open (Open RN Nursing Skills 2e), CC BY 4.0; third-party: fact-check and paraphrase only, never copied; clears procedure detail only with a second-source cross-check",
+  "words": 478,
+  "note": "fetched by curl for Ch7; text extracted from HTML"
+ },
+ {
+  "file": "openrn_skills_5_9_liquid_dosage.txt",
+  "title": "Open RN Nursing Skills 2e, 5.9 Liquid Concentrations",
+  "url": "https://wtcs.pressbooks.pub/nursingskills/chapter/5-9-liquid-concentrations/",
+  "fetched": "2026-10-28",
+  "licence": "(c) WisTech Open (Open RN Nursing Skills 2e), CC BY 4.0; third-party: fact-check and paraphrase only, never copied; clears procedure detail only with a second-source cross-check",
+  "words": 484,
+  "note": "fetched by curl for Ch7; text extracted from HTML"
+ },
+ {
+  "file": "ecfr_21cfr1306_05.txt",
+  "title": "21 CFR 1306.05, Manner of issuance of prescriptions (required content; agent may prepare for signature)",
+  "url": "https://www.ecfr.gov/current/title-21/section-1306.05",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 450
+ },
+ {
+  "file": "ecfr_21cfr1306_11.txt",
+  "title": "21 CFR 1306.11, Requirement of prescription, Schedule II (written/electronic; fax rules; emergency oral)",
+  "url": "https://www.ecfr.gov/current/title-21/section-1306.11",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 913
+ },
+ {
+  "file": "ecfr_21cfr1306_21.txt",
+  "title": "21 CFR 1306.21, Requirement of prescription, Schedules III-V (paper, fax, electronic, oral)",
+  "url": "https://www.ecfr.gov/current/title-21/section-1306.21",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 298
+ },
+ {
+  "file": "medlineplus_cpr_adult.txt",
+  "title": "MedlinePlus Medical Encyclopedia, CPR - adult and child after onset of puberty (cites 2025 AHA guidelines)",
+  "url": "https://medlineplus.gov/ency/article/000013.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1888
+ },
+ {
+  "file": "healthit_clinical_decision_support.txt",
+  "title": "ASTP/ONC HealthIT.gov, Clinical Decision Support (alerts, reminders, order sets)",
+  "url": "https://www.healthit.gov/topic/safety/clinical-decision-support",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 689
+ },
+ {
+  "file": "medicare_dme_coverage.txt",
+  "title": "Medicare.gov, Durable medical equipment (DME) coverage",
+  "url": "https://www.medicare.gov/coverage/durable-medical-equipment-dme-coverage",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 666
+ },
+ {
+  "file": "healthit_understanding_certified_health_it.txt",
+  "title": "ONC, Understanding Certified Health IT (2015 Edition criteria: CPOE, interaction checks, problem/medication/allergy lists, e-prescribing)",
+  "url": "https://healthit.gov/wp-content/uploads/2017/07/understanding-certified-health-it-2.pdf",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 17319
+ },
+ {
+  "file": "cms_1997_documentation_guidelines.txt",
+  "title": "CMS, 1997 Documentation Guidelines for E/M Services (general principles of medical record documentation)",
+  "url": "https://www.cms.gov/Outreach-and-Education/Medicare-Learning-Network-MLN/MLNEdWebGuide/Downloads/97docguidelines.pdf",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 9446
+ },
+ {
+  "file": "medlineplus_cellulitis.txt",
+  "title": "MedlinePlus Medical Encyclopedia, Cellulitis",
+  "url": "https://medlineplus.gov/ency/article/000855.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 864
+ },
+ {
+  "file": "medlineplus_sterile_technique.txt",
+  "title": "MedlinePlus Medical Encyclopedia, Sterile technique",
+  "url": "https://medlineplus.gov/ency/patientinstructions/000119.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 786
+ },
+ {
+  "file": "akron_childrens_performing_venipuncture.txt",
+  "title": "Akron Children's Hospital laboratory, Performing a Venipuncture",
+  "url": "https://akronchildrens.org/lab_test_specimen_procedures/PERFORMING_A_VENIPUNCTURE.html",
+  "fetched": "2026-10-08",
+  "licence": "(c) Akron Children's Hospital; fact-check only | TIER 3 (CCMA CONVENTIONS s4): fact-check only, never cited alone",
+  "words": 1924
+ },
+ {
+  "file": "henry_ford_venipuncture_policy.txt",
+  "title": "Henry Ford Health Lab User's Guide, Venipuncture and Arterial Puncture Policy (PRC-PALM-SPC-5.51)",
+  "url": "https://lug.hfhs.org/veni.htm",
+  "fetched": "2026-10-08",
+  "licence": "(c) Henry Ford Health; fact-check only | TIER 3 (CCMA CONVENTIONS s4): fact-check only, never cited alone",
+  "words": 1268
+ },
+ {
+  "file": "medicare_wellness_visit.txt",
+  "title": "Medicare.gov, Yearly wellness visits (Annual Wellness Visit)",
+  "url": "https://www.medicare.gov/coverage/yearly-wellness-visits",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 672
+ },
+ {
+  "file": "healthcaregov_glossary_co_payment.txt",
+  "title": "HealthCare.gov Glossary, Copayment",
+  "url": "https://www.healthcare.gov/glossary/co-payment/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 272
+ },
+ {
+  "file": "healthcaregov_glossary_co_insurance.txt",
+  "title": "HealthCare.gov Glossary, Coinsurance",
+  "url": "https://www.healthcare.gov/glossary/co-insurance/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 405
+ },
+ {
+  "file": "healthcaregov_glossary_deductible.txt",
+  "title": "HealthCare.gov Glossary, Deductible",
+  "url": "https://www.healthcare.gov/glossary/deductible/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 229
+ },
+ {
+  "file": "healthcaregov_glossary_premium.txt",
+  "title": "HealthCare.gov Glossary, Premium",
+  "url": "https://www.healthcare.gov/glossary/premium/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 216
+ },
+ {
+  "file": "healthcaregov_glossary_out_of_pocket_maximum_limit.txt",
+  "title": "HealthCare.gov Glossary, Out-of-pocket maximum/limit",
+  "url": "https://www.healthcare.gov/glossary/out-of-pocket-maximum-limit/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 216
+ },
+ {
+  "file": "healthcaregov_glossary_allowed_amount.txt",
+  "title": "HealthCare.gov Glossary, Allowed amount",
+  "url": "https://www.healthcare.gov/glossary/allowed-amount/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 106
+ },
+ {
+  "file": "healthcaregov_glossary_balance_billing.txt",
+  "title": "HealthCare.gov Glossary, Balance billing",
+  "url": "https://www.healthcare.gov/glossary/balance-billing/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 55
+ },
+ {
+  "file": "healthcaregov_glossary_formulary.txt",
+  "title": "HealthCare.gov Glossary, Formulary",
+  "url": "https://www.healthcare.gov/glossary/formulary/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 28
+ },
+ {
+  "file": "healthcaregov_glossary_medically_necessary.txt",
+  "title": "HealthCare.gov Glossary, Medically necessary",
+  "url": "https://www.healthcare.gov/glossary/medically-necessary/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 30
+ },
+ {
+  "file": "healthcaregov_glossary_preauthorization.txt",
+  "title": "HealthCare.gov Glossary, Preauthorization",
+  "url": "https://www.healthcare.gov/glossary/preauthorization/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 76
+ },
+ {
+  "file": "healthcaregov_glossary_referral.txt",
+  "title": "HealthCare.gov Glossary, Referral",
+  "url": "https://www.healthcare.gov/glossary/referral/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 63
+ },
+ {
+  "file": "healthcaregov_glossary_health_maintenance_organization_hmo.txt",
+  "title": "HealthCare.gov Glossary, Health Maintenance Organization (HMO)",
+  "url": "https://www.healthcare.gov/glossary/health-maintenance-organization-hmo/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 76
+ },
+ {
+  "file": "healthcaregov_glossary_preferred_provider_organization_ppo.txt",
+  "title": "HealthCare.gov Glossary, Preferred Provider Organization (PPO)",
+  "url": "https://www.healthcare.gov/glossary/preferred-provider-organization-ppo/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 68
+ },
+ {
+  "file": "healthcaregov_glossary_coordination_of_benefits.txt",
+  "title": "HealthCare.gov Glossary, Coordination of benefits",
+  "url": "https://www.healthcare.gov/glossary/coordination-of-benefits/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 29
+ },
+ {
+  "file": "healthcaregov_glossary_claim.txt",
+  "title": "HealthCare.gov Glossary, Claim",
+  "url": "https://www.healthcare.gov/glossary/claim/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 30
+ },
+ {
+  "file": "healthcaregov_glossary_appeal.txt",
+  "title": "HealthCare.gov Glossary, Appeal",
+  "url": "https://www.healthcare.gov/glossary/appeal/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 107
+ },
+ {
+  "file": "ecfr_42cfr424_44.txt",
+  "title": "42 CFR 424.44, Time limits for filing claims (Medicare)",
+  "url": "https://www.ecfr.gov/current/title-42/section-424.44",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1171
+ },
+ {
+  "file": "ecfr_42cfr405_942.txt",
+  "title": "42 CFR 405.942, Time frame for filing a request for a redetermination",
+  "url": "https://www.ecfr.gov/current/title-42/section-405.942",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 525
+ },
+ {
+  "file": "ecfr_42cfr51c_303.txt",
+  "title": "42 CFR 51c.303, Project elements (health center schedule of fees and discounts)",
+  "url": "https://www.ecfr.gov/current/title-42/section-51c.303",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1503
+ },
+ {
+  "file": "ecfr_45cfr164_530.txt",
+  "title": "45 CFR 164.530, HIPAA administrative requirements (safeguards)",
+  "url": "https://www.ecfr.gov/current/title-45/section-164.530",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1883
+ },
+ {
+  "file": "ecfr_42cfr414_1380.txt",
+  "title": "42 CFR 414.1380, Scoring (MIPS performance categories)",
+  "url": "https://www.ecfr.gov/current/title-42/section-414.1380",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 11300
+ },
+ {
+  "file": "cms_cob_overview.txt",
+  "title": "CMS, Coordination of Benefits & Recovery Overview (Medicare Secondary Payer)",
+  "url": "https://www.cms.gov/medicare/coordination-benefits-recovery/overview",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 463
+ },
+ {
+  "file": "cms_macra_overview.txt",
+  "title": "CMS, MACRA: What's MACRA? (Quality Payment Program)",
+  "url": "https://www.cms.gov/medicare/quality/value-based-programs/chip-reauthorization-act",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 379
+ },
+ {
+  "file": "cms_promoting_interoperability.txt",
+  "title": "CMS, Medicare Promoting Interoperability Program",
+  "url": "https://www.cms.gov/medicare/regulations-guidance/promoting-interoperability-programs",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 443
+ },
+ {
+  "file": "cms_icd10cm_guidelines_fy2027.txt",
+  "title": "CMS/NCHS, ICD-10-CM Official Guidelines for Coding and Reporting FY 2027 (PDF)",
+  "url": "https://www.cms.gov/files/document/fy-2027-icd-10-cm-coding-guidelines.pdf",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 44808
+ },
+ {
+  "file": "cms_cms1500_claim_form.txt",
+  "title": "CMS, Professional Paper Claim Form (CMS-1500) and electronic claim standards",
+  "url": "https://www.cms.gov/medicare/billing/electronicbillingeditrans/16_1500",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 580
+ },
+ {
+  "file": "umich_mlabs_order_of_draw.txt",
+  "title": "Michigan Medicine Laboratories — order of draw (tier 3, fact-check only)",
+  "url": "https://mlabs.umich.edu/media/179",
+  "fetched": "2026-10-08",
+  "licence": "fact-check only; never cited",
+  "words": 736
+ }
+]

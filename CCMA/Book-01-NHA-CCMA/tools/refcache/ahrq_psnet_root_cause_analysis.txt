@@ -1,0 +1,302 @@
+https://psnet.ahrq.gov/primer/root-cause-analysis	fetched 2026-10-28
+Root Cause Analysis
+
+Citation Text:
+
+Root Cause Analysis. PSNet [internet]. Rockville (MD): Agency for Healthcare Research and Quality, US Department of Health and Human Services. 2019.
+
+Copy Citation
+
+Format:
+
+Google Scholar
+BibTeX
+EndNote X3 XML
+EndNote 7 XML
+Endnote tagged
+PubMedId
+RIS
+
+Download Citation
+
+Save
+
+Save to your library
+
+Print
+
+Download PDF
+
+Share
+
+Facebook
+
+Twitter
+
+Linkedin
+
+Copy URL
+
+Cite
+
+Citation
+
+Citation Text:
+
+Root Cause Analysis. PSNet [internet]. Rockville (MD): Agency for Healthcare Research and Quality, US Department of Health and Human Services. 2019.
+
+Copy Citation
+
+Format:
+
+Google Scholar
+BibTeX
+EndNote X3 XML
+EndNote 7 XML
+Endnote tagged
+PubMedId
+RIS
+
+Download Citation
+
+UC Davis PSNet Editorial Team | June 15, 2024
+
+PSNet primers are regularly reviewed and updated by the UC Davis PSNet Editorial Team to ensure that they reflect current research and practice in the patient safety field. Last reviewed in 2024.
+
+Background
+Root cause analysis (RCA) is a structured method used to analyze serious adverse events. Initially developed to analyze industrial accidents, RCA is now
+widely deployed
+as an error analysis tool in health care. A central tenet of RCA is to identify underlying problems that increase the likelihood of errors while avoiding the trap of focusing on mistakes by individuals. RCA thus uses the
+systems approach
+to identify both
+active errors
+(errors occurring at the interface between humans and a complex system) and
+latent errors
+(the hidden problems within health care systems that contribute to adverse events). It is one of the most widely used retrospective methods for
+detecting safety hazards
+.
+RCAs should generally follow a prespecified
+protocol
+that begins with data collection and reconstruction of the event in question through record review and participant interviews. A multidisciplinary team should then
+analyze
+the sequence of events leading to the error, with the goals of identifying how the event occurred (through identification of active errors) and why the event occurred (through systematic identification and analysis of latent errors) (Table). The ultimate goal of RCA, of course, is to prevent future harm by eliminating the latent errors that so often underlie adverse events.
+Table. Factors That May Lead to Latent Errors
+Type of Factor
+Example
+Institutional/regulatory
+A patient on anticoagulants
+received an intramuscular pneumococcal vaccination
+, resulting in a hematoma and prolonged hospitalization. The hospital was under regulatory pressure to improve its pneumococcal vaccination rates.
+
+Organizational/ management
+A nurse
+detected a medication error
+, but the physician discouraged her from reporting it.
+
+Work environment
+An
+anesthesia
+care provider, who had only slept 3 of the previous 32 hours on-call, performed L3-4 combined spinal epidural analgesia for labor and delivery. A later audit revealed that this patient had been given intrathecal morphine 1 mg instead of 5 micrograms sufentanil.
+
+Team environment
+A nurse
+repeatedly
+notified the surgeon of a patient’s post-operative continued bleeding and hypotension, but the surgeon was dismissive of her concerns. The patient ultimately died of hypovolemic shock.
+
+Staffing
+An ICU nurse, already caring for two other patients, mistakenly administered
+dialysis liquid
+rather than polyethylene glycol solution through a feeding tube. The patient died the next day.
+
+Task-related
+A patient requires emergency surgery which delays his dialysis treatment due to a
+misplaced
+guidewire. Point-of-care ultrasound, a dedicated CVC team, and re-certification of providers may have prevented this complication.
+
+Patient characteristics
+An adolescent patient “
+guessed
+” her weight which was then used to calculate her insulin drip rate. When she was later weighed, her actual weight was 30kg higher than her guessed weight, which meant her insulin drip rate was too low for at least 24 hours.
+
+As an example, a classic
+paper
+described a patient who underwent a cardiac procedure intended for another, similarly named patient. A traditional analysis might have focused on assigning individual blame, perhaps to the nurse who sent the patient for the procedure despite the lack of a consent form. However, the subsequent RCA revealed 17 distinct errors ranging from organizational factors (the cardiology department used a homegrown, error-prone scheduling system that identified patients by name rather than by medical record number) to work environment factors (a neurosurgery resident who suspected the mistake did not challenge the cardiologists because the procedure was at a technically delicate juncture). This led the hospital to implement a series of systematic changes to reduce the likelihood of a similar error in the future.
+RCA is a widely used term, but many find it misleading. As illustrated by the
+Swiss cheese model
+, multiple errors and system flaws often must intersect for a critical incident to reach the patient. Labeling one or even several of these factors as "causes" may place undue emphasis on specific "holes in the cheese" and obscure the overall relationships between different layers and other aspects of system design. Accordingly, some have suggested replacing the term "root cause analysis" with "systems analysis."
+Effectiveness of Root Cause Analysis
+Root cause analysis is one of the most widely used approaches to improving patient safety, but its effectiveness has been called into question.
+Studies
+have shown that RCAs often fail to result in the implementation of sustainable systems-level solutions. A
+2017 commentary
+identified eight common reasons for ineffectiveness of the RCA process, including overreliance on weak solutions (such as educational interventions and enforcing existing policies), failure to aggregate data across institutions, and failure to incorporate principles of human factors engineering and safety science into error analysis and improvement efforts. The
+National Patient Safety Foundation
+has proposed renaming the process root cause analysis and action (RCA2)—emphasizing that a well-done RCA should yield robust corrective actions and risk reduction. As detailed in a 2016
+Annual Perspective
+, safety experts agree that effective error analysis requires the active involvement of organizational leadership, training of specialized teams with expertise in safety science, focusing on stronger systems-level solutions, and measuring implementation and impact on outcomes. Given the considerable time investment required to perform a formal RCA, more abbreviated incident analysis
+techniques
+may be appropriate in some cases.
+Current Context
+The Joint Commission has mandated use of RCA to analyze sentinel events (such as wrong-site surgery) since 1997.
+The Department of Veterans Affairs (VA) has developed a robust
+root cause analysis
+system as part of its National Center for Patient Safety’s patient safety improvement initiative. A
+2013
+study demonstrated that VA facilities that performed more RCA had lower rates of adverse events than those that performed fewer than four.
+
+This project was funded under contract number 75Q80119C00004 from the Agency for Healthcare Research and Quality (AHRQ), U.S. Department of Health and Human Services. The authors are solely responsible for this report’s contents, findings, and conclusions, which do not necessarily represent the views of AHRQ. Readers should not interpret any statement in this report as an official position of AHRQ or of the U.S. Department of Health and Human Services. None of the authors has any affiliation or financial involvement that conflicts with the material presented in this report.
+View AHRQ Disclaimers
+
+Save
+
+Save to your library
+
+Print
+
+Download PDF
+
+Share
+
+Facebook
+
+Twitter
+
+Linkedin
+
+Copy URL
+
+Cite
+
+Citation
+
+Citation Text:
+
+Root Cause Analysis. PSNet [internet]. Rockville (MD): Agency for Healthcare Research and Quality, US Department of Health and Human Services. 2019.
+
+Copy Citation
+
+Format:
+
+Google Scholar
+BibTeX
+EndNote X3 XML
+EndNote 7 XML
+Endnote tagged
+PubMedId
+RIS
+
+Download Citation
+
+Sections
+
+Background
+
+Current Context
+
+Related Patient Safety Primers
+
+Strategies and Approaches for Investigating Patient Safety Events
+March 30, 2022
+
+Detection of Safety Hazards
+September 15, 2024
+
+Systems Approach
+September 15, 2024
+
+Editor's Picks
+
+Root cause analysis of cases involving diagnosis.
+September 18, 2024
+
+Putting the "action" in RCA(2): an analysis of intervention strength after adverse events.
+June 5, 2024
+
+What are the experiences of team members involved in root cause analysis? A qualitative study.
+December 20, 2023
+
+Implementing root cause analysis and action: integrating human factors to create strong interventions and reduce risk of patient harm.
+July 20, 2022
+
+View More
+
+Related WebM&M
+
+Root Cause Analysis Gone Wrong
+May 1, 2018
+
+Getting to the Root of the Matter
+June 1, 2005
+
+Perspectives on Safety
+
+Rethinking Root Cause Analysis
+January 1, 2016
+
+Related Resources
+
+Patient Safety Primers
+
+Systems Approach
+
+September 15, 2024
+
+Patient Safety Primers
+
+Long-term Care and Patient Safety
+
+April 10, 2024
+
+Patient Safety Primers
+
+Inpatient Transitions of Care: Challenges and Safety Practices
+
+March 27, 2024
+
+Patient Safety Primers
+
+National Patient Safety Goals
+
+March 27, 2024
+
+Patient Safety Primers
+
+Retained Surgical Items: Definition and Epidemiology.
+
+January 4, 2024
+
+Patient Safety Primers
+
+Digital Health Literacy
+
+October 31, 2023
+
+Patient Safety Primers
+
+Personal Health Literacy
+
+August 30, 2023
+
+Patient Safety Primers
+
+Strategies and Approaches for Investigating Patient Safety Events
+
+March 30, 2022
+
+Patient Safety Primers
+
+COVID-19 and Dentistry: Challenges and Opportunities for Providing Safe Care
+
+February 23, 2022
+
+Patient Safety Primers
+
+Deprescribing as a Patient Safety Strategy
+
+October 27, 2021
+
+View More
+
+See More About The Topic
+
+Root Cause Analysis

@@ -1,0 +1,464 @@
+{
+ "style": "E. Editorial split: white over deep navy, maroon bar, spaced serif title (user reference)",
+ "dims_in": [
+  17.99,
+  11.25,
+  0.7387
+ ],
+ "dims_ok": true,
+ "zone_violations": [],
+ "spine_ends_in": [
+  0.777,
+  0.77
+ ],
+ "fold_maxdev_from_spine_row": [
+  0,
+  0
+ ],
+ "barcode_text_hits": [],
+ "barcode_area_range": 0,
+ "contrast": [
+  [
+   "front title:1",
+   15.86
+  ],
+  [
+   "front title:2",
+   15.86
+  ],
+  [
+   "front title:2",
+   15.86
+  ],
+  [
+   "front subtitle:1",
+   13.91
+  ],
+  [
+   "front subtitle:1",
+   13.91
+  ],
+  [
+   "front subtitle:2",
+   9.93
+  ],
+  [
+   "front subtitle:2",
+   9.93
+  ],
+  [
+   "front author",
+   13.91
+  ],
+  [
+   "front badge:number",
+   13.91
+  ],
+  [
+   "front badge:practice",
+   9.93
+  ],
+  [
+   "front badge:questions",
+   9.93
+  ],
+  [
+   "eBook title:1",
+   15.86
+  ],
+  [
+   "eBook title:2",
+   15.86
+  ],
+  [
+   "eBook title:2",
+   15.86
+  ],
+  [
+   "eBook subtitle:1",
+   13.91
+  ],
+  [
+   "eBook subtitle:1",
+   13.91
+  ],
+  [
+   "eBook subtitle:2",
+   9.93
+  ],
+  [
+   "eBook subtitle:2",
+   9.93
+  ],
+  [
+   "eBook author",
+   13.91
+  ],
+  [
+   "eBook badge:number",
+   13.91
+  ],
+  [
+   "eBook badge:practice",
+   9.93
+  ],
+  [
+   "eBook badge:questions",
+   9.93
+  ],
+  [
+   "back kicker",
+   9.33
+  ],
+  [
+   "back head",
+   15.86
+  ],
+  [
+   "back head",
+   9.33
+  ],
+  [
+   "back body",
+   9.82
+  ],
+  [
+   "back body",
+   9.82
+  ],
+  [
+   "back body",
+   9.82
+  ],
+  [
+   "back body",
+   9.82
+  ],
+  [
+   "back inside",
+   13.91
+  ],
+  [
+   "back bullet",
+   9.93
+  ],
+  [
+   "back bullet",
+   9.93
+  ],
+  [
+   "back bullet",
+   9.93
+  ],
+  [
+   "back bullet",
+   9.93
+  ],
+  [
+   "back bullet",
+   9.93
+  ],
+  [
+   "back bullet",
+   9.93
+  ],
+  [
+   "back bullet",
+   9.93
+  ],
+  [
+   "back outline",
+   13.91
+  ],
+  [
+   "back author",
+   13.91
+  ],
+  [
+   "back disclaimer",
+   8.44
+  ],
+  [
+   "back disclaimer",
+   8.44
+  ],
+  [
+   "back disclaimer",
+   8.44
+  ],
+  [
+   "back disclaimer",
+   8.44
+  ],
+  [
+   "back disclaimer",
+   8.44
+  ],
+  [
+   "spine title vs sp_top",
+   13.91
+  ],
+  [
+   "spine title vs sp_bot",
+   13.91
+  ],
+  [
+   "spine author vs sp_top",
+   9.93
+  ],
+  [
+   "spine author vs sp_bot",
+   9.93
+  ]
+ ],
+ "min_contrast": 8.44,
+ "min_contrast_at": "back disclaimer",
+ "trademark_verbatim": true,
+ "sibling_palette_px": {
+  "hesi_royal": 0,
+  "hesi_gold": 0,
+  "psi_gold": 0,
+  "teas_teal": 0,
+  "teas_orange": 0,
+  "phleb_crimson": 0,
+  "phleb_crimson_dk": 0
+ },
+ "sibling_px_inside_licensed_art": {
+  "hesi_royal": 0,
+  "hesi_gold": 0,
+  "psi_gold": 0,
+  "teas_teal": 0,
+  "teas_orange": 0,
+  "phleb_crimson": 0,
+  "phleb_crimson_dk": 0
+ },
+ "spine_ends_in_pixels": [
+  0.78,
+  0.77
+ ],
+ "front_wrap": {
+  "concept": "E. Editorial split: white over deep navy, maroon bar, spaced serif title (user reference)",
+  "canvas_px": [
+   2588,
+   3376
+  ],
+  "trim_px": [
+   2550,
+   3300
+  ],
+  "bleed_px": 38,
+  "min_contrast": 9.93,
+  "min_contrast_at": "subtitle:2",
+  "safe_zone_violations": [],
+  "sibling_palette_px_design": {
+   "hesi_royal": 0,
+   "hesi_gold": 0,
+   "psi_gold": 0,
+   "teas_teal": 0,
+   "teas_orange": 0,
+   "phleb_crimson": 0,
+   "phleb_crimson_dk": 0
+  },
+  "sibling_palette_px_in_photo": {
+   "hesi_royal": 0,
+   "hesi_gold": 0,
+   "psi_gold": 0,
+   "teas_teal": 0,
+   "teas_orange": 0,
+   "phleb_crimson": 0,
+   "phleb_crimson_dk": 0
+  },
+  "spelling_unknown": [],
+  "placeholder_hits": [],
+  "banned_claim_hits": [],
+  "missing_text": [],
+  "px_height_at_150w": {
+   "title:1": 23.8,
+   "title:2": 11.5,
+   "subtitle": 3.6,
+   "author": 2.9,
+   "badge:number": 6.9,
+   "badge:practice": 2.2,
+   "badge:questions": 2.6
+  },
+  "thumb_read_ok": true,
+  "sibling_guard_nudged_px": {
+   "design": 0,
+   "type_antialias": null
+  },
+  "contrast": [
+   [
+    "title:1",
+    15.86
+   ],
+   [
+    "title:2",
+    15.86
+   ],
+   [
+    "title:2",
+    15.86
+   ],
+   [
+    "subtitle:1",
+    13.91
+   ],
+   [
+    "subtitle:1",
+    13.91
+   ],
+   [
+    "subtitle:2",
+    9.93
+   ],
+   [
+    "subtitle:2",
+    9.93
+   ],
+   [
+    "author",
+    13.91
+   ],
+   [
+    "badge:number",
+    13.91
+   ],
+   [
+    "badge:practice",
+    9.93
+   ],
+   [
+    "badge:questions",
+    9.93
+   ]
+  ],
+  "AUDIT": "ALL PASS"
+ },
+ "front_ebook": {
+  "concept": "E. Editorial split: white over deep navy, maroon bar, spaced serif title (user reference)",
+  "canvas_px": [
+   1600,
+   2560
+  ],
+  "trim_px": [
+   1600,
+   2560
+  ],
+  "bleed_px": 0,
+  "min_contrast": 9.93,
+  "min_contrast_at": "subtitle:2",
+  "safe_zone_violations": [],
+  "sibling_palette_px_design": {
+   "hesi_royal": 0,
+   "hesi_gold": 0,
+   "psi_gold": 0,
+   "teas_teal": 0,
+   "teas_orange": 0,
+   "phleb_crimson": 0,
+   "phleb_crimson_dk": 0
+  },
+  "sibling_palette_px_in_photo": {
+   "hesi_royal": 0,
+   "hesi_gold": 0,
+   "psi_gold": 0,
+   "teas_teal": 0,
+   "teas_orange": 0,
+   "phleb_crimson": 0,
+   "phleb_crimson_dk": 0
+  },
+  "spelling_unknown": [],
+  "placeholder_hits": [],
+  "banned_claim_hits": [],
+  "missing_text": [],
+  "px_height_at_150w": {
+   "title:1": 29.2,
+   "title:2": 11.6,
+   "subtitle": 3.5,
+   "author": 2.8,
+   "badge:number": 6.9,
+   "badge:practice": 2.1,
+   "badge:questions": 2.4
+  },
+  "thumb_read_ok": true,
+  "sibling_guard_nudged_px": {
+   "design": 0,
+   "type_antialias": 0
+  },
+  "contrast": [
+   [
+    "title:1",
+    15.86
+   ],
+   [
+    "title:2",
+    15.86
+   ],
+   [
+    "title:2",
+    15.86
+   ],
+   [
+    "subtitle:1",
+    13.91
+   ],
+   [
+    "subtitle:1",
+    13.91
+   ],
+   [
+    "subtitle:2",
+    9.93
+   ],
+   [
+    "subtitle:2",
+    9.93
+   ],
+   [
+    "author",
+    13.91
+   ],
+   [
+    "badge:number",
+    13.91
+   ],
+   [
+    "badge:practice",
+    9.93
+   ],
+   [
+    "badge:questions",
+    9.93
+   ]
+  ],
+  "AUDIT": "ALL PASS"
+ },
+ "banned_hits": [],
+ "placeholder_hits": [],
+ "spelling_unknown": [],
+ "outline_line_on_back": true,
+ "badge": {
+  "badge": 750,
+  "strip_verify_expected": 750,
+  "publish_keys": 750,
+  "exam_stems": [
+   75,
+   75
+  ],
+  "ok": true
+ },
+ "pagecount": "OK (328; pdfinfo agrees)",
+ "kdp_expected_in": [
+  17.989,
+  11.25,
+  0.739
+ ],
+ "wrap_px": [
+  5397,
+  3375
+ ],
+ "ebook_px": [
+  1600,
+  2560
+ ],
+ "AUDIT": "ALL PASS"
+}

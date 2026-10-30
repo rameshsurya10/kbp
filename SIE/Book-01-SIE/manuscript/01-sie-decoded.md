@@ -1,10 +1,11 @@
 <!-- drafting-notes
 Chapter 1, The SIE Decoded (SIE Task 3, 2026-10-13). No practice items in this
 chapter. Every exam-structure, scoring and logistics sentence traces to an
-EXAM-FACTS.md row and carries a [VERIFY: refcache file] tag on the same line.
+EXAM-FACTS.md row and carries a VERIFY tag citing a refcache file on the same line.
 Sources: tools/refcache/finra_sie_exam_page.txt, finra_sie_faq.txt,
 finra_rule_1210.txt, finra_weekly_2026_07_01.txt, finra_sr_2026_014.txt,
-finra_qualification_exams_page.txt, _reference_only/finra_sie_content_outline_2025_10.txt
+finra_qualification_exams_page.txt, finra_sie_exam_page_2026_10_22.txt, finra_sie_faq_2026_10_22.txt,
+_reference_only/finra_sie_content_outline_2025_10.txt
 (citable per the Task 2 ruling) and _reference_only/finra_sie_content_outline_2024.txt
 (dated history only). Banned-grep exceptions in this file (listed in the Task 3
 report): the dated-history sentence on the 2024 outline count, and the one
@@ -72,13 +73,13 @@ Once you pass, the result stays valid for four years from your pass date [VERIFY
 FINRA sets a waiting period between attempts at a failed exam, and the SIE follows the same waiting periods as FINRA's other qualification exams [VERIFY: finra_sie_faq.txt]. Those periods are being shortened, and the change had not started when this book was checked.
 
 ::: {.callout}
-**Retake waiting periods: dated, check before you book (as of October 2026).** FINRA has approved shorter waiting periods (15 and 60 days); until FINRA announces the start date, 30 and 180 days apply [VERIFY: finra_weekly_2026_07_01.txt]. Check finra.org before you schedule a retake.
+**Retake waiting periods: dated, check before you book (as of October 2026).** FINRA has set January 19, 2027 as the start date for shorter waiting periods (15 and 60 days); until then, 30 and 180 days apply [VERIFY: finra_sie_exam_page_2026_10_22.txt; finra_sie_faq_2026_10_22.txt]. Check finra.org before you schedule a retake.
 
-- **In use as of October 2026:** wait 30 days after a first or second failed attempt, and 180 days after a third failed attempt and after every attempt that follows it [VERIFY: finra_sie_faq.txt].
-- **Approved, not yet in effect as of October 2026:** 15 days after a first or second failure, and 60 days once you have failed three or more times in a row within two years. FINRA filed this change to Rule 1210 on June 29, 2026 and said it will name the start date in a future Regulatory Notice [VERIFY: finra_weekly_2026_07_01.txt; finra_sr_2026_014.txt].
+- **Before January 19, 2027:** wait 30 days after a first or second failed attempt, and 180 days after a third failed attempt and after every attempt that follows it [VERIFY: finra_sie_faq_2026_10_22.txt].
+- **From January 19, 2027:** 15 days after a first or second failure, and 60 days once you have failed three or more times in a row within two years [VERIFY: finra_rule_1210.txt .06; finra_sie_exam_page_2026_10_22.txt]. FINRA filed this change to Rule 1210 on June 29, 2026 and named the start date in Regulatory Notice 26-18 [VERIFY: finra_weekly_2026_07_01.txt; finra_sie_faq_2026_10_22.txt].
 :::
 
-One trap: the text of Rule 1210 on FINRA's rulebook page already shows the shorter 15-day and 60-day periods [VERIFY: finra_rule_1210.txt]. FINRA has said the shorter periods do not apply to candidates until the implementation date is announced [VERIFY: finra_weekly_2026_07_01.txt]. If the rulebook and the FAQ disagree when you look, go by FINRA's latest announcement, not by whichever page you read first.
+One trap: the text of Rule 1210 on FINRA's rulebook page already shows the shorter 15-day and 60-day periods [VERIFY: finra_rule_1210.txt]. FINRA has said the shorter periods do not apply to candidates before January 19, 2027 [VERIFY: finra_sie_exam_page_2026_10_22.txt]. If the rulebook and the FAQ disagree when you look, go by FINRA's latest announcement, not by whichever page you read first.
 
 ## What passing does, and what it does not {#ch01-after}
 
@@ -91,7 +92,7 @@ To register as a representative you need two things:
 
 The order does not matter: a candidate who passes the representative exam first and the SIE later still meets the requirement, as long as both are passed [VERIFY: finra_sie_faq.txt]. The SIE's four-year validity is what lets you pass it early and join a firm later.
 
-Depending on the state and the role, you may also need a NASAA exam. FINRA's list of qualification exams includes the Series 63, 65 and 66, which NASAA administers [VERIFY: finra_qualification_exams_page.txt]. Which of them you need, if any, depends on where you work and what you do, so ask the firm that hires you; this book does not cover them.
+Depending on the state and the role, you may also need a NASAA exam. FINRA's list of qualification exams includes the Series 63, 65 and 66, which it lists as NASAA exams [VERIFY: finra_qualification_exams_page.txt]. Which of them you need, if any, depends on where you work and what you do, so ask the firm that hires you; this book does not cover them.
 
 ## An older count you may see {#ch01-older-count}
 

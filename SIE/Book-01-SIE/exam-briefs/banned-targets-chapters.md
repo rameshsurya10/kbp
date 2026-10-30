@@ -1,0 +1,652 @@
+# Banned targets for the practice exams
+
+Do not reuse these scenarios, and do not key any exam item on the same fact.
+
+
+## 02-regulators-participants.md (40 items)
+
+- **02 Q1** Which federal law created the Securities and Exchange Commission? → *The Securities Exchange Act of 1934*
+- **02 Q2** Mutual fund shareholders complain that the fund's manager picked poor stocks. Which statement about the SEC's role is accurate? → *It requires disclosure but does not directly supervise investment decisions*
+- **02 Q3** Which of these is one of the three parts of the SEC's stated mission? → *Facilitating capital formation*
+- **02 Q4** Who leads the Securities and Exchange Commission? → *As many as five commissioners, named by the President and confirmed by the Senate*
+- **02 Q5** Which statement about the SEC's authority is accurate? → *It registers and oversees broker-dealers and clearing agencies*
+- **02 Q6** Which of these is a self-regulatory organization as the Exchange Act defines the term in Section 3(a)(26)? → *A registered clearing agency*
+- **02 Q7** Which statement describes FINRA? → *A private not-for-profit SRO that works under SEC oversight*
+- **02 Q8** A broker-dealer that is a FINRA member underwrites and trades municipal bonds. Which organization conducts the periodic examinations of this firm for compliance with MSRB rules? → *FINRA*
+- **02 Q9** What is the main job of the MSRB? → *Writing rules for municipal securities dealers and municipal advisors*
+- **02 Q10** Cboe Exchange, Inc. appears on the SEC's list of registered national securities exchanges. What does that status make it? → *A self-regulatory organization for its members*
+- **02 Q11** Which feature separates FINRA from the SEC? → *FINRA is paid for by member fees rather than by taxes*
+- **02 Q12** A customer asks her registered representative where the yearly cap on IRA contributions comes from. Which body publishes that limit each year? → *The IRS*
+- **02 Q13** Which activity belongs to the U.S. Department of the Treasury? → *Managing the federal government's public debt*
+- **02 Q14** An investment adviser manages $40 million for its clients, working from a single site. Where does it generally register? → *With the regulator of the state where its principal office is*
+- **02 Q15** Which statement describes NASAA? → *An association of state securities administrators*
+- **02 Q16** A small company plans to sell a new stock offering to residents of one state. Apart from federal requirements, what do that state's blue-sky laws typically require? → *Registering the offering unless a state exemption applies*
+- **02 Q17** Regulation T, which governs the credit that broker-dealers may extend to customers who buy securities, is issued by which body? → *The Federal Reserve Board*
+- **02 Q18** Which description matches the structure of the Federal Reserve System? → *A Board of Governors, 12 regional Reserve Banks and the FOMC*
+- **02 Q19** A customer's account at a SIPC-member broker-dealer holds $420,000 of stock and $310,000 of cash when the firm fails and the assets are missing. What is the largest amount of SIPC protection available to this customer? → *$500,000*
+- **02 Q20** A SIPC-member firm is being liquidated. Which item in a customer's account falls within SIPC protection? → *Cash held for the purchase of securities*
+- **02 Q21** Under FINRA Rule 2266, when must a covered member firm first tell a new customer in writing how to get information about SIPC? → *When the account is opened*
+- **02 Q22** A customer buys shares of a mutual fund through her bank, which is FDIC-insured. How does FDIC insurance apply to the fund shares? → *They are not covered, since fund shares are not deposits*
+- **02 Q23** A depositor has $300,000 in a single-owner savings account and a $200,000 share of a joint checking account, both at the same FDIC-insured bank. How much of these deposits is insured? → *$450,000*
+- **02 Q24** Which individual is an accredited investor under Regulation D? → *A person who earned $230,000 in each of the past two years and expects the same this year*
+- **02 Q25** Under FINRA Rule 4512(c), which customer's account is an institutional account? → *An insurance company with $5 million in total assets*
+- **02 Q26** Under FINRA Rule 2210, the communications rule, who counts as a retail investor? → *Anyone who is not an institutional investor under the rule*
+- **02 Q27** Which buyer is generally a qualified institutional buyer (QIB) for a Rule 144A resale? → *An insurance company that invests $150 million in unaffiliated issuers' securities*
+- **02 Q28** An introducing firm and a clearing firm sign a fully disclosed carrying agreement. Under FINRA Rule 4311, which responsibility must the agreement give to the clearing (carrying) firm? → *Safeguarding customer funds and securities*
+- **02 Q29** A customer opens an account at an introducing firm whose accounts are carried on a fully disclosed basis. What must the customer receive in writing when the account opens? → *Notice of the clearing arrangement and how the two firms split its duties*
+- **02 Q30** A hedge fund sends its orders to several executing brokers but has all of the trades cleared, financed and held at one firm. What is that one firm called? → *A prime broker*
+- **02 Q31** Under the definition in the Investment Advisers Act of 1940, which person is excluded from being an investment adviser? → *An accountant whose investment comments are solely incidental to tax work*
+- **02 Q32** A broker-dealer's representatives discuss investments with customers while taking their orders, and the firm earns commissions on the trades but charges nothing separately for advice. Why is the firm generally not an investment adviser under the Advisers Act? → *Because the advice is incidental to brokerage and earns no special pay*
+- **02 Q33** A city hires a firm to counsel it on the structure, timing and terms of a new bond issue. The firm will not underwrite the bonds. What is the firm? → *A municipal advisor*
+- **02 Q34** Under the Securities Act of 1933, which firm is acting as an underwriter? → *A firm that buys new shares from an issuer to resell them to the public*
+- **02 Q35** Which activity makes a dealer a market maker in a security? → *Regularly quoting both a buy and a sell price for its own account*
+- **02 Q36** An issuer offers a FINRA member firm a monthly fee to start quoting the issuer's thinly traded stock. Under FINRA Rule 5250, what is the firm's position? → *It may not accept the fee, though it may still quote the stock without one*
+- **02 Q37** A shareholder sells her shares, and the issuer's record of owners must be updated. Which party records the change of ownership? → *The issuer's transfer agent*
+- **02 Q38** Under the Investment Company Act, where must a registered management company, such as a mutual fund, generally keep its portfolio securities? → *With a qualified bank acting as its custodian*
+- **02 Q39** Which DTCC subsidiary is the central place where eligible stocks, corporate bonds and municipal bonds are held and settled for its participants? → *The Depository Trust Company*
+- **02 Q40** A customer buys a listed call on an exchange. Which organization then stands between the buyer and the seller, acting as the buyer to each seller and the seller to each buyer? → *The Options Clearing Corporation*
+
+## 03-market-structure-offerings.md (32 items)
+
+- **03 Q1** A manufacturer issues brand-new shares in its first sale to outside investors, and the money from the sale goes to the company to build a new plant. In which market does this sale take place? → *The primary market*
+- **03 Q2** An investor sells 300 shares of a listed company's stock on an exchange, and another investor buys them. Who receives the money the buyer pays? → *The investor who sold the shares*
+- **03 Q3** Two years after its initial public offering, a company's stock has doubled in price through ordinary trading. What does the company receive directly from that rise? → *Nothing, because the trades pay the selling investors*
+- **03 Q4** Which statement describes the over-the-counter (OTC) market? → *Dealers trade off-exchange, often with market makers quoting bids and offers*
+- **03 Q5** A computer system brings together buyers' and sellers' orders for stocks, but it is not registered as a national securities exchange. Under SEC rules, what is this system? → *An alternative trading system (ATS)*
+- **03 Q6** A pension fund sells a large block of an exchange-listed stock directly to a mutual fund, with no broker-dealer acting between them. In which market did this trade occur? → *The fourth market*
+- **03 Q7** A broker-dealer buys shares of an exchange-listed stock from a customer and resells them over the counter, without sending either order to the exchange. Which market is this? → *The third market*
+- **03 Q8** In a syndicated offering, which firm deals with the issuer for the whole group, runs the book of orders and decides how much each member gets? → *The managing underwriter*
+- **03 Q9** How does a dealer in a selling group differ from a member of the underwriting syndicate? → *It helps sell the issue but bears none of the risk of buying it*
+- **03 Q10** A private company decides to raise money by selling stock to the public for the first time. Which firm would normally help it choose the timing, recommend a price and organize the sale? → *An investment bank acting as underwriter*
+- **03 Q11** Under which arrangement do the underwriters purchase all of the securities from the issuer and absorb the loss on any they cannot resell? → *Firm commitment*
+- **03 Q12** An offering is underwritten on a best-efforts basis with no minimum-sale condition. By the end of the offering period, 70% of the shares have been sold. What happens to the other 30%? → *The issuer keeps them unsold, and the underwriter need not buy them*
+- **03 Q13** An underwriter sells an issue as the issuer's agent and is paid only on the shares it actually places with investors. Which description fits? → *A best-efforts offering, with the underwriter acting as agent*
+- **03 Q14** In a registered offering, a company's founder sells 2 million shares she already owns, and the company sells no new shares. Which statement is correct? → *The founder receives the money, and it is a secondary offering*
+- **03 Q15** Which offering is sold to a limited group of buyers under an exemption, rather than registered for sale to the public? → *A private placement*
+- **03 Q16** Under Section 8(a) of the Securities Act, unless the SEC sets an earlier date, a registration statement becomes effective on which day after it is filed? → *The 20th day*
+- **03 Q17** During the cooling-off period of a registered offering, which of these may a registered representative do? → *Give an interested customer a preliminary prospectus that omits the price*
+- **03 Q18** A registration statement has just been declared effective. A representative tells a customer, "The SEC has approved this stock, so the risks are low." What is wrong with this statement? → *An effective registration is not SEC approval, and claiming it is unlawful*
+- **03 Q19** A large company files with the SEC now to cover $2 billion of debt securities, planning to sell portions over time whenever it needs money. What is this approach called? → *Shelf registration*
+- **03 Q20** For the common types of shelf offering covered by Rule 415(a)(5), for up to how long after the registration statement first becomes effective may the securities be sold? → *Three years*
+- **03 Q21** A dealer is selling bonds from a new issue by a city's water authority. Which disclosure document goes to the buyers? → *The official statement*
+- **03 Q22** A customer is investing in a state's 529 college savings plan through a broker-dealer. Which document describes the plan's investment options, fees and tax features? → *The program disclosure document*
+- **03 Q23** Under MSRB Rule G-32, by when must a dealer selling a new municipal issue deliver the official statement to the customer? → *No later than settlement of the trade*
+- **03 Q24** A company's shareholders are asked to vote on a merger in which their shares would be exchanged for newly issued shares of the acquiring company. How does SEC Rule 145 treat the acquirer's shares in this exchange? → *As an offer and sale of securities, so registration rules apply*
+- **03 Q25** A broker-dealer is in the selling group for a new stock issue and, acting as broker, buys shares of that issue for a customer. Under FINRA Rule 2269, what must the firm do? → *Notify the customer in writing by completion of the trade*
+- **03 Q26** Which of these securities needs no Securities Act registration because of what it is? → *A bond issued by a county to build a jail*
+- **03 Q27** Under Section 3(a)(3) of the Securities Act, short-term notes such as commercial paper are exempt from registration when their maturity at issuance does not exceed which limit? → *Nine months*
+- **03 Q28** In an offering under Rule 506(b) of Regulation D, how many purchasers who are not accredited investors may the issuer sell to? → *No more than 35*
+- **03 Q29** An issuer wants to advertise its private offering on its website and still avoid SEC registration. Under Regulation D, which approach permits this? → *Rule 506(c), if every buyer is accredited and the issuer verifies it*
+- **03 Q30** An investor bought restricted stock in a private placement from an issuer that has been an SEC reporting company for several years. Under Rule 144, what is the minimum holding period before the investor may resell the shares publicly? → *Six months*
+- **03 Q31** A director of a listed company wants to sell shares under Rule 144. The company has 12,000,000 shares outstanding, and the stock's average weekly volume over the last four calendar weeks is 90,000 shares. What is the most the director may sell in a three-month period? → *120,000 shares*
+- **03 Q32** Under Section 18 of the Securities Act, which of these is a covered security, so that a state may not require it to be registered? → *Common stock listed on a national securities exchange*
+
+## 04-economic-factors.md (24 items)
+
+- **04 Q1** What part does the Federal Reserve play in deciding U.S. fiscal policy? → *It plays no role in making those decisions*
+- **04 Q2** In the same month, lawmakers pass a temporary tax cut and the FOMC lowers its federal funds rate target. Which option labels both actions correctly? → *Tax cut: fiscal policy; rate cut: monetary policy*
+- **04 Q3** Congress has given the Federal Reserve two goals for monetary policy. What are they? → *Maximum employment and stable prices*
+- **04 Q4** The Fed's trading desk buys a large amount of Treasury securities from dealers. Which pair of changes should follow? → *Bank reserves rise; short-term rates tend to fall*
+- **04 Q5** How many regularly scheduled meetings does the Federal Open Market Committee hold each year? → *Eight*
+- **04 Q6** A news report says the Federal Reserve will buy a set amount of Treasury securities next month. Which part of the Federal Reserve made that decision? → *The Federal Open Market Committee*
+- **04 Q7** What is the federal funds rate? → *The rate banks charge each other for overnight loans of reserves*
+- **04 Q8** A bank in generally sound condition borrows overnight directly from its Federal Reserve Bank. What is the rate it pays called? → *The discount rate*
+- **04 Q9** As of October 2026, what reserve requirement ratio does the Federal Reserve apply to depository institutions' deposits? → *0%*
+- **04 Q10** Which financial statement shows a company's assets, liabilities and shareholders' equity on a single date? → *The balance sheet*
+- **04 Q11** A company's balance sheet shows total assets of $75 million and total liabilities of $45 million. What is its shareholders' equity? → *$30 million*
+- **04 Q12** Which stage of the business cycle comes right after a peak? → *A contraction*
+- **04 Q13** Which phase of the business cycle marks the point where a contraction ends and a recovery begins? → *The trough*
+- **04 Q14** Over several quarters, output and hiring rise and incomes grow in most industries. Which phase of the business cycle does this describe? → *Expansion*
+- **04 Q15** An analyst wants a measure that tends to turn before the economy as a whole does. Which of these is commonly classed as a leading indicator? → *Building permits for housing*
+- **04 Q16** Which of these is commonly classed as a lagging indicator? → *The prime rate charged by banks*
+- **04 Q17** Which measure, produced by the Bureau of Labor Statistics, tracks what urban households pay out of pocket for a fixed basket of goods and services? → *The consumer price index*
+- **04 Q18** The economy has entered a recession. Whose profits would you expect to hold up most strongly? → *A grocery chain*
+- **04 Q19** A young software company's earnings have been rising far faster than the market average for years. It pays no dividend and reinvests its profits. How is its stock usually classified? → *As a growth stock*
+- **04 Q20** An economist argues that persistent inflation comes from the central bank letting currency and bank deposits grow too fast, and that their total should grow at a steady, predictable pace. Which school of thought does this reflect? → *Monetarist*
+- **04 Q21** A U.S. company owns a factory in another country, and the factory's profits are paid to the U.S. owners. Where do those profits count? → *In U.S. GNP, but not in U.S. GDP*
+- **04 Q22** A U.S. investor buys shares of a company based in another country. In which part of the U.S. balance of payments is this purchase recorded? → *The financial account*
+- **04 Q23** The U.S. dollar weakens against most other currencies. What is the most likely effect? → *U.S. exports get cheaper for foreign buyers*
+- **04 Q24** A U.S. investor owns shares of a European company. The share price in euros does not change, but the dollar strengthens against the euro. What happens to the value of the investment in dollars? → *It falls, because each euro converts into fewer dollars*
+
+## 05-equity.md (40 items)
+
+- **05 Q1** Which statement is true of every publicly traded company? → *It has issued common stock*
+- **05 Q2** Which statement about dividends on common stock is accurate? → *The board may pay, reduce or stop them*
+- **05 Q3** An issuer has two classes of common stock. Its Class B shares are held by the founders, do not trade, and carry ten votes each. What does this structure make possible? → *The founders can control votes while owning a minority of shares*
+- **05 Q4** A shareholder owns 600 shares. Three directors are being elected, and the company uses statutory voting. Which describes how the shareholder may vote? → *Up to 600 votes for each of the three nominees*
+- **05 Q5** Which shareholder gains the most from a company's use of cumulative voting? → *A minority holder who wants to elect one director*
+- **05 Q6** A holder of 250 shares votes in an election for four board seats. The company uses cumulative voting. Which allocation is permitted? → *All 1,000 votes for a single nominee*
+- **05 Q7** An investor wants a say in electing an issuer's board of directors. Which holding normally gives that right? → *The issuer's common stock*
+- **05 Q8** An issuer is liquidated under Chapter 7. Which group is paid before its preferred stockholders? → *Holders of the issuer's subordinated debentures*
+- **05 Q9** Which list puts these claims in the order they are paid in a liquidation, first to last? → *Secured bonds, subordinated debentures, preferred stock, common stock*
+- **05 Q10** Why is common stock called a residual claim on a company? → *Its holders are paid only from what is left over*
+- **05 Q11** A company shuts down, and a trustee named by the court liquidates its property and pays creditors by rank. Which event is this? → *A Chapter 7 bankruptcy*
+- **05 Q12** A 5% cumulative preferred stock with a $100 par value has paid no dividend for the past two years. The board now wants to declare a common dividend. How much per share must the preferred holders receive first, including this year's payment? → *$15*
+- **05 Q13** An issuer skips a dividend on its noncumulative preferred stock. What happens to that missed payment? → *It is lost, and the holders have no claim to it later*
+- **05 Q14** Under which condition is an issuer most likely to call its callable preferred stock? → *Market rates have fallen below the rate the preferred pays*
+- **05 Q15** A customer's callable preferred stock is called. Which risk does the customer now face? → *Reinvesting the proceeds at lower prevailing rates*
+- **05 Q16** Compared with the same issuer's common stock, its straight (nonconvertible) preferred stock usually offers which trade-off? → *A fixed dividend paid first, but little share in price growth*
+- **05 Q17** Under its terms, a preferred issue pays each quarter whichever is larger: a stated dollar sum, or a fixed multiple of the per-share common dividend. Which feature does this describe? → *Participating*
+- **05 Q18** An income investor holds a straight preferred stock with a fixed dividend. Which event would most likely lower its market price? → *A rise in market interest rates*
+- **05 Q19** A stock's annual dividend stays at $1.80 while its market price falls from $45 to $36. What happens to its dividend yield? → *It rises from 4% to 5%*
+- **05 Q20** A common stock pays a dividend of $0.60 every quarter and trades at $48. What is its dividend yield? → *5%*
+- **05 Q21** A customer bought a stock years ago at $25. It now trades at $40 and pays an annual dividend of $2.00. What is the stock's current dividend yield? → *5%*
+- **05 Q22** In a conventional convertible preferred issue, who usually decides whether and when the shares are converted? → *The holder of the convertible shares*
+- **05 Q23** A convertible preferred stock has a $100 par value and a conversion price of $20. The preferred trades at $120, and the common trades at $25. What is the conversion ratio? → *5 shares*
+- **05 Q24** A convertible preferred stock with a $100 par value converts into 2 common shares and trades at $116. What is the parity price of the common stock? → *$58.00*
+- **05 Q25** A convertible preferred stock converts into 4 common shares. The common trades at $32 and the preferred at $121. What is the preferred's parity price? → *$128.00*
+- **05 Q26** Holders convert a large block of an issuer's convertible preferred stock into common stock. What is the main effect on the issuer's existing common stockholders? → *Their percentage ownership is diluted*
+- **05 Q27** An issuer offers its existing common stockholders the chance to buy newly issued shares in proportion to the shares they already hold. What is this called? → *A rights offering*
+- **05 Q28** An issuer announces a rights offering, and the terms do not set a different basis. On what basis are the rights issued to stockholders? → *One right for each share held*
+- **05 Q29** A stockholder receives rights in a rights offering but neither exercises nor sells them before they expire. What is the result? → *The holder's share of the company is diluted*
+- **05 Q30** A stockholder who receives rights does not want to buy more shares. Which choice lets the stockholder capture some value from the rights? → *Sell the rights in the market before the offer ends*
+- **05 Q31** Which feature most often separates warrants from rights? → *Warrants usually remain valid for several years*
+- **05 Q32** When a warrant is first issued, where is its exercise price most often set? → *Above the stock's market price at that time*
+- **05 Q33** A warrant's terms let the issuer redeem it after giving notice. A holder misses the notice and does not exercise within the period allowed. What is the likely result? → *The warrant is left with little or no value*
+- **05 Q34** Who issues American Depositary Receipts? → *A U.S. depositary bank that holds the foreign shares*
+- **05 Q35** Which statement about an ADR is accurate? → *An ADR can represent a fraction of a foreign share*
+- **05 Q36** How does a depositary bank commonly collect its custody fee from ADR holders? → *By subtracting it from the dividends paid to holders*
+- **05 Q37** An ADR program trades only over the counter, cannot be used to raise capital, and was initiated by a broker-dealer without the foreign company's cooperation. Which kind of program is it? → *An unsponsored Level 1 program*
+- **05 Q38** A depositary bank sets up a Level 1 ADR program so the foreign company's shares can trade over the counter in the U.S. On which SEC form is the program registered? → *Form F-6*
+- **05 Q39** When an issuer registers preferred stock, which fact must its description of the shares state? → *Whether the dividend is cumulative or noncumulative*
+- **05 Q40** A company emerges from Chapter 11 under a reorganization plan. What most often happens to its old common shares? → *They are canceled under the plan*
+
+## 06-debt-1.md (45 items)
+
+- **06 Q1** An investor buys a newly issued corporate bond. What is the investor's relationship to the issuer? → *A lender owed interest and the return of principal*
+- **06 Q2** Which amount is a bond's par value? → *The principal the issuer repays at maturity*
+- **06 Q3** A $1,000 par bond has a 5% coupon and pays interest semiannually. How much is each interest payment? → *$25*
+- **06 Q4** A customer buys a corporate bond two months after its last interest payment date. How is the interest earned during those two months handled? → *The buyer pays it to the seller on top of the price*
+- **06 Q5** A $1,000 par corporate bond is quoted at 97. What is its dollar price? → *$970*
+- **06 Q6** A customer owns a fixed-rate corporate bond. A year later, rates on comparable new bonds are well above the bond's coupon. What has most likely happened to the bond's market price? → *It has fallen*
+- **06 Q7** Four corporate bonds have the same credit quality. If market rates rise, which bond's price will most likely fall by the largest percentage? → *A long-term bond with a low coupon*
+- **06 Q8** An outstanding bond's coupon is higher than the rates on comparable new bonds. Where is the bond most likely to trade? → *Above par, at a premium*
+- **06 Q9** Which bond's market price generally swings the most when interest rates change? → *A zero-coupon bond bought at a deep discount*
+- **06 Q10** How much is one basis point? → *One-hundredth of one percentage point*
+- **06 Q11** A bond's yield is 4.60%. It then declines by 35 basis points. What is the new yield? → *4.25%*
+- **06 Q12** A $1,000 par bond pays $45 of interest a year and trades at $900. What is its nominal yield? → *4.5%*
+- **06 Q13** Which yield measure is set when a bond is issued and stays the same for the bond's whole life? → *Nominal yield*
+- **06 Q14** A $1,000 par bond with a 4% coupon trades at $800. What is its current yield? → *5%*
+- **06 Q15** A bond's market price rises while its coupon stays the same. What happens to its current yield? → *It falls*
+- **06 Q16** A bond callable at par trades at a discount. Which list orders its yields from lowest to highest? → *Nominal yield, current yield, yield to maturity, yield to call*
+- **06 Q17** A 5% corporate bond, callable at par, trades at $1,080. Which of its yields is the lowest? → *Its yield to call*
+- **06 Q18** A Treasury note's yield to maturity is higher than its interest rate. Where is the note priced? → *Below par*
+- **06 Q19** A bond trades exactly at par. How do its nominal yield, current yield and yield to maturity compare? → *All three are equal*
+- **06 Q20** A customer is weighing a callable bond and wants the most conservative estimate of the return it could deliver. Which figure should the customer look at? → *The yield to worst*
+- **06 Q21** An issuer has a callable 7% bond outstanding. Rates on comparable new bonds have since dropped to 5%. What is the issuer most likely to do? → *Call the bonds and refinance at the lower rate*
+- **06 Q22** What risk does the holder of a callable bond face that the holder of an otherwise identical noncallable bond does not? → *Getting principal back early, when new bonds pay less*
+- **06 Q23** The terms of a bond say the issuer may not redeem it during the first ten years after issuance. What is this feature called? → *Call protection*
+- **06 Q24** Which feature gives a bondholder the right to sell the bond back to the issuer, usually at par, on set dates? → *A put option*
+- **06 Q25** On the rating scale that runs AAA, AA, A, BBB, BB and lower, which is the lowest rating that is still investment grade? → *BBB*
+- **06 Q26** Compared with investment-grade bonds, what do high-yield corporate bonds generally offer investors? → *Higher interest rates to make up for higher default risk*
+- **06 Q27** How does an investor earn a return on a Treasury bill? → *By paying less than face value and receiving face value at maturity*
+- **06 Q28** A customer wants a Treasury security with a 7-year term and a fixed rate paid every six months. Which security fits? → *A Treasury note*
+- **06 Q29** Inflation raises the adjusted principal of a customer's TIPS. What happens to the customer's semiannual interest payment? → *It rises, since the fixed rate applies to more principal*
+- **06 Q30** Deflation over a TIPS's life leaves its adjusted principal below the original amount when it matures. What does the holder receive? → *The original principal*
+- **06 Q31** Which statement about Treasury STRIPS is accurate? → *Each separated piece is a zero-coupon security with one payment*
+- **06 Q32** How is the interest on a Treasury note taxed? → *Taxed federally but exempt from state and local tax*
+- **06 Q33** A customer places a noncompetitive bid in a Treasury note auction. Which statement describes the bid? → *It accepts the auction's yield, up to $10 million*
+- **06 Q34** For which issuer's mortgage-backed securities does the U.S. government itself stand behind the payment guarantee? → *Ginnie Mae*
+- **06 Q35** Mortgage rates fall sharply, and many homeowners refinance. Which risk does this create for a holder of a mortgage-backed pass-through? → *Prepayment risk*
+- **06 Q36** Interest rates rise, and homeowners whose loans back a CMO tranche pay off their mortgages more slowly than expected. What happens to the tranche? → *Its expected life lengthens and its value tends to fall*
+- **06 Q37** What most distinguishes a collateralized mortgage obligation from a basic mortgage pass-through? → *The CMO splits the pool's cash flows into tranches paid in order*
+- **06 Q38** A trust holds a pool of credit card receivables and issues securities that are paid from the collections on those receivables. What has the trust issued? → *Asset-backed securities*
+- **06 Q39** A corporation issues a bond with no collateral pledged, backed only by its general credit. What is this bond called? → *A debenture*
+- **06 Q40** A company defaults on its bonds. Which bondholders have a legal right to foreclose on specific property pledged to them? → *Holders of secured bonds*
+- **06 Q41** An investor pays $750 for a newly issued 10-year zero-coupon corporate bond with a $1,000 face value. Which statement is accurate? → *The $250 is interest, generally taxed yearly as it accrues*
+- **06 Q42** Commercial paper is exempt from SEC registration if its maturity does not exceed how many days? → *270*
+- **06 Q43** Which money market instrument most often arises from financing imports and exports? → *A bankers' acceptance*
+- **06 Q44** A dealer sells Treasury securities to a counterparty and agrees to repurchase them the next day. What does this transaction most resemble economically? → *A short-term loan secured by the securities*
+- **06 Q45** What lets the holder of a negotiable CD raise cash before the CD matures without asking the bank to end the deposit early? → *The CD can be sold to another investor*
+
+## 07-municipal.md (30 items)
+
+- **07 Q1** A state highway authority sells bonds to build a toll bridge. How does the Securities Act of 1933 treat this issue? → *It is an exempt security, so no SEC registration is required*
+- **07 Q2** A county is preparing a new bond issue. Under Exchange Act Section 15B, what may the SEC or the MSRB require the county itself to file before the sale? → *Nothing; neither may require the issuer to file before the sale*
+- **07 Q3** A city's new bond issue is arranged so that a portion of the bonds matures in each of the next 15 years, with no sinking fund. How is this structure described? → *Serial bonds*
+- **07 Q4** What stands behind a typical general obligation bond? → *The issuer's full faith and credit, usually including its taxing power*
+- **07 Q5** A county plans a new general obligation issue to build a courthouse. Which step does state or local law most commonly require before such an issue? → *Approval by the county's voters in a bond referendum*
+- **07 Q6** A state's constitution caps each city's outstanding debt at a stated percentage of the assessed value of property in the city. What is this cap called? → *A debt limit*
+- **07 Q7** A town's general obligation bonds are payable from property taxes, but state law caps the tax rate the town may levy for them. How are these bonds described? → *Limited tax general obligation bonds*
+- **07 Q8** A city airport authority issues revenue bonds to build a new terminal. If the bonds run into trouble, where must the bondholders look for payment? → *The airport revenues pledged in the bond contract*
+- **07 Q9** A city council wants to finance a parking garage without holding an election. Which kind of bond is generally issued without voter approval? → *A revenue bond backed by garage fees*
+- **07 Q10** Before a toll road authority sells revenue bonds, which report would show whether expected traffic and toll income can cover debt service? → *A feasibility study*
+- **07 Q11** In a water system's revenue bond contract, the issuer promises to set water charges high enough to produce the revenues pledged to the bondholders. What is this promise? → *A rate covenant*
+- **07 Q12** A town installs new sidewalks and streetlights in one neighborhood and charges the cost to the lots that gain from them. Bonds are repaid from those charges. What kind of bond is this? → *A special assessment bond*
+- **07 Q13** A county issues bonds to expand its convention center and pledges the revenue from a tax on hotel room rentals to repay them. What kind of bond is this? → *A special tax bond*
+- **07 Q14** A state housing agency's bonds are paid from mortgage payments. As a backup, the state has promised to put any shortfall into a budget request, but the legislature is not legally bound to fund it. What kind of bond is this? → *A moral obligation bond*
+- **07 Q15** Which description fits a double-barreled municipal bond? → *A specific revenue source plus the issuer's full faith and credit*
+- **07 Q16** A county will sell long-term bonds next year to pay for a new jail but wants to start construction now. It issues short-term notes that will be paid off from the proceeds of the bond sale. What are these notes? → *Bond anticipation notes*
+- **07 Q17** A school district must meet payroll from September onward, but most of its property tax receipts arrive the following spring. Which short-term obligation fits this need? → *A tax anticipation note*
+- **07 Q18** What maturity is usual for a municipal note? → *About a year or less*
+- **07 Q19** Which statement correctly contrasts a municipal official statement with a corporate prospectus? → *The official statement is prepared by or for an issuer whose securities are exempt from SEC registration*
+- **07 Q20** SEC Rule 15c2-12 sets requirements for official statements and continuing disclosure. On whom does the rule place those requirements directly? → *The broker-dealer acting as underwriter in the offering*
+- **07 Q21** An underwriter is bringing a $40 million municipal issue covered by Rule 15c2-12. To whom must the issuer have agreed to send annual financial information and notices of listed events? → *The MSRB*
+- **07 Q22** A city publishes a notice of sale for a bond issue, collects firm bids from several syndicates, and awards the bonds to the bid with the lowest interest cost. How is this issue being sold? → *By competitive sale*
+- **07 Q23** A customer owns a county's revenue bonds and wants to read the official statement and the county's latest annual financial filing. Where are these documents posted for free public access? → *On EMMA, which the MSRB operates*
+- **07 Q24** How is the MSRB's work mainly paid for? → *By fees paid by the dealers and municipal advisors it regulates*
+- **07 Q25** A customer lives in one state and buys tax-exempt general obligation bonds issued by a city in a different state. Which treatment of the interest is most likely? → *Free of federal income tax, but possibly taxed by her home state*
+- **07 Q26** A customer who lives in a state buys a bond issued by a U.S. territory such as Puerto Rico. How may the interest be treated? → *Exempt from federal tax and possibly from her state and local taxes too*
+- **07 Q27** Which of these municipal securities pays interest that the federal income tax treats as taxable income? → *A Build America Bond issued under the 2009 recovery act*
+- **07 Q28** An investor in a 35% federal bracket is choosing between a municipal bond yielding 3.9% and a corporate bond yielding 5.8%. Using tax-equivalent yield, which bond leaves the investor ahead, and why? → *The municipal bond because its tax-equivalent yield is 6%*
+- **07 Q29** An investor in a 30% federal bracket owns a taxable bond yielding 6.4%. What yield on a tax-exempt municipal bond would give this investor the same after-tax return? → *4.48%*
+- **07 Q30** A municipal bond yields 3.15%. What is its tax-equivalent yield for an investor in a 30% federal bracket? → *4.5%*
+
+## 08-options.md (45 items)
+
+- **08 Q1** Which describes what the buyer of a put option holds? → *The right to sell the underlying at the strike until expiration*
+- **08 Q2** An investor opens a position by writing a call on a stock. Which describes the investor's position? → *Short the call, and obliged to sell the stock at the strike if assigned*
+- **08 Q3** A customer pays a total of $250 to buy one call contract with a $45 strike price. Which statement about the $250 is accurate? → *It is the premium and is not refunded if the call goes unused*
+- **08 Q4** A customer bought a put last month and now wants to end the position before expiration without exercising it. Which transaction does that? → *A closing sale of the same put*
+- **08 Q5** An investor owns shares of a stock and fears a decline over the next few months but does not want to sell yet. Which single option position hedges that risk? → *Buy a put on the stock*
+- **08 Q6** A speculator expects a stock to rise within two months. Why might the speculator buy calls instead of the shares? → *The premium buys exposure to 100 shares for much less than the shares cost*
+- **08 Q7** An investor who wrote an equity call receives notice that the call has been assigned. What must the investor do? → *Sell the shares at the strike price*
+- **08 Q8** A standardized equity call with a $60 strike reaches its expiration with the stock at $62, and the holder has given the firm no instructions. What generally happens? → *It is exercised automatically because it is in the money*
+- **08 Q9** A put buyer's option is out of the money on its expiration date, and the buyer neither exercises nor sells it. What happens? → *It expires, and the buyer loses the premium paid*
+- **08 Q10** A put has a strike price of $35, and the stock trades at $31. Which describes the put? → *In the money with $4 of intrinsic value*
+- **08 Q11** A call has a strike price of $70, and the stock trades at $66. Which describes the call? → *Out of the money with no intrinsic value*
+- **08 Q12** A call with a $45 strike trades at a premium of $7 while the stock is at $50. What is the call's intrinsic value per share? → *$5.00*
+- **08 Q13** A put with a $30 strike trades at a premium of $4.50 while the stock is at $27. How much of the premium is time value? → *$1.50*
+- **08 Q14** A call and a put on the same stock both have a $25 strike, and the stock closes at exactly $25. How are the two options described? → *Both are at the money, with no intrinsic value*
+- **08 Q15** Which put option is in the money? → *A $50 strike put with the stock at $46*
+- **08 Q16** Which statement about an option's intrinsic value is accurate? → *An out-of-the-money option has none, and it cannot fall below zero*
+- **08 Q17** A customer paid a premium of $6 for a call with a $50 strike. At expiration the stock is at $54. What is the customer's result per share? → *$2 loss*
+- **08 Q18** An investor buys a call with a $65 strike for a premium of $4. What is the investor's breakeven price at expiration? → *$69.00*
+- **08 Q19** An investor buys a put with a $40 strike for a premium of $2.50 when the stock trades at $38. What is the investor's breakeven price at expiration? → *$37.50*
+- **08 Q20** A customer buys 2 call contracts with an $80 strike at a premium of $3.20. What is the customer's maximum loss? → *$640*
+- **08 Q21** An investor buys one call with a $25 strike for a premium of $1.75. What is the investor's maximum gain? → *Unlimited*
+- **08 Q22** An investor buys one put with a $30 strike for a premium of $2. What is the investor's maximum gain? → *$2,800*
+- **08 Q23** An investor writes one uncovered call with a $55 strike and receives a premium of $3.40. What is the investor's maximum gain? → *$340*
+- **08 Q24** A customer writes one uncovered call with a $90 strike for a premium of $5. What is the customer's maximum loss? → *Unlimited*
+- **08 Q25** A customer writes one uncovered put with a $45 strike for a premium of $3. Counting the premium received, what is the customer's maximum loss? → *$4,200*
+- **08 Q26** Each of the four basic option positions uses a $40 strike and a $2 premium. Which two positions have the same breakeven price at expiration? → *The long call and the short call (both at $42)*
+- **08 Q27** A customer writes 3 uncovered puts with a $60 strike, receiving a premium of $2.25 on each. What is the customer's maximum gain? → *$675*
+- **08 Q28** A customer writes a call with a $20 strike for a premium of $1.50 while the stock is at $19. What is the customer's breakeven at expiration? → *$21.50*
+- **08 Q29** An investor writes a put with a $75 strike for a premium of $4.25 while the stock trades at $73. What is the investor's breakeven at expiration? → *$70.75*
+- **08 Q30** Which of the four basic option positions exposes an investor to a loss with no theoretical limit? → *Writing a call without owning the stock*
+- **08 Q31** An investor buys one put with a $15 strike for a premium of $0.80. At expiration the stock is at $11, and the investor closes the put for its intrinsic value. What is the investor's profit? → *$320*
+- **08 Q32** An investor owns enough shares of a stock to deliver on every call she writes on it. How are those short calls described? → *Covered calls*
+- **08 Q33** What does an investor accept in exchange for the premium when writing a covered call? → *Giving up the stock's gains above the strike if the call is assigned*
+- **08 Q34** Under FINRA's investor guidance, which position is a covered put? → *Writing a put while short the underlying stock*
+- **08 Q35** Why must a customer who writes uncovered puts be able to pay for the underlying shares? → *Assignment would force a purchase at the strike, even after a steep drop*
+- **08 Q36** An investor who owns a stock writes a covered call on it. The stock then falls sharply, and the call expires unexercised. Which describes the investor's position? → *The loss on the shares is reduced only by the premium received*
+- **08 Q37** A customer holds an American-style equity call. When may the customer exercise it? → *At any time from purchase until the expiration date*
+- **08 Q38** Which statement describes a European-style option? → *It can be exercised only during a period on its expiration date*
+- **08 Q39** A customer exercises an in-the-money call on a broad stock index. What does the customer receive? → *A cash payment based on the value of the index*
+- **08 Q40** How do standard equity options generally differ from broad index options? → *Equity options deliver shares; index options settle in cash*
+- **08 Q41** Under FINRA's options rule, when must a firm deliver the options disclosure document to a new options customer? → *At or before the time the account is approved for options trading*
+- **08 Q42** A firm is opening an options account for a customer. Which document must the customer receive about the risks of standardized options? → *Characteristics and Risks of Standardized Options*
+- **08 Q43** Under FINRA's options rule, when the holder of a listed call on common stock exercises it, from whom does the holder have the right to buy the shares? → *The Options Clearing Corporation*
+- **08 Q44** Before a customer may place a first options order, which step must the firm complete? → *Approve the account for options after learning the customer's finances*
+- **08 Q45** A firm approves a customer's account for writing uncovered options. What must the customer receive at or before the first uncovered short option? → *A special written statement describing the risks of uncovered writing*
+
+## 09-packaged-products.md (45 items)
+
+- **09 Q1** Into which three principal classes does the Investment Company Act of 1940 divide investment companies? → *Face-amount certificate companies, UITs and management companies*
+- **09 Q2** An investment company is organized under a trust indenture, has no board of directors, and issues only redeemable securities, each an undivided interest in a set group of securities. How does the Investment Company Act classify it? → *As a unit investment trust*
+- **09 Q3** Which feature makes a management company an open-end company under the Act? → *It offers for sale, or has outstanding, a redeemable security it issued*
+- **09 Q4** A management company wants to be classified as diversified. Within the 75% of its assets that the test measures, what is the largest share of any one issuer's outstanding voting securities it may hold? → *10%*
+- **09 Q5** An investment company's business is issuing installment-type certificates that promise the holder a stated sum. Which class of investment company is it? → *A face-amount certificate company*
+- **09 Q6** A customer wants to sell her mutual fund shares. Who normally buys them from her? → *The fund, which redeems them at NAV-based prices*
+- **09 Q7** A customer's order to buy shares of an open-end fund reaches the fund in the late morning. The fund computes its net asset value once a day, after the market close. At what price is the order filled? → *The value the fund computes after the close that same day*
+- **09 Q8** A customer tenders mutual fund shares for redemption on an ordinary trading day. Absent a listed exception such as an NYSE closing, the Investment Company Act bars the fund from delaying payment for more than how long? → *7 days*
+- **09 Q9** A customer buys shares of a money market mutual fund at a branch of her bank and assumes they carry FDIC insurance. Which response is accurate? → *Mutual fund shares are not FDIC-insured and can lose value*
+- **09 Q10** A representative urges a customer to buy fund shares right before the fund's ex-dividend date so the customer can "get the dividend." No special tax or other benefit applies to this customer. What is wrong with the pitch? → *It is a sales practice that FINRA's investment company rule prohibits*
+- **09 Q11** A mutual fund sells portfolio securities that have risen in value. What does the fund typically do with the net gains? → *It distributes them to shareholders, who can usually reinvest them*
+- **09 Q12** After its offering is complete, how does an investor usually buy shares of a publicly traded closed-end fund? → *On an exchange, at a market price that can differ from NAV*
+- **09 Q13** A closed-end fund's holdings, less its liabilities, work out to $20 a share. Its shares trade on an exchange at $18. Which describes the shares? → *They trade at a discount to the fund's per-share value*
+- **09 Q14** Which feature sets a publicly traded closed-end fund apart from a mutual fund? → *It is not required to buy back shares from its holders*
+- **09 Q15** Which of these is not required to compute its net asset value every business day? → *A closed-end fund whose shares are not redeemable*
+- **09 Q16** Which describes how a unit investment trust handles its portfolio? → *It buys a set group of securities and holds them with little change*
+- **09 Q17** An investor holds UIT units and wants cash before the trust's termination date. Which statement is accurate? → *The trust redeems units at about NAV; a sponsor may also make a market*
+- **09 Q18** What happens when a unit investment trust reaches the termination date set at its creation? → *Any remaining securities are sold and the proceeds paid to holders*
+- **09 Q19** A mutual fund holds securities and cash worth $86 million and has liabilities of $2 million. Investors own 6 million shares. What is the fund's NAV per share? → *$14.00*
+- **09 Q20** A fund's NAV is $23.75, and its Class A shares carry a 5% front-end sales charge figured as a percent of the public offering price. What is the POP? → *$25.00*
+- **09 Q21** A customer buys Class A shares of a fund that has a front-end load. Which price does the customer pay per share? → *The POP, which is NAV plus the sales charge*
+- **09 Q22** A fund's shares have a public offering price of $80.00 and a NAV of $76.00. What is the sales charge as a percent of the POP? → *5%*
+- **09 Q23** Under FINRA Rule 2341, a fund with no asset-based sales charge may impose front-end and deferred sales charges that together reach no more than what percent of the offering price? → *8.5%*
+- **09 Q24** A fund's public offering price is $30.00, and its front-end sales charge is 4% of the POP. What is the fund's NAV? → *$28.80*
+- **09 Q25** An investor buys Class A shares in an investment advisory account, and the fund waives its front-end load for such accounts. Which price applies? → *The next computed NAV, with no front-end load*
+- **09 Q26** A customer plans to invest a large sum in one fund and hold it for many years. Comparing that fund's Class A and Class C shares, which statement generally holds? → *Class C's higher yearly 12b-1 fee can make it costlier over a long hold*
+- **09 Q27** A customer's fund shares carry a contingent deferred sales charge. When does the customer pay it? → *On a redemption within the period the prospectus sets*
+- **09 Q28** What do a mutual fund's 12b-1 fees pay for? → *Marketing and selling the fund's shares, paid from fund assets*
+- **09 Q29** A fund charges no front-end or deferred load, but its yearly 12b-1 and service fees total 0.5% of average net assets. Under FINRA Rule 2341, may a representative describe it as "no-load"? → *No, because those charges are above the rule's 0.25% limit*
+- **09 Q30** A fund's prospectus fee table lists management fees, 12b-1 fees and other expenses. What is their total, stated as a percent of average net assets, called? → *The expense ratio*
+- **09 Q31** Which charge is paid to the mutual fund itself rather than to compensate a selling broker? → *A redemption fee*
+- **09 Q32** A customer buys shares of a fund that imposes a deferred sales charge on redemption. Under FINRA Rule 2341, what must the trade confirmation include? → *A legend warning of a possible charge on sale*
+- **09 Q33** A customer asks to invest an amount slightly below a fund's next breakpoint. The representative knows this but says nothing and processes the order, earning a higher commission. What has the representative done? → *Engaged in breakpoint selling, which is not allowed*
+- **09 Q34** A customer's new fund purchase falls short of the next breakpoint on its own, but crosses it when added to shares of the same fund the customer already owns. The fund offers rights of accumulation. Which statement is accurate? → *Rights of accumulation let the existing shares count toward the breakpoint*
+- **09 Q35** A fund charges a 5% front-end load on purchases under $25,000 and 4.25% on purchases from $25,000 to $49,999. A customer invests $40,000. How much does the breakpoint save the customer compared with paying the 5% rate? → *$300.00*
+- **09 Q36** A customer signs a letter of intent to reach a fund's breakpoint through purchases over the coming months but stops short. What may the fund do? → *Collect the higher load after the fact, redeeming shares if needed*
+- **09 Q37** Which statement about breakpoint eligibility is accurate? → *Each fund sets its own rules, which may count a household's holdings*
+- **09 Q38** Where would a customer look to find a fund's breakpoint amounts? → *In the prospectus, often under sales charge discounts*
+- **09 Q39** Where does an insurer hold the money a variable annuity owner puts into the contract's investment options? → *In a separate account whose results reflect only its own investments*
+- **09 Q40** During the accumulation phase, how are a variable annuity owner's purchase payments credited? → *As accumulation units, at the unit value next determined*
+- **09 Q41** In the payout phase, a variable annuity's separate account earns a net return above the contract's assumed investment return. What happens to the next variable payment? → *It increases*
+- **09 Q42** A variable annuity owner annuitizes, and the account is converted into annuity units. With no transfers between options, which is accurate during the payout period? → *The unit count is fixed, while the unit value varies*
+- **09 Q43** A customer bought a variable annuity two years ago and now wants to withdraw a large part of its value. Which contract charge is the customer most likely to face? → *A surrender charge*
+- **09 Q44** A variable annuity owner dies during the accumulation phase. The owner paid in $90,000 and took no withdrawals, and the account is now worth $70,000. The contract's death benefit is the greater of the account value or purchase payments minus withdrawals. What does the beneficiary receive? → *$90,000*
+- **09 Q45** How are the earnings inside a variable annuity taxed? → *When withdrawn or paid out, as ordinary income*
+
+## 10-other-products.md (34 items)
+
+- **10 Q1** Why is an interest in a state's 529 savings plan treated as a municipal security instead of being registered as a mutual fund? → *Its government issuer would be an investment company but for a statutory exemption*
+- **10 Q2** A family opens a 529 savings account on the plan's own website, without using a broker-dealer. Under MSRB Rule G-45, how is this plan being marketed? → *Direct-sold*
+- **10 Q3** A dealer acts as underwriter for three municipal fund securities: a 529 savings plan, an ABLE program and a local government investment pool. For which one does Rule G-45 not require Form G-45 reporting? → *The local government investment pool*
+- **10 Q4** A private university wants to start its own 529 plan. Which type may it offer? → *A prepaid tuition plan*
+- **10 Q5** How are a 529 savings plan's contributions and earnings treated for federal income tax? → *Contributions are not deductible; earnings spent on qualified expenses are untaxed*
+- **10 Q6** A 529 account owner withdraws money to buy a car that has nothing to do with the beneficiary's schooling. How is the withdrawal taxed federally? → *The earnings part is taxable income, and a 10% additional tax generally applies*
+- **10 Q7** A representative sells a customer an interest in another state's 529 savings plan. What must the dealer disclose at or before the time of trade? → *Home-state tax or other benefits may be available only through the home state's plan*
+- **10 Q8** A customer is choosing among A, B and C share classes of the same 529 investment option. Which fact about the beneficiary does the MSRB treat as especially relevant to that choice? → *How many years remain until withdrawals are expected to begin*
+- **10 Q9** An account owner wants to move a 529 savings account to a different state's plan, keeping the same beneficiary and avoiding adverse federal tax. How often may the owner make this kind of rollover? → *No more often than once a year*
+- **10 Q10** A beneficiary is enrolled at an eligible college. Which payment from the 529 account counts as a qualified expense? → *A computer and internet service the student uses while enrolled*
+- **10 Q11** Which investors put money into a local government investment pool? → *State and local government entities investing their public funds*
+- **10 Q12** The beneficiary of an ABLE account works, and her employer made no contribution for her this year to a 401(a), 403(a), 403(b) or 457(b) plan. Beyond the regular annual limit, what may she add to the account? → *Her own pay, capped at the federal poverty line for a household of one*
+- **10 Q13** A parent owns a 529 account for a child who now qualifies as the beneficiary of an ABLE account. What does federal tax law allow? → *A rollover into the ABLE account of the child or a family member, limited in amount*
+- **10 Q14** Which statement about a local government investment pool is accurate? → *It is a trust that pools the public money of participating governments*
+- **10 Q15** Under FINRA Rule 2310, what makes a program a direct participation program? → *It provides flow-through tax consequences to its investors*
+- **10 Q16** An investor buys units of an oil and gas limited partnership and takes no part in running it. What is the investor's role? → *Limited partner*
+- **10 Q17** A representative holds written discretionary authority over a customer's account and wants to buy units of a non-listed limited partnership for it. What does Rule 2310 require first? → *The customer's prior written approval of that specific transaction*
+- **10 Q18** Before recommending an unlisted DPP, a representative must have reasonable grounds to believe which fact about the customer? → *The customer's net worth can sustain the program's risks, including illiquidity*
+- **10 Q19** Owners of rental buildings want to defer capital gains tax by exchanging into a share of a larger property run by a sponsor. Which privately placed interest is built for this? → *Tenants-in-common interests in the property*
+- **10 Q20** A customer's account statement shows a per-share estimated value for a non-traded DPP. Under Rule 2310, what else must the issuer have agreed to disclose about that value? → *The method used to develop the value and the date of the valuation*
+- **10 Q21** To be taxed as a REIT for a year, what minimum share of its REIT taxable income (figured without net capital gain) must a trust pay out as dividends? → *90%*
+- **10 Q22** A REIT's portfolio is made up of mortgages and real estate loans, and its income is mostly interest. Which kind of REIT is it? → *A mortgage REIT*
+- **10 Q23** Compared with a listed REIT, which risk is particular to a registered, non-listed REIT? → *Its shares usually cannot be sold quickly in an open market*
+- **10 Q24** A REIT is not registered with the SEC, and its shares are sold only through a private offering. Which type of REIT is it? → *A private REIT*
+- **10 Q25** How does a qualifying REIT avoid having its distributed income taxed twice? → *It deducts the dividends it pays when it figures its own taxable income*
+- **10 Q26** Which investors are hedge funds generally limited to? → *Accredited investors or qualified purchasers, depending on the fund's structure*
+- **10 Q27** A hedge fund's offering memorandum describes a one-year lock-up period. What does that mean for an investor? → *The investor cannot cash in shares during that period*
+- **10 Q28** Which fee structure does Investor.gov describe as typical for a hedge fund? → *An asset management fee on NAV plus a performance fee on the fund's profits*
+- **10 Q29** A private fund takes controlling stakes in operating companies, works to improve them, and expects to hold each investment for 10 years or more. What kind of fund is it? → *A private equity fund*
+- **10 Q30** How does a retail investor usually buy shares of an ETF? → *Through a broker, on an exchange, at the market price during the day*
+- **10 Q31** A customer compares an ETN with an ETF that tracks the same index. Which risk does the ETN carry that the ETF does not? → *The issuer's credit risk, because the note is unsecured debt*
+- **10 Q32** A customer buys a 2x leveraged ETF and plans to hold it for a year, expecting twice the index's return for the year. What is the main problem with that plan? → *It resets daily, so its yearly result can stray far from twice the index's*
+- **10 Q33** A 2x leveraged ETF starts at $50 per share. Its index falls 10% on day one and rises 10% on day two, and the fund meets its daily objective both days. What is the fund's share value after day two? → *$48*
+- **10 Q34** An ETF's adviser tries to match the return of a selected index rather than pick securities. Which statement about this ETF is most accurate? → *It is passively managed, which usually means less trading and lower fees*
+
+## 11-investment-risks.md (25 items)
+
+- **11 Q1** Which description fits capital risk? → *The chance of losing part or all of the money originally invested*
+- **11 Q2** A customer buys shares of a stock mutual fund through the brokerage arm of her bank. The fund later loses a third of its value in a market decline. Which statement is accurate? → *Neither FDIC insurance nor SIPC covers a drop in market value*
+- **11 Q3** A rating agency lowers its rating on a company's bonds after the company reports shrinking cash flow and heavy new borrowing. Which risk has increased for the bondholders? → *Credit (default) risk*
+- **11 Q4** Which term in a corporate bond's indenture is designed to reduce the bondholders' credit risk? → *A covenant limiting how much more the issuer may borrow*
+- **11 Q5** An investor bought a 4% corporate bond at its face value. Market interest rates have since risen well above 4%, and the investor now needs to sell the bond before it matures. What is the most likely result? → *The bond sells for less than its face value*
+- **11 Q6** Four bonds have the same credit quality. Which one carries the most interest-rate risk? → *A twenty-five-year bond with a 2% coupon*
+- **11 Q7** A customer buys a ten-year U.S. Treasury note, planning to hold it until it matures. Two years later, market rates have risen and the note's price has fallen. Which statement is accurate? → *If held to maturity, the note still repays its face value plus the interest due*
+- **11 Q8** A retiree lives on interest from a ladder of one-year bank CDs. Over the past three years, market rates have fallen steadily, and each CD that matures is renewed at a lower rate. Which risk is the retiree experiencing? → *Reinvestment risk*
+- **11 Q9** Why do callable bonds often offer a higher return than otherwise similar bonds that cannot be called? → *The investor bears the risk of early repayment when rates are low*
+- **11 Q10** An investor holds a mortgage-backed security. Mortgage rates fall sharply, and many homeowners in the pool refinance their loans. What is the most likely effect on the investor? → *Principal comes back early and must be reinvested at lower rates*
+- **11 Q11** Which holding exposes an investor most directly to prepayment risk? → *A mortgage-backed pass-through certificate*
+- **11 Q12** A 62-year-old customer expects to live another 30 years. Worried about losing money, she keeps all of her savings in insured bank CDs and a savings account. Which risk is her plan most exposed to? → *Inflation risk from rising prices eroding her savings*
+- **11 Q13** A customer wants a government security whose value is designed to keep up with rising consumer prices. Which security fits? → *Treasury Inflation-Protected Securities (TIPS)*
+- **11 Q14** A customer puts $20,000 into a one-year CD that pays 3%. Over the same year, the prices of the goods she buys rise 5%. At year end, how far short is her CD balance of the amount needed to buy what $20,000 bought at the start? → *$400*
+- **11 Q15** A customer owns a corporate bond from a small, financially sound issuer. The bond rarely trades. When the customer needs cash quickly, the only bids are well below what the bond's rate and credit quality would justify. Which risk does this show? → *Liquidity risk*
+- **11 Q16** Which holding most likely carries the greatest liquidity risk? → *A rarely traded bond of a small issuer, not exchange-listed*
+- **11 Q17** A U.S. investor buys shares of a company based in Japan. Over the year, the shares rise 8% in yen on the Tokyo market, yet the investor's holding is worth less in dollars than she paid. Which risk explains the result? → *Currency (exchange-rate) risk*
+- **11 Q18** After a sudden change of government, a foreign country announces heavy new taxes on companies owned by foreign investors. Shares of those companies fall sharply. Which risk is this most directly? → *Political risk*
+- **11 Q19** Congress passes a law that imposes a new tax on every company in one industry. Stocks across that industry decline the next day. Which risk does this illustrate? → *Legislative or regulatory risk*
+- **11 Q20** An investor holds 50 stocks spread across many industries. During a recession, the broad stock market falls about 25%, and her portfolio falls by about the same amount. Which risk did her diversification fail to reduce? → *Market (systematic) risk*
+- **11 Q21** Which event is an example of non-systematic risk? → *One company recalls its main product and its stock falls while the market is flat*
+- **11 Q22** A customer began with a portfolio of 60% stocks and 40% bonds. After a strong year for stocks, the account holds $90,000 in stocks and $30,000 in bonds. How much stock must she sell, moving the proceeds to bonds, to restore her 60/40 allocation? → *$18,000*
+- **11 Q23** A customer owns 500 shares of a stock that has risen sharply. She expects a possible short-term decline but does not want to sell the shares. Which strategy hedges her position? → *Buying put options on the same stock*
+- **11 Q24** An investor wants to reduce the risk that problems at a single company will badly damage his portfolio. Which action addresses that risk most directly? → *Spreading his money across many companies in different industries*
+- **11 Q25** Which statement about hedging is accurate? → *It can offset a possible loss but usually adds cost*
+
+## 12-trading-settlement.md (50 items)
+
+- **12 Q1** A customer wants to buy 200 shares as soon as possible and will accept whatever price the market offers. Which order fits? → *A market order to buy*
+- **12 Q2** A customer enters a sell limit order at $40. At which of these prices could the order be filled? → *$40.20*
+- **12 Q3** A customer bought shares at $50, and they now trade at $65. She wants to keep most of the gain if the price drops back toward $60, without watching the screen. Which order fits? → *A sell stop at $60*
+- **12 Q4** What happens to a stop order once the stock reaches the stop price? → *It becomes a market order*
+- **12 Q5** An investor sold a stock short at $35. Which order would limit the loss if the stock starts to climb? → *A buy stop above the current price*
+- **12 Q6** A customer enters a sell stop-limit order with a stop of $45 and a limit of $44.50. Bad news hits, and the stock drops straight from $46 to $43 and stays there. What is the likely result? → *The order becomes a limit order at $44.50 and may go unfilled*
+- **12 Q7** A customer enters a limit order without naming how long it should last, and it does not execute during regular trading hours. What happens to it? → *It expires at the end of the trading day*
+- **12 Q8** Which statement correctly compares a market order with a limit order? → *A limit order controls the price but may not be executed*
+- **12 Q9** A customer enters a buy limit order marked good-til-canceled. How long does the order stay open? → *Until it is filled or the customer cancels it*
+- **12 Q10** A stock is quoted 20.10 bid, 20.25 ask. A customer places a market order to buy. At about what price should the customer expect to buy? → *$20.25*
+- **12 Q11** A stock is quoted 14.60 bid, 14.75 ask. What is the spread? → *$0.15*
+- **12 Q12** A broker-dealer sells a customer 300 shares out of the firm's own inventory. In what capacity is the firm acting, and how is it paid? → *As principal, through a markup in the price*
+- **12 Q13** A customer asks her firm to buy 100 shares. The firm sends the order to an exchange, where it is matched with another investor's sell order, and charges the customer a fee for the service. What role did the firm play? → *Agent, earning a commission*
+- **12 Q14** Where must a broker-dealer tell a customer whether it acted as agent or as principal on a particular trade? → *On the trade confirmation*
+- **12 Q15** A customer sells shares to a dealer, which buys them for its own inventory. How is the dealer compensated? → *By a markdown, which lowers the price the customer receives*
+- **12 Q16** What does a firm that makes a market in a stock do? → *Stands ready to buy and sell continuously at prices it quotes*
+- **12 Q17** An investor who owns no shares of a company expects its stock price to fall and wants to profit from the drop. Which strategy matches that view? → *Borrow the shares and sell them short*
+- **12 Q18** What is the maximum potential loss on a short sale of common stock? → *Unlimited, because the price can keep rising*
+- **12 Q19** An investor sells a stock short at $60 a share and later buys it back at $45. Ignoring commissions and interest, what is the gain per share? → *$15*
+- **12 Q20** A customer buys 300 shares at $25 in a cash account. What is the most the customer can lose on this position? → *The $7,500 paid for the shares*
+- **12 Q21** Under Regulation SHO, what must a broker-dealer do before it effects a customer's short sale of an equity security? → *Have reasonable grounds to believe the shares can be borrowed*
+- **12 Q22** Which describes a "naked" short sale? → *A short sale where no borrowing was arranged in time for delivery*
+- **12 Q23** An investor buys a stock at $40, receives $2 in dividends while holding it, and sells it at $46. Ignoring taxes and costs, what is the total return? → *20%*
+- **12 Q24** A customer bought shares at $30. They now trade at $45, and the customer has not sold any. How is the $15 per-share increase described? → *An unrealized gain that becomes a capital gain only when sold*
+- **12 Q25** A customer buys 200 shares at $50 a share and pays a $20 commission. What is the customer's cost basis for the position? → *$10,020*
+- **12 Q26** An investor sells stock eight months after buying it, at a gain. How is the gain classified? → *Short-term, because it was held one year or less*
+- **12 Q27** What is a qualified dividend? → *An ordinary dividend that is taxed at the lower capital gain rates*
+- **12 Q28** A company that has no current or accumulated earnings makes a distribution to its shareholders. It qualifies as a return of capital. What is the effect on a shareholder? → *It reduces the shareholder's adjusted cost basis*
+- **12 Q29** Which amount equals one basis point? → *One one-hundredth of a percentage point*
+- **12 Q30** Which measure of an investment's performance includes both the income received and the change in price? → *Total return*
+- **12 Q31** A company distributes additional shares of its own stock to its shareholders instead of paying cash. What is this distribution called? → *A stock dividend*
+- **12 Q32** During the year a customer's account earned $300 of bond interest and $200 of dividends. Shares the customer still holds rose $1,000 in value, and shares sold during the year produced a $500 gain. How much is realized capital gain? → *$500*
+- **12 Q33** A company sets a record date of Wednesday, June 9, 2027 for its next dividend. No market holiday falls that week. Under T+1 settlement, what is the ex-dividend date? → *Wednesday, June 9, 2027*
+- **12 Q34** A dividend's record date falls on Sunday, September 12, 2027. No market holiday falls that week. What is the ex-dividend date? → *Friday, September 10, 2027*
+- **12 Q35** An investor buys a stock on its ex-dividend date. Who receives the upcoming dividend? → *The seller, because the buyer bought on the ex-date*
+- **12 Q36** For a cash dividend on a stock under T+1 settlement, which list puts the dividend dates in order from first to last? → *Declaration date, ex-date and record date together, payable date*
+- **12 Q37** A company declares a special cash dividend equal to about a third of its stock's value. How is the ex-dividend date set? → *One business day after the dividend is paid*
+- **12 Q38** A customer buys shares in a regular-way trade on a Friday. No market holiday falls on that Friday or the following Monday or Tuesday. When does the trade settle? → *Monday, the next business day*
+- **12 Q39** Which rule sets the standard settlement cycle for most broker-dealer trades in stocks and corporate bonds? → *SEC Rule 15c6-1*
+- **12 Q40** A customer buys a municipal bond in a trade marked for cash settlement. When does the trade settle? → *On the trade date*
+- **12 Q41** An issuer sells stock to an underwriter in a firm-commitment offering, and the deal is priced at 6 p.m. Eastern time. Absent a different agreement, what is the latest settlement date Rule 15c6-1 allows for this sale? → *The second business day after the trade*
+- **12 Q42** Under Rule 15c6-1, which settlement arrangement for a stock trade is permitted? → *A later date that both parties expressly agree to when the trade is made*
+- **12 Q43** What does it mean for a security to be held in book-entry form? → *Ownership is transferred by a bookkeeping entry, with no certificate issued*
+- **12 Q44** A customer owns 150 shares trading at $80, with a cost basis of $60 a share. The company completes a 2-for-1 stock split. What does the customer hold afterward? → *300 shares at $40, with a basis of $30 a share*
+- **12 Q45** A customer owns 900 shares trading at $4, with a cost basis of $5 a share. The company completes a 1-for-3 reverse stock split. What does the customer hold afterward? → *300 shares at $12 each*
+- **12 Q46** A customer owns 200 shares trading at $60, with a cost basis of $45 a share. The company completes a 3-for-2 stock split. What is the customer's cost basis per share afterward? → *$30*
+- **12 Q47** An outside company announces that for the next several weeks it will buy shares from any holder of a target company at a fixed price above the current market. What is this? → *A third-party tender offer*
+- **12 Q48** A shareholder tenders her shares in a tender offer and then changes her mind while the offer is still open. Which protection lets her take the shares back? → *Withdrawal rights*
+- **12 Q49** Two public companies agree to merge. Typically, whose approval is needed, and what sets that requirement? → *A majority of the target's outstanding shares, under state law*
+- **12 Q50** A shareholder of record cannot attend the company's annual meeting but wants her shares voted for two board nominees. What lets her do that? → *Signing a proxy card that instructs another person how to vote her shares*
+
+## 13-accounts.md (40 items)
+
+- **13 Q1** A broker-dealer opens a retail account for a new customer. Before the first trade settles, which fact must the firm make reasonable efforts to obtain under Rule 4512? → *Whether the customer is associated with another FINRA member firm*
+- **13 Q2** A new customer declines to name a trusted contact person when opening an individual account. What may the firm do? → *Open the account, having made reasonable efforts to obtain a name*
+- **13 Q3** A corporation opens a brokerage account. Beyond the information kept for every account, what must the firm record because the customer is a legal entity? → *The names of the people authorized to transact business for it*
+- **13 Q4** A customer buys stock in a cash account on a Monday, and no holiday falls that week. Under Regulation T, by which day must the firm receive full payment? → *Thursday*
+- **13 Q5** In a cash account, a customer buys shares and sells them two days later, before paying for the purchase. What consequence does Regulation T attach to this? → *For 90 calendar days, the customer loses the right to pay after the trade date*
+- **13 Q6** A cash-account customer has not paid for a purchase by the end of the payment period, and the firm has no extension. What must the firm do? → *Promptly cancel or liquidate the unpaid purchase*
+- **13 Q7** A customer buys $18,000 of a margin-eligible stock in a margin account. What is the smallest deposit Regulation T requires? → *$9,000*
+- **13 Q8** Which body sets the initial margin percentage that Regulation T requires on a stock purchase? → *The Federal Reserve Board*
+- **13 Q9** A customer opens a new margin account and buys $3,000 of stock. What is the smallest deposit that satisfies both Regulation T and FINRA Rule 4210? → *$2,000*
+- **13 Q10** What does FINRA Rule 4210's maintenance requirement for a long margin position measure? → *Whether equity stays at least 25% of the securities' current market value*
+- **13 Q11** A firm is opening an account for a customer who wants to buy listed calls. Before it may accept that first options order, what must have happened? → *The customer has received the options disclosure document and the account is approved for options*
+- **13 Q12** A branch office manager who is not options-qualified approves a customer's options account. What else does Rule 2360 require? → *An options principal must approve or disapprove it within ten business days*
+- **13 Q13** A registered representative wants to choose which stocks to buy for a customer, and in what amounts, without calling the customer first. What does FINRA Rule 3260 require before the representative may do this? → *The customer's prior written authorization, and the firm's written acceptance of the account*
+- **13 Q14** A customer tells a representative: "Buy 400 shares of the stock we discussed today, and use your judgment on when and at what price." No written authorization is on file. How is this order treated? → *As time-and-price discretion, which is valid through the end of that business day*
+- **13 Q15** For a discretionary account, which record does Rule 4512 add to the information kept for every account? → *The dated signature of each associated person authorized to exercise discretion*
+- **13 Q16** A customer's account charges one annual fee, based on the account's market value, that covers management, trade execution and administration. What kind of account is this? → *A wrap account*
+- **13 Q17** A retired customer makes two or three trades a year and plans to hold them for a long time. A representative proposes moving the customer into an asset-based fee account. What fact matters most to whether that fits? → *The fee would be charged each year even though the customer rarely trades*
+- **13 Q18** A grandparent opens and funds a 529 savings account, naming a grandchild as the beneficiary. Who controls the money in the account? → *The grandparent, who opened the account, until the money is withdrawn*
+- **13 Q19** Who is the designated beneficiary of an ABLE account, and how are its distributions treated when spent for their intended purpose? → *An eligible person with a disability; distributions are tax-free for qualified disability expenses*
+- **13 Q20** Two siblings share a JTWROS account. One sibling dies. What happens to the account? → *It passes to the surviving sibling without going through probate*
+- **13 Q21** Three business partners hold a brokerage account as tenants in common. One of them dies. Where does that partner's share go? → *Under the deceased partner's will or estate plan*
+- **13 Q22** A widowed customer holds an individual account and wants it to go to her daughter at her death without probate, while keeping full control during her life. Which registration fits? → *Individual with a transfer-on-death beneficiary designation*
+- **13 Q23** A married couple registers their brokerage account JTWROS. What does each owner hold? → *An equal right to the account's assets*
+- **13 Q24** A person calls a firm to place orders in an account registered to a family trust. What does the firm need to confirm first? → *That the caller is named as the trustee with authority to act for the trust*
+- **13 Q25** What distinguishes an irrevocable trust from a revocable trust? → *By its terms, an irrevocable trust cannot be modified, amended or revoked*
+- **13 Q26** A corporation with total assets of $80 million opens an account. Under Rule 4512, which requirement does not apply to it? → *Obtaining the name of a trusted contact person*
+- **13 Q27** An aunt deposits shares into a UTMA account for her nephew. A year later she wants the shares back. What applies? → *She may not, because a gift to a custodial account is irrevocable*
+- **13 Q28** A custodial account's beneficiary reaches the age at which the state's statute ends the custodianship. What should the firm expect to do? → *Retitle the account in the beneficiary's name, or open a new account for the beneficiary*
+- **13 Q29** Who manages the assets in an UGMA account while the beneficiary is a minor? → *The custodian, for the minor's benefit*
+- **13 Q30** A 52-year-old with $90,000 of wages wants to make the largest IRA contribution allowed for tax year 2026. How much may she contribute in total to her traditional and Roth IRAs? → *$8,600*
+- **13 Q31** A 22-year-old student earned $4,000 in wages in 2026 and has no other income. What is the most he may contribute to an IRA for tax year 2026? → *$4,000*
+- **13 Q32** Which statement correctly compares a traditional IRA with a Roth IRA? → *Roth IRA contributions are not deductible, but qualified Roth distributions are tax-free*
+- **13 Q33** A 50-year-old opened her first Roth IRA eight years ago. She withdraws some of its earnings to remodel a kitchen. Why is this not a qualified distribution? → *She is under 59½, and none of the other qualifying events applies*
+- **13 Q34** A customer takes a check for the full balance of one traditional IRA, meaning to deposit it in a traditional IRA at another firm. To keep the move tax-free, by when must she complete the deposit? → *By the 60th day after she receives the distribution*
+- **13 Q35** In March a customer completed a 60-day rollover from one of his traditional IRAs to another. In June he wants to move a second traditional IRA to a new firm. How can he do it without breaking the rollover limit? → *By a trustee-to-trustee transfer, which is not limited in number*
+- **13 Q36** A worker leaving her job asks her 401(k) plan to send her a check for her vested balance, which she plans to roll into an IRA. What must the plan do? → *Withhold 20% of the eligible rollover distribution*
+- **13 Q37** A 35-year-old employee wants to make the largest elective deferral to her 401(k) plan allowed for tax year 2026. What is the limit? → *$24,500*
+- **13 Q38** Which employer may offer its employees a 403(b) plan? → *A public school district*
+- **13 Q39** An IRA owner turned 73 in 2026. By what date must she take her first required minimum distribution? → *April 1, 2027*
+- **13 Q40** A 76-year-old customer holds both a traditional IRA and a Roth IRA that he opened himself. Which account requires him to take minimum distributions this year? → *The traditional IRA, but not the Roth IRA*
+
+## 14-aml-records-privacy.md (32 items)
+
+- **14 Q1** A person who runs an illegal gambling operation begins depositing its cash proceeds into several bank and brokerage accounts. Which stage of money laundering does this represent? → *Placement*
+- **14 Q2** Which activity describes the layering stage of money laundering? → *Money is wired through many accounts to hide its origin*
+- **14 Q3** After months of transfers among overseas accounts, a launderer uses the funds to buy an office building, and the rent it collects now appears to be ordinary business income. Which stage does the purchase represent? → *Integration*
+- **14 Q4** Which federal law is the foundation of U.S. anti-money laundering reporting, and which agency administers it? → *The Bank Secrecy Act, administered by FinCEN*
+- **14 Q5** Under FINRA Rule 3310, who must approve a member firm's written anti-money laundering program? → *A member of the firm's senior management, in writing*
+- **14 Q6** A broker-dealer carries accounts for retail customers. How often must its AML program be independently tested under FINRA Rule 3310? → *Once each calendar year*
+- **14 Q7** An individual applies to open a brokerage account. Under the firm's customer identification program, which information must the firm obtain, at a minimum, before opening the account? → *Name, date of birth, address and an ID number*
+- **14 Q8** For a broker-dealer, a suspicious transaction must be reported on a SAR when it involves or aggregates funds or other assets of at least what amount? → *$5,000*
+- **14 Q9** A firm's surveillance staff first detects facts that may justify a SAR, and the customer involved is identified the same day. What is the latest the firm may file the SAR? → *30 calendar days after initial detection*
+- **14 Q10** A firm recently filed a SAR about a customer's trading. The customer calls her registered representative and asks whether the firm has reported anything about her account. What should the representative do? → *Decline to say whether any such report exists*
+- **14 Q11** A broker-dealer detects wire activity in an account that appears to be financing terrorism. In addition to filing a SAR on time, what must the firm do? → *Telephone an appropriate law enforcement authority at once*
+- **14 Q12** During one business day, a customer deposits $6,000 in cash in the morning and $4,500 in cash in the afternoon. What must the firm do? → *File a CTR because the day's cash deposits total $10,500*
+- **14 Q13** A firm must file a currency transaction report. Within what period after the transaction is it due? → *15 calendar days*
+- **14 Q14** A customer holding $27,000 in cash asks to deposit $9,000 on each of three days so that "no paperwork gets filed." Which statement is accurate? → *The plan is structuring and is an unlawful attempt to evade CTR reporting*
+- **14 Q15** What is the SDN list? → *OFAC's list of individuals and entities whose property is blocked*
+- **14 Q16** A broker-dealer matches a new customer to the SDN list and blocks the account's assets. Within what period must the firm report the blocked property to OFAC? → *10 business days*
+- **14 Q17** A corporation applying for an account does not appear on the SDN list, but two persons who are on the list together own 60 percent of it. How does OFAC treat the corporation's property? → *Blocked, since listed persons together own 50 percent or more*
+- **14 Q18** Under SEC Rule 17a-4, which of these records must a broker-dealer preserve for at least six years? → *Its general ledger of assets and liabilities*
+- **14 Q19** For at least how long must a broker-dealer preserve its order tickets (memoranda of brokerage orders)? → *3 years*
+- **14 Q20** A customer closes her account. For at least how long after the closing must the firm keep the records on the terms and conditions of opening and maintaining that account? → *6 years after the account closes*
+- **14 Q21** Which records must a broker-dealer keep for the life of the firm? → *Its articles of incorporation, minute books and Forms BD*
+- **14 Q22** A customer buys shares of a listed stock through a broker-dealer. Under SEC Rule 10b-10, when must the firm give or send the customer a written confirmation of the trade? → *At or before completion of the transaction*
+- **14 Q23** Which item must appear on a customer's trade confirmation under SEC Rule 10b-10? → *Whether the firm acted as agent or as principal*
+- **14 Q24** A customer asks her broker-dealer to hold her mail for five months while she travels, and in her written request she gives convenience as the reason. Under FINRA Rule 3150, what is the problem with the request? → *Holds over three months need an acceptable reason, and convenience is not one*
+- **14 Q25** Under SEC Rule 15c3-3, which securities must a broker-dealer promptly obtain and keep in its physical possession or control? → *Customers' fully paid securities and excess margin securities*
+- **14 Q26** What is the purpose of a broker-dealer's Special Reserve Bank Account for the Exclusive Benefit of Customers? → *To set aside, for customers' benefit, money the firm owes them*
+- **14 Q27** Under FINRA Rule 4370, who must approve a member firm's business continuity plan? → *A member of senior management who is a registered principal*
+- **14 Q28** How must a member firm tell customers about its business continuity plan under FINRA Rule 4370? → *In writing at account opening, on its website, and by mail on request*
+- **14 Q29** Under Regulation S-P, which of these is nonpublic personal information about a brokerage customer? → *The customer's account balance and payment history with the firm*
+- **14 Q30** An individual opens a new brokerage account. Under Regulation S-P, when must the firm give her its initial privacy notice? → *No later than when the customer relationship is established*
+- **14 Q31** A broker-dealer learns that customers' sensitive information has been, or is reasonably likely to have been, accessed without authorization. Absent a delay requested by the U.S. Attorney General, under the amended Regulation S-P what is the latest it may notify affected individuals? → *30 days after becoming aware of the incident*
+- **14 Q32** Outside the rule's exceptions, a broker-dealer wants to share a consumer's nonpublic personal information with a nonaffiliated marketing company. Under Regulation S-P, what must the firm do first? → *Give the consumer notice and a reasonable opportunity to opt out*
+
+## 15-communications-best-interest.md (24 items)
+
+- **15 Q1** A broker-dealer posts a written commentary about interest rates on the public section of its website, where anyone can read it. How does FINRA classify the commentary? → *Retail communication*
+- **15 Q2** Under FINRA's communications rule, which of these recipients is an institutional investor? → *A county government*
+- **15 Q3** A firm prepares a written market piece for its pension plan clients. It has reason to believe the plans will hand copies to their individual members. How must the firm treat the piece? → *It may not treat the piece as an institutional communication*
+- **15 Q4** In the past 30 calendar days, a registered representative has emailed the same written note to 17 retail investors. At most, how many more retail investors can receive the note within that same 30-day window while it remains correspondence? → *8*
+- **15 Q5** A firm has drafted a newspaper advertisement for its brokerage services. Who must approve it, and when? → *A qualified registered principal, before the earlier of first use or filing with FINRA*
+- **15 Q6** A broker-dealer became a FINRA member four months ago. It plans to run a radio advertisement for its brokerage services. What filing duty applies? → *File it with FINRA at least 10 business days before first use*
+- **15 Q7** Which statement in a retail communication breaks FINRA's content standards? → *A promise that a fund will keep paying its current yield next year*
+- **15 Q8** A member firm publishes equity research reports and also runs an investment banking business. Which practice must its procedures prohibit? → *Investment banking staff reviewing and approving a report before publication*
+- **15 Q9** A registered representative emails a written note to six retail customers. Which requirement applies to the note under FINRA's communications rule? → *It is subject to the firm's supervision and review procedures*
+- **15 Q10** At 8:30 a.m. Eastern time, a representative in New York wants to cold-call a prospect at home in California. The prospect has no relationship with the firm and has given no permission to call. May the representative make the call now? → *No, because it is before 8 a.m. at the prospect's location*
+- **15 Q11** A broker-dealer hires an outside telemarketing company to make sales calls for it. The company keeps calling a person who asked to be put on the do-not-call list. Who is responsible for the failure under FINRA's telemarketing rule? → *The broker-dealer, because using an outside company does not shift its duty to comply*
+- **15 Q12** A person's number is on the national do-not-call registry, and the person has never asked this firm to stop calling. Which fact lets the firm's representative call the number for a sales purpose? → *The person bought a bond through this firm 14 months ago*
+- **15 Q13** A customer with an active account asks the firm to put her on its do-not-call list but keeps the account open. What is the effect on the firm's sales calls to her? → *The firm may no longer rely on its business relationship to call her*
+- **15 Q14** A representative places an outbound sales call to a prospect. What must the representative tell the person who answers? → *The caller's and firm's names, a firm contact, and the call's sales purpose*
+- **15 Q15** A representative recommends a stock purchase to four different clients. For which client does Regulation Best Interest apply to the recommendation? → *A retired teacher investing her own savings for household needs*
+- **15 Q16** A broker-dealer runs a one-month contest that pays a bonus to the representative who sells the most shares of one particular fund. Which Reg BI component obligation requires the firm to identify and eliminate this contest? → *The conflict of interest obligation*
+- **15 Q17** Under Regulation Best Interest, when must a broker-dealer give a retail customer the required written disclosure about a recommendation? → *Before or at the time the recommendation is made*
+- **15 Q18** Under the care obligation of Regulation Best Interest, what must a representative do before recommending a complex product to any retail customer? → *Understand its risks, rewards and costs, and believe it fits some retail customers*
+- **15 Q19** A new retail investor contacts a broker-dealer. When must the firm deliver its Form CRS? → *By the earliest of a recommendation, an order or an account opening*
+- **15 Q20** A broker-dealer amends its Form CRS. Within how many days after the amendments are required must it communicate the changes to its existing retail customers? → *60 days*
+- **15 Q21** Under FINRA's know-your-customer rule, when must a firm use reasonable diligence to know the essential facts about a customer? → *When the account is opened and while it is maintained*
+- **15 Q22** A representative recommends a newly issued structured product to several customers without learning how its payout works or what could make it lose value. Which suitability obligation has the representative failed? → *Reasonable-basis suitability*
+- **15 Q23** A supervisor is checking a customer account for a possible quantitative suitability problem. Which evidence bears most directly on that question? → *High turnover and cost-equity ratio, with frequent in-and-out trades*
+- **15 Q24** Standing alone, which communication falls outside FINRA's suitability rule? → *A brochure on diversification and dollar cost averaging that names no security*
+
+## 16-prohibited-activities.md (40 items)
+
+- **16 Q1** Which description fits market manipulation as the SEC uses the term? → *Conduct that artificially affects the supply of or demand for a security*
+- **16 Q2** An investor controls two brokerage accounts and buys a stock in one while selling the same number of shares in the other, so the trades show up on the tape. What is this practice called? → *A wash trade*
+- **16 Q3** Two traders at different firms agree that one will enter an order to sell 20,000 shares of a small stock at 2:15 p.m. while the other enters an order to buy 20,000 shares at the same price. What does this describe? → *Matched orders*
+- **16 Q4** A group posts messages on several stock forums claiming a tiny company is about to sign a huge contract. The price triples in a week, and the posters then sell all of their shares. Which scheme is this? → *A pump and dump*
+- **16 Q5** In the last two minutes of trading on the final day of a quarter, a portfolio manager places a series of small buy orders in a stock the fund holds, at rising prices. The fund's quarter-end value is based on closing prices. What is the likely violation? → *Marking the close*
+- **16 Q6** A trader enters several large sell orders at prices just above the market, intending to cancel them, so other traders think heavy selling is coming. When the price dips, the trader buys and then cancels the sell orders. What is this practice? → *Spoofing (layering)*
+- **16 Q7** A registered representative reads an unverified post claiming that a company's chief executive is about to be arrested, and calls customers urging them to sell before the news spreads. What is the main problem? → *Repeating an unconfirmed rumor to induce trades can be manipulation*
+- **16 Q8** A customer buys a stock in a cash account and sells it two days later, before paying for the purchase, planning to pay out of the sale proceeds. What does Regulation T require the firm to do? → *Freeze the account for 90 calendar days, requiring payment in full before purchases*
+- **16 Q9** An institutional customer tells a firm's trader it will sell 60,000 shares of a stock within the hour. Before the order reaches the market, the trader buys put options on that stock for his own account. Which rule does this conduct violate? → *FINRA Rule 5270, front running of block transactions*
+- **16 Q10** Under FINRA Rule 5270's guidance, a trade of at least how many shares is generally treated as a block transaction? → *10,000*
+- **16 Q11** A firm holds a customer's limit order to buy 500 shares at $20. The firm then buys 500 shares for its own inventory at $20 and leaves the customer's order unfilled. What has the firm done? → *Traded ahead of a customer order*
+- **16 Q12** A market maker displays a quote to sell a stock at $14.10. When another dealer tries to buy 100 shares at that price, the market maker refuses and raises its offer. What is this called? → *Backing away*
+- **16 Q13** A FINRA examiner suspects a representative has churned a customer's account. Which facts would most strongly support that finding? → *A high turnover rate, a high cost-equity ratio and frequent in-and-out trades*
+- **16 Q14** A representative buys a stock in a customer's nondiscretionary account without speaking to the customer, expecting good news. The stock rises 12% and the customer is pleased. How should this trade be classified? → *As unauthorized trading, a prohibited practice*
+- **16 Q15** Which trade is illegal insider trading as the SEC describes it? → *A company director buys shares after learning of a merger the board has not announced*
+- **16 Q16** Under the standard the SEC uses, when is a piece of information material? → *When a reasonable investor would likely consider it important*
+- **16 Q17** A company's chief financial officer tells a college friend over dinner that next week's earnings will badly miss forecasts. The friend sells her shares the next morning; the officer does not trade. Who may be liable for insider trading? → *Both the officer as tipper and the friend as tippee*
+- **16 Q18** An employee of a financial printing firm sets the type for a tender offer document and buys the target company's stock before the offer is announced. The employee has no relationship with the target. Which theory most directly reaches this trade? → *Misappropriation, because the employee used information taken from work*
+- **16 Q19** Under SEC Rule 10b5-2, receiving material nonpublic information from which person creates a duty of trust or confidence, unless the recipient shows there was no expectation of confidentiality? → *The recipient's sibling*
+- **16 Q20** A vice president learns of an unannounced product failure and sells shares the same day. She argues she sold to pay for a house, not because of the news. Under SEC Rule 10b5-1, how is her trade treated? → *As trading on the basis of the information, because she was aware of it*
+- **16 Q21** An individual is convicted of a willful violation of the Securities Exchange Act of 1934 for insider trading. What are the statute's maximum criminal penalties for an individual? → *A $5,000,000 fine and 20 years in prison*
+- **16 Q22** An insider uses material nonpublic information to buy shares and makes a profit of $45,000. What is the largest civil penalty a court may order under the Exchange Act's insider trading penalty section? → *$135,000*
+- **16 Q23** A broker-dealer's investment bankers are advising a company on a merger that has not been announced. Which practice helps the firm meet its legal duty to prevent misuse of that information? → *Keeping an information barrier between investment banking and sales and trading*
+- **16 Q24** Which consequence of insider trading can be imposed only through a criminal prosecution, rather than by FINRA or in an SEC civil action? → *A prison sentence*
+- **16 Q25** A broker-dealer is underwriting an initial public offering of common stock. Assuming none of these people is otherwise restricted, which one may buy shares of the new issue? → *The grandmother of a representative, who receives no support from him*
+- **16 Q26** An investment partnership wants to buy a new issue. Some of its partners are restricted persons. Under Rule 5130's de minimis exemption, what is the largest combined beneficial interest restricted persons may hold for the account still to qualify? → *10%*
+- **16 Q27** Before selling a new issue to a customer's account, a member must have obtained a representation of the account's eligibility within what period before the sale? → *12 months*
+- **16 Q28** A customer is nervous about a stock purchase. The representative says, "If this goes down, I'll cover the loss myself." What has the representative done? → *Made a guarantee against loss, which is prohibited*
+- **16 Q29** With written approval from her firm and the customer, a representative opens a joint account with a customer who is not a relative. She contributes $15,000 and the customer contributes $60,000. In what share may she take part in the account's profits and losses? → *20%*
+- **16 Q30** A representative tells a customer to buy shares of a mutual fund this week because the fund goes ex-dividend next week, "so you get the dividend right away." There is no specific tax or other benefit to the customer. What is this practice called? → *Selling dividends*
+- **16 Q31** Under FINRA Rule 3240, assuming the firm's written procedures allow it, which loan between a registered representative and a customer can be permitted? → *A loan from a customer that is a bank, made in its ordinary lending business*
+- **16 Q32** A representative tells a customer that a bond fund "has paid steady income for ten years," which is true, but does not mention that the fund lost 30% of its value last year. Which concept does this most clearly illustrate? → *An omission of a material fact that makes the statement misleading*
+- **16 Q33** A representative moves $8,000 from a customer's cash balance into another customer's account to meet that customer's margin call, planning to move it back the following week. Neither customer authorized the transfer. What is the violation? → *Improper use of customer funds*
+- **16 Q34** Under FINRA Rule 2165, a customer with no impairment becomes a specified adult at what age? → *65*
+- **16 Q35** A firm places a temporary hold on a disbursement from a 79-year-old customer's account because it suspects a new "caregiver" is exploiting her. If no extension applies and no regulator or court acts, the hold expires no later than how many business days after it was first placed? → *15*
+- **16 Q36** Which payment by a member firm is permitted under FINRA Rule 2040? → *Continuing commissions to a retired representative under a contract signed while registered that bars soliciting new business*
+- **16 Q37** A representative's unregistered sales assistant takes a call from a customer who wants to buy 300 shares of a stock right away. The representative is out of the office. What should the assistant do? → *Pass the order to a registered person rather than accept it*
+- **16 Q38** A customer who travels often signs several blank account forms and asks the representative to fill them in later "so I don't hold things up." The representative later completes and submits them. How should this be viewed? → *As improper use of signatures that makes the firm's records false*
+- **16 Q39** Under FINRA Rule 4511, a FINRA-required record for which no other rule sets a retention period must be kept for at least how many years? → *6*
+- **16 Q40** FINRA staff examining a firm send a registered representative a written request under Rule 8210 for copies of her emails with a customer. She decides not to respond because she believes she did nothing wrong. What is the result? → *Her failure to respond is itself a violation that FINRA can sanction*
+
+## 17-registration-conduct.md (54 items)
+
+- **17 Q1** A broker-dealer hires a new employee who will solicit new accounts and take customers' orders. What must be true before the employee begins that work? → *The employee is registered with FINRA in the appropriate category*
+- **17 Q2** A registered representative takes on new duties that require a second representative registration category. Which exam must she pass? → *The representative exam for the new category, without retaking the SIE*
+- **17 Q3** A representative with three years of registered experience is designated to act as a principal before passing a principal exam. For how long may the firm allow this? → *120 calendar days*
+- **17 Q4** A firm keeps an operations manager registered as a representative even though her job does not require registration. Which statement describes her status? → *She is a registered person and must complete the Regulatory Element*
+- **17 Q5** Which broker-dealer employee most likely does not need to register with FINRA? → *A clerk who files paperwork and handles mail*
+- **17 Q6** An applicant for registration discloses each of the following. Which one makes the applicant subject to a statutory disqualification? → *A felony conviction six years before the application*
+- **17 Q7** An applicant willfully leaves a required material fact off the application filed with FINRA. Under the Exchange Act, what is the effect of the omission? → *It can itself make the applicant statutorily disqualified*
+- **17 Q8** A firm files an application to register a candidate who was registered at another firm until last year. Within how many days of the filing must the firm review the candidate's most recent Form U5? → *60 days*
+- **17 Q9** Which broker-dealer employee may be exempt from the fingerprinting requirement? → *A janitor with no access to securities, cash or records*
+- **17 Q10** Under SEC Rule 17f-2, where are an employee's fingerprints submitted? → *To the U.S. Attorney General or its designee*
+- **17 Q11** Which person is subject to a statutory disqualification under the Exchange Act? → *A person now barred by an SRO from associating with members*
+- **17 Q12** A FINRA-registered representative plans to start calling prospects who live in a second state. What should the representative expect? → *She may also need to register under that state's law*
+- **17 Q13** What is the Series 63? → *A NASAA exam on state securities law for agents*
+- **17 Q14** Who ultimately decides whether a particular person must hold a state agent registration such as the Series 63? → *The law of each state involved*
+- **17 Q15** A person registers as a representative for the first time in March 2026. By when must the first Regulatory Element content be completed? → *December 31, 2027*
+- **17 Q16** A registered representative misses the year's Regulatory Element deadline. What happens to the registration? → *It is deemed inactive until the overdue content is completed*
+- **17 Q17** A representative's registration is inactive because of a CE deficiency. Which payment may the representative still receive? → *Trails on trades completed before the inactive status*
+- **17 Q18** A registration has stayed inactive for two consecutive years because the Regulatory Element was never completed. What is the result? → *FINRA administratively terminates the registration*
+- **17 Q19** Who designs the content of a firm's Firm Element training? → *The firm, after an annual needs analysis and written plan*
+- **17 Q20** A representative who had been registered for four years leaves the industry and elects into FINRA's CE program for maintaining a qualification. For up to how long can she keep her qualification that way? → *5 years*
+- **17 Q21** A representative passed the SIE in 2020, then registered with a firm, and terminated that registration in June 2026. She does not join the CE program for maintaining a qualification. Until about when does her SIE stay valid? → *June 2030*
+- **17 Q22** A registered representative is named in a new customer arbitration claim that Form U4 asks about. How long does the firm have to amend the representative's U4 after learning of the claim? → *30 days*
+- **17 Q23** A registered person becomes subject to a statutory disqualification. Within how many days after it occurs must the U4 amendment be filed? → *10 days*
+- **17 Q24** A firm ends its relationship with a registered representative on May 1. What must the firm do? → *File Form U5 within 30 days and give the representative a copy*
+- **17 Q25** Two months after filing a former representative's Form U5, the firm learns he had taken money from a customer account. What must the firm do? → *File an amended U5 within 30 days and send him a copy*
+- **17 Q26** A customer writes to the firm alleging that her representative forged her signature on an account form. What reporting does Rule 4530 require of the firm? → *A report to FINRA within 30 calendar days*
+- **17 Q27** A securities arbitration naming a representative, but not the firm, settles for $20,000. Is the firm required to report it to FINRA under Rule 4530? → *Yes, since it tops the $15,000 individual threshold*
+- **17 Q28** Which conduct does FINRA Rule 1122 prohibit? → *Filing registration information that tends to mislead FINRA*
+- **17 Q29** Which of these is a customer complaint as FINRA Rule 4513 defines the term? → *A customer's letter objecting to a trade made in her account*
+- **17 Q30** For at least how long must a firm preserve its records of written customer complaints under Rule 4513? → *4 years*
+- **17 Q31** While preparing to register an experienced candidate, a firm reads her last Form U5. It reports a discharge after allegations about customer funds, but her draft U4 discloses nothing of the kind. What is the most appropriate step? → *Investigate the conflict and settle it before the U4 is filed*
+- **17 Q32** When are a firm's statistical and summary reports on written customer complaints due to FINRA? → *By the 15th day of the month after the calendar quarter*
+- **17 Q33** Which of these must a registered representative disclose on Form U4? → *An unsatisfied lien against his property*
+- **17 Q34** A registered representative is charged with a felony. The trial is months away and he says he is innocent. What does Form U4 require? → *Disclosure of the pending felony charge*
+- **17 Q35** Which misdemeanor conviction is a Form U4 disclosure item? → *Making a false statement on a loan application*
+- **17 Q36** A registered representative files for personal bankruptcy after a costly illness. Which statement is accurate? → *It goes on Form U4 but does not disqualify him by itself*
+- **17 Q37** A registered representative wants to work weekends as a paid tax preparer for a local accounting office. What must she do? → *Give her firm prior written notice before she starts*
+- **17 Q38** Which activity of a registered representative is exempt from the outside business activity notice requirement? → *Holding shares of a listed company as a passive investment*
+- **17 Q39** A firm receives a representative's written notice of a planned outside business. What is the firm required to do? → *Evaluate it and, if warranted, limit or prohibit it*
+- **17 Q40** A firm gives written approval for a representative to receive a commission on a private placement sold away from the firm. What follows? → *The firm records the sale on its books and supervises it as its own*
+- **17 Q41** A representative gives notice of a private securities transaction that would pay him a finder's fee, and the firm disapproves. What may he do? → *Stay out of the transaction entirely*
+- **17 Q42** Which transaction is outside the definition of a private securities transaction? → *Buying mutual fund shares for the representative's own account*
+- **17 Q43** An associated person gives notice that he will help with a private securities transaction for no compensation of any kind. What must the firm do? → *Send a prompt written acknowledgment of the notice*
+- **17 Q44** A dealer's municipal finance professional gives $200 to the campaign of a city mayor she can vote for. It is her only contribution in that election. What is the effect under Rule G-37? → *No ban results, because she is a voter giving within the $250 limit*
+- **17 Q45** A dealer's municipal finance professional gives $500 to the reelection campaign of a governor he can vote for. The governor can influence which dealers the state hires. What is the consequence? → *A two-year ban on the dealer's state business*
+- **17 Q46** A municipal finance professional who lives in another state, and cannot vote in the race, gives $100 to a city treasurer who influences dealer selection. What is the effect? → *A ban applies; the exception is for voters only*
+- **17 Q47** When is a dealer's Form G-37 due? → *By the last day of the month after each quarter*
+- **17 Q48** During one calendar year, a firm and two of its representatives each give a gift to the same trader at a pension fund customer: $80 from the firm, $110 from one representative and $95 from the other. What total must the firm count toward the trader's annual gift limit? → *$285*
+- **17 Q49** A representative gives an institutional client's portfolio manager a ticket with a face value of $150, bought for $400 on a resale site. She does not attend. At what value does the gift count toward the limit? → *$400*
+- **17 Q50** A representative sends a $350 gift basket to a long-time individual retail customer who is not employed in the industry. How does FINRA Rule 3220 apply? → *It does not apply to individual retail customers*
+- **17 Q51** A representative hosts a mutual fund's trader at a hockey game and attends with him. During the game she gives him a team jersey worth $280. What counts toward the trader's $300 limit? → *The jersey only, not the cost of the event itself*
+- **17 Q52** A FINRA-member dealer's banker wants to send a gift to the finance director of a county that issues bonds through the dealer. Which rule and limit apply? → *The MSRB's gift rule, with a $300 annual limit per person*
+- **17 Q53** A representative pays personally for a customary wedding gift for a friend of twenty years who is now a trader at one of the firm's institutional customers. How is the gift treated? → *It is a personal gift, outside the limit and the gift records*
+- **17 Q54** A mutual fund sponsor offers to pay for some of a broker-dealer's representatives to attend an event. Which arrangement is permitted under the non-cash compensation rules? → *A training meeting at the sponsor's office that the firm approves in advance*

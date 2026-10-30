@@ -1,0 +1,210 @@
+[
+ {
+  "file": "healthcaregov_glossary_co_payment.txt",
+  "title": "HealthCare.gov Glossary, Copayment",
+  "url": "https://www.healthcare.gov/glossary/co-payment/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 272
+ },
+ {
+  "file": "healthcaregov_glossary_co_insurance.txt",
+  "title": "HealthCare.gov Glossary, Coinsurance",
+  "url": "https://www.healthcare.gov/glossary/co-insurance/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 405
+ },
+ {
+  "file": "healthcaregov_glossary_deductible.txt",
+  "title": "HealthCare.gov Glossary, Deductible",
+  "url": "https://www.healthcare.gov/glossary/deductible/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 229
+ },
+ {
+  "file": "healthcaregov_glossary_premium.txt",
+  "title": "HealthCare.gov Glossary, Premium",
+  "url": "https://www.healthcare.gov/glossary/premium/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 216
+ },
+ {
+  "file": "healthcaregov_glossary_out_of_pocket_maximum_limit.txt",
+  "title": "HealthCare.gov Glossary, Out-of-pocket maximum/limit",
+  "url": "https://www.healthcare.gov/glossary/out-of-pocket-maximum-limit/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 216
+ },
+ {
+  "file": "healthcaregov_glossary_allowed_amount.txt",
+  "title": "HealthCare.gov Glossary, Allowed amount",
+  "url": "https://www.healthcare.gov/glossary/allowed-amount/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 106
+ },
+ {
+  "file": "healthcaregov_glossary_balance_billing.txt",
+  "title": "HealthCare.gov Glossary, Balance billing",
+  "url": "https://www.healthcare.gov/glossary/balance-billing/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 55
+ },
+ {
+  "file": "healthcaregov_glossary_formulary.txt",
+  "title": "HealthCare.gov Glossary, Formulary",
+  "url": "https://www.healthcare.gov/glossary/formulary/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 28
+ },
+ {
+  "file": "healthcaregov_glossary_medically_necessary.txt",
+  "title": "HealthCare.gov Glossary, Medically necessary",
+  "url": "https://www.healthcare.gov/glossary/medically-necessary/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 30
+ },
+ {
+  "file": "healthcaregov_glossary_preauthorization.txt",
+  "title": "HealthCare.gov Glossary, Preauthorization",
+  "url": "https://www.healthcare.gov/glossary/preauthorization/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 76
+ },
+ {
+  "file": "healthcaregov_glossary_referral.txt",
+  "title": "HealthCare.gov Glossary, Referral",
+  "url": "https://www.healthcare.gov/glossary/referral/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 63
+ },
+ {
+  "file": "healthcaregov_glossary_health_maintenance_organization_hmo.txt",
+  "title": "HealthCare.gov Glossary, Health Maintenance Organization (HMO)",
+  "url": "https://www.healthcare.gov/glossary/health-maintenance-organization-hmo/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 76
+ },
+ {
+  "file": "healthcaregov_glossary_preferred_provider_organization_ppo.txt",
+  "title": "HealthCare.gov Glossary, Preferred Provider Organization (PPO)",
+  "url": "https://www.healthcare.gov/glossary/preferred-provider-organization-ppo/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 68
+ },
+ {
+  "file": "healthcaregov_glossary_coordination_of_benefits.txt",
+  "title": "HealthCare.gov Glossary, Coordination of benefits",
+  "url": "https://www.healthcare.gov/glossary/coordination-of-benefits/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 29
+ },
+ {
+  "file": "healthcaregov_glossary_claim.txt",
+  "title": "HealthCare.gov Glossary, Claim",
+  "url": "https://www.healthcare.gov/glossary/claim/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 30
+ },
+ {
+  "file": "healthcaregov_glossary_appeal.txt",
+  "title": "HealthCare.gov Glossary, Appeal",
+  "url": "https://www.healthcare.gov/glossary/appeal/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 107
+ },
+ {
+  "file": "ecfr_42cfr424_44.txt",
+  "title": "42 CFR 424.44, Time limits for filing claims (Medicare)",
+  "url": "https://www.ecfr.gov/current/title-42/section-424.44",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1171
+ },
+ {
+  "file": "ecfr_42cfr405_942.txt",
+  "title": "42 CFR 405.942, Time frame for filing a request for a redetermination",
+  "url": "https://www.ecfr.gov/current/title-42/section-405.942",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 525
+ },
+ {
+  "file": "ecfr_42cfr51c_303.txt",
+  "title": "42 CFR 51c.303, Project elements (health center schedule of fees and discounts)",
+  "url": "https://www.ecfr.gov/current/title-42/section-51c.303",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1503
+ },
+ {
+  "file": "ecfr_45cfr164_530.txt",
+  "title": "45 CFR 164.530, HIPAA administrative requirements (safeguards)",
+  "url": "https://www.ecfr.gov/current/title-45/section-164.530",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1883
+ },
+ {
+  "file": "ecfr_42cfr414_1380.txt",
+  "title": "42 CFR 414.1380, Scoring (MIPS performance categories)",
+  "url": "https://www.ecfr.gov/current/title-42/section-414.1380",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 11300
+ },
+ {
+  "file": "cms_cob_overview.txt",
+  "title": "CMS, Coordination of Benefits & Recovery Overview (Medicare Secondary Payer)",
+  "url": "https://www.cms.gov/medicare/coordination-benefits-recovery/overview",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 463
+ },
+ {
+  "file": "cms_macra_overview.txt",
+  "title": "CMS, MACRA: What's MACRA? (Quality Payment Program)",
+  "url": "https://www.cms.gov/medicare/quality/value-based-programs/chip-reauthorization-act",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 379
+ },
+ {
+  "file": "cms_promoting_interoperability.txt",
+  "title": "CMS, Medicare Promoting Interoperability Program",
+  "url": "https://www.cms.gov/medicare/regulations-guidance/promoting-interoperability-programs",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 443
+ },
+ {
+  "file": "cms_icd10cm_guidelines_fy2027.txt",
+  "title": "CMS/NCHS, ICD-10-CM Official Guidelines for Coding and Reporting FY 2027 (PDF)",
+  "url": "https://www.cms.gov/files/document/fy-2027-icd-10-cm-coding-guidelines.pdf",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 44808
+ },
+ {
+  "file": "cms_cms1500_claim_form.txt",
+  "title": "CMS, Professional Paper Claim Form (CMS-1500) and electronic claim standards",
+  "url": "https://www.cms.gov/medicare/billing/electronicbillingeditrans/16_1500",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 580
+ }
+]

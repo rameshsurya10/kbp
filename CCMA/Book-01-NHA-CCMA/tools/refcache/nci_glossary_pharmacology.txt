@@ -1,0 +1,93 @@
+https://www.cancer.gov/publications/dictionaries/cancer-terms	fetched 2026-10-28
+NCI Dictionary of Cancer Terms, pharmacology terms (patient definitions, via the NCI glossary API https://webapis.cancer.gov/glossary/v1/Terms/Cancer.gov/Patient/en/<term>)
+
+pharmacokinetics: The activity of drugs in the body over a period of time, including the processes by which drugs are absorbed, distributed in the body, localized in the tissues, and excreted.
+
+contraindication: Anything (including a symptom or medical condition) that is a reason for a person to not receive a particular treatment or procedure because it may be harmful. For example, having a bleeding disorder is a contraindication for taking aspirin because treatment with aspirin may cause excess bleeding.
+
+side effect: An effect of a drug or other type of treatment that is in addition to or beyond its desired effect. Side effects can be harmful or beneficial, and most go away on their own over time. Others may last past treatment or appear long after treatment has ended. Some common side effects of cancer treatment are nausea, vomiting, fatigue, pain, decreased blood cell counts, hair loss, and mouth sores.
+
+adverse event: An undesired effect of a drug or other type of treatment, such as surgery. Adverse events can range from mild to severe and can be life-threatening. Also called adverse effect and adverse reaction.
+
+indication: In medicine, a sign, symptom, or medical condition that leads to the recommendation of a treatment, test, or procedure.
+
+diuretic: A type of drug that causes the kidneys to make more urine. Diuretics help the body get rid of extra fluid and salt. They are used to treat high blood pressure, edema (extra fluid in the tissues), and other conditions. There are many different types of diuretics. They are sometimes called water pills.
+
+analgesic: A drug that reduces pain. Analgesics include aspirin, acetaminophen, and ibuprofen.
+
+antibiotic: A drug used to treat infections caused by bacteria and other microorganisms.
+
+anticoagulant: A substance that is used to prevent and treat blood clots in blood vessels and the heart. Also called blood thinner.
+
+bronchodilator: A type of drug that causes small airways in the lungs to open up. Bronchodilators are inhaled and are used to treat breathing disorders, such as asthma or emphysema.
+
+antihistamine: A type of drug that blocks the action of histamines, which can cause fever, itching, sneezing, a runny nose, and watery eyes. Antihistamines are used to prevent fevers in patients receiving blood transfusions and to treat allergies, coughs, and colds.
+
+antidepressant: A drug used to treat depression.
+
+anxiolytic: A drug used to treat symptoms of anxiety, such as feelings of fear, dread, uneasiness, and muscle tightness, that may occur as a reaction to stress. Most anxiolytics block the action of certain chemicals in the nervous system. Also called antianxiety agent and anxiolytic agent.
+
+opioid: A class of drug used to reduce moderate to severe pain. Opioids can be made from the opium poppy plant or in the laboratory. They block pain signals by binding to opioid receptors on nerve cells in the brain, spinal cord, gastrointestinal tract, and other organs in the body. Some opioids may also be used to treat cough and diarrhea. Opioids used for pain relief are usually safe when taken for a short time and as prescribed by a health care provider, but they can be highly addictive and as a result have often been misused or abused.
+
+NSAID: A drug that works in a different way than a steroid to reduce pain, redness, swelling, and fever in the body. Some NSAIDs may also help keep blood clots from forming. The side effects of NSAIDs include bleeding and stomach, kidney, and heart problems. Examples of NSAIDs are aspirin, ibuprofen, ketoprofen, celecoxib, diclofenac, and ketorolac. NSAIDs may also help prevent some types of cancer. Also called nonsteroidal anti-inflammatory drug.
+
+over-the-counter: Refers to a medicine that can be bought without a prescription (doctor's order). Examples include analgesics (pain relievers), such as aspirin and acetaminophen. Also called nonprescription and OTC.
+
+dose: The amount of medicine taken, or radiation given, at one time.
+
+transdermal: Absorbed through the unbroken skin.
+
+subcutaneous: Beneath the skin.
+
+intramuscular: Within or into muscle. Also called IM.
+
+intravenous: Into or within a vein. Intravenous usually refers to a way of giving a drug or other substance through a needle or tube inserted into a vein. Also called IV.
+
+oral: By or having to do with the mouth.
+
+topical: On the surface of the body.
+
+capsule: In medicine, a sac of tissue and blood vessels that surrounds an organ, joint, or tumor. A capsule is also a form used for medicine that is taken by mouth. It usually has a shell made of gelatin with the medicine inside.
+
+suppository: A form of medicine contained in a small piece of solid material, such as cocoa butter or glycerin, that melts at body temperature. A suppository is inserted into the rectum, vagina, or urethra and the medicine is absorbed into the bloodstream.
+
+inhalation: In medicine, refers to the act of taking a substance into the body by breathing.
+
+insulin: A hormone made by the islet cells of the pancreas. Insulin controls the amount of sugar in the blood by moving it into the cells, where it can be used by the body for energy.
+
+antiemetic: A drug that prevents or reduces nausea and vomiting.
+
+statin: Any of a group of drugs that lower the amount of cholesterol and certain fats in the blood. Statins inhibit a key enzyme that helps make cholesterol. Statin drugs are being studied in the prevention and treatment of cancer.
+
+beta-blocker: A type of drug
+that blocks the action of substances, such as adrenaline,
+on nerve cells and causes blood vessels to relax and dilate
+(widen). This allows blood to flow more easily and lowers
+blood pressure and the heart rate.
+Beta-blockers are used to treat
+high blood pressure, chest pain (angina), abnormal heart
+rate (arrhythmia), congestive heart failure, and several
+other conditions. They may also shrink certain types of
+vascular tumors, such as hemangiomas. Also called beta-adrenergic antagonist and beta-adrenergic blocking agent.
+
+ACE inhibitor: A drug that is used to lower blood pressure. An ACE inhibitor is a type of antihypertensive agent. Also called angiotensin-converting enzyme inhibitor.
+
+anticonvulsant: A type of drug that is used to prevent or treat seizures or convulsions by controlling abnormal electrical activity in the brain. Anticonvulsants are used to treat epilepsy and other seizure disorders. They are also used to treat medical conditions, such as bipolar disorder, nerve pain, migraine headaches, fibromyalgia, and restless leg syndrome. There are many different types of anticonvulsants. Also called anti-seizure medication and antiepileptic.
+
+antifungal: A drug that treats infections caused by fungi.
+
+antiviral: A drug used to treat infections caused by viruses.
+
+laxative: A substance that promotes bowel movements.
+
+corticosteroid: Any steroid hormone made in the adrenal cortex (the outer part of the adrenal gland). They are also made in the laboratory. Corticosteroids have many different effects in the body, and are used to treat many different conditions. They may be used as hormone replacement, to suppress the immune system, and to treat some side effects of cancer and its treatment. Corticosteroids are also used to treat certain lymphomas and lymphoid leukemias.
+
+anti-inflammatory: Having to do with reducing inflammation.
+
+chemotherapy: Treatment that uses drugs to stop the growth of cancer cells, either by killing the cells or by stopping them from dividing. Chemotherapy may be given by mouth, injection, or infusion, or on the skin, depending on the type and stage of the cancer being treated. It may be given alone or with other treatments, such as surgery, radiation therapy, or biologic therapy.
+
+placebo: An inactive substance or other intervention that looks the same as, and is given the same way as, an active drug or treatment being tested. The effects of the active drug or other intervention are compared to the effects of the placebo.
+
+acetaminophen: A drug that reduces pain and fever (but not inflammation). It belongs to the family of drugs called analgesics.
+denial: In psychiatry, a state in which a person is unable or unwilling to see the truth or reality about an issue or situation.
+

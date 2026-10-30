@@ -1,0 +1,20 @@
+https://wtcs.pressbooks.pub/nursingskills/chapter/5-8-tablet-dosage/	fetched 2026-10-28
+5.8 Tablet Dosage
+When tablets are prescribed for a patient, the dosage of the tablets supplied is often different from the prescription, and nurses must calculate the number of tablets to administer. Dimensional analysis can be used to calculate the number of tablets to administer. Let’s practice using dimensional analysis using a practice problem.
+Practice Problem: Tablet Dosage
+Jane Doe recently had her prescription changed by her provider from Carvedilol 6.25 mg twice daily to Carvedilol 25 mg once daily. Jane shows you her prescription bottle (see Figure 5.7[1]) and asks, “How many pills can I take every day so I can use up what I have before purchasing another refill?” How many 6.25 mg tablets will you instruct Jane to take based on the new prescribed dose of Carvedilol 25 mg once daily?
+Figure 5.7 Prescription Bottle of Carvedilol
+Solve this question by using dimensional analysis.
+1. Start by identifying the goal unit for which you are solving, which is a tablet (tab) in this scenario:
+2. Set up the first fraction with tab in the numerator to match the goal unit. From the prescription bottle, we know that one of the supplied tablets has a concentration of 6.25 mg, so place 1 in the numerator and 6.25 mg in the denominator:
+3. Set up the second fraction with the intent to cross out mg, so place mg in the numerator. By reviewing the prescription, we know the new dosage prescribed is 25 mg, so place 25 in the numerator, and 1 in the denominator to cross off units:
+4. Cross out mg diagonally:
+5. Multiply across the numerators and denominators, and then divide the final fraction to solve the problem:
+Review modules 1.5 to 1.7 on SWTC’s Dimensional Analysis in Nursing page for more information about solving tablet problems.
+View Supplementary YouTube Videos on Drug Calculations[2],[3],[4],[5]:
+Practice tablet dosage calculations with the following interactive learning activity.
+“Carvedilol Rx Bottle Label Fig. 5.PNG” by Jody Myhre-Oechsle, Chippewa Valley Technical College, Open RN is licensed under CC BY 4.0 ↵
+Open RN Project. (2021, November 11). Assessing blood pressure [Video]. YouTube. Video licensed under CC-BY-4.0. [footnote]Southwest Tech Math/Science Center. (2018, April 25). Entry-level drug calculations for nursing students part 1 – Pharmacology, nursing math* [Video]. YouTube. All rights reserved. Video used with permission. https://youtu.be/HDmRmoi929U ↵
+Southwest Tech Math/Science Center. (2018, April 25). Entry-level drug calculations for nursing students part 5 – Pharmacology, nursing math* [Video]. YouTube. All rights reserved. Video used with permission. https://youtu.be/taMmPMVDzC0 ↵
+Southwest Tech Math/Science Center. (2018, April 25). Entry-level drug calculations for nursing students part 6 – Pharmacology, nursing math* [Video]. YouTube. All rights reserved. Video used with permission. https://youtu.be/vAY1xd2Y9kc ↵
+Southwest Tech Math/Science Center. (2018, April 25). Entry-level drug calculations for nursing students part 7 – Pharmacology, nursing math* [Video]. YouTube. All rights reserved. Video used with permission. https://youtu.be/XN1Die8jTE ↵

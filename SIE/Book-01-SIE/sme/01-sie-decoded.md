@@ -1,0 +1,72 @@
+# SME ledger: Chapter 1, The SIE Decoded (manuscript/01-sie-decoded.md)
+
+Copy this file to `sme/<NN-file>.md` (same name as the manuscript file) when
+the chapter's source verification starts (Task 20, rolling from ~Nov 2). One
+row per `[VERIFY: …]` tag and per `<!-- FACT-CHECK: … -->` comment, in file
+order (FACT-CHECK rows last). Then run `python3 tools/merge_sme.py`.
+
+Rules (CONVENTIONS section 4):
+- **There is no hired SME.** A row is cleared from a PRIMARY source cached in
+  `tools/refcache/` (FINRA, eCFR/SEC/Investor.gov, MSRB, IRS, and the extended
+  primary list in CONVENTIONS section 4), or hedged in print, or the claim is
+  cut. A secondary source (law firm, trade press, prep vendor, Wikipedia,
+  Investopedia) **never** clears a row.
+- Quote at most 15 words of the source per row; give the refcache file and line.
+- Never print a key letter in this file (CONVENTIONS section 10).
+- `SME` and `ESCALATE` are OPEN codes. **Both must be 0 at upload.**
+
+Result codes: **Y** supported as printed · **FIXED-CITE** tag corrected ·
+**FETCHED-Y** supported by a newly cached primary source · **CHANGED** printed
+wording corrected · **HEDGED** hedged in print (dated / "check finra.org"),
+hedge text grepped in the publish PDF · **SME** open, no primary source
+settles it yet · **ESCALATE** open, waiting on a controller ruling ·
+**N/A** moot, the claim is not printed.
+
+| # | file:line | claim | primary URL → passage | result | note |
+|---|---|---|---|---|---|
+| 1 | 01-sie-decoded.md:25 | 80 items: 75 count, 5 unscored pretest, random | _reference_only/finra_sie_content_outline_2025_10.txt l.50-52 'total of 80 items (75 scored and 5 unscored)' (https://www.finra.org/sites/default/files/2025-10/SIE_Content_Outline.pdf) | Y | high-risk #29 |
+| 2 | 01-sie-decoded.md:26 | 4 answer choices per question | _reference_only/finra_sie_content_outline_2025_10.txt l.18 'each item consists of four answer choices' (https://www.finra.org/sites/default/files/2025-10/SIE_Content_Outline.pdf) | Y |  |
+| 3 | 01-sie-decoded.md:27 | 1 hour 45 minutes (105 minutes) | finra_sie_exam_page.txt l.23 'Duration: 1 hour and 45 minutes' (https://www.finra.org/registration-exams-ce/qualification-exams/securities-industry-essentials-exam); re-fetched 2026-10-22 unchanged (finra_sie_exam_page_2026_10_22.txt l.49) | Y | high-risk #30 |
+| 4 | 01-sie-decoded.md:28 | No penalty for a wrong answer | _reference_only/finra_sie_content_outline_2025_10.txt l.52 'There is no penalty for guessing.' (https://www.finra.org/sites/default/files/2025-10/SIE_Content_Outline.pdf) | Y |  |
+| 5 | 01-sie-decoded.md:29 | Passing 70, scaled score 0 to 100 | finra_sie_faq.txt l.49 'passing score for the SIE is 70 (on a scale of 0 to 100)' (https://www.finra.org/registration-exams-ce/qualification-exams/sie-and-exam-restructuring-faq) | Y | high-risk #31 |
+| 6 | 01-sie-decoded.md:30 | Reference materials not allowed | _reference_only/finra_sie_content_outline_2025_10.txt l.60 'not permitted to bring reference materials to their testing session' (https://www.finra.org/sites/default/files/2025-10/SIE_Content_Outline.pdf) | Y |  |
+| 7 | 01-sie-decoded.md:31 | Fee $100 | finra_sie_exam_page.txt l.25 'Cost: $100' (https://www.finra.org/registration-exams-ce/qualification-exams/securities-industry-essentials-exam); unchanged 2026-10-22 (finra_sie_exam_page_2026_10_22.txt l.51) | Y | high-risk #32 |
+| 8 | 01-sie-decoded.md:32 | Minimum age 18 | finra_sie_faq.txt l.20 'You must be 18 years or older to take the SIE.' (https://www.finra.org/registration-exams-ce/qualification-exams/sie-and-exam-restructuring-faq) | Y | high-risk #32 |
+| 9 | 01-sie-decoded.md:33 | Firm sponsor not needed | finra_sie_exam_page.txt l.18 'Association with a firm is not required to take the SIE' (https://www.finra.org/registration-exams-ce/qualification-exams/securities-industry-essentials-exam) | Y | high-risk #32 |
+| 10 | 01-sie-decoded.md:34 | Prometric test center or online | finra_sie_exam_page.txt l.41 'test either at a Prometric test center or online' (https://www.finra.org/registration-exams-ce/qualification-exams/securities-industry-essentials-exam) | Y | high-risk #32 |
+| 11 | 01-sie-decoded.md:35 | Valid four years from pass date | finra_sie_faq.txt l.53 'valid for four years from the date that you pass' (https://www.finra.org/registration-exams-ce/qualification-exams/sie-and-exam-restructuring-faq) | Y | high-risk #32 |
+| 12 | 01-sie-decoded.md:37 | Pretest items don't count; not identified on screen | _reference_only/finra_sie_content_outline_2025_10.txt l.50-51 '5 additional, unidentified pretest items that do not contribute' (https://www.finra.org/sites/default/files/2025-10/SIE_Content_Outline.pdf) | Y |  |
+| 13 | 01-sie-decoded.md:43 | Outline splits exam into four sections with item counts | finra_sie_exam_page.txt l.80 'The outline is comprised of four sections.' + table l.84-98 (https://www.finra.org/registration-exams-ce/qualification-exams/securities-industry-essentials-exam) | Y |  |
+| 14 | 01-sie-decoded.md:53 | Section 2 is 33 of 75 scored items | finra_sie_exam_page.txt l.87-89 '(2) Understanding Products and Their Risks 44% 33' (https://www.finra.org/registration-exams-ce/qualification-exams/securities-industry-essentials-exam) | Y | chapter-question counts 96/264/186/54=600 match CONVENTIONS §10 allocation (16/44/31/9%) |
+| 15 | 01-sie-decoded.md:57 | Passing score is 70 | finra_sie_exam_page.txt l.24 'Passing Score: 70' (https://www.finra.org/registration-exams-ce/qualification-exams/securities-industry-essentials-exam) | Y | high-risk #31 |
+| 16 | 01-sie-decoded.md:59 | Common scale via equating; held to same standard | finra_sie_faq.txt l.49 'held to the same passing standard'; _reference_only/finra_sie_content_outline_2025_10.txt l.55 'process known as equating' (https://www.finra.org/registration-exams-ce/qualification-exams/sie-and-exam-restructuring-faq) | Y |  |
+| 17 | 01-sie-decoded.md:59 | Reported on scale 0 to 100 | finra_sie_faq.txt l.49 '70 (on a scale of 0 to 100)' (https://www.finra.org/registration-exams-ce/qualification-exams/sie-and-exam-restructuring-faq) | Y |  |
+| 18 | 01-sie-decoded.md:65 | Eligible at 18 or older | finra_sie_faq.txt l.20 'You must be 18 years or older' (https://www.finra.org/registration-exams-ce/qualification-exams/sie-and-exam-restructuring-faq) | Y |  |
+| 19 | 01-sie-decoded.md:65 | No firm sponsor needed | finra_sie_faq.txt l.28 'you do not have to have any association with a broker-dealer' (https://www.finra.org/registration-exams-ce/qualification-exams/sie-and-exam-restructuring-faq) | Y |  |
+| 20 | 01-sie-decoded.md:65 | No U.S. citizenship needed | finra_sie_faq.txt l.22 'you do not have to be a U.S. citizen to take the exam' (https://www.finra.org/registration-exams-ce/qualification-exams/sie-and-exam-restructuring-faq) | Y | row added to EXAM-FACTS §4 addendum 2026-10-22 |
+| 21 | 01-sie-decoded.md:67 | Fee is $100 | finra_sie_faq.txt l.43 'The cost of the SIE exam is $100.' (https://www.finra.org/registration-exams-ce/qualification-exams/sie-and-exam-restructuring-faq) | Y |  |
+| 22 | 01-sie-decoded.md:67 | Prometric test center or online session | finra_sie_exam_page.txt l.41 'Prometric test center or online' (https://www.finra.org/registration-exams-ce/qualification-exams/securities-industry-essentials-exam) | Y | online-proctoring details correctly left out (EXAM-FACTS §7.4) |
+| 23 | 01-sie-decoded.md:69 | Valid four years from pass date | finra_sie_faq.txt l.53 'valid for four years from the date that you pass the exam' (https://www.finra.org/registration-exams-ce/qualification-exams/sie-and-exam-restructuring-faq) | Y |  |
+| 24 | 01-sie-decoded.md:73 | SIE uses same waiting periods as other FINRA exams | finra_sie_faq.txt l.51 'same as that for FINRA’s other exams' (https://www.finra.org/registration-exams-ce/qualification-exams/sie-and-exam-restructuring-faq) | Y |  |
+| 25 | 01-sie-decoded.md:76 | Shorter waits (15/60) start Jan 19, 2027; until then 30/180 | finra_sie_exam_page_2026_10_22.txt l.3-18 'Effective January 19, 2027 ... 15 days (from 30 days) ... 60 days (from 180 days)'; finra_sie_faq_2026_10_22.txt l.53 'will take effect January 19, 2027' (https://www.finra.org/registration-exams-ce/qualification-exams/securities-industry-essentials-exam) | CHANGED | was 'until FINRA announces the start date' [weekly 07-01]; Notice 26-18 (Oct 2026) set the date. Still dated two-version + 'check finra.org'; high-risk #6 |
+| 26 | 01-sie-decoded.md:78 | Before Jan 19, 2027: 30 days after 1st/2nd, 180 after 3rd+ | finra_sie_faq_2026_10_22.txt l.50 '30-day waiting period ... 180-day waiting period between each exam attempt' (https://www.finra.org/registration-exams-ce/qualification-exams/sie-and-exam-restructuring-faq) | CHANGED | label 'In use as of October 2026' -> 'Before January 19, 2027'; values unchanged; high-risk #5 |
+| 27 | 01-sie-decoded.md:79 | From Jan 19, 2027: 15 days; 60 days after 3+ in a row within two years | finra_rule_1210.txt l.85 'three or more times in succession within a two-year period ... 60 calendar days'; finra_sie_exam_page_2026_10_22.txt l.6-12 (https://www.finra.org/rules-guidance/rulebooks/finra-rules/1210) | CHANGED | label 'Approved, not yet in effect' -> 'From January 19, 2027'; values unchanged; high-risk #6 |
+| 28 | 01-sie-decoded.md:79 | Filed June 29, 2026; start date set in Regulatory Notice 26-18 | finra_weekly_2026_07_01.txt l.9 'filed with the SEC on June 29'; finra_sie_faq_2026_10_22.txt l.53-54 'visit FINRA Regulatory Notice 26-18' (https://www.finra.org/compliance-tools/weekly-archive/07012026) | CHANGED | was 'will name the start date in a future Regulatory Notice' |
+| 29 | 01-sie-decoded.md:82 | Rule 1210 rulebook text already shows 15 and 60 days | finra_rule_1210.txt l.85 '15 calendar days ... 60 calendar days' (https://www.finra.org/rules-guidance/rulebooks/finra-rules/1210) | Y |  |
+| 30 | 01-sie-decoded.md:82 | Shorter periods do not apply before Jan 19, 2027 | finra_sie_exam_page_2026_10_22.txt l.18 'January 19, 2027, is the first date FINRA is able to reduce' (https://www.finra.org/registration-exams-ce/qualification-exams/securities-industry-essentials-exam) | CHANGED | was 'until the implementation date is announced' |
+| 31 | 01-sie-decoded.md:86 | SIE pass alone does not qualify for registration | finra_sie_exam_page.txt l.19 'Passing the SIE alone does not qualify an individual for registration' (https://www.finra.org/registration-exams-ce/qualification-exams/securities-industry-essentials-exam) | Y |  |
+| 32 | 01-sie-decoded.md:86 | SIE has no registration category | finra_sie_faq.txt l.59 'The SIE does not have a registration category.' (https://www.finra.org/registration-exams-ce/qualification-exams/sie-and-exam-restructuring-faq) | Y | EXAM-FACTS §4 addendum |
+| 33 | 01-sie-decoded.md:86 | Passing SIE alone: not in BrokerCheck | finra_sie_faq.txt l.61 'by only passing the SIE, you will not appear in BrokerCheck' (https://www.finra.org/registration-exams-ce/qualification-exams/sie-and-exam-restructuring-faq) | Y | EXAM-FACTS §4 addendum |
+| 34 | 01-sie-decoded.md:91 | Rep exam (e.g. Series 6/7) only while associated with member firm | finra_sie_exam_page.txt l.19 'must be associated with a member firm to take a qualification exam'; l.112-113 Series 6, 7 (https://www.finra.org/registration-exams-ce/qualification-exams/securities-industry-essentials-exam) | Y | FAQ l.30 says broker-dealer; same meaning |
+| 35 | 01-sie-decoded.md:93 | Order of passing SIE and rep exam does not matter | finra_sie_faq.txt l.41 'The order in which you pass the exams does not matter' (https://www.finra.org/registration-exams-ce/qualification-exams/sie-and-exam-restructuring-faq) | Y | EXAM-FACTS §4 addendum |
+| 36 | 01-sie-decoded.md:95 | Series 63, 65, 66 listed as NASAA exams | finra_qualification_exams_page.txt l.163-176 'North American Securities Administrators Association (NASAA) Exams' (https://www.finra.org/registration-exams-ce/qualification-exams) | CHANGED | was 'which NASAA administers'; page says exams are 'administered by FINRA' (l.4), so the NASAA-administers wording was unsupported |
+| 37 | 01-sie-decoded.md:99 | 2024 outline: 85 items, 75 scored + 10 pretest | _reference_only/finra_sie_content_outline_2024.txt l.51-52 'total of 85 items (75 scored and 10 unscored)'; l.11 '© 2024 FINRA' (https://www.finra.org/sites/default/files/SIE_Content_Outline.pdf) | Y | dated history (CONVENTIONS §2 exception) |
+| 38 | 01-sie-decoded.md:99 | Oct 2025 outline: 5 pretest, 80 total, same 105 min, same 4 sections | _reference_only/finra_sie_content_outline_2025_10.txt l.51-53 'total of 80 items' + '1 hour and 45 minutes'; _reference_only/finra_sie_content_outline_2024.txt l.25-30, l.53 same (https://www.finra.org/sites/default/files/2025-10/SIE_Content_Outline.pdf) | Y |  |
+| 39 | 01-sie-decoded.md:109 | Book a test center or online session | finra_sie_exam_page.txt l.41 'test either at a Prometric test center or online' (https://www.finra.org/registration-exams-ce/qualification-exams/securities-industry-essentials-exam) | Y |  |
+| 40 | 01-sie-decoded.md:111 | Reference materials not allowed in the session | _reference_only/finra_sie_content_outline_2025_10.txt l.60 'not permitted to bring reference materials' (https://www.finra.org/sites/default/files/2025-10/SIE_Content_Outline.pdf) | Y |  |
+| 41 | 01-sie-decoded.md:115 | 105 minutes for 80 items | _reference_only/finra_sie_content_outline_2025_10.txt l.51-53 '80 items' / '1 hour and 45 minutes' (https://www.finra.org/sites/default/files/2025-10/SIE_Content_Outline.pdf) | Y | arithmetic checked: 105/80=1.3125 (1.31); q40 at 52.5 min; 90 min -> q68.6; 5x1.31=6.55 |
+| 42 | 01-sie-decoded.md:124 | No penalty for guessing | _reference_only/finra_sie_content_outline_2025_10.txt l.52 'There is no penalty for guessing.' (https://www.finra.org/sites/default/files/2025-10/SIE_Content_Outline.pdf) | Y |  |
+
+FACT-CHECK comments in this file: none.
+
+Verified 2026-10-22. Live re-fetch of the SIE page and SIE FAQ on 2026-10-22: items (75), time, passing score and fee unchanged; only change is the retake banner (Jan 19, 2027, Notice 26-18), now cached as finra_sie_exam_page_2026_10_22.txt and finra_sie_faq_2026_10_22.txt (index rows pending in tools/refcache/_pending/01-sie-decoded.json). Notice 26-18 page itself returned HTTP 429; not cached (not needed to clear these rows). Trademark first-use (l.16, l.18) and verbatim disclaimer (l.135) checked.

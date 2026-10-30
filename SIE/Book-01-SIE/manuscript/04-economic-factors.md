@@ -66,7 +66,7 @@ D. Rising stock prices and low bond yields
 
 ## Open market operations (1.3.1) {#ch04-open-market}
 
-**Open market operations** are the Fed's purchases and sales of securities in the open market, mainly U.S. Treasury securities. The FOMC sets their short-term objective [VERIFY: fed_open_market_operations.txt].
+**Open market operations** are the Fed's purchases and sales of securities in the open market, mainly U.S. Treasury and federal agency securities [VERIFY: fed_pf_conducting_monetary_policy.txt]. The FOMC sets their short-term objective [VERIFY: fed_open_market_operations.txt].
 
 Follow the money to see the effect:
 
@@ -85,7 +85,7 @@ C. Bank reserves fall; short-term rates tend to rise
 D. Bank reserves rise; short-term rates tend to fall
 
 ### Answer key
-**Q4: D** — Correct: the Fed pays for the securities by crediting reserves to banks, and more reserves put downward pressure on short-term rates [VERIFY: fed_open_market_operations.txt]. Why not the others: A gets the reserves right but the rate direction wrong; added reserves push rates down; B gets the rate direction right but the reserves wrong; paying for purchases adds reserves; C describes the effect of the Fed selling securities, the opposite operation.
+**Q4: D** — Correct: the Fed pays for the securities by crediting reserves to banks, and more reserves put downward pressure on short-term rates [VERIFY: fed_pf_conducting_monetary_policy.txt]. Why not the others: A gets the reserves right but the rate direction wrong; added reserves push rates down; B gets the rate direction right but the reserves wrong; paying for purchases adds reserves; C describes the effect of the Fed selling securities, the opposite operation.
 
 <!-- FACT-CHECK: purchases add reserves and ease short-term rates (direction) | fed_open_market_operations.txt; fed_pf_conducting_monetary_policy.txt (Y-DERIVED) -->
 <!-- TAG: s1 | OUTLINE: 1.3.1 | TEACH: ch04-open-market -->
@@ -262,7 +262,7 @@ Economists sort indicators by when they tend to turn compared with the economy a
 | **Coincident** | at about the same time | employees on nonfarm payrolls, personal income, industrial production, manufacturing and trade sales |
 | **Lagging** | after the economy has turned | average duration of unemployment, business inventories, the prime rate banks charge, business loans outstanding, consumer installment debt compared with income |
 
-**Inflation** is a general rise in prices, which shrinks what a dollar buys. Two price measures matter most. The **consumer price index (CPI)** comes from the Bureau of Labor Statistics. It follows the cost to city and suburban households of a set basket of goods and services they buy directly [VERIFY: clevelandfed_consumer_price_data.txt]. The **PCE price index**, produced by the Bureau of Economic Analysis, covers a broader range of consumer spending and is the measure behind the Fed's 2 percent goal [VERIFY: clevelandfed_consumer_price_data.txt]. Versions that leave out food and energy, whose prices jump around, are called **core** measures [VERIFY: bea_prices_inflation.txt].
+**Inflation** is a general rise in prices, which shrinks what a dollar buys. Two price measures matter most. The **consumer price index (CPI)** comes from the Bureau of Labor Statistics. It follows the cost to urban households of a set basket of goods and services they buy directly [VERIFY: clevelandfed_consumer_price_data.txt]. The **PCE price index**, produced by the Bureau of Economic Analysis, covers a broader range of consumer spending and is the measure behind the Fed's 2 percent goal [VERIFY: clevelandfed_consumer_price_data.txt] [VERIFY: fed_fomc_longer_run_goals.txt]. Versions that leave out food and energy, whose prices jump around, are called **core** measures [VERIFY: bea_prices_inflation.txt].
 
 ### Practice set: economic indicators (Q15-Q17)
 

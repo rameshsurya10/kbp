@@ -1,0 +1,66 @@
+[
+ {
+  "file": "ecfr_21cfr1306_05.txt",
+  "title": "21 CFR 1306.05, Manner of issuance of prescriptions (required content; agent may prepare for signature)",
+  "url": "https://www.ecfr.gov/current/title-21/section-1306.05",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 450
+ },
+ {
+  "file": "ecfr_21cfr1306_11.txt",
+  "title": "21 CFR 1306.11, Requirement of prescription, Schedule II (written/electronic; fax rules; emergency oral)",
+  "url": "https://www.ecfr.gov/current/title-21/section-1306.11",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 913
+ },
+ {
+  "file": "ecfr_21cfr1306_21.txt",
+  "title": "21 CFR 1306.21, Requirement of prescription, Schedules III-V (paper, fax, electronic, oral)",
+  "url": "https://www.ecfr.gov/current/title-21/section-1306.21",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 298
+ },
+ {
+  "file": "medlineplus_cpr_adult.txt",
+  "title": "MedlinePlus Medical Encyclopedia, CPR - adult and child after onset of puberty (cites 2025 AHA guidelines)",
+  "url": "https://medlineplus.gov/ency/article/000013.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1888
+ },
+ {
+  "file": "healthit_clinical_decision_support.txt",
+  "title": "ASTP/ONC HealthIT.gov, Clinical Decision Support (alerts, reminders, order sets)",
+  "url": "https://www.healthit.gov/topic/safety/clinical-decision-support",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 689
+ },
+ {
+  "file": "medicare_dme_coverage.txt",
+  "title": "Medicare.gov, Durable medical equipment (DME) coverage",
+  "url": "https://www.medicare.gov/coverage/durable-medical-equipment-dme-coverage",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 666
+ },
+ {
+  "file": "healthit_understanding_certified_health_it.txt",
+  "title": "ONC, Understanding Certified Health IT (2015 Edition criteria: CPOE, interaction checks, problem/medication/allergy lists, e-prescribing)",
+  "url": "https://healthit.gov/wp-content/uploads/2017/07/understanding-certified-health-it-2.pdf",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 17319
+ },
+ {
+  "file": "cms_1997_documentation_guidelines.txt",
+  "title": "CMS, 1997 Documentation Guidelines for E/M Services (general principles of medical record documentation)",
+  "url": "https://www.cms.gov/Outreach-and-Education/Medicare-Learning-Network-MLN/MLNEdWebGuide/Downloads/97docguidelines.pdf",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 9446
+ }
+]

@@ -1,0 +1,18 @@
+[
+ {
+  "file": "medlineplus_cellulitis.txt",
+  "title": "MedlinePlus Medical Encyclopedia, Cellulitis",
+  "url": "https://medlineplus.gov/ency/article/000855.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 864
+ },
+ {
+  "file": "medlineplus_sterile_technique.txt",
+  "title": "MedlinePlus Medical Encyclopedia, Sterile technique",
+  "url": "https://medlineplus.gov/ency/patientinstructions/000119.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 786
+ }
+]

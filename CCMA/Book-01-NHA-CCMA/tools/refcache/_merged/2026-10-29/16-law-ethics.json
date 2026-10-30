@@ -1,0 +1,114 @@
+[
+ {
+  "file": "hhs_faq_records_retention.txt",
+  "title": "HHS HIPAA FAQ 580, Does the Privacy Rule require covered entities to keep medical records for any period?",
+  "url": "https://www.hhs.gov/hipaa/for-professionals/faq/580/does-hipaa-require-covered-entities-to-keep-medical-records-for-any-period/index.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 97
+ },
+ {
+  "file": "hhs_faq_phi_disposal.txt",
+  "title": "HHS HIPAA FAQ 575, Disposal of protected health information",
+  "url": "https://www.hhs.gov/hipaa/for-professionals/faq/575/what-does-hipaa-require-of-covered-entities-when-they-dispose-information/index.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 621
+ },
+ {
+  "file": "hhs_breach_notification_rule.txt",
+  "title": "HHS, HIPAA Breach Notification Rule (45 CFR 164.400-414) overview",
+  "url": "https://www.hhs.gov/hipaa/for-professionals/breach-notification/index.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 752
+ },
+ {
+  "file": "hhs_hitech_enforcement_ifr.txt",
+  "title": "HHS, HITECH Act Enforcement Interim Final Rule",
+  "url": "https://www.hhs.gov/hipaa/for-professionals/special-topics/hitech-act-enforcement-interim-final-rule/index.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 268
+ },
+ {
+  "file": "hhs_belmont_report.txt",
+  "title": "HHS OHRP, The Belmont Report (1979), Parts B and C.1 excerpt",
+  "url": "https://www.hhs.gov/ohrp/regulations-and-policy/belmont-report/read-the-belmont-report/index.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 491
+ },
+ {
+  "file": "cms_aca_patients_bill_of_rights.txt",
+  "title": "CMS CCIIO, Patient's Bill of Rights (Affordable Care Act, 2010)",
+  "url": "https://www.cms.gov/cciio/programs-and-initiatives/health-insurance-market-reforms/patients-bill-of-rights",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 143
+ },
+ {
+  "file": "childwelfare_mandatory_reporting.txt",
+  "title": "Child Welfare Information Gateway (HHS Children's Bureau), Mandatory Reporting of Child Abuse and Neglect, State Statutes current through May 2023",
+  "url": "https://artifacts.childwelfare.gov/public/documents/mandatory-reporting-abuse-neglect.pdf",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 3312
+ },
+ {
+  "file": "childwelfare_recognizing_signs.txt",
+  "title": "Child Welfare Information Gateway (HHS Children's Bureau), What Is Child Abuse and Neglect? Recognizing the Signs and Symptoms (2019)",
+  "url": "https://artifacts.childwelfare.gov/public/documents/what-is-child-abuse-neglect-recognizing-signs-symptoms.pdf",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 3714
+ },
+ {
+  "file": "nia_elder_abuse.txt",
+  "title": "National Institute on Aging, Elder Abuse",
+  "url": "https://www.nia.nih.gov/health/elder-abuse/elder-abuse",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1437
+ },
+ {
+  "file": "nia_advance_directives.txt",
+  "title": "National Institute on Aging, Advance Care Planning: Advance Directives for Health Care",
+  "url": "https://www.nia.nih.gov/health/advance-care-planning/advance-care-planning-advance-directives-health-care",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 2357
+ },
+ {
+  "file": "ecfr_42cfr489_102.txt",
+  "title": "42 CFR 489.102, Requirements for providers (advance directives, Patient Self-Determination Act)",
+  "url": "https://www.ecfr.gov/current/title-42/section-489.102",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 986
+ },
+ {
+  "file": "pmc2628513_medical_malpractice.txt",
+  "title": "Bal BS, An Introduction to Medical Malpractice in the United States, Clin Orthop Relat Res 2009 (PMC2628513)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2628513/",
+  "fetched": "2026-10-28",
+  "licence": "(c) authors (NCBI Bookshelf / PMC); fact-check and paraphrase only, never copied",
+  "words": 7745
+ },
+ {
+  "file": "nia_choosing_proxy.txt",
+  "title": "National Institute on Aging, Choosing a Health Care Proxy",
+  "url": "https://www.nia.nih.gov/health/advance-care-planning/choosing-health-care-proxy",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1159
+ },
+ {
+  "file": "pmc4925362_informed_consent.txt",
+  "title": "Krishnan NR, Informed Consent, Med J Armed Forces India (PMC4925362)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4925362/",
+  "fetched": "2026-10-28",
+  "licence": "(c) authors (NCBI Bookshelf / PMC); fact-check and paraphrase only, never copied",
+  "words": 2234
+ }
+]

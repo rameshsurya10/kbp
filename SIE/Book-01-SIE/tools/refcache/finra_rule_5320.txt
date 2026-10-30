@@ -1,0 +1,129 @@
+https://www.finra.org/rules-guidance/rulebooks/finra-rules/5320	fetched 2026-10-22
+5320. Prohibition Against Trading Ahead of Customer Orders
+
+(a) Except as provided herein, a member that accepts and holds an order in an equity security from its own customer or a customer of another broker-dealer without immediately executing the order is prohibited from trading that security on the same side of the market for its own account at a price that would satisfy the customer order, unless it immediately thereafter executes the customer order up to the size and at the same or better price at which it traded for its own account.
+(b) A member must have a written methodology in place governing the execution and priority of all pending orders that is consistent with the requirements of this Rule and
+Rule 5310
+. A member also must ensure that this methodology is consistently applied.
+• • • Supplementary Material: --------------
+.01 Large Orders and Institutional Account Exceptions.
+With respect to orders for customer accounts that meet the definition of an "institutional account" as defined in
+Rule 4512
+(c), or for orders of 10,000 shares or more (unless such orders are less than $100,000 in value), a member is permitted to trade a security on the same side of the market for its own account at a price that would satisfy such customer order, provided that the member has provided clear and comprehensive written disclosure to such customer at account opening and annually thereafter that:
+(a) discloses that the member may trade proprietarily at prices that would satisfy the customer order, and
+(b) provides the customer with a meaningful opportunity to opt in to the Rule 5320 protections with respect to all or any portion of its order.
+If the customer does not opt in to the
+Rule 5320
+protections with respect to all or any portion of its order, the member may reasonably conclude that such customer has consented to the member trading a security on the same side of the market for its own account at a price that would satisfy the customer's order.
+In lieu of providing written disclosure to customers at account opening and annually thereafter, a member may provide clear and comprehensive oral disclosure to and obtain consent from the customer on an order-by-order basis, provided that the member documents who provided such consent and such consent evidences the customer's understanding of the terms and conditions of the order.
+.02 No-Knowledge Exception
+(a) With respect to NMS stocks, as defined in Rule 600 of SEC Regulation NMS, if a member implements and utilizes an effective system of internal controls, such as appropriate information barriers, that operate to prevent one trading unit from obtaining knowledge of customer orders held by a separate trading unit, those other trading units trading in a proprietary capacity may continue to trade at prices that would satisfy the customer orders held by the separate trading unit. A member that structures its order handling practices in NMS stocks to permit its market-making desk to trade at prices that would satisfy customer orders held by a separate trading unit must disclose in writing to its customers, at account opening and annually thereafter, a description of the manner in which customer orders are handled by the member and the circumstances under which the member may trade proprietarily at its market-making desk at prices that would satisfy the customer order.
+(b) With respect to OTC equity securities, as defined in
+Rule 6420
+, if a member implements and utilizes an effective system of internal controls, such as appropriate information barriers, that operate to prevent a non-market-making trading unit from obtaining knowledge of customer orders held by a separate trading unit, the non-market-making trading unit trading in a proprietary capacity may continue to trade at prices that would satisfy the customer orders held by the separate trading unit.
+(c) If a member implements and utilizes appropriate information barriers in reliance on this exception, the member must uniquely identify such information barriers as prescribed in Rule 6830(a)(1).
+.03 Riskless Principal Exception.
+The obligations under this Rule shall not apply to a member's proprietary trade if such proprietary trade is for the purposes of facilitating the execution, on a riskless principal basis, of an order from a customer (whether its own customer or the customer of another broker-dealer) (the "facilitated order"), provided that the member:
+(a) submits a report, contemporaneously with the execution of the facilitated order, identifying the trade as riskless principal to FINRA (or another self-regulatory organization if not required under FINRA rules); and
+(b) has written policies and procedures to ensure that riskless principal transactions for which the member is relying upon this exception comply with applicable FINRA rules. At a minimum these policies and procedures must require that the customer order was received prior to the offsetting principal transaction, and that the offsetting principal transaction is at the same price as the customer order exclusive of any markup or markdown, commission equivalent or other fee and is allocated to a riskless principal or customer account in a consistent manner and within 60 seconds of execution.
+Members must have supervisory systems in place that produce records that enable the member and FINRA to reconstruct accurately, readily, and in a time-sequenced manner all facilitated orders for which the member relies on this exception.
+.04 ISO Exception.
+A member shall be exempt from the obligation to execute a customer order in a manner consistent with this Rule with regard to trading for its own account that is the result of an intermarket sweep order routed in compliance with Rule 600(b) of SEC Regulation NMS ("ISO") where the customer order is received after the member routed the ISO. Where a member routes an ISO to facilitate a customer order and that customer has consented to not receiving the better prices obtained by the ISO, the member also shall be exempt with respect to any trading for its own account that is the result of the ISO with respect to the consenting customer's order.
+.05 Odd Lot and Bona Fide Error Transaction Exceptions.
+The obligations under this Rule shall not apply to a member's proprietary trade that is (1) to offset a customer order that is in an amount less than a normal unit of trading; or (2) to correct a bona fide error. Members are required to demonstrate and document the basis upon which a transaction meets the bona fide error exception. For purposes of this Rule, a “normal unit of trading” for an NMS stock shall mean the “round lot” assigned to such NMS stock pursuant to Rule 600(b) of SEC Regulation NMS.
+.06 Minimum Price Improvement Standards.
+The minimum amount of price improvement necessary for a member to execute an order on a proprietary basis when holding an unexecuted limit order in that same security, and not be required to execute the held limit order is as follows:
+(a) For customer limit orders priced greater than or equal to $1.00, the minimum amount of price improvement required is $0.01 for NMS stocks and the lesser of $0.01 or one-half (1/2) of the current inside spread for OTC equity securities;
+(b) For customer limit orders priced greater than or equal to $0.01 and less than $1.00, the minimum amount of price improvement required is the lesser of $0.01 or one-half (1/2) of the current inside spread;
+(c) For customer limit orders priced less than $0.01 but greater than or equal to $0.001, the minimum amount of price improvement required is the lesser of $0.001 or one-half (1/2) of the current inside spread;
+(d) For customer limit orders priced less than $0.001 but greater than or equal to $0.0001, the minimum amount of price improvement required is the lesser of $0.0001 or one-half (1/2) of the current inside spread;
+(e) For customer limit orders priced less than $0.0001 but greater than or equal to $0.00001, the minimum amount of price improvement required is the lesser of $0.00001 or one-half (1/2) of the current inside spread;
+(f) For customer limit orders priced less than $0.00001, the minimum amount of price improvement required is the lesser of $0.000001 or one-half (1/2) of the current inside spread; and
+(g) For customer limit orders priced outside the best inside market, the minimum amount of price improvement required must either meet the requirements set forth above or the member must trade at a price at or inside the best inside market for the security.
+For purposes of determining the minimum price improvement standards for customer limit orders in OTC equity securities priced below $1.00 where there is no published current inside spread, members may calculate a current inside spread by contacting and obtaining priced quotations from at least two unaffiliated dealers and using the highest bid and lowest offer obtained in calculating the current inside spread. Where there is only a one-sided quote in an OTC equity security priced below $1.00, members may calculate the current inside spread by contacting and obtaining priced quotations from at least two unaffiliated dealers and using the best price obtained on the other side of the quote. Members must document the name of each dealer contacted and the quotations received for purposes of determining the current inside spread.
+In addition, if the minimum price improvement standards above would trigger the protection of a pending customer limit order, any better-priced customer limit order(s) must also be protected under this Rule, even if those better-priced limit orders would not be directly triggered under the minimum price improvement standards above.
+.07 Order Handling Procedures.
+A member must make every effort to execute a marketable customer order that it receives fully and promptly. A member that is holding a customer order that is marketable and has not been immediately executed must make every effort to cross such order with any other order received by the member on the other side of the market up to the size of such order at a price that is no less than the best bid and no greater than the best offer at the time that the subsequent order is received by the member and that is consistent with the terms of the orders. In the event that a member is holding multiple orders on both sides of the market that have not been executed, the member must make every effort to cross or otherwise execute such orders in a manner that is reasonable and consistent with the objectives of this Rule and with the terms of the orders. A member can satisfy the crossing requirement by contemporaneously buying from the seller and selling to the buyer at the same price.
+.08 Trading Outside Normal Market Hours.
+Members generally may limit the life of a customer order to the period of normal market hours of 9:30 a.m. to 4:00 p.m. Eastern Time. However, if the customer and member agree to the processing of the customer's order outside normal market hours, the protections of this Rule shall apply to that customer's order(s) at all times the customer order is executable by the member.
+Amended by SR-FINRA-2025-015 eff. Dec. 3, 2025.
+Amended by SR-FINRA-2024-016 eff. Oct. 4, 2024.
+Amended by SR-FINRA-2021-017 eff. Sept. 1, 2021.
+Amended by SR-FINRA-2012-027 eff. July 9, 2012.
+Amended by SR-FINRA-2011-063 eff. Apr. 16, 2012.
+Amended by SR-FINRA-2011-065 eff. Dec. 5, 2011.
+Amended by SR-FINRA-2009-090 eff. Sept. 12, 2011.
+Amended by SR-FINRA-2009-037 eff. June 29, 2009.
+Amended by SR-FINRA-2008-064 eff. Feb. 11, 2009.
+Amended by SR-FINRA-2007-023 eff. Nov. 16, 2007; amended by SR-FINRA-2007-038 eff. Dec. 21, 2007; amended by SR-NASD-2007-041 Nov. 11, 2008.
+Amended by SR-FINRA-2007-039 eff. May 6, 2008.
+Amended by SR-NASD-2007-039 eff. July 26, 2007.
+Amended by SR-NASD-2005-146 eff. July 26, 2007.
+Amended by SR-NASD-2006-134 eff. Dec. 8, 2006.
+Amended by SR-NASD-2005-087 eff. Aug. 1, 2006.
+Amended by SR-NASD-2006-069 eff. July 1, 2006.
+Amended by SR-NASD-2006-035 eff. April 14, 2006.
+Amended by SR-NASD-2005-139 eff. Jan. 9, 2006.
+Amended by SR-NASD-2004-045 eff. Jan. 9, 2006.
+Amended by SR-NASD-2004-089 eff. Jan. 2, 2006.
+Amended by SR-NASD-2005-085 eff. July 1, 2005.
+Amended by SR-NASD-2003-14 eff. January 31, 2003.
+Amended by SR-NASD-2002-66 eff. Dec. 13, 2002.
+Amended by SR-NASD-2001-27 eff. April 6, 2001.
+Amended by SR-NASD-2001-09 eff. March 2, 2001.
+Amended by SR-NASD-99-57 eff. Oct. 25, 1999.
+Amended by SR-NASD-99-44 eff. Sept. 10, 1999.
+Amended by SR-NASD-94-62 eff. June 21, 1995.
+Adopted by SR-NASD-93-58 eff. July 7, 1994.
+Selected Notices:
+
+89-39
+,
+90-37
+,
+95-43
+,
+95-67
+,
+05-64
+,
+05-69
+,
+07-19
+,
+08-31
+,
+08-49
+,
+09-14
+,
+11-24
+,
+21-21
+.
+
+Regulatory Notice 18-29
+FINRA Reminds Firms of Their Obligations When Effecting OTC Trades in Equity Securities on a Net Basis
+September 12, 2018
+
+Regulatory Notice 18-05
+FINRA Requests Comment on the Application of Certain Rules to Government Securities and to Other Debt Securities More Broadly
+February 06, 2018
+
+Regulatory Notice 13-22
+FINRA Revises the Series 55 Examination Program
+June 28, 2013
+
+Regulatory Notice 12-52
+SEC Approves Consolidated Front Running Rule
+December 03, 2012
+
+Regulatory Notice 12-13
+SEC Approves Consolidated FINRA Best Execution Rule
+March 02, 2012
+
+No Results Found
+
+No Results Found
+
+No Results Found

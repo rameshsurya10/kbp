@@ -1,0 +1,370 @@
+[
+ {
+  "file": "cdc_imz_child_schedule.txt",
+  "title": "CDC, Child and Adolescent Immunization Schedule by Age (July 2, 2025 schedule; current per Mar 16 2026 court stay)",
+  "url": "https://www.cdc.gov/vaccines/hcp/imz-schedules/child-adolescent-age.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 1234
+ },
+ {
+  "file": "cdc_imz_child_notes.txt",
+  "title": "CDC, Child and Adolescent Immunization Schedule Notes",
+  "url": "https://www.cdc.gov/vaccines/hcp/imz-schedules/child-adolescent-notes.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 9220
+ },
+ {
+  "file": "cdc_imz_adult_schedule.txt",
+  "title": "CDC, Adult Immunization Schedule by Age (July 2, 2025 schedule)",
+  "url": "https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-age.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 1064
+ },
+ {
+  "file": "cdc_imz_adult_notes.txt",
+  "title": "CDC, Adult Immunization Schedule Notes",
+  "url": "https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 6164
+ },
+ {
+  "file": "cdc_vsh_toolkit_index.txt",
+  "title": "CDC, Vaccine Storage and Handling Toolkit (overview, updated 7/14/2026)",
+  "url": "https://www.cdc.gov/vaccines/hcp/storage-handling/index.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 1508
+ },
+ {
+  "file": "cdc_vsh_cold_chain.txt",
+  "title": "CDC Vaccine Storage and Handling Toolkit, The Vaccine Cold Chain",
+  "url": "https://www.cdc.gov/vaccines/hcp/storage-handling/cold-chain.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 802
+ },
+ {
+  "file": "cdc_vsh_storage_units.txt",
+  "title": "CDC Vaccine Storage and Handling Toolkit, Vaccine Storage Units",
+  "url": "https://www.cdc.gov/vaccines/hcp/storage-handling/equipment.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 2515
+ },
+ {
+  "file": "cdc_vsh_temp_monitoring.txt",
+  "title": "CDC Vaccine Storage and Handling Toolkit, Temperature Monitoring",
+  "url": "https://www.cdc.gov/vaccines/hcp/storage-handling/temp-monitoring.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 1178
+ },
+ {
+  "file": "cdc_vis_about.txt",
+  "title": "CDC, About Vaccine Information Statements (VISs) -- legal requirement",
+  "url": "https://www.cdc.gov/vaccines/hcp/about-vis/index.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 1068
+ },
+ {
+  "file": "cdc_vis_instructions.txt",
+  "title": "CDC, Instructions for Using VISs",
+  "url": "https://www.cdc.gov/vaccines/hcp/about-vis/instructions.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 869
+ },
+ {
+  "file": "cdc_vis_faq.txt",
+  "title": "CDC, VIS Frequently Asked Questions",
+  "url": "https://www.cdc.gov/vaccines/hcp/about-vis/faq.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 2879
+ },
+ {
+  "file": "cdc_vis_current_list.txt",
+  "title": "CDC, Current Vaccine Information Statements (list)",
+  "url": "https://www.cdc.gov/vaccines/hcp/current-vis/index.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 655
+ },
+ {
+  "file": "cdc_vaccine_admin_before.txt",
+  "title": "CDC, Vaccine Administration: Before Giving Vaccine",
+  "url": "https://www.cdc.gov/vaccines/hcp/administration/before.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 765
+ },
+ {
+  "file": "cdc_vaccine_admin_during.txt",
+  "title": "CDC, Vaccine Administration: During Vaccination (routes, sites, needle length/gauge)",
+  "url": "https://www.cdc.gov/vaccines/hcp/administration/during.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 2472
+ },
+ {
+  "file": "cdc_vaccine_admin_after.txt",
+  "title": "CDC, Vaccine Administration: After Giving Vaccine",
+  "url": "https://www.cdc.gov/vaccines/hcp/administration/after.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 1268
+ },
+ {
+  "file": "cdc_pinkbook_ch6_vaccine_admin.txt",
+  "title": "CDC Pink Book (14th ed.), Chapter 6: Vaccine Administration",
+  "url": "https://www.cdc.gov/pinkbook/hcp/table-of-contents/chapter-6-vaccine-administration.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 8161
+ },
+ {
+  "file": "cdc_tb_skin_test.txt",
+  "title": "CDC, Clinical Testing Guidance for Tuberculosis: Tuberculin Skin Test",
+  "url": "https://www.cdc.gov/tb/hcp/testing-diagnosis/tuberculin-skin-test.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 2664
+ },
+ {
+  "file": "cdc_bmi_adult_categories.txt",
+  "title": "CDC, Adult BMI Categories",
+  "url": "https://www.cdc.gov/bmi/adult-calculator/bmi-categories.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 836
+ },
+ {
+  "file": "cdc_growth_charts_what_to_know.txt",
+  "title": "CDC NCHS, Growth Charts: What to Know (clinical use; WHO <2 y, CDC 2-19 y)",
+  "url": "https://www.cdc.gov/growthcharts/information-for-healthcare-professionals.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 3146
+ },
+ {
+  "file": "cdc_growth_charts_about.txt",
+  "title": "CDC NCHS, Growth Charts - About",
+  "url": "https://www.cdc.gov/growthcharts/background.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 600
+ },
+ {
+  "file": "cdc_ds_definitions.txt",
+  "title": "CDC/HICPAC Guideline for Disinfection and Sterilization (2008, upd.), Introduction, Methods, Definition of Terms",
+  "url": "https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/introduction-methods-definition-of-terms.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 1371
+ },
+ {
+  "file": "cdc_ds_rational_approach_spaulding.txt",
+  "title": "CDC/HICPAC Guideline for Disinfection and Sterilization, A Rational Approach (Spaulding classification)",
+  "url": "https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/rational-approach.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 2169
+ },
+ {
+  "file": "cdc_ds_cleaning.txt",
+  "title": "CDC/HICPAC Guideline for Disinfection and Sterilization, Cleaning",
+  "url": "https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/cleaning.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 1589
+ },
+ {
+  "file": "cdc_ds_methods_table1.txt",
+  "title": "CDC/HICPAC Guideline for Disinfection and Sterilization, Table 1 Methods of sterilization and disinfection",
+  "url": "https://www.cdc.gov/infection-control/hcp/disinfection-and-sterilization/methods.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 2537
+ },
+ {
+  "file": "cdc_niosh_heat_illnesses.txt",
+  "title": "CDC NIOSH, Heat-related Illnesses (signs, symptoms, first aid)",
+  "url": "https://www.cdc.gov/niosh/heat-stress/about/illnesses.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 1099
+ },
+ {
+  "file": "cdc_heat_health_about.txt",
+  "title": "CDC Heat Health, About Heat and Your Health (symptoms of overheating)",
+  "url": "https://www.cdc.gov/heat-health/about/index.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 649
+ },
+ {
+  "file": "cdc_niosh_bloodborne_risk.txt",
+  "title": "CDC NIOSH, Bloodborne Infectious Disease Risk Factors (sharps injuries, prevention)",
+  "url": "https://www.cdc.gov/niosh/healthcare/risk-factors/bloodborne-infectious-diseases.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 1196
+ },
+ {
+  "file": "cdc_flu_vaccine_keyfacts.txt",
+  "title": "CDC, Key Facts About Seasonal Flu Vaccine",
+  "url": "https://www.cdc.gov/flu/vaccines/keyfacts.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 3282
+ },
+ {
+  "file": "fda_medication_guides.txt",
+  "title": "FDA, Patient Labeling Resources (Medication Guides)",
+  "url": "https://www.fda.gov/drugs/fdas-labeling-resources-human-prescription-drugs/patient-labeling-resources#medication-guides",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 1340
+ },
+ {
+  "file": "fda_drug_disposal_overview.txt",
+  "title": "FDA, Disposal of Unused Medicines: What You Should Know",
+  "url": "https://www.fda.gov/drugs/safe-disposal-medicines/disposal-unused-medicines-what-you-should-know",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 956
+ },
+ {
+  "file": "fda_flush_list.txt",
+  "title": "FDA, Drug Disposal: FDA's Flush List for Certain Medicines",
+  "url": "https://www.fda.gov/drugs/disposal-unused-medicines-what-you-should-know/drug-disposal-fdas-flush-list-certain-medicines",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 1017
+ },
+ {
+  "file": "fda_take_back.txt",
+  "title": "FDA, Drug Disposal: Drug Take-Back Options",
+  "url": "https://www.fda.gov/drugs/disposal-unused-medicines-what-you-should-know/drug-disposal-drug-take-back-options",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 768
+ },
+ {
+  "file": "fda_non_flush_trash.txt",
+  "title": "FDA, Drug Disposal: Dispose Non-Flush List Medicine in Trash",
+  "url": "https://www.fda.gov/drugs/disposal-unused-medicines-what-you-should-know/drug-disposal-dispose-non-flush-list-medicine-trash",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 489
+ },
+ {
+  "file": "fda_otc_drug_facts_label.txt",
+  "title": "FDA, The Over-the-Counter Drug Facts Label",
+  "url": "https://www.fda.gov/drugs/understanding-over-counter-medicines/over-counter-drug-facts-label",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 963
+ },
+ {
+  "file": "fda_medication_errors.txt",
+  "title": "FDA, Medication Errors Related to CDER-Regulated Drug Products (incl. name confusion)",
+  "url": "https://www.fda.gov/drugs/drug-safety-and-availability/medication-errors-related-cder-regulated-drug-products",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 1545
+ },
+ {
+  "file": "nih_ods_factsheets_list.txt",
+  "title": "NIH Office of Dietary Supplements, Dietary Supplement Fact Sheets (index)",
+  "url": "https://ods.od.nih.gov/factsheets/list-all/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 1075
+ },
+ {
+  "file": "nih_ods_wyntk_consumer.txt",
+  "title": "NIH ODS, Dietary Supplements: What You Need to Know",
+  "url": "https://ods.od.nih.gov/factsheets/WYNTK-Consumer/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 2060
+ },
+ {
+  "file": "tjc_do_not_use_faq.txt",
+  "title": "The Joint Commission, Standards FAQ: Use of Abbreviations, Acronyms, Symbols and Dose Designations (prohibited 'Do Not Use' list; upd. Apr 21 2026)",
+  "url": "https://www.jointcommission.org/en-us/knowledge-library/support-center/standards-interpretation/standards-faqs/000001229",
+  "fetched": "2026-10-28",
+  "licence": "(c) The Joint Commission; tier-2 professional body, fact-check and paraphrase only, attribute in print",
+  "words": 945
+ },
+ {
+  "file": "cms_qpp_overview.txt",
+  "title": "CMS, Quality Payment Program (MACRA: MIPS & APMs)",
+  "url": "https://www.cms.gov/medicare/quality/value-based-programs/quality-payment-program",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 390
+ },
+ {
+  "file": "hhs_telehealth_getting_started.txt",
+  "title": "HHS Telehealth.HHS.gov, Getting started with telehealth",
+  "url": "https://telehealth.hhs.gov/providers/getting-started",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 982
+ },
+ {
+  "file": "hhs_telehealth_types.txt",
+  "title": "HHS Telehealth.HHS.gov, What are different types of telehealth?",
+  "url": "https://telehealth.hhs.gov/patients/what-are-different-types-telehealth",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 517
+ },
+ {
+  "file": "hhs_telehealth_legal.txt",
+  "title": "HHS Telehealth.HHS.gov, Legal considerations",
+  "url": "https://telehealth.hhs.gov/providers/legal-considerations",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 544
+ },
+ {
+  "file": "hhs_telehealth_hipaa.txt",
+  "title": "HHS Telehealth.HHS.gov, HIPAA Rules for telehealth technology",
+  "url": "https://telehealth.hhs.gov/providers/telehealth-policy/hipaa-for-telehealth-technology",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 329
+ },
+ {
+  "file": "childwelfare_mandatory_reporters_page.txt",
+  "title": "HHS/ACF Child Welfare Information Gateway, Mandatory Reporting of Child Abuse and Neglect (State Statutes Series, current through May 2023) -- landing page",
+  "url": "https://www.childwelfare.gov/resources/mandatory-reporting-child-abuse-and-neglect/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 403
+ },
+ {
+  "file": "dea_drug_scheduling.txt",
+  "title": "DEA, Drug Scheduling (Schedules I-V)",
+  "url": "https://www.dea.gov/drug-information/drug-scheduling",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only",
+  "words": 1082
+ },
+ {
+  "file": "childwelfare_mandatory_reporters.txt",
+  "title": "Child Welfare Information Gateway (HHS/ACF), Mandatory Reporting of Child Abuse and Neglect, State Statutes Series PDF (current through May 2023)",
+  "url": "https://artifacts.childwelfare.gov/public/documents/mandatory-reporting-abuse-neglect.pdf",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain; Information Gateway asks for credit); paraphrase only",
+  "words": 3312
+ }
+]

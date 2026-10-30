@@ -1,0 +1,82 @@
+[
+ {
+  "file": "nhlbi_heart_tests.txt",
+  "title": "NHLBI, Heart Tests (EKG, Holter and event monitors, stress test)",
+  "url": "https://www.nhlbi.nih.gov/health/heart-tests",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 4508
+ },
+ {
+  "file": "medlineplus_cardiac_event_monitors.txt",
+  "title": "MedlinePlus Medical Encyclopedia, Cardiac event monitors",
+  "url": "https://medlineplus.gov/ency/article/007700.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1213
+ },
+ {
+  "file": "pmc1122339_abc_ecg_leads_rate.txt",
+  "title": "Meek S, Morris F. ABC of clinical electrocardiography. Introduction I: leads, rate, rhythm and cardiac axis. BMJ 2002 (PMC1122339)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1122339/",
+  "fetched": "2026-10-28",
+  "licence": "(c) authors (NCBI Bookshelf / PMC); fact-check and paraphrase only, never copied",
+  "words": 1918
+ },
+ {
+  "file": "pmc12781007_ecg_interpretation.txt",
+  "title": "Namjouyan K et al. Precision Medicine for Electrocardiogram Interpretation. Rev Cardiovasc Med 2025 (PMC12781007, CC BY 4.0)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12781007/",
+  "fetched": "2026-10-28",
+  "licence": "(c) authors (NCBI Bookshelf / PMC); fact-check and paraphrase only, never copied",
+  "words": 13285
+ },
+ {
+  "file": "pmc8346990_biosignal_artifacts.txt",
+  "title": "Martinek R et al. Advanced Bioelectrical Signal Processing Methods Part I: Cardiac Signals. Sensors 2021 (PMC8346990, CC BY 4.0)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8346990/",
+  "fetched": "2026-10-28",
+  "licence": "(c) authors (NCBI Bookshelf / PMC); fact-check and paraphrase only, never copied",
+  "words": 20449
+ },
+ {
+  "file": "pmc12929211_ecg_procedure_quality.txt",
+  "title": "Quality Control Circles in Remote ECG Network Management to Standardize ECG Operational Procedures. Risk Manag Healthc Policy 2026 (PMC12929211, CC BY-NC 4.0)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12929211/",
+  "fetched": "2026-10-28",
+  "licence": "(c) authors (NCBI Bookshelf / PMC); fact-check and paraphrase only, never copied",
+  "words": 5332
+ },
+ {
+  "file": "pmc13198073_ecg_artifacts_mimics.txt",
+  "title": "Aboulmaaty M. When the ECG Misleads: Artifacts, Mimics, and the Art of Interpretation. JACC Case Rep 2026 (PMC13198073, CC BY)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13198073/",
+  "fetched": "2026-10-28",
+  "licence": "(c) authors (NCBI Bookshelf / PMC); fact-check and paraphrase only, never copied",
+  "words": 742
+ },
+ {
+  "file": "pmc8245052_prone_supine_ecg.txt",
+  "title": "Prone and Supine 12-Lead ECG Comparisons. JACC Clin Electrophysiol 2021 (PMC8245052)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8245052/",
+  "fetched": "2026-10-28",
+  "licence": "(c) authors (NCBI Bookshelf / PMC); fact-check and paraphrase only, never copied",
+  "words": 6926
+ },
+ {
+  "file": "pmc1123332_abc_pediatric_ecg.txt",
+  "title": "ABC of clinical electrocardiography: Paediatric electrocardiography. BMJ 2002 (PMC1123332)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1123332/",
+  "fetched": "2026-10-28",
+  "licence": "(c) authors (NCBI Bookshelf / PMC); fact-check and paraphrase only, never copied",
+  "words": 2166
+ },
+ {
+  "file": "pmc1122515_abc_atrial_arrhythmias.txt",
+  "title": "ABC of clinical electrocardiography: Atrial arrhythmias. BMJ 2002 (PMC1122515)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1122515/",
+  "fetched": "2026-10-28",
+  "licence": "(c) authors (NCBI Bookshelf / PMC); fact-check and paraphrase only, never copied",
+  "words": 1886
+ }
+]

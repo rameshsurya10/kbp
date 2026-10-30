@@ -1,0 +1,242 @@
+[
+ {
+  "file": "medlineplus_patient_ed_materials.txt",
+  "title": "MedlinePlus, Choosing effective patient education materials",
+  "url": "https://medlineplus.gov/ency/patientinstructions/000455.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 649
+ },
+ {
+  "file": "medlineplus_patient_communicating.txt",
+  "title": "MedlinePlus, Communicating with patients",
+  "url": "https://medlineplus.gov/ency/patientinstructions/000456.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 718
+ },
+ {
+  "file": "medlineplus_health_screen_women_40_64.txt",
+  "title": "MedlinePlus, Health screenings for women ages 40 to 64",
+  "url": "https://medlineplus.gov/ency/article/007467.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 2526
+ },
+ {
+  "file": "medlineplus_health_screen_men_40_64.txt",
+  "title": "MedlinePlus, Health screenings for men ages 40 to 64",
+  "url": "https://medlineplus.gov/ency/article/007465.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 2221
+ },
+ {
+  "file": "medlineplus_health_screen_women_18_39.txt",
+  "title": "MedlinePlus, Health screenings for women ages 18 to 39",
+  "url": "https://medlineplus.gov/ency/article/007462.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 2254
+ },
+ {
+  "file": "medlineplus_teaching_moment.txt",
+  "title": "MedlinePlus, Maximizing your teaching moment",
+  "url": "https://medlineplus.gov/ency/patientinstructions/000460.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 946
+ },
+ {
+  "file": "medlineplus_hospice_care.txt",
+  "title": "MedlinePlus, Hospice care",
+  "url": "https://medlineplus.gov/ency/patientinstructions/000467.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 783
+ },
+ {
+  "file": "medicare_home_health.txt",
+  "title": "Medicare.gov, Home health services coverage",
+  "url": "https://www.medicare.gov/coverage/home-health-services",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 995
+ },
+ {
+  "file": "cms_aco.txt",
+  "title": "CMS, Accountable Care Organizations (ACOs)",
+  "url": "https://www.cms.gov/priorities/innovation/innovation-models/aco",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 995
+ },
+ {
+  "file": "cms_quality_measures.txt",
+  "title": "CMS, Quality Measures",
+  "url": "https://www.cms.gov/medicare/quality/measures",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 191
+ },
+ {
+  "file": "healthcare_gov_referral.txt",
+  "title": "HealthCare.gov Glossary, Referral",
+  "url": "https://www.healthcare.gov/glossary/referral/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 63
+ },
+ {
+  "file": "healthcare_gov_preauthorization.txt",
+  "title": "HealthCare.gov Glossary, Preauthorization",
+  "url": "https://www.healthcare.gov/glossary/preauthorization/",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 76
+ },
+ {
+  "file": "acl_eldercare_locator.txt",
+  "title": "ACL, Eldercare Locator",
+  "url": "https://eldercare.acl.gov/home",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 223
+ },
+ {
+  "file": "nia_adult_day_respite.txt",
+  "title": "NIA, What Is Respite Care? (adult day care)",
+  "url": "https://www.nia.nih.gov/health/caregiving/what-respite-care",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 789
+ },
+ {
+  "file": "medlineplus_warfarin_diet.txt",
+  "title": "MedlinePlus, Taking warfarin (diet and vitamin K)",
+  "url": "https://medlineplus.gov/ency/patientinstructions/000292.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 999
+ },
+ {
+  "file": "psnet_care_transitions.txt",
+  "title": "AHRQ PSNet, Readmissions and Adverse Events After Discharge (care transitions)",
+  "url": "https://psnet.ahrq.gov/primer/readmissions-and-adverse-events-after-discharge",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1476
+ },
+ {
+  "file": "psnet_med_reconciliation.txt",
+  "title": "AHRQ PSNet, Medication Reconciliation",
+  "url": "https://psnet.ahrq.gov/primer/medication-reconciliation",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1348
+ },
+ {
+  "file": "medlineplus_telehealth.txt",
+  "title": "MedlinePlus, Telehealth",
+  "url": "https://medlineplus.gov/telehealth.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 812
+ },
+ {
+  "file": "medicare_telehealth.txt",
+  "title": "Medicare.gov, Telehealth coverage",
+  "url": "https://www.medicare.gov/coverage/telehealth",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 406
+ },
+ {
+  "file": "medlineplus_low_salt_diet.txt",
+  "title": "MedlinePlus, Low-salt diet",
+  "url": "https://medlineplus.gov/ency/patientinstructions/000109.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 978
+ },
+ {
+  "file": "psnet_health_literacy.txt",
+  "title": "AHRQ PSNet, Health Literacy primer",
+  "url": "https://psnet.ahrq.gov/primer/health-literacy",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 2795
+ },
+ {
+  "file": "psnet_care_coordination.txt",
+  "title": "AHRQ PSNet, Care coordination / handoffs and signouts",
+  "url": "https://psnet.ahrq.gov/primer/handoffs-and-signouts",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1336
+ },
+ {
+  "file": "medlineplus_food_drug.txt",
+  "title": "MedlinePlus, Medicines (taking medicines safely incl. food)",
+  "url": "https://medlineplus.gov/medicines.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 788
+ },
+ {
+  "file": "medlineplus_health_screen_men_65.txt",
+  "title": "MedlinePlus, Health screenings for men age 65 and older",
+  "url": "https://medlineplus.gov/ency/article/007466.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 2207
+ },
+ {
+  "file": "medlineplus_immunizations.txt",
+  "title": "MedlinePlus, Immunization (health topic)",
+  "url": "https://medlineplus.gov/immunization.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1157
+ },
+ {
+  "file": "medlineplus_stds_prevention.txt",
+  "title": "MedlinePlus, Sexually Transmitted Infections (prevention)",
+  "url": "https://medlineplus.gov/sexuallytransmittedinfections.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1304
+ },
+ {
+  "file": "medlineplus_germs_hygiene.txt",
+  "title": "MedlinePlus, Germs and Hygiene",
+  "url": "https://medlineplus.gov/germsandhygiene.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 804
+ },
+ {
+  "file": "medlineplus_adherence.txt",
+  "title": "MedlinePlus, Taking medicines - what to ask your doctor / managing",
+  "url": "https://medlineplus.gov/ency/patientinstructions/000883.htm",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 927
+ },
+ {
+  "file": "nia_aging_in_place.txt",
+  "title": "NIA, Aging in Place: Growing Older at Home (community services, transportation, meals)",
+  "url": "https://www.nia.nih.gov/health/aging-place/aging-place-growing-older-home",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1598
+ },
+ {
+  "file": "medicare_wellness_visit.txt",
+  "title": "Medicare.gov, Yearly wellness visits (Annual Wellness Visit)",
+  "url": "https://www.medicare.gov/coverage/yearly-wellness-visits",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 672
+ }
+]

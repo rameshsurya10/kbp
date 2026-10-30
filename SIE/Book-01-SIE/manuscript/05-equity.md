@@ -16,7 +16,7 @@ This chapter covers outline topic 2.1.1: the securities that make you a part own
 
 ## Common stock: what an owner holds (2.1.1) {#ch05-common}
 
-A share of stock is a slice of ownership in a corporation. Owning it gives you a proportional claim on the company's assets and profits, which is why stock is also called equity. [VERIFY: investor_gov_stocks.txt (What are stocks?)] Every publicly traded company issues common stock. [VERIFY: finra_investor_stocks.txt (Common Stock)]
+A share of stock is a slice of ownership in a corporation. Owning it makes you a part owner of the company, which is why stock is also called equity. [VERIFY: investor_gov_stocks.txt (What are stocks?)] Every publicly traded company issues common stock. [VERIFY: finra_investor_stocks.txt (Common Stock)]
 
 A common stockholder can gain in two ways: the share price can rise, and the company can pay dividends out of its earnings. [VERIFY: investor_gov_stocks.txt (capital appreciation; dividend payments)] Neither is promised. The board of directors decides whether to pay a dividend on common stock at all, and it can lower the amount or stop paying one. [VERIFY: finra_investor_stocks.txt (Common Stock)] A dividend is not a debt the company owes you until the board declares it.
 
@@ -68,7 +68,7 @@ D. The issuer no longer has to file periodic reports with the SEC
 
 ## Voting rights (2.1.1) {#ch05-voting}
 
-Common stock normally comes with the right to vote at shareholder meetings, most visibly to elect the board of directors. [VERIFY: investor_gov_stocks.txt (Common stock entitles owners to vote)] The usual starting point is one vote per share for each matter or seat. You can also vote by proxy instead of attending; Chapter 12 covers proxies.
+Common stock normally comes with the right to vote at shareholder meetings, most visibly to elect the board of directors. [VERIFY: investor_gov_stocks.txt (Common stock entitles owners to vote); investor_gov_cumulative_voting.txt (votes for nominees for the board of directors)] The usual starting point is one vote per share for each matter or seat. You can also vote by proxy instead of attending; Chapter 12 covers proxies.
 
 When several board seats are filled at once, the company's rules decide how you may spread your votes. Your vote total is simple: the number of shares you own times the number of seats being filled. What differs is where you may place those votes. [VERIFY: investor_gov_cumulative_voting.txt]
 
@@ -469,7 +469,7 @@ D. Their voting changes from statutory to cumulative
 
 A **right**, or subscription right, is an offer made to holders of record of a security to buy more securities, usually in proportion to what they already own. The new securities are often more of the same class, but they can be a different class or even another issuer's securities. [VERIFY: finra_rule_11840.txt (a)] A company that offers new shares this way is making a **rights offering**.
 
-Rights protect a holder's percentage of ownership. Some companies give stockholders a **preemptive right** to buy new shares before outsiders do, so their stake is not diluted; whether that right exists depends on the company's own documents, and its filings must say. [VERIFY: ecfr_17cfr229_202.txt (a)(1) preemption rights; investor_gov_convertible_securities.txt (dilution)]
+Rights protect a holder's percentage of ownership. Some companies give stockholders a **preemptive right** to buy new shares before outsiders do, so their stake is not diluted; whether that right exists varies from company to company, and a company registering its stock must outline any preemption rights in its filing. [VERIFY: ecfr_17cfr229_202.txt (a)(1) preemption rights; investor_gov_convertible_securities.txt (dilution)]
 
 Unless the terms say otherwise, one right accrues for each share held, and rights trade in units of 100 rights. [VERIFY: finra_rule_11840.txt (c)] Each offer sets a subscription price and a limited period in which the rights can be used. [VERIFY: ecfr_17cfr229_202.txt (c) warrants and rights] The issuer sets that price. It is often described as being set below the market price, which would give a right its value, but check each offer's terms rather than assuming it.
 
@@ -543,7 +543,7 @@ A **warrant** is a privilege to buy securities, usually common stock, at a set p
 
 A warrant holder is generally not yet a stockholder and so has no vote or dividend until exercising. Exercise typically adds new shares, which can dilute existing holders much as conversions do.
 
-Read a warrant's terms closely. Many let the issuer redeem the warrants after giving notice. A holder who misses the notice and does not exercise in time can be left with a warrant worth almost nothing. [VERIFY: finra_investor_spac_warrants.txt] The filing must state the exercise price, the exercise period and the other material terms. [VERIFY: ecfr_17cfr229_202.txt (c) warrants and rights]
+Read a warrant's terms closely. Some let the issuer redeem the warrants after giving notice. A holder who misses the notice and does not exercise in time can be left with a warrant worth almost nothing. [VERIFY: finra_investor_spac_warrants.txt] The filing must state the exercise price, the exercise period and the other material terms. [VERIFY: ecfr_17cfr229_202.txt (c) warrants and rights]
 
 ### Practice set: warrants (Q31-Q33)
 
@@ -634,7 +634,7 @@ D. By subtracting it from the dividends paid to holders
 
 <!-- TAG: s2 | OUTLINE: 2.1.1 | TEACH: ch05-adrs -->
 
-**Q37.** An ADR program trades only over the counter, cannot be used to raise capital, and was set up by a broker-dealer without the foreign company's cooperation. Which kind of program is it?
+**Q37.** An ADR program trades only over the counter, cannot be used to raise capital, and was initiated by a broker-dealer without the foreign company's cooperation. Which kind of program is it?
 
 A. An unsponsored Level 1 program
 B. A sponsored Level 2 program

@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Figure F5: the CDC sequence for putting on PPE and two CDC examples for removing it. Original illustration by the author (CCMA Book 1, figures/build_svgs.py). -->
+<!-- Source: cdc_ppe_sequence.txt l.2-149 (sme/figures.md rows 24-28). -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 468 300" width="468pt" height="300pt" font-family="'Liberation Sans', Arial, Helvetica, sans-serif">
+<title>Figure F5: the CDC sequence for putting on PPE and two CDC examples for removing it.</title>
+<defs><pattern id="hatch" patternUnits="userSpaceOnUse" width="5" height="5"><rect width="5" height="5" fill="#ffffff"/><path d="M0,5 L5,0 M-1,1 L1,-1 M4,6 L6,4" stroke="#4d4d4d" stroke-width="0.9"/></pattern><pattern id="hatchlight" patternUnits="userSpaceOnUse" width="6" height="6"><rect width="6" height="6" fill="#ffffff"/><path d="M0,0 L6,6 M-1,5 L1,7 M5,-1 L7,1" stroke="#8c8c8c" stroke-width="0.7"/></pattern><pattern id="cross" patternUnits="userSpaceOnUse" width="5" height="5"><rect width="5" height="5" fill="#ffffff"/><path d="M0,0 L5,5 M5,0 L0,5" stroke="#4d4d4d" stroke-width="0.7"/></pattern><pattern id="hlines" patternUnits="userSpaceOnUse" width="8" height="4"><rect width="8" height="4" fill="#ffffff"/><path d="M0,2 L8,2" stroke="#8c8c8c" stroke-width="0.8"/></pattern><pattern id="dots" patternUnits="userSpaceOnUse" width="6" height="6"><rect width="6" height="6" fill="#ffffff"/><circle cx="1.5" cy="1.5" r="0.8" fill="#8c8c8c"/><circle cx="4.5" cy="4.5" r="0.8" fill="#8c8c8c"/></pattern></defs>
+<rect x="0" y="0" width="468" height="300" fill="#ffffff"/>
+<rect x="6" y="4" width="146" height="30" rx="0" fill="#d9d9d9" stroke="#1a1a1a" stroke-width="1"/>
+<text x="79" y="17" font-size="9" text-anchor="middle" fill="#1a1a1a" font-weight="bold">Putting on (donning)</text>
+<text x="79" y="28" font-size="8" text-anchor="middle" fill="#1a1a1a" font-style="italic">CDC sequence</text>
+<rect x="6" y="42" width="146" height="41" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.8"/>
+<circle cx="17" cy="53" r="7.5" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="0.8"/>
+<text x="17" y="56.06" font-size="8.5" text-anchor="middle" fill="#ffffff" font-weight="bold">1</text>
+<text x="29" y="56" font-size="8" text-anchor="start" fill="#1a1a1a" font-weight="bold">Gown</text>
+<text x="29" y="67" font-size="7.5" text-anchor="start" fill="#1a1a1a">Neck to knees, arms to wrists;</text>
+<text x="29" y="76.38" font-size="7.5" text-anchor="start" fill="#1a1a1a">fasten at neck and waist.</text>
+<line x1="17" y1="83" x2="17" y2="85" stroke="#1a1a1a" stroke-width="0.9"/>
+<polygon points="17,89 15.2,85 18.8,85" fill="#1a1a1a" stroke="none" stroke-width="0.8" stroke-linejoin="round"/>
+<rect x="6" y="89" width="146" height="41" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.8"/>
+<circle cx="17" cy="100" r="7.5" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="0.8"/>
+<text x="17" y="103.06" font-size="8.5" text-anchor="middle" fill="#ffffff" font-weight="bold">2</text>
+<text x="29" y="103" font-size="8" text-anchor="start" fill="#1a1a1a" font-weight="bold">Mask or respirator</text>
+<text x="29" y="114" font-size="7.5" text-anchor="start" fill="#1a1a1a">Ties or bands secured; fit to nose</text>
+<text x="29" y="123.38" font-size="7.5" text-anchor="start" fill="#1a1a1a">bridge; fit-check a respirator.</text>
+<line x1="17" y1="130" x2="17" y2="132" stroke="#1a1a1a" stroke-width="0.9"/>
+<polygon points="17,136 15.2,132 18.8,132" fill="#1a1a1a" stroke="none" stroke-width="0.8" stroke-linejoin="round"/>
+<rect x="6" y="136" width="146" height="41" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.8"/>
+<circle cx="17" cy="147" r="7.5" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="0.8"/>
+<text x="17" y="150.06" font-size="8.5" text-anchor="middle" fill="#ffffff" font-weight="bold">3</text>
+<text x="29" y="150" font-size="8" text-anchor="start" fill="#1a1a1a" font-weight="bold">Goggles or face shield</text>
+<text x="29" y="161" font-size="7.5" text-anchor="start" fill="#1a1a1a">Over face and eyes; adjust to fit.</text>
+<line x1="17" y1="177" x2="17" y2="179" stroke="#1a1a1a" stroke-width="0.9"/>
+<polygon points="17,183 15.2,179 18.8,179" fill="#1a1a1a" stroke="none" stroke-width="0.8" stroke-linejoin="round"/>
+<rect x="6" y="183" width="146" height="41" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.8"/>
+<circle cx="17" cy="194" r="7.5" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="0.8"/>
+<text x="17" y="197.06" font-size="8.5" text-anchor="middle" fill="#ffffff" font-weight="bold">4</text>
+<text x="29" y="197" font-size="8" text-anchor="start" fill="#1a1a1a" font-weight="bold">Gloves</text>
+<text x="29" y="208" font-size="7.5" text-anchor="start" fill="#1a1a1a">Extend over the cuffs of the gown.</text>
+<rect x="160" y="4" width="146" height="30" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="1"/>
+<text x="233" y="17" font-size="9" text-anchor="middle" fill="#1a1a1a" font-weight="bold">Removing (doffing)</text>
+<text x="233" y="28" font-size="8" text-anchor="middle" fill="#1a1a1a" font-style="italic">CDC example 1</text>
+<rect x="160" y="42" width="146" height="41" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.8"/>
+<circle cx="171" cy="53" r="7.5" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="0.8"/>
+<text x="171" y="56.06" font-size="8.5" text-anchor="middle" fill="#ffffff" font-weight="bold">1</text>
+<text x="183" y="56" font-size="8" text-anchor="start" fill="#1a1a1a" font-weight="bold">Gloves</text>
+<text x="183" y="67" font-size="7.5" text-anchor="start" fill="#1a1a1a">The outside of gloves is</text>
+<text x="183" y="76.38" font-size="7.5" text-anchor="start" fill="#1a1a1a">contaminated.</text>
+<line x1="171" y1="83" x2="171" y2="85" stroke="#1a1a1a" stroke-width="0.9"/>
+<polygon points="171,89 169.2,85 172.8,85" fill="#1a1a1a" stroke="none" stroke-width="0.8" stroke-linejoin="round"/>
+<rect x="160" y="89" width="146" height="41" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.8"/>
+<circle cx="171" cy="100" r="7.5" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="0.8"/>
+<text x="171" y="103.06" font-size="8.5" text-anchor="middle" fill="#ffffff" font-weight="bold">2</text>
+<text x="183" y="103" font-size="8" text-anchor="start" fill="#1a1a1a" font-weight="bold">Goggles or face shield</text>
+<text x="183" y="114" font-size="7.5" text-anchor="start" fill="#1a1a1a">Remove from the back by the band</text>
+<text x="183" y="123.38" font-size="7.5" text-anchor="start" fill="#1a1a1a">or ear pieces.</text>
+<line x1="171" y1="130" x2="171" y2="132" stroke="#1a1a1a" stroke-width="0.9"/>
+<polygon points="171,136 169.2,132 172.8,132" fill="#1a1a1a" stroke="none" stroke-width="0.8" stroke-linejoin="round"/>
+<rect x="160" y="136" width="146" height="41" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.8"/>
+<circle cx="171" cy="147" r="7.5" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="0.8"/>
+<text x="171" y="150.06" font-size="8.5" text-anchor="middle" fill="#ffffff" font-weight="bold">3</text>
+<text x="183" y="150" font-size="8" text-anchor="start" fill="#1a1a1a" font-weight="bold">Gown</text>
+<text x="183" y="161" font-size="7.5" text-anchor="start" fill="#1a1a1a">Unfasten; pull away touching the</text>
+<text x="183" y="170.38" font-size="7.5" text-anchor="start" fill="#1a1a1a">inside only; roll inside out.</text>
+<line x1="171" y1="177" x2="171" y2="179" stroke="#1a1a1a" stroke-width="0.9"/>
+<polygon points="171,183 169.2,179 172.8,179" fill="#1a1a1a" stroke="none" stroke-width="0.8" stroke-linejoin="round"/>
+<rect x="160" y="183" width="146" height="41" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.8"/>
+<circle cx="171" cy="194" r="7.5" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="0.8"/>
+<text x="171" y="197.06" font-size="8.5" text-anchor="middle" fill="#ffffff" font-weight="bold">4</text>
+<text x="183" y="197" font-size="8" text-anchor="start" fill="#1a1a1a" font-weight="bold">Mask or respirator</text>
+<text x="183" y="208" font-size="7.5" text-anchor="start" fill="#1a1a1a">Grasp bottom ties, then top; do not</text>
+<text x="183" y="217.38" font-size="7.5" text-anchor="start" fill="#1a1a1a">touch the front.</text>
+<line x1="171" y1="224" x2="171" y2="226" stroke="#1a1a1a" stroke-width="0.9"/>
+<polygon points="171,230 169.2,226 172.8,226" fill="#1a1a1a" stroke="none" stroke-width="0.8" stroke-linejoin="round"/>
+<rect x="160" y="230" width="146" height="41" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.8"/>
+<circle cx="171" cy="241" r="7.5" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="0.8"/>
+<text x="171" y="244.06" font-size="8.5" text-anchor="middle" fill="#ffffff" font-weight="bold">5</text>
+<text x="183" y="244" font-size="8" text-anchor="start" fill="#1a1a1a" font-weight="bold">Hand hygiene</text>
+<text x="183" y="255" font-size="7.5" text-anchor="start" fill="#1a1a1a">Immediately after removing all</text>
+<text x="183" y="264.38" font-size="7.5" text-anchor="start" fill="#1a1a1a">PPE.</text>
+<rect x="314" y="4" width="146" height="30" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="1"/>
+<text x="387" y="17" font-size="9" text-anchor="middle" fill="#1a1a1a" font-weight="bold">Removing (doffing)</text>
+<text x="387" y="28" font-size="8" text-anchor="middle" fill="#1a1a1a" font-style="italic">CDC example 2</text>
+<rect x="314" y="42" width="146" height="41" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.8"/>
+<circle cx="325" cy="53" r="7.5" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="0.8"/>
+<text x="325" y="56.06" font-size="8.5" text-anchor="middle" fill="#ffffff" font-weight="bold">1</text>
+<text x="337" y="56" font-size="8" text-anchor="start" fill="#1a1a1a" font-weight="bold">Gown and gloves together</text>
+<text x="337" y="67" font-size="7.5" text-anchor="start" fill="#1a1a1a">Peel gloves off with the gown,</text>
+<text x="337" y="76.38" font-size="7.5" text-anchor="start" fill="#1a1a1a">touching only their insides.</text>
+<line x1="325" y1="83" x2="325" y2="85" stroke="#1a1a1a" stroke-width="0.9"/>
+<polygon points="325,89 323.2,85 326.8,85" fill="#1a1a1a" stroke="none" stroke-width="0.8" stroke-linejoin="round"/>
+<rect x="314" y="89" width="146" height="41" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.8"/>
+<circle cx="325" cy="100" r="7.5" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="0.8"/>
+<text x="325" y="103.06" font-size="8.5" text-anchor="middle" fill="#ffffff" font-weight="bold">2</text>
+<text x="337" y="103" font-size="8" text-anchor="start" fill="#1a1a1a" font-weight="bold">Goggles or face shield</text>
+<text x="337" y="114" font-size="7.5" text-anchor="start" fill="#1a1a1a">Remove from the back.</text>
+<line x1="325" y1="130" x2="325" y2="132" stroke="#1a1a1a" stroke-width="0.9"/>
+<polygon points="325,136 323.2,132 326.8,132" fill="#1a1a1a" stroke="none" stroke-width="0.8" stroke-linejoin="round"/>
+<rect x="314" y="136" width="146" height="41" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.8"/>
+<circle cx="325" cy="147" r="7.5" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="0.8"/>
+<text x="325" y="150.06" font-size="8.5" text-anchor="middle" fill="#ffffff" font-weight="bold">3</text>
+<text x="337" y="150" font-size="8" text-anchor="start" fill="#1a1a1a" font-weight="bold">Mask or respirator</text>
+<text x="337" y="161" font-size="7.5" text-anchor="start" fill="#1a1a1a">Grasp bottom ties, then top; do not</text>
+<text x="337" y="170.38" font-size="7.5" text-anchor="start" fill="#1a1a1a">touch the front.</text>
+<line x1="325" y1="177" x2="325" y2="179" stroke="#1a1a1a" stroke-width="0.9"/>
+<polygon points="325,183 323.2,179 326.8,179" fill="#1a1a1a" stroke="none" stroke-width="0.8" stroke-linejoin="round"/>
+<rect x="314" y="183" width="146" height="41" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.8"/>
+<circle cx="325" cy="194" r="7.5" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="0.8"/>
+<text x="325" y="197.06" font-size="8.5" text-anchor="middle" fill="#ffffff" font-weight="bold">4</text>
+<text x="337" y="197" font-size="8" text-anchor="start" fill="#1a1a1a" font-weight="bold">Hand hygiene</text>
+<text x="337" y="208" font-size="7.5" text-anchor="start" fill="#1a1a1a">Immediately after removing all</text>
+<text x="337" y="217.38" font-size="7.5" text-anchor="start" fill="#1a1a1a">PPE.</text>
+<text x="234" y="284" font-size="7.5" text-anchor="middle" fill="#1a1a1a" font-style="italic">Remove all PPE before leaving the patient room except a respirator; remove it after leaving and closing the door. Perform hand hygiene</text>
+<text x="234" y="293.38" font-size="7.5" text-anchor="middle" fill="#1a1a1a" font-style="italic">between steps if hands become contaminated.</text>
+</svg>
