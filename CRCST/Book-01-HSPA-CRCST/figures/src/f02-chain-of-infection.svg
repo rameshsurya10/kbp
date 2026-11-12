@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Figure F2: the six links of the chain of infection, each with a sterile processing way to break it. Original illustration by the author (CRCST Book 1, figures/build_svgs.py). -->
+<!-- Link names and order: cdc_chain_of_infection.txt l.10-20. Vaccination lowers host susceptibility: cdc_chain_of_infection.txt (Host). PPE guards portals of entry: cdc_chain_of_infection.txt (mask and gloves example). Break examples follow the Ch4 teaching. No numbers. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 468 318" width="468pt" height="318pt" font-family="'Liberation Sans', Arial, Helvetica, sans-serif">
+<title>Figure F2: the six links of the chain of infection, each with a sterile processing way to break it.</title>
+<defs><pattern id="hatch" patternUnits="userSpaceOnUse" width="5" height="5"><rect width="5" height="5" fill="#ffffff"/><path d="M0,5 L5,0 M-1,1 L1,-1 M4,6 L6,4" stroke="#4d4d4d" stroke-width="0.9"/></pattern><pattern id="hatchlight" patternUnits="userSpaceOnUse" width="6" height="6"><rect width="6" height="6" fill="#ffffff"/><path d="M0,0 L6,6 M-1,5 L1,7 M5,-1 L7,1" stroke="#8c8c8c" stroke-width="0.7"/></pattern><pattern id="cross" patternUnits="userSpaceOnUse" width="5" height="5"><rect width="5" height="5" fill="#ffffff"/><path d="M0,0 L5,5 M5,0 L0,5" stroke="#4d4d4d" stroke-width="0.7"/></pattern><pattern id="hlines" patternUnits="userSpaceOnUse" width="8" height="4"><rect width="8" height="4" fill="#ffffff"/><path d="M0,2 L8,2" stroke="#8c8c8c" stroke-width="0.8"/></pattern><pattern id="dots" patternUnits="userSpaceOnUse" width="6" height="6"><rect width="6" height="6" fill="#ffffff"/><circle cx="1.5" cy="1.5" r="0.8" fill="#8c8c8c"/><circle cx="4.5" cy="4.5" r="0.8" fill="#8c8c8c"/></pattern></defs>
+<rect x="0" y="0" width="468" height="318" fill="#ffffff"/>
+<rect x="160" y="7" width="148" height="66" rx="4" fill="#ffffff" stroke="#1a1a1a" stroke-width="1"/>
+<rect x="160" y="7" width="148" height="16" rx="4" fill="#d9d9d9" stroke="#1a1a1a" stroke-width="1"/>
+<text x="234" y="18.5" font-size="9" text-anchor="middle" fill="#1a1a1a" font-weight="bold">1. Infectious agent</text>
+<text x="166" y="35" font-size="8" text-anchor="start" fill="#1a1a1a">Break it: Cleaning, then disinfection or</text>
+<text x="166" y="45" font-size="8" text-anchor="start" fill="#1a1a1a">sterilization, destroys the agent.</text>
+<rect x="310" y="83" width="148" height="66" rx="4" fill="#ffffff" stroke="#1a1a1a" stroke-width="1"/>
+<rect x="310" y="83" width="148" height="16" rx="4" fill="#d9d9d9" stroke="#1a1a1a" stroke-width="1"/>
+<text x="384" y="94.5" font-size="9" text-anchor="middle" fill="#1a1a1a" font-weight="bold">2. Reservoir</text>
+<text x="316" y="111" font-size="8" text-anchor="start" fill="#1a1a1a">Break it: Drying items and disinfecting</text>
+<text x="316" y="121" font-size="8" text-anchor="start" fill="#1a1a1a">surfaces remove places where</text>
+<text x="316" y="131" font-size="8" text-anchor="start" fill="#1a1a1a">microbes live.</text>
+<rect x="310" y="173" width="148" height="66" rx="4" fill="#ffffff" stroke="#1a1a1a" stroke-width="1"/>
+<rect x="310" y="173" width="148" height="16" rx="4" fill="#d9d9d9" stroke="#1a1a1a" stroke-width="1"/>
+<text x="384" y="184.5" font-size="9" text-anchor="middle" fill="#1a1a1a" font-weight="bold">3. Portal of exit</text>
+<text x="316" y="201" font-size="8" text-anchor="start" fill="#1a1a1a">Break it: Closed transport containers</text>
+<text x="316" y="211" font-size="8" text-anchor="start" fill="#1a1a1a">keep contamination inside.</text>
+<rect x="160" y="247" width="148" height="66" rx="4" fill="#ffffff" stroke="#1a1a1a" stroke-width="1"/>
+<rect x="160" y="247" width="148" height="16" rx="4" fill="#d9d9d9" stroke="#1a1a1a" stroke-width="1"/>
+<text x="234" y="258.5" font-size="9" text-anchor="middle" fill="#1a1a1a" font-weight="bold">4. Mode of transmission</text>
+<text x="166" y="275" font-size="8" text-anchor="start" fill="#1a1a1a">Break it: Hand hygiene and one-way</text>
+<text x="166" y="285" font-size="8" text-anchor="start" fill="#1a1a1a">workflow block spread by hands and</text>
+<text x="166" y="295" font-size="8" text-anchor="start" fill="#1a1a1a">fomites.</text>
+<rect x="10" y="173" width="148" height="66" rx="4" fill="#ffffff" stroke="#1a1a1a" stroke-width="1"/>
+<rect x="10" y="173" width="148" height="16" rx="4" fill="#d9d9d9" stroke="#1a1a1a" stroke-width="1"/>
+<text x="84" y="184.5" font-size="9" text-anchor="middle" fill="#1a1a1a" font-weight="bold">5. Portal of entry</text>
+<text x="16" y="201" font-size="8" text-anchor="start" fill="#1a1a1a">Break it: PPE and covered cuts guard</text>
+<text x="16" y="211" font-size="8" text-anchor="start" fill="#1a1a1a">your eyes, nose, mouth and skin.</text>
+<rect x="10" y="83" width="148" height="66" rx="4" fill="#ffffff" stroke="#1a1a1a" stroke-width="1"/>
+<rect x="10" y="83" width="148" height="16" rx="4" fill="#d9d9d9" stroke="#1a1a1a" stroke-width="1"/>
+<text x="84" y="94.5" font-size="9" text-anchor="middle" fill="#1a1a1a" font-weight="bold">6. Susceptible host</text>
+<text x="16" y="111" font-size="8" text-anchor="start" fill="#1a1a1a">Break it: Hepatitis B vaccination</text>
+<text x="16" y="121" font-size="8" text-anchor="start" fill="#1a1a1a">lowers the worker's susceptibility.</text>
+<line x1="310" y1="40" x2="379.19" y2="78.33" stroke="#1a1a1a" stroke-width="1.6"/>
+<polygon points="384,81 377.99,80.5 380.39,76.17" fill="#1a1a1a" stroke="none" stroke-width="0.8" stroke-linejoin="round"/>
+<line x1="384" y1="151" x2="384" y2="165.5" stroke="#1a1a1a" stroke-width="1.6"/>
+<polygon points="384,171 381.52,165.5 386.48,165.5" fill="#1a1a1a" stroke="none" stroke-width="0.8" stroke-linejoin="round"/>
+<line x1="384" y1="241" x2="314.87" y2="277.44" stroke="#1a1a1a" stroke-width="1.6"/>
+<polygon points="310,280 313.71,275.25 316.02,279.63" fill="#1a1a1a" stroke="none" stroke-width="0.8" stroke-linejoin="round"/>
+<line x1="158" y1="280" x2="88.87" y2="243.56" stroke="#1a1a1a" stroke-width="1.6"/>
+<polygon points="84,241 90.02,241.37 87.71,245.75" fill="#1a1a1a" stroke="none" stroke-width="0.8" stroke-linejoin="round"/>
+<line x1="84" y1="171" x2="84" y2="156.5" stroke="#1a1a1a" stroke-width="1.6"/>
+<polygon points="84,151 86.47,156.5 81.53,156.5" fill="#1a1a1a" stroke="none" stroke-width="0.8" stroke-linejoin="round"/>
+<line x1="84" y1="81" x2="153.19" y2="42.67" stroke="#1a1a1a" stroke-width="1.6"/>
+<polygon points="158,40 154.39,44.83 151.99,40.5" fill="#1a1a1a" stroke="none" stroke-width="0.8" stroke-linejoin="round"/>
+<text x="234" y="148" font-size="11" text-anchor="middle" fill="#1a1a1a" font-weight="bold">The chain of infection</text>
+<text x="234" y="166" font-size="8" text-anchor="middle" fill="#1a1a1a">Infection spreads only when all six links</text>
+<text x="234" y="176" font-size="8" text-anchor="middle" fill="#1a1a1a">connect. Break any one link and the</text>
+<text x="234" y="186" font-size="8" text-anchor="middle" fill="#1a1a1a">chain is broken.</text>
+<text x="234" y="214" font-size="7.5" text-anchor="middle" fill="#1a1a1a" font-style="italic">Arrows show the order of the links.</text>
+</svg>

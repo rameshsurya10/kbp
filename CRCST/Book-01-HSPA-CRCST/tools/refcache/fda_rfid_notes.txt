@@ -1,0 +1,9 @@
+https://www.fda.gov/radiation-emitting-products/electromagnetic-compatibility-emc/radio-frequency-identification-rfid	fetched 2026-11-03
+FDA, Radio Frequency Identification (RFID). Content current as of 09/17/2018.
+HAND-SAVED READING NOTES (page read with a web reader on 2026-11-03; scripted fetch returned 404). Paraphrase, with short quotes under 15 words.
+
+What RFID is: a wireless system with two components, tags and readers ("a wireless system comprised of two components: tags and readers").
+Readers: a device with one or more antennas that emit radio waves and receive signals back from tags ("a device that has one or more antennas that emit radio waves").
+Tags: transmit identifying information and other data to nearby readers. Two types: "Passive RFID tags are powered by the reader" and carry no battery; active tags carry a battery.
+Health care uses listed on the page include "Inventory control" and "Equipment tracking", plus tracking personnel, monitoring patients, and helping confirm patients receive the correct medications and devices.
+FDA concern: electromagnetic interference from RFID readers with electronic medical devices; FDA says it is not aware of adverse events tied to RFID; suspected device malfunctions should be reported through MedWatch.

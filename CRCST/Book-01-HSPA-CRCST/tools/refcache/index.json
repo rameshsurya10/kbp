@@ -1,0 +1,1330 @@
+[
+ {
+  "file": "cdc_ds_guideline_full_pdf.txt",
+  "title": "CDC/HICPAC, Guideline for Disinfection and Sterilization in Healthcare Facilities, 2008 (full PDF, last update June 2024)",
+  "url": "https://www.cdc.gov/infection-control/media/pdfs/Guideline-Disinfection-H.pdf",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 88430
+ },
+ {
+  "file": "cdc_ds_index.txt",
+  "title": "CDC/HICPAC Disinfection & Sterilization Guideline: Guideline overview (index)",
+  "url": "https://www.cdc.gov/infection-control/hcp/disinfection-and-sterilization/index.html",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 72
+ },
+ {
+  "file": "cdc_ds_updates.txt",
+  "title": "CDC/HICPAC Disinfection & Sterilization Guideline: Updates",
+  "url": "https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/updates.html",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 653
+ },
+ {
+  "file": "cdc_ds_executive_summary.txt",
+  "title": "CDC/HICPAC Disinfection & Sterilization Guideline: Executive Summary",
+  "url": "https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/executive-summary.html",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 322
+ },
+ {
+  "file": "cdc_ds_efficacy_factors.txt",
+  "title": "CDC/HICPAC Disinfection & Sterilization Guideline: Factors Affecting the Efficacy of Disinfection and Sterilization",
+  "url": "https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/efficacy-factors.html",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1606
+ },
+ {
+  "file": "cdc_ds_healthcare_equipment.txt",
+  "title": "CDC/HICPAC Disinfection & Sterilization Guideline: Disinfection of Healthcare Equipment (endoscopes, HLD, semicritical items)",
+  "url": "https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/healthcare-equipment.html",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 13249
+ },
+ {
+  "file": "cdc_ds_disinfection_methods.txt",
+  "title": "CDC/HICPAC Disinfection & Sterilization Guideline: Disinfection methods (pasteurization, UV, flushing/washer-disinfectors)",
+  "url": "https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/disinfection-methods.html",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 332
+ },
+ {
+  "file": "cdc_ds_chemical_disinfectants.txt",
+  "title": "CDC/HICPAC Disinfection & Sterilization Guideline: Chemical Disinfectants (alcohol, chlorine, formaldehyde, glutaraldehyde, H2O2, iodophors, OPA, peracetic acid, phenolics, quats)",
+  "url": "https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/chemical-disinfectants.html",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 9998
+ },
+ {
+  "file": "cdc_ds_miscellaneous_inactivating.txt",
+  "title": "CDC/HICPAC Disinfection & Sterilization Guideline: Miscellaneous Inactivating Agents",
+  "url": "https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/miscellaneous-inactivating-ingredients.html",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1101
+ },
+ {
+  "file": "cdc_ds_regulatory_framework.txt",
+  "title": "CDC/HICPAC Disinfection & Sterilization Guideline: Regulatory Framework for Disinfectants and Sterilants (EPA/FDA/CDC roles)",
+  "url": "https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/regulatory-framework-disinfectants-sterilants.html",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1280
+ },
+ {
+  "file": "cdc_ds_germicide_neutralization.txt",
+  "title": "CDC/HICPAC Disinfection & Sterilization Guideline: Neutralization of Germicides",
+  "url": "https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/germicide-neutralization.html",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 207
+ },
+ {
+  "file": "cdc_ds_sterilization.txt",
+  "title": "CDC/HICPAC Disinfection & Sterilization Guideline: Sterilization (overview)",
+  "url": "https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/sterilization.html",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 543
+ },
+ {
+  "file": "cdc_ds_steam_sterilization.txt",
+  "title": "CDC/HICPAC Disinfection & Sterilization Guideline: Steam Sterilization",
+  "url": "https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/steam-sterilization.html",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1209
+ },
+ {
+  "file": "cdc_ds_flash_sterilization.txt",
+  "title": "CDC/HICPAC Disinfection & Sterilization Guideline: Flash Sterilization (immediate-use steam sterilization)",
+  "url": "https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/flash-sterilization.html",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 676
+ },
+ {
+  "file": "cdc_ds_low_temperature_sterilization.txt",
+  "title": "CDC/HICPAC Disinfection & Sterilization Guideline: Low-Temperature Sterilization Technologies",
+  "url": "https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/low-temperature-sterilization.html",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 519
+ },
+ {
+  "file": "cdc_ds_ethylene_oxide.txt",
+  "title": "CDC/HICPAC Disinfection & Sterilization Guideline: Ethylene Oxide Sterilization",
+  "url": "https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/ethylene-oxide-sterilization.html",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1104
+ },
+ {
+  "file": "cdc_ds_h2o2_gas_plasma.txt",
+  "title": "CDC/HICPAC Disinfection & Sterilization Guideline: Hydrogen Peroxide Gas Plasma",
+  "url": "https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/hydrogen-peroxide-gas-plasma-file-name.html",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 930
+ },
+ {
+  "file": "cdc_ds_peracetic_acid_sterilization.txt",
+  "title": "CDC/HICPAC Disinfection & Sterilization Guideline: Peracetic Acid Sterilization",
+  "url": "https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/peracetic-acid-sterilization.html",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 924
+ },
+ {
+  "file": "cdc_ds_microbicidal_activity_lowtemp.txt",
+  "title": "CDC/HICPAC Disinfection & Sterilization Guideline: Microbicidal Activity of Low-Temperature Sterilization Technologies",
+  "url": "https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/microbicidal-activity-low-temperature-sterilization.html",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1304
+ },
+ {
+  "file": "cdc_ds_bioburden_surgical_devices.txt",
+  "title": "CDC/HICPAC Disinfection & Sterilization Guideline: Bioburden of Surgical Devices",
+  "url": "https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/bioburden-surgical-devices.html",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 313
+ },
+ {
+  "file": "cdc_ds_cleaning_effect_sterilization.txt",
+  "title": "CDC/HICPAC Disinfection & Sterilization Guideline: Effect of Cleaning on Sterilization Efficacy",
+  "url": "https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/cleaning-effect-sterilization.html",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 491
+ },
+ {
+  "file": "cdc_ds_other_sterilization_methods.txt",
+  "title": "CDC/HICPAC Disinfection & Sterilization Guideline: Other Sterilization Methods (ionizing radiation, dry heat, liquid chemicals, formaldehyde, VHP, ozone)",
+  "url": "https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/other-sterilization-methods.html",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 2794
+ },
+ {
+  "file": "cdc_ds_sterilizing_practices.txt",
+  "title": "CDC/HICPAC Disinfection & Sterilization Guideline: Sterilizing Practices (monitoring, packaging, loading, storage, event-related shelf life)",
+  "url": "https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/sterilizing-practices.html",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 4793
+ },
+ {
+  "file": "cdc_ds_reuse_single_use_devices.txt",
+  "title": "CDC/HICPAC Disinfection & Sterilization Guideline: Reuse of Single-Use Medical Devices",
+  "url": "https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/reuse-single-use-devices.html",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 463
+ },
+ {
+  "file": "cdc_ds_conclusion.txt",
+  "title": "CDC/HICPAC Disinfection & Sterilization Guideline: Conclusion",
+  "url": "https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/conclusion.html",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 128
+ },
+ {
+  "file": "cdc_ds_summary_recommendations.txt",
+  "title": "CDC/HICPAC Disinfection & Sterilization Guideline: Recommendations for Disinfection and Sterilization in Healthcare Facilities",
+  "url": "https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/summary-recommendations.html",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 6157
+ },
+ {
+  "file": "cdc_ds_performance_indicators.txt",
+  "title": "CDC/HICPAC Disinfection & Sterilization Guideline: Performance Indicators",
+  "url": "https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/performance-indicators.html",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 154
+ },
+ {
+  "file": "cdc_ds_glossary.txt",
+  "title": "CDC/HICPAC Disinfection & Sterilization Guideline: Glossary",
+  "url": "https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/glossary.html",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 3542
+ },
+ {
+  "file": "cdc_ds_tables_figure.txt",
+  "title": "CDC/HICPAC Disinfection & Sterilization Guideline: Tables and Figure (list)",
+  "url": "https://www.cdc.gov/infection-control/hcp/disinfection-and-sterilization/tables-figure.html",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 393
+ },
+ {
+  "file": "cdc_ds_epidemiologic_evidence.txt",
+  "title": "CDC/HICPAC Disinfection & Sterilization Guideline: Table 2: Epidemiologic evidence (endoscope-associated infections)",
+  "url": "https://www.cdc.gov/infection-control/hcp/disinfection-and-sterilization/epidemiologic-evidence.html",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 249
+ },
+ {
+  "file": "cdc_ds_comparison_chemicals.txt",
+  "title": "CDC/HICPAC Disinfection & Sterilization Guideline: Table: Comparison of chemicals used as high-level disinfectants or chemical sterilants",
+  "url": "https://www.cdc.gov/infection-control/hcp/disinfection-and-sterilization/comparison-chemicals.html",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 473
+ },
+ {
+  "file": "cdc_ds_ideal_disinfectant.txt",
+  "title": "CDC/HICPAC Disinfection & Sterilization Guideline: Table: Properties of an ideal disinfectant",
+  "url": "https://www.cdc.gov/infection-control/hcp/disinfection-and-sterilization/ideal-disinfectant.html",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 213
+ },
+ {
+  "file": "cdc_ds_microbicidal_activity.txt",
+  "title": "CDC/HICPAC Disinfection & Sterilization Guideline: Table: Summary of advantages/disadvantages and microbicidal activity of chemical agents",
+  "url": "https://www.cdc.gov/infection-control/hcp/disinfection-and-sterilization/microbicidal-activity.html",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 385
+ },
+ {
+  "file": "cdc_ds_advantages_disadvantages.txt",
+  "title": "CDC/HICPAC Disinfection & Sterilization Guideline: Table: Advantages and disadvantages of commonly used disinfectants",
+  "url": "https://www.cdc.gov/infection-control/hcp/disinfection-and-sterilization/advantages-disadvantages.html",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 477
+ },
+ {
+  "file": "cdc_ds_resistance.txt",
+  "title": "CDC/HICPAC Disinfection & Sterilization Guideline: Figure: Descending order of resistance to germicidal chemicals",
+  "url": "https://www.cdc.gov/infection-control/hcp/disinfection-and-sterilization/resistance.html",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 284
+ },
+ {
+  "file": "cdc_ds_steam_cycle_times.txt",
+  "title": "CDC/HICPAC Disinfection & Sterilization Guideline: Table: Minimum cycle times for steam sterilization cycles",
+  "url": "https://www.cdc.gov/infection-control/hcp/disinfection-and-sterilization/steam-sterilization-cycle-times.html",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 156
+ },
+ {
+  "file": "cdc_ds_flash_parameters.txt",
+  "title": "CDC/HICPAC Disinfection & Sterilization Guideline: Table: Examples of flash steam sterilization parameters",
+  "url": "https://www.cdc.gov/infection-control/hcp/disinfection-and-sterilization/flash-steam-sterilization-parameters.html",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 166
+ },
+ {
+  "file": "cdc_ds_factors_affecting_sterilization.txt",
+  "title": "CDC/HICPAC Disinfection & Sterilization Guideline: Table: Factors affecting the efficacy of sterilization",
+  "url": "https://www.cdc.gov/infection-control/hcp/disinfection-and-sterilization/factors-affecting-sterilization.html",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 300
+ },
+ {
+  "file": "cdc_ds_sterilization_adv_disadv.txt",
+  "title": "CDC/HICPAC Disinfection & Sterilization Guideline: Table: Advantages and disadvantages of commonly used sterilization technologies",
+  "url": "https://www.cdc.gov/infection-control/hcp/disinfection-and-sterilization/sterilization-advantages-disadvantages.html",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 504
+ },
+ {
+  "file": "cdc_ds_ideal_low_temp.txt",
+  "title": "CDC/HICPAC Disinfection & Sterilization Guideline: Table: Properties of an ideal low-temperature sterilization technology",
+  "url": "https://www.cdc.gov/infection-control/hcp/disinfection-and-sterilization/ideal-low-temp-sterilization.html",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 191
+ },
+ {
+  "file": "cdc_ds_positive_bi_management.txt",
+  "title": "CDC/HICPAC Disinfection & Sterilization Guideline: Table/Figure: Management of a positive biological indicator (steam)",
+  "url": "https://www.cdc.gov/infection-control/hcp/disinfection-and-sterilization/management-positive-indicator.html",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 391
+ },
+ {
+  "file": "cdc_env_guideline_full_pdf.txt",
+  "title": "CDC/HICPAC, Guidelines for Environmental Infection Control in Health-Care Facilities, 2003 (full PDF, updated)",
+  "url": "https://www.cdc.gov/infection-control/media/pdfs/Guideline-Environmental-H.pdf",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 136071
+ },
+ {
+  "file": "cdc_env_index.txt",
+  "title": "CDC/HICPAC Environmental Infection Control Guidelines: Overview (index)",
+  "url": "https://www.cdc.gov/infection-control/hcp/environmental-control/index.html",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 75
+ },
+ {
+  "file": "cdc_env_air.txt",
+  "title": "CDC/HICPAC Environmental Infection Control Guidelines: Background: Air",
+  "url": "https://www.cdc.gov/infection-control/hcp/environmental-control/air.html",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 18751
+ },
+ {
+  "file": "cdc_env_appendix_b_air.txt",
+  "title": "CDC/HICPAC Environmental Infection Control Guidelines: Appendix B: Air (ventilation tables incl. sterile processing / soiled & clean areas)",
+  "url": "https://www.cdc.gov/infection-control/hcp/environmental-control/appendix-b-air.html",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 5162
+ },
+ {
+  "file": "cdc_env_recommendations.txt",
+  "title": "CDC/HICPAC Environmental Infection Control Guidelines: Recommendations",
+  "url": "https://www.cdc.gov/infection-control/hcp/environmental-control/recommendations.html",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 14775
+ },
+ {
+  "file": "cdc_env_summary_recommendations.txt",
+  "title": "CDC/HICPAC Environmental Infection Control Guidelines: Summary of Recommendations",
+  "url": "https://www.cdc.gov/infection-control/hcp/environmental-control/summary-recommendations.html",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 14000
+ },
+ {
+  "file": "cdc_env_key_terms.txt",
+  "title": "CDC/HICPAC Environmental Infection Control Guidelines: Key Terms",
+  "url": "https://www.cdc.gov/infection-control/hcp/environmental-control/key-terms.html",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 388
+ },
+ {
+  "file": "cdc_env_glossary.txt",
+  "title": "CDC/HICPAC Environmental Infection Control Guidelines: Glossary",
+  "url": "https://www.cdc.gov/infection-control/hcp/environmental-control/glossary.html",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 5571
+ },
+ {
+  "file": "cdc_env_regulated_medical_waste.txt",
+  "title": "CDC/HICPAC Environmental Infection Control Guidelines: Regulated Medical Waste",
+  "url": "https://www.cdc.gov/infection-control/hcp/environmental-control/regulated-medical-waste.html",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 3296
+ },
+ {
+  "file": "cdc_env_laundry_bedding.txt",
+  "title": "CDC/HICPAC Environmental Infection Control Guidelines: Laundry and Bedding",
+  "url": "https://www.cdc.gov/infection-control/hcp/environmental-control/laundry-bedding.html",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 4180
+ },
+ {
+  "file": "ecfr_29cfr1910_1047.txt",
+  "title": "29 CFR 1910.1047, Ethylene oxide",
+  "url": "https://www.ecfr.gov/current/title-29/section-1910.1047",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 14659
+ },
+ {
+  "file": "ecfr_29cfr1910_132.txt",
+  "title": "29 CFR 1910.132, Personal protective equipment: general requirements",
+  "url": "https://www.ecfr.gov/current/title-29/section-1910.132",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1011
+ },
+ {
+  "file": "ecfr_29cfr1910_133.txt",
+  "title": "29 CFR 1910.133, Eye and face protection",
+  "url": "https://www.ecfr.gov/current/title-29/section-1910.133",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 712
+ },
+ {
+  "file": "ecfr_29cfr1910_138.txt",
+  "title": "29 CFR 1910.138, Hand protection",
+  "url": "https://www.ecfr.gov/current/title-29/section-1910.138",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 131
+ },
+ {
+  "file": "ecfr_29cfr1910_1048.txt",
+  "title": "29 CFR 1910.1048, Formaldehyde",
+  "url": "https://www.ecfr.gov/current/title-29/section-1910.1048",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 16276
+ },
+ {
+  "file": "ecfr_21cfr801_20.txt",
+  "title": "21 CFR 801.20, Label to bear a unique device identifier",
+  "url": "https://www.ecfr.gov/current/title-21/section-801.20",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 121
+ },
+ {
+  "file": "ecfr_21cfr801_40.txt",
+  "title": "21 CFR 801.40, Form of a unique device identifier",
+  "url": "https://www.ecfr.gov/current/title-21/section-801.40",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 210
+ },
+ {
+  "file": "ecfr_21cfr801_45.txt",
+  "title": "21 CFR 801.45, Devices that must be directly marked with a UDI (reusable devices reprocessed)",
+  "url": "https://www.ecfr.gov/current/title-21/section-801.45",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 348
+ },
+ {
+  "file": "ecfr_21cfr830_3.txt",
+  "title": "21 CFR 830.3, Definitions (UDI system)",
+  "url": "https://www.ecfr.gov/current/title-21/section-830.3",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 680
+ },
+ {
+  "file": "ecfr_21cfr7_3.txt",
+  "title": "21 CFR 7.3, Recalls: definitions (Class I, II, III)",
+  "url": "https://www.ecfr.gov/current/title-21/section-7.3",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 639
+ },
+ {
+  "file": "ecfr_21cfr7_41.txt",
+  "title": "21 CFR 7.41, Health hazard evaluation and recall classification",
+  "url": "https://www.ecfr.gov/current/title-21/section-7.41",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 263
+ },
+ {
+  "file": "ecfr_21cfr803_30.txt",
+  "title": "21 CFR 803.30, Medical device reporting: user facility reports",
+  "url": "https://www.ecfr.gov/current/title-21/section-803.30",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 311
+ },
+ {
+  "file": "ecfr_21cfr820_3.txt",
+  "title": "21 CFR 820.3, Quality management system regulation: definitions",
+  "url": "https://www.ecfr.gov/current/title-21/section-820.3",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 544
+ },
+ {
+  "file": "ecfr_21cfr880_6885.txt",
+  "title": "21 CFR 880.6885, Liquid chemical sterilants/high level disinfectants (FDA device classification)",
+  "url": "https://www.ecfr.gov/current/title-21/section-880.6885",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 124
+ },
+ {
+  "file": "ecfr_21cfr880_6880.txt",
+  "title": "21 CFR 880.6880, Steam sterilizer",
+  "url": "https://www.ecfr.gov/current/title-21/section-880.6880",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 63
+ },
+ {
+  "file": "ecfr_21cfr880_6860.txt",
+  "title": "21 CFR 880.6860, Ethylene oxide gas sterilizer",
+  "url": "https://www.ecfr.gov/current/title-21/section-880.6860",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 64
+ },
+ {
+  "file": "ecfr_21cfr880_2800.txt",
+  "title": "21 CFR 880.2800, Sterilization process indicator (biological and chemical)",
+  "url": "https://www.ecfr.gov/current/title-21/section-880.2800",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 198
+ },
+ {
+  "file": "ecfr_21cfr880_6850.txt",
+  "title": "21 CFR 880.6850, Sterilization wrap",
+  "url": "https://www.ecfr.gov/current/title-21/section-880.6850",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 90
+ },
+ {
+  "file": "ecfr_21cfr880_6992.txt",
+  "title": "21 CFR 880.6992, Medical washer-disinfector",
+  "url": "https://www.ecfr.gov/current/title-21/section-880.6992",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 167
+ },
+ {
+  "file": "ecfr_42cfr482_42.txt",
+  "title": "42 CFR 482.42, CMS Condition of Participation: Infection prevention and control and antibiotic stewardship",
+  "url": "https://www.ecfr.gov/current/title-42/section-482.42",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1456
+ },
+ {
+  "file": "ecfr_42cfr482_51.txt",
+  "title": "42 CFR 482.51, CMS Condition of Participation: Surgical services",
+  "url": "https://www.ecfr.gov/current/title-42/section-482.51",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 568
+ },
+ {
+  "file": "fda_reprocessing_main.txt",
+  "title": "FDA, Reprocessing of Reusable Medical Devices",
+  "url": "https://www.fda.gov/medical-devices/products-and-medical-procedures/reprocessing-reusable-medical-devices",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 503
+ },
+ {
+  "file": "fda_reprocessing_what_are.txt",
+  "title": "FDA, What are Reusable Medical Devices?",
+  "url": "https://www.fda.gov/medical-devices/reprocessing-reusable-medical-devices/what-are-reusable-medical-devices",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 191
+ },
+ {
+  "file": "fda_reprocessing_how.txt",
+  "title": "FDA, How are Reusable Medical Devices Reprocessed?",
+  "url": "https://www.fda.gov/medical-devices/reprocessing-reusable-medical-devices/how-are-reusable-medical-devices-reprocessed",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 210
+ },
+ {
+  "file": "fda_reprocessing_factors.txt",
+  "title": "FDA, Factors Affecting Quality of Reprocessing",
+  "url": "https://www.fda.gov/medical-devices/reprocessing-reusable-medical-devices/factors-affecting-quality-reprocessing",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 699
+ },
+ {
+  "file": "fda_reprocessing_hcf_info.txt",
+  "title": "FDA, Information for Health Care Facilities: Reprocessing Reusable Medical Devices",
+  "url": "https://www.fda.gov/medical-devices/reprocessing-reusable-medical-devices/information-health-care-facilities-reprocessing-reusable-medical-devices",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 514
+ },
+ {
+  "file": "fda_reprocessing_reporting.txt",
+  "title": "FDA, Reporting Problems with Reusable Medical Devices or Reprocessing",
+  "url": "https://www.fda.gov/medical-devices/reprocessing-reusable-medical-devices/reporting-problems-reusable-medical-devices-or-reprocessing",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 290
+ },
+ {
+  "file": "fda_reprocessing_aers.txt",
+  "title": "FDA, Automated Endoscope Reprocessors (AERs)",
+  "url": "https://www.fda.gov/medical-devices/reprocessing-reusable-medical-devices/information-about-automated-endoscope-reprocessors-aers-and-fdas-evaluation",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1183
+ },
+ {
+  "file": "fda_reprocessing_duodenoscopes.txt",
+  "title": "FDA, Infections Associated with Reprocessed Duodenoscopes",
+  "url": "https://www.fda.gov/medical-devices/reprocessing-reusable-medical-devices/infections-associated-reprocessed-duodenoscopes",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 2201
+ },
+ {
+  "file": "fda_reprocessing_guidance_landing.txt",
+  "title": "FDA guidance landing page, Reprocessing Medical Devices in Health Care Settings: Validation Methods and Labeling (2015, updated 2017)",
+  "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/reprocessing-medical-devices-health-care-settings-validation-methods-and-labeling",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 187
+ },
+ {
+  "file": "fda_reprocessing_guidance_pdf.txt",
+  "title": "FDA guidance, Reprocessing Medical Devices in Health Care Settings: Validation Methods and Labeling (PDF)",
+  "url": "https://www.fda.gov/media/80265/download",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 15081
+ },
+ {
+  "file": "fda_cleared_sterilants_hld.txt",
+  "title": "FDA, FDA-Cleared Sterilants and High Level Disinfectants with General Claims for Processing Reusable Medical and Dental Devices",
+  "url": "https://www.fda.gov/medical-devices/reprocessing-reusable-medical-devices-information-manufacturers/fda-cleared-sterilants-and-high-level-disinfectants-general-claims-processing-reusable-medical-and",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 2211
+ },
+ {
+  "file": "fda_udi_system.txt",
+  "title": "FDA, Unique Device Identification System (UDI System)",
+  "url": "https://www.fda.gov/medical-devices/device-advice-comprehensive-regulatory-assistance/unique-device-identification-system-udi-system",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 460
+ },
+ {
+  "file": "fda_udi_basics.txt",
+  "title": "FDA, UDI Basics",
+  "url": "https://www.fda.gov/medical-devices/unique-device-identification-system-udi-system/udi-basics",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 945
+ },
+ {
+  "file": "fda_device_recalls.txt",
+  "title": "FDA, Medical Device Recalls",
+  "url": "https://www.fda.gov/medical-devices/medical-device-safety/medical-device-recalls",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 4707
+ },
+ {
+  "file": "fda_what_is_recall.txt",
+  "title": "FDA, What is a Medical Device Recall?",
+  "url": "https://www.fda.gov/medical-devices/medical-device-recalls/what-medical-device-recall",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 717
+ },
+ {
+  "file": "epa_selected_registered_disinfectants.txt",
+  "title": "EPA, Selected EPA-Registered Disinfectants (List K, etc.)",
+  "url": "https://www.epa.gov/pesticide-registration/selected-epa-registered-disinfectants",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1496
+ },
+ {
+  "file": "osha_hazcom.txt",
+  "title": "OSHA, Hazard Communication (overview)",
+  "url": "https://www.osha.gov/hazcom",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 598
+ },
+ {
+  "file": "osha_3514_sds_brief.txt",
+  "title": "OSHA Brief 3514, Hazard Communication Standard: Safety Data Sheets",
+  "url": "https://www.osha.gov/sites/default/files/publications/OSHA3514.pdf",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 2811
+ },
+ {
+  "file": "osha_ethylene_oxide.txt",
+  "title": "OSHA, Ethylene Oxide (safety and health topic)",
+  "url": "https://www.osha.gov/ethylene-oxide",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 387
+ },
+ {
+  "file": "osha_eto_factsheet.txt",
+  "title": "OSHA Fact Sheet, Ethylene Oxide",
+  "url": "https://www.osha.gov/sites/default/files/publications/ethylene-oxide-factsheet.pdf",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1431
+ },
+ {
+  "file": "osha_glutaraldehyde_best_practices.txt",
+  "title": "OSHA 3258-08N, Best Practices for the Safe Use of Glutaraldehyde in Health Care",
+  "url": "https://www.osha.gov/sites/default/files/publications/glutaraldehyde.pdf",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 11232
+ },
+ {
+  "file": "cdc_ds_cleaning.txt",
+  "title": "CDC/HICPAC Guideline for Disinfection and Sterilization, Cleaning",
+  "url": "https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/cleaning.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1589
+ },
+ {
+  "file": "cdc_ds_definitions.txt",
+  "title": "CDC/HICPAC Guideline for Disinfection and Sterilization (2008, upd.), Introduction, Methods, Definition of Terms",
+  "url": "https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/introduction-methods-definition-of-terms.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1371
+ },
+ {
+  "file": "cdc_ds_methods_table1.txt",
+  "title": "CDC/HICPAC Guideline for Disinfection and Sterilization, Table 1 Methods of sterilization and disinfection",
+  "url": "https://www.cdc.gov/infection-control/hcp/disinfection-and-sterilization/methods.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 2537
+ },
+ {
+  "file": "cdc_ds_rational_approach_spaulding.txt",
+  "title": "CDC/HICPAC Guideline for Disinfection and Sterilization, A Rational Approach (Spaulding classification)",
+  "url": "https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/rational-approach.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 2169
+ },
+ {
+  "file": "cdc_chain_of_infection.txt",
+  "title": "CDC, Principles of Epidemiology, Lesson 1 Section 10: Chain of Infection",
+  "url": "https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson1/section10.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 3064
+ },
+ {
+  "file": "cdc_standard_precautions.txt",
+  "title": "CDC, Standard Precautions for All Patient Care [copied from Phlebotomy Book 1 refcache 2026-10-28; source host refuses scripted fetches]",
+  "url": "https://www.cdc.gov/infection-control/hcp/basics/standard-precautions.html",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 272
+ },
+ {
+  "file": "cdc_transmission_based_precautions.txt",
+  "title": "CDC, Transmission-Based Precautions [copied from Phlebotomy Book 1 refcache 2026-10-28; source host refuses scripted fetches]",
+  "url": "https://www.cdc.gov/infection-control/hcp/basics/transmission-based-precautions.html",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 820
+ },
+ {
+  "file": "cdc_core_ipc_practices.txt",
+  "title": "CDC, Core Infection Prevention and Control Practices (incl. injection/sharps safety) [copied from Phlebotomy Book 1 refcache 2026-10-28; source host refuses scripted fetches]",
+  "url": "https://www.cdc.gov/infection-control/hcp/core-practices/index.html",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 3142
+ },
+ {
+  "file": "cdc_isolation_precautions_2007.txt",
+  "title": "CDC/HICPAC 2007 Guideline for Isolation Precautions (full text) [copied from Phlebotomy Book 1 refcache 2026-10-28; source host refuses scripted fetches]",
+  "url": "https://www.cdc.gov/infection-control/media/pdfs/Guideline-Isolation-H.pdf",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 83874
+ },
+ {
+  "file": "cdc_ppe_sequence.txt",
+  "title": "CDC, Sequence for Putting On and Removing PPE [copied from Phlebotomy Book 1 refcache 2026-10-28; source host refuses scripted fetches]",
+  "url": "https://www.cdc.gov/hai/pdfs/ppe/ppe-sequence.pdf",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 907
+ },
+ {
+  "file": "cdc_hand_hygiene_hcp.txt",
+  "title": "CDC, Clinical Safety: Hand Hygiene for Healthcare Workers [copied from Phlebotomy Book 1 refcache 2026-10-28; source host refuses scripted fetches]",
+  "url": "https://www.cdc.gov/clean-hands/hcp/clinical-safety/index.html",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1233
+ },
+ {
+  "file": "cdc_hand_hygiene_hcp_expanded.txt",
+  "title": "CDC, Clinical Safety: Hand Hygiene for Healthcare Workers (accordion content expanded) [copied from Phlebotomy Book 1 refcache 2026-10-28; source host refuses scripted fetches]",
+  "url": "https://www.cdc.gov/clean-hands/hcp/clinical-safety/index.html",
+  "fetched": "2026-10-08 (accordions expanded)",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 3449
+ },
+ {
+  "file": "cdc_env_services_spills.txt",
+  "title": "CDC/HICPAC Environmental Infection Control Guidelines, E. Environmental Services (incl. E.3 spills of blood and body substances) [copied from Phlebotomy Book 1 refcache 2026-10-28; source host refuses scripted fetches]",
+  "url": "https://www.cdc.gov/infection-control/hcp/environmental-control/environmental-services.html",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 10148
+ },
+ {
+  "file": "cdc_niosh_bloodborne_risk.txt",
+  "title": "CDC NIOSH, Bloodborne Infectious Disease Risk Factors (sharps injuries, prevention)",
+  "url": "https://www.cdc.gov/niosh/healthcare/risk-factors/bloodborne-infectious-diseases.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1196
+ },
+ {
+  "file": "niosh_97_111_sharps_containers.txt",
+  "title": "NIOSH Pub. 97-111, Selecting, Evaluating, and Using Sharps Disposal Containers (1998) [copied from Phlebotomy Book 1 refcache 2026-10-28; source host refuses scripted fetches]",
+  "url": "https://stacks.cdc.gov/view/cdc/6386",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 10365
+ },
+ {
+  "file": "osha_29cfr1910_1030.txt",
+  "title": "29 CFR 1910.1030, Bloodborne Pathogens",
+  "url": "https://www.ecfr.gov/current/title-29/section-1910.1030",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 8184
+ },
+ {
+  "file": "osha_29cfr1910_1200.txt",
+  "title": "29 CFR 1910.1200, Hazard Communication (Safety Data Sheets)",
+  "url": "https://www.ecfr.gov/current/title-29/section-1910.1200",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 47125
+ },
+ {
+  "file": "osha_29cfr1910_151.txt",
+  "title": "29 CFR 1910.151, Medical services and first aid (eyewash)",
+  "url": "https://www.ecfr.gov/current/title-29/section-1910.151",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 452
+ },
+ {
+  "file": "osha_factsheet_bbp_standard.txt",
+  "title": "OSHA Fact Sheet, Bloodborne Pathogen Standard",
+  "url": "https://www.osha.gov/sites/default/files/publications/bbfact01.pdf",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1058
+ },
+ {
+  "file": "osha_factsheet_exposure_incidents.txt",
+  "title": "OSHA Fact Sheet, Reporting Exposure Incidents",
+  "url": "https://www.osha.gov/sites/default/files/publications/bbfact04.pdf",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 843
+ },
+ {
+  "file": "osha_factsheet_hbv_vaccine.txt",
+  "title": "OSHA Fact Sheet, Hepatitis B Vaccination",
+  "url": "https://www.osha.gov/sites/default/files/publications/bbfact05.pdf",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 845
+ },
+ {
+  "file": "medlineplus_word_parts_a.txt",
+  "title": "MedlinePlus, Appendix A: Word parts and what they mean",
+  "url": "https://medlineplus.gov/appendixa.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1093
+ },
+ {
+  "file": "medlineplus_word_parts_b.txt",
+  "title": "MedlinePlus, Appendix B: Some common abbreviations",
+  "url": "https://medlineplus.gov/appendixb.html",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1417
+ },
+ {
+  "file": "medlineplus_latex_allergy.txt",
+  "title": "MedlinePlus (NLM), Latex Allergy health topic [copied from Phlebotomy Book 1 refcache 2026-10-28; source host refuses scripted fetches]",
+  "url": "https://medlineplus.gov/latexallergy.html",
+  "fetched": "2026-10-08",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 564
+ },
+ {
+  "file": "nist_metric_prefixes.txt",
+  "title": "NIST Office of Weights and Measures, Metric (SI) Prefixes",
+  "url": "https://www.nist.gov/pml/owm/metric-si-prefixes",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1238
+ },
+ {
+  "file": "nist_metric_to_us.txt",
+  "title": "NIST Office of Weights and Measures, Approximate Conversions from Metric to U.S. Customary Measures",
+  "url": "https://www.nist.gov/pml/owm/approximate-conversions-metric-us-customary-measures",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 564
+ },
+ {
+  "file": "nist_us_to_metric.txt",
+  "title": "NIST Office of Weights and Measures, Approximate Conversions from U.S. Customary Measures to Metric",
+  "url": "https://www.nist.gov/pml/owm/approximate-conversions-us-customary-measures-metric",
+  "fetched": "2026-10-28",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 584
+ },
+ {
+  "file": "_hspa_pdfs/hspa_crcst_content_outline_2023.txt",
+  "title": "HSPA, CRCST Exam Content Outline (Revised November 2023) [S1]",
+  "url": "https://myhspa.org/wp-content/uploads/2024/01/HSPA_CRCST_Content_Outline_2023.Revision.pdf",
+  "fetched": "2026-11-03",
+  "licence": "(c) HSPA; exam facts only, paraphrase, never copied",
+  "words": 2107
+ },
+ {
+  "file": "_hspa_pdfs/hspa_handbook_2026_b.txt",
+  "title": "HSPA Certification Handbook, Revised January 2026 (68-pp. version) [S2]",
+  "url": "https://myhspa.org/wp-content/uploads/2026/08/2026-Certification-Handbook.pdf",
+  "fetched": "2026-11-03",
+  "licence": "(c) HSPA; exam facts only, paraphrase, never copied",
+  "words": 35684
+ },
+ {
+  "file": "_hspa_pdfs/hspa_handbook_2026_a.txt",
+  "title": "HSPA Certification Handbook, Revised January 2026 (35-pp. variant; same CRCST text as S2)",
+  "url": "(variant of S2; source URL not recorded in EXAM-FACTS.md)",
+  "fetched": "2026-11-03",
+  "licence": "(c) HSPA; exam facts only, paraphrase, never copied",
+  "words": 20871
+ },
+ {
+  "file": "_hspa_pdfs/hspa_crcst_application_2026.txt",
+  "title": "HSPA, CRCST Exam application, Revised January 2026 [S3]",
+  "url": "https://myhspa.org/wp-content/uploads/2024/02/V6_HSPA_CRCST_Application_2026.pdf",
+  "fetched": "2026-11-03",
+  "licence": "(c) HSPA; exam facts only, paraphrase, never copied",
+  "words": 2262
+ },
+ {
+  "file": "osha_etool_csupply_chemicals.txt",
+  "title": "OSHA Hospitals eTool, Central Sterile Supply: Hazardous Chemicals (HazCom, PPE, eyewash, EtO, H2O2, glutaraldehyde)",
+  "url": "https://www.osha.gov/etools/hospitals/central-supply/hazardous-chemicals",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 2800
+ },
+ {
+  "file": "osha_etool_csupply_msd.txt",
+  "title": "OSHA Hospitals eTool, Central Sterile Supply: Work-related Musculoskeletal Disorders (reaching/lifting controls)",
+  "url": "https://www.osha.gov/etools/hospitals/central-supply/work-related-musculoskeletal-disorders",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 332
+ },
+ {
+  "file": "osha_etool_csupply_slips.txt",
+  "title": "OSHA Hospitals eTool, Central Sterile Supply: Slips/Trips/Falls",
+  "url": "https://www.osha.gov/etools/hospitals/central-supply/slips-trips-falls",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 151
+ },
+ {
+  "file": "osha_etool_csupply_burns_cuts.txt",
+  "title": "OSHA Hospitals eTool, Central Sterile Supply: Burns/Cuts",
+  "url": "https://www.osha.gov/etools/hospitals/central-supply/burns-cuts",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 248
+ },
+ {
+  "file": "niosh_ergonomics_about.txt",
+  "title": "NIOSH, About Ergonomics and Work-Related Musculoskeletal Disorders",
+  "url": "https://www.cdc.gov/niosh/ergonomics/about/index.html",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 455
+ },
+ {
+  "file": "ecfr_42cfr482_21.txt",
+  "title": "42 CFR 482.21, CMS Condition of Participation: Quality assessment and performance improvement (QAPI) program",
+  "url": "https://www.ecfr.gov/current/title-42/section-482.21",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1214
+ },
+ {
+  "file": "ecfr_42cfr482_24.txt",
+  "title": "42 CFR 482.24, CMS Condition of Participation: Medical record services (retention at least 5 years)",
+  "url": "https://www.ecfr.gov/current/title-42/section-482.24",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1347
+ },
+ {
+  "file": "ecfr_42cfr488_5.txt",
+  "title": "42 CFR 488.5, Application and re-application procedures for national accrediting organizations (CMS)",
+  "url": "https://www.ecfr.gov/current/title-42/section-488.5",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 3907
+ },
+ {
+  "file": "ecfr_29cfr1904_29.txt",
+  "title": "29 CFR 1904.29, OSHA recordkeeping: Forms (300 Log, 301 Incident Report, 7 calendar days)",
+  "url": "https://www.ecfr.gov/current/title-29/section-1904.29",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 963
+ },
+ {
+  "file": "ecfr_29cfr1904_33.txt",
+  "title": "29 CFR 1904.33, OSHA recordkeeping: Retention and updating (five years)",
+  "url": "https://www.ecfr.gov/current/title-29/section-1904.33",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 219
+ },
+ {
+  "file": "ecfr_21cfr860_3.txt",
+  "title": "21 CFR 860.3, Medical device classification: Definitions (Class I, II, III; implant)",
+  "url": "https://www.ecfr.gov/current/title-21/section-860.3",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 903
+ },
+ {
+  "file": "ahrq_workflow_lean.txt",
+  "title": "AHRQ Digital Healthcare Research, Workflow Assessment for Health IT Toolkit: Lean",
+  "url": "https://digital.ahrq.gov/health-it-tools-and-resources/evaluation-resources/workflow-assessment-health-it-toolkit/all-workflow-tools/lean",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 262
+ },
+ {
+  "file": "ahrq_workflow_six_sigma.txt",
+  "title": "AHRQ Digital Healthcare Research, Workflow Assessment for Health IT Toolkit: Six Sigma",
+  "url": "https://digital.ahrq.gov/health-it-tools-and-resources/evaluation-resources/workflow-assessment-health-it-toolkit/all-workflow-tools/six-sigma",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 321
+ },
+ {
+  "file": "ahrq_workflow_root_cause.txt",
+  "title": "AHRQ Digital Healthcare Research, Workflow Assessment for Health IT Toolkit: Root Cause Analysis",
+  "url": "https://digital.ahrq.gov/health-it-tools-and-resources/evaluation-resources/workflow-assessment-health-it-toolkit/all-workflow-tools/root-cause-analysis",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 334
+ },
+ {
+  "file": "cms_qapi_pdsa_template.txt",
+  "title": "CMS QAPI, PDSA Cycle Template (Plan-Do-Study-Act)",
+  "url": "https://www.cms.gov/medicare/provider-enrollment-and-certification/qapi/downloads/pdsacycledebedits.pdf",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 626
+ },
+ {
+  "file": "cms_qapi_five_elements.txt",
+  "title": "CMS QAPI, Five Elements of QAPI",
+  "url": "https://www.cms.gov/medicare/provider-enrollment-and-certification/qapi/downloads/qapifiveelements.pdf",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 533
+ },
+ {
+  "file": "cdc_cjd_infection_control.txt",
+  "title": "CDC, Infection Control for CJD (healthcare providers), page dated Jan. 21, 2026",
+  "url": "https://www.cdc.gov/creutzfeldt-jakob/hcp/infection-control/index.html",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 881
+ },
+ {
+  "file": "va_vha_directive_1116.txt",
+  "title": "Veterans Health Administration, VHA Directive 1116(2), Management of Critical and Semi-Critical Reusable Medical Devices, July 17, 2023 (amended Sept. 9, 2024)",
+  "url": "https://www.va.gov/vhapublications/ViewPublication.asp?pub_ID=11380",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 8542
+ },
+ {
+  "file": "cdc_mmwr_tass_maine_2006.txt",
+  "title": "CDC, MMWR 2007;56(25): Toxic Anterior Segment Syndrome After Cataract Surgery, Maine, 2006 (hand-saved reading notes; scripted fetch 403)",
+  "url": "https://www.cdc.gov/mmwr/preview/mmwrhtml/mm5625a2.htm",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); notes are paraphrase, never copied",
+  "words": 401
+ },
+ {
+  "file": "ecfr_21cfr878_4800.txt",
+  "title": "21 CFR 878.4800, Manual surgical instrument for general use (eCFR)",
+  "url": "https://www.ecfr.gov/current/title-21/section-878.4800",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 259
+ },
+ {
+  "file": "ecfr_21cfr878_4400.txt",
+  "title": "21 CFR 878.4400, Electrosurgical cutting and coagulation device and accessories (eCFR)",
+  "url": "https://www.ecfr.gov/current/title-21/section-878.4400",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 67
+ },
+ {
+  "file": "ecfr_29cfr1910_22.txt",
+  "title": "29 CFR 1910.22, Walking-working surfaces: general requirements (eCFR)",
+  "url": "https://www.ecfr.gov/current/title-29/section-1910.22",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 285
+ },
+ {
+  "file": "fda_electrosurgical_guidance.txt",
+  "title": "FDA, Premarket Notification (510(k)) Submissions for Electrosurgical Devices for General Surgery, guidance issued March 9, 2020 (labeling warnings incl. insulation inspection)",
+  "url": "https://www.fda.gov/media/87995/download",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 9521
+ },
+ {
+  "file": "cdc_reach_autoclave_job_aid.txt",
+  "title": "CDC Laboratory Training (REACH), Autoclave: Loading, Operating, and Unloading, job aid text version (V26022)",
+  "url": "https://reach.cdc.gov/sites/default/files/job-aids-resources/Autoclave-Text-Version-UPDATED.pdf",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1336
+ },
+ {
+  "file": "osha_quickfacts_autoclaves.txt",
+  "title": "OSHA QuickFacts, Laboratory Safety: Autoclaves/Sterilizers (OSHA 3405, 8/2011)",
+  "url": "https://www.osha.gov/sites/default/files/publications/OSHAquickfacts-lab-safety-autoclaves-sterilizers.pdf",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 222
+ },
+ {
+  "file": "va_pg1812_sps_logistics_design_guide.txt",
+  "title": "VA Design Guide PG-18-12: Sterile Processing Service and Logistics Service (revised September 1, 2022): definitions (case cart, exchange cart, LUM), breakout room, storage, 18 in from sprinkler heads",
+  "url": "https://www.cfm.va.gov/til/dGuide/dgSPS-Log.pdf",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 27719
+ },
+ {
+  "file": "ecfr_21cfr801_15.txt",
+  "title": "21 CFR 801.15 Medical devices; prominence of required label statements; use of symbols in labeling",
+  "url": "https://www.ecfr.gov/current/title-21/section-801.15",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1242
+ },
+ {
+  "file": "va_vha_directive_1761.txt",
+  "title": "VHA Directive 1761, Supply Chain Management Operations (December 30, 2020): PAR, consignment, breakout room, corrugated containers, storage clearances, FIFO/FEFO, distribution handling",
+  "url": "https://www.va.gov/vhapublications/ViewPublication.asp?pub_ID=9128",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 21850
+ },
+ {
+  "file": "ecfr_29cfr1910_334.txt",
+  "title": "29 CFR 1910.334, OSHA Electrical: Use of equipment (visual inspection of cord- and plug-connected equipment, defective items removed from service)",
+  "url": "https://www.ecfr.gov/current/title-29/section-1910.334",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 940
+ },
+ {
+  "file": "ecfr_42cfr482_41.txt",
+  "title": "42 CFR 482.41, CMS Condition of Participation: Physical environment (facilities, supplies and equipment maintained)",
+  "url": "https://www.ecfr.gov/current/title-42/section-482.41",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1123
+ },
+ {
+  "file": "ecfr_21cfr870_5800.txt",
+  "title": "21 CFR 870.5800, Compressible limb sleeve (eCFR)",
+  "url": "https://www.ecfr.gov/current/title-21/section-870.5800",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 46
+ },
+ {
+  "file": "ecfr_21cfr880_5725.txt",
+  "title": "21 CFR 880.5725, Infusion pump (eCFR)",
+  "url": "https://www.ecfr.gov/current/title-21/section-880.5725",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 109
+ },
+ {
+  "file": "fda_rfid_notes.txt",
+  "title": "FDA, Radio Frequency Identification (RFID), content current as of 09/17/2018 (hand-saved reading notes; scripted fetch 404)",
+  "url": "https://www.fda.gov/radiation-emitting-products/electromagnetic-compatibility-emc/radio-frequency-identification-rfid",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); notes are paraphrase, never copied",
+  "words": 175
+ },
+ {
+  "file": "fda_infusion_pump_biomed_notes.txt",
+  "title": "FDA, Infusion Pump Risk Reduction Strategies for Clinical and Biomedical Engineers and Health IT Professionals, content current as of 02/02/2018 (hand-saved reading notes; scripted fetch 404)",
+  "url": "https://www.fda.gov/medical-devices/infusion-pumps/infusion-pump-risk-reduction-strategies-clinical-and-biomedical-engineers-and-health-information",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); notes are paraphrase, never copied",
+  "words": 206
+ },
+ {
+  "file": "ahrq_teamstepps_sbar.txt",
+  "title": "AHRQ TeamSTEPPS 3.0, Tool: SBAR (content last reviewed November 2019)",
+  "url": "https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/sbar.html",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1075
+ },
+ {
+  "file": "ahrq_teamstepps_communication.txt",
+  "title": "AHRQ TeamSTEPPS 3.0 Module 1 Communication, Section 2: Explanation of Key Concepts and Tools (content last reviewed July 2023)",
+  "url": "https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/index.html",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 2347
+ },
+ {
+  "file": "ecfr_45cfr160_103.txt",
+  "title": "45 CFR 160.103, HIPAA definitions (protected health information, workforce) (eCFR)",
+  "url": "https://www.ecfr.gov/current/title-45/section-160.103",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 3754
+ },
+ {
+  "file": "ecfr_45cfr164_502.txt",
+  "title": "45 CFR 164.502, Uses and disclosures of PHI: general rules, incl. (b) minimum necessary (eCFR)",
+  "url": "https://www.ecfr.gov/current/title-45/section-164.502",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 3194
+ },
+ {
+  "file": "ecfr_45cfr164_530.txt",
+  "title": "45 CFR 164.530, Administrative requirements, incl. (b) workforce training (eCFR)",
+  "url": "https://www.ecfr.gov/current/title-45/section-164.530",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1739
+ },
+ {
+  "file": "seer_anatomical_terminology.txt",
+  "title": "NIH NCI SEER Training Modules, Anatomical Terminology (directional terms, planes, body cavities)",
+  "url": "https://training.seer.cancer.gov/anatomy/body/terminology.html",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 883
+ },
+ {
+  "file": "eeoc_prohibited_practices.txt",
+  "title": "U.S. EEOC, Prohibited Employment Policies/Practices",
+  "url": "https://www.eeoc.gov/prohibited-employment-policiespractices",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 2548
+ },
+ {
+  "file": "onet_31_9093_medical_equipment_preparers.txt",
+  "title": "O*NET OnLine 31-9093.00 Medical Equipment Preparers (U.S. DOL ETA; CC BY 4.0)",
+  "url": "https://www.onetonline.org/link/summary/31-9093.00",
+  "fetched": "2026-11-03",
+  "licence": "CC BY 4.0 (U.S. DOL ETA, O*NET); paraphrase only, never copied",
+  "words": 4527
+ }
+]

@@ -1,0 +1,80 @@
+https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/sterilization.html	fetched 2026-11-03
+November 28, 2023
+
+Sterilization
+
+Guideline for Disinfection and Sterilization in Healthcare Facilities (2008)
+
+What to know
+
+Sterilization from the Guideline for Disinfection and Sterilization in Healthcare Facilities (2008).
+
+Sterilization
+
+Most medical and surgical devices used in healthcare facilities are made of materials that are heat stable and therefore undergo heat, primarily steam, sterilization. However, since 1950, there has been an increase in medical devices and instruments made of materials (e.g., plastics) that require low-temperature sterilization. Ethylene oxide gas has been used since the 1950s for heat- and moisture-sensitive medical devices. Within the past 15 years, a number of new, low-temperature sterilization systems (e.g., hydrogen peroxide gas plasma, peracetic acid immersion, ozone) have been developed and are being used to sterilize medical devices. This section reviews sterilization technologies used in healthcare and makes recommendations for their optimum performance in the processing of medical devices.
+1, 18, 811-820
+
+Sterilization destroys all microorganisms on the surface of an article or in a fluid to prevent disease transmission associated with the use of that item. While the use of inadequately sterilized critical items represents a high risk of transmitting pathogens, documented transmission of pathogens associated with an inadequately sterilized critical item is exceedingly rare.
+821, 822
+This is likely due to the wide margin of safety associated with the sterilization processes used in healthcare facilities. The concept of what constitutes "sterile" is measured as a probability of sterility for each item to be sterilized. This probability is commonly referred to as the sterility assurance level (SAL) of the product and is defined as the probability of a single viable microorganism occurring on a product after sterilization. SAL is normally expressed a 10
+−n
+. For example, if the probability of a spore surviving were one in one million, the SAL would be 10
+−6
+.
+823, 824
+In short, a SAL is an estimate of lethality of the entire sterilization process and is a conservative calculation. Dual SALs (e.g., 10
+−3
+SAL for blood culture tubes, drainage bags; 10
+−6
+SAL for scalpels, implants) have been used in the United States for many years and the choice of a 10
+−6
+SAL was strictly arbitrary and not associated with any adverse outcomes (e.g., patient infections).
+823
+
+Medical devices that have contact with sterile body tissues or fluids are considered critical items. These items should be sterile when used because any microbial contamination could result in disease transmission. Such items include surgical instruments, biopsy forceps, and implanted medical devices. If these items are heat resistant, the recommended sterilization process is steam sterilization, because it has the largest margin of safety due to its reliability, consistency, and lethality. However, reprocessing heat- and moisture-sensitive items requires use of a low-temperature sterilization technology (e.g., ethylene oxide, hydrogen peroxide gas plasma, peracetic acid).
+825
+A summary of the advantages and disadvantages for commonly used sterilization technologies is presented in Table 6.
+
+Sections
+
+Steam Sterilization
+
+Flash Sterilization
+
+Low-Temperature Sterilization Technologies
+
+Ethylene Oxide "Gas" Sterilization
+
+Hydrogen Peroxide Gas Plasma
+
+Peracetic Acid Sterilization
+
+Microbicidal Activity of Low-Temperature Sterilization Technologies
+
+Bioburden of Surgical Devices
+
+Effect of Cleaning on Sterilization Efficacy
+
+Other Sterilization Methods
+
+Sterilizing Practices
+
+November 28, 2023
+
+Sources
+
+Print
+
+Share
+
+Facebook
+
+LinkedIn
+
+Twitter
+
+Syndicate
+
+Content Source:
+
+National Center for Emerging and Zoonotic Infectious Diseases (NCEZID)

@@ -1,0 +1,18 @@
+[
+ {
+  "file": "cdc_reach_autoclave_job_aid.txt",
+  "title": "CDC Laboratory Training (REACH), Autoclave: Loading, Operating, and Unloading, job aid text version (V26022)",
+  "url": "https://reach.cdc.gov/sites/default/files/job-aids-resources/Autoclave-Text-Version-UPDATED.pdf",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1336
+ },
+ {
+  "file": "osha_quickfacts_autoclaves.txt",
+  "title": "OSHA QuickFacts, Laboratory Safety: Autoclaves/Sterilizers (OSHA 3405, 8/2011)",
+  "url": "https://www.osha.gov/sites/default/files/publications/OSHAquickfacts-lab-safety-autoclaves-sterilizers.pdf",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 222
+ }
+]

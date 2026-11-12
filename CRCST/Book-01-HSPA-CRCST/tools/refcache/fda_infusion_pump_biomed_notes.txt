@@ -1,0 +1,9 @@
+https://www.fda.gov/medical-devices/infusion-pumps/infusion-pump-risk-reduction-strategies-clinical-and-biomedical-engineers-and-health-information	fetched 2026-11-03
+FDA, Infusion Pump Risk Reduction Strategies for Clinical and Biomedical Engineers and Health Information Technology Professionals. Content current as of 02/02/2018.
+HAND-SAVED READING NOTES (page read with a web reader on 2026-11-03; scripted fetch returned 404). Paraphrase only.
+
+Introduction: performance problems occur across all types of external infusion pumps, in many clinical settings, and are not tied to one manufacturer. Problems can cause over-infusion, under-infusion or delays in therapy. Causes named: software defects, user-interface (human factors) design problems, damaged mechanical parts such as doors and latches, and battery failures.
+Plan ahead: staff education on safe pump use; track software versions across the pump inventory; know the drug libraries; perform preventive maintenance per the manufacturer's protocol.
+Evaluate: team approach (IT, pharmacy, nursing, patient safety and others); collect problem details, follow up incident reports, look for patterns behind use errors or "no problem found" reports; get log data from manufacturers.
+Address known problems: act promptly on recalls and hazard alerts; follow the manufacturer's recall strategy; communicate recall instructions across departments; monitor for recurring problems.
+Report problems: follow the facility's protocol for reporting events, especially where a pump may have contributed to death or serious injury; voluntary reports to FDA are encouraged for any pump problem.

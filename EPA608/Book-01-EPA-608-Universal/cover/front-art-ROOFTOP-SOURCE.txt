@@ -1,0 +1,15 @@
+front-art-ROOFTOP.jpg
+Source:       Pexels photo 5463578, "Chilling Mechanics at Work" (Pexels alt: "at work, chilling, good job")
+Page:         https://www.pexels.com/photo/chilling-mechanics-at-work-good-job-5463578/
+File URL:     https://images.pexels.com/photos/5463578/pexels-photo-5463578.jpeg (original, 5520 x 4000 px)
+Photographer: José Andrés Pacheco Cortes (per Pexels photo page 2026-11-12)
+License:      Pexels License (https://www.pexels.com/license/): free for commercial use, modification allowed,
+              attribution not required. Real photograph (not AI).
+Fetched:      2026-11-12
+Checks (full view 2026-11-12): technician in a bucket hat (face fully hidden) working at an open rooftop
+  condensing unit, copper refrigerant lines, coil and compressor exposed. The unit's rating plate and
+  warning label are on the RIGHT side panel (x > 72% of frame) -- every cover crop stays left of that.
+  Cordless driver is yellow/black with no readable text. Shirt shoulder shows a partial, rotated generic
+  Spanish word ("...INSTALACION", not a brand): softened by a local blur in cover_concepts.py
+  (retouch_rooftop). Small stickers inside the control box are unreadable at cover scale.
+  Resolution: crops used are >= 2550 px wide (full 5520 px) -> >= 300 DPI. Crop/scale/tone + blur only.

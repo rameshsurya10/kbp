@@ -1,0 +1,534 @@
+# Banned targets for the practice exams
+
+Do not reuse these scenarios, and do not key any exam item on the same fact.
+
+
+## 02-ozone-climate-law.md (40 items)
+
+- **02 Q1** A building owner asks you where the ozone layer that refrigerant rules protect is located. What is the best answer? → *In the stratosphere, roughly 9 to 18 miles above the ground*
+- **02 Q2** When the stratospheric ozone layer thins, which part of sunlight increases most at the earth's surface? → *UVB radiation*
+- **02 Q3** A new apprentice asks why venting a little refrigerant could affect human health. Which set of effects does EPA connect to increased UVB at the ground? → *Skin cancer, cataracts and a weakened immune system*
+- **02 Q4** Besides its effects on people, which environmental effect of increased UVB does EPA describe? → *Faster breakdown of plastics used outdoors*
+- **02 Q5** Why does a CFC released from a leaking fitting at ground level eventually reach the stratosphere? → *It is so stable that nothing in the lower air destroys it*
+- **02 Q6** After a chlorine atom freed from a CFC destroys an ozone molecule in the stratosphere, what happens to that chlorine atom? → *It remains free to destroy more ozone molecules*
+- **02 Q7** According to EPA, what happens to chlorine released from swimming pools, sea salt and volcanoes? → *It does not reach the stratosphere*
+- **02 Q8** A customer asks how long the R-12 leaking from an old freezer takes to reach the stratosphere. Which answer matches EPA's description? → *Two to five years, carried up by air movement*
+- **02 Q9** Halons and methyl bromide damage the ozone layer by releasing an element that EPA describes as many times more destructive per atom than chlorine. Which element is it? → *Bromine*
+- **02 Q10** A technician is tagging a cylinder of recovered R-22. To which refrigerant family does R-22 belong? → *HCFC*
+- **02 Q11** A product sheet says a refrigerant molecule contains hydrogen, fluorine and carbon but no chlorine. Which family is it? → *HFC*
+- **02 Q12** A recovery cylinder is labeled R-409A, a blend that contains HCFC-22. How do the ozone-protection rules treat this refrigerant? → *As a class II substance, under the same rules as R-22*
+- **02 Q13** A shop has three recovered refrigerants on the bench: R-11, R-22 and R-134a. Which list gives their families in that same order? → *CFC, HCFC, HFC*
+- **02 Q14** Under the Clean Air Act, what separates class I ozone-depleting substances from class II substances? → *Class I have an ODP of 0.2 or more, and class II are HCFCs below 0.2*
+- **02 Q15** Ozone depletion potential (ODP) rates a substance against a reference compound. Which reference is it, and what value does that reference carry? → *CFC-11, set at 1*
+- **02 Q16** A trainee is comparing refrigerant families by their ozone depletion potential. Which comparison is correct? → *CFCs rate higher than HCFCs*
+- **02 Q17** Global warming potential (GWP) compares the warming caused by a refrigerant with the warming caused by the same mass of which gas? → *Carbon dioxide*
+- **02 Q18** A technician charges a new heat pump with 10 lb of R-32. EPA's SNAP list gives R-32 a GWP of 675, and the R-410A it replaces is listed at 2,090. What is the carbon dioxide equivalent of the R-32 charge? → *6,750 lb*
+- **02 Q19** A customer says HFCs must be harmless because they do not hurt the ozone layer. Which reply is accurate? → *HFCs have zero ODP, but many are strong greenhouse gases*
+- **02 Q20** Which description fits the Montreal Protocol? → *An international treaty phasing out ozone-depleting substances*
+- **02 Q21** In 1990, Congress added Title VI, with its ozone-protection provisions, to which federal law? → *The Clean Air Act*
+- **02 Q22** Which 1992 change to the Montreal Protocol set R-22 on the path to its U.S. phaseout? → *It added the phaseout of HCFCs to the treaty*
+- **02 Q23** The Kigali Amendment to the Montreal Protocol phases down the production and consumption of which refrigerant family? → *HFCs*
+- **02 Q24** In which year did the U.S. ban on producing and importing CFCs take effect? → *1996*
+- **02 Q25** What does the "phaseout" of a refrigerant such as R-22 mean under these rules? → *Making and importing new product stops, but existing stock can still be used for service*
+- **02 Q26** A homeowner's R-22 split system, made in 2008, develops a leak in 2026. Which statement matches EPA's guidance? → *It may be repaired and charged with reclaimed or previously made R-22*
+- **02 Q27** Under the U.S. HCFC phaseout schedule, what took effect in 2020? → *The end of production and import of HCFC-22 and HCFC-142b*
+- **02 Q28** By what year does the U.S. schedule end the production and import of all HCFCs? → *2030*
+- **02 Q29** A contractor buys low-priced cans of R-12 that have no record of where they were made. If the cans turn out to have been smuggled into the country, what can happen to the contractor's stock? → *Customs can confiscate it despite the payment*
+- **02 Q30** In which year did the Clean Air Act's prohibition on knowingly venting CFC and HCFC refrigerants during service and disposal take effect? → *1992*
+- **02 Q31** Which of these is a permitted release under the venting prohibition? → *The small puff lost at hose hookup during proper recovery*
+- **02 Q32** Which refrigerant is exempt from the venting prohibition when it is used in a household refrigerator? → *Isobutane, a hydrocarbon*
+- **02 Q33** A technician recovers R-22 from a rooftop unit into a recovery cylinder. Back at the shop, he opens the cylinder valve and lets the contents escape to empty it. How do the rules treat this? → *As venting, because a release after recovery is a violation*
+- **02 Q34** A supermarket's commercial refrigeration rack has a full charge of 80 lb of R-22, an HCFC. Refrigerant is slowly escaping through a leak while the rack runs normally. Which statement is correct? → *The loss is permitted, but 40 CFR 82.157 leak-repair rules apply*
+- **02 Q35** In which kind of equipment is ammonia exempt from the venting prohibition? → *Industrial process refrigeration systems*
+- **02 Q36** How does the Clean Air Act measure the maximum civil penalty for violating a Title VI requirement such as the venting prohibition? → *Per day for each violation*
+- **02 Q37** An older study sheet lists a lower maximum Clean Air Act penalty than the one printed in this book. What is the most likely reason? → *The figure is adjusted for inflation, so older materials print earlier amounts*
+- **02 Q38** In which year was the American Innovation and Manufacturing (AIM) Act enacted? → *2020*
+- **02 Q39** By how much does the AIM Act direct the United States to cut HFC production and consumption from historic baseline levels by 2036? → *85 percent*
+- **02 Q40** A distributor offers three refrigerants for a new residential heat pump system whose components are manufactured in 2026: R-410A (GWP 2,090), R-32 (GWP 675) and R-454B (GWP 470). Under EPA's Technology Transitions limit for this equipment, which statement is correct? → *The two lower-GWP refrigerants fit the limit, and the highest does not*
+
+## 03-section-608-rules.md (40 items)
+
+- **03 Q1** A technician is asked to repair the air conditioner in a company's delivery van. Which set of federal rules governs that servicing work? → *The Section 609 rules for motor vehicle air conditioners, found in 40 CFR Part 82, Subpart B*
+- **03 Q2** Since January 1, 2018, the technician certification requirement in 40 CFR 82.161 applies to people who work on appliances containing which refrigerants? → *Any class I or class II refrigerant, or a substitute that is not exempt*
+- **03 Q3** A refrigerant has a liquid phase saturation pressure of 300 psia at 104 °F. Under 40 CFR 82.152, an appliance using it belongs to which class? → *High-pressure*
+- **03 Q4** Which refrigerant does the Section 608 regulation name as an example of a refrigerant used in low-pressure appliances? → *R-123*
+- **03 Q5** A manufacturer's data sheet lists a new refrigerant's saturation pressure at 104 °F as 160 psig. Which pressure class does an appliance using it fall into? → *High-pressure because the absolute value is 174.7 psia*
+- **03 Q6** A refrigerant's saturation pressure at 104 °F is listed as 25 psig. Which pressure class does an appliance using it fall into? → *Low-pressure because the absolute value is 39.7 psia*
+- **03 Q7** Which of these units meets the Section 608 definition of a small appliance? → *A vending machine factory-built, charged and sealed with 3 lb of refrigerant*
+- **03 Q8** Which release of refrigerant during service is permitted under the Section 608 venting prohibition? → *The puff lost when a hose is disconnected during recovery done by the required practices*
+- **03 Q9** Under 40 CFR 82.154, which refrigerant and end use is exempt from the venting prohibition? → *Carbon dioxide used as the refrigerant in any application type*
+- **03 Q10** A technician recovers R-410A from a rooftop unit into a recovery cylinder. Back at the shop, he opens the cylinder valve and lets the refrigerant escape because he has no room to store it. Which statement is correct? → *It is a violation, since knowingly releasing recovered refrigerant is prohibited*
+- **03 Q11** A small amount of refrigerant escapes while a technician disconnects her hoses at the end of a recovery job. When does that release count as de minimis? → *When she followed the required practices and used certified recovery equipment*
+- **03 Q12** During normal operation, a low-pressure chiller's purge unit discharges noncondensables along with a small amount of refrigerant. How does the venting prohibition treat this release? → *As a release from normal operation, which is not one of the prohibited releases*
+- **03 Q13** A technician will service packaged rooftop units that use R-410A. None of the units are small appliances. What is the minimum Section 608 certification he needs? → *Type II, because R-410A puts these units in the high-pressure appliance class*
+- **03 Q14** A newly hired apprentice wants to help recover refrigerant from a walk-in freezer before he has taken any certification test. Under 40 CFR 82.161, which statement is correct? → *He may, if a certified technician closely and continually supervises him*
+- **03 Q15** A Universal-certified technician wants to stay in compliance with the record rule for her certificate. What does the regulation require? → *Keeping a copy at her place of business for three years after she has left the trade*
+- **03 Q16** Under 40 CFR 82.161, which of these workers is **NOT** required to hold Section 608 technician certification? → *A scrap-yard worker taking the last step in disposing of a household refrigerator*
+- **03 Q17** A technician services the cab air conditioner on a farm tractor, an open-drive system holding 3 lb of refrigerant. Which certification satisfies the Section 608 rule for this work? → *Either Type II under Section 608 or certification under the Section 609 MVAC program*
+- **03 Q18** A contractor buys a new recovery machine in 2026 for use on commercial air-conditioning systems. What must be true of the machine? → *It must be certified by an approved testing organization and labeled*
+- **03 Q19** Which fitting requirement does 40 CFR 82.158 place on certified recovery and recycling equipment? → *Low-loss fittings on all of the machine's hoses*
+- **03 Q20** A technician wants to use system-dependent recovery on a packaged rooftop unit with a full charge of 40 lb. The unit has no permanently attached pump-out unit. May he do so? → *No, because system-dependent recovery is barred on appliances holding more than 15 lb*
+- **03 Q21** What does the regulation call recovery equipment that can remove refrigerant from an appliance without any help from the appliance's own components? → *Self-contained recovery equipment*
+- **03 Q22** A shop still uses a recovery machine built in 1991 on high-pressure appliances. How does 40 CFR 82.158 treat that machine? → *As certified if it reaches the older-equipment evacuation level on a properly calibrated gauge*
+- **03 Q23** Reclaimed refrigerant must meet the purity specifications of Appendix A (40 CFR Part 82, Subpart F). Which industry standard is Appendix A based on? → *AHRI Standard 700-2016, Specifications for Refrigerants*
+- **03 Q24** A contractor has several cylinders of R-22 recovered from customers' equipment and wants to sell the refrigerant to another contractor. What must happen first? → *It must be reclaimed to the Appendix A specifications by a certified reclaimer*
+- **03 Q25** As of January 1, 2026, a certified reclaimer is filling cylinders from a batch whose HFC content weighs 800 lb. What is the most virgin HFC that batch may contain if its contents are sold as reclaimed? → *120 lb*
+- **03 Q26** A certified reclaimer processes 2,000 lb of used refrigerant in a month. What is the most refrigerant that 40 CFR 82.164 allows it to release during that reclamation? → *30 lb*
+- **03 Q27** A technician recovers refrigerant from a restaurant's walk-in cooler during a repair. The same restaurant owner has a second walk-in cooler that needs a charge. May the technician put the recovered refrigerant into the second cooler without having it reclaimed? → *Yes, because the same owner's other equipment may receive it without reclaim*
+- **03 Q28** Which buyer may legally purchase a 25 lb cylinder of R-410A for use in stationary equipment? → *An employer that shows the wholesaler proof it employs at least one certified technician*
+- **03 Q29** Which container of refrigerant may be sold to a buyer who holds no technician certification? → *A can of MVAC refrigerant holding 2 lb or less, with a unique fitting and a self-sealing valve*
+- **03 Q30** A refrigerant wholesaler sells R-454B to certified technicians. What records does the sales restriction require the wholesaler to keep? → *Invoices with the buyer's name, the sale date and the quantity, kept for three years*
+- **03 Q31** In what year did the sales restriction begin to cover non-exempt substitute refrigerants such as HFCs? → *2018*
+- **03 Q32** A homeowner with no certification buys a factory-charged window air conditioner at a home-improvement store. How does the sales restriction apply? → *The sale is allowed, since refrigerant inside a fully assembled appliance is outside the restriction*
+- **03 Q33** A scrap metal recycler accepts used household refrigerators and freezers. Under 40 CFR 82.155, what must the recycler do with each load? → *Recover leftover refrigerant itself, or get a signed statement or contract showing it was recovered*
+- **03 Q34** A supplier gives a scrap yard a signed statement that the refrigerant was recovered from a load of window air conditioners. What information must that statement include? → *The recovering person's name and address, and the date the recovery was done*
+- **03 Q35** A hauler delivers freezers to a landfill and offers a statement that the refrigerant "leaked out" because the lines were cut while the units were removed from a building. May the landfill accept that statement as a leaked-out statement? → *No, because loss from deliberately cut lines does not count as leaking out*
+- **03 Q36** A technician recovers the refrigerant from a residential split system holding 20 lb of R-410A before the system is scrapped. What does 40 CFR 82.156 require her company to record? → *Company name, location, date and refrigerant type, plus monthly totals and transfers, for three years*
+- **03 Q37** An office building's comfort-cooling chiller has a full charge of 600 lb of HCFC-123 and no other refrigerant. Which leak-repair rule and allowed leak rate apply? → *40 CFR 82.157, with the 10 percent rate for comfort cooling*
+- **03 Q38** In 2026, a supermarket's refrigeration rack has a full charge of 400 lb of HFC-134a, an HFC. After refrigerant is added, the owner's leak-rate calculation shows the rack losing 100 lb per year. What is the leak rate, and what does it mean under 40 CFR 84.106? → *25 percent — over the 20 percent commercial refrigeration rate — so the leaks need repair*
+- **03 Q39** A cold-storage warehouse system has a full charge of 900 lb of HCFC-22. After a refrigerant addition, the owner finds the leak rate is over the allowed rate under 40 CFR 82.157. No industrial process shutdown is needed. Within how many days of the refrigerant addition must the leaks be identified and repaired? → *30 days*
+- **03 Q40** A rooftop unit cooling an office has a full charge of 75 lb of HCFC-22. A technician adds refrigerant during a service call. Under 40 CFR 82.157, who must calculate the leak rate? → *The owner or operator, using the documentation the technician provides*
+
+## 04-refrigerants-oils-a2l.md (40 items)
+
+- **04 Q1** You read "HCFC-22" on the nameplate of a rooftop unit. Which atoms make up this refrigerant's molecule? → *Hydrogen, chlorine, fluorine and carbon*
+- **04 Q2** Ozone depletion potential is a ratio. Which substance is the reference point, with its ODP set at 1.0? → *CFC-11*
+- **04 Q3** Why does EPA give HFC refrigerants an ozone depletion potential of zero? → *Their molecules contain no chlorine to release in the stratosphere*
+- **04 Q4** During a repair, 3 kg of R-32 escapes from a heat pump. EPA's SNAP table lists R-32 with a GWP of 675. The release has the same climate effect as how much carbon dioxide? → *2,025 kg*
+- **04 Q5** A cold-storage unit runs on R-408A, a blend that contains HCFC-22. How does that HCFC content affect the way the blend is treated? → *The blend still contains an ozone-depleting HCFC, so it is treated as an ozone-depleting refrigerant*
+- **04 Q6** A supermarket rack system holds a full charge of 40 lb of R-404A, an HFC blend with a listed GWP of 3,920. As of 2026, which leak-repair program covers this appliance? → *40 CFR 84.106, since it holds 15 lb or more of an HFC blend*
+- **04 Q7** A substitute appears on EPA's SNAP list as acceptable for your end-use. Which question does that listing **NOT** answer? → *Whether the substitute will perform well with the system's parts*
+- **04 Q8** A substitute is listed as "acceptable subject to use conditions" for the equipment you are installing. What does that listing mean on the job? → *You may use it legally only when every listed condition is met*
+- **04 Q9** A homeowner says he will charge his own system with a refrigerant that EPA lists as unacceptable for that use, since "the rules are only for contractors." What is accurate? → *SNAP has no do-it-yourself exemption, so his use would violate the Clean Air Act*
+- **04 Q10** A supplier offers a new refrigerant at a low price. Its 90-day SNAP notice period has passed, but EPA has not finished its review. What risk does EPA point out? → *EPA may later list it unacceptable, stranding any stock you bought*
+- **04 Q11** EPA lists R-176 as an unacceptable CFC-12 substitute in every end-use, for both retrofit and new equipment. What reason does EPA give? → *It contains CFC-12 itself*
+- **04 Q12** Under the Section 608 definition, which of these changes can be part of retrofitting an appliance to a new refrigerant? → *Changes such as new lubricant, seals, driers or valves*
+- **04 Q13** A building owner asks where to find step-by-step instructions for converting an older system to a substitute refrigerant. According to EPA, what is the best source? → *The manufacturer of the system and of its components*
+- **04 Q14** You repair a small leak in a homeowner's R-22 split system. According to EPA, what will a technician most often charge it with afterward? → *R-22, since substitutes run poorly without component changes*
+- **04 Q15** The outdoor unit of an R-22 split system has failed. The owner wants an R-410A condensing unit connected to the existing R-22 indoor coil. What is the problem? → *R-410A pressures do not suit the R-22 coil, and it is not a listed R-22 retrofit*
+- **04 Q16** You are looking at a substitute blend whose major component is HCFC-22. Based on EPA's lab data, which parts should you ask about before buying it? → *Certain drier desiccants and NBR or HNBR hoses and O-rings*
+- **04 Q17** Which lubricant family does EPA's test-topic list pair with HFC-134a? → *Ester oil*
+- **04 Q18** A technician tops off the oil in an HCFC-22 compressor with ester oil left over from an HFC job, reasoning that "oil is oil." Which principle is he ignoring? → *Older CFC and HCFC refrigerants are not compatible with many newer oils*
+- **04 Q19** Why does converting a system from an HCFC to an HFC substitute so often involve the compressor oil? → *Substitute refrigerants do not work with many oils used in CFC and HCFC systems*
+- **04 Q20** You need to open a medium-pressure appliance only to change its oil. What is the highest pressure the appliance may be at when you open it? → *5 psig*
+- **04 Q21** Why does EPA set a pressure limit before refrigerant oil is removed from an appliance? → *The oil can hold a lot of dissolved refrigerant that has to be recovered first*
+- **04 Q22** Which statement describes fractionation? → *The parts of a blend leaking at different rates, changing the mix left behind*
+- **04 Q23** An R-407C system has lost part of its charge through a slow leak. Why might topping it off with R-407C still leave it running poorly? → *The remaining charge may no longer match the blend's original makeup*
+- **04 Q24** Appendix A to Subpart F sorts refrigerants into groups. Which of these does it list as an azeotropic blend? → *R-507A*
+- **04 Q25** Before listing a blend that has one flammable component, EPA requires fractionation testing. What is that testing meant to show? → *That a change in the blend's makeup cannot turn it flammable*
+- **04 Q26** A service manager wants to know the percentage makeup of a SNAP-listed blend before stocking it. Which EPA resource shows that information? → *EPA's SNAP table of refrigerant blend compositions*
+- **04 Q27** In EPA's SNAP table for residential and light commercial air conditioning, which safety designation is shown for R-454B? → *A2L*
+- **04 Q28** Which of these refrigerants does EPA's SNAP table list with an A3 designation? → *R-290 (propane)*
+- **04 Q29** Using the GWP values in EPA's SNAP residential air conditioning table, which of these A2L refrigerants has the highest GWP? → *HFC-32*
+- **04 Q30** A homeowner asks whether the HFC-32 (R-32) in her new heat pump can burn. Which answer matches how EPA describes HFC-32? → *It is mildly flammable and belongs only in equipment built for it*
+- **04 Q31** EPA names four kinds of risk that refrigerants can pose in refrigeration and air conditioning equipment. Which list matches EPA's? → *Toxicity, flammability, asphyxiation and physical hazards*
+- **04 Q32** The safety data sheet for a refrigerant gives a lower and an upper flammability limit. What do those two numbers define? → *The range of concentrations in air in which the refrigerant can burn*
+- **04 Q33** A customer asks you to convert his working R-22 central air system, an outdoor condensing unit with an indoor coil, to propane to save money. What does EPA's SNAP program say about that? → *Class 3 (A3) refrigerants may not be used to retrofit this kind of split system*
+- **04 Q34** A homeowner suspects that an earlier contractor charged her air conditioner with a hydrocarbon product sold as "R-22a." What does EPA recommend she do? → *Call the local fire department for guidance*
+- **04 Q35** Why is an R-22a leak in a basement or crawl space especially dangerous? → *It is highly flammable and heavier than air, so it can pool low near ignition sources*
+- **04 Q36** EPA lists some hydrocarbons, such as R-600a, as acceptable with use conditions in new household refrigerators. What do such use conditions typically cover? → *Limits on charge amount, equipment design and testing, and warning labels*
+- **04 Q37** Under EPA's Technology Transitions restrictions, what GWP limit applies to new residential and light commercial air conditioning and heat pump systems? → *700*
+- **04 Q38** A contractor is choosing the refrigerant for a new residential split system that must meet EPA's Technology Transitions GWP limit for new systems. Based on EPA's SNAP GWP values, which choice is below the limit? → *R-454B*
+- **04 Q39** A hospital's comfort-cooling chiller holds a full charge of 300 lb of HCFC-22. Which leak-repair rule covers it? → *40 CFR 82.157, because it holds 50 lb or more of a class II refrigerant*
+- **04 Q40** In 2026, a homeowner's R-410A condensing unit fails. The indoor coil is in good shape. What does EPA's guidance allow? → *Repairing the system with a similar R-410A condensing unit*
+
+## 05-cycle-gauges-leaks.md (30 items)
+
+- **05 Q1** A technician is explaining to a building owner where the air-conditioning system actually takes heat out of the occupied space. At which component does the refrigerant absorb that heat? → *The evaporator, as low-pressure liquid refrigerant boils into vapor*
+- **05 Q2** Vapor leaving the evaporator of a rooftop unit is drawn into the compressor. What does the compressor do to that refrigerant? → *Raises its pressure and temperature while it stays a vapor*
+- **05 Q3** On an air-cooled condensing unit, why must the refrigerant leaving the compressor be hotter than the outdoor air? → *So heat can flow from the hot vapor into the cooler outdoor air*
+- **05 Q4** High-pressure liquid refrigerant reaches the metering device on a walk-in cooler. What happens to it as it passes through? → *Its pressure falls and some of it flashes, chilling the rest*
+- **05 Q5** The heat a split system picks up in its evaporator, plus the heat added during compression, has to leave the system somewhere. Where? → *At the condenser, as vapor turns back to liquid*
+- **05 Q6** A technician is labeling a training diagram of a heat pump in cooling mode. Which group of components sits entirely on the low side? → *Evaporator, suction line and accumulator*
+- **05 Q7** A technician finds a very hot copper line running from the compressor outlet to the condenser. In what state is the refrigerant inside that line? → *High-pressure vapor*
+- **05 Q8** A heat pump has an accumulator piped in just ahead of the compressor. What is its job? → *To keep liquid refrigerant from reaching the compressor*
+- **05 Q9** A recovery cylinder with an unreadable label has sat overnight in a shop held at 75 °F. It is believed to hold a single-component refrigerant. What is the accepted way to identify the refrigerant? → *Compare its pressure with P-T chart values for 75 °F*
+- **05 Q10** A system charged with R-134a has been off for hours and sits at a steady temperature. Its pressure reads well above the P-T chart value for that temperature. What does this most likely indicate? → *Air or another noncondensable gas is mixed in*
+- **05 Q11** A technician's low-side gauge reads 68 psig. What is the absolute pressure? → *82.7 psia*
+- **05 Q12** A P-T table printed in absolute pressure lists 140.7 psia for a refrigerant at the temperature a system is sitting at. What should a correctly zeroed manifold gauge read? → *126 psig*
+- **05 Q13** At 104 °F, a refrigerant's liquid saturation pressure reads 160 psig on a calibrated gauge. Under the Section 608 definitions, which class of appliance uses that refrigerant? → *High-pressure*
+- **05 Q14** The Table 1 evacuation levels for high- and medium-pressure appliances are given in inches of mercury of vacuum. What reference does the regulation measure those inches from? → *Standard atmospheric pressure of 29.9 in Hg*
+- **05 Q15** Which gauge on a standard manifold set reads both vacuum in inches of mercury and positive pressure in psig? → *The low-side compound gauge*
+- **05 Q16** On a manifold set that follows the common color convention, which hose normally goes to the low-side (suction) service port? → *Blue*
+- **05 Q17** Why should the compound gauge not be connected to the liquid line of an operating R-410A system? → *Its pressure can exceed the gauge's range and damage it*
+- **05 Q18** What is a low-loss fitting on a refrigerant hose designed to do? → *Seal as the hose comes off so little refrigerant escapes*
+- **05 Q19** Under the Section 608 rules, which task counts as work that can breach the refrigerant circuit, so the person doing it needs certification? → *Attaching gauge hoses to the service ports*
+- **05 Q20** A technician connects hoses and gauges to a chiller only to read its operating pressures. Must the chiller first be evacuated to its Table 1 level, as is required before an appliance is opened? → *No, since a hookup to read pressures is not opening the appliance*
+- **05 Q21** During a leak inspection, a technician notices that the liquid level in a supermarket rack's receiver has dropped. Under the regulation's description of a leak inspection, what else must the technician do? → *Locate the leak with a bubble, ultrasonic or electronic test*
+- **05 Q22** Before charging a repaired system, a technician wants to pressure-test it for leaks. Which gas and setup are correct? → *Dry nitrogen fed through a regulator, with a relief valve*
+- **05 Q23** Which ranking of leak-test gases, best first, matches EPA's test topics? → *Nitrogen alone, then nitrogen with a trace of R-22, then pure refrigerant*
+- **05 Q24** A technician is walking the piping of a hermetic system that keeps losing charge. Which sign most often points to the spot where it is leaking? → *An oily film around a brazed joint or fitting*
+- **05 Q25** A cold storage warehouse uses an automatic leak detection system that samples the machine-room air around a commercial refrigeration system holding a full charge of 1,200 lb of R-22. To replace scheduled inspections under 40 CFR 82.157, what must that system be able to do? → *Detect 10 ppm and alert the owner at 100 ppm*
+- **05 Q26** A supermarket refrigeration rack has a full charge of 400 lb of R-134a, an HFC. A technician adds 40 lb to bring it back to full charge; refrigerant was last added 146 days earlier, after January 1, 2026. Using the annualizing method (pounds added divided by the full charge, divided by the fraction of a year since the last addition, times 100), what is the leak rate, and how does it compare with the applicable rate? → *25 percent and above the 20 percent commercial rate*
+- **05 Q27** An ice rink's refrigeration system has a full charge of 600 lb of R-22, an HCFC. Over the past 365 days the owner added 90 lb in March and 60 lb in August, and no follow-up verification test during that year confirmed the leaks fixed, so the full 365 days count. Using the rolling average method (pounds added over the past 365 days, divided by the full charge, times 100), what is the leak rate? → *25 percent*
+- **05 Q28** An office building's packaged rooftop unit has a full charge of 40 lb of R-22, an HCFC, and it is leaking. Which leak-repair rule sets a threshold leak rate for this unit? → *Neither, because R-22 is an HCFC and the charge is under 50 lb*
+- **05 Q29** A restaurant's walk-in cooler has a full charge of 25 lb of R-134a, an HFC with a GWP well above 53. In 2026, which rule and leak rate apply to it? → *40 CFR 84.106, 20 percent commercial rate*
+- **05 Q30** A technician adds 12 lb of R-22 to an office chiller with a full charge of 250 lb, which is covered by 40 CFR 82.157. What does the rule require at the end of that service call? → *The owner gets documentation and calculates the leak rate*
+
+## 06-recovery-evacuation.md (25 items)
+
+- **06 Q1** A technician connects a recovery machine to a walk-in cooler and pumps the refrigerant into a recovery cylinder. Nothing is filtered or tested along the way. Which term describes what the technician did? → *Recovered the refrigerant*
+- **06 Q2** A technician removes the charge from a rooftop unit, runs it through the oil separator and replaceable-core filter-driers on a recovery-recycling machine, and charges it into a second rooftop unit owned by the same building owner. No laboratory analysis is done. Which term fits this handling? → *Recycling, because it was cleaned in the field*
+- **06 Q3** What separates reclaimed refrigerant from recycled refrigerant? → *It meets the Appendix A specifications, proven by laboratory analysis*
+- **06 Q4** The purity limits that reclaimed refrigerant must meet are in Appendix A of Subpart F. Which industry standard is that appendix built on? → *AHRI's Specifications for Refrigerants standard*
+- **06 Q5** A technician recovers the R-410A charge from a building owner's split system to replace a leaking evaporator coil. The refrigerant is clean. After the repair, which statement about charging the recovered refrigerant back into the same system is correct? → *It may go back in without being recycled or reclaimed*
+- **06 Q6** A contractor has three recovery cylinders of used R-22 collected from several customers' systems. Another contractor offers to buy them. Under 40 CFR 82.154(d), when may the R-22 be sold for use as a refrigerant? → *Once an EPA-certified reclaimer has reclaimed it*
+- **06 Q7** A technician fills a recovery cylinder with R-410A, an HFC, recovered from several customers' systems and ships it to a refrigerant recovery company that will forward it to a certified reclaimer. Which statement about this transfer is correct under 40 CFR 84.104(a)? → *It is allowed, since the transfer is solely for reclamation*
+- **06 Q8** Under 40 CFR 82.164, what is the largest share of the refrigerant that a certified reclaimer may lose while reclaiming it for resale? → *1.5 percent*
+- **06 Q9** A homeowner's split-system heat pump with a 12-lb full charge is being scrapped, and a technician pulls the refrigerant out before it goes. For how long must the technician keep the disposal recovery records? → *3 years*
+- **06 Q10** A shop manager is buying a used recovery machine and wants to confirm it is certified for the work the shop does. What should the manager look for on the machine? → *An AHRI or UL certification label for its appliance type*
+- **06 Q11** Which feature does 40 CFR 82.158 require on the hoses of certified recovery and recycling equipment? → *Low-loss fittings at each hose end*
+- **06 Q12** A technician plans to empty a 40-lb packaged unit with a system-dependent recovery device that relies on the unit's own compressor. The device is not permanently attached to the unit. May the technician use it? → *No, because the unit holds more than 15 lb of refrigerant*
+- **06 Q13** Why does the exam stress keeping two refrigerants out of the same recovery cylinder? → *A mixture meets no single refrigerant's purity limits, so it is hard to reclaim*
+- **06 Q14** A technician finishes recovering R-22 and must next recover R-410A with the same multi-refrigerant recovery machine. What is the right step before the second job? → *Clear the machine by its maker's procedure and use an R-410A cylinder*
+- **06 Q15** A technician has a recovery cylinder half full of R-404A and now needs to recover R-134a from a different job. The cylinder has room for the R-134a charge. What should the technician do? → *Use a separate, labeled recovery cylinder for the R-134a*
+- **06 Q16** Why does starting a recovery job by removing liquid shorten the job? → *Liquid is denser, so more pounds move through the hose per minute*
+- **06 Q17** A recovery machine's data sheet lists 3 lb per minute for liquid and 1 lb per minute for vapor. A system holds 30 lb, and 24 lb of it can be removed as liquid before the rest must come out as vapor. Using those rates, how long will the recovery take? → *14 minutes*
+- **06 Q18** A technician wants to speed up recovery from a rooftop unit. Which change helps? → *Using short hoses with a larger inside diameter*
+- **06 Q19** On a cold morning, recovery from an outdoor condensing unit is running slowly. Which pair of steps widens the pressure difference that moves refrigerant into the recovery cylinder? → *Chill the recovery cylinder and warm the condensing unit*
+- **06 Q20** A technician reaches the required recovery vacuum on a system, isolates it and waits. Over a few minutes the pressure climbs. What does the rise most likely mean? → *Refrigerant is still boiling out of trapped liquid or the oil*
+- **06 Q21** A technician will replace the compressor on an R-134a chiller with a full charge of 300 lb, using recovery equipment made in 2021. R-134a is a medium-pressure refrigerant. To what level must the chiller be evacuated before it is opened? → *15 in Hg vacuum*
+- **06 Q22** A technician will replace a leaking service valve core on an R-410A (high-pressure) system. The repair is not major, and no evacuation to the atmosphere will follow it, so the regulation's exception for repairs that are not major applies. To what pressure must the system be brought before it is opened? → *No higher than 0 psig*
+- **06 Q23** Leaks in part of an appliance make it impossible to reach the Table 1 level without pulling in air and contaminating the refrigerant. The leaking components can be isolated from the sound ones. Which approach does the regulation require? → *Take the sound parts to Table 1 and the leaking parts to 0 psig or lower*
+- **06 Q24** A technician has replaced a filter-drier, closed the system and pressure-tested it. Why should the system be evacuated before it is charged? → *To remove air and moisture that got in while it was open*
+- **06 Q25** A technician arrives at a job with only a vacuum pump and needs to open a refrigerated display case that still holds its charge. What is the correct course? → *Recover all of the charge with certified recovery equipment first*
+
+## 07-safety-cylinders-shipping.md (25 items)
+
+- **07 Q1** A relief device on a large refrigeration system opens inside a small basement mechanical room with the door closed, and much of the charge escapes. What is the most immediate danger to a technician who walks in without protection? → *Too little oxygen to breathe, because refrigerant vapor has displaced the air*
+- **07 Q2** An apprentice asks which harms from breathing a high concentration of refrigerant vapor appear in EPA's Core list of exposure risks. Which pair is on that list? → *Effects on the heart and oxygen deprivation*
+- **07 Q3** While a technician disconnects a hose from a liquid line, a burst of liquid refrigerant sprays across the back of his bare hand. Which injury is he most at risk of? → *Frostbite, because the liquid boils on the skin and pulls heat out of it*
+- **07 Q4** A service manager wants to lower the long-term exposure of technicians who spend part of every shift in a building's machinery room. Which approach matches EPA's guidance on chronic refrigerant exposure? → *Repair leaks promptly and use leak detectors or monitors to warn of rising levels*
+- **07 Q5** A homeowner says a previous contractor "topped off" the R-22 central air conditioner with a propane-and-butane blend sold as R-22a. Which statement is accurate? → *The blend can burn or explode where enough collects near an ignition source*
+- **07 Q6** When does EPA's Core topic list call for a self-contained breathing apparatus (SCBA) rather than the usual gloves and goggles? → *In extreme cases, such as entering a space where a large release has displaced the air*
+- **07 Q7** Under OSHA's general rule for personal protective equipment, who must assess the workplace for hazards and select the protective equipment workers will use? → *The employer, who also trains workers to use the equipment*
+- **07 Q8** A technician who wears prescription glasses is about to recover liquid refrigerant. What does OSHA's eye-protection rule require of the eyewear? → *Protection that includes the prescription or fits over the glasses undisturbed*
+- **07 Q9** At the start of a recovery job, a technician finds that one of her insulated gloves has split along a seam. What should she do? → *Replace the glove before handling hoses, since damaged protective equipment may not be used*
+- **07 Q10** How is a refillable recovery cylinder marked so it can be told apart from a cylinder of new refrigerant? → *A gray body with a yellow top*
+- **07 Q11** A technician runs out of recovery cylinders on a job and has an empty disposable cylinder from the new refrigerant used last week. What should he do? → *Leave it empty and get a refillable recovery cylinder for the recovered refrigerant*
+- **07 Q12** A technician is about to fill a refillable cylinder with recovered refrigerant that will later be shipped to a reclaimer. Which check does the DOT cylinder rule call for? → *That the cylinder is a DOT-specification cylinder not overdue for requalification*
+- **07 Q13** While setting up, you see that a recovery cylinder has a bulge near its base and scorch marks from a past fire. What is the right call? → *Take it out of service, since it may not be filled and shipped*
+- **07 Q14** Under 40 CFR 84.116, starting on what date must a used disposable cylinder that still holds an HFC heel, and will not be used again, be sent for heel removal before it is discarded? → *January 1, 2028*
+- **07 Q15** A certified technician wants to discard a used disposable HFC cylinder directly to a scrap metal recycler under 84.116 instead of sending it to a reclaimer. To what level must she evacuate the heel first? → *15 in Hg vacuum*
+- **07 Q16** The same technician has evacuated the heel to the required level. What must she give the scrap metal recycler with the cylinder? → *A signed statement certifying the evacuation, with her name, address and the date*
+- **07 Q17** Which of these used containers is **NOT** covered by the 84.116 heel-removal requirements for disposable cylinders? → *A small can holding 2 lb or less that qualifies for the 82.154 small-can exemption*
+- **07 Q18** A recovery cylinder would hold 50 lb of R-410A if it were filled completely with liquid at the present temperature. Applying the 80 percent guideline, what is the most R-410A it should receive? → *40 lb*
+- **07 Q19** Why must a recovery cylinder never be filled with liquid much beyond 80 percent of its capacity? → *Warming liquid expands, and a liquid-full cylinder can reach a dangerous pressure*
+- **07 Q20** A recovery cylinder is marked with an empty weight of 18 lb, and it may hold at most 40 lb of the refrigerant being recovered (net weight, not counting the cylinder). Partway through the job, the scale under the cylinder reads 46 lb. How much more refrigerant can go into the cylinder? → *12 lb*
+- **07 Q21** A technician has repaired a leak on a condensing unit and wants to pressurize it for a standing pressure test. Which gas setup is correct? → *Dry nitrogen through a pressure regulator with a relief valve on the line*
+- **07 Q22** What is the job of the relief valve in a nitrogen pressure-testing setup? → *To open if the regulator fails, so the system is not overpressurized*
+- **07 Q23** After a standing pressure test on a newly installed system that has never held refrigerant, the technician is ready to release the nitrogen alone. Which statement is correct? → *It may be released, because nitrogen is exempt from the venting prohibition*
+- **07 Q24** A full recovery cylinder of R-410A is going to a reclaimer. Which labels does EPA's Core topic list expect on it? → *A label identifying the refrigerant and the DOT hazard class label*
+- **07 Q25** A refrigerant's safety data sheet lists it in DOT hazard Division 2.2. Which label name does DOT's labeling table assign to that division? → *NON-FLAMMABLE GAS*
+
+## 08-type-i-small-appliances.md (80 items)
+
+- **08 Q1** A kitchen refrigerator was built, charged and sealed at the factory, and its nameplate lists 6 oz of HFC-134a. Under Section 608, how is it classified? → *As a small appliance, serviced under Type I*
+- **08 Q2** What is the largest refrigerant charge an appliance may hold and still meet the definition of a small appliance? → *5 lb*
+- **08 Q3** A cooling unit holds 3 lb of refrigerant. Which fact about it, on its own, keeps it from being a small appliance? → *Its line set was brazed and charged at the job site*
+- **08 Q4** Which of these units fits the Section 608 definition of a small appliance? → *A packaged terminal heat pump sealed at the factory with 2.5 lb*
+- **08 Q5** A bulldozer's cab air conditioner has an open-drive compressor and a 4 lb charge. How is this unit classified for service? → *As an MVAC-like appliance, under Type II or Section 609*
+- **08 Q6** A technician needs the full charge of a dehumidifier before deciding how much refrigerant must be recovered. Which source gives the full charge? → *The equipment manufacturer's stated charge for the unit*
+- **08 Q7** Which of these is **NOT** one of the examples the regulation lists in its definition of a small appliance? → *A rooftop packaged unit serving an office*
+- **08 Q8** A factory-sealed window air conditioner holds 7 lb of R-410A, a high-pressure refrigerant. Which certification does servicing it require? → *Type II, because the charge exceeds the small-appliance limit*
+- **08 Q9** How should you read the list of examples in the regulation's definition of a small appliance? → *As a sample; other qualifying factory-sealed units also count*
+- **08 Q10** A shop is paid to recover the refrigerant from a customer's passenger car air conditioner, which holds 1.5 lb. Which certification must the technician doing that work hold? → *Certification under Subpart B, the Section 609 program*
+- **08 Q11** A technician will repair the sealed systems of household refrigerators: attaching gauges, recovering refrigerant and recharging. What is the minimum certification needed? → *Type I*
+- **08 Q12** Which task on an operating window air conditioner is technician work that requires Section 608 certification? → *Attaching gauge hoses to read the pressures*
+- **08 Q13** A worker at an appliance recycler recovers refrigerant from refrigerators headed for the shredder. Which requirement applies to this work? → *Certified recovery equipment, but no technician certificate*
+- **08 Q14** An apprentice who has not yet passed any Section 608 test wants to recover refrigerant from a vending machine. Under what condition may the apprentice do the work? → *A certified technician closely and continually supervises the work*
+- **08 Q15** A technician passed a mail-in Type I test and later passed closed-book Type II and Type III tests. Does she now hold Universal certification? → *No, because a mail-in Type I result cannot count toward Universal*
+- **08 Q16** A certifying program offers Type I by mail. What score must a technician earn to pass that mail-in Type I test? → *84 percent*
+- **08 Q17** An office drinking water cooler holds 10 oz of HFC-134a, an HFC with a GWP of 1,430, and it keeps losing refrigerant. Do the HFC leak-repair requirements of 40 CFR 84.106 apply to it? → *No, because that rule covers appliances with 15 lb or more*
+- **08 Q18** An old chest freezer holds 8 oz of CFC-12, a class I refrigerant. What is the smallest full charge of a class I or class II refrigerant at which the 40 CFR 82.157 leak-repair rules apply to an appliance? → *50 lb*
+- **08 Q19** A household refrigerator uses isobutane (R-600a). Which statement about this refrigerant in this appliance is accurate? → *It is exempt from the venting prohibition here, but it is flammable*
+- **08 Q20** You are recovering refrigerant from a working dehumidifier with a recovery machine built in 2018. If you do not evacuate to 4 in Hg vacuum, what share of the charge must you recover? → *90 percent*
+- **08 Q21** A wine cooler's compressor has burned out. You use a recovery machine made in 2021. If you do not evacuate to 4 in Hg vacuum, what share of the charge must you recover? → *80 percent*
+- **08 Q22** A shop still uses a recovery unit manufactured in 1991. The vending machine being serviced has a working compressor. What share of the charge must be recovered if the 4 in Hg option is not used? → *80 percent*
+- **08 Q23** Instead of meeting a recovery percentage, a technician may evacuate a small appliance to what level? → *4 in Hg vacuum*
+- **08 Q24** A refrigerator's nameplate lists a 12 oz charge. The compressor runs and the recovery machine was built in 2016. What is the least you must recover to meet the percentage requirement? → *10.8 oz*
+- **08 Q25** A freezer holds 1.5 lb of refrigerant and its compressor will not start. The recovery machine was built in 2012. At 16 oz per pound, what is the least you must recover to meet the percentage requirement? → *19.2 oz*
+- **08 Q26** A technician recovers 15 oz from a water cooler with an 18 oz charge. The compressor runs, and the recovery machine was made in 2010. Did the technician meet the percentage requirement? → *No; 83.3 percent falls short of the required 90 percent*
+- **08 Q27** A technician recovers 13 oz from a freezer with a 16 oz charge. The compressor is seized, and the recovery machine was made in 2005. Did the technician meet the percentage requirement? → *Yes; 81.25 percent meets the 80 percent requirement*
+- **08 Q28** The small-appliance recovery rule mentions November 15, 1993. What does that date refer to? → *When the recovery equipment was manufactured*
+- **08 Q29** A refrigerator built in 1988 is being repaired with a recovery machine built in 2020, and its compressor runs. Which recovery level applies if the 4 in Hg option is not used? → *90 percent, because of the recovery machine's build date*
+- **08 Q30** Which recovery device may lawfully be used on a small appliance? → *One certified to the 90 and 80 percent small-appliance levels*
+- **08 Q31** A shop owns a recovery unit made in 1992. When is it treated as certified for small-appliance work? → *When it can recover 80 percent or reach a four-inch vacuum*
+- **08 Q32** What must a technician do with the recovery equipment so the required small-appliance recovery level is actually reached? → *Operate it according to its manufacturer's directions*
+- **08 Q33** A technician uses a recovery machine made in 2015. Which condition allows the technician to stop at 80 percent rather than 90 percent? → *The appliance's compressor does not run*
+- **08 Q34** Before opening a sealed household freezer to replace its filter-drier, what must the technician do first? → *Recover to the small-appliance levels with certified equipment*
+- **08 Q35** A vending machine holds 2 lb of refrigerant, its compressor runs, and the recovery machine was built in 2019. At 16 oz per pound, what is the least you must recover to meet the percentage requirement? → *28.8 oz*
+- **08 Q36** A scrap yard accepts a refrigerator along with a signed statement that its refrigerant was recovered. What must that statement include? → *The recovering person's name and address and the recovery date*
+- **08 Q37** How long must a final processor keep the signed statements and contracts it obtains for small appliances? → *3 years*
+- **08 Q38** A peddler delivers ten window air conditioners to a scrap yard, each with a sticker reading "refrigerant removed." What does EPA say about that sticker? → *It is not accepted; the yard needs a signed statement*
+- **08 Q39** A scrap recycler wants to use the contract option instead of collecting signed statements for each delivery. Which supplier is that option meant for? → *A regular commercial supplier that delivers often*
+- **08 Q40** A freezer arrives at a landfill with no refrigerant left because someone cut its refrigerant line to empty it. May the landfill accept a statement that the refrigerant "leaked out"? → *No; a deliberately cut line does not count as leaking out*
+- **08 Q41** A technician recovers from a dehumidifier with a working compressor, using a 2017 recovery machine. The calibrated gauge reaches 4 in Hg vacuum, but the recovered weight is only 85 percent of the nameplate charge. Has the recovery requirement been met? → *Yes, because reaching 4 in Hg vacuum satisfies the rule by itself*
+- **08 Q42** A technician recovers refrigerant from a window air conditioner that is going to scrap. The compressor runs, and the recovery machine was built in 2019. Which recovery level applies? → *The service level for small appliances, here 90 percent*
+- **08 Q43** A recovery device will be used only to evacuate small appliances before they are scrapped. Besides meeting the 90 and 80 percent test, how else may it be certified? → *By reaching a four-inch vacuum on a calibrated gauge*
+- **08 Q44** Which description fits system-dependent ("passive") recovery equipment? → *It needs components inside the appliance to remove the refrigerant*
+- **08 Q45** A technician who carries a passive recovery device for refrigerators is asked to recover a 25 lb charge from a packaged unit that has no pump-out unit. May the passive device be used? → *No, since 25 lb is over the 15 lb passive limit*
+- **08 Q46** You are using a passive recovery device on an under-counter ice maker whose compressor still runs. What should you do with the compressor? → *Run it during the recovery*
+- **08 Q47** Why should you install access valves on both the high side and the low side when recovering from a small appliance whose compressor will not run? → *Refrigerant is trapped on both sides of the metering device*
+- **08 Q48** During passive recovery from a refrigerator with a dead compressor, what helps release refrigerant held in the compressor's oil? → *Warming the compressor and striking its shell sharply*
+- **08 Q49** For a small appliance with an inoperative compressor, EPA's topics describe using a vacuum pump together with what kind of container? → *A non-pressurized recovery container*
+- **08 Q50** A technician has only a self-contained recovery machine, and the small appliance's compressor is dead. Can the technician still recover the refrigerant? → *Yes; the machine does not depend on the appliance's compressor*
+- **08 Q51** Under Appendix C, recovery devices for small appliances are tested under which compressor conditions? → *Working and nonworking compressors, high-side and low-side*
+- **08 Q52** A technician wants to use a system-dependent device on a vending machine holding 2.5 lb of refrigerant, and the compressor runs. Is that allowed? → *Yes; the charge is well under the limit for system-dependent equipment*
+- **08 Q53** A technician recovers from a dead-compressor refrigerator through a single access valve on the low side only. What is the likely result? → *High-side refrigerant stays behind and the level may be missed*
+- **08 Q54** Which recovery equipment used on small appliances must be certified under 40 CFR 82.158(e)? → *Every type used on small appliances, passive or self-contained*
+- **08 Q55** What must every small appliance sold (other than one charged only with an exempt refrigerant) be equipped with? → *A process stub for removing refrigerant at service and disposal*
+- **08 Q56** A sealed-system repair on a refrigerator is finished, and a solderless piercing-type access fitting is still clamped on the line. What should the technician do? → *Remove it, since such fittings tend to leak over time*
+- **08 Q57** A technician connects hoses to a water cooler only to read the pressures. Under the definitions, what is that act? → *Technician work, but not opening the appliance*
+- **08 Q58** A small amount of refrigerant escapes when a technician disconnects a hose after recovering with certified equipment and following the required practices. How is that release treated? → *As a de minimis release, not a venting violation*
+- **08 Q59** After recovering a freezer's charge into a recovery bag, a technician empties the bag outdoors behind the shop. How does the rule treat this? → *As a breach of the venting prohibition*
+- **08 Q60** Which fitting lets a technician reach the refrigerant in a sealed small appliance without cutting a refrigerant line? → *A piercing access valve clamped onto the tubing*
+- **08 Q61** Why does a technician usually have to install an access valve before recovering from a household refrigerator? → *It ships sealed, with a process stub but no service valves*
+- **08 Q62** A refrigerator has been off overnight in a 75 °F shop. To identify the refrigerant inside, what should the standing pressure be compared with? → *The P-T chart pressure for each candidate refrigerant at 75 °F*
+- **08 Q63** A water cooler has sat unplugged at a steady room temperature. Its standing pressure is clearly higher than the chart value for the nameplate refrigerant at that temperature. What is the most likely cause? → *Air or another noncondensable gas in the system*
+- **08 Q64** For a standing pressure reading to match the P-T chart, which conditions must hold? → *Unit off, temperature uniform, some liquid still inside*
+- **08 Q65** A small appliance's standing pressure reads 28 psig, and the P-T table you are using lists absolute pressures. What is the reading in psia? → *42.7 psia*
+- **08 Q66** A freezer has sat off at room temperature, and its standing pressure is far below the chart value for its nameplate refrigerant at that temperature. What does this most likely mean? → *Little or no liquid is left, so much of the charge escaped*
+- **08 Q67** A freezer was once topped off with a second refrigerant that differs from the one on its nameplate. Why will a standing-pressure check no longer identify what is inside? → *A mixed charge will not reliably match any one refrigerant's chart value*
+- **08 Q68** A dehumidifier's nameplate is unreadable. With the unit off and equalized at 70 °F, its standing pressure sits right on the chart value for R-410A at that temperature. What is the most reasonable conclusion? → *It most likely holds R-410A with no significant noncondensables*
+- **08 Q69** Which refrigerant do EPA's Type I topics name as the likely substitute for CFC-12 in small appliances? → *HFC-134a*
+- **08 Q70** How does EPA's SNAP list treat HFC-134a in new household refrigerators and freezers? → *Unacceptable in new units starting January 1, 2021*
+- **08 Q71** Many new household refrigerators use isobutane (R-600a) or propane (R-290). Which ASHRAE safety class does EPA's SNAP list show for both? → *A3*
+- **08 Q72** Why does HFC-134a have an ozone depletion potential of zero? → *Its molecule contains no chlorine*
+- **08 Q73** What is one environmental reason makers of household refrigerators moved from HFC-134a to isobutane? → *Isobutane's GWP is 3, versus 1,430 for HFC-134a*
+- **08 Q74** What can happen to refrigerant that is exposed to an open flame or a glowing heating element? → *It can break down into toxic products*
+- **08 Q75** A technician must braze a new filter-drier into a household freezer. What must happen before the torch touches the line? → *The refrigerant is recovered from the freezer*
+- **08 Q76** Where should a technician look up the hazardous decomposition products of the refrigerant in a particular appliance? → *In that refrigerant's safety data sheet*
+- **08 Q77** During passive recovery, a technician wants to warm a dead compressor to free refrigerant from its oil. Why should a torch not be used? → *Its flame can decompose escaping refrigerant*
+- **08 Q78** You are recovering R-290 (propane) from a stand-alone retail freezer. Which hazard should drive your precautions? → *Flammability, so keep ignition sources away*
+- **08 Q79** A large refrigerant release fills a small, closed utility closet where a technician is working. What is the most immediate danger to the technician? → *Refrigerant vapor pushing out breathable air*
+- **08 Q80** A technician will connect hoses where liquid refrigerant could spray. Under OSHA's rules, what must the employer ensure the technician uses? → *Eye or face protection such as goggles*
+
+## 09-type-ii-leaks-repair.md (70 items)
+
+- **09 Q1** A technician is checking a rooftop unit that the owner says "isn't keeping up." Which reading most strongly suggests the unit has lost part of its refrigerant charge? → *Superheat at the evaporator outlet running well above normal*
+- **09 Q2** While tracing a leak on a hermetic condensing unit, a technician finds a damp, dirty film around one flare nut. Why does that film point to the leak? → *Oil travels with refrigerant and stays behind where it escapes*
+- **09 Q3** Why does a system that has leaked part of its charge usually show high superheat? → *The reduced liquid supply boils away early in the coil, and the vapor keeps warming*
+- **09 Q4** A technician reads 118 psig on the high side of a system and wants to compare it with a P-T table printed in psia. What absolute pressure should be looked up? → *132.7 psia*
+- **09 Q5** A technician finds an idle system with a missing nameplate. It has been off long enough to settle at a steady 75 °F. How can the technician identify the refrigerant before working on it? → *Compare the standing pressure with each candidate's P-T value at 75 °F*
+- **09 Q6** After a low-side leak is repaired, a system sits idle at a steady temperature. Its standing pressure is clearly higher than the P-T chart value for its refrigerant at that temperature. What is the most likely cause? → *Air or other noncondensables entered through the leak*
+- **09 Q7** A P-T table printed in psia shows 85.6 psia for a refrigerant at the temperature a technician has measured. What should the technician's gauge read if the system holds only that refrigerant? → *70.9 psig*
+- **09 Q8** EPA's Type II test topics name two clues that a high-pressure system is leaking. Which pair is it? → *Too much superheat, plus oil traces on hermetic units*
+- **09 Q9** A technician has just brazed a new section into the liquid line of an empty condensing unit. What should happen before the system is charged? → *Pressurize the system with nitrogen and leak-test the repair*
+- **09 Q10** A technician wants to use an electronic leak detector, which cannot sense plain nitrogen. Under EPA's ranking of leak-test gases, what is the next choice after nitrogen alone? → *Nitrogen carrying a trace amount of R-22*
+- **09 Q11** Why must oxygen never be used to pressurize a refrigeration system for a leak test? → *Pressurized oxygen meeting the compressor oil may burn or explode*
+- **09 Q12** A technician connects a nitrogen cylinder to a split system for a pressure test. Why must the nitrogen go through a pressure regulator and be protected by a relief valve? → *The cylinder's pressure is far above what the system is designed for*
+- **09 Q13** According to EPA's Type II test topics, at what point should a high-pressure system be leak-tested? → *Before the system is charged or recharged with refrigerant*
+- **09 Q14** A technician recovered the refrigerant from a system, then pressure-tested it with plain nitrogen and found no leaks. May the nitrogen be released to the air? → *Yes, nitrogen is exempt from the venting prohibition*
+- **09 Q15** A 300 lb R-22 office chiller has gone over its leak rate. Under 40 CFR 82.157, who must carry out the leak inspection that locates the leaks? → *A certified technician, using methods the technician judges suitable*
+- **09 Q16** During a required leak inspection, which check, on its own, satisfies the regulation's description of a leak inspection? → *Running an ultrasonic tester along every accessible joint*
+- **09 Q17** A technician is doing the annual inspection of a 320 lb R-22 comfort cooling system under 40 CFR 82.157. One coil is mounted 4 meters above the roof deck and could be reached only from a lift. Must that coil be inspected? → *No, because it would mean raising a person more than two meters*
+- **09 Q18** During a required leak inspection of a 700 lb R-22 process chiller, which component is excused from inspection? → *A valve that site personnel have judged unsafe to inspect*
+- **09 Q19** A technician finishes a required leak inspection on a supermarket's 450 lb R-22 system. Under 40 CFR 82.157, what documentation goes to the owner? → *The date, methods, leak locations and a certification of what was inspected*
+- **09 Q20** A technician pressurizes a repaired system with nitrogen, isolates it, and returns six hours later. The temperature has not changed, but the pressure has dropped. What does that tell the technician? → *A leak exists, but its location still has to be found*
+- **09 Q21** An office building's comfort cooling chiller holds a full charge of 300 lb of R-22, an HCFC. Which rule and trigger rate apply to it? → *40 CFR 82.157, at the 10 percent rate*
+- **09 Q22** A split-system heat pump serving a single-family home holds 18 lb of R-410A, an HFC blend. In 2026, which leak-repair rule sets a trigger rate for it? → *Neither rule sets a rate for this heat pump*
+- **09 Q23** A 200 lb R-134a chiller cools an office building. In what year did the leak-repair requirements of 40 CFR 84.106 begin to apply to it? → *2026*
+- **09 Q24** Under 40 CFR 84.106, an appliance that holds a substitute refrigerant (not an HFC and not ozone-depleting) is covered by the leak-repair rule only if the substitute's GWP is above what value? → *53*
+- **09 Q25** A small grocery's refrigeration system has two independent circuits, each holding 35 lb of R-22. How does 40 CFR 82.157 treat them? → *As two appliances, each below the rule's 50 lb threshold*
+- **09 Q26** A chemical plant's process cooling appliance holds 60 lb of R-12 (CFC-12). Which rule and trigger rate apply? → *40 CFR 82.157, at the 30 percent rate*
+- **09 Q27** Unless a provision says otherwise, on whom do the requirements of 40 CFR 82.157 fall? → *The owner or operator of the appliance*
+- **09 Q28** A cold storage warehouse system holds 900 lb of a substitute refrigerant that contains no HFC and no ozone-depleting substance; its GWP is 1. Which leak-repair requirements apply? → *Neither rule's leak-repair requirements*
+- **09 Q29** A supermarket's display-case rack holds 150 lb of R-22. What trigger rate applies under 40 CFR 82.157? → *20 percent*
+- **09 Q30** An ice rink's refrigeration system holds 400 lb of R-22. What trigger rate applies under 40 CFR 82.157? → *30 percent*
+- **09 Q31** An office tower's chiller holds 500 lb of R-134a, an HFC. In 2026, which rule and trigger rate apply? → *40 CFR 84.106, at the 10 percent rate*
+- **09 Q32** At a food plant, one 800 lb R-22 appliance spends 60 percent of its operating capacity chilling a production process and 40 percent cooling the plant's offices. How is it classified for leak repair? → *As industrial process refrigeration, at the 30 percent rate*
+- **09 Q33** Which of these appliances belongs in the commercial refrigeration category? → *A warehouse system that keeps produce and dairy cold*
+- **09 Q34** A hospital's packaged rooftop units cool its patient wings, and each holds 60 lb of R-22. What trigger rate applies to each unit under 40 CFR 82.157? → *10 percent, because they are comfort cooling appliances*
+- **09 Q35** In 2026, which of these appliances is subject to a leak-repair trigger rate? → *A restaurant walk-in freezer holding 18 lb of R-404A, an HFC blend*
+- **09 Q36** As 40 CFR 84.106 is currently written, which trigger rate does it list for refrigerated transport appliances? → *10 percent*
+- **09 Q37** An office chiller that falls under 40 CFR 82.157 has a full charge of 500 lb of R-22. A technician adds 40 lb to restore the full charge; refrigerant was last added 146 days earlier. Using the annualizing method, what is the leak rate? → *20 percent*
+- **09 Q38** A supermarket rack holds a full charge of 400 lb of R-404A, an HFC blend, and the owner uses the rolling average method. The owner added 40 lb in October 2025 and 60 lb in March 2026. The March addition is the first calculation under 40 CFR 84.106. What leak rate results? → *15 percent*
+- **09 Q39** A cold storage system holds 200 lb of R-134a. Refrigerant was last added in August 2025, and in February 2026 the owner makes the first annualizing calculation under 40 CFR 84.106. What figure goes in for the days since the last addition? → *365 days, as the rule directs for that first calculation*
+- **09 Q40** The owner of a 300 lb R-22 chiller that falls under 40 CFR 82.157 does **NOT** have to calculate a leak rate after a refrigerant addition in which case? → *The addition is made right after the chiller was retrofitted*
+- **09 Q41** A facility has three appliances that fall under 40 CFR 82.157. May the owner use the annualizing method on one and the rolling average method on the other two? → *No, the facility uses one method for all of its covered appliances*
+- **09 Q42** When an owner calculates an annual leak rate under 40 CFR 82.157, purged refrigerant may be left out of the calculation if it is handled in which way? → *Destroyed at a verifiable efficiency of 98 percent or better*
+- **09 Q43** A comfort cooling chiller that falls under 40 CFR 82.157 holds a full charge of 250 lb of R-22. Within the past 365 days the owner added 20 lb in February; a follow-up verification test in April showed every identified leak repaired; then 15 lb went in during September and 12 lb in November. Using the rolling average method at the November addition, what is the leak rate? → *10.8 percent*
+- **09 Q44** A supermarket's 350 lb R-22 rack is found leaking at 28 percent when refrigerant is added on a Monday. No industrial process shutdown is involved. Under 40 CFR 82.157, how long does the owner have to identify and repair the leaks? → *30 days*
+- **09 Q45** A pharmaceutical plant's 900 lb R-134a process chiller exceeds its leak rate in 2026, and repairing it requires shutting down the production process. How long does 40 CFR 84.106 allow for the repair? → *120 days*
+- **09 Q46** To replace a leaking coil on a 220 lb R-22 comfort cooling system, a technician evacuated part of the system. Under 40 CFR 82.157, when is the initial verification test done? → *Before any refrigerant goes back into the appliance*
+- **09 Q47** A technician completed a successful initial verification test on a repaired 260 lb R-22 cold storage system that did not need to be evacuated. Under 40 CFR 82.157, within how many days must the follow-up verification test be done? → *10 days*
+- **09 Q48** Leaks on a 180 lb R-22 restaurant refrigeration system were repaired under 40 CFR 82.157. When are those leaks presumed to be repaired? → *When no refrigerant is added for 12 months, or required inspections find no leaks*
+- **09 Q49** A 400 lb R-134a office chiller is over its leak rate in 2026. Before the repair deadline, the owner has the leaking section evacuated to atmospheric pressure and shuts the chiller down until next year's budget. What happens to the repair deadline? → *It pauses, and starts again the day refrigerant is added back*
+- **09 Q50** The owner of a 500 lb R-22 cold storage system asks what the repairs must achieve under 40 CFR 82.157. What is the standard? → *Get the leak rate under the applicable rate, as the next calculation will confirm*
+- **09 Q51** A grocery's rack holding 250 lb of R-404A, an HFC blend, is over its leak rate in 2026. The owner wants an uncertified maintenance worker to make the repairs. What does 40 CFR 84.106 say? → *The repairs have to be done by a certified technician*
+- **09 Q52** A 600 lb R-22 supermarket rack is over its rate, and a needed compressor part cannot be delivered within 30 days. No industrial process shutdown is involved. Under a parts-availability extension in 40 CFR 82.157, what is the latest the repair may run from the date the appliance exceeded its rate? → *180 days*
+- **09 Q53** Which situation lets the owner of a 300 lb R-22 cold storage system take longer than 30 days on the leak repairs under 40 CFR 82.157? → *Replacement components cannot be obtained within the 30 days*
+- **09 Q54** A 600 lb R-22 supermarket system is over its rate. A compressor valve is on backorder, but the technician has also found two leaking flare fittings that can be fixed today and that account for much of the loss. Under 40 CFR 82.157, what happens to those flare leaks? → *They are repaired and verified within the original 30-day period*
+- **09 Q55** The owner of a 700 lb R-22 process chiller needs more time to repair leaks and qualifies for an extension under 40 CFR 82.157. When is the request sent, and when is it approved? No industrial process shutdown is involved. → *Within 30 days of the exceedance, and it is approved unless EPA says otherwise*
+- **09 Q56** A 500 lb R-22 chiller serves a facility where shutting the chiller down would directly lead to radiological contamination. How does 40 CFR 82.157 treat its repair deadline? → *Extra time is allowed, as much as safe repair work at the site requires*
+- **09 Q57** A grocery rack holding 300 lb of R-404A, an HFC blend, and covered by 40 CFR 84.106 is still leaking above its rate after the required repairs and both verification tests. What must the owner do next? → *Write a retrofit or retirement plan inside 30 days*
+- **09 Q58** The owner of a 400 lb R-22 comfort cooling chiller that falls under 40 CFR 82.157 signs a retirement plan. Unless more time is granted, how long does the owner have to finish the work under the plan, counted from the plan's date? → *12 months*
+- **09 Q59** Where must a signed retrofit or retirement plan for a 350 lb R-22 appliance be kept under 40 CFR 82.157? → *At the appliance's site, on paper or electronically, available to EPA*
+- **09 Q60** After writing a retrofit plan for a 600 lb R-22 cold storage system, the owner finds the leak rate is now below the trigger. Under 40 CFR 82.157, within how many days of the plan's date must the owner establish this to ask EPA for relief from the plan? → *180 days*
+- **09 Q61** Which owner may ask EPA for more than one year to complete a retrofit or retirement under 40 CFR 82.157? → *A process plant whose custom-built replacement has a quoted delivery over 30 weeks*
+- **09 Q62** A cold storage warehouse system holds 650 lb of R-22 and exceeded its leak rate under 40 CFR 82.157. After the repairs, how often must it be leak-inspected? → *Every three months, until four quarters in a row stay under the rate*
+- **09 Q63** A supermarket rack holding 120 lb of R-404A, an HFC blend, exceeded its leak rate in 2026 and was repaired under 40 CFR 84.106. How often must it be leak-inspected afterward? → *Once a year after the follow-up test, until a year stays under the rate*
+- **09 Q64** The owner of a 900 lb R-22 cold storage system has an automatic leak detection system that monitors the whole appliance and is calibrated every year. How does that affect the scheduled leak inspections under 40 CFR 82.157? → *The monitored parts no longer need the quarterly or annual inspection visits*
+- **09 Q65** R-404A and R-134a are HFC refrigerants; R-22 is an HCFC. Which appliance must have an automatic leak detection system under 40 CFR 84.108? → *A cold storage warehouse system installed in 2026 with 1,800 lb of R-404A*
+- **09 Q66** A supermarket rack that falls under 40 CFR 82.157 has a full charge of 200 lb of R-22. During calendar year 2026 the owner added 260 lb to it. What leak percentage did the rack lose, and what does the rule require? → *130 percent; the owner reports to EPA by March 1, 2027*
+- **09 Q67** The owner of a 400 lb R-22 process chiller determined its full charge under 40 CFR 82.157. How long is that full-charge record kept? → *Until the appliance has been retired for three years*
+- **09 Q68** A contractor's technician performs the follow-up verification test on a repaired 300 lb R-22 cold storage system. Under 40 CFR 82.157, what must the technician give the owner? → *Documentation of the dates, the leaks tested, the test types and the results*
+- **09 Q69** An outside contractor adds refrigerant to a 250 lb R-22 office chiller that falls under 40 CFR 82.157 and gives the owner a service record. Which entry is the owner's to record rather than one the contractor must supply? → *The leak rate and how it was calculated*
+- **09 Q70** A cold storage warehouse has had a 250 lb R-134a system in service since 2019. Under 40 CFR 84.106, the owner had to determine and record its full charge by January 1 of which year? → *2026*
+
+## 10-type-ii-recovery-safety.md (70 items)
+
+- **10 Q1** You are about to recover the charge from an R-410A rooftop unit. Why does pulling liquid at the start shorten the job? → *A pound of liquid moves through the hose much faster than a pound of vapor*
+- **10 Q2** A walk-in cooler's condensing unit has a receiver. You want the fastest start to recovery. Where do you connect the recovery machine first? → *The liquid-line service port downstream of the receiver*
+- **10 Q3** Why does chilling the recovery cylinder make recovery go faster? → *It lowers the cylinder's pressure, widening the pressure difference*
+- **10 Q4** Which method do EPA's Type II topics name as a way to speed recovery? → *Heating the appliance or vessel that is being emptied*
+- **10 Q5** On a cold winter morning, recovery from an outdoor R-22 condensing unit is crawling. What is the most likely reason? → *The cold unit has low pressure, so little force drives refrigerant out*
+- **10 Q6** Which hose setup will move refrigerant to the recovery machine fastest? → *Short hoses with a large inside diameter and the valve cores removed*
+- **10 Q7** You finish recovering R-22 and your next job, with the same recovery machine, is an R-410A system. What should you do first? → *Follow the maker's clearing procedure and change the filter if instructed*
+- **10 Q8** The recovery-equipment test standards use the term "trapped refrigerant." What does it mean? → *Refrigerant left inside the recovery equipment after a job, before it is cleared*
+- **10 Q9** Which feature that every certified recovery machine must have keeps refrigerant loss low each time a hose is coupled or uncoupled? → *Low-loss fittings on each of its hoses*
+- **10 Q10** A recovery machine is rated for several refrigerants. Who must supply the method for clearing it between refrigerants? → *The equipment maker, with instructions supplied for the machine*
+- **10 Q11** Why should each recovery cylinder hold one refrigerant only? → *A mixture cannot meet either refrigerant's purity standard without separation*
+- **10 Q12** You reach the required vacuum on an R-22 system, isolate it from the machine and wait. Over a few minutes the gauge climbs from 10 in Hg toward 4 in Hg. What does this tell you? → *Refrigerant is still boiling out of liquid or oil, so recovery must resume*
+- **10 Q13** You have drawn the liquid out of a split system through its liquid-line port. What is the best way to finish recovering the charge? → *Switch to vapor recovery and draw from both the high and low sides*
+- **10 Q14** Under 82.156, what must you do immediately before you cut into an appliance you have just evacuated? → *Verify on a gauge that the required evacuation level has been reached*
+- **10 Q15** Your recovery machine has just finished an R-404A job, and the next one is R-134a. Which step reduces both contamination and emissions? → *Clearing the leftover into the cylinder of the refrigerant just recovered*
+- **10 Q16** Which of these will speed up recovery from a split system? → *Setting the recovery cylinder in a container of ice water*
+- **10 Q17** You are pulling liquid R-410A into a recovery cylinder that sits on a scale. The cylinder would hold 45 lb of this refrigerant if it were completely full of liquid. What is the most it should hold? → *36 lb*
+- **10 Q18** You use one manifold and hose set on both R-22 and R-410A jobs. Which practice best reduces cross-contamination? → *Using a dedicated hose set for each refrigerant, or clearing it first*
+- **10 Q19** An R-134a chiller holds 300 lb. You will replace its compressor using a recovery machine built in 2012. To what level must you evacuate it before opening? → *15 in Hg*
+- **10 Q20** Which refrigerant puts an appliance in the Type II class whose Table 1 level is 0 in Hg no matter how large the charge or how old the recovery machine? → *R-23*
+- **10 Q21** An R-22 chiller holds 220 lb. The only recovery machine on the truck was manufactured in 1991. What level must you reach before opening the chiller for a major repair? → *4 in Hg*
+- **10 Q22** An air-cooled R-407C chiller has a full charge of 260 lb. You will replace its evaporator using a recovery machine made in 2020. What evacuation level applies? → *10 in Hg*
+- **10 Q23** A rooftop unit holds 40 lb of R-410A. You will change its condenser coil with a recovery machine bought last year. What level does Table 1 require? → *Atmospheric pressure (no vacuum)*
+- **10 Q24** A 30-lb R-134a walk-in cooler needs a new evaporator. You have two recovery machines: one made in 1990 and one made in 2018. Which statement is correct? → *The 2018 machine must reach 10 in Hg, while the 1990 machine must reach 4 in Hg*
+- **10 Q25** A 12-lb R-22 packaged unit is being removed and sent for scrap. What does the regulation require before it goes? → *Evacuating it to the Table 1 level with certified equipment*
+- **10 Q26** You have evacuated an isolated section of an R-22 system to its Table 1 level. What must you do before cutting into that section? → *Confirm that the required level has actually been reached*
+- **10 Q27** A supermarket rack holds 600 lb of R-22, and one evaporator needs replacing. Instead of evacuating the whole system, what does 82.156(a) allow? → *Holding the charge in a system receiver and evacuating the isolated section*
+- **10 Q28** Which of these jobs is a major repair under 82.152? → *Replacing the condenser coil*
+- **10 Q29** No major component is coming out. Which opening, left uncovered, makes the repair major anyway? → *5 square inches of flow area for 20 minutes*
+- **10 Q30** Which of these repairs counts as major? → *Removing an auxiliary heat-exchange coil*
+- **10 Q31** A 350-lb R-22 chiller needs a repair that is not major, and it will be returned to service without being evacuated to the atmosphere afterward. What is the highest pressure at which you may open it? → *0 psig*
+- **10 Q32** You need to drain the oil from the compressor on a 300-lb R-22 chiller. What does 82.156 require? → *Reaching 5 psig or less, or draining the oil to a receiver held there*
+- **10 Q33** Why does the rule lower the pressure before compressor oil is removed? → *Oil can carry a large amount of dissolved refrigerant*
+- **10 Q34** A 280-lb R-410A system has a leak that keeps your recovery machine from reaching 10 in Hg. What does the regulation require? → *Isolate leaking parts, take tight parts to Table 1, leaking parts as low as practical*
+- **10 Q35** When a leaking component cannot reach its Table 1 level, what is the highest pressure it may be at when you open it? → *No higher than 0 psig*
+- **10 Q36** A 220-lb R-22 system has a leaking condenser. You isolate the condenser and turn to the tight, non-leaking section, using a machine made in 2016. What level must that section reach? → *10 in Hg*
+- **10 Q37** You must recover the charge from a 24-lb R-410A split system whose compressor runs. Which equipment may you use? → *A certified self-contained recovery machine*
+- **10 Q38** When may system-dependent recovery equipment be used on an appliance holding more than 15 lb? → *When it is a pump-out unit permanently attached to that appliance*
+- **10 Q39** A hospital's own maintenance staff service only the hospital's chillers, and each chiller has a pump-out unit. What does 82.156(f) allow them? → *To work on those chillers without certified self-contained equipment*
+- **10 Q40** The 15-lb limit on system-dependent recovery equipment is measured against which quantity? → *The appliance's full charge, set by one of the methods in 82.152*
+- **10 Q41** Which of these activities counts as "opening an appliance" under 82.152? → *Unbrazing a liquid line to replace a filter-drier*
+- **10 Q42** A rack has two independent R-22 circuits, each with a full charge of 150 lb. You will replace the compressor on one circuit with a machine made in 2017. What level applies to that circuit? → *0 in Hg, because each circuit is its own appliance under 200 lb*
+- **10 Q43** You arrive at an unfamiliar rooftop unit and need to know which refrigerant it uses. Where do you look first? → *The equipment nameplate and any retrofit tag on the unit*
+- **10 Q44** The nameplate says R-410A, but you want to confirm the refrigerant before recovery. Which check uses pressure and temperature correctly? → *Let the idle unit settle, then compare its standing pressure with the chart*
+- **10 Q45** Your P-T chart lists 132.7 psia for the refrigerant at the temperature you measured. What should your gauge read if the system matches the chart? → *118 psig*
+- **10 Q46** A chart printed in psia lists 190 psia for a refrigerant at the system's temperature. What gauge reading matches that value? → *175.3 psig*
+- **10 Q47** An idle system has settled to a known temperature. Your psia chart lists 155 psia for its refrigerant at that temperature, and your gauge reads 155 psig. What does this tell you? → *It reads 14.7 psi above the chart and points to noncondensables or another refrigerant*
+- **10 Q48** A settled system reads 125.3 psig. Your chart, printed in psia, lists 140 psia for the expected refrigerant at the measured temperature. What do you conclude? → *The reading agrees with the chart for the expected refrigerant*
+- **10 Q49** A walk-in cooler's nameplate lists R-134a. Which pressure class does that put it in? → *Medium-pressure*
+- **10 Q50** Which of these refrigerants is a high-pressure refrigerant under 82.152? → *R-407C*
+- **10 Q51** In a running high-pressure system, what does the receiver normally hold? → *Mostly liquid refrigerant that has left the condenser*
+- **10 Q52** What is the job of the accumulator in a high-pressure system? → *To catch liquid leaving the evaporator before it reaches the compressor*
+- **10 Q53** What is in the discharge line between the compressor and the condenser? → *Hot vapor at high pressure*
+- **10 Q54** Which statement best describes the refrigerant inside a working evaporator? → *It is liquid boiling into vapor as it absorbs heat*
+- **10 Q55** A homeowner asks you to top off an R-22 central air system with a propane-based "R-22a" product. What is the right response? → *Refuse: flammable Class 3 refrigerants are unacceptable as retrofits here*
+- **10 Q56** Why is propane a hazard in an air conditioner built for R-22? → *It is flammable, and the system was not built for a flammable gas*
+- **10 Q57** An owner wants to convert an existing R-22 system to a different refrigerant. When is the retrofit allowed? → *When EPA has found the substitute acceptable for that type of use*
+- **10 Q58** You are planning an approved retrofit on a commercial system. Where should you get the procedure? → *From the makers of the equipment and its components*
+- **10 Q59** While you evacuate an R-410A rooftop unit after a compressor swap, the building engineer suggests "bumping" the new compressor to check rotation. What do you do? → *Keep it off, because a hermetic compressor should not be energized under vacuum*
+- **10 Q60** Why is energizing a hermetic compressor under a deep vacuum risky? → *With little gas around the windings, the insulation can fail and short*
+- **10 Q61** After a repair you pulled a deep vacuum on a split system. When is it appropriate to start its hermetic compressor? → *After the vacuum is broken and the system is charged to a positive pressure*
+- **10 Q62** Which device do EPA's Type II safety topics list as an equipment-room requirement, whatever the refrigerant? → *An oxygen-deprivation sensor*
+- **10 Q63** Why is a large refrigerant leak in a closed equipment room dangerous to a person who walks in? → *The vapor can push air out of the room and starve a person of oxygen*
+- **10 Q64** Which standard sets the equipment-room safety requirements EPA's Type II topics refer to? → *ASHRAE Standard 15*
+- **10 Q65** You arrive for a service call and the equipment-room oxygen alarm is sounding. What should you do? → *Stay out, ventilate from outside, and wait for responders with SCBA*
+- **10 Q66** After replacing a condenser coil, you want to pressurize the system to check it for leaks. What should you use? → *Dry nitrogen from a cylinder*
+- **10 Q67** Why must oxygen never be used to pressurize a refrigeration system? → *Under pressure it can react violently with the compressor oil and explode*
+- **10 Q68** A full test-gas cylinder holds far more pressure than the system you are about to leak-test can take. What do EPA's Core safety topics call for between that cylinder and the system? → *A pressure regulator and a relief valve*
+- **10 Q69** Why should a recovery cylinder not be filled past 80 percent? → *Liquid expands as it warms, and a full cylinder can over-pressurize*
+- **10 Q70** Midway through recovering a rooftop unit, your last recovery cylinder is nearly full. On the truck is an empty disposable cylinder that once held the same refrigerant. What should you do? → *Leave the disposable cylinder alone and get another recovery cylinder*
+
+## 11-type-iii-low-pressure.md (80 items)
+
+- **11 Q1** Under 40 CFR 82.152, what places an appliance in the low-pressure class? → *Its refrigerant's saturated liquid is under 45 psia at 104 °F*
+- **11 Q2** Which refrigerant does 40 CFR 82.152 name as an example for a low-pressure appliance? → *R-123*
+- **11 Q3** A chiller manufacturer's data sheet lists a refrigerant's saturated-liquid pressure at 104 °F as 22 psig. At sea level, what absolute pressure is that, the unit the 82.152 pressure classes use? → *36.7 psia*
+- **11 Q4** A building owner hires a contractor to replace a leaking gasket on an R-123 centrifugal chiller. What is the minimum certification the technician doing the work must hold? → *Type III, which a Universal card also covers*
+- **11 Q5** Why is the evaporator of a running R-123 chiller normally below atmospheric pressure? → *Its refrigerant boils near room temperature, so a colder evaporator is below atmospheric*
+- **11 Q6** A small leak develops in a flange on the evaporator of a running low-pressure chiller. What happens at the leak? → *Air and moisture are drawn into the system*
+- **11 Q7** Two chillers in the same plant, one charged with R-11 and one with R-123, show the same evaporator gauge reading. What can the technician conclude about their evaporator temperatures? → *Each must be read from its own refrigerant's P-T chart*
+- **11 Q8** What is the purpose of the purge unit on a low-pressure chiller? → *It removes air and other noncondensables that leak in and returns the refrigerant*
+- **11 Q9** The plant log shows that the purge unit on an R-123 chiller now runs several times longer each day than it did last season. What is the most likely cause? → *Air is leaking into the low-pressure side of the chiller*
+- **11 Q10** The owner of a comfort-cooling chiller holding 900 lb of R-123, an HCFC, pipes the purge exhaust to a destruction device verified at 99 percent destruction efficiency. How is the refrigerant destroyed this way handled in the annual leak-rate calculation under 40 CFR 82.157? → *It may be left out of the leak rate*
+- **11 Q11** How does EPA's venting-prohibition page treat refrigerant that a working purge unit releases during the chiller's normal operation? → *As a normal-operation emission, one of the releases the page permits*
+- **11 Q12** A technician needs to raise the pressure inside a low-pressure chiller to leak-test it. Which method do EPA's Type III topics rank first? → *Warming the system with controlled hot water or its built-in pressurization device*
+- **11 Q13** Why must a low-pressure chiller sitting at or below atmospheric pressure be pressurized before a technician hunts for leaks with an electronic detector? → *Below atmospheric pressure, air flows in at a leak and no refrigerant escapes to be sensed*
+- **11 Q14** Why is heat preferred over nitrogen for raising the pressure in a low-pressure chiller? → *Nitrogen must be purged out later, and some refrigerant leaves with it*
+- **11 Q15** Heat cannot bring a low-pressure chiller high enough for a leak test, so the technician will use nitrogen. What must be fitted on the nitrogen supply? → *A pressure regulator, with a relief valve protecting the system*
+- **11 Q16** A technician is planning a nitrogen leak test on a low-pressure centrifugal chiller. Where should the maximum test pressure come from? → *The chiller manufacturer's limit, kept below the rupture disc's rating*
+- **11 Q17** What is the main risk of over-pressurizing a low-pressure chiller during a leak test? → *Bursting the rupture disc and releasing the charge*
+- **11 Q18** During a leak inspection of a low-pressure chiller, which method can show where a leak is, rather than only that refrigerant is being lost? → *A leak detector used and maintained per its maker's guidelines*
+- **11 Q19** A standing vacuum test shows a chiller's pressure creeping up over several hours. Under the 82.152 definition of a leak inspection, what has to go with this test? → *A method that pinpoints the leak, such as a bubble or ultrasonic test*
+- **11 Q20** A 600-lb R-11 chiller has gone over its leak rate, and 40 CFR 82.157 requires a leak inspection. Who decides which inspection method is used? → *The certified technician doing the inspection*
+- **11 Q21** A technician is using controlled hot water to raise the pressure of a low-pressure chiller for a leak test. Why does the water temperature need to be controlled rather than run as hot as possible? → *Too much heat can raise the pressure past the safe test limit*
+- **11 Q22** After a repair, a low-pressure chiller's shell is empty of refrigerant and needs a pressure test before evacuation. Which gas is acceptable? → *Dry nitrogen through a regulator, with a relief valve*
+- **11 Q23** An office building's centrifugal chiller holds 550 lb of R-123, an HCFC. Which leak-repair rule and trigger rate apply? → *40 CFR 82.157 at 10 percent*
+- **11 Q24** A hospital's low-pressure chiller holds 400 lb of an HFC refrigerant. As of 2026, which rule sets its leak-repair requirements? → *40 CFR 84.106, which covers HFC appliances of 15 lb or more from January 1, 2026*
+- **11 Q25** A comfort-cooling chiller holds a full charge of 650 lb of R-123, an HCFC. The facility uses the rolling-average method: pounds added over the past 365 days, divided by the full charge, times 100. Over the past 365 days, 91 lb were added. What is the leak rate? → *14 percent*
+- **11 Q26** On March 3, refrigerant is added to a 650-lb R-123 comfort-cooling chiller, and the owner's calculation shows it is over its leak rate. No industrial process shutdown is involved. When must the leaks be repaired? → *Within 30 days of the addition*
+- **11 Q27** A low-pressure chiller cooling a pharmaceutical process line holds 700 lb of R-11, a CFC, and is over its leak rate. The repair requires shutting the process down. Without an extension, how long does the owner have to repair the leaks? → *120 days*
+- **11 Q28** What leak rate triggers the repair requirement for that pharmaceutical-process chiller holding 700 lb of R-11? → *30 percent*
+- **11 Q29** A repaired leak on a 500-lb R-123 chiller passed its initial verification test with no evacuation needed. When must the follow-up verification test be done? → *Within 10 days after the initial test succeeds*
+- **11 Q30** Replacement tubes for a leaking 500-lb R-123 comfort-cooling chiller cannot arrive within the 30-day repair period, and the owner meets the other extension conditions. No industrial process shutdown is involved. What is the outside limit for the repair, counted from the date the chiller went over its leak rate? → *180 days*
+- **11 Q31** The owner of an 800-lb R-11 chiller that is over its leak rate decides to retire it instead of repairing it. When must the retirement plan be created? → *Within 30 days of the exceedance*
+- **11 Q32** A technician adds 40 lb of R-123 to a 500-lb comfort-cooling chiller. Under 40 CFR 82.157, who must calculate the leak rate? → *The owner or operator, using the technician's service record*
+- **11 Q33** An office chiller holding 450 lb of R-123 went over the 10 percent rate and was repaired. Under 40 CFR 82.157, how often must it get leak inspections afterward? → *Once per calendar year until a year passes under the rate*
+- **11 Q34** A process chiller at a chemical plant holds 1,200 lb of R-11, a CFC, and has exceeded its leak rate. How often must leak inspections be done afterward? → *Once every three months until four quarters in a row stay under the rate*
+- **11 Q35** A comfort-cooling chiller holds a full charge of 400 lb of R-123. How much leakage in one calendar year would make it a chronically leaking appliance that must be reported to EPA? → *500 lb*
+- **11 Q36** During calendar year 2026, a 700-lb R-123 chiller leaked 910 lb of refrigerant, enough to make it a chronic leaker. By when must the owner's report reach EPA? → *By March 1, 2027*
+- **11 Q37** During a required leak inspection of a chiller plant, which part may the technician leave out? → *A length of refrigerant line that runs inside a closed wall*
+- **11 Q38** How long must the owner of an R-123 chiller keep the records of its leak inspections and verification tests? → *At least three years*
+- **11 Q39** For how long must the owner keep the record of a chiller's full charge and the method used to determine it? → *Until three years after the chiller is retired*
+- **11 Q40** A technician starts recovering the charge from a large low-pressure chiller. What should come out first to speed up the job? → *Liquid refrigerant, which moves the most pounds per minute*
+- **11 Q41** All the liquid has been recovered from a large low-pressure chiller. Why must the technician keep going and recover vapor? → *The shells still hold a lot of refrigerant as vapor, and Table 1 must be reached*
+- **11 Q42** Before draining oil from a low-pressure chiller, to what temperature do EPA's Type III topics say the oil should be heated? → *130 °F*
+- **11 Q43** Why is the oil in a low-pressure chiller heated before it is drained? → *Warm oil holds less dissolved refrigerant, so less leaves with the drained oil*
+- **11 Q44** A technician is evacuating the refrigerant from a low-pressure chiller. What should be done with the water in the chiller's tubes? → *Keep it circulating, or drain it, so it cannot freeze*
+- **11 Q45** Why can the water in a chiller's tubes freeze while the refrigerant is being recovered? → *Lower pressure lowers the boiling temperature, so the refrigerant chills the tubes*
+- **11 Q46** A recovery device used on a low-pressure chiller has a high-pressure cut-out. What does that control do? → *Stops the device when its discharge pressure climbs too high*
+- **11 Q47** Where does a technician find the correct high-pressure cut-out setting for a recovery device used on low-pressure appliances? → *In the recovery-device manufacturer's instructions*
+- **11 Q48** A low-pressure chiller has been pulled down to its recovery vacuum, then valved off. After several minutes the pressure has risen. What does this show? → *Liquid refrigerant, or refrigerant in the oil, is still boiling off*
+- **11 Q49** Can a technician recover the charge of a 300-lb R-123 chiller using system-dependent recovery equipment? → *Not unless the device is a permanently attached pump-out unit on that chiller*
+- **11 Q50** A hospital's own maintenance staff service only the hospital's chillers, and every chiller has a pump-out unit. What does 40 CFR 82.156(f) let them skip? → *Using certified self-contained recovery equipment on those chillers*
+- **11 Q51** R-123 recovered from a chiller during a tube repair is clean. What may the technician do with it? → *Charge it back into the same chiller, or another one the same owner has*
+- **11 Q52** A low-pressure chiller needs a new compressor, and the job will use a recovery machine made in 2020. To what level must the refrigerant be evacuated before the chiller is opened? → *25 mm Hg absolute*
+- **11 Q53** The same compressor job is done on a low-pressure chiller, but the recovery machine was built in 1991. What evacuation level applies? → *The same 25 mm Hg absolute*
+- **11 Q54** Does Table 1 set a different evacuation level for a low-pressure chiller holding 1,500 lb than for one holding 150 lb? → *No, both chillers use the same 25 mm Hg absolute*
+- **11 Q55** The low-pressure row of Table 1 is written in "mm Hg absolute." What does that unit measure? → *Pressure counted up from a perfect vacuum*
+- **11 Q56** Which job on a low-pressure chiller counts as a major repair? → *Removing and replacing the compressor*
+- **11 Q57** An R-123 chiller needs a repair that is not major, and no evacuation of the chiller is planned once the repair is finished. How must the chiller be prepared before it is opened? → *Pressurized to no higher than 0 psig*
+- **11 Q58** A technician must bring an R-11 chiller up to 0 psig for a non-major repair. Which method may **NOT** be used? → *Adding nitrogen to bring it up to atmospheric pressure*
+- **11 Q59** According to EPA's service-practice page, which low-pressure refrigerant is the exception for which nitrogen may be used, after heat, to pressurize the appliance for a non-major repair? → *R-113*
+- **11 Q60** Under 40 CFR 82.156, what decides whether nitrogen may follow heat when a low-pressure appliance is pressurized for a non-major repair? → *Whether its boiling point at standard atmospheric pressure is above 85 °F*
+- **11 Q61** For an appliance whose refrigerant boils above 85 °F, how far may nitrogen raise the pressure after heat has done what it can? → *Up to atmospheric pressure*
+- **11 Q62** A technician is changing the oil on a low-pressure chiller. What pressure limit applies to the chiller, or to the system receiver holding the drained oil, before it is opened? → *No higher than 5 psig*
+- **11 Q63** A low-pressure chiller has a leak so large that pulling it down to 25 mm Hg absolute would draw in enough air to badly contaminate the recovered refrigerant. What does the rule require? → *Isolate the leak, bring sound parts to Table 1 and the leaking part as low as practical*
+- **11 Q64** A low-pressure chiller is being scrapped and cut apart where it stands. What must happen to its refrigerant before it is dismantled? → *Recovery to the Table 1 level of 25 mm Hg absolute, as for service*
+- **11 Q65** A technician is about to recharge an evacuated low-pressure chiller. What should go in first? → *Refrigerant vapor*
+- **11 Q66** Why is vapor charged before liquid on an evacuated low-pressure chiller? → *Liquid flashing at deep vacuum would chill the tubes and freeze the water in them*
+- **11 Q67** Through which connection do EPA's Type III topics say a centrifugal chiller is charged? → *The evaporator charging valve*
+- **11 Q68** During recharging, when may the technician switch from vapor to liquid? → *Once the pressure is high enough that the water in the tubes cannot freeze*
+- **11 Q69** While a low-pressure chiller is being recharged, what should be happening with the water in its tubes, unless the manufacturer says otherwise? → *The water should be circulating through the tubes so it cannot freeze*
+- **11 Q70** A technician adds 60 lb of R-123 to a 600-lb comfort-cooling chiller. Under 40 CFR 82.157, what must the technician give the owner when the job is done? → *A service record showing how much refrigerant was added and which type*
+- **11 Q71** A leak on a 700-lb R-123 chiller was repaired after evacuating the shell. When must the initial verification test be done? → *Before any refrigerant is charged back in*
+- **11 Q72** According to EPA's Type III topics on ASHRAE Standard 15, which sensor does a chiller equipment room need whatever refrigerant the chiller uses? → *An oxygen deprivation sensor*
+- **11 Q73** Which refrigerant do EPA's Type III topics tie to an equipment-room refrigerant sensor under ASHRAE Standard 15? → *R-123*
+- **11 Q74** Why does a chiller equipment room need an oxygen deprivation sensor? → *A large leak can displace breathable air in the room*
+- **11 Q75** A technician will connect hoses and drain oil on a low-pressure chiller. Which PPE do EPA's Core safety topics name for routine work like this? → *Gloves and goggles*
+- **11 Q76** A large R-123 release has filled a closed equipment room with vapor. For extreme cases like this, which protection do EPA's Core safety topics name? → *Self-contained breathing apparatus*
+- **11 Q77** What is the job of the rupture disc on a low-pressure chiller? → *To relieve pressure that rises past its rating so the shell does not fail*
+- **11 Q78** Liquid refrigerant spurts from a charging hose onto a technician's bare hand. Which of the exposure risks EPA lists does this create? → *Frostbite*
+- **11 Q79** Why must oxygen never be used to pressurize a chiller for a leak test? → *Oxygen in contact with oil under pressure can ignite or explode*
+- **11 Q80** A contractor sends a technician to drain oil from a chiller in a hospital equipment room. Under OSHA's general PPE rule, who must assess the hazards and select the protective equipment the technician uses? → *The technician's employer, through a workplace hazard assessment*

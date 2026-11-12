@@ -1,0 +1,1900 @@
+CERTIFICATION HANDBOOK
+R evised Ja nua r y 2026
+      HSPA CE RT IFICAT ION H AN DBOOK
+     PRO CEDU RE S FOR OBTA I NI NG & MAI NTAI NI NG C E RT I FI CATIO N
+
+                                                                                                    TABLE OF CONTENTS
+AN OVERVIEW OF HSPA CERTIFICATION                                                                                                             Rescheduling Your Appointment. .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 19
+  The Importance of Certification. .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 2                                      Missed Exams. .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 19
+  Accreditation. .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 2     Reapplying for Examination . .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 19
+  The HSPA Certification Council. .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 2                                       Examination Administration . .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 20
+  What is Certification . .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 3                    What to Bring to the Test Center. .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 20
+  How to Obtain & Maintain Certification. .  .  .  .  .  .  .  .  .  .  .  .  .  . 3                                                          Personal & Prohibited Items. .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 20
+                                                                                                                                              Taking the Test. .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 20
+CERTIFIED REGISTERED CENTRAL SERVICE                                                                                                          Cancelation of Examinations Due to Bad Weather
+TECHNICIAN (CRCST)                                                                                                                            or Other Emergencies. .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 21
+  How to Prepare for the Examination . .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 4                                                    Cheating & Misconduct. .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 21
+  Certification Scope. .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 4                 Examination Results . .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 22
+  Content & Composition of the Examination . .  .  .  .  .  .  .  .  .  . 5                                                                   Determination of a Passing Score. .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 22
+  Requirements for the Examination:                                                                                                           CRCST, CIS, CER & CHL Examination Results. .  .  .  .  .  .  . 22
+  Full & Provisional Certification. .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 6                                     CCSVP Examination Results . .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 22
+                                                                                                                                              Duplicate Examination Result Reports . .  .  .  .  .  .  .  .  .  .  .  .  .  . 23
+CERTIFIED INSTRUMENT SPECIALIST (CIS)                                                                                                         Re-Testing. .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 23
+  How to Prepare for the Examination . .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 8                                                    Examination Irregularities . .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 23
+  Certification Scope. .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 8                 Verification of Computer Examination Results. .  .  .  .  .  .  . 23
+  Content & Composition of the Examination . .  .  .  .  .  .  .  .  .  . 8                                                                   Appeals of Examination Results . .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 23
+  Requirements for the Examination. .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 9                                                 Release of Scores to Program Officials. .  .  .  .  .  .  .  .  .  .  .  .  .  . 23
+                                                                                                                                              Maintaining Certification. .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 24
+CERTIFIED ENDOSCOPE REPROCESSOR                                                                                                               Re-Certification Requirements. .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 24
+(CER)                                                                                                                                         Types of Continuing Education Accepted. .  .  .  .  .  .  .  .  .  .  .  . 24
+  How to Prepare for the Examination . .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 10                                                   Revocation of Certification . .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 25
+  Certification Scope. .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 10                Falsified & Misleading Renewal Documentation. .  .  .  .  . 25
+  Content & Composition of the Examination . .  .  .  .  .  .  .  .  .  . 11
+  Requirements for the Examination. .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 11                                              CERTIFICATION POLICIES & PROCEDURES
+                                                                                                                                              Code of Conduct. .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 26
+CERTIFIED HEALTHCARE LEADER (CHL)                                                                                                             Use of Certification Credentials. .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 26
+  How to Prepare for the Examination . .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 12                                                   Certification Verification. .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 27
+  Certification Scope. .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 12                Complaints & Disciplinary Actions. .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 28
+  Content & Composition of the Examination . .  .  .  .  .  .  .  .  .  . 13                                                                  Confidentiality. .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 30
+  Requirements for the Examination. .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 13                                                Statement of Nondiscrimination . .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 31
+                                                                                                                                              Certification Complaints. .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 32
+CERTIFIED CENTRAL SERVICE VENDOR                                                                                                              Test Development. .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 33
+PROGRAM (CCSVP)
+  How to Study for the Examination . .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 14
+  Certification Scope. .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 14
+  Content & Composition of the Examination . .  .  .  .  .  .  .  .  .  . 14
+  Requirements for the Examination. .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 15
+
+EXAM & TESTING PROCESS
+  Completing & Processing Exam Applications. .  .  .  .  .  .  .  .  . 16
+  Verification of Examination Requirements. .  .  .  .  .  .  .  .  .  .  .  . 17
+  Falsified & Misleading Application Documentation. .  .  .  . 17
+  Refunds & Forfeiture of Exam Fees. .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 17
+  Change of Name and/or Address. .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 17
+  Non-Disclosure Agreement. .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 18
+  Use of Personal Information. .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 18
+  Applicants with a Disability. .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 18
+
+EXAM POLICIES & PROCEDURES
+  Scheduling Your Exam. .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 19
+
+
+                                                                                                                     HSPA CERTIFICATION HANDBOOK, REVISED JANUARY 2026 | 1
+                 CERT IFICATION OVE R VIEW
+
+Founded in 1958, the International Association of Healthcare      HSPA Certification Programs help you to:
+Central Sterile Materiel Management, now the Healthcare
+Sterile Processing Association (HSPA), is the only full service      • Gain practical skills you can use on the job
+Association for Sterile Processing (SP) professionals. We              HSPA certification programs focus on the
+represent more than 60,000 SP professionals worldwide who              knowledge and skills needed to perform real-world
+value the highest standards in education and certification.            job responsibilities.
+                                                                     • Build your supervisory skills
+Certification helps ensure that SP technicians possess the
+                                                                       Increase your personal effectiveness in general
+essential knowledge and skills necessary for managing
+                                                                       healthcare management and improve your key
+critical departmental duties safely, effectively and
+                                                                       leadership skills.
+consistently. What’s more, the ongoing education required
+for SP professionals to maintain their certification status          • Become more effective
+helps ensure that these professionals stay on top of ever-             When you make professional certification part of your
+evolving instrumentation, technology, standards and best               personal training program, you acquire the skills you
+practices to keep SP departments functioning at                        need to stay current.
+peak performance.
+                                                                  Accreditation
+For those reasons, and many more, it is essential that SP         HSPA’s CRCST, CIS, CER                                 ACCREDITED
+                                                                                                                         CERTIFICATION PROGRAM
+
+staff have the knowledge, skills, and training to provide         and CHL certifications are
+consistent, reliable and quality-focused service.                 accredited by the ANSI National
+                                                                  Accreditation Board (ANAB).
+                                                                  HSPA’s CRCST certification is                          NCCA BY ICE
+
+The Importance of Certification                                   also accredited by the National
+Patients rarely meet SP professionals, but they rely on them      Commission for Certifying Agencies (NCCA).
+just the same. They count on technicians for clean, sterile,
+well functioning instruments. They count on them to follow
+best practices and stay ahead of the technology curve. They       The HSPA Certification Council
+count on them to provide safe, quality service - on time,         HSPA is a non-profit organization governed by a Board of
+every time.                                                       Directors. The HSPA Board has established the Certification
+                                                                  Council and granted authority to the Certification Council to
+SP certification can help meet each of those expectations,        independently make essential decisions related to standards,
+and more. Whether it’s attaining Certified Registered Central     policies, and procedures of the certification program. These
+Service Technician (CRCST) status, Certified Endoscope            decisions are made independently of, and under no influence
+Reprocessor status (CER), taking the next step to Certified       by, any other individual or business entity within or outside
+Instrument Specialist (CIS), improving management skills          of HSPA.
+through Certification in Healthcare Leadership (CHL), or
+developing vendor relations as a Certified Central Service        The Certification Council is responsible for the development
+Vendor Partner (CCSVP), HSPA has you covered.                     of the requirements for eligibility, examination, and
+                                                                  recertification for the certification programs as established in
+Certification drives knowledge and competency. It helps           the HSPA Bylaws. The Certification Council has developed
+ensure that SP professionals stay current with regulations,       the certification program to increase the quality of patient
+standards, and best practices. It gives them the confidence       care by recognizing competent SP technicians, endoscope
+in knowing they have both the tools and skills needed             reprocessors, instrument specialists, and healthcare leaders.
+to overcome the most challenging obstacles. Above all,
+certification demonstrates that quality care and safety are       The Certification Council is solely responsible for essential
+the driving forces behind the SP department.                      decisions related to the development, administration,
+                                                                  and ongoing maintenance of the certification programs.
+Certification exams go beyond training by providing a             The Certification Council ensures that all application
+tangible measurement of a technician’s knowledge of               and eligibility requirements, examination development
+specific functions and products. Certification programs           and administration, recertification requirements, and all
+establish standards for education and play an important role      certification program policies and procedures are directly
+in developing a qualified workforce. Your achievement of          related to the scope of the certification programs as stated
+HSPA certification documents your expertise and recognizes        above. Issues that fall outside of the scope and purpose of
+your personal commitment to professional development.             the certification programs fall outside of the authority of the
+                                                                  Certification Council.
+
+2 | HSPA CERTIFICATION HANDBOOK, REVISED JANUARY 2026
+                 CERT IFICATION OVE R VIEW
+
+      The HSPA Certification Council shall commit to acting impartially in relation to its applicants, candidates, and
+       certified persons. Certification decisions shall be made in accordance with policies and procedures. Policies
+     and procedures affecting applicants, candidates, and certified persons shall be made public and shall fairly and
+     accurately convey information about the certification program. The HSPA Certification Council shall understand
+    threats to impartiality that include, but are not limited to, self-interest, activities from related bodies, relationships
+    of personnel, financial interests, favoritism, conflict of interest, familiarity, and intimidation. The HSPA Certification
+      Council shall periodically conduct a threat analysis to determine the potential—both real and perceived—of an
+                                    individual or an organization to influence certification.
+
+
+What is Certification                                              HSPA offers five certifications:
+Certification is the process by which a non-governmental              • Certified Registered Central Service Technician
+agency or association grants recognition of competence                  (CRCST)
+to an individual who has met certain predetermined                    • Certified Instrument Specialist (CIS)
+qualifications, as specified by the agency or association.            • Certified Endoscope Reprocessor (CER)
+HSPA provides a mechanism for individuals to be recognized            • Certified Healthcare Leader (CHL)
+as having the necessary competence to perform the SP                  • Certified Central Service Vendor Program (CCSVP)
+department roles they seek. This mechanism is
+called certification.                                              To remain valid, certification must be maintained annually
+                                                                   through the renewal process detailed on page 24.
+
+
+
+
+   How to Obtain & Maintain Certification
+
+        STEP 1 – REVIEW                                                  STEP 2 – PREPARE
+           Review the Certification                                         Prepare for the exam through
+           Handbook and the application                                     self-study, taking a certification
+           for the specific certification you                               course, or based on your
+           wish to achieve.                                                 personal knowledge from
+                                                                            working in the SP field.
+
+
+        STEP 4 – SUBMIT                                                  STEP 3 – REQUIREMENTS
+           Submit the completed                                             Meet the eligibility
+           application and fee when you                                     requirements for the selected
+           are ready to test and be granted                                 examination before submitting
+           an exam window.                                                  your application.
+
+
+
+        STEP 5 – EXAMINATION                                             STEP 6 – VERIFICATION
+           Take the examination at the                                      The results of your examination
+           Prometric testing center of                                      will be available within 24 hours
+           your choice. A preliminary pass/                                 in your account portal. Upon
+           fail will be issued at the testing                               passing, your certification will
+           center.                                                          be valid for one year. If you
+                                                                            fail, you may submit a retake
+                                                                            application to take the exam
+                                                                            again after 6 weeks.
+
+                                                 MAINTENANCE
+                                 You must maintain your certification annually
+                                by submitting Continuing Education credits and
+                                           certification renewal fees.
+
+
+                                                                                             CERTIFICATION OVERVIEW | 3
+                                                                    How to Prepare for the Examination
+                                                                    Those interested in becoming a CRCST can prepare in one
+                                                                    of the following ways:
+
+                                                                      • Online/Distance Learning Course: Purdue University
+                                                                        offers an online course designed to help prepare
+                                                                        individuals for the CRCST exam. You can find out more
+                                                                        about the course by calling Purdue at 800.830.0269 or
+The Sterile Processing department provides vital support to             visiting their website purdue.edu/online/programs-of-
+all areas of patient care, and interacts with personnel from all        study/
+areas of the hospital. It is the center of all activity involving
+supplies and equipment needed for surgery and other                     Please Note: Courses are preparation for the exam;
+patient care areas.                                                     passing a course does not equate to Certification. The
+                                                                        completion of a preparation course is not mandatory or
+As an SP technician, your primary responsibility is to                  required for certification eligibility.
+ensure that all instruments used by the medical personnel
+in your healthcare facility are clean and sterile. This entails       • Self-Study: You may purchase reference materials and
+performing manual cleaning prior to sterilization, placing              choose to study on your own to prepare for the CRCST
+cleaned instruments in sterilizers such as autoclaves,                  exam. The SP Technical Manual, 9th Ed (2023), along
+and starting and monitoring sterilizers. You also examine               with ANSI/AAMI’s ST79 (2017), and AORN’s Guidelines
+equipment for defects and report problems to staff, test                for Perioperative Practice (2025) were used for reference
+autoclaves and record the results, order supplies, assemble             in creating the CRCST exam. You can order these
+instrument trays, distribute supplies, and ensure that sterile          publications to as study materials through myHSPA.org
+supplies are within their expiration date.                              and aornstandards.org
+
+HSPA’s CRCST certification is accredited by both the ANSI               Please Note: HSPA’s education department developed
+National Accreditation Board (ANAB) and the National                    the material referenced above as an optional method to
+Commission for Certifying Agencies (NCCA).                              assist individuals in preparing for the CRCST exam. The
+                                                                        material was developed and produced independently
+                                                                        from the Certification Council, which does not develop,
+CRCST Certification Scope                                               require, approve, or endorse any specific
+The Certified Registered Central Service Technician                     training materials.
+(CRCST) certification program is designed to recognize
+entry level and existing technicians who have demonstrated            • Work Experience: You may take the exam based on
+the experience, knowledge, and skills necessary to provide              your personal knowledge from experience in the field;
+competent services as a central service technician. CRCST’s             it is not required that you take or pass a preparatory
+are integral members of the healthcare team who are                     course nor study materials on your own. Applicants can
+responsible for decontaminating, inspecting, assembling,                apply directly to take the exam without purchasing study
+disassembling, packaging, and sterilizing reusable surgical             materials or enrolling in a course.
+instruments or devices in a health care facility that are
+essential for patient safety. While the CRCST program is            CRCST certification requires that you pass the certification
+based on US practice and standards, it is in harmony with           exam and complete 400 hours of hands-on experience in
+international ISO standards and open to all candidates in the       a SP department. These hours can be completed before
+US and abroad who meet the eligibility requirements.                testing (full CRCST) or after testing (Provisional CRCST).
+                                                                    HSPA recommends completing, or at least beginning, your
+To earn CRCST certification, candidates are required to             hours of experience before testing. Hands-on experience
+successfully demonstrate skills through completion of               provides an invaluable resource with which to better
+hands-on work experience as well as successful completion           understand the standards, knowledge, and practices needed
+of an examination developed to measure the understanding            to be successful in an SP department and on the CRCST
+of general central services/sterile processing and infection        exam. More information on the accumulation of these
+prevention topics. CRCST certficants are required to recertify      hours can be found in the following Requirements for the
+annually through completion of continuing education                 Examination: Full & Provisional Certification section.
+requirements.
+
+
+4 | HSPA CERTIFICATION HANDBOOK, REVISED JANUARY 2026
+Content & Composition of the Examination
+The CRCST exam will test your proficiency in these areas:
+  1. Departmental Considerations
+  2. Cleaning, Decontamination and Disinfection                  CRCST CERTIFICATION
+  3. Preparation and Packaging                                   FREQUENTLY ASKED QUESTIONS
+  4. Sterilization Process
+  5. Sterile Storage, Transport and Inventory Management         Who is the CRCST for?
+  6. Patient Care Equipment and Distribution                     The CRCST is for technicians who are
+  7. Professional Development and Human Relation Skills
+                                                                 responsible for surgical instruments
+Each of these 7 knowledge domains is comprised of a series       or devices in a healthcare facility.
+of sub-domains which further detail the type and amount
+of content covered in each section, as well as its weight on     How many questions are on
+the certification exam. For information on the development       the exam?
+of the CRCST exam please see page 32, and for the full
+                                                                 The CRCST exam has 150 multiple-
+CRCST exam Content Outline please visit myHSPA.org/
+certification.                                                   choice questions, 125 of which are
+                                                                 scored. You will have three hours to
+The CRCST exam has a total of 150 multiple choice                take the exam.
+questions. This includes 125 scored and 25 unscored
+(pretest) questions. Pretest questions are delivered randomly    How much does the initial
+throughout the exam and cannot be distinguished from
+                                                                 certification examination cost?
+those that are scored, so it is important that you answer
+all questions to the best of your ability. Result reports will   The certification examination
+not include your performance on pretest questions, nor will      costs $140.
+these pretest questions be used to determine your
+pass/fail status.                                                What is the timeframe to take the
+                                                                 CRCST examination?
+The exam is computer based and no writing instruments
+                                                                 The examination is offered
+are needed (a paper and pencil version of the exam is not
+available.) Candidates have 3 hours to complete the exam.        throughout the year. Once your
+An optional 15- minute tutorial describing how to take           application is approved, you have a
+the computer-based test precedes the exam and is also            120-day period to schedule and sit
+available online at myHSPA.org/prometric-online-sample-          for your exam.
+tutorial.html (the test clock does not begin until after the
+tutorial is ended.) While testing, questions can be marked for
+                                                                 Where is my closest Prometric
+review and answered or changed later in the exam. For more
+information regarding the testing process please see the         testing center?
+Examination Administration section on page 20.                   Visit https://www.prometric.com/
+                                                                 test-takers/search/hspa to locate
+                                                                 your nearest center.
+
+                                                                 How often do I need to renew my
+                                                                 CRCST certification?
+                                                                 Recertification must successfully be
+                                                                 completed annually.
+
+
+
+
+                                                                                   CRCST CERTIFICATION | 5
+                                                                  Once your documented experience is received and
+Requirements for the Examination                                  approved, you will then be issued full CRCST certification.
+As well as passing the certification exam, 400 hours
+of hands-on experience are required in order to obtain            A one-time, 2-month extension is available to those who are
+CRCST status. Because of the complex nature of the SP             currently working or volunteering within a SP department
+department, firsthand experience is essential to supplement       and approaching the end of their 6 month provisional
+an individual’s understanding of SP knowledge and concepts        certification period. An extension request must be made
+and to illustrate their practical use. The following categories   prior to the expiration of your provisional status, and must be
+of experience, the tasks that comprise them, and the              submitted by your manager/supervisor of the department in
+percentage of time required for each was calculated through       which you are completing your hours by completing HSPA’s
+a SP Job Task Analysis.                                           extension request form. Extensions are not available to those
+                                                                  who are not currently volunteering or employed within a SP
+To apply for the CRCST examination you must satisfy the           department.
+requirements of one of following options:
+                                                                  Documentation of the completed hours of hands-on
+Option 1: Full Certification (Recommended)                        experience must be submitted to HSPA prior to the
+Complete and provide a supervisor’s documentation (on the         extension expiration date. Failure to submit these hours
+exam application as indicated) of a minimum of 400 hours of       within this designated time frame will result in a forfeiture
+hands-on experience in a Sterile Processing department, on        of your provisional CRCST certification and successful
+a paid or volunteer basis, prior to testing. These hours must     completion of a retake exam will be required. All applicable
+be broken down into the following areas of experience (as         fees will apply to this retake examination.
+fully detailed on the exam application, available
+at myHSPA.org):                                                   Please be aware that HSPA does not provide placement
+  • Decontamination (120 Hours)                                   services; it is your responsibility to find a department in
+  • Preparing & Packaging Instruments (120 Hours)                 which to complete your hours, and we strongly encourage
+  • Sterilization & Disinfection (120 Hours)                      you to begin accumulating your hours as soon as you
+  • Storage & Distribution (24 Hours)                             are able.
+  • Quality Assurance Processes (16 Hours)
+                                                                  Please Note: Your experience may be divided among more
+Option 2: Provisional Certification                               than one facility. If submitting experience from more than one
+Complete and provide documentation confirming the                 facility, please have each facility complete a copy of the form
+completion of a minimum of 400 hours in a Sterile                 and indicate exactly how many hours were done in each
+Processing (SP) department. These hours must be physically        area, at each facility. Additionally, if you wish to complete
+witnessed and signed by an individual in a managerial             your hands-on experience in a dental, optical, or veterinary
+position within the SP department who is also in a position       clinic (ie any facility other than a hospital or surgery center),
+above the certificant. These hours may be completed on            the facility must first be reviewed and approved by HSPA. To
+a paid or volunteer basis, within 6 months of passing the         have a non-traditional facility reviewed, please contact HSPA
+certification exam. These hours must be broken down into          before you begin accruing your hours.
+the areas of experience outlined above (and as fully detailed
+on the exam application, available at myHSPA.org).
+
+Documentation of the completed hours of hands on
+experience must be submitted to HSPA prior to the 6-month
+expiration date. Failure to submit these hours within this
+designated time frame will result in a forfeiture of your
+provisional CRCST certification and successful completion of
+a retake exam will be required. All applicable fees will apply
+to this retake examination.
+
+
+
+
+6 | HSPA CERTIFICATION HANDBOOK, REVISED JANUARY 2026
+                                                                How to Prepare for the Examination
+                                                                Those interested in becoming a CIS can prepare in one of
+                                                                the following ways:
+                                                                •        Self-Study: You may purchase reference materials
+                                                                and choose to study on your own to prepare for the
+                                                                CIS exam. For the current exam, you may utilize HSPA’s
+                                                                Instrument Resource Manual, 2nd Ed (2024) and the SP
+                                                                Technical Manual, 9th Ed (2023). These, along with Rick
+Technologies change, standards update, and instrumentation      Schultz’s The World of Surgical Instruments (2022), and
+evolves. The learning curve for Sterile Processing              ANSI/AAMI’s ST79 (2017), were used for reference in
+professionals is steep and ever-changing, and the demands       creating the CIS exam. You can order these publications
+placed on them ever-growing. To help professionals stay         through myHSPA.org and aornstandards.org
+abreast of rapidly changing medical technology, HSPA offers
+the Certified Instrument Specialist (CIS) exam, which tests       • Work Experience: You may take the exam based on
+knowledge and recognition of medical instruments, as well           your personal knowledge from experience in the field;
+as reviewing instrumentation practice skills. The CIS exam          it is not required that you take or pass a preparatory
+will test your proficiency in the identification and cleaning       course nor study materials on your own. Applicants can
+of medical instruments; upon completing and passing the             apply directly to take the exam without purchasing study
+exam you will hold the designation of Certified Instrument          materials or enrolling in a course.
+Specialist (CIS).
+                                                                    Please Note: HSPA’s education department developed
+Full CRCST certification must be obtained prior to taking the       the material referenced above as an optional method
+CIS exam, and must be kept current in order to maintain             to assist individuals in preparing for the CIS exam. The
+CIS certification.                                                  material was developed and produced independently
+                                                                    from the Certification Council, which does not develop,
+                                                                    require, approve, nor endorse any specific
+CIS Certification Scope                                             training materials.
+The Certified Instrument Specialist (CIS) certification         CIS certification also requires the completion of 200 hours
+program is designed to recognize individuals who have           of hands-on experience in a SP department prior to testing.
+demonstrated the experience, knowledge, and skills              These hours must not overlap with hours earned for the
+necessary to provide competent services as an advanced          CRCST exam. Hands-on experience provides an invaluable
+instrument specialist in the Sterile Processing department.     resource with which to better understand the standards,
+CIS’s are essential members of the healthcare team who          knowledge, and practices needed to be successful in a SP
+are responsible for demonstrating the knowledge and             department and on the CIS exam. More information on the
+recognition of medical instruments and instrument support       accumulation of these hours can be found in the following
+system functions necessary to help ensure the safe and          Requirements for the Examination section.
+timely delivery of surgical instruments to patients.
+
+To earn CIS certification, candidates are required to           Content & Composition of the Examination
+successfully demonstrate skills through the completion          The CIS exam will test your proficiency in these areas:
+of hands-on work experience as well as the successful            1. Decontamination Processes
+completion of an examination developed to measure                2. Instrumentation Identification
+the understanding of all instrument reprocessing                 3. Instrumentation Inspection, Testing, Integrity
+functions (including instrument support system functions,           and Assembly
+instrumentation practice skills, knowledge and recognition       4. Preparation and Packaging
+of medical instruments, plus SP tech responsibilities.)          5. Disinfection and Sterilization Processes
+CIS certificants are required to recertify annually through      6. Quality and Information Systems
+completion of continuing education requirements.
+                                                                Each of these 6 knowledge domains is comprised of a series
+                                                                of sub-domains which further detail the type and amount of
+                                                                content covered in each section, as well as its weight on the
+                                                                certification exam. For information on the development of
+                                                                the CIS exam please see page 32, and for the full CIS exam
+                                                                Content Outline please visit myHSPA.org/certification.
+
+
+8 | HSPA CERTIFICATION HANDBOOK, REVISED JANUARY 2026
+The CIS exam has a total of 150 multiple choice questions.
+This includes 125 scored and 25 unscored (pretest)
+questions. Pretest questions are delivered randomly
+throughout the exam and cannot be distinguished from               CIS CERTIFICATION
+those that are scored, so it is important that you answer        FREQUENTLY ASKED QUESTIONS
+all questions to the best of your ability. Result reports will
+not include your performance on pretest questions, nor will
+                                                                 Who is the CIS for?
+these pretest questions be used to determine your
+pass/fail status.                                                The CIS is for instrument specialists
+                                                                 working in a healthcare setting.
+The exam is computer based and no writing instruments
+are needed (a paper and pencil version of the exam is not        How many questions are on
+available.) Candidates have 3 hours to complete the exam.        the exam?
+An optional 15-minute tutorial describing how to take
+                                                                 The CIS exam has 150 multiple-
+the computer-based test precedes the exam and is also
+available online at myHSPA.org/prometric-online-sample-          choice questions, 125 of which are
+tutorial.html (the test clock does not begin until after the     scored. You will have three hours to
+tutorial is ended.) While testing, questions can be marked for   take the exam.
+review and answered or changed later in the exam. For more
+information regarding the testing process please see the         How much does the initial
+Examination Administration section on page 20.
+                                                                 certification examination cost?
+                                                                 The certification examination
+Requirements for the Examination                                 costs $140.
+To apply for the CIS examination, current CRCST status is
+required. The application itself is available at myHSPA.org      What is the timeframe to take the
+Additionally, you must complete and provide documentation        CIS examination?
+(on the exam application as indicated) of a minimum of 200
+hours of hands-on experience in a SP department, on a
+                                                                 The examination is offered
+paid or volunteer basis, prior to applying to take the exam.     throughout the year. Once your
+These hours must be broken down into the following areas         application is approved, you have a
+of experience (as fully detailed on the exam application,        120-day period to schedule and sit
+available at myHSPA.org):                                        for your exam.
+  • Decontamination Processes (56 hours)
+  • Instrumentation Assembly, Preparation and Packaging          Where is my closest Prometric
+    (55 hours)                                                   testing center?
+  • Sterilization and Disinfection Processes (28 hours)          Visit https://www.prometric.com/
+  • Storage and Distribution (20 hours)
+  • Quality and Information Systems (33 hours)
+                                                                 test-takers/search/hspa to locate
+  • Surgical Procedure Observation (8 hours)                     your nearest center.
+
+                                                                 How often do I need to renew my
+                                                                 CIS certification?
+                                                                 Recertification must successfully be
+                                                                 completed annually.
+
+
+
+
+                                                                                       CIS CERTIFICATION | 9
+                                                                  How to Prepare for the Examination
+                                                                  Those interested in becoming a CER can prepare in one of
+                                                                  the following ways:
+
+                                                                    • Self-Study: You may purchase reference materials
+                                                                      and choose to study on your own to prepare for the
+                                                                      CER exam. HSPA’s Endoscope Reprocessing Manual,
+                                                                      2nd Ed (2022) was used as a reference in creating the
+In recent years, few areas of sterile processing have                 CER exam, along with ANSI/AAMI’s ST91 (2022), the
+seen such rapid, and necessary, change as endoscope                   CDC’s Essential Elements of a Reprocessing Program
+reprocessing. To help insure that endoscope reprocessing              for Flexible Endoscopes (2017), and the following
+professionals have the knowledge and skills necessary to              articles by the Society of Gastroenterology Nurses and
+handle this rapidly evolving specialty, HSPA has developed            Associates (SGNA): Standard of Infection Prevention
+the Certified Endoscope Reprocessor (CER) exam.                       in the Gastroenterology Setting (2024), and Guidelines
+                                                                      for Use of High-Level Disinfectants & Sterilants in the
+The Certified Endoscope Reprocessor exam will test                    Gastroenterology Setting (2017).
+your proficiency in regard to the pre-cleaning, testing,
+decontamination, inspection, disinfection and/or sterilization,            You can order the HSPA and ANSI/AAMI
+transport, and storage of endoscopes in accordance                publications through the myHSPA.org and download the
+with industry standards, guidelines and regulations, and          SGNA articles at SGNA.org/Practice/Standards-Practice-
+manufactures’ instructions for use.                               Guidelines.
+
+                                                                      Please Note: HSPA’s education department developed
+CER Certification Scope                                               some of the materials referenced above as an optional
+Certified Endoscope Reprocessor (CER) certification is                method to assist individuals in preparing for the CER
+designed to recognize individuals who have demonstrated               exam. They were developed and produced independently
+the knowledge and skills necessary to pre-clean, test,                from the Certification Council, which does not develop,
+decontaminate, inspect, disinfect and/or sterilize, transport,        require, approve, or endorse any specific
+and store endoscopes in accordance with industry                      training materials.
+standards, guidelines and regulations, and manufacturers’
+instructions for use. CER’s are crucial members of the              • Work Experience: You may take the exam based on
+healthcare team who are responsible for endoscope                     your personal knowledge from experience in the field;
+preparation, which is critical for patient safety in a                it is not required that you take or pass a preparatory
+healthcare facility.                                                  course nor study materials on your own. Applicants can
+                                                                      apply directly to take the exam without purchasing study
+To earn CER certification, candidates are required to                 materials or enrolling in a course.
+successfully demonstrate skills through completion of
+hands-on work experience as well as successful completion         CER certification also requires the completion of three
+of an examination developed to measure the understanding          months of hands-on experience reprocessing endoscopes
+of endoscope care and handling and infection prevention.          prior to testing. Because of the complex nature of
+CER certificants are required to recertify annually through       endoscopes, first-hand experience is essential to supplement
+completion of continuing education requirements.                  an individual’s understanding of the necessary knowledge
+                                                                  and concepts of reprocessing, and to illustrate their practical
+                                                                  use. More information on the accumulation of these
+                                                                  hours can be found in the following Requirements for the
+                                                                  Examination section.
+
+
+
+
+10 | HSPA CERTIFICATION HANDBOOK, REVISED JANUARY 2026
+Content & Composition of the Examination
+The CER exam will test your proficiency in these areas:
+  1.	 Microbiology and Infection Control                           CER CERTIFICATION
+  2.	Endoscope Purpose, Design & Structure                       FREQUENTLY ASKED QUESTIONS
+  3.	Work Area Design
+  4.	Endoscope Reprocessing Steps
+  5.	Endoscope Handling, Transport & Storage                     Who is the CER for?
+  6.	Endoscope Tracking, Repair & System Maintenance             The CER is for individuals who are
+  7.	Human Factors That Impact Endoscope Systems                 responsible for processing and
+Each of these 7 knowledge domains is comprised of a series       preparing endoscopes for use in
+of sub-domains which further detail the type and amount of       healthcare facilities.
+content covered in each section, as well as its weight on the
+certification exam. For information on the development of        How many questions are on
+the CER exam please see page 32, and for the full CER exam       the exam?
+Content Outline please visit myHSPA.org
+                                                                 The CER exam has 150 multiple-
+The CER exam has a total of 150 multiple choice questions.       choice questions, 125 of which are
+This includes 125 scored and 25 unscored (pretest)               scored. You will have three hours to
+questions. Pretest questions are delivered randomly              take the exam.
+throughout the exam and cannot be distinguished from
+those that are scored, so it is important that you answer        How much does the initial
+all questions to the best of your ability. Result reports will
+not include your performance on pretest questions, nor will
+                                                                 certification examination cost?
+these pretest questions be used to determine your                The certification examination
+pass/fail status.                                                costs $140.
+
+The exam is computer based and no writing instruments            What is the timeframe to take the
+are needed (a paper and pencil version of the exam is not        CER examination?
+available.) Candidates have 3 hours to complete the exam.
+An optional 15- minute tutorial describing how to take
+                                                                 The examination is offered
+the computer-based test precedes the exam and is also            throughout the year. Once your
+available online at myHSPA.org/prometric-online-sample-          application is approved, you have a
+tutorial.html (the test clock does not begin until after the     120-day period to schedule and sit
+tutorial is ended.) While testing, questions can be marked for   for your exam.
+review and answered or changed later in the exam. For more
+information regarding the testing process please see the
+Examination Administration section on page 20.
+                                                                 Where is my closest Prometric
+                                                                 testing center?
+                                                                 Visit https://www.prometric.com/
+Requirements for the Examination                                 test-takers/search/hspa to locate
+As well as passing the certification exam, you must complete     your nearest center.
+and provide documentation (on the exam application as
+indicated) of a minimum of three months of hands-on
+experience prior to applying to take the exam. These hours       How often do I need to renew my
+must include the following areas of experience (as also          CER certification?
+detailed on the exam application, available at myHSPA.           Recertification must successfully be
+org/certification): pre-cleaning, testing, decontaminating,      completed annually.
+inspecting, disinfecting and/or sterilizing, transporting, and
+storing endoscopes.
+
+
+
+
+                                                                                     CER CERTIFICATION | 11
+                                                                  How to Prepare for the Examination
+                                                                  Those interested in becoming a Certified Healthcare Leader
+                                                                  (CHL) can prepare in one of the following ways:
+
+                                                                    • Distance Learning Course: Purdue University offers a
+                                                                      correspondence course online designed to help prepare
+                                                                      individuals for the CHL exam. You can find out more
+                                                                      about the course by calling Purdue at 800.830.0269 or
+A safe, efficient, quality-driven Sterile Processing department       visiting their website purdue.edu/online/programs-of-
+cannot be maintained without a skilled and knowledgeable              study/
+leader at the helm. Those in SP leadership positions have
+the power – and the responsibility – to ensure that their             Please Note: Courses are preparation for the exam;
+department is poised to tackle that critical goal effectively,        passing a course does not equate to Certification.
+consistently, and responsibly.
+                                                                    • Self Study: You may purchase reference materials and
+The Certified Healthcare Leader exam will test your                   choose to study on your own to prepare for the CHL
+proficiency in management and supervisory skills, and                 exam. For the current exam, you may utilize HSPA’s
+upon completing and passing the exam you will hold the                SP Leadership Manual, 4th Ed (2024) and HSPA’s SP
+designation of Certified Healthcare Leader (CHL).                     Technical Manual, 9th Ed (2023). These, along with
+                                                                      ANSI/AAMI’s ST79 (2017) and AORN’s Guidelines for
+Full CRCST certification must be obtained prior to taking the         Perioperative Practice (2023) were used for reference in
+CHL exam, and must be kept current in order to maintain               creating the CHL exam. You can order these publications
+your CHL certification.                                               through myHSPA.org and aornstandards.org
+
+                                                                      Please Note: HSPA’s education department developed
+CHL Certification Scope                                               the materials referenced above as an optional method
+The Certified Healthcare Leader (CHL) program is designed             to assist individuals in preparing for the CHL exam. The
+to recognize individuals who have demonstrated the                    materials were developed and produced independently
+management and supervisory skills necessary to provide                from the Certification Council, which does not develop,
+effective leadership in the Sterile Processing department.            require, approve, or endorse any specific
+CHL’s are indispensable members of the healthcare team                training materials.
+who are responsible for managing the daily operations of
+the Sterile Processing department including standards and           • Work Experience: You may take the exam based on
+regulation compliance, finance, reporting, staffing, human            your personal knowledge from experience in the field;
+resource management, and inter- and itra-                             it is not required that you take or pass a preparatory
+departmental communications.                                          course nor study materials on your own. Applicants can
+                                                                      apply directly to take the exam without purchasing study
+To earn CHL certification, candidates are required to                 materials or enrolling in a course.
+demonstrate skills through the successful completion of
+an examination developed to measure the understanding
+of general sterile processing, infection prevention, and
+management topics. CHL certificants are required to
+recertify annually through completion of continuing
+education requirements.
+
+
+
+
+12 | HSPA CERTIFICATION HANDBOOK, REVISED JANUARY 2026
+Content & Composition of the Examination
+The CHL exam will test your proficiency in these areas:
+  1.	 Planning and Decision Making                                 CHL CERTIFICATION
+  2.	Organizing                                                  FREQUENTLY ASKED QUESTIONS
+  3.	Leading
+  4.	Controling
+                                                                 Who is the CHL for?
+Each of these four knowledge domains is comprised of a           The CHL is for individuals responsible
+series of sub-domains which further detail the type and
+amount of content covered in each section, as well as its
+                                                                 for managing the daily operations of
+weight on the certification exam. For information on the         a Sterile Processing department.
+development of the CHL exam please see page 32 and for
+the full CHL exam Content Outline please visit myHSPA.org        How many questions are on
+                                                                 the exam?
+The CHL exam has a total of 150 multiple choice questions.       The CHL exam has 150 multiple-
+This includes 125 scored and 25 unscored (pretest)
+questions. Pretest questions are delivered randomly
+                                                                 choice questions, 125 of which are
+throughout the exam and cannot be distinguished from             scored. You will have three hours to
+those that are scored, so it is important that you answer        take the exam.
+all questions to the best of your ability. Result reports will
+not include your performance on pretest questions, nor will      How much does the initial
+these pretest questions be used to determine your                certification examination cost?
+pass/fail status.
+                                                                 The certification examination
+The exam is computer based and no writing instruments            costs $140.
+are needed (a paper and pencil version of the exam is not
+available.) Candidates have 3 hours to complete the exam.        What is the timeframe to take the
+An optional 15- minute tutorial describing how to take           CHL examination?
+the computer-based test precedes the exam and is also            The examination is offered
+available online at myHSPA.org/prometric-online-sample-
+tutorial.html (the test clock does not begin until after the
+                                                                 throughout the year. Once your
+tutorial is ended.) While testing, questions can be marked for   application is approved, you have a
+review and answered or changed later in the exam. For more       120-day period to schedule and sit
+information regarding the testing process please see the         for your exam.
+Examination Administration section on page 20.
+                                                                 Where is my closest Prometric
+Requirements for the Examination                                 testing center?
+To apply for the CHL examination current CRCST status is         Visit https://www.prometric.com/
+required. The application itself is available at available at    test-takers/search/hspa to locate
+myHSPA.org/certification.                                        your nearest center.
+
+                                                                 How often do I need to renew my
+                                                                 CHL certification?
+                                                                 Recertification must successfully be
+                                                                 completed annually.
+
+
+
+
+                                                                                     CHL CERTIFICATION | 13
+                                                                  How to Prepare for the Examination
+                                                                  To study for the CCSVP certification, the following course
+                                                                  is required:
+
+                                                                    • Online Course: HSPA offers an online course that
+                                                                      is designed to prepare vendors for the CCSVP exam.
+                                                                      You can find out more about the course by calling
+                                                                      800.962.8274 or by visiting myHSPA.org
+
+As a vendor, it can take a long time to set an appointment          Course Price: $375
+with a Sterile Processing (SP) management team, and
+you are lucky to receive a few precious minutes of their            The course fee includes the following:
+undivided attention. Having in-depth knowledge of SP                • Sterile Processing Technical Manual, 9th edition
+operations, procedures, and terminology can be your key               (shipping included)
+to establishing a professional link with the department’s           • One year of access to the online course portal
+decision-makers. One of the best ways to improve your SP            • Online course final practice exam to prepare for the
+knowledge is to become a Certified Central Service Vendor             certification exam
+Partner (CCSVP).                                                    • Certification exam fee (one attempt)
+
+Completing the CCSVP course and obtaining your                        All requests for course refunds must be made within 30
+certification will help to open doors for you in SP. The              days of purchase, and before the online course has been
+management team will know that as a Certified Vendor                  started.
+you are well versed in the departmental operations and the
+difficulties their staff encounter daily. The CCSVP course will       Please Note: The course is preparation for the exam;
+give you an inside look at SP, building your knowledge from           passing the course does not equate to Certification.
+decontamination all the way to the key decision-making
+protocols. You will achieve a deeper level of connection
+and credibility with your customers. When you are CCSVP           Content & Composition of the Examination
+certified, you are more than a salesperson. You are a             The CCSVP exam will test your proficiency in these areas:
+solution provider.                                                  • Introduction to the Central Service Department
+                                                                    • SP Processes: Decontamination
+Please Note: The CCSVP is meant as an introduction to               • SP Processes: Assembly & Packaging
+Sterile Processing for vendors. Because of this, individuals        • SP Processes: Sterilization
+who have already achieved higher level certifications (such         • Inventory Management/Distribution Systems & Vendor
+as the CRCST) are not eligible to apply for CCSVP.                    Relationships
+                                                                    • The Impact of Regulations & Standards on SP
+
+CCSVP Certification Scope                                         The exam is computer based, and no writing instruments
+The Certified Central Service Vendor Partner (CCSVP)              are needed (a paper and pencil version of the exam is not
+certification program is designed to recognize vendors            available.) The test is comprised of 100 multiple choice
+who have demonstrated knowledge of Sterile Processing             questions and you will have 2.25 hours to complete the
+concepts and processes including the decontamination,             exam. Questions can be marked for review and answered
+inspection, assembly, packaging, and sterilization of             or changed later in the exam. A 15 minute tutorial describing
+reusable surgical instruments.                                    how to take the exam on the computer precedes the test and
+                                                                  is also available online by visiting myHSPA.org/prometric-
+To earn CCSVP certification, candidates are required              online-sample-tutorial.html. For more information
+to successfully demonstrate knowledge through the                 regarding the testing process please see the Examination
+completion of an online course, specific Sterile Processing       Administration section on page 20.
+department observations, and successful completion of
+an examination developed to measure the understanding
+of general sterile processing and infection prevention
+topics. CCSVP’s are required to recertify annually through
+completion of continuing education requirements.
+
+
+14 | HSPA CERTIFICATION HANDBOOK, REVISED JANUARY 2026
+Requirements for the Examination
+To sit for the CCSVP examination, two rounds of clinical
+observation are required, as well as the completion of the
+CCSVP online course through HSPA. You must complete           CCSVP CERTIFICATION
+and provide documentation (on the exam application as         FREQUENTLY ASKED QUESTIONS
+indicated) of a minimum of 32 hours of observation prior to
+applying to take the exam. The hours must be split equally    Who is the CCSVP for?
+between the two healthcare facilities and broken down         The CCSVP is for vendor
+into the following areas of experience at each (as fully
+detailed on the exam application, available at myHSPA.org/
+                                                              representatives who sell services or
+certification):                                               products to SP departments.
+  • Decontamination (5 Hours)
+  • Inspection, Assembly, and Packaging (5 Hours)
+                                                              How many questions are on
+  • Sterilization (4 Hours)                                   the exam?
+  • Sterile Storage & Distribution Systems (2 Hours)          The CCSVP exam has 100 multiple-
+All hours of observation must be completed in full before
+                                                              choice questions. You will have two
+applying to take the exam. Please Note: The cost of the       and one-quarter hours to complete
+online CCSVP course includes one attempt at the CCSVP         the exam.
+certification exam. Any necessary retake exams would be
+subject to the full exam fee of $140 USD.                     How much does the initial
+                                                              certification examination cost?
+                                                              The certification course and initial
+                                                              examination costs $375.
+
+                                                              What is the timeframe to take the
+                                                              CCSVP examination?
+                                                              The examination is offered
+                                                              throughout the year. Once your
+                                                              application is approved, you have a
+                                                              120-day period to schedule and sit
+                                                              for your exam.
+
+                                                              Where is my closest Prometric
+                                                              testing center?
+                                                              Visit https://www.prometric.com/
+                                                              test-takers/search/hspa to locate
+                                                              your nearest center.
+
+                                                              How often do I need to renew my
+                                                              CCSVP certification?
+                                                              Recertification must successfully be
+                                                              completed annually.
+
+
+
+
+                                                                                CCSVP CERTIFICATION | 15
+                  EXA M & T EST ING PR O C E SS
+
+COMPLETING & PROCESSING                                                   received without payment cannot be processed and
+EXAM APPLICATIONS                                                         will be returned. All applications include a $25 non-
+HSPA has contracted with the Prometric Testing Company                    refundable submission fee.
+to provide our certification exams worldwide. Exam
+appointments cannot be made with the testing company                      If paying by credit/debit card, please submit your
+without first submitting an application and payment to HSPA               application online at
+and then receiving your scheduling information. Applications              https://mycertification.myHSPA.org.
+must be submitted to HSPA by mail or online. Once received,
+your application will be reviewed to determine completion                 If paying by check or money order, you must mail
+of all eligibility requirements. You will be notified if any              your completed application with payment to the
+documentation or information is missing that requires you to              following address (do not send cash):
+resubmit your application.
+                                                                          HSPA
+All exams are offered only in English, and no translation                 55 W Wacker Dr, Suite 501
+services are available. Accommodations are not provided for               Chicago, IL 60601
+English as a Second Language (ESL).                                       Attn: Examinations
+
+The exam application process works like this:                             Please Note: All Canadian and other non-US
+                                                                          payments must be made by either credit/debit card
+•   Make sure you have the appropriate and most                           or money order made out in US funds (HSPA cannot
+    current application form.                                             accept checks drawn on non-US currencies).
+       Each HSPA certification exam has its own specific
+       application, valid only for that particular examination.   •   Once your application and payment have
+       Carefully review the eligibility requirements for              been received in our office, processing will
+       your exam (as detailed on pages 5- 10) to ensure               take approximately 3-4 weeks.
+       that you meet all the requirements as specified. An               Information on scheduling your exam, available
+       application and fee must be submitted every time                  testing dates and locations, and the testing process
+       you wish to sit for a certification test.                         details will be emailed to the address provided on
+                                                                         the application. Email notifications will be sent within
+•   HSPA does not impose any deadline dates                              24 hours of application processing. Scheduling
+    for the submission of applications, unless an                        information cannot be given by phone.
+    exam is being updated.
+        Complete and submit an application only when you          •   Once you receive your scheduling email it is
+        are ready to be granted a 120 day testing eligibility.        your responsibility to schedule your exam.
+        No testing eligibility extensions are available, so              Information will be provided for you to schedule your
+        please do not submit your application until you are              exam, online or by phone, at the nearest Prometric
+        ready to take the certification exam.                            testing site. Further, it is your responsibility to
+                                                                         arrange your own transportation to/from the testing
+•   All sections of the application must be                              site, arrive on time, and provide acceptable forms
+    completed (unless otherwise specified.)                              of identification. For more information regarding
+        Be sure to clearly print all information on the                  the testing process please see the Examination
+        application. Illegible or cursive writing will lead to           Administration section on page 20.
+        delays and may result in an inability to process your
+        request to take an exam. Any mandatory sections
+        submitted as blank or missing information will
+        result in your application being returned to you. All
+        applications with an applicable hours of experience
+        section must contain a handwritten signature from
+        your manager/supervisor.
+
+•   Payment must be rendered, in full, at the time
+    of the submission of your application.
+        The full exam fee is required for every exam taken
+        (including any retake attempts.) Exam applications
+
+
+16 | HSPA CERTIFICATION HANDBOOK, REVISED JANUARY 2026
+                   EXA M & T EST ING PR O C E SS
+
+Verification of Examination Requirements                            by sending a written notice of the appeal to the Certification
+If hands-on experience (CRCST, CIS, and CER) or clinical            Council within 30 days of the time stamp on the eligibility
+observation (CCSVP) is required for your examination then           decision. Appeals that cannot be resolved to the applicant’s
+documentation of that experience must be provided on the            satisfaction will be forwarded by the Director of Certification
+exam application as indicated. No other documentation               to the Council for review along with any relevant information
+of your experience is acceptable. Additional verification           from the initial review of the application. Written notice of the
+documentation may be requested upon review, such as                 final decision will be sent to the applicant within 30 days
+employment or volunteer verification from the facility where        of the review. The decision of the Certification Council will
+your hours were obtained.                                           be final.
+
+The sections of the application documenting your experience
+                                                                    Falsified & Misleading Application
+                                                                    Documentation
+must be completed by the department’s supervisor who
+                                                                    All information provided by and about you on the exam
+who physically observed and oversaw your work, and
+                                                                    application (and any other subsequent forms submitted in
+must be accrued within the past 3 (CER) or 5 (CRCST, CIS,
+                                                                    relation to the application) must be accurate and correct.
+CCSVP) years. An individual in a leadership role within
+                                                                    If any information provided on an exam application or any
+the department cannot document their own experience.
+                                                                    other document relating to your certification is determined
+They are still required to have their immediate supervisor
+                                                                    to be false or purposefully misleading, HSPA can reject
+complete all required documentation.
+                                                                    your application and disqualify you from future testing. The
+                                                                    HSPA Certification Council will review all such instances
+Provided they are in a position above your own then
+                                                                    and determine the appropriate recourse, including the
+experience hours can be documented by:
+                                                                    invalidation of test results, the revocation of any
+    • Lead Techs, Coordinators, or Supervisors                      certifications which have been granted, and/or the denial
+    • Managers, Chiefs, Directors, or Administrators                of recertification.
+    • Hospital-Based Educators or Trainers
+                                                                    Refunds & Forfeiture of Exam Fees
+Hours cannot be documented by technicians, program                  All requests for refunds must be made within 30 days
+directors, or private instructors. In order to verify experience,   of the start of your testing eligibility and before an exam
+all contact information provided for the manager or                 appointment has been made. All applications further include
+supervisor documenting your hours must be current or                a non-refundable submission fee.
+your application will be rejected. Signatures must further be
+handwritten on all paper forms.                                     Upon applying, you and/or your manager or supervisor may
+                                                                    be asked to provide additional information or documentation
+Hands-on hours can be accumulated on a paid or                      to complete your application. If contacted, you will have
+volunteer basis and you need not be currently employed or           120 days to submit the requested information. Failure to do
+volunteering with a facility in order to test. All hours must       so within this timeframe will result in cancellation of your
+be completed prior to testing, with the exception of those          application, and you will forfeit your exam fee. To apply again,
+testing provisionally for the CRCST exam (see the CRCST             you will be required to submit a new application along with a
+Requirements for the Examination: Full & Provisional                separate exam fee.
+Certification section on page 6).
+                                                                    Once your application has been processed in full, failure
+Applications requiring hands-on experience may be                   to schedule and take an exam within the allotted 120-day
+subject to verification before processing. Once selected            testing eligibility, missing or arriving late for an appointment,
+for verification, an application cannot be processed                or presenting ID that is unacceptable, expired, or does not
+further until the supervisor documenting the applicant’s            match your registered name (as provided on your exam
+hours of experience can be contacted and the experience             application), will prohibit you from testing and effectively end
+confirmed. If the listed supervisor cannot be reached for           your exam eligibility period. Your exam fee will be forfeited
+confirmation, the application will be returned unprocessed.         and you will not be eligible for any refund. The application
+If the supervisor is reached but refutes the information            process must be repeated and full payment submitted, when
+submitted in any way, the application will be sent to the           you are ready to have a new test eligibility granted.
+Certification Council for further investigation and review
+(see the following Falsified & Misleading Application               Change of Name and/or Address
+Documentation section.) Applicants who have submitted a             Any name changes due to marriage, divorce, or other
+completed application and who are notified that they do not         reasons, as well as any corrections needed due to typos/
+meet the eligibility requirements may appeal this decision          misspellings, must be made with HSPA before scheduling
+
+                                                                                      HSPA EXAM TESTING & PROCESS | 17
+                   EXA M & T EST ING PR O C E SS
+
+an exam. Legal name changes must be accompanied by a                made an assessment of the applicant’s condition or disability
+photocopy of a marriage license, divorce decree, or other           must be included with the form and must identify the
+court order. Documentation may be submitted using the               condition or disability and the need for the
+online form found at myHSPA.org, submitted by email to              requested accommodation.
+certification@myHSPA.org, faxed to 312.440.9474, or mailed
+to HSPA, 55 W Wacker Dr, Suite 501, Chicago, IL 60601.              Americans with Disabilities Act Policy Statement
+Failure to change or correct your name prior to testing may         HSPA is committed to complying with all applicable
+result in an inability to test and a forfeiture of all exam fees.   provisions of the Americans with Disabilities Act of 1990, as
+                                                                    amended by the ADA Amendments Act of 2008 (the “ADA,
+If your address changes or needs corrected from what                as amended”). It is HSPA’s policy not to discriminate against
+appears on your scheduling information please contact               any qualified applicant with regard to any term or condition
+HSPA prior to your test date by calling 800.962.8274 or             associated with any examination administered by HSPA.
+emailing certification@myHSPA.org                                   Consistent with this policy, HSPA will offer and conduct all
+                                                                    examinations in a place and a manner in compliance with
+All changes must be made directly with HSPA, name and/or
+                                                                    the ADA, as amended, to assure accessibility to qualified
+address changes cannot be made at the test center.
+                                                                    persons with disabilities. HSPA also will provide a reasonable
+Non-Disclosure Agreement                                            accommodation to a qualified person with a disability, as
+All HSPA examinations are confidential and proprietary.             defined by the ADA, as amended, who has made HSPA
+They are made available to you, the examinee, solely for            aware of his/her disability, provided that the accommodation
+the purpose of becoming certified in the technical area             does not fundamentally alter the measurement of the skills
+referenced in the title of the exam. You are expressly              or knowledge associated with the examination and does not
+prohibited from recording, copying, reproducing, disclosing,        constitute an undue hardship on HSPA.
+publishing, or transmitting this examination, in whole or
+in part, in any form or by any means, verbal or written,            HSPA also will not discriminate against any person because
+electronic or mechanical, for any purpose, without the              of their known association or relationship with any person
+express written permission of HSPA.                                 with a known or perceived disability.
+
+Use of Personal Information                                         HSPA encourages any examination applicant with a disability
+The information provided to HSPA on your exam application,          to come forward and request a reasonable accommodation.
+and in regard to your certification exam, will be used              Any examination applicant with a disability who believes
+in accordance of HSPA’s Confidentiality Policy on                   they need a reasonable accommodation to participate in the
+page 30. If you request and are granted special testing             examination should contact the HSPA Exams Department.
+accommodations (see the following Applicants with a
+Disability section) HSPA will disclose personal information         Procedure for Requesting an Accommodation
+to third parties as necessary to administer your examination.       Upon receipt of a request for an accommodation, HSPA’s
+This may include such information as your disability status,        Exams Department will contact the examination applicant,
+medical condition, or any political, religious, or philosophical    or their authorized personal representative, to discuss and
+beliefs which require accommodation.                                identify the precise limitations resulting from the disability
+                                                                    and the possible accommodation that HSPA might provide
+Applicants with a Disability                                        to help overcome those limitations.
+Please notify HSPA in writing at the time of application if you
+wish to request testing accommodations.                             The determination regarding what might be a reasonable
+                                                                    accommodation for an applicant claiming to have a disability
+In accordance with the “Americans with Disabilities                 in order to assure equal and fair access to the examination
+Act” (ADA), HSPA will arrange to provide special testing            being administered will be made on a case-by-case basis.
+accommodations for those individuals with a condition or            HSPA will determine the feasibility of any accommodation,
+disability as defined under the ADA. Accommodations will            including the specific accommodation requested by the
+be provided at a designated testing center at no additional         applicant, taking into account all relevant circumstances
+cost to the applicant. If you believe that you qualify for          including, but not limited to: the nature of the claimed
+an accommodation pursuant to the ADA, the Special                   disability; the nature and cost of the accommodation;
+Accommodations Request form can be found online                     HSPA’s overall financial resources and organization; and
+at myHSPA.org                                                       the accommodation’s impact on certification operations
+                                                                    and security. Based upon the circumstances of the case,
+Documentation from an appropriate professional who has              HSPA may provide: appropriate auxiliary aids or services
+
+
+18 | HSPA CERTIFICATION HANDBOOK, REVISED JANUARY 2026
+                        EXAM & TESTING PROCESS
+
+for an applicant with a sensory, manual, or speaking              You must schedule an exam a minimum of 48 hours prior
+impairment; and/or modifications to the manner in which           to your desired test time. Seating is available on a first
+the test is administered. HSPA will seek to determine             come, first served basis, and it is strongly recommended to
+an accommodation that best ensures that the test is               schedule all appointments at least 45 days earlier than your
+administered: to reflect the aptitude, achievement level,         eligibility expiration. If you wait to schedule until the end of
+or whatever other factor the examination purports to              your eligibility you may face seating limitations and even run
+measure, rather than the disability of an applicant; to assure    the risk of your local center not having any openings, thereby
+accessibility in the facility where the examination               forfeiting your exam fee.
+is administered.
+                                                                  A confirmation letter can be printed or emailed from the
+HSPA will inform the applicant of its decision pertaining         Prometric website after you make your appointment. The
+to the accommodation request. If the accommodation                confirmation letter is for your records and is not required
+request is denied, the applicant may appeal the decision          in order to take the examination. Applicants are solely
+by submitting a written statement to HSPA’s Certification         responsible for making and keeping their scheduled
+Council explaining the reasons for the request. If the request    examination appointment date. Your exam appointment can
+on appeal is denied, that decision is final.                      be verified via Prometric’s website or toll free number.
+
+Procedure for Reporting Discrimination                            Rescheduling Your Appointment
+An applicant who has questions regarding this policy              An appointment can be rescheduled no later than noon
+or believes that they have been discriminated against             EST, three (3) business days in advance of your test date.
+based upon a disability should notify HSPA’s Certification        (For example: an appointment on Wednesday cannot be
+Council. All such inquiries or complaints will be treated as      rescheduled after 12:00 noon EST on Friday; an appointment
+confidential to the extent permissible by law.                    on Saturday, Sunday or Monday cannot be rescheduled after
+                                                                  12:00 noon EST on Wednesday.)
+
+SCHEDULING YOUR EXAM                                              If an exam is canceled within this time-frame, the window is
+All HSPA certification exams are administered by the              forfeit and the applicant would need to reapply and submit
+Prometric Testing Company. Once your exam application             the applicable fees.
+has been received and processed by HSPA you will be sent
+the information necessary to schedule an exam date with           Appointments can be rescheduled online (available 24 hours
+Prometric, either by phone or online.                             a day) or by phone (available Mon-Fri, 9am to 5pm EST.) In
+                                                                  order to reschedule an exam you will need your Prometric
+When you receive your scheduling email verify all                 confirmation number. Any additional fees are paid directly
+information for accuracy. If any changes need to be made          to Prometric at the time of rescheduling.
+to your name they must be done before scheduling an
+appointment. Your first and last name(s) as listed on your        Missed Exams
+letter/email must match exactly the name presented on your        Candidates who fail to show for a scheduled exam will be
+identification at the testing center. Middle names/initials are   considered a No-Show and will forfeit their application and
+not important and will not be checked. For example:               payment. A new application and additional exam fee must
+                                                                  then be submitted to HSPA before a new appointment can
+    If the Name on Your ID is:    Then it Should Appear as:       be scheduled.
+    • John A. Doe                 • John Doe
+    • Jane B. Doe-Smith           • Jane Doe-Smith                Candidates who arrive later than their scheduled exam start
+    • John C. Doe Jones           • John Doe Jones                time are subject to availability, and may not be able to take
+    • Jane Ann D. Doe             • Jane Ann Doe                  their exam. They will then be considered a No-Show and
+    • John E. Doe Jr              • John Doe Jr                   required to reapply and repay for a new testing eligibility.
+    • J. Francine Doe             • J. Francine Doe
+                                                                  Candidates who appear at the testing center without valid
+You may schedule an appointment to take the examination           identification (see Examination Administration, page 20) will
+at your convenience any day the testing center is open            not be permitted to test. Likewise, candidates whose first
+(typically at least 6 days a week) within your 120-day testing    and last names, as listed on their identification, do not match
+eligibility. Please be aware that no extensions will be           the information they registered with will not be permitted
+granted, regardless of circumstance.                              to test. If you are unable to test due to invalid identification
+                                                                  you will then be required to reapply and pay the full fee for
+                                                                  another examination period.
+
+                                                                                    HSPA EXAM TESTING & PROCESS | 19
+                EXAM POLICIES & PROCEDURES
+
+Reapplying for Examination                                            • Non-expired Employee ID Card
+If for any reason you need to retake an exam you may do so            • Non-expired Military ID card
+by submitting a retake application (available at myHSPA.              • Non-expired Student ID card
+org/certification and sent with your exam results) and full       All other forms of identification (credit cards, check cashing
+exam fee. For more information please see the Retesting &         cards, voter registration cards, social security cards, etc.) are
+Maximum Number of Exam Attempts section on page 23.               not valid, and if presented will not be accepted. Likewise,
+                                                                  the above acceptable identifications will not be accepted if
+                                                                  they are expired or do not contain your photo, signature and
+EXAMINATION ADMINISTRATION                                        matching name.
+All HSPA certification exams are administered exclusively
+through Prometric Testing, the global leader in technology        Failure to have the necessary identification on site for
+enabled testing and assessment services for information           scheduled appointments, or if the photo identification
+technology certification, academic admissions, and                shown does not match exactly to the records submitted
+professional licensure and certifications. Prometric has          from your original application (or updates made before an
+a global network of site-based testing facilities, giving         exam was scheduled), will prohibit you from sitting for the
+convenient access, as well as a wide selection of times and       exam, forfeiting the application and fees. The application
+dates for testing, to test takers anywhere in the world. With     process will then have to be repeated for further certification
+more than 20 years of experience, Prometric has unrivaled         attempts including the submission of another full exam fee.
+reach and industry experience. Each year, Prometric
+delivers an average of 10 million exams for more than 400         Please remember, failure to schedule and take an exam
+organizations around the world. Of those more than 65 of the      within the allotted 120 day window, missing or arriving late
+world’s leading healthcare organizations trust Prometric to       for an appointment, or presenting ID that is unacceptable,
+provide secure, reliable testing and assessment solutions on      expired, or does not match your registered name, will all
+their behalf. The partnership between HSPA and Prometric          prohibit you from testing and effectively end your exam
+offers the only secure, daily examination process within the      eligibility period. Your exam fee will be forfeited and the
+Sterile Processing field.                                         application process must be repeated.
+
+For information regarding international testing and a             Personal & Prohibited Items
+list of international locations please visit                      Wear comfortable, layered clothing as test center
+www.prometric.com/hspa.                                           temperatures may vary. Any clothing or jewelry items allowed
+                                                                  to be worn in the test room must remain on your person at
+All exams are offered only in English, and no translation         all times. Removed clothing or jewelry items must be stored
+services are available. Accommodations are not provided for       in your locker. If you are noise sensitive, earplugs or noise-
+English as a Second Language (ESL).                               blocking headphones may be available at the testing center
+                                                                  (ask the test administrator for a pair.)
+What to Bring to the Test Center
+When arriving to take your exam, the Prometric                    No personal belongings are allowed into the testing lab. A
+representative on site will ask for one form of physical ID       private locker will be provided for you in which to store your
+showing each of your current photo, signature, and a              personal effects including, but not limited to: outerwear, hats,
+valid expiration date. Any form of ID presented must be           food, drinks, purses, wallets, briefcases, notebooks, pagers,
+current and non-expired, and exactly match the first and          cell phones, keys, coins, recording devices, and photographic
+last name(s) provided on your application and appearing on        equipment. You are not permitted to bring anything but your
+your scheduling letter. Any typos/misspellings or change of       ID and locker key into the testing lab. Calculators will not be
+name(s) due to marriage, divorce, or other reasons must be        necessary, but writing material will be provided to you for
+made with HSPA prior to scheduling an exam.                       any notes you wish to make while testing. All writing material
+                                                                  is collected at the end of your exam and may not be removed
+Make sure to bring at least one physical form of identification   from the testing center.
+from the following List of Acceptable Identification (all of
+which must have each a current photo, signature, and a            While you are welcome to take as many breaks as you wish
+valid expiration date):                                           while testing, the clock will keep running on your exam and
+    • Non-expired Driver’s License                                you cannot access any cell phones, notes, or study materials,
+    • Non-expired State/Federal Government ID Card                nor leave the testing facility.
+    • Non-expired Passport
+
+
+20 | HSPA CERTIFICATION HANDBOOK, REVISED JANUARY 2026
+                EXAM POLICIES & PROCEDURES
+
+Taking the Test                                                  buttons. You can select a question to return to later with the
+You must arrive for your test a minimum of 30 minutes prior      “Mark” button and return to marked or unmarked questions
+to your scheduled start time. Candidates who arrive later        at any time during the exam. When you are completely
+than their scheduled exam start time, for any reason, are        finished you can conclude the exam by selecting “End”.
+subject to availability and may not be able to take the exam,    Once you have ended the exam it cannot be re-launched, so
+resulting in a No-Show, thereby forfeiting the exam fee. If      please be sure you are finished before doing so.
+someone else is transporting you to the testing center please
+be aware that persons not scheduled to take a test are not       A brief, optional survey follows the exam after which you will
+permitted to wait in the test center.                            receive a pass/fail notification (both on screen and from the
+                                                                 test administrator.)
+You will be given a list of test center rules and regulations
+and be asked to check all personal belongings in a private       Cancellation of Examinations Due to Bad
+locker. You must keep your ID and locker key with you at all
+                                                                 Weather or Other Emergencies
+                                                                 Sometimes unforeseen circumstances, such as bad weather,
+times, and nothing else. If you need access to an item stored
+                                                                 electrical failure, or other emergencies, may require a
+in your locker during a break, such as food or medicine, you
+                                                                 test center to unexpectedly close. Should this happen,
+must inform the test proctor before you retrieve the item. You
+                                                                 Prometric will make every effort to contact you in advance
+are not allowed to access any prohibited items, such as cell
+                                                                 of your appointment. Prometric will try contacting you by
+phones, notes, or study materials.
+                                                                 e-mail and by telephone, so please make sure that the
+                                                                 contact information you provide during the scheduling and
+All individuals testing will be required to have their
+                                                                 registration process is accurate. You may also check for test
+photograph taken at the testing center before they are
+                                                                 site closures by calling Prometric.
+permitted to test. These photographs will only be used by
+HSPA for verification purposes. Failure to comply with this
+                                                                 Should your test center unexpectedly close for any reason,
+mandatory requirement will result in the forfeiture of your
+                                                                 you will be contacted by the Prometric rescheduling
+exam and any fees paid.
+                                                                 department within 48-72 hours to reschedule
+                                                                 your appointment.
+Prior to every entry to the testing lab you will be scanned
+with a metal detector wand and asked to empty and
+                                                                 If a testing center is open for testing and you choose not to
+turn your pockets inside out to confirm that you have no
+                                                                 appear for your appointment, your fee will be forfeited. You
+prohibited items. If you refuse, you cannot test. You will be
+                                                                 must then reapply for your examination and pay another full
+continuously monitored by video, physical walk-throughs,
+                                                                 examination fee.
+and the observation window during your test. All testing
+sessions are video and audio recorded.
+                                                                 Cheating & Misconduct
+                                                                 If a Prometric test proctor suspects or determines that
+You may take unscheduled breaks at any time during your
+                                                                 you have engaged in inappropriate conduct during the
+exam, but the test clock will continue to run. Repeated or
+                                                                 examination (such as, but not limited to, giving or obtaining
+lengthy departures from the test room will be reported by
+                                                                 unauthorized information or aid; accessing cell phones,
+the test center administrator.
+                                                                 notes, or study materials; unauthorized exiting of the testing
+                                                                 facility; attempting to test for someone else; removing or
+Once seated in the testing lab the computer will have a
+                                                                 attempting to remove note paper from the testing center;
+screen asking you to verify that you are the person whose
+                                                                 abusive or inappropriate behavior towards a test center
+name is listed. Click “Yes” to launch the test, unless you are
+                                                                 employee or fellow test taker; etc) your examination session
+not the person whose name appears. Clicking “No” will end
+                                                                 can be terminated and you will be unable to complete your
+the exam.
+                                                                 examination. Any and all suspicious behavior will be reported
+                                                                 to HSPA and reviewed by the Certification Council.
+A 15 minute tutorial describing how to take the computer
+based exam precedes the test and is also available online
+                                                                 Candidates are expressly prohibited from recording, copying,
+at myHSPA.org Time spent reviewing the tutorial does not
+                                                                 reproducing, disclosing, publishing, or transmitting any
+affect the allotted time for the actual examination. When
+                                                                 HSPA examination, in whole or in part, in any form or by
+finished with the tutorial click “End” to launch your exam.
+                                                                 any means, verbal or written, electronic or mechanical, for
+                                                                 any purpose. Anyone caught or suspected of violating these
+All questions are multiple choice and can be marked for
+                                                                 guidelines will be reported to HSPA and reviewed by the
+review and returned to later. You can move forward and
+                                                                 Certification Council.
+backward through the exam using the “Back” and “Next”
+
+                                                                            HSPA EXAM POLICIES & PROCEDURES | 21
+                 EXAM POLICIES & PROCEDURES
+
+The HSPA Certification Council will review all such instances       Determination of a Passing Score
+of misconduct, cheating, or alleged cheating. As described          The CRCST, CIS, CER, and CHL exams each have a total of
+in the disciplinary policy, the Certification Council will          150 multiple choice questions. Each examination includes
+determine the appropriate recourse, up to and including the         125 scored (operational) questions and 25 unscored (pretest)
+invalidation of the results of your examination, the revocation     questions. The pretest questions cannot be distinguished
+of any certifications which have been granted, and/or your          from those that are scored, so it is important that you answer
+temporary or permanent disqualification from future testing         all questions to the best of your ability. When an exam is
+with HSPA.                                                          scored, candidates are awarded one point for every correct
+                                                                    answer and zero points for incorrect answers to produce a
+                                                                    raw score. Your pass/fail status is determined by the total
+TESTING INTEGRITY AND NO-TOLERANCE                                  number of scored questions you answer correctly. (Pretest
+POLICY                                                              questions are analyzed for statistical and psychometric
+                                                                    performance prior to their use as operational questions and
+HSPA maintains the highest standards of professional
+                                                                    are not used for scoring purposes.)
+integrity. To ensure the validity of our credentials and a fair
+testing environment for all candidates, we enforce a strict
+                                                                    The passing points for the CRCST, CIS, CER, and CHL exams
+No-Tolerance Policy regarding prohibited materials and
+                                                                    were established using a criterion-reference technique.
+electronic devices.
+                                                                    The methodology used to set the minimum passing scores
+                                                                    for each exam was the Angoff procedure, supplemented
+During the examination, candidates are strictly prohibited
+                                                                    by the Beuk Relative-Absolute Compromise method.
+from utilizing notes or accessing unauthorized materials,
+                                                                    This universally accepted psychometric procedure uses
+and from accessing any electronic devices or phones. This
+                                                                    content experts to estimate the passing probability of each
+includes checking, holding, or looking at a phone for any
+                                                                    question on the examination. These estimates and difficulty
+reason without permission from the test proctor.
+                                                                    predictions are analyzed by psychometricians to provide a
+                                                                    recommended passing point to HSPA’s Certification Council
+If a test proctor identifies a candidate utilizing notes or
+                                                                    for approval.
+accessing a mobile phone during the examination or any
+unscheduled breaks, the examination will be stopped                 CRCST, CIS, CER & CHL Examination Results
+immediately. The candidate will be escorted from the testing        After you have finished an exam and completed the survey
+area and the exam will be marked as “Fail”. No refunds or           evaluating your testing experience, you will receive an
+credits will be issued. In accordance with our commitment           on-screen Pass/Fail notification for the CRCST, CIS, CER,
+to professional ethics, any individual found in violation of this   and CHL examinations. Within 48 hours of completing the
+policy will be permanently barred from seeking certification        test, this notification will also be emailed to the address
+with HSPA.                                                          you provided to the testing company when scheduling your
+                                                                    appointment.
+EXAMINATION RESULTS                                                 If you achieve a passing result, within two weeks HSPA will
+Upon completion of your exam you will be notified at the test
+                                                                    mail you a certification package containing your certificate
+center whether you have passed. Upon passing your exam
+                                                                    and information on maintaining your new certification. If
+a certification package containing your new certification
+                                                                    you do not achieve a passing result, HSPA will provide your
+documents will be mailed to you within two weeks. If you
+                                                                    result report and retake information in your online portal.
+do not pass, an exam result report, along with information
+                                                                    Result reports include an overview of each of an exam’s
+on retesting, will be available in your online portal. An email
+                                                                    knowledge domains. These section scores will show your
+will be sent to you within two (2) business days once it is
+                                                                    performance as “At or Above”, “Below”, or “Well Below” in
+available. For security purposes, test results cannot be given
+                                                                    order to indicate your areas of strength and weakness. HSPA
+by email or phone.
+                                                                    does not provide percentage scores.
+Upon becoming certified, and with every annual renewal,
+                                                                    For more information regarding what areas each of the
+you will be issued a certificate for each certification you hold.
+                                                                    section scores cover please see the CRCST, CIS, CER, and
+The certificate(s) will detail the scope and dates of
+                                                                    CHL Content & Composition sections on pages 4-15, and
+your certification(s), and can be verified online at
+                                                                    the Exam Content Outlines, available online at myHSPA.org/
+https://verify.myHSPA.org
+                                                                    certification.
+
+
+
+
+22 | HSPA CERTIFICATION HANDBOOK, REVISED JANUARY 2026
+                 EXAM POLICIES & PROCEDURES
+
+Please Note: Section score diagnostic information on a             When you are ready to test again simply submit the retake
+failing result report should be interpreted with caution. The      application provided with your exam score report, along with
+knowledge domain area scores are not used to determine             the $140 exam fee.
+Pass/Fail decision outcomes; they are only provided to offer
+a general indication regarding your performance in each            Examination Irregularities
+knowledge domain. The examination is designed to provide           If you believe one or more items on the test to be incorrect
+a consistent and precise determination of a candidate’s            or in some way invalid, a written/electronic appeal must
+overall performance and is not designed to provide complete        be submitted within 30 days of taking the examination. You
+information regarding a candidate’s performance in each            must provide as much detail as you remember about the
+knowledge domain.                                                  item(s) in question and your reason for challenging their
+                                                                   accuracy.
+
+CCSVP Examination Results                                          All item appeals will be reviewed by the HSPA Certification
+The CCSVP exam has a total of 100 multiple choice                  Council. A thorough review of the item(s) in question will
+questions, all of which are scored (operational.) When an          be conducted and a written synopsis of the board’s findings
+exam is scored, candidates are awarded one point for every         will be issued. If one or more items are found to be in any
+correct answer and zero points for incorrect answers to            way inaccurate they will be corrected or replaced on the
+produce a raw score. Your pass/fail status is determined by        certification exam and your score will be
+the total number of scored questions you answer correctly.         adjusted accordingly.
+
+After you have finished the CCSVP exam and completed the
+survey evaluating your testing experience, you will receive        Verification of Computer
+an on-screen Pass/Fail notification within 24 hours of             Examination Results
+completing the test, this notification will also be available in   If you do not achieve a passing score on your exam you may
+the online portal.                                                 request that your test be re-graded to verify the reported
+                                                                   results. However, you should note that every Prometric
+If you achieve a passing result on the CCSVP exam you will         record is scored twice before releasing the results. Therefore,
+receive a passing notification, certificate, and information       the likelihood of misscoring is remote. Requests must be
+on maintaining your new certification. If you do not achieve       made within 30 days of taking the examination and are
+a passing result, HSPA will provide your result report and         subject to a processing fee, payable directly to the Prometric
+retake information in your online portal.                          testing company.
+
+For more information regarding what areas the CCSVP                Appeals of Examination Results
+exam covers, please see the CCSVP Content & Composition            Candidates who fail the exam may file an appeal of exam
+section on page 14.                                                results based on: examination procedures that fail to comply
+                                                                   with the Certification Council’s established policies or
+Duplicate Examination Result Reports                               alleged testing conditions severe enough to cause a major
+Current certificants may request a duplicate Examination           and significant disruption of the examination process.
+Result Report within 7 years of their original test date. Non-
+certified or lapsed certificants may request a duplicate report    Appeals must be made in writing within 30 days of the
+within 3 years of their original test date.                        date on the individual’s score results. Appeals that are not
+                                                                   resolved by the Director of Certification to the candidate’s
+Re-Testing                                                         satisfaction will be forward to the Certification Council for
+An applicant who fails any HSPA exam must wait a minimum           review along with any other relevant information. Written
+of 6 weeks before being allowed to retest. The applicant           notice of the final decision will be sent to the applicant
+may submit a retake application as soon after testing as they      within 30 days of the review. The decision of the Certification
+wish, but their eligibility will begin 6 weeks after their last    Council will be final.
+exam date.
+                                                                   Release of Scores to Program Officials
+The rationale for this waiting period is to ensure that there      HSPA will only release exam results directly to you, in your
+are a sufficient number of test forms available on an annual       online portal. An email notice will be sent to your primary
+basis so that candidates will not be exposed to any given          email on file once the report is available. Pass/Fail scores are
+form more than twice before it is retired. HSPA updates            not available orally or by email. Exam scheduling information
+examination forms annually.                                        and pass/fail results will not be provided to 3rd parties
+                                                                   without your prior express written consent. Upon request
+
+                                                                             HSPA EXAM POLICIES & PROCEDURES | 23
+                 EXAM POLICIES & PROCEDURES
+
+HSPA will verify an individual’s current certification status         ACE* recertification requires ongoing CRCST
+(including their certification effective and expiration dates)        recertification, and attendance at HSPA’s annual
+to any inquiring party, but will not release further details of       Educator’s Update at least once every two years.
+your examination(s), including exam scores or the number of
+                                                                      CHMMC* recertification requires 6 CE credits per year;
+exam attempts, without your consent. For more information
+                                                                      credits must focus on information and advancements
+please see HSPA’s Confidentiality Policy on page 30.
+                                                                      relevant to materials management and be of a
+                                                                      technical nature.
+MAINTAINING CERTIFICATION                                             *ACE and CHMMC certifications are no longer offered by HSPA, but
+Certification maintenance is required for all HSPA                    can be maintained by anyone possessing the credentials, as long as
+certification holders in order to promote ongoing learning            their recertification requirements are met annually.
+and education. Thanks to frequent advances in medicine
+and instrumentation, the Sterile Processing profession, like      Please Note: All CE credits must have occurred within the
+most medical fields, is rapidly evolving. As such all HSPA        year prior to your renewal date and be dated after your
+certifications are time-limited to one year, during which the     most recent renewal/certification date. Renewals cannot be
+certification holder must show they have pursued continuing       processed until all required credits and fees have
+education and development.                                        been received.
+
+To remain valid, each certification must be maintained            Certificants who have submitted a completed renewal
+through the certification renewal process of submitting           application and who are notified that they do not meet the
+Continuing Education (CE) credits and applicable renewal          recertification requirements may appeal this decision by
+processing fees. Certification renewals must be received          sending a written notice of the appeal to the Certification
+no later than the last day of the anniversary month of your       Council within 30 days of the date of the adverse decision.
+CRCST certification. Any additionally held certifications will    Any appeals that cannot be resolved to the certificant’s
+also renew that same month (and will require additional CE        satisfaction will be forwarded by the Director of Certification
+credits, but no additional fees.)                                 to the Certification Council for review along with any relevant
+                                                                  information from the review of the renewal application.
+Recertification Requirements                                      Written notice of the final decision will be sent to the
+In addition to an annual $50 renewal fee, all certified           certificant within 30 days of the review. The decision of the
+individuals are responsible for submitting the following in       Certification Council will be final.
+order to renew each of their certifications annually:
+                                                                  Types of Continuing Education Accepted
+    CRCST recertification requires 12 CE credits per year;
+                                                                  There are several ways of achieving Continuing Education
+    credits must focus on information and advancements
+                                                                  (CE) credit and you may use any combination of hours
+    relevant to the SP field and be of a technical nature.
+                                                                  accumulated. The following are the four categories of CE
+    CIS recertification requires current CRCST status,            available, and further detailed information on each category
+    plus 6 additional CE credits per year; credits must           can be found on the CE Submission Form online
+    focus on information and advancements relevant to             at myHSPA.org/certification.
+    instrumentation and be of a technical nature.
+                                                                  CE credit is to be accrued in hour increments: 1 hour equals
+    CHL recertification requires current CRCST status, plus
+                                                                  1 CE credit, ½ hour equals ½ CE credit, and ¼ hour equals ¼
+    6 additional CE credits per year; credits must focus on
+                                                                  CE credit.
+    information and advancements relevant to management
+    or supervisory topics.
+                                                                      1. HSPA Educational Offerings
+    CER recertification requires 6 CE credits per year;                   a.	 Online lesson plans containing a reading and
+    credits must focus on information and advancements                    		 short quiz: CE amounts vary (automatically
+    relevant to endoscopes and be of a technical nature.                  		 applied to your account upon passing)
+                                                                          b.	 Online webinars containing a video and short
+    CCSVP recertification requires 6 CE credits per year;
+                                                                          		 survey: CE amounts vary (automatically applied
+    credits must focus on information and advancements
+                                                                          		 to your account upon passing; some exceptions
+    relevant to the CS field and be of a technical nature.
+                                                                          		 apply)
+    FCS recertification requires ongoing                                  c.	 Online podcasts containing an audio file and
+    CRCST recertification.                                                		 short quiz: CE amounts vary (automatically
+                                                                          		 applied to your account upon passing)
+
+
+24 | HSPA CERTIFICATION HANDBOOK, REVISED JANUARY 2026
+            EXAM POLICIES & PROCEDURES
+
+    d.	 Annual Conference & Expo: CE amounts vary                       c.	 Please submit a copy of the course description
+    		 (automatically applied to your account upon                      		 from the institution’s catalog or a copy of the
+    		 attending)                                                       		 course syllabus or learning objectives. A copy
+    e. Local Chapter Events: CE amounts vary (you                       		 of your final grade transcripts must be included
+    		 must submit a valid certificate of completion)                   		 and contain the name and location of the school,
+    		 Additional rates may apply. Please check                         		 the topic studied, dates attended, length of 		
+    		 MYHSPA.org for further information.                              		 course, and proof of passing the course with a C
+                                                                        		 or better.
+2. In-Service or Staff Meetings
+     a.	 Submission of any in-services or staff meetings        Revocation of Certification
+         must be provided on either hospital letterhead or      If all required CE documents and fees are not received by
+         using the enclosed In-Service Submission Form.         your certification expiration date, your certification(s) will
+     b.	 All topics must be directly related to Sterile         be suspended and you will be considered non-certified.
+         Processing job performance.                            HSPA allows for a 6 week grace period during which you
+     c.	 Any education worth 3 or more credits requires         may submit your past-due CE credits and fees. During this
+         a certificate of completion, or a list of the topics   suspension period you are not considered certified and
+         covered.                                               cannot use the title of CRCST, CER, CIS, CHL, CCSVP, or any
+                                                                other designation you may normally hold with HSPA.
+3. Industry Professional Education
+     a.	 Vendors and other organizations may offer pre-         If all required past-due CE credits and certification fees are
+         approved educational opportunities either online       received within the 6 week grace period your certification(s)
+         or in-person.                                          will be reinstated. If you fail to submit all necessary renewal
+     b.	 A list of opportunities can be found at                fees and credits during the 6 week grace period you will
+        myhspa.org/certification/authorized-ce-providers/       no longer be able to renew. No further extensions will be
+    c.	 Please submit a score sheet or certificate of           available. You would then be required to retake any and all
+        completion from the provider which includes             certification exams in order to re-obtain your certification(s).
+        your name, the date of completion, and the CE
+        value achieved.                                         Falsified & Misleading Renewal
+    d.	 If submitting HSPA Lesson Plans graded by your          Documentation
+        supervisor, please include a copy of the quiz,          All information provided by and about you in regard to your
+        your full name, your supervisor’s full name, title,     certification maintenance must be accurate and correct.
+        and signature, and your score. These are worth 1        If any information provided in relation to your certification
+        CE credit each.                                         renewal or any other document relating to your certification,
+                                                                is determined to be false or purposefully misleading HSPA
+4. Meetings, Conferences or Seminars                            can reject your recertification and disqualify you from future
+    a.	 Must be through a recognized professional               certification. The HSPA Certification Council will review all
+    		 organization and be pre-approved for credit by           such instances and determine the appropriate recourse,
+    		 HSPA.                                                    including the revocation of any certifications which have
+    b.	 Please submit a certificate of completion from          been granted and the denial of recertification.
+    		 the provider which includes the event name,
+    		 your name, the date of completion, and the CE
+    		 value achieved.
+
+5. Technical, Community, or Secondary College
+   Courses
+    a.	 Course must directly relate to knowledge
+    		 that can be applied to Sterile Processing job
+    		 performance.
+    b.	 Successful completion of a course is worth 6
+    		 CE credits.
+
+
+
+
+                                                                           HSPA EXAM POLICIES & PROCEDURES | 25
+  CERTIFICATION POLICIES & PROCEDURES
+
+CODE OF CONDUCT                                                          information, unless there is mandate to report or other
+The HSPA Certification Council supports appropriate,                     legal obligation to disclose the information.
+professional standards designed to serve the central                 5.	 Act professionally, and practice with integrity
+service technicians, their employers, and the public. First              and honesty.
+and foremost, certificants give priority to providing central        6.	 Strive to fairly and objectively represent the
+services in a manner that promotes safety, reflects positively           principals of SP and encourage others to act in the
+on the profession, and is consistent with accepted moral,                same professional manner consistent with
+ethical, and legal standards. Certificants have the                      certification standards and responsibilities.
+obligation to:
+                                                                 Use of Certification Credentials
+Section 1: Adherence to HSPA Policies & Requirements             After receiving notification of CRCST, Provisional CRCST,
+   1.	 Adhere to all laws, regulations, policies, and ethical    CIS, CER, CHL, CCSVP or FCS designation, the credential
+       standards that apply to the practice of providing         may be used only as long as certification remains valid and
+       sterile processing and related activities.                in good standing. Individuals may not use any of the above
+   2.	 Follow all certification program policies, procedures,    credentials (or retired credentials such as the CHMMC and
+       requirements and rules. This includes the obligation      ACE) until they have received specific written notification
+       to be aware of and understand these policies and          that they have successfully completed all requirements,
+       requirements.                                             including passing the relevant exam. Certificants must
+   3.	 Comply with the relevant provisions of each               comply with all recertification requirements to maintain use
+       certification.                                            of the credential(s).
+   4.	 Provide accurate and complete information to HSPA
+       concerning certification and recertification.             The use and/or display of the CRCST (or Certified
+   5.	 Make claims regarding certification only with respect     Registered Central Service Technician), Provisional CRCST
+       to the scope for which the certification has been         (or Provisionally Certified Registered Central Service
+       granted.                                                  Technician), CIS (or Certified Instrument Specialist), CER
+   6.	 Not to use the certification in such a manner as          (or Certified Endoscope Reprocessor), CHL (or Certified
+       to bring HSPA into disrepute, and not to make any         Healthcare Leader), CCSVP (or Certified Central Service
+       statement regarding the certification which HSPA          Vender Partner), FCS (Fellow), CHMMC (Concepts in
+       considers misleading or unauthorized.                     Healthcare Materiel Management Certificant), or ACE
+   7.	 Discontinue the use of all claims to certification that   (Approved Certified Educator) acronyms, except as
+       contain any reference to HSPA or the certification(s)     permitted by this policy, is prohibited. Individuals who fail
+       upon suspension or withdrawal of certification.           to maintain certification / recertify or whose certification is
+   8.	 Not to use the certificate or credentials in a            suspended or revoked must immediately discontinue use
+       misleading manner; and to properly use the                of the relevant CRCST, Provisional CRCST, CIS, CER, CHL,
+       certification titles, marks, and logos.                   CCSVP, FCS, CHMMC, or ACE certification mark(s) and
+   9.	 Keep confidential all HSPA examination information;       are prohibited from stating or implying that they hold the
+       including preventing unauthorized disclosures of          certification(s).
+       exam information.
+   10.	Cooperate with HSPA and the Certification Council
+       regarding matters related to the Code of Conduct and
+                                                                 Acceptable Use
+                                                                 Individuals who have earned the CRCST credential may
+       complaint and/or disciplinary investigations.
+                                                                 identify themselves as a “Certified Registered Central
+   11.	Report violations of the Code of Conduct by HSPA
+                                                                 Service Technician” or “CRCST”. Individuals who have earned
+       certificants to the Certification Council.
+                                                                 the Provisional CRCST credential may identify themselves
+                                                                 as a “Provisionally Certified Registered Central Service
+Section 2: Professional Performance
+                                                                 Technician” or “Provisional CRCST”. Individuals who have
+   1.	 Maintain high standards of integrity and conduct, and
+                                                                 earned the CIS credential may identify themselves as a
+       accept responsibility for their actions.
+                                                                 “Certified Instrument Specialist” or “CIS”. Individuals who
+   2.	 Be accountable and responsible for their actions
+                                                                 have earned the CER credential may identify themselves as a
+       and behaviors.
+                                                                 “Certified Endoscope Reprocessor” or “CER”. Individuals who
+   3.	 Foster excellence in Sterile Processing by continually
+                                                                 have earned the CHL credential may identify themselves as
+       seeking to enhance their professional capabilities
+                                                                 a “Certified Healthcare Leader” or “CHL”. Individuals who
+       through continuing education and regular on-the-
+                                                                 have earned the CCSVP credential may identify themselves
+       job training.
+                                                                 as a “Certified Central Service Vender Partner” or “CCSVP”.
+   4.	 Maintain the confidentiality of private and sensitive
+
+26 | HSPA CERTIFICATION HANDBOOK, REVISED JANUARY 2026
+  CERTIFICATION POLICIES & PROCEDURES
+
+Individuals who have earned the FCS credential may identify         Security
+themselves as a “Fellow” or “FCS”. Individuals who have             Certificates include the HSPA certification seal, two
+earned the CHMMC credential may identify themselves as a            signatures, a unique ID number, and are verifiable online to
+“Concepts in Healthcare Materiel Management Certificant”            prevent fraud, forgery, and counterfeiting.
+or “CHMMC”. Individuals who have earned the ACE
+credential may identify themselves as an “Approved Certified        Ownership
+Educator” or “ACE”. These names and acronyms may only be            HSPA retains sole ownership of all certificates.
+used in connection with a certified individual and not with a
+facility, department, or other group.                               Complaints & Investigations
+                                                                    Incidents of alleged misuse of the CRCST, Provisional
+For individuals who hold multiple certifications with HSPA,         CRCST, CIS, CER, CHL, CCSVP, FCS, CHMMC, or ACE
+the following order of display is recommended: CRCST,               names and/or acronyms by a certificant, candidate, or other
+CCSVP, CIS, CER, CHL, CHMMC, ACE, FCS.                              individual will be investigated by the Director of Certification
+                                                                    and referred to the Certification Council Chair for action
+These names and acronyms may be used only as long                   under the Disciplinary Policy as required. Individuals who
+as the relevant certification is valid and in good standing.        are found to be in violation of this policy may be subject to
+Certification is a non-transferable, revocable, limited, non-       disciplinary action under the Disciplinary Policy.
+exclusive license to use the certification designation and is
+subject to compliance with the policies and procedures of
+the Certification Council.                                          Certification Verification
+                                                                    The Director of Certification maintains a database of all
+Certified individuals may not make misleading, deceptive,           active applicants and certificants.
+or confusing statements regarding their certification status.
+Certificants may not suggest that they have expertise               The names of certified individuals and their certification
+outside of the scope of their professional licenses,                status are not considered confidential and will be published
+credentials, and training.                                          by HSPA in the online verification system. The HSPA
+                                                                    headquarters office will also verify certification status
+Certificate                                                         upon request – information released will include the
+Each certificant will receive a certificate specific to each        certificant’s name, certification effective and expiration dates,
+certification. Each certificate will include, at a minimum, the     certification type, and certification status (certified or
+following information:                                              not certified.)
+
+    •   Name of the certified individual                            An up-to-date database of all certificants is maintained
+    •   Unique identification number                                under the oversight of the Director of Certification. The
+    •   Name and Seal of HSPA                                       online verification system will be promptly updated to reflect
+    •   Signatures of the HSPA President and Director               individuals whose certification has expired or has been
+        of Certification                                            suspended or revoked.
+    •   Reference to the scheme, scope and limitations of
+        the certification                                           HSPA will not release further details of your certification(s),
+    •   Effective/Issue date                                        such as pass/fail results or the number of exam attempts,
+    •   Expiration date                                             without your prior written consent. In order to verify
+    •   Disclaimer stating that HSPA retains sole ownership,        your certification through HSPA, online or in writing, the
+        and that the certificate is a copy verifiable online at     requesting party must have your full name and HSPA ID
+        https://verify.myhspa.org                                   number. HSPA will not release your ID number without your
+                                                                    consent; employers or other prospective parties would need
+Individuals who renew their certification will receive access       to obtain that information directly from you.
+to a digital copy of their new certificate, which is printable as
+a PDF document.                                                     Upon becoming certified, and with every annual renewal,
+                                                                    you will be issued a certificate for each certification you
+The care and issuing of uniquely numbered certificates shall        hold. The certificate(s) will detail the scope and dates of your
+be the responsibility of the Director of Certification .            certification(s) and can be verified online at
+                                                                    https://verify.myhspa.org
+
+
+
+
+                                                                    HSPA CERTIFICATION POLICIES & PROCEDURES | 27
+  CERTIFICATION POLICIES & PROCEDURES
+
+Complaints & Disciplinary Actions                                  Complaints
+In order to maintain and enhance the credibility of the            Complaints may be submitted by any individual or
+certification program the Certification Council has adopted        entity. Complaints should be reported to the Director of
+the following procedures to allow individuals to bring             Certification in writing and should include the name of the
+complaints concerning the conduct of individuals who               person submitting the complaint, the name of the person the
+are certificants or candidates for certification of the            complaint is regarding along with other relevant identifying
+Certification Council.                                             information, a detailed description of factual allegations
+                                                                   supporting the charges, and any relevant supporting
+In the event an individual candidate or certificant violates the   documentation. Information submitted during the complaint
+Code of Conduct, certification rules, or certification program     and investigation process is considered confidential
+policies the Certification Council may reprimand or suspend        and will be handled in accordance with the Certification
+the individual or may revoke certification.                        Council’s confidentiality policy. Inquiries or submissions
+                                                                   other than complaints may be reviewed and handled by the
+The grounds for sanctions under these procedures may               Certification Council or its staff members at its discretion.
+include, but are not necessarily limited to:
+                                                                   Upon receipt and preliminary review of a complaint involving
+    1.	 Violation of the Code of Conduct.
+                                                                   a certificant the Director of Certification in consultation with
+    2.	 Violation of established certification policies, rules
+                                                                   the Certification Council Chair may conclude, in their sole
+        and requirements.
+                                                                   discretion, that the submission:
+    3.	 Conviction of a felony or other crime of moral
+        turpitude under federal or state law in a matter related       1. contains unreliable or insufficient information, or
+        to the practice of, or qualifications for,                     2. is patently frivolous or inconsequential.
+        sterile processing.
+                                                                   In such cases, the Director of Certification and Certification
+    4.	 Gross negligence, willful misconduct, or other
+                                                                   Council Chair may determine that the submission does not
+        unethical conduct in the performance of services
+                                                                   constitute a valid and actionable complaint that would justify
+        for which the individual has achieved certification
+                                                                   bringing it before the Certification Council for investigation
+        from HSPA.
+                                                                   and a determination of whether there has been a violation
+    5.	 Fraud or misrepresentation in an initial application or
+                                                                   of substantive requirements of the certification process. If
+        renewal application for certification.
+                                                                   so, the submission is disposed of by notice from the Director
+    6.	 Obtaining, or attempting to obtain, certification or
+                                                                   of Certification and Chair to its submitter, if the submitter is
+        recertification through false or misleading statement,
+                                                                   identified. All such preliminary dispositions by the Chair are
+        fraud, or deceit including but not limited to an
+                                                                   reported to the Certification Council at its next meeting.
+        application or renewal application for certification.
+    7.	 Misrepresentation or falsification of material
+                                                                   This preliminary review to determine if the complaint is valid
+        information in connection with an application,
+                                                                   and actionable will be conducted within 30 calendar days of
+        credentials, certificates, continuing education
+                                                                   receipt of the complaint.
+        documents, or any other document associated with
+        obtaining or maintaining certification status.
+                                                                   If a submission is deemed by the Chair to be a valid and
+    8.	 Unauthorized possession or misuse of
+                                                                   actionable complaint, the Chair shall see that written notice
+        HSPA credentials.
+                                                                   is provided to the candidate/certificant whose conduct has
+Information regarding the complaint process will be available      been called into question. The candidate/certificant whose
+to the public without request via the HSPA web site and/or         conduct is at issue shall also be given the opportunity to
+other published documents. A complete copy of this policy          respond to the complaint. The Chair also shall ensure that
+will be published.                                                 the individual submitting the complaint receives notice that
+                                                                   the complaint is being reviewed by the Certification Council.
+Actions taken under this policy do not constitute
+enforcement of the law, although referral to appropriate           Complaint Review
+federal, state, or local government agencies may be                For each compliant that the Chair concludes is a valid and
+made about the conduct of the candidate or certificant             actionable complaint, the Certification Council authorizes
+in appropriate situations. Individuals initially bringing          an investigation into its specific facts or circumstances to
+complaints are not entitled to any relief or damages by            whatever extent is necessary in order to clarify, expand, or
+virtue of this process, although they will receive notice of the   corroborate the information provided by the submitter.
+actions taken.
+
+
+
+28 | HSPA CERTIFICATION HANDBOOK, REVISED MARCH 2025
+  CERTIFICATION POLICIES & PROCEDURES
+
+The Chair refers the complaint to the Review Committee             The Certification Council reviews the recommendation
+to investigate and make an appropriate determination               of the Review Committee based upon the record of the
+with respect to each such valid and actionable complaint.          investigation. The Certification Council may accept, reject,
+The Review Committee initially determines whether it is            or modify the Review Committee’s recommendation, either
+appropriate to review the complaint under these Procedures         with respect to the determination of a violation or the
+or whether the matter should be referred to another entity         recommended sanction to be imposed. If the Certification
+engaged in the administration of law. The timeline for             Council makes a determination that a violation has occurred,
+responses and for providing any additional information shall       this determination and the imposition of a sanction are
+be established by the Review Committee. The review and             promulgated by written notice to the candidate/certificant,
+investigation will be completed in an appropriate amount of        and to the individual submitting the complaint, if the
+time, not to exceed 6 months, unless there are extenuating         submitter agrees in advance and in writing to maintain in
+circumstances that require an extended time period. The            confidence whatever portion of the information is not made
+Review Committee may be assisted in the conduct of its             public by the Certification Council.
+investigation by HSPA staff or legal counsel. The Certification
+Council Chair exercises general supervision over                   In certain circumstances, the Certification Council may
+all investigations.                                                consider a recommendation from the Review Committee
+                                                                   that the candidate/certificant who has violated the
+Both the individual submitting the complaint and the               certification program policies or rules should be offered
+candidate/certificant who is the subject of the investigation      an opportunity to submit a written assurance that the
+(or his or her employer) may be contacted for additional           conduct in question has been terminated and will not recur.
+information with respect to the complaint. The Review              The decision of the Review Committee to make such a
+Committee, or the Certification Council on its behalf, may at      recommendation and of the Certification Council to accept
+its discretion contact such other individuals who may have         it are within their respective discretionary powers. If such
+knowledge of the facts and circumstances surrounding               an offer is extended, the candidate/certificant at issue must
+the complaint.                                                     submit the required written assurance within thirty days of
+                                                                   receipt of the offer, and the assurance must be submitted in
+All investigations and deliberations of the Review Committee       terms that are acceptable to the Certification Council. If the
+and the Certification Council are conducted in confidence,         Certification Council accepts the assurance, notice is given
+with all written communications sealed and marked                  to the candidate/certificant’s employer and to the submitter
+“Personal and Confidential,” and they are conducted                of the complaint, if the submitter agrees in advance and in
+objectively, without any indication of prejudgment. An             writing to maintain the information in confidence.
+investigation may be directed toward any aspect of a
+complaint which is relevant or potentially relevant. Formal        Sanctions
+hearings are not held and the parties are not expected to          Any of the following sanctions may be imposed by the
+be represented by counsel, although the Review Committee           Certification Council upon a candidate/certificant whom the
+and Certification Council may consult their own counsel.           Certification Council has determined to have violated the
+                                                                   policies and rules of its certification program(s), although
+Determination of Violation                                         the sanction applied must reasonably relate to the nature
+Upon completion of an investigation, the Review Committee          and severity of the violation, focusing on reformation of the
+recommends whether the Certification Council should make           conduct of the individual and deterrence of similar conduct
+a determination that there has been a violation of HSPA            by others:
+Certification Council policies and rules. When the Review
+                                                                       1.	 written reprimand to the candidate/certificant;
+Committee recommends that the Certification Council
+                                                                       2.	suspension of the certificant for a designated
+find a violation, the Review Committee also recommends
+                                                                           period; or
+imposition of an appropriate sanction. If the Review                   3.	suspension of the candidate’s application eligibility for
+Committee so recommends, a proposed determination with                     a designated period; or
+a proposed sanction is prepared under the supervision of               4.	termination of the certificant’s certification; or
+the Chair and is presented by a representative of the Review           5.	termination of the candidate’s application eligibility for
+Committee to the Certification Council along with the record               a designated period.
+of the Review Committee’s investigation.
+                                                                   For sanctions that include suspension or termination, a
+                                                                   summary of the final determination and the sanction with the
+If the Review Committee recommends against a
+                                                                   candidate/certificant’s name and date is published by the
+determination that a violation has occurred, the complaint
+                                                                   Certification Council. This information will be published only
+is dismissed with notice to the candidate/certificant, the
+                                                                   after any appeal has either been considered or the appeal
+candidate/certificant’s employer, the individual or entity who
+                                                                   period has passed.
+submitted the complaint, and the HSPA Board of Directors.
+                                                                  HSPA CERTIFICATION POLICIES & PROCEDURES | 29
+  CERTIFICATION POLICIES & PROCEDURES
+
+Reprimand in the form of a written notice from the Chair            the Appeal Committee. The Certification Council and Appeal
+normally is sent to a candidate/certificant who has received        Committee may consult legal counsel.
+his or her first substantiated complaint. Suspension normally
+is imposed on a candidate/certificant who has received              The Appeal Committee conducts and completes the appeal
+two substantiated complaints. Termination normally is               within ninety days after receipt of the request for an appeal.
+imposed on a candidate/certificant who has received two             Written appellate submissions and any reply submissions
+substantiated complaints within a two year period, or three         may be made by authorized representatives of the member
+or more substantiated complaints. The Certification Council         and of the Certification Council. Submissions are made
+may at its discretion, however, impose any of the sanctions,        according to whatever schedule is reasonably established
+if warranted, in specific cases.                                    by the Appeal Committee. The decision of the Appeal
+                                                                    Committee either affirms or overrules the determination of
+Certificants who have been terminated shall have their              the Certification Council, but does not address a sanction
+certification revoked and shall not be considered for               imposed by the Certification Council. The Appeal Committee
+certification in the future. If certification is revoked, any       will confirm receipt of all communications including the initial
+and all certificates or other materials requested by the            appeal and will provide notice to the appellant of the end of
+Certification Council must be returned promptly to the              the appealshandling process.
+Certification Council.
+                                                                    The Appeal Committee decision is binding upon the
+Appeal                                                              Certification Council, the candidate/certificant who is subject
+Within thirty (30) days from receipt of notice of a                 to the termination, and all other persons.
+determination by the Certification Council that a candidate/
+certificant violated the certification program policies and/or      Resignation
+rules, the affected candidate/certificant may submit to the          If a certificant who is the subject of a complaint voluntarily
+Certification Council Chair in writing a request for an appeal.     surrenders his or her certification at any time during the
+Any candidate/certificant receiving such adverse decision           pendency of a complaint under these Procedures, the
+will receive a copy of this policy along with notification of the   complaint is dismissed without any further action by
+appeal period.                                                      the Review Committee, the Certification Council, or an
+                                                                    Appeal Committee established after an appeal. The entire
+Upon receipt of a request for appeal, the Chair of the              record is sealed and the individual may not reapply for
+Certification Council establishes an appellate body                 HSPA certification. However, the Certification Council may
+consisting of at least three, but not more than five,               authorize the Chair to communicate the fact and date of
+individuals. This Appeal Committee may review one or more           resignation, and the fact and general nature of the complaint
+appeals, upon request of the Chair. No current members              which was pending at the time of the resignation, to or at the
+of the Review Committee or the Certification Council may            request of a government entity engaged in the administration
+serve on the Appeal Committee; further, no one with any             of law. Similarly, in the event of such resignation, the
+personal involvement or conflict of interest may serve on the       certificant’s employer and the person or entity who
+Appeal Committee.                                                   submitted the complaint are notified of the fact and date of
+                                                                    resignation and that Certification Council has dismissed the
+The Appeal Committee may only review whether the                    complaint as a result.
+determination by the Certification Council of a violation
+of the certification program policies and/or rules was
+inappropriate because of:                                           Confidentiality
+                                                                    The Certification Council is committed to protecting
+    1.	 material errors of fact, or                                 confidential and/or proprietary information related to
+    2.	 failure of the Review Committee or the Certification        applicants, candidates, certificants and examination
+        Council to conform to published criteria, policies,         development, maintenance, and administration process. The
+        or procedures.                                              confidentiality policy applies to all HSPA board members,
+Only facts and conditions up to and including the time of the       employees, Certification Council members, committee
+Certification Council’s determination as represented by facts       members, contractors, and other individuals who are
+known to the Certification Council are considered during            permitted access to confidential information.
+an appeal. The appeal shall not include a hearing or any
+similar trial-type proceeding. Legal counsel is not expected        Information about applicants/candidates/certificants and
+to participate in the appeal process, unless requested by           their examination results are considered confidential and
+the appellant and approved by the Certification Council and         may not be disclosed, divulged, or made accessible. Exam
+
+
+30 | HSPA CERTIFICATION HANDBOOK, REVISED JANUARY 2026
+  CERTIFICATION POLICIES & PROCEDURES
+
+scores and/or other confidential information will be released    other individuals will use confidential information solely for
+only to the individual candidate unless a signed release         the purpose of performing services for HSPA.
+is provided or as required by law. Personal information
+submitted by applicants/candidates/certificants with an          This policy is not intended to prevent disclosure where
+application or recertification application is considered         disclosure is required by law.
+confidential. Personal information retained within the
+candidate/certificant database will be kept confidential.
+                                                                 Statement of Nondiscrimination
+Information related to the development, administration and       HSPA and the Certification Council adhere to principles
+maintenance of the examination is considered confidential.       of fairness and due process, and endorse the principles of
+                                                                 equal opportunity.
+Confidential materials include, but are not limited to: an
+individual’s application status, personal applicant/candidate/   HSPA and the Certification Council prohibit discrimination
+certificant information, exam development documentation          against applicants, candidates, certificants, employees and
+(including job analysis reports, technical reports, and cut      applicants for employment, and volunteers on the bases
+score studies), exam items and answers, exam forms, and          of race, color, national origin, age, disability, sex, gender
+individual exam scores.                                          identity, religion, reprisal, political beliefs, marital status,
+                                                                 familial or parental status, sexual orientation, protected
+HSPA and the Certification Council will not disclose             genetic information, or any other status protected by law.
+confidential applicant/candidate/certificant information
+unless authorized in writing by the individual or as required
+by law. If HSPA is required by law to disclose confidential      Certification Complaints
+information, the individual(s) whose information is released     Complaints about the certification process may be submitted
+will be notified to the extent permitted by law.                 by an individual or entity. Complaints should be reported
+                                                                 to the Director of Certification in writing and include the
+Verification of Certification                                    name of the person submitting the complaint and a detailed
+The names of certified individuals and their certification       description of the complaint.
+status are not considered confidential and will be published
+by HSPA (see the Certification Verification Policy, page 29).    A preliminary review to determine if the complaint is
+                                                                 valid and actionable will be conducted by the Director of
+Aggregate Certification                                          Certification in consultation with the Executive Director and/
+Data Aggregate exam statistics (including the number             or Certification Council Chair within 30 calendar days of
+of exam candidates, pass/fail rates, and total number of         receipt of the complaint. If the complaint is deemed valid and
+certificants) will be publicly available. Aggregate exam         actionable the Director of Certification will consult with the
+statistics, studies and reports concerning candidates/           Certification Council to address and resolve the issue.
+certificants will contain no information identifiable with any
+candidate, unless authorized in writing by the candidate.
+
+Confidentiality Agreements
+Applicants for certification will be required to read and
+acknowledge a confidentiality statement as part of the
+application process.
+
+Access to Confidential Information
+Access to confidential information will be limited to those
+individuals who require access in order to perform necessary
+work related to the certification program. Access will be
+granted in compliance with the provisions of the security
+policy. HSPA Board members, employees, Certification
+Council members, committee members, contractors, and
+
+
+
+
+                                                                 HSPA CERTIFICATION POLICIES & PROCEDURES | 31
+                                  TEST DEVELOPMENT
+
+TEST DEVELOPMENT                                                  are analyzed by Prometric to provide a recommended cut
+To establish the framework for the CRCST, CER, CIS, and           score. Lastly, the recommended cut-score is reviewed and
+CHL exams, several focused workshops – each addressing            approved by the HSPA Certification Council.
+a different aspect of the test development process – are
+held. The first workshop, a Job Task Analysis (JTA), involves     The exam Content Outlines, as created through the Job Task
+SP Subject Matter Experts (SMEs) defining the tasks,              Analyses, detail the specific areas of knowledge necessary
+knowledge, and skill sets most pertinent to each certification.   to perform the duties associated with each certification. The
+The results of the JTA are used to create and/or validate         Content Outlines also detail the percentage weight for each
+the content of the exams and ensure that they accurately          of the exam sections. The higher the percentage weight, the
+reflect changes in the profession. A key component of the         more heavily the questions in that area will affect your overall
+Job Analysis is the release of a profession-wide survey           test score.
+completed by hundreds of SP professionals. Survey
+respondents’ participation helps to determine the knowledge       CRCST
+and skill sets deemed most vital to the profession. The SMEs         • HSPA’s SP Technical Manual, 9th Ed (2023)
+use the survey findings to finalize the exam blueprints.             • ANSI/AAMI’s ST79 (2017)
+                                                                     • AORN’s Guidelines for Perioperative Practice (2023)
+Following each JTA, a series of additional workshops are
+held: a Test Specifications meeting, which documents              CIS
+the relative importance of each exam’s content areas and                •   HSPA’s Instrument Resource Manual, 2nd Ed (2024)
+how many items should be written to each objective; Item                •   HSPA’s SP Technical Manual, 9th Ed (2023)
+Writing and Review, which involve the writing of new exam               •   Rick Schultz’s The World of Surgical Instruments
+questions, and the review of the newly-created questions                    (2022)
+and existing exam questions; Form Review, which involves                •   ANSI/ AAMI’s ST79 (2017)
+a final review of the test forms and how the questions on
+the forms work together; and finally, Item Analysis, which        CER
+involves a statistical and analytical review of exam items to        •      HSPA’s Endoscope Reprocessing Manual, 2nd Ed
+help improve the quality and accuracy of the exams.                         (2022)
+                                                                        •   ANSI/AAMI’s ST91 (2022)
+In between the Form Review and Item Analysis, a pilot exam              •   CDC’s Essential Elements of a Reprocessing Program
+is offered for each certification. The performance of pilot                 for Flexible Endoscopes (2017)
+exam participants is measured against a predetermined                   •   SGNA’s Standard of Infection Prevention in the
+standard. For the CRCST, CER, CIS and CHL standard                      •   Gastroenterology Setting (2024), Guidelines for
+setting study the Angoff standard setting method,                           Use of High-Level Disinfectants & Sterilants in the
+supplemented by the Beuk Relative-Absolute Compromise                       Gastroenterology Setting (2017)
+method, is implemented during a two day standard setting
+meeting facilitated by the Prometric testing company. These       CHL
+methods use a SMEs panel to first reach a consensus                  •      HSPA’s SP Leadership Manual, 4th Ed (2024)
+on the acceptable level of knowledge and skill that is               •      HSPA’s SP Technical Manual, 9th Ed (2023)
+expected for passing candidates. SMEs then review each               •      ANSI/AAMI’s ST79 (2017)
+examination item to determine the level of knowledge or              •      AORN’s Guidelines for Perioperative Practice (2023)
+skill that is expected. SMEs ratings and difficulty predictions
+                                                                  Exam Content Outlines are available online
+                                                                  at myHSPA.org/certification
+
+
+
+
+32 | HSPA CERTIFICATION HANDBOOK, REVISED JANUARY 2026
+HSPA’s mission is to promote patient safety worldwide
+ by raising the level of expertise and recognition for
+      those in the Sterile Processing profession.
+
+
+
+COMMUNICATION | EDUCATION | PROFESSIONALISM
+    LEADERSHIP | ADVOCACY | EXCELLENCE
+
+
+
+
+              55 West Wacker Drive, Suite 501
+            Chicago, Illinois 60601 | 312.440.0078
+                    www.myHSPA.org
+

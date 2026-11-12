@@ -1,0 +1,42 @@
+[
+{
+"file": "osha_etool_csupply_chemicals.txt",
+"title": "OSHA Hospitals eTool, Central Sterile Supply: Hazardous Chemicals (HazCom, PPE, eyewash, EtO, H2O2, glutaraldehyde)",
+"url": "https://www.osha.gov/etools/hospitals/central-supply/hazardous-chemicals",
+"fetched": "2026-11-03",
+"licence": "US government work (public domain); paraphrase only, never copied",
+"words": 2800
+},
+{
+"file": "osha_etool_csupply_msd.txt",
+"title": "OSHA Hospitals eTool, Central Sterile Supply: Work-related Musculoskeletal Disorders (reaching/lifting controls)",
+"url": "https://www.osha.gov/etools/hospitals/central-supply/work-related-musculoskeletal-disorders",
+"fetched": "2026-11-03",
+"licence": "US government work (public domain); paraphrase only, never copied",
+"words": 332
+},
+{
+"file": "osha_etool_csupply_slips.txt",
+"title": "OSHA Hospitals eTool, Central Sterile Supply: Slips/Trips/Falls",
+"url": "https://www.osha.gov/etools/hospitals/central-supply/slips-trips-falls",
+"fetched": "2026-11-03",
+"licence": "US government work (public domain); paraphrase only, never copied",
+"words": 151
+},
+{
+"file": "osha_etool_csupply_burns_cuts.txt",
+"title": "OSHA Hospitals eTool, Central Sterile Supply: Burns/Cuts",
+"url": "https://www.osha.gov/etools/hospitals/central-supply/burns-cuts",
+"fetched": "2026-11-03",
+"licence": "US government work (public domain); paraphrase only, never copied",
+"words": 248
+},
+{
+"file": "niosh_ergonomics_about.txt",
+"title": "NIOSH, About Ergonomics and Work-Related Musculoskeletal Disorders",
+"url": "https://www.cdc.gov/niosh/ergonomics/about/index.html",
+"fetched": "2026-11-03",
+"licence": "US government work (public domain); paraphrase only, never copied",
+"words": 455
+}
+]

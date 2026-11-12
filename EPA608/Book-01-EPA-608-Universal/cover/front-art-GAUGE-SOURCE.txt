@@ -1,0 +1,15 @@
+front-art-GAUGE.jpg
+Source:       Pexels photo 6471912, "Person Holding a Pressure Gauge"
+Page:         https://www.pexels.com/photo/person-holding-a-pressure-gauge-6471912/
+File URL:     https://images.pexels.com/photos/6471912/pexels-photo-6471912.jpeg (original, 3823 x 5467 px)
+Photographer: José Andrés Pacheco Cortes (per Pexels photo page 2026-11-12)
+License:      Pexels License (https://www.pexels.com/license/): free for commercial use, modification allowed,
+              attribution not required. Real photograph (not AI).
+Fetched:      2026-11-12
+Checks (full view 2026-11-12): technician's hands on a red/black two-dial refrigerant manifold over a rooftop
+  condenser pad; face turned away, masked, at the frame edge (cropped off on the cover). No brand on the unit.
+  Each gauge face carries a tiny maker mark at the hub (stylised, ~1% of frame): cover_concepts.py
+  softens both hubs with a local blur (retouch_gauge) so nothing is readable. "CLOSED/OPEN" on the valve knob
+  and the generic "R410A CHARGING HOSE 4000PSI BURST" print on the yellow hose are not brands.
+  The pink drink bottle (lower right) is cropped out / under the foot band. Resolution: 3823 px wide
+  -> full-bleed 2550 px front crop at >= 300 DPI. Crop/scale/tone + hub blur only; text composited live.

@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Figure F4: a manifold gauge set with the compound low-side gauge, the high-side gauge, two hand valves and three hoses. Original illustration by the author (EPA 608 Book 1, figures/build_svgs.py). -->
+<!-- Gauge construction, ranges and the blue/red/yellow color convention have no tier-1 cache text (Ch5 FACT-CHECK; printed as a common manufacturing convention, SME pass). Attaching and detaching hoses and gauges is technician work: cfr40_82_152.txt ("Technician"). No pressure scale numbers are printed. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 468 296" width="468pt" height="296pt" font-family="'Liberation Sans', Arial, Helvetica, sans-serif">
+<title>Figure F4: a manifold gauge set with the compound low-side gauge, the high-side gauge, two hand valves and three hoses.</title>
+<defs><pattern id="hatch" patternUnits="userSpaceOnUse" width="5" height="5"><rect width="5" height="5" fill="#ffffff"/><path d="M0,5 L5,0 M-1,1 L1,-1 M4,6 L6,4" stroke="#4d4d4d" stroke-width="0.9"/></pattern><pattern id="hatchlight" patternUnits="userSpaceOnUse" width="6" height="6"><rect width="6" height="6" fill="#ffffff"/><path d="M0,0 L6,6 M-1,5 L1,7 M5,-1 L7,1" stroke="#8c8c8c" stroke-width="0.7"/></pattern><pattern id="cross" patternUnits="userSpaceOnUse" width="5" height="5"><rect width="5" height="5" fill="#ffffff"/><path d="M0,0 L5,5 M5,0 L0,5" stroke="#4d4d4d" stroke-width="0.7"/></pattern><pattern id="hlines" patternUnits="userSpaceOnUse" width="8" height="4"><rect width="8" height="4" fill="#ffffff"/><path d="M0,2 L8,2" stroke="#8c8c8c" stroke-width="0.8"/></pattern><pattern id="dots" patternUnits="userSpaceOnUse" width="6" height="6"><rect width="6" height="6" fill="#ffffff"/><circle cx="1.5" cy="1.5" r="0.8" fill="#8c8c8c"/><circle cx="4.5" cy="4.5" r="0.8" fill="#8c8c8c"/></pattern></defs>
+<rect x="0" y="0" width="468" height="296" fill="#ffffff"/>
+<rect x="134" y="116" width="200" height="30" rx="3" fill="#d9d9d9" stroke="#1a1a1a" stroke-width="1.2"/>
+<text x="234" y="135" font-size="8" text-anchor="middle" fill="#1a1a1a" font-weight="bold">Manifold body</text>
+<rect x="112" y="122" width="22" height="18" rx="2" fill="#ffffff" stroke="#1a1a1a" stroke-width="1"/>
+<line x1="117.5" y1="123" x2="117.5" y2="139" stroke="#1a1a1a" stroke-width="0.6"/>
+<line x1="123" y1="123" x2="123" y2="139" stroke="#1a1a1a" stroke-width="0.6"/>
+<line x1="128.5" y1="123" x2="128.5" y2="139" stroke="#1a1a1a" stroke-width="0.6"/>
+<rect x="334" y="122" width="22" height="18" rx="2" fill="#ffffff" stroke="#1a1a1a" stroke-width="1"/>
+<line x1="339.5" y1="123" x2="339.5" y2="139" stroke="#1a1a1a" stroke-width="0.6"/>
+<line x1="345" y1="123" x2="345" y2="139" stroke="#1a1a1a" stroke-width="0.6"/>
+<line x1="350.5" y1="123" x2="350.5" y2="139" stroke="#1a1a1a" stroke-width="0.6"/>
+<rect x="180" y="98" width="8" height="18" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="1"/>
+<rect x="280" y="98" width="8" height="18" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="1"/>
+<circle cx="184" cy="66" r="32" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.4"/>
+<circle cx="184" cy="66" r="28" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.5"/>
+<line x1="164.91" y1="85.09" x2="168.44" y2="81.56" stroke="#1a1a1a" stroke-width="0.8"/>
+<line x1="159.06" y1="76.33" x2="163.67" y2="74.42" stroke="#1a1a1a" stroke-width="0.8"/>
+<line x1="157" y1="66" x2="162" y2="66" stroke="#1a1a1a" stroke-width="0.8"/>
+<line x1="159.06" y1="55.67" x2="163.67" y2="57.58" stroke="#1a1a1a" stroke-width="0.8"/>
+<line x1="164.91" y1="46.91" x2="168.44" y2="50.44" stroke="#1a1a1a" stroke-width="0.8"/>
+<line x1="173.67" y1="41.06" x2="175.58" y2="45.67" stroke="#1a1a1a" stroke-width="0.8"/>
+<line x1="184" y1="39" x2="184" y2="44" stroke="#1a1a1a" stroke-width="0.8"/>
+<line x1="194.33" y1="41.06" x2="192.42" y2="45.67" stroke="#1a1a1a" stroke-width="0.8"/>
+<line x1="203.09" y1="46.91" x2="199.56" y2="50.44" stroke="#1a1a1a" stroke-width="0.8"/>
+<line x1="208.94" y1="55.67" x2="204.33" y2="57.58" stroke="#1a1a1a" stroke-width="0.8"/>
+<line x1="211" y1="66" x2="206" y2="66" stroke="#1a1a1a" stroke-width="0.8"/>
+<line x1="208.94" y1="76.33" x2="204.33" y2="74.42" stroke="#1a1a1a" stroke-width="0.8"/>
+<line x1="203.09" y1="85.09" x2="199.56" y2="81.56" stroke="#1a1a1a" stroke-width="0.8"/>
+<path d="M166.32,83.68 A25,25 0 0 1 159,66" fill="none" stroke="#1a1a1a" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="184" y1="66" x2="177.16" y2="47.21" stroke="#1a1a1a" stroke-width="1.4"/>
+<circle cx="184" cy="66" r="2.2" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="0.8"/>
+<text x="184" y="80" font-size="7" text-anchor="middle" fill="#1a1a1a">psig</text>
+<circle cx="284" cy="66" r="32" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.4"/>
+<circle cx="284" cy="66" r="28" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.5"/>
+<line x1="264.91" y1="85.09" x2="268.44" y2="81.56" stroke="#1a1a1a" stroke-width="0.8"/>
+<line x1="259.06" y1="76.33" x2="263.67" y2="74.42" stroke="#1a1a1a" stroke-width="0.8"/>
+<line x1="257" y1="66" x2="262" y2="66" stroke="#1a1a1a" stroke-width="0.8"/>
+<line x1="259.06" y1="55.67" x2="263.67" y2="57.58" stroke="#1a1a1a" stroke-width="0.8"/>
+<line x1="264.91" y1="46.91" x2="268.44" y2="50.44" stroke="#1a1a1a" stroke-width="0.8"/>
+<line x1="273.67" y1="41.06" x2="275.58" y2="45.67" stroke="#1a1a1a" stroke-width="0.8"/>
+<line x1="284" y1="39" x2="284" y2="44" stroke="#1a1a1a" stroke-width="0.8"/>
+<line x1="294.33" y1="41.06" x2="292.42" y2="45.67" stroke="#1a1a1a" stroke-width="0.8"/>
+<line x1="303.09" y1="46.91" x2="299.56" y2="50.44" stroke="#1a1a1a" stroke-width="0.8"/>
+<line x1="308.94" y1="55.67" x2="304.33" y2="57.58" stroke="#1a1a1a" stroke-width="0.8"/>
+<line x1="311" y1="66" x2="306" y2="66" stroke="#1a1a1a" stroke-width="0.8"/>
+<line x1="308.94" y1="76.33" x2="304.33" y2="74.42" stroke="#1a1a1a" stroke-width="0.8"/>
+<line x1="303.09" y1="85.09" x2="299.56" y2="81.56" stroke="#1a1a1a" stroke-width="0.8"/>
+<line x1="284" y1="66" x2="277.16" y2="47.21" stroke="#1a1a1a" stroke-width="1.4"/>
+<circle cx="284" cy="66" r="2.2" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="0.8"/>
+<text x="284" y="80" font-size="7" text-anchor="middle" fill="#1a1a1a">psig</text>
+<text x="14" y="34" font-size="9" text-anchor="start" fill="#1a1a1a" font-weight="bold">Low-side gauge</text>
+<text x="14" y="45" font-size="7.5" text-anchor="start" fill="#1a1a1a">Compound gauge: reads pressure</text>
+<text x="14" y="54.38" font-size="7.5" text-anchor="start" fill="#1a1a1a">(psig) and, below zero, vacuum (in</text>
+<text x="14" y="63.75" font-size="7.5" text-anchor="start" fill="#1a1a1a">Hg). Heavy arc = vacuum range.</text>
+<text x="14" y="89" font-size="7.5" text-anchor="start" fill="#1a1a1a" font-style="italic">Commonly blue</text>
+<text x="454" y="34" font-size="9" text-anchor="end" fill="#1a1a1a" font-weight="bold">High-side gauge</text>
+<text x="326" y="45" font-size="7.5" text-anchor="start" fill="#1a1a1a">Pressure only, over a much higher</text>
+<text x="326" y="54.38" font-size="7.5" text-anchor="start" fill="#1a1a1a">range; no vacuum scale.</text>
+<text x="454" y="70" font-size="7.5" text-anchor="end" fill="#1a1a1a" font-style="italic">Commonly red</text>
+<line x1="80" y1="92" x2="151" y2="78" stroke="#4d4d4d" stroke-width="0.5"/>
+<line x1="400" y1="74" x2="317" y2="70" stroke="#4d4d4d" stroke-width="0.5"/>
+<text x="14" y="135" font-size="7.5" text-anchor="start" fill="#1a1a1a">Hand valve (low side)</text>
+<line x1="96" y1="132" x2="111" y2="131" stroke="#4d4d4d" stroke-width="0.5"/>
+<text x="454" y="135" font-size="7.5" text-anchor="end" fill="#1a1a1a">Hand valve (high side)</text>
+<line x1="375" y1="132" x2="357" y2="131" stroke="#4d4d4d" stroke-width="0.5"/>
+<rect x="160" y="146" width="8" height="7" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.9"/>
+<path d="M164,153 C164,190 86,180 86,214" fill="none" stroke="#1a1a1a" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M164,153 C164,190 86,180 86,214" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="230" y="146" width="8" height="7" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.9"/>
+<path d="M234,153 C234,190 234,180 234,214" fill="none" stroke="#1a1a1a" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M234,153 C234,190 234,180 234,214" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="300" y="146" width="8" height="7" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.9"/>
+<path d="M304,153 C304,190 382,180 382,214" fill="none" stroke="#1a1a1a" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M304,153 C304,190 382,180 382,214" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="16" y="216" width="140" height="50" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.8"/>
+<text x="86" y="238.49" font-size="8" text-anchor="middle" fill="#1a1a1a" font-weight="bold">Low-side service port</text>
+<text x="86" y="248.1" font-size="7.5" text-anchor="middle" fill="#1a1a1a">Suction side. Hose commonly blue.</text>
+<rect x="164" y="216" width="140" height="50" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.8"/>
+<text x="234" y="229.12" font-size="8" text-anchor="middle" fill="#1a1a1a" font-weight="bold">Center (utility) hose</text>
+<text x="234" y="238.73" font-size="7.5" text-anchor="middle" fill="#1a1a1a">To a recovery machine, vacuum pump</text>
+<text x="234" y="248.1" font-size="7.5" text-anchor="middle" fill="#1a1a1a">or refrigerant cylinder. Commonly</text>
+<text x="234" y="257.48" font-size="7.5" text-anchor="middle" fill="#1a1a1a">yellow.</text>
+<rect x="312" y="216" width="140" height="50" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.8"/>
+<text x="382" y="233.8" font-size="8" text-anchor="middle" fill="#1a1a1a" font-weight="bold">High-side service port</text>
+<text x="382" y="243.41" font-size="7.5" text-anchor="middle" fill="#1a1a1a">Discharge or liquid line. Hose</text>
+<text x="382" y="252.79" font-size="7.5" text-anchor="middle" fill="#1a1a1a">commonly red.</text>
+<text x="234" y="280" font-size="7.5" text-anchor="middle" fill="#1a1a1a">Never connect the compound gauge to the high side: high-side pressure can exceed its scale.</text>
+<text x="234" y="290" font-size="7.5" text-anchor="middle" fill="#1a1a1a" font-style="italic">Colors are a common manufacturing convention, not a rule; check your own set. Not to scale.</text>
+</svg>

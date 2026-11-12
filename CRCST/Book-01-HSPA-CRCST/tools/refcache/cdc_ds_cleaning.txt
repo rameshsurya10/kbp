@@ -1,0 +1,177 @@
+https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/cleaning.html	fetched 2026-10-28
+Cleaning | Infection Control | CDC
+
+Skip directly to site content
+Skip directly to search
+Skip directly to On This Page
+ An official website of the United States government
+Here's how you know
+Official websites use .gov
+
+A .gov website belongs to an official government organization in the United States.
+
+Secure .gov websites use HTTPS
+
+A lock (  ) or https:// means you've safely connected to the .gov website. Share sensitive information only on official, secure websites.
+
+Infection Control
+EXPLORE THIS TOPIC
+SEARCH
+NOVEMBER 28, 2023
+, VISIT LINK FOR DETAILS.
+For Health Care Providers
+Cleaning
+Guideline for Disinfection and Sterilization in Healthcare Facilities (2008)
+DISINFECTION AND STERILIZATION GUIDELINE | PAGE 8 OF 45 | ALL PAGES
+AT A GLANCE
+
+Cleaning from the Guideline for Disinfection and Sterilization in Healthcare Facilities (2008).
+
+Cleaning
+
+Cleaning is the removal of foreign material (e.g., soil, and organic material) from objects and is normally accomplished using water with detergents or enzymatic products. Thorough cleaning is required before high-level disinfection and sterilization because inorganic and organic materials that remain on the surfaces of instruments interfere with the effectiveness of these processes. Also, if soiled materials dry or bake onto the instruments, the removal process becomes more difficult and the disinfection or sterilization process less effective or ineffective. Surgical instruments should be presoaked or rinsed to prevent drying of blood and to soften or remove blood from the instruments.
+
+Cleaning is done manually in use areas without mechanical units (e.g., ultrasonic cleaners or washer-disinfectors) or for fragile or difficult-to-clean instruments. With manual cleaning, the two essential components are friction and fluidics. Friction (e.g., rubbing/scrubbing the soiled area with a brush) is an old and dependable method. Fluidics (i.e., fluids under pressure) is used to remove soil and debris from internal channels after brushing and when the design does not allow passage of a brush through a channel.445 When a washer-disinfector is used, care should be taken in loading instruments: hinged instruments should be opened fully to allow adequate contact with the detergent solution; stacking of instruments in washers should be avoided; and instruments should be disassembled as much as possible.
+
+The most common types of mechanical or automatic cleaners are ultrasonic cleaners, washer-decontaminators, washer-disinfectors, and washer-sterilizers. Ultrasonic cleaning removes soil by cavitation and implosion in which waves of acoustic energy are propagated in aqueous solutions to disrupt the bonds that hold particulate matter to surfaces. Bacterial contamination can be present in used ultrasonic cleaning solutions (and other used detergent solutions) because these solutions generally do not make antibacterial label claims 446. Even though ultrasound alone does not significantly inactivate bacteria, sonication can act synergistically to increase the cidal efficacy of a disinfectant 447. Users of ultrasonic cleaners should be aware that the cleaning fluid could result in endotoxin contamination of surgical instruments, which could cause severe inflammatory reactions 448. Washer-sterilizers are modified steam sterilizers that clean by filling the chamber with water and detergent through which steam passes to provide agitation. Instruments are subsequently rinsed and subjected to a short steam-sterilization cycle. Another washer-sterilizer employs rotating spray arms for a wash cycle followed by a steam sterilization cycle at 285°F 449, 450. Washer-decontaminators/disinfectors act like a dishwasher that uses a combination of water circulation and detergents to remove soil. These units sometimes have a cycle that subjects the instruments to a heat process (e.g., 93ºC for 10 minutes) 451. Washer-disinfectors are generally computer-controlled units for cleaning, disinfecting, and drying solid and hollow surgical and medical equipment. In one study, cleaning (measured as 5–6 log10 reduction) was achieved on surfaces that had adequate contact with the water flow in the machine 452. Detailed information about cleaning and preparing supplies for terminal sterilization is provided by professional organizations 453, 454 and books 455. Studies have shown that manual and mechanical cleaning of endoscopes achieves approximately a 4-log10 reduction of contaminating organisms 83, 104, 456, 457. Thus, cleaning alone effectively reduces the number of microorganisms on contaminated equipment. In a quantitative analysis of residual protein contamination of reprocessed surgical instruments, median levels of residual protein contamination per instrument for five trays were 267, 260, 163, 456, and 756 µg 458. In another study, the median amount of protein from reprocessed surgical instruments from different hospitals ranged from 8 µg to 91 µg.459 When manual methods were compared with automated methods for cleaning reusable accessory devices used for minimally invasive surgical procedures, the automated method was more efficient for cleaning biopsy forceps and ported and nonported laparoscopic devices and achieved a >99% reduction in soil parameters (i.e., protein, carbohydrate, hemoglobin) in the ported and nonported laparoscopic devices. 460, 461
+
+For instrument cleaning, a neutral or near-neutral pH detergent solution commonly is used because such solutions generally provide the best material compatibility profile and good soil removal. Enzymes, usually proteases, sometimes are added to neutral pH solutions to assist in removing organic material. Enzymes in these formulations attack proteins that make up a large portion of common soil (e.g., blood, pus). Cleaning solutions also can contain lipases (enzymes active on fats) and amylases (enzymes active on starches). Enzymatic cleaners are not disinfectants, and proteinaceous enzymes can be inactivated by germicides. As with all chemicals, enzymes must be rinsed from the equipment or adverse reactions (e.g., fever, residual amounts of high-level disinfectants, proteinaceous residue) could result. 462, 463 Enzyme solutions should be used in accordance with manufacturer's instructions, which include proper dilution of the enzymatic detergent and contact with equipment for the amount of time specified on the label.463 Detergent enzymes can result in asthma or other allergic effects in users. Neutral pH detergent solutions that contain enzymes are compatible with metals and other materials used in medical instruments and are the best choice for cleaning delicate medical instruments, especially flexible endoscopes 457. Alkaline-based cleaning agents are used for processing medical devices because they efficiently dissolve protein and fat residues 464; however, they can be corrosive. 457 Some data demonstrate that enzymatic cleaners are more effective than neutral detergents 465, 466 in removing microorganisms from surfaces but two more recent studies found no difference in cleaning efficiency between enzymatic and alkaline-based cleaners. 443, 464 Another study found no significant difference between enzymatic and non-enzymatic cleaners in terms of microbial cleaning efficacy 467. A new non-enzyme, hydrogen peroxide-based formulation (not FDA-cleared) was as effective as enzymatic cleaners in removing protein, blood, carbohydrate, and endotoxin from surface test carriers468 In addition, this product effected a 5-log10 reduction in microbial loads with a 3-minute exposure at room temperature.468
+
+Although the effectiveness of high-level disinfection and sterilization mandates effective cleaning, no "real-time" tests exist that can be employed in a clinical setting to verify cleaning. If such tests were commercially available they could be used to ensure an adequate level of cleaning.469-472 The only way to ensure adequate cleaning is to conduct a reprocessing verification test (e.g., microbiologic sampling), but this is not routinely recommended 473. Validation of the cleaning processes in a laboratory-testing program is possible by microorganism detection, chemical detection for organic contaminants, radionuclide tagging, and chemical detection for specific ions 426, 471. During the past few years, data have been published describing use of an artificial soil, protein, endotoxin, X-ray contrast medium, or blood to verify the manual or automated cleaning process 169, 452, 474-478 and adenosine triphosphate bioluminescence and microbiologic sampling to evaluate the effectiveness of environmental surface cleaning170, 479. At a minimum, all instruments should be individually inspected and be visibly clean.
+
+ON THIS PAGE
+Cleaning
+RELATED PAGES
+Disinfection and Sterilization Guideline
+Healthcare Equipment
+Efficacy Factors
+Disinfection
+Chemical Disinfectants
+VIEW ALL
+Infection Control
+Disinfection
+TABLE OF CONTENTS | DISINFECTION AND STERILIZATION GUIDELINE
+Updates
+Authors
+Summary of Recommendations
+Introduction
+Rational Approach
+Healthcare Equipment
+Efficacy Factors
+Cleaning
+Disinfection
+Chemical Disinfectants
+Miscellaneous Inactivating Agents
+Regulatory Framework
+Neutralization of Germicides
+Sterilization
+Steam Sterilization
+Flash Sterilization
+Low-Temperature Sterilization
+Ethylene Oxide "Gas" Sterilization
+Hydrogen Peroxide Gas Plasma
+Peracetic Acid Sterilization
+Microbicidal Activity of Low-Temperature Sterilization
+Bioburden of Surgical Devices
+Cleaning Effect on Sterilization
+Other Sterilization Methods
+Sterilizing Practices
+Reuse of Single-Use Medical Devices
+Conclusion
+Performance Indicators
+Glossary
+References
+Executive Summary
+Tables and Figure
+Sterilization and Disinfection Methods
+Properties of an ideal disinfectant
+Epidemiologic Evidence
+Resistance of Microorganisms
+Comparison of Selected Chemicals
+Chemical Advantages and Disadvantages
+Sterilization Advantages & Disadvantages
+Minimum Steam Sterilization Cycle Times
+Flash Steam Sterilization Parameters
+Ideal Low-Temperature Sterilization
+Sterilization Efficacy
+Evaluation of Microbicidal Activity
+Positive Biological Indicator
+SHOW MORE
+SOURCES AND PAGE INFO
+PRINT
+SHARE
+CONTENT SOURCE:
+National Center for Emerging and Zoonotic Infectious Diseases (NCEZID)
+ABOUT THIS PAGE
+Published: April 25, 2024
+Updated: November 28, 2023
+
+This page was last updated on this date. Updates may include minor edits, image changes, or other modifications to page content.
+
+Reviewed: November 28, 2023
+
+The information on this page was last reviewed by subject matter experts to ensure accuracy.
+
+Infection Control 
+
+CDC provides information on infection control and clinical safety to help reduce the risk of infections among healthcare workers, patients, and visitors.
+
+View All
+For Everyone
+Basics
+Health Care Providers
+Reopening Facilities After Disasters
+Guidelines and Guidance Library
+Core Practices
+VIEW ALL
+Public Health
+Tools and resources
+Evaluating Environmental Cleaning
+Measles Preparedness
+ Sign up for Email Updates
+Contact Us
+Contact Us
+Call 800-232-4636
+Contact CDC
+About CDC
+About CDC
+Pressroom
+Organization
+Budget & Funding
+Careers & Jobs
+Policies
+Accessibility
+External Links
+Privacy
+Web Policies
+FOIA
+OIG
+No Fear Act
+Nondiscrimination
+Vulnerability Disclosure Policy
+Languages
+Languages
+Español
+Language Assistance
+Español
+繁體中文
+Tiếng Việt
+한국어
+Tagalog
+Русский
+العربية
+Kreyòl Ayisyen
+Français
+Polski
+Português
+Italiano
+Deutsch
+日本語
+فارسی
+English
+Archive
+CDC Archive
+Public Health Publications
+
+HHS.GOV
+USA.GOV

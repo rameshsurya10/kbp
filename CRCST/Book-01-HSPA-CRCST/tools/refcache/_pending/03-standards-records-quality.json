@@ -1,0 +1,90 @@
+[
+ {
+  "file": "ecfr_42cfr482_21.txt",
+  "title": "42 CFR 482.21, CMS Condition of Participation: Quality assessment and performance improvement (QAPI) program",
+  "url": "https://www.ecfr.gov/current/title-42/section-482.21",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1214
+ },
+ {
+  "file": "ecfr_42cfr482_24.txt",
+  "title": "42 CFR 482.24, CMS Condition of Participation: Medical record services (retention at least 5 years)",
+  "url": "https://www.ecfr.gov/current/title-42/section-482.24",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 1347
+ },
+ {
+  "file": "ecfr_42cfr488_5.txt",
+  "title": "42 CFR 488.5, Application and re-application procedures for national accrediting organizations (CMS)",
+  "url": "https://www.ecfr.gov/current/title-42/section-488.5",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 3907
+ },
+ {
+  "file": "ecfr_29cfr1904_29.txt",
+  "title": "29 CFR 1904.29, OSHA recordkeeping: Forms (300 Log, 301 Incident Report, 7 calendar days)",
+  "url": "https://www.ecfr.gov/current/title-29/section-1904.29",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 963
+ },
+ {
+  "file": "ecfr_29cfr1904_33.txt",
+  "title": "29 CFR 1904.33, OSHA recordkeeping: Retention and updating (five years)",
+  "url": "https://www.ecfr.gov/current/title-29/section-1904.33",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 219
+ },
+ {
+  "file": "ecfr_21cfr860_3.txt",
+  "title": "21 CFR 860.3, Medical device classification: Definitions (Class I, II, III; implant)",
+  "url": "https://www.ecfr.gov/current/title-21/section-860.3",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 903
+ },
+ {
+  "file": "ahrq_workflow_lean.txt",
+  "title": "AHRQ Digital Healthcare Research, Workflow Assessment for Health IT Toolkit: Lean",
+  "url": "https://digital.ahrq.gov/health-it-tools-and-resources/evaluation-resources/workflow-assessment-health-it-toolkit/all-workflow-tools/lean",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 262
+ },
+ {
+  "file": "ahrq_workflow_six_sigma.txt",
+  "title": "AHRQ Digital Healthcare Research, Workflow Assessment for Health IT Toolkit: Six Sigma",
+  "url": "https://digital.ahrq.gov/health-it-tools-and-resources/evaluation-resources/workflow-assessment-health-it-toolkit/all-workflow-tools/six-sigma",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 321
+ },
+ {
+  "file": "ahrq_workflow_root_cause.txt",
+  "title": "AHRQ Digital Healthcare Research, Workflow Assessment for Health IT Toolkit: Root Cause Analysis",
+  "url": "https://digital.ahrq.gov/health-it-tools-and-resources/evaluation-resources/workflow-assessment-health-it-toolkit/all-workflow-tools/root-cause-analysis",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 334
+ },
+ {
+  "file": "cms_qapi_pdsa_template.txt",
+  "title": "CMS QAPI, PDSA Cycle Template (Plan-Do-Study-Act)",
+  "url": "https://www.cms.gov/medicare/provider-enrollment-and-certification/qapi/downloads/pdsacycledebedits.pdf",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 626
+ },
+ {
+  "file": "cms_qapi_five_elements.txt",
+  "title": "CMS QAPI, Five Elements of QAPI",
+  "url": "https://www.cms.gov/medicare/provider-enrollment-and-certification/qapi/downloads/qapifiveelements.pdf",
+  "fetched": "2026-11-03",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "words": 533
+ }
+]

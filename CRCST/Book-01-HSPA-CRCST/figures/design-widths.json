@@ -1,0 +1,16 @@
+{
+  "_comment": "Design (placed) width in inches for every book figure. The manuscript {width=} for each figure must equal this value (qa/fig_width_check.py). SVG: viewBox width / 72, so SVG font sizes are printed points at this width. Rows for figures F1-F11 (figures/build_svgs.py, drawn and placed 2026-11-03): every SVG is 468 units wide = 6.5 in.",
+  "widths_in": {
+    "f01-one-way-workflow.svg": 6.5,
+    "f02-chain-of-infection.svg": 6.5,
+    "f03-cleaning-sequence.svg": 6.5,
+    "f04-spaulding.svg": 6.5,
+    "f05-instrument-anatomy.svg": 6.5,
+    "f06-wrapping-folds.svg": 6.5,
+    "f07-indicator-types.svg": 6.5,
+    "f08-steam-sterilizer.svg": 6.5,
+    "f09-cycle-phases.svg": 6.5,
+    "f10-monitoring-release.svg": 6.5,
+    "f11-storage-clearances.svg": 6.5
+  }
+}

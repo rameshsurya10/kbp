@@ -1,0 +1,643 @@
+# Banned targets for the practice exams
+
+Do not reuse these scenarios, and do not key any exam item on the same fact.
+
+
+## 02-department-workflow-safety.md (45 items)
+
+- **02 Q1** During assembly in the prep area, a technician spots dried tissue inside the hinge of a retractor that has just come out of the washer-disinfector. What should happen to the retractor? → *Send it back to decontamination to be cleaned again*
+- **02 Q2** A new technician asks why the decontamination room is closed off by walls and a door instead of sharing open floor space with the prep area. What is the main reason? → *To keep contamination from used items confined to the area where they are cleaned*
+- **02 Q3** Which sequence matches the one-way path an instrument tray follows through the department after a surgical case? → *Decontamination, prep and packaging, sterilization, sterile storage*
+- **02 Q4** A technician working at the decontamination sink in a gown, gloves and face shield needs to step into the prep area to ask the lead tech a question. What should the technician do first? → *Remove the protective equipment in decontamination and perform hand hygiene*
+- **02 Q5** Why does a department limit how many people walk through its sterile storage room? → *Traffic is one of the events that can lead to contamination of stored packages*
+- **02 Q6** On a busy afternoon, the door between the decontamination room and the main corridor has been propped open to save time. Why is this a problem? → *It weakens the pressure difference that keeps contaminated air in the room*
+- **02 Q7** A case cart full of used instruments comes back from the operating room. Where should it enter the department? → *Through the soiled receiving side of decontamination*
+- **02 Q8** In the CDC environmental guideline's ventilation table, how should air move between a soiled or decontamination room and the spaces next to it? → *Into the room from the adjacent spaces*
+- **02 Q9** Sterile storage and the clean workroom are both designed with positive pressure relative to the areas around them. What does positive pressure accomplish? → *Air flows out of the room, which helps keep dust and microbes from drifting in*
+- **02 Q10** A decontamination room has a volume of 2,000 cubic feet. The facilities report says the room receives 200 cubic feet of supply air per minute. How many air changes per hour (ACH) does that represent? → *6 ACH*
+- **02 Q11** The CDC ventilation table marks decontamination room air as exhausted directly outdoors and not recirculated through room units. What is the reason for that design? → *Air from a contaminated area should not be carried into other spaces*
+- **02 Q12** The CDC ventilation table lists 68 °F as the low end of the design temperature for a decontamination room. The room's wall display reads in degrees Celsius. Using the NIST method (take away 32, then divide the remainder by 1.8), what Celsius value equals 68 °F? → *20 °C*
+- **02 Q13** The relative humidity in a sterile storage room has been running well above 60% for several days. Why is that a concern? → *Damp air encourages mold growth and can leave package materials wet*
+- **02 Q14** To check airflow direction at the decontamination door, a technician holds a thin paper strip at the gap under the closed door from the corridor side. Which result shows the room is working as designed? → *The strip is drawn toward the gap and into the room*
+- **02 Q15** A technician reads that one published source lists 6 air changes per hour as the minimum for decontamination, while another recommends 10. Which approach does the exam expect? → *Follow the values in the standards and policy your facility has adopted*
+- **02 Q16** On arriving for the day shift, a technician reads the sterile storage humidity monitor and finds a value above the range posted on the department's log sheet. What is the technician's correct first step? → *Record the reading and report it to the supervisor following department policy*
+- **02 Q17** After several humid days, a technician finds a wrapped instrument tray on a sterile storage shelf with a damp, water-stained wrapper. What should happen to the tray? → *Pull it from use and handle it as a compromised package under department policy*
+- **02 Q18** The decontamination room has felt warm all morning, and a technician notices the room's thermostat panel is unlocked. What is the technician's role? → *Report the condition so facilities engineering can check and correct the system*
+- **02 Q19** Why does a department write down each out-of-range environmental reading along with what was done about it? → *It shows the problem was found, reported and resolved, and it reveals trends*
+- **02 Q20** A pressure monitor outside the decontamination room alarms and shows the room is now positive to the corridor. What does that mean? → *Air may be flowing out of decontamination into the corridor*
+- **02 Q21** Which product should a technician use to wipe down the countertops in the decontamination room at the end of the shift? → *An EPA-registered hospital disinfectant, used as its label directs*
+- **02 Q22** Midway through the shift, blood splashes across a work counter in the decontamination room. Under the OSHA bloodborne pathogens standard, when must the counter be decontaminated? → *Right away, or as soon as it is feasible to do so*
+- **02 Q23** Which floor-cleaning approach is the better choice in the sterile storage room? → *Wet mopping or another method that produces little dust or mist*
+- **02 Q24** An environmental services worker has just used a mop to clean up a large blood spill on the floor outside decontamination. What should happen to the mop head? → *Replace it with a fresh mop head before continuing*
+- **02 Q25** A technician wants to set a small aquarium on the counter in sterile storage to make the room more pleasant. How does the CDC environmental guideline treat that idea? → *It keeps fish tanks out of central sterile supply and storage areas*
+- **02 Q26** A container of concentrated detergent leaks across the floor of the chemical storage closet. Which section of the product's safety data sheet (SDS) describes containment and cleanup for a spill? → *Accidental release measures*
+- **02 Q27** A technician compares the labels on two cleaning chemicals. One label carries the signal word "Warning" and the other carries "Danger." What does the difference tell the technician? → *"Danger" marks the product with the more severe hazard*
+- **02 Q28** A technician fills an unmarked spray bottle with disinfectant from a labeled gallon jug. The bottle will stay on the shelf for other staff to use on later shifts. What does the hazard communication standard require? → *A workplace label on the bottle, since others will use it later*
+- **02 Q29** The department replaces its SDS binder with an electronic library that staff open on a workstation in each area. Is that acceptable under the hazard communication standard? → *Yes, if staff can reach the sheets during each shift with no barriers*
+- **02 Q30** The department switches to a new instrument detergent with different hazards from the old one. Under the hazard communication standard, when must staff be trained on it? → *As soon as the new hazard arrives in their work area*
+- **02 Q31** A splash of glutaraldehyde solution reaches a technician's eyes. According to OSHA's best-practice guide for glutaraldehyde, for at least how long should the eyes be flushed at the eyewash? → *15 minutes*
+- **02 Q32** A gallon of glutaraldehyde solution spills in the endoscope reprocessing room, and the technician has no spill kit or training for a release that size. What should the technician do? → *Leave, close the doors, warn others and call the spill response team*
+- **02 Q33** A large pool of blood is on the decontamination floor after a container tipped over. In what order should it be handled? → *Absorb the visible blood, then clean the surface, then apply disinfectant*
+- **02 Q34** A technician is mixing an enzymatic detergent for the manual cleaning sink and needs the correct dilution and water temperature. Where should the technician look? → *The product's IFU and label*
+- **02 Q35** A department's dress code bans artificial nails and nail extensions for staff who handle instruments. What is the reasoning behind that rule? → *Germs can remain under artificial nails even after hand hygiene*
+- **02 Q36** How long may natural fingernails be under the CDC's hand hygiene guidance for healthcare personnel? → *Not extending past the fingertip*
+- **02 Q37** After taking off torn utility gloves, a technician sees visible soil on both hands. How should the technician clean them? → *Wash with soap and water*
+- **02 Q38** A department's dress code, modeled on a federal health system's sterile processing directive, requires covered arms in the prep and sterile storage areas. A technician's scrub top has short sleeves. What should she do? → *Wear a closed jacket with cuffs at the wrists over the scrub top*
+- **02 Q39** A technician at the decontamination sink reaches under her face shield to apply lip balm. Why is this a problem? → *OSHA bans it where blood exposure is reasonably likely*
+- **02 Q40** Spray from a pressurized water gun soaks through the sleeve of a technician's gown and wets the scrub underneath with contaminated fluid. What does the OSHA bloodborne pathogens standard require? → *Remove the penetrated garment as soon as feasible and replace it*
+- **02 Q41** A technician plans to take a contaminated reusable gown home to wash it with the family laundry. What does the OSHA bloodborne pathogens standard say about cleaning protective equipment? → *The employer launders it, at no cost to the employee*
+- **02 Q42** A department's tray-weight log is kept in kilograms. A technician weighs a loaded instrument tray at 20 lb. Using the NIST factor of 0.45 kg per pound, what should the technician record? → *9 kg*
+- **02 Q43** Heavy instrument sets in a storage area are kept on the top shelf, and technicians must lift them above shoulder height several times a shift. Which change best matches OSHA's recognized controls for central sterile supply? → *Lower the stacking height so heavy sets sit no higher than shoulder level*
+- **02 Q44** A technician assembles trays while standing in one spot on a hard floor for most of the shift and has started to feel foot and back pain. Which control does OSHA's central sterile supply guidance recognize for this? → *A sit/stand stool and an anti-fatigue mat at the workstation*
+- **02 Q45** A supervisor moves technicians among case cart picking, tray assembly and sterilizer loading during a shift. From an ergonomics standpoint, what does this rotation do? → *It spreads the work across different muscle groups and motions*
+
+## 03-standards-records-quality.md (45 items)
+
+- **03 Q1** A new liquid high-level disinfectant will be used on semicritical endoscopes in the department. Which federal agency clears this type of product for that use? → *Food and Drug Administration (FDA)*
+- **03 Q2** To make a surface disinfectant last longer, a technician suggests mixing it at half the concentration printed on its EPA label. What is the best response? → *That is misuse, because the label's dilution is a federal requirement.*
+- **03 Q3** Under FDA's device classification system, which class of medical device generally requires premarket approval before it can be sold? → *Class III*
+- **03 Q4** An FDA recall notice says there is a reasonable probability that using the affected device will cause serious harm or death. Which recall class does this describe? → *Class I*
+- **03 Q5** A hospital learns that a reprocessed device may have contributed to a patient's death. Under FDA's user facility reporting rule, what is the longest the facility may take to report it? → *10 work days*
+- **03 Q6** A hospital decides to reprocess a device that its maker labeled for single use only. How does FDA view the hospital in this situation? → *As its manufacturer, held to the original maker's requirements*
+- **03 Q7** Why must a reusable surgical instrument that is reprocessed before each use carry its unique device identifier as a permanent mark on the instrument itself? → *The label and package are discarded after first use.*
+- **03 Q8** Which federal agency sets the conditions a hospital must meet to take part in Medicare, including a hospital-wide infection prevention program? → *Centers for Medicare and Medicaid Services (CMS)*
+- **03 Q9** A new technician asks how an AAMI standard differs from an OSHA regulation. Which answer is most accurate? → *A standard is voluntary until a policy, accreditor or rule adopts it.*
+- **03 Q10** A department's steam sterilization policy cites ST79 as its main reference. Which organization publishes this standard? → *AAMI*
+- **03 Q11** In the CDC's disinfection and sterilization guideline, what does a Category IC rating on a recommendation tell you? → *It is required by a state or federal regulation.*
+- **03 Q12** The IFU for a lumened instrument and the IFU for the sterilizer give conflicting directions for the same device. What should the department do? → *Contact both manufacturers and settle the conflict before processing the device.*
+- **03 Q13** A coworker says an FDA guidance document on reprocessing is "the law." Which statement best corrects this? → *It gives FDA's current thinking and creates no legal duty by itself.*
+- **03 Q14** A technician finishes a steam sterilization load record. Which entry is part of the recommended record for each cycle? → *The load number and the load contents*
+- **03 Q15** How long should a department keep its sterilization records (mechanical, chemical and biological)? → *As long as its retention schedule requires, based on standards and law*
+- **03 Q16** A technician notices she wrote the wrong exposure time on a paper sterilizer log. What is the proper way to correct it? → *Line through it once, write the correct value, then initial and date it.*
+- **03 Q17** An endoscope reprocessing log is kept for each procedure. Which detail in it lets the department connect a specific endoscope to a specific patient? → *The endoscope's serial number or other identifier*
+- **03 Q18** A reusable high-level disinfectant is tested with its matching test strip to confirm minimum effective concentration. Per the CDC guideline, how often is the solution checked, and what happens to the result? → *Each day of use or more often, with the result documented*
+- **03 Q19** During infection control rounds in central processing, the team finds that two load records are missing indicator results. What should happen next? → *Document the deviation and agree on a corrective action.*
+- **03 Q20** A technician on the night shift is unsure how a newly purchased device is supposed to be assembled. Where should she look first? → *The current approved procedure and the device IFU*
+- **03 Q21** An employer learns on Monday that a technician suffered a recordable work injury. Within how many calendar days must the case be entered on the OSHA 300 Log? → *7 calendar days*
+- **03 Q22** An OSHA 300 Log covers injuries from calendar year 2026. OSHA requires the log to be kept for five years following the end of the year it covers. Through the end of which year must it be kept? → *2031*
+- **03 Q23** A technician is stuck by a contaminated scalpel blade while sorting a tray. Besides the incident report, the employer adds the injury to its sharps injury log. What must that entry include? → *The device type and brand, the work area, and how it happened*
+- **03 Q24** The educator files a record of the department's annual bloodborne pathogens training. Which detail is one that OSHA requires in that record? → *The names and qualifications of the trainers*
+- **03 Q25** Bloodborne pathogens training was held in March 2027. OSHA requires the training record to be kept for 3 years from the training date. Until at least when must it be kept? → *March 2030*
+- **03 Q26** A technician's hepatitis B vaccination dates are part of her employee medical record kept under the bloodborne pathogens standard. How is that record handled? → *It is kept confidential for at least her years of employment plus 30 years.*
+- **03 Q27** A new technician has completed classroom training on wrapping and has just begun hands-on practice. Per the CDC's quality control recommendations, when may she wrap sets without supervision? → *After her competency for that task has been documented*
+- **03 Q28** A department had to sterilize an orthopedic screw by immediate-use steam sterilization. Why does the CDC call recording the load, the patient's identifier and the biological indicator result essential? → *So indicator results can be traced to the implant's patient*
+- **03 Q29** A biological indicator from a low-temperature sterilizer reads positive. Which records let the department find every item that must be treated as nonsterile? → *Load records back to the last negative indicator*
+- **03 Q30** A patient files a lawsuit two years after surgery, claiming an instrument was not sterile. Why does the department's original load record matter? → *It is legal evidence of how the load was processed.*
+- **03 Q31** A state surveyor visiting the hospital asks the department to show its quality data. Why does CMS expect this to be available? → *Hospitals must keep quality program evidence for CMS review.*
+- **03 Q32** The maintenance file shows the same sterilizer needed door gasket repairs four times in six months. How should the department use this record? → *As trend data showing the sterilizer needs follow-up*
+- **03 Q33** A tray audit checks 50 finished trays. Three trays have at least one error, and one of those three has two errors, for four errors in all. What percent of trays were error-free? → *94%*
+- **03 Q34** A clinic's supply order lists 80 line items. Seventy-six lines are filled completely, two are partly filled and two are not filled. What is the fill rate, counting only lines filled completely? → *95%*
+- **03 Q35** The OR has used immediate-use steam sterilization three times this week for the same set because only one copy exists. What does the CDC guideline say about this practice? → *IUSS should not substitute for buying enough instrument sets.*
+- **03 Q36** A department tracks how many of its IUSS cycles involve implantable devices. Why is this a useful quality measure? → *Each case is one the CDC advises against, flagging a planning gap.*
+- **03 Q37** The department wants a benchmark for how long it takes to return a set to service. Which measure fits best? → *Time from soiled receipt in decontamination to sterile and ready*
+- **03 Q38** Which measure is a direct check of case cart accuracy? → *The share of carts that match the pick list exactly*
+- **03 Q39** A sterilization failure leads to an instrument recall. According to the CDC's performance indicators, what should the department ask next? → *Whether more staff training or equipment maintenance is needed*
+- **03 Q40** A team testing a new tray-wrapping step tries it on one shift for two weeks before deciding whether to use it everywhere. Which phase of the PDSA cycle is this small-scale trial? → *Do*
+- **03 Q41** After a PDSA test, the data show a new labeling method cut labeling errors in half on the trial shift. Which "Act" choice fits? → *Adopt it and consider expanding it to other shifts.*
+- **03 Q42** In a Lean review, observers note that technicians walk across the prep room several times an hour to get peel pouches. Which type of waste is this? → *Motion*
+- **03 Q43** A Six Sigma team has put a fix in place and now sets up monitoring so the improvement lasts. Which DMAIC step is this? → *Control*
+- **03 Q44** A wet pack problem keeps recurring after a particular sterilizer load type. What is the main goal of a root cause analysis of this problem? → *Find why it happens so the process can be fixed*
+- **03 Q45** Which description best fits the CMS requirement for a hospital's quality program? → *Ongoing, hospital-wide and driven by data*
+
+## 04-microbiology-infection-prevention.md (42 items)
+
+- **04 Q1** According to CDC's ranking, which group is the most resistant to chemical germicides and sterilization processes? → *Prions*
+- **04 Q2** A new technician asks whether HIV on a used instrument is harder to kill than the organism that causes tuberculosis. Based on CDC's resistance ranking, which answer is accurate? → *HIV is easier to kill; lipid viruses sit near the bottom of the ranking.*
+- **04 Q3** Sterilization processes are judged by whether they kill bacterial spores rather than vegetative bacteria such as *Staphylococcus*. Why? → *The most resistant organisms likely present set the conditions a process needs.*
+- **04 Q4** In the chain of infection, a contaminated reusable instrument that could carry organisms from one patient to the next is acting as part of which link? → *Mode of transmission, as an inanimate vehicle*
+- **04 Q5** A technician has a fresh paper cut on one finger before a shift at the decontamination sink. Covering the cut with a bandage and wearing intact gloves interrupts the chain of infection mainly at which link? → *Portal of entry*
+- **04 Q6** Water left standing overnight in a sink trap, where bacteria grow and multiply, best fits which link of the chain of infection? → *Reservoir*
+- **04 Q7** While cleaning a lumened device, a technician notices a slick film lining the channel that does not rinse away with a plain water flush. What is it most likely, and why does it matter? → *Biofilm; microbes inside it resist germicides far better than free-floating cells.*
+- **04 Q8** Why does thorough cleaning before disinfection or sterilization add to the margin of safety? → *Fewer organisms on the item means the process can kill the whole load faster.*
+- **04 Q9** A tray from a late case sat in the OR overnight with no point-of-use treatment, and the blood on it has dried. What is the main processing concern? → *Dried soil resists removal and can leave the later steps less effective.*
+- **04 Q10** A technician at the decontamination sink, still wearing soiled gloves, walks over to answer the department phone. What risk does this create? → *Cross-contamination of a clean surface others touch with bare hands*
+- **04 Q11** Instruments from a brain biopsy arrive in decontamination with a note that CJD has not been ruled out for the patient. What should the technician do? → *Handle them as suspect CJD under the facility's written protocol.*
+- **04 Q12** Contact with which tissue places an instrument in CDC's high-infectivity group for CJD? → *Eye*
+- **04 Q13** A tray arrives from a case on a patient with confirmed hepatitis B. According to CDC, how should the instruments be processed? → *With the same validated cleaning and sterilization used for other instruments*
+- **04 Q14** Under the OSHA bloodborne pathogens standard, which fluid counts as other potentially infectious material even when no blood is visible in it? → *Synovial fluid*
+- **04 Q15** How often does OSHA require the written exposure control plan to be looked over and brought up to date? → *Every year at minimum, plus when tasks or positions change*
+- **04 Q16** A basin holding used reusable sharps sits in the decontamination sink. What does the OSHA standard require about retrieving them? → *Sharps must be handled so no one reaches into the basin by hand.*
+- **04 Q17** Instead of attaching a biohazard label, what else does the OSHA standard accept on a regulated-waste container? → *A red bag or red container*
+- **04 Q18** A technician completed the department's annual bloodborne pathogens training in 2026. Under the OSHA standard, the record of that session must be kept until at least which year? → *2029*
+- **04 Q19** A technician worked in decontamination for 8 years and then left the hospital. Counting from her first day of work, for at least how many years must the employer keep her bloodborne pathogens medical record? → *38 years*
+- **04 Q20** Which of these events counts as an exposure incident for OSHA purposes? → *A splash of blood-tinged water into an unprotected eye*
+- **04 Q21** A technician is newly assigned to decontamination. Under the OSHA standard, how soon must the hepatitis B vaccine be offered to her? → *10 working days*
+- **04 Q22** A newly hired decontamination technician declines the hepatitis B vaccine and signs the declination. Six months later she changes her mind. What does the OSHA standard require? → *The employer offers her the vaccine when she asks for it.*
+- **04 Q23** While scrubbing a tray, a technician is stuck through her glove by a contaminated reusable sharp. What should she do first? → *Clean the puncture with soap and water and notify the supervisor at once.*
+- **04 Q24** A technician is about to brush instruments by hand under water at the decontamination sink. Which PPE set fits CDC's description for this task? → *Household-type rubber or plastic gloves, a fluid-resistant gown, mask and eye protection*
+- **04 Q25** Following CDC's donning sequence, which item goes on last? → *Gloves*
+- **04 Q26** In both of CDC's example removal sequences, which item comes off last, just before hand hygiene? → *Mask or respirator*
+- **04 Q27** Midway through a shift, blood-tinged fluid soaks through the sleeve of a technician's gown. What does the OSHA standard require? → *Remove the garment immediately or as soon as feasible.*
+- **04 Q28** A technician's reusable utility gloves show fine cracks across the palm. What should be done with them? → *Discard them; cracking means the barrier is compromised.*
+- **04 Q29** Which face protection meets the OSHA standard when splashes of blood at the sink are reasonably anticipated? → *A mask plus goggles, or a face shield reaching the chin*
+- **04 Q30** A technician is splashed in the eye with a glutaraldehyde-based high-level disinfectant. OSHA's best-practices guide for this chemical gives what minimum flushing time? → *15 minutes*
+- **04 Q31** A glass medication vial contaminated with blood breaks on the decontamination floor. How should the broken glass be picked up? → *Using tools such as tongs or a brush with a dustpan*
+- **04 Q32** The department's spill policy says the first application on a large blood spill uses household bleach diluted 1:10. The bottle holds 5.25% sodium hypochlorite, which CDC equates to 52,500 ppm available chlorine. About how much available chlorine does the 1:10 solution provide? → *5,250 ppm*
+- **04 Q33** A technician needs to know which glove material protects against a new enzymatic detergent. Where on the safety data sheet will she find it? → *Section 8: Exposure controls/personal protection*
+- **04 Q34** Blood leaks from a case cart onto the decontamination floor. After the visible blood is cleaned up, which product does CDC name as acceptable for disinfecting the area? → *An EPA-registered tuberculocidal product or fresh bleach solution*
+- **04 Q35** A washer-disinfector must go out for repair, but one internal section cannot be decontaminated. What does the OSHA standard require before it is shipped? → *Label which parts remain contaminated and tell the servicer.*
+- **04 Q36** The department installs a new ultrasonic cleaner, and a technician is unsure which cycle to use for a delicate instrument set. What is the best source for the answer? → *The operator manual and the instruments' IFU*
+- **04 Q37** Which benefit of automated mechanical cleaning equipment does CDC describe? → *It can reduce how much blood and body fluid workers contact.*
+- **04 Q38** Soiled instruments are sent from the OR to decontamination. Which container setup matches the bloodborne pathogens standard's containment approach? → *A closed, leakproof container labeled as biohazardous*
+- **04 Q39** Before a closed bin of soiled instruments leaves the OR, staff notice blood smeared on its outside surface. Under the standard's containment approach, what should happen before it is moved? → *Place it inside a second closable, leakproof, labeled container.*
+- **04 Q40** A tray from a completed case arrives in decontamination looking clean, with a note saying the instruments were opened but not used. How should the technician treat it? → *Treat it as contaminated and process it like any returned tray.*
+- **04 Q41** What is the main purpose of point-of-use treatment in the OR, such as wiping off gross soil and keeping instruments moist? → *To keep soil from drying on devices so later cleaning works*
+- **04 Q42** Trays from one surgical service keep arriving with dried blood and sharps left loose on top. What is the technician's best action? → *Process them safely and report the pattern to the supervisor per policy.*
+
+## 05-cleaning-decontamination.md (54 items)
+
+- **05 Q1** A surgeon finishes a case, and the scrub person wipes visible blood from the instruments and sprays them with a product that keeps them moist before the tray is closed. In the FDA's reprocessing sequence, which stage is this? → *Point-of-use processing before transport*
+- **05 Q2** A tray of instruments from an early-morning case sits dry in the soiled utility room until late afternoon. What is the main cleaning problem this delay creates? → *Dried blood and tissue are harder to remove and weaken sterilization*
+- **05 Q3** A technician is preparing a basket of ring-handled instruments for the washer-disinfector. Which setup best prepares them for cleaning? → *Hinges fully open, items disassembled as the IFU directs and spread in a single layer*
+- **05 Q4** A vendor delivers a loaned spine set the day before surgery. The trays are wrapped and carry the vendor's sterilization label. What should the technician do first? → *Treat it as non-sterile, check the inventory sheet and reprocess it by its IFU*
+- **05 Q5** A loaned drill set arrives without its cleaning instructions, and the vendor representative says, "Clean it like your own drill." What is the technician's best action? → *Hold the set until the department obtains the IFU*
+- **05 Q6** A lensed device's IFU states that it must be cleaned by hand and must not go into an ultrasonic cleaner. A busy shift lead suggests the ultrasonic cleaner to save time. What should the technician do? → *Clean it by hand as the IFU directs and raise the conflict with the lead tech*
+- **05 Q7** A returned tray holds a reusable laparoscopic grasper handle fitted with a single-use jaw insert. What should the technician do with the insert? → *Discard the insert as its IFU directs and clean the handle*
+- **05 Q8** A facility starts sending certain used single-use devices to an outside company that cleans, tests and resells them. How does the FDA treat that outside reprocessor? → *As a manufacturer subject to the same requirements as the original maker*
+- **05 Q9** While sorting a returned tray, a technician sees a used scalpel blade still attached to a handle at the bottom of the tray. What is the safest way to deal with it? → *Remove it with an instrument, discard it in a sharps container and report it*
+- **05 Q10** A sharps container mounted beside the decontamination sink is filled to its fill line. What should happen next? → *Close and replace it, keeping the new one upright and within reach*
+- **05 Q11** Which item from a returned case cart belongs in regulated (biohazard) waste rather than ordinary trash? → *A disposable drape saturated with blood that drips when it is squeezed*
+- **05 Q12** A technician is about to clean the outer surface of a flexible endoscope. Which cleaning tool fits this job? → *A soft, low-lint cloth or sponge with the IFU's detergent*
+- **05 Q13** A device has an internal channel too narrow for any brush to pass through. How is that channel cleaned during manual cleaning? → *Flush solution through it under pressure with the IFU's flushing tool*
+- **05 Q14** A device's IFU calls for a brush of a specific diameter and length, and the department's stock has run out. What is the best response? → *Hold the device and get the brush the IFU specifies*
+- **05 Q15** A technician is choosing a brush for a lumen. What is the main test of the right diameter? → *The bristles touch the walls all the way around*
+- **05 Q16** At the end of a case, a technician has used a reusable channel brush. What must happen to it before its next use? → *Clean it, then high-level disinfect or sterilize it*
+- **05 Q17** A technician is brushing the suction channel of an endoscope. When has the brushing step been done long enough? → *When the brush comes out of the channel clean on it*
+- **05 Q18** A department needs a detergent for manual cleaning of flexible endoscopes and delicate instruments. Which type does the CDC guideline describe as the best choice for that job? → *A neutral pH detergent containing enzymes*
+- **05 Q19** A detergent label calls for 2 oz of concentrate per gallon of water. A technician fills the decontamination sink with 6 gallons of water. How much concentrate should be added? → *12 oz*
+- **05 Q20** A coworker says that soaking instruments in the enzymatic detergent "kills the germs, so they are safe to handle bare-handed." What is the best correction? → *They are not disinfectants, so the items are still contaminated*
+- **05 Q21** A washer-disinfector's wash phase uses 15 L of water, and the detergent label calls for 4 mL of detergent per liter. During a dose check, how much detergent should the pump deliver for that phase? → *60 mL*
+- **05 Q22** A washer-disinfector shows a low-detergent alert. The technician finds the detergent container empty. What is the correct response? → *Replace it with the product named for that line and check the line*
+- **05 Q23** A new detergent arrives in the decontamination area. Under OSHA's chemical hazard information rule, what must be true of its safety data sheet? → *Within easy reach of the staff where they work, on each shift*
+- **05 Q24** Over several days, instruments from one washer come out with more soil left on them, and the detergent container on that washer has barely gone down. What is the most likely problem? → *The detergent feed line or dosing pump is not delivering the dose*
+- **05 Q25** A department follows AAMI's water grades for device reprocessing. Which grade belongs in the final rinse of surgical instruments? → *Critical water, the further-treated grade*
+- **05 Q26** A new hire suggests giving instruments a final rinse in saline "so nothing harsh is left on them." Why does the FDA generally advise against a saline final rinse? → *It can interfere with later processing and corrode devices*
+- **05 Q27** A detergent's IFU gives a use temperature of 45 °C. The sink thermometer reads only in Fahrenheit. What water temperature should the technician aim for? → *113 °F*
+- **05 Q28** A technician scrubbing a soiled retractor holds it above the sink and brushes it in the air so the soil is easier to see. Which change best protects the technician and others? → *Keep it below the surface of the solution while brushing*
+- **05 Q29** A technician is about to use a high-pressure water gun to flush a lumened instrument. Which protective setup fits this task? → *Gown, gloves, and face protection such as mask and goggles*
+- **05 Q30** A technician finishes brushing and flushing a set by hand. What should come next before the items leave the sink area? → *Rinse off the detergent, then check each item is visibly clean*
+- **05 Q31** How does an ultrasonic cleaner remove soil from instrument serrations and box locks? → *By cavitation, as tiny bubbles form and collapse against the surfaces*
+- **05 Q32** Before the first load of the day, a technician prepares a washer-disinfector for use. Which check belongs in that routine? → *Checking chemical levels and replacing low containers with the same product*
+- **05 Q33** A flexible endoscope arrives in decontamination after a procedure. When is the leak test done, and what happens if the scope fails? → *Before immersion each cycle; a failed scope goes for repair*
+- **05 Q34** A technician is loading a washer-disinfector rack with a mixed instrument set. Which setup gives the best cleaning results? → *Hinges open, items disassembled as directed and arranged without stacking*
+- **05 Q35** Instruments come out of an ultrasonic cleaner whose solution has been in use through several loads. What is the main concern with that solution? → *It can carry bacteria and endotoxin, so change it as directed and rinse*
+- **05 Q36** A technician is about to start a washer-disinfector load of lumened instruments. Where should the cycle choice and load setup come from? → *The device and washer IFUs*
+- **05 Q37** A technician places a test device carrying a dried test soil in a washer-disinfector load. What is this test designed to show? → *That the cycle removes the challenge soil*
+- **05 Q38** After cleaning, a technician swabs an instrument surface and uses a test that reads adenosine triphosphate (ATP). What does a high reading suggest? → *Organic residue remains, so the item needs more cleaning*
+- **05 Q39** Before running a flexible endoscope in an automated endoscope reprocessor (AER), which check helps make sure the AER can process it effectively? → *Confirm the model is cleared for that AER and all connectors are attached*
+- **05 Q40** A new technician asks how often the department's ultrasonic cleaner must be checked with an activity test. Where does that schedule come from? → *The IFU, the standards followed and facility policy*
+- **05 Q41** Under the VA's national directive on reusable devices, which items require cleaning verification testing? → *Each flexible endoscope that has channels*
+- **05 Q42** A washer-disinfector fails its cleaning verification test. What should the technician do? → *Stop using it, report it and follow policy on retest and earlier loads*
+- **05 Q43** Which set of entries belongs in the log for an ultrasonic activity test? → *Date, time, equipment, cycle, test lot, result and initials*
+- **05 Q44** The washer's verification test passed this morning, but a technician unloading a later cycle sees dried blood in the box lock of a clamp. What should be done with the clamp? → *Return it for recleaning, since it is visibly soiled*
+- **05 Q45** At the end of the day, the washer-disinfector IFU directs operators to clean a part that collects lint, tissue and small debris from the drain water. Which part is this? → *The strainer or drain screen*
+- **05 Q46** During a daily check, a technician spins a washer spray arm by hand and finds that it sticks and two nozzles are blocked. What is the main risk if the washer runs like this? → *Parts of the load will miss the water contact they need*
+- **05 Q47** While loading a washer, a technician notices that a lumen connector on the manifold rack is cracked. What should happen? → *Take the rack out of use and report it so the connector can be repaired or replaced*
+- **05 Q48** A washer-disinfector stops mid-cycle and shows an error code. The technician clears the code. What should be done with the instruments that were inside? → *Treat the load as not cleaned and reprocess it*
+- **05 Q49** A contaminated pump assembly from a washer must be shipped to the manufacturer for repair, and one internal part cannot be decontaminated without taking it apart. What does OSHA require? → *Decontaminate what it can and label the parts still contaminated*
+- **05 Q50** An ultrasonic cleaner keeps showing the same fault message after the operator steps in the manual have been tried. What is the right next step? → *Tag it out, report it and document it*
+- **05 Q51** A technician is about to plug in a portable ultrasonic cleaner and sees that the nearest outlet has a cracked faceplate and scorch marks. What should the technician do? → *Use another suitable outlet and report the damage*
+- **05 Q52** The building loses utility power during a shift. Which outlets in the department should still have power? → *Those marked as on the emergency power system*
+- **05 Q53** An OR nurse mentions that several cataract patients developed inflammation of the front of the eye within a day of surgery, and cultures grew nothing. Which condition fits this description? → *TASS, a noninfectious inflammation tied to instrument residues*
+- **05 Q54** A department rinses cataract instruments under tap water after the ultrasonic bath and changes the bath solution once a day. Which change best lowers the TASS risk, while staying within the IFU? → *A better final rinse water and fresh bath solution as directed*
+
+## 06-disinfection.md (30 items)
+
+- **06 Q1** An ultrasound probe arrives in decontamination with an IFU stating that it is used inside a sterile body cavity during surgery. Under the Spaulding scheme, what is the minimum level of processing it needs? → *Sterilization, because it will contact sterile tissue during use*
+- **06 Q2** A laryngoscope blade is classified as a semicritical item. Which feature of its use places it in that category? → *It contacts mucous membranes during use*
+- **06 Q3** A nursing unit asks how its reusable crutches should be processed between patients. Under the Spaulding scheme, what level fits? → *Low-level disinfection, since they touch only intact skin*
+- **06 Q4** Which statement best describes what a high-level disinfectant achieves when it is used exactly as labeled? → *It kills every microbe except, possibly, a heavy load of bacterial spores*
+- **06 Q5** A flexible endoscope is a semicritical item. The reusable biopsy forceps passed through its channel cut through the lining of the gut. How should the forceps be processed between patients? → *Thorough cleaning, such as ultrasonic cleaning, followed by sterilization*
+- **06 Q6** A department's laparoscopes enter sterile tissue, and the newer models' IFUs allow steam. Which process does CDC guidance prefer for them between patients? → *Sterilization, since the scopes enter sterile tissue*
+- **06 Q7** A technician wipes noncritical carts with a quaternary ammonium disinfectant. Which practice is most likely to weaken the product before it reaches the surface? → *Applying it with cotton cloths that soak up the active ingredient*
+- **06 Q8** A technician is about to fill a spray bottle with diluted bleach. The bottle still holds a little ammonia-based glass cleaner. What is the main hazard? → *Mixing chlorine with ammonia can release a toxic gas*
+- **06 Q9** Which federal agency clears the liquid high-level disinfectant a department uses on semicritical devices such as endoscopes? → *Food and Drug Administration*
+- **06 Q10** After changing the high-level disinfectant in a soaking basin, a technician notices gray stains on her forearms. Which chemical is the likely cause, and what does the stain signal? → *Ortho-phthalaldehyde, signaling a handling or PPE problem*
+- **06 Q11** Household bleach that is 5.25% sodium hypochlorite provides about 52,500 ppm available chlorine. About how much available chlorine does a 1:100 dilution of that bleach provide? → *525 ppm*
+- **06 Q12** A high-level disinfectant's FDA-cleared label calls for 12 minutes at 20 °C. A coworker suggests an 8-minute soak because the scope "came out of cleaning spotless." What should the technician do? → *Keep the full labeled time at the labeled temperature*
+- **06 Q13** A disinfectant label requires a solution temperature of at least 20 °C, but the department's sink thermometer reads only in degrees Fahrenheit. What is the minimum reading the technician should see? → *68 °F*
+- **06 Q14** During a manual high-level disinfection soak, a technician sees bubbles escaping from a channel port of a flexible endoscope. Why does this matter? → *Trapped air keeps the solution from touching the channel walls*
+- **06 Q15** A bronchoscope, which contacts the upper respiratory tract, has finished its high-level disinfection soak. Which next steps match CDC guidance? → *Water rinse of the scope and all channels, then alcohol, then forced air*
+- **06 Q16** A hinged device arrives with dried blood still in its box lock. A coworker says to "just soak it longer" in the high-level disinfectant instead of cleaning it again. Why is that unsafe? → *Leftover soil shields microbes and reacts with the germicide*
+- **06 Q17** A technician is about to change the glutaraldehyde in a manual soaking basin. Which gloves does OSHA's best-practice guide place among the most protective for this task? → *Nitrile gloves*
+- **06 Q18** While pouring a high-level disinfectant, a technician gets a splash in one eye. What is her first step? → *Flush the eye at the eyewash for at least 15 minutes, then report it*
+- **06 Q19** A technician says the glutaraldehyde room must be safe today because she cannot smell anything. What is wrong with her reasoning? → *Masking scents and differences between people make odor unreliable*
+- **06 Q20** A container of glutaraldehyde tips over and spreads well beyond a small splash. The technician has not been trained in spill response. What should she do? → *Close the doors, alert others, leave and call the spill response team*
+- **06 Q21** On day 9 of a glutaraldehyde solution's 14-day use life, its test strip does not change to the pass color. What should the technician do? → *Discard the solution, replace it and document the failed result*
+- **06 Q22** A department uses a reusable high-level disinfectant about 30 times a day and, following CDC's example, tests it at every 10th use. How many MEC tests should be logged each day? → *3 tests*
+- **06 Q23** A technician opens a new bottle of high-level disinfectant test strips. Which practice follows CDC guidance? → *Date the bottle when opened and use it within the period on the bottle*
+- **06 Q24** A manual high-level disinfectant's label claim is 12 minutes at 20 °C. Before the soak, the technician measures the solution at 17 °C. What is the correct response? → *Hold the soak until the solution reaches the labeled temperature, and document it*
+- **06 Q25** An OPA solution reaches the end of its 14-day reuse life, yet its test strip still shows a pass. What should the technician do? → *Discard it, because a passing strip cannot extend the reuse life*
+- **06 Q26** Which set of entries matches the endoscope procedure log CDC recommends? → *Patient name and record number, procedure, date, endoscopist, scope identifier*
+- **06 Q27** Why does a reprocessing log link each scope's serial number to the patient and the procedure it was used for? → *To trace which patients a scope reached if a problem appears later*
+- **06 Q28** After the alcohol rinse, why are a flexible endoscope's channels purged with forced air before storage? → *To remove moisture in which waterborne microbes could grow*
+- **06 Q29** A clinic sends a batch of reusable oral and rectal thermometers to be disinfected. What does CDC's Table 1 say about handling them? → *Keep them separate at every stage of handling and processing*
+- **06 Q30** A technician needs to move fresh glutaraldehyde solution from the storage area to the disinfection room. How should it be carried? → *In a closed container with a tight-fitting lid*
+
+## 07-instruments-inspection.md (54 items)
+
+- **07 Q1** A cart of wrapped trays has just been pulled from a steam sterilizer. A busy coworker asks a technician to start moving the trays to the storage shelves right away. What should the technician do? → *Let the trays cool as the procedure directs first*
+- **07 Q2** Water is dripping from a drying cabinet and pooling on the floor beside a packing table. What is the best response? → *Make the spot safe, get it cleaned up and report the leak*
+- **07 Q3** Which practice does OSHA's bloodborne pathogens standard require for contaminated reusable sharps? → *Handling them so no one has to reach by hand into their container*
+- **07 Q4** A glass container that may be contaminated breaks on the floor near a workstation. How should the pieces be picked up? → *Gather it with tools such as tongs or a dustpan and brush*
+- **07 Q5** A full case cart is parked in the main aisle of the prep area with a metal bracket sticking out at shin height. Which problem does OSHA's walking-working surfaces rule point to? → *Walking surfaces must be kept clear of protruding objects*
+- **07 Q6** In one workroom a cleaning process keeps part of the floor wet all day. What does OSHA expect the employer to provide there? → *Working drainage and dry places to stand, such as mats*
+- **07 Q7** Which two methods does FDA's electrosurgical device guidance name for checking the insulation on laparoscopic instruments? → *Visual inspection under magnification or a high-voltage tester*
+- **07 Q8** While setting up for the day, a technician notices that the power cord on the heat sealer is frayed near the plug. What should the technician do? → *Stop using it, tag it out of service and report it per policy*
+- **07 Q9** A reusable insulated laparoscopic grasper looks perfect under a lighted magnifier. Why might the department's procedure still call for the insulation tester? → *Looking alone may miss an insulation breach on a reusable instrument*
+- **07 Q10** An OR nurse asks why central service tests the coating on monopolar laparoscopic instruments. Which explanation is accurate? → *A coating breach lets high-frequency current burn the patient or user*
+- **07 Q11** What is the purpose of a lighted magnifier or borescope at the inspection station? → *To see soil or damage that the unaided eye can miss*
+- **07 Q12** A newly hired technician is assigned to the heat sealer for the first time. What should come first? → *Be trained on the unit and review its IFU before sealing any pouch*
+- **07 Q13** According to CDC, when is an external chemical indicator not needed on a package? → *When the internal indicator is visible from outside*
+- **07 Q14** Why does a prep station keep tip protectors that are made for the sterilization method in use? → *They guard delicate tips and points without blocking the sterilant*
+- **07 Q15** A box of biological indicators has been kept on a shelf above a hot sterilizer instead of where its label directs. Why does that matter? → *Improper storage can make the indicators give false results*
+- **07 Q16** Which supply belongs at an inspection and assembly station rather than at the decontamination sink? → *Sterilization-compatible tray liners*
+- **07 Q17** While setting up, a technician finds that a box of internal chemical indicators is past the date printed on it. What should the technician do? → *Set them aside per policy and use indicators that are in date*
+- **07 Q18** How does CDC describe the material handled in the packaging area? → *Clean, not yet sterile items being inspected and packed*
+- **07 Q19** Why does FDA expect device inspection instructions to mention magnification and adequate lighting? → *Small soil and early damage are easy to miss without them*
+- **07 Q20** A tabletop in a patient-care area is soiled, and no one can tell whether the soil is dust or dried body fluid. What does CDC's environmental guideline describe for this case? → *A one-step EPA-registered hospital disinfectant/detergent process*
+- **07 Q21** A technician finds a smear of what appears to be dried blood on the prep table. What should happen? → *Decontaminate the surface promptly and trace the dirty item back*
+- **07 Q22** One of the two lights over an inspection station has burned out. What is the best response? → *Report it and work at a fully lit station for now*
+- **07 Q23** Under OSHA's bloodborne pathogens standard, which of these situations calls for decontaminating a work surface? → *At shift end, if it may have been soiled since its last cleaning*
+- **07 Q24** On a ring-handled instrument, what is the joint where one half passes through the other and pivots? → *The box lock*
+- **07 Q25** Which part of a hemostat holds the jaws closed at a chosen tension after the user lets go? → *The ratchet*
+- **07 Q26** Using word parts, what is an osteotome designed to do? → *Cut bone*
+- **07 Q27** A new technician asks what a hemostat's name says about its use. Which answer fits the word parts? → *It clamps to stop blood flow*
+- **07 Q28** Under 21 CFR 878.4800, which device class does FDA assign to general-use manual surgical instruments? → *Class I*
+- **07 Q29** A set label lists an arthroscope. Based on its word parts, what does this instrument do? → *Examines the inside of a joint*
+- **07 Q30** While sorting a set by function, a technician picks up an instrument designed to hold an incision open so the surgeon can see. What is it? → *A retractor*
+- **07 Q31** Under a magnifier, a technician finds dried blood in the box lock of a needle holder at the prep table. What should happen next? → *Send it back to decontamination to be cleaned again*
+- **07 Q32** Why do departments use magnification rather than a quick look when they inspect instruments for cleanliness? → *A CDC-cited study found debris on most instruments that looked clean*
+- **07 Q33** On a reusable laparoscopic instrument, where did the CDC-cited study find residual debris? → *Where the insulating sheath meets the working mechanism*
+- **07 Q34** A retractor arrives in prep with sticky tape residue along its handle. How should the technician handle it? → *Return it for removal by a method its IFU allows, then reinspect*
+- **07 Q35** Which finding means an orthopedic instrument is not ready for assembly? → *Hardened bone cement in the serrations of the jaws*
+- **07 Q36** According to FDA's reprocessing guidance, what should cleaning instructions tell a user to do if a device is not visually clean at the end of cleaning? → *Repeat the relevant cleaning steps or dispose of it safely*
+- **07 Q37** Why does leftover blood or serum on an instrument matter even after a germicide is used? → *Organic matter can react with a germicide and leave less of it active*
+- **07 Q38** During inspection a technician sees reddish-brown spots on a pair of scissors that do not come off with the approved cleaning method, and the magnifier shows small pits beneath them. How should this be treated? → *As corrosion damage that takes it out of service*
+- **07 Q39** How often does CDC recommend leak testing a flexible endoscope? → *As part of every reprocessing cycle*
+- **07 Q40** How should a technician check that a pair of surgical scissors is sharp? → *Cut the IFU's test material and look for a clean cut*
+- **07 Q41** When a technician closes a hemostat and looks at its jaws, what result shows good alignment? → *The tips meet evenly and the serrations mesh*
+- **07 Q42** A device must be taken apart for cleaning. According to FDA's reprocessing guidance, what do good instructions include about inspection? → *Checks for wear on parts while apart and a way to confirm reassembly*
+- **07 Q43** The insulation tester alarms partway along the shaft of a laparoscopic scissors. What should the technician do? → *Remove it from service, tag it and report it per policy*
+- **07 Q44** A technician closes a needle holder through its ratchet, and the jaws spring open by themselves. What does this mean? → *The ratchet fails the function check and the item is pulled*
+- **07 Q45** During inspection a technician finds a hairline crack in the box lock of a hemostat. What should the technician do? → *Pull it, tag it out of service and document the defect per policy*
+- **07 Q46** A coworker suggests bending a misaligned forceps tip back into line with pliers to save time. What is the right response? → *Decline, and route it to repair per department process*
+- **07 Q47** When a technician pulls a damaged instrument from a set, what does documentation typically include? → *Item, set, defect, date and technician, as policy requires*
+- **07 Q48** In a monthly audit, technicians inspected 36 pairs of scissors and pulled 9 of them as dull. What percentage of the scissors failed? → *25%*
+- **07 Q49** A technician pulls a broken needle holder from a set, and no spare is available. What should happen next? → *Record the missing item as policy directs and tell the lead technician*
+- **07 Q50** Why does FDA's reprocessing guidance say lubricants are used on some reusable instruments? → *To reduce metal-on-metal friction, wear and corrosion*
+- **07 Q51** A lubricant label in the prep area calls for 2 oz of concentrate per gallon of water. The bath container holds 4 gallons, but the technician fills it with 3 gallons of water. How much concentrate should be added? → *6 oz*
+- **07 Q52** Why does FDA caution against oil-based and silicone-based lubricants on devices that will be sterilized? → *They may shield microbes and weaken steam or ethylene oxide*
+- **07 Q53** A lubricant label calls for 1 part concentrate to 15 parts water. A technician measures 4 oz of concentrate. How much water should be added? → *60 oz*
+- **07 Q54** Which approach to lubricating hinged instruments matches FDA's reprocessing guidance and the order of work in prep? → *Use the lubricant the IFU recommends on clean, inspected items before packaging*
+
+## 08-assembly-packaging-labeling.md (72 items)
+
+- **08 Q1** A technician is assembling a large general surgery set from its count sheet. Which details should each line of a well-built count sheet give so the set can be checked accurately? → *The device name, its size, the quantity and the type*
+- **08 Q2** A retractor set includes a frame whose blades are removed and placed in the tray separately for sterilization. How should the count sheet handle the loose blades? → *List each blade on its own line so each part is counted*
+- **08 Q3** Why do departments assemble instrument sets from a count sheet instead of from a technician's memory? → *It makes the contents the same and checkable every time*
+- **08 Q4** A vendor delivers a loaned orthopedic set with its own inventory sheet. Under the VA directive described in this chapter, when must the set be inventoried and recorded? → *When it arrives and again before it leaves the facility*
+- **08 Q5** A count sheet line reads "Retractor, 4 sizes, 3 of each size." How many retractors should the technician place in the set for that line? → *12 retractors*
+- **08 Q6** Under FDA's unique device identification rule, which labeled devices must also carry their UDI as a permanent mark on the device itself? → *Devices meant for more than one use and reprocessed between uses*
+- **08 Q7** A technician scans the UDI on a reusable instrument. Which part of the UDI identifies the labeler and the device's exact model or version? → *The device identifier*
+- **08 Q8** Two needle holders look alike. The count sheet lists the needed one by catalog number and length, and the technician is not sure which one matches. What should the technician do? → *Check the marking and measure the length against the sheet*
+- **08 Q9** A department wants to add identification marks to its instruments with marking tape or etching. What should guide the choice of method for each instrument? → *The instrument manufacturer's IFU for that device*
+- **08 Q10** Why should a protector on a delicate instrument tip be vented or loose rather than sealed tight around it? → *So steam or other sterilant can still reach the tip's surface*
+- **08 Q11** In a mixed set, a heavy retractor sits loose beside fine ophthalmic forceps. What is the best fix during assembly? → *Place the heavy item where it cannot shift onto the delicate ones*
+- **08 Q12** A supervisor explains why only approved foam inserts and tray liners may go into sets. Which reason matches CDC's packaging guidance? → *Packaging materials must be compatible with the process*
+- **08 Q13** Why does covering a sharp point matter for the package as well as for the instrument? → *A bare point can pierce the wrap and ruin the barrier*
+- **08 Q14** How should a technician place hemostats in a tray that will be steam sterilized? → *Open, with the jaws and box locks exposed*
+- **08 Q15** A device with removable parts reaches the prep table. Its IFU gives no data supporting sterilization while assembled. How should it go into the set? → *Taken apart, with all its parts kept together in the set*
+- **08 Q16** A set includes a small basin and a curved medicine cup. How should their concave surfaces be positioned in the tray? → *Positioned so water can drain out of them*
+- **08 Q17** A powered surgical handpiece is new to the department. Where should the technician get the steps for preparing and packaging it? → *The manufacturer's instructions and test data for that device*
+- **08 Q18** A technician wants to fit two extra instruments into a full basket by stacking them tightly. Why is that a problem? → *Stacking can keep the sterilant off some surfaces*
+- **08 Q19** A set built in a nonperforated basin is being prepared for a steam load. How does CDC say a nonperforated container should be positioned? → *Standing on its edge*
+- **08 Q20** What is the main job of an instrument stringer in a tray? → *To hold ring-handled instruments open and in order*
+- **08 Q21** A technician threads so many hemostats on one stringer that the crowded rings press the box locks shut. What is the problem? → *The box locks are no longer open for the sterilant to reach*
+- **08 Q22** Why might a set use a bracket or rack that holds each delicate item in its own position? → *It keeps items from shifting onto one another in handling*
+- **08 Q23** What does CDC's guideline name as a cause of wet packs? → *Heavy metal mass in the set*
+- **08 Q24** An empty rigid container weighs 6.5 lb. A technician loads it with an instrument basket weighing 11 lb and a second basket weighing 2.5 lb. What is the total weight of the loaded container? → *20 lb*
+- **08 Q25** A department's tracking system records set weights in kilograms. Using NIST's approximate factor of 0.45 kg per pound, about how many kilograms does a 24 lb set weigh? → *10.8 kg*
+- **08 Q26** How should the heavy instruments in one tray be distributed? → *Spread across the tray instead of grouped in one spot*
+- **08 Q27** A set is scheduled for hydrogen peroxide gas plasma sterilization. Which packaging must the technician avoid? → *Paper and linen*
+- **08 Q28** Which material does CDC call unacceptable for wrapping items for ethylene oxide sterilization? → *Kitchen-type clear plastic wrap*
+- **08 Q29** Why must packaging be matched to the sterilization method instead of using one steam wrap for every process? → *The sterilant must reach through it, and not every material suits every method*
+- **08 Q30** On CDC's list of ideal wrap properties, which one matters especially for ethylene oxide? → *Aeration, so the gas can dissipate*
+- **08 Q31** A technician is asked to run a wrapped tray through an immediate-use (flash) steam cycle. What does CDC say about packaging in such cycles? → *Use it only if it and the sterilizer are made for that use*
+- **08 Q32** Which is one of the jobs CDC says sterilization packaging must do? → *Let the sterilant in and keep microbes out afterward*
+- **08 Q33** What is roll stock? → *Paper-plastic tubing cut to length and sealed at both ends*
+- **08 Q34** Before a new brand of sterilization wrap is put into use, what should the department confirm? → *That it is compatible with the process and FDA-cleared*
+- **08 Q35** When is a 3-mil polyethylene dust cover applied to a sterile pack? → *After sterilization, to protect a rarely used item in storage*
+- **08 Q36** A technician is about to package a heavy instrument with a sharp point in a thin pouch. Which CDC packaging requirement does that choice put at risk? → *That packaging resist punctures and tears*
+- **08 Q37** Which description matches sequential double wrapping? → *Two sheets, one wrapped after the other*
+- **08 Q38** What advantage does CDC give for nonsequential (simultaneous) wrapping? → *The wrapping is done once but still gives more than one layer*
+- **08 Q39** A finished pack has wrap that stands away from a tall instrument, leaving a loose air pocket, and one fold that does not fully close. Which wrapping faults does CDC tell technicians to avoid that this pack shows? → *Tenting and gapping*
+- **08 Q40** In most department procedures, which flat-wrap fold begins with the tray placed diagonally on the wrap so that a corner points toward the technician? → *Envelope fold*
+- **08 Q41** A new technician is unsure how to wrap a long instrument set. According to CDC, what should be available at the packaging station? → *Written and illustrated packaging procedures*
+- **08 Q42** Which pair matches the closure methods CDC names for peel-open pouches? → *Self-sealed or heat-sealed*
+- **08 Q43** A pack's external chemical indicator has changed exactly as its manufacturer describes. What does that change show? → *The package went through a sterilization cycle*
+- **08 Q44** After heat-sealing a pouch, what should the technician check before it goes to the sterilizer? → *That the seal is continuous, with no wrinkles or gaps*
+- **08 Q45** A technician closes a wrapped tray with sterilization indicator tape. What else does the tape usually provide for that pack? → *The pack's external chemical indicator*
+- **08 Q46** A rigid container comes out of the sterilizer, and the lock that shows whether its lid was opened is missing. What does that mean for the package? → *Its integrity cannot be confirmed, so it is reprocessed per policy*
+- **08 Q47** Why does CDC prefer that a chemical indicator also go inside each pack? → *To check that the sterilant got into the package*
+- **08 Q48** A coworker suggests dropping biological indicators because internal chemical indicators cost less. What does CDC's guideline say? → *They are used with biological indicators, not in their place*
+- **08 Q49** A technician reaches for an internal indicator for a hydrogen peroxide gas plasma tray, but the box is labeled for steam. What should the technician do? → *Use an indicator labeled for that method and cycle*
+- **08 Q50** How do most chemical indicators show their result? → *An ink changes when one or more cycle parameters are met*
+- **08 Q51** In the OR, a nurse opens a tray and finds that the internal indicator has not reached its end point, although the external tape changed. What does CDC say? → *The item should not be used, and the failure is reported*
+- **08 Q52** Where should an internal chemical indicator go in a dense instrument tray? → *Where the sterilant has the hardest path*
+- **08 Q53** After cooling, a wrapped tray is found to have a small tear in its outer layer. What does CDC direct? → *Repack and reprocess it before it is used*
+- **08 Q54** A technician finds moisture inside a rigid container after the cycle has finished and the set has cooled. How should the set be treated? → *Treat it as a wet pack that is not used, and report it*
+- **08 Q55** Before wrapping, a technician holds a sheet of reusable woven wrap up to the light and sees a small hole. What should happen? → *Pull it from use, since wrap is inspected for defects*
+- **08 Q56** Which check belongs to inspecting a reusable rigid container before it is loaded? → *Checking its latches, gaskets and filter areas*
+- **08 Q57** Why must the marker used on package labels be one the department has approved for that purpose? → *The ink must not harm the package and must stay readable*
+- **08 Q58** A department switches from handwritten labels to labels printed by its instrument tracking system. Which part of CDC's quality control program does that change support? → *Traceability of what each load contained*
+- **08 Q59** On a device label under FDA's UDI system, what is the machine-readable form of the identifier for? → *Letting a computer capture the identifier automatically*
+- **08 Q60** Before a sterilized peel pouch goes to storage, a technician finds a small tear in its paper side. What does CDC direct? → *Repack and reprocess the item before it is used*
+- **08 Q61** Where should the label information go on a wrapped tray? → *On indicator tape or a label, not directly on the wrap*
+- **08 Q62** Why is pressing a pen directly onto sterilization wrap a problem? → *It can puncture or weaken the barrier, so the pack is reprocessed*
+- **08 Q63** A technician puts a pouch label right over the pouch's printed external indicator. What is wrong with that? → *The indicator can no longer be checked before use*
+- **08 Q64** CDC recommends that each sterilized item carry a load number. What should that number identify? → *The sterilizer, the cycle or load number and the date*
+- **08 Q65** Under CDC's guideline, when does a sterile pack's label carry an expiration date? → *When the department uses time-related storage*
+- **08 Q66** Why do departments put the assembling technician's identification on a set's label? → *So questions about the contents trace back to the builder*
+- **08 Q67** A set must be released with one instrument unavailable, and department policy allows it. How is that handled? → *Note the missing item on the label and count sheet*
+- **08 Q68** Which pair of label details helps distribution send a set to the right place and lets the user pick it without opening it? → *The set's name and its storage destination*
+- **08 Q69** A load contains an implantable plate. What does CDC recommend for that load? → *A biological indicator, with quarantine until it reads negative*
+- **08 Q70** Under the VA directive, outside emergencies, how far ahead of the planned use must a loaned set reach the processing department? → *2 business days*
+- **08 Q71** If flash sterilization of an implant cannot be avoided, which records does CDC call essential? → *Load ID, patient identifier and BI result*
+- **08 Q72** Under the VA directive, how is a loaned instrument set treated when it arrives from the vendor in sealed packaging? → *As nonsterile, so it goes through full reprocessing*
+
+## 09-steam-sterilization.md (54 items)
+
+- **09 Q1** A steam cycle has just ended and the chamber gauge reads zero. The OR is waiting for one of the trays. According to OSHA's work-practice guidance for central supply, what should the technician do with the load? → *Let the items cool before taking them out of the sterilizer*
+- **09 Q2** Which pair of OSHA requirements obliges a facility to assess sterilizer-area hazards and to provide hand protection against thermal burns? → *29 CFR 1910.132 and 29 CFR 1910.138(a)*
+- **09 Q3** A technician is about to open a steam sterilizer at the end of a cycle. Which sequence matches the safe practice CDC's autoclave job aid demonstrates? → *Check the chamber gauge reads zero, glove up, stand clear and crack the door*
+- **09 Q4** A new technician asks why the department tracks ethylene oxide exposure in the sterilization area but not steam exposure. Which statement is accurate? → *Steam is nontoxic, while EO has OSHA exposure limits under 29 CFR 1910.1047*
+- **09 Q5** A technician has just transferred to the sterilization area and has never run its steam sterilizers. What does CDC recommend before the technician runs loads alone? → *Hands-on training and supervised work until competency is documented*
+- **09 Q6** A technician is setting up an incubator for steam-cycle biological indicators that contain *Geobacillus stearothermophilus*. Per CDC, which incubation temperature range fits these indicators? → *55-60 °C (131-140 °F)*
+- **09 Q7** A cart of heat-sensitive critical items reaches the sterilizers, and the only machine open is a steam sterilizer. What fits CDC's guidance on choosing the method? → *Hold them for a low-temperature method such as EO or gas plasma*
+- **09 Q8** At the start of the shift a technician checks the steam sterilizer station. Which supply, if missing, would leave the next cycle without its mechanical monitoring record? → *Paper and ink for the sterilizer's recording printer*
+- **09 Q9** A technician reloads the label gun for steam loads. According to CDC, what should the load label on a sterilized item identify? → *The sterilizer, the load or cycle number, the date and any expiration date*
+- **09 Q10** While stocking the station, a technician finds a box of biological indicators labeled for a different kind of sterilizer than the steam units in the room. What does CDC's guidance point to? → *Use only FDA-cleared indicators made for the sterilizer type and its cycle*
+- **09 Q11** During the daily operator check, a technician finds a small tear in the steam sterilizer's door gasket. Why does this matter? → *A torn gasket can let steam and pressure escape from the chamber*
+- **09 Q12** Before the first load, a technician pulls out the chamber's drain screen and finds it packed with lint and label scraps. What problem can a blocked drain cause? → *Poor air removal and drying, and a chamber that misses its set conditions*
+- **09 Q13** A steam sterilizer is due for its scheduled preventive maintenance. Who should perform it, according to CDC? → *Qualified personnel following the manufacturer's instructions*
+- **09 Q14** Halfway through a cycle, a steam sterilizer stops and shows an error code. What is the technician's correct first response? → *Record what happened, tell the supervisor and follow the department procedure*
+- **09 Q15** A prevacuum steam sterilizer has been switched on for the day. Which test does CDC say it gets on each day of use, ahead of the first real load? → *An air-removal test of the Bowie-Dick type*
+- **09 Q16** The recording printer on a steam sterilizer ran out of paper partway through a cycle, so there is no record of time and temperature for that load. Why is this a problem? → *The mechanical monitor is missing, so nobody can confirm the cycle parameters*
+- **09 Q17** A trainee lists what a steam cycle must deliver to every surface of every item. Which list matches CDC's four parameters of steam sterilization? → *Steam, pressure, temperature and time*
+- **09 Q18** A pharmacy asks central service to sterilize a sealed jar of petroleum-based ointment base. Which method fits CDC's description of what this kind of material needs? → *Dry heat, because steam cannot penetrate it*
+- **09 Q19** A sterilizer's display shows 270 °F. A visiting nurse asks what that is in Celsius. Rounded to one decimal place, what is the answer? → *132.2 °C*
+- **09 Q20** A dry-heat sterilizer is set to 340 °F (170 °C). Using CDC's most common time and temperature pairs, how long is the exposure at that temperature? → *60 minutes*
+- **09 Q21** A set of fine microsurgical instruments keeps coming back with rust spots and worn tips after many steam cycles. Which steam disadvantage in CDC's comparison table explains this? → *Repeated cycles damage microsurgical instruments, and wet items can rust*
+- **09 Q22** Engineering reports that the steam reaching the sterilizers carries too many water droplets. Below what dryness fraction does CDC's glossary say steam quality should not fall? → *97 %*
+- **09 Q23** A technician's daily check of a jacketed steam sterilizer shows two pressure gauges on the front panel. What does each one show? → *One shows pressure in the jacket and the other shows pressure in the chamber*
+- **09 Q24** In a gravity-displacement steam sterilizer, where does the air in the chamber leave as steam comes in? → *Down and out of the chamber by way of the drain*
+- **09 Q25** An outpatient clinic uses a compact steam sterilizer that is filled by hand with distilled water. How does CDC's glossary describe this kind of unit? → *A gravity unit of no more than 2 cubic feet that makes its own steam*
+- **09 Q26** Which part does a prevacuum steam sterilizer have that a basic gravity-displacement sterilizer does not? → *A vacuum pump or ejector that clears air before steam comes in*
+- **09 Q27** On a steam sterilizer printout, which phase is the period during which the load sits in saturated steam at the set temperature, the time that counts toward sterilization? → *Exposure*
+- **09 Q28** During the first minutes of a prevacuum cycle, the chamber pressure swings repeatedly up and down on the printout. What is the sterilizer doing? → *Removing air from the chamber and load before exposure*
+- **09 Q29** The exhaust phase has ended and the cycle display reads complete. What should the technician confirm before opening the door? → *The chamber pressure gauge reads zero*
+- **09 Q30** Why does a prevacuum steam sterilizer typically pull a further vacuum at the very end of its cycle? → *To speed the drying of the load before unloading*
+- **09 Q31** Which load is CDC's example of what gravity-displacement sterilizers are mainly used for? → *Laboratory media, water and nonporous items steam can reach directly*
+- **09 Q32** A steam-flush pressure-pulse sterilizer develops a small air leak. Why does CDC say the leak does not affect its air removal? → *Its chamber stays above atmospheric pressure the whole time*
+- **09 Q33** In CDC's minimum cycle table, what is the exposure time for wrapped instruments in a dynamic-air-removal (prevacuum) sterilizer at 270 °F (132 °C)? → *4 minutes*
+- **09 Q34** Midway through a case, the only sterile hemostat of its kind drops to the floor and the surgeon needs it again within minutes. Which use of steam sterilization fits CDC's guidance? → *Clean it and run it in an immediate-use cycle for use right away*
+- **09 Q35** The OR asks central service to run a set through immediate-use cycles every morning because the department owns only one set and the first two cases both need it. How does this fit CDC's recommendations? → *It is not acceptable, because IUSS should not replace buying enough sets*
+- **09 Q36** A bone screw has to go through an immediate-use cycle because there is no other way to have it for the case. Which records does CDC call essential? → *Load identification, the patient's name or identifier, and the BI result*
+- **09 Q37** A textile pack is run in a gravity-displacement sterilizer at 250 °F (121 °C). Using the exposure and drying times in CDC's minimum cycle table, how many minutes do exposure and drying take together? → *45 minutes*
+- **09 Q38** While loading a cart, a technician notices a small puncture in the wrap of an instrument tray. What should happen to the tray? → *Pull it from the load and send it back to be repackaged*
+- **09 Q39** A rigid container reaches the sterilizer with one of its lid filters missing. What is the best action? → *Return it to prep so the container is completed per its IFU*
+- **09 Q40** Before a pack goes into the sterilizer, a technician checks for the chemical indicator on the outside. What will that indicator show after the cycle? → *That the pack has been through a sterilization cycle*
+- **09 Q41** Two technicians are loading a cart. One carries each pack flat to the cart. The other slides packs along the counter and stacks them three high to save trips. Why is the first approach better? → *Contamination risk rises with handling, so careful transfer protects the packs*
+- **09 Q42** A technician has a full cart of routine supply packs ready and an orthopedic implant set that the OR needs tomorrow morning. How should the implant set be scheduled? → *Early, so its BI result can be known before the items are used*
+- **09 Q43** An OR coordinator asks central service to "just flash" a tray every day at noon because it is faster than waiting for the next full cycle. What is the best response? → *Explain that IUSS is not for saving time and plan the tray into a regular cycle*
+- **09 Q44** How should a perforated-bottom instrument tray be positioned on the sterilizer cart? → *Flat, parallel to the shelf*
+- **09 Q45** A technician is loading paper-plastic peel pouches. How does CDC say they should be placed? → *On edge in a basket with a mesh or perforated bottom*
+- **09 Q46** A department keeps getting wet packs from one heavy orthopedic set, even though the cycle printouts look normal. What does CDC name as a cause of wet packs? → *Heavy metal mass in the instrument set*
+- **09 Q47** Which loading choice best follows CDC's principle for steam sterilizer loads? → *Arrange items loosely so steam can reach every surface*
+- **09 Q48** A container IFU lists a maximum content weight in kilograms. The instrument set weighs 22 lb. Using NIST's conversion factor of 0.45 kg per pound, what is the set's weight in kilograms? → *9.9 kg*
+- **09 Q49** A heat-sensitive device arrives at the steam cart wrapped in a linen-type textile. Its IFU says it is processed only in hydrogen peroxide gas plasma. What is the problem? → *The item needs gas plasma, and CDC lists linens as unacceptable for that method*
+- **09 Q50** Which indicator organism tells a technician that a biological indicator is meant for steam, not for ethylene oxide? → **Geobacillus stearothermophilus**
+- **09 Q51** A technician finds a wrapped tray on the steam cart whose label and indicator are made for a low-temperature method. What should the technician do? → *Hold it and confirm the method with the IFU and the lead tech*
+- **09 Q52** Where does CDC place the biological indicator test pack for routine testing of a steam sterilizer? → *Flat at the front bottom near the drain, in a full load*
+- **09 Q53** A technician runs a steam BI test. Why is a control BI from the same lot incubated without going through the cycle? → *To show the lot's spores were alive and the incubation worked*
+- **09 Q54** A steam sterilizer runs several loads a day. Which BI schedule matches CDC's guidance? → *At least weekly, daily for earlier warning, and every load with implants*
+
+## 10-low-temperature-sterilization.md (30 items)
+
+- **10 Q1** A critical item arrives for processing, and its IFU states that it cannot tolerate heat or moisture. What processing does CDC's guideline point to for this item? → *A low-temperature sterilization method that the device's IFU lists as validated*
+- **10 Q2** CDC's guideline compares new technologies against an ideal low-temperature sterilant. Below what temperature does it define that ideal process as working? → *60 °C*
+- **10 Q3** A lead tech reminds a new technician that a long, narrow-lumen device must be cleaned and rinsed thoroughly before it goes into any low-temperature sterilizer. Which reason supports that reminder? → *Salt and protein residue can shield microbes from the sterilant*
+- **10 Q4** In an EtO cycle, which of the four essential parameters supplies the water molecules that carry the gas to the sites where it reacts with microbes? → *Relative humidity*
+- **10 Q5** A small clinic has no mechanical aerator for its EtO-processed items. CDC's guideline states that aeration at room temperature (20 °C) takes 7 days. How many hours is that? → *168 hours*
+- **10 Q6** A length of PVC tubing has finished its EtO exposure, and the OR calls asking for it right away, before the aeration time in the IFU has passed. What should the technician do? → *Keep it in aeration until the IFU aeration time is complete*
+- **10 Q7** Which spore is used in the biological indicator recommended for monitoring EtO sterilization? → **Bacillus atrophaeus**
+- **10 Q8** A technician is choosing packaging for a heat-sensitive item going into an EtO cycle. Which material does CDC list as unacceptable for EtO? → *Foil*
+- **10 Q9** A technician reviewing an EtO printout notices that it records time, temperature and pressure but nothing else. Which two essential EtO parameters does CDC say healthcare EtO sterilizers generally cannot monitor? → *Gas concentration and humidity*
+- **10 Q10** The five stages of a basic EtO cycle run in a fixed order. Which stage comes immediately before exposure? → *Gas introduction*
+- **10 Q11** Which pair correctly states OSHA's two exposure limits for ethylene oxide? → *1 ppm over 8 hours, and 5 ppm over 15 minutes*
+- **10 Q12** Air sampling shows that a technician's 8-hour TWA exposure to EtO is 0.6 ppm. Which statement fits OSHA's standard? → *The action level has been reached, so duties such as monitoring apply*
+- **10 Q13** A technician is moving a just-finished EtO load to the aerator on a rolling cart. Which work practice does the EPA guidance in OSHA's standard recommend? → *Pull the cart so the operator is not walking into off-gassing items*
+- **10 Q14** During the start-of-day check, a technician sees a crack in the EtO sterilizer's door gasket. What is the right response? → *Keep the sterilizer out of use and report the gasket per policy*
+- **10 Q15** A hydrogen peroxide gas plasma cycle aborts shortly after it starts. The technician who loaded it had towel-dried the instruments but did not dry their hinges and channels. What most likely caused the abort? → *Moisture kept the chamber from reaching its required vacuum*
+- **10 Q16** A heat-sensitive set is due for hydrogen peroxide gas plasma sterilization, and a technician reaches for a cotton muslin wrap. What should be used instead? → *A synthetic wrap or pouch listed in the sterilizer IFU*
+- **10 Q17** Why can items from a hydrogen peroxide gas plasma cycle be handled and used right away, unlike items from an EtO cycle? → *Its by-products, such as water vapor and oxygen, pose no toxic risk*
+- **10 Q18** A technician must process a heat-sensitive device with a long, narrow lumen in a hydrogen peroxide gas plasma sterilizer. What should the technician confirm before loading it? → *That the lumen's diameter and length are within the sterilizer IFU limits*
+- **10 Q19** CDC's guideline lists several limitations of vaporized hydrogen peroxide sterilization. Which material does it say becomes brittle in this process? → *Nylon*
+- **10 Q20** A flexible scope finishes a liquid peracetic acid sterilization cycle at 2 p.m., and its case is not until tomorrow morning. The technician plans to bag it and place it on a sterile storage shelf. What is the problem with that plan? → *Items from this process should be used right away, not stored*
+- **10 Q21** A technician is about to run a lumened scope through a liquid peracetic acid processor, but the channel connector listed for that scope is missing. A connector from a different scope model looks as if it will fit. What should happen? → *Hold the scope and get the connector the IFUs call for*
+- **10 Q22** A liquid peracetic acid processor dilutes its concentrate to a 0.2% use solution. Using the equivalence 1% = 10,000 ppm, what is the use solution's strength in ppm? → *2,000 ppm*
+- **10 Q23** A department is planning its schedule around an ozone sterilizer whose cycle, as CDC describes it, lasts about 4 hours and 15 minutes. How many minutes is that? → *255 minutes*
+- **10 Q24** A delivery of 100% EtO unit-dose cartridges arrives in the department. Where does CDC's guideline say they should be stored? → *In a flammable liquid storage cabinet*
+- **10 Q25** After a cycle, a technician removes a spent EtO cartridge and is about to drop it into a regulated medical waste bin that the facility sends for incineration. What should the technician do? → *Stop and dispose of it as the IFU, SDS and waste policy direct*
+- **10 Q26** While unboxing a new hydrogen peroxide cassette, a technician notices that its outer seal is broken and the packaging is damp. What should the technician do? → *Set it aside unused, wear the PPE the SDS lists, and report it*
+- **10 Q27** A trained technician is assigned to change an EtO gas cylinder on a sterilizer. Which protective equipment does OSHA's hospital guidance list for this task? → *Gloves, a butyl apron and a suitable respirator*
+- **10 Q28** To save time, a technician wants to pierce a peracetic acid single-dose container at the start of the shift and leave it ready for the first scope. Why is that wrong? → *The container is punctured only as the lid closes and the cycle begins*
+- **10 Q29** While loading a peracetic acid processor, a technician is splashed in the eye with the concentrate. What should happen first? → *Flush the eye at the eyewash station right away, then report it*
+- **10 Q30** Compared with older tank-supplied mixed-gas EtO sterilizers, what safety advantage does CDC credit to sterilizers that use 100% EtO unit-dose cartridges? → *The cartridges, used in a negative-pressure chamber, lower the risk of a leak*
+
+## 11-monitoring-release-recalls.md (42 items)
+
+- **11 Q1** At the start of the day a technician runs an air-removal test pack in an empty prevacuum steam sterilizer, and the sheet shows an even color change. What does this result tell the department? → *Air was removed well enough for steam to reach the load*
+- **11 Q2** The morning air-removal test sheet from a prevacuum sterilizer shows a pale patch in its center that did not change color. What should happen next? → *Keep the sterilizer out of use until it is inspected and passes*
+- **11 Q3** A technician places a biological indicator from the day's lot straight into the incubator without running it through any cycle. What is this indicator for? → *To show the lot's spores were alive and could grow*
+- **11 Q4** A department runs both steam and hydrogen peroxide gas plasma sterilizers. Which spore does CDC name for biological monitoring of both methods? → **Geobacillus stearothermophilus**
+- **11 Q5** A new steam sterilizer has just been installed. Before it processes patient loads, what testing does CDC's guideline describe? → *Three empty cycles in a row, each with a BI and a chemical indicator*
+- **11 Q6** The department switches its orthopedic sets to a new kind of rigid container. Following CDC's guideline, how is the change brought into routine use? → *Three full-load test cycles with BIs and indicators inside the products*
+- **11 Q7** A prevacuum steam sterilizer returns from a major repair. Which testing does CDC describe before it goes back into service? → *Three empty BI cycles plus three empty air-removal tests*
+- **11 Q8** The repaired sterilizer offers both a gravity cycle and a prevacuum cycle, and the department uses both. How are the cycles tested before return to service? → *Each cycle type the department uses is tested separately*
+- **11 Q9** During the morning checks, a technician finds a small tear in a steam sterilizer's door gasket. What is the correct response? → *Report it and keep the sterilizer out of use until the gasket is repaired*
+- **11 Q10** Why does the morning check include the drain screen on the floor of the steam sterilizer's chamber? → *A blocked drain can upset air removal and drying*
+- **11 Q11** CDC gives 55-60 °C as the incubation range for *G. stearothermophilus* biological indicators. The department's incubator displays only degrees Fahrenheit. What reading equals the top of that range? → *140 °F*
+- **11 Q12** A device's IFU calls for a prevacuum steam cycle of 4 minutes at 270 °F with 30 minutes of drying. The sterilizer's preset cycle dries for 20 minutes. What should the technician do? → *Run the cycle with the drying time set to the 30 minutes the IFU validated*
+- **11 Q13** A loaned device's IFU calls for an exposure time and temperature that none of the department's sterilizers offers as a preset. What is the best response? → *Hold the device and escalate so a validated cycle can be confirmed with the manufacturer*
+- **11 Q14** A steam cycle's printout shows the chamber reached its exposure temperature, but the exposure time ran 2 minutes short of the programmed time. The external indicators on the packs changed color. What should happen to the load? → *Do not release it, report the short cycle and reprocess per policy*
+- **11 Q15** What can a technician confirm by reading a steam sterilizer's cycle printout? → *The cycle type and its recorded time, temperature and pressure*
+- **11 Q16** Why does the sterilizer operator write initials on the cycle printout after reviewing it? → *It shows who reviewed the cycle and is answerable for it*
+- **11 Q17** On the evening shift, a technician finds that several day-shift printouts were filed without the operator's initials. What is the best response? → *Report the gap to the lead tech to document and correct*
+- **11 Q18** A steam load has just finished, and the OR is waiting for one tray from it. What is the correct handling for the load? → *Let the load cool undisturbed before handling the tray*
+- **11 Q19** While unloading a cooled cart, a technician sees water droplets inside a peel pouch. What should be done with the pouch? → *Treat it as contaminated and reprocess it*
+- **11 Q20** Where is the best place to stage a cart of freshly sterilized trays while they cool? → *Out of traffic and away from strong air flow until cool*
+- **11 Q21** Why are trays left on the sterilizer cart to cool instead of being moved one by one to a counter? → *More handling means more chance of contamination*
+- **11 Q22** A technician removes a self-contained BI from a steam load to activate it. Which approach is correct? → *Let it cool per its IFU and wear the required PPE*
+- **11 Q23** A biological indicator from an ethylene oxide load contains *Bacillus atrophaeus* spores. At what temperature does CDC say this organism is incubated? → *35-37 °C*
+- **11 Q24** A self-contained BI's IFU sets its final read at 48 hours. The technician places it in the incubator on Monday at 7:00 a.m. How many days later, at 7:00 a.m., is the final read due? → *2 days*
+- **11 Q25** A steam load includes a hip implant set, and its BI is still incubating. The OR calls to ask for the set for a case that has not started yet. What should the technician do? → *Hold it in quarantine unless the early-release procedure is completed*
+- **11 Q26** An implant must be used before its BI has a final result. What does the department's written early-release procedure provide? → *A signed, documented approval that keeps the item traceable*
+- **11 Q27** An orthopedic plate had to go through an immediate-use steam cycle because no alternative existed. Which records does CDC call essential? → *Load ID, patient identifier and the BI result*
+- **11 Q28** After incubation, a steam test BI shows no growth, and the control BI from the same lot also shows no growth. How should the result be handled? → *Treat the run as invalid, report it and repeat the test*
+- **11 Q29** An OR nurse calls central service: inside a tray, the internal chemical indicator did not reach its end point, though the external indicator on the wrap did. Following CDC's guidance, what should happen to the tray? → *Do not use it, return it for reprocessing and review the load*
+- **11 Q30** On opening the sterilizer, a technician finds moisture pooled inside the rigid container of a heavy orthopedic set. What is this, and how is the set handled? → *A wet pack, treated as contaminated, reported and reprocessed*
+- **11 Q31** Which factor does CDC name as a cause of wet packs? → *Heavy metal mass in the instrument set*
+- **11 Q32** A steam test BI grows, and its control grows as expected. Which causes does CDC name for positive spore tests in steam sterilization? → *Operator error, poor steam delivery or equipment malfunction*
+- **11 Q33** During a failure investigation, maintenance checks the hospital's steam supply. What standard for steam does CDC's positive-BI protocol cite? → *At least 97% steam*
+- **11 Q34** A steam sterilizer's routine BI comes back positive, with a growing control. Following CDC's protocol, what comes first? → *Remove it from service and notify supervisor and infection control*
+- **11 Q35** A hydrogen peroxide gas plasma sterilizer has a single positive BI. Which items does CDC say are treated as nonsterile? → *Every item processed since the last negative BI, until a satisfactory BI follows*
+- **11 Q36** After a single positive BI in an ethylene oxide sterilizer, the department must retrieve everything processed since the last negative BI. Load records show 3 loads a day on each of 4 days in that window, and each load held 8 trays. How many trays must be retrieved? → *96 trays*
+- **11 Q37** Trays from a recalled steam load were used on two patients before they could be retrieved. Who assesses the infection risk to those patients? → *Infection prevention, with CS, surgery and risk management staff*
+- **11 Q38** Which information should a sterilized item's load control label carry, according to CDC? → *Sterilizer, load number, sterilization date, any expiration date*
+- **11 Q39** A department uses event-related shelf life for its sterile packs. Which element of the load label can it leave off? → *An expiration date*
+- **11 Q40** A department replaces its handwritten load cards with a computer tracking system that scans barcodes on trays and labels. What stays the same after the change? → *What each cycle's load record must contain*
+- **11 Q41** During a recall, why does the department need each load's contents list? → *It shows which items to find and retrieve*
+- **11 Q42** CDC ties how long sterilization records are kept to statutes of limitations as well as to standards. Why do legal time limits matter here? → *Records may be needed as evidence in a later claim*
+
+## 12-storage-distribution-inventory.md (54 items)
+
+- **12 Q1** A technician notices that the sterile storage room's pressure monitor shows air flowing into the room from the corridor. Why does this matter? → *Sterile storage is kept at positive pressure so air moves out toward less clean space*
+- **12 Q2** A coworker wants to keep a box of snacks on a low shelf in the sterile storage room for the night shift. What is the best response? → *Keep food out of the room, because food draws pests to stored supplies*
+- **12 Q3** A technician restocking sterile storage must place several heavy instrument trays. Which practice best lowers the risk of a shoulder or back injury? → *Store the heavy trays on shelves at or below shoulder height*
+- **12 Q4** During a busy morning, a loaded case cart is parked in front of the storage room's fire extinguisher. What should a technician do? → *Move the cart so the aisle and the extinguisher are clear*
+- **12 Q5** According to CDC's disinfection and sterilization guideline, how far must sterile supplies be kept from sprinkler heads at a minimum? → *18 in*
+- **12 Q6** A shelving unit stands in a room with no sprinkler head above it. Under CDC's guideline, how much space should be left between the top of the stored supplies and the ceiling? → *5 in*
+- **12 Q7** A storage plan drawn in metric units must show the 18 in clearance below sprinkler heads. Using 1 in = 2.54 cm, what is that clearance in centimeters? → *45.72 cm*
+- **12 Q8** A unit wants to keep a small stock of sterile dressing packs in the cabinet under its handwashing sink. What should the technician advise? → *Store them somewhere else, because packs there can become wet*
+- **12 Q9** A department uses event-related shelf life. A wrapped tray has sat on a closed shelf for many months, and its wrapper, tape and indicator are intact and dry. What is its status? → *Usable, because nothing has compromised its packaging*
+- **12 Q10** Which statement best describes event-related shelf life? → *A pack stays sterile until an event such as a tear compromises it*
+- **12 Q11** A peel pouch heat-sealed in impervious plastic slides off a shelf onto a dry floor. The seal is intact and the pouch is undamaged. What does CDC's guideline say about it? → *It can be considered not contaminated after it is inspected*
+- **12 Q12** A department uses time-related shelf life. A technician finds a wrapped pack whose labeled expiration date passed last week. The wrapper looks fine. What should happen to it? → *Pull it and send it for reprocessing*
+- **12 Q13** A technician restocks a bin of sterile pouches. Twelve pouches are already in the bin and twenty new ones have arrived. How should the new pouches be placed? → *Behind the old ones, so the older pouches are used first*
+- **12 Q14** Two lots of the same sterile catheter are on the shelf. Lot 1 arrived first and expires in 18 months. Lot 2 arrived last week and expires in 4 months. Under first-expired, first-out, which should be used first? → *Lot 2, because it expires sooner*
+- **12 Q15** What is the main purpose of stock rotation in sterile storage? → *To use older stock before newer stock*
+- **12 Q16** A new technician cannot find a requested sterile item. Which tool should tell the technician where it is kept? → *The department's item locator list or inventory system*
+- **12 Q17** Which feature of a storage location label lets a technician scan the item and see its stock levels in the inventory system? → *A barcode printed on the label*
+- **12 Q18** Which system sets a target quantity for each item at a location and restocks it automatically when stock falls below that level? → *PAR level system*
+- **12 Q19** A unit's PAR level for a sterile dressing kit is 40. During the restock round, a technician counts 13 on the shelf. How many kits should be brought up? → *27 each*
+- **12 Q20** On a fixed schedule, a technician wheels a fully stocked supply cart to a nursing unit and takes the unit's partly used cart back to be counted and refilled. Which system is this? → *Exchange cart system*
+- **12 Q21** An OR needs 60 each of a sterile sponge pack. The item record shows the pack is ordered by the box, with 12 each per box. How many boxes should be ordered? → *5 boxes*
+- **12 Q22** A clinic does not keep a stock cart. Its staff send a request to central supply whenever they need items. Which system is this? → *Requisition system*
+- **12 Q23** A technician enters an order for "6" of an item without checking the item record. The record's unit of measure is "case," with 24 boxes per case, but the unit needed 6 boxes. What went wrong? → *The technician did not confirm the unit of measure before ordering*
+- **12 Q24** While restocking, a technician finds that a sterile drape used by labor and delivery is on manufacturer back order and the shelf is nearly empty. What should the technician do first? → *Tell the supervisor and the affected unit right away*
+- **12 Q25** An approved substitute is being considered for a sterile item on back order. What makes a technician's role here appropriate? → *Sharing product facts and following the approvers' decision*
+- **12 Q26** On a device label's unique device identifier (UDI), which part tells you who labeled the device and which model or version it is? → *The device identifier*
+- **12 Q27** A technician sees an unfamiliar symbol, with no text beside it, on a sterile device package. What is the best way to learn what it means? → *Look it up in the product's symbols glossary or IFU*
+- **12 Q28** A delivery of sterile catheters arrives in corrugated shipping cartons. Where should the cartons be removed? → *In the break-out area, before clean or sterile storage*
+- **12 Q29** Space is tight, so a coworker suggests keeping sterile supplies in their original shipping boxes on the sterile storage shelves. What is the main problem? → *Shipping boxes carry outside dust and contamination*
+- **12 Q30** While unpacking an order, a technician finds 8 boxes of a sterile item. The packing slip and purchase order both list 10. What should the technician do? → *Record the 8 received and report the shortage*
+- **12 Q31** During receiving, a technician finds a sterile pouch with a corner seal that has peeled open. The product inside looks new. What should happen? → *Set it aside as damaged, per department process*
+- **12 Q32** Which check is part of inspecting an incoming commercially sterile package? → *Checking the package for damage and confirming its expiration date*
+- **12 Q33** Why does a technician record the lot number from incoming sterile products where the department's process requires it? → *It lets the department find recalled items*
+- **12 Q34** A cart holds the instrument sets and supplies picked for one surgeon's knee procedure, scheduled for room 4 tomorrow morning. What is this called? → *A case cart*
+- **12 Q35** A department builds each case cart shortly before the procedure instead of the day before. What is this approach called? → *Just-in-time assembly*
+- **12 Q36** While picking a case cart, a technician finds that one instrument set on the pick list is still in the sterilizer. What should the technician do? → *Note the missing set on the pick list and tell the OR*
+- **12 Q37** Which practice best protects a wrapped sterile tray while a technician carries it a short distance by hand? → *Carrying it level with both hands, away from the body*
+- **12 Q38** A technician wants to bundle five small peel pouches together with a rubber band so they are easier to carry. What is the problem? → *Bands and clips can crease or puncture sterile packaging*
+- **12 Q39** Sterile trays are going from central supply to a clinic down the hall. Which cart setup is best? → *A closed cart, or an open cart with the load covered*
+- **12 Q40** A cart that just carried a soiled instrument tray back from a clinic is needed right away to deliver clean supplies. What must happen first? → *The cart must be cleaned before it carries clean supplies*
+- **12 Q41** Sterile supplies are being driven to an outpatient center across town. Which practice matches VA policy for this kind of transport? → *Use a fully enclosed vehicle with the containers secured so they cannot shift*
+- **12 Q42** A code cart returns to central supply after a resuscitation. Which step is part of readying it for its next use? → *Restock to its list and check each package and date*
+- **12 Q43** A unit asks to borrow a sterile suction kit from the labor and delivery c-section cart because the regular shelf is empty. What is the best response? → *Fill the request from stock and leave the cart complete*
+- **12 Q44** A patient-specific custom implant has been ordered for a procedure in three days. What is the technician's best step to protect the case? → *Track the order and confirm it arrives in time*
+- **12 Q45** Which best describes a non-stock item? → *An item ordered as needed rather than kept on hand*
+- **12 Q46** A vendor delivers a loaner orthopedic set in sealed wrap and says it was sterilized at another hospital yesterday. What should the technician do? → *Process it in full, starting with decontamination, under the vendor's IFU*
+- **12 Q47** Which describes consigned inventory? → *Stock kept at the facility that the vendor owns until it is used*
+- **12 Q48** Compared with a paper count sheet, what is a main advantage of a computerized, barcode-based inventory system? → *It records issues as they happen and flags low stock*
+- **12 Q49** During a monthly count, the shelf holds 14 boxes of an item, but the inventory system shows 20. What should the technician do? → *Report the difference so it can be investigated and corrected*
+- **12 Q50** FDA classifies a device recall in which using the product is reasonably likely to cause serious harm or death. Which class is it? → *Class I*
+- **12 Q51** A recall notice lists two lot numbers of a sterile catheter. What should the technician do first? → *Find those lots wherever they are stored and quarantine them*
+- **12 Q52** A manufacturer sends a notice saying a device needs a labeling correction but does not have to be returned. What does this show about recalls? → *A recall can mean fixing or relabeling, not removal*
+- **12 Q53** A department discards dozens of expired sterile packs each quarter. Most are items stocked at high PAR levels that units rarely use. Which change addresses the main cause? → *Set PAR levels to real use and report slow movers*
+- **12 Q54** Which practice is most likely to cause damage-related waste in sterile storage? → *Packing bins so tightly that packs tear*
+
+## 13-patient-care-equipment.md (30 items)
+
+- **13 Q1** A technician is about to wipe down an infusion pump returned from a medical unit. Dried blood is visible on the pole clamp. What should the technician do before touching the pump? → *Glove up first, adding whatever other PPE this cleaning job requires*
+- **13 Q2** A suction regulator has to go to an outside repair vendor. Its internal parts may hold blood that cannot be reached for decontamination. What does OSHA's bloodborne pathogens rule require to be attached before it leaves? → *An easily seen biohazard label that says which parts remain soiled*
+- **13 Q3** At the start of the shift, a technician notices that the ground prong is missing from the plug of a patient warming unit. What is the right response? → *Remove it from service and tag it until it is repaired and tested*
+- **13 Q4** A technician has just finished wiping a feeding pump with a disinfectant wipe, and both gloves are wet. The pump is still plugged in and running its self-check. What should the technician do before unplugging it? → *Remove the wet gloves and dry the hands before touching the plug*
+- **13 Q5** A technician is assigned a type of bladder scanner the department has never processed before. Which item should be at the workstation before cleaning begins? → *The manufacturer's IFU with its cleaning instructions*
+- **13 Q6** A device's touchscreen keypad has deep seams that are hard to wipe clean, and nurses touch it often with gloved hands. What does CDC suggest for a surface like this? → *A barrier protective covering, used as appropriate*
+- **13 Q7** A technician finishes cleaning a pump and sets it on the counter where incoming soiled pumps are dropped off. Which principle has been broken? → *Equipment moves one way, from soiled to clean*
+- **13 Q8** While a technician is cleaning a suction canister holder, blood drips onto the work counter. When must the counter be decontaminated? → *Right away, or as soon as feasible, with a suitable disinfectant*
+- **13 Q9** A department adds RFID tags to its infusion pumps. Which description fits a passive RFID tag? → *It draws its power from the reader and carries no battery*
+- **13 Q10** A department scans equipment barcodes into a database for routine moves, and switches to a paper sign-out log whenever the network is down. How is this tracking system classified? → *Hybrid*
+- **13 Q11** A unit calls asking where its loaned feeding pump went. The department uses a manual sign-out log, and the last entry for that pump is three days old. What practice would have prevented the gap? → *Writing each hand-off in the log at the moment it happens*
+- **13 Q12** A rented specialty bed arrives at the dock for a patient on the surgical unit. What should happen before it is delivered to the patient's room? → *Log its receipt and route it for incoming inspection*
+- **13 Q13** A rented low-air-loss mattress is no longer needed on the medical unit. Which step belongs in returning it? → *Remove consumables, clean and disinfect it, and record the return date*
+- **13 Q14** A sequential compression device controller comes back from a unit with the patient's leg sleeves still connected to its tubing. What comes first after putting on PPE? → *Disconnect and discard the single-use sleeves as the IFU directs*
+- **13 Q15** A technician suggests soaking the removable tray of a bed scale in the department's high-level disinfectant to be extra safe. The tray touches only intact skin. What does CDC recommend instead? → *Cleaning plus an EPA-registered hospital disinfectant used per its label*
+- **13 Q16** A portable vital signs monitor was used for a patient on contact precautions, and no dedicated monitor was available. What is required before a different patient can have it? → *It is cleaned and then disinfected, as any shared device would be*
+- **13 Q17** After cleaning a feeding pump, a technician sees dried formula in the seam around the keypad. What is the next step? → *Return it to cleaning and inspect it again before labeling*
+- **13 Q18** During inspection, a technician finds the outer jacket of a hypothermia unit's power cord frayed, with inner wires showing. What should the technician do? → *Take it out of service, tag it and send it to Biomedical Engineering*
+- **13 Q19** An infusion pump powers on and passes its startup screen, but its door latch is cracked and the door does not stay firmly closed. What should happen to the pump? → *Hold it out of service and send it to Biomedical Engineering*
+- **13 Q20** A clean IV pump is ready for distribution, but its preventive maintenance label shows the due date has passed. What is the correct corrective action? → *Hold it out of service, tag it and route it to Biomedical Engineering*
+- **13 Q21** A suction regulator that just passed cleaning and visual inspection has no PM label at all. What should the technician do? → *Treat it as out of compliance and have Biomedical Engineering confirm its status*
+- **13 Q22** A nurse returns an infusion pump with a note saying it delivered a medication too fast and the patient was seriously harmed. What is the technician's correct action? → *Keep it out of service and report it at once per the event-reporting policy*
+- **13 Q23** A specialty cart for labor and delivery must carry 14 single-use tubing sets. The sets come 4 to a box. How many full boxes must the technician open to stock the cart? → *4 boxes*
+- **13 Q24** While assembling an infusion pump for distribution, a technician finds that the listed pole clamp is out of stock. A clamp from a different manufacturer's pump fits the mount. What should the technician do? → *Use only an accessory the IFU lists, and hold the pump if none is available*
+- **13 Q25** Before a clean pump is released, its IFU calls for a power-on self-test. The self-test reports an alarm fault. What should the technician do? → *Remove it from service, tag the fault and notify Biomedical Engineering*
+- **13 Q26** A new model of feeding pump joins the department's fleet. Who or what decides which function checks the technician runs before each release? → *The manufacturer's IFU for that model*
+- **13 Q27** Where should a cleaned, battery-powered pump be kept while it waits for a request? → *In clean, dry, secure storage on a charging station per its IFU*
+- **13 Q28** The clean equipment room has 3 charging racks with 8 ports each. How many pumps can charge at once? → *24 pumps*
+- **13 Q29** A technician is delivering two pumps on a cart to the emergency department. How should the power cords be handled during transport? → *Coil and secure them so they cannot drag or catch*
+- **13 Q30** A technician delivers a clean warming unit to the operating room and must pick up a soiled one from the same area. How should the trip be handled? → *Carry the soiled unit back separately, covered, and record the delivery*
+
+## 14-communication-professional.md (48 items)
+
+- **14 Q1** The phone in the prep and packaging area rings while you are between tasks. Which way of answering fits professional telephone etiquette? → *Name the department and yourself, then ask how you can help*
+- **14 Q2** An OR nurse calls asking for the SP supervisor, who is in a meeting. The nurse wants to discuss a recurring problem with one set. What should the technician write down? → *The caller's name and unit, callback number, the problem, and the date and time, read back*
+- **14 Q3** A case is running late because a tray was held for a damp wrap. The technician wants to let the OR charge nurse know. Which approach fits technology etiquette? → *Use the facility's approved messaging system with the room, set and expected time*
+- **14 Q4** In the break room, a coworker says the department is about to shorten the drying time on one sterilizer cycle. What should a technician do with this information? → *Confirm with the lead or supervisor, or in the written policy, before changing anything*
+- **14 Q5** A sterilizer operator calls the lead tech using SBAR. Which statement is the Assessment part? → *"I think the drying phase may not have run normally on this sterilizer."*
+- **14 Q6** An OR nurse phones and asks for a 5 mm, 30-degree laparoscope for room 6. What should the technician do before hanging up? → *Repeat the size, angle and room back and let the nurse confirm*
+- **14 Q7** A nurse asks a technician to rush a set. The technician says "No problem," but sighs loudly and turns away. What message is the nurse most likely to take from the exchange? → *That the technician resents the request, since the body language says so*
+- **14 Q8** A surgical assistant comes to the SP window, upset that a tray reached the OR without the retractor the surgeon needed. What should the technician do first? → *Listen, apologize for the problem and get the missing retractor to the room right away*
+- **14 Q9** A technician hears coworkers repeatedly mocking a new colleague's accent and country of origin. How should this behavior be viewed and handled? → *As harassment based on national origin, to be addressed and reported per policy*
+- **14 Q10** Three requests reach a technician within a few minutes: restock a par cart due by end of shift, assemble a clinic set needed next week, and send a replacement for an instrument dropped during a case now in progress. Which comes first? → *The replacement instrument for the case in progress*
+- **14 Q11** A new device arrives, and its IFU calls for a cleaning step that the department's washer cycle does not appear to provide. What shows the best critical thinking? → *Hold the device and raise the mismatch with the lead, pointing to the IFU step*
+- **14 Q12** Reviewing tomorrow's OR schedule, a technician sees three cases that each need the same specialty set. The department owns two. What anticipates the customer's need? → *Tell the lead and the OR today so turnaround or another set can be arranged*
+- **14 Q13** A case scheduled for tomorrow morning uses a loaned instrument set. What action best anticipates the OR's need? → *Confirm the loaner will arrive early enough to process it fully per its IFU*
+- **14 Q14** Which case cart document holds patient information that HIPAA protects? → *A pick ticket showing a patient's name with the procedure and date*
+- **14 Q15** While building case carts, a technician notices a neighbor's name on tomorrow's surgery schedule and wants to look up why the neighbor is having surgery. What does HIPAA's minimum necessary standard mean here? → *The technician uses only the information the task needs and does not look further*
+- **14 Q16** In a crowded hospital elevator, a technician starts telling a coworker about a well-known local person whose surgery the department supported that morning. What is the problem? → *Patient details are being shared in a public place with no work need for them*
+- **14 Q17** A student completing hands-on hours in SP asks whether hospital privacy rules apply to her, since she is unpaid. What is the correct answer? → *Yes, because trainees and volunteers are part of the hospital's workforce*
+- **14 Q18** Tomorrow's schedule lists a cholecystectomy. Using its word parts, what procedure is this? → *Removal of the gallbladder*
+- **14 Q19** Which suffix names a procedure that creates a surgical opening? → **-ostomy**
+- **14 Q20** A facial plastic surgery set is labeled for rhinoplasty. What does the procedure name mean? → *Surgical reconstruction of the nose*
+- **14 Q21** A procedure note mentions an intra-abdominal drain. Where is the drain placed? → *Within the abdomen*
+- **14 Q22** During inspection, a technician finds a burr on the working tip of a pair of forceps, the end farthest from the handle. Which direction term describes the tip's location? → *Distal*
+- **14 Q23** Which plane separates the front of the body from the back? → *Coronal (frontal)*
+- **14 Q24** A needle holder is listed as 7 in long. The tray list for another facility records lengths in centimeters. Using 1 in = 2.54 cm, what length should be recorded? → *17.78 cm*
+- **14 Q25** A set is being pulled for a procedure on the lungs. Which body cavity does the procedure enter? → *The thoracic cavity*
+- **14 Q26** A procedure name ends in *-rrhaphy*. What does the procedure involve? → *Suturing*
+- **14 Q27** A urology case cart is labeled for a nephrolithotomy. What procedure is planned? → *An incision into the kidney to remove a stone*
+- **14 Q28** Case carts are often reaching the OR late and incomplete. Leadership forms a group with members from SP, the OR, transport and materials management to fix the problem. What type of team is this? → *A cross-functional team drawn from several departments*
+- **14 Q29** A group is formed to plan the department's move to a new instrument tracking system and will disband once the system is running. What type of work group is this? → *A task force*
+- **14 Q30** An SP group meets every month to review tray accuracy, wet pack counts and other measures and to choose improvement projects. What type of work group is this? → *A standing quality team*
+- **14 Q31** The wrong set reached an OR, and the facility starts a root cause analysis. According to AHRQ's description of the method, what is the first step? → *Assemble a team of people who know the process well*
+- **14 Q32** Why does a cross-functional team usually work better than an SP-only team on a problem such as late case carts? → *Members know their own departments' steps, so a fix does not just shift the problem*
+- **14 Q33** A new performance improvement team is formed to reduce wet packs. Which document should set out its goals, scope, timeline and each member's role? → *The team's project charter*
+- **14 Q34** Near shift change, a technician realizes that a set he signed off on earlier was not fully inspected. What shows accountability? → *Tell the lead right away so the set can be pulled and rechecked*
+- **14 Q35** A department improvement meeting ends with five agreed actions. What gives the best chance that the actions get done? → *Record each action with the person responsible and a due date*
+- **14 Q36** Which description fits a team decision reached by consensus? → *Every member can support it, even if it was not their first choice*
+- **14 Q37** A technician sees a teammate skip the brushing step for lumened instruments at the decontamination sink. What should the technician do first? → *Raise it with the teammate respectfully, then involve the lead if it continues*
+- **14 Q38** The team votes to change the order of tasks on the evening shift. A technician argued for a different plan and still disagrees. What should the technician do? → *Follow the new order and raise his concerns through the lead or next meeting*
+- **14 Q39** A candidate passed the CRCST exam last month and is still completing the required 400 hands-on hours. How should the certification appear on her resume? → *As "Provisional CRCST," the designation for her current status*
+- **14 Q40** In an interview, a manager asks, "Tell me about a time you made a mistake at work." What is the strongest kind of answer? → *A specific example: what happened, what you did, the result and the lesson*
+- **14 Q41** After their first assignment to decontamination tasks, how often must SP technicians receive bloodborne pathogens training under OSHA's standard? → *At least annually, within one year of the previous training*
+- **14 Q42** The department switches to a new enzymatic detergent with hazards the staff have not been trained on. When must hazard communication training on it take place? → *When the new chemical hazard is introduced into the work area*
+- **14 Q43** A CRCST with several years in prep and packaging wants an HSPA specialty credential focused on surgical instruments. Which one fits? → *CIS, which is held alongside a current CRCST*
+- **14 Q44** According to HSPA's January 2026 handbook, how many CE credits does CRCST renewal require each year? → *12 CE credits*
+- **14 Q45** In the current renewal year, a CRCST attended four 1-hour in-services, a 2.5-hour local chapter event and online lessons worth 3 CE credits. Using HSPA's rule that 1 hour equals 1 CE credit, how many more credits does she need to reach 12? → *2.5 CE credits*
+- **14 Q46** A technician's CRCST renewal is not submitted by the end of her anniversary month. What is her status during HSPA's grace period? → *Suspended and not certified, and not able to use the CRCST title until reinstated*
+- **14 Q47** Which activity can count toward CRCST continuing education under HSPA's accepted types? → *An in-service on the new washer-disinfector, documented on the in-service form*
+- **14 Q48** Over the year, a technician attended ten 30-minute in-services and three 45-minute webinars, all approved for credit. Using HSPA's rule that a half hour equals half a credit and a quarter hour a quarter credit, how many CE credits did she earn? → *7.25 CE credits*

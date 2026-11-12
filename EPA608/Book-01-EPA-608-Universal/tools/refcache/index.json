@@ -1,0 +1,1192 @@
+[
+ {
+  "id": "R001",
+  "file": "epa608_home.txt",
+  "title": "EPA, Section 608 of the Clean Air Act: Stationary Refrigeration and Air Conditioning (program home)",
+  "url": "https://www.epa.gov/section608/",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 282
+ },
+ {
+  "id": "R002",
+  "file": "epa608_tech_cert_requirements.txt",
+  "title": "EPA, Section 608 Technician Certification Requirements",
+  "url": "https://www.epa.gov/section608/section-608-technician-certification-requirements",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 335
+ },
+ {
+  "id": "R003",
+  "file": "epa608_test_topics.txt",
+  "title": "EPA, Section 608 Test Topics",
+  "url": "https://www.epa.gov/section608/test-topics",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 2048
+ },
+ {
+  "id": "R004",
+  "file": "epa608_tech_cert.txt",
+  "title": "EPA, Section 608 Technician Certification",
+  "url": "https://www.epa.gov/section608/section-608-technician-certification-0",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 185
+ },
+ {
+  "id": "R005",
+  "file": "epa608_cert_programs.txt",
+  "title": "EPA, Certification Programs for Section 608 Technicians",
+  "url": "https://www.epa.gov/section608/certification-programs-section-608-technicians",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 1881
+ },
+ {
+  "id": "R006",
+  "file": "epa608_qa_certified.txt",
+  "title": "EPA, Refrigerant Management Program: Questions and Answers for Section 608 Certified Technicians",
+  "url": "https://www.epa.gov/section608/epas-refrigerant-management-program-questions-and-answers-section-608-certified",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 2768
+ },
+ {
+  "id": "R007",
+  "file": "epa608_lost_card.txt",
+  "title": "EPA, Steps for Replacing a Lost Section 608 Technician Certification Card",
+  "url": "https://www.epa.gov/section608/steps-replacing-lost-section-608-technician-certification-card",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 350
+ },
+ {
+  "id": "R008",
+  "file": "epa608_leak_repair.txt",
+  "title": "EPA, Stationary Refrigeration Leak Repair Requirements",
+  "url": "https://www.epa.gov/section608/stationary-refrigeration-leak-repair-requirements",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 1048
+ },
+ {
+  "id": "R009",
+  "file": "epa608_service_practices.txt",
+  "title": "EPA, Stationary Refrigeration Service Practice Requirements (evacuation, recovery equipment)",
+  "url": "https://www.epa.gov/section608/stationary-refrigeration-service-practice-requirements",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 967
+ },
+ {
+  "id": "R010",
+  "file": "epa608_venting.txt",
+  "title": "EPA, Stationary Refrigeration: Prohibition on Venting Refrigerants",
+  "url": "https://www.epa.gov/section608/stationary-refrigeration-prohibition-venting-refrigerants",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 309
+ },
+ {
+  "id": "R011",
+  "file": "epa608_reclamation.txt",
+  "title": "EPA, Stationary Refrigeration Refrigerant Reclamation Requirements",
+  "url": "https://www.epa.gov/section608/stationary-refrigeration-refrigerant-reclamation-requirements",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 322
+ },
+ {
+  "id": "R012",
+  "file": "epa608_safe_disposal.txt",
+  "title": "EPA, Stationary Refrigeration Safe Disposal Requirements",
+  "url": "https://www.epa.gov/section608/stationary-refrigeration-safe-disposal-requirements",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 587
+ },
+ {
+  "id": "R013",
+  "file": "epa608_sales_restriction.txt",
+  "title": "EPA, Refrigerant Sales Restriction",
+  "url": "https://www.epa.gov/section608/refrigerant-sales-restriction",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 629
+ },
+ {
+  "id": "R014",
+  "file": "epa608_recordkeeping.txt",
+  "title": "EPA, Recordkeeping and Reporting Requirements for Stationary Refrigeration",
+  "url": "https://www.epa.gov/section608/recordkeeping-and-reporting-requirements-stationary-refrigeration",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 831
+ },
+ {
+  "id": "R015",
+  "file": "epa608_recovery_equipment_cert.txt",
+  "title": "EPA, Refrigerant Recovery and Recycling Equipment Certification",
+  "url": "https://www.epa.gov/section608/refrigerant-recovery-and-recycling-equipment-certification",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 373
+ },
+ {
+  "id": "R016",
+  "file": "epa608_recover_recycle_reclaim.txt",
+  "title": "EPA, Recovering, Recycling and Reclaiming Refrigerants",
+  "url": "https://www.epa.gov/section608/recovering-recycling-and-reclaiming-refrigerants",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 259
+ },
+ {
+  "id": "R017",
+  "file": "epa608_certified_reclaimers.txt",
+  "title": "EPA, EPA-Certified Refrigerant Reclaimers",
+  "url": "https://www.epa.gov/section608/epa-certified-refrigerant-reclaimers",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 950
+ },
+ {
+  "id": "R018",
+  "file": "epa608_appliance_disposal.txt",
+  "title": "EPA, Appliance Disposal (Section 608)",
+  "url": "https://www.epa.gov/section608/appliance-disposal",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 1126
+ },
+ {
+  "id": "R019",
+  "file": "epa608_managing_equipment.txt",
+  "title": "EPA, Managing Refrigeration and AC Equipment",
+  "url": "https://www.epa.gov/section608/managing-refrigeration-and-ac-equipment",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 155
+ },
+ {
+  "id": "R020",
+  "file": "epa608_equipment_owners.txt",
+  "title": "EPA, Section 608 information for stationary equipment owners",
+  "url": "https://www.epa.gov/section608/stationary-equipment-owners",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 112
+ },
+ {
+  "id": "R021",
+  "file": "epa608_regulatory_updates.txt",
+  "title": "EPA, Regulatory Updates to the Section 608 Refrigerant Management Regulations",
+  "url": "https://www.epa.gov/section608/regulatory-updates-section-608-refrigerant-management-regulations",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 938
+ },
+ {
+  "id": "R022",
+  "file": "epa608_section_608_caa.txt",
+  "title": "EPA, Section 608 of the Clean Air Act (statute summary)",
+  "url": "https://www.epa.gov/section608/section-608-clean-air-act",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 69
+ },
+ {
+  "id": "R023",
+  "file": "epa608_608_vs_609.txt",
+  "title": "EPA, Overlap Between Section 608 and Section 609",
+  "url": "https://www.epa.gov/section608/overlap-between-section-608-and-section-609",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 766
+ },
+ {
+  "id": "R024",
+  "file": "epa608_industrial_process_guide.txt",
+  "title": "EPA, Industrial Process Refrigeration Compliance Guide",
+  "url": "https://www.epa.gov/section608/industrial-process-refrigeration-compliance-guide",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 399
+ },
+ {
+  "id": "R025",
+  "file": "epa608_technician_resources.txt",
+  "title": "EPA, Resources for Stationary Refrigeration and Air Conditioning Equipment Technicians",
+  "url": "https://www.epa.gov/section608/resources-stationary-refrigeration-and-air-conditioning-equipment-technicians",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 644
+ },
+ {
+  "id": "R026",
+  "file": "epa608_factsheet_technicians_2016.txt",
+  "title": "EPA, Revised Section 608 Rule Fact Sheet: Technicians (2016, PDF)",
+  "url": "https://www.epa.gov/sites/default/files/2016-09/documents/608_fact_sheet_technicians_0.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 916
+ },
+ {
+  "id": "R027",
+  "file": "epa608_factsheet_appliance_disposal_2016.txt",
+  "title": "EPA, Revised Section 608 Rule Fact Sheet: Appliance Disposal (2016, PDF)",
+  "url": "https://www.epa.gov/sites/default/files/2016-09/documents/608_fact_sheet_appliance_disposal_1.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 494
+ },
+ {
+  "id": "R028",
+  "file": "epa608_factsheet_supermarkets_2016.txt",
+  "title": "EPA, Revised Section 608 Rule Fact Sheet: Supermarkets and Property Managers (2016, PDF)",
+  "url": "https://www.epa.gov/sites/default/files/2016-09/documents/608_fact_sheet_supermarkets_property_managers_0.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 1217
+ },
+ {
+  "id": "R029",
+  "file": "epa608_factsheet_distributors_2016.txt",
+  "title": "EPA, Revised Section 608 Rule Fact Sheet: Distributors and Wholesalers (2016, PDF)",
+  "url": "https://www.epa.gov/sites/default/files/2016-09/documents/608_fact_sheet_distributors_and_wholesalers_0.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 487
+ },
+ {
+  "id": "R030",
+  "file": "hfc_aim_background.txt",
+  "title": "EPA, Background on HFCs and the AIM Act",
+  "url": "https://www.epa.gov/hfcs/background-hfcs-and-aim-act",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 770
+ },
+ {
+  "id": "R031",
+  "file": "hfc_managing_use_reuse.txt",
+  "title": "EPA, Managing Use and Reuse of HFCs and Substitutes",
+  "url": "https://www.epa.gov/hfcs/managing-use-and-reuse-hfcs-and-substitutes",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 144
+ },
+ {
+  "id": "R032",
+  "file": "hfc_regulatory_actions_err.txt",
+  "title": "EPA, Regulatory Actions: Managing HFC Use and Reuse (Emissions Reduction and Reclamation rule)",
+  "url": "https://www.epa.gov/hfcs/regulatory-actions-managing-hfc-use-and-reuse",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 611
+ },
+ {
+  "id": "R033",
+  "file": "hfc_resources_err.txt",
+  "title": "EPA, Resources: Managing HFC Use and Reuse",
+  "url": "https://www.epa.gov/hfcs/resources-managing-hfc-use-and-reuse",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 370
+ },
+ {
+  "id": "R034",
+  "file": "hfc_technology_transitions.txt",
+  "title": "EPA, Technology Transitions (HFC restrictions by sector)",
+  "url": "https://www.epa.gov/hfcs/technology-transitions",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 135
+ },
+ {
+  "id": "R035",
+  "file": "hfc_regulatory_actions_tt.txt",
+  "title": "EPA, Regulatory Actions: Technology Transitions",
+  "url": "https://www.epa.gov/hfcs/regulatory-actions-technology-transitions",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 993
+ },
+ {
+  "id": "R036",
+  "file": "hfc_tt_restrictions_by_sector.txt",
+  "title": "EPA, Technology Transitions HFC Restrictions by Sector",
+  "url": "https://www.epa.gov/hfcs/technology-transitions-hfc-restrictions-sector",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 2918
+ },
+ {
+  "id": "R037",
+  "file": "hfc_frequent_questions.txt",
+  "title": "EPA, Frequent Questions on the Phasedown of Hydrofluorocarbons",
+  "url": "https://www.epa.gov/hfcs/frequent-questions-phasedown-hydrofluorocarbons",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 20775
+ },
+ {
+  "id": "R038",
+  "file": "hfc_err_fact_sheet_2024.txt",
+  "title": "EPA, Emissions Reduction and Reclamation Final Rule fact sheet (Sept 2024, PDF)",
+  "url": "https://www.epa.gov/system/files/documents/2024-09/err-fact-sheet.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 2140
+ },
+ {
+  "id": "R039",
+  "file": "hfc_err_fact_sheet_2025.txt",
+  "title": "EPA, Emissions Reduction and Reclamation rule fact sheet (Oct 2025, PDF)",
+  "url": "https://www.epa.gov/system/files/documents/2025-10/err-fact-sheet.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 2140
+ },
+ {
+  "id": "R040",
+  "file": "hfc_err_fact_sheet_leak_repair_2026.txt",
+  "title": "EPA, ER&R rule fact sheet: Leak Repair (Jan 13 2026, PDF)",
+  "url": "https://www.epa.gov/system/files/documents/2026-01/er-r-fact-sheet-leak-repair-2026-01-13_1.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 2135
+ },
+ {
+  "id": "R041",
+  "file": "hfc_err_fact_sheet_ald_2026.txt",
+  "title": "EPA, ER&R rule fact sheet: Automatic Leak Detection (Jan 13 2026, PDF)",
+  "url": "https://www.epa.gov/system/files/documents/2026-01/er-r-fact-sheet-ald-2026-01-13.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 1467
+ },
+ {
+  "id": "R042",
+  "file": "hfc_err_fact_sheet_reclaim_2026.txt",
+  "title": "EPA, ER&R rule fact sheet: Reclaimed Refrigerant (Jan 13 2026, PDF)",
+  "url": "https://www.epa.gov/system/files/documents/2026-01/er-r-fact-sheet-reclaim-2026-01-13.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 916
+ },
+ {
+  "id": "R043",
+  "file": "hfc_high_level_refrigerant_fact_sheet_2026.txt",
+  "title": "EPA, High-level refrigerant fact sheet (May 2026 reconsideration, PDF)",
+  "url": "https://www.epa.gov/system/files/documents/2026-05/high-level-refrigerant-fact-sheet.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 520
+ },
+ {
+  "id": "R044",
+  "file": "hfc_tt_final_rule_fact_sheet_2026.txt",
+  "title": "EPA, Technology Transitions final rule fact sheet (updated May 2026, PDF)",
+  "url": "https://www.epa.gov/system/files/documents/2026-05/technology-transitions-final-rule-fact-sheet-updated-may-2026.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 4373
+ },
+ {
+  "id": "R045",
+  "file": "fr_2024_21967_err_final_rule.txt",
+  "title": "Federal Register 89 FR 82682 (Oct 11 2024), Phasedown of HFCs: Management of Certain HFCs and Substitutes under the AIM Act (ER&R final rule)",
+  "url": "https://www.federalregister.gov/documents/2024/10/11/2024-21967/phasedown-of-hydrofluorocarbons-management-of-certain-hydrofluorocarbons-and-substitutes-under-the",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-12",
+  "status": "GAP: bot-check / unblock page (not circumvented)",
+  "words": 0
+ },
+ {
+  "id": "R046",
+  "file": "fr_2026_10388_reconsideration.txt",
+  "title": "Federal Register document 2026-10388 (May 2026), linked from EPA's Managing HFC Use and Reuse regulatory actions page",
+  "url": "https://www.federalregister.gov/d/2026-10388",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-12",
+  "status": "GAP: bot-check / unblock page (not circumvented)",
+  "words": 0
+ },
+ {
+  "id": "R047",
+  "file": "snap_refrigeration_ac.txt",
+  "title": "EPA SNAP, Substitutes in Refrigeration and Air Conditioning",
+  "url": "https://www.epa.gov/snap/substitutes-refrigeration-and-air-conditioning",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 1248
+ },
+ {
+  "id": "R048",
+  "file": "snap_refrigerant_safety.txt",
+  "title": "EPA SNAP, Refrigerant Safety",
+  "url": "https://www.epa.gov/snap/refrigerant-safety",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 1624
+ },
+ {
+  "id": "R049",
+  "file": "snap_residential_ac_heat_pumps.txt",
+  "title": "EPA SNAP, Substitutes in Residential and Light Commercial AC and Heat Pumps",
+  "url": "https://www.epa.gov/snap/substitutes-residential-and-light-commercial-air-conditioning-and-heat-pumps",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 1321
+ },
+ {
+  "id": "R050",
+  "file": "snap_household_refrigerators.txt",
+  "title": "EPA SNAP, Substitutes in Household Refrigerators and Freezers",
+  "url": "https://www.epa.gov/snap/substitutes-household-refrigerators-and-freezers",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 1725
+ },
+ {
+  "id": "R051",
+  "file": "snap_chillers.txt",
+  "title": "EPA SNAP, Substitutes in Chillers",
+  "url": "https://www.epa.gov/snap/substitutes-chillers",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 260
+ },
+ {
+  "id": "R052",
+  "file": "snap_blend_compositions.txt",
+  "title": "EPA SNAP, Compositions of Refrigerant Blends",
+  "url": "https://www.epa.gov/snap/compositions-refrigerant-blends",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 869
+ },
+ {
+  "id": "R053",
+  "file": "snap_unacceptable_refrigerants.txt",
+  "title": "EPA SNAP, Unacceptable Substitute Refrigerants",
+  "url": "https://www.epa.gov/snap/unacceptable-substitute-refrigerants",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 676
+ },
+ {
+  "id": "R054",
+  "file": "snap_r22a_safety_qa.txt",
+  "title": "EPA SNAP, Questions and Answers about R-22a Safety",
+  "url": "https://www.epa.gov/snap/questions-and-answers-about-r-22a-safety",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 974
+ },
+ {
+  "id": "R055",
+  "file": "snap_ten_questions.txt",
+  "title": "EPA SNAP, Ten Questions to Ask Before You Purchase an Alternative Refrigerant",
+  "url": "https://www.epa.gov/snap/ten-questions-ask-you-purchase-alternative-refrigerant",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 1454
+ },
+ {
+  "id": "R056",
+  "file": "snap_program_overview.txt",
+  "title": "EPA SNAP, Program Overview",
+  "url": "https://www.epa.gov/snap/snap-program-overview",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 375
+ },
+ {
+  "id": "R057",
+  "file": "oz_basic_science.txt",
+  "title": "EPA, Basic Ozone Layer Science",
+  "url": "https://www.epa.gov/ozone-layer-protection/basic-ozone-layer-science",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 1955
+ },
+ {
+  "id": "R058",
+  "file": "oz_ods.txt",
+  "title": "EPA, Ozone-Depleting Substances (ODP/GWP lists)",
+  "url": "https://www.epa.gov/ozone-layer-protection/ozone-depleting-substances",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 1771
+ },
+ {
+  "id": "R059",
+  "file": "oz_health_effects.txt",
+  "title": "EPA, Health and Environmental Effects of Ozone Layer Depletion",
+  "url": "https://www.epa.gov/ozone-layer-protection/health-and-environmental-effects-ozone-layer-depletion",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 1200
+ },
+ {
+  "id": "R060",
+  "file": "oz_international_actions.txt",
+  "title": "EPA, International Actions to Protect the Ozone Layer (Montreal Protocol)",
+  "url": "https://www.epa.gov/ozone-layer-protection/international-actions-protect-ozone-layer",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 486
+ },
+ {
+  "id": "R061",
+  "file": "oz_title_vi.txt",
+  "title": "EPA, Ozone Protection under Title VI of the Clean Air Act",
+  "url": "https://www.epa.gov/ozone-layer-protection/ozone-protection-under-title-vi-clean-air-act",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 497
+ },
+ {
+  "id": "R062",
+  "file": "oz_enforcement_title_vi.txt",
+  "title": "EPA, Enforcement Actions under Title VI of the Clean Air Act",
+  "url": "https://www.epa.gov/ozone-layer-protection/enforcement-actions-under-title-vi-clean-air-act",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 5078
+ },
+ {
+  "id": "R063",
+  "file": "oz_current_state.txt",
+  "title": "EPA, Current State of the Ozone Layer",
+  "url": "https://www.epa.gov/ozone-layer-protection/current-state-ozone-layer",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 544
+ },
+ {
+  "id": "R064",
+  "file": "ods_phaseout_home.txt",
+  "title": "EPA, Phaseout of Ozone-Depleting Substances (ODS)",
+  "url": "https://www.epa.gov/ods-phaseout",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 349
+ },
+ {
+  "id": "R065",
+  "file": "ods_phaseout_under_caa.txt",
+  "title": "EPA, Phaseout of ODS under the Clean Air Act (class I / class II schedules)",
+  "url": "https://www.epa.gov/ods-phaseout/phaseout-ods-under-clean-air-act",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 614
+ },
+ {
+  "id": "R066",
+  "file": "ods_equipment_owners.txt",
+  "title": "EPA, ODS phaseout: equipment owners, operators and consumers (R-22)",
+  "url": "https://www.epa.gov/ods-phaseout/equipment-owners-operators-and-consumers",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 243
+ },
+ {
+  "id": "R067",
+  "file": "ods_phaseout_class_i.txt",
+  "title": "EPA, Phaseout of Class I Ozone-Depleting Substances (schedule)",
+  "url": "https://www.epa.gov/ods-phaseout/phaseout-class-i-ozone-depleting-substances",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 666
+ },
+ {
+  "id": "R068",
+  "file": "ods_phaseout_class_ii.txt",
+  "title": "EPA, Phaseout of Class II Ozone-Depleting Substances (HCFC schedule)",
+  "url": "https://www.epa.gov/ods-phaseout/phaseout-class-ii-ozone-depleting-substances",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 1206
+ },
+ {
+  "id": "R069",
+  "file": "ods_technicians_faq.txt",
+  "title": "EPA, HCFC phaseout: Technicians and Contractors Frequent Questions",
+  "url": "https://www.epa.gov/ods-phaseout/technicians-and-contractors-frequent-questions",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 904
+ },
+ {
+  "id": "R070",
+  "file": "ods_hcfc_123.txt",
+  "title": "EPA, U.S. Management of HCFC-123",
+  "url": "https://www.epa.gov/ods-phaseout/us-management-hcfc-123",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-12",
+  "status": "GAP: only 56 words (below 60)",
+  "words": 0
+ },
+ {
+  "id": "R071",
+  "file": "ods_residential_ac_hcfc22.txt",
+  "title": "EPA, Residential Air Conditioning and the Phaseout of HCFC-22",
+  "url": "https://www.epa.gov/ods-phaseout/residential-air-conditioning-and-phaseout-hcfc-22-what-you-need-know",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 89
+ },
+ {
+  "id": "R072",
+  "file": "ods_home_ac_r22.txt",
+  "title": "EPA, Purchasing and Repairing Home Air Conditioners or Heat Pumps (R-22 phaseout)",
+  "url": "https://www.epa.gov/ods-phaseout/purchasing-and-repairing-home-air-conditioners-or-heat-pumps",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 624
+ },
+ {
+  "id": "R073",
+  "file": "cfr40_82_150.txt",
+  "title": "40 CFR 82.150 Purpose and scope (Cornell LII)",
+  "url": "https://www.law.cornell.edu/cfr/text/40/82.150",
+  "licence": "US regulation text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 181
+ },
+ {
+  "id": "R074",
+  "file": "cfr40_82_152.txt",
+  "title": "40 CFR 82.152 Definitions (Cornell LII)",
+  "url": "https://www.law.cornell.edu/cfr/text/40/82.152",
+  "licence": "US regulation text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 2964
+ },
+ {
+  "id": "R075",
+  "file": "cfr40_82_154.txt",
+  "title": "40 CFR 82.154 Prohibitions (Cornell LII)",
+  "url": "https://www.law.cornell.edu/cfr/text/40/82.154",
+  "licence": "US regulation text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 1587
+ },
+ {
+  "id": "R076",
+  "file": "cfr40_82_155.txt",
+  "title": "40 CFR 82.155 Safe disposal of small appliances, MVACs, and MVAC-like appliances (Cornell LII)",
+  "url": "https://www.law.cornell.edu/cfr/text/40/82.155",
+  "licence": "US regulation text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 493
+ },
+ {
+  "id": "R077",
+  "file": "cfr40_82_156.txt",
+  "title": "40 CFR 82.156 Proper evacuation of refrigerant from appliances (Cornell LII)",
+  "url": "https://www.law.cornell.edu/cfr/text/40/82.156",
+  "licence": "US regulation text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 6364
+ },
+ {
+  "id": "R078",
+  "file": "cfr40_82_157.txt",
+  "title": "40 CFR 82.157 Appliance maintenance and leak repair (Cornell LII)",
+  "url": "https://www.law.cornell.edu/cfr/text/40/82.157",
+  "licence": "US regulation text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 4582
+ },
+ {
+  "id": "R079",
+  "file": "cfr40_82_158.txt",
+  "title": "40 CFR 82.158 Standards for recovery and/or recycling equipment (Cornell LII)",
+  "url": "https://www.law.cornell.edu/cfr/text/40/82.158",
+  "licence": "US regulation text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 1850
+ },
+ {
+  "id": "R080",
+  "file": "cfr40_82_160.txt",
+  "title": "40 CFR 82.160 Approved equipment testing organizations (Cornell LII)",
+  "url": "https://www.law.cornell.edu/cfr/text/40/82.160",
+  "licence": "US regulation text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 469
+ },
+ {
+  "id": "R081",
+  "file": "cfr40_82_161.txt",
+  "title": "40 CFR 82.161 Technician certification (Cornell LII)",
+  "url": "https://www.law.cornell.edu/cfr/text/40/82.161",
+  "licence": "US regulation text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 1011
+ },
+ {
+  "id": "R082",
+  "file": "cfr40_82_164.txt",
+  "title": "40 CFR 82.164 Reclaimer certification (Cornell LII)",
+  "url": "https://www.law.cornell.edu/cfr/text/40/82.164",
+  "licence": "US regulation text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 501
+ },
+ {
+  "id": "R083",
+  "file": "cfr40_82_166.txt",
+  "title": "40 CFR 82.166 Reporting and recordkeeping requirements (Cornell LII)",
+  "url": "https://www.law.cornell.edu/cfr/text/40/82.166",
+  "licence": "US regulation text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 1474
+ },
+ {
+  "id": "R084",
+  "file": "cfr40_82_168.txt",
+  "title": "40 CFR 82.168 Incorporation by reference (Cornell LII)",
+  "url": "https://www.law.cornell.edu/cfr/text/40/82.168",
+  "licence": "US regulation text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 457
+ },
+ {
+  "id": "R085",
+  "file": "cfr40_82_169.txt",
+  "title": "40 CFR 82.169 Suspension and revocation procedures (Cornell LII)",
+  "url": "https://www.law.cornell.edu/cfr/text/40/82.169",
+  "licence": "US regulation text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 1029
+ },
+ {
+  "id": "R086",
+  "file": "cfr40_82F_appendix_A.txt",
+  "title": "40 CFR Part 82 Subpart F, Appendix A: Specifications for Refrigerants (AHRI 700 purity) (Cornell LII)",
+  "url": "https://www.law.cornell.edu/cfr/text/40/appendix-A_to_subpart_F_of_part_82",
+  "licence": "US regulation text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 2710
+ },
+ {
+  "id": "R087",
+  "file": "cfr40_82F_appendix_B2.txt",
+  "title": "40 CFR Part 82 Subpart F, Appendix B2: Performance of Refrigerant Recovery, Recycling, and/or Reclaim Equipment (Cornell LII)",
+  "url": "https://www.law.cornell.edu/cfr/text/40/appendix-B2_to_subpart_F_of_part_82",
+  "licence": "US regulation text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 4583
+ },
+ {
+  "id": "R088",
+  "file": "cfr40_82F_appendix_B3.txt",
+  "title": "40 CFR Part 82 Subpart F, Appendix B3: Performance of Refrigerant Recovery, Recycling, and/or Reclaim Equipment (B3) (Cornell LII)",
+  "url": "https://www.law.cornell.edu/cfr/text/40/appendix-B3_to_subpart_F_of_part_82",
+  "licence": "US regulation text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 5155
+ },
+ {
+  "id": "R089",
+  "file": "cfr40_82F_appendix_B4.txt",
+  "title": "40 CFR Part 82 Subpart F, Appendix B4: Performance of Refrigerant Recovery, Recycling, and/or Reclaim Equipment (B4) (Cornell LII)",
+  "url": "https://www.law.cornell.edu/cfr/text/40/appendix-B4_to_subpart_F_of_part_82",
+  "licence": "US regulation text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 386
+ },
+ {
+  "id": "R090",
+  "file": "cfr40_82F_appendix_C.txt",
+  "title": "40 CFR Part 82 Subpart F, Appendix C: Method for Testing Recovery Devices for Use With Small Appliances (Cornell LII)",
+  "url": "https://www.law.cornell.edu/cfr/text/40/appendix-C_to_subpart_F_of_part_82",
+  "licence": "US regulation text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 1873
+ },
+ {
+  "id": "R091",
+  "file": "cfr40_82F_appendix_D.txt",
+  "title": "40 CFR Part 82 Subpart F, Appendix D: Standards for Becoming a Certifying Program for Technicians (Cornell LII)",
+  "url": "https://www.law.cornell.edu/cfr/text/40/appendix-D_to_subpart_F_of_part_82",
+  "licence": "US regulation text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 1611
+ },
+ {
+  "id": "R092",
+  "file": "cfr40_82F_appendix_E.txt",
+  "title": "40 CFR Part 82 Subpart F, Appendix E: Test Procedure for Leaks from Containers Holding Two Pounds or Less of Refrigerant (Cornell LII)",
+  "url": "https://www.law.cornell.edu/cfr/text/40/appendix-E_to_subpart_F_of_part_82",
+  "licence": "US regulation text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 5138
+ },
+ {
+  "id": "R093",
+  "file": "cfr40_84_100.txt",
+  "title": "40 CFR 84.100 Purpose (Part 84 Subpart C, AIM Act; Cornell LII)",
+  "url": "https://www.law.cornell.edu/cfr/text/40/84.100",
+  "licence": "US regulation text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 67
+ },
+ {
+  "id": "R094",
+  "file": "cfr40_84_102.txt",
+  "title": "40 CFR 84.102 Definitions (Part 84 Subpart C, AIM Act; Cornell LII)",
+  "url": "https://www.law.cornell.edu/cfr/text/40/84.102",
+  "licence": "US regulation text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 2672
+ },
+ {
+  "id": "R095",
+  "file": "cfr40_84_104.txt",
+  "title": "40 CFR 84.104 Prohibitions (Part 84 Subpart C, AIM Act; Cornell LII)",
+  "url": "https://www.law.cornell.edu/cfr/text/40/84.104",
+  "licence": "US regulation text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 166
+ },
+ {
+  "id": "R096",
+  "file": "cfr40_84_106.txt",
+  "title": "40 CFR 84.106 Leak repair (Part 84 Subpart C, AIM Act; Cornell LII)",
+  "url": "https://www.law.cornell.edu/cfr/text/40/84.106",
+  "licence": "US regulation text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 4917
+ },
+ {
+  "id": "R097",
+  "file": "cfr40_84_108.txt",
+  "title": "40 CFR 84.108 Automatic leak detection systems (Part 84 Subpart C, AIM Act; Cornell LII)",
+  "url": "https://www.law.cornell.edu/cfr/text/40/84.108",
+  "licence": "US regulation text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 712
+ },
+ {
+  "id": "R098",
+  "file": "cfr40_84_110.txt",
+  "title": "40 CFR 84.110 Emissions from fire suppression equipment (Part 84 Subpart C, AIM Act; Cornell LII)",
+  "url": "https://www.law.cornell.edu/cfr/text/40/84.110",
+  "licence": "US regulation text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 1395
+ },
+ {
+  "id": "R099",
+  "file": "cfr40_84_112.txt",
+  "title": "40 CFR 84.112 Reclamation (Part 84 Subpart C, AIM Act; Cornell LII)",
+  "url": "https://www.law.cornell.edu/cfr/text/40/84.112",
+  "licence": "US regulation text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 780
+ },
+ {
+  "id": "R100",
+  "file": "cfr40_84_114.txt",
+  "title": "40 CFR 84.114 Exemptions (Part 84 Subpart C, AIM Act; Cornell LII)",
+  "url": "https://www.law.cornell.edu/cfr/text/40/84.114",
+  "licence": "US regulation text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 90
+ },
+ {
+  "id": "R101",
+  "file": "cfr40_84_116.txt",
+  "title": "40 CFR 84.116 Requirements for disposable cylinders (Part 84 Subpart C, AIM Act; Cornell LII)",
+  "url": "https://www.law.cornell.edu/cfr/text/40/84.116",
+  "licence": "US regulation text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 607
+ },
+ {
+  "id": "R102",
+  "file": "cfr40_84_120.txt",
+  "title": "40 CFR 84.120 Relationship to other laws (Part 84 Subpart C, AIM Act; Cornell LII)",
+  "url": "https://www.law.cornell.edu/cfr/text/40/84.120",
+  "licence": "US regulation text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 98
+ },
+ {
+  "id": "R103",
+  "file": "usc42_7671g.txt",
+  "title": "42 U.S.C. 7671g, National recycling and emission reduction program (Clean Air Act section 608) (Cornell LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/42/7671g",
+  "licence": "US regulation text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 683
+ },
+ {
+  "id": "R104",
+  "file": "usc42_7671d.txt",
+  "title": "42 U.S.C. 7671d, Phase-out of production and consumption of class II substances (Clean Air Act section 605) (Cornell LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/42/7671d",
+  "licence": "US regulation text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 690
+ },
+ {
+  "id": "R105",
+  "file": "usc42_7413.txt",
+  "title": "42 U.S.C. 7413, Federal enforcement (Clean Air Act section 113, civil penalties) (Cornell LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/42/7413",
+  "licence": "US regulation text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 4560
+ },
+ {
+  "id": "R106",
+  "file": "cfr40_19_4.txt",
+  "title": "40 CFR 19.4 Statutory civil monetary penalties, as adjusted for inflation (Cornell LII)",
+  "url": "https://www.law.cornell.edu/cfr/text/40/19.4",
+  "licence": "US regulation text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 1900
+ },
+ {
+  "id": "R107",
+  "file": "osha_compressed_gas_hazards.txt",
+  "title": "OSHA, Compressed Gas and Equipment (safety and health topic)",
+  "url": "https://www.osha.gov/compressed-gas-equipment",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-12",
+  "status": "GAP: HTTP 403 (blocked; not retried another way)",
+  "words": 0
+ },
+ {
+  "id": "R108",
+  "file": "osha_confined_spaces.txt",
+  "title": "OSHA, Confined Spaces (oxygen-deficient atmospheres)",
+  "url": "https://www.osha.gov/confined-spaces",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-12",
+  "status": "GAP: HTTP 403 (blocked; not retried another way)",
+  "words": 0
+ },
+ {
+  "id": "R109",
+  "file": "cfr29_1910_101.txt",
+  "title": "29 CFR 1910.101 Compressed gases (general requirements) (Cornell LII)",
+  "url": "https://www.law.cornell.edu/cfr/text/29/1910.101",
+  "licence": "US regulation text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 220
+ },
+ {
+  "id": "R110",
+  "file": "cfr29_1910_132.txt",
+  "title": "29 CFR 1910.132 Personal protective equipment, general requirements (Cornell LII)",
+  "url": "https://www.law.cornell.edu/cfr/text/29/1910.132",
+  "licence": "US regulation text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 943
+ },
+ {
+  "id": "R111",
+  "file": "cfr29_1910_133.txt",
+  "title": "29 CFR 1910.133 Eye and face protection (Cornell LII)",
+  "url": "https://www.law.cornell.edu/cfr/text/29/1910.133",
+  "licence": "US regulation text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 675
+ },
+ {
+  "id": "R112",
+  "file": "cfr29_1910_138.txt",
+  "title": "29 CFR 1910.138 Hand protection (Cornell LII)",
+  "url": "https://www.law.cornell.edu/cfr/text/29/1910.138",
+  "licence": "US regulation text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 110
+ },
+ {
+  "id": "R113",
+  "file": "cfr49_173_301.txt",
+  "title": "49 CFR 173.301 General requirements for shipment of compressed gases and other hazardous materials in cylinders (Cornell LII)",
+  "url": "https://www.law.cornell.edu/cfr/text/49/173.301",
+  "licence": "US regulation text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 2897
+ },
+ {
+  "id": "R114",
+  "file": "cfr49_173_304a.txt",
+  "title": "49 CFR 173.304a Additional requirements for shipment of liquefied compressed gases (filling limits) (Cornell LII)",
+  "url": "https://www.law.cornell.edu/cfr/text/49/173.304a",
+  "licence": "US regulation text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 2654
+ },
+ {
+  "id": "R115",
+  "file": "cfr49_172_400.txt",
+  "title": "49 CFR 172.400 General labeling requirements (hazmat labels) (Cornell LII)",
+  "url": "https://www.law.cornell.edu/cfr/text/49/172.400",
+  "licence": "US regulation text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-12",
+  "status": "cached",
+  "words": 477
+ },
+ {
+  "id": "R116",
+  "file": "niosh_pocket_guide_dichlorodifluoromethane.txt",
+  "title": "NIOSH Pocket Guide: Dichlorodifluoromethane (R-12)",
+  "url": "https://www.cdc.gov/niosh/npg/npgd0192.html",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-12",
+  "status": "GAP: HTTP 403 (blocked; not retried another way)",
+  "words": 0
+ },
+ {
+  "id": "R117",
+  "file": "niosh_pocket_guide_chlorodifluoromethane.txt",
+  "title": "NIOSH Pocket Guide: Chlorodifluoromethane (R-22)",
+  "url": "https://www.cdc.gov/niosh/npg/npgd0124.html",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-12",
+  "status": "GAP: HTTP 403 (blocked; not retried another way)",
+  "words": 0
+ },
+ {
+  "id": "R118",
+  "file": "niosh_pocket_guide_phosgene.txt",
+  "title": "NIOSH Pocket Guide: Phosgene (decomposition product of CFC/HCFC in flame)",
+  "url": "https://www.cdc.gov/niosh/npg/npgd0504.html",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-12",
+  "status": "GAP: HTTP 403 (blocked; not retried another way)",
+  "words": 0
+ },
+ {
+  "id": "R119",
+  "file": "phmsa_cylinder_safety.txt",
+  "title": "PHMSA (DOT), Cylinder safety / hazmat cylinders information page",
+  "url": "https://www.phmsa.dot.gov/hazmat/cylinders",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-12",
+  "status": "GAP: HTTP 403 (blocked; not retried another way)",
+  "words": 0
+ }
+]

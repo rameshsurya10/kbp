@@ -1,0 +1,32 @@
+{
+  "geometry": {
+    "pages": 307,
+    "spine_in": 0.691,
+    "spine_px": 207,
+    "w_px": 5383,
+    "h_px": 3376,
+    "w_in": 17.943,
+    "h_in": 11.253,
+    "expected_w_in": 17.941,
+    "expected_h_in": 11.25
+  },
+  "spine_clearance": {
+    "ink_box_px": [
+      53,
+      194,
+      156,
+      3186
+    ],
+    "left_fold_in": 0.177,
+    "right_fold_in": 0.17,
+    "top_trim_in": 0.52,
+    "bottom_trim_in": 0.507
+  },
+  "front_vs_concept_b_max_diff": 0,
+  "barcode_zone": {
+    "max": 23.0,
+    "std": 5.02
+  },
+  "violations": [],
+  "n_text": 55
+}
