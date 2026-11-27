@@ -1,0 +1,11 @@
+{
+  "_comment": "Design (placed) width in inches for every book figure. The manuscript {width=} for each figure must equal this value (qa/fig_width_check.py). SVG: viewBox width / 72, so SVG font sizes are printed points at this width. EA2-2026: F1-F6 drawn and placed 2026-11-24 (figures/build_svgs.py); every SVG is 468 units wide = 6.5 in.",
+  "widths_in": {
+    "f01-entity-classification.svg": 6.5,
+    "f02-partner-outside-basis.svg": 6.5,
+    "f03-s-corp-shareholder-basis.svg": 6.5,
+    "f04-cost-recovery-order.svg": 6.5,
+    "f05-dni-flow.svg": 6.5,
+    "f06-rental-passive-loss.svg": 6.5
+  }
+}

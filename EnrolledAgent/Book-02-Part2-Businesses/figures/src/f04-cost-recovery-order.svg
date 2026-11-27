@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Figure F4: the order of cost recovery for an asset placed in service in 2026: section 179 first, then bonus depreciation on what is left, then regular MACRS on the remaining basis, with the 2026 section 179 limits and a worked example. Original illustration by the author (EA2-2026, figures/build_svgs.py). -->
+<!-- Section 179 2026: $2,560,000 limit, $4,090,000 phase-out threshold, $32,000 SUV cap: rp_2025_32 section 4.24 (KEY-FACTS-2026-BUSINESS section 2, FINAL). Business income limit and carryforward: usc26_179 (b)(3). Bonus 100 percent for property acquired after January 19, 2025: usc26_168 (k)(1); pl119_21 section 70301 (FINAL). Election out by class: usc26_168 (k)(7). Order 179, bonus, MACRS: p946 (Chapter 3, Introduction; rule only). Section 280F 2026 caps are a GAP and are not printed. Example from Chapter 8. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 468 364" width="468pt" height="364pt" font-family="'Liberation Sans', Arial, Helvetica, sans-serif">
+<title>Figure F4: the order of cost recovery for an asset placed in service in 2026: section 179 first, then bonus depreciation on what is left, then regular MACRS on the remaining basis, with the 2026 section 179 limits and a worked example.</title>
+<defs><pattern id="hatch" patternUnits="userSpaceOnUse" width="5" height="5"><rect width="5" height="5" fill="#ffffff"/><path d="M0,5 L5,0 M-1,1 L1,-1 M4,6 L6,4" stroke="#4d4d4d" stroke-width="0.9"/></pattern><pattern id="hatchlight" patternUnits="userSpaceOnUse" width="6" height="6"><rect width="6" height="6" fill="#ffffff"/><path d="M0,0 L6,6 M-1,5 L1,7 M5,-1 L7,1" stroke="#8c8c8c" stroke-width="0.7"/></pattern><pattern id="cross" patternUnits="userSpaceOnUse" width="5" height="5"><rect width="5" height="5" fill="#ffffff"/><path d="M0,0 L5,5 M5,0 L0,5" stroke="#4d4d4d" stroke-width="0.7"/></pattern><pattern id="hlines" patternUnits="userSpaceOnUse" width="8" height="4"><rect width="8" height="4" fill="#ffffff"/><path d="M0,2 L8,2" stroke="#8c8c8c" stroke-width="0.8"/></pattern><pattern id="dots" patternUnits="userSpaceOnUse" width="6" height="6"><rect width="6" height="6" fill="#ffffff"/><circle cx="1.5" cy="1.5" r="0.8" fill="#8c8c8c"/><circle cx="4.5" cy="4.5" r="0.8" fill="#8c8c8c"/></pattern></defs>
+<rect x="0" y="0" width="468" height="364" fill="#ffffff"/>
+<rect x="14" y="8" width="178" height="24" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.8"/>
+<line x1="40" y1="8" x2="40" y2="32" stroke="#1a1a1a" stroke-width="0.6"/>
+<text x="47" y="22.52" font-size="9" text-anchor="start" fill="#1a1a1a" font-weight="bold">Cost of the property</text>
+<line x1="193" y1="20" x2="202" y2="20" stroke="#4d4d4d" stroke-width="0.5" stroke-dasharray="1.5 1.5"/>
+<text x="206" y="22.1" font-size="7.5" text-anchor="start" fill="#1a1a1a">Qualifying property placed in service in 2026</text>
+<line x1="103" y1="32" x2="103" y2="37.5" stroke="#1a1a1a" stroke-width="1"/>
+<polygon points="103,42 100.97,37.5 105.03,37.5" fill="#1a1a1a" stroke="none" stroke-width="0.8" stroke-linejoin="round"/>
+<rect x="14" y="42" width="178" height="43.62" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.8"/>
+<line x1="40" y1="42" x2="40" y2="85.62" stroke="#1a1a1a" stroke-width="0.6"/>
+<text x="27" y="68.13" font-size="12" text-anchor="middle" fill="#1a1a1a" font-weight="bold">−</text>
+<text x="47" y="66.33" font-size="9" text-anchor="start" fill="#1a1a1a" font-weight="bold">Step 1: Section 179</text>
+<line x1="193" y1="63.81" x2="202" y2="63.81" stroke="#4d4d4d" stroke-width="0.5" stroke-dasharray="1.5 1.5"/>
+<text x="206" y="51.85" font-size="7.5" text-anchor="start" fill="#1a1a1a">Elective. 2026 limit $2,560,000, reduced dollar for dollar once section 179</text>
+<text x="206" y="61.23" font-size="7.5" text-anchor="start" fill="#1a1a1a">property placed in service exceeds $4,090,000; SUV cap $32,000. Capped</text>
+<text x="206" y="70.6" font-size="7.5" text-anchor="start" fill="#1a1a1a">at business taxable income; the excess carries forward. Cannot create a</text>
+<text x="206" y="79.97" font-size="7.5" text-anchor="start" fill="#1a1a1a">loss</text>
+<line x1="103" y1="85.62" x2="103" y2="91.12" stroke="#1a1a1a" stroke-width="1"/>
+<polygon points="103,95.62 100.97,91.12 105.03,91.12" fill="#1a1a1a" stroke="none" stroke-width="0.8" stroke-linejoin="round"/>
+<rect x="14" y="95.62" width="178" height="24" rx="0" fill="#d9d9d9" stroke="#1a1a1a" stroke-width="1.6"/>
+<line x1="40" y1="95.62" x2="40" y2="119.62" stroke="#1a1a1a" stroke-width="0.6"/>
+<text x="27" y="111.94" font-size="12" text-anchor="middle" fill="#1a1a1a" font-weight="bold">=</text>
+<text x="47" y="110.14" font-size="9" text-anchor="start" fill="#1a1a1a" font-weight="bold">Basis after section 179</text>
+<line x1="103" y1="119.62" x2="103" y2="125.12" stroke="#1a1a1a" stroke-width="1"/>
+<polygon points="103,129.62 100.97,125.12 105.03,125.12" fill="#1a1a1a" stroke="none" stroke-width="0.8" stroke-linejoin="round"/>
+<rect x="14" y="129.62" width="178" height="34.25" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.8"/>
+<line x1="40" y1="129.62" x2="40" y2="163.88" stroke="#1a1a1a" stroke-width="0.6"/>
+<text x="27" y="151.07" font-size="12" text-anchor="middle" fill="#1a1a1a" font-weight="bold">−</text>
+<text x="47" y="149.27" font-size="9" text-anchor="start" fill="#1a1a1a" font-weight="bold">Step 2: Bonus depreciation</text>
+<line x1="193" y1="146.75" x2="202" y2="146.75" stroke="#4d4d4d" stroke-width="0.5" stroke-dasharray="1.5 1.5"/>
+<text x="206" y="139.47" font-size="7.5" text-anchor="start" fill="#1a1a1a">Section 168(k): 100% of the remaining basis of qualified property acquired</text>
+<text x="206" y="148.85" font-size="7.5" text-anchor="start" fill="#1a1a1a">after January 19, 2025. Automatic unless the taxpayer elects out, class by</text>
+<text x="206" y="158.22" font-size="7.5" text-anchor="start" fill="#1a1a1a">class. No dollar or income limit; can create a loss</text>
+<line x1="103" y1="163.88" x2="103" y2="169.38" stroke="#1a1a1a" stroke-width="1"/>
+<polygon points="103,173.88 100.97,169.38 105.03,169.38" fill="#1a1a1a" stroke="none" stroke-width="0.8" stroke-linejoin="round"/>
+<rect x="14" y="173.88" width="178" height="24" rx="0" fill="#d9d9d9" stroke="#1a1a1a" stroke-width="1.6"/>
+<line x1="40" y1="173.88" x2="40" y2="197.88" stroke="#1a1a1a" stroke-width="0.6"/>
+<text x="27" y="190.19" font-size="12" text-anchor="middle" fill="#1a1a1a" font-weight="bold">=</text>
+<text x="47" y="188.4" font-size="9" text-anchor="start" fill="#1a1a1a" font-weight="bold">Basis after bonus</text>
+<line x1="103" y1="197.88" x2="103" y2="203.38" stroke="#1a1a1a" stroke-width="1"/>
+<polygon points="103,207.88 100.97,203.38 105.03,203.38" fill="#1a1a1a" stroke="none" stroke-width="0.8" stroke-linejoin="round"/>
+<rect x="14" y="207.88" width="178" height="24.88" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.8"/>
+<line x1="40" y1="207.88" x2="40" y2="232.75" stroke="#1a1a1a" stroke-width="0.6"/>
+<text x="27" y="224.63" font-size="12" text-anchor="middle" fill="#1a1a1a" font-weight="bold">−</text>
+<text x="47" y="222.83" font-size="9" text-anchor="start" fill="#1a1a1a" font-weight="bold">Step 3: Regular MACRS</text>
+<line x1="193" y1="220.31" x2="202" y2="220.31" stroke="#4d4d4d" stroke-width="0.5" stroke-dasharray="1.5 1.5"/>
+<text x="206" y="217.72" font-size="7.5" text-anchor="start" fill="#1a1a1a">The class's recovery period, method and convention applied to the basis</text>
+<text x="206" y="227.1" font-size="7.5" text-anchor="start" fill="#1a1a1a">still left</text>
+<line x1="103" y1="232.75" x2="103" y2="238.25" stroke="#1a1a1a" stroke-width="1"/>
+<polygon points="103,242.75 100.97,238.25 105.03,238.25" fill="#1a1a1a" stroke="none" stroke-width="0.8" stroke-linejoin="round"/>
+<rect x="14" y="242.75" width="178" height="24" rx="0" fill="#d9d9d9" stroke="#1a1a1a" stroke-width="1.6"/>
+<line x1="40" y1="242.75" x2="40" y2="266.75" stroke="#1a1a1a" stroke-width="0.6"/>
+<text x="27" y="259.07" font-size="12" text-anchor="middle" fill="#1a1a1a" font-weight="bold">=</text>
+<text x="47" y="257.27" font-size="9" text-anchor="start" fill="#1a1a1a" font-weight="bold">Basis left for later years</text>
+<rect x="14" y="280.75" width="440" height="49.5" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.8" stroke-dasharray="4 2"/>
+<text x="19" y="293.77" font-size="9" text-anchor="start" fill="#1a1a1a" font-weight="bold">Worked example (Chapter 8): a 7-year press acquired in 2026</text>
+<text x="19" y="303.85" font-size="7.5" text-anchor="start" fill="#1a1a1a">Cost 300,000; section 179 elected for 100,000; bonus elected out for 7-year property. MACRS basis 300,000 - 100,000 =</text>
+<text x="19" y="313.22" font-size="7.5" text-anchor="start" fill="#1a1a1a">200,000; first-year MACRS 0.1429 x 200,000 = 28,580; 2026 deduction 100,000 + 28,580 = 128,580. Had the business kept</text>
+<text x="19" y="322.6" font-size="7.5" text-anchor="start" fill="#1a1a1a">bonus, the remaining 200,000 would also be deducted in 2026.</text>
+<text x="14" y="346.25" font-size="7.5" text-anchor="start" fill="#1a1a1a" font-style="italic">A heavy box with = is the basis carried to the next step. Passenger automobiles are also subject to the section 280F yearly caps; use</text>
+<text x="14" y="355.62" font-size="7.5" text-anchor="start" fill="#1a1a1a" font-style="italic">the current IRS amounts for 2026.</text>
+</svg>

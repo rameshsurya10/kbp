@@ -1,0 +1,1852 @@
+[
+ {
+  "id": "R001",
+  "file": "psi_see_cib_12238.txt",
+  "title": "PSI, Candidate Information Bulletin: IRS Enrolled Agent Special Enrollment Examination (rev. Oct 9 2026)",
+  "url": "https://test-takers.psigov.us/api/content/bulletin/12238",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-17",
+  "status": "cached (copied from book refcache/)",
+  "words": 10247
+ },
+ {
+  "id": "R002",
+  "file": "rp_2025_32.txt",
+  "title": "Rev. Proc. 2025-32 (2026 inflation adjustments, reflecting P.L. 119-21) - FINAL",
+  "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-17",
+  "status": "cached (copied from book refcache/)",
+  "words": 8418
+ },
+ {
+  "id": "R003",
+  "file": "usc26_1.txt",
+  "title": "26 U.S.C. §1, Tax imposed (incl. estates and trusts rate schedule) (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/1",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 6444
+ },
+ {
+  "id": "R004",
+  "file": "usc26_11.txt",
+  "title": "26 U.S.C. §11, Tax imposed (corporations) (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/11",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 531
+ },
+ {
+  "id": "R005",
+  "file": "usc26_38.txt",
+  "title": "26 U.S.C. §38, General business credit (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/38",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 2583
+ },
+ {
+  "id": "R006",
+  "file": "usc26_41.txt",
+  "title": "26 U.S.C. §41, Credit for increasing research activities (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/41",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 6970
+ },
+ {
+  "id": "R007",
+  "file": "usc26_44.txt",
+  "title": "26 U.S.C. §44, Expenditures to provide access to disabled individuals (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/44",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 825
+ },
+ {
+  "id": "R008",
+  "file": "usc26_45r.txt",
+  "title": "26 U.S.C. §45R, Employee health insurance expenses of small employers (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/45R",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 1777
+ },
+ {
+  "id": "R009",
+  "file": "usc26_61.txt",
+  "title": "26 U.S.C. §61, Gross income defined (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/61",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 177
+ },
+ {
+  "id": "R010",
+  "file": "usc26_108.txt",
+  "title": "26 U.S.C. §108, Income from discharge of indebtedness (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/108",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 6153
+ },
+ {
+  "id": "R011",
+  "file": "usc26_132.txt",
+  "title": "26 U.S.C. §132, Certain fringe benefits (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/132",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 3457
+ },
+ {
+  "id": "R012",
+  "file": "usc26_162.txt",
+  "title": "26 U.S.C. §162, Trade or business expenses (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/162",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 7719
+ },
+ {
+  "id": "R013",
+  "file": "usc26_163.txt",
+  "title": "26 U.S.C. §163, Interest (incl. section 163(j)) (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/163",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 9302
+ },
+ {
+  "id": "R014",
+  "file": "usc26_164.txt",
+  "title": "26 U.S.C. §164, Taxes (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/164",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 2669
+ },
+ {
+  "id": "R015",
+  "file": "usc26_165.txt",
+  "title": "26 U.S.C. §165, Losses (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/165",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 3592
+ },
+ {
+  "id": "R016",
+  "file": "usc26_166.txt",
+  "title": "26 U.S.C. §166, Bad debts (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/166",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 450
+ },
+ {
+  "id": "R017",
+  "file": "usc26_167.txt",
+  "title": "26 U.S.C. §167, Depreciation (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/167",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 3613
+ },
+ {
+  "id": "R018",
+  "file": "usc26_168.txt",
+  "title": "26 U.S.C. §168, Accelerated cost recovery system (incl. bonus, section 168(k)) (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/168",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 15596
+ },
+ {
+  "id": "R019",
+  "file": "usc26_170.txt",
+  "title": "26 U.S.C. §170, Charitable contributions (corporate limits) (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/170",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 16288
+ },
+ {
+  "id": "R020",
+  "file": "usc26_172.txt",
+  "title": "26 U.S.C. §172, Net operating loss deduction (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/172",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 2902
+ },
+ {
+  "id": "R021",
+  "file": "usc26_174.txt",
+  "title": "26 U.S.C. §174, Amortization of research and experimental expenditures (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/174",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 538
+ },
+ {
+  "id": "R022",
+  "file": "usc26_174a.txt",
+  "title": "26 U.S.C. §174A, Domestic research or experimental expenditures (P.L. 119-21) (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/174A",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 531
+ },
+ {
+  "id": "R023",
+  "file": "usc26_179.txt",
+  "title": "26 U.S.C. §179, Election to expense certain depreciable business assets (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/179",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 2175
+ },
+ {
+  "id": "R024",
+  "file": "usc26_183.txt",
+  "title": "26 U.S.C. §183, Activities not engaged in for profit (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/183",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 733
+ },
+ {
+  "id": "R025",
+  "file": "usc26_195.txt",
+  "title": "26 U.S.C. §195, Start-up expenditures (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/195",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 610
+ },
+ {
+  "id": "R026",
+  "file": "usc26_199a.txt",
+  "title": "26 U.S.C. §199A, Qualified business income (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/199A",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 4718
+ },
+ {
+  "id": "R027",
+  "file": "usc26_243.txt",
+  "title": "26 U.S.C. §243, Dividends received by corporations (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/243",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 1188
+ },
+ {
+  "id": "R028",
+  "file": "usc26_248.txt",
+  "title": "26 U.S.C. §248, Organizational expenditures (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/248",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 302
+ },
+ {
+  "id": "R029",
+  "file": "usc26_263.txt",
+  "title": "26 U.S.C. §263, Capital expenditures (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/263",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 1969
+ },
+ {
+  "id": "R030",
+  "file": "usc26_263a.txt",
+  "title": "26 U.S.C. §263A, Capitalization and inclusion in inventory costs (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/263A",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 3174
+ },
+ {
+  "id": "R031",
+  "file": "usc26_267.txt",
+  "title": "26 U.S.C. §267, Losses, expenses, and interest with respect to transactions between related taxpayers (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/267",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 2673
+ },
+ {
+  "id": "R032",
+  "file": "usc26_274.txt",
+  "title": "26 U.S.C. §274, Disallowance of certain entertainment, etc., expenses (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/274",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 5065
+ },
+ {
+  "id": "R033",
+  "file": "usc26_280a.txt",
+  "title": "26 U.S.C. §280A, Business use of home, rental of vacation homes (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/280A",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 2439
+ },
+ {
+  "id": "R034",
+  "file": "usc26_280f.txt",
+  "title": "26 U.S.C. §280F, Limitation on depreciation for luxury automobiles (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/280F",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 2139
+ },
+ {
+  "id": "R035",
+  "file": "usc26_301.txt",
+  "title": "26 U.S.C. §301, Distributions of property (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/301",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 955
+ },
+ {
+  "id": "R036",
+  "file": "usc26_302.txt",
+  "title": "26 U.S.C. §302, Distributions in redemption of stock (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/302",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 1664
+ },
+ {
+  "id": "R037",
+  "file": "usc26_312.txt",
+  "title": "26 U.S.C. §312, Effect on earnings and profits (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/312",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 3348
+ },
+ {
+  "id": "R038",
+  "file": "usc26_316.txt",
+  "title": "26 U.S.C. §316, Dividend defined (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/316",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 701
+ },
+ {
+  "id": "R039",
+  "file": "usc26_331.txt",
+  "title": "26 U.S.C. §331, Gain or loss to shareholders in corporate liquidations (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/331",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 169
+ },
+ {
+  "id": "R040",
+  "file": "usc26_336.txt",
+  "title": "26 U.S.C. §336, Gain or loss recognized on property distributed in complete liquidation (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/336",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 782
+ },
+ {
+  "id": "R041",
+  "file": "usc26_351.txt",
+  "title": "26 U.S.C. §351, Transfer to corporation controlled by transferor (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/351",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 1811
+ },
+ {
+  "id": "R042",
+  "file": "usc26_357.txt",
+  "title": "26 U.S.C. §357, Assumption of liability (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/357",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 916
+ },
+ {
+  "id": "R043",
+  "file": "usc26_358.txt",
+  "title": "26 U.S.C. §358, Basis to distributees (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/358",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 1020
+ },
+ {
+  "id": "R044",
+  "file": "usc26_362.txt",
+  "title": "26 U.S.C. §362, Basis to corporations (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/362",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 1169
+ },
+ {
+  "id": "R045",
+  "file": "usc26_401.txt",
+  "title": "26 U.S.C. §401, Qualified pension, profit-sharing, and stock bonus plans (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/401",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 26548
+ },
+ {
+  "id": "R046",
+  "file": "usc26_404.txt",
+  "title": "26 U.S.C. §404, Deduction for contributions of an employer to an employees' trust or annuity plan (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/404",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 7497
+ },
+ {
+  "id": "R047",
+  "file": "usc26_408.txt",
+  "title": "26 U.S.C. §408, Individual retirement accounts (SEP and SIMPLE IRAs) (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/408",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 12047
+ },
+ {
+  "id": "R048",
+  "file": "usc26_415.txt",
+  "title": "26 U.S.C. §415, Limitations on benefits and contribution under qualified plans (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/415",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 7347
+ },
+ {
+  "id": "R049",
+  "file": "usc26_441.txt",
+  "title": "26 U.S.C. §441, Period for computation of taxable income (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/441",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 1334
+ },
+ {
+  "id": "R050",
+  "file": "usc26_446.txt",
+  "title": "26 U.S.C. §446, General rule for methods of accounting (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/446",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 344
+ },
+ {
+  "id": "R051",
+  "file": "usc26_448.txt",
+  "title": "26 U.S.C. §448, Limitation on use of cash method of accounting (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/448",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 1331
+ },
+ {
+  "id": "R052",
+  "file": "usc26_461.txt",
+  "title": "26 U.S.C. §461, General rule for taxable year of deduction (incl. 461(l)) (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/461",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 4115
+ },
+ {
+  "id": "R053",
+  "file": "usc26_465.txt",
+  "title": "26 U.S.C. §465, Deductions limited to amount at risk (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/465",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 3668
+ },
+ {
+  "id": "R054",
+  "file": "usc26_469.txt",
+  "title": "26 U.S.C. §469, Passive activity losses and credits limited (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/469",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 4372
+ },
+ {
+  "id": "R055",
+  "file": "usc26_471.txt",
+  "title": "26 U.S.C. §471, General rule for inventories (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/471",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 517
+ },
+ {
+  "id": "R056",
+  "file": "usc26_481.txt",
+  "title": "26 U.S.C. §481, Adjustments required by changes in method of accounting (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/481",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 913
+ },
+ {
+  "id": "R057",
+  "file": "usc26_501.txt",
+  "title": "26 U.S.C. §501, Exemption from tax on corporations, certain trusts, etc. (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/501",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 12319
+ },
+ {
+  "id": "R058",
+  "file": "usc26_511.txt",
+  "title": "26 U.S.C. §511, Imposition of tax on unrelated business income of charitable, etc., organizations (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/511",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 632
+ },
+ {
+  "id": "R059",
+  "file": "usc26_512.txt",
+  "title": "26 U.S.C. §512, Unrelated business taxable income (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/512",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 7547
+ },
+ {
+  "id": "R060",
+  "file": "usc26_513.txt",
+  "title": "26 U.S.C. §513, Unrelated trade or business (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/513",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 2424
+ },
+ {
+  "id": "R061",
+  "file": "usc26_531.txt",
+  "title": "26 U.S.C. §531, Imposition of accumulated earnings tax (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/531",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 139
+ },
+ {
+  "id": "R062",
+  "file": "usc26_535.txt",
+  "title": "26 U.S.C. §535, Accumulated taxable income (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/535",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 1539
+ },
+ {
+  "id": "R063",
+  "file": "usc26_641.txt",
+  "title": "26 U.S.C. §641, Imposition of tax (estates and trusts) (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/641",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 845
+ },
+ {
+  "id": "R064",
+  "file": "usc26_642.txt",
+  "title": "26 U.S.C. §642, Special rules for credits and deductions (estates and trusts) (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/642",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 2314
+ },
+ {
+  "id": "R065",
+  "file": "usc26_643.txt",
+  "title": "26 U.S.C. §643, Definitions applicable to subparts A, B, C, and D (DNI) (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/643",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 2135
+ },
+ {
+  "id": "R066",
+  "file": "usc26_651.txt",
+  "title": "26 U.S.C. §651, Deduction for trusts distributing current income only (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/651",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 191
+ },
+ {
+  "id": "R067",
+  "file": "usc26_661.txt",
+  "title": "26 U.S.C. §661, Deduction for estates and trusts accumulating income or distributing corpus (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/661",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 351
+ },
+ {
+  "id": "R068",
+  "file": "usc26_671.txt",
+  "title": "26 U.S.C. §671, Trust income, deductions, and credits attributable to grantors and others as substantial owners (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/671",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 171
+ },
+ {
+  "id": "R069",
+  "file": "usc26_701.txt",
+  "title": "26 U.S.C. §701, Partners, not partnership, subject to tax (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/701",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 44
+ },
+ {
+  "id": "R070",
+  "file": "usc26_702.txt",
+  "title": "26 U.S.C. §702, Income and credits of partner (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/702",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 460
+ },
+ {
+  "id": "R071",
+  "file": "usc26_703.txt",
+  "title": "26 U.S.C. §703, Partnership computations (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/703",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 397
+ },
+ {
+  "id": "R072",
+  "file": "usc26_704.txt",
+  "title": "26 U.S.C. §704, Partner's distributive share (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/704",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 1222
+ },
+ {
+  "id": "R073",
+  "file": "usc26_705.txt",
+  "title": "26 U.S.C. §705, Determination of basis of partner's interest (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/705",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 302
+ },
+ {
+  "id": "R074",
+  "file": "usc26_706.txt",
+  "title": "26 U.S.C. §706, Taxable years of partner and partnership (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/706",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 1480
+ },
+ {
+  "id": "R075",
+  "file": "usc26_707.txt",
+  "title": "26 U.S.C. §707, Transactions between partner and partnership (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/707",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 722
+ },
+ {
+  "id": "R076",
+  "file": "usc26_721.txt",
+  "title": "26 U.S.C. §721, Nonrecognition of gain or loss on contribution (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/721",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 191
+ },
+ {
+  "id": "R077",
+  "file": "usc26_722.txt",
+  "title": "26 U.S.C. §722, Basis of contributing partner's interest (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/722",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 105
+ },
+ {
+  "id": "R078",
+  "file": "usc26_723.txt",
+  "title": "26 U.S.C. §723, Basis of property contributed to partnership (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/723",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 91
+ },
+ {
+  "id": "R079",
+  "file": "usc26_731.txt",
+  "title": "26 U.S.C. §731, Extent of recognition of gain or loss on distribution (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/731",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 1543
+ },
+ {
+  "id": "R080",
+  "file": "usc26_732.txt",
+  "title": "26 U.S.C. §732, Basis of distributed property other than money (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/732",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 1292
+ },
+ {
+  "id": "R081",
+  "file": "usc26_741.txt",
+  "title": "26 U.S.C. §741, Recognition and character of gain or loss on sale or exchange (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/741",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 84
+ },
+ {
+  "id": "R082",
+  "file": "usc26_751.txt",
+  "title": "26 U.S.C. §751, Unrealized receivables and inventory items (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/751",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 1172
+ },
+ {
+  "id": "R083",
+  "file": "usc26_752.txt",
+  "title": "26 U.S.C. §752, Treatment of certain liabilities (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/752",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 196
+ },
+ {
+  "id": "R084",
+  "file": "usc26_754.txt",
+  "title": "26 U.S.C. §754, Manner of electing optional adjustment to basis of partnership property (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/754",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 143
+ },
+ {
+  "id": "R085",
+  "file": "usc26_1031.txt",
+  "title": "26 U.S.C. §1031, Exchange of real property held for productive use or investment (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/1031",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 1354
+ },
+ {
+  "id": "R086",
+  "file": "usc26_1033.txt",
+  "title": "26 U.S.C. §1033, Involuntary conversions (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/1033",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 3113
+ },
+ {
+  "id": "R087",
+  "file": "usc26_1231.txt",
+  "title": "26 U.S.C. §1231, Property used in the trade or business and involuntary conversions (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/1231",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 1256
+ },
+ {
+  "id": "R088",
+  "file": "usc26_1245.txt",
+  "title": "26 U.S.C. §1245, Gain from dispositions of certain depreciable property (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/1245",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 1771
+ },
+ {
+  "id": "R089",
+  "file": "usc26_1250.txt",
+  "title": "26 U.S.C. §1250, Gain from dispositions of certain depreciable realty (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/1250",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 4112
+ },
+ {
+  "id": "R090",
+  "file": "usc26_1361.txt",
+  "title": "26 U.S.C. §1361, S corporation defined (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/1361",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 3207
+ },
+ {
+  "id": "R091",
+  "file": "usc26_1362.txt",
+  "title": "26 U.S.C. §1362, Election; revocation; termination (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/1362",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 2427
+ },
+ {
+  "id": "R092",
+  "file": "usc26_1363.txt",
+  "title": "26 U.S.C. §1363, Effect of election on corporation (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/1363",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 810
+ },
+ {
+  "id": "R093",
+  "file": "usc26_1366.txt",
+  "title": "26 U.S.C. §1366, Pass-thru of items to shareholders (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/1366",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 1180
+ },
+ {
+  "id": "R094",
+  "file": "usc26_1367.txt",
+  "title": "26 U.S.C. §1367, Adjustments to basis of stock of shareholders, etc. (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/1367",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 793
+ },
+ {
+  "id": "R095",
+  "file": "usc26_1368.txt",
+  "title": "26 U.S.C. §1368, Distributions (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/1368",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 997
+ },
+ {
+  "id": "R096",
+  "file": "usc26_1374.txt",
+  "title": "26 U.S.C. §1374, Tax imposed on certain built-in gains (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/1374",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 1728
+ },
+ {
+  "id": "R097",
+  "file": "usc26_1375.txt",
+  "title": "26 U.S.C. §1375, Tax imposed when passive investment income of corporation having accumulated earnings and profits exceeds 25 percent of gross receipts (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/1375",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 581
+ },
+ {
+  "id": "R098",
+  "file": "usc26_1402.txt",
+  "title": "26 U.S.C. §1402, Definitions (self-employment income) (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/1402",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 5772
+ },
+ {
+  "id": "R099",
+  "file": "usc26_1563.txt",
+  "title": "26 U.S.C. §1563, Definitions and special rules (controlled groups) (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/1563",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 3379
+ },
+ {
+  "id": "R100",
+  "file": "usc26_3101.txt",
+  "title": "26 U.S.C. §3101, Rate of tax (FICA employee) (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/3101",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 604
+ },
+ {
+  "id": "R101",
+  "file": "usc26_3111.txt",
+  "title": "26 U.S.C. §3111, Rate of tax (FICA employer) (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/3111",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 1222
+ },
+ {
+  "id": "R102",
+  "file": "usc26_3121.txt",
+  "title": "26 U.S.C. §3121, Definitions (employment taxes) (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/3121",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 14493
+ },
+ {
+  "id": "R103",
+  "file": "usc26_3301.txt",
+  "title": "26 U.S.C. §3301, Rate of tax (FUTA) (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/3301",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 352
+ },
+ {
+  "id": "R104",
+  "file": "usc26_4975.txt",
+  "title": "26 U.S.C. §4975, Tax on prohibited transactions (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/4975",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 10252
+ },
+ {
+  "id": "R105",
+  "file": "usc26_6031.txt",
+  "title": "26 U.S.C. §6031, Return of partnership income (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/6031",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 752
+ },
+ {
+  "id": "R106",
+  "file": "usc26_6033.txt",
+  "title": "26 U.S.C. §6033, Returns by exempt organizations (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/6033",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 3769
+ },
+ {
+  "id": "R107",
+  "file": "usc26_6050i.txt",
+  "title": "26 U.S.C. §6050I, Returns relating to cash received in trade or business (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/6050I",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 1091
+ },
+ {
+  "id": "R108",
+  "file": "usc26_6221.txt",
+  "title": "26 U.S.C. §6221, Determination at partnership level (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/6221",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 441
+ },
+ {
+  "id": "R109",
+  "file": "usc26_6652.txt",
+  "title": "26 U.S.C. §6652, Failure to file certain information returns, registration statements, etc. (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/6652",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 4279
+ },
+ {
+  "id": "R110",
+  "file": "usc26_6656.txt",
+  "title": "26 U.S.C. §6656, Failure to make deposit of taxes (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/6656",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 672
+ },
+ {
+  "id": "R111",
+  "file": "usc26_6698.txt",
+  "title": "26 U.S.C. §6698, Failure to file partnership return (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/6698",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 456
+ },
+ {
+  "id": "R112",
+  "file": "usc26_6699.txt",
+  "title": "26 U.S.C. §6699, Failure to file S corporation return (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/6699",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 417
+ },
+ {
+  "id": "R113",
+  "file": "usc26_6721.txt",
+  "title": "26 U.S.C. §6721, Failure to file correct information returns (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/6721",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 1352
+ },
+ {
+  "id": "R114",
+  "file": "usc26_7701.txt",
+  "title": "26 U.S.C. §7701, Definitions (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/7701",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 15537
+ },
+ {
+  "id": "R115",
+  "file": "pl119_21.txt",
+  "title": "Public Law 119-21, 139 Stat. 72 (July 4, 2025), the 2025 reconciliation act (govinfo HTML)",
+  "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 136870
+ },
+ {
+  "id": "R116",
+  "file": "cfr26_301_7701_3.txt",
+  "title": "26 CFR 301.7701-3, Classification of certain business entities (check-the-box) (LII)",
+  "url": "https://www.law.cornell.edu/cfr/text/26/301.7701-3",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 5544
+ },
+ {
+  "id": "R117",
+  "file": "notice_2025_67.txt",
+  "title": "Notice 2025-67 (2026 retirement-plan cost-of-living limits) - FINAL",
+  "url": "https://www.irs.gov/pub/irs-drop/n-25-67.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 2073
+ },
+ {
+  "id": "R118",
+  "file": "notice_2026_10.txt",
+  "title": "Notice 2026-10 (2026 standard mileage rates) - FINAL",
+  "url": "https://www.irs.gov/pub/irs-drop/n-26-10.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 1351
+ },
+ {
+  "id": "R119",
+  "file": "ssa_cbb.txt",
+  "title": "SSA, Contribution and Benefit Base (Social Security wage base by year)",
+  "url": "https://www.ssa.gov/oact/cola/cbb.html",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-24",
+  "status": "GAP: HTTP 403 (blocked; not retried another way)",
+  "words": 0
+ },
+ {
+  "id": "R120",
+  "file": "irs_obbb_business.txt",
+  "title": "IRS, One Big Beautiful Bill provisions (business provisions page)",
+  "url": "https://www.irs.gov/newsroom/one-big-beautiful-bill-provisions",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 4016
+ },
+ {
+  "id": "R121",
+  "file": "p15.txt",
+  "title": "IRS Pub 15 (Circular E), Employer's Tax Guide - edition year read from the cached text",
+  "url": "https://www.irs.gov/pub/irs-pdf/p15.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 50893
+ },
+ {
+  "id": "R122",
+  "file": "p15b.txt",
+  "title": "IRS Pub 15-B, Employer's Tax Guide to Fringe Benefits - edition year read from the cached text",
+  "url": "https://www.irs.gov/pub/irs-pdf/p15b.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 31626
+ },
+ {
+  "id": "R123",
+  "file": "p334.txt",
+  "title": "IRS Pub 334, Tax Guide for Small Business - edition year read from the cached text",
+  "url": "https://www.irs.gov/pub/irs-pdf/p334.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 45155
+ },
+ {
+  "id": "R124",
+  "file": "p463.txt",
+  "title": "IRS Pub 463, Travel, Gift, and Car Expenses - edition year read from the cached text",
+  "url": "https://www.irs.gov/pub/irs-pdf/p463.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 47653
+ },
+ {
+  "id": "R125",
+  "file": "p538.txt",
+  "title": "IRS Pub 538, Accounting Periods and Methods - edition year read from the cached text",
+  "url": "https://www.irs.gov/pub/irs-pdf/p538.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 18445
+ },
+ {
+  "id": "R126",
+  "file": "p541.txt",
+  "title": "IRS Pub 541, Partnerships - edition year read from the cached text",
+  "url": "https://www.irs.gov/pub/irs-pdf/p541.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 25818
+ },
+ {
+  "id": "R127",
+  "file": "p542.txt",
+  "title": "IRS Pub 542, Corporations - edition year read from the cached text",
+  "url": "https://www.irs.gov/pub/irs-pdf/p542.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 21014
+ },
+ {
+  "id": "R128",
+  "file": "p544.txt",
+  "title": "IRS Pub 544, Sales and Other Dispositions of Assets - edition year read from the cached text",
+  "url": "https://www.irs.gov/pub/irs-pdf/p544.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 58100
+ },
+ {
+  "id": "R129",
+  "file": "p551.txt",
+  "title": "IRS Pub 551, Basis of Assets - edition year read from the cached text",
+  "url": "https://www.irs.gov/pub/irs-pdf/p551.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 18292
+ },
+ {
+  "id": "R130",
+  "file": "p547.txt",
+  "title": "IRS Pub 547, Casualties, Disasters, and Thefts - edition year read from the cached text",
+  "url": "https://www.irs.gov/pub/irs-pdf/p547.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 30018
+ },
+ {
+  "id": "R131",
+  "file": "p560.txt",
+  "title": "IRS Pub 560, Retirement Plans for Small Business - edition year read from the cached text",
+  "url": "https://www.irs.gov/pub/irs-pdf/p560.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 39575
+ },
+ {
+  "id": "R132",
+  "file": "p225.txt",
+  "title": "IRS Pub 225, Farmer's Tax Guide - edition year read from the cached text",
+  "url": "https://www.irs.gov/pub/irs-pdf/p225.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 128328
+ },
+ {
+  "id": "R133",
+  "file": "p527.txt",
+  "title": "IRS Pub 527, Residential Rental Property - edition year read from the cached text",
+  "url": "https://www.irs.gov/pub/irs-pdf/p527.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 32386
+ },
+ {
+  "id": "R134",
+  "file": "p925.txt",
+  "title": "IRS Pub 925, Passive Activity and At-Risk Rules - edition year read from the cached text",
+  "url": "https://www.irs.gov/pub/irs-pdf/p925.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 22428
+ },
+ {
+  "id": "R135",
+  "file": "p946.txt",
+  "title": "IRS Pub 946, How To Depreciate Property - edition year read from the cached text",
+  "url": "https://www.irs.gov/pub/irs-pdf/p946.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 80157
+ },
+ {
+  "id": "R136",
+  "file": "p557.txt",
+  "title": "IRS Pub 557, Tax-Exempt Status for Your Organization - edition year read from the cached text",
+  "url": "https://www.irs.gov/pub/irs-pdf/p557.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 93565
+ },
+ {
+  "id": "R137",
+  "file": "p598.txt",
+  "title": "IRS Pub 598, Tax on Unrelated Business Income of Exempt Organizations - edition year read from the cached text",
+  "url": "https://www.irs.gov/pub/irs-pdf/p598.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 27423
+ },
+ {
+  "id": "R138",
+  "file": "p587.txt",
+  "title": "IRS Pub 587, Business Use of Your Home - edition year read from the cached text",
+  "url": "https://www.irs.gov/pub/irs-pdf/p587.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 30124
+ },
+ {
+  "id": "R139",
+  "file": "p583.txt",
+  "title": "IRS Pub 583, Starting a Business and Keeping Records - edition year read from the cached text",
+  "url": "https://www.irs.gov/pub/irs-pdf/p583.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 17266
+ },
+ {
+  "id": "R140",
+  "file": "i1065.txt",
+  "title": "IRS Instructions for Form 1065",
+  "url": "https://www.irs.gov/pub/irs-pdf/i1065.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 71840
+ },
+ {
+  "id": "R141",
+  "file": "i1120.txt",
+  "title": "IRS Instructions for Form 1120",
+  "url": "https://www.irs.gov/pub/irs-pdf/i1120.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 34412
+ },
+ {
+  "id": "R142",
+  "file": "i1120s.txt",
+  "title": "IRS Instructions for Form 1120-S",
+  "url": "https://www.irs.gov/pub/irs-pdf/i1120s.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 57873
+ },
+ {
+  "id": "R143",
+  "file": "i1041.txt",
+  "title": "IRS Instructions for Form 1041 and Schedules A, B, G, J, and K-1",
+  "url": "https://www.irs.gov/pub/irs-pdf/i1041.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 54711
+ },
+ {
+  "id": "R144",
+  "file": "i4562.txt",
+  "title": "IRS Instructions for Form 4562",
+  "url": "https://www.irs.gov/pub/irs-pdf/i4562.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 19871
+ },
+ {
+  "id": "R145",
+  "file": "i990.txt",
+  "title": "IRS Instructions for Form 990",
+  "url": "https://www.irs.gov/pub/irs-pdf/i990.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 92175
+ },
+ {
+  "id": "R146",
+  "file": "i8995.txt",
+  "title": "IRS Instructions for Form 8995",
+  "url": "https://www.irs.gov/pub/irs-pdf/i8995.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 7234
+ },
+ {
+  "id": "R147",
+  "file": "i3115.txt",
+  "title": "IRS Instructions for Form 3115",
+  "url": "https://www.irs.gov/pub/irs-pdf/i3115.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 31184
+ },
+ {
+  "id": "R148",
+  "file": "i1099gi.txt",
+  "title": "IRS General Instructions for Certain Information Returns",
+  "url": "https://www.irs.gov/pub/irs-pdf/i1099gi.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-24",
+  "status": "GAP: HTTP 404",
+  "words": 0
+ },
+ {
+  "id": "R149",
+  "file": "i941.txt",
+  "title": "IRS Instructions for Form 941",
+  "url": "https://www.irs.gov/pub/irs-pdf/i941.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 14986
+ },
+ {
+  "id": "R150",
+  "file": "usc26_6041.txt",
+  "title": "26 U.S.C. §6041, Information at source (Form 1099 threshold) (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/6041",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 1036
+ },
+ {
+  "id": "R151",
+  "file": "usc26_6041a.txt",
+  "title": "26 U.S.C. §6041A, Returns regarding payments of remuneration for services and direct sales (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/6041A",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 939
+ },
+ {
+  "id": "R152",
+  "file": "usc26_6050w.txt",
+  "title": "26 U.S.C. §6050W, Returns relating to payments made in settlement of payment card and third party network transactions (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/6050W",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 1208
+ },
+ {
+  "id": "R153",
+  "file": "usc26_451.txt",
+  "title": "26 U.S.C. §451, General rule for taxable year of inclusion (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/451",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 3692
+ },
+ {
+  "id": "R154",
+  "file": "cfr26_1_263A_1.txt",
+  "title": "26 CFR 1.263A-1, Uniform capitalization of costs (LII)",
+  "url": "https://www.law.cornell.edu/cfr/text/26/1.263A-1",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 18885
+ },
+ {
+  "id": "R155",
+  "file": "rp_2013_13.txt",
+  "title": "Rev. Proc. 2013-13 (optional safe harbor method for home office deduction) - FINAL",
+  "url": "https://www.irs.gov/pub/irs-drop/rp-13-13.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 4011
+ },
+ {
+  "id": "R156",
+  "file": "usc26_197.txt",
+  "title": "26 U.S.C. §197, Amortization of goodwill and certain other intangibles (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/197",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 2375
+ },
+ {
+  "id": "R157",
+  "file": "usc26_611.txt",
+  "title": "26 U.S.C. §611, Allowance of deduction for depletion (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/611",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 379
+ },
+ {
+  "id": "R158",
+  "file": "usc26_613.txt",
+  "title": "26 U.S.C. §613, Percentage depletion (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/613",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 1917
+ },
+ {
+  "id": "R159",
+  "file": "usc26_613a.txt",
+  "title": "26 U.S.C. §613A, Limitations on percentage depletion in case of oil and gas wells (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/613A",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 4048
+ },
+ {
+  "id": "R160",
+  "file": "cfr26_1_263_a_3.txt",
+  "title": "26 CFR 1.263(a)-3, Amounts paid to improve tangible property (LII)",
+  "url": "https://www.law.cornell.edu/cfr/text/26/1.263(a)-3",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 39257
+ },
+ {
+  "id": "R161",
+  "file": "cfr26_1_263_a_1.txt",
+  "title": "26 CFR 1.263(a)-1, Capital expenditures; in general (de minimis safe harbor) (LII)",
+  "url": "https://www.law.cornell.edu/cfr/text/26/1.263(a)-1",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 6418
+ },
+ {
+  "id": "R162",
+  "file": "cfr26_1_162_3.txt",
+  "title": "26 CFR 1.162-3, Materials and supplies (LII)",
+  "url": "https://www.law.cornell.edu/cfr/text/26/1.162-3",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 7018
+ },
+ {
+  "id": "R163",
+  "file": "usc26_4980h.txt",
+  "title": "26 U.S.C. §4980H, Shared responsibility for employers regarding health coverage (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/4980H",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 1550
+ },
+ {
+  "id": "R164",
+  "file": "usc26_6081.txt",
+  "title": "26 U.S.C. §6081, Extension of time for filing returns (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/6081",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 357
+ },
+ {
+  "id": "R165",
+  "file": "usc26_6038a.txt",
+  "title": "26 U.S.C. §6038A, Information with respect to certain foreign-owned corporations (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/6038A",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 1871
+ },
+ {
+  "id": "R166",
+  "file": "cfr26_1_6050i_1.txt",
+  "title": "26 CFR 1.6050I-1, Returns relating to cash in excess of $10,000 received in a trade or business (LII)",
+  "url": "https://www.law.cornell.edu/cfr/text/26/1.6050I-1",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 5379
+ },
+ {
+  "id": "R167",
+  "file": "cfr26_1_62_2.txt",
+  "title": "26 CFR 1.62-2, Reimbursements and other expense allowance arrangements (LII)",
+  "url": "https://www.law.cornell.edu/cfr/text/26/1.62-2",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 5627
+ },
+ {
+  "id": "R168",
+  "file": "usc26_6012.txt",
+  "title": "26 U.S.C. §6012, Persons required to make returns of income (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/6012",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 1941
+ },
+ {
+  "id": "R169",
+  "file": "usc26_652.txt",
+  "title": "26 U.S.C. §652, Inclusion of amounts in gross income of beneficiaries of trusts distributing current income only (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/652",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 321
+ },
+ {
+  "id": "R170",
+  "file": "usc26_662.txt",
+  "title": "26 U.S.C. §662, Inclusion of amounts in gross income of beneficiaries of estates and trusts accumulating income or distributing corpus (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/662",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 643
+ },
+ {
+  "id": "R171",
+  "file": "usc26_663.txt",
+  "title": "26 U.S.C. §663, Special rules applicable to sections 661 and 662 (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/663",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 483
+ },
+ {
+  "id": "R172",
+  "file": "usc26_644.txt",
+  "title": "26 U.S.C. §644, Taxable year of trusts (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/644",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 89
+ },
+ {
+  "id": "R173",
+  "file": "usc26_645.txt",
+  "title": "26 U.S.C. §645, Certain revocable trusts treated as part of estate (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/645",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 281
+ },
+ {
+  "id": "R174",
+  "file": "usc26_6072.txt",
+  "title": "26 U.S.C. §6072, Time for filing income tax returns (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/6072",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 690
+ },
+ {
+  "id": "R175",
+  "file": "usc26_509.txt",
+  "title": "26 U.S.C. §509, Private foundation defined (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/509",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 1317
+ },
+ {
+  "id": "R176",
+  "file": "usc26_508.txt",
+  "title": "26 U.S.C. §508, Special rules with respect to section 501(c)(3) organizations (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/508",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 913
+ },
+ {
+  "id": "R177",
+  "file": "usc26_6651.txt",
+  "title": "26 U.S.C. §6651, Failure to file tax return or to pay tax (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/6651",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 1635
+ },
+ {
+  "id": "R178",
+  "file": "usc26_1301.txt",
+  "title": "26 U.S.C. §1301, Averaging of farm income (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/1301",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 389
+ },
+ {
+  "id": "R179",
+  "file": "usc26_6654.txt",
+  "title": "26 U.S.C. §6654, Failure by individual to pay estimated income tax (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/6654",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 2797
+ },
+ {
+  "id": "R180",
+  "file": "usc26_416.txt",
+  "title": "26 U.S.C. §416, Special rules for top-heavy plans (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/416",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 2990
+ },
+ {
+  "id": "R181",
+  "file": "usc26_402.txt",
+  "title": "26 U.S.C. §402, Taxability of beneficiary of employees' trust (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/402",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 7616
+ },
+ {
+  "id": "R182",
+  "file": "usc26_410.txt",
+  "title": "26 U.S.C. §410, Minimum participation standards (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/410",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 3422
+ },
+ {
+  "id": "R183",
+  "file": "usc26_126.txt",
+  "title": "26 U.S.C. §126, Certain cost-sharing payments (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/126",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 633
+ },
+ {
+  "id": "R184",
+  "file": "usc26_1401.txt",
+  "title": "26 U.S.C. §1401, Rate of tax (self-employment income) (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/1401",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 622
+ },
+ {
+  "id": "R185",
+  "file": "usc26_414.txt",
+  "title": "26 U.S.C. §414, Definitions and special rules (retirement plans) (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/414",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-24",
+  "status": "cached",
+  "words": 17888
+ }
+]

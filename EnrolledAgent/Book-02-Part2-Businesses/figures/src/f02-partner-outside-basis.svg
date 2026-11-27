@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Figure F2: a partner's outside basis for the year, from the starting basis through increases, liability changes and decreases to the basis that limits the partner's share of loss, with a worked example. Original illustration by the author (EA2-2026, figures/build_svgs.py). -->
+<!-- Starting basis: usc26_722; usc26_705 (a). Increases and decreases: usc26_705 (a). Liabilities as money: usc26_752 (a)-(b). Loss limit and carryforward: usc26_704 (d)(1)-(2). Order of a distribution and a loss in the same year is left to the K-1 basis worksheet: p541 (Adjusted Basis), as Chapter 3 says. No dollar figures from tax law; the example is scenario data. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 468 339" width="468pt" height="339pt" font-family="'Liberation Sans', Arial, Helvetica, sans-serif">
+<title>Figure F2: a partner's outside basis for the year, from the starting basis through increases, liability changes and decreases to the basis that limits the partner's share of loss, with a worked example.</title>
+<defs><pattern id="hatch" patternUnits="userSpaceOnUse" width="5" height="5"><rect width="5" height="5" fill="#ffffff"/><path d="M0,5 L5,0 M-1,1 L1,-1 M4,6 L6,4" stroke="#4d4d4d" stroke-width="0.9"/></pattern><pattern id="hatchlight" patternUnits="userSpaceOnUse" width="6" height="6"><rect width="6" height="6" fill="#ffffff"/><path d="M0,0 L6,6 M-1,5 L1,7 M5,-1 L7,1" stroke="#8c8c8c" stroke-width="0.7"/></pattern><pattern id="cross" patternUnits="userSpaceOnUse" width="5" height="5"><rect width="5" height="5" fill="#ffffff"/><path d="M0,0 L5,5 M5,0 L0,5" stroke="#4d4d4d" stroke-width="0.7"/></pattern><pattern id="hlines" patternUnits="userSpaceOnUse" width="8" height="4"><rect width="8" height="4" fill="#ffffff"/><path d="M0,2 L8,2" stroke="#8c8c8c" stroke-width="0.8"/></pattern><pattern id="dots" patternUnits="userSpaceOnUse" width="6" height="6"><rect width="6" height="6" fill="#ffffff"/><circle cx="1.5" cy="1.5" r="0.8" fill="#8c8c8c"/><circle cx="4.5" cy="4.5" r="0.8" fill="#8c8c8c"/></pattern></defs>
+<rect x="0" y="0" width="468" height="339" fill="#ffffff"/>
+<rect x="14" y="8" width="178" height="24.88" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.8"/>
+<line x1="40" y1="8" x2="40" y2="32.88" stroke="#1a1a1a" stroke-width="0.6"/>
+<text x="47" y="22.96" font-size="9" text-anchor="start" fill="#1a1a1a" font-weight="bold">Starting basis</text>
+<line x1="193" y1="20.44" x2="202" y2="20.44" stroke="#4d4d4d" stroke-width="0.5" stroke-dasharray="1.5 1.5"/>
+<text x="206" y="17.85" font-size="7.5" text-anchor="start" fill="#1a1a1a">Money plus the adjusted basis of property contributed, or the basis of an</text>
+<text x="206" y="27.23" font-size="7.5" text-anchor="start" fill="#1a1a1a">interest that was bought or inherited</text>
+<line x1="103" y1="32.88" x2="103" y2="38.38" stroke="#1a1a1a" stroke-width="1"/>
+<polygon points="103,42.88 100.97,38.38 105.03,38.38" fill="#1a1a1a" stroke="none" stroke-width="0.8" stroke-linejoin="round"/>
+<rect x="14" y="42.88" width="178" height="24.88" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.8"/>
+<line x1="40" y1="42.88" x2="40" y2="67.75" stroke="#1a1a1a" stroke-width="0.6"/>
+<text x="27" y="59.63" font-size="12" text-anchor="middle" fill="#1a1a1a" font-weight="bold">+</text>
+<text x="47" y="57.83" font-size="9" text-anchor="start" fill="#1a1a1a" font-weight="bold">Increases</text>
+<line x1="193" y1="55.31" x2="202" y2="55.31" stroke="#4d4d4d" stroke-width="0.5" stroke-dasharray="1.5 1.5"/>
+<text x="206" y="52.73" font-size="7.5" text-anchor="start" fill="#1a1a1a">Distributive share of taxable income and of tax-exempt income; depletion</text>
+<text x="206" y="62.1" font-size="7.5" text-anchor="start" fill="#1a1a1a">deductions beyond the property's basis</text>
+<line x1="103" y1="67.75" x2="103" y2="73.25" stroke="#1a1a1a" stroke-width="1"/>
+<polygon points="103,77.75 100.97,73.25 105.03,73.25" fill="#1a1a1a" stroke="none" stroke-width="0.8" stroke-linejoin="round"/>
+<rect x="14" y="77.75" width="178" height="24.88" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.8"/>
+<line x1="40" y1="77.75" x2="40" y2="102.62" stroke="#1a1a1a" stroke-width="0.6"/>
+<text x="27" y="94.51" font-size="12" text-anchor="middle" fill="#1a1a1a" font-weight="bold">+</text>
+<text x="47" y="92.71" font-size="9" text-anchor="start" fill="#1a1a1a" font-weight="bold">More partnership debt</text>
+<line x1="193" y1="90.19" x2="202" y2="90.19" stroke="#4d4d4d" stroke-width="0.5" stroke-dasharray="1.5 1.5"/>
+<text x="206" y="87.6" font-size="7.5" text-anchor="start" fill="#1a1a1a">An increase in the partner's share of partnership liabilities is treated as a</text>
+<text x="206" y="96.97" font-size="7.5" text-anchor="start" fill="#1a1a1a">contribution of money</text>
+<line x1="103" y1="102.62" x2="103" y2="108.12" stroke="#1a1a1a" stroke-width="1"/>
+<polygon points="103,112.62 100.97,108.12 105.03,108.12" fill="#1a1a1a" stroke="none" stroke-width="0.8" stroke-linejoin="round"/>
+<rect x="14" y="112.62" width="178" height="34.25" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.8"/>
+<line x1="40" y1="112.62" x2="40" y2="146.88" stroke="#1a1a1a" stroke-width="0.6"/>
+<text x="27" y="134.07" font-size="12" text-anchor="middle" fill="#1a1a1a" font-weight="bold">−</text>
+<text x="47" y="132.27" font-size="9" text-anchor="start" fill="#1a1a1a" font-weight="bold">Decreases</text>
+<line x1="193" y1="129.75" x2="202" y2="129.75" stroke="#4d4d4d" stroke-width="0.5" stroke-dasharray="1.5 1.5"/>
+<text x="206" y="122.47" font-size="7.5" text-anchor="start" fill="#1a1a1a">Distributions; a drop in the partner's share of liabilities (treated as a</text>
+<text x="206" y="131.85" font-size="7.5" text-anchor="start" fill="#1a1a1a">distribution of money); expenses that are neither deductible nor capital.</text>
+<text x="206" y="141.22" font-size="7.5" text-anchor="start" fill="#1a1a1a">Basis never goes below zero</text>
+<line x1="103" y1="146.88" x2="103" y2="152.38" stroke="#1a1a1a" stroke-width="1"/>
+<polygon points="103,156.88 100.97,152.38 105.03,152.38" fill="#1a1a1a" stroke="none" stroke-width="0.8" stroke-linejoin="round"/>
+<rect x="14" y="156.88" width="178" height="24" rx="0" fill="#d9d9d9" stroke="#1a1a1a" stroke-width="1.6"/>
+<line x1="40" y1="156.88" x2="40" y2="180.88" stroke="#1a1a1a" stroke-width="0.6"/>
+<text x="27" y="173.19" font-size="12" text-anchor="middle" fill="#1a1a1a" font-weight="bold">=</text>
+<text x="47" y="171.4" font-size="9" text-anchor="start" fill="#1a1a1a" font-weight="bold">Basis available for losses</text>
+<line x1="103" y1="180.88" x2="103" y2="186.38" stroke="#1a1a1a" stroke-width="1"/>
+<polygon points="103,190.88 100.97,186.38 105.03,186.38" fill="#1a1a1a" stroke="none" stroke-width="0.8" stroke-linejoin="round"/>
+<rect x="14" y="190.88" width="178" height="24.88" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.8"/>
+<line x1="40" y1="190.88" x2="40" y2="215.75" stroke="#1a1a1a" stroke-width="0.6"/>
+<text x="27" y="207.63" font-size="12" text-anchor="middle" fill="#1a1a1a" font-weight="bold">−</text>
+<text x="47" y="205.83" font-size="9" text-anchor="start" fill="#1a1a1a" font-weight="bold">Share of partnership loss</text>
+<line x1="193" y1="203.31" x2="202" y2="203.31" stroke="#4d4d4d" stroke-width="0.5" stroke-dasharray="1.5 1.5"/>
+<text x="206" y="200.72" font-size="7.5" text-anchor="start" fill="#1a1a1a">Deductible only up to the basis left at the end of the partnership year; the</text>
+<text x="206" y="210.1" font-size="7.5" text-anchor="start" fill="#1a1a1a">excess carries forward until basis is restored</text>
+<line x1="103" y1="215.75" x2="103" y2="221.25" stroke="#1a1a1a" stroke-width="1"/>
+<polygon points="103,225.75 100.97,221.25 105.03,221.25" fill="#1a1a1a" stroke="none" stroke-width="0.8" stroke-linejoin="round"/>
+<rect x="14" y="225.75" width="178" height="24.88" rx="0" fill="#d9d9d9" stroke="#1a1a1a" stroke-width="1.6"/>
+<line x1="40" y1="225.75" x2="40" y2="250.62" stroke="#1a1a1a" stroke-width="0.6"/>
+<text x="27" y="242.51" font-size="12" text-anchor="middle" fill="#1a1a1a" font-weight="bold">=</text>
+<text x="47" y="240.71" font-size="9" text-anchor="start" fill="#1a1a1a" font-weight="bold">Ending outside basis</text>
+<line x1="193" y1="238.19" x2="202" y2="238.19" stroke="#4d4d4d" stroke-width="0.5" stroke-dasharray="1.5 1.5"/>
+<text x="206" y="235.6" font-size="7.5" text-anchor="start" fill="#1a1a1a">Used to test next year's distributions and losses and to figure gain or loss</text>
+<text x="206" y="244.97" font-size="7.5" text-anchor="start" fill="#1a1a1a">on a sale</text>
+<rect x="14" y="264.62" width="440" height="40.12" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.8" stroke-dasharray="4 2"/>
+<text x="19" y="277.64" font-size="9" text-anchor="start" fill="#1a1a1a" font-weight="bold">Worked example (scenario figures)</text>
+<text x="19" y="287.72" font-size="7.5" text-anchor="start" fill="#1a1a1a">Starting basis 10,000 + share of tax-exempt interest 1,000 = 11,000; + increase in share of partnership debt 6,000 = 17,000.</text>
+<text x="19" y="297.1" font-size="7.5" text-anchor="start" fill="#1a1a1a">Share of ordinary loss 20,000: 17,000 is deductible, 20,000 - 17,000 = 3,000 carries forward, and ending basis is 0.</text>
+<text x="14" y="320.75" font-size="7.5" text-anchor="start" fill="#1a1a1a" font-style="italic">A heavy box with = is a running result. When one year has both a distribution and a loss, follow the basis worksheet in the partner's</text>
+<text x="14" y="330.12" font-size="7.5" text-anchor="start" fill="#1a1a1a" font-style="italic">Schedule K-1 instructions for the exact order. Basis is the first limit; the at-risk and passive activity rules apply after it.</text>
+</svg>

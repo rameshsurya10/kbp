@@ -1,0 +1,17 @@
+front-art-B.jpg
+Source:       Pexels photo 209224, "Calculator and Pen on Table"
+Page:         https://www.pexels.com/photo/calculator-and-pen-on-table-209224/
+File URL:     https://images.pexels.com/photos/209224/pexels-photo-209224.jpeg (original, 5472 x 3648 px)
+Photographer: credited to "Pixabay" (the Pexels account that posted it; no individual named on the page, 2026-11-17)
+License:      Pexels License (https://www.pexels.com/license/): free for commercial use, modification allowed,
+              attribution not required.
+Fetched:      2026-11-17
+Pixel size:   5472 x 3648 (stored here unmodified)
+Checks (viewed 2026-11-17): black desk-calculator keys (digits/operators only, no brand or model mark in
+  frame), silver paper clip, black ballpoint pen tip, a printed bar chart (vertical hatch lines). The chart's
+  x-axis tick numbers (25 ... 58) run diagonally across the lower part of the frame: cover_concepts.py only
+  ever uses the region SAFE_BOX = (0, 0, 4860, 2300) px, which lies wholly above those numbers (asserted in
+  code; zoomed check of the box's lower-right corner shows hatch lines only). Inside SAFE_BOX: no readable
+  text, no form names or numbers, no IRS/Treasury marks, no logos.
+  Concept B crops (0, 0, 3910, 2300) -> 2550 x 1500 px panel (scale 0.65, i.e. > 300 DPI).
+  Concept C uses a green duotone of a sub-box of SAFE_BOX at scale <= 1.0.

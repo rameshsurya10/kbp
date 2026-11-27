@@ -1,0 +1,164 @@
+https://www.irs.gov/pub/irs-pdf/f8879.pdf	fetched 2026-11-25
+Form   8879                                     IRS e-file Signature Authorization
+(Rev. December 2026)                                                                                                                                     OMB No. 1545-0074
+                                                  ERO must obtain and retain completed Form 8879.
+Department of the Treasury
+Internal Revenue Service                        Go to www.irs.gov/Form8879 for the latest information.
+
+
+Submission Identification Number (SID)
+Taxpayer’s name                                                                                                                       Taxpayer’s social security number
+
+
+Spouse’s name                                                                                                                         Spouse’s social security number
+
+
+ Part I         Tax Return Information — Tax Year Ending December 31,                                                  (Enter year you are authorizing.)
+Enter whole dollars only on lines 1 through 5.
+Note: Form 1040-SS filers use line 4 only. Leave lines 1, 2, 3, and 5 blank.
+  1    Adjusted gross income . . . . . . . . . . . . .                               .   .   .    .   .   .   .    .    .     .   .     .   .   .    1
+  2    Total tax. . . . . . . . . . . . . . . . . .                                  .   .   .    .   .   .   .    .    .     .   .     .   .   .    2
+  3    Federal income tax withheld from Form(s) W-2 and Form(s) 1099 .               .   .   .    .   .   .   .    .    .     .   .     .   .   .    3
+   4     Amount you want refunded to you .       .   .   .   .   .   .   .   .   .   .   .   .    .   .   .   .    .    .     .   .     .   .   .    4
+   5     Amount you owe . . . . . .              .   .   .   .   .   .   .   .   .   .   .   .    .   .   .   .    .    .     .   .     .   .   .    5
+ Part II        Taxpayer Declaration and Signature Authorization (Be sure you get and keep a copy of your return)
+I declare under penalty of perjury:
+• I have examined a copy of the income tax return I am now authorizing and it is true, correct, and complete, and the amounts reported in Part I above
+are from that return.
+• I allow my electronic return originator (ERO), intermediate service provider, and/or transmitter to transmit my return to the IRS and to receive from the
+IRS (a) an acknowledgment of receipt and/or reason(s) for rejection of the transmission, (b) the reason(s) for any delay in processing the return and/or
+refund, and (c) the date of any refund.
+• I authorize the U.S. Treasury and its designated financial agent to initiate any electronic funds withdrawal I indicate in the tax preparation software to
+the financial institution account I indicate for payment of my federal taxes owed on this return and/or payment of estimated tax, and for the financial
+institution to charge the entry to that account. The authorization remains until I notify the U.S. Treasury Financial Agent to terminate the authorization. I
+must contact the U.S. Treasury Financial Agent at 888-353-4537 no later than 2 business days before the payment date if I wish to revoke a payment. I
+authorize the financial institutions involved in processing the electronic payment to receive confidential information necessary to answer inquiries and
+resolve issues related to the payment.
+• I acknowledge that the personal identification number (PIN) below is my signature for any electronic funds withdrawal and income tax return I am
+now authorizing.
+
+Taxpayer’s PIN: check one box only
+           I authorize (ERO firm)                                             to enter or generate my PIN (five digits, not all zeros)
+           as my signature on the income tax return (original or amended) I am now authorizing.
+
+           I will enter my PIN as my signature on the income tax return (original or amended) I am now authorizing. Check this box only if you are
+           entering your own PIN and your return is filed using the Practitioner PIN method. The ERO must complete Part III below.
+
+
+Your signature                                                                                                         Date
+
+Spouse’s PIN: check one box only
+
+           I authorize (ERO firm)                                             to enter or generate my PIN (five digits, not all zeros)
+           as my signature on the income tax return (original or amended) I am now authorizing.
+
+           I will enter my PIN as my signature on the income tax return (original or amended) I am now authorizing. Check this box only if you are
+           entering your own PIN and your return is filed using the Practitioner PIN method. The ERO must complete Part III below.
+
+
+Spouse’s signature                                                                                                     Date
+                                    Practitioner PIN Method Returns Only—continue below
+Part III        Certification and Authentication — Practitioner PIN Method Only
+ERO’s EFIN/PIN. Enter your six-digit EFIN followed by your five-digit self-selected PIN (not all zeros).
+
+I certify that the above numeric entry is my PIN, which is my signature for the electronic individual income tax return (original or amended) I am now
+authorized to file for tax year indicated above for the taxpayer(s) indicated above. I confirm that I am submitting this return in accordance with the
+requirements of the Practitioner PIN method and Pub. 1345, Handbook for Authorized IRS e-file Providers of Individual Income Tax Returns.
+
+
+ERO’s signature                                                                   Date
+       ERO Must Obtain and Retain This Completed and Signed Form Before Transmitting Return to IRS — See Instructions
+                               Don’t Submit This Form to the IRS Unless Requested To Do So
+For Paperwork Reduction Act Notice, see your tax return instructions.                            Cat. No. 32778X                      Form 8879 (Rev. 12-2026) Created 7/30/26
+Form 8879 (Rev. 12-2026)                                                                                                                          Page 2
+
+
+General Instructions                                    4. Enter on the authorization line in Part II    Important Notes for EROs
+                                                      the ERO firm name (not the name of the
+Section references are to the Internal Revenue        individual preparing the return) if the ERO is     • Don’t send Form 8879 to the IRS unless
+Code unless otherwise noted.                          authorized to enter the taxpayer’s PIN.            requested to do so. Retain the completed
+                                                                                                         Form 8879 for 3 years from the return due
+Future developments. Go to www.irs.gov/                 5. Provide the taxpayer(s) Form 8879 by          date or IRS received date, whichever is later.
+Form8879 for the latest information related to        hand delivery, U.S. mail, private delivery         Form 8879 may be retained electronically in
+Form 8879 and its instructions.                       service, email, Internet website, or fax.          accordance with the recordkeeping guidelines
+Purpose of Form                                         6. Enter the 20-digit Submission                 in Rev. Proc. 97-22, which is on page 9 of
+                                                      Identification Number (SID) assigned to the        Internal Revenue Bulletin 1997-13 at
+Use Form 8879 to authorize electronic filing          tax return, or associate Form 9325,                www.irs.gov/pub/irs-irbs/irb97-13.pdf.
+(e-file) of original and amended Form 1040,           Acknowledgement and General Information            • Confirm the identity of the taxpayer(s).
+1040-SR, 1040-NR, 1040-SS, or 1040-X.                 for Taxpayers Who File Returns Electronically,
+Form 8879 is the declaration document and             with Form 8879 after filing. If Form 9325 is       • Complete Part III only if you are filing the
+signature authorization for an e-filed return         used to provide the SID, it isn’t required to be   return using the Practitioner PIN method. You
+filed by an electronic return originator (ERO).       physically attached to Form 8879. However, it      aren’t required to enter the taxpayer’s date of
+Complete Form 8879 when the Practitioner              must be kept in accordance with published          birth, prior year adjusted gross income, or PIN
+PIN method is used or when the taxpayer               retention requirements for Form 8879. See          in the Authentication Record of the
+authorizes the ERO to enter or generate the           Pub. 4164, Modernized e-File (MeF) Guide for       electronically filed return.
+taxpayer’s personal identification number             Software Developers and Transmitters, for          • If you aren’t using the Practitioner PIN
+(PIN) on his or her e-filed individual income         more details.                                      method, enter the taxpayer(s) date of birth
+tax return.                                                                                              and either the adjusted gross income or the
+                                                                 You must receive the completed
+
+
+▲
+!
+CAUTION
+              Don’t send this form to the IRS.
+              The ERO must retain Form 8879.
+                                                      ▲
+                                                      !          and signed Form 8879 from the
+                                                                 taxpayer before the electronic
+                                                      CAUTION return is transmitted (or released
+                                                                                                         PIN, or both, from the taxpayer’s prior year
+                                                                                                         originally filed return in the Authentication
+                                                                                                         Record of the taxpayer’s electronically filed
+                                                                                                         return. Don’t use an amount from an
+                                                                 for transmission).
+                                                                                                         amended return or a math error correction
+When and How To Complete                               For additional information, see Pub. 1345.        made by the IRS.
+Use this chart to determine when and how to           Taxpayer Responsibilities                          • Enter the taxpayer’s PIN(s) on the input
+complete Form 8879.                                                                                      screen only if the taxpayer has authorized you
+                                                      Taxpayers must:                                    to do so. If married filing jointly, it is
+ IF the ERO is . . .          THEN . . .
+                                                         1. Verify the accuracy of the prepared          acceptable for one spouse to authorize you to
+ Not using the Practitioner   Don’t complete          income tax return, including direct deposit        enter his or her PIN, and for the other spouse
+ PIN method and the           Form 8879.              information.                                       to enter his or her own PIN. It isn’t acceptable
+ taxpayer enters his or her                                                                              for a taxpayer to select or enter the PIN of an
+ own PIN                                                 2. Check the appropriate box in Part II to
+                                                      authorize the ERO to enter or generate your        absent spouse.
+ Not using the Practitioner   Complete Form
+                              8879, Parts I and II.
+                                                      PIN or to do it yourself.                          • Taxpayers must use a PIN to sign their
+ PIN method and is
+                                                         3. Indicate or verify your PIN when             e-filed individual income tax return
+ authorized to enter or
+                                                      authorizing the ERO to enter or generate it        transmitted by an ERO.
+ generate the taxpayer’s
+ PIN                                                  (the PIN must be five digits other than all        • Provide the taxpayer with a copy of the
+                                                      zeros).                                            signed Form 8879 for his or her records upon
+ Using the Practitioner PIN   Complete Form 8879,
+ method and is authorized     Parts I, II, and III.      4. Sign and date Form 8879. Taxpayers           request.
+ to enter or generate the                             must sign Form 8879 by handwritten                 • Provide the taxpayer with a corrected copy
+ taxpayer’s PIN                                       signature, or electronic signature if supported    of Form 8879 if changes are made to the
+ Using the Practitioner PIN   Complete Form 8879,     by computer software.                              return (for example, based on taxpayer
+ method and the taxpayer      Parts I, II, and III.      5. Return the completed Form 8879 to the        review).
+ enters his or her own PIN                            ERO by hand delivery, U.S. mail, private           • EROs can sign the form using a rubber
+                                                      delivery service, email, Internet website, or      stamp, mechanical device (such as a
+                                                      fax.                                               signature pen), or computer software
+ERO Responsibilities                                                                                     program. See Notice 2007-79, 2007-42 I.R.B.
+                                                         Your return won’t be transmitted to the IRS
+The ERO must:                                                                                            809, available at www.irs.gov/
+                                                      until the ERO receives your signed Form 8879.
+  1. Enter the name(s) and social security                                                               irb/2007-42_IRB/ar10.html, for more
+                                                      Refund information. You can check on the           information.
+number(s) of the taxpayer(s) at the top of the
+                                                      status of your refund if it has been at least 72
+form.                                                                                                    • Go to www.irs.gov/Efile for the latest
+                                                      hours since the IRS acknowledged receipt of
+  2. Complete Part I using the amounts (zeros         your e-filed return. But if you filed Form 8379    information.
+may be entered when appropriate) from the             with your return, allow 11 weeks. To check
+taxpayer’s tax return. Form 1040-SS filers            the status of your refund, do one of the
+leave lines 1 through 3 and line 5 blank.             following.
+  3. Enter or generate, if authorized by the          • Go to www.irs.gov/Refunds.
+taxpayer, the taxpayer’s PIN and enter it in
+                                                      • Call 800-829-1954.
+the boxes provided in Part II.
+

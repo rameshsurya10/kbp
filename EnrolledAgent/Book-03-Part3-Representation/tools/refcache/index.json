@@ -1,0 +1,3012 @@
+[
+ {
+  "id": "R001",
+  "file": "psi_see_cib_12238.txt",
+  "title": "PSI, Candidate Information Bulletin: IRS Enrolled Agent Special Enrollment Examination (rev. Oct 9 2026)",
+  "url": "https://test-takers.psigov.us/api/content/bulletin/12238",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-17",
+  "status": "cached (copied from book refcache/)",
+  "words": 10247
+ },
+ {
+  "id": "R002",
+  "file": "rp_2025_32.txt",
+  "title": "Rev. Proc. 2025-32 (2026 inflation adjustments, reflecting P.L. 119-21) - FINAL",
+  "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-17",
+  "status": "cached (copied from book refcache/)",
+  "words": 8418
+ },
+ {
+  "id": "R003",
+  "file": "usc26_6001.txt",
+  "title": "26 U.S.C. §6001, Notice or regulations requiring records, statements, and special returns (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/6001",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 192
+ },
+ {
+  "id": "R004",
+  "file": "usc26_6011.txt",
+  "title": "26 U.S.C. §6011, General requirement of return, statement, or list (incl. (e)(3) preparer e-file mandate) (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/6011",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 1506
+ },
+ {
+  "id": "R005",
+  "file": "usc26_6015.txt",
+  "title": "26 U.S.C. §6015, Relief from joint and several liability on joint return (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/6015",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 2780
+ },
+ {
+  "id": "R006",
+  "file": "usc26_6020.txt",
+  "title": "26 U.S.C. §6020, Returns prepared for or executed by Secretary (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/6020",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 216
+ },
+ {
+  "id": "R007",
+  "file": "usc26_6060.txt",
+  "title": "26 U.S.C. §6060, Information returns of tax return preparers (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/6060",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 238
+ },
+ {
+  "id": "R008",
+  "file": "usc26_6061.txt",
+  "title": "26 U.S.C. §6061, Signing of returns and other documents (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/6061",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 377
+ },
+ {
+  "id": "R009",
+  "file": "usc26_6065.txt",
+  "title": "26 U.S.C. §6065, Verification of returns (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/6065",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 73
+ },
+ {
+  "id": "R010",
+  "file": "usc26_6072.txt",
+  "title": "26 U.S.C. §6072, Time for filing income tax returns (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/6072",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 690
+ },
+ {
+  "id": "R011",
+  "file": "usc26_6081.txt",
+  "title": "26 U.S.C. §6081, Extension of time for filing returns (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/6081",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 354
+ },
+ {
+  "id": "R012",
+  "file": "usc26_6103.txt",
+  "title": "26 U.S.C. §6103, Confidentiality and disclosure of returns and return information (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/6103",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 25714
+ },
+ {
+  "id": "R013",
+  "file": "usc26_6107.txt",
+  "title": "26 U.S.C. §6107, Tax return preparer must furnish copy of return to taxpayer and must retain a copy or list (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/6107",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 280
+ },
+ {
+  "id": "R014",
+  "file": "usc26_6109.txt",
+  "title": "26 U.S.C. §6109, Identifying numbers (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/6109",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 2620
+ },
+ {
+  "id": "R015",
+  "file": "usc26_6151.txt",
+  "title": "26 U.S.C. §6151, Time and place for paying tax shown on returns (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/6151",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 278
+ },
+ {
+  "id": "R016",
+  "file": "usc26_6159.txt",
+  "title": "26 U.S.C. §6159, Agreements for payment of tax liability in installments (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/6159",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 950
+ },
+ {
+  "id": "R017",
+  "file": "usc26_6161.txt",
+  "title": "26 U.S.C. §6161, Extension of time for paying tax (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/6161",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 786
+ },
+ {
+  "id": "R018",
+  "file": "usc26_6201.txt",
+  "title": "26 U.S.C. §6201, Assessment authority (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/6201",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 1069
+ },
+ {
+  "id": "R019",
+  "file": "usc26_6203.txt",
+  "title": "26 U.S.C. §6203, Method of assessment (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/6203",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 72
+ },
+ {
+  "id": "R020",
+  "file": "usc26_6211.txt",
+  "title": "26 U.S.C. §6211, Definition of a deficiency (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/6211",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 960
+ },
+ {
+  "id": "R021",
+  "file": "usc26_6212.txt",
+  "title": "26 U.S.C. §6212, Notice of deficiency (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/6212",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 1060
+ },
+ {
+  "id": "R022",
+  "file": "usc26_6213.txt",
+  "title": "26 U.S.C. §6213, Restrictions applicable to deficiencies; petition to Tax Court (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/6213",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 2975
+ },
+ {
+  "id": "R023",
+  "file": "usc26_6303.txt",
+  "title": "26 U.S.C. §6303, Notice and demand for tax (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/6303",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 213
+ },
+ {
+  "id": "R024",
+  "file": "usc26_6306.txt",
+  "title": "26 U.S.C. §6306, Qualified tax collection contracts (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/6306",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 1295
+ },
+ {
+  "id": "R025",
+  "file": "usc26_6320.txt",
+  "title": "26 U.S.C. §6320, Notice and opportunity for hearing upon filing of notice of lien (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/6320",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 480
+ },
+ {
+  "id": "R026",
+  "file": "usc26_6321.txt",
+  "title": "26 U.S.C. §6321, Lien for taxes (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/6321",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 74
+ },
+ {
+  "id": "R027",
+  "file": "usc26_6322.txt",
+  "title": "26 U.S.C. §6322, Period of lien (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/6322",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 81
+ },
+ {
+  "id": "R028",
+  "file": "usc26_6323.txt",
+  "title": "26 U.S.C. §6323, Validity and priority against certain persons (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/6323",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 4200
+ },
+ {
+  "id": "R029",
+  "file": "usc26_6325.txt",
+  "title": "26 U.S.C. §6325, Release of lien or discharge of property (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/6325",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 1682
+ },
+ {
+  "id": "R030",
+  "file": "usc26_6326.txt",
+  "title": "26 U.S.C. §6326, Administrative appeal of liens (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/6326",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 140
+ },
+ {
+  "id": "R031",
+  "file": "usc26_6330.txt",
+  "title": "26 U.S.C. §6330, Notice and opportunity for hearing before levy (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/6330",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 1672
+ },
+ {
+  "id": "R032",
+  "file": "usc26_6331.txt",
+  "title": "26 U.S.C. §6331, Levy and distraint (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/6331",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 2245
+ },
+ {
+  "id": "R033",
+  "file": "usc26_6332.txt",
+  "title": "26 U.S.C. §6332, Surrender of property subject to levy (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/6332",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 890
+ },
+ {
+  "id": "R034",
+  "file": "usc26_6334.txt",
+  "title": "26 U.S.C. §6334, Property exempt from levy (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/6334",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 1943
+ },
+ {
+  "id": "R035",
+  "file": "usc26_6335.txt",
+  "title": "26 U.S.C. §6335, Sale of seized property (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/6335",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 1313
+ },
+ {
+  "id": "R036",
+  "file": "usc26_6343.txt",
+  "title": "26 U.S.C. §6343, Authority to release levy and return property (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/6343",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 1448
+ },
+ {
+  "id": "R037",
+  "file": "usc26_6401.txt",
+  "title": "26 U.S.C. §6401, Amounts treated as overpayments (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/6401",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 577
+ },
+ {
+  "id": "R038",
+  "file": "usc26_6402.txt",
+  "title": "26 U.S.C. §6402, Authority to make credits or refunds (offsets) (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/6402",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 3435
+ },
+ {
+  "id": "R039",
+  "file": "usc26_6404.txt",
+  "title": "26 U.S.C. §6404, Abatements (incl. interest abatement) (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/6404",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 1500
+ },
+ {
+  "id": "R040",
+  "file": "usc26_6501.txt",
+  "title": "26 U.S.C. §6501, Limitations on assessment and collection (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/6501",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 4952
+ },
+ {
+  "id": "R041",
+  "file": "usc26_6502.txt",
+  "title": "26 U.S.C. §6502, Collection after assessment (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/6502",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 341
+ },
+ {
+  "id": "R042",
+  "file": "usc26_6503.txt",
+  "title": "26 U.S.C. §6503, Suspension of running of period of limitation (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/6503",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 1990
+ },
+ {
+  "id": "R043",
+  "file": "usc26_6511.txt",
+  "title": "26 U.S.C. §6511, Limitations on credit or refund (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/6511",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 3501
+ },
+ {
+  "id": "R044",
+  "file": "usc26_6513.txt",
+  "title": "26 U.S.C. §6513, Time return deemed filed and tax considered paid (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/6513",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 697
+ },
+ {
+  "id": "R045",
+  "file": "usc26_6532.txt",
+  "title": "26 U.S.C. §6532, Periods of limitation on suits (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/6532",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 546
+ },
+ {
+  "id": "R046",
+  "file": "usc26_6601.txt",
+  "title": "26 U.S.C. §6601, Interest on underpayment, nonpayment, or extensions of time for payment, of tax (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/6601",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 2345
+ },
+ {
+  "id": "R047",
+  "file": "usc26_6611.txt",
+  "title": "26 U.S.C. §6611, Interest on overpayments (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/6611",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 1677
+ },
+ {
+  "id": "R048",
+  "file": "usc26_6621.txt",
+  "title": "26 U.S.C. §6621, Determination of rate of interest (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/6621",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 1006
+ },
+ {
+  "id": "R049",
+  "file": "usc26_6651.txt",
+  "title": "26 U.S.C. §6651, Failure to file tax return or to pay tax (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/6651",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 1635
+ },
+ {
+  "id": "R050",
+  "file": "usc26_6654.txt",
+  "title": "26 U.S.C. §6654, Failure by individual to pay estimated income tax (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/6654",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 2797
+ },
+ {
+  "id": "R051",
+  "file": "usc26_6662.txt",
+  "title": "26 U.S.C. §6662, Imposition of accuracy-related penalty on underpayments (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/6662",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 2811
+ },
+ {
+  "id": "R052",
+  "file": "usc26_6663.txt",
+  "title": "26 U.S.C. §6663, Imposition of fraud penalty (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/6663",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 156
+ },
+ {
+  "id": "R053",
+  "file": "usc26_6664.txt",
+  "title": "26 U.S.C. §6664, Definitions and special rules (reasonable cause exception) (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/6664",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 1080
+ },
+ {
+  "id": "R054",
+  "file": "usc26_6672.txt",
+  "title": "26 U.S.C. §6672, Failure to collect and pay over tax, or attempt to evade or defeat tax (TFRP) (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/6672",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 1080
+ },
+ {
+  "id": "R055",
+  "file": "usc26_6676.txt",
+  "title": "26 U.S.C. §6676, Erroneous claim for refund or credit (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/6676",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 279
+ },
+ {
+  "id": "R056",
+  "file": "usc26_6694.txt",
+  "title": "26 U.S.C. §6694, Understatement of taxpayer's liability by tax return preparer (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/6694",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 1081
+ },
+ {
+  "id": "R057",
+  "file": "usc26_6695.txt",
+  "title": "26 U.S.C. §6695, Other assessable penalties with respect to the preparation of tax returns for other persons (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/6695",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 1005
+ },
+ {
+  "id": "R058",
+  "file": "usc26_6696.txt",
+  "title": "26 U.S.C. §6696, Rules applicable with respect to sections 6694, 6695, and 6695A (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/6696",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 462
+ },
+ {
+  "id": "R059",
+  "file": "usc26_6700.txt",
+  "title": "26 U.S.C. §6700, Promoting abusive tax shelters, etc. (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/6700",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 526
+ },
+ {
+  "id": "R060",
+  "file": "usc26_6701.txt",
+  "title": "26 U.S.C. §6701, Penalties for aiding and abetting understatement of tax liability (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/6701",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 539
+ },
+ {
+  "id": "R061",
+  "file": "usc26_6702.txt",
+  "title": "26 U.S.C. §6702, Frivolous tax submissions (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/6702",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 516
+ },
+ {
+  "id": "R062",
+  "file": "usc26_6713.txt",
+  "title": "26 U.S.C. §6713, Disclosure or use of information by preparers of returns (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/6713",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 348
+ },
+ {
+  "id": "R063",
+  "file": "usc26_7121.txt",
+  "title": "26 U.S.C. §7121, Closing agreements (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/7121",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 175
+ },
+ {
+  "id": "R064",
+  "file": "usc26_7122.txt",
+  "title": "26 U.S.C. §7122, Compromises (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/7122",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 1185
+ },
+ {
+  "id": "R065",
+  "file": "usc26_7123.txt",
+  "title": "26 U.S.C. §7123, Appeals dispute resolution procedures (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/7123",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 363
+ },
+ {
+  "id": "R066",
+  "file": "usc26_7201.txt",
+  "title": "26 U.S.C. §7201, Attempt to evade or defeat tax (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/7201",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 94
+ },
+ {
+  "id": "R067",
+  "file": "usc26_7203.txt",
+  "title": "26 U.S.C. §7203, Willful failure to file return, supply information, or pay tax (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/7203",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 288
+ },
+ {
+  "id": "R068",
+  "file": "usc26_7206.txt",
+  "title": "26 U.S.C. §7206, Fraud and false statements (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/7206",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 431
+ },
+ {
+  "id": "R069",
+  "file": "usc26_7207.txt",
+  "title": "26 U.S.C. §7207, Fraudulent returns, statements, or other documents (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/7207",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 285
+ },
+ {
+  "id": "R070",
+  "file": "usc26_7212.txt",
+  "title": "26 U.S.C. §7212, Attempts to interfere with administration of internal revenue laws (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/7212",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 245
+ },
+ {
+  "id": "R071",
+  "file": "usc26_7216.txt",
+  "title": "26 U.S.C. §7216, Disclosure or use of information by preparers of returns (criminal) (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/7216",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 362
+ },
+ {
+  "id": "R072",
+  "file": "usc26_7345.txt",
+  "title": "26 U.S.C. §7345, Revocation or denial of passport in case of certain tax delinquencies (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/7345",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 824
+ },
+ {
+  "id": "R073",
+  "file": "usc26_7407.txt",
+  "title": "26 U.S.C. §7407, Action to enjoin tax return preparers (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/7407",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 381
+ },
+ {
+  "id": "R074",
+  "file": "usc26_7430.txt",
+  "title": "26 U.S.C. §7430, Awarding of costs and certain fees (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/7430",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 2502
+ },
+ {
+  "id": "R075",
+  "file": "usc26_7452.txt",
+  "title": "26 U.S.C. §7452, Representation of parties (Tax Court) (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/7452",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 119
+ },
+ {
+  "id": "R076",
+  "file": "usc26_7463.txt",
+  "title": "26 U.S.C. §7463, Disputes involving $50,000 or less (small tax case procedure) (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/7463",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 805
+ },
+ {
+  "id": "R077",
+  "file": "usc26_7491.txt",
+  "title": "26 U.S.C. §7491, Burden of proof (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/7491",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 330
+ },
+ {
+  "id": "R078",
+  "file": "usc26_7502.txt",
+  "title": "26 U.S.C. §7502, Timely mailing treated as timely filing and paying (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/7502",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 1136
+ },
+ {
+  "id": "R079",
+  "file": "usc26_7503.txt",
+  "title": "26 U.S.C. §7503, Time for performance of acts where last day falls on Saturday, Sunday, or legal holiday (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/7503",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 199
+ },
+ {
+  "id": "R080",
+  "file": "usc26_7508a.txt",
+  "title": "26 U.S.C. §7508A, Authority to postpone certain deadlines by reason of Presidentially declared disaster (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/7508A",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 1224
+ },
+ {
+  "id": "R081",
+  "file": "usc26_7521.txt",
+  "title": "26 U.S.C. §7521, Procedures involving taxpayer interviews (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/7521",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 549
+ },
+ {
+  "id": "R082",
+  "file": "usc26_7525.txt",
+  "title": "26 U.S.C. §7525, Confidentiality privileges relating to taxpayer communications (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/7525",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 317
+ },
+ {
+  "id": "R083",
+  "file": "usc26_7602.txt",
+  "title": "26 U.S.C. §7602, Examination of books and witnesses (incl. (c) third-party contacts) (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/7602",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 1130
+ },
+ {
+  "id": "R084",
+  "file": "usc26_7603.txt",
+  "title": "26 U.S.C. §7603, Service of summons (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/7603",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 605
+ },
+ {
+  "id": "R085",
+  "file": "usc26_7604.txt",
+  "title": "26 U.S.C. §7604, Enforcement of summons (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/7604",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 515
+ },
+ {
+  "id": "R086",
+  "file": "usc26_7605.txt",
+  "title": "26 U.S.C. §7605, Time and place of examination (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/7605",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 372
+ },
+ {
+  "id": "R087",
+  "file": "usc26_7609.txt",
+  "title": "26 U.S.C. §7609, Special procedures for third-party summonses (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/7609",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 2079
+ },
+ {
+  "id": "R088",
+  "file": "usc26_7623.txt",
+  "title": "26 U.S.C. §7623, Expenses of detection of underpayments and fraud, etc. (whistleblower awards) (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/7623",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 1526
+ },
+ {
+  "id": "R089",
+  "file": "usc26_7701.txt",
+  "title": "26 U.S.C. §7701, Definitions (incl. (a)(36) tax return preparer) (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/7701",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 15537
+ },
+ {
+  "id": "R090",
+  "file": "usc26_7803.txt",
+  "title": "26 U.S.C. §7803, Commissioner of Internal Revenue; other officials (Taxpayer Bill of Rights, Independent Office of Appeals) (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/7803",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 4520
+ },
+ {
+  "id": "R091",
+  "file": "usc26_7811.txt",
+  "title": "26 U.S.C. §7811, Taxpayer Assistance Orders (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/7811",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 687
+ },
+ {
+  "id": "R092",
+  "file": "usc31_330.txt",
+  "title": "31 U.S.C. §330, Practice before the Department (authority for Circular 230) (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/31/330",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 490
+ },
+ {
+  "id": "R093",
+  "file": "usc5_552.txt",
+  "title": "5 U.S.C. §552, Public information; agency rules, opinions, orders, records, and proceedings (FOIA) (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/5/552",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 8409
+ },
+ {
+  "id": "R094",
+  "file": "usc11_507.txt",
+  "title": "11 U.S.C. §507, Priorities (incl. (a)(8) priority tax claims) (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/11/507",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 1871
+ },
+ {
+  "id": "R095",
+  "file": "usc11_523.txt",
+  "title": "11 U.S.C. §523, Exceptions to discharge (incl. (a)(1) taxes) (LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/11/523",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 2483
+ },
+ {
+  "id": "R096",
+  "file": "cfr31_10_0.txt",
+  "title": "31 CFR §10.0 (Treasury Department Circular No. 230) (LII, current eCFR text)",
+  "url": "https://www.law.cornell.edu/cfr/text/31/10.0",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 138
+ },
+ {
+  "id": "R097",
+  "file": "cfr31_10_1.txt",
+  "title": "31 CFR §10.1 (Treasury Department Circular No. 230) (LII, current eCFR text)",
+  "url": "https://www.law.cornell.edu/cfr/text/31/10.1",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 265
+ },
+ {
+  "id": "R098",
+  "file": "cfr31_10_2.txt",
+  "title": "31 CFR §10.2 (Treasury Department Circular No. 230) (LII, current eCFR text)",
+  "url": "https://www.law.cornell.edu/cfr/text/31/10.2",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 289
+ },
+ {
+  "id": "R099",
+  "file": "cfr31_10_3.txt",
+  "title": "31 CFR §10.3 (Treasury Department Circular No. 230) (LII, current eCFR text)",
+  "url": "https://www.law.cornell.edu/cfr/text/31/10.3",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 1418
+ },
+ {
+  "id": "R100",
+  "file": "cfr31_10_4.txt",
+  "title": "31 CFR §10.4 (Treasury Department Circular No. 230) (LII, current eCFR text)",
+  "url": "https://www.law.cornell.edu/cfr/text/31/10.4",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 841
+ },
+ {
+  "id": "R101",
+  "file": "cfr31_10_5.txt",
+  "title": "31 CFR §10.5 (Treasury Department Circular No. 230) (LII, current eCFR text)",
+  "url": "https://www.law.cornell.edu/cfr/text/31/10.5",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 708
+ },
+ {
+  "id": "R102",
+  "file": "cfr31_10_6.txt",
+  "title": "31 CFR §10.6 (Treasury Department Circular No. 230) (LII, current eCFR text)",
+  "url": "https://www.law.cornell.edu/cfr/text/31/10.6",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 3465
+ },
+ {
+  "id": "R103",
+  "file": "cfr31_10_7.txt",
+  "title": "31 CFR §10.7 (Treasury Department Circular No. 230) (LII, current eCFR text)",
+  "url": "https://www.law.cornell.edu/cfr/text/31/10.7",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 528
+ },
+ {
+  "id": "R104",
+  "file": "cfr31_10_8.txt",
+  "title": "31 CFR §10.8 (Treasury Department Circular No. 230) (LII, current eCFR text)",
+  "url": "https://www.law.cornell.edu/cfr/text/31/10.8",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 376
+ },
+ {
+  "id": "R105",
+  "file": "cfr31_10_9.txt",
+  "title": "31 CFR §10.9 (Treasury Department Circular No. 230) (LII, current eCFR text)",
+  "url": "https://www.law.cornell.edu/cfr/text/31/10.9",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 826
+ },
+ {
+  "id": "R106",
+  "file": "cfr31_10_20.txt",
+  "title": "31 CFR §10.20 (Treasury Department Circular No. 230) (LII, current eCFR text)",
+  "url": "https://www.law.cornell.edu/cfr/text/31/10.20",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 367
+ },
+ {
+  "id": "R107",
+  "file": "cfr31_10_21.txt",
+  "title": "31 CFR §10.21 (Treasury Department Circular No. 230) (LII, current eCFR text)",
+  "url": "https://www.law.cornell.edu/cfr/text/31/10.21",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 108
+ },
+ {
+  "id": "R108",
+  "file": "cfr31_10_22.txt",
+  "title": "31 CFR §10.22 (Treasury Department Circular No. 230) (LII, current eCFR text)",
+  "url": "https://www.law.cornell.edu/cfr/text/31/10.22",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 214
+ },
+ {
+  "id": "R109",
+  "file": "cfr31_10_23.txt",
+  "title": "31 CFR §10.23 (Treasury Department Circular No. 230) (LII, current eCFR text)",
+  "url": "https://www.law.cornell.edu/cfr/text/31/10.23",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 25
+ },
+ {
+  "id": "R110",
+  "file": "cfr31_10_24.txt",
+  "title": "31 CFR §10.24 (Treasury Department Circular No. 230) (LII, current eCFR text)",
+  "url": "https://www.law.cornell.edu/cfr/text/31/10.24",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 84
+ },
+ {
+  "id": "R111",
+  "file": "cfr31_10_25.txt",
+  "title": "31 CFR §10.25 (Treasury Department Circular No. 230) (LII, current eCFR text)",
+  "url": "https://www.law.cornell.edu/cfr/text/31/10.25",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 753
+ },
+ {
+  "id": "R112",
+  "file": "cfr31_10_26.txt",
+  "title": "31 CFR §10.26 (Treasury Department Circular No. 230) (LII, current eCFR text)",
+  "url": "https://www.law.cornell.edu/cfr/text/31/10.26",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 59
+ },
+ {
+  "id": "R113",
+  "file": "cfr31_10_27.txt",
+  "title": "31 CFR §10.27 (Treasury Department Circular No. 230) (LII, current eCFR text)",
+  "url": "https://www.law.cornell.edu/cfr/text/31/10.27",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 496
+ },
+ {
+  "id": "R114",
+  "file": "cfr31_10_28.txt",
+  "title": "31 CFR §10.28 (Treasury Department Circular No. 230) (LII, current eCFR text)",
+  "url": "https://www.law.cornell.edu/cfr/text/31/10.28",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 362
+ },
+ {
+  "id": "R115",
+  "file": "cfr31_10_29.txt",
+  "title": "31 CFR §10.29 (Treasury Department Circular No. 230) (LII, current eCFR text)",
+  "url": "https://www.law.cornell.edu/cfr/text/31/10.29",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 275
+ },
+ {
+  "id": "R116",
+  "file": "cfr31_10_30.txt",
+  "title": "31 CFR §10.30 (Treasury Department Circular No. 230) (LII, current eCFR text)",
+  "url": "https://www.law.cornell.edu/cfr/text/31/10.30",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 673
+ },
+ {
+  "id": "R117",
+  "file": "cfr31_10_31.txt",
+  "title": "31 CFR §10.31 (Treasury Department Circular No. 230) (LII, current eCFR text)",
+  "url": "https://www.law.cornell.edu/cfr/text/31/10.31",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 84
+ },
+ {
+  "id": "R118",
+  "file": "cfr31_10_32.txt",
+  "title": "31 CFR §10.32 (Treasury Department Circular No. 230) (LII, current eCFR text)",
+  "url": "https://www.law.cornell.edu/cfr/text/31/10.32",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 26
+ },
+ {
+  "id": "R119",
+  "file": "cfr31_10_33.txt",
+  "title": "31 CFR §10.33 (Treasury Department Circular No. 230) (LII, current eCFR text)",
+  "url": "https://www.law.cornell.edu/cfr/text/31/10.33",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 311
+ },
+ {
+  "id": "R120",
+  "file": "cfr31_10_34.txt",
+  "title": "31 CFR §10.34 (Treasury Department Circular No. 230) (LII, current eCFR text)",
+  "url": "https://www.law.cornell.edu/cfr/text/31/10.34",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 682
+ },
+ {
+  "id": "R121",
+  "file": "cfr31_10_35.txt",
+  "title": "31 CFR §10.35 (Treasury Department Circular No. 230) (LII, current eCFR text)",
+  "url": "https://www.law.cornell.edu/cfr/text/31/10.35",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 96
+ },
+ {
+  "id": "R122",
+  "file": "cfr31_10_36.txt",
+  "title": "31 CFR §10.36 (Treasury Department Circular No. 230) (LII, current eCFR text)",
+  "url": "https://www.law.cornell.edu/cfr/text/31/10.36",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 415
+ },
+ {
+  "id": "R123",
+  "file": "cfr31_10_37.txt",
+  "title": "31 CFR §10.37 (Treasury Department Circular No. 230) (LII, current eCFR text)",
+  "url": "https://www.law.cornell.edu/cfr/text/31/10.37",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 689
+ },
+ {
+  "id": "R124",
+  "file": "cfr31_10_38.txt",
+  "title": "31 CFR §10.38 (Treasury Department Circular No. 230) (LII, current eCFR text)",
+  "url": "https://www.law.cornell.edu/cfr/text/31/10.38",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 132
+ },
+ {
+  "id": "R125",
+  "file": "cfr31_10_50.txt",
+  "title": "31 CFR §10.50 (Treasury Department Circular No. 230) (LII, current eCFR text)",
+  "url": "https://www.law.cornell.edu/cfr/text/31/10.50",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 623
+ },
+ {
+  "id": "R126",
+  "file": "cfr31_10_51.txt",
+  "title": "31 CFR §10.51 (Treasury Department Circular No. 230) (LII, current eCFR text)",
+  "url": "https://www.law.cornell.edu/cfr/text/31/10.51",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 956
+ },
+ {
+  "id": "R127",
+  "file": "cfr31_10_52.txt",
+  "title": "31 CFR §10.52 (Treasury Department Circular No. 230) (LII, current eCFR text)",
+  "url": "https://www.law.cornell.edu/cfr/text/31/10.52",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 88
+ },
+ {
+  "id": "R128",
+  "file": "cfr31_10_53.txt",
+  "title": "31 CFR §10.53 (Treasury Department Circular No. 230) (LII, current eCFR text)",
+  "url": "https://www.law.cornell.edu/cfr/text/31/10.53",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 326
+ },
+ {
+  "id": "R129",
+  "file": "cfr31_10_60.txt",
+  "title": "31 CFR §10.60 (Treasury Department Circular No. 230) (LII, current eCFR text)",
+  "url": "https://www.law.cornell.edu/cfr/text/31/10.60",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 263
+ },
+ {
+  "id": "R130",
+  "file": "cfr31_10_61.txt",
+  "title": "31 CFR §10.61 (Treasury Department Circular No. 230) (LII, current eCFR text)",
+  "url": "https://www.law.cornell.edu/cfr/text/31/10.61",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 241
+ },
+ {
+  "id": "R131",
+  "file": "cfr31_10_62.txt",
+  "title": "31 CFR §10.62 (Treasury Department Circular No. 230) (LII, current eCFR text)",
+  "url": "https://www.law.cornell.edu/cfr/text/31/10.62",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 228
+ },
+ {
+  "id": "R132",
+  "file": "cfr31_10_63.txt",
+  "title": "31 CFR §10.63 (Treasury Department Circular No. 230) (LII, current eCFR text)",
+  "url": "https://www.law.cornell.edu/cfr/text/31/10.63",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 876
+ },
+ {
+  "id": "R133",
+  "file": "cfr31_10_64.txt",
+  "title": "31 CFR §10.64 (Treasury Department Circular No. 230) (LII, current eCFR text)",
+  "url": "https://www.law.cornell.edu/cfr/text/31/10.64",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 361
+ },
+ {
+  "id": "R134",
+  "file": "cfr31_10_65.txt",
+  "title": "31 CFR §10.65 (Treasury Department Circular No. 230) (LII, current eCFR text)",
+  "url": "https://www.law.cornell.edu/cfr/text/31/10.65",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 160
+ },
+ {
+  "id": "R135",
+  "file": "cfr31_10_66.txt",
+  "title": "31 CFR §10.66 (Treasury Department Circular No. 230) (LII, current eCFR text)",
+  "url": "https://www.law.cornell.edu/cfr/text/31/10.66",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 70
+ },
+ {
+  "id": "R136",
+  "file": "cfr31_10_67.txt",
+  "title": "31 CFR §10.67 (Treasury Department Circular No. 230) (LII, current eCFR text)",
+  "url": "https://www.law.cornell.edu/cfr/text/31/10.67",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 91
+ },
+ {
+  "id": "R137",
+  "file": "cfr31_10_68.txt",
+  "title": "31 CFR §10.68 (Treasury Department Circular No. 230) (LII, current eCFR text)",
+  "url": "https://www.law.cornell.edu/cfr/text/31/10.68",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 371
+ },
+ {
+  "id": "R138",
+  "file": "cfr31_10_69.txt",
+  "title": "31 CFR §10.69 (Treasury Department Circular No. 230) (LII, current eCFR text)",
+  "url": "https://www.law.cornell.edu/cfr/text/31/10.69",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 281
+ },
+ {
+  "id": "R139",
+  "file": "cfr31_10_70.txt",
+  "title": "31 CFR §10.70 (Treasury Department Circular No. 230) (LII, current eCFR text)",
+  "url": "https://www.law.cornell.edu/cfr/text/31/10.70",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 273
+ },
+ {
+  "id": "R140",
+  "file": "cfr31_10_71.txt",
+  "title": "31 CFR §10.71 (Treasury Department Circular No. 230) (LII, current eCFR text)",
+  "url": "https://www.law.cornell.edu/cfr/text/31/10.71",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 528
+ },
+ {
+  "id": "R141",
+  "file": "cfr31_10_72.txt",
+  "title": "31 CFR §10.72 (Treasury Department Circular No. 230) (LII, current eCFR text)",
+  "url": "https://www.law.cornell.edu/cfr/text/31/10.72",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 1292
+ },
+ {
+  "id": "R142",
+  "file": "cfr31_10_73.txt",
+  "title": "31 CFR §10.73 (Treasury Department Circular No. 230) (LII, current eCFR text)",
+  "url": "https://www.law.cornell.edu/cfr/text/31/10.73",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 346
+ },
+ {
+  "id": "R143",
+  "file": "cfr31_10_74.txt",
+  "title": "31 CFR §10.74 (Treasury Department Circular No. 230) (LII, current eCFR text)",
+  "url": "https://www.law.cornell.edu/cfr/text/31/10.74",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 119
+ },
+ {
+  "id": "R144",
+  "file": "cfr31_10_75.txt",
+  "title": "31 CFR §10.75 (Treasury Department Circular No. 230) (LII, current eCFR text)",
+  "url": "https://www.law.cornell.edu/cfr/text/31/10.75",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 52
+ },
+ {
+  "id": "R145",
+  "file": "cfr31_10_76.txt",
+  "title": "31 CFR §10.76 (Treasury Department Circular No. 230) (LII, current eCFR text)",
+  "url": "https://www.law.cornell.edu/cfr/text/31/10.76",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 474
+ },
+ {
+  "id": "R146",
+  "file": "cfr31_10_77.txt",
+  "title": "31 CFR §10.77 (Treasury Department Circular No. 230) (LII, current eCFR text)",
+  "url": "https://www.law.cornell.edu/cfr/text/31/10.77",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 384
+ },
+ {
+  "id": "R147",
+  "file": "cfr31_10_78.txt",
+  "title": "31 CFR §10.78 (Treasury Department Circular No. 230) (LII, current eCFR text)",
+  "url": "https://www.law.cornell.edu/cfr/text/31/10.78",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 209
+ },
+ {
+  "id": "R148",
+  "file": "cfr31_10_79.txt",
+  "title": "31 CFR §10.79 (Treasury Department Circular No. 230) (LII, current eCFR text)",
+  "url": "https://www.law.cornell.edu/cfr/text/31/10.79",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 366
+ },
+ {
+  "id": "R149",
+  "file": "cfr31_10_80.txt",
+  "title": "31 CFR §10.80 (Treasury Department Circular No. 230) (LII, current eCFR text)",
+  "url": "https://www.law.cornell.edu/cfr/text/31/10.80",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 113
+ },
+ {
+  "id": "R150",
+  "file": "cfr31_10_81.txt",
+  "title": "31 CFR §10.81 (Treasury Department Circular No. 230) (LII, current eCFR text)",
+  "url": "https://www.law.cornell.edu/cfr/text/31/10.81",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 128
+ },
+ {
+  "id": "R151",
+  "file": "cfr31_10_82.txt",
+  "title": "31 CFR §10.82 (Treasury Department Circular No. 230) (LII, current eCFR text)",
+  "url": "https://www.law.cornell.edu/cfr/text/31/10.82",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 1182
+ },
+ {
+  "id": "R152",
+  "file": "cfr31_10_90.txt",
+  "title": "31 CFR §10.90 (Treasury Department Circular No. 230) (LII, current eCFR text)",
+  "url": "https://www.law.cornell.edu/cfr/text/31/10.90",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 370
+ },
+ {
+  "id": "R153",
+  "file": "cfr31_10_91.txt",
+  "title": "31 CFR §10.91 (Treasury Department Circular No. 230) (LII, current eCFR text)",
+  "url": "https://www.law.cornell.edu/cfr/text/31/10.91",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 106
+ },
+ {
+  "id": "R154",
+  "file": "cfr31_10_92.txt",
+  "title": "31 CFR §10.92 (Treasury Department Circular No. 230) (LII, current eCFR text)",
+  "url": "https://www.law.cornell.edu/cfr/text/31/10.92",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 32
+ },
+ {
+  "id": "R155",
+  "file": "cfr31_10_93.txt",
+  "title": "31 CFR §10.93 (Treasury Department Circular No. 230) (LII, current eCFR text)",
+  "url": "https://www.law.cornell.edu/cfr/text/31/10.93",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 46
+ },
+ {
+  "id": "R156",
+  "file": "pcir230.txt",
+  "title": "IRS Publication 230, Treasury Department Circular No. 230 (Rev. 6-2014), the IRS's printed edition of 31 CFR Part 10",
+  "url": "https://www.irs.gov/pub/irs-pdf/pcir230.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 29605
+ },
+ {
+  "id": "R157",
+  "file": "cfr26_1_6012_1.txt",
+  "title": "26 CFR 1.6012-1, Individuals required to make returns of income (incl. (a)(5) signing by an agent) (LII)",
+  "url": "https://www.law.cornell.edu/cfr/text/26/1.6012-1",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 4732
+ },
+ {
+  "id": "R158",
+  "file": "cfr26_1_6109_2.txt",
+  "title": "26 CFR 1.6109-2, Tax return preparers furnishing identifying numbers (PTIN) (LII)",
+  "url": "https://www.law.cornell.edu/cfr/text/26/1.6109-2",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 1802
+ },
+ {
+  "id": "R159",
+  "file": "cfr26_301_6011_7.txt",
+  "title": "26 CFR 301.6011-7, Specified tax return preparers required to file individual income tax returns electronically (LII)",
+  "url": "https://www.law.cornell.edu/cfr/text/26/301.6011-7",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 2187
+ },
+ {
+  "id": "R160",
+  "file": "cfr26_1_6107_1.txt",
+  "title": "26 CFR 1.6107-1, Tax return preparer must furnish copy of return to taxpayer and must retain a copy or record (LII)",
+  "url": "https://www.law.cornell.edu/cfr/text/26/1.6107-1",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 1023
+ },
+ {
+  "id": "R161",
+  "file": "cfr26_1_6060_1.txt",
+  "title": "26 CFR 1.6060-1, Reporting requirements for tax return preparers (LII)",
+  "url": "https://www.law.cornell.edu/cfr/text/26/1.6060-1",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 446
+ },
+ {
+  "id": "R162",
+  "file": "cfr26_1_6694_1.txt",
+  "title": "26 CFR 1.6694-1, Section 6694 penalties applicable to tax return preparers (LII)",
+  "url": "https://www.law.cornell.edu/cfr/text/26/1.6694-1",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 4523
+ },
+ {
+  "id": "R163",
+  "file": "cfr26_1_6694_2.txt",
+  "title": "26 CFR 1.6694-2, Penalty for understatement due to an unreasonable position (LII)",
+  "url": "https://www.law.cornell.edu/cfr/text/26/1.6694-2",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 3405
+ },
+ {
+  "id": "R164",
+  "file": "cfr26_1_6694_3.txt",
+  "title": "26 CFR 1.6694-3, Penalty for understatement due to willful, reckless, or intentional conduct (LII)",
+  "url": "https://www.law.cornell.edu/cfr/text/26/1.6694-3",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 1276
+ },
+ {
+  "id": "R165",
+  "file": "cfr26_1_6694_4.txt",
+  "title": "26 CFR 1.6694-4, Extension of period of collection when preparer pays 15 percent of a penalty (LII)",
+  "url": "https://www.law.cornell.edu/cfr/text/26/1.6694-4",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 857
+ },
+ {
+  "id": "R166",
+  "file": "cfr26_1_6695_1.txt",
+  "title": "26 CFR 1.6695-1, Other assessable penalties with respect to the preparation of tax returns for other persons (LII)",
+  "url": "https://www.law.cornell.edu/cfr/text/26/1.6695-1",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 2335
+ },
+ {
+  "id": "R167",
+  "file": "cfr26_1_6695_2.txt",
+  "title": "26 CFR 1.6695-2, Tax return preparer due diligence requirements for certain returns and claims (LII)",
+  "url": "https://www.law.cornell.edu/cfr/text/26/1.6695-2",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 3134
+ },
+ {
+  "id": "R168",
+  "file": "cfr26_301_7701_15.txt",
+  "title": "26 CFR 301.7701-15, Tax return preparer (LII)",
+  "url": "https://www.law.cornell.edu/cfr/text/26/301.7701-15",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 2638
+ },
+ {
+  "id": "R169",
+  "file": "cfr26_301_7216_1.txt",
+  "title": "26 CFR 301.7216-1, Penalty for disclosure or use of tax return information (LII)",
+  "url": "https://www.law.cornell.edu/cfr/text/26/301.7216-1",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 2157
+ },
+ {
+  "id": "R170",
+  "file": "cfr26_301_7216_2.txt",
+  "title": "26 CFR 301.7216-2, Permissible disclosures or uses without consent of the taxpayer (LII)",
+  "url": "https://www.law.cornell.edu/cfr/text/26/301.7216-2",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 7100
+ },
+ {
+  "id": "R171",
+  "file": "cfr26_301_7216_3.txt",
+  "title": "26 CFR 301.7216-3, Disclosure or use permitted only with the taxpayer's consent (LII)",
+  "url": "https://www.law.cornell.edu/cfr/text/26/301.7216-3",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 2235
+ },
+ {
+  "id": "R172",
+  "file": "cfr26_301_6103_c_1.txt",
+  "title": "26 CFR 301.6103(c)-1, Disclosure of returns and return information to designee of taxpayer (LII)",
+  "url": "https://www.law.cornell.edu/cfr/text/26/301.6103(c)-1",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 2333
+ },
+ {
+  "id": "R173",
+  "file": "cfr26_1_6662_3.txt",
+  "title": "26 CFR 1.6662-3, Negligence or disregard of rules or regulations (LII)",
+  "url": "https://www.law.cornell.edu/cfr/text/26/1.6662-3",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 1634
+ },
+ {
+  "id": "R174",
+  "file": "cfr26_1_6662_4.txt",
+  "title": "26 CFR 1.6662-4, Substantial understatement of income tax (LII)",
+  "url": "https://www.law.cornell.edu/cfr/text/26/1.6662-4",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 5984
+ },
+ {
+  "id": "R175",
+  "file": "cfr26_1_6664_4.txt",
+  "title": "26 CFR 1.6664-4, Reasonable cause and good faith exception to section 6662 penalties (LII)",
+  "url": "https://www.law.cornell.edu/cfr/text/26/1.6664-4",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 2964
+ },
+ {
+  "id": "R176",
+  "file": "cfr26_301_6159_1.txt",
+  "title": "26 CFR 301.6159-1, Agreements for payment of tax liabilities in installments (LII)",
+  "url": "https://www.law.cornell.edu/cfr/text/26/301.6159-1",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 2368
+ },
+ {
+  "id": "R177",
+  "file": "cfr26_301_7122_1.txt",
+  "title": "26 CFR 301.7122-1, Compromises (LII)",
+  "url": "https://www.law.cornell.edu/cfr/text/26/301.7122-1",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 3802
+ },
+ {
+  "id": "R178",
+  "file": "cfr26_301_6320_1.txt",
+  "title": "26 CFR 301.6320-1, Notice and opportunity for hearing upon filing of notice of Federal tax lien (LII)",
+  "url": "https://www.law.cornell.edu/cfr/text/26/301.6320-1",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 11354
+ },
+ {
+  "id": "R179",
+  "file": "cfr26_301_6330_1.txt",
+  "title": "26 CFR 301.6330-1, Notice and opportunity for hearing prior to levy (LII)",
+  "url": "https://www.law.cornell.edu/cfr/text/26/301.6330-1",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 11232
+ },
+ {
+  "id": "R180",
+  "file": "cfr26_301_6402_2.txt",
+  "title": "26 CFR 301.6402-2, Claims for credit or refund (LII)",
+  "url": "https://www.law.cornell.edu/cfr/text/26/301.6402-2",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 1784
+ },
+ {
+  "id": "R181",
+  "file": "cfr26_301_6404_2.txt",
+  "title": "26 CFR 301.6404-2, Abatement of interest (LII)",
+  "url": "https://www.law.cornell.edu/cfr/text/26/301.6404-2",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 2150
+ },
+ {
+  "id": "R182",
+  "file": "cfr26_301_6651_1.txt",
+  "title": "26 CFR 301.6651-1, Failure to file tax return or to pay tax (reasonable cause) (LII)",
+  "url": "https://www.law.cornell.edu/cfr/text/26/301.6651-1",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 3209
+ },
+ {
+  "id": "R183",
+  "file": "cfr26_1_6001_1.txt",
+  "title": "26 CFR 1.6001-1, Records (LII)",
+  "url": "https://www.law.cornell.edu/cfr/text/26/1.6001-1",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 499
+ },
+ {
+  "id": "R184",
+  "file": "cfr26_601_501.txt",
+  "title": "26 CFR 601.501, Scope of rules; definitions (Conference and Practice Requirements) (LII)",
+  "url": "https://www.law.cornell.edu/cfr/text/26/601.501",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 1159
+ },
+ {
+  "id": "R185",
+  "file": "cfr26_601_502.txt",
+  "title": "26 CFR 601.502, Recognized representative (LII)",
+  "url": "https://www.law.cornell.edu/cfr/text/26/601.502",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 569
+ },
+ {
+  "id": "R186",
+  "file": "cfr26_601_503.txt",
+  "title": "26 CFR 601.503, Requirements of power of attorney, signatures, fiduciaries and Commissioner's authority to substitute other requirements (LII)",
+  "url": "https://www.law.cornell.edu/cfr/text/26/601.503",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 1967
+ },
+ {
+  "id": "R187",
+  "file": "cfr26_601_504.txt",
+  "title": "26 CFR 601.504, Requirements for filing power of attorney (LII)",
+  "url": "https://www.law.cornell.edu/cfr/text/26/601.504",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 892
+ },
+ {
+  "id": "R188",
+  "file": "cfr26_601_505.txt",
+  "title": "26 CFR 601.505, Revocation, change in representation and substitution or delegation of representative (LII)",
+  "url": "https://www.law.cornell.edu/cfr/text/26/601.505",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 639
+ },
+ {
+  "id": "R189",
+  "file": "cfr26_601_506.txt",
+  "title": "26 CFR 601.506, Notices to be given to recognized representative; direct contact rule; tax information authorizations (LII)",
+  "url": "https://www.law.cornell.edu/cfr/text/26/601.506",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 1434
+ },
+ {
+  "id": "R190",
+  "file": "cfr26_601_507.txt",
+  "title": "26 CFR 601.507, Evidence required to substantiate facts alleged by a recognized representative (LII)",
+  "url": "https://www.law.cornell.edu/cfr/text/26/601.507",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 105
+ },
+ {
+  "id": "R191",
+  "file": "cfr26_601_508.txt",
+  "title": "26 CFR 601.508, Dispute between recognized representatives of a taxpayer (LII)",
+  "url": "https://www.law.cornell.edu/cfr/text/26/601.508",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 115
+ },
+ {
+  "id": "R192",
+  "file": "cfr26_601_509.txt",
+  "title": "26 CFR 601.509, Power of attorney not required in cases docketed in the Tax Court (LII)",
+  "url": "https://www.law.cornell.edu/cfr/text/26/601.509",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 155
+ },
+ {
+  "id": "R193",
+  "file": "cfr16_314_4.txt",
+  "title": "16 CFR 314.4, Elements (FTC Safeguards Rule information security program) (LII)",
+  "url": "https://www.law.cornell.edu/cfr/text/16/314.4",
+  "licence": "US Code text via Cornell LII (public domain text; LII formatting); paraphrase only",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 1743
+ },
+ {
+  "id": "R194",
+  "file": "rp_2014_42.txt",
+  "title": "Rev. Proc. 2014-42, Annual Filing Season Program (record of completion; limited practice rights)",
+  "url": "https://www.irs.gov/pub/irs-drop/rp-14-42.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 3088
+ },
+ {
+  "id": "R195",
+  "file": "rp_2012_18.txt",
+  "title": "Rev. Proc. 2012-18, Ex parte communications between Appeals and other IRS functions",
+  "url": "https://www.irs.gov/pub/irs-drop/rp-12-18.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 8749
+ },
+ {
+  "id": "R196",
+  "file": "irs_become_ea.txt",
+  "title": "IRS, Become an enrolled agent",
+  "url": "https://www.irs.gov/tax-professionals/enrolled-agents/become-an-enrolled-agent",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 228
+ },
+ {
+  "id": "R197",
+  "file": "irs_ea_faq.txt",
+  "title": "IRS, Enrolled agents: Frequently asked questions",
+  "url": "https://www.irs.gov/tax-professionals/enrolled-agents/enrolled-agents-frequently-asked-questions",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 4103
+ },
+ {
+  "id": "R198",
+  "file": "irs_ptin_req.txt",
+  "title": "IRS, PTIN requirements for tax return preparers",
+  "url": "https://www.irs.gov/tax-professionals/ptin-requirements-for-tax-return-preparers",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 375
+ },
+ {
+  "id": "R199",
+  "file": "irs_afsp.txt",
+  "title": "IRS, Annual Filing Season Program",
+  "url": "https://www.irs.gov/tax-professionals/annual-filing-season-program",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 565
+ },
+ {
+  "id": "R200",
+  "file": "irs_efile_provider.txt",
+  "title": "IRS, Become an authorized e-file provider",
+  "url": "https://www.irs.gov/e-file-providers/become-an-authorized-e-file-provider",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 643
+ },
+ {
+  "id": "R201",
+  "file": "irs_eservices.txt",
+  "title": "IRS, e-Services: online tools for tax professionals",
+  "url": "https://www.irs.gov/tax-professionals/e-services-online-tools-for-tax-professionals",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 302
+ },
+ {
+  "id": "R202",
+  "file": "irs_cfs.txt",
+  "title": "IRS, Collection Financial Standards",
+  "url": "https://www.irs.gov/businesses/small-businesses-self-employed/collection-financial-standards",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 1359
+ },
+ {
+  "id": "R203",
+  "file": "irs_cfs_national.txt",
+  "title": "IRS, Collection Financial Standards: National Standards (food, clothing and other items)",
+  "url": "https://www.irs.gov/businesses/small-businesses-self-employed/national-standards-food-clothing-and-other-items",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 502
+ },
+ {
+  "id": "R204",
+  "file": "irs_cfs_health.txt",
+  "title": "IRS, Collection Financial Standards: out-of-pocket health care",
+  "url": "https://www.irs.gov/businesses/small-businesses-self-employed/national-standards-out-of-pocket-health-care",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 251
+ },
+ {
+  "id": "R205",
+  "file": "irs_cfs_housing.txt",
+  "title": "IRS, Collection Financial Standards: Local Standards (housing and utilities)",
+  "url": "https://www.irs.gov/businesses/small-businesses-self-employed/local-standards-housing-and-utilities",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 189
+ },
+ {
+  "id": "R206",
+  "file": "irs_cfs_transport.txt",
+  "title": "IRS, Collection Financial Standards: Local Standards (transportation)",
+  "url": "https://www.irs.gov/businesses/small-businesses-self-employed/local-standards-transportation",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 1149
+ },
+ {
+  "id": "R207",
+  "file": "irs_passport.txt",
+  "title": "IRS, Revocation or denial of passport in cases of certain unpaid taxes",
+  "url": "https://www.irs.gov/businesses/small-businesses-self-employed/revocation-or-denial-of-passport-in-cases-of-certain-unpaid-taxes",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 1473
+ },
+ {
+  "id": "R208",
+  "file": "irs_interest_rates.txt",
+  "title": "IRS, Quarterly interest rates",
+  "url": "https://www.irs.gov/payments/quarterly-interest-rates",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 1440
+ },
+ {
+  "id": "R209",
+  "file": "irs_fta.txt",
+  "title": "IRS, Administrative penalty relief (first-time abate)",
+  "url": "https://www.irs.gov/payments/penalty-relief-due-to-first-time-abate-or-other-administrative-waiver",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 1153
+ },
+ {
+  "id": "R210",
+  "file": "irs_reasonable_cause.txt",
+  "title": "IRS, Penalty relief for reasonable cause",
+  "url": "https://www.irs.gov/payments/penalty-relief-due-to-reasonable-cause",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 1101
+ },
+ {
+  "id": "R211",
+  "file": "irs_payment_plans.txt",
+  "title": "IRS, Payment plans; installment agreements",
+  "url": "https://www.irs.gov/payments/payment-plans-installment-agreements",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 2357
+ },
+ {
+  "id": "R212",
+  "file": "irs_oic.txt",
+  "title": "IRS, Offer in compromise",
+  "url": "https://www.irs.gov/payments/offer-in-compromise",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 554
+ },
+ {
+  "id": "R213",
+  "file": "irs_ip_pin.txt",
+  "title": "IRS, Get an identity protection PIN (IP PIN)",
+  "url": "https://www.irs.gov/identity-theft-fraud-scams/get-an-identity-protection-pin",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 991
+ },
+ {
+  "id": "R214",
+  "file": "irs_tbor.txt",
+  "title": "IRS, Taxpayer Bill of Rights",
+  "url": "https://www.irs.gov/taxpayer-bill-of-rights",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 785
+ },
+ {
+  "id": "R215",
+  "file": "irs_foia.txt",
+  "title": "IRS, IRS Freedom of Information",
+  "url": "https://www.irs.gov/privacy-disclosure/irs-freedom-of-information",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 308
+ },
+ {
+  "id": "R216",
+  "file": "irm_1_2_1.txt",
+  "title": "IRM 1.2.1, Servicewide policy statements (title as listed; section heading read in the cached text)",
+  "url": "https://www.irs.gov/irm/part1/irm_01-002-001",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 39705
+ },
+ {
+  "id": "R217",
+  "file": "irm_3_42_10.txt",
+  "title": "IRM 3.42.10, Authorized IRS e-file providers (title as listed; section heading read in the cached text)",
+  "url": "https://www.irs.gov/irm/part3/irm_03-042-010r",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 43478
+ },
+ {
+  "id": "R218",
+  "file": "irm_4_10_4.txt",
+  "title": "IRM 4.10.4, Examination of income (title as listed; section heading read in the cached text)",
+  "url": "https://www.irs.gov/irm/part4/irm_04-010-004",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 34588
+ },
+ {
+  "id": "R219",
+  "file": "irm_4_10_7.txt",
+  "title": "IRM 4.10.7, Issue resolution (incl. weight of legal authorities) (title as listed; section heading read in the cached text)",
+  "url": "https://www.irs.gov/irm/part4/irm_04-010-007",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 21550
+ },
+ {
+  "id": "R220",
+  "file": "irm_4_10_8.txt",
+  "title": "IRM 4.10.8, Report writing (revenue agent reports, 30-day letters) (title as listed; section heading read in the cached text)",
+  "url": "https://www.irs.gov/irm/part4/irm_04-010-008r",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 37520
+ },
+ {
+  "id": "R221",
+  "file": "irm_4_13_1.txt",
+  "title": "IRM 4.13.1, Audit reconsideration (title as listed; section heading read in the cached text)",
+  "url": "https://www.irs.gov/irm/part4/irm_04-013-001r",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 22256
+ },
+ {
+  "id": "R222",
+  "file": "irm_5_1_12.txt",
+  "title": "IRM 5.1.12, Cooperating with outside parties (collection) (title as listed; section heading read in the cached text)",
+  "url": "https://www.irs.gov/irm/part5/irm_05-001-012r",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 29623
+ },
+ {
+  "id": "R223",
+  "file": "irm_5_1_19.txt",
+  "title": "IRM 5.1.19, Collection statute expiration (title as listed; section heading read in the cached text)",
+  "url": "https://www.irs.gov/irm/part5/irm_05-001-019",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 11150
+ },
+ {
+  "id": "R224",
+  "file": "irm_5_6_1.txt",
+  "title": "IRM 5.6.1, Collateral agreements and security type collateral (title as listed; section heading read in the cached text)",
+  "url": "https://www.irs.gov/irm/part5/irm_05-006-001",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 10984
+ },
+ {
+  "id": "R225",
+  "file": "irm_5_7_3.txt",
+  "title": "IRM 5.7.3, Establishing responsibility and willfulness for the trust fund recovery penalty (title as listed; section heading read in the cached text)",
+  "url": "https://www.irs.gov/irm/part5/irm_05-007-003r",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 10019
+ },
+ {
+  "id": "R226",
+  "file": "irm_5_7_4.txt",
+  "title": "IRM 5.7.4, Investigation and recommendation of the trust fund recovery penalty (title as listed; section heading read in the cached text)",
+  "url": "https://www.irs.gov/irm/part5/irm_05-007-004r",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 14280
+ },
+ {
+  "id": "R227",
+  "file": "irm_5_8_1.txt",
+  "title": "IRM 5.8.1, Offer in compromise: overview (title as listed; section heading read in the cached text)",
+  "url": "https://www.irs.gov/irm/part5/irm_05-008-001",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 17377
+ },
+ {
+  "id": "R228",
+  "file": "irm_5_8_4.txt",
+  "title": "IRM 5.8.4, Offer in compromise: investigation (title as listed; section heading read in the cached text)",
+  "url": "https://www.irs.gov/irm/part5/irm_05-008-004",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 41228
+ },
+ {
+  "id": "R229",
+  "file": "irm_5_9_1.txt",
+  "title": "IRM 5.9.1, Bankruptcy and other insolvencies: overview (title as listed; section heading read in the cached text)",
+  "url": "https://www.irs.gov/irm/part5/irm_05-009-001r",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 13086
+ },
+ {
+  "id": "R230",
+  "file": "irm_5_11_1.txt",
+  "title": "IRM 5.11.1, Notice of levy and seizure: preliminary actions (title as listed; section heading read in the cached text)",
+  "url": "https://www.irs.gov/irm/part5/irm_05-011-001",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 24988
+ },
+ {
+  "id": "R231",
+  "file": "irm_5_12_1.txt",
+  "title": "IRM 5.12.1, Federal tax liens: filing notices of lien (title as listed; section heading read in the cached text)",
+  "url": "https://www.irs.gov/irm/part5/irm_05-012-001",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 9896
+ },
+ {
+  "id": "R232",
+  "file": "irm_5_14_1.txt",
+  "title": "IRM 5.14.1, Installment agreements: securing (title as listed; section heading read in the cached text)",
+  "url": "https://www.irs.gov/irm/part5/irm_05-014-001r",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 18784
+ },
+ {
+  "id": "R233",
+  "file": "irm_5_15_1.txt",
+  "title": "IRM 5.15.1, Financial analysis handbook (title as listed; section heading read in the cached text)",
+  "url": "https://www.irs.gov/irm/part5/irm_05-015-001",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 29436
+ },
+ {
+  "id": "R234",
+  "file": "irm_5_16_1.txt",
+  "title": "IRM 5.16.1, Currently not collectible (title as listed; section heading read in the cached text)",
+  "url": "https://www.irs.gov/irm/part5/irm_05-016-001r",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 24701
+ },
+ {
+  "id": "R235",
+  "file": "irm_5_19_1.txt",
+  "title": "IRM 5.19.1, Balance due (title as listed; section heading read in the cached text)",
+  "url": "https://www.irs.gov/irm/part5/irm_05-019-001r",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 127844
+ },
+ {
+  "id": "R236",
+  "file": "irm_8_6_1.txt",
+  "title": "IRM 8.6.1, Appeals: conference and issue resolution (title as listed; section heading read in the cached text)",
+  "url": "https://www.irs.gov/irm/part8/irm_08-006-001r",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 17352
+ },
+ {
+  "id": "R237",
+  "file": "irm_8_7_1.txt",
+  "title": "IRM 8.7.1, Appeals: technical and procedural guidelines (title as listed; section heading read in the cached text)",
+  "url": "https://www.irs.gov/irm/part8/irm_08-007-001",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 13134
+ },
+ {
+  "id": "R238",
+  "file": "irm_8_22_4.txt",
+  "title": "IRM 8.22.4, Collection due process appeal program (title as listed; section heading read in the cached text)",
+  "url": "https://www.irs.gov/irm/part8/irm_08-022-004",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 6759
+ },
+ {
+  "id": "R239",
+  "file": "irm_8_24_1.txt",
+  "title": "IRM 8.24.1, Collection Appeals Program (title as listed; section heading read in the cached text)",
+  "url": "https://www.irs.gov/irm/part8/irm_08-024-001",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 10145
+ },
+ {
+  "id": "R240",
+  "file": "irm_13_1_7.txt",
+  "title": "IRM 13.1.7, Taxpayer Advocate Service case criteria (title as listed; section heading read in the cached text)",
+  "url": "https://www.irs.gov/irm/part13/irm_13-001-007",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 7008
+ },
+ {
+  "id": "R241",
+  "file": "irm_20_1_1.txt",
+  "title": "IRM 20.1.1, Penalty relief: introduction (incl. first-time abate, reasonable cause) (title as listed; section heading read in the cached text)",
+  "url": "https://www.irs.gov/irm/part20/irm_20-001-001r",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 44506
+ },
+ {
+  "id": "R242",
+  "file": "irm_20_2_7.txt",
+  "title": "IRM 20.2.7, Interest: abatement and suspension of underpayment interest (title as listed; section heading read in the cached text)",
+  "url": "https://www.irs.gov/irm/part20/irm_20-002-007r",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 18481
+ },
+ {
+  "id": "R243",
+  "file": "irm_21_3_7.txt",
+  "title": "IRM 21.3.7, Processing third-party authorizations onto the CAF (title as listed; section heading read in the cached text)",
+  "url": "https://www.irs.gov/irm/part21/irm_21-003-007r",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 31806
+ },
+ {
+  "id": "R244",
+  "file": "irm_21_5_3.txt",
+  "title": "IRM 21.5.3, General claims procedures (title as listed; section heading read in the cached text)",
+  "url": "https://www.irs.gov/irm/part21/irm_21-005-003r",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 55154
+ },
+ {
+  "id": "R245",
+  "file": "irm_25_6_1.txt",
+  "title": "IRM 25.6.1, Statute of limitations processes and procedures (title as listed; section heading read in the cached text)",
+  "url": "https://www.irs.gov/irm/part25/irm_25-006-001r",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 123575
+ },
+ {
+  "id": "R246",
+  "file": "irm_25_23_1.txt",
+  "title": "IRM 25.23.1, Identity protection and victim assistance: overview (title as listed; section heading read in the cached text)",
+  "url": "https://www.irs.gov/irm/part25/irm_25-023-001",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 7065
+ },
+ {
+  "id": "R247",
+  "file": "irm_25_25_1.txt",
+  "title": "IRM 25.25.1, Return integrity verification program (title as listed; section heading read in the cached text)",
+  "url": "https://www.irs.gov/irm/part25/irm_25-025-001r",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 161078
+ },
+ {
+  "id": "R248",
+  "file": "p1.txt",
+  "title": "IRS Pub 1, Your Rights as a Taxpayer - edition read from the cached text",
+  "url": "https://www.irs.gov/pub/irs-pdf/p1.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 1881
+ },
+ {
+  "id": "R249",
+  "file": "p5.txt",
+  "title": "IRS Pub 5, Your Appeal Rights and How To Prepare a Protest If You Disagree - edition read from the cached text",
+  "url": "https://www.irs.gov/pub/irs-pdf/p5.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 4465
+ },
+ {
+  "id": "R250",
+  "file": "p216.txt",
+  "title": "IRS Pub 216, Conference and Practice Requirements - edition read from the cached text",
+  "url": "https://www.irs.gov/pub/irs-pdf/p216.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 7708
+ },
+ {
+  "id": "R251",
+  "file": "p556.txt",
+  "title": "IRS Pub 556, Examination of Returns, Appeal Rights, and Claims for Refund - edition read from the cached text",
+  "url": "https://www.irs.gov/pub/irs-pdf/p556.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 15806
+ },
+ {
+  "id": "R252",
+  "file": "p594.txt",
+  "title": "IRS Pub 594, The IRS Collection Process - edition read from the cached text",
+  "url": "https://www.irs.gov/pub/irs-pdf/p594.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 9261
+ },
+ {
+  "id": "R253",
+  "file": "p783.txt",
+  "title": "IRS Pub 783, Instructions on How to Apply for Certificate of Discharge of Property From Federal Tax Lien - edition read from the cached text",
+  "url": "https://www.irs.gov/pub/irs-pdf/p783.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 3605
+ },
+ {
+  "id": "R254",
+  "file": "p908.txt",
+  "title": "IRS Pub 908, Bankruptcy Tax Guide - edition read from the cached text",
+  "url": "https://www.irs.gov/pub/irs-pdf/p908.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 22431
+ },
+ {
+  "id": "R255",
+  "file": "p947.txt",
+  "title": "IRS Pub 947, Practice Before the IRS and Power of Attorney - edition read from the cached text",
+  "url": "https://www.irs.gov/pub/irs-pdf/p947.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 12715
+ },
+ {
+  "id": "R256",
+  "file": "p971.txt",
+  "title": "IRS Pub 971, Innocent Spouse Relief - edition read from the cached text",
+  "url": "https://www.irs.gov/pub/irs-pdf/p971.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 16069
+ },
+ {
+  "id": "R257",
+  "file": "p1035.txt",
+  "title": "IRS Pub 1035, Extending the Tax Assessment Period - edition read from the cached text",
+  "url": "https://www.irs.gov/pub/irs-pdf/p1035.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 2707
+ },
+ {
+  "id": "R258",
+  "file": "p1345.txt",
+  "title": "IRS Pub 1345, Handbook for Authorized IRS e-file Providers of Individual Income Tax Returns - edition read from the cached text",
+  "url": "https://www.irs.gov/pub/irs-pdf/p1345.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 22398
+ },
+ {
+  "id": "R259",
+  "file": "p1546.txt",
+  "title": "IRS Pub 1546, The Taxpayer Advocate Service - edition read from the cached text",
+  "url": "https://www.irs.gov/pub/irs-pdf/p1546.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 2104
+ },
+ {
+  "id": "R260",
+  "file": "p1660.txt",
+  "title": "IRS Pub 1660, Collection Appeal Rights - edition read from the cached text",
+  "url": "https://www.irs.gov/pub/irs-pdf/p1660.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 4083
+ },
+ {
+  "id": "R261",
+  "file": "p3112.txt",
+  "title": "IRS Pub 3112, IRS e-file Application and Participation - edition read from the cached text",
+  "url": "https://www.irs.gov/pub/irs-pdf/p3112.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 11116
+ },
+ {
+  "id": "R262",
+  "file": "p3498.txt",
+  "title": "IRS Pub 3498, The Examination Process - edition read from the cached text",
+  "url": "https://www.irs.gov/pub/irs-pdf/p3498.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 5697
+ },
+ {
+  "id": "R263",
+  "file": "p3498a.txt",
+  "title": "IRS Pub 3498-A, The Examination Process (Examinations by Mail) - edition read from the cached text",
+  "url": "https://www.irs.gov/pub/irs-pdf/p3498a.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 5144
+ },
+ {
+  "id": "R264",
+  "file": "p4557.txt",
+  "title": "IRS Pub 4557, Safeguarding Taxpayer Data - edition read from the cached text",
+  "url": "https://www.irs.gov/pub/irs-pdf/p4557.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 6364
+ },
+ {
+  "id": "R265",
+  "file": "p5027.txt",
+  "title": "IRS Pub 5027, Identity Theft Information for Taxpayers - edition read from the cached text",
+  "url": "https://www.irs.gov/pub/irs-pdf/p5027.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 684
+ },
+ {
+  "id": "R266",
+  "file": "p5708.txt",
+  "title": "IRS Pub 5708, Creating a Written Information Security Plan for your Tax & Accounting Practice - edition read from the cached text",
+  "url": "https://www.irs.gov/pub/irs-pdf/p5708.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 10081
+ },
+ {
+  "id": "R267",
+  "file": "f2848.txt",
+  "title": "IRS Form 2848, Power of Attorney and Declaration of Representative - revision read from the cached text",
+  "url": "https://www.irs.gov/pub/irs-pdf/f2848.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 1246
+ },
+ {
+  "id": "R268",
+  "file": "i2848.txt",
+  "title": "IRS Instructions for Form 2848 - revision read from the cached text",
+  "url": "https://www.irs.gov/pub/irs-pdf/i2848.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 8315
+ },
+ {
+  "id": "R269",
+  "file": "f8821.txt",
+  "title": "IRS Form 8821, Tax Information Authorization - revision read from the cached text",
+  "url": "https://www.irs.gov/pub/irs-pdf/f8821.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 499
+ },
+ {
+  "id": "R270",
+  "file": "i8821.txt",
+  "title": "IRS Instructions for Form 8821 - revision read from the cached text",
+  "url": "https://www.irs.gov/pub/irs-pdf/i8821.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 4298
+ },
+ {
+  "id": "R271",
+  "file": "f56.txt",
+  "title": "IRS Form 56, Notice Concerning Fiduciary Relationship - revision read from the cached text",
+  "url": "https://www.irs.gov/pub/irs-pdf/f56.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 722
+ },
+ {
+  "id": "R272",
+  "file": "f656b.txt",
+  "title": "IRS Form 656-B, Offer in Compromise Booklet (Forms 656 and 433-A (OIC)) - revision read from the cached text",
+  "url": "https://www.irs.gov/pub/irs-pdf/f656b.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 17359
+ },
+ {
+  "id": "R273",
+  "file": "f433a.txt",
+  "title": "IRS Form 433-A, Collection Information Statement for Wage Earners and Self-Employed Individuals - revision read from the cached text",
+  "url": "https://www.irs.gov/pub/irs-pdf/f433a.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 3740
+ },
+ {
+  "id": "R274",
+  "file": "f433f.txt",
+  "title": "IRS Form 433-F, Collection Information Statement - revision read from the cached text",
+  "url": "https://www.irs.gov/pub/irs-pdf/f433f.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 2274
+ },
+ {
+  "id": "R275",
+  "file": "f9465.txt",
+  "title": "IRS Form 9465, Installment Agreement Request - revision read from the cached text",
+  "url": "https://www.irs.gov/pub/irs-pdf/f9465.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 905
+ },
+ {
+  "id": "R276",
+  "file": "i9465.txt",
+  "title": "IRS Instructions for Form 9465 - revision read from the cached text",
+  "url": "https://www.irs.gov/pub/irs-pdf/i9465.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 4871
+ },
+ {
+  "id": "R277",
+  "file": "f1127.txt",
+  "title": "IRS Form 1127, Application for Extension of Time for Payment of Tax Due to Undue Hardship - revision read from the cached text",
+  "url": "https://www.irs.gov/pub/irs-pdf/f1127.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 2286
+ },
+ {
+  "id": "R278",
+  "file": "f12153.txt",
+  "title": "IRS Form 12153, Request for a Collection Due Process or Equivalent Hearing - revision read from the cached text",
+  "url": "https://www.irs.gov/pub/irs-pdf/f12153.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 2030
+ },
+ {
+  "id": "R279",
+  "file": "f9423.txt",
+  "title": "IRS Form 9423, Collection Appeal Request - revision read from the cached text",
+  "url": "https://www.irs.gov/pub/irs-pdf/f9423.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 1151
+ },
+ {
+  "id": "R280",
+  "file": "f12203.txt",
+  "title": "IRS Form 12203, Request for Appeals Review - revision read from the cached text",
+  "url": "https://www.irs.gov/pub/irs-pdf/f12203.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 854
+ },
+ {
+  "id": "R281",
+  "file": "f843.txt",
+  "title": "IRS Form 843, Claim for Refund and Request for Abatement - revision read from the cached text",
+  "url": "https://www.irs.gov/pub/irs-pdf/f843.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 1095
+ },
+ {
+  "id": "R282",
+  "file": "i843.txt",
+  "title": "IRS Instructions for Form 843 - revision read from the cached text",
+  "url": "https://www.irs.gov/pub/irs-pdf/i843.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 6081
+ },
+ {
+  "id": "R283",
+  "file": "f1040x.txt",
+  "title": "IRS Form 1040-X, Amended U.S. Individual Income Tax Return - revision read from the cached text",
+  "url": "https://www.irs.gov/pub/irs-pdf/f1040x.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 1566
+ },
+ {
+  "id": "R284",
+  "file": "i1040x.txt",
+  "title": "IRS Instructions for Form 1040-X - revision read from the cached text",
+  "url": "https://www.irs.gov/pub/irs-pdf/i1040x.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 13960
+ },
+ {
+  "id": "R285",
+  "file": "f1310.txt",
+  "title": "IRS Form 1310, Statement of Person Claiming Refund Due a Deceased Taxpayer - revision read from the cached text",
+  "url": "https://www.irs.gov/pub/irs-pdf/f1310.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 1915
+ },
+ {
+  "id": "R286",
+  "file": "f872.txt",
+  "title": "IRS Form 872, Consent to Extend the Time to Assess Tax - revision read from the cached text",
+  "url": "https://www.irs.gov/pub/irs-pdf/f872.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "GAP: HTTP 404",
+  "words": 0
+ },
+ {
+  "id": "R287",
+  "file": "f911.txt",
+  "title": "IRS Form 911, Request for Taxpayer Advocate Service Assistance - revision read from the cached text",
+  "url": "https://www.irs.gov/pub/irs-pdf/f911.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 2077
+ },
+ {
+  "id": "R288",
+  "file": "f14039.txt",
+  "title": "IRS Form 14039, Identity Theft Affidavit - revision read from the cached text",
+  "url": "https://www.irs.gov/pub/irs-pdf/f14039.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 1763
+ },
+ {
+  "id": "R289",
+  "file": "f8857.txt",
+  "title": "IRS Form 8857, Request for Innocent Spouse Relief - revision read from the cached text",
+  "url": "https://www.irs.gov/pub/irs-pdf/f8857.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 3846
+ },
+ {
+  "id": "R290",
+  "file": "i8857.txt",
+  "title": "IRS Instructions for Form 8857 - revision read from the cached text",
+  "url": "https://www.irs.gov/pub/irs-pdf/i8857.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 5878
+ },
+ {
+  "id": "R291",
+  "file": "f8275.txt",
+  "title": "IRS Form 8275, Disclosure Statement - revision read from the cached text",
+  "url": "https://www.irs.gov/pub/irs-pdf/f8275.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 277
+ },
+ {
+  "id": "R292",
+  "file": "i8275.txt",
+  "title": "IRS Instructions for Form 8275 - revision read from the cached text",
+  "url": "https://www.irs.gov/pub/irs-pdf/i8275.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 3077
+ },
+ {
+  "id": "R293",
+  "file": "f8948.txt",
+  "title": "IRS Form 8948, Preparer Explanation for Not Filing Electronically - revision read from the cached text",
+  "url": "https://www.irs.gov/pub/irs-pdf/f8948.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 1893
+ },
+ {
+  "id": "R294",
+  "file": "f8879.txt",
+  "title": "IRS Form 8879, IRS e-file Signature Authorization - revision read from the cached text",
+  "url": "https://www.irs.gov/pub/irs-pdf/f8879.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 1857
+ },
+ {
+  "id": "R295",
+  "file": "f8453.txt",
+  "title": "IRS Form 8453, U.S. Individual Income Tax Transmittal for an IRS e-file Return - revision read from the cached text",
+  "url": "https://www.irs.gov/pub/irs-pdf/f8453.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 1002
+ },
+ {
+  "id": "R296",
+  "file": "f8867.txt",
+  "title": "IRS Form 8867, Paid Preparer's Due Diligence Checklist - revision read from the cached text",
+  "url": "https://www.irs.gov/pub/irs-pdf/f8867.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 1655
+ },
+ {
+  "id": "R297",
+  "file": "i8867.txt",
+  "title": "IRS Instructions for Form 8867 - revision read from the cached text",
+  "url": "https://www.irs.gov/pub/irs-pdf/i8867.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 4887
+ },
+ {
+  "id": "R298",
+  "file": "f23.txt",
+  "title": "IRS Form 23, Application for Enrollment to Practice Before the Internal Revenue Service - revision read from the cached text",
+  "url": "https://www.irs.gov/pub/irs-pdf/f23.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 1242
+ },
+ {
+  "id": "R299",
+  "file": "f8554.txt",
+  "title": "IRS Form 8554, Application for Renewal of Enrollment to Practice Before the Internal Revenue Service - revision read from the cached text",
+  "url": "https://www.irs.gov/pub/irs-pdf/f8554.pdf",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 1514
+ },
+ {
+  "id": "R300",
+  "file": "irs_keep_records.txt",
+  "title": "IRS, How long should I keep records?",
+  "url": "https://www.irs.gov/businesses/small-businesses-self-employed/how-long-should-i-keep-records",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-25",
+  "status": "cached",
+  "words": 552
+ },
+ {
+  "id": "R301",
+  "file": "irs_cp2000.txt",
+  "title": "IRS, Understanding your CP2000 series notice",
+  "url": "https://www.irs.gov/individuals/understanding-your-cp2000-series-notice",
+  "licence": "US government work (public domain); paraphrase only, never copied",
+  "fetched": "2026-11-26",
+  "status": "cached",
+  "words": 887
+ }
+]

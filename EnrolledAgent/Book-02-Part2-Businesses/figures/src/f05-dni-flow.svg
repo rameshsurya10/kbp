@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Figure F5: fiduciary accounting income beside distributable net income (DNI), the three jobs DNI does, and how it sets the trust's distribution deduction and what each beneficiary reports on Schedule K-1 (Form 1041), with a worked example. Original illustration by the author (EA2-2026, figures/build_svgs.py). -->
+<!-- FAI: usc26_643 (b). DNI adjustments: usc26_643 (a)(1)-(5). Simple-trust deduction: usc26_651 (b). Complex trust or estate: usc26_661 (a), (c). Beneficiary inclusion and character: usc26_652 (b); usc26_662 (a)-(c). No dollar figures from tax law (the exemption deduction amount is not printed); the example is Chapter 12's simple trust. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 468 290" width="468pt" height="290pt" font-family="'Liberation Sans', Arial, Helvetica, sans-serif">
+<title>Figure F5: fiduciary accounting income beside distributable net income (DNI), the three jobs DNI does, and how it sets the trust's distribution deduction and what each beneficiary reports on Schedule K-1 (Form 1041), with a worked example.</title>
+<defs><pattern id="hatch" patternUnits="userSpaceOnUse" width="5" height="5"><rect width="5" height="5" fill="#ffffff"/><path d="M0,5 L5,0 M-1,1 L1,-1 M4,6 L6,4" stroke="#4d4d4d" stroke-width="0.9"/></pattern><pattern id="hatchlight" patternUnits="userSpaceOnUse" width="6" height="6"><rect width="6" height="6" fill="#ffffff"/><path d="M0,0 L6,6 M-1,5 L1,7 M5,-1 L7,1" stroke="#8c8c8c" stroke-width="0.7"/></pattern><pattern id="cross" patternUnits="userSpaceOnUse" width="5" height="5"><rect width="5" height="5" fill="#ffffff"/><path d="M0,0 L5,5 M5,0 L0,5" stroke="#4d4d4d" stroke-width="0.7"/></pattern><pattern id="hlines" patternUnits="userSpaceOnUse" width="8" height="4"><rect width="8" height="4" fill="#ffffff"/><path d="M0,2 L8,2" stroke="#8c8c8c" stroke-width="0.8"/></pattern><pattern id="dots" patternUnits="userSpaceOnUse" width="6" height="6"><rect width="6" height="6" fill="#ffffff"/><circle cx="1.5" cy="1.5" r="0.8" fill="#8c8c8c"/><circle cx="4.5" cy="4.5" r="0.8" fill="#8c8c8c"/></pattern></defs>
+<rect x="0" y="0" width="468" height="290" fill="#ffffff"/>
+<rect x="14" y="8" width="212" height="58.88" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.8"/>
+<text x="19" y="21.02" font-size="9" text-anchor="start" fill="#1a1a1a" font-weight="bold">Fiduciary accounting income</text>
+<text x="19" y="31.1" font-size="7.5" text-anchor="start" fill="#1a1a1a">Income as the trust instrument and state law define it. It</text>
+<text x="19" y="40.47" font-size="7.5" text-anchor="start" fill="#1a1a1a">decides what the income beneficiary is entitled to. Interest,</text>
+<text x="19" y="49.85" font-size="7.5" text-anchor="start" fill="#1a1a1a">dividends and net rents usually belong to income; gains on</text>
+<text x="19" y="59.22" font-size="7.5" text-anchor="start" fill="#1a1a1a">selling trust assets usually go to principal.</text>
+<rect x="242" y="8" width="212" height="58.88" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.6"/>
+<text x="247" y="21.02" font-size="9" text-anchor="start" fill="#1a1a1a" font-weight="bold">Distributable net income (DNI)</text>
+<text x="247" y="31.1" font-size="7.5" text-anchor="start" fill="#1a1a1a">A tax measure. Start with the trust's taxable income; add</text>
+<text x="247" y="40.47" font-size="7.5" text-anchor="start" fill="#1a1a1a">back the distribution deduction and the exemption deduction;</text>
+<text x="247" y="49.85" font-size="7.5" text-anchor="start" fill="#1a1a1a">leave out capital gains kept in principal; add tax-exempt</text>
+<text x="247" y="59.22" font-size="7.5" text-anchor="start" fill="#1a1a1a">interest net of the expenses allocable to it.</text>
+<line x1="348" y1="66.88" x2="348" y2="79.88" stroke="#1a1a1a" stroke-width="1.2"/>
+<polygon points="348,84.88 345.75,79.88 350.25,79.88" fill="#1a1a1a" stroke="none" stroke-width="0.8" stroke-linejoin="round"/>
+<rect x="14" y="84.88" width="440" height="40.12" rx="0" fill="#d9d9d9" stroke="#1a1a1a" stroke-width="1.6"/>
+<text x="19" y="97.89" font-size="9" text-anchor="start" fill="#1a1a1a" font-weight="bold">DNI does three jobs</text>
+<text x="19" y="107.97" font-size="7.5" text-anchor="start" fill="#1a1a1a">1. Caps the trust's distribution deduction. 2. Caps what beneficiaries must include. 3. Sets the character of what they receive:</text>
+<text x="19" y="117.35" font-size="7.5" text-anchor="start" fill="#1a1a1a">each distribution carries a proportionate slice of each kind of income in DNI.</text>
+<line x1="120" y1="125" x2="120" y2="138" stroke="#1a1a1a" stroke-width="1.2"/>
+<polygon points="120,143 117.75,138 122.25,138" fill="#1a1a1a" stroke="none" stroke-width="0.8" stroke-linejoin="round"/>
+<line x1="348" y1="125" x2="348" y2="138" stroke="#1a1a1a" stroke-width="1.2"/>
+<polygon points="348,143 345.75,138 350.25,138" fill="#1a1a1a" stroke="none" stroke-width="0.8" stroke-linejoin="round"/>
+<rect x="14" y="143" width="212" height="58.88" rx="7" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.8"/>
+<text x="19" y="156.02" font-size="9" text-anchor="start" fill="#1a1a1a" font-weight="bold">The trust or estate deducts</text>
+<text x="19" y="166.1" font-size="7.5" text-anchor="start" fill="#1a1a1a">Simple trust: the income it must distribute, up to DNI without</text>
+<text x="19" y="175.48" font-size="7.5" text-anchor="start" fill="#1a1a1a">tax-exempt income. Complex trust or estate: amounts</text>
+<text x="19" y="184.85" font-size="7.5" text-anchor="start" fill="#1a1a1a">required plus other amounts paid, credited or required, up to</text>
+<text x="19" y="194.23" font-size="7.5" text-anchor="start" fill="#1a1a1a">DNI; the tax-exempt share is not deductible.</text>
+<rect x="242" y="143" width="212" height="58.88" rx="7" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.8"/>
+<text x="247" y="156.02" font-size="9" text-anchor="start" fill="#1a1a1a" font-weight="bold">Each beneficiary reports</text>
+<text x="247" y="166.1" font-size="7.5" text-anchor="start" fill="#1a1a1a">Its share of DNI from Schedule K-1 (Form 1041), with the</text>
+<text x="247" y="175.48" font-size="7.5" text-anchor="start" fill="#1a1a1a">same mix of income types, in the beneficiary's tax year in</text>
+<text x="247" y="184.85" font-size="7.5" text-anchor="start" fill="#1a1a1a">which the trust's year ends. Tax-exempt interest stays</text>
+<text x="247" y="194.23" font-size="7.5" text-anchor="start" fill="#1a1a1a">tax-exempt.</text>
+<rect x="14" y="215.88" width="440" height="49.5" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.8" stroke-dasharray="4 2"/>
+<text x="19" y="228.9" font-size="9" text-anchor="start" fill="#1a1a1a" font-weight="bold">Worked example (Chapter 12): a simple trust</text>
+<text x="19" y="238.98" font-size="7.5" text-anchor="start" fill="#1a1a1a">Taxable interest 20,000; tax-exempt interest 10,000; a 6,000 gain allocated to principal; a 3,000 fee charged to income, of which</text>
+<text x="19" y="248.35" font-size="7.5" text-anchor="start" fill="#1a1a1a">1,000 relates to the tax-exempt interest. DNI = 18,000 + 9,000 = 27,000, and fiduciary accounting income is also 27,000.</text>
+<text x="19" y="257.73" font-size="7.5" text-anchor="start" fill="#1a1a1a">Distribution deduction 27,000 - 9,000 = 18,000. The gain is not in DNI, so it is taxed to the trust.</text>
+<text x="14" y="281.38" font-size="7.5" text-anchor="start" fill="#1a1a1a" font-style="italic">The heavy boxes are the tax measures; DNI never changes what the instrument entitles a beneficiary to receive.</text>
+</svg>

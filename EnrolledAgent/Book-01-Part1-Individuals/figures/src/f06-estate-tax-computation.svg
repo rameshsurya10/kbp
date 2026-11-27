@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Figure F6: the federal estate tax computation for a 2026 decedent, from the gross estate through deductions, the taxable estate, adjusted taxable gifts and the tentative tax to the applicable credit, with a worked example. Original illustration by the author (EA1-2026, figures/build_svgs.py). -->
+<!-- Basic exclusion amount $15,000,000 for 2026: usc26_2010 (c)(3)(A); rp_2025_32 2.14 (KEY-FACTS-2026 section 8, FINAL). Structure: usc26_2001 (a)-(b); credit: usc26_2010 (a), (c)(1)-(2), (d). Marital deduction no cap: usc26_2056 (a). Deductions list and gross estate contents: p559 (rules only). 40 percent top rate: usc26_2001 (c). Worked example from Chapter 13. No rate-schedule dollar breakpoints printed. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 468 395" width="468pt" height="395pt" font-family="'Liberation Sans', Arial, Helvetica, sans-serif">
+<title>Figure F6: the federal estate tax computation for a 2026 decedent, from the gross estate through deductions, the taxable estate, adjusted taxable gifts and the tentative tax to the applicable credit, with a worked example.</title>
+<defs><pattern id="hatch" patternUnits="userSpaceOnUse" width="5" height="5"><rect width="5" height="5" fill="#ffffff"/><path d="M0,5 L5,0 M-1,1 L1,-1 M4,6 L6,4" stroke="#4d4d4d" stroke-width="0.9"/></pattern><pattern id="hatchlight" patternUnits="userSpaceOnUse" width="6" height="6"><rect width="6" height="6" fill="#ffffff"/><path d="M0,0 L6,6 M-1,5 L1,7 M5,-1 L7,1" stroke="#8c8c8c" stroke-width="0.7"/></pattern><pattern id="cross" patternUnits="userSpaceOnUse" width="5" height="5"><rect width="5" height="5" fill="#ffffff"/><path d="M0,0 L5,5 M5,0 L0,5" stroke="#4d4d4d" stroke-width="0.7"/></pattern><pattern id="hlines" patternUnits="userSpaceOnUse" width="8" height="4"><rect width="8" height="4" fill="#ffffff"/><path d="M0,2 L8,2" stroke="#8c8c8c" stroke-width="0.8"/></pattern><pattern id="dots" patternUnits="userSpaceOnUse" width="6" height="6"><rect width="6" height="6" fill="#ffffff"/><circle cx="1.5" cy="1.5" r="0.8" fill="#8c8c8c"/><circle cx="4.5" cy="4.5" r="0.8" fill="#8c8c8c"/></pattern></defs>
+<rect x="0" y="0" width="468" height="395" fill="#ffffff"/>
+<rect x="14" y="8" width="178" height="34.25" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.8"/>
+<line x1="40" y1="8" x2="40" y2="42.25" stroke="#1a1a1a" stroke-width="0.6"/>
+<text x="47" y="27.64" font-size="9" text-anchor="start" fill="#1a1a1a" font-weight="bold">Gross estate</text>
+<line x1="193" y1="25.12" x2="202" y2="25.12" stroke="#4d4d4d" stroke-width="0.5" stroke-dasharray="1.5 1.5"/>
+<text x="206" y="17.85" font-size="7.5" text-anchor="start" fill="#1a1a1a">Everything owned, or treated as owned, at death: property, life insurance</text>
+<text x="206" y="27.23" font-size="7.5" text-anchor="start" fill="#1a1a1a">the decedent owned, retirement benefits payable to heirs, certain transfers</text>
+<text x="206" y="36.6" font-size="7.5" text-anchor="start" fill="#1a1a1a">within 3 years of death</text>
+<line x1="103" y1="42.25" x2="103" y2="47.75" stroke="#1a1a1a" stroke-width="1"/>
+<polygon points="103,52.25 100.97,47.75 105.03,47.75" fill="#1a1a1a" stroke="none" stroke-width="0.8" stroke-linejoin="round"/>
+<rect x="14" y="52.25" width="178" height="24.88" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.8"/>
+<line x1="40" y1="52.25" x2="40" y2="77.12" stroke="#1a1a1a" stroke-width="0.6"/>
+<text x="27" y="69.01" font-size="12" text-anchor="middle" fill="#1a1a1a" font-weight="bold">−</text>
+<text x="47" y="67.21" font-size="9" text-anchor="start" fill="#1a1a1a" font-weight="bold">Deductions</text>
+<line x1="193" y1="64.69" x2="202" y2="64.69" stroke="#4d4d4d" stroke-width="0.5" stroke-dasharray="1.5 1.5"/>
+<text x="206" y="62.1" font-size="7.5" text-anchor="start" fill="#1a1a1a">Funeral costs, debts, the marital deduction (no dollar cap), the charitable</text>
+<text x="206" y="71.47" font-size="7.5" text-anchor="start" fill="#1a1a1a">deduction, state death taxes</text>
+<line x1="103" y1="77.12" x2="103" y2="82.62" stroke="#1a1a1a" stroke-width="1"/>
+<polygon points="103,87.12 100.97,82.62 105.03,82.62" fill="#1a1a1a" stroke="none" stroke-width="0.8" stroke-linejoin="round"/>
+<rect x="14" y="87.12" width="178" height="24" rx="0" fill="#d9d9d9" stroke="#1a1a1a" stroke-width="1.6"/>
+<line x1="40" y1="87.12" x2="40" y2="111.12" stroke="#1a1a1a" stroke-width="0.6"/>
+<text x="27" y="103.44" font-size="12" text-anchor="middle" fill="#1a1a1a" font-weight="bold">=</text>
+<text x="47" y="101.64" font-size="9" text-anchor="start" fill="#1a1a1a" font-weight="bold">Taxable estate</text>
+<line x1="103" y1="111.12" x2="103" y2="116.62" stroke="#1a1a1a" stroke-width="1"/>
+<polygon points="103,121.12 100.97,116.62 105.03,116.62" fill="#1a1a1a" stroke="none" stroke-width="0.8" stroke-linejoin="round"/>
+<rect x="14" y="121.12" width="178" height="24" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.8"/>
+<line x1="40" y1="121.12" x2="40" y2="145.12" stroke="#1a1a1a" stroke-width="0.6"/>
+<text x="27" y="137.44" font-size="12" text-anchor="middle" fill="#1a1a1a" font-weight="bold">+</text>
+<text x="47" y="135.65" font-size="9" text-anchor="start" fill="#1a1a1a" font-weight="bold">Adjusted taxable gifts</text>
+<line x1="193" y1="133.12" x2="202" y2="133.12" stroke="#4d4d4d" stroke-width="0.5" stroke-dasharray="1.5 1.5"/>
+<text x="206" y="135.22" font-size="7.5" text-anchor="start" fill="#1a1a1a">Taxable gifts made after 1976 that are not already in the gross estate</text>
+<line x1="103" y1="145.12" x2="103" y2="150.62" stroke="#1a1a1a" stroke-width="1"/>
+<polygon points="103,155.12 100.97,150.62 105.03,150.62" fill="#1a1a1a" stroke="none" stroke-width="0.8" stroke-linejoin="round"/>
+<rect x="14" y="155.12" width="178" height="24" rx="0" fill="#d9d9d9" stroke="#1a1a1a" stroke-width="1.6"/>
+<line x1="40" y1="155.12" x2="40" y2="179.12" stroke="#1a1a1a" stroke-width="0.6"/>
+<text x="27" y="171.44" font-size="12" text-anchor="middle" fill="#1a1a1a" font-weight="bold">=</text>
+<text x="47" y="169.65" font-size="9" text-anchor="start" fill="#1a1a1a" font-weight="bold">Tax base</text>
+<line x1="103" y1="179.12" x2="103" y2="184.62" stroke="#1a1a1a" stroke-width="1"/>
+<polygon points="103,189.12 100.97,184.62 105.03,184.62" fill="#1a1a1a" stroke="none" stroke-width="0.8" stroke-linejoin="round"/>
+<rect x="14" y="189.12" width="178" height="24.88" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.8"/>
+<line x1="40" y1="189.12" x2="40" y2="214" stroke="#1a1a1a" stroke-width="0.6"/>
+<text x="27" y="205.88" font-size="12" text-anchor="middle" fill="#1a1a1a" font-weight="bold">×</text>
+<text x="47" y="204.08" font-size="9" text-anchor="start" fill="#1a1a1a" font-weight="bold">Tentative tax</text>
+<line x1="193" y1="201.56" x2="202" y2="201.56" stroke="#4d4d4d" stroke-width="0.5" stroke-dasharray="1.5 1.5"/>
+<text x="206" y="198.97" font-size="7.5" text-anchor="start" fill="#1a1a1a">The unified rate schedule applied to the tax base; every dollar above the</text>
+<text x="206" y="208.35" font-size="7.5" text-anchor="start" fill="#1a1a1a">exclusion is taxed at 40%</text>
+<line x1="103" y1="214" x2="103" y2="219.5" stroke="#1a1a1a" stroke-width="1"/>
+<polygon points="103,224 100.97,219.5 105.03,219.5" fill="#1a1a1a" stroke="none" stroke-width="0.8" stroke-linejoin="round"/>
+<rect x="14" y="224" width="178" height="24" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.8"/>
+<line x1="40" y1="224" x2="40" y2="248" stroke="#1a1a1a" stroke-width="0.6"/>
+<text x="27" y="240.32" font-size="12" text-anchor="middle" fill="#1a1a1a" font-weight="bold">−</text>
+<text x="47" y="238.52" font-size="9" text-anchor="start" fill="#1a1a1a" font-weight="bold">Gift tax payable on lifetime gifts</text>
+<line x1="193" y1="236" x2="202" y2="236" stroke="#4d4d4d" stroke-width="0.5" stroke-dasharray="1.5 1.5"/>
+<text x="206" y="238.1" font-size="7.5" text-anchor="start" fill="#1a1a1a">Keeps the same dollars from being taxed twice</text>
+<line x1="103" y1="248" x2="103" y2="253.5" stroke="#1a1a1a" stroke-width="1"/>
+<polygon points="103,258 100.97,253.5 105.03,253.5" fill="#1a1a1a" stroke="none" stroke-width="0.8" stroke-linejoin="round"/>
+<rect x="14" y="258" width="178" height="24.88" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.8"/>
+<line x1="40" y1="258" x2="40" y2="282.88" stroke="#1a1a1a" stroke-width="0.6"/>
+<text x="27" y="274.76" font-size="12" text-anchor="middle" fill="#1a1a1a" font-weight="bold">−</text>
+<text x="47" y="272.96" font-size="9" text-anchor="start" fill="#1a1a1a" font-weight="bold">Applicable (unified) credit</text>
+<line x1="193" y1="270.44" x2="202" y2="270.44" stroke="#4d4d4d" stroke-width="0.5" stroke-dasharray="1.5 1.5"/>
+<text x="206" y="267.85" font-size="7.5" text-anchor="start" fill="#1a1a1a">The tax on the applicable exclusion amount: the $15,000,000 basic</text>
+<text x="206" y="277.23" font-size="7.5" text-anchor="start" fill="#1a1a1a">exclusion for 2026, plus any DSUE amount from a deceased spouse</text>
+<line x1="103" y1="282.88" x2="103" y2="288.38" stroke="#1a1a1a" stroke-width="1"/>
+<polygon points="103,292.88 100.97,288.38 105.03,288.38" fill="#1a1a1a" stroke="none" stroke-width="0.8" stroke-linejoin="round"/>
+<rect x="14" y="292.88" width="178" height="24" rx="0" fill="#d9d9d9" stroke="#1a1a1a" stroke-width="1.6"/>
+<line x1="40" y1="292.88" x2="40" y2="316.88" stroke="#1a1a1a" stroke-width="0.6"/>
+<text x="27" y="309.19" font-size="12" text-anchor="middle" fill="#1a1a1a" font-weight="bold">=</text>
+<text x="47" y="307.39" font-size="9" text-anchor="start" fill="#1a1a1a" font-weight="bold">Estate tax</text>
+<line x1="193" y1="304.88" x2="202" y2="304.88" stroke="#4d4d4d" stroke-width="0.5" stroke-dasharray="1.5 1.5"/>
+<text x="206" y="306.98" font-size="7.5" text-anchor="start" fill="#1a1a1a">The credit can reduce the tax to zero but never creates a refund</text>
+<rect x="14" y="330.88" width="440" height="40.12" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.8" stroke-dasharray="4 2"/>
+<text x="19" y="343.89" font-size="9" text-anchor="start" fill="#1a1a1a" font-weight="bold">Worked example (2026 decedent, no lifetime taxable gifts, no DSUE)</text>
+<text x="19" y="353.97" font-size="7.5" text-anchor="start" fill="#1a1a1a">Gross estate 19,000,000 - funeral costs and debts 250,000 - marital 3,000,000 - charitable 500,000 = taxable estate 15,250,000.</text>
+<text x="19" y="363.35" font-size="7.5" text-anchor="start" fill="#1a1a1a">Tax base 15,250,000 - 15,000,000 exclusion = 250,000 taxed; 0.40 x 250,000 = 100,000 estate tax.</text>
+<text x="14" y="387" font-size="7.5" text-anchor="start" fill="#1a1a1a" font-style="italic">A heavy box with = is a result line. Lifetime gifts are added to the base, never subtracted as a deduction.</text>
+</svg>

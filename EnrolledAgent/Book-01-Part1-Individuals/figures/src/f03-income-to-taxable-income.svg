@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Figure F3: the path of an individual return for 2026, from gross income through adjustments, AGI, deductions including Schedule 1-A and the QBI deduction, taxable income, tax and credits to the refund or balance due. Original illustration by the author (EA1-2026, figures/build_svgs.py). -->
+<!-- FEIE $132,900: rp_2025_32 4.39. Student loan interest $2,500: rp_2025_32 4.29. Educator $350: rp_2025_32 4.12. Standard deductions $32,200/$24,150/$16,100: rp_2025_32 4.14(1). Tips $25,000: usc26_224 (b)(1). Overtime $12,500/$25,000: usc26_225 (b). Car-loan interest $10,000: usc26_163 (h)(4). Senior $6,000: usc26_151 (d)(5)(C). Non-itemizer charity $1,000/$2,000: usc26_170 (p). Below-AGI deductions allowed with the standard deduction: usc26_63 (b). Refundable CTC $1,700: rp_2025_32 4.05. AOTC 40 percent refundable: usc26_25a (i). All KEY-FACTS-2026 FINAL rows. No form facsimile; no line numbers. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 468 508" width="468pt" height="508pt" font-family="'Liberation Sans', Arial, Helvetica, sans-serif">
+<title>Figure F3: the path of an individual return for 2026, from gross income through adjustments, AGI, deductions including Schedule 1-A and the QBI deduction, taxable income, tax and credits to the refund or balance due.</title>
+<defs><pattern id="hatch" patternUnits="userSpaceOnUse" width="5" height="5"><rect width="5" height="5" fill="#ffffff"/><path d="M0,5 L5,0 M-1,1 L1,-1 M4,6 L6,4" stroke="#4d4d4d" stroke-width="0.9"/></pattern><pattern id="hatchlight" patternUnits="userSpaceOnUse" width="6" height="6"><rect width="6" height="6" fill="#ffffff"/><path d="M0,0 L6,6 M-1,5 L1,7 M5,-1 L7,1" stroke="#8c8c8c" stroke-width="0.7"/></pattern><pattern id="cross" patternUnits="userSpaceOnUse" width="5" height="5"><rect width="5" height="5" fill="#ffffff"/><path d="M0,0 L5,5 M5,0 L0,5" stroke="#4d4d4d" stroke-width="0.7"/></pattern><pattern id="hlines" patternUnits="userSpaceOnUse" width="8" height="4"><rect width="8" height="4" fill="#ffffff"/><path d="M0,2 L8,2" stroke="#8c8c8c" stroke-width="0.8"/></pattern><pattern id="dots" patternUnits="userSpaceOnUse" width="6" height="6"><rect width="6" height="6" fill="#ffffff"/><circle cx="1.5" cy="1.5" r="0.8" fill="#8c8c8c"/><circle cx="4.5" cy="4.5" r="0.8" fill="#8c8c8c"/></pattern></defs>
+<rect x="0" y="0" width="468" height="508" fill="#ffffff"/>
+<rect x="14" y="8" width="178" height="24.88" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.8"/>
+<line x1="40" y1="8" x2="40" y2="32.88" stroke="#1a1a1a" stroke-width="0.6"/>
+<text x="47" y="22.96" font-size="9" text-anchor="start" fill="#1a1a1a" font-weight="bold">Gross income</text>
+<line x1="193" y1="20.44" x2="202" y2="20.44" stroke="#4d4d4d" stroke-width="0.5" stroke-dasharray="1.5 1.5"/>
+<text x="206" y="17.85" font-size="7.5" text-anchor="start" fill="#1a1a1a">All income from whatever source; a citizen or resident reports worldwide</text>
+<text x="206" y="27.23" font-size="7.5" text-anchor="start" fill="#1a1a1a">income. Gifts and inheritances received are not income.</text>
+<line x1="103" y1="32.88" x2="103" y2="38.38" stroke="#1a1a1a" stroke-width="1"/>
+<polygon points="103,42.88 100.97,38.38 105.03,38.38" fill="#1a1a1a" stroke="none" stroke-width="0.8" stroke-linejoin="round"/>
+<rect x="14" y="42.88" width="178" height="24.88" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.8"/>
+<line x1="40" y1="42.88" x2="40" y2="67.75" stroke="#1a1a1a" stroke-width="0.6"/>
+<text x="27" y="59.63" font-size="12" text-anchor="middle" fill="#1a1a1a" font-weight="bold">−</text>
+<text x="47" y="57.83" font-size="9" text-anchor="start" fill="#1a1a1a" font-weight="bold">Exclusions</text>
+<line x1="193" y1="55.31" x2="202" y2="55.31" stroke="#4d4d4d" stroke-width="0.5" stroke-dasharray="1.5 1.5"/>
+<text x="206" y="52.73" font-size="7.5" text-anchor="start" fill="#1a1a1a">For example, the foreign earned income exclusion, up to $132,900 for</text>
+<text x="206" y="62.1" font-size="7.5" text-anchor="start" fill="#1a1a1a">2026, if elected</text>
+<line x1="103" y1="67.75" x2="103" y2="73.25" stroke="#1a1a1a" stroke-width="1"/>
+<polygon points="103,77.75 100.97,73.25 105.03,73.25" fill="#1a1a1a" stroke="none" stroke-width="0.8" stroke-linejoin="round"/>
+<rect x="14" y="77.75" width="178" height="34.25" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.8"/>
+<line x1="40" y1="77.75" x2="40" y2="112" stroke="#1a1a1a" stroke-width="0.6"/>
+<text x="27" y="99.19" font-size="12" text-anchor="middle" fill="#1a1a1a" font-weight="bold">−</text>
+<text x="47" y="97.39" font-size="9" text-anchor="start" fill="#1a1a1a" font-weight="bold">Adjustments to income</text>
+<line x1="193" y1="94.88" x2="202" y2="94.88" stroke="#4d4d4d" stroke-width="0.5" stroke-dasharray="1.5 1.5"/>
+<text x="206" y="87.6" font-size="7.5" text-anchor="start" fill="#1a1a1a">Deductible half of self-employment tax, traditional IRA, HSA, student loan</text>
+<text x="206" y="96.97" font-size="7.5" text-anchor="start" fill="#1a1a1a">interest (up to $2,500), educator expenses (up to $350), self-employed</text>
+<text x="206" y="106.35" font-size="7.5" text-anchor="start" fill="#1a1a1a">health insurance</text>
+<line x1="103" y1="112" x2="103" y2="117.5" stroke="#1a1a1a" stroke-width="1"/>
+<polygon points="103,122 100.97,117.5 105.03,117.5" fill="#1a1a1a" stroke="none" stroke-width="0.8" stroke-linejoin="round"/>
+<rect x="14" y="122" width="178" height="24" rx="0" fill="#d9d9d9" stroke="#1a1a1a" stroke-width="1.6"/>
+<line x1="40" y1="122" x2="40" y2="146" stroke="#1a1a1a" stroke-width="0.6"/>
+<text x="27" y="138.32" font-size="12" text-anchor="middle" fill="#1a1a1a" font-weight="bold">=</text>
+<text x="47" y="136.52" font-size="9" text-anchor="start" fill="#1a1a1a" font-weight="bold">Adjusted gross income (AGI)</text>
+<line x1="193" y1="134" x2="202" y2="134" stroke="#4d4d4d" stroke-width="0.5" stroke-dasharray="1.5 1.5"/>
+<text x="206" y="136.1" font-size="7.5" text-anchor="start" fill="#1a1a1a">Most phase-outs are measured from AGI or from a modified AGI</text>
+<line x1="103" y1="146" x2="103" y2="151.5" stroke="#1a1a1a" stroke-width="1"/>
+<polygon points="103,156 100.97,151.5 105.03,151.5" fill="#1a1a1a" stroke="none" stroke-width="0.8" stroke-linejoin="round"/>
+<rect x="14" y="156" width="178" height="24.88" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.8"/>
+<line x1="40" y1="156" x2="40" y2="180.88" stroke="#1a1a1a" stroke-width="0.6"/>
+<text x="27" y="172.76" font-size="12" text-anchor="middle" fill="#1a1a1a" font-weight="bold">−</text>
+<text x="47" y="170.96" font-size="9" text-anchor="start" fill="#1a1a1a" font-weight="bold">Standard or itemized deductions</text>
+<line x1="193" y1="168.44" x2="202" y2="168.44" stroke="#4d4d4d" stroke-width="0.5" stroke-dasharray="1.5 1.5"/>
+<text x="206" y="165.85" font-size="7.5" text-anchor="start" fill="#1a1a1a">Whichever is larger. 2026 standard deduction: $32,200 joint or QSS;</text>
+<text x="206" y="175.22" font-size="7.5" text-anchor="start" fill="#1a1a1a">$24,150 head of household; $16,100 single or MFS</text>
+<line x1="103" y1="180.88" x2="103" y2="186.38" stroke="#1a1a1a" stroke-width="1"/>
+<polygon points="103,190.88 100.97,186.38 105.03,186.38" fill="#1a1a1a" stroke="none" stroke-width="0.8" stroke-linejoin="round"/>
+<rect x="14" y="190.88" width="178" height="43.62" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.8"/>
+<line x1="40" y1="190.88" x2="40" y2="234.5" stroke="#1a1a1a" stroke-width="0.6"/>
+<text x="27" y="217.01" font-size="12" text-anchor="middle" fill="#1a1a1a" font-weight="bold">−</text>
+<text x="47" y="209.58" font-size="9" text-anchor="start" fill="#1a1a1a" font-weight="bold">QBI deduction and Schedule 1-A</text>
+<text x="47" y="220.83" font-size="9" text-anchor="start" fill="#1a1a1a" font-weight="bold">deductions</text>
+<line x1="193" y1="212.69" x2="202" y2="212.69" stroke="#4d4d4d" stroke-width="0.5" stroke-dasharray="1.5 1.5"/>
+<text x="206" y="200.72" font-size="7.5" text-anchor="start" fill="#1a1a1a">Allowed whether or not the client itemizes. Schedule 1-A: tips (up to</text>
+<text x="206" y="210.1" font-size="7.5" text-anchor="start" fill="#1a1a1a">$25,000), overtime premium (up to $12,500; $25,000 joint), car-loan</text>
+<text x="206" y="219.47" font-size="7.5" text-anchor="start" fill="#1a1a1a">interest (up to $10,000), senior ($6,000 each, age 65+). A non-itemizer</text>
+<text x="206" y="228.85" font-size="7.5" text-anchor="start" fill="#1a1a1a">also deducts cash gifts to charity, up to $1,000 ($2,000 joint).</text>
+<line x1="103" y1="234.5" x2="103" y2="240" stroke="#1a1a1a" stroke-width="1"/>
+<polygon points="103,244.5 100.97,240 105.03,240" fill="#1a1a1a" stroke="none" stroke-width="0.8" stroke-linejoin="round"/>
+<rect x="14" y="244.5" width="178" height="24" rx="0" fill="#d9d9d9" stroke="#1a1a1a" stroke-width="1.6"/>
+<line x1="40" y1="244.5" x2="40" y2="268.5" stroke="#1a1a1a" stroke-width="0.6"/>
+<text x="27" y="260.82" font-size="12" text-anchor="middle" fill="#1a1a1a" font-weight="bold">=</text>
+<text x="47" y="259.02" font-size="9" text-anchor="start" fill="#1a1a1a" font-weight="bold">Taxable income</text>
+<line x1="103" y1="268.5" x2="103" y2="274" stroke="#1a1a1a" stroke-width="1"/>
+<polygon points="103,278.5 100.97,274 105.03,274" fill="#1a1a1a" stroke="none" stroke-width="0.8" stroke-linejoin="round"/>
+<rect x="14" y="278.5" width="178" height="24.88" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.8"/>
+<line x1="40" y1="278.5" x2="40" y2="303.38" stroke="#1a1a1a" stroke-width="0.6"/>
+<text x="47" y="293.46" font-size="9" text-anchor="start" fill="#1a1a1a" font-weight="bold">Tax</text>
+<line x1="193" y1="290.94" x2="202" y2="290.94" stroke="#4d4d4d" stroke-width="0.5" stroke-dasharray="1.5 1.5"/>
+<text x="206" y="288.35" font-size="7.5" text-anchor="start" fill="#1a1a1a">Rate schedule for the filing status; lower rates for qualified dividends and</text>
+<text x="206" y="297.73" font-size="7.5" text-anchor="start" fill="#1a1a1a">net capital gain; plus any AMT</text>
+<line x1="103" y1="303.38" x2="103" y2="308.88" stroke="#1a1a1a" stroke-width="1"/>
+<polygon points="103,313.38 100.97,308.88 105.03,308.88" fill="#1a1a1a" stroke="none" stroke-width="0.8" stroke-linejoin="round"/>
+<rect x="14" y="313.38" width="178" height="24.88" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.8"/>
+<line x1="40" y1="313.38" x2="40" y2="338.25" stroke="#1a1a1a" stroke-width="0.6"/>
+<text x="27" y="330.13" font-size="12" text-anchor="middle" fill="#1a1a1a" font-weight="bold">−</text>
+<text x="47" y="328.33" font-size="9" text-anchor="start" fill="#1a1a1a" font-weight="bold">Nonrefundable credits</text>
+<line x1="193" y1="325.81" x2="202" y2="325.81" stroke="#4d4d4d" stroke-width="0.5" stroke-dasharray="1.5 1.5"/>
+<text x="206" y="323.23" font-size="7.5" text-anchor="start" fill="#1a1a1a">Reduce the tax but stop at zero (for example, the child and dependent</text>
+<text x="206" y="332.6" font-size="7.5" text-anchor="start" fill="#1a1a1a">care credit)</text>
+<line x1="103" y1="338.25" x2="103" y2="343.75" stroke="#1a1a1a" stroke-width="1"/>
+<polygon points="103,348.25 100.97,343.75 105.03,343.75" fill="#1a1a1a" stroke="none" stroke-width="0.8" stroke-linejoin="round"/>
+<rect x="14" y="348.25" width="178" height="24.88" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.8"/>
+<line x1="40" y1="348.25" x2="40" y2="373.12" stroke="#1a1a1a" stroke-width="0.6"/>
+<text x="27" y="365.01" font-size="12" text-anchor="middle" fill="#1a1a1a" font-weight="bold">+</text>
+<text x="47" y="363.21" font-size="9" text-anchor="start" fill="#1a1a1a" font-weight="bold">Other taxes</text>
+<line x1="193" y1="360.69" x2="202" y2="360.69" stroke="#4d4d4d" stroke-width="0.5" stroke-dasharray="1.5 1.5"/>
+<text x="206" y="358.1" font-size="7.5" text-anchor="start" fill="#1a1a1a">For example, self-employment tax, the Additional Medicare Tax and the</text>
+<text x="206" y="367.48" font-size="7.5" text-anchor="start" fill="#1a1a1a">net investment income tax</text>
+<line x1="103" y1="373.12" x2="103" y2="378.62" stroke="#1a1a1a" stroke-width="1"/>
+<polygon points="103,383.12 100.97,378.62 105.03,378.62" fill="#1a1a1a" stroke="none" stroke-width="0.8" stroke-linejoin="round"/>
+<rect x="14" y="383.12" width="178" height="24" rx="0" fill="#d9d9d9" stroke="#1a1a1a" stroke-width="1.6"/>
+<line x1="40" y1="383.12" x2="40" y2="407.12" stroke="#1a1a1a" stroke-width="0.6"/>
+<text x="27" y="399.44" font-size="12" text-anchor="middle" fill="#1a1a1a" font-weight="bold">=</text>
+<text x="47" y="397.64" font-size="9" text-anchor="start" fill="#1a1a1a" font-weight="bold">Total tax</text>
+<line x1="103" y1="407.12" x2="103" y2="412.62" stroke="#1a1a1a" stroke-width="1"/>
+<polygon points="103,417.12 100.97,412.62 105.03,412.62" fill="#1a1a1a" stroke="none" stroke-width="0.8" stroke-linejoin="round"/>
+<rect x="14" y="417.12" width="178" height="32.25" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.8"/>
+<line x1="40" y1="417.12" x2="40" y2="449.38" stroke="#1a1a1a" stroke-width="0.6"/>
+<text x="27" y="437.57" font-size="12" text-anchor="middle" fill="#1a1a1a" font-weight="bold">−</text>
+<text x="47" y="430.14" font-size="9" text-anchor="start" fill="#1a1a1a" font-weight="bold">Payments and refundable</text>
+<text x="47" y="441.39" font-size="9" text-anchor="start" fill="#1a1a1a" font-weight="bold">credits</text>
+<line x1="193" y1="433.25" x2="202" y2="433.25" stroke="#4d4d4d" stroke-width="0.5" stroke-dasharray="1.5 1.5"/>
+<text x="206" y="430.66" font-size="7.5" text-anchor="start" fill="#1a1a1a">Withholding, estimated payments, the refundable child tax credit (up to</text>
+<text x="206" y="440.04" font-size="7.5" text-anchor="start" fill="#1a1a1a">$1,700 per child) and 40% of the American opportunity credit</text>
+<line x1="103" y1="449.38" x2="103" y2="454.88" stroke="#1a1a1a" stroke-width="1"/>
+<polygon points="103,459.38 100.97,454.88 105.03,454.88" fill="#1a1a1a" stroke="none" stroke-width="0.8" stroke-linejoin="round"/>
+<rect x="14" y="459.38" width="178" height="24" rx="0" fill="#d9d9d9" stroke="#1a1a1a" stroke-width="1.6"/>
+<line x1="40" y1="459.38" x2="40" y2="483.38" stroke="#1a1a1a" stroke-width="0.6"/>
+<text x="27" y="475.69" font-size="12" text-anchor="middle" fill="#1a1a1a" font-weight="bold">=</text>
+<text x="47" y="473.89" font-size="9" text-anchor="start" fill="#1a1a1a" font-weight="bold">Refund or balance due</text>
+<text x="14" y="499.38" font-size="7.5" text-anchor="start" fill="#1a1a1a" font-style="italic">Read down the left column. Each note on the right gives examples and 2026 amounts; a heavy box with = is a result line.</text>
+</svg>

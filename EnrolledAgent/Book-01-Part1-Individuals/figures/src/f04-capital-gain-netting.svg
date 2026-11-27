@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Figure F4: netting capital gains and losses in three steps, the three possible results, the $3,000 loss limit and the carryover, with a worked example. Original illustration by the author (EA1-2026, figures/build_svgs.py). -->
+<!-- Short-term means held 1 year or less, long-term more than 1 year: usc26_1222 (1)-(4). Net capital gain: usc26_1222 (11). Loss limit $3,000 ($1,500 MFS): usc26_1211 (b) (KEY-FACTS-2026 section 6, FINAL). Carryover, character kept, deducted amount treated as short-term gain: usc26_1212 (b)(1)-(2). Worked example from Chapter 6. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 468 309" width="468pt" height="309pt" font-family="'Liberation Sans', Arial, Helvetica, sans-serif">
+<title>Figure F4: netting capital gains and losses in three steps, the three possible results, the $3,000 loss limit and the carryover, with a worked example.</title>
+<defs><pattern id="hatch" patternUnits="userSpaceOnUse" width="5" height="5"><rect width="5" height="5" fill="#ffffff"/><path d="M0,5 L5,0 M-1,1 L1,-1 M4,6 L6,4" stroke="#4d4d4d" stroke-width="0.9"/></pattern><pattern id="hatchlight" patternUnits="userSpaceOnUse" width="6" height="6"><rect width="6" height="6" fill="#ffffff"/><path d="M0,0 L6,6 M-1,5 L1,7 M5,-1 L7,1" stroke="#8c8c8c" stroke-width="0.7"/></pattern><pattern id="cross" patternUnits="userSpaceOnUse" width="5" height="5"><rect width="5" height="5" fill="#ffffff"/><path d="M0,0 L5,5 M5,0 L0,5" stroke="#4d4d4d" stroke-width="0.7"/></pattern><pattern id="hlines" patternUnits="userSpaceOnUse" width="8" height="4"><rect width="8" height="4" fill="#ffffff"/><path d="M0,2 L8,2" stroke="#8c8c8c" stroke-width="0.8"/></pattern><pattern id="dots" patternUnits="userSpaceOnUse" width="6" height="6"><rect width="6" height="6" fill="#ffffff"/><circle cx="1.5" cy="1.5" r="0.8" fill="#8c8c8c"/><circle cx="4.5" cy="4.5" r="0.8" fill="#8c8c8c"/></pattern></defs>
+<rect x="0" y="0" width="468" height="309" fill="#ffffff"/>
+<rect x="14" y="10" width="210" height="47.25" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="1"/>
+<text x="119" y="26.02" font-size="9" text-anchor="middle" fill="#1a1a1a" font-weight="bold">Short-term: held 1 year or less</text>
+<text x="119" y="36.49" font-size="8" text-anchor="middle" fill="#1a1a1a">Short-term gains minus short-term losses = net</text>
+<text x="119" y="46.49" font-size="8" text-anchor="middle" fill="#1a1a1a">short-term gain or loss</text>
+<circle cx="24" cy="20" r="7" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="0.8"/>
+<text x="24" y="22.88" font-size="8" text-anchor="middle" fill="#ffffff" font-weight="bold">1</text>
+<rect x="248" y="10" width="210" height="47.25" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="1"/>
+<text x="353" y="26.02" font-size="9" text-anchor="middle" fill="#1a1a1a" font-weight="bold">Long-term: held more than 1 year</text>
+<text x="353" y="36.49" font-size="8" text-anchor="middle" fill="#1a1a1a">Long-term gains minus long-term losses = net long-term</text>
+<text x="353" y="46.49" font-size="8" text-anchor="middle" fill="#1a1a1a">gain or loss</text>
+<circle cx="258" cy="20" r="7" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="0.8"/>
+<text x="258" y="22.88" font-size="8" text-anchor="middle" fill="#ffffff" font-weight="bold">2</text>
+<polyline points="119,57.25 119,67.25 194,67.25" fill="none" stroke="#1a1a1a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="194" y1="67.25" x2="194" y2="78.25" stroke="#1a1a1a" stroke-width="1"/>
+<polygon points="194,83.25 191.75,78.25 196.25,78.25" fill="#1a1a1a" stroke="none" stroke-width="0.8" stroke-linejoin="round"/>
+<polyline points="353,57.25 353,67.25 274,67.25" fill="none" stroke="#1a1a1a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="274" y1="67.25" x2="274" y2="78.25" stroke="#1a1a1a" stroke-width="1"/>
+<polygon points="274,83.25 271.75,78.25 276.25,78.25" fill="#1a1a1a" stroke="none" stroke-width="0.8" stroke-linejoin="round"/>
+<rect x="84" y="83.25" width="300" height="45.25" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="1"/>
+<text x="234" y="98.27" font-size="9" text-anchor="middle" fill="#1a1a1a" font-weight="bold">Net the two results against each other</text>
+<text x="234" y="108.74" font-size="8" text-anchor="middle" fill="#1a1a1a">Only when one result is a gain and the other a loss. Two gains, or two losses,</text>
+<text x="234" y="118.74" font-size="8" text-anchor="middle" fill="#1a1a1a">keep their own character.</text>
+<circle cx="94" cy="93.25" r="7" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="0.8"/>
+<text x="94" y="96.13" font-size="8" text-anchor="middle" fill="#ffffff" font-weight="bold">3</text>
+<line x1="84" y1="140.5" x2="384" y2="140.5" stroke="#1a1a1a" stroke-width="1"/>
+<line x1="234" y1="128.5" x2="234" y2="140.5" stroke="#1a1a1a" stroke-width="1"/>
+<line x1="84" y1="140.5" x2="84" y2="149.5" stroke="#1a1a1a" stroke-width="1"/>
+<polygon points="84,154.5 81.75,149.5 86.25,149.5" fill="#1a1a1a" stroke="none" stroke-width="0.8" stroke-linejoin="round"/>
+<rect x="14" y="154.5" width="140" height="49.5" rx="7" fill="#d9d9d9" stroke="#1a1a1a" stroke-width="1.8"/>
+<text x="84" y="167.52" font-size="9" text-anchor="middle" fill="#1a1a1a" font-weight="bold">Net long-term gain</text>
+<text x="84" y="177.6" font-size="7.5" text-anchor="middle" fill="#1a1a1a">Above any net short-term loss, it is net</text>
+<text x="84" y="186.98" font-size="7.5" text-anchor="middle" fill="#1a1a1a">capital gain: taxed at the lower capital</text>
+<text x="84" y="196.35" font-size="7.5" text-anchor="middle" fill="#1a1a1a">gain rates</text>
+<line x1="234" y1="140.5" x2="234" y2="149.5" stroke="#1a1a1a" stroke-width="1"/>
+<polygon points="234,154.5 231.75,149.5 236.25,149.5" fill="#1a1a1a" stroke="none" stroke-width="0.8" stroke-linejoin="round"/>
+<rect x="164" y="154.5" width="140" height="49.5" rx="7" fill="#d9d9d9" stroke="#1a1a1a" stroke-width="1.8"/>
+<text x="234" y="176.9" font-size="9" text-anchor="middle" fill="#1a1a1a" font-weight="bold">Net short-term gain</text>
+<text x="234" y="186.98" font-size="7.5" text-anchor="middle" fill="#1a1a1a">Taxed at ordinary income rates</text>
+<line x1="384" y1="140.5" x2="384" y2="149.5" stroke="#1a1a1a" stroke-width="1"/>
+<polygon points="384,154.5 381.75,149.5 386.25,149.5" fill="#1a1a1a" stroke="none" stroke-width="0.8" stroke-linejoin="round"/>
+<rect x="314" y="154.5" width="140" height="49.5" rx="7" fill="#d9d9d9" stroke="#1a1a1a" stroke-width="1.8"/>
+<text x="384" y="167.52" font-size="9" text-anchor="middle" fill="#1a1a1a" font-weight="bold">Overall net loss</text>
+<text x="384" y="177.6" font-size="7.5" text-anchor="middle" fill="#1a1a1a">Deduct up to $3,000 against other</text>
+<text x="384" y="186.98" font-size="7.5" text-anchor="middle" fill="#1a1a1a">income ($1,500 married filing</text>
+<text x="384" y="196.35" font-size="7.5" text-anchor="middle" fill="#1a1a1a">separately)</text>
+<line x1="384" y1="204" x2="384" y2="221" stroke="#1a1a1a" stroke-width="1"/>
+<polygon points="384,226 381.75,221 386.25,221" fill="#1a1a1a" stroke="none" stroke-width="0.8" stroke-linejoin="round"/>
+<rect x="314" y="226" width="140" height="58.88" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="1"/>
+<text x="384" y="239.02" font-size="9" text-anchor="middle" fill="#1a1a1a" font-weight="bold">Carryover</text>
+<text x="384" y="249.1" font-size="7.5" text-anchor="middle" fill="#1a1a1a">The unused loss carries forward with</text>
+<text x="384" y="258.48" font-size="7.5" text-anchor="middle" fill="#1a1a1a">no time limit and keeps its short-term</text>
+<text x="384" y="267.85" font-size="7.5" text-anchor="middle" fill="#1a1a1a">or long-term character. This year's</text>
+<text x="384" y="277.23" font-size="7.5" text-anchor="middle" fill="#1a1a1a">deduction uses up short-term loss first.</text>
+<rect x="14" y="226" width="284" height="58.88" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.8" stroke-dasharray="4 2"/>
+<text x="19" y="239.02" font-size="9" text-anchor="start" fill="#1a1a1a" font-weight="bold">Worked example (single, 2026)</text>
+<text x="19" y="249.1" font-size="7.5" text-anchor="start" fill="#1a1a1a">Net short-term loss 5,000 and net long-term loss 2,000: two losses, nothing to</text>
+<text x="19" y="258.48" font-size="7.5" text-anchor="start" fill="#1a1a1a">cross-net. Together they are a net capital loss of 5,000 + 2,000 = 7,000. Deduct</text>
+<text x="19" y="267.85" font-size="7.5" text-anchor="start" fill="#1a1a1a">3,000, taken from the short-term loss first. Carry to 2027: short-term 5,000 - 3,000</text>
+<text x="19" y="277.23" font-size="7.5" text-anchor="start" fill="#1a1a1a">= 2,000, and long-term 2,000.</text>
+<text x="14" y="300.88" font-size="7.5" text-anchor="start" fill="#1a1a1a" font-style="italic">Badges 1 to 3 are the netting steps; rounded boxes are the possible results. Two gains can both occur, each taxed at its own rates.</text>
+</svg>

@@ -110,3 +110,7 @@
 - Waiting on the user: paperback price ($34.99 vs $39.99), SME pass, exact category nodes in the KDP picker.
 
 2026-11-12 (upload): user approved cover B + $39.99. Keywords replaced after deep research (7 new boxes, KDP-LISTING.md). Paperback 2YET0V2PXHC, ISBN 9798142025524, 8.5x11 glossy, KDP print $6.22, royalty $17.77, ED ON $9.78 — SUBMITTED, In review. Categories PB: HVAC (KDP shows it under Home Improvement path), Test Prep › Professional › Vocational Tests, Study Guides. Kindle A1L4DMWTG8KV8Y: DOCX processed, cover, DRM, AI, alt text All, Select, 70%, $12.99 ($8.97), categories Civil › Construction › HVAC / Careers › Vocational Tests / Study Guides — Publish fails with the same generic "fix the highlighted error(s)" bug as CRCST Kindle; stays Draft. Support email sent 2026-11-12 ~15:53 IST (Book status topic) covering both eBooks; reply in Message Center.
+
+2026-11-13: paperback LIVE, ASIN B0HRFF4N2W. Kindle A1L4DMWTG8KV8Y retried with the paperback live → same generic publish error (so not caused by the paperback being in review). CRCST Kindle retried too, same. Support cases 52907600 + 52909579 still "New". User chose to wait for support; possible test later = publish without KDP Select.
+
+2026-11-13: Kindle A1L4DMWTG8KV8Y SUBMITTED (In review) after the cover re-upload fix. Both formats done.

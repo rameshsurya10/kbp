@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Figure F2: what Form 2848 (power of attorney) and Form 8821 (tax information authorization) let the named person do, row by row, with a drawn check mark for yes and a cross for no. Original illustration by the author (EA3-2026, figures/build_svgs.py). -->
+<!-- Form 2848 named representatives and default authority: i2848 (Line 2; Authority Granted); line 5a extra acts and line 5b withheld acts: f2848 (lines 5a, 5b); line 6 retention: f2848 (line 6), cfr26_601_505 (a)(1). Form 8821 purpose and limits: i8821 (Purpose of Form); line 5 retention: i8821 (Line 5). Filing Form 2848 does not revoke Form 8821: i2848 (Line 6). CAF records powers of attorney and tax information authorizations for matters tied to a tax period: cfr26_601_506 (d)(1), (d)(3)(i). No refund check endorsement: i2848 (Authority Granted); i8821 (Purpose of Form). Not a form facsimile: no form layout or line art is drawn. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 468 271" width="468pt" height="271pt" font-family="'Liberation Sans', Arial, Helvetica, sans-serif">
+<title>Figure F2: what Form 2848 (power of attorney) and Form 8821 (tax information authorization) let the named person do, row by row, with a drawn check mark for yes and a cross for no.</title>
+<defs><pattern id="hatch" patternUnits="userSpaceOnUse" width="5" height="5"><rect width="5" height="5" fill="#ffffff"/><path d="M0,5 L5,0 M-1,1 L1,-1 M4,6 L6,4" stroke="#4d4d4d" stroke-width="0.9"/></pattern><pattern id="hatchlight" patternUnits="userSpaceOnUse" width="6" height="6"><rect width="6" height="6" fill="#ffffff"/><path d="M0,0 L6,6 M-1,5 L1,7 M5,-1 L7,1" stroke="#8c8c8c" stroke-width="0.7"/></pattern><pattern id="cross" patternUnits="userSpaceOnUse" width="5" height="5"><rect width="5" height="5" fill="#ffffff"/><path d="M0,0 L5,5 M5,0 L0,5" stroke="#4d4d4d" stroke-width="0.7"/></pattern><pattern id="hlines" patternUnits="userSpaceOnUse" width="8" height="4"><rect width="8" height="4" fill="#ffffff"/><path d="M0,2 L8,2" stroke="#8c8c8c" stroke-width="0.8"/></pattern><pattern id="dots" patternUnits="userSpaceOnUse" width="6" height="6"><rect width="6" height="6" fill="#ffffff"/><circle cx="1.5" cy="1.5" r="0.8" fill="#8c8c8c"/><circle cx="4.5" cy="4.5" r="0.8" fill="#8c8c8c"/></pattern></defs>
+<rect x="0" y="0" width="468" height="271" fill="#ffffff"/>
+<rect x="14" y="8" width="196" height="30" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.8"/>
+<text x="20" y="27" font-size="9" text-anchor="start" fill="#1a1a1a" font-weight="bold">What the named person may do</text>
+<rect x="214" y="8" width="122" height="30" rx="0" fill="#d9d9d9" stroke="#1a1a1a" stroke-width="1.4"/>
+<text x="275" y="20.64" font-size="9" text-anchor="middle" fill="#1a1a1a" font-weight="bold">Form 2848</text>
+<text x="275" y="30.73" font-size="7.5" text-anchor="middle" fill="#1a1a1a">Power of attorney</text>
+<rect x="340" y="8" width="114" height="30" rx="0" fill="#d9d9d9" stroke="#1a1a1a" stroke-width="1.4"/>
+<text x="397" y="20.64" font-size="9" text-anchor="middle" fill="#1a1a1a" font-weight="bold">Form 8821</text>
+<text x="397" y="30.73" font-size="7.5" text-anchor="middle" fill="#1a1a1a">Tax information authorization</text>
+<rect x="14" y="38" width="196" height="20" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.8"/>
+<rect x="214" y="38" width="122" height="20" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.8"/>
+<rect x="340" y="38" width="114" height="20" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.8"/>
+<text x="20" y="50.24" font-size="8" text-anchor="start" fill="#1a1a1a">Who may be named</text>
+<text x="220" y="50.1" font-size="7.5" text-anchor="start" fill="#1a1a1a">Individuals eligible to practice</text>
+<text x="346" y="50.1" font-size="7.5" text-anchor="start" fill="#1a1a1a">Any individual or entity</text>
+<rect x="14" y="58" width="196" height="30" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.8"/>
+<rect x="214" y="58" width="122" height="30" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.8"/>
+<rect x="340" y="58" width="114" height="30" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.8"/>
+<text x="20" y="70.24" font-size="8" text-anchor="start" fill="#1a1a1a">See and receive the client's confidential tax</text>
+<text x="20" y="80.24" font-size="8" text-anchor="start" fill="#1a1a1a">information</text>
+<polyline points="220.25,73.25 222.5,75.5 226.5,70.5" fill="none" stroke="#1a1a1a" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="232" y="75.1" font-size="7.5" text-anchor="start" fill="#1a1a1a">Yes</text>
+<polyline points="346.25,73.25 348.5,75.5 352.5,70.5" fill="none" stroke="#1a1a1a" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="358" y="75.1" font-size="7.5" text-anchor="start" fill="#1a1a1a">Yes</text>
+<rect x="14" y="88" width="196" height="20" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.8"/>
+<rect x="214" y="88" width="122" height="20" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.8"/>
+<rect x="340" y="88" width="114" height="20" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.8"/>
+<text x="20" y="100.24" font-size="8" text-anchor="start" fill="#1a1a1a">Speak for the client and argue a position</text>
+<polyline points="220.25,98.25 222.5,100.5 226.5,95.5" fill="none" stroke="#1a1a1a" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="232" y="100.1" font-size="7.5" text-anchor="start" fill="#1a1a1a">Yes</text>
+<line x1="347" y1="96" x2="351" y2="100" stroke="#1a1a1a" stroke-width="1.3"/>
+<line x1="347" y1="100" x2="351" y2="96" stroke="#1a1a1a" stroke-width="1.3"/>
+<text x="358" y="100.1" font-size="7.5" text-anchor="start" fill="#1a1a1a">No</text>
+<rect x="14" y="108" width="196" height="28.75" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.8"/>
+<rect x="214" y="108" width="122" height="28.75" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.8"/>
+<rect x="340" y="108" width="114" height="28.75" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.8"/>
+<text x="20" y="124.61" font-size="8" text-anchor="start" fill="#1a1a1a">Sign agreements, consents and waivers</text>
+<polyline points="220.25,122.62 222.5,124.88 226.5,119.88" fill="none" stroke="#1a1a1a" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="232" y="119.79" font-size="7.5" text-anchor="start" fill="#1a1a1a">Yes, unless line 5b withholds</text>
+<text x="232" y="129.16" font-size="7.5" text-anchor="start" fill="#1a1a1a">it</text>
+<line x1="347" y1="120.38" x2="351" y2="124.38" stroke="#1a1a1a" stroke-width="1.3"/>
+<line x1="347" y1="124.38" x2="351" y2="120.38" stroke="#1a1a1a" stroke-width="1.3"/>
+<text x="358" y="124.47" font-size="7.5" text-anchor="start" fill="#1a1a1a">No</text>
+<rect x="14" y="136.75" width="196" height="20" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.8"/>
+<rect x="214" y="136.75" width="122" height="20" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.8"/>
+<rect x="340" y="136.75" width="114" height="20" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.8"/>
+<text x="20" y="148.99" font-size="8" text-anchor="start" fill="#1a1a1a">Substitute or add a representative</text>
+<polyline points="220.25,147 222.5,149.25 226.5,144.25" fill="none" stroke="#1a1a1a" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="232" y="148.85" font-size="7.5" text-anchor="start" fill="#1a1a1a">Only if line 5a grants it</text>
+<line x1="347" y1="144.75" x2="351" y2="148.75" stroke="#1a1a1a" stroke-width="1.3"/>
+<line x1="347" y1="148.75" x2="351" y2="144.75" stroke="#1a1a1a" stroke-width="1.3"/>
+<text x="358" y="148.85" font-size="7.5" text-anchor="start" fill="#1a1a1a">No</text>
+<rect x="14" y="156.75" width="196" height="30" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.8"/>
+<rect x="214" y="156.75" width="122" height="30" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.8"/>
+<rect x="340" y="156.75" width="114" height="30" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.8"/>
+<text x="20" y="168.99" font-size="8" text-anchor="start" fill="#1a1a1a">Recorded on the CAF for matters tied to a tax</text>
+<text x="20" y="178.99" font-size="8" text-anchor="start" fill="#1a1a1a">period</text>
+<polyline points="220.25,172 222.5,174.25 226.5,169.25" fill="none" stroke="#1a1a1a" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="232" y="173.85" font-size="7.5" text-anchor="start" fill="#1a1a1a">Yes</text>
+<polyline points="346.25,172 348.5,174.25 352.5,169.25" fill="none" stroke="#1a1a1a" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="358" y="173.85" font-size="7.5" text-anchor="start" fill="#1a1a1a">Yes</text>
+<rect x="14" y="186.75" width="196" height="30" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.8"/>
+<rect x="214" y="186.75" width="122" height="30" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.8"/>
+<rect x="340" y="186.75" width="114" height="30" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.8"/>
+<text x="20" y="198.99" font-size="8" text-anchor="start" fill="#1a1a1a">A new form revokes earlier ones of the same type</text>
+<text x="20" y="208.99" font-size="8" text-anchor="start" fill="#1a1a1a">for the same matters</text>
+<polyline points="220.25,202 222.5,204.25 226.5,199.25" fill="none" stroke="#1a1a1a" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="232" y="199.16" font-size="7.5" text-anchor="start" fill="#1a1a1a">Yes, unless line 6 keeps</text>
+<text x="232" y="208.54" font-size="7.5" text-anchor="start" fill="#1a1a1a">them</text>
+<polyline points="346.25,202 348.5,204.25 352.5,199.25" fill="none" stroke="#1a1a1a" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="358" y="199.16" font-size="7.5" text-anchor="start" fill="#1a1a1a">Yes, unless line 5 keeps</text>
+<text x="358" y="208.54" font-size="7.5" text-anchor="start" fill="#1a1a1a">them</text>
+<rect x="14" y="216.75" width="196" height="20" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.8"/>
+<rect x="214" y="216.75" width="122" height="20" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.8"/>
+<rect x="340" y="216.75" width="114" height="20" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.8"/>
+<text x="20" y="228.99" font-size="8" text-anchor="start" fill="#1a1a1a">Endorse or cash a refund check</text>
+<line x1="221" y1="224.75" x2="225" y2="228.75" stroke="#1a1a1a" stroke-width="1.3"/>
+<line x1="221" y1="228.75" x2="225" y2="224.75" stroke="#1a1a1a" stroke-width="1.3"/>
+<text x="232" y="228.85" font-size="7.5" text-anchor="start" fill="#1a1a1a">Never</text>
+<line x1="347" y1="224.75" x2="351" y2="228.75" stroke="#1a1a1a" stroke-width="1.3"/>
+<line x1="347" y1="228.75" x2="351" y2="224.75" stroke="#1a1a1a" stroke-width="1.3"/>
+<text x="358" y="228.85" font-size="7.5" text-anchor="start" fill="#1a1a1a">Never</text>
+<text x="14" y="252.75" font-size="7.5" text-anchor="start" fill="#1a1a1a" font-style="italic">A check mark means yes and a cross means no. Filing a Form 2848 never revokes a Form 8821, and a CAF number identifies a</text>
+<text x="14" y="262.12" font-size="7.5" text-anchor="start" fill="#1a1a1a" font-style="italic">representative without being permission to practice.</text>
+</svg>

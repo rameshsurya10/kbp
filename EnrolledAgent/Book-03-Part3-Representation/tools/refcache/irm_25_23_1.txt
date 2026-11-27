@@ -1,0 +1,918 @@
+https://www.irs.gov/irm/part25/irm_25-023-001	fetched 2026-11-25
+25.23.1
+Identity Protection and Victim Assistance - Policy Guidance
+
+25.23.1.1
+Program Scope and Objectives
+
+25.23.1.1.1
+Background
+
+25.23.1.1.2
+Authority
+
+25.23.1.1.3
+Roles and Responsibilities
+
+25.23.1.1.4
+Program Management and Review
+
+25.23.1.1.5
+Program Controls
+
+25.23.1.1.6
+Terms/Definitions/Acronyms
+
+25.23.1.1.7
+Related Resources
+
+25.23.1.2
+Taxpayer Service - Accounts Management - Identity Protection Strategy and Oversight (IPSO)
+
+25.23.1.2.1
+Identity Protection (IP) Program Responsibilities
+
+25.23.1.2.2
+Identity Theft Victim Assistance (ITVA)- Program Responsibilities
+
+25.23.1.3
+Identity Theft and the IRS
+
+25.23.1.3.1
+Identity Theft in Tax Administration
+
+25.23.1.4
+IRS Employees Who May be Victims of Tax-Related Identity Theft
+
+25.23.1.4.1
+IRS Employees Who May be Victims of Non-Tax-Related Identity Theft
+
+25.23.1.5
+Identity Protection and Victim Assistance Initiatives
+
+25.23.1.5.1
+Awareness Training and Education
+
+25.23.1.5.2
+Guidance to Implement Section 1402 of the Taxpayer First Act
+
+25.23.1.6
+Data Breach - Business Entities Whose Employees or Clients PII was Breached
+
+25.23.1.7
+Taxpayers who are Victims of a Data Breach
+
+Exhibit 25.23.1-1
+Glossary of Identity Protection Terms and Definitions
+
+Exhibit 25.23.1-2
+References
+
+Part 25. Special Topics
+
+Chapter 23. Identity Protection and Victim Assistance
+
+Section 1. Identity Protection and Victim Assistance - Policy Guidance
+
+25.23.1 Identity Protection and Victim Assistance - Policy Guidance
+
+Manual Transmittal
+
+September 05, 2025
+
+Purpose
+
+(1) This transmits revised IRM 25.23.1, Identity Protection and Victim Assistance - Policy Guidance.
+
+Material Changes
+
+(1) IRM 25.23.1.1, Restructured the Internal Control section of this IRM to adhere to the Internal Control template in IRM 1.11.2.2.4.
+
+(2) IRM 25.23.1.1.2, For clarity, updated the definition of "Employment Related Identity Theft" and added definition of "Income Related Identity Theft" . IPU 25U3400 issued 06-11-2025.
+
+(3) IRM 25.23.1.1.6(1), Reworded the examples in subparagraphs "a" and "b" for clarity.
+
+(4) IRM 25.23.1.3.1, Updated the definition of "Employment Related Identity Theft" for clarity. IPU 25U3400 issued 06-11-2025.
+
+(5) IRM 25.23.1.4(1), Reworded subparagraph "c" for clarity.
+
+(6) IRM 25.23.1.6(1), Split paragraph 1 into two paragraphs for ease of reading and clarity.
+
+(7) IRM 25.23.1.7, Restructured IRM for legibility and clarity.
+
+(8) IRM 25.23.1.7(2), Added the name and phone numbers of the three major credit bureaus to subparagraph
+c
+.
+
+(9) IRM 25.23.1.7(2) Change Form number from 15337 to 15227. IPU 24U1033 issued 10-10-2024.
+
+(10) Exhibit 25.23.1-1, Updated the definition of "Employment Related Identity Theft" and added the definition of "Income Related Identity Theft" for clarity. IPU 25U3394 issued 06-09-2025.
+
+(11) Editorial changes have been made throughout the IRM for clarity. Reviewed and updated plain language, grammar, web addresses, organizational terms and titles, IRM references, and legal references, where applicable.
+
+Effect on Other Documents
+
+IRM 25.23.1,
+Identity Protection and Victim Assistance - Policy Guidance
+dated September 20, 2024 (effective October 01, 2024) is superseded and includes the following IRM Procedural Updates (IPU): IPU 24U1033 issued 10-10-2024, IPU 25U3394 issued 06-09-2025, and IPU 25U3400 issued 06-11-2025.
+
+Audience
+
+The provisions in this manual apply to all divisions, functional units, employees, and contractors within the IRS working identity theft cases.
+
+Effective Date
+
+(10-01-2025)
+
+Lucinda J. Comegys
+
+Director, Accounts Management
+
+Taxpayer Service Division
+
+25.23.1.1
+(10-01-2025)
+
+Program Scope and Objectives
+
+Purpose:
+This manual defines the mission, objectives, and governance structure of the Identity Protection and Victim Assistance Program. It provides the organizational framework for carrying out specific policies and procedures aimed at preventing identity theft (IDT), protecting taxpayers and helping victims of identity theft.
+
+Audience:
+The primary users of the IRM are anyone working identity theft inventory and helping victims of identity theft.
+
+Policy Owner:
+The Director of Accounts Management.
+
+Program Owner:
+Accounts Management - Identity Protection Strategy and Oversight (IPSO).
+
+Primary Stakeholders:
+Taxpayers who are victims of identity theft and the employees working to assist them.
+
+Program Goals:
+
+The development of short-term and long-term remedies to protect taxpayer information and make the experience of those who are already victims faster and more efficient.
+
+The development of Servicewide policy, procedures, and guidelines for the priority of recognizing, marking and acknowledging individual taxpayer claims involving identity theft.
+
+Support of IPSO activities within the scope of programs associated with identity protection.
+
+25.23.1.1.1
+(10-01-2025)
+
+Background
+
+Identity theft places a burden on its victims and presents a challenge to businesses, organizations and government agencies, including the Internal Revenue Service (IRS).
+
+The IRS combats tax-related identity theft with an aggressive strategy of prevention, detection and victim assistance. Stopping identity theft and refund fraud is a top priority for the IRS.
+
+Identity theft cases are among the most complex handled by the IRS. The IRS is continuously reviewing processes and policies to minimize the incidence of identity theft and to help those who find themselves victimized.
+
+In FY 2013, the IRS opted to develop specialized teams trained in identity theft case processing to handle the influx of tax-related identity theft cases.
+
+25.23.1.1.2
+(10-01-2025)
+
+Authority
+
+Refer to Servicewide Policies and Authorities in IRM 1.2.1.13,
+Policy Statements for Customer Account Services Activities
+, for information.
+
+The Taxpayer Advocate Service (TAS) is an
+independent
+organization within the Internal Revenue Service (IRS), led by the National Taxpayer Advocate, that helps taxpayers and protects taxpayer rights. TAS offers free help to taxpayers when a tax problem is causing a financial difficulty, when they’ve tried and been unable to resolve their issue with the IRS, or when they believe an IRS system, process, or procedure just isn't working as it should. TAS strives to ensure that every taxpayer is treated fairly and knows and understands their rights under the Taxpayer Bill of Rights. TAS has at least one taxpayer advocate office located in every state, the District of Columbia, and Puerto Rico.
+
+The
+Taxpayer Bill of Rights
+(TBOR) lists rights that already existed in the tax code, putting them in plain language and grouping them into 10 fundamental rights. Employees are responsible for being familiar with and acting in accordance with taxpayer rights. See IRC 7803(a)(3),
+Execution of Duties in Accord with Taxpayer Rights
+.
+
+IRC 6103(e)(6) of the Internal Revenue Code authorizes the IRS to provide a redacted copy of a fraudulent return to an identity theft victim listed as the primary or secondary taxpayer.
+
+25.23.1.1.3
+(10-01-2025)
+
+Roles and Responsibilities
+
+The Taxpayer Services Commissioner has overall responsibility for the policy related to this IRM which is published on a yearly basis.
+
+Additional information is found in IRM 1.1.13.6.3,
+Accounts Management (AM)
+, and IRM 21.1.1,
+Accounts Management and Compliance Services Overview
+.
+
+25.23.1.1.4
+(10-01-2025)
+
+Program Management and Review
+
+Program Reports:
+For reports concerning quality, inventory, aged listing, refer to IRM 1.4.16,
+Accounts Management Guide for Managers
+. Aged listings can also be reviewed by accessing Control Data Analysis, Project PCD. They are located on the Control-D/Web Access server, which has a login program control.
+
+Program Effectiveness:
+Program Effectiveness is determined by Accounts Management’s employees successfully using IRM guidelines to perform necessary account actions and duties effectively and efficiently.
+
+25.23.1.1.5
+(10-01-2025)
+
+Program Controls
+
+Goals, measures and operating guidelines are provided in the yearly Program Letter. Quality data and guidelines for measurement is referenced in IRM 21.10.1,
+Embedded Quality (EQ) Program for Accounts Management, Campus Compliance, Field Assistance, Tax Exempt/Government Entities, Return Integrity and Compliance Services (RICS) and Electronic Products and Services Support
+.
+
+25.23.1.1.6
+(10-01-2025)
+
+Terms/Definitions/Acronyms
+
+IMF Identity Theft -
+When someone wrongfully uses a taxpayer’s or dependent's identifying information without authority.
+
+Tax-Related Identity Theft:
+A taxpayer’s or dependent’s personal information is used without their knowledge or permission to file a tax return.
+
+Example:
+
+The taxpayer attempts to file a tax return but can’t because a tax return was filed using their Taxpayer Identification Number (TIN) for the same period.
+
+Example:
+
+The dependent’s legal guardian attempts to file a tax return but can’t because their dependent’s SSN was used on a tax return filed for the same tax period. The taxpayer has no knowledge of anyone else eligible to use that person as a dependent for tax purposes.
+
+Non-Tax-Related Identity Theft:
+A taxpayer’s or dependent’s personal information was used without their permission for purposes other than tax administration.
+
+Example:
+
+The taxpayer says their credit card was stolen or bank account was compromised.
+
+Employment-Related Identity Theft:
+The TC 971 AC 525 indicator code is systemically applied to the valid SSN owner’s account when IRS identifies an ≡ ≡ ≡ ≡ ≡ ≡ mismatch involving the taxpayer’s SSN. An ≡ ≡ ≡ ≡ ≡ mismatch occurs when the ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡
+
+Income-Related Identity Theft:
+The taxpayer’s SSN and/or other personal information has been used to obtain or maintain employment. Their SSN may be used to report income on a Form W-2 which may result in an erroneous assessment of income. Employment related identity theft is considered “non-tax” related because it does not involve the filing of a fraudulent tax return. However, the income generated by the person using the SSN may have a tax account impact if it results in the assessment of additional tax if not identified and treated prior to the assessment.
+
+Example:
+
+The taxpayer calls the IRS inquiring about a CP 2000 they received, questioning income they have no knowledge of. After further research, the Contact Service Representative (CSR) determines the income in question is a result of income reported under the taxpayer’s TIN. The taxpayer suspects they may be a victim of identity theft.
+
+BMF Identity Theft -
+Is defined as creating, using, or attempting to use a business’ identifying information without authority to obtain tax benefits:
+
+Example:
+
+Identity Theft:
+An identity thief files a business tax return (Form 1120, Form 720, etc.), using the Employer Identification Number (EIN) of an active or inactive business without the permission or knowledge of the EIN’s owner, to obtain a fraudulent refund.
+
+Example:
+
+Identity Theft:
+An identity thief, using the Employer Identification Number (EIN) of an active or inactive business without the permission or knowledge of the EIN’s owner, files bogus Forms 941 and/or W-2s to support bogus Form(s) 1040 claiming a fraudulent refund.
+
+Example:
+
+Identity Theft:
+An identity thief fraudulently obtains an EIN, using the name and SSN of another individual as the responsible party, without their approval or knowledge, to file fraudulent tax returns (Form 941, Form 1120, Form 1041, etc.), obtain a refund, or further perpetuate individual identity theft or refund fraud.
+
+Determination of Identity Theft -
+If the IMF or BMF taxpayer submits a valid claim or the IRS identifies an incident through an analysis of the taxpayer’s account or from other sources, a determination is made that identity theft has occurred. At that point, the IRS should take an action on the taxpayer’s account. For identity theft determination purposes, an "action on the account" refers to the placement of a tax or non-tax related identity theft indicator.
+
+Preparer Misconduct -
+Return preparer misconduct involves the orchestrated preparation and filing of false income tax returns (in either paper or electronic form), including Form 1040-X, by unscrupulous preparer who may change direct deposit information or claim, for example:
+
+Inflated personal or business expenses;
+
+False deductions;
+
+Unallowable credits;
+
+Excessive exemptions; or
+
+Fraudulent tax credits such as the Earned Income Tax Credit (EITC).
+
+The preparer's clients may or may not have knowledge of the false expenses, deductions, exemptions and/or credits shown on their tax returns.
+
+Example:
+
+A taxpayer used a preparer in 2023 to prepare and file Form 1040. The preparer changed the return by increasing the withholding tax claimed and diverted the resulting refund into the preparer’s personal account. This is preparer misconduct. The AC 504 is input with a Return Preparer Misconduct (RPM) related MISC. Code For cases involving return preparer misconduct, refer to IRM 25.24,
+Return Preparer Misconduct Program
+, for guidance.
+
+Note:
+
+Refer to your functional IRM for guidance on resolving preparer misconduct cases.
+
+Personally Identifiable Information (PII) -
+Any information about an individual maintained by an agency, including (1) any information that can be used to distinguish or trace an individual’s identity, such as name, SSN, date and place of birth, mother’s maiden name, or biometric records; and (2) any other information that is linked or linkable to an individual, such as medical, educational, financial, and employment information. Safeguarding and preventing the unauthorized disclosure of PII is a responsibility that is shared by all Internal Revenue Service (IRS) employees and contractors. Lost or disclosed PII may be used to perpetrate identity theft or other forms of fraud if the information falls into unauthorized hands. The definition of personally identifiable information is provided by OMB 07-16. For further information about PII, see the Personally Identifiable Information page in the Disclosure and Privacy Knowledge Base.
+
+Incident -
+The term “incident” refers to an occurrence or event involving identity theft as it applies to a specific tax year(s) as reported by the taxpayer.
+
+Data Breach -
+Is an unauthorized release of PII. Not all data breaches impose a risk to tax-related identity theft. For internal data breaches, refer to IRM 10.5.4.5,
+IRS Data Breach Tracking Indictor - Objectives
+.
+
+For a full listing of Identity Protection terms, see
+Exhibit 25.23.1-1
+,
+Glossary of Identity Protection Terms and Definition
+.
+
+25.23.1.1.7
+(10-01-2025)
+
+Related Resources
+
+Throughout
+IRM 25.23.1
+,
+Identity Protection and Victim Assistance - Policy Guidance
+, there are links/references to other IRMs for handling program specific issues.
+
+Employees are responsible for familiarizing themselves with and utilizing all linked/referenced IRMs, as appropriate. This includes, but is not limited to sections, within the following:
+
+IRM 2,
+Information Technology
+
+IRM 3,
+Submission Processing
+
+IRM 4,
+Examining Process
+
+IRM 5,
+Collecting Process
+
+IRM 10.5,
+Privacy and Information Protection
+
+IRM 11.3,
+Disclosure of Official Information
+
+IRM 13,
+Taxpayer Advocate Service
+
+IRM 20,
+Penalty and Interest
+
+IRM 21,
+Customer Account Services
+
+IRM 25,
+Special Topics
+
+In addition, this IRM links to these Identity Theft Victim Assistance (IDTVA) function specific IRMs
+
+IRM 25.23.2,
+Identity Protection and Victim Assistance - General Case Processing
+
+IRM 25.23.3,
+IMF Non-Tax-Related IDT and Specialized Programs
+
+IRM 25.23.4,
+IDTVA Paper Process
+
+IRM 25.23.9,
+Business Master File (BMF) Identity Theft Processing
+
+IRM 25.23.10,
+Compliance Identity Theft Case Processing
+
+IRM 25.23.11,
+Business Master File (BMF) Identity Theft Procedures for Accounts Management
+
+IRM 25.23.12,
+IMF Identity Theft Toll-Free Guidance
+
+IRM 25.23.13,
+Income Related Identity Theft
+
+IRM 25.24.1,
+Return Preparer Misconduct Victim Assistance - General Overview
+
+IRM 25.24.2,
+Return Preparer Misconduct Victim Assistance Specialized Accounts Management Processing
+
+25.23.1.2
+(10-01-2024)
+
+Taxpayer Service - Accounts Management - Identity Protection Strategy and Oversight (IPSO)
+
+In FY 2015, the IRS opted to consolidate Identity Theft (IDT) Operations to improve accountability, efficiency, and timeliness. This organizational structure will provide unified leadership and improve program oversight.
+
+Identity theft creates a heavy financial and emotional toll on its victims and severely burdens our economy. The IRS is focused on prevention and assistance activities including a comprehensive approach to protecting taxpayer information. The IRS will enhance efforts through three primary goals:
+
+Victim Assistance
+
+Outreach
+
+Prevention
+
+Taxpayer Service (TS) Identity Protection Strategy and Oversight (IPSO)
+supports service wide efforts to recognize and resolve identity theft issues while striving to provide a uniform and consistent approach to victim assistance. IPSO maintains enterprise governance over identity protections and victim assistance.
+
+Identity Protection (IP) Headquarters
+is a headquarters operation that reports through the IPSO manager to Accounts Management leadership. The organization supports service wide identity protection and victim assistance through:
+
+The development of short-term and long-term remedies to protect taxpayer information and make the experience of those who are already victims faster and more efficient.
+
+The development of service wide policy, procedures, and guidelines for the priority of recognizing, marking and acknowledging individual taxpayer claims involving identity theft.
+
+Support of IPSO activities within the scope of programs associated with identity protection.
+
+Identity Theft Victim Assistance (ITVA) Headquarters
+is a headquarters operation that reports through the IPSO manager to Accounts Management leadership. This organization supports the IDTVA organization through:
+
+The development of ITVA policy, procedures, and guidelines for resolving individual taxpayer accounts involving identity theft or return preparer misconduct.
+
+Support IPSO activities within the scope of programs associated with victim assistance.
+
+Evaluation of legislative changes in current policy decisions, process improvement suggestions, technical advice, and other sources to write or revise IRM procedures.
+
+Completion of reviews of IDTVA (IDT & RPM), and TPP Toll-free operations to ensure victims or customers of those functions receive timely and accurate actions, identify trends, receive input on above stated guidance, make recommendations and resolving issues at the earliest possible point.
+
+Identity Theft Victim Assistance (IDTVA)
+is an organization that combines the skills of Accounts Management and Compliance within one organizational framework to resolve post-processing identity theft cases while focusing on the customer's experience. There are three major functional components of IDTVA:
+
+IDTVA-Identity Protection Specialized Inventory Program
+- plays an integral role in daily operations. Inventories include: Processing non-tax-related identity theft claims (IDT4), requests for copies of Fraudulent Tax Returns (IDT7), applications for an IP PIN (IDTX) , and performing global review account reviews (GRVW).
+
+IDTVA-Accounts (A)
+- resolves tax-related identity theft cases discovered or reported in normal Accounts Management casework, such as duplicate filing conditions.
+
+IDTVA Specialties
+- resolves tax-related identity theft cases discovered or reported in normal Campus Compliance casework, such as replies to Exam, AUR, and ACS notices.
+
+The following Functions, which are responsible for publishing guidance to address/resolve incidents of IDT discovered in their processing, are not within the current framework of IDTVA:
+
+Appeals
+
+Criminal Investigation (CI)
+
+Combined Annual Wage Reporting (CAWR)
+
+Field Assistance
+
+Field Collection
+
+Field Exam
+
+Large Business and International (LBI)
+
+Return Integrity and Compliance Services (RICS) - Taxpayer Protection Program (TPP) and Integrity Verification Operations (IVO)
+
+Submission Processing (SP)
+
+25.23.1.2.1
+(09-17-2019)
+
+Identity Protection (IP) Program Responsibilities
+
+IPSO maintains enterprise-wide identity protection program oversight. This includes internal outreach to all Business Operating Divisions to ensure the established policies are implemented and supported Servicewide.
+
+IPSO has the following specific responsibilities related to administering the Identity Protection Program in the IRS:
+
+Building programs to reduce incidents of identity theft such as the Identity Protection Personal Identification Number (IP PIN) and the identity theft unpostable process.
+
+Defining, communicating, and assigning responsibility for the IRS' substantiated identity theft incident tracking program.
+
+Raising taxpayer awareness of identity theft techniques through outreach.
+
+Reducing taxpayer burden and improving service options while addressing and resolving identity theft cases.
+
+Protecting Treasury revenue by identifying suspicious filings before the refunds are generated.
+
+Increasing operational efficiency of the IRS by detecting and processing reported identity theft incidents as early and consistently as possible.
+
+Identifying emerging trends and developing appropriate strategies and responses.
+
+Developing, defining, monitoring, and executing identity theft policies and procedures.
+
+Participating in risk assessments on IRS business processes, where appropriate.
+
+Communicating and coordinating with both internal and external stakeholders (such as the Federal Trade Commission) to ensure consistency regarding identity theft issues.
+
+Determining identity theft performance measures to assess the effectiveness of the program and identity theft initiatives throughout the IRS and making recommendations for improvement as appropriate.
+
+Overseeing the maintenance, publication, and conveyance of the Servicewide identity theft guidance via the Identity Protection and Victim Assistance Internal Revenue Manual (IRM), ensuring that the information contained remains current.
+
+Conducting identity theft program reviews, which include, but are not limited to: IRM reviews to verify procedural consistency; and closed case reviews to ensure adherence to Servicewide policies and procedures.
+
+Evaluating new technologies and assessing benefits for use in identity theft initiatives.
+
+25.23.1.2.2
+(09-22-2016)
+
+Identity Theft Victim Assistance (ITVA)- Program Responsibilities
+
+The mission of Identity Theft Victim Assistance (ITVA) is to develop policy, procedures, and guidelines for resolving individual taxpayer accounts upon contact from a victim of identity theft (IDT) or Return Preparer Misconduct (RPM). ITVA issues guidance for:
+
+Researching accounts based on a return or claim from an apparent victim
+
+Correcting accounts when IDT or RPM is substantiated, and
+
+Communicating with victims
+
+To accomplish the mission, ITVA:
+
+Supports all activities identified by Identity Protection Strategy and Oversight (IPSO) with specific purview of programs associated with victim assistance.
+
+Evaluates legislative changes, current policy decisions, process improvement suggestions, technical advice, and other sources to write or revise IRM procedures.
+
+IDTVA employees are located at various campus locations. Refer to IRM 25.23.4,
+IDTVA Paper Process
+, for IDTVA campus locations and groups.
+
+25.23.1.3
+(10-01-2024)
+
+Identity Theft and the IRS
+
+Identity theft occurs when someone uses an individual’s personal information, such as name, SSN, or other identifying information without permission or knowledge, to commit fraud or other crimes.
+
+For victim assistance, there are two types of Identity Theft:
+
+Identity Theft in Tax Administration
+, or
+Tax-Related Identity Theft
+: Identity theft with a direct effect on the taxpayer’s filing and payment requirements, such as their ability to file a tax return, receive a refund or take other actions associated with these responsibilities. Tax-related identity theft is most often associated with the theft of a taxpayer’s SSN.
+IRM 25.23.1.3.1
+,
+Identity Theft in Tax Administration
+,
+
+Non-Tax-Related Identity Theft:
+The taxpayer experiences an incident, such as becoming a victim of a data breach from their medical office or a lost wallet or stolen purse - which may place them at risk of identity theft related to their credit or finances - but there is no direct effect on tax administration at that time.
+
+Taxpayers may notify the IRS when they believe they have experienced an identity theft incident. In these instances, taxpayers must make a claim, and in some cases, provide additional information to establish that they are identity theft victims.
+
+Identity theft often leaves its victims feeling helpless and distraught. IRS employees should exercise empathy in dealing with victims. Refer to IRM 25.23.2.2.1,
+Taxpayer Interaction
+, for additional information. The Taxpayer Bill of Rights (TBOR), lists rights that already existed in the tax code, putting them in simple language and grouping them into 10 fundamental rights. Employees are responsible for being familiar with and acting in accord with taxpayer rights. See IRC 7803 (a)(3),
+Execution of Duties in Accord with Taxpayer Rights
+. For additional information about the TBOR, see http://www.irs.gov/taxpayer-bill of rights
+
+Identity theft cases will be prioritized and worked expeditiously.
+
+25.23.1.3.1
+(06-11-2025)
+
+Identity Theft in Tax Administration
+
+Tax-Related Identity theft can affect tax administration in four primary ways:
+
+Employment Related
+- A TC 971 AC 525 indicator code is systemically applied to the valid SSN owner’s account when IRS identifies an ≡ ≡ ≡ ≡ ≡ ≡ ≡ mismatch involving the taxpayer’s SSN.
+
+Income Related
+- This occurs when the identity thief uses the victim’s SSN to obtain employment, resulting in what may appear as unreported income under the victim's account.
+
+Refund Related
+- This occurs when the identity thief uses the victim’s SSN to file a false federal income tax return to obtain a refund (or Economic Impact Payment (EIP)). If the thief files before the victim, the victim may not receive his or her refund within a reasonable time frame.
+
+Business Related
+- Business Master File (BMF) identity theft is defined as creating, using or attempting to use a business’s identifying information, without authority, to obtain tax benefits.
+
+25.23.1.4
+(10-01-2025)
+
+IRS Employees Who May be Victims of Tax-Related Identity Theft
+
+IRS employees who believe they may be victims of tax-related identity theft should take the following actions:
+
+File Form 14039 | Internal Revenue Service (irs.gov)
+
+Note:
+
+Be sure to write legibly and follow the instructions on the form.
+
+Contact your local Treasury Inspector General for Tax Administration (TIGTA) office immediately, in person or by phone at 800-366-4484
+
+If you receive an IRS notice that you believe indicates identity theft, call the number on the notice as soon as possible.
+
+Contact TIGTA immediately, if you believe someone is using your information to impersonate an IRS employee, or if you suspect an IRS employee may be involved in your identity theft
+
+Visit Identity Theft Central and IRM 25.23.2.2.1,
+Taxpayer Interaction
+, for additional information and resources.
+
+Reminder:
+
+If an employee’s tax account is accessed, Form 11377,
+Taxpayer Data Access
+, must be completed and submitted.
+
+25.23.1.4.1
+(10-01-2024)
+
+IRS Employees Who May be Victims of Non-Tax-Related Identity Theft
+
+IRS employees who believe they may be victims of non-tax related identity theft should take the following actions:
+
+Obtain an IP PIN online at www.irs.gov/ippin or by using an alternative method. IRM 25.23.2.9.1,
+Participating in the IP PIN Program
+.
+
+Establish an account with Social Security Administration (SSA) to review earnings records.
+
+Contact one of the three major credit bureaus: Equifax at 888-378-4329, Experian at 888-397-3742, or TransUnion at 800-916-8800.
+
+Reminder:
+
+If an employee’s tax account is accessed, Form 11377,
+Taxpayer Data Access
+, must be completed and submitted.
+
+25.23.1.5
+(09-17-2019)
+
+Identity Protection and Victim Assistance Initiatives
+
+The IRS established and expanded initiatives to address identity theft in tax administration which includes:
+
+Identity Theft Training
+
+25.23.1.5.1
+(03-04-2020)
+
+Awareness Training and Education
+
+IPSO maintains the annual employee awareness training.
+
+Presently IPSO maintains two Integrated Talent Management (ITM) courses:
+
+Identity Theft Awareness Briefing (ITM Course Number 43113)
+– is designed for new IRS employees, or those newly appointed to positions, that have direct contact with taxpayers - especially those who are or may become victims of identity theft. This course may also be used by anyone who wants to learn more about identity theft. It is intended to give guidance regarding such topics as IRS initiatives to combat identity theft, empathy for the taxpayer seeking assistance, the IP PIN program, identity theft indicators and includes internal and external resources.
+
+Identity Protection Overview (ITM Course Number 56188)
+– is designed for seasoned employees. This is a streamlined briefing for employees who have taken the full Identity Theft Awareness Briefing (43113). It shares high-level information and contains updates to identity theft programs and initiatives. This training is for more experienced employees who no longer require the in-depth training offered by the Identity Theft Awareness Briefing.
+
+Employees are required to certify the required courses are completed.
+
+Accounts Management (AM) Headquarters Functional Training coordinators provide annual Continuing Professional Education (CPE) for IDTVA employees.
+
+25.23.1.5.2
+(10-01-2024)
+
+Guidance to Implement Section 1402 of the Taxpayer First Act
+
+Pursuant to Internal Revenue Code (IRC) 7526, subject to the availability of appropriated funds, the IRS may award matching grants for the development, expansion, or continuation of Low-Income Taxpayer Clinics (LITCs). LITCs are programs that provide representation to low income taxpayers for free or a nominal fee to assist them in resolving concerns with the IRS. In addition, LITCs provide education and outreach for taxpayers who speak English as a second language.
+
+Section 1402 of the Taxpayer First Act changed existing law, rulings, and regulations to allow IRS employees to refer a taxpayer to an LITC site without violating the applicable standards of ethical conduct. Thus, IRS employees can direct a taxpayer to a particular LITC and are encouraged to do so when it appears a taxpayer might be eligible and could benefit from LITC assistance.
+
+Publication 4134, Low Income Taxpayer Clinic List, provides information to taxpayers about accessing LITCs and lists locations by state. LITCs are tax professionals who are independent from the Internal Revenue Service (IRS) and the Taxpayer Advocate Service (TAS). LITCs represent individuals whose income is below a certain level and who need to resolve tax problems with the IRS. LITCs can represent taxpayers in audits, appeals, and tax collection disputes before the IRS and in court. In addition, LITCs can provide information about taxpayer rights and responsibilities in different languages for individuals who speak English as a second language. Services are offered for free or a small fee. For more information or to find an LITC, see the LITC page at Low Income Taxpayer Clinics (LITC) - Taxpayer Advocate Service (irs.gov) or IRS Publication 4134, Low Income Taxpayer Clinic List. Taxpayers can access this publication online at www.irs.gov/forms-pubs or by calling the IRS toll-free at 800-829-3676.
+
+Employees may:
+
+Advise taxpayers of the availability of, and eligibility requirements for receiving, advice and assistance from one or more specific qualified low-income taxpayer clinics receiving funding under this section.
+
+Provide information regarding the location of, and contact information for, such clinics.
+
+25.23.1.6
+(10-01-2025)
+
+Data Breach - Business Entities Whose Employees or Clients PII was Breached
+
+Businesses, hospitals, doctor’s offices, etc., may contact the IRS when their employee or client PII has been breached. State or Local Law Enforcement, or any other third party such as tax practitioners, accountants, etc., attempting to assist an entity that was breached may also contact the IRS. If you are contacted by one of these entities, and they are seeking guidance for their employees/clients, the following actions/precautions should be recommended to the breached entity/third party so they may alert the affected individuals/clients/employees whose data was breached to take the following precautions:
+
+Contact the Federal Trade Commission (FTC) Identity Theft Hotline at 877-438-4338, establish an account with Social Security Administration (SSA) to review earnings records; and contact one of the three major credit bureaus: Equifax at 888-378-4329, Experian at 888-397-3742, or TransUnion at 800-916-8800.
+
+Obtain an IP PIN online at www.irs.gov/ippin or by using an alternative method to have their account protected. See IRM 25.23.2.9.1,
+Participating in the IP PIN Program
+.
+
+Not every data breach results in identity theft, and not every identity theft is tax-related identity theft. If the individual/client whose PII was breached received IRS correspondence or their e-file tax return was rejected as a duplicate (and the taxpayer did not file that return), the individual/client may take these additional steps with the IRS:
+
+Continue to file their tax return, even if they must do so by paper.
+
+Watch for any follow-up correspondence from the IRS and respond quickly.
+
+Note:
+
+The affected individuals will need to file Form 14039, Identity Theft Affidavit to have their account protected as the IRS does not accept Form 14039 from unauthorized third parties.
+
+If you are contacted by a tax return preparer reporting a theft in their office that could lead to a data breach, instruct them to report client data theft to their local stakeholder liaison. Refer to https://www.irs.gov/businesses/small-businesses-self-employed/stakeholder-liaison-local-contacts-1 for contact information. Liaisons will notify IRS Criminal Investigation and others within the agency on their behalf. Speed is critical. If reported quickly, the IRS can take steps to block fraudulent returns in their clients’ names.
+
+If you are contacted by a business or payroll service provider reporting a data loss relating to W2 information, instruct them to visit https://www.irs.gov/individuals/form-w2-ssn-data-theft-information-for-businesses-and-payroll-service-providers.
+
+For additional information on identity theft guidance, refer to IRM 25.23.12,
+IMF Identity Theft Toll-Free Guidance
+.
+
+25.23.1.7
+(10-01-2025)
+
+Taxpayers who are Victims of a Data Breach
+
+Taxpayers may contact the IRS when a business, employer, or financial institution alerts them that their PII was breached. Take the following actions dependent upon the facts and circumstances of the taxpayer’s accounts (tax-related or non-tax related):
+
+Caution:
+
+Not all data breaches lead to identity theft and not all identity theft is tax-related identity theft.
+
+Non-Tax Related Issues
+: CSRs will provide the following information to taxpayers who identify themselves as data breach victims and who have no tax-related issues:
+
+Obtain an IP PIN online at www.irs.gov/ippin, file a Form 15227,
+Application for an Identity Protection Personal Identification Number (IP PIN
+) or go to a Taxpayer Assistance Center (TAC).
+
+Stay informed about the steps being taken by the breached entity.
+
+Contact one of the three major credit bureaus to place a fraud alert on your credit file: Equifax at 888-378-4329, Experian at 888-397-3742, or TransUnion at 800-916-8800.
+
+Close any accounts opened without your permission.
+
+Visit www.identitytheft.gov for additional guidance.
+
+Caution:
+
+≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡
+
+Tax-Related Issues
+: Advise the taxpayer to file Form 14039,
+Identity Theft Affidavit
+via the fillable form online at irs.gov or at the Federal Trade Commissions if:
+
+The IRS has informed the taxpayer they were victims of an identity theft tax fraud.
+
+The taxpayer’s e-file return was rejected as a duplicate.
+
+Note:
+
+For victims needing to complete Form 14039, who experienced a tax related IDT incident in addition to the fillable IRS Form 14039 on IRS.gov, the Federal Trade Commissions (FTC) website provides an IRS authorized fillable Form 14039, Identity Theft Affidavit. This was intended to consolidate and relieve the overall process for self-reporting, the taxpayer only will need to complete one Form 14039.
+
+For additional information refer to IRM 25.23.2.3,
+Identity Theft Claims – General Guidelines
+.
+
+For information on specific breach incidents and definitions of the various IDT indicators and TC 971 MISC codes, see IRM 25.23.2,
+Identity Protection and Victim Assistance - General Case Processing
+.
+
+Exhibit 25.23.1-1
+
+Glossary of Identity Protection Terms and Definitions
+
+IDT Terms and Definitions
+
+Access
+- The ability or opportunity to gain knowledge of personally identifiable information.
+
+Breach
+- The loss of control, disclosure, unauthorized disclosure, unauthorized acquisition, unauthorized access, or any similar term referring to situations where persons other than authorized users and for other than the authorized purpose have access or potential access to personally identifiable information, whether physical or electronic.
+
+Determination of Identity Theft
+- If the IMF or BMF taxpayer submits a valid claim or the IRS identifies an incident through an analysis of the taxpayer’s account or from other sources, a determination is made that identity theft has occurred. At that point, the IRS should take the necessary action on the taxpayer’s account. For identity theft determination purposes, "action on the account" refers to the placement of a tax or non-tax related identity theft indicator.
+
+Employment Related Identity Theft
+- The TC 971 AC 525 indicator code is systemically applied to the valid SSN owner’s account when IRS identifies an ≡ ≡ ≡ ≡ ≡ ≡ ≡ mismatch involving the taxpayer’s SSN. An ≡ ≡ ≡ ≡ ≡ ≡ ≡ mismatch occurs when the ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡ ≡
+
+The placement of an indicator on the account of the valid SSN owner is not exclusive to taxpayers who have earned income or indicate that the recipient has earned income. The placement of an indicator reflects the potential use of the SSN for employment by another person.
+
+Federal Trade Commission (FTC)
+- An independent agency of the United States government, established in 1914 by the Federal Trade Commission Act, with the principal mission of promoting "consumer protection" and the elimination and prevention of what regulators perceive to be "anti-competitive" business practices.
+
+Harm
+- Includes any of the following effects of a breach of confidentiality, integrity, availability, or fiduciary responsibility:
+
+Potential for blackmail;
+
+Disclosure of private facts;
+
+Mental pain and emotional distress;
+
+Potential for secondary uses of the information that could result in fear or uncertainty, or the unwarranted exposure leading to humiliation or loss of self-esteem;
+
+Identity theft; or
+
+Financial loss
+
+Identity Theft
+- A fraud that is committed or attempted, using a person's identifying information without authority.
+
+Tax Related Identity Theft
+- Identity Theft that impacts individual or business Federal tax accounts.
+
+Non-tax Related Identity Theft
+- Identity theft that does not impact individual or business Federal tax accounts, such as a lost wallet/purse, breach of personal data, questionable credit activity.
+
+Identity Theft Claim
+- refers to any combination of:
+
+Form 14039, or
+
+Police report, or
+
+For other than Compliance functions, a written statement from the taxpayer indicating they are or maybe victim of identity theft.
+
+Note:
+
+Cases that are referred to IDTVA from a Compliance function must include a Form 14039 or police report to be considered an Identity Theft claim.
+
+Identity Theft Liaison
+- A listing of individuals in the business units that are the contacts for the TS AM IPSU, when IDTVA-I (IPSU) sends Form 14027-B, Identity Theft Case Referral, for monitoring account activity on cases with open controls. A current listing of "ID Theft Liaisons (Functional)" can be found on SERP under the Who/Where Tab.
+
+Identity Theft Assistance Request (ITAR) Liaison
+- A listing of individuals in the business units that are the contacts for the TS AM IDTVA. A current listing of "ID Theft Liaisons (Functional)" can be found on SERP under the Who/Where tab.
+
+Incident
+- For this IRM, the term “incident” refers to an occurrence or event involving identity theft as it applies to a specific tax year(s) as reported by the taxpayer.
+
+Incident Management
+- The process of managing incidents involving the loss or disclosure of data.
+
+Income Related Identity Theft
+- Occurs when someone, other than the valid SSN owner, uses the SSN for income reporting purposes. This may include intentional misuse of a taxpayer’s SSN to obtain employment, claim gambling winnings, receive unemployment benefits, or report any other type of income the SSN owner is unaware of (i.e., sale of assets, cancellation of debt, etc.). Income Related Identity Theft is considered “non-tax” related when it does not impact tax administration. However, it will be considered tax-related when income generated by a person other than the valid SSN owner results in the assessment of additional tax or reduction in credits claimed when the adjustment is due to the income that does not belong to the valid SSN owner.
+
+Information Technology
+- Any equipment or interconnected system or subsystem of equipment that is used in the automatic acquisition, storage, manipulation, management, movement, control, display, switching, interchange, transmission, or reception of data or information by an executive agency.
+
+Loss
+- Any event where an item is misplaced and/or neither the official owner nor the intended recipient has possession of the item in the expected time frame. A loss may involve an IRS-owned physical asset such as a laptop, blackberry, cell phone, and/or other portable media, or electronic or hard copy data that may contain Sensitive But Unclassified (SBU) data or Personally Identifiable Information (PII) such as paper or electronic taxpayer records, personnel records, or other identifying data, or a combination of a physical asset and electronic and/or hard copy data.
+
+Office of Management and Budget (OMB)
+- A cabinet-level office that oversees the activities of federal agencies and monitors the adherence of their assigned federal programs to presidential policies.
+
+Personally Identifiable Information (PII)
+- The term “personally identifiable information” refers to information which can be used to distinguish or trace an individual's identity, such as their name, SSN, biometric records, etc. alone, or when combined with other personal or identifying information which is linked or linkable to a specific individual, such as date and place of birth, mother’s maiden name, etc. Please see OMB 07-16. For further information about PII, see the Personally Identifiable Information page in the Disclosure and Privacy Knowledge Base.
+
+Risk
+- The level of impact on agency operations (including mission, functions, image, or reputation), agency assets, or individuals resulting from the operation of an information system given the potential impact of a threat and the likelihood of that threat occurring.
+
+Risk Assessment
+- The process of identifying risks to agency operations (including mission, functions, image, or reputation), agency assets, or individuals by determining the probability of occurrence, the resulting impact, and additional security and privacy controls that would mitigate this impact.
+
+Safeguards
+- Protective measures prescribed to meet the privacy requirements specified for an information system.
+
+Unpostable
+- A transaction which cannot be posted to a taxpayer's account because the transaction failed certain Master File validation checks.
+
+Exhibit 25.23.1-2
+
+References
+
+The Identity Protection Strategy & Oversight was established to ensure Servicewide implementation of federal directives to protect citizens and government employees. The following are the principal documents involving the Identity Protection Program:
+
+OMB Memoranda
+
+M-06-15, Safeguarding Personally Identifiable Information, May 22, 2006
+
+M-03-22, OMB Guidance for Implementing the Privacy Provisions of the E-Government Act of 2002, September 30, 2003
+
+OMB Memoranda are available at Office of Management and Budget at http://www.whitehouse.gov/omb/memoranda.
+
+Other Federal Guidance
+
+Combating Identity Theft: A Strategic Plan, The President’s Identity Theft Task Force Report, April 2007
+
+Combating Identity Theft, Volume II: Supplemental Information, The President’s Identity Theft Task Force Report, April 2007
+
+President’s Identity Theft Task Force Report Summary of Interim Recommendations, September 2006
+
+IRM 1.2.1.17.1, Policy Statement 10–1 (formerly P-25-1), Assisting taxpayers who report they are victims of identity theft
+
+The President’s Identity Theft Task Force documents are available at http://www.ftc.gov and http://www.justice.gov
+
+Identity Protection Victim Assistance Internal Revenue Manuals
+
+IRM 25.23.2,
+Identity Protection and Victim Assistance - General Case Processing
+
+IRM 25.23.3,
+IMF Non-Tax-Related IDT and Specialized Program
+
+IRM 25.23.4,
+IDTVA Paper Process
+
+IRM 25.23.9,
+Business Master File (BMF) Identity Theft Processing
+
+IRM 25.23.10,
+Compliance Identity Theft Case Processing
+
+IRM 25.23.11,
+Business Master File (BMF) Identity Theft Procedures for Accounts Management
+
+IRM 25.23.12,
+IMF Identity Theft Toll-Free Guidance
+
+IRM 25.23.13,
+Income Related Identity Theft
+
+IRM 25.24.1,
+Return Preparer Misconduct Victim Assistance - General Overview
+
+IRM 25.24.2,
+Return Preparer Misconduct Victim Assistance Specialized Accounts Management Processing
+
+More Internal Revenue Manual

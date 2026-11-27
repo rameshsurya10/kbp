@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Figure F6: the path of a loss from rental real estate: the personal-use test, the real estate professional test, active participation and the $25,000 allowance with its phase-out, and the passive loss result, with a worked example. Original illustration by the author (EA2-2026, figures/build_svgs.py). -->
+<!-- Residence test (greater of 14 days or 10 percent of fair-rental days): usc26_280a (d)(1). Fewer than 15 rental days: usc26_280a (g). Allocation and deduction cap: usc26_280a (e)(1), (c)(5). Rental passive: usc26_469 (c)(2). Real estate professional: usc26_469 (c)(7)(A)-(B). Active participation, 10 percent: usc26_469 (i)(6). $25,000 allowance, 50 percent of modified AGI over $100,000: usc26_469 (i)(1)-(3) (KEY-FACTS-2026-BUSINESS section 3, STATUTORY, not indexed). Suspended losses released on full disposition: usc26_469 (g)(1). Example from Chapter 13. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 468 401" width="468pt" height="401pt" font-family="'Liberation Sans', Arial, Helvetica, sans-serif">
+<title>Figure F6: the path of a loss from rental real estate: the personal-use test, the real estate professional test, active participation and the $25,000 allowance with its phase-out, and the passive loss result, with a worked example.</title>
+<defs><pattern id="hatch" patternUnits="userSpaceOnUse" width="5" height="5"><rect width="5" height="5" fill="#ffffff"/><path d="M0,5 L5,0 M-1,1 L1,-1 M4,6 L6,4" stroke="#4d4d4d" stroke-width="0.9"/></pattern><pattern id="hatchlight" patternUnits="userSpaceOnUse" width="6" height="6"><rect width="6" height="6" fill="#ffffff"/><path d="M0,0 L6,6 M-1,5 L1,7 M5,-1 L7,1" stroke="#8c8c8c" stroke-width="0.7"/></pattern><pattern id="cross" patternUnits="userSpaceOnUse" width="5" height="5"><rect width="5" height="5" fill="#ffffff"/><path d="M0,0 L5,5 M5,0 L0,5" stroke="#4d4d4d" stroke-width="0.7"/></pattern><pattern id="hlines" patternUnits="userSpaceOnUse" width="8" height="4"><rect width="8" height="4" fill="#ffffff"/><path d="M0,2 L8,2" stroke="#8c8c8c" stroke-width="0.8"/></pattern><pattern id="dots" patternUnits="userSpaceOnUse" width="6" height="6"><rect width="6" height="6" fill="#ffffff"/><circle cx="1.5" cy="1.5" r="0.8" fill="#8c8c8c"/><circle cx="4.5" cy="4.5" r="0.8" fill="#8c8c8c"/></pattern></defs>
+<rect x="0" y="0" width="468" height="401" fill="#ffffff"/>
+<text x="145" y="14" font-size="8" text-anchor="middle" fill="#1a1a1a" font-weight="bold">START: a rental property shows a loss</text>
+<line x1="145" y1="17" x2="145" y2="25" stroke="#1a1a1a" stroke-width="1.2"/>
+<polygon points="145,30 142.75,25 147.25,25" fill="#1a1a1a" stroke="none" stroke-width="0.8" stroke-linejoin="round"/>
+<rect x="14" y="30" width="262" height="68.25" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.8"/>
+<text x="19" y="51.46" font-size="9" text-anchor="start" fill="#1a1a1a" font-weight="bold">1. Personal use above the greater of 14 days or 10% of</text>
+<text x="19" y="62.71" font-size="9" text-anchor="start" fill="#1a1a1a" font-weight="bold">fair-rental days?</text>
+<text x="19" y="72.79" font-size="7.5" text-anchor="start" fill="#1a1a1a">Days used by the owner, family, a co-owner or anyone paying less than a</text>
+<text x="19" y="82.16" font-size="7.5" text-anchor="start" fill="#1a1a1a">fair rental count as personal days.</text>
+<rect x="314" y="30" width="140" height="68.25" rx="7" fill="#d9d9d9" stroke="#1a1a1a" stroke-width="1.8"/>
+<text x="384" y="43.02" font-size="9" text-anchor="middle" fill="#1a1a1a" font-weight="bold">Residence rules</text>
+<text x="384" y="53.1" font-size="7.5" text-anchor="middle" fill="#1a1a1a">Rented under 15 days: rent left out, no</text>
+<text x="384" y="62.48" font-size="7.5" text-anchor="middle" fill="#1a1a1a">rental expenses. Otherwise expenses</text>
+<text x="384" y="71.85" font-size="7.5" text-anchor="middle" fill="#1a1a1a">are split by days and cannot exceed</text>
+<text x="384" y="81.22" font-size="7.5" text-anchor="middle" fill="#1a1a1a">rental income; the excess carries</text>
+<text x="384" y="90.6" font-size="7.5" text-anchor="middle" fill="#1a1a1a">forward</text>
+<line x1="276" y1="64.12" x2="309" y2="64.12" stroke="#1a1a1a" stroke-width="1.2"/>
+<polygon points="314,64.12 309,66.38 309,61.88" fill="#1a1a1a" stroke="none" stroke-width="0.8" stroke-linejoin="round"/>
+<text x="295" y="60.12" font-size="8" text-anchor="middle" fill="#1a1a1a" font-weight="bold">Yes</text>
+<line x1="145" y1="98.25" x2="145" y2="115.25" stroke="#1a1a1a" stroke-width="1.2"/>
+<polygon points="145,120.25 142.75,115.25 147.25,115.25" fill="#1a1a1a" stroke="none" stroke-width="0.8" stroke-linejoin="round"/>
+<text x="151" y="112.33" font-size="8" text-anchor="start" fill="#1a1a1a" font-weight="bold">No: a rental, generally passive</text>
+<rect x="14" y="120.25" width="262" height="40.12" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.8"/>
+<text x="19" y="133.27" font-size="9" text-anchor="start" fill="#1a1a1a" font-weight="bold">2. A real estate professional who materially participates?</text>
+<text x="19" y="143.35" font-size="7.5" text-anchor="start" fill="#1a1a1a">More than half of all personal services and more than 750 hours in real</text>
+<text x="19" y="152.73" font-size="7.5" text-anchor="start" fill="#1a1a1a">property businesses, then material participation in the rental itself.</text>
+<rect x="314" y="120.25" width="140" height="40.12" rx="7" fill="#d9d9d9" stroke="#1a1a1a" stroke-width="1.8"/>
+<text x="384" y="133.27" font-size="9" text-anchor="middle" fill="#1a1a1a" font-weight="bold">Not passive</text>
+<text x="384" y="143.35" font-size="7.5" text-anchor="middle" fill="#1a1a1a">The loss can offset wages and other</text>
+<text x="384" y="152.73" font-size="7.5" text-anchor="middle" fill="#1a1a1a">nonpassive income</text>
+<line x1="276" y1="140.31" x2="309" y2="140.31" stroke="#1a1a1a" stroke-width="1.2"/>
+<polygon points="314,140.31 309,142.56 309,138.06" fill="#1a1a1a" stroke="none" stroke-width="0.8" stroke-linejoin="round"/>
+<text x="295" y="136.31" font-size="8" text-anchor="middle" fill="#1a1a1a" font-weight="bold">Yes</text>
+<line x1="145" y1="160.38" x2="145" y2="177.38" stroke="#1a1a1a" stroke-width="1.2"/>
+<polygon points="145,182.38 142.75,177.38 147.25,177.38" fill="#1a1a1a" stroke="none" stroke-width="0.8" stroke-linejoin="round"/>
+<text x="151" y="174.46" font-size="8" text-anchor="start" fill="#1a1a1a" font-weight="bold">No</text>
+<rect x="14" y="182.38" width="262" height="58.88" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.8"/>
+<text x="19" y="204.77" font-size="9" text-anchor="start" fill="#1a1a1a" font-weight="bold">3. Actively participates?</text>
+<text x="19" y="214.85" font-size="7.5" text-anchor="start" fill="#1a1a1a">Owns at least 10% with the spouse, not as a limited partner, and takes part</text>
+<text x="19" y="224.23" font-size="7.5" text-anchor="start" fill="#1a1a1a">in decisions such as approving tenants, rents and repairs.</text>
+<rect x="314" y="182.38" width="140" height="58.88" rx="7" fill="#d9d9d9" stroke="#1a1a1a" stroke-width="1.8"/>
+<text x="384" y="195.4" font-size="9" text-anchor="middle" fill="#1a1a1a" font-weight="bold">$25,000 allowance</text>
+<text x="384" y="205.48" font-size="7.5" text-anchor="middle" fill="#1a1a1a">Up to $25,000 against other income,</text>
+<text x="384" y="214.85" font-size="7.5" text-anchor="middle" fill="#1a1a1a">less 50% of modified AGI over</text>
+<text x="384" y="224.23" font-size="7.5" text-anchor="middle" fill="#1a1a1a">$100,000 (none at $150,000); any</text>
+<text x="384" y="233.6" font-size="7.5" text-anchor="middle" fill="#1a1a1a">excess stays passive</text>
+<line x1="276" y1="211.81" x2="309" y2="211.81" stroke="#1a1a1a" stroke-width="1.2"/>
+<polygon points="314,211.81 309,214.06 309,209.56" fill="#1a1a1a" stroke="none" stroke-width="0.8" stroke-linejoin="round"/>
+<text x="295" y="207.81" font-size="8" text-anchor="middle" fill="#1a1a1a" font-weight="bold">Yes</text>
+<line x1="145" y1="241.25" x2="145" y2="258.25" stroke="#1a1a1a" stroke-width="1.2"/>
+<polygon points="145,263.25 142.75,258.25 147.25,258.25" fill="#1a1a1a" stroke="none" stroke-width="0.8" stroke-linejoin="round"/>
+<text x="151" y="255.33" font-size="8" text-anchor="start" fill="#1a1a1a" font-weight="bold">No</text>
+<rect x="35" y="263.25" width="220" height="49.5" rx="7" fill="#d9d9d9" stroke="#1a1a1a" stroke-width="1.8"/>
+<text x="145" y="276.27" font-size="9" text-anchor="middle" fill="#1a1a1a" font-weight="bold">Passive loss</text>
+<text x="145" y="286.35" font-size="7.5" text-anchor="middle" fill="#1a1a1a">Offsets only passive income; the rest is suspended and carried</text>
+<text x="145" y="295.72" font-size="7.5" text-anchor="middle" fill="#1a1a1a">forward until a fully taxable sale of the entire interest to an</text>
+<text x="145" y="305.1" font-size="7.5" text-anchor="middle" fill="#1a1a1a">unrelated party</text>
+<rect x="14" y="326.75" width="440" height="40.12" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.8" stroke-dasharray="4 2"/>
+<text x="19" y="339.77" font-size="9" text-anchor="start" fill="#1a1a1a" font-weight="bold">Worked example (Chapter 13): single landlord, active participant</text>
+<text x="19" y="349.85" font-size="7.5" text-anchor="start" fill="#1a1a1a">Modified AGI 130,000 and a rental loss of 14,000. 130,000 - 100,000 = 30,000; 0.5 x 30,000 = 15,000; allowance 25,000 - 15,000</text>
+<text x="19" y="359.22" font-size="7.5" text-anchor="start" fill="#1a1a1a">= 10,000 deducted; 14,000 - 10,000 = 4,000 suspended and carried forward.</text>
+<text x="14" y="382.88" font-size="7.5" text-anchor="start" fill="#1a1a1a" font-style="italic">Square boxes are questions; rounded boxes are results. The $25,000, $100,000 and $150,000 amounts are written in the Code and</text>
+<text x="14" y="392.25" font-size="7.5" text-anchor="start" fill="#1a1a1a" font-style="italic">are not indexed for inflation.</text>
+</svg>

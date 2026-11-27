@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Figure F1: who may represent taxpayers before the IRS and how far the right reaches. Attorneys, CPAs and enrolled agents have unlimited rights; enrolled actuaries and enrolled retirement plan agents are limited to retirement plan matters; an Annual Filing Season Program record holder may represent only in examinations of returns the holder prepared and signed; a PTIN holder with neither may only prepare returns. Original illustration by the author (EA3-2026, figures/build_svgs.py). -->
+<!-- Attorneys and CPAs, written declaration: cfr31_10_3 (a), (b); definitions cfr31_10_2 (a)(1), (a)(2). Enrolled agents: cfr31_10_3 (c); unlimited rights: irs_afsp. Enrolled actuaries: cfr31_10_3 (d)(1)-(2). Enrolled retirement plan agents: cfr31_10_3 (e)(2). Same Circular 230 duties: cfr31_10_3 (d)(3), (e)(3). AFSP record holders, limited representation: rp_2014_42 (6.01); irs_afsp. PTIN holders without a credential or record: rp_2014_42 (6.02). Limited practice: cfr31_10_7 (c)(1). No dollar figures or dates. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 468 274" width="468pt" height="274pt" font-family="'Liberation Sans', Arial, Helvetica, sans-serif">
+<title>Figure F1: who may represent taxpayers before the IRS and how far the right reaches. Attorneys, CPAs and enrolled agents have unlimited rights; enrolled actuaries and enrolled retirement plan agents are limited to retirement plan matters; an Annual Filing Season Program record holder may represent only in examinations of returns the holder prepared and signed; a PTIN holder with neither may only prepare returns.</title>
+<defs><pattern id="hatch" patternUnits="userSpaceOnUse" width="5" height="5"><rect width="5" height="5" fill="#ffffff"/><path d="M0,5 L5,0 M-1,1 L1,-1 M4,6 L6,4" stroke="#4d4d4d" stroke-width="0.9"/></pattern><pattern id="hatchlight" patternUnits="userSpaceOnUse" width="6" height="6"><rect width="6" height="6" fill="#ffffff"/><path d="M0,0 L6,6 M-1,5 L1,7 M5,-1 L7,1" stroke="#8c8c8c" stroke-width="0.7"/></pattern><pattern id="cross" patternUnits="userSpaceOnUse" width="5" height="5"><rect width="5" height="5" fill="#ffffff"/><path d="M0,0 L5,5 M5,0 L0,5" stroke="#4d4d4d" stroke-width="0.7"/></pattern><pattern id="hlines" patternUnits="userSpaceOnUse" width="8" height="4"><rect width="8" height="4" fill="#ffffff"/><path d="M0,2 L8,2" stroke="#8c8c8c" stroke-width="0.8"/></pattern><pattern id="dots" patternUnits="userSpaceOnUse" width="6" height="6"><rect width="6" height="6" fill="#ffffff"/><circle cx="1.5" cy="1.5" r="0.8" fill="#8c8c8c"/><circle cx="4.5" cy="4.5" r="0.8" fill="#8c8c8c"/></pattern></defs>
+<rect x="0" y="0" width="468" height="274" fill="#ffffff"/>
+<rect x="14" y="8" width="100" height="49.5" rx="5" fill="#d9d9d9" stroke="#1a1a1a" stroke-width="1.8"/>
+<text x="64" y="25.71" font-size="9" text-anchor="middle" fill="#1a1a1a" font-weight="bold">Unlimited</text>
+<text x="64" y="35.79" font-size="7.5" text-anchor="middle" fill="#1a1a1a">Any tax matter, before any</text>
+<text x="64" y="45.16" font-size="7.5" text-anchor="middle" fill="#1a1a1a">IRS function</text>
+<rect x="122" y="8" width="106.67" height="49.5" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.8"/>
+<text x="127" y="21.02" font-size="9" text-anchor="start" fill="#1a1a1a" font-weight="bold">Attorney</text>
+<text x="127" y="31.1" font-size="7.5" text-anchor="start" fill="#1a1a1a">In good standing with a</text>
+<text x="127" y="40.47" font-size="7.5" text-anchor="start" fill="#1a1a1a">state's highest-court bar;</text>
+<text x="127" y="49.85" font-size="7.5" text-anchor="start" fill="#1a1a1a">files a written declaration</text>
+<rect x="234.67" y="8" width="106.67" height="49.5" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.8"/>
+<text x="239.67" y="21.02" font-size="9" text-anchor="start" fill="#1a1a1a" font-weight="bold">CPA</text>
+<text x="239.67" y="31.1" font-size="7.5" text-anchor="start" fill="#1a1a1a">Qualified to practice as a</text>
+<text x="239.67" y="40.47" font-size="7.5" text-anchor="start" fill="#1a1a1a">CPA in a state; files a written</text>
+<text x="239.67" y="49.85" font-size="7.5" text-anchor="start" fill="#1a1a1a">declaration</text>
+<rect x="347.33" y="8" width="106.67" height="49.5" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.8"/>
+<text x="352.33" y="25.71" font-size="9" text-anchor="start" fill="#1a1a1a" font-weight="bold">Enrolled agent</text>
+<text x="352.33" y="35.79" font-size="7.5" text-anchor="start" fill="#1a1a1a">Enrolled under Circular 230</text>
+<text x="352.33" y="45.16" font-size="7.5" text-anchor="start" fill="#1a1a1a">and in active status</text>
+<line x1="64" y1="57.5" x2="64" y2="67" stroke="#1a1a1a" stroke-width="1.1"/>
+<polygon points="64,71.5 61.98,67 66.03,67" fill="#1a1a1a" stroke="none" stroke-width="0.8" stroke-linejoin="round"/>
+<text x="70" y="67.5" font-size="7.5" text-anchor="start" fill="#1a1a1a" font-style="italic">narrower</text>
+<rect x="14" y="71.5" width="100" height="49.5" rx="5" fill="#d9d9d9" stroke="#1a1a1a" stroke-width="0.8"/>
+<text x="64" y="89.21" font-size="9" text-anchor="middle" fill="#1a1a1a" font-weight="bold">Limited by subject</text>
+<text x="64" y="99.29" font-size="7.5" text-anchor="middle" fill="#1a1a1a">Retirement plan matters</text>
+<text x="64" y="108.66" font-size="7.5" text-anchor="middle" fill="#1a1a1a">only</text>
+<rect x="122" y="71.5" width="163" height="49.5" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.8"/>
+<text x="127" y="84.52" font-size="9" text-anchor="start" fill="#1a1a1a" font-weight="bold">Enrolled actuary</text>
+<text x="127" y="94.6" font-size="7.5" text-anchor="start" fill="#1a1a1a">Only issues under the retirement plan Code</text>
+<text x="127" y="103.97" font-size="7.5" text-anchor="start" fill="#1a1a1a">sections Circular 230 lists, after a written</text>
+<text x="127" y="113.35" font-size="7.5" text-anchor="start" fill="#1a1a1a">declaration</text>
+<rect x="291" y="71.5" width="163" height="49.5" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.8"/>
+<text x="296" y="89.21" font-size="9" text-anchor="start" fill="#1a1a1a" font-weight="bold">Enrolled retirement plan agent</text>
+<text x="296" y="99.29" font-size="7.5" text-anchor="start" fill="#1a1a1a">Only the listed Employee Plans programs and</text>
+<text x="296" y="108.66" font-size="7.5" text-anchor="start" fill="#1a1a1a">the 5300 and 5500 series forms</text>
+<line x1="64" y1="121" x2="64" y2="130.5" stroke="#1a1a1a" stroke-width="1.1"/>
+<polygon points="64,135 61.98,130.5 66.03,130.5" fill="#1a1a1a" stroke="none" stroke-width="0.8" stroke-linejoin="round"/>
+<text x="70" y="131" font-size="7.5" text-anchor="start" fill="#1a1a1a" font-style="italic">narrower</text>
+<rect x="14" y="135" width="100" height="51.38" rx="5" fill="#d9d9d9" stroke="#1a1a1a" stroke-width="0.8"/>
+<text x="64" y="148.02" font-size="9" text-anchor="middle" fill="#1a1a1a" font-weight="bold">Limited by return</text>
+<text x="64" y="159.27" font-size="9" text-anchor="middle" fill="#1a1a1a" font-weight="bold">and forum</text>
+<text x="64" y="169.35" font-size="7.5" text-anchor="middle" fill="#1a1a1a">Examinations of the</text>
+<text x="64" y="178.73" font-size="7.5" text-anchor="middle" fill="#1a1a1a">holder's own returns</text>
+<rect x="122" y="135" width="332" height="51.38" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.8" stroke-dasharray="4 2"/>
+<text x="127" y="148.96" font-size="9" text-anchor="start" fill="#1a1a1a" font-weight="bold">Annual Filing Season Program record holder</text>
+<text x="127" y="159.04" font-size="7.5" text-anchor="start" fill="#1a1a1a">Only an examination of a return or refund claim the holder prepared and signed, with a valid</text>
+<text x="127" y="168.41" font-size="7.5" text-anchor="start" fill="#1a1a1a">record for that year and the current year; before revenue agents, customer service staff and the</text>
+<text x="127" y="177.79" font-size="7.5" text-anchor="start" fill="#1a1a1a">Taxpayer Advocate Service, never Appeals, revenue officers or Counsel</text>
+<line x1="64" y1="186.38" x2="64" y2="195.88" stroke="#1a1a1a" stroke-width="1.1"/>
+<polygon points="64,200.38 61.98,195.88 66.03,195.88" fill="#1a1a1a" stroke="none" stroke-width="0.8" stroke-linejoin="round"/>
+<text x="70" y="196.38" font-size="7.5" text-anchor="start" fill="#1a1a1a" font-style="italic">narrower</text>
+<rect x="14" y="200.38" width="100" height="30.75" rx="5" fill="#d9d9d9" stroke="#1a1a1a" stroke-width="0.8"/>
+<text x="64" y="213.4" font-size="9" text-anchor="middle" fill="#1a1a1a" font-weight="bold">No representation</text>
+<text x="64" y="223.48" font-size="7.5" text-anchor="middle" fill="#1a1a1a">Return preparation only</text>
+<rect x="122" y="200.38" width="332" height="30.75" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.8" stroke-dasharray="1.5 1.5"/>
+<text x="127" y="213.4" font-size="9" text-anchor="start" fill="#1a1a1a" font-weight="bold">PTIN holder with no credential or record</text>
+<text x="127" y="223.48" font-size="7.5" text-anchor="start" fill="#1a1a1a">May prepare returns for pay but may not represent the client before the IRS</text>
+<text x="14" y="247.12" font-size="7.5" text-anchor="start" fill="#1a1a1a" font-style="italic">Read the bands from the top down: the right to represent narrows at each step. Every practitioner, whatever the scope, is bound by</text>
+<text x="14" y="256.5" font-size="7.5" text-anchor="start" fill="#1a1a1a" font-style="italic">Circular 230. Some people may also appear in a limited role without being practitioners, such as for themselves, an immediate family</text>
+<text x="14" y="265.88" font-size="7.5" text-anchor="start" fill="#1a1a1a" font-style="italic">member or their full-time employer.</text>
+</svg>
