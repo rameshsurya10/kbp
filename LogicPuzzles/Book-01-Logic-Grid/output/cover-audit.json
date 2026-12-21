@@ -1,0 +1,17 @@
+{
+  "title": "T2-bold",
+  "pages": 194,
+  "spine_in": 0.4369,
+  "size_px": [
+    5306,
+    3375
+  ],
+  "barcode_zone_free_of_text": true,
+  "front_text_inside_0.5in": true,
+  "back_text_inside_0.375in": true,
+  "spine_text_clearance_in": [
+    0.407,
+    0.4
+  ],
+  "spine_clearance_ok": true
+}

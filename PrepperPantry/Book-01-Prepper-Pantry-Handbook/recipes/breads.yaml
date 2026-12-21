@@ -1,0 +1,344 @@
+- id: pantry-drop-biscuits
+  name: Pantry Drop Biscuits
+  chapter: breads
+  serves: 8
+  prep_min: 10
+  cook_min: 12
+  water_cups: 0.75
+  main_staple: flour
+  tags: [oven, 30-min, low-water]
+  intro: These biscuits need no rolling and no cutting. Stir, drop by the spoonful and bake.
+  ingredients:
+    - {qty: 2, unit: cup, item: all-purpose flour, food: flour_ap, grams: 250}
+    - {qty: 1, unit: tbsp, item: baking powder, food: baking_powder, grams: 13.8}
+    - {qty: 1, unit: tsp, item: sugar, food: sugar, grams: 4.2}
+    - {qty: 3/4, unit: tsp, item: salt, food: salt, grams: 4.5}
+    - {qty: 1/3, unit: cup, item: nonfat dry milk powder, food: nonfat_dry_milk, grams: 23}
+    - {qty: 1/3, unit: cup, item: vegetable oil, food: vegetable_oil, grams: 72.5}
+    - {qty: 3/4, unit: cup, item: cold water, food: water, grams: 178}
+  steps:
+    - Heat the oven to 450°F and oil a baking sheet.
+    - Whisk the flour, baking powder, sugar, salt and milk powder in a bowl.
+    - Add the oil and water. Stir just until a soft, sticky dough forms.
+    - Drop the dough in 8 mounds on the baking sheet.
+    - Bake 10 to 12 minutes, until golden on top and bottom.
+  tip: Add 1/4 cup grated parmesan and 1/2 teaspoon garlic powder to the dry mix for savory biscuits.
+
+- id: classic-pantry-cornbread
+  name: Classic Pantry Cornbread
+  chapter: breads
+  serves: 8
+  prep_min: 10
+  cook_min: 22
+  water_cups: 1.25
+  main_staple: cornmeal
+  tags: [oven, make-ahead]
+  intro: A lightly sweet, golden cornbread made from shelf staples. Serve it with chili, beans or a bowl of soup.
+  ingredients:
+    - {qty: 1, unit: cup, item: yellow cornmeal, food: cornmeal, grams: 140}
+    - {qty: 1, unit: cup, item: all-purpose flour, food: flour_ap, grams: 125}
+    - {qty: 1/4, unit: cup, item: sugar, food: sugar, grams: 50}
+    - {qty: 1, unit: tbsp, item: baking powder, food: baking_powder, grams: 13.8}
+    - {qty: 1/2, unit: tsp, item: salt, food: salt, grams: 3}
+    - {qty: 1/3, unit: cup, item: nonfat dry milk powder, food: nonfat_dry_milk, grams: 23}
+    - {qty: 2 1/2, unit: tbsp, item: dried whole egg powder, food: dried_egg, grams: 12.5}
+    - {qty: 1 1/4, unit: cup, item: water, food: water, grams: 296}
+    - {qty: 1/3, unit: cup, item: vegetable oil, food: vegetable_oil, grams: 72.5}
+  steps:
+    - Heat the oven to 400°F and oil an 8-inch square pan or cast-iron skillet.
+    - Whisk the cornmeal, flour, sugar, baking powder, salt, milk powder and egg powder in a bowl.
+    - Add the water and oil and stir just until combined.
+    - Pour into the pan and smooth the top.
+    - Bake 20 to 25 minutes, until golden and a toothpick in the center comes out clean.
+    - Cool 5 minutes before cutting.
+  tip: Wrapped well, cornbread stays moist for 2 days at room temperature.
+
+- id: hot-water-cornbread
+  name: Hot Water Cornbread
+  chapter: breads
+  serves: 4
+  prep_min: 10
+  cook_min: 15
+  water_cups: 1
+  main_staple: cornmeal
+  tags: [30-min, low-water]
+  intro: A Southern skillet bread made from just cornmeal, salt and boiling water. The little patties fry up crisp outside and soft inside, no oven needed.
+  ingredients:
+    - {qty: 1 1/2, unit: cup, item: yellow cornmeal, food: cornmeal, grams: 210}
+    - {qty: 3/4, unit: tsp, item: salt, food: salt, grams: 4.5}
+    - {qty: 1, unit: tsp, item: sugar, food: sugar, grams: 4.2}
+    - {qty: 1, unit: tsp, item: dried onion flakes, food: onion_flakes, grams: 1.7}
+    - {qty: 1, unit: cup, item: boiling water, food: water, grams: 237}
+    - {qty: 3, unit: tbsp, item: "vegetable oil, for frying", food: vegetable_oil, grams: 41}
+  steps:
+    - Mix the cornmeal, salt, sugar and onion flakes in a heatproof bowl.
+    - Pour in the boiling water and stir into a thick mush. Let it cool 5 minutes until you can handle it.
+    - With damp hands, shape into 8 small patties about 1/2 inch thick.
+    - Heat the oil in a skillet over medium heat.
+    - Fry the patties 3 to 4 minutes per side, until crisp and deep golden.
+    - Drain on a paper towel and serve hot.
+  tip: Fry in two batches so the patties have room to crisp.
+
+- id: pantry-flour-tortillas
+  name: Pantry Flour Tortillas
+  chapter: breads
+  serves: 8
+  prep_min: 20
+  cook_min: 16
+  water_cups: 0.75
+  main_staple: flour
+  tags: [low-water, make-ahead]
+  intro: Soft homemade tortillas cook in a dry skillet in about a minute each. Wrap them around beans, rice or canned chicken.
+  ingredients:
+    - {qty: 2, unit: cup, item: all-purpose flour, food: flour_ap, grams: 250}
+    - {qty: 1, unit: tsp, item: baking powder, food: baking_powder, grams: 4.6}
+    - {qty: 3/4, unit: tsp, item: salt, food: salt, grams: 4.5}
+    - {qty: 3, unit: tbsp, item: vegetable oil, food: vegetable_oil, grams: 41}
+    - {qty: 3/4, unit: cup, item: warm water, food: water, grams: 178}
+  steps:
+    - Mix the flour, baking powder and salt in a bowl.
+    - Stir in the oil and warm water to make a soft dough.
+    - Knead 2 minutes until smooth. Divide into 8 balls, cover and rest 10 minutes.
+    - Roll each ball into a thin 7-inch round on a floured surface.
+    - Cook in a dry skillet over medium-high heat about 1 minute per side, until puffed with brown spots.
+    - Stack the cooked tortillas under a clean towel to keep them soft.
+  tip: Swap in whole wheat flour for up to half of the flour. Add a spoonful more water if the dough feels dry.
+
+- id: skillet-herb-flatbread
+  name: Skillet Herb Flatbread
+  chapter: breads
+  serves: 4
+  prep_min: 10
+  cook_min: 15
+  water_cups: 0.67
+  main_staple: flour
+  tags: [30-min, low-water]
+  intro: Thick, soft flatbreads puff up in a covered skillet with baking powder instead of yeast. Tear them to scoop up soup or beans.
+  ingredients:
+    - {qty: 2, unit: cup, item: all-purpose flour, food: flour_ap, grams: 250}
+    - {qty: 2, unit: tsp, item: baking powder, food: baking_powder, grams: 9.2}
+    - {qty: 1/2, unit: tsp, item: salt, food: salt, grams: 3}
+    - {qty: 1, unit: tsp, item: dried herbs and garlic powder, food: spices, grams: 2}
+    - {qty: 1/4, unit: cup, item: nonfat dry milk powder, food: nonfat_dry_milk, grams: 17}
+    - {qty: 3, unit: tbsp, item: "olive oil, divided", food: olive_oil, grams: 40.5}
+    - {qty: 2/3, unit: cup, item: water, food: water, grams: 158}
+    - {qty: 1, unit: clove, item: "garlic, minced", food: garlic, grams: 3, fresh: true}
+  steps:
+    - Mix the flour, baking powder, salt, herbs and milk powder in a bowl.
+    - Add 2 tablespoons of the oil and the water. Stir, then knead briefly into a soft dough.
+    - Divide into 4 pieces and pat each into a 6-inch round.
+    - Heat a skillet over medium heat and brush with a little oil.
+    - Cook each round covered for 3 minutes, flip, and cook 2 to 3 minutes more until puffed and cooked through.
+    - Brush with the last of the oil, mixed with fresh garlic if you have it.
+  tip: The lid traps heat, so the thick middle cooks through before the outside burns.
+
+- id: spiced-pumpkin-quick-bread
+  name: Spiced Pumpkin Quick Bread
+  chapter: breads
+  serves: 10
+  prep_min: 15
+  cook_min: 60
+  water_cups: 0.33
+  main_staple: flour
+  tags: [oven, make-ahead, low-water]
+  intro: One can of pumpkin makes a moist, warmly spiced loaf. It slices neatly for breakfast or an afternoon snack.
+  ingredients:
+    - {qty: 2, unit: cup, item: all-purpose flour, food: flour_ap, grams: 250}
+    - {qty: 1, unit: cup, item: sugar, food: sugar, grams: 200}
+    - {qty: 1/4, unit: cup, item: packed brown sugar, food: brown_sugar, grams: 53}
+    - {qty: 1, unit: tsp, item: baking soda, food: baking_soda, grams: 4.6}
+    - {qty: 1, unit: tsp, item: baking powder, food: baking_powder, grams: 4.6}
+    - {qty: 1/2, unit: tsp, item: salt, food: salt, grams: 3}
+    - {qty: 2, unit: tsp, item: pumpkin pie spice, food: spices, grams: 5.2}
+    - {qty: 5, unit: tbsp, item: dried whole egg powder, food: dried_egg, grams: 25}
+    - {qty: 1/3, unit: cup, item: water, food: water, grams: 79}
+    - {qty: 1, unit: can, item: pumpkin puree (15 oz), food: pumpkin_canned, grams: 425}
+    - {qty: 1/2, unit: cup, item: vegetable oil, food: vegetable_oil, grams: 109}
+  steps:
+    - Heat the oven to 350°F and oil a 9-by-5-inch loaf pan.
+    - Whisk the flour, both sugars, baking soda, baking powder, salt, spice and egg powder in a large bowl.
+    - In another bowl, stir the water, pumpkin and oil together.
+    - Stir the wet ingredients into the dry just until no flour shows.
+    - Spread in the pan and bake 55 to 65 minutes, until a toothpick in the center comes out clean.
+    - Cool 15 minutes in the pan, then turn out onto a rack.
+  tip: Stir in 1/2 cup raisins or chocolate chips with the last few strokes.
+
+- id: applesauce-spice-muffins
+  name: Applesauce Spice Muffins
+  chapter: breads
+  serves: 12
+  prep_min: 10
+  cook_min: 20
+  water_cups: 0.25
+  main_staple: flour
+  tags: [oven, 30-min, low-water, make-ahead]
+  intro: Applesauce keeps these muffins tender and moist with only a little oil. Raisins and cinnamon make them taste like apple pie.
+  ingredients:
+    - {qty: 2, unit: cup, item: all-purpose flour, food: flour_ap, grams: 250}
+    - {qty: 2/3, unit: cup, item: packed brown sugar, food: brown_sugar, grams: 142}
+    - {qty: 2, unit: tsp, item: baking powder, food: baking_powder, grams: 9.2}
+    - {qty: 1/2, unit: tsp, item: baking soda, food: baking_soda, grams: 2.3}
+    - {qty: 1/2, unit: tsp, item: salt, food: salt, grams: 3}
+    - {qty: 1 1/2, unit: tsp, item: ground cinnamon, food: spices, grams: 4}
+    - {qty: 2 1/2, unit: tbsp, item: dried whole egg powder, food: dried_egg, grams: 12.5}
+    - {qty: 1/4, unit: cup, item: water, food: water, grams: 59}
+    - {qty: 1, unit: cup, item: unsweetened applesauce, food: applesauce, grams: 244}
+    - {qty: 1/3, unit: cup, item: vegetable oil, food: vegetable_oil, grams: 72.5}
+    - {qty: 1/2, unit: cup, item: raisins, food: raisins, grams: 72}
+  steps:
+    - Heat the oven to 375°F and oil or line a 12-cup muffin pan.
+    - Whisk the flour, brown sugar, baking powder, baking soda, salt, cinnamon and egg powder in a bowl.
+    - In another bowl, stir the water, applesauce and oil together.
+    - Stir the wet ingredients into the dry just until combined, then fold in the raisins.
+    - Divide among the muffin cups.
+    - Bake 18 to 20 minutes, until the tops spring back when pressed.
+  tip: Muffins freeze well. Wrap them one at a time so you can thaw just what you need.
+
+- id: peanut-butter-quick-bread
+  name: Peanut Butter Quick Bread
+  chapter: breads
+  serves: 10
+  prep_min: 10
+  cook_min: 50
+  water_cups: 1.5
+  main_staple: peanut-butter
+  tags: [oven, make-ahead]
+  intro: This old-fashioned loaf needs no eggs at all. Toasted slices are good with a drizzle of honey.
+  ingredients:
+    - {qty: 2, unit: cup, item: all-purpose flour, food: flour_ap, grams: 250}
+    - {qty: 1/2, unit: cup, item: packed brown sugar, food: brown_sugar, grams: 107}
+    - {qty: 1, unit: tbsp, item: baking powder, food: baking_powder, grams: 13.8}
+    - {qty: 1/2, unit: tsp, item: salt, food: salt, grams: 3}
+    - {qty: 1/2, unit: cup, item: nonfat dry milk powder, food: nonfat_dry_milk, grams: 34}
+    - {qty: 3/4, unit: cup, item: smooth peanut butter, food: peanut_butter, grams: 192}
+    - {qty: 1 1/2, unit: cup, item: water, food: water, grams: 356}
+    - {qty: 2, unit: tbsp, item: vegetable oil, food: vegetable_oil, grams: 27}
+    - {qty: 1, unit: tsp, item: vanilla extract, food: vanilla, grams: 4.2}
+  steps:
+    - Heat the oven to 350°F and oil a 9-by-5-inch loaf pan.
+    - Whisk the flour, brown sugar, baking powder, salt and milk powder in a large bowl.
+    - In another bowl, whisk the peanut butter, water, oil and vanilla until smooth.
+    - Stir the wet ingredients into the dry just until combined. The batter will be thick.
+    - Spread in the pan and bake 45 to 55 minutes, until a toothpick in the center comes out clean.
+    - Cool 10 minutes in the pan, then turn out onto a rack.
+  tip: Warm the peanut butter for a few seconds if it is stiff; it whisks in more easily.
+
+- id: fluffy-broth-dumplings
+  name: Fluffy Broth Dumplings
+  chapter: breads
+  serves: 4
+  prep_min: 10
+  cook_min: 20
+  water_cups: 0.5
+  main_staple: flour
+  tags: [one-pot, 30-min, low-water]
+  intro: Light drop dumplings steam on top of simmering broth. Serve them in the broth, or drop them onto any pantry soup or stew.
+  ingredients:
+    - {qty: 4, unit: cup, item: chicken broth, food: chicken_broth, grams: 960}
+    - {qty: 1 1/2, unit: cup, item: all-purpose flour, food: flour_ap, grams: 187.5}
+    - {qty: 2, unit: tsp, item: baking powder, food: baking_powder, grams: 9.2}
+    - {qty: 1/2, unit: tsp, item: salt, food: salt, grams: 3}
+    - {qty: 1/4, unit: cup, item: nonfat dry milk powder, food: nonfat_dry_milk, grams: 17}
+    - {qty: 1, unit: tsp, item: dried parsley, food: spices, grams: 0.5}
+    - {qty: 2, unit: tbsp, item: vegetable oil, food: vegetable_oil, grams: 27}
+    - {qty: 1/2, unit: cup, item: water, food: water, grams: 118}
+  steps:
+    - Bring the broth to a simmer in a wide pot with a tight lid.
+    - Whisk the flour, baking powder, salt, milk powder and parsley in a bowl.
+    - Stir in the oil and water just until a thick, sticky dough forms.
+    - Drop the dough by heaping tablespoons onto the simmering broth.
+    - Cover and simmer 15 minutes without lifting the lid.
+    - Check that the centers are fluffy and cooked through, then serve in bowls with the broth.
+  tip: Keep the broth at a gentle simmer. A hard boil breaks the dumplings apart.
+
+- id: whole-wheat-pantry-crackers
+  name: Whole Wheat Pantry Crackers
+  chapter: breads
+  serves: 6
+  prep_min: 15
+  cook_min: 18
+  water_cups: 0.5
+  main_staple: flour
+  tags: [oven, low-water, make-ahead]
+  intro: Thin, crisp crackers are simple to make and a good way to rotate stored whole wheat flour. Serve them with soup or canned tuna or salmon.
+  ingredients:
+    - {qty: 1, unit: cup, item: whole wheat flour, food: flour_whole_wheat, grams: 120}
+    - {qty: 1/2, unit: cup, item: all-purpose flour, food: flour_ap, grams: 62.5}
+    - {qty: 1, unit: tsp, item: sugar, food: sugar, grams: 4.2}
+    - {qty: 1/2, unit: tsp, item: baking powder, food: baking_powder, grams: 2.3}
+    - {qty: 1, unit: tsp, item: "salt, divided", food: salt, grams: 6}
+    - {qty: 2, unit: tbsp, item: sunflower seeds, food: sunflower_seeds, grams: 18}
+    - {qty: 1/4, unit: cup, item: vegetable oil, food: vegetable_oil, grams: 54.5}
+    - {qty: 1/2, unit: cup, item: water, food: water, grams: 118}
+  steps:
+    - Heat the oven to 375°F.
+    - Mix both flours, sugar, baking powder, 1/2 teaspoon salt and the sunflower seeds.
+    - Stir in the oil and water to make a firm dough. Knead a few times.
+    - Roll very thin, about 1/16 inch, directly on a sheet of parchment.
+    - Sprinkle with the remaining salt, cut into squares and prick each with a fork.
+    - Slide onto a baking sheet and bake 15 to 18 minutes, until crisp and browned at the edges.
+    - Cool completely, then break apart and store in an airtight container.
+  tip: Edge crackers brown first. Take them off early and return the center ones to the oven for a few minutes.
+
+- id: oat-soda-bread
+  name: Oat Soda Bread
+  chapter: breads
+  serves: 8
+  prep_min: 10
+  cook_min: 35
+  water_cups: 1.25
+  main_staple: oats
+  tags: [oven, make-ahead]
+  intro: Soda bread rises with baking soda and a splash of vinegar, so it is ready in under an hour. Oats give it a hearty, nutty crumb.
+  ingredients:
+    - {qty: 1 1/2, unit: cup, item: all-purpose flour, food: flour_ap, grams: 187.5}
+    - {qty: 1 1/2, unit: cup, item: rolled oats, food: rolled_oats, grams: 120}
+    - {qty: 1, unit: tbsp, item: sugar, food: sugar, grams: 12.5}
+    - {qty: 1, unit: tsp, item: baking soda, food: baking_soda, grams: 4.6}
+    - {qty: 1/2, unit: tsp, item: salt, food: salt, grams: 3}
+    - {qty: 1/2, unit: cup, item: nonfat dry milk powder, food: nonfat_dry_milk, grams: 34}
+    - {qty: 1 1/4, unit: cup, item: water, food: water, grams: 296}
+    - {qty: 1, unit: tbsp, item: cider vinegar, food: vinegar, grams: 15}
+    - {qty: 2, unit: tbsp, item: vegetable oil, food: vegetable_oil, grams: 27}
+    - {qty: 1/3, unit: cup, item: raisins, food: raisins, grams: 48}
+  steps:
+    - Heat the oven to 400°F and flour a baking sheet.
+    - Stir the vinegar into the water and let it stand 5 minutes.
+    - Mix the flour, oats, sugar, baking soda, salt and milk powder in a bowl.
+    - Add the soured water, oil and raisins. Stir into a soft, shaggy dough.
+    - Shape into a round loaf on the baking sheet and cut a deep cross in the top.
+    - Bake 30 to 35 minutes, until browned and hollow-sounding when tapped underneath.
+    - Cool on a rack at least 20 minutes before slicing.
+  tip: Leave out the raisins for a plain loaf to serve with soup.
+
+- id: green-chile-corn-muffins
+  name: Green Chile Corn Muffins
+  chapter: breads
+  serves: 12
+  prep_min: 10
+  cook_min: 18
+  water_cups: 1
+  main_staple: cornmeal
+  tags: [oven, 30-min, low-water, make-ahead]
+  intro: Corn kernels, green chiles and parmesan make these muffins savory and full of flavor. They go well with chili and bean soups.
+  ingredients:
+    - {qty: 1 1/4, unit: cup, item: yellow cornmeal, food: cornmeal, grams: 175}
+    - {qty: 1, unit: cup, item: all-purpose flour, food: flour_ap, grams: 125}
+    - {qty: 2, unit: tbsp, item: sugar, food: sugar, grams: 25}
+    - {qty: 1, unit: tbsp, item: baking powder, food: baking_powder, grams: 13.8}
+    - {qty: 1/2, unit: tsp, item: salt, food: salt, grams: 3}
+    - {qty: 1/3, unit: cup, item: nonfat dry milk powder, food: nonfat_dry_milk, grams: 23}
+    - {qty: 2 1/2, unit: tbsp, item: dried whole egg powder, food: dried_egg, grams: 12.5}
+    - {qty: 1, unit: cup, item: water, food: water, grams: 237}
+    - {qty: 1/3, unit: cup, item: vegetable oil, food: vegetable_oil, grams: 72.5}
+    - {qty: 1, unit: can, item: "diced green chiles (4 oz), drained", food: green_chiles_canned, grams: 100}
+    - {qty: 1/2, unit: cup, item: "canned corn, drained", food: corn_canned, grams: 82}
+    - {qty: 1/4, unit: cup, item: grated parmesan, food: parmesan_shelf, grams: 25}
+  steps:
+    - Heat the oven to 400°F and oil or line a 12-cup muffin pan.
+    - Whisk the cornmeal, flour, sugar, baking powder, salt, milk powder and egg powder in a bowl.
+    - Add the water and oil and stir just until combined.
+    - Fold in the green chiles, corn and parmesan.
+    - Divide among the muffin cups.
+    - Bake 16 to 18 minutes, until golden and a toothpick comes out clean.
+  tip: Pat the chiles and corn dry on a towel so the muffins do not turn soggy.

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 420" width="440" height="420" font-family="Montserrat, DejaVu Sans, sans-serif">
+<defs><clipPath id="inside"><path d="M58 92 Q46 100 46 118 L46 372 Q46 394 68 394 L192 394 Q214 394 214 372 L214 118 Q214 100 202 92 Z"/></clipPath></defs>
+<rect x="64" y="40" width="132" height="22" rx="4" fill="#d9d4cb" stroke="#4a3426" stroke-width="2.5"/>
+<path d="M70 62 L70 80 Q70 88 58 92 M190 62 L190 80 Q190 88 202 92" fill="none" stroke="#4a3426" stroke-width="2.5"/>
+<g clip-path="url(#inside)">
+<rect class="band" x="46" y="345.3" width="168" height="46.7" fill="#e9c98e"/>
+<line x1="46" y1="345.3" x2="214" y2="345.3" stroke="#4a3426" stroke-width="1" stroke-dasharray="4 3"/>
+<rect class="band" x="46" y="310.3" width="168" height="35.0" fill="#efe3c8"/>
+<line x1="46" y1="310.3" x2="214" y2="310.3" stroke="#4a3426" stroke-width="1" stroke-dasharray="4 3"/>
+<rect class="band" x="46" y="117.8" width="168" height="192.5" fill="#e9c98e"/>
+<line x1="46" y1="117.8" x2="214" y2="117.8" stroke="#4a3426" stroke-width="1" stroke-dasharray="4 3"/>
+</g>
+<path d="M58 92 Q46 100 46 118 L46 372 Q46 394 68 394 L192 394 Q214 394 214 372 L214 118 Q214 100 202 92 Z" fill="none" stroke="#4a3426" stroke-width="3"/>
+<line x1="214" y1="368.7" x2="250" y2="360.2" stroke="#4a3426" stroke-width="1"/>
+<circle cx="214" cy="368.7" r="2.5" fill="#4a3426"/>
+<text class="callout" x="256" y="364.2" fill="#4a3426"><tspan x="256" dy="0" font-weight="bold" font-size="12">1  Beef Stroganoff-Style</tspan><tspan x="256" dy="15" font-weight="bold" font-size="12">Noodle Sauce Base</tspan><tspan x="256" dy="15" font-weight="normal" font-size="11">⅔ cup</tspan></text>
+<line x1="214" y1="327.8" x2="250" y2="324.2" stroke="#4a3426" stroke-width="1"/>
+<circle cx="214" cy="327.8" r="2.5" fill="#4a3426"/>
+<text class="callout" x="256" y="328.2" fill="#4a3426"><tspan x="256" dy="0" font-weight="bold" font-size="12">2  dried sliced mushrooms</tspan><tspan x="256" dy="15" font-weight="normal" font-size="11">½ cup</tspan></text>
+<line x1="214" y1="214.1" x2="250" y2="213.1" stroke="#4a3426" stroke-width="1"/>
+<circle cx="214" cy="214.1" r="2.5" fill="#4a3426"/>
+<text class="callout" x="256" y="217.1" fill="#4a3426"><tspan x="256" dy="0" font-weight="bold" font-size="12">3  wide egg noodles</tspan><tspan x="256" dy="15" font-weight="normal" font-size="11">2 ¾ cups</tspan></text>
+<text x="130" y="414" text-anchor="middle" font-size="12" fill="#4a3426">Quart jar · fill bottom to top</text>
+</svg>

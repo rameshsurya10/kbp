@@ -1,0 +1,22 @@
+# Food-safety sources (Chapter 2, shelf bands, banned practices)
+
+Every number or rule in Chapter 2 and on any storage line must trace to a row here. These sources were read on 2026-12-01. Where sources disagree, the book takes the **more conservative** figure.
+
+| ID | Source | What it says | Used for |
+|---|---|---|---|
+| FSIS-SS | USDA FSIS, "Shelf-Stable Food": https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/shelf-stable-food | Rice, pasta, flour, sugar and spices are shelf-stable. Store them in a cool, dry place, never above or beside the stove, under the sink, or in a damp garage or basement. | The storage-location rules in Ch 2; "keep cool and dry" on every recipe |
+| FSIS-85 | Archived USDA FSIS brochure "Shelf Stable Food Safety": https://webarchive.library.unt.edu/web/20121014010316/http:/www.fsis.usda.gov/PDF/Shelf_Stable_Food_Safety.pdf | Below 85 °F is best; spoilage risk rises with temperature. | "Store below 85 °F, ideally 50–70 °F" (with CDE-TEMP) |
+| CDE-TEMP | California Dept. of Education (USDA Foods storage): https://www.cde.ca.gov/ls/NU/fd/ProperStorageTemperatures.asp | 50 °F gives the longest shelf life; 70 °F is adequate for most dry products. | Same as above |
+| MDH-Q | Minnesota Dept. of Health, "Shelf Storage" (citing FDA): https://www.health.state.mn.us/people/foodsafety/store/store.html | For shelf-stable foods, storage time is a **quality** issue, not a safety one. | Wording of the bands: "best used within", never "expires" |
+| FDA-FLOUR | FDA, "Handling Flour Safely": https://www.fda.gov/food/buy-store-serve-safe-food/handling-flour-safely-what-you-need-know ; CDC, "Raw Flour and Dough": https://www.cdc.gov/food-safety/foods/no-raw-dough.html | Flour is a raw food. Don't eat or taste raw flour, dough, batter **or baking mix** before cooking. Home heat-treating may not kill all bacteria. | **Rule (stricter than the spec): no no-bake/raw uses of any flour-based mix at all**, and a "Do not taste the mix before cooking" line in Ch 2 and on the copyright-page disclaimer |
+| USU-O2 | Utah State University Extension, *Food Storage* booklet: https://issuu.com/usuextension/docs/food_storage_booklet2_c2a41a03001e48/s/10352725 ; Ask Extension: https://ask.extension.org/kb/faq.php?id=715791 | Oxygen absorbers only with properly dried, low-moisture foods (about 10% moisture or less) in truly airtight containers. Zip-top and ordinary food bags are not airtight enough. | Ch 2 oxygen-absorber rules |
+| O2-SUGAR | Non-extension guidance (e.g. https://thereadystore.com/a/blog/post/adding-o2-absorbers-to-your-food-storage) | Do not use absorbers with sugar or salt (they turn rock-hard); brown sugar is too moist. | "No absorbers in sugar, salt, brown-sugar or cocoa-and-sugar mixes." Conservative, so adopted though not extension-sourced. |
+| ATK-WW / KA-WW | America's Test Kitchen, keeping flour fresher: https://www.americastestkitchen.com/how_tos/5580-keeping-flour-fresher-longer ; King Arthur, storing whole grains: https://www.kingarthurbaking.com/blog/2019/04/11/best-way-store-whole-grains | Whole wheat flour and cornmeal can go rancid in about 3 months at room temperature (KA: 1–3 months), up to 6 months frozen. | Whole-grain, cornmeal and nut mixes → **short band (1–3 months)**; freezer tip |
+| USU-NFDM | Utah State University Extension, "Dried Milk": https://extension.usu.edu/utah/files/DriedMilk.pdf | Unopened non-fat dry milk: 50 °F 24–48 months; 70 °F 12–24 months; 90 °F only 3 months. Moisture shortens life. | Mixes containing dry milk stay **standard (6 months)** once mixed and opened; the conservative choice for heat and humidity in home pantries |
+
+## Rules adopted (for the writer and for qa/claims.py)
+1. **Band wording:** "Best used within 1–3 months / 6 months / 12 months when sealed." Never "expires", "years" or "forever" (MDH-Q).
+2. **Short band:** any fat, whole grain, cornmeal, nuts, seeds, cheese or butter powder (ATK-WW, KA-WW).
+3. **Do not taste any flour-based mix before cooking.** No raw/no-bake flour recipes at all (FDA-FLOUR).
+4. **Oxygen absorbers:** dry, low-moisture foods in truly airtight containers only. Never with sugar, salt, brown sugar or sweet cocoa mixes (USU-O2, O2-SUGAR).
+5. **Location:** cool, dry and dark; below 85 °F, ideally 50–70 °F; never by the stove, under the sink, or in a garage or basement (FSIS-SS, FSIS-85, CDE-TEMP).

@@ -1,0 +1,5 @@
+Front photo: images/photos-raw/ph01-inspector.png — AI-generated (ChatGPT, same chat as the interior photos), black & white,
+1536x1024, upscaled with Lanczos + unsharp mask and warm-duotoned by cover/build_cover.py.
+KDP AI-content questionnaire: cover images = AI-generated (Yes); interior images = AI-generated photos (Yes) + code-drawn diagrams.
+Stock search 2026-12-21 (Pexels/Unsplash) found no true welding-inspector photo; to swap, point FRONT_PHOTO at a new file and re-run.
+Concept A chosen by the user 2026-12-21 (concepts in cover/concepts/).

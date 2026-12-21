@@ -1,0 +1,4 @@
+front-art.png = ChatGPT image generation (AI-generated photorealistic pantry, text-free), 2026-12-08, 1024x1536 (concepts/prepper-photo-v1.png). The flat-vector version (prepper-geo-art-v1.png) was rejected by the user as "child draw style".
+Style brief: user-supplied reference (white top, orange diagonal bands, dark teal trapezoid) — described in words only; the reference image itself is NOT used on the cover.
+All words on the cover are drawn live by cover_wrap.py. KDP AI disclosure: images = AI-generated (cover art).
+Previous photo cover (Pexels 6590918) rejected by the user 2026-12-08.

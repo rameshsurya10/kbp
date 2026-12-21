@@ -1,0 +1,57 @@
+# Screening ranges per recipe type. Every type used in recipes/*.yaml must be listed
+# (a type with no entry is itself a problem). `source` points at research/RATIO-SOURCES.md.
+#
+# Check kinds:
+#   per_cup_flour: {match: <regex>, min: <tsp>, max: <tsp>}   amount of matching ingredient per cup of flour
+#   liquid_per_cup: {grain: <regex>, min: <cups>, max: <cups>}  jar-meal liquid per cup of matching grain
+#   liquid_per_4oz: {match: <regex>, min: <cups>}               jar-meal liquid per 4 oz of matching pasta
+
+_leavened: &leavened
+  - {kind: per_cup_flour, match: "baking powder", min: 1.0, max: 2.5}
+  - {kind: per_cup_flour, match: "\\bsalt\\b", min: 0.2, max: 0.75}
+
+biscuit:   {source: "KA-SR, GEN-BP, KA-SALT", checks: *leavened}
+pancake:   {source: "KA-SR, GEN-BP, KA-SALT", checks: *leavened}
+waffle:    {source: "KA-SR, GEN-BP, KA-SALT", checks: *leavened}
+muffin:    {source: "KA-SR, GEN-BP, KA-SALT", checks: *leavened}
+cornbread: {source: "KA-SR, GEN-BP, KA-SALT", checks: *leavened}
+quick-bread: {source: "KA-SR, GEN-BP, KA-SALT", checks: *leavened}
+scone:     {source: "KA-SR, GEN-BP, KA-SALT", checks: *leavened}
+
+rice-meal:
+  source: RICE
+  checks:
+    - {kind: liquid_per_cup, grain: "\\brice\\b", min: 1.5, max: 2.5}
+
+pasta-meal:
+  source: "PASTA, PASTA-DENSITY"
+  checks:
+    - {kind: liquid_per_4oz, match: "macaroni|pasta|noodle|spaghetti|penne|rotini|shells|orzo|ditalini", min: 2.0}
+
+soup-base:       {source: NO-NUMERIC, checks: []}
+seasoning-blend: {source: NO-NUMERIC, checks: []}
+gravy:           {source: NO-NUMERIC, checks: []}
+cocoa:           {source: NO-NUMERIC, checks: []}
+
+# Added before parallel recipe drafting (Task 10). Leavened types are range-checked;
+# the rest have no single published ratio worth enforcing (NO-NUMERIC) but are known types.
+dumpling:     {source: "KA-SR, GEN-BP, KA-SALT", checks: *leavened}
+cookie:          {source: NO-NUMERIC, checks: []}
+brownie:         {source: NO-NUMERIC, checks: []}
+cake:            {source: NO-NUMERIC, checks: []}
+pie-crust:       {source: NO-NUMERIC, checks: []}
+yeast-dough:     {source: NO-NUMERIC, checks: []}
+granola:         {source: NO-NUMERIC, checks: []}
+cereal:          {source: NO-NUMERIC, checks: []}
+pudding:         {source: NO-NUMERIC, checks: []}
+fruit-topping:   {source: NO-NUMERIC, checks: []}
+drink-mix:       {source: NO-NUMERIC, checks: []}
+bean-soup:       {source: NO-NUMERIC, checks: []}
+sauce-mix:       {source: NO-NUMERIC, checks: []}
+rice-mix:        {source: NO-NUMERIC, checks: []}
+pasta-mix:       {source: NO-NUMERIC, checks: []}
+casserole-base:  {source: NO-NUMERIC, checks: []}
+soup-meal:       {source: NO-NUMERIC, checks: []}
+cereal-meal:     {source: NO-NUMERIC, checks: []}
+baked-meal:      {source: NO-NUMERIC, checks: []}
+skillet-meal:    {source: NO-NUMERIC, checks: []}

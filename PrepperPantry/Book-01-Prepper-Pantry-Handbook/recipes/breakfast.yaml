@@ -1,0 +1,368 @@
+- id: brown-sugar-pantry-oatmeal
+  name: Brown Sugar Pantry Oatmeal
+  chapter: breakfast
+  serves: 4
+  prep_min: 5
+  cook_min: 10
+  water_cups: 3.5
+  main_staple: oats
+  tags: [one-pot, 30-min]
+  intro: This is the everyday pot of oatmeal, made creamy with powdered milk stirred right in. Raisins and brown sugar make it taste like a treat.
+  ingredients:
+    - {qty: 3 1/2, unit: cup, item: water, food: water, grams: 829}
+    - {qty: 1/4, unit: tsp, item: salt, food: salt, grams: 1.5}
+    - {qty: 2, unit: cup, item: rolled oats, food: rolled_oats, grams: 160}
+    - {qty: 1/2, unit: cup, item: nonfat dry milk powder, food: nonfat_dry_milk, grams: 34}
+    - {qty: 1/4, unit: cup, item: packed brown sugar, food: brown_sugar, grams: 53}
+    - {qty: 1/4, unit: cup, item: raisins, food: raisins, grams: 36}
+    - {qty: 1/2, unit: tsp, item: ground cinnamon, food: spices, grams: 1.3}
+    - {qty: 1, unit: tbsp, item: "butter, for serving", food: butter, grams: 14, fresh: true}
+  steps:
+    - Bring the water and salt to a boil in a medium pot.
+    - Stir in the oats and lower the heat to a gentle simmer.
+    - Cook for 5 minutes, stirring often.
+    - Whisk in the milk powder, brown sugar, raisins and cinnamon.
+    - Simmer 2 to 3 minutes more, until thick and creamy.
+    - Let it stand 1 minute, then serve with a pat of butter if you have it.
+  tip: Quick oats work too. Cut the simmering time to 2 minutes.
+
+- id: peanut-butter-honey-oatmeal
+  name: Peanut Butter Honey Oatmeal
+  chapter: breakfast
+  serves: 2
+  prep_min: 5
+  cook_min: 8
+  water_cups: 2
+  main_staple: peanut-butter
+  tags: [one-pot, 30-min]
+  intro: Peanut butter melts into hot oats and turns a plain bowl into a filling breakfast. It keeps you going until lunch.
+  ingredients:
+    - {qty: 2, unit: cup, item: water, food: water, grams: 474}
+    - {qty: 1, unit: pinch, item: salt, food: salt, grams: 0.4}
+    - {qty: 1, unit: cup, item: rolled oats, food: rolled_oats, grams: 80}
+    - {qty: 1/4, unit: cup, item: nonfat dry milk powder, food: nonfat_dry_milk, grams: 17}
+    - {qty: 3, unit: tbsp, item: smooth peanut butter, food: peanut_butter, grams: 48}
+    - {qty: 1, unit: tbsp, item: honey, food: honey, grams: 21}
+    - {qty: 1/4, unit: tsp, item: ground cinnamon, food: spices, grams: 0.6}
+  steps:
+    - Bring the water and salt to a boil in a small pot.
+    - Stir in the oats and simmer for 5 minutes, stirring often.
+    - Whisk in the milk powder.
+    - Stir in the peanut butter until it melts.
+    - Drizzle with honey and sprinkle with cinnamon to serve.
+  tip: For crunch, top each bowl with a spoonful of chopped peanuts.
+
+- id: baked-apple-raisin-oatmeal
+  name: Baked Apple Raisin Oatmeal
+  chapter: breakfast
+  serves: 6
+  prep_min: 10
+  cook_min: 35
+  water_cups: 2
+  main_staple: oats
+  tags: [oven, make-ahead]
+  intro: Baked oatmeal sets up like a soft, sliceable cake. Bake it once and you have hot breakfasts for several mornings.
+  ingredients:
+    - {qty: 3, unit: cup, item: rolled oats, food: rolled_oats, grams: 240}
+    - {qty: 1/2, unit: cup, item: packed brown sugar, food: brown_sugar, grams: 107}
+    - {qty: 2, unit: tsp, item: baking powder, food: baking_powder, grams: 9.2}
+    - {qty: 1, unit: tsp, item: ground cinnamon, food: spices, grams: 2.6}
+    - {qty: 1/2, unit: tsp, item: salt, food: salt, grams: 3}
+    - {qty: 2/3, unit: cup, item: nonfat dry milk powder, food: nonfat_dry_milk, grams: 45}
+    - {qty: 5, unit: tbsp, item: dried whole egg powder, food: dried_egg, grams: 25}
+    - {qty: 2, unit: cup, item: water, food: water, grams: 473}
+    - {qty: 1/4, unit: cup, item: vegetable oil, food: vegetable_oil, grams: 54.5}
+    - {qty: 1, unit: tsp, item: vanilla extract, food: vanilla, grams: 4.2}
+    - {qty: 1, unit: cup, item: "dried apples, chopped", food: dried_apples, grams: 86}
+    - {qty: 1/2, unit: cup, item: raisins, food: raisins, grams: 72}
+  steps:
+    - Heat the oven to 350°F and oil an 8-inch square baking dish.
+    - In a large bowl, mix the oats, brown sugar, baking powder, cinnamon, salt, milk powder and egg powder.
+    - Stir in the water, oil and vanilla.
+    - Fold in the dried apples and raisins, then spread in the dish.
+    - Bake 35 to 40 minutes, until the center is set and the edges are golden.
+    - Cool 10 minutes before cutting into squares.
+  tip: Cover and refrigerate leftovers for up to 4 days. Warm a square in a covered skillet with a splash of water.
+
+- id: overnight-applesauce-oats
+  name: Overnight Applesauce Oats
+  chapter: breakfast
+  serves: 2
+  prep_min: 5
+  cook_min: 0
+  water_cups: 1
+  main_staple: oats
+  tags: [no-cook, make-ahead, low-water]
+  intro: Stir this together at night and breakfast is waiting in the morning. No stove needed, which makes it handy when the power is out.
+  ingredients:
+    - {qty: 1, unit: cup, item: rolled oats, food: rolled_oats, grams: 80}
+    - {qty: 1/3, unit: cup, item: nonfat dry milk powder, food: nonfat_dry_milk, grams: 23}
+    - {qty: 1, unit: cup, item: water, food: water, grams: 237}
+    - {qty: 1/2, unit: cup, item: unsweetened applesauce, food: applesauce, grams: 122}
+    - {qty: 1, unit: tbsp, item: maple syrup, food: maple_syrup, grams: 20}
+    - {qty: 1/2, unit: tsp, item: ground cinnamon, food: spices, grams: 1.3}
+    - {qty: 1, unit: pinch, item: salt, food: salt, grams: 0.4}
+    - {qty: 2, unit: tbsp, item: sunflower seeds, food: sunflower_seeds, grams: 18}
+  steps:
+    - In a jar or bowl, whisk the milk powder into the water until smooth.
+    - Stir in the oats, applesauce, maple syrup, cinnamon and salt.
+    - Cover and refrigerate overnight, or at least 6 hours.
+    - Stir, divide between two bowls and top with sunflower seeds.
+  tip: With no fridge, mix it in the morning, let it soak for about 1 hour at room temperature and eat it right away. Throw out any that has sat out for 2 hours or more.
+
+- id: maple-cornmeal-mush
+  name: Maple Cornmeal Mush
+  chapter: breakfast
+  serves: 3
+  prep_min: 5
+  cook_min: 20
+  water_cups: 4
+  main_staple: cornmeal
+  tags: [one-pot, 30-min]
+  intro: Cornmeal mush is an old farmhouse breakfast, smooth and warming like porridge. A drizzle of maple syrup is all it needs.
+  ingredients:
+    - {qty: 4, unit: cup, item: "water, divided", food: water, grams: 948}
+    - {qty: 1, unit: cup, item: yellow cornmeal, food: cornmeal, grams: 140}
+    - {qty: 1/2, unit: tsp, item: salt, food: salt, grams: 3}
+    - {qty: 1/3, unit: cup, item: nonfat dry milk powder, food: nonfat_dry_milk, grams: 23}
+    - {qty: 1/4, unit: cup, item: raisins, food: raisins, grams: 36}
+    - {qty: 1/4, unit: cup, item: maple syrup, food: maple_syrup, grams: 80}
+    - {qty: 1, unit: tbsp, item: "butter, for serving", food: butter, grams: 14, fresh: true}
+  steps:
+    - Bring 3 cups of the water and the salt to a boil in a heavy pot.
+    - Whisk the cornmeal and milk powder into the remaining 1 cup cold water.
+    - Pour the cornmeal mixture into the boiling water, whisking all the time.
+    - Lower the heat and simmer 15 to 20 minutes, stirring often, until thick.
+    - Stir in the raisins.
+    - Serve hot with maple syrup, and butter if you have it.
+  tip: Pour leftovers into an oiled loaf pan and chill. The next day, slice and brown the slices in an oiled skillet.
+
+- id: green-chile-parmesan-grits
+  name: Green Chile Parmesan Grits
+  chapter: breakfast
+  serves: 2
+  prep_min: 5
+  cook_min: 15
+  water_cups: 3
+  main_staple: cornmeal
+  tags: [one-pot, 30-min]
+  intro: A savory bowl of creamy grits with a little heat from canned green chiles. Shredded cheddar on top is a nice extra.
+  ingredients:
+    - {qty: 3, unit: cup, item: water, food: water, grams: 711}
+    - {qty: 1/2, unit: tsp, item: salt, food: salt, grams: 3}
+    - {qty: 3/4, unit: cup, item: quick or regular grits, food: grits_dry, grams: 117}
+    - {qty: 1/4, unit: cup, item: nonfat dry milk powder, food: nonfat_dry_milk, grams: 17}
+    - {qty: 1, unit: can, item: "diced green chiles (4 oz), with liquid", food: green_chiles_canned, grams: 113}
+    - {qty: 1/3, unit: cup, item: grated parmesan, food: parmesan_shelf, grams: 33}
+    - {qty: 1, unit: tbsp, item: vegetable oil, food: vegetable_oil, grams: 13.6}
+    - {qty: 1/4, unit: tsp, item: black pepper, food: spices, grams: 0.6}
+    - {qty: 1/2, unit: cup, item: shredded cheddar, food: cheddar, grams: 56, fresh: true}
+    - {qty: 2, unit: count, item: "green onions, sliced", food: green_onion, grams: 30, fresh: true}
+  steps:
+    - Bring the water and salt to a boil in a medium pot.
+    - Slowly whisk in the grits and milk powder.
+    - Lower the heat, cover and simmer, stirring now and then (5 minutes for quick grits, 15 for regular).
+    - Stir in the green chiles, parmesan, oil and pepper.
+    - Top with cheddar and green onions if you have them.
+  tip: For a heartier bowl, stir in a drained can of chunk ham or chicken.
+
+- id: pantry-pancakes
+  name: Pantry Pancakes
+  chapter: breakfast
+  serves: 4
+  prep_min: 10
+  cook_min: 15
+  water_cups: 1.75
+  main_staple: flour
+  tags: [30-min]
+  intro: Light, fluffy pancakes made entirely from the pantry shelf. Powdered milk and dried egg stand in for the fresh kind.
+  ingredients:
+    - {qty: 2, unit: cup, item: all-purpose flour, food: flour_ap, grams: 250}
+    - {qty: 2, unit: tbsp, item: sugar, food: sugar, grams: 25}
+    - {qty: 4, unit: tsp, item: baking powder, food: baking_powder, grams: 18.4}
+    - {qty: 1/2, unit: tsp, item: salt, food: salt, grams: 3}
+    - {qty: 1/2, unit: cup, item: nonfat dry milk powder, food: nonfat_dry_milk, grams: 34}
+    - {qty: 2 1/2, unit: tbsp, item: dried whole egg powder, food: dried_egg, grams: 12.5}
+    - {qty: 1 3/4, unit: cup, item: water, food: water, grams: 415}
+    - {qty: 1/4, unit: cup, item: "vegetable oil, divided", food: vegetable_oil, grams: 54.5}
+    - {qty: 1/4, unit: cup, item: "maple syrup, for serving", food: maple_syrup, grams: 80}
+  steps:
+    - Whisk the flour, sugar, baking powder, salt, milk powder and egg powder in a bowl.
+    - Add the water and 3 tablespoons of the oil. Stir just until combined; a few lumps are fine.
+    - Heat a skillet over medium heat and brush with some of the remaining oil.
+    - Pour 1/4 cup batter per pancake.
+    - Cook until bubbles form and the edges look dry, about 2 minutes.
+    - Flip and cook 1 to 2 minutes more, until golden and cooked through.
+    - Serve warm with maple syrup.
+  tip: Stir 1/2 cup well-drained canned peaches, chopped, into the batter for fruit pancakes.
+
+- id: cornmeal-griddle-cakes
+  name: Cornmeal Griddle Cakes
+  chapter: breakfast
+  serves: 4
+  prep_min: 10
+  cook_min: 15
+  water_cups: 1.5
+  main_staple: cornmeal
+  tags: [30-min]
+  intro: Sometimes called johnnycakes, these golden corn pancakes have crisp edges and a tender middle. They are good with syrup or alongside beans.
+  ingredients:
+    - {qty: 1 1/2, unit: cup, item: yellow cornmeal, food: cornmeal, grams: 210}
+    - {qty: 1/2, unit: cup, item: all-purpose flour, food: flour_ap, grams: 62.5}
+    - {qty: 1, unit: tbsp, item: sugar, food: sugar, grams: 12.5}
+    - {qty: 2, unit: tsp, item: baking powder, food: baking_powder, grams: 9.2}
+    - {qty: 1/2, unit: tsp, item: salt, food: salt, grams: 3}
+    - {qty: 1/3, unit: cup, item: nonfat dry milk powder, food: nonfat_dry_milk, grams: 23}
+    - {qty: 2 1/2, unit: tbsp, item: dried whole egg powder, food: dried_egg, grams: 12.5}
+    - {qty: 1 1/2, unit: cup, item: water, food: water, grams: 356}
+    - {qty: 3, unit: tbsp, item: "vegetable oil, divided", food: vegetable_oil, grams: 41}
+    - {qty: 2, unit: tbsp, item: "maple syrup, for serving", food: maple_syrup, grams: 40}
+  steps:
+    - Whisk the cornmeal, flour, sugar, baking powder, salt, milk powder and egg powder in a bowl.
+    - Stir in the water and 2 tablespoons of the oil. Let the batter rest 5 minutes to thicken.
+    - Heat a skillet over medium heat and brush with some of the remaining oil.
+    - Drop 3 tablespoons of batter per cake and spread a little.
+    - Cook about 3 minutes per side, until golden and cooked through.
+    - Serve warm with maple syrup.
+  tip: If the batter thickens too much as it stands, stir in a spoonful of water.
+
+- id: corned-beef-breakfast-hash
+  name: Corned Beef Breakfast Hash
+  chapter: breakfast
+  serves: 4
+  prep_min: 5
+  cook_min: 15
+  water_cups: 0.25
+  main_staple: canned-beef
+  tags: [one-pot, 30-min, low-water]
+  intro: Canned potatoes and corned beef crisp up in one skillet for a hearty diner-style breakfast. It uses almost no water.
+  ingredients:
+    - {qty: 1, unit: tbsp, item: dried onion flakes, food: onion_flakes, grams: 5}
+    - {qty: 1/4, unit: cup, item: water, food: water, grams: 59}
+    - {qty: 2, unit: tbsp, item: vegetable oil, food: vegetable_oil, grams: 27}
+    - {qty: 2, unit: can, item: "potatoes (15 oz each), drained and diced", food: potatoes_canned, grams: 500}
+    - {qty: 1, unit: can, item: "corned beef (12 oz), broken up", food: corned_beef_canned, grams: 340}
+    - {qty: 1/2, unit: tsp, item: black pepper, food: spices, grams: 1.2}
+    - {qty: 1, unit: tsp, item: hot sauce, food: hot_sauce, grams: 5}
+    - {qty: 4, unit: count, item: eggs, food: egg, grams: 200, fresh: true}
+  steps:
+    - Soak the onion flakes in the water for 5 minutes.
+    - Heat the oil in a large skillet over medium-high heat.
+    - Add the potatoes and cook 6 to 8 minutes, turning now and then, until browned.
+    - Add the corned beef and the onion with its water. Press flat.
+    - Cook 5 minutes without stirring to form a crust, then turn and brown again.
+    - Season with pepper and hot sauce.
+    - If you have fresh eggs, fry them and serve one on each plate.
+  tip: Canned diced carrots or corn, well drained, stretch the hash for more people.
+
+- id: ham-and-dried-egg-scramble
+  name: Ham and Dried Egg Scramble
+  chapter: breakfast
+  serves: 2
+  prep_min: 5
+  cook_min: 8
+  water_cups: 0.5
+  main_staple: canned-ham
+  tags: [one-pot, 30-min, low-water]
+  intro: Dried whole egg scrambles up soft and fluffy when you mix it well and cook it gently. Canned ham turns it into a full breakfast.
+  ingredients:
+    - {qty: 1/2, unit: cup, item: dried whole egg powder, food: dried_egg, grams: 40}
+    - {qty: 1/2, unit: cup, item: water, food: water, grams: 118}
+    - {qty: 1, unit: tsp, item: dried onion flakes, food: onion_flakes, grams: 1.7}
+    - {qty: 1, unit: tbsp, item: vegetable oil, food: vegetable_oil, grams: 13.6}
+    - {qty: 1, unit: can, item: "chunk ham (5 oz), drained and diced", food: ham_canned, grams: 140}
+    - {qty: 2, unit: tbsp, item: grated parmesan, food: parmesan_shelf, grams: 10}
+    - {qty: 1/4, unit: tsp, item: black pepper, food: spices, grams: 0.6}
+    - {qty: 1/4, unit: cup, item: shredded cheddar, food: cheddar, grams: 28, fresh: true}
+  steps:
+    - Whisk the egg powder into the water until completely smooth. Stir in the onion flakes and let stand 5 minutes.
+    - Heat the oil in a skillet over medium heat and warm the ham for 2 minutes.
+    - Pour in the egg mixture.
+    - Stir gently over medium-low heat until the eggs are fully set, with no runny egg left.
+    - Sprinkle with parmesan, pepper and cheddar if you have it.
+  tip: Mix dried egg right before you cook it, and cook it right away. Do not leave the mixed egg standing out.
+
+- id: peach-oat-breakfast-crisp
+  name: Peach Oat Breakfast Crisp
+  chapter: breakfast
+  serves: 6
+  prep_min: 10
+  cook_min: 30
+  water_cups: 0
+  main_staple: oats
+  tags: [oven, low-water]
+  intro: Warm canned peaches under a crunchy oat topping make a breakfast that feels like a weekend. The peach juice does the work, so it needs no water.
+  ingredients:
+    - {qty: 2, unit: can, item: "sliced peaches in juice (15 oz each), with juice", food: peaches_canned, grams: 850}
+    - {qty: 1, unit: tbsp, item: cornstarch, food: cornstarch, grams: 8}
+    - {qty: 1 1/2, unit: cup, item: rolled oats, food: rolled_oats, grams: 120}
+    - {qty: 1/2, unit: cup, item: all-purpose flour, food: flour_ap, grams: 62.5}
+    - {qty: 1/2, unit: cup, item: packed brown sugar, food: brown_sugar, grams: 107}
+    - {qty: 1, unit: tsp, item: ground cinnamon, food: spices, grams: 2.6}
+    - {qty: 1, unit: pinch, item: salt, food: salt, grams: 0.4}
+    - {qty: 1/3, unit: cup, item: vegetable oil, food: vegetable_oil, grams: 72.5}
+  steps:
+    - Heat the oven to 375°F.
+    - Stir the peaches, their juice and the cornstarch together in an 8-inch square baking dish.
+    - In a bowl, mix the oats, flour, brown sugar, cinnamon and salt.
+    - Drizzle in the oil and rub with your fingers until crumbly.
+    - Scatter the topping over the peaches.
+    - Bake 30 to 35 minutes, until bubbling and golden.
+  tip: Canned pineapple tidbits in juice work the same way.
+
+- id: skillet-peanut-butter-granola
+  name: Skillet Peanut Butter Granola
+  chapter: breakfast
+  serves: 6
+  prep_min: 5
+  cook_min: 15
+  water_cups: 0
+  main_staple: oats
+  tags: [make-ahead, low-water, 30-min]
+  intro: This granola toasts in a skillet, so you do not need an oven. Keep a jar on hand for quick breakfasts and snacks.
+  ingredients:
+    - {qty: 2, unit: tbsp, item: vegetable oil, food: vegetable_oil, grams: 27}
+    - {qty: 1/3, unit: cup, item: smooth peanut butter, food: peanut_butter, grams: 85}
+    - {qty: 1/3, unit: cup, item: honey, food: honey, grams: 112}
+    - {qty: 1/2, unit: tsp, item: salt, food: salt, grams: 3}
+    - {qty: 1, unit: tsp, item: ground cinnamon, food: spices, grams: 2.6}
+    - {qty: 1, unit: tsp, item: vanilla extract, food: vanilla, grams: 4.2}
+    - {qty: 3, unit: cup, item: rolled oats, food: rolled_oats, grams: 240}
+    - {qty: 1/2, unit: cup, item: sunflower seeds, food: sunflower_seeds, grams: 70}
+    - {qty: 1/2, unit: cup, item: raisins, food: raisins, grams: 72}
+  steps:
+    - Warm the oil, peanut butter and honey in a large skillet over low heat, stirring until smooth.
+    - Stir in the salt, cinnamon and vanilla.
+    - Add the oats and sunflower seeds and stir until evenly coated.
+    - Raise the heat to medium-low and toast 10 to 12 minutes, stirring often, until golden.
+    - Spread on a plate or tray to cool. It crisps as it cools.
+    - Stir in the raisins and store in an airtight jar.
+  tip: Keep the heat low and keep stirring; honey scorches quickly in a hot pan.
+
+- id: cinnamon-raisin-rice-pudding
+  name: Cinnamon Raisin Rice Pudding
+  chapter: breakfast
+  serves: 4
+  prep_min: 5
+  cook_min: 30
+  water_cups: 4
+  main_staple: rice
+  tags: [one-pot, make-ahead]
+  intro: Creamy rice pudding makes a gentle, warming breakfast, and it is just as good cold the next day. It is a good way to use up stored white rice.
+  ingredients:
+    - {qty: 4, unit: cup, item: "water, divided", food: water, grams: 948}
+    - {qty: 1/4, unit: tsp, item: salt, food: salt, grams: 1.5}
+    - {qty: 1, unit: cup, item: long-grain white rice, food: white_rice_dry, grams: 185}
+    - {qty: 1/2, unit: cup, item: nonfat dry milk powder, food: nonfat_dry_milk, grams: 34}
+    - {qty: 1/3, unit: cup, item: sugar, food: sugar, grams: 67}
+    - {qty: 1/2, unit: cup, item: raisins, food: raisins, grams: 72}
+    - {qty: 1, unit: tsp, item: ground cinnamon, food: spices, grams: 2.6}
+    - {qty: 1, unit: tsp, item: vanilla extract, food: vanilla, grams: 4.2}
+  steps:
+    - Bring 3 cups of the water and the salt to a boil in a heavy pot.
+    - Stir in the rice, cover and simmer on low for 18 minutes.
+    - Whisk the milk powder into the remaining 1 cup water.
+    - Stir the milk, sugar and raisins into the rice.
+    - Simmer uncovered 8 to 10 minutes, stirring often, until creamy.
+    - Stir in the cinnamon and vanilla. Serve warm or cold.
+  tip: Leftover cooked rice works too. Use 3 cups cooked rice and skip the first 3 cups of water.

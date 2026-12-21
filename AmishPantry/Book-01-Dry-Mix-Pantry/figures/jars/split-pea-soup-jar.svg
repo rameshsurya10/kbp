@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 420" width="440" height="420" font-family="Montserrat, DejaVu Sans, sans-serif">
+<defs><clipPath id="inside"><path d="M58 92 Q46 100 46 118 L46 372 Q46 394 68 394 L192 394 Q214 394 214 372 L214 118 Q214 100 202 92 Z"/></clipPath></defs>
+<rect x="64" y="40" width="132" height="22" rx="4" fill="#d9d4cb" stroke="#4a3426" stroke-width="2.5"/>
+<path d="M70 62 L70 80 Q70 88 58 92 M190 62 L190 80 Q190 88 202 92" fill="none" stroke="#4a3426" stroke-width="2.5"/>
+<g clip-path="url(#inside)">
+<rect class="band" x="46" y="220.9" width="168" height="171.1" fill="#9db28a"/>
+<line x1="46" y1="220.9" x2="214" y2="220.9" stroke="#4a3426" stroke-width="1" stroke-dasharray="4 3"/>
+<rect class="band" x="46" y="158.7" width="168" height="62.2" fill="#efe3c8"/>
+<line x1="46" y1="158.7" x2="214" y2="158.7" stroke="#4a3426" stroke-width="1" stroke-dasharray="4 3"/>
+<rect class="band" x="46" y="112.0" width="168" height="46.7" fill="#f1e2b8"/>
+<line x1="46" y1="112.0" x2="214" y2="112.0" stroke="#4a3426" stroke-width="1" stroke-dasharray="4 3"/>
+</g>
+<path d="M58 92 Q46 100 46 118 L46 372 Q46 394 68 394 L192 394 Q214 394 214 372 L214 118 Q214 100 202 92 Z" fill="none" stroke="#4a3426" stroke-width="3"/>
+<line x1="214" y1="306.4" x2="250" y2="305.4" stroke="#4a3426" stroke-width="1"/>
+<circle cx="214" cy="306.4" r="2.5" fill="#4a3426"/>
+<text class="callout" x="256" y="309.4" fill="#4a3426"><tspan x="256" dy="0" font-weight="bold" font-size="12">1  Split Pea Soup Mix</tspan><tspan x="256" dy="15" font-weight="normal" font-size="11">2 ¾ cups</tspan></text>
+<line x1="214" y1="189.8" x2="250" y2="188.8" stroke="#4a3426" stroke-width="1"/>
+<circle cx="214" cy="189.8" r="2.5" fill="#4a3426"/>
+<text class="callout" x="256" y="192.8" fill="#4a3426"><tspan x="256" dy="0" font-weight="bold" font-size="12">2  bay leaves</tspan><tspan x="256" dy="15" font-weight="normal" font-size="11">2</tspan></text>
+<line x1="214" y1="135.3" x2="250" y2="126.8" stroke="#4a3426" stroke-width="1"/>
+<circle cx="214" cy="135.3" r="2.5" fill="#4a3426"/>
+<text class="callout" x="256" y="130.8" fill="#4a3426"><tspan x="256" dy="0" font-weight="bold" font-size="12">3  dehydrated diced</tspan><tspan x="256" dy="15" font-weight="bold" font-size="12">potatoes</tspan><tspan x="256" dy="15" font-weight="normal" font-size="11">¾ cup</tspan></text>
+<text x="130" y="414" text-anchor="middle" font-size="12" fill="#4a3426">Quart jar · fill bottom to top</text>
+</svg>

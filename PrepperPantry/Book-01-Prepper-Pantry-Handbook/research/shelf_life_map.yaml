@@ -1,0 +1,82 @@
+# The Shelf-Life Chart (chapter 7). Each row = one line of the printed chart, tied to ONE FoodKeeper
+# product ID (research/foodkeeper-2025.json). tools/shelf_chart.py prints the USDA figures verbatim;
+# never type a time here. `label` is our plain-English name; `group` is the chart section.
+- {group: "Grains & Starches", label: "White rice", id: 338}
+- {group: "Grains & Starches", label: "Brown rice", id: 339}
+- {group: "Grains & Starches", label: "Oats and other cook-before-eating cereal", id: 375}
+- {group: "Grains & Starches", label: "Pasta, dry, without eggs", id: 335}
+- {group: "Grains & Starches", label: "Egg noodles, dry", id: 336}
+- {group: "Grains & Starches", label: "Quinoa, uncooked", id: 425}
+- {group: "Grains & Starches", label: "Bulgur", id: 637}
+- {group: "Grains & Starches", label: "Barley, whole grain", id: 577}
+- {group: "Grains & Starches", label: "Grits, boxed", id: 627}
+- {group: "Grains & Starches", label: "Instant potatoes", id: 393}
+- {group: "Grains & Starches", label: "Crackers", id: 377}
+- {group: "Baking", label: "White flour", id: 222}
+- {group: "Baking", label: "Whole wheat flour", id: 223}
+- {group: "Baking", label: "Cornmeal, regular (degerminated)", id: 218}
+- {group: "Baking", label: "Cornmeal, stone-ground", id: 219}
+- {group: "Baking", label: "Cornstarch", id: 220}
+- {group: "Baking", label: "Baking powder", id: 212}
+- {group: "Baking", label: "Baking soda", id: 213}
+- {group: "Baking", label: "Yeast, packaged", id: 561}
+- {group: "Baking", label: "Biscuit or pancake mix", id: 214}
+- {group: "Baking", label: "Sugar, granulated", id: 240}
+- {group: "Baking", label: "Sugar, brown", id: 239}
+- {group: "Baking", label: "Honey", id: 345}
+- {group: "Baking", label: "Molasses", id: 384}
+- {group: "Baking", label: "Maple syrup, genuine, in plastic", id: 534}
+- {group: "Baking", label: "Cocoa", id: 217}
+- {group: "Baking", label: "Chocolate, baking or semisweet", id: 216}
+- {group: "Baking", label: "Vanilla extract, pure", id: 530}
+- {group: "Beans & Legumes", label: "Dried beans", id: 333}
+- {group: "Beans & Legumes", label: "Dried lentils", id: 334}
+- {group: "Beans & Legumes", label: "Dried split peas", id: 337}
+- {group: "Beans & Legumes", label: "Refried beans, canned", id: 499}
+- {group: "Canned Goods", label: "Low-acid canned goods (meat, fish, soups, beans, most vegetables)", id: 372}
+- {group: "Canned Goods", label: "High-acid canned goods (fruit, juices, tomato soup, pickles)", id: 373}
+- {group: "Canned Goods", label: "Canned chicken", id: 142}
+- {group: "Canned Goods", label: "Canned meat products", id: 111}
+- {group: "Canned Goods", label: "Ham, shelf-stable cans", id: 108}
+- {group: "Canned Goods", label: "Tuna, canned", id: 618}
+- {group: "Canned Goods", label: "Tuna, pouch", id: 617}
+- {group: "Canned Goods", label: "Seafood, canned", id: 619}
+- {group: "Canned Goods", label: "Tomato paste", id: 501}
+- {group: "Canned Goods", label: "Spaghetti sauce, in jars", id: 359}
+- {group: "Canned Goods", label: "Applesauce", id: 370}
+- {group: "Canned Goods", label: "Fruit cocktail, canned", id: 432}
+- {group: "Canned Goods", label: "Coconut milk, canned", id: 602}
+- {group: "Dairy & Protein", label: "Powdered milk", id: 465}
+- {group: "Dairy & Protein", label: "Milk, canned evaporated or condensed", id: 383}
+- {group: "Dairy & Protein", label: "Milk, shelf-stable carton", id: 644}
+- {group: "Dairy & Protein", label: "Peanut butter", id: 387}
+- {group: "Dairy & Protein", label: "Jerky, commercially dried", id: 109}
+- {group: "Dairy & Protein", label: "Textured soy protein (TSP)", id: 171}
+- {group: "Fats & Oils", label: "Olive or vegetable oil", id: 227}
+- {group: "Fats & Oils", label: "Canola oil", id: 520}
+- {group: "Fats & Oils", label: "Shortening, solid", id: 230}
+- {group: "Fats & Oils", label: "Coconut oil", id: 454}
+- {group: "Fats & Oils", label: "Vegetable oil spray", id: 229}
+- {group: "Fruit, Nuts & Seeds", label: "Dried fruit (raisins, cranberries, apricots)", id: 379}
+- {group: "Fruit, Nuts & Seeds", label: "Nuts in jars or cans", id: 386}
+- {group: "Fruit, Nuts & Seeds", label: "Almonds, shelled", id: 438}
+- {group: "Fruit, Nuts & Seeds", label: "Sunflower seeds, roasted", id: 609}
+- {group: "Fruit, Nuts & Seeds", label: "Chia seeds", id: 573}
+- {group: "Fruit, Nuts & Seeds", label: "Lemon juice, bottled", id: 448}
+- {group: "Seasonings & Condiments", label: "Salt", id: 468}
+- {group: "Seasonings & Condiments", label: "Spices, ground", id: 238}
+- {group: "Seasonings & Condiments", label: "Herbs, dried", id: 236}
+- {group: "Seasonings & Condiments", label: "Garlic powder", id: 474}
+- {group: "Seasonings & Condiments", label: "Onion powder", id: 475}
+- {group: "Seasonings & Condiments", label: "Bouillon, dry", id: 396}
+- {group: "Seasonings & Condiments", label: "Soy sauce", id: 360}
+- {group: "Seasonings & Condiments", label: "Vinegar", id: 361}
+- {group: "Seasonings & Condiments", label: "Mustard", id: 351}
+- {group: "Seasonings & Condiments", label: "Ketchup", id: 348}
+- {group: "Seasonings & Condiments", label: "Barbecue sauce, bottled", id: 340}
+- {group: "Seasonings & Condiments", label: "Salsa, store-bought", id: 357}
+- {group: "Seasonings & Condiments", label: "Hot sauce", id: 559}
+- {group: "Drinks & Water", label: "Bottled water, commercial", id: 413}
+- {group: "Drinks & Water", label: "Coffee, instant", id: 402}
+- {group: "Drinks & Water", label: "Tea bags", id: 410}
+- {group: "Drinks & Water", label: "Vegetable juice, shelf-stable", id: 567}

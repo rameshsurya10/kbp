@@ -1,0 +1,272 @@
+- id: tuna-cheddar-english-muffin-melts
+  name: Tuna Cheddar Melts on English Muffins
+  chapter: fish
+  serves: 4
+  prep_min: 10
+  cook_min: 8
+  main_protein: fish
+  tags: [30-min]
+  intro: Greek yogurt stands in for most of the mayonnaise, so the tuna salad stays creamy and carries more protein. A few minutes under the broiler turns it into a hot, cheesy supper.
+  ingredients:
+    - {qty: 4, unit: can, item: "chunk light tuna in water (5 oz cans), drained", food: tuna_canned_water, grams: 452}
+    - {qty: "1/2", unit: cup, item: "plain nonfat Greek yogurt", food: greek_yogurt_nonfat, grams: 120}
+    - {qty: 2, unit: tbsp, item: "light mayonnaise", food: mayonnaise_light, grams: 30}
+    - {qty: 1, unit: tbsp, item: "yellow mustard", food: mustard, grams: 15}
+    - {qty: 1, unit: count, item: "celery rib, finely chopped", food: celery, grams: 40}
+    - {qty: 2, unit: tbsp, item: "onion, finely chopped", food: onion, grams: 20}
+    - {qty: 1, unit: tsp, item: "black pepper and dried dill", food: spices, grams: 2}
+    - {qty: 4, unit: count, item: "whole-wheat English muffins, split", food: english_muffin, grams: 264}
+    - {qty: 4, unit: oz, item: "cheddar cheese, sliced or shredded", food: cheddar, grams: 113}
+  steps:
+    - Set an oven rack about 6 inches below the broiler and heat the broiler.
+    - In a bowl, stir together the tuna, yogurt, mayonnaise, mustard, celery, onion, pepper, and dill.
+    - Lay the muffin halves cut side up on a baking sheet and broil 1 to 2 minutes, until lightly toasted.
+    - Spread the tuna mixture over the 8 halves and top each with cheese.
+    - Broil 2 to 4 minutes, watching closely, until the cheese is melted and bubbling. Serve hot, 2 halves per person.
+  tip: The tuna salad keeps 3 to 4 days in the refrigerator, so you can make it ahead and broil the melts as you need them.
+
+- id: tuna-noodle-casserole-cottage-cheese
+  name: Creamy Tuna Noodle Casserole with Peas and Mushrooms
+  chapter: fish
+  serves: 6
+  prep_min: 20
+  cook_min: 30
+  main_protein: fish
+  tags: [make-ahead, freezer]
+  intro: The church-supper classic, made without canned soup. A homemade white sauce plus cottage cheese and cheddar makes it rich and filling.
+  ingredients:
+    - {qty: 12, unit: oz, item: "wide egg noodles", food: egg_noodles_dry, grams: 340}
+    - {qty: 2, unit: tbsp, item: "butter", food: butter, grams: 28}
+    - {qty: 1, unit: count, item: "medium onion, chopped", food: onion, grams: 110}
+    - {qty: 8, unit: oz, item: "white mushrooms, sliced", food: mushrooms, grams: 227}
+    - {qty: 3, unit: tbsp, item: "all-purpose flour", food: flour_ap, grams: 24}
+    - {qty: 2, unit: cup, item: "2% milk", food: milk_2, grams: 488}
+    - {qty: 1, unit: cup, item: "low-sodium chicken broth", food: chicken_broth_low_sodium, grams: 240}
+    - {qty: 1, unit: cup, item: "2% cottage cheese", food: cottage_cheese_2, grams: 226}
+    - {qty: 4, unit: oz, item: "sharp cheddar cheese, shredded", food: cheddar, grams: 113}
+    - {qty: 4, unit: can, item: "chunk light tuna in water (5 oz cans), drained", food: tuna_canned_water, grams: 452}
+    - {qty: "1 1/2", unit: cup, item: "frozen peas", food: peas_frozen, grams: 200}
+    - {qty: 1, unit: tsp, item: "salt, black pepper, and dried thyme", food: spices, grams: 3}
+    - {qty: "1/4", unit: cup, item: "plain dry breadcrumbs", food: breadcrumbs, grams: 27}
+  steps:
+    - Heat the oven to 375°F. Cook the noodles in salted boiling water 2 minutes less than the package says, drain, and set aside.
+    - Melt the butter in a large skillet over medium heat. Cook the onion and mushrooms 6 to 8 minutes, until the mushrooms brown.
+    - Sprinkle in the flour and stir 1 minute. Slowly whisk in the milk and broth and simmer, stirring, until thickened, about 5 minutes.
+    - Take the pan off the heat and stir in the cottage cheese, three-quarters of the cheddar, and the seasonings.
+    - Fold in the noodles, tuna, and peas. Spread in a 9x13-inch baking dish and top with the remaining cheddar and the breadcrumbs.
+    - Bake 20 to 25 minutes, until bubbling and golden on top and heated through to 165°F.
+  tip: Assemble, cover, and refrigerate up to a day ahead; add about 10 minutes to the baking time. Refrigerate leftovers within 2 hours and reheat to 165°F.
+
+- id: tuna-cakes-lemon-dill-yogurt
+  name: Skillet Tuna Cakes with Lemon-Dill Yogurt Sauce
+  chapter: fish
+  serves: 4
+  prep_min: 15
+  cook_min: 12
+  main_protein: fish
+  tags: [30-min]
+  intro: Pantry tuna, an egg or two, and a handful of breadcrumbs become crisp little cakes. The tangy yogurt sauce takes two minutes to stir together.
+  ingredients:
+    - {qty: 4, unit: can, item: "chunk light tuna in water (5 oz cans), drained well", food: tuna_canned_water, grams: 452}
+    - {qty: 2, unit: count, item: "large eggs", food: egg, grams: 100}
+    - {qty: "1/2", unit: cup, item: "plain dry breadcrumbs", food: breadcrumbs, grams: 54}
+    - {qty: 3, unit: count, item: "green onions, thinly sliced", food: green_onion, grams: 45}
+    - {qty: 1, unit: tbsp, item: "yellow mustard", food: mustard, grams: 15}
+    - {qty: 2, unit: tbsp, item: "lemon juice, divided", food: lemon_juice, grams: 30}
+    - {qty: 1, unit: tsp, item: "black pepper, garlic powder, and dried dill", food: spices, grams: 3}
+    - {qty: 2, unit: tbsp, item: "olive oil", food: olive_oil, grams: 27}
+    - {qty: "3/4", unit: cup, item: "plain nonfat Greek yogurt", food: greek_yogurt_nonfat, grams: 170}
+  steps:
+    - In a bowl, mix the tuna, eggs, breadcrumbs, green onions, mustard, 1 tablespoon lemon juice, and half the seasonings until it holds together.
+    - Shape into 8 patties about 1/2 inch thick. Chill 10 minutes if they feel soft.
+    - Heat the oil in a large nonstick skillet over medium heat. Cook the cakes 4 to 5 minutes per side, until deep golden and heated through to 160°F in the center.
+    - Meanwhile, stir the yogurt with the remaining lemon juice and seasonings for the sauce.
+    - Serve 2 cakes per person with a spoonful of sauce.
+  tip: Squeeze the tuna dry in the can lid before mixing; wet tuna makes cakes that fall apart.
+
+- id: southern-salmon-patties-cornmeal
+  name: Southern Canned Salmon Patties with Cornmeal Crust
+  chapter: fish
+  serves: 4
+  prep_min: 15
+  cook_min: 12
+  main_protein: fish
+  tags: [30-min]
+  intro: Salmon croquettes were a weeknight standby in many grandmothers' kitchens, and they still cost very little. The cornmeal gives them a crisp edge.
+  ingredients:
+    - {qty: 2, unit: can, item: "pink salmon (14.75 oz cans), drained, skin removed if you like", food: salmon_canned, grams: 836}
+    - {qty: 2, unit: count, item: "large eggs", food: egg, grams: 100}
+    - {qty: "1/2", unit: count, item: "medium onion, finely chopped", food: onion, grams: 55}
+    - {qty: "1/3", unit: cup, item: "yellow cornmeal, divided", food: cornmeal, grams: 45}
+    - {qty: 2, unit: tbsp, item: "all-purpose flour", food: flour_ap, grams: 16}
+    - {qty: 1, unit: tsp, item: "black pepper and paprika", food: spices, grams: 2}
+    - {qty: 2, unit: tbsp, item: "vegetable oil", food: vegetable_oil, grams: 27}
+    - {qty: 1, unit: tbsp, item: "lemon juice", food: lemon_juice, grams: 15}
+  steps:
+    - Flake the salmon into a bowl, mashing the soft bones in with a fork (they add calcium) or removing them.
+    - Add the eggs, onion, half the cornmeal, the flour, and seasonings. Mix and shape into 8 patties.
+    - Press both sides of each patty into the remaining cornmeal.
+    - Heat the oil in a large skillet over medium heat. Fry the patties 4 to 5 minutes per side, until crisp and heated through to 145°F.
+    - Drizzle with lemon juice and serve 2 patties per person.
+  tip: Good with coleslaw and green beans. Refrigerate leftovers within 2 hours and reheat to 165°F.
+
+- id: lemony-salmon-pasta-peas-spinach
+  name: Lemony Canned Salmon Pasta with Peas and Spinach
+  chapter: fish
+  serves: 4
+  prep_min: 10
+  cook_min: 15
+  main_protein: fish
+  tags: [30-min, one-pan]
+  intro: A can of salmon turns a pot of pasta into dinner. Greek yogurt and Parmesan make a light, creamy lemon sauce without any heavy cream.
+  ingredients:
+    - {qty: 8, unit: oz, item: "short pasta such as penne or shells", food: pasta_dry, grams: 227}
+    - {qty: "1 1/2", unit: cup, item: "frozen peas", food: peas_frozen, grams: 200}
+    - {qty: 2, unit: cup, item: "fresh spinach, packed", food: spinach, grams: 60}
+    - {qty: 1, unit: tbsp, item: "olive oil", food: olive_oil, grams: 14}
+    - {qty: 2, unit: clove, item: "garlic, minced", food: garlic, grams: 6}
+    - {qty: 1, unit: can, item: "pink salmon (14.75 oz), drained and flaked", food: salmon_canned, grams: 418}
+    - {qty: 1, unit: cup, item: "plain nonfat Greek yogurt, at room temperature", food: greek_yogurt_nonfat, grams: 245}
+    - {qty: "1/2", unit: cup, item: "grated Parmesan cheese", food: parmesan, grams: 50}
+    - {qty: 2, unit: tbsp, item: "lemon juice", food: lemon_juice, grams: 30}
+    - {qty: 1, unit: tsp, item: "black pepper and dried dill", food: spices, grams: 2}
+  steps:
+    - Cook the pasta in salted boiling water. Add the peas for the last 2 minutes. Save 1/2 cup of the cooking water, then drain.
+    - Return the empty pot to low heat with the oil and garlic and cook 1 minute. Add the spinach and stir until wilted.
+    - Add the pasta, peas, and salmon and toss until the salmon is heated through to 145°F.
+    - Take the pot off the heat. Stir in the yogurt, Parmesan, lemon juice, and seasonings, adding splashes of pasta water until creamy.
+    - Serve right away.
+  tip: Adding the yogurt off the heat keeps the sauce smooth; boiling it can make it grainy.
+
+- id: sheet-pan-tilapia-potatoes-green-beans
+  name: Sheet-Pan Parmesan Tilapia with Potatoes and Green Beans
+  chapter: fish
+  serves: 4
+  prep_min: 15
+  cook_min: 35
+  main_protein: fish
+  tags: [sheet-pan, one-pan]
+  intro: The potatoes get a head start, then the fish and green beans join them on the same pan. Dinner and dishes are done in under an hour.
+  ingredients:
+    - {qty: "1 1/2", unit: lb, item: "small potatoes, cut in 1-inch pieces", food: potato, grams: 680}
+    - {qty: 3, unit: tbsp, item: "olive oil, divided", food: olive_oil, grams: 40}
+    - {qty: 2, unit: tsp, item: "salt, black pepper, garlic powder, and paprika", food: spices, grams: 6}
+    - {qty: 1, unit: lb, item: "green beans, trimmed", food: green_beans, grams: 454}
+    - {qty: "1 1/2", unit: lb, item: "tilapia fillets", food: tilapia, grams: 680}
+    - {qty: "1/4", unit: cup, item: "grated Parmesan cheese", food: parmesan, grams: 25}
+    - {qty: 2, unit: tbsp, item: "lemon juice", food: lemon_juice, grams: 30}
+  steps:
+    - Heat the oven to 425°F. Toss the potatoes with 2 tablespoons oil and half the seasoning on a large rimmed baking sheet. Roast 20 minutes.
+    - Toss the green beans with the remaining oil. Push the potatoes to the edges and add the green beans.
+    - Lay the tilapia in the center, season with the rest of the seasoning, and sprinkle with Parmesan.
+    - Roast 10 to 15 minutes more, until the fish flakes easily and reaches 145°F and the potatoes are tender.
+    - Drizzle the lemon juice over everything and serve.
+  tip: Frozen tilapia works; thaw it overnight in the refrigerator and pat it dry so it roasts instead of steams.
+
+- id: cod-fish-tacos-black-beans-slaw
+  name: Chili-Lime Cod Tacos with Black Beans and Cabbage Slaw
+  chapter: fish
+  serves: 4
+  prep_min: 20
+  cook_min: 10
+  main_protein: fish
+  tags: [30-min]
+  intro: Mild cod takes a quick chili-lime rub and a hot skillet. A crunchy cabbage slaw dressed with Greek yogurt and a side of warm black beans round it out.
+  ingredients:
+    - {qty: "1 1/2", unit: lb, item: "cod fillets", food: cod, grams: 680}
+    - {qty: 2, unit: tsp, item: "chili powder, cumin, garlic powder, and salt", food: spices, grams: 6}
+    - {qty: 1, unit: tbsp, item: "vegetable oil", food: vegetable_oil, grams: 14}
+    - {qty: 3, unit: cup, item: "green cabbage, thinly sliced", food: cabbage, grams: 210}
+    - {qty: "3/4", unit: cup, item: "plain nonfat Greek yogurt", food: greek_yogurt_nonfat, grams: 170}
+    - {qty: 2, unit: tbsp, item: "lime juice", food: lime_juice, grams: 30}
+    - {qty: "1/4", unit: cup, item: "fresh cilantro, chopped", food: cilantro, grams: 4}
+    - {qty: 1, unit: can, item: "low-sodium black beans (15 oz), drained and rinsed", food: black_beans_canned, grams: 240}
+    - {qty: 12, unit: count, item: "corn tortillas (6-inch)", food: tortilla_corn, grams: 312}
+  steps:
+    - Pat the cod dry and rub all over with the spice mix.
+    - Stir the yogurt with the lime juice and a pinch of salt. Toss half of it with the cabbage and cilantro for the slaw; save the rest for drizzling.
+    - Warm the black beans in a small pot over low heat, stirring now and then.
+    - Heat the oil in a large nonstick skillet over medium-high heat. Cook the cod 3 to 4 minutes per side, until it flakes easily and reaches 145°F. Break into chunks.
+    - Warm the tortillas in a dry skillet. Fill with cod and slaw, drizzle with the saved sauce, and serve 3 tacos per person with the beans alongside.
+  tip: Tilapia or any mild white fish works the same way.
+
+- id: sardine-toasts-cottage-cheese-tomato
+  name: Sardine and Cottage Cheese Toasts with Tomato and Lemon
+  chapter: fish
+  serves: 2
+  prep_min: 10
+  cook_min: 3
+  main_protein: fish
+  tags: [30-min]
+  intro: Sardines on toast is a quick, very low-cost lunch. A layer of cottage cheese underneath tames the fishy edge and adds even more protein.
+  ingredients:
+    - {qty: 4, unit: slice, item: "whole-wheat bread", food: bread_whole_wheat, grams: 128}
+    - {qty: "1/2", unit: cup, item: "2% cottage cheese", food: cottage_cheese_2, grams: 113}
+    - {qty: 2, unit: can, item: "sardines in oil (3.75 oz cans), drained", food: sardines_canned, grams: 184}
+    - {qty: 1, unit: count, item: "medium tomato, thinly sliced", food: tomato, grams: 123}
+    - {qty: 1, unit: tbsp, item: "lemon juice", food: lemon_juice, grams: 15}
+    - {qty: "1/2", unit: tsp, item: "black pepper and red pepper flakes", food: spices, grams: 1}
+  steps:
+    - Toast the bread.
+    - Spread each slice with cottage cheese and top with tomato slices.
+    - Lay the sardines over the tomatoes, mashing them lightly with a fork.
+    - Squeeze lemon over the top, season with pepper, and serve 2 toasts per person.
+  tip: Sardines packed in water or tomato sauce work too; the bones are soft and edible.
+
+- id: shrimp-broccoli-edamame-stir-fry
+  name: Garlic-Ginger Shrimp Stir-Fry with Broccoli and Edamame
+  chapter: fish
+  serves: 4
+  prep_min: 15
+  cook_min: 25
+  main_protein: fish
+  tags: [30-min]
+  intro: Frozen shrimp and frozen edamame make this a freezer-to-table meal. The sweet-salty sauce is just soy sauce, honey, and garlic.
+  ingredients:
+    - {qty: 1, unit: cup, item: "long-grain white rice", food: white_rice_dry, grams: 185}
+    - {qty: "1 1/2", unit: lb, item: "shrimp, peeled and deveined, thawed if frozen", food: shrimp, grams: 680}
+    - {qty: 1, unit: tbsp, item: "vegetable oil", food: vegetable_oil, grams: 14}
+    - {qty: 3, unit: cup, item: "broccoli florets", food: broccoli, grams: 270}
+    - {qty: 1, unit: count, item: "red bell pepper, sliced", food: bell_pepper, grams: 150}
+    - {qty: 1, unit: cup, item: "frozen shelled edamame", food: edamame_frozen, grams: 155}
+    - {qty: 3, unit: clove, item: "garlic, minced", food: garlic, grams: 9}
+    - {qty: 1, unit: tsp, item: "ground ginger", food: spices, grams: 2}
+    - {qty: 3, unit: tbsp, item: "low-sodium soy sauce", food: soy_sauce_low_sodium, grams: 48}
+    - {qty: 1, unit: tbsp, item: "honey", food: honey, grams: 21}
+    - {qty: 1, unit: tsp, item: "all-purpose flour (to thicken)", food: flour_ap, grams: 3}
+    - {qty: "1/4", unit: cup, item: "water", food: water, grams: 60}
+  steps:
+    - Cook the rice according to the package directions.
+    - Whisk the soy sauce, honey, ginger, flour, and water in a small bowl.
+    - Heat the oil in a large skillet over high heat. Stir-fry the broccoli, bell pepper, and edamame 4 to 5 minutes, until crisp-tender.
+    - Add the garlic and shrimp and stir-fry 3 to 4 minutes, until the shrimp are pink and opaque and reach 145°F.
+    - Pour in the sauce and stir 1 minute until glossy. Serve over the rice.
+  tip: Shrimp turn rubbery quickly; take them off the heat as soon as they curl into a loose C shape.
+
+- id: garlic-shrimp-white-bean-tomato-skillet
+  name: Garlic Shrimp and White Bean Skillet with Tomatoes and Feta
+  chapter: fish
+  serves: 4
+  prep_min: 10
+  cook_min: 20
+  main_protein: fish
+  tags: [one-pan, 30-min]
+  intro: A Mediterranean-style skillet built from canned beans, canned tomatoes, and a bag of shrimp. Toast on the side soaks up the sauce.
+  ingredients:
+    - {qty: 2, unit: tbsp, item: "olive oil", food: olive_oil, grams: 27}
+    - {qty: 4, unit: clove, item: "garlic, sliced", food: garlic, grams: 12}
+    - {qty: 1, unit: can, item: "diced tomatoes (14.5 oz), with juice", food: tomatoes_canned, grams: 411}
+    - {qty: 2, unit: can, item: "white beans (15 oz cans), drained and rinsed", food: white_beans_canned, grams: 480}
+    - {qty: 1, unit: tsp, item: "dried oregano, red pepper flakes, salt, and black pepper", food: spices, grams: 3}
+    - {qty: "1 1/2", unit: lb, item: "shrimp, peeled and deveined, thawed if frozen", food: shrimp, grams: 680}
+    - {qty: 5, unit: oz, item: "fresh spinach", food: spinach, grams: 142}
+    - {qty: "1/2", unit: cup, item: "crumbled feta cheese", food: feta, grams: 75}
+    - {qty: 1, unit: tbsp, item: "lemon juice", food: lemon_juice, grams: 15}
+    - {qty: 4, unit: slice, item: "whole-wheat bread, toasted", food: bread_whole_wheat, grams: 128}
+  steps:
+    - Heat the oil in a large deep skillet over medium heat. Cook the garlic 1 minute, until fragrant but not brown.
+    - Add the tomatoes, beans, and seasonings. Simmer 8 minutes, stirring now and then, until slightly thickened.
+    - Nestle the shrimp into the sauce, cover, and cook 4 to 5 minutes, until pink and opaque and 145°F.
+    - Stir in the spinach until it wilts, then take the pan off the heat. Top with feta and lemon juice.
+    - Serve with a slice of toast for each person.
+  tip: Refrigerate leftovers within 2 hours; keep 3 to 4 days and reheat gently to 165°F.

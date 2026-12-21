@@ -1,0 +1,17 @@
+- id: test-rice-beans
+  name: Test Rice and Beans
+  chapter: beans
+  serves: 2
+  prep_min: 5
+  cook_min: 20
+  water_cups: 2
+  main_staple: beans
+  tags: [one-pot]
+  intro: A test.
+  ingredients:
+    - {qty: 1, unit: cup, item: long-grain white rice, food: rice_white, grams: 185}
+    - {qty: 1, unit: can, item: "black beans, drained", food: black_beans_canned, grams: 240}
+    - {qty: 2, unit: cup, item: water, food: water, grams: 473}
+    - {qty: 1, unit: pinch, item: salt, food: salt, grams: 0.4}
+    - {qty: 1, unit: count, item: green onion, food: green_onion, grams: 15, fresh: true}
+  steps: [Simmer the rice in the water., Stir in the beans.]

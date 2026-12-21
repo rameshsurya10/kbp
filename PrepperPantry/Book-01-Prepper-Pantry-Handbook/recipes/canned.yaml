@@ -1,0 +1,327 @@
+- id: pantry-salmon-patties
+  name: Pantry Salmon Patties
+  chapter: canned
+  serves: 4
+  prep_min: 10
+  cook_min: 10
+  water_cups: 0.16
+  main_staple: canned-salmon
+  tags: [30-min, low-water]
+  intro: Crisp outside and tender inside, these patties turn one can of salmon into supper for four. Dried egg and crushed crackers hold them together.
+  ingredients:
+    - {qty: 1, unit: can, item: "salmon (14.75 oz), drained, skin and large bones removed", food: salmon_canned, grams: 380}
+    - {qty: "2 1/2", unit: tbsp, item: dried whole egg powder, food: dried_egg, grams: 12.5}
+    - {qty: "2 1/2", unit: tbsp, item: water, food: water, grams: 37}
+    - {qty: "1/2", unit: cup, item: crushed saltine crackers, food: saltines, grams: 35}
+    - {qty: 1, unit: tbsp, item: dried onion flakes, food: onion_flakes, grams: 5}
+    - {qty: 1, unit: tbsp, item: yellow mustard, food: mustard, grams: 15}
+    - {qty: 1, unit: pinch, item: black pepper, food: spices, grams: 0.2}
+    - {qty: 2, unit: tbsp, item: vegetable oil, food: vegetable_oil, grams: 27}
+  steps:
+    - Whisk the dried egg into the water until smooth.
+    - Flake the salmon in a bowl, mashing any small soft bones.
+    - Stir in the egg, crackers, onion flakes, mustard and pepper. Let it rest 5 minutes.
+    - Shape into 8 small patties about 1/2 inch thick.
+    - Heat the oil in a skillet over medium heat.
+    - Fry the patties 4 to 5 minutes per side, until browned and hot all the way through.
+  tip: The patties hold together better if the mixture rests for a few minutes before shaping, so the crackers soak up the moisture.
+
+- id: crispy-tuna-cakes
+  name: Crispy Tuna Cakes
+  chapter: canned
+  serves: 3
+  prep_min: 10
+  cook_min: 10
+  water_cups: 0.16
+  main_staple: canned-tuna
+  tags: [30-min, low-water]
+  intro: Two small cans of tuna make six golden cakes. A splash of lemon juice keeps them bright.
+  ingredients:
+    - {qty: 2, unit: can, item: "tuna in water (5 oz each), well drained", food: tuna_canned_water, grams: 230}
+    - {qty: "2 1/2", unit: tbsp, item: dried whole egg powder, food: dried_egg, grams: 12.5}
+    - {qty: "2 1/2", unit: tbsp, item: water, food: water, grams: 37}
+    - {qty: "3/4", unit: cup, item: crushed saltine crackers, food: saltines, grams: 52}
+    - {qty: 1, unit: tbsp, item: bottled lemon juice, food: lemon_juice_bottled, grams: 15}
+    - {qty: 1, unit: tbsp, item: dried onion flakes, food: onion_flakes, grams: 5}
+    - {qty: "1/2", unit: tsp, item: dried dill or parsley, food: spices, grams: 0.5}
+    - {qty: 2, unit: tbsp, item: vegetable oil, food: vegetable_oil, grams: 27}
+    - {qty: 1, unit: count, item: "green onion, sliced", food: green_onion, grams: 15, fresh: true}
+  steps:
+    - Whisk the dried egg into the water until smooth.
+    - Flake the tuna into a bowl with a fork.
+    - Mix in the egg, crackers, lemon juice, onion flakes, herbs and green onion if using.
+    - Shape into 6 cakes and press them firm.
+    - Fry in the oil over medium heat for 4 minutes per side, until golden and hot in the center.
+  tip: Press the tuna hard against the lid to drain it. Wet tuna makes soft cakes that fall apart in the pan.
+
+- id: creamed-chicken-over-rice
+  name: Creamed Chicken over Rice
+  chapter: canned
+  serves: 4
+  prep_min: 5
+  cook_min: 25
+  water_cups: 3
+  main_staple: canned-chicken
+  tags: [30-min]
+  intro: A creamy, comforting supper that only needs warming once the rice is on. Spoon it over rice, or over biscuits if you have them.
+  ingredients:
+    - {qty: 1, unit: cup, item: long-grain white rice, food: white_rice_dry, grams: 185}
+    - {qty: 2, unit: cup, item: water for the rice, food: water, grams: 473}
+    - {qty: 1, unit: can, item: "chicken (12.5 oz), with its broth", food: chicken_canned, grams: 350}
+    - {qty: 1, unit: can, item: condensed cream of chicken soup (10.5 oz), food: cream_chicken_soup, grams: 298}
+    - {qty: "1/4", unit: cup, item: nonfat dry milk powder, food: nonfat_dry_milk, grams: 17}
+    - {qty: 1, unit: cup, item: water for the sauce, food: water, grams: 237}
+    - {qty: 1, unit: can, item: "peas (15 oz), drained", food: peas_canned, grams: 250}
+    - {qty: "1/2", unit: tsp, item: dried thyme, food: spices, grams: 0.5}
+    - {qty: 1, unit: pinch, item: black pepper, food: spices, grams: 0.2}
+  steps:
+    - Bring the rice and 2 cups water to a boil. Cover, lower the heat and simmer 18 minutes.
+    - Meanwhile, whisk the milk powder into 1 cup water in a saucepan.
+    - Stir in the soup until smooth, then add the chicken with its broth, the peas, thyme and pepper.
+    - Warm over medium-low heat, stirring often, until it bubbles gently, about 8 minutes.
+    - Fluff the rice and spoon the creamed chicken over it.
+  tip: Thin the sauce with a spoonful of water if it gets too thick while it waits for the rice.
+
+- id: corned-beef-hash
+  name: Corned Beef Hash
+  chapter: canned
+  serves: 4
+  prep_min: 5
+  cook_min: 20
+  water_cups: 0
+  main_staple: canned-beef
+  tags: [one-pot, 30-min, low-water]
+  intro: A diner classic straight from the pantry. Canned potatoes brown well when you leave them alone in the pan.
+  ingredients:
+    - {qty: 2, unit: tbsp, item: vegetable oil, food: vegetable_oil, grams: 27}
+    - {qty: 2, unit: can, item: "sliced or whole potatoes (15 oz each), drained and diced", food: potatoes_canned, grams: 560}
+    - {qty: 1, unit: can, item: "corned beef (12 oz), broken up", food: corned_beef_canned, grams: 340}
+    - {qty: 2, unit: tbsp, item: dried onion flakes, food: onion_flakes, grams: 10}
+    - {qty: "1/2", unit: tsp, item: black pepper, food: spices, grams: 1}
+    - {qty: 1, unit: tsp, item: hot sauce (optional), food: hot_sauce, grams: 5}
+    - {qty: 1, unit: count, item: "onion, chopped", food: onion, grams: 110, fresh: true}
+  steps:
+    - Pat the diced potatoes dry with a towel.
+    - Heat the oil in a large skillet over medium-high heat. Add the potatoes and fresh onion if using.
+    - Cook without stirring for 5 minutes, then turn and cook 5 minutes more until browned.
+    - Add the corned beef, onion flakes and pepper. Press the hash flat with a spatula.
+    - Cook 8 to 10 minutes, turning in sections now and then, until crusty and hot.
+    - Shake on hot sauce at the table if you like.
+  tip: Dry potatoes brown, wet ones steam. A few minutes on a towel makes all the difference.
+
+- id: chicken-pot-pie-skillet
+  name: Chicken Pot Pie Skillet
+  chapter: canned
+  serves: 4
+  prep_min: 10
+  cook_min: 15
+  water_cups: 0.5
+  main_staple: canned-chicken
+  tags: [one-pot, 30-min, low-water]
+  intro: All the comfort of pot pie without rolling a crust. A buttery-tasting cracker crumb goes on top instead.
+  ingredients:
+    - {qty: 20, unit: count, item: "saltine crackers, crushed", food: saltines, grams: 60}
+    - {qty: 1, unit: tbsp, item: vegetable oil, food: vegetable_oil, grams: 13.6}
+    - {qty: 1, unit: can, item: "chicken (12.5 oz), with its broth", food: chicken_canned, grams: 350}
+    - {qty: 1, unit: can, item: condensed cream of chicken soup (10.5 oz), food: cream_chicken_soup, grams: 298}
+    - {qty: "1/4", unit: cup, item: nonfat dry milk powder, food: nonfat_dry_milk, grams: 17}
+    - {qty: "1/2", unit: cup, item: water, food: water, grams: 118}
+    - {qty: 1, unit: can, item: "mixed vegetables (15 oz), drained", food: mixed_veg_canned, grams: 250}
+    - {qty: 1, unit: can, item: "potatoes (15 oz), drained and diced", food: potatoes_canned, grams: 280}
+    - {qty: 1, unit: tbsp, item: dried onion flakes, food: onion_flakes, grams: 5}
+    - {qty: "1/2", unit: tsp, item: dried thyme or poultry seasoning, food: spices, grams: 0.5}
+  steps:
+    - Toast the cracker crumbs in the oil in a large skillet over medium heat, 2 to 3 minutes. Tip onto a plate.
+    - Whisk the milk powder into the water in the same skillet. Stir in the soup.
+    - Add the chicken with its broth, vegetables, potatoes, onion flakes and thyme.
+    - Simmer gently for 10 minutes, stirring often, until thick and bubbling.
+    - Scatter the toasted crumbs over the top just before serving.
+  tip: Keep the crumbs off until the last minute so they stay crisp.
+
+- id: lemon-mustard-chicken-salad
+  name: Lemon Mustard Chicken Salad
+  chapter: canned
+  serves: 3
+  prep_min: 10
+  cook_min: 0
+  water_cups: 0
+  main_staple: canned-chicken
+  tags: [no-cook, 30-min, low-water]
+  intro: No stove and no mayonnaise needed. A tangy oil dressing, dried cranberries and seeds make canned chicken taste fresh.
+  ingredients:
+    - {qty: 1, unit: can, item: "chicken (12.5 oz), drained", food: chicken_canned, grams: 350}
+    - {qty: 2, unit: tbsp, item: olive oil, food: olive_oil, grams: 27}
+    - {qty: 1, unit: tbsp, item: bottled lemon juice, food: lemon_juice_bottled, grams: 15}
+    - {qty: 1, unit: tbsp, item: yellow mustard, food: mustard, grams: 15}
+    - {qty: "1/4", unit: cup, item: dried cranberries, food: dried_cranberries, grams: 30}
+    - {qty: 2, unit: tbsp, item: sunflower seeds, food: sunflower_seeds, grams: 18}
+    - {qty: 1, unit: pinch, item: salt, food: salt, grams: 0.4}
+    - {qty: 1, unit: pinch, item: black pepper, food: spices, grams: 0.2}
+    - {qty: 24, unit: count, item: saltine crackers for serving, food: saltines, grams: 72}
+  steps:
+    - Whisk the oil, lemon juice, mustard, salt and pepper in a bowl.
+    - Add the chicken and break it into small shreds with a fork.
+    - Stir in the cranberries and sunflower seeds.
+    - Spoon onto crackers and serve.
+  tip: Refrigerate any leftovers in a covered container and eat them within a day or two.
+
+- id: tuna-white-bean-salad
+  name: Tuna and White Bean Salad
+  chapter: canned
+  serves: 3
+  prep_min: 10
+  cook_min: 0
+  water_cups: 0
+  main_staple: canned-tuna
+  tags: [no-cook, 30-min, low-water]
+  intro: A hearty, filling salad made entirely from cans. The beans soak up the vinegar dressing as it sits.
+  ingredients:
+    - {qty: 2, unit: tbsp, item: cider vinegar, food: vinegar, grams: 30}
+    - {qty: 1, unit: tbsp, item: dried onion flakes, food: onion_flakes, grams: 5}
+    - {qty: 3, unit: tbsp, item: olive oil, food: olive_oil, grams: 40}
+    - {qty: 1, unit: tsp, item: yellow mustard, food: mustard, grams: 5}
+    - {qty: "1/2", unit: tsp, item: dried oregano or Italian seasoning, food: spices, grams: 0.5}
+    - {qty: 1, unit: pinch, item: salt, food: salt, grams: 0.4}
+    - {qty: 1, unit: can, item: "white beans (15 oz), drained and rinsed", food: white_beans_canned, grams: 250}
+    - {qty: 2, unit: can, item: "tuna in water (5 oz each), drained", food: tuna_canned_water, grams: 230}
+    - {qty: 2, unit: tbsp, item: "cilantro, chopped", food: cilantro, grams: 4, fresh: true}
+  steps:
+    - Stir the onion flakes into the vinegar and let them soften for 5 minutes.
+    - Whisk in the oil, mustard, oregano and salt.
+    - Add the beans and tuna and toss gently, keeping some tuna in chunks.
+    - Top with cilantro if you have it and serve.
+  tip: Serve it with crackers, or spoon it over warm rice for a bigger meal.
+
+- id: salmon-cracker-spread
+  name: Salmon Cracker Spread
+  chapter: canned
+  serves: 4
+  prep_min: 10
+  cook_min: 0
+  water_cups: 0
+  main_staple: canned-salmon
+  tags: [no-cook, 30-min, low-water]
+  intro: A savory spread for crackers that feels like a party snack but eats like a meal. Lemon and dill do the heavy lifting.
+  ingredients:
+    - {qty: 1, unit: can, item: "salmon (14.75 oz), drained, skin and large bones removed", food: salmon_canned, grams: 380}
+    - {qty: 2, unit: tbsp, item: olive oil, food: olive_oil, grams: 27}
+    - {qty: 2, unit: tbsp, item: bottled lemon juice, food: lemon_juice_bottled, grams: 30}
+    - {qty: 1, unit: tbsp, item: yellow mustard, food: mustard, grams: 15}
+    - {qty: 1, unit: tsp, item: dried onion flakes, food: onion_flakes, grams: 2}
+    - {qty: 1, unit: tsp, item: dried dill, food: spices, grams: 1}
+    - {qty: 1, unit: pinch, item: black pepper, food: spices, grams: 0.2}
+    - {qty: 36, unit: count, item: saltine crackers for serving, food: saltines, grams: 108}
+  steps:
+    - Put the salmon in a bowl and mash it well with a fork, crushing any small soft bones.
+    - Add the oil, lemon juice, mustard, onion flakes, dill and pepper.
+    - Mash and stir until spreadable.
+    - Let it stand 5 minutes so the onion flakes soften, then spread on crackers.
+  tip: The soft bones in canned salmon are edible and add calcium. Mash them in rather than picking them out.
+
+- id: sardine-mustard-crackers
+  name: Sardine and Mustard Crackers
+  chapter: canned
+  serves: 2
+  prep_min: 5
+  cook_min: 0
+  water_cups: 0
+  main_staple: mixed
+  tags: [no-cook, 30-min, low-water]
+  intro: The quickest meal in this chapter, served right from the tin. Sharp mustard and lemon balance the rich fish.
+  ingredients:
+    - {qty: 2, unit: can, item: "sardines in oil (3.75 oz each), drained", food: sardines_canned, grams: 184}
+    - {qty: 2, unit: tbsp, item: yellow mustard, food: mustard, grams: 30}
+    - {qty: 1, unit: tbsp, item: bottled lemon juice, food: lemon_juice_bottled, grams: 15}
+    - {qty: 1, unit: tsp, item: hot sauce (optional), food: hot_sauce, grams: 5}
+    - {qty: 1, unit: pinch, item: black pepper, food: spices, grams: 0.2}
+    - {qty: 24, unit: count, item: saltine crackers, food: saltines, grams: 72}
+  steps:
+    - Spread a little mustard on each cracker.
+    - Lift the sardines out of the tin and split them into pieces.
+    - Lay a piece of sardine on each cracker.
+    - Sprinkle with lemon juice, pepper and a dot of hot sauce if you like.
+  tip: Build the crackers just before eating so they stay crisp.
+
+- id: glazed-ham-potato-skillet
+  name: Glazed Ham and Potato Skillet
+  chapter: canned
+  serves: 3
+  prep_min: 5
+  cook_min: 15
+  water_cups: 0
+  main_staple: canned-ham
+  tags: [one-pot, 30-min, low-water]
+  intro: Sweet-and-tangy ham with browned potatoes and green beans, all in one pan. The cans only need heating and a quick glaze.
+  ingredients:
+    - {qty: 1, unit: tbsp, item: vegetable oil, food: vegetable_oil, grams: 13.6}
+    - {qty: 1, unit: can, item: "potatoes (15 oz), drained and sliced", food: potatoes_canned, grams: 280}
+    - {qty: 2, unit: can, item: "ham (5 oz each), cut into cubes", food: ham_canned, grams: 284}
+    - {qty: 1, unit: can, item: "green beans (15 oz), drained", food: green_beans_canned, grams: 250}
+    - {qty: 1, unit: tbsp, item: brown sugar, food: brown_sugar, grams: 13}
+    - {qty: 1, unit: tbsp, item: yellow mustard, food: mustard, grams: 15}
+    - {qty: 1, unit: tbsp, item: cider vinegar, food: vinegar, grams: 15}
+    - {qty: 1, unit: pinch, item: black pepper, food: spices, grams: 0.2}
+  steps:
+    - Heat the oil in a large skillet over medium-high heat.
+    - Add the potatoes and cook 5 minutes, turning once, until they start to brown.
+    - Add the ham and cook 3 minutes more.
+    - Stir in the green beans and cook until hot, about 3 minutes.
+    - Stir the brown sugar, mustard and vinegar together, pour over the pan and toss until glossy.
+  tip: Pineapple tidbits from a can make a good swap for the green beans if you want it sweeter.
+
+- id: baked-salmon-loaf
+  name: Baked Salmon Loaf
+  chapter: canned
+  serves: 4
+  prep_min: 10
+  cook_min: 45
+  water_cups: 0.31
+  main_staple: canned-salmon
+  tags: [oven]
+  intro: An old-fashioned loaf that slices neatly and tastes good warm or cold. It stretches one can of salmon into a sit-down supper.
+  ingredients:
+    - {qty: 5, unit: tbsp, item: dried whole egg powder, food: dried_egg, grams: 25}
+    - {qty: 5, unit: tbsp, item: water, food: water, grams: 74}
+    - {qty: 1, unit: can, item: "salmon (14.75 oz), with its liquid, skin removed", food: salmon_canned, grams: 418}
+    - {qty: 1, unit: cup, item: crushed saltine crackers, food: saltines, grams: 70}
+    - {qty: "1/2", unit: cup, item: evaporated milk, food: evaporated_milk, grams: 126}
+    - {qty: 1, unit: tbsp, item: dried onion flakes, food: onion_flakes, grams: 5}
+    - {qty: 1, unit: tbsp, item: bottled lemon juice, food: lemon_juice_bottled, grams: 15}
+    - {qty: 1, unit: tsp, item: dried dill or parsley, food: spices, grams: 1}
+    - {qty: 1, unit: tsp, item: vegetable oil for the pan, food: vegetable_oil, grams: 4.5}
+  steps:
+    - Heat the oven to 350°F. Oil a 9 x 5-inch loaf pan.
+    - Whisk the dried egg into the water until smooth.
+    - Flake the salmon with its liquid in a bowl, mashing any soft bones.
+    - Stir in the egg, crackers, evaporated milk, onion flakes, lemon juice and dill.
+    - Press into the pan and bake 40 to 45 minutes, until firm and lightly browned.
+    - Rest 5 minutes, then slice.
+  tip: Leftover slices can be browned in a little oil in a skillet the next day.
+
+- id: tuna-cracker-casserole
+  name: Tuna Cracker Casserole
+  chapter: canned
+  serves: 4
+  prep_min: 10
+  cook_min: 25
+  water_cups: 0
+  main_staple: canned-tuna
+  tags: [oven]
+  intro: A creamy tuna bake with a crunchy cracker top. It goes together in one dish in minutes.
+  ingredients:
+    - {qty: 1, unit: can, item: condensed cream of mushroom soup (10.5 oz), food: cream_mushroom_soup, grams: 298}
+    - {qty: "1/2", unit: cup, item: evaporated milk, food: evaporated_milk, grams: 126}
+    - {qty: 2, unit: can, item: "tuna in water (5 oz each), drained", food: tuna_canned_water, grams: 230}
+    - {qty: 1, unit: can, item: "peas (15 oz), drained", food: peas_canned, grams: 250}
+    - {qty: 1, unit: tbsp, item: dried onion flakes, food: onion_flakes, grams: 5}
+    - {qty: 1, unit: pinch, item: black pepper, food: spices, grams: 0.2}
+    - {qty: 1, unit: cup, item: crushed saltine crackers, food: saltines, grams: 70}
+    - {qty: 1, unit: tbsp, item: vegetable oil, food: vegetable_oil, grams: 13.6}
+    - {qty: "1/4", unit: cup, item: "cheddar, shredded", food: cheddar, grams: 28, fresh: true}
+  steps:
+    - Heat the oven to 375°F.
+    - Stir the soup and evaporated milk together in an 8-inch square baking dish.
+    - Fold in the tuna, peas, onion flakes and pepper. Top with cheddar if using.
+    - Toss the cracker crumbs with the oil and scatter them over the top.
+    - Bake 25 minutes, until bubbling at the edges and golden on top.
+  tip: Canned mushrooms or a can of drained mixed vegetables can go in with the peas.

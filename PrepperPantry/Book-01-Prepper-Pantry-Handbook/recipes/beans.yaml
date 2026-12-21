@@ -1,0 +1,382 @@
+# Chapter: Beans & Lentils (13 recipes)
+
+- id: skillet-refried-beans
+  name: Skillet Refried Beans
+  chapter: beans
+  serves: 4
+  prep_min: 5
+  cook_min: 15
+  water_cups: 0.5
+  main_staple: beans
+  tags: [one-pot, 30-min, low-water]
+  intro: Canned pinto beans mashed in a hot skillet with oil and spices. Use them in tortillas, over rice, or as a side.
+  ingredients:
+    - {qty: 2, unit: tbsp, item: vegetable oil, food: vegetable_oil, grams: 27}
+    - {qty: 1, unit: tbsp, item: dried onion flakes, food: onion_flakes, grams: 5}
+    - {qty: 1, unit: tsp, item: ground cumin, food: spices, grams: 2.5}
+    - {qty: 1, unit: tsp, item: chili powder, food: spices, grams: 2.5}
+    - {qty: "1/2", unit: tsp, item: garlic powder, food: spices, grams: 1.5}
+    - {qty: 2, unit: can, item: "pinto beans (15 oz each), drained and rinsed", food: pinto_beans_canned, grams: 480}
+    - {qty: "1/2", unit: cup, item: water, food: water, grams: 118}
+    - {qty: "1/2", unit: tsp, item: salt, food: salt, grams: 3}
+    - {qty: "1/4", unit: cup, item: "shredded cheddar, for topping", food: cheddar, grams: 28, fresh: true}
+  steps:
+    - Warm the oil in a large skillet over medium heat.
+    - Stir in the onion flakes, cumin, chili powder and garlic powder for 1 minute.
+    - Add the beans and water and bring to a simmer.
+    - Mash the beans with a potato masher or fork as they heat.
+    - Cook for 8 to 10 minutes, stirring often, until thick and creamy.
+    - Season with the salt and top with cheddar if you have it.
+  tip: Add a spoonful more water if the beans stiffen as they cool.
+
+- id: black-bean-patties
+  name: Crispy Black Bean Patties
+  chapter: beans
+  serves: 4
+  prep_min: 15
+  cook_min: 12
+  water_cups: 0.125
+  main_staple: beans
+  tags: [30-min, low-water]
+  intro: Mashed black beans bound with oats and dried egg, then pan-fried until crisp. Serve them with salsa or ketchup.
+  ingredients:
+    - {qty: 2, unit: tbsp, item: dried whole egg powder, food: dried_egg, grams: 12}
+    - {qty: 2, unit: tbsp, item: water, food: water, grams: 30}
+    - {qty: 2, unit: can, item: "black beans (15 oz each), drained, rinsed and patted dry", food: black_beans_canned, grams: 480}
+    - {qty: "1/2", unit: cup, item: rolled oats, food: rolled_oats, grams: 40}
+    - {qty: 2, unit: tbsp, item: salsa, food: salsa, grams: 32}
+    - {qty: 1, unit: tbsp, item: dried onion flakes, food: onion_flakes, grams: 5}
+    - {qty: 1, unit: tsp, item: ground cumin, food: spices, grams: 2.5}
+    - {qty: 1, unit: tsp, item: chili powder, food: spices, grams: 2.5}
+    - {qty: "1/2", unit: tsp, item: salt, food: salt, grams: 3}
+    - {qty: 3, unit: tbsp, item: vegetable oil for frying, food: vegetable_oil, grams: 41}
+  steps:
+    - Whisk the egg powder and water in a large bowl until smooth.
+    - Add the beans and mash them well, leaving a few pieces whole.
+    - Stir in the oats, salsa, onion flakes, cumin, chili powder and salt, then let stand 5 minutes.
+    - Shape the mixture into 8 flat patties.
+    - Heat the oil in a skillet over medium heat.
+    - Fry the patties 5 to 6 minutes, turning once, until crisp and hot all the way through.
+  tip: If the mixture feels too soft to shape, stir in another 2 tablespoons of oats.
+
+- id: lentil-sloppy-joes
+  name: Lentil Sloppy Joes
+  chapter: beans
+  serves: 6
+  prep_min: 5
+  cook_min: 35
+  water_cups: 2.5
+  main_staple: lentils
+  tags: [one-pot, make-ahead]
+  intro: Brown lentils simmered in a sweet and tangy tomato sauce. Spoon the filling onto bread, biscuits or rice.
+  ingredients:
+    - {qty: 1, unit: tbsp, item: vegetable oil, food: vegetable_oil, grams: 13.6}
+    - {qty: 2, unit: tbsp, item: dried onion flakes, food: onion_flakes, grams: 10}
+    - {qty: 1, unit: cup, item: "brown lentils, rinsed", food: lentils_dry, grams: 192}
+    - {qty: "2 1/2", unit: cup, item: water, food: water, grams: 593}
+    - {qty: 1, unit: can, item: tomato sauce (15 oz), food: tomato_sauce, grams: 425}
+    - {qty: "1/4", unit: cup, item: ketchup, food: ketchup, grams: 60}
+    - {qty: 2, unit: tbsp, item: brown sugar, food: brown_sugar, grams: 28}
+    - {qty: 1, unit: tbsp, item: yellow mustard, food: mustard, grams: 15}
+    - {qty: 1, unit: tbsp, item: cider vinegar, food: vinegar, grams: 15}
+    - {qty: 1, unit: tsp, item: chili powder, food: spices, grams: 2.5}
+    - {qty: 1, unit: tsp, item: garlic powder, food: spices, grams: 3}
+    - {qty: "1/2", unit: tsp, item: salt, food: salt, grams: 3}
+  steps:
+    - Warm the oil in a large pot over medium heat and stir in the onion flakes.
+    - Add the lentils and water and bring to a boil.
+    - Lower the heat, cover and simmer for 20 minutes, until the lentils are nearly tender.
+    - Stir in the tomato sauce, ketchup, brown sugar, mustard, vinegar, chili powder and garlic powder.
+    - Simmer uncovered for 12 to 15 minutes, stirring often, until thick.
+    - Season with the salt and serve warm.
+
+- id: pantry-hummus
+  name: Pantry Hummus
+  chapter: beans
+  serves: 6
+  prep_min: 10
+  cook_min: 0
+  water_cups: 0.25
+  main_staple: beans
+  tags: [no-cook, 30-min, low-water]
+  intro: Smooth peanut butter stands in for tahini in this chickpea dip. Serve it with crackers, flatbread or canned vegetables.
+  ingredients:
+    - {qty: 2, unit: can, item: "chickpeas (15 oz each), drained and rinsed", food: chickpeas_canned, grams: 480}
+    - {qty: 3, unit: tbsp, item: smooth peanut butter, food: peanut_butter, grams: 48}
+    - {qty: 3, unit: tbsp, item: bottled lemon juice, food: lemon_juice_bottled, grams: 45}
+    - {qty: 3, unit: tbsp, item: olive oil, food: olive_oil, grams: 40}
+    - {qty: "1/4", unit: cup, item: cold water, food: water, grams: 59}
+    - {qty: 1, unit: tsp, item: garlic powder, food: spices, grams: 3}
+    - {qty: 1, unit: tsp, item: ground cumin, food: spices, grams: 2.5}
+    - {qty: "1/2", unit: tsp, item: salt, food: salt, grams: 3}
+    - {qty: "1/2", unit: tsp, item: paprika, food: spices, grams: 1}
+  steps:
+    - Put the chickpeas, peanut butter, lemon juice, 2 tablespoons of the oil, garlic powder, cumin and salt in a blender or food processor.
+    - Blend, adding the water a little at a time, until smooth.
+    - Without power, mash everything hard in a bowl with a potato masher or fork for a rustic dip.
+    - Taste and add more lemon juice or salt if you like.
+    - Spread in a shallow bowl, drizzle with the rest of the oil and sprinkle with paprika.
+  tip: Refrigerate leftovers and eat them within 4 days.
+
+- id: three-bean-salad
+  name: Sweet and Sour Three-Bean Salad
+  chapter: beans
+  serves: 6
+  prep_min: 10
+  cook_min: 0
+  water_cups: 0
+  main_staple: beans
+  tags: [no-cook, 30-min, low-water, make-ahead]
+  intro: The potluck favorite, made entirely from cans and needing no stove. It improves after a few hours in the dressing.
+  ingredients:
+    - {qty: "1/3", unit: cup, item: cider vinegar, food: vinegar, grams: 80}
+    - {qty: "1/4", unit: cup, item: vegetable oil, food: vegetable_oil, grams: 55}
+    - {qty: 3, unit: tbsp, item: sugar, food: sugar, grams: 38}
+    - {qty: 1, unit: tbsp, item: dried onion flakes, food: onion_flakes, grams: 5}
+    - {qty: 1, unit: tsp, item: dried parsley, food: spices, grams: 0.5}
+    - {qty: "1/2", unit: tsp, item: salt, food: salt, grams: 3}
+    - {qty: "1/2", unit: tsp, item: black pepper, food: spices, grams: 1}
+    - {qty: 1, unit: can, item: "cut green beans (14.5 oz), drained", food: green_beans_canned, grams: 230}
+    - {qty: 1, unit: can, item: "kidney beans (15 oz), drained and rinsed", food: kidney_beans_canned, grams: 240}
+    - {qty: 1, unit: can, item: "chickpeas (15 oz), drained and rinsed", food: chickpeas_canned, grams: 240}
+  steps:
+    - Whisk the vinegar, oil, sugar, onion flakes, parsley, salt and pepper in a large bowl.
+    - Let the dressing stand 10 minutes so the onion flakes soften.
+    - Add the green beans, kidney beans and chickpeas and toss well.
+    - Serve right away, or cover and chill for a few hours for more flavor.
+  tip: Refrigerate leftovers and eat them within 4 days.
+
+- id: black-bean-corn-salad
+  name: Black Bean and Corn Salsa Salad
+  chapter: beans
+  serves: 4
+  prep_min: 10
+  cook_min: 0
+  water_cups: 0
+  main_staple: beans
+  tags: [no-cook, 30-min, low-water, make-ahead]
+  intro: A bright, chunky salad that doubles as a dip with crackers or chips. Jarred salsa does most of the seasoning.
+  ingredients:
+    - {qty: 2, unit: can, item: "black beans (15 oz each), drained and rinsed", food: black_beans_canned, grams: 480}
+    - {qty: 1, unit: can, item: "whole-kernel corn (15 oz), drained", food: corn_canned, grams: 250}
+    - {qty: 1, unit: can, item: "diced green chiles (4 oz), drained", food: green_chiles_canned, grams: 100}
+    - {qty: 1, unit: cup, item: salsa, food: salsa, grams: 260}
+    - {qty: 2, unit: tbsp, item: bottled lemon juice, food: lemon_juice_bottled, grams: 30}
+    - {qty: 2, unit: tbsp, item: olive oil, food: olive_oil, grams: 27}
+    - {qty: 1, unit: tsp, item: ground cumin, food: spices, grams: 2.5}
+    - {qty: "1/4", unit: tsp, item: salt, food: salt, grams: 1.5}
+    - {qty: 2, unit: tbsp, item: chopped cilantro, food: cilantro, grams: 4, fresh: true}
+    - {qty: 2, unit: count, item: "green onions, sliced", food: green_onion, grams: 30, fresh: true}
+  steps:
+    - Put the beans, corn and green chiles in a large bowl.
+    - Stir in the salsa, lemon juice, oil, cumin and salt.
+    - Add the cilantro and green onions if you have them.
+    - Serve right away, or cover and chill for up to a day.
+
+- id: molasses-baked-beans
+  name: Molasses Baked Beans
+  chapter: beans
+  serves: 8
+  prep_min: 15
+  cook_min: 240
+  water_cups: 12
+  main_staple: beans
+  tags: [oven, make-ahead]
+  intro: Slow-baked navy beans in a dark, sweet sauce, made from dried beans. They need an overnight soak, then a long, easy afternoon in the oven.
+  ingredients:
+    - {qty: 2, unit: cup, item: "dried navy beans, picked over and rinsed", food: navy_beans_dry, grams: 380}
+    - {qty: 6, unit: cup, item: water for soaking, food: water, grams: 1422}
+    - {qty: 6, unit: cup, item: water for cooking, food: water, grams: 1422}
+    - {qty: "1/3", unit: cup, item: molasses, food: molasses, grams: 112}
+    - {qty: "1/3", unit: cup, item: packed brown sugar, food: brown_sugar, grams: 73}
+    - {qty: "1/4", unit: cup, item: ketchup, food: ketchup, grams: 60}
+    - {qty: 1, unit: tbsp, item: yellow mustard, food: mustard, grams: 15}
+    - {qty: 2, unit: tbsp, item: dried onion flakes, food: onion_flakes, grams: 10}
+    - {qty: 1, unit: can, item: "ham (5 oz), drained and diced", food: ham_canned, grams: 142}
+    - {qty: 1, unit: tsp, item: salt, food: salt, grams: 6}
+  steps:
+    - Cover the beans with the soaking water and leave them overnight, then drain and discard the soaking water.
+    - Put the beans in a large ovenproof pot with the cooking water and bring to a boil.
+    - Boil for 10 minutes, then lower the heat, cover and simmer for 60 minutes, until the beans are just tender.
+    - Heat the oven to 300°F. Drain the beans, saving 1 1/2 cups of the cooking liquid.
+    - Stir the molasses, brown sugar, ketchup, mustard, onion flakes, ham, salt and saved liquid into the beans in the pot.
+    - Cover and bake for 2 1/2 to 3 hours, stirring every hour and adding a splash of hot water if they look dry.
+  tip: Taste a few beans before baking. If any are still firm, simmer longer first, because sugar and molasses stop beans from softening.
+
+- id: red-beans-and-rice
+  name: Red Beans and Rice
+  chapter: beans
+  serves: 4
+  prep_min: 5
+  cook_min: 25
+  water_cups: 2
+  main_staple: beans
+  tags: [30-min]
+  intro: A shortcut take on the Louisiana classic, with canned kidney beans and a can of ham. The beans simmer while the rice cooks.
+  ingredients:
+    - {qty: 1, unit: cup, item: long-grain white rice, food: white_rice_dry, grams: 185}
+    - {qty: 2, unit: cup, item: water, food: water, grams: 474}
+    - {qty: 1, unit: tbsp, item: vegetable oil, food: vegetable_oil, grams: 13.6}
+    - {qty: 2, unit: tbsp, item: dried onion flakes, food: onion_flakes, grams: 10}
+    - {qty: 1, unit: can, item: "ham (5 oz), drained and diced", food: ham_canned, grams: 142}
+    - {qty: 1, unit: tsp, item: dried thyme, food: spices, grams: 1}
+    - {qty: 1, unit: tsp, item: garlic powder, food: spices, grams: 3}
+    - {qty: "1/4", unit: tsp, item: cayenne pepper, food: spices, grams: 0.5}
+    - {qty: 2, unit: can, item: "kidney beans (15 oz each), drained and rinsed", food: kidney_beans_canned, grams: 480}
+    - {qty: 1, unit: cup, item: chicken broth, food: chicken_broth, grams: 240}
+    - {qty: 1, unit: tsp, item: hot sauce, food: hot_sauce, grams: 5}
+    - {qty: 2, unit: count, item: "green onions, sliced", food: green_onion, grams: 30, fresh: true}
+  steps:
+    - Bring the rice and water to a boil in a small pot, cover, lower the heat and cook for 18 minutes.
+    - Meanwhile, warm the oil in a large skillet over medium heat.
+    - Add the onion flakes, ham, thyme, garlic powder and cayenne and stir for 2 minutes.
+    - Add the beans and broth and simmer for 15 minutes.
+    - Mash about a quarter of the beans to make the sauce creamy, then stir in the hot sauce.
+    - Serve the beans over the rice, topped with green onions if you have them.
+
+- id: red-lentil-dal
+  name: Red Lentil Dal
+  chapter: beans
+  serves: 4
+  prep_min: 5
+  cook_min: 25
+  water_cups: 3
+  main_staple: lentils
+  tags: [one-pot, 30-min]
+  intro: A thick, gently spiced lentil dish from Indian home cooking. Serve it over rice or with flatbread.
+  ingredients:
+    - {qty: 2, unit: tbsp, item: vegetable oil, food: vegetable_oil, grams: 27}
+    - {qty: 1, unit: tbsp, item: dried onion flakes, food: onion_flakes, grams: 5}
+    - {qty: 2, unit: tsp, item: curry powder, food: spices, grams: 4}
+    - {qty: 1, unit: tsp, item: ground cumin, food: spices, grams: 2.5}
+    - {qty: "1/2", unit: tsp, item: ground turmeric, food: spices, grams: 1.5}
+    - {qty: 1, unit: cup, item: "red lentils, rinsed", food: red_lentils_dry, grams: 192}
+    - {qty: 3, unit: cup, item: water, food: water, grams: 711}
+    - {qty: 1, unit: can, item: "diced tomatoes (14.5 oz), with juice", food: tomatoes_canned, grams: 411}
+    - {qty: 1, unit: tsp, item: salt, food: salt, grams: 6}
+    - {qty: 1, unit: tbsp, item: bottled lemon juice, food: lemon_juice_bottled, grams: 15}
+    - {qty: 2, unit: clove, item: "garlic, minced", food: garlic, grams: 6, fresh: true}
+    - {qty: 2, unit: tbsp, item: chopped cilantro, food: cilantro, grams: 4, fresh: true}
+  steps:
+    - Warm the oil in a pot over medium heat.
+    - Add the onion flakes, curry powder, cumin and turmeric, plus the garlic if you have it, and stir for 1 minute.
+    - Add the lentils, water and tomatoes and bring to a boil.
+    - Lower the heat and simmer for 20 minutes, stirring often, until the lentils break down and thicken.
+    - Stir in the salt and lemon juice.
+    - Serve topped with cilantro if you have it.
+
+- id: lentil-taco-filling
+  name: Lentil Taco Filling
+  chapter: beans
+  serves: 4
+  prep_min: 5
+  cook_min: 30
+  water_cups: 2.25
+  main_staple: lentils
+  tags: [one-pot, make-ahead]
+  intro: Seasoned brown lentils make a hearty filling for tortillas, rice bowls or taco salad. Leftovers reheat well.
+  ingredients:
+    - {qty: 1, unit: tbsp, item: vegetable oil, food: vegetable_oil, grams: 13.6}
+    - {qty: 1, unit: tbsp, item: dried onion flakes, food: onion_flakes, grams: 5}
+    - {qty: 1, unit: tbsp, item: chili powder, food: spices, grams: 8}
+    - {qty: 1, unit: tsp, item: ground cumin, food: spices, grams: 2.5}
+    - {qty: "1/2", unit: tsp, item: dried oregano, food: spices, grams: 0.5}
+    - {qty: 1, unit: tbsp, item: tomato paste, food: tomato_paste, grams: 16}
+    - {qty: 1, unit: cup, item: "brown lentils, rinsed", food: lentils_dry, grams: 192}
+    - {qty: "2 1/4", unit: cup, item: water, food: water, grams: 533}
+    - {qty: 1, unit: count, item: beef or chicken bouillon cube, food: bouillon, grams: 4}
+    - {qty: "1/2", unit: cup, item: salsa, food: salsa, grams: 130}
+    - {qty: "1/4", unit: tsp, item: salt, food: salt, grams: 1.5}
+  steps:
+    - Warm the oil in a pot over medium heat.
+    - Stir in the onion flakes, chili powder, cumin, oregano and tomato paste for 1 minute.
+    - Add the lentils, water and bouillon cube and bring to a boil.
+    - Lower the heat, cover and simmer for 25 minutes, until the lentils are tender and most of the water is gone.
+    - Stir in the salsa and cook uncovered for 3 minutes, mashing some of the lentils.
+    - Taste, add the salt if needed, and serve warm.
+
+- id: split-pea-mash
+  name: Garlicky Split Pea Mash
+  chapter: beans
+  serves: 4
+  prep_min: 5
+  cook_min: 45
+  water_cups: 3
+  main_staple: split-peas
+  tags: [one-pot]
+  intro: Yellow or green split peas cooked soft and whipped with olive oil and lemon, in the style of a Greek fava. Eat it warm as a side or as a dip.
+  ingredients:
+    - {qty: 1, unit: cup, item: "dried split peas, rinsed", food: split_peas_dry, grams: 197}
+    - {qty: 3, unit: cup, item: water, food: water, grams: 711}
+    - {qty: 1, unit: count, item: chicken bouillon cube, food: bouillon, grams: 4}
+    - {qty: 1, unit: tbsp, item: dried onion flakes, food: onion_flakes, grams: 5}
+    - {qty: 1, unit: tsp, item: garlic powder, food: spices, grams: 3}
+    - {qty: "1/2", unit: tsp, item: ground cumin, food: spices, grams: 1.25}
+    - {qty: 3, unit: tbsp, item: olive oil, food: olive_oil, grams: 40}
+    - {qty: 1, unit: tbsp, item: bottled lemon juice, food: lemon_juice_bottled, grams: 15}
+    - {qty: "1/4", unit: tsp, item: salt, food: salt, grams: 1.5}
+    - {qty: "1/2", unit: tsp, item: paprika, food: spices, grams: 1}
+  steps:
+    - Put the split peas, water, bouillon cube, onion flakes, garlic powder and cumin in a pot.
+    - Bring to a boil, skimming off any foam.
+    - Lower the heat, cover partly and simmer for 40 minutes, stirring often, until the peas collapse and the water is absorbed.
+    - Off the heat, beat in 2 tablespoons of the oil and the lemon juice until smooth.
+    - Taste and add the salt if needed.
+    - Spread on a plate, drizzle with the rest of the oil and sprinkle with paprika.
+
+- id: cuban-black-beans
+  name: Cuban-Style Black Beans
+  chapter: beans
+  serves: 6
+  prep_min: 15
+  cook_min: 90
+  water_cups: 12
+  main_staple: beans
+  tags: [one-pot, make-ahead]
+  intro: Dried black beans simmered slowly with cumin, oregano and a splash of vinegar. They need an overnight soak, so start the night before.
+  ingredients:
+    - {qty: 2, unit: cup, item: "dried black beans, picked over and rinsed", food: black_beans_dry, grams: 380}
+    - {qty: 6, unit: cup, item: water for soaking, food: water, grams: 1422}
+    - {qty: 6, unit: cup, item: water for cooking, food: water, grams: 1422}
+    - {qty: 2, unit: tbsp, item: olive oil, food: olive_oil, grams: 27}
+    - {qty: 3, unit: tbsp, item: dried onion flakes, food: onion_flakes, grams: 15}
+    - {qty: 1, unit: can, item: diced green chiles (4 oz), food: green_chiles_canned, grams: 113}
+    - {qty: 2, unit: tsp, item: ground cumin, food: spices, grams: 5}
+    - {qty: 2, unit: tsp, item: dried oregano, food: spices, grams: 2}
+    - {qty: 1, unit: tsp, item: garlic powder, food: spices, grams: 3}
+    - {qty: 2, unit: tbsp, item: cider vinegar, food: vinegar, grams: 30}
+    - {qty: "1 1/2", unit: tsp, item: salt, food: salt, grams: 9}
+  steps:
+    - Cover the beans with the soaking water and leave them overnight, then drain and discard the soaking water.
+    - Put the beans and cooking water in a large pot and bring to a boil.
+    - Boil for 10 minutes, then lower the heat, cover partly and simmer for 60 minutes.
+    - Stir in the oil, onion flakes, green chiles, cumin, oregano and garlic powder.
+    - Simmer uncovered for 20 minutes more, until every bean is completely tender and the liquid has thickened.
+    - Stir in the vinegar and salt and serve, over rice if you like.
+
+- id: white-bean-tuna-salad
+  name: White Bean and Tuna Salad
+  chapter: beans
+  serves: 4
+  prep_min: 10
+  cook_min: 0
+  water_cups: 0
+  main_staple: beans
+  tags: [no-cook, 30-min, low-water]
+  intro: An Italian-style lunch of creamy white beans and tuna in a lemon and olive oil dressing. Eat it on crackers or by the bowlful.
+  ingredients:
+    - {qty: 3, unit: tbsp, item: bottled lemon juice, food: lemon_juice_bottled, grams: 45}
+    - {qty: 1, unit: tbsp, item: dried onion flakes, food: onion_flakes, grams: 5}
+    - {qty: 3, unit: tbsp, item: olive oil, food: olive_oil, grams: 40}
+    - {qty: 1, unit: tsp, item: dried parsley, food: spices, grams: 0.5}
+    - {qty: "1/2", unit: tsp, item: dried oregano, food: spices, grams: 0.5}
+    - {qty: "1/2", unit: tsp, item: black pepper, food: spices, grams: 1}
+    - {qty: "1/2", unit: tsp, item: salt, food: salt, grams: 3}
+    - {qty: 2, unit: can, item: "white beans (15 oz each), drained and rinsed", food: white_beans_canned, grams: 480}
+    - {qty: 2, unit: can, item: "light tuna in water (5 oz each), drained", food: tuna_canned_water, grams: 226}
+  steps:
+    - Stir the lemon juice and onion flakes together in a large bowl and let stand 10 minutes to soften.
+    - Whisk in the oil, parsley, oregano, pepper and salt.
+    - Add the beans and toss gently.
+    - Flake in the tuna and fold it through without mashing the beans.
+    - Serve right away, or chill for up to a day.

@@ -1,0 +1,353 @@
+- id: lentil-sloppy-joes-cheddar
+  name: Lentil Sloppy Joes with Cheddar on English Muffins
+  chapter: meatless
+  serves: 4
+  prep_min: 10
+  cook_min: 35
+  main_protein: lentils
+  tags: [meal-prep, freezer]
+  intro: Brown lentils simmer in a tangy-sweet tomato sauce until thick enough to pile on a muffin. A slice of cheddar and a spoonful of Greek yogurt on top carry the protein the rest of the way.
+  ingredients:
+    - {qty: "1 1/2", unit: cup, item: "dry brown or green lentils, rinsed", food: lentils_dry, grams: 288}
+    - {qty: 4, unit: cup, item: "water", food: water, grams: 960}
+    - {qty: 1, unit: tbsp, item: "vegetable oil", food: vegetable_oil, grams: 14}
+    - {qty: 1, unit: count, item: "medium onion, chopped", food: onion, grams: 110}
+    - {qty: 1, unit: count, item: "green or red bell pepper, chopped", food: bell_pepper, grams: 150}
+    - {qty: 1, unit: can, item: "tomato sauce (15 oz)", food: tomato_sauce, grams: 425}
+    - {qty: 2, unit: tbsp, item: "packed brown sugar", food: brown_sugar, grams: 28}
+    - {qty: 1, unit: tbsp, item: "yellow mustard", food: mustard, grams: 15}
+    - {qty: 1, unit: tbsp, item: "cider vinegar", food: vinegar, grams: 15}
+    - {qty: 2, unit: tsp, item: "chili powder, garlic powder, salt, and black pepper", food: spices, grams: 6}
+    - {qty: 4, unit: count, item: "whole-wheat English muffins, split and toasted", food: english_muffin, grams: 264}
+    - {qty: 4, unit: oz, item: "cheddar cheese, sliced", food: cheddar, grams: 113}
+    - {qty: "1/2", unit: cup, item: "plain nonfat Greek yogurt", food: greek_yogurt_nonfat, grams: 120}
+  steps:
+    - Simmer the lentils in the water, partly covered, 20 to 25 minutes, until tender but not mushy. Drain off any extra water.
+    - Meanwhile, heat the oil in a large skillet over medium heat and cook the onion and pepper 6 to 8 minutes, until soft.
+    - Add the lentils, tomato sauce, brown sugar, mustard, vinegar, and seasonings. Simmer 8 to 10 minutes, stirring, until thick.
+    - Lay a slice of cheese on each bottom muffin half, spoon the hot lentil mixture over it, and add a spoonful of yogurt.
+    - Cover with the top halves and serve.
+  tip: The lentil filling freezes well for up to 3 months. Thaw overnight in the refrigerator and reheat to 165°F.
+
+- id: black-bean-egg-skillet-salsa
+  name: Black Bean and Egg Ranchero Skillet with Corn Tortillas
+  chapter: meatless
+  serves: 4
+  prep_min: 10
+  cook_min: 20
+  main_protein: eggs
+  tags: [one-pan, 30-min]
+  intro: Eggs poach right in a skillet of salsa-simmered black beans, huevos-rancheros style. It works for breakfast, lunch, or a fast supper.
+  ingredients:
+    - {qty: 1, unit: tbsp, item: "vegetable oil", food: vegetable_oil, grams: 14}
+    - {qty: 1, unit: count, item: "small onion, chopped", food: onion, grams: 70}
+    - {qty: 1, unit: count, item: "bell pepper, chopped", food: bell_pepper, grams: 150}
+    - {qty: 2, unit: can, item: "low-sodium black beans (15 oz cans), drained and rinsed", food: black_beans_canned, grams: 480}
+    - {qty: 1, unit: cup, item: "jarred salsa", food: salsa, grams: 260}
+    - {qty: 1, unit: tsp, item: "ground cumin and chili powder", food: spices, grams: 3}
+    - {qty: 8, unit: count, item: "large eggs", food: egg, grams: 400}
+    - {qty: 3, unit: oz, item: "cheddar cheese, shredded", food: cheddar, grams: 85}
+    - {qty: 8, unit: count, item: "corn tortillas (6-inch), warmed", food: tortilla_corn, grams: 208}
+    - {qty: "1/2", unit: cup, item: "plain nonfat Greek yogurt", food: greek_yogurt_nonfat, grams: 120}
+    - {qty: "1/4", unit: cup, item: "fresh cilantro, chopped", food: cilantro, grams: 4}
+  steps:
+    - Heat the oil in a large skillet over medium heat. Cook the onion and pepper 5 minutes, until soft.
+    - Stir in the beans, salsa, and spices and simmer 5 minutes, mashing a few beans to thicken the sauce.
+    - Make 8 wells in the beans and crack an egg into each. Cover and cook over medium-low heat 6 to 8 minutes, until the whites are fully set and the yolks are as firm as you like (160°F for fully cooked).
+    - Sprinkle with cheese, cover 1 minute to melt, then top with cilantro.
+    - Serve 2 eggs per person with the beans, 2 warm tortillas, and a spoonful of yogurt.
+  tip: Greek yogurt makes a good stand-in for sour cream here and on any Tex-Mex plate.
+
+- id: cottage-cheese-spinach-lasagna-bake
+  name: Spinach and Cottage Cheese Lasagna-Style Pasta Bake
+  chapter: meatless
+  serves: 6
+  prep_min: 20
+  cook_min: 35
+  main_protein: dairy
+  tags: [make-ahead, freezer]
+  intro: All the comfort of lasagna without layering noodles. Cottage cheese replaces ricotta, which costs less and brings more protein to every scoop.
+  ingredients:
+    - {qty: 12, unit: oz, item: "whole-wheat rotini or penne", food: whole_wheat_pasta_dry, grams: 340}
+    - {qty: 1, unit: tbsp, item: "olive oil", food: olive_oil, grams: 14}
+    - {qty: 1, unit: count, item: "medium onion, chopped", food: onion, grams: 110}
+    - {qty: 3, unit: clove, item: "garlic, minced", food: garlic, grams: 9}
+    - {qty: 1, unit: can, item: "crushed or diced tomatoes (28 oz)", food: tomatoes_canned, grams: 794}
+    - {qty: 2, unit: tbsp, item: "tomato paste", food: tomato_paste, grams: 32}
+    - {qty: 2, unit: tsp, item: "Italian seasoning, salt, and black pepper", food: spices, grams: 6}
+    - {qty: 10, unit: oz, item: "fresh spinach, chopped", food: spinach, grams: 284}
+    - {qty: 3, unit: cup, item: "2% cottage cheese", food: cottage_cheese_2, grams: 678}
+    - {qty: 2, unit: count, item: "large eggs", food: egg, grams: 100}
+    - {qty: "1/2", unit: cup, item: "grated Parmesan cheese", food: parmesan, grams: 50}
+    - {qty: 8, unit: oz, item: "part-skim mozzarella, shredded", food: mozzarella_part_skim, grams: 227}
+  steps:
+    - Heat the oven to 375°F. Cook the pasta 2 minutes less than the package says and drain.
+    - Heat the oil in a large pot over medium heat. Cook the onion 5 minutes, add the garlic for 1 minute, then add the tomatoes, tomato paste, and seasonings. Simmer 10 minutes. Stir in the spinach until wilted.
+    - In a bowl, mix the cottage cheese, eggs, and Parmesan.
+    - Stir the pasta into the sauce. Spread half in a 9x13-inch baking dish, spoon the cottage cheese mixture over it, and top with the rest of the pasta and the mozzarella.
+    - Cover with foil and bake 20 minutes. Uncover and bake 10 to 15 minutes more, until bubbling and the center reaches 165°F. Rest 10 minutes before cutting.
+  tip: Freeze individual portions for up to 3 months; reheat to 165°F.
+
+- id: peanut-tofu-edamame-stir-fry
+  name: Peanut Tofu and Edamame Stir-Fry over Brown Rice
+  chapter: meatless
+  serves: 4
+  prep_min: 20
+  cook_min: 40
+  main_protein: tofu
+  tags: [meal-prep]
+  intro: Two kinds of soy share the pan here, crisp tofu cubes and bright edamame, tossed in a quick peanut-soy sauce.
+  ingredients:
+    - {qty: 1, unit: cup, item: "long-grain brown rice", food: brown_rice_dry, grams: 185}
+    - {qty: 2, unit: count, item: "blocks firm tofu (14 oz each), drained and pressed", food: tofu_firm, grams: 794}
+    - {qty: 1, unit: tbsp, item: "all-purpose flour", food: flour_ap, grams: 8}
+    - {qty: 2, unit: tbsp, item: "vegetable oil", food: vegetable_oil, grams: 27}
+    - {qty: 2, unit: cup, item: "frozen shelled edamame", food: edamame_frozen, grams: 310}
+    - {qty: 3, unit: cup, item: "broccoli florets", food: broccoli, grams: 270}
+    - {qty: 2, unit: count, item: "carrots, thinly sliced", food: carrot, grams: 120}
+    - {qty: 2, unit: tbsp, item: "smooth peanut butter", food: peanut_butter, grams: 32}
+    - {qty: 3, unit: tbsp, item: "low-sodium soy sauce", food: soy_sauce_low_sodium, grams: 48}
+    - {qty: 1, unit: tbsp, item: "honey", food: honey, grams: 21}
+    - {qty: 1, unit: tbsp, item: "cider vinegar", food: vinegar, grams: 15}
+    - {qty: 2, unit: clove, item: "garlic, minced", food: garlic, grams: 6}
+    - {qty: 1, unit: tsp, item: "ground ginger and red pepper flakes", food: spices, grams: 2}
+    - {qty: "1/4", unit: cup, item: "hot water", food: water, grams: 60}
+  steps:
+    - Cook the rice according to the package directions.
+    - Cut the tofu into 3/4-inch cubes, pat dry, and toss with the flour. Heat the oil in a large nonstick skillet over medium-high heat and cook the tofu 10 to 12 minutes, turning, until golden on several sides. Move to a plate.
+    - Whisk the peanut butter, soy sauce, honey, vinegar, garlic, spices, and hot water until smooth.
+    - In the same skillet, stir-fry the edamame, broccoli, and carrots 5 to 6 minutes, until crisp-tender.
+    - Return the tofu, pour in the sauce, and toss 1 to 2 minutes until coated and hot. Serve over the rice.
+  tip: To press tofu, wrap the block in a clean towel and set a heavy pan on it for 15 minutes; drier tofu browns better.
+
+- id: split-pea-soup-cheddar-toast
+  name: Hearty Split Pea Soup with Yogurt Swirl and Cheddar Toast
+  chapter: meatless
+  serves: 6
+  prep_min: 15
+  cook_min: 70
+  main_protein: lentils
+  tags: [meal-prep, freezer]
+  intro: A thick, old-fashioned split pea soup made without the ham bone. A swirl of Greek yogurt and a cheddar toast on the side make it a full meal.
+  ingredients:
+    - {qty: 1, unit: lb, item: "dry green split peas, rinsed", food: split_peas_dry, grams: 454}
+    - {qty: 1, unit: tbsp, item: "olive oil", food: olive_oil, grams: 14}
+    - {qty: 1, unit: count, item: "large onion, chopped", food: onion, grams: 150}
+    - {qty: 2, unit: count, item: "carrots, diced", food: carrot, grams: 120}
+    - {qty: 2, unit: count, item: "celery ribs, diced", food: celery, grams: 80}
+    - {qty: 2, unit: clove, item: "garlic, minced", food: garlic, grams: 6}
+    - {qty: 8, unit: cup, item: "water", food: water, grams: 1920}
+    - {qty: 2, unit: tsp, item: "salt, black pepper, dried thyme, and smoked paprika", food: spices, grams: 6}
+    - {qty: "1 1/2", unit: cup, item: "plain nonfat Greek yogurt", food: greek_yogurt_nonfat, grams: 340}
+    - {qty: 6, unit: slice, item: "whole-wheat bread", food: bread_whole_wheat, grams: 192}
+    - {qty: 4, unit: oz, item: "sharp cheddar cheese, shredded", food: cheddar, grams: 113}
+  steps:
+    - Heat the oil in a large pot over medium heat. Cook the onion, carrots, and celery 8 minutes, until soft. Add the garlic for 1 minute.
+    - Add the split peas, water, and seasonings. Bring to a boil, then lower the heat, cover partly, and simmer 60 to 70 minutes, stirring often, until the peas fall apart.
+    - Mash or blend part of the soup for a smoother texture, adding water if it gets too thick.
+    - Near the end, heat the broiler. Top the bread with cheddar and broil 2 to 3 minutes, until bubbling.
+    - Ladle the soup into bowls, swirl in about 1/4 cup yogurt each, and serve with a cheddar toast.
+  tip: The soup thickens as it stands; thin leftovers with a little water and reheat to 165°F.
+
+- id: chickpea-red-lentil-curry-yogurt
+  name: Chickpea and Red Lentil Curry with Greek Yogurt
+  chapter: meatless
+  serves: 4
+  prep_min: 15
+  cook_min: 35
+  main_protein: beans
+  tags: [meal-prep, freezer]
+  intro: Red lentils melt into the sauce and thicken it, while chickpeas keep their bite. Greek yogurt stirred in at the end makes it creamy without coconut milk.
+  ingredients:
+    - {qty: 1, unit: cup, item: "long-grain white rice", food: white_rice_dry, grams: 185}
+    - {qty: 1, unit: tbsp, item: "vegetable oil", food: vegetable_oil, grams: 14}
+    - {qty: 1, unit: count, item: "medium onion, chopped", food: onion, grams: 110}
+    - {qty: 3, unit: clove, item: "garlic, minced", food: garlic, grams: 9}
+    - {qty: 1, unit: tbsp, item: "curry powder, plus 1 tsp each ground cumin and ginger", food: spices, grams: 12}
+    - {qty: 1, unit: can, item: "diced tomatoes (14.5 oz), with juice", food: tomatoes_canned, grams: 411}
+    - {qty: "3/4", unit: cup, item: "dry red lentils, rinsed", food: red_lentils_dry, grams: 144}
+    - {qty: 3, unit: cup, item: "water", food: water, grams: 720}
+    - {qty: 2, unit: can, item: "chickpeas (15 oz cans), drained and rinsed", food: chickpeas_canned, grams: 480}
+    - {qty: 5, unit: oz, item: "fresh spinach", food: spinach, grams: 142}
+    - {qty: "1 1/2", unit: cup, item: "plain nonfat Greek yogurt, at room temperature", food: greek_yogurt_nonfat, grams: 340}
+    - {qty: 1, unit: tbsp, item: "lemon juice", food: lemon_juice, grams: 15}
+  steps:
+    - Cook the rice according to the package directions.
+    - Heat the oil in a large pot over medium heat. Cook the onion 6 minutes, then add the garlic and spices and stir 1 minute.
+    - Add the tomatoes, lentils, and water. Simmer, stirring now and then, 15 minutes, until the lentils break down.
+    - Stir in the chickpeas and simmer 5 minutes more. Add the spinach and stir until wilted.
+    - Take the pot off the heat and stir in the yogurt and lemon juice. Serve over the rice.
+  tip: Freeze the curry before adding the yogurt; stir the yogurt in after reheating to 165°F.
+
+- id: bean-cheese-enchiladas-cottage-cheese
+  name: Pinto Bean and Cheese Enchiladas with Red Sauce
+  chapter: meatless
+  serves: 6
+  prep_min: 25
+  cook_min: 25
+  main_protein: beans
+  tags: [make-ahead, freezer]
+  intro: Blending cottage cheese into the bean filling makes these enchiladas extra creamy and adds a quiet boost of protein. The quick red sauce starts with a can of tomato sauce.
+  ingredients:
+    - {qty: 1, unit: can, item: "tomato sauce (15 oz)", food: tomato_sauce, grams: 425}
+    - {qty: 1, unit: tbsp, item: "chili powder, plus 1 tsp each cumin, garlic powder, and oregano", food: spices, grams: 12}
+    - {qty: "1/2", unit: cup, item: "water", food: water, grams: 120}
+    - {qty: 2, unit: can, item: "pinto beans (15 oz cans), drained and rinsed", food: pinto_beans_canned, grams: 480}
+    - {qty: 1, unit: can, item: "low-sodium black beans (15 oz), drained and rinsed", food: black_beans_canned, grams: 240}
+    - {qty: "1 1/2", unit: cup, item: "2% cottage cheese", food: cottage_cheese_2, grams: 339}
+    - {qty: 8, unit: oz, item: "cheddar cheese, shredded, divided", food: cheddar, grams: 227}
+    - {qty: 1, unit: cup, item: "frozen corn", food: corn_frozen, grams: 150}
+    - {qty: 12, unit: count, item: "corn tortillas (6-inch)", food: tortilla_corn, grams: 312}
+    - {qty: 1, unit: cup, item: "plain nonfat Greek yogurt", food: greek_yogurt_nonfat, grams: 245}
+    - {qty: 2, unit: count, item: "green onions, sliced", food: green_onion, grams: 30}
+  steps:
+    - Heat the oven to 375°F. Simmer the tomato sauce, spices, and water in a small pot 5 minutes. Spread 1/2 cup of it in a 9x13-inch baking dish.
+    - Mash the pinto beans roughly in a bowl. Stir in the black beans, cottage cheese, half the cheddar, and the corn.
+    - Warm the tortillas a few at a time in the microwave, wrapped in a damp towel, so they bend without cracking.
+    - Fill each tortilla with about 1/3 cup filling, roll up, and set seam side down in the dish. Pour the remaining sauce over and top with the rest of the cheddar.
+    - Cover with foil and bake 20 minutes, then uncover and bake 5 minutes more, until bubbling and the center reaches 165°F. Top with yogurt and green onions and serve 2 per person.
+  tip: Assemble a day ahead, cover, and refrigerate; add 10 minutes to the covered baking time.
+
+- id: lentil-shakshuka-feta
+  name: Lentil Shakshuka with Feta and Toast
+  chapter: meatless
+  serves: 4
+  prep_min: 10
+  cook_min: 40
+  main_protein: eggs
+  tags: [one-pan]
+  intro: Eggs baked in a spiced tomato sauce is a Mediterranean favorite. Adding lentils to the sauce turns it from a light brunch into a full meal.
+  ingredients:
+    - {qty: 2, unit: tbsp, item: "olive oil", food: olive_oil, grams: 27}
+    - {qty: 1, unit: count, item: "medium onion, chopped", food: onion, grams: 110}
+    - {qty: 1, unit: count, item: "red bell pepper, chopped", food: bell_pepper, grams: 150}
+    - {qty: 3, unit: clove, item: "garlic, minced", food: garlic, grams: 9}
+    - {qty: 2, unit: tsp, item: "ground cumin, paprika, salt, and red pepper flakes", food: spices, grams: 6}
+    - {qty: 1, unit: can, item: "crushed tomatoes (28 oz)", food: tomatoes_canned, grams: 794}
+    - {qty: "3/4", unit: cup, item: "dry brown or green lentils, rinsed", food: lentils_dry, grams: 144}
+    - {qty: 2, unit: cup, item: "water", food: water, grams: 480}
+    - {qty: 8, unit: count, item: "large eggs", food: egg, grams: 400}
+    - {qty: "1/2", unit: cup, item: "crumbled feta cheese", food: feta, grams: 75}
+    - {qty: 4, unit: slice, item: "whole-wheat bread, toasted", food: bread_whole_wheat, grams: 128}
+  steps:
+    - Heat the oil in a large deep skillet with a lid over medium heat. Cook the onion and pepper 6 to 8 minutes, until soft. Add the garlic and spices for 1 minute.
+    - Add the tomatoes, lentils, and water. Cover and simmer 25 minutes, stirring now and then, until the lentils are tender and the sauce is thick. Add a splash of water if it gets dry.
+    - Make 8 wells in the sauce and crack an egg into each. Cover and cook over medium-low heat 6 to 8 minutes, until the whites are fully set (160°F for fully cooked yolks).
+    - Sprinkle with feta and serve 2 eggs per person with toast for dipping.
+  tip: Make the lentil-tomato base ahead and refrigerate up to 4 days; reheat it to a simmer before adding the eggs.
+
+- id: spinach-feta-potato-frittata
+  name: Spinach, Potato, and Feta Frittata with Cottage Cheese
+  chapter: meatless
+  serves: 4
+  prep_min: 15
+  cook_min: 30
+  main_protein: eggs
+  tags: [one-pan, make-ahead]
+  intro: Whole eggs and egg whites, plus a cup of cottage cheese, bake into a tall, tender frittata. Cut it in wedges for supper or pack it for lunches all week.
+  ingredients:
+    - {qty: 1, unit: tbsp, item: "olive oil", food: olive_oil, grams: 14}
+    - {qty: 2, unit: count, item: "medium potatoes, diced small", food: potato, grams: 300}
+    - {qty: "1/2", unit: count, item: "medium onion, chopped", food: onion, grams: 55}
+    - {qty: 5, unit: oz, item: "fresh spinach", food: spinach, grams: 142}
+    - {qty: 10, unit: count, item: "large eggs", food: egg, grams: 500}
+    - {qty: 1, unit: cup, item: "liquid egg whites", food: egg_white, grams: 243}
+    - {qty: 1, unit: cup, item: "2% cottage cheese", food: cottage_cheese_2, grams: 226}
+    - {qty: 1, unit: tsp, item: "salt, black pepper, and dried oregano", food: spices, grams: 3}
+    - {qty: "1/2", unit: cup, item: "crumbled feta cheese", food: feta, grams: 75}
+  steps:
+    - Heat the oven to 375°F. Heat the oil in a 10- or 12-inch oven-safe nonstick skillet over medium heat.
+    - Cook the potatoes and onion, covered, 10 to 12 minutes, stirring now and then, until the potatoes are tender. Add the spinach and stir until wilted.
+    - Whisk the eggs, egg whites, cottage cheese, and seasonings in a bowl. Pour over the vegetables and sprinkle with feta.
+    - Cook on the stovetop 2 to 3 minutes, until the edges begin to set, then move to the oven.
+    - Bake 15 to 18 minutes, until the center is set and reaches 160°F. Rest 5 minutes and cut into 4 wedges.
+  tip: Wedges keep 3 to 4 days in the refrigerator; eat cold or reheat to 165°F.
+
+- id: tofu-black-bean-burrito-bowls
+  name: Crispy Chili Tofu and Black Bean Burrito Bowls
+  chapter: meatless
+  serves: 4
+  prep_min: 15
+  cook_min: 35
+  main_protein: tofu
+  tags: [meal-prep, sheet-pan]
+  intro: Tofu roasted with chili spices picks up a chewy, crisp edge. Piled over rice with beans, corn, salsa, and cheese, it makes a burrito bowl that packs well.
+  ingredients:
+    - {qty: 1, unit: cup, item: "long-grain brown rice", food: brown_rice_dry, grams: 185}
+    - {qty: 2, unit: count, item: "blocks firm tofu (14 oz each), drained and pressed", food: tofu_firm, grams: 794}
+    - {qty: 2, unit: tbsp, item: "vegetable oil", food: vegetable_oil, grams: 27}
+    - {qty: 1, unit: tbsp, item: "low-sodium soy sauce", food: soy_sauce_low_sodium, grams: 16}
+    - {qty: 2, unit: tsp, item: "chili powder, cumin, garlic powder, and smoked paprika", food: spices, grams: 6}
+    - {qty: 1, unit: can, item: "low-sodium black beans (15 oz), drained and rinsed", food: black_beans_canned, grams: 240}
+    - {qty: 1, unit: cup, item: "frozen corn", food: corn_frozen, grams: 150}
+    - {qty: 1, unit: cup, item: "jarred salsa", food: salsa, grams: 260}
+    - {qty: 2, unit: oz, item: "cheddar cheese, shredded", food: cheddar, grams: 57}
+    - {qty: "1/2", unit: cup, item: "plain nonfat Greek yogurt", food: greek_yogurt_nonfat, grams: 120}
+    - {qty: 2, unit: tbsp, item: "lime juice", food: lime_juice, grams: 30}
+  steps:
+    - Heat the oven to 425°F and cook the rice according to the package directions.
+    - Cut the tofu into 3/4-inch cubes and pat dry. Toss with the oil, soy sauce, and spices and spread on a parchment-lined baking sheet.
+    - Roast 25 to 30 minutes, turning once, until browned and crisp at the edges.
+    - Meanwhile, warm the black beans and corn together in a small pot.
+    - Stir the lime juice into the rice. Divide the rice among 4 bowls and top with the tofu, beans and corn, salsa, cheese, and a spoonful of yogurt.
+  tip: For meal prep, pack the yogurt and salsa in small separate containers; the rest keeps 3 to 4 days and reheats to 165°F.
+
+- id: red-lentil-kidney-bean-chili
+  name: Red Lentil and Kidney Bean Chili with Sweet Potato
+  chapter: meatless
+  serves: 4
+  prep_min: 15
+  cook_min: 40
+  main_protein: lentils
+  tags: [meal-prep, freezer]
+  intro: Red lentils cook down into a thick, meaty-textured chili, with kidney beans and sweet potato for body. Top with cheddar and Greek yogurt.
+  ingredients:
+    - {qty: 1, unit: tbsp, item: "vegetable oil", food: vegetable_oil, grams: 14}
+    - {qty: 1, unit: count, item: "large onion, chopped", food: onion, grams: 150}
+    - {qty: 1, unit: count, item: "bell pepper, chopped", food: bell_pepper, grams: 150}
+    - {qty: 3, unit: clove, item: "garlic, minced", food: garlic, grams: 9}
+    - {qty: 2, unit: tbsp, item: "chili powder, plus 2 tsp cumin, 1 tsp oregano, and salt", food: spices, grams: 20}
+    - {qty: 1, unit: count, item: "medium sweet potato, peeled and diced", food: sweet_potato, grams: 300}
+    - {qty: "1 1/2", unit: cup, item: "dry red lentils, rinsed", food: red_lentils_dry, grams: 288}
+    - {qty: 1, unit: can, item: "diced tomatoes (28 oz), with juice", food: tomatoes_canned, grams: 794}
+    - {qty: 4, unit: cup, item: "water", food: water, grams: 960}
+    - {qty: 1, unit: can, item: "kidney beans (15 oz), drained and rinsed", food: kidney_beans_canned, grams: 240}
+    - {qty: 2, unit: oz, item: "cheddar cheese, shredded", food: cheddar, grams: 57}
+    - {qty: 1, unit: cup, item: "plain nonfat Greek yogurt", food: greek_yogurt_nonfat, grams: 245}
+  steps:
+    - Heat the oil in a large pot over medium heat. Cook the onion and pepper 6 to 8 minutes, until soft. Add the garlic and spices and stir 1 minute.
+    - Add the sweet potato, lentils, tomatoes, and water. Bring to a boil, then lower the heat and simmer, uncovered, 25 minutes, stirring often so the lentils don't stick.
+    - Stir in the kidney beans and simmer 5 to 10 minutes more, until the sweet potato is tender and the chili is thick.
+    - Ladle into bowls and top each with cheddar and a spoonful of Greek yogurt.
+  tip: Chili freezes well for up to 3 months. Freeze it without toppings and reheat to 165°F.
+
+- id: lentil-bolognese-whole-wheat-spaghetti
+  name: Lentil and Mushroom Bolognese with Whole-Wheat Spaghetti
+  chapter: meatless
+  serves: 4
+  prep_min: 15
+  cook_min: 45
+  main_protein: lentils
+  tags: [meal-prep, freezer]
+  intro: Finely chopped mushrooms and brown lentils give this sauce the hearty texture of a meat sauce. A generous shower of Parmesan finishes it.
+  ingredients:
+    - {qty: 1, unit: tbsp, item: "olive oil", food: olive_oil, grams: 14}
+    - {qty: 1, unit: count, item: "medium onion, finely chopped", food: onion, grams: 110}
+    - {qty: 1, unit: count, item: "carrot, finely chopped", food: carrot, grams: 60}
+    - {qty: 1, unit: count, item: "celery rib, finely chopped", food: celery, grams: 40}
+    - {qty: 8, unit: oz, item: "white mushrooms, finely chopped", food: mushrooms, grams: 227}
+    - {qty: 3, unit: clove, item: "garlic, minced", food: garlic, grams: 9}
+    - {qty: 2, unit: tbsp, item: "tomato paste", food: tomato_paste, grams: 32}
+    - {qty: 1, unit: cup, item: "dry brown or green lentils, rinsed", food: lentils_dry, grams: 192}
+    - {qty: 1, unit: can, item: "crushed tomatoes (28 oz)", food: tomatoes_canned, grams: 794}
+    - {qty: 2, unit: cup, item: "water", food: water, grams: 480}
+    - {qty: 2, unit: tsp, item: "Italian seasoning, salt, and black pepper", food: spices, grams: 6}
+    - {qty: 12, unit: oz, item: "whole-wheat spaghetti", food: whole_wheat_pasta_dry, grams: 340}
+    - {qty: "1/2", unit: cup, item: "grated Parmesan cheese", food: parmesan, grams: 50}
+  steps:
+    - Heat the oil in a large pot over medium heat. Cook the onion, carrot, celery, and mushrooms 10 minutes, until the mushrooms release their liquid and it cooks off.
+    - Add the garlic and tomato paste and stir 2 minutes, until the paste darkens.
+    - Add the lentils, tomatoes, water, and seasonings. Simmer, partly covered, 30 to 35 minutes, stirring now and then, until the lentils are tender and the sauce is thick.
+    - Meanwhile, cook the spaghetti in salted boiling water and drain.
+    - Toss the spaghetti with the sauce and serve topped with Parmesan.
+  tip: The sauce alone freezes for up to 3 months; thaw overnight and reheat to 165°F.

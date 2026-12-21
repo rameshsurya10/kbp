@@ -1,0 +1,21 @@
+{
+  "pages": 175,
+  "spine_in": 0.3941,
+  "spine_px": 118,
+  "full_in": [
+    17.6433,
+    11.25
+  ],
+  "size_px": [
+    5293,
+    3375
+  ],
+  "barcode_zone_clear": true,
+  "front_text_inside_0.5in": true,
+  "back_text_inside_0.375in": true,
+  "spine_text_clearance_in": [
+    0.4,
+    0.403
+  ],
+  "spine_clearance_ok": true
+}

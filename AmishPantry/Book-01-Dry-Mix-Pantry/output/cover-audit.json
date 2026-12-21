@@ -1,0 +1,22 @@
+{
+  "size_px": [
+    5339,
+    3375
+  ],
+  "spine_px": 164,
+  "barcode_zone_colours": 1,
+  "barcode_zone_clear": true,
+  "back_text_bottom_y": 3088,
+  "safe_bottom_y": 3226,
+  "pages": 243,
+  "spine_in": 0.5472,
+  "trim_in": [
+    8.5,
+    11
+  ],
+  "bleed_in": 0.125,
+  "full_in": [
+    17.7967,
+    11.25
+  ]
+}

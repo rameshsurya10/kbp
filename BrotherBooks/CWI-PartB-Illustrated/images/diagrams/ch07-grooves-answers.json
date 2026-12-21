@@ -1,0 +1,122 @@
+{
+  "ch07-gr-01.png": {
+    "shows": "plate groove weld in section; rule with 1/32 in. graduations, zero at the plate surface",
+    "reading": "face reinforcement = 3/32 in.",
+    "ps1": "ACCEPT — PS-1 6.8: face reinforcement flush to 1/8 in.",
+    "notes": "3/8 in. plates, 60° groove. The small root bead is not part of the question."
+  },
+  "ch07-gr-02.png": {
+    "shows": "plate groove weld in section; rule with 1/32 in. graduations, zero at the plate surface",
+    "reading": "face reinforcement = 1/8 in.",
+    "ps1": "ACCEPT (exactly on the limit) — PS-1 6.8: face reinforcement flush to 1/8 in.",
+    "notes": "3/8 in. plates, 60° groove. The small root bead is not part of the question."
+  },
+  "ch07-gr-03.png": {
+    "shows": "plate groove weld in section; rule with 1/32 in. graduations, zero at the plate surface",
+    "reading": "face reinforcement = 5/32 in.",
+    "ps1": "REJECT — PS-1 6.8: face reinforcement flush to 1/8 in.",
+    "notes": "3/8 in. plates, 60° groove. The small root bead is not part of the question."
+  },
+  "ch07-gr-04.png": {
+    "shows": "plate groove weld in section; rule with 1/32 in. graduations, zero at the plate surface",
+    "reading": "face reinforcement = 3/16 in.",
+    "ps1": "REJECT — PS-1 6.8: face reinforcement flush to 1/8 in.",
+    "notes": "3/8 in. plates, 60° groove. The small root bead is not part of the question."
+  },
+  "ch07-gr-05.png": {
+    "shows": "plate groove weld, face dished below the plate surface; rule reading downward from the plate surface (1/32 in. graduations)",
+    "reading": "weld face 1/32 in. BELOW the plate surface (underfill)",
+    "ps1": "REJECT — PS-1 6.8: underfill (face below the base metal surface) is not acceptable",
+    "notes": "3/8 in. plates, 60° groove. The small root bead is not part of the question."
+  },
+  "ch07-gr-06.png": {
+    "shows": "plate groove weld in section; rule with 1/32 in. graduations, zero at the plate surface",
+    "reading": "face flush with the plate surface (reinforcement 0)",
+    "ps1": "ACCEPT — PS-1 6.8: face reinforcement flush to 1/8 in.",
+    "notes": "3/8 in. plates, 60° groove. The small root bead is not part of the question."
+  },
+  "ch07-gr-07.png": {
+    "shows": "pipe groove weld, longitudinal section, ID at the bottom; rule reading downward from the ID surface (1/32 in. graduations)",
+    "reading": "root reinforcement = 3/32 in.",
+    "ps1": "ACCEPT — PS-1 6.9(a): root reinforcement no more than 1/8 in.",
+    "notes": "Cap drawn at 1/16 in. (not measured)."
+  },
+  "ch07-gr-08.png": {
+    "shows": "pipe groove weld, longitudinal section, ID at the bottom; rule reading downward from the ID surface (1/32 in. graduations)",
+    "reading": "root reinforcement = 1/8 in.",
+    "ps1": "ACCEPT (exactly on the limit) — PS-1 6.9(a): root reinforcement no more than 1/8 in.",
+    "notes": "Cap drawn at 1/16 in. (not measured)."
+  },
+  "ch07-gr-09.png": {
+    "shows": "pipe groove weld, longitudinal section, ID at the bottom; rule reading downward from the ID surface (1/32 in. graduations)",
+    "reading": "root reinforcement = 3/16 in.",
+    "ps1": "REJECT — PS-1 6.9(a): root reinforcement no more than 1/8 in.",
+    "notes": "Cap drawn at 1/16 in. (not measured)."
+  },
+  "ch07-gr-10.png": {
+    "shows": "pipe groove weld with root concavity (suck-back); rule zero at the ID, projection lines from the top of the concavity and the top of the cap",
+    "reading": "concavity = 1/32 in.; top of cap reads 7/16 in.; weld thickness = 7/16 − 1/32 = 13/32 in.; wall 3/8 in. (labeled, and also the plate-surface reading)",
+    "ps1": "ACCEPT — PS-1 6.9(b): concavity 1/32 in. ≤ 1/16 in. and weld thickness 13/32 in. ≥ 3/8 in. wall",
+    "notes": "Weld thickness = cap-top reading minus concavity reading."
+  },
+  "ch07-gr-11.png": {
+    "shows": "pipe groove weld with root concavity (suck-back); rule zero at the ID, projection lines from the top of the concavity and the top of the cap",
+    "reading": "concavity = 1/16 in.; top of cap reads 15/32 in.; weld thickness = 15/32 − 1/16 = 13/32 in.; wall 3/8 in. (labeled, and also the plate-surface reading)",
+    "ps1": "ACCEPT (exactly on the limit) — PS-1 6.9(b): concavity 1/16 in. ≤ 1/16 in. and weld thickness 13/32 in. ≥ 3/8 in. wall",
+    "notes": "Weld thickness = cap-top reading minus concavity reading."
+  },
+  "ch07-gr-12.png": {
+    "shows": "pipe groove weld with root concavity (suck-back); rule zero at the ID, projection lines from the top of the concavity and the top of the cap",
+    "reading": "concavity = 3/32 in.; top of cap reads 1/2 in.; weld thickness = 1/2 − 3/32 = 13/32 in.; wall 3/8 in. (labeled, and also the plate-surface reading)",
+    "ps1": "REJECT — PS-1 6.9(b): concavity 3/32 in. is deeper than 1/16 in. (a weld thickness of 13/32 in. does not save it)",
+    "notes": "Weld thickness = cap-top reading minus concavity reading."
+  },
+  "ch07-gr-13.png": {
+    "shows": "pipe groove weld with root concavity (suck-back); rule zero at the ID, projection lines from the top of the concavity and the top of the cap",
+    "reading": "concavity = 1/16 in.; top of cap reads 13/32 in.; weld thickness = 13/32 − 1/16 = 11/32 in.; wall 3/8 in. (labeled, and also the plate-surface reading)",
+    "ps1": "REJECT — PS-1 6.9(b): concavity 1/16 in. is within 1/16 in., but the weld thickness 11/32 in. is less than the 3/8 in. wall",
+    "notes": "Weld thickness = cap-top reading minus concavity reading."
+  },
+  "ch07-gr-14.png": {
+    "shows": "pipe fit-up, longitudinal section, ID at the bottom, right member high; rule 1/32 in. graduations, zero at the lower ID surface",
+    "reading": "Hi-Lo (ID offset) = 1/32 in.",
+    "ps1": "ACCEPT — PS-1 4.5: inside-surface offset at the root no more than 1/16 in.",
+    "notes": "Equal walls, so the OD shows the same offset."
+  },
+  "ch07-gr-15.png": {
+    "shows": "pipe fit-up, longitudinal section, ID at the bottom, right member high; rule 1/32 in. graduations, zero at the lower ID surface",
+    "reading": "Hi-Lo (ID offset) = 1/16 in.",
+    "ps1": "ACCEPT (exactly on the limit) — PS-1 4.5: inside-surface offset at the root no more than 1/16 in.",
+    "notes": "Equal walls, so the OD shows the same offset."
+  },
+  "ch07-gr-16.png": {
+    "shows": "pipe fit-up, longitudinal section, ID at the bottom, right member high; rule 1/32 in. graduations, zero at the lower ID surface",
+    "reading": "Hi-Lo (ID offset) = 3/32 in.",
+    "ps1": "REJECT — PS-1 4.5: inside-surface offset at the root no more than 1/16 in.",
+    "notes": "Equal walls, so the OD shows the same offset."
+  },
+  "ch07-gr-17.png": {
+    "shows": "pipe fit-up, longitudinal section, ID at the bottom, right member high; rule 1/32 in. graduations, zero at the lower ID surface",
+    "reading": "Hi-Lo (ID offset) = 1/8 in.",
+    "ps1": "REJECT — PS-1 4.5: inside-surface offset at the root no more than 1/16 in.",
+    "notes": "Equal walls, so the OD shows the same offset."
+  },
+  "ch07-gr-18.png": {
+    "shows": "groove weld face view with 1 surface pore(s), drawn diameter(s) 1/16 in.",
+    "reading": "1 visible pore(s)",
+    "ps1": "REJECT — PS-1 6.5(a): no visible porosity is acceptable in a groove weld (size does not matter)",
+    "notes": "Trap: the fillet-weld 1/32 in. counting rule of 6.5(b) does not apply to groove welds. Rule (1/16 in.) only shows scale."
+  },
+  "ch07-gr-19.png": {
+    "shows": "groove weld face view with 3 surface pore(s), drawn diameter(s) 1/64 in., 1/64 in., 1/64 in.",
+    "reading": "3 visible pore(s)",
+    "ps1": "REJECT — PS-1 6.5(a): no visible porosity is acceptable in a groove weld (size does not matter)",
+    "notes": "Trap: the fillet-weld 1/32 in. counting rule of 6.5(b) does not apply to groove welds. Rule (1/16 in.) only shows scale."
+  },
+  "ch07-gr-20.png": {
+    "shows": "pipe groove weld, longitudinal section: the root faces are still visible as an open, unfused notch at the ID",
+    "reading": "incomplete joint penetration at the root (no rule needed)",
+    "ps1": "REJECT — PS-1 6.9(c): incomplete joint penetration at the root is not acceptable",
+    "notes": "Contrast with root concavity, where the root is fused but dished."
+  }
+}

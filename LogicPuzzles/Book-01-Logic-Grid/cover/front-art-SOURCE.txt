@@ -1,0 +1,5 @@
+front-art.png = ChatGPT image generation (AI-generated 3D render, text-free), 2026-12-11, 1024x1536.
+Style: ChatGPT's recommended "Colorful Brain Challenge" concept (user asked for a more eye-catching style that
+appeals to adults, families and kids): sunshine yellow #FFD43B, navy #172554, coral #FF7043, turquoise #20C9B0.
+Previous art (table photo) kept as concepts/table-photo-v1.png.
+All words on the cover are drawn live by cover_wrap.py. KDP AI disclosure: images = AI-generated (cover art).

@@ -1,0 +1,218 @@
+# Index {.backmatter}
+
+## By Recipe
+
+- Baked Turkey Meatballs in Marinara with Spaghetti, 56
+- Beef and Lentil Shepherd's Pie with Mashed Potato Topping, 80
+- Beef and Rice Stuffed Bell Peppers with Melted Mozzarella, 72
+- Beef, Black Bean and Roasted Sweet Potato Power Bowls, 45
+- Black Bean and Egg Ranchero Skillet with Corn Tortillas, 97
+- Black Bean and Egg Scramble Tacos, 32
+- Blackened Tilapia Fish Taco Bowls with Lime Slaw, 48
+- Blender Cottage Cheese Chocolate Mousse, 122
+- Blender Cottage Cheese Oat Pancakes, 22
+- Blueberry Greek Yogurt Overnight Oats, 23
+- Blueberry-Almond Greek Yogurt Parfait, 124
+- Buffalo Chicken Wraps with Greek Yogurt Ranch, 47
+- Cheeseburger Macaroni Skillet with Whole-Wheat Pasta, 79
+- Chicken Parmesan-Style Bake with Crispy Crumb Topping, 57
+- Chicken Tortilla Soup with Black Beans and Corn, 53
+- Chickpea and Red Lentil Curry with Greek Yogurt, 101
+- Chili-Lime Chicken Thigh Burrito Bowls, 36
+- Chili-Lime Cod Tacos with Black Beans and Cabbage Slaw, 90
+- Cinnamon Cottage Cheese French Toast, 28
+- Creamy Chicken and Broccoli Noodle Bake with Cottage Cheese, 67
+- Creamy Cottage Cheese Scrambled Eggs on Toast, 20
+- Creamy Tuna Noodle Casserole with Peas and Mushrooms, 85
+- Crispy Chili Tofu and Black Bean Burrito Bowls, 105
+- Cumin-Lime Pork Tenderloin Burrito Bowls with Black Beans, 81
+- Deli Turkey, Egg and Cheddar Lunch Protein Boxes, 46
+- Edamame, Black Bean and Kidney Bean Quinoa Salad with Feta, 49
+- Freezer Turkey and Black Bean Breakfast Burritos, 21
+- Garlic Shrimp and White Bean Skillet with Tomatoes and Feta, 93
+- Garlic-Dill Cottage Cheese Dip with Crunchy Vegetables, 125
+- Garlic-Ginger Shrimp Stir-Fry with Broccoli and Edamame, 92
+- Ginger-Soy Chicken and Broccoli Stir-Fry over Brown Rice, 58
+- Greek Chicken Thigh Rice Bowls with Cucumber-Yogurt Sauce, 65
+- Greek Yogurt Apple-Almond Chicken Salad Lettuce Cups, 41
+- Ground Turkey and Black Bean Chili, 64
+- Ground Turkey and Sweet Potato Hash with Eggs, 62
+- Ground Turkey Taco Salad with Baked Tortilla Strips, 43
+- Ham and Pepper Cottage Cheese Egg Muffin Cups, 26
+- Ham, Broccoli and Cheddar Skillet Frittata, 19
+- Hearty Lean Beef and Kidney Bean Chili, 70
+- Hearty Split Pea Soup with Yogurt Swirl and Cheddar Toast, 100
+- Herb-Roasted Pork Tenderloin with Apples and Sweet Potatoes, 76
+- Homemade Turkey Sausage and Egg Breakfast Sandwiches, 27
+- Honey-Garlic Chicken and Broccoli Rice Bowls, 37
+- Honey-Mustard Baked Chicken Breasts with Roasted Sweet Potatoes, 61
+- Lean Beef Sloppy Joes on Toasted English Muffins, 71
+- Lemon-Dill Canned Salmon Salad Sandwiches, 42
+- Lemony Canned Salmon Pasta with Peas and Spinach, 88
+- Lemony Chicken and Rice Soup with Carrots and Celery, 63
+- Lemony Tuna and White Bean Salad, 40
+- Lentil and Mushroom Bolognese with Whole-Wheat Spaghetti, 107
+- Lentil Shakshuka with Feta and Toast, 103
+- Lentil Sloppy Joes with Cheddar on English Muffins, 96
+- Mediterranean Chicken, Chickpea and Quinoa Salad, 38
+- Mushroom, Spinach and Mozzarella Omelet, 33
+- No-Bake Strawberry Cheesecake Cups, 128
+- One-Pot Chicken Thighs and Rice with Peas, 54
+- Peanut Butter Banana Overnight Oats, 24
+- Peanut Butter Greek Yogurt Dip with Apple Slices, 127
+- Peanut Tofu and Edamame Brown Rice Bowls, 44
+- Peanut Tofu and Edamame Stir-Fry over Brown Rice, 99
+- Pinto Bean and Cheese Enchiladas with Red Sauce, 102
+- Red Lentil and Kidney Bean Chili with Sweet Potato, 106
+- Rotisserie Chicken and Black Bean Enchilada Casserole, 59
+- Rotisserie Chicken Salad Wraps with Greek Yogurt Dressing, 60
+- Sardine and Cottage Cheese Toasts with Tomato and Lemon, 91
+- Savory Cheddar Oatmeal with Fried Eggs and Turkey Bacon, 25
+- Sheet-Pan Chicken Fajitas with Peppers and Onions, 118
+- Sheet-Pan Fennel-Spiced Turkey Meatballs with Broccoli, 116
+- Sheet-Pan Italian Chicken Thighs with Zucchini and Peppers, 115
+- Sheet-Pan Lemon-Dill Salmon with Potatoes and Green Beans, 117
+- Sheet-Pan Lemon-Garlic Chicken Thighs with Potatoes and Green Beans, 52
+- Sheet-Pan Maple-Mustard Pork Tenderloin with Sweet Potatoes, 119
+- Sheet-Pan Parmesan Tilapia with Potatoes and Green Beans, 89
+- Sirloin Steak Stir-Fry with Peppers, Onions, and Rice, 74
+- Skillet Pork Chops with Mushroom Gravy and Green Beans, 77
+- Skillet Tuna Cakes with Lemon-Dill Yogurt Sauce, 86
+- Slow-Cooker BBQ Pulled Chicken Sandwiches with Crunchy Slaw, 66
+- Slow-Cooker Beef Pot Roast with Potatoes and Carrots, 112
+- Slow-Cooker Chuck Pot Roast with Carrots and Potatoes, 75
+- Slow-Cooker Lentil Stew with Fennel-Spiced Turkey, 114
+- Slow-Cooker Salsa Chicken with Black Beans and Corn, 110
+- Slow-Cooker Turkey and Kidney Bean Chili, 111
+- Slow-Cooker White Bean Chicken Chili, 113
+- Smoky Ham and White Bean Soup with Kale, 78
+- Southern Canned Salmon Patties with Cornmeal Crust, 87
+- Soy-Lime Edamame and Egg Snack Bowl, 129
+- Spinach and Cheddar Egg White Bites, 126
+- Spinach and Cottage Cheese Lasagna-Style Pasta Bake, 98
+- Spinach, Potato, and Feta Frittata with Cottage Cheese, 104
+- Strawberry-Peanut Butter Greek Yogurt Bark, 123
+- Sweet Soy Ground Beef and Broccoli Rice Bowls, 73
+- Tuna Cheddar Melts on English Muffins, 84
+- Tuna Salad Stuffed Cucumber Boats, 130
+- Turkey and Potato Breakfast Skillet Hash with Eggs, 31
+- Turkey Taco Skillet with Pinto Beans and Rice, 55
+- Turkey, Spinach and Cottage Cheese Egg Bake, 18
+- Veggie and Edamame Tofu Scramble with Toast, 30
+- Warm Cottage Cheese Pizza Bowl, 131
+- Warm Lentil Salad with Hard-Boiled Eggs and Feta, 39
+- White Bean and Feta Shakshuka, 29
+
+## By Main Protein
+
+- **Beans**
+    - Chickpea and Red Lentil Curry with Greek Yogurt, 101
+    - Edamame, Black Bean and Kidney Bean Quinoa Salad with Feta, 49
+    - Pinto Bean and Cheese Enchiladas with Red Sauce, 102
+    - Soy-Lime Edamame and Egg Snack Bowl, 129
+- **Beef**
+    - Beef and Lentil Shepherd's Pie with Mashed Potato Topping, 80
+    - Beef and Rice Stuffed Bell Peppers with Melted Mozzarella, 72
+    - Beef, Black Bean and Roasted Sweet Potato Power Bowls, 45
+    - Cheeseburger Macaroni Skillet with Whole-Wheat Pasta, 79
+    - Hearty Lean Beef and Kidney Bean Chili, 70
+    - Lean Beef Sloppy Joes on Toasted English Muffins, 71
+    - Sirloin Steak Stir-Fry with Peppers, Onions, and Rice, 74
+    - Slow-Cooker Beef Pot Roast with Potatoes and Carrots, 112
+    - Slow-Cooker Chuck Pot Roast with Carrots and Potatoes, 75
+    - Sweet Soy Ground Beef and Broccoli Rice Bowls, 73
+- **Chicken**
+    - Buffalo Chicken Wraps with Greek Yogurt Ranch, 47
+    - Chicken Parmesan-Style Bake with Crispy Crumb Topping, 57
+    - Chicken Tortilla Soup with Black Beans and Corn, 53
+    - Chili-Lime Chicken Thigh Burrito Bowls, 36
+    - Creamy Chicken and Broccoli Noodle Bake with Cottage Cheese, 67
+    - Ginger-Soy Chicken and Broccoli Stir-Fry over Brown Rice, 58
+    - Greek Chicken Thigh Rice Bowls with Cucumber-Yogurt Sauce, 65
+    - Greek Yogurt Apple-Almond Chicken Salad Lettuce Cups, 41
+    - Honey-Garlic Chicken and Broccoli Rice Bowls, 37
+    - Honey-Mustard Baked Chicken Breasts with Roasted Sweet Potatoes, 61
+    - Lemony Chicken and Rice Soup with Carrots and Celery, 63
+    - One-Pot Chicken Thighs and Rice with Peas, 54
+    - Rotisserie Chicken and Black Bean Enchilada Casserole, 59
+    - Rotisserie Chicken Salad Wraps with Greek Yogurt Dressing, 60
+    - Sheet-Pan Chicken Fajitas with Peppers and Onions, 118
+    - Sheet-Pan Italian Chicken Thighs with Zucchini and Peppers, 115
+    - Sheet-Pan Lemon-Garlic Chicken Thighs with Potatoes and Green Beans, 52
+    - Slow-Cooker BBQ Pulled Chicken Sandwiches with Crunchy Slaw, 66
+    - Slow-Cooker Salsa Chicken with Black Beans and Corn, 110
+    - Slow-Cooker White Bean Chicken Chili, 113
+- **Dairy**
+    - Blender Cottage Cheese Chocolate Mousse, 122
+    - Blender Cottage Cheese Oat Pancakes, 22
+    - Blueberry Greek Yogurt Overnight Oats, 23
+    - Blueberry-Almond Greek Yogurt Parfait, 124
+    - Garlic-Dill Cottage Cheese Dip with Crunchy Vegetables, 125
+    - No-Bake Strawberry Cheesecake Cups, 128
+    - Peanut Butter Banana Overnight Oats, 24
+    - Peanut Butter Greek Yogurt Dip with Apple Slices, 127
+    - Spinach and Cottage Cheese Lasagna-Style Pasta Bake, 98
+    - Strawberry-Peanut Butter Greek Yogurt Bark, 123
+    - Warm Cottage Cheese Pizza Bowl, 131
+- **Eggs**
+    - Black Bean and Egg Ranchero Skillet with Corn Tortillas, 97
+    - Black Bean and Egg Scramble Tacos, 32
+    - Cinnamon Cottage Cheese French Toast, 28
+    - Creamy Cottage Cheese Scrambled Eggs on Toast, 20
+    - Ham and Pepper Cottage Cheese Egg Muffin Cups, 26
+    - Ham, Broccoli and Cheddar Skillet Frittata, 19
+    - Lentil Shakshuka with Feta and Toast, 103
+    - Mushroom, Spinach and Mozzarella Omelet, 33
+    - Spinach and Cheddar Egg White Bites, 126
+    - Spinach, Potato, and Feta Frittata with Cottage Cheese, 104
+    - White Bean and Feta Shakshuka, 29
+- **Fish**
+    - Blackened Tilapia Fish Taco Bowls with Lime Slaw, 48
+    - Chili-Lime Cod Tacos with Black Beans and Cabbage Slaw, 90
+    - Creamy Tuna Noodle Casserole with Peas and Mushrooms, 85
+    - Garlic Shrimp and White Bean Skillet with Tomatoes and Feta, 93
+    - Garlic-Ginger Shrimp Stir-Fry with Broccoli and Edamame, 92
+    - Lemon-Dill Canned Salmon Salad Sandwiches, 42
+    - Lemony Canned Salmon Pasta with Peas and Spinach, 88
+    - Lemony Tuna and White Bean Salad, 40
+    - Sardine and Cottage Cheese Toasts with Tomato and Lemon, 91
+    - Sheet-Pan Lemon-Dill Salmon with Potatoes and Green Beans, 117
+    - Sheet-Pan Parmesan Tilapia with Potatoes and Green Beans, 89
+    - Skillet Tuna Cakes with Lemon-Dill Yogurt Sauce, 86
+    - Southern Canned Salmon Patties with Cornmeal Crust, 87
+    - Tuna Cheddar Melts on English Muffins, 84
+    - Tuna Salad Stuffed Cucumber Boats, 130
+- **Lentils**
+    - Hearty Split Pea Soup with Yogurt Swirl and Cheddar Toast, 100
+    - Lentil and Mushroom Bolognese with Whole-Wheat Spaghetti, 107
+    - Lentil Sloppy Joes with Cheddar on English Muffins, 96
+    - Red Lentil and Kidney Bean Chili with Sweet Potato, 106
+    - Warm Lentil Salad with Hard-Boiled Eggs and Feta, 39
+- **Mixed**
+    - Deli Turkey, Egg and Cheddar Lunch Protein Boxes, 46
+    - Freezer Turkey and Black Bean Breakfast Burritos, 21
+    - Homemade Turkey Sausage and Egg Breakfast Sandwiches, 27
+    - Mediterranean Chicken, Chickpea and Quinoa Salad, 38
+    - Savory Cheddar Oatmeal with Fried Eggs and Turkey Bacon, 25
+    - Slow-Cooker Lentil Stew with Fennel-Spiced Turkey, 114
+    - Turkey and Potato Breakfast Skillet Hash with Eggs, 31
+    - Turkey, Spinach and Cottage Cheese Egg Bake, 18
+- **Pork**
+    - Cumin-Lime Pork Tenderloin Burrito Bowls with Black Beans, 81
+    - Herb-Roasted Pork Tenderloin with Apples and Sweet Potatoes, 76
+    - Sheet-Pan Maple-Mustard Pork Tenderloin with Sweet Potatoes, 119
+    - Skillet Pork Chops with Mushroom Gravy and Green Beans, 77
+    - Smoky Ham and White Bean Soup with Kale, 78
+- **Tofu**
+    - Crispy Chili Tofu and Black Bean Burrito Bowls, 105
+    - Peanut Tofu and Edamame Brown Rice Bowls, 44
+    - Peanut Tofu and Edamame Stir-Fry over Brown Rice, 99
+    - Veggie and Edamame Tofu Scramble with Toast, 30
+- **Turkey**
+    - Baked Turkey Meatballs in Marinara with Spaghetti, 56
+    - Ground Turkey and Black Bean Chili, 64
+    - Ground Turkey and Sweet Potato Hash with Eggs, 62
+    - Ground Turkey Taco Salad with Baked Tortilla Strips, 43
+    - Sheet-Pan Fennel-Spiced Turkey Meatballs with Broccoli, 116
+    - Slow-Cooker Turkey and Kidney Bean Chili, 111
+    - Turkey Taco Skillet with Pinto Beans and Rice, 55

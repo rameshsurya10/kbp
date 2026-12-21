@@ -1,0 +1,319 @@
+- id: hot-cocoa
+  kind: mix
+  name: Hot Cocoa Mix
+  chapter: drinks-desserts
+  type: cocoa
+  yield: about 7 cups of mix (about 20 mugs)
+  main_staple: cocoa
+  shelf: standard
+  container: glass jar or airtight canister
+  label: "HOT COCOA MIX · ⅓ c mix + 1 c very hot water · stir well"
+  tags: [vegetarian]
+  ingredients:
+    - {item: instant non-fat dry milk, qty: 4, unit: cup, grams: 272}
+    - {item: powdered sugar, qty: 2, unit: cup, grams: 226}
+    - {item: unsweetened cocoa, qty: 1, unit: cup, grams: 84}
+    - {item: table salt, qty: "1/2", unit: tsp, grams: 3}
+  steps:
+    - Sift the cocoa and powdered sugar into a large bowl to break up lumps.
+    - Whisk in the dry milk and salt until the color is even.
+    - Spoon into clean, dry jars and seal.
+  to_make:
+    add:
+      - {item: very hot water, qty: 1, unit: cup}
+    steps:
+      - Put ⅓ cup of mix in a mug.
+      - Pour in a little hot water and stir to a smooth paste.
+      - Add the rest of the water and stir well.
+    time: 3 minutes
+    serves: 1 mug
+
+- id: spiced-cider
+  kind: mix
+  name: Spiced Cider Mix
+  chapter: drinks-desserts
+  type: drink-mix
+  yield: about 1¾ cups of mix (7 batches)
+  main_staple: sugar
+  shelf: standard
+  container: small glass jar
+  label: "SPICED CIDER MIX · ¼ c mix + 4 c apple cider or juice · simmer 5 min"
+  tags: [vegetarian]
+  ingredients:
+    - {item: granulated sugar, qty: 1, unit: cup, grams: 198}
+    - {item: brown sugar (packed), qty: "1/2", unit: cup, grams: 107}
+    - {item: ground cinnamon, qty: 2, unit: tbsp, grams: 12}
+    - {item: ground allspice, qty: 2, unit: tsp, grams: 4}
+    - {item: ground cloves, qty: 1, unit: tsp, grams: 2}
+    - {item: ground nutmeg, qty: 1, unit: tsp, grams: 2}
+  steps:
+    - Stir the sugars together, pressing out any lumps of brown sugar.
+    - Whisk in the spices until evenly blended.
+    - Store sealed in a dry jar.
+  to_make:
+    add:
+      - {item: apple cider or apple juice, qty: 4, unit: cup}
+    steps:
+      - Pour the cider into a saucepan and stir in ¼ cup of mix.
+      - Bring to a gentle simmer over medium heat, stirring, and simmer 5 minutes.
+      - Ladle into mugs. The fine spice settles, so stir before serving.
+    time: 10 minutes
+    serves: 4 mugs
+
+- id: vanilla-pudding
+  kind: mix
+  name: Vanilla Pudding Mix
+  chapter: drinks-desserts
+  type: pudding
+  yield: about 5½ cups of mix (4 batches)
+  main_staple: cornstarch
+  shelf: standard
+  container: glass jar or airtight canister
+  label: "VANILLA PUDDING · 1⅓ c mix + 2 c water · cook till thick · stir in butter + vanilla"
+  tags: [vegetarian]
+  ingredients:
+    - {item: granulated sugar, qty: 2, unit: cup, grams: 396}
+    - {item: instant non-fat dry milk, qty: "2 2/3", unit: cup, grams: 181}
+    - {item: cornstarch, qty: 1, unit: cup, grams: 112}
+    - {item: table salt, qty: "1/2", unit: tsp, grams: 3}
+  steps:
+    - Whisk the sugar, dry milk, cornstarch and salt together for a full minute.
+    - Spoon into a clean, dry jar and seal.
+  to_make:
+    add:
+      - {item: cold water, qty: 2, unit: cup}
+      - {item: butter, qty: 2, unit: tbsp}
+      - {item: vanilla extract, qty: 1, unit: tsp}
+    steps:
+      - Whisk 1⅓ cups of mix and the cold water in a saucepan until smooth.
+      - Cook over medium heat, stirring all the time, until thick and bubbling, then 1 minute more.
+      - Take off the heat and stir in the butter and vanilla.
+      - Pour into dishes, cover the surface, and chill at least 2 hours.
+    time: 15 minutes plus 2 hours chilling
+    serves: 4 servings
+
+- id: chocolate-pudding
+  kind: mix
+  name: Chocolate Pudding Mix
+  chapter: drinks-desserts
+  type: pudding
+  yield: about 6½ cups of mix (4 batches)
+  main_staple: cocoa
+  shelf: standard
+  container: glass jar or airtight canister
+  label: "CHOCOLATE PUDDING · 1⅔ c mix + 2¼ c water · cook till thick · add butter + vanilla"
+  tags: [vegetarian]
+  ingredients:
+    - {item: granulated sugar, qty: 2, unit: cup, grams: 396}
+    - {item: instant non-fat dry milk, qty: "2 2/3", unit: cup, grams: 181}
+    - {item: unsweetened cocoa, qty: 1, unit: cup, grams: 84}
+    - {item: cornstarch, qty: "2/3", unit: cup, grams: 75}
+    - {item: table salt, qty: "1/2", unit: tsp, grams: 3}
+  steps:
+    - Sift the cocoa and cornstarch into a large bowl.
+    - Whisk in the sugar, dry milk and salt until no streaks remain.
+    - Spoon into a clean, dry jar and seal.
+  to_make:
+    add:
+      - {item: cold water, qty: "2 1/4", unit: cup}
+      - {item: butter, qty: 1, unit: tbsp}
+      - {item: vanilla extract, qty: 1, unit: tsp}
+    steps:
+      - Whisk 1⅔ cups of mix with ½ cup of the water to a smooth paste, then whisk in the rest.
+      - Cook over medium heat, stirring all the time, until thick and bubbling, then 1 minute more.
+      - Off the heat, stir in the butter and vanilla.
+      - Pour into dishes and chill at least 2 hours.
+    time: 15 minutes plus 2 hours chilling
+    serves: 4 servings
+
+- id: rice-pudding
+  kind: mix
+  name: Old-Fashioned Rice Pudding Mix
+  chapter: drinks-desserts
+  type: pudding
+  yield: about 7 cups of mix (4 batches)
+  main_staple: rice
+  shelf: standard
+  container: glass jar or airtight canister
+  label: "RICE PUDDING · 1¾ c mix + 3½ c water · simmer low 35–40 min, stirring · add vanilla"
+  tags: [vegetarian, gluten-free]
+  ingredients:
+    - {item: instant non-fat dry milk, qty: 4, unit: cup, grams: 272}
+    - {item: long-grain white rice, qty: 2, unit: cup, grams: 396}
+    - {item: granulated sugar, qty: 1, unit: cup, grams: 198}
+    - {item: ground cinnamon, qty: 2, unit: tsp, grams: 4}
+    - {item: table salt, qty: 1, unit: tsp, grams: 6}
+  steps:
+    - Whisk the dry milk, sugar, cinnamon and salt together, then stir in the rice.
+    - Spoon into a clean, dry jar and seal.
+    - The rice settles, so shake or stir the jar well before each measuring.
+  to_make:
+    add:
+      - {item: water, qty: "3 1/2", unit: cup}
+      - {item: vanilla extract, qty: 1, unit: tsp}
+      - {item: raisins (optional), qty: "1/3", unit: cup}
+    steps:
+      - Whisk 1¾ cups of mix into the water in a heavy saucepan and bring to a boil.
+      - Turn the heat to low and simmer uncovered 35–40 minutes, stirring often, until the rice is tender and creamy.
+      - Stir in the vanilla and raisins and let stand 5 minutes.
+      - Serve warm, or chill and serve cold.
+    time: 50 minutes
+    serves: 4 servings
+
+- id: crisp-topping
+  kind: mix
+  name: Fruit Crisp Topping Mix
+  chapter: drinks-desserts
+  type: fruit-topping
+  yield: about 8 cups of mix (4 batches)
+  main_staple: oats
+  shelf: short
+  container: glass jar or airtight canister
+  label: "CRISP TOPPING · 2 c mix + ½ c melted butter over 6 c fruit · 375°F 35–40 min"
+  tags: [vegetarian]
+  ingredients:
+    - {item: rolled oats, qty: 4, unit: cup, grams: 356}
+    - {item: brown sugar (packed), qty: 2, unit: cup, grams: 426}
+    - {item: all-purpose flour, qty: 2, unit: cup, grams: 240}
+    - {item: ground cinnamon, qty: 4, unit: tsp, grams: 8}
+    - {item: table salt, qty: 1, unit: tsp, grams: 6}
+  steps:
+    - Stir the flour, brown sugar, cinnamon and salt together, breaking up any lumps.
+    - Stir in the oats until evenly mixed.
+    - Spoon into clean, dry jars and seal. Use this mix only for baking.
+  to_make:
+    add:
+      - {item: melted butter, qty: "1/2", unit: cup}
+      - {item: sliced fruit (apples, peaches or berries), qty: 6, unit: cup}
+    steps:
+      - Heat the oven to 375°F. Spread the fruit in a greased 8x8-inch baking dish.
+      - Stir 2 cups of mix with the melted butter until crumbly.
+      - Scatter the crumbs over the fruit.
+      - Bake 35–40 minutes, until the topping is golden and the fruit bubbles at the edges. Do not eat the topping unbaked.
+    time: 50 minutes
+    serves: 6 servings
+
+- id: cobbler
+  kind: mix
+  name: Cobbler Topping Mix
+  chapter: drinks-desserts
+  type: fruit-topping
+  yield: about 7½ cups of mix (4 batches)
+  main_staple: flour
+  shelf: standard
+  container: glass jar or airtight canister
+  label: "COBBLER TOPPING · 1¾ c mix + 5 tbsp cold butter + ½ c water · over hot fruit · 375°F 35–40 min"
+  tags: [vegetarian]
+  ingredients:
+    - {item: all-purpose flour, qty: 6, unit: cup, grams: 720}
+    - {item: granulated sugar, qty: "3/4", unit: cup, grams: 149}
+    - {item: instant non-fat dry milk, qty: "3/4", unit: cup, grams: 51}
+    - {item: baking powder, qty: 3, unit: tbsp, grams: 36}
+    - {item: table salt, qty: "1 1/2", unit: tsp, grams: 9}
+  steps:
+    - Whisk everything in a large bowl for a full minute so the baking powder spreads evenly.
+    - Spoon into clean, dry jars. Do not pack it down.
+  to_make:
+    add:
+      - {item: cold butter, qty: 5, unit: tbsp}
+      - {item: cold water, qty: "1/2", unit: cup}
+      - {item: sweetened fruit filling (fresh, frozen or canned), qty: 5, unit: cup}
+    steps:
+      - Heat the oven to 375°F. Spread the fruit in a greased 8x8-inch dish and warm it in the oven 10 minutes.
+      - Cut the butter into 1¾ cups of mix until crumbly, then stir in the water to a soft dough.
+      - Drop spoonfuls of dough over the hot fruit.
+      - Bake 35–40 minutes, until the topping is golden and cooked through in the center.
+    time: 1 hour
+    serves: 6 servings
+
+- id: spiced-tea
+  kind: mix
+  name: Spiced Tea Mix
+  chapter: drinks-desserts
+  type: drink-mix
+  yield: about 2½ cups of mix (about 20 mugs)
+  main_staple: sugar
+  shelf: standard
+  container: small glass jar
+  label: "SPICED TEA MIX · 2 tbsp mix + 1 c boiling water · stir well"
+  tags: [vegetarian]
+  ingredients:
+    - {item: granulated sugar, qty: 2, unit: cup, grams: 396}
+    - {item: unsweetened instant tea powder, qty: "1/2", unit: cup, grams: 20}
+    - {item: ground cinnamon, qty: 2, unit: tsp, grams: 4}
+    - {item: ground ginger, qty: 1, unit: tsp, grams: 2}
+    - {item: ground cloves, qty: 1, unit: tsp, grams: 2}
+    - {item: dried lemon peel, qty: 1, unit: tbsp, grams: 3}
+  steps:
+    - Whisk the sugar, tea powder and spices together until evenly colored.
+    - Stir in the lemon peel and spoon into a dry jar.
+  to_make:
+    add:
+      - {item: boiling water, qty: 1, unit: cup}
+    steps:
+      - Put 2 tablespoons of mix in a mug.
+      - Pour in the boiling water and stir until dissolved. Add more mix to taste.
+    time: 2 minutes
+    serves: 1 mug
+
+- id: mocha-mix
+  kind: mix
+  name: Café Mocha Drink Mix
+  chapter: drinks-desserts
+  type: drink-mix
+  yield: about 4 cups of mix (about 12 mugs)
+  main_staple: dry milk
+  shelf: standard
+  container: glass jar or airtight canister
+  label: "MOCHA MIX · ⅓ c mix + 1 c very hot water · stir well"
+  tags: [vegetarian]
+  ingredients:
+    - {item: instant non-fat dry milk, qty: 2, unit: cup, grams: 136}
+    - {item: powdered sugar, qty: 1, unit: cup, grams: 113}
+    - {item: unsweetened cocoa, qty: "1/2", unit: cup, grams: 42}
+    - {item: instant coffee granules, qty: "1/2", unit: cup, grams: 36}
+    - {item: ground cinnamon, qty: 1, unit: tsp, grams: 2}
+  steps:
+    - Crush the coffee granules finely with the back of a spoon or in a blender.
+    - Sift the cocoa and powdered sugar into a bowl, then whisk in the dry milk, coffee and cinnamon.
+    - Spoon into a clean, dry jar and seal.
+  to_make:
+    add:
+      - {item: very hot water, qty: 1, unit: cup}
+    steps:
+      - Stir ⅓ cup of mix with a splash of hot water to a paste in a mug.
+      - Add the rest of the water and stir well.
+    time: 3 minutes
+    serves: 1 mug
+
+- id: gingerbread-milk
+  kind: mix
+  name: Gingerbread Warm Milk Mix
+  chapter: drinks-desserts
+  type: drink-mix
+  yield: about 4 cups of mix (about 12 mugs)
+  main_staple: dry milk
+  shelf: standard
+  container: glass jar or airtight canister
+  label: "GINGERBREAD MILK · ⅓ c mix + 1 c hot water · stir · add a drop of vanilla if you like"
+  tags: [vegetarian]
+  ingredients:
+    - {item: instant non-fat dry milk, qty: 3, unit: cup, grams: 204}
+    - {item: brown sugar (packed), qty: "3/4", unit: cup, grams: 160}
+    - {item: ground ginger, qty: 1, unit: tbsp, grams: 6}
+    - {item: ground cinnamon, qty: 1, unit: tbsp, grams: 6}
+    - {item: ground cloves, qty: "1/2", unit: tsp, grams: 1}
+    - {item: ground nutmeg, qty: "1/2", unit: tsp, grams: 1}
+  steps:
+    - Rub the brown sugar and spices together with your fingers to break up lumps.
+    - Whisk in the dry milk until the color is even.
+    - Spoon into a clean, dry jar and seal.
+  to_make:
+    add:
+      - {item: hot water, qty: 1, unit: cup}
+      - {item: vanilla extract (optional), qty: "1/4", unit: tsp}
+    steps:
+      - Stir ⅓ cup of mix with a little hot water to a smooth paste in a mug.
+      - Add the rest of the water, stir well, and add the vanilla if you like.
+    time: 3 minutes
+    serves: 1 mug

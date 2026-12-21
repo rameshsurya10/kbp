@@ -1,0 +1,42 @@
+[
+ {
+  "name": "ch08-pt-steps",
+  "prompt": "Redraw the attached technical diagram as a clean, professional textbook illustration in BLACK AND WHITE only (pure greyscale, white background), crisp engineering pen-and-ink style with subtle grey shading to give the steel plates depth (darker grey for any weld metal). Keep the geometry EXACTLY the same: same shapes, proportions, orientation and positions; do not flip, mirror or rearrange anything. Keep every label and number with the exact same wording and spelling in the same place: 1. Pre-clean the surface; 2. Apply penetrant (dwell); 3. Remove excess penetrant; 4. Apply developer; 5. Inspect: bleed-out; 6. Post-clean; Surface crack; Indication. Do not add, remove or change any label, line or shape. No colour, no logos, no watermark."
+ },
+ {
+  "name": "ch08-mt-leakage",
+  "prompt": "Redraw the attached technical diagram as a clean, professional textbook illustration in BLACK AND WHITE only (pure greyscale, white background), crisp engineering pen-and-ink style with subtle grey shading to give the steel plates depth (darker grey for any weld metal). Keep the geometry EXACTLY the same: same shapes, proportions, orientation and positions; do not flip, mirror or rearrange anything. Keep every label and number with the exact same wording and spelling in the same place: Magnetic flux in the part; Leakage field at the crack; Particles collect here; Crack. Do not add, remove or change any label, line or shape. No colour, no logos, no watermark."
+ },
+ {
+  "name": "ch08-mt-yoke",
+  "prompt": "Redraw the attached technical diagram as a clean, professional textbook illustration in BLACK AND WHITE only (pure greyscale, white background), crisp engineering pen-and-ink style with subtle grey shading to give the steel plates depth (darker grey for any weld metal). Keep the geometry EXACTLY the same: same shapes, proportions, orientation and positions; do not flip, mirror or rearrange anything. Keep every label and number with the exact same wording and spelling in the same place: Yoke leg; Yoke leg; Magnetic field (between the legs); Crack ACROSS the field: strong indication; Crack ALONG the field: little or no indication. Do not add, remove or change any label, line or shape. No colour, no logos, no watermark."
+ },
+ {
+  "name": "ch08-mt-magnetization",
+  "prompt": "Redraw the attached technical diagram as a clean, professional textbook illustration in BLACK AND WHITE only (pure greyscale, white background), crisp engineering pen-and-ink style with subtle grey shading to give the steel plates depth (darker grey for any weld metal). Keep the geometry EXACTLY the same: same shapes, proportions, orientation and positions; do not flip, mirror or rearrange anything. Keep every label and number with the exact same wording and spelling in the same place: Coil; Longitudinal (coil) magnetization: field runs ALONG the part; Current; Circular field around the part; Circular (head shot) magnetization: field wraps AROUND the part. Do not add, remove or change any label, line or shape. No colour, no logos, no watermark."
+ },
+ {
+  "name": "ch08-ut-straight-beam",
+  "prompt": "Redraw the attached technical diagram as a clean, professional textbook illustration in BLACK AND WHITE only (pure greyscale, white background), crisp engineering pen-and-ink style with subtle grey shading to give the steel plates depth (darker grey for any weld metal). Keep the geometry EXACTLY the same: same shapes, proportions, orientation and positions; do not flip, mirror or rearrange anything. Keep every label and number with the exact same wording and spelling in the same place: Transducer (on couplant); Sound beam; Flaw (reflector); Back wall; Initial pulse; Flaw echo; Back-wall echo; Time (sound path distance); Signal height; A-scan display; Straight-beam (pulse-echo) setup. Do not add, remove or change any label, line or shape. No colour, no logos, no watermark."
+ },
+ {
+  "name": "ch08-ut-angle-beam",
+  "prompt": "Redraw the attached technical diagram as a clean, professional textbook illustration in BLACK AND WHITE only (pure greyscale, white background), crisp engineering pen-and-ink style with subtle grey shading to give the steel plates depth (darker grey for any weld metal). Keep the geometry EXACTLY the same: same shapes, proportions, orientation and positions; do not flip, mirror or rearrange anything. Keep every label and number with the exact same wording and spelling in the same place: Angle-beam transducer on a wedge; Exit point; Skip distance; 60°; Leg 1; Leg 2; Thickness. Do not add, remove or change any label, line or shape. No colour, no logos, no watermark."
+ },
+ {
+  "name": "ch08-rt-setup",
+  "prompt": "Redraw the attached technical diagram as a clean, professional textbook illustration in BLACK AND WHITE only (pure greyscale, white background), crisp engineering pen-and-ink style with subtle grey shading to give the steel plates depth (darker grey for any weld metal). Keep the geometry EXACTLY the same: same shapes, proportions, orientation and positions; do not flip, mirror or rearrange anything. Keep every label and number with the exact same wording and spelling in the same place: Radiation source; IQI on the source side; Weld; Film in a light-tight cassette; Source-to-object distance. Do not add, remove or change any label, line or shape. No colour, no logos, no watermark."
+ },
+ {
+  "name": "ch08-rt-unsharpness",
+  "prompt": "Redraw the attached technical diagram as a clean, professional textbook illustration in BLACK AND WHITE only (pure greyscale, white background), crisp engineering pen-and-ink style with subtle grey shading to give the steel plates depth (darker grey for any weld metal). Keep the geometry EXACTLY the same: same shapes, proportions, orientation and positions; do not flip, mirror or rearrange anything. Keep every label and number with the exact same wording and spelling in the same place: F = source size; Ug = F × d / D; Object edge; Film; D = source-to-object; d = object-to-film; Ug (penumbra). Do not add, remove or change any label, line or shape. No colour, no logos, no watermark."
+ },
+ {
+  "name": "ch08-iqi-types",
+  "prompt": "Redraw the attached technical diagram as a clean, professional textbook illustration in BLACK AND WHITE only (pure greyscale, white background), crisp engineering pen-and-ink style with subtle grey shading to give the steel plates depth (darker grey for any weld metal). Keep the geometry EXACTLY the same: same shapes, proportions, orientation and positions; do not flip, mirror or rearrange anything. Keep every label and number with the exact same wording and spelling in the same place: 20; 1T; 2T; 4T; Hole-type IQI (plaque): hole sizes are multiples of the plaque thickness T; Wire-type IQI: a set of wires of increasing diameter in a plastic holder. Do not add, remove or change any label, line or shape. No colour, no logos, no watermark."
+ },
+ {
+  "name": "ch08-et-probe",
+  "prompt": "Redraw the attached technical diagram as a clean, professional textbook illustration in BLACK AND WHITE only (pure greyscale, white background), crisp engineering pen-and-ink style with subtle grey shading to give the steel plates depth (darker grey for any weld metal). Keep the geometry EXACTLY the same: same shapes, proportions, orientation and positions; do not flip, mirror or rearrange anything. Keep every label and number with the exact same wording and spelling in the same place: Coil carrying AC; Coil's magnetic field; Eddy currents induced in the part; Crack disturbs the eddy-current flow. Do not add, remove or change any label, line or shape. No colour, no logos, no watermark."
+ }
+]

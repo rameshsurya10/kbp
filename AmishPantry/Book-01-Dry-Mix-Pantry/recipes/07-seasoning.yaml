@@ -1,0 +1,756 @@
+- id: taco-seasoning
+  kind: mix
+  name: Taco Seasoning Mix
+  chapter: seasoning
+  type: seasoning-blend
+  yield: about ¾ cup of mix (6 batches)
+  main_staple: spices
+  shelf: standard
+  container: small glass jar or spice jar
+  label: "TACO SEASONING · 2 tbsp per 1 lb browned beef + ⅔ c water · simmer 10 min"
+  tags: [vegetarian]
+  ingredients:
+    - {item: chili powder, qty: "1/4", unit: cup, grams: 24}
+    - {item: ground cumin, qty: 2, unit: tbsp, grams: 12}
+    - {item: paprika, qty: 1, unit: tbsp, grams: 6}
+    - {item: onion powder, qty: 1, unit: tbsp, grams: 6}
+    - {item: garlic powder, qty: 1, unit: tbsp, grams: 6}
+    - {item: dried oregano, qty: 2, unit: tsp, grams: 2}
+    - {item: table salt, qty: 1, unit: tbsp, grams: 18}
+    - {item: ground black pepper, qty: 2, unit: tsp, grams: 4}
+    - {item: crushed red pepper flakes, qty: 1, unit: tsp, grams: 2}
+    - {item: cornstarch, qty: 2, unit: tbsp, grams: 14}
+  steps:
+    - Stir everything together in a bowl, breaking up any lumps of chili powder.
+    - Spoon into a small dry jar and seal tightly.
+  to_make:
+    add:
+      - {item: ground beef, qty: 1, unit: lb}
+      - {item: water, qty: "2/3", unit: cup}
+    steps:
+      - Brown the beef in a skillet over medium-high heat and drain the fat.
+      - Stir in 2 tablespoons of mix and the water.
+      - Simmer, stirring now and then, about 10 minutes until the sauce thickens.
+    time: 20 minutes
+    serves: filling for 8–10 tacos
+
+- id: ranch-style
+  kind: mix
+  name: Ranch-Style Dressing Mix
+  chapter: seasoning
+  type: seasoning-blend
+  yield: about 1 cup of mix (7 batches)
+  main_staple: buttermilk powder
+  shelf: short
+  container: small glass jar, kept cool and dark
+  label: "RANCH-STYLE MIX · 2 tbsp + 1 c mayonnaise + ½ c milk · whisk, chill 30 min"
+  tags: [vegetarian]
+  ingredients:
+    - {item: buttermilk powder, qty: "1/2", unit: cup, grams: 60}
+    - {item: dried parsley, qty: 2, unit: tbsp, grams: 6}
+    - {item: dried dill weed, qty: 1, unit: tbsp, grams: 3}
+    - {item: dried chives, qty: 1, unit: tbsp, grams: 3}
+    - {item: onion powder, qty: 1, unit: tbsp, grams: 6}
+    - {item: dried minced onion, qty: 1, unit: tbsp, grams: 8}
+    - {item: garlic powder, qty: 2, unit: tsp, grams: 4}
+    - {item: table salt, qty: 1, unit: tsp, grams: 6}
+    - {item: ground black pepper, qty: 1, unit: tsp, grams: 2}
+  steps:
+    - Crumble the dried herbs between your fingers into a bowl.
+    - Whisk in the remaining ingredients until evenly mixed.
+    - Store in a tightly sealed jar; shake before each use.
+  to_make:
+    add:
+      - {item: mayonnaise, qty: 1, unit: cup}
+      - {item: milk, qty: "1/2", unit: cup}
+    steps:
+      - Whisk 2 tablespoons of mix with the mayonnaise and milk until smooth.
+      - Cover and chill at least 30 minutes so the herbs soften.
+      - For a dip, stir 2 tablespoons of mix into 2 cups sour cream instead.
+      - Keep the finished dressing in the refrigerator and use within 1 week.
+    time: 35 minutes (with chilling)
+    serves: about 1½ cups of dressing
+
+- id: country-gravy
+  kind: mix
+  name: Country Gravy Mix
+  chapter: seasoning
+  type: gravy
+  yield: about 4¼ cups of mix (8 batches)
+  main_staple: flour
+  shelf: standard
+  container: glass jar or airtight canister
+  label: "COUNTRY GRAVY · ½ c mix + 2 c cold water + 2 tbsp drippings · simmer 3–5 min"
+  ingredients:
+    - {item: all-purpose flour, qty: 2, unit: cup, grams: 240}
+    - {item: instant non-fat dry milk, qty: 2, unit: cup, grams: 136}
+    - {item: chicken bouillon granules, qty: 2, unit: tbsp, grams: 24}
+    - {item: ground black pepper, qty: 1, unit: tbsp, grams: 6}
+    - {item: onion powder, qty: 1, unit: tsp, grams: 2}
+    - {item: table salt, qty: 1, unit: tsp, grams: 6}
+  steps:
+    - Whisk everything in a large bowl for a full minute so the pepper spreads evenly.
+    - Spoon into a clean, dry jar and seal.
+  to_make:
+    add:
+      - {item: sausage drippings or butter, qty: 2, unit: tbsp}
+      - {item: cold water, qty: 2, unit: cup}
+    steps:
+      - Whisk ½ cup of mix into the cold water until no lumps remain.
+      - Heat the drippings or butter in a skillet over medium heat.
+      - Pour in the mixture and cook, stirring constantly, until it bubbles and thickens, 3–5 minutes.
+      - Thin with a splash of water if needed. Serve over biscuits or fried chicken.
+    time: 10 minutes
+    serves: about 2 cups of gravy
+
+- id: cheese-sauce
+  kind: mix
+  name: Cheese Sauce Mix
+  chapter: seasoning
+  type: sauce-mix
+  yield: about 2½ cups of mix (5 batches)
+  main_staple: cheese powder
+  shelf: short
+  container: glass jar, kept cool and dark
+  label: "CHEESE SAUCE · ½ c mix + 2 tbsp butter + 1 c water · whisk and simmer 3–4 min"
+  tags: [vegetarian]
+  ingredients:
+    - {item: cheddar cheese powder, qty: 1, unit: cup, grams: 114}
+    - {item: instant non-fat dry milk, qty: 1, unit: cup, grams: 68}
+    - {item: all-purpose flour, qty: "1/2", unit: cup, grams: 60}
+    - {item: ground mustard, qty: 1, unit: tsp, grams: 2}
+    - {item: paprika, qty: 1, unit: tsp, grams: 2}
+    - {item: table salt, qty: "1/2", unit: tsp, grams: 3}
+  steps:
+    - Whisk everything together until the color is even.
+    - Store in a tightly sealed jar away from heat.
+  to_make:
+    add:
+      - {item: butter, qty: 2, unit: tbsp}
+      - {item: water, qty: 1, unit: cup}
+    steps:
+      - Melt the butter in a saucepan over medium-low heat.
+      - Whisk in ½ cup of mix, then slowly whisk in the water.
+      - Simmer, whisking constantly, 3–4 minutes until smooth and thick.
+      - Toss with 8 oz cooked macaroni or spoon over vegetables.
+    time: 10 minutes
+    serves: about 1¼ cups of sauce (enough for 8 oz pasta)
+
+- id: brown-gravy
+  kind: mix
+  name: Toasted Brown Gravy Mix
+  chapter: seasoning
+  type: gravy
+  yield: about 1½ cups of mix (4 batches)
+  main_staple: flour
+  shelf: standard
+  container: glass jar
+  label: "BROWN GRAVY · ⅓ c mix + 2 c cold water + 2 tbsp butter · simmer 5 min"
+  ingredients:
+    - {item: all-purpose flour, qty: 1, unit: cup, grams: 120}
+    - {item: beef bouillon granules, qty: "1/3", unit: cup, grams: 64}
+    - {item: onion powder, qty: 1, unit: tbsp, grams: 6}
+    - {item: granulated sugar, qty: 1, unit: tsp, grams: 4}
+    - {item: garlic powder, qty: 1, unit: tsp, grams: 2}
+    - {item: ground black pepper, qty: 1, unit: tsp, grams: 2}
+  steps:
+    - Toast the flour in a dry skillet over medium heat, stirring constantly, until light tan, 6–8 minutes.
+    - Spread on a plate and cool completely.
+    - Whisk the cooled flour with the remaining ingredients and store sealed.
+  to_make:
+    add:
+      - {item: cold water, qty: 2, unit: cup}
+      - {item: butter or pan drippings, qty: 2, unit: tbsp}
+    steps:
+      - Whisk ⅓ cup of mix into the cold water until smooth.
+      - Melt the butter or drippings in a saucepan over medium heat.
+      - Pour in the mixture and bring to a boil, stirring.
+      - Simmer 5 minutes until thick. Serve over mashed potatoes or roast beef.
+    time: 10 minutes
+    serves: about 2 cups of gravy
+
+- id: chicken-gravy
+  kind: mix
+  name: Chicken Gravy Mix
+  chapter: seasoning
+  type: gravy
+  yield: about 1½ cups of mix (6 batches)
+  main_staple: cornstarch
+  shelf: standard
+  container: small glass jar
+  label: "CHICKEN GRAVY · ¼ c mix + 2 c cold water · boil 1 min, stirring"
+  ingredients:
+    - {item: cornstarch, qty: "3/4", unit: cup, grams: 84}
+    - {item: chicken bouillon granules, qty: "1/2", unit: cup, grams: 96}
+    - {item: onion powder, qty: 1, unit: tbsp, grams: 6}
+    - {item: rubbed sage, qty: 1, unit: tsp, grams: 1}
+    - {item: dried thyme, qty: 1, unit: tsp, grams: 1}
+    - {item: ground white pepper, qty: 1, unit: tsp, grams: 2}
+  steps:
+    - Rub the sage and thyme between your palms to make them fine.
+    - Whisk with the remaining ingredients and store sealed.
+  to_make:
+    add:
+      - {item: cold water or cooled chicken broth, qty: 2, unit: cup}
+      - {item: pan drippings (optional), qty: 2, unit: tbsp}
+    steps:
+      - Whisk ¼ cup of mix into the cold liquid in a saucepan.
+      - Add the pan drippings, if using.
+      - Bring to a boil over medium heat, stirring constantly.
+      - Boil 1 minute until thick and glossy.
+    time: 8 minutes
+    serves: about 2 cups of gravy
+
+- id: onion-soup-dip
+  kind: mix
+  name: Onion Soup & Dip Mix
+  chapter: seasoning
+  type: seasoning-blend
+  yield: about 1¼ cups of mix (5 batches)
+  main_staple: onion
+  shelf: standard
+  container: small glass jar
+  label: "ONION SOUP & DIP · ¼ c + 2 c sour cream, chill 1 hr · or ¼ c + 4 c water, simmer 10 min"
+  ingredients:
+    - {item: dried minced onion, qty: "3/4", unit: cup, grams: 90}
+    - {item: beef bouillon granules, qty: "1/3", unit: cup, grams: 64}
+    - {item: onion powder, qty: 4, unit: tsp, grams: 8}
+    - {item: dried parsley, qty: 2, unit: tsp, grams: 2}
+    - {item: celery salt, qty: 1, unit: tsp, grams: 6}
+    - {item: granulated sugar, qty: 1, unit: tsp, grams: 4}
+    - {item: paprika, qty: "1/2", unit: tsp, grams: 1}
+    - {item: ground black pepper, qty: "1/2", unit: tsp, grams: 1}
+  steps:
+    - Stir everything together in a bowl.
+    - Store in a sealed jar. Stir before measuring so the onion and granules stay mixed.
+  to_make:
+    add:
+      - {item: sour cream, qty: 2, unit: cup}
+    steps:
+      - Stir ¼ cup of mix into the sour cream.
+      - Cover and chill at least 1 hour so the onion softens.
+      - For soup, simmer ¼ cup of mix in 4 cups water for 10 minutes instead.
+    time: 1 hour (mostly chilling)
+    serves: about 2 cups of dip
+
+- id: chili-seasoning
+  kind: mix
+  name: Chili Seasoning Mix
+  chapter: seasoning
+  type: seasoning-blend
+  yield: about 1⅓ cups of mix (4 batches)
+  main_staple: spices
+  shelf: standard
+  container: glass jar
+  label: "CHILI SEASONING · ⅓ c per 1 lb beef + 15 oz tomato sauce + 2 cans beans · simmer 30 min"
+  ingredients:
+    - {item: chili powder, qty: "1/2", unit: cup, grams: 48}
+    - {item: all-purpose flour, qty: "1/4", unit: cup, grams: 30}
+    - {item: ground cumin, qty: 2, unit: tbsp, grams: 12}
+    - {item: paprika, qty: 2, unit: tbsp, grams: 12}
+    - {item: onion powder, qty: 1, unit: tbsp, grams: 6}
+    - {item: garlic powder, qty: 1, unit: tbsp, grams: 6}
+    - {item: granulated sugar, qty: 1, unit: tbsp, grams: 12}
+    - {item: dried oregano, qty: 1, unit: tbsp, grams: 3}
+    - {item: table salt, qty: 4, unit: tsp, grams: 24}
+    - {item: cayenne pepper, qty: 1, unit: tsp, grams: 2}
+  steps:
+    - Whisk everything together until the flour disappears into the spices.
+    - Store in a sealed jar.
+  to_make:
+    add:
+      - {item: ground beef, qty: 1, unit: lb}
+      - {item: canned tomato sauce, qty: 15, unit: oz}
+      - {item: drained canned kidney or pinto beans, qty: 30, unit: oz}
+      - {item: water, qty: 1, unit: cup}
+    steps:
+      - Brown the beef in a large pot and drain the fat.
+      - Stir in ⅓ cup of mix, the tomato sauce, beans and water.
+      - Bring to a boil, then simmer uncovered 30 minutes, stirring now and then.
+    time: 40 minutes
+    serves: 6 servings
+
+- id: sloppy-joe
+  kind: mix
+  name: Sloppy Joe Seasoning Mix
+  chapter: seasoning
+  type: seasoning-blend
+  yield: about 1 cup of mix (4 batches)
+  main_staple: onion
+  shelf: standard
+  container: glass jar
+  label: "SLOPPY JOE · ¼ c mix + 1 lb browned beef + 8 oz tomato sauce + ½ c water · simmer 15 min"
+  ingredients:
+    - {item: dried minced onion, qty: "1/2", unit: cup, grams: 60}
+    - {item: brown sugar (packed), qty: "1/4", unit: cup, grams: 53}
+    - {item: cornstarch, qty: 2, unit: tbsp, grams: 14}
+    - {item: ground mustard, qty: 1, unit: tbsp, grams: 6}
+    - {item: chili powder, qty: 1, unit: tbsp, grams: 6}
+    - {item: garlic powder, qty: 2, unit: tsp, grams: 4}
+    - {item: table salt, qty: 2, unit: tsp, grams: 12}
+    - {item: ground black pepper, qty: 1, unit: tsp, grams: 2}
+  steps:
+    - Stir everything together, pressing out any lumps of brown sugar.
+    - Store in a tightly sealed jar so the sugar stays soft.
+  to_make:
+    add:
+      - {item: ground beef, qty: 1, unit: lb}
+      - {item: canned tomato sauce, qty: 8, unit: oz}
+      - {item: water, qty: "1/2", unit: cup}
+      - {item: cider vinegar, qty: 1, unit: tbsp}
+    steps:
+      - Brown the beef in a skillet and drain the fat.
+      - Stir in ¼ cup of mix, the tomato sauce, water and vinegar.
+      - Simmer 10–15 minutes, stirring, until thick.
+      - Spoon onto toasted buns.
+    time: 25 minutes
+    serves: 6 sandwiches
+
+- id: italian-seasoning
+  kind: mix
+  name: Italian Herb Seasoning Blend
+  chapter: seasoning
+  type: seasoning-blend
+  yield: about 1 cup of mix (16 uses)
+  main_staple: herbs
+  shelf: standard
+  container: spice jar or small glass jar
+  label: "ITALIAN HERBS · crush 1 tbsp into 3 c tomato sauce · simmer 20 min"
+  tags: [vegetarian]
+  ingredients:
+    - {item: dried oregano, qty: "1/4", unit: cup, grams: 12}
+    - {item: dried basil, qty: "1/4", unit: cup, grams: 12}
+    - {item: dried thyme, qty: 2, unit: tbsp, grams: 6}
+    - {item: dried marjoram, qty: 2, unit: tbsp, grams: 6}
+    - {item: dried rosemary, qty: 2, unit: tbsp, grams: 6}
+    - {item: rubbed sage, qty: 1, unit: tbsp, grams: 3}
+  steps:
+    - Lightly crush the rosemary with the back of a spoon.
+    - Toss all the herbs together and store in a dark, sealed jar.
+  to_make:
+    add:
+      - {item: canned tomato sauce, qty: 24, unit: oz}
+    steps:
+      - Rub 1 tablespoon of blend between your palms into the sauce.
+      - Simmer 20 minutes, stirring now and then.
+      - Use the same amount for 1 lb of meatballs or meat loaf.
+    time: 25 minutes
+    serves: about 3 cups of sauce
+
+- id: italian-dressing
+  kind: mix
+  name: Italian Dressing Mix
+  chapter: seasoning
+  type: seasoning-blend
+  yield: about ¾ cup of mix (6 batches)
+  main_staple: herbs
+  shelf: standard
+  container: small glass jar
+  label: "ITALIAN DRESSING · 2 tbsp mix + ¼ c vinegar + 2 tbsp water + ⅔ c oil · shake"
+  tags: [vegetarian]
+  ingredients:
+    - {item: dried oregano, qty: 2, unit: tbsp, grams: 6}
+    - {item: dried parsley, qty: 2, unit: tbsp, grams: 6}
+    - {item: granulated sugar, qty: 2, unit: tbsp, grams: 25}
+    - {item: dried basil, qty: 1, unit: tbsp, grams: 3}
+    - {item: garlic powder, qty: 1, unit: tbsp, grams: 6}
+    - {item: onion powder, qty: 1, unit: tbsp, grams: 6}
+    - {item: table salt, qty: 1, unit: tbsp, grams: 18}
+    - {item: ground black pepper, qty: 1, unit: tsp, grams: 2}
+    - {item: crushed red pepper flakes, qty: "1/2", unit: tsp, grams: 1}
+  steps:
+    - Stir everything together in a bowl.
+    - Store in a sealed jar and shake before measuring.
+  to_make:
+    add:
+      - {item: red wine or cider vinegar, qty: "1/4", unit: cup}
+      - {item: water, qty: 2, unit: tbsp}
+      - {item: vegetable or olive oil, qty: "2/3", unit: cup}
+    steps:
+      - Shake 2 tablespoons of mix with the vinegar and water in a jar.
+      - Add the oil and shake hard until blended.
+      - Let stand 15 minutes. Refrigerate and use within 1 week.
+    time: 20 minutes
+    serves: about 1 cup of dressing
+
+- id: seasoned-salt
+  kind: mix
+  name: Seasoned Salt
+  chapter: seasoning
+  type: seasoning-blend
+  yield: about ¾ cup of mix
+  main_staple: salt
+  shelf: long
+  container: shaker jar or small glass jar
+  label: "SEASONED SALT · ½–1 tsp per lb of meat, potatoes or vegetables"
+  tags: [vegetarian]
+  ingredients:
+    - {item: table salt, qty: "1/2", unit: cup, grams: 144}
+    - {item: paprika, qty: 2, unit: tbsp, grams: 12}
+    - {item: granulated sugar, qty: 1, unit: tbsp, grams: 12}
+    - {item: onion powder, qty: 1, unit: tbsp, grams: 6}
+    - {item: garlic powder, qty: 2, unit: tsp, grams: 4}
+    - {item: ground turmeric, qty: 1, unit: tsp, grams: 2}
+    - {item: ground black pepper, qty: 1, unit: tsp, grams: 2}
+  steps:
+    - Whisk everything together until the color is even.
+    - Store in a shaker jar or sealed jar.
+  to_make:
+    add:
+      - {item: potato wedges, qty: 2, unit: lb}
+      - {item: vegetable oil, qty: 2, unit: tbsp}
+    steps:
+      - Heat the oven to 425°F.
+      - Toss the potatoes with the oil and 2 teaspoons of seasoned salt.
+      - Roast on a sheet pan 30–35 minutes, turning once, until browned and tender.
+    time: 40 minutes
+    serves: 4 servings
+
+- id: poultry-seasoning
+  kind: mix
+  name: Poultry Seasoning
+  chapter: seasoning
+  type: seasoning-blend
+  yield: about ½ cup of mix (8 uses)
+  main_staple: herbs
+  shelf: standard
+  container: spice jar
+  label: "POULTRY SEASONING · 1 tbsp + 1 tsp salt per 3 lb chicken · 400°F 45–50 min"
+  tags: [vegetarian]
+  ingredients:
+    - {item: rubbed sage, qty: 3, unit: tbsp, grams: 9}
+    - {item: dried thyme, qty: 2, unit: tbsp, grams: 6}
+    - {item: dried marjoram, qty: 1, unit: tbsp, grams: 3}
+    - {item: dried rosemary, qty: 1, unit: tbsp, grams: 3}
+    - {item: ground black pepper, qty: 1, unit: tbsp, grams: 6}
+    - {item: ground nutmeg, qty: 1, unit: tsp, grams: 2}
+  steps:
+    - Crush the rosemary and sage fine with the back of a spoon.
+    - Stir in the remaining spices and store in a dark, sealed jar.
+  to_make:
+    add:
+      - {item: bone-in chicken pieces, qty: 3, unit: lb}
+      - {item: melted butter, qty: 2, unit: tbsp}
+      - {item: table salt, qty: 1, unit: tsp}
+    steps:
+      - Heat the oven to 400°F.
+      - Brush the chicken with butter, then rub with 1 tablespoon seasoning and the salt.
+      - Bake 45–50 minutes until the thickest piece reaches 165°F.
+      - Also good in bread stuffing, about 1½ teaspoons per 8 cups bread cubes.
+    time: 1 hour
+    serves: 4–6 servings
+
+- id: fajita-seasoning
+  kind: mix
+  name: Fajita Seasoning Mix
+  chapter: seasoning
+  type: seasoning-blend
+  yield: about ½ cup of mix (4 batches)
+  main_staple: spices
+  shelf: standard
+  container: small glass jar
+  label: "FAJITA SEASONING · 2 tbsp + 2 tbsp oil + 2 tbsp lime juice per 1½ lb chicken strips"
+  tags: [vegetarian]
+  ingredients:
+    - {item: chili powder, qty: 2, unit: tbsp, grams: 12}
+    - {item: ground cumin, qty: 1, unit: tbsp, grams: 6}
+    - {item: smoked paprika, qty: 1, unit: tbsp, grams: 6}
+    - {item: garlic powder, qty: 2, unit: tsp, grams: 4}
+    - {item: onion powder, qty: 2, unit: tsp, grams: 4}
+    - {item: granulated sugar, qty: 2, unit: tsp, grams: 8}
+    - {item: table salt, qty: 2, unit: tsp, grams: 12}
+    - {item: dried oregano, qty: 1, unit: tsp, grams: 1}
+    - {item: cayenne pepper, qty: "1/2", unit: tsp, grams: 1}
+  steps:
+    - Stir everything together in a small bowl.
+    - Store in a sealed jar.
+  to_make:
+    add:
+      - {item: chicken breast strips, qty: "1 1/2", unit: lb}
+      - {item: vegetable oil, qty: 2, unit: tbsp}
+      - {item: lime juice, qty: 2, unit: tbsp}
+      - {item: sliced bell peppers, qty: 2, unit: cup}
+      - {item: sliced onion, qty: 1, unit: cup}
+    steps:
+      - Toss the chicken with the oil, lime juice and 2 tablespoons of mix.
+      - Sear in a hot skillet 6–8 minutes until the chicken reaches 165°F.
+      - Add the peppers and onion and cook 4–5 minutes until crisp-tender.
+      - Serve in warm tortillas.
+    time: 25 minutes
+    serves: 4–6 servings
+
+- id: barbecue-rub
+  kind: mix
+  name: Barbecue Dry Rub
+  chapter: seasoning
+  type: seasoning-blend
+  yield: about 1 cup of mix (5 batches)
+  main_staple: sugar
+  shelf: standard
+  container: wide-mouth glass jar
+  label: "BBQ RUB · 3 tbsp per 3 lb pork ribs · covered 300°F 2½ hr"
+  tags: [vegetarian]
+  ingredients:
+    - {item: brown sugar (packed), qty: "1/2", unit: cup, grams: 107}
+    - {item: smoked paprika, qty: "1/4", unit: cup, grams: 24}
+    - {item: table salt, qty: 2, unit: tbsp, grams: 36}
+    - {item: ground black pepper, qty: 1, unit: tbsp, grams: 6}
+    - {item: garlic powder, qty: 1, unit: tbsp, grams: 6}
+    - {item: onion powder, qty: 1, unit: tbsp, grams: 6}
+    - {item: chili powder, qty: 1, unit: tbsp, grams: 6}
+    - {item: ground mustard, qty: 1, unit: tsp, grams: 2}
+    - {item: cayenne pepper, qty: "1/2", unit: tsp, grams: 1}
+  steps:
+    - Mix everything with your fingers, rubbing out the brown sugar lumps.
+    - Pack into a tightly sealed jar so the sugar stays soft.
+  to_make:
+    add:
+      - {item: pork spareribs, qty: 3, unit: lb}
+      - {item: barbecue sauce (optional), qty: "1/2", unit: cup}
+    steps:
+      - Heat the oven to 300°F. Rub 3 tablespoons of rub all over the ribs.
+      - Wrap tightly in foil on a sheet pan and bake 2½ hours.
+      - Unwrap, brush with sauce if you like, and bake 15 minutes more.
+    time: 3 hours
+    serves: 4 servings
+
+- id: cajun-seasoning
+  kind: mix
+  name: Cajun-Style Seasoning
+  chapter: seasoning
+  type: seasoning-blend
+  yield: about ⅔ cup of mix (10 uses)
+  main_staple: spices
+  shelf: standard
+  container: spice jar
+  label: "CAJUN-STYLE · 1 tbsp per 1 lb fish or chicken + 2 tbsp butter · hot skillet 2–4 min a side"
+  tags: [vegetarian]
+  ingredients:
+    - {item: paprika, qty: 3, unit: tbsp, grams: 18}
+    - {item: table salt, qty: 2, unit: tbsp, grams: 36}
+    - {item: garlic powder, qty: 1, unit: tbsp, grams: 6}
+    - {item: onion powder, qty: 1, unit: tbsp, grams: 6}
+    - {item: ground black pepper, qty: 2, unit: tsp, grams: 4}
+    - {item: cayenne pepper, qty: 2, unit: tsp, grams: 4}
+    - {item: ground white pepper, qty: 1, unit: tsp, grams: 2}
+    - {item: dried thyme, qty: 2, unit: tsp, grams: 2}
+    - {item: dried oregano, qty: 2, unit: tsp, grams: 2}
+  steps:
+    - Stir everything together, crushing the thyme and oregano fine.
+    - Store in a sealed spice jar.
+  to_make:
+    add:
+      - {item: catfish fillets or thin chicken cutlets, qty: 1, unit: lb}
+      - {item: melted butter, qty: 2, unit: tbsp}
+    steps:
+      - Pat the fish or chicken dry, brush with butter and sprinkle with 1 tablespoon seasoning.
+      - Heat a heavy skillet over medium-high heat.
+      - Cook fish 2–3 minutes a side until it flakes, or chicken 3–4 minutes a side to 165°F.
+    time: 15 minutes
+    serves: 3–4 servings
+
+- id: stroganoff-sauce
+  kind: mix
+  name: Stroganoff Sauce Mix
+  chapter: seasoning
+  type: sauce-mix
+  yield: about 1⅓ cups of mix (4 batches)
+  main_staple: flour
+  shelf: standard
+  container: glass jar
+  label: "STROGANOFF · ⅓ c mix + 1½ c water + 1 lb browned beef · simmer 5 min, stir in ½ c sour cream"
+  ingredients:
+    - {item: all-purpose flour, qty: "1/2", unit: cup, grams: 60}
+    - {item: instant non-fat dry milk, qty: "1/2", unit: cup, grams: 34}
+    - {item: beef bouillon granules, qty: "1/4", unit: cup, grams: 48}
+    - {item: onion powder, qty: 1, unit: tbsp, grams: 6}
+    - {item: dried parsley, qty: 1, unit: tbsp, grams: 3}
+    - {item: garlic powder, qty: 1, unit: tsp, grams: 2}
+    - {item: paprika, qty: 1, unit: tsp, grams: 2}
+    - {item: ground black pepper, qty: 1, unit: tsp, grams: 2}
+  steps:
+    - Whisk everything together for a full minute.
+    - Spoon into a clean, dry jar and seal.
+  to_make:
+    add:
+      - {item: ground beef or thin-sliced beef, qty: 1, unit: lb}
+      - {item: sliced mushrooms (optional), qty: 8, unit: oz}
+      - {item: water, qty: "1 1/2", unit: cup}
+      - {item: sour cream, qty: "1/2", unit: cup}
+    steps:
+      - Brown the beef (and mushrooms) in a skillet and drain the fat.
+      - Whisk ⅓ cup of mix into the water, pour into the skillet and simmer 5 minutes, stirring, until thick.
+      - Take off the heat and stir in the sour cream.
+      - Serve over 8 oz cooked egg noodles.
+    time: 25 minutes
+    serves: 4 servings
+
+- id: sweet-sour-sauce
+  kind: mix
+  name: Sweet & Sour Sauce Mix
+  chapter: seasoning
+  type: sauce-mix
+  yield: about 1⅔ cups of mix (5 batches)
+  main_staple: sugar
+  shelf: standard
+  container: glass jar
+  label: "SWEET & SOUR · ⅓ c mix + ⅓ c vinegar + ½ c water + 2 tbsp ketchup · boil 1 min"
+  tags: [vegetarian]
+  ingredients:
+    - {item: granulated sugar, qty: 1, unit: cup, grams: 198}
+    - {item: cornstarch, qty: "1/2", unit: cup, grams: 56}
+    - {item: ground ginger, qty: 2, unit: tsp, grams: 4}
+    - {item: garlic powder, qty: 2, unit: tsp, grams: 4}
+    - {item: onion powder, qty: 2, unit: tsp, grams: 4}
+    - {item: paprika, qty: 1, unit: tsp, grams: 2}
+    - {item: table salt, qty: 1, unit: tsp, grams: 6}
+  steps:
+    - Whisk everything until the cornstarch is evenly blended with the sugar.
+    - Store in a sealed jar.
+  to_make:
+    add:
+      - {item: cider vinegar, qty: "1/3", unit: cup}
+      - {item: water or pineapple juice, qty: "1/2", unit: cup}
+      - {item: ketchup, qty: 2, unit: tbsp}
+      - {item: soy sauce, qty: 1, unit: tbsp}
+    steps:
+      - Whisk ⅓ cup of mix with the liquids in a cold saucepan.
+      - Bring to a boil over medium heat, stirring constantly.
+      - Boil 1 minute until thick and clear.
+      - Toss with cooked chicken or pork and pineapple chunks, or use as a dipping sauce.
+    time: 8 minutes
+    serves: about 1 cup of sauce
+
+- id: fried-rice-seasoning
+  kind: mix
+  name: Fried Rice Seasoning
+  chapter: seasoning
+  type: seasoning-blend
+  yield: about ¾ cup of mix (8 batches)
+  main_staple: bouillon
+  shelf: standard
+  container: small glass jar
+  label: "FRIED RICE · 1½ tbsp per 4 c cold cooked rice + 2 tbsp soy sauce · stir-fry 5 min"
+  ingredients:
+    - {item: dried minced onion, qty: 2, unit: tbsp, grams: 15}
+    - {item: chicken bouillon granules, qty: 2, unit: tbsp, grams: 24}
+    - {item: onion powder, qty: 2, unit: tbsp, grams: 12}
+    - {item: garlic powder, qty: 1, unit: tbsp, grams: 6}
+    - {item: ground ginger, qty: 1, unit: tbsp, grams: 6}
+    - {item: granulated sugar, qty: 1, unit: tbsp, grams: 12}
+    - {item: ground white pepper, qty: 1, unit: tsp, grams: 2}
+  steps:
+    - Stir everything together in a bowl.
+    - Store in a sealed jar and stir before measuring.
+  to_make:
+    add:
+      - {item: cold cooked rice, qty: 4, unit: cup}
+      - {item: "large eggs, beaten", qty: 2, unit: count}
+      - {item: frozen peas and carrots, qty: 1, unit: cup}
+      - {item: vegetable oil, qty: 2, unit: tbsp}
+      - {item: soy sauce, qty: 2, unit: tbsp}
+    steps:
+      - Heat the oil in a large skillet over medium-high heat. Scramble the eggs, then set aside.
+      - Stir-fry the peas and carrots 2 minutes.
+      - Add the rice and 1½ tablespoons of seasoning; stir-fry 3–4 minutes until hot.
+      - Stir in the soy sauce and eggs.
+    time: 15 minutes
+    serves: 4 servings
+
+- id: white-sauce
+  kind: mix
+  name: White Sauce (Béchamel-Style) Mix
+  chapter: seasoning
+  type: sauce-mix
+  yield: about 3 cups of mix (9 batches)
+  main_staple: dry milk
+  shelf: standard
+  container: glass jar or airtight canister
+  label: "WHITE SAUCE · ⅓ c mix + 2 tbsp butter + 1 c water · whisk, simmer 3 min"
+  tags: [vegetarian]
+  ingredients:
+    - {item: instant non-fat dry milk, qty: 2, unit: cup, grams: 136}
+    - {item: all-purpose flour, qty: 1, unit: cup, grams: 120}
+    - {item: table salt, qty: 2, unit: tsp, grams: 12}
+    - {item: ground white pepper, qty: 1, unit: tsp, grams: 2}
+    - {item: ground nutmeg, qty: "1/2", unit: tsp, grams: 1}
+  steps:
+    - Whisk everything in a large bowl for a full minute.
+    - Spoon into a clean, dry jar and seal.
+  to_make:
+    add:
+      - {item: butter, qty: 2, unit: tbsp}
+      - {item: water, qty: 1, unit: cup}
+    steps:
+      - Melt the butter in a saucepan over medium heat.
+      - Stir in ⅓ cup of mix and cook 1 minute, stirring.
+      - Slowly whisk in the water and simmer 3 minutes, whisking, until smooth and thick.
+      - Use for creamed vegetables, chipped beef on toast or a casserole base.
+    time: 10 minutes
+    serves: about 1 cup of sauce
+
+- id: pumpkin-pie-spice
+  kind: mix
+  name: Pumpkin Pie Spice
+  chapter: seasoning
+  type: seasoning-blend
+  yield: about ½ cup of mix (12 pies)
+  main_staple: spices
+  shelf: standard
+  container: spice jar
+  label: "PUMPKIN PIE SPICE · 2 tsp per 15 oz pumpkin pie · 425°F 15 min, then 350°F 35–40 min"
+  tags: [vegetarian]
+  ingredients:
+    - {item: ground cinnamon, qty: "1/4", unit: cup, grams: 24}
+    - {item: ground ginger, qty: 2, unit: tbsp, grams: 12}
+    - {item: ground nutmeg, qty: 1, unit: tbsp, grams: 6}
+    - {item: ground cloves, qty: 2, unit: tsp, grams: 4}
+    - {item: ground allspice, qty: 2, unit: tsp, grams: 4}
+  steps:
+    - Whisk the spices together until the color is even.
+    - Store in a dark, sealed spice jar.
+  to_make:
+    add:
+      - {item: canned pumpkin puree, qty: 15, unit: oz}
+      - {item: sweetened condensed milk, qty: 14, unit: oz}
+      - {item: "large eggs, beaten", qty: 2, unit: count}
+    steps:
+      - Heat the oven to 425°F.
+      - Whisk the pumpkin, condensed milk, eggs and 2 teaspoons of spice until smooth.
+      - Pour into an unbaked 9-inch pie crust. Bake 15 minutes, then lower to 350°F and bake 35–40 minutes until a knife comes out clean.
+      - Cool at least 2 hours, then refrigerate.
+    time: 1 hour, plus cooling
+    serves: one 9-inch pie (8 slices)
+
+- id: apple-pie-spice
+  kind: mix
+  name: Apple Pie Spice
+  chapter: seasoning
+  type: seasoning-blend
+  yield: about ⅓ cup of mix (10 uses)
+  main_staple: spices
+  shelf: standard
+  container: spice jar
+  label: "APPLE PIE SPICE · 1½ tsp per 4 c sliced apples + 2 tbsp butter + ¼ c brown sugar"
+  tags: [vegetarian]
+  ingredients:
+    - {item: ground cinnamon, qty: "1/4", unit: cup, grams: 24}
+    - {item: ground nutmeg, qty: 2, unit: tsp, grams: 4}
+    - {item: ground allspice, qty: 1, unit: tsp, grams: 2}
+    - {item: ground cardamom, qty: 1, unit: tsp, grams: 2}
+    - {item: ground ginger, qty: 1, unit: tsp, grams: 2}
+  steps:
+    - Whisk the spices together until evenly mixed.
+    - Store in a dark, sealed spice jar.
+  to_make:
+    add:
+      - {item: peeled sliced apples, qty: 4, unit: cup}
+      - {item: butter, qty: 2, unit: tbsp}
+      - {item: brown sugar (packed), qty: "1/4", unit: cup}
+    steps:
+      - Melt the butter in a skillet over medium heat.
+      - Add the apples, brown sugar and 1½ teaspoons of spice.
+      - Cook, stirring now and then, 8–10 minutes until the apples are tender and glazed.
+      - Serve warm over pancakes, oatmeal or ice cream. Use the same amount in a 9-inch apple pie.
+    time: 15 minutes
+    serves: 4 servings

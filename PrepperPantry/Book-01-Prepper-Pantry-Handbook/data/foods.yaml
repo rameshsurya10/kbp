@@ -1,0 +1,120 @@
+# Controlled ingredient vocabulary for The Prepper Pantry Handbook.
+# usda  = USDA FoodData Central SR Legacy description (matched EXACTLY to an fdc_id by tools/usda_build.py)
+# shelf = true if it keeps unopened in a cool, dry pantry (no fridge). shelf: false items may appear in a
+#         recipe ONLY as an optional add-in marked `fresh: true` (schema enforces this).
+# Weights in recipes are the AS-USED state: dry grains/beans = dry weight; canned = drained unless noted.
+
+# --- canned meat & fish ---
+chicken_canned:      {shelf: true, usda: "Chicken, canned, meat only, with broth"}
+corned_beef_canned:  {shelf: true, usda: "Beef, cured, corned beef, canned"}
+ham_canned:          {shelf: true, usda: "Pork, cured, ham, extra lean and regular, canned, unheated"}
+tuna_canned_water:   {shelf: true, usda: "Fish, tuna, light, canned in water, drained solids"}
+salmon_canned:       {shelf: true, usda: "Fish, salmon, pink, canned, total can contents"}
+sardines_canned:     {shelf: true, usda: "Fish, sardine, Atlantic, canned in oil, drained solids with bone"}
+# --- dry beans, lentils, peas ---
+black_beans_dry:     {shelf: true, usda: "Beans, black, mature seeds, raw"}
+pinto_beans_dry:     {shelf: true, usda: "Beans, pinto, mature seeds, raw"}
+navy_beans_dry:      {shelf: true, usda: "Beans, navy, mature seeds, raw"}
+lentils_dry:         {shelf: true, usda: "Lentils, raw"}
+red_lentils_dry:     {shelf: true, usda: "Lentils, pink or red, raw"}
+split_peas_dry:      {shelf: true, usda: "Peas, green, split, mature seeds, raw"}
+# --- canned beans ---
+black_beans_canned:  {shelf: true, usda: "Beans, black, mature seeds, canned, low sodium"}
+chickpeas_canned:    {shelf: true, usda: "Chickpeas (garbanzo beans, bengal gram), mature seeds, canned, drained, rinsed in tap water"}
+kidney_beans_canned: {shelf: true, usda: "Beans, kidney, red, mature seeds, canned, drained solids"}
+pinto_beans_canned:  {shelf: true, usda: "Beans, pinto, canned, drained solids"}
+white_beans_canned:  {shelf: true, usda: "Beans, white, mature seeds, canned"}
+refried_beans_canned: {shelf: true, usda: "Refried beans, canned, traditional style"}
+# --- grains, pasta, starches ---
+white_rice_dry:      {shelf: true, usda: "Rice, white, long-grain, regular, raw, enriched"}
+brown_rice_dry:      {shelf: true, usda: "Rice, brown, long-grain, raw"}
+rolled_oats:         {shelf: true, usda: "Oats"}
+quinoa_dry:          {shelf: true, usda: "Quinoa, uncooked"}
+barley_pearled:      {shelf: true, usda: "Barley, pearled, raw"}
+bulgur_dry:          {shelf: true, usda: "Bulgur, dry"}
+couscous_dry:        {shelf: true, usda: "Couscous, dry"}
+grits_dry:           {shelf: true, usda: "Cereals, corn grits, white, regular and quick, enriched, dry"}
+pasta_dry:           {shelf: true, usda: "Pasta, dry, enriched"}
+egg_noodles_dry:     {shelf: true, usda: "Noodles, egg, dry, enriched"}
+flour_ap:            {shelf: true, usda: "Wheat flour, white, all-purpose, enriched, bleached"}
+flour_whole_wheat:   {shelf: true, usda: "Wheat flour, whole-grain"}
+cornmeal:            {shelf: true, usda: "Cornmeal, whole-grain, yellow"}
+potato_flakes:       {shelf: true, usda: "Potatoes, mashed, dehydrated, flakes without milk, dry form"}
+saltines:            {shelf: true, usda: "Crackers, saltines (includes oyster, soda, soup)"}
+cornstarch:          {shelf: true, usda: "Cornstarch"}
+# --- canned vegetables ---
+corn_canned:         {shelf: true, usda: "Corn, sweet, yellow, canned, whole kernel, drained solids"}
+green_beans_canned:  {shelf: true, usda: "Beans, snap, green, canned, regular pack, drained solids"}
+peas_canned:         {shelf: true, usda: "Peas, green (includes baby and lesuer types), canned, drained solids, unprepared"}
+carrots_canned:      {shelf: true, usda: "Carrots, canned, regular pack, drained solids"}
+potatoes_canned:     {shelf: true, usda: "Potatoes, canned, drained solids"}
+mixed_veg_canned:    {shelf: true, usda: "Vegetables, mixed, canned, drained solids"}
+spinach_canned:      {shelf: true, usda: "Spinach, canned, regular pack, drained solids"}
+mushrooms_canned:    {shelf: true, usda: "Mushrooms, canned, drained solids"}
+pumpkin_canned:      {shelf: true, usda: "Pumpkin, canned, without salt"}
+green_chiles_canned: {shelf: true, usda: "Peppers, chili, green, canned"}
+tomatoes_canned:     {shelf: true, usda: "Tomatoes, red, ripe, canned, packed in tomato juice"}
+tomato_paste:        {shelf: true, usda: "Tomato products, canned, paste, without salt added"}
+tomato_sauce:        {shelf: true, usda: "Tomato products, canned, sauce"}
+salsa:               {shelf: true, usda: "Sauce, salsa, ready-to-serve"}
+onion_flakes:        {shelf: true, usda: "Onions, dehydrated flakes"}
+# --- fruit ---
+peaches_canned:      {shelf: true, usda: "Peaches, canned, juice pack, solids and liquids"}
+pineapple_canned:    {shelf: true, usda: "Pineapple, canned, juice pack, solids and liquids"}
+applesauce:          {shelf: true, usda: "Applesauce, canned, unsweetened, without added ascorbic acid"}
+raisins:             {shelf: true, usda: "Raisins, dark, seedless"}
+dried_apples:        {shelf: true, usda: "Apples, dried, sulfured, uncooked"}
+dried_cranberries:   {shelf: true, usda: "Cranberries, dried, sweetened"}
+lemon_juice_bottled: {shelf: true, usda: "Lemon juice from concentrate, canned or bottled"}
+# --- dairy & eggs (shelf-stable forms) ---
+nonfat_dry_milk:     {shelf: true, usda: "Milk, dry, nonfat, instant, with added vitamin A and vitamin D"}
+evaporated_milk:     {shelf: true, usda: "Milk, canned, evaporated, with added vitamin D and without added vitamin A"}
+condensed_milk:      {shelf: true, usda: "Milk, canned, condensed, sweetened"}
+parmesan_shelf:      {shelf: true, usda: "Cheese, parmesan, grated"}
+dried_egg:           {shelf: true, usda: "Egg, whole, dried"}
+# --- fats, nuts, seeds ---
+vegetable_oil:       {shelf: true, usda: "Oil, canola"}
+olive_oil:           {shelf: true, usda: "Oil, olive, salad or cooking"}
+peanut_butter:       {shelf: true, usda: "Peanut butter, smooth style, without salt"}
+peanuts:             {shelf: true, usda: "Peanuts, all types, dry-roasted, with salt"}
+almonds:             {shelf: true, usda: "Nuts, almonds"}
+sunflower_seeds:     {shelf: true, usda: "Seeds, sunflower seed kernels, dried"}
+# --- soups & broths ---
+chicken_broth:       {shelf: true, usda: "Soup, chicken broth, less/reduced sodium, ready to serve"}
+beef_broth:          {shelf: true, usda: "Soup, beef broth, less/reduced sodium, ready to serve"}
+bouillon:            {shelf: true, usda: "Soup, bouillon cubes and granules, low sodium, dry"}
+cream_mushroom_soup: {shelf: true, usda: "Soup, cream of mushroom, canned, condensed"}
+cream_chicken_soup:  {shelf: true, usda: "Soup, cream of chicken, canned, condensed"}
+# --- baking & sweeteners ---
+baking_powder:       {shelf: true, usda: "Leavening agents, baking powder, double-acting, sodium aluminum sulfate"}
+baking_soda:         {shelf: true, usda: "Leavening agents, baking soda"}
+yeast_dry:           {shelf: true, usda: "Leavening agents, yeast, baker's, active dry"}
+sugar:               {shelf: true, usda: "Sugars, granulated"}
+brown_sugar:         {shelf: true, usda: "Sugars, brown"}
+honey:               {shelf: true, usda: "Honey"}
+maple_syrup:         {shelf: true, usda: "Syrups, maple"}
+molasses:            {shelf: true, usda: "Molasses"}
+cocoa_powder:        {shelf: true, usda: "Cocoa, dry powder, unsweetened"}
+chocolate_chips:     {shelf: true, usda: "Candies, semisweet chocolate"}
+vanilla:             {shelf: true, usda: "Vanilla extract"}
+# --- condiments ---
+soy_sauce:           {shelf: true, usda: "Soy sauce made from soy (tamari)"}
+vinegar:             {shelf: true, usda: "Vinegar, cider"}
+mustard:             {shelf: true, usda: "Mustard, prepared, yellow"}
+hot_sauce:           {shelf: true, usda: "Sauce, ready-to-serve, pepper or hot"}
+ketchup:             {shelf: true, usda: "Catsup"}
+bbq_sauce:           {shelf: true, usda: "Sauce, barbecue"}
+salt:                {shelf: true, usda: "Salt, table"}
+spices:              {shelf: true, usda: null}   # dried herbs, ground spices, garlic powder: counted as zero
+water:               {shelf: true, usda: null}
+# --- fresh: optional add-ins only (shelf: false) ---
+egg:                 {shelf: false, usda: "Egg, whole, raw, fresh"}
+onion:               {shelf: false, usda: "Onions, raw"}
+garlic:              {shelf: false, usda: "Garlic, raw"}
+potato:              {shelf: false, usda: "Potatoes, flesh and skin, raw"}
+carrot:              {shelf: false, usda: "Carrots, raw"}
+cabbage:             {shelf: false, usda: "Cabbage, raw"}
+green_onion:         {shelf: false, usda: "Onions, spring or scallions (includes tops and bulb), raw"}
+cilantro:            {shelf: false, usda: "Coriander (cilantro) leaves, raw"}
+cheddar:             {shelf: false, usda: "Cheese, cheddar"}
+butter:              {shelf: false, usda: "Butter, salted"}

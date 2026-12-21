@@ -1,0 +1,284 @@
+{
+  "ch05-toolkit.png": {
+    "shows": "labeled outlines of the inspector's kit: fillet gauge set, bridge cam gauge, Hi-Lo gauge, vernier/dial caliper, 6 in. steel rule, magnifier, flashlight, inspection mirror",
+    "reading": "teaching figure",
+    "ps1": "n/a",
+    "notes": "Generic outlines, no brand names."
+  },
+  "ch05-fillet-gauge-leg.png": {
+    "shows": "leg (notch) blade, 5/16 in., on convex fillets: (a) legs 5/16 fit; (b) legs 1/4 leave a 1/16 in. gap at each toe",
+    "reading": "teaching figure",
+    "ps1": "n/a",
+    "notes": ""
+  },
+  "ch05-fillet-gauge-concave.png": {
+    "shows": "throat (pointed) blade, 5/16 in., on concave fillets: (a) actual throat = 0.221 in. fits; (b) actual throat 0.176 in. leaves a gap at the tip",
+    "reading": "teaching figure",
+    "ps1": "n/a",
+    "notes": "Tip sits at 0.707 x 5/16 = 0.221 in. from the root."
+  },
+  "ch05-bridge-cam-uses.png": {
+    "shows": "bridge cam gauge used four ways: undercut depth, reinforcement height, fillet throat, bevel angle (30\u00b0 drawn)",
+    "reading": "teaching figure",
+    "ps1": "n/a",
+    "notes": "Generic gauge outline; not a specific brand's layout."
+  },
+  "ch05-hilo-uses.png": {
+    "shows": "Hi-Lo gauge: (a) internal misalignment, scale reads 3/32 in.; (b) root opening, leaf reads 1/8 in.",
+    "reading": "teaching figure (a) 3/32 in., (b) 1/8 in.",
+    "ps1": "n/a",
+    "notes": ""
+  },
+  "ch05-caliper-anatomy.png": {
+    "shows": "vernier caliper parts: main scale, vernier scale, fixed and sliding outside jaws, inside jaws, depth rod, thumb roller, lock screw",
+    "reading": "teaching figure",
+    "ps1": "n/a",
+    "notes": ""
+  },
+  "ch05-rule-reading.png": {
+    "shows": "steel rule 0-2 in., 1/16 in. marks, enlarged; points A-F",
+    "reading": "A = 3/16 in.; B = 9/16 in.; C = 15/16 in.; D = 1-1/4 in.; E = 1-5/8 in.; F = 1-15/16 in.",
+    "ps1": "n/a",
+    "notes": "Values are printed in this teaching figure."
+  },
+  "ch05-fg-01.png": {
+    "shows": "convex fillet, equal legs 5/16 in.; leg blade 5/16 in.",
+    "reading": "blade seats on both plates and both toes touch the notch - FITS. Fillet size (smaller leg) = 5/16 in.",
+    "ps1": "n/a (size check against the blade; PS-1 6.6 needs the nominal size and length)",
+    "notes": "Blade size is stamped on the drawn blade. Drawing scale is enlarged, not 1:1."
+  },
+  "ch05-fg-02.png": {
+    "shows": "convex fillet, equal legs 1/4 in.; leg blade 5/16 in.",
+    "reading": "undersize: base leg 1/4 (gap 1/16 at that toe); upright leg 1/4 (gap 1/16 at that toe). Fillet size (smaller leg) = 1/4 in.",
+    "ps1": "if nominal = blade size: undersize by 1/16 in. - PS-1 6.6(a) allows this only over <=10% of the length and never within 2 in. of an end",
+    "notes": "Blade size is stamped on the drawn blade. Drawing scale is enlarged, not 1:1."
+  },
+  "ch05-fg-03.png": {
+    "shows": "convex fillet, legs 5/16 in. (base) x 3/8 in. (upright); leg blade 3/8 in.",
+    "reading": "undersize: base leg 5/16 (gap 1/16 at that toe). Fillet size (smaller leg) = 5/16 in.",
+    "ps1": "if nominal = 3/8 in.: base leg 1/16 in. under - same 6.6(a)/(b) conditions apply",
+    "notes": "Blade size is stamped on the drawn blade. Drawing scale is enlarged, not 1:1."
+  },
+  "ch05-fg-04.png": {
+    "shows": "concave fillet, equal legs 5/16 in., actual throat 0.177 in.; throat blade 1/4 in.",
+    "reading": "feet seated and tip touches the face - FITS",
+    "ps1": "if nominal = 1/4 in.: actual throat = 0.177 in. = required -> ACCEPT (6.7)",
+    "notes": "Blade size is stamped on the drawn blade. Drawing scale is enlarged, not 1:1. Throat blade tip sits at 0.707 x blade size from the root (nominal throat)."
+  },
+  "ch05-fg-05.png": {
+    "shows": "concave fillet, equal legs 7/16 in., actual throat 0.221 in.; throat blade 3/8 in.",
+    "reading": "gap at the tip: actual throat 0.221 in. < 0.265 in. needed for 3/8 in. - UNDERSIZE",
+    "ps1": "if nominal = 3/8 in.: PS-1 6.7 concave rule - actual throat 0.221 in. < 0.265 in. required -> REJECT",
+    "notes": "Blade size is stamped on the drawn blade. Drawing scale is enlarged, not 1:1. Throat blade tip sits at 0.707 x blade size from the root (nominal throat)."
+  },
+  "ch05-fg-06.png": {
+    "shows": "convex fillet, equal legs 1/2 in.; leg blade 1/2 in.",
+    "reading": "blade seats on both plates and both toes touch the notch - FITS. Fillet size (smaller leg) = 1/2 in.",
+    "ps1": "n/a (size check against the blade; PS-1 6.6 needs the nominal size and length)",
+    "notes": "Blade size is stamped on the drawn blade. Drawing scale is enlarged, not 1:1."
+  },
+  "ch05-fg-07.png": {
+    "shows": "convex fillet, equal legs 7/16 in.; leg blade 1/2 in.",
+    "reading": "undersize: base leg 7/16 (gap 1/16 at that toe); upright leg 7/16 (gap 1/16 at that toe). Fillet size (smaller leg) = 7/16 in.",
+    "ps1": "if nominal = blade size: undersize by 1/16 in. - PS-1 6.6(a) allows this only over <=10% of the length and never within 2 in. of an end",
+    "notes": "Blade size is stamped on the drawn blade. Drawing scale is enlarged, not 1:1."
+  },
+  "ch05-fg-08.png": {
+    "shows": "convex fillet, equal legs 3/8 in.; panels A = 5/16 in. blade, B = 3/8 in. blade, C = 7/16 in. blade",
+    "reading": "blade that fits: B. A: gauge cannot seat: it rides up on the weld (gap between gauge and both plates) - weld larger than this blade | B: blade seats on both plates and both toes touch the notch - FITS | C: undersize: base leg 3/8 (gap 1/16 at that toe); upright leg 3/8 (gap 1/16 at that toe)",
+    "ps1": "n/a (size check against the blade; PS-1 6.6 needs the nominal size and length)",
+    "notes": "Blade size is stamped on the drawn blade. Drawing scale is enlarged, not 1:1."
+  },
+  "ch05-fg-09.png": {
+    "shows": "concave fillet, equal legs 5/16 in., actual throat 0.177 in.; panels A = 5/16 in. blade, B = 3/16 in. blade, C = 1/4 in. blade",
+    "reading": "blade that fits: C. A: gap at the tip: actual throat 0.177 in. < 0.221 in. needed for 5/16 in. - UNDERSIZE | B: tip hits the face before the feet seat (gap under both feet) - actual throat 0.177 in. exceeds this blade's 0.133 in. | C: feet seated and tip touches the face - FITS",
+    "ps1": "if nominal = 1/4 in.: actual throat = 0.177 in. = required -> ACCEPT (6.7)",
+    "notes": "Blade size is stamped on the drawn blade. Drawing scale is enlarged, not 1:1. Throat blade tip sits at 0.707 x blade size from the root (nominal throat)."
+  },
+  "ch05-fg-10.png": {
+    "shows": "convex fillet, legs 1/4 in. (base) x 3/16 in. (upright); leg blade 1/4 in.",
+    "reading": "undersize: upright leg 3/16 (gap 1/16 at that toe). Fillet size (smaller leg) = 3/16 in.",
+    "ps1": "n/a (size check against the blade; PS-1 6.6 needs the nominal size and length)",
+    "notes": "Blade size is stamped on the drawn blade. Drawing scale is enlarged, not 1:1."
+  },
+  "ch05-bc-01.png": {
+    "shows": "bridge cam gauge, sliding pointer, measuring undercut depth",
+    "reading": "undercut depth = 1/32 in. (1/32)",
+    "ps1": "ACCEPT - 6.4(a): up to 1/32 in. deep is acceptable at any length",
+    "notes": "Scale graduated in 1/32 in., numbered every 1/16 in.; zero = base-metal surface (feet). Pointer index = value. Section is drawn exaggerated, read the scale window."
+  },
+  "ch05-bc-02.png": {
+    "shows": "bridge cam gauge, sliding pointer, measuring groove weld reinforcement height",
+    "reading": "groove weld reinforcement height = 3/32 in. (3/32)",
+    "ps1": "ACCEPT - 6.8: reinforcement flush to 1/8 in. max",
+    "notes": "Scale graduated in 1/32 in., numbered every 1/16 in.; zero = base-metal surface (feet). Pointer index = value. Section is drawn exaggerated, read the scale window."
+  },
+  "ch05-bc-03.png": {
+    "shows": "bridge cam gauge, sliding pointer, measuring undercut depth",
+    "reading": "undercut depth = 1/16 in. (2/32)",
+    "ps1": "ACCEPT - 6.4(b): over 1/32 to 1/16 in. deep allowed only if accumulated length <= 1 in. in any 12 in.; stated length 3/4 in.",
+    "notes": "Scale graduated in 1/32 in., numbered every 1/16 in.; zero = base-metal surface (feet). Pointer index = value. Section is drawn exaggerated, read the scale window."
+  },
+  "ch05-bc-04.png": {
+    "shows": "bridge cam gauge, sliding pointer, measuring groove weld reinforcement height",
+    "reading": "groove weld reinforcement height = 5/32 in. (5/32)",
+    "ps1": "REJECT - 6.8: reinforcement flush to 1/8 in. max",
+    "notes": "Scale graduated in 1/32 in., numbered every 1/16 in.; zero = base-metal surface (feet). Pointer index = value. Section is drawn exaggerated, read the scale window."
+  },
+  "ch05-bc-05.png": {
+    "shows": "bridge cam gauge, sliding pointer, measuring undercut depth",
+    "reading": "undercut depth = 3/32 in. (3/32)",
+    "ps1": "REJECT - 6.4(c): undercut over 1/16 in. deep",
+    "notes": "Scale graduated in 1/32 in., numbered every 1/16 in.; zero = base-metal surface (feet). Pointer index = value. Section is drawn exaggerated, read the scale window."
+  },
+  "ch05-bc-06.png": {
+    "shows": "bridge cam gauge, sliding pointer, measuring groove weld reinforcement height",
+    "reading": "groove weld reinforcement height = 1/8 in. (4/32)",
+    "ps1": "ACCEPT - 6.8: reinforcement flush to 1/8 in. max (exactly at the limit)",
+    "notes": "Scale graduated in 1/32 in., numbered every 1/16 in.; zero = base-metal surface (feet). Pointer index = value. Section is drawn exaggerated, read the scale window."
+  },
+  "ch05-bc-07.png": {
+    "shows": "bridge cam gauge, sliding pointer, measuring undercut depth",
+    "reading": "undercut depth = 1/16 in. (2/32)",
+    "ps1": "REJECT - 6.4(b): over 1/32 to 1/16 in. deep allowed only if accumulated length <= 1 in. in any 12 in.; stated length 1-1/2 in.",
+    "notes": "Scale graduated in 1/32 in., numbered every 1/16 in.; zero = base-metal surface (feet). Pointer index = value. Section is drawn exaggerated, read the scale window."
+  },
+  "ch05-bc-08.png": {
+    "shows": "bridge cam gauge, sliding pointer, measuring groove weld reinforcement height",
+    "reading": "groove weld reinforcement height = 1/16 in. (2/32)",
+    "ps1": "ACCEPT - 6.8: reinforcement flush to 1/8 in. max",
+    "notes": "Scale graduated in 1/32 in., numbered every 1/16 in.; zero = base-metal surface (feet). Pointer index = value. Section is drawn exaggerated, read the scale window."
+  },
+  "ch05-bc-09.png": {
+    "shows": "bridge cam gauge, sliding pointer, measuring groove weld reinforcement height",
+    "reading": "groove weld reinforcement height = 3/16 in. (6/32)",
+    "ps1": "REJECT - 6.8: reinforcement flush to 1/8 in. max",
+    "notes": "Scale graduated in 1/32 in., numbered every 1/16 in.; zero = base-metal surface (feet). Pointer index = value. Section is drawn exaggerated, read the scale window."
+  },
+  "ch05-bc-10.png": {
+    "shows": "bridge cam gauge, sliding pointer, measuring groove weld reinforcement height",
+    "reading": "groove weld reinforcement height = 7/32 in. (7/32)",
+    "ps1": "REJECT - 6.8: reinforcement flush to 1/8 in. max",
+    "notes": "Scale graduated in 1/32 in., numbered every 1/16 in.; zero = base-metal surface (feet). Pointer index = value. Section is drawn exaggerated, read the scale window."
+  },
+  "ch05-hl-01.png": {
+    "shows": "Hi-Lo gauge in the bore, body on the high wall, finger on the low wall",
+    "reading": "internal misalignment (hi-lo) = 1/32 in. (1/32)",
+    "ps1": "ACCEPT - 4.5: inside offset max 1/16 in.",
+    "notes": "Scale in 1/32 in., numbered every 1/16 in.; zero = finger flush with the body face. Section drawn exaggerated; read the scale window."
+  },
+  "ch05-hl-02.png": {
+    "shows": "Hi-Lo gauge in the bore, body on the high wall, finger on the low wall",
+    "reading": "internal misalignment (hi-lo) = 3/32 in. (3/32)",
+    "ps1": "REJECT - 4.5: inside offset max 1/16 in.",
+    "notes": "Scale in 1/32 in., numbered every 1/16 in.; zero = finger flush with the body face. Section drawn exaggerated; read the scale window."
+  },
+  "ch05-hl-03.png": {
+    "shows": "Hi-Lo gauge tapered leaf pushed into the root opening (pipe section), leaf graduations enlarged at right",
+    "reading": "root opening = 5/32 in. (5/32)",
+    "ps1": "ACCEPT - 4.2: root opening 1/8 +/- 1/16 in. (range 1/16 to 3/16 in.)",
+    "notes": "Leaf graduated every 1/32 in. of width, numbered every 1/16 in. in the window; the black arrow in the section marks the root-face edge, the window arrow is the same level."
+  },
+  "ch05-hl-04.png": {
+    "shows": "Hi-Lo gauge in the bore, body on the high wall, finger on the low wall",
+    "reading": "internal misalignment (hi-lo) = 1/16 in. (2/32)",
+    "ps1": "ACCEPT - 4.5: inside offset max 1/16 in. (exactly at the limit)",
+    "notes": "Scale in 1/32 in., numbered every 1/16 in.; zero = finger flush with the body face. Section drawn exaggerated; read the scale window."
+  },
+  "ch05-hl-05.png": {
+    "shows": "Hi-Lo gauge in the bore, body on the high wall, finger on the low wall",
+    "reading": "internal misalignment (hi-lo) = 1/8 in. (4/32)",
+    "ps1": "REJECT - 4.5: inside offset max 1/16 in.",
+    "notes": "Scale in 1/32 in., numbered every 1/16 in.; zero = finger flush with the body face. Section drawn exaggerated; read the scale window."
+  },
+  "ch05-hl-06.png": {
+    "shows": "Hi-Lo gauge tapered leaf pushed into the root opening (pipe section), leaf graduations enlarged at right",
+    "reading": "root opening = 1/4 in. (8/32)",
+    "ps1": "REJECT - 4.2: root opening 1/8 +/- 1/16 in. (range 1/16 to 3/16 in.)",
+    "notes": "Leaf graduated every 1/32 in. of width, numbered every 1/16 in. in the window; the black arrow in the section marks the root-face edge, the window arrow is the same level."
+  },
+  "ch05-cal-01.png": {
+    "shows": "vernier caliper scale (in.), full scale on top and the dashed box enlarged below",
+    "reading": "0.388 in.",
+    "ps1": "n/a",
+    "notes": "0.001 in. vernier: main scale 0.025 in. divisions (numbers = tenths, bold = inches), 25 vernier divisions over 0.600 in. Coincident vernier line = 13 -> 0.388 = 0.375 + 0.013."
+  },
+  "ch05-cal-02.png": {
+    "shows": "vernier caliper scale (mm), full scale on top and the dashed box enlarged below",
+    "reading": "12.35 mm",
+    "ps1": "n/a",
+    "notes": "0.05 mm vernier: main scale 1 mm divisions, 20 vernier divisions over 19 mm, vernier numbered 0-10 (each number = 0.1 mm). Coincident vernier line = 7 -> 12.35 = 12 + 0.35."
+  },
+  "ch05-cal-03.png": {
+    "shows": "vernier caliper scale (in.), full scale on top and the dashed box enlarged below",
+    "reading": "1.254 in.",
+    "ps1": "n/a",
+    "notes": "0.001 in. vernier: main scale 0.025 in. divisions (numbers = tenths, bold = inches), 25 vernier divisions over 0.600 in. Coincident vernier line = 4 -> 1.254 = 1.250 + 0.004."
+  },
+  "ch05-cal-04.png": {
+    "shows": "vernier caliper scale (mm), full scale on top and the dashed box enlarged below",
+    "reading": "27.80 mm",
+    "ps1": "n/a",
+    "notes": "0.05 mm vernier: main scale 1 mm divisions, 20 vernier divisions over 19 mm, vernier numbered 0-10 (each number = 0.1 mm). Coincident vernier line = 16 -> 27.80 = 27 + 0.80."
+  },
+  "ch05-cal-05.png": {
+    "shows": "vernier caliper scale (in.), full scale on top and the dashed box enlarged below",
+    "reading": "2.071 in.",
+    "ps1": "n/a",
+    "notes": "0.001 in. vernier: main scale 0.025 in. divisions (numbers = tenths, bold = inches), 25 vernier divisions over 0.600 in. Coincident vernier line = 21 -> 2.071 = 2.050 + 0.021."
+  },
+  "ch05-cal-06.png": {
+    "shows": "vernier caliper scale (mm), full scale on top and the dashed box enlarged below",
+    "reading": "8.65 mm",
+    "ps1": "n/a",
+    "notes": "0.05 mm vernier: main scale 1 mm divisions, 20 vernier divisions over 19 mm, vernier numbered 0-10 (each number = 0.1 mm). Coincident vernier line = 13 -> 8.65 = 8 + 0.65."
+  },
+  "ch05-cal-07.png": {
+    "shows": "vernier caliper scale (in.), full scale on top and the dashed box enlarged below",
+    "reading": "0.519 in.",
+    "ps1": "n/a",
+    "notes": "0.001 in. vernier: main scale 0.025 in. divisions (numbers = tenths, bold = inches), 25 vernier divisions over 0.600 in. Coincident vernier line = 19 -> 0.519 = 0.500 + 0.019."
+  },
+  "ch05-cal-08.png": {
+    "shows": "vernier caliper scale (mm), full scale on top and the dashed box enlarged below",
+    "reading": "41.15 mm",
+    "ps1": "n/a",
+    "notes": "0.05 mm vernier: main scale 1 mm divisions, 20 vernier divisions over 19 mm, vernier numbered 0-10 (each number = 0.1 mm). Coincident vernier line = 3 -> 41.15 = 41 + 0.15."
+  },
+  "ch05-rule-01.png": {
+    "shows": "6 in. steel rule (1/16 in. graduations, enlarged) laid against a fillet weld face width (toe to toe)",
+    "reading": "fillet weld face width (toe to toe) = 3/8 in.",
+    "ps1": "6.7: face width W = 3/8 in. -> maximum convexity 1/16 in.",
+    "notes": "left end of the feature is at the end (zero) of the rule"
+  },
+  "ch05-rule-02.png": {
+    "shows": "6 in. steel rule (1/16 in. graduations, enlarged) laid against a fillet weld face width (toe to toe)",
+    "reading": "fillet weld face width (toe to toe) = 13/16 in.",
+    "ps1": "6.7: face width W = 13/16 in. -> maximum convexity 3/16 in.",
+    "notes": "left end of the feature sits on the 1 in. mark: subtract (1-13/16 - 1)"
+  },
+  "ch05-rule-03.png": {
+    "shows": "6 in. steel rule (1/16 in. graduations, enlarged) laid against a length of a crack in the weld face",
+    "reading": "length of a crack in the weld face = 1-3/16 in.",
+    "ps1": "REJECT - 6.1: no crack of any size (length does not matter)",
+    "notes": "left end of the feature is at the end (zero) of the rule"
+  },
+  "ch05-rule-04.png": {
+    "shows": "6 in. steel rule (1/16 in. graduations, enlarged) laid against a length of undercut along the toe",
+    "reading": "length of undercut along the toe = 1-1/8 in.",
+    "ps1": "if depth over 1/32 to 1/16 in. and this is all the undercut in 12 in.: 1-1/8 in. > 1 in. -> REJECT (6.4(b)); if depth <= 1/32 in. -> ACCEPT (6.4(a))",
+    "notes": "left end of the feature sits on the 1 in. mark: subtract (2-1/8 - 1)"
+  },
+  "ch05-rule-05.png": {
+    "shows": "6 in. steel rule (1/16 in. graduations, enlarged) laid against a length of an intermittent fillet weld segment",
+    "reading": "length of an intermittent fillet weld segment = 1-7/16 in.",
+    "ps1": "REJECT - 6.13 if the specified segment is 1-1/2 in. (question must state the spec)",
+    "notes": "left end of the feature is at the end (zero) of the rule"
+  },
+  "ch05-rule-06.png": {
+    "shows": "6 in. steel rule (1/16 in. graduations, enlarged) laid against a fillet weld face width (toe to toe)",
+    "reading": "fillet weld face width (toe to toe) = 5/8 in.",
+    "ps1": "6.7: face width W = 5/8 in. -> maximum convexity 1/8 in.",
+    "notes": "left end of the feature sits on the 2 in. mark: subtract (2-5/8 - 2)"
+  }
+}

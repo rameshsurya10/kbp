@@ -1,0 +1,58 @@
+{
+  "ch08-rt-sound.png": {
+    "answer": "Acceptable weld (reference)",
+    "view": "radiograph"
+  },
+  "ch08-rt-porosity.png": {
+    "answer": "Porosity",
+    "view": "radiograph"
+  },
+  "ch08-rt-cluster-porosity.png": {
+    "answer": "Cluster porosity",
+    "view": "radiograph"
+  },
+  "ch08-rt-slag.png": {
+    "answer": "Slag inclusions",
+    "view": "radiograph"
+  },
+  "ch08-rt-wagon-tracks.png": {
+    "answer": "Elongated slag lines (wagon tracks)",
+    "view": "radiograph"
+  },
+  "ch08-rt-incomplete-joint-penetration.png": {
+    "answer": "Incomplete joint penetration",
+    "view": "radiograph"
+  },
+  "ch08-rt-incomplete-fusion.png": {
+    "answer": "Incomplete fusion",
+    "view": "radiograph"
+  },
+  "ch08-rt-longitudinal-crack.png": {
+    "answer": "Longitudinal crack",
+    "view": "radiograph"
+  },
+  "ch08-rt-transverse-crack.png": {
+    "answer": "Transverse crack",
+    "view": "radiograph"
+  },
+  "ch08-rt-tungsten-inclusion.png": {
+    "answer": "Tungsten inclusion",
+    "view": "radiograph"
+  },
+  "ch08-rt-burn-through.png": {
+    "answer": "Burn-through",
+    "view": "radiograph"
+  },
+  "ch08-rt-root-concavity.png": {
+    "answer": "Root concavity",
+    "view": "radiograph"
+  },
+  "ch08-rt-excessive-penetration.png": {
+    "answer": "Excessive penetration",
+    "view": "radiograph"
+  },
+  "ch08-rt-undercut.png": {
+    "answer": "External undercut",
+    "view": "radiograph"
+  }
+}

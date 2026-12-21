@@ -1,0 +1,371 @@
+- id: pantry-vegetable-fried-rice
+  name: Pantry Vegetable Fried Rice
+  chapter: grains
+  serves: 4
+  prep_min: 5
+  cook_min: 30
+  water_cups: 3
+  main_staple: rice
+  tags: []
+  intro: Canned mixed vegetables and a splash of soy sauce turn a pot of plain rice into a full supper. Dried egg gives it the classic scrambled bits without a trip to the store.
+  ingredients:
+    - {qty: "1 1/2", unit: cup, item: long-grain white rice, food: white_rice_dry, grams: 278}
+    - {qty: 3, unit: cup, item: water, food: water, grams: 711}
+    - {qty: 1, unit: can, item: "mixed vegetables (15 oz), drained", food: mixed_veg_canned, grams: 250}
+    - {qty: 1, unit: can, item: "peas (15 oz), drained", food: peas_canned, grams: 250}
+    - {qty: 3, unit: tbsp, item: vegetable oil, food: vegetable_oil, grams: 41}
+    - {qty: 1/4, unit: cup, item: dried whole egg powder, food: dried_egg, grams: 21}
+    - {qty: 3, unit: tbsp, item: soy sauce, food: soy_sauce, grams: 48}
+    - {qty: 1, unit: tbsp, item: dried onion flakes, food: onion_flakes, grams: 5}
+    - {qty: 1/2, unit: tsp, item: garlic powder, food: spices, grams: 1.5}
+    - {qty: 2, unit: count, item: "green onions, sliced", food: green_onion, grams: 30, fresh: true}
+  steps:
+    - Set aside 1/4 cup of the water. Bring the rest to a boil, stir in the rice, cover and simmer on low for 18 minutes.
+    - Spread the cooked rice on a plate to steam off while you heat the oil in a large skillet over medium-high heat.
+    - Whisk the egg powder into the reserved 1/4 cup water and scramble it in the skillet. Push it to one side.
+    - Add the vegetables, peas, onion flakes and garlic powder. Fry for 3 minutes.
+    - Add the rice and press it flat. Let it sit 1 minute to crisp, then stir and repeat twice.
+    - Sprinkle with soy sauce, toss well and top with green onions if you have them.
+  tip: Cold leftover rice from the refrigerator fries up even better. Use 4 cups of it and skip the rice water, keeping the 1/4 cup for the egg.
+
+- id: ham-pineapple-fried-rice
+  name: Ham and Pineapple Fried Rice
+  chapter: grains
+  serves: 4
+  prep_min: 5
+  cook_min: 30
+  water_cups: 3
+  main_staple: canned-ham
+  tags: []
+  intro: Sweet pineapple and salty canned ham make this fried rice feel like a treat. Everything comes straight from the shelf.
+  ingredients:
+    - {qty: "1 1/2", unit: cup, item: long-grain white rice, food: white_rice_dry, grams: 278}
+    - {qty: 3, unit: cup, item: water, food: water, grams: 711}
+    - {qty: 1, unit: can, item: "ham (12 oz), diced", food: ham_canned, grams: 340}
+    - {qty: 1, unit: can, item: "pineapple tidbits in juice (8 oz)", food: pineapple_canned, grams: 227}
+    - {qty: 1, unit: can, item: "peas (15 oz), drained", food: peas_canned, grams: 250}
+    - {qty: 2, unit: tbsp, item: vegetable oil, food: vegetable_oil, grams: 27}
+    - {qty: 3, unit: tbsp, item: soy sauce, food: soy_sauce, grams: 48}
+    - {qty: 1, unit: tbsp, item: brown sugar, food: brown_sugar, grams: 14}
+    - {qty: 1/2, unit: tsp, item: ground ginger, food: spices, grams: 1}
+    - {qty: 2, unit: count, item: "green onions, sliced", food: green_onion, grams: 30, fresh: true}
+  steps:
+    - Bring the water to a boil, stir in the rice, cover and simmer on low for 18 minutes. Spread it on a plate to steam off.
+    - Drain the pineapple, saving 2 tablespoons of the juice. Stir the juice with the soy sauce, brown sugar and ginger.
+    - Heat the oil in a large skillet over medium-high heat. Brown the ham for 4 minutes.
+    - Add the pineapple and peas and cook 2 minutes more.
+    - Add the rice and press it flat. Let it crisp for 1 minute, then stir and repeat twice.
+    - Pour the sauce over, toss well and top with green onions if you have them.
+
+- id: chicken-and-rice-skillet
+  name: Chicken and Rice Skillet
+  chapter: grains
+  serves: 4
+  prep_min: 5
+  cook_min: 25
+  water_cups: 0.25
+  main_staple: canned-chicken
+  tags: [one-pot, low-water, 30-min]
+  intro: The rice cooks right in canned broth, so this one-pan supper needs almost no water. It is mild, filling and good for picky eaters.
+  ingredients:
+    - {qty: 1, unit: cup, item: long-grain white rice, food: white_rice_dry, grams: 185}
+    - {qty: 1, unit: can, item: "chicken broth (14.5 oz)", food: chicken_broth, grams: 411}
+    - {qty: 1/4, unit: cup, item: water, food: water, grams: 59}
+    - {qty: 1, unit: can, item: "chicken (12.5 oz), with its broth", food: chicken_canned, grams: 350}
+    - {qty: 1, unit: can, item: "mixed vegetables (15 oz), drained", food: mixed_veg_canned, grams: 250}
+    - {qty: 1, unit: tbsp, item: vegetable oil, food: vegetable_oil, grams: 14}
+    - {qty: 1, unit: tbsp, item: dried onion flakes, food: onion_flakes, grams: 5}
+    - {qty: 1, unit: tsp, item: dried thyme, food: spices, grams: 1}
+    - {qty: 1/4, unit: cup, item: grated parmesan, food: parmesan_shelf, grams: 25}
+    - {qty: 1, unit: tbsp, item: butter, food: butter, grams: 14, fresh: true}
+  steps:
+    - Heat the oil in a deep skillet with a lid over medium heat. Stir in the rice and toast for 2 minutes.
+    - Add the broth, water, onion flakes and thyme. Bring to a boil.
+    - Cover, turn the heat to low and simmer for 15 minutes.
+    - Scatter the chicken and vegetables over the rice. Cover and cook 5 minutes more, until the liquid is absorbed.
+    - Stir in the parmesan and the butter if using. Season with salt and pepper.
+
+- id: cheesy-chicken-rice-bake
+  name: Cheesy Chicken Rice Bake
+  chapter: grains
+  serves: 6
+  prep_min: 10
+  cook_min: 65
+  water_cups: 2
+  main_staple: canned-chicken
+  tags: [oven]
+  intro: Raw rice bakes right in the creamy sauce, so there is only one dish to wash. It is the kind of casserole that feeds a crowd on a cold night.
+  ingredients:
+    - {qty: 1, unit: cup, item: long-grain white rice, food: white_rice_dry, grams: 185}
+    - {qty: 2, unit: cup, item: water, food: water, grams: 474}
+    - {qty: 1, unit: can, item: "condensed cream of chicken soup (10.5 oz)", food: cream_chicken_soup, grams: 298}
+    - {qty: 1, unit: can, item: "chicken (12.5 oz), with its broth", food: chicken_canned, grams: 350}
+    - {qty: 1, unit: can, item: "mixed vegetables (15 oz), drained", food: mixed_veg_canned, grams: 250}
+    - {qty: 1/2, unit: cup, item: grated parmesan, food: parmesan_shelf, grams: 50}
+    - {qty: 1, unit: tbsp, item: dried onion flakes, food: onion_flakes, grams: 5}
+    - {qty: 1/2, unit: tsp, item: garlic powder, food: spices, grams: 1.5}
+    - {qty: 1/2, unit: tsp, item: salt, food: salt, grams: 3}
+    - {qty: 1, unit: cup, item: shredded cheddar, food: cheddar, grams: 113, fresh: true}
+  steps:
+    - Heat the oven to 375°F. Grease a 9x13-inch baking dish.
+    - Whisk the soup, water, onion flakes, garlic powder and salt in the dish until smooth.
+    - Stir in the rice, chicken, vegetables and half the parmesan. Spread it level.
+    - Cover tightly with foil and bake for 55 minutes.
+    - Uncover, sprinkle with the rest of the parmesan and the cheddar if you have it. Bake 10 minutes more.
+    - Let it rest 5 minutes before serving so the rice can finish soaking up the sauce.
+
+- id: corned-beef-tomato-rice
+  name: Corned Beef and Tomato Rice
+  chapter: grains
+  serves: 4
+  prep_min: 5
+  cook_min: 30
+  water_cups: 0
+  main_staple: canned-beef
+  tags: [one-pot, low-water]
+  intro: Canned tomatoes and broth do all the work here, so you need no water at all. Green chiles and cumin give it a warm, Spanish-rice flavor.
+  ingredients:
+    - {qty: "1 1/2", unit: cup, item: long-grain white rice, food: white_rice_dry, grams: 278}
+    - {qty: 1, unit: can, item: "diced tomatoes (14.5 oz), with juice", food: tomatoes_canned, grams: 411}
+    - {qty: 1, unit: can, item: "beef broth (14.5 oz)", food: beef_broth, grams: 411}
+    - {qty: 1, unit: can, item: "corned beef (12 oz), broken up", food: corned_beef_canned, grams: 340}
+    - {qty: 1, unit: can, item: "diced green chiles (4 oz)", food: green_chiles_canned, grams: 113}
+    - {qty: 1, unit: tbsp, item: vegetable oil, food: vegetable_oil, grams: 14}
+    - {qty: 1, unit: tbsp, item: dried onion flakes, food: onion_flakes, grams: 5}
+    - {qty: 1, unit: tsp, item: ground cumin, food: spices, grams: 2}
+    - {qty: 1, unit: tsp, item: chili powder, food: spices, grams: 2.5}
+    - {qty: 2, unit: tbsp, item: "cilantro, chopped", food: cilantro, grams: 2, fresh: true}
+  steps:
+    - Heat the oil in a deep skillet with a lid over medium heat. Stir in the rice and toast for 3 minutes.
+    - Add the tomatoes with their juice, broth, chiles, onion flakes, cumin and chili powder. Bring to a boil.
+    - Cover, turn the heat to low and simmer for 18 minutes.
+    - Scatter the corned beef over the top. Cover and cook 5 minutes more.
+    - Fluff everything together with a fork and top with cilantro if you have it.
+
+- id: almond-raisin-rice-pilaf
+  name: Almond Raisin Rice Pilaf
+  chapter: grains
+  serves: 4
+  prep_min: 5
+  cook_min: 25
+  water_cups: 1.25
+  main_staple: rice
+  tags: [one-pot, 30-min]
+  intro: Toasted almonds and plump raisins make plain rice feel like company food. A pinch of cinnamon gives it a gentle warmth.
+  ingredients:
+    - {qty: "1 1/2", unit: cup, item: long-grain white rice, food: white_rice_dry, grams: 278}
+    - {qty: 1, unit: can, item: "chicken broth (14.5 oz)", food: chicken_broth, grams: 411}
+    - {qty: "1 1/4", unit: cup, item: water, food: water, grams: 296}
+    - {qty: 1/2, unit: cup, item: sliced almonds, food: almonds, grams: 46}
+    - {qty: 1/2, unit: cup, item: raisins, food: raisins, grams: 73}
+    - {qty: 2, unit: tbsp, item: olive oil, food: olive_oil, grams: 27}
+    - {qty: 1, unit: tbsp, item: dried onion flakes, food: onion_flakes, grams: 5}
+    - {qty: 1/2, unit: tsp, item: ground cinnamon, food: spices, grams: 1.3}
+    - {qty: 1/2, unit: tsp, item: ground cumin, food: spices, grams: 1}
+    - {qty: 1/2, unit: tsp, item: salt, food: salt, grams: 3}
+  steps:
+    - Toast the almonds in a dry saucepan over medium heat for 3 minutes, stirring. Tip them onto a plate.
+    - Add the oil and rice to the pan and stir for 2 minutes, until the rice smells nutty.
+    - Add the broth, water, onion flakes, cinnamon, cumin and salt. Bring to a boil.
+    - Cover, turn the heat to low and simmer for 18 minutes.
+    - Stir in the raisins, cover and let stand off the heat for 5 minutes.
+    - Fluff with a fork and scatter the almonds on top.
+
+- id: mushroom-barley-pilaf
+  name: Mushroom Barley Pilaf
+  chapter: grains
+  serves: 4
+  prep_min: 5
+  cook_min: 45
+  water_cups: 0
+  main_staple: mixed
+  tags: [one-pot, low-water, make-ahead]
+  intro: Pearled barley turns tender and chewy in beef broth, with canned mushrooms adding a deep, savory taste. It reheats well for lunches.
+  ingredients:
+    - {qty: 1, unit: cup, item: pearled barley, food: barley_pearled, grams: 200}
+    - {qty: 2, unit: can, item: "beef broth (14.5 oz each)", food: beef_broth, grams: 822}
+    - {qty: 2, unit: can, item: "sliced mushrooms (4 oz each), drained", food: mushrooms_canned, grams: 136}
+    - {qty: 2, unit: tbsp, item: olive oil, food: olive_oil, grams: 27}
+    - {qty: 1, unit: tbsp, item: dried onion flakes, food: onion_flakes, grams: 5}
+    - {qty: 1, unit: tsp, item: dried thyme, food: spices, grams: 1}
+    - {qty: 1/2, unit: tsp, item: garlic powder, food: spices, grams: 1.5}
+    - {qty: 1/2, unit: cup, item: grated parmesan, food: parmesan_shelf, grams: 50}
+    - {qty: 1, unit: tbsp, item: butter, food: butter, grams: 14, fresh: true}
+  steps:
+    - Heat the oil in a saucepan over medium heat. Brown the mushrooms for 4 minutes.
+    - Stir in the barley and toast for 2 minutes.
+    - Add the broth, onion flakes, thyme and garlic powder. Bring to a boil.
+    - Cover, turn the heat to low and simmer for 35 to 40 minutes, until the barley is tender and the broth is absorbed.
+    - Stir in the parmesan and the butter if using. Season with pepper.
+  tip: Cool leftovers quickly and refrigerate them within 2 hours. A splash of water loosens the pilaf when you reheat it.
+
+- id: southwest-quinoa-bowls
+  name: Southwest Quinoa Bowls
+  chapter: grains
+  serves: 4
+  prep_min: 10
+  cook_min: 20
+  water_cups: 2
+  main_staple: mixed
+  tags: [30-min, make-ahead]
+  intro: Quinoa cooks in about 15 minutes and carries plenty of protein on its own. Corn, black beans and salsa turn it into a bright, filling bowl.
+  ingredients:
+    - {qty: 1, unit: cup, item: "quinoa, rinsed", food: quinoa_dry, grams: 170}
+    - {qty: 2, unit: cup, item: water, food: water, grams: 474}
+    - {qty: 1, unit: can, item: "corn (15 oz), drained", food: corn_canned, grams: 250}
+    - {qty: 1, unit: can, item: "black beans (15 oz), drained and rinsed", food: black_beans_canned, grams: 240}
+    - {qty: 1/2, unit: cup, item: salsa, food: salsa, grams: 130}
+    - {qty: 1, unit: can, item: "diced green chiles (4 oz)", food: green_chiles_canned, grams: 113}
+    - {qty: 2, unit: tbsp, item: olive oil, food: olive_oil, grams: 27}
+    - {qty: 2, unit: tbsp, item: bottled lemon juice, food: lemon_juice_bottled, grams: 30}
+    - {qty: 1, unit: tsp, item: ground cumin, food: spices, grams: 2}
+    - {qty: 1/2, unit: tsp, item: salt, food: salt, grams: 3}
+    - {qty: 2, unit: tbsp, item: "cilantro, chopped", food: cilantro, grams: 2, fresh: true}
+  steps:
+    - Bring the water and salt to a boil. Stir in the quinoa, cover and simmer on low for 15 minutes.
+    - Take the pan off the heat and let it stand, covered, for 5 minutes. Fluff with a fork.
+    - While the quinoa cooks, whisk the oil, lemon juice and cumin in a large bowl.
+    - Add the corn, beans, chiles and quinoa to the bowl and toss.
+    - Spoon into bowls and top each with salsa and cilantro if you have it.
+  tip: Serve it warm, or refrigerate it and eat it cold the next day.
+
+- id: lemon-bulgur-tuna-salad
+  name: Lemon Bulgur and Tuna Salad
+  chapter: grains
+  serves: 4
+  prep_min: 10
+  cook_min: 5
+  water_cups: 1.5
+  main_staple: mixed
+  tags: [30-min, make-ahead]
+  intro: Bulgur only needs to soak in hot water, which saves fuel on a hot day. Tuna, lemon and olive oil make it a light but filling lunch.
+  ingredients:
+    - {qty: 1, unit: cup, item: bulgur, food: bulgur_dry, grams: 140}
+    - {qty: "1 1/2", unit: cup, item: boiling water, food: water, grams: 356}
+    - {qty: 2, unit: can, item: "tuna in water (5 oz each), drained", food: tuna_canned_water, grams: 230}
+    - {qty: 1, unit: can, item: "chickpeas (15 oz), drained and rinsed", food: chickpeas_canned, grams: 240}
+    - {qty: 1/4, unit: cup, item: bottled lemon juice, food: lemon_juice_bottled, grams: 61}
+    - {qty: 3, unit: tbsp, item: olive oil, food: olive_oil, grams: 41}
+    - {qty: 1, unit: tsp, item: dried oregano, food: spices, grams: 1}
+    - {qty: 1/2, unit: tsp, item: garlic powder, food: spices, grams: 1.5}
+    - {qty: 1/2, unit: tsp, item: salt, food: salt, grams: 3}
+    - {qty: 2, unit: count, item: "green onions, sliced", food: green_onion, grams: 30, fresh: true}
+  steps:
+    - Put the bulgur and salt in a large bowl. Pour the boiling water over it, cover and let stand for 20 minutes.
+    - Whisk the lemon juice, oil, oregano and garlic powder in a small bowl.
+    - Fluff the bulgur with a fork. If any water remains, drain it off.
+    - Add the tuna, chickpeas and dressing. Toss gently so the tuna stays in chunks.
+    - Top with green onions if you have them. Serve right away or refrigerate.
+
+- id: couscous-with-chicken-and-peas
+  name: Couscous with Chicken and Peas
+  chapter: grains
+  serves: 4
+  prep_min: 5
+  cook_min: 10
+  water_cups: 0
+  main_staple: canned-chicken
+  tags: [one-pot, low-water, 30-min]
+  intro: Couscous is ready in 5 minutes once the broth boils, so this is a supper for nights when you are short on time or fuel. Canned broth stands in for water entirely.
+  ingredients:
+    - {qty: 1, unit: cup, item: couscous, food: couscous_dry, grams: 175}
+    - {qty: 1, unit: can, item: "chicken broth (14.5 oz)", food: chicken_broth, grams: 411}
+    - {qty: 1, unit: can, item: "chicken (12.5 oz), drained", food: chicken_canned, grams: 300}
+    - {qty: 1, unit: can, item: "peas (15 oz), drained", food: peas_canned, grams: 250}
+    - {qty: 2, unit: tbsp, item: olive oil, food: olive_oil, grams: 27}
+    - {qty: 1/4, unit: cup, item: grated parmesan, food: parmesan_shelf, grams: 25}
+    - {qty: 1, unit: tbsp, item: bottled lemon juice, food: lemon_juice_bottled, grams: 15}
+    - {qty: 1/2, unit: tsp, item: garlic powder, food: spices, grams: 1.5}
+    - {qty: 1/2, unit: tsp, item: dried parsley, food: spices, grams: 0.3}
+  steps:
+    - Bring the broth, oil and garlic powder to a boil in a saucepan.
+    - Stir in the chicken and peas and let them heat through for 2 minutes.
+    - Stir in the couscous, cover and take the pan off the heat. Let stand for 5 minutes.
+    - Fluff with a fork, then stir in the parmesan, lemon juice and parsley.
+
+- id: cheesy-grits-with-ham
+  name: Cheesy Grits with Ham
+  chapter: grains
+  serves: 4
+  prep_min: 5
+  cook_min: 25
+  water_cups: 3
+  main_staple: canned-ham
+  tags: [one-pot, 30-min]
+  intro: Evaporated milk and parmesan make these grits rich and creamy without any fresh dairy. Browned canned ham on top turns them into supper.
+  ingredients:
+    - {qty: 1, unit: cup, item: regular grits (not instant), food: grits_dry, grams: 155}
+    - {qty: 3, unit: cup, item: water, food: water, grams: 711}
+    - {qty: 1, unit: can, item: "evaporated milk (12 oz)", food: evaporated_milk, grams: 384}
+    - {qty: 1, unit: can, item: "ham (12 oz), diced", food: ham_canned, grams: 340}
+    - {qty: 1/2, unit: cup, item: grated parmesan, food: parmesan_shelf, grams: 50}
+    - {qty: 1, unit: tbsp, item: vegetable oil, food: vegetable_oil, grams: 14}
+    - {qty: 1/2, unit: tsp, item: salt, food: salt, grams: 3}
+    - {qty: 1/2, unit: tsp, item: black pepper, food: spices, grams: 1}
+    - {qty: 1, unit: tsp, item: hot sauce, food: hot_sauce, grams: 5}
+    - {qty: 2, unit: tbsp, item: butter, food: butter, grams: 28, fresh: true}
+  steps:
+    - Bring the water, evaporated milk and salt to a simmer in a heavy saucepan. Watch it so it does not boil over.
+    - Whisk in the grits slowly. Turn the heat to low and cook for 15 to 20 minutes, stirring often, until thick.
+    - Meanwhile, heat the oil in a skillet over medium-high heat and brown the ham for 5 minutes.
+    - Stir the parmesan, pepper and butter if using into the grits.
+    - Spoon the grits into bowls, top with the ham and add a dash of hot sauce.
+
+- id: baked-polenta-with-tomato-sauce
+  name: Baked Polenta with Tomato Sauce
+  chapter: grains
+  serves: 4
+  prep_min: 10
+  cook_min: 45
+  water_cups: 4.5
+  main_staple: cornmeal
+  tags: [oven, make-ahead]
+  intro: Plain cornmeal cooked into soft polenta firms up in the pan, then bakes under tomato sauce and parmesan. It tastes like a cross between lasagna and cornbread.
+  ingredients:
+    - {qty: "1 1/2", unit: cup, item: yellow cornmeal, food: cornmeal, grams: 183}
+    - {qty: "4 1/2", unit: cup, item: water, food: water, grams: 1067}
+    - {qty: 1, unit: tsp, item: salt, food: salt, grams: 6}
+    - {qty: 3/4, unit: cup, item: grated parmesan, food: parmesan_shelf, grams: 75}
+    - {qty: 2, unit: tbsp, item: olive oil, food: olive_oil, grams: 27}
+    - {qty: 1, unit: can, item: "tomato sauce (15 oz)", food: tomato_sauce, grams: 425}
+    - {qty: 1, unit: can, item: "sliced mushrooms (4 oz), drained", food: mushrooms_canned, grams: 68}
+    - {qty: 1, unit: tsp, item: dried Italian seasoning, food: spices, grams: 1}
+    - {qty: 1/2, unit: tsp, item: garlic powder, food: spices, grams: 1.5}
+    - {qty: 1, unit: cup, item: shredded cheddar, food: cheddar, grams: 113, fresh: true}
+  steps:
+    - Bring the water and salt to a boil. Whisk in the cornmeal in a slow stream so it does not lump.
+    - Turn the heat to low and cook for 15 minutes, stirring often, until very thick. Stir in half the parmesan and 1 tablespoon oil.
+    - Spread the polenta in an oiled 8x8-inch baking dish and let it set for 10 minutes. Heat the oven to 375°F.
+    - Stir the tomato sauce with the mushrooms, Italian seasoning and garlic powder. Spread it over the polenta.
+    - Top with the rest of the parmesan, the cheddar if you have it and the last of the oil.
+    - Bake for 20 minutes, until bubbling. Let stand 5 minutes before cutting into squares.
+
+- id: brown-rice-ham-jambalaya
+  name: Brown Rice and Ham Jambalaya
+  chapter: grains
+  serves: 4
+  prep_min: 5
+  cook_min: 55
+  water_cups: 0
+  main_staple: canned-ham
+  tags: [one-pot, low-water]
+  intro: Brown rice simmers slowly in canned tomatoes and broth, picking up the smoky, spicy flavors of a Louisiana-style pot. Brown rice keeps a shorter time on the shelf than white, so this is a good way to rotate it.
+  ingredients:
+    - {qty: "1 1/4", unit: cup, item: long-grain brown rice, food: brown_rice_dry, grams: 238}
+    - {qty: 1, unit: can, item: "diced tomatoes (14.5 oz), with juice", food: tomatoes_canned, grams: 411}
+    - {qty: 1, unit: can, item: "chicken broth (14.5 oz)", food: chicken_broth, grams: 411}
+    - {qty: 1, unit: can, item: "ham (12 oz), diced", food: ham_canned, grams: 340}
+    - {qty: 1, unit: can, item: "diced green chiles (4 oz)", food: green_chiles_canned, grams: 113}
+    - {qty: 1, unit: tbsp, item: vegetable oil, food: vegetable_oil, grams: 14}
+    - {qty: 1, unit: tbsp, item: dried onion flakes, food: onion_flakes, grams: 5}
+    - {qty: 2, unit: tsp, item: Cajun seasoning or paprika, food: spices, grams: 5}
+    - {qty: 1, unit: tsp, item: dried thyme, food: spices, grams: 1}
+    - {qty: 1, unit: tsp, item: hot sauce, food: hot_sauce, grams: 5}
+    - {qty: 1, unit: count, item: "onion, chopped", food: onion, grams: 110, fresh: true}
+  steps:
+    - Heat the oil in a heavy pot over medium heat. Brown the ham, and the fresh onion if using, for 5 minutes.
+    - Stir in the rice, Cajun seasoning, thyme and onion flakes. Toast for 2 minutes.
+    - Add the tomatoes with their juice, broth and chiles. Bring to a boil.
+    - Cover, turn the heat to low and simmer for 45 minutes, until the rice is tender.
+    - Let stand off the heat, covered, for 5 minutes. Stir in the hot sauce and serve.
+  tip: Keep the lid on while it simmers so the liquid stays in the pot. Refrigerate leftovers within 2 hours.

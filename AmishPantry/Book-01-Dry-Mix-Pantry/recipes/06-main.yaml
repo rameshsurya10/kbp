@@ -1,0 +1,758 @@
+- id: chicken-dumpling-mix
+  kind: mix
+  name: Fluffy Chicken & Dumplings Mix
+  chapter: main
+  type: dumpling
+  yield: about 6½ cups of mix (3 batches of dumplings)
+  main_staple: flour
+  shelf: standard
+  container: glass jar or airtight canister
+  label: "DUMPLING MIX · 2 c mix + ⅔ c water + 2 tbsp melted butter · drop on simmering stew, cover 15 min"
+  ingredients:
+    - {item: all-purpose flour, qty: 6, unit: cup, grams: 720}
+    - {item: instant non-fat dry milk, qty: "1/2", unit: cup, grams: 34}
+    - {item: baking powder, qty: 3, unit: tbsp, grams: 36}
+    - {item: table salt, qty: "1 1/2", unit: tsp, grams: 9}
+    - {item: dried parsley, qty: 2, unit: tbsp, grams: 6}
+  steps:
+    - Whisk everything together in a large bowl for a full minute.
+    - Spoon into a clean, dry jar and seal.
+  to_make:
+    add:
+      - {item: water, qty: "2/3", unit: cup}
+      - {item: melted butter, qty: 2, unit: tbsp}
+      - {item: chicken stew or broth with cooked chicken, qty: 6, unit: cup}
+    steps:
+      - Bring the chicken stew to a steady simmer in a wide pot.
+      - Stir 2 cups of mix with the water and butter just until moistened.
+      - Drop by spoonfuls onto the simmering stew.
+      - Cover and cook 15 minutes without lifting the lid, until the dumplings are cooked through.
+    time: 30 minutes
+    serves: 4–6 servings (about 10 dumplings)
+
+- id: pot-pie-biscuit-topping-mix
+  kind: mix
+  name: Skillet Pot Pie Biscuit Topping Mix
+  chapter: main
+  type: biscuit
+  yield: about 6½ cups of mix (3 skillet toppings)
+  main_staple: flour
+  shelf: standard
+  container: glass jar or airtight canister
+  label: "POT PIE TOPPING · 2 c mix + 4 tbsp cold butter + ⅔ c water · drop on hot filling, 425°F 18–20 min"
+  ingredients:
+    - {item: all-purpose flour, qty: 6, unit: cup, grams: 720}
+    - {item: instant non-fat dry milk, qty: "1/2", unit: cup, grams: 34}
+    - {item: baking powder, qty: "2 1/2", unit: tbsp, grams: 30}
+    - {item: granulated sugar, qty: 1, unit: tbsp, grams: 12}
+    - {item: table salt, qty: 2, unit: tsp, grams: 12}
+    - {item: dried thyme, qty: 2, unit: tsp, grams: 2}
+    - {item: ground black pepper, qty: 1, unit: tsp, grams: 2}
+  steps:
+    - Whisk everything together in a large bowl until the herbs are evenly spread.
+    - Spoon into a clean, dry jar and seal.
+  to_make:
+    add:
+      - {item: cold butter, qty: 4, unit: tbsp}
+      - {item: cold water, qty: "2/3", unit: cup}
+      - {item: hot chicken and vegetable pot pie filling, qty: 4, unit: cup}
+    steps:
+      - Heat the oven to 425°F. Pour the hot filling into a 10-inch oven-safe skillet.
+      - Cut the butter into 2 cups of mix, then stir in the water to make a soft dough.
+      - Drop the dough in spoonfuls over the filling.
+      - Bake 18–20 minutes, until the biscuits are golden and the filling bubbles.
+    time: 35 minutes
+    serves: 4–6 servings
+
+- id: pot-pie-gravy-base
+  kind: mix
+  name: Creamy Pot Pie Gravy Base
+  chapter: main
+  type: sauce-mix
+  yield: about 3½ cups of mix (4 batches)
+  main_staple: flour
+  shelf: standard
+  container: glass jar
+  label: "POT PIE GRAVY · ¾ c mix + 2 c cold water · whisk, simmer 3–4 min until thick"
+  ingredients:
+    - {item: all-purpose flour, qty: "1 1/2", unit: cup, grams: 180}
+    - {item: instant non-fat dry milk, qty: "1 1/2", unit: cup, grams: 102}
+    - {item: chicken bouillon granules, qty: "1/4", unit: cup, grams: 48}
+    - {item: dried minced onion, qty: 2, unit: tbsp, grams: 15}
+    - {item: dried parsley, qty: 2, unit: tbsp, grams: 6}
+    - {item: dried thyme, qty: 2, unit: tsp, grams: 2}
+    - {item: ground black pepper, qty: 1, unit: tsp, grams: 2}
+  steps:
+    - Whisk everything together until no streaks of bouillon show.
+    - Store sealed in a dry jar. Shake before measuring.
+  to_make:
+    add:
+      - {item: cold water, qty: 2, unit: cup}
+      - {item: cooked chopped chicken, qty: 2, unit: cup}
+      - {item: frozen mixed vegetables, qty: 2, unit: cup}
+      - {item: "pastry for one 9-inch crust, made from the Pie Crust Mix", qty: 1, unit: count}
+    steps:
+      - Heat the oven to 400°F. Whisk ¾ cup of mix into the cold water in a saucepan.
+      - Cook over medium heat, stirring, until thick and bubbling, 3–4 minutes.
+      - Stir in the chicken and vegetables and pour into a deep 9-inch pie plate.
+      - Roll out the pastry, lay it over the filling, cut vents, and bake 25–30 minutes until golden.
+    time: 45 minutes
+    serves: 6 servings
+
+- id: stroganoff-noodle-base
+  kind: mix
+  name: Beef Stroganoff-Style Noodle Sauce Base
+  chapter: main
+  type: sauce-mix
+  yield: about 2¾ cups of mix (4 batches)
+  main_staple: flour
+  shelf: standard
+  container: glass jar
+  label: "STROGANOFF BASE · brown 1 lb beef + ⅔ c mix + 4 c water + 4 c egg noodles · simmer 10 min"
+  ingredients:
+    - {item: all-purpose flour, qty: 1, unit: cup, grams: 120}
+    - {item: instant non-fat dry milk, qty: 1, unit: cup, grams: 68}
+    - {item: beef bouillon granules, qty: "1/4", unit: cup, grams: 48}
+    - {item: dried minced onion, qty: "1/4", unit: cup, grams: 30}
+    - {item: dried parsley, qty: 2, unit: tbsp, grams: 6}
+    - {item: garlic powder, qty: 2, unit: tsp, grams: 4}
+    - {item: paprika, qty: 2, unit: tsp, grams: 4}
+    - {item: ground black pepper, qty: 1, unit: tsp, grams: 2}
+  steps:
+    - Whisk everything together in a bowl.
+    - Store sealed in a dry jar. Shake before measuring.
+  to_make:
+    add:
+      - {item: ground beef, qty: 1, unit: lb}
+      - {item: water, qty: 4, unit: cup}
+      - {item: wide egg noodles, qty: 4, unit: cup}
+      - {item: sour cream, qty: "1/2", unit: cup}
+    steps:
+      - Brown the beef in a large skillet and drain.
+      - Whisk ⅔ cup of mix into the water, pour over the beef, and bring to a boil.
+      - Stir in the noodles, cover, and simmer 10–12 minutes, stirring twice, until tender.
+      - Take off the heat and stir in the sour cream.
+    time: 30 minutes
+    serves: 4–5 servings
+
+- id: skillet-lasagna-base
+  kind: mix
+  name: Skillet Lasagna-Style Pasta Kit
+  chapter: main
+  type: pasta-mix
+  yield: about 2¼ cups (1 skillet dinner)
+  main_staple: pasta
+  shelf: standard
+  container: pint jar or storage bag
+  label: "SKILLET LASAGNA · 1 lb beef + 28 oz crushed tomatoes + 1½ c water · simmer 15 min, top with cheese"
+  ingredients:
+    - {item: mafalda or broken lasagna noodles, qty: 2, unit: cup, grams: 226}
+    - {item: dried minced onion, qty: 2, unit: tbsp, grams: 15}
+    - {item: Italian seasoning, qty: 1, unit: tbsp, grams: 3}
+    - {item: garlic powder, qty: 1, unit: tsp, grams: 2}
+    - {item: granulated sugar, qty: 1, unit: tsp, grams: 4}
+    - {item: table salt, qty: 1, unit: tsp, grams: 6}
+    - {item: crushed red pepper flakes, qty: "1/4", unit: tsp, grams: 1}
+  steps:
+    - Put the pasta in the jar.
+    - Mix the seasonings in a small bag and set it on top of the pasta. Seal.
+  to_make:
+    add:
+      - {item: ground beef, qty: 1, unit: lb}
+      - {item: canned crushed tomatoes, qty: 28, unit: oz}
+      - {item: water, qty: "1 1/2", unit: cup}
+      - {item: ricotta cheese, qty: "3/4", unit: cup}
+      - {item: shredded mozzarella cheese, qty: 1, unit: cup}
+    steps:
+      - Brown the beef in a deep 12-inch skillet and drain.
+      - Add the seasoning packet, tomatoes and water; bring to a boil.
+      - Stir in the pasta, cover, and simmer 15 minutes, stirring often, until tender.
+      - Dot with ricotta, sprinkle with mozzarella, cover 3 minutes to melt.
+    time: 35 minutes
+    serves: 6 servings
+
+- id: red-beans-rice-mix
+  kind: mix
+  name: Red Beans & Rice Skillet Mix
+  chapter: main
+  type: rice-mix
+  yield: about 1¾ cups (1 skillet dinner)
+  main_staple: rice
+  shelf: standard
+  container: pint jar
+  label: "RED BEANS & RICE · 3 c water + 2 cans red beans + 12 oz sausage · simmer covered 20 min"
+  ingredients:
+    - {item: long-grain white rice, qty: "1 1/2", unit: cup, grams: 297}
+    - {item: dried minced onion, qty: 2, unit: tbsp, grams: 15}
+    - {item: dried celery flakes, qty: 1, unit: tbsp, grams: 3}
+    - {item: dried bell pepper flakes, qty: 1, unit: tbsp, grams: 3}
+    - {item: chicken bouillon granules, qty: 1, unit: tbsp, grams: 12}
+    - {item: paprika, qty: 1, unit: tsp, grams: 2}
+    - {item: garlic powder, qty: 1, unit: tsp, grams: 2}
+    - {item: dried thyme, qty: "1/2", unit: tsp, grams: 1}
+    - {item: cayenne pepper, qty: "1/4", unit: tsp, grams: 1}
+  steps:
+    - Stir all the dry seasonings into the rice.
+    - Pour into a clean, dry jar and seal.
+  to_make:
+    add:
+      - {item: water, qty: 3, unit: cup}
+      - {item: canned red kidney beans (drained), qty: 30, unit: oz}
+      - {item: sliced smoked sausage, qty: 12, unit: oz}
+    steps:
+      - Brown the sausage in a large skillet.
+      - Add the water and the jar contents; bring to a boil.
+      - Cover and simmer on low 20 minutes, until the water is absorbed.
+      - Stir in the beans and heat through, 5 minutes.
+    time: 35 minutes
+    serves: 6 servings
+
+- id: spanish-rice-mix
+  kind: mix
+  name: Spanish-Style Tomato Rice Mix
+  chapter: main
+  type: rice-mix
+  yield: about 2¼ cups (1 skillet batch)
+  main_staple: rice
+  shelf: standard
+  container: pint jar
+  label: "SPANISH RICE · toast in 2 tbsp oil + 14½ oz diced tomatoes + 2½ c water · cover 20 min"
+  ingredients:
+    - {item: long-grain white rice, qty: 2, unit: cup, grams: 396}
+    - {item: chicken bouillon granules, qty: 2, unit: tbsp, grams: 24}
+    - {item: dried minced onion, qty: 2, unit: tbsp, grams: 15}
+    - {item: chili powder, qty: 1, unit: tbsp, grams: 6}
+    - {item: ground cumin, qty: 1, unit: tsp, grams: 2}
+    - {item: garlic powder, qty: 1, unit: tsp, grams: 2}
+    - {item: dried oregano, qty: 1, unit: tsp, grams: 1}
+  steps:
+    - Stir the seasonings into the rice until evenly coated.
+    - Pour into a clean, dry jar and seal.
+  to_make:
+    add:
+      - {item: vegetable oil, qty: 2, unit: tbsp}
+      - {item: canned diced tomatoes with juice, qty: "14 1/2", unit: oz}
+      - {item: water, qty: "2 1/2", unit: cup}
+    steps:
+      - Heat the oil in a large skillet and toast the jar contents, stirring, 3–4 minutes.
+      - Add the tomatoes and water and bring to a boil.
+      - Cover and simmer on low 20 minutes. Rest 5 minutes, then fluff.
+    time: 35 minutes
+    serves: 6 side servings
+
+- id: chicken-rice-casserole-base
+  kind: mix
+  name: Baked Chicken & Rice Casserole Base
+  chapter: main
+  type: casserole-base
+  yield: about 1¾ cups (1 casserole)
+  main_staple: rice
+  shelf: standard
+  container: pint jar
+  label: "CHICKEN & RICE BAKE · 2½ c water + 1½ lb chicken · 9x13, covered 375°F 1 hr"
+  ingredients:
+    - {item: long-grain white rice, qty: 1, unit: cup, grams: 198}
+    - {item: instant non-fat dry milk, qty: "1/2", unit: cup, grams: 34}
+    - {item: all-purpose flour, qty: 3, unit: tbsp, grams: 23}
+    - {item: chicken bouillon granules, qty: 1, unit: tbsp, grams: 12}
+    - {item: dried minced onion, qty: 1, unit: tbsp, grams: 8}
+    - {item: dried celery flakes, qty: 1, unit: tbsp, grams: 3}
+    - {item: dried parsley, qty: 1, unit: tbsp, grams: 3}
+    - {item: ground black pepper, qty: "1/2", unit: tsp, grams: 1}
+  steps:
+    - Put the rice in the jar.
+    - Mix the remaining ingredients in a small bag and set it on top of the rice. Seal.
+  to_make:
+    add:
+      - {item: water, qty: "2 1/2", unit: cup}
+      - {item: boneless chicken thighs or breasts, qty: "1 1/2", unit: lb}
+      - {item: butter, qty: 2, unit: tbsp}
+    steps:
+      - Heat the oven to 375°F and butter a 9x13-inch baking dish.
+      - Whisk the sauce packet into the water, stir in the rice, and pour into the dish.
+      - Lay the chicken on top, cover tightly with foil, and bake 1 hour.
+      - Check that the chicken reaches 165°F and the rice is tender; rest 10 minutes.
+    time: 1 hour 15 minutes
+    serves: 4–6 servings
+
+- id: shepherds-pie-potato-topping
+  kind: mix
+  name: Shepherd's Pie-Style Mashed Potato Topping Mix
+  chapter: main
+  type: casserole-base
+  yield: about 4 cups of mix (2 toppings)
+  main_staple: potato
+  shelf: standard
+  container: quart jar
+  label: "POTATO TOPPING · 2 c mix + 2 c boiling water + 3 tbsp butter · spread on filling, 400°F 20 min"
+  ingredients:
+    - {item: dehydrated potato flakes, qty: 3, unit: cup, grams: 180}
+    - {item: instant non-fat dry milk, qty: "2/3", unit: cup, grams: 45}
+    - {item: dried chives, qty: 2, unit: tbsp, grams: 6}
+    - {item: garlic powder, qty: 1, unit: tsp, grams: 2}
+    - {item: table salt, qty: 1, unit: tsp, grams: 6}
+    - {item: ground black pepper, qty: "1/2", unit: tsp, grams: 1}
+  steps:
+    - Stir everything together gently so the flakes don't crush to powder.
+    - Spoon into a clean, dry jar and seal.
+  to_make:
+    add:
+      - {item: boiling water, qty: 2, unit: cup}
+      - {item: butter, qty: 3, unit: tbsp}
+      - {item: browned ground beef or lamb with gravy and vegetables, qty: 4, unit: cup}
+    steps:
+      - Heat the oven to 400°F. Spread the hot meat filling in an 8-inch square dish.
+      - Stir the butter into the boiling water, then stir in 2 cups of mix until fluffy.
+      - Spread the potatoes over the filling and rough up the top with a fork.
+      - Bake 20 minutes, until the edges bubble and the top is lightly browned.
+    time: 40 minutes
+    serves: 4–6 servings
+
+- id: tuna-noodle-skillet-base
+  kind: mix
+  name: Creamy Tuna Noodle Skillet Kit
+  chapter: main
+  type: pasta-mix
+  yield: about 4½ cups (1 skillet dinner)
+  main_staple: pasta
+  shelf: standard
+  container: quart jar
+  label: "TUNA NOODLE SKILLET · 4 c water + 2 cans tuna + 1 c peas · simmer 10 min"
+  ingredients:
+    - {item: wide egg noodles, qty: 4, unit: cup, grams: 180}
+    - {item: instant non-fat dry milk, qty: "1/2", unit: cup, grams: 34}
+    - {item: all-purpose flour, qty: 2, unit: tbsp, grams: 15}
+    - {item: chicken bouillon granules, qty: 2, unit: tsp, grams: 8}
+    - {item: dried minced onion, qty: 1, unit: tbsp, grams: 8}
+    - {item: dried parsley, qty: 1, unit: tbsp, grams: 3}
+    - {item: dried dill weed, qty: "1/2", unit: tsp, grams: 1}
+    - {item: ground black pepper, qty: "1/4", unit: tsp, grams: 1}
+  steps:
+    - Put the noodles in the jar.
+    - Mix the remaining ingredients in a small bag and tuck it on top of the noodles. Seal.
+  to_make:
+    add:
+      - {item: water, qty: 4, unit: cup}
+      - {item: canned tuna (drained), qty: 10, unit: oz}
+      - {item: frozen peas, qty: 1, unit: cup}
+      - {item: butter, qty: 2, unit: tbsp}
+    steps:
+      - Whisk the sauce packet into the water in a large skillet and bring to a boil.
+      - Stir in the noodles, cover, and simmer 10 minutes, stirring now and then.
+      - Add the tuna, peas and butter; cook 3 minutes more until hot and creamy.
+    time: 25 minutes
+    serves: 4 servings
+
+- id: chicken-fried-rice-base
+  kind: mix
+  name: Chicken Fried Rice Starter Mix
+  chapter: main
+  type: rice-mix
+  yield: about 2½ cups (1 skillet batch)
+  main_staple: rice
+  shelf: standard
+  container: pint jar
+  label: "FRIED RICE · cook in 3½ c water 20 min, chill · fry with 2 eggs, chicken, soy sauce"
+  ingredients:
+    - {item: long-grain white rice, qty: 2, unit: cup, grams: 396}
+    - {item: dehydrated diced carrots, qty: "1/4", unit: cup, grams: 25}
+    - {item: dried minced onion, qty: 2, unit: tbsp, grams: 15}
+    - {item: chicken bouillon granules, qty: 1, unit: tbsp, grams: 12}
+    - {item: garlic powder, qty: 1, unit: tsp, grams: 2}
+    - {item: ground ginger, qty: "1/2", unit: tsp, grams: 1}
+    - {item: ground white pepper, qty: "1/2", unit: tsp, grams: 1}
+  steps:
+    - Stir everything together so the carrots and seasonings are spread through the rice.
+    - Pour into a clean, dry jar and seal.
+  to_make:
+    add:
+      - {item: water, qty: "3 1/2", unit: cup}
+      - {item: vegetable oil, qty: 2, unit: tbsp}
+      - {item: "large eggs, beaten", qty: 2, unit: count}
+      - {item: cooked diced chicken, qty: 2, unit: cup}
+      - {item: soy sauce, qty: 3, unit: tbsp}
+    steps:
+      - Bring the water to a boil, add the jar contents, cover, and simmer on low 20 minutes.
+      - Spread the rice on a tray and chill at least 1 hour, or overnight.
+      - Heat the oil in a large skillet, scramble the eggs, then add the rice and chicken.
+      - Stir-fry 5 minutes until hot, then season with the soy sauce.
+    time: 40 minutes plus chilling
+    serves: 6 servings
+
+- id: beefy-noodle-skillet-base
+  kind: mix
+  name: Beefy Tomato Macaroni Skillet Kit
+  chapter: main
+  type: pasta-mix
+  yield: about 2¼ cups (1 skillet dinner)
+  main_staple: pasta
+  shelf: standard
+  container: pint jar
+  label: "BEEFY MACARONI · 1 lb beef + 3 c water + 15 oz tomato sauce · cover, simmer 12 min"
+  ingredients:
+    - {item: elbow macaroni, qty: 2, unit: cup, grams: 226}
+    - {item: dried minced onion, qty: 2, unit: tbsp, grams: 15}
+    - {item: beef bouillon granules, qty: 1, unit: tbsp, grams: 12}
+    - {item: cornstarch, qty: 1, unit: tbsp, grams: 7}
+    - {item: chili powder, qty: 1, unit: tsp, grams: 2}
+    - {item: paprika, qty: 1, unit: tsp, grams: 2}
+    - {item: garlic powder, qty: 1, unit: tsp, grams: 2}
+    - {item: granulated sugar, qty: 1, unit: tsp, grams: 4}
+  steps:
+    - Put the macaroni in the jar.
+    - Mix the seasonings in a small bag and set it on top of the macaroni. Seal.
+  to_make:
+    add:
+      - {item: ground beef, qty: 1, unit: lb}
+      - {item: water, qty: 3, unit: cup}
+      - {item: canned tomato sauce, qty: 15, unit: oz}
+    steps:
+      - Brown the beef in a large skillet and drain.
+      - Stir in the seasoning packet, water and tomato sauce; bring to a boil.
+      - Add the macaroni, cover, and simmer 12 minutes, stirring twice, until tender.
+      - Uncover and let stand 3 minutes to thicken.
+    time: 30 minutes
+    serves: 5 servings
+
+- id: sweet-sour-rice-base
+  kind: mix
+  name: Sweet & Sour Rice Skillet Kit
+  chapter: main
+  type: rice-mix
+  yield: about 2 cups (1 skillet dinner)
+  main_staple: rice
+  shelf: standard
+  container: pint jar
+  label: "SWEET & SOUR · rice in 3 c water 20 min · sauce packet + ⅓ c vinegar + 20 oz pineapple"
+  ingredients:
+    - {item: long-grain white rice, qty: "1 1/2", unit: cup, grams: 297}
+    - {item: packed brown sugar, qty: "1/3", unit: cup, grams: 71}
+    - {item: cornstarch, qty: 2, unit: tbsp, grams: 14}
+    - {item: dried minced onion, qty: 1, unit: tbsp, grams: 8}
+    - {item: chicken bouillon granules, qty: 2, unit: tsp, grams: 8}
+    - {item: ground ginger, qty: "1/2", unit: tsp, grams: 1}
+    - {item: garlic powder, qty: "1/2", unit: tsp, grams: 1}
+  steps:
+    - Put the rice in the jar.
+    - Mix everything else in a small bag for the sauce and set it on top of the rice. Seal.
+  to_make:
+    add:
+      - {item: water, qty: 3, unit: cup}
+      - {item: cider vinegar, qty: "1/3", unit: cup}
+      - {item: canned pineapple chunks with juice, qty: 20, unit: oz}
+      - {item: soy sauce, qty: 2, unit: tbsp}
+      - {item: cubed cooked chicken or pork, qty: 2, unit: cup}
+    steps:
+      - Boil the water, add the rice, cover, and simmer on low 20 minutes.
+      - Whisk the sauce packet with the vinegar, soy sauce and pineapple juice in a skillet.
+      - Add the pineapple and meat and simmer, stirring, until thick and glossy, 5 minutes.
+      - Serve the sauce over the rice.
+    time: 30 minutes
+    serves: 4–6 servings
+
+- id: ham-potato-scallop-mix
+  kind: mix
+  name: Ham & Scalloped Potato Bake Kit
+  chapter: main
+  type: casserole-base
+  yield: about 5 cups (1 casserole)
+  main_staple: potato
+  shelf: standard
+  container: quart jar or storage bag
+  label: "HAM & POTATO BAKE · 2½ c boiling water + 3 tbsp butter + 2 c ham · 400°F 35–40 min"
+  ingredients:
+    - {item: dehydrated sliced potatoes, qty: 4, unit: cup, grams: 200}
+    - {item: instant non-fat dry milk, qty: "2/3", unit: cup, grams: 45}
+    - {item: all-purpose flour, qty: 3, unit: tbsp, grams: 23}
+    - {item: dried minced onion, qty: 1, unit: tbsp, grams: 8}
+    - {item: dried parsley, qty: 1, unit: tbsp, grams: 3}
+    - {item: chicken bouillon granules, qty: 1, unit: tsp, grams: 4}
+    - {item: table salt, qty: 1, unit: tsp, grams: 6}
+    - {item: dry mustard, qty: "1/2", unit: tsp, grams: 1}
+    - {item: ground black pepper, qty: "1/4", unit: tsp, grams: 1}
+  steps:
+    - Put the potato slices in the jar.
+    - Mix the remaining ingredients in a small bag and set it on top. Seal.
+  to_make:
+    add:
+      - {item: boiling water, qty: "2 1/2", unit: cup}
+      - {item: butter, qty: 3, unit: tbsp}
+      - {item: diced cooked ham, qty: 2, unit: cup}
+    steps:
+      - Heat the oven to 400°F and butter an 8-inch square baking dish.
+      - Spread the potatoes and ham in the dish.
+      - Whisk the sauce packet and butter into the boiling water and pour over the potatoes.
+      - Bake uncovered 35–40 minutes, until the potatoes are tender and the top is golden.
+    time: 50 minutes
+    serves: 4 servings
+
+- id: chili-pie-cornbread-topping
+  kind: mix
+  name: Cornbread-Topped Chili Pie Mix
+  chapter: main
+  type: cornbread
+  yield: about 4¾ cups of mix (2 chili pies)
+  main_staple: cornmeal
+  shelf: short
+  container: glass jar, kept cool and dark
+  label: "CHILI PIE TOPPING · 2⅓ c mix + 1 egg + ⅔ c water + 3 tbsp oil · over 6 c hot chili, 400°F 20–25 min"
+  ingredients:
+    - {item: all-purpose flour, qty: "2 1/2", unit: cup, grams: 300}
+    - {item: yellow cornmeal, qty: "1 1/2", unit: cup, grams: 207}
+    - {item: instant non-fat dry milk, qty: "1/2", unit: cup, grams: 34}
+    - {item: granulated sugar, qty: 3, unit: tbsp, grams: 37}
+    - {item: baking powder, qty: 2, unit: tbsp, grams: 24}
+    - {item: table salt, qty: "1 1/2", unit: tsp, grams: 9}
+  steps:
+    - Whisk everything together in a large bowl for a full minute.
+    - Spoon into a clean, dry jar and seal. Keep in a cool, dark cupboard.
+  to_make:
+    add:
+      - {item: "large egg, beaten", qty: 1, unit: count}
+      - {item: water, qty: "2/3", unit: cup}
+      - {item: vegetable oil, qty: 3, unit: tbsp}
+      - {item: hot beef and bean chili, qty: 6, unit: cup}
+    steps:
+      - Heat the oven to 400°F. Pour the hot chili into a 10-inch oven-safe skillet.
+      - Stir 2⅓ cups of mix with the egg, water and oil just until moistened.
+      - Spread the batter over the chili, leaving a little gap at the edges.
+      - Bake 20–25 minutes, until the cornbread is golden and a pick comes out clean.
+    time: 35 minutes
+    serves: 6 servings
+
+- id: pot-roast-gravy-noodles-base
+  kind: mix
+  name: Pot Roast Brown Gravy & Noodles Base
+  chapter: main
+  type: gravy
+  yield: about 2 cups of mix (4 batches)
+  main_staple: flour
+  shelf: standard
+  container: glass jar
+  label: "POT ROAST GRAVY · ½ c mix + 3 c cold water · simmer 5 min · add roast, serve over noodles"
+  ingredients:
+    - {item: all-purpose flour, qty: 1, unit: cup, grams: 120}
+    - {item: beef bouillon granules, qty: "1/3", unit: cup, grams: 64}
+    - {item: dried minced onion, qty: 3, unit: tbsp, grams: 23}
+    - {item: cornstarch, qty: 2, unit: tbsp, grams: 14}
+    - {item: garlic powder, qty: 1, unit: tsp, grams: 2}
+    - {item: dried thyme, qty: 1, unit: tsp, grams: 1}
+    - {item: crushed dried rosemary, qty: 1, unit: tsp, grams: 1}
+    - {item: ground black pepper, qty: 1, unit: tsp, grams: 2}
+  steps:
+    - Whisk everything together until evenly mixed.
+    - Store sealed in a dry jar. Shake before measuring.
+  to_make:
+    add:
+      - {item: cold water, qty: 3, unit: cup}
+      - {item: cooked shredded pot roast, qty: 3, unit: cup}
+      - {item: wide egg noodles (cooked), qty: 8, unit: oz}
+    steps:
+      - Whisk ½ cup of mix into the cold water in a large saucepan.
+      - Bring to a boil, stirring, and simmer 5 minutes until thick and smooth.
+      - Stir in the roast and heat through.
+      - Spoon over the hot buttered noodles.
+    time: 25 minutes
+    serves: 4–6 servings
+
+- id: herbed-rice-pilaf
+  kind: mix
+  name: Garden Herb Rice Pilaf Mix
+  chapter: main
+  type: rice-mix
+  yield: about 1¾ cups (1 batch)
+  main_staple: rice
+  shelf: standard
+  container: pint jar
+  label: "HERB PILAF · toast in 2 tbsp butter + 3 c water · cover, simmer 20 min"
+  tags: [vegetarian]
+  ingredients:
+    - {item: long-grain white rice, qty: "1 1/2", unit: cup, grams: 297}
+    - {item: vegetable bouillon granules, qty: 1, unit: tbsp, grams: 12}
+    - {item: dried minced onion, qty: 1, unit: tbsp, grams: 8}
+    - {item: dried parsley, qty: 1, unit: tbsp, grams: 3}
+    - {item: dried basil, qty: 1, unit: tsp, grams: 1}
+    - {item: dried thyme, qty: "1/2", unit: tsp, grams: 1}
+    - {item: garlic powder, qty: "1/2", unit: tsp, grams: 1}
+    - {item: ground black pepper, qty: "1/4", unit: tsp, grams: 1}
+  steps:
+    - Stir the herbs and seasonings into the rice.
+    - Pour into a clean, dry jar and seal.
+  to_make:
+    add:
+      - {item: butter, qty: 2, unit: tbsp}
+      - {item: water, qty: 3, unit: cup}
+    steps:
+      - Melt the butter in a saucepan and toast the jar contents 2–3 minutes.
+      - Add the water and bring to a boil.
+      - Cover, simmer on low 20 minutes, then rest 5 minutes and fluff.
+    time: 30 minutes
+    serves: 6 side servings
+
+- id: wild-rice-pilaf
+  kind: mix
+  name: Wild Rice & Mushroom Pilaf Mix
+  chapter: main
+  type: rice-mix
+  yield: about 2 cups (1 batch)
+  main_staple: rice
+  shelf: short
+  container: pint jar, kept cool and dark
+  label: "WILD RICE PILAF · wild rice in 3½ c water 25 min · add white rice + seasoning, 20 min more"
+  tags: [vegetarian]
+  ingredients:
+    - {item: wild rice, qty: "1/2", unit: cup, grams: 80}
+    - {item: long-grain white rice, qty: 1, unit: cup, grams: 198}
+    - {item: dried sliced mushrooms, qty: "1/4", unit: cup, grams: 7}
+    - {item: vegetable bouillon granules, qty: 1, unit: tbsp, grams: 12}
+    - {item: dried minced onion, qty: 1, unit: tbsp, grams: 8}
+    - {item: dried celery flakes, qty: 1, unit: tbsp, grams: 3}
+    - {item: dried thyme, qty: "1/2", unit: tsp, grams: 1}
+    - {item: rubbed sage, qty: "1/4", unit: tsp, grams: 1}
+  steps:
+    - Put the wild rice in a small bag and set it in the bottom of the jar.
+    - Stir the white rice with the remaining ingredients and pour it on top. Seal.
+  to_make:
+    add:
+      - {item: water, qty: "3 1/2", unit: cup}
+      - {item: butter, qty: 1, unit: tbsp}
+    steps:
+      - Boil the water, add the wild rice, cover, and simmer 25 minutes.
+      - Stir in the white rice mixture and butter and return to a boil.
+      - Cover and simmer on low 20 minutes more, until tender. Rest 5 minutes and fluff.
+    time: 55 minutes
+    serves: 6 side servings
+
+- id: chicken-vermicelli-rice-pilaf
+  kind: mix
+  name: Chicken-Flavored Rice & Vermicelli Pilaf
+  chapter: main
+  type: rice-mix
+  yield: about 1½ cups (1 batch)
+  main_staple: rice
+  shelf: standard
+  container: half-pint jar
+  label: "CHICKEN RICE PILAF · brown in 2 tbsp butter + 2½ c water · cover, simmer 18–20 min"
+  ingredients:
+    - {item: long-grain white rice, qty: 1, unit: cup, grams: 198}
+    - {item: broken vermicelli pasta, qty: "1/2", unit: cup, grams: 57}
+    - {item: chicken bouillon granules, qty: 4, unit: tsp, grams: 16}
+    - {item: dried minced onion, qty: 1, unit: tbsp, grams: 8}
+    - {item: dried parsley, qty: 2, unit: tsp, grams: 2}
+    - {item: garlic powder, qty: "1/2", unit: tsp, grams: 1}
+    - {item: ground turmeric, qty: "1/4", unit: tsp, grams: 1}
+    - {item: ground black pepper, qty: "1/4", unit: tsp, grams: 1}
+  steps:
+    - Stir everything together until the bouillon is spread through.
+    - Pour into a clean, dry jar and seal.
+  to_make:
+    add:
+      - {item: butter, qty: 2, unit: tbsp}
+      - {item: water, qty: "2 1/2", unit: cup}
+    steps:
+      - Melt the butter in a saucepan and stir the jar contents until the pasta turns golden.
+      - Add the water and bring to a boil.
+      - Cover and simmer on low 18–20 minutes, until the liquid is absorbed. Fluff.
+    time: 30 minutes
+    serves: 4 side servings
+
+- id: bread-stuffing-mix
+  kind: mix
+  name: Sage & Onion Bread Stuffing Mix
+  chapter: main
+  type: casserole-base
+  yield: about 8½ cups of mix (2 batches)
+  main_staple: bread
+  shelf: standard
+  container: gallon jar or large storage bag
+  label: "STUFFING · 4 c mix + 1¼ c boiling water + 4 tbsp butter · cover 5 min, or bake 350°F 25 min"
+  tags: [vegetarian]
+  ingredients:
+    - {item: dried unseasoned bread cubes, qty: 8, unit: cup, grams: 240}
+    - {item: dried minced onion, qty: 3, unit: tbsp, grams: 23}
+    - {item: dried celery flakes, qty: 2, unit: tbsp, grams: 6}
+    - {item: dried parsley, qty: 2, unit: tbsp, grams: 6}
+    - {item: vegetable bouillon granules, qty: 4, unit: tsp, grams: 16}
+    - {item: rubbed sage, qty: 2, unit: tsp, grams: 2}
+    - {item: dried thyme, qty: 1, unit: tsp, grams: 1}
+    - {item: ground black pepper, qty: "1/2", unit: tsp, grams: 1}
+  steps:
+    - Toss the bread cubes with everything else in a very large bowl until coated.
+    - Pack loosely into a dry jar or bag and seal.
+  to_make:
+    add:
+      - {item: boiling water, qty: "1 1/4", unit: cup}
+      - {item: butter, qty: 4, unit: tbsp}
+    steps:
+      - Melt the butter in the boiling water in a saucepan.
+      - Stir in 4 cups of mix, cover, and let stand off the heat 5 minutes. Fluff.
+      - For a crisp top, spread in a buttered dish and bake at 350°F for 25 minutes.
+    time: 15–30 minutes
+    serves: 4–6 side servings
+
+- id: barley-mushroom-pilaf
+  kind: mix
+  name: Hearty Barley & Mushroom Pilaf Mix
+  chapter: main
+  type: rice-mix
+  yield: about 1½ cups (1 batch)
+  main_staple: barley
+  shelf: standard
+  container: pint jar
+  label: "BARLEY PILAF · toast in 1 tbsp butter + 3 c water · cover, simmer 45 min"
+  ingredients:
+    - {item: pearl barley, qty: 1, unit: cup, grams: 200}
+    - {item: dried sliced mushrooms, qty: "1/4", unit: cup, grams: 7}
+    - {item: beef bouillon granules, qty: 1, unit: tbsp, grams: 12}
+    - {item: dried minced onion, qty: 1, unit: tbsp, grams: 8}
+    - {item: dried parsley, qty: 1, unit: tbsp, grams: 3}
+    - {item: dried thyme, qty: "1/2", unit: tsp, grams: 1}
+    - {item: garlic powder, qty: "1/2", unit: tsp, grams: 1}
+  steps:
+    - Stir everything together in a bowl.
+    - Pour into a clean, dry jar and seal.
+  to_make:
+    add:
+      - {item: butter, qty: 1, unit: tbsp}
+      - {item: water, qty: 3, unit: cup}
+    steps:
+      - Melt the butter in a saucepan and toast the jar contents 2 minutes.
+      - Add the water and bring to a boil.
+      - Cover and simmer on low 45 minutes, until the barley is tender and the water is absorbed.
+      - Rest 5 minutes and fluff.
+    time: 55 minutes
+    serves: 4–6 side servings
+
+- id: salmon-patty-mix
+  kind: mix
+  name: Salmon or Tuna Patty Mix
+  chapter: main
+  type: casserole-base
+  yield: about 2½ cups of mix (5 batches)
+  main_staple: bread crumbs
+  shelf: standard
+  container: glass jar
+  label: "PATTY MIX · ½ c mix + 2 cans salmon or tuna + 1 egg · fry 4 min per side"
+  ingredients:
+    - {item: plain dry bread crumbs, qty: 2, unit: cup, grams: 216}
+    - {item: dried minced onion, qty: 2, unit: tbsp, grams: 15}
+    - {item: dried parsley, qty: 2, unit: tbsp, grams: 6}
+    - {item: garlic powder, qty: 1, unit: tsp, grams: 2}
+    - {item: dried dill weed, qty: 1, unit: tsp, grams: 1}
+    - {item: table salt, qty: "1/2", unit: tsp, grams: 3}
+    - {item: ground black pepper, qty: "1/2", unit: tsp, grams: 1}
+  steps:
+    - Stir everything together in a bowl.
+    - Spoon into a clean, dry jar and seal.
+  to_make:
+    add:
+      - {item: canned salmon or tuna (drained), qty: 12, unit: oz}
+      - {item: "large egg, beaten", qty: 1, unit: count}
+      - {item: milk or water, qty: 2, unit: tbsp}
+      - {item: vegetable oil, qty: 3, unit: tbsp}
+    steps:
+      - Flake the fish in a bowl and mix in ½ cup of mix, the egg and the milk.
+      - Shape into 6 patties and let rest 5 minutes to firm up.
+      - Fry in the hot oil over medium heat 4 minutes per side, until golden and hot through (160°F).
+    time: 20 minutes
+    serves: 4 servings (6 patties)

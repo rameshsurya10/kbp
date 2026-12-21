@@ -1,0 +1,172 @@
+# Shelf-Life at a Glance {.backmatter}
+
+Bands are conservative. Keep every mix sealed, cool, dry and dark, and write the date on the lid.
+
+## Short: Best used within 1–3 months.
+
+- Apple-Cinnamon Oatmeal Jar
+- Apple-Cinnamon Oatmeal Mix
+- Breakfast Cookie Mix
+- Buckwheat Griddle Cake Mix
+- Cheese Sauce Mix
+- Cheesy Macaroni Jar
+- Cheesy Potato Soup Base
+- Cheesy Potato Soup Jar
+- Chocolate Chip Cookie Mix
+- Cornbread Mix
+- Cornbread-Topped Chili Pie Jar
+- Cornbread-Topped Chili Pie Mix
+- Cornmeal Griddle Cake Mix
+- Cornmeal Mush Mix
+- Country Soda Bread Mix
+- Dinner Roll Mix
+- Farmhouse Baked Oatmeal Jar
+- Farmhouse Baked Oatmeal Mix
+- Fried Cornmeal Mush & Maple Jar
+- Fruit Crisp Topping Mix
+- Honey Wheat Sandwich Bread Mix
+- Hot Multigrain Cereal Jar
+- Hot Multigrain Cereal Mix
+- Maple Granola Mix
+- Oatmeal Raisin Cookie Mix
+- Overnight Oats Mix
+- Pizza Crust Mix
+- Raisin Bran Muffin Mix
+- Ranch-Style Dressing Mix
+- Rosemary Herb Focaccia Mix
+- Sweet Corn Muffin Mix
+- Wild Rice & Mushroom Pilaf Mix
+
+## Standard: Best used within 6 months.
+
+- All-Purpose Biscuit & Baking Mix
+- Apple Pie Spice
+- Baked Chicken & Rice Casserole Base
+- Banana Bread Mix
+- Barbecue Dry Rub
+- Basic Muffin Mix
+- Beef & Barley Soup Jar
+- Beef & Barley Soup Mix
+- Beef Stroganoff-Style Noodle Sauce Base
+- Beef Stroganoff-Style Noodles Jar
+- Beefy Noodle Skillet Jar
+- Beefy Tomato Macaroni Skillet Kit
+- Biscuits & Sausage Gravy Supper Jar
+- Black Bean Soup Jar
+- Black Bean Soup Mix
+- Breakfast Biscuits & Gravy Jar
+- Café Mocha Drink Mix
+- Cajun-Style Seasoning
+- Chicken & Dumplings Jar
+- Chicken & Rice Casserole Jar
+- Chicken Fried Rice Jar
+- Chicken Fried Rice Starter Mix
+- Chicken Gravy Mix
+- Chicken Pot Pie Skillet Jar
+- Chicken-Flavored Rice & Vermicelli Pilaf
+- Chili Seasoning Mix
+- Chocolate Cake Mix
+- Chocolate Pudding Mix
+- Cinnamon Hot Wheat Cereal Jar
+- Cinnamon Hot Wheat Cereal Mix
+- Cinnamon Raisin Bread Mix
+- Cinnamon Rice Breakfast Porridge Mix
+- Cinnamon Streusel Coffee Cake Mix
+- Cinnamon Swirl Breakfast Loaf Mix
+- Cobbler Topping Mix
+- Country Gravy Mix
+- Country Waffle Jar
+- Cream-of Soup Mix (Condensed Soup Stand-In)
+- Creamy Corn Chowder Base
+- Creamy Corn Chowder Jar
+- Creamy Pot Pie Gravy Base
+- Creamy Tomato Basil Soup Mix
+- Creamy Tuna Noodle Skillet Kit
+- Fajita Seasoning Mix
+- Farmhouse Chili Jar
+- Farmhouse Chili Mix
+- Farmhouse Cranberry Scone Jar
+- Fluffy Chicken & Dumplings Mix
+- Fried Rice Seasoning
+- Friendship Bean Soup Jar
+- Friendship Bean Soup Mix
+- Fudgy Brownie Mix
+- Garden Herb Drop Biscuit Mix
+- Garden Herb Rice Pilaf Mix
+- Garden Minestrone Pasta Soup Jar
+- Garden Minestrone Soup Mix
+- Garden Vegetable Soup Base
+- Gingerbread Mix
+- Gingerbread Warm Milk Mix
+- Golden Chicken Soup Base
+- Ham & Bean Soup Jar
+- Ham & Navy Bean Soup Mix
+- Ham & Potato Scallop Jar
+- Ham & Scalloped Potato Bake Kit
+- Harvest Spice Cake Mix (for Carrot or Zucchini Cake)
+- Hearty Barley & Mushroom Pilaf Mix
+- Hearty Beef Soup Base
+- Hot Cocoa Mix
+- Italian Dressing Mix
+- Italian Herb Seasoning Blend
+- Lentil & Rice Soup Jar
+- Lentil & Rice Soup Mix
+- Morning Spice Muffin Jar
+- Morning Spice Muffin Mix
+- Old-Fashioned Chicken Noodle Soup Jar
+- Old-Fashioned Chicken Noodle Soup Mix
+- Old-Fashioned Pound Cake Mix
+- Old-Fashioned Rice Pudding Mix
+- Onion Soup & Dip Mix
+- Pancake Breakfast Jar
+- Pancake Mix
+- Pennsylvania-Dutch-Style Chicken Corn Soup Jar
+- Pennsylvania-Dutch-Style Rivel Soup Mix
+- Pie Crust Mix
+- Pot Roast Brown Gravy & Noodles Base
+- Pot-Roast Gravy & Noodles Jar
+- Poultry Seasoning
+- Pumpkin Pie Spice
+- Quick Bread Mix
+- Red Beans & Rice Jar
+- Red Beans & Rice Skillet Mix
+- Sage & Onion Bread Stuffing Mix
+- Salmon or Tuna Patty Mix
+- Savory Breakfast Grits Mix
+- Savory Onion Soup Mix
+- Scone Mix
+- Shepherd's Pie-Style Mashed Potato Topping Mix
+- Shepherd's-Pie-Style Skillet Jar
+- Shoofly Crumb Topping Mix
+- Skillet Lasagna-Style Pasta Jar
+- Skillet Lasagna-Style Pasta Kit
+- Skillet Pot Pie Biscuit Topping Mix
+- Sloppy Joe Seasoning Mix
+- Snickerdoodle Cookie Mix
+- Soft Molasses Crinkle Cookie Mix
+- Soft Sugar Cookie Mix
+- Spanish-Style Rice & Beans Jar
+- Spanish-Style Tomato Rice Mix
+- Spiced Cider Mix
+- Spiced Tea Mix
+- Split Pea Soup Jar
+- Split Pea Soup Mix
+- Stroganoff Sauce Mix
+- Sweet & Sour Chicken Rice Jar
+- Sweet & Sour Rice Skillet Kit
+- Sweet & Sour Sauce Mix
+- Taco Seasoning Mix
+- Taco Soup Jar
+- Taco Soup Mix
+- Toasted Brown Gravy Mix
+- Tuna Noodle Skillet Jar
+- Vanilla Pudding Mix
+- Waffle Mix
+- White Bean & Herb Soup Mix
+- White Sauce (Béchamel-Style) Mix
+- Whoopie Pie Mix
+- Yellow Cake Mix
+
+## Long: Best used within 12 months when sealed.
+
+- Seasoned Salt

@@ -1,0 +1,386 @@
+- id: chicken-thigh-burrito-bowls-brown-rice
+  name: Chili-Lime Chicken Thigh Burrito Bowls
+  chapter: bowls
+  serves: 4
+  prep_min: 15
+  cook_min: 45
+  main_protein: chicken
+  tags: [meal-prep]
+  intro: Everything you want from a burrito, minus the tortilla. Chicken thighs stay juicy when reheated, so these pack well for lunches.
+  ingredients:
+    - {qty: "1 1/4", unit: lb, item: "boneless skinless chicken thighs", food: chicken_thigh, grams: 567}
+    - {qty: 1, unit: tbsp, item: "chili powder, ground cumin and garlic powder", food: spices, grams: 8}
+    - {qty: "1/2", unit: tsp, item: "salt", food: salt, grams: 3}
+    - {qty: 2, unit: tbsp, item: "lime juice", food: lime_juice, grams: 30}
+    - {qty: 1, unit: tsp, item: "vegetable oil", food: vegetable_oil, grams: 5}
+    - {qty: 1, unit: cup, item: "long-grain brown rice", food: brown_rice_dry, grams: 185}
+    - {qty: 1, unit: can, item: "black beans (15 oz), rinsed and drained", food: black_beans_canned, grams: 240}
+    - {qty: 1, unit: cup, item: "frozen corn, thawed", food: corn_frozen, grams: 140}
+    - {qty: 1, unit: cup, item: "salsa", food: salsa, grams: 260}
+    - {qty: "1/2", unit: cup, item: "plain nonfat Greek yogurt", food: greek_yogurt_nonfat, grams: 113}
+    - {qty: "1/4", unit: cup, item: "chopped cilantro", food: cilantro, grams: 4}
+  steps:
+    - Cook the rice according to the package directions, about 40 minutes.
+    - Toss the chicken with the spices, salt, oil and half the lime juice.
+    - Cook the chicken in a large skillet over medium-high heat, 5 to 6 minutes per side, until it reaches 165°F. Rest 5 minutes, then slice.
+    - Warm the beans and corn together in the same skillet, 3 minutes.
+    - Stir the remaining lime juice into the yogurt. Divide the rice, beans and corn, and chicken among 4 bowls and top with salsa, lime yogurt and cilantro.
+  tip: Pack the salsa and yogurt separately. Refrigerate within 2 hours, keep 3 to 4 days, and reheat the chicken and rice to 165°F.
+
+- id: honey-garlic-chicken-broccoli-rice-bowls
+  name: Honey-Garlic Chicken and Broccoli Rice Bowls
+  chapter: bowls
+  serves: 4
+  prep_min: 10
+  cook_min: 25
+  main_protein: chicken
+  tags: [meal-prep, 30-min]
+  intro: A sweet-salty takeout-style glaze made from pantry staples, over rice with plenty of broccoli.
+  ingredients:
+    - {qty: 1, unit: cup, item: "long-grain white rice", food: white_rice_dry, grams: 185}
+    - {qty: "1 1/4", unit: lb, item: "boneless skinless chicken breast, cut in 1-inch pieces", food: chicken_breast, grams: 567}
+    - {qty: 1, unit: tbsp, item: "vegetable oil", food: vegetable_oil, grams: 14}
+    - {qty: 1, unit: lb, item: "frozen broccoli florets", food: broccoli_frozen, grams: 454}
+    - {qty: "1/4", unit: cup, item: "low-sodium soy sauce", food: soy_sauce_low_sodium, grams: 64}
+    - {qty: 2, unit: tbsp, item: "honey", food: honey, grams: 42}
+    - {qty: 1, unit: tbsp, item: "cider vinegar", food: vinegar, grams: 15}
+    - {qty: 3, unit: clove, item: "garlic, minced", food: garlic, grams: 9}
+    - {qty: "1/2", unit: tsp, item: "ground ginger and red pepper flakes", food: spices, grams: 1}
+    - {qty: 2, unit: tbsp, item: "sliced green onion", food: green_onion, grams: 12}
+  steps:
+    - Cook the rice according to the package directions.
+    - Whisk the soy sauce, honey, vinegar, garlic and spices in a small bowl.
+    - Heat the oil in a large skillet over medium-high heat. Cook the chicken 6 to 8 minutes, stirring now and then, until browned and 165°F inside.
+    - Add the broccoli and 2 tablespoons water, cover and cook 4 minutes, until hot. Pour in the sauce and simmer 2 minutes, stirring, until glossy.
+    - Serve over the rice, topped with green onion.
+  tip: Refrigerate portions within 2 hours for up to 4 days; reheat to 165°F.
+
+- id: mediterranean-chicken-chickpea-quinoa-salad
+  name: Mediterranean Chicken, Chickpea and Quinoa Salad
+  chapter: bowls
+  serves: 4
+  prep_min: 20
+  cook_min: 15
+  main_protein: mixed
+  tags: [meal-prep, make-ahead]
+  intro: A lemony salad that tastes better on day two, built on a store-bought rotisserie chicken and a can of chickpeas.
+  ingredients:
+    - {qty: 1, unit: cup, item: "quinoa, rinsed", food: quinoa_dry, grams: 170}
+    - {qty: 2, unit: cup, item: "shredded rotisserie chicken, skin removed", food: rotisserie_chicken, grams: 280}
+    - {qty: 1, unit: can, item: "chickpeas (15 oz), rinsed and drained", food: chickpeas_canned, grams: 240}
+    - {qty: 1, unit: count, item: "cucumber, diced", food: cucumber, grams: 300}
+    - {qty: 2, unit: count, item: "medium tomatoes, diced", food: tomato, grams: 246}
+    - {qty: "1/4", unit: cup, item: "finely diced red onion", food: onion, grams: 40}
+    - {qty: "1/2", unit: cup, item: "crumbled feta cheese", food: feta, grams: 75}
+    - {qty: 2, unit: tbsp, item: "olive oil", food: olive_oil, grams: 27}
+    - {qty: "1/4", unit: cup, item: "lemon juice", food: lemon_juice, grams: 61}
+    - {qty: 1, unit: tsp, item: "dried oregano and black pepper", food: spices, grams: 2}
+    - {qty: "1/2", unit: tsp, item: "salt", food: salt, grams: 3}
+  steps:
+    - Simmer the quinoa in 2 cups water, covered, 15 minutes, until the water is absorbed. Spread on a plate to cool.
+    - Whisk the olive oil, lemon juice, oregano, pepper and salt in a large bowl.
+    - Add the cooled quinoa, chicken, chickpeas, cucumber, tomatoes and onion, and toss to coat.
+    - Fold in the feta. Serve right away or chill up to 4 days.
+
+- id: lentil-salad-eggs-feta
+  name: Warm Lentil Salad with Hard-Boiled Eggs and Feta
+  chapter: bowls
+  serves: 4
+  prep_min: 15
+  cook_min: 25
+  main_protein: lentils
+  tags: [meal-prep, make-ahead]
+  intro: Brown lentils hold their shape, soak up a mustard vinaigrette and cost pennies. Hard-boiled eggs make it a full meal.
+  ingredients:
+    - {qty: "1 1/2", unit: cup, item: "dry brown or green lentils, rinsed", food: lentils_dry, grams: 288}
+    - {qty: 6, unit: count, item: "large eggs", food: egg, grams: 300}
+    - {qty: 2, unit: count, item: "carrots, finely diced", food: carrot, grams: 120}
+    - {qty: 2, unit: count, item: "celery ribs, finely diced", food: celery, grams: 80}
+    - {qty: "1/4", unit: cup, item: "finely diced red onion", food: onion, grams: 40}
+    - {qty: 2, unit: cup, item: "fresh spinach, chopped", food: spinach, grams: 60}
+    - {qty: "1/2", unit: cup, item: "crumbled feta cheese", food: feta, grams: 75}
+    - {qty: 2, unit: tbsp, item: "olive oil", food: olive_oil, grams: 27}
+    - {qty: 3, unit: tbsp, item: "cider vinegar", food: vinegar, grams: 45}
+    - {qty: 1, unit: tbsp, item: "prepared mustard", food: mustard, grams: 15}
+    - {qty: 1, unit: tsp, item: "dried thyme and black pepper", food: spices, grams: 2}
+    - {qty: "1/2", unit: tsp, item: "salt", food: salt, grams: 3}
+  steps:
+    - Cover the lentils with 3 inches of water, bring to a boil and simmer 20 to 25 minutes, until tender but not mushy. Drain.
+    - Meanwhile, cover the eggs with water in a saucepan, bring to a boil, cover, remove from the heat and let stand 12 minutes. Cool in ice water, peel and quarter.
+    - Whisk the oil, vinegar, mustard, thyme, pepper and salt in a large bowl. Add the warm lentils, carrots, celery, onion and spinach and toss.
+    - Divide among 4 bowls and top with the eggs and feta.
+  tip: Keeps 3 to 4 days refrigerated; add the eggs just before serving if you pack it ahead.
+
+- id: tuna-white-bean-lemon-salad
+  name: Lemony Tuna and White Bean Salad
+  chapter: bowls
+  serves: 2
+  prep_min: 10
+  cook_min: 0
+  main_protein: fish
+  tags: [no-cook, 30-min]
+  intro: Two cans of tuna and one can of beans make a bright, no-cook lunch in ten minutes, Italian-style with lemon and olive oil.
+  ingredients:
+    - {qty: 2, unit: can, item: "light tuna in water (5 oz), drained", food: tuna_canned_water, grams: 240}
+    - {qty: 1, unit: can, item: "white beans (15 oz), rinsed and drained", food: white_beans_canned, grams: 240}
+    - {qty: 2, unit: count, item: "celery ribs, diced", food: celery, grams: 80}
+    - {qty: "1/4", unit: cup, item: "finely diced red onion", food: onion, grams: 40}
+    - {qty: 1, unit: tbsp, item: "olive oil", food: olive_oil, grams: 14}
+    - {qty: 2, unit: tbsp, item: "lemon juice", food: lemon_juice, grams: 30}
+    - {qty: 1, unit: tsp, item: "prepared mustard", food: mustard, grams: 5}
+    - {qty: 1, unit: tsp, item: "dried parsley and black pepper", food: spices, grams: 1}
+    - {qty: 4, unit: cup, item: "chopped romaine lettuce", food: lettuce_romaine, grams: 188}
+  steps:
+    - Whisk the oil, lemon juice, mustard, parsley and pepper in a medium bowl.
+    - Add the tuna, beans, celery and onion and fold gently, leaving some chunks of tuna.
+    - Divide the romaine between 2 plates and spoon the salad on top.
+  tip: The tuna and bean mixture keeps 3 days in the refrigerator; pack the lettuce separately.
+
+- id: greek-yogurt-apple-chicken-salad-lettuce-cups
+  name: Greek Yogurt Apple-Almond Chicken Salad Lettuce Cups
+  chapter: bowls
+  serves: 4
+  prep_min: 15
+  cook_min: 0
+  main_protein: chicken
+  tags: [no-cook, meal-prep]
+  intro: Classic deli chicken salad made lighter with Greek yogurt, with crunchy apple and almonds in every bite.
+  ingredients:
+    - {qty: 3, unit: cup, item: "chopped rotisserie chicken, skin removed", food: rotisserie_chicken, grams: 420}
+    - {qty: "3/4", unit: cup, item: "plain nonfat Greek yogurt", food: greek_yogurt_nonfat, grams: 170}
+    - {qty: 2, unit: tbsp, item: "light mayonnaise", food: mayonnaise_light, grams: 30}
+    - {qty: 1, unit: tbsp, item: "lemon juice", food: lemon_juice, grams: 15}
+    - {qty: 1, unit: tsp, item: "prepared mustard", food: mustard, grams: 5}
+    - {qty: 1, unit: count, item: "medium apple, diced", food: apple, grams: 182}
+    - {qty: 2, unit: count, item: "celery ribs, diced", food: celery, grams: 80}
+    - {qty: "1/4", unit: cup, item: "chopped almonds", food: almonds, grams: 36}
+    - {qty: "1/2", unit: tsp, item: "salt and black pepper", food: salt, grams: 2}
+    - {qty: 12, unit: count, item: "large romaine leaves", food: lettuce_romaine, grams: 240}
+  steps:
+    - Stir the yogurt, mayonnaise, lemon juice, mustard, salt and pepper in a large bowl.
+    - Fold in the chicken, apple, celery and almonds.
+    - Spoon into romaine leaves, 3 per person, and eat like tacos.
+  tip: The chicken salad keeps 3 to 4 days refrigerated. It also makes a good sandwich on whole-wheat bread.
+
+- id: lemon-dill-salmon-salad-sandwiches
+  name: Lemon-Dill Canned Salmon Salad Sandwiches
+  chapter: bowls
+  serves: 2
+  prep_min: 10
+  cook_min: 0
+  main_protein: fish
+  tags: [no-cook, 30-min]
+  intro: Canned salmon is an inexpensive way to eat more fish. Mixed with Greek yogurt, lemon and dill, it makes a fresh, creamy sandwich.
+  ingredients:
+    - {qty: 2, unit: can, item: "pink salmon (5 oz), drained, large bones removed", food: salmon_canned, grams: 240}
+    - {qty: "1/4", unit: cup, item: "plain nonfat Greek yogurt", food: greek_yogurt_nonfat, grams: 57}
+    - {qty: 1, unit: tbsp, item: "lemon juice", food: lemon_juice, grams: 15}
+    - {qty: 1, unit: tsp, item: "dried dill and black pepper", food: spices, grams: 1}
+    - {qty: 1, unit: count, item: "celery rib, diced", food: celery, grams: 40}
+    - {qty: 2, unit: tbsp, item: "sliced green onion", food: green_onion, grams: 12}
+    - {qty: 4, unit: slice, item: "whole-wheat bread", food: bread_whole_wheat, grams: 112}
+    - {qty: 1, unit: count, item: "tomato, sliced", food: tomato, grams: 123}
+    - {qty: 2, unit: count, item: "romaine leaves", food: lettuce_romaine, grams: 40}
+  steps:
+    - Flake the salmon into a bowl with a fork. The soft canned bones can be mashed right in.
+    - Stir in the yogurt, lemon juice, dill, pepper, celery and green onion.
+    - Spread on 2 slices of bread, top with tomato, lettuce and the remaining bread, and cut in half.
+  tip: The salmon salad keeps 2 days refrigerated; assemble sandwiches just before eating.
+
+- id: ground-turkey-taco-salad-bowls
+  name: Ground Turkey Taco Salad with Baked Tortilla Strips
+  chapter: bowls
+  serves: 4
+  prep_min: 15
+  cook_min: 20
+  main_protein: turkey
+  tags: [30-min]
+  intro: All the crunch of a taco salad with oven-crisped corn tortilla strips instead of a fried shell.
+  ingredients:
+    - {qty: 4, unit: count, item: "6-inch corn tortillas, cut in strips", food: tortilla_corn, grams: 104}
+    - {qty: 2, unit: count, item: "sprays of cooking spray", food: cooking_spray, grams: 2}
+    - {qty: "1 1/4", unit: lb, item: "ground turkey (93% lean)", food: ground_turkey_93, grams: 567}
+    - {qty: 1, unit: tbsp, item: "chili powder, cumin, garlic powder and oregano", food: spices, grams: 8}
+    - {qty: "1/2", unit: tsp, item: "salt", food: salt, grams: 3}
+    - {qty: "1/2", unit: cup, item: "tomato sauce", food: tomato_sauce, grams: 122}
+    - {qty: 1, unit: can, item: "pinto beans (15 oz), rinsed and drained", food: pinto_beans_canned, grams: 240}
+    - {qty: 1, unit: count, item: "head romaine lettuce, chopped", food: lettuce_romaine, grams: 300}
+    - {qty: 2, unit: count, item: "medium tomatoes, diced", food: tomato, grams: 246}
+    - {qty: "1/2", unit: cup, item: "shredded cheddar cheese", food: cheddar, grams: 56}
+    - {qty: "1/2", unit: cup, item: "salsa", food: salsa, grams: 130}
+    - {qty: "1/2", unit: cup, item: "plain nonfat Greek yogurt", food: greek_yogurt_nonfat, grams: 113}
+  steps:
+    - Heat the oven to 400°F. Spread the tortilla strips on a baking sheet, mist with cooking spray and bake 8 to 10 minutes, until crisp.
+    - Brown the turkey in a large skillet over medium-high heat, breaking it up, until it reaches 165°F, about 8 minutes.
+    - Stir in the spices, salt, tomato sauce and beans. Simmer 5 minutes, until thick.
+    - Divide the romaine and tomatoes among 4 bowls. Top with the turkey mixture, cheddar, salsa, a spoonful of yogurt and the tortilla strips.
+  tip: Store the meat separately from the greens; refrigerate within 2 hours, keep 3 to 4 days, and reheat to 165°F.
+
+- id: peanut-tofu-edamame-rice-bowls
+  name: Peanut Tofu and Edamame Brown Rice Bowls
+  chapter: bowls
+  serves: 4
+  prep_min: 15
+  cook_min: 40
+  main_protein: tofu
+  tags: [meal-prep]
+  intro: Oven-crisped tofu and edamame with crunchy cabbage and a quick peanut-soy sauce. A meatless bowl with plenty of protein.
+  ingredients:
+    - {qty: 1, unit: cup, item: "long-grain brown rice", food: brown_rice_dry, grams: 185}
+    - {qty: 2, unit: count, item: "blocks firm tofu (14 oz each), pressed and cubed", food: tofu_firm, grams: 794}
+    - {qty: 1, unit: tbsp, item: "vegetable oil", food: vegetable_oil, grams: 14}
+    - {qty: 2, unit: tbsp, item: "low-sodium soy sauce, divided", food: soy_sauce_low_sodium, grams: 32}
+    - {qty: 2, unit: cup, item: "frozen shelled edamame", food: edamame_frozen, grams: 310}
+    - {qty: "1/4", unit: cup, item: "smooth peanut butter", food: peanut_butter, grams: 64}
+    - {qty: 2, unit: tbsp, item: "lime juice", food: lime_juice, grams: 30}
+    - {qty: 1, unit: tbsp, item: "honey", food: honey, grams: 21}
+    - {qty: "1/2", unit: tsp, item: "garlic powder and red pepper flakes", food: spices, grams: 1}
+    - {qty: 2, unit: cup, item: "shredded cabbage", food: cabbage, grams: 140}
+    - {qty: 1, unit: cup, item: "shredded carrot", food: carrot, grams: 110}
+  steps:
+    - Cook the rice according to the package directions, about 40 minutes.
+    - Heat the oven to 425°F. Toss the tofu with the oil and 1 tablespoon soy sauce, spread on a parchment-lined sheet pan and bake 25 to 30 minutes, turning once, until golden.
+    - Cook the edamame in boiling water 4 minutes and drain.
+    - Whisk the peanut butter, remaining soy sauce, lime juice, honey, spices and 3 tablespoons hot water until smooth.
+    - Divide the rice, tofu, edamame, cabbage and carrot among 4 bowls and drizzle with peanut sauce.
+  tip: Keeps 4 days refrigerated; reheat the rice and tofu to 165°F and add the cabbage after.
+
+- id: beef-black-bean-sweet-potato-power-bowls
+  name: Beef, Black Bean and Roasted Sweet Potato Power Bowls
+  chapter: bowls
+  serves: 4
+  prep_min: 15
+  cook_min: 30
+  main_protein: beef
+  tags: [meal-prep]
+  intro: Smoky lean ground beef, roasted sweet potato and quinoa with a cool yogurt topping. Filling, colorful and easy to pack.
+  ingredients:
+    - {qty: 2, unit: count, item: "medium sweet potatoes, cubed", food: sweet_potato, grams: 260}
+    - {qty: 1, unit: tbsp, item: "olive oil, divided", food: olive_oil, grams: 14}
+    - {qty: "3/4", unit: cup, item: "quinoa, rinsed", food: quinoa_dry, grams: 128}
+    - {qty: 1, unit: lb, item: "lean ground beef (93% lean)", food: ground_beef_93, grams: 454}
+    - {qty: 1, unit: tbsp, item: "smoked paprika, cumin and chili powder", food: spices, grams: 8}
+    - {qty: "3/4", unit: tsp, item: "salt, divided", food: salt, grams: 4.5}
+    - {qty: 1, unit: can, item: "black beans (15 oz), rinsed and drained", food: black_beans_canned, grams: 240}
+    - {qty: 4, unit: cup, item: "chopped kale", food: kale, grams: 84}
+    - {qty: "1/2", unit: cup, item: "salsa", food: salsa, grams: 130}
+    - {qty: "1/2", unit: cup, item: "plain nonfat Greek yogurt", food: greek_yogurt_nonfat, grams: 113}
+  steps:
+    - Heat the oven to 425°F. Toss the sweet potatoes with half the oil and 1/4 teaspoon salt and roast 25 minutes, until tender.
+    - Simmer the quinoa in 1 1/2 cups water, covered, 15 minutes, until absorbed.
+    - Brown the beef in a large skillet over medium-high heat until it reaches 160°F, about 7 minutes. Stir in the spices, remaining salt and the beans and cook 2 minutes.
+    - Push the beef aside, add the remaining oil and the kale, and stir 2 minutes, until wilted.
+    - Divide the quinoa, sweet potatoes, beef and beans, and kale among 4 bowls. Top with salsa and yogurt.
+  tip: Refrigerate within 2 hours for up to 4 days; reheat to 165°F and add the yogurt after warming.
+
+- id: turkey-egg-cheddar-lunch-protein-boxes
+  name: Deli Turkey, Egg and Cheddar Lunch Protein Boxes
+  chapter: bowls
+  serves: 4
+  prep_min: 20
+  cook_min: 12
+  main_protein: mixed
+  tags: [meal-prep, make-ahead]
+  intro: A homemade version of the coffee-shop protein box for a fraction of the price. Pack four on Sunday and lunch is done.
+  ingredients:
+    - {qty: 8, unit: count, item: "large eggs", food: egg, grams: 400}
+    - {qty: 12, unit: oz, item: "sliced deli turkey breast", food: turkey_breast_deli, grams: 340}
+    - {qty: 4, unit: oz, item: "cheddar cheese, cubed", food: cheddar, grams: 113}
+    - {qty: 2, unit: count, item: "medium apples, sliced", food: apple, grams: 364}
+    - {qty: 2, unit: count, item: "large carrots, cut in sticks", food: carrot, grams: 144}
+    - {qty: 1, unit: count, item: "cucumber, sliced", food: cucumber, grams: 300}
+    - {qty: 4, unit: tsp, item: "prepared mustard, for dipping", food: mustard, grams: 20}
+    - {qty: 1, unit: tsp, item: "lemon juice", food: lemon_juice, grams: 5}
+  steps:
+    - Cover the eggs with water in a saucepan, bring to a boil, cover, remove from the heat and let stand 12 minutes. Cool in ice water and peel.
+    - Toss the apple slices with lemon juice so they don't brown.
+    - Roll the turkey slices. Divide the eggs (2 per box), turkey, cheddar, apple, carrots, cucumber and mustard among 4 containers.
+    - Cover and refrigerate until lunch.
+  tip: Keep the boxes refrigerated and eat within 3 to 4 days; pack with an ice pack if they travel.
+
+- id: buffalo-chicken-wraps-yogurt-ranch
+  name: Buffalo Chicken Wraps with Greek Yogurt Ranch
+  chapter: bowls
+  serves: 4
+  prep_min: 15
+  cook_min: 15
+  main_protein: chicken
+  tags: [30-min]
+  intro: Tangy hot-sauce chicken rolled up with crisp lettuce, carrots and a cool homemade ranch made from Greek yogurt.
+  ingredients:
+    - {qty: 1, unit: lb, item: "boneless skinless chicken breast", food: chicken_breast, grams: 454}
+    - {qty: 1, unit: tsp, item: "vegetable oil", food: vegetable_oil, grams: 5}
+    - {qty: "1/3", unit: cup, item: "hot sauce", food: hot_sauce, grams: 80}
+    - {qty: 1, unit: tsp, item: "butter, melted", food: butter, grams: 5}
+    - {qty: "1/2", unit: cup, item: "plain nonfat Greek yogurt", food: greek_yogurt_nonfat, grams: 113}
+    - {qty: 1, unit: tsp, item: "dried dill, garlic powder and onion powder", food: spices, grams: 2}
+    - {qty: 1, unit: tsp, item: "lemon juice", food: lemon_juice, grams: 5}
+    - {qty: 1, unit: pinch, item: "salt", food: salt, grams: 1}
+    - {qty: 4, unit: count, item: "10-inch flour tortillas", food: tortilla_flour, grams: 280}
+    - {qty: 2, unit: cup, item: "shredded romaine", food: lettuce_romaine, grams: 94}
+    - {qty: 1, unit: cup, item: "shredded carrot", food: carrot, grams: 110}
+    - {qty: 2, unit: count, item: "celery ribs, thinly sliced", food: celery, grams: 80}
+  steps:
+    - Pound the chicken to an even 3/4-inch thickness. Cook in the oil in a skillet over medium-high heat, 5 to 6 minutes per side, until it reaches 165°F. Rest 5 minutes and slice.
+    - Toss the warm chicken with the hot sauce and melted butter.
+    - Stir the yogurt, dill, garlic powder, onion powder, lemon juice and salt for the ranch.
+    - Spread each tortilla with ranch, add lettuce, carrot, celery and chicken, fold in the sides and roll up.
+  tip: Cooked buffalo chicken keeps 3 to 4 days; roll the wraps fresh so the tortillas stay soft.
+
+- id: blackened-tilapia-fish-taco-bowls
+  name: Blackened Tilapia Fish Taco Bowls with Lime Slaw
+  chapter: bowls
+  serves: 4
+  prep_min: 15
+  cook_min: 20
+  main_protein: fish
+  tags: [30-min]
+  intro: Mild tilapia gets a spicy homemade blackening rub and a crunchy lime cabbage slaw, served over rice.
+  ingredients:
+    - {qty: 1, unit: cup, item: "long-grain white rice", food: white_rice_dry, grams: 185}
+    - {qty: "1 1/2", unit: lb, item: "tilapia fillets", food: tilapia, grams: 680}
+    - {qty: 1, unit: tbsp, item: "smoked paprika, garlic powder, thyme and cayenne", food: spices, grams: 8}
+    - {qty: "1/2", unit: tsp, item: "salt", food: salt, grams: 3}
+    - {qty: 1, unit: tbsp, item: "vegetable oil", food: vegetable_oil, grams: 14}
+    - {qty: 3, unit: cup, item: "shredded cabbage", food: cabbage, grams: 210}
+    - {qty: 3, unit: tbsp, item: "lime juice, divided", food: lime_juice, grams: 45}
+    - {qty: 1, unit: cup, item: "frozen corn, thawed", food: corn_frozen, grams: 140}
+    - {qty: "1/2", unit: cup, item: "plain nonfat Greek yogurt", food: greek_yogurt_nonfat, grams: 113}
+    - {qty: 1, unit: count, item: "avocado, sliced", food: avocado, grams: 150}
+    - {qty: "1/4", unit: cup, item: "chopped cilantro", food: cilantro, grams: 4}
+  steps:
+    - Cook the rice according to the package directions.
+    - Toss the cabbage with 2 tablespoons lime juice and a pinch of salt. Stir the remaining lime juice into the yogurt.
+    - Pat the fish dry and rub both sides with the spices and remaining salt.
+    - Heat the oil in a large skillet over medium-high heat. Cook the fish 3 to 4 minutes per side, until it flakes easily and reaches 145°F. Warm the corn in the same pan for 2 minutes.
+    - Divide the rice, slaw, corn and fish among 4 bowls. Top with avocado, lime yogurt and cilantro.
+
+- id: edamame-two-bean-quinoa-salad-feta
+  name: Edamame, Black Bean and Kidney Bean Quinoa Salad with Feta
+  chapter: bowls
+  serves: 4
+  prep_min: 20
+  cook_min: 15
+  main_protein: beans
+  tags: [meal-prep, make-ahead]
+  intro: A meatless, make-ahead salad with three kinds of beans, quinoa and a zippy lime-cumin dressing. It holds up in the refrigerator all week.
+  ingredients:
+    - {qty: 1, unit: cup, item: "quinoa, rinsed", food: quinoa_dry, grams: 170}
+    - {qty: 3, unit: cup, item: "frozen shelled edamame", food: edamame_frozen, grams: 465}
+    - {qty: 1, unit: can, item: "black beans (15 oz), rinsed and drained", food: black_beans_canned, grams: 240}
+    - {qty: 1, unit: can, item: "kidney beans (15 oz), rinsed and drained", food: kidney_beans_canned, grams: 240}
+    - {qty: 1, unit: cup, item: "frozen corn, thawed", food: corn_frozen, grams: 140}
+    - {qty: 1, unit: count, item: "red bell pepper, diced", food: bell_pepper, grams: 150}
+    - {qty: "1/4", unit: cup, item: "chopped cilantro", food: cilantro, grams: 4}
+    - {qty: "3/4", unit: cup, item: "crumbled feta cheese", food: feta, grams: 113}
+    - {qty: 2, unit: tbsp, item: "olive oil", food: olive_oil, grams: 27}
+    - {qty: "1/4", unit: cup, item: "lime juice", food: lime_juice, grams: 61}
+    - {qty: 1, unit: tsp, item: "ground cumin and chili powder", food: spices, grams: 2}
+    - {qty: "1/2", unit: tsp, item: "salt", food: salt, grams: 3}
+  steps:
+    - Simmer the quinoa in 2 cups water, covered, 15 minutes, until absorbed. Spread out to cool.
+    - Cook the edamame in boiling water 4 minutes, then drain and rinse with cold water.
+    - Whisk the oil, lime juice, cumin, chili powder and salt in a large bowl.
+    - Add the quinoa, edamame, black beans, kidney beans, corn, bell pepper and cilantro, and toss well.
+    - Fold in the feta. Serve chilled or at room temperature.
+  tip: Keeps 4 days refrigerated; stir and add a squeeze of lime before serving.

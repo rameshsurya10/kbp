@@ -1,0 +1,259 @@
+# Chapter: Snacks & Sweet Treats (chapter key: snacks)
+# Portions here are snack-meal sized so every serving still reaches 25 g protein or more.
+# For every ingredient, `grams` is the TOTAL weight used in the recipe, including `count` items.
+
+- id: cottage-cheese-chocolate-mousse
+  name: Blender Cottage Cheese Chocolate Mousse
+  chapter: snacks
+  serves: 2
+  prep_min: 5
+  cook_min: 0
+  main_protein: dairy
+  tags: [no-cook, make-ahead]
+  intro: Blended smooth, cottage cheese turns into a thick, chocolaty pudding nobody would guess at. Each bowl is a filling snack-meal rather than a few dainty spoonfuls.
+  ingredients:
+    - {qty: 2, unit: cup, item: "2% cottage cheese", food: cottage_cheese_2, grams: 452}
+    - {qty: 1/2, unit: cup, item: "plain nonfat Greek yogurt", food: greek_yogurt_nonfat, grams: 114}
+    - {qty: 3, unit: tbsp, item: "unsweetened cocoa powder", food: cocoa_powder, grams: 15}
+    - {qty: 2, unit: tbsp, item: "maple syrup", food: maple_syrup, grams: 40}
+    - {qty: 1, unit: tsp, item: "vanilla extract", food: vanilla, grams: 4}
+    - {qty: 1, unit: pinch, item: "salt", food: salt, grams: 0.5}
+    - {qty: 1, unit: tbsp, item: "semisweet chocolate chips, for topping", food: chocolate_chips, grams: 11}
+  steps:
+    - Put the cottage cheese, yogurt, cocoa, maple syrup, vanilla and salt in a blender or food processor.
+    - Blend 1 to 2 minutes, scraping down the sides, until completely smooth with no curds left.
+    - Taste and blend in a little more maple syrup if you like it sweeter.
+    - Spoon into two bowls or jars, top with the chocolate chips, and chill at least 30 minutes to thicken.
+    - Keep covered in the refrigerator and eat within 3 days.
+
+- id: strawberry-peanut-butter-yogurt-bark
+  name: Strawberry-Peanut Butter Greek Yogurt Bark
+  chapter: snacks
+  serves: 2
+  prep_min: 10
+  cook_min: 0
+  main_protein: dairy
+  tags: [freezer, no-cook, make-ahead]
+  intro: A frozen sheet of thick yogurt swirled with peanut butter and studded with berries, almonds and chocolate. Half the pan makes a cool, filling snack-meal.
+  ingredients:
+    - {qty: 2, unit: cup, item: "plain nonfat Greek yogurt", food: greek_yogurt_nonfat, grams: 454}
+    - {qty: 1, unit: tbsp, item: "honey", food: honey, grams: 21}
+    - {qty: 1/2, unit: tsp, item: "vanilla extract", food: vanilla, grams: 2}
+    - {qty: 2, unit: tbsp, item: "smooth peanut butter, warmed", food: peanut_butter, grams: 32}
+    - {qty: 1/2, unit: cup, item: "sliced strawberries", food: strawberries, grams: 83}
+    - {qty: 2, unit: tbsp, item: "chopped almonds", food: almonds, grams: 18}
+    - {qty: 1, unit: tbsp, item: "semisweet chocolate chips", food: chocolate_chips, grams: 11}
+  steps:
+    - Line a quarter sheet pan or 9 x 13-inch dish with parchment paper.
+    - Stir the yogurt, honey and vanilla together and spread it about 1/4 inch thick on the parchment.
+    - Drop small spoonfuls of the warmed peanut butter over the yogurt and drag a knife through to swirl.
+    - Scatter the strawberries, almonds and chocolate chips evenly over the top and press them in lightly.
+    - Freeze until firm, at least 3 hours, then break into pieces. Let sit 5 minutes before eating. Store in a freezer bag for up to 1 month.
+  tip: Blueberries or diced banana work in place of the strawberries.
+
+- id: blueberry-almond-greek-yogurt-parfait
+  name: Blueberry-Almond Greek Yogurt Parfait
+  chapter: snacks
+  serves: 1
+  prep_min: 5
+  cook_min: 0
+  main_protein: dairy
+  tags: [no-cook, make-ahead]
+  intro: Layers of thick Greek yogurt, berries and a crunchy oat-and-almond topping. Built in a jar, it travels well and makes a filling snack-meal.
+  ingredients:
+    - {qty: 1, unit: cup, item: "plain nonfat Greek yogurt", food: greek_yogurt_nonfat, grams: 227}
+    - {qty: 1/2, unit: cup, item: "frozen blueberries, thawed", food: blueberries_frozen, grams: 78}
+    - {qty: 1/4, unit: cup, item: "old-fashioned rolled oats", food: rolled_oats, grams: 20}
+    - {qty: 2, unit: tbsp, item: "chopped almonds", food: almonds, grams: 18}
+    - {qty: 1, unit: tsp, item: "chia seeds", food: chia_seeds, grams: 4}
+    - {qty: 1, unit: tsp, item: "honey", food: honey, grams: 7}
+    - {qty: 1, unit: pinch, item: "ground cinnamon", food: spices, grams: 0.5}
+  steps:
+    - Mix the oats and almonds. For extra crunch, you can toast them in a dry skillet over medium heat, stirring, for 3 to 4 minutes, then let them cool.
+    - Stir the honey and cinnamon into the yogurt.
+    - In a jar or glass, layer half the yogurt, half the blueberries and half the oat mixture. Repeat the layers and finish with the chia seeds.
+    - Eat right away, or cover and refrigerate up to 1 day; the topping softens as it sits.
+  tip: Toast a big batch of the oat-almond topping and keep it in a jar for a week of parfaits.
+
+- id: garlic-dill-cottage-cheese-dip-vegetables
+  name: Garlic-Dill Cottage Cheese Dip with Crunchy Vegetables
+  chapter: snacks
+  serves: 2
+  prep_min: 15
+  cook_min: 0
+  main_protein: dairy
+  tags: [no-cook, make-ahead]
+  intro: A creamy, ranch-style dip blended from cottage cheese and Parmesan, served with a big pile of raw vegetables. Half the batch is a filling snack-meal.
+  ingredients:
+    - {qty: 2, unit: cup, item: "2% cottage cheese", food: cottage_cheese_2, grams: 452}
+    - {qty: 1/4, unit: cup, item: "grated Parmesan", food: parmesan, grams: 25}
+    - {qty: 1, unit: tbsp, item: "fresh lemon juice", food: lemon_juice, grams: 15}
+    - {qty: 1, unit: clove, item: "garlic, grated", food: garlic, grams: 3}
+    - {qty: 2, unit: tsp, item: "dried dill", food: spices, grams: 2}
+    - {qty: 1/2, unit: tsp, item: "onion powder", food: spices, grams: 1}
+    - {qty: 1/4, unit: tsp, item: "black pepper", food: spices, grams: 0.5}
+    - {qty: 2, unit: count, item: "medium carrots, cut in sticks", food: carrot, grams: 122}
+    - {qty: 1, unit: count, item: "medium cucumber, sliced", food: cucumber, grams: 200}
+    - {qty: 1, unit: count, item: "red bell pepper, cut in strips", food: bell_pepper, grams: 120}
+  steps:
+    - Put the cottage cheese, Parmesan, lemon juice, garlic, dill, onion powder and pepper in a blender or food processor.
+    - Blend until smooth and creamy, about 1 minute, scraping down the sides once.
+    - Spoon into a bowl, cover, and chill at least 20 minutes so the flavors blend.
+    - Serve with the carrots, cucumber and bell pepper for dipping. Keep leftover dip covered in the refrigerator up to 3 days.
+  tip: For a chunkier dip, stir the seasonings into the cottage cheese by hand instead of blending.
+
+- id: spinach-cheddar-egg-white-bites
+  name: Spinach and Cheddar Egg White Bites
+  chapter: snacks
+  serves: 3
+  prep_min: 10
+  cook_min: 22
+  main_protein: eggs
+  tags: [make-ahead, freezer, meal-prep]
+  intro: Fluffy little muffin-tin egg bites made with egg whites, cottage cheese and sharp cheddar. Four bites make a filling snack-meal you can grab from the refrigerator.
+  ingredients:
+    - {qty: 2, unit: cup, item: "liquid egg whites (carton) or whites of about 14 large eggs", food: egg_white, grams: 486}
+    - {qty: 2, unit: count, item: "large eggs", food: egg, grams: 100}
+    - {qty: 1/2, unit: cup, item: "2% cottage cheese", food: cottage_cheese_2, grams: 113}
+    - {qty: 1/2, unit: cup, item: "shredded sharp cheddar", food: cheddar, grams: 56}
+    - {qty: 1, unit: cup, item: "fresh spinach, chopped", food: spinach, grams: 30}
+    - {qty: 1/2, unit: cup, item: "diced red bell pepper", food: bell_pepper, grams: 75}
+    - {qty: 2, unit: count, item: "green onions, sliced", food: green_onion, grams: 30}
+    - {qty: 1/4, unit: tsp, item: "salt", food: salt, grams: 1.5}
+    - {qty: 1/4, unit: tsp, item: "black pepper", food: spices, grams: 0.5}
+    - {qty: 1, unit: count, item: "spray of cooking spray", food: cooking_spray, grams: 1}
+  steps:
+    - Heat the oven to 350°F and coat a 12-cup muffin tin with cooking spray.
+    - Whisk the egg whites, eggs, cottage cheese, salt and pepper in a large measuring cup until blended.
+    - Divide the spinach, bell pepper, green onions and cheddar among the muffin cups, then pour the egg mixture over them.
+    - Bake 20 to 22 minutes, until the centers are set and read 160°F. Cool 5 minutes, then run a knife around each bite to release.
+    - Refrigerate within 2 hours and keep up to 4 days, or freeze up to 2 months. Reheat in the microwave until steaming hot, 165°F.
+  tip: Swap the spinach and pepper for chopped leftover broccoli or mushrooms.
+
+- id: peanut-butter-yogurt-dip-apple
+  name: Peanut Butter Greek Yogurt Dip with Apple Slices
+  chapter: snacks
+  serves: 1
+  prep_min: 5
+  cook_min: 0
+  main_protein: dairy
+  tags: [no-cook, 30-min]
+  intro: Thick Greek yogurt whipped with peanut butter and a touch of honey makes a sweet, creamy dip for crisp apple slices. It's a filling snack-meal, not a nibble.
+  ingredients:
+    - {qty: 1, unit: cup, item: "plain nonfat Greek yogurt", food: greek_yogurt_nonfat, grams: 227}
+    - {qty: 2, unit: tbsp, item: "smooth peanut butter", food: peanut_butter, grams: 32}
+    - {qty: 1, unit: tsp, item: "honey", food: honey, grams: 7}
+    - {qty: 1/4, unit: tsp, item: "ground cinnamon", food: spices, grams: 0.5}
+    - {qty: 1, unit: count, item: "medium apple, cored and sliced", food: apple, grams: 182}
+    - {qty: 1, unit: tsp, item: "fresh lemon juice", food: lemon_juice, grams: 5}
+  steps:
+    - Stir the yogurt, peanut butter, honey and cinnamon together until smooth. If the peanut butter is stiff, warm it for 10 seconds in the microwave first.
+    - Toss the apple slices with the lemon juice so they don't brown.
+    - Serve the dip in a bowl with the apple slices alongside.
+    - Covered dip keeps in the refrigerator up to 3 days.
+  tip: Pears or banana chunks are good dippers too.
+
+- id: no-bake-strawberry-cheesecake-cups
+  name: No-Bake Strawberry Cheesecake Cups
+  chapter: snacks
+  serves: 3
+  prep_min: 15
+  cook_min: 5
+  main_protein: dairy
+  tags: [make-ahead]
+  intro: A toasted oat crumble on the bottom, a tangy cheesecake filling blended from cottage cheese and yogurt, and fresh strawberries on top. Each cup is a generous snack-meal-sized dessert.
+  ingredients:
+    - {qty: 1/2, unit: cup, item: "old-fashioned rolled oats", food: rolled_oats, grams: 40}
+    - {qty: 1, unit: tbsp, item: "butter, melted", food: butter, grams: 14}
+    - {qty: 1, unit: tbsp, item: "brown sugar", food: brown_sugar, grams: 13}
+    - {qty: 1, unit: pinch, item: "ground cinnamon", food: spices, grams: 0.5}
+    - {qty: 2, unit: cup, item: "2% cottage cheese", food: cottage_cheese_2, grams: 452}
+    - {qty: 1, unit: cup, item: "plain nonfat Greek yogurt", food: greek_yogurt_nonfat, grams: 227}
+    - {qty: 4, unit: oz, item: "light cream cheese, softened", food: cream_cheese_light, grams: 113}
+    - {qty: 2, unit: tbsp, item: "honey", food: honey, grams: 42}
+    - {qty: 1, unit: tsp, item: "vanilla extract", food: vanilla, grams: 4}
+    - {qty: 1, unit: tbsp, item: "fresh lemon juice", food: lemon_juice, grams: 15}
+    - {qty: 1, unit: cup, item: "sliced strawberries", food: strawberries, grams: 166}
+  steps:
+    - Toast the oats in a dry skillet over medium heat, stirring, for 4 to 5 minutes, until golden. Off the heat, stir in the melted butter, brown sugar and cinnamon. Divide among three jars or glasses and press down lightly.
+    - Blend the cottage cheese, yogurt, cream cheese, honey, vanilla and lemon juice in a blender or food processor until completely smooth, 1 to 2 minutes.
+    - Spoon the filling over the crumble and smooth the tops.
+    - Cover and chill at least 2 hours to firm up. Top with the strawberries just before serving.
+    - Keep covered in the refrigerator up to 3 days.
+  tip: Thawed frozen berries, mashed with a fork, make a quick sauce when strawberries are out of season.
+
+- id: soy-lime-edamame-egg-snack-bowl
+  name: Soy-Lime Edamame and Egg Snack Bowl
+  chapter: snacks
+  serves: 2
+  prep_min: 5
+  cook_min: 12
+  main_protein: beans
+  tags: [30-min, make-ahead]
+  intro: Warm shelled edamame tossed with soy sauce, lime and garlic, topped with a sliced hard-cooked egg. It's a savory, filling snack-meal that comes together from the freezer.
+  ingredients:
+    - {qty: 3, unit: cup, item: "frozen shelled edamame", food: edamame_frozen, grams: 465}
+    - {qty: 2, unit: count, item: "large eggs", food: egg, grams: 100}
+    - {qty: 1, unit: tbsp, item: "low-sodium soy sauce", food: soy_sauce_low_sodium, grams: 16}
+    - {qty: 1, unit: tbsp, item: "fresh lime juice", food: lime_juice, grams: 15}
+    - {qty: 1, unit: clove, item: "garlic, grated", food: garlic, grams: 3}
+    - {qty: 1/4, unit: tsp, item: "red pepper flakes", food: spices, grams: 0.5}
+    - {qty: 1, unit: count, item: "green onion, sliced", food: green_onion, grams: 15}
+  steps:
+    - Put the eggs in a small saucepan, cover with cold water, and bring to a boil. Cover, turn off the heat, and let stand 11 minutes, then move them to ice water. Peel and slice.
+    - Meanwhile, cook the edamame in boiling water for 4 to 5 minutes, until hot and tender, and drain.
+    - Toss the warm edamame with the soy sauce, lime juice, garlic and red pepper flakes.
+    - Divide between two bowls and top with the sliced eggs and green onion.
+    - Refrigerate leftovers within 2 hours and eat within 3 days; it's good cold, too.
+  tip: Cook a few extra eggs at the same time and keep them in the refrigerator, unpeeled, for up to a week.
+
+- id: tuna-salad-stuffed-cucumber-boats
+  name: Tuna Salad Stuffed Cucumber Boats
+  chapter: snacks
+  serves: 2
+  prep_min: 15
+  cook_min: 0
+  main_protein: fish
+  tags: [no-cook, 30-min]
+  intro: Crisp cucumber halves hollowed out and piled with a lemony tuna salad made lighter with Greek yogurt. It's a crunchy, filling snack-meal with no bread needed.
+  ingredients:
+    - {qty: 2, unit: can, item: "(5 oz each) light tuna in water, drained", food: tuna_canned_water, grams: 226}
+    - {qty: 1/4, unit: cup, item: "plain nonfat Greek yogurt", food: greek_yogurt_nonfat, grams: 57}
+    - {qty: 1, unit: tbsp, item: "light mayonnaise", food: mayonnaise_light, grams: 15}
+    - {qty: 1, unit: tsp, item: "yellow mustard", food: mustard, grams: 5}
+    - {qty: 1, unit: tbsp, item: "fresh lemon juice", food: lemon_juice, grams: 15}
+    - {qty: 1, unit: count, item: "celery rib, finely diced", food: celery, grams: 40}
+    - {qty: 1, unit: count, item: "green onion, sliced", food: green_onion, grams: 15}
+    - {qty: 1/4, unit: tsp, item: "black pepper", food: spices, grams: 0.5}
+    - {qty: 2, unit: count, item: "large cucumbers", food: cucumber, grams: 600}
+  steps:
+    - Stir the yogurt, mayonnaise, mustard, lemon juice and pepper together in a bowl.
+    - Add the drained tuna, celery and green onion and mix gently with a fork.
+    - Cut the cucumbers in half lengthwise and scoop out the seeds with a spoon to make boats.
+    - Fill the cucumber halves with the tuna salad and serve right away.
+    - Keep leftover tuna salad covered in the refrigerator, separate from the cucumbers, and eat within 3 days.
+  tip: Light tuna in water is usually the lowest-priced canned fish on the shelf; buy it by the case when it goes on sale.
+
+- id: cottage-cheese-pizza-bowl
+  name: Warm Cottage Cheese Pizza Bowl
+  chapter: snacks
+  serves: 1
+  prep_min: 5
+  cook_min: 3
+  main_protein: dairy
+  tags: [30-min]
+  intro: Everything you love on top of a pizza, baked over a base of cottage cheese in the microwave. Bubbly, cheesy and ready in minutes, it's a hot, filling snack-meal.
+  ingredients:
+    - {qty: 1, unit: cup, item: "2% cottage cheese", food: cottage_cheese_2, grams: 226}
+    - {qty: 1/4, unit: cup, item: "canned tomato sauce", food: tomato_sauce, grams: 61}
+    - {qty: 1/4, unit: cup, item: "shredded part-skim mozzarella", food: mozzarella_part_skim, grams: 28}
+    - {qty: 1/4, unit: cup, item: "sliced mushrooms", food: mushrooms, grams: 18}
+    - {qty: 2, unit: tbsp, item: "diced green bell pepper", food: bell_pepper, grams: 19}
+    - {qty: 1/2, unit: tsp, item: "dried Italian seasoning", food: spices, grams: 0.5}
+    - {qty: 1, unit: pinch, item: "red pepper flakes", food: spices, grams: 0.2}
+  steps:
+    - Spread the cottage cheese in a microwave-safe bowl.
+    - Stir the Italian seasoning into the tomato sauce and spoon it over the cottage cheese.
+    - Top with the mushrooms, bell pepper and mozzarella.
+    - Microwave on high 2 to 3 minutes, until the cheese is melted and bubbling and the center is steaming hot. Sprinkle with red pepper flakes and let stand 1 minute before eating; the bowl will be hot.
+  tip: Scoop it up with a few whole-wheat crackers or a slice of toast if you want it more like the real thing.

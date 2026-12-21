@@ -1,0 +1,194 @@
+{
+  "ex1-01.png": {
+    "shows": "fillet weld gauge on a T-joint: convex fillet, legs 3/8 in. (base) x 1/4 in. (upright); leg blade 3/8 in.",
+    "reading": "undersize: upright leg 1/4 (gap 1/8 at that toe). Fillet size (smaller leg) = 1/4 in.",
+    "ps1": "REJECT - PS-1 6.6(a): size 1/4 in. is 1/8 in. under nominal 3/8 in. (more than 1/16 in.)",
+    "notes": "Question must state the nominal (drawing) size: 3/8 in. Blade size is stamped on the drawn blade. Drawing scale is enlarged, not 1:1."
+  },
+  "ex1-02.png": {
+    "shows": "fillet weld gauge on a T-joint: concave fillet, equal legs 3/8 in., actual throat 0.221 in.; throat blade 5/16 in.",
+    "reading": "feet seated and tip touches the face - FITS",
+    "ps1": "ACCEPT - PS-1 6.7 concave rule: actual throat 0.2210 in. vs 0.707 x 5/16 = 0.2209 in. (exactly at the limit)",
+    "notes": "Question must state the nominal (drawing) size: 5/16 in. Blade size is stamped on the drawn blade. Drawing scale is enlarged, not 1:1. Throat blade tip sits at 0.707 x blade size from the root (nominal throat)."
+  },
+  "ex1-03.png": {
+    "shows": "fillet section (T view) with horizontal & vertical leg scales, 1/16 in.",
+    "reading": "horizontal leg = 7/16 in.; vertical leg = 3/8 in.; size = 3/8 in.",
+    "ps1": "ACCEPT - PS-1 6.6: size 3/8 in. >= nominal 3/8 in. (oversize acceptable, 6.6(c))",
+    "notes": "Nominal label is the question input, not the answer. Nominal 3/8 in. is printed in the picture."
+  },
+  "ex1-04.png": {
+    "shows": "convex fillet, face up; W scale (1/16 in.) above, C scale (1/32 in.) right",
+    "reading": "W = 5/8 in.; C = 1/8 in.",
+    "ps1": "ACCEPT - W in row up to 3/4 -> max C 1/8; C 1/8 <= limit: ACCEPT (PS-1 6.7)",
+    "notes": "C is read where the dashed line from the face crown meets the right-hand scale (zero = dashed toe-to-toe line). Nothing for the question to state: W and C are both read."
+  },
+  "ex1-05.png": {
+    "shows": "convex fillet, face up; W scale (1/16 in.) above, C scale (1/32 in.) right",
+    "reading": "W = 5/16 in.; C = 3/32 in.",
+    "ps1": "REJECT - W in row up to 3/8 -> max C 1/16; C 3/32 > limit: REJECT (PS-1 6.7)",
+    "notes": "C is read where the dashed line from the face crown meets the right-hand scale (zero = dashed toe-to-toe line). Nothing for the question to state: W and C are both read."
+  },
+  "ex1-06.png": {
+    "shows": "enlarged section at a weld toe with an undercut groove; depth scale 1/32 in.",
+    "reading": "undercut depth = 1/8 in.",
+    "ps1": "REJECT - over 1/16 in.: REJECT at any length (PS-1 6.4(c))",
+    "notes": "Scale zero is level with the base-metal surface (dashed); read downward. No length is needed: over 1/16 in. rejects at any length."
+  },
+  "ex1-07.png": {
+    "shows": "plan view of a 20 in. fillet with undercut segments; inch scale",
+    "reading": "weld length 20 in.; segments: 2 to 2-1/2 in. (1/2 long, 1/16 deep); 6 to 8 in. (2 long, 1/32 deep); 11-1/2 to 12 in. (1/2 long, 1/16 deep); 15 to 16 in. (1 long, 1/16 deep)",
+    "ps1": "REJECT - over-1/32-to-1/16 undercut: first 12 in. = 1 in.; worst 12 in. window = 1-1/2 in. vs 1 in. max -> REJECT (PS-1 6.4(b)); 1/32 in. segments are acceptable at any length (6.4(a))",
+    "notes": "Depth labels are question inputs; lengths are read from the scale via the dashed lines. Sliding-window trap: the first 12 in. holds exactly 1 in. (looks acceptable) but the window from 8 to 20 in. holds 1-1/2 in."
+  },
+  "ex1-08.png": {
+    "shows": "plan view of a 22 in. fillet with undersize zones; inch scale",
+    "reading": "weld length 22 in.; zones: 5 to 6-1/2 in. (1-1/2 long, 1/16 under); 14 to 14-1/2 in. (1/2 long, 1/16 under)",
+    "ps1": "ACCEPT - total undersize 2 in. vs 10% x 22 = 2.2 in. -> ACCEPT (PS-1 6.6)",
+    "notes": "Amount-under labels are question inputs; lengths and positions come from the scale. Question must state the nominal size is the drawing size and that these are the only undersize zones."
+  },
+  "ex1-09.png": {
+    "shows": "plate groove weld in section (3/8 in. plates); rule with 1/32 in. graduations, zero at the plate surface",
+    "reading": "face reinforcement = 7/32 in.",
+    "ps1": "REJECT — PS-1 6.8: face reinforcement flush to 1/8 in.",
+    "notes": "Face (6.8) question only; the small root bead is not measured and PS-1 has no plate-root rule."
+  },
+  "ex1-10.png": {
+    "shows": "pipe groove weld, longitudinal section, ID at the bottom, root concavity; rule zero at the ID, projection lines from the top of the concavity and the top of the cap",
+    "reading": "concavity = 1/16 in.; top of cap reads 7/16 in.; weld thickness = 7/16 - 1/16 = 3/8 in.; wall 3/8 in.",
+    "ps1": "ACCEPT (exactly on the limit) — PS-1 6.9(b): concavity 1/16 in. ≤ 1/16 in. and weld thickness 3/8 in. ≥ 3/8 in. wall",
+    "notes": "Wall thickness 3/8 in. is printed in the picture. Ask for the concavity, the weld thickness, or the 6.9(b) verdict."
+  },
+  "ex1-11.png": {
+    "shows": "WPS-01 single-V fit-up with backing; arc scale (1° graduations, 0° = vertical) centered where the extended bevel faces meet",
+    "reading": "left bevel 18°, right bevel 21°; groove angle 39°",
+    "ps1": "REJECT — PS-1 4.2 allows 40° to 55° for the 45° WPS-01 groove",
+    "notes": "Question must say the joint is to WPS-01 (Exhibit B-1, 45° groove). Groove angle = sum of the two bevel readings."
+  },
+  "ex1-12.png": {
+    "shows": "T-joint fit-up before welding, 3/8 in. fillet required both sides (printed); rule with 1/32 in. graduations, zero on the base plate",
+    "reading": "root gap = 5/32 in.",
+    "ps1": "ACCEPT ONLY WITH LARGER WELD — PS-1 4.3: increase the leg by the gap, 3/8 + 5/32 = 17/32 in.",
+    "notes": "Ask for the gap, the 4.3 action, or the leg size now required."
+  },
+  "ex1-13.png": {
+    "shows": "plan view of a 5 in. fillet weld with surface pores, rule along the weld",
+    "reading": "counted pores (diameter at in. from start): 1/16 at 0.75, 3/32 at 2.25, 3/32 at 2.625, 1/16 at 3; 3 pore(s) under 1/32 in. ignored; total counted 5/16 in.; max in any 1 in. = 1/4 in.; max in any 12 in. = 5/16 in.",
+    "ps1": "ACCEPT - PS-1 6.5(b): 1/4 in. <= 1/4 in. in any 1 in. and 5/16 in. <= 1/2 in. in any 12 in.",
+    "notes": "Exactly at the limit: the 1 in. from 2-1/4 to 3-1/4 in. holds 1/4 in.; the 1/64 in. pores are not counted (6.5(b)). Fixed 1 in. blocks: 1/16, 0, 3/16, 1/16, 0."
+  },
+  "ex1-14.png": {
+    "shows": "top view of the convex surface of a bent specimen with a 1/16 in. rule (lengths labeled)",
+    "reading": "open discontinuities 1/8 in., 1/8 in., 1/16 in., 1/32 in., 1/32 in.; corner crack(s) 3/16 in.; 7.2(b) total of 1/32-1/8 in. openings = 3/8 in.",
+    "ps1": "ACCEPT - PS-1 7.2: no single opening over 1/8 in., 1/32-1/8 in. total 3/8 in. <= 3/8 in., corner crack 3/16 in. <= 1/4 in.",
+    "notes": "1/32-1/8 in. openings total exactly 3/8 in. (7.2(b) rejects only MORE than 3/8 in.); the plain corner crack is judged by 7.2(c) and not added."
+  },
+  "ex1-15.png": {
+    "shows": "vernier caliper scale (in.), full scale on top and the dashed box enlarged below",
+    "reading": "0.647 in.",
+    "ps1": "n/a",
+    "notes": "0.001 in. vernier: main scale 0.025 in. divisions (numbers = tenths, bold = inches), 25 vernier divisions over 0.600 in. Coincident vernier line = 22 -> 0.647 = 0.625 + 0.022."
+  },
+  "ex1-16.png": {
+    "shows": "6 in. steel rule (1/16 in. graduations, enlarged) laid against a length of an intermittent fillet weld segment",
+    "reading": "length of an intermittent fillet weld segment = 1-15/16 in.",
+    "ps1": "REJECT - PS-1 6.13: measured 1-15/16 in. vs specified segment length 2 in.",
+    "notes": "How to read: left end of the feature sits on the 1 in. mark: subtract (2-15/16 - 1). Question must state the specified segment length: 2 in."
+  },
+  "ex2-01.png": {
+    "shows": "fillet weld gauge on a T-joint: convex fillet, equal legs 1/4 in.; panels A = 3/16 in. blade, B = 1/4 in. blade, C = 5/16 in. blade",
+    "reading": "blade that fits: B. A: gauge cannot seat: it rides up on the weld (gap between gauge and both plates) - weld larger than this blade | B: blade seats on both plates and both toes touch the notch - FITS | C: undersize: base leg 1/4 (gap 1/16 at that toe); upright leg 1/4 (gap 1/16 at that toe)",
+    "ps1": "ACCEPT - PS-1 6.6: size 1/4 in. >= nominal 1/4 in. (oversize acceptable, 6.6(c))",
+    "notes": "Question must state the nominal (drawing) size: 1/4 in. Blade size is stamped on the drawn blade. Drawing scale is enlarged, not 1:1."
+  },
+  "ex2-02.png": {
+    "shows": "concave fillet, face up; throat scale (1/32 in.) from the root, zero at root",
+    "reading": "actual throat = 5/32 in. (0.156)",
+    "ps1": "REJECT - concave: actual throat 5/32 = 0.156 in. vs required 0.707 x 1/4 = 0.1767 in. -> REJECT (PS-1 6.7 concave rule); legs do not decide a concave fillet",
+    "notes": "Throat is the dotted vertical from the root to the lowest point of the dished face. Nominal 1/4 in. and the measured legs are printed in the picture (legs at or over nominal are the trap)."
+  },
+  "ex2-03.png": {
+    "shows": "fillet section (T view) with horizontal & vertical leg scales, 1/16 in.",
+    "reading": "horizontal leg = 5/16 in.; vertical leg = 1/2 in.; size = 5/16 in.",
+    "ps1": "CONDITIONAL - PS-1 6.6(a)/(b): 1/16 in. under nominal 3/8 in.; acceptable only over <= 10% of the weld length and never within 2 in. of either end",
+    "notes": "Nominal label is the question input, not the answer. Nominal 3/8 in. is printed in the picture."
+  },
+  "ex2-04.png": {
+    "shows": "convex fillet, face up; W scale (1/16 in.) above, C scale (1/32 in.) right",
+    "reading": "W = 15/16 in.; C = 3/16 in.",
+    "ps1": "ACCEPT - W over 3/4 -> max C 3/16; C 3/16 <= limit: ACCEPT (PS-1 6.7)",
+    "notes": "C is read where the dashed line from the face crown meets the right-hand scale (zero = dashed toe-to-toe line). Nothing for the question to state: W and C are both read."
+  },
+  "ex2-05.png": {
+    "shows": "convex fillet, face up; W scale (1/16 in.) above, C scale (1/32 in.) right",
+    "reading": "W = 9/16 in.; C = 5/32 in.",
+    "ps1": "REJECT - W in row up to 3/4 -> max C 1/8; C 5/32 > limit: REJECT (PS-1 6.7)",
+    "notes": "C is read where the dashed line from the face crown meets the right-hand scale (zero = dashed toe-to-toe line). Nothing for the question to state: W and C are both read."
+  },
+  "ex2-06.png": {
+    "shows": "bridge cam gauge, sliding pointer, measuring undercut depth",
+    "reading": "undercut depth = 5/32 in. (5/32)",
+    "ps1": "REJECT - 6.4(c): undercut over 1/16 in. deep",
+    "notes": "Scale graduated in 1/32 in., numbered every 1/16 in.; zero = base-metal surface (feet). Pointer index = value. Section is drawn exaggerated, read the scale window. No length is needed: over 1/16 in. rejects at any length."
+  },
+  "ex2-07.png": {
+    "shows": "plan view of a 12 in. fillet with undercut segments; inch scale",
+    "reading": "weld length 12 in.; segments: 1 to 1-3/4 in. (3/4 long, 1/16 deep); 4 to 7 in. (3 long, 1/32 deep); 9 to 9-1/4 in. (1/4 long, 1/16 deep)",
+    "ps1": "ACCEPT - over-1/32-to-1/16 undercut: first 12 in. = 1 in.; worst 12 in. window = 1 in. vs 1 in. max -> ACCEPT (PS-1 6.4(b)); 1/32 in. segments are acceptable at any length (6.4(a))",
+    "notes": "Depth labels are question inputs; lengths are read from the scale via the dashed lines. At the limit: 3/4 + 1/4 = 1 in. of over-1/32 undercut; the 3 in. run at 1/32 in. is allowed at any length."
+  },
+  "ex2-08.png": {
+    "shows": "plan view of a 15 in. fillet with undersize zones; inch scale",
+    "reading": "weld length 15 in.; zones: 6 to 6-1/2 in. (1/2 long, 1/16 under); 12-3/4 to 13-1/4 in. (1/2 long, 1/16 under)",
+    "ps1": "REJECT - total undersize 1 in. vs 10% x 15 = 1.5 in.; undersize lies within 2 in. of an end (6.6(b)) -> REJECT (PS-1 6.6)",
+    "notes": "Amount-under labels are question inputs; lengths and positions come from the scale. Trap: total 1 in. is within 10% (1-1/2 in.), but the second zone ends at 13-1/4 in., inside the last 2 in. (13 to 15 in.)."
+  },
+  "ex2-09.png": {
+    "shows": "plate groove weld in section (3/8 in. plates); rule with 1/32 in. graduations, zero at the plate surface",
+    "reading": "face reinforcement = 1/16 in.",
+    "ps1": "ACCEPT — PS-1 6.8: face reinforcement flush to 1/8 in.",
+    "notes": "Face (6.8) question only; the small root bead is not measured and PS-1 has no plate-root rule."
+  },
+  "ex2-10.png": {
+    "shows": "pipe groove weld, longitudinal section, ID at the bottom, root concavity; rule zero at the ID, projection lines from the top of the concavity and the top of the cap",
+    "reading": "concavity = 1/32 in.; top of cap reads 3/8 in.; weld thickness = 3/8 - 1/32 = 11/32 in.; wall 3/8 in.",
+    "ps1": "REJECT — PS-1 6.9(b): concavity 1/32 in. is within 1/16 in., but the weld thickness 11/32 in. is less than the 3/8 in. wall",
+    "notes": "Wall thickness 3/8 in. is printed in the picture. Ask for the concavity, the weld thickness, or the 6.9(b) verdict."
+  },
+  "ex2-11.png": {
+    "shows": "Hi-Lo gauge tapered leaf pushed into the root opening (pipe section), leaf graduations enlarged at right",
+    "reading": "root opening = 5/16 in. (10/32)",
+    "ps1": "ACCEPT - 4.2: root opening 1/4 +/- 1/16 in. (range 3/16 to 5/16 in.)",
+    "notes": "Leaf graduated every 1/32 in. of width, numbered every 1/16 in. in the window; the black arrow in the section marks the root-face edge, the window arrow is the same level. WPS root opening 1/4 in. is printed in the picture."
+  },
+  "ex2-12.png": {
+    "shows": "butt joint fit-up, 1 in. and 1-1/4 in. plates (labeled), lower surfaces offset; rule 1/32 in. graduations",
+    "reading": "offset = 3/32 in. (0.09375 in.)",
+    "ps1": "ACCEPT — PS-1 4.4: 10% of 1 in. = 0.1 in.; cap 1/8 in.; 10% governs; limit 0.1 in.",
+    "notes": "Plate thicknesses are printed. 10% of the thinner plate governs when it is smaller than 1/8 in."
+  },
+  "ex2-13.png": {
+    "shows": "plan view of a 13 in. fillet weld with surface pores, rule along the weld",
+    "reading": "counted pores (diameter at in. from start): 1/8 at 1, 1/8 at 3, 3/32 at 5.5, 1/8 at 8, 1/8 at 12.5; 0 pore(s) under 1/32 in. ignored; total counted 19/32 in.; max in any 1 in. = 1/8 in.; max in any 12 in. = 19/32 in.",
+    "ps1": "REJECT - PS-1 6.5(b): 19/32 in. in a 12 in. window exceeds 1/2 in.",
+    "notes": "Sliding-window trap: the first 12 in. (0-12) holds 15/32 in. (looks acceptable) but the 12 in. from 1 to 13 in. holds 19/32 in."
+  },
+  "ex2-14.png": {
+    "shows": "top view of the convex surface of a bent specimen with a 1/16 in. rule (lengths labeled)",
+    "reading": "corner crack 7/32 in. starting at slag (judged as an open discontinuity under 7.2(a)/(b)); open discontinuities 3/32 in.; 7.2(b) total of 1/32-1/8 in. openings = 3/32 in.",
+    "ps1": "REJECT - PS-1 7.2(a): 7/32 in. single opening is longer than 1/8 in.",
+    "notes": "Trap: the corner crack starts at slag, so 7.2(c) sends it to 7.2(a); 7/32 in. is over 1/8 in."
+  },
+  "ex2-15.png": {
+    "shows": "vernier caliper scale (mm), full scale on top and the dashed box enlarged below",
+    "reading": "33.45 mm",
+    "ps1": "n/a",
+    "notes": "0.05 mm vernier: main scale 1 mm divisions, 20 vernier divisions over 19 mm, vernier numbered 0-10 (each number = 0.1 mm). Coincident vernier line = 9 -> 33.45 = 33 + 0.45."
+  },
+  "ex2-16.png": {
+    "shows": "6 in. steel rule (1/16 in. graduations, enlarged) laid against a fillet weld face width (toe to toe)",
+    "reading": "fillet weld face width (toe to toe) = 3/4 in.",
+    "ps1": "n/a - 6.7: face width W = 3/4 in. -> maximum convexity 1/8 in.",
+    "notes": "How to read: left end of the feature sits on the 2 in. mark: subtract (2-3/4 - 2). Use to ask for W and/or the 6.7 convexity limit that W sets."
+  }
+}

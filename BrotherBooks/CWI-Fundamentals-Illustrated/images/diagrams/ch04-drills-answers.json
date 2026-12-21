@@ -1,0 +1,102 @@
+[
+  {
+    "symbol": 1,
+    "image": "ch04-drill-01.png",
+    "answer": "1/4-in fillet weld, arrow side, continuous"
+  },
+  {
+    "symbol": 2,
+    "image": "ch04-drill-02.png",
+    "answer": "5/16-in fillet weld, other side, continuous"
+  },
+  {
+    "symbol": 3,
+    "image": "ch04-drill-03.png",
+    "answer": "3/8-in fillet welds on both sides"
+  },
+  {
+    "symbol": 4,
+    "image": "ch04-drill-04.png",
+    "answer": "1/4-in fillet weld, arrow side, all around the joint"
+  },
+  {
+    "symbol": 5,
+    "image": "ch04-drill-05.png",
+    "answer": "1/4-in fillet weld, arrow side, made in the field"
+  },
+  {
+    "symbol": 6,
+    "image": "ch04-drill-06.png",
+    "answer": "1/4-in chain-intermittent fillets both sides, 2-in long segments on 6-in pitch"
+  },
+  {
+    "symbol": 7,
+    "image": "ch04-drill-07.png",
+    "answer": "5/16-in staggered-intermittent fillets both sides, 3-in segments on 8-in pitch"
+  },
+  {
+    "symbol": 8,
+    "image": "ch04-drill-08.png",
+    "answer": "V-groove weld, arrow side, 60\u00b0 groove angle, 1/8-in root opening"
+  },
+  {
+    "symbol": 9,
+    "image": "ch04-drill-09.png",
+    "answer": "Double-V groove weld (V-groove both sides), 60\u00b0 groove angles"
+  },
+  {
+    "symbol": 10,
+    "image": "ch04-drill-10.png",
+    "answer": "Bevel-groove weld, other side, 3/8-in groove depth, 45\u00b0 bevel; the arrow-line break marks the member to bevel"
+  },
+  {
+    "symbol": 11,
+    "image": "ch04-drill-11.png",
+    "answer": "V-groove weld on the arrow side with a back weld on the other side"
+  },
+  {
+    "symbol": 12,
+    "image": "ch04-drill-12.png",
+    "answer": "V-groove weld, arrow side, with complete melt-through visible on the other side"
+  },
+  {
+    "symbol": 13,
+    "image": "ch04-drill-13.png",
+    "answer": "Square-groove weld, both sides"
+  },
+  {
+    "symbol": 14,
+    "image": "ch04-drill-14.png",
+    "answer": "U-groove weld, arrow side"
+  },
+  {
+    "symbol": 15,
+    "image": "ch04-drill-15.png",
+    "answer": "J-groove weld, other side; the arrow-line break marks the member to prepare"
+  },
+  {
+    "symbol": 16,
+    "image": "ch04-drill-16.png",
+    "answer": "Flare-bevel groove weld, arrow side"
+  },
+  {
+    "symbol": 17,
+    "image": "ch04-drill-17.png",
+    "answer": "Plug weld, 1-in diameter, arrow side"
+  },
+  {
+    "symbol": 18,
+    "image": "ch04-drill-18.png",
+    "answer": "Five spot welds, arrow side"
+  },
+  {
+    "symbol": 19,
+    "image": "ch04-drill-19.png",
+    "answer": "1/4-in fillet weld, arrow side, with a convex finished contour"
+  },
+  {
+    "symbol": 20,
+    "image": "ch04-drill-20.png",
+    "answer": "1/4-in fillet weld, arrow side, made with gas metal arc welding (GMAW)"
+  }
+]

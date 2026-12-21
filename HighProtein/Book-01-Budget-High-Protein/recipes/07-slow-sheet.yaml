@@ -1,0 +1,298 @@
+# Chapter: Slow Cooker & Sheet Pan (chapter key: slowsheet)
+# Note: for every ingredient, `grams` is the TOTAL weight used in the recipe (tools/nutrition.py
+# multiplies grams directly), including `count` items.
+
+# ---------------- slow cooker ----------------
+
+- id: slow-cooker-salsa-chicken-black-beans
+  name: Slow-Cooker Salsa Chicken with Black Beans and Corn
+  chapter: slowsheet
+  serves: 6
+  prep_min: 10
+  cook_min: 240
+  main_protein: chicken
+  tags: [slow-cooker, meal-prep, freezer]
+  intro: Four ingredients and a jar of salsa turn into a big pot of tender shredded chicken. Spoon it over rice, into tortillas, or onto a pile of lettuce all week long.
+  ingredients:
+    - {qty: 2, unit: lb, item: "boneless skinless chicken breasts, thawed", food: chicken_breast, grams: 908}
+    - {qty: "1 1/2", unit: cup, item: "jarred salsa", food: salsa, grams: 390}
+    - {qty: 1, unit: can, item: "(15 oz) low-sodium black beans, drained and rinsed", food: black_beans_canned, grams: 240}
+    - {qty: 1, unit: cup, item: "frozen corn", food: corn_frozen, grams: 136}
+    - {qty: 2, unit: tsp, item: "chili powder", food: spices, grams: 5}
+    - {qty: 1, unit: tsp, item: "ground cumin", food: spices, grams: 2}
+    - {qty: 1/2, unit: tsp, item: "garlic powder", food: spices, grams: 2}
+  steps:
+    - Use chicken that is fully thawed in the refrigerator; never start a slow cooker with frozen meat, because it sits too long at unsafe temperatures.
+    - Lay the chicken in the slow cooker in a single layer and sprinkle with the chili powder, cumin and garlic powder. Pour the salsa over the top.
+    - Cover and cook on LOW for 4 to 5 hours or on HIGH for 2 1/2 to 3 hours, until the thickest piece reads 165°F on an instant-read thermometer.
+    - Lift the chicken onto a cutting board and shred it with two forks. Stir the black beans and corn into the cooker, return the chicken, cover and cook 15 minutes more on HIGH, until the beans and corn are hot.
+    - Serve warm. Refrigerate leftovers within 2 hours and use within 3 to 4 days, reheating to 165°F.
+  tip: Freeze cooled portions flat in zip-top bags for up to 3 months; thaw overnight in the refrigerator.
+
+- id: slow-cooker-turkey-kidney-bean-chili
+  name: Slow-Cooker Turkey and Kidney Bean Chili
+  chapter: slowsheet
+  serves: 6
+  prep_min: 20
+  cook_min: 360
+  main_protein: turkey
+  tags: [slow-cooker, freezer, meal-prep]
+  intro: A thick, mild chili built on lean ground turkey and two cans of beans. It fills six bowls and freezes well, so one pot covers several busy nights.
+  ingredients:
+    - {qty: 2, unit: lb, item: "93% lean ground turkey, thawed", food: ground_turkey_93, grams: 908}
+    - {qty: 1, unit: tsp, item: "vegetable oil", food: vegetable_oil, grams: 5}
+    - {qty: 1, unit: count, item: "large onion, diced", food: onion, grams: 150}
+    - {qty: 1, unit: count, item: "red bell pepper, diced", food: bell_pepper, grams: 120}
+    - {qty: 3, unit: clove, item: "garlic, minced", food: garlic, grams: 9}
+    - {qty: 2, unit: can, item: "(15 oz each) red kidney beans, drained and rinsed", food: kidney_beans_canned, grams: 480}
+    - {qty: 1, unit: can, item: "(28 oz) diced tomatoes with juice", food: tomatoes_canned, grams: 794}
+    - {qty: 2, unit: tbsp, item: "tomato paste", food: tomato_paste, grams: 32}
+    - {qty: 2, unit: tbsp, item: "chili powder", food: spices, grams: 16}
+    - {qty: 2, unit: tsp, item: "ground cumin", food: spices, grams: 4}
+    - {qty: 1, unit: tsp, item: "dried oregano", food: spices, grams: 1}
+    - {qty: 1/2, unit: tsp, item: "salt", food: salt, grams: 3}
+  steps:
+    - Heat the oil in a large skillet over medium-high heat. Add the thawed turkey and onion and cook, breaking up the meat, until no pink remains, about 8 minutes. Browning first keeps the turkey from clumping and starts it cooking quickly; never add frozen meat to a slow cooker.
+    - Scrape the turkey and onion into the slow cooker. Add the bell pepper, garlic, kidney beans, tomatoes, tomato paste, chili powder, cumin, oregano and salt, and stir well.
+    - Cover and cook on LOW for 6 to 8 hours or on HIGH for 3 to 4 hours.
+    - Before serving, stir and check that the chili reads 165°F in the center. Taste and add more salt or chili powder if you like.
+    - Refrigerate leftovers within 2 hours and use within 3 to 4 days, reheating to 165°F.
+  tip: Top bowls with a spoonful of plain Greek yogurt instead of sour cream for a little extra protein.
+
+- id: slow-cooker-beef-pot-roast-potatoes-carrots
+  name: Slow-Cooker Beef Pot Roast with Potatoes and Carrots
+  chapter: slowsheet
+  serves: 6
+  prep_min: 20
+  cook_min: 480
+  main_protein: beef
+  tags: [slow-cooker, one-pan]
+  intro: A Sunday-dinner pot roast that cooks itself while you are out. A lean chuck roast, potatoes and carrots all go in one pot, and the broth becomes a simple gravy.
+  ingredients:
+    - {qty: "2 1/2", unit: lb, item: "boneless beef chuck roast, trimmed of visible fat, thawed", food: beef_chuck_roast, grams: 1134}
+    - {qty: 1, unit: tbsp, item: "vegetable oil", food: vegetable_oil, grams: 14}
+    - {qty: "1 1/2", unit: lb, item: "red or yellow potatoes, halved", food: potato, grams: 680}
+    - {qty: 1, unit: lb, item: "carrots, cut in 2-inch pieces", food: carrot, grams: 454}
+    - {qty: 1, unit: count, item: "large onion, cut in wedges", food: onion, grams: 150}
+    - {qty: 4, unit: clove, item: "garlic, smashed", food: garlic, grams: 12}
+    - {qty: 1, unit: cup, item: "low-sodium beef broth", food: beef_broth_low_sodium, grams: 240}
+    - {qty: 2, unit: tbsp, item: "tomato paste", food: tomato_paste, grams: 32}
+    - {qty: 1, unit: tsp, item: "dried thyme", food: spices, grams: 1}
+    - {qty: 1, unit: tsp, item: "salt", food: salt, grams: 6}
+    - {qty: 1/2, unit: tsp, item: "black pepper", food: spices, grams: 1}
+  steps:
+    - Use a fully thawed roast; never cook a frozen roast in a slow cooker. Pat it dry and season all over with the salt, pepper and thyme.
+    - Heat the oil in a large skillet over medium-high heat and brown the roast on all sides, about 3 minutes per side. This step is optional but adds a lot of flavor.
+    - Put the potatoes, carrots, onion and garlic in the slow cooker and set the roast on top. Whisk the tomato paste into the broth and pour it over.
+    - Cover and cook on LOW for 8 to 9 hours or on HIGH for 5 to 6 hours, until the beef pulls apart easily with a fork. It passes the safe 145°F mark long before it turns fork-tender.
+    - Lift out the roast and let it rest 3 minutes, then pull it into large pieces. Serve with the vegetables and spoon the cooking juices over the top.
+    - Refrigerate leftovers within 2 hours and use within 3 to 4 days, reheating to 165°F.
+  tip: Skim the fat from the cooking juices with a spoon before serving for a leaner gravy.
+
+- id: slow-cooker-white-bean-chicken-chili
+  name: Slow-Cooker White Bean Chicken Chili
+  chapter: slowsheet
+  serves: 6
+  prep_min: 15
+  cook_min: 300
+  main_protein: chicken
+  tags: [slow-cooker, freezer, meal-prep]
+  intro: A creamy, mild green-chili-style soup made with chicken breast and white beans. A little light cream cheese stirred in at the end makes it rich without heavy cream.
+  ingredients:
+    - {qty: 2, unit: lb, item: "boneless skinless chicken breasts, thawed", food: chicken_breast, grams: 908}
+    - {qty: 2, unit: can, item: "(15 oz each) white beans, drained and rinsed", food: white_beans_canned, grams: 490}
+    - {qty: 2, unit: cup, item: "low-sodium chicken broth", food: chicken_broth_low_sodium, grams: 480}
+    - {qty: 1, unit: count, item: "medium onion, diced", food: onion, grams: 110}
+    - {qty: 1, unit: count, item: "jalapeño, seeded and minced", food: jalapeno, grams: 14}
+    - {qty: 3, unit: clove, item: "garlic, minced", food: garlic, grams: 9}
+    - {qty: 1, unit: cup, item: "frozen corn", food: corn_frozen, grams: 136}
+    - {qty: 2, unit: tsp, item: "ground cumin", food: spices, grams: 4}
+    - {qty: 1, unit: tsp, item: "dried oregano", food: spices, grams: 1}
+    - {qty: 1/2, unit: tsp, item: "salt", food: salt, grams: 3}
+    - {qty: 4, unit: oz, item: "light cream cheese, softened", food: cream_cheese_light, grams: 113}
+    - {qty: 2, unit: tbsp, item: "fresh lime juice", food: lime_juice, grams: 30}
+  steps:
+    - Use chicken that is fully thawed; never put frozen meat in a slow cooker.
+    - Put the onion, jalapeño, garlic, white beans and corn in the slow cooker. Lay the chicken on top, sprinkle with the cumin, oregano and salt, and pour in the broth.
+    - Cover and cook on LOW for 5 to 6 hours or on HIGH for 3 hours, until the chicken reads 165°F in the thickest part.
+    - Lift out the chicken and shred it with two forks. Whisk the cream cheese with a ladle of the hot broth until smooth, then stir it back into the cooker along with the chicken and lime juice.
+    - Cover and cook 15 minutes more on HIGH, until hot. Refrigerate leftovers within 2 hours and use within 3 to 4 days, reheating to 165°F.
+  tip: Mash a ladleful of the beans against the side of the cooker before serving if you like a thicker chili.
+
+- id: slow-cooker-lentil-stew-fennel-turkey
+  name: Slow-Cooker Lentil Stew with Fennel-Spiced Turkey
+  chapter: slowsheet
+  serves: 6
+  prep_min: 20
+  cook_min: 420
+  main_protein: mixed
+  tags: [slow-cooker, freezer, meal-prep]
+  intro: All the flavor of a sausage-and-lentil stew without buying sausage. Lean ground turkey seasoned with fennel, garlic and red pepper flakes simmers all day with brown lentils and vegetables.
+  ingredients:
+    - {qty: 1, unit: lb, item: "93% lean ground turkey, thawed", food: ground_turkey_93, grams: 454}
+    - {qty: 1, unit: tsp, item: "olive oil", food: olive_oil, grams: 5}
+    - {qty: 2, unit: tsp, item: "fennel seed, lightly crushed", food: spices, grams: 4}
+    - {qty: 1/2, unit: tsp, item: "red pepper flakes", food: spices, grams: 1}
+    - {qty: 1, unit: tsp, item: "dried Italian seasoning", food: spices, grams: 1}
+    - {qty: 2, unit: cup, item: "dry brown lentils, rinsed and picked over", food: lentils_dry, grams: 384}
+    - {qty: 1, unit: count, item: "large onion, diced", food: onion, grams: 150}
+    - {qty: 2, unit: count, item: "medium carrots, diced", food: carrot, grams: 122}
+    - {qty: 2, unit: count, item: "celery ribs, diced", food: celery, grams: 80}
+    - {qty: 3, unit: clove, item: "garlic, minced", food: garlic, grams: 9}
+    - {qty: 1, unit: can, item: "(14.5 oz) diced tomatoes with juice", food: tomatoes_canned, grams: 411}
+    - {qty: 6, unit: cup, item: "low-sodium chicken broth", food: chicken_broth_low_sodium, grams: 1440}
+    - {qty: 1/2, unit: tsp, item: "salt", food: salt, grams: 3}
+    - {qty: 4, unit: cup, item: "fresh spinach", food: spinach, grams: 120}
+    - {qty: 1/2, unit: cup, item: "grated Parmesan, for serving", food: parmesan, grams: 50}
+  steps:
+    - Heat the oil in a skillet over medium-high heat. Add the thawed turkey, fennel, red pepper flakes and Italian seasoning and cook, breaking up the meat, until no pink remains, about 7 minutes. Never add frozen meat to a slow cooker.
+    - Scrape the turkey into the slow cooker. Add the lentils, onion, carrots, celery, garlic, tomatoes, broth and salt, and stir.
+    - Cover and cook on LOW for 7 to 8 hours or on HIGH for 4 hours, until the lentils are tender.
+    - Stir in the spinach, cover and let it wilt for 5 minutes. Check that the stew reads 165°F in the center.
+    - Ladle into bowls and top each with Parmesan. Refrigerate leftovers within 2 hours and use within 3 to 4 days, reheating to 165°F.
+  tip: The stew thickens as it sits; loosen leftovers with a splash of broth or water when reheating.
+
+# ---------------- sheet pan ----------------
+
+- id: sheet-pan-italian-chicken-thighs-zucchini-peppers
+  name: Sheet-Pan Italian Chicken Thighs with Zucchini and Peppers
+  chapter: slowsheet
+  serves: 4
+  prep_min: 15
+  cook_min: 25
+  main_protein: chicken
+  tags: [sheet-pan, one-pan, meal-prep]
+  intro: Juicy chicken thighs and summer vegetables roast side by side on one pan with Italian herbs and a shower of Parmesan. Dinner and cleanup are both done in about 40 minutes.
+  ingredients:
+    - {qty: "1 3/4", unit: lb, item: "boneless skinless chicken thighs", food: chicken_thigh, grams: 794}
+    - {qty: 2, unit: count, item: "medium zucchini, cut in half-moons", food: zucchini, grams: 392}
+    - {qty: 2, unit: count, item: "red bell peppers, cut in strips", food: bell_pepper, grams: 240}
+    - {qty: 1, unit: count, item: "medium red onion, cut in wedges", food: onion, grams: 110}
+    - {qty: 2, unit: tbsp, item: "olive oil", food: olive_oil, grams: 27}
+    - {qty: 2, unit: tsp, item: "dried Italian seasoning", food: spices, grams: 2}
+    - {qty: 1, unit: tsp, item: "garlic powder", food: spices, grams: 3}
+    - {qty: 1, unit: tsp, item: "salt", food: salt, grams: 6}
+    - {qty: 1/4, unit: cup, item: "grated Parmesan", food: parmesan, grams: 25}
+  steps:
+    - Heat the oven to 425°F and line a large rimmed baking sheet with foil or parchment.
+    - Toss the zucchini, peppers and onion with 1 tablespoon of the oil and half the salt, and spread them on the sheet.
+    - Rub the chicken with the remaining oil, the Italian seasoning, garlic powder and remaining salt. Nestle the thighs among the vegetables.
+    - Roast 22 to 25 minutes, until the chicken reads 165°F in the thickest part and the vegetables are browned at the edges.
+    - Sprinkle the Parmesan over everything and return to the oven for 2 minutes. Refrigerate leftovers within 2 hours and use within 3 to 4 days, reheating to 165°F.
+  tip: Pack portions over cooked rice or pasta for ready-made lunches.
+
+- id: sheet-pan-fennel-turkey-meatballs-broccoli
+  name: Sheet-Pan Fennel-Spiced Turkey Meatballs with Broccoli
+  chapter: slowsheet
+  serves: 4
+  prep_min: 20
+  cook_min: 20
+  main_protein: turkey
+  tags: [sheet-pan, freezer, meal-prep]
+  intro: Tender turkey meatballs seasoned like Italian sausage bake on the same pan as crisp-edged broccoli. They taste like the real thing with a lot less fat.
+  ingredients:
+    - {qty: "1 1/2", unit: lb, item: "93% lean ground turkey", food: ground_turkey_93, grams: 680}
+    - {qty: 1, unit: count, item: "large egg", food: egg, grams: 50}
+    - {qty: 1/3, unit: cup, item: "plain dry breadcrumbs", food: breadcrumbs, grams: 36}
+    - {qty: 1/4, unit: cup, item: "grated Parmesan", food: parmesan, grams: 25}
+    - {qty: 2, unit: clove, item: "garlic, minced", food: garlic, grams: 6}
+    - {qty: 2, unit: tsp, item: "fennel seed, lightly crushed", food: spices, grams: 4}
+    - {qty: 1, unit: tsp, item: "dried Italian seasoning", food: spices, grams: 1}
+    - {qty: 1/4, unit: tsp, item: "red pepper flakes", food: spices, grams: 1}
+    - {qty: 1, unit: tsp, item: "salt, divided", food: salt, grams: 6}
+    - {qty: "1 1/2", unit: lb, item: "broccoli florets", food: broccoli, grams: 680}
+    - {qty: 2, unit: tbsp, item: "olive oil", food: olive_oil, grams: 27}
+    - {qty: 1, unit: tbsp, item: "fresh lemon juice", food: lemon_juice, grams: 15}
+  steps:
+    - Heat the oven to 425°F and line a large rimmed baking sheet with parchment.
+    - In a bowl, mix the turkey, egg, breadcrumbs, Parmesan, garlic, fennel, Italian seasoning, red pepper flakes and 1/2 teaspoon salt with your hands just until combined. Roll into 20 meatballs about 1 1/2 inches wide.
+    - Toss the broccoli with the oil and remaining salt. Arrange the meatballs on one half of the sheet and the broccoli on the other.
+    - Bake 18 to 20 minutes, until the meatballs read 165°F in the center and the broccoli is tender with browned edges.
+    - Squeeze the lemon juice over the broccoli and serve. Refrigerate leftovers within 2 hours and use within 3 to 4 days, reheating to 165°F.
+  tip: Freeze cooled baked meatballs on a tray, then bag them; reheat from frozen in a covered dish until they reach 165°F.
+
+- id: sheet-pan-lemon-dill-salmon-potatoes
+  name: Sheet-Pan Lemon-Dill Salmon with Potatoes and Green Beans
+  chapter: slowsheet
+  serves: 4
+  prep_min: 15
+  cook_min: 35
+  main_protein: fish
+  tags: [sheet-pan, one-pan]
+  intro: Potatoes get a head start in the oven, then salmon and green beans join them for the last few minutes. A squeeze of lemon and a little dill finish the whole pan.
+  ingredients:
+    - {qty: 4, unit: count, item: "salmon fillets (6 oz each), thawed if frozen", food: salmon_fillet, grams: 680}
+    - {qty: "1 1/2", unit: lb, item: "small potatoes, quartered", food: potato, grams: 680}
+    - {qty: 12, unit: oz, item: "green beans, trimmed", food: green_beans, grams: 340}
+    - {qty: 2, unit: tbsp, item: "olive oil, divided", food: olive_oil, grams: 27}
+    - {qty: 2, unit: tbsp, item: "fresh lemon juice", food: lemon_juice, grams: 30}
+    - {qty: 2, unit: clove, item: "garlic, minced", food: garlic, grams: 6}
+    - {qty: 2, unit: tsp, item: "dried dill", food: spices, grams: 2}
+    - {qty: 1, unit: tsp, item: "salt, divided", food: salt, grams: 6}
+    - {qty: 1/2, unit: tsp, item: "black pepper", food: spices, grams: 1}
+  steps:
+    - Heat the oven to 425°F. Toss the potatoes with 1 tablespoon of the oil and half the salt on a large rimmed baking sheet. Roast 20 minutes.
+    - Meanwhile, stir together the remaining oil, the lemon juice, garlic, dill, pepper and remaining salt.
+    - Push the potatoes to the edges of the pan. Add the green beans, toss them with the potatoes, and set the salmon in the center. Brush the lemon mixture over the salmon and drizzle any extra over the vegetables.
+    - Roast 12 to 15 minutes more, until the salmon flakes easily and reads 145°F in the thickest part.
+    - Serve right away. Refrigerate leftovers within 2 hours and use within 3 to 4 days, reheating to 165°F.
+  tip: Leftover salmon is good cold, flaked over a salad, the next day.
+
+- id: sheet-pan-chicken-fajitas
+  name: Sheet-Pan Chicken Fajitas with Peppers and Onions
+  chapter: slowsheet
+  serves: 4
+  prep_min: 15
+  cook_min: 22
+  main_protein: chicken
+  tags: [sheet-pan, one-pan]
+  intro: Strips of chicken breast, peppers and onions roast in a hot oven with fajita spices, so you get that sizzling-platter flavor without standing over a skillet.
+  ingredients:
+    - {qty: "1 1/2", unit: lb, item: "boneless skinless chicken breasts, sliced in thin strips", food: chicken_breast, grams: 680}
+    - {qty: 3, unit: count, item: "bell peppers (any color), sliced", food: bell_pepper, grams: 360}
+    - {qty: 1, unit: count, item: "large onion, sliced", food: onion, grams: 150}
+    - {qty: 2, unit: tbsp, item: "vegetable oil", food: vegetable_oil, grams: 28}
+    - {qty: 2, unit: tsp, item: "chili powder", food: spices, grams: 5}
+    - {qty: 1, unit: tsp, item: "ground cumin", food: spices, grams: 2}
+    - {qty: 1, unit: tsp, item: "smoked paprika", food: spices, grams: 2}
+    - {qty: 1/2, unit: tsp, item: "garlic powder", food: spices, grams: 2}
+    - {qty: 1, unit: tsp, item: "salt", food: salt, grams: 6}
+    - {qty: 2, unit: tbsp, item: "fresh lime juice", food: lime_juice, grams: 30}
+    - {qty: 8, unit: count, item: "6-inch flour tortillas", food: tortilla_flour, grams: 256}
+    - {qty: 1/2, unit: cup, item: "light sour cream", food: sour_cream_light, grams: 120}
+    - {qty: 1/2, unit: cup, item: "jarred salsa", food: salsa, grams: 130}
+  steps:
+    - Heat the oven to 425°F and line a large rimmed baking sheet with foil.
+    - In a large bowl, toss the chicken, peppers and onion with the oil, chili powder, cumin, paprika, garlic powder and salt. Spread in a single layer on the sheet.
+    - Roast 18 to 22 minutes, stirring once, until the chicken reads 165°F and the vegetables are tender and charred at the edges.
+    - Squeeze the lime juice over the pan. Warm the tortillas wrapped in foil in the oven for the last 5 minutes.
+    - Fill each tortilla with chicken and vegetables and top with sour cream and salsa. Refrigerate leftovers within 2 hours and use within 3 to 4 days, reheating to 165°F.
+  tip: Use two pans if your sheet is crowded; packed vegetables steam instead of browning.
+
+- id: sheet-pan-maple-mustard-pork-tenderloin-sweet-potatoes
+  name: Sheet-Pan Maple-Mustard Pork Tenderloin with Sweet Potatoes
+  chapter: slowsheet
+  serves: 4
+  prep_min: 15
+  cook_min: 35
+  main_protein: pork
+  tags: [sheet-pan, one-pan]
+  intro: Pork tenderloin is one of the leanest, most affordable cuts at the meat counter. A quick maple-mustard glaze and a pan of roasted sweet potatoes make it feel like a holiday plate.
+  ingredients:
+    - {qty: "1 1/2", unit: lb, item: "pork tenderloin, trimmed of silver skin", food: pork_tenderloin, grams: 680}
+    - {qty: "1 1/2", unit: lb, item: "sweet potatoes, cut in 1-inch cubes", food: sweet_potato, grams: 680}
+    - {qty: 1, unit: count, item: "medium red onion, cut in wedges", food: onion, grams: 110}
+    - {qty: 2, unit: tbsp, item: "olive oil, divided", food: olive_oil, grams: 27}
+    - {qty: 1, unit: tbsp, item: "maple syrup", food: maple_syrup, grams: 20}
+    - {qty: 1, unit: tbsp, item: "yellow mustard", food: mustard, grams: 15}
+    - {qty: 1, unit: tsp, item: "dried thyme", food: spices, grams: 1}
+    - {qty: 1/2, unit: tsp, item: "garlic powder", food: spices, grams: 2}
+    - {qty: 1, unit: tsp, item: "salt, divided", food: salt, grams: 6}
+    - {qty: 1/2, unit: tsp, item: "black pepper", food: spices, grams: 1}
+  steps:
+    - Heat the oven to 425°F. Toss the sweet potatoes and onion with 1 tablespoon of the oil and half the salt on a large rimmed baking sheet. Roast 10 minutes.
+    - Meanwhile, stir together the maple syrup, mustard, thyme, garlic powder, pepper, remaining oil and remaining salt. Rub it all over the pork.
+    - Push the vegetables aside and set the pork in the center of the pan. Roast 20 to 25 minutes, until the pork reads 145°F in the thickest part and the sweet potatoes are tender.
+    - Move the pork to a cutting board and let it rest 3 minutes before slicing.
+    - Serve the sliced pork over the sweet potatoes with any pan juices. Refrigerate leftovers within 2 hours and use within 3 to 4 days, reheating to 165°F.
+  tip: If your tenderloins come two to a pack, roast both side by side; small ones will be done a few minutes sooner, so check each.

@@ -1,0 +1,334 @@
+- id: lean-beef-kidney-bean-chili
+  name: Hearty Lean Beef and Kidney Bean Chili
+  chapter: beef
+  serves: 6
+  prep_min: 15
+  cook_min: 45
+  main_protein: beef
+  tags: [freezer, meal-prep, one-pan]
+  intro: A classic Midwest pot of chili, thick with lean beef and beans. It tastes even better the next day.
+  ingredients:
+    - {qty: 2, unit: lb, item: "93% lean ground beef", food: ground_beef_93, grams: 908}
+    - {qty: 2, unit: can, item: "kidney beans (15 oz each), drained and rinsed", food: kidney_beans_canned, grams: 500}
+    - {qty: 1, unit: can, item: "diced tomatoes (14.5 oz)", food: tomatoes_canned, grams: 411}
+    - {qty: 1, unit: can, item: "tomato sauce (15 oz)", food: tomato_sauce, grams: 425}
+    - {qty: 2, unit: tbsp, item: "tomato paste", food: tomato_paste, grams: 32}
+    - {qty: 1, unit: count, item: "large onion, diced", food: onion, grams: 150}
+    - {qty: 1, unit: count, item: "green or red bell pepper, diced", food: bell_pepper, grams: 120}
+    - {qty: 3, unit: clove, item: "garlic, minced", food: garlic, grams: 9}
+    - {qty: 2, unit: tbsp, item: "chili powder, cumin, and oregano", food: spices, grams: 15}
+    - {qty: 1, unit: cup, item: "low-sodium beef broth", food: beef_broth_low_sodium, grams: 240}
+    - {qty: 1/2, unit: cup, item: "shredded cheddar cheese, for topping", food: cheddar, grams: 56}
+  steps:
+    - Brown the beef with the onion and bell pepper in a large pot over medium-high heat, breaking up the meat, until it reaches 160°F, about 10 minutes.
+    - Stir in the garlic, spices, and tomato paste and cook 1 minute.
+    - Add the tomatoes, tomato sauce, broth, and beans. Bring to a boil.
+    - Turn the heat to low and simmer uncovered 30 minutes, stirring now and then.
+    - Ladle into bowls and sprinkle with cheddar.
+  tip: Freeze in single portions up to 3 months; reheat to 165°F.
+
+- id: sloppy-joes-english-muffins
+  name: Lean Beef Sloppy Joes on Toasted English Muffins
+  chapter: beef
+  serves: 6
+  prep_min: 10
+  cook_min: 20
+  main_protein: beef
+  tags: [30-min, freezer]
+  intro: The tangy-sweet sloppy joes you remember, with lean beef and a handful of hidden carrots. Toasted English muffins hold up better than soft buns.
+  ingredients:
+    - {qty: 2, unit: lb, item: "93% lean ground beef", food: ground_beef_93, grams: 908}
+    - {qty: 1, unit: count, item: "medium onion, finely diced", food: onion, grams: 110}
+    - {qty: 1, unit: count, item: "green or red bell pepper, finely diced", food: bell_pepper, grams: 120}
+    - {qty: 1, unit: count, item: "carrot, finely grated", food: carrot, grams: 61}
+    - {qty: 1, unit: can, item: "tomato sauce (8 oz)", food: tomato_sauce, grams: 227}
+    - {qty: 1/4, unit: cup, item: "ketchup", food: ketchup, grams: 68}
+    - {qty: 1, unit: tbsp, item: "brown sugar", food: brown_sugar, grams: 14}
+    - {qty: 1, unit: tbsp, item: "cider vinegar", food: vinegar, grams: 15}
+    - {qty: 1, unit: tbsp, item: "yellow mustard", food: mustard, grams: 15}
+    - {qty: 1, unit: tsp, item: "chili powder and garlic powder", food: spices, grams: 3}
+    - {qty: 6, unit: count, item: "whole-wheat English muffins, split and toasted", food: english_muffin, grams: 396}
+  steps:
+    - Cook the beef, onion, bell pepper, and carrot in a large skillet over medium-high heat, breaking up the meat, until it reaches 160°F, about 10 minutes. Drain any fat.
+    - Stir in the tomato sauce, ketchup, brown sugar, vinegar, mustard, and spices.
+    - Simmer 8 to 10 minutes, stirring often, until thick.
+    - Spoon onto the toasted English muffin halves and serve open-faced.
+  tip: Freeze the meat mixture up to 3 months; reheat to 165°F.
+
+- id: beef-rice-stuffed-bell-peppers
+  name: Beef and Rice Stuffed Bell Peppers with Melted Mozzarella
+  chapter: beef
+  serves: 4
+  prep_min: 20
+  cook_min: 45
+  main_protein: beef
+  tags: [make-ahead]
+  intro: Sweet peppers filled with a savory beef, rice, and tomato mixture, then baked until tender and topped with cheese.
+  ingredients:
+    - {qty: "1 1/2", unit: lb, item: "93% lean ground beef", food: ground_beef_93, grams: 680}
+    - {qty: 4, unit: count, item: "large bell peppers, tops cut off and seeded", food: bell_pepper, grams: 640}
+    - {qty: 1/2, unit: cup, item: "long-grain white rice", food: white_rice_dry, grams: 93}
+    - {qty: 1, unit: can, item: "diced tomatoes (14.5 oz)", food: tomatoes_canned, grams: 411}
+    - {qty: 1, unit: can, item: "tomato sauce (8 oz)", food: tomato_sauce, grams: 227}
+    - {qty: 1, unit: count, item: "small onion, diced", food: onion, grams: 70}
+    - {qty: 2, unit: clove, item: "garlic, minced", food: garlic, grams: 6}
+    - {qty: 2, unit: tsp, item: "Italian seasoning and black pepper", food: spices, grams: 4}
+    - {qty: 1/2, unit: tsp, item: "salt", food: salt, grams: 3}
+    - {qty: 3/4, unit: cup, item: "shredded part-skim mozzarella", food: mozzarella_part_skim, grams: 84}
+  steps:
+    - Heat the oven to 375°F. Cook the rice according to the package.
+    - Brown the beef and onion in a skillet over medium-high heat until the beef reaches 160°F. Stir in the garlic, seasoning, salt, diced tomatoes, and half the tomato sauce. Fold in the cooked rice.
+    - Stand the peppers in an 8x8-inch baking dish, fill them with the beef mixture, and spoon the remaining tomato sauce over the tops.
+    - Cover with foil and bake 35 minutes, until the peppers are tender.
+    - Uncover, top with the mozzarella, and bake 10 minutes more, until the cheese melts and the filling is 165°F.
+  tip: Stuff the peppers a day ahead and refrigerate; add 10 minutes to the covered baking time.
+
+- id: ground-beef-broccoli-rice-bowls
+  name: Sweet Soy Ground Beef and Broccoli Rice Bowls
+  chapter: beef
+  serves: 4
+  prep_min: 10
+  cook_min: 20
+  main_protein: beef
+  tags: [30-min, meal-prep]
+  intro: All the flavor of takeout beef and broccoli made with budget ground beef. It is ready in about the time it takes the rice to cook.
+  ingredients:
+    - {qty: "1 1/2", unit: lb, item: "93% lean ground beef", food: ground_beef_93, grams: 680}
+    - {qty: 1, unit: lb, item: "frozen broccoli florets", food: broccoli_frozen, grams: 454}
+    - {qty: 3/4, unit: cup, item: "long-grain white rice", food: white_rice_dry, grams: 139}
+    - {qty: 3, unit: tbsp, item: "low-sodium soy sauce", food: soy_sauce_low_sodium, grams: 54}
+    - {qty: 2, unit: tbsp, item: "brown sugar", food: brown_sugar, grams: 28}
+    - {qty: 1, unit: tbsp, item: "cider vinegar", food: vinegar, grams: 15}
+    - {qty: 3, unit: clove, item: "garlic, minced", food: garlic, grams: 9}
+    - {qty: 1, unit: tsp, item: "ground ginger and red pepper flakes", food: spices, grams: 2}
+    - {qty: 3, unit: count, item: "green onions, sliced", food: green_onion, grams: 45}
+  steps:
+    - Cook the rice according to the package.
+    - Brown the beef in a large skillet over medium-high heat, breaking it up, until it reaches 160°F, about 8 minutes. Drain any fat.
+    - Add the garlic and ginger and cook 30 seconds. Stir in the soy sauce, brown sugar, vinegar, and pepper flakes.
+    - Add the broccoli, cover, and cook 5 to 6 minutes, stirring once, until hot and tender.
+    - Spoon over the rice and top with green onions.
+  tip: Packs well into 4 lunch containers; refrigerate within 2 hours and eat within 4 days.
+
+- id: sirloin-pepper-onion-stir-fry
+  name: Sirloin Steak Stir-Fry with Peppers, Onions, and Rice
+  chapter: beef
+  serves: 4
+  prep_min: 15
+  cook_min: 15
+  main_protein: beef
+  tags: [30-min]
+  intro: Thin slices of sirloin cook in minutes over high heat. A little steak goes a long way when it shares the pan with plenty of vegetables.
+  ingredients:
+    - {qty: "1 1/2", unit: lb, item: "top sirloin steak, trimmed and thinly sliced", food: beef_sirloin, grams: 680}
+    - {qty: 2, unit: count, item: "bell peppers, sliced", food: bell_pepper, grams: 240}
+    - {qty: 1, unit: count, item: "medium onion, sliced", food: onion, grams: 110}
+    - {qty: 8, unit: oz, item: "white mushrooms, sliced", food: mushrooms, grams: 227}
+    - {qty: 3/4, unit: cup, item: "long-grain white rice", food: white_rice_dry, grams: 139}
+    - {qty: 3, unit: tbsp, item: "low-sodium soy sauce", food: soy_sauce_low_sodium, grams: 54}
+    - {qty: 1, unit: tbsp, item: "honey", food: honey, grams: 21}
+    - {qty: 2, unit: clove, item: "garlic, minced", food: garlic, grams: 6}
+    - {qty: 1, unit: tsp, item: "ground ginger and black pepper", food: spices, grams: 2}
+    - {qty: 1, unit: tbsp, item: "vegetable oil", food: vegetable_oil, grams: 14}
+  steps:
+    - Cook the rice according to the package. Whisk the soy sauce, honey, garlic, ginger, and pepper in a small bowl.
+    - Heat half the oil in a large skillet over high heat. Sear the beef in two batches, 2 minutes per batch, until browned and it reaches 145°F. Move it to a plate.
+    - Add the remaining oil, peppers, onion, and mushrooms and stir-fry 5 minutes, until crisp-tender.
+    - Return the beef with its juices, pour in the sauce, and toss 1 minute. Serve over the rice.
+  tip: Slice the steak while it is partly frozen for thin, even strips.
+
+- id: slow-cooker-chuck-pot-roast-vegetables
+  name: Slow-Cooker Chuck Pot Roast with Carrots and Potatoes
+  chapter: beef
+  serves: 6
+  prep_min: 20
+  cook_min: 480
+  main_protein: beef
+  tags: [slow-cooker, make-ahead]
+  intro: A Sunday pot roast that cooks itself while you go about your day. A trimmed chuck roast turns fork-tender and makes its own gravy.
+  ingredients:
+    - {qty: "2 1/2", unit: lb, item: "boneless beef chuck roast, fat trimmed", food: beef_chuck_roast, grams: 1135}
+    - {qty: "1 1/2", unit: lb, item: "potatoes, cut in chunks", food: potato, grams: 680}
+    - {qty: 4, unit: count, item: "carrots, cut in chunks", food: carrot, grams: 244}
+    - {qty: 1, unit: count, item: "large onion, cut in wedges", food: onion, grams: 150}
+    - {qty: 3, unit: clove, item: "garlic, smashed", food: garlic, grams: 9}
+    - {qty: 1, unit: cup, item: "low-sodium beef broth", food: beef_broth_low_sodium, grams: 240}
+    - {qty: 2, unit: tbsp, item: "tomato paste", food: tomato_paste, grams: 32}
+    - {qty: 2, unit: tbsp, item: "all-purpose flour", food: flour_ap, grams: 16}
+    - {qty: 2, unit: tsp, item: "dried thyme, rosemary, and black pepper", food: spices, grams: 4}
+    - {qty: 1, unit: tsp, item: "salt", food: salt, grams: 6}
+  steps:
+    - Rub the roast with the salt, thyme, rosemary, and pepper.
+    - Put the potatoes, carrots, onion, and garlic in the slow cooker and set the roast on top. Whisk the broth and tomato paste and pour it over.
+    - Cover and cook on LOW 8 to 9 hours, until the beef shreds easily. It will be well past 145°F, which is what makes chuck tender.
+    - Move the roast and vegetables to a platter. Whisk the flour with 1/4 cup of the hot cooking liquid until smooth, stir it back into the slow cooker, and cook on HIGH 10 minutes to thicken the gravy.
+    - Slice or pull the beef apart and serve with the vegetables and gravy.
+  tip: Leftover pot roast makes good sandwiches; refrigerate within 2 hours and use within 4 days.
+
+- id: herb-roasted-pork-tenderloin-apples-sweet-potatoes
+  name: Herb-Roasted Pork Tenderloin with Apples and Sweet Potatoes
+  chapter: beef
+  serves: 4
+  prep_min: 15
+  cook_min: 30
+  main_protein: pork
+  tags: [sheet-pan]
+  intro: Pork tenderloin is one of the leanest, most budget-friendly cuts in the meat case. Roasting it with apples and sweet potatoes makes a cozy fall supper.
+  ingredients:
+    - {qty: "1 3/4", unit: lb, item: "pork tenderloin (2 small)", food: pork_tenderloin, grams: 795}
+    - {qty: "1 1/4", unit: lb, item: "sweet potatoes, cut in 1-inch cubes", food: sweet_potato, grams: 567}
+    - {qty: 2, unit: count, item: "medium apples, cut in wedges", food: apple, grams: 364}
+    - {qty: 1, unit: count, item: "small onion, cut in wedges", food: onion, grams: 70}
+    - {qty: 2, unit: tbsp, item: "olive oil", food: olive_oil, grams: 27}
+    - {qty: 1, unit: tbsp, item: "yellow mustard", food: mustard, grams: 15}
+    - {qty: 1, unit: tbsp, item: "maple syrup", food: maple_syrup, grams: 20}
+    - {qty: 2, unit: tsp, item: "dried sage, thyme, and black pepper", food: spices, grams: 4}
+    - {qty: 1, unit: tsp, item: "salt", food: salt, grams: 6}
+  steps:
+    - Heat the oven to 425°F. Toss the sweet potatoes and onion with 1 tablespoon of the oil and half the salt on a sheet pan. Roast 10 minutes.
+    - Rub the pork with the remaining oil, salt, and herbs, then brush with the mustard and maple syrup.
+    - Add the apples to the pan, push the vegetables aside, and set the tenderloins in the middle.
+    - Roast 20 to 25 minutes, until the pork reaches 145°F in the center.
+    - Rest the pork 3 minutes before slicing. Serve with the apples and sweet potatoes.
+  tip: Leftover sliced pork keeps 3 to 4 days; reheat gently to 165°F or eat it cold on a salad.
+
+- id: skillet-pork-chops-mushroom-gravy
+  name: Skillet Pork Chops with Mushroom Gravy and Green Beans
+  chapter: beef
+  serves: 4
+  prep_min: 10
+  cook_min: 25
+  main_protein: pork
+  tags: [30-min]
+  intro: Seared chops in a creamy mushroom gravy made right in the same skillet, with green beans steamed alongside. Pure farmhouse comfort.
+  ingredients:
+    - {qty: "1 3/4", unit: lb, item: "boneless center-cut pork loin chops (about 3/4 inch thick)", food: pork_loin_chop, grams: 795}
+    - {qty: 8, unit: oz, item: "white mushrooms, sliced", food: mushrooms, grams: 227}
+    - {qty: 1, unit: count, item: "small onion, diced", food: onion, grams: 70}
+    - {qty: 1, unit: cup, item: "low-sodium chicken broth", food: chicken_broth_low_sodium, grams: 240}
+    - {qty: 1/2, unit: cup, item: "2% milk", food: milk_2, grams: 122}
+    - {qty: 2, unit: tbsp, item: "all-purpose flour", food: flour_ap, grams: 16}
+    - {qty: 1, unit: tbsp, item: "butter", food: butter, grams: 14}
+    - {qty: 1, unit: tbsp, item: "vegetable oil", food: vegetable_oil, grams: 14}
+    - {qty: 1, unit: tsp, item: "garlic powder, dried thyme, and black pepper", food: spices, grams: 3}
+    - {qty: 1/2, unit: tsp, item: "salt", food: salt, grams: 3}
+    - {qty: 1, unit: lb, item: "fresh green beans, trimmed", food: green_beans, grams: 454}
+  steps:
+    - Season the chops with salt, garlic powder, thyme, and pepper. Heat the oil in a large skillet over medium-high heat and sear the chops 4 to 5 minutes per side, until they reach 145°F. Move to a plate to rest at least 3 minutes.
+    - Meanwhile, steam the green beans in a covered saucepan with an inch of water for 6 to 8 minutes, until tender.
+    - Melt the butter in the same skillet. Cook the mushrooms and onion 6 minutes, until browned.
+    - Sprinkle in the flour and stir 1 minute. Slowly whisk in the broth and milk and simmer 3 minutes, until thick.
+    - Return the chops and any juices to the gravy to warm through, and serve with the green beans.
+  tip: Thin chops cook faster; start checking the temperature after 3 minutes per side.
+
+- id: ham-white-bean-soup
+  name: Smoky Ham and White Bean Soup with Kale
+  chapter: beef
+  serves: 6
+  prep_min: 15
+  cook_min: 30
+  main_protein: pork
+  tags: [freezer, meal-prep, one-pan]
+  intro: A thrifty, filling soup that uses canned beans, so there is no overnight soak. Diced ham gives it a smoky, salty backbone.
+  ingredients:
+    - {qty: "1 1/2", unit: lb, item: "lean ham, diced", food: ham_lean, grams: 680}
+    - {qty: 4, unit: can, item: "white beans (15 oz each), drained and rinsed", food: white_beans_canned, grams: 1000}
+    - {qty: 6, unit: cup, item: "low-sodium chicken broth", food: chicken_broth_low_sodium, grams: 1440}
+    - {qty: 1, unit: count, item: "large onion, diced", food: onion, grams: 150}
+    - {qty: 2, unit: count, item: "carrots, diced", food: carrot, grams: 122}
+    - {qty: 2, unit: count, item: "celery ribs, diced", food: celery, grams: 80}
+    - {qty: 3, unit: clove, item: "garlic, minced", food: garlic, grams: 9}
+    - {qty: 4, unit: cup, item: "chopped kale, stems removed", food: kale, grams: 84}
+    - {qty: 1, unit: tbsp, item: "olive oil", food: olive_oil, grams: 14}
+    - {qty: 1, unit: tsp, item: "smoked paprika, dried thyme, and black pepper", food: spices, grams: 3}
+  steps:
+    - Heat the oil in a large pot over medium heat. Cook the onion, carrots, and celery 6 minutes, until softened.
+    - Add the ham, garlic, and spices and cook 2 minutes.
+    - Add the broth and beans. Bring to a boil, then simmer 15 minutes.
+    - Mash about a cup of the beans against the side of the pot to thicken the soup. Stir in the kale and simmer 5 minutes more, until tender and the soup is 165°F.
+  tip: Ham is already salty, so taste before adding any salt. Freeze up to 3 months; reheat to 165°F.
+
+- id: cheeseburger-macaroni-skillet
+  name: Cheeseburger Macaroni Skillet with Whole-Wheat Pasta
+  chapter: beef
+  serves: 5
+  prep_min: 10
+  cook_min: 25
+  main_protein: beef
+  tags: [one-pan, 30-min]
+  intro: A homemade answer to the boxed version, with lean beef, whole-wheat pasta, and real cheddar. The pasta cooks right in the skillet.
+  ingredients:
+    - {qty: 2, unit: lb, item: "93% lean ground beef", food: ground_beef_93, grams: 908}
+    - {qty: 8, unit: oz, item: "whole-wheat elbow macaroni", food: whole_wheat_pasta_dry, grams: 227}
+    - {qty: 1, unit: count, item: "medium onion, diced", food: onion, grams: 110}
+    - {qty: "2 1/2", unit: cup, item: "low-sodium beef broth", food: beef_broth_low_sodium, grams: 600}
+    - {qty: 1, unit: cup, item: "2% milk", food: milk_2, grams: 244}
+    - {qty: 1, unit: can, item: "tomato sauce (8 oz)", food: tomato_sauce, grams: 227}
+    - {qty: 1, unit: tbsp, item: "yellow mustard", food: mustard, grams: 15}
+    - {qty: 1, unit: tbsp, item: "ketchup", food: ketchup, grams: 17}
+    - {qty: 1, unit: tsp, item: "garlic powder, onion powder, and paprika", food: spices, grams: 3}
+    - {qty: 1, unit: cup, item: "shredded cheddar cheese", food: cheddar, grams: 113}
+  steps:
+    - Brown the beef and onion in a large, deep skillet over medium-high heat until the beef reaches 160°F, about 10 minutes. Drain any fat.
+    - Stir in the spices, broth, milk, tomato sauce, mustard, and ketchup and bring to a boil.
+    - Add the macaroni, cover, and simmer over medium-low 10 to 12 minutes, stirring now and then, until tender.
+    - Remove from the heat, stir in the cheddar until melted, and let stand 2 minutes before serving.
+  tip: Add a splash of milk when reheating leftovers to 165°F to loosen the sauce.
+
+- id: beef-lentil-shepherds-pie
+  name: Beef and Lentil Shepherd's Pie with Mashed Potato Topping
+  chapter: beef
+  serves: 6
+  prep_min: 25
+  cook_min: 45
+  main_protein: beef
+  tags: [make-ahead, freezer]
+  intro: Lentils stretch the beef and add extra protein to this golden-topped casserole. Cottage cheese whipped into the potatoes makes them creamy.
+  ingredients:
+    - {qty: "1 3/4", unit: lb, item: "93% lean ground beef", food: ground_beef_93, grams: 795}
+    - {qty: 1/2, unit: cup, item: "dry brown or green lentils, rinsed", food: lentils_dry, grams: 96}
+    - {qty: 2, unit: lb, item: "potatoes, peeled and cut in chunks", food: potato, grams: 908}
+    - {qty: 1, unit: cup, item: "2% cottage cheese", food: cottage_cheese_2, grams: 226}
+    - {qty: 1/4, unit: cup, item: "2% milk", food: milk_2, grams: 61}
+    - {qty: 2, unit: cup, item: "frozen mixed vegetables", food: mixed_veg_frozen, grams: 268}
+    - {qty: 1, unit: count, item: "medium onion, diced", food: onion, grams: 110}
+    - {qty: 2, unit: tbsp, item: "tomato paste", food: tomato_paste, grams: 32}
+    - {qty: "1 1/2", unit: cup, item: "low-sodium beef broth", food: beef_broth_low_sodium, grams: 360}
+    - {qty: 2, unit: tsp, item: "dried thyme, garlic powder, and black pepper", food: spices, grams: 4}
+    - {qty: 1, unit: tsp, item: "salt", food: salt, grams: 6}
+  steps:
+    - Simmer the lentils in 2 cups of water for 20 minutes, until tender, then drain. At the same time, boil the potatoes 15 to 20 minutes until soft.
+    - Brown the beef and onion in a large oven-safe skillet until the beef reaches 160°F. Stir in the tomato paste, spices, half the salt, broth, lentils, and mixed vegetables. Simmer 5 minutes, until slightly thick.
+    - Heat the oven to 400°F. Drain the potatoes and mash them with the cottage cheese, milk, and remaining salt until smooth.
+    - Spread the potatoes over the beef filling, roughing up the top with a fork.
+    - Bake 20 minutes, until the top is golden and the filling bubbles at the edges and reaches 165°F.
+  tip: Assemble up to a day ahead and refrigerate; bake 10 minutes longer from cold.
+
+- id: pork-tenderloin-black-bean-burrito-bowls
+  name: Cumin-Lime Pork Tenderloin Burrito Bowls with Black Beans
+  chapter: beef
+  serves: 4
+  prep_min: 15
+  cook_min: 20
+  main_protein: pork
+  tags: [meal-prep]
+  intro: Cubed pork tenderloin cooks fast and stays tender with a cumin and lime rub. Build the bowls with beans, rice, corn, and salsa.
+  ingredients:
+    - {qty: "1 1/2", unit: lb, item: "pork tenderloin, cut in 3/4-inch cubes", food: pork_tenderloin, grams: 680}
+    - {qty: 1, unit: can, item: "black beans (15 oz), drained and rinsed", food: black_beans_canned, grams: 250}
+    - {qty: 3/4, unit: cup, item: "long-grain white rice", food: white_rice_dry, grams: 139}
+    - {qty: 1, unit: cup, item: "frozen corn, thawed", food: corn_frozen, grams: 136}
+    - {qty: 1, unit: cup, item: "jarred salsa", food: salsa, grams: 260}
+    - {qty: 2, unit: cup, item: "shredded romaine lettuce", food: lettuce_romaine, grams: 94}
+    - {qty: 3, unit: tbsp, item: "lime juice", food: lime_juice, grams: 45}
+    - {qty: 1, unit: tbsp, item: "vegetable oil", food: vegetable_oil, grams: 14}
+    - {qty: 2, unit: tsp, item: "ground cumin, chili powder, and garlic powder", food: spices, grams: 5}
+    - {qty: 1/2, unit: tsp, item: "salt", food: salt, grams: 3}
+    - {qty: 1/4, unit: cup, item: "chopped cilantro", food: cilantro, grams: 4}
+  steps:
+    - Cook the rice according to the package and stir in 1 tablespoon of the lime juice and the cilantro.
+    - Toss the pork with the spices, salt, and remaining lime juice.
+    - Heat the oil in a large skillet over medium-high heat. Cook the pork 6 to 8 minutes, turning, until browned and it reaches 145°F. Let it rest 3 minutes off the heat.
+    - Warm the beans and corn together in a small saucepan or the microwave.
+    - Divide the rice among 4 bowls and top with the pork, beans, corn, lettuce, and salsa.
+  tip: Pack the lettuce and salsa separately so the bowls stay fresh up to 4 days.

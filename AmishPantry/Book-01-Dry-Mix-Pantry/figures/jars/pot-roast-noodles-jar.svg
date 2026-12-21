@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 420" width="440" height="420" font-family="Montserrat, DejaVu Sans, sans-serif">
+<defs><clipPath id="inside"><path d="M58 92 Q46 100 46 118 L46 372 Q46 394 68 394 L192 394 Q214 394 214 372 L214 118 Q214 100 202 92 Z"/></clipPath></defs>
+<rect x="64" y="40" width="132" height="22" rx="4" fill="#d9d4cb" stroke="#4a3426" stroke-width="2.5"/>
+<path d="M70 62 L70 80 Q70 88 58 92 M190 62 L190 80 Q190 88 202 92" fill="none" stroke="#4a3426" stroke-width="2.5"/>
+<g clip-path="url(#inside)">
+<rect class="band" x="46" y="357.0" width="168" height="35.0" fill="#e9c98e"/>
+<line x1="46" y1="357.0" x2="214" y2="357.0" stroke="#4a3426" stroke-width="1" stroke-dasharray="4 3"/>
+<rect class="band" x="46" y="335.0" width="168" height="22.0" fill="#c9d5b5"/>
+<line x1="46" y1="335.0" x2="214" y2="335.0" stroke="#4a3426" stroke-width="1" stroke-dasharray="4 3"/>
+<rect class="band" x="46" y="311.7" width="168" height="23.3" fill="#efe3c8"/>
+<line x1="46" y1="311.7" x2="214" y2="311.7" stroke="#4a3426" stroke-width="1" stroke-dasharray="4 3"/>
+<rect class="band" x="46" y="119.2" width="168" height="192.5" fill="#e9c98e"/>
+<line x1="46" y1="119.2" x2="214" y2="119.2" stroke="#4a3426" stroke-width="1" stroke-dasharray="4 3"/>
+</g>
+<path d="M58 92 Q46 100 46 118 L46 372 Q46 394 68 394 L192 394 Q214 394 214 372 L214 118 Q214 100 202 92 Z" fill="none" stroke="#4a3426" stroke-width="3"/>
+<line x1="214" y1="374.5" x2="250" y2="365.0" stroke="#4a3426" stroke-width="1"/>
+<circle cx="214" cy="374.5" r="2.5" fill="#4a3426"/>
+<text class="callout" x="256" y="369.0" fill="#4a3426"><tspan x="256" dy="0" font-weight="bold" font-size="12">1  Pot Roast Brown Gravy</tspan><tspan x="256" dy="15" font-weight="bold" font-size="12">&amp; Noodles Base</tspan><tspan x="256" dy="15" font-weight="normal" font-size="11">½ cup</tspan></text>
+<line x1="214" y1="346.0" x2="250" y2="329.0" stroke="#4a3426" stroke-width="1"/>
+<circle cx="214" cy="346.0" r="2.5" fill="#4a3426"/>
+<text class="callout" x="256" y="333.0" fill="#4a3426"><tspan x="256" dy="0" font-weight="bold" font-size="12">2  Savory Onion Soup Mix</tspan><tspan x="256" dy="15" font-weight="normal" font-size="11">¼ cup</tspan></text>
+<line x1="214" y1="323.3" x2="250" y2="293.0" stroke="#4a3426" stroke-width="1"/>
+<circle cx="214" cy="323.3" r="2.5" fill="#4a3426"/>
+<text class="callout" x="256" y="297.0" fill="#4a3426"><tspan x="256" dy="0" font-weight="bold" font-size="12">3  dried sliced mushrooms</tspan><tspan x="256" dy="15" font-weight="normal" font-size="11">⅓ cup</tspan></text>
+<line x1="214" y1="215.4" x2="250" y2="214.4" stroke="#4a3426" stroke-width="1"/>
+<circle cx="214" cy="215.4" r="2.5" fill="#4a3426"/>
+<text class="callout" x="256" y="218.4" fill="#4a3426"><tspan x="256" dy="0" font-weight="bold" font-size="12">4  wide egg noodles</tspan><tspan x="256" dy="15" font-weight="normal" font-size="11">2 ¾ cups</tspan></text>
+<text x="130" y="414" text-anchor="middle" font-size="12" fill="#4a3426">Quart jar · fill bottom to top</text>
+</svg>

@@ -1,0 +1,669 @@
+- id: chicken-soup-base
+  kind: mix
+  name: Golden Chicken Soup Base
+  chapter: soup
+  type: soup-base
+  yield: about 1 cup of mix (4 pots of broth)
+  main_staple: bouillon
+  shelf: standard
+  container: small glass jar
+  label: "CHICKEN SOUP BASE · ¼ c per 8–9 c water · simmer 5 min"
+  ingredients:
+    - {item: chicken bouillon granules, qty: "2/3", unit: cup, grams: 128}
+    - {item: dried parsley, qty: 3, unit: tbsp, grams: 9}
+    - {item: dried minced onion, qty: 2, unit: tbsp, grams: 15}
+    - {item: ground turmeric, qty: 1, unit: tsp, grams: 2}
+    - {item: ground black pepper, qty: 1, unit: tsp, grams: 2}
+  steps:
+    - Stir everything together in a bowl until the turmeric is evenly mixed through.
+    - Spoon into a small dry jar and seal. Stir before each use.
+  to_make:
+    add:
+      - {item: water, qty: 8, unit: cup}
+    steps:
+      - Bring 8 to 9 cups of water to a boil.
+      - Stir in ¼ cup of base and simmer 5 minutes. Use as broth or as the start of any chicken soup.
+    time: 10 minutes
+    serves: about 8 cups of broth
+
+- id: beef-soup-base
+  kind: mix
+  name: Hearty Beef Soup Base
+  chapter: soup
+  type: soup-base
+  yield: about 1 cup of mix (4 pots of broth)
+  main_staple: bouillon
+  shelf: standard
+  container: small glass jar
+  label: "BEEF SOUP BASE · ¼ c per 8 c water · simmer 5 min"
+  ingredients:
+    - {item: beef bouillon granules, qty: "2/3", unit: cup, grams: 128}
+    - {item: dried minced onion, qty: 3, unit: tbsp, grams: 23}
+    - {item: dried parsley, qty: 1, unit: tbsp, grams: 3}
+    - {item: garlic powder, qty: 1, unit: tsp, grams: 2}
+    - {item: dried thyme, qty: 1, unit: tsp, grams: 1}
+    - {item: ground black pepper, qty: 1, unit: tsp, grams: 2}
+    - {item: granulated sugar, qty: 1, unit: tsp, grams: 4}
+  steps:
+    - Whisk everything together in a bowl.
+    - Spoon into a small dry jar and seal. Stir before each use.
+  to_make:
+    add:
+      - {item: water, qty: 8, unit: cup}
+    steps:
+      - Bring 8 cups of water to a boil.
+      - Stir in ¼ cup of base and simmer 5 minutes. Use for beef soups, stews or gravy.
+    time: 10 minutes
+    serves: about 8 cups of broth
+
+- id: vegetable-soup-base
+  kind: mix
+  name: Garden Vegetable Soup Base
+  chapter: soup
+  type: soup-base
+  yield: about 1 cup of mix (3 pots of broth)
+  main_staple: bouillon
+  shelf: standard
+  container: small glass jar
+  label: "VEGETABLE SOUP BASE · ⅓ c per 8 c water · simmer 10 min"
+  tags: [vegetarian]
+  ingredients:
+    - {item: vegetable bouillon granules, qty: "1/2", unit: cup, grams: 96}
+    - {item: dried minced onion, qty: "1/4", unit: cup, grams: 30}
+    - {item: dried celery flakes, qty: 2, unit: tbsp, grams: 4}
+    - {item: dried parsley, qty: 2, unit: tbsp, grams: 6}
+    - {item: garlic powder, qty: 2, unit: tsp, grams: 4}
+    - {item: dried thyme, qty: 1, unit: tsp, grams: 1}
+    - {item: ground black pepper, qty: 1, unit: tsp, grams: 2}
+  steps:
+    - Stir everything together in a bowl.
+    - Spoon into a small dry jar and seal. Stir before each use.
+  to_make:
+    add:
+      - {item: water, qty: 8, unit: cup}
+    steps:
+      - Bring 8 cups of water to a boil.
+      - Stir in ⅓ cup of base, cover and simmer 10 minutes so the onion and celery soften.
+    time: 15 minutes
+    serves: about 8 cups of broth
+
+- id: cream-of-soup-mix
+  kind: mix
+  name: Cream-of Soup Mix (Condensed Soup Stand-In)
+  chapter: soup
+  type: sauce-mix
+  yield: about 3 cups of mix (9 can-size portions)
+  main_staple: dry milk
+  shelf: standard
+  container: glass jar or airtight canister
+  label: "CREAM-OF SOUP MIX · ⅓ c mix + 1¼ c cold water · stir over medium heat until thick = 1 can"
+  ingredients:
+    - {item: instant non-fat dry milk, qty: 2, unit: cup, grams: 136}
+    - {item: cornstarch, qty: "3/4", unit: cup, grams: 84}
+    - {item: chicken bouillon granules, qty: "1/4", unit: cup, grams: 48}
+    - {item: dried minced onion, qty: 2, unit: tbsp, grams: 15}
+    - {item: dried thyme, qty: 1, unit: tsp, grams: 1}
+    - {item: dried basil, qty: 1, unit: tsp, grams: 1}
+    - {item: ground black pepper, qty: "1/2", unit: tsp, grams: 1}
+  steps:
+    - Whisk everything in a large bowl until no streaks of cornstarch show.
+    - Spoon into a clean, dry jar and seal. Shake or stir before measuring.
+  to_make:
+    add:
+      - {item: cold water, qty: "1 1/4", unit: cup}
+    steps:
+      - Whisk ⅓ cup of mix into 1¼ cups cold water in a small saucepan until smooth.
+      - Cook over medium heat, stirring all the time, until it bubbles and thickens, 3 to 5 minutes.
+      - Use in place of one 10½-ounce can of condensed cream soup in casseroles.
+    time: 10 minutes
+    serves: 1 can-size portion (about 1¼ cups)
+
+- id: ham-navy-bean-soup
+  kind: mix
+  name: Ham & Navy Bean Soup Mix
+  chapter: soup
+  type: bean-soup
+  yield: 1 pint jar (1 pot of soup)
+  main_staple: navy beans
+  shelf: standard
+  container: pint glass jar with a small bag of seasoning on top
+  label: "HAM & NAVY BEAN SOUP · soak beans overnight · 8 c water + ham · simmer 1½–2 hr"
+  ingredients:
+    - {item: dried navy beans, qty: 2, unit: cup, grams: 380}
+    - {item: chicken bouillon granules, qty: 2, unit: tbsp, grams: 24}
+    - {item: dried minced onion, qty: 2, unit: tbsp, grams: 15}
+    - {item: dried celery flakes, qty: 1, unit: tbsp, grams: 2}
+    - {item: dried thyme, qty: "1/2", unit: tsp, grams: 1}
+    - {item: ground black pepper, qty: "1/2", unit: tsp, grams: 1}
+  steps:
+    - Pick over the beans for stones and pour them into the jar.
+    - Mix the bouillon, onion, celery, thyme and pepper in a small bag and set it on top of the beans.
+    - Seal the jar.
+  to_make:
+    add:
+      - {item: water, qty: 8, unit: cup}
+      - {item: diced cooked ham or a ham hock, qty: 2, unit: cup}
+    steps:
+      - Lift out the seasoning bag. Soak the beans overnight in plenty of water, then drain.
+      - Put the beans, seasoning, ham and 8 cups fresh water in a large pot.
+      - Simmer, partly covered, 1½ to 2 hours until the beans are very soft. Or cook on LOW in a slow cooker 8 to 10 hours.
+      - Mash a cup of beans against the pot to thicken. Salt to taste.
+    time: overnight soak + 2 hours
+    serves: 6 to 8 servings
+
+- id: split-pea-soup
+  kind: mix
+  name: Split Pea Soup Mix
+  chapter: soup
+  type: bean-soup
+  yield: 1 pint jar (1 pot of soup)
+  main_staple: split peas
+  shelf: standard
+  container: pint glass jar
+  label: "SPLIT PEA SOUP · no soak · 8 c water + ham · simmer 1–1½ hr, stir often"
+  ingredients:
+    - {item: dried green split peas, qty: 2, unit: cup, grams: 380}
+    - {item: dried carrot flakes, qty: "1/4", unit: cup, grams: 20}
+    - {item: dried minced onion, qty: 3, unit: tbsp, grams: 23}
+    - {item: chicken bouillon granules, qty: 2, unit: tbsp, grams: 24}
+    - {item: dried celery flakes, qty: 2, unit: tbsp, grams: 4}
+    - {item: dried marjoram, qty: 1, unit: tsp, grams: 1}
+    - {item: ground black pepper, qty: "1/2", unit: tsp, grams: 1}
+  steps:
+    - Pick over the split peas and pour them into the jar.
+    - Layer the carrot, onion and celery on top, then the bouillon, marjoram and pepper.
+    - Seal the jar.
+  to_make:
+    add:
+      - {item: water, qty: 8, unit: cup}
+      - {item: diced cooked ham or a ham bone, qty: 1, unit: cup}
+    steps:
+      - Pour the whole jar into a large pot with 8 cups water and the ham.
+      - Bring to a boil, then simmer partly covered 1 to 1½ hours, stirring often so it does not stick, until the peas fall apart.
+      - Or cook on LOW in a slow cooker 8 hours. Thin with water if it gets too thick.
+    time: 1½ hours
+    serves: 6 servings
+
+- id: lentil-rice-soup
+  kind: mix
+  name: Lentil & Rice Soup Mix
+  chapter: soup
+  type: bean-soup
+  yield: 1 pint jar (1 pot of soup)
+  main_staple: lentils
+  shelf: standard
+  container: pint glass jar
+  label: "LENTIL & RICE SOUP · 7 c water + 1 can diced tomatoes · simmer 45 min"
+  tags: [vegetarian]
+  ingredients:
+    - {item: dried brown lentils, qty: 1, unit: cup, grams: 190}
+    - {item: long-grain white rice, qty: "1/2", unit: cup, grams: 99}
+    - {item: vegetable bouillon granules, qty: 2, unit: tbsp, grams: 24}
+    - {item: dried minced onion, qty: 2, unit: tbsp, grams: 15}
+    - {item: dried parsley, qty: 1, unit: tbsp, grams: 3}
+    - {item: ground cumin, qty: 1, unit: tsp, grams: 2}
+    - {item: garlic powder, qty: 1, unit: tsp, grams: 2}
+  steps:
+    - Pick over the lentils. Layer the lentils, then the rice, in the jar.
+    - Stir the bouillon, onion, parsley, cumin and garlic together and spoon on top. Seal.
+  to_make:
+    add:
+      - {item: water, qty: 7, unit: cup}
+      - {item: canned diced tomatoes, qty: 15, unit: oz}
+    steps:
+      - Pour the jar, the water and the tomatoes with their juice into a large pot.
+      - Bring to a boil, then cover and simmer 40 to 45 minutes until the lentils and rice are tender.
+      - Or cook on LOW in a slow cooker 6 to 7 hours. Salt to taste.
+    time: 50 minutes
+    serves: 6 servings
+
+- id: friendship-bean-soup
+  kind: mix
+  name: Friendship Bean Soup Mix
+  chapter: soup
+  type: bean-soup
+  yield: 1 quart jar (1 large pot of soup)
+  main_staple: mixed beans
+  shelf: standard
+  container: quart glass jar with a small bag of seasoning on top
+  label: "FRIENDSHIP BEAN SOUP · soak overnight · 8 c water · boil 10 min, simmer 2 hr · add tomatoes"
+  ingredients:
+    - {item: dried pinto beans, qty: "1/2", unit: cup, grams: 95}
+    - {item: dried great northern beans, qty: "1/2", unit: cup, grams: 95}
+    - {item: dried red kidney beans, qty: "1/2", unit: cup, grams: 95}
+    - {item: dried black beans, qty: "1/2", unit: cup, grams: 95}
+    - {item: dried green split peas, qty: "1/4", unit: cup, grams: 48}
+    - {item: dried brown lentils, qty: "1/4", unit: cup, grams: 48}
+    - {item: beef bouillon granules, qty: 2, unit: tbsp, grams: 24}
+    - {item: dried minced onion, qty: 2, unit: tbsp, grams: 15}
+    - {item: chili powder, qty: 1, unit: tsp, grams: 2}
+    - {item: garlic powder, qty: 1, unit: tsp, grams: 2}
+    - {item: dried oregano, qty: 1, unit: tsp, grams: 1}
+  steps:
+    - Layer each bean, the split peas and the lentils in the jar in colored stripes.
+    - Mix the bouillon, onion, chili powder, garlic and oregano in a small bag and set it on top. Seal.
+  to_make:
+    add:
+      - {item: water, qty: 8, unit: cup}
+      - {item: canned diced tomatoes, qty: 15, unit: oz}
+      - {item: cooked smoked sausage or ham, sliced, qty: 1, unit: lb}
+    steps:
+      - Lift out the seasoning bag. Soak the beans overnight in plenty of water, then drain.
+      - Add 8 cups fresh water and boil hard for 10 minutes (the kidney beans need this), then simmer partly covered 1½ to 2 hours until tender.
+      - Stir in the seasoning, tomatoes and meat and simmer 20 minutes more.
+      - For a slow cooker, do the 10-minute boil first, then cook on LOW 8 hours.
+    time: overnight soak + 2½ hours
+    serves: 8 servings
+
+- id: chicken-noodle-soup
+  kind: mix
+  name: Old-Fashioned Chicken Noodle Soup Mix
+  chapter: soup
+  type: soup-base
+  yield: 1 quart jar (1 pot of soup)
+  main_staple: egg noodles
+  shelf: standard
+  container: quart glass jar with the vegetables in a bag on top
+  label: "CHICKEN NOODLE SOUP · 10 c water · veg 10 min · noodles 8–10 min · add chicken"
+  ingredients:
+    - {item: wide egg noodles, qty: 3, unit: cup, grams: 135}
+    - {item: chicken bouillon granules, qty: 3, unit: tbsp, grams: 36}
+    - {item: dried carrot flakes, qty: "1/4", unit: cup, grams: 20}
+    - {item: dried minced onion, qty: 2, unit: tbsp, grams: 15}
+    - {item: dried celery flakes, qty: 2, unit: tbsp, grams: 4}
+    - {item: dried parsley, qty: 1, unit: tbsp, grams: 3}
+    - {item: dried thyme, qty: "1/2", unit: tsp, grams: 1}
+    - {item: ground black pepper, qty: "1/2", unit: tsp, grams: 1}
+  steps:
+    - Put the noodles in the jar.
+    - Mix the bouillon, vegetables, parsley, thyme and pepper in a small bag and set it on top. Seal.
+  to_make:
+    add:
+      - {item: water, qty: 10, unit: cup}
+      - {item: cooked chopped chicken, qty: 2, unit: cup}
+    steps:
+      - Bring 10 cups water to a boil. Stir in the seasoning bag and simmer 10 minutes.
+      - Add the noodles and cook 8 to 10 minutes until tender.
+      - Stir in the chicken and heat through.
+    time: 25 minutes
+    serves: 6 to 8 servings
+
+- id: corn-chowder-base
+  kind: mix
+  name: Creamy Corn Chowder Base
+  chapter: soup
+  type: soup-base
+  yield: 1 pint jar (1 pot of chowder)
+  main_staple: dried corn
+  shelf: standard
+  container: pint glass jar with the creamy mix in a bag on top
+  label: "CORN CHOWDER · corn in 5 c water 30 min · whisk in cream bag · simmer 5 min"
+  tags: [vegetarian]
+  ingredients:
+    - {item: dried sweet corn, qty: 1, unit: cup, grams: 110}
+    - {item: instant non-fat dry milk, qty: "2/3", unit: cup, grams: 45}
+    - {item: instant potato flakes, qty: "1/2", unit: cup, grams: 22}
+    - {item: chicken bouillon granules, qty: 2, unit: tbsp, grams: 24}
+    - {item: dried minced onion, qty: 2, unit: tbsp, grams: 15}
+    - {item: dried celery flakes, qty: 1, unit: tbsp, grams: 2}
+    - {item: paprika, qty: "1/2", unit: tsp, grams: 1}
+    - {item: ground black pepper, qty: "1/2", unit: tsp, grams: 1}
+  steps:
+    - Pour the dried corn, onion and celery into the jar.
+    - Mix the dry milk, potato flakes, bouillon, paprika and pepper in a small bag and set it on top. Seal.
+  to_make:
+    add:
+      - {item: water, qty: 5, unit: cup}
+      - {item: butter, qty: 2, unit: tbsp}
+    steps:
+      - Lift out the cream bag. Simmer the corn, onion and celery in 5 cups water, covered, about 30 minutes until the corn is tender.
+      - Whisk in the cream bag and the butter and simmer 5 minutes, stirring, until thick.
+      - Add crumbled cooked bacon if you like.
+    time: 40 minutes
+    serves: 4 servings
+
+- id: cheesy-potato-soup-base
+  kind: mix
+  name: Cheesy Potato Soup Base
+  chapter: soup
+  type: soup-base
+  yield: 1 quart jar (1 pot of soup)
+  main_staple: potatoes
+  shelf: short
+  container: quart glass jar with the cheese mix in a bag on top
+  label: "CHEESY POTATO SOUP · potatoes in 6 c water 20 min · whisk in cheese bag · heat 5 min"
+  tags: [vegetarian]
+  ingredients:
+    - {item: dehydrated diced potatoes, qty: "1 1/2", unit: cup, grams: 135}
+    - {item: instant potato flakes, qty: 1, unit: cup, grams: 43}
+    - {item: instant non-fat dry milk, qty: 1, unit: cup, grams: 68}
+    - {item: cheddar cheese powder, qty: "1/2", unit: cup, grams: 57}
+    - {item: chicken bouillon granules, qty: 2, unit: tbsp, grams: 24}
+    - {item: dried minced onion, qty: 2, unit: tbsp, grams: 15}
+    - {item: dried chives, qty: 1, unit: tbsp, grams: 3}
+    - {item: ground black pepper, qty: "1/2", unit: tsp, grams: 1}
+  steps:
+    - Put the diced potatoes and onion in the jar.
+    - Mix the potato flakes, dry milk, cheese powder, bouillon, chives and pepper in a bag and set it on top. Seal.
+    - Store cool and dark; the cheese powder shortens shelf time.
+  to_make:
+    add:
+      - {item: water, qty: 6, unit: cup}
+      - {item: butter, qty: 2, unit: tbsp}
+    steps:
+      - Lift out the cheese bag. Simmer the potatoes and onion in 6 cups water, covered, about 20 minutes until tender.
+      - Whisk in the cheese bag a little at a time, then the butter.
+      - Heat 5 minutes, stirring, until thick and smooth. Do not let it boil hard.
+    time: 30 minutes
+    serves: 6 servings
+
+- id: garden-minestrone
+  kind: mix
+  name: Garden Minestrone Soup Mix
+  chapter: soup
+  type: soup-base
+  yield: 1 pint jar (1 pot of soup)
+  main_staple: pasta
+  shelf: standard
+  container: pint glass jar with the pasta in a bag on top
+  label: "MINESTRONE · 8 c water + crushed tomatoes + kidney beans · veg 15 min · pasta 10 min"
+  tags: [vegetarian]
+  ingredients:
+    - {item: ditalini or other small dry pasta, qty: 1, unit: cup, grams: 113}
+    - {item: dehydrated mixed vegetable flakes, qty: "1/2", unit: cup, grams: 30}
+    - {item: beef bouillon granules, qty: 2, unit: tbsp, grams: 24}
+    - {item: dried minced onion, qty: 2, unit: tbsp, grams: 15}
+    - {item: dried basil, qty: 2, unit: tsp, grams: 2}
+    - {item: dried oregano, qty: 1, unit: tsp, grams: 1}
+    - {item: garlic powder, qty: 1, unit: tsp, grams: 2}
+    - {item: granulated sugar, qty: 1, unit: tsp, grams: 4}
+  steps:
+    - Put the vegetable flakes, bouillon, onion, herbs, garlic and sugar in the jar.
+    - Bag the pasta and set it on top. Seal.
+  to_make:
+    add:
+      - {item: water, qty: 8, unit: cup}
+      - {item: canned crushed tomatoes, qty: 28, unit: oz}
+      - {item: canned kidney beans, drained, qty: 15, unit: oz}
+    steps:
+      - Lift out the pasta. Simmer the rest of the jar with the water and tomatoes, covered, 15 minutes.
+      - Add the pasta and beans and simmer 10 minutes more until the pasta is tender.
+      - Serve with grated Parmesan if you like.
+    time: 30 minutes
+    serves: 8 servings
+
+- id: black-bean-soup
+  kind: mix
+  name: Black Bean Soup Mix
+  chapter: soup
+  type: bean-soup
+  yield: 1 pint jar (1 pot of soup)
+  main_staple: black beans
+  shelf: standard
+  container: pint glass jar with a small bag of seasoning on top
+  label: "BLACK BEAN SOUP · soak overnight · 8 c water · simmer 1½–2 hr · mash half"
+  tags: [vegetarian]
+  ingredients:
+    - {item: dried black beans, qty: 2, unit: cup, grams: 380}
+    - {item: dried minced onion, qty: 3, unit: tbsp, grams: 23}
+    - {item: chicken bouillon granules, qty: 2, unit: tbsp, grams: 24}
+    - {item: dried bell pepper flakes, qty: 2, unit: tbsp, grams: 4}
+    - {item: ground cumin, qty: 2, unit: tsp, grams: 4}
+    - {item: chili powder, qty: 1, unit: tsp, grams: 2}
+    - {item: garlic powder, qty: 1, unit: tsp, grams: 2}
+    - {item: dried oregano, qty: 1, unit: tsp, grams: 1}
+  steps:
+    - Pick over the beans and pour them into the jar.
+    - Mix the onion, bouillon, pepper flakes and spices in a small bag and set it on top. Seal.
+  to_make:
+    add:
+      - {item: water, qty: 8, unit: cup}
+      - {item: lime juice, qty: 1, unit: tbsp}
+    steps:
+      - Lift out the seasoning bag. Soak the beans overnight in plenty of water, then drain.
+      - Simmer the beans and seasoning in 8 cups fresh water, partly covered, 1½ to 2 hours until soft. Or cook on LOW in a slow cooker 8 hours.
+      - Mash or blend about half the beans, stir back in and add the lime juice. Salt to taste.
+    time: overnight soak + 2 hours
+    serves: 6 servings
+
+- id: taco-soup
+  kind: mix
+  name: Taco Soup Mix
+  chapter: soup
+  type: bean-soup
+  yield: 1 pint jar (1 pot of soup)
+  main_staple: pinto beans
+  shelf: standard
+  container: pint glass jar with a small bag of seasoning and corn on top
+  label: "TACO SOUP · soak beans · 7 c water 1½ hr · + 1 lb browned beef + tomatoes 20 min"
+  ingredients:
+    - {item: dried pinto beans, qty: 1, unit: cup, grams: 190}
+    - {item: dried sweet corn, qty: "1/2", unit: cup, grams: 55}
+    - {item: dried minced onion, qty: 2, unit: tbsp, grams: 15}
+    - {item: chili powder, qty: 1, unit: tbsp, grams: 6}
+    - {item: beef bouillon granules, qty: 1, unit: tbsp, grams: 12}
+    - {item: cornstarch, qty: 1, unit: tbsp, grams: 7}
+    - {item: ground cumin, qty: 2, unit: tsp, grams: 4}
+    - {item: paprika, qty: 1, unit: tsp, grams: 2}
+    - {item: garlic powder, qty: 1, unit: tsp, grams: 2}
+    - {item: dried oregano, qty: 1, unit: tsp, grams: 1}
+    - {item: granulated sugar, qty: 1, unit: tsp, grams: 4}
+  steps:
+    - Pick over the beans and pour them into the jar.
+    - Mix the corn, onion, spices, bouillon, cornstarch and sugar in a small bag and set it on top. Seal.
+  to_make:
+    add:
+      - {item: water, qty: 7, unit: cup}
+      - {item: ground beef, qty: 1, unit: lb}
+      - {item: canned diced tomatoes, qty: 15, unit: oz}
+    steps:
+      - Lift out the seasoning bag. Soak the beans overnight, drain, then simmer in 7 cups fresh water, partly covered, about 1½ hours until tender.
+      - Brown the beef and drain the fat.
+      - Add the beef, tomatoes and seasoning bag to the beans and simmer 20 minutes.
+      - Or cook soaked beans, browned beef, tomatoes and seasoning on LOW in a slow cooker 8 hours. Top with cheese and tortilla chips.
+    time: overnight soak + 2 hours
+    serves: 6 servings
+
+- id: beef-barley-soup
+  kind: mix
+  name: Beef & Barley Soup Mix
+  chapter: soup
+  type: soup-base
+  yield: 1 pint jar (1 pot of soup)
+  main_staple: barley
+  shelf: standard
+  container: pint glass jar
+  label: "BEEF & BARLEY SOUP · brown 1 lb beef · 9 c water · simmer 1 hr"
+  ingredients:
+    - {item: pearl barley, qty: "3/4", unit: cup, grams: 150}
+    - {item: beef bouillon granules, qty: 3, unit: tbsp, grams: 36}
+    - {item: dried carrot flakes, qty: "1/4", unit: cup, grams: 20}
+    - {item: dried minced onion, qty: 2, unit: tbsp, grams: 15}
+    - {item: dried celery flakes, qty: 2, unit: tbsp, grams: 4}
+    - {item: dried parsley, qty: 1, unit: tbsp, grams: 3}
+    - {item: dried thyme, qty: 1, unit: tsp, grams: 1}
+    - {item: ground black pepper, qty: "1/2", unit: tsp, grams: 1}
+  steps:
+    - Pour the barley into the jar.
+    - Layer the carrot, onion and celery on top, then the bouillon, parsley, thyme and pepper. Seal.
+  to_make:
+    add:
+      - {item: water, qty: 9, unit: cup}
+      - {item: beef stew meat, cut small, qty: 1, unit: lb}
+    steps:
+      - Brown the beef in a large pot.
+      - Add the whole jar and 9 cups water. Bring to a boil.
+      - Cover and simmer about 1 hour until the barley and beef are tender. Or cook on LOW in a slow cooker 7 to 8 hours.
+    time: 1¼ hours
+    serves: 6 to 8 servings
+
+- id: farmhouse-chili
+  kind: mix
+  name: Farmhouse Chili Mix
+  chapter: soup
+  type: bean-soup
+  yield: 1 pint jar (1 pot of chili)
+  main_staple: kidney beans
+  shelf: standard
+  container: pint glass jar with a small bag of chili seasoning on top
+  label: "FARMHOUSE CHILI · soak · boil 10 min · simmer 1½ hr · + 1 lb beef + 28 oz tomatoes 30 min"
+  ingredients:
+    - {item: dried red kidney beans, qty: 1, unit: cup, grams: 190}
+    - {item: dried pinto beans, qty: 1, unit: cup, grams: 190}
+    - {item: chili powder, qty: 3, unit: tbsp, grams: 18}
+    - {item: dried minced onion, qty: 3, unit: tbsp, grams: 23}
+    - {item: ground cumin, qty: 2, unit: tsp, grams: 4}
+    - {item: granulated sugar, qty: 2, unit: tsp, grams: 8}
+    - {item: table salt, qty: 1, unit: tsp, grams: 6}
+    - {item: paprika, qty: 1, unit: tsp, grams: 2}
+    - {item: garlic powder, qty: 1, unit: tsp, grams: 2}
+    - {item: dried oregano, qty: 1, unit: tsp, grams: 1}
+  steps:
+    - Pick over the beans and layer them in the jar.
+    - Mix the chili powder, onion, spices, sugar and salt in a small bag and set it on top. Seal.
+  to_make:
+    add:
+      - {item: water, qty: 6, unit: cup}
+      - {item: ground beef, qty: 1, unit: lb}
+      - {item: canned crushed tomatoes, qty: 28, unit: oz}
+    steps:
+      - Lift out the seasoning bag. Soak the beans overnight, then drain.
+      - Cover with 6 cups fresh water and boil hard 10 minutes (the kidney beans need this), then simmer partly covered 1 to 1½ hours until tender.
+      - Brown the beef, drain, and add it with the tomatoes and seasoning bag. Simmer 30 minutes, stirring now and then.
+      - For a slow cooker, do the 10-minute boil first, then cook everything on LOW 8 hours.
+    time: overnight soak + 2½ hours
+    serves: 8 servings
+
+- id: white-bean-herb-soup
+  kind: mix
+  name: White Bean & Herb Soup Mix
+  chapter: soup
+  type: bean-soup
+  yield: 1 pint jar (1 pot of soup)
+  main_staple: great northern beans
+  shelf: standard
+  container: pint glass jar with a small bag of herbs on top
+  label: "WHITE BEAN & HERB SOUP · soak overnight · 8 c water · simmer 1–1½ hr"
+  tags: [vegetarian]
+  ingredients:
+    - {item: dried great northern beans, qty: 2, unit: cup, grams: 380}
+    - {item: chicken bouillon granules, qty: 2, unit: tbsp, grams: 24}
+    - {item: dried minced onion, qty: 2, unit: tbsp, grams: 15}
+    - {item: dried parsley, qty: 2, unit: tbsp, grams: 6}
+    - {item: garlic powder, qty: 2, unit: tsp, grams: 4}
+    - {item: dried rosemary, qty: 1, unit: tsp, grams: 1}
+    - {item: dried thyme, qty: 1, unit: tsp, grams: 1}
+    - {item: dried sage, qty: "1/2", unit: tsp, grams: 1}
+    - {item: ground black pepper, qty: "1/2", unit: tsp, grams: 1}
+  steps:
+    - Pick over the beans and pour them into the jar.
+    - Mix the bouillon, onion, herbs, garlic and pepper in a small bag and set it on top. Seal.
+  to_make:
+    add:
+      - {item: water, qty: 8, unit: cup}
+      - {item: chopped fresh spinach, qty: 2, unit: cup}
+      - {item: olive oil, qty: 2, unit: tbsp}
+    steps:
+      - Lift out the herb bag. Soak the beans overnight in plenty of water, then drain.
+      - Simmer the beans and herb bag in 8 cups fresh water, partly covered, 1 to 1½ hours until creamy-soft. Or cook on LOW in a slow cooker 8 hours.
+      - Stir in the spinach for the last 5 minutes and finish with the olive oil. Salt to taste.
+    time: overnight soak + 1½ hours
+    serves: 6 servings
+
+- id: onion-soup-mix
+  kind: mix
+  name: Savory Onion Soup Mix
+  chapter: soup
+  type: soup-base
+  yield: about 1 cup of mix (4 envelope-size portions)
+  main_staple: dried onion
+  shelf: standard
+  container: small glass jar
+  label: "ONION SOUP MIX · ¼ c = 1 envelope · soup ¼ c + 4 c water, simmer 10 min"
+  ingredients:
+    - {item: dried minced onion, qty: "2/3", unit: cup, grams: 80}
+    - {item: beef bouillon granules, qty: "1/3", unit: cup, grams: 64}
+    - {item: onion powder, qty: 2, unit: tsp, grams: 4}
+    - {item: celery salt, qty: "1/2", unit: tsp, grams: 3}
+    - {item: paprika, qty: "1/2", unit: tsp, grams: 1}
+    - {item: granulated sugar, qty: "1/2", unit: tsp, grams: 2}
+    - {item: ground black pepper, qty: "1/4", unit: tsp, grams: 1}
+  steps:
+    - Stir everything together in a bowl.
+    - Spoon into a small dry jar and seal. Stir before measuring.
+  to_make:
+    add:
+      - {item: water, qty: 4, unit: cup}
+    steps:
+      - Stir ¼ cup of mix into 4 cups boiling water.
+      - Cover and simmer 10 minutes until the onion is soft.
+      - Or use ¼ cup in place of one envelope of onion soup mix on a pot roast or in sour cream dip.
+    time: 15 minutes
+    serves: 4 cups of soup (4 servings)
+
+- id: tomato-basil-soup
+  kind: mix
+  name: Creamy Tomato Basil Soup Mix
+  chapter: soup
+  type: soup-base
+  yield: about 2¼ cups of mix (3 batches)
+  main_staple: tomato powder
+  shelf: standard
+  container: glass jar
+  label: "TOMATO BASIL SOUP · ¾ c mix + 3 c water · whisk, simmer 5 min until thick"
+  tags: [vegetarian]
+  ingredients:
+    - {item: instant non-fat dry milk, qty: 1, unit: cup, grams: 68}
+    - {item: tomato powder, qty: "3/4", unit: cup, grams: 85}
+    - {item: cornstarch, qty: "1/4", unit: cup, grams: 28}
+    - {item: granulated sugar, qty: 2, unit: tbsp, grams: 25}
+    - {item: vegetable bouillon granules, qty: 2, unit: tbsp, grams: 24}
+    - {item: dried basil, qty: 2, unit: tbsp, grams: 6}
+    - {item: onion powder, qty: 2, unit: tsp, grams: 4}
+    - {item: garlic powder, qty: 1, unit: tsp, grams: 2}
+  steps:
+    - Whisk everything in a bowl until the color is even and no lumps remain.
+    - Spoon into a dry jar and seal. Shake before measuring.
+  to_make:
+    add:
+      - {item: cold water, qty: 3, unit: cup}
+      - {item: butter, qty: 1, unit: tbsp}
+    steps:
+      - Whisk ¾ cup of mix into 3 cups cold water in a saucepan until smooth.
+      - Bring to a simmer over medium heat, stirring, and cook 5 minutes until slightly thick.
+      - Stir in the butter. Serve with grilled cheese sandwiches.
+    time: 10 minutes
+    serves: 3 to 4 servings
+
+- id: rivel-soup
+  kind: mix
+  name: Pennsylvania-Dutch-Style Rivel Soup Mix
+  chapter: soup
+  type: soup-base
+  yield: 1 pint jar (1 pot of soup)
+  main_staple: flour
+  shelf: standard
+  container: pint glass jar with the broth mix in a bag on top
+  label: "RIVEL SOUP · rub flour bag with 1 egg · drop into 6 c broth + 2 c milk · simmer 10–15 min"
+  ingredients:
+    - {item: all-purpose flour, qty: "1 1/2", unit: cup, grams: 180}
+    - {item: table salt, qty: "1/2", unit: tsp, grams: 3}
+    - {item: chicken bouillon granules, qty: 3, unit: tbsp, grams: 36}
+    - {item: dried sweet corn, qty: "1/2", unit: cup, grams: 55}
+    - {item: dried minced onion, qty: 1, unit: tbsp, grams: 8}
+    - {item: dried parsley, qty: 1, unit: tbsp, grams: 3}
+  steps:
+    - Whisk the flour and salt and pour into the jar.
+    - Mix the bouillon, corn, onion and parsley in a small bag and set it on top. Seal.
+  to_make:
+    add:
+      - {item: "large egg, beaten", qty: 1, unit: count}
+      - {item: water, qty: 6, unit: cup}
+      - {item: milk, qty: 2, unit: cup}
+    steps:
+      - Simmer the broth bag in 6 cups water, covered, 20 minutes until the corn is tender.
+      - Meanwhile rub the beaten egg into the flour with your fingertips until it forms small, pea-size crumbs (rivels).
+      - Add the milk to the pot and bring back to a simmer. Sprinkle in the rivels, stirring.
+      - Simmer 10 to 15 minutes until the rivels are cooked through and the soup thickens.
+    time: 40 minutes
+    serves: 6 servings

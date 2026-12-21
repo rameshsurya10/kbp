@@ -1,0 +1,316 @@
+- id: green-beans-toasted-almonds
+  name: Green Beans with Toasted Almonds
+  chapter: sides
+  serves: 4
+  prep_min: 5
+  cook_min: 10
+  water_cups: 0
+  main_staple: mixed
+  tags: [one-pot, 30-min, low-water]
+  intro: Canned green beans get a real lift from a hot pan and a handful of toasted almonds. Garlic powder and a dash of soy sauce finish them.
+  ingredients:
+    - {qty: "1/4", unit: cup, item: sliced or chopped almonds, food: almonds, grams: 36}
+    - {qty: 1, unit: tbsp, item: vegetable oil, food: vegetable_oil, grams: 13.6}
+    - {qty: 2, unit: can, item: "green beans (15 oz each), drained", food: green_beans_canned, grams: 500}
+    - {qty: 1, unit: tsp, item: dried onion flakes, food: onion_flakes, grams: 2}
+    - {qty: "1/2", unit: tsp, item: garlic powder, food: spices, grams: 1.5}
+    - {qty: 1, unit: tsp, item: soy sauce, food: soy_sauce, grams: 6}
+    - {qty: 1, unit: clove, item: "garlic, minced", food: garlic, grams: 3, fresh: true}
+  steps:
+    - Toast the almonds in a dry skillet over medium heat until golden, 2 to 3 minutes. Tip them out.
+    - Add the oil and the green beans to the skillet and cook 4 minutes, stirring now and then.
+    - Add the onion flakes, garlic powder and fresh garlic if using. Cook 1 minute more.
+    - Stir in the soy sauce, top with the almonds and serve.
+  tip: Pat the beans dry before they go in the pan so they sizzle instead of steam.
+
+- id: corn-green-chile-skillet
+  name: Corn and Green Chile Skillet
+  chapter: sides
+  serves: 4
+  prep_min: 5
+  cook_min: 10
+  water_cups: 0
+  main_staple: mixed
+  tags: [one-pot, 30-min, low-water]
+  intro: Sweet corn and mild green chiles make a bright side for beans, rice or canned chicken. Letting the corn brown a little brings out its sweetness.
+  ingredients:
+    - {qty: 1, unit: tbsp, item: vegetable oil, food: vegetable_oil, grams: 13.6}
+    - {qty: 2, unit: can, item: "whole kernel corn (15 oz each), drained", food: corn_canned, grams: 500}
+    - {qty: 1, unit: can, item: diced green chiles (4 oz), food: green_chiles_canned, grams: 113}
+    - {qty: "1/2", unit: tsp, item: ground cumin, food: spices, grams: 1}
+    - {qty: 1, unit: pinch, item: salt, food: salt, grams: 0.4}
+    - {qty: 1, unit: tbsp, item: bottled lemon juice, food: lemon_juice_bottled, grams: 15}
+    - {qty: 2, unit: tbsp, item: "cilantro, chopped", food: cilantro, grams: 4, fresh: true}
+  steps:
+    - Heat the oil in a skillet over medium-high heat.
+    - Add the corn and cook without stirring for 3 minutes so it starts to brown.
+    - Stir in the green chiles, cumin and salt. Cook 3 minutes more.
+    - Take off the heat, stir in the lemon juice and top with cilantro if you have it.
+  tip: Leftovers are good cold the next day, tossed with drained black beans.
+
+- id: brown-sugar-glazed-carrots
+  name: Brown Sugar Glazed Carrots
+  chapter: sides
+  serves: 4
+  prep_min: 5
+  cook_min: 10
+  water_cups: 0
+  main_staple: mixed
+  tags: [one-pot, 30-min, low-water]
+  intro: Soft canned carrots take on a shiny, sweet glaze in minutes. Children who skip vegetables often eat these.
+  ingredients:
+    - {qty: 1, unit: tbsp, item: vegetable oil, food: vegetable_oil, grams: 13.6}
+    - {qty: 2, unit: tbsp, item: brown sugar, food: brown_sugar, grams: 27}
+    - {qty: 2, unit: can, item: "sliced carrots (15 oz each), drained", food: carrots_canned, grams: 500}
+    - {qty: 1, unit: pinch, item: ground cinnamon, food: spices, grams: 0.2}
+    - {qty: 1, unit: pinch, item: salt, food: salt, grams: 0.4}
+    - {qty: 1, unit: tbsp, item: butter, food: butter, grams: 14, fresh: true}
+  steps:
+    - Warm the oil, and the butter if using, in a skillet over medium heat.
+    - Stir in the brown sugar until it melts and bubbles.
+    - Add the carrots, cinnamon and salt.
+    - Cook 5 to 6 minutes, stirring gently, until the carrots are hot and glazed.
+  tip: A spoonful of honey or maple syrup works in place of the brown sugar.
+
+- id: marinated-three-vegetable-salad
+  name: Marinated Three-Vegetable Salad
+  chapter: sides
+  serves: 6
+  prep_min: 10
+  cook_min: 0
+  water_cups: 0
+  main_staple: mixed
+  tags: [no-cook, 30-min, make-ahead, low-water]
+  intro: A tangy, crunchy salad from three cans and a simple dressing. It needs no heat and tastes even better after a rest.
+  ingredients:
+    - {qty: "1/4", unit: cup, item: cider vinegar, food: vinegar, grams: 60}
+    - {qty: 1, unit: tbsp, item: sugar, food: sugar, grams: 12.5}
+    - {qty: 1, unit: tbsp, item: dried onion flakes, food: onion_flakes, grams: 5}
+    - {qty: 3, unit: tbsp, item: vegetable oil, food: vegetable_oil, grams: 41}
+    - {qty: "1/2", unit: tsp, item: dried oregano or Italian seasoning, food: spices, grams: 0.5}
+    - {qty: 1, unit: pinch, item: salt, food: salt, grams: 0.4}
+    - {qty: 1, unit: can, item: "cut green beans (15 oz), drained", food: green_beans_canned, grams: 250}
+    - {qty: 1, unit: can, item: "whole kernel corn (15 oz), drained", food: corn_canned, grams: 250}
+    - {qty: 1, unit: can, item: "peas (15 oz), drained", food: peas_canned, grams: 250}
+  steps:
+    - Stir the vinegar, sugar and onion flakes together in a large bowl. Let stand 5 minutes.
+    - Whisk in the oil, oregano and salt.
+    - Add the green beans, corn and peas and toss gently to coat.
+    - Serve right away, or cover and chill for a few hours to let the flavors blend.
+  tip: Refrigerate leftovers covered and use within 3 days.
+
+- id: creamy-pantry-spinach
+  name: Creamy Pantry Spinach
+  chapter: sides
+  serves: 4
+  prep_min: 5
+  cook_min: 10
+  water_cups: 0
+  main_staple: mixed
+  tags: [one-pot, 30-min, low-water]
+  intro: Evaporated milk and a little parmesan turn canned spinach into a rich, steakhouse-style side. A pinch of nutmeg is the old secret.
+  ingredients:
+    - {qty: 2, unit: can, item: "spinach (13.5 oz each), drained and squeezed", food: spinach_canned, grams: 430}
+    - {qty: 1, unit: tbsp, item: vegetable oil, food: vegetable_oil, grams: 13.6}
+    - {qty: "1/2", unit: tsp, item: garlic powder, food: spices, grams: 1.5}
+    - {qty: "1/2", unit: cup, item: evaporated milk, food: evaporated_milk, grams: 126}
+    - {qty: 1, unit: tsp, item: cornstarch, food: cornstarch, grams: 2.7}
+    - {qty: 2, unit: tbsp, item: grated parmesan, food: parmesan_shelf, grams: 10}
+    - {qty: 1, unit: pinch, item: ground nutmeg, food: spices, grams: 0.2}
+    - {qty: 1, unit: pinch, item: black pepper, food: spices, grams: 0.2}
+  steps:
+    - Press the spinach in a strainer to get out as much liquid as you can.
+    - Warm the oil and garlic powder in a saucepan over medium heat for 30 seconds.
+    - Whisk the cornstarch into the evaporated milk, then pour it into the pan.
+    - Stir until it bubbles and thickens, about 2 minutes.
+    - Add the spinach, parmesan, nutmeg and pepper. Stir until hot, about 3 minutes.
+  tip: Spoon it over rice or mashed potatoes to make it a light meal.
+
+- id: creamy-pantry-mashed-potatoes
+  name: Creamy Pantry Mashed Potatoes
+  chapter: sides
+  serves: 4
+  prep_min: 5
+  cook_min: 5
+  water_cups: 2
+  main_staple: potato-flakes
+  tags: [one-pot, 30-min]
+  intro: Potato flakes and powdered milk make fluffy mashed potatoes in about ten minutes. Warm water and a little oil keep them creamy.
+  ingredients:
+    - {qty: 2, unit: cup, item: water, food: water, grams: 473}
+    - {qty: "1/3", unit: cup, item: nonfat dry milk powder, food: nonfat_dry_milk, grams: 23}
+    - {qty: 2, unit: tbsp, item: vegetable oil, food: vegetable_oil, grams: 27}
+    - {qty: "1/2", unit: tsp, item: salt, food: salt, grams: 3}
+    - {qty: 2, unit: cup, item: instant potato flakes, food: potato_flakes, grams: 120}
+    - {qty: 1, unit: pinch, item: black pepper, food: spices, grams: 0.2}
+    - {qty: 2, unit: tbsp, item: butter, food: butter, grams: 28, fresh: true}
+  steps:
+    - Whisk the milk powder into the water in a saucepan.
+    - Add the oil and salt and bring just to a simmer.
+    - Take the pan off the heat and stir in the potato flakes.
+    - Let stand 1 minute, then whip with a fork until fluffy.
+    - Stir in the butter if using and season with pepper.
+  tip: For thicker potatoes add a few more flakes; for softer ones add a splash of warm water.
+
+- id: potato-flake-pancakes
+  name: Potato Flake Pancakes
+  chapter: sides
+  serves: 4
+  prep_min: 10
+  cook_min: 15
+  water_cups: 1.16
+  main_staple: potato-flakes
+  tags: [30-min]
+  intro: Crisp little potato cakes from a box of flakes. Serve them with applesauce, as people do with fresh potato pancakes.
+  ingredients:
+    - {qty: 1, unit: cup, item: hot water, food: water, grams: 237}
+    - {qty: 1, unit: cup, item: instant potato flakes, food: potato_flakes, grams: 60}
+    - {qty: "2 1/2", unit: tbsp, item: dried whole egg powder, food: dried_egg, grams: 12.5}
+    - {qty: "2 1/2", unit: tbsp, item: water for the egg, food: water, grams: 37}
+    - {qty: 2, unit: tbsp, item: all-purpose flour, food: flour_ap, grams: 16}
+    - {qty: 1, unit: tbsp, item: dried onion flakes, food: onion_flakes, grams: 5}
+    - {qty: "1/2", unit: tsp, item: salt, food: salt, grams: 3}
+    - {qty: 3, unit: tbsp, item: vegetable oil for frying, food: vegetable_oil, grams: 41}
+    - {qty: 1, unit: cup, item: applesauce for serving, food: applesauce, grams: 244}
+  steps:
+    - Stir the potato flakes into the hot water and let stand 5 minutes to cool slightly.
+    - Whisk the dried egg into the 2 1/2 tbsp water until smooth.
+    - Mix the egg, flour, onion flakes and salt into the potatoes.
+    - Heat the oil in a skillet over medium heat. Drop in heaping spoonfuls and flatten them.
+    - Fry 3 to 4 minutes per side, until deep golden and cooked through.
+    - Drain on a towel and serve hot with applesauce.
+  tip: Keep the first batch warm on a plate in a low oven while you fry the rest.
+
+- id: sweet-salty-snack-mix
+  name: Sweet and Salty Snack Mix
+  chapter: sides
+  serves: 12
+  prep_min: 5
+  cook_min: 0
+  water_cups: 0
+  main_staple: mixed
+  tags: [no-cook, 30-min, make-ahead, low-water]
+  intro: A handful of this mix covers salt, sweet and crunch in one go. It packs well for a long day or a power outage.
+  ingredients:
+    - {qty: 1, unit: cup, item: dry-roasted peanuts, food: peanuts, grams: 146}
+    - {qty: "1/2", unit: cup, item: sunflower seeds, food: sunflower_seeds, grams: 64}
+    - {qty: 1, unit: cup, item: raisins, food: raisins, grams: 145}
+    - {qty: "1/2", unit: cup, item: dried cranberries, food: dried_cranberries, grams: 60}
+    - {qty: "1/2", unit: cup, item: semisweet chocolate chips, food: chocolate_chips, grams: 85}
+    - {qty: 2, unit: cup, item: oyster crackers, food: saltines, grams: 60}
+  steps:
+    - Put everything in a large bowl.
+    - Toss with your hands until evenly mixed.
+    - Scoop 1/2-cup portions into small bags or jars with tight lids.
+  tip: In hot weather leave out the chocolate chips and add them when you serve, so they don't melt into the mix.
+
+- id: peanut-butter-oat-bites
+  name: Peanut Butter Oat Bites
+  chapter: sides
+  serves: 8
+  prep_min: 15
+  cook_min: 0
+  water_cups: 0
+  main_staple: peanut-butter
+  tags: [no-cook, 30-min, make-ahead, low-water]
+  intro: Chewy little energy bites stirred together in one bowl, with no stove at all. Children can roll them.
+  ingredients:
+    - {qty: "1/2", unit: cup, item: smooth peanut butter, food: peanut_butter, grams: 128}
+    - {qty: "1/3", unit: cup, item: honey, food: honey, grams: 113}
+    - {qty: 1, unit: tsp, item: vanilla extract, food: vanilla, grams: 4}
+    - {qty: 1, unit: cup, item: rolled oats, food: rolled_oats, grams: 80}
+    - {qty: "1/4", unit: cup, item: nonfat dry milk powder, food: nonfat_dry_milk, grams: 17}
+    - {qty: "1/4", unit: cup, item: semisweet chocolate chips, food: chocolate_chips, grams: 42}
+  steps:
+    - Stir the peanut butter, honey and vanilla together until smooth.
+    - Add the oats, milk powder and chocolate chips and mix well.
+    - Let the mixture stand 5 minutes so the oats soften.
+    - Roll into 16 balls about 1 inch across.
+    - Store in a covered container in a cool place.
+  tip: Do not give honey to babies under one year old. Swap in maple syrup for little ones.
+
+- id: peach-cobbler
+  name: Peach Cobbler
+  chapter: sides
+  serves: 8
+  prep_min: 10
+  cook_min: 40
+  water_cups: 0.75
+  main_staple: flour
+  tags: [oven, low-water]
+  intro: Golden, cake-like topping over warm peaches, from two cans and a few dry staples. The topping rises up through the fruit as it bakes.
+  ingredients:
+    - {qty: "1/4", unit: cup, item: vegetable oil, food: vegetable_oil, grams: 55}
+    - {qty: 1, unit: cup, item: all-purpose flour, food: flour_ap, grams: 125}
+    - {qty: "1/2", unit: cup, item: sugar, food: sugar, grams: 100}
+    - {qty: 2, unit: tsp, item: baking powder, food: baking_powder, grams: 9}
+    - {qty: "1/4", unit: cup, item: nonfat dry milk powder, food: nonfat_dry_milk, grams: 17}
+    - {qty: 1, unit: pinch, item: salt, food: salt, grams: 0.4}
+    - {qty: "3/4", unit: cup, item: water, food: water, grams: 177}
+    - {qty: 2, unit: can, item: "sliced peaches in juice (15 oz each), with juice", food: peaches_canned, grams: 850}
+    - {qty: 1, unit: tsp, item: ground cinnamon, food: spices, grams: 2.6}
+  steps:
+    - Heat the oven to 350°F. Pour the oil into a 9 x 13-inch baking dish.
+    - Whisk the flour, sugar, baking powder, milk powder and salt in a bowl.
+    - Stir in the water until just smooth.
+    - Pour the mixture over the oil in the dish. Do not stir.
+    - Spoon the peaches and their juice evenly on top and sprinkle with cinnamon.
+    - Bake 40 to 45 minutes, until the top is golden and a toothpick in the cake part comes out clean.
+  tip: Let it cool 10 minutes before serving. The juices thicken as it sits.
+
+- id: dried-apple-oat-crisp
+  name: Dried Apple Oat Crisp
+  chapter: sides
+  serves: 6
+  prep_min: 15
+  cook_min: 35
+  water_cups: 1.5
+  main_staple: oats
+  tags: [oven]
+  intro: Dried apples plump up into a soft, spiced filling under a crunchy oat topping. It smells like fall in any season.
+  ingredients:
+    - {qty: 2, unit: cup, item: dried apple slices, food: dried_apples, grams: 172}
+    - {qty: "1 1/2", unit: cup, item: hot water, food: water, grams: 355}
+    - {qty: 2, unit: tbsp, item: sugar, food: sugar, grams: 25}
+    - {qty: 2, unit: tsp, item: ground cinnamon, food: spices, grams: 5}
+    - {qty: 1, unit: cup, item: rolled oats, food: rolled_oats, grams: 80}
+    - {qty: "1/2", unit: cup, item: all-purpose flour, food: flour_ap, grams: 63}
+    - {qty: "1/2", unit: cup, item: packed brown sugar, food: brown_sugar, grams: 110}
+    - {qty: "1/4", unit: cup, item: vegetable oil, food: vegetable_oil, grams: 55}
+    - {qty: 1, unit: pinch, item: salt, food: salt, grams: 0.4}
+  steps:
+    - Soak the dried apples in the hot water for 15 minutes. Heat the oven to 350°F.
+    - Stir the sugar and half the cinnamon into the apples and their liquid. Spread in an 8-inch square dish.
+    - Mix the oats, flour, brown sugar, the rest of the cinnamon and the salt.
+    - Stir in the oil until crumbly, then scatter over the apples.
+    - Bake 35 minutes, until the topping is browned and the fruit bubbles.
+  tip: A handful of raisins or dried cranberries in the filling makes it go further.
+
+- id: spiced-applesauce-cake
+  name: Spiced Applesauce Cake
+  chapter: sides
+  serves: 12
+  prep_min: 15
+  cook_min: 40
+  water_cups: 0
+  main_staple: flour
+  tags: [oven, make-ahead, low-water]
+  intro: A moist, egg-free snack cake made with applesauce, oil and raisins. It keeps well wrapped on the counter for a few days.
+  ingredients:
+    - {qty: 2, unit: cup, item: all-purpose flour, food: flour_ap, grams: 250}
+    - {qty: "3/4", unit: cup, item: sugar, food: sugar, grams: 150}
+    - {qty: 1, unit: tsp, item: baking soda, food: baking_soda, grams: 4.6}
+    - {qty: "1/2", unit: tsp, item: salt, food: salt, grams: 3}
+    - {qty: 2, unit: tsp, item: "ground cinnamon, nutmeg and cloves, mixed", food: spices, grams: 5}
+    - {qty: "1 1/2", unit: cup, item: unsweetened applesauce, food: applesauce, grams: 366}
+    - {qty: "1/2", unit: cup, item: vegetable oil, food: vegetable_oil, grams: 109}
+    - {qty: 1, unit: tsp, item: vanilla extract, food: vanilla, grams: 4}
+    - {qty: "1/2", unit: cup, item: raisins, food: raisins, grams: 73}
+  steps:
+    - Heat the oven to 350°F. Oil an 8-inch square pan.
+    - Whisk the flour, sugar, baking soda, salt and spices in a large bowl.
+    - Stir the applesauce, oil and vanilla together, then add to the dry mix.
+    - Stir just until no dry flour shows, then fold in the raisins.
+    - Spread in the pan and bake 35 to 40 minutes, until a toothpick in the center comes out clean.
+    - Cool in the pan before cutting into 12 squares.
+  tip: The baking soda reacts with the applesauce, so get the cake into the oven soon after mixing.

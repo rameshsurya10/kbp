@@ -1,0 +1,74 @@
+- id: biscuit
+  kind: mix
+  name: All-Purpose Biscuit & Baking Mix
+  chapter: baking
+  type: biscuit
+  yield: about 9½ cups of mix (4 batches of biscuits)
+  main_staple: flour
+  shelf: standard
+  container: glass jar or airtight canister
+  label: "BISCUIT MIX · 2¼ c mix + 6 tbsp cold butter + ⅔ c cold water · 450°F 10–12 min"
+  tags: [vegetarian]
+  ingredients:
+    - {item: all-purpose flour, qty: 8, unit: cup, grams: 1000}
+    - {item: instant non-fat dry milk, qty: 1, unit: cup, grams: 68}
+    - {item: baking powder, qty: "1/4", unit: cup, grams: 55}
+    - {item: granulated sugar, qty: 2, unit: tbsp, grams: 25}
+    - {item: table salt, qty: 1, unit: tbsp, grams: 18}
+  steps:
+    - Whisk everything in a very large bowl for a full minute.
+    - Spoon into clean, dry jars. Do not pack it down.
+  to_make:
+    add:
+      - {item: cold butter, qty: 6, unit: tbsp}
+      - {item: cold water, qty: "2/3", unit: cup}
+    steps:
+      - Heat the oven to 450°F. Put 2¼ cups of mix in a bowl.
+      - Cut in the butter, stir in the water, pat out and cut.
+    time: 20 minutes
+    serves: about 10 biscuits
+
+- id: chicken-soup-base
+  kind: mix
+  name: Golden Chicken Soup Base
+  chapter: soup
+  type: soup-base
+  yield: about 1 cup (4 jar portions)
+  main_staple: bouillon
+  shelf: standard
+  container: small glass jar
+  label: "CHICKEN SOUP BASE · ¼ c per 8–9 c water"
+  ingredients:
+    - {item: chicken bouillon granules, qty: "2/3", unit: cup, grams: 120}
+    - {item: dried parsley, qty: "1/4", unit: cup, grams: 6}
+  steps:
+    - Stir together and store sealed.
+  to_make:
+    add:
+      - {item: water, qty: 8, unit: cup}
+    steps:
+      - Stir ¼ cup into simmering water.
+    time: 5 minutes
+    serves: 8 cups of broth
+
+- id: chicken-corn-soup
+  kind: jar-meal
+  name: Pennsylvania-Dutch-Style Chicken Corn Soup Jar
+  meal: lunch
+  type: soup-meal
+  uses: [chicken-soup-base]
+  main_staple: corn
+  shelf: standard
+  label: "CHICKEN CORN SOUP · simmer in 9 c water 20 min · noodles 8–10 min"
+  layers:
+    - {item: Golden Chicken Soup Base, qty: "1/4", unit: cup}
+    - {item: dried sweet corn, qty: 1, unit: cup}
+    - {item: dried minced onion, qty: 2, unit: tbsp}
+    - {item: wide egg noodles, qty: 3, unit: cup}
+  cook_stovetop:
+    - Set the noodles aside; simmer the rest in 9 cups water for 20 minutes.
+    - Add the noodles for 8–10 minutes.
+  cook_slow:
+    - Cook all but the noodles in 8 cups water on LOW 6 hours; add noodles for 30 minutes on HIGH.
+  add_ins:
+    - 2 cups cooked chopped chicken

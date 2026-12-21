@@ -1,0 +1,377 @@
+# Index {.backmatter}
+
+## By Recipe
+
+- All-Purpose Biscuit & Baking Mix, 18
+- Apple Pie Spice, 136
+- Apple-Cinnamon Oatmeal Jar, 153
+- Apple-Cinnamon Oatmeal Mix, 53
+- Baked Chicken & Rice Casserole Base, 97
+- Banana Bread Mix, 37
+- Barbecue Dry Rub, 129
+- Basic Muffin Mix, 22
+- Beef & Barley Soup Jar, 173
+- Beef & Barley Soup Mix, 82
+- Beef Stroganoff-Style Noodle Sauce Base, 93
+- Beef Stroganoff-Style Noodles Jar, 177
+- Beefy Noodle Skillet Jar, 187
+- Beefy Tomato Macaroni Skillet Kit, 101
+- Biscuits & Sausage Gravy Supper Jar, 175
+- Black Bean Soup Jar, 171
+- Black Bean Soup Mix, 80
+- Breakfast Biscuits & Gravy Jar, 161
+- Breakfast Cookie Mix, 52
+- Buckwheat Griddle Cake Mix, 60
+- Café Mocha Drink Mix, 148
+- Cajun-Style Seasoning, 130
+- Cheese Sauce Mix, 118
+- Cheesy Macaroni Jar, 183
+- Cheesy Potato Soup Base, 78
+- Cheesy Potato Soup Jar, 169
+- Chicken & Dumplings Jar, 174
+- Chicken & Rice Casserole Jar, 182
+- Chicken Fried Rice Jar, 186
+- Chicken Fried Rice Starter Mix, 100
+- Chicken Gravy Mix, 120
+- Chicken Pot Pie Skillet Jar, 176
+- Chicken-Flavored Rice & Vermicelli Pilaf, 108
+- Chili Seasoning Mix, 122
+- Chocolate Cake Mix, 32
+- Chocolate Chip Cookie Mix, 27
+- Chocolate Pudding Mix, 143
+- Cinnamon Hot Wheat Cereal Jar, 158
+- Cinnamon Hot Wheat Cereal Mix, 56
+- Cinnamon Raisin Bread Mix, 47
+- Cinnamon Rice Breakfast Porridge Mix, 62
+- Cinnamon Streusel Coffee Cake Mix, 44
+- Cinnamon Swirl Breakfast Loaf Mix, 64
+- Cobbler Topping Mix, 146
+- Cornbread Mix, 21
+- Cornbread-Topped Chili Pie Jar, 190
+- Cornbread-Topped Chili Pie Mix, 104
+- Cornmeal Griddle Cake Mix, 61
+- Cornmeal Mush Mix, 55
+- Country Gravy Mix, 117
+- Country Soda Bread Mix, 42
+- Country Waffle Jar, 157
+- Cream-of Soup Mix (Condensed Soup Stand-In), 71
+- Creamy Corn Chowder Base, 77
+- Creamy Corn Chowder Jar, 168
+- Creamy Pot Pie Gravy Base, 92
+- Creamy Tomato Basil Soup Mix, 86
+- Creamy Tuna Noodle Skillet Kit, 99
+- Dinner Roll Mix, 24
+- Fajita Seasoning Mix, 128
+- Farmhouse Baked Oatmeal Jar, 154
+- Farmhouse Baked Oatmeal Mix, 54
+- Farmhouse Chili Jar, 179
+- Farmhouse Chili Mix, 83
+- Farmhouse Cranberry Scone Jar, 156
+- Fluffy Chicken & Dumplings Mix, 90
+- Fried Cornmeal Mush & Maple Jar, 155
+- Fried Rice Seasoning, 133
+- Friendship Bean Soup Jar, 166
+- Friendship Bean Soup Mix, 75
+- Fruit Crisp Topping Mix, 145
+- Fudgy Brownie Mix, 30
+- Garden Herb Drop Biscuit Mix, 36
+- Garden Herb Rice Pilaf Mix, 106
+- Garden Minestrone Pasta Soup Jar, 170
+- Garden Minestrone Soup Mix, 79
+- Garden Vegetable Soup Base, 70
+- Gingerbread Mix, 33
+- Gingerbread Warm Milk Mix, 149
+- Golden Chicken Soup Base, 68
+- Ham & Bean Soup Jar, 163
+- Ham & Navy Bean Soup Mix, 72
+- Ham & Potato Scallop Jar, 189
+- Ham & Scalloped Potato Bake Kit, 103
+- Harvest Spice Cake Mix (for Carrot or Zucchini Cake), 38
+- Hearty Barley & Mushroom Pilaf Mix, 110
+- Hearty Beef Soup Base, 69
+- Honey Wheat Sandwich Bread Mix, 46
+- Hot Cocoa Mix, 140
+- Hot Multigrain Cereal Jar, 160
+- Hot Multigrain Cereal Mix, 58
+- Italian Dressing Mix, 125
+- Italian Herb Seasoning Blend, 124
+- Lentil & Rice Soup Jar, 165
+- Lentil & Rice Soup Mix, 74
+- Maple Granola Mix, 51
+- Morning Spice Muffin Jar, 159
+- Morning Spice Muffin Mix, 57
+- Oatmeal Raisin Cookie Mix, 28
+- Old-Fashioned Chicken Noodle Soup Jar, 167
+- Old-Fashioned Chicken Noodle Soup Mix, 76
+- Old-Fashioned Pound Cake Mix, 45
+- Old-Fashioned Rice Pudding Mix, 144
+- Onion Soup & Dip Mix, 121
+- Overnight Oats Mix, 65
+- Pancake Breakfast Jar, 152
+- Pancake Mix, 19
+- Pennsylvania-Dutch-Style Chicken Corn Soup Jar, 162
+- Pennsylvania-Dutch-Style Rivel Soup Mix, 87
+- Pie Crust Mix, 26
+- Pizza Crust Mix, 25
+- Pot Roast Brown Gravy & Noodles Base, 105
+- Pot-Roast Gravy & Noodles Jar, 191
+- Poultry Seasoning, 127
+- Pumpkin Pie Spice, 135
+- Quick Bread Mix, 23
+- Raisin Bran Muffin Mix, 63
+- Ranch-Style Dressing Mix, 116
+- Red Beans & Rice Jar, 180
+- Red Beans & Rice Skillet Mix, 95
+- Rosemary Herb Focaccia Mix, 43
+- Sage & Onion Bread Stuffing Mix, 109
+- Salmon or Tuna Patty Mix, 111
+- Savory Breakfast Grits Mix, 59
+- Savory Onion Soup Mix, 85
+- Scone Mix, 50
+- Seasoned Salt, 126
+- Shepherd's Pie-Style Mashed Potato Topping Mix, 98
+- Shepherd's-Pie-Style Skillet Jar, 184
+- Shoofly Crumb Topping Mix, 35
+- Skillet Lasagna-Style Pasta Jar, 178
+- Skillet Lasagna-Style Pasta Kit, 94
+- Skillet Pot Pie Biscuit Topping Mix, 91
+- Sloppy Joe Seasoning Mix, 123
+- Snickerdoodle Cookie Mix, 39
+- Soft Molasses Crinkle Cookie Mix, 40
+- Soft Sugar Cookie Mix, 29
+- Spanish-Style Rice & Beans Jar, 181
+- Spanish-Style Tomato Rice Mix, 96
+- Spiced Cider Mix, 141
+- Spiced Tea Mix, 147
+- Split Pea Soup Jar, 164
+- Split Pea Soup Mix, 73
+- Stroganoff Sauce Mix, 131
+- Sweet & Sour Chicken Rice Jar, 188
+- Sweet & Sour Rice Skillet Kit, 102
+- Sweet & Sour Sauce Mix, 132
+- Sweet Corn Muffin Mix, 41
+- Taco Seasoning Mix, 114
+- Taco Soup Jar, 172
+- Taco Soup Mix, 81
+- Toasted Brown Gravy Mix, 119
+- Tuna Noodle Skillet Jar, 185
+- Vanilla Pudding Mix, 142
+- Waffle Mix, 20
+- White Bean & Herb Soup Mix, 84
+- White Sauce (Béchamel-Style) Mix, 134
+- Whoopie Pie Mix, 34
+- Wild Rice & Mushroom Pilaf Mix, 107
+- Yellow Cake Mix, 31
+
+## By Main Ingredient
+
+- **Barley**
+    - Beef & Barley Soup Mix, 82
+    - Hearty Barley & Mushroom Pilaf Mix, 110
+- **Beans**
+    - Farmhouse Chili Jar, 179
+- **Black beans**
+    - Black Bean Soup Jar, 171
+    - Black Bean Soup Mix, 80
+- **Bouillon**
+    - Fried Rice Seasoning, 133
+    - Garden Vegetable Soup Base, 70
+    - Golden Chicken Soup Base, 68
+    - Hearty Beef Soup Base, 69
+- **Bread**
+    - Sage & Onion Bread Stuffing Mix, 109
+- **Bread crumbs**
+    - Salmon or Tuna Patty Mix, 111
+- **Bread flour**
+    - Cinnamon Raisin Bread Mix, 47
+    - Rosemary Herb Focaccia Mix, 43
+- **Brown sugar**
+    - Shoofly Crumb Topping Mix, 35
+- **Buckwheat flour**
+    - Buckwheat Griddle Cake Mix, 60
+- **Buttermilk powder**
+    - Ranch-Style Dressing Mix, 116
+- **Cheese powder**
+    - Cheese Sauce Mix, 118
+- **Cocoa**
+    - Chocolate Cake Mix, 32
+    - Chocolate Pudding Mix, 143
+    - Fudgy Brownie Mix, 30
+    - Hot Cocoa Mix, 140
+    - Whoopie Pie Mix, 34
+- **Corn**
+    - Creamy Corn Chowder Jar, 168
+    - Pennsylvania-Dutch-Style Chicken Corn Soup Jar, 162
+- **Cornmeal**
+    - Cornbread Mix, 21
+    - Cornbread-Topped Chili Pie Jar, 190
+    - Cornbread-Topped Chili Pie Mix, 104
+    - Cornmeal Griddle Cake Mix, 61
+    - Cornmeal Mush Mix, 55
+    - Fried Cornmeal Mush & Maple Jar, 155
+    - Sweet Corn Muffin Mix, 41
+- **Cornstarch**
+    - Chicken Gravy Mix, 120
+    - Vanilla Pudding Mix, 142
+- **Dried corn**
+    - Creamy Corn Chowder Base, 77
+- **Dried onion**
+    - Savory Onion Soup Mix, 85
+- **Dry milk**
+    - Café Mocha Drink Mix, 148
+    - Cream-of Soup Mix (Condensed Soup Stand-In), 71
+    - Gingerbread Warm Milk Mix, 149
+    - White Sauce (Béchamel-Style) Mix, 134
+- **Egg noodles**
+    - Beef Stroganoff-Style Noodles Jar, 177
+    - Old-Fashioned Chicken Noodle Soup Jar, 167
+    - Old-Fashioned Chicken Noodle Soup Mix, 76
+    - Pot-Roast Gravy & Noodles Jar, 191
+    - Tuna Noodle Skillet Jar, 185
+- **Farina**
+    - Cinnamon Hot Wheat Cereal Jar, 158
+    - Cinnamon Hot Wheat Cereal Mix, 56
+- **Flour**
+    - All-Purpose Biscuit & Baking Mix, 18
+    - Banana Bread Mix, 37
+    - Basic Muffin Mix, 22
+    - Beef Stroganoff-Style Noodle Sauce Base, 93
+    - Biscuits & Sausage Gravy Supper Jar, 175
+    - Breakfast Biscuits & Gravy Jar, 161
+    - Chicken & Dumplings Jar, 174
+    - Chicken Pot Pie Skillet Jar, 176
+    - Chocolate Chip Cookie Mix, 27
+    - Cinnamon Streusel Coffee Cake Mix, 44
+    - Cinnamon Swirl Breakfast Loaf Mix, 64
+    - Cobbler Topping Mix, 146
+    - Country Gravy Mix, 117
+    - Country Soda Bread Mix, 42
+    - Country Waffle Jar, 157
+    - Creamy Pot Pie Gravy Base, 92
+    - Dinner Roll Mix, 24
+    - Farmhouse Cranberry Scone Jar, 156
+    - Fluffy Chicken & Dumplings Mix, 90
+    - Garden Herb Drop Biscuit Mix, 36
+    - Gingerbread Mix, 33
+    - Harvest Spice Cake Mix (for Carrot or Zucchini Cake), 38
+    - Morning Spice Muffin Jar, 159
+    - Morning Spice Muffin Mix, 57
+    - Old-Fashioned Pound Cake Mix, 45
+    - Pancake Breakfast Jar, 152
+    - Pancake Mix, 19
+    - Pennsylvania-Dutch-Style Rivel Soup Mix, 87
+    - Pie Crust Mix, 26
+    - Pizza Crust Mix, 25
+    - Pot Roast Brown Gravy & Noodles Base, 105
+    - Quick Bread Mix, 23
+    - Scone Mix, 50
+    - Skillet Pot Pie Biscuit Topping Mix, 91
+    - Snickerdoodle Cookie Mix, 39
+    - Soft Molasses Crinkle Cookie Mix, 40
+    - Soft Sugar Cookie Mix, 29
+    - Stroganoff Sauce Mix, 131
+    - Toasted Brown Gravy Mix, 119
+    - Waffle Mix, 20
+    - Yellow Cake Mix, 31
+- **Flour and wheat bran**
+    - Raisin Bran Muffin Mix, 63
+- **Great northern beans**
+    - White Bean & Herb Soup Mix, 84
+- **Herbs**
+    - Italian Dressing Mix, 125
+    - Italian Herb Seasoning Blend, 124
+    - Poultry Seasoning, 127
+- **Kidney beans**
+    - Farmhouse Chili Mix, 83
+- **Lentils**
+    - Lentil & Rice Soup Jar, 165
+    - Lentil & Rice Soup Mix, 74
+- **Long-grain white rice**
+    - Cinnamon Rice Breakfast Porridge Mix, 62
+- **Macaroni**
+    - Beefy Noodle Skillet Jar, 187
+    - Cheesy Macaroni Jar, 183
+- **Mixed beans**
+    - Friendship Bean Soup Jar, 166
+    - Friendship Bean Soup Mix, 75
+- **Mixed grains (oats, bulgur, cornmeal)**
+    - Hot Multigrain Cereal Mix, 58
+- **Navy beans**
+    - Ham & Bean Soup Jar, 163
+    - Ham & Navy Bean Soup Mix, 72
+- **Oats**
+    - Apple-Cinnamon Oatmeal Jar, 153
+    - Farmhouse Baked Oatmeal Jar, 154
+    - Fruit Crisp Topping Mix, 145
+- **Oats and bulgur**
+    - Hot Multigrain Cereal Jar, 160
+- **Onion**
+    - Onion Soup & Dip Mix, 121
+    - Sloppy Joe Seasoning Mix, 123
+- **Pasta**
+    - Beefy Tomato Macaroni Skillet Kit, 101
+    - Creamy Tuna Noodle Skillet Kit, 99
+    - Garden Minestrone Pasta Soup Jar, 170
+    - Garden Minestrone Soup Mix, 79
+    - Skillet Lasagna-Style Pasta Jar, 178
+    - Skillet Lasagna-Style Pasta Kit, 94
+- **Pearl barley**
+    - Beef & Barley Soup Jar, 173
+- **Pinto beans**
+    - Taco Soup Jar, 172
+    - Taco Soup Mix, 81
+- **Potato**
+    - Ham & Scalloped Potato Bake Kit, 103
+    - Shepherd's Pie-Style Mashed Potato Topping Mix, 98
+- **Potato flakes**
+    - Shepherd's-Pie-Style Skillet Jar, 184
+- **Potatoes**
+    - Cheesy Potato Soup Base, 78
+    - Cheesy Potato Soup Jar, 169
+    - Ham & Potato Scallop Jar, 189
+- **Quick grits**
+    - Savory Breakfast Grits Mix, 59
+- **Quick oats**
+    - Apple-Cinnamon Oatmeal Mix, 53
+- **Rice**
+    - Baked Chicken & Rice Casserole Base, 97
+    - Chicken & Rice Casserole Jar, 182
+    - Chicken Fried Rice Jar, 186
+    - Chicken Fried Rice Starter Mix, 100
+    - Chicken-Flavored Rice & Vermicelli Pilaf, 108
+    - Garden Herb Rice Pilaf Mix, 106
+    - Old-Fashioned Rice Pudding Mix, 144
+    - Red Beans & Rice Jar, 180
+    - Red Beans & Rice Skillet Mix, 95
+    - Spanish-Style Rice & Beans Jar, 181
+    - Spanish-Style Tomato Rice Mix, 96
+    - Sweet & Sour Chicken Rice Jar, 188
+    - Sweet & Sour Rice Skillet Kit, 102
+    - Wild Rice & Mushroom Pilaf Mix, 107
+- **Rolled oats**
+    - Breakfast Cookie Mix, 52
+    - Farmhouse Baked Oatmeal Mix, 54
+    - Maple Granola Mix, 51
+    - Oatmeal Raisin Cookie Mix, 28
+    - Overnight Oats Mix, 65
+- **Salt**
+    - Seasoned Salt, 126
+- **Spices**
+    - Apple Pie Spice, 136
+    - Cajun-Style Seasoning, 130
+    - Chili Seasoning Mix, 122
+    - Fajita Seasoning Mix, 128
+    - Pumpkin Pie Spice, 135
+    - Taco Seasoning Mix, 114
+- **Split peas**
+    - Split Pea Soup Jar, 164
+    - Split Pea Soup Mix, 73
+- **Sugar**
+    - Barbecue Dry Rub, 129
+    - Spiced Cider Mix, 141
+    - Spiced Tea Mix, 147
+    - Sweet & Sour Sauce Mix, 132
+- **Tomato powder**
+    - Creamy Tomato Basil Soup Mix, 86
+- **Whole wheat flour**
+    - Honey Wheat Sandwich Bread Mix, 46

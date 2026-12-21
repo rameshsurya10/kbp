@@ -90,7 +90,8 @@ def build(book, src):
 
 
 def pdf_path(book):
-    c = [p for p in sorted(book.glob("output/*-KDP.pdf")) if "smoke" not in p.name]
+    c = [p for pat in ("output/*-KDP.pdf", "output/*-interior.pdf")   # older builders vs. Plain Pantry Kitchen
+         for p in sorted(book.glob(pat)) if "smoke" not in p.name]
     return c[0] if c else None
 
 

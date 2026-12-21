@@ -1,0 +1,223 @@
+# Index {.backmatter}
+
+## By Recipe
+
+- Almond Raisin Rice Pilaf, 83
+- Applesauce Spice Muffins, 140
+- Baked Apple Raisin Oatmeal, 52
+- Baked Penne with Tomato and Parmesan, 126
+- Baked Polenta with Tomato Sauce, 89
+- Baked Salmon Loaf, 116
+- Black Bean and Corn Chili, 64
+- Black Bean and Corn Salsa Salad, 97
+- Brown Rice and Ham Jambalaya, 90
+- Brown Sugar Glazed Carrots, 150
+- Brown Sugar Pantry Oatmeal, 50
+- Cheesy Chicken Rice Bake, 81
+- Cheesy Grits with Ham, 88
+- Chicken and Rice Skillet, 80
+- Chicken Pot Pie Skillet, 110
+- Chicken Stroganoff Noodles, 128
+- Cinnamon Raisin Rice Pudding, 62
+- Classic Pantry Cornbread, 135
+- Corn and Green Chile Skillet, 149
+- Corned Beef and Potato Stew, 72
+- Corned Beef and Tomato Rice, 82
+- Corned Beef Breakfast Hash, 58
+- Corned Beef Hash, 109
+- Cornmeal Griddle Cakes, 57
+- Couscous with Chicken and Peas, 87
+- Creamed Chicken over Rice, 108
+- Creamy Chicken Parmesan Pasta, 123
+- Creamy Pantry Mashed Potatoes, 153
+- Creamy Pantry Spinach, 152
+- Creamy Pumpkin Pasta, 131
+- Creamy Tomato Rice Soup, 75
+- Crispy Black Bean Patties, 93
+- Crispy Tuna Cakes, 107
+- Cuban-Style Black Beans, 103
+- Dried Apple Oat Crisp, 158
+- Evaporated Milk Mac and Cheese, 124
+- Fluffy Broth Dumplings, 142
+- Garlicky Split Pea Mash, 102
+- Glazed Ham and Potato Skillet, 115
+- Green Beans with Toasted Almonds, 148
+- Green Chile Corn Muffins, 145
+- Green Chile Parmesan Grits, 55
+- Ham and Dried Egg Scramble, 59
+- Ham and Pea Carbonara, 125
+- Ham and Pineapple Fried Rice, 79
+- Hot Water Cornbread, 136
+- Italian Pantry Pasta Salad, 129
+- Lemon Bulgur and Tuna Salad, 86
+- Lemon Mustard Chicken Salad, 111
+- Lemony Red Lentil Soup, 68
+- Lentil and Vegetable Stew, 69
+- Lentil Sloppy Joes, 94
+- Lentil Taco Filling, 101
+- Maple Cornmeal Mush, 54
+- Marinated Three-Vegetable Salad, 151
+- Molasses Baked Beans, 98
+- Mushroom Barley Pilaf, 84
+- Navy Bean and Ham Soup, 73
+- Oat Soda Bread, 144
+- One-Pot Tomato Basil Pasta, 120
+- Overnight Applesauce Oats, 53
+- Pantry Chicken Noodle Soup, 70
+- Pantry Chili Mac, 121
+- Pantry Corn Chowder, 71
+- Pantry Drop Biscuits, 134
+- Pantry Flour Tortillas, 137
+- Pantry Hummus, 95
+- Pantry Minestrone, 74
+- Pantry Pancakes, 56
+- Pantry Salmon Patties, 106
+- Pantry Vegetable Fried Rice, 78
+- Peach Cobbler, 157
+- Peach Oat Breakfast Crisp, 60
+- Peanut Butter Honey Oatmeal, 51
+- Peanut Butter Oat Bites, 156
+- Peanut Butter Quick Bread, 141
+- Peanut Sauce Noodles, 130
+- Potato Flake Pancakes, 154
+- Red Beans and Rice, 99
+- Red Lentil Dal, 100
+- Salmon and Corn Chowder, 76
+- Salmon Cracker Spread, 113
+- Sardine and Mustard Crackers, 114
+- Skillet Herb Flatbread, 138
+- Skillet Peanut Butter Granola, 61
+- Skillet Refried Beans, 92
+- Skillet Spaghetti with Tuna, 127
+- Southwest Quinoa Bowls, 85
+- Spiced Applesauce Cake, 159
+- Spiced Pumpkin Quick Bread, 139
+- Split Pea Soup with Ham, 67
+- Sweet and Salty Snack Mix, 155
+- Sweet and Sour Three-Bean Salad, 96
+- Three-Bean Chili, 66
+- Tuna and White Bean Salad, 112
+- Tuna Cracker Casserole, 117
+- Tuna Noodle Casserole, 122
+- White Bean and Tuna Salad, 104
+- White Chicken Chili, 65
+- Whole Wheat Pantry Crackers, 143
+
+## By Main Stored Ingredient
+
+- **Beans**
+    - Black Bean and Corn Chili, 64
+    - Black Bean and Corn Salsa Salad, 97
+    - Crispy Black Bean Patties, 93
+    - Cuban-Style Black Beans, 103
+    - Molasses Baked Beans, 98
+    - Navy Bean and Ham Soup, 73
+    - Pantry Hummus, 95
+    - Red Beans and Rice, 99
+    - Skillet Refried Beans, 92
+    - Sweet and Sour Three-Bean Salad, 96
+    - Three-Bean Chili, 66
+    - White Bean and Tuna Salad, 104
+- **Canned-beef**
+    - Corned Beef and Potato Stew, 72
+    - Corned Beef and Tomato Rice, 82
+    - Corned Beef Breakfast Hash, 58
+    - Corned Beef Hash, 109
+- **Canned-chicken**
+    - Cheesy Chicken Rice Bake, 81
+    - Chicken and Rice Skillet, 80
+    - Chicken Pot Pie Skillet, 110
+    - Chicken Stroganoff Noodles, 128
+    - Couscous with Chicken and Peas, 87
+    - Creamed Chicken over Rice, 108
+    - Creamy Chicken Parmesan Pasta, 123
+    - Lemon Mustard Chicken Salad, 111
+    - Pantry Chicken Noodle Soup, 70
+    - White Chicken Chili, 65
+- **Canned-ham**
+    - Brown Rice and Ham Jambalaya, 90
+    - Cheesy Grits with Ham, 88
+    - Glazed Ham and Potato Skillet, 115
+    - Ham and Dried Egg Scramble, 59
+    - Ham and Pineapple Fried Rice, 79
+- **Canned-salmon**
+    - Baked Salmon Loaf, 116
+    - Pantry Salmon Patties, 106
+    - Salmon and Corn Chowder, 76
+    - Salmon Cracker Spread, 113
+- **Canned-tuna**
+    - Crispy Tuna Cakes, 107
+    - Tuna and White Bean Salad, 112
+    - Tuna Cracker Casserole, 117
+    - Tuna Noodle Casserole, 122
+- **Cornmeal**
+    - Baked Polenta with Tomato Sauce, 89
+    - Classic Pantry Cornbread, 135
+    - Cornmeal Griddle Cakes, 57
+    - Green Chile Corn Muffins, 145
+    - Green Chile Parmesan Grits, 55
+    - Hot Water Cornbread, 136
+    - Maple Cornmeal Mush, 54
+- **Flour**
+    - Applesauce Spice Muffins, 140
+    - Fluffy Broth Dumplings, 142
+    - Pantry Drop Biscuits, 134
+    - Pantry Flour Tortillas, 137
+    - Pantry Pancakes, 56
+    - Peach Cobbler, 157
+    - Skillet Herb Flatbread, 138
+    - Spiced Applesauce Cake, 159
+    - Spiced Pumpkin Quick Bread, 139
+    - Whole Wheat Pantry Crackers, 143
+- **Lentils**
+    - Lemony Red Lentil Soup, 68
+    - Lentil and Vegetable Stew, 69
+    - Lentil Sloppy Joes, 94
+    - Lentil Taco Filling, 101
+    - Red Lentil Dal, 100
+- **Mixed**
+    - Brown Sugar Glazed Carrots, 150
+    - Corn and Green Chile Skillet, 149
+    - Creamy Pantry Spinach, 152
+    - Green Beans with Toasted Almonds, 148
+    - Lemon Bulgur and Tuna Salad, 86
+    - Marinated Three-Vegetable Salad, 151
+    - Mushroom Barley Pilaf, 84
+    - Pantry Corn Chowder, 71
+    - Pantry Minestrone, 74
+    - Sardine and Mustard Crackers, 114
+    - Southwest Quinoa Bowls, 85
+    - Sweet and Salty Snack Mix, 155
+- **Oats**
+    - Baked Apple Raisin Oatmeal, 52
+    - Brown Sugar Pantry Oatmeal, 50
+    - Dried Apple Oat Crisp, 158
+    - Oat Soda Bread, 144
+    - Overnight Applesauce Oats, 53
+    - Peach Oat Breakfast Crisp, 60
+    - Skillet Peanut Butter Granola, 61
+- **Pasta**
+    - Baked Penne with Tomato and Parmesan, 126
+    - Creamy Pumpkin Pasta, 131
+    - Evaporated Milk Mac and Cheese, 124
+    - Ham and Pea Carbonara, 125
+    - Italian Pantry Pasta Salad, 129
+    - One-Pot Tomato Basil Pasta, 120
+    - Pantry Chili Mac, 121
+    - Peanut Sauce Noodles, 130
+    - Skillet Spaghetti with Tuna, 127
+- **Peanut-butter**
+    - Peanut Butter Honey Oatmeal, 51
+    - Peanut Butter Oat Bites, 156
+    - Peanut Butter Quick Bread, 141
+- **Potato-flakes**
+    - Creamy Pantry Mashed Potatoes, 153
+    - Potato Flake Pancakes, 154
+- **Rice**
+    - Almond Raisin Rice Pilaf, 83
+    - Cinnamon Raisin Rice Pudding, 62
+    - Creamy Tomato Rice Soup, 75
+    - Pantry Vegetable Fried Rice, 78
+- **Split-peas**
+    - Garlicky Split Pea Mash, 102
+    - Split Pea Soup with Ham, 67

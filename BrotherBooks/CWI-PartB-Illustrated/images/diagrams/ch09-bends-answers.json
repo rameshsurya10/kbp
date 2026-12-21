@@ -1,0 +1,86 @@
+{
+  "ch09-bd-01.png": {
+    "shows": "top view of the convex surface of a bent specimen with a 1/16 in. rule (lengths labeled)",
+    "reading": "2 pinpoint(s) under 1/32 in. ignored; 7.2(b) total of 1/32-1/8 in. openings = 0 in.",
+    "ps1": "ACCEPT - PS-1 7.2: no single opening over 1/8 in., 1/32-1/8 in. total 0 in. <= 3/8 in.",
+    "notes": "Only two 1/64 in. pinpoints: below 1/32 in., not counted (7.3)."
+  },
+  "ch09-bd-02.png": {
+    "shows": "top view of the convex surface of a bent specimen with a 1/16 in. rule (lengths labeled)",
+    "reading": "open discontinuities 1/16 in.; 7.2(b) total of 1/32-1/8 in. openings = 1/16 in.",
+    "ps1": "ACCEPT - PS-1 7.2: no single opening over 1/8 in., 1/32-1/8 in. total 1/16 in. <= 3/8 in.",
+    "notes": "Same as Exhibit B-2 specimen B-1."
+  },
+  "ch09-bd-03.png": {
+    "shows": "top view of the convex surface of a bent specimen with a 1/16 in. rule (lengths labeled)",
+    "reading": "open discontinuities 1/8 in.; 7.2(b) total of 1/32-1/8 in. openings = 1/8 in.",
+    "ps1": "ACCEPT - PS-1 7.2: no single opening over 1/8 in., 1/32-1/8 in. total 1/8 in. <= 3/8 in.",
+    "notes": "Exactly 1/8 in.: 'longer than 1/8 in.' is needed to reject under 7.2(a)."
+  },
+  "ch09-bd-04.png": {
+    "shows": "top view of the convex surface of a bent specimen with a 1/16 in. rule (lengths labeled)",
+    "reading": "open discontinuities 5/32 in.; 7.2(b) total of 1/32-1/8 in. openings = 0 in.",
+    "ps1": "REJECT - PS-1 7.2(a): 5/32 in. single opening is longer than 1/8 in.",
+    "notes": ""
+  },
+  "ch09-bd-05.png": {
+    "shows": "top view of the convex surface of a bent specimen with a 1/16 in. rule (lengths labeled)",
+    "reading": "open discontinuities 1/16 in., 3/32 in.; 7.2(b) total of 1/32-1/8 in. openings = 5/32 in.",
+    "ps1": "ACCEPT - PS-1 7.2: no single opening over 1/8 in., 1/32-1/8 in. total 5/32 in. <= 3/8 in.",
+    "notes": "Same pattern as Exhibit B-2 specimen B-4."
+  },
+  "ch09-bd-06.png": {
+    "shows": "top view of the convex surface of a bent specimen with a 1/16 in. rule (lengths labeled)",
+    "reading": "open discontinuities 1/8 in., 1/8 in., 1/8 in.; 7.2(b) total of 1/32-1/8 in. openings = 3/8 in.",
+    "ps1": "ACCEPT - PS-1 7.2: no single opening over 1/8 in., 1/32-1/8 in. total 3/8 in. <= 3/8 in.",
+    "notes": "Total exactly 3/8 in.: 7.2(b) rejects only MORE than 3/8 in."
+  },
+  "ch09-bd-07.png": {
+    "shows": "top view of the convex surface of a bent specimen with a 1/16 in. rule (lengths labeled)",
+    "reading": "open discontinuities 1/8 in., 1/8 in., 3/32 in., 1/16 in.; 7.2(b) total of 1/32-1/8 in. openings = 13/32 in.",
+    "ps1": "REJECT - PS-1 7.2(b): 1/32-1/8 in. openings total 13/32 in., over 3/8 in.",
+    "notes": ""
+  },
+  "ch09-bd-08.png": {
+    "shows": "top view of the convex surface of a bent specimen with a 1/16 in. rule (lengths labeled)",
+    "reading": "open discontinuities 3/32 in., 3/32 in.; 5 pinpoint(s) under 1/32 in. ignored; 7.2(b) total of 1/32-1/8 in. openings = 3/16 in.",
+    "ps1": "ACCEPT - PS-1 7.2: no single opening over 1/8 in., 1/32-1/8 in. total 3/16 in. <= 3/8 in.",
+    "notes": "Trap: five 1/64 in. pinpoints are not counted (7.3)."
+  },
+  "ch09-bd-09.png": {
+    "shows": "top view of the convex surface of a bent specimen with a 1/16 in. rule (lengths labeled)",
+    "reading": "open discontinuities 1/8 in., 1/8 in., 3/32 in., 1/32 in., 1/32 in.; 7.2(b) total of 1/32-1/8 in. openings = 13/32 in.",
+    "ps1": "REJECT - PS-1 7.2(b): 1/32-1/8 in. openings total 13/32 in., over 3/8 in.",
+    "notes": "Tests that 1/32 in. openings DO count toward the 3/8 in. total."
+  },
+  "ch09-bd-10.png": {
+    "shows": "top view of the convex surface of a bent specimen with a 1/16 in. rule (lengths labeled)",
+    "reading": "corner crack(s) 3/16 in.; 7.2(b) total of 1/32-1/8 in. openings = 0 in.",
+    "ps1": "ACCEPT - PS-1 7.2: no single opening over 1/8 in., 1/32-1/8 in. total 0 in. <= 3/8 in., corner crack 3/16 in. <= 1/4 in.",
+    "notes": "Corner crack judged by 7.2(c) only (no slag at its origin)."
+  },
+  "ch09-bd-11.png": {
+    "shows": "top view of the convex surface of a bent specimen with a 1/16 in. rule (lengths labeled)",
+    "reading": "corner crack(s) 5/16 in.; 7.2(b) total of 1/32-1/8 in. openings = 0 in.",
+    "ps1": "REJECT - PS-1 7.2(c): corner crack 5/16 in. is longer than 1/4 in.",
+    "notes": ""
+  },
+  "ch09-bd-12.png": {
+    "shows": "top view of the convex surface of a bent specimen with a 1/16 in. rule (lengths labeled)",
+    "reading": "corner crack(s) 1/4 in.; 7.2(b) total of 1/32-1/8 in. openings = 0 in.",
+    "ps1": "ACCEPT - PS-1 7.2: no single opening over 1/8 in., 1/32-1/8 in. total 0 in. <= 3/8 in., corner crack 1/4 in. <= 1/4 in.",
+    "notes": "Exactly 1/4 in.: 7.2(c) rejects only a corner crack LONGER than 1/4 in."
+  },
+  "ch09-bd-13.png": {
+    "shows": "top view of the convex surface of a bent specimen with a 1/16 in. rule (lengths labeled)",
+    "reading": "corner crack 3/16 in. starting at slag (judged as an open discontinuity under 7.2(a)/(b)); 7.2(b) total of 1/32-1/8 in. openings = 0 in.",
+    "ps1": "REJECT - PS-1 7.2(a): 3/16 in. single opening is longer than 1/8 in.",
+    "notes": "Trap: the corner crack starts at a slag inclusion, so 7.2(c) sends it to 7.2(a); 3/16 in. is over 1/8 in. Without the slag it would pass."
+  },
+  "ch09-bd-14.png": {
+    "shows": "top view of the convex surface of a bent specimen with a 1/16 in. rule (lengths labeled)",
+    "reading": "open discontinuities 3/32 in., 1/16 in.; corner crack(s) 3/16 in.; 7.2(b) total of 1/32-1/8 in. openings = 5/32 in.",
+    "ps1": "ACCEPT - PS-1 7.2: no single opening over 1/8 in., 1/32-1/8 in. total 5/32 in. <= 3/8 in., corner crack 3/16 in. <= 1/4 in.",
+    "notes": "The plain corner crack is judged by 7.2(c) and is not added to the 7.2(b) total."
+  }
+}

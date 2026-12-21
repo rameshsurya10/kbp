@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 420" width="440" height="420" font-family="Montserrat, DejaVu Sans, sans-serif">
+<defs><clipPath id="inside"><path d="M58 92 Q46 100 46 118 L46 372 Q46 394 68 394 L192 394 Q214 394 214 372 L214 118 Q214 100 202 92 Z"/></clipPath></defs>
+<rect x="64" y="40" width="132" height="22" rx="4" fill="#d9d4cb" stroke="#4a3426" stroke-width="2.5"/>
+<path d="M70 62 L70 80 Q70 88 58 92 M190 62 L190 80 Q190 88 202 92" fill="none" stroke="#4a3426" stroke-width="2.5"/>
+<g clip-path="url(#inside)">
+<rect class="band" x="46" y="368.7" width="168" height="23.3" fill="#9b7550"/>
+<line x1="46" y1="368.7" x2="214" y2="368.7" stroke="#4a3426" stroke-width="1" stroke-dasharray="4 3"/>
+<rect class="band" x="46" y="346.7" width="168" height="22.0" fill="#c9d5b5"/>
+<line x1="46" y1="346.7" x2="214" y2="346.7" stroke="#4a3426" stroke-width="1" stroke-dasharray="4 3"/>
+<rect class="band" x="46" y="324.7" width="168" height="22.0" fill="#9b7550"/>
+<line x1="46" y1="324.7" x2="214" y2="324.7" stroke="#4a3426" stroke-width="1" stroke-dasharray="4 3"/>
+<rect class="band" x="46" y="161.3" width="168" height="163.3" fill="#efe3c8"/>
+<line x1="46" y1="161.3" x2="214" y2="161.3" stroke="#4a3426" stroke-width="1" stroke-dasharray="4 3"/>
+</g>
+<path d="M58 92 Q46 100 46 118 L46 372 Q46 394 68 394 L192 394 Q214 394 214 372 L214 118 Q214 100 202 92 Z" fill="none" stroke="#4a3426" stroke-width="3"/>
+<line x1="214" y1="380.3" x2="250" y2="379.3" stroke="#4a3426" stroke-width="1"/>
+<circle cx="214" cy="380.3" r="2.5" fill="#4a3426"/>
+<text class="callout" x="256" y="383.3" fill="#4a3426"><tspan x="256" dy="0" font-weight="bold" font-size="12">1  Chili Seasoning Mix</tspan><tspan x="256" dy="15" font-weight="normal" font-size="11">⅓ cup</tspan></text>
+<line x1="214" y1="357.7" x2="250" y2="343.3" stroke="#4a3426" stroke-width="1"/>
+<circle cx="214" cy="357.7" r="2.5" fill="#4a3426"/>
+<text class="callout" x="256" y="347.3" fill="#4a3426"><tspan x="256" dy="0" font-weight="bold" font-size="12">2  dried minced onion</tspan><tspan x="256" dy="15" font-weight="normal" font-size="11">1 tbsp</tspan></text>
+<line x1="214" y1="335.7" x2="250" y2="292.3" stroke="#4a3426" stroke-width="1"/>
+<circle cx="214" cy="335.7" r="2.5" fill="#4a3426"/>
+<text class="callout" x="256" y="296.3" fill="#4a3426"><tspan x="256" dy="0" font-weight="bold" font-size="12">3  dried bell pepper</tspan><tspan x="256" dy="15" font-weight="bold" font-size="12">flakes</tspan><tspan x="256" dy="15" font-weight="normal" font-size="11">1 tbsp</tspan></text>
+<line x1="214" y1="243.0" x2="250" y2="234.5" stroke="#4a3426" stroke-width="1"/>
+<circle cx="214" cy="243.0" r="2.5" fill="#4a3426"/>
+<text class="callout" x="256" y="238.5" fill="#4a3426"><tspan x="256" dy="0" font-weight="bold" font-size="12">4  Cornbread-Topped Chili</tspan><tspan x="256" dy="15" font-weight="bold" font-size="12">Pie Mix</tspan><tspan x="256" dy="15" font-weight="normal" font-size="11">2 ⅓ cups</tspan></text>
+<text x="130" y="414" text-anchor="middle" font-size="12" fill="#4a3426">Quart jar · fill bottom to top</text>
+</svg>

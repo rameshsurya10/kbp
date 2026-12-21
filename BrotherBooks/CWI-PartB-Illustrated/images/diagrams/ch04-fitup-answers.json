@@ -1,0 +1,122 @@
+{
+  "ch04-fu-01.png": {
+    "shows": "WPS-01 single-V fit-up with backing; arc scale (1° graduations, 0° = vertical) centered where the extended bevel faces meet",
+    "reading": "left bevel 20°, right bevel 20°; groove angle 40°",
+    "ps1": "ACCEPT (exactly on the limit) — PS-1 4.2 allows 40° to 55° for the 45° WPS-01 groove",
+    "notes": "Groove angle = sum of the two bevel readings. Root opening 1/4 in. and root face 0 are drawn at nominal."
+  },
+  "ch04-fu-02.png": {
+    "shows": "WPS-01 single-V fit-up with backing; arc scale (1° graduations, 0° = vertical) centered where the extended bevel faces meet",
+    "reading": "left bevel 19°, right bevel 19°; groove angle 38°",
+    "ps1": "REJECT — PS-1 4.2 allows 40° to 55° for the 45° WPS-01 groove",
+    "notes": "Groove angle = sum of the two bevel readings. Root opening 1/4 in. and root face 0 are drawn at nominal."
+  },
+  "ch04-fu-03.png": {
+    "shows": "WPS-01 single-V fit-up with backing; arc scale (1° graduations, 0° = vertical) centered where the extended bevel faces meet",
+    "reading": "left bevel 28°, right bevel 27°; groove angle 55°",
+    "ps1": "ACCEPT (exactly on the limit) — PS-1 4.2 allows 40° to 55° for the 45° WPS-01 groove",
+    "notes": "Groove angle = sum of the two bevel readings. Root opening 1/4 in. and root face 0 are drawn at nominal."
+  },
+  "ch04-fu-04.png": {
+    "shows": "WPS-01 single-V fit-up with backing; arc scale (1° graduations, 0° = vertical) centered where the extended bevel faces meet",
+    "reading": "left bevel 30°, right bevel 28°; groove angle 58°",
+    "ps1": "REJECT — PS-1 4.2 allows 40° to 55° for the 45° WPS-01 groove",
+    "notes": "Groove angle = sum of the two bevel readings. Root opening 1/4 in. and root face 0 are drawn at nominal."
+  },
+  "ch04-fu-05.png": {
+    "shows": "WPS-01 single-V fit-up on backing; steel rule (1/16 in. graduations, zero at the left root edge) with projection lines from both root edges",
+    "reading": "root opening = 5/16 in.",
+    "ps1": "ACCEPT (exactly on the limit) — PS-1 4.2 root opening 1/4 ±1/16 in. = 3/16 to 5/16 in.",
+    "notes": "Bevels drawn at 22.5° each (45° groove), root face 0."
+  },
+  "ch04-fu-06.png": {
+    "shows": "WPS-01 single-V fit-up on backing; steel rule (1/16 in. graduations, zero at the left root edge) with projection lines from both root edges",
+    "reading": "root opening = 3/8 in.",
+    "ps1": "REJECT — PS-1 4.2 root opening 1/4 ±1/16 in. = 3/16 to 5/16 in.",
+    "notes": "Bevels drawn at 22.5° each (45° groove), root face 0."
+  },
+  "ch04-fu-07.png": {
+    "shows": "WPS-01 single-V fit-up on backing; steel rule (1/16 in. graduations, zero at the left root edge) with projection lines from both root edges",
+    "reading": "root opening = 3/16 in.",
+    "ps1": "ACCEPT (exactly on the limit) — PS-1 4.2 root opening 1/4 ±1/16 in. = 3/16 to 5/16 in.",
+    "notes": "Bevels drawn at 22.5° each (45° groove), root face 0."
+  },
+  "ch04-fu-08.png": {
+    "shows": "WPS-01 single-V fit-up on backing; steel rule (1/16 in. graduations, zero at the left root edge) with projection lines from both root edges",
+    "reading": "root opening = 1/8 in.",
+    "ps1": "REJECT — PS-1 4.2 root opening 1/4 ±1/16 in. = 3/16 to 5/16 in.",
+    "notes": "Bevels drawn at 22.5° each (45° groove), root face 0."
+  },
+  "ch04-fu-09.png": {
+    "shows": "single beveled plate for WPS-01, rule with 1/32 in. graduations, zero at the plate's root-side surface",
+    "reading": "root face = 1/16 in. (plate thickness reads 3/8 in.)",
+    "ps1": "ACCEPT (exactly on the limit) — PS-1 4.2 root face 0 ±1/16 in. = 0 to 1/16 in.",
+    "notes": "WPS-01 root face is 0, so the tolerance gives 0 to 1/16 in."
+  },
+  "ch04-fu-10.png": {
+    "shows": "single beveled plate for WPS-01, rule with 1/32 in. graduations, zero at the plate's root-side surface",
+    "reading": "root face = 3/32 in. (plate thickness reads 3/8 in.)",
+    "ps1": "REJECT — PS-1 4.2 root face 0 ±1/16 in. = 0 to 1/16 in.",
+    "notes": "WPS-01 root face is 0, so the tolerance gives 0 to 1/16 in."
+  },
+  "ch04-fu-11.png": {
+    "shows": "butt joint fit-up, 3/8 in. and 1/2 in. plates (labeled, broken), lower surfaces offset; rule 1/32 in. graduations, zero at the lower plate surface",
+    "reading": "offset = 1/32 in. (0.03125 in.)",
+    "ps1": "ACCEPT — PS-1 4.4: 10% of 3/8 in. = 0.0375 in.; cap 1/8 in.; 10% governs; limit 0.0375 in.",
+    "notes": "The figure states that the detail requires the lower surfaces in line, so the offset is measured there. Question writers should repeat that."
+  },
+  "ch04-fu-12.png": {
+    "shows": "butt joint fit-up, 3/8 in. and 1/2 in. plates (labeled, broken), lower surfaces offset; rule 1/32 in. graduations, zero at the lower plate surface",
+    "reading": "offset = 1/16 in. (0.0625 in.)",
+    "ps1": "REJECT — PS-1 4.4: 10% of 3/8 in. = 0.0375 in.; cap 1/8 in.; 10% governs; limit 0.0375 in.",
+    "notes": "The figure states that the detail requires the lower surfaces in line, so the offset is measured there. Question writers should repeat that."
+  },
+  "ch04-fu-13.png": {
+    "shows": "butt joint fit-up, 5/8 in. and 3/4 in. plates (labeled, broken), lower surfaces offset; rule 1/32 in. graduations, zero at the lower plate surface",
+    "reading": "offset = 1/16 in. (0.0625 in.)",
+    "ps1": "ACCEPT (exactly on the limit) — PS-1 4.4: 10% of 5/8 in. = 0.0625 in.; cap 1/8 in.; 10% governs; limit 0.0625 in.",
+    "notes": "The figure states that the detail requires the lower surfaces in line, so the offset is measured there. Question writers should repeat that."
+  },
+  "ch04-fu-14.png": {
+    "shows": "butt joint fit-up, 1 in. and 1-1/4 in. plates (labeled, broken), lower surfaces offset; rule 1/32 in. graduations, zero at the lower plate surface",
+    "reading": "offset = 1/8 in. (0.125 in.)",
+    "ps1": "REJECT — PS-1 4.4: 10% of 1 in. = 0.1 in.; cap 1/8 in.; 10% governs; limit 0.1 in.",
+    "notes": "The figure states that the detail requires the lower surfaces in line, so the offset is measured there. Question writers should repeat that."
+  },
+  "ch04-fu-15.png": {
+    "shows": "butt joint fit-up, 1-1/2 in. and 1-1/2 in. plates (labeled, broken), lower surfaces offset; rule 1/32 in. graduations, zero at the lower plate surface",
+    "reading": "offset = 1/8 in. (0.125 in.)",
+    "ps1": "ACCEPT (exactly on the limit) — PS-1 4.4: 10% of 1-1/2 in. = 0.15 in.; cap 1/8 in.; 1/8 in. governs; limit 0.125 in.",
+    "notes": "The figure states that the detail requires the lower surfaces in line, so the offset is measured there. Question writers should repeat that."
+  },
+  "ch04-fu-16.png": {
+    "shows": "butt joint fit-up, 1-1/2 in. and 1-1/2 in. plates (labeled, broken), lower surfaces offset; rule 1/32 in. graduations, zero at the lower plate surface",
+    "reading": "offset = 5/32 in. (0.1562 in.)",
+    "ps1": "REJECT — PS-1 4.4: 10% of 1-1/2 in. = 0.15 in.; cap 1/8 in.; 1/8 in. governs; limit 0.125 in.",
+    "notes": "The figure states that the detail requires the lower surfaces in line, so the offset is measured there. Question writers should repeat that."
+  },
+  "ch04-fu-17.png": {
+    "shows": "T-joint fit-up, 1/4 in. fillet required both sides; rule with 1/32 in. graduations, zero on the base plate surface",
+    "reading": "root gap = 1/16 in.",
+    "ps1": "ACCEPT, no change — PS-1 4.3 (gap 1/16 in. or less)",
+    "notes": "Ask for the verdict and/or the required leg size."
+  },
+  "ch04-fu-18.png": {
+    "shows": "T-joint fit-up, 5/16 in. fillet required both sides; rule with 1/32 in. graduations, zero on the base plate surface",
+    "reading": "root gap = 1/8 in.",
+    "ps1": "ACCEPT ONLY WITH LARGER WELD — PS-1 4.3: increase the leg by the gap, 5/16 + 1/8 = 7/16 in.",
+    "notes": "Ask for the verdict and/or the required leg size."
+  },
+  "ch04-fu-19.png": {
+    "shows": "T-joint fit-up, 1/4 in. fillet required both sides; rule with 1/32 in. graduations, zero on the base plate surface",
+    "reading": "root gap = 3/16 in.",
+    "ps1": "ACCEPT ONLY WITH LARGER WELD (exactly on the 3/16 in. limit) — PS-1 4.3: increase the leg by the gap, 1/4 + 3/16 = 7/16 in.",
+    "notes": "Ask for the verdict and/or the required leg size."
+  },
+  "ch04-fu-20.png": {
+    "shows": "T-joint fit-up, 5/16 in. fillet required both sides; rule with 1/32 in. graduations, zero on the base plate surface",
+    "reading": "root gap = 1/4 in.",
+    "ps1": "REJECT the fit-up — PS-1 4.3 (gap over 3/16 in.); correct before welding",
+    "notes": "Ask for the verdict and/or the required leg size."
+  }
+}

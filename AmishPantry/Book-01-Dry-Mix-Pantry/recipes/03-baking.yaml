@@ -1,0 +1,1030 @@
+- id: biscuit
+  kind: mix
+  name: "All-Purpose Biscuit & Baking Mix"
+  chapter: baking
+  type: biscuit
+  yield: "about 9½ cups of mix (4 batches of biscuits)"
+  main_staple: flour
+  shelf: standard
+  container: "glass jar or airtight canister"
+  label: "BISCUIT MIX · 2¼ c mix + 6 tbsp cold butter + ⅔ c cold water · 450°F 10–12 min"
+  tags: [vegetarian]
+  ingredients:
+    - {item: all-purpose flour, qty: 8, unit: cup, grams: 960}
+    - {item: instant non-fat dry milk, qty: 1, unit: cup, grams: 68}
+    - {item: baking powder, qty: "1/4", unit: cup, grams: 48}
+    - {item: granulated sugar, qty: 2, unit: tbsp, grams: 25}
+    - {item: table salt, qty: 1, unit: tbsp, grams: 18}
+  steps:
+    - "Whisk everything in a very large bowl for a full minute so the leavening is spread evenly."
+    - "Spoon into clean, dry jars. Do not pack it down. Seal and label."
+  to_make:
+    add:
+      - {item: cold butter, qty: 6, unit: tbsp}
+      - {item: cold water, qty: "2/3", unit: cup}
+    steps:
+      - "Heat the oven to 450°F. Put 2¼ cups of mix in a bowl."
+      - "Cut in the butter until it looks like coarse crumbs, then stir in the water just until a soft dough forms."
+      - "Pat out ¾ inch thick on a floured board and cut into rounds."
+      - "Bake on an ungreased sheet for 10–12 minutes, until golden."
+    time: "25 minutes"
+    serves: "about 10 biscuits"
+
+- id: pancake
+  kind: mix
+  name: "Pancake Mix"
+  chapter: baking
+  type: pancake
+  yield: "about 7½ cups of mix (5 batches)"
+  main_staple: flour
+  shelf: standard
+  container: "glass jar or airtight canister"
+  label: "PANCAKE MIX · 1½ c mix + 1 egg + 1 c water + 2 tbsp melted butter · medium griddle"
+  tags: [vegetarian]
+  ingredients:
+    - {item: all-purpose flour, qty: 6, unit: cup, grams: 720}
+    - {item: instant non-fat dry milk, qty: 1, unit: cup, grams: 68}
+    - {item: granulated sugar, qty: "1/3", unit: cup, grams: 66}
+    - {item: baking powder, qty: 3, unit: tbsp, grams: 36}
+    - {item: table salt, qty: 1, unit: tbsp, grams: 18}
+  steps:
+    - "Whisk everything in a very large bowl for a full minute so the leavening is spread evenly."
+    - "Spoon into clean, dry jars. Do not pack it down. Seal and label."
+  to_make:
+    add:
+      - {item: "large egg, beaten", qty: 1, unit: count}
+      - {item: water, qty: 1, unit: cup}
+      - {item: melted butter or oil, qty: 2, unit: tbsp}
+    steps:
+      - "Heat a greased griddle or skillet over medium heat."
+      - "Beat the egg, water and butter, then stir in 1½ cups of mix just until moistened. A few lumps are fine."
+      - "Pour ¼ cup of batter per pancake. Turn when the tops are bubbly and the edges look dry."
+      - "Cook the second side about 1 minute more, until golden."
+    time: "20 minutes"
+    serves: "about 10 four-inch pancakes"
+
+- id: waffle
+  kind: mix
+  name: "Waffle Mix"
+  chapter: baking
+  type: waffle
+  yield: "about 7½ cups of mix (3 batches)"
+  main_staple: flour
+  shelf: standard
+  container: "glass jar or airtight canister"
+  label: "WAFFLE MIX · 2½ c mix + 2 eggs + 1⅔ c water + ½ c oil · hot waffle iron"
+  tags: [vegetarian]
+  ingredients:
+    - {item: all-purpose flour, qty: 6, unit: cup, grams: 720}
+    - {item: cornstarch, qty: "1/2", unit: cup, grams: 56}
+    - {item: instant non-fat dry milk, qty: "3/4", unit: cup, grams: 51}
+    - {item: granulated sugar, qty: "1/4", unit: cup, grams: 50}
+    - {item: baking powder, qty: 3, unit: tbsp, grams: 36}
+    - {item: table salt, qty: "2 1/2", unit: tsp, grams: 15}
+  steps:
+    - "Whisk everything in a very large bowl for a full minute. The cornstarch is what makes the waffles crisp."
+    - "Spoon into clean, dry jars. Do not pack it down. Seal and label."
+  to_make:
+    add:
+      - {item: "large eggs, beaten", qty: 2, unit: count}
+      - {item: water, qty: "1 2/3", unit: cup}
+      - {item: vegetable oil or melted butter, qty: "1/2", unit: cup}
+    steps:
+      - "Heat and lightly grease the waffle iron."
+      - "Beat the eggs, water and oil, then stir in 2½ cups of mix just until no dry streaks remain."
+      - "Let the batter rest 5 minutes while the iron finishes heating."
+      - "Cook according to your iron, usually 4–5 minutes, until the steam stops and the waffles are deep golden."
+    time: "25 minutes"
+    serves: "about 8 seven-inch round waffles"
+
+- id: cornbread
+  kind: mix
+  name: "Cornbread Mix"
+  chapter: baking
+  type: cornbread
+  yield: "about 10 cups of mix (4 pans)"
+  main_staple: cornmeal
+  shelf: short
+  container: "glass jar or airtight canister; refrigerate in hot weather"
+  label: "CORNBREAD MIX · 2½ c mix + 1 egg + 1 c water + ⅓ c melted butter · 8-in pan 400°F 20–25 min"
+  tags: [vegetarian]
+  ingredients:
+    - {item: all-purpose flour, qty: 5, unit: cup, grams: 600}
+    - {item: cornmeal, qty: 3, unit: cup, grams: 414}
+    - {item: granulated sugar, qty: 1, unit: cup, grams: 198}
+    - {item: instant non-fat dry milk, qty: 1, unit: cup, grams: 68}
+    - {item: baking powder, qty: "1/4", unit: cup, grams: 48}
+    - {item: table salt, qty: 2, unit: tsp, grams: 12}
+  steps:
+    - "Whisk everything in a very large bowl for a full minute so the leavening is spread evenly."
+    - "Spoon into clean, dry jars. Do not pack it down. Seal and label."
+  to_make:
+    add:
+      - {item: "large egg, beaten", qty: 1, unit: count}
+      - {item: water, qty: 1, unit: cup}
+      - {item: melted butter or oil, qty: "1/3", unit: cup}
+    steps:
+      - "Heat the oven to 400°F and grease an 8-inch square pan."
+      - "Beat the egg, water and butter, then stir in 2½ cups of mix just until moistened."
+      - "Spread in the pan and bake 20–25 minutes, until a toothpick in the center comes out clean."
+    time: "35 minutes"
+    serves: "9 squares"
+
+- id: muffin
+  kind: mix
+  name: "Basic Muffin Mix"
+  chapter: baking
+  type: muffin
+  yield: "about 10½ cups of mix (4 batches)"
+  main_staple: flour
+  shelf: standard
+  container: "glass jar or airtight canister"
+  label: "MUFFIN MIX · 2⅔ c mix + 1 egg + 1 c water + ⅓ c oil · 400°F 18–20 min"
+  tags: [vegetarian]
+  ingredients:
+    - {item: all-purpose flour, qty: 8, unit: cup, grams: 960}
+    - {item: granulated sugar, qty: "1 1/3", unit: cup, grams: 264}
+    - {item: instant non-fat dry milk, qty: 1, unit: cup, grams: 68}
+    - {item: baking powder, qty: "1/3", unit: cup, grams: 64}
+    - {item: table salt, qty: 2, unit: tsp, grams: 12}
+  steps:
+    - "Whisk everything in a very large bowl for a full minute so the leavening is spread evenly."
+    - "Spoon into clean, dry jars. Do not pack it down. Seal and label."
+  to_make:
+    add:
+      - {item: "large egg, beaten", qty: 1, unit: count}
+      - {item: water, qty: 1, unit: cup}
+      - {item: vegetable oil, qty: "1/3", unit: cup}
+      - {item: blueberries or chopped apple (optional), qty: 1, unit: cup}
+    steps:
+      - "Heat the oven to 400°F and line or grease a 12-cup muffin tin."
+      - "Beat the egg, water and oil, then stir in 2⅔ cups of mix just until moistened. Fold in fruit if using."
+      - "Fill the cups two-thirds full."
+      - "Bake 18–20 minutes, until the tops spring back when pressed."
+    time: "30 minutes"
+    serves: "12 muffins"
+
+- id: quick-bread
+  kind: mix
+  name: "Quick Bread Mix"
+  chapter: baking
+  type: quick-bread
+  yield: "about 9 cups of mix (3 loaves)"
+  main_staple: flour
+  shelf: standard
+  container: "glass jar or airtight canister"
+  label: "QUICK BREAD MIX · 3 c mix + 2 eggs + 1 c milk + ⅓ c oil + 1 c fruit · 9x5 pan 350°F 55–65 min"
+  tags: [vegetarian]
+  ingredients:
+    - {item: all-purpose flour, qty: 6, unit: cup, grams: 720}
+    - {item: granulated sugar, qty: "2 1/4", unit: cup, grams: 446}
+    - {item: baking powder, qty: "2 1/2", unit: tbsp, grams: 30}
+    - {item: baking soda, qty: "1 1/2", unit: tsp, grams: 9}
+    - {item: table salt, qty: "1 1/2", unit: tsp, grams: 9}
+    - {item: ground cinnamon, qty: 1, unit: tbsp, grams: 6}
+  steps:
+    - "Whisk everything in a very large bowl for a full minute so the leavening is spread evenly."
+    - "Spoon into clean, dry jars. Do not pack it down. Seal and label."
+  to_make:
+    add:
+      - {item: "large eggs, beaten", qty: 2, unit: count}
+      - {item: milk, qty: 1, unit: cup}
+      - {item: vegetable oil, qty: "1/3", unit: cup}
+      - {item: chopped fruit, berries or raisins, qty: 1, unit: cup}
+    steps:
+      - "Heat the oven to 350°F and grease a 9x5-inch loaf pan."
+      - "Beat the eggs, milk and oil, then stir in 3 cups of mix just until moistened. Fold in the fruit."
+      - "Bake 55–65 minutes, until a toothpick in the center comes out clean."
+      - "Cool 10 minutes in the pan, then turn out onto a rack."
+    time: "1 hour 15 minutes"
+    serves: "1 loaf (about 12 slices)"
+
+- id: dinner-roll
+  kind: mix
+  name: "Dinner Roll Mix"
+  chapter: baking
+  type: yeast-dough
+  yield: "about 12 cups of mix (3 batches)"
+  main_staple: flour
+  shelf: short
+  container: "airtight jar or storage bag; keep cool so the yeast stays lively"
+  label: "DINNER ROLLS · 4 c mix + 1¼ c warm water + 3 tbsp soft butter + 1 egg · rise, shape · 375°F 15–18 min"
+  tags: [vegetarian]
+  ingredients:
+    - {item: all-purpose flour, qty: "10 1/2", unit: cup, grams: 1260}
+    - {item: instant non-fat dry milk, qty: "3/4", unit: cup, grams: 51}
+    - {item: granulated sugar, qty: "1/3", unit: cup, grams: 66}
+    - {item: instant yeast, qty: "2 1/4", unit: tbsp, grams: 20}
+    - {item: table salt, qty: "1 1/4", unit: tbsp, grams: 22}
+  steps:
+    - "Whisk everything in a very large bowl for a full minute so the leavening is spread evenly."
+    - "Spoon into clean, dry jars. Do not pack it down. Seal and label."
+    - "Use within the date on the yeast package, whichever comes first."
+  to_make:
+    add:
+      - {item: warm water (120°F), qty: "1 1/4", unit: cup}
+      - {item: soft butter, qty: 3, unit: tbsp}
+      - {item: "large egg, beaten", qty: 1, unit: count}
+    steps:
+      - "Stir 4 cups of mix with the water, butter and egg. Knead 6–8 minutes until smooth, adding a little flour if sticky."
+      - "Cover and let rise in a warm place until doubled, about 1 hour."
+      - "Divide into 15 balls and set in a greased 9x13-inch pan. Cover and let rise 30–45 minutes."
+      - "Bake at 375°F for 15–18 minutes, until golden. Brush the tops with butter."
+    time: "2 hours 30 minutes (mostly rising)"
+    serves: "15 rolls"
+
+- id: pizza-crust
+  kind: mix
+  name: "Pizza Crust Mix"
+  chapter: baking
+  type: yeast-dough
+  yield: "about 10½ cups of mix (4 crusts)"
+  main_staple: flour
+  shelf: short
+  container: "airtight jar or storage bag; keep cool so the yeast stays lively"
+  label: "PIZZA CRUST · 2⅔ c mix + 1 c warm water + 2 tbsp olive oil · rest 10 min · 450°F 12–15 min"
+  tags: [vegetarian]
+  ingredients:
+    - {item: all-purpose flour, qty: 10, unit: cup, grams: 1200}
+    - {item: granulated sugar, qty: "1 1/2", unit: tbsp, grams: 19}
+    - {item: instant yeast, qty: 3, unit: tbsp, grams: 27}
+    - {item: table salt, qty: "1 1/3", unit: tbsp, grams: 24}
+    - {item: dried oregano, qty: 1, unit: tbsp, grams: 3}
+    - {item: garlic powder, qty: 2, unit: tsp, grams: 6}
+  steps:
+    - "Whisk everything in a very large bowl for a full minute so the leavening is spread evenly."
+    - "Spoon into clean, dry jars. Do not pack it down. Seal and label."
+  to_make:
+    add:
+      - {item: warm water (120°F), qty: 1, unit: cup}
+      - {item: olive oil, qty: 2, unit: tbsp}
+    steps:
+      - "Heat the oven to 450°F and grease a 14-inch pizza pan."
+      - "Stir 2⅔ cups of mix with the water and oil. Knead 2–3 minutes, then cover and rest 10 minutes."
+      - "Press the dough into the pan, building a slight rim. Add sauce and toppings."
+      - "Bake 12–15 minutes, until the crust is browned underneath and the cheese bubbles."
+    time: "35 minutes"
+    serves: "one 14-inch pizza (8 slices)"
+
+- id: pie-crust
+  kind: mix
+  name: "Pie Crust Mix"
+  chapter: baking
+  type: pie-crust
+  yield: "about 8 cups of mix (3 double crusts)"
+  main_staple: flour
+  shelf: standard
+  container: "glass jar or airtight canister"
+  label: "PIE CRUST · 2½ c mix + 1 c cold butter or shortening + 6–8 tbsp ice water · bake per pie recipe"
+  tags: [vegetarian]
+  ingredients:
+    - {item: all-purpose flour, qty: "7 1/2", unit: cup, grams: 900}
+    - {item: granulated sugar, qty: 2, unit: tbsp, grams: 25}
+    - {item: table salt, qty: 1, unit: tbsp, grams: 18}
+  steps:
+    - "Whisk the flour, sugar and salt together well."
+    - "Spoon into clean, dry jars. Do not pack it down. Seal and label."
+    - "The fat goes in on baking day, so this flour blend keeps well on the shelf."
+  to_make:
+    add:
+      - {item: cold butter or shortening, qty: 1, unit: cup}
+      - {item: ice water, qty: 6, unit: tbsp}
+    steps:
+      - "Put 2½ cups of mix in a bowl and cut in the fat until the pieces are the size of small peas."
+      - "Sprinkle on the ice water a tablespoon at a time, tossing with a fork, until the dough holds together. Add up to 2 more tablespoons if needed."
+      - "Divide in half, flatten into disks, wrap and chill 30 minutes."
+      - "Roll out for a 9-inch pie and bake as your pie recipe directs, usually 400–425°F."
+    time: "15 minutes plus 30 minutes chilling"
+    serves: "one double crust for a 9-inch pie"
+
+- id: chocolate-chip-cookie
+  kind: mix
+  name: "Chocolate Chip Cookie Mix"
+  chapter: baking
+  type: cookie
+  yield: "about 10½ cups of mix (2 batches)"
+  main_staple: flour
+  shelf: short
+  container: "two quart jars or a half-gallon jar"
+  label: "CHOC CHIP COOKIES · 5¼ c mix + 1 c soft butter + 2 eggs + 1 tsp vanilla · 375°F 9–11 min"
+  tags: [vegetarian]
+  ingredients:
+    - {item: all-purpose flour, qty: "4 1/2", unit: cup, grams: 540}
+    - {item: baking soda, qty: 2, unit: tsp, grams: 12}
+    - {item: table salt, qty: 2, unit: tsp, grams: 12}
+    - {item: granulated sugar, qty: "1 1/2", unit: cup, grams: 297}
+    - {item: brown sugar (packed), qty: "1 1/2", unit: cup, grams: 320}
+    - {item: semisweet chocolate chips, qty: 3, unit: cup, grams: 510}
+  steps:
+    - "Whisk the flour, baking soda and salt. Stir in both sugars, breaking up any lumps of brown sugar."
+    - "Stir in the chocolate chips, then spoon into jars and seal."
+  to_make:
+    add:
+      - {item: soft butter, qty: 1, unit: cup}
+      - {item: "large eggs, beaten", qty: 2, unit: count}
+      - {item: vanilla extract, qty: 1, unit: tsp}
+    steps:
+      - "Heat the oven to 375°F."
+      - "Beat the butter, eggs and vanilla, then stir in 5¼ cups of mix until no dry flour shows."
+      - "Drop rounded tablespoons 2 inches apart on ungreased baking sheets."
+      - "Bake 9–11 minutes, until the edges are golden. Cool 2 minutes before moving."
+    time: "30 minutes"
+    serves: "about 4 dozen cookies"
+
+- id: oatmeal-cookie
+  kind: mix
+  name: "Oatmeal Raisin Cookie Mix"
+  chapter: baking
+  type: cookie
+  yield: "about 7½ cups of mix (1 big batch)"
+  main_staple: rolled oats
+  shelf: short
+  container: "half-gallon jar"
+  label: "OATMEAL RAISIN COOKIES · whole jar + 1 c soft butter + 2 eggs + 1 tsp vanilla · 350°F 10–12 min"
+  tags: [vegetarian]
+  ingredients:
+    - {item: all-purpose flour, qty: "1 1/2", unit: cup, grams: 180}
+    - {item: baking soda, qty: 1, unit: tsp, grams: 6}
+    - {item: ground cinnamon, qty: 1, unit: tsp, grams: 2}
+    - {item: table salt, qty: "1/2", unit: tsp, grams: 3}
+    - {item: brown sugar (packed), qty: 1, unit: cup, grams: 213}
+    - {item: granulated sugar, qty: "1/2", unit: cup, grams: 99}
+    - {item: rolled oats, qty: 3, unit: cup, grams: 267}
+    - {item: raisins, qty: 1, unit: cup, grams: 149}
+  steps:
+    - "Whisk the flour, baking soda, cinnamon and salt, then stir in both sugars."
+    - "Stir in the oats and raisins and pour into the jar. Seal and label."
+  to_make:
+    add:
+      - {item: soft butter, qty: 1, unit: cup}
+      - {item: "large eggs, beaten", qty: 2, unit: count}
+      - {item: vanilla extract, qty: 1, unit: tsp}
+    steps:
+      - "Heat the oven to 350°F."
+      - "Beat the butter, eggs and vanilla, then stir in the whole jar of mix."
+      - "Drop rounded tablespoons 2 inches apart on ungreased baking sheets."
+      - "Bake 10–12 minutes, until the edges are golden and the centers just set."
+    time: "30 minutes"
+    serves: "about 4 dozen cookies"
+
+- id: sugar-cookie
+  kind: mix
+  name: "Soft Sugar Cookie Mix"
+  chapter: baking
+  type: cookie
+  yield: "about 8½ cups of mix (2 batches)"
+  main_staple: flour
+  shelf: standard
+  container: "two quart jars"
+  label: "SOFT SUGAR COOKIES · 4¼ c mix + 1 c soft butter + 1 egg + 1 tsp vanilla · roll in sugar · 375°F 8–10 min"
+  tags: [vegetarian]
+  ingredients:
+    - {item: all-purpose flour, qty: "5 1/2", unit: cup, grams: 660}
+    - {item: granulated sugar, qty: 3, unit: cup, grams: 594}
+    - {item: baking powder, qty: 2, unit: tsp, grams: 8}
+    - {item: baking soda, qty: 1, unit: tsp, grams: 6}
+    - {item: table salt, qty: 1, unit: tsp, grams: 6}
+  steps:
+    - "Whisk everything in a very large bowl for a full minute so the leavening is spread evenly."
+    - "Spoon into clean, dry jars. Do not pack it down. Seal and label."
+  to_make:
+    add:
+      - {item: soft butter, qty: 1, unit: cup}
+      - {item: "large egg, beaten", qty: 1, unit: count}
+      - {item: vanilla extract, qty: 1, unit: tsp}
+      - {item: granulated sugar for rolling, qty: "1/4", unit: cup}
+    steps:
+      - "Heat the oven to 375°F."
+      - "Beat the butter, egg and vanilla, then stir in 4¼ cups of mix to make a soft dough."
+      - "Roll into 1¼-inch balls, roll in sugar and set 2 inches apart on ungreased sheets."
+      - "Bake 8–10 minutes, until set but still pale. Cool on the sheet 2 minutes."
+    time: "30 minutes"
+    serves: "about 3 dozen cookies"
+
+- id: brownie
+  kind: mix
+  name: "Fudgy Brownie Mix"
+  chapter: baking
+  type: brownie
+  yield: "about 7½ cups of mix (2 pans)"
+  main_staple: cocoa
+  shelf: standard
+  container: "two quart jars"
+  label: "FUDGY BROWNIES · 3¾ c mix + 1 c melted butter + 4 eggs + 2 tsp vanilla · 9x13 350°F 25–30 min"
+  tags: [vegetarian]
+  ingredients:
+    - {item: granulated sugar, qty: 4, unit: cup, grams: 792}
+    - {item: cocoa, qty: "1 1/2", unit: cup, grams: 126}
+    - {item: all-purpose flour, qty: 2, unit: cup, grams: 240}
+    - {item: baking powder, qty: 1, unit: tsp, grams: 4}
+    - {item: table salt, qty: 1, unit: tsp, grams: 6}
+  steps:
+    - "Sift the cocoa to break up lumps, then whisk everything together for a full minute."
+    - "Spoon into clean, dry jars. Do not pack it down. Seal and label."
+  to_make:
+    add:
+      - {item: melted butter, qty: 1, unit: cup}
+      - {item: "large eggs, beaten", qty: 4, unit: count}
+      - {item: vanilla extract, qty: 2, unit: tsp}
+    steps:
+      - "Heat the oven to 350°F and grease a 9x13-inch pan."
+      - "Beat the melted butter, eggs and vanilla, then stir in 3¾ cups of mix until smooth."
+      - "Spread in the pan and bake 25–30 minutes, until a toothpick shows moist crumbs."
+      - "Cool completely before cutting."
+    time: "45 minutes plus cooling"
+    serves: "24 brownies"
+
+- id: yellow-cake
+  kind: mix
+  name: "Yellow Cake Mix"
+  chapter: baking
+  type: cake
+  yield: "about 8½ cups of mix (2 cakes)"
+  main_staple: flour
+  shelf: standard
+  container: "two quart jars"
+  label: "YELLOW CAKE · 4¼ c mix + ½ c soft butter + 3 eggs + 1 c water + 2 tsp vanilla · 9x13 350°F 30–35 min"
+  tags: [vegetarian]
+  ingredients:
+    - {item: all-purpose flour, qty: "4 1/2", unit: cup, grams: 540}
+    - {item: granulated sugar, qty: 3, unit: cup, grams: 594}
+    - {item: instant non-fat dry milk, qty: "2/3", unit: cup, grams: 45}
+    - {item: baking powder, qty: 2, unit: tbsp, grams: 24}
+    - {item: table salt, qty: "1 1/2", unit: tsp, grams: 9}
+  steps:
+    - "Whisk everything in a very large bowl for a full minute so the leavening is spread evenly."
+    - "Spoon into clean, dry jars. Do not pack it down. Seal and label."
+  to_make:
+    add:
+      - {item: soft butter, qty: "1/2", unit: cup}
+      - {item: "large eggs, beaten", qty: 3, unit: count}
+      - {item: water, qty: 1, unit: cup}
+      - {item: vanilla extract, qty: 2, unit: tsp}
+    steps:
+      - "Heat the oven to 350°F and grease and flour a 9x13-inch pan."
+      - "Beat the butter, eggs, water and vanilla, then add 4¼ cups of mix and beat 2 minutes on medium."
+      - "Spread in the pan and bake 30–35 minutes, until the top springs back when touched."
+      - "Cool completely, then frost as you like."
+    time: "50 minutes plus cooling"
+    serves: "12–16 pieces"
+
+- id: chocolate-cake
+  kind: mix
+  name: "Chocolate Cake Mix"
+  chapter: baking
+  type: cake
+  yield: "about 9½ cups of mix (2 cakes)"
+  main_staple: cocoa
+  shelf: standard
+  container: "two quart jars"
+  label: "CHOCOLATE CAKE · 4¾ c mix + 2 eggs + 1 c milk + ½ c oil + 1 c boiling water · 9x13 350°F 35–40 min"
+  tags: [vegetarian]
+  ingredients:
+    - {item: granulated sugar, qty: 4, unit: cup, grams: 792}
+    - {item: all-purpose flour, qty: "3 1/2", unit: cup, grams: 420}
+    - {item: cocoa, qty: "1 1/2", unit: cup, grams: 126}
+    - {item: baking powder, qty: 1, unit: tbsp, grams: 12}
+    - {item: baking soda, qty: 1, unit: tbsp, grams: 18}
+    - {item: table salt, qty: 2, unit: tsp, grams: 12}
+  steps:
+    - "Sift the cocoa to break up lumps, then whisk everything together for a full minute."
+    - "Spoon into clean, dry jars. Do not pack it down. Seal and label."
+  to_make:
+    add:
+      - {item: "large eggs, beaten", qty: 2, unit: count}
+      - {item: milk, qty: 1, unit: cup}
+      - {item: vegetable oil, qty: "1/2", unit: cup}
+      - {item: vanilla extract, qty: 2, unit: tsp}
+      - {item: boiling water, qty: 1, unit: cup}
+    steps:
+      - "Heat the oven to 350°F and grease and flour a 9x13-inch pan."
+      - "Beat 4¾ cups of mix with the eggs, milk, oil and vanilla for 2 minutes."
+      - "Stir in the boiling water. The batter will be thin."
+      - "Pour into the pan and bake 35–40 minutes, until a toothpick in the center comes out clean."
+    time: "55 minutes plus cooling"
+    serves: "12–16 pieces"
+
+- id: gingerbread
+  kind: mix
+  name: "Gingerbread Mix"
+  chapter: baking
+  type: cake
+  yield: "about 6¼ cups of mix (2 pans)"
+  main_staple: flour
+  shelf: standard
+  container: "quart jar or airtight canister"
+  label: "GINGERBREAD · 3 c mix + 1 c molasses + ½ c oil + 1 egg + 1 c hot water · 9-in pan 350°F 35–40 min"
+  tags: [vegetarian]
+  ingredients:
+    - {item: all-purpose flour, qty: 5, unit: cup, grams: 600}
+    - {item: brown sugar (packed), qty: 1, unit: cup, grams: 213}
+    - {item: baking soda, qty: 1, unit: tbsp, grams: 18}
+    - {item: ground ginger, qty: 2, unit: tbsp, grams: 12}
+    - {item: ground cinnamon, qty: 4, unit: tsp, grams: 8}
+    - {item: ground cloves, qty: 1, unit: tsp, grams: 2}
+    - {item: table salt, qty: 1, unit: tsp, grams: 6}
+  steps:
+    - "Whisk everything in a very large bowl for a full minute so the leavening is spread evenly."
+    - "Spoon into clean, dry jars. Do not pack it down. Seal and label."
+  to_make:
+    add:
+      - {item: molasses, qty: 1, unit: cup}
+      - {item: vegetable oil or melted butter, qty: "1/2", unit: cup}
+      - {item: "large egg, beaten", qty: 1, unit: count}
+      - {item: hot water, qty: 1, unit: cup}
+    steps:
+      - "Heat the oven to 350°F and grease a 9-inch square pan."
+      - "Beat the molasses, oil and egg, then stir in 3 cups of mix."
+      - "Stir in the hot water until smooth and pour into the pan."
+      - "Bake 35–40 minutes, until a toothpick in the center comes out clean. Serve warm."
+    time: "50 minutes"
+    serves: "9 squares"
+
+- id: whoopie-pie
+  kind: mix
+  name: "Whoopie Pie Mix"
+  chapter: baking
+  type: cake
+  yield: "about 8 cups of mix (2 batches)"
+  main_staple: cocoa
+  shelf: standard
+  container: "two quart jars"
+  label: "WHOOPIE PIES · 4 c mix + ½ c soft butter + 1 egg + 1 c milk · 375°F 8–10 min · fill with cream"
+  tags: [vegetarian]
+  ingredients:
+    - {item: all-purpose flour, qty: 4, unit: cup, grams: 480}
+    - {item: brown sugar (packed), qty: 2, unit: cup, grams: 426}
+    - {item: cocoa, qty: 1, unit: cup, grams: 84}
+    - {item: baking soda, qty: "2 1/2", unit: tsp, grams: 15}
+    - {item: table salt, qty: 1, unit: tsp, grams: 6}
+  steps:
+    - "Sift the cocoa, then whisk everything together, breaking up any lumps of brown sugar."
+    - "Spoon into clean, dry jars. Do not pack it down. Seal and label."
+  to_make:
+    add:
+      - {item: soft butter, divided, qty: 1, unit: cup}
+      - {item: "large egg, beaten", qty: 1, unit: count}
+      - {item: milk, qty: 1, unit: cup}
+      - {item: vanilla extract, qty: 2, unit: tsp}
+      - {item: powdered sugar (for the filling), qty: 2, unit: cup}
+      - {item: marshmallow creme (for the filling), qty: 1, unit: cup}
+    steps:
+      - "Heat the oven to 375°F and line baking sheets with parchment."
+      - "Beat ½ cup butter, the egg, milk and 1 tsp vanilla, then stir in 4 cups of mix."
+      - "Drop 2-tablespoon mounds 3 inches apart and bake 8–10 minutes, until the tops spring back. Cool completely."
+      - "For the filling, beat the other ½ cup butter with the powdered sugar, marshmallow creme and 1 tsp vanilla."
+      - "Spread filling on the flat side of half the cakes and top with the rest."
+    time: "45 minutes plus cooling"
+    serves: "about 12 whoopie pies"
+
+- id: shoofly-crumb
+  kind: mix
+  name: "Shoofly Crumb Topping Mix"
+  chapter: baking
+  type: fruit-topping
+  yield: "about 5½ cups of mix (3 pies)"
+  main_staple: brown sugar
+  shelf: standard
+  container: "quart jar or airtight canister"
+  label: "SHOOFLY CRUMB · 1¾ c mix + 5 tbsp cold butter · over molasses filling · 400°F 15 min, 350°F 30–35"
+  tags: [vegetarian]
+  ingredients:
+    - {item: all-purpose flour, qty: 3, unit: cup, grams: 360}
+    - {item: brown sugar (packed), qty: 2, unit: cup, grams: 426}
+    - {item: ground cinnamon, qty: "1 1/2", unit: tsp, grams: 3}
+    - {item: ground nutmeg, qty: "1/2", unit: tsp, grams: 1}
+    - {item: table salt, qty: "3/4", unit: tsp, grams: 4}
+  steps:
+    - "Whisk everything together, breaking up any lumps of brown sugar."
+    - "Spoon into clean, dry jars. Do not pack it down. Seal and label."
+  to_make:
+    add:
+      - {item: cold butter, qty: 5, unit: tbsp}
+      - {item: molasses, qty: 1, unit: cup}
+      - {item: "large egg, beaten", qty: 1, unit: count}
+      - {item: hot water, qty: "3/4", unit: cup}
+      - {item: baking soda, qty: 1, unit: tsp}
+    steps:
+      - "Heat the oven to 400°F. Rub the butter into 1¾ cups of mix until crumbly."
+      - "Dissolve the baking soda in the hot water, then whisk in the molasses and egg."
+      - "Pour the filling into an unbaked 9-inch pie shell (half a Pie Crust Mix batch) and scatter the crumbs on top."
+      - "Bake 15 minutes, lower the heat to 350°F and bake 30–35 minutes more, until set. Cool before slicing."
+    time: "1 hour plus cooling"
+    serves: "one 9-inch pie (8 slices)"
+
+- id: herb-drop-biscuit
+  kind: mix
+  name: "Garden Herb Drop Biscuit Mix"
+  chapter: baking
+  type: biscuit
+  yield: "about 7 cups of mix (3 batches)"
+  main_staple: flour
+  shelf: standard
+  container: "glass jar or airtight canister"
+  label: "HERB DROP BISCUITS · 2⅓ c mix + ⅓ c melted butter + ¾ c water · drop · 450°F 10–12 min"
+  tags: [vegetarian]
+  ingredients:
+    - {item: all-purpose flour, qty: 6, unit: cup, grams: 720}
+    - {item: instant non-fat dry milk, qty: "3/4", unit: cup, grams: 51}
+    - {item: baking powder, qty: 3, unit: tbsp, grams: 36}
+    - {item: granulated sugar, qty: 1, unit: tbsp, grams: 12}
+    - {item: table salt, qty: 2, unit: tsp, grams: 12}
+    - {item: dried parsley, qty: 2, unit: tbsp, grams: 6}
+    - {item: dried chives, qty: 1, unit: tbsp, grams: 3}
+    - {item: garlic powder, qty: 2, unit: tsp, grams: 6}
+  steps:
+    - "Whisk everything in a very large bowl for a full minute so the leavening is spread evenly."
+    - "Spoon into clean, dry jars. Do not pack it down. Seal and label."
+  to_make:
+    add:
+      - {item: melted butter, qty: "1/3", unit: cup}
+      - {item: water, qty: "3/4", unit: cup}
+    steps:
+      - "Heat the oven to 450°F and grease a baking sheet."
+      - "Stir the butter and water into 2⅓ cups of mix just until a sticky dough forms. No rolling needed."
+      - "Drop in 12 mounds 2 inches apart."
+      - "Bake 10–12 minutes, until the tops are golden."
+    time: "20 minutes"
+    serves: "12 drop biscuits"
+
+- id: banana-bread
+  kind: mix
+  name: "Banana Bread Mix"
+  chapter: baking
+  type: quick-bread
+  yield: "about 5½ cups of mix (2 loaves)"
+  main_staple: flour
+  shelf: standard
+  container: "quart jar or airtight canister"
+  label: "BANANA BREAD · 2¾ c mix + 3 mashed ripe bananas + 2 eggs + ⅓ c melted butter · 350°F 55–65 min"
+  tags: [vegetarian]
+  ingredients:
+    - {item: all-purpose flour, qty: "3 1/2", unit: cup, grams: 420}
+    - {item: brown sugar (packed), qty: "1 1/2", unit: cup, grams: 320}
+    - {item: baking powder, qty: "1 1/2", unit: tbsp, grams: 18}
+    - {item: baking soda, qty: "1/2", unit: tsp, grams: 3}
+    - {item: table salt, qty: 1, unit: tsp, grams: 6}
+    - {item: ground cinnamon, qty: 2, unit: tsp, grams: 4}
+  steps:
+    - "Whisk everything for a full minute, breaking up any lumps of brown sugar."
+    - "Spoon into clean, dry jars. Do not pack it down. Seal and label."
+  to_make:
+    add:
+      - {item: ripe bananas, mashed (about 3), qty: "1 1/2", unit: cup}
+      - {item: "large eggs, beaten", qty: 2, unit: count}
+      - {item: melted butter, qty: "1/3", unit: cup}
+      - {item: vanilla extract, qty: 1, unit: tsp}
+    steps:
+      - "Heat the oven to 350°F and grease a 9x5-inch loaf pan."
+      - "Stir the bananas, eggs, butter and vanilla together, then stir in 2¾ cups of mix just until moistened."
+      - "Bake 55–65 minutes, until a toothpick in the center comes out clean."
+      - "Cool 10 minutes in the pan before turning out."
+    time: "1 hour 15 minutes"
+    serves: "1 loaf (about 12 slices)"
+
+- id: harvest-spice-cake
+  kind: mix
+  name: "Harvest Spice Cake Mix (for Carrot or Zucchini Cake)"
+  chapter: baking
+  type: cake
+  yield: "about 8 cups of mix (2 cakes)"
+  main_staple: flour
+  shelf: standard
+  container: "two quart jars"
+  label: "SPICE CAKE · 4 c mix + 3 eggs + ¾ c oil + 2 c grated carrot or zucchini · 9x13 350°F 35–40 min"
+  tags: [vegetarian]
+  ingredients:
+    - {item: all-purpose flour, qty: 4, unit: cup, grams: 480}
+    - {item: granulated sugar, qty: 2, unit: cup, grams: 396}
+    - {item: brown sugar (packed), qty: 1, unit: cup, grams: 213}
+    - {item: baking powder, qty: 2, unit: tsp, grams: 8}
+    - {item: baking soda, qty: 2, unit: tsp, grams: 12}
+    - {item: table salt, qty: "1 1/2", unit: tsp, grams: 9}
+    - {item: ground cinnamon, qty: 4, unit: tsp, grams: 8}
+    - {item: ground nutmeg, qty: 1, unit: tsp, grams: 2}
+    - {item: ground allspice, qty: 1, unit: tsp, grams: 2}
+  steps:
+    - "Whisk everything in a very large bowl for a full minute so the leavening is spread evenly."
+    - "Spoon into clean, dry jars. Do not pack it down. Seal and label."
+  to_make:
+    add:
+      - {item: "large eggs, beaten", qty: 3, unit: count}
+      - {item: vegetable oil, qty: "3/4", unit: cup}
+      - {item: water, qty: "1/4", unit: cup}
+      - {item: grated carrot or zucchini, qty: 2, unit: cup}
+    steps:
+      - "Heat the oven to 350°F and grease a 9x13-inch pan."
+      - "Beat the eggs, oil and water, then stir in 4 cups of mix."
+      - "Fold in the grated carrot or zucchini and spread in the pan."
+      - "Bake 35–40 minutes, until a toothpick in the center comes out clean. Cool before frosting."
+    time: "55 minutes plus cooling"
+    serves: "12–16 pieces"
+
+- id: snickerdoodle
+  kind: mix
+  name: "Snickerdoodle Cookie Mix"
+  chapter: baking
+  type: cookie
+  yield: "about 9 cups of mix plus a cinnamon-sugar bag (2 batches)"
+  main_staple: flour
+  shelf: standard
+  container: "two quart jars plus a small bag"
+  label: "SNICKERDOODLES · 4½ c mix + 1 c soft butter + 2 eggs · roll in cinnamon sugar · 400°F 8–10 min"
+  tags: [vegetarian]
+  ingredients:
+    - {item: all-purpose flour, qty: "5 1/2", unit: cup, grams: 660}
+    - {item: granulated sugar, qty: 3, unit: cup, grams: 594}
+    - {item: cream of tartar, qty: 4, unit: tsp, grams: 12}
+    - {item: baking soda, qty: 2, unit: tsp, grams: 12}
+    - {item: table salt, qty: 1, unit: tsp, grams: 6}
+    - {item: granulated sugar (coating bag), qty: "1/2", unit: cup, grams: 99}
+    - {item: ground cinnamon (coating bag), qty: 4, unit: tsp, grams: 8}
+  steps:
+    - "Whisk the flour, 3 cups sugar, cream of tartar, baking soda and salt for a full minute. Spoon into jars."
+    - "In a small bag, shake the ½ cup sugar with the cinnamon. Tuck it on top of the jar or tape it to the side."
+  to_make:
+    add:
+      - {item: soft butter, qty: 1, unit: cup}
+      - {item: "large eggs, beaten", qty: 2, unit: count}
+    steps:
+      - "Heat the oven to 400°F."
+      - "Beat the butter and eggs, then stir in 4½ cups of mix to make a soft dough."
+      - "Roll into 1-inch balls, roll each in half the cinnamon sugar and set 2 inches apart on ungreased sheets."
+      - "Bake 8–10 minutes, until set with crackled tops."
+    time: "30 minutes"
+    serves: "about 4 dozen cookies"
+
+- id: molasses-cookie
+  kind: mix
+  name: "Soft Molasses Crinkle Cookie Mix"
+  chapter: baking
+  type: cookie
+  yield: "about 7 cups of mix (2 batches)"
+  main_staple: flour
+  shelf: standard
+  container: "two pint jars or one quart jar"
+  label: "MOLASSES COOKIES · 3½ c mix + ¾ c melted butter + ¼ c molasses + 1 egg · roll in sugar · 375°F 8–10"
+  tags: [vegetarian]
+  ingredients:
+    - {item: all-purpose flour, qty: "4 1/2", unit: cup, grams: 540}
+    - {item: granulated sugar, qty: 2, unit: cup, grams: 396}
+    - {item: baking soda, qty: 4, unit: tsp, grams: 24}
+    - {item: ground cinnamon, qty: 2, unit: tsp, grams: 4}
+    - {item: ground ginger, qty: 2, unit: tsp, grams: 4}
+    - {item: ground cloves, qty: 1, unit: tsp, grams: 2}
+    - {item: table salt, qty: 1, unit: tsp, grams: 6}
+  steps:
+    - "Whisk everything in a very large bowl for a full minute so the leavening is spread evenly."
+    - "Spoon into clean, dry jars. Do not pack it down. Seal and label."
+  to_make:
+    add:
+      - {item: melted butter, qty: "3/4", unit: cup}
+      - {item: molasses, qty: "1/4", unit: cup}
+      - {item: "large egg, beaten", qty: 1, unit: count}
+      - {item: granulated sugar for rolling, qty: "1/4", unit: cup}
+    steps:
+      - "Heat the oven to 375°F."
+      - "Stir the butter, molasses and egg together, then stir in 3½ cups of mix. Chill the dough 20 minutes if soft."
+      - "Roll into 1¼-inch balls, roll in sugar and set 2 inches apart on greased sheets."
+      - "Bake 8–10 minutes, until the tops crinkle but the centers still look soft."
+    time: "40 minutes"
+    serves: "about 3 dozen cookies"
+
+- id: sweet-corn-muffin
+  kind: mix
+  name: "Sweet Corn Muffin Mix"
+  chapter: baking
+  type: cornbread
+  yield: "about 9 cups of mix (3 batches)"
+  main_staple: cornmeal
+  shelf: short
+  container: "glass jar or airtight canister; refrigerate in hot weather"
+  label: "CORN MUFFINS · 3 c mix + 2 eggs + ¾ c water + ⅓ c melted butter · muffin tin 400°F 15–18 min"
+  tags: [vegetarian]
+  ingredients:
+    - {item: all-purpose flour, qty: "4 1/2", unit: cup, grams: 540}
+    - {item: cornmeal, qty: "1 1/2", unit: cup, grams: 207}
+    - {item: granulated sugar, qty: "1 1/2", unit: cup, grams: 297}
+    - {item: instant non-fat dry milk, qty: "3/4", unit: cup, grams: 51}
+    - {item: baking powder, qty: 3, unit: tbsp, grams: 36}
+    - {item: table salt, qty: "1 1/2", unit: tsp, grams: 9}
+  steps:
+    - "Whisk everything in a very large bowl for a full minute so the leavening is spread evenly."
+    - "Spoon into clean, dry jars. Do not pack it down. Seal and label."
+  to_make:
+    add:
+      - {item: "large eggs, beaten", qty: 2, unit: count}
+      - {item: water, qty: "3/4", unit: cup}
+      - {item: melted butter, qty: "1/3", unit: cup}
+    steps:
+      - "Heat the oven to 400°F and grease or line a 12-cup muffin tin."
+      - "Beat the eggs, water and butter, then stir in 3 cups of mix just until moistened."
+      - "Fill the cups two-thirds full and bake 15–18 minutes, until golden and springy."
+    time: "30 minutes"
+    serves: "12 muffins"
+
+- id: soda-bread
+  kind: mix
+  name: "Country Soda Bread Mix"
+  chapter: baking
+  type: quick-bread
+  yield: "about 9 cups of mix (2 loaves)"
+  main_staple: flour
+  shelf: short
+  container: "glass jar or airtight canister; refrigerate in hot weather"
+  label: "SODA BREAD · 4½ c mix + 1¾ c water + 1 egg + 3 tbsp melted butter · round loaf 375°F 40–45 min"
+  tags: [vegetarian]
+  ingredients:
+    - {item: all-purpose flour, qty: 8, unit: cup, grams: 960}
+    - {item: buttermilk powder, qty: "2/3", unit: cup, grams: 75}
+    - {item: granulated sugar, qty: "1/4", unit: cup, grams: 50}
+    - {item: baking powder, qty: 3, unit: tbsp, grams: 36}
+    - {item: baking soda, qty: 2, unit: tsp, grams: 12}
+    - {item: table salt, qty: 2, unit: tsp, grams: 12}
+  steps:
+    - "Whisk everything in a very large bowl for a full minute so the leavening is spread evenly."
+    - "Spoon into clean, dry jars. Do not pack it down. Seal and label."
+  to_make:
+    add:
+      - {item: water, qty: "1 3/4", unit: cup}
+      - {item: "large egg, beaten", qty: 1, unit: count}
+      - {item: melted butter, qty: 3, unit: tbsp}
+      - {item: raisins (optional), qty: 1, unit: cup}
+    steps:
+      - "Heat the oven to 375°F and grease a baking sheet or cast-iron skillet."
+      - "Beat the water, egg and butter, then stir into 4½ cups of mix with the raisins until a shaggy dough forms."
+      - "Knead gently 4–5 times, shape into a round loaf and cut a deep X across the top."
+      - "Bake 40–45 minutes, until browned and hollow-sounding when tapped on the bottom."
+    time: "1 hour"
+    serves: "1 round loaf (about 10 wedges)"
+
+- id: herb-focaccia
+  kind: mix
+  name: "Rosemary Herb Focaccia Mix"
+  chapter: baking
+  type: yeast-dough
+  yield: "about 6½ cups of mix (2 pans)"
+  main_staple: bread flour
+  shelf: short
+  container: "airtight jar or storage bag; keep cool so the yeast stays lively"
+  label: "FOCACCIA · 3¼ c mix + 1½ c warm water + ⅓ c olive oil · rise 1 hr, pan 30 min · 425°F 20–25 min"
+  tags: [vegetarian]
+  ingredients:
+    - {item: bread flour, qty: 6, unit: cup, grams: 720}
+    - {item: instant yeast, qty: "1 1/2", unit: tbsp, grams: 14}
+    - {item: table salt, qty: 1, unit: tbsp, grams: 18}
+    - {item: granulated sugar, qty: 2, unit: tsp, grams: 8}
+    - {item: dried rosemary, qty: 2, unit: tbsp, grams: 6}
+    - {item: garlic powder, qty: 2, unit: tsp, grams: 6}
+  steps:
+    - "Whisk everything in a very large bowl for a full minute so the leavening is spread evenly."
+    - "Spoon into clean, dry jars. Do not pack it down. Seal and label."
+  to_make:
+    add:
+      - {item: warm water (120°F), qty: "1 1/2", unit: cup}
+      - {item: olive oil, divided, qty: "1/3", unit: cup}
+      - {item: coarse salt, qty: "1/2", unit: tsp}
+    steps:
+      - "Stir 3¼ cups of mix with the water and 2 tablespoons of the oil into a soft, sticky dough. Cover and let rise 1 hour."
+      - "Pour the rest of the oil into a 9x13-inch pan, turn the dough in it and stretch it to the corners. Rest 30 minutes."
+      - "Heat the oven to 425°F. Dimple the dough all over with your fingertips and sprinkle with coarse salt."
+      - "Bake 20–25 minutes, until deep golden and crisp underneath."
+    time: "2 hours (mostly rising)"
+    serves: "one 9x13-inch pan (12 pieces)"
+
+- id: streusel-coffee-cake
+  kind: mix
+  name: "Cinnamon Streusel Coffee Cake Mix"
+  chapter: baking
+  type: cake
+  yield: "about 5½ cups of cake mix plus about 2 cups of streusel (2 cakes)"
+  main_staple: flour
+  shelf: standard
+  container: "quart jar for the cake mix plus a pint jar or bag for the streusel"
+  label: "COFFEE CAKE · 2¾ c cake mix + 1 egg + ¾ c water + ⅓ c oil · 1 c streusel + 3 tbsp butter · 375°F 25–30"
+  tags: [vegetarian]
+  ingredients:
+    - {item: all-purpose flour, qty: 3, unit: cup, grams: 360}
+    - {item: granulated sugar, qty: "1 1/2", unit: cup, grams: 297}
+    - {item: instant non-fat dry milk, qty: "1/2", unit: cup, grams: 34}
+    - {item: baking powder, qty: 4, unit: tsp, grams: 16}
+    - {item: table salt, qty: 1, unit: tsp, grams: 6}
+    - {item: brown sugar (packed) (streusel jar), qty: 1, unit: cup, grams: 213}
+    - {item: all-purpose flour (streusel jar), qty: "2/3", unit: cup, grams: 80}
+    - {item: ground cinnamon (streusel jar), qty: 4, unit: tsp, grams: 8}
+  steps:
+    - "Whisk the flour, sugar, dry milk, baking powder and salt for a full minute and spoon into the quart jar."
+    - "In a separate bowl, mix the brown sugar, flour and cinnamon for the streusel and put it in the pint jar or bag."
+  to_make:
+    add:
+      - {item: "large egg, beaten", qty: 1, unit: count}
+      - {item: water, qty: "3/4", unit: cup}
+      - {item: vegetable oil, qty: "1/3", unit: cup}
+      - {item: cold butter, qty: 3, unit: tbsp}
+    steps:
+      - "Heat the oven to 375°F and grease a 9-inch square pan."
+      - "Beat the egg, water and oil, then stir in 2¾ cups of cake mix. Spread in the pan."
+      - "Rub the butter into 1 cup of streusel until crumbly and scatter it over the batter."
+      - "Bake 25–30 minutes, until a toothpick in the center comes out clean. Serve warm."
+    time: "45 minutes"
+    serves: "9 squares"
+
+- id: pound-cake
+  kind: mix
+  name: "Old-Fashioned Pound Cake Mix"
+  chapter: baking
+  type: cake
+  yield: "about 7 cups of mix (2 loaves)"
+  main_staple: flour
+  shelf: standard
+  container: "two pint jars or one quart jar"
+  label: "POUND CAKE · 3½ c mix + 1 c soft butter + 4 eggs + ½ c milk + 2 tsp vanilla · 9x5 325°F 60–70 min"
+  tags: [vegetarian]
+  ingredients:
+    - {item: all-purpose flour, qty: 4, unit: cup, grams: 480}
+    - {item: granulated sugar, qty: 3, unit: cup, grams: 594}
+    - {item: baking powder, qty: 2, unit: tsp, grams: 8}
+    - {item: table salt, qty: 1, unit: tsp, grams: 6}
+    - {item: ground nutmeg, qty: "1/2", unit: tsp, grams: 1}
+  steps:
+    - "Whisk everything in a very large bowl for a full minute so the leavening is spread evenly."
+    - "Spoon into clean, dry jars. Do not pack it down. Seal and label."
+  to_make:
+    add:
+      - {item: soft butter, qty: 1, unit: cup}
+      - {item: "large eggs, beaten", qty: 4, unit: count}
+      - {item: milk, qty: "1/2", unit: cup}
+      - {item: vanilla extract, qty: 2, unit: tsp}
+    steps:
+      - "Heat the oven to 325°F and grease and flour a 9x5-inch loaf pan."
+      - "Beat the butter until creamy, then beat in the eggs one at a time."
+      - "Add 3½ cups of mix alternately with the milk and vanilla, beating just until smooth."
+      - "Bake 60–70 minutes, until a toothpick in the center comes out clean. Cool 15 minutes before turning out."
+    time: "1 hour 30 minutes"
+    serves: "1 loaf (about 12 slices)"
+
+- id: honey-wheat-bread
+  kind: mix
+  name: "Honey Wheat Sandwich Bread Mix"
+  chapter: baking
+  type: yeast-dough
+  yield: "about 7½ cups of mix (2 loaves)"
+  main_staple: whole wheat flour
+  shelf: short
+  container: "airtight jar or storage bag; refrigerate or freeze for longer keeping"
+  label: "HONEY WHEAT BREAD · 3¾ c mix + 1¼ c warm water + 2 tbsp honey + 2 tbsp oil · rise twice · 350°F 30–35"
+  tags: [vegetarian]
+  ingredients:
+    - {item: bread flour, qty: 4, unit: cup, grams: 480}
+    - {item: whole wheat flour, qty: 3, unit: cup, grams: 339}
+    - {item: instant non-fat dry milk, qty: "1/3", unit: cup, grams: 23}
+    - {item: instant yeast, qty: "1 1/2", unit: tbsp, grams: 14}
+    - {item: table salt, qty: 1, unit: tbsp, grams: 18}
+  steps:
+    - "Whisk everything in a very large bowl for a full minute so the leavening is spread evenly."
+    - "Spoon into clean, dry jars. Do not pack it down. Seal and label."
+  to_make:
+    add:
+      - {item: warm water (120°F), qty: "1 1/4", unit: cup}
+      - {item: honey, qty: 2, unit: tbsp}
+      - {item: vegetable oil, qty: 2, unit: tbsp}
+    steps:
+      - "Stir 3¾ cups of mix with the water, honey and oil. Knead 8 minutes until smooth and springy."
+      - "Cover and let rise until doubled, about 1 hour."
+      - "Shape into a loaf, set in a greased 9x5-inch pan and let rise until it crowns over the rim, 45–60 minutes."
+      - "Bake at 350°F for 30–35 minutes, until browned and hollow-sounding. Cool before slicing."
+    time: "2 hours 45 minutes (mostly rising)"
+    serves: "1 loaf (about 16 slices)"
+
+- id: cinnamon-raisin-bread
+  kind: mix
+  name: Cinnamon Raisin Bread Mix
+  chapter: baking
+  type: yeast-dough
+  yield: "about 8 cups of mix (2 loaves)"
+  main_staple: bread flour
+  shelf: standard
+  container: "half-gallon jar or airtight canister"
+  label: "CINNAMON RAISIN BREAD · 4 c mix + 1¼ c warm water + 2 tbsp oil · rise, 350°F 35 min"
+  tags: [vegetarian]
+  ingredients:
+    - {item: bread flour, qty: 6, unit: cup, grams: 720}
+    - {item: granulated sugar, qty: "1/2", unit: cup, grams: 99}
+    - {item: raisins, qty: 1, unit: cup, grams: 149}
+    - {item: ground cinnamon, qty: 2, unit: tbsp, grams: 12}
+    - {item: instant yeast, qty: 4, unit: tsp, grams: 12}
+    - {item: table salt, qty: 2, unit: tsp, grams: 12}
+  steps:
+    - "Whisk the flour, sugar, cinnamon, yeast and salt, then stir in the raisins."
+    - "Spoon into a clean, dry jar. Seal and label. Keep cool so the yeast stays lively."
+  to_make:
+    add:
+      - {item: warm water (110°F), qty: "1 1/4", unit: cup}
+      - {item: vegetable oil, qty: 2, unit: tbsp}
+    steps:
+      - "Stir 4 cups of mix with the warm water and oil, then knead 8 minutes until smooth."
+      - "Cover and let rise until doubled, about 1 hour."
+      - "Shape into a loaf, place in a greased 9 x 5-inch pan and let rise 40 minutes."
+      - "Bake at 350°F for 30–35 minutes, until the loaf sounds hollow when tapped. Cool before slicing."
+    time: "2½ hours (mostly rising)"
+    serves: "1 loaf"

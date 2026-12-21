@@ -1,0 +1,218 @@
+{
+  "ch06-cx-01.png": {
+    "shows": "convex fillet, face up; W scale (1/16 in.) above, C scale (1/32 in.) right",
+    "reading": "W = 1/4 in.; C = 1/32 in.",
+    "ps1": "W in row up to 3/8 -> max C 1/16; C 1/32 <= limit: ACCEPT (PS-1 6.7)",
+    "notes": "C is read where the dashed line from the face crown meets the right-hand scale (zero = dashed toe-to-toe line)."
+  },
+  "ch06-cx-02.png": {
+    "shows": "convex fillet, face up; W scale (1/16 in.) above, C scale (1/32 in.) right",
+    "reading": "W = 3/8 in.; C = 1/16 in.",
+    "ps1": "W in row up to 3/8 -> max C 1/16; C 1/16 <= limit: ACCEPT (PS-1 6.7)",
+    "notes": "C is read where the dashed line from the face crown meets the right-hand scale (zero = dashed toe-to-toe line)."
+  },
+  "ch06-cx-03.png": {
+    "shows": "convex fillet, face up; W scale (1/16 in.) above, C scale (1/32 in.) right",
+    "reading": "W = 3/8 in.; C = 3/32 in.",
+    "ps1": "W in row up to 3/8 -> max C 1/16; C 3/32 > limit: REJECT (PS-1 6.7)",
+    "notes": "C is read where the dashed line from the face crown meets the right-hand scale (zero = dashed toe-to-toe line)."
+  },
+  "ch06-cx-04.png": {
+    "shows": "convex fillet, face up; W scale (1/16 in.) above, C scale (1/32 in.) right",
+    "reading": "W = 7/16 in.; C = 3/32 in.",
+    "ps1": "W in row up to 3/4 -> max C 1/8; C 3/32 <= limit: ACCEPT (PS-1 6.7)",
+    "notes": "C is read where the dashed line from the face crown meets the right-hand scale (zero = dashed toe-to-toe line)."
+  },
+  "ch06-cx-05.png": {
+    "shows": "convex fillet, face up; W scale (1/16 in.) above, C scale (1/32 in.) right",
+    "reading": "W = 1/2 in.; C = 5/32 in.",
+    "ps1": "W in row up to 3/4 -> max C 1/8; C 5/32 > limit: REJECT (PS-1 6.7)",
+    "notes": "C is read where the dashed line from the face crown meets the right-hand scale (zero = dashed toe-to-toe line)."
+  },
+  "ch06-cx-06.png": {
+    "shows": "convex fillet, face up; W scale (1/16 in.) above, C scale (1/32 in.) right",
+    "reading": "W = 3/4 in.; C = 1/8 in.",
+    "ps1": "W in row up to 3/4 -> max C 1/8; C 1/8 <= limit: ACCEPT (PS-1 6.7)",
+    "notes": "C is read where the dashed line from the face crown meets the right-hand scale (zero = dashed toe-to-toe line)."
+  },
+  "ch06-cx-07.png": {
+    "shows": "convex fillet, face up; W scale (1/16 in.) above, C scale (1/32 in.) right",
+    "reading": "W = 3/4 in.; C = 5/32 in.",
+    "ps1": "W in row up to 3/4 -> max C 1/8; C 5/32 > limit: REJECT (PS-1 6.7)",
+    "notes": "C is read where the dashed line from the face crown meets the right-hand scale (zero = dashed toe-to-toe line)."
+  },
+  "ch06-cx-08.png": {
+    "shows": "convex fillet, face up; W scale (1/16 in.) above, C scale (1/32 in.) right",
+    "reading": "W = 13/16 in.; C = 5/32 in.",
+    "ps1": "W over 3/4 -> max C 3/16; C 5/32 <= limit: ACCEPT (PS-1 6.7)",
+    "notes": "C is read where the dashed line from the face crown meets the right-hand scale (zero = dashed toe-to-toe line)."
+  },
+  "ch06-cx-09.png": {
+    "shows": "convex fillet, face up; W scale (1/16 in.) above, C scale (1/32 in.) right",
+    "reading": "W = 7/8 in.; C = 3/16 in.",
+    "ps1": "W over 3/4 -> max C 3/16; C 3/16 <= limit: ACCEPT (PS-1 6.7)",
+    "notes": "C is read where the dashed line from the face crown meets the right-hand scale (zero = dashed toe-to-toe line)."
+  },
+  "ch06-cx-10.png": {
+    "shows": "convex fillet, face up; W scale (1/16 in.) above, C scale (1/32 in.) right",
+    "reading": "W = 1 in.; C = 7/32 in.",
+    "ps1": "W over 3/4 -> max C 3/16; C 7/32 > limit: REJECT (PS-1 6.7)",
+    "notes": "C is read where the dashed line from the face crown meets the right-hand scale (zero = dashed toe-to-toe line)."
+  },
+  "ch06-id-01.png": {
+    "shows": "fillet section, weld metal extends past the lower toe onto the base surface without fusion (heavy line)",
+    "reading": "overlap",
+    "ps1": "REJECT (PS-1 6.10, overlap not acceptable)",
+    "notes": "Identification drill: no scale needed."
+  },
+  "ch06-id-02.png": {
+    "shows": "plan view of a bead ending in an unfilled dished depression",
+    "reading": "unfilled crater (no crack shown)",
+    "ps1": "REJECT (PS-1 6.3, craters filled to full cross-section)",
+    "notes": "Distinguish from ID-03, which adds a star crack. Identification drill: no scale needed."
+  },
+  "ch06-id-03.png": {
+    "shows": "plan view of a bead stop: unfilled crater with radiating cracks",
+    "reading": "crater (star) crack in an unfilled crater",
+    "ps1": "REJECT (PS-1 6.1 any crack; also 6.3)",
+    "notes": "Identification drill: no scale needed."
+  },
+  "ch06-id-04.png": {
+    "shows": "plan view: jagged line along the bead centerline, filled stop",
+    "reading": "longitudinal (centerline) crack",
+    "ps1": "REJECT (PS-1 6.1, no crack of any size)",
+    "notes": "Identification drill: no scale needed."
+  },
+  "ch06-sz-01.png": {
+    "shows": "fillet section (T view) with horizontal & vertical leg scales, 1/16 in.",
+    "reading": "horizontal leg = 5/16 in.; vertical leg = 5/16 in.; size = 5/16 in.",
+    "ps1": "size = shorter leg 5/16 >= nominal 5/16: ACCEPT (oversize leg acceptable, PS-1 6.6(c))",
+    "notes": "Nominal label is the question input, not the answer."
+  },
+  "ch06-sz-02.png": {
+    "shows": "fillet section (T view) with horizontal & vertical leg scales, 1/16 in.",
+    "reading": "horizontal leg = 3/8 in.; vertical leg = 1/4 in.; size = 1/4 in.",
+    "ps1": "size = shorter leg 1/4, 1/8 under nominal 3/8: more than 1/16 under -> REJECT (PS-1 6.6(a))",
+    "notes": "Nominal label is the question input, not the answer."
+  },
+  "ch06-sz-03.png": {
+    "shows": "fillet section (T view) with horizontal & vertical leg scales, 1/16 in.",
+    "reading": "horizontal leg = 1/4 in.; vertical leg = 3/8 in.; size = 1/4 in.",
+    "ps1": "size = shorter leg 1/4 >= nominal 1/4: ACCEPT (oversize leg acceptable, PS-1 6.6(c))",
+    "notes": "Nominal label is the question input, not the answer."
+  },
+  "ch06-sz-04.png": {
+    "shows": "fillet section (T view) with horizontal & vertical leg scales, 1/16 in.",
+    "reading": "horizontal leg = 1/4 in.; vertical leg = 5/16 in.; size = 1/4 in.",
+    "ps1": "size = shorter leg 1/4, 1/16 under nominal: acceptable ONLY for <= 10% of weld length and not within 2 in. of an end (PS-1 6.6(a)/(b))",
+    "notes": "Nominal label is the question input, not the answer."
+  },
+  "ch06-sz-05.png": {
+    "shows": "fillet section (T view) with horizontal & vertical leg scales, 1/16 in.",
+    "reading": "horizontal leg = 9/16 in.; vertical leg = 7/16 in.; size = 7/16 in.",
+    "ps1": "size = shorter leg 7/16, 1/16 under nominal: acceptable ONLY for <= 10% of weld length and not within 2 in. of an end (PS-1 6.6(a)/(b))",
+    "notes": "Nominal label is the question input, not the answer."
+  },
+  "ch06-sz-06.png": {
+    "shows": "concave fillet, face up; throat scale (1/32 in.) from the root, zero at root",
+    "reading": "actual throat = 1/4 in. (0.250)",
+    "ps1": "concave: actual throat 1/4 = 0.250 in. vs required 0.707 x 5/16 = 0.2209 in. -> ACCEPT (PS-1 6.7 concave rule); legs do not decide a concave fillet",
+    "notes": "Throat is the dotted vertical from the root to the lowest point of the dished face."
+  },
+  "ch06-sz-07.png": {
+    "shows": "concave fillet, face up; throat scale (1/32 in.) from the root, zero at root",
+    "reading": "actual throat = 7/32 in. (0.219)",
+    "ps1": "concave: actual throat 7/32 = 0.219 in. vs required 0.707 x 3/8 = 0.2651 in. -> REJECT (PS-1 6.7 concave rule); legs do not decide a concave fillet",
+    "notes": "Throat is the dotted vertical from the root to the lowest point of the dished face."
+  },
+  "ch06-sz-08.png": {
+    "shows": "concave fillet, face up; throat scale (1/32 in.) from the root, zero at root",
+    "reading": "actual throat = 11/32 in. (0.344)",
+    "ps1": "concave: actual throat 11/32 = 0.344 in. vs required 0.707 x 1/2 = 0.3535 in. -> REJECT (PS-1 6.7 concave rule); legs do not decide a concave fillet",
+    "notes": "Throat is the dotted vertical from the root to the lowest point of the dished face."
+  },
+  "ch06-uc-01.png": {
+    "shows": "enlarged section at a weld toe with an undercut groove; depth scale 1/32 in.",
+    "reading": "undercut depth = 1/16 in.",
+    "ps1": "over 1/32 to 1/16 in.: acceptable only if accumulated length <= 1 in. in any 12 in. (PS-1 6.4(b))",
+    "notes": "Scale zero is level with the base-metal surface (dashed); read downward."
+  },
+  "ch06-uc-02.png": {
+    "shows": "enlarged section at a weld toe with an undercut groove; depth scale 1/32 in.",
+    "reading": "undercut depth = 1/32 in.",
+    "ps1": "<= 1/32 in.: acceptable at any length (PS-1 6.4(a))",
+    "notes": "Scale zero is level with the base-metal surface (dashed); read downward."
+  },
+  "ch06-uc-03.png": {
+    "shows": "enlarged section at a weld toe with an undercut groove; depth scale 1/32 in.",
+    "reading": "undercut depth = 3/32 in.",
+    "ps1": "over 1/16 in.: REJECT at any length (PS-1 6.4(c))",
+    "notes": "Scale zero is level with the base-metal surface (dashed); read downward."
+  },
+  "ch06-uc-04.png": {
+    "shows": "plan view of a 12 in. fillet with undercut segments; inch scale",
+    "reading": "weld length 12 in.; segments: 2 to 2-1/2 in. (1/2 long, 1/16 deep); 5 to 8 in. (3 long, 1/32 deep); 10 to 10-1/4 in. (1/4 long, 1/16 deep)",
+    "ps1": "over-1/32-to-1/16 undercut: first 12 in. = 3/4 in.; worst 12 in. window = 3/4 in. vs 1 in. max -> ACCEPT (PS-1 6.4(b)); 1/32 in. segments are acceptable at any length (6.4(a))",
+    "notes": "Depth labels are question inputs; lengths are read from the scale via the dashed lines."
+  },
+  "ch06-uc-05.png": {
+    "shows": "plan view of a 12 in. fillet with undercut segments; inch scale",
+    "reading": "weld length 12 in.; segments: 1 to 1-1/2 in. (1/2 long, 1/16 deep); 6 to 6-3/4 in. (3/4 long, 1/16 deep); 9 to 11 in. (2 long, 1/32 deep)",
+    "ps1": "over-1/32-to-1/16 undercut: first 12 in. = 1-1/4 in.; worst 12 in. window = 1-1/4 in. vs 1 in. max -> REJECT (PS-1 6.4(b)); 1/32 in. segments are acceptable at any length (6.4(a))",
+    "notes": "Depth labels are question inputs; lengths are read from the scale via the dashed lines."
+  },
+  "ch06-uc-06.png": {
+    "shows": "plan view of a 18 in. fillet with undercut segments; inch scale",
+    "reading": "weld length 18 in.; segments: 4 to 6 in. (2 long, 1/32 deep); 10-1/2 to 11-1/4 in. (3/4 long, 1/16 deep); 13 to 13-1/2 in. (1/2 long, 1/16 deep)",
+    "ps1": "over-1/32-to-1/16 undercut: first 12 in. = 3/4 in.; worst 12 in. window = 1-1/4 in. vs 1 in. max -> REJECT (PS-1 6.4(b)); 1/32 in. segments are acceptable at any length (6.4(a))",
+    "notes": "Depth labels are question inputs; lengths are read from the scale via the dashed lines."
+  },
+  "ch06-uc-07.png": {
+    "shows": "plan view of a 24 in. fillet with undercut segments; inch scale",
+    "reading": "weld length 24 in.; segments: 2 to 3 in. (1 long, 1/16 deep); 8 to 11 in. (3 long, 1/32 deep); 16 to 17 in. (1 long, 1/16 deep)",
+    "ps1": "over-1/32-to-1/16 undercut: first 12 in. = 1 in.; worst 12 in. window = 1 in. vs 1 in. max -> ACCEPT (PS-1 6.4(b)); 1/32 in. segments are acceptable at any length (6.4(a))",
+    "notes": "Depth labels are question inputs; lengths are read from the scale via the dashed lines."
+  },
+  "ch06-uc-08.png": {
+    "shows": "plan view of a 12 in. fillet with undercut segments; inch scale",
+    "reading": "weld length 12 in.; segments: 3 to 5 in. (2 long, 1/32 deep); 7-1/2 to 7-3/4 in. (1/4 long, 3/32 deep)",
+    "ps1": "undercut 3/32 deep is over 1/16 in.: REJECT (PS-1 6.4(c))",
+    "notes": "Depth labels are question inputs; lengths are read from the scale via the dashed lines."
+  },
+  "ch06-us-01.png": {
+    "shows": "plan view of a 20 in. fillet with undersize zones; inch scale",
+    "reading": "weld length 20 in.; zones: 6 to 7 in. (1 long, 1/16 under); 12 to 12-1/2 in. (1/2 long, 1/16 under)",
+    "ps1": "total undersize 1-1/2 in. vs 10% x 20 = 2 in. -> ACCEPT (PS-1 6.6)",
+    "notes": "Amount-under labels are question inputs; lengths and positions come from the scale."
+  },
+  "ch06-us-02.png": {
+    "shows": "plan view of a 20 in. fillet with undersize zones; inch scale",
+    "reading": "weld length 20 in.; zones: 5 to 6-1/2 in. (1-1/2 long, 1/16 under); 11 to 12 in. (1 long, 1/16 under)",
+    "ps1": "total undersize 2-1/2 in. vs 10% x 20 = 2 in. -> REJECT (PS-1 6.6)",
+    "notes": "Amount-under labels are question inputs; lengths and positions come from the scale."
+  },
+  "ch06-us-03.png": {
+    "shows": "plan view of a 16 in. fillet with undersize zones; inch scale",
+    "reading": "weld length 16 in.; zones: 1 to 2 in. (1 long, 1/16 under)",
+    "ps1": "total undersize 1 in. vs 10% x 16 = 1.6 in.; undersize lies within 2 in. of an end (6.6(b)) -> REJECT (PS-1 6.6)",
+    "notes": "Amount-under labels are question inputs; lengths and positions come from the scale."
+  },
+  "ch06-us-04.png": {
+    "shows": "plan view of a 10 in. fillet with undersize zones; inch scale",
+    "reading": "weld length 10 in.; zones: 4 to 5 in. (1 long, 1/16 under)",
+    "ps1": "total undersize 1 in. vs 10% x 10 = 1 in. -> ACCEPT (PS-1 6.6)",
+    "notes": "Amount-under labels are question inputs; lengths and positions come from the scale."
+  },
+  "ch06-us-05.png": {
+    "shows": "plan view of a 24 in. fillet with undersize zones; inch scale",
+    "reading": "weld length 24 in.; zones: 8 to 9 in. (1 long, 1/16 under); 21-1/2 to 22-1/2 in. (1 long, 1/16 under)",
+    "ps1": "total undersize 2 in. vs 10% x 24 = 2.4 in.; undersize lies within 2 in. of an end (6.6(b)) -> REJECT (PS-1 6.6)",
+    "notes": "Amount-under labels are question inputs; lengths and positions come from the scale."
+  },
+  "ch06-us-06.png": {
+    "shows": "plan view of a 18 in. fillet with undersize zones; inch scale",
+    "reading": "weld length 18 in.; zones: 7 to 7-1/2 in. (1/2 long, 1/8 under)",
+    "ps1": "a zone is more than 1/16 in. under nominal: REJECT (PS-1 6.6(a))",
+    "notes": "Amount-under labels are question inputs; lengths and positions come from the scale."
+  }
+}

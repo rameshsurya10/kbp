@@ -1,0 +1,1081 @@
+# Chapter 9: 40 quart-jar meals built from the book's mixes.
+# Layers are listed bottom to top. Breakfast (10), lunch (12), dinner (18).
+
+# ---------------------------------------------------------------- BREAKFAST
+
+- id: pancake-breakfast-jar
+  kind: jar-meal
+  name: Pancake Breakfast Jar
+  meal: breakfast
+  type: baked-meal
+  uses: [pancake, apple-pie-spice]
+  main_staple: flour
+  shelf: standard
+  label: "PANCAKE BREAKFAST · 2 eggs + 2 c water + ¼ c melted butter · medium griddle"
+  layers:
+    - {item: Pancake Mix, qty: 3, unit: cup}
+    - {item: Apple Pie Spice, qty: 2, unit: tsp}
+    - {item: brown sugar (packed), qty: 2, unit: tbsp}
+    - {item: chopped dried apples (store-bought), qty: "1/2", unit: cup}
+  liquid: {item: water, qty: 2, unit: cup}
+  cook_stovetop:
+    - Lift out the apples. Heat a greased griddle over medium heat.
+    - Beat the eggs, water and butter, then stir in the rest of the jar just until moistened. Fold in the apples and let stand 5 minutes.
+    - Pour ¼ cup of batter per pancake. Turn when the tops are bubbly and the edges look dry.
+    - Cook the second side about 1 minute more, until golden. Serve with maple syrup.
+  cook_slow:
+    - For sheet-pan pancakes, heat the oven to 425°F and grease a 10x15-inch rimmed pan.
+    - Spread the batter in the pan and bake 12–15 minutes, until golden and springy. Cut into squares.
+  add_ins:
+    - 2 large eggs
+    - ¼ cup melted butter or oil
+    - maple syrup for serving
+
+- id: apple-cinnamon-oatmeal-jar
+  kind: jar-meal
+  name: Apple-Cinnamon Oatmeal Jar
+  meal: breakfast
+  type: cereal-meal
+  uses: [apple-cinnamon-oatmeal]
+  main_staple: oats
+  shelf: short
+  label: "APPLE OATMEAL · whole jar into 4 c boiling water · simmer 1–2 min · stand 2 min"
+  layers:
+    - {item: Apple-Cinnamon Oatmeal Mix, qty: 3, unit: cup}
+    - {item: raisins, qty: "1/2", unit: cup}
+    - {item: chopped walnuts, qty: "1/4", unit: cup}
+  liquid: {item: water, qty: 4, unit: cup}
+  cook_stovetop:
+    - Lift out the walnuts. Bring the water to a boil in a medium saucepan.
+    - Stir in the oatmeal mix and raisins and simmer 1–2 minutes, stirring.
+    - Take off the heat, cover and let stand 2 minutes. Top each bowl with walnuts and a splash of milk.
+  cook_slow:
+    - Slow cooker not recommended for quick oats. Cook on the stove as above.
+  add_ins:
+    - milk or cream for serving
+    - a pat of butter
+
+- id: baked-oatmeal-jar
+  kind: jar-meal
+  name: Farmhouse Baked Oatmeal Jar
+  meal: breakfast
+  type: baked-meal
+  uses: [baked-oatmeal]
+  main_staple: oats
+  shelf: short
+  label: "BAKED OATMEAL · 2 eggs + 1 c water + ⅓ c melted butter · 8x8 pan 350°F 30–35 min"
+  layers:
+    - {item: Farmhouse Baked Oatmeal Mix, qty: "2 3/4", unit: cup}
+    - {item: dried cranberries, qty: "1/2", unit: cup}
+    - {item: chopped pecans, qty: "1/3", unit: cup}
+  liquid: {item: water, qty: 1, unit: cup}
+  cook_stovetop:
+    - Heat the oven to 350°F and grease an 8x8-inch pan.
+    - Beat the eggs, water and butter, then stir in the whole jar.
+    - Pour into the pan and bake 30–35 minutes, until set and golden at the edges.
+    - Serve warm with milk or fresh fruit.
+  cook_slow:
+    - Grease the slow cooker well and pour in the mixed batter.
+    - Cook on LOW 2½–3 hours, until the center is set. Serve warm.
+  add_ins:
+    - 2 large eggs
+    - ⅓ cup melted butter
+    - milk or sliced bananas for serving
+
+- id: cornmeal-mush-maple-jar
+  kind: jar-meal
+  name: Fried Cornmeal Mush & Maple Jar
+  meal: breakfast
+  type: cereal-meal
+  uses: [cornmeal-mush]
+  main_staple: cornmeal
+  shelf: short
+  label: "CORNMEAL MUSH · 2 c cold + 6 c boiling water · cook 20 min · chill · slice & fry"
+  layers:
+    - {item: Cornmeal Mush Mix, qty: 2, unit: cup}
+    - {item: all-purpose flour, qty: "1/3", unit: cup}
+    - {item: brown sugar (packed), qty: "1/3", unit: cup}
+    - {item: ground cinnamon, qty: 1, unit: tsp}
+  liquid: {item: water, qty: 8, unit: cup}
+  cook_stovetop:
+    - Lift out the flour bag and the cinnamon-sugar bag. Stir the mush mix into 2 cups cold water, then whisk it into 6 cups boiling water.
+    - Cook on low 20 minutes, stirring often, until very thick.
+    - Pour into 2 greased loaf pans, cover and chill overnight.
+    - Slice ½ inch thick, dust with the flour and fry in butter until golden on both sides.
+    - Sprinkle with the cinnamon sugar and serve with maple syrup.
+  cook_slow:
+    - Whisk the mush mix into 2 cups cold water, then stir into 6 cups hot water in a greased slow cooker.
+    - Cook on LOW 3–4 hours, whisking once or twice, until very thick.
+    - Pour into loaf pans, chill overnight, then slice and fry as above.
+  add_ins:
+    - 3 tbsp butter for frying
+    - maple syrup for serving
+
+- id: farmhouse-scones-jar
+  kind: jar-meal
+  name: Farmhouse Cranberry Scone Jar
+  meal: breakfast
+  type: baked-meal
+  uses: [scone]
+  main_staple: flour
+  shelf: standard
+  label: "CRANBERRY SCONES · 6 tbsp cold butter + 1 egg + ½ c cold water · 400°F 18–20 min"
+  layers:
+    - {item: Scone Mix, qty: "2 1/2", unit: cup}
+    - {item: dried orange peel, qty: 1, unit: tsp}
+    - {item: dried cranberries, qty: "1/2", unit: cup}
+    - {item: coarse sugar, qty: 2, unit: tbsp}
+  liquid: {item: water, qty: "1/2", unit: cup}
+  cook_stovetop:
+    - Lift out the cranberries and the sugar bag. Heat the oven to 400°F.
+    - Cut the butter into the scone mix and orange peel until crumbly.
+    - Beat the egg with the water, stir in just until a soft dough forms, then fold in the cranberries.
+    - Pat into an 8-inch round on a lined sheet, cut into 8 wedges and sprinkle with the sugar.
+    - Bake 18–20 minutes, until golden on top.
+  cook_slow:
+    - Slow cooker not recommended. Bake as above.
+  add_ins:
+    - 6 tbsp cold butter
+    - 1 large egg
+    - a little milk to brush the tops
+
+- id: waffles-jar
+  kind: jar-meal
+  name: Country Waffle Jar
+  meal: breakfast
+  type: baked-meal
+  uses: [waffle]
+  main_staple: flour
+  shelf: standard
+  label: "COUNTRY WAFFLES · 2 eggs + 1⅔ c water + ½ c oil · rest 5 min · hot waffle iron"
+  layers:
+    - {item: Waffle Mix, qty: "2 1/2", unit: cup}
+    - {item: brown sugar (packed), qty: 2, unit: tbsp}
+    - {item: ground cinnamon, qty: 1, unit: tsp}
+    - {item: powdered sugar, qty: "1/2", unit: cup}
+  liquid: {item: water, qty: "1 2/3", unit: cup}
+  cook_stovetop:
+    - Lift out the powdered sugar. Heat and lightly grease the waffle iron.
+    - Beat the eggs, water and oil, then stir in the rest of the jar just until no dry streaks remain.
+    - Let the batter rest 5 minutes, then cook 4–5 minutes per waffle, until the steam stops.
+    - Dust with the powdered sugar and serve with syrup or fruit.
+  cook_slow:
+    - Slow cooker not recommended. Cook in the waffle iron as above.
+  add_ins:
+    - 2 large eggs
+    - ½ cup vegetable oil or melted butter
+    - berries or sliced peaches for serving
+
+- id: cinnamon-wheat-cereal-jar
+  kind: jar-meal
+  name: Cinnamon Hot Wheat Cereal Jar
+  meal: breakfast
+  type: cereal-meal
+  uses: [cinnamon-wheat-cereal]
+  main_staple: farina
+  shelf: standard
+  label: "HOT WHEAT CEREAL · 1 c cereal per 4 c water or milk · whisk in · simmer 2–3 min"
+  layers:
+    - {item: Cinnamon Hot Wheat Cereal Mix, qty: 2, unit: cup}
+    - {item: raisins, qty: "1/2", unit: cup}
+    - {item: brown sugar (packed), qty: "1/3", unit: cup}
+  liquid: {item: water, qty: 8, unit: cup}
+  cook_stovetop:
+    - The jar makes two pots of 4 servings. Bring 4 cups water or milk to a gentle boil.
+    - Whisk in 1 cup of cereal mix slowly so it does not lump, then add half the raisins.
+    - Simmer 2–3 minutes, stirring, until thick and smooth. Sprinkle with the brown sugar.
+  cook_slow:
+    - Slow cooker not recommended. The cereal cooks in 3 minutes on the stove.
+  add_ins:
+    - milk in place of some of the water
+    - a pat of butter
+
+- id: morning-muffins-jar
+  kind: jar-meal
+  name: Morning Spice Muffin Jar
+  meal: breakfast
+  type: baked-meal
+  uses: [morning-spice-muffin]
+  main_staple: flour
+  shelf: standard
+  label: "SPICE MUFFINS · 1 egg + 1 c water + ⅓ c oil · crumb top + 2 tbsp butter · 400°F 18–20 min"
+  layers:
+    - {item: Morning Spice Muffin Mix, qty: "2 3/4", unit: cup}
+    - {item: raisins, qty: "1/2", unit: cup}
+    - {item: brown sugar (packed), qty: "1/4", unit: cup}
+    - {item: all-purpose flour, qty: 2, unit: tbsp}
+  liquid: {item: water, qty: 1, unit: cup}
+  cook_stovetop:
+    - Lift out the crumb-topping bag (brown sugar and flour). Heat the oven to 400°F and line a 12-cup muffin tin.
+    - Beat the egg, water and oil, then stir in the muffin mix and raisins just until moistened.
+    - Rub the cold butter into the crumb topping with your fingers.
+    - Fill the cups two-thirds full, sprinkle with the topping and bake 18–20 minutes, until a toothpick comes out clean.
+  cook_slow:
+    - Slow cooker not recommended. Bake as above.
+  add_ins:
+    - 1 large egg
+    - ⅓ cup vegetable oil
+    - 2 tbsp cold butter for the topping
+
+- id: hot-multigrain-jar
+  kind: jar-meal
+  name: Hot Multigrain Cereal Jar
+  meal: breakfast
+  type: cereal-meal
+  uses: [multigrain-cereal]
+  main_staple: oats and bulgur
+  shelf: short
+  label: "MULTIGRAIN CEREAL · whole jar into 5 c boiling water · simmer 12–15 min · stand 2 min"
+  layers:
+    - {item: Hot Multigrain Cereal Mix, qty: 2, unit: cup}
+    - {item: chopped dried apricots, qty: "1/2", unit: cup}
+    - {item: brown sugar (packed), qty: "1/3", unit: cup}
+    - {item: sliced almonds, qty: "1/4", unit: cup}
+  liquid: {item: water, qty: 5, unit: cup}
+  cook_stovetop:
+    - Lift out the almonds and the brown sugar. Bring the water to a boil.
+    - Stir in the cereal mix and apricots, lower the heat and simmer 12–15 minutes, stirring now and then, until the bulgur is tender.
+    - Let stand 2 minutes. Top with the brown sugar, almonds and milk.
+  cook_slow:
+    - Stir the cereal mix and apricots into 6 cups water in a greased slow cooker.
+    - Cook on LOW 6–7 hours, or overnight on a timer. Stir, add a splash of water if thick, and top as above.
+  add_ins:
+    - milk for serving
+    - fresh berries or sliced banana
+
+- id: breakfast-biscuits-gravy-jar
+  kind: jar-meal
+  name: Breakfast Biscuits & Gravy Jar
+  meal: breakfast
+  type: baked-meal
+  uses: [biscuit, country-gravy]
+  main_staple: flour
+  shelf: standard
+  label: "BISCUITS & GRAVY · biscuits 6 tbsp butter + ⅔ c water 450°F · gravy 4 c water + 1 lb sausage"
+  layers:
+    - {item: Country Gravy Mix, qty: 1, unit: cup}
+    - {item: rubbed sage, qty: "1/2", unit: tsp}
+    - {item: crushed red pepper flakes, qty: "1/4", unit: tsp}
+    - {item: All-Purpose Biscuit & Baking Mix, qty: "2 1/4", unit: cup}
+  liquid: {item: water, qty: "4 2/3", unit: cup}
+  cook_stovetop:
+    - Heat the oven to 450°F. Cut the butter into the biscuit mix, stir in ⅔ cup cold water, pat out and cut. Bake 10–12 minutes.
+    - Meanwhile brown the sausage in a large skillet, breaking it up. Do not drain.
+    - Whisk the gravy mix, sage and pepper flakes into 4 cups cold water until smooth.
+    - Pour over the sausage and cook, stirring, until it bubbles and thickens, 4–5 minutes. Spoon over the split biscuits.
+  cook_slow:
+    - Slow cooker not recommended for the biscuits. Bake as above.
+    - Cooked gravy can be kept warm on the slow cooker's WARM setting for up to 2 hours, thinned with a splash of water.
+  add_ins:
+    - 6 tbsp cold butter
+    - 1 lb bulk pork breakfast sausage
+
+# -------------------------------------------------------------------- LUNCH
+
+- id: chicken-corn-soup-jar
+  kind: jar-meal
+  name: Pennsylvania-Dutch-Style Chicken Corn Soup Jar
+  meal: lunch
+  type: soup-meal
+  uses: [chicken-soup-base]
+  main_staple: corn
+  shelf: standard
+  label: "CHICKEN CORN SOUP · simmer in 9 c water 30 min · noodles 8–10 min · add chicken"
+  layers:
+    - {item: Golden Chicken Soup Base, qty: "1/4", unit: cup}
+    - {item: dried sweet corn, qty: 1, unit: cup}
+    - {item: dried minced onion, qty: 2, unit: tbsp}
+    - {item: dried celery flakes, qty: 2, unit: tbsp}
+    - {item: wide egg noodles, qty: "2 1/2", unit: cup}
+  liquid: {item: water, qty: 9, unit: cup}
+  cook_stovetop:
+    - Set the noodles aside. Simmer the rest of the jar in 9 cups water, covered, 30 minutes until the corn is tender.
+    - Add the noodles and cook 8–10 minutes.
+    - Stir in the chicken and chopped egg and heat through.
+  cook_slow:
+    - Cook all but the noodles in 8 cups water on LOW 6 hours.
+    - Add the noodles and chicken and cook 30 minutes more on HIGH.
+  add_ins:
+    - 2 cups cooked chopped chicken
+    - 2 hard-cooked eggs, chopped
+
+- id: ham-bean-soup-jar
+  kind: jar-meal
+  name: Ham & Bean Soup Jar
+  meal: lunch
+  type: soup-meal
+  uses: [ham-navy-bean-soup]
+  main_staple: navy beans
+  shelf: standard
+  label: "HAM & BEAN SOUP · soak beans overnight · 9 c water + ham · simmer 1½–2 hr"
+  layers:
+    - {item: Ham & Navy Bean Soup Mix, qty: "2 1/2", unit: cup}
+    - {item: bay leaves, qty: 2, unit: count}
+    - {item: dried carrot flakes, qty: "1/4", unit: cup}
+    - {item: dehydrated diced potatoes, qty: "3/4", unit: cup}
+  liquid: {item: water, qty: 9, unit: cup}
+  cook_stovetop:
+    - Lift out the potatoes, carrots and seasoning bag. Soak the beans overnight in plenty of water, then drain.
+    - Put the beans, seasoning, bay leaves, ham and 9 cups fresh water in a large pot.
+    - Simmer, partly covered, 1½ hours. Add the potatoes and carrots and simmer 30 minutes more, until the beans are very soft.
+    - Remove the bay leaves, mash a cup of beans against the pot to thicken and salt to taste.
+  cook_slow:
+    - Put the soaked beans, seasoning, bay leaves, ham and 8 cups water in the slow cooker.
+    - Cook on LOW 8–10 hours, adding the potatoes and carrots for the last hour. Remove the bay leaves.
+  add_ins:
+    - 2 cups diced cooked ham or a ham hock
+
+- id: split-pea-soup-jar
+  kind: jar-meal
+  name: Split Pea Soup Jar
+  meal: lunch
+  type: soup-meal
+  uses: [split-pea-soup]
+  main_staple: split peas
+  shelf: standard
+  label: "SPLIT PEA SOUP · whole jar + 9 c water + ham · simmer 1–1½ hr, stirring often"
+  layers:
+    - {item: Split Pea Soup Mix, qty: "2 3/4", unit: cup}
+    - {item: bay leaves, qty: 2, unit: count}
+    - {item: dehydrated diced potatoes, qty: "3/4", unit: cup}
+  liquid: {item: water, qty: 9, unit: cup}
+  cook_stovetop:
+    - Pour the whole jar into a large pot with 9 cups water and the ham.
+    - Bring to a boil, then simmer partly covered 1–1½ hours, stirring often so it does not stick, until the peas fall apart.
+    - Remove the bay leaves and thin with water if it gets too thick.
+  cook_slow:
+    - Put the whole jar, the ham and 8 cups water in the slow cooker.
+    - Cook on LOW 8 hours. Remove the bay leaves and stir well before serving.
+  add_ins:
+    - 1 cup diced cooked ham or a ham bone
+
+- id: lentil-rice-soup-jar
+  kind: jar-meal
+  name: Lentil & Rice Soup Jar
+  meal: lunch
+  type: soup-meal
+  uses: [lentil-rice-soup]
+  main_staple: lentils
+  shelf: standard
+  label: "LENTIL & RICE SOUP · whole jar + 8 c water + 15 oz diced tomatoes · simmer 45 min"
+  layers:
+    - {item: Lentil & Rice Soup Mix, qty: 2, unit: cup}
+    - {item: dried carrot flakes, qty: "1/4", unit: cup}
+    - {item: dried celery flakes, qty: 2, unit: tbsp}
+    - {item: bay leaves, qty: 2, unit: count}
+  liquid: {item: water, qty: 8, unit: cup}
+  cook_stovetop:
+    - Pour the whole jar, the water and the tomatoes with their juice into a large pot.
+    - Bring to a boil, then cover and simmer 40–45 minutes until the lentils and rice are tender.
+    - Remove the bay leaves, stir in the spinach if using, and salt to taste.
+  cook_slow:
+    - Put the whole jar, 7 cups water and the tomatoes in the slow cooker.
+    - Cook on LOW 6–7 hours. Remove the bay leaves before serving.
+  add_ins:
+    - 15 oz canned diced tomatoes
+    - 2 cups fresh spinach (optional)
+    - cooked smoked sausage slices (optional)
+
+- id: friendship-bean-soup-jar
+  kind: jar-meal
+  name: Friendship Bean Soup Jar
+  meal: lunch
+  type: soup-meal
+  uses: [friendship-bean-soup]
+  main_staple: mixed beans
+  shelf: standard
+  label: "FRIENDSHIP BEAN SOUP · soak · boil hard 10 min · simmer 2 hr · pasta last 10 min"
+  layers:
+    - {item: Friendship Bean Soup Mix, qty: 3, unit: cup}
+    - {item: dried bell pepper flakes, qty: 2, unit: tbsp}
+    - {item: ditalini or other small dry pasta, qty: "1/2", unit: cup}
+  liquid: {item: water, qty: 9, unit: cup}
+  cook_stovetop:
+    - Lift out the pasta and the seasoning bag. Soak the beans overnight in plenty of water, then drain.
+    - Add 9 cups fresh water and boil hard for 10 minutes (the kidney beans need this), then simmer partly covered 1½–2 hours until tender.
+    - Stir in the seasoning, pepper flakes, tomatoes and meat and simmer 10 minutes.
+    - Add the pasta and simmer 10 minutes more, until tender.
+  cook_slow:
+    - Soak the beans overnight, drain, and boil hard 10 minutes in fresh water first. This step is a must for kidney beans.
+    - Move the beans and 8 cups of their water to the slow cooker with the seasoning, pepper flakes, tomatoes and meat. Cook on LOW 8 hours.
+    - Add the pasta for the last 30 minutes on HIGH.
+  add_ins:
+    - 15 oz canned diced tomatoes
+    - 1 lb cooked smoked sausage or ham, sliced
+
+- id: chicken-noodle-soup-jar
+  kind: jar-meal
+  name: Old-Fashioned Chicken Noodle Soup Jar
+  meal: lunch
+  type: soup-meal
+  uses: [chicken-noodle-soup, poultry-seasoning]
+  main_staple: egg noodles
+  shelf: standard
+  label: "CHICKEN NOODLE SOUP · seasoning in 10 c water 10 min · noodles 8–10 min · add chicken"
+  layers:
+    - {item: Old-Fashioned Chicken Noodle Soup Mix, qty: "3 1/2", unit: cup}
+    - {item: Poultry Seasoning, qty: 1, unit: tsp}
+    - {item: bay leaves, qty: 1, unit: count}
+  liquid: {item: water, qty: 10, unit: cup}
+  cook_stovetop:
+    - Lift out the noodles. Bring 10 cups water to a boil.
+    - Stir in the seasoning bag, poultry seasoning and bay leaf and simmer 10 minutes.
+    - Add the noodles and cook 8–10 minutes until tender.
+    - Stir in the chicken, heat through and remove the bay leaf.
+  cook_slow:
+    - Cook the seasoning, poultry seasoning, bay leaf and raw chicken pieces in 9 cups water on LOW 6 hours.
+    - Shred the chicken, add the noodles and cook 30 minutes on HIGH.
+  add_ins:
+    - 2 cups cooked chopped chicken, or 1 lb raw boneless chicken for the slow cooker
+
+- id: corn-chowder-jar
+  kind: jar-meal
+  name: Creamy Corn Chowder Jar
+  meal: lunch
+  type: soup-meal
+  uses: [corn-chowder-base]
+  main_staple: corn
+  shelf: standard
+  label: "CORN CHOWDER · corn & potatoes in 6 c water 30 min · whisk in cream bag + 2 tbsp butter"
+  layers:
+    - {item: Creamy Corn Chowder Base, qty: "2 1/2", unit: cup}
+    - {item: dehydrated diced potatoes, qty: "3/4", unit: cup}
+    - {item: dried bell pepper flakes, qty: 1, unit: tbsp}
+  liquid: {item: water, qty: 6, unit: cup}
+  cook_stovetop:
+    - Lift out the cream bag. Simmer the corn, potatoes, onion, celery and pepper flakes in 6 cups water, covered, about 30 minutes until tender.
+    - Whisk in the cream bag and the butter and simmer 5 minutes, stirring, until thick.
+    - Top with crumbled bacon if you like.
+  cook_slow:
+    - Cook everything but the cream bag in 5½ cups water on LOW 6 hours.
+    - Whisk in the cream bag and butter and cook 20 minutes more on HIGH, stirring once.
+  add_ins:
+    - 2 tbsp butter
+    - crumbled cooked bacon (optional)
+
+- id: cheesy-potato-soup-jar
+  kind: jar-meal
+  name: Cheesy Potato Soup Jar
+  meal: lunch
+  type: soup-meal
+  uses: [cheese-sauce, chicken-soup-base]
+  main_staple: potatoes
+  shelf: short
+  label: "CHEESY POTATO SOUP · potatoes in 6 c water 20 min · cheese bag + 1 c water + 3 tbsp butter"
+  layers:
+    - {item: dehydrated diced potatoes, qty: 2, unit: cup}
+    - {item: Golden Chicken Soup Base, qty: 2, unit: tbsp}
+    - {item: dried minced onion, qty: 2, unit: tbsp}
+    - {item: dried celery flakes, qty: 1, unit: tbsp}
+    - {item: instant potato flakes, qty: "1/3", unit: cup}
+    - {item: Cheese Sauce Mix, qty: 1, unit: cup}
+  liquid: {item: water, qty: 7, unit: cup}
+  cook_stovetop:
+    - Lift out the cheese bag. Simmer the potatoes, soup base, onion and celery in 6 cups water, covered, about 20 minutes until tender.
+    - Stir in the potato flakes to thicken.
+    - Whisk the cheese bag into 1 cup cold water until smooth, then stir it into the pot with the butter.
+    - Heat 5 minutes, stirring, until thick and smooth. Do not let it boil hard.
+  cook_slow:
+    - Cook the potatoes, soup base, onion and celery in 5½ cups water on LOW 6 hours.
+    - Stir in the potato flakes, then the cheese bag whisked into 1 cup cold water, and the butter. Cook 20 minutes on HIGH, stirring once.
+  add_ins:
+    - 3 tbsp butter
+    - crumbled cooked bacon or diced ham (optional)
+
+- id: minestrone-pasta-jar
+  kind: jar-meal
+  name: Garden Minestrone Pasta Soup Jar
+  meal: lunch
+  type: soup-meal
+  uses: [garden-minestrone, italian-seasoning]
+  main_staple: pasta
+  shelf: standard
+  label: "MINESTRONE · 9 c water + 28 oz tomatoes 15 min · pasta & beans 10 min"
+  layers:
+    - {item: Garden Minestrone Soup Mix, qty: 2, unit: cup}
+    - {item: Italian Herb Seasoning Blend, qty: 2, unit: tsp}
+    - {item: dehydrated mixed vegetable flakes, qty: "1/4", unit: cup}
+    - {item: small pasta shells, qty: "1/2", unit: cup}
+  liquid: {item: water, qty: 9, unit: cup}
+  cook_stovetop:
+    - Lift out all the pasta. Simmer the rest of the jar with the water and tomatoes, covered, 15 minutes.
+    - Add the pasta and beans and simmer 10 minutes more, until the pasta is tender.
+    - Serve with grated Parmesan if you like.
+  cook_slow:
+    - Cook all but the pasta with 8 cups water and the tomatoes on LOW 6 hours.
+    - Add the pasta and beans and cook 30 minutes on HIGH.
+  add_ins:
+    - 28 oz canned crushed tomatoes
+    - 15 oz canned kidney beans, drained
+    - 1 small zucchini, diced (optional)
+
+- id: black-bean-soup-jar
+  kind: jar-meal
+  name: Black Bean Soup Jar
+  meal: lunch
+  type: soup-meal
+  uses: [black-bean-soup]
+  main_staple: black beans
+  shelf: standard
+  label: "BLACK BEAN SOUP · soak · 8 c water 1½–2 hr · rice in 1½ c water 20 min"
+  layers:
+    - {item: Black Bean Soup Mix, qty: "2 1/2", unit: cup}
+    - {item: bay leaves, qty: 2, unit: count}
+    - {item: long-grain white rice, qty: "3/4", unit: cup}
+  liquid: {item: water, qty: 8, unit: cup}
+  cook_stovetop:
+    - Lift out the rice and the seasoning bag. Soak the beans overnight, then drain.
+    - Simmer the beans, seasoning and bay leaves in 8 cups fresh water, partly covered, 1½–2 hours until soft.
+    - Near the end, simmer the rice in 1½ cups water, covered, 20 minutes.
+    - Remove the bay leaves, mash about half the beans, add the lime juice and serve over the rice.
+  cook_slow:
+    - Cook the soaked beans, seasoning and bay leaves in 7 cups water on LOW 8 hours.
+    - Cook the rice on the stove as above. Mash half the beans and add the lime juice.
+  add_ins:
+    - 1 tbsp lime juice
+    - sour cream and chopped onion for topping
+
+- id: taco-soup-jar
+  kind: jar-meal
+  name: Taco Soup Jar
+  meal: lunch
+  type: soup-meal
+  uses: [taco-soup]
+  main_staple: pinto beans
+  shelf: standard
+  label: "TACO SOUP · soak beans · 8 c water 1½ hr · add 1 lb browned beef + tomatoes 20 min"
+  layers:
+    - {item: Taco Soup Mix, qty: "2 1/4", unit: cup}
+    - {item: dried black beans, qty: "1/2", unit: cup}
+    - {item: dried sweet corn, qty: "1/4", unit: cup}
+  liquid: {item: water, qty: 8, unit: cup}
+  cook_stovetop:
+    - Lift out the seasoning bag. Soak all the beans overnight, drain, then simmer with the corn in 8 cups fresh water, partly covered, about 1½ hours until tender.
+    - Brown the beef and drain the fat.
+    - Add the beef, tomatoes and seasoning bag and simmer 20 minutes.
+    - Top with cheese and tortilla chips.
+  cook_slow:
+    - Cook the soaked beans, corn, browned beef, tomatoes, seasoning and 7 cups water on LOW 8 hours.
+    - Stir well and top as above.
+  add_ins:
+    - 1 lb ground beef
+    - 15 oz canned diced tomatoes
+    - shredded cheese and tortilla chips
+
+- id: beef-barley-soup-jar
+  kind: jar-meal
+  name: Beef & Barley Soup Jar
+  meal: lunch
+  type: soup-meal
+  uses: [beef-barley-soup]
+  main_staple: pearl barley
+  shelf: standard
+  label: "BEEF & BARLEY SOUP · brown 1 lb beef · whole jar + 10 c water · simmer 1 hr"
+  layers:
+    - {item: Beef & Barley Soup Mix, qty: 2, unit: cup}
+    - {item: dried sliced mushrooms, qty: "1/2", unit: cup}
+    - {item: bay leaves, qty: 2, unit: count}
+    - {item: dehydrated diced potatoes, qty: "3/4", unit: cup}
+  liquid: {item: water, qty: 10, unit: cup}
+  cook_stovetop:
+    - Brown the beef in a large pot.
+    - Add the whole jar and 10 cups water and bring to a boil.
+    - Cover and simmer about 1 hour, until the barley and beef are tender. Remove the bay leaves.
+  cook_slow:
+    - Put the browned beef, the whole jar and 9 cups water in the slow cooker.
+    - Cook on LOW 7–8 hours. Remove the bay leaves before serving.
+  add_ins:
+    - 1 lb beef stew meat
+
+# ------------------------------------------------------------------- DINNER
+
+- id: chicken-dumplings-jar
+  kind: jar-meal
+  name: Chicken & Dumplings Jar
+  meal: dinner
+  type: soup-meal
+  uses: [chicken-dumpling-mix, chicken-soup-base]
+  main_staple: flour
+  shelf: standard
+  label: "CHICKEN & DUMPLINGS · broth 6 c water 15 min + chicken · dumplings ⅔ c water · 15 min"
+  layers:
+    - {item: Golden Chicken Soup Base, qty: "1/4", unit: cup}
+    - {item: dried carrot flakes, qty: "1/4", unit: cup}
+    - {item: dried celery flakes, qty: 2, unit: tbsp}
+    - {item: dried minced onion, qty: 2, unit: tbsp}
+    - {item: Fluffy Chicken & Dumplings Mix, qty: 2, unit: cup}
+  liquid: {item: water, qty: "6 2/3", unit: cup}
+  cook_stovetop:
+    - Lift out the dumpling mix. Simmer the rest of the jar in 6 cups water, covered, 15 minutes. Stir in the chicken.
+    - Stir the dumpling mix with ⅔ cup water and the melted butter just until moistened.
+    - Drop by spoonfuls onto the simmering stew.
+    - Cover and cook 15 minutes without lifting the lid, until the dumplings are cooked through.
+  cook_slow:
+    - Cook all but the dumpling mix with the raw chicken and 6 cups water on LOW 6 hours. Shred the chicken.
+    - Turn to HIGH, drop in the dumpling dough, cover and cook 30–40 minutes until the dumplings are cooked through.
+  add_ins:
+    - 2–3 cups cooked chopped chicken, or 1½ lb raw boneless chicken for the slow cooker
+    - 2 tbsp melted butter
+
+- id: biscuits-sausage-gravy-jar
+  kind: jar-meal
+  name: Biscuits & Sausage Gravy Supper Jar
+  meal: dinner
+  type: baked-meal
+  uses: [herb-drop-biscuit, country-gravy]
+  main_staple: flour
+  shelf: standard
+  label: "SAUSAGE GRAVY SUPPER · drop biscuits ⅓ c butter + ¾ c water 450°F · gravy 4 c water"
+  layers:
+    - {item: Country Gravy Mix, qty: 1, unit: cup}
+    - {item: dried minced onion, qty: 1, unit: tbsp}
+    - {item: ground black pepper, qty: "1/2", unit: tsp}
+    - {item: Garden Herb Drop Biscuit Mix, qty: "2 1/3", unit: cup}
+  liquid: {item: water, qty: "4 3/4", unit: cup}
+  cook_stovetop:
+    - Heat the oven to 450°F. Stir the biscuit mix with the melted butter and ¾ cup water, drop in 12 mounds and bake 10–12 minutes.
+    - Meanwhile brown the sausage in a large skillet with the onion. Do not drain.
+    - Whisk the gravy mix and pepper into 4 cups cold water, pour over the sausage and cook, stirring, until thick, 4–5 minutes.
+    - Split the biscuits and ladle the gravy over them. Serve with green beans or applesauce.
+  cook_slow:
+    - Slow cooker not recommended for the biscuits. Bake as above.
+  add_ins:
+    - ⅓ cup melted butter
+    - 1 lb bulk pork sausage
+
+- id: pot-pie-skillet-jar
+  kind: jar-meal
+  name: Chicken Pot Pie Skillet Jar
+  meal: dinner
+  type: baked-meal
+  uses: [pot-pie-biscuit-topping-mix, pot-pie-gravy-base]
+  main_staple: flour
+  shelf: standard
+  label: "POT PIE SKILLET · gravy + veg in 3 c water + chicken · biscuit top 4 tbsp butter · 425°F 20 min"
+  layers:
+    - {item: Creamy Pot Pie Gravy Base, qty: "3/4", unit: cup}
+    - {item: dehydrated mixed vegetable flakes, qty: "1/2", unit: cup}
+    - {item: dehydrated diced potatoes, qty: "1/2", unit: cup}
+    - {item: Skillet Pot Pie Biscuit Topping Mix, qty: 2, unit: cup}
+  liquid: {item: water, qty: "3 2/3", unit: cup}
+  cook_stovetop:
+    - Lift out the topping mix. Heat the oven to 425°F.
+    - Whisk the gravy base into 3 cups cold water in a 10-inch oven-safe skillet. Add the vegetables and potatoes and simmer 15 minutes, stirring, until thick and tender. Stir in the chicken.
+    - Cut the butter into the topping mix, stir in ⅔ cup cold water and drop the dough in spoonfuls over the hot filling.
+    - Bake 18–20 minutes, until the biscuits are golden and the filling bubbles.
+  cook_slow:
+    - Cook the gravy base, vegetables, potatoes and raw chicken in 3 cups water on LOW 4–5 hours, stirring once. Shred the chicken.
+    - Spoon the filling into an oven-safe skillet, top with the biscuit dough and bake as above.
+  add_ins:
+    - 2 cups cooked chopped chicken, or 1 lb raw boneless chicken for the slow cooker
+    - 4 tbsp cold butter
+
+- id: stroganoff-noodles-jar
+  kind: jar-meal
+  name: Beef Stroganoff-Style Noodles Jar
+  meal: dinner
+  type: pasta-meal
+  uses: [stroganoff-noodle-base]
+  main_staple: egg noodles
+  shelf: standard
+  label: "STROGANOFF NOODLES · brown 1 lb beef · sauce + 4½ c water · noodles 10–12 min · sour cream"
+  layers:
+    - {item: Beef Stroganoff-Style Noodle Sauce Base, qty: "2/3", unit: cup}
+    - {item: dried sliced mushrooms, qty: "1/2", unit: cup}
+    - {item: wide egg noodles, qty: "2 3/4", unit: cup}
+  liquid: {item: water, qty: "4 1/2", unit: cup}
+  cook_stovetop:
+    - Lift out the noodles. Brown the beef in a large skillet and drain.
+    - Whisk the sauce base into the water, add the mushrooms, pour over the beef and bring to a boil.
+    - Stir in the noodles, cover and simmer 10–12 minutes, stirring twice, until tender.
+    - Take off the heat and stir in the sour cream.
+  cook_slow:
+    - Cook the browned beef, sauce base whisked into 3½ cups water, and mushrooms on LOW 5–6 hours.
+    - Add the noodles and 1 cup hot water and cook 30 minutes on HIGH. Stir in the sour cream.
+  add_ins:
+    - 1 lb ground beef or thin-sliced beef
+    - ½ cup sour cream
+
+- id: skillet-lasagna-jar
+  kind: jar-meal
+  name: Skillet Lasagna-Style Pasta Jar
+  meal: dinner
+  type: skillet-meal
+  uses: [skillet-lasagna-base]
+  main_staple: pasta
+  shelf: standard
+  label: "SKILLET LASAGNA · 1 lb beef + 28 oz tomatoes + 1½ c water · simmer 15 min · cheese"
+  layers:
+    - {item: Skillet Lasagna-Style Pasta Kit, qty: "2 1/4", unit: cup}
+    - {item: dried sliced mushrooms, qty: "1/3", unit: cup}
+    - {item: dried bell pepper flakes, qty: 1, unit: tbsp}
+  liquid: {item: water, qty: "1 1/2", unit: cup}
+  cook_stovetop:
+    - Lift out the pasta. Brown the beef in a deep 12-inch skillet and drain.
+    - Add the seasoning packet, mushrooms, pepper flakes, tomatoes and water and bring to a boil.
+    - Stir in the pasta, cover and simmer 15 minutes, stirring often, until tender.
+    - Dot with ricotta, sprinkle with mozzarella and cover 3 minutes to melt.
+  cook_slow:
+    - Cook the browned beef, seasoning packet, mushrooms, pepper flakes, tomatoes and water on LOW 4 hours.
+    - Stir in the pasta and cook on HIGH 30–40 minutes until tender, then top with the cheeses until melted.
+  add_ins:
+    - 1 lb ground beef or Italian sausage
+    - 28 oz canned crushed tomatoes
+    - ¾ cup ricotta cheese
+    - 1 cup shredded mozzarella cheese
+
+- id: farmhouse-chili-jar
+  kind: jar-meal
+  name: Farmhouse Chili Jar
+  meal: dinner
+  type: soup-meal
+  uses: [farmhouse-chili]
+  main_staple: beans
+  shelf: standard
+  label: "FARMHOUSE CHILI · soak · boil hard 10 min · simmer 1½ hr · beef + tomatoes 30 min"
+  layers:
+    - {item: Farmhouse Chili Mix, qty: "2 1/2", unit: cup}
+    - {item: dried black beans, qty: "1/2", unit: cup}
+    - {item: dried bell pepper flakes, qty: 2, unit: tbsp}
+    - {item: masa harina, qty: 2, unit: tbsp}
+  liquid: {item: water, qty: 7, unit: cup}
+  cook_stovetop:
+    - Lift out the seasoning bag and the masa. Soak all the beans overnight, then drain.
+    - Cover with 7 cups fresh water and boil hard 10 minutes (the kidney beans need this), then simmer partly covered 1–1½ hours until tender.
+    - Brown the beef, drain, and add it with the tomatoes, seasoning bag and pepper flakes. Simmer 30 minutes.
+    - Stir the masa into ¼ cup water, stir into the chili and simmer 5 minutes more to thicken.
+  cook_slow:
+    - Soak the beans and boil them hard 10 minutes in fresh water first. This step is a must for kidney beans.
+    - Cook the beans and 6 cups water with the browned beef, tomatoes, seasoning and pepper flakes on LOW 8 hours.
+    - Stir in the masa mixed with ¼ cup water and cook 15 minutes on HIGH.
+  add_ins:
+    - 1 lb ground beef
+    - 28 oz canned crushed tomatoes
+    - shredded cheese and chopped onion for topping
+
+- id: red-beans-rice-jar
+  kind: jar-meal
+  name: Red Beans & Rice Jar
+  meal: dinner
+  type: rice-meal
+  uses: [red-beans-rice-mix, cajun-seasoning]
+  main_staple: rice
+  shelf: standard
+  label: "RED BEANS & RICE · soak · boil beans hard 10 min · simmer 1½ hr · rice in 3 c water 20 min"
+  layers:
+    - {item: dried red kidney beans, qty: 1, unit: cup}
+    - {item: bay leaves, qty: 2, unit: count}
+    - {item: Cajun-Style Seasoning, qty: 2, unit: tsp}
+    - {item: Red Beans & Rice Skillet Mix, qty: "1 3/4", unit: cup}
+  liquid: {item: water, qty: 3, unit: cup}
+  cook_stovetop:
+    - Lift out the rice mix. Soak the beans overnight, drain, cover with 6 cups fresh water and boil hard 10 minutes.
+    - Add the bay leaves and Cajun seasoning and simmer, partly covered, 1–1½ hours until creamy. Mash some against the pot.
+    - Brown the sausage in a large skillet, add 3 cups water and the rice mix and bring to a boil. Cover and simmer on low 20 minutes.
+    - Remove the bay leaves and serve the beans over the sausage rice.
+  cook_slow:
+    - Soak the beans and boil them hard 10 minutes in fresh water first. This step is a must for kidney beans.
+    - Cook the beans in 5 cups water with the bay leaves, Cajun seasoning and browned sausage on LOW 7–8 hours.
+    - Cook the rice mix in 3 cups water on the stove as above and serve the beans over it.
+  add_ins:
+    - 12 oz smoked sausage, sliced
+
+- id: spanish-style-rice-beans-jar
+  kind: jar-meal
+  name: Spanish-Style Rice & Beans Jar
+  meal: dinner
+  type: rice-meal
+  uses: [spanish-rice-mix, taco-seasoning]
+  main_staple: rice
+  shelf: standard
+  label: "SPANISH RICE & BEANS · toast in 2 tbsp oil · 3½ c water + tomatoes · 20 min · add beans"
+  layers:
+    - {item: Spanish-Style Tomato Rice Mix, qty: "2 1/4", unit: cup}
+    - {item: Taco Seasoning Mix, qty: 1, unit: tbsp}
+    - {item: dried bell pepper flakes, qty: 2, unit: tbsp}
+    - {item: dried sweet corn, qty: "1/3", unit: cup}
+  liquid: {item: water, qty: "3 1/2", unit: cup}
+  cook_stovetop:
+    - Heat the oil in a large skillet and toast the rice mix, stirring, 3–4 minutes.
+    - Add the rest of the jar, the tomatoes and the water and bring to a boil.
+    - Cover and simmer on low 20 minutes. Stir in the beans, cover and rest 5 minutes, then fluff.
+  cook_slow:
+    - Slow cooker not recommended. The rice turns mushy. Cook on the stove as above.
+  add_ins:
+    - 2 tbsp vegetable oil
+    - 14½ oz canned diced tomatoes with juice
+    - 15 oz canned black or pinto beans, drained
+    - 1 lb browned ground beef or chicken (optional)
+
+- id: chicken-rice-casserole-jar
+  kind: jar-meal
+  name: Chicken & Rice Casserole Jar
+  meal: dinner
+  type: baked-meal
+  uses: [chicken-rice-casserole-base, poultry-seasoning]
+  main_staple: rice
+  shelf: standard
+  label: "CHICKEN & RICE BAKE · 2½ c water + 1½ lb chicken · covered 9x13 375°F 1 hr"
+  layers:
+    - {item: Baked Chicken & Rice Casserole Base, qty: "1 3/4", unit: cup}
+    - {item: dried sliced mushrooms, qty: "1/3", unit: cup}
+    - {item: dehydrated mixed vegetable flakes, qty: "1/4", unit: cup}
+    - {item: Poultry Seasoning, qty: 1, unit: tsp}
+  liquid: {item: water, qty: "2 1/2", unit: cup}
+  cook_stovetop:
+    - Lift out the poultry seasoning. Heat the oven to 375°F and butter a 9x13-inch baking dish.
+    - Whisk the sauce packet into the water, stir in the rice, mushrooms and vegetables, and pour into the dish.
+    - Rub the chicken with the poultry seasoning, lay it on top and dot with the butter.
+    - Cover tightly with foil and bake 1 hour, until the chicken reaches 165°F and the rice is tender. Rest 10 minutes.
+  cook_slow:
+    - Slow cooker not recommended for the rice. Bake as above.
+  add_ins:
+    - 1½ lb boneless chicken thighs or breasts
+    - 2 tbsp butter
+
+- id: cheesy-macaroni-jar
+  kind: jar-meal
+  name: Cheesy Macaroni Jar
+  meal: dinner
+  type: pasta-meal
+  uses: [cheese-sauce]
+  main_staple: macaroni
+  shelf: short
+  label: "CHEESY MACARONI · macaroni in 4½ c boiling water · cheese bag + 1 c water + 3 tbsp butter"
+  layers:
+    - {item: Cheese Sauce Mix, qty: "3/4", unit: cup}
+    - {item: plain dry bread crumbs, qty: "1/3", unit: cup}
+    - {item: elbow macaroni, qty: "2 3/4", unit: cup}
+  liquid: {item: water, qty: "5 1/2", unit: cup}
+  cook_stovetop:
+    - Lift out the cheese bag and the crumbs. Whisk the cheese mix into 1 cup cold water until smooth.
+    - Bring 4½ cups water to a boil in a large pot, add the macaroni and simmer 9–11 minutes, stirring often, until tender. Do not drain.
+    - Stir in the cheese mixture and butter and simmer 3–4 minutes, stirring, until thick and creamy.
+    - For a crisp top, spoon into a buttered dish, sprinkle with the crumbs and broil 2–3 minutes.
+  cook_slow:
+    - Grease the slow cooker. Stir in the macaroni, the cheese mix whisked into the water, and the butter.
+    - Cook on LOW 2½–3 hours, stirring once, until the macaroni is tender. Top with the crumbs.
+  add_ins:
+    - 3 tbsp butter
+    - 1 cup diced ham or cooked broccoli (optional)
+
+- id: shepherds-pie-skillet-jar
+  kind: jar-meal
+  name: Shepherd's-Pie-Style Skillet Jar
+  meal: dinner
+  type: skillet-meal
+  uses: [shepherds-pie-potato-topping, brown-gravy]
+  main_staple: potato flakes
+  shelf: standard
+  label: "SHEPHERD'S PIE SKILLET · 1 lb beef + gravy in 2 c water · potato top 2 c boiling water · 400°F 20 min"
+  layers:
+    - {item: Toasted Brown Gravy Mix, qty: "1/3", unit: cup}
+    - {item: dehydrated mixed vegetable flakes, qty: "1/2", unit: cup}
+    - {item: dried minced onion, qty: 1, unit: tbsp}
+    - {item: Shepherd's Pie-Style Mashed Potato Topping Mix, qty: 2, unit: cup}
+  liquid: {item: water, qty: 4, unit: cup}
+  cook_stovetop:
+    - Lift out the potato mix. Heat the oven to 400°F. Brown the beef in a 10-inch oven-safe skillet and drain.
+    - Whisk the gravy mix into 2 cups cold water, pour over the beef with the vegetables and onion, and simmer 10 minutes, stirring, until thick.
+    - Stir the butter into 2 cups boiling water, then stir in the potato mix until fluffy.
+    - Spread the potatoes over the filling, rough up the top with a fork and bake 20 minutes, until lightly browned.
+  cook_slow:
+    - Cook the browned beef, gravy mix whisked into 2 cups water, vegetables and onion on LOW 4–6 hours.
+    - Make the potatoes as above, spread them over the filling, cover and cook 30 minutes on HIGH.
+  add_ins:
+    - 1 lb ground beef or lamb
+    - 3 tbsp butter
+
+- id: tuna-noodle-skillet-jar
+  kind: jar-meal
+  name: Tuna Noodle Skillet Jar
+  meal: dinner
+  type: pasta-meal
+  uses: [cream-of-soup-mix]
+  main_staple: egg noodles
+  shelf: standard
+  label: "TUNA NOODLE SKILLET · sauce in 4 c water · noodles 10 min · tuna + peas + 2 tbsp butter"
+  layers:
+    - {item: Cream-of Soup Mix, qty: "2/3", unit: cup}
+    - {item: dried parsley, qty: 1, unit: tbsp}
+    - {item: dried dill weed, qty: "1/2", unit: tsp}
+    - {item: wide egg noodles, qty: 3, unit: cup}
+  liquid: {item: water, qty: 4, unit: cup}
+  cook_stovetop:
+    - Lift out the noodles. Whisk the rest of the jar into the cold water in a large skillet.
+    - Bring to a boil, stirring, then stir in the noodles. Cover and simmer 10 minutes, stirring now and then.
+    - Add the tuna, peas and butter and cook 3 minutes more, until hot and creamy.
+  cook_slow:
+    - Slow cooker not recommended. The noodles turn soft. Cook in the skillet as above.
+  add_ins:
+    - 10 oz canned tuna, drained
+    - 1 cup frozen peas
+    - 2 tbsp butter
+
+- id: chicken-fried-rice-jar
+  kind: jar-meal
+  name: Chicken Fried Rice Jar
+  meal: dinner
+  type: rice-meal
+  uses: [chicken-fried-rice-base, fried-rice-seasoning]
+  main_staple: rice
+  shelf: standard
+  label: "CHICKEN FRIED RICE · rice in 4 c water 20 min · chill · stir-fry with eggs + chicken"
+  layers:
+    - {item: Chicken Fried Rice Starter Mix, qty: "2 1/2", unit: cup}
+    - {item: dried bell pepper flakes, qty: 1, unit: tbsp}
+    - {item: Fried Rice Seasoning, qty: 1, unit: tbsp}
+  liquid: {item: water, qty: 4, unit: cup}
+  cook_stovetop:
+    - Lift out the fried rice seasoning. Bring the water to a boil, add the rest of the jar, cover and simmer on low 20 minutes.
+    - Spread the rice on a tray and chill at least 1 hour, or overnight.
+    - Heat the oil in a large skillet, scramble the eggs and set aside. Stir-fry the peas 2 minutes.
+    - Add the rice, chicken and fried rice seasoning and stir-fry 5 minutes until hot. Stir in the eggs and soy sauce.
+  cook_slow:
+    - Slow cooker not recommended. Fried rice needs a hot skillet. Cook as above.
+  add_ins:
+    - 2 tbsp vegetable oil
+    - 2 large eggs
+    - 2 cups cooked diced chicken
+    - 1 cup frozen peas
+    - 3 tbsp soy sauce
+
+- id: beefy-noodle-skillet-jar
+  kind: jar-meal
+  name: Beefy Noodle Skillet Jar
+  meal: dinner
+  type: skillet-meal
+  uses: [beefy-noodle-skillet-base, italian-seasoning]
+  main_staple: macaroni
+  shelf: standard
+  label: "BEEFY NOODLE SKILLET · 1 lb beef + 3 c water + 15 oz tomato sauce · macaroni 12 min"
+  layers:
+    - {item: Beefy Tomato Macaroni Skillet Kit, qty: "2 1/4", unit: cup}
+    - {item: dried bell pepper flakes, qty: 2, unit: tbsp}
+    - {item: Italian Herb Seasoning Blend, qty: 1, unit: tsp}
+  liquid: {item: water, qty: 3, unit: cup}
+  cook_stovetop:
+    - Lift out the macaroni. Brown the beef in a large skillet and drain.
+    - Stir in the seasoning packet, pepper flakes, herb blend, water and tomato sauce and bring to a boil.
+    - Add the macaroni, cover and simmer 12 minutes, stirring twice, until tender.
+    - Uncover, sprinkle with cheese if you like and let stand 3 minutes to thicken.
+  cook_slow:
+    - Cook the browned beef, seasoning packet, pepper flakes, herb blend, tomato sauce and 2 cups water on LOW 4 hours.
+    - Stir in the macaroni and 1 cup hot water and cook on HIGH 30 minutes, until tender.
+  add_ins:
+    - 1 lb ground beef
+    - 15 oz canned tomato sauce
+    - 1 cup shredded cheddar cheese (optional)
+
+- id: sweet-sour-rice-jar
+  kind: jar-meal
+  name: Sweet & Sour Chicken Rice Jar
+  meal: dinner
+  type: rice-meal
+  uses: [sweet-sour-rice-base]
+  main_staple: rice
+  shelf: standard
+  label: "SWEET & SOUR CHICKEN RICE · rice in 3¼ c water 20 min · sauce + pineapple + chicken 5 min"
+  layers:
+    - {item: Sweet & Sour Rice Skillet Kit, qty: 2, unit: cup}
+    - {item: dried carrot flakes, qty: 2, unit: tbsp}
+    - {item: dried bell pepper flakes, qty: 2, unit: tbsp}
+  liquid: {item: water, qty: "3 1/4", unit: cup}
+  cook_stovetop:
+    - Lift out the sauce packet. Boil the water, add the rice, carrots and pepper flakes, cover and simmer on low 20 minutes.
+    - Whisk the sauce packet with the vinegar, soy sauce and pineapple juice in a skillet.
+    - Add the pineapple and chicken and simmer, stirring, until thick and glossy, about 5 minutes.
+    - Serve the sauce over the rice.
+  cook_slow:
+    - Cook 1½ lb raw chicken pieces with the sauce packet whisked into the vinegar, soy sauce and pineapple juice on LOW 4–5 hours. Stir in the pineapple.
+    - Cook the rice on the stove as above and serve the chicken over it.
+  add_ins:
+    - ⅓ cup cider vinegar
+    - 20 oz canned pineapple chunks with juice
+    - 2 tbsp soy sauce
+    - 2 cups cubed cooked chicken, or 1½ lb raw chicken for the slow cooker
+
+- id: ham-potato-scallop-jar
+  kind: jar-meal
+  name: Ham & Potato Scallop Jar
+  meal: dinner
+  type: baked-meal
+  uses: [white-sauce]
+  main_staple: potatoes
+  shelf: standard
+  label: "HAM & POTATO SCALLOP · sauce 4 tbsp butter + 3 c water · 2 c ham · 8x8 400°F 45–50 min"
+  layers:
+    - {item: White Sauce (Béchamel-Style) Mix, qty: "2/3", unit: cup}
+    - {item: dried minced onion, qty: 1, unit: tbsp}
+    - {item: dried parsley, qty: 1, unit: tbsp}
+    - {item: dry mustard, qty: "1/2", unit: tsp}
+    - {item: dehydrated sliced potatoes, qty: 3, unit: cup}
+  liquid: {item: water, qty: 3, unit: cup}
+  cook_stovetop:
+    - Lift out the potatoes. Heat the oven to 400°F and butter an 8-inch square baking dish. Spread the potatoes and ham in the dish.
+    - Melt the butter in a saucepan, stir in the rest of the jar and cook 1 minute.
+    - Slowly whisk in the water and simmer 3 minutes, whisking, until smooth. Pour over the potatoes.
+    - Cover with foil and bake 30 minutes, then uncover and bake 15–20 minutes more, until tender and golden.
+  cook_slow:
+    - Make the sauce as above. Layer the potatoes and ham in a greased slow cooker and pour the sauce over.
+    - Cook on LOW 5–6 hours, until the potatoes are tender.
+  add_ins:
+    - 4 tbsp butter
+    - 2 cups diced cooked ham
+
+- id: chili-cornbread-pie-jar
+  kind: jar-meal
+  name: Cornbread-Topped Chili Pie Jar
+  meal: dinner
+  type: baked-meal
+  uses: [chili-pie-cornbread-topping, chili-seasoning]
+  main_staple: cornmeal
+  shelf: short
+  label: "CHILI PIE · chili 1 lb beef + beans + sauce + 1 c water · cornbread top · 400°F 20–25 min"
+  layers:
+    - {item: Chili Seasoning Mix, qty: "1/3", unit: cup}
+    - {item: dried minced onion, qty: 1, unit: tbsp}
+    - {item: dried bell pepper flakes, qty: 1, unit: tbsp}
+    - {item: Cornbread-Topped Chili Pie Mix, qty: "2 1/3", unit: cup}
+  liquid: {item: water, qty: "1 2/3", unit: cup}
+  cook_stovetop:
+    - Lift out the cornbread mix. Heat the oven to 400°F. Brown the beef in a 10-inch oven-safe skillet and drain.
+    - Stir in the chili seasoning, onion, pepper flakes, tomato sauce, beans and 1 cup water. Simmer 15 minutes.
+    - Stir the cornbread mix with the egg, ⅔ cup water and the oil just until moistened, then spread over the hot chili.
+    - Bake 20–25 minutes, until the cornbread is golden and a pick comes out clean.
+  cook_slow:
+    - Cook the chili (browned beef, seasoning, onion, pepper flakes, tomato sauce, beans and 1 cup water) on LOW 6 hours.
+    - Pour the hot chili into an oven-safe skillet, top with the cornbread batter and bake as above.
+  add_ins:
+    - 1 lb ground beef
+    - 15 oz canned tomato sauce
+    - 30 oz canned kidney or pinto beans, drained
+    - 1 large egg
+    - 3 tbsp vegetable oil
+
+- id: pot-roast-noodles-jar
+  kind: jar-meal
+  name: Pot-Roast Gravy & Noodles Jar
+  meal: dinner
+  type: pasta-meal
+  uses: [pot-roast-gravy-noodles-base, onion-soup-mix]
+  main_staple: egg noodles
+  shelf: standard
+  label: "POT ROAST & NOODLES · gravy in 5 c water · noodles 10–12 min · 3 c shredded roast"
+  layers:
+    - {item: Pot Roast Brown Gravy & Noodles Base, qty: "1/2", unit: cup}
+    - {item: Savory Onion Soup Mix, qty: "1/4", unit: cup}
+    - {item: dried sliced mushrooms, qty: "1/3", unit: cup}
+    - {item: wide egg noodles, qty: "2 3/4", unit: cup}
+  liquid: {item: water, qty: 5, unit: cup}
+  cook_stovetop:
+    - Lift out the noodles. Whisk the gravy base and onion soup mix into the cold water in a large pot and add the mushrooms.
+    - Bring to a boil, stirring, and simmer 5 minutes until smooth.
+    - Stir in the noodles, cover and simmer 10–12 minutes, stirring now and then, until tender.
+    - Stir in the shredded roast and heat through.
+  cook_slow:
+    - Rub a 2½–3 lb chuck roast with the onion soup mix and cook with the mushrooms and 1 cup water on LOW 8–9 hours. Shred the meat.
+    - Whisk the gravy base into 4 cups cold water with the cooking juices, bring to a boil and cook the noodles in it as above. Stir in the meat.
+  add_ins:
+    - 3 cups cooked shredded pot roast, or a 2½–3 lb chuck roast for the slow cooker
+    - buttered green beans on the side

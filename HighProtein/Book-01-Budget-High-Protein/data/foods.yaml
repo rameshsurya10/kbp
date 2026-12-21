@@ -1,0 +1,148 @@
+# Controlled ingredient vocabulary. Every recipe ingredient's `food:` must be one of these keys.
+# `usda` = the USDA FoodData Central SR Legacy description it maps to (matched to an fdcId by
+# tools/usda_build.py). Weights in recipes are always the AS-USED state named here
+# (raw meat = raw weight; dry beans/grains = dry weight; canned = drained unless noted).
+
+# --- eggs & dairy ---
+egg:                 {usda: "Egg, whole, raw, fresh"}
+egg_white:           {usda: "Egg, white, raw, fresh"}
+cottage_cheese_2:    {usda: "Cheese, cottage, lowfat, 2% milkfat"}
+greek_yogurt_nonfat: {usda: "Yogurt, Greek, plain, nonfat"}
+milk_2:              {usda: "Milk, reduced fat, fluid, 2% milkfat, with added vitamin A and vitamin D"}
+milk_skim:           {usda: "Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)"}
+cheddar:             {usda: "Cheese, cheddar"}
+mozzarella_part_skim: {usda: "Cheese, mozzarella, part skim milk"}
+parmesan:            {usda: "Cheese, parmesan, grated"}
+feta:                {usda: "Cheese, feta"}
+cream_cheese_light:  {usda: "Cheese, cream, low fat"}
+butter:              {usda: "Butter, salted"}
+sour_cream_light:    {usda: "Cream, sour, reduced fat, cultured"}
+nonfat_dry_milk:     {usda: "Milk, dry, nonfat, instant, with added vitamin A and vitamin D"}
+
+# --- poultry (raw) ---
+chicken_breast:      {usda: "Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw"}
+chicken_thigh:       {usda: "Chicken, broilers or fryers, dark meat, thigh, meat only, raw"}
+ground_turkey_93:    {usda: "Turkey, ground, 93% lean, 7% fat, raw"}
+turkey_breast_deli:  {usda: "Turkey breast, sliced, prepackaged"}
+rotisserie_chicken:  {usda: "Chicken, broilers or fryers, meat only, cooked, roasted"}
+
+# --- beef & pork (raw) ---
+ground_beef_93:      {usda: "Beef, ground, 93% lean meat / 7% fat, raw"}
+ground_beef_85:      {usda: "Beef, ground, 85% lean meat / 15% fat, raw"}
+beef_sirloin:        {usda: "Beef, top sirloin, steak, separable lean only, trimmed to 1/8\" fat, choice, raw"}
+beef_chuck_roast:    {usda: "Beef, chuck, arm pot roast, separable lean only, trimmed to 1/8\" fat, all grades, raw"}
+pork_tenderloin:     {usda: "Pork, fresh, loin, tenderloin, separable lean only, raw"}
+pork_loin_chop:      {usda: "Pork, fresh, loin, center loin (chops), bone-in, separable lean only, raw"}
+ham_lean:            {usda: "Ham, sliced, regular (approximately 11% fat)"}
+turkey_bacon:        {usda: "Bacon, turkey, unprepared"}
+
+# --- fish & seafood ---
+tuna_canned_water:   {usda: "Fish, tuna, light, canned in water, drained solids"}
+salmon_canned:       {usda: "Fish, salmon, pink, canned, total can contents"}
+salmon_fillet:       {usda: "Fish, salmon, Atlantic, farmed, raw"}
+tilapia:             {usda: "Fish, tilapia, raw"}
+cod:                 {usda: "Fish, cod, Atlantic, raw"}
+shrimp:              {usda: "Crustaceans, shrimp, raw"}
+sardines_canned:     {usda: "Fish, sardine, Atlantic, canned in oil, drained solids with bone"}
+
+# --- beans, lentils, soy (dry unless "canned") ---
+lentils_dry:         {usda: "Lentils, raw"}
+red_lentils_dry:     {usda: "Lentils, pink or red, raw"}
+black_beans_canned:  {usda: "Beans, black, mature seeds, canned, low sodium"}
+chickpeas_canned:    {usda: "Chickpeas (garbanzo beans, bengal gram), mature seeds, canned, drained, rinsed in tap water"}
+kidney_beans_canned: {usda: "Beans, kidney, red, mature seeds, canned, drained solids"}
+pinto_beans_canned:  {usda: "Beans, pinto, canned, drained solids"}
+white_beans_canned:  {usda: "Beans, white, mature seeds, canned"}
+split_peas_dry:      {usda: "Peas, green, split, mature seeds, raw"}
+edamame_frozen:      {usda: "Edamame, frozen, unprepared"}
+tofu_firm:           {usda: "Tofu, firm, prepared with calcium sulfate and magnesium chloride (nigari)"}
+peanut_butter:       {usda: "Peanut butter, smooth style, without salt"}
+powdered_peanut_butter: {usda: "Peanut flour, defatted"}
+
+# --- grains & starches (dry) ---
+rolled_oats:         {usda: "Oats"}
+brown_rice_dry:      {usda: "Rice, brown, long-grain, raw"}
+white_rice_dry:      {usda: "Rice, white, long-grain, regular, raw, enriched"}
+quinoa_dry:          {usda: "Quinoa, uncooked"}
+pasta_dry:           {usda: "Pasta, dry, enriched"}
+whole_wheat_pasta_dry: {usda: "Pasta, whole-wheat, dry"}
+egg_noodles_dry:     {usda: "Noodles, egg, dry, enriched"}
+flour_ap:            {usda: "Wheat flour, white, all-purpose, enriched, bleached"}
+flour_whole_wheat:   {usda: "Wheat flour, whole-grain"}
+tortilla_flour:      {usda: "Tortillas, ready-to-bake or -fry, flour, refrigerated"}
+tortilla_corn:       {usda: "Tortillas, ready-to-bake or -fry, corn"}
+bread_whole_wheat:   {usda: "Bread, whole-wheat, commercially prepared"}
+english_muffin:      {usda: "Muffins, English, whole-wheat"}
+potato:              {usda: "Potatoes, flesh and skin, raw"}
+sweet_potato:        {usda: "Sweet potato, raw, unprepared"}
+breadcrumbs:         {usda: "Bread, crumbs, dry, grated, plain"}
+cornmeal:            {usda: "Cornmeal, whole-grain, yellow"}
+baking_powder:       {usda: "Leavening agents, baking powder, double-acting, sodium aluminum sulfate"}
+
+# --- vegetables (raw) ---
+onion:               {usda: "Onions, raw"}
+garlic:              {usda: "Garlic, raw"}
+bell_pepper:         {usda: "Peppers, sweet, red, raw"}
+carrot:              {usda: "Carrots, raw"}
+celery:              {usda: "Celery, raw"}
+spinach:             {usda: "Spinach, raw"}
+kale:                {usda: "Kale, raw"}
+broccoli:            {usda: "Broccoli, raw"}
+broccoli_frozen:     {usda: "Broccoli, frozen, chopped, unprepared"}
+mixed_veg_frozen:    {usda: "Vegetables, mixed, frozen, unprepared"}
+peas_frozen:         {usda: "Peas, green, frozen, unprepared"}
+corn_frozen:         {usda: "Corn, sweet, yellow, frozen, kernels cut off cob, unprepared"}
+green_beans:         {usda: "Beans, snap, green, raw"}
+zucchini:            {usda: "Squash, summer, zucchini, includes skin, raw"}
+mushrooms:           {usda: "Mushrooms, white, raw"}
+tomato:              {usda: "Tomatoes, red, ripe, raw, year round average"}
+tomatoes_canned:     {usda: "Tomatoes, red, ripe, canned, packed in tomato juice"}
+tomato_paste:        {usda: "Tomato products, canned, paste, without salt added"}
+tomato_sauce:        {usda: "Tomato products, canned, sauce"}
+salsa:               {usda: "Sauce, salsa, ready-to-serve"}
+cabbage:             {usda: "Cabbage, raw"}
+cucumber:            {usda: "Cucumber, with peel, raw"}
+lettuce_romaine:     {usda: "Lettuce, cos or romaine, raw"}
+avocado:             {usda: "Avocados, raw, all commercial varieties"}
+lemon_juice:         {usda: "Lemon juice, raw"}
+lime_juice:          {usda: "Lime juice, raw"}
+green_onion:         {usda: "Onions, spring or scallions (includes tops and bulb), raw"}
+cilantro:            {usda: "Coriander (cilantro) leaves, raw"}
+jalapeno:            {usda: "Peppers, jalapeno, raw"}
+
+# --- fruit ---
+banana:              {usda: "Bananas, raw"}
+blueberries_frozen:  {usda: "Blueberries, frozen, unsweetened"}
+strawberries:        {usda: "Strawberries, raw"}
+apple:               {usda: "Apples, raw, with skin"}
+raisins:             {usda: "Raisins, dark, seedless"}
+applesauce:          {usda: "Applesauce, canned, unsweetened, without added ascorbic acid"}
+
+# --- fats, nuts, seeds ---
+olive_oil:           {usda: "Oil, olive, salad or cooking"}
+vegetable_oil:       {usda: "Oil, canola"}
+cooking_spray:       {usda: "Oil, canola"}            # count as ~1 g per spray serving
+almonds:             {usda: "Nuts, almonds"}
+chia_seeds:          {usda: "Seeds, chia seeds, dried"}
+sunflower_seeds:     {usda: "Seeds, sunflower seed kernels, dried"}
+mayonnaise_light:    {usda: "Salad dressing, mayonnaise, light"}
+
+# --- sweeteners, flavor, liquids ---
+honey:               {usda: "Honey"}
+maple_syrup:         {usda: "Syrups, maple"}
+brown_sugar:         {usda: "Sugars, brown"}
+sugar:               {usda: "Sugars, granulated"}
+cocoa_powder:        {usda: "Cocoa, dry powder, unsweetened"}
+chocolate_chips:     {usda: "Candies, semisweet chocolate"}
+vanilla:             {usda: "Vanilla extract"}
+soy_sauce_low_sodium: {usda: "Soy sauce made from soy (tamari)"}
+chicken_broth_low_sodium: {usda: "Soup, chicken broth, less/reduced sodium, ready to serve"}
+beef_broth_low_sodium: {usda: "Soup, beef broth, less/reduced sodium, ready to serve"}
+vinegar:             {usda: "Vinegar, cider"}
+mustard:             {usda: "Mustard, prepared, yellow"}
+hot_sauce:           {usda: "Sauce, ready-to-serve, pepper or hot"}
+bbq_sauce:           {usda: "Sauce, barbecue"}
+ketchup:             {usda: "Catsup"}
+salt:                {usda: "Salt, table"}
+spices:              {usda: null}   # dried herbs & ground spices: treated as 0 kcal/0 g macros (amounts are tiny)
+water:               {usda: null}

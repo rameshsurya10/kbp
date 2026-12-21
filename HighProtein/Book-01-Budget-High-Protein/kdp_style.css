@@ -1,0 +1,107 @@
+/* The Budget High-Protein Cookbook — print styles, 8.5 × 11 in, standard colour.
+   @font-face rules are injected by generate_book.py with absolute paths to kbp/fonts. */
+:root { --ink:#2b2119; --red:#9c3d2b; --sage:#e3ead8; --sage-ink:#5d7150; --cream:#faf6ee; --walnut:#6b4a33; --butter:#f3dc93; }
+
+@page {
+  size: 8.5in 11in;
+  margin: 0.6in 0.5in 0.6in 0.75in;              /* top, outside, bottom, inside (right page) */
+  @top-center { content: "The Budget High-Protein Cookbook"; font-family: "Montserrat"; font-size: 7.5pt; letter-spacing: .1em; color: #8a7a6a; }
+  @bottom-center { content: counter(page); font-family: "Montserrat"; font-size: 9pt; color: var(--walnut); }
+}
+@page :left { margin: 0.6in 0.75in 0.6in 0.5in; }
+@page :blank { @top-center { content: none; } }
+@page opener { @top-center { content: none; } @bottom-center { content: none; } }
+
+html { font-family: "Gentium Book Basic", "Noto Serif", Georgia, serif; font-size: 11pt; line-height: 1.38; color: var(--ink); }
+body { margin: 0; }
+h1 { font-family: "Playfair Display", serif; font-size: 30pt; color: var(--red); margin: 0 0 .15in; break-before: right; string-set: chapter content(); }
+h2 { font-family: "Playfair Display", serif; font-size: 22pt; line-height: 1.1; margin: 0 0 .08in; padding-bottom: .07in; border-bottom: 2.5pt solid var(--red); }
+h3 { font-family: "Montserrat", sans-serif; font-size: 10pt; text-transform: uppercase; letter-spacing: .12em; color: var(--red); margin: .13in 0 .04in; }
+
+/* chapter opener: a full page of art inside the margins (no bleed) */
+.opener { page: opener; break-before: left; text-align: center; }   /* art on the left page… */
+.opener + h1 { break-before: right; }                                  /* …chapter title opposite */
+.opener img { width: 100%; max-height: 9.3in; object-fit: contain; }
+
+.recipe { break-before: page; }
+.recipe-meta { font-family: "Montserrat", sans-serif; font-size: 8.8pt; color: var(--walnut); margin-bottom: .08in; }
+.recipe-meta p, .hero p { margin: 0; }
+.hero { margin: .02in 0 .08in; }
+.hero img { width: 100%; max-height: 3.0in; object-fit: cover; border-radius: 4pt; }
+
+table { border-collapse: collapse; width: 100%; margin: .03in 0 .08in; font-size: 10.5pt; }
+th { font-family: "Montserrat", sans-serif; font-size: 8pt; text-transform: uppercase; letter-spacing: .06em; color: var(--walnut); border-bottom: 1.5pt solid var(--red); padding: 3pt 5pt; }
+td { border-bottom: .5pt solid #d8cfc0; padding: 3pt 5pt; vertical-align: top; }
+.jarmeal th:first-child, .jarmeal td:first-child { width: .5in; text-align: center; font-family: "Montserrat"; font-weight: bold; color: var(--red); }
+.jarmeal table { table-layout: fixed; }
+
+ol { margin: .03in 0 .06in .18in; padding-left: .1in; }
+li { margin-bottom: 2.5pt; }
+
+.cols { display: table; width: 100%; table-layout: fixed; border-spacing: 0; }
+.cols > .col-main, .cols > .col-side, .cols > .col-half { display: table-cell; vertical-align: top; }
+.col-main { width: 57%; padding-right: .22in; } .col-side { width: 43%; }
+.jarmeal .col-main { width: 52%; } .jarmeal .col-side { width: 48%; }
+.col-half { width: 50%; } .col-half + .col-half { padding-left: .2in; }
+
+.storage { background: var(--sage); border-left: 4pt solid var(--sage-ink); padding: 6pt 9pt; margin: .04in 0 .08in; break-inside: avoid; }
+.tomake { background: var(--cream); border: .8pt solid #e2d6c2; border-left: 5pt solid var(--red); padding: 6pt 10pt; margin: .03in 0 .08in; break-inside: avoid; }
+.storage p, .tomake p { margin: 3pt 0; }
+.label-line { border: 1.2pt dashed var(--walnut); background: #fffdf8; padding: 6pt 9pt; font-family: "Montserrat", sans-serif; font-size: 8.5pt; margin: .08in 0 .06in; break-inside: avoid; }
+.label-line p, .usedin p { margin: 0; }
+.usedin { font-size: 9.5pt; font-style: italic; color: var(--walnut); }
+.jar-figure { text-align: center; } .jar-figure img { width: 2.9in; }
+.col-side .label-line { font-size: 8pt; }
+
+/* back matter */
+.label-sheet { display: block; }   /* not flex: WeasyPrint lets flex rows run past the page bottom (KDP margin error, 2026-12-01) */
+.jar-label { display: inline-block; vertical-align: top; margin: 0 .12in .12in 0; width: 2.4in; height: 1.45in; border: 1.2pt dashed var(--walnut); border-radius: 6pt; padding: 6pt 8pt; font-family: "Montserrat"; font-size: 7.5pt; break-inside: avoid; }
+.jl-name { font-family: "Playfair Display"; font-size: 11pt; color: var(--red); margin-bottom: 3pt; }
+.jl-date { margin-top: 4pt; color: var(--walnut); }
+/* jar-meal pages must fit on one page: smaller hero + diagram */
+.jarmeal .hero img { max-height: 2.25in; }
+.jarmeal .jar-figure img { width: 2.45in; }
+.jarmeal h3 { margin-top: .09in; }
+
+/* front matter */
+.titlepage { page: opener; break-after: page; text-align: center; padding-top: 2.6in; }
+.titlepage p:first-child { font-family: "Playfair Display"; font-size: 34pt; color: var(--red); line-height: 1.1; }
+.copyright { page: opener; break-after: page; font-size: 9pt; padding-top: 5in; }
+/* headline-mix pages carry a photo: keep it short enough that the recipe fits one page */
+.recipe:not(.jarmeal) .hero img { max-height: 2.35in; }
+
+/* jar-meal one-page layout: photo beside the jar diagram */
+.jarmeal .toprow .col-main { width: 58%; }
+.jarmeal .toprow .col-side { width: 42%; }
+.jarmeal .toprow .hero img { max-height: 2.45in; height: 2.45in; object-fit: cover; }
+.jarmeal .toprow .jar-figure img { width: 2.6in; }
+.jarmeal .tomake { padding: 5pt 8pt; font-size: 10pt; }
+.jarmeal .tomake li { margin-bottom: 1.5pt; }
+
+/* ---- High-protein recipe pages ---- */
+.recipe .intro { font-style: italic; color: var(--walnut); margin: 0 0 .06in; }
+.recipe .intro p { margin: 0; }
+.recipe .hero img { max-height: 3.1in; height: 3.1in; object-fit: cover; }
+.recipe ul { margin: .02in 0 .06in; padding-left: .18in; }
+.recipe li { margin: 0 0 .02in; }
+.recipe ol { margin: .02in 0; padding-left: .22in; }
+.recipe ol li { margin: 0 0 .05in; }
+.macros { background: var(--sage); border-radius: 6pt; padding: 8pt 10pt; font-family: "Montserrat", sans-serif; break-inside: avoid; }
+.macros h4 { font-family: "Montserrat", sans-serif; font-size: 8.5pt; letter-spacing: .14em; text-transform: uppercase; color: var(--sage-ink); margin: 0 0 4pt; }
+.macros p { margin: 0; }
+.macros .big { display: block; font-family: "Playfair Display", serif; font-size: 28pt; line-height: 1; color: var(--red); }
+.macros .biglabel { display: block; font-size: 8pt; text-transform: uppercase; letter-spacing: .08em; color: var(--sage-ink); margin-bottom: 5pt; }
+.macros table { width: 100%; border-collapse: collapse; font-size: 9pt; }
+.macros td { padding: 2pt 0; border-top: .5pt solid #c9d3bd; }
+.recipe .tip { margin-top: .1in; font-size: 9.5pt; background: var(--cream); border-left: 3pt solid var(--butter); padding: 6pt 8pt; break-inside: avoid; }
+.recipe .tip p { margin: 0; }
+.glance table { width: 100%; border-collapse: collapse; font-size: 9pt; font-family: "Montserrat", sans-serif; }
+.glance td, .glance th { padding: 2.5pt 4pt; border-bottom: .5pt solid #ddd3c2; }
+.glance th { text-align: left; color: var(--red); }
+
+/* fit every recipe on ONE page (first build spilled ~14 recipes by a few lines) */
+.recipe { font-size: 10pt; line-height: 1.3; }
+.recipe .hero img { max-height: 2.6in; height: 2.6in; }
+.recipe h2 { font-size: 19pt; }
+.recipe h3 { margin: .08in 0 .03in; }
+.recipe ol li { margin: 0 0 .03in; }

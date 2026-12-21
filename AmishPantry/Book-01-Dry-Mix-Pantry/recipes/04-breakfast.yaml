@@ -1,0 +1,530 @@
+- id: scone
+  kind: mix
+  name: Scone Mix
+  chapter: breakfast
+  type: scone
+  yield: about 7½ cups of mix (3 batches)
+  main_staple: flour
+  shelf: standard
+  container: glass jar or airtight canister
+  label: "SCONE MIX · 2½ c mix + 6 tbsp cold butter + 1 egg + ½ c cold water · 400°F 18–20 min"
+  tags: [vegetarian]
+  ingredients:
+    - {item: all-purpose flour, qty: 6, unit: cup, grams: 720}
+    - {item: granulated sugar, qty: "2/3", unit: cup, grams: 132}
+    - {item: instant non-fat dry milk, qty: "3/4", unit: cup, grams: 51}
+    - {item: baking powder, qty: 3, unit: tbsp, grams: 36}
+    - {item: table salt, qty: "1 1/2", unit: tsp, grams: 9}
+  steps:
+    - Whisk everything in a large bowl for a full minute.
+    - Spoon into a clean, dry jar and seal.
+  to_make:
+    add:
+      - {item: cold butter, qty: 6, unit: tbsp}
+      - {item: "large egg, beaten", qty: 1, unit: count}
+      - {item: cold water, qty: "1/2", unit: cup}
+    steps:
+      - Heat the oven to 400°F. Put 2½ cups of mix in a bowl and cut in the butter until crumbly.
+      - Beat the egg with the water and stir in just until a soft dough forms. For cranberry scones, fold in ½ cup dried cranberries.
+      - Pat into an 8-inch round on a lined sheet and cut into 8 wedges.
+      - Bake 18–20 minutes, until golden on top.
+    time: 30 minutes
+    serves: 8 scones
+
+- id: granola
+  kind: mix
+  name: Maple Granola Mix
+  chapter: breakfast
+  type: granola
+  yield: about 10½ cups of mix (3 batches)
+  main_staple: rolled oats
+  shelf: short
+  container: glass jar or storage bag
+  label: "MAPLE GRANOLA · 3½ c mix + ⅓ c maple syrup + ¼ c oil · 300°F 35–40 min, stir twice"
+  tags: [vegetarian]
+  ingredients:
+    - {item: rolled oats, qty: 8, unit: cup, grams: 712}
+    - {item: brown sugar (packed), qty: 1, unit: cup, grams: 213}
+    - {item: chopped pecans, qty: 1, unit: cup, grams: 113}
+    - {item: hulled sunflower seeds, qty: "1/2", unit: cup, grams: 70}
+    - {item: ground cinnamon, qty: 2, unit: tsp, grams: 4}
+    - {item: table salt, qty: 1, unit: tsp, grams: 6}
+  steps:
+    - Stir everything together in a very large bowl until the sugar is evenly spread.
+    - Pack loosely into jars or bags and seal.
+  to_make:
+    add:
+      - {item: maple syrup, qty: "1/3", unit: cup}
+      - {item: vegetable oil, qty: "1/4", unit: cup}
+      - {item: vanilla extract, qty: 1, unit: tsp}
+    steps:
+      - Heat the oven to 300°F and line a large rimmed baking sheet.
+      - Stir the syrup, oil and vanilla together, then toss with 3½ cups of mix until every oat is coated.
+      - Spread thin and bake 35–40 minutes, stirring twice, until golden.
+      - Cool on the pan; it crisps as it cools.
+    time: 50 minutes
+    serves: about 4 cups of granola
+
+- id: breakfast-cookie
+  kind: mix
+  name: Breakfast Cookie Mix
+  chapter: breakfast
+  type: cookie
+  yield: about 12¾ cups of mix (3 batches)
+  main_staple: rolled oats
+  shelf: short
+  container: glass jar or storage bag
+  label: "BREAKFAST COOKIES · 4¼ c mix + ½ c butter + ½ c peanut butter + 2 eggs · 350°F 12–14 min"
+  tags: [vegetarian]
+  ingredients:
+    - {item: rolled oats, qty: 6, unit: cup, grams: 534}
+    - {item: whole wheat flour, qty: 3, unit: cup, grams: 339}
+    - {item: brown sugar (packed), qty: "1 1/2", unit: cup, grams: 320}
+    - {item: raisins, qty: "1 1/2", unit: cup, grams: 224}
+    - {item: hulled sunflower seeds, qty: "3/4", unit: cup, grams: 105}
+    - {item: ground cinnamon, qty: 1, unit: tbsp, grams: 6}
+    - {item: baking soda, qty: "1 1/2", unit: tsp, grams: 9}
+    - {item: table salt, qty: "1 1/2", unit: tsp, grams: 9}
+  steps:
+    - Whisk the flour, soda, salt and cinnamon together first so the soda spreads evenly.
+    - Stir in the oats, sugar, raisins and seeds.
+    - Store sealed; stir the jar well before measuring.
+  to_make:
+    add:
+      - {item: soft butter, qty: "1/2", unit: cup}
+      - {item: peanut butter, qty: "1/2", unit: cup}
+      - {item: "large eggs, beaten", qty: 2, unit: count}
+      - {item: milk, qty: "1/4", unit: cup}
+    steps:
+      - Heat the oven to 350°F. Beat the butter, peanut butter, eggs and milk until smooth.
+      - Stir in 4¼ cups of mix until no dry spots remain.
+      - Drop by ¼-cup scoops onto lined sheets and flatten slightly.
+      - Bake 12–14 minutes, until set at the edges. Cool on the sheet 5 minutes.
+    time: 35 minutes
+    serves: about 18 large cookies
+
+- id: apple-cinnamon-oatmeal
+  kind: mix
+  name: Apple-Cinnamon Oatmeal Mix
+  chapter: breakfast
+  type: cereal
+  yield: about 12 cups of mix (16 servings)
+  main_staple: quick oats
+  shelf: short
+  container: glass jar or airtight canister
+  label: "APPLE-CINNAMON OATMEAL · ¾ c mix + 1 c water · simmer 1–2 min, rest 2 min"
+  tags: [vegetarian]
+  ingredients:
+    - {item: quick oats, qty: 8, unit: cup, grams: 640}
+    - {item: chopped dried apples (store-bought), qty: 2, unit: cup, grams: 170}
+    - {item: brown sugar (packed), qty: 1, unit: cup, grams: 213}
+    - {item: instant non-fat dry milk, qty: 1, unit: cup, grams: 68}
+    - {item: ground cinnamon, qty: 1, unit: tbsp, grams: 6}
+    - {item: table salt, qty: 1, unit: tsp, grams: 6}
+  steps:
+    - Snip any large apple pieces into small bits.
+    - Stir everything together well and store sealed.
+  to_make:
+    add:
+      - {item: water, qty: 1, unit: cup}
+    steps:
+      - Bring the water to a boil in a small pan.
+      - Stir in ¾ cup of mix and simmer 1–2 minutes, stirring.
+      - Take off the heat, cover and let stand 2 minutes before serving.
+    time: 5 minutes
+    serves: 1 serving (multiply for more)
+
+- id: baked-oatmeal
+  kind: mix
+  name: Farmhouse Baked Oatmeal Mix
+  chapter: breakfast
+  type: cereal
+  yield: about 8¼ cups of mix (3 batches)
+  main_staple: rolled oats
+  shelf: short
+  container: glass jar or storage bag
+  label: "BAKED OATMEAL · 2¾ c mix + 2 eggs + 1 c water + ⅓ c melted butter · 8×8 pan 350°F 30–35 min"
+  tags: [vegetarian]
+  ingredients:
+    - {item: rolled oats, qty: 6, unit: cup, grams: 534}
+    - {item: brown sugar (packed), qty: 1, unit: cup, grams: 213}
+    - {item: instant non-fat dry milk, qty: 1, unit: cup, grams: 68}
+    - {item: baking powder, qty: 2, unit: tbsp, grams: 24}
+    - {item: ground cinnamon, qty: 1, unit: tbsp, grams: 6}
+    - {item: table salt, qty: "1 1/2", unit: tsp, grams: 9}
+  steps:
+    - Whisk the dry milk, baking powder, cinnamon and salt into the brown sugar, breaking up lumps.
+    - Stir in the oats and store sealed.
+  to_make:
+    add:
+      - {item: "large eggs, beaten", qty: 2, unit: count}
+      - {item: water, qty: 1, unit: cup}
+      - {item: melted butter, qty: "1/3", unit: cup}
+    steps:
+      - Heat the oven to 350°F and grease an 8×8-inch pan.
+      - Beat the eggs, water and butter, then stir in 2¾ cups of mix.
+      - Pour into the pan and bake 30–35 minutes, until set and golden at the edges.
+      - Serve warm with milk or fruit.
+    time: 45 minutes
+    serves: 6 servings
+
+- id: cornmeal-mush
+  kind: mix
+  name: Cornmeal Mush Mix
+  chapter: breakfast
+  type: cereal
+  yield: about 6¼ cups of mix (6 batches)
+  main_staple: cornmeal
+  shelf: short
+  container: glass jar or airtight canister
+  label: "CORNMEAL MUSH · 1 c mix + 1 c cold water into 3 c boiling · 20 min · chill, slice, fry"
+  tags: [vegetarian]
+  ingredients:
+    - {item: yellow cornmeal, qty: 6, unit: cup, grams: 828}
+    - {item: granulated sugar, qty: "1/4", unit: cup, grams: 50}
+    - {item: table salt, qty: 2, unit: tbsp, grams: 36}
+  steps:
+    - Whisk the cornmeal, sugar and salt together until the salt is evenly spread.
+    - Store sealed in a cool, dark cupboard.
+  to_make:
+    add:
+      - {item: cold water, qty: 1, unit: cup}
+      - {item: boiling water, qty: 3, unit: cup}
+      - {item: butter for frying, qty: 2, unit: tbsp}
+    steps:
+      - Stir 1 cup of mix into the cold water, then whisk it into the boiling water.
+      - Cook on low 20 minutes, stirring often, until very thick.
+      - Pour into a greased loaf pan, cover and chill overnight.
+      - Slice ½ inch thick and fry in butter until golden on both sides. Serve with maple syrup.
+    time: 30 minutes plus overnight chilling
+    serves: 4 servings
+
+- id: cinnamon-wheat-cereal
+  kind: mix
+  name: Cinnamon Hot Wheat Cereal Mix
+  chapter: breakfast
+  type: cereal
+  yield: about 7 cups of mix (28 servings)
+  main_staple: farina
+  shelf: standard
+  container: glass jar or airtight canister
+  label: "CINNAMON WHEAT CEREAL · 1 c mix into 4 c boiling water or milk · simmer 2–3 min, stirring"
+  tags: [vegetarian]
+  ingredients:
+    - {item: farina (enriched wheat cereal), qty: 6, unit: cup, grams: 1056}
+    - {item: granulated sugar, qty: 1, unit: cup, grams: 198}
+    - {item: ground cinnamon, qty: 2, unit: tbsp, grams: 12}
+    - {item: table salt, qty: 2, unit: tsp, grams: 12}
+  steps:
+    - Whisk everything together until the cinnamon is evenly spread.
+    - Store sealed.
+  to_make:
+    add:
+      - {item: water or milk, qty: 4, unit: cup}
+    steps:
+      - Bring the water or milk to a gentle boil.
+      - Whisk in 1 cup of mix slowly so it does not lump.
+      - Simmer 2–3 minutes, stirring, until thick and smooth.
+    time: 10 minutes
+    serves: 4 servings
+
+- id: morning-spice-muffin
+  kind: mix
+  name: Morning Spice Muffin Mix
+  chapter: breakfast
+  type: muffin
+  yield: about 11½ cups of mix (4 batches)
+  main_staple: flour
+  shelf: standard
+  container: glass jar or airtight canister
+  label: "SPICE MUFFINS · 2¾ c mix + 1 egg + 1 c water + ⅓ c oil · 400°F 18–20 min · 12 muffins"
+  tags: [vegetarian]
+  ingredients:
+    - {item: all-purpose flour, qty: 8, unit: cup, grams: 960}
+    - {item: granulated sugar, qty: 2, unit: cup, grams: 396}
+    - {item: instant non-fat dry milk, qty: 1, unit: cup, grams: 68}
+    - {item: baking powder, qty: "1/4", unit: cup, grams: 48}
+    - {item: baking soda, qty: 1, unit: tsp, grams: 6}
+    - {item: table salt, qty: 2, unit: tsp, grams: 12}
+    - {item: ground cinnamon, qty: 4, unit: tsp, grams: 8}
+    - {item: ground nutmeg, qty: 2, unit: tsp, grams: 4}
+    - {item: ground ginger, qty: 2, unit: tsp, grams: 4}
+  steps:
+    - Whisk everything in a very large bowl for a full minute.
+    - Spoon into jars without packing and seal.
+  to_make:
+    add:
+      - {item: "large egg, beaten", qty: 1, unit: count}
+      - {item: water, qty: 1, unit: cup}
+      - {item: vegetable oil, qty: "1/3", unit: cup}
+    steps:
+      - Heat the oven to 400°F and line a 12-cup muffin tin.
+      - Beat the egg, water and oil, then stir in 2¾ cups of mix just until moistened.
+      - Fill the cups two-thirds full and bake 18–20 minutes, until a toothpick comes out clean.
+    time: 30 minutes
+    serves: 12 muffins
+
+- id: multigrain-cereal
+  kind: mix
+  name: Hot Multigrain Cereal Mix
+  chapter: breakfast
+  type: cereal
+  yield: about 7½ cups of mix (15 servings)
+  main_staple: mixed grains (oats, bulgur, cornmeal)
+  shelf: short
+  container: glass jar or airtight canister
+  label: "MULTIGRAIN CEREAL · ½ c mix per 1¼ c water · simmer 12–15 min, stirring now and then"
+  tags: [vegetarian]
+  ingredients:
+    - {item: rolled oats, qty: 4, unit: cup, grams: 356}
+    - {item: bulgur wheat, qty: 2, unit: cup, grams: 280}
+    - {item: yellow cornmeal, qty: 1, unit: cup, grams: 138}
+    - {item: ground flaxseed, qty: "1/2", unit: cup, grams: 56}
+    - {item: table salt, qty: 1, unit: tsp, grams: 6}
+  steps:
+    - Stir everything together well so each scoop gets every grain.
+    - Store sealed in a cool, dark cupboard.
+  to_make:
+    add:
+      - {item: water, qty: 5, unit: cup}
+    steps:
+      - Bring the water to a boil and stir in 2 cups of mix.
+      - Lower the heat and simmer 12–15 minutes, stirring now and then, until the bulgur is tender.
+      - Let stand 2 minutes. Top with brown sugar, milk or fruit.
+    time: 20 minutes
+    serves: 4 servings
+
+- id: breakfast-grits
+  kind: mix
+  name: Savory Breakfast Grits Mix
+  chapter: breakfast
+  type: cereal
+  yield: about 6⅓ cups of mix (6 batches)
+  main_staple: quick grits
+  shelf: standard
+  container: glass jar or airtight canister
+  label: "BREAKFAST GRITS · 1 c mix into 4 c boiling water · simmer 5–7 min · stir in butter"
+  tags: [vegetarian]
+  ingredients:
+    - {item: quick-cooking grits, qty: 6, unit: cup, grams: 936}
+    - {item: dried minced onion, qty: 2, unit: tbsp, grams: 15}
+    - {item: table salt, qty: 1, unit: tbsp, grams: 18}
+    - {item: garlic powder, qty: 2, unit: tsp, grams: 4}
+    - {item: ground black pepper, qty: 1, unit: tsp, grams: 2}
+  steps:
+    - Whisk everything together until the seasonings are evenly spread.
+    - Store sealed.
+  to_make:
+    add:
+      - {item: water, qty: 4, unit: cup}
+      - {item: butter, qty: 2, unit: tbsp}
+      - {item: shredded cheddar (optional), qty: "1/2", unit: cup}
+    steps:
+      - Bring the water to a boil and slowly whisk in 1 cup of mix.
+      - Cover and simmer on low 5–7 minutes, stirring often, until thick.
+      - Stir in the butter, and the cheese if you like. Serve hot with eggs.
+    time: 10 minutes
+    serves: 4 servings
+
+- id: buckwheat-griddle-cakes
+  kind: mix
+  name: Buckwheat Griddle Cake Mix
+  chapter: breakfast
+  type: pancake
+  yield: about 7½ cups of mix (3 batches)
+  main_staple: buckwheat flour
+  shelf: short
+  container: glass jar or airtight canister
+  label: "BUCKWHEAT CAKES · 2½ c mix + 2 eggs + 1¾ c water + 3 tbsp melted butter · griddle 375°F"
+  tags: [vegetarian]
+  ingredients:
+    - {item: buckwheat flour, qty: 3, unit: cup, grams: 360}
+    - {item: all-purpose flour, qty: 3, unit: cup, grams: 360}
+    - {item: instant non-fat dry milk, qty: 1, unit: cup, grams: 68}
+    - {item: granulated sugar, qty: "1/3", unit: cup, grams: 66}
+    - {item: baking powder, qty: 3, unit: tbsp, grams: 36}
+    - {item: baking soda, qty: 1, unit: tsp, grams: 6}
+    - {item: table salt, qty: 2, unit: tsp, grams: 12}
+  steps:
+    - Whisk everything in a large bowl for a full minute.
+    - Spoon into a clean, dry jar and seal. Keep in a cool, dark cupboard.
+  to_make:
+    add:
+      - {item: "large eggs, beaten", qty: 2, unit: count}
+      - {item: water, qty: "1 3/4", unit: cup}
+      - {item: melted butter, qty: 3, unit: tbsp}
+    steps:
+      - Heat a greased griddle to 375°F (medium heat).
+      - Beat the eggs, water and butter, then stir in 2½ cups of mix. A few lumps are fine.
+      - Pour ¼-cup portions and cook until bubbles break on top, then flip and cook 1–2 minutes more.
+    time: 25 minutes
+    serves: about 14 pancakes
+
+- id: cornmeal-griddle-cakes
+  kind: mix
+  name: Cornmeal Griddle Cake Mix
+  chapter: breakfast
+  type: pancake
+  yield: about 7¾ cups of mix (4 batches)
+  main_staple: cornmeal
+  shelf: short
+  container: glass jar or airtight canister
+  label: "CORNMEAL CAKES · 2 c mix + 1 egg + 1¼ c water + 2 tbsp melted butter · griddle 375°F"
+  tags: [vegetarian]
+  ingredients:
+    - {item: yellow cornmeal, qty: 3, unit: cup, grams: 414}
+    - {item: all-purpose flour, qty: 3, unit: cup, grams: 360}
+    - {item: instant non-fat dry milk, qty: 1, unit: cup, grams: 68}
+    - {item: granulated sugar, qty: "1/2", unit: cup, grams: 99}
+    - {item: baking powder, qty: 2, unit: tbsp, grams: 24}
+    - {item: baking soda, qty: 1, unit: tsp, grams: 6}
+    - {item: table salt, qty: 2, unit: tsp, grams: 12}
+  steps:
+    - Whisk everything in a large bowl for a full minute.
+    - Spoon into a clean, dry jar and seal. Keep in a cool, dark cupboard.
+  to_make:
+    add:
+      - {item: "large egg, beaten", qty: 1, unit: count}
+      - {item: water, qty: "1 1/4", unit: cup}
+      - {item: melted butter, qty: 2, unit: tbsp}
+    steps:
+      - Heat a greased griddle to 375°F (medium heat).
+      - Beat the egg, water and butter, then stir in 2 cups of mix and let stand 5 minutes.
+      - Pour ¼-cup portions and cook 2–3 minutes a side, until golden. Serve with butter and syrup.
+    time: 25 minutes
+    serves: about 10 griddle cakes
+
+- id: rice-porridge
+  kind: mix
+  name: Cinnamon Rice Breakfast Porridge Mix
+  chapter: breakfast
+  type: cereal
+  yield: about 9 cups of mix (6 batches)
+  main_staple: long-grain white rice
+  shelf: standard
+  container: glass jar or airtight canister
+  label: "RICE PORRIDGE · 1½ c mix + 3½ c water · simmer covered 25–30 min, stirring now and then"
+  tags: [vegetarian]
+  ingredients:
+    - {item: long-grain white rice, qty: 4, unit: cup, grams: 792}
+    - {item: instant non-fat dry milk, qty: 2, unit: cup, grams: 136}
+    - {item: granulated sugar, qty: 1, unit: cup, grams: 198}
+    - {item: raisins, qty: 1, unit: cup, grams: 149}
+    - {item: ground cinnamon, qty: 1, unit: tbsp, grams: 6}
+    - {item: table salt, qty: 1, unit: tsp, grams: 6}
+  steps:
+    - Whisk the dry milk, sugar, cinnamon and salt together.
+    - Stir in the rice and raisins and store sealed.
+  to_make:
+    add:
+      - {item: water, qty: "3 1/2", unit: cup}
+    steps:
+      - Stir 1½ cups of mix into the water in a heavy saucepan and bring to a boil.
+      - Cover and simmer on low 25–30 minutes, stirring now and then, until the rice is soft and creamy.
+      - Let stand 5 minutes; it thickens as it sits. Add a splash of milk if you like it looser.
+    time: 35 minutes
+    serves: 4 servings
+
+- id: bran-muffin
+  kind: mix
+  name: Raisin Bran Muffin Mix
+  chapter: breakfast
+  type: muffin
+  yield: about 10½ cups of mix (4 batches)
+  main_staple: flour and wheat bran
+  shelf: short
+  container: glass jar or airtight canister
+  label: "BRAN MUFFINS · 2½ c mix + 1 egg + 1 c milk + ⅓ c oil + 2 tbsp molasses · 400°F 18–20 min"
+  tags: [vegetarian]
+  ingredients:
+    - {item: all-purpose flour, qty: 4, unit: cup, grams: 480}
+    - {item: wheat bran, qty: 3, unit: cup, grams: 192}
+    - {item: brown sugar (packed), qty: "1 1/2", unit: cup, grams: 320}
+    - {item: raisins, qty: "1 1/2", unit: cup, grams: 224}
+    - {item: baking powder, qty: 2, unit: tbsp, grams: 24}
+    - {item: baking soda, qty: 2, unit: tsp, grams: 12}
+    - {item: table salt, qty: 2, unit: tsp, grams: 12}
+    - {item: ground cinnamon, qty: 2, unit: tsp, grams: 4}
+  steps:
+    - Whisk the flour, baking powder, soda, salt and cinnamon together.
+    - Stir in the bran, brown sugar and raisins, breaking up any sugar lumps.
+    - Store sealed in a cool, dark cupboard.
+  to_make:
+    add:
+      - {item: "large egg, beaten", qty: 1, unit: count}
+      - {item: milk, qty: 1, unit: cup}
+      - {item: vegetable oil, qty: "1/3", unit: cup}
+      - {item: molasses, qty: 2, unit: tbsp}
+    steps:
+      - Heat the oven to 400°F and line a 12-cup muffin tin.
+      - Beat the egg, milk, oil and molasses, then stir in 2½ cups of mix. Let stand 5 minutes so the bran softens.
+      - Fill the cups and bake 18–20 minutes, until the tops spring back.
+    time: 35 minutes
+    serves: 12 muffins
+
+- id: cinnamon-swirl-loaf
+  kind: mix
+  name: Cinnamon Swirl Breakfast Loaf Mix
+  chapter: breakfast
+  type: quick-bread
+  yield: about 9 cups of mix plus swirl (3 loaves)
+  main_staple: flour
+  shelf: standard
+  container: glass jar, with the swirl in a small bag on top
+  label: "CINNAMON LOAF · 2⅔ c mix + 1 egg + 1 c water + ⅓ c oil · layer swirl · 350°F 50–60 min"
+  tags: [vegetarian]
+  ingredients:
+    - {item: all-purpose flour, qty: 6, unit: cup, grams: 720}
+    - {item: granulated sugar, qty: "1 1/2", unit: cup, grams: 297}
+    - {item: instant non-fat dry milk, qty: 1, unit: cup, grams: 68}
+    - {item: baking powder, qty: 3, unit: tbsp, grams: 36}
+    - {item: table salt, qty: "1 1/2", unit: tsp, grams: 9}
+    - {item: brown sugar (packed, for the swirl), qty: "3/4", unit: cup, grams: 160}
+    - {item: ground cinnamon (for the swirl), qty: 2, unit: tbsp, grams: 12}
+  steps:
+    - Whisk the flour, sugar, dry milk, baking powder and salt for a full minute and spoon into a jar.
+    - Mix the brown sugar and cinnamon in a small bag. Divide into 3 portions (about ¼ cup each) and seal.
+    - Set the swirl bags on top of the jar.
+  to_make:
+    add:
+      - {item: "large egg, beaten", qty: 1, unit: count}
+      - {item: water, qty: 1, unit: cup}
+      - {item: vegetable oil, qty: "1/3", unit: cup}
+    steps:
+      - Heat the oven to 350°F and grease a 9×5-inch loaf pan.
+      - Beat the egg, water and oil, then stir in 2⅔ cups of mix just until moistened.
+      - Spread half the batter in the pan, sprinkle with one swirl portion, add the rest of the batter and swirl with a knife.
+      - Bake 50–60 minutes, until a toothpick comes out clean. Cool 10 minutes before turning out.
+    time: 1 hour 15 minutes
+    serves: 1 loaf (10 slices)
+
+- id: overnight-oats
+  kind: mix
+  name: Overnight Oats Mix
+  chapter: breakfast
+  type: cereal
+  yield: about 8½ cups of mix (11 servings)
+  main_staple: rolled oats
+  shelf: short
+  container: glass jar or airtight canister
+  label: "OVERNIGHT OATS · ¾ c mix + ¾ c water or milk · stir, cover, refrigerate overnight"
+  tags: [vegetarian]
+  ingredients:
+    - {item: rolled oats, qty: 6, unit: cup, grams: 534}
+    - {item: instant non-fat dry milk, qty: "1 1/2", unit: cup, grams: 102}
+    - {item: brown sugar (packed), qty: "1/2", unit: cup, grams: 107}
+    - {item: chia seeds, qty: "1/2", unit: cup, grams: 96}
+    - {item: ground cinnamon, qty: 2, unit: tsp, grams: 4}
+    - {item: table salt, qty: "1/2", unit: tsp, grams: 3}
+  steps:
+    - Whisk the dry milk, brown sugar, cinnamon and salt together, breaking up lumps.
+    - Stir in the oats and chia seeds and store sealed.
+  to_make:
+    add:
+      - {item: cold water or milk, qty: "3/4", unit: cup}
+    steps:
+      - Stir ¾ cup of mix with the water or milk in a jar or bowl.
+      - Cover and refrigerate overnight, at least 6 hours.
+      - Stir and eat cold, or warm it briefly. Top with fruit or nuts.
+    time: 5 minutes plus overnight
+    serves: 1 serving (multiply for more)

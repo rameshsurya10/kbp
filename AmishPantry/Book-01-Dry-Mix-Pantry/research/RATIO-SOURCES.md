@@ -1,0 +1,13 @@
+# Ratio sources (cited by tools/ratios.yaml)
+
+Each row was read on 2026-12-01. These are **conservative screening ranges**: a recipe outside a range is fixed or sent for a human look. They are not exact formulas.
+
+| ID | Source | What it says | Used for |
+|---|---|---|---|
+| KA-SR | King Arthur Baking, "How to substitute self-rising flour…" (2015 and 2026 posts) and its homemade self-rising flour recipe: https://www.kingarthurbaking.com/blog/2026/03/30/substitute-self-rising-flour | Homemade self-rising flour = 1 cup (120 g) flour + 1½ tsp baking powder + ¼ tsp table salt. Recipes with ½–1 tsp baking powder per cup work with self-rising flour; more than 1 tsp per cup means adding extra. | Baking powder per cup of flour (lower bound 1 tsp; biscuits/pancakes typically 1½–2½) and the salt lower bound (¼ tsp/cup) |
+| GEN-BP | General rule cited widely (e.g. https://food52.com/hotline/46901-amount-of-baking-powder-per-cups-of-flour) | About 1 tsp baking powder per cup of flour as a general rule; quick breads and biscuits use more. | Confirms the lower bound |
+| KA-SALT | King Arthur Baking, Professional reference "Salt": https://www.kingarthurbaking.com/pro/reference/salt | Salt is 1.8–2% of flour weight in bread, about ½ tsp table salt per cup of flour. | Salt per cup of flour upper bound (¾ tsp/cup allows salty quick breads) |
+| RICE | Stovetop long-grain white rice ratios: https://www.budgetbytes.com/how-to-cook-rice/ ; https://www.recipetineats.com/how-to-cook-rice/ ; America's Test Kitchen long-grain white rice notes | 1 cup rice to 1½ cups water (firmer) up to 2 cups (softer, pilaf); open-pot evaporation explains the extra water. | Rice jar meals: water : rice 1.5–2.5 by volume (the extra ½ cup covers dried vegetables that absorb liquid in a jar meal) |
+| PASTA | K-State Lafene Health Center, "Cooking Pasta": https://www.k-state.edu/lafene/services/nutrition/cooking/Cooking-Pasta.pdf ; one-pot pasta guides (PureWow, Weight Watchers) disagree widely | Boil-method pasta uses plenty of water; one-pot recipes use much less, so sources range widely. | Pasta jar meals: a **conservative floor** of 2 cups liquid per 4 oz dry pasta, so no jar meal scorches. Simmered soups exceed it easily. |
+| PASTA-DENSITY | Package weights: a 16-oz box of elbow macaroni ≈ 4 cups; a 12-oz bag of wide egg noodles ≈ 7–8 cups | Elbow/small shapes ≈ 4 oz per cup; wide egg noodles ≈ 1.6 oz per cup | Converts pasta cups to ounces in the pasta check |
+| NO-NUMERIC | Spice blends, gravy and cocoa mixes have no single published ratio worth enforcing | — | Types listed with `checks: []` so they are known types (not "no rule") but are not range-checked |

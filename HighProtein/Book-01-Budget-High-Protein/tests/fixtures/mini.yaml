@@ -1,0 +1,14 @@
+- id: test-eggs
+  name: Test Egg Scramble
+  chapter: breakfast
+  serves: 2
+  prep_min: 5
+  cook_min: 5
+  main_protein: eggs
+  tags: [30-min]
+  intro: A test.
+  ingredients:
+    - {qty: 4, unit: count, item: large eggs, food: egg, grams: 200}
+    - {qty: "1/2", unit: cup, item: cottage cheese, food: cottage_cheese_2, grams: 113}
+    - {qty: 1, unit: pinch, item: salt, food: salt, grams: 0.4}
+  steps: [Whisk., Cook until set (160°F).]

@@ -1,0 +1,122 @@
+{
+  "ch06-sound-butt.png": {
+    "answer": "Sound weld (no discontinuity) - reference",
+    "view": "butt"
+  },
+  "ch06-porosity.png": {
+    "answer": "Porosity (scattered)",
+    "view": "butt"
+  },
+  "ch06-cluster-porosity.png": {
+    "answer": "Cluster porosity",
+    "view": "butt"
+  },
+  "ch06-piping-porosity.png": {
+    "answer": "Piping (elongated/wormhole) porosity",
+    "view": "butt"
+  },
+  "ch06-slag-inclusion.png": {
+    "answer": "Slag inclusion",
+    "view": "butt"
+  },
+  "ch06-incomplete-fusion.png": {
+    "answer": "Incomplete fusion (sidewall)",
+    "view": "butt"
+  },
+  "ch06-incomplete-joint-penetration.png": {
+    "answer": "Incomplete joint penetration",
+    "view": "butt"
+  },
+  "ch06-undercut.png": {
+    "answer": "Undercut",
+    "view": "butt"
+  },
+  "ch06-underfill.png": {
+    "answer": "Underfill",
+    "view": "butt"
+  },
+  "ch06-excessive-reinforcement.png": {
+    "answer": "Excessive weld reinforcement",
+    "view": "butt"
+  },
+  "ch06-root-concavity.png": {
+    "answer": "Root concavity (suck-back)",
+    "view": "butt"
+  },
+  "ch06-excessive-root-reinforcement.png": {
+    "answer": "Excessive root reinforcement (melt-through)",
+    "view": "butt"
+  },
+  "ch06-misalignment.png": {
+    "answer": "Misalignment (high-low)",
+    "view": "butt"
+  },
+  "ch06-lamination.png": {
+    "answer": "Lamination (in the base metal)",
+    "view": "butt"
+  },
+  "ch06-centerline-crack.png": {
+    "answer": "Centerline (longitudinal) crack",
+    "view": "butt"
+  },
+  "ch06-toe-crack.png": {
+    "answer": "Toe crack",
+    "view": "butt"
+  },
+  "ch06-underbead-crack.png": {
+    "answer": "Underbead (HAZ) crack",
+    "view": "butt"
+  },
+  "ch06-root-crack.png": {
+    "answer": "Root crack",
+    "view": "butt"
+  },
+  "ch06-sound-fillet.png": {
+    "answer": "Sound fillet weld - reference",
+    "view": "fillet"
+  },
+  "ch06-excessive-convexity.png": {
+    "answer": "Excessive convexity",
+    "view": "fillet"
+  },
+  "ch06-insufficient-throat.png": {
+    "answer": "Excessive concavity (insufficient throat)",
+    "view": "fillet"
+  },
+  "ch06-unequal-legs.png": {
+    "answer": "Unequal fillet legs",
+    "view": "fillet"
+  },
+  "ch06-overlap.png": {
+    "answer": "Overlap (cold lap at the toe)",
+    "view": "fillet"
+  },
+  "ch06-fillet-undercut.png": {
+    "answer": "Undercut (fillet weld, vertical member)",
+    "view": "fillet"
+  },
+  "ch06-lamellar-tearing.png": {
+    "answer": "Lamellar tearing",
+    "view": "fillet-thick"
+  },
+  "ch06-transverse-crack.png": {
+    "answer": "Transverse crack (top view)",
+    "view": "plan"
+  },
+  "ch06-longitudinal-crack.png": {
+    "answer": "Longitudinal crack (top view)",
+    "view": "plan"
+  },
+  "ch06-crater-crack.png": {
+    "answer": "Crater crack (top view)",
+    "view": "plan"
+  },
+  "ch06-arc-strike.png": {
+    "answer": "Arc strike (top view)",
+    "view": "plan"
+  },
+  "ch06-spatter.png": {
+    "answer": "Spatter (top view)",
+    "view": "plan"
+  }
+}

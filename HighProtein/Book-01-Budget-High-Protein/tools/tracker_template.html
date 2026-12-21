@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Art Prompt Tracker · Budget High-Protein</title>
+<style>
+:root{--bg:#f6f4ef;--card:#fff;--ink:#1d1b18;--mut:#6b665e;--line:#e2ddd3;--ok:#2f7d4f;--okbg:#e9f4ed;--acc:#9c3d2b}
+@media (prefers-color-scheme:dark){:root{--bg:#141311;--card:#1e1c19;--ink:#eee9df;--mut:#a39d92;--line:#34302a;--ok:#5fbf86;--okbg:#1b2c22;--acc:#e08a6f}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.45 system-ui,sans-serif}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:12px 16px}
+h1{font:600 18px Georgia,serif;margin:0}
+.count{font-weight:600;margin-top:4px}
+.prog{height:6px;background:var(--line);border-radius:3px;overflow:hidden;margin-top:8px}
+.prog i{display:block;height:100%;background:var(--ok);width:0}
+main{padding:14px 16px 40px}
+details.how{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin-bottom:6px}
+details.how summary{font-weight:600;cursor:pointer}
+details.how li{margin:3px 0}
+h2{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin:18px 0 8px}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+@media (max-width:1100px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:700px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:440px){.grid{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;display:flex;flex-direction:column;gap:6px}
+.card.done{background:var(--okbg);border-color:var(--ok)}
+.fn{font:600 13px ui-monospace,Consolas,monospace;word-break:break-all}
+.n{color:var(--mut);font-weight:400;margin-right:4px}
+.cap{color:var(--mut);font-size:13px;font-family:Georgia,serif;font-style:italic;flex:1}
+.tag{font-size:11px;font-weight:600;color:var(--acc)}
+button{font:600 13px system-ui,sans-serif;border:1px solid var(--ink);background:var(--ink);color:var(--bg);border-radius:7px;padding:8px;cursor:pointer;width:100%}
+.card.done button{background:transparent;color:var(--ok);border-color:var(--ok)}
+.card.done .fn::after{content:"  \2713";color:var(--ok)}
+</style></head><body>
+<header>
+ <h1>Art Prompt Tracker · The Budget High-Protein Cookbook (full color)</h1>
+ <div class="count" id="count"></div>
+ <div class="prog"><i id="pbar"></i></div>
+</header>
+<main>
+<details class="how"><summary>How to use (read once)</summary><ol>
+<li>Click <b>Copy</b> on a card, paste into the image tool, generate. The card turns green; click <b>Unlock</b> to undo.</li>
+<li>Pick the shape shown on the card (Portrait 2:3, Landscape 3:2 or Square 1:1) in the image tool.</li>
+<li>Save each image with the exact file name on the card into <code>kbp/image-protein/ (any folder is fine — tell Claude where)</code>.</li>
+<li>No upscaling needed: Claude resizes for print.</li>
+<li>Reject and regenerate any image that shows text or letters, a brand, a face, or food that does not match the caption.</li>
+<li>Keep generating in one chat thread if you can, so the style stays consistent. If a batch drifts, paste the first approved image back in as a style reference.</li>
+</ol></details>
+<div id="list"></div>
+</main>
+<script>
+const ITEMS = __ITEMS__;
+const KEY = "protein-b1-art-tracker-v1";
+let state = {};
+try { state = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch (e) { state = {}; }
+function save(){ try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {} }
+function copy(text){ if (navigator.clipboard) { navigator.clipboard.writeText(text).catch(() => fallback(text)); } else fallback(text); }
+function fallback(text){ const ta = document.createElement("textarea"); ta.value = text; document.body.appendChild(ta);
+  ta.select(); try { document.execCommand("copy"); } catch (e) {} ta.remove(); }
+function esc(s){ return s.replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])); }
+function render(){
+  const list = document.getElementById("list"); list.innerHTML = "";
+  let grid = null, grp = null;
+  ITEMS.forEach((it, i) => {
+    if (it.group !== grp) { grp = it.group; const h = document.createElement("h2"); h.textContent = grp; list.appendChild(h);
+      grid = document.createElement("div"); grid.className = "grid"; list.appendChild(grid); }
+    const done = !!state[it.key];
+    const c = document.createElement("div"); c.className = "card" + (done ? " done" : "");
+    c.innerHTML = `<div class="fn"><span class="n">${i+1}.</span>${esc(it.file)}</div>
+      <div class="cap">${esc(it.caption)}</div><div class="tag">${esc(it.shape)}</div>
+      <button>${done ? "Unlock" : "Copy"}</button>`;
+    c.querySelector("button").onclick = () => { if (done) state[it.key] = false; else { copy(it.prompt); state[it.key] = true; } save(); render(); };
+    grid.appendChild(c);
+  });
+  const total = ITEMS.length, d = ITEMS.filter(it => state[it.key]).length;
+  document.getElementById("count").textContent = `${d} / ${total} done · ${total - d} left`;
+  document.getElementById("pbar").style.width = (100 * d / total) + "%";
+}
+render();
+</script></body></html>

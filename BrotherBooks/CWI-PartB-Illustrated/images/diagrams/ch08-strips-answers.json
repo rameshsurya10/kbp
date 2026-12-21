@@ -1,0 +1,110 @@
+{
+  "ch08-st-01.png": {
+    "shows": "plan view of a 4 in. fillet weld with surface pores, rule along the weld",
+    "reading": "counted pores (diameter at in. from start): 1/16 at 0.625, 3/32 at 1.375, 1/16 at 1.875, 1/16 at 3.25; 0 pore(s) under 1/32 in. ignored; total counted 9/32 in.; max in any 1 in. = 5/32 in.; max in any 12 in. = 9/32 in.",
+    "ps1": "ACCEPT - PS-1 6.5(b): 5/32 in. <= 1/4 in. in any 1 in. and 9/32 in. <= 1/2 in. in any 12 in.",
+    "notes": "Fixed 1 in. blocks: 1/16, 5/32, 0, 1/16."
+  },
+  "ch08-st-02.png": {
+    "shows": "plan view of a 4 in. fillet weld with surface pores, rule along the weld",
+    "reading": "counted pores (diameter at in. from start): 3/32 at 1.125, 3/32 at 1.5, 1/16 at 1.875, 1/32 at 3.5; 0 pore(s) under 1/32 in. ignored; total counted 9/32 in.; max in any 1 in. = 1/4 in.; max in any 12 in. = 9/32 in.",
+    "ps1": "ACCEPT - PS-1 6.5(b): 1/4 in. <= 1/4 in. in any 1 in. and 9/32 in. <= 1/2 in. in any 12 in.",
+    "notes": "Densest 1 in. holds exactly 1/4 in.; the lone 1/32 in. pore is more than 1 in. away from the cluster. Fixed 1 in. blocks: 0, 1/4, 0, 1/32."
+  },
+  "ch08-st-03.png": {
+    "shows": "plan view of a 4 in. fillet weld with surface pores, rule along the weld",
+    "reading": "counted pores (diameter at in. from start): 1/16 at 0.75, 1/8 at 2.125, 3/32 at 2.5, 1/16 at 2.875; 0 pore(s) under 1/32 in. ignored; total counted 11/32 in.; max in any 1 in. = 9/32 in.; max in any 12 in. = 11/32 in.",
+    "ps1": "REJECT - PS-1 6.5(b): 9/32 in. in a 1 in. window exceeds 1/4 in.",
+    "notes": "Fixed 1 in. blocks: 1/16, 0, 9/32, 0."
+  },
+  "ch08-st-04.png": {
+    "shows": "plan view of a 4 in. fillet weld with surface pores, rule along the weld",
+    "reading": "counted pores (diameter at in. from start): 3/32 at 1, 1/8 at 1.5; 6 pore(s) under 1/32 in. ignored; total counted 7/32 in.; max in any 1 in. = 7/32 in.; max in any 12 in. = 7/32 in.",
+    "ps1": "ACCEPT - PS-1 6.5(b): 7/32 in. <= 1/4 in. in any 1 in. and 7/32 in. <= 1/2 in. in any 12 in.",
+    "notes": "Trap: the 1/64 in. pores are not counted (PS-1 6.5(b)); counting the five near the cluster would give 19/64 in. in 1 in. and a wrong reject. Fixed 1 in. blocks: 0, 7/32, 0, 0."
+  },
+  "ch08-st-05.png": {
+    "shows": "plan view of a 4 in. fillet weld with surface pores, rule along the weld",
+    "reading": "counted pores (diameter at in. from start): 1/16 at 0.5, 1/8 at 2.75, 5/32 at 3.25; 0 pore(s) under 1/32 in. ignored; total counted 11/32 in.; max in any 1 in. = 9/32 in.; max in any 12 in. = 11/32 in.",
+    "ps1": "REJECT - PS-1 6.5(b): 9/32 in. in a 1 in. window exceeds 1/4 in.",
+    "notes": "Sliding-window case: the 0-1, 1-2, 2-3 and 3-4 in. blocks each hold 1/4 in. or less, but a 1 in. window from 2.5 to 3.5 in. holds 9/32 in. Fixed 1 in. blocks: 1/16, 0, 1/8, 5/32."
+  },
+  "ch08-st-06.png": {
+    "shows": "plan view of a 4 in. fillet weld with surface pores, rule along the weld",
+    "reading": "counted pores (diameter at in. from start): 3/16 at 1.25, 1/32 at 1.625, 1/32 at 1.875, 1/32 at 2.125; 0 pore(s) under 1/32 in. ignored; total counted 9/32 in.; max in any 1 in. = 9/32 in.; max in any 12 in. = 9/32 in.",
+    "ps1": "REJECT - PS-1 6.5(b): 9/32 in. in a 1 in. window exceeds 1/4 in.",
+    "notes": "Tests that pores of exactly 1/32 in. ARE counted ('1/32 in. or larger'). Fixed 1 in. blocks: 0, 1/4, 1/32, 0."
+  },
+  "ch08-st-07.png": {
+    "shows": "plan view of a 14 in. fillet weld with surface pores, rule along the weld",
+    "reading": "counted pores (diameter at in. from start): 1/8 at 0.5, 3/32 at 4, 1/8 at 7, 3/32 at 10, 1/8 at 13.5; 0 pore(s) under 1/32 in. ignored; total counted 9/16 in.; max in any 1 in. = 1/8 in.; max in any 12 in. = 7/16 in.",
+    "ps1": "ACCEPT - PS-1 6.5(b): 1/8 in. <= 1/4 in. in any 1 in. and 7/16 in. <= 1/2 in. in any 12 in.",
+    "notes": "Trap: the whole 14 in. weld holds 9/16 in., but no 12 in. window can reach both end pores (13 in. apart), so the worst 12 in. holds 7/16 in."
+  },
+  "ch08-st-08.png": {
+    "shows": "plan view of a 12 in. fillet weld with surface pores, rule along the weld",
+    "reading": "counted pores (diameter at in. from start): 1/8 at 1, 1/8 at 3.5, 3/32 at 6, 3/32 at 8.5, 1/16 at 11; 0 pore(s) under 1/32 in. ignored; total counted 1/2 in.; max in any 1 in. = 1/8 in.; max in any 12 in. = 1/2 in.",
+    "ps1": "ACCEPT - PS-1 6.5(b): 1/8 in. <= 1/4 in. in any 1 in. and 1/2 in. <= 1/2 in. in any 12 in.",
+    "notes": "Exactly at the 1/2 in. in 12 in. limit -> acceptable."
+  },
+  "ch08-st-09.png": {
+    "shows": "plan view of a 12 in. fillet weld with surface pores, rule along the weld",
+    "reading": "counted pores (diameter at in. from start): 1/8 at 1, 1/8 at 3.5, 1/8 at 6, 3/32 at 8.5, 1/16 at 11; 0 pore(s) under 1/32 in. ignored; total counted 17/32 in.; max in any 1 in. = 1/8 in.; max in any 12 in. = 17/32 in.",
+    "ps1": "REJECT - PS-1 6.5(b): 17/32 in. in a 12 in. window exceeds 1/2 in.",
+    "notes": ""
+  },
+  "ch08-st-10.png": {
+    "shows": "plan view of a 24 in. fillet weld with surface pores, rule along the weld",
+    "reading": "counted pores (diameter at in. from start): 1/16 at 2, 1/8 at 7, 1/8 at 9, 1/8 at 11, 1/8 at 13, 3/32 at 15, 1/16 at 22; 0 pore(s) under 1/32 in. ignored; total counted 23/32 in.; max in any 1 in. = 1/8 in.; max in any 12 in. = 19/32 in.",
+    "ps1": "REJECT - PS-1 6.5(b): 19/32 in. in a 12 in. window exceeds 1/2 in.",
+    "notes": "Sliding-window case: 0-12 in. holds 7/16 in. and 12-24 in. holds 9/32 in., but the window from 6 to 18 in. holds 19/32 in."
+  },
+  "ch08-st-11.png": {
+    "shows": "plan view of a 14 in. fillet weld with surface pores, rule along the weld",
+    "reading": "counted pores (diameter at in. from start): 1/8 at 1.5, 1/8 at 4, 1/8 at 7, 3/32 at 10; 10 pore(s) under 1/32 in. ignored; total counted 15/32 in.; max in any 1 in. = 1/8 in.; max in any 12 in. = 15/32 in.",
+    "ps1": "ACCEPT - PS-1 6.5(b): 1/8 in. <= 1/4 in. in any 1 in. and 15/32 in. <= 1/2 in. in any 12 in.",
+    "notes": "Trap: ten 1/64 in. pores are ignored. Counted sum 15/32 in. Counting them would give 5/8 in. and a wrong reject."
+  },
+  "ch08-st-12.png": {
+    "shows": "plan view of a 12 in. fillet weld with undercut segments at the toe",
+    "reading": "undercut segments: 3 in. long x 1/32 in. deep starting at 1 in.; 1/2 in. long x 3/64 in. deep starting at 5 in.; 1/4 in. long x 3/64 in. deep starting at 9 in.; accumulated 6.4(b) length = 3/4 in.",
+    "ps1": "ACCEPT - PS-1 6.4: no undercut over 1/16 in.; 6.4(b) accumulated 3/4 in. <= 1 in. in 12 in.; 1/32 in. deep or less allowed at any length (6.4(a))",
+    "notes": "The 3 in. run at 1/32 in. deep is allowed at any length (6.4(a))."
+  },
+  "ch08-st-13.png": {
+    "shows": "plan view of a 12 in. fillet weld with undercut segments at the toe",
+    "reading": "undercut segments: 1/2 in. long x 3/64 in. deep starting at 1 in.; 1/2 in. long x 1/16 in. deep starting at 4 in.; 1/4 in. long x 3/64 in. deep starting at 8 in.; accumulated 6.4(b) length = 1-1/4 in.",
+    "ps1": "REJECT - PS-1 6.4(b): 1-1/4 in. of undercut over 1/32 in. deep in 12 in. exceeds 1 in.",
+    "notes": ""
+  },
+  "ch08-st-14.png": {
+    "shows": "plan view of a 12 in. fillet weld with undercut segments at the toe",
+    "reading": "undercut segments: 1/2 in. long x 1/32 in. deep starting at 2 in.; 1/4 in. long x 5/64 in. deep starting at 6 in.; accumulated 6.4(b) length = 0 in.",
+    "ps1": "REJECT - PS-1 6.4(c): undercut 5/64 in. deep is over 1/16 in.",
+    "notes": "Short but too deep: any undercut over 1/16 in. deep rejects (6.4(c))."
+  },
+  "ch08-st-15.png": {
+    "shows": "plan view of a 12 in. fillet weld with undercut segments at the toe",
+    "reading": "undercut segments: 1/2 in. long x 1/16 in. deep starting at 2 in.; 1/2 in. long x 1/16 in. deep starting at 7 in.; accumulated 6.4(b) length = 1 in.",
+    "ps1": "ACCEPT - PS-1 6.4: no undercut over 1/16 in.; 6.4(b) accumulated 1 in. <= 1 in. in 12 in.; 1/32 in. deep or less allowed at any length (6.4(a))",
+    "notes": "At the limit: 1/16 in. deep falls in 6.4(b); accumulated 1 in. = limit."
+  },
+  "ch08-st-16.png": {
+    "shows": "plan view of a 6 in. groove (butt) weld with one surface pore",
+    "reading": "one pore, 1/16 in. diameter, at 3.5 in.",
+    "ps1": "REJECT - PS-1 6.5(a): no visible porosity in groove welds",
+    "notes": "Size does not matter; the same pore in a fillet weld would be acceptable."
+  },
+  "ch08-st-17.png": {
+    "shows": "plan view of a 6 in. fillet weld with a short transverse crack",
+    "reading": "crack 1/4 in. long at 2.75 in.",
+    "ps1": "REJECT - PS-1 6.1: no crack of any size",
+    "notes": "No measurement changes the answer; length is given only to show that small cracks still reject."
+  },
+  "ch08-st-18.png": {
+    "shows": "plan view of a 6 in. fillet weld ending in an unfilled crater",
+    "reading": "crater at the weld stop is below the bead surface (not filled to full section)",
+    "ps1": "REJECT - PS-1 6.3: craters shall be filled to the full cross-section",
+    "notes": "No crack is drawn in the crater; if one were present 6.1 would also apply."
+  }
+}

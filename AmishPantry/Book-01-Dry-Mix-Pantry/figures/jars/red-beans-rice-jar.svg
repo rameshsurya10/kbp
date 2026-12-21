@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 420" width="440" height="420" font-family="Montserrat, DejaVu Sans, sans-serif">
+<defs><clipPath id="inside"><path d="M58 92 Q46 100 46 118 L46 372 Q46 394 68 394 L192 394 Q214 394 214 372 L214 118 Q214 100 202 92 Z"/></clipPath></defs>
+<rect x="64" y="40" width="132" height="22" rx="4" fill="#d9d4cb" stroke="#4a3426" stroke-width="2.5"/>
+<path d="M70 62 L70 80 Q70 88 58 92 M190 62 L190 80 Q190 88 202 92" fill="none" stroke="#4a3426" stroke-width="2.5"/>
+<g clip-path="url(#inside)">
+<rect class="band" x="46" y="323.1" width="168" height="68.9" fill="#a8432f"/>
+<line x1="46" y1="323.1" x2="214" y2="323.1" stroke="#4a3426" stroke-width="1" stroke-dasharray="4 3"/>
+<rect class="band" x="46" y="254.2" width="168" height="68.9" fill="#efe3c8"/>
+<line x1="46" y1="254.2" x2="214" y2="254.2" stroke="#4a3426" stroke-width="1" stroke-dasharray="4 3"/>
+<rect class="band" x="46" y="232.6" width="168" height="21.7" fill="#9b7550"/>
+<line x1="46" y1="232.6" x2="214" y2="232.6" stroke="#4a3426" stroke-width="1" stroke-dasharray="4 3"/>
+<rect class="band" x="46" y="112.0" width="168" height="120.6" fill="#a8432f"/>
+<line x1="46" y1="112.0" x2="214" y2="112.0" stroke="#4a3426" stroke-width="1" stroke-dasharray="4 3"/>
+</g>
+<path d="M58 92 Q46 100 46 118 L46 372 Q46 394 68 394 L192 394 Q214 394 214 372 L214 118 Q214 100 202 92 Z" fill="none" stroke="#4a3426" stroke-width="3"/>
+<line x1="214" y1="357.6" x2="250" y2="356.6" stroke="#4a3426" stroke-width="1"/>
+<circle cx="214" cy="357.6" r="2.5" fill="#4a3426"/>
+<text class="callout" x="256" y="360.6" fill="#4a3426"><tspan x="256" dy="0" font-weight="bold" font-size="12">1  dried red kidney beans</tspan><tspan x="256" dy="15" font-weight="normal" font-size="11">1 cup</tspan></text>
+<line x1="214" y1="288.7" x2="250" y2="287.7" stroke="#4a3426" stroke-width="1"/>
+<circle cx="214" cy="288.7" r="2.5" fill="#4a3426"/>
+<text class="callout" x="256" y="291.7" fill="#4a3426"><tspan x="256" dy="0" font-weight="bold" font-size="12">2  bay leaves</tspan><tspan x="256" dy="15" font-weight="normal" font-size="11">2</tspan></text>
+<line x1="214" y1="243.4" x2="250" y2="242.4" stroke="#4a3426" stroke-width="1"/>
+<circle cx="214" cy="243.4" r="2.5" fill="#4a3426"/>
+<text class="callout" x="256" y="246.4" fill="#4a3426"><tspan x="256" dy="0" font-weight="bold" font-size="12">3  Cajun-Style Seasoning</tspan><tspan x="256" dy="15" font-weight="normal" font-size="11">2 tsp</tspan></text>
+<line x1="214" y1="172.3" x2="250" y2="163.8" stroke="#4a3426" stroke-width="1"/>
+<circle cx="214" cy="172.3" r="2.5" fill="#4a3426"/>
+<text class="callout" x="256" y="167.8" fill="#4a3426"><tspan x="256" dy="0" font-weight="bold" font-size="12">4  Red Beans &amp; Rice</tspan><tspan x="256" dy="15" font-weight="bold" font-size="12">Skillet Mix</tspan><tspan x="256" dy="15" font-weight="normal" font-size="11">1 ¾ cups</tspan></text>
+<text x="130" y="414" text-anchor="middle" font-size="12" fill="#4a3426">Quart jar · fill bottom to top</text>
+</svg>

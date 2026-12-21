@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 420" width="440" height="420" font-family="Montserrat, DejaVu Sans, sans-serif">
+<defs><clipPath id="inside"><path d="M58 92 Q46 100 46 118 L46 372 Q46 394 68 394 L192 394 Q214 394 214 372 L214 118 Q214 100 202 92 Z"/></clipPath></defs>
+<rect x="64" y="40" width="132" height="22" rx="4" fill="#d9d4cb" stroke="#4a3426" stroke-width="2.5"/>
+<path d="M70 62 L70 80 Q70 88 58 92 M190 62 L190 80 Q190 88 202 92" fill="none" stroke="#4a3426" stroke-width="2.5"/>
+<g clip-path="url(#inside)">
+<rect class="band" x="46" y="322.0" width="168" height="70.0" fill="#9b7550"/>
+<line x1="46" y1="322.0" x2="214" y2="322.0" stroke="#4a3426" stroke-width="1" stroke-dasharray="4 3"/>
+<rect class="band" x="46" y="300.0" width="168" height="22.0" fill="#efe3c8"/>
+<line x1="46" y1="300.0" x2="214" y2="300.0" stroke="#4a3426" stroke-width="1" stroke-dasharray="4 3"/>
+<rect class="band" x="46" y="278.0" width="168" height="22.0" fill="#9b7550"/>
+<line x1="46" y1="278.0" x2="214" y2="278.0" stroke="#4a3426" stroke-width="1" stroke-dasharray="4 3"/>
+<rect class="band" x="46" y="120.5" width="168" height="157.5" fill="#f8f1e4"/>
+<line x1="46" y1="120.5" x2="214" y2="120.5" stroke="#4a3426" stroke-width="1" stroke-dasharray="4 3"/>
+</g>
+<path d="M58 92 Q46 100 46 118 L46 372 Q46 394 68 394 L192 394 Q214 394 214 372 L214 118 Q214 100 202 92 Z" fill="none" stroke="#4a3426" stroke-width="3"/>
+<line x1="214" y1="357.0" x2="250" y2="356.0" stroke="#4a3426" stroke-width="1"/>
+<circle cx="214" cy="357.0" r="2.5" fill="#4a3426"/>
+<text class="callout" x="256" y="360.0" fill="#4a3426"><tspan x="256" dy="0" font-weight="bold" font-size="12">1  Country Gravy Mix</tspan><tspan x="256" dy="15" font-weight="normal" font-size="11">1 cup</tspan></text>
+<line x1="214" y1="311.0" x2="250" y2="310.0" stroke="#4a3426" stroke-width="1"/>
+<circle cx="214" cy="311.0" r="2.5" fill="#4a3426"/>
+<text class="callout" x="256" y="314.0" fill="#4a3426"><tspan x="256" dy="0" font-weight="bold" font-size="12">2  rubbed sage</tspan><tspan x="256" dy="15" font-weight="normal" font-size="11">½ tsp</tspan></text>
+<line x1="214" y1="289.0" x2="250" y2="259.0" stroke="#4a3426" stroke-width="1"/>
+<circle cx="214" cy="289.0" r="2.5" fill="#4a3426"/>
+<text class="callout" x="256" y="263.0" fill="#4a3426"><tspan x="256" dy="0" font-weight="bold" font-size="12">3  crushed red pepper</tspan><tspan x="256" dy="15" font-weight="bold" font-size="12">flakes</tspan><tspan x="256" dy="15" font-weight="normal" font-size="11">¼ tsp</tspan></text>
+<line x1="214" y1="199.2" x2="250" y2="190.8" stroke="#4a3426" stroke-width="1"/>
+<circle cx="214" cy="199.2" r="2.5" fill="#4a3426"/>
+<text class="callout" x="256" y="194.8" fill="#4a3426"><tspan x="256" dy="0" font-weight="bold" font-size="12">4  All-Purpose Biscuit &amp;</tspan><tspan x="256" dy="15" font-weight="bold" font-size="12">Baking Mix</tspan><tspan x="256" dy="15" font-weight="normal" font-size="11">2 ¼ cups</tspan></text>
+<text x="130" y="414" text-anchor="middle" font-size="12" fill="#4a3426">Quart jar · fill bottom to top</text>
+</svg>
